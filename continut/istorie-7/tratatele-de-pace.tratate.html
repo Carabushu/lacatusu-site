@@ -1,0 +1,36 @@
+<style>#lab-tr-pace .zone{cursor:pointer}#lab-tr-pace .zone:focus:not(:focus-visible){outline:none}#lab-tr-pace.joc .hj{visibility:hidden}#lab-tr-pace .zone.sel>:first-child{stroke:#ffd166;stroke-width:4}#lab-tr-pace .zone.ok>:first-child{stroke:var(--good);stroke-width:4}</style>
+<div class="lab" id="lab-tr-pace">
+<h3>Laborator: tratatele de pace</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: tratatul potrivit</button></div>
+<svg viewBox="0 0 360 264" style="max-width:440px;margin:0 auto" role="img" aria-label="Cinci state învinse și tratatele semnate cu ele">
+<line x1="100" y1="10" x2="100" y2="254" stroke="currentColor" stroke-width="3"/>
+<g class="zone" data-k="ger"><rect x="4" y="14" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="84" y="41" font-size="14" font-weight="700" text-anchor="end" fill="currentColor">Germania</text><circle cx="100" cy="35" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="118" y="41" font-size="16" fill="currentColor">Versailles, 28 iunie 1919</text></g><g class="zone" data-k="aus"><rect x="4" y="64" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="84" y="91" font-size="14" font-weight="700" text-anchor="end" fill="currentColor">Austria</text><circle cx="100" cy="85" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="118" y="91" font-size="16" fill="currentColor">Saint-Germain, 10 sept. 1919</text></g><g class="zone" data-k="bul"><rect x="4" y="114" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="84" y="141" font-size="14" font-weight="700" text-anchor="end" fill="currentColor">Bulgaria</text><circle cx="100" cy="135" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="118" y="141" font-size="16" fill="currentColor">Neuilly, 27 nov. 1919</text></g><g class="zone" data-k="ung"><rect x="4" y="164" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="84" y="191" font-size="14" font-weight="700" text-anchor="end" fill="currentColor">Ungaria</text><circle cx="100" cy="185" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="118" y="191" font-size="16" fill="currentColor">Trianon, 4 iunie 1920</text></g><g class="zone" data-k="tur"><rect x="4" y="214" width="352" height="42" rx="10" fill="var(--bg)" stroke="var(--line)" stroke-width="2"/><text x="84" y="241" font-size="14" font-weight="700" text-anchor="end" fill="currentColor">Turcia</text><circle cx="100" cy="235" r="9" fill="var(--acc)" stroke="var(--bg)" stroke-width="2"/><text class="hj" x="118" y="241" font-size="16" fill="currentColor">Sèvres, 10 august 1920</text></g>
+</svg>
+<div class="out" aria-live="polite">Atinge un stat ca să vezi tratatul semnat cu el. În provocare, tratatul se ascunde: trebuie să potrivești numele orașului cu statul.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Lista e cea din manual; tratatul de la Sèvres nu a fost aplicat în cele din urmă, fiind înlocuit de cel de la Lausanne (1923).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-tr-pace'), out = lab.querySelector('.out'), INFO = {"ger": ["Germania", "Cel mai important tratat. Germania pierde teritorii (Alsacia-Lorena revine Franței), colonii și armata ei e redusă. Textul spune că ea poartă răspunderea războiului."], "aus": ["Austria", "Austria rămâne un stat mic; Imperiul Austro-Ungar nu mai există. Bucovina trece la România."], "bul": ["Bulgaria", "Tratat cu Bulgaria, semnat la Neuilly-sur-Seine."], "ung": ["Ungaria", "Ungaria pierde mult din teritoriu; Transilvania se alipește României."], "tur": ["Turcia", "Tratatul cu Imperiul Otoman. Mai târziu a fost schimbat prin alt tratat (Lausanne, 1923)."]}, Q0 = [{"p": "Cu ce stat s-a semnat tratatul de la <b>Trianon</b>?", "k": ["ung"], "e": "Ungaria, 4 iunie 1920."}, {"p": "Cu ce stat s-a semnat tratatul de la <b>Versailles</b>?", "k": ["ger"], "e": "Germania, 28 iunie 1919."}, {"p": "Cu ce stat s-a semnat tratatul de la <b>Neuilly</b>?", "k": ["bul"], "e": "Bulgaria, 27 noiembrie 1919."}, {"p": "Cu ce stat s-a semnat tratatul de la <b>Saint-Germain</b>?", "k": ["aus"], "e": "Austria, 10 septembrie 1919."}, {"p": "Cu ce stat s-a semnat tratatul de la <b>Sèvres</b>?", "k": ["tur"], "e": "Cu Imperiul Otoman (Turcia), 10 august 1920."}], START = "Atinge un stat ca să vezi tratatul semnat cu el. În provocare, tratatul se ascunde: trebuie să potrivești numele orașului cu statul.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const zones = [...lab.querySelectorAll('.zone')];
+const mark = (k, c) => zones.forEach(z => { if (z.dataset.k === k) z.classList.toggle(c, true); });
+const clear = () => zones.forEach(z => z.classList.remove('ok', 'sel'));
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (!q.all || got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+zones.forEach(z => { z.setAttribute('tabindex', '0'); z.setAttribute('role', 'button'); if (!z.getAttribute('aria-label')) z.setAttribute('aria-label', INFO[z.dataset.k][0]);
+  z.addEventListener('click', () => tap(z)); z.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); tap(z); } }); });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

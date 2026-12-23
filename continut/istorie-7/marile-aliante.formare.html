@@ -1,0 +1,23 @@
+<div class="lab pasi" id="anim-al-formare">
+<h3>Animație: cum se formează cele două blocuri</h3>
+<svg viewBox="0 0 400 314" role="img" aria-label="Șase casete care apar pe rând, de la Alianța Celor Trei Împărați din 1873 la Tripla Înțelegere din 1907">
+<g font-family="Georgia,serif"><g data-p="b0"><rect x="6" y="10" width="388" height="42" rx="10" fill="#5b4636"/><text x="18" y="37" font-size="17" font-weight="700" fill="#fff">1873</text><text x="86" y="37" font-size="16" fill="#fff">Alianța Celor Trei Împărați</text></g><g data-p="b1"><rect x="6" y="60" width="388" height="42" rx="10" fill="#0b4f8a"/><text x="18" y="87" font-size="17" font-weight="700" fill="#fff">1879</text><text x="86" y="87" font-size="16" fill="#fff">Germania + Austro-Ungaria</text></g><g data-p="b2"><rect x="6" y="110" width="388" height="42" rx="10" fill="#0b4f8a"/><text x="18" y="137" font-size="17" font-weight="700" fill="#fff">1882</text><text x="86" y="137" font-size="16" fill="#fff">+ Italia = Tripla Alianță</text></g><g data-p="b3"><rect x="6" y="160" width="388" height="42" rx="10" fill="#b4530a"/><text x="18" y="187" font-size="17" font-weight="700" fill="#fff">1892</text><text x="86" y="187" font-size="16" fill="#fff">Franța + Imperiul Țarist</text></g><g data-p="b4"><rect x="6" y="210" width="388" height="42" rx="10" fill="#b4530a"/><text x="18" y="237" font-size="17" font-weight="700" fill="#fff">1904</text><text x="86" y="237" font-size="16" fill="#fff">Antanta Cordială</text></g><g data-p="b5"><rect x="6" y="260" width="388" height="42" rx="10" fill="#b4530a"/><text x="18" y="287" font-size="17" font-weight="700" fill="#fff">1907</text><text x="86" y="287" font-size="16" fill="#fff">Tripla Înțelegere (Antanta)</text></g></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată: nu arată toate tratatele și negocierile dintre state.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+Pasi.porneste(document.getElementById('anim-al-formare'), {
+  start: {b0: {o: .18}, b1: {o: .18}, b2: {o: .18}, b3: {o: .18}, b4: {o: .18}, b5: {o: .18}},
+  pasi: [
+    { titlu: "1873", text: "Rusia, Austro-Ungaria și Germania se înțeleg să decidă împreună dacă sunt amenințate. Alianța se destramă din cauza rivalității dintre ruși și austro-ungari în Balcani.", fa: {b0: {o: 1}} },
+    { titlu: "1879", text: "La inițiativa Germaniei, cele două imperii încheie o alianță defensivă: se ajută dacă Rusia atacă.", fa: {b1: {o: 1}} },
+    { titlu: "1882", text: "Italia, nemulțumită de politica colonială a Franței, aderă. Apare Tripla Alianță, numită și <b>Puterile Centrale</b>.", fa: {b2: {o: 1}} },
+    { titlu: "1892", text: "Prima piesă a răspunsului: Franța și Rusia încheie o convenție militară.", fa: {b3: {o: 1}} },
+    { titlu: "1904", text: "Marea Britanie și Franța își rezolvă neînțelegerile coloniale: <b>Antanta Cordială</b>.", fa: {b4: {o: 1}} },
+    { titlu: "1907", text: "Marea Britanie și Rusia își împart interesele din Asia. Cele trei state formează <b>Tripla Înțelegere</b>, sau <b>Antanta</b>.", fa: {b5: {o: 1}} }
+  ]
+});
+}
+</script>

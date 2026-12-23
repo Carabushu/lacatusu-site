@@ -1,0 +1,131 @@
+slug: armament-victime
+titlu: "Revoluția industrială și războiul. Noul armament și victimele lui"
+eticheta: "Istorie · Unitatea 1 · Studiu de caz 1 din 3"
+intrebare: "Cum au transformat fabricile și laboratoarele un război în cea mai sângeroasă luptă de până atunci?"
+intro: "Aceleași progrese care au adus telefonul, electricitatea și îngrășămintele au umplut și câmpurile de luptă cu tunuri uriașe, tancuri, gaze și submarine. Vezi armele noi, cine și cât a pierdut și ce înseamnă „război industrial”."
+durata: cam 20 de minute
+descriere: "Armamentul nou din Primul Război Mondial pentru clasa a VII-a: a doua revoluție industrială, cursa înarmărilor, tancuri, gaze toxice, avioane, submarine, tunul Big Bertha și pierderile de vieți ale fiecărei țări."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un tun mare pe roți, cu o roată dințată în fața lui și un nor de fum">
+  <circle cx="110" cy="290" r="50" fill="none" stroke="#fff" stroke-width="10"/><circle cx="110" cy="290" r="8" fill="#fff"/>
+  <path d="M110 290 L230 220 L330 150" stroke="#fff" stroke-width="22" stroke-linecap="round"/>
+  <path d="M60 335 H290" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="340" cy="110" r="24" fill="#ffd166"/><circle cx="360" cy="80" r="16" fill="#ffd166" opacity=".7"/>
+  <circle cx="300" cy="90" r="38" fill="none" stroke="#ffd166" stroke-width="6" stroke-dasharray="10 10"/>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste arme a fost folosită pentru prima oară în Primul Război Mondial?"
+  variante: "a) săbiile de cavalerie · b) tancul · c) arcul cu săgeți"
+  raspuns: |
+    **b) tancul.** Britanicii l-au folosit pe Somme, în septembrie 1916. Alături de gazele toxice și avioane, el arată cum progresul tehnic a ajuns în slujba războiului.
+sectiuni:
+- id: industrie
+  titlu: "A doua revoluție industrială și cursa înarmărilor"
+  toc: Industria
+  md: |
+    La sfârșitul secolului al XIX-lea și începutul secolului XX începe a **doua revoluție industrială**: mai multă cercetare științifică, progrese tehnice care se răspândesc repede (telefonul, motorul cu ardere internă, **energia electrică**) și schimbări în transporturile pe căi ferate și pe mare.
+
+    :::cards
+    **1891** prima centrală electrică, la Deptford (Londra)
+    **1897** razele X (Röntgen), folosite în medicină
+    **1900** primul **zeppelin**
+    **1908** prima mașină electrică de spălat (SUA)
+    :::
+
+    Blocurile militare au îndreptat progresul spre **arme**: a început **cursa înarmărilor**. Marea Britanie, Germania și Franța s-au întrecut în a construi **cuirasate** și **submarine**, a apărut **tancul**, iar avionul a devenit și mijloc de distrugere. La uzinele **Krupp** (Germania) se fabricau tunuri imense, cu obuze de câteva sute de kilograme.
+
+    Chimia a produs **îngrășăminte** pentru agricultură, dar și **gaze toxice** și **măști de gaze**. Toată economia țărilor a fost **mobilizată pentru război**.
+- id: arme
+  titlu: "Armele noi"
+  toc: Armele
+  md: |
+    [[lab arme]]
+
+    :::chain
+    - **Tunul de asediu** „Big Bertha”: la Namur (1914), tunurile de 42 cm au cucerit trei din cele șase forturi, iar cele de 21 cm au tras 6 763 de salve.
+    - **Tancul:** primele erau de două tipuri („bărbat”, cu tun, și „femelă”, cu mitralieră), lente și cu defecțiuni dese; pe Somme, jumătate s-au stricat. Nu au fost **decisive** atunci, dar au speriat trupele germane.
+    - **Submarinul:** în ianuarie 1917, Germania, cu aproape 150 de submarine, a decretat **războiul submarin fără restricții**. Aliații au răspuns cu **convoaie** și baraje de mine, iar după intrarea SUA în război (6 aprilie 1917), flota americană a redus succesele submarinelor.
+    :::
+
+    :::sci Ce știu istoricii azi
+    Manualul spune că au fost „gazați” 120 de mii de soldați, din care au murit puțin peste 19 mii. Cifrele acceptate azi sunt mult mai mari: aproximativ **1,3 milioane de victime** și circa **90 000 de morți** din cauza gazelor (estimări). Totuși, gazele au provocat doar o mică parte din toate victimele războiului (aprox. 3%). Prima folosire pe scară largă a fost la **Ypres**, pe **22 aprilie 1915** (clor, lansat de germani).
+    :::
+
+    :::rezolvat Exemplu rezolvat: rolul SUA în războiul naval
+    **Cerința:** Selectează din sursă o informație despre rolul SUA în războiul naval. Sursa: „După intrarea SUA în război, la 6 aprilie 1917, flota americană de război și navele comerciale foarte bine înarmate [...] au contribuit la reducerea elanului și succeselor submarinelor germane.”
+    - Citești sursa și cauți **ce a făcut flota SUA**.
+    - Răspuns: **flota americană și navele comerciale înarmate au contribuit la reducerea succeselor submarinelor germane.**
+    :::
+- id: victime
+  titlu: "Victimele războiului"
+  toc: Victimele
+  md: |
+    Noul armament, făcut pentru o victorie rapidă, a produs în cei patru ani de război un număr uriaș de **victime**: aproximativ **10 milioane** de soldați morți (estimările diferă), la care se adaugă mutilații, dispăruții și **civilii**.
+
+    Tabelul din manual (în milioane; „victime” = morți + răniți + dispăruți):
+
+    | Țara | Mobilizați | Victime | Alianța |
+    |---|---|---|---|
+    | Rusia | 12 | 9,1 | Antanta |
+    | Marea Britanie | 8,9 | 3,1 | Antanta |
+    | Franța | 8,4 | 6,1 | Antanta |
+    | Germania | 11 | 7,1 | Puterile Centrale |
+    | Austro-Ungaria | 7,8 | 7 | Puterile Centrale |
+
+    **De citit din tabel:** în **Antanta**, cele mai mari pierderi le-a avut **Rusia** (9,1 milioane); în **Puterile Centrale**, **Germania** (7,1 milioane, puțin peste Austro-Ungaria).
+
+    :::rezolvat Exemplu rezolvat: ce parte din armată a fost pierdută
+    **Cerința:** Câți la sută dintre soldații mobilizați ai Franței au fost victime? (rotunjește la un număr întreg)
+    - Împarți victimele la mobilizați: 6,1 : 8,4 ≈ 0,726.
+    - Înmulțești cu 100: ≈ 72,6 %.
+    - Rotunjit: **73 %**.
+    :::
+
+    :::randul Rândul tău: Germania
+    Germania a mobilizat 11 milioane de soldați, iar victimele au fost 7,1 milioane. Câți milioane de soldați mobilizați nu au fost victime?
+    raspuns: 3,9 | milioane
+    indiciu: Scazi victimele din cei mobilizați.
+    rezolvare: 11 − 7,1 = **3,9 milioane**.
+    :::
+
+    :::ro În România
+    România a pierdut în război sute de mii de oameni. După manual, **peste 250 000 de civili** au murit din cauza războiului și a **tifosului**, o boală transmisă de păduchi, iar aproximativ **50 000 de transilvăneni** au murit luptând în armata austro-ungară. Detalii în lecția despre România în Primul Război Mondial.
+    :::
+pe_scurt:
+- "A **doua revoluție industrială** (telefon, motor cu ardere, electricitate) a fost pusă și în slujba armelor: **cursa înarmărilor**."
+- "Arme noi: **tancul**, **avionul**, **gazele toxice**, **submarinul**, **tunurile uriașe** (Krupp, Big Bertha), **mitraliera**."
+- "**Războiul submarin fără restricții** (1917) a dus la intrarea **SUA** în război și la **convoaie**."
+- "Tancurile **nu au fost decisive** pe Somme: erau lente și se stricau."
+- "Țările cu cele mai mari pierderi: **Rusia** (Antanta), **Germania** (Puterile Centrale)."
+greseli:
+- ["Tancurile au câștigat singure bătălia de pe Somme.", "Primele tancuri erau lente și se stricau; nu au fost armă decisivă, dar au speriat inamicul."]
+- ["Gazele toxice erau permise de legile internaționale.", "Erau interzise, dar au fost folosite totuși (din 1915)."]
+- ["Cele mai mari pierderi ale Puterilor Centrale le-a avut Austro-Ungaria.", "Conform tabelului, Germania (7,1 milioane), puțin peste Austro-Ungaria (7)."]
+glosar:
+- [revoluție industrială, "trecerea la producția cu mașini și fabrici, cu inovații tehnice rapide"]
+- [cursa înarmărilor, "întrecerea statelor în a produce tot mai mult armament"]
+- [tanc, "vehicul blindat pe șenile, înarmat"]
+- [cuirasat, "navă de război mare, cu blindaj și tunuri puternice"]
+- [războiul submarin fără restricții, "scufundarea oricărei nave care intră în zona de blocadă, fără avertisment"]
+- [convoi, "grup de nave comerciale însoțite de nave de război"]
+- [victimă, "aici: mort, rănit sau dispărut"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 1, studiul de caz „Revoluția industrială și războiul. Noul armament și victimele lui”."
+- "[Chemical weapons in World War I](https://en.wikipedia.org/wiki/Chemical_weapons_in_World_War_I) (Wikipedia): ~90 000 de morți, ~1,3 milioane de victime; Ypres, 22 aprilie 1915."
+- "[World War I casualties](https://en.wikipedia.org/wiki/World_War_I_casualties) (Wikipedia): estimări ale pierderilor."
+linkuri_subsol:
+- [primul-razboi.html, "Lecția anterioară: Primul Război Mondial"]
+- [viata-in-transee.html, "Studiu de caz: viața în tranșee și frontul de acasă"]
+intrebari:
+- {id: "h1c-m1", at: industrie, sec: industrie, t: mcq, q: "Ce a produs „cursa înarmărilor”?", o: ["întrecerea statelor în a produce armament", "pacea între state", "schimburi culturale"], a: 0, e: "Blocurile militare au orientat industria spre arme."}
+- {id: "h1c-m2", at: industrie, sec: industrie, t: tf, q: "Progresele chimiei au făcut posibile atât îngrășămintele, cât și gazele toxice.", a: true, e: "Aceeași știință, două folosiri."}
+- {id: "h1c-m3", at: arme, sec: arme, t: mcq, q: "Tancurile de pe Somme (1916):", o: ["nu au fost o armă decisivă", "au câștigat războiul", "erau rapide"], a: 0, e: "Erau lente și se defectau des."}
+- {id: "h1c-m4", at: arme, sec: arme, t: tf, q: "În 1917, Germania a decretat războiul submarin fără restricții.", a: true, e: "Cu aproape 150 de submarine."}
+- {id: "h1c-m5", at: victime, sec: victime, t: mcq, q: "Care țară din Antanta a avut cele mai mari pierderi, după tabel?", o: ["Rusia", "Franța", "Marea Britanie"], a: 0, e: "9,1 milioane de victime."}
+- {id: "h1c-1", at: final, sec: industrie, t: match, q: "Potrivește anul cu inovația.", pairs: [["1891", "prima centrală electrică"], ["1897", "razele X în medicină"], ["1900", "primul zeppelin"], ["1908", "mașina electrică de spălat"]], e: "Cronologia din manual."}
+- {id: "h1c-2", at: final, sec: arme, t: mcq, q: "Cum se numea tunul german de asediu folosit la Namur?", o: ["Big Bertha", "Zeppelin", "Enigma", "Katiușa"], a: 0, e: "Produs de uzinele Krupp, de 42 cm."}
+- {id: "h1c-3", at: final, sec: arme, t: tf, q: "Gazele toxice erau permise de legile internaționale.", a: false, e: "Corect: erau interzise, dar au fost folosite."}
+- {id: "h1c-4", at: final, sec: arme, t: mcq, q: "Cum au răspuns Aliații războiului submarin?", o: ["cu convoaie și baraje de mine", "cu tancuri", "cu zeppeline", "cu gaze"], a: 0, e: "Și, după aprilie 1917, cu flota americană."}
+- {id: "h1c-5", at: final, sec: victime, t: mcq, q: "Care țară din Puterile Centrale a avut cele mai multe victime, după tabel?", o: ["Germania", "Austro-Ungaria", "Italia", "Bulgaria"], a: 0, e: "7,1 milioane, față de 7 milioane la Austro-Ungaria."}
+- {id: "h1c-6", at: final, sec: victime, t: tf, q: "Franța a pierdut (victime) mai mulți soldați decât Marea Britanie, după tabel.", a: true, e: "6,1 milioane față de 3,1 milioane."}
+- {id: "h1c-7", at: final, sec: victime, t: tf, q: "Austro-Ungaria a mobilizat 7,8 milioane de soldați, după tabelul din manual.", a: true, e: "Iar victimele au fost 7 milioane."}

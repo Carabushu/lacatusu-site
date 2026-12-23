@@ -1,0 +1,107 @@
+slug: viata-in-transee
+titlu: "Viața în tranșee și frontul de acasă"
+eticheta: "Istorie · Unitatea 1 · Studiu de caz 2 din 3"
+intrebare: "Cum se trăia luni întregi într-un șanț plin de noroi, în timp ce acasă femeile țineau țara în picioare?"
+intro: "Războiul nu s-a dus doar pe câmpul de luptă. Vezi cum arăta ziua unui soldat din tranșee, ce făceau femeile în fabrici și spitale și de ce războiul a schimbat felul în care erau privite femeile."
+durata: cam 20 de minute
+descriere: "Viața în tranșee în Primul Război Mondial pentru clasa a VII-a: noroi, boli, gaze, scrisori cenzurate, dezertare, și frontul de acasă: rolul femeilor în fabrici, spitale și gospodării, emanciparea."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O secțiune prin pământ: în jos, un șanț cu un soldat într-o cască, iar sus, la suprafață, o casă și o femeie cu o căciulă">
+  <path d="M0 200 H400 V400 H0Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M30 200 V300 H370 V200" fill="rgba(0,0,0,.25)" stroke="#fff" stroke-width="5"/>
+  <circle cx="130" cy="280" r="16" fill="#fff"/><path d="M110 268 Q130 235 150 268Z" fill="#ffd166"/><path d="M114 300 V320" stroke="#fff" stroke-width="6"/>
+  <path d="M250 190 V130 H320 V190Z" fill="#fff"/><path d="M240 130 L285 90 L330 130Z" fill="#ffd166"/>
+  <circle cx="345" cy="150" r="14" fill="#fff"/><path d="M345 164 V190" stroke="#fff" stroke-width="6"/>
+  </svg>
+ghiceste:
+  intrebare: "Ce pericol din tranșee provoca cele mai multe boli și decese, în afară de gloanțe?"
+  variante: "a) lipsa igienei, umezeala și paraziții · b) frigul de la Polul Nord · c) lipsa apei"
+  raspuns: |
+    **a) lipsa igienei, umezeala și paraziții.** Hrana proastă, noroiul, păduchii și șobolanii au produs boli fizice și psihice. Mulți soldați voiau să fie răniți ca să părăsească tranșeele.
+sectiuni:
+- id: transee
+  titlu: "Viața în tranșee"
+  toc: Tranșeele
+  md: |
+    După primul an de lupte, „războiul-fulger” a fost înlocuit, pe toate fronturile, de **războiul de poziții**. Soldații trăiau în **tranșee**: șanțuri adânci, cu adăposturi de bârne. Bombardamentele și ploaia prăbușeau pereții.
+
+    :::cards
+    **Pericole** bombardamente, **gaze** paralizante sau asfixiante (interzise, dar folosite), bolile.
+    **Boli** hrană proastă, **noroi**, **umezeală**, **animale și paraziți** din lipsa igienei: boli fizice și psihice.
+    **Timp liber** sport între camarazi, cărți, scris poezii, jocuri de cărți, localuri din apropiere, **scrisori** acasă (milioane), dar toate **cenzurate**.
+    **Dezertare** unii fugeau, riscând **tribunalul militar**, pentru lagărul de prizonieri sau viața acasă.
+    :::
+
+    :::sci Ce știu istoricii azi
+    Pe frontul de Vest, soldații nu erau mereu în prima linie: se schimbau pe rând între linia întâi, a doua și odihnă. În Ajunul Crăciunului din **1914**, în unele sectoare, soldații britanici și germani au oprit luptele neoficial și au ieșit din tranșee („armistițiul de Crăciun”). Jurnalele soldaților, publicate după război, au arătat adevărata viață din tranșee, pe care cenzura o ascunsese.
+    :::
+
+    [[lab sortare]]
+- id: acasa
+  titlu: "Frontul de acasă"
+  toc: Frontul de acasă
+  md: |
+    Pe „**frontul de acasă**” au rămas femeile. Ele au arătat că pot face munca pe care o făceau bărbații:
+
+    :::chain
+    - **Gospodăria și afacerile:** au condus gospodării și firme
+    - **Fabricile:** au înlocuit bărbații în uzine și fabrici care produceau materiale pentru război
+    - **Spitalele și cantinele:** au organizat spitale și cantine
+    - **Infirmierele:** cea mai amplă activitate: îngrijirea răniților și mutilaților, uneori chiar pe câmpul de luptă
+    :::
+
+    În Franța, în 1918, **un sfert** din forța de muncă erau femei. Femeile din spatele frontului au dovedit că pot fi **egale cu bărbații**, ceea ce a întărit lupta lor pentru **emancipare** și **drepturi civile**.
+
+    :::rezolvat Exemplu rezolvat: afișul francez
+    **Cerința:** Pe baza unui afiș francez din război (femei care lucrează în fabrică și ca infirmiere), menționează două activități efectuate de femei și un argument pentru realizarea afișului.
+    - Activități: **munca în fabrici** de armament și **îngrijirea răniților** (infirmiere).
+    - Argument pentru afiș: să-i **încurajeze** și să-i **mobilizeze** pe cei de acasă să sprijine efortul de război.
+    :::
+
+    :::randul Rândul tău: femeile în fabrici
+    În 1918, o pătrime din forța de muncă din Franța erau femei. Din fiecare 100 de lucrători, câte erau femei?
+    raspuns: 25 | femei
+    indiciu: O pătrime înseamnă 1 din 4.
+    rezolvare: 100 : 4 = **25** de femei.
+    :::
+
+    :::ro Femeile și votul în România
+    În România, femeile au primit **drept de vot limitat** abia în 1929 (alegeri locale), apoi prin Constituția din 1938, iar votul egal în 1946. În Marea Britanie, femeile peste 30 de ani au primit dreptul de vot în **1918**, imediat după război, iar în SUA în **1920**.
+    :::
+pe_scurt:
+- "După primul an, războiul **de poziții**, în **tranșee**, a înlocuit războiul-fulger."
+- "Pericole în tranșee: **bombardamente**, **gaze**, **noroi**, **boli** și **paraziți**; soldații scriau acasă, dar scrisorile erau **cenzurate**."
+- "Unii **dezertau**, riscând **tribunalul militar**."
+- "**Frontul de acasă**: femeile au lucrat în **fabrici**, **spitale** și **gospodării**, ca **infirmiere**."
+- "Războiul a întărit **emanciparea femeilor** și lupta pentru **drepturi civile**."
+greseli:
+- ["Femeile nu au participat la război.", "Au lucrat în fabrici, spitale, gospodării, iar unele au fost chiar pe câmpul de luptă."]
+- ["Scrisorile soldaților ajungeau neschimbate acasă.", "Erau sever cenzurate, ca să nu afle cei de acasă calvarul războiului."]
+glosar:
+- [tranșee, "șanț lung în care se adăposteau soldații"]
+- [frontul de acasă, "efortul celor rămași acasă pentru război"]
+- [cenzură, "controlul scrisorilor și știrilor, ca să nu afle adevărul cei de acasă"]
+- [dezertare, "părăsirea armatei fără permisiune"]
+- [emancipare, "obținerea egalității în drepturi"]
+- [infirmieră, "femeie care îngrijește răniții"]
+surse:
+- "Manualul de istorie pentru clasa a VII-a, Unitatea 1, studiul de caz „Viața în tranșee și frontul de acasă”."
+- "[Christmas truce](https://en.wikipedia.org/wiki/Christmas_truce) (Wikipedia): armistițiul neoficial din 1914."
+- "[Women's suffrage in the United Kingdom](https://en.wikipedia.org/wiki/Women%27s_suffrage_in_the_United_Kingdom) (Wikipedia): votul femeilor peste 30 de ani, 1918."
+- "[Women's suffrage in Romania](https://en.wikipedia.org/wiki/Women%27s_suffrage_in_Romania) (Wikipedia): 1929, 1938, 1946."
+linkuri_subsol:
+- [armament-victime.html, "Studiu de caz anterior: noul armament"]
+- [romania-primul-razboi.html, "Studiu de caz: România în Primul Război Mondial"]
+intrebari:
+- {id: "h1d-m1", at: transee, sec: transee, t: mcq, q: "Cu ce a fost înlocuit „războiul-fulger”?", o: ["războiul de poziții, în tranșee", "războiul naval", "războiul aerian"], a: 0, e: "După primul an de lupte."}
+- {id: "h1d-m2", at: transee, sec: transee, t: tf, q: "Scrisorile soldaților erau cenzurate.", a: true, e: "Ca să nu afle cei de acasă calvarul."}
+- {id: "h1d-m3", at: transee, sec: transee, t: mcq, q: "Ce risca un soldat care dezerta?", o: ["tribunalul militar", "o medalie", "o promovare"], a: 0, e: "Totuși unii preferau lagărul de prizonieri."}
+- {id: "h1d-m4", at: acasa, sec: acasa, t: mcq, q: "Ce a fost „cea mai amplă activitate” a femeilor în război?", o: ["îngrijirea răniților, ca infirmiere", "conducerea armatei", "scrierea legilor"], a: 0, e: "Pe câmpul de luptă sau în spatele frontului."}
+- {id: "h1d-m5", at: acasa, sec: acasa, t: tf, q: "În 1918, în Franța, un sfert din forța de muncă era formată din femei.", a: true, e: "Informație din manual."}
+- {id: "h1d-1", at: final, sec: transee, t: mcq, q: "Care NU era un pericol din tranșee?", o: ["avalanșele", "gazele toxice", "boli și paraziți", "bombardamentele"], a: 0, e: "Celelalte trei erau cotidiene în tranșee."}
+- {id: "h1d-2", at: final, sec: transee, t: match, q: "Potrivește termenul cu explicația.", pairs: [["tranșee", "șanț adânc în care stăteau soldații"], ["cenzură", "controlul scrisorilor"], ["dezertare", "părăsirea armatei fără permisiune"]], e: "Termenii din studiul de caz."}
+- {id: "h1d-3", at: final, sec: acasa, t: mcq, q: "Ce a întărit activitatea femeilor în război?", o: ["lupta pentru emancipare și drepturi civile", "dorința de a se retrage din muncă", "regimurile totalitare"], a: 0, e: "Au dovedit că pot fi egale cu bărbații."}
+- {id: "h1d-4", at: final, sec: acasa, t: tf, q: "Femeile au înlocuit bărbații în fabricile care produceau materiale pentru război.", a: true, e: "Și au condus gospodării, spitale și cantine."}
+- {id: "h1d-5", at: final, sec: transee, t: tf, q: "Soldații din tranșee nu aveau voie să scrie acasă.", a: false, e: "Corect: scriau milioane de scrisori, doar că erau cenzurate."}
+- {id: "h1d-6", at: final, sec: acasa, t: mcq, q: "În ce an au primit femeile peste 30 de ani din Marea Britanie dreptul de vot?", o: ["1918", "1900", "1946", "1929"], a: 0, e: "Imediat după război. În România, vot limitat în 1929."}
+- {id: "h1d-7", at: final, sec: transee, t: mcq, q: "Ce boli provocau lipsa igienei și paraziții în tranșee?", o: ["boli fizice și psihice", "doar răceală", "nicio boală", "doar alergii"], a: 0, e: "Hrana proastă, noroiul, umezeala: toate duceau la îmbolnăviri."}

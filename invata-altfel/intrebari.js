@@ -47202,6 +47202,172 @@ window.BANK = {
   ],
   "unit": "istorie-7-u3"
  },
+ "armament-victime": {
+  "title": "Revoluția industrială și războiul. Noul armament și victimele lui",
+  "subject": "Istorie",
+  "url": "istorie-7/armament-victime.html",
+  "q": [
+   {
+    "id": "h1c-m1",
+    "at": "industrie",
+    "sec": "industrie",
+    "t": "mcq",
+    "q": "Ce a produs „cursa înarmărilor”?",
+    "o": [
+     "întrecerea statelor în a produce armament",
+     "pacea între state",
+     "schimburi culturale"
+    ],
+    "a": 0,
+    "e": "Blocurile militare au orientat industria spre arme."
+   },
+   {
+    "id": "h1c-m2",
+    "at": "industrie",
+    "sec": "industrie",
+    "t": "tf",
+    "q": "Progresele chimiei au făcut posibile atât îngrășămintele, cât și gazele toxice.",
+    "a": true,
+    "e": "Aceeași știință, două folosiri."
+   },
+   {
+    "id": "h1c-m3",
+    "at": "arme",
+    "sec": "arme",
+    "t": "mcq",
+    "q": "Tancurile de pe Somme (1916):",
+    "o": [
+     "nu au fost o armă decisivă",
+     "au câștigat războiul",
+     "erau rapide"
+    ],
+    "a": 0,
+    "e": "Erau lente și se defectau des."
+   },
+   {
+    "id": "h1c-m4",
+    "at": "arme",
+    "sec": "arme",
+    "t": "tf",
+    "q": "În 1917, Germania a decretat războiul submarin fără restricții.",
+    "a": true,
+    "e": "Cu aproape 150 de submarine."
+   },
+   {
+    "id": "h1c-m5",
+    "at": "victime",
+    "sec": "victime",
+    "t": "mcq",
+    "q": "Care țară din Antanta a avut cele mai mari pierderi, după tabel?",
+    "o": [
+     "Rusia",
+     "Franța",
+     "Marea Britanie"
+    ],
+    "a": 0,
+    "e": "9,1 milioane de victime."
+   },
+   {
+    "id": "h1c-1",
+    "at": "final",
+    "sec": "industrie",
+    "t": "match",
+    "q": "Potrivește anul cu inovația.",
+    "pairs": [
+     [
+      "1891",
+      "prima centrală electrică"
+     ],
+     [
+      "1897",
+      "razele X în medicină"
+     ],
+     [
+      "1900",
+      "primul zeppelin"
+     ],
+     [
+      "1908",
+      "mașina electrică de spălat"
+     ]
+    ],
+    "e": "Cronologia din manual."
+   },
+   {
+    "id": "h1c-2",
+    "at": "final",
+    "sec": "arme",
+    "t": "mcq",
+    "q": "Cum se numea tunul german de asediu folosit la Namur?",
+    "o": [
+     "Big Bertha",
+     "Zeppelin",
+     "Enigma",
+     "Katiușa"
+    ],
+    "a": 0,
+    "e": "Produs de uzinele Krupp, de 42 cm."
+   },
+   {
+    "id": "h1c-3",
+    "at": "final",
+    "sec": "arme",
+    "t": "tf",
+    "q": "Gazele toxice erau permise de legile internaționale.",
+    "a": false,
+    "e": "Corect: erau interzise, dar au fost folosite."
+   },
+   {
+    "id": "h1c-4",
+    "at": "final",
+    "sec": "arme",
+    "t": "mcq",
+    "q": "Cum au răspuns Aliații războiului submarin?",
+    "o": [
+     "cu convoaie și baraje de mine",
+     "cu tancuri",
+     "cu zeppeline",
+     "cu gaze"
+    ],
+    "a": 0,
+    "e": "Și, după aprilie 1917, cu flota americană."
+   },
+   {
+    "id": "h1c-5",
+    "at": "final",
+    "sec": "victime",
+    "t": "mcq",
+    "q": "Care țară din Puterile Centrale a avut cele mai multe victime, după tabel?",
+    "o": [
+     "Germania",
+     "Austro-Ungaria",
+     "Italia",
+     "Bulgaria"
+    ],
+    "a": 0,
+    "e": "7,1 milioane, față de 7 milioane la Austro-Ungaria."
+   },
+   {
+    "id": "h1c-6",
+    "at": "final",
+    "sec": "victime",
+    "t": "tf",
+    "q": "Franța a pierdut (victime) mai mulți soldați decât Marea Britanie, după tabel.",
+    "a": true,
+    "e": "6,1 milioane față de 3,1 milioane."
+   },
+   {
+    "id": "h1c-7",
+    "at": "final",
+    "sec": "victime",
+    "t": "tf",
+    "q": "Austro-Ungaria a mobilizat 7,8 milioane de soldați, după tabelul din manual.",
+    "a": true,
+    "e": "Iar victimele au fost 7 milioane."
+   }
+  ],
+  "unit": "istorie-7-u1"
+ },
  "arme-distrugere": {
   "title": "Studiu de caz: Noile mijloace de distrugere în masă",
   "subject": "Istorie",
@@ -48955,6 +49121,177 @@ window.BANK = {
   ],
   "unit": "istorie-7-u4"
  },
+ "marile-aliante": {
+  "title": "Marile alianțe politico-militare în lume",
+  "subject": "Istorie",
+  "url": "istorie-7/marile-aliante.html",
+  "q": [
+   {
+    "id": "h1a-m1",
+    "at": "europa",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "De ce s-au unit marile puteri în alianțe?",
+    "o": [
+     "aveau interese diferite și voiau să se simtă în siguranță",
+     "voiau să formeze un singur stat",
+     "să introducă votul universal"
+    ],
+    "a": 0,
+    "e": "Interesele diferite (colonii, Balcani) au dus la blocuri militare."
+   },
+   {
+    "id": "h1a-m2",
+    "at": "centrale",
+    "sec": "centrale",
+    "t": "tf",
+    "q": "Alianța Celor Trei Împărați a fost semnată de Rusia, Austro-Ungaria și Germania.",
+    "a": true,
+    "e": "A fost prima alianță, în 1873."
+   },
+   {
+    "id": "h1a-m3",
+    "at": "centrale",
+    "sec": "centrale",
+    "t": "mcq",
+    "q": "Care stat a aderat în 1882 la alianța germano-austro-ungară?",
+    "o": [
+     "Italia",
+     "Franța",
+     "Rusia"
+    ],
+    "a": 0,
+    "e": "Așa a apărut Tripla Alianță (Puterile Centrale)."
+   },
+   {
+    "id": "h1a-m4",
+    "at": "antanta",
+    "sec": "antanta",
+    "t": "match",
+    "q": "Potrivește anul cu etapa Antantei.",
+    "pairs": [
+     [
+      "1892",
+      "convenția franco-rusă"
+     ],
+     [
+      "1904",
+      "Antanta Cordială"
+     ],
+     [
+      "1907",
+      "acordul anglo-rus"
+     ]
+    ],
+    "e": "Cele trei etape ale Triplei Înțelegeri."
+   },
+   {
+    "id": "h1a-m5",
+    "at": "personalitati",
+    "sec": "personalitati",
+    "t": "mcq",
+    "q": "Cine a încheiat Antanta Cordială, ca ministru francez de Externe?",
+    "o": [
+     "Théophile Delcassé",
+     "Otto von Bismarck",
+     "Georges Clemenceau"
+    ],
+    "a": 0,
+    "e": "A fost ministru de Externe între 1898 și 1905."
+   },
+   {
+    "id": "h1a-1",
+    "at": "final",
+    "sec": "centrale",
+    "t": "mcq",
+    "q": "Cum se mai numește Tripla Alianță?",
+    "o": [
+     "Puterile Centrale",
+     "Antanta",
+     "Axa",
+     "Liga Națiunilor"
+    ],
+    "a": 0,
+    "e": "Numele vine de la poziția statelor semnatare în centrul Europei."
+   },
+   {
+    "id": "h1a-2",
+    "at": "final",
+    "sec": "antanta",
+    "t": "tf",
+    "q": "Tripla Înțelegere s-a format în mai multe etape, între 1892 și 1907.",
+    "a": true,
+    "e": "1892, 1904 și 1907."
+   },
+   {
+    "id": "h1a-3",
+    "at": "final",
+    "sec": "europa",
+    "t": "match",
+    "q": "Potrivește alianța cu statele ei (la formare).",
+    "pairs": [
+     [
+      "Tripla Alianță",
+      "Germania, Austro-Ungaria, Italia"
+     ],
+     [
+      "Tripla Înțelegere",
+      "Franța, Marea Britanie, Imperiul Țarist"
+     ]
+    ],
+    "e": "Cele două blocuri."
+   },
+   {
+    "id": "h1a-4",
+    "at": "final",
+    "sec": "centrale",
+    "t": "mcq",
+    "q": "Ce caracter avea Alianța Celor Trei Împărați?",
+    "o": [
+     "defensiv",
+     "ofensiv",
+     "pacifist",
+     "asociativ"
+    ],
+    "a": 0,
+    "e": "Statele se înțelegeau între ele dacă erau amenințate."
+   },
+   {
+    "id": "h1a-5",
+    "at": "final",
+    "sec": "personalitati",
+    "t": "tf",
+    "q": "Otto von Bismarck a fost prim-ministru al Prusiei și a pus bazele Triplei Alianțe.",
+    "a": true,
+    "e": "Prim-ministru din 1862; inițiator al alianțelor din 1873–1882."
+   },
+   {
+    "id": "h1a-6",
+    "at": "final",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "Care a fost o consecință a formării blocurilor militare?",
+    "o": [
+     "tot mai mulți bani pentru armată și crize diplomatice",
+     "dispariția armatelor",
+     "scăderea cheltuielilor militare",
+     "dezarmarea"
+    ],
+    "a": 0,
+    "e": "Cursa înarmărilor a înrăutățit situația internațională."
+   },
+   {
+    "id": "h1a-7",
+    "at": "final",
+    "sec": "centrale",
+    "t": "tf",
+    "q": "În 1883, regele Carol I a semnat în secret un tratat de alianță cu Austro-Ungaria.",
+    "a": true,
+    "e": "Tratatul nu a fost ratificat de Parlament."
+   }
+  ],
+  "unit": "istorie-7-u1"
+ },
  "migratiile": {
   "title": "Studiu de caz: Migrații în lumea contemporană",
   "subject": "Istorie",
@@ -49125,6 +49462,195 @@ window.BANK = {
    }
   ],
   "unit": "istorie-7-u4"
+ },
+ "primul-razboi": {
+  "title": "Primul Război Mondial. Evoluția alianțelor. Fronturile de luptă",
+  "subject": "Istorie",
+  "url": "istorie-7/primul-razboi.html",
+  "q": [
+   {
+    "id": "h1b-m1",
+    "at": "izbucnire",
+    "sec": "izbucnire",
+    "t": "mcq",
+    "q": "Care a fost pretextul izbucnirii războiului?",
+    "o": [
+     "asasinarea lui Franz Ferdinand la Sarajevo",
+     "invazia Poloniei",
+     "bombardarea Pearl Harbor"
+    ],
+    "a": 0,
+    "e": "28 iunie 1914."
+   },
+   {
+    "id": "h1b-m2",
+    "at": "izbucnire",
+    "sec": "izbucnire",
+    "t": "tf",
+    "q": "În 1914, România a intrat în război de partea Antantei.",
+    "a": false,
+    "e": "Fals: a rămas neutră și a intrat în 1916."
+   },
+   {
+    "id": "h1b-m3",
+    "at": "aliante",
+    "sec": "aliante",
+    "t": "match",
+    "q": "Potrivește statul cu anul intrării în război.",
+    "pairs": [
+     [
+      "Japonia",
+      "1914"
+     ],
+     [
+      "Italia",
+      "1915"
+     ],
+     [
+      "România",
+      "1916"
+     ],
+     [
+      "SUA",
+      "1917"
+     ]
+    ],
+    "e": "Toate de partea Antantei."
+   },
+   {
+    "id": "h1b-m4",
+    "at": "fronturi",
+    "sec": "fronturi",
+    "t": "mcq",
+    "q": "Bătălia de la Verdun (1916) a fost un război:",
+    "o": [
+     "de uzură",
+     "de poziții scurt",
+     "ofensiv fulger"
+    ],
+    "a": 0,
+    "e": "O luptă lungă, care a epuizat ambele armate."
+   },
+   {
+    "id": "h1b-m5",
+    "at": "sfarsit",
+    "sec": "sfarsit",
+    "t": "tf",
+    "q": "Planul Schlieffen prevedea învingerea mai întâi a Franței, apoi a Rusiei.",
+    "a": true,
+    "e": "Planul a eșuat la Marna."
+   },
+   {
+    "id": "h1b-1",
+    "at": "final",
+    "sec": "izbucnire",
+    "t": "mcq",
+    "q": "Cine l-a asasinat pe arhiducele Franz Ferdinand?",
+    "o": [
+     "Gavrilo Princip",
+     "Gheorghe Brătianu",
+     "Ferdinand Foch",
+     "Woodrow Wilson"
+    ],
+    "a": 0,
+    "e": "La Sarajevo, 28 iunie 1914."
+   },
+   {
+    "id": "h1b-2",
+    "at": "final",
+    "sec": "aliante",
+    "t": "mcq",
+    "q": "Care stat s-a alăturat Puterilor Centrale în 1915?",
+    "o": [
+     "Bulgaria",
+     "Italia",
+     "Japonia",
+     "România"
+    ],
+    "a": 0,
+    "e": "Imperiul Otoman în 1914, Bulgaria în 1915."
+   },
+   {
+    "id": "h1b-3",
+    "at": "final",
+    "sec": "fronturi",
+    "t": "tf",
+    "q": "Frontul Balcanic a fost un front principal.",
+    "a": false,
+    "e": "Corect: a fost un front secundar; cele principale erau Vestul și Estul."
+   },
+   {
+    "id": "h1b-4",
+    "at": "final",
+    "sec": "fronturi",
+    "t": "match",
+    "q": "Potrivește bătălia cu forma de luptă.",
+    "pairs": [
+     [
+      "Marna",
+      "război ofensiv"
+     ],
+     [
+      "Champagne",
+      "război de poziții"
+     ],
+     [
+      "Verdun",
+      "război de uzură"
+     ]
+    ],
+    "e": "Marna și Tannenberg (1914) au fost ofensive."
+   },
+   {
+    "id": "h1b-5",
+    "at": "final",
+    "sec": "sfarsit",
+    "t": "mcq",
+    "q": "Cine a semnat ultimul armistițiul, la 11 noiembrie 1918?",
+    "o": [
+     "Germania",
+     "Bulgaria",
+     "Imperiul Otoman",
+     "Austro-Ungaria"
+    ],
+    "a": 0,
+    "e": "Celelalte capitulaseră înaintea ei."
+   },
+   {
+    "id": "h1b-6",
+    "at": "final",
+    "sec": "sfarsit",
+    "t": "mcq",
+    "q": "Cine a fost comandantul suprem al forțelor aliate pe Frontul de Vest în 1918?",
+    "o": [
+     "Ferdinand Foch",
+     "Otto von Bismarck",
+     "Alexandru Averescu",
+     "Georges Clemenceau"
+    ],
+    "a": 0,
+    "e": "A condus și semnarea armistițiului."
+   },
+   {
+    "id": "h1b-7",
+    "at": "final",
+    "sec": "sfarsit",
+    "t": "tf",
+    "q": "Printre imperiile dezintegrate după război s-a aflat și cel Otoman.",
+    "a": true,
+    "e": "Țarist, Otoman, German, Austro-Ungar."
+   },
+   {
+    "id": "h1b-8",
+    "at": "final",
+    "sec": "izbucnire",
+    "t": "tf",
+    "q": "Cursa înarmărilor și naționalismul au fost cauze ale războiului.",
+    "a": true,
+    "e": "Asasinatul a fost doar pretextul."
+   }
+  ],
+  "unit": "istorie-7-u1"
  },
  "protestul-tinerilor": {
   "title": "Studiu de caz: Protestul tinerei generații",
@@ -49502,6 +50028,182 @@ window.BANK = {
    }
   ],
   "unit": "istorie-7-u4"
+ },
+ "recapitulare-u1": {
+  "title": "Recapitulare: Lumea la sfârșitul secolului al XIX-lea și începutul secolului XX",
+  "subject": "Istorie",
+  "url": "istorie-7/recapitulare-u1.html",
+  "q": [
+   {
+    "id": "h1z-m1",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "Care este ordinea corectă?",
+    "o": [
+     "Tripla Alianță → Antanta Cordială → Versailles",
+     "Versailles → Antanta Cordială → Tripla Alianță",
+     "Antanta Cordială → Versailles → Tripla Alianță"
+    ],
+    "a": 0,
+    "e": "1882 → 1904 → 1919."
+   },
+   {
+    "id": "h1z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește personalitatea cu lecția în care ai întâlnit-o.",
+    "pairs": [
+     [
+      "Otto von Bismarck",
+      "marile alianțe"
+     ],
+     [
+      "Ferdinand Foch",
+      "Primul Război Mondial"
+     ],
+     [
+      "Alexandru Averescu",
+      "România în război"
+     ],
+     [
+      "Georges Clemenceau",
+      "tratatele de pace"
+     ]
+    ],
+    "e": "Câte o personalitate din fiecare lecție."
+   },
+   {
+    "id": "h1z-m3",
+    "at": "romania",
+    "sec": "romania",
+    "t": "tf",
+    "q": "România a intrat în război în 1916, de partea Antantei.",
+    "a": true,
+    "e": "În august 1916."
+   },
+   {
+    "id": "h1z-m4",
+    "at": "testul",
+    "sec": "testul",
+    "t": "mcq",
+    "q": "Ce cere subiectul III din testul „Evaluare 1”?",
+    "o": [
+     "hașurarea pe hartă a celor două alianțe",
+     "o poezie",
+     "un calcul",
+     "o problemă de fizică"
+    ],
+    "a": 0,
+    "e": "Hartă mută a Europei, cu două culori."
+   },
+   {
+    "id": "h1z-1",
+    "at": "final",
+    "sec": "axa",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1882",
+      "Tripla Alianță"
+     ],
+     [
+      "1907",
+      "formarea Antantei"
+     ],
+     [
+      "1914",
+      "începutul războiului"
+     ],
+     [
+      "1919",
+      "Tratatul de la Versailles"
+     ]
+    ],
+    "e": "Anii de pe axa unității."
+   },
+   {
+    "id": "h1z-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce înseamnă „front”?",
+    "o": [
+     "zona în care se luptă două armate",
+     "un tip de armă",
+     "un tratat",
+     "o alianță"
+    ],
+    "a": 0,
+    "e": "Fronturi principale: Vest și Est."
+   },
+   {
+    "id": "h1z-3",
+    "at": "final",
+    "sec": "romania",
+    "t": "tf",
+    "q": "Bătăliile de la Mărăști, Mărășești și Oituz au avut loc în vara anului 1917.",
+    "a": true,
+    "e": "Au oprit ofensiva Puterilor Centrale."
+   },
+   {
+    "id": "h1z-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce eveniment a fost pretextul izbucnirii războiului?",
+    "o": [
+     "asasinatul de la Sarajevo",
+     "invazia Poloniei",
+     "Marea Criză",
+     "Pactul Ribbentrop-Molotov"
+    ],
+    "a": 0,
+    "e": "28 iunie 1914."
+   },
+   {
+    "id": "h1z-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Tratatul de la Trianon a fost semnat cu Ungaria.",
+    "a": true,
+    "e": "4 iunie 1920."
+   },
+   {
+    "id": "h1z-6",
+    "at": "final",
+    "sec": "romania",
+    "t": "mcq",
+    "q": "Ce hotărâre a luat România în august 1914?",
+    "o": [
+     "neutralitatea",
+     "alianța cu Antanta",
+     "alianța cu Germania",
+     "mobilizarea generală"
+    ],
+    "a": 0,
+    "e": "La Consiliul de Coroană de la Sinaia."
+   },
+   {
+    "id": "h1z-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Cine a condus Conferința de Pace de la Paris ca președinte?",
+    "o": [
+     "Georges Clemenceau",
+     "Woodrow Wilson",
+     "Otto von Bismarck",
+     "Ferdinand Foch"
+    ],
+    "a": 0,
+    "e": "Prim-ministrul Franței, „Tigrul”."
+   }
+  ],
+  "unit": "istorie-7-u1"
  },
  "recapitulare-u2": {
   "title": "Recapitulare: Perioada interbelică, o lume în schimbare",
@@ -50399,6 +51101,181 @@ window.BANK = {
   ],
   "unit": "istorie-7-u3"
  },
+ "romania-primul-razboi": {
+  "title": "România și Primul Război Mondial",
+  "subject": "Istorie",
+  "url": "istorie-7/romania-primul-razboi.html",
+  "q": [
+   {
+    "id": "h1e-m1",
+    "at": "neutralitate",
+    "sec": "neutralitate",
+    "t": "mcq",
+    "q": "Ce a hotărât Consiliul de Coroană de la Sinaia, în august 1914?",
+    "o": [
+     "neutralitatea României",
+     "intrarea în război",
+     "alianța cu Germania"
+    ],
+    "a": 0,
+    "e": "Ambele tabere i-au făcut apoi presiuni."
+   },
+   {
+    "id": "h1e-m2",
+    "at": "neutralitate",
+    "sec": "neutralitate",
+    "t": "tf",
+    "q": "Tratatul din 1883 cu Puterile Centrale fusese ratificat de Parlament.",
+    "a": false,
+    "e": "Corect: era secret și neratificat."
+   },
+   {
+    "id": "h1e-m3",
+    "at": "razboi",
+    "sec": "razboi",
+    "t": "mcq",
+    "q": "Unde s-a retras guvernul după ocuparea Bucureștiului?",
+    "o": [
+     "la Iași",
+     "la Sibiu",
+     "la Constanța"
+    ],
+    "a": 0,
+    "e": "6 decembrie 1916."
+   },
+   {
+    "id": "h1e-m4",
+    "at": "victorii",
+    "sec": "victorii",
+    "t": "mcq",
+    "q": "Ce misiune militară a ajutat reorganizarea armatei române?",
+    "o": [
+     "Misiunea Militară Franceză",
+     "cea britanică",
+     "cea germană"
+    ],
+    "a": 0,
+    "e": "Condusă de generalul Henri Berthelot."
+   },
+   {
+    "id": "h1e-m5",
+    "at": "pace",
+    "sec": "pace",
+    "t": "tf",
+    "q": "Regele Ferdinand a refuzat să ratifice pacea de la București.",
+    "a": true,
+    "e": "Armata a reintrat în război în noiembrie 1918."
+   },
+   {
+    "id": "h1e-1",
+    "at": "final",
+    "sec": "razboi",
+    "t": "mcq",
+    "q": "În ce lună a anului 1916 a intrat România în război?",
+    "o": [
+     "august",
+     "ianuarie",
+     "iunie",
+     "noiembrie"
+    ],
+    "a": 0,
+    "e": "27/28 august 1916."
+   },
+   {
+    "id": "h1e-2",
+    "at": "final",
+    "sec": "victorii",
+    "t": "match",
+    "q": "Potrivește personalitatea cu fapta ei.",
+    "pairs": [
+     [
+      "Alexandru Averescu",
+      "a condus Armata a II-a la Mărăști"
+     ],
+     [
+      "Henri Berthelot",
+      "a condus Misiunea Militară Franceză"
+     ],
+     [
+      "Constantin Christescu",
+      "a refăcut linia de apărare la Mărășești"
+     ],
+     [
+      "Regina Maria",
+      "numită „mama răniților”"
+     ]
+    ],
+    "extra": [
+     "Georges Clemenceau"
+    ],
+    "e": "Clemenceau a fost prim-ministrul Franței."
+   },
+   {
+    "id": "h1e-3",
+    "at": "final",
+    "sec": "victorii",
+    "t": "mcq",
+    "q": "În ce anotimp al anului 1917 au avut loc bătăliile de la Mărăști, Mărășești și Oituz?",
+    "o": [
+     "vara",
+     "iarna",
+     "primăvara",
+     "toamna târziu"
+    ],
+    "a": 0,
+    "e": "Iulie–septembrie 1917."
+   },
+   {
+    "id": "h1e-4",
+    "at": "final",
+    "sec": "pace",
+    "t": "mcq",
+    "q": "Ce a determinat reintrarea României în război în noiembrie 1918?",
+    "o": [
+     "ofensiva Antantei pe toate fronturile",
+     "alianța cu Germania",
+     "ieșirea Rusiei din război",
+     "pacea de la București"
+    ],
+    "a": 0,
+    "e": "După refuzul regelui de a ratifica pacea."
+   },
+   {
+    "id": "h1e-5",
+    "at": "final",
+    "sec": "pace",
+    "t": "tf",
+    "q": "Basarabia, Bucovina și Transilvania s-au unit cu România în 1918.",
+    "a": true,
+    "e": "Prin adunări, după destrămarea imperiilor vecine."
+   },
+   {
+    "id": "h1e-6",
+    "at": "final",
+    "sec": "neutralitate",
+    "t": "tf",
+    "q": "România a rămas neutră în 1914.",
+    "a": true,
+    "e": "Consiliul de Coroană, Sinaia."
+   },
+   {
+    "id": "h1e-7",
+    "at": "final",
+    "sec": "razboi",
+    "t": "mcq",
+    "q": "Ce oraș a fost ocupat la 6 decembrie 1916?",
+    "o": [
+     "București",
+     "Iași",
+     "Cluj",
+     "Chișinău"
+    ],
+    "a": 0,
+    "e": "Familia regală și guvernul s-au mutat la Iași."
+   }
+  ],
+  "unit": "istorie-7-u1"
+ },
  "sua": {
   "title": "Studiu de caz: Un model democratic – SUA",
   "subject": "Istorie",
@@ -50749,6 +51626,204 @@ window.BANK = {
    }
   ],
   "unit": "istorie-7-u4"
+ },
+ "tratatele-de-pace": {
+  "title": "Tratatele de pace. Noua hartă a Europei",
+  "subject": "Istorie",
+  "url": "istorie-7/tratatele-de-pace.html",
+  "q": [
+   {
+    "id": "h1f-m1",
+    "at": "conferinta",
+    "sec": "conferinta",
+    "t": "mcq",
+    "q": "Unde s-a desfășurat Conferința de Pace din 1919–1920?",
+    "o": [
+     "la Paris",
+     "la Geneva",
+     "la Berlin"
+    ],
+    "a": 0,
+    "e": "A început la 18 ianuarie 1919."
+   },
+   {
+    "id": "h1f-m2",
+    "at": "conferinta",
+    "sec": "conferinta",
+    "t": "tf",
+    "q": "Statele învinse au fost invitate să negocieze tratatele.",
+    "a": false,
+    "e": "Corect: nu au fost invitate la negocieri."
+   },
+   {
+    "id": "h1f-m3",
+    "at": "tratate",
+    "sec": "tratate",
+    "t": "match",
+    "q": "Potrivește tratatul cu statul învins.",
+    "pairs": [
+     [
+      "Versailles",
+      "Germania"
+     ],
+     [
+      "Saint-Germain",
+      "Austria"
+     ],
+     [
+      "Trianon",
+      "Ungaria"
+     ],
+     [
+      "Neuilly",
+      "Bulgaria"
+     ]
+    ],
+    "e": "Plus Sèvres cu Imperiul Otoman."
+   },
+   {
+    "id": "h1f-m4",
+    "at": "harta",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "Care organizație a fost creată pentru menținerea păcii?",
+    "o": [
+     "Societatea Națiunilor",
+     "NATO",
+     "Axa"
+    ],
+    "a": 0,
+    "e": "Creată după Primul Război Mondial."
+   },
+   {
+    "id": "h1f-m5",
+    "at": "romania-pace",
+    "sec": "romania-pace",
+    "t": "mcq",
+    "q": "Cine a condus delegația României la Conferința de Pace?",
+    "o": [
+     "Ion I. C. Brătianu",
+     "Alexandru Averescu",
+     "Carol I"
+    ],
+    "a": 0,
+    "e": "Președintele Partidului Național Liberal."
+   },
+   {
+    "id": "h1f-1",
+    "at": "final",
+    "sec": "tratate",
+    "t": "mcq",
+    "q": "Cu ce stat s-a semnat tratatul de la Trianon?",
+    "o": [
+     "Ungaria",
+     "Austria",
+     "Bulgaria",
+     "Germania"
+    ],
+    "a": 0,
+    "e": "Pe 4 iunie 1920."
+   },
+   {
+    "id": "h1f-2",
+    "at": "final",
+    "sec": "tratate",
+    "t": "tf",
+    "q": "Tratatul de la Versailles a fost semnat la 28 iunie 1919.",
+    "a": true,
+    "e": "În Sala Oglinzilor."
+   },
+   {
+    "id": "h1f-3",
+    "at": "final",
+    "sec": "conferinta",
+    "t": "match",
+    "q": "Potrivește personalitatea cu statul ei.",
+    "pairs": [
+     [
+      "Wilson",
+      "SUA"
+     ],
+     [
+      "Clemenceau",
+      "Franța"
+     ],
+     [
+      "Lloyd George",
+      "Marea Britanie"
+     ],
+     [
+      "Orlando",
+      "Italia"
+     ]
+    ],
+    "e": "Cei „patru mari” de la Conferință."
+   },
+   {
+    "id": "h1f-4",
+    "at": "final",
+    "sec": "conferinta",
+    "t": "mcq",
+    "q": "Care a fost un principiu propus de Wilson?",
+    "o": [
+     "dreptul popoarelor la autodeterminare",
+     "diplomația secretă",
+     "cursa înarmărilor",
+     "alianțe militare ascunse"
+    ],
+    "a": 0,
+    "e": "Și dezarmarea, libertatea mărilor, Liga Națiunilor."
+   },
+   {
+    "id": "h1f-5",
+    "at": "final",
+    "sec": "harta",
+    "t": "tf",
+    "q": "SUA au devenit prima putere mondială după Primul Război Mondial.",
+    "a": true,
+    "e": "Dar nu au intrat în Societatea Națiunilor."
+   },
+   {
+    "id": "h1f-6",
+    "at": "final",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "Câte imperii s-au destrămat în urma războiului?",
+    "o": [
+     "patru",
+     "două",
+     "unul",
+     "șapte"
+    ],
+    "a": 0,
+    "e": "Țarist, Otoman, German, Austro-Ungar."
+   },
+   {
+    "id": "h1f-7",
+    "at": "final",
+    "sec": "tratate",
+    "t": "mcq",
+    "q": "Câți soldați putea avea Germania, după Tratatul de la Versailles?",
+    "o": [
+     "100 000",
+     "1 milion",
+     "10 000",
+     "fără limită"
+    ],
+    "a": 0,
+    "e": "Armata a fost redusă mult."
+   },
+   {
+    "id": "h1f-8",
+    "at": "final",
+    "sec": "conferinta",
+    "t": "tf",
+    "q": "Conferința de Pace a început la 18 ianuarie 1919.",
+    "a": true,
+    "e": "La Paris."
+   }
+  ],
+  "unit": "istorie-7-u1"
  },
  "uniunea-europeana": {
   "title": "Uniunea Europeană: principii de organizare și funcționare",
@@ -51318,6 +52393,173 @@ window.BANK = {
    }
   ],
   "unit": "istorie-7-u3"
+ },
+ "viata-in-transee": {
+  "title": "Viața în tranșee și frontul de acasă",
+  "subject": "Istorie",
+  "url": "istorie-7/viata-in-transee.html",
+  "q": [
+   {
+    "id": "h1d-m1",
+    "at": "transee",
+    "sec": "transee",
+    "t": "mcq",
+    "q": "Cu ce a fost înlocuit „războiul-fulger”?",
+    "o": [
+     "războiul de poziții, în tranșee",
+     "războiul naval",
+     "războiul aerian"
+    ],
+    "a": 0,
+    "e": "După primul an de lupte."
+   },
+   {
+    "id": "h1d-m2",
+    "at": "transee",
+    "sec": "transee",
+    "t": "tf",
+    "q": "Scrisorile soldaților erau cenzurate.",
+    "a": true,
+    "e": "Ca să nu afle cei de acasă calvarul."
+   },
+   {
+    "id": "h1d-m3",
+    "at": "transee",
+    "sec": "transee",
+    "t": "mcq",
+    "q": "Ce risca un soldat care dezerta?",
+    "o": [
+     "tribunalul militar",
+     "o medalie",
+     "o promovare"
+    ],
+    "a": 0,
+    "e": "Totuși unii preferau lagărul de prizonieri."
+   },
+   {
+    "id": "h1d-m4",
+    "at": "acasa",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "Ce a fost „cea mai amplă activitate” a femeilor în război?",
+    "o": [
+     "îngrijirea răniților, ca infirmiere",
+     "conducerea armatei",
+     "scrierea legilor"
+    ],
+    "a": 0,
+    "e": "Pe câmpul de luptă sau în spatele frontului."
+   },
+   {
+    "id": "h1d-m5",
+    "at": "acasa",
+    "sec": "acasa",
+    "t": "tf",
+    "q": "În 1918, în Franța, un sfert din forța de muncă era formată din femei.",
+    "a": true,
+    "e": "Informație din manual."
+   },
+   {
+    "id": "h1d-1",
+    "at": "final",
+    "sec": "transee",
+    "t": "mcq",
+    "q": "Care NU era un pericol din tranșee?",
+    "o": [
+     "avalanșele",
+     "gazele toxice",
+     "boli și paraziți",
+     "bombardamentele"
+    ],
+    "a": 0,
+    "e": "Celelalte trei erau cotidiene în tranșee."
+   },
+   {
+    "id": "h1d-2",
+    "at": "final",
+    "sec": "transee",
+    "t": "match",
+    "q": "Potrivește termenul cu explicația.",
+    "pairs": [
+     [
+      "tranșee",
+      "șanț adânc în care stăteau soldații"
+     ],
+     [
+      "cenzură",
+      "controlul scrisorilor"
+     ],
+     [
+      "dezertare",
+      "părăsirea armatei fără permisiune"
+     ]
+    ],
+    "e": "Termenii din studiul de caz."
+   },
+   {
+    "id": "h1d-3",
+    "at": "final",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "Ce a întărit activitatea femeilor în război?",
+    "o": [
+     "lupta pentru emancipare și drepturi civile",
+     "dorința de a se retrage din muncă",
+     "regimurile totalitare"
+    ],
+    "a": 0,
+    "e": "Au dovedit că pot fi egale cu bărbații."
+   },
+   {
+    "id": "h1d-4",
+    "at": "final",
+    "sec": "acasa",
+    "t": "tf",
+    "q": "Femeile au înlocuit bărbații în fabricile care produceau materiale pentru război.",
+    "a": true,
+    "e": "Și au condus gospodării, spitale și cantine."
+   },
+   {
+    "id": "h1d-5",
+    "at": "final",
+    "sec": "transee",
+    "t": "tf",
+    "q": "Soldații din tranșee nu aveau voie să scrie acasă.",
+    "a": false,
+    "e": "Corect: scriau milioane de scrisori, doar că erau cenzurate."
+   },
+   {
+    "id": "h1d-6",
+    "at": "final",
+    "sec": "acasa",
+    "t": "mcq",
+    "q": "În ce an au primit femeile peste 30 de ani din Marea Britanie dreptul de vot?",
+    "o": [
+     "1918",
+     "1900",
+     "1946",
+     "1929"
+    ],
+    "a": 0,
+    "e": "Imediat după război. În România, vot limitat în 1929."
+   },
+   {
+    "id": "h1d-7",
+    "at": "final",
+    "sec": "transee",
+    "t": "mcq",
+    "q": "Ce boli provocau lipsa igienei și paraziții în tranșee?",
+    "o": [
+     "boli fizice și psihice",
+     "doar răceală",
+     "nicio boală",
+     "doar alergii"
+    ],
+    "a": 0,
+    "e": "Hrana proastă, noroiul, umezeala: toate duceau la îmbolnăviri."
+   }
+  ],
+  "unit": "istorie-7-u1"
  },
  "asemanarea": {
   "title": "Recapitulare: Asemănarea triunghiurilor",
@@ -62019,4 +63261,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
