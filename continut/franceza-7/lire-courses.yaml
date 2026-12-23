@@ -1,0 +1,95 @@
+slug: lire-courses
+titlu: "Je lis et je comprends : les courses"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 9 din 11"
+intrebare: "Cum ar fi un supermarket fără casă, în care iei produsele și pleci?"
+intro: "Rubrica *Je lis* : două texte despre cumpărături: un **marché de quartier** și un **magasin fără casă**. Citești ca la DELF: întâi titlul și imaginea, apoi **cuvintele-cheie**, apoi răspunzi *vrai ou faux*."
+durata: cam 20 de minute
+descriere: "Texte despre cumpărături în franceză, clasa a VII-a: le marché, le magasin sans caisse, vrai ou faux, cuvinte-cheie, citire pentru DELF, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🛍️</text><text x="290" y="150" font-size="90" text-anchor="middle">📱</text><text x="110" y="300" font-size="90" text-anchor="middle">🥦</text><text x="290" y="300" font-size="90" text-anchor="middle">🧺</text></svg>
+ghiceste:
+  intrebare: "Cum plătești într-un magazin fără casă?"
+  variante: "a) automat, prin aplicație, după ce iei produsele · b) în numerar la casier · c) nu plătești niciodată"
+  raspuns: |
+    **a) automat, prin aplicație.** În astfel de magazine, camere și senzori „văd” ce iei, iar plata se face singură.
+sectiuni:
+- id: marche
+  titlu: "Texte A : le marché"
+  toc: Piața
+  md: |
+    *Le samedi matin, Inès va au marché avec sa grand-mère. Elles achètent des tomates, des carottes et un kilo de pommes chez le marchand de fruits et légumes. Ensuite, elles passent chez le fromager. « Je voudrais du fromage de chèvre, s'il vous plaît », dit la grand-mère. Il y a beaucoup de monde et tout est très frais. À midi, elles rentrent à la maison avec un grand panier.*
+
+    (Text scris de noi.)
+
+    **Cuvinte-cheie:** *le marché, le panier, le fromager, tout est très frais*.
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Inès va au marché le dimanche.*
+    - În text: *Le samedi matin*.
+    - Sâmbătă ≠ duminică.
+    - Răspuns: **fals**.
+    :::
+
+    :::randul Rândul tău: ce cumpără?
+    Citește din nou. Ce cumpără Inès la legumicultor, în afară de roșii și morcovi? Un cuvânt: kilogramul de ___ (fructe).
+    raspuns: pommes / des pommes
+    indiciu: *Un kilo de …*
+    rezolvare: Cumpără **un kilo de pommes**.
+    :::
+
+    [[mini]]
+- id: sans-caisse
+  titlu: "Texte B : le magasin sans caisse"
+  toc: Fără casă
+  md: |
+    *Dans un nouveau magasin, il n'y a pas de caisse. Le client entre avec son téléphone, prend ses produits et sort. Des caméras et des capteurs voient ce qu'il prend. Le prix est payé automatiquement. Les clients aiment gagner du temps, mais certains pensent qu'on perd le contact avec les vendeurs.*
+
+    (Text scris de noi.)
+
+    :::test
+    Manualul prezintă un supermarket fără casă dintr-un oraș francez ca pe o noutate; la test răspunzi după ce spune **textul din manual**.
+    ---
+    Ideea nu e nouă: primul magazin Amazon Go deschis publicului a apărut în ianuarie 2018, la Seattle (SUA), tot cu camere și senzori de greutate. În Franța, astfel de magazine au apărut mai târziu.
+    :::
+
+    **Pentru DELF:** sunt întrebări de tip *vrai ou faux* și *Justifiez avec une phrase du texte*: copiază fraza care îți dă dreptate.
+
+    [[lab lire]]
+
+    [[mini]]
+pe_scurt:
+- "La citire: **titlu, imagine, cuvinte-cheie**, apoi întrebările."
+- "Piața: **le marché, le panier, le marchand, tout est frais**."
+- "Magazin fără casă: **pas de caisse, des caméras, payer automatiquement**."
+- "La **vrai ou faux** cauți în text **fraza** care dă dreptate."
+- "**Gagner du temps** = a câștiga timp."
+greseli:
+- ["Il y a de la caisse", "*Il n'y a **pas de** caisse*"]
+- ["du monde beaucoup", "*beaucoup de monde*"]
+- ["achète un kilo des pommes", "*un kilo **de** pommes*"]
+glosar:
+- ["un marché", "o piață"]
+- ["un panier", "un coș"]
+- ["un capteur", "un senzor"]
+- ["gagner du temps", "a câștiga timp"]
+- ["un client", "un client"]
+- ["frais", "proaspăt"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je lis”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Amazon Go](https://en.wikipedia.org/wiki/Amazon_Go) (Wikipedia): primul magazin public deschis la Seattle în ianuarie 2018."
+linkuri_subsol:
+- ["verbe-devoir.html", "Lecția anterioară: Le présent du verbe « devoir »"]
+- ["gouts-de-france.html", "Lecția următoare: Je m'informe : Goûts de France"]
+intrebari:
+- {"id": "f1i-m1", "at": "marche", "sec": "marche", "t": "tf", "q": "Inès merge la piață duminică.", "a": false, "e": "Sâmbătă."}
+- {"id": "f1i-m2", "at": "marche", "sec": "marche", "t": "mcq", "q": "Ce cumpără Inès la fromager?", "o": ["du fromage de chèvre", "du pain", "du poisson", "des fraises"], "a": 0, "e": "Fromage de chèvre."}
+- {"id": "f1i-m3", "at": "sans-caisse", "sec": "sans-caisse", "t": "tf", "q": "Magazinul fără casă are casieri.", "a": false, "e": "Pas de caisse."}
+- {"id": "f1i-m4", "at": "sans-caisse", "sec": "sans-caisse", "t": "mcq", "q": "Cum plătește clientul?", "o": ["automat", "în numerar", "prin cec", "nu plătește"], "a": 0, "e": "Automat."}
+- {"id": "f1i-1", "at": "final", "sec": "marche", "t": "mcq", "q": "„Un panier” este:", "o": ["un coș", "o casă", "un raion", "un preț"], "a": 0, "e": "Panier."}
+- {"id": "f1i-2", "at": "final", "sec": "marche", "t": "mcq", "q": "„Tout est très frais” înseamnă:", "o": ["totul e foarte proaspăt", "totul e scump", "totul e vechi", "totul e gratis"], "a": 0, "e": "Frais."}
+- {"id": "f1i-3", "at": "final", "sec": "marche", "t": "tf", "q": "Bunica și Inès cumpără și morcovi.", "a": true, "e": "Des carottes."}
+- {"id": "f1i-4", "at": "final", "sec": "sans-caisse", "t": "mcq", "q": "„Un capteur” este:", "o": ["un senzor", "un casier", "un client", "un produs"], "a": 0, "e": "Capteur."}
+- {"id": "f1i-5", "at": "final", "sec": "sans-caisse", "t": "tf", "q": "Camerele văd ce ia clientul.", "a": true, "e": "Caméras."}
+- {"id": "f1i-6", "at": "final", "sec": "sans-caisse", "t": "mcq", "q": "Avantajul spus în text:", "o": ["câștigi timp", "plătești mai puțin", "găsești mai multe produse", "vorbești cu vânzătorul"], "a": 0, "e": "Gagner du temps."}
+- {"id": "f1i-7", "at": "final", "sec": "sans-caisse", "t": "mcq", "q": "Dezavantajul spus în text:", "o": ["pierzi contactul cu vânzătorii", "e prea ieftin", "e închis", "nu are produse"], "a": 0, "e": "Contact."}
+- {"id": "f1i-8", "at": "final", "sec": "sans-caisse", "t": "tf", "q": "La „vrai ou faux” cauți fraza din text care dă dreptate.", "a": true, "e": "Justifiez."}

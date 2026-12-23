@@ -1,0 +1,98 @@
+slug: echange-verbal
+titlu: "Engager un échange verbal"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 2 din 11"
+intrebare: "Cum saluți vânzătorul, ceri politicos ce vrei și plătești?"
+intro: "Rubrica *Je pratique* (1): **cum începi, continui și închei un schimb de replici** la brutărie sau la alt magazin: *Bonjour, Vous désirez ?, Et avec ceci ?, Je vous dois combien ?, Au revoir.*"
+durata: cam 20 de minute
+descriere: "Dialog la magazin în franceză, clasa a VII-a: engager un échange verbal, Bonjour, vous désirez, et avec ceci, je vous dois combien, merci, au revoir, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🥐</text><text x="290" y="150" font-size="90" text-anchor="middle">💬</text><text x="110" y="300" font-size="90" text-anchor="middle">💶</text><text x="290" y="300" font-size="90" text-anchor="middle">👋</text></svg>
+ghiceste:
+  intrebare: "Cum întrebi cât costă totul, când ai terminat cumpărăturile?"
+  variante: "a) Je vous dois combien ? · b) Vous désirez ? · c) Et avec ceci ?"
+  raspuns: |
+    **a) Je vous dois combien ?** (Cât vă datorez?). *Vous désirez ?* spune vânzătorul când te întreabă ce vrei; *Et avec ceci ?* = „Și cu asta?”.
+sectiuni:
+- id: etapes
+  titlu: "Les étapes"
+  toc: Etapele
+  md: |
+    Un schimb de replici la magazin are patru etape:
+
+    | Etapa | Ce spui | Română |
+    |---|---|---|
+    | **început** | *Bonjour, monsieur. Comment allez-vous ?* | Bună ziua. Ce mai faceți? |
+    | **cererea** | *Je voudrais une baguette, s'il vous plaît.* | Aș vrea o baghetă, vă rog. |
+    | **completare** (vânzătorul) | *Vous désirez ? Et avec ceci ? Ce sera tout ?* | Ce doriți? Și cu asta? Asta e tot? |
+    | **preț** | *Je vous dois combien ? – Ça fait 9,50 €.* | Cât vă datorez? – Face 9,50 €. |
+    | **încheiere** | *Merci. Au revoir. – De rien. Au revoir.* | Mulțumesc. La revedere. – Cu plăcere. |
+
+    [[lab echange]]
+
+    [[mini]]
+- id: dialogue
+  titlu: "Un dialogue à la boulangerie"
+  toc: Dialogul
+  md: |
+    Un dialog scris de noi:
+
+    - *— Bonjour, madame. Vous désirez ?*
+    - *— Bonjour. Je voudrais trois croissants et une baguette, s'il vous plaît.*
+    - *— Voilà. Et avec ceci ?*
+    - *— Je vais prendre aussi une tarte aux pommes. Je vous dois combien ?*
+    - *— Ça fait 8 €.*
+    - *— Voilà. Merci, madame. Au revoir.*
+    - *— Merci à vous. Au revoir.*
+
+    :::rezolvat Exemplu rezolvat: pune replicile în ordine
+    Care e prima replică a clientului, dacă vânzătorul tocmai a spus *Bonjour* ?
+    - Un schimb începe cu un salut: clientul răspunde *Bonjour*.
+    - Apoi cere ce vrea cu *Je voudrais…*
+    - Cuvintele de politețe: *s'il vous plaît* la cerere, *merci* la plată.
+    :::
+
+    :::randul Rândul tău: cât datorezi?
+    În dialog, tarta a costat și croissantele; vânzătoarea spune *Ça fait 8 €.* Cu ce întrebare ai cerut prețul? (patru cuvinte; scrie-o fără semnul întrebării)
+    raspuns: je vous dois combien
+    indiciu: Cuvântul *dois* vine de la *devoir*.
+    rezolvare: *Je vous dois combien ?*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Început: **Bonjour, monsieur / madame. Comment allez-vous ?**"
+- "Cerere: **Je voudrais… s'il vous plaît.**"
+- "Vânzătorul: **Vous désirez ? Et avec ceci ? Ce sera tout ?**"
+- "Preț: **Je vous dois combien ? – Ça fait…**"
+- "Final: **Merci. Au revoir. De rien.**"
+greseli:
+- ["Je veux une baguette.", "*Je **voudrais** une baguette* (mai politicos)"]
+- ["Combien je vous dois ?", "*Je vous dois **combien** ?*"]
+- ["Au revoir (la început)", "*Bonjour* la început"]
+glosar:
+- ["Vous désirez ?", "Ce doriți?"]
+- ["Et avec ceci ?", "Și cu asta?"]
+- ["Ce sera tout ?", "Asta e tot?"]
+- ["Je voudrais", "Aș vrea"]
+- ["s'il vous plaît", "vă rog"]
+- ["Je vous dois combien ?", "Cât vă datorez?"]
+- ["De rien", "Cu plăcere"]
+- ["Ça fait…", "Face…"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je pratique : Engager un échange verbal”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["au-supermarche.html", "Lecția anterioară: Je repère : Au supermarché"]
+- ["exprimer-quantite.html", "Lecția următoare: Exprimer la quantité"]
+intrebari:
+- {"id": "f1b-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Cum începi o conversație la magazin?", "o": ["Bonjour", "Au revoir", "Merci", "De rien"], "a": 0, "e": "Bonjour."}
+- {"id": "f1b-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "„Et avec ceci ?” înseamnă:", "o": ["Și cu asta?", "Cu cine?", "Când?", "Unde?"], "a": 0, "e": "Et avec ceci."}
+- {"id": "f1b-m3", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Cum ceri politicos o baghetă?", "o": ["Je voudrais une baguette, s'il vous plaît.", "Donne baguette.", "Je baguette.", "Baguette ici."], "a": 0, "e": "Je voudrais."}
+- {"id": "f1b-m4", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "După „Merci” se poate răspunde „De rien”.", "a": true, "e": "Cu plăcere."}
+- {"id": "f1b-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Cum închei?", "o": ["Au revoir.", "Bonjour.", "Vous désirez ?", "Et avec ceci ?"], "a": 0, "e": "Au revoir."}
+- {"id": "f1b-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Ce sera tout ?” înseamnă:", "o": ["Asta e tot?", "Ce preț?", "Cine e?", "Ce oră e?"], "a": 0, "e": "Ce sera tout."}
+- {"id": "f1b-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "Cum răspunzi la „Merci” ?", "o": ["De rien.", "Bonjour.", "Je voudrais.", "Ça fait."], "a": 0, "e": "De rien."}
+- {"id": "f1b-4", "at": "final", "sec": "etapes", "t": "match", "q": "Asociază.", "pairs": [["Bonjour", "început"], ["Je voudrais…", "cerere"], ["Je vous dois combien ?", "preț"], ["Au revoir", "încheiere"]], "e": "Etape."}
+- {"id": "f1b-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Vânzătorul întreabă „Vous désirez ?” la început.", "a": true, "e": "Ce doriți."}
+- {"id": "f1b-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "„Ça fait 8 €” înseamnă:", "o": ["Face 8 €.", "Am 8 €.", "Costă 18 €.", "Sunt 80 €."], "a": 0, "e": "Ça fait."}
+- {"id": "f1b-7", "at": "final", "sec": "etapes", "t": "mcq", "q": "Care e mai politicos?", "o": ["Je voudrais…", "Je veux…", "Donne-moi…", "Moi, …"], "a": 0, "e": "Je voudrais."}
+- {"id": "f1b-8", "at": "final", "sec": "etapes", "t": "tf", "q": "„Je vous dois combien ?” se spune când ceri prețul.", "a": true, "e": "Plata."}

@@ -1,0 +1,96 @@
+slug: projet-specialite
+titlu: "Projet de groupe : une spécialité"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 11 din 11"
+intrebare: "Cum prezinți colegilor un fel de mâncare tradițional, în franceză?"
+intro: "**Proiectul unității**: în grup, prezentați o **specialitate** (franceză sau românească). Pașii: alegeți, căutați informații (*J'explore Internet*), scrieți un text scurt, ilustrați și prezentați."
+durata: cam 20 de minute
+descriere: "Proiect de grup în franceză, clasa a VII-a: prezintă o specialitate culinară, le projet, pașii proiectului, ingredients, recette, J'explore Internet, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🍲</text><text x="290" y="150" font-size="90" text-anchor="middle">📝</text><text x="110" y="300" font-size="90" text-anchor="middle">🖼️</text><text x="290" y="300" font-size="90" text-anchor="middle">🎤</text></svg>
+ghiceste:
+  intrebare: "Care e primul pas al proiectului?"
+  variante: "a) alegeți specialitatea · b) prezentați · c) ilustrați"
+  raspuns: |
+    **a) alegeți specialitatea.** Fără o alegere clară nu știi ce să cauți și ce să scrii.
+sectiuni:
+- id: etapes
+  titlu: "Les étapes du projet"
+  toc: Etapele
+  md: |
+    :::ordine Etapele proiectului
+    intrebare: Pune etapele în ordine.
+    - Choisir la spécialité || Alegeți o specialitate (franceză sau românească).
+    - Chercher des informations || Căutați ingredientele și originea; ingredientele se notează.
+    - Écrire le texte || Scrieți 5–6 propoziții, cu partitiv: *du fromage, de la farine*.
+    - Illustrer || Alegeți un desen sau o fotografie liberă.
+    - Présenter || Prezentați în fața clasei.
+    :::
+
+    **Ce intră în prezentare:** numele (*le nom*), **de unde vine** (*l'origine*), **ingrediente** (*les ingrédients*: *du fromage, de la farine, des œufs*), cum se face (*la préparation*), când se mănâncă.
+
+    :::ro Specialități românești
+    *Sarmalele* (foi de varză umplute cu carne și orez) sunt o specialitate tradițională românească; în franceză: *les choux farcis*.
+    :::
+
+    [[lab projet]]
+
+    [[mini]]
+- id: modele
+  titlu: "Un modèle"
+  toc: Un model
+  md: |
+    Un text-model scris de noi:
+
+    *Notre spécialité est le camembert, un fromage de Normandie. On le fait avec du lait de vache. Il a une croûte blanche et un goût fort. En France, on le mange avec du pain, de la salade et parfois du vin. Chez nous, en Roumanie, nous mangeons aussi beaucoup de fromage, par exemple avec de la polenta.*
+
+    :::rezolvat Exemplu rezolvat: ce ingrediente?
+    Din ce ingrediente se face o crêpe simplă: *farine, œufs, lait*. Cum scrii cu partitiv?
+    - Farine (fem.) → *de la farine*.
+    - Œufs (plural) → *des œufs*.
+    - Lait (masc.) → *du lait*.
+    - Răspuns: *On utilise **de la** farine, **des** œufs et **du** lait.*
+    :::
+
+    :::randul Rândul tău: partitivul
+    Completează: *Pour la salade, on utilise ___ huile.* (ulei, feminin)
+    raspuns: de l'
+    indiciu: *Huile* începe cu vocală.
+    rezolvare: *Pour la salade, on utilise **de l'**huile.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Etape: **alegeți → căutați → scrieți → ilustrați → prezentați**."
+- "Prezentarea are: **nume, origine, ingrediente, preparare**."
+- "Ingrediente cu **partitiv**: **du, de la, de l', des**."
+- "La text folosești **beaucoup de, un peu de**."
+- "Imaginile: **licență liberă**, cu sursa."
+greseli:
+- ["du farine", "*de la* farine"]
+- ["des lait", "*du* lait"]
+- ["fără sursă la imagine", "scrie autorul și licența"]
+glosar:
+- ["un ingrédient", "un ingredient"]
+- ["une recette", "o rețetă"]
+- ["une spécialité", "o specialitate"]
+- ["l'origine", "originea"]
+- ["la préparation", "prepararea"]
+- ["présenter", "a prezenta"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Projet de groupe”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["gouts-de-france.html", "Lecția anterioară: Je m'informe : Goûts de France"]
+- ["evaluation-1-delf-a2.html", "Lecția următoare: Évaluation 1 : entraînement au DELF A2"]
+intrebari:
+- {"id": "f1k-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas:", "o": ["alegeți specialitatea", "prezentați", "ilustrați", "scrieți textul"], "a": 0, "e": "Alegerea."}
+- {"id": "f1k-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "„Les ingrédients” sunt:", "o": ["ingredientele", "rețetele", "magazinele", "prețurile"], "a": 0, "e": "Ingrediente."}
+- {"id": "f1k-m3", "at": "modele", "sec": "modele", "t": "mcq", "q": "„___ farine” (fem.)", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la."}
+- {"id": "f1k-m4", "at": "modele", "sec": "modele", "t": "tf", "q": "Imaginile folosite trebuie să aibă o licență liberă.", "a": true, "e": "Cu sursa."}
+- {"id": "f1k-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["prezentați", "alegeți", "căutați", "ilustrați"], "a": 0, "e": "Présenter."}
+- {"id": "f1k-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ce intră în prezentare?", "o": ["nume, origine, ingrediente, preparare", "doar prețul", "doar numele", "doar o poză"], "a": 0, "e": "Complet."}
+- {"id": "f1k-3", "at": "final", "sec": "modele", "t": "mcq", "q": "„___ œufs” (plural)", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "Des."}
+- {"id": "f1k-4", "at": "final", "sec": "modele", "t": "match", "q": "Asociază.", "pairs": [["la farine", "de la farine"], ["le lait", "du lait"], ["l'huile", "de l'huile"], ["les œufs", "des œufs"]], "e": "Partitiv."}
+- {"id": "f1k-5", "at": "final", "sec": "modele", "t": "tf", "q": "„Les choux farcis” sunt sarmale (varză umplută).", "a": true, "e": "Choux farcis."}
+- {"id": "f1k-6", "at": "final", "sec": "modele", "t": "mcq", "q": "„Beaucoup de fromage” înseamnă:", "o": ["multă brânză", "puțină brânză", "nicio brânză", "prea puțină brânză"], "a": 0, "e": "Beaucoup."}
+- {"id": "f1k-7", "at": "final", "sec": "etapes", "t": "tf", "q": "Textul are 5–6 propoziții.", "a": true, "e": "Scurt."}
+- {"id": "f1k-8", "at": "final", "sec": "etapes", "t": "mcq", "q": "De unde cauți informații?", "o": ["Internet (J'explore Internet)", "nicăieri", "doar din memorie", "de la vecin"], "a": 0, "e": "Internet."}

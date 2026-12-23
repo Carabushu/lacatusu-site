@@ -1,0 +1,101 @@
+slug: gouts-de-france
+titlu: "Je m'informe : Goûts de France"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 10 din 11"
+intrebare: "De unde vin croissantul, baghetele și camembertul pe care îi știe toată lumea?"
+intro: "Rubrica *Je m'informe*: **gusturile Franței**: croissantul, baghetă, camembertul. Manualul spune povești frumoase; istoricii spun că unele sunt **legende**. Înveți ce se cere la test și ce se știe azi."
+durata: cam 20 de minute
+descriere: "Gusturile Franței, clasa a VII-a: le croissant, la baguette, le camembert, masa franceză la UNESCO, ce spune manualul și ce știu istoricii, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🥐</text><text x="290" y="150" font-size="90" text-anchor="middle">🥖</text><text x="110" y="300" font-size="90" text-anchor="middle">🧀</text><text x="290" y="300" font-size="90" text-anchor="middle">🇫🇷</text></svg>
+ghiceste:
+  intrebare: "Ce zici: croissantul a fost inventat la Viena în 1683?"
+  variante: "a) legendă, fără dovezi · b) adevărat, documentat · c) a apărut în Italia"
+  raspuns: |
+    **a) legendă, fără dovezi.** Povestea cu asediul Vienei circulă des, dar istoricii nu o susțin cu documente.
+sectiuni:
+- id: croissant
+  titlu: "Le croissant"
+  toc: Croissantul
+  md: |
+    **Ce cere testul (după manual).** Croissantul e legat de povești despre **Viena (1683)** și de **Marie-Antoinette**; **baghetă** are o poveste despre o lege din 1793 și despre Napoleon.
+
+    :::test
+    Manualul povestește cum a apărut croissantul (Viena, 1683, Marie-Antoinette) și baghetă (legea din 1793, Napoleon III, 40 cm și 300 g).
+    ---
+    Istoricii consideră poveștile cu **Viena 1683** și cu **Marie-Antoinette** legende, fără dovezi. Un patron austriac, **August Zang**, a deschis la Paris o *boulangerie viennoise* în **1838–1839**, iar croissantul cu foi (aluat „laminat”) apare abia la începutul secolului XX (în jurul lui 1905–1915).
+    :::
+
+    **Cuvinte:** *le croissant* (corn), *le beurre* (unt), *pâte feuilletée* (aluat cu foi).
+
+    [[lab gouts]]
+
+    [[mini]]
+- id: baguette
+  titlu: "La baguette et le camembert"
+  toc: Baghetă și camembert
+  md: |
+    **Baghetă.** *La baguette* e pâinea lungă, cu coajă crocantă. În 1993, un decret a stabilit ce poate purta numele *pain de tradition française*. În **2022**, **savoir-faire-ul baghetei** a fost inclus de UNESCO pe lista patrimoniului cultural imaterial.
+
+    :::test
+    Manualul dă date foarte precise despre baghetă (o lege din 1793 și o listă de dimensiuni), ca pe fapte sigure.
+    ---
+    Povestea cu o lege din 1793 nu e susținută de surse; originile sunt povești și legende. Faptele sigure: decretul despre pâinea tradițională din **1993** și intrarea baghetei pe lista **UNESCO în 2022**. O baghetă obișnuită are în jur de 65 cm și 250 g.
+    :::
+
+    **Camembertul.** *Le camembert* e o brânză din lapte de vacă, din **Normandia**, numită după un sat. Se spune că brânzăreasa **Marie Harel** a început să-l facă în jurul lui **1791**. Brânza are **AOC din 1983** și **AOP din 1992**.
+
+    **Masa franceză.** Masa festivă franceză (*le repas gastronomique des Français*) e pe lista UNESCO din **2010**.
+
+    :::rezolvat Exemplu rezolvat: de unde vine?
+    Din ce regiune e camembertul?
+    - Camembertul poartă numele unui sat.
+    - Satul e în Normandia.
+    - Răspuns: **Normandia**.
+    :::
+
+    :::randul Rândul tău: anul
+    În ce an a intrat baghetă pe lista UNESCO a patrimoniului imaterial?
+    raspuns: 2022
+    indiciu: Are legătură cu *savoir-faire-ul* brutarilor.
+    rezolvare: **2022**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Croissant**: legendele (Viena 1683, Marie-Antoinette) nu au dovezi; **croissantul cu foi**: ~1905–1915."
+- "**Baghetă**: decret **1993**, UNESCO **2022**."
+- "**Camembert**: Normandia, **Marie Harel**, AOC **1983**, AOP **1992**."
+- "**Masa franceză**: UNESCO **2010**."
+- "La test scrii ce cere manualul; **adevărul** îl știi din caseta „ce se știe azi”."
+greseli:
+- ["croissantul a fost inventat în 1683", "Povestea cu **1683** e **legendă**"]
+- ["baghetă UNESCO în 2010", "Baghetă: **2022**; masa franceză: **2010**"]
+- ["camembert din Elveția", "Camembert: **Normandia**"]
+glosar:
+- ["un croissant", "un corn franțuzesc"]
+- ["une baguette", "o baghetă"]
+- ["le camembert", "o brânză normandă"]
+- ["une légende", "o legendă"]
+- ["le beurre", "untul"]
+- ["le patrimoine", "patrimoniul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je m'informe : Goûts de France”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[UNESCO: savoir-faire artisanal și cultura baghetei](https://ich.unesco.org/en/RL/artisanal-know-how-and-culture-of-baguette-bread-01881) (2022)."
+- "[Marie Harel și camembertul](https://fr.wikipedia.org/wiki/Camembert_de_Normandie) (Wikipedia, AOC 1983, AOP 1992)."
+- "[August Zang și croissantul](https://fr.wikipedia.org/wiki/Croissant_(viennoiserie)) (Wikipedia): legenda Vienei și originea reală."
+linkuri_subsol:
+- ["lire-courses.html", "Lecția anterioară: Je lis et je comprends : les courses"]
+- ["projet-specialite.html", "Lecția următoare: Projet de groupe : une spécialité"]
+intrebari:
+- {"id": "f1j-m1", "at": "croissant", "sec": "croissant", "t": "mcq", "q": "Povestea croissantului din 1683 este:", "o": ["o legendă", "un fapt sigur", "o lege", "o rețetă"], "a": 0, "e": "Legendă."}
+- {"id": "f1j-m2", "at": "croissant", "sec": "croissant", "t": "mcq", "q": "Croissantul cu foi apare în:", "o": ["începutul secolului XX", "1683", "1500", "1999"], "a": 0, "e": "~1905–1915."}
+- {"id": "f1j-m3", "at": "baguette", "sec": "baguette", "t": "mcq", "q": "Baghetă intră pe lista UNESCO în:", "o": ["2022", "1993", "1683", "2010"], "a": 0, "e": "2022."}
+- {"id": "f1j-m4", "at": "baguette", "sec": "baguette", "t": "tf", "q": "Camembertul e din Normandia.", "a": true, "e": "Normandia."}
+- {"id": "f1j-1", "at": "final", "sec": "croissant", "t": "mcq", "q": "Cine a deschis la Paris o boulangerie viennoise?", "o": ["August Zang", "Marie Harel", "Napoleon", "Louis XIV"], "a": 0, "e": "Zang."}
+- {"id": "f1j-2", "at": "final", "sec": "baguette", "t": "mcq", "q": "Decretul despre pâinea tradițională e din:", "o": ["1993", "1793", "2022", "1683"], "a": 0, "e": "1993."}
+- {"id": "f1j-3", "at": "final", "sec": "baguette", "t": "mcq", "q": "Camembertul are AOP din:", "o": ["1992", "1993", "2022", "1683"], "a": 0, "e": "1992."}
+- {"id": "f1j-4", "at": "final", "sec": "baguette", "t": "tf", "q": "Marie Harel e legată de camembert.", "a": true, "e": "Brânzăreasa."}
+- {"id": "f1j-5", "at": "final", "sec": "baguette", "t": "match", "q": "Asociază.", "pairs": [["baghetă", "UNESCO 2022"], ["camembert", "AOP 1992"], ["masa franceză", "UNESCO 2010"], ["August Zang", "1838–1839"]], "e": "Date."}
+- {"id": "f1j-6", "at": "final", "sec": "croissant", "t": "tf", "q": "Marie-Antoinette a adus croissantul din Viena (fapt dovedit).", "a": false, "e": "Legendă."}
+- {"id": "f1j-7", "at": "final", "sec": "croissant", "t": "mcq", "q": "„Le beurre” este:", "o": ["untul", "laptele", "pâinea", "zahărul"], "a": 0, "e": "Beurre."}
+- {"id": "f1j-8", "at": "final", "sec": "baguette", "t": "tf", "q": "La test scrii ce cere manualul, chiar dacă știi că e legendă.", "a": true, "e": "Strategie."}

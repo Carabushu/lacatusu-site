@@ -1,0 +1,69 @@
+# Teste recapitulative, Limba franceză 7, Unitatea 1: On fait les courses. Prefix id: rfr1- (nu se schimbă).
+unitate: 1
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "rfr1-a01", "t": "mcq", "lectie": "au-supermarche", "sec": "liste", "q": "„Faire les courses” înseamnă:", "o": ["a face cumpărături", "a alerga", "a găti", "a învăța"], "a": 0, "e": "Les courses."}
+- {"id": "rfr1-a02", "t": "mcq", "lectie": "au-supermarche", "sec": "liste", "q": "„Un rayon” este:", "o": ["un raion", "o cursă", "un preț", "o pungă"], "a": 0, "e": "Rayon."}
+- {"id": "rfr1-a03", "t": "mcq", "lectie": "au-supermarche", "sec": "dialogue", "q": "„C'est parti !” înseamnă:", "o": ["Să mergem!", "E gata.", "Am plecat.", "E scump."], "a": 0, "e": "Să mergem."}
+- {"id": "rfr1-a04", "t": "mcq", "lectie": "echange-verbal", "sec": "etapes", "q": "Cum ceri politicos o baghetă?", "o": ["Je voudrais une baguette, s'il vous plaît.", "Donne baguette.", "Je baguette.", "Baguette ici."], "a": 0, "e": "Je voudrais."}
+- {"id": "rfr1-a05", "t": "mcq", "lectie": "echange-verbal", "sec": "etapes", "q": "„Et avec ceci ?” înseamnă:", "o": ["Și cu asta?", "Cu cine?", "Când?", "Unde?"], "a": 0, "e": "Et avec ceci."}
+- {"id": "rfr1-a06", "t": "mcq", "lectie": "echange-verbal", "sec": "dialogue", "q": "Cum întrebi cât datorezi?", "o": ["Je vous dois combien ?", "Vous désirez ?", "Ce sera tout ?", "Au revoir."], "a": 0, "e": "Je vous dois."}
+- {"id": "rfr1-a07", "t": "mcq", "lectie": "exprimer-quantite", "sec": "mesures", "q": "O sticlă de suc:", "o": ["une bouteille de jus", "un pot de jus", "une tranche de jus", "un paquet de jus"], "a": 0, "e": "Bouteille."}
+- {"id": "rfr1-a08", "t": "mcq", "lectie": "exprimer-quantite", "sec": "mesures", "q": "Un borcan de dulceață:", "o": ["un pot de confiture", "un verre de confiture", "une tasse de confiture", "un litre de confiture"], "a": 0, "e": "Pot."}
+- {"id": "rfr1-a09", "t": "mcq", "lectie": "exprimer-quantite", "sec": "mesures", "q": "„Un verre ___ eau.”", "o": ["d'", "de", "du", "des"], "a": 0, "e": "D'eau."}
+- {"id": "rfr1-a10", "t": "mcq", "lectie": "commerces-aliments", "sec": "commerces", "q": "Pâine se cumpără la:", "o": ["la boulangerie", "la boucherie", "la poissonnerie", "la crémerie"], "a": 0, "e": "Boulangerie."}
+- {"id": "rfr1-a11", "t": "mcq", "lectie": "commerces-aliments", "sec": "commerces", "q": "Mezeluri la:", "o": ["la charcuterie", "la crémerie", "la boulangerie", "la poissonnerie"], "a": 0, "e": "Charcuterie."}
+- {"id": "rfr1-a12", "t": "mcq", "lectie": "commerces-aliments", "sec": "aliments", "q": "Lapte și brânză la:", "o": ["la crémerie", "la boucherie", "la pâtisserie", "l'épicerie"], "a": 0, "e": "Crémerie."}
+- {"id": "rfr1-a13", "t": "mcq", "lectie": "legumes-fruits", "sec": "legumes", "q": "Cartoful se numește:", "o": ["la pomme de terre", "la pomme", "la poire", "la tomate"], "a": 0, "e": "Pomme de terre."}
+- {"id": "rfr1-a14", "t": "mcq", "lectie": "legumes-fruits", "sec": "legumes", "q": "Pluralul lui „chou”:", "o": ["choux", "chous", "choues", "choutes"], "a": 0, "e": "Choux."}
+- {"id": "rfr1-a15", "t": "mcq", "lectie": "legumes-fruits", "sec": "fruits", "q": "„Une fraise” este:", "o": ["o căpșună", "o cireașă", "o piersică", "o pară"], "a": 0, "e": "Fraise."}
+- {"id": "rfr1-a16", "t": "mcq", "lectie": "article-partitif", "sec": "formes", "q": "„___ lait” (masc.)", "o": ["du", "de la", "de l'", "des"], "a": 0, "e": "Du."}
+- {"id": "rfr1-a17", "t": "mcq", "lectie": "article-partitif", "sec": "formes", "q": "„___ eau”", "o": ["de l'", "du", "de la", "des"], "a": 0, "e": "De l'."}
+- {"id": "rfr1-a18", "t": "mcq", "lectie": "article-partitif", "sec": "negation", "q": "„Je ne bois pas ___ café.”", "o": ["de", "du", "de la", "des"], "a": 0, "e": "De."}
+- {"id": "rfr1-a19", "t": "mcq", "lectie": "adverbes-quantite", "sec": "adverbes", "q": "„Trop de sucre” înseamnă:", "o": ["prea mult zahăr", "puțin zahăr", "destul zahăr", "niciun zahăr"], "a": 0, "e": "Trop."}
+- {"id": "rfr1-a20", "t": "mcq", "lectie": "adverbes-quantite", "sec": "adverbes", "q": "„Beaucoup ___ fruits.”", "o": ["de", "du", "des", "le"], "a": 0, "e": "De."}
+- {"id": "rfr1-a21", "t": "mcq", "lectie": "verbe-devoir", "sec": "conjugaison", "q": "„Il ___ payer.”", "o": ["doit", "dois", "devons", "doivent"], "a": 0, "e": "Doit."}
+- {"id": "rfr1-a22", "t": "mcq", "lectie": "verbe-devoir", "sec": "conjugaison", "q": "„Vous ___ attendre.”", "o": ["devez", "devons", "doivent", "doit"], "a": 0, "e": "Devez."}
+- {"id": "rfr1-a23", "t": "mcq", "lectie": "lire-courses", "sec": "marche", "q": "Ce înseamnă „un panier”?", "o": ["un coș", "o casă", "un raion", "un preț"], "a": 0, "e": "Panier."}
+- {"id": "rfr1-a24", "t": "mcq", "lectie": "gouts-de-france", "sec": "baguette", "q": "Baghetă intră pe lista UNESCO în:", "o": ["2022", "1993", "1683", "2010"], "a": 0, "e": "2022."}
+- {"id": "rfr1-a25", "t": "mcq", "lectie": "projet-specialite", "sec": "etapes", "q": "Primul pas al proiectului:", "o": ["alegeți specialitatea", "prezentați", "ilustrați", "scrieți"], "a": 0, "e": "Alegerea."}
+- {"id": "rfr1-b01", "t": "tf", "lectie": "au-supermarche", "sec": "dialogue", "q": "În dialog, supermarketul e departe.", "a": false, "e": "Pas loin."}
+- {"id": "rfr1-b02", "t": "tf", "lectie": "au-supermarche", "sec": "liste", "q": "„Un chariot” este un cărucior.", "a": true, "e": "Chariot."}
+- {"id": "rfr1-b03", "t": "tf", "lectie": "echange-verbal", "sec": "etapes", "q": "Îți saluți vânzătorul cu „Bonjour”.", "a": true, "e": "Salut."}
+- {"id": "rfr1-b04", "t": "tf", "lectie": "echange-verbal", "sec": "dialogue", "q": "„De rien” înseamnă „cu plăcere”.", "a": true, "e": "De rien."}
+- {"id": "rfr1-b05", "t": "tf", "lectie": "exprimer-quantite", "sec": "mesures", "q": "După „un kilo” se folosește „du”.", "a": false, "e": "De."}
+- {"id": "rfr1-b06", "t": "tf", "lectie": "exprimer-quantite", "sec": "mesures", "q": "„5 pommes” are „de” între număr și produs.", "a": false, "e": "Fără de."}
+- {"id": "rfr1-b07", "t": "tf", "lectie": "commerces-aliments", "sec": "commerces", "q": "Peștele se vinde la poissonnerie.", "a": true, "e": "Poisson."}
+- {"id": "rfr1-b08", "t": "tf", "lectie": "commerces-aliments", "sec": "aliments", "q": "„Le boulanger” vinde carne.", "a": false, "e": "Pâine."}
+- {"id": "rfr1-b09", "t": "tf", "lectie": "legumes-fruits", "sec": "fruits", "q": "„La pomme de terre” este un fruct.", "a": false, "e": "Legumă."}
+- {"id": "rfr1-b10", "t": "tf", "lectie": "legumes-fruits", "sec": "legumes", "q": "Pluralul lui „chou” este „choux”.", "a": true, "e": "-x."}
+- {"id": "rfr1-b11", "t": "tf", "lectie": "article-partitif", "sec": "formes", "q": "Partitivul se folosește pentru lucruri nenumărate.", "a": true, "e": "Nenumărate."}
+- {"id": "rfr1-b12", "t": "tf", "lectie": "article-partitif", "sec": "negation", "q": "După „ne … pas” se spune „pas du pain”.", "a": false, "e": "Pas de pain."}
+- {"id": "rfr1-b13", "t": "tf", "lectie": "adverbes-quantite", "sec": "adverbes", "q": "„Peu de” înseamnă „mult”.", "a": false, "e": "Puțin."}
+- {"id": "rfr1-b14", "t": "tf", "lectie": "verbe-devoir", "sec": "conjugaison", "q": "„Je vous dois 8 €” înseamnă „vă datorez 8 €”.", "a": true, "e": "Datorie."}
+- {"id": "rfr1-b15", "t": "tf", "lectie": "lire-courses", "sec": "sans-caisse", "q": "Magazinul fără casă are casieri.", "a": false, "e": "Pas de caisse."}
+- {"id": "rfr1-b16", "t": "tf", "lectie": "gouts-de-france", "sec": "croissant", "q": "Povestea croissantului din 1683 e o legendă.", "a": true, "e": "Fără dovezi."}
+- {"id": "rfr1-b17", "t": "tf", "lectie": "projet-specialite", "sec": "modele", "q": "Imaginile din proiect trebuie să aibă licență liberă și sursa.", "a": true, "e": "Sursa."}
+- {"id": "rfr1-c01", "t": "fill", "lectie": "exprimer-quantite", "sec": "mesures", "q": "J'achète ___ kilo ___ pommes.", "a": ["un", "de"], "o": ["un", "de", "du", "des"], "e": "Un kilo de."}
+- {"id": "rfr1-c02", "t": "fill", "lectie": "article-partitif", "sec": "formes", "q": "Je mange ___ pain et je bois ___ eau.", "a": ["du", "de l'"], "o": ["du", "de l'", "de la", "des"], "e": "Du pain, de l'eau."}
+- {"id": "rfr1-c03", "t": "fill", "lectie": "article-partitif", "sec": "negation", "q": "Elle ne mange pas ___ viande et ne boit jamais ___ café.", "a": ["de", "de"], "o": ["de", "du", "de la", "des"], "e": "Pas de."}
+- {"id": "rfr1-c04", "t": "fill", "lectie": "adverbes-quantite", "sec": "adverbes", "q": "Il y a ___ de monde ; je ne trouve ___ de place.", "a": ["trop", "assez"], "o": ["trop", "assez", "peu", "beaucoup"], "e": "Trop de monde; assez de place."}
+- {"id": "rfr1-c05", "t": "fill", "lectie": "verbe-devoir", "sec": "conjugaison", "q": "Nous ___ partir et vous ___ attendre.", "a": ["devons", "devez"], "o": ["devons", "devez", "doivent", "doit"], "e": "Devoir."}
+- {"id": "rfr1-c06", "t": "fill", "lectie": "commerces-aliments", "sec": "commerces", "q": "On achète du pain à la ___ et de la viande à la ___.", "a": ["boulangerie", "boucherie"], "o": ["boulangerie", "boucherie", "crémerie", "poissonnerie"], "e": "Magazine."}
+- {"id": "rfr1-c07", "t": "fill", "lectie": "echange-verbal", "sec": "etapes", "q": "Je ___ une baguette, s'il vous plaît. Je vous ___ combien ?", "a": ["voudrais", "dois"], "o": ["voudrais", "dois", "doit", "veux"], "e": "Voudrais; dois."}
+- {"id": "rfr1-d01", "t": "match", "lectie": "commerces-aliments", "sec": "commerces", "q": "Produsul și magazinul.", "coloane": ["Produs", "Magazin"], "pairs": [["le pain", "la boulangerie"], ["la viande", "la boucherie"], ["le poisson", "la poissonnerie"], ["le lait", "la crémerie"]], "e": "Magazin."}
+- {"id": "rfr1-d02", "t": "match", "lectie": "exprimer-quantite", "sec": "mesures", "q": "Ambalajul și produsul.", "coloane": ["Cantitate", "Produs"], "pairs": [["une bouteille de", "jus"], ["un paquet de", "biscuits"], ["une tranche de", "jambon"], ["un pot de", "confiture"]], "e": "Cantități."}
+- {"id": "rfr1-d03", "t": "match", "lectie": "legumes-fruits", "sec": "legumes", "q": "Cuvântul și sensul.", "coloane": ["Cuvânt", "Sens"], "pairs": [["la carotte", "morcov"], ["la pomme de terre", "cartof"], ["l'oignon", "ceapă"], ["la fraise", "căpșună"]], "e": "Legume."}
+- {"id": "rfr1-d04", "t": "match", "lectie": "article-partitif", "sec": "formes", "q": "Cuvântul și partitivul.", "coloane": ["Cuvânt", "Partitiv"], "pairs": [["pain", "du"], ["viande", "de la"], ["eau", "de l'"], ["pâtes", "des"]], "e": "Partitiv."}
+- {"id": "rfr1-d05", "t": "match", "lectie": "verbe-devoir", "sec": "conjugaison", "q": "Pronumele și forma.", "coloane": ["Pronume", "Forma"], "pairs": [["je", "dois"], ["il", "doit"], ["nous", "devons"], ["ils", "doivent"]], "e": "Devoir."}
+- {"id": "rfr1-d06", "t": "match", "lectie": "adverbes-quantite", "sec": "adverbes", "q": "Adverbul și sensul.", "coloane": ["Adverb", "Sens"], "pairs": [["beaucoup de", "mult"], ["assez de", "destul"], ["trop de", "prea mult"], ["peu de", "puțin"]], "e": "Adverbe."}
+- {"id": "rfr1-d07", "t": "match", "lectie": "gouts-de-france", "sec": "baguette", "q": "Produsul și data.", "coloane": ["Produs", "Dată"], "pairs": [["baghetă UNESCO", "2022"], ["camembert AOP", "1992"], ["masa franceză UNESCO", "2010"]], "e": "Date."}
+- {"id": "rfr1-e01", "t": "mcq", "aplicatie": true, "lectie": "article-partitif", "sec": "negation", "q": "Ma sœur ne mange pas ___ viande. Care e forma corectă?", "e": "Pas de.", "o": ["de", "de la", "du", "des"], "a": 0}
+- {"id": "rfr1-e02", "t": "mcq", "aplicatie": true, "lectie": "exprimer-quantite", "sec": "mesures", "q": "Vrei o felie de șuncă. Ce ceri?", "e": "Tranche.", "o": ["une tranche de jambon", "un litre de jambon", "une bouteille de jambon", "un pot de jambon"], "a": 0}
+- {"id": "rfr1-e03", "t": "fill", "aplicatie": true, "lectie": "verbe-devoir", "sec": "exercices", "q": "Mes parents ___ aller au marché. Nous ___ acheter du lait.", "e": "Ils doivent; nous devons.", "a": ["doivent", "devons"], "o": ["doivent", "devons", "doit", "devez"]}
+- {"id": "rfr1-e04", "t": "mcq", "aplicatie": true, "lectie": "adverbes-quantite", "sec": "exercices", "q": "Il y a un seul gâteau pour toute la classe. Care e corectă?", "e": "Peu de.", "o": ["Il y a peu de gâteaux.", "Il y a trop de gâteaux.", "Il y a beaucoup de gâteau.", "Il y a assez gâteaux."], "a": 0}
+- {"id": "rfr1-e05", "t": "mcq", "aplicatie": true, "lectie": "commerces-aliments", "sec": "aliments", "q": "Cumperi un camembert. La ce magazin?", "e": "Lactate.", "o": ["à la crémerie", "à la boulangerie", "à la poissonnerie", "à la boucherie"], "a": 0}
+- {"id": "rfr1-e06", "t": "fill", "aplicatie": true, "lectie": "legumes-fruits", "sec": "fruits", "q": "Cartoful se numește la ___ de terre. Pluralul lui chou e des ___.", "e": "Pomme de terre; choux.", "a": ["pomme", "choux"], "o": ["pomme", "choux", "chous", "poire"]}
+- {"id": "rfr1-e07", "t": "mcq", "aplicatie": true, "lectie": "echange-verbal", "sec": "dialogue", "q": "Vânzătorul spune „Ça fait 8 €.” Ce răspunzi când pleci?", "e": "Încheiere.", "o": ["Merci. Au revoir.", "Vous désirez ?", "Et avec ceci ?", "Bonjour."], "a": 0}
+- {"id": "rfr1-e08", "t": "mcq", "aplicatie": true, "lectie": "lire-courses", "sec": "sans-caisse", "q": "În textul despre magazinul fără casă, cum se plătește?", "e": "Automat.", "o": ["automat", "la casier", "prin cec", "nu se plătește"], "a": 0}

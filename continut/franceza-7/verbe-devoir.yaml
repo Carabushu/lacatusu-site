@@ -1,0 +1,96 @@
+slug: verbe-devoir
+titlu: "Le présent du verbe « devoir »"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 8 din 11"
+intrebare: "Cum spui „trebuie să” și „datorez”, în aceeași formă a verbului?"
+intro: "Rubrica *Je découvre* (3): verbul **devoir** (a trebui / a datora) la prezent. *Je dois acheter du pain. Je vous dois combien ?* Aceeași formă, două sensuri."
+durata: cam 20 de minute
+descriere: "Verbul devoir la prezent în franceză, clasa a VII-a: je dois, tu dois, il doit, nous devons, vous devez, ils doivent, obligație și datorie, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📝</text><text x="290" y="150" font-size="90" text-anchor="middle">🛒</text><text x="110" y="300" font-size="90" text-anchor="middle">💶</text><text x="290" y="300" font-size="90" text-anchor="middle">⏰</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Trebuie să cumpărăm lapte”?"
+  variante: "a) Nous devons acheter du lait. · b) Nous devez acheter du lait. · c) Nous doivent acheter du lait."
+  raspuns: |
+    **a) Nous devons acheter du lait.** Cu *nous* verbul are terminația **-ons**: *devons*.
+sectiuni:
+- id: conjugaison
+  titlu: "La conjugaison"
+  toc: Conjugarea
+  md: |
+    | Pronume | devoir | Exemplu |
+    |---|---|---|
+    | je | **dois** | *Je dois faire les courses.* |
+    | tu | **dois** | *Tu dois choisir.* |
+    | il / elle / on | **doit** | *Elle doit payer.* |
+    | nous | **devons** | *Nous devons partir.* |
+    | vous | **devez** | *Vous devez attendre.* |
+    | ils / elles | **doivent** | *Ils doivent acheter du pain.* |
+
+    **Sensuri:** 1) **obligație**: *Je dois étudier.* (trebuie să); 2) **datorie**: *Je vous dois 8 €.* (vă datorez); 3) **probabil**: *Il doit être au supermarché.* (trebuie să fie, probabil).
+
+    După *devoir* verbul următor rămâne la **infinitiv**: *Nous devons **acheter***.
+
+    :::ordine Cuvinte în ordine: devoir + infinitiv
+    mod: cuvinte
+    limba: fr
+    - Nous / devons / acheter / du pain. || Devoir + infinitiv. || Trebuie să cumpărăm pâine.
+    - Vous / devez / payer / à la caisse. || Vous devez. || Trebuie să plătiți la casă.
+    - Ils / doivent / faire / les courses. || Ils doivent. || Ei trebuie să facă cumpărături.
+    :::
+
+    [[lab devoir]]
+
+    [[mini]]
+- id: exercices
+  titlu: "Exercices"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: conjugă
+    Completează: *Mes parents ___ aller au marché.*
+    - Subiectul *mes parents* = *ils*.
+    - Cu *ils* forma e *doivent*.
+    - Răspuns: *Mes parents **doivent** aller au marché.*
+    :::
+
+    :::randul Rândul tău: forma verbului
+    Completează: *Nous ___ acheter du lait.*
+    raspuns: devons
+    indiciu: *Nous* → terminația -ons.
+    rezolvare: *Nous **devons** acheter du lait.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**devoir**: **je dois, tu dois, il doit, nous devons, vous devez, ils doivent**."
+- "Sens: **obligație** (a trebui), **datorie** (a datora), **probabil**."
+- "După devoir: **infinitiv**: *Je dois partir*."
+- "**Je vous dois combien ?** = Cât vă datorez?"
+- "Atenție la **doit** (3 sg.) și **doivent** (3 pl.)."
+greseli:
+- ["il dois", "*il **doit***"]
+- ["nous doivent", "*nous **devons***"]
+- ["je dois acheté", "*je dois **acheter***"]
+glosar:
+- ["devoir", "a trebui; a datora"]
+- ["je dois", "trebuie / datorez"]
+- ["nous devons", "trebuie (noi)"]
+- ["vous devez", "trebuie (voi)"]
+- ["ils doivent", "trebuie (ei)"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je découvre : le verbe devoir”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["adverbes-quantite.html", "Lecția anterioară: Les adverbes de quantité"]
+- ["lire-courses.html", "Lecția următoare: Je lis et je comprends : les courses"]
+intrebari:
+- {"id": "f1h-m1", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Il ___ payer.”", "o": ["doit", "dois", "devons", "doivent"], "a": 0, "e": "Doit."}
+- {"id": "f1h-m2", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Vous ___ attendre.”", "o": ["devez", "devons", "doivent", "doit"], "a": 0, "e": "Devez."}
+- {"id": "f1h-m3", "at": "exercices", "sec": "exercices", "t": "mcq", "q": "„Ils ___ partir.”", "o": ["doivent", "doit", "devez", "devons"], "a": 0, "e": "Doivent."}
+- {"id": "f1h-m4", "at": "exercices", "sec": "exercices", "t": "tf", "q": "După „devoir” verbul rămâne la infinitiv.", "a": true, "e": "Infinitiv."}
+- {"id": "f1h-1", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Je ___ faire les courses.”", "o": ["dois", "doit", "devons", "devez"], "a": 0, "e": "Dois."}
+- {"id": "f1h-2", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Tu ___ choisir.”", "o": ["dois", "doit", "doivent", "devez"], "a": 0, "e": "Dois."}
+- {"id": "f1h-3", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Nous ___ acheter du lait.”", "o": ["devons", "devez", "doivent", "doit"], "a": 0, "e": "Devons."}
+- {"id": "f1h-4", "at": "final", "sec": "conjugaison", "t": "match", "q": "Asociază.", "pairs": [["je", "dois"], ["il", "doit"], ["nous", "devons"], ["ils", "doivent"]], "e": "Devoir."}
+- {"id": "f1h-5", "at": "final", "sec": "conjugaison", "t": "tf", "q": "„Je vous dois 8 €” înseamnă „vă datorez 8 €”.", "a": true, "e": "Datorie."}
+- {"id": "f1h-6", "at": "final", "sec": "exercices", "t": "mcq", "q": "„Elle ___ être au supermarché.” (probabil)", "o": ["doit", "dois", "devons", "devez"], "a": 0, "e": "Doit."}
+- {"id": "f1h-7", "at": "final", "sec": "exercices", "t": "mcq", "q": "Care e corectă?", "o": ["Il doit acheter du pain.", "Il doit acheté du pain.", "Il dois acheter du pain.", "Il doivent acheter du pain."], "a": 0, "e": "Infinitiv."}
+- {"id": "f1h-8", "at": "final", "sec": "conjugaison", "t": "tf", "q": "„Vous devons” e o formă corectă.", "a": false, "e": "Vous devez."}

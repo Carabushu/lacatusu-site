@@ -1,0 +1,93 @@
+slug: exprimer-quantite
+titlu: "Exprimer la quantité"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 3 din 11"
+intrebare: "Cum ceri „un litru de lapte”, „o cutie de ton” sau „o felie de șuncă”?"
+intro: "Rubrica *Je pratique* (2): **cantitățile** în franceză: măsuri (*un kilo de, un litre de, 500 g de*) și **ambalaje** (*une bouteille de, une boîte de, un pot de, un paquet de, une tranche de*). Regula: după cantitate vine **de**, fără articol."
+durata: cam 20 de minute
+descriere: "Cantități în franceză, clasa a VII-a: un kilo de, un litre de, une bouteille de, une boîte de, un pot de, un paquet de, une tranche de, une tasse de, un verre de, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">⚖️</text><text x="290" y="150" font-size="90" text-anchor="middle">🥛</text><text x="110" y="300" font-size="90" text-anchor="middle">🍯</text><text x="290" y="300" font-size="90" text-anchor="middle">🥫</text></svg>
+ghiceste:
+  intrebare: "Cum ceri o sticlă de suc?"
+  variante: "a) une bouteille de jus · b) une bouteille du jus · c) une bouteille des jus"
+  raspuns: |
+    **a) une bouteille de jus.** După o cantitate vine **de** (sau **d’** înaintea unei vocale), fără articol: *un verre d'eau*.
+sectiuni:
+- id: mesures
+  titlu: "Les quantités"
+  toc: Cantitățile
+  md: |
+    | Cantitatea | Exemplu | Română |
+    |---|---|---|
+    | număr + produs | *5 pommes* | 5 mere |
+    | greutate | *500 g de farine, un kilo de sucre* | 500 g de făină, un kilogram de zahăr |
+    | volum | *un litre de lait* | un litru de lapte |
+    | sticlă / cutie | *une bouteille de jus, une boîte de thon* | o sticlă de suc, o cutie de ton |
+    | felie | *une tranche de jambon* | o felie de șuncă |
+    | ceașcă / pahar | *une tasse de café, un verre d'eau* | o ceașcă de cafea, un pahar cu apă |
+    | borcan / pachet | *un pot de confiture, un paquet de biscuits* | un borcan de dulceață, un pachet de biscuiți |
+    | alte | *une barquette de fraises, un bouquet de fleurs* | un caserolă de căpșuni, un buchet de flori |
+
+    **Regula:** cantitate + **de** + produs, fără articol: *un kilo **de** sucre* (nu *du sucre*).
+
+    [[lab quantite]]
+
+    [[mini]]
+- id: liste
+  titlu: "Une liste de courses"
+  toc: Lista
+  md: |
+    :::rezolvat Exemplu rezolvat: completează cu cantitatea
+    Completează: *J'achète ___ de tomates.* (un kilogram)
+    - Pentru greutate folosești *un kilo*.
+    - După cantitate vine *de*: *un kilo **de** tomates*.
+    - Răspuns: *J'achète **un kilo** de tomates.*
+    :::
+
+    :::randul Rândul tău: cantitatea
+    Completează: *Je prends ___ de jambon.* (o felie)
+    raspuns: une tranche
+    indiciu: Pentru un produs tăiat subțire.
+    rezolvare: *Je prends **une tranche** de jambon.*
+    :::
+
+    **Pentru buffetul clasei:** *des sandwichs, deux bouteilles de jus, un kilo de pommes, un paquet de biscuits.*
+
+    [[mini]]
+pe_scurt:
+- "După o cantitate vine **de** (**d'**): **un kilo de sucre, un verre d'eau**."
+- "Măsuri: **un kilo, un litre, 500 g**."
+- "Ambalaje: **une bouteille, une boîte, un pot, un paquet, un sachet**."
+- "Altele: **une tranche de jambon, une tasse de café, une barquette de fraises**."
+- "Număr + produs: **5 pommes**; fără *de*."
+greseli:
+- ["un kilo du sucre", "*un kilo **de** sucre*"]
+- ["une bouteille des jus", "*une bouteille **de** jus*"]
+- ["un verre de eau", "*un verre **d'**eau*"]
+glosar:
+- ["une bouteille", "o sticlă"]
+- ["une boîte", "o cutie"]
+- ["un pot", "un borcan"]
+- ["un paquet", "un pachet"]
+- ["une tranche", "o felie"]
+- ["une tasse", "o ceașcă"]
+- ["un verre", "un pahar"]
+- ["une barquette", "o caserolă"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je pratique : Exprimer la quantité”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["echange-verbal.html", "Lecția anterioară: Engager un échange verbal"]
+- ["commerces-aliments.html", "Lecția următoare: Les commerces et les aliments"]
+intrebari:
+- {"id": "f1c-m1", "at": "mesures", "sec": "mesures", "t": "mcq", "q": "„Un litre ___ lait.”", "o": ["de", "du", "des", "le"], "a": 0, "e": "Un litre de lait."}
+- {"id": "f1c-m2", "at": "mesures", "sec": "mesures", "t": "mcq", "q": "„Un verre ___ eau.”", "o": ["d'", "de", "du", "des"], "a": 0, "e": "D'eau."}
+- {"id": "f1c-m3", "at": "liste", "sec": "liste", "t": "mcq", "q": "O felie de șuncă:", "o": ["une tranche de jambon", "un pot de jambon", "une tasse de jambon", "un litre de jambon"], "a": 0, "e": "Tranche."}
+- {"id": "f1c-m4", "at": "liste", "sec": "liste", "t": "tf", "q": "După „un kilo” se folosește „du”.", "a": false, "e": "De."}
+- {"id": "f1c-1", "at": "final", "sec": "mesures", "t": "mcq", "q": "Un borcan de dulceață:", "o": ["un pot de confiture", "une tasse de confiture", "un verre de confiture", "un litre de confiture"], "a": 0, "e": "Pot."}
+- {"id": "f1c-2", "at": "final", "sec": "mesures", "t": "mcq", "q": "O cutie de ton:", "o": ["une boîte de thon", "une tranche de thon", "un verre de thon", "un pot de thon"], "a": 0, "e": "Boîte."}
+- {"id": "f1c-3", "at": "final", "sec": "mesures", "t": "mcq", "q": "Un pachet de biscuiți:", "o": ["un paquet de biscuits", "une tasse de biscuits", "un verre de biscuits", "une bouteille de biscuits"], "a": 0, "e": "Paquet."}
+- {"id": "f1c-4", "at": "final", "sec": "mesures", "t": "mcq", "q": "O ceașcă de cafea:", "o": ["une tasse de café", "un pot de café", "un verre de café", "une boîte de café"], "a": 0, "e": "Tasse."}
+- {"id": "f1c-5", "at": "final", "sec": "mesures", "t": "match", "q": "Asociază.", "pairs": [["une bouteille de", "eau"], ["un paquet de", "biscuits"], ["une tranche de", "jambon"], ["un pot de", "confiture"]], "e": "Ambalaje."}
+- {"id": "f1c-6", "at": "final", "sec": "mesures", "t": "tf", "q": "„5 pommes” are „de” între număr și produs.", "a": false, "e": "Fără de."}
+- {"id": "f1c-7", "at": "final", "sec": "mesures", "t": "mcq", "q": "Un buchet de flori:", "o": ["un bouquet de fleurs", "un pot de fleurs", "une tranche de fleurs", "un litre de fleurs"], "a": 0, "e": "Bouquet."}
+- {"id": "f1c-8", "at": "final", "sec": "liste", "t": "mcq", "q": "„Une barquette de fraises” este:", "o": ["o caserolă de căpșuni", "o sticlă de suc", "un pahar de apă", "o ceașcă de ceai"], "a": 0, "e": "Barquette."}

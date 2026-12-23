@@ -1,0 +1,24 @@
+<div class="lab" id="lab-f1j">
+<h3>Laborator: gusturi</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f1j'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["un croissant", "un corn", ""], ["une baguette", "o baghetă", "UNESCO 2022."], ["le camembert", "brânza din Normandia", "AOP 1992."], ["le beurre", "untul", ""], ["une légende", "o legendă", ""], ["la Normandie", "Normandia", ""], ["le repas gastronomique", "masa franceză", "UNESCO 2010."], ["Vous désirez ?", "Ce doriți?", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Corn:", "o": ["un croissant", "une baguette", "un camembert", "un panier"], "a": 0, "e": "Croissant.", "spune": null}, {"q": "Brânză din Normandia:", "o": ["le camembert", "le croissant", "la baguette", "le beurre"], "a": 0, "e": "Camembert.", "spune": null}, {"q": "Baghetă UNESCO:", "o": ["2022", "1993", "1683", "2010"], "a": 0, "e": "2022.", "spune": null}, {"q": "Masa franceză UNESCO:", "o": ["2010", "2022", "1683", "1993"], "a": 0, "e": "2010.", "spune": null}, {"q": "„O legendă”:", "o": ["une légende", "un légume", "un lait", "une loi"], "a": 0, "e": "Légende.", "spune": null}, {"q": "Unt:", "o": ["le beurre", "le lait", "le pain", "le sucre"], "a": 0, "e": "Beurre.", "spune": null}, {"q": "Normandia:", "o": ["la Normandie", "la Bretagne", "l'Alsace", "la Provence"], "a": 0, "e": "Normandie.", "spune": null}, {"q": "Cine a deschis o boulangerie viennoise la Paris?", "o": ["August Zang", "Marie Harel", "Louis XIV", "Napoléon"], "a": 0, "e": "Zang.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
