@@ -449,8 +449,25 @@ def tests_page(M, T, lessons, mdir):
             f'<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de {esc(M["nume"].lower())}</a> · <a href="../index.html">Învață altfel</a></div></footer>\n'
             '<script>window.TESTE_UNITATE = ' + json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/') + ';</script>\n<script src="../teste.js"></script>\n</body>\n</html>\n'), n
 
+def verifica_randul():
+    """Orice lecție are „Rândul tău” (:::randul), în afară de cele din continut/fara-randul.yaml."""
+    scutite = yaml.safe_load((SRC / 'fara-randul.yaml').read_text()) or {}
+    lipsa, slugs = [], set()
+    for f in sorted(SRC.glob('*/*.yaml')):
+        if f.name == 'materie.yaml' or f.name.startswith('teste-'): continue
+        slugs.add(f.stem)
+        if f.stem not in scutite and ':::randul' not in f.read_text():
+            lipsa.append(f'{f.parent.name}/{f.stem}')
+    necunoscute = [s for s in scutite if s not in slugs]
+    if lipsa or necunoscute:
+        msg = ['EROARE: verificarea „Rândul tău”.']
+        if lipsa: msg.append('Lecții fără :::randul (adaugă-l, sau, doar dacă lecția n-are un singur răspuns scurt, pune slug-ul în continut/fara-randul.yaml cu motivul):\n  ' + '\n  '.join(lipsa))
+        if necunoscute: msg.append('Slug-uri din continut/fara-randul.yaml care nu există: ' + ', '.join(necunoscute))
+        sys.exit('\n'.join(msg))
+
 def main():
     import pagina_start
+    verifica_randul()
     pagina_start.build()  # pagina de start (index.html) din proiecte.yaml
     bank, ids, alltests, subjects = {}, set(), [], []
     for mdir in sorted(p for p in SRC.iterdir() if (p / 'materie.yaml').exists()):

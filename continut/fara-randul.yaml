@@ -1,0 +1,6 @@
+# Lecțiile care NU au „Rândul tău” (:::randul). Orice altă lecție fără el oprește build-ul.
+# Format: slug: motivul (scurt). Adaugă aici doar când lecția n-are un singur răspuns scurt
+# (subiect sensibil, text de citit, compunere) sau e scrisă cu cheia `html`.
+holocaustul: subiect sensibil, nu se potrivește o problemă cu răspuns scurt
+gustul: lecție veche, scrisă cu cheia html (model de referință)
+atomul: lecție veche, scrisă cu cheia html (model de referință)
