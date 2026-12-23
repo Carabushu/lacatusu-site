@@ -1,0 +1,91 @@
+slug: get-it-right-u2
+titlu: "Get it right: past continuous și past simple"
+eticheta: "Limba engleză · Unitatea 2 · Get it right"
+intrebare: "Ce greșeală fac des elevii la past continuous și past simple?"
+intro: "**Get it right!**: *past continuous* pentru **fundalul** din trecut (*was watching*), *past simple* pentru ce s-a întâmplat **într-un moment** (*the lights went out*). Atinge propozițiile corecte ca să le auzi."
+durata: cam 20 de minute
+descriere: "Greșeli frecvente cu past continuous și past simple în engleză, clasa a VII-a: acțiune de fundal și acțiune scurtă, when și while, exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă și o cruce"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M90 210l45 45 80-110" fill="none" stroke="#2a7d3a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 150l60 60M310 150l-60 60" stroke="#b4230a" stroke-width="22" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care e corectă?"
+  variante: "a) I watched TV when the lights went out. · b) I was watching TV when the lights went out."
+  raspuns: |
+    **b)** Privitul la TV era în desfășurare (fundal); întreruperea a venit apoi.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***I was watching TV when the lights went out.*** = **was watching** (fundal, în desfășurare) + **went** (moment scurt).
+    ***While we were dancing, the music stopped.*** = *while* + past continuous pentru acțiunea lungă.
+    ***She opened the door and saw a cat.*** = acțiuni scurte una după alta: **past simple**.
+    ***At nine o’clock we were having a party.*** = un moment precis: **past continuous**.
+    :::
+
+    Gândește-te la un film: *past continuous* e decorul care rulează, *past simple* e evenimentul care apare în decor.
+
+    [[lab fundal]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    Completează: *I ___ (watch) TV when the lights went out.*
+    - Privitul la TV era **în desfășurare**: fundalul.
+    - Lumina s-a stins **într-un moment**: past simple (*went out*).
+    - Pentru fundal: **past continuous**.
+    - Răspuns: ***was watching***.
+    :::
+
+    :::randul Rândul tău: completează
+    Completează: *We ___ (have) dinner when the doorbell rang.*
+    raspuns: were having
+    indiciu: Cina era în desfășurare; sonerie = moment scurt. Subiectul *we* cere *were*.
+    rezolvare: ***were having***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test completezi cu **past continuous** (*was / were + -ing*) acțiunea în desfășurare și cu **past simple** evenimentul scurt, de multe ori cu *when* sau *while*.
+    ---
+    *When* introduce de obicei evenimentul scurt, *while* acțiunea lungă. Ambele pot apărea în aceeași propoziție.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Past continuous** pentru acțiunea de **fundal**: *was / were + -ing*."
+- "**Past simple** pentru evenimentul **scurt**."
+- "*While* + acțiune lungă; *when* + eveniment scurt."
+- "Acțiuni scurte una după alta: **past simple**."
+greseli:
+- ["I watched TV when the lights went out.", "I **was watching** TV when the lights went out."]
+- ["They was playing.", "They **were** playing."]
+glosar:
+- ["past continuous", "was / were + -ing, acțiune în desfășurare"]
+- ["past simple", "acțiune încheiată, într-un moment"]
+- ["while", "pe când"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2 (rubrica Get it right). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
+intrebari:
+- {"id": "eq2-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "„I ___ TV when the lights went out.”", "o": ["was watching", "watched", "watch", "am watching"], "a": 0, "e": "Fundal: was watching."}
+- {"id": "eq2-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "„Suddenly, the lights ___ out.”", "o": ["went", "were going", "was going", "go"], "a": 0, "e": "Moment scurt: went."}
+- {"id": "eq2-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„While he ___, the phone rang.”", "o": ["was cooking", "cooked", "cooks", "cooking"], "a": 0, "e": "Acțiune lungă."}
+- {"id": "eq2-m4", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„She ___ a book when I called.”", "o": ["was reading", "read", "reads", "is reading"], "a": 0, "e": "Era în desfășurare."}
+- {"id": "eq2-m5", "at": "test", "sec": "test", "t": "tf", "q": "Past simple arată mereu o acțiune lungă.", "a": false, "e": "De obicei una scurtă."}
+- {"id": "eq2-m6", "at": "test", "sec": "test", "t": "mcq", "q": "Care e corectă?", "o": ["They were playing when it rained.", "They was playing when it rained.", "They play when it rained.", "They playing when it rained."], "a": 0, "e": "Were playing."}
+- {"id": "eq2-1", "at": "final", "sec": "regula", "t": "mcq", "q": "„At 9 o’clock we ___ a party.”", "o": ["were having", "had", "have", "was having"], "a": 0, "e": "Moment precis: were having."}
+- {"id": "eq2-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește.", "pairs": [["fundal", "was watching"], ["eveniment scurt", "went out"], ["pe când", "while"], ["când (scurt)", "when"]], "e": "Funcții."}
+- {"id": "eq2-3", "at": "final", "sec": "regula", "t": "tf", "q": "„They was playing.” e corectă.", "a": false, "e": "They were playing."}
+- {"id": "eq2-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„When I ___ the door, I saw a cat.”", "o": ["opened", "was opening", "open", "am opening"], "a": 0, "e": "Eveniment scurt."}
+- {"id": "eq2-5", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„We ___ at nine o’clock yesterday.”", "o": ["were dancing", "danced", "dance", "dancing"], "a": 0, "e": "Moment precis."}
+- {"id": "eq2-6", "at": "final", "sec": "test", "t": "mcq", "q": "„While we ___, the music stopped.”", "o": ["were dancing", "danced", "dance", "are dancing"], "a": 0, "e": "Acțiune lungă."}
+- {"id": "eq2-7", "at": "final", "sec": "test", "t": "tf", "q": "Past continuous = acțiune în desfășurare la un moment din trecut.", "a": true, "e": "Da."}
+- {"id": "eq2-8", "at": "final", "sec": "exercitii", "t": "mcq", "q": "Alege fundalul în „I was cooking when he called.”", "o": ["was cooking", "called", "he", "when"], "a": 0, "e": "Gătitul."}

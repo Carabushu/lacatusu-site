@@ -1,0 +1,21 @@
+<div class="lab" id="lab-get-it-right-u1">
+<h3>Laborator: have to / don’t have to</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: vezi propoziția corectă și de ce.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../engleza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-get-it-right-u1');
+const W = [["He has to tidy his room.", "Trebuie să-și facă ordine în cameră.", "după have to: forma de bază (tidy), nu tidied / tidying"], ["You don’t have to help me.", "Nu trebuie să mă ajuți.", "nu e obligatoriu = don’t have to, nu haven’t to"], ["She doesn’t have to cook today.", "Nu trebuie să gătească azi.", "la persoana a III-a: doesn’t have to"], ["Do we have to wear a uniform?", "Trebuie să purtăm uniformă?", "întrebare cu Do / Does + have to"], ["My brother has to do the washing up.", "Fratele meu trebuie să spele vasele.", "has to do, nu has to does"]];
+const Q0 = [{"q": "„He has to ___ his homework.”", "o": ["do", "does", "doing", "did"], "a": 0, "e": "Forma de bază: do.", "spune": "„He has to do his homework.”"}, {"q": "„You ___ help me. I can do it.”", "o": ["don’t have to", "haven’t to", "not have to", "don’t has to"], "a": 0, "e": "Don’t have to.", "spune": "„You don’t have to help me. I can do it.”"}, {"q": "„She ___ cook today.”", "o": ["doesn’t have to", "don’t have to", "haven’t to", "hasn’t to"], "a": 0, "e": "Doesn’t have to.", "spune": "„She doesn’t have to cook today.”"}, {"q": "„___ we have to wear a uniform?”", "o": ["Do", "Have", "Are", "Must"], "a": 0, "e": "Do.", "spune": "„Do we have to wear a uniform?”"}, {"q": "„I have to ___ early tomorrow.”", "o": ["get up", "getting up", "got up", "gets up"], "a": 0, "e": "Forma de bază.", "spune": "„I have to get up early tomorrow.”"}, {"q": "„He ___ vacuum the floor.”", "o": ["has to", "have to", "has to to", "haves to"], "a": 0, "e": "Has to.", "spune": "„He has to vacuum the floor.”"}];
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
+  EN.spune(w[0]); out.innerHTML = `<i>${EN.esc(w[0])}</i> = <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
+const Q = Q0.map(q => { const o = EN.amesteca(q.o.map((t, i) => [t, i === q.a])); return {q: q.q, o: o.map(x => x[0]), a: o.findIndex(x => x[1]), e: q.e, spune: q.spune}; });
+EN.moduri(lab, {joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: Math.min(10, Q.length)})});
+}
+</script>
