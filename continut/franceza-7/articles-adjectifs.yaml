@@ -1,0 +1,93 @@
+slug: articles-adjectifs
+titlu: "Je révise : les articles et l'adjectif qualificatif"
+eticheta: "Limba franceză · Mise en route · Lecția 8 din 11"
+intrebare: "Când pui „un”, când „le” și cum își schimbă adjectivul finalul la feminin?"
+intro: "*Je révise la grammaire*: **articolele** (*un, une, des / le, la, l', les*) și **adjectivul calificativ** (acord la feminin și plural)."
+durata: cam 20 de minute
+descriere: "Articolele și adjectivul calificativ în franceză, clasa a VII-a, recapitulare: un, une, des, le, la, les, feminin grande, italienne, gentille, belle, neuve, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📘</text><text x="290" y="150" font-size="90" text-anchor="middle">📗</text><text x="110" y="300" font-size="90" text-anchor="middle">🧩</text><text x="290" y="300" font-size="90" text-anchor="middle">✏️</text></svg>
+ghiceste:
+  intrebare: "Care e femininul lui „beau”?"
+  variante: "a) belle · b) beaue · c) bel"
+  raspuns: |
+    **a) belle.** *Un beau voyage* → *une belle histoire*.
+sectiuni:
+- id: articles
+  titlu: "Les articles"
+  toc: Articolele
+  md: |
+    | | masculin | feminin | plural |
+    |---|---|---|---|
+    | **nehotărât** (ceva nou) | **un** lit | **une** armoire | **des** livres |
+    | **hotărât** (ceva cunoscut) | **le** livre | **la** table | **les** cahiers |
+    | **cu vocală** | **l'**ordinateur | **l'**étagère | **les** étagères |
+
+    *Dans la chambre de Nicolas, il y a **un** lit, **une** armoire et **des** livres. Il prend **le** livre de français et **l'**ordinateur.*
+
+    [[lab articles]]
+
+    [[mini]]
+- id: adjectifs
+  titlu: "L'adjectif qualificatif"
+  toc: Adjectivul
+  md: |
+    | Masculin | Feminin | Regula |
+    |---|---|---|
+    | un **grand** parc | une **grande** ville | + **e** |
+    | un film **italien** | une pizza **italienne** | -ien → -ienne |
+    | un garçon **gentil** | une fille **gentille** | -il → -ille |
+    | un **beau** voyage | une **belle** histoire | beau → belle |
+    | un vélo **neuf** | une voiture **neuve** | -f → -ve |
+    | un enfant **timide** | une fille **timide** | se termină deja în -e |
+
+    :::rezolvat Exemplu rezolvat: feminin
+    *un film italien → une pizza ___*
+    - Terminația *-ien* → *-ienne*.
+    - *Pizza* e feminin.
+    - Răspuns: *une pizza **italienne***.
+    :::
+
+    :::randul Rândul tău: feminin
+    *un vélo neuf → une voiture ___*
+    raspuns: neuve
+    indiciu: *-f* devine *-ve*.
+    rezolvare: *une voiture **neuve***.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**un / une / des** (nou); **le / la / l' / les** (cunoscut)."
+- "Feminin: **+ e** (*grande*), **-ienne**, **-ille**, **belle**, **neuve**."
+- "Adjectivul se acordă cu substantivul."
+- "Adjectivele în **-e** nu se schimbă (**timide**)."
+- "**L'** înaintea vocalei."
+greseli:
+- ["une beau histoire", "*une **belle** histoire*"]
+- ["une pizza italien", "*une pizza **italienne***"]
+- ["le étagère", "***l'**étagère*"]
+glosar:
+- ["un article", "un articol"]
+- ["un adjectif", "un adjectiv"]
+- ["le féminin", "femininul"]
+- ["le pluriel", "pluralul"]
+- ["beau / belle", "frumos / frumoasă"]
+- ["neuf / neuve", "nou / nouă"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je révise la grammaire : Les articles et l'adjectif qualificatif. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["meteo.html", "Lecția anterioară: Je révise : la météo"]
+- ["possessifs-demonstratifs.html", "Lecția următoare: Je révise : adjectifs possessifs et démonstratifs"]
+intrebari:
+- {"id": "f0h-m1", "at": "articles", "sec": "articles", "t": "mcq", "q": "„___ lit” (ceva nou, masculin)", "o": ["un", "une", "des", "les"], "a": 0, "e": "Un lit."}
+- {"id": "f0h-m2", "at": "articles", "sec": "articles", "t": "mcq", "q": "„___ étagère” (cunoscută)", "o": ["L'", "Le", "La", "Les"], "a": 0, "e": "L'."}
+- {"id": "f0h-m3", "at": "adjectifs", "sec": "adjectifs", "t": "mcq", "q": "Femininul lui „grand”:", "o": ["grande", "grand", "grandie", "grandée"], "a": 0, "e": "Grande."}
+- {"id": "f0h-m4", "at": "adjectifs", "sec": "adjectifs", "t": "tf", "q": "„Timide” are aceeași formă la feminin.", "a": true, "e": "Timide."}
+- {"id": "f0h-1", "at": "final", "sec": "articles", "t": "mcq", "q": "„___ armoires” (ceva cunoscut)", "o": ["Les", "Des", "La", "L'"], "a": 0, "e": "Les."}
+- {"id": "f0h-2", "at": "final", "sec": "articles", "t": "mcq", "q": "„___ livres” (ceva nou, plural)", "o": ["des", "les", "un", "une"], "a": 0, "e": "Des."}
+- {"id": "f0h-3", "at": "final", "sec": "articles", "t": "match", "q": "Asociază.", "pairs": [["un", "masculin nou"], ["une", "feminin nou"], ["des", "plural nou"], ["les", "plural cunoscut"]], "e": "Articole."}
+- {"id": "f0h-4", "at": "final", "sec": "articles", "t": "tf", "q": "„Le étagère” e corect.", "a": false, "e": "L'étagère."}
+- {"id": "f0h-5", "at": "final", "sec": "adjectifs", "t": "mcq", "q": "Femininul lui „gentil”:", "o": ["gentille", "gentile", "gentil", "gentilee"], "a": 0, "e": "Gentille."}
+- {"id": "f0h-6", "at": "final", "sec": "adjectifs", "t": "mcq", "q": "Femininul lui „italien”:", "o": ["italienne", "italiene", "italien", "italieinne"], "a": 0, "e": "Italienne."}
+- {"id": "f0h-7", "at": "final", "sec": "adjectifs", "t": "mcq", "q": "Femininul lui „neuf”:", "o": ["neuve", "neufe", "neuf", "neuvée"], "a": 0, "e": "Neuve."}
+- {"id": "f0h-8", "at": "final", "sec": "adjectifs", "t": "tf", "q": "„Beau” devine „belle” la feminin.", "a": true, "e": "Belle."}
