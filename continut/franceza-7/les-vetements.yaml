@@ -77,6 +77,13 @@ sectiuni:
     - „*Le débardeur a des manches longues.*” → **Faux**: maieul nu are mâneci deloc.
     :::
 
+    :::randul Rândul tău: la plajă
+    Completează: *Je vais à la plage : je mets mon ___ de bain.*
+    raspuns: maillot
+    indiciu: Hainele de înot au un nume cu *maillot*.
+    rezolvare: *Je mets mon **maillot** de bain.*
+    :::
+
     :::ro Haine cu nume franțuzești
     Multe haine își au numele românesc din franceză (după DEX): **taior** vine din *tailleur*, **mantou** din *manteau*, **salopetă** din *salopette*. Când le auzi, recunoști imediat cuvântul francez.
     :::

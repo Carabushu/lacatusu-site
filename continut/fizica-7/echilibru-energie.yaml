@@ -81,6 +81,20 @@ sectiuni:
     - Corpurile au **tendința să ajungă de la sine** în poziția cu **energie potențială minimă**, adică în echilibru stabil.
     :::
 
+    :::rezolvat Exemplu rezolvat: energia unui copil pe leagăn
+    Un copil de **40 kg** este ridicat cu **0,5 m** față de poziția cea mai joasă a leagănului (acolo alegem Ep = 0). Ce energie potențială gravitațională are? (g = 10 N/kg)
+    - Formula: Ep = m · g · h.
+    - Ep = 40 · 10 · 0,5 = **200 J**.
+    - Lăsat liber, leagănul revine spre poziția cea mai joasă, unde Ep e minimă: echilibrul stabil.
+    :::
+
+    :::randul Rândul tău: Ep a unei bile
+    O bilă de **0,2 kg** este ridicată cu **1,5 m** față de fundul castronului (acolo Ep = 0). Ce energie potențială are? (g = 10 N/kg)
+    raspuns: 3 | J
+    indiciu: Ep = m · g · h.
+    rezolvare: Ep = 0,2 · 10 · 1,5 = **3 J**.
+    :::
+
     [[lab ep]]
 
     De aceea apa curge la vale, o bilă se oprește în cea mai joasă groapă, iar un pendul se oprește întotdeauna jos.

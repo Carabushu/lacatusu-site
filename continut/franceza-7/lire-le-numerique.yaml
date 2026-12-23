@@ -57,6 +57,13 @@ sectiuni:
     - *On trouve plus d'informations sur son site.* → **Vrai**: *paxo.fr*.
     :::
 
+    :::randul Rândul tău: câți ani are Gabriel?
+    Citește Textul A. Câți ani are Gabriel Rochet?
+    raspuns: 15 | ani
+    indiciu: Caută numeralul scris cu litere: *quinze*.
+    rezolvare: Textul spune *un collégien français de quinze ans*: **15 ani**.
+    :::
+
     [[mini]]
 - id: texte-b
   titlu: "Texte B : le mémo du collégien connecté"

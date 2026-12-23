@@ -80,6 +80,13 @@ sectiuni:
     - Arăți că știi să **ai grijă**: *Mais je fais attention : je n'y passe pas plus d'une heure par jour.*
     :::
 
+    :::randul Rândul tău: completează
+    Completează cu un cuvânt: *Je communique avec mes copains par ___.* (mesaje scrise)
+    raspuns: textos / SMS / des textos
+    indiciu: Cuvântul e în lista „Les mots du portable”.
+    rezolvare: *Je communique avec mes copains par **textos**.*
+    :::
+
     :::ro Și copiii din România
     Un sondaj al organizației **Salvați Copiii** (2023, copii de 8–17 ani) a arătat că **77%** petrec **cel puțin 3 ore pe zi** pe internet. Părinții adolescenților au spus că **Instagram** și **WhatsApp** sunt folosite de **86%** dintre ei.
     :::

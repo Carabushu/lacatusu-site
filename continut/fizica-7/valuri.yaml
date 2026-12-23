@@ -77,6 +77,13 @@ sectiuni:
     - Aproape de țărm, la d = 10 m: v = √100 = 10 m/s = 36 km/h: tot mai încet, pe măsură ce apa devine mai puțin adâncă.
     :::
 
+    :::randul Rândul tău: viteza undei
+    Într-un ocean cu adâncimea de **1 000 m**, cât este viteza unei unde lungi? (g = 10 N/kg)
+    raspuns: 100 | m/s
+    indiciu: v = √(g · d).
+    rezolvare: v = √(10 · 1 000) = √10 000 = **100 m/s**.
+    :::
+
     :::sci Ce știe știința azi
     Manualul spune că amplitudinea tsunamiului poate atinge „câteva sute de metri”. Valurile tsunami reale ating de obicei **zeci de metri** pe țărm (în 2004, valuri de până la circa 30 m, cu înălțime maximă de urcare pe uscat de 51 m). Valuri de sute de metri apar doar în cazuri foarte rare, când o alunecare uriașă de teren cade într-un golf. Tsunamiul din **26 decembrie 2004**, din Oceanul Indian, a urmat unui cutremur de magnitudine aproximativ 9,1–9,3 și a omorât peste **220 000** de oameni din 14 țări.
     :::
