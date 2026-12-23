@@ -1,0 +1,135 @@
+slug: modurile-timpurile
+titlu: "Modurile și timpurile verbului"
+eticheta: "Limba română · Unitatea 2 · Lecția 10 din 15"
+intrebare: "De ce „Vino!”, „Aș veni” și „Vin” spun același lucru despre venire, dar sună atât de diferit?"
+intro: "Verbul nu spune doar **ce** se face, ci și **cum privește** vorbitorul acțiunea: ca sigură, ca ordin, ca dorință sau ca ceva care depinde de o condiție. Aceasta este **modul**. Înveți **cele patru moduri personale**, **timpurile** lor și cum le recunoști în text."
+durata: cam 35 de minute
+descriere: "Modurile și timpurile verbului în clasa a VII-a: indicativ (prezent, imperfect, perfect compus, perfect simplu, mai-mult-ca-perfect, viitor standard, viitor anterior, viitor în trecut), imperativ, conjunctiv, condițional-optativ."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru butoane colorate pe un panou, fiecare cu un simbol diferit">
+  <rect x="50" y="80" width="300" height="240" rx="24" fill="#fff"/>
+  <circle cx="125" cy="155" r="42" fill="#1e6b3a"/><path d="M105 155 l14 14 l24 -28" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="275" cy="155" r="42" fill="#ffd166"/><rect x="266" y="128" width="18" height="40" rx="4" fill="#10131a"/><circle cx="275" cy="182" r="7" fill="#10131a"/>
+  <circle cx="125" cy="245" r="42" fill="#ffd166"/><path d="M105 245 H145 M125 225 V265" stroke="#10131a" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="275" cy="245" r="42" fill="#1e6b3a"/><path d="M255 232 Q275 215 295 232 Q295 252 275 262" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/><circle cx="275" cy="278" r="5" fill="#fff"/></svg>
+ghiceste:
+  intrebare: "Care este modul verbului din „Vreau să plec acasă”, la „să plec”?"
+  variante: "a) indicativ · b) imperativ · c) conjunctiv"
+  raspuns: |
+    **c)** „**Să plec**” are marca **să**: modul **conjunctiv**. Arată o acțiune posibilă, realizabilă.
+sectiuni:
+- id: moduri
+  titlu: "Cele patru moduri"
+  toc: Moduri
+  md: |
+    **Modul** este forma pe care o ia verbul pentru a arăta cum consideră vorbitorul acțiunea. Verbele la un mod își schimbă forma după **persoană** și **număr** și au funcția de **predicat**. Cele patru moduri:
+
+    :::cards
+    **Indicativ** acțiune **sigură, reală**: *Ei au plecat în excursie.*
+    **Imperativ** **ordin**, îndemn, sfat, rugăminte: *Plecați mai repede!*
+    **Conjunctiv** acțiune **posibilă**, realizabilă: *Vreau să plec acasă.*
+    **Condițional‑optativ** acțiune **posibilă sau dorită**, care depinde de o condiție: *Aș pleca la munte.*
+    :::
+
+    [[mini]]
+- id: indicativ
+  titlu: "Indicativul și timpurile lui"
+  toc: Indicativ
+  md: |
+    **Indicativul** este singurul mod care are forme pentru **toate timpurile**: prezent, trecut și viitor.
+
+    | Timp | Ce arată | Exemplu |
+    |---|---|---|
+    | **prezent** | acțiunea din momentul vorbirii; și adevăruri generale în proverbe | *cântă*, *Leneșul mai mult aleargă.* |
+    | **imperfect** | acțiune trecută, în desfășurare, paralelă cu alta (sufixe **-a-**, **-ea-**) | *cântam*, *părea* |
+    | **perfect compus** | acțiune trecută, terminată (**a avea** + participiu) | *am cântat* |
+    | **perfect simplu** | acțiune trecută terminată, în povestire (azi doar regional) | *cântai*, *cântară* |
+    | **mai‑mult‑ca‑perfect** | trecut terminat **înaintea altui trecut** (sufixul **-se-**) | *cântasem*, *veniserăm* |
+    | **viitor standard** | acțiune după momentul vorbirii (a vrea + infinitiv; oral: *o să cânte*, *am să cânt*) | *voi cânta* |
+    | **viitor anterior** | acțiune viitoare terminată înaintea altei acțiuni viitoare (a vrea + a fi + participiu) | *va fi venit* |
+    | **viitor în trecut** | acțiune viitoare, față de un moment din trecut (imperfectul lui a avea + conjunctiv) | *aveam să înțeleg* |
+
+    Prezentul are sufixe diferite după conjugare (*lucrez, povestesc, hotărăsc*). La perfectul compus, în unele regiuni, apar forme ca *o venit*, *or venit*.
+
+    :::rezolvat Exemplu rezolvat: mod și timp
+    Ce mod și ce timp are verbul „am plecat”?
+    - Acțiunea e **sigură**, deci modul este **indicativ**.
+    - Forma are **am** (a avea) + participiul **plecat**.
+    - Arată o acțiune trecută și terminată: **perfect compus**.
+    :::
+
+    :::randul Rândul tău: ce timp este?
+    „Noi cântam în cor.” Ce timp al indicativului are „cântam”?
+    raspuns: imperfect / imperfectul
+    indiciu: Are sufixul „-a-” și arată o acțiune trecută în desfășurare.
+    rezolvare: „cântam” are sufixul **-a-** și arată o acțiune trecută care se desfășura: **imperfect**.
+    :::
+
+    [[mini]]
+- id: imperativ
+  titlu: "Imperativul"
+  toc: Imperativ
+  md: |
+    **Imperativul** nu are **timpuri**, ci forme doar pentru **persoana a II‑a**, singular și plural. Are formă **afirmativă** (*Vino! Veniți!*) și **negativă**: la singular, **nu** + **infinitiv** (*Nu veni!*); la plural, **nu** + imperativul afirmativ (*Nu veniți!*). Verbul *a fi* are la singular *fii* (*Fii vesel!*) și *nu fi* (*Nu fi trist!*).
+
+    [[mini]]
+- id: conjunctiv-conditional
+  titlu: "Conjunctivul și condițional‑optativul"
+  toc: Conjunctiv
+  md: |
+    **Conjunctivul** are marca **să** și **două timpuri**:
+
+    :::cards
+    **Prezent** **să** + forme ca la indicativ prezent (dar *să vină* la pers. a III‑a): *să vin, să vii, să vină…*
+    **Perfect** **să** + **a fi** + participiu, aceeași formă la toate persoanele: *să fi venit*.
+    :::
+
+    **Condițional‑optativul** are tot **două timpuri**:
+
+    :::cards
+    **Prezent** **a avea** (auxiliar) + **infinitiv**: *aș veni*.
+    **Perfect** **a avea** + **a fi** + **participiu**: *aș fi venit*.
+    :::
+
+    [[lab moduri]]
+
+    [[mini]]
+pe_scurt:
+- "**Modul** arată cum privește vorbitorul acțiunea; cele patru moduri personale: **indicativ**, **imperativ**, **conjunctiv**, **condițional‑optativ**."
+- "**Indicativul** are toate timpurile: **prezent**, **trecut** (imperfect, perfect compus, perfect simplu, mai‑mult‑ca‑perfect) și **viitor** (standard, anterior, în trecut)."
+- "**Imperativul**: doar persoana a II‑a (*vino, veniți*); negativ: *nu veni, nu veniți*."
+- "**Conjunctivul**: marca **să**; **prezent** (*să vin*) și **perfect** (*să fi venit*)."
+- "**Condițional‑optativul**: **prezent** (*aș veni*) și **perfect** (*aș fi venit*)."
+- "Verbele la mod au **persoană** și **număr** și sunt **predicat**."
+greseli:
+- ["Imperativul are și persoana I.", "Are forme doar pentru **persoana a II‑a**."]
+- ["„Nu veni!” este imperativ negativ cu verbul la imperativ.", "La singular, negativul folosește **nu + infinitiv**."]
+- ["Condițional‑optativul nu are timpuri.", "Are **prezent** și **perfect**."]
+- ["„Cântam” este perfect compus.", "Este **imperfect**: nu are auxiliar."]
+glosar:
+- [mod, "forma pe care o ia verbul ca să arate cum privește vorbitorul acțiunea"]
+- [indicativ, "modul acțiunii sigure, reale"]
+- [imperativ, "modul ordinului, îndemnului, sfatului"]
+- [conjunctiv, "modul acțiunii posibile, cu marca „să”"]
+- [condițional‑optativ, "modul acțiunii posibile sau dorite, care depinde de o condiție"]
+- [timp, "categoria care arată când are loc acțiunea"]
+- [perfect compus, "timp trecut format din „a avea” + participiu"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 10 (Modurile, Indicativul, Imperativul, Conjunctivul, Condițional‑optativul)."
+linkuri_subsol:
+- [verbul.html, "Lecția anterioară: Verbul. Tipuri de verbe"]
+- [infinitiv-participiu.html, "Lecția următoare: Infinitivul și participiul"]
+intrebari:
+- {id: "ro2j-m1", at: moduri, sec: moduri, t: mcq, q: "Care mod arată un ordin sau un sfat?", o: ["imperativul", "indicativul", "conjunctivul", "condițional‑optativul"], a: 0, e: "Imperativul: ordin, îndemn, rugăminte."}
+- {id: "ro2j-m2", at: moduri, sec: moduri, t: tf, q: "Condițional‑optativul arată o acțiune sigură, reală.", a: false, e: "Arată o acțiune posibilă sau dorită, care depinde de o condiție."}
+- {id: "ro2j-m3", at: indicativ, sec: indicativ, t: mcq, q: "„Am cântat” este la:", o: ["perfect compus", "imperfect", "viitor", "perfect simplu"], a: 0, e: "A avea + participiu."}
+- {id: "ro2j-m4", at: indicativ, sec: indicativ, t: mcq, q: "Care timp arată o acțiune terminată înaintea altei acțiuni trecute?", o: ["mai‑mult‑ca‑perfect", "prezent", "imperfect", "viitor standard"], a: 0, e: "Ex.: cântasem."}
+- {id: "ro2j-m5", at: imperativ, sec: imperativ, t: tf, q: "Imperativul are forme doar pentru persoana a II‑a.", a: true, e: "Singular și plural."}
+- {id: "ro2j-m6", at: conjunctiv-conditional, sec: conjunctiv-conditional, t: mcq, q: "Care este marca modului conjunctiv?", o: ["conjuncția „să”", "auxiliarul „aș”", "sufixul -ând", "prepoziția „de”"], a: 0, e: "Să vin, să faci…"}
+- {id: "ro2j-1", at: final, sec: moduri, t: match, q: "Potrivește exemplul cu modul.", pairs: [["Ei au plecat în excursie.", "indicativ"], ["Plecați mai repede!", "imperativ"], ["Vreau să plec.", "conjunctiv"], ["Aș pleca la munte.", "condițional‑optativ"]], e: "Fiecare mod are un sens."}
+- {id: "ro2j-2", at: final, sec: indicativ, t: mcq, q: "„Voi fi venit” este:", o: ["viitor anterior", "viitor standard", "perfect compus", "conjunctiv perfect"], a: 0, e: "A vrea + a fi + participiu."}
+- {id: "ro2j-3", at: final, sec: indicativ, t: tf, q: "Perfectul simplu se folosește azi doar regional, în vorbire.", a: true, e: "Oltenia, Banat, Crișana."}
+- {id: "ro2j-4", at: final, sec: imperativ, t: mcq, q: "Forma negativă a imperativului la persoana a II‑a singular este:", o: ["nu + infinitiv", "nu + imperativ", "nu + participiu", "nu + gerunziu"], a: 0, e: "Nu veni!"}
+- {id: "ro2j-5", at: final, sec: conjunctiv-conditional, t: mcq, q: "„Să fi venit” este:", o: ["conjunctiv perfect", "conjunctiv prezent", "condițional perfect", "viitor anterior"], a: 0, e: "Să + a fi + participiu."}
+- {id: "ro2j-6", at: final, sec: conjunctiv-conditional, t: fill, q: "„Aș veni” este la modul ___, timpul ___.", a: [condițional‑optativ, prezent], o: [condițional‑optativ, prezent, conjunctiv, perfect], e: "A avea + infinitiv."}
+- {id: "ro2j-7", at: final, sec: indicativ, t: mcq, q: "Care este singurul mod cu forme pentru toate timpurile?", o: ["indicativul", "imperativul", "conjunctivul", "condițional‑optativul"], a: 0, e: "Prezent, trecut, viitor."}

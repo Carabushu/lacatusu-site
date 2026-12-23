@@ -1,0 +1,119 @@
+slug: societatea-sil
+titlu: "Noi pagini – alte idei: societatea secretă SIL"
+eticheta: "Limba română · Unitatea 2 · Lecția 6 din 15"
+intrebare: "Ce faci dacă lumea e strâmbă și tu ești doar un copil, dar vrei s-o îndrepți?"
+intro: "După un preot care schimbă un sat, cunoști niște copii care vor să schimbe lumea, dar nu știu de unde să înceapă. Fragmentul din romanul **Inocenții** de Ioana Pârvulescu îți arată o **societate secretă**, **scopurile** și **virtuțile** ei, un **narator‑personaj** și un sfat de care îți aduci aminte."
+durata: cam 20 de minute
+descriere: "Text auxiliar din romanul Inocenții de Ioana Pârvulescu, clasa a VII-a: societatea secretă SIL, scopuri și virtuți, naratorul‑personaj, mama‑mare ca model, morala „începe cu tine”."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Cinci carnețele colorate legate de un cerc, cu un glob pământesc în mijloc">
+  <circle cx="200" cy="200" r="70" fill="#fff"/><path d="M130 200 H270 M200 130 V270" stroke="#1e6b3a" stroke-width="5"/><ellipse cx="200" cy="200" rx="34" ry="70" fill="none" stroke="#1e6b3a" stroke-width="5"/>
+  <g fill="#ffd166"><rect x="50" y="50" width="56" height="72" rx="6"/><rect x="294" y="50" width="56" height="72" rx="6"/><rect x="50" y="278" width="56" height="72" rx="6"/><rect x="294" y="278" width="56" height="72" rx="6"/><rect x="172" y="300" width="56" height="72" rx="6"/></g>
+  <g stroke="#fff" stroke-width="4" stroke-dasharray="8 8"><path d="M106 110 L150 160"/><path d="M294 110 L250 160"/><path d="M106 290 L150 240"/><path d="M294 290 L250 240"/><path d="M200 300 V270"/></g></svg>
+ghiceste:
+  intrebare: "Cum cred copiii din SIL că ar trebui să înceapă „îndreptarea lumii”?"
+  variante: "a) de la vecina cea rea · b) de la ei înșiși · c) de la oamenii mari"
+  raspuns: |
+    **b)** Mama‑mare le spune: „Cu voi trebuie să începeți!”. Schimbarea lumii pornește de la **fiecare om**, nu de la alții.
+sectiuni:
+- id: textul
+  titlu: "Ce se întâmplă în fragment"
+  toc: Textul
+  md: |
+    Fragmentul este din romanul **Inocenții** de **Ioana Pârvulescu**, o autoare de azi, așa că aici îți povestim cu cuvintele noastre, nu îți copiem textul. Naratoarea este **Ana**, o fetiță care povestește despre copilăria ei.
+
+    :::chain
+    - **Mama‑mare** (bunica) le dă fiecăruia dintre cei cinci nepoți un **carnețel** și îi primește în **SIL**, o **societate secretă**.
+    - În carnețele sunt scrise patru **scopuri** pe viață și patru **virtuți**.
+    - Copiii caută pe cineva sau ceva de „îndreptat”. Se atașează de un câine, **Miticuț**, care dispare, iar o vecină spune că l-au luat hingherii.
+    - Copiii se apropie de **vecina cea rea**, o urmăresc, iar după câteva zile femeia moare în somn.
+    - Mama‑mare le spune că nu e demn de un membru SIL să-i facă rău cuiva și că **îndreptarea lumii începe cu ei**.
+    :::
+
+    Povestitoarea este și **personaj**: ea povestește la **persoana I** („noi”, „am întrebat”), deci este **narator‑personaj**, implicat în întâmplări.
+
+    :::rezolvat Exemplu rezolvat: cine povestește?
+    Cine narează fragmentul și este doar observator sau și personaj?
+    - Textul spune „Eu, Ana, sunt membră SIL” (idee din text): povestitoarea își dă numele.
+    - Ea folosește verbe la persoana I (*am întrebat*, *ne‑am hotărât*).
+    - Deci este **narator‑personaj**, implicat în acțiune, nu doar observator.
+    :::
+
+    :::randul Rândul tău: la ce persoană povestește?
+    „Eram foarte atenți la ce urma. Ne‑am hotărât s‑o facem de îndată.” La ce persoană gramaticală e povestirea?
+    raspuns: I / întâi / persoana I / persoana întâi / persoana întâia
+    indiciu: Cine vorbește: „eu/noi” sau „el/ei”?
+    rezolvare: Verbele *eram*, *ne‑am hotărât* arată „noi”: **persoana I (plural)**, specifică naratorului‑personaj.
+    :::
+
+    [[mini]]
+- id: sil
+  titlu: "Scopurile și virtuțile SIL"
+  toc: SIL
+  md: |
+    **SIL** este o abreviere pentru **Societatea (de) Îndreptat Lumea**. Scopurile ei, valabile pe viață, sunt patru:
+
+    :::chain
+    - **sănătate**: reguli de igienă și de sport pentru un trup sănătos;
+    - **bună purtare**: de pildă să nu se certe, să vorbească politicos cu oamenii mari, să fie ordonați;
+    - **bună învățătură**;
+    - **îndreptarea lumii**.
+    :::
+
+    Cele patru **virtuți** din carnețel, numite „Virtuțile mele”, sunt **cumpătare**, **curaj**, **prudență** și **dreptate**.
+
+    [[lab sil]]
+
+    **Mama‑mare**, care are studii pedagogice și e soția unui medic, este **modelul** copiilor: le transmite valori pentru toată viața, le explică de ce răzbunarea nu e demnă de un membru SIL și le dă sfatul de a începe cu ei înșiși.
+
+    :::box Poți să faci și tu un diamant
+    Manualul îți cere un **diamant al virtuților** membrilor SIL, pe care apoi îl compari cu al tău: ce virtuți ai în comun cu ei? Care ți-ar lipsi?
+    :::
+
+    [[mini]]
+- id: sfat
+  titlu: "Să începem cu noi"
+  toc: Sfat
+  md: |
+    Povestea arată că **valorile** unui om sau ale unui grup mic pot influența viața din jur. Copiii vor să îndrepte lumea, dar bunica le spune să înceapă cu ei înșiși: un sfat care poate însemna să-ți respecți promisiunile, să ai grijă de lucruri și de oameni, să nu răspunzi răului cu rău.
+
+    Dacă îți place fragmentul, manualul îți propune în „Biblioteci deschise” și alte cărți: **Să creștem mici** de Laura Grünberg și **Bunica mi‑a zis să‑ți spun că‑i pare rău** de Fredrik Backman.
+
+    [[mini]]
+pe_scurt:
+- "Textul auxiliar este din romanul **Inocenții** de **Ioana Pârvulescu**; povestește **Ana**, narator‑personaj, la **persoana I**."
+- "**SIL** = societate secretă pentru **îndreptarea lumii**, cu **cinci** membri: mama‑mare și patru nepoți."
+- "**Scopurile**: sănătate, bună purtare, bună învățătură, îndreptarea lumii."
+- "**Virtuțile**: cumpătare, curaj, prudență, dreptate."
+- "Mama‑mare e **modelul** copiilor și le dă sfatul: „**Cu voi trebuie să începeți!**”"
+- "Valorile unui om pot influența **comunitatea**."
+greseli:
+- ["SIL înseamnă Societatea Inventatorilor Liberi.", "SIL este Societatea (de) **Îndreptat Lumea**."]
+- ["Naratorul e un observator din afară.", "Ana povestește despre ea și despre frații ei: e **narator‑personaj**."]
+- ["Scopurile și virtuțile sunt același lucru.", "**Scopurile** sunt ținte (sănătate…); **virtuțile** sunt calități (curaj…)."]
+- ["Copiii se răzbună pe vecină.", "Mama‑mare le arată că **răzbunarea** nu e demnă de un membru SIL."]
+glosar:
+- [societate secretă, "grup ai cărui membri țin activitatea ascunsă"]
+- [narator‑personaj, "narator care povestește și participă la întâmplări"]
+- [virtute, "calitate morală bună: curaj, dreptate etc."]
+- [scop, "ce vrei să realizezi"]
+- [model, "om sau lucru după care te iei ca exemplu"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 6 (Text auxiliar, Discutarea textului, Biblioteci deschise)."
+- "Ioana Pârvulescu, *Inocenții* (roman): fragment rezumat de noi; nu e reprodus."
+linkuri_subsol:
+- [semnificatiile-nuvelei.html, "Lecția anterioară: Semnificațiile textului"]
+- [limba-tarilor-vecine.html, "Lecția următoare: Despre limba și cultura țărilor vecine"]
+intrebari:
+- {id: "ro2f-m1", at: textul, sec: textul, t: mcq, q: "Cine povestește în fragmentul din Inocenții?", o: ["Ana, una dintre nepoate", "mama‑mare", "vecina cea rea", "un narator care nu apare"], a: 0, e: "Ana povestește la persoana I."}
+- {id: "ro2f-m2", at: textul, sec: textul, t: tf, q: "Naratorul este și personaj implicat în întâmplări.", a: true, e: "Ana face parte din SIL."}
+- {id: "ro2f-m3", at: sil, sec: sil, t: mcq, q: "Care este una dintre virtuțile SIL?", o: ["curajul", "lenea", "răzbunarea", "zgârcenia"], a: 0, e: "Cumpătare, curaj, prudență, dreptate."}
+- {id: "ro2f-m4", at: sil, sec: sil, t: mcq, q: "SIL înseamnă:", o: ["Societatea (de) Îndreptat Lumea", "Societatea Isteților Lăudăroși", "Societatea Inventatorilor Liberi", "Societatea Înțelepților Lumii"], a: 0, e: "Scopul final este îndreptarea lumii."}
+- {id: "ro2f-m5", at: sfat, sec: sfat, t: tf, q: "Mama‑mare le spune copiilor să înceapă îndreptarea lumii cu ei înșiși.", a: true, e: "„Cu voi trebuie să începeți!”"}
+- {id: "ro2f-1", at: final, sec: sil, t: match, q: "Potrivește: scop sau virtute?", pairs: [["bună învățătură", "scop"], ["prudență", "virtute"], ["îndreptarea lumii", "scop"], ["dreptate", "virtute"]], e: "Scopurile sunt patru; la fel și virtuțile."}
+- {id: "ro2f-2", at: final, sec: textul, t: mcq, q: "Câți membri are SIL în casa copiilor?", o: ["cinci", "doi", "doisprezece", "patru"], a: 0, e: "Mama‑mare și patru nepoți."}
+- {id: "ro2f-3", at: final, sec: textul, t: mcq, q: "Cine este modelul copiilor din SIL?", o: ["mama‑mare", "vecina cea rea", "hingherul", "Miticuț"], a: 0, e: "Ea le transmite valori."}
+- {id: "ro2f-4", at: final, sec: textul, t: tf, q: "Copiii își propun să-i facă rău vecinei cele rele.", a: false, e: "Mama‑mare le arată că nu e demn de un membru SIL să facă rău cuiva."}
+- {id: "ro2f-5", at: final, sec: textul, t: mcq, q: "Ce nume le dau copiii câinelui?", o: ["Miticuț", "Wolf", "Lupu", "Grivei"], a: 0, e: "Vecina îi spune însă Wolf."}
+- {id: "ro2f-6", at: final, sec: sfat, t: mcq, q: "Ce înseamnă sfatul „Cu voi trebuie să începeți!”?", o: ["schimbarea începe cu propriile fapte", "alții trebuie să se schimbe", "copiii nu pot face nimic", "lumea e prea strâmbă"], a: 0, e: "Fiecare are de lucrat la sine."}
+- {id: "ro2f-7", at: final, sec: sil, t: tf, q: "Scopurile SIL sunt valabile doar pentru copilărie.", a: false, e: "„Toate scopurile sunt pe viață.”"}

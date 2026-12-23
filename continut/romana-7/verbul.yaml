@@ -1,0 +1,141 @@
+slug: verbul
+titlu: "Verbul. Tipuri de verbe. Locuțiunea verbală"
+eticheta: "Limba română · Unitatea 2 · Lecția 9 din 15"
+intrebare: "De ce nu poți spune doar „Mihai a devenit.”, dar poți spune „Mihai a ajuns acasă.”?"
+intro: "Verbul spune ce face cineva, cum este sau ce există. Dar nu toate verbele se poartă la fel: unele pot sta **singure** ca predicat, altele au nevoie de **ajutor**. Înveți **verbele predicative**, **auxiliare** și **copulative**, **predicatul verbal** și **nominal**, și **locuțiunea verbală**."
+durata: cam 30 de minute
+descriere: "Verbul în clasa a VII-a: verbe predicative și nepredicative, auxiliare (a avea, a vrea, a fi), copulative (a fi, a deveni, a ajunge, a ieși, a se face, a însemna, a rămâne, a părea), predicat verbal și nominal, locuțiunea verbală."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc mare cu o săgeată de acțiune și două cercuri mici care ajută">
+  <circle cx="200" cy="190" r="86" fill="#fff"/><path d="M150 190 H250 M222 160 L252 190 L222 220" fill="none" stroke="#1e6b3a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="70" cy="310" r="42" fill="#ffd166"/><circle cx="330" cy="310" r="42" fill="#ffd166"/>
+  <path d="M105 285 L145 245 M295 285 L255 245" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-dasharray="2 14"/></svg>
+ghiceste:
+  intrebare: "Care enunț are un predicat nominal?"
+  variante: "a) Elevii citesc. · b) Elevii sunt atenți. · c) Elevii au citit."
+  raspuns: |
+    **b)** „Sunt atenți” = verbul copulativ **sunt** + numele predicativ **atenți**. În „citesc” avem un **predicat verbal**, iar în „au citit” predicatul verbal e format din auxiliarul „au” și participiul „citit”.
+sectiuni:
+- id: tipuri
+  titlu: "Tipuri de verbe"
+  toc: Tipuri
+  md: |
+    **Verbul** este partea de vorbire **flexibilă** care arată **acțiunea**, **starea** sau **existența**. Verbele sunt:
+
+    :::cards
+    **Predicative** pot alcătui **singure** predicatul: *El citește mult.*
+    **Nepredicative** nu pot alcătui singure predicatul. Sunt **auxiliare** sau **copulative**.
+    :::
+
+    **Verbele auxiliare** ajută la formarea modurilor și timpurilor **compuse**:
+
+    :::cards
+    **a avea** perfect compus (*am lucrat*), condițional‑optativ prezent (*aș lucra*)
+    **a vrea** viitor (*voi lucra*)
+    **a fi** viitor anterior (*voi fi lucrat*), conjunctiv perfect (*să fi lucrat*), condițional perfect (*aș fi lucrat*)
+    :::
+
+    **Verbele copulative** nu au sens deplin singure și cer **obligatoriu** un **nume predicativ**: împreună formează un **predicat nominal** (*Felicia este isteață.*). Un verb predicativ, în schimb, are **predicat verbal**.
+
+    :::box Verbul „a fi” are trei roluri
+    **Copulativ**: *Sunt curajos.* (urmat de nume predicativ). **Predicativ** (= există, se află): *Pe masă sunt trei pere.* **Auxiliar**: *Aș fi plâns.*
+    :::
+
+    [[mini]]
+- id: copulative
+  titlu: "Verbele copulative și predicatul nominal"
+  toc: Copulative
+  md: |
+    Cele mai frecvente verbe copulative:
+
+    :::cards
+    **a fi** când nu înseamnă „a se afla”, „a exista”: *El este perseverent.*
+    **a deveni** întotdeauna copulativ: *A devenit profesor.*
+    **a ajunge**, **a ieși**, **a se face** când înseamnă „a deveni”: *A ajuns faimoasă. S‑a făcut inginer.*
+    **a însemna** când arată echivalența: *Prietenia înseamnă respect.*
+    **a rămâne** când înseamnă „a‑și păstra însușirile”: *El a rămas nedumerit.*
+    **a părea** când în propoziție există subiect: *Ei păreau veseli.*
+    :::
+
+    Același verb poate fi **predicativ**: *Elevii au ieșit în curte.* (a ieși = a merge afară) sau **copulativ**: *Amicii lui au ieșit ingineri.* (= au devenit).
+
+    :::rezolvat Exemplu rezolvat: predicat verbal sau nominal?
+    „Ana este isteață.” (scrisă de noi) Ce fel de predicat are?
+    - Verbul este **este** (a fi).
+    - Nu înseamnă „a exista”: îi spune cum e Ana, deci cere un nume predicativ.
+    - **isteață** este numele predicativ: **este isteață** = **predicat nominal**.
+    :::
+
+    :::randul Rândul tău: ce fel de predicat?
+    „Elevii au devenit voluntari.” (scrisă de noi) Ce fel de predicat este „au devenit voluntari”?
+    raspuns: nominal / predicat nominal
+    indiciu: A deveni cere mereu un nume predicativ.
+    rezolvare: **A deveni** e mereu copulativ, iar **voluntari** e numele predicativ: **predicat nominal**.
+    :::
+
+    [[lab verbe]]
+
+    [[mini]]
+- id: locutiunea
+  titlu: "Locuțiunea verbală"
+  toc: Locuțiunea
+  md: |
+    **Locuțiunea verbală** este un **grup unitar de cuvinte**, **sinonim cu un verb**, care are întotdeauna un **verb** în componență. Se poartă ca un verb: primește **complemente** și **circumstanțiale**, dar nu **atribute** (substantivele din ea sunt, de obicei, **nearticulate**). Dacă verbul are modul, locuțiunea este **predicat verbal**.
+
+    :::cards
+    **a sta de vorbă** = a discuta
+    **a‑și bate joc** = a ironiza
+    **a‑și aduce aminte** = a‑și aminti
+    **a băga de seamă** = a observa
+    **a lua parte** = a participa
+    :::
+
+    Slavici folosește locuțiuni în nuvelă: „le plăcea să *stea de vorbă* cu popa”, „părintele începea a‑l *face de râs* și a‑și *bate joc* de el”.
+
+    :::rezolvat Exemplu rezolvat: un sinonim pentru locuțiune
+    Dă un sinonim pentru „a băga de seamă”.
+    - Locuțiunea are un verb (a băga) și un substantiv nearticulat (seamă).
+    - Ea înseamnă „a remarca”.
+    - Un sinonim este deci **a observa**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Verbul** arată acțiunea, starea sau existența; e o parte de vorbire **flexibilă**."
+- "**Predicative** formează singure predicatul (**predicat verbal**); **nepredicative** sunt **auxiliare** sau **copulative**."
+- "**Auxiliare**: a avea, a vrea, a fi (ajută la timpurile și modurile **compuse**)."
+- "**Copulative** + **nume predicativ** = **predicat nominal**: a fi, a deveni, a ajunge, a ieși, a se face, a însemna, a rămâne, a părea."
+- "„**A fi**” poate fi copulativ, predicativ (= a exista) sau auxiliar."
+- "**Locuțiunea verbală** = grup unitar, sinonim cu un verb; nu primește atribute."
+greseli:
+- ["Orice verb „a fi” e copulativ.", "Poate fi și **predicativ** (a exista) sau **auxiliar** (aș fi plâns)."]
+- ["„A deveni” poate fi și predicativ.", "„A deveni” este **întotdeauna copulativ**."]
+- ["Verbul copulativ formează singur predicatul.", "Are nevoie de **nume predicativ**; împreună = predicat nominal."]
+- ["Locuțiunea verbală e formată din două verbe.", "Are **cel puțin un verb**, dar și alte cuvinte (substantiv, adverb), și se poartă ca un singur verb."]
+glosar:
+- [verb predicativ, "verb care poate alcătui singur predicatul"]
+- [verb auxiliar, "verb care ajută la formarea timpurilor și modurilor compuse"]
+- [verb copulativ, "verb care leagă subiectul de numele predicativ"]
+- [nume predicativ, "partea predicatului nominal care arată cine sau cum este subiectul"]
+- [predicat nominal, "verb copulativ + nume predicativ"]
+- [predicat verbal, "predicat format dintr-un verb predicativ"]
+- [locuțiune verbală, "grup unitar de cuvinte, sinonim cu un verb"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 9 (Tipuri de verbe, Alte verbe copulative, Locuțiunea verbală)."
+- "Ioan Slavici, *Popa Tanda* (1875), domeniu public."
+linkuri_subsol:
+- [fapte-opinii.html, "Lecția anterioară: Fapte și opinii. Textul explicativ"]
+- [modurile-timpurile.html, "Lecția următoare: Modurile și timpurile verbului"]
+intrebari:
+- {id: "ro2i-m1", at: tipuri, sec: tipuri, t: mcq, q: "Care verb este auxiliar în „am citit”?", o: ["am", "citit", "niciunul", "ambele"], a: 0, e: "„Am” ajută la formarea perfectului compus."}
+- {id: "ro2i-m2", at: tipuri, sec: tipuri, t: tf, q: "Verbul copulativ formează singur predicatul.", a: false, e: "Cere nume predicativ."}
+- {id: "ro2i-m3", at: copulative, sec: copulative, t: mcq, q: "Care verb este întotdeauna copulativ?", o: ["a deveni", "a citi", "a merge", "a scrie"], a: 0, e: "A deveni cere mereu nume predicativ."}
+- {id: "ro2i-m4", at: copulative, sec: copulative, t: mcq, q: "În „Amicii lui au ieșit ingineri”, „au ieșit” este:", o: ["copulativ", "auxiliar", "predicativ", "locuțiune"], a: 0, e: "A ieși = a deveni."}
+- {id: "ro2i-m5", at: locutiunea, sec: locutiunea, t: mcq, q: "Un sinonim pentru „a lua parte” este:", o: ["a participa", "a pleca", "a râde", "a pierde"], a: 0, e: "Locuțiune verbală."}
+- {id: "ro2i-1", at: final, sec: tipuri, t: match, q: "Potrivește verbul „a fi” cu rolul lui.", pairs: [["Sunt curajos.", "copulativ"], ["Pe masă sunt trei pere.", "predicativ"], ["Aș fi plâns.", "auxiliar"]], e: "Același verb, trei roluri."}
+- {id: "ro2i-2", at: final, sec: tipuri, t: mcq, q: "Care verb ajută la formarea viitorului standard (voi lucra)?", o: ["a vrea", "a avea", "a fi", "a deveni"], a: 0, e: "A vrea + infinitiv."}
+- {id: "ro2i-3", at: final, sec: copulative, t: tf, q: "„Ea face supă” are verb copulativ.", a: false, e: "„A face” e predicativ aici."}
+- {id: "ro2i-4", at: final, sec: copulative, t: mcq, q: "„Ei păreau veseli.” Predicatul este:", o: ["nominal", "verbal", "auxiliar", "locuțiune"], a: 0, e: "Păreau (copulativ) + veseli (nume predicativ)."}
+- {id: "ro2i-5", at: final, sec: copulative, t: fill, q: "A rămâne este verb ___ când înseamnă „a‑și păstra însușirile”; formează un predicat ___.", a: [copulativ, nominal], o: [copulativ, nominal, verbal, predicativ], e: "Verb copulativ + nume predicativ = predicat nominal."}
+- {id: "ro2i-6", at: final, sec: locutiunea, t: tf, q: "Locuțiunea verbală poate fi determinată de atribute.", a: false, e: "Nu poate; substantivele din ea sunt nearticulate."}
+- {id: "ro2i-7", at: final, sec: locutiunea, t: mcq, q: "„A‑și bate joc” este:", o: ["locuțiune verbală", "verb auxiliar", "verb copulativ", "substantiv"], a: 0, e: "Grup unitar, sinonim cu a ironiza."}

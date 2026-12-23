@@ -1,0 +1,119 @@
+slug: posibilitati-combinatorii
+titlu: "Posibilități combinatorii ale verbului. Circumstanțialul de cauză"
+eticheta: "Limba română · Unitatea 2 · Lecția 13 din 15"
+intrebare: "Cu ce „însoțitori” poate merge un verb prin propoziție?"
+intro: "Verbul este **centrul** propoziției și își adună în jur alte cuvinte: **subiectul**, **numele predicativ**, **complemente** și **circumstanțiale**. Înveți ce părți de propoziție se combină cu el și cum recunoști **circumstanțialul de cauză**: *din ce cauză?*"
+durata: cam 30 de minute
+descriere: "Posibilitățile combinatorii ale verbului și circumstanțialul de cauză în clasa a VII-a: predicat verbal și nominal, complement direct, prepozițional, indirect, circumstanțial de loc, timp, mod și cauză, mijloace de exprimare, virgula."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cerc central cu săgeți către alte cercuri mici din jur">
+  <circle cx="200" cy="200" r="58" fill="#ffd166"/>
+  <g fill="#fff"><circle cx="70" cy="90" r="34"/><circle cx="330" cy="90" r="34"/><circle cx="60" cy="300" r="34"/><circle cx="340" cy="300" r="34"/><circle cx="200" cy="50" r="30"/></g>
+  <g stroke="#10131a" stroke-width="5" stroke-linecap="round"><path d="M100 115 L155 160"/><path d="M300 115 L245 160"/><path d="M92 278 L152 238"/><path d="M308 278 L248 238"/><path d="M200 80 V140"/></g></svg>
+ghiceste:
+  intrebare: "„A plâns de bucurie.” La ce întrebare răspunde „de bucurie”?"
+  variante: "a) cum? · b) când? · c) din ce cauză?"
+  raspuns: |
+    **c)** „**De bucurie**” arată **de ce** a plâns: este **circumstanțial de cauză**.
+sectiuni:
+- id: combinatii
+  titlu: "Cu ce se combină verbul"
+  toc: Combinații
+  md: |
+    Un verb **la mod** (cu persoană și număr) este **centrul grupului verbal** și poate fi:
+
+    :::cards
+    **predicat verbal** când e verb **predicativ**
+    **predicat nominal** când un verb **copulativ** se unește cu **numele predicativ**
+    :::
+
+    În jurul lui se pot aduna:
+
+    :::cards
+    **subiectul** (exprimat sau **neexprimat**), în relație de interdependență cu predicatul
+    **numele predicativ**, doar la predicatul nominal
+    **complementul direct** *Am văzut un film extraordinar.*
+    **complementul prepozițional** *A apelat la voluntari.*
+    **complementul indirect** *Preotul li s‑a adresat sătenilor.*
+    **circumstanțialul de loc** *A intrat în biserică.*
+    **circumstanțialul de timp** *Vine sâmbăta viitoare.*
+    **circumstanțialul de mod** *Îi ajută cu prietenie pe colegi.*
+    :::
+
+    Formele **nepersonale** (infinitiv, supin, gerunziu) pot fi și ele **atribut verbal** (*dorința de a reuși*), **complement direct** (*Pot învăța din greșeli.*) sau **complement prepozițional** (*Se teme de a repeta greșeala.*).
+
+    [[mini]]
+- id: cauza
+  titlu: "Circumstanțialul de cauză"
+  toc: Cauza
+  md: |
+    **Circumstanțialul de cauză** este un subordonat **facultativ** al verbului (sau al unui adjectiv). Arată **cauza** unei acțiuni sau a unei însușiri și răspunde la întrebările **din ce cauză?**, **din ce pricină?**.
+
+    **Cum se exprimă**:
+
+    :::cards
+    **substantiv**, **pronume** sau **numeral** cu prepozițiile **de**, **din**, **pentru**, **după**: *A plâns de emoție.*
+    **adjectiv** cu prepoziție: *De zgârcit, nu le‑a dat nimic.*
+    **verb la gerunziu**: *Citind cu atenție, ai înțeles personajul.*
+    :::
+
+    De obicei stă **după** cuvântul de care depinde (*Cântă de bucurie.*). Dacă este exprimat prin **adjectiv cu prepoziție** sau prin **gerunziu** și stă **înaintea** acelui cuvânt, **trebuie desfăcut prin virgulă**: *De invidios, nu l‑a felicitat. Nevăzând groapa, a alunecat.*
+
+    :::rezolvat Exemplu rezolvat: circumstanțial de cauză
+    „A tăcut de rușine.” (scrisă de noi) Ce funcție are „de rușine”?
+    - Pune întrebarea la verb: **din ce cauză** a tăcut? → de rușine.
+    - Fără el, propoziția are sens: „A tăcut.” Deci e **facultativ**.
+    - Răspunde la „din ce cauză?”: **circumstanțial de cauză**, exprimat prin substantiv cu prepoziția *de*.
+    :::
+
+    :::randul Rândul tău: ce funcție are?
+    „Ea a râs de bucurie.” (scrisă de noi) Ce funcție sintactică are „de bucurie”?
+    raspuns: circumstanțial de cauză / cauză / circumstanțial cauzal
+    indiciu: Pune întrebarea „din ce cauză?”.
+    rezolvare: „De bucurie” arată de ce a râs: **circumstanțial de cauză**.
+    :::
+
+    [[lab combinatii]]
+
+    :::box Cauză sau scop?
+    „*A plâns de bucurie*” = **cauză** (ce a provocat plânsul). „*A plecat să cumpere pâine*” = **scop** (pentru ce a plecat). Lecția următoare te învață scopul.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Verbul la mod este **centrul** grupului verbal: **predicat verbal** sau **predicat nominal**."
+- "Se combină cu: **subiect**, **nume predicativ**, **complement direct**, **prepozițional**, **indirect**, **circumstanțial de loc**, **timp**, **mod**."
+- "Formele nepersonale pot fi **atribut verbal**, **complement direct** sau **prepozițional**."
+- "**Circumstanțialul de cauză** răspunde la **din ce cauză?**, **din ce pricină?** și este **facultativ**."
+- "Se exprimă prin **substantiv** (de, din, pentru, după), **adjectiv** cu prepoziție, **gerunziu**."
+- "Dacă stă **înaintea** verbului și e adjectiv cu prepoziție sau gerunziu, **se desparte prin virgulă**."
+greseli:
+- ["Circumstanțialul de cauză e obligatoriu.", "E **facultativ**: propoziția are sens și fără el."]
+- ["„Din ce cauză?” e întrebarea pentru loc.", "Pentru loc: **unde?**; pentru cauză: **din ce cauză?**."]
+- ["Gerunziul din fața verbului nu se desparte prin virgulă.", "Se desparte: *Nevăzând groapa, a alunecat.*"]
+- ["Orice „de + substantiv” e cauză.", "Poate fi și altceva: **de ce** = întrebarea decide."]
+glosar:
+- [circumstanțial de cauză, "arată cauza unei acțiuni; răspunde la „din ce cauză?”"]
+- [complement direct, "complementul fără prepoziție, la acuzativ: am văzut un film"]
+- [complement indirect, "complementul în dativ: i-a dat cartea sătenilor"]
+- [complement prepozițional, "complement cu prepoziție obligatorie: a apelat la voluntari"]
+- [subordonat facultativ, "parte de propoziție care se poate scoate fără să se strice sensul"]
+- [grup verbal, "verbul împreună cu cuvintele care depind de el"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 13 (Posibilități combinatorii ale verbului, Circumstanțialul de cauză)."
+linkuri_subsol:
+- [gerunziul-supinul.html, "Lecția anterioară: Gerunziul și supinul"]
+- [circumstantialul-de-scop.html, "Lecția următoare: Circumstanțialul de scop"]
+intrebari:
+- {id: "ro2m-m1", at: combinatii, sec: combinatii, t: mcq, q: "Verbul unui predicat nominal este:", o: ["copulativ", "auxiliar", "predicativ", "locuțiune"], a: 0, e: "Verb copulativ + nume predicativ."}
+- {id: "ro2m-m2", at: combinatii, sec: combinatii, t: mcq, q: "În „A apelat la voluntari”, „la voluntari” este:", o: ["complement prepozițional", "complement direct", "circumstanțial de loc", "subiect"], a: 0, e: "Apelează la cineva: prepoziția e obligatorie."}
+- {id: "ro2m-m3", at: cauza, sec: cauza, t: mcq, q: "Circumstanțialul de cauză răspunde la întrebarea:", o: ["din ce cauză?", "unde?", "cum?", "când?"], a: 0, e: "Și: din ce pricină?"}
+- {id: "ro2m-m4", at: cauza, sec: cauza, t: tf, q: "Circumstanțialul de cauză este un subordonat facultativ.", a: true, e: "Poate fi scos fără să strice sensul."}
+- {id: "ro2m-m5", at: cauza, sec: cauza, t: mcq, q: "„Nevăzând groapa, a alunecat.” „Nevăzând groapa” este:", o: ["circumstanțial de cauză", "subiect", "predicat", "atribut"], a: 0, e: "Gerunziu care arată cauza; se desparte prin virgulă."}
+- {id: "ro2m-1", at: final, sec: combinatii, t: match, q: "Potrivește exemplul cu partea de propoziție.", pairs: [["A intrat în biserică.", "circumstanțial de loc"], ["Vine sâmbăta viitoare.", "circumstanțial de timp"], ["Ajută cu prietenie.", "circumstanțial de mod"]], e: "Loc: unde? Timp: când? Mod: cum?"}
+- {id: "ro2m-2", at: final, sec: combinatii, t: tf, q: "Subiectul unei propoziții poate fi neexprimat.", a: true, e: "Ex.: Am citit cartea. (eu)"}
+- {id: "ro2m-3", at: final, sec: combinatii, t: mcq, q: "Care este complement indirect?", o: ["sătenilor în „li s‑a adresat sătenilor”", "film în „am văzut un film”", "voluntari în „a apelat la voluntari”", "acasă în „a plecat acasă”"], a: 0, e: "Complementul în dativ."}
+- {id: "ro2m-4", at: final, sec: cauza, t: mcq, q: "Care prepoziție NU introduce de obicei circumstanțialul de cauză?", o: ["între", "de", "din", "pentru"], a: 0, e: "De, din, pentru, după."}
+- {id: "ro2m-5", at: final, sec: cauza, t: tf, q: "„De invidios, nu l‑a felicitat.” Circumstanțialul de cauză este desfăcut prin virgulă.", a: true, e: "Stă înaintea verbului și e adjectiv cu prepoziție."}
+- {id: "ro2m-6", at: final, sec: cauza, t: fill, q: "Circumstanțialul de cauză răspunde la „din ce ___?” și este un subordonat ___.", a: [cauză, facultativ], o: [cauză, facultativ, scop, obligatoriu], e: "Poate lipsi."}
+- {id: "ro2m-7", at: final, sec: cauza, t: mcq, q: "În „S‑au înfuriat de atâta ocară”, „de atâta ocară” este:", o: ["circumstanțial de cauză", "circumstanțial de scop", "complement direct", "subiect"], a: 0, e: "Din ce cauză s‑au înfuriat?"}

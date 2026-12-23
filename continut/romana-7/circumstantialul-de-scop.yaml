@@ -1,0 +1,101 @@
+slug: circumstantialul-de-scop
+titlu: "Circumstanțialul de scop"
+eticheta: "Limba română · Unitatea 2 · Lecția 14 din 15"
+intrebare: "Cum deosebești „A plâns de bucurie” de „A plecat să cumpere pâine”: ce a provocat și ce urmărește?"
+intro: "Uneori vrei să spui **pentru ce** faci un lucru: asta arată **circumstanțialul de scop**. Înveți întrebările lui (**cu ce scop?**, **în ce scop?**), cum se exprimă (prin **substantiv**, **infinitiv**, **supin**) și când se desparte prin **virgulă**."
+durata: cam 25 de minute
+descriere: "Circumstanțialul de scop în clasa a VII-a: întrebări (cu ce scop? în ce scop?), exprimare prin substantiv, infinitiv cu prepoziție și supin, virgula, deosebirea față de circumstanțialul de cauză."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O țintă cu o săgeată înfiptă în centru">
+  <circle cx="200" cy="210" r="130" fill="#fff"/><circle cx="200" cy="210" r="95" fill="#1e6b3a"/><circle cx="200" cy="210" r="60" fill="#fff"/><circle cx="200" cy="210" r="28" fill="#ffd166"/>
+  <path d="M200 210 L330 80" stroke="#10131a" stroke-width="8" stroke-linecap="round"/><path d="M330 80 L300 82 M330 80 L328 110" stroke="#10131a" stroke-width="8" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„Elevii au strâns haine pentru a ajuta o familie.” La ce întrebare răspunde „pentru a ajuta o familie”?"
+  variante: "a) din ce cauză? · b) cu ce scop? · c) când?"
+  raspuns: |
+    **b)** Arată **ținta** acțiunii: pentru ce au strâns hainele. Este **circumstanțial de scop**.
+sectiuni:
+- id: scop
+  titlu: "Ce este circumstanțialul de scop"
+  toc: Scop
+  md: |
+    **Circumstanțialul de scop** este un subordonat **facultativ** al unui verb, care arată **scopul** (**finalitatea**) pentru care se face o acțiune. Poate depinde de un verb la un mod sau de o formă nepersonală: *Au ieșit la strâns gunoaiele. S‑a remarcat muncind pentru a‑și împlini visul.*
+
+    Întrebările lui: **cu ce scop?**, **în ce scop?**
+
+    **Cum se exprimă**:
+
+    :::cards
+    **substantiv** (sau înlocuitor) cu prepoziție: *Au muncit pentru ajutorarea comunității.*
+    **infinitiv** cu prepoziție: *Lucrează pentru a ajuta comunitatea.*
+    **supin**: *Au plecat la cules mere.*
+    :::
+
+    Poate sta **înainte** sau **după** cuvântul de care depinde. Când stă **înainte**, **se desparte prin virgulă**: *Pentru a reuși, a făcut eforturi mari.*
+
+    :::rezolvat Exemplu rezolvat: circumstanțial de scop
+    „Elevii au plecat la cules mere.” (scrisă de noi) Analizează „la cules mere”.
+    - Întrebare: **în ce scop** au plecat? → la cules mere.
+    - Forma **la cules** = prepoziție + participiu: **supin**.
+    - Deci este **circumstanțial de scop**, exprimat prin **supin**.
+    :::
+
+    :::randul Rândul tău: ce funcție are?
+    „Elevii au strâns haine pentru a ajuta o familie.” (scrisă de noi) Ce funcție are „pentru a ajuta o familie”?
+    raspuns: circumstanțial de scop / scop / circumstanțial final
+    indiciu: Pune întrebarea „în ce scop?”.
+    rezolvare: Arată **scopul** strângerii hainelor: **circumstanțial de scop**, exprimat prin infinitiv cu prepoziția *pentru*.
+    :::
+
+    [[lab scop]]
+
+    [[mini]]
+- id: cauza-scop
+  titlu: "Cauză sau scop?"
+  toc: Cauză sau scop
+  md: |
+    Nu le amesteca:
+
+    :::cards
+    **Cauza** se uită **în urmă**: ce a provocat acțiunea. Întrebare: *din ce cauză?* *A plâns **de bucurie**.*
+    **Scopul** se uită **înainte**: ce vrea să obțină cel care acționează. Întrebare: *în ce scop?* *A plâns **pentru a o impresiona**.*
+    :::
+
+    Dacă la o propoziție poți pune **ambele** întrebări, citește sensul: *S‑a supărat pentru o vorbă* (cauză), *L‑a sunat pentru a‑i spune o vorbă* (scop).
+
+    [[mini]]
+pe_scurt:
+- "**Circumstanțialul de scop** arată **scopul** acțiunii; este **facultativ**."
+- "Întrebări: **cu ce scop?**, **în ce scop?**"
+- "Se exprimă prin **substantiv** cu prepoziție, **infinitiv** cu prepoziție, **supin**."
+- "Când stă **înaintea** cuvântului de care depinde, **se desparte prin virgulă**."
+- "Cauza arată **ce a provocat** acțiunea; scopul arată **ce urmărești**."
+- "Pot depinde de un verb la mod sau de o **formă nepersonală**."
+greseli:
+- ["Circumstanțialul de scop răspunde la „din ce cauză?”.", "Răspunde la **cu ce scop? în ce scop?**."]
+- ["Supinul nu poate fi circumstanțial de scop.", "Poate: *la cules mere*."]
+- ["Scopul nu se desparte niciodată prin virgulă.", "Se desparte când stă **înaintea** cuvântului de care depinde."]
+- ["Cauza și scopul sunt același lucru.", "Cauza e ce **a provocat**; scopul e ce **urmărești**."]
+glosar:
+- [circumstanțial de scop, "arată scopul unei acțiuni; răspunde la „în ce scop?”"]
+- [scop, "ceea ce urmărești să obții prin ce faci"]
+- [finalitate, "ținta, scopul final al unei acțiuni"]
+- [subordonat, "parte de propoziție care depinde de alta"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 14 (Circumstanțialul de scop)."
+linkuri_subsol:
+- [posibilitati-combinatorii.html, "Lecția anterioară: Posibilități combinatorii. Circumstanțialul de cauză"]
+- [caracterizarea-personajului.html, "Lecția următoare: Caracterizarea personajului"]
+intrebari:
+- {id: "ro2n-m1", at: scop, sec: scop, t: mcq, q: "Circumstanțialul de scop răspunde la:", o: ["în ce scop?", "din ce cauză?", "când?", "unde?"], a: 0, e: "Și: cu ce scop?"}
+- {id: "ro2n-m2", at: scop, sec: scop, t: mcq, q: "„Au plecat la cules mere.” „La cules mere” este exprimat prin:", o: ["supin", "gerunziu", "participiu", "adverb"], a: 0, e: "La + participiu: supin."}
+- {id: "ro2n-m3", at: scop, sec: scop, t: tf, q: "„Pentru a reuși, a făcut eforturi mari.” Virgula e corectă.", a: true, e: "Circumstanțialul stă înaintea verbului, deci se desparte."}
+- {id: "ro2n-m4", at: cauza-scop, sec: cauza-scop, t: mcq, q: "Care enunț are circumstanțial de scop?", o: ["A plecat să cumpere pâine.", "A plâns de bucurie.", "A tăcut din rușine.", "A râs de glumă."], a: 0, e: "„Să cumpere pâine” = scopul plecării."}
+- {id: "ro2n-m5", at: cauza-scop, sec: cauza-scop, t: tf, q: "Cauza arată ce a provocat acțiunea.", a: true, e: "Scopul arată ce urmărești."}
+- {id: "ro2n-1", at: final, sec: scop, t: match, q: "Potrivește exemplul cu felul circumstanțialului.", pairs: [["A plecat pentru a cumpăra pâine.", "scop"], ["A plâns de bucurie.", "cauză"], ["A cântat cu bucurie.", "mod"]], e: "Întreabă: în ce scop? din ce cauză? cum?"}
+- {id: "ro2n-2", at: final, sec: scop, t: mcq, q: "Cu ce se poate exprima circumstanțialul de scop?", o: ["infinitiv cu prepoziție", "doar adjectiv", "doar adverb de loc", "doar un nume propriu"], a: 0, e: "Și substantiv cu prepoziție, și supin."}
+- {id: "ro2n-3", at: final, sec: scop, t: tf, q: "Circumstanțialul de scop este un subordonat obligatoriu.", a: false, e: "Este facultativ."}
+- {id: "ro2n-4", at: final, sec: scop, t: fill, q: "Circumstanțialul de scop răspunde la „în ce ___?” și, dacă stă înaintea verbului, se desparte prin ___.", a: [scop, virgulă], o: [scop, virgulă, cauză, punct], e: "Pentru a reuși, a muncit."}
+- {id: "ro2n-5", at: final, sec: cauza-scop, t: mcq, q: "„S‑a supărat pentru o vorbă” arată:", o: ["cauza", "scopul", "locul", "timpul"], a: 0, e: "Vorba a provocat supărarea."}
+- {id: "ro2n-6", at: final, sec: cauza-scop, t: mcq, q: "„L‑a sunat pentru a‑i spune o vorbă” arată:", o: ["scopul", "cauza", "locul", "modul"], a: 0, e: "Ce urmărea prin telefon."}
+- {id: "ro2n-7", at: final, sec: scop, t: mcq, q: "„Lucrează pentru a ajuta comunitatea.” „Pentru a ajuta” este:", o: ["circumstanțial de scop", "complement direct", "subiect", "atribut"], a: 0, e: "Infinitiv cu prepoziție, în ce scop lucrează."}
