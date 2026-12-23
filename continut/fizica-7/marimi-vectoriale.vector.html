@@ -1,0 +1,31 @@
+<div class="lab pasi" id="anim-vector">
+<h3>Animație: cele patru caracteristici ale unui vector</h3>
+<svg viewBox="0 0 400 250" role="img" aria-label="O forță desenată ca săgeată: punct de aplicație, direcție, sens și mărime">
+<g id="vc-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Scara: 5 N pentru 1 cm (aici 30 px). Forța din desen este F = 20 N, deci săgeata are 4 cm.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('vc-desen'), u = Pasi.unelte(g);
+u.el('rect', {x: 30, y: 120, width: 90, height: 60, rx: 6, fill: '#b794e655', stroke: '#5a2d91', 'stroke-width': 3});
+u.el('line', {x1: 20, y1: 150, x2: 390, y2: 150, stroke: '#5b6270', 'stroke-width': 2, 'stroke-dasharray': '8 6', 'data-p': 'dir'});
+u.el('text', {x: 250, y: 112, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#5b6270', 'data-p': 'dir'}, 'direcția (orizontală)');
+u.sageata(120, 150, 240, 150, {c: '#c1121f', p: 'sens', w: 5});
+u.el('circle', {cx: 120, cy: 150, r: 7, fill: '#0b4f8a', 'data-p': 'pa'});
+u.el('text', {x: 120, y: 204, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'pa'}, 'A: punctul de aplicație');
+u.el('text', {x: 392, y: 176, 'text-anchor': 'end', 'font-size': 16, 'font-weight': 700, fill: '#c1121f', 'data-p': 'sens'}, 'sensul: spre dreapta');
+u.el('path', {d: 'M120 240 h120 M120 232 v16 M240 232 v16', stroke: '#2a8a3e', 'stroke-width': 3, fill: 'none', 'data-p': 'mar'});
+u.el('text', {x: 180, y: 228, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#2a8a3e', 'data-p': 'mar'}, 'F = 20 N = 4 cm');
+Pasi.porneste(document.getElementById('anim-vector'), {
+  start: {dir: {o: 0}, sens: {o: 0}, pa: {o: 0}, mar: {o: 0}},
+  pasi: [
+    { titlu: 'Punctul de aplicație', text: 'O forță acționează într-un anumit <b>punct al corpului</b>, aici A. Dacă îl muți, efectul se poate schimba.', fa: {pa: {o: 1}} },
+    { titlu: 'Direcția', text: '<b>Direcția</b> e dreapta pe care acționează forța (aici orizontala). O direcție are două sensuri posibile.', fa: {dir: {o: 1}} },
+    { titlu: 'Sensul', text: '<b>Sensul</b> spune încotro: aici spre dreapta. Vârful săgeții îl arată.', fa: {sens: {o: 1}} },
+    { titlu: 'Mărimea (modulul)', text: 'Lungimea săgeții, la scara aleasă (5 N pentru 1 cm), arată <b>mărimea</b>: 4 cm înseamnă <b>F = 20 N</b>.', fa: {mar: {o: 1}} },
+  ]
+});
+}
+</script>

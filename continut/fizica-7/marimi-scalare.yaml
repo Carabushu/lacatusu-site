@@ -1,0 +1,125 @@
+slug: marimi-scalare
+titlu: "Mărimi fizice scalare"
+eticheta: "Fizică · Unitatea 1 · Lecția 4 din 5"
+intrebare: "Poți spune „temperatura este −5” și să fii înțeles?"
+intro: "Unele mărimi sunt **complet descrise** de un număr și o unitate de măsură: „20 s”, „80 kg”, „−5 °C”. Se numesc **mărimi scalare**. Înveți să le recunoști, să le scrii corect și să calculezi cu ele."
+durata: cam 15 de minute
+descriere: "Mărimi fizice scalare, fizică clasa a VII-a: definiție, exemple (timp, masă, volum, densitate, temperatură), cum scrii valoarea unei mărimi, calcule cu mărimi scalare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei etichete cu valori de mărimi scalare: 20 s, 80 kg și −5 °C">
+  <g fill="none" stroke="#fff" stroke-width="5"><rect x="60" y="70" width="280" height="70" rx="14"/><rect x="60" y="170" width="280" height="70" rx="14"/><rect x="60" y="270" width="280" height="70" rx="14"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="38" font-weight="700" text-anchor="middle"><text x="200" y="120">Δt = 20 s</text><text x="200" y="220">m = 80 kg</text><text x="200" y="320">t = −5 °C</text></g>
+  </svg>
+desen_note:
+  "Δt = 20 s": "Durata unui fenomen: Δt este simbolul, 20 este valoarea numerică, s este unitatea de măsură."
+  "m = 80 kg": "Masa unui corp: simbolul m, valoarea 80 și unitatea kg alcătuiesc complet mărimea."
+  "t = −5 °C": "Temperatura: semnul minus arată că e sub zero, nu o direcție. Mărimea rămâne scalară."
+ghiceste:
+  intrebare: "Un coleg îți spune: „Am o masă de 40 kg”. Ai nevoie să mai afli încă o informație, cum ar fi direcția masei?"
+  variante: "a) Da, direcția e obligatorie · b) Nu, masa se descrie complet prin valoare și unitate · c) Da, dar doar sensul"
+  raspuns: |
+    **b)** Masa este o **mărime scalară**: îți ajung **numărul** și **unitatea** (40 kg). Nu are sens să întrebi „în ce direcție?” despre masa unui corp.
+sectiuni:
+- id: scalare
+  titlu: "Ce este o mărime scalară"
+  toc: Scalare
+  md: |
+    În clasa a VI-a ai învățat că, pentru a exprima valoarea unei mărimi, notezi trei lucruri: **simbolul** mărimii, **valoarea numerică** și **unitatea de măsură**. De exemplu, durata unui fenomen de 20 de secunde: **Δt = 20 s**. Masa unui corp de 80 de kilograme: **m = 80 kg**.
+
+    :::box Definiție
+    Mărimile fizice **complet caracterizate de valoarea lor numerică, urmată de unitatea de măsură**, se numesc **mărimi fizice scalare**.
+    :::
+
+    :::cards
+    **Timpul (durata)** Δt = 20 s
+    **Masa** m = 80 kg
+    **Volumul** V = 2 l
+    **Densitatea** ρ = 1 000 kg/m³
+    **Temperatura** t = 25 °C
+    :::
+
+    Cu o mărime scalară nu te întreabă nimeni „în ce direcție?”: durata unui film sau masa unui rucsac nu au direcție.
+
+    :::test
+    **Temperatura** este o mărime scalară, chiar dacă poate fi **negativă** (de exemplu −5 °C).
+    ---
+    Semnul minus nu e o direcție. Arată doar că valoarea e sub zero pe scara aleasă (Celsius). Și pe scara Kelvin, temperatura are doar valoare și unitate, fără orientare.
+    :::
+
+    [[mini]]
+- id: notare
+  titlu: "Cum scrii valoarea unei mărimi"
+  toc: Scriere
+  md: |
+    Regula e simplă: **simbol = valoare numerică + unitate de măsură**. Dacă lipsește unitatea, numărul nu spune nimic („masa este 80” — 80 de ce?).
+
+    :::rezolvat Exemplu rezolvat: ce lipsește?
+    Un elev a notat în caiet: „t = 20”. Ce îi lipsește, ca să fie o valoare completă a unei durate?
+    - Numărul **20** e valoarea numerică.
+    - Simbolul pentru timp este **t** (durata: Δt).
+    - Lipsește **unitatea de măsură**: în SI, secunda. Notarea corectă: **t = 20 s**.
+    :::
+
+    Potrivește mărimile cu valorile scrise corect:
+
+    [[lab potriveste]]
+
+    [[mini]]
+- id: calcule
+  titlu: "Calcule cu mărimi scalare"
+  toc: Calcule
+  md: |
+    Mărimile scalare de același fel se **adună și se scad** ca simple numere, cu aceeași unitate. De exemplu, două sticle de 1,5 l conțin împreună 3 l.
+
+    :::rezolvat Exemplu rezolvat: cât de mare e diferența?
+    Cea mai scăzută temperatură înregistrată în România este **−38,5 °C**, iar cea mai ridicată **44,5 °C**. Care este diferența dintre ele?
+    - Diferența = temperatura maximă − temperatura minimă.
+    - 44,5 − (−38,5) = 44,5 + 38,5 = **83 °C**.
+    :::
+
+    :::randul Rândul tău: masa totală
+    Pe un cântar așezi trei pachete: 2 kg, 3 kg și 5 kg. Care este masa totală?
+    raspuns: 10 | kg
+    indiciu: Masele se adună: sunt mărimi scalare.
+    rezolvare: m = 2 + 3 + 5 = **10 kg**.
+    :::
+
+    :::ro Recordurile de temperatură ale României
+    Cea mai mică temperatură înregistrată în România este **−38,5 °C**, la **Bod** (județul Brașov), pe **25 ianuarie 1942**. Cea mai mare este **44,5 °C**, la **Ion Sion** (acum Râmnicelu, județul Brăila), pe **10 august 1951**. Ambele sunt valori ale unei mărimi scalare: număr și unitate.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Valoarea unei mărimi se scrie: **simbol = valoare numerică + unitate de măsură** (Δt = 20 s, m = 80 kg)."
+- "**Mărimile fizice scalare** sunt complet caracterizate de **valoarea numerică urmată de unitatea de măsură**."
+- "Exemple de mărimi scalare: **timpul (durata), masa, volumul, densitatea, temperatura**."
+- "Temperatura negativă este tot scalară: semnul minus **nu este o direcție**."
+greseli:
+- ["Temperatura este vectorială pentru că poate fi negativă.", "Temperatura e scalară: semnul minus arată doar că valoarea e sub zero."]
+- ["„m = 80” e o notare completă.", "Lipsește unitatea de măsură: m = 80 kg."]
+- ["Masa are o direcție: în jos.", "În jos acționează greutatea (o forță). Masa e scalară, fără direcție."]
+glosar:
+- [mărime fizică scalară, "mărime complet caracterizată de valoarea numerică și unitatea de măsură"]
+- [valoare numerică, "numărul care arată de câte ori se cuprinde unitatea în mărime"]
+- [unitate de măsură, "mărimea de referință cu care se compară o mărime de același fel"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul I, lecția „Mărimi fizice scalare” (definiția, exemplele, notarea)."
+- "[Climate of Romania](https://en.wikipedia.org/wiki/Climate_of_Romania) (Wikipedia): record minim −38,5 °C la Bod (25 ianuarie 1942) și record maxim 44,5 °C la Ion Sion (10 august 1951)."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [functii-trigonometrice.html, "Lecția anterioară: Triunghiul dreptunghic și funcțiile trigonometrice"]
+- [marimi-vectoriale.html, "Lecția următoare: Mărimi fizice vectoriale"]
+intrebari:
+- {id: "fu4-m1", at: scalare, sec: scalare, t: mcq, q: "Care dintre aceste mărimi este scalară?", o: ["forța", "viteza", "masa", "accelerația"], a: 2, e: "Masa se descrie complet prin valoare și unitate."}
+- {id: "fu4-m2", at: scalare, sec: scalare, t: tf, q: "Temperatura de −5 °C este o mărime vectorială, pentru că are semn.", a: false, e: "Corect: temperatura este scalară; semnul minus nu e direcție."}
+- {id: "fu4-m3", at: notare, sec: notare, t: mcq, q: "Care este notarea corectă a duratei de 20 de secunde?", o: ["Δt = 20", "Δt = s", "Δt = 20 s", "20 = Δt"], a: 2, e: "simbol = valoare numerică + unitate de măsură."}
+- {id: "fu4-m4", at: notare, sec: notare, t: tf, q: "O valoare fără unitate de măsură este o valoare completă a mărimii.", a: false, e: "Corect: numărul nu spune nimic fără unitate."}
+- {id: "fu4-m5", at: calcule, sec: calcule, t: num, q: "Cântărești pachete de 4 kg, 6 kg și 5 kg. Care este masa totală, în kg?", a: 15, e: "4 + 6 + 5 = 15 kg."}
+- {id: "fu4-m6", at: calcule, sec: calcule, t: num, q: "Temperatura crește de la −10 °C la 15 °C. Cu câte grade a crescut?", a: 25, e: "15 − (−10) = 25 °C."}
+- {id: "fu4-1", at: final, sec: scalare, t: match, q: "Potrivește mărimea cu un exemplu de valoare.", pairs: [["masa", "80 kg"], ["durata", "20 s"], ["volumul", "2 l"], ["temperatura", "−5 °C"]], e: "Fiecare mărime se scrie cu valoare și unitate."}
+- {id: "fu4-2", at: final, sec: scalare, t: mcq, q: "Mărimile scalare sunt complet caracterizate de:", o: ["direcție și sens", "valoarea numerică și unitatea de măsură", "punct de aplicație", "aparat de măsură"], a: 1, e: "Definiția mărimilor scalare."}
+- {id: "fu4-3", at: final, sec: scalare, t: tf, q: "Densitatea este o mărime scalară.", a: true, e: "Se descrie prin valoare și unitate (kg/m³)."}
+- {id: "fu4-4", at: final, sec: notare, t: mcq, q: "Din notarea m = 80 kg, valoarea numerică este:", o: ["m", "80", "kg", "80 kg"], a: 1, e: "80 este valoarea numerică, kg unitatea, m simbolul."}
+- {id: "fu4-5", at: final, sec: calcule, t: num, q: "Recordul de căldură al României este 44,5 °C, iar cel de frig −38,5 °C. Care este diferența, în °C?", a: 83, e: "44,5 + 38,5 = 83 °C."}
+- {id: "fu4-6", at: final, sec: calcule, t: tf, q: "Masele a două corpuri se adună ca simple numere (cu aceeași unitate).", a: true, e: "Mărimile scalare de același fel se adună algebric."}
+- {id: "fu4-7", at: final, sec: scalare, t: mcq, q: "Care este un exemplu de mărime scalară din lecție?", o: ["greutatea", "durata", "viteza", "forța"], a: 1, e: "Durata (timpul) este scalară. Greutatea, viteza și forța sunt vectoriale."}
