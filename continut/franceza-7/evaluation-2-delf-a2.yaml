@@ -1,0 +1,131 @@
+slug: evaluation-2-delf-a2
+titlu: "Évaluation 2 : entraînement au DELF A2"
+eticheta: "Limba franceză · Unitatea 4 · Evaluare 2"
+intrebare: "Cum te antrenezi pentru DELF A2 pe tema sărbătorilor și a modei?"
+intro: "Pagina **Évaluation 2** din manual: antrenament pentru **DELF A2** cu două teme: **sărbătorile** (Crăciun, ziua ta) și **moda** (un forum cu adolescenți). Înveți ce cere fiecare probă și exersezi pe exemple scrise de noi."
+durata: cam 30 de minute
+descriere: "Antrenament DELF A2 în franceză, clasa a VII-a, tema sărbătorilor și a modei: compréhension de l’oral, production orale, forum despre modă, e-mail de 80–90 de cuvinte, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎄</text><text x="290" y="150" font-size="90" text-anchor="middle">🎂</text><text x="110" y="300" font-size="90" text-anchor="middle">👟</text><text x="290" y="300" font-size="90" text-anchor="middle">💬</text></svg>
+ghiceste:
+  intrebare: "Câte puncte are proba de ascultare din „Évaluation 2”?"
+  variante: "a) 25 · b) 10 · c) 50"
+  raspuns: |
+    **a) 25 de puncte**: documentul 1 are 6 p, documentul 2 are 12 p + 7 p. În total fiecare probă are 25 de puncte, deci 100 în total.
+sectiuni:
+- id: oral
+  titlu: "Compréhension de l'oral"
+  toc: Ascultarea
+  md: |
+    Documentul 1: asociezi **mesaje scurte** (*Bonne fête, Maman !*) cu **imagini**. **Strategie:** privește întâi imaginile și numește în minte ce vezi.
+
+    Documentul 2: un **dialog** despre sărbătoarea preferată. Un exemplu scris de noi:
+
+    *— C'est quand, ton anniversaire ? — Le 9 mars. Je le fête avec toute ma famille et trois amies. — Et Noël, tu aimes ? — Beaucoup ! Mes parents et moi, nous décorons le sapin le 20 décembre. Ce que j'aime le plus, ce sont les réunions de famille.*
+
+    **Întrebări tip:** *Quand est son anniversaire ?* (le 9 mars) · *Avec qui le fête-t-elle ?* (sa famille et trois amies) · *Qui décore le sapin ?* (ses parents et elle) · *Quand ?* (le 20 décembre) · *Qu'est-ce qu'elle aime le plus ?* (les réunions de famille).
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Elle fête son anniversaire seule.* Ce răspuns dai?
+    - În dialog: *avec toute ma famille et trois amies*.
+    - Nu e singură.
+    - **Fals.**
+    :::
+
+    :::randul Rândul tău: câte puncte?
+    Documentul 1 are 6 p, documentul 2 are 12 p + 7 p. Câte puncte are proba de ascultare?
+    raspuns: 25
+    indiciu: 6 + 12 + 7.
+    rezolvare: 6 + 12 + 7 = **25** de puncte.
+    :::
+
+    [[lab delf2]]
+
+    [[mini]]
+- id: orale
+  titlu: "Production orale"
+  toc: Vorbitul
+  md: |
+    Interacțiune: îi pui colegului întrebări despre **ziua lui**. Întrebările din manual (cu cuvintele noastre):
+
+    :::cards
+    **C'est quand, ton anniversaire ?** Când e ziua ta?
+    **Où est-ce que tu le fêtes ?** Unde o sărbătorești?
+    **Qui est-ce que tu invites ?** Pe cine inviți?
+    **Comment vous amusez-vous ?** Cum vă distrați?
+    **Quels cadeaux aimerais-tu recevoir ?** Ce cadouri ți-ar plăcea?
+    :::
+
+    Răspunsuri-model: *Mon anniversaire, c'est le 17 juillet. Je le fête à la maison, avec mes amis. Nous jouons, nous mangeons du gâteau et j'aime recevoir des livres.*
+
+    [[mini]]
+- id: ecrits
+  titlu: "Compréhension des écrits : le forum"
+  toc: Citirea
+  md: |
+    Un forum (scris de noi): trei adolescenți răspund la întrebarea *Faut-il suivre la mode ?*
+
+    *Zoé : Moi, j'aime porter ce qui me plaît. Suivre la mode, c'est faire comme les autres.*
+    *Hugo : Je ne m'intéresse pas à la mode. Je mets des baskets avec un jean, et c'est tout.*
+    *Inès : Pour moi, le style est important. Un bracelet ou une écharpe, ça donne de la personnalité.*
+
+    La sarcină din manual: legi **zece afirmații** de cine le-ar spune: *Je préfère porter des chaussures de sport* → Hugo. *Les accessoires donnent du style à une tenue* → Inès. *Suivre la tendance, c'est s'habiller comme les autres* → Zoé.
+
+    **Strategie:** subliniază în text cuvintele-cheie ale afirmației (*baskets, accessoires, comme les autres*).
+
+    :::test
+    La proba din manual, fiecare adolescent are mai multe afirmații; unele sunt formulate cu alte cuvinte decât în text (*mon truc* = ce îmi place).
+    ---
+    Citește deci **sensul**, nu doar cuvintele: *La mode, ce n'est pas mon truc* înseamnă „nu mă interesează moda”.
+    :::
+
+    [[mini]]
+- id: ecrite
+  titlu: "Production écrite"
+  toc: Scrisul
+  md: |
+    Cerința: răspunzi la întrebarea forumului în **80–90 de cuvinte**. Un model scris de noi:
+
+    *Bonjour ! Pour moi, il ne faut pas suivre la mode. Je préfère porter des vêtements simples et confortables : un jean, un pull et des baskets. J'aime aussi les accessoires, comme un bracelet ou une écharpe, parce qu'ils donnent du style à ma tenue. Le plus important, c'est d'être moi-même et de me sentir à l'aise. Je pense qu'on peut avoir des amis même si on n'est pas à la mode. Et vous, qu'en pensez-vous ?*
+
+    **Structura:** *Bonjour* → *părerea ta* (*Pour moi…, Je pense que…*) → *motive cu* *parce que* → *exemplu* → *întrebare / încheiere*.
+
+    [[mini]]
+pe_scurt:
+- "Fiecare probă are **25 de puncte**; ascultarea: **6 + 12 + 7**."
+- "La ascultare privești **imaginile** și citești **întrebările** înainte."
+- "Vorbit: întrebări despre **zi de naștere**: **Quand ? Où ? Qui ? Comment ?**"
+- "Forum: legi afirmațiile de **autor**; citești **sensul**, nu doar cuvintele."
+- "Scris: **80–90 de cuvinte**: **părere + motive (parce que) + întrebare**."
+greseli:
+- ["Je pense de que…", "*Je pense **que**…*"]
+- ["Parce je préfère.", "*Parce **que** je préfère.*"]
+- ["Les accessoires donne", "*Les accessoires **donnent***"]
+glosar:
+- ["un forum", "un forum de discuții"]
+- ["suivre la mode", "a urma moda"]
+- ["un look soigné", "o ținută îngrijită"]
+- ["être à l'aise", "a te simți confortabil"]
+- ["une tenue", "o ținută"]
+- ["fêter", "a sărbători"]
+- ["un sapin", "un brad"]
+- ["un cadeau", "un cadou"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Évaluation 2 – Entraînement au DELF A2. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[DELF A2](https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2) (France Éducation international): patru competențe, notate fiecare din 25."
+linkuri_subsol:
+- ["bilan-1.html", "Lecția anterioară: Bilan 1"]
+- ["teste-u4.html", "Teste recapitulative cu notă"]
+intrebari:
+- {"id": "f4x-m1", "at": "oral", "sec": "oral", "t": "mcq", "q": "Ce faci întâi la documentul 1?", "o": ["privești imaginile", "scrii eseul", "pleci", "dormi"], "a": 0, "e": "Imaginile."}
+- {"id": "f4x-m2", "at": "oral", "sec": "oral", "t": "tf", "q": "Proba de ascultare are 25 de puncte.", "a": true, "e": "6 + 12 + 7."}
+- {"id": "f4x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„C'est quand, ton anniversaire ?” cere:", "o": ["data", "locul", "cadourile", "invitații"], "a": 0, "e": "Când."}
+- {"id": "f4x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "„La mode, ce n'est pas mon truc” înseamnă:", "o": ["nu mă interesează moda", "adoră moda", "cumpăr haine", "port uniformă"], "a": 0, "e": "Nu e ce îmi place."}
+- {"id": "f4x-1", "at": "final", "sec": "oral", "t": "mcq", "q": "„Décorer le sapin” înseamnă:", "o": ["a împodobi bradul", "a tăia pomul", "a cumpăra un cadou", "a găti"], "a": 0, "e": "Sapin = brad."}
+- {"id": "f4x-2", "at": "final", "sec": "orale", "t": "mcq", "q": "„Où est-ce que tu le fêtes ?” cere:", "o": ["locul", "data", "prețul", "numele"], "a": 0, "e": "Unde."}
+- {"id": "f4x-3", "at": "final", "sec": "ecrits", "t": "match", "q": "Cine ar spune?", "pairs": [["Les accessoires donnent du style.", "Inès"], ["Je mets des baskets avec un jean.", "Hugo"], ["Suivre la mode, c'est faire comme les autres.", "Zoé"]], "e": "Forumul."}
+- {"id": "f4x-4", "at": "final", "sec": "ecrits", "t": "tf", "q": "La citit, răspunsul e în text.", "a": true, "e": "Nu ghicești."}
+- {"id": "f4x-5", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cât de lung e mesajul pentru forum?", "o": ["80–90 de cuvinte", "5 cuvinte", "500 de cuvinte", "o pagină întreagă"], "a": 0, "e": "80–90."}
+- {"id": "f4x-6", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cum îți motivezi părerea?", "o": ["parce que…", "pour que…", "sans que…", "avant que…"], "a": 0, "e": "Parce que."}
+- {"id": "f4x-7", "at": "final", "sec": "ecrite", "t": "tf", "q": "Mesajul se încheie, de obicei, cu o întrebare sau cu o formulă de politețe.", "a": true, "e": "Qu'en pensez-vous ?"}
+- {"id": "f4x-8", "at": "final", "sec": "oral", "t": "mcq", "q": "Ce notezi la ascultare?", "o": ["datele, locurile, numerele", "doar titlul", "nimic", "culoarea hainelor"], "a": 0, "e": "Informațiile precise."}

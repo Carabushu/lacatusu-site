@@ -49680,6 +49680,182 @@ window.BANK = {
   ],
   "unit": "franceza-7-u6"
  },
+ "bilan-1": {
+  "title": "Bilan 1 : recapitulare pentru unitățile 1–4",
+  "subject": "Limba franceză",
+  "url": "franceza-7/bilan-1.html",
+  "q": [
+   {
+    "id": "f4y-m1",
+    "at": "communication",
+    "sec": "communication",
+    "t": "mcq",
+    "q": "Unde cumperi pește?",
+    "o": [
+     "à la poissonnerie",
+     "à la librairie",
+     "à la boulangerie",
+     "à la boucherie"
+    ],
+    "a": 0,
+    "e": "Poissonnerie."
+   },
+   {
+    "id": "f4y-m2",
+    "at": "communication",
+    "sec": "communication",
+    "t": "mcq",
+    "q": "„Une ___ de lait.”",
+    "o": [
+     "bouteille",
+     "sachet",
+     "paquet",
+     "pot"
+    ],
+    "a": 0,
+    "e": "Une bouteille de lait."
+   },
+   {
+    "id": "f4y-m3",
+    "at": "grammaire1",
+    "sec": "grammaire1",
+    "t": "mcq",
+    "q": "„Il ouvre son cadeau.” cu pronume:",
+    "o": [
+     "Il l'ouvre.",
+     "Il le ouvre.",
+     "Il ouvre le.",
+     "Il les ouvre."
+    ],
+    "a": 0,
+    "e": "L'ouvre."
+   },
+   {
+    "id": "f4y-m4",
+    "at": "grammaire2",
+    "sec": "grammaire2",
+    "t": "mcq",
+    "q": "„___ les jours” (toți)",
+    "o": [
+     "tous",
+     "tout",
+     "toute",
+     "toutes"
+    ],
+    "a": 0,
+    "e": "Tous les jours."
+   },
+   {
+    "id": "f4y-1",
+    "at": "final",
+    "sec": "grammaire1",
+    "t": "mcq",
+    "q": "80 în litere:",
+    "o": [
+     "quatre-vingts",
+     "huitante",
+     "octante",
+     "soixante-vingt"
+    ],
+    "a": 0,
+    "e": "Quatre-vingts."
+   },
+   {
+    "id": "f4y-2",
+    "at": "final",
+    "sec": "grammaire1",
+    "t": "mcq",
+    "q": "„Il y a ___ eau.”",
+    "o": [
+     "de l'",
+     "du",
+     "de la",
+     "des"
+    ],
+    "a": 0,
+    "e": "De l'eau."
+   },
+   {
+    "id": "f4y-3",
+    "at": "final",
+    "sec": "grammaire1",
+    "t": "mcq",
+    "q": "„Je ne mange pas ___ viande.”",
+    "o": [
+     "de",
+     "du",
+     "de la",
+     "des"
+    ],
+    "a": 0,
+    "e": "Pas de viande."
+   },
+   {
+    "id": "f4y-4",
+    "at": "final",
+    "sec": "grammaire2",
+    "t": "mcq",
+    "q": "Feminin: „sérieux”",
+    "o": [
+     "sérieuse",
+     "sérieuxe",
+     "sérieuxse",
+     "sérieuze"
+    ],
+    "a": 0,
+    "e": "Sérieuse."
+   },
+   {
+    "id": "f4y-5",
+    "at": "final",
+    "sec": "grammaire2",
+    "t": "mcq",
+    "q": "„Elle ___ à 7 heures.” (se réveiller)",
+    "o": [
+     "se réveille",
+     "te réveille",
+     "me réveille",
+     "nous réveille"
+    ],
+    "a": 0,
+    "e": "Elle se réveille."
+   },
+   {
+    "id": "f4y-6",
+    "at": "final",
+    "sec": "grammaire2",
+    "t": "mcq",
+    "q": "„L'avion est ___ rapide ___ le train.”",
+    "o": [
+     "plus … que",
+     "le plus … que",
+     "aussi … de",
+     "plus … de"
+    ],
+    "a": 0,
+    "e": "Plus … que."
+   },
+   {
+    "id": "f4y-7",
+    "at": "final",
+    "sec": "investigation",
+    "t": "tf",
+    "q": "Thiéboudienne e felul național al Senegalului.",
+    "a": true,
+    "e": "Orez, pește, legume."
+   },
+   {
+    "id": "f4y-8",
+    "at": "final",
+    "sec": "investigation",
+    "t": "tf",
+    "q": "Ceebu jën a fost inclus de UNESCO în 2021 în Lista reprezentativă a patrimoniului imaterial.",
+    "a": true,
+    "e": "Decizia 16.COM 8.b.36."
+   }
+  ],
+  "unit": "franceza-7-u4"
+ },
  "comparer-qualites": {
   "title": "Comparer des qualités : plus, aussi, moins … que",
   "subject": "Limba franceză",
@@ -50424,6 +50600,183 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u6"
+ },
+ "evaluation-2-delf-a2": {
+  "title": "Évaluation 2 : entraînement au DELF A2",
+  "subject": "Limba franceză",
+  "url": "franceza-7/evaluation-2-delf-a2.html",
+  "q": [
+   {
+    "id": "f4x-m1",
+    "at": "oral",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "Ce faci întâi la documentul 1?",
+    "o": [
+     "privești imaginile",
+     "scrii eseul",
+     "pleci",
+     "dormi"
+    ],
+    "a": 0,
+    "e": "Imaginile."
+   },
+   {
+    "id": "f4x-m2",
+    "at": "oral",
+    "sec": "oral",
+    "t": "tf",
+    "q": "Proba de ascultare are 25 de puncte.",
+    "a": true,
+    "e": "6 + 12 + 7."
+   },
+   {
+    "id": "f4x-m3",
+    "at": "orale",
+    "sec": "orale",
+    "t": "mcq",
+    "q": "„C'est quand, ton anniversaire ?” cere:",
+    "o": [
+     "data",
+     "locul",
+     "cadourile",
+     "invitații"
+    ],
+    "a": 0,
+    "e": "Când."
+   },
+   {
+    "id": "f4x-m4",
+    "at": "ecrits",
+    "sec": "ecrits",
+    "t": "mcq",
+    "q": "„La mode, ce n'est pas mon truc” înseamnă:",
+    "o": [
+     "nu mă interesează moda",
+     "adoră moda",
+     "cumpăr haine",
+     "port uniformă"
+    ],
+    "a": 0,
+    "e": "Nu e ce îmi place."
+   },
+   {
+    "id": "f4x-1",
+    "at": "final",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "„Décorer le sapin” înseamnă:",
+    "o": [
+     "a împodobi bradul",
+     "a tăia pomul",
+     "a cumpăra un cadou",
+     "a găti"
+    ],
+    "a": 0,
+    "e": "Sapin = brad."
+   },
+   {
+    "id": "f4x-2",
+    "at": "final",
+    "sec": "orale",
+    "t": "mcq",
+    "q": "„Où est-ce que tu le fêtes ?” cere:",
+    "o": [
+     "locul",
+     "data",
+     "prețul",
+     "numele"
+    ],
+    "a": 0,
+    "e": "Unde."
+   },
+   {
+    "id": "f4x-3",
+    "at": "final",
+    "sec": "ecrits",
+    "t": "match",
+    "q": "Cine ar spune?",
+    "pairs": [
+     [
+      "Les accessoires donnent du style.",
+      "Inès"
+     ],
+     [
+      "Je mets des baskets avec un jean.",
+      "Hugo"
+     ],
+     [
+      "Suivre la mode, c'est faire comme les autres.",
+      "Zoé"
+     ]
+    ],
+    "e": "Forumul."
+   },
+   {
+    "id": "f4x-4",
+    "at": "final",
+    "sec": "ecrits",
+    "t": "tf",
+    "q": "La citit, răspunsul e în text.",
+    "a": true,
+    "e": "Nu ghicești."
+   },
+   {
+    "id": "f4x-5",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "mcq",
+    "q": "Cât de lung e mesajul pentru forum?",
+    "o": [
+     "80–90 de cuvinte",
+     "5 cuvinte",
+     "500 de cuvinte",
+     "o pagină întreagă"
+    ],
+    "a": 0,
+    "e": "80–90."
+   },
+   {
+    "id": "f4x-6",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "mcq",
+    "q": "Cum îți motivezi părerea?",
+    "o": [
+     "parce que…",
+     "pour que…",
+     "sans que…",
+     "avant que…"
+    ],
+    "a": 0,
+    "e": "Parce que."
+   },
+   {
+    "id": "f4x-7",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "tf",
+    "q": "Mesajul se încheie, de obicei, cu o întrebare sau cu o formulă de politețe.",
+    "a": true,
+    "e": "Qu'en pensez-vous ?"
+   },
+   {
+    "id": "f4x-8",
+    "at": "final",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "Ce notezi la ascultare?",
+    "o": [
+     "datele, locurile, numerele",
+     "doar titlul",
+     "nimic",
+     "culoarea hainelor"
+    ],
+    "a": 0,
+    "e": "Informațiile precise."
+   }
+  ],
+  "unit": "franceza-7-u4"
  },
  "evaluation-delf-a2": {
   "title": "Évaluation 3 : entraînement au DELF A2",

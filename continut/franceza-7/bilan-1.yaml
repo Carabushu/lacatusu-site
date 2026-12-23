@@ -1,0 +1,141 @@
+slug: bilan-1
+titlu: "Bilan 1 : recapitulare pentru unitățile 1–4"
+eticheta: "Limba franceză · Unitatea 4 · Bilan 1"
+intrebare: "Ce trebuie să știi din primele patru unități de franceză, pe o singură pagină?"
+intro: "Pagina **Bilan 1** din manual: recapitulare pentru **unitățile 1–4**. Treci prin **comunicare** (cumpărături, dialoguri), **vocabular** (magazine, haine), **gramatică** (partitiv, pronume, numere, *tout*, verbe reflexive, adjective, comparativ) și prin **investigația** despre bucătăria francofonă."
+durata: cam 35 de minute
+descriere: "Bilan 1 franceză clasa a VII-a, unitățile 1–4: magazine, cantități, articolul partitiv, pronumele COD, numere 60–100, tout, verbe reflexive, acordul adjectivelor, comparativ și superlativ, thiéboudienne."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🛒</text><text x="290" y="150" font-size="90" text-anchor="middle">👗</text><text x="110" y="300" font-size="90" text-anchor="middle">🍲</text><text x="290" y="300" font-size="90" text-anchor="middle">📋</text></svg>
+ghiceste:
+  intrebare: "Cum se scrie 71 în litere?"
+  variante: "a) soixante et onze · b) septante et un · c) soixante-onze"
+  raspuns: |
+    **a) soixante et onze.** În Franța nu se spune *septante*: 70 = *soixante-dix*, 71 = *soixante et onze*, 80 = *quatre-vingts*, 90 = *quatre-vingt-dix*.
+sectiuni:
+- id: communication
+  titlu: "Communication et vocabulaire"
+  toc: Comunicare și vocabular
+  md: |
+    **La magazin.** Vânzătorul întreabă *Vous désirez ?* / *Et avec ceci ?* / *Ce sera tout ?*; tu spui *Je voudrais…, s'il vous plaît.*
+
+    | Magazinul | Ce vinde |
+    |---|---|
+    | *la boulangerie* | pâine, croissante |
+    | *la boucherie* | carne |
+    | *la charcuterie* | mezeluri (șuncă, cârnați) |
+    | *la crémerie* | lapte, brânză, smântână |
+    | *la poissonnerie* | pește |
+    | *l'épicerie* | alimente de bază |
+    | *la librairie* | cărți |
+
+    **Cantități:** *une bouteille de lait, un paquet de fromage râpé, un pot de crème, un sachet de sucre, six œufs.* După cantitate vine **de** fără articol.
+
+    **Dialog:** *— Bonjour, Léa ! Comment ça va ? — Très bien, merci, et toi ? — Tu veux m'accompagner ? — Avec plaisir !* Întrebări utile: *Tu aimes… ?* (gusturi), *À quelle heure te réveilles-tu ?* (program), *C'est quand, la fête ?* (dată), *Tu préfères… ou… ?* (comparație).
+
+    [[lab bilan]]
+
+    [[mini]]
+- id: grammaire1
+  titlu: "Grammaire : partitif, COD, nombres, tout"
+  toc: Partitiv, COD, numere
+  md: |
+    **Articolul partitiv** (o parte din ceva): *du lait, du beurre, de la farine, de l'eau, des pâtes*; după negație: *Je ne mange pas **de** viande.*
+
+    **Pronumele COD** înlocuiește complementul direct: *Il ouvre son cadeau → Il **l'**ouvre. J'invite mes amis → Je **les** invite. Tu achètes les gâteaux → Tu **les** achètes.* (*le / la / l' / les* stă înaintea verbului.)
+
+    **Numere:** 61 *soixante et un*, 70 *soixante-dix*, 71 *soixante et onze*, 80 *quatre-vingts*, 89 *quatre-vingt-neuf*, 97 *quatre-vingt-dix-sept*, 100 *cent*.
+
+    **Tout:** *tout* (m. sg.), *toute* (f. sg.), *tous* (m. pl.), *toutes* (f. pl.): *tous les jours, toute la soirée, tout le monde, toutes les filles.*
+
+    :::rezolvat Exemplu rezolvat: pronumele COD
+    Înlocuiește complementul: *Elle décore le sapin.*
+    - Găsești complementul direct: *le sapin* (la ce întrebi „pe cine / ce?”).
+    - *Sapin* e masculin singular, deci pronumele e *le*, care devine *l'* înaintea unei vocale.
+    - Îl pui înaintea verbului: *Elle **le** décore.* (verbul începe cu consoană, deci rămâne *le*).
+    :::
+
+    :::randul Rândul tău: numărul 71
+    Scrie în litere numărul 71.
+    raspuns: soixante et onze / soixante-et-onze
+    indiciu: 60 + 11.
+    rezolvare: 71 = ***soixante et onze*** (la fel ca 61 = *soixante et un*).
+    :::
+
+    [[mini]]
+- id: grammaire2
+  titlu: "Grammaire : verbe, adjectifs, comparatif"
+  toc: Verbe, adjective, comparativ
+  md: |
+    **Verbe reflexive la prezent:** *je me réveille, tu te douches, elle s'habille, nous nous préparons, ils se dépêchent, elle se repose, il s'occupe de ses devoirs.*
+
+    **Adjective (acord):** *actif → active; organisé → organisée; sérieux → sérieuse; gentil → gentille; violet → violette; léger → légère; gros → grosse; gris → grise; neuf → neuves* (la plural feminin).
+
+    **Comparativ și superlativ:** *plus / moins / aussi + adjectiv + que*: *L'avion est plus rapide que le train.* Superlativ: *le / la / les plus…*: *Paris est la ville la plus visitée.*
+
+    **Verbe frecvente:** *vouloir (je veux, il veut, vous voulez), boire (vous buvez), devoir (il doit), mettre (ils mettent).*
+
+    [[lab verbes]]
+
+    [[mini]]
+- id: investigation
+  titlu: "Investigation : le Thiéboudienne"
+  toc: Thiéboudienne
+  md: |
+    Manualul cere o investigație: **sunt aceleași mâncăruri în țările francofone ca în Franța?** Exemplul: **thiéboudienne** (*ceebu jën* în wolof, „orez cu pește”), felul de mâncare național al **Senegalului**, făcut cu orez fiert într-un sos picant pe bază de roșii, cu pește și legume (morcov, vânătă, varză, ardei).
+
+    :::cards
+    **le colombo** Antile
+    **la carbonade** Belgia
+    **la raclette** Elveția
+    **le couscous** Africa de Nord
+    **la bouillabaisse** Provence
+    :::
+
+    :::test
+    Manualul spune că thiéboudienne e „inscris în patrimoniul mondial UNESCO” și că gătitul durează cam **3 ore**. La test scrii ce spune textul.
+    ---
+    UNESCO l-a inclus în **2021** (sub numele *Ceebu jën*) în **Lista reprezentativă a patrimoniului cultural imaterial al umanității**. Nu este „patrimoniu mondial” în sensul clădirilor și al siturilor naturale.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Magazine: **boulangerie, boucherie, charcuterie, crémerie, poissonnerie, épicerie, librairie**; cantități: **un paquet de, un pot de, une bouteille de**."
+- "Partitiv: **du, de la, de l', des**; după negație: **pas de**."
+- "COD: **le, la, l', les** înaintea verbului: **Il l'ouvre**."
+- "Numere: **soixante et onze (71)**, **quatre-vingts (80)**, **quatre-vingt-dix-sept (97)**, **cent**."
+- "Reflexive: **je me réveille, elle se douche, il s'habille**; comparativ: **plus / moins / aussi … que**."
+greseli:
+- ["septante et un", "***soixante et onze*** (71)"]
+- ["Il ouvre le, son cadeau", "*Il **l'**ouvre.*"]
+- ["tout les jours", "***tous** les jours*"]
+- ["Je ne mange pas de la viande.", "*Je ne mange pas **de** viande.*"]
+glosar:
+- ["la boulangerie", "brutăria"]
+- ["la crémerie", "magazinul de lactate"]
+- ["la charcuterie", "mezelăria"]
+- ["un sachet", "un plic / pliculeț"]
+- ["le partitif", "articolul partitiv"]
+- ["un COD", "complement direct"]
+- ["réputé(e)", "renumit"]
+- ["une spécialité", "o specialitate culinară"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Bilan 1 (unitățile 1–4) și Investigation. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Ceebu Jën](https://ich.unesco.org/en/decisions/16.COM/8.b.36) (UNESCO, decizia 16.COM 8.b.36, 2021): arta culinară a Senegalului, Lista reprezentativă a patrimoniului cultural imaterial."
+- "[Thieboudienne](https://en.wikipedia.org/wiki/Thieboudienne) (Wikipedia): fel național din Senegal, orez, pește și sos de roșii; *ceeb* = orez, *jën* = pește în wolof."
+linkuri_subsol:
+- ["a-chacun-son-style.html", "Lecția anterioară: Recapitulare U4"]
+- ["evaluation-2-delf-a2.html", "Lecția următoare: Évaluation 2, antrenament DELF A2"]
+intrebari:
+- {"id": "f4y-m1", "at": "communication", "sec": "communication", "t": "mcq", "q": "Unde cumperi pește?", "o": ["à la poissonnerie", "à la librairie", "à la boulangerie", "à la boucherie"], "a": 0, "e": "Poissonnerie."}
+- {"id": "f4y-m2", "at": "communication", "sec": "communication", "t": "mcq", "q": "„Une ___ de lait.”", "o": ["bouteille", "sachet", "paquet", "pot"], "a": 0, "e": "Une bouteille de lait."}
+- {"id": "f4y-m3", "at": "grammaire1", "sec": "grammaire1", "t": "mcq", "q": "„Il ouvre son cadeau.” cu pronume:", "o": ["Il l'ouvre.", "Il le ouvre.", "Il ouvre le.", "Il les ouvre."], "a": 0, "e": "L'ouvre."}
+- {"id": "f4y-m4", "at": "grammaire2", "sec": "grammaire2", "t": "mcq", "q": "„___ les jours” (toți)", "o": ["tous", "tout", "toute", "toutes"], "a": 0, "e": "Tous les jours."}
+- {"id": "f4y-1", "at": "final", "sec": "grammaire1", "t": "mcq", "q": "80 în litere:", "o": ["quatre-vingts", "huitante", "octante", "soixante-vingt"], "a": 0, "e": "Quatre-vingts."}
+- {"id": "f4y-2", "at": "final", "sec": "grammaire1", "t": "mcq", "q": "„Il y a ___ eau.”", "o": ["de l'", "du", "de la", "des"], "a": 0, "e": "De l'eau."}
+- {"id": "f4y-3", "at": "final", "sec": "grammaire1", "t": "mcq", "q": "„Je ne mange pas ___ viande.”", "o": ["de", "du", "de la", "des"], "a": 0, "e": "Pas de viande."}
+- {"id": "f4y-4", "at": "final", "sec": "grammaire2", "t": "mcq", "q": "Feminin: „sérieux”", "o": ["sérieuse", "sérieuxe", "sérieuxse", "sérieuze"], "a": 0, "e": "Sérieuse."}
+- {"id": "f4y-5", "at": "final", "sec": "grammaire2", "t": "mcq", "q": "„Elle ___ à 7 heures.” (se réveiller)", "o": ["se réveille", "te réveille", "me réveille", "nous réveille"], "a": 0, "e": "Elle se réveille."}
+- {"id": "f4y-6", "at": "final", "sec": "grammaire2", "t": "mcq", "q": "„L'avion est ___ rapide ___ le train.”", "o": ["plus … que", "le plus … que", "aussi … de", "plus … de"], "a": 0, "e": "Plus … que."}
+- {"id": "f4y-7", "at": "final", "sec": "investigation", "t": "tf", "q": "Thiéboudienne e felul național al Senegalului.", "a": true, "e": "Orez, pește, legume."}
+- {"id": "f4y-8", "at": "final", "sec": "investigation", "t": "tf", "q": "Ceebu jën a fost inclus de UNESCO în 2021 în Lista reprezentativă a patrimoniului imaterial.", "a": true, "e": "Decizia 16.COM 8.b.36."}
