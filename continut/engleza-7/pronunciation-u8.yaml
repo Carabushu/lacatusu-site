@@ -1,0 +1,114 @@
+slug: pronunciation-u8
+titlu: 'Pronunciation: sunetele /f/, /v/ și /b/'
+eticheta: Limba engleză · Unitatea 8 · Lecția 13 din 15
+intrebare: Cum deosebești „very” de „berry” și „ferry” doar din pronunție?
+intro: '**Pronunție**: trei sunete care se confundă ușor: **/f/** (*fan*), **/v/** (*van*) și **/b/** (*ban*). Afli unde pui buzele și dinții pentru fiecare și exersezi perechi de cuvinte care diferă doar printr-un sunet. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 20 de minute
+descriere: 'Pronunția sunetelor /f/, /v/ și /b/ în engleză, clasa a VII-a: poziția buzelor și a dinților, perechi de cuvinte, exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire cu unde de sunet"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="90" width="230" height="140" rx="26" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 230l-12 56 58-42" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><path d="M100 160q20-40 40 0t40 0t40 0" fill="none" stroke="#b4530a" stroke-width="10" stroke-linecap="round"/><path d="M310 130q30 30 0 60M335 110q48 50 0 100" fill="none" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Care cuvânt se pronunță cu dinții de sus pe buza de jos, fără vibrația gâtului?
+  variante: a) van · b) fan · c) ban
+  raspuns: |
+    **b)** *Fan* începe cu /f/: dinții pe buză, doar aer. *Van* are /v/ (cu vibrație), iar *ban* are /b/ (buzele lipite).
+sectiuni:
+- id: sunete
+  titlu: Unde pui buzele
+  toc: Sunetele
+  md: |
+    Pune mâna pe gât și spune sunetele:
+
+    :::cards
+    ***/f/*** în *fan, fine, five*: **dinții de sus pe buza de jos**, aer, **fără vibrație**.
+    ***/v/*** în *van, very, visit*: **aceeași poziție** ca la /f/, dar gâtul **vibrează**.
+    ***/b/*** în *ban, berry, book*: **buzele lipite**, apoi se desfac cu un mic „pocnet”; gâtul vibrează.
+    ***fan – van – ban*** trei cuvinte, trei sunete diferite.
+    ***ferry – very – berry*** vapor – foarte – boabă.
+    ***safe – save*** /f/ față de /v/ la sfârșitul cuvântului.
+    :::
+
+    Atenție la **of** /əv/, **have** /hæv/, **love** /lʌv/: se termină în **/v/**, nu în /f/.
+
+    [[lab fvb]]
+
+    [[mini]]
+- id: exersare
+  titlu: Exersează perechile
+  toc: Exersare
+  md: |
+    Spune încet perechile, apoi mai repede. Simți diferența: /f/ nu vibrează, /v/ vibrează.
+
+    :::rezolvat Exemplu rezolvat: ce sunet lipsește?
+    *Thank you ___ery much.* Ce literă completează cuvântul pentru „foarte”?
+    - „Foarte” în engleză e *very*.
+    - Începe cu dinții pe buză și gât care vibrează.
+    - Sunetul este **/v/**, litera **v**.
+    :::
+
+    :::randul Rândul tău: ce literă lipsește?
+    *Marco picks a ___erry.* (b / v / f) Cuvântul e *berry* (o boabă de fructe de pădure). Ce literă scrii?
+    raspuns: b
+    indiciu: Pentru /b/ buzele se lipesc.
+    rezolvare: **b**: *berry* /ˈberi/.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: Ce reții pentru test
+  toc: La test
+  md: |
+    Citind cu voce tare un text cu *village, forest, fantastic, buses*, ai nevoie de cele trei sunete.
+
+    :::test
+    Se poate cere: „Spune cuvintele cu /f/, /v/ și /b/” dintr-un text. Răspuns: grupezi *fantastic, forget* (/f/), *village, visit* (/v/) și *beautiful, buses* (/b/).
+    ---
+    Pentru un vorbitor de română, /v/ e ușor (ca în „vază”). Dificultatea e să **nu** spui /f/ la sfârșitul cuvintelor ca *have, live*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**/f/**: dinții pe buza de jos, **fără** vibrație.'
+- '**/v/**: aceeași poziție, **cu** vibrație în gât.'
+- '**/b/**: **buzele lipite**, apoi pocnet.'
+- '*Fan – van – ban* diferă printr-un singur sunet.'
+- '*Of, have, love* se termină în **/v/**.'
+greseli:
+- - „fery” pentru very
+  - '**very** /ˈveri/ cu vibrație'
+- - „lof” pentru love
+  - '**love** /lʌv/ se termină în /v/'
+- - „ban” în loc de van
+  - '**van** /væn/ (dubă), **ban** /bæn/ (interdicție)'
+glosar:
+- - /f/
+  - dinți pe buză, fără vibrație
+- - /v/
+  - dinți pe buză, cu vibrație
+- - /b/
+  - buze lipite, cu vibrație
+- - ferry
+  - vapor care traversează apa
+- - berry
+  - boabă (fruct)
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, Unitatea 8, pagina „Pronunciation” (rubrica din manual). Exemplele, dialogurile și exercițiile sunt scrise de noi. Transcrierile fonetice (IPA) după dicționarele Cambridge și Oxford Learner’s.
+linkuri_subsol:
+- - river-article.html
+  - 'Lecția anterioară: Writing: An article for the school magazine'
+- - get-it-right-u8.html
+  - 'Lecția următoare: Get it right: will, should'
+intrebari:
+- {id: e8pr-m1, at: sunete, sec: sunete, t: mcq, q: 'Care sunet vibrează în gât?', o: [/v/, /f/, niciunul, amândouă la fel], a: 0, e: /v/ vibrează (dar și /b/); /f/ nu.}
+- {id: e8pr-m2, at: sunete, sec: sunete, t: mcq, q: Pentru /b/ buzele…, o: [se lipesc, stau deschise, ating dinții, vibrează], a: 0, e: Se lipesc.}
+- {id: e8pr-m3, at: sunete, sec: sunete, t: mcq, q: Pentru /f/ dinții de sus ating…, o: [buza de jos, limba, buza de sus, cerul gurii], a: 0, e: Buza de jos.}
+- {id: e8pr-m4, at: exersare, sec: exersare, t: mcq, q: Cuvântul „foarte” începe cu…, o: [/v/, /f/, /b/, /h/], a: 0, e: Very.}
+- {id: e8pr-m5, at: exersare, sec: exersare, t: mcq, q: 'Care cuvânt se termină în /v/?', o: [love, safe, leaf, wolf], a: 0, e: Love.}
+- {id: e8pr-m6, at: test, sec: test, t: mcq, q: 'Care cuvânt are /f/ la început?', o: [fantastic, village, beautiful, visit], a: 0, e: Fantastic.}
+- {id: e8pr-1, at: final, sec: sunete, t: mcq, q: /f/ și /v/ diferă prin…, o: [vibrația gâtului, poziția limbii, lungime, accent], a: 0, e: Vibrație.}
+- {id: e8pr-2, at: final, sec: sunete, t: tf, q: La /b/ buzele se lipesc., a: true, e: Da.}
+- {id: e8pr-3, at: final, sec: exersare, t: mcq, q: 'Care șir de sunete corespunde cuvintelor fan – van – ban?', o: [/f/ – /v/ – /b/, /b/ – /f/ – /v/, /v/ – /b/ – /f/, toate /f/], a: 0, e: 'Fan /f/, van /v/, ban /b/.'}
+- {id: e8pr-4, at: final, sec: exersare, t: mcq, q: „of” se termină în…, o: [/v/, /f/, /b/, /p/], a: 0, e: /əv/.}
+- {id: e8pr-5, at: final, sec: test, t: tf, q: Village începe cu /v/., a: true, e: Da.}
+- {id: e8pr-6, at: final, sec: sunete, t: match, q: Potrivește cuvântul cu sunetul lui., pairs: [[fan, /f/ la început], [van, /v/ la început], [ban, /b/ la început], [save, /v/ la final]], e: Sunetele.}
+- {id: e8pr-7, at: final, sec: test, t: mcq, q: 'Care cuvânt are /b/?', o: [beautiful, fantastic, visit, five], a: 0, e: Beautiful.}

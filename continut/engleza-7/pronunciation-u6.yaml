@@ -1,0 +1,114 @@
+slug: pronunciation-u6
+titlu: 'Pronunciation: been (/biːn/ și /bɪn/)'
+eticheta: Limba engleză · Unitatea 6 · Lecția 11 din 13
+intrebare: De ce „been” se aude uneori ca „bin” (coș de gunoi)?
+intro: '**Pronunție**: cuvântul *been* are **două pronunții**. Forma **tare** /biːn/ (vocala lungă) și forma **slabă** /bɪn/ (vocala scurtă, ca în *bin* = coș de gunoi). Afli când se folosește fiecare și exersezi cu propoziții scrise de noi. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 20 de minute
+descriere: 'Pronunția lui been în engleză, clasa a VII-a: forma tare /biːn/ și forma slabă /bɪn/, cu exemple și exerciții de ascultare.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire cu unde de sunet"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="90" width="230" height="140" rx="26" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 230l-12 56 58-42" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><path d="M100 160q20-40 40 0t40 0t40 0" fill="none" stroke="#b4530a" stroke-width="10" stroke-linecap="round"/><path d="M310 130q30 30 0 60M335 110q48 50 0 100" fill="none" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: „I’ve been waiting for you.” Cum se aude de obicei „been” aici?
+  variante: a) lung, ca în „bean” (fasole) · b) scurt, ca în „bin” · c) nu se aude deloc
+  raspuns: |
+    **b)** În mijlocul propoziției, când nu e accentuat, *been* e slab: /bɪn/, la fel ca *bin*.
+sectiuni:
+- id: regula
+  titlu: Două forme, o regulă
+  toc: Regula
+  md: |
+    Cuvântul *been* e participiul lui *be*. În vorbirea de zi cu zi îl auzi în două feluri:
+
+    :::cards
+    ***been /biːn/*** Forma **tare**: vocala lungă, ca în *bean* (fasole). O auzi când *been* e **accentuat** sau stă la **sfârșitul** propoziției.
+    ***been /bɪn/*** Forma **slabă**: vocala scurtă, ca în *bin* (coș). O auzi când *been* e în **mijlocul** propoziției, înaintea altui cuvânt.
+    ***Where have you been?*** La sfârșit → forma **tare** /biːn/.
+    ***I've been working.*** Înaintea lui *working* → forma **slabă** /bɪn/.
+    ***Yes, I have been.*** Răspuns scurt, la final → **tare**.
+    ***They've been playing.*** Înaintea unui verb în -ing → **slabă**.
+    :::
+
+    Forma slabă apare mai ales în **present perfect continuous** (*have been + -ing*), tocmai structura din Unitatea 6.
+
+    [[lab sunete]]
+
+    [[mini]]
+- id: exersare
+  titlu: Exersează cu propoziții
+  toc: Exersare
+  md: |
+    Spune propozițiile cu voce tare, apoi atinge-le ca să compari. Întâi hotărăști: **tare** sau **slabă**?
+
+    :::rezolvat Exemplu rezolvat: tare sau slabă?
+    *She has been learning the guitar.* Cum se pronunță *been*?
+    - *Been* e urmat de *learning*, deci stă în mijlocul propoziției.
+    - Nu e accentuat, deci vocala se scurtează.
+    - Rezultat: forma **slabă**, /bɪn/.
+    :::
+
+    :::randul Rândul tău: câte cuvinte?
+    *Where have you been? I've been looking for you.* În câte locuri se aude **forma slabă** a lui *been*?
+    raspuns: 1
+    indiciu: Primul *been* e la sfârșitul întrebării (tare). Al doilea e înaintea lui *looking*.
+    rezolvare: **1**: doar în *I've been looking* (slabă). *Where have you been?* are forma tare.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: Ce reții pentru test
+  toc: La test
+  md: |
+    Pe hârtie nu se vede diferența, dar la ascultare sau la citit cu voce tare contează. Pentru **ortografie** nu confunda cuvintele: *been* (participiu) și *bin* (coș) se scriu diferit, deși uneori se aud la fel.
+
+    :::test
+    Se poate cere: „Spune cum pronunți *been* în fiecare propoziție” sau „Ce cuvânt se aude ca *bin*?”. Răspuns: **forma slabă /bɪn/** în mijlocul propoziției, **/biːn/** la final.
+    ---
+    Unele accente (de exemplu cel american) pronunță *been* mai des ca /bɪn/. La școală înveți varianta din manual, dar acum știi că ambele există.
+    :::
+
+    [[mini]]
+pe_scurt:
+- '*Been* are două forme: **tare** /biːn/ și **slabă** /bɪn/.'
+- 'La **sfârșitul** propoziției sau când e accentuat: forma **tare**.'
+- 'În **mijlocul** propoziției, înaintea altui cuvânt: forma **slabă**.'
+- Forma slabă apare des în *have been + -ing*.
+- '*Bin* (coș) se scrie altfel, dar seamănă cu forma **slabă**.'
+greseli:
+- - I’ve /biːn/ working all day (lung peste tot)
+  - I’ve **/bɪn/** working all day (scurt, în mijloc)
+- - Where have you /bɪn/? (scurt la final)
+  - Where have you **/biːn/**? (lung la final)
+- - been se scrie „bin”
+  - '**been** (participiu) ≠ **bin** (coș)'
+glosar:
+- - been
+  - participiul lui be; /biːn/ sau /bɪn/
+- - strong form
+  - 'forma tare: vocala lungă'
+- - weak form
+  - 'forma slabă: vocala scurtă'
+- - bin
+  - coș de gunoi
+- - bean
+  - fasole
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, pagina „Pronunciation” (rubrica din manual). Exemplele, dialogurile și exercițiile sunt scrise de noi. Transcrierile fonetice (IPA) după dicționarele Cambridge și Oxford Learner’s.
+linkuri_subsol:
+- - blog-entry.html
+  - 'Lecția anterioară: Writing: A blog entry'
+- - get-it-right-u6.html
+  - 'Lecția următoare: Get it right: present perfect continuous'
+intrebari:
+- {id: e6pr-m1, at: regula, sec: regula, t: mcq, q: '„Where have you ___?” La sfârșit, been se aude…', o: [tare /biːn/, slab /bɪn/, ca „ben”, nu se aude], a: 0, e: 'La final: forma tare.'}
+- {id: e6pr-m2, at: regula, sec: regula, t: mcq, q: Forma slabă a lui been rimează cu…, o: [bin, bean, born, band], a: 0, e: /bɪn/ = bin.}
+- {id: e6pr-m3, at: regula, sec: regula, t: mcq, q: În „I’ve been working” been e…, o: [slab, tare, mut, accentuat], a: 0, e: 'Înaintea unui alt cuvânt: slab.'}
+- {id: e6pr-m4, at: exersare, sec: exersare, t: mcq, q: În „She has been learning” been se aude…, o: [/bɪn/, /biːn/, /ben/, /bɔːn/], a: 0, e: Slab.}
+- {id: e6pr-m5, at: exersare, sec: exersare, t: mcq, q: 'Care propoziție are been tare?', o: ['Yes, I have been.', I’ve been reading., He’s been running., We’ve been waiting.], a: 0, e: 'Răspuns scurt, la final.'}
+- {id: e6pr-m6, at: test, sec: test, t: mcq, q: 'Ce înseamnă „bean”?', o: [fasole, coș, bere, bancă], a: 0, e: Bean = fasole.}
+- {id: e6pr-1, at: final, sec: regula, t: mcq, q: '„Where have you been?” Cum se aude been?', o: [tare /biːn/, slab /bɪn/, ca „bone”, nu se aude], a: 0, e: 'La sfârșit, tare.'}
+- {id: e6pr-2, at: final, sec: regula, t: tf, q: Forma slabă a lui been are vocala scurtă., a: true, e: 'Da: /bɪn/.'}
+- {id: e6pr-3, at: final, sec: exersare, t: mcq, q: În „They’ve been playing” been e…, o: [slab, tare, nepronunțat, accentuat], a: 0, e: 'Înaintea unui verb: slab.'}
+- {id: e6pr-4, at: final, sec: exersare, t: mcq, q: 'Pe care cuvânt îl confunzi ca sunet cu forma slabă?', o: [bin, bean, born, beer], a: 0, e: /bɪn/.}
+- {id: e6pr-5, at: final, sec: test, t: tf, q: Been (participiu) și bin (coș) se scriu la fel., a: false, e: Se scriu diferit.}
+- {id: e6pr-6, at: final, sec: regula, t: match, q: Potrivește propoziția cu forma lui been., pairs: [['Where have you been?', 'tare, la final'], [I’ve been waiting., 'slabă, în mijloc'], [bin, coș de gunoi], [bean, fasole]], e: 'Tare la final, slabă în mijloc.'}
+- {id: e6pr-7, at: final, sec: test, t: mcq, q: 'Unde apare forma slabă mai des?', o: [have been + -ing, la final de propoziție, în răspunsuri scurte, nicăieri], a: 0, e: Present perfect continuous.}
