@@ -1,0 +1,60 @@
+<div class="lab" id="lab-tsunami">
+<h3>Laborator: tsunami din larg până la țărm</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: val, maree sau tsunami?</button></div>
+<div data-k="ex">
+<svg viewBox="0 0 400 220" role="img" aria-label="Fundul mării urcă spre țărm; pe suprafață, unda tsunami își micșorează viteza și își mărește amplitudinea pe măsură ce adâncimea scade">
+<path id="ts-w" d="" fill="#4ea8de" opacity=".85"/><path id="ts-f" d="" fill="#8a6a3b"/>
+<line x1="10" y1="90" x2="390" y2="90" stroke="currentColor" stroke-dasharray="4 4" opacity=".35"/>
+<text x="14" y="30" font-size="16" fill="currentColor" font-weight="700">larg</text><text x="386" y="30" font-size="16" fill="currentColor" font-weight="700" text-anchor="end">țărm</text>
+</svg>
+<label style="display:block">Adâncimea apei: <b id="ts-d">4000</b> m <input type="range" id="ts-r" min="5" max="4000" step="5" value="4000"></label>
+<div class="out" id="ts-o" aria-live="polite"></div></div>
+<div data-k="joc" hidden><div class="out" id="ts-q"></div><div class="tabs" id="ts-b" style="flex-wrap:wrap"></div><div class="out" id="ts-r2" aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Model simplificat, <b>nu se cere la test</b>: viteza undelor lungi în apă de adâncime d este v = √(g · d), iar amplitudinea crește cam cu (adâncimea inițială / adâncimea nouă)<sup>1/4</sup>, pornind de la 1 m în larg. Desen schematic, nu la scară.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-tsunami'), $ = id => document.getElementById(id);
+const f0 = x => String(Math.round(x)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+function ex() {
+  const d = +$('ts-r').value; $('ts-d').textContent = f0(d);
+  const v = Math.sqrt(10 * d), A = Math.min(12, Math.pow(4000 / d, 0.25));
+  $('ts-o').innerHTML = `La ${f0(d)} m adâncime: viteza ≈ <b>${f0(v)} m/s</b> (≈ ${f0(v * 3.6)} km/h), iar amplitudinea ≈ <b>${String(+A.toFixed(1)).replace('.', ',')} m</b>, dacă în larg era 1 m. Pe măsură ce apa devine mai puțin adâncă, unda <b>încetinește</b>, dar amplitudinea <b>crește</b>.`;
+  let w = 'M0 220 L0 90', fl = 'M0 220';
+  for (let x = 0; x <= 400; x += 4) {
+    const dd = d; const bottom = 120 + 90 * (1 - dd / 4000);
+    const amp = 11 * Math.min(A, 12);
+    const y = 90 - amp * Math.exp(-Math.pow((x - 200) / 70, 2)) * 1.0;
+    w += ` L${x} ${y.toFixed(1)}`; fl += ` L${x} ${bottom.toFixed(1)}`;
+  }
+  w += ' L400 220Z'; fl += ' L400 220Z';
+  $('ts-w').setAttribute('d', w); $('ts-f').setAttribute('d', fl);
+}
+$('ts-r').addEventListener('input', ex); ex();
+const Q = [
+  ['Se formează la suprafața unui lac sau a mării, produs de vânt sau de o ambarcațiune.', 'val', 'Valul obișnuit se propagă la suprafața apei.'],
+  ['Variația periodică, zilnică, a nivelului apei, produsă în special de atracția Lunii și a Soarelui.', 'maree', 'Mareea e legată de atracția gravitațională a Lunii și a Soarelui.'],
+  ['Undă care se propagă prin toată masa apei, după un cutremur puternic subacvatic.', 'tsunami', 'Tsunamiul (val seismic) se propagă în toată masa apei.'],
+  ['Cuvânt japonez care înseamnă „val de port”.', 'tsunami', 'tsu = port, nami = val.'],
+  ['Poate fi produs de vânt, de variația bruscă a presiunii atmosferice sau de cutremure.', 'val', 'Manualul enumeră aceste cauze pentru val.'],
+  ['Apele se retrag brusc de la țărm, apoi vine un zid de apă.', 'tsunami', 'Retragerea apei poate anunța un tsunami.']
+];
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+let order = [], qi = 0, ok = 0, miss = false;
+const N = {val: 'val', maree: 'maree', tsunami: 'tsunami'};
+function ask() {
+  if (qi >= order.length) { $('ts-q').textContent = ''; $('ts-b').innerHTML = ''; $('ts-r2').innerHTML = `<span style="color:var(--good)">✔ Gata: ${ok} din ${order.length} din prima încercare.</span> <button id="ts-again">Încă o dată</button>`; $('ts-again').onclick = begin; return; }
+  miss = false; const q = order[qi]; $('ts-q').innerHTML = `<b>${qi + 1}/${order.length}.</b> ${q[0]}`; $('ts-r2').textContent = '';
+  $('ts-b').innerHTML = '<button data-v="val">val obișnuit</button><button data-v="maree">maree</button><button data-v="tsunami">tsunami</button>';
+  $('ts-b').querySelectorAll('button').forEach(b => b.onclick = () => {
+    if (b.dataset.v === q[1]) { if (!miss) ok++; $('ts-r2').innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[2]} <button id="ts-nx">Următoarea ▸</button>`; $('ts-b').innerHTML = ''; $('ts-nx').onclick = () => { qi++; ask(); }; }
+    else { miss = true; b.disabled = true; $('ts-r2').innerHTML = '<span style="color:var(--bad)">✘ Nu. Mai încearcă.</span>'; }
+  });
+}
+function begin() { order = sh(Q); qi = 0; ok = 0; ask(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc'; lab.querySelector('[data-k="ex"]').hidden = j; lab.querySelector('[data-k="joc"]').hidden = !j; if (j) begin();
+}));
+}
+</script>

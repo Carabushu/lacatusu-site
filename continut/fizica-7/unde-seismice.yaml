@@ -1,0 +1,176 @@
+slug: unde-seismice
+titlu: "Unde seismice"
+eticheta: "Fizică · Unitatea 6 · Lecția 2 din 9"
+intrebare: "De ce simți un cutremur de două ori: întâi o săltare, apoi un hău?"
+intro: "Când se zguduie Pământul, de la **hipocentru** pornesc **unde seismice**, iar seismografele le înregistrează. Afli cum se numesc tipurile de unde (**P**, **S**, **Love**, **Rayleigh**), ce sunt **epicentrul**, **magnitudinea** și **intensitatea** și cum se calculează în cât timp ajunge unda la tine."
+durata: cam 35 de minute
+descriere: "Unde seismice pentru clasa a VII-a: hipocentru, epicentru, unde P și S, unde de suprafață, seismograf, magnitudine și intensitate, scara Richter și Mercalli, cutremurul din Vrancea, calcul cu teorema lui Pitagora."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Secțiune prin Pământ: sub epicentru se află hipocentrul, de unde pornesc unde seismice în cercuri">
+  <rect x="0" y="150" width="400" height="250" fill="#fff" opacity=".18"/><path d="M0 150 H400" stroke="#fff" stroke-width="4"/>
+  <g fill="none" stroke="#fff" stroke-width="3" opacity=".8"><circle cx="200" cy="300" r="40"/><circle cx="200" cy="300" r="80"/><circle cx="200" cy="300" r="120"/></g>
+  <circle cx="200" cy="300" r="10" fill="#ffd166"/><circle cx="200" cy="150" r="10" fill="#c1121f"/><path d="M200 160 V288" stroke="#fff" stroke-width="3" stroke-dasharray="6 5"/>
+  <path d="M150 150 L165 130 L180 155 L195 125 L210 160 L225 130 L240 150" fill="none" stroke="#ffd166" stroke-width="3.5"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="215" y="120" font-size="18">epicentru</text><text x="215" y="345" font-size="18">hipocentru</text><text x="20" y="40" font-size="22">Unde seismice</text></g>
+  </svg>
+desen_note:
+  "epicentru": "Punctul de la suprafața Pământului aflat pe verticală deasupra hipocentrului; de obicei acolo intensitatea cutremurului este maximă."
+  "hipocentru": "Punctul din interiorul Pământului care este sursa oscilațiilor seismice (focarul)."
+ghiceste:
+  intrebare: "Un seismograf înregistrează un cutremur. Care unde ajung primele la el?"
+  variante: "a) Cele mai lente, de suprafață · b) Undele primare, P · c) Toate deodată"
+  raspuns: |
+    **b)** Undele **primare (P)** sunt cele mai rapide: de aici „primare”. Urmează undele secundare (S), apoi cele de suprafață. Diferența de timp dintre P și S îi spune seismologului cât de departe a fost cutremurul.
+sectiuni:
+- id: cutremurul
+  titlu: "Cutremurul și undele lui"
+  toc: Cutremurul
+  md: |
+    **Cutremurul** (seismul) este o mișcare bruscă a scoarței terestre, de câteva secunde sau zeci de secunde. Vibrațiile apar în interiorul Pământului, de obicei din cauza mișcării **plăcilor tectonice**, și se propagă prin roci sub formă de **unde mecanice**, numite aici **unde seismice**.
+
+    :::box Elementele cutremurului
+    **Hipocentrul** (focarul): punctul din interiorul Pământului care e sursa oscilațiilor (hypo = dedesubt).
+    **Epicentrul**: punctul de la suprafață aflat **pe verticala hipocentrului** (epi = deasupra); acolo intensitatea e de obicei maximă.
+    **Adâncimea focarului**: distanța epicentru – hipocentru.
+    :::
+
+    Știința care studiază cutremurele este **seismologia**, iar cei care o practică sunt **seismologi**. Aparatul care înregistrează mișcarea solului este **seismograful**, iar graficul obținut este **seismograma** (pe hârtie sau digitală). Seismograful sesizează mișcarea pe **verticală** și pe **orizontală**.
+
+    :::ro Cutremurele din România
+    Cea mai puternică zonă seismică din țară este **Vrancea**. Cutremurele puternice de aici au focarul adânc, între aproximativ 60 și 200 km. Cutremurul din **4 martie 1977** a avut magnitudinea de circa **7,4–7,5** și a ucis **1 578** de oameni în România, dintre care 1 424 în București (Wikipedia, USGS). Cercetarea cutremurelor se face la **Institutul Național de Fizica Pământului** din Măgurele.
+    :::
+
+    [[mini]]
+- id: tipuri
+  titlu: "Tipurile de unde seismice"
+  toc: Tipuri
+  md: |
+    Undele seismice sunt unde elastice. Cele care merg prin **interiorul** Pământului sunt **undele de volum**; cele care merg pe **suprafață** sunt **undele de suprafață**. Cele de volum sunt mai rapide.
+
+    :::cards
+    **Unde P (primare)** unde de volum **longitudinale**, cele mai rapide, ajung primele. Le simți ca pe o săltare.
+    **Unde S (secundare)** unde de volum **transversale**, mai lente; le simți ca pe un balans orizontal și sunt mai periculoase pentru clădiri.
+    **Unde Love** unde de suprafață care mișcă solul stânga-dreapta, în plan orizontal; cele mai rapide dintre cele de suprafață.
+    **Unde Rayleigh** unde de suprafață care mișcă solul și în sus-jos, și înainte-înapoi, asemănător valurilor.
+    :::
+
+    Undele de suprafață (Love și Rayleigh) sunt considerate principalele răspunzătoare de **stricăciunile** provocate de seisme.
+
+    :::ordine Ordinea în care sosesc undele la seismograf
+    intrebare: Pune undele în ordinea în care ajung la o stație seismică.
+    - Undele P (primare) | Cele mai rapide unde de volum, longitudinale.
+    - Undele S (secundare) | Transversale, mai lente decât P.
+    - Undele de suprafață (Love și Rayleigh) | Cele mai lente, dar cele mai periculoase pentru clădiri.
+    :::
+
+    :::test
+    Manualul spune că undele P sunt „nepericuloase” pentru că transportă doar aproximativ **20%** din energie, iar undele S transportă restul de **80%**.
+    ---
+    La test scrii ce cere manualul. Dar ține minte nuanța: împărțirea exactă a energiei nu e o regulă fixă, iar seismologii spun că undele de **suprafață** produc de obicei cele mai mari pagube. Ideea bună de reținut: **P ajung primele și se simt ca o săltare; după ele vin undele S și cele de suprafață, mai puternice.**
+    :::
+
+    [[lab seismograf]]
+
+    [[mini]]
+- id: scari
+  titlu: "Magnitudine și intensitate"
+  toc: Scări
+  md: |
+    Două mărimi diferite descriu un cutremur, deși sună asemănător:
+
+    :::box Magnitudine și intensitate
+    **Magnitudinea**: mărime **adimensională** care caracterizează **energia** eliberată în focar sub formă de unde seismice; are o singură valoare pentru un cutremur. O măsori cu **scara Richter**.
+    **Intensitatea**: arată **cât de puternic s-a simțit** cutremurul într-un loc, după efectele lui (pe oameni, clădiri, sol); scade de obicei cu distanța față de epicentru. O exprimi pe **scara Mercalli** (cu cifre romane, de la I la XII) sau pe scara **MSK**.
+    **Amplitudinea undei seismice**: deplasarea pe verticală a solului față de poziția de echilibru.
+    :::
+
+    | Magnitudine (Richter) | Intensitate (MSK) | Efecte |
+    |---|---|---|
+    | 1–3 | I | doar instrumentele îl detectează |
+    | 3–4 | II–III | îl simt slab oamenii aflați în repaus |
+    | 4–5 | IV–V | se simte; obiectele vibrează ușor |
+    | 5–7 | VI–VIII | panică, distrugeri moderate |
+    | 7–8 | IX–X | distrugeri majore |
+    | 8+ | XI–XII | cutremur catastrofal |
+
+    Scara Mercalli a fost inventată în **1902** de seismologul italian **Giuseppe Mercalli**; în **1964** a fost înlocuită de scara **MSK** (Medvedev, Sponheuer, Kárník).
+
+    :::sci Ce știe știința azi
+    Manualul spune că scara Richter e „gradată de la 1 la 9”. În realitate, scara nu are o limită superioară: cel mai puternic cutremur înregistrat, din Chile (1960), a avut magnitudinea **9,5**. Mai mult, seismologii folosesc azi **magnitudinea moment (Mw)**, care se citește tot ca pe scara Richter, dar măsoară mai bine cutremurele mari. Pe scară, **o unitate în plus** înseamnă o energie de aproximativ **32 de ori** mai mare. La test însă, folosește ce cere manualul.
+    :::
+
+    :::box Cum te protejezi
+    **În timpul cutremurului, în interior:** te adăposti sub o grindă, un toc de ușă sau o masă; nu fugi pe scări și nu intri în lift; stai departe de ferestre și de obiecte care pot cădea; închizi gazul și lumina; păstrezi calmul.
+    **În exterior:** te îndepărtezi de clădiri, de coșuri de fum, ziduri și fire electrice și mergi într-un spațiu liber.
+    **După cutremur:** eviți scările și liftul, ieși doar încălțat și îmbrăcat, folosești telefonul doar pentru urgențe, ajuți pe cei răniți sau speriați.
+    :::
+
+    [[mini]]
+- id: calcul
+  titlu: "Cât timp ajunge unda la tine"
+  toc: Calcul
+  md: |
+    Distanța de la focar la tine nu e distanța de la epicentru, ci **ipotenuza** unui triunghi dreptunghic: un catet e adâncimea focarului, celălalt e distanța epicentru – locul tău. Apoi folosești **v = d / t**.
+
+    :::rezolvat Exemplu rezolvat: unda seismică spre un oraș
+    Un cutremur are focarul la **120 km** adâncime. Orașul e la **160 km** de epicentru, iar unda S merge cu **4 km/s**. În cât timp ajunge unda la oraș?
+    - Triunghiul dreptunghic are catetele 120 km (adâncimea) și 160 km (distanța de la epicentru). Pitagora: d² = 120² + 160² = 14 400 + 25 600 = 40 000.
+    - d = √40 000 = **200 km** (distanța hipocentru – oraș).
+    - Din v = d / t: t = d / v = 200 km / 4 km/s = **50 s**.
+    :::
+
+    :::randul Rândul tău: unda spre un oraș
+    Focarul e la **90 km** adâncime, iar un oraș se află la **120 km** de epicentru. Unda are viteza de **5 km/s**. În cât timp ajunge la oraș, în secunde?
+    raspuns: 30 | s
+    indiciu: Mai întâi distanța hipocentru – oraș, cu teorema lui Pitagora (e un triunghi cu laturile 3-4-5, înmulțit cu 30).
+    rezolvare: d = √(90² + 120²) = √22 500 = 150 km. Apoi t = 150 / 5 = **30 s**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Unda seismică** = undă mecanică produsă de un **cutremur**; se înregistrează cu **seismograful**, pe o **seismogramă**."
+- "**Hipocentrul** e sursa din interior; **epicentrul** e punctul de la suprafață, pe verticala lui."
+- "Unde de volum: **P** (longitudinale, primele) și **S** (transversale); de suprafață: **Love** și **Rayleigh**."
+- "**Magnitudinea** măsoară **energia** (scara Richter); **intensitatea** măsoară **efectele** (Mercalli, de la I la XII, sau MSK)."
+- "Distanța focar – loc: **teorema lui Pitagora**; timpul: **t = d / v**."
+greseli:
+- ["Epicentrul e în interiorul Pământului.", "Epicentrul e la suprafață; hipocentrul e în interior."]
+- ["Magnitudinea și intensitatea sunt același lucru.", "Magnitudinea = energia eliberată; intensitatea = cât s-a simțit într-un loc."]
+- ["Undele S ajung înaintea undelor P.", "P (primare) sunt cele mai rapide și ajung prima dată."]
+- ["Distanța până la focar e distanța până la epicentru.", "Trebuie adunată pe verticală adâncimea focarului, cu Pitagora."]
+glosar:
+- [cutremur, "mișcare bruscă a scoarței terestre; se mai numește seism"]
+- [undă seismică, "undă mecanică prin care se propagă un cutremur"]
+- [hipocentru, "punctul din interiorul Pământului, sursa oscilațiilor seismice"]
+- [epicentru, "punctul de la suprafață aflat pe verticala hipocentrului"]
+- [seismograf, "aparat care înregistrează mișcarea solului"]
+- [seismogramă, "graficul înregistrat de seismograf"]
+- [seismologie, "știința care studiază cutremurele"]
+- [magnitudine, "mărime adimensională care caracterizează energia unui cutremur"]
+- [intensitate, "cât de puternic a fost simțit un cutremur într-un loc"]
+- [scara Richter, "scara magnitudinii"]
+- [scara Mercalli, "scara intensității, cu cifre romane de la I la XII"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul VI, lecția „Unde seismice” (definiții, tipurile de unde, scări seismice, măsuri de protecție, problema rezolvată)."
+- "[1977 Vrancea earthquake](https://en.wikipedia.org/wiki/1977_Vrancea_earthquake) (Wikipedia): 4 martie 1977, magnitudine Mw ≈ 7,5 (7,4 în catalogul românesc), 1 578 de morți în România, 1 424 în București."
+- "[Seismic wave](https://en.wikipedia.org/wiki/Seismic_wave), [Moment magnitude scale](https://en.wikipedia.org/wiki/Moment_magnitude_scale) și [Richter magnitude scale](https://en.wikipedia.org/wiki/Richter_magnitude_scale) (Wikipedia): tipurile de unde, magnitudinea moment, scara fără limită superioară, 1 unitate ≈ 32 de ori mai multă energie, Chile 1960 (9,5)."
+- "[Institutul Național de Fizica Pământului](http://www.infp.ro/despre-cutremure/): informații despre cutremure în România."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice; vitezele undelor din laborator sunt valori orientative."
+linkuri_subsol:
+- [unde-mecanice.html, "Lecția anterioară: Unde mecanice"]
+- [valuri.html, "Lecția următoare: Valuri"]
+intrebari:
+- {id: "fys-m1", at: cutremurul, sec: cutremurul, t: mcq, q: "Punctul din interiorul Pământului, sursa oscilațiilor seismice, se numește:", o: ["epicentru", "hipocentru", "seismogramă", "magnitudine"], a: 1, e: "Hipocentrul (focarul); epicentrul e la suprafață, deasupra lui."}
+- {id: "fys-m2", at: cutremurul, sec: cutremurul, t: tf, q: "Aparatul care înregistrează cutremurele se numește seismograf.", a: true, e: "Graficul lui se numește seismogramă."}
+- {id: "fys-m3", at: tipuri, sec: tipuri, t: mcq, q: "Primele unde ajunse la seismograf sunt:", o: ["undele Love", "undele Rayleigh", "undele S", "undele P"], a: 3, e: "P = primare, cele mai rapide."}
+- {id: "fys-m4", at: tipuri, sec: tipuri, t: tf, q: "Undele S sunt unde transversale.", a: true, e: "Undele P sunt longitudinale, undele S transversale."}
+- {id: "fys-m5", at: scari, sec: scari, t: match, q: "Potrivește scara cu ce măsoară.", pairs: [["scara Richter", "magnitudinea"], ["scara Mercalli", "intensitatea"], ["scara Mercalli (numere)", "cifre romane I – XII"]], e: "Richter: energia; Mercalli și MSK: efectele."}
+- {id: "fys-m6", at: calcul, sec: calcul, t: num, q: "O undă seismică merge 300 km cu viteza de 5 km/s. În cât timp ajunge, în secunde?", a: 60, e: "t = d / v = 300 / 5 = 60 s."}
+- {id: "fys-1", at: final, sec: cutremurul, t: mcq, q: "Epicentrul unui cutremur este:", o: ["punctul din interiorul Pământului, sursa undelor", "punctul de la suprafață, pe verticala hipocentrului", "aparatul care înregistrează cutremurul", "scara intensității"], a: 1, e: "Epi = deasupra hipocentrului."}
+- {id: "fys-2", at: final, sec: cutremurul, t: tf, q: "Cutremurele se produc de obicei din cauza mișcării plăcilor tectonice.", a: true, e: "Mișcarea plăcilor eliberează energie sub formă de unde seismice."}
+- {id: "fys-3", at: final, sec: tipuri, t: tf, q: "Undele de volum sunt mai lente decât cele de suprafață.", a: false, e: "Corect: undele de volum (P și S) sunt mai rapide decât cele de suprafață."}
+- {id: "fys-4", at: final, sec: tipuri, t: match, q: "Asociază tipul de undă cu descrierea.", pairs: [["unda P", "longitudinală, cea mai rapidă"], ["unda S", "transversală, mai lentă decât P"], ["unda Love", "de suprafață, mișcă solul stânga-dreapta"]], e: "P și S sunt de volum; Love și Rayleigh sunt de suprafață."}
+- {id: "fys-5", at: final, sec: scari, t: mcq, q: "Scara care descrie efectele unui cutremur într-un loc, cu cifre romane de la I la XII, este:", o: ["scara Richter", "scara Mercalli", "scara Celsius", "scara hertzilor"], a: 1, e: "Mercalli (înlocuită din 1964 de scara MSK)."}
+- {id: "fys-6", at: final, sec: scari, t: tf, q: "Magnitudinea unui cutremur depinde de locul în care o măsori, ca intensitatea.", a: false, e: "Corect: magnitudinea caracterizează energia din focar și are o singură valoare; intensitatea depinde de loc."}
+- {id: "fys-7", at: final, sec: calcul, t: num, q: "Focarul e la 60 km adâncime, iar un oraș e la 80 km de epicentru. Care este distanța hipocentru – oraș, în kilometri?", a: 100, e: "d = √(60² + 80²) = √10 000 = 100 km."}
+- {id: "fys-8", at: final, sec: calcul, t: num, q: "Unda S ajunge după 40 s la un loc aflat la 200 km de hipocentru. Care e viteza ei, în km/s?", a: 5, e: "v = d / t = 200 / 40 = 5 km/s."}

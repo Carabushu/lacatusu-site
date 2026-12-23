@@ -1,0 +1,169 @@
+slug: caracteristicile-sunetului
+titlu: "Caracteristicile undei sonore"
+eticheta: "Fizică · Unitatea 6 · Lecția 6 din 9"
+intrebare: "Cum afli cât de departe a căzut fulgerul, numărând secunde?"
+intro: "Vezi fulgerul și auzi tunetul abia după câteva secunde: sunetul e **mai lent** decât lumina. Afli ce caracterizează o undă sonoră: **amplitudinea** (cât de tare), **frecvența** (cât de înalt), **viteza**, **lungimea de undă**, și cum se împart sunetele în **infrasunete**, **sunete** și **ultrasunete**."
+durata: cam 35 de minute
+descriere: "Caracteristicile undei sonore pentru clasa a VII-a: amplitudine și nivel de intensitate (decibeli), viteza sunetului în aer, apă și solide, frecvență, lungime de undă λ = c · T, infrasunete, sunete audibile, ultrasunete, aplicații."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O undă sonoră cu amplitudinea A și lungimea de undă λ marcate">
+  <line x1="20" y1="200" x2="380" y2="200" stroke="#fff" stroke-width="2" stroke-dasharray="8 6" opacity=".7"/>
+  <path d="M20 200 Q80 80 140 200 T260 200 T380 200" fill="none" stroke="#fff" stroke-width="6"/>
+  <path d="M80 200 V108" stroke="#ffd166" stroke-width="4"/><path d="M20 300 H140" stroke="#ffd166" stroke-width="4"/><path d="M20 290 V310 M140 290 V310" stroke="#ffd166" stroke-width="4"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="105" y="150" font-size="26" fill="#ffd166">A</text><text x="80" y="345" font-size="28" fill="#ffd166">λ</text><text x="300" y="345" font-size="24">ν = 1 / T</text><text x="300" y="60" font-size="22">λ = c · T</text></g>
+  </svg>
+desen_note:
+  "A": "Amplitudinea: determină tăria sunetului (nivelul de intensitate sonoră, în decibeli)."
+  "λ": "Lungimea de undă: distanța parcursă de undă într-o perioadă; λ = c · T = c / ν."
+  "ν = 1 / T": "Frecvența este inversul perioadei; se măsoară în hertzi și determină înălțimea sunetului."
+  "λ = c · T": "Lungimea de undă este viteza undei ori perioada."
+ghiceste:
+  intrebare: "Într-o furtună, vezi fulgerul și auzi tunetul după 5 secunde. Cam la ce distanță a fost fulgerul?"
+  variante: "a) La aproape 170 m · b) La aproape 1,7 km · c) La aproape 17 km"
+  raspuns: |
+    **b)** Lumina ajunge aproape instantaneu, iar sunetul merge cu aproximativ **340 m/s**: 5 s · 340 m/s = **1 700 m ≈ 1,7 km**. Regula practică: fiecare 3 secunde înseamnă cam un kilometru.
+sectiuni:
+- id: amplitudine
+  titlu: "Amplitudine și tăria sunetului"
+  toc: Amplitudinea
+  md: |
+    Un sunet mai **intens** (mai tare) vine de la o sursă care emite unde cu **amplitudine mai mare**. Nivelul de intensitate sonoră se măsoară în **decibeli (dB)**.
+
+    :::box Reține
+    **Amplitudinea** undei sonore ↔ **tăria** (nivelul de intensitate sonoră, în **dB**). Amplitudine mai mare = sunet mai tare.
+    :::
+
+    :::test
+    Manualul spune că nivelul de intensitate sonoră este „în relație directă” cu amplitudinea.
+    ---
+    La test scrii: mai mare amplitudine, mai mare nivel de intensitate. În fizica mai avansată, scara decibelilor este **logaritmică**: 10 dB în plus înseamnă o intensitate de 10 ori mai mare.
+    :::
+
+    [[mini]]
+- id: viteza
+  titlu: "Viteza sunetului"
+  toc: Viteza
+  md: |
+    În aer la 15 °C viteza sunetului este de aproximativ **340 m/s**. Depinde de **elasticitatea** și **densitatea** mediului. În lichide e mai mare decât în gaze, iar în solide, mai mare decât în lichide.
+
+    | Mediu | Viteza undei sonore (m/s) |
+    |---|---|
+    | Aer (0 °C) | 331 |
+    | Aer (15 °C) | 340 |
+    | Aer (100 °C) | 366 |
+    | Apă (20 °C) | 1 482 |
+    | Plumb | 1 960 |
+    | Lemn de stejar | 3 850 |
+    | Fier | 5 000 |
+    | Cupru | 5 010 |
+    | Sticlă | 5 640 |
+    | Oțel | 5 960 |
+
+    Observă că viteza **crește** cu temperatura aerului și e mult mai mare în solide decât în aer.
+
+    :::rezolvat Exemplu rezolvat: cât de departe a fost fulgerul
+    Vezi un fulger, iar tunetul se aude după **5 s**. Câți metri e fulgerul? (viteza sunetului: 340 m/s; lumina o consideri instantanee)
+    - Ai viteza c = 340 m/s și timpul t = 5 s.
+    - Distanța: d = c · t = 340 · 5 = **1 700 m**.
+    - Adică **1,7 km**. De aceea numărăm secundele: 3 s ≈ 1 km.
+    :::
+
+    :::randul Rândul tău: tunetul
+    După un fulger, tunetul se aude după **4 s**. La ce distanță, în metri, a fost fulgerul? (c = 340 m/s)
+    raspuns: 1360 | m
+    indiciu: d = c · t.
+    rezolvare: d = 340 · 4 = **1 360 m**.
+    :::
+
+    [[mini]]
+- id: frecventa
+  titlu: "Frecvență, perioadă și lungime de undă"
+  toc: Frecvența
+  md: |
+    **Frecvența** (ν) este numărul de oscilații pe secundă: **ν = 1 / T**, în hertzi (Hz). Frecvența determină **înălțimea** sunetului. Urechea omului aude, în general, sunete cu frecvența între **20 Hz** și **20 kHz** (20 000 Hz).
+
+    **Lungimea de undă** (λ) este distanța parcursă de undă într-o perioadă:
+
+    :::box Formula lungimii de undă
+    **λ = c · T = c / ν**. Pentru sunetele audibile din aer, λ merge de la aproximativ **17 mm** (la 20 kHz) până la **17 m** (la 20 Hz).
+    :::
+
+    Mai multe frecvențe fără legătură între ele formează un **zgomot**.
+
+    :::cards
+    **Infrasunete** frecvențe sub 20 Hz: nu se aud.
+    **Sunete** între 20 Hz și 20 kHz: se aud.
+    **Ultrasunete** peste 20 kHz: nu se aud; folosite la sonar și ecografie.
+    **Hipersunete** frecvențe foarte mari (peste un miliard de hertzi).
+    :::
+
+    :::box Exemplu: lungimea de undă a unei note
+    O sursă sonoră vibrează cu **ν = 340 Hz** în aer (c = 340 m/s). Atunci T = 1 / 340 s ≈ 0,003 s și **λ = c / ν = 340 / 340 = 1 m**. Dacă frecvența se dublează (680 Hz), lungimea de undă se **înjumătățește** (0,5 m).
+    :::
+
+    [[lab unda]]
+
+    :::sci Ce aud animalele
+    Omul aude până la aproximativ 20–23 kHz; **câinele** până la circa 45 kHz, **pisica** până la circa 64 kHz, **liliacul** până la circa 110 kHz, iar **marsuinul** (o rudă a delfinului) până la circa 150 kHz. De aceea fluierul pentru câini, care scoate ultrasunete, nu se aude de către oameni. Valorile diferă de la o cercetare la alta.
+    :::
+
+    [[mini]]
+- id: aplicatii
+  titlu: "La ce folosesc undele sonore"
+  toc: Aplicații
+  md: |
+    Prin unde sonore **comunicăm**, dar le folosim și în:
+    - **semnalizare**: sonerii, clopote, alarme, fluiere;
+    - **muzică**: instrumente muzicale;
+    - **tehnică**: **sonarul**;
+    - **medicină**: **stetoscopul**, **ecograful**.
+
+    :::box Codul de semnalizare pe munte
+    Dacă ești în pericol, poți chema ajutor cu semnale **luminoase** (lanternă, oglindă), **vizuale** (un obiect colorat) sau **sonore** (strigăte, fluierături). Emiți **6 semnale pe minut**, apoi **un minut pauză**, și repeți. Răspunsul că ești auzit este de **3 semnale pe minut** și un minut pauză.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Amplitudinea** undei dă **tăria** sunetului (nivel de intensitate, în **dB**)."
+- "**Viteza sunetului** în aer: ~**340 m/s**; mai mare în lichide, și mai mare în solide."
+- "**Frecvența** ν = 1 / T (Hz) dă **înălțimea**; urechea aude între **20 Hz** și **20 kHz**."
+- "**Lungimea de undă**: **λ = c · T = c / ν** (la sunetele audibile: 17 mm – 17 m)."
+- "**Infrasunete** (sub 20 Hz), **sunete**, **ultrasunete** (peste 20 kHz) și hipersunete."
+greseli:
+- ["Frecvența mare înseamnă sunet tare.", "Frecvența mare înseamnă sunet înalt; tăria vine din amplitudine."]
+- ["Sunetul merge mai repede în aer decât în apă.", "Merge mai repede în apă (~1 500 m/s) și chiar mai repede în solide."]
+- ["Lungimea de undă crește când crește frecvența.", "λ = c / ν: la frecvență mai mare, λ scade."]
+- ["Ultrasunetele sunt sunete foarte tari.", "Ultrasunetele sunt sunete cu frecvență peste 20 kHz, care nu se aud."]
+glosar:
+- [decibel (dB), "unitatea nivelului de intensitate sonoră"]
+- [nivel de intensitate sonoră, "mărime care arată cât de tare este un sunet, în decibeli"]
+- [viteza sunetului, "viteza de propagare a undei sonore; în aer ~340 m/s"]
+- [lungime de undă, "distanța parcursă de undă într-o perioadă; λ = c · T"]
+- [infrasunet, "undă sonoră cu frecvența sub 20 Hz"]
+- [ultrasunet, "undă sonoră cu frecvența peste 20 kHz"]
+- [zgomot, "amestec de frecvențe fără legătură între ele"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul VI, lecția „Caracteristicile undei sonore” (amplitudine, viteze, tabelul VI.1, frecvență, lungime de undă, infra-, ultra- și hipersunete, codul de semnalizare pe munte)."
+- "[Speed of sound](https://en.wikipedia.org/wiki/Speed_of_sound) și [Decibel](https://en.wikipedia.org/wiki/Decibel) (Wikipedia): viteza sunetului în aer, scara logaritmică a decibelilor."
+- "[How Well Do Dogs and Other Animals Hear?](https://lsu.edu/vetmed/deafness/hearingrange.php) (LSU): limitele superioare ale auzului la câine (45 kHz), pisică (64 kHz), liliac (110 kHz), marsuin (150 kHz), om (23 kHz)."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [producerea-sunetelor.html, "Lecția anterioară: Producerea sunetelor"]
+- [perceptia-sunetelor.html, "Lecția următoare: Percepția sunetelor"]
+- [unde-mecanice.html, "Legătură: perioadă și frecvență (Unde mecanice)"]
+intrebari:
+- {id: "fyc-m1", at: amplitudine, sec: amplitudine, t: mcq, q: "Tăria unui sunet depinde de:", o: ["frecvență", "amplitudinea undei", "lungimea de undă", "temperatura sursei"], a: 1, e: "Amplitudine mai mare = sunet mai tare."}
+- {id: "fyc-m2", at: amplitudine, sec: amplitudine, t: tf, q: "Nivelul de intensitate sonoră se măsoară în decibeli.", a: true, e: "Unitatea este decibelul (dB)."}
+- {id: "fyc-m3", at: viteza, sec: viteza, t: num, q: "Un fulger cade la 1 020 m. După câte secunde auzi tunetul? (c = 340 m/s)", a: 3, e: "t = d / c = 1 020 / 340 = 3 s."}
+- {id: "fyc-m4", at: viteza, sec: viteza, t: mcq, q: "Sunetul se propagă cel mai repede în:", o: ["aer", "apă", "oțel", "vid"], a: 2, e: "În oțel: aproximativ 5 960 m/s."}
+- {id: "fyc-m5", at: frecventa, sec: frecventa, t: num, q: "O undă sonoră are frecvența de 170 Hz în aer (c = 340 m/s). Care este lungimea de undă, în metri?", a: 2, e: "λ = c / ν = 340 / 170 = 2 m."}
+- {id: "fyc-m6", at: frecventa, sec: frecventa, t: tf, q: "Urechea omului aude în general sunete cu frecvența între 20 Hz și 20 kHz.", a: true, e: "Sub 20 Hz sunt infrasunete, peste 20 kHz ultrasunete."}
+- {id: "fyc-m7", at: aplicatii, sec: aplicatii, t: tf, q: "Ecograful și sonarul folosesc ultrasunete.", a: true, e: "Folosesc ecoul ultrasunetelor."}
+- {id: "fyc-1", at: final, sec: amplitudine, t: tf, q: "Un sunet produs de o sursă cu amplitudine mai mare este mai tare.", a: true, e: "Amplitudinea determină tăria."}
+- {id: "fyc-2", at: final, sec: viteza, t: mcq, q: "Viteza sunetului în aer la 15 °C este aproximativ:", o: ["34 m/s", "340 m/s", "3 400 m/s", "300 000 km/s"], a: 1, e: "Cam 340 m/s."}
+- {id: "fyc-3", at: final, sec: viteza, t: num, q: "Un sunet merge prin apă cu 1 500 m/s. Ce distanță parcurge în 2 s, în metri?", a: 3000, e: "d = c · t = 1 500 · 2 = 3 000 m."}
+- {id: "fyc-4", at: final, sec: viteza, t: tf, q: "Viteza sunetului în aer crește când crește temperatura.", a: true, e: "331 m/s la 0 °C, 340 m/s la 15 °C, 366 m/s la 100 °C."}
+- {id: "fyc-5", at: final, sec: frecventa, t: match, q: "Potrivește domeniul cu frecvențele lui.", pairs: [["infrasunete", "sub 20 Hz"], ["sunete audibile", "20 Hz – 20 kHz"], ["ultrasunete", "peste 20 kHz"]], e: "Urechea umană aude doar sunetele."}
+- {id: "fyc-6", at: final, sec: frecventa, t: num, q: "Un sunet are frecvența de 500 Hz și se propagă cu 340 m/s. Cât este perioada, în milisecunde?", a: 2, e: "T = 1 / 500 s = 0,002 s = 2 ms."}
+- {id: "fyc-7", at: final, sec: frecventa, t: tf, q: "Dacă frecvența unui sunet crește, lungimea de undă din același mediu scade.", a: true, e: "λ = c / ν."}
+- {id: "fyc-8", at: final, sec: aplicatii, t: mcq, q: "Câte semnale pe minut emiți ca să ceri ajutor, după codul internațional pe munte?", o: ["3", "6", "9", "12"], a: 1, e: "6 pe minut, apoi un minut pauză; răspunsul: 3 pe minut."}

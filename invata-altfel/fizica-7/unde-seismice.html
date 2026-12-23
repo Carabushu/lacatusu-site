@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unde seismice – Fizică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Unde seismice pentru clasa a VII-a: hipocentru, epicentru, unde P și S, unde de suprafață, seismograf, magnitudine și intensitate, scara Richter și Mercalli, cutremurul din Vrancea, calcul cu teorema lui Pitagora.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/fizica-7/unde-seismice.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/fizica-7/unde-seismice.html">
+<meta property="og:title" content="Unde seismice – Fizică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Unde seismice pentru clasa a VII-a: hipocentru, epicentru, unde P și S, unde de suprafață, seismograf, magnitudine și intensitate, scara Richter și Mercalli, cutremurul din Vrancea, calcul cu teorema lui Pitagora.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="unde-seismice">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#cutremurul">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 6 · Lecția 2 din 9</p>
+<h1>De ce simți un cutremur de două ori: întâi o săltare, apoi un hău?</h1>
+<p>Când se zguduie Pământul, de la <strong>hipocentru</strong> pornesc <strong>unde seismice</strong>, iar seismografele le înregistrează. Afli cum se numesc tipurile de unde (<strong>P</strong>, <strong>S</strong>, <strong>Love</strong>, <strong>Rayleigh</strong>), ce sunt <strong>epicentrul</strong>, <strong>magnitudinea</strong> și <strong>intensitatea</strong> și cum se calculează în cât timp ajunge unda la tine.</p>
+<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Secțiune prin Pământ: sub epicentru se află hipocentrul, de unde pornesc unde seismice în cercuri">
+<rect x="0" y="150" width="400" height="250" fill="#fff" opacity=".18"/><path d="M0 150 H400" stroke="#fff" stroke-width="4"/>
+<g fill="none" stroke="#fff" stroke-width="3" opacity=".8"><circle cx="200" cy="300" r="40"/><circle cx="200" cy="300" r="80"/><circle cx="200" cy="300" r="120"/></g>
+<circle cx="200" cy="300" r="10" fill="#ffd166"/><circle cx="200" cy="150" r="10" fill="#c1121f"/><path d="M200 160 V288" stroke="#fff" stroke-width="3" stroke-dasharray="6 5"/>
+<path d="M150 150 L165 130 L180 155 L195 125 L210 160 L225 130 L240 150" fill="none" stroke="#ffd166" stroke-width="3.5"/>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="215" y="120" font-size="18" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="epicentru" data-dd="Punctul de la suprafața Pământului aflat pe verticală deasupra hipocentrului; de obicei acolo intensitatea cutremurului este maximă.">epicentru</text><text x="215" y="345" font-size="18" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="hipocentru" data-dd="Punctul din interiorul Pământului care este sursa oscilațiilor seismice (focarul).">hipocentru</text><text x="20" y="40" font-size="22">Unde seismice</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#cutremurul">Cutremurul</a><a href="#tipuri">Tipuri</a><a href="#scari">Scări</a><a href="#calcul">Calcul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un seismograf înregistrează un cutremur. Care unde ajung primele la el?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>Cele mai lente, de suprafață</span></button><button type="button" data-k="b"><span class="k">b</span><span>Undele primare, P</span></button><button type="button" data-k="c"><span class="k">c</span><span>Toate deodată</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b)</strong> Undele <strong>primare (P)</strong> sunt cele mai rapide: de aici „primare”. Urmează undele secundare (S), apoi cele de suprafață. Diferența de timp dintre P și S îi spune seismologului cât de departe a fost cutremurul.</p>
+</details>
+</div>
+
+<h2 id="cutremurul">Cutremurul și undele lui</h2>
+<p><strong>Cutremurul</strong> (seismul) este o mișcare bruscă a scoarței terestre, de câteva secunde sau zeci de secunde. Vibrațiile apar în interiorul Pământului, de obicei din cauza mișcării <strong>plăcilor tectonice</strong>, și se propagă prin roci sub formă de <strong>unde mecanice</strong>, numite aici <strong>unde seismice</strong>.</p>
+<div class="box"><h3>Elementele cutremurului</h3><p><strong>Hipocentrul</strong> (focarul): punctul din interiorul Pământului care e sursa oscilațiilor (hypo = dedesubt).
+<strong>Epicentrul</strong>: punctul de la suprafață aflat <strong>pe verticala hipocentrului</strong> (epi = deasupra); acolo intensitatea e de obicei maximă.
+<strong>Adâncimea focarului</strong>: distanța epicentru – hipocentru.</p></div>
+<p>Știința care studiază cutremurele este <strong>seismologia</strong>, iar cei care o practică sunt <strong>seismologi</strong>. Aparatul care înregistrează mișcarea solului este <strong>seismograful</strong>, iar graficul obținut este <strong>seismograma</strong> (pe hârtie sau digitală). Seismograful sesizează mișcarea pe <strong>verticală</strong> și pe <strong>orizontală</strong>.</p>
+<div class="box ro"><h3>Cutremurele din România</h3><p>Cea mai puternică zonă seismică din țară este <strong>Vrancea</strong>. Cutremurele puternice de aici au focarul adânc, între aproximativ 60 și 200 km. Cutremurul din <strong>4 martie 1977</strong> a avut magnitudinea de circa <strong>7,4–7,5</strong> și a ucis <strong>1 578</strong> de oameni în România, dintre care 1 424 în București (Wikipedia, USGS). Cercetarea cutremurelor se face la <strong>Institutul Național de Fizica Pământului</strong> din Măgurele.</p></div>
+
+<div class="mini" data-at="cutremurul"></div>
+
+
+<h2 id="tipuri">Tipurile de unde seismice</h2>
+<p>Undele seismice sunt unde elastice. Cele care merg prin <strong>interiorul</strong> Pământului sunt <strong>undele de volum</strong>; cele care merg pe <strong>suprafață</strong> sunt <strong>undele de suprafață</strong>. Cele de volum sunt mai rapide.</p>
+<div class="cards"><div><b>Unde P (primare)</b>unde de volum <strong>longitudinale</strong>, cele mai rapide, ajung primele. Le simți ca pe o săltare.</div><div><b>Unde S (secundare)</b>unde de volum <strong>transversale</strong>, mai lente; le simți ca pe un balans orizontal și sunt mai periculoase pentru clădiri.</div><div><b>Unde Love</b>unde de suprafață care mișcă solul stânga-dreapta, în plan orizontal; cele mai rapide dintre cele de suprafață.</div><div><b>Unde Rayleigh</b>unde de suprafață care mișcă solul și în sus-jos, și înainte-înapoi, asemănător valurilor.</div></div>
+<p>Undele de suprafață (Love și Rayleigh) sunt considerate principalele răspunzătoare de <strong>stricăciunile</strong> provocate de seisme.</p>
+<div class="lab ordine" id="ord-unde-seismice-1" data-cfg="{&quot;pasi&quot;: [[&quot;Undele P (primare)&quot;, &quot;Cele mai rapide unde de volum, longitudinale.&quot;, &quot;&quot;], [&quot;Undele S (secundare)&quot;, &quot;Transversale, mai lente decât P.&quot;, &quot;&quot;], [&quot;Undele de suprafață (Love și Rayleigh)&quot;, &quot;Cele mai lente, dar cele mai periculoase pentru clădiri.&quot;, &quot;&quot;]], &quot;intrebare&quot;: &quot;Pune undele în ordinea în care ajung la o stație seismică.&quot;}">
+<h3>Laborator: Ordinea în care sosesc undele la seismograf</h3>
+<p class="o-q">Pune undele în ordinea în care ajung la o stație seismică.</p>
+<ol class="o-fisa"><li>Undele P (primare)<span class="o-ex">Cele mai rapide unde de volum, longitudinale.</span></li><li>Undele S (secundare)<span class="o-ex">Transversale, mai lente decât P.</span></li><li>Undele de suprafață (Love și Rayleigh)<span class="o-ex">Cele mai lente, dar cele mai periculoase pentru clădiri.</span></li></ol>
+</div>
+
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul spune că undele P sunt „nepericuloase” pentru că transportă doar aproximativ <strong>20%</strong> din energie, iar undele S transportă restul de <strong>80%</strong>.</p></div><div><h3>Ce știe știința azi</h3><p>La test scrii ce cere manualul. Dar ține minte nuanța: împărțirea exactă a energiei nu e o regulă fixă, iar seismologii spun că undele de <strong>suprafață</strong> produc de obicei cele mai mari pagube. Ideea bună de reținut: <strong>P ajung primele și se simt ca o săltare; după ele vin undele S și cele de suprafață, mai puternice.</strong></p></div></div>
+
+<div class="lab" id="lab-seismograf">
+<h3>Laborator: seismograful și distanța până la cutremur</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: cât de departe?</button></div>
+<svg viewBox="0 0 400 200" role="img" aria-label="Seismogramă: o linie dreaptă, apoi unda P cu oscilații mici, apoi unda S cu oscilații mari, pe o axă a timpului în secunde">
+<rect x="10" y="10" width="380" height="140" rx="8" fill="none" stroke="currentColor" opacity=".3"/>
+<path id="sg-l" d="" fill="none" stroke="var(--acc)" stroke-width="2.2"/>
+<line id="sg-p" x1="0" y1="14" x2="0" y2="146" stroke="#0b4f8a" stroke-dasharray="4 3"/><line id="sg-s" x1="0" y1="14" x2="0" y2="146" stroke="#c1121f" stroke-dasharray="4 3"/>
+<text id="sg-pt" y="168" font-size="16" font-weight="700" fill="#0b4f8a" text-anchor="middle">P</text><text id="sg-st" y="168" font-size="16" font-weight="700" fill="#c1121f" text-anchor="middle">S</text>
+<text x="10" y="192" font-size="14" fill="currentColor">0 s</text><text x="390" y="192" font-size="14" fill="currentColor" text-anchor="end">200 s</text>
+</svg>
+<div data-k="ex"><label style="display:block">Distanța de la hipocentru la stația seismică: <b id="sg-d">400</b> km <input type="range" id="sg-r" min="40" max="900" step="10" value="400"></label>
+<div class="out" id="sg-o" aria-live="polite"></div></div>
+<div data-k="joc" hidden><div class="out" id="sg-q"></div><div class="tabs" id="sg-b" style="flex-wrap:wrap"></div><div class="out" id="sg-r2" aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Model simplificat: unda P merge cu 8 km/s, unda S cu 4,6 km/s (valori orientative în scoarță; viteza reală depinde de roci). Seismograma e schematică.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-seismograf'), $ = id => document.getElementById(id);
+const VP = 8, VS = 4.6, TMAX = 200, X = t => 10 + 380 * t / TMAX;
+const f1 = x => String(+x.toFixed(1)).replace('.', ',');
+function draw(d) {
+  const tp = d / VP, ts = d / VS; let p = 'M10 80';
+  for (let x = 11; x <= 390; x += 1) {
+    const t = (x - 10) / 380 * TMAX; let y = 0;
+    if (t > tp) y += 9 * Math.sin((t - tp) * 3.1) * Math.exp(-(t - tp) / 70);
+    if (t > ts) y += 38 * Math.sin((t - ts) * 1.7) * Math.exp(-(t - ts) / 45);
+    p += ` L${x} ${(80 + y + 0.6 * Math.sin(x * 2.3)).toFixed(1)}`;
+  }
+  $('sg-l').setAttribute('d', p);
+  [['sg-p', tp], ['sg-s', ts]].forEach(([id, t]) => { const x = Math.min(390, X(t)); $(id).setAttribute('x1', x); $(id).setAttribute('x2', x); $(id + 't').setAttribute('x', Math.max(14, Math.min(386, x))); });
+  return [tp, ts];
+}
+function ex() {
+  const d = +$('sg-r').value; $('sg-d').textContent = d; const [tp, ts] = draw(d);
+  $('sg-o').innerHTML = `Unda <b>P</b> ajunge după <b>${f1(tp)} s</b>, unda <b>S</b> după <b>${f1(ts)} s</b>. Diferența dintre ele: <b>${f1(ts - tp)} s</b>. Cu cât stația e mai departe, cu atât diferența e mai mare: așa află seismologii cât de departe a fost cutremurul.` + (ts > TMAX ? ' (Unda S iese din grafic.)' : '');
+}
+$('sg-r').addEventListener('input', ex); ex();
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+let n = 0, ok = 0, miss = false, cur = 0;
+function ask() {
+  if (n >= 4) { $('sg-q').textContent = ''; $('sg-b').innerHTML = ''; $('sg-r2').innerHTML = `<span style="color:var(--good)">✔ Gata: ${ok} din 4 din prima încercare.</span> <button id="sg-again">Încă o dată</button>`; $('sg-again').onclick = begin; return; }
+  miss = false; const ds = sh([100, 150, 200, 250, 300, 400, 500]); cur = ds[0]; const opts = sh(ds.slice(0, 3));
+  const dt = cur / VS - cur / VP; draw(cur);
+  $('sg-q').innerHTML = `<b>${n + 1}/4.</b> Pe seismogramă, între unda P și unda S trec <b>${f1(dt)} s</b> (liniile punctate). Cam la ce distanță a fost cutremurul?`;
+  $('sg-b').innerHTML = opts.map(d => `<button data-d="${d}">${d} km</button>`).join(''); $('sg-r2').textContent = '';
+  $('sg-b').querySelectorAll('button').forEach(b => b.onclick = () => {
+    if (+b.dataset.d === cur) { if (!miss) ok++; $('sg-r2').innerHTML = `<span style="color:var(--good)">✔ Corect:</span> ${f1(dt)} s corespund la ${cur} km (P: ${f1(cur / VP)} s, S: ${f1(cur / VS)} s). <button id="sg-nx">Următoarea ▸</button>`; $('sg-b').innerHTML = ''; $('sg-nx').onclick = () => { n++; ask(); }; }
+    else { miss = true; b.disabled = true; $('sg-r2').innerHTML = '<span style="color:var(--bad)">✘ Mai încearcă: diferența crește cu distanța.</span>'; }
+  });
+}
+function begin() { n = 0; ok = 0; ask(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc'; lab.querySelector('[data-k="ex"]').hidden = j; lab.querySelector('[data-k="joc"]').hidden = !j; if (j) begin(); else ex();
+}));
+}
+</script>
+
+
+<div class="mini" data-at="tipuri"></div>
+
+
+<h2 id="scari">Magnitudine și intensitate</h2>
+<p>Două mărimi diferite descriu un cutremur, deși sună asemănător:</p>
+<div class="box"><h3>Magnitudine și intensitate</h3><p><strong>Magnitudinea</strong>: mărime <strong>adimensională</strong> care caracterizează <strong>energia</strong> eliberată în focar sub formă de unde seismice; are o singură valoare pentru un cutremur. O măsori cu <strong>scara Richter</strong>.
+<strong>Intensitatea</strong>: arată <strong>cât de puternic s-a simțit</strong> cutremurul într-un loc, după efectele lui (pe oameni, clădiri, sol); scade de obicei cu distanța față de epicentru. O exprimi pe <strong>scara Mercalli</strong> (cu cifre romane, de la I la XII) sau pe scara <strong>MSK</strong>.
+<strong>Amplitudinea undei seismice</strong>: deplasarea pe verticală a solului față de poziția de echilibru.</p></div>
+<table>
+<thead>
+<tr>
+<th>Magnitudine (Richter)</th>
+<th>Intensitate (MSK)</th>
+<th>Efecte</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1–3</td>
+<td>I</td>
+<td>doar instrumentele îl detectează</td>
+</tr>
+<tr>
+<td>3–4</td>
+<td>II–III</td>
+<td>îl simt slab oamenii aflați în repaus</td>
+</tr>
+<tr>
+<td>4–5</td>
+<td>IV–V</td>
+<td>se simte; obiectele vibrează ușor</td>
+</tr>
+<tr>
+<td>5–7</td>
+<td>VI–VIII</td>
+<td>panică, distrugeri moderate</td>
+</tr>
+<tr>
+<td>7–8</td>
+<td>IX–X</td>
+<td>distrugeri majore</td>
+</tr>
+<tr>
+<td>8+</td>
+<td>XI–XII</td>
+<td>cutremur catastrofal</td>
+</tr>
+</tbody>
+</table>
+<p>Scara Mercalli a fost inventată în <strong>1902</strong> de seismologul italian <strong>Giuseppe Mercalli</strong>; în <strong>1964</strong> a fost înlocuită de scara <strong>MSK</strong> (Medvedev, Sponheuer, Kárník).</p>
+<div class="box sci"><h3>Ce știe știința azi</h3><p>Manualul spune că scara Richter e „gradată de la 1 la 9”. În realitate, scara nu are o limită superioară: cel mai puternic cutremur înregistrat, din Chile (1960), a avut magnitudinea <strong>9,5</strong>. Mai mult, seismologii folosesc azi <strong>magnitudinea moment (Mw)</strong>, care se citește tot ca pe scara Richter, dar măsoară mai bine cutremurele mari. Pe scară, <strong>o unitate în plus</strong> înseamnă o energie de aproximativ <strong>32 de ori</strong> mai mare. La test însă, folosește ce cere manualul.</p></div>
+
+<div class="box"><h3>Cum te protejezi</h3><p><strong>În timpul cutremurului, în interior:</strong> te adăposti sub o grindă, un toc de ușă sau o masă; nu fugi pe scări și nu intri în lift; stai departe de ferestre și de obiecte care pot cădea; închizi gazul și lumina; păstrezi calmul.
+<strong>În exterior:</strong> te îndepărtezi de clădiri, de coșuri de fum, ziduri și fire electrice și mergi într-un spațiu liber.
+<strong>După cutremur:</strong> eviți scările și liftul, ieși doar încălțat și îmbrăcat, folosești telefonul doar pentru urgențe, ajuți pe cei răniți sau speriați.</p></div>
+
+<div class="mini" data-at="scari"></div>
+
+
+<h2 id="calcul">Cât timp ajunge unda la tine</h2>
+<p>Distanța de la focar la tine nu e distanța de la epicentru, ci <strong>ipotenuza</strong> unui triunghi dreptunghic: un catet e adâncimea focarului, celălalt e distanța epicentru – locul tău. Apoi folosești <strong>v = d / t</strong>.</p>
+<div class="box rez"><h3>Exemplu rezolvat: unda seismică spre un oraș</h3><p>Un cutremur are focarul la <strong>120 km</strong> adâncime. Orașul e la <strong>160 km</strong> de epicentru, iar unda S merge cu <strong>4 km/s</strong>. În cât timp ajunge unda la oraș?</p><ol class="rez-pasi"><li>Triunghiul dreptunghic are catetele 120 km (adâncimea) și 160 km (distanța de la epicentru). Pitagora: d² = 120² + 160² = 14 400 + 25 600 = 40 000.</li><li>d = √40 000 = <strong>200 km</strong> (distanța hipocentru – oraș).</li><li>Din v = d / t: t = d / v = 200 km / 4 km/s = <strong>50 s</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="30" data-tip="num"><h3>Rândul tău: unda spre un oraș</h3><p>Focarul e la <strong>90 km</strong> adâncime, iar un oraș se află la <strong>120 km</strong> de epicentru. Unda are viteza de <strong>5 km/s</strong>. În cât timp ajunge la oraș, în secunde?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">s</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Mai întâi distanța hipocentru – oraș, cu teorema lui Pitagora (e un triunghi cu laturile 3-4-5, înmulțit cu 30).</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>d = √(90² + 120²) = √22 500 = 150 km. Apoi t = 150 / 5 = <strong>30 s</strong>.</p><p><b>Răspuns: 30 s</b></p></details></div>
+
+<div class="mini" data-at="calcul"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Unda seismică</strong> = undă mecanică produsă de un <strong>cutremur</strong>; se înregistrează cu <strong>seismograful</strong>, pe o <strong>seismogramă</strong>.</li>
+<li><strong>Hipocentrul</strong> e sursa din interior; <strong>epicentrul</strong> e punctul de la suprafață, pe verticala lui.</li>
+<li>Unde de volum: <strong>P</strong> (longitudinale, primele) și <strong>S</strong> (transversale); de suprafață: <strong>Love</strong> și <strong>Rayleigh</strong>.</li>
+<li><strong>Magnitudinea</strong> măsoară <strong>energia</strong> (scara Richter); <strong>intensitatea</strong> măsoară <strong>efectele</strong> (Mercalli, de la I la XII, sau MSK).</li>
+<li>Distanța focar – loc: <strong>teorema lui Pitagora</strong>; timpul: <strong>t = d / v</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> = undă mecanică produsă de un <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; se înregistrează cu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, pe o <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Unda seismică</strong> = undă mecanică produsă de un <strong>cutremur</strong>; se înregistrează cu <strong>seismograful</strong>, pe o <strong>seismogramă</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> e sursa din interior; <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> e punctul de la suprafață, pe verticala lui.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Hipocentrul</strong> e sursa din interior; <strong>epicentrul</strong> e punctul de la suprafață, pe verticala lui.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Unde de volum: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (longitudinale, primele) și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (transversale); de suprafață: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Unde de volum: <strong>P</strong> (longitudinale, primele) și <strong>S</strong> (transversale); de suprafață: <strong>Love</strong> și <strong>Rayleigh</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> măsoară <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (scara Richter); <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> măsoară <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (Mercalli, de la I la XII, sau MSK).</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Magnitudinea</strong> măsoară <strong>energia</strong> (scara Richter); <strong>intensitatea</strong> măsoară <strong>efectele</strong> (Mercalli, de la I la XII, sau MSK).</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Distanța focar – loc: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; timpul: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Distanța focar – loc: <strong>teorema lui Pitagora</strong>; timpul: <strong>t = d / v</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Epicentrul e în interiorul Pământului.”</s> <strong>Epicentrul e la suprafață; hipocentrul e în interior.</strong></li>
+<li><s>„Magnitudinea și intensitatea sunt același lucru.”</s> <strong>Magnitudinea = energia eliberată; intensitatea = cât s-a simțit într-un loc.</strong></li>
+<li><s>„Undele S ajung înaintea undelor P.”</s> <strong>P (primare) sunt cele mai rapide și ajung prima dată.</strong></li>
+<li><s>„Distanța până la focar e distanța până la epicentru.”</s> <strong>Trebuie adunată pe verticală adâncimea focarului, cu Pitagora.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u6.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 6).</p>
+
+<a class="urm" href="valuri.html"><small>Lecția următoare</small><b>Valuri →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul VI, lecția „Unde seismice” (definiții, tipurile de unde, scări seismice, măsuri de protecție, problema rezolvată).</li>
+<li><a href="https://en.wikipedia.org/wiki/1977_Vrancea_earthquake">1977 Vrancea earthquake</a> (Wikipedia): 4 martie 1977, magnitudine Mw ≈ 7,5 (7,4 în catalogul românesc), 1 578 de morți în România, 1 424 în București.</li>
+<li><a href="https://en.wikipedia.org/wiki/Seismic_wave">Seismic wave</a>, <a href="https://en.wikipedia.org/wiki/Moment_magnitude_scale">Moment magnitude scale</a> și <a href="https://en.wikipedia.org/wiki/Richter_magnitude_scale">Richter magnitude scale</a> (Wikipedia): tipurile de unde, magnitudinea moment, scara fără limită superioară, 1 unitate ≈ 32 de ori mai multă energie, Chile 1960 (9,5).</li>
+<li><a href="http://www.infp.ro/despre-cutremure/">Institutul Național de Fizica Pământului</a>: informații despre cutremure în România.</li>
+<li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice; vitezele undelor din laborator sunt valori orientative.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>cutremur</dt><dd>mișcare bruscă a scoarței terestre; se mai numește seism</dd>
+<dt>undă seismică</dt><dd>undă mecanică prin care se propagă un cutremur</dd>
+<dt>hipocentru</dt><dd>punctul din interiorul Pământului, sursa oscilațiilor seismice</dd>
+<dt>epicentru</dt><dd>punctul de la suprafață aflat pe verticala hipocentrului</dd>
+<dt>seismograf</dt><dd>aparat care înregistrează mișcarea solului</dd>
+<dt>seismogramă</dt><dd>graficul înregistrat de seismograf</dd>
+<dt>seismologie</dt><dd>știința care studiază cutremurele</dd>
+<dt>magnitudine</dt><dd>mărime adimensională care caracterizează energia unui cutremur</dd>
+<dt>intensitate</dt><dd>cât de puternic a fost simțit un cutremur într-un loc</dd>
+<dt>scara Richter</dt><dd>scara magnitudinii</dd>
+<dt>scara Mercalli</dt><dd>scara intensității, cu cifre romane de la I la XII</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="unde-mecanice.html">Lecția anterioară: Unde mecanice</a> · <a href="valuri.html">Lecția următoare: Valuri</a></div></footer>
+
+<script src="../ordine.js"></script>
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

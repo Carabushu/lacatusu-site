@@ -1,0 +1,57 @@
+<div class="lab" id="lab-seismograf">
+<h3>Laborator: seismograful și distanța până la cutremur</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: cât de departe?</button></div>
+<svg viewBox="0 0 400 200" role="img" aria-label="Seismogramă: o linie dreaptă, apoi unda P cu oscilații mici, apoi unda S cu oscilații mari, pe o axă a timpului în secunde">
+<rect x="10" y="10" width="380" height="140" rx="8" fill="none" stroke="currentColor" opacity=".3"/>
+<path id="sg-l" d="" fill="none" stroke="var(--acc)" stroke-width="2.2"/>
+<line id="sg-p" x1="0" y1="14" x2="0" y2="146" stroke="#0b4f8a" stroke-dasharray="4 3"/><line id="sg-s" x1="0" y1="14" x2="0" y2="146" stroke="#c1121f" stroke-dasharray="4 3"/>
+<text id="sg-pt" y="168" font-size="16" font-weight="700" fill="#0b4f8a" text-anchor="middle">P</text><text id="sg-st" y="168" font-size="16" font-weight="700" fill="#c1121f" text-anchor="middle">S</text>
+<text x="10" y="192" font-size="14" fill="currentColor">0 s</text><text x="390" y="192" font-size="14" fill="currentColor" text-anchor="end">200 s</text>
+</svg>
+<div data-k="ex"><label style="display:block">Distanța de la hipocentru la stația seismică: <b id="sg-d">400</b> km <input type="range" id="sg-r" min="40" max="900" step="10" value="400"></label>
+<div class="out" id="sg-o" aria-live="polite"></div></div>
+<div data-k="joc" hidden><div class="out" id="sg-q"></div><div class="tabs" id="sg-b" style="flex-wrap:wrap"></div><div class="out" id="sg-r2" aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Model simplificat: unda P merge cu 8 km/s, unda S cu 4,6 km/s (valori orientative în scoarță; viteza reală depinde de roci). Seismograma e schematică.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-seismograf'), $ = id => document.getElementById(id);
+const VP = 8, VS = 4.6, TMAX = 200, X = t => 10 + 380 * t / TMAX;
+const f1 = x => String(+x.toFixed(1)).replace('.', ',');
+function draw(d) {
+  const tp = d / VP, ts = d / VS; let p = 'M10 80';
+  for (let x = 11; x <= 390; x += 1) {
+    const t = (x - 10) / 380 * TMAX; let y = 0;
+    if (t > tp) y += 9 * Math.sin((t - tp) * 3.1) * Math.exp(-(t - tp) / 70);
+    if (t > ts) y += 38 * Math.sin((t - ts) * 1.7) * Math.exp(-(t - ts) / 45);
+    p += ` L${x} ${(80 + y + 0.6 * Math.sin(x * 2.3)).toFixed(1)}`;
+  }
+  $('sg-l').setAttribute('d', p);
+  [['sg-p', tp], ['sg-s', ts]].forEach(([id, t]) => { const x = Math.min(390, X(t)); $(id).setAttribute('x1', x); $(id).setAttribute('x2', x); $(id + 't').setAttribute('x', Math.max(14, Math.min(386, x))); });
+  return [tp, ts];
+}
+function ex() {
+  const d = +$('sg-r').value; $('sg-d').textContent = d; const [tp, ts] = draw(d);
+  $('sg-o').innerHTML = `Unda <b>P</b> ajunge după <b>${f1(tp)} s</b>, unda <b>S</b> după <b>${f1(ts)} s</b>. Diferența dintre ele: <b>${f1(ts - tp)} s</b>. Cu cât stația e mai departe, cu atât diferența e mai mare: așa află seismologii cât de departe a fost cutremurul.` + (ts > TMAX ? ' (Unda S iese din grafic.)' : '');
+}
+$('sg-r').addEventListener('input', ex); ex();
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+let n = 0, ok = 0, miss = false, cur = 0;
+function ask() {
+  if (n >= 4) { $('sg-q').textContent = ''; $('sg-b').innerHTML = ''; $('sg-r2').innerHTML = `<span style="color:var(--good)">✔ Gata: ${ok} din 4 din prima încercare.</span> <button id="sg-again">Încă o dată</button>`; $('sg-again').onclick = begin; return; }
+  miss = false; const ds = sh([100, 150, 200, 250, 300, 400, 500]); cur = ds[0]; const opts = sh(ds.slice(0, 3));
+  const dt = cur / VS - cur / VP; draw(cur);
+  $('sg-q').innerHTML = `<b>${n + 1}/4.</b> Pe seismogramă, între unda P și unda S trec <b>${f1(dt)} s</b> (liniile punctate). Cam la ce distanță a fost cutremurul?`;
+  $('sg-b').innerHTML = opts.map(d => `<button data-d="${d}">${d} km</button>`).join(''); $('sg-r2').textContent = '';
+  $('sg-b').querySelectorAll('button').forEach(b => b.onclick = () => {
+    if (+b.dataset.d === cur) { if (!miss) ok++; $('sg-r2').innerHTML = `<span style="color:var(--good)">✔ Corect:</span> ${f1(dt)} s corespund la ${cur} km (P: ${f1(cur / VP)} s, S: ${f1(cur / VS)} s). <button id="sg-nx">Următoarea ▸</button>`; $('sg-b').innerHTML = ''; $('sg-nx').onclick = () => { n++; ask(); }; }
+    else { miss = true; b.disabled = true; $('sg-r2').innerHTML = '<span style="color:var(--bad)">✘ Mai încearcă: diferența crește cu distanța.</span>'; }
+  });
+}
+function begin() { n = 0; ok = 0; ask(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc'; lab.querySelector('[data-k="ex"]').hidden = j; lab.querySelector('[data-k="joc"]').hidden = !j; if (j) begin(); else ex();
+}));
+}
+</script>

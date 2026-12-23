@@ -1,0 +1,60 @@
+<div class="lab" id="lab-sonora">
+<h3>Laborator: frecvență, lungime de undă și mediu</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: λ = c / ν</button></div>
+<div data-k="ex">
+<svg viewBox="0 0 400 170" role="img" aria-label="O undă sonoră cu amplitudinea și lungimea de undă marcate; când frecvența crește, lungimea de undă scade">
+<line x1="10" y1="85" x2="390" y2="85" stroke="currentColor" opacity=".3" stroke-dasharray="4 4"/>
+<path id="so-w" d="" fill="none" stroke="var(--acc)" stroke-width="3"/>
+<path id="so-l" d="" stroke="#c1121f" stroke-width="3" fill="none"/>
+<text id="so-lt" x="200" y="160" font-size="16" font-weight="700" fill="#c1121f" text-anchor="middle">λ</text>
+</svg>
+<div class="tabs"><button data-c="340" aria-pressed="true">în aer (340 m/s)</button><button data-c="1500" aria-pressed="false">în apă (1 500 m/s)</button><button data-c="5960" aria-pressed="false">în oțel (5 960 m/s)</button></div>
+<label style="display:block">Frecvența: <b id="so-f">440</b> Hz <input type="range" id="so-r" min="0" max="100" value="55"></label>
+<label style="display:block">Amplitudinea (tăria): <input type="range" id="so-a" min="10" max="60" value="35"></label>
+<div class="out" id="so-o" aria-live="polite"></div></div>
+<div data-k="joc" hidden><div class="out" id="so-q"></div><div class="tabs" id="so-b" style="flex-wrap:wrap"></div><div class="out" id="so-r2" aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Frecvența urcă de la 10 Hz la 100 000 Hz pe o scară în care fiecare pas înmulțește. Desenul arată doar câteva oscilații, nu la scară. Vitezele sunt din tabelul lecției (apă 1 500 m/s, oțel 5 960 m/s).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sonora'), $ = id => document.getElementById(id);
+let c = 340;
+const fmt = x => { let s = x >= 100 ? String(Math.round(x)) : x >= 1 ? String(+x.toFixed(2)) : String(+x.toPrecision(2)); return s.replace('.', ','); };
+const sep = n => String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
+const freq = s => Math.round(10 * Math.pow(10, 4 * s / 100));
+function ex() {
+  const v = freq(+$('so-r').value), a = +$('so-a').value; $('so-f').textContent = sep(v);
+  const T = 1 / v, lam = c / v;
+  const cyc = 1.5 + 4.5 * (+$('so-r').value) / 100, k = 2 * Math.PI * cyc / 380;
+  let d = ''; for (let x = 10; x <= 390; x += 2) d += (x === 10 ? 'M' : ' L') + x + ' ' + (85 - a * Math.sin((x - 10) * k)).toFixed(1);
+  $('so-w').setAttribute('d', d);
+  const L = 380 / cyc; $('so-l').setAttribute('d', `M10 138 H${10 + L} M10 130 V146 M${10 + L} 130 V146`);
+  $('so-lt').setAttribute('x', 10 + L / 2);
+  const dom = v < 20 ? 'infrasunet (sub 20 Hz, nu se aude)' : v <= 20000 ? 'sunet audibil' : 'ultrasunet (peste 20 kHz, nu se aude)';
+  $('so-o').innerHTML = `ν = <b>${sep(v)} Hz</b> → T = 1 / ν = <b>${fmt(T * 1000)} ms</b>; λ = c / ν = ${sep(c)} / ${sep(v)} = <b>${fmt(lam)} m</b>${lam < 1 ? ` (≈ ${fmt(lam * 1000)} mm)` : ''}. Domeniul: <b>${dom}</b>. Amplitudinea mai mare înseamnă un sunet mai <b>tare</b> (nivel de intensitate mai mare).`;
+}
+['so-r', 'so-a'].forEach(id => $(id).addEventListener('input', ex));
+lab.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { c = +b.dataset.c; lab.querySelectorAll('[data-c]').forEach(x => x.setAttribute('aria-pressed', x === b)); ex(); });
+ex();
+const P = [[170, 340], [340, 340], [680, 340], [850, 340], [500, 1500], [1000, 1500], [100, 340], [2000, 340]];
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+let order = [], qi = 0, ok = 0, miss = false;
+function ask() {
+  if (qi >= order.length) { $('so-q').textContent = ''; $('so-b').innerHTML = ''; $('so-r2').innerHTML = `<span style="color:var(--good)">✔ Gata: ${ok} din ${order.length} din prima încercare.</span> <button id="so-again">Încă o dată</button>`; $('so-again').onclick = begin; return; }
+  miss = false; const [v, cc] = order[qi], lam = cc / v;
+  const set = new Set([lam]); [lam * 2, lam / 2, lam * 10, lam / 10].forEach(x => { if (set.size < 3) set.add(x); });
+  const opts = sh([...set]);
+  $('so-q').innerHTML = `<b>${qi + 1}/${order.length}.</b> Un sunet cu frecvența de <b>${sep(v)} Hz</b> se propagă cu <b>${sep(cc)} m/s</b>. Care este lungimea de undă?`; $('so-r2').textContent = '';
+  $('so-b').innerHTML = opts.map(x => `<button data-v="${x}">${fmt(x)} m</button>`).join('');
+  $('so-b').querySelectorAll('button').forEach(b => b.onclick = () => {
+    if (Math.abs(+b.dataset.v - lam) < 1e-9) { if (!miss) ok++; $('so-r2').innerHTML = `<span style="color:var(--good)">✔ Corect:</span> λ = c / ν = ${sep(cc)} / ${sep(v)} = ${fmt(lam)} m. <button id="so-nx">Următoarea ▸</button>`; $('so-b').innerHTML = ''; $('so-nx').onclick = () => { qi++; ask(); }; }
+    else { miss = true; b.disabled = true; $('so-r2').innerHTML = '<span style="color:var(--bad)">✘ Nu. Folosește λ = c / ν.</span>'; }
+  });
+}
+function begin() { order = sh(P).slice(0, 5); qi = 0; ok = 0; ask(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc'; lab.querySelector('[data-k="ex"]').hidden = j; lab.querySelector('[data-k="joc"]').hidden = !j; if (j) begin();
+}));
+}
+</script>

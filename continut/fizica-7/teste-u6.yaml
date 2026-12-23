@@ -1,0 +1,75 @@
+# Testele recapitulative ale unității 6 (Unde mecanice. Sunetul), fizică clasa a VII-a.
+# Id-urile rf6-* nu se schimbă niciodată.
+unitate: 6
+timp: 30
+nr_teste: 10
+intrebari:
+# ---------- I. Alegere (mcq)
+- {id: rf6-a01, t: mcq, lectie: unde-mecanice, sec: unda, q: "Unda mecanică este:", o: ["transportul de substanță printr-un mediu", "propagarea unei perturbații într-un mediu elastic, cu viteză finită", "o undă care se propagă doar prin vid", "mișcarea unui corp pe o dreaptă"], a: 1, e: "Aceasta este definiția undei mecanice."}
+- {id: rf6-a02, t: mcq, lectie: unde-mecanice, sec: unda, q: "Undele mecanice transportă:", o: ["substanță", "energie", "sarcină electrică", "masă și energie"], a: 1, e: "Particulele oscilează pe loc; doar energia se propagă."}
+- {id: rf6-a03, t: mcq, lectie: unde-mecanice, sec: marimi, q: "Frecvența se măsoară în:", o: ["secunde", "metri", "hertzi", "newtoni"], a: 2, e: "1 Hz = 1 / s."}
+- {id: rf6-a04, t: mcq, lectie: unde-mecanice, sec: tipuri, q: "La unda transversală, oscilația particulelor este:", o: ["pe direcția de propagare", "perpendiculară pe direcția de propagare", "circulară în jurul sursei", "nulă"], a: 1, e: "La cea longitudinală oscilația are direcția propagării."}
+- {id: rf6-a05, t: mcq, lectie: unde-seismice, sec: cutremurul, q: "Epicentrul unui cutremur este:", o: ["sursa din interiorul Pământului", "punctul de la suprafață, pe verticala hipocentrului", "aparatul care înregistrează cutremurul", "graficul cutremurului"], a: 1, e: "Hipocentrul e în interior, epicentrul la suprafață."}
+- {id: rf6-a06, t: mcq, lectie: unde-seismice, sec: tipuri, q: "Cele mai rapide unde seismice sunt:", o: ["Love", "Rayleigh", "P", "S"], a: 2, e: "Undele primare (P) ajung primele."}
+- {id: rf6-a07, t: mcq, lectie: unde-seismice, sec: scari, q: "Scara care exprimă efectele unui cutremur, cu cifre romane, este:", o: ["Richter", "Mercalli", "Celsius", "Beaufort"], a: 1, e: "Scara Mercalli (de la I la XII)."}
+- {id: rf6-a08, t: mcq, lectie: valuri, sec: maree, q: "Mareea este produsă în special de:", o: ["vânt", "atracția Lunii și a Soarelui", "cutremure", "ploaie"], a: 1, e: "Efecte combinate, în special atracția gravitațională a Lunii și a Soarelui."}
+- {id: rf6-a09, t: mcq, lectie: valuri, sec: tsunami, q: "Cuvântul japonez „tsunami” înseamnă:", o: ["val de port", "cutremur", "val înalt", "vânt"], a: 0, e: "tsu = port, nami = val."}
+- {id: rf6-a10, t: mcq, lectie: sunetul, sec: acustica, q: "Acustica este partea fizicii care studiază:", o: ["lumina", "sunetul", "căldura", "forțele"], a: 1, e: "Producerea, propagarea și percepția sunetului."}
+- {id: rf6-a11, t: mcq, lectie: sunetul, sec: unde, q: "Într-o undă sonoră din aer, zonele în care particulele sunt mai apropiate se numesc:", o: ["rarefieri", "compresii", "creste", "văi"], a: 1, e: "Zonele rare se numesc rarefieri."}
+- {id: rf6-a12, t: mcq, lectie: sunetul, sec: aplicatii, q: "Strigătul unei persoane pe Lună nu poate fi auzit pentru că:", o: ["Luna nu are atmosferă", "e foarte frig", "gravitația e mică", "e întuneric"], a: 0, e: "Fără mediu elastic nu se propagă sunetul."}
+- {id: rf6-a13, t: mcq, lectie: producerea-sunetelor, sec: surse, q: "Fenomenul care stă la baza producerii sunetelor este:", o: ["reflexia", "vibrația unei surse sonore", "încălzirea", "gravitația"], a: 1, e: "Fără vibrație nu există sunet."}
+- {id: rf6-a14, t: mcq, lectie: producerea-sunetelor, sec: voce, q: "Corzile vocale se află în:", o: ["laringe", "stomac", "ureche", "plămân"], a: 0, e: "Pliurile din laringe vibrează când trece aerul."}
+- {id: rf6-a15, t: mcq, lectie: caracteristicile-sunetului, sec: viteza, q: "Viteza sunetului în aer, la 15 °C, este aproximativ:", o: ["34 m/s", "340 m/s", "3 400 m/s", "34 000 m/s"], a: 1, e: "Cam 340 m/s."}
+- {id: rf6-a16, t: mcq, lectie: caracteristicile-sunetului, sec: viteza, q: "Sunetul se propagă cel mai repede în:", o: ["aer", "apă", "oțel", "vid"], a: 2, e: "În solide: oțel ≈ 5 960 m/s."}
+- {id: rf6-a17, t: mcq, lectie: caracteristicile-sunetului, sec: frecventa, q: "Ultrasunetele au frecvența:", o: ["sub 20 Hz", "între 20 Hz și 20 kHz", "peste 20 kHz", "exact 20 kHz"], a: 2, e: "Infrasunetele sunt sub 20 Hz."}
+- {id: rf6-a18, t: mcq, lectie: caracteristicile-sunetului, sec: amplitudine, q: "Tăria unui sunet depinde de:", o: ["frecvență", "amplitudinea undei", "viteza undei", "durata sunetului"], a: 1, e: "Amplitudine mare = sunet tare."}
+- {id: rf6-a19, t: mcq, lectie: perceptia-sunetelor, sec: urechea, q: "Aparatul de percepție al urechii este:", o: ["pavilionul", "timpanul", "cohlea", "trompa lui Eustachio"], a: 2, e: "Cohlea (urechea internă)."}
+- {id: rf6-a20, t: mcq, lectie: perceptia-sunetelor, sec: intensitate, q: "Pragul durerii este de aproximativ:", o: ["20 dB", "60 dB", "120 dB", "200 dB"], a: 2, e: "Aproximativ 120 dB."}
+- {id: rf6-a21, t: mcq, lectie: ecoul, sec: ecou, q: "Ecoul se aude dacă timpul de întoarcere este:", o: ["mai mic de 0,1 s", "mai mare de 0,1 s", "exact 0 s", "orice valoare"], a: 1, e: "t > 0,1 s."}
+- {id: rf6-a22, t: mcq, lectie: ecoul, sec: reflexia, q: "La reflexie, unghiul de incidență este:", o: ["mai mare decât cel de reflexie", "mai mic decât cel de reflexie", "egal cu cel de reflexie", "zero"], a: 2, e: "i = r."}
+- {id: rf6-a23, t: mcq, lectie: calitatile-sunetului, sec: calitati, q: "Calitatea sunetului legată de frecvență este:", o: ["tăria", "înălțimea", "durata", "timbrul"], a: 1, e: "Frecvență mare = sunet înalt."}
+- {id: rf6-a24, t: mcq, lectie: calitatile-sunetului, sec: instrumente, q: "Vioara este un instrument:", o: ["de percuție", "de suflat", "cu coarde frecate", "cu coarde lovite"], a: 2, e: "Se cântă cu arcușul."}
+# ---------- II. Adevărat / fals (tf)
+- {id: rf6-b01, t: tf, lectie: unde-mecanice, sec: unda, q: "Undele mecanice se pot propaga prin vid.", a: false, e: "Corect: au nevoie de un mediu elastic."}
+- {id: rf6-b02, t: tf, lectie: unde-mecanice, sec: marimi, q: "Dacă perioada unei unde crește, frecvența scade.", a: true, e: "ν = 1 / T."}
+- {id: rf6-b03, t: tf, lectie: unde-mecanice, sec: tipuri, q: "Sunetul din aer este o undă transversală.", a: false, e: "Corect: este o undă longitudinală."}
+- {id: rf6-b04, t: tf, lectie: unde-seismice, sec: tipuri, q: "Undele S sunt transversale.", a: true, e: "Undele P sunt longitudinale."}
+- {id: rf6-b05, t: tf, lectie: unde-seismice, sec: scari, q: "Magnitudinea caracterizează energia eliberată în focarul cutremurului.", a: true, e: "Intensitatea arată efectele într-un loc."}
+- {id: rf6-b06, t: tf, lectie: unde-seismice, sec: cutremurul, q: "Hipocentrul se află la suprafața Pământului.", a: false, e: "Corect: hipocentrul e în interior; epicentrul e la suprafață."}
+- {id: rf6-b07, t: tf, lectie: valuri, sec: valuri, q: "Particulele de apă dintr-un val înaintează odată cu valul până la mal.", a: false, e: "Corect: oscilează în jurul poziției lor; se transmite energia."}
+- {id: rf6-b08, t: tf, lectie: valuri, sec: tsunami, q: "Un tsunami se propagă prin toată masa apei.", a: true, e: "Spre deosebire de valul obișnuit, care e doar la suprafață."}
+- {id: rf6-b09, t: tf, lectie: sunetul, sec: aplicatii, q: "Exploziile de pe Soare nu se aud pe Pământ.", a: true, e: "Între Soare și Pământ e aproape vid."}
+- {id: rf6-b10, t: tf, lectie: sunetul, sec: unde, q: "Într-o compresie, particulele aerului sunt mai depărtate.", a: false, e: "Corect: într-o compresie particulele sunt mai apropiate."}
+- {id: rf6-b11, t: tf, lectie: producerea-sunetelor, sec: voce, q: "Frecvența vocii copiilor este mai mare decât a vocii bărbaților.", a: true, e: "~300 Hz față de ~125 Hz."}
+- {id: rf6-b12, t: tf, lectie: caracteristicile-sunetului, sec: frecventa, q: "Când frecvența unui sunet crește, lungimea de undă din același mediu scade.", a: true, e: "λ = c / ν."}
+- {id: rf6-b13, t: tf, lectie: caracteristicile-sunetului, sec: viteza, q: "Sunetul se propagă mai repede în aer decât în apă.", a: false, e: "Corect: mai repede în apă (~1 500 m/s) decât în aer (~340 m/s)."}
+- {id: rf6-b14, t: tf, lectie: perceptia-sunetelor, sec: protectie, q: "Dacă dublezi distanța față de o sursă sonoră, intensitatea scade la un sfert.", a: true, e: "Intensitatea e invers proporțională cu pătratul distanței."}
+- {id: rf6-b15, t: tf, lectie: ecoul, sec: ecou, q: "Reverberația apare când obstacolul e aproape și t < 0,1 s.", a: true, e: "Sunetul reflectat se amestecă cu cel inițial."}
+- {id: rf6-b16, t: tf, lectie: calitatile-sunetului, sec: calitati, q: "Timbrul deosebește două instrumente care cântă aceeași notă.", a: true, e: "Timbrul depinde de sursă."}
+# ---------- III. Completare (fill)
+- {id: rf6-c01, t: fill, lectie: unde-mecanice, sec: marimi, q: "Frecvența se măsoară în ___, iar perioada în ___.", a: [hertzi, secunde], o: [hertzi, secunde, metri, newtoni], e: "ν = 1 / T."}
+- {id: rf6-c02, t: fill, lectie: unde-seismice, sec: cutremurul, q: "Punctul din interiorul Pământului, sursa cutremurului, se numește ___, iar cel de la suprafață, deasupra lui, se numește ___.", a: [hipocentru, epicentru], o: [hipocentru, epicentru, seismograf, magnitudine], e: "Hypo = dedesubt, epi = deasupra."}
+- {id: rf6-c03, t: fill, lectie: unde-seismice, sec: tipuri, q: "Undele ___ sunt longitudinale și cele mai rapide, iar undele ___ sunt transversale.", a: [P, S], o: [P, S, Love, Rayleigh], e: "P = primare, S = secundare."}
+- {id: rf6-c04, t: fill, lectie: valuri, sec: valuri, q: "Valul transportă ___, nu ___.", a: [energie, substanță], o: [energie, substanță, apă, frecvență], e: "Particulele oscilează pe loc."}
+- {id: rf6-c05, t: fill, lectie: sunetul, sec: unde, q: "Undele sonore sunt unde ___ și ___ se propagă prin vid.", a: [longitudinale, nu], o: [longitudinale, transversale, nu, da], e: "Au nevoie de mediu elastic."}
+- {id: rf6-c06, t: fill, lectie: caracteristicile-sunetului, sec: frecventa, q: "Sunetele cu frecvența sub 20 Hz se numesc ___, iar cele peste 20 kHz se numesc ___.", a: [infrasunete, ultrasunete], o: [infrasunete, ultrasunete, sunete, zgomote], e: "Nici unele, nici altele nu se aud."}
+- {id: rf6-c07, t: fill, lectie: ecoul, sec: ecou, q: "Ecoul se aude dacă t > ___ s, iar în caz contrar apare ___.", a: ["0,1", reverberația], o: ["0,1", reverberația, "1", ecoul], e: "Pragul de 0,1 s corespunde la 17 m în aer."}
+- {id: rf6-c08, t: fill, lectie: calitatile-sunetului, sec: calitati, q: "Înălțimea unui sunet depinde de ___, iar tăria depinde de ___.", a: [frecvență, amplitudine], o: [frecvență, amplitudine, timbru, durată], e: "Frecvență → înălțime, amplitudine → tărie."}
+# ---------- IV. Asociere (match)
+- {id: rf6-d01, t: match, lectie: unde-mecanice, sec: tipuri, q: "Asociază tipul de undă cu un exemplu.", coloane: [Tipul, Exemplul], pairs: [["longitudinală", "sunetul din aer"], ["transversală", "unda de pe coarda unei chitare"], ["de suprafață", "valul mării"]], e: "Sunetul din aer: longitudinal; coarda: transversală."}
+- {id: rf6-d02, t: match, lectie: unde-seismice, sec: tipuri, q: "Asociază unda seismică cu caracterizarea ei.", coloane: [Unda, Caracterizare], pairs: [["P", "longitudinală, cea mai rapidă"], ["S", "transversală, mai lentă decât P"], ["Love", "de suprafață, mișcă solul stânga-dreapta"]], e: "P și S sunt de volum."}
+- {id: rf6-d03, t: match, lectie: unde-seismice, sec: scari, q: "Asociază scara cu ce măsoară.", coloane: [Scara, Ce măsoară], pairs: [["Richter", "energia (magnitudinea)"], ["Mercalli", "efectele (intensitatea)"], ["MSK", "intensitatea, scara care a înlocuit Mercalli"]], e: "Mercalli a fost înlocuită în 1964 de scara MSK."}
+- {id: rf6-d04, t: match, lectie: valuri, sec: maree, q: "Asociază fenomenul cu cauza lui.", coloane: [Fenomenul, Cauza], pairs: [["valul", "vântul"], ["mareea", "atracția Lunii și a Soarelui"], ["tsunamiul", "un cutremur subacvatic"]], e: "Fiecare fenomen are altă cauză."}
+- {id: rf6-d05, t: match, lectie: producerea-sunetelor, sec: surse, q: "Asociază sursa sonoră cu ce vibrează.", coloane: [Sursa, Ce vibrează], pairs: [["fluierul", "coloana de aer"], ["difuzorul", "membrana"], ["vocea", "corzile vocale"], ["chitara", "coarda"]], e: "Fiecare are propria piesă vibrantă."}
+- {id: rf6-d06, t: match, lectie: caracteristicile-sunetului, sec: frecventa, q: "Asociază domeniul cu frecvențele lui.", coloane: [Domeniul, Frecvențele], pairs: [["infrasunete", "sub 20 Hz"], ["sunete audibile", "20 Hz – 20 kHz"], ["ultrasunete", "peste 20 kHz"]], e: "Doar sunetele se aud."}
+- {id: rf6-d07, t: match, lectie: perceptia-sunetelor, sec: urechea, q: "Asociază partea urechii cu rolul ei.", coloane: [Partea, Rolul], pairs: [["pavilionul", "adună sunetul"], ["timpanul", "vibrează sub acțiunea undei"], ["cohlea", "transformă vibrația în impuls nervos"], ["nervul auditiv", "duce impulsul spre creier"]], e: "Fiecare are un rol în drumul sunetului."}
+- {id: rf6-d08, t: match, lectie: calitatile-sunetului, sec: calitati, q: "Asociază calitatea sunetului cu mărimea fizică.", coloane: [Calitatea, Mărimea fizică], pairs: [["înălțimea", "frecvența"], ["tăria", "nivelul de intensitate sonoră"], ["timbrul", "forma undei, dată de sursă"]], e: "Durata e timpul în care se aude sunetul."}
+# ---------- V. Aplicații (num, aplicatie: true)
+- {id: rf6-e01, t: num, aplicatie: true, lectie: unde-mecanice, sec: marimi, q: "O geamandură urcă și coboară de 40 de ori în 20 s. Care este frecvența undei, în hertzi?", a: 2, u: Hz, e: "ν = 40 / 20 = 2 Hz."}
+- {id: rf6-e02, t: num, aplicatie: true, lectie: unde-seismice, sec: calcul, q: "Focarul unui cutremur e la 120 km adâncime, iar un oraș e la 160 km de epicentru. Care este distanța hipocentru – oraș, în kilometri?", a: 200, u: km, e: "d = √(120² + 160²) = √40 000 = 200 km."}
+- {id: rf6-e03, t: num, aplicatie: true, lectie: unde-seismice, sec: calcul, q: "O undă seismică cu viteza de 5 km/s străbate 250 km. În cât timp, în secunde?", a: 50, u: s, e: "t = d / v = 250 / 5 = 50 s."}
+- {id: rf6-e04, t: num, aplicatie: true, lectie: caracteristicile-sunetului, sec: viteza, q: "Tunetul se aude după 6 s de la fulger. La ce distanță, în metri, a căzut fulgerul? (c = 340 m/s)", a: 2040, u: m, e: "d = c · t = 340 · 6 = 2 040 m."}
+- {id: rf6-e05, t: num, aplicatie: true, lectie: caracteristicile-sunetului, sec: frecventa, q: "Un sunet are frecvența de 170 Hz și se propagă în aer cu 340 m/s. Care este lungimea de undă, în metri?", a: 2, u: m, e: "λ = c / ν = 340 / 170 = 2 m."}
+- {id: rf6-e06, t: num, aplicatie: true, lectie: ecoul, sec: ecou, q: "Strigi spre un munte și auzi ecoul după 0,4 s. La ce distanță, în metri, e muntele? (c = 340 m/s)", a: 68, u: m, e: "d = c · t / 2 = 340 · 0,4 / 2 = 68 m."}
+- {id: rf6-e07, t: num, aplicatie: true, lectie: ecoul, sec: aplicatii, q: "Un sonar primește ecoul de pe fund după 0,2 s. Viteza sunetului în apă e 1 500 m/s. Care este adâncimea, în metri?", a: 150, u: m, e: "Drumul dus-întors: 1 500 · 0,2 = 300 m; adâncimea: 150 m."}
+- {id: rf6-e08, t: num, aplicatie: true, lectie: perceptia-sunetelor, sec: protectie, q: "Te îndepărtezi de o boxă de la 2 m la 10 m. De câte ori scade intensitatea sonoră?", a: 25, e: "Distanța crește de 5 ori, deci intensitatea scade de 5² = 25 de ori."}

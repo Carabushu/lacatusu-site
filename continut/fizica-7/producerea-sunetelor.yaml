@@ -1,0 +1,129 @@
+slug: producerea-sunetelor
+titlu: "Producerea sunetelor"
+eticheta: "Fizică · Unitatea 6 · Lecția 5 din 9"
+intrebare: "Cum poate sarea de pe o tablă să deseneze sunetul?"
+intro: "Vocea ta, o chitară, un difuzor, inima care bate: toate sunt **surse sonore**. Afli ce au în comun (**vibrația**), cum produc unda sonoră și cum funcționează **corzile vocale**, plus o poveste veche de peste două secole despre sunete care **desenează**."
+durata: cam 25 de minute
+descriere: "Producerea sunetelor pentru clasa a VII-a: surse sonore, vibrația, unde sonore longitudinale, corzile vocale și frecvența vocii, figurile lui Chladni, cimatica."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O placă pe care sarea formează un desen simetric, în timp ce o coardă vibrează sub ea">
+  <rect x="80" y="130" width="240" height="150" rx="8" fill="#fff" opacity=".28"/>
+  <g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round"><path d="M200 130 V280"/><path d="M80 205 H320"/><circle cx="200" cy="205" r="48"/></g>
+  <path d="M60 330 Q130 290 200 330 T340 330" fill="none" stroke="#ffd166" stroke-width="5"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700"><text x="20" y="60" font-size="26">Producerea sunetelor</text><text x="110" y="380" font-size="18">coardă vibrantă</text></g>
+  </svg>
+desen_note:
+  "coardă vibrantă": "O coardă care vibrează este o sursă sonoră: pune în mișcare aerul din jur și produce unde sonore."
+ghiceste:
+  intrebare: "Pui griș pe o folie întinsă peste un vas, iar lângă vas dai radioul tare. Ce se întâmplă cu grișul?"
+  variante: "a) Nimic, sunetul nu mișcă nimic · b) Sare și se mișcă pe folie · c) Se topește"
+  raspuns: |
+    **b)** Sunetul poate **mișca materia**: undele sonore fac folia să vibreze, iar particulele de griș săltă și se așază. Pe asta s-au bazat și experimentele lui Chladni, în urmă cu peste 200 de ani.
+sectiuni:
+- id: surse
+  titlu: "Surse sonore"
+  toc: Surse
+  md: |
+    Sunetele sunt produse de **surse sonore**: vocea umană (corzile vocale vibrează), bătăile inimii, vântul, ploaia, instrumentele muzicale, membrana difuzoarelor, diapazonul din trusa de fizică. 
+
+    :::box Reține
+    **Fenomenul care stă la baza producerii sunetelor este vibrația unei surse sonore.** Undele sonore se propagă sub forma unor **variații continue ale presiunii aerului** și sunt **longitudinale**: oscilațiile mediului au aceeași direcție cu propagarea.
+    :::
+
+    :::box Experimentează acasă
+    **Fluier:** sufli și astupi orificii pe rând; coloana de aer vibrează și sunetul se schimbă.
+    **Difuzor:** deschide radioul și pune mâna pe difuzor: simți membrana vibrând.
+    **Folia:** întinde folie alimentară peste un vas, presară griș sau sare și dă radioul tare: particulele sar. Filmează și observă.
+    :::
+
+    [[lab surse]]
+
+    [[mini]]
+- id: voce
+  titlu: "Cum funcționează corzile vocale"
+  toc: Vocea
+  md: |
+    Vocea fiecărui om e diferită. Ea depinde de forma gurii (limbă, mușchi, dinți), de cutia craniană și de **corzile vocale**: două pliuri simetrice ale **laringelui**, asemănătoare buzelor, care **vibrează când aerul trece printre ele**.
+
+    Amplitudinea și frecvența vibrațiilor depind de **viteza aerului expirat**, de **lungimea** și de **grosimea** corzilor. Inflamarea lor schimbă vocea sau o face să dispară; cea mai frecventă afecțiune este **laringita**.
+
+    :::cards
+    **Bărbați** corzi vocale mai lungi: frecvență de aproximativ **125 Hz** (voce mai joasă).
+    **Femei** laringe mai mic, corzi mai scurte: aproximativ **210 Hz**.
+    **Copii** aproximativ **300 Hz** (voce mai înaltă).
+    :::
+
+    :::test
+    Manualul dă pentru frecvența fundamentală a vocii: bărbați ~125 Hz, femei ~210 Hz, copii ~300 Hz.
+    ---
+    Acestea sunt **valori medii**, bune de reținut la test. În realitate frecvența variază de la om la om: la bărbați adulți, de obicei între aproximativ 85 și 180 Hz, iar la femei între aproximativ 165 și 255 Hz.
+    :::
+
+    :::rezolvat Exemplu rezolvat: oscilațiile corzilor vocale
+    Corzile vocale ale unui bărbat vibrează cu frecvența de **125 Hz**. Câte oscilații fac în **2 s** și cât este perioada?
+    - Frecvența = oscilații pe secundă: în 1 s fac 125 de oscilații.
+    - În 2 s: N = 125 · 2 = **250 de oscilații**.
+    - Perioada: T = 1 / ν = 1 / 125 s = **0,008 s**.
+    :::
+
+    :::randul Rândul tău: vocea unei fete
+    Corzile vocale ale unei fete vibrează cu frecvența de **210 Hz**. Câte oscilații fac în **3 s**?
+    raspuns: 630
+    indiciu: Înmulțește frecvența cu timpul.
+    rezolvare: N = ν · t = 210 · 3 = **630 de oscilații**.
+    :::
+
+    [[mini]]
+- id: chladni
+  titlu: "Sunete care desenează: Chladni și cimatica"
+  toc: Chladni
+  md: |
+    **Pentru curioși.** În **1787**, fizicianul și muzicianul **Ernst Chladni** a publicat metoda de a „vedea” sunetul: pe o placă subțire presărată cu nisip sau sare, lovea placa sau o freca cu un arcuș; particulele se adunau în linii simetrice, numite azi **figurile lui Chladni**. Ele arată unde placa nu vibrează. În **1967**, elvețianul **Hans Jenny** a numit studiul acestor figuri **cimatică** și a arătat că desenele depind de **frecvență** și de **amplitudine**.
+
+    **Proiect.** Construiește o sursă sonoră: un tub de carton, o folie întinsă (un balon tăiat) peste un capăt, puțină sare fină deasupra. Vorbește sau cântă la celălalt capăt și observă cum se mișcă sarea. Încearcă sunete diferite.
+
+    :::sci Ce știe știința azi
+    Manualul spune că terapia cu diapazoane „înlătură toxinele”, „întărește sistemul imunitar” și „ameliorează circulația”. Aceste afirmații **nu sunt dovedite științific**: sunetul poate relaxa sau poate deranja, dar nu „scoate toxine” din corp. Poți trece ce spune manualul dacă ți se cere, dar ține minte că ținta lecției este fizica: **sunetul pune materia în mișcare prin vibrație**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Sursele sonore** produc sunet prin **vibrație**: coarde, membrane, coloane de aer, corzi vocale, diapazon."
+- "Unda sonoră e o variație continuă a **presiunii aerului**; este **longitudinală**."
+- "**Corzile vocale** (în laringe) vibrează când trece aerul expirat; frecvența vocii: bărbați ~**125 Hz**, femei ~**210 Hz**, copii ~**300 Hz**."
+- "Numărul de oscilații = **ν · t**; perioada **T = 1 / ν**."
+- "**Chladni** (1787) a arătat că sunetul poate aranja particulele în figuri; **Jenny** (1967) a numit domeniul **cimatică**."
+greseli:
+- ["Sunetul apare când sursa stă nemișcată.", "Sunetul apare doar când sursa vibrează."]
+- ["Vocea e produsă de limbă.", "Vocea e produsă de corzile vocale din laringe; limba și gura modelează sunetul."]
+- ["Vocea bărbaților are frecvență mai mare decât a copiilor.", "Copiii au corzi mai scurte și frecvență mai mare (~300 Hz față de ~125 Hz)."]
+- ["Terapia cu diapazoane scoate toxinele din corp.", "Nu e dovedită științific; e doar o afirmație din manual."]
+glosar:
+- [sursă sonoră, "corp care vibrează și produce un sunet"]
+- [corzi vocale, "pliurile din laringe care vibrează când trece aerul expirat"]
+- [laringe, "organul din gât în care se află corzile vocale"]
+- [laringită, "inflamarea corzilor vocale, care schimbă sau stinge vocea"]
+- [cimatică, "studiul figurilor făcute de materie sub influența vibrațiilor sonore"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul VI, lecția „Producerea sunetelor” (surse sonore, corzi vocale, frecvențe, Chladni și Jenny, terapia cu diapazoane)."
+- "[Chladni pattern](https://en.wikipedia.org/wiki/Chladni%27s_pattern) și [Cymatics](https://en.wikipedia.org/wiki/Cymatics) (Wikipedia): Ernst Chladni (1787), Hans Jenny (1967)."
+- "[Voice frequency](https://en.wikipedia.org/wiki/Voice_frequency) (Wikipedia): frecvența fundamentală a vocii (bărbați aprox. 85–180 Hz, femei 165–255 Hz)."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [sunetul.html, "Lecția anterioară: Sunetul"]
+- [caracteristicile-sunetului.html, "Lecția următoare: Caracteristicile undei sonore"]
+intrebari:
+- {id: "fyp-m1", at: surse, sec: surse, t: mcq, q: "Fenomenul care stă la baza producerii sunetelor este:", o: ["reflexia", "vibrația unei surse sonore", "încălzirea", "refracția"], a: 1, e: "Vibrația sursei sonore."}
+- {id: "fyp-m2", at: surse, sec: surse, t: tf, q: "Undele sonore sunt longitudinale.", a: true, e: "Oscilațiile mediului au direcția propagării."}
+- {id: "fyp-m3", at: voce, sec: voce, t: mcq, q: "Corzile vocale se află în:", o: ["stomac", "laringe", "ureche", "plămân"], a: 1, e: "Laringele, în gât."}
+- {id: "fyp-m4", at: voce, sec: voce, t: num, q: "Frecvența corzilor vocale ale unui copil este 300 Hz. Câte oscilații fac într-o secundă?", a: 300, e: "ν = 300 Hz = 300 oscilații pe secundă."}
+- {id: "fyp-m5", at: chladni, sec: chladni, t: mcq, q: "Cine a publicat în 1787 metoda de a vedea sunetul cu nisip pe o placă?", o: ["Hans Jenny", "Ernst Chladni", "Torricelli", "Pascal"], a: 1, e: "Ernst Chladni (figurile lui Chladni)."}
+- {id: "fyp-m6", at: chladni, sec: chladni, t: tf, q: "Cimatica studiază figurile formate de materie sub influența vibrațiilor sonore.", a: true, e: "Termenul a fost folosit de Hans Jenny în 1967."}
+- {id: "fyp-1", at: final, sec: surse, t: match, q: "Potrivește sursa sonoră cu ceea ce vibrează.", pairs: [["fluierul", "coloana de aer"], ["difuzorul", "membrana"], ["vocea umană", "corzile vocale"]], e: "Fiecare sursă are propria piesă vibrantă."}
+- {id: "fyp-2", at: final, sec: surse, t: tf, q: "Undele sonore se manifestă prin variații ale presiunii aerului.", a: true, e: "Compresii (presiune mai mare) și rarefieri (presiune mai mică)."}
+- {id: "fyp-3", at: final, sec: voce, t: mcq, q: "Frecvența medie a vocii unui bărbat, după manual, este de aproximativ:", o: ["125 Hz", "210 Hz", "300 Hz", "1 000 Hz"], a: 0, e: "Femei ~210 Hz, copii ~300 Hz."}
+- {id: "fyp-4", at: final, sec: voce, t: tf, q: "Frecvența vocii depinde și de lungimea și grosimea corzilor vocale.", a: true, e: "Și de viteza aerului expirat."}
+- {id: "fyp-5", at: final, sec: voce, t: num, q: "Corzile vocale vibrează cu 125 Hz. Câte oscilații fac în 4 s?", a: 500, e: "N = ν · t = 125 · 4 = 500."}
+- {id: "fyp-6", at: final, sec: voce, t: mcq, q: "Cea mai frecventă afecțiune a corzilor vocale este:", o: ["laringita", "otita", "conjunctivita", "gripa"], a: 0, e: "Inflamarea lor schimbă vocea sau o face să dispară."}
+- {id: "fyp-7", at: final, sec: chladni, t: tf, q: "Figurile lui Chladni arată că sunetul poate aranja particulele de nisip sau sare.", a: true, e: "Particulele se adună în zonele în care placa nu vibrează."}
+- {id: "fyp-8", at: final, sec: chladni, t: mcq, q: "Hans Jenny a numit studiul acestor figuri:", o: ["acustică", "cimatică", "seismologie", "optică"], a: 1, e: "Cimatica, în 1967."}
