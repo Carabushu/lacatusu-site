@@ -1,0 +1,49 @@
+<div class="lab" id="lab-vcmp">
+<h3>Laborator: egali, opuși sau altfel?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 250" role="img" aria-label="Doi vectori, v1 sus și v2 jos, de comparat"></svg>
+<div class="tabs" data-k="nav"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Doi vectori sunt <b>egali</b> dacă au aceeași direcție, același sens și aceeași mărime, indiferent unde sunt desenați. Sunt <b>opuși</b> dacă au aceeași direcție și mărime, dar sensuri contrare. Un pătrățel = 1 unitate.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-vcmp'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), nav = lab.querySelector('[data-k="nav"]');
+const P = [[[3, 0], [3, 0], 0], [[3, 0], [-3, 0], 1], [[0, 2], [0, 3], 2], [[2, 2], [2, -2], 2], [[2, 1], [-2, -1], 1], [[-2, 2], [-2, 2], 0]];
+const TXT = ['egali', 'opuși', 'nici egali, nici opuși'], WHY = ['Aceeași direcție, același sens și aceeași mărime.', 'Aceeași direcție și mărime, dar sensuri contrare.', 'Direcția sau mărimea diferă, deci nu sunt nici egali, nici opuși.'];
+let i = 0, mode = 'ex', score = 0, order = [], k = 0, done = false;
+const S = 30, COL = ['#c1121f', '#0b4f8a'];
+function arrow(x, y, dx, dy, c, name) {
+  const ex = x + dx * S, ey = y - dy * S, L = Math.hypot(dx, dy) * S, ux = dx * S / L, uy = -dy * S / L, bx = ex - ux * 14, by = ey - uy * 14;
+  return `<line x1="${x}" y1="${y}" x2="${bx}" y2="${by}" stroke="${c}" stroke-width="5" stroke-linecap="round"/><path d="M${ex} ${ey} L${bx - uy * 8} ${by + ux * 8} L${bx + uy * 8} ${by - ux * 8}Z" fill="${c}"/><circle cx="${x}" cy="${y}" r="5" fill="${c}"/><text x="${x - 24}" y="${y - 12}" font-size="18" font-weight="700" fill="${c}">${name}</text>`;
+}
+function draw(p) {
+  let s = '<g stroke="currentColor" stroke-opacity=".12">'; for (let a = 0; a <= 400; a += S) s += `<line x1="${a}" y1="0" x2="${a}" y2="250"/>`; for (let b = 0; b <= 250; b += S) s += `<line x1="0" y1="${b}" x2="400" y2="${b}"/>`; s += '</g>';
+  s += arrow(210, 70, p[0][0], p[0][1], COL[0], 'v₁') + arrow(210, 190, p[1][0], p[1][1], COL[1], 'v₂');
+  svg.innerHTML = s;
+}
+function ex() {
+  const p = P[i]; draw(p);
+  out.innerHTML = `<b>v₁</b> și <b>v₂</b> sunt <b>${TXT[p[2]]}</b>. ${WHY[p[2]]}`;
+  nav.innerHTML = `<button data-d="-1">◀ Precedentul</button><button data-d="1">Următorul ▶</button>`;
+  nav.querySelectorAll('[data-d]').forEach(b => b.onclick = () => { i = (i + +b.dataset.d + P.length) % P.length; ex(); });
+}
+function q() {
+  if (k >= order.length) { draw(P[0]); svg.innerHTML = ''; out.innerHTML = `<b>Scor: ${score} din ${order.length}.</b> ${score === order.length ? 'Excelent!' : 'Mai încearcă o dată.'} <button data-r>Încă o dată</button>`; nav.innerHTML = ''; out.querySelector('[data-r]').onclick = start; return; }
+  const p = P[order[k]]; draw(p); done = false;
+  nav.innerHTML = '';
+  out.innerHTML = `<b>${k + 1} din ${order.length}.</b> Cum sunt v₁ și v₂?<div class="tabs">${TXT.map((t, j) => `<button data-a="${j}">${t}</button>`).join('')}</div><div class="r"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.onclick = () => {
+    if (done) return; done = true; const ok = +b.dataset.a === p[2]; if (ok) score++;
+    out.querySelector('.r').innerHTML = `<span style="color:var(${ok ? '--good' : '--bad'})">${ok ? '✔ Corect!' : '✘ Nu chiar.'}</span> ${WHY[p[2]]} <button data-n>Mai departe</button>`;
+    out.querySelector('[data-n]').onclick = () => { k++; q(); };
+  });
+}
+function start() { order = P.map((_, j) => j).sort(() => Math.random() - .5); k = 0; score = 0; q(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; if (mode === 'joc') start(); else ex();
+}));
+ex();
+}
+</script>

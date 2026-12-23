@@ -1,0 +1,152 @@
+slug: functii-trigonometrice
+titlu: "Triunghiul dreptunghic și funcțiile trigonometrice"
+eticheta: "Fizică · Unitatea 1 · Lecția 3 din 5"
+intrebare: "Cum poți afla înălțimea unui copac fără să urci în el?"
+intro: "Fizica are nevoie de matematică: cu **sinus, cosinus și tangentă** calculezi laturile unui triunghi dreptunghic dacă știi un unghi și o latură. Descoperi de ce aceste numere depind **doar de unghi** și le folosești la probleme. (În manual, lecția e de **extindere**.)"
+durata: cam 25 de minute
+descriere: "Triunghiul dreptunghic și funcțiile trigonometrice pentru clasa a VII-a la fizică: sinus, cosinus, tangentă, formula fundamentală, teorema lui Pitagora, tabelul valorilor și calculul laturilor."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un triunghi dreptunghic cu unghiul α și laturile sin α, cos α și 1">
+  <polygon points="60,320 340,320 340,110" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M316 320 v-24 h24" fill="none" stroke="#fff" stroke-width="4"/>
+  <path d="M130 320 A70 70 0 0 0 125 295" fill="none" stroke="#fff" stroke-width="4"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="26" font-weight="700" text-anchor="middle"><text x="152" y="305">α</text><text x="200" y="355">cos α</text><text x="372" y="225">sin α</text><text x="170" y="190">1</text></g>
+  </svg>
+desen_note:
+  "sin α": "Sinusul unghiului α este raportul dintre cateta opusă și ipotenuză."
+  "cos α": "Cosinusul unghiului α este raportul dintre cateta alăturată și ipotenuză."
+ghiceste:
+  intrebare: "Desenezi două triunghiuri dreptunghice cu același unghi ascuțit de 30°, unul mic și unul mare. Raportul dintre cateta opusă și ipotenuză este:"
+  variante: "a) mai mare la triunghiul mare · b) mai mic la triunghiul mare · c) la fel în ambele triunghiuri"
+  raspuns: |
+    **c)** Raportul este **același**: la 30°, cateta opusă este mereu jumătate din ipotenuză (0,5). Valorile sin, cos și tg **depind numai de unghi**, nu de mărimea triunghiului. Asta ai să descoperi mai jos.
+sectiuni:
+- id: definitii
+  titlu: "Sinus, cosinus, tangentă, cotangentă"
+  toc: Definiții
+  md: |
+    Într-un **triunghi dreptunghic** (cu un unghi de 90°), latura opusă unghiului drept este **ipotenuza**, iar celelalte două sunt **catetele**. Pentru un unghi ascuțit α, o cateta este **alăturată** lui (îl formează împreună cu ipotenuza), iar cealaltă este **opusă**.
+
+    :::box Reține: definițiile funcțiilor trigonometrice
+    - **sin α** = cateta opusă / ipotenuza
+    - **cos α** = cateta alăturată / ipotenuza
+    - **tg α** = cateta opusă / cateta alăturată
+    - **ctg α** = cateta alăturată / cateta opusă
+    :::
+
+    Manualul descoperă ceva important printr-un experiment: desenezi mai multe triunghiuri dreptunghice cu **același unghi** (de exemplu 30°), măsori laturile, calculezi rapoartele și constați că ies **aproape la fel**, oricât de mari sunt triunghiurile. Diferențele mici sunt erori de măsurare.
+
+    :::box Reține
+    Funcțiile trigonometrice ale unui unghi depind **numai de unghi**, nu de lungimile laturilor triunghiului în care se află.
+    :::
+
+    Verifică singur în laborator: schimbă ipotenuza și vezi că sin, cos și tg nu se mișcă.
+
+    [[lab triunghi]]
+
+    [[mini]]
+- id: relatii
+  titlu: "Relații și tabelul valorilor"
+  toc: Relații
+  md: |
+    Din valorile măsurate se pot verifica două relații importante:
+
+    :::box Reține
+    - **Formula fundamentală a trigonometriei**: **(sin α)² + (cos α)² = 1**
+    - **Teorema lui Pitagora**: (cateta opusă)² + (cateta alăturată)² = (ipotenuza)²
+    :::
+
+    Valorile pentru fiecare unghi le găsești în **tabele** sau pe un **calculator științific**. Câteva, ca să te obișnuiești:
+
+    | α | 20° | 30° | 37° | 45° | 53° | 60° |
+    |---|---|---|---|---|---|---|
+    | sin α | 0,342 | 0,5 | 0,602 | 0,707 | 0,799 | 0,866 |
+    | cos α | 0,940 | 0,866 | 0,799 | 0,707 | 0,602 | 0,5 |
+    | tg α | 0,364 | 0,577 | 0,754 | 1 | 1,327 | 1,732 |
+
+    Observi că **cos 30° = sin 60°**, **cos 37° = sin 53°** și așa mai departe. Regula din manual: **cos x° = sin (90° − x°)**. De aceea tabelul de sinusuri ajunge și pentru cosinus.
+
+    :::test
+    Folosești valorile din tabel sau de la calculator; **nu se cere să le demonstrezi**.
+    ---
+    Funcțiile trigonometrice sunt definite pentru orice unghi, nu doar pentru cele ascuțite. În clasa a VII-a lucrăm doar cu unghiuri ascuțite într-un triunghi dreptunghic.
+    :::
+
+    [[mini]]
+- id: calcul
+  titlu: "Cum afli o latură necunoscută"
+  toc: Calcul
+  md: |
+    Rețeta este mereu aceeași: alegi funcția care leagă **latura cunoscută** de **latura căutată**, scrii formula și scoți necunoscuta.
+
+    :::rezolvat Exemplu rezolvat: un triunghi cu unghiul de 30°
+    Într-un triunghi dreptunghic, unghiul ascuțit α măsoară **30°**, iar ipotenuza are **12 cm**. Află catetele.
+    - Cateta opusă: **sin 30° = cateta opusă / ipotenuza**. Cu sin 30° = 0,5: cateta opusă = 12 · 0,5 = **6 cm**.
+    - Cateta alăturată: **cos 30° = cateta alăturată / ipotenuza**. Cu cos 30° ≈ 0,866: cateta alăturată = 12 · 0,866 ≈ **10,4 cm**.
+    - Verificare cu Pitagora: 6² + 10,4² = 36 + 108 = 144 = 12². ✔
+    :::
+
+    :::randul Rândul tău: ipotenuza
+    Într-un triunghi dreptunghic, unghiul ascuțit α măsoară **30°**, iar cateta opusă lui are **7 cm**. Cât măsoară ipotenuza?
+    raspuns: 14 | cm
+    indiciu: sin 30° = 0,5. Scoate ipotenuza din formula sinusului.
+    rezolvare: ipotenuza = cateta opusă / sin 30° = 7 / 0,5 = **14 cm**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: înălțimea unui copac
+    Un băț de **1 m**, înfipt vertical, are umbra de **1,6 m**. În același moment, un copac are umbra de **8 m**. Ce înălțime are copacul?
+    - Razele Soarelui sunt paralele, deci unghiul α dintre rază și sol este același pentru băț și pentru copac.
+    - Pentru băț: **tg α = 1 / 1,6 = 0,625**.
+    - Pentru copac: **tg α = h / 8**, deci h = 8 · 0,625 = **5 m**.
+    :::
+
+    Vezi pașii în animație:
+
+    [[lab copac]]
+
+    :::ro Muntele și panta
+    **Vârful Moldoveanu**, din Munții Făgăraș, este cel mai înalt vârf din România. Imaginează-ți un traseu care urcă sub unghiul de **30°** față de orizontală (un exemplu inventat, ca să calculezi): la **100 m** parcurși pe teren urci **100 · sin 30° = 50 m** în înălțime. Așa îți poți închipui cât de mult „urcă” un drum de munte din panta lui.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**sin α** = cateta opusă / ipotenuza; **cos α** = cateta alăturată / ipotenuza; **tg α** = cateta opusă / cateta alăturată; **ctg α** = cateta alăturată / cateta opusă."
+- "Funcțiile trigonometrice depind **numai de unghi**, nu de mărimea triunghiului."
+- "**Formula fundamentală**: (sin α)² + (cos α)² = 1."
+- "**Teorema lui Pitagora**: (cateta opusă)² + (cateta alăturată)² = (ipotenuza)²."
+- "**cos x° = sin (90° − x°)**: tabelul de sinusuri ajunge și pentru cosinus."
+greseli:
+- ["sin α = cateta alăturată / ipotenuza.", "sin α = cateta opusă / ipotenuza; cosinusul folosește cateta alăturată."]
+- ["Sinusul unui unghi e mai mare într-un triunghi mare.", "Sinusul depinde doar de unghi, nu de mărimea triunghiului."]
+- ["sin 30° = 0,3.", "sin 30° = 0,5: cateta opusă unui unghi de 30° este jumătate din ipotenuză."]
+- ["Pitagora spune că cateta + cateta = ipotenuza.", "Pătratele: (cateta opusă)² + (cateta alăturată)² = (ipotenuza)²."]
+glosar:
+- [triunghi dreptunghic, "triunghi cu un unghi de 90°"]
+- [ipotenuză, "latura opusă unghiului drept, cea mai lungă latură"]
+- [catetă, "una dintre cele două laturi care formează unghiul drept"]
+- [sinus, "raportul dintre cateta opusă și ipotenuză"]
+- [cosinus, "raportul dintre cateta alăturată și ipotenuză"]
+- [tangentă, "raportul dintre cateta opusă și cateta alăturată"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul I, lecția „Studiul experimental al relațiilor metrice în triunghiul dreptunghic” (extindere): definițiile, formula fundamentală, tabelul, problemele."
+- "[Moldoveanu Peak](https://en.wikipedia.org/wiki/Moldoveanu_Peak) (Wikipedia): cel mai înalt vârf din România, în Munții Făgăraș."
+- "[Trigonometric functions](https://en.wikipedia.org/wiki/Trigonometric_functions) (Wikipedia): definițiile în triunghiul dreptunghic; valorile din tabel sunt rotunjite la 3 zecimale."
+- "Desenele, animația și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [etapele-experimentului.html, "Lecția anterioară: Etapele realizării unui experiment"]
+- [marimi-scalare.html, "Lecția următoare: Mărimi fizice scalare"]
+intrebari:
+- {id: "fu3-m1", at: definitii, sec: definitii, t: mcq, q: "Sinusul unui unghi ascuțit al unui triunghi dreptunghic este raportul dintre:", o: ["cateta alăturată și ipotenuză", "cateta opusă și ipotenuză", "cateta opusă și cateta alăturată", "ipotenuză și cateta opusă"], a: 1, e: "sin α = cateta opusă / ipotenuza."}
+- {id: "fu3-m2", at: definitii, sec: definitii, t: tf, q: "Valoarea lui sin 30° este aceeași în orice triunghi dreptunghic care are un unghi de 30°.", a: true, e: "Funcțiile trigonometrice depind doar de unghi."}
+- {id: "fu3-m3", at: relatii, sec: relatii, t: mcq, q: "Formula fundamentală a trigonometriei este:", o: ["sin α + cos α = 1", "(sin α)² + (cos α)² = 1", "sin α · cos α = 1", "sin α = cos α"], a: 1, e: "Suma pătratelor sinusului și cosinusului este 1."}
+- {id: "fu3-m4", at: relatii, sec: relatii, t: num, q: "Cât este cos 40° dacă sin 50° ≈ 0,766? Scrie răspunsul înmulțit cu 1000.", a: 766, e: "cos 40° = sin (90° − 40°) = sin 50° ≈ 0,766."}
+- {id: "fu3-m5", at: calcul, sec: calcul, t: num, q: "Un triunghi dreptunghic are un unghi de 30° și ipotenuza de 20 cm. Cât măsoară cateta opusă, în cm?", a: 10, e: "cateta opusă = 20 · sin 30° = 20 · 0,5 = 10 cm."}
+- {id: "fu3-m6", at: calcul, sec: calcul, t: num, q: "Un băț de 2 m are umbra de 4 m. Alături, un stâlp are umbra de 30 m, în același moment. Ce înălțime are stâlpul, în m?", a: 15, e: "tg α = 2 / 4 = 0,5; h = 30 · 0,5 = 15 m."}
+- {id: "fu3-1", at: final, sec: definitii, t: match, q: "Potrivește funcția cu relația ei.", pairs: [["sin α", "cateta opusă / ipotenuza"], ["cos α", "cateta alăturată / ipotenuza"], ["tg α", "cateta opusă / cateta alăturată"], ["ctg α", "cateta alăturată / cateta opusă"]], e: "Cele patru definiții din manual."}
+- {id: "fu3-2", at: final, sec: definitii, t: tf, q: "Dacă dublezi toate laturile unui triunghi dreptunghic, sin α se dublează.", a: false, e: "Corect: sin α rămâne același, pentru că depinde doar de unghi."}
+- {id: "fu3-3", at: final, sec: relatii, t: tf, q: "Teorema lui Pitagora spune că (cateta opusă)² + (cateta alăturată)² = (ipotenuza)².", a: true, e: "Suma pătratelor catetelor este egală cu pătratul ipotenuzei."}
+- {id: "fu3-4", at: final, sec: relatii, t: mcq, q: "Egalitatea cos x° = sin (90° − x°) înseamnă că:", o: ["cos 20° = sin 70°", "cos 20° = sin 20°", "cos 20° = sin 110°", "cos 20° = tg 70°"], a: 0, e: "90° − 20° = 70°."}
+- {id: "fu3-5", at: final, sec: calcul, t: num, q: "Un triunghi dreptunghic are catetele de 3 cm și 4 cm. Cât măsoară ipotenuza, în cm?", a: 5, e: "3² + 4² = 9 + 16 = 25, deci ipotenuza este 5 cm."}
+- {id: "fu3-6", at: final, sec: calcul, t: num, q: "Într-un triunghi dreptunghic, α = 30°, iar cateta opusă = 5 cm. Cât măsoară ipotenuza, în cm?", a: 10, e: "ipotenuza = 5 / sin 30° = 5 / 0,5 = 10 cm."}
+- {id: "fu3-7", at: final, sec: calcul, t: mcq, q: "Pentru a afla cateta alăturată unghiului α când cunoști ipotenuza, folosești:", o: ["sinusul", "cosinusul", "doar tangenta", "nimic, nu se poate"], a: 1, e: "cos α = cateta alăturată / ipotenuza, deci cateta alăturată = ipotenuza · cos α."}
+- {id: "fu3-8", at: final, sec: definitii, t: mcq, q: "Cum se numește latura opusă unghiului drept?", o: ["catetă", "ipotenuză", "înălțime", "mediană"], a: 1, e: "Ipotenuza este latura opusă unghiului drept."}

@@ -1,0 +1,144 @@
+slug: etapele-experimentului
+titlu: "Etapele realizării unui experiment"
+eticheta: "Fizică · Unitatea 1 · Lecția 2 din 5"
+intrebare: "De ce nu e destul să măsori o singură dată?"
+intro: "Un experiment bun nu e o încercare la întâmplare: are **opt etape**, de la tema aleasă până la sursele de erori. Înveți ordinea lor, cum scrii un **tabel de date**, cum calculezi **media** și de ce nicio măsurătoare nu este perfectă."
+durata: cam 20 de minute
+descriere: "Etapele realizării unui experiment la fizică, clasa a VII-a: tema, materiale, teorie și schiță, mod de lucru, tabel de date, rezultat, concluzii, surse de erori; media măsurătorilor și eroarea."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O riglă cu un tabel de date alături și un grafic de puncte">
+  <rect x="40" y="60" width="320" height="50" rx="6" fill="none" stroke="#fff" stroke-width="5"/>
+  <g stroke="#fff" stroke-width="4"><path d="M80 60v22M120 60v22M160 60v22M200 60v22M240 60v22M280 60v22M320 60v22"/></g>
+  <g fill="none" stroke="#fff" stroke-width="4"><rect x="50" y="170" width="150" height="150"/><path d="M50 220h150M50 270h150M125 170v150"/></g>
+  <g fill="#fff"><circle cx="250" cy="300" r="9"/><circle cx="290" cy="260" r="9"/><circle cx="330" cy="225" r="9"/><circle cx="370" cy="190" r="9"/></g>
+  <text x="125" y="375" font-family="Literata,Georgia,serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">tabel de date</text>
+  </svg>
+desen_note:
+  "tabel de date": "Aici notezi valorile măsurate, rând cu rând, ca să le poți calcula și compara după aceea."
+ghiceste:
+  intrebare: "Măsori lungimea unui banc de cinci ori și obții valori puțin diferite. Ce înseamnă asta?"
+  variante: "a) Ai greșit cu siguranță și trebuie să iei totul de la capăt · b) E normal: orice măsurătoare are mici erori, de aceea faci media · c) Bancul și-a schimbat lungimea"
+  raspuns: |
+    **b)** Mici diferențe între măsurători sunt **normale**: ochiul nu e mereu la același nivel, liniile riglei au grosime, mâna tremură puțin. De aceea fizicienii **măsoară de mai multe ori** și calculează **media**, iar diferențele le spun cât de sigur e rezultatul.
+sectiuni:
+- id: etape
+  titlu: "Cele opt etape"
+  toc: Etape
+  md: |
+    La clasa a VI-a ai făcut experimente propuse de profesor și ai scris câte un referat. Referatul bun urmează mereu aceeași ordine:
+
+    :::chain
+    - **Tema** experimentului: ce vrei să afli.
+    - **Materialele** de care ai nevoie.
+    - **Teoria** și **schița** (desenul) experimentului.
+    - **Modul de lucru**: ce faci, pas cu pas.
+    - **Tabelul** cu datele experimentale.
+    - **Rezultatul** experimentului.
+    - **Concluziile**.
+    - **Sursele de erori**.
+    :::
+
+    Ordinea nu e întâmplătoare: întâi știi ce vrei, apoi ce ai nevoie, apoi cum faci, abia după aceea notezi, calculezi și tragi concluzii. Încearcă să o refaci singur:
+
+    :::ordine Pune etapele în ordine
+    intrebare: Așază etapele unui referat de experiment în ordinea corectă.
+    - Alegi ce vrei să afli | Tema experimentului.
+    - Aduni riglă, creion, hârtie | Materialele necesare.
+    - Explici ideea și faci un desen | Teoria și schița.
+    - Descrii ce faci, pe rând | Modul de lucru.
+    - Notezi valorile măsurate într-un tabel | Tabelul de date experimentale.
+    - Calculezi mărimea cerută | Rezultatul experimentului.
+    - Spui ce ai aflat | Concluziile.
+    - Scrii ce a putut strica măsurătoarea | Sursele de erori.
+    :::
+
+    [[mini]]
+- id: tabel
+  titlu: "Tabelul de date și media"
+  toc: Tabel și medie
+  md: |
+    Datele se notează într-un **tabel**: câte un rând pentru fiecare măsurătoare. Apoi le prelucrezi:
+
+    :::box Reține
+    - **Media** măsurătorilor: **x mediu** = (x₁ + x₂ + … + xₙ) / n.
+    - **Eroarea fiecărei măsurători**: **Δx = |x − x mediu|** (diferența dintre valoare și medie, fără semn).
+    - **Media erorilor**: **Δx mediu**.
+    - **Rezultatul** se scrie: **x = x mediu ± Δx mediu**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: lungimea unui creion
+    Măsori de cinci ori lungimea aceluiași creion și obții, în cm: 17,4; 17,6; 17,5; 17,3; 17,7. Scrie rezultatul.
+    - Media: (17,4 + 17,6 + 17,5 + 17,3 + 17,7) / 5 = 87,5 / 5 = **17,5 cm**.
+    - Erorile: 0,1; 0,1; 0; 0,2; 0,2 (cm).
+    - Media erorilor: (0,1 + 0,1 + 0 + 0,2 + 0,2) / 5 = 0,6 / 5 = **0,12 cm**.
+    - Rezultatul: **x = 17,50 ± 0,12 cm**.
+    :::
+
+    :::randul Rândul tău: media
+    Un elev măsoară grosimea unei cărți și obține, în mm: 20,2; 20,0; 19,8; 20,1; 19,9. Care este media măsurătorilor?
+    raspuns: 20 | mm
+    indiciu: Aduni cele cinci valori și împarți la 5.
+    rezolvare: (20,2 + 20,0 + 19,8 + 20,1 + 19,9) / 5 = 100 / 5 = **20 mm**.
+    :::
+
+    Încearcă în laborator: măsoară creionul de mai multe ori și vezi cum se schimbă media.
+
+    [[lab masoara]]
+
+    [[mini]]
+- id: erori
+  titlu: "Sursele de erori"
+  toc: Erori
+  md: |
+    Nicio măsurătoare nu e perfectă. La ultima etapă a referatului spui **ce a putut strica rezultatul**:
+
+    :::cards
+    **Citirea** ochiul nu e perpendicular pe riglă sau pe scala aparatului.
+    **Instrumentul** are diviziuni mari, deci nu poți citi mai fin decât o diviziune.
+    **Reacția ta** când pornești și oprești cronometrul cu o mică întârziere.
+    **Condițiile** frecarea, curenții de aer, temperatura camerei.
+    :::
+
+    Poți reduce erorile măsurând **de mai multe ori** și folosind **obiecte mai mari** (la un triunghi desenat mare, o greșeală de 1 mm contează mai puțin decât la unul mic).
+
+    :::ro Ștefan Procopiu, fizicianul de la Iași
+    **Ștefan Procopiu** (1890–1972), născut la Bârlad, a studiat și a predat la Universitatea din Iași. A stabilit valoarea momentului magnetic al electronului, numit astăzi **magneton**, iar unitatea apare în știință și sub numele de „magneton Bohr–Procopiu”. Știința se construiește așa: măsurători repetate, calcule și concluzii, ca în etapele de mai sus.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Etapele unui experiment: **tema, materialele, teoria și schița, modul de lucru, tabelul de date, rezultatul, concluziile, sursele de erori**."
+- "Datele se notează într-un **tabel de date experimentale**, câte un rând pe măsurătoare."
+- "Valoarea cea mai sigură este **media** măsurătorilor: **x mediu = suma valorilor / n**."
+- "Eroarea unei măsurători este **Δx = |x − x mediu|**, iar rezultatul se scrie **x = x mediu ± Δx mediu**."
+- "Ultima etapă numește **sursele de erori**: citirea, instrumentul, reacția ta, condițiile."
+greseli:
+- ["Dacă măsurătorile diferă, experimentul a eșuat.", "Mici diferențe sunt normale; faci media și scrii și eroarea."]
+- ["Concluziile se scriu înaintea tabelului.", "Concluziile vin după tabel și rezultat, pentru că se sprijină pe ele."]
+- ["Eroarea Δx poate fi negativă.", "Δx = |x − x mediu| se ia fără semn (modul), deci nu e negativă."]
+glosar:
+- [experiment, "observație făcută în condiții controlate, ca să afli sau să verifici ceva"]
+- [tabel de date experimentale, "tabel în care notezi, rând cu rând, valorile măsurate"]
+- [medie, "suma valorilor împărțită la numărul lor"]
+- [sursă de erori, "ceea ce poate strica rezultatul unei măsurători"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul I, lecția „Etapele realizării unui experiment” (etapele și structura referatului)."
+- "[Ștefan Procopiu](https://en.wikipedia.org/wiki/%C8%98tefan_Procopiu) (Wikipedia): date biografice și magnetonul Bohr–Procopiu."
+- "Calculul mediei și al erorii medii urmează modelul din manual. Laboratorul este făcut special pentru această pagină și este simplificat."
+linkuri_subsol:
+- [marimi-fenomene.html, "Lecția anterioară: Mărimi și fenomene fizice"]
+- [functii-trigonometrice.html, "Lecția următoare: Triunghiul dreptunghic și funcțiile trigonometrice"]
+intrebari:
+- {id: "fu2-m1", at: etape, sec: etape, t: mcq, q: "Care etapă a experimentului vine imediat după „materialele necesare”?", o: ["concluziile", "teoria și schița", "tabelul de date", "sursele de erori"], a: 1, e: "Ordinea: temă, materiale, teorie și schiță, mod de lucru, tabel, rezultat, concluzii, surse de erori."}
+- {id: "fu2-m2", at: etape, sec: etape, t: tf, q: "Sursele de erori se prezintă la sfârșitul referatului.", a: true, e: "Sursele de erori sunt ultima etapă."}
+- {id: "fu2-m3", at: tabel, sec: tabel, t: num, q: "Un elev măsoară un creion și obține 14,0 cm; 14,2 cm; 13,8 cm. Care este media, în cm?", a: 14, e: "(14,0 + 14,2 + 13,8) / 3 = 42 / 3 = 14 cm."}
+- {id: "fu2-m4", at: tabel, sec: tabel, t: mcq, q: "Eroarea unei măsurători se calculează cu relația:", o: ["Δx = x + x mediu", "Δx = |x − x mediu|", "Δx = x · x mediu", "Δx = x / x mediu"], a: 1, e: "Eroarea este diferența dintre valoare și medie, fără semn."}
+- {id: "fu2-m5", at: erori, sec: erori, t: mcq, q: "Care dintre acestea este o sursă de erori la măsurarea timpului cu cronometrul?", o: ["culoarea cronometrului", "întârzierea cu care apeși butonul", "forma mesei", "numele elevului"], a: 1, e: "Reacția omului la pornirea și oprirea cronometrului adaugă o eroare."}
+- {id: "fu2-m6", at: erori, sec: erori, t: tf, q: "Măsurând de mai multe ori, poți reduce efectul erorilor.", a: true, e: "Media a mai multor măsurători este mai sigură decât o singură măsurătoare."}
+- {id: "fu2-1", at: final, sec: etape, t: mcq, q: "Etapa în care descrii ce faci, pas cu pas, se numește:", o: ["tema", "modul de lucru", "concluziile", "rezultatul"], a: 1, e: "Modul de lucru spune cum se desfășoară experimentul."}
+- {id: "fu2-2", at: final, sec: etape, t: tf, q: "Tabelul de date experimentale se completează înaintea modului de lucru.", a: false, e: "Corect: întâi modul de lucru, apoi tabelul în care notezi datele măsurate."}
+- {id: "fu2-3", at: final, sec: tabel, t: num, q: "Ai măsurat o durată de patru ori: 10,2 s; 10,4 s; 9,8 s; 9,6 s. Cât este media, în secunde?", a: 10, e: "(10,2 + 10,4 + 9,8 + 9,6) / 4 = 40 / 4 = 10 s."}
+- {id: "fu2-4", at: final, sec: tabel, t: mcq, q: "Rezultatul unei măsurători se scrie sub forma:", o: ["x = x mediu · Δx mediu", "x = x mediu ± Δx mediu", "x = Δx mediu", "x = x mediu / Δx mediu"], a: 1, e: "Se dă media, urmată de eroarea medie."}
+- {id: "fu2-5", at: final, sec: tabel, t: mcq, q: "Media a 5 măsurători este 17,5 cm, iar erorile lor sunt 0,1; 0,1; 0; 0,2; 0,2 cm. Care este media erorilor?", o: ["0,06 cm", "0,12 cm", "0,6 cm", "1,2 cm"], a: 1, e: "(0,1 + 0,1 + 0 + 0,2 + 0,2) / 5 = 0,6 / 5 = 0,12 cm."}
+- {id: "fu2-6", at: final, sec: erori, t: mcq, q: "Cum reduci erorile de măsurare?", o: ["măsori o singură dată", "măsori de mai multe ori și faci media", "alegi cea mai mică valoare", "nu notezi nimic"], a: 1, e: "Media mai multor măsurători e mai apropiată de valoarea adevărată."}
+- {id: "fu2-7", at: final, sec: tabel, t: match, q: "Potrivește noțiunea cu relația ei.", pairs: [["media", "suma valorilor / n"], ["eroarea unei măsurători", "|x − x mediu|"], ["rezultatul", "x mediu ± Δx mediu"]], e: "Cele trei relații din rezumatul lecției."}
