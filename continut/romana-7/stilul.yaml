@@ -1,0 +1,113 @@
+"slug": "stilul"
+"titlu": "Stil: naturalețe, armonie, varietate, concizie, originalitate"
+"eticheta": "Limba română · Unitatea 1 · Lecția 18 din 18"
+"intrebare": "Doi elevi scriu despre aceeași excursie, dar un text te cucerește, iar celălalt te plictisește. Ce face diferența?"
+"intro": "Înveți ce este **stilul**, care sunt **calitățile generale** (claritate, corectitudine, precizie, proprietate, puritate) și **particulare** (naturalețe, concizie, armonie, varietate, originalitate) și cum le recunoști într-un text."
+"durata": "cam 25 de minute"
+"descriere": "Stilul pentru clasa a VII-a: calități generale (claritate, corectitudine, precizie, proprietatea termenilor, puritate) și particulare (naturalețe, concizie, armonie, varietate, originalitate), citate Arghezi, Buffon."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Ghilimele">
+  <text x="40" y="250" font-size="260" font-weight="800" font-family="Georgia,serif" fill="#fff">„</text><text x="200" y="360" font-size="260" font-weight="800" font-family="Georgia,serif" fill="#ffd166">”</text>
+  </svg>
+"ghiceste":
+  "intrebare": "„Stilul e omul însuși” (Buffon). Ce spune această idee?"
+  "variante": "a) toți scriem la fel · b) felul în care scrii arată personalitatea ta · c) stilul nu se poate schimba"
+  "raspuns": |
+    **b)** Stilul arată **felul în care ideile sunt îmbrăcate în cuvinte** și evidențiază **personalitatea autorului**.
+"sectiuni":
+- "id": "calitati"
+  "titlu": "Ce este stilul și cum îl recunoști"
+  "toc": "Calități"
+  "md": |
+    **Stilul** (din grecescul *stylos*, „condei”, dar și „mod de a scrie, de a vorbi”) este ansamblul particularităților de limbaj prin care un text capătă, cum spunea **Tudor Arghezi**, **„relief, culoare și însuflețire”**, așa încât cititorul îl citește cu plăcere. Se spune că *„stilul e omul însuși”* (**Buffon**) sau că e o „imagine a gândirii” (**M. Cressot**).
+
+    **Calitățile generale** trebuie respectate de oricine scrie:
+
+    :::cards
+    **Claritate** succesiune logică a ideilor, fără termeni vagi.
+    **Corectitudine** respectarea normei limbii literare.
+    **Precizie** cuvinte, sensuri și forme folosite riguros, fără repetiții.
+    **Proprietatea termenilor** cuvântul cel mai potrivit în context.
+    **Puritate** fără abuz de cuvinte foarte noi, învechite sau regionale; nu amesteci limba vorbită cu cea scrisă în lucrările școlare.
+    :::
+
+    [[mini]]
+- "id": "particulare"
+  "titlu": "Calitățile particulare"
+  "toc": "Particulare"
+  "md": |
+    **Calitățile particulare** ale stilului:
+
+    :::cards
+    **Naturalețe** exprimare **firească**, curgătoare, necăutată.
+    **Concizie** exprimare **concentrată**: doar mijloacele strict necesare.
+    **Armonie** (eufonie, muzicalitate) combinarea sunetelor și a cuvintelor care sună plăcut; mai ales în poezie, prin **rimă**.
+    **Varietate** vocabular **divers** și nuanțat.
+    **Originalitate** limbaj **expresiv**, imagini surprinzătoare; are **creativitate**, **forță de evocare** și **personalizare**.
+    :::
+
+    [[lab clasifica]]
+
+    :::rezolvat Exemplu rezolvat: ce calitate a stilului e?
+    „Au venit zeci de copii, mulți copii. Au venit foarte mulți copii.”
+    - Cuvântul *copii* se repetă și ideea se repetă: lipsește **precizia** și **concizia**.
+    - Varianta mai bună: „Au venit zeci de copii.”
+    :::
+
+    :::randul Rândul tău: calitatea stilului
+    Calitatea stilului care cere folosirea doar a mijloacelor lingvistice strict necesare se numește…
+    raspuns: concizie
+    indiciu: Cuvântul vine din „a concentra”.
+    rezolvare: Se numește **concizie**.
+    :::
+
+    :::ro Arghezi și cuvântul
+    Tudor Arghezi (1880–1967), unul dintre marii scriitori români, vorbea despre faptul că stilul dă textului **relief, culoare și însuflețire**; ideea e citată în manual.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Stilul** = particularitățile de limbaj care dau textului „relief, culoare și însuflețire” (Arghezi)."
+- "**Calități generale**: **claritate, corectitudine, precizie, proprietatea termenilor, puritate**."
+- "**Calități particulare**: **naturalețe, concizie, armonie, varietate, originalitate**."
+- "**Armonia** (muzicalitatea) apare mai ales în poezie, prin rimă."
+- "**Originalitatea** = creativitate, forță de evocare, personalizare."
+"greseli":
+- - "Stilul e același la toți autorii."
+  - "Evidențiază personalitatea autorului."
+- - "Concizia înseamnă să scrii cât mai lung."
+  - "Concizia înseamnă strictul necesar."
+- - "Armonia apare doar în proză."
+  - "Apare mai ales în poezie, prin rimă."
+"glosar":
+- - "stil"
+  - "particularitățile de limbaj ale unui text"
+- - "claritate"
+  - "succesiune logică a ideilor, fără formulări vagi"
+- - "concizie"
+  - "exprimare concentrată"
+- - "armonie"
+  - "muzicalitate a limbajului"
+- - "originalitate"
+  - "folosire expresivă și creativă a limbajului"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 18 (Repere)."
+- "Tudor Arghezi, Buffon și M. Cressot sunt citați în manual."
+"linkuri_subsol":
+- - "etapele-scrierii.html"
+  - "Lecția anterioară: Etapele scrierii"
+- - "calatorie-in-necunoscut.html"
+  - "Lecția următoare: Recapitulare, Călătorie în necunoscut"
+"intrebari":
+- {"id": "ro1r-m1", "at": "calitati", "sec": "calitati", "t": "mcq", "q": "Care este o calitate generală a stilului?", "o": ["claritatea", "armonia", "originalitatea", "varietatea"], "a": 0, "e": "Claritate, corectitudine, precizie, proprietate, puritate."}
+- {"id": "ro1r-m2", "at": "calitati", "sec": "calitati", "t": "tf", "q": "Corectitudinea înseamnă respectarea normei limbii literare.", "a": true, "e": "Definiția din manual."}
+- {"id": "ro1r-m3", "at": "calitati", "sec": "calitati", "t": "mcq", "q": "Cine a spus că „stilul e omul însuși”?", "o": ["Buffon", "Arghezi", "Cressot", "Creangă"], "a": 0, "e": "Idee celebră."}
+- {"id": "ro1r-m4", "at": "particulare", "sec": "particulare", "t": "mcq", "q": "Calitatea care cere exprimare firească, curgătoare, este:", "o": ["naturalețea", "concizia", "armonia", "originalitatea"], "a": 0, "e": "Naturalețea."}
+- {"id": "ro1r-m5", "at": "particulare", "sec": "particulare", "t": "tf", "q": "Armonia apare mai ales în poezie.", "a": true, "e": "Prin rimă și muzicalitate."}
+- {"id": "ro1r-1", "at": "final", "sec": "calitati", "t": "mcq", "q": "Cuvântul „stil” vine din grecescul „stylos”, care înseamnă:", "o": ["condei", "carte", "vers", "cuvânt"], "a": 0, "e": "Și „mod de a scrie”."}
+- {"id": "ro1r-2", "at": "final", "sec": "calitati", "t": "tf", "q": "Puritatea cere evitarea abuzului de cuvinte regionale sau învechite.", "a": true, "e": "Calitate generală."}
+- {"id": "ro1r-3", "at": "final", "sec": "particulare", "t": "match", "q": "Potrivește calitatea cu descrierea.", "pairs": [["concizie", "strictul necesar"], ["varietate", "vocabular divers"], ["armonie", "sonoritate plăcută"]], "e": "Calități particulare."}
+- {"id": "ro1r-4", "at": "final", "sec": "particulare", "t": "mcq", "q": "Care e un element al originalității?", "o": ["forța de evocare", "rima", "punctuația", "titlul"], "a": 0, "e": "Creativitate, forță de evocare, personalizare."}
+- {"id": "ro1r-5", "at": "final", "sec": "particulare", "t": "mcq", "q": "Ce înseamnă varietate?", "o": ["vocabular divers și nuanțat", "exprimare scurtă", "rimă", "nume proprii"], "a": 0, "e": "Evită repetiția."}
+- {"id": "ro1r-6", "at": "final", "sec": "particulare", "t": "tf", "q": "Naturalețea înseamnă exprimare căutată, sofisticată.", "a": false, "e": "E exprimare firească, necăutată."}
+- {"id": "ro1r-7", "at": "final", "sec": "calitati", "t": "mcq", "q": "Cine a vorbit de „relief, culoare și însuflețire”?", "o": ["Tudor Arghezi", "Buffon", "Creangă", "Mihail Sebastian"], "a": 0, "e": "Citat din manual."}

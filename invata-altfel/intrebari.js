@@ -63550,6 +63550,177 @@ window.BANK = {
   ],
   "unit": "matematica-7-u5"
  },
+ "accentul": {
+  "title": "Utilizarea corectă a accentului",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/accentul.html",
+  "q": [
+   {
+    "id": "ro1p-m1",
+    "at": "accent",
+    "sec": "accent",
+    "t": "mcq",
+    "q": "Cum se notează accentul în DOOM3?",
+    "o": [
+     "subliniind vocala din silaba accentuată",
+     "cu un steag",
+     "cu un punct",
+     "nu se notează"
+    ],
+    "a": 0,
+    "e": "Așa e convenția."
+   },
+   {
+    "id": "ro1p-m2",
+    "at": "accent",
+    "sec": "accent",
+    "t": "tf",
+    "q": "Accentul în limba română este liber.",
+    "a": true,
+    "e": "Poate cădea pe silabe diferite."
+   },
+   {
+    "id": "ro1p-m3",
+    "at": "accent",
+    "sec": "accent",
+    "t": "mcq",
+    "q": "Pe ce silabă cade accentul în „felinar”?",
+    "o": [
+     "ultima",
+     "prima",
+     "antepenultima",
+     "a patra"
+    ],
+    "a": 0,
+    "e": "Fe-li-NAR."
+   },
+   {
+    "id": "ro1p-m4",
+    "at": "omografe",
+    "sec": "omografe",
+    "t": "mcq",
+    "q": "Ce sunt omografele?",
+    "o": [
+     "cuvinte scrise la fel, accentuate diferit",
+     "cuvinte cu sens opus",
+     "cuvinte cu sens apropiat",
+     "cuvinte pronunțate la fel"
+    ],
+    "a": 0,
+    "e": "Accentul deosebește sensul."
+   },
+   {
+    "id": "ro1p-m5",
+    "at": "omografe",
+    "sec": "omografe",
+    "t": "tf",
+    "q": "În caz de ezitare, se consultă DOOM3.",
+    "a": true,
+    "e": "Lucrarea normativă a limbii."
+   },
+   {
+    "id": "ro1p-1",
+    "at": "final",
+    "sec": "accent",
+    "t": "mcq",
+    "q": "Accentul reprezintă:",
+    "o": [
+     "pronunțarea mai intensă a unei silabe",
+     "scrierea cu majusculă",
+     "sfârșitul propoziției",
+     "un semn de punctuație"
+    ],
+    "a": 0,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "ro1p-2",
+    "at": "final",
+    "sec": "accent",
+    "t": "tf",
+    "q": "Accentul se notează cu semn special în orice text.",
+    "a": false,
+    "e": "Doar în lucrările de specialitate."
+   },
+   {
+    "id": "ro1p-3",
+    "at": "final",
+    "sec": "accent",
+    "t": "match",
+    "q": "Potrivește cuvântul cu silaba accentuată.",
+    "pairs": [
+     [
+      "felinar",
+      "ultima"
+     ],
+     [
+      "alergătură",
+      "penultima"
+     ],
+     [
+      "furie",
+      "antepenultima"
+     ]
+    ],
+    "e": "Accent liber."
+   },
+   {
+    "id": "ro1p-4",
+    "at": "final",
+    "sec": "accent",
+    "t": "mcq",
+    "q": "Ce este accentul secundar?",
+    "o": [
+     "un accent mai slab, la cuvinte lungi",
+     "un accent greșit",
+     "un semn de punctuație",
+     "un tip de silabă"
+    ],
+    "a": 0,
+    "e": "De exemplu, la aerodinamic."
+   },
+   {
+    "id": "ro1p-5",
+    "at": "final",
+    "sec": "omografe",
+    "t": "mcq",
+    "q": "„Acele” are sensuri diferite după:",
+    "o": [
+     "accent",
+     "culoare",
+     "lungime",
+     "semn de punctuație"
+    ],
+    "a": 0,
+    "e": "Acele = ace / acele lucruri."
+   },
+   {
+    "id": "ro1p-6",
+    "at": "final",
+    "sec": "omografe",
+    "t": "tf",
+    "q": "Accentul poate schimba sensul unui cuvânt.",
+    "a": true,
+    "e": "La omografe."
+   },
+   {
+    "id": "ro1p-7",
+    "at": "final",
+    "sec": "omografe",
+    "t": "mcq",
+    "q": "Unde poți consulta normele de accentuare?",
+    "o": [
+     "în DOOM3",
+     "într-un atlas",
+     "într-un calendar",
+     "într-un orar"
+    ],
+    "a": 0,
+    "e": "DOOM3, inclusiv online."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
  "adjectivul-de-intarire": {
   "title": "Adjectivul pronominal de întărire",
   "subject": "Limba și literatura română",
@@ -64919,6 +65090,348 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "calatorie-in-necunoscut": {
+  "title": "Recapitulare: Călătorie în necunoscut",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/calatorie-in-necunoscut.html",
+  "q": [
+   {
+    "id": "ro1z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este un element al textului narativ literar?",
+    "o": [
+     "naratorul",
+     "didascalia",
+     "strofa",
+     "refrenul"
+    ],
+    "a": 0,
+    "e": "Narator, personaje, acțiune, timp, spațiu."
+   },
+   {
+    "id": "ro1z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Alternanța înseamnă două fire narative povestite în paralel.",
+    "a": true,
+    "e": "Lecția 2."
+   },
+   {
+    "id": "ro1z-m3",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care calitate a stilului cere exprimare firească?",
+    "o": [
+     "naturalețea",
+     "concizia",
+     "armonia",
+     "originalitatea"
+    ],
+    "a": 0,
+    "e": "Lecția 18."
+   },
+   {
+    "id": "ro1z-m4",
+    "at": "evaluarea",
+    "sec": "evaluarea",
+    "t": "mcq",
+    "q": "Câte puncte are partea B a evaluării (recenzia)?",
+    "o": [
+     "30",
+     "60",
+     "10",
+     "100"
+    ],
+    "a": 0,
+    "e": "60 + 30 + 10 din oficiu."
+   },
+   {
+    "id": "ro1z-m5",
+    "at": "evaluarea",
+    "sec": "evaluarea",
+    "t": "tf",
+    "q": "Evaluarea dă 10 puncte din oficiu.",
+    "a": true,
+    "e": "Se adaugă la 90 de puncte."
+   },
+   {
+    "id": "ro1z-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Fraza are:",
+    "o": [
+     "două sau mai multe propoziții",
+     "o singură propoziție",
+     "doar substantive",
+     "doar verbe"
+    ],
+    "a": 0,
+    "e": "Enunț complex."
+   },
+   {
+    "id": "ro1z-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește noțiunea cu lecția.",
+    "pairs": [
+     [
+      "Ce? Cum? Unde? Când?",
+      "anunțul"
+     ],
+     [
+      "ex-președinte",
+      "prefix cu cratimă"
+     ],
+     [
+      "cobor jos",
+      "pleonasm lexical"
+     ]
+    ],
+    "e": "Reperele lecțiilor 5, 11 și 13."
+   },
+   {
+    "id": "ro1z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Pleonasmul „dar însă” e lexico-gramatical.",
+    "a": true,
+    "e": "Lecția 13."
+   },
+   {
+    "id": "ro1z-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "„Temporal – temporar” sunt:",
+    "o": [
+     "paronime",
+     "antonime",
+     "omonime",
+     "sinonime"
+    ],
+    "a": 0,
+    "e": "Lecția 14."
+   },
+   {
+    "id": "ro1z-5",
+    "at": "final",
+    "sec": "evaluarea",
+    "t": "mcq",
+    "q": "În recenzie, ce NU trebuie să dezvălui?",
+    "o": [
+     "finalul",
+     "autorul",
+     "titlul",
+     "data apariției"
+    ],
+    "a": 0,
+    "e": "Spoilerul strică plăcerea descoperirii."
+   },
+   {
+    "id": "ro1z-6",
+    "at": "final",
+    "sec": "evaluarea",
+    "t": "tf",
+    "q": "Recenzia cere informații despre autor.",
+    "a": true,
+    "e": "Lecția 17 și evaluarea."
+   },
+   {
+    "id": "ro1z-7",
+    "at": "final",
+    "sec": "evaluarea",
+    "t": "mcq",
+    "q": "Valoarea morfologică a unei locuțiuni este cea:",
+    "o": [
+     "a cuvântului sinonim cu ea",
+     "a unei prepoziții mereu",
+     "a unui substantiv mereu",
+     "nu are valoare"
+    ],
+    "a": 0,
+    "e": "Pe furiș = adverb."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
+ "categorii-semantice": {
+  "title": "Categoriile semantice (actualizare). Confuziile paronimice",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/categorii-semantice.html",
+  "q": [
+   {
+    "id": "ro1n-m1",
+    "at": "categorii",
+    "sec": "categorii",
+    "t": "mcq",
+    "q": "Care sunt antonime?",
+    "o": [
+     "înalt – scund",
+     "curajos – viteaz",
+     "mare – mare",
+     "oral – orar"
+    ],
+    "a": 0,
+    "e": "Sens opus."
+   },
+   {
+    "id": "ro1n-m2",
+    "at": "categorii",
+    "sec": "categorii",
+    "t": "tf",
+    "q": "Omonimele au aceeași formă și sensuri complet diferite.",
+    "a": true,
+    "e": "De exemplu, mare (adj.) și mare (substantiv)."
+   },
+   {
+    "id": "ro1n-m3",
+    "at": "categorii",
+    "sec": "categorii",
+    "t": "mcq",
+    "q": "„A reușit sprijinindu-se pe umerii altora” folosește sensul:",
+    "o": [
+     "figurat",
+     "propriu de bază",
+     "propriu secundar",
+     "de dicționar"
+    ],
+    "a": 0,
+    "e": "Expresiv, nu literal."
+   },
+   {
+    "id": "ro1n-m4",
+    "at": "paronime",
+    "sec": "paronime",
+    "t": "mcq",
+    "q": "„Temporar” înseamnă:",
+    "o": [
+     "pentru o perioadă de timp",
+     "care se referă la timp",
+     "rostit",
+     "program pe ore"
+    ],
+    "a": 0,
+    "e": "Temporal ≠ temporar."
+   },
+   {
+    "id": "ro1n-m5",
+    "at": "paronime",
+    "sec": "paronime",
+    "t": "tf",
+    "q": "Paronimele se deosebesc prin cel mult un sunet sau două.",
+    "a": true,
+    "e": "Uneori prin ordinea sunetelor."
+   },
+   {
+    "id": "ro1n-1",
+    "at": "final",
+    "sec": "categorii",
+    "t": "mcq",
+    "q": "Cuvintele care se scriu la fel se numesc:",
+    "o": [
+     "omografe",
+     "omofone",
+     "antonime",
+     "sinonime"
+    ],
+    "a": 0,
+    "e": "Omofone = pronunțate la fel."
+   },
+   {
+    "id": "ro1n-2",
+    "at": "final",
+    "sec": "categorii",
+    "t": "mcq",
+    "q": "Un cuvânt cu mai multe sensuri legate între ele este:",
+    "o": [
+     "polisemantic",
+     "omonim",
+     "paronim",
+     "antonim"
+    ],
+    "a": 0,
+    "e": "Sensurile se leagă."
+   },
+   {
+    "id": "ro1n-3",
+    "at": "final",
+    "sec": "categorii",
+    "t": "tf",
+    "q": "„Bucuros” și „fericit” sunt, în general, sinonime.",
+    "a": true,
+    "e": "Au sens apropiat."
+   },
+   {
+    "id": "ro1n-4",
+    "at": "final",
+    "sec": "categorii",
+    "t": "match",
+    "q": "Potrivește perechea cu relația.",
+    "pairs": [
+     [
+      "iute – lent",
+      "antonime"
+     ],
+     [
+      "curajos – viteaz",
+      "sinonime"
+     ],
+     [
+      "temporal – temporar",
+      "paronime"
+     ]
+    ],
+    "e": "Trei relații."
+   },
+   {
+    "id": "ro1n-5",
+    "at": "final",
+    "sec": "paronime",
+    "t": "mcq",
+    "q": "„Orar” înseamnă:",
+    "o": [
+     "program stabilit pe ore",
+     "rostit",
+     "pentru o perioadă",
+     "de la oraș"
+    ],
+    "a": 0,
+    "e": "Oral ≠ orar."
+   },
+   {
+    "id": "ro1n-6",
+    "at": "final",
+    "sec": "paronime",
+    "t": "tf",
+    "q": "Confuzia paronimică înseamnă a folosi un cuvânt în locul paronimului lui.",
+    "a": true,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "ro1n-7",
+    "at": "final",
+    "sec": "paronime",
+    "t": "mcq",
+    "q": "Care e o pereche de paronime?",
+    "o": [
+     "a revela – a releva",
+     "mare – mare",
+     "frumos – urât",
+     "vorbă – cuvânt"
+    ],
+    "a": 0,
+    "e": "Aproape identice, cu sensuri diferite."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
  "cererea": {
   "title": "Tipare textuale de structurare a ideilor. Cererea",
   "subject": "Limba și literatura română",
@@ -65801,6 +66314,519 @@ window.BANK = {
   ],
   "unit": "romana-7-u3"
  },
+ "compunerea": {
+  "title": "Compunerea. Familia lexicală",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/compunerea.html",
+  "q": [
+   {
+    "id": "ro1l-m1",
+    "at": "procedee",
+    "sec": "procedee",
+    "t": "mcq",
+    "q": "„Câine-lup” este compus prin:",
+    "o": [
+     "alăturare",
+     "subordonare",
+     "abreviere",
+     "derivare"
+    ],
+    "a": 0,
+    "e": "Termenii nu depind unul de altul."
+   },
+   {
+    "id": "ro1l-m2",
+    "at": "procedee",
+    "sec": "procedee",
+    "t": "tf",
+    "q": "ONU este o abreviere cu inițiale.",
+    "a": true,
+    "e": "Organizația Națiunilor Unite."
+   },
+   {
+    "id": "ro1l-m3",
+    "at": "procedee",
+    "sec": "procedee",
+    "t": "mcq",
+    "q": "Ce înseamnă elementul „tele-”?",
+    "o": [
+     "departe",
+     "apă",
+     "pământ",
+     "viață"
+    ],
+    "a": 0,
+    "e": "Departe, la distanță."
+   },
+   {
+    "id": "ro1l-m4",
+    "at": "abrevieri",
+    "sec": "abrevieri",
+    "t": "mcq",
+    "q": "Conform DOOM3, abrevierile cu inițiale se scriu de preferat:",
+    "o": [
+     "fără puncte",
+     "cu puncte între litere",
+     "cu cratimă",
+     "cu majuscule și puncte"
+    ],
+    "a": 0,
+    "e": "ONU, nu O.N.U."
+   },
+   {
+    "id": "ro1l-m5",
+    "at": "abrevieri",
+    "sec": "abrevieri",
+    "t": "tf",
+    "q": "„Dr.” este un cuvânt compus prin abreviere.",
+    "a": false,
+    "e": "Este o simplă prescurtare."
+   },
+   {
+    "id": "ro1l-1",
+    "at": "final",
+    "sec": "procedee",
+    "t": "mcq",
+    "q": "Care este un compus prin subordonare?",
+    "o": [
+     "coate-goale",
+     "după-amiază",
+     "despre",
+     "Cluj-Napoca"
+    ],
+    "a": 0,
+    "e": "Un termen depinde de celălalt."
+   },
+   {
+    "id": "ro1l-2",
+    "at": "final",
+    "sec": "procedee",
+    "t": "mcq",
+    "q": "Elementul „bio-” înseamnă:",
+    "o": [
+     "viață",
+     "mare",
+     "mai mulți",
+     "fals"
+    ],
+    "a": 0,
+    "e": "Bio = referitor la viață."
+   },
+   {
+    "id": "ro1l-3",
+    "at": "final",
+    "sec": "procedee",
+    "t": "tf",
+    "q": "Prezența cratimei hotărăște tipul compunerii.",
+    "a": false,
+    "e": "Nu e un criteriu."
+   },
+   {
+    "id": "ro1l-4",
+    "at": "final",
+    "sec": "procedee",
+    "t": "match",
+    "q": "Potrivește elementul savant cu sensul.",
+    "pairs": [
+     [
+      "geo-",
+      "pământ"
+     ],
+     [
+      "hidro-",
+      "apă"
+     ],
+     [
+      "zoo-",
+      "animale"
+     ]
+    ],
+    "e": "Elemente savante de compunere."
+   },
+   {
+    "id": "ro1l-5",
+    "at": "final",
+    "sec": "abrevieri",
+    "t": "mcq",
+    "q": "Petrom provine din:",
+    "o": [
+     "fragmente de cuvinte (petrol, românesc)",
+     "inițiale",
+     "un cuvânt întreg",
+     "o literă"
+    ],
+    "a": 0,
+    "e": "Fragmente de cuvinte."
+   },
+   {
+    "id": "ro1l-6",
+    "at": "final",
+    "sec": "abrevieri",
+    "t": "tf",
+    "q": "Familia lexicală include și cuvintele compuse.",
+    "a": true,
+    "e": "Alături de derivate și de cuvinte trecute în altă clasă."
+   },
+   {
+    "id": "ro1l-7",
+    "at": "final",
+    "sec": "abrevieri",
+    "t": "mcq",
+    "q": "Care dintre acestea NU este un compus?",
+    "o": [
+     "art. (articol)",
+     "pierde-vară",
+     "despre",
+     "ca să"
+    ],
+    "a": 0,
+    "e": "Art. e doar prescurtare."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
+ "conjunctia": {
+  "title": "Conjuncția",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/conjunctia.html",
+  "q": [
+   {
+    "id": "ro1j-m1",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "„Sau” este conjuncție:",
+    "o": [
+     "disjunctivă",
+     "adversativă",
+     "concluzivă",
+     "copulativă"
+    ],
+    "a": 0,
+    "e": "Exprimă alternativa."
+   },
+   {
+    "id": "ro1j-m2",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "Conjuncția este o parte de vorbire neflexibilă.",
+    "a": true,
+    "e": "Nu își schimbă forma."
+   },
+   {
+    "id": "ro1j-m3",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care este conjuncție copulativă?",
+    "o": [
+     "și",
+     "dar",
+     "sau",
+     "deci"
+    ],
+    "a": 0,
+    "e": "Și exprimă asocierea."
+   },
+   {
+    "id": "ro1j-m4",
+    "at": "virgula",
+    "sec": "virgula",
+    "t": "mcq",
+    "q": "Unde se pune virgulă?",
+    "o": [
+     "înainte de dar",
+     "după „deci”, în interiorul propoziției",
+     "între subiect și predicat",
+     "între prepoziție și substantiv"
+    ],
+    "a": 0,
+    "e": "Înainte de adversative."
+   },
+   {
+    "id": "ro1j-m5",
+    "at": "virgula",
+    "sec": "virgula",
+    "t": "tf",
+    "q": "„Însă” în mijlocul propoziției se izolează prin virgule.",
+    "a": false,
+    "e": "Nu se izolează."
+   },
+   {
+    "id": "ro1j-1",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Ce fel de conjuncție este „ci”?",
+    "o": [
+     "adversativă",
+     "copulativă",
+     "disjunctivă",
+     "concluzivă"
+    ],
+    "a": 0,
+    "e": "Exprimă opoziția."
+   },
+   {
+    "id": "ro1j-2",
+    "at": "final",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "„Ca să” este o conjuncție compusă.",
+    "a": true,
+    "e": "E alcătuită din doi termeni."
+   },
+   {
+    "id": "ro1j-3",
+    "at": "final",
+    "sec": "felurile",
+    "t": "match",
+    "q": "Potrivește conjuncția cu felul ei.",
+    "pairs": [
+     [
+      "nici",
+      "copulativă"
+     ],
+     [
+      "fie",
+      "disjunctivă"
+     ],
+     [
+      "deci",
+      "concluzivă"
+     ]
+    ],
+    "e": "Trei fel de conjuncții coordonatoare."
+   },
+   {
+    "id": "ro1j-4",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care NU este conjuncție coordonatoare?",
+    "o": [
+     "fiindcă",
+     "și",
+     "sau",
+     "dar"
+    ],
+    "a": 0,
+    "e": "Fiindcă leagă propoziții diferite ca fel."
+   },
+   {
+    "id": "ro1j-5",
+    "at": "final",
+    "sec": "virgula",
+    "t": "mcq",
+    "q": "Care e corect?",
+    "o": [
+     "Sau vii, sau pleci.",
+     "Sau vii sau, pleci.",
+     "Sau, vii sau pleci.",
+     "Sau vii sau pleci,"
+    ],
+    "a": 0,
+    "e": "Al doilea termen din pereche e precedat de virgulă."
+   },
+   {
+    "id": "ro1j-6",
+    "at": "final",
+    "sec": "virgula",
+    "t": "tf",
+    "q": "Înainte de „dar” se pune totdeauna virgulă.",
+    "a": true,
+    "e": "Regulă pentru conjuncțiile adversative."
+   },
+   {
+    "id": "ro1j-7",
+    "at": "final",
+    "sec": "virgula",
+    "t": "mcq",
+    "q": "„Am început deci lecția.” Ce fel de conjuncție e „deci”?",
+    "o": [
+     "concluzivă",
+     "copulativă",
+     "adversativă",
+     "disjunctivă"
+    ],
+    "a": 0,
+    "e": "Arată concluzia; nu se desparte prin virgulă aici."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
+ "contacte-culturale": {
+  "title": "Contacte culturale",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/contacte-culturale.html",
+  "q": [
+   {
+    "id": "ro1g-m1",
+    "at": "cultura",
+    "sec": "cultura",
+    "t": "mcq",
+    "q": "Obiceiurile pot fi:",
+    "o": [
+     "religioase și laice",
+     "doar religioase",
+     "doar militare",
+     "doar sportive"
+    ],
+    "a": 0,
+    "e": "Manualul le împarte în religioase și laice."
+   },
+   {
+    "id": "ro1g-m2",
+    "at": "cultura",
+    "sec": "cultura",
+    "t": "tf",
+    "q": "Tradiția presupune păstrarea conștientă a obiceiurilor.",
+    "a": true,
+    "e": "Obiceiul poate funcționa firesc; tradiția e conștientă."
+   },
+   {
+    "id": "ro1g-m3",
+    "at": "cultura",
+    "sec": "cultura",
+    "t": "mcq",
+    "q": "Totalitatea obiceiurilor unei comunități formează:",
+    "o": [
+     "patrimoniul cultural",
+     "o strofă",
+     "un dialog",
+     "o frază"
+    ],
+    "a": 0,
+    "e": "Îi dă identitatea culturală."
+   },
+   {
+    "id": "ro1g-m4",
+    "at": "contacte",
+    "sec": "contacte",
+    "t": "mcq",
+    "q": "Contactele dintre comunități învecinate pot duce la:",
+    "o": [
+     "preluarea sau îmbogățirea obiceiurilor",
+     "dispariția oricărui obicei",
+     "o limbă nouă mereu",
+     "închiderea granițelor"
+    ],
+    "a": 0,
+    "e": "Preluare sau îmbogățire."
+   },
+   {
+    "id": "ro1g-m5",
+    "at": "contacte",
+    "sec": "contacte",
+    "t": "tf",
+    "q": "Sibiu a fost capitală europeană a culturii în 2007.",
+    "a": true,
+    "e": "Timișoara, în 2023."
+   },
+   {
+    "id": "ro1g-1",
+    "at": "final",
+    "sec": "cultura",
+    "t": "mcq",
+    "q": "Ce înseamnă cuvântul latin „traditio”?",
+    "o": [
+     "transmitere mai departe",
+     "compoziție",
+     "uitare",
+     "plecare"
+    ],
+    "a": 0,
+    "e": "De aici vine „tradiție”."
+   },
+   {
+    "id": "ro1g-2",
+    "at": "final",
+    "sec": "cultura",
+    "t": "tf",
+    "q": "Originea obiceiurilor se poate stabili exact.",
+    "a": false,
+    "e": "Manualul spune că originea e imposibil de localizat în timp."
+   },
+   {
+    "id": "ro1g-3",
+    "at": "final",
+    "sec": "cultura",
+    "t": "match",
+    "q": "Potrivește noțiunea cu explicația.",
+    "pairs": [
+     [
+      "obicei",
+      "practică repetată periodic"
+     ],
+     [
+      "tradiție",
+      "păstrare conștientă a obiceiurilor"
+     ],
+     [
+      "cultură",
+      "ansamblul de practici, credințe, valori"
+     ]
+    ],
+    "e": "Trei noțiuni apropiate."
+   },
+   {
+    "id": "ro1g-4",
+    "at": "final",
+    "sec": "contacte",
+    "t": "mcq",
+    "q": "Ce comunitate etnică din județul Sibiu e menționată în manual?",
+    "o": [
+     "sașii",
+     "vikingii",
+     "șerpașii",
+     "berberii"
+    ],
+    "a": 0,
+    "e": "Sașii."
+   },
+   {
+    "id": "ro1g-5",
+    "at": "final",
+    "sec": "contacte",
+    "t": "tf",
+    "q": "Multe obiceiuri se regăsesc la mai multe comunități, sub forme diferite.",
+    "a": true,
+    "e": "Din cauza contactelor culturale."
+   },
+   {
+    "id": "ro1g-6",
+    "at": "final",
+    "sec": "contacte",
+    "t": "mcq",
+    "q": "Care oraș românesc a fost capitală europeană a culturii în 2023?",
+    "o": [
+     "Timișoara",
+     "Brașov",
+     "Galați",
+     "Suceava"
+    ],
+    "a": 0,
+    "e": "Timișoara."
+   },
+   {
+    "id": "ro1g-7",
+    "at": "final",
+    "sec": "contacte",
+    "t": "mcq",
+    "q": "Interculturalitatea înseamnă:",
+    "o": [
+     "întâlnirea și schimbul între culturi",
+     "izolarea unei culturi",
+     "uitarea limbii",
+     "un tip de dans"
+    ],
+    "a": 0,
+    "e": "Fiecare cultură învață de la altele."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
  "cu-noroc-fara-noroc": {
   "title": "Recapitulare: Cu noroc, fără noroc",
   "subject": "Limba și literatura română",
@@ -65984,6 +67010,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u4"
+ },
+ "derivarea": {
+  "title": "Derivarea",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/derivarea.html",
+  "q": [
+   {
+    "id": "ro1k-m1",
+    "at": "sufixe",
+    "sec": "sufixe",
+    "t": "mcq",
+    "q": "Sufixul se adaugă:",
+    "o": [
+     "după rădăcină",
+     "înaintea rădăcinii",
+     "în mijlocul cuvântului",
+     "nicăieri"
+    ],
+    "a": 0,
+    "e": "Prefixul se adaugă înainte."
+   },
+   {
+    "id": "ro1k-m2",
+    "at": "sufixe",
+    "sec": "sufixe",
+    "t": "tf",
+    "q": "Prefixul „ex-” se scrie cu cratimă.",
+    "a": true,
+    "e": "Singura excepție."
+   },
+   {
+    "id": "ro1k-m3",
+    "at": "sufixe",
+    "sec": "sufixe",
+    "t": "mcq",
+    "q": "În „nepoțel”, sufixul exprimă:",
+    "o": [
+     "simpatie",
+     "nimic",
+     "o acțiune",
+     "o culoare"
+    ],
+    "a": 0,
+    "e": "Diminutivele pot exprima simpatie."
+   },
+   {
+    "id": "ro1k-m4",
+    "at": "derivate",
+    "sec": "derivate",
+    "t": "mcq",
+    "q": "Cuvântul „a înlemni” este:",
+    "o": [
+     "derivat parasintetic",
+     "compus",
+     "abreviere",
+     "neologism"
+    ],
+    "a": 0,
+    "e": "În- + lemn + -i."
+   },
+   {
+    "id": "ro1k-m5",
+    "at": "derivate",
+    "sec": "derivate",
+    "t": "tf",
+    "q": "Grădină → grădinar → grădinărie este o serie derivativă.",
+    "a": true,
+    "e": "Baza unui derivat e alt derivat."
+   },
+   {
+    "id": "ro1k-1",
+    "at": "final",
+    "sec": "sufixe",
+    "t": "mcq",
+    "q": "Care este prefixul din „străvechi”?",
+    "o": [
+     "stră-",
+     "-chi",
+     "vech",
+     "-ve"
+    ],
+    "a": 0,
+    "e": "Stră- + vechi."
+   },
+   {
+    "id": "ro1k-2",
+    "at": "final",
+    "sec": "sufixe",
+    "t": "mcq",
+    "q": "Care este rădăcina din „inimos”?",
+    "o": [
+     "inim",
+     "os",
+     "inimos",
+     "-os"
+    ],
+    "a": 0,
+    "e": "Inim + -os."
+   },
+   {
+    "id": "ro1k-3",
+    "at": "final",
+    "sec": "sufixe",
+    "t": "tf",
+    "q": "Sufixele gramaticale formează cuvinte noi.",
+    "a": false,
+    "e": "Formează forme diferite ale aceluiași cuvânt."
+   },
+   {
+    "id": "ro1k-4",
+    "at": "final",
+    "sec": "sufixe",
+    "t": "match",
+    "q": "Potrivește cuvântul cu partea adăugată.",
+    "pairs": [
+     [
+      "neînceput",
+      "prefix"
+     ],
+     [
+      "copilaș",
+      "sufix"
+     ],
+     [
+      "a înverzi",
+      "prefix și sufix"
+     ]
+    ],
+    "e": "Ne-; -aș; în- și -i."
+   },
+   {
+    "id": "ro1k-5",
+    "at": "final",
+    "sec": "derivate",
+    "t": "mcq",
+    "q": "Cum se formează „a înverzi”?",
+    "o": [
+     "prefix + rădăcină + sufix",
+     "doar prefix",
+     "doar sufix",
+     "prin abreviere"
+    ],
+    "a": 0,
+    "e": "Parasintetic."
+   },
+   {
+    "id": "ro1k-6",
+    "at": "final",
+    "sec": "derivate",
+    "t": "tf",
+    "q": "Rădăcina poate diferi puțin de cuvântul de bază.",
+    "a": true,
+    "e": "Nepot → nepoț; verde → verz."
+   },
+   {
+    "id": "ro1k-7",
+    "at": "final",
+    "sec": "derivate",
+    "t": "mcq",
+    "q": "Pentru a afla sufixul lexical, treci cuvântul la:",
+    "o": [
+     "forma de dicționar",
+     "plural",
+     "vocativ",
+     "imperativ"
+    ],
+    "a": 0,
+    "e": "Copilașul → copilaș."
+   }
+  ],
+  "unit": "romana-7-u1"
  },
  "descrierea-chipului": {
   "title": "Textul descriptiv oral: descrierea unui chip",
@@ -67039,6 +68236,177 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "etapele-scrierii": {
+  "title": "Etapele scrierii. Organizarea unui text în funcție de situația de comunicare",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/etapele-scrierii.html",
+  "q": [
+   {
+    "id": "ro1q-m1",
+    "at": "etapele",
+    "sec": "etapele",
+    "t": "mcq",
+    "q": "Câte etape are scrierea?",
+    "o": [
+     "cinci",
+     "trei",
+     "șapte",
+     "două"
+    ],
+    "a": 0,
+    "e": "Pregătire, ciornă, revizuire, editare, publicare."
+   },
+   {
+    "id": "ro1q-m2",
+    "at": "etapele",
+    "sec": "etapele",
+    "t": "tf",
+    "q": "Ortografia și punctuația se verifică la editare.",
+    "a": true,
+    "e": "Etapa a patra."
+   },
+   {
+    "id": "ro1q-m3",
+    "at": "etapele",
+    "sec": "etapele",
+    "t": "mcq",
+    "q": "Citirea textului în fața unui auditoriu este:",
+    "o": [
+     "publicarea",
+     "ciorna",
+     "revizuirea",
+     "pregătirea"
+    ],
+    "a": 0,
+    "e": "Etapa a cincea."
+   },
+   {
+    "id": "ro1q-m4",
+    "at": "recenzia",
+    "sec": "recenzia",
+    "t": "mcq",
+    "q": "Ce NU spui într-o recenzie, ca să nu strici plăcerea cititorului?",
+    "o": [
+     "finalul",
+     "titlul",
+     "autorul",
+     "anul apariției"
+    ],
+    "a": 0,
+    "e": "Nu dezvălui deznodământul."
+   },
+   {
+    "id": "ro1q-m5",
+    "at": "recenzia",
+    "sec": "recenzia",
+    "t": "tf",
+    "q": "Recenzia este un text nonliterar.",
+    "a": true,
+    "e": "Prezintă o operă, cu aprecieri critice."
+   },
+   {
+    "id": "ro1q-1",
+    "at": "final",
+    "sec": "etapele",
+    "t": "mcq",
+    "q": "Cum se numește prima variantă a textului?",
+    "o": [
+     "ciornă",
+     "editare",
+     "publicare",
+     "recenzie"
+    ],
+    "a": 0,
+    "e": "Etapa a doua."
+   },
+   {
+    "id": "ro1q-2",
+    "at": "final",
+    "sec": "etapele",
+    "t": "tf",
+    "q": "La revizuire poți înlocui unele cuvinte cu sinonime.",
+    "a": true,
+    "e": "Pentru varietate."
+   },
+   {
+    "id": "ro1q-3",
+    "at": "final",
+    "sec": "etapele",
+    "t": "match",
+    "q": "Potrivește acțiunea cu etapa.",
+    "pairs": [
+     [
+      "adaug exemple și detalii",
+      "revizuire"
+     ],
+     [
+      "așez titlul centrat",
+      "editare"
+     ],
+     [
+      "public pe un blog",
+      "publicare"
+     ]
+    ],
+    "e": "Trei etape diferite."
+   },
+   {
+    "id": "ro1q-4",
+    "at": "final",
+    "sec": "recenzia",
+    "t": "mcq",
+    "q": "În ce parte a recenziei apare rezumatul?",
+    "o": [
+     "în cuprins",
+     "în încheiere",
+     "în titlu",
+     "în dedicație"
+    ],
+    "a": 0,
+    "e": "Cuprinsul conține rezumatul și aprecierile."
+   },
+   {
+    "id": "ro1q-5",
+    "at": "final",
+    "sec": "recenzia",
+    "t": "mcq",
+    "q": "În încheiere apar:",
+    "o": [
+     "concluzia și recomandarea",
+     "rezumatul detaliat",
+     "doar titlul",
+     "doar autorul"
+    ],
+    "a": 0,
+    "e": "Impresia generală și recomandarea."
+   },
+   {
+    "id": "ro1q-6",
+    "at": "final",
+    "sec": "recenzia",
+    "t": "tf",
+    "q": "În introducere se pun informații despre autor și despre apariția cărții.",
+    "a": true,
+    "e": "Autorul, editura, anul."
+   },
+   {
+    "id": "ro1q-7",
+    "at": "final",
+    "sec": "recenzia",
+    "t": "mcq",
+    "q": "Într-o recenzie video, ce contează?",
+    "o": [
+     "mimica și gesturile",
+     "doar culoarea hainelor",
+     "lungimea cuvintelor",
+     "numărul paginilor"
+    ],
+    "a": 0,
+    "e": "Decor, mimică, gesturi, recuzită."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
  "figuri-de-stil": {
   "title": "Limbajul figurat în „Lacul”: epitet, personificare, comparație, enumerație",
   "subject": "Limba și literatura română",
@@ -67215,6 +68583,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u3"
+ },
+ "fraza": {
+  "title": "Fraza. Norme de punctuație",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/fraza.html",
+  "q": [
+   {
+    "id": "ro1i-m1",
+    "at": "coordonare",
+    "sec": "coordonare",
+    "t": "mcq",
+    "q": "Câte propoziții are „Ea cântă, el dansează.”?",
+    "o": [
+     "două",
+     "una",
+     "trei",
+     "patru"
+    ],
+    "a": 0,
+    "e": "Două predicate: cântă, dansează."
+   },
+   {
+    "id": "ro1i-m2",
+    "at": "coordonare",
+    "sec": "coordonare",
+    "t": "tf",
+    "q": "Conectorii sunt: ci, dar, deci, și, iar, ori, sau.",
+    "a": true,
+    "e": "Cu ei se face joncțiunea."
+   },
+   {
+    "id": "ro1i-m3",
+    "at": "coordonare",
+    "sec": "coordonare",
+    "t": "mcq",
+    "q": "Coordonarea fără conector se numește:",
+    "o": [
+     "juxtapunere",
+     "joncțiune",
+     "subordonare",
+     "analiză"
+    ],
+    "a": 0,
+    "e": "Prin alăturare."
+   },
+   {
+    "id": "ro1i-m4",
+    "at": "analiza",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Pe ce te bazezi ca să numeri propozițiile?",
+    "o": [
+     "pe predicate",
+     "pe substantive",
+     "pe adjective",
+     "pe virgule"
+    ],
+    "a": 0,
+    "e": "Câte predicate, atâtea propoziții."
+   },
+   {
+    "id": "ro1i-m5",
+    "at": "analiza",
+    "sec": "analiza",
+    "t": "tf",
+    "q": "Într-o frază există obligatoriu cel puțin o propoziție principală.",
+    "a": true,
+    "e": "Una cu sens de sine stătător."
+   },
+   {
+    "id": "ro1i-1",
+    "at": "final",
+    "sec": "coordonare",
+    "t": "mcq",
+    "q": "Ce este fraza?",
+    "o": [
+     "un enunț complex, cu două sau mai multe propoziții",
+     "un cuvânt",
+     "o strofă",
+     "un paragraf"
+    ],
+    "a": 0,
+    "e": "Fraza = enunț complex."
+   },
+   {
+    "id": "ro1i-2",
+    "at": "final",
+    "sec": "coordonare",
+    "t": "tf",
+    "q": "„Tigrul e fioros, dar Pi nu se sperie” folosește joncțiune.",
+    "a": true,
+    "e": "Conectorul este „dar”."
+   },
+   {
+    "id": "ro1i-3",
+    "at": "final",
+    "sec": "coordonare",
+    "t": "match",
+    "q": "Potrivește fraza cu relația.",
+    "pairs": [
+     [
+      "Ea cântă, el dansează.",
+      "juxtapunere"
+     ],
+     [
+      "Ea cântă și el dansează.",
+      "joncțiune prin și"
+     ],
+     [
+      "Sau cântă, sau dansează.",
+      "joncțiune prin sau"
+     ]
+    ],
+    "e": "Cu conector sau fără."
+   },
+   {
+    "id": "ro1i-4",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Care este primul pas în analiza unei fraze?",
+    "o": [
+     "identificarea predicatelor",
+     "numerotarea cuvintelor",
+     "copierea frazei",
+     "citirea cu voce tare"
+    ],
+    "a": 0,
+    "e": "Predicatele dau numărul propozițiilor."
+   },
+   {
+    "id": "ro1i-5",
+    "at": "final",
+    "sec": "analiza",
+    "t": "tf",
+    "q": "Propozițiile secundare au sens de sine stătător.",
+    "a": false,
+    "e": "Cele cu sens de sine stătător sunt principale."
+   },
+   {
+    "id": "ro1i-6",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Punctul-și-virgulă separă propoziții:",
+    "o": [
+     "independente sintactic, dar legate prin sens",
+     "care depind una de alta",
+     "dintr-un dialog",
+     "din versuri"
+    ],
+    "a": 0,
+    "e": "Marchează o pauză mai mare decât virgula."
+   },
+   {
+    "id": "ro1i-7",
+    "at": "final",
+    "sec": "analiza",
+    "t": "mcq",
+    "q": "Câte propoziții are „Mara aleargă, ursul fuge și orașul se trezește”?",
+    "o": [
+     "trei",
+     "două",
+     "patru",
+     "una"
+    ],
+    "a": 0,
+    "e": "Trei predicate."
+   }
+  ],
+  "unit": "romana-7-u1"
  },
  "harta-sentimentelor": {
   "title": "Recapitulare: Harta sentimentelor",
@@ -67918,6 +69457,348 @@ window.BANK = {
   ],
   "unit": "romana-7-u5"
  },
+ "legarea-secventelor": {
+  "title": "Textul narativ literar. Legarea secvențelor narative",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/legarea-secventelor.html",
+  "q": [
+   {
+    "id": "ro1b-m1",
+    "at": "inlantuirea",
+    "sec": "inlantuirea",
+    "t": "mcq",
+    "q": "Care cuvinte arată înlănțuirea?",
+    "o": [
+     "apoi, după aceea, la un moment dat",
+     "în același timp, în acest timp",
+     "totuși, dar",
+     "fiindcă, deoarece"
+    ],
+    "a": 0,
+    "e": "Ele arată succesiunea."
+   },
+   {
+    "id": "ro1b-m2",
+    "at": "inlantuirea",
+    "sec": "inlantuirea",
+    "t": "tf",
+    "q": "Înlănțuirea leagă secvențele aceluiași fir narativ.",
+    "a": true,
+    "e": "Una după alta, cronologic."
+   },
+   {
+    "id": "ro1b-m3",
+    "at": "alternanta",
+    "sec": "alternanta",
+    "t": "mcq",
+    "q": "„În același timp” este un indiciu al:",
+    "o": [
+     "alternanței",
+     "înlănțuirii",
+     "enumerației",
+     "dialogului"
+    ],
+    "a": 0,
+    "e": "Arată două fire în paralel."
+   },
+   {
+    "id": "ro1b-m4",
+    "at": "alternanta",
+    "sec": "alternanta",
+    "t": "tf",
+    "q": "În alternanță, naratorul povestește un singur fir narativ.",
+    "a": false,
+    "e": "Alternanța are două fire, povestite pe rând."
+   },
+   {
+    "id": "ro1b-m5",
+    "at": "alternanta",
+    "sec": "alternanta",
+    "t": "mcq",
+    "q": "În ce timp verbal e relatată mai ales povestirea „Cum e lumea”?",
+    "o": [
+     "prezent",
+     "viitor",
+     "mai-mult-ca-perfectul",
+     "imperativ"
+    ],
+    "a": 0,
+    "e": "Prezentul apropie întâmplările de cititor."
+   },
+   {
+    "id": "ro1b-1",
+    "at": "final",
+    "sec": "inlantuirea",
+    "t": "mcq",
+    "q": "Ce înseamnă înlănțuirea?",
+    "o": [
+     "secvențele se leagă într-o ordine cronologică",
+     "două fire se povestesc deodată",
+     "întâmplările sunt amestecate",
+     "textul are doar un personaj"
+    ],
+    "a": 0,
+    "e": "Înlănțuire = succesiune."
+   },
+   {
+    "id": "ro1b-2",
+    "at": "final",
+    "sec": "inlantuirea",
+    "t": "tf",
+    "q": "„După un timp” poate asigura trecerea între două secvențe înlănțuite.",
+    "a": true,
+    "e": "E o formulă de înlănțuire."
+   },
+   {
+    "id": "ro1b-3",
+    "at": "final",
+    "sec": "inlantuirea",
+    "t": "match",
+    "q": "Potrivește formula cu ce arată.",
+    "pairs": [
+     [
+      "apoi",
+      "o secvență urmează alteia"
+     ],
+     [
+      "în același timp",
+      "două fire în paralel"
+     ],
+     [
+      "după un timp",
+      "trece timpul, în același fir"
+     ]
+    ],
+    "e": "Apoi și după un timp țin de înlănțuire; în același timp, de alternanță."
+   },
+   {
+    "id": "ro1b-4",
+    "at": "final",
+    "sec": "alternanta",
+    "t": "mcq",
+    "q": "Ce face naratorul în alternanță?",
+    "o": [
+     "întrerupe un fir ca să-l continue pe celălalt",
+     "sare peste secvențe",
+     "își schimbă numele",
+     "repetă primul paragraf"
+    ],
+    "a": 0,
+    "e": "Împletește firele."
+   },
+   {
+    "id": "ro1b-5",
+    "at": "final",
+    "sec": "alternanta",
+    "t": "tf",
+    "q": "În Cum e lumea sunt două fire narative: al puiului de urs și al Marei.",
+    "a": true,
+    "e": "Cele două fire se întâlnesc la un moment dat."
+   },
+   {
+    "id": "ro1b-6",
+    "at": "final",
+    "sec": "alternanta",
+    "t": "mcq",
+    "q": "„Pe când se întâmplau acestea, în piațetă…” arată:",
+    "o": [
+     "alternanță",
+     "înlănțuire",
+     "enumerație",
+     "descriere"
+    ],
+    "a": 0,
+    "e": "Formulă de alternanță."
+   },
+   {
+    "id": "ro1b-7",
+    "at": "final",
+    "sec": "alternanta",
+    "t": "mcq",
+    "q": "Prezentul în povestire creează impresia că:",
+    "o": [
+     "întâmplările se petrec acum, sub ochii cititorului",
+     "totul s-a petrecut demult",
+     "textul e științific",
+     "nu există narator"
+    ],
+    "a": 0,
+    "e": "Efectul prezentului."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
+ "locutiuni-limbaj-popular": {
+  "title": "Îmbinări libere de cuvinte și locuțiuni. Termeni științifici. Limbaj popular",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/locutiuni-limbaj-popular.html",
+  "q": [
+   {
+    "id": "ro1o-m1",
+    "at": "locutiuni",
+    "sec": "locutiuni",
+    "t": "mcq",
+    "q": "„A se linge pe bot” este:",
+    "o": [
+     "locuțiune verbală",
+     "îmbinare liberă",
+     "termen științific",
+     "abreviere"
+    ],
+    "a": 0,
+    "e": "Sens unitar, termeni care își pierd sensul."
+   },
+   {
+    "id": "ro1o-m2",
+    "at": "locutiuni",
+    "sec": "locutiuni",
+    "t": "tf",
+    "q": "Locuțiunea are valoarea morfologică a cuvântului cu care e sinonimă.",
+    "a": true,
+    "e": "Pe furiș = adverb."
+   },
+   {
+    "id": "ro1o-m3",
+    "at": "locutiuni",
+    "sec": "locutiuni",
+    "t": "mcq",
+    "q": "„Aurul negru” (petrol) este:",
+    "o": [
+     "îmbinare liberă cu tendința de a deveni locuțiune",
+     "termen științific",
+     "pleonasm",
+     "abreviere"
+    ],
+    "a": 0,
+    "e": "Exemplul din manual."
+   },
+   {
+    "id": "ro1o-m4",
+    "at": "stiintific-popular",
+    "sec": "stiintific-popular",
+    "t": "mcq",
+    "q": "„Citoplasmă” este termen din domeniul:",
+    "o": [
+     "biologiei",
+     "matematicii",
+     "fizicii",
+     "lingvisticii"
+    ],
+    "a": 0,
+    "e": "Biologie."
+   },
+   {
+    "id": "ro1o-m5",
+    "at": "stiintific-popular",
+    "sec": "stiintific-popular",
+    "t": "tf",
+    "q": "„Laibăr” este un cuvânt regional din Ardeal.",
+    "a": true,
+    "e": "Înseamnă „vestă”."
+   },
+   {
+    "id": "ro1o-1",
+    "at": "final",
+    "sec": "locutiuni",
+    "t": "mcq",
+    "q": "Ce este o îmbinare liberă?",
+    "o": [
+     "grup în care cuvintele își păstrează sensul",
+     "grup stabil cu sens unitar",
+     "o prescurtare",
+     "un termen științific"
+    ],
+    "a": 0,
+    "e": "Fiecare cuvânt își păstrează funcția."
+   },
+   {
+    "id": "ro1o-2",
+    "at": "final",
+    "sec": "locutiuni",
+    "t": "mcq",
+    "q": "„Pe neașteptate” este locuțiune:",
+    "o": [
+     "adverbială",
+     "verbală",
+     "prepozițională",
+     "conjuncțională"
+    ],
+    "a": 0,
+    "e": "Sinonimă cu un adverb."
+   },
+   {
+    "id": "ro1o-3",
+    "at": "final",
+    "sec": "locutiuni",
+    "t": "tf",
+    "q": "Termenii unei locuțiuni își păstrează sensul inițial.",
+    "a": false,
+    "e": "Își pierd sensul și formează un tot."
+   },
+   {
+    "id": "ro1o-4",
+    "at": "final",
+    "sec": "stiintific-popular",
+    "t": "match",
+    "q": "Potrivește termenul cu domeniul.",
+    "pairs": [
+     [
+      "ecuație",
+      "matematică"
+     ],
+     [
+      "incizie",
+      "medicină"
+     ],
+     [
+      "densimetru",
+      "fizică"
+     ]
+    ],
+    "e": "Termeni științifici."
+   },
+   {
+    "id": "ro1o-5",
+    "at": "final",
+    "sec": "stiintific-popular",
+    "t": "mcq",
+    "q": "„Șinși” pentru „cinci” este o:",
+    "o": [
+     "pronunție regională",
+     "abreviere",
+     "locuțiune",
+     "pleonasm"
+    ],
+    "a": 0,
+    "e": "Variație regională."
+   },
+   {
+    "id": "ro1o-6",
+    "at": "final",
+    "sec": "stiintific-popular",
+    "t": "tf",
+    "q": "Limbajul popular poate include și limbaj urban nonstandard.",
+    "a": true,
+    "e": "În sens larg."
+   },
+   {
+    "id": "ro1o-7",
+    "at": "final",
+    "sec": "stiintific-popular",
+    "t": "mcq",
+    "q": "„Blagă” (bogăție) este cuvânt specific:",
+    "o": [
+     "Banatului",
+     "Dobrogei",
+     "Maramureșului",
+     "Olteniei"
+    ],
+    "a": 0,
+    "e": "Exemplul din manual."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
  "lumea-de-pe-scena": {
   "title": "Recapitulare: Lumea de pe scenă",
   "subject": "Limba și literatura română",
@@ -68407,6 +70288,177 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "naratorul-autorul": {
+  "title": "Naratorul, personajele, autorul. Enumerația",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/naratorul-autorul.html",
+  "q": [
+   {
+    "id": "ro1c-m1",
+    "at": "narator",
+    "sec": "narator",
+    "t": "mcq",
+    "q": "Ce persoană folosește un narator care participă la acțiune?",
+    "o": [
+     "persoana I",
+     "persoana a III-a",
+     "persoana a II-a, plural",
+     "nicio persoană"
+    ],
+    "a": 0,
+    "e": "Naratorul personaj povestește la persoana I."
+   },
+   {
+    "id": "ro1c-m2",
+    "at": "narator",
+    "sec": "narator",
+    "t": "tf",
+    "q": "Autorul și naratorul sunt același lucru.",
+    "a": false,
+    "e": "Autorul e real; naratorul e imaginat."
+   },
+   {
+    "id": "ro1c-m3",
+    "at": "narator",
+    "sec": "narator",
+    "t": "mcq",
+    "q": "Un grup de personaje care acționează ca unul singur este:",
+    "o": [
+     "personaj colectiv",
+     "personaj principal",
+     "narator",
+     "figurant izolat"
+    ],
+    "a": 0,
+    "e": "Personaj colectiv."
+   },
+   {
+    "id": "ro1c-m4",
+    "at": "enumeratia",
+    "sec": "enumeratia",
+    "t": "mcq",
+    "q": "Ce semn despărțe termenii unei enumerații?",
+    "o": [
+     "virgula",
+     "semnul întrebării",
+     "punctele de suspensie",
+     "ghilimelele"
+    ],
+    "a": 0,
+    "e": "Virgula."
+   },
+   {
+    "id": "ro1c-m5",
+    "at": "enumeratia",
+    "sec": "enumeratia",
+    "t": "tf",
+    "q": "Enumerația înșiră termeni de același fel.",
+    "a": true,
+    "e": "De exemplu, trei substantive."
+   },
+   {
+    "id": "ro1c-1",
+    "at": "final",
+    "sec": "narator",
+    "t": "mcq",
+    "q": "Naratorul anonim povestește la:",
+    "o": [
+     "persoana a III-a",
+     "persoana I",
+     "persoana a II-a",
+     "imperativ"
+    ],
+    "a": 0,
+    "e": "Privește din afară."
+   },
+   {
+    "id": "ro1c-2",
+    "at": "final",
+    "sec": "narator",
+    "t": "tf",
+    "q": "Naratorul este imaginat de autor.",
+    "a": true,
+    "e": "Naratorul aparține lumii ficționale."
+   },
+   {
+    "id": "ro1c-3",
+    "at": "final",
+    "sec": "narator",
+    "t": "match",
+    "q": "Potrivește termenul cu explicația.",
+    "pairs": [
+     [
+      "autor",
+      "persoană reală"
+     ],
+     [
+      "narator",
+      "vocea care povestește"
+     ],
+     [
+      "figurant",
+      "personaj fără rol important"
+     ]
+    ],
+    "e": "Trei noțiuni de deosebit."
+   },
+   {
+    "id": "ro1c-4",
+    "at": "final",
+    "sec": "narator",
+    "t": "mcq",
+    "q": "Cum se numește un personaj care nu e implicat în acțiune, dar o povestește?",
+    "o": [
+     "martor",
+     "figurant",
+     "personaj principal",
+     "autor"
+    ],
+    "a": 0,
+    "e": "Naratorul poate fi martor."
+   },
+   {
+    "id": "ro1c-5",
+    "at": "final",
+    "sec": "enumeratia",
+    "t": "mcq",
+    "q": "Care este o enumerație?",
+    "o": [
+     "maimuțe, păuni, porci spinoși",
+     "un munte de cărți",
+     "mai alb ca neaua",
+     "cum ploua!"
+    ],
+    "a": 0,
+    "e": "Termeni de același fel, despărțiți prin virgulă."
+   },
+   {
+    "id": "ro1c-6",
+    "at": "final",
+    "sec": "enumeratia",
+    "t": "tf",
+    "q": "Enumerația poate detalia o imagine.",
+    "a": true,
+    "e": "Aceasta e unul dintre rolurile ei."
+   },
+   {
+    "id": "ro1c-7",
+    "at": "final",
+    "sec": "enumeratia",
+    "t": "mcq",
+    "q": "În „Au sosit Ana, Dan, Ioana și Radu” sunt:",
+    "o": [
+     "patru termeni în enumerație",
+     "doi termeni",
+     "o comparație",
+     "o personificare"
+    ],
+    "a": 0,
+    "e": "Patru substantive proprii."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
  "naratorul-personajele": {
   "title": "Naratorul și personajele în „Două loturi”",
   "subject": "Limba și literatura română",
@@ -68584,6 +70636,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u4"
+ },
+ "noi-pagini": {
+  "title": "Noi pagini – alte idei",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/noi-pagini.html",
+  "q": [
+   {
+    "id": "ro1f-m1",
+    "at": "creanga",
+    "sec": "creanga",
+    "t": "mcq",
+    "q": "Cine povestește în fragmentul din Creangă?",
+    "o": [
+     "Nică, la persoana I",
+     "o voce anonimă, la persoana a III-a",
+     "moș Luca",
+     "autorul, din afara textului"
+    ],
+    "a": 0,
+    "e": "Naratorul e personaj implicat."
+   },
+   {
+    "id": "ro1f-m2",
+    "at": "creanga",
+    "sec": "creanga",
+    "t": "tf",
+    "q": "Fragmentul îl arată pe Nică plecând la școala de la Socola.",
+    "a": true,
+    "e": "Toamna lui 1855."
+   },
+   {
+    "id": "ro1f-m3",
+    "at": "creanga",
+    "sec": "creanga",
+    "t": "mcq",
+    "q": "Cine îl duce cu căruța pe Nică?",
+    "o": [
+     "moș Luca Moșneagu",
+     "Zaharia",
+     "mama",
+     "Kiseleff"
+    ],
+    "a": 0,
+    "e": "Moș Luca este harabagiul."
+   },
+   {
+    "id": "ro1f-m4",
+    "at": "calatoria",
+    "sec": "calatoria",
+    "t": "mcq",
+    "q": "Ce poate aduce o călătorie, pe lângă bucurie?",
+    "o": [
+     "dor de casă",
+     "nimic",
+     "doar bani",
+     "doar liniște"
+    ],
+    "a": 0,
+    "e": "Îndepărtarea de casă aduce uneori melancolie."
+   },
+   {
+    "id": "ro1f-m5",
+    "at": "calatoria",
+    "sec": "calatoria",
+    "t": "tf",
+    "q": "Moș Luca vorbește despre neajunsurile vieții de la câmpie.",
+    "a": true,
+    "e": "Apa rea, țânțarii, căldura."
+   },
+   {
+    "id": "ro1f-1",
+    "at": "final",
+    "sec": "creanga",
+    "t": "mcq",
+    "q": "În ce revistă a apărut întâi Amintiri din copilărie?",
+    "o": [
+     "Convorbiri literare",
+     "Cutezătorii",
+     "Albina",
+     "Luceafărul"
+    ],
+    "a": 0,
+    "e": "Revistă literară din Iași."
+   },
+   {
+    "id": "ro1f-2",
+    "at": "final",
+    "sec": "creanga",
+    "t": "tf",
+    "q": "Creangă folosește doar cuvinte literare, fără cuvinte populare.",
+    "a": false,
+    "e": "Textul are limbaj popular, explicat în note."
+   },
+   {
+    "id": "ro1f-3",
+    "at": "final",
+    "sec": "creanga",
+    "t": "match",
+    "q": "Potrivește personajul cu rolul.",
+    "pairs": [
+     [
+      "Nică",
+      "narator, copilul care pleacă la școală"
+     ],
+     [
+      "moș Luca",
+      "căruțașul"
+     ],
+     [
+      "Zaharia",
+      "tovarășul de drum"
+     ]
+    ],
+    "e": "Personajele din fragment."
+   },
+   {
+    "id": "ro1f-4",
+    "at": "final",
+    "sec": "creanga",
+    "t": "mcq",
+    "q": "Ce arată prima comparație din fragment?",
+    "o": [
+     "cât de greu îi vine copilului să plece",
+     "cât de bogat e satul",
+     "cât de lung e drumul",
+     "cât de bine cântă păsările"
+    ],
+    "a": 0,
+    "e": "Ursul nu iese ușor din bârlog."
+   },
+   {
+    "id": "ro1f-5",
+    "at": "final",
+    "sec": "calatoria",
+    "t": "tf",
+    "q": "O călătorie aduce numai bucurie.",
+    "a": false,
+    "e": "Poate aduce și teamă, melancolie, dor."
+   },
+   {
+    "id": "ro1f-6",
+    "at": "final",
+    "sec": "calatoria",
+    "t": "mcq",
+    "q": "Kiseleff a fost în vremea epidemiei de holeră:",
+    "o": [
+     "guvernator al principatelor",
+     "un țăran",
+     "un copil",
+     "un scriitor"
+    ],
+    "a": 0,
+    "e": "Pavel Kiseleff a condus principatele în 1829–1834."
+   },
+   {
+    "id": "ro1f-7",
+    "at": "final",
+    "sec": "calatoria",
+    "t": "mcq",
+    "q": "Umorul din „e câtu-i de la Iași până la Neamț, nici mai mult, nici mai puțin” vine din:",
+    "o": [
+     "un adevăr evident, spus ca o mare descoperire",
+     "o comparație cu un animal",
+     "o enumerație",
+     "o interjecție"
+    ],
+    "a": 0,
+    "e": "Exagerare comică a evidenței."
+   }
+  ],
+  "unit": "romana-7-u1"
  },
  "numeralul": {
   "title": "Numeralul. Posibilități combinatorii ale numeralului",
@@ -68792,6 +71015,177 @@ window.BANK = {
   ],
   "unit": "romana-7-u5"
  },
+ "pleonasmul": {
+  "title": "Pleonasmul",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/pleonasmul.html",
+  "q": [
+   {
+    "id": "ro1m-m1",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Ce este pleonasmul?",
+    "o": [
+     "o greșeală de exprimare prin repetarea aceluiași sens",
+     "o figură de stil cu rimă",
+     "un tip de verb",
+     "o parte de vorbire"
+    ],
+    "a": 0,
+    "e": "Cuvinte cu același înțeles, alăturate."
+   },
+   {
+    "id": "ro1m-m2",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "„Dar însă” este un pleonasm lexico-gramatical.",
+    "a": true,
+    "e": "Ambele sunt conjuncții adversative."
+   },
+   {
+    "id": "ro1m-m3",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Care pleonasm este acceptabil?",
+    "o": [
+     "cât vezi cu ochii",
+     "cobor jos",
+     "iluzie amăgitoare",
+     "a repeta iar"
+    ],
+    "a": 0,
+    "e": "Întărește ideea."
+   },
+   {
+    "id": "ro1m-m4",
+    "at": "corectare",
+    "sec": "corectare",
+    "t": "mcq",
+    "q": "Cum corectezi „a repeta iar”?",
+    "o": [
+     "păstrezi un singur cuvânt: a repeta",
+     "adaugi „din nou”",
+     "adaugi „iarăși”",
+     "nu e nevoie"
+    ],
+    "a": 0,
+    "e": "A repeta = a face din nou."
+   },
+   {
+    "id": "ro1m-m5",
+    "at": "corectare",
+    "sec": "corectare",
+    "t": "tf",
+    "q": "Pleonasmele apar de obicei din neștiință.",
+    "a": true,
+    "e": "Vorbitorii nu cunosc sensul originar."
+   },
+   {
+    "id": "ro1m-1",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "„Insecticid ucigător” este:",
+    "o": [
+     "pleonasm lexical",
+     "pleonasm gramatical",
+     "comparație",
+     "enumerație"
+    ],
+    "a": 0,
+    "e": "Insecticid = „care ucide insecte”."
+   },
+   {
+    "id": "ro1m-2",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "„Și-a spus opinia sa” conține un pleonasm gramatical.",
+    "a": true,
+    "e": "Pronumele „și-” și „sa” dublează posesia."
+   },
+   {
+    "id": "ro1m-3",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "match",
+    "q": "Potrivește pleonasmul cu felul lui.",
+    "pairs": [
+     [
+      "cobor jos",
+      "lexical"
+     ],
+     [
+      "dar totuși",
+      "lexico-gramatical"
+     ],
+     [
+      "i-am chemat pe ei",
+      "gramatical"
+     ]
+    ],
+    "e": "Trei feluri de pleonasm."
+   },
+   {
+    "id": "ro1m-4",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Ce înseamnă „kalos” din limba greacă?",
+    "o": [
+     "frumos",
+     "bun",
+     "mare",
+     "nou"
+    ],
+    "a": 0,
+    "e": "Din „caligrafie” (scriere frumoasă)."
+   },
+   {
+    "id": "ro1m-5",
+    "at": "final",
+    "sec": "corectare",
+    "t": "mcq",
+    "q": "Care e varianta corectă a lui „iluzie amăgitoare”?",
+    "o": [
+     "iluzie",
+     "iluzie și amăgire",
+     "amăgitoare iluzie",
+     "iluzie amăgită"
+    ],
+    "a": 0,
+    "e": "Iluzia amăgește deja."
+   },
+   {
+    "id": "ro1m-6",
+    "at": "final",
+    "sec": "corectare",
+    "t": "tf",
+    "q": "Orice pleonasm e acceptabil.",
+    "a": false,
+    "e": "Doar cele care întăresc o idee."
+   },
+   {
+    "id": "ro1m-7",
+    "at": "final",
+    "sec": "corectare",
+    "t": "mcq",
+    "q": "Unde verifici sensul unui cuvânt neclar?",
+    "o": [
+     "în dicționar",
+     "pe o hartă",
+     "într-un calendar",
+     "nicăieri"
+    ],
+    "a": 0,
+    "e": "DEX sau DOOM3."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
  "prepozitia": {
   "title": "Prepoziția și locuțiunea prepozițională",
   "subject": "Limba și literatura română",
@@ -68962,6 +71356,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u3"
+ },
+ "principii-interactiune": {
+  "title": "Principii de interacțiune în comunicare",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/principii-interactiune.html",
+  "q": [
+   {
+    "id": "ro1h-m1",
+    "at": "cooperare",
+    "sec": "cooperare",
+    "t": "mcq",
+    "q": "Câte reguli are principiul cooperării?",
+    "o": [
+     "patru",
+     "două",
+     "șapte",
+     "una"
+    ],
+    "a": 0,
+    "e": "Suficientă, adevărată, relevantă, clară."
+   },
+   {
+    "id": "ro1h-m2",
+    "at": "cooperare",
+    "sec": "cooperare",
+    "t": "tf",
+    "q": "Informația oferită într-un dialog trebuie să fie adevărată.",
+    "a": true,
+    "e": "Una dintre reguli."
+   },
+   {
+    "id": "ro1h-m3",
+    "at": "cooperare",
+    "sec": "cooperare",
+    "t": "mcq",
+    "q": "Un răspuns care nu are legătură cu întrebarea încalcă regula:",
+    "o": [
+     "relevanței",
+     "adevărului",
+     "suficienței",
+     "clarității"
+    ],
+    "a": 0,
+    "e": "Nu e relevant."
+   },
+   {
+    "id": "ro1h-m4",
+    "at": "politete",
+    "sec": "politete",
+    "t": "mcq",
+    "q": "„Sunt sigură că te vei descurca” este exemplu de:",
+    "o": [
+     "politețe pozitivă",
+     "politețe negativă",
+     "cooperare",
+     "pleonasm"
+    ],
+    "a": 0,
+    "e": "Optimism față de interlocutor."
+   },
+   {
+    "id": "ro1h-m5",
+    "at": "politete",
+    "sec": "politete",
+    "t": "tf",
+    "q": "„Aș veni, dar, din păcate…” folosește politețea negativă.",
+    "a": true,
+    "e": "Scuze și regret."
+   },
+   {
+    "id": "ro1h-1",
+    "at": "final",
+    "sec": "cooperare",
+    "t": "mcq",
+    "q": "Ce înseamnă regula „informație suficientă”?",
+    "o": [
+     "nici mai mult, nici mai puțin decât trebuie",
+     "cât mai multe detalii",
+     "un singur cuvânt",
+     "nicio informație"
+    ],
+    "a": 0,
+    "e": "Cât e necesar."
+   },
+   {
+    "id": "ro1h-2",
+    "at": "final",
+    "sec": "cooperare",
+    "t": "tf",
+    "q": "Un răspuns ambiguu respectă regula clarității.",
+    "a": false,
+    "e": "Intervențiile trebuie să fie clare, fără ambiguități."
+   },
+   {
+    "id": "ro1h-3",
+    "at": "final",
+    "sec": "politete",
+    "t": "match",
+    "q": "Potrivește replica cu principiul.",
+    "pairs": [
+     [
+      "Ești mereu atât de ajutor, Ana!",
+      "politețe pozitivă"
+     ],
+     [
+      "Domnule director, vă rog să-mi permiteți…",
+      "politețe negativă"
+     ],
+     [
+      "— Cât e ceasul? — Ieri a plouat.",
+      "încalcă relevanța"
+     ]
+    ],
+    "e": "Compliment = pozitivă; formulă de rezervă = negativă; răspuns fără legătură = relevanță."
+   },
+   {
+    "id": "ro1h-4",
+    "at": "final",
+    "sec": "politete",
+    "t": "mcq",
+    "q": "Care formă de politețe folosește verbe precum „a se scuza” și „a regreta”?",
+    "o": [
+     "negativă",
+     "pozitivă",
+     "nicio formă",
+     "ambele identic"
+    ],
+    "a": 0,
+    "e": "Scuzele țin de politețea negativă."
+   },
+   {
+    "id": "ro1h-5",
+    "at": "final",
+    "sec": "politete",
+    "t": "tf",
+    "q": "Politețea pozitivă poate folosi prenumele interlocutorului.",
+    "a": true,
+    "e": "Prenumele și persoana a II-a singular apropie."
+   },
+   {
+    "id": "ro1h-6",
+    "at": "final",
+    "sec": "politete",
+    "t": "mcq",
+    "q": "Ce depinde alegerea formei de politețe?",
+    "o": [
+     "situația de comunicare",
+     "culoarea textului",
+     "lungimea cuvintelor",
+     "anotimpul"
+    ],
+    "a": 0,
+    "e": "Cu cine vorbești și unde."
+   },
+   {
+    "id": "ro1h-7",
+    "at": "final",
+    "sec": "cooperare",
+    "t": "mcq",
+    "q": "Dacă spui o informație neverificată, încalci regula:",
+    "o": [
+     "adevărului",
+     "relevanței",
+     "politeții",
+     "titlului"
+    ],
+    "a": 0,
+    "e": "Informația trebuie să fie adevărată."
+   }
+  ],
+  "unit": "romana-7-u1"
  },
  "pronumele-demonstrativ": {
   "title": "Pronumele și adjectivul pronominal demonstrativ",
@@ -71258,6 +73823,177 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "semnificatiile-textului": {
+  "title": "Semnificațiile textului",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/semnificatiile-textului.html",
+  "q": [
+   {
+    "id": "ro1d-m1",
+    "at": "titlul",
+    "sec": "titlul",
+    "t": "mcq",
+    "q": "Ce nu are titlul „Cum e lumea”?",
+    "o": [
+     "niciun semn de punctuație",
+     "majuscule",
+     "verb",
+     "cuvinte"
+    ],
+    "a": 0,
+    "e": "De aceea poate fi citit în mai multe feluri."
+   },
+   {
+    "id": "ro1d-m2",
+    "at": "titlul",
+    "sec": "titlul",
+    "t": "tf",
+    "q": "Fluturele poate sugera libertatea.",
+    "a": true,
+    "e": "E liber, dincolo de gratii."
+   },
+   {
+    "id": "ro1d-m3",
+    "at": "titlul",
+    "sec": "titlul",
+    "t": "mcq",
+    "q": "Gratiile cuștii pot sugera:",
+    "o": [
+     "limita, constrângerea",
+     "bucuria",
+     "sărbătoarea",
+     "curățenia"
+    ],
+    "a": 0,
+    "e": "Ele opresc ieșirea."
+   },
+   {
+    "id": "ro1d-m4",
+    "at": "vis-calatorie",
+    "sec": "vis-calatorie",
+    "t": "mcq",
+    "q": "De ce e atrasă Mara să plece?",
+    "o": [
+     "vrea să descopere locuri noi",
+     "vrea să fugă de școală",
+     "caută un ursuleț",
+     "nu are casă"
+    ],
+    "a": 0,
+    "e": "Dorința de explorare."
+   },
+   {
+    "id": "ro1d-m5",
+    "at": "vis-calatorie",
+    "sec": "vis-calatorie",
+    "t": "tf",
+    "q": "O interpretare trebuie susținută cu exemple din text.",
+    "a": true,
+    "e": "Altfel e doar o părere."
+   },
+   {
+    "id": "ro1d-1",
+    "at": "final",
+    "sec": "titlul",
+    "t": "mcq",
+    "q": "Cum se poate citi titlul „Cum e lumea”?",
+    "o": [
+     "ca întrebare, exclamație sau constatare",
+     "doar ca întrebare",
+     "doar ca exclamație",
+     "nu poate fi citit"
+    ],
+    "a": 0,
+    "e": "Lipsa semnului lasă alegerea cititorului."
+   },
+   {
+    "id": "ro1d-2",
+    "at": "final",
+    "sec": "titlul",
+    "t": "tf",
+    "q": "Cușca poate sugera o limită.",
+    "a": true,
+    "e": "Gratiile opresc și mișcarea, și visul."
+   },
+   {
+    "id": "ro1d-3",
+    "at": "final",
+    "sec": "titlul",
+    "t": "match",
+    "q": "Potrivește elementul cu semnificația.",
+    "pairs": [
+     [
+      "fluturele",
+      "libertate, vis"
+     ],
+     [
+      "gratiile",
+      "limită"
+     ],
+     [
+      "fuga",
+      "dorință de explorare"
+     ]
+    ],
+    "e": "Interpretări posibile din text."
+   },
+   {
+    "id": "ro1d-4",
+    "at": "final",
+    "sec": "vis-calatorie",
+    "t": "mcq",
+    "q": "Ce are în comun Mara cu puiul de urs?",
+    "o": [
+     "dorul de a pleca și de a descoperi",
+     "locul în care locuiesc",
+     "vârsta",
+     "mâncarea preferată"
+    ],
+    "a": 0,
+    "e": "Amândoi vor să descopere „departe”."
+   },
+   {
+    "id": "ro1d-5",
+    "at": "final",
+    "sec": "vis-calatorie",
+    "t": "tf",
+    "q": "Pentru o interpretare nu e nevoie de exemple din text.",
+    "a": false,
+    "e": "Exemplele susțin interpretarea."
+   },
+   {
+    "id": "ro1d-6",
+    "at": "final",
+    "sec": "vis-calatorie",
+    "t": "mcq",
+    "q": "Ce arată afirmația că oamenii „locuiesc de bunăvoie în cuști”, făcută de Bianca?",
+    "o": [
+     "o observație despre limitele pe care și le pun oamenii",
+     "o descriere a unui zoo",
+     "o glumă fără sens",
+     "un ordin"
+    ],
+    "a": 0,
+    "e": "Ea sugerează „cuștile” obișnuite ale oamenilor."
+   },
+   {
+    "id": "ro1d-7",
+    "at": "final",
+    "sec": "titlul",
+    "t": "mcq",
+    "q": "Care termen desemnează ideea la care trimite un element al textului?",
+    "o": [
+     "semnificație",
+     "rimă",
+     "strofă",
+     "didascalie"
+    ],
+    "a": 0,
+    "e": "Semnificația."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
  "spatiul-timpul": {
   "title": "Spațiul, timpul, acțiunea în „Două loturi”",
   "subject": "Limba și literatura română",
@@ -71428,6 +74164,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u4"
+ },
+ "stilul": {
+  "title": "Stil: naturalețe, armonie, varietate, concizie, originalitate",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/stilul.html",
+  "q": [
+   {
+    "id": "ro1r-m1",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Care este o calitate generală a stilului?",
+    "o": [
+     "claritatea",
+     "armonia",
+     "originalitatea",
+     "varietatea"
+    ],
+    "a": 0,
+    "e": "Claritate, corectitudine, precizie, proprietate, puritate."
+   },
+   {
+    "id": "ro1r-m2",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "tf",
+    "q": "Corectitudinea înseamnă respectarea normei limbii literare.",
+    "a": true,
+    "e": "Definiția din manual."
+   },
+   {
+    "id": "ro1r-m3",
+    "at": "calitati",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Cine a spus că „stilul e omul însuși”?",
+    "o": [
+     "Buffon",
+     "Arghezi",
+     "Cressot",
+     "Creangă"
+    ],
+    "a": 0,
+    "e": "Idee celebră."
+   },
+   {
+    "id": "ro1r-m4",
+    "at": "particulare",
+    "sec": "particulare",
+    "t": "mcq",
+    "q": "Calitatea care cere exprimare firească, curgătoare, este:",
+    "o": [
+     "naturalețea",
+     "concizia",
+     "armonia",
+     "originalitatea"
+    ],
+    "a": 0,
+    "e": "Naturalețea."
+   },
+   {
+    "id": "ro1r-m5",
+    "at": "particulare",
+    "sec": "particulare",
+    "t": "tf",
+    "q": "Armonia apare mai ales în poezie.",
+    "a": true,
+    "e": "Prin rimă și muzicalitate."
+   },
+   {
+    "id": "ro1r-1",
+    "at": "final",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Cuvântul „stil” vine din grecescul „stylos”, care înseamnă:",
+    "o": [
+     "condei",
+     "carte",
+     "vers",
+     "cuvânt"
+    ],
+    "a": 0,
+    "e": "Și „mod de a scrie”."
+   },
+   {
+    "id": "ro1r-2",
+    "at": "final",
+    "sec": "calitati",
+    "t": "tf",
+    "q": "Puritatea cere evitarea abuzului de cuvinte regionale sau învechite.",
+    "a": true,
+    "e": "Calitate generală."
+   },
+   {
+    "id": "ro1r-3",
+    "at": "final",
+    "sec": "particulare",
+    "t": "match",
+    "q": "Potrivește calitatea cu descrierea.",
+    "pairs": [
+     [
+      "concizie",
+      "strictul necesar"
+     ],
+     [
+      "varietate",
+      "vocabular divers"
+     ],
+     [
+      "armonie",
+      "sonoritate plăcută"
+     ]
+    ],
+    "e": "Calități particulare."
+   },
+   {
+    "id": "ro1r-4",
+    "at": "final",
+    "sec": "particulare",
+    "t": "mcq",
+    "q": "Care e un element al originalității?",
+    "o": [
+     "forța de evocare",
+     "rima",
+     "punctuația",
+     "titlul"
+    ],
+    "a": 0,
+    "e": "Creativitate, forță de evocare, personalizare."
+   },
+   {
+    "id": "ro1r-5",
+    "at": "final",
+    "sec": "particulare",
+    "t": "mcq",
+    "q": "Ce înseamnă varietate?",
+    "o": [
+     "vocabular divers și nuanțat",
+     "exprimare scurtă",
+     "rimă",
+     "nume proprii"
+    ],
+    "a": 0,
+    "e": "Evită repetiția."
+   },
+   {
+    "id": "ro1r-6",
+    "at": "final",
+    "sec": "particulare",
+    "t": "tf",
+    "q": "Naturalețea înseamnă exprimare căutată, sofisticată.",
+    "a": false,
+    "e": "E exprimare firească, necăutată."
+   },
+   {
+    "id": "ro1r-7",
+    "at": "final",
+    "sec": "calitati",
+    "t": "mcq",
+    "q": "Cine a vorbit de „relief, culoare și însuflețire”?",
+    "o": [
+     "Tudor Arghezi",
+     "Buffon",
+     "Creangă",
+     "Mihail Sebastian"
+    ],
+    "a": 0,
+    "e": "Citat din manual."
+   }
+  ],
+  "unit": "romana-7-u1"
  },
  "structura-dramatic": {
   "title": "Structura textului dramatic. Rolul indicațiilor scenice. Autorul",
@@ -72482,6 +75389,363 @@ window.BANK = {
   ],
   "unit": "romana-7-u3"
  },
+ "textul-narativ-literar": {
+  "title": "Textul narativ literar în proză",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/textul-narativ-literar.html",
+  "q": [
+   {
+    "id": "ro1a-m1",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Ce arată un text narativ literar?",
+    "o": [
+     "întâmplări imaginare, într-un timp și un spațiu",
+     "fapte reale despre o instituție",
+     "doar sentimentele poetului",
+     "instrucțiuni pentru o activitate"
+    ],
+    "a": 0,
+    "e": "Textul narativ literar spune întâmplări imaginare."
+   },
+   {
+    "id": "ro1a-m2",
+    "at": "ce-este",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "Spațiul unei povestiri arată unde se petrec întâmplările.",
+    "a": true,
+    "e": "Spațiul este locul acțiunii."
+   },
+   {
+    "id": "ro1a-m3",
+    "at": "cum-e-lumea",
+    "sec": "cum-e-lumea",
+    "t": "mcq",
+    "q": "Cum se numește bucata mică dintr-o povestire, cu o idee proprie?",
+    "o": [
+     "secvență narativă",
+     "strofă",
+     "didascalie",
+     "titlu"
+    ],
+    "a": 0,
+    "e": "Povestirea se împarte în secvențe."
+   },
+   {
+    "id": "ro1a-m4",
+    "at": "cum-e-lumea",
+    "sec": "cum-e-lumea",
+    "t": "tf",
+    "q": "Mara este puiul de urs din povestire.",
+    "a": false,
+    "e": "Puiul de urs este Bianca; Mara este fata care îl salvează."
+   },
+   {
+    "id": "ro1a-m5",
+    "at": "cum-e-lumea",
+    "sec": "cum-e-lumea",
+    "t": "mcq",
+    "q": "Unde începe povestea Biancăi?",
+    "o": [
+     "la grădina zoologică din Sibiu",
+     "la gară",
+     "într-o bibliotecă",
+     "pe malul mării"
+    ],
+    "a": 0,
+    "e": "Bianca trăiește în cușcă, la Zoo Sibiu."
+   },
+   {
+    "id": "ro1a-1",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Care este un element al textului narativ literar?",
+    "o": [
+     "personajele",
+     "rima",
+     "strofa",
+     "refrenul"
+    ],
+    "a": 0,
+    "e": "Rima și strofa țin de poezie."
+   },
+   {
+    "id": "ro1a-2",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "tf",
+    "q": "Textul narativ literar relatează întâmplări reale, verificabile.",
+    "a": false,
+    "e": "Întâmplările lui sunt imaginare."
+   },
+   {
+    "id": "ro1a-3",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "mcq",
+    "q": "Ce înseamnă „ordine logică” în text narativ?",
+    "o": [
+     "întâmplările se leagă firesc, cu cauze și efecte",
+     "toate se petrec în aceeași secundă",
+     "nu contează ordinea",
+     "sunt scrise alfabetic"
+    ],
+    "a": 0,
+    "e": "Întâmplările se înlănțuie logic."
+   },
+   {
+    "id": "ro1a-4",
+    "at": "final",
+    "sec": "ce-este",
+    "t": "match",
+    "q": "Potrivește elementul cu ce arată.",
+    "pairs": [
+     [
+      "acțiunea",
+      "ce se petrece"
+     ],
+     [
+      "spațiul",
+      "unde se petrece"
+     ],
+     [
+      "timpul",
+      "când se petrece"
+     ]
+    ],
+    "e": "Trei repere ale oricărei povestiri."
+   },
+   {
+    "id": "ro1a-5",
+    "at": "final",
+    "sec": "cum-e-lumea",
+    "t": "mcq",
+    "q": "Ce îl face pe Bianca să dorească libertatea?",
+    "o": [
+     "un fluture dincolo de gratii",
+     "o ploaie",
+     "un telefon",
+     "o prăjitură"
+    ],
+    "a": 0,
+    "e": "Fluturele îi trezește dorința de a pleca."
+   },
+   {
+    "id": "ro1a-6",
+    "at": "final",
+    "sec": "cum-e-lumea",
+    "t": "mcq",
+    "q": "Ce locuri apar pe harta drumului Biancăi?",
+    "o": [
+     "zoo, lacul, Parcul Sub Arini, piațeta, tribunalul",
+     "doar plaja",
+     "Polul Nord",
+     "o școală de dans"
+    ],
+    "a": 0,
+    "e": "Sunt locuri din oraș, numite în manual."
+   },
+   {
+    "id": "ro1a-7",
+    "at": "final",
+    "sec": "cum-e-lumea",
+    "t": "tf",
+    "q": "Un cuvânt-cheie rezumă o secvență narativă.",
+    "a": true,
+    "e": "Cuvintele-cheie, citite la rând, redau povestea pe scurt."
+   },
+   {
+    "id": "ro1a-8",
+    "at": "final",
+    "sec": "cum-e-lumea",
+    "t": "mcq",
+    "q": "Cum se numește un text care povestește fapte reale, de exemplu un articol de ziar?",
+    "o": [
+     "text nonliterar",
+     "text narativ literar",
+     "text liric",
+     "text dramatic"
+    ],
+    "a": 0,
+    "e": "Nonliterar = despre realitate."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
+ "textul-nonliterar": {
+  "title": "Textul nonliterar, textul discontinuu. Anunțul",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/textul-nonliterar.html",
+  "q": [
+   {
+    "id": "ro1e-m1",
+    "at": "nonliterar",
+    "sec": "nonliterar",
+    "t": "mcq",
+    "q": "Care este text nonliterar?",
+    "o": [
+     "articolul de ziar",
+     "povestirea",
+     "poezia",
+     "piesa de teatru"
+    ],
+    "a": 0,
+    "e": "Articolul de ziar vorbește despre realitate."
+   },
+   {
+    "id": "ro1e-m2",
+    "at": "nonliterar",
+    "sec": "nonliterar",
+    "t": "tf",
+    "q": "Un calendar este un text discontinuu.",
+    "a": true,
+    "e": "Calendarul e un exemplu din manual."
+   },
+   {
+    "id": "ro1e-m3",
+    "at": "nonliterar",
+    "sec": "nonliterar",
+    "t": "mcq",
+    "q": "Textul continuu este organizat în:",
+    "o": [
+     "enunțuri și paragrafe",
+     "liste și grafice",
+     "tabele",
+     "scheme"
+    ],
+    "a": 0,
+    "e": "Continuu = doar enunțuri și paragrafe."
+   },
+   {
+    "id": "ro1e-m4",
+    "at": "anuntul",
+    "sec": "anuntul",
+    "t": "mcq",
+    "q": "Ce întrebare esențială a anunțului arată locul?",
+    "o": [
+     "Unde?",
+     "Când?",
+     "Cum?",
+     "Ce?"
+    ],
+    "a": 0,
+    "e": "Unde? = locul."
+   },
+   {
+    "id": "ro1e-m5",
+    "at": "anuntul",
+    "sec": "anuntul",
+    "t": "tf",
+    "q": "Titlul unui anunț trebuie să atragă atenția.",
+    "a": true,
+    "e": "Altfel anunțul trece neobservat."
+   },
+   {
+    "id": "ro1e-1",
+    "at": "final",
+    "sec": "nonliterar",
+    "t": "mcq",
+    "q": "Care este scopul textului nonliterar?",
+    "o": [
+     "să informeze, să convingă sau să amuze",
+     "doar să rimeze",
+     "să construiască un personaj",
+     "să inventeze întâmplări"
+    ],
+    "a": 0,
+    "e": "Vorbește despre realitate."
+   },
+   {
+    "id": "ro1e-2",
+    "at": "final",
+    "sec": "nonliterar",
+    "t": "match",
+    "q": "Potrivește textul cu categoria.",
+    "pairs": [
+     [
+      "listă de cumpărături",
+      "discontinuu"
+     ],
+     [
+      "articol de ziar cu paragrafe",
+      "continuu"
+     ],
+     [
+      "orar sub formă de tabel",
+      "discontinuu"
+     ]
+    ],
+    "e": "Tabelul și lista sunt discontinue."
+   },
+   {
+    "id": "ro1e-3",
+    "at": "final",
+    "sec": "nonliterar",
+    "t": "tf",
+    "q": "Anunțul este un text discontinuu.",
+    "a": true,
+    "e": "Se află în lista din manual."
+   },
+   {
+    "id": "ro1e-4",
+    "at": "final",
+    "sec": "anuntul",
+    "t": "mcq",
+    "q": "Care dintre acestea NU este întrebare esențială a anunțului?",
+    "o": [
+     "Cine?",
+     "Ce?",
+     "Unde?",
+     "Când?"
+    ],
+    "a": 0,
+    "e": "Manualul indică Ce, Cum, Unde, Când."
+   },
+   {
+    "id": "ro1e-5",
+    "at": "final",
+    "sec": "anuntul",
+    "t": "mcq",
+    "q": "Descrierea produsului în anunț trebuie să fie:",
+    "o": [
+     "clară și succintă",
+     "lungă și vagă",
+     "doar în versuri",
+     "secretă"
+    ],
+    "a": 0,
+    "e": "Pune în evidență caracteristicile importante."
+   },
+   {
+    "id": "ro1e-6",
+    "at": "final",
+    "sec": "anuntul",
+    "t": "tf",
+    "q": "Anunțurile apar doar în ziare.",
+    "a": false,
+    "e": "Apar și în locuri publice și pe internet."
+   },
+   {
+    "id": "ro1e-7",
+    "at": "final",
+    "sec": "anuntul",
+    "t": "mcq",
+    "q": "„Înscrieri la telefon” răspunde la întrebarea:",
+    "o": [
+     "Cum?",
+     "Când?",
+     "Unde?",
+     "Ce?"
+    ],
+    "a": 0,
+    "e": "Arată modalitatea."
+   }
+  ],
+  "unit": "romana-7-u1"
+ },
  "textul-oral": {
   "title": "Strategii de concepere și de înțelegere a textului oral",
   "subject": "Limba și literatura română",
@@ -72831,4 +76095,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

@@ -1,0 +1,111 @@
+"slug": "textul-nonliterar"
+"titlu": "Textul nonliterar, textul discontinuu. Anunțul"
+"eticheta": "Limba română · Unitatea 1 · Lecția 5 din 18"
+"intrebare": "Un orar, un anunț, o listă de cumpărături: sunt „texte”? Și cum afli dintr-o privire tot ce contează?"
+"intro": "Deosebești textul **literar** de cel **nonliterar**, textul **continuu** de cel **discontinuu**, și înveți să construiești un **anunț** după patru întrebări: **Ce? Cum? Unde? Când?**"
+"durata": "cam 25 de minute"
+"descriere": "Textul nonliterar pentru clasa a VII-a: continuu și discontinuu (liste, tabele, calendare, anunțuri, infografice), anunțul și cele patru întrebări esențiale (Ce, Cum, Unde, Când), titlul anunțului."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un panou de anunțuri">
+  <rect x="70" y="60" width="260" height="190" rx="14" fill="#fff"/><g stroke="#1e6b3a" stroke-width="9" stroke-linecap="round"><path d="M110 110 H290 M110 155 H290 M110 200 H220"/></g><path d="M170 250 V350 M230 250 V350" stroke="#ffd166" stroke-width="14"/>
+  </svg>
+"ghiceste":
+  "intrebare": "Care dintre acestea este un text discontinuu?"
+  "variante": "a) o povestire în paragrafe · b) un orar de autobuz sub formă de tabel · c) un eseu de trei pagini"
+  "raspuns": |
+    **b)** Un **text discontinuu** prezintă informațiile în bucăți separate vizual: tabele, liste, calendare, grafice, anunțuri.
+"sectiuni":
+- "id": "nonliterar"
+  "titlu": "Text nonliterar, continuu și discontinuu"
+  "toc": "Nonliterar"
+  "md": |
+    Textul **nonliterar** vorbește despre **aspecte ale realității**. Poate avea scopul de a **informa**, de a **convinge** sau de a **amuza**. Din el fac parte: *afișul, anunțul, articolul de dicționar, articolul de ziar, biletul, eticheta, fluturașul, interviul, invitația, reportajul*.
+
+    După felul în care sunt așezate informațiile:
+
+    | Textul | Cum arată | Exemple |
+    |---|---|---|
+    | **continuu** | doar enunțuri și paragrafe, cu unitate de sens | articol de ziar, un e-mail |
+    | **discontinuu** | informații în **secvențe separate vizual**, **liste**, **grafice**, **diagrame** | articole de dicționar, anunțuri, fluturași, calendare, infografice, liste, tabele, cuprinsuri, scheme |
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "anuntul"
+  "titlu": "Anunțul"
+  "toc": "Anunțul"
+  "md": |
+    **Anunțul** apare în locuri publice, în ziare, în reviste sau pe internet. Are scopul de a **prezenta informații despre produse sau servicii**, ca să fie folosite sau cumpărate. **Titlul** e important: **atrage atenția**. Descrierea e **clară**, **scurtă** și arată caracteristicile cele mai importante.
+
+    Un anunț se construiește în jurul a patru întrebări:
+
+    :::cards
+    **Ce?** tema: obiectul, produsul, serviciul.
+    **Cum?** prin ce modalitate poți beneficia.
+    **Unde?** locul unde e disponibil.
+    **Când?** perioada în care e disponibil.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cele patru întrebări
+    Anunț inventat: „**Atelier de pictură pentru copii.** Sâmbătă, ora 10, la Casa de Cultură. Înscrieri la telefon.”
+    - **Ce?** atelier de pictură pentru copii;
+    - **Cum?** prin înscriere la telefon;
+    - **Unde?** la Casa de Cultură;
+    - **Când?** sâmbătă, ora 10.
+    Titlul îl poți recunoaște ușor: e partea care atrage privirea.
+    :::
+
+    :::randul Rândul tău: ce întrebare?
+    În același anunț, informația „sâmbătă, ora 10” răspunde la întrebarea esențială…
+    raspuns: Când
+    indiciu: Informația arată momentul.
+    rezolvare: „Sâmbătă, ora 10” arată **când** are loc atelierul.
+    :::
+
+    :::ro Anunțuri din orașul tău
+    Anunțurile apar pe panouri, în autobuze, pe afișiere școlare și pe site-urile primăriilor. Cele mai bune răspund imediat la **Ce? Cum? Unde? Când?**
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "Textul **nonliterar** se referă la **realitate**: informează, convinge sau amuză."
+- "**Continuu** = doar enunțuri și paragrafe. **Discontinuu** = secvențe separate, liste, grafice, tabele."
+- "Discontinue: **articol de dicționar, anunț, fluturaș, calendar, infografic, listă, tabel, cuprins, schemă**."
+- "**Anunțul** prezintă produse sau servicii; **titlul** atrage atenția."
+- "Întrebările esențiale: **Ce? Cum? Unde? Când?**"
+"greseli":
+- - "Anunțul e un text literar."
+  - "Anunțul e nonliterar: vorbește despre realitate."
+- - "Tabelul e text continuu."
+  - "Tabelul e text discontinuu."
+- - "Titlul anunțului nu are nicio importanță."
+  - "Titlul atrage atenția asupra produsului sau serviciului."
+"glosar":
+- - "nonliterar"
+  - "care se referă la realitate, nu la ficțiune"
+- - "text continuu"
+  - "text format din enunțuri și paragrafe"
+- - "text discontinuu"
+  - "text cu informații separate vizual, în liste, tabele, grafice"
+- - "anunț"
+  - "text prin care prezinți un produs sau un serviciu"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 5 (Repere și aplicații)."
+"linkuri_subsol":
+- - "semnificatiile-textului.html"
+  - "Lecția anterioară: Semnificațiile textului"
+- - "noi-pagini.html"
+  - "Lecția următoare: Noi pagini – alte idei"
+"intrebari":
+- {"id": "ro1e-m1", "at": "nonliterar", "sec": "nonliterar", "t": "mcq", "q": "Care este text nonliterar?", "o": ["articolul de ziar", "povestirea", "poezia", "piesa de teatru"], "a": 0, "e": "Articolul de ziar vorbește despre realitate."}
+- {"id": "ro1e-m2", "at": "nonliterar", "sec": "nonliterar", "t": "tf", "q": "Un calendar este un text discontinuu.", "a": true, "e": "Calendarul e un exemplu din manual."}
+- {"id": "ro1e-m3", "at": "nonliterar", "sec": "nonliterar", "t": "mcq", "q": "Textul continuu este organizat în:", "o": ["enunțuri și paragrafe", "liste și grafice", "tabele", "scheme"], "a": 0, "e": "Continuu = doar enunțuri și paragrafe."}
+- {"id": "ro1e-m4", "at": "anuntul", "sec": "anuntul", "t": "mcq", "q": "Ce întrebare esențială a anunțului arată locul?", "o": ["Unde?", "Când?", "Cum?", "Ce?"], "a": 0, "e": "Unde? = locul."}
+- {"id": "ro1e-m5", "at": "anuntul", "sec": "anuntul", "t": "tf", "q": "Titlul unui anunț trebuie să atragă atenția.", "a": true, "e": "Altfel anunțul trece neobservat."}
+- {"id": "ro1e-1", "at": "final", "sec": "nonliterar", "t": "mcq", "q": "Care este scopul textului nonliterar?", "o": ["să informeze, să convingă sau să amuze", "doar să rimeze", "să construiască un personaj", "să inventeze întâmplări"], "a": 0, "e": "Vorbește despre realitate."}
+- {"id": "ro1e-2", "at": "final", "sec": "nonliterar", "t": "match", "q": "Potrivește textul cu categoria.", "pairs": [["listă de cumpărături", "discontinuu"], ["articol de ziar cu paragrafe", "continuu"], ["orar sub formă de tabel", "discontinuu"]], "e": "Tabelul și lista sunt discontinue."}
+- {"id": "ro1e-3", "at": "final", "sec": "nonliterar", "t": "tf", "q": "Anunțul este un text discontinuu.", "a": true, "e": "Se află în lista din manual."}
+- {"id": "ro1e-4", "at": "final", "sec": "anuntul", "t": "mcq", "q": "Care dintre acestea NU este întrebare esențială a anunțului?", "o": ["Cine?", "Ce?", "Unde?", "Când?"], "a": 0, "e": "Manualul indică Ce, Cum, Unde, Când."}
+- {"id": "ro1e-5", "at": "final", "sec": "anuntul", "t": "mcq", "q": "Descrierea produsului în anunț trebuie să fie:", "o": ["clară și succintă", "lungă și vagă", "doar în versuri", "secretă"], "a": 0, "e": "Pune în evidență caracteristicile importante."}
+- {"id": "ro1e-6", "at": "final", "sec": "anuntul", "t": "tf", "q": "Anunțurile apar doar în ziare.", "a": false, "e": "Apar și în locuri publice și pe internet."}
+- {"id": "ro1e-7", "at": "final", "sec": "anuntul", "t": "mcq", "q": "„Înscrieri la telefon” răspunde la întrebarea:", "o": ["Cum?", "Când?", "Unde?", "Ce?"], "a": 0, "e": "Arată modalitatea."}

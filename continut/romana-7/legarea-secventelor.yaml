@@ -1,0 +1,99 @@
+"slug": "legarea-secventelor"
+"titlu": "Textul narativ literar. Legarea secvențelor narative"
+"eticheta": "Limba română · Unitatea 1 · Lecția 2 din 18"
+"intrebare": "Într-o poveste se întâmplă două lucruri deodată, în locuri diferite. Cum poate narătorul să le povestească pe amândouă?"
+"intro": "Descoperi cele două moduri de a lega secvențele: **înlănțuirea** (una după alta) și **alternanța** (două fire povestite pe rând, în paralel). Înveți și cuvintele care fac trecerea: *apoi, după un timp, în același timp*."
+"durata": "cam 25 de minute"
+"descriere": "Legarea secvențelor narative pentru clasa a VII-a: înlănțuirea și alternanța, fir narativ, cuvinte de legătură (apoi, după aceea, în același timp, în acest timp), timpul verbal în povestire, exemple din „Cum e lumea”."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei verigi legate între ele">
+  <g fill="none" stroke="#fff" stroke-width="22"><rect x="40" y="150" width="130" height="80" rx="40"/><rect x="140" y="170" width="130" height="80" rx="40" stroke="#ffd166"/><rect x="240" y="150" width="120" height="80" rx="40"/></g>
+  </svg>
+"ghiceste":
+  "intrebare": "„Bianca fuge din zoo. În același timp, Mara ajunge în piațeta din centru.” Cum sunt legate cele două întâmplări?"
+  "variante": "a) una după alta, fără legătură în timp · b) în paralel, prin alternanță · c) nu sunt legate"
+  "raspuns": |
+    **b)** „**În același timp**” arată că două fire narative se desfășoară **în paralel**: naratorul le împletește. Asta este **alternanța**.
+"sectiuni":
+- "id": "inlantuirea"
+  "titlu": "Înlănțuirea"
+  "toc": "Înlănțuirea"
+  "md": |
+    **Înlănțuirea** leagă secvențele **aceluiași fir narativ**, în **ordine cronologică**: întâmplările vin una după alta, ca verigile unui lanț. Trecerea se poate face:
+
+    - prin **alăturare** (secvențele se succed, fără cuvinte speciale);
+    - prin **cuvinte și formule** care asigură continuitatea: *apoi, când, după aceea, după un timp, imediat după, la un moment dat, în cele din urmă*.
+
+    [[mini]]
+- "id": "alternanta"
+  "titlu": "Alternanța"
+  "toc": "Alternanța"
+  "md": |
+    **Alternanța** înseamnă că **două fire narative** se desfășoară **în paralel**. Naratorul le **împletește**: întrerupe un fir ca să-l continue pe celălalt. Cuvinte și formule de trecere: *în acest timp, în același timp, pe când se întâmplau acestea*.
+
+    În *Cum e lumea*, un fir îl urmărește pe **puiul de urs**, iar altul pe **Mara**; la un moment dat, cele două fire se întâlnesc.
+
+    :::rezolvat Exemplu rezolvat: ce procedeu e?
+    „Ana a deschis cartea. Apoi a început să citească. După un timp, a adormit.” Cum sunt legate secvențele?
+    - Toate secvențele sunt despre **același personaj** (Ana): un singur fir narativ.
+    - Ele urmează **ordinea în timp**: a deschis, a citit, a adormit.
+    - Cuvintele *apoi* și *după un timp* asigură trecerea.
+    Concluzie: **înlănțuire**.
+    :::
+
+    :::randul Rândul tău: ce procedeu e?
+    „Mihai a alergat spre stație. În același timp, autobuzul a pornit din garaj.” Cum se numește procedeul?
+    raspuns: alternanță
+    indiciu: Sunt două fire (Mihai și autobuzul) povestite în paralel.
+    rezolvare: Două fire narative se desfășoară deodată, legate prin „în același timp”: **alternanță**.
+    :::
+
+    [[lab clasifica]]
+
+    :::sci Timpul verbal din povestire
+    Manualul observă că, în *Cum e lumea*, relatarea se face mai ales la **prezent** („Ursulețul întinde gâtul și adulmecă mireasma”), ceea ce face ca întâmplările să pară că se petrec **chiar acum, sub ochii tăi**. Prima parte folosește și timpuri trecute (*a deschis*), pentru ce s-a întâmplat înainte.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Înlănțuirea** = secvențele aceluiași fir narativ, una după alta, în ordine **cronologică**."
+- "Formule de înlănțuire: **apoi, după aceea, după un timp, la un moment dat, în cele din urmă**."
+- "**Alternanța** = **două fire narative** povestite **în paralel**, împletite de narator."
+- "Formule de alternanță: **în același timp, în acest timp, pe când se întâmplau acestea**."
+- "Prezentul face întâmplările să pară că se petrec **sub ochii cititorului**."
+"greseli":
+- - "Alternanța înseamnă că personajele își schimbă rolurile."
+  - "Înseamnă că naratorul povestește pe rând două fire narative paralele."
+- - "„Apoi” arată alternanță."
+  - "„Apoi” arată succesiune: înlănțuire. Alternanța folosește „în același timp”."
+- - "Un text are mereu un singur fir narativ."
+  - "Poate avea două sau mai multe fire, legate prin alternanță."
+"glosar":
+- - "înlănțuire"
+  - "legarea secvențelor aceluiași fir, în ordine cronologică"
+- - "alternanță"
+  - "povestirea în paralel a două fire narative"
+- - "fir narativ"
+  - "șirul întâmplărilor legate de același personaj sau scop"
+- - "cronologic"
+  - "în ordinea în care s-au petrecut lucrurile"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 2 (Repere și aplicații)."
+"linkuri_subsol":
+- - "textul-narativ-literar.html"
+  - "Lecția anterioară: Textul narativ literar"
+- - "naratorul-autorul.html"
+  - "Lecția următoare: Naratorul, personajele, autorul"
+"intrebari":
+- {"id": "ro1b-m1", "at": "inlantuirea", "sec": "inlantuirea", "t": "mcq", "q": "Care cuvinte arată înlănțuirea?", "o": ["apoi, după aceea, la un moment dat", "în același timp, în acest timp", "totuși, dar", "fiindcă, deoarece"], "a": 0, "e": "Ele arată succesiunea."}
+- {"id": "ro1b-m2", "at": "inlantuirea", "sec": "inlantuirea", "t": "tf", "q": "Înlănțuirea leagă secvențele aceluiași fir narativ.", "a": true, "e": "Una după alta, cronologic."}
+- {"id": "ro1b-m3", "at": "alternanta", "sec": "alternanta", "t": "mcq", "q": "„În același timp” este un indiciu al:", "o": ["alternanței", "înlănțuirii", "enumerației", "dialogului"], "a": 0, "e": "Arată două fire în paralel."}
+- {"id": "ro1b-m4", "at": "alternanta", "sec": "alternanta", "t": "tf", "q": "În alternanță, naratorul povestește un singur fir narativ.", "a": false, "e": "Alternanța are două fire, povestite pe rând."}
+- {"id": "ro1b-m5", "at": "alternanta", "sec": "alternanta", "t": "mcq", "q": "În ce timp verbal e relatată mai ales povestirea „Cum e lumea”?", "o": ["prezent", "viitor", "mai-mult-ca-perfectul", "imperativ"], "a": 0, "e": "Prezentul apropie întâmplările de cititor."}
+- {"id": "ro1b-1", "at": "final", "sec": "inlantuirea", "t": "mcq", "q": "Ce înseamnă înlănțuirea?", "o": ["secvențele se leagă într-o ordine cronologică", "două fire se povestesc deodată", "întâmplările sunt amestecate", "textul are doar un personaj"], "a": 0, "e": "Înlănțuire = succesiune."}
+- {"id": "ro1b-2", "at": "final", "sec": "inlantuirea", "t": "tf", "q": "„După un timp” poate asigura trecerea între două secvențe înlănțuite.", "a": true, "e": "E o formulă de înlănțuire."}
+- {"id": "ro1b-3", "at": "final", "sec": "inlantuirea", "t": "match", "q": "Potrivește formula cu ce arată.", "pairs": [["apoi", "o secvență urmează alteia"], ["în același timp", "două fire în paralel"], ["după un timp", "trece timpul, în același fir"]], "e": "Apoi și după un timp țin de înlănțuire; în același timp, de alternanță."}
+- {"id": "ro1b-4", "at": "final", "sec": "alternanta", "t": "mcq", "q": "Ce face naratorul în alternanță?", "o": ["întrerupe un fir ca să-l continue pe celălalt", "sare peste secvențe", "își schimbă numele", "repetă primul paragraf"], "a": 0, "e": "Împletește firele."}
+- {"id": "ro1b-5", "at": "final", "sec": "alternanta", "t": "tf", "q": "În Cum e lumea sunt două fire narative: al puiului de urs și al Marei.", "a": true, "e": "Cele două fire se întâlnesc la un moment dat."}
+- {"id": "ro1b-6", "at": "final", "sec": "alternanta", "t": "mcq", "q": "„Pe când se întâmplau acestea, în piațetă…” arată:", "o": ["alternanță", "înlănțuire", "enumerație", "descriere"], "a": 0, "e": "Formulă de alternanță."}
+- {"id": "ro1b-7", "at": "final", "sec": "alternanta", "t": "mcq", "q": "Prezentul în povestire creează impresia că:", "o": ["întâmplările se petrec acum, sub ochii cititorului", "totul s-a petrecut demult", "textul e științific", "nu există narator"], "a": 0, "e": "Efectul prezentului."}

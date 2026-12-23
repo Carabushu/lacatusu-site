@@ -1,0 +1,116 @@
+"slug": "fraza"
+"titlu": "Fraza. Norme de punctuație"
+"eticheta": "Limba română · Unitatea 1 · Lecția 9 din 18"
+"intrebare": "Câte propoziții se ascund într-o replică și cum le legi între ele: cu un cuvânt sau doar cu o virgulă?"
+"intro": "Recapitulezi **fraza** (enunțul complex), **coordonarea** prin **joncțiune** și **juxtapunere**, propozițiile **principale** și **secundare**, pașii **analizei unei fraze** și rolul **punctului-și-virgulă**."
+"durata": "cam 30 de minute"
+"descriere": "Fraza pentru clasa a VII-a: propoziții, raport de coordonare, joncțiune și juxtapunere, conectori (ci, dar, deci, și, iar, ori, sau), propoziție principală și secundară, analiza frazei, punct-și-virgulă, virgula între propoziții."
+"hero_svg": |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Cuvinte legate între ele">
+  <g font-family="Georgia,serif" font-weight="800"><rect x="40" y="90" width="150" height="80" rx="14" fill="#fff"/><rect x="210" y="90" width="150" height="80" rx="14" fill="#ffd166"/><rect x="40" y="220" width="320" height="80" rx="14" fill="#fff" opacity=".85"/></g><path d="M190 130 H210" stroke="#1e6b3a" stroke-width="8"/>
+  </svg>
+"ghiceste":
+  "intrebare": "„Mara aleargă, ursul fuge.” Cum sunt legate cele două propoziții?"
+  "variante": "a) prin joncțiune, cu un conector · b) prin juxtapunere, doar cu virgula · c) nu sunt legate"
+  "raspuns": |
+    **b)** Între propoziții nu e niciun cuvânt de legătură, ci doar o **virgulă** (o pauză în vorbire): **juxtapunere**. Cu un cuvânt (**și, dar, sau…**) ar fi fost **joncțiune**.
+"sectiuni":
+- "id": "coordonare"
+  "titlu": "Fraza și coordonarea"
+  "toc": "Coordonarea"
+  "md": |
+    **Fraza** este un **enunț complex**, alcătuit din **două sau mai multe propoziții**. Câte propoziții are? Atâtea câte **predicate** găsești.
+
+    Propozițiile de **același fel** se leagă prin **coordonare**, care se face:
+
+    :::cards
+    **Joncțiune** cu ajutorul **conectorilor**: *ci, dar, deci, și, iar, ori, sau*. Ex.: Tigrul e fioros, **dar** Pi nu se sperie.
+    **Juxtapunere** fără conector, prin **alăturare**; între propoziții e o pauză, marcată prin **virgulă** sau **punct-și-virgulă**. Ex.: Pi doarme, tigrul doarme.
+    :::
+
+    În fraze cu mai mult de două propoziții, pot apărea **amândouă** felurile de coordonare.
+
+    [[lab clasifica]]
+
+    [[mini]]
+- "id": "analiza"
+  "titlu": "Analiza frazei"
+  "toc": "Analiza"
+  "md": |
+    **Pașii analizei** unei fraze:
+
+    :::chain
+    - Găsești **predicatele**.
+    - Găsești **elementele de relație** (cuvinte de legătură sau semne de punctuație).
+    - **Împarți** fraza în propoziții și le **numerotezi**.
+    - Stabilești **relațiile** dintre propoziții.
+    :::
+
+    Propozițiile cu **sens de sine stătător** sunt **principale** (într-o frază există **cel puțin una**). Cele care depind ca sens de alta sunt **secundare**. Coordonarea poate lega propoziții principale între ele sau secundare între ele.
+
+    :::rezolvat Exemplu rezolvat: analiza unei fraze
+    „Mara aleargă, ursul fuge și orașul se trezește.”
+    - **Predicate:** *aleargă, fuge, se trezește*, deci **3 propoziții**.
+    - **Împărțire:** Mara aleargă,**1** / ursul fuge **2** / și orașul se trezește.**3**
+    - **Relații:** între 1 și 2: **juxtapunere** (virgulă); între 2 și 3: **joncțiune** prin *și*.
+    - Toate sunt **principale**, de același fel.
+    :::
+
+    :::randul Rândul tău: câte propoziții?
+    „Ana citește, Dan scrie, iar Maria desenează.” Câte propoziții are fraza?
+    raspuns: 3
+    indiciu: Numără predicatele: citește, scrie, desenează.
+    rezolvare: Trei predicate = **3 propoziții**.
+    :::
+
+    :::sci Punctul-și-virgulă
+    Punctul-și-virgulă separă propoziții **independente sintactic**, dar legate prin sens. În vorbire marchează o pauză **mai mare decât virgula**. Ex.: *Oceanul se întinde nesfârșit; gândurile lui Pi sunt infinite.* Alegerea lui îi aparține autorului.
+    :::
+
+    [[mini]]
+"pe_scurt":
+- "**Fraza** = enunț complex, cu **două sau mai multe propoziții** (câte un predicat)."
+- "**Coordonare**: prin **joncțiune** (cu conectori: ci, dar, deci, și, iar, ori, sau) sau prin **juxtapunere** (virgulă, punct-și-virgulă)."
+- "Propoziție **principală** = cu sens de sine stătător; **secundară** = depinde de alta."
+- "Analiza: **predicate**, **elemente de relație**, **împărțire și numerotare**, **relații**."
+- "**Punctul-și-virgulă** = pauză mai mare decât virgula, între propoziții independente."
+"greseli":
+- - "O frază are mereu o singură propoziție."
+  - "Are cel puțin două propoziții."
+- - "Juxtapunerea folosește conectori."
+  - "Juxtapunerea nu folosește conectori, doar virgulă sau punct-și-virgulă."
+- - "Numărul propozițiilor se ghicește după lungimea frazei."
+  - "Numărul propozițiilor = numărul predicatelor."
+"glosar":
+- - "frază"
+  - "enunț complex, din două sau mai multe propoziții"
+- - "joncțiune"
+  - "legare cu ajutorul unui conector"
+- - "juxtapunere"
+  - "legare prin alăturare, fără conector"
+- - "conector"
+  - "cuvânt care leagă propoziții (și, dar, sau)"
+- - "propoziție principală"
+  - "propoziție cu sens de sine stătător"
+- - "propoziție secundară"
+  - "propoziție care depinde de alta"
+"surse":
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 9 (Repere și aplicații)."
+"linkuri_subsol":
+- - "principii-interactiune.html"
+  - "Lecția anterioară: Principii de interacțiune"
+- - "conjunctia.html"
+  - "Lecția următoare: Conjuncția"
+"intrebari":
+- {"id": "ro1i-m1", "at": "coordonare", "sec": "coordonare", "t": "mcq", "q": "Câte propoziții are „Ea cântă, el dansează.”?", "o": ["două", "una", "trei", "patru"], "a": 0, "e": "Două predicate: cântă, dansează."}
+- {"id": "ro1i-m2", "at": "coordonare", "sec": "coordonare", "t": "tf", "q": "Conectorii sunt: ci, dar, deci, și, iar, ori, sau.", "a": true, "e": "Cu ei se face joncțiunea."}
+- {"id": "ro1i-m3", "at": "coordonare", "sec": "coordonare", "t": "mcq", "q": "Coordonarea fără conector se numește:", "o": ["juxtapunere", "joncțiune", "subordonare", "analiză"], "a": 0, "e": "Prin alăturare."}
+- {"id": "ro1i-m4", "at": "analiza", "sec": "analiza", "t": "mcq", "q": "Pe ce te bazezi ca să numeri propozițiile?", "o": ["pe predicate", "pe substantive", "pe adjective", "pe virgule"], "a": 0, "e": "Câte predicate, atâtea propoziții."}
+- {"id": "ro1i-m5", "at": "analiza", "sec": "analiza", "t": "tf", "q": "Într-o frază există obligatoriu cel puțin o propoziție principală.", "a": true, "e": "Una cu sens de sine stătător."}
+- {"id": "ro1i-1", "at": "final", "sec": "coordonare", "t": "mcq", "q": "Ce este fraza?", "o": ["un enunț complex, cu două sau mai multe propoziții", "un cuvânt", "o strofă", "un paragraf"], "a": 0, "e": "Fraza = enunț complex."}
+- {"id": "ro1i-2", "at": "final", "sec": "coordonare", "t": "tf", "q": "„Tigrul e fioros, dar Pi nu se sperie” folosește joncțiune.", "a": true, "e": "Conectorul este „dar”."}
+- {"id": "ro1i-3", "at": "final", "sec": "coordonare", "t": "match", "q": "Potrivește fraza cu relația.", "pairs": [["Ea cântă, el dansează.", "juxtapunere"], ["Ea cântă și el dansează.", "joncțiune prin și"], ["Sau cântă, sau dansează.", "joncțiune prin sau"]], "e": "Cu conector sau fără."}
+- {"id": "ro1i-4", "at": "final", "sec": "analiza", "t": "mcq", "q": "Care este primul pas în analiza unei fraze?", "o": ["identificarea predicatelor", "numerotarea cuvintelor", "copierea frazei", "citirea cu voce tare"], "a": 0, "e": "Predicatele dau numărul propozițiilor."}
+- {"id": "ro1i-5", "at": "final", "sec": "analiza", "t": "tf", "q": "Propozițiile secundare au sens de sine stătător.", "a": false, "e": "Cele cu sens de sine stătător sunt principale."}
+- {"id": "ro1i-6", "at": "final", "sec": "analiza", "t": "mcq", "q": "Punctul-și-virgulă separă propoziții:", "o": ["independente sintactic, dar legate prin sens", "care depind una de alta", "dintr-un dialog", "din versuri"], "a": 0, "e": "Marchează o pauză mai mare decât virgula."}
+- {"id": "ro1i-7", "at": "final", "sec": "analiza", "t": "mcq", "q": "Câte propoziții are „Mara aleargă, ursul fuge și orașul se trezește”?", "o": ["trei", "două", "patru", "una"], "a": 0, "e": "Trei predicate."}
