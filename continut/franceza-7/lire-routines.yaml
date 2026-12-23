@@ -1,0 +1,86 @@
+slug: lire-routines
+titlu: "Je lis et je comprends : des journées bien remplies"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 9 din 11"
+intrebare: "Cum își împarte ziua o sportivă de performanță și cum îți poți „repara” propria rutină?"
+intro: "Rubrica *Je lis et je comprends*: două texte despre **rutine**: ziua unei adolescente care face sport de performanță și povestea unei fete care își schimbă vacanța prin **gesturi mici de bunătate**. Textele sunt scrise de noi, pe aceeași temă."
+durata: cam 20 de minute
+descriere: "Texte despre rutina zilnică în franceză, clasa a VII-a: journée type, sportive, petits gestes, vrai ou faux, cuvinte-cheie, citire, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🏊</text><text x="290" y="150" font-size="90" text-anchor="middle">🌻</text><text x="110" y="300" font-size="90" text-anchor="middle">⏱️</text><text x="290" y="300" font-size="90" text-anchor="middle">💌</text></svg>
+ghiceste:
+  intrebare: "Ce înseamnă „une journée type”?"
+  variante: "a) o zi obișnuită, tipică · b) o zi liberă · c) o zi de sărbătoare"
+  raspuns: |
+    **a) o zi obișnuită, tipică.** Când cineva îți povestește *sa journée type*, îți descrie cum arată o zi normală.
+sectiuni:
+- id: texte-a
+  titlu: "Texte A : une sportive"
+  toc: Sportiva
+  md: |
+    *Clara, 14 ans, fait de la natation. Elle s'entraîne tous les jours. Le matin, elle se lève à 6 h, elle prend son petit déjeuner et elle va au collège. Elle a cours de 8 h à 13 h. À 13 h 30, elle déjeune. Ensuite, elle s'entraîne à la piscine de 14 h 30 à 18 h. Le soir, elle dîne, elle fait ses devoirs et elle se couche vers 22 h. Elle dit : « J'adore la vitesse dans l'eau. Ma famille croit en mon rêve. »*
+
+    (Text scris de noi.)
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Clara a cours l'après-midi.*
+    - În text: *elle a cours de 8 h à 13 h*.
+    - 8–13 = dimineața.
+    - Răspuns: **fals**.
+    :::
+
+    :::randul Rândul tău: la ce oră?
+    La ce oră se culcă Clara? Scrie ora, de exemplu *22 h*.
+    raspuns: 22 h / vers 22 h / 22 heures / vers 22 heures / 22h
+    indiciu: *Vers* = în jur de.
+    rezolvare: **Vers 22 h.**
+    :::
+
+    [[mini]]
+- id: texte-b
+  titlu: "Texte B : les petits gestes"
+  toc: Gesturile mici
+  md: |
+    *En été, Nina, 13 ans, s'ennuie un peu. Ses parents travaillent beaucoup et elle reste souvent seule. Un jour, elle décide de faire de petits gestes pour les autres. Elle plante des fleurs chez sa voisine, elle écrit un mot gentil et le met dans chaque boîte aux lettres, elle prépare un gâteau pour un voisin. Personne ne sait que c'est elle. Ces petits gestes changent l'ambiance du quartier.*
+
+    (Text scris de noi, inspirat de ideea unui roman pentru adolescenți.)
+
+    **Cuvinte-cheie:** *s'ennuyer* (a se plictisi), *un geste* (un gest), *anonyme* (anonim), *le voisin / la voisine*.
+
+    [[lab lire]]
+
+    [[mini]]
+pe_scurt:
+- "**Une journée type** = o zi obișnuită, descrisă pe ore."
+- "La citire cauți **orele** și **verbele** de rutină."
+- "**S'ennuyer** = a se plictisi; **briser la routine** = a rupe rutina."
+- "**Petits gestes** = gesturi mici, **anonymes** = fără nume."
+- "La **vrai ou faux** copiezi fraza care îți dă dreptate."
+greseli:
+- ["Elle se lèves à 6 h.", "*Elle se **lève** à 6 h.*"]
+- ["Elle va à le collège.", "*Elle va **au** collège.*"]
+- ["Chaque jours", "*Chaque **jour***"]
+glosar:
+- ["une journée type", "o zi obișnuită"]
+- ["s'ennuyer", "a se plictisi"]
+- ["un geste", "un gest"]
+- ["un voisin", "un vecin"]
+- ["une boîte aux lettres", "o cutie poștală"]
+- ["anonyme", "anonim"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je lis et je comprends”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["verbe-boire.html", "Lecția anterioară: Le présent du verbe « boire »"]
+- ["repas-en-france.html", "Lecția următoare: Je m'informe : Le repas en France"]
+intrebari:
+- {"id": "f2i-m1", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Clara are cursuri între 8 h și 13 h.", "a": true, "e": "8–13."}
+- {"id": "f2i-m2", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Ce sport face Clara?", "o": ["natația", "schiul", "tenisul", "fotbalul"], "a": 0, "e": "Natation."}
+- {"id": "f2i-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "„S'ennuyer” înseamnă:", "o": ["a se plictisi", "a se distra", "a se grăbi", "a se odihni"], "a": 0, "e": "S'ennuyer."}
+- {"id": "f2i-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "Nina își face gesturile anonim.", "a": true, "e": "Personne ne sait."}
+- {"id": "f2i-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Une journée type” este:", "o": ["o zi obișnuită", "o zi liberă", "o sărbătoare", "o excursie"], "a": 0, "e": "Obișnuită."}
+- {"id": "f2i-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Când se antrenează Clara?", "o": ["14 h 30 – 18 h", "6 h", "22 h", "la prânz"], "a": 0, "e": "După-amiază."}
+- {"id": "f2i-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Cine crede în visul ei?", "o": ["familia", "vecinii", "profesorii", "nimeni"], "a": 0, "e": "Ma famille."}
+- {"id": "f2i-4", "at": "final", "sec": "texte-b", "t": "mcq", "q": "„Un voisin” este:", "o": ["un vecin", "un prieten", "un frate", "un profesor"], "a": 0, "e": "Voisin."}
+- {"id": "f2i-5", "at": "final", "sec": "texte-b", "t": "tf", "q": "Nina plantează flori la vecina ei.", "a": true, "e": "Fleurs."}
+- {"id": "f2i-6", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce pune Nina în cutiile poștale?", "o": ["un mesaj drăguț", "bani", "o carte", "un desen"], "a": 0, "e": "Un mot gentil."}
+- {"id": "f2i-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce schimbă gesturile ei?", "o": ["atmosfera din cartier", "clasa", "programul", "vremea"], "a": 0, "e": "Quartier."}
+- {"id": "f2i-8", "at": "final", "sec": "texte-b", "t": "tf", "q": "Părinții Ninei au mult timp liber.", "a": false, "e": "Travaillent beaucoup."}

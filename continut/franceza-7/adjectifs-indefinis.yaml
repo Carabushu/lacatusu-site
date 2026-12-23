@@ -1,0 +1,87 @@
+slug: adjectifs-indefinis
+titlu: "Les adjectifs indéfinis : tout, chaque"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 7 din 11"
+intrebare: "Care e diferența dintre „toute la journée”, „tous les jours” și „chaque jour”?"
+intro: "Rubrica *Je m'entraîne en grammaire* (2): **adjectivele nehotărâte** *tout* (se acordă) și *chaque* (nu se acordă). *Tout le gâteau, toute la classe, tous les jours, toutes les semaines, chaque matin.*"
+durata: cam 20 de minute
+descriere: "Adjective nehotărâte în franceză, clasa a VII-a: tout, toute, tous, toutes, chaque, tous les jours = chaque jour, acordul, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📅</text><text x="290" y="150" font-size="90" text-anchor="middle">🎂</text><text x="110" y="300" font-size="90" text-anchor="middle">🔁</text><text x="290" y="300" font-size="90" text-anchor="middle">⏳</text></svg>
+ghiceste:
+  intrebare: "Cum spui „toată ziua”?"
+  variante: "a) toute la journée · b) tout la journée · c) tous la journée"
+  raspuns: |
+    **a) toute la journée.** *Journée* e feminin singular, deci *toute*.
+sectiuni:
+- id: tout
+  titlu: "Tout, toute, tous, toutes"
+  toc: Tout
+  md: |
+    | | singular | plural |
+    |---|---|---|
+    | masculin | **tout** le gâteau (tot) | **tous** les jours (toți) |
+    | feminin | **toute** la classe (toată) | **toutes** les semaines (toate) |
+
+    *Tout* se acordă cu substantivul: *toute la journée, tous mes amis, toutes les filles*. Cu *tout* + singular = „întreg”, „tot”; cu plural = „toți / toate”.
+
+    **Chaque** = „fiecare”, mereu singular, nu se acordă: *chaque matin, chaque personne*.
+
+    **Echivalențe:** *tous les jours = chaque jour*; *tous les matins = chaque matin*; *toutes les semaines = chaque semaine*.
+
+    [[lab tout]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: acordă „tout”
+    Completează: *Elle étudie ___ la semaine.*
+    - *Semaine* e feminin singular.
+    - Forma lui *tout* pentru feminin singular: *toute*.
+    - Răspuns: *Elle étudie **toute** la semaine.*
+    :::
+
+    :::randul Rândul tău: tout sau chaque
+    Reformulează cu *chaque*: *Tous les étés, je vais à la mer.* Scrie cele două cuvinte care înlocuiesc *Tous les étés*.
+    raspuns: Chaque été / chaque été
+    indiciu: *Chaque* nu are plural.
+    rezolvare: **Chaque été**, je vais à la mer.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Tout** se acordă: **tout, toute, tous, toutes**."
+- "**Toute la journée**, **tous les jours**, **toutes les semaines**."
+- "**Chaque** = fiecare; **nu se acordă**: **chaque jour**."
+- "**Tous les jours = chaque jour**."
+- "**Tout le monde** = toată lumea (singular)."
+greseli:
+- ["tout la classe", "*toute la classe*"]
+- ["chaques jours", "*chaque jour*"]
+- ["tout les jours", "*tous les jours*"]
+glosar:
+- ["tout", "tot, întreg"]
+- ["toute", "toată"]
+- ["tous", "toți"]
+- ["toutes", "toate"]
+- ["chaque", "fiecare"]
+- ["tout le monde", "toată lumea"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je m'entraîne en grammaire : Les adjectifs indéfinis”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["verbes-pronominaux.html", "Lecția anterioară: Le présent des verbes pronominaux en -er"]
+- ["verbe-boire.html", "Lecția următoare: Le présent du verbe « boire »"]
+intrebari:
+- {"id": "f2g-m1", "at": "tout", "sec": "tout", "t": "mcq", "q": "„___ la classe”", "o": ["toute", "tout", "tous", "toutes"], "a": 0, "e": "Toute."}
+- {"id": "f2g-m2", "at": "tout", "sec": "tout", "t": "mcq", "q": "„___ les jours”", "o": ["tous", "tout", "toute", "toutes"], "a": 0, "e": "Tous."}
+- {"id": "f2g-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Chaque jour” = ", "o": ["tous les jours", "tout le jour", "toutes les jours", "tous le jour"], "a": 0, "e": "Tous les jours."}
+- {"id": "f2g-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Chaque” se acordă la plural.", "a": false, "e": "Nu."}
+- {"id": "f2g-1", "at": "final", "sec": "tout", "t": "mcq", "q": "„___ les semaines”", "o": ["toutes", "tous", "toute", "tout"], "a": 0, "e": "Toutes."}
+- {"id": "f2g-2", "at": "final", "sec": "tout", "t": "mcq", "q": "„___ le monde s'amuse.”", "o": ["Tout", "Tous", "Toute", "Toutes"], "a": 0, "e": "Tout le monde."}
+- {"id": "f2g-3", "at": "final", "sec": "tout", "t": "mcq", "q": "„___ mes amis”", "o": ["tous", "tout", "toute", "toutes"], "a": 0, "e": "Tous."}
+- {"id": "f2g-4", "at": "final", "sec": "tout", "t": "match", "q": "Asociază.", "pairs": [["tout le gâteau", "masculin singular"], ["toute la classe", "feminin singular"], ["tous les jours", "masculin plural"], ["toutes les semaines", "feminin plural"]], "e": "Acord."}
+- {"id": "f2g-5", "at": "final", "sec": "tout", "t": "tf", "q": "„Tout les jours” e corect.", "a": false, "e": "Tous les jours."}
+- {"id": "f2g-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Toutes les semaines” = ", "o": ["chaque semaine", "chaque semaines", "tout semaine", "tous semaine"], "a": 0, "e": "Chaque semaine."}
+- {"id": "f2g-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Il travaille ___ la journée.”", "o": ["toute", "tout", "tous", "toutes"], "a": 0, "e": "Toute."}
+- {"id": "f2g-8", "at": "final", "sec": "pratique", "t": "tf", "q": "„Chaque personne est unique” folosește singular.", "a": true, "e": "Singular."}

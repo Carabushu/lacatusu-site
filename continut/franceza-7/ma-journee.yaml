@@ -1,0 +1,89 @@
+slug: ma-journee
+titlu: "Recapitulare : Ma journée"
+eticheta: "Limba franceză · Unitatea 2 · Recapitulare"
+intrebare: "Poți să-ți povestești ziua în franceză, de la trezire până la culcare, cu mese, ore și verbe pronominale?"
+intro: "Recapitulare pentru unitatea 2, după rubrica *Je vérifie mes savoir-faire*: **povestești la prezent**, folosești **vocabularul zilei**, **verbele pronominale**, adjectivul **tout** și verbul **boire**."
+durata: cam 20 de minute
+descriere: "Recapitulare franceză, clasa a VII-a, unitatea 2 Ma journée: momentele zilei, mesele, verbe pronominale, tout și chaque, verbul boire, cu teste cu notă."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📅</text><text x="290" y="150" font-size="90" text-anchor="middle">🍽️</text><text x="110" y="300" font-size="90" text-anchor="middle">🛏️</text><text x="290" y="300" font-size="90" text-anchor="middle">🥤</text></svg>
+ghiceste:
+  intrebare: "Cum spui „mă culc la ora 22”?"
+  variante: "a) Je me couche à 22 h. · b) Je couche me à 22 h. · c) Je se couche à 22 h."
+  raspuns: |
+    **a) Je me couche à 22 h.** Pronumele *me* stă înaintea verbului.
+sectiuni:
+- id: tableau
+  titlu: "Le tableau"
+  toc: Tabelul
+  md: |
+    | Tema | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | La cantină | *l'entrée, le plat, le dessert, se dépêcher* | [À la cantine](a-la-cantine.html) |
+    | Momentele zilei | *le matin, midi, avant, après, vers* | [Les moments](moments-journee.html) |
+    | Povestirea | *d'abord, puis, ensuite, enfin* | [Raconter sa journée](raconter-journee.html) |
+    | Mesele | *petit déjeuner, déjeuner, goûter, dîner* | [Les repas](repas-journee.html) |
+    | Rutina | *se réveiller, s'habiller, se coucher* | [Les activités](activites-quotidiennes.html) |
+    | Verbe pronominale | *je me lève, nous nous couchons* | [Pronominaux](verbes-pronominaux.html) |
+    | Tout / chaque | *toute la journée, tous les jours, chaque jour* | [Tout, chaque](adjectifs-indefinis.html) |
+    | Boire | *bois, boit, buvons, boivent* | [Le verbe boire](verbe-boire.html) |
+
+    [[lab recap]]
+
+    [[mini]]
+- id: controle
+  titlu: "Je vérifie mes savoir-faire"
+  toc: Verifică-te
+  md: |
+    Proba din manual are șase exerciții: ordonezi acțiunile unei zile, completezi cuvintele zilei și ale meselor, asociezi fraze cu același sens, completezi pronumele reflexive, alegi forma lui *tout* și conjugi *boire*.
+
+    :::rezolvat Exemplu rezolvat: reflexiv și tout
+    Completează: *Ils ___ rencontrent ___ les jours.*
+    - *Ils* → *se*.
+    - *Les jours* (plural masculin) → *tous*.
+    - Răspuns: ***Ils se rencontrent tous les jours.***
+    :::
+
+    :::randul Rândul tău: boire
+    Completează: *Mes parents ___ du café le matin.*
+    raspuns: boivent
+    indiciu: *Mes parents* = *ils*.
+    rezolvare: *Mes parents **boivent** du café.*
+    :::
+
+    Pentru **note**, fă și [testele recapitulative](teste-u2.html) (10 teste a câte 10 întrebări).
+
+    [[mini]]
+pe_scurt:
+- "Momente: **le matin, midi, l'après-midi, le soir, minuit**; **avant, après, vers**."
+- "Mese: **petit déjeuner, déjeuner, goûter, dîner**."
+- "Pronominale: **je me lève, nous nous couchons**; negație **ne me … pas**."
+- "**Tout** se acordă; **chaque** nu: **tous les jours = chaque jour**."
+- "**boire**: **bois, boit, buvons, buvez, boivent**."
+greseli:
+- ["nous se couchons", "*nous **nous** couchons*"]
+- ["tout les jours", "*tous les jours*"]
+- ["ils buvent", "*ils **boivent***"]
+glosar:
+- ["une routine", "o rutină"]
+- ["un verbe pronominal", "un verb reflexiv"]
+- ["tout", "tot, toți"]
+- ["chaque", "fiecare"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je vérifie mes savoir-faire”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["projet-menu.html", "Lecția anterioară: Projet de groupe : un menu français"]
+- ["teste-u2.html", "Teste recapitulative cu notă"]
+intrebari:
+- {"id": "f2z-m1", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "„Je me ___ à 22 h.”", "o": ["couche", "coucher", "couches", "couchons"], "a": 0, "e": "Couche."}
+- {"id": "f2z-m2", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "Gustarea de după-amiază:", "o": ["le goûter", "le dîner", "le déjeuner", "le petit déjeuner"], "a": 0, "e": "Goûter."}
+- {"id": "f2z-m3", "at": "controle", "sec": "controle", "t": "mcq", "q": "„Nous ___ de l'eau.”", "o": ["buvons", "boivons", "bois", "boit"], "a": 0, "e": "Buvons."}
+- {"id": "f2z-m4", "at": "controle", "sec": "controle", "t": "tf", "q": "„Chaque” se scrie „chaques” la plural.", "a": false, "e": "Nu."}
+- {"id": "f2z-1", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Je ne ___ pas tôt.” (me lève)", "o": ["me lève", "lève me", "se lève", "nous levons"], "a": 0, "e": "Ne me lève pas."}
+- {"id": "f2z-2", "at": "final", "sec": "tableau", "t": "mcq", "q": "„___ la journée”", "o": ["toute", "tout", "tous", "toutes"], "a": 0, "e": "Toute."}
+- {"id": "f2z-3", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Ils ___ du jus.”", "o": ["boivent", "boit", "buvez", "bois"], "a": 0, "e": "Boivent."}
+- {"id": "f2z-4", "at": "final", "sec": "tableau", "t": "match", "q": "Asociază.", "pairs": [["le matin", "dimineața"], ["midi", "prânz"], ["le soir", "seara"], ["minuit", "miezul nopții"]], "e": "Momente."}
+- {"id": "f2z-5", "at": "final", "sec": "tableau", "t": "tf", "q": "Pronumele reflexiv stă înaintea verbului.", "a": true, "e": "Înainte."}
+- {"id": "f2z-6", "at": "final", "sec": "controle", "t": "mcq", "q": "„Je sors du lit” înseamnă la fel cu:", "o": ["Je me lève.", "Je me couche.", "Je m'habille.", "Je fais ma toilette."], "a": 0, "e": "Lever."}
+- {"id": "f2z-7", "at": "final", "sec": "controle", "t": "mcq", "q": "„Tous les étés” = ", "o": ["chaque été", "chaque étés", "tout été", "toute été"], "a": 0, "e": "Chaque été."}
+- {"id": "f2z-8", "at": "final", "sec": "controle", "t": "tf", "q": "„Après” înseamnă „după”.", "a": true, "e": "Après."}
