@@ -1,0 +1,129 @@
+slug: conservarea-energiei
+titlu: "Conservarea energiei mecanice"
+eticheta: "Fizică · Unitatea 3 · Lecția 6 din 7"
+intrebare: "Cum află fizicianul viteza unui schior la baza pârtiei fără să știe nimic despre zăpadă?"
+intro: "Dacă nu există frecări, **energia mecanică totală** rămâne **constantă**: ce pierde energia potențială câștigă energia cinetică. Cu **legea conservării energiei mecanice** rezolvi rapid probleme de cădere, aruncare și tobogan."
+durata: cam 35 de minute
+descriere: "Legea conservării energiei mecanice pentru clasa a VII-a: E inițială = E finală, viteza la baza unei pante v = √(2gh), aruncarea pe verticală, toboganul, frecarea și energia termică, Lotru-Ciunget."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un vagonet pe un tobogan: sus are energie potențială maximă, jos energie cinetică maximă, iar suma lor rămâne constantă">
+  <path d="M20 360 H380" stroke="#fff" stroke-width="3" stroke-dasharray="6 6"/>
+  <path d="M20 120 Q90 120 130 250 Q170 360 230 330 Q290 300 340 210" fill="none" stroke="#fff" stroke-width="6"/>
+  <rect x="26" y="96" width="44" height="22" rx="5" fill="#e9c46a"/><rect x="170" y="334" width="44" height="22" rx="5" fill="#e9c46a"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="110" y="70" font-size="20">Ep maximă</text><text x="190" y="392" font-size="20">Ec maximă</text><text x="290" y="130" font-size="24">E = constantă</text></g>
+  </svg>
+desen_note:
+  "Ep maximă": "Sus, vagonetul are cea mai mare energie potențială și viteză mică."
+  "Ec maximă": "Jos, toată energia potențială a devenit energie cinetică: viteza e maximă."
+  "E = constantă": "Fără frecări, suma Ec + Ep are aceeași valoare în orice punct al traseului."
+ghiceste:
+  intrebare: "Un schior pornește din repaus din vârful unei pârtii înalte de 45 m și alunecă fără frecare. Cu ce viteză ajunge la baza pârtiei? (g = 10 m/s²)"
+  variante: "a) 15 m/s · b) 30 m/s · c) 90 m/s"
+  raspuns: |
+    **b)** Energia potențială de sus devine energie cinetică jos: m · g · h = m · v² / 2, deci **v = √(2 · g · h) = √(2 · 10 · 45) = √900 = 30 m/s** (108 km/h). Observă că masa schiorului nu apare în rezultat.
+toc_extra:
+- [frecare, romania, În România]
+sectiuni:
+- id: legea
+  titlu: "Legea conservării energiei mecanice"
+  toc: Legea
+  md: |
+    Diferitele forme de energie se pot transforma una în alta, dar **suma tuturor formelor de energie rămâne constantă**: energia nu se creează din nimic și nu dispare fără urmă. Spunem că energia **se conservă**.
+
+    :::box Legea conservării energiei mecanice
+    **Energia mecanică totală** a unui **sistem izolat** (asupra căruia nu acționează forțe din exterior) este **constantă** în timp: **E = const.**, adică **E inițială = E finală**, sau **Ec₁ + Ep₁ = Ec₂ + Ep₂**. Practic: fără frecări, ce pierde Ep câștigă Ec.
+    :::
+
+    În **căderea liberă**, pe măsură ce corpul cade, Ep scade și Ec crește, iar suma lor rămâne aceeași.
+
+    :::sci Ce spune citatul „nimic nu se pierde”
+    Fraza „în natură nimic nu se pierde, nimic nu se câștigă, totul se transformă” este asociată cu chimistul **Antoine Lavoisier** și se referă, de fapt, la **masa** substanțelor din reacțiile chimice (conservarea masei). Legea conservării **energiei** a fost formulată în secolul al XIX-lea, prin lucrările lui Mayer, Joule și Helmholtz. Ideea comună: ceva rămâne constant când tot ce se vede se schimbă.
+    :::
+
+    [[lab tobogan]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme cu legea conservării"
+  toc: Probleme
+  md: |
+    Metoda: (1) alegi **nivelul zero** pentru Ep, (2) scrii **E inițială = E finală**, (3) simplifici masa (apare de ambele părți), (4) calculezi.
+
+    :::rezolvat Exemplu rezolvat: sania care coboară
+    O sanie pornește din repaus din vârful unei pante înalte de **20 m** și alunecă fără frecare. Cu ce viteză ajunge jos? (g = 10 m/s²)
+    - Nivelul zero la baza pantei. Sus: Ep = m · g · h, Ec = 0. Jos: Ep = 0, Ec = m · v² / 2.
+    - E inițială = E finală: **m · g · h = m · v² / 2**, deci **v² = 2 · g · h**.
+    - v = √(2 · 10 · 20) = √400 = **20 m/s** (72 km/h).
+    :::
+
+    :::randul Rândul tău: un coborâș mai scurt
+    Un copil pornește din repaus din vârful unui tobogan înalt de **5 m** și alunecă fără frecare. Cu ce viteză ajunge jos, în m/s? (g = 10 m/s²)
+    raspuns: 10 | m/s
+    indiciu: v² = 2 · g · h.
+    rezolvare: v² = 2 · 10 · 5 = 100, deci v = **10 m/s**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: mingea aruncată în sus
+    O minge e aruncată vertical în sus cu **20 m/s**. Până la ce înălțime urcă, fără frecarea cu aerul? (g = 10 m/s²)
+    - La pornire (nivelul zero): Ec = m · v₀² / 2, Ep = 0. În vârf: v = 0, deci Ec = 0, Ep = m · g · h.
+    - m · v₀² / 2 = m · g · h, deci **h = v₀² / (2 · g)**.
+    - h = 400 / 20 = **20 m**.
+    :::
+
+    :::test Pentru test
+    Cele trei probleme-tip din manual sunt: viteza la baza unei pante sau a căderii (v = √(2gh)), înălțimea maximă la aruncarea în sus, și viteza într-un punct intermediar al unui tobogan. Folosești mereu E inițială = E finală.
+    :::
+
+    [[mini]]
+- id: frecare
+  titlu: "Când există frecări"
+  toc: Frecări
+  md: |
+    Legea E = const. se aplică doar dacă **nu acționează frecări** sau alte forțe externe care efectuează lucru. Cu frecare, o parte din energia mecanică se transformă în **energie termică** (obiectele se încălzesc): energia **mecanică** scade, dar energia **totală** se conservă. De aceea o minge care se rostogolește pe orizontală încetinește până se oprește: Ec devine căldură.
+
+    :::ro Lotru-Ciunget
+    La hidrocentrala **Lotru-Ciunget**, apa coboară circa **800 m** spre turbinele Pelton. Fără frecări, apa ar ajunge jos cu viteza **v = √(2 · g · h) = √(2 · 10 · 800) ≈ 126 m/s** (≈ 455 km/h). În realitate, frecările din conducte și turbulențele fac ca o parte din energie să devină termică, iar turbinele transformă restul în energie electrică.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Legea conservării energiei mecanice**: într-un sistem izolat (fără frecări), **E = Ec + Ep = constantă**; **E inițială = E finală**."
+- "În **cădere liberă**, **Ep scade** și **Ec crește**, suma rămâne aceeași."
+- "Viteza după o coborâre de înălțime h, din repaus și fără frecare: **v = √(2 · g · h)**; masa nu contează."
+- "La aruncarea în sus, înălțimea maximă: **h = v₀² / (2 · g)**."
+- "Cu **frecări**, energia mecanică **scade**; se transformă în energie **termică**; energia **totală** se conservă."
+- "Pași: nivel zero, E inițială = E finală, simplifici masa, calculezi."
+greseli:
+- ["Viteza la baza pantei depinde de masa corpului.", "Masa se simplifică: v = √(2 · g · h) nu depinde de masă."]
+- ["Cu frecare, energia se pierde pur și simplu.", "Energia mecanică devine energie termică; energia totală se conservă."]
+- ["Legea conservării se aplică oricând.", "Energia mecanică se conservă doar în sistem izolat, fără frecări sau forțe externe care fac lucru."]
+- ["Ep și Ec nu pot fi comparate.", "Sunt în joule și se pot compara; suma lor rămâne constantă."]
+glosar:
+- [sistem izolat, "sistem asupra căruia nu acționează forțe din exterior"]
+- [legea conservării energiei mecanice, "într-un sistem izolat, energia mecanică totală este constantă"]
+- [cădere liberă, "mișcarea unui corp sub acțiunea doar a greutății, fără frecare"]
+- [energie termică, "energia transferată sub formă de căldură; apare când există frecări"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul III, lecțiile III.1.6 „Conservarea energiei mecanice” și III.1.7 (problema rezolvată cu snowboardul, legea conservării)."
+- "[Conservation of energy](https://en.wikipedia.org/wiki/Conservation_of_energy) (Wikipedia): legea conservării energiei, contribuțiile lui Mayer, Joule, Helmholtz în secolul al XIX-lea."
+- "[Conservation of mass](https://en.wikipedia.org/wiki/Conservation_of_mass) (Wikipedia): legea conservării masei, asociată cu Lavoisier."
+- "[Lotru-Ciunget Hydroelectric Power Station](https://en.wikipedia.org/wiki/Lotru-Ciunget_Hydroelectric_Power_Station) (Wikipedia): cădere de circa 800 m, turbine Pelton."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [energia-mecanica.html, "Lecția anterioară: Energia mecanică"]
+- [conversia-energiei.html, "Lecția următoare: Metode de conversie a energiei mecanice"]
+intrebari:
+- {id: "fwf-m1", at: legea, sec: legea, t: mcq, q: "Într-un sistem izolat, fără frecări, energia mecanică totală:", o: ["crește", "scade", "este constantă", "este mereu zero"], a: 2, e: "E = Ec + Ep = const."}
+- {id: "fwf-m2", at: legea, sec: legea, t: tf, q: "În căderea liberă, energia cinetică a corpului scade pe măsură ce el cade.", a: false, e: "Corect: Ec crește (viteza crește), iar Ep scade; suma e constantă."}
+- {id: "fwf-m3", at: probleme, sec: probleme, t: num, q: "Un corp cade liber de la 20 m. Cu ce viteză ajunge la sol, în m/s? (g = 10 m/s²)", a: 20, e: "v = √(2 · 10 · 20) = √400 = 20 m/s."}
+- {id: "fwf-m4", at: probleme, sec: probleme, t: num, q: "O minge e aruncată vertical în sus cu 10 m/s. Până la ce înălțime urcă, în metri? (g = 10 m/s², fără frecare)", a: 5, e: "h = v₀² / (2g) = 100 / 20 = 5 m."}
+- {id: "fwf-m5", at: probleme, sec: probleme, t: mcq, q: "Viteza unui corp care coboară fără frecare de la înălțimea h, din repaus, depinde de:", o: ["masa lui și h", "doar h (și g)", "doar masa", "forma traseului"], a: 1, e: "v = √(2gh): masa se simplifică; forma traseului nu contează, fără frecare."}
+- {id: "fwf-m6", at: frecare, sec: frecare, t: tf, q: "Dacă există frecări, energia totală (mecanică + termică) se conservă, dar cea mecanică scade.", a: true, e: "O parte din energia mecanică devine energie termică."}
+- {id: "fwf-1", at: final, sec: probleme, t: num, q: "O sanie pornește din repaus din vârful unei pante de 45 m și alunecă fără frecare. Cu ce viteză ajunge jos, în m/s? (g = 10 m/s²)", a: 30, e: "v = √(2 · 10 · 45) = 30 m/s."}
+- {id: "fwf-2", at: final, sec: probleme, t: num, q: "Un con cade din vârful unui copac înalt de 80 m. Cu ce viteză ajunge la sol, în m/s, fără frecarea cu aerul? (g = 10 m/s²)", a: 40, e: "v = √(2 · 10 · 80) = √1 600 = 40 m/s."}
+- {id: "fwf-3", at: final, sec: probleme, t: num, q: "O minge e aruncată vertical în sus cu 20 m/s. La ce înălțime, în metri, energia ei cinetică este egală cu energia potențială? (g = 10 m/s²)", a: 10, e: "E = m · v₀² / 2. La Ec = Ep, Ep = E / 2: m · g · h = m · v₀² / 4 → h = 400 / 40 = 10 m."}
+- {id: "fwf-4", at: final, sec: legea, t: mcq, q: "Ce se întâmplă cu energia mecanică a unei mingi care se rostogolește pe orizontală până se oprește?", o: ["dispare complet", "se transformă în energie termică", "devine energie potențială", "crește"], a: 1, e: "Frecarea transformă energia cinetică în energie termică."}
+- {id: "fwf-5", at: final, sec: legea, t: match, q: "Potrivește momentul de pe tobogan cu starea energiei.", pairs: [["în vârf, pornind din repaus", "Ep maximă, Ec zero"], ["la baza pantei", "Ep zero, Ec maximă"], ["la mijlocul înălțimii", "Ec și Ep egale"]], e: "Fără frecare: sus tot Ep, jos tot Ec, la mijloc jumătate-jumătate."}
+- {id: "fwf-6", at: final, sec: legea, t: tf, q: "Legea conservării energiei mecanice se aplică și în prezența frecărilor, fără nicio modificare.", a: false, e: "Corect: legea se aplică într-un sistem izolat, fără frecări; cu frecări, energia mecanică scade."}
+- {id: "fwf-7", at: final, sec: probleme, t: num, q: "Un trenuleț de 350 kg pornește din repaus de la 125 m și ajunge, fără frecare, la baza unei pante (nivelul zero). Care e viteza lui acolo, în m/s? (g = 10 m/s²)", a: 50, e: "v = √(2 · 10 · 125) = √2 500 = 50 m/s."}
+- {id: "fwf-8", at: final, sec: legea, t: mcq, q: "Într-un sistem izolat, un corp urcă: ce se întâmplă cu energiile lui?", o: ["Ec crește, Ep scade", "Ec scade, Ep crește", "ambele cresc", "ambele scad"], a: 1, e: "Suma E rămâne constantă: ce pierde Ec câștigă Ep."}

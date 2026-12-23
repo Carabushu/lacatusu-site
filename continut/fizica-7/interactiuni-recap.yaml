@@ -1,0 +1,123 @@
+slug: interactiuni-recap
+titlu: "Recapitulare: Interacțiuni"
+eticheta: "Fizică · Unitatea 2 · Recapitulare"
+intrebare: "Ești gata de testul despre forțe și principiile mecanicii?"
+intro: "Toată unitatea pe o pagină: interacțiunea, cele trei principii, forțele cunoscute, rezultanta și planul înclinat. La final găsești **10 teste cu notă**, ca la școală."
+durata: cam 25 de minute
+descriere: "Recapitulare pentru unitatea Interacțiuni, fizică clasa a VII-a: tabelul noțiunilor și formulelor, principiile mecanicii, forțe, rezultantă, planul înclinat, exemplu de test și probleme rezolvate, legătura spre testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Simbolurile unității: F, R = F₁ + F₂, G = m·g și un plan înclinat">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="110" y="100" font-size="32">F₁ = −F₂</text><text x="290" y="100" font-size="32">R = F₁ + F₂</text><text x="200" y="370" font-size="22">Interacțiuni</text></g>
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"><path d="M60 300 L200 200 V300 Z"/><rect x="100" y="215" width="34" height="28" transform="rotate(-35 117 229)"/><path d="M270 180 V260"/><path d="M270 280 l-12 -22 h24z" fill="#fff" stroke-width="2"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="320" y="240" font-size="26">G</text></g>
+  </svg>
+desen_note:
+  "F₁ = −F₂": "Principiul acțiunii și reacțiunii: forțele din pereche sunt egale în mărime și de sens opus, pe corpuri diferite."
+  "R = F₁ + F₂": "Rezultanta este suma vectorială a forțelor, adică diagonala paralelogramului construit pe ele."
+ghiceste:
+  intrebare: "Care afirmație este FALSĂ?"
+  variante: "a) Acțiunea și reacțiunea acționează asupra aceluiași corp · b) Un corp fără interacțiuni își păstrează viteza · c) Greutatea este o forță de acțiune la distanță"
+  raspuns: |
+    **a)** Acțiunea și reacțiunea acționează pe **corpuri diferite**, de aceea nu se anulează. Celelalte două afirmații sunt adevărate. Dacă ai ezitat, recitește tabelul de mai jos.
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | **Interacțiunea** | Acțiune reciprocă; prin contact sau la distanță (câmp gravitațional, magnetic, electric). Efecte dinamice (schimbă mișcarea) și statice (deformări elastică/plastică) | [Interacțiunea](interactiunea.html) |
+    | **Forța** | Măsură a interacțiunii; mărime vectorială (punct de aplicație, direcție, sens, mărime); N; dinamometru | [Forța](forta-interactiune.html) |
+    | **Principiul inerției** | Fără interacțiuni, repaus sau mișcare rectilinie uniformă; masa măsoară inerția | [Inerția](principiul-inertiei.html) |
+    | **Acțiune și reacțiune** | F₁ = −F₂, simultane, pe corpuri diferite | [Acțiune–reacțiune](actiune-reactiune.html) |
+    | **Forțele** | G = m · g; N = F_apăsare; Ff = μ · N; tensiunea în fir; Fe = k · Δℓ | [Exemple de forțe](exemple-forte.html) |
+    | **Frecarea** | Ffs max = μs · N, puțin mai mare decât Ff la alunecare | [Dinamometrul](dinamometrul.html) |
+    | **Rezultanta** | Forța care produce singură același efect ca sistemul; paralelogram (2 forțe), poligon (mai multe) | [Mai multe forțe](forte-multiple.html), [Paralelogramul](compunerea-fortelor.html), [Poligonul](regula-poligonului.html) |
+    | **Planul înclinat** | Gt = G · sin α, Gn = G · cos α, N = Gn | [Planul înclinat](plan-inclinat.html) |
+
+    [[lab potriveste]]
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    Testul de evaluare de la sfârșitul unității are **9 întrebări cu alegere** (a, b, c, d), câte **1 punct** fiecare, plus **1 punct din oficiu**. Întrebările tipice, rezolvate:
+
+    :::box Exemplu rezolvat: trei întrebări de test
+    **1. Un corp își păstrează mișcarea rectilinie și uniformă când asupra lui:** a) nu acționează nicio forță b) acționează doar greutatea c) acționează o singură forță d) acționează două forțe perpendiculare.
+    → **a)** (sau, mai precis, rezultanta forțelor este zero): principiul inerției.
+
+    **2. Reacțiunea forței de apăsare exercitate de un corp pe un suport este:** a) greutatea b) normala c) tensiunea d) frecarea.
+    → **b)** Normala.
+
+    **3. Un corp de 100 g stă pe un plan înclinat de 5 m lungime și 3 m înălțime (g = 10 N/kg). Componenta greutății paralelă cu planul este:** a) 1 N b) 0,6 N c) 0,8 N d) 0,5 N.
+    → **b)** G = 1 N; Gt = G · H / L = 1 · 3 / 5 = **0,6 N**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: sania trasă oblic
+    O sanie cu doi copii are masa de **60 kg** și este trasă cu o forță de **500 N** care face **37°** cu orizontala (sin 37° = 0,6; cos 37° = 0,8), pe zăpadă cu **μ = 0,2** (g = 10 N/kg). Calculează rezultanta forțelor.
+    - Greutatea: G = 600 N. Componentele tracțiunii: Tx = 500 · 0,8 = **400 N**, Ty = 500 · 0,6 = **300 N**.
+    - Pe verticală sania nu se mișcă: N + Ty = G → N = 600 − 300 = **300 N**.
+    - Frecarea: Ff = μ · N = 0,2 · 300 = **60 N**.
+    - Pe orizontală: R = Tx − Ff = 400 − 60 = **340 N** (Ry = 0).
+    :::
+
+    :::randul Rândul tău: altă sanie
+    O sanie de **20 kg** este trasă cu **100 N** sub **37°** față de orizontală (sin 37° = 0,6; cos 37° = 0,8), cu **μ = 0,5** (g = 10 N/kg). Cât este rezultanta, în N?
+    raspuns: 10 | N
+    indiciu: N = G − Ty; Ff = μ · N; R = Tx − Ff.
+    rezolvare: G = 200 N; Tx = 80 N; Ty = 60 N; N = 140 N; Ff = 70 N; R = 80 − 70 = **10 N**.
+    :::
+
+    [[mini]]
+- id: teste
+  titlu: "Testele recapitulative"
+  toc: Teste
+  md: |
+    Ai pregătite **[10 teste recapitulative cu notă](teste-u2.html)**, a câte 10 întrebări, ca la școală:
+
+    :::cards
+    **I. Alegere** 4 întrebări cu 4 variante (0,75 p fiecare)
+    **II. Adevărat / fals** 3 afirmații (0,5 p fiecare)
+    **III. Completare** un text cu spații libere (1,5 p)
+    **IV. Asociere** două coloane de potrivit (1,5 p)
+    **V. Aplicație** o problemă cu calcul (1,5 p)
+    :::
+
+    Primești **1 punct din oficiu**, nota de la 1 la 10 și explicația fiecărui răspuns, cu link la paragraful pe care trebuie să-l recitești.
+
+    [[mini]]
+pe_scurt:
+- "**Interacțiunea**: contact sau la distanță; efecte **dinamice** (mișcare) și **statice** (deformări)."
+- "**Inerția**: fără interacțiuni, **repaus sau mișcare rectilinie uniformă**; **F₁ = −F₂** pe corpuri diferite."
+- "**G = m · g**, **Ff = μ · N**, **Fe = k · Δℓ**; **normala** este reacțiunea apăsării."
+- "**Rezultanta**: paralelogram (două forțe), **poligon** (mai multe); la forțe opuse pe aceeași dreaptă, **R = |F₁ − F₂|**."
+- "**Planul înclinat**: **Gt = G · sin α**, **Gn = G · cos α**, **N = Gn**."
+greseli:
+- ["Acțiunea și reacțiunea se anulează.", "Acționează pe corpuri diferite, deci nu se anulează."]
+- ["Dacă un corp se mișcă, asupra lui acționează neapărat o forță rezultantă.", "Mișcarea rectilinie uniformă are R = 0."]
+- ["Pe planul înclinat N = G.", "N = Gn = G · cos α."]
+- ["Rezultanta a două forțe este mereu suma mărimilor lor.", "Doar la forțe pe aceeași dreaptă, același sens; în general depinde de unghi."]
+glosar:
+- [principiul inerției, "fără interacțiuni, un corp își păstrează repausul sau mișcarea rectilinie uniformă"]
+- [rezultantă, "forța care produce singură același efect ca sistemul de forțe"]
+- [greutate tangențială, "componenta greutății de-a lungul planului înclinat: Gt = G · sin α"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul II „Interacțiuni” (Rezumat, Activități de evaluare, Test de evaluare)."
+- "Faptele suplimentare și sursele lor sunt în fiecare lecție a unității."
+linkuri_subsol:
+- [plan-inclinat.html, "Lecția anterioară: Mișcarea pe planul înclinat"]
+- [teste-u2.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "fvz-m1", at: notiuni, sec: notiuni, t: match, q: "Potrivește noțiunea cu relația ei.", pairs: [["greutatea", "G = m · g"], ["frecarea la alunecare", "Ff = μ · N"], ["forța elastică", "Fe = k · Δℓ"], ["greutatea tangențială", "Gt = G · sin α"]], e: "Cele patru formule."}
+- {id: "fvz-m2", at: test, sec: test, t: num, q: "Un corp de 100 g pe un plan lung de 5 m și înalt de 3 m. Gt, în N (g = 10 N/kg):", a: 0.6, e: "G = 1 N; Gt = 1 · 3 / 5 = 0,6 N."}
+- {id: "fvz-m3", at: teste, sec: teste, t: tf, q: "Testele recapitulative ale unității dau 1 punct din oficiu.", a: true, e: "9 puncte pentru întrebări, 1 din oficiu."}
+- {id: "fvz-1", at: final, sec: notiuni, t: mcq, q: "Acțiunea și reacțiunea:", o: ["acționează pe același corp", "au sensuri opuse și acționează pe corpuri diferite", "au mărimi diferite", "apar la momente diferite"], a: 1, e: "F₁ = −F₂, pe corpuri diferite."}
+- {id: "fvz-2", at: final, sec: notiuni, t: num, q: "O forță de 100 N face 60° cu orizontala (cos 60° = 0,5). Componenta orizontală (N):", a: 50, e: "Fx = F · cos α."}
+- {id: "fvz-3", at: final, sec: notiuni, t: mcq, q: "Rezultanta a două forțe perpendiculare de 6 N și 8 N este:", o: ["14 N", "2 N", "10 N", "48 N"], a: 2, e: "√(36 + 64) = 10 N."}
+- {id: "fvz-4", at: final, sec: notiuni, t: tf, q: "Un corp asupra căruia rezultanta forțelor este zero poate fi în mișcare.", a: true, e: "Rectilinie uniformă."}
+- {id: "fvz-5", at: final, sec: notiuni, t: mcq, q: "Frecarea statică maximă față de frecarea la alunecare este, în general:", o: ["mai mică", "puțin mai mare", "zero", "egală cu greutatea"], a: 1, e: "μs > μ."}
+- {id: "fvz-6", at: final, sec: test, t: num, q: "Un corp de 10 kg pe un plan cu sin α = 0,6. Gt (N, g = 10 N/kg):", a: 60, e: "G = 100 N; Gt = 60 N."}
+- {id: "fvz-7", at: final, sec: notiuni, t: tf, q: "Greutatea unui corp acționează la distanță, prin câmpul gravitațional.", a: true, e: "Greutatea este forță la distanță."}
+- {id: "fvz-8", at: final, sec: test, t: mcq, q: "Normala este reacțiunea:", o: ["greutății", "forței de apăsare", "frecării", "tensiunii"], a: 1, e: "N = −F_apăsare."}

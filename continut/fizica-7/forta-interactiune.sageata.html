@@ -1,0 +1,46 @@
+<div class="lab" id="lab-sageata">
+<h3>Laborator: săgeata forței</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: desenează forța cerută</button></div>
+<svg viewBox="0 0 400 320" role="img" aria-label="O săgeată care reprezintă o forță, desenată pe o grilă în care un pătrățel înseamnă 1 newton"></svg>
+<label style="display:block">Mărimea (modulul): <b data-v="F"></b><input type="range" min="0" max="8" step="0.5" value="5" data-s="F" style="width:100%"></label>
+<label style="display:block">Direcția și sensul (unghiul față de orizontală): <b data-v="a"></b><input type="range" min="0" max="345" step="15" value="30" data-s="a" style="width:100%"></label>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Scara: un pătrățel al grilei = 1 N. Punctul de aplicație este punctul roșu, în centrul grilei.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sageata'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sF = lab.querySelector('[data-s="F"]'), sA = lab.querySelector('[data-s="a"]'), vF = lab.querySelector('[data-v="F"]'), vA = lab.querySelector('[data-v="a"]');
+const CX = 200, CY = 160, S = 24, rad = d => d * Math.PI / 180, f1 = x => String(x).replace('.', ',');
+const SENS = a => { const t = ['spre dreapta', 'spre dreapta-sus', 'în sus', 'spre stânga-sus', 'spre stânga', 'spre stânga-jos', 'în jos', 'spre dreapta-jos']; return t[Math.round(a / 45) % 8]; };
+let mode = 'ex', T = null, wins = 0;
+const PUZ = [{F: 6, a: 90}, {F: 4, a: 0}, {F: 5, a: 180}, {F: 3, a: 270}, {F: 7, a: 45}, {F: 2.5, a: 135}];
+function draw() {
+  const F = +sF.value, a = +sA.value;
+  vF.textContent = f1(F) + ' N'; vA.textContent = a + '°';
+  let g = '<g stroke="currentColor" stroke-opacity=".13">';
+  for (let i = -8; i <= 8; i++) g += `<line x1="${CX + i * S}" y1="0" x2="${CX + i * S}" y2="320"/>`;
+  for (let j = -6; j <= 6; j++) g += `<line x1="0" y1="${CY + j * S}" x2="400" y2="${CY + j * S}"/>`;
+  g += '</g>';
+  if (F > 0) {
+    const ux = Math.cos(rad(a)), uy = -Math.sin(rad(a)), ex = CX + ux * F * S, ey = CY + uy * F * S, h = 14;
+    g += `<line x1="${CX}" y1="${CY}" x2="${ex - ux * h}" y2="${ey - uy * h}" stroke="#5a2d91" stroke-width="5" stroke-linecap="round"/><path d="M${ex} ${ey} L${ex - ux * h - uy * 7} ${ey - uy * h + ux * 7} L${ex - ux * h + uy * 7} ${ey - uy * h - ux * 7}Z" fill="#5a2d91"/>`;
+    g += `<text x="${ex + ux * 18}" y="${ey + uy * 18 + 6}" font-size="20" font-weight="700" fill="#5a2d91" text-anchor="middle">F</text>`;
+  }
+  g += `<circle cx="${CX}" cy="${CY}" r="6" fill="#c1121f"/>`;
+  svg.innerHTML = g;
+  if (mode === 'ex') out.innerHTML = F === 0 ? 'Mărimea 0 înseamnă că nu există forță.' : `<b>Caracteristicile forței:</b> punct de aplicație (punctul roșu); direcție (dreapta pe care stă săgeata, ${a % 180 === 0 ? 'orizontală' : a === 90 ? 'verticală' : 'oblică'}); sens (${SENS(a)}${a % 45 ? ', aproximativ' : ''}); mărime (${f1(F)} N, adică ${f1(F)} pătrățele).`;
+  else {
+    const ok = F === T.F && a === T.a;
+    out.innerHTML = `<b>Provocarea ${wins + 1}:</b> desenează o forță de <b>${f1(T.F)} N</b> cu unghiul de <b>${T.a}°</b> față de orizontală (${SENS(T.a)}).<br>` + (ok ? `<span style="color:var(--good)">✔ Corect!</span> <button data-next>Altă forță</button>` : 'Mută cursoarele până când săgeata se potrivește.');
+    const nb = out.querySelector('[data-next]'); if (nb) nb.onclick = () => { wins++; T = PUZ[wins % PUZ.length]; draw(); };
+  }
+}
+[sF, sA].forEach(s => s.addEventListener('input', draw));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; wins = 0; T = PUZ[0]; draw();
+}));
+draw();
+}
+</script>

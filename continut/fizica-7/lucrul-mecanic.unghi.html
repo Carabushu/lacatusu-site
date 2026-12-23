@@ -1,0 +1,57 @@
+<div class="lab" id="lab-unghi">
+<h3>Laborator: forța oblică și lucrul mecanic</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-v="ex"><svg viewBox="0 0 400 230" role="img" aria-label="O sanie trasă cu o forță care face un unghi reglabil cu deplasarea; apar componenta paralelă și lucrul mecanic"><g data-d font-family="Georgia,serif"></g></svg>
+<label style="display:block;font-size:15px">Forța F: <b data-o="F"></b><input type="range" min="10" max="200" step="10" value="100" data-g="F" style="width:100%;accent-color:var(--acc)"></label><label style="display:block;font-size:15px">Deplasarea d: <b data-o="d"></b><input type="range" min="1" max="20" step="1" value="10" data-g="d" style="width:100%;accent-color:var(--acc)"></label><label style="display:block;font-size:15px">Unghiul α: <b data-o="a"></b><input type="range" min="0" max="180" step="15" value="0" data-g="a" style="width:100%;accent-color:var(--acc)"></label>
+<div class="out" aria-live="polite"></div></div>
+<div data-v="joc" style="display:none"><p data-q style="font-weight:700"></p><div data-opts class="tabs" style="flex-direction:column;align-items:stretch"></div><div data-res aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Sania e un model; frecarea cu solul nu e desenată. Desen făcut pentru această pagină, la scară pentru deplasare.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-unghi'), g = lab.querySelector('[data-d]'), out = lab.querySelector('.out');
+const U = {"F": "N", "d": "m", "a": "°"};
+const f = (x, d = 0) => { const s = (+x).toFixed(d).replace('.', ','); const [a, b] = s.split(','); return a.replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + (b ? ',' + b : ''); };
+const V = {};
+function draw() {
+  lab.querySelectorAll('[data-g]').forEach(i => { V[i.dataset.g] = +i.value; lab.querySelector('[data-o="' + i.dataset.g + '"]').textContent = f(i.value, i.step && i.step.includes('.') ? 1 : 0) + ' ' + U[i.dataset.g]; });
+  let s = '', o = '';
+  const r = V.a * Math.PI / 180, c = Math.cos(r), L = V.F * V.d * c;
+  const x0 = 30, x1 = x0 + V.d * 8, cx = x1 + 30, cy = 150, len = V.F * 0.5;
+  s += `<line x1="10" y1="180" x2="390" y2="180" stroke="currentColor" stroke-width="3"/>`;
+  s += `<rect x="${x0}" y="150" width="60" height="30" rx="5" fill="none" stroke="currentColor" stroke-dasharray="5 4"/>`;
+  s += `<rect x="${x1}" y="150" width="60" height="30" rx="5" fill="#c9a26b" stroke="#7a5a2b" stroke-width="2"/>`;
+  s += `<line x1="${x0 + 30}" y1="205" x2="${cx}" y2="205" stroke="#d4730a" stroke-width="3"/>` + `<text x="${(x0 + 30 + cx) / 2}" y="224" text-anchor="middle" font-size="16" font-weight="700" fill="#d4730a">d = ${V.d} m</text>`;
+  const ex = cx + len * c, ey = cy - len * Math.sin(r);
+  s += `<line x1="${cx}" y1="${cy}" x2="${ex}" y2="${ey}" stroke="#0b4f8a" stroke-width="4"/>`;
+  s += `<circle cx="${ex}" cy="${ey}" r="5" fill="#0b4f8a"/>`;
+  s += `<text x="${Math.min(ex + 10, 340)}" y="${Math.max(ey - 6, 20)}" font-size="16" font-weight="700" fill="#0b4f8a">F = ${V.F} N</text>`;
+  s += `<text x="20" y="40" font-size="16" fill="currentColor">cos α = ${f(c, 2)}</text>`;
+  const tip = L > 0.001 ? 'lucru <b>motor</b> (L > 0)' : L < -0.001 ? 'lucru <b>rezistent</b> (L < 0)' : 'lucru <b>nul</b> (L = 0)';
+  o = `F∥ = F · cos α = <b>${f(V.F * c, 1)} N</b>. L = F · d · cos α = <b>${f(L, 0)} J</b>: ${tip}.`;
+  g.innerHTML = s; out.innerHTML = o;
+}
+lab.querySelectorAll('[data-g]').forEach(i => i.addEventListener('input', draw));
+const Q = [["Forța e perpendiculară pe deplasare (α = 90°). Cât este lucrul mecanic?", ["F · d", "0", "−F · d", "F · d / 2"], 1, "cos 90° = 0, deci L = 0."], ["La aceeași forță și aceeași deplasare, lucrul mecanic e cel mai mare pentru:", ["α = 0°", "α = 45°", "α = 90°", "α = 180°"], 0, "cos α este maxim (1) la α = 0°."], ["Pentru care unghi lucrul mecanic este negativ?", ["0°", "30°", "90°", "150°"], 3, "Pentru unghiuri între 90° și 180° cos α < 0."], ["F = 100 N, d = 10 m, α = 60° (cos 60° = 0,5). Lucrul mecanic este:", ["1 000 J", "500 J", "866 J", "0 J"], 1, "L = 100 · 10 · 0,5 = 500 J."]];
+let qi = 0, sc = 0;
+function ask() {
+  const q = lab.querySelector('[data-q]'), op = lab.querySelector('[data-opts]'), res = lab.querySelector('[data-res]');
+  if (qi >= Q.length) { q.textContent = 'Gata! Scor: ' + sc + ' din ' + Q.length + '.'; op.innerHTML = ''; res.innerHTML = '<button data-again>Încă o dată</button>'; res.querySelector('button').onclick = () => { qi = 0; sc = 0; ask(); }; return; }
+  const c = Q[qi]; q.textContent = c[0]; res.innerHTML = '';
+  op.innerHTML = c[1].map((t, i) => '<button data-i="' + i + '">' + t + '</button>').join('');
+  op.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const ok = +b.dataset.i === c[2]; if (ok) sc++;
+    op.querySelectorAll('button').forEach(x => x.disabled = true);
+    res.innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect.</span> ' : '<span style="color:var(--bad)">✘ Nu chiar.</span> ') + c[3] + ' <button data-next>Mai departe</button>';
+    res.querySelector('[data-next]').onclick = () => { qi++; ask(); };
+  });
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('[data-v="ex"]').style.display = j ? 'none' : ''; lab.querySelector('[data-v="joc"]').style.display = j ? '' : 'none';
+  if (j) { qi = 0; sc = 0; ask(); }
+}));
+draw();
+}
+</script>

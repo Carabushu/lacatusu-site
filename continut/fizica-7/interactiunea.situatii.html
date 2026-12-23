@@ -1,0 +1,38 @@
+<div class="lab" id="lab-situatii">
+<h3>Laborator: atinge situația și clasifică-o</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="tabs" data-k="c" style="flex-wrap:wrap"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: la fiecare situație alegi tipul interacțiunii sau efectul ei. În realitate, aceeași interacțiune poate avea ambele efecte.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-situatii'), out = lab.querySelector('.out'), box = lab.querySelector('[data-k="c"]');
+const D = [{"n": "Sportivul și prăjina", "t": "Sportivul și prăjina se ating: <b>interacțiune prin contact</b>. Prăjina se îndoaie (<b>efect static</b>, elastic) și îl aruncă în sus (<b>efect dinamic</b>).", "q": "Sportivul care sare cu prăjina apasă pe prăjină. Ce fel de interacțiune este?", "o": ["prin contact", "la distanță, prin câmp"], "a": 0}, {"n": "Săritorul în apă și Pământul", "t": "Pământul îl atrage chiar dacă nu se ating: <b>interacțiune la distanță</b>, prin câmpul gravitațional.", "q": "Un tânăr sare de pe trambulină. Interacțiunea lui cu planeta Pământ este:", "o": ["prin contact", "la distanță, prin câmp"], "a": 1}, {"n": "Magnetul și cuiul", "t": "Magnetul atrage cuiul fără să-l atingă, prin <b>câmp magnetic</b>: interacțiune la distanță.", "q": "Un magnet atrage de la câțiva centimetri un cui de fier. Interacțiunea este:", "o": ["prin contact", "la distanță, prin câmp"], "a": 1}, {"n": "Balonul frecat și hârtia", "t": "Balonul electrizat atrage bucățele de hârtie prin <b>câmp electric</b>: interacțiune la distanță.", "q": "Un balon frecat de păr atrage bucățele mici de hârtie. Interacțiunea este:", "o": ["prin contact", "la distanță, prin câmp"], "a": 1}, {"n": "Bila de snooker lovită", "t": "Tacul lovește bila (contact). Bila își schimbă viteza: <b>efect dinamic</b>.", "q": "Tacul lovește o bilă de snooker aflată în repaus și ea pornește. Efectul este:", "o": ["static (deformare)", "dinamic (schimbarea stării de mișcare)"], "a": 1}, {"n": "Plastilina strivită", "t": "După ce încetezi să apeși, plastilina nu revine: <b>deformare plastică</b> (efect static).", "q": "Strivești o bucată de plastilină cu degetul și ea rămâne turtită. Deformarea este:", "o": ["elastică", "plastică"], "a": 1}, {"n": "Resortul apăsat", "t": "Resortul revine la forma inițială când încetezi să apeși: <b>deformare elastică</b> (efect static).", "q": "Comprimi un resort și, când îl lași, el revine la lungimea inițială. Deformarea este:", "o": ["elastică", "plastică"], "a": 0}, {"n": "Mingea de fotbal lovită", "t": "Piciorul și mingea se ating (contact). Mingea se deformează puțin (static) și pornește (dinamic).", "q": "Un fotbalist lovește mingea cu piciorul. Interacțiunea picior–minge este:", "o": ["prin contact", "la distanță, prin câmp"], "a": 0}];
+let mode = 'ex', Q = [], qi = 0, ok = 0, sel = -1;
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+function ex() {
+  box.innerHTML = D.map((d, i) => `<button data-i="${i}" aria-pressed="${sel === i}">${d.n}</button>`).join('');
+  box.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { sel = +b.dataset.i; ex(); out.innerHTML = `<b>${D[sel].n}</b>: ${D[sel].t}`; });
+}
+function ask() {
+  if (qi >= Q.length) { box.innerHTML = ''; out.innerHTML = `<b>Gata!</b> Scor: ${ok} din ${Q.length}. <button data-again>Încă o dată</button>`; out.querySelector('[data-again]').onclick = start; return; }
+  const d = Q[qi], idx = sh(d.o.map((x, i) => i));
+  out.innerHTML = `<b>Întrebarea ${qi + 1} din ${Q.length}.</b> ${d.q}`;
+  box.innerHTML = idx.map(i => `<button data-o="${i}">${d.o[i]}</button>`).join('');
+  box.querySelectorAll('[data-o]').forEach(b => b.onclick = () => {
+    const good = +b.dataset.o === d.a; if (good) ok++;
+    box.innerHTML = '<button data-next>Următoarea ▸</button>';
+    out.innerHTML = (good ? '<span style="color:var(--good)">✔ Corect.</span> ' : `<span style="color:var(--bad)">✘ Nu chiar. Răspuns: ${d.o[d.a]}.</span> `) + d.t;
+    box.querySelector('[data-next]').onclick = () => { qi++; ask(); };
+  });
+}
+function start() { Q = sh(D.filter(d => d.q)).slice(0, 6); qi = 0; ok = 0; ask(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; sel = -1;
+  if (mode === 'joc') start(); else { out.textContent = 'Atinge o situație ca să vezi explicația.'; ex(); }
+}));
+out.textContent = 'Atinge o situație ca să vezi explicația.'; ex();
+}
+</script>

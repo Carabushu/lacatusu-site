@@ -1,0 +1,133 @@
+slug: forta-interactiune
+titlu: "Forța, măsură a interacțiunii. Forțe de contact și de acțiune la distanță"
+eticheta: "Fizică · Unitatea 2 · Lecția 2 din 10"
+intrebare: "De ce forța nu se poate descrie doar printr-un număr?"
+intro: "Spui „trage cu 20 N” și tot nu e destul: contează și **încotro**. Afli că **forța** este o **mărime vectorială**, cum o reprezinți printr-o **săgeată** (cu cele patru caracteristici) și care sunt **forțele de contact** și cele **de acțiune la distanță**."
+durata: cam 20 de minute
+descriere: "Forța la fizică, clasa a VII-a: forța ca măsură a interacțiunii, mărime vectorială, punct de aplicație, direcție, sens, mărime, newtonul, dinamometrul, forțe de contact și de acțiune la distanță, reprezentarea la scară."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O săgeată orizontală care reprezintă o forță, cu punct de aplicație, mărime și sens">
+  <g stroke="#fff" stroke-width="7" stroke-linecap="round" fill="#fff">
+  <circle cx="90" cy="200" r="10"/><path d="M90 200 H290"/><path d="M320 200 l-34 -18 v36z" stroke-width="2"/>
+  </g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="165" font-size="34">F</text><text x="90" y="250" font-size="20">aplicație</text><text x="200" y="350" font-size="24">1 N = 1 pătrățel</text></g>
+  </svg>
+desen_note:
+  "F": "Forța se notează cu F și se reprezintă printr-un segment de dreaptă orientat, adică o săgeată."
+  "aplicație": "Punctul de aplicație este punctul în care acționează forța asupra corpului."
+ghiceste:
+  intrebare: "Două persoane trag de un cărucior, fiecare cu 50 N. Rezultatul depinde doar de cât de tare trag?"
+  variante: "a) Da, doar de mărimea forțelor · b) Nu: contează și direcția și sensul în care trag · c) Nu contează nimic, căruciorul oricum stă pe loc"
+  raspuns: |
+    **b)** Forța are **mărime, direcție, sens și punct de aplicație**. Dacă cele două persoane trag în același sens, căruciorul pornește; dacă trag în sensuri opuse, forțele se anulează. De aceea forța nu e doar un număr: e o **mărime vectorială**.
+sectiuni:
+- id: forta
+  titlu: "Forța măsoară interacțiunea"
+  toc: Forța
+  md: |
+    Din clasa a VI-a știi ce este forța. Acum o privești ca pe o **măsură a interacțiunii**: cu cât interacțiunea dintre două corpuri e mai „puternică”, cu atât forța e mai mare.
+
+    :::cards
+    **Forța** este o **măsură a interacțiunii** corpurilor.
+    **Unitatea de măsură** în SI este **newtonul (N)**. Un corp de 100 g are greutatea de aproximativ 1 N (la g = 10 N/kg).
+    **Instrumentul** cu care se măsoară forța este **dinamometrul**.
+    :::
+
+    [[mini]]
+- id: vector
+  titlu: "Forța este o mărime vectorială"
+  toc: Vector
+  md: |
+    O **mărime vectorială** are nevoie de mai multe informații ca să fie complet descrisă. Pentru forță sunt patru, numite **caracteristicile forței**:
+
+    :::cards
+    **Punctul de aplicație** locul în care acționează forța asupra corpului.
+    **Direcția** dreapta pe care acționează (orizontală, verticală, oblică).
+    **Sensul** unul dintre cele două sensuri de pe acea dreaptă.
+    **Mărimea** (modulul) valoarea ei numerică, în newtoni.
+    :::
+
+    O forță se reprezintă printr-un **segment de dreaptă orientat** (o săgeată) și se notează cu **F** cu o săgeată deasupra.
+
+    Ca să desenezi forța **la scară**, alegi o scară (de exemplu **1 cm = 20 N**), apoi lungimea săgeții se obține împărțind mărimea la valoarea scării.
+
+    :::rezolvat Exemplu rezolvat: desenul la scară
+    O forță orizontală de **120 N** acționează spre dreapta asupra unui cărucior. Reprezint-o la scara **1 cm = 40 N**.
+    - Lungimea săgeții: 120 N : 40 N/cm = **3 cm**.
+    - Desenezi punctul de aplicație, apoi o săgeată **orizontală, de 3 cm**, spre dreapta.
+    - Scrii lângă ea **F = 120 N**.
+    :::
+
+    :::randul Rândul tău: altă scară
+    Forța este **160 N**, iar scara este **1 cm = 20 N**. Cât de lungă (în cm) desenezi săgeata?
+    raspuns: 8 | cm
+    indiciu: Împarte mărimea forței la câți newtoni înseamnă 1 cm.
+    rezolvare: 160 : 20 = **8 cm**.
+    :::
+
+    Încearcă în laborator: schimbă mărimea și direcția și vezi cele patru caracteristici.
+
+    [[lab sageata]]
+
+    [[mini]]
+- id: tipuri
+  titlu: "Forțe de contact și forțe la distanță"
+  toc: Tipuri
+  md: |
+    După tipul interacțiunii, forțele sunt de două feluri:
+
+    :::cards
+    **Forțe de contact** corespund interacțiunilor prin **contact direct**: cea cu care împingi un cărucior, frecarea, tensiunea din fir.
+    **Forțe de acțiune la distanță** apar când corpurile **nu se ating** și acționează prin **câmpuri**: greutatea (câmp gravitațional), forța dintre magneți.
+    :::
+
+    Exemplu: un copil trage un geamantan. Interacțiunii **copil–geamantan** îi corespunde o forță de **contact**; interacțiunii **geamantan–Pământ** îi corespunde o forță **la distanță**.
+
+    :::sortare Ce fel de forță?
+    nota: Întreabă-te: corpurile se ating sau nu?
+    cutii: forță de contact | forță la distanță
+    - forța cu care împingi o ușă | 1 | Mâna atinge ușa.
+    - frecarea dintre pneu și asfalt | 1 | Pneul atinge asfaltul.
+    - greutatea unui corp | 2 | Pământul atrage corpul prin câmp gravitațional.
+    - forța dintre doi magneți | 2 | Câmp magnetic: magneții nu se ating.
+    - tensiunea din frânghie | 1 | Frânghia atinge corpul pe care îl trage.
+    - forța cu care un balon frecat atrage hârtia | 2 | Câmp electric, fără contact.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Forța** este o **măsură a interacțiunii** corpurilor; se măsoară în **newtoni (N)**, cu **dinamometrul**."
+- "Forța este o **mărime vectorială**: o săgeată, cu **punct de aplicație, direcție, sens și mărime**."
+- "La scară: lungimea săgeții = **mărimea forței : valoarea scării**."
+- "**Forță de contact**: corpurile se ating. **Forță la distanță**: acționează prin **câmp**."
+greseli:
+- ["Forța se descrie complet prin mărimea ei, în newtoni.", "Mai trebuie punctul de aplicație, direcția și sensul."]
+- ["Săgeata forței poate avea orice lungime.", "Pe un desen la scară, lungimea săgeții este proporțională cu mărimea forței."]
+- ["Greutatea este o forță de contact.", "Greutatea acționează la distanță, prin câmpul gravitațional."]
+glosar:
+- [forță, "măsura interacțiunii dintre corpuri; mărime vectorială, în newtoni"]
+- [mărime vectorială, "mărime care are mărime, direcție și sens (și punct de aplicație, la forță)"]
+- [newton (N), "unitatea de măsură a forței în SI"]
+- [dinamometru, "instrument cu resort pentru măsurarea forțelor"]
+- [forță de contact, "forță care apare când corpurile se ating"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Forța, măsură a interacțiunii. Forțe de contact și de acțiune la distanță”."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [interactiunea.html, "Lecția anterioară: Interacțiunea"]
+- [principiul-inertiei.html, "Lecția următoare: Principiul inerției"]
+intrebari:
+- {id: "fvb-m1", at: forta, sec: forta, t: mcq, q: "Unitatea de măsură a forței în SI este:", o: ["kg", "newtonul", "metrul", "joule"], a: 1, e: "Newtonul (N)."}
+- {id: "fvb-m2", at: forta, sec: forta, t: mcq, q: "Cu ce instrument se măsoară forța?", o: ["balanța", "termometrul", "dinamometrul", "rigla"], a: 2, e: "Dinamometrul."}
+- {id: "fvb-m3", at: vector, sec: vector, t: tf, q: "Forța este o mărime vectorială.", a: true, e: "Are punct de aplicație, direcție, sens și mărime."}
+- {id: "fvb-m4", at: vector, sec: vector, t: num, q: "O forță de 90 N este reprezentată la scara 1 cm = 30 N. Cât de lungă este săgeata, în cm?", a: 3, e: "90 : 30 = 3 cm."}
+- {id: "fvb-m5", at: tipuri, sec: tipuri, t: mcq, q: "Care este o forță de acțiune la distanță?", o: ["frecarea", "tensiunea în fir", "greutatea", "forța cu care împingi o ușă"], a: 2, e: "Greutatea acționează prin câmp gravitațional."}
+- {id: "fvb-m6", at: tipuri, sec: tipuri, t: tf, q: "Forța de frecare este o forță de contact.", a: true, e: "Apare între corpuri care se ating."}
+- {id: "fvb-1", at: final, sec: vector, t: mcq, q: "Care dintre acestea NU este o caracteristică a forței?", o: ["punctul de aplicație", "direcția", "culoarea", "mărimea"], a: 2, e: "Cele patru caracteristici: punct de aplicație, direcție, sens, mărime."}
+- {id: "fvb-2", at: final, sec: forta, t: tf, q: "Forța este o măsură a interacțiunii dintre corpuri.", a: true, e: "Definiția din manual."}
+- {id: "fvb-3", at: final, sec: vector, t: num, q: "Forța de 250 N se desenează la scara 1 cm = 50 N. Câți cm are săgeata?", a: 5, e: "250 : 50 = 5 cm."}
+- {id: "fvb-4", at: final, sec: vector, t: mcq, q: "Două forțe au aceeași mărime și aceeași direcție, dar sensuri opuse. Ce caracteristică diferă?", o: ["mărimea", "sensul", "unitatea", "scara"], a: 1, e: "Sensul."}
+- {id: "fvb-5", at: final, sec: tipuri, t: match, q: "Potrivește forța cu tipul ei.", pairs: [["greutatea", "la distanță"], ["forța cu care împingi un cărucior", "de contact"], ["frecarea", "de contact"]], e: "Greutatea acționează prin câmp gravitațional; celelalte, prin contact."}
+- {id: "fvb-6", at: final, sec: tipuri, t: tf, q: "Interacțiunii dintre un copil și geamantanul pe care îl trage îi corespunde o forță de acțiune la distanță.", a: false, e: "Copilul și geamantanul se ating: forță de contact."}
+- {id: "fvb-7", at: final, sec: vector, t: mcq, q: "Cu ce se notează forța?", o: ["m", "F", "v", "N"], a: 1, e: "Cu F; N este unitatea ei."}
+- {id: "fvb-8", at: final, sec: forta, t: num, q: "Un corp de 300 g are greutatea de aproximativ câți newtoni (g = 10 N/kg)?", a: 3, e: "m = 0,3 kg; G = 0,3 · 10 = 3 N."}

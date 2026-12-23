@@ -1,0 +1,42 @@
+<div class="lab pasi" id="anim-descompunere">
+<h3>Animație: descompui greutatea pe planul înclinat</h3>
+<svg viewBox="0 0 400 290" role="img" aria-label="Descompunerea greutății unui corp de pe un plan înclinat într-o componentă Gt de-a lungul planului și o componentă Gn perpendiculară pe plan">
+<g id="pd-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă pentru un plan de 30°; săgețile nu sunt la scară exactă.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const u = Pasi.unelte(document.getElementById('pd-desen'));
+const a = 30 * Math.PI / 180, s = Math.sin(a), c = Math.cos(a), L = 300, X0 = 40, Y0 = 265;
+const Px = X0 + L * c, Py = Y0 - L * s;
+u.el('polygon', {points: `${X0},${Y0} ${Px},${Py} ${Px},${Y0}`, fill: '#9aa0a6', 'fill-opacity': .35, stroke: '#5b6270', 'stroke-width': 3});
+const Qx = X0 + 0.5 * L * c, Qy = Y0 - 0.5 * L * s, Cx = Qx - s * 22, Cy = Qy - c * 22, G = 110;
+const bl = u.el('g', {transform: `rotate(-30 ${Cx} ${Cy})`});
+u.el('rect', {x: Cx - 24, y: Cy - 22, width: 48, height: 44, rx: 4, fill: '#d4a24c', stroke: '#7a5a2b', 'stroke-width': 2});
+u.sageata(Cx, Cy, Cx, Cy + G, {c: '#c1121f', p: 'g', w: 4});
+u.el('text', {x: Cx + 16, y: Cy + G, 'font-size': 18, 'font-weight': 700, fill: '#c1121f', 'data-p': 'g'}, 'G');
+u.el('line', {x1: Cx + 90 * c, y1: Cy - 90 * s, x2: Cx - 140 * c, y2: Cy + 140 * s, stroke: 'currentColor', 'stroke-dasharray': '5 5', 'data-p': 'ax'});
+u.el('line', {x1: Cx - 60 * s, y1: Cy - 60 * c, x2: Cx + 90 * s, y2: Cy + 90 * c, stroke: 'currentColor', 'stroke-dasharray': '5 5', 'data-p': 'ax'});
+u.el('text', {x: Cx + 90 * c + 6, y: Cy - 90 * s, 'font-size': 16, fill: 'currentColor', 'data-p': 'ax'}, 'x');
+u.el('text', {x: Cx - 60 * s - 16, y: Cy - 60 * c, 'font-size': 16, fill: 'currentColor', 'data-p': 'ax'}, 'y');
+const tx = Cx - c * G * s, ty = Cy + s * G * s, nx = Cx + s * G * c, ny = Cy + c * G * c;
+u.el('polygon', {points: `${Cx},${Cy} ${tx},${ty} ${Cx},${Cy + G} ${nx},${ny}`, fill: 'none', stroke: '#c1121f', 'stroke-dasharray': '4 4', 'data-p': 'drept'});
+u.sageata(Cx, Cy, tx, ty, {c: '#2a9d8f', p: 'gt', w: 4});
+u.sageata(Cx, Cy, nx, ny, {c: '#0b4f8a', p: 'gn', w: 4});
+u.el('text', {x: tx - 18, y: ty + 18, 'font-size': 18, 'font-weight': 700, fill: '#2a9d8f', 'data-p': 'gt'}, 'Gt');
+u.el('text', {x: nx + 22, y: ny + 8, 'font-size': 18, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'gn'}, 'Gn');
+u.el('text', {x: 215, y: 40, 'font-size': 17, fill: 'currentColor', 'data-p': 'fin'}, 'Gt = G · sin α');
+u.el('text', {x: 215, y: 66, 'font-size': 17, fill: 'currentColor', 'data-p': 'fin'}, 'Gn = G · cos α');
+Pasi.porneste(document.getElementById('anim-descompunere'), {
+  start: {ax: {o: 0}, drept: {o: 0}, gt: {o: 0}, gn: {o: 0}, fin: {o: 0}},
+  pasi: [
+    {titlu: 'Greutatea', text: 'Corpul stă pe un plan înclinat. Greutatea <b>G</b> este <b>verticală, în jos</b>, aplicată în centrul de greutate.'},
+    {titlu: 'Cele două direcții', text: 'Alegi două direcții perpendiculare prin punctul de aplicație: <b>Ox</b> în lungul planului și <b>Oy</b> perpendiculară pe plan.', fa: {ax: {o: 1}}},
+    {titlu: 'Dreptunghiul', text: 'Din vârful lui G duci paralele la cele două direcții. Obții un <b>dreptunghi</b> ale cărui laturi din O sunt componentele greutății.', fa: {drept: {o: 1}}},
+    {titlu: 'Componentele', text: '<b>Gt</b> (tangențială) trage corpul în jos pe plan; <b>Gn</b> (normală) îl apasă pe plan. Din triunghiul dreptunghic: <b>Gt = G · sin α</b> și <b>Gn = G · cos α</b>.', fa: {gt: {o: 1}, gn: {o: 1, d: 300}, fin: {o: 1, d: 500}}},
+  ]
+});
+}
+</script>

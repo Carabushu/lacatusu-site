@@ -1,0 +1,115 @@
+slug: energia-mecanica
+titlu: "Energia mecanică"
+eticheta: "Fizică · Unitatea 3 · Lecția 5 din 7"
+intrebare: "Cum „numeri” toată energia unei mingi aflate în aer?"
+intro: "Energia are mai multe forme: cinetică, potențială, chimică, termică, electrică, nucleară. În mecanică ne ocupăm de **energia mecanică**: suma dintre energia **cinetică** și cea **potențială**, **E = Ec + Ep**."
+durata: cam 30 de minute
+descriere: "Energia mecanică pentru clasa a VII-a: formele energiei, E = Ec + Ep, probleme rezolvate cu minge și mașină, analogia dintre energie și bani, Transfăgărășan."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O minge aruncată în sus: energia mecanică E este suma dintre energia cinetică Ec și energia potențială Ep">
+  <path d="M20 350 H380" stroke="#fff" stroke-width="4"/>
+  <path d="M60 340 Q200 -40 340 340" fill="none" stroke="#fff" stroke-width="4" stroke-dasharray="8 8"/>
+  <circle cx="200" cy="108" r="20" fill="#e9c46a"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="190" font-size="30">E = Ec + Ep</text><text x="75" y="305" font-size="22">Ec</text><text x="200" y="64" font-size="22">Ep</text></g>
+  </svg>
+desen_note:
+  "E = Ec + Ep": "Energia mecanică totală este suma dintre energia cinetică și energia potențială."
+  "Ec": "Energia cinetică: mare la început și la sfârșit, când mingea se mișcă repede."
+  "Ep": "Energia potențială: maximă în vârful traiectoriei, unde mingea e cel mai sus."
+ghiceste:
+  intrebare: "O minge de 1 kg, aruncată în sus, are la 10 m înălțime viteza de 10 m/s. Energia ei mecanică (față de sol) este:"
+  variante: "a) 50 J · b) 100 J · c) 150 J"
+  raspuns: |
+    **c)** Energia potențială: Ep = m · g · h = 1 · 10 · 10 = **100 J**. Energia cinetică: Ec = m · v² / 2 = 1 · 100 / 2 = **50 J**. Energia mecanică: E = Ec + Ep = **150 J**.
+toc_extra:
+- [suma, romania, În România]
+sectiuni:
+- id: forme
+  titlu: "Formele energiei"
+  toc: Forme
+  md: |
+    Energia poate lua forme diferite și se poate transforma dintr-una în alta:
+
+    :::cards
+    **Cinetică** energia de mișcare.
+    **Potențială** energia de poziție (gravitațională) sau de deformare (elastică).
+    **Chimică** a combustibililor și a hranei; prin ardere devine **termică**.
+    **Termică** (căldura) transferă energie și poate fi folosită ca să producă lucru mecanic.
+    **Electrică** pune în mișcare un motor electric.
+    **Nucleară** a nucleelor atomilor (în stele); și **lumina** transferă energie.
+    :::
+
+    :::box Energia și banii
+    Banii au forme diferite (monede, bancnote, cont) și pot fi transformați sau transferați fără ca suma totală să se schimbe, la fel ca energia. Deosebirea: banii pot fi creați sau distruși, **energia nu**.
+    :::
+
+    [[mini]]
+- id: suma
+  titlu: "E = Ec + Ep"
+  toc: Energia mecanică
+  md: |
+    Energia **asociată mișcării, poziției și deformării** corpurilor se numește **energie mecanică**.
+
+    :::box Definiție
+    **Energia mecanică totală** a unui sistem este suma dintre energia potențială și energia cinetică: **E = Ep + Ec**. Se măsoară în **joule**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: mingea în aer
+    O minge de **0,5 kg** se află la **12 m** deasupra solului și are viteza de **10 m/s**. Ce energie mecanică are față de sol? (g = 10 m/s²)
+    - Energia potențială: Ep = m · g · h = 0,5 · 10 · 12 = **60 J**.
+    - Energia cinetică: Ec = m · v² / 2 = 0,5 · 100 / 2 = **25 J**.
+    - **E = Ep + Ec = 60 + 25 = 85 J**.
+    :::
+
+    :::randul Rândul tău: cutia în mișcare
+    Un corp de **2 kg** se află la **5 m** deasupra solului și se mișcă cu **4 m/s**. Ce energie mecanică are față de sol, în jouli? (g = 10 m/s²)
+    raspuns: 116 | J
+    indiciu: Calculează separat Ep și Ec, apoi adună-le.
+    rezolvare: Ep = 2 · 10 · 5 = 100 J; Ec = 2 · 16 / 2 = 16 J; E = **116 J**.
+    :::
+
+    [[lab bare]]
+
+    :::ro Transfăgărășan
+    Pe **Transfăgărășan**, într-un punct aflat la **2 042 m** altitudine (cel mai înalt punct al șoselei), o mașină de **1 000 kg** care circulă cu **50 km/h** (≈ 13,9 m/s) are față de nivelul mării: Ep ≈ 1 000 · 10 · 2 042 ≈ **20 400 000 J** și Ec ≈ **96 000 J**. Energia mecanică ≈ 20,5 MJ, în care energia potențială domină. Altitudinea este față de nivelul mării, care e ales aici ca nivel zero.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Formele energiei: **cinetică**, **potențială**, **chimică**, **termică**, **electrică**, **nucleară**."
+- "Energia se **transformă** dintr-o formă în alta; nu poate fi creată sau distrusă."
+- "**Energia mecanică** este suma dintre **energia cinetică** și **energia potențială**: **E = Ec + Ep**."
+- "**Ec = m · v² / 2**, **Ep = m · g · h**; totul în **joule**."
+- "Corp în repaus la nivelul zero: **E = 0**."
+greseli:
+- ["Energia mecanică este doar energia cinetică.", "Include și energia potențială: E = Ec + Ep."]
+- ["Energia se poate crea, ca banii.", "Spre deosebire de bani, energia nu se creează și nu se distruge, doar se transformă."]
+- ["Ep și Ec se măsoară în unități diferite.", "Amândouă sunt energii și se măsoară în joule; de aceea se pot aduna."]
+glosar:
+- [energie mecanică, "suma dintre energia cinetică și energia potențială: E = Ec + Ep"]
+- [energie chimică, "energia stocată în combustibili și în hrană"]
+- [energie termică, "energia transferată sub formă de căldură"]
+- [energie electrică, "energia transportată de curentul electric"]
+- [energie nucleară, "energia stocată în nucleul atomilor"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul III, lecția III.1.5 „Energia mecanică” (formele energiei, analogia cu banii, E = Ep + Ec, problema rezolvată)."
+- "[Mechanical energy](https://en.wikipedia.org/wiki/Mechanical_energy) (Wikipedia): energia mecanică ca sumă a energiei cinetice și potențiale."
+- "[Transfăgărășan](https://en.wikipedia.org/wiki/Transf%C4%83g%C4%83r%C4%83%C8%99an) (Wikipedia): altitudinea maximă 2 042 m."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [energia-potentiala.html, "Lecția anterioară: Energia potențială"]
+- [conservarea-energiei.html, "Lecția următoare: Conservarea energiei mecanice"]
+intrebari:
+- {id: "fwe-m1", at: forme, sec: forme, t: mcq, q: "Energia pe care o au combustibilii (petrolul, cărbunele) se numește:", o: ["cinetică", "chimică", "electrică", "elastică"], a: 1, e: "Prin ardere, energia chimică se transformă în energie termică."}
+- {id: "fwe-m2", at: forme, sec: forme, t: tf, q: "Energia poate fi creată sau distrusă, la fel ca banii.", a: false, e: "Corect: energia nu se creează și nu se distruge; doar se transformă sau se transferă."}
+- {id: "fwe-m3", at: suma, sec: suma, t: num, q: "Ec = 50 J și Ep = 30 J. Cât este energia mecanică, în jouli?", a: 80, e: "E = Ec + Ep = 80 J."}
+- {id: "fwe-m4", at: suma, sec: suma, t: num, q: "Un corp de 1 kg se află la 4 m față de sol și are viteza 6 m/s. Ce energie mecanică are, în jouli? (g = 10 m/s²)", a: 58, e: "Ep = 1 · 10 · 4 = 40 J; Ec = 1 · 36 / 2 = 18 J; E = 58 J."}
+- {id: "fwe-m5", at: suma, sec: suma, t: mcq, q: "Energia mecanică a unui corp aflat în repaus la nivelul zero este:", o: ["maximă", "negativă", "zero", "infinită"], a: 2, e: "Ec = 0 și Ep = 0."}
+- {id: "fwe-1", at: final, sec: suma, t: num, q: "O minge de 1 kg se află la 20 m deasupra solului și are viteza de 10 m/s. Ce energie mecanică are, în jouli? (g = 10 m/s²)", a: 250, e: "Ep = 1 · 10 · 20 = 200 J; Ec = 1 · 100 / 2 = 50 J; E = 250 J."}
+- {id: "fwe-2", at: final, sec: suma, t: num, q: "Un corp de 2 kg se află la 2 m față de sol și are viteza de 3 m/s. Energia lui mecanică este de câți jouli? (g = 10 m/s²)", a: 49, e: "Ep = 2 · 10 · 2 = 40 J; Ec = 2 · 9 / 2 = 9 J; E = 49 J."}
+- {id: "fwe-3", at: final, sec: suma, t: mcq, q: "Energia mecanică totală se definește ca:", o: ["Ec − Ep", "Ec + Ep", "Ec · Ep", "Ec / Ep"], a: 1, e: "E = Ec + Ep."}
+- {id: "fwe-4", at: final, sec: suma, t: tf, q: "Un corp aflat în repaus la nivelul solului (nivel zero) are energia mecanică zero.", a: true, e: "Nu are nici energie cinetică, nici energie potențială față de acel nivel."}
+- {id: "fwe-5", at: final, sec: forme, t: match, q: "Potrivește forma de energie cu exemplul.", pairs: [["energie chimică", "benzina din rezervor"], ["energie electrică", "curentul care pune în funcțiune un motor"], ["energie nucleară", "energia stocată în nucleele atomilor din stele"]], e: "Combustibilii au energie chimică; motorul electric are nevoie de energie electrică; nucleele atomilor stochează energie nucleară."}
+- {id: "fwe-6", at: final, sec: suma, t: num, q: "Energia mecanică a unui corp este 250 J, iar energia cinetică este 90 J. Cât este energia potențială, în jouli?", a: 160, e: "Ep = E − Ec = 250 − 90 = 160 J."}
+- {id: "fwe-7", at: final, sec: forme, t: mcq, q: "Care dintre următoarele NU este o formă de energie mecanică?", o: ["energia cinetică", "energia potențială gravitațională", "energia potențială elastică", "energia chimică"], a: 3, e: "Energia mecanică cuprinde cinetica și cele două forme de potențială."}
+- {id: "fwe-8", at: final, sec: suma, t: tf, q: "Energia cinetică și energia potențială se măsoară în aceeași unitate, jouli.", a: true, e: "Amândouă sunt energii, de aceea se pot aduna în E = Ec + Ep."}
