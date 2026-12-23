@@ -1,0 +1,265 @@
+slug: literature-mystery-article
+titlu: 'Writing: Explaining a mystery'
+eticheta: Limba engleză · Literature · Lecția 2 din 6
+intrebare: Cum explici un mister când nu ești sigur de răspuns?
+intro: '**Literature, writing 1**: *explaining a mystery*. Expresii de **siguranță** (*I’m sure / I’m reasonably sure / I’m not sure*), un **articol-model** scris de noi, structura în **trei paragrafe** și cum scrii un articol de 80–100 de cuvinte. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Cum explici un mister în engleză, clasa a VII-a: expresii I’m sure, probably, maybe, it might be, un articol-model și cum scrii propriul articol.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o foaie"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="90" y="70" width="220" height="270" rx="16" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M130 130h140M130 180h140M130 230h140M130 280h90" stroke="#b4530a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Care expresie arată cea mai mare siguranță?
+  variante: a) maybe · b) probably · c) definitely
+  raspuns: '**c)** *Definitely* = cu siguranță. *Maybe* e nesigur, *probably* e destul de sigur.'
+sectiuni:
+- id: expr
+  titlu: Cât de sigur ești?
+  toc: Expresii
+  md: |
+    Când explici un **mister**, nu știi răspunsul exact: spui cât de **sigur** ești.
+
+    :::sortare Cât de sigur ești?
+    nota: Alege coloana potrivită.
+    cutii: foarte sigur | destul de sigur | nesigur
+    - I’m sure | 1
+    - definitely | 1
+    - I’m certain | 1
+    - I’m reasonably sure | 2
+    - probably | 2
+    - I believe it’s likely | 2
+    - I’m not sure | 3
+    - maybe | 3
+    - it might be | 3
+    :::
+
+    :::cards
+    ***I’m sure / certain / definitely*** = sigur, fără îndoială
+    ***I’m reasonably sure / probably / I believe*** = destul de sigur, probabil
+    ***I’m not sure / maybe / it might be*** = nu sunt sigur, poate
+    :::
+
+    [[mini]]
+- id: text
+  titlu: Un articol-model
+  toc: Modelul
+  md: |
+    :::box Mystery at the school gate (scris de noi)
+    ***Every morning this week there has been a bag of apples at the school gate. Nobody knows who leaves it. Some pupils think the caretaker does it, but he says he doesn’t. Others say it might be a parent, but no parent has seen anything. I’m not sure who it is, but I think it’s probably a neighbour who grows apples. I’m sure it’s a kind person, because the apples are free.***
+    :::
+
+    Observă: într-un singur articol ai **trei niveluri de siguranță** (*might be, I think it’s probably, I’m sure*).
+
+    :::rezolvat Exemplu rezolvat: ce nivel de siguranță?
+    *I think it’s probably a neighbour.* Cât de sigur e vorbitorul?
+    - *Probably* și *I think* = destul de sigur.
+    - Nu e nici nesigur (*maybe*), nici foarte sigur (*definitely*).
+    - Răspuns: ***reasonably sure***
+    :::
+
+    :::randul Rândul tău: completează
+    *I’m not sure, but it ___ be a neighbour.* (poate fi) Scrie cuvântul.
+    raspuns: might
+    indiciu: Cuvânt pentru posibilitate: *might / may / could*.
+    rezolvare: ***might***: *It might be a neighbour.*
+    :::
+
+    [[lab misterul]]
+
+    [[mini]]
+- id: scriere
+  titlu: Scrie și tu
+  toc: Scrie
+  md: |
+    Citește misterul: **o barcă de lemn a apărut peste noapte pe terenul școlii. Nimeni nu știe de unde.**
+
+    Scrie **trei propoziții** cu **expresii diferite** de siguranță, de exemplu:
+
+    1. *I’m not sure, but it might be a joke.*
+    2. *I think it’s probably …*
+    3. *I’m sure that …*
+
+    Apoi scrie un articol de 80–100 de cuvinte, cu titlu și trei paragrafe: **ce s-a întâmplat**, **explicațiile posibile**, **părerea ta**.
+
+    [[mini]]
+pe_scurt:
+- '**foarte sigur**: *I’m sure, definitely, I’m certain*.'
+- '**destul de sigur**: *I’m reasonably sure, probably, I believe*.'
+- '**nesigur**: *I’m not sure, maybe, it might be*.'
+- '**Articol**: ce s-a întâmplat → explicații → părerea ta.'
+- Folosește **expresii diferite** în propoziții diferite.
+greseli:
+- - I am definitely not sure.
+  - I’m **not sure** (nu „definitely” + „not sure”).
+- - It might to be a joke.
+  - It might **be** a joke.
+- - It is probable a joke.
+  - It is **probably** a joke.
+glosar:
+- - I’m sure
+  - sunt sigur
+- - probably
+  - probabil
+- - maybe
+  - poate
+- - might
+  - ar putea
+- - certain
+  - convins
+- - mystery
+  - mister
+- - article
+  - articol
+- - reason
+  - motiv
+surse:
+- 'Manualul de limba engleză pentru clasa a VII-a, „Literature”, Writing: Explaining a mystery. Articolul-model este scris de noi.'
+linkuri_subsol:
+- - literature-the-double.html
+  - 'Lecția anterioară: a story about a double'
+- - literature-the-notebook.html
+  - 'Lecția următoare: Reading: a magic notebook'
+intrebari:
+- id: el2-m1
+  at: expr
+  sec: expr
+  t: mcq
+  q: „I’m sure” exprimă…
+  o:
+  - certitudine mare
+  - nesiguranță
+  - refuz
+  - întrebare
+  a: 0
+  e: Sure = sigur.
+- id: el2-m2
+  at: expr
+  sec: expr
+  t: mcq
+  q: „Maybe” exprimă…
+  o:
+  - nesiguranță
+  - certitudine
+  - refuz
+  - ordine
+  a: 0
+  e: Maybe = poate.
+- id: el2-m3
+  at: expr
+  sec: expr
+  t: mcq
+  q: Care expresie arată siguranță medie?
+  o:
+  - I think it’s probably …
+  - I’m absolutely sure
+  - definitely
+  - certainly
+  a: 0
+  e: Probably = probabil.
+- id: el2-m4
+  at: text
+  sec: text
+  t: mcq
+  q: Un articol despre un mister are de obicei…
+  o:
+  - 'trei paragrafe: ce s-a întâmplat, explicații, părerea ta'
+  - un singur cuvânt
+  - doar întrebări
+  - doar numere
+  a: 0
+  e: Structură.
+- id: el2-m5
+  at: text
+  sec: text
+  t: mcq
+  q: Paragraful 1 spune de obicei…
+  o:
+  - ce s-a întâmplat
+  - concluzia
+  - părerea ta finală
+  - titlul
+  a: 0
+  e: Introducerea.
+- id: el2-m6
+  at: text
+  sec: text
+  t: mcq
+  q: Paragraful 3 spune de obicei…
+  o:
+  - părerea ta și motivele
+  - doar întrebări
+  - nimic
+  - o listă
+  a: 0
+  e: Concluzia.
+- id: el2-1
+  at: final
+  sec: expr
+  t: match
+  q: Potrivește.
+  pairs:
+  - - I’m sure that …
+    - foarte sigur
+  - - I’m reasonably sure that …
+    - destul de sigur
+  - - I’m not sure, but maybe …
+    - nesigur
+  - - It’s definitely …
+    - sigur
+  e: Siguranță.
+- id: el2-2
+  at: final
+  sec: expr
+  t: mcq
+  q: Care frază exprimă nesiguranță?
+  o:
+  - It might be a prank.
+  - It is definitely a prank.
+  - I’m sure it’s a prank.
+  - It certainly is a prank.
+  a: 0
+  e: Might = poate.
+- id: el2-3
+  at: final
+  sec: expr
+  t: mcq
+  q: „Probably” înseamnă…
+  o:
+  - probabil
+  - sigur
+  - niciodată
+  - doar
+  a: 0
+  e: Probably = probabil.
+- id: el2-4
+  at: final
+  sec: text
+  t: tf
+  q: O părere cu motive e mai convingătoare decât una fără.
+  a: true
+  e: Reasons.
+- id: el2-5
+  at: final
+  sec: text
+  t: tf
+  q: Într-un articol despre un mister dai întotdeauna răspunsul exact.
+  a: false
+  e: Misterele pot rămâne nelămurite.
+- id: el2-6
+  at: final
+  sec: expr
+  t: mcq
+  q: „I’m certain it was a student.” e o exprimare…
+  o:
+  - foarte sigură
+  - nesigură
+  - negativă
+  - de refuz
+  a: 0
+  e: Certain.
+- id: el2-7
+  at: final
+  sec: text
+  t: tf
+  q: Articolul meu are un titlu, trei paragrafe și o părere.
+  a: true
+  e: Structura recomandată.

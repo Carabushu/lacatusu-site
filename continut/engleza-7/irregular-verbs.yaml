@@ -1,0 +1,383 @@
+slug: irregular-verbs
+titlu: 'Irregular verbs: lista celor 79 de verbe din manual'
+eticheta: Limba engleză · Anexă · Irregular verbs
+intrebare: Cum înveți cele 79 de verbe neregulate din manual fără să le memorezi la întâmplare?
+intro: '**Lista verbelor neregulate** din anexa manualului, grupată **pe tipare** (toate la fel, a doua = a treia, prima = a treia, toate diferite), cu **sensul** în română, un laborator în care le auzi atingându-le și un joc de sortare. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 40 de minute
+descriere: 'Verbe neregulate în engleză, clasa a VII-a: lista celor 79 de verbe cu past simple și past participle, grupate pe tipare, cu laborator, joc de sortare și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o listă"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="90" y="70" width="220" height="270" rx="16" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M130 130h140M130 180h140M130 230h140M130 280h90" stroke="#b4530a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Care verb are toate cele trei forme la fel?
+  variante: a) cut · b) go · c) see
+  raspuns: '**a)** *Cut – cut – cut.* Verbele ca *put, hit, hurt, let, set, cost* se comportă la fel.'
+sectiuni:
+- id: regula
+  titlu: Ce sunt verbele neregulate
+  toc: Regula
+  md: |
+    La **past simple** verbele **regulate** primesc **-ed** (*play – played*). Verbele **neregulate** își schimbă forma și trebuie învățate: au **trei forme**:
+
+    1. **forma de bază** (*go*), pentru prezent,
+    2. **past simple** (*went*), pentru trecut: *I went home.*
+    3. **past participle** (*gone*), pentru **present perfect** (*I have gone*) și pasiv.
+
+    Ca să le înveți mai ușor, grupează-le după **tiparul formelor**: toate trei egale, a doua = a treia, prima = a treia sau toate diferite.
+
+    :::rezolvat Exemplu rezolvat: trecut sau participiu?
+    *I have already ___ the letter.* (write)
+    - *Have + already* → **present perfect**.
+    - Aici trebuie **past participle**: *write – wrote – written*.
+    - Răspuns: ***written***
+    :::
+
+    :::randul Rândul tău: completează
+    *She has ___ her keys.* (lose) Scrie participiul.
+    raspuns: lost
+    indiciu: *Lose – lost – lost*.
+    rezolvare: ***lost***: *She has lost her keys.*
+    :::
+
+    [[lab verbe]]
+
+    [[mini]]
+- id: aaa
+  titlu: Toate trei la fel și a doua = a treia
+  toc: Tipar 1
+  md: |
+    **Tipar 1: toate trei forme la fel.** Foarte ușor de reținut.
+
+    | Forma de bază | Past simple | Past participle | Sens |
+    |---|---|---|---|
+    | *cost* | *cost* | *cost* | a costa |
+    | *cut* | *cut* | *cut* | a tăia |
+    | *hit* | *hit* | *hit* | a lovi |
+    | *hurt* | *hurt* | *hurt* | a răni |
+    | *let* | *let* | *let* | a lăsa, a permite |
+    | *put* | *put* | *put* | a pune |
+    | *read* | *read* | *read* | a citi |
+    | *set* | *set* | *set* | a așeza |
+
+    **Atenție la *read***: se scrie la fel, dar se pronunță **/riːd/** în prezent și **/red/** la past simple și participiu.
+
+    **Tipar 2: past simple = past participle** (a doua = a treia). Cel mai mare grup.
+
+    | Forma de bază | Past simple | Past participle | Sens |
+    |---|---|---|---|
+    | *bring* | *brought* | *brought* | a aduce |
+    | *build* | *built* | *built* | a construi |
+    | *buy* | *bought* | *bought* | a cumpăra |
+    | *catch* | *caught* | *caught* | a prinde |
+    | *feel* | *felt* | *felt* | a simți |
+    | *fight* | *fought* | *fought* | a lupta |
+    | *find* | *found* | *found* | a găsi |
+    | *get* | *got* | *got* | a obține, a ajunge |
+    | *hang* | *hung* | *hung* | a agăța |
+    | *have* | *had* | *had* | a avea |
+    | *hear* | *heard* | *heard* | a auzi |
+    | *hold* | *held* | *held* | a ține |
+    | *keep* | *kept* | *kept* | a păstra |
+    | *lead* | *led* | *led* | a conduce |
+    | *leave* | *left* | *left* | a pleca, a lăsa |
+    | *lend* | *lent* | *lent* | a împrumuta (cuiva) |
+    | *light* | *lit* | *lit* | a aprinde |
+    | *lose* | *lost* | *lost* | a pierde |
+    | *make* | *made* | *made* | a face |
+    | *mean* | *meant* | *meant* | a însemna |
+    | *meet* | *met* | *met* | a întâlni |
+    | *pay* | *paid* | *paid* | a plăti |
+    | *say* | *said* | *said* | a spune |
+    | *sell* | *sold* | *sold* | a vinde |
+    | *send* | *sent* | *sent* | a trimite |
+    | *shoot* | *shot* | *shot* | a trage, a împușca |
+    | *sit* | *sat* | *sat* | a sta jos |
+    | *sleep* | *slept* | *slept* | a dormi |
+    | *spend* | *spent* | *spent* | a cheltui, a petrece |
+    | *stand* | *stood* | *stood* | a sta în picioare |
+    | *strike* | *struck* | *struck* | a lovi |
+    | *teach* | *taught* | *taught* | a preda |
+    | *tell* | *told* | *told* | a spune, a povesti |
+    | *think* | *thought* | *thought* | a gândi |
+    | *understand* | *understood* | *understood* | a înțelege |
+    | *win* | *won* | *won* | a câștiga |
+
+    [[mini]]
+- id: abc
+  titlu: Tiparele cu trei forme diferite
+  toc: Tipar 3–4
+  md: |
+    **Tipar 3: prima = a treia** (*come – came – come*):
+
+    | Forma de bază | Past simple | Past participle | Sens |
+    |---|---|---|---|
+    | *become* | *became* | *become* | a deveni |
+    | *come* | *came* | *come* | a veni |
+    | *run* | *ran* | *run* | a alerga |
+
+    **Tipar 4: toate diferite.** Aici ajută repetiția:
+
+    | Forma de bază | Past simple | Past participle | Sens |
+    |---|---|---|---|
+    | *be* | *was / were* | *been* | a fi |
+    | *begin* | *began* | *begun* | a începe |
+    | *break* | *broke* | *broken* | a sparge |
+    | *choose* | *chose* | *chosen* | a alege |
+    | *do* | *did* | *done* | a face |
+    | *draw* | *drew* | *drawn* | a desena |
+    | *drink* | *drank* | *drunk* | a bea |
+    | *drive* | *drove* | *driven* | a conduce |
+    | *eat* | *ate* | *eaten* | a mânca |
+    | *fall* | *fell* | *fallen* | a cădea |
+    | *fly* | *flew* | *flown* | a zbura |
+    | *forget* | *forgot* | *forgotten* | a uita |
+    | *give* | *gave* | *given* | a da |
+    | *go* | *went* | *gone* | a merge |
+    | *grow* | *grew* | *grown* | a crește |
+    | *know* | *knew* | *known* | a ști |
+    | *lie* | *lay* | *lain* | a sta întins |
+    | *ride* | *rode* | *ridden* | a merge (pe bicicletă, cal) |
+    | *ring* | *rang* | *rung* | a suna |
+    | *rise* | *rose* | *risen* | a se ridica |
+    | *see* | *saw* | *seen* | a vedea |
+    | *show* | *showed* | *shown* | a arăta |
+    | *sing* | *sang* | *sung* | a cânta |
+    | *speak* | *spoke* | *spoken* | a vorbi |
+    | *steal* | *stole* | *stolen* | a fura |
+    | *swim* | *swam* | *swum* | a înota |
+    | *take* | *took* | *taken* | a lua |
+    | *throw* | *threw* | *thrown* | a arunca |
+    | *wake* | *woke* | *woken* | a (se) trezi |
+    | *wear* | *wore* | *worn* | a purta |
+    | *write* | *wrote* | *written* | a scrie |
+    | *beat* | *beat* | *beaten* | a bate |
+
+    Observă *beat – beat – beaten* (prima = a doua) și *be – was / were – been*.
+
+    :::sortare Ce tipar are?
+    nota: Atinge un verb, apoi alege cutia.
+    cutii: toate trei la fel | a doua = a treia | prima = a treia | toate diferite
+    - cut – cut – cut | 1
+    - hit – hit – hit | 1
+    - put – put – put | 1
+    - bring – brought – brought | 2
+    - buy – bought – bought | 2
+    - think – thought – thought | 2
+    - become – became – become | 3
+    - come – came – come | 3
+    - run – ran – run | 3
+    - go – went – gone | 4
+    - see – saw – seen | 4
+    - write – wrote – written | 4
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Verb neregulat** = 3 forme: bază, past simple, past participle.'
+- '**Toate trei la fel**: *cut, put, hit, hurt, let, set, cost, read*.'
+- '**A doua = a treia**: *buy – bought – bought, bring, think, make…*'
+- '**Prima = a treia**: *come – came – come, run – ran – run, become*.'
+- '**Toate diferite**: *go – went – gone, see – saw – seen, write – wrote – written*.'
+greseli:
+- - I have went to school.
+  - I have **gone** to school.
+- - Yesterday I seen him.
+  - Yesterday I **saw** him.
+- - She buyed a bike.
+  - She **bought** a bike.
+glosar:
+- - go – went – gone
+  - a merge
+- - see – saw – seen
+  - a vedea
+- - buy – bought – bought
+  - a cumpăra
+- - cut – cut – cut
+  - a tăia
+- - come – came – come
+  - a veni
+- - write – wrote – written
+  - a scrie
+- - past simple
+  - trecut simplu
+- - past participle
+  - participiu trecut
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, anexa „Irregular verbs”. Lista (79 de verbe) e o informație factuală, regrupată și cu sensuri scrise de noi.
+- '[Cambridge Dictionary: Irregular verbs](https://dictionary.cambridge.org/grammar/british-grammar/irregular-verbs): forme verificate.'
+linkuri_subsol:
+- - literature-biography.html
+  - 'Lecția anterioară: Writing: A short biography'
+intrebari:
+- id: eiv-m1
+  at: regula
+  sec: regula
+  t: mcq
+  q: „Past participle” se folosește la…
+  o:
+  - present perfect (have seen)
+  - past simple (I saw)
+  - viitor
+  - imperativ
+  a: 0
+  e: Have + participiu.
+- id: eiv-m2
+  at: regula
+  sec: regula
+  t: mcq
+  q: Care verb are toate cele trei forme la fel?
+  o:
+  - cut
+  - go
+  - see
+  - take
+  a: 0
+  e: Cut – cut – cut.
+- id: eiv-m3
+  at: aaa
+  sec: aaa
+  t: mcq
+  q: Trecutul lui „put” este…
+  o:
+  - put
+  - putted
+  - pat
+  - pot
+  a: 0
+  e: Put – put – put.
+- id: eiv-m4
+  at: aaa
+  sec: aaa
+  t: mcq
+  q: Past simple și participiul lui „buy” sunt…
+  o:
+  - bought, bought
+  - buyed, buyed
+  - bought, boughten
+  - buy, bought
+  a: 0
+  e: Buy – bought – bought.
+- id: eiv-m5
+  at: abc
+  sec: abc
+  t: mcq
+  q: Participiul lui „take” este…
+  o:
+  - taken
+  - took
+  - taked
+  - takes
+  a: 0
+  e: Take – took – taken.
+- id: eiv-m6
+  at: abc
+  sec: abc
+  t: mcq
+  q: Participiul lui „go” este…
+  o:
+  - gone
+  - went
+  - goed
+  - going
+  a: 0
+  e: Go – went – gone.
+- id: eiv-1
+  at: final
+  sec: regula
+  t: match
+  q: Potrivește.
+  pairs:
+  - - buy
+    - bought
+  - - go
+    - went
+  - - see
+    - saw
+  - - write
+    - wrote
+  e: Forme neregulate.
+- id: eiv-2
+  at: final
+  sec: aaa
+  t: mcq
+  q: Care verb are a doua și a treia formă la fel?
+  o:
+  - bring
+  - break
+  - come
+  - drink
+  a: 0
+  e: Bring – brought – brought.
+- id: eiv-3
+  at: final
+  sec: abc
+  t: mcq
+  q: Care verb are prima și a treia formă la fel?
+  o:
+  - run
+  - sing
+  - win
+  - know
+  a: 0
+  e: Run – ran – run.
+- id: eiv-4
+  at: final
+  sec: abc
+  t: mcq
+  q: Past participle al lui „write” este…
+  o:
+  - written
+  - wrote
+  - writed
+  - writing
+  a: 0
+  e: Write – wrote – written.
+- id: eiv-5
+  at: final
+  sec: abc
+  t: mcq
+  q: Past simple al lui „eat” este…
+  o:
+  - ate
+  - eaten
+  - eated
+  - eats
+  a: 0
+  e: Eat – ate – eaten.
+- id: eiv-6
+  at: final
+  sec: regula
+  t: mcq
+  q: 'Past simple: „I ___ him yesterday.” (see)'
+  o:
+  - saw
+  - seen
+  - see
+  - seeing
+  a: 0
+  e: 'Yesterday → past simple: saw.'
+- id: eiv-7
+  at: final
+  sec: regula
+  t: mcq
+  q: 'Present perfect: „I have ___ the film.” (see)'
+  o:
+  - seen
+  - saw
+  - see
+  - sawn
+  a: 0
+  e: 'Have + participiu: seen.'
+- id: eiv-8
+  at: final
+  sec: regula
+  t: tf
+  q: „Read” se pronunță /red/ la trecut.
+  a: true
+  e: Read /riːd/ – read /red/ – read /red/.
+- id: eiv-9
+  at: final
+  sec: regula
+  t: tf
+  q: „Cost” are forme diferite la past simple și participiu.
+  a: false
+  e: Cost – cost – cost.

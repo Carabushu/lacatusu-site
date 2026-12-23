@@ -1,0 +1,266 @@
+slug: literature-how-things-are-done
+titlu: 'Writing: Explaining how things are done'
+eticheta: Limba engleză · Literature · Lecția 4 din 6
+intrebare: Cum explici pas cu pas cum decolează un avion sau cum faci un avion de hârtie?
+intro: '**Literature, writing 2**: *explaining how things are done*. **Cuvinte de secvență** (*first, next, after that, finally*), pașii **decolării unui avion**, o explicație-model scrisă de noi și cum scrii o explicație de **80 de cuvinte**. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Cum explici un procedeu în engleză, clasa a VII-a: cuvinte de secvență, decolarea unui avion, avionul de hârtie și cum scrii o explicație.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un avion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M60 230l270-110-60 150-60-40-40 60-20-70z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M170 240l100-100" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Cu ce cuvânt începi primul pas dintr-o explicație?
+  variante: a) Finally, · b) First, · c) Then,
+  raspuns: '**b)** *First,* = mai întâi. *Finally* se pune la ultimul pas.'
+sectiuni:
+- id: secv
+  titlu: Cuvinte de secvență
+  toc: Secvență
+  md: |
+    Într-o explicație (*how things are done*) spui **pașii** în ordine, cu **cuvinte de secvență**:
+
+    :::cards
+    ***First,*** = mai întâi
+    ***Next, / Then,*** = apoi
+    ***After that,*** = după aceea
+    ***Finally,*** = în final
+    :::
+
+    :::ordine Cum decolează un avion
+    limba: en
+    intrebare: Pune pașii în ordine.
+    - The pilot lines up the plane on the runway. | Se așază pe pistă. | pasul 1
+    - The pilot powers up the engines. | Motoarele pornesc. | pasul 2
+    - The pilot releases the brakes and the plane speeds down the runway. | Avionul prinde viteză. | pasul 3
+    - The pilot lifts the nose of the plane. | Botul se ridică. | pasul 4
+    - The pilot pulls up the wheels. | Trenul de aterizare se ridică. | pasul 5
+    - The pilot turns the plane around in the air. | Avionul virează. | pasul 6
+    :::
+
+    [[lab pasi]]
+
+    [[mini]]
+- id: avion
+  titlu: De ce zboară avionul?
+  toc: Avionul
+  md: |
+    :::test
+    Manualul explică: aripa e curbată sus, aerul de deasupra merge mai repede și are presiune mai mică; de aici apare o forță în sus (**lift**, portanță). La test scrii ce cere manualul.
+    ---
+    Ideea că aerul de deasupra „trebuie să ajungă” în același timp cu cel de dedesubt și de aceea merge mai repede este o **explicație greșită**, cunoscută ca teoria „timpului egal de tranzit”. Aripa creează portanță deviind aerul în jos și prin diferențe de presiune; fizica exactă e mai complicată (NASA o explică pe larg).
+    :::
+
+    :::cards
+    ***airspeed*** = viteza aerului față de aripă
+    ***a runway*** = pistă
+    ***the nose*** = botul avionului
+    ***wheels*** = roți, tren de aterizare
+    ***lift*** = portanță, forță în sus
+    :::
+
+    [[mini]]
+- id: scriere
+  titlu: Explică un lucru pas cu pas
+  toc: Scrie
+  md: |
+    :::box Model: How to make a paper plane (scris de noi)
+    ***First, take a sheet of paper and fold it in half. Next, unfold it and fold the top corners into the middle. After that, fold each side in again to make the wings. Then fold the plane in half along the middle line. Finally, hold it by the middle and throw it gently forward. The plane flies because the air pushes up under its wings.***
+    :::
+
+    :::rezolvat Exemplu rezolvat: pune cuvântul de secvență
+    *___, take a sheet of paper.* (primul pas)
+    - Primul pas începe cu *First*.
+    - Ultimul pas ar începe cu *Finally*.
+    - Răspuns: ***First***
+    :::
+
+    :::randul Rândul tău: completează
+    *___, throw the plane gently.* (ultimul pas) Scrie cuvântul de secvență.
+    raspuns: Finally
+    indiciu: Ultimul pas = în final.
+    rezolvare: ***Finally***: *Finally, throw the plane gently.*
+    :::
+
+    Scrie o explicație de **cam 80 de cuvinte** despre cum se face ceva (cântatul la chitară, un joc pe calculator, un stat în cap). Spune pașii, ordinea și explică dacă e nevoie vreo **teorie** (de ce funcționează).
+
+    [[mini]]
+pe_scurt:
+- '**First, Next / Then, After that, Finally** = ordinea pașilor.'
+- O explicație are **procedură** (ce și în ce ordine) și **teorie** (de ce).
+- '**Decolare**: aliniere → motoare → frâne → bot în sus → tren sus → viraj.'
+- '**Portanța** (*lift*) apare din forma aripii și viteza aerului.'
+- Teoria „timpului egal de tranzit” e **greșită**.
+greseli:
+- - Finally, take a sheet of paper.
+  - '**First**, take a sheet of paper.'
+- - The plane flies because the air must meet behind the wing.
+  - Aripa deviază aerul în jos; **nu** „trebuie să ajungă odată”.
+- - Then, finally, next.
+  - Fiecare cuvânt la pasul lui.
+glosar:
+- - first
+  - mai întâi
+- - next
+  - apoi
+- - finally
+  - în final
+- - runway
+  - pistă
+- - lift
+  - portanță
+- - take off
+  - a decola
+- - fold
+  - a împătura
+- - wing
+  - aripă
+surse:
+- 'Manualul de limba engleză pentru clasa a VII-a, „Literature”, Writing: Explaining how things are done. Modelul este scris de noi.'
+- '[NASA Glenn: Incorrect Lift Theory #1 (Equal Transit)](https://www.grc.nasa.gov/www/k-12/airplane/wrong1.html): explicația cu „timp egal de tranzit” este greșită.'
+linkuri_subsol:
+- - literature-the-notebook.html
+  - 'Lecția anterioară: a magic notebook'
+- - literature-river-expedition.html
+  - 'Lecția următoare: Reading: a river expedition'
+intrebari:
+- id: el4-m1
+  at: secv
+  sec: secv
+  t: mcq
+  q: „First” și „finally” sunt…
+  o:
+  - cuvinte de secvență
+  - verbe
+  - substantive
+  - numere
+  a: 0
+  e: Sequence words.
+- id: el4-m2
+  at: secv
+  sec: secv
+  t: mcq
+  q: Care cuvânt vine ultimul într-o explicație?
+  o:
+  - finally
+  - first
+  - next
+  - after that
+  a: 0
+  e: Finally = în final.
+- id: el4-m3
+  at: secv
+  sec: secv
+  t: mcq
+  q: „Then” înseamnă…
+  o:
+  - apoi
+  - înainte
+  - niciodată
+  - acum
+  a: 0
+  e: Then = apoi.
+- id: el4-m4
+  at: avion
+  sec: avion
+  t: mcq
+  q: Înainte să decoleze, pilotul…
+  o:
+  - aliniază avionul pe pistă
+  - trage trenul de aterizare
+  - virează
+  - ia o pauză
+  a: 0
+  e: Line up first.
+- id: el4-m5
+  at: avion
+  sec: avion
+  t: mcq
+  q: „Lift” înseamnă forța care…
+  o:
+  - împinge avionul în sus
+  - trage avionul în jos
+  - împinge avionul înapoi
+  - oprește motorul
+  a: 0
+  e: Portanța.
+- id: el4-m6
+  at: avion
+  sec: avion
+  t: mcq
+  q: „The runway” este…
+  o:
+  - pista
+  - hangarul
+  - aripa
+  - cabina
+  a: 0
+  e: Runway = pistă.
+- id: el4-1
+  at: final
+  sec: avion
+  t: match
+  q: Pune în ordine primele trei etape.
+  pairs:
+  - - '1'
+    - lines up on the runway
+  - - '2'
+    - powers up the engines
+  - - '3'
+    - releases the brakes
+  e: Decolare.
+- id: el4-2
+  at: final
+  sec: avion
+  t: mcq
+  q: Pilotul ridică botul avionului…
+  o:
+  - după ce are viteza potrivită
+  - înainte să pornească motorul
+  - când aterizează
+  - niciodată
+  a: 0
+  e: Lifts the nose at the right speed.
+- id: el4-3
+  at: final
+  sec: avion
+  t: mcq
+  q: Portanța depinde de…
+  o:
+  - forma aripii și viteza aerului
+  - culoarea avionului
+  - numărul pasagerilor
+  - ora zilei
+  a: 0
+  e: Wing shape and airspeed.
+- id: el4-4
+  at: final
+  sec: secv
+  t: mcq
+  q: Care e o explicație pas cu pas bună?
+  o:
+  - First, fold the paper. Next, fold the wings. Finally, throw it.
+  - Throw it. Fold it. Paper.
+  - Paper plane.
+  - Fold the first.
+  a: 0
+  e: Cuvinte de secvență.
+- id: el4-5
+  at: final
+  sec: secv
+  t: tf
+  q: Într-o explicație folosești cuvinte de secvență.
+  a: true
+  e: First, next, then, finally.
+- id: el4-6
+  at: final
+  sec: avion
+  t: tf
+  q: Explicația că aerul de deasupra aripii „trebuie să ajungă” odată cu cel de dedesubt e greșită.
+  a: true
+  e: Teoria timpului egal de tranzit e greșită.
+- id: el4-7
+  at: final
+  sec: secv
+  t: tf
+  q: O explicație are doar teorii, fără pași.
+  a: false
+  e: Pași + teorie.

@@ -312,14 +312,14 @@ def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
 
 def subject_page(M, lessons, tests=None, mdir_name=''):
     rows, tests, lucru = '', tests or {}, []
-    for n, u in enumerate(M['unitati'], 1):
+    for n, u in sorted(enumerate(M['unitati'], 1), key=lambda x: not x[1].get('sus')):  # `sus: true` = unitate afișată prima (ex. Welcome)
         ls = [lessons[s] for s in u.get('lectii', []) if s in lessons]
         if not ls:
             lucru.append(n); continue
         items = ''.join(f'<li data-slug="{L["slug"]}"><a href="{L["slug"]}.html"><b>{esc(L["titlu"])}</b></a><br><span style="color:var(--mute)">{esc(L["intrebare"])}</span></li>' for L in ls)
         if n in tests:
             items += f'<li class="tl" data-test="{esc(mdir_name)}-u{n}"><a href="teste-u{n}.html"><b>Teste recapitulative</b></a><br><span style="color:var(--mute)"><span class="tn"></span>{tests[n]} teste a câte 10 întrebări, cu notă, ca la sfârșitul unității</span></li>'
-        rows += f'<div class="unit" data-u="{n}"><p class="un">Unitatea {n}</p><h2>{esc(u["titlu"])}</h2><div class="u-prg"></div><ul>{items}</ul></div>'
+        rows += f'<div class="unit" data-u="{n}"><p class="un">{esc(u.get('eticheta') or f'Unitatea {n}')}</p><h2>{esc(u["titlu"])}</h2><div class="u-prg"></div><ul>{items}</ul></div>'
     if lucru:  # unitățile fără lecții se strâng pe un singur rând, la final
         nr = ', '.join(str(n) for n in lucru)
         rows += f'<p class="lucru">În lucru: {"unitatea" if len(lucru) == 1 else "unitățile"} {nr}.</p>'
@@ -498,14 +498,14 @@ def main():
             alltests.append({'title': f'{M["nume"]} {M["clasa"]}, unitatea {T["unitate"]}: {M["unitati"][T["unitate"] - 1]["titlu"]}', 'url': f'{mdir.name}/{f.stem}.html', 'n': n})
             print('teste:', out.relative_to(ROOT), f'({n} teste, {len(T["intrebari"])} întrebări în bancă)')
         unit_of = {s: i for i, u in enumerate(M['unitati'], 1) for s in u.get('lectii', [])}
-        order = [s for u in M['unitati'] for s in u.get('lectii', []) if s in lessons]  # ordinea din manual, pentru „Lecția următoare”
+        order = [s for u in sorted(M['unitati'], key=lambda x: not x.get('sus')) for s in u.get('lectii', []) if s in lessons]  # ordinea din manual, pentru „Lecția următoare”
         for slug, L in lessons.items():
             u = unit_of.get(slug)
             link = (f'teste-u{u}.html', f'{tests[u]} teste pentru unitatea {u}') if u in tests else None
             i = order.index(slug) if slug in order else -1
             if 0 <= i < len(order) - 1:
                 n = order[i + 1]
-                nxt = (f'{n}.html', lessons[n]['titlu'], 'Lecția următoare' if unit_of[n] == u else f'Lecția următoare · unitatea {unit_of[n]}')
+                nxt = (f'{n}.html', lessons[n]['titlu'], 'Lecția următoare' if unit_of[n] == u else f'Lecția următoare · ' + (M['unitati'][unit_of[n] - 1].get('eticheta') or f'unitatea {unit_of[n]}').lower())
             else:
                 nxt = ('index.html', f'Toate lecțiile de {M["nume"].lower()}', 'Ai ajuns la ultima lecție gata' if i >= 0 else 'Înapoi la cuprins')
             out = OUT / mdir.name / f'{slug}.html'

@@ -1,0 +1,274 @@
+slug: festival-childrens-day
+titlu: 'Reading: Around the World on Children’s Day'
+eticheta: Limba engleză · Festivals · Lecția 5 din 6
+intrebare: În ce țară se zboară pești de pânză de Ziua Copilului?
+intro: '**Festivals, textul 3**: *Around the World on Children’s Day*. Cum sărbătoresc copiii în Turcia, Mexic, Japonia, India, Vanuatu, China și România, plus **UNICEF** și **vocabularul** textului. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Children’s Day în engleză, clasa a VII-a: Ziua Copilului în lume (Japonia, India, Turcia, Mexic, România), UNICEF, vocabular și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 70l35 75 82 10-60 57 16 82-73-41-73 41 16-82-60-57 82-10z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: Ce zi sărbătorește Ziua Copilului în România?
+  variante: a) 1 iunie · b) 20 noiembrie · c) 5 mai
+  raspuns: '**a)** În România e **1 iunie**. 20 noiembrie este Ziua Universală a Copilului (ONU).'
+sectiuni:
+- id: lume
+  titlu: Ziua Copilului în lume
+  toc: Lume
+  md: |
+    Prima **Ziua Universală a Copilului** a fost în **1954**, în organizarea ONU, pentru a sărbători și proteja copiii din toată lumea. Dar azi multe țări au **propria lor zi**:
+
+    :::cards
+    ***Bulgaria / Romania / China – 1 June*** = zi cu cadouri, excursii, activități la școală
+    ***Turkey – 23 April*** = sărbătoare națională; copii din alte țări sunt găzduiți de familii turcești
+    ***Mexico – 30 April*** = *Día del Niño*, jocuri, mâncare adusă la școală și împărțită
+    ***Japan – 5 May*** = *Kodomo no Hi*, mâneci de vânt în formă de crap (*koinobori*)
+    ***Vanuatu – 24 July*** = dimineața la școală, apoi timp cu părinții
+    ***India – 14 November*** = ziua lui Nehru, care iubea copiii; elevii pregătesc sărbătoarea
+    :::
+
+    :::ro În România
+    La noi, **1 iunie** este Ziua Copilului. Potrivit Legii 220/2016, este zi liberă din 2017.
+    :::
+
+    [[lab copii]]
+
+    [[mini]]
+- id: tari
+  titlu: Citește și răspunde
+  toc: Întrebări
+  md: |
+    :::sortare În ce țară se întâmplă?
+    nota: Alege țara potrivită.
+    cutii: Turkey | Japan | India
+    - children from other countries stay with local families | 1 | 23 aprilie.
+    - carp-shaped wind socks fly | 2 | 5 mai.
+    - the day is also a famous leader’s birthday | 3 | Nehru, 14 noiembrie.
+    :::
+
+    :::rezolvat Exemplu rezolvat: în ce țară?
+    În care țară are copiii o zi care e și ziua de naștere a unui om celebru?
+    - Ziua de naștere a lui Nehru: 14 noiembrie.
+    - Țara lui Nehru: India.
+    - Răspuns: ***India***
+    :::
+
+    :::randul Rândul tău: completează
+    *Children’s Day in Japan is on 5 ___.* Scrie luna în engleză.
+    raspuns: May
+    indiciu: Kodomo no Hi, la începutul lui mai.
+    rezolvare: ***May***: *5 May*.
+    :::
+
+    [[mini]]
+- id: cuvinte
+  titlu: Vocabular și discuție
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***organisation*** = organizație
+    ***camping*** = vacanță în cort
+    ***national*** = care ține de o țară
+    ***share*** = a împărți, a avea în comun
+    ***international*** = care ține de mai multe țări
+    ***protect*** = a proteja
+    :::
+
+    :::box Discutați în grup
+    Cum ar arăta Ziua Copilului perfectă? Toți primesc un cadou? Școala e închisă o zi? Spuneți-vă ideile în engleză: ***I’d like ... / It would be great if ...***
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Ziua Universală a Copilului** (ONU): 20 noiembrie; **România**: 1 iunie.'
+- '**Japonia**: 5 mai (crapi de vânt); **India**: 14 noiembrie (Nehru); **Turcia**: 23 aprilie; **Mexic**: 30 aprilie.'
+- '**UNICEF** = organizația care apără drepturile copiilor (1946).'
+- '**organisation, camping, national, share, international, protect**.'
+- Răspunde la „În ce țară…?” **din text**, nu din memorie.
+greseli:
+- - Children’s Day is on 20 November everywhere.
+  - Multe țări au **propria zi** (1 iunie, 5 mai…)
+- - UNICEF was created in 1954.
+  - 'UNICEF: **decembrie 1946**; ziua ONU din **1954**.'
+- - People smash plates for Children’s Day in Japan.
+  - În Japonia se zboară **koinobori** (mâneci de vânt).
+glosar:
+- - organisation
+  - organizație
+- - camping
+  - vacanță în cort
+- - national
+  - național
+- - share
+  - a împărți
+- - international
+  - internațional
+- - protect
+  - a proteja
+- - Children’s Day
+  - Ziua Copilului
+- - UNICEF
+  - fondul ONU pentru copii
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, „Festivals”, Around the World on Children’s Day. Textul este rescris de noi.
+- '[Wikipedia: Children’s Day](https://en.wikipedia.org/wiki/Children%27s_Day): 20 noiembrie, 1 iunie (România, Legea 220/2016), Japonia 5 mai, India 14 noiembrie, Turcia 23 aprilie, Mexic 30 aprilie, Vanuatu 24 iulie.'
+linkuri_subsol:
+- - mothers-day-interview.html
+  - 'Lecția anterioară: Writing: An interview'
+- - invitation-childrens-day.html
+  - 'Lecția următoare: Writing: An invitation'
+intrebari:
+- id: ef5-m1
+  at: lume
+  sec: lume
+  t: mcq
+  q: Ziua Internațională a Copilului (ONU) se sărbătorește pe…
+  o:
+  - 20 noiembrie
+  - 1 iunie
+  - 5 mai
+  - 23 aprilie
+  a: 0
+  e: 'Universal Children’s Day: 20 noiembrie.'
+- id: ef5-m2
+  at: lume
+  sec: lume
+  t: mcq
+  q: În România, Ziua Copilului este…
+  o:
+  - 1 iunie
+  - 20 noiembrie
+  - 5 mai
+  - 14 noiembrie
+  a: 0
+  e: 1 iunie.
+- id: ef5-m3
+  at: tari
+  sec: tari
+  t: mcq
+  q: În Japonia, la 5 mai, copiii…
+  o:
+  - zboară mâneci de vânt în formă de crap
+  - mănâncă struguri
+  - sparg farfurii
+  - merg la școală
+  a: 0
+  e: Koinobori, mânecile de vânt în formă de crap.
+- id: ef5-m4
+  at: tari
+  sec: tari
+  t: mcq
+  q: În India, Ziua Copilului este în ziua de naștere a lui…
+  o:
+  - Jawaharlal Nehru
+  - Gandhi
+  - Buddha
+  - Tagore
+  a: 0
+  e: '14 noiembrie: Nehru.'
+- id: ef5-m5
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „Camping” înseamnă…
+  o:
+  - a petrece o vacanță într-un cort
+  - a gătit
+  - a alerga
+  - a picta
+  a: 0
+  e: Camp = tabără.
+- id: ef5-m6
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „Worldwide” sau „international” înseamnă…
+  o:
+  - între două sau mai multe țări
+  - într-o singură casă
+  - foarte mic
+  - foarte vechi
+  a: 0
+  e: International.
+- id: ef5-1
+  at: final
+  sec: tari
+  t: match
+  q: Potrivește țara cu data.
+  pairs:
+  - - Turkey
+    - 23 April
+  - - Mexico
+    - 30 April
+  - - Japan
+    - 5 May
+  - - Vanuatu
+    - 24 July
+  e: Date.
+- id: ef5-2
+  at: final
+  sec: lume
+  t: mcq
+  q: UNICEF a fost creat în…
+  o:
+  - decembrie 1946
+  - 1 iunie 1990
+  - 20 noiembrie 1954
+  - 1 ianuarie 2000
+  a: 0
+  e: 'UNICEF: 1946.'
+- id: ef5-3
+  at: final
+  sec: lume
+  t: mcq
+  q: UNICEF este organizația care…
+  o:
+  - apără drepturile copiilor
+  - vinde jucării
+  - organizează meciuri
+  - face filme
+  a: 0
+  e: UNICEF = fondul ONU pentru copii.
+- id: ef5-4
+  at: final
+  sec: tari
+  t: mcq
+  q: În Turcia, copiii din alte țări sunt invitați…
+  o:
+  - să stea la familii turcești
+  - să cânte la TV
+  - să învețe turcă într-o zi
+  - să cumpere cadouri
+  a: 0
+  e: Tradiție a zilei de 23 aprilie.
+- id: ef5-5
+  at: final
+  sec: cuvinte
+  t: mcq
+  q: „To share” înseamnă…
+  o:
+  - a împărți cu alții
+  - a ascunde
+  - a arunca
+  - a număra
+  a: 0
+  e: Mexicanii aduc mâncare de împărțit la școală.
+- id: ef5-6
+  at: final
+  sec: cuvinte
+  t: mcq
+  q: „An organisation” este…
+  o:
+  - un grup de oameni cu un scop
+  - o carte
+  - o petrecere
+  - un joc
+  a: 0
+  e: UNICEF este o organizație.
+- id: ef5-7
+  at: final
+  sec: azi
+  t: tf
+  q: 1 iunie este Ziua Copilului în multe foste țări comuniste, nu doar în România.
+  a: true
+  e: De exemplu și în China, Polonia, Rusia.

@@ -1,0 +1,293 @@
+slug: welcome-eating-and-drinking
+titlu: 'C Eating and drinking: buying and talking about food'
+eticheta: Limba engleză · Welcome · Lecția 3 din 5
+intrebare: Cum ceri ce vrei la magazin și când spui some, când any?
+intro: '**Welcome, partea C**: *buying and talking about food* (un dialog la piață), *some / any* și cuvinte despre mâncare. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Welcome C în engleză, clasa a VII-a: cumpărături, mâncare, some și any, How much is that?, restul, cu dialog și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un coș de cumpărături"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M70 110h50l35 130h150l30-100H130" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/><circle cx="175" cy="285" r="20" fill="#b4530a"/><circle cx="280" cy="285" r="20" fill="#b4530a"/><rect x="170" y="150" width="40" height="55" rx="8" fill="#f0a05a"/><rect x="230" y="165" width="50" height="40" rx="8" fill="#f0a05a"/></svg>
+ghiceste:
+  intrebare: „There aren’t ___ mushrooms.” Ce cuvânt lipsește?
+  variante: a) some · b) any · c) a
+  raspuns: '**b)** În propoziții negative se folosește **any**: *There aren’t any mushrooms.*'
+sectiuni:
+- id: cuvinte
+  titlu: Ce cumperi
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***onions*** = ceapă
+    ***mushrooms*** = ciuperci
+    ***tomatoes*** = roșii
+    ***olives*** = măsline
+    ***peppers*** = ardei
+    ***carrots*** = morcovi
+    ***pineapple*** = ananas
+    ***chicken*** = pui
+    ***cheese*** = brânză
+    ***yoghurt*** = iaurt
+    ***a kilo of …*** = un kilogram de…
+    ***half a kilo of …*** = jumătate de kilogram de…
+    :::
+
+    Pe o pizza vezi *always* (întotdeauna) brânză, *sometimes* (uneori) ciuperci, *never* (niciodată) iaurt.
+
+    [[lab mancare]]
+
+    [[mini]]
+- id: somany
+  titlu: Some și any
+  toc: Some / any
+  md: |
+    :::cards
+    ***There’s some yoghurt in the fridge.*** = afirmativ: **some**
+    ***There aren’t any mushrooms on the pizza.*** = negativ: **any**
+    ***Are there any potatoes?*** = întrebare: **any**
+    ***I’d like some coffee, please.*** = cerere politicoasă: **some**
+    ***I don’t want any coffee.*** = negativ: **any**
+    :::
+
+    **Some** se folosește în propoziții **afirmative**, **any** în propoziții **negative** și în **întrebări**. La *cereri* și *oferte* se folosește tot **some**. Merg atât cu substantive numărabile la plural (*some mushrooms*), cât și cu cele nenumărabile (*some coffee*).
+
+    :::rezolvat Exemplu rezolvat: some sau any?
+    *There aren’t ___ potatoes today.*
+    - Propoziția e **negativă**.
+    - La negativ folosim **any**.
+    - Răspuns: ***any***
+    :::
+
+    :::randul Rândul tău: completează
+    *Can I have ___ water, please?* Scrie un singur cuvânt: some sau any.
+    raspuns: some
+    indiciu: E o cerere politicoasă, nu o negație.
+    rezolvare: ***some***: *Can I have some water, please?*
+    :::
+
+    [[mini]]
+- id: magazin
+  titlu: La magazin
+  toc: La magazin
+  md: |
+    Un dialog scris de noi, cu aceleași replici utile:
+
+    :::box La piață
+    ***ASSISTANT: Good morning, can I help you? CUSTOMER: Yes, please. I’d like a kilo of apples. ASSISTANT: OK. Anything else? CUSTOMER: Some carrots, please. Half a kilo. ASSISTANT: Here you are. That’s £3.60, please. CUSTOMER: Here’s £5. ASSISTANT: And £1.40 change. Thanks!***
+    :::
+
+    :::cards
+    ***Can I help you?*** = Vă pot ajuta?
+    ***I’d like …*** = Aș dori…
+    ***Anything else?*** = Altceva?
+    ***How much is that?*** = Cât costă?
+    ***Here you are.*** = Poftiți.
+    ***change*** = rest (bani)
+    :::
+
+    :::rezolvat Exemplu rezolvat: restul
+    Plătești cu £5 un total de £3.60. Cât e restul?
+    - Restul = suma dată − total.
+    - 5,00 − 3,60 = 1,40.
+    - Răspuns: ***£1.40 change***.
+    :::
+
+    :::randul Rândul tău: calculează restul
+    Plătești cu £10 un total de £7.25. Câte lire primești rest? Scrie numărul.
+    raspuns: 2,75 | lire
+    indiciu: 10,00 − 7,25.
+    rezolvare: 10 − 7,25 = ***2,75***: *£2.75 change*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**some** = afirmativ, cereri și oferte; **any** = negativ și întrebări.'
+- '**a kilo of / half a kilo of** = un kilogram / jumătate de kilogram.'
+- 'Replici: **Can I help you? / I’d like… / Anything else? / How much is that?**'
+- '**change** = restul banilor.'
+- '**Substantive nenumărabile** (yoghurt, coffee) nu au plural: *some yoghurt*.'
+greseli:
+- - I haven’t some potatoes.
+  - I haven’t **any** potatoes.
+- - Are there some olives?
+  - Are there **any** olives?
+- - How many is that?
+  - How **much** is that?
+glosar:
+- - some / any
+  - câțiva, niște / niciun
+- - onions
+  - ceapă
+- - mushrooms
+  - ciuperci
+- - olives
+  - măsline
+- - Anything else?
+  - Altceva?
+- - change
+  - rest (bani)
+- - half a kilo of
+  - jumătate de kilogram de
+- - How much is that?
+  - Cât costă?
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, „Welcome”, partea C. Dialogul și exemplele sunt scrise de noi.
+linkuri_subsol:
+- - welcome-experiences.html
+  - 'Lecția anterioară: B Experiences'
+- - welcome-past-events.html
+  - 'Lecția următoare: D Past events'
+intrebari:
+- id: ewc-m1
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „A kilo of onions” înseamnă…
+  o:
+  - un kilogram de ceapă
+  - o bucată de ceapă
+  - o jumătate de ceapă
+  - ceapă verde
+  a: 0
+  e: Kilo = kilogram.
+- id: ewc-m2
+  at: cuvinte
+  sec: cuvinte
+  t: mcq
+  q: „Olives” înseamnă…
+  o:
+  - măsline
+  - ciuperci
+  - roșii
+  - ardei
+  a: 0
+  e: Olives = măsline.
+- id: ewc-m3
+  at: somany
+  sec: somany
+  t: mcq
+  q: Care propoziție e corectă?
+  o:
+  - There aren’t any mushrooms.
+  - There aren’t some mushrooms.
+  - There isn’t any mushrooms.
+  - There not any mushrooms.
+  a: 0
+  e: 'În negativ: any.'
+- id: ewc-m4
+  at: somany
+  sec: somany
+  t: mcq
+  q: „I’d like ___ coffee, please.” (cerere politicoasă)
+  o:
+  - some
+  - any
+  - a few
+  - many
+  a: 0
+  e: 'La cereri și oferte: some.'
+- id: ewc-m5
+  at: magazin
+  sec: magazin
+  t: mcq
+  q: „Anything else?” întreabă…
+  o:
+  - dacă mai vrei ceva
+  - dacă ai bani
+  - dacă mergi acasă
+  - cât costă
+  a: 0
+  e: Anything else? = Altceva?
+- id: ewc-m6
+  at: magazin
+  sec: magazin
+  t: mcq
+  q: „Here’s your change” înseamnă…
+  o:
+  - Iată restul
+  - Iată factura
+  - Iată punga
+  - Iată meniul
+  a: 0
+  e: Change = rest (bani).
+- id: ewc-1
+  at: final
+  sec: cuvinte
+  t: match
+  q: Potrivește.
+  pairs:
+  - - onions
+    - ceapă
+  - - tomatoes
+    - roșii
+  - - mushrooms
+    - ciuperci
+  - - pineapple
+    - ananas
+  e: Mâncare.
+- id: ewc-2
+  at: final
+  sec: somany
+  t: mcq
+  q: „Are there ___ tomatoes?”
+  o:
+  - any
+  - some
+  - a
+  - an
+  a: 0
+  e: 'Întrebare: any.'
+- id: ewc-3
+  at: final
+  sec: somany
+  t: mcq
+  q: „There’s ___ yoghurt in the fridge.” (afirmativ)
+  o:
+  - some
+  - any
+  - many
+  - a few
+  a: 0
+  e: 'Afirmativ: some.'
+- id: ewc-4
+  at: final
+  sec: somany
+  t: mcq
+  q: „Is there ___ milk in the fridge?”
+  o:
+  - any
+  - a
+  - an
+  - many
+  a: 0
+  e: 'Întrebare + substantiv nenumărabil: any.'
+- id: ewc-5
+  at: final
+  sec: magazin
+  t: mcq
+  q: Cum întrebi „Cât costă?”
+  o:
+  - How much is that?
+  - How many is that?
+  - What is that cost?
+  - How long is that?
+  a: 0
+  e: How much = cât (nenumărabil / preț).
+- id: ewc-6
+  at: final
+  sec: magazin
+  t: mcq
+  q: Care replică o spune vânzătorul?
+  o:
+  - Here are your tomatoes.
+  - Can I have some olives?
+  - I’d like a kilo of onions.
+  - How much is that?
+  a: 0
+  e: Vânzătorul dă marfa.
+- id: ewc-7
+  at: final
+  sec: cuvinte
+  t: tf
+  q: „Half a kilo” înseamnă 500 g.
+  a: true
+  e: Jumătate de kilogram = 500 g.

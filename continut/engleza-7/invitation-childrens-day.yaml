@@ -1,0 +1,252 @@
+slug: invitation-childrens-day
+titlu: 'Writing: An invitation'
+eticheta: Limba engleză · Festivals · Lecția 6 din 6
+intrebare: Cum inviți un prieten, cum accepți și cum refuzi politicos?
+intro: '**Festivals, writing 3**: *an invitation (2)*. Cum **inviți**, **accepți**, **refuzi** și **ceri ceva** într-un email, ce informații pui într-o invitație și cum scrii una de **50 de cuvinte**. Atinge cuvintele în italic ca să le auzi.'
+durata: cam 35 de minute
+descriere: 'Cum scrii o invitație în engleză, clasa a VII-a: invitație, acceptare, refuz, cerere, informații necesare, model și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="80" width="200" height="130" rx="22" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 210l-10 50 50-40" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><rect x="170" y="190" width="170" height="110" rx="22" fill="#b4530a"/><path d="M100 130h120M100 165h80" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: „I’d love to come, but I can’t.” Ce faci cu ea?
+  variante: a) Refuzi politicos. · b) Inviți pe cineva. · c) Ceri ceva.
+  raspuns: '**a)** E un **refuz politicos**: mulțumești și spui că nu poți.'
+sectiuni:
+- id: fraze
+  titlu: Invitații, acceptări, refuzuri
+  toc: Fraze
+  md: |
+    :::cards
+    ***Would you like to come to my party?*** = invitație (*Can you come to my party?*)
+    ***I’d love to come.*** = acceptare (*I’d be very happy to accept your invitation.*)
+    ***I’m sorry, I can’t come.*** = refuz (*I’d love to come, but I can’t.*)
+    ***Make a playlist, please.*** = cerere (*Can you make a playlist?*)
+    ***Don’t tell Dana.*** = poruncă / interdicție (*I don’t want Dana to know.*)
+    :::
+
+    :::sortare Ce funcție are?
+    nota: Citește sensul replicii.
+    cutii: invitație | acceptare | refuz | cerere
+    - Would you like to come to my house? | 1
+    - I’d love to come. | 2
+    - I’m sorry, I can’t come. | 3
+    - Can you bring a game? | 4
+    :::
+
+    [[lab invitatie]]
+
+    [[mini]]
+- id: continut
+  titlu: Invitația ta
+  toc: Invitație
+  md: |
+    :::box Invitație (scrisă de noi)
+    ***Hi Mara, would you like to come to my house on Saturday at 5 pm to celebrate Children’s Day? My address is 4 Maple Street. Please bring a board game. It’s a surprise for my brother, so please don’t tell him! Hope you can come. Let me know soon. Tom***
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce lipsește?
+    *Would you like to come to my party?* ce informații importante lipsesc din invitație?
+    - Lipsesc **ziua și ora** (când).
+    - Lipsește **adresa** (unde).
+    - Răspuns: ***when and where***
+    :::
+
+    :::randul Rândul tău: completează
+    *Would you like to ___ to my party?* (a veni) Scrie un singur cuvânt.
+    raspuns: come
+    indiciu: *Would you like to + verb.*
+    rezolvare: ***come***: *Would you like to come to my party?*
+    :::
+
+    [[mini]]
+- id: plan
+  titlu: Scrie o invitație
+  toc: Scrie
+  md: |
+    Scrie o invitație de cam **50 de cuvinte** unui prieten (o petrecere de Ziua Copilului, un film nou, un joc nou). Include **adresa, ziua, ora, motivul** și o **cerere sau instrucțiune specială**.
+
+    :::box Check-list
+    ✔ Ziua și ora. ✔ Adresa. ✔ Motivul. ✔ O cerere (*Please bring…*) sau o instrucțiune (*Don’t tell…*). ✔ Finalul: *Let me know soon.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Would you like to come…?** = invitație.'
+- '**I’d love to come.** = acceptare; **I’m sorry, I can’t.** = refuz.'
+- '**Can you…? / Please…** = cerere; **Don’t…** = interdicție.'
+- Invitația spune **ce, când, unde, de ce** și poate avea o cerere.
+- '**Let me know soon.** = Anunță-mă curând.'
+greseli:
+- - I’d love to come, but I not can.
+  - I’d love to come, but I **can’t**.
+- - Don’t to tell Dana.
+  - Don’t **tell** Dana.
+- - Would you like come?
+  - Would you like **to** come?
+glosar:
+- - invitation
+  - invitație
+- - accept
+  - a accepta
+- - refuse
+  - a refuza
+- - request
+  - cerere
+- - playlist
+  - listă de melodii
+- - surprise
+  - surpriză
+- - I’d love to
+  - aș vrea cu plăcere să
+- - Let me know soon.
+  - Anunță-mă curând.
+surse:
+- 'Manualul de limba engleză pentru clasa a VII-a, „Festivals”, Writing: An invitation (2). Invitația-model este scrisă de noi.'
+linkuri_subsol:
+- - festival-childrens-day.html
+  - 'Lecția anterioară: Around the World on Children’s Day'
+intrebari:
+- id: ef6-m1
+  at: fraze
+  sec: fraze
+  t: mcq
+  q: „Would you like to come to my party?” este…
+  o:
+  - o invitație
+  - un refuz
+  - o poruncă
+  - o scuză
+  a: 0
+  e: Invitation.
+- id: ef6-m2
+  at: fraze
+  sec: fraze
+  t: mcq
+  q: „I’d love to come.” înseamnă…
+  o:
+  - aș veni cu plăcere
+  - nu pot veni
+  - vino aici
+  - am venit
+  a: 0
+  e: Acceptare.
+- id: ef6-m3
+  at: fraze
+  sec: fraze
+  t: mcq
+  q: „I’m sorry, I can’t come.” este…
+  o:
+  - un refuz politicos
+  - o invitație
+  - o ofertă
+  - o întrebare
+  a: 0
+  e: Refusal.
+- id: ef6-m4
+  at: continut
+  sec: continut
+  t: mcq
+  q: Ce informații pui într-o invitație?
+  o:
+  - ziua, ora, adresa, motivul
+  - cântărețul preferat
+  - numărul de frați
+  - media școlară
+  a: 0
+  e: Ce, când, unde.
+- id: ef6-m5
+  at: continut
+  sec: continut
+  t: mcq
+  q: „Make a playlist, please.” este…
+  o:
+  - o cerere
+  - un refuz
+  - o întrebare
+  - o urare
+  a: 0
+  e: Request.
+- id: ef6-m6
+  at: continut
+  sec: continut
+  t: mcq
+  q: „Don’t tell Dana.” înseamnă…
+  o:
+  - nu-i spune lui Dana
+  - spune-i lui Dana
+  - du-te la Dana
+  - sună-o pe Dana
+  a: 0
+  e: Don’t + verb = interdicție.
+- id: ef6-1
+  at: final
+  sec: fraze
+  t: match
+  q: Potrivește.
+  pairs:
+  - - Would you like to come?
+    - invitație
+  - - I’d love to come.
+    - acceptare
+  - - I’m sorry, I can’t.
+    - refuz
+  - - Can you bring a game?
+    - cerere
+  e: Funcții.
+- id: ef6-2
+  at: final
+  sec: fraze
+  t: mcq
+  q: Care propoziție are același sens cu „Can you come to my party?”
+  o:
+  - Would you like to come to my party?
+  - I’d love to come.
+  - I’m sorry, I can’t come.
+  - Don’t come.
+  a: 0
+  e: Ambele invită.
+- id: ef6-3
+  at: final
+  sec: fraze
+  t: mcq
+  q: „I’d love to come, but I can’t.” este…
+  o:
+  - o refuzare politicoasă
+  - o poruncă
+  - o urare
+  - o descriere
+  a: 0
+  e: Politicos.
+- id: ef6-4
+  at: final
+  sec: continut
+  t: mcq
+  q: Ce nu trebuie să lipsească dintr-o invitație?
+  o:
+  - adresa
+  - culoarea preferată
+  - media
+  - numele profesorului
+  a: 0
+  e: Adresa și ora.
+- id: ef6-5
+  at: final
+  sec: continut
+  t: tf
+  q: După „Don’t” verbul e la forma de bază.
+  a: true
+  e: Don’t tell.
+- id: ef6-6
+  at: final
+  sec: continut
+  t: tf
+  q: 'Invitația poate conține o cerere specială (ex.: adu un joc).'
+  a: true
+  e: PS-uri și cereri.
+- id: ef6-7
+  at: final
+  sec: continut
+  t: tf
+  q: O invitație de 50 de cuvinte e prea lungă pentru manual.
+  a: false
+  e: Manualul cere 50 de cuvinte.
