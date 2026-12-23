@@ -1,0 +1,103 @@
+slug: fete-de-noel
+titlu: "La fête de Noël"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 4 din 10"
+intrebare: "Cine trage sania lui Moș Crăciun și ce se mănâncă la „réveillon” în Franța?"
+intro: "Rubrica *Je découvre les mots* (2): **Crăciunul** (*Noël*): personaje și obiecte (*le Père Noël, les rennes, le traîneau, le sapin, la crèche, le calendrier de l'Avent*) și **meniul de réveillon**."
+durata: cam 20 de minute
+descriere: "Crăciunul în franceză, clasa a VII-a: le Père Noël, le sapin, la crèche, le calendrier de l'Avent, le réveillon, la bûche de Noël, le menu, vocabular și exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎅</text><text x="290" y="150" font-size="90" text-anchor="middle">🎄</text><text x="110" y="300" font-size="90" text-anchor="middle">🦌</text><text x="290" y="300" font-size="90" text-anchor="middle">🍰</text></svg>
+ghiceste:
+  intrebare: "Cum se numește masa festivă din seara de 24 decembrie?"
+  variante: "a) le réveillon · b) le goûter · c) le petit déjeuner"
+  raspuns: |
+    **a) le réveillon.** E masa de seară (și de noapte) din 24 decembrie; există și *le réveillon du Nouvel An*, pe 31 decembrie.
+sectiuni:
+- id: vocabulaire
+  titlu: "Le vocabulaire de Noël"
+  toc: Vocabularul
+  md: |
+    :::cards
+    **le Père Noël** *il dépose les cadeaux au pied du sapin* (Moș Crăciun)
+    **les rennes** *les animaux qui tirent le traîneau* (renii)
+    **le traîneau** *le moyen de transport du Père Noël* (sania)
+    **les lutins** *ils aident à fabriquer les jouets* (spiridușii)
+    **le sapin** *on le décore la veille de Noël* (bradul)
+    **l'étoile** *on la met au sommet du sapin* (steaua)
+    **les boules et les guirlandes** *elles servent à décorer l'arbre*
+    **la crèche** *la scène de la naissance de Jésus* (ieslea)
+    **le calendrier de l'Avent** *une petite surprise par jour, du 1er au 24 décembre*
+    :::
+
+    *Le calendrier de l'Avent* vine, ca obicei, din tradiția germană. **Le réveillon** = masa festivă din noaptea de 24 decembrie.
+
+    [[lab noel]]
+
+    [[mini]]
+- id: menu
+  titlu: "Le menu du réveillon"
+  toc: Meniul
+  md: |
+    :::ordine Meniul de réveillon
+    intrebare: Pune meniul în ordine.
+    - L'apéritif au champagne || Băutura de sărbătoare.
+    - L'entrée : du saumon fumé et du foie gras || Aperitivul.
+    - Le plat principal : la dinde farcie aux marrons || Felul principal.
+    - Le plateau de fromages || Brânzeturile, înaintea desertului.
+    - Le dessert : la bûche de Noël || Desertul tradițional.
+    :::
+
+    **Bûche de Noël** = un tort rulat, umplut cu cremă, în formă de buștean.
+
+    :::rezolvat Exemplu rezolvat: definiția
+    *Ce sont les animaux du Père Noël.* Care e cuvântul?
+    - Animale care trag sania.
+    - Cuvântul: *les rennes*.
+    - Răspuns: **les rennes**.
+    :::
+
+    :::randul Rândul tău: cuvântul
+    *On la met au sommet du sapin.* Cuvântul (cu *l'*): ?
+    raspuns: l'étoile / étoile / une étoile
+    indiciu: Strălucește în vârful bradului.
+    rezolvare: **L'étoile.**
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Personaje: **le Père Noël, les rennes, les lutins**; obiecte: **le traîneau, le sapin, l'étoile, la crèche**."
+- "**Le calendrier de l'Avent**: o surpriză pe zi, 1–24 decembrie."
+- "**Le réveillon** = masa de seară din 24 decembrie."
+- "Meniu: **apéritif → entrée → plat → fromages → dessert**."
+- "Desertul tradițional: **la bûche de Noël**."
+greseli:
+- ["la réveillon", "*le* réveillon"]
+- ["la sapin", "*le* sapin"]
+- ["un étoile", "*une* étoile"]
+glosar:
+- ["le Père Noël", "Moș Crăciun"]
+- ["un renne", "un ren"]
+- ["un traîneau", "o sanie"]
+- ["un lutin", "un spiriduș"]
+- ["le sapin", "bradul"]
+- ["une crèche", "o ieslea"]
+- ["le réveillon", "masa festivă din noaptea de Crăciun"]
+- ["la bûche de Noël", "tortul-buștean"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je découvre les mots (2)”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["fetes-famille.html", "Lecția anterioară: Les fêtes de famille"]
+- ["nombres-60-100.html", "Lecția următoare: Les nombres de 60 à 100"]
+intrebari:
+- {"id": "f3d-m1", "at": "vocabulaire", "sec": "vocabulaire", "t": "mcq", "q": "„Le traîneau” este:", "o": ["sania", "bradul", "steaua", "ieslea"], "a": 0, "e": "Sanie."}
+- {"id": "f3d-m2", "at": "vocabulaire", "sec": "vocabulaire", "t": "mcq", "q": "„Les rennes” sunt:", "o": ["renii", "spiridușii", "cadourile", "ghirlandele"], "a": 0, "e": "Rennes."}
+- {"id": "f3d-m3", "at": "menu", "sec": "menu", "t": "mcq", "q": "Desertul de Crăciun:", "o": ["la bûche de Noël", "la dinde", "le foie gras", "le champagne"], "a": 0, "e": "Bûche."}
+- {"id": "f3d-m4", "at": "menu", "sec": "menu", "t": "tf", "q": "Fromages vine după desert.", "a": false, "e": "Înainte."}
+- {"id": "f3d-1", "at": "final", "sec": "vocabulaire", "t": "mcq", "q": "„Le sapin” este:", "o": ["bradul", "sania", "spiridușul", "steaua"], "a": 0, "e": "Sapin."}
+- {"id": "f3d-2", "at": "final", "sec": "vocabulaire", "t": "mcq", "q": "Ce se pune în vârful bradului?", "o": ["l'étoile", "la crèche", "le renne", "le ruban"], "a": 0, "e": "Étoile."}
+- {"id": "f3d-3", "at": "final", "sec": "vocabulaire", "t": "mcq", "q": "„Le réveillon” este:", "o": ["masa festivă din noaptea de Crăciun", "o sanie", "un cadou", "un brad"], "a": 0, "e": "Réveillon."}
+- {"id": "f3d-4", "at": "final", "sec": "vocabulaire", "t": "match", "q": "Asociază.", "pairs": [["les lutins", "aiută la jucării"], ["les rennes", "trag sania"], ["la crèche", "nașterea lui Isus"], ["l'étoile", "vârful bradului"]], "e": "Crăciun."}
+- {"id": "f3d-5", "at": "final", "sec": "vocabulaire", "t": "tf", "q": "Calendarul Adventului are surprize în fiecare zi.", "a": true, "e": "Une par jour."}
+- {"id": "f3d-6", "at": "final", "sec": "menu", "t": "mcq", "q": "Felul principal tradițional (în lecție):", "o": ["la dinde farcie aux marrons", "le saumon fumé", "la bûche", "le champagne"], "a": 0, "e": "Dinde."}
+- {"id": "f3d-7", "at": "final", "sec": "menu", "t": "mcq", "q": "Aperitivul e însoțit de:", "o": ["champagne", "lapte", "suc de mere", "ceai"], "a": 0, "e": "Champagne."}
+- {"id": "f3d-8", "at": "final", "sec": "menu", "t": "tf", "q": "„La bûche de Noël” e un tort rulat.", "a": true, "e": "Rulat."}

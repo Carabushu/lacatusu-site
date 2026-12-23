@@ -1,0 +1,99 @@
+slug: fetes-famille
+titlu: "Les fêtes de famille"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 3 din 10"
+intrebare: "Ce spui când cineva împlinește ani și ce pui pe invitația ta?"
+intro: "Rubrica *Je découvre les mots* (1): **sărbătorile de familie**: obiecte (*le gâteau, les bougies, les ballons, le ruban*), **verbe** (*inviter, offrir, souffler, souhaiter*) și **urări**."
+durata: cam 20 de minute
+descriere: "Sărbători de familie în franceză, clasa a VII-a: anniversaire, les bougies, les ballons, inviter, offrir, souffler, souhaiter, Joyeux anniversaire, invitație, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎂</text><text x="290" y="150" font-size="90" text-anchor="middle">🎈</text><text x="110" y="300" font-size="90" text-anchor="middle">💌</text><text x="290" y="300" font-size="90" text-anchor="middle">🕯️</text></svg>
+ghiceste:
+  intrebare: "Ce spui cuiva de ziua lui?"
+  variante: "a) Joyeux anniversaire ! · b) Bon appétit ! · c) Bonne nuit !"
+  raspuns: |
+    **a) Joyeux anniversaire !** *Bon appétit* se spune la masă, *bonne nuit* seara.
+sectiuni:
+- id: objets
+  titlu: "Les objets"
+  toc: Obiectele
+  md: |
+    :::cards
+    **le gâteau d'anniversaire** *un gâteau avec des bougies* (tort)
+    **la bougie** *souffler les bougies* (lumânare)
+    **le ballon** *gonfler des ballons* (balon)
+    **le papier cadeau et le ruban** *un cadeau joliment emballé* (hârtie de cadou, panglică)
+    **les confettis** *lancer des confettis* (confetti)
+    **le chapeau pointu** *un chapeau en carton* (căciulă conică)
+    :::
+
+    **Verbe:** *organiser une fête, inviter des amis, offrir un cadeau, souffler les bougies, gonfler les ballons, souhaiter un joyeux anniversaire, envoyer une carte, décorer la maison*.
+
+    [[lab objets]]
+
+    [[mini]]
+- id: voeux
+  titlu: "Les vœux"
+  toc: Urările
+  md: |
+    | Ocazie | Urare |
+    |---|---|
+    | ziua de naștere | **Joyeux anniversaire !** |
+    | 25 decembrie | **Joyeux Noël !** |
+    | 1 ianuarie | **Bonne année !** |
+    | Ziua Mamei | **Bonne fête, maman !** |
+    | ziua onomastică | **Bonne fête, Nicolas !** |
+
+    **Invitație (model scris de noi):** *Pour fêter mes 13 ans, j'ai décidé d'inviter mes meilleurs amis samedi à 17 heures. Il y aura un gâteau, des bougies et beaucoup de rires. Merci de confirmer ta présence !*
+
+    :::rezolvat Exemplu rezolvat: ce urare?
+    Ce spui pe 1 ianuarie?
+    - Începe un an nou.
+    - Urarea: *Bonne année !*
+    - Răspuns: **Bonne année !**
+    :::
+
+    :::randul Rândul tău: verbul
+    Completează: *Il va ___ les bougies après avoir fait un vœu.* (a sufla)
+    raspuns: souffler
+    indiciu: La infinitiv, după *va*.
+    rezolvare: *Il va **souffler** les bougies.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Obiecte: **le gâteau, la bougie, le ballon, le ruban, les confettis**."
+- "Verbe: **inviter, offrir, souffler, souhaiter, gonfler**."
+- "Urări: **Joyeux anniversaire ! Joyeux Noël ! Bonne année !**"
+- "**Bonne fête !** = urare de onomastică sau de Ziua Mamei."
+- "Invitație: **date, oră, loc, confirmare**."
+greseli:
+- ["Joyeux année", "*Bonne année !*"]
+- ["inviter un cadeau", "*offrir* un cadeau; *inviter* un ami"]
+- ["souffler les ballons", "*gonfler* les ballons; *souffler* les bougies"]
+glosar:
+- ["une bougie", "o lumânare"]
+- ["un ballon", "un balon"]
+- ["un ruban", "o panglică"]
+- ["inviter", "a invita"]
+- ["souffler", "a sufla"]
+- ["souhaiter", "a ura"]
+- ["gonfler", "a umfla"]
+- ["un vœu", "o dorință; o urare"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je découvre les mots (1)”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["decrire-evenement.html", "Lecția anterioară: Décrire un événement"]
+- ["fete-de-noel.html", "Lecția următoare: La fête de Noël"]
+intrebari:
+- {"id": "f3c-m1", "at": "objets", "sec": "objets", "t": "mcq", "q": "„Une bougie” este:", "o": ["o lumânare", "un balon", "un tort", "un cadou"], "a": 0, "e": "Bougie."}
+- {"id": "f3c-m2", "at": "objets", "sec": "objets", "t": "mcq", "q": "„Gonfler” se folosește cu:", "o": ["les ballons", "les bougies", "les cadeaux", "les amis"], "a": 0, "e": "Ballons."}
+- {"id": "f3c-m3", "at": "voeux", "sec": "voeux", "t": "mcq", "q": "1 ianuarie:", "o": ["Bonne année !", "Joyeux Noël !", "Bon appétit !", "Bonne nuit !"], "a": 0, "e": "Bonne année."}
+- {"id": "f3c-m4", "at": "voeux", "sec": "voeux", "t": "tf", "q": "Sufli lumânările.", "a": true, "e": "Souffler les bougies."}
+- {"id": "f3c-1", "at": "final", "sec": "objets", "t": "mcq", "q": "„Un ballon” este:", "o": ["un balon", "un tort", "un cadou", "o lumânare"], "a": 0, "e": "Ballon."}
+- {"id": "f3c-2", "at": "final", "sec": "objets", "t": "mcq", "q": "„Le ruban” este:", "o": ["panglica", "lumânarea", "tortul", "balonul"], "a": 0, "e": "Ruban."}
+- {"id": "f3c-3", "at": "final", "sec": "objets", "t": "mcq", "q": "„Inviter” înseamnă:", "o": ["a invita", "a oferi", "a sufla", "a decora"], "a": 0, "e": "Inviter."}
+- {"id": "f3c-4", "at": "final", "sec": "voeux", "t": "match", "q": "Asociază.", "pairs": [["25 décembre", "Joyeux Noël !"], ["1er janvier", "Bonne année !"], ["anniversaire", "Joyeux anniversaire !"], ["fête des mères", "Bonne fête, maman !"]], "e": "Urări."}
+- {"id": "f3c-5", "at": "final", "sec": "voeux", "t": "tf", "q": "„Joyeux année” e corect.", "a": false, "e": "Bonne année."}
+- {"id": "f3c-6", "at": "final", "sec": "voeux", "t": "mcq", "q": "Ce nu e în invitație?", "o": ["numărul de pantofi", "data", "ora", "locul"], "a": 0, "e": "Nu."}
+- {"id": "f3c-7", "at": "final", "sec": "objets", "t": "mcq", "q": "„Souhaiter” înseamnă:", "o": ["a ura", "a bea", "a aștepta", "a pleca"], "a": 0, "e": "Souhaiter."}
+- {"id": "f3c-8", "at": "final", "sec": "objets", "t": "tf", "q": "„Les confettis” se aruncă la petrecere.", "a": true, "e": "Lancer."}

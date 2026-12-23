@@ -1,0 +1,93 @@
+slug: vitrine-fetes
+titlu: "Je repère : Dans la vitrine"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 1 din 10"
+intrebare: "Ce cadou alegi pentru tata, când treci prin fața unei vitrine de sărbători?"
+intro: "Prima lecție a unității 3, rubrica *Je repère*: doi tineri se plimbă prin oraș, privesc o **vitrină decorată pentru sărbători** (*une vitrine*) și caută **cadouri**. Înveți cuvintele de la cumpărături de sărbători și răspunzi *vrai ou faux*."
+durata: cam 20 de minute
+descriere: "Cadouri și vitrine de sărbători în franceză, clasa a VII-a: une vitrine, un cadeau, offrir, une montre, un bracelet, un agenda, dialog și exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎁</text><text x="290" y="150" font-size="90" text-anchor="middle">🎄</text><text x="110" y="300" font-size="90" text-anchor="middle">⌚</text><text x="290" y="300" font-size="90" text-anchor="middle">🛍️</text></svg>
+ghiceste:
+  intrebare: "Ce înseamnă „offrir un cadeau”?"
+  variante: "a) a dărui un cadou · b) a cumpăra un cadou pentru tine · c) a primi un cadou"
+  raspuns: |
+    **a) a dărui un cadou.** *Offrir* = a oferi; *recevoir* = a primi.
+sectiuni:
+- id: vitrine
+  titlu: "La vitrine"
+  toc: Vitrina
+  md: |
+    :::cards
+    **une vitrine** *des guirlandes, des boules, des jouets* (vitrină)
+    **un cadeau** *une montre, un bracelet, un agenda, un livre* (cadou)
+    **offrir** *Je veux offrir un livre à mon père.* (a dărui)
+    **recevoir** *À Noël, je voudrais recevoir un vélo.* (a primi)
+    **admirer** *J'admire la vitrine.* (a admira)
+    **décorer** *Nous décorons le sapin.* (a decora)
+    :::
+
+    [[lab vitrine]]
+
+    [[mini]]
+- id: dialogue
+  titlu: "Un dialogue"
+  toc: Dialogul
+  md: |
+    Un dialog scris de noi:
+
+    - *Lucas : Regarde cette vitrine ! Les guirlandes sont magnifiques.*
+    - *Jade : Oui. Je cherche un cadeau pour mon père. Il aime l'histoire.*
+    - *Lucas : Un livre d'histoire, peut-être ? Moi, je voudrais offrir une montre à mon cousin.*
+    - *Jade : Et à Noël, qu'est-ce que tu aimerais recevoir ?*
+    - *Lucas : Un agenda de poche. Et toi ?*
+    - *Jade : Un bracelet. Je suis contente de mes achats !*
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Jade cherche un cadeau pour sa mère.*
+    - În dialog: *Je cherche un cadeau pour mon père.*
+    - Afirmația spune „mamă”.
+    - Răspuns: **fals**.
+    :::
+
+    :::randul Rândul tău: ce cadou?
+    Ce vrea Lucas să ofere vărului său? Un cuvânt, cu articol (ex. *un …*).
+    raspuns: une montre / montre
+    indiciu: Se poartă la mână.
+    rezolvare: **Une montre.**
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Une vitrine** = vitrină; **un cadeau** = cadou."
+- "**Offrir** = a dărui; **recevoir** = a primi."
+- "Decorațiuni: **une guirlande, une boule, le sapin**."
+- "**Je voudrais offrir… / J'aimerais recevoir…**"
+- "Dialog de cumpărături: **Je cherche un cadeau pour…**"
+greseli:
+- ["offrir = a oferi la nesfârșit", "*offrir* = a dărui"]
+- ["un cadeaux", "*un cadeau* / *des cadeaux*"]
+- ["je cherche pour un cadeau", "*je cherche un cadeau*"]
+glosar:
+- ["une vitrine", "o vitrină"]
+- ["un cadeau", "un cadou"]
+- ["offrir", "a dărui"]
+- ["recevoir", "a primi"]
+- ["une guirlande", "o ghirlandă"]
+- ["un achat", "o cumpărătură"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je repère”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["decrire-evenement.html", "Lecția următoare: Décrire un événement"]
+intrebari:
+- {"id": "f3a-m1", "at": "vitrine", "sec": "vitrine", "t": "mcq", "q": "„Un cadeau” este:", "o": ["un cadou", "o vitrină", "un sapin", "o ghirlandă"], "a": 0, "e": "Cadou."}
+- {"id": "f3a-m2", "at": "vitrine", "sec": "vitrine", "t": "mcq", "q": "„Offrir” înseamnă:", "o": ["a dărui", "a primi", "a vinde", "a cumpăra"], "a": 0, "e": "Dărui."}
+- {"id": "f3a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Jade caută un cadou pentru tatăl ei.", "a": true, "e": "Mon père."}
+- {"id": "f3a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce vrea Lucas să ofere vărului?", "o": ["une montre", "un livre", "un bracelet", "un agenda"], "a": 0, "e": "Montre."}
+- {"id": "f3a-1", "at": "final", "sec": "vitrine", "t": "mcq", "q": "„Une vitrine” este:", "o": ["o vitrină", "o ușă", "o masă", "o stradă"], "a": 0, "e": "Vitrină."}
+- {"id": "f3a-2", "at": "final", "sec": "vitrine", "t": "mcq", "q": "„Recevoir” înseamnă:", "o": ["a primi", "a dărui", "a pierde", "a scrie"], "a": 0, "e": "Primi."}
+- {"id": "f3a-3", "at": "final", "sec": "vitrine", "t": "mcq", "q": "Cum spui „Aș vrea să ofer”?", "o": ["Je voudrais offrir", "Je voudrais offre", "Je veux offert", "J'offre vouloir"], "a": 0, "e": "Je voudrais offrir."}
+- {"id": "f3a-4", "at": "final", "sec": "vitrine", "t": "match", "q": "Asociază.", "pairs": [["une guirlande", "ghirlandă"], ["un cadeau", "cadou"], ["une montre", "ceas de mână"], ["un bracelet", "brățară"]], "e": "Cuvinte."}
+- {"id": "f3a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Lucas vrea să primească un agenda de poche.", "a": true, "e": "Agenda."}
+- {"id": "f3a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce vrea să primească Jade?", "o": ["un bracelet", "o montre", "un agenda", "un livre"], "a": 0, "e": "Bracelet."}
+- {"id": "f3a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Tatăl lui Jade iubește:", "o": ["istoria", "sportul", "muzica", "călătoriile"], "a": 0, "e": "Histoire."}
+- {"id": "f3a-8", "at": "final", "sec": "vitrine", "t": "tf", "q": "„Décorer” înseamnă „a decora”.", "a": true, "e": "Décorer."}

@@ -1,0 +1,87 @@
+slug: nombres-60-100
+titlu: "Les nombres de 60 à 100"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 5 din 10"
+intrebare: "De ce francezii spun „patru-douăzeci” pentru 80 și „șaizeci-și-cinsprezece” pentru 75?"
+intro: "Rubrica *Je m'entraîne en grammaire* (1): **numerele de la 60 la 100**. Franceza numără altfel: **soixante-dix** (60+10), **quatre-vingts** (4×20), **quatre-vingt-dix** (4×20+10)."
+durata: cam 20 de minute
+descriere: "Numerele de la 60 la 100 în franceză, clasa a VII-a: soixante, soixante-dix, quatre-vingts, quatre-vingt-dix, cent, cum se scriu, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">6️⃣</text><text x="290" y="150" font-size="90" text-anchor="middle">8️⃣</text><text x="110" y="300" font-size="90" text-anchor="middle">9️⃣</text><text x="290" y="300" font-size="90" text-anchor="middle">💯</text></svg>
+ghiceste:
+  intrebare: "Cum se spune 80?"
+  variante: "a) quatre-vingts · b) huitante · c) septante-dix"
+  raspuns: |
+    **a) quatre-vingts** (4×20). *Huitante* se folosește în Elveția, nu în Franța.
+sectiuni:
+- id: nombres
+  titlu: "Les nombres"
+  toc: Numerele
+  md: |
+    | | | |
+    |---|---|---|
+    | 60 | **soixante** | 61 soixante **et** un · 62 soixante-deux |
+    | 70 | **soixante-dix** | 71 soixante **et** onze · 72 soixante-douze · 75 soixante-quinze · 79 soixante-dix-neuf |
+    | 80 | **quatre-vingts** | 81 quatre-vingt-**un** · 82 quatre-vingt-deux · 89 quatre-vingt-neuf |
+    | 90 | **quatre-vingt-dix** | 91 quatre-vingt-onze · 92 quatre-vingt-douze · 99 quatre-vingt-dix-neuf |
+    | 100 | **cent** | |
+
+    **Reguli:** 61 și 71 au **et** (soixante **et** un, soixante **et** onze); 81 și 91 **nu** au *et* (quatre-vingt-un, quatre-vingt-onze). **Quatre-vingts** are **-s** doar când stă singur; cu alt număr: *quatre-vingt-trois* (fără -s).
+
+    [[lab nombres]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: citește numărul
+    *soixante-quinze* = ?
+    - *Soixante* = 60.
+    - *Quinze* = 15.
+    - 60 + 15 = **75**.
+    :::
+
+    :::randul Rândul tău: cifre
+    Scrie cu cifre numărul *quatre-vingt-quinze*.
+    raspuns: 95
+    indiciu: 4×20 = 80; 80 + 15.
+    rezolvare: 80 + 15 = **95**.
+    :::
+
+    *Verifică-te:* *Cette salle a quatre-vingts places.* (80, singur, cu -s). *Il habite au soixante-treize, rue Balzac.* (73).
+
+    [[mini]]
+pe_scurt:
+- "**60** soixante, **70** soixante-dix, **80** quatre-vingts, **90** quatre-vingt-dix, **100** cent."
+- "**61, 71**: **et** (soixante et un); **81, 91**: fără *et*."
+- "**80** are **-s** doar singur."
+- "**70 = 60 + 10; 80 = 4 × 20; 90 = 4 × 20 + 10**."
+- "**99** = quatre-vingt-dix-neuf."
+greseli:
+- ["septante, huitante, nonante (în Franța)", "în Franța: **soixante-dix, quatre-vingts, quatre-vingt-dix**"]
+- ["quatre-vingts-trois", "*quatre-vingt-trois*"]
+- ["soixante-et-onze mereu", "*soixante et onze* (dar *soixante-douze*)"]
+glosar:
+- ["soixante", "60"]
+- ["soixante-dix", "70"]
+- ["quatre-vingts", "80"]
+- ["quatre-vingt-dix", "90"]
+- ["cent", "100"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je m'entraîne en grammaire : Les nombres de 60 à 100”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["fete-de-noel.html", "Lecția anterioară: La fête de Noël"]
+- ["verbe-vouloir.html", "Lecția următoare: Le présent du verbe « vouloir »"]
+intrebari:
+- {"id": "f3e-m1", "at": "nombres", "sec": "nombres", "t": "mcq", "q": "70 în franceză:", "o": ["soixante-dix", "septante", "quatre-vingts", "soixante et un"], "a": 0, "e": "60+10."}
+- {"id": "f3e-m2", "at": "nombres", "sec": "nombres", "t": "mcq", "q": "80 în franceză:", "o": ["quatre-vingts", "huitante", "octante", "soixante-dix"], "a": 0, "e": "4×20."}
+- {"id": "f3e-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Soixante-quinze” este:", "o": ["75", "65", "85", "95"], "a": 0, "e": "60+15."}
+- {"id": "f3e-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Quatre-vingt-trois” se scrie fără -s la „vingt”.", "a": true, "e": "Fără s."}
+- {"id": "f3e-1", "at": "final", "sec": "nombres", "t": "mcq", "q": "90:", "o": ["quatre-vingt-dix", "soixante-dix", "nonante", "cent"], "a": 0, "e": "4×20+10."}
+- {"id": "f3e-2", "at": "final", "sec": "nombres", "t": "mcq", "q": "71:", "o": ["soixante et onze", "soixante-onze", "septante et un", "soixante et dix"], "a": 0, "e": "Et onze."}
+- {"id": "f3e-3", "at": "final", "sec": "nombres", "t": "mcq", "q": "81:", "o": ["quatre-vingt-un", "quatre-vingt et un", "quatre-vingts-un", "huitante et un"], "a": 0, "e": "Fără et."}
+- {"id": "f3e-4", "at": "final", "sec": "nombres", "t": "match", "q": "Asociază.", "pairs": [["soixante-douze", "72"], ["quatre-vingt-neuf", "89"], ["quatre-vingt-quinze", "95"], ["cent", "100"]], "e": "Numere."}
+- {"id": "f3e-5", "at": "final", "sec": "nombres", "t": "tf", "q": "În Franța se spune „huitante” pentru 80.", "a": false, "e": "Quatre-vingts."}
+- {"id": "f3e-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "99:", "o": ["quatre-vingt-dix-neuf", "soixante-dix-neuf", "quatre-vingt-neuf", "cent moins un"], "a": 0, "e": "99."}
+- {"id": "f3e-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Soixante-dix-sept” este:", "o": ["77", "67", "87", "97"], "a": 0, "e": "60+17."}
+- {"id": "f3e-8", "at": "final", "sec": "pratique", "t": "tf", "q": "„Cent” înseamnă 100.", "a": true, "e": "Cent."}

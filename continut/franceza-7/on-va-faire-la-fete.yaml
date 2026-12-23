@@ -1,0 +1,88 @@
+slug: on-va-faire-la-fete
+titlu: "Recapitulare : On va faire la fête !"
+eticheta: "Limba franceză · Unitatea 3 · Recapitulare"
+intrebare: "Poți invita prietenii, număra până la 100 și vorbi despre sărbători în franceză?"
+intro: "Recapitulare pentru unitatea 3, după rubrica *Je vérifie mes savoir-faire*: **sărbătorile**, **invitațiile**, **numerele 60–100**, **pronumele COD** și verbul **vouloir**."
+durata: cam 20 de minute
+descriere: "Recapitulare franceză, clasa a VII-a, unitatea 3 On va faire la fête: sărbători, Crăciun, numere 60-100, pronume COD, verbul vouloir, cu teste cu notă."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎉</text><text x="290" y="150" font-size="90" text-anchor="middle">🎄</text><text x="110" y="300" font-size="90" text-anchor="middle">💯</text><text x="290" y="300" font-size="90" text-anchor="middle">🎁</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Îi invit pe toți”?"
+  variante: "a) Je les invite tous. · b) Je invite les tous. · c) Je leur invite tous."
+  raspuns: |
+    **a) Je les invite tous.** Pronumele *les* stă înaintea verbului.
+sectiuni:
+- id: tableau
+  titlu: "Le tableau"
+  toc: Tabelul
+  md: |
+    | Tema | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | Vitrină și cadouri | *offrir, recevoir, une vitrine* | [Dans la vitrine](vitrine-fetes.html) |
+    | Eveniment | *Quoi ? Quand ? Où ? Qui ? Pourquoi ? Comment ?* | [Décrire un événement](decrire-evenement.html) |
+    | Sărbători de familie | *les bougies, souffler, Joyeux anniversaire* | [Les fêtes de famille](fetes-famille.html) |
+    | Crăciun | *le sapin, le réveillon, la bûche* | [La fête de Noël](fete-de-noel.html) |
+    | Numere | *soixante-dix, quatre-vingts, quatre-vingt-dix* | [Les nombres](nombres-60-100.html) |
+    | Vouloir | *veux, veut, voulons, veulent* | [Le verbe vouloir](verbe-vouloir.html) |
+    | COD | *me, te, le, la, nous, vous, les* | [Le pronom COD](pronom-cod.html) |
+
+    [[lab recap]]
+
+    [[mini]]
+- id: controle
+  titlu: "Je vérifie mes savoir-faire"
+  toc: Verifică-te
+  md: |
+    Proba din manual: citești un text (*vrai/faux*), completezi un răspuns la invitație, asociezi vocabularul de Crăciun, înlocuiești cu pronume COD, scrii numere în litere și conjugi *vouloir*.
+
+    :::rezolvat Exemplu rezolvat: COD și vouloir
+    Completează: *Nous ___ inviter nos amis : nous ___ invitons tous.*
+    - Prima: *nous* → *voulons*.
+    - A doua: *nos amis* = plural → *les*.
+    - Răspuns: ***Nous voulons inviter nos amis : nous les invitons tous.***
+    :::
+
+    :::randul Rândul tău: numărul
+    Scrie cu cifre: *quatre-vingt-treize*.
+    raspuns: 93
+    indiciu: 80 + 13.
+    rezolvare: **93**.
+    :::
+
+    Pentru **note**, fă și [testele recapitulative](teste-u3.html).
+
+    [[mini]]
+pe_scurt:
+- "**Offrir** = a dărui; **inviter**, **souffler**, **Joyeux anniversaire**."
+- "Crăciun: **le sapin, le réveillon, la bûche de Noël**."
+- "**60** soixante · **70** soixante-dix · **80** quatre-vingts · **90** quatre-vingt-dix · **100** cent."
+- "**Vouloir**: **veux, veut, voulons, veulent**."
+- "**COD**: **me, te, le, la, nous, vous, les**, înaintea verbului."
+greseli:
+- ["Je invite les.", "*Je **les** invite.*"]
+- ["ils voulent", "*ils **veulent***"]
+- ["quatre-vingts-trois", "*quatre-vingt-trois*"]
+glosar:
+- ["un événement", "un eveniment"]
+- ["le réveillon", "masa de Crăciun"]
+- ["un pronom COD", "pronume complement direct"]
+- ["vouloir", "a vrea"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je vérifie mes savoir-faire”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["projet-livret.html", "Lecția anterioară: Projet de classe : un livret de cuisine"]
+- ["teste-u3.html", "Teste recapitulative cu notă"]
+intrebari:
+- {"id": "f3z-m1", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "„Je ___ invite.” (pe ei)", "o": ["les", "le", "la", "lui"], "a": 0, "e": "Les."}
+- {"id": "f3z-m2", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "80:", "o": ["quatre-vingts", "soixante-dix", "cent", "huitante"], "a": 0, "e": "4×20."}
+- {"id": "f3z-m3", "at": "controle", "sec": "controle", "t": "mcq", "q": "„Ils ___ chanter.”", "o": ["veulent", "voulent", "veut", "voulons"], "a": 0, "e": "Veulent."}
+- {"id": "f3z-m4", "at": "controle", "sec": "controle", "t": "tf", "q": "Pronumele COD stă înaintea verbului.", "a": true, "e": "Înainte."}
+- {"id": "f3z-1", "at": "final", "sec": "tableau", "t": "mcq", "q": "Masa din noaptea de Crăciun:", "o": ["le réveillon", "le goûter", "le dessert", "le sapin"], "a": 0, "e": "Réveillon."}
+- {"id": "f3z-2", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Je ne ___ regarde pas.” (o)", "o": ["la", "le", "les", "l'"], "a": 0, "e": "La."}
+- {"id": "f3z-3", "at": "final", "sec": "tableau", "t": "mcq", "q": "71:", "o": ["soixante et onze", "soixante-onze", "septante et un", "quatre-vingt-onze"], "a": 0, "e": "Et onze."}
+- {"id": "f3z-4", "at": "final", "sec": "tableau", "t": "match", "q": "Asociază.", "pairs": [["25 décembre", "Joyeux Noël !"], ["anniversaire", "Joyeux anniversaire !"], ["1er janvier", "Bonne année !"], ["fête des mères", "Bonne fête, maman !"]], "e": "Urări."}
+- {"id": "f3z-5", "at": "final", "sec": "tableau", "t": "tf", "q": "„Quatre-vingt-dix” înseamnă 90.", "a": true, "e": "4×20+10."}
+- {"id": "f3z-6", "at": "final", "sec": "controle", "t": "mcq", "q": "„Vous ___ venir ?”", "o": ["voulez", "voulons", "veulent", "veut"], "a": 0, "e": "Voulez."}
+- {"id": "f3z-7", "at": "final", "sec": "controle", "t": "mcq", "q": "Imperativ afirmativ:", "o": ["Regarde-le !", "Le regarde !", "Regarde le !", "Regarde-lui !"], "a": 0, "e": "-le."}
+- {"id": "f3z-8", "at": "final", "sec": "controle", "t": "tf", "q": "Bûche de Noël e un tort rulat.", "a": true, "e": "Rulat."}

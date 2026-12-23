@@ -1,0 +1,101 @@
+slug: projet-livret
+titlu: "Projet de classe : un livret de cuisine"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 10 din 10"
+intrebare: "Cum scrii rețeta desertului tău preferat, astfel încât să o poată face și un coleg?"
+intro: "**Proiectul unității**: la clasă, faceți un **livret de rețete** (*un livret de cuisine*). Fiecare își alege desertul preferat și scrie **ingredientele** și **etapele**, ilustrate cu fotografii libere."
+durata: cam 20 de minute
+descriere: "Proiect de clasă în franceză, clasa a VII-a: un livret de cuisine, une recette, ingrédients, étapes, crêpes, J'explore Internet, imperativ, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📖</text><text x="290" y="150" font-size="90" text-anchor="middle">🥞</text><text x="110" y="300" font-size="90" text-anchor="middle">🥚</text><text x="290" y="300" font-size="90" text-anchor="middle">👩‍🍳</text></svg>
+ghiceste:
+  intrebare: "Cum se scrie, de obicei, o etapă dintr-o rețetă?"
+  variante: "a) la infinitiv: Mélanger la farine · b) la trecut · c) la viitor"
+  raspuns: |
+    **a) la infinitiv** (*Mélanger, Ajouter, Verser…*). În rețetele franceze etapele se scriu des la infinitiv sau la imperativ.
+sectiuni:
+- id: recette
+  titlu: "Une recette"
+  toc: Rețeta
+  md: |
+    **Model scris de noi: crêpes** (pentru 4 persoane):
+
+    **Ingrédients :** *250 g de farine, 3 œufs, 50 cl de lait, une pincée de sel, un peu de beurre.*
+
+    **Préparation :**
+    1. *Mélanger la farine et les œufs.*
+    2. *Ajouter le lait peu à peu.*
+    3. *Laisser reposer la pâte.*
+    4. *Faire cuire les crêpes dans une poêle chaude.*
+    5. *Servir avec du sucre ou de la confiture.*
+
+    :::ordine Rețeta de crêpes
+    intrebare: Pune etapele în ordine.
+    - Mélanger la farine et les œufs || Primul amestec.
+    - Ajouter le lait peu à peu || Laptele.
+    - Laisser reposer la pâte || Odihna.
+    - Faire cuire les crêpes || Coacerea.
+    - Servir avec du sucre || Final.
+    :::
+
+    [[lab recette]]
+
+    [[mini]]
+- id: projet
+  titlu: "Le projet"
+  toc: Proiectul
+  md: |
+    **Pașii proiectului:** 1) alegi desertul; 2) scrii rețeta (ingrediente + etape); 3) adaugi o fotografie liberă, cu sursa; 4) adunați rețetele într-un livret cu copertă; 5) expuneți în clasă.
+
+    *J'explore Internet:* caută **desertele tradiționale de Crăciun** din Franța și din România și compară-le.
+
+    :::rezolvat Exemplu rezolvat: cantitatea
+    Completează: *Il faut 250 g ___ farine.* (250 g de făină)
+    - După o cantitate (grame) vine *de*.
+    - Înaintea consoanei: *de*.
+    - Răspuns: *250 g **de** farine.*
+    :::
+
+    :::randul Rândul tău: ingredientul
+    Completează: *On ajoute ___ lait peu à peu.* (articol partitiv, masculin)
+    raspuns: du
+    indiciu: *Lait* e masculin.
+    rezolvare: *On ajoute **du** lait peu à peu.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Rețeta: **ingrédients + préparation (étapes)**."
+- "Etapele: **infinitiv** (*mélanger, ajouter, verser*)."
+- "Cantități: **250 g de farine, 3 œufs, 50 cl de lait**."
+- "Livretul: **recette + photo + couverture**."
+- "Imaginile: **licență liberă**, cu sursa."
+greseli:
+- ["250 g du farine", "*250 g **de** farine*"]
+- ["mélange la farine (etapă)", "*Mélanger la farine*"]
+- ["fără sursă la poză", "autor + licență"]
+glosar:
+- ["une recette", "o rețetă"]
+- ["un ingrédient", "un ingredient"]
+- ["mélanger", "a amesteca"]
+- ["ajouter", "a adăuga"]
+- ["verser", "a turna"]
+- ["une pincée", "un praf (de sare)"]
+- ["une poêle", "o tigaie"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Projet de classe + J'explore Internet”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["repas-de-noel.html", "Lecția anterioară: Je m'informe : Le repas de Noël"]
+- ["on-va-faire-la-fete.html", "Lecția următoare: Recapitulare : On va faire la fête !"]
+intrebari:
+- {"id": "f3j-m1", "at": "recette", "sec": "recette", "t": "mcq", "q": "„Mélanger” înseamnă:", "o": ["a amesteca", "a turna", "a coace", "a tăia"], "a": 0, "e": "Mélanger."}
+- {"id": "f3j-m2", "at": "recette", "sec": "recette", "t": "mcq", "q": "Etapele se scriu la:", "o": ["infinitiv", "trecut", "viitor", "condițional"], "a": 0, "e": "Infinitiv."}
+- {"id": "f3j-m3", "at": "projet", "sec": "projet", "t": "mcq", "q": "„250 g ___ farine”", "o": ["de", "du", "des", "la"], "a": 0, "e": "De."}
+- {"id": "f3j-m4", "at": "projet", "sec": "projet", "t": "tf", "q": "Fotografiile trebuie să aibă licență liberă și sursa.", "a": true, "e": "Sursa."}
+- {"id": "f3j-1", "at": "final", "sec": "recette", "t": "mcq", "q": "„Ajouter” înseamnă:", "o": ["a adăuga", "a scoate", "a mânca", "a spăla"], "a": 0, "e": "Ajouter."}
+- {"id": "f3j-2", "at": "final", "sec": "recette", "t": "mcq", "q": "„Une poêle” este:", "o": ["o tigaie", "un cuptor", "o cană", "o farfurie"], "a": 0, "e": "Poêle."}
+- {"id": "f3j-3", "at": "final", "sec": "recette", "t": "mcq", "q": "Prima etapă a crêpe-urilor:", "o": ["mélanger farine et œufs", "servir", "cuire", "reposer"], "a": 0, "e": "Mélanger."}
+- {"id": "f3j-4", "at": "final", "sec": "recette", "t": "match", "q": "Asociază.", "pairs": [["verser", "a turna"], ["ajouter", "a adăuga"], ["mélanger", "a amesteca"], ["servir", "a servi"]], "e": "Verbe."}
+- {"id": "f3j-5", "at": "final", "sec": "recette", "t": "tf", "q": "Rețeta are două părți: ingrediente și preparare.", "a": true, "e": "Două."}
+- {"id": "f3j-6", "at": "final", "sec": "projet", "t": "mcq", "q": "„On ajoute ___ lait.”", "o": ["du", "de la", "des", "de l'"], "a": 0, "e": "Du."}
+- {"id": "f3j-7", "at": "final", "sec": "projet", "t": "mcq", "q": "„Une pincée de sel” este:", "o": ["un praf de sare", "o lingură de sare", "un kilogram de sare", "un pachet de sare"], "a": 0, "e": "Pincée."}
+- {"id": "f3j-8", "at": "final", "sec": "projet", "t": "tf", "q": "Livretul are și o copertă.", "a": true, "e": "Couverture."}
