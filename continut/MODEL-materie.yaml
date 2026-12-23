@@ -1,0 +1,18 @@
+# Fișa unei materii: copiaz-o în continut/<materie>-<clasa>/materie.yaml (folder cu litere mici, fără diacritice: geografie-7, biologie-8).
+# Atât. La primul `tools/build.py`, materia (și clasa, dacă e nouă) apare singură pe pagina de start, în căutare, la „Am test” și la Exersează.
+# Dacă lipsește ceva sau e scris greșit, build-ul se oprește și spune ce.
+nume: Geografie                 # numele din manual
+# nume_buton: Limba română      # opțional: nume mai scurt, pe butonul de pe pagina de start
+clasa: 7                        # 5, 6, 7 sau 8; același număr ca în numele folderului
+clasa_text: a VII-a             # a V-a, a VI-a, a VII-a, a VIII-a
+ordine: 9                       # locul butonului pe pagina de start, în clasa lui (fără cheie: la urmă)
+clasa_css: geo                  # 2–5 litere; aceeași materie în altă clasă = același cod (biologie-8: bio)
+culoare: "#4a5a12"              # între ghilimele, destul de închisă pentru text alb; diferită de celelalte materii
+profesor: geografie             # „profesor de geografie”
+descriere: O propoziție despre ce învață elevul la materia asta.
+manual: /mnt/project-files/Geografie_7
+unitati:                        # toate unitățile din manual, în ordine; cele fără lecții apar „În lucru”
+  - titlu: Titlul unității 1
+    lectii: [slug-lectie-1, slug-lectie-2]
+  - titlu: Titlul unității 2
+    lectii: []

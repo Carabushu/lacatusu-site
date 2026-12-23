@@ -42,6 +42,7 @@ if (root && window.INDEX) {
   const I = window.INDEX, baza = root.dataset.baza || '', mat = root.dataset.indice, toate = mat === 'toate';
   const P = load(), L = P.l || {};
   const lectii = I.lectii.filter(l => toate || l.m === mat);
+  const clase = new Set(I.lectii.map(l => l.m.split('-').pop())).size;
   const bySlug = Object.fromEntries(I.lectii.map(l => [l.s, l]));
   const href = l => baza + l.m + '/' + l.s + '.html';
 
@@ -103,7 +104,7 @@ if (root && window.INDEX) {
       if (q.length < 2) { out.hidden = true; out.innerHTML = ''; return; }
       const r = cauta(q);
       out.hidden = false;
-      out.innerHTML = r.length ? r.map(({ l, hint }) => `<li><a href="${esc(href(l))}"><b>${esc(l.t)}</b><small>${esc(l.n)}${l.u ? ' · unitatea ' + l.u : ''}${hint ? ' · ' + esc(hint) : ''}</small></a></li>`).join('')
+      out.innerHTML = r.length ? r.map(({ l, hint }) => `<li><a href="${esc(href(l))}"><b>${esc(l.t)}</b><small>${esc(l.n)}${clase > 1 ? ', clasa ' + l.m.split('-').pop() : ''}${l.u ? ' · unitatea ' + l.u : ''}${hint ? ' · ' + esc(hint) : ''}</small></a></li>`).join('')
         : '<li class="nimic">Nu am găsit nimic. Încearcă un cuvânt mai scurt (de ex. „izotop”, „veto”).</li>';
     };
     inp.addEventListener('input', arata);

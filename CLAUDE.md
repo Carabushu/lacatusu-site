@@ -32,7 +32,7 @@ python3 tools/build.py
 - `continut/<materie>-<clasa>/<slug>.<nume>.html`: laboratorul interactiv al lecției, inclus cu `[[lab nume]]`.
 - `continut/<materie>-<clasa>/teste-u<N>.yaml`: banca testelor recapitulative ale unității N (model: `continut/MODEL-teste.yaml`). Generatorul face `invata-altfel/<materie>-<clasa>/teste-u<N>.html`: 10 teste a câte 10 întrebări (I. 4 alegere, II. 3 A/F, III. completare, IV. asociere, V. aplicație), 9 p + 1 p din oficiu, notă rotunjită; linkurile din cuprins, lecții și Exersează apar singure. Motorul: `invata-altfel/teste.js` (generic, nu-l modifica pentru o unitate).
 - **Nu edita direct** fișierele generate (`invata-altfel/<materie>-<clasa>/*.html`, `invata-altfel/intrebari.js`, `teste-u*.html`): se suprascriu. Editează YAML-ul și rulează generatorul. Commit atât sursa, cât și fișierele generate (GitHub Pages servește HTML-ul).
-- Fișierele scrise de mână: `invata-altfel/index.html`, `exerseaza.html`, `plan.html`, `plan.js`, `quiz.js`, `teste.js`, `style.css`, `lab3d.js`, `harta.js`, `analiza.js`, `franceza.js`, `pagina.js`, `pasi.js`, `sortare.js` (hărțile din `harti/` se fac cu `tools/harti.py`).
+- Fișierele scrise de mână: `invata-altfel/start.js`, `exerseaza.html`, `plan.html`, `plan.js`, `quiz.js`, `teste.js`, `style.css`, `lab3d.js`, `harta.js`, `analiza.js`, `franceza.js`, `pagina.js`, `pasi.js`, `sortare.js` (hărțile din `harti/` se fac cu `tools/harti.py`).
 - `invata-altfel/pagina.js` (inclus de generator în fiecare lecție): bara de progres a citirii, secțiunea curentă luminată în bara de secțiuni, „Tu ce crezi?” cu butoane și textul din desenele SVG mărit spre 12 px pe telefon (cel mult +25%, doar dacă etichetele nu se suprapun). Tot el face atingibili în text termenii din glosarul lecției („Cuvinte de știut”): prima apariție din fiecare secțiune arată definiția la atingere (și la hover pe calculator), cu formele cu articol sau de plural (glandă → glandele); un termen cu majusculă se caută doar cu majusculă; nu se aplică la franceză (acolo italicul se citește cu voce). De aceea, în glosar, termenul se scrie la forma de bază, cum apare în text (ex. „număr atomic (Z)”), iar definiția e scurtă. Butonul „Lecția următoare” îl pune generatorul, după ordinea din `materie.yaml`.
 - **Etichete în desene (≥ 12 px pe telefon)**: textul din orice SVG trebuie să iasă ≥ 12 px efectivi la 390 px lățime, adică `font-size` ≥ ~0,04 × lățimea `viewBox` (viewBox 400 → 16, 320 → 13, 640 → 25; deci un desen larg cu etichete multe se face mai îngust/înalt, sau etichetele se scurtează/pun pe două rânduri, nu se micșorează fontul). `pagina.js` mai mărește doar puțin (≤ +25%) și acum se oprește dacă mărirea ar tăia textul la marginea desenului. Verificare: `node tools/etichete.js 390` (vezi capul fișierului); țintă zero etichete sub 12 px, fără `CLIP`. `OVER` între stări diferite ale aceleiași animații (același loc, alt pas) e normal.
 - Părți de desen atingibile (hero): cheia `desen_note` în YAML-ul lecției = „text din desen: explicație de 1–2 propoziții”, câte o intrare pentru fiecare `<text>` din `hero_svg` care merită explicat (nume de organe, piese, mărimi, formule, ani; nu etichetele decorative sau literele de vârfuri banale). Cheia trebuie să fie exact textul din desen (majusculele nu contează); altfel build-ul se oprește. `desen_atingibil` din `tools/build.py` pune pe text `class="parte"`, `tabindex=0`, `role=button`, `data-dt`/`data-dd` și schimbă `role="img"` al desenului în `role="group"`; `pagina.js` (secțiunea 5) arată explicația în același balon ca la glosar (`.gl-tip`) și pune sub fiecare text un dreptunghi transparent `.parte-hit` (zonă de atingere ≥ 44 px). Semnul: subliniere punctată (`.parte` în `style.css`). Explicația folosește doar fapte din lecție (glosar, „Pe scurt”, text). Nu se aplică în laboratoare. Acum: ~63 de lecții din toate materiile, mai puțin româna și franceza (desene decorative).
@@ -43,7 +43,7 @@ python3 tools/build.py
 
 - `invata-altfel/progres.js` (scris de mână, inclus în fiecare lecție și în cuprinsuri): localStorage `la7-prog` = `{l: {slug: {c: 1, q: [corecte, total]}}, u: {materie: slug, '*': slug}}`, doar pe dispozitiv. Lecția e „citită” (`c`) când elevul ajunge la `#pescurt` („Pe scurt”, pus de generator în orice lecție) sau termină „Verifică-te” (`quiz.js` trimite evenimentul `quiz-final`). Nota de la teste vine din `la7-teste` (`teste.js`, nemodificat).
 - `materie.yaml`, chei opționale pe unitate: `eticheta` (înlocuiește „Unitatea N” în cuprins și în butonul „Lecția următoare”, ex. engleză: Welcome, Festivals, Literature, Irregular verbs) și `sus: true` (unitatea apare prima în cuprins și în ordinea lecțiilor, fără să schimbe numerotarea: `teste-u<N>` și `unit_of` rămân după poziția din fișier, deci unitățile noi se adaugă **la sfârșit**).
-- Cuprinsul fiecărei materii (generat de `subject_page` în `tools/build.py`): unitățile cu lecții primele, cele fără lecții pe un rând „În lucru: unitățile 1, 2, 5”; ✓, „7/8”, bara „3 din 5 lecții citite”, „Continuă de unde ai rămas”, căutare. Pagina `invata-altfel/index.html` (scrisă de mână) are căutare în toate materiile, „Continuă” și `<em class="prg" data-m="<materie>-7">` pe fiecare card (numărătoarea o face JS-ul: la o materie nouă adaugă `data-m` pe cardul ei).
+- Cuprinsul fiecărei materii (generat de `subject_page` în `tools/build.py`): unitățile cu lecții primele, cele fără lecții pe un rând „În lucru: unitățile 1, 2, 5”; ✓, „7/8”, bara „3 din 5 lecții citite”, „Continuă de unde ai rămas”, căutare. Pagina `invata-altfel/index.html` e și ea generată (secțiunea „Pagina de start Învață altfel”).
 - `invata-altfel/cautare.js` se **generează** (`cautare_index` în `build.py`): pentru fiecare lecție titlul, întrebarea din hero, întrebarea „Tu ce crezi?” și termenii din glosar. O lecție nouă apare singură în căutare și în progres dacă e în `materie.yaml`; ca să fie găsită după un cuvânt, pune-l în glosar (termenul la forma de bază) sau în titlu/întrebare. Nu edita `cautare.js`.
 
 ## Misiunea „Verifică-te” (seif cu lăcate, orice lecție)
@@ -64,10 +64,28 @@ python3 tools/build.py
 - Logica e în `pagina.js` (secțiunea 9): un link spre o secțiune din alt pas (`#pescurt`, „Recitește paragraful”) deschide pasul ei și arată „Înapoi unde erai”. Pasul la care a rămas: `localStorage` `la7-pasi`. Pașii ascunși au înălțime 0, **nu** `display:none`, ca laboratoarele care măsoară texte să meargă.
 - `tools/test_intrebari.js` parcurge lecțiile prin pași, la 390 px, și scrie câte ecrane are un pas (acum mediana ~3,5).
 
+## Pagina de start Învață altfel („Misiunea de azi”)
+
+- O singură decizie pe ecran (cam 1,5 ecrane de telefon). Ordinea: „Misiunea de azi”, linkurile „Continuă” / „Ai un test”, butoanele materiilor, căutarea, „Cum funcționează o lecție” (pliat). Nu adăuga liste de lecții, bannere sau noutăți: listele stau în cuprinsuri.
+- Textul fix se schimbă în `continut/pagina-start/invata-altfel.html` (cu `{{CLASE}}`, `{{MATERII_TEXT}}`, `{{MATERII}}`), apoi `build.py` (`pagina_invata`). Logica e în `invata-altfel/start.js` (scris de mână).
+- Misiunea: cu plan „Am test” activ = ce e azi în plan. Fără plan = cel mult 10 întrebări ajunse la repetare (`exerseaza.html?azi`) + un pas dintr-o lecție (următorul pas neparcurs din ultima lecție, sau lecția următoare). Prima vizită = „Alege o materie”. După ce le face: „Gata pe azi! Revino mâine”. Fără puncte și fără serii de zile.
+- „Mă opresc aici azi” de la sfârșitul fiecărui pas (`pagina.js`) bifează pasul și duce înapoi la misiune.
+- localStorage, doar pe dispozitiv: `la7-azi` = `{zi, rep, pas}`, `la7-clasa` = clasa aleasă.
+- Duratele pașilor vin din `unitati.js` (generat): pentru fiecare lecție, `[titlu pas, minute]`.
+
+## Materie nouă sau clasă nouă
+
+1. Copiază `continut/MODEL-materie.yaml` în `continut/<materie>-<clasa>/materie.yaml` și completează-l (toate cheile sunt explicate acolo). `verifica_materie` din `build.py` oprește build-ul, cu explicație, dacă lipsește o cheie, dacă numele folderului nu se potrivește cu clasa sau dacă culoarea e prea deschisă.
+2. Scrie cel puțin o lecție. O materie fără nicio lecție nu apare pe pagina de start.
+3. Slug-urile și id-urile de întrebări sunt unice pe tot site-ul, **între clase**: la aceeași temă în altă clasă, slug-ul primește clasa la sfârșit (`ochiul-8`), iar prefixul întrebărilor o conține (`b8o-1`).
+4. `build.py`. Singure apar: butonul de pe pagina de start (la a doua clasă apar și butoanele „Clasa a VII-a” / „Clasa a VIII-a”, cu alegerea ținută minte), culorile, alegerea clasei în „Am test”, Exersează pe materii și unități, căutarea (cu clasa lângă rezultat), sitemap-ul. Nu edita pentru asta HTML, CSS sau JS.
+5. De mână rămâne doar `descriere` din `proiecte.yaml` (materiile și clasele scrise pe cardul de pe lacatusu.com). O limbă străină nouă are nevoie și de ajutorul ei de pronunție, ca `engleza.js`.
+6. Verifică la 390 px: pagina de start (butonul, alegerea clasei), cuprinsul, `plan.html?m=<materie>-<clasa>`, Exersează; apoi `node tools/test_plan.js`.
+
 ## Planul „Am test” (`plan.html`, orice materie)
 
 - Elevul alege materia, unitățile sau lecțiile, ziua testului și timpul pe zi (10/20/30 de minute). O probă de 10–15 întrebări dă nivelul fiecărei lecții, apoi recapitularea se împarte pe zile. **Nu e nimic de scris în YAML**: lecțiile, întrebările și testele noi intră singure, prin `invata-altfel/unitati.js` (generat de `unitati_index` din `build.py`, în ordinea din `materie.yaml`; nu-l edita).
-- `invata-altfel/plan.js` (scris de mână, `window.Plan`): motorul, cu regulile explicate în capul fișierului, și cardul `.plan-card` (pagina Învață altfel și cuprinsurile). `invata-altfel/plan.html` (scris de mână): ecranele. Un singur plan activ, în `localStorage` `la7-plan`, doar pe dispozitiv; fără notificări (ar cere server).
+- `invata-altfel/plan.js` (scris de mână, `window.Plan`): motorul, cu regulile explicate în capul fișierului, și cardul `.plan-card` (cuprinsurile; pe pagina de start planul apare în „Misiunea de azi”). `invata-altfel/plan.html` (scris de mână): ecranele. Un singur plan activ, în `localStorage` `la7-plan`, doar pe dispozitiv; fără notificări (ar cere server).
 - Legături: `quiz.js` ține ultima rundă (`la7-misiune`, cheia `u`) și, în plan, o întrebare știută repetată înainte de termen nu urcă treapta (`devreme`); `teste.js` ține lecțiile cu greșeli (`la7-teste`, cheia `g`) și arată „Înapoi la planul tău”; `progres.js` pune „Înapoi la plan” după „Verifică-te”.
 - Ce cere de la o lecție nouă: să fie în `materie.yaml` la unitatea ei, să aibă „Pe scurt” (`#pescurt`), cel puțin 6 întrebări finale și `sec` corect. Titlul unei recapitulări conține „recapitulare”: planul o pune după celelalte lecții. O unitate fără `teste-u<N>.yaml` primește un test de probă de 10 întrebări din lecțiile ei.
 - Ton: fără reproșuri pentru zile sărite, fără puncte sau serii de zile.
@@ -143,12 +161,12 @@ python3 tools/build.py
 ## Structură
 
 - `index.html`: pagina de start lacatusu.com, generată din `proiecte.yaml` (vezi mai sus).
-- `invata-altfel/index.html`: alegerea materiei. Fiecare materie/clasă nouă primește un bloc colorat aici.
+- `invata-altfel/index.html`: pagina de start Învață altfel, **generată** din `continut/pagina-start/invata-altfel.html` și din fișele materiilor.
 - `invata-altfel/<materie>-<clasa>/index.html`: cuprinsul materiei (unitățile din manual; lecțiile gata au link, restul „În lucru”).
 - `invata-altfel/<materie>-<clasa>/<slug>.html`: o lecție. Slug scurt, fără diacritice (ex. `gustul`, `atomul`).
 - `invata-altfel/intrebari.js`: banca de întrebări (`window.BANK`), câte o intrare pe lecție, indexată după slug: slug-ul trebuie să fie unic în toate materiile (generatorul oprește build-ul la duplicat; de aceea recapitulările au nume proprii, ex. `echilibrul-corpurilor`).
 - `invata-altfel/quiz.js`: motorul întrebărilor și repetarea la distanță. Nu-l modifica pentru o lecție anume.
-- `invata-altfel/style.css`: stilul comun. Clasa de pe `<body>` dă culoarea materiei (`bio` roșu #c1121f, `chem` albastru #0b4f8a, `ist` maro #7a4410, `fiz` violet #5a2d91). O materie nouă primește o clasă nouă cu `--acc`/`--acc2` și o culoare proprie.
+- `invata-altfel/style.css`: stilul comun. Clasa de pe `<body>` dă culoarea materiei (`bio` roșu #c1121f, `chem` albastru #0b4f8a, `ist` maro #7a4410, `fiz` violet #5a2d91). Pentru o materie nouă, culorile (și tema întunecată) le scrie generatorul la sfârșitul fișierului, între `/* culori generate */` și `/* sfârșit culori generate */`, din `culoare` și `clasa_css`; nu le edita.
 - `invata-altfel/img/`: fotografii WebP (max ~700 px lățime), nume fără diacritice.
 - `invata-altfel/exerseaza.html`: exersarea; citește automat toate lecțiile din BANK.
 
@@ -189,4 +207,4 @@ Lecțiile de referință: `continut/biologie-7/gustul.yaml` și `continut/chimie
 - **Test de randare**: `tools/test_intrebari.js` deschide toate lecțiile în Chromium și răspunde la toate întrebările (vezi capul fișierului). Rulează-l după orice schimbare în `quiz.js`, la un tip nou de întrebare sau la un lot mare de lecții; țintă „FĂRĂ PROBLEME”.
 
 - `node --check` pe fiecare script; test în jsdom sau Chrome headless (`google-chrome --headless=new --screenshot`) servind folderul cu `python3 -m http.server`: zero erori în consolă, mini-întrebările și laboratorul răspund, aspect bun la 390 px și 1000 px lățime.
-- Adaugă slug-ul lecției la unitatea ei în `materie.yaml` (cuprinsul se regenerează) și actualizează „Disponibil acum” în `invata-altfel/index.html`.
+- Adaugă slug-ul lecției la unitatea ei în `materie.yaml` (cuprinsul, pagina de start, căutarea și planul se refac singure). La o materie sau o clasă nouă, actualizează și `descriere` din `proiecte.yaml` (cardul de pe lacatusu.com).

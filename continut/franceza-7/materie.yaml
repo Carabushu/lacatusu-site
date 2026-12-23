@@ -1,6 +1,7 @@
 nume: Limba franceză
 nume_scurt: Franceză   # (opțional) numele scurt din titlurile pentru Google
 clasa: 7
+ordine: 7
 clasa_text: a VII-a
 clasa_css: fra
 culoare: "#8e1b5c"
