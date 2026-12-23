@@ -1,0 +1,94 @@
+slug: vacances-campagne
+titlu: "Je repère : Des vacances à la ferme"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 1 din 10"
+intrebare: "Ce spui când povestești unde ai fost în vacanță și ce ai vizitat?"
+intro: "Prima lecție a unității 7, rubrica *Je repère*: doi prieteni își povestesc **vacanțele** (una la o fermă din Alsacia, alta la mare). Afli cum se spune **unde ai fost**, **ce ai vizitat** și **ce ți-a plăcut**, la **trecut**."
+durata: cam 20 de minute
+descriere: "Vacanțe la fermă în franceză, clasa a VII-a: j'ai passé mes vacances, j'ai visité une ferme, l'Alsace, la choucroute, le kouglof, vrai ou faux, dialog și exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🚜</text><text x="290" y="150" font-size="90" text-anchor="middle">🐄</text><text x="110" y="300" font-size="90" text-anchor="middle">🥨</text><text x="290" y="300" font-size="90" text-anchor="middle">🌊</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Am vizitat o fermă”?"
+  variante: "a) J'ai visité une ferme. · b) Je visite une ferme hier. · c) Je suis visité une ferme."
+  raspuns: |
+    **a) J'ai visité une ferme.** Trecutul se face cu *avoir* la prezent + participiul: *j'ai visité*.
+sectiuni:
+- id: alsace
+  titlu: "Des vacances en Alsace"
+  toc: Vacanțe în Alsacia
+  md: |
+    Alsacia (*l'Alsace*) e o regiune din estul Franței, cu **sate cu case în cadre de lemn**, **vii** și mâncăruri tipice: **la choucroute** (varză murată cu cărnuri) și **le kouglof** (un cozonac cu stafide și migdale, copt într-o formă specială).
+
+    :::cards
+    **passer ses vacances** *J'ai passé mes vacances en Alsace.* (a-și petrece vacanța)
+    **visiter** *J'ai visité une ferme.* (a vizita)
+    **goûter** *J'ai goûté un kouglof.* (a gusta)
+    **loger** *Nous avons logé chez des amis.* (a fi cazat)
+    **admirer** *J'ai admiré le paysage.* (a admira)
+    :::
+
+    [[lab vacances]]
+
+    [[mini]]
+- id: dialogue
+  titlu: "Un dialogue"
+  toc: Dialogul
+  md: |
+    Un dialog scris de noi:
+
+    - *Hugo : Salut Inès ! Où as-tu passé tes vacances ?*
+    - *Inès : À Marseille, chez mes grands-parents. J'ai visité le Vieux-Port et j'ai nagé tous les jours. Et toi ?*
+    - *Hugo : Moi, j'ai été en Alsace. J'ai visité une ferme, j'ai vu des vaches et j'ai goûté un kouglof !*
+    - *Inès : Tu as logé à l'hôtel ?*
+    - *Hugo : Non, nous avons logé chez des amis de mes parents.*
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Hugo a logé à l'hôtel.*
+    - În dialog: *nous avons logé chez des amis*.
+    - „La prieteni”, nu la hotel.
+    - Răspuns: **fals**.
+    :::
+
+    :::randul Rândul tău: unde?
+    În ce regiune a petrecut Hugo vacanța? Un cuvânt.
+    raspuns: Alsace / en Alsace / l'Alsace
+    indiciu: Regiunea cu kouglof.
+    rezolvare: **En Alsace.**
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Vacanța: **passer ses vacances, visiter, goûter, loger, admirer**."
+- "Trecutul: **avoir (prezent) + participiu**: **j'ai visité**."
+- "**Alsace**: **la choucroute**, **le kouglof**."
+- "Întrebare: **Où as-tu passé tes vacances ?**"
+- "Cazare: **loger chez des amis / à l'hôtel / au camping**."
+greseli:
+- ["Je visite hier", "*J'ai visité* hier"]
+- ["J'ai été à l'Alsace", "*J'ai été **en** Alsace*"]
+- ["la kouglof", "*le* kouglof"]
+glosar:
+- ["passer ses vacances", "a-și petrece vacanța"]
+- ["visiter", "a vizita"]
+- ["goûter", "a gusta"]
+- ["loger", "a fi cazat"]
+- ["une ferme", "o fermă"]
+- ["le paysage", "peisajul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je repère”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Kouglof](https://fr.wikipedia.org/wiki/Kouglof) și [choucroute](https://fr.wikipedia.org/wiki/Choucroute) (Wikipedia): specialități alsaciene."
+linkuri_subsol:
+- ["parler-passe.html", "Lecția următoare: Raconter un événement au passé"]
+intrebari:
+- {"id": "f7a-m1", "at": "alsace", "sec": "alsace", "t": "mcq", "q": "„Le kouglof” e o specialitate din:", "o": ["Alsacia", "Provence", "Bretania", "Normandia"], "a": 0, "e": "Alsace."}
+- {"id": "f7a-m2", "at": "alsace", "sec": "alsace", "t": "mcq", "q": "„Loger” înseamnă:", "o": ["a fi cazat", "a mânca", "a vizita", "a călători"], "a": 0, "e": "Loger."}
+- {"id": "f7a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Inès a petrecut vacanța la Marseille.", "a": true, "e": "Marseille."}
+- {"id": "f7a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce a vizitat Hugo?", "o": ["o fermă", "un muzeu", "un castel", "o grotă"], "a": 0, "e": "Ferme."}
+- {"id": "f7a-1", "at": "final", "sec": "alsace", "t": "mcq", "q": "Cum spui „am vizitat”?", "o": ["j'ai visité", "je visite", "je suis visité", "j'avais visité"], "a": 0, "e": "Avoir + participiu."}
+- {"id": "f7a-2", "at": "final", "sec": "alsace", "t": "mcq", "q": "„Une ferme” este:", "o": ["o fermă", "o cabană", "o vilă", "un oraș"], "a": 0, "e": "Ferme."}
+- {"id": "f7a-3", "at": "final", "sec": "alsace", "t": "mcq", "q": "„La choucroute” este:", "o": ["varză murată cu cărnuri", "un desert", "o supă dulce", "un cozonac"], "a": 0, "e": "Choucroute."}
+- {"id": "f7a-4", "at": "final", "sec": "alsace", "t": "match", "q": "Asociază.", "pairs": [["visiter", "a vizita"], ["goûter", "a gusta"], ["loger", "a fi cazat"], ["admirer", "a admira"]], "e": "Verbe."}
+- {"id": "f7a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Hugo a logat la hotel.", "a": false, "e": "Chez des amis."}
+- {"id": "f7a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce a făcut Inès zilnic?", "o": ["a înotat", "a vizitat muzee", "a mers pe munte", "a gătit"], "a": 0, "e": "Nagé."}
+- {"id": "f7a-7", "at": "final", "sec": "alsace", "t": "tf", "q": "Kouglof e un cozonac.", "a": true, "e": "Kouglof."}
+- {"id": "f7a-8", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Cum întrebi unde a fost cineva în vacanță?", "o": ["Où as-tu passé tes vacances ?", "Quand es-tu né ?", "Qui es-tu ?", "Combien coûte ?"], "a": 0, "e": "Où."}

@@ -1,0 +1,88 @@
+slug: mes-vacances-a-la-campagne
+titlu: "Recapitulare : Mes vacances à la campagne"
+eticheta: "Limba franceză · Unitatea 7 · Recapitulare"
+intrebare: "Poți povesti la trecut o vacanță la țară, cu animale, flori și ce ai făcut?"
+intro: "Recapitulare pentru unitatea 7, după rubrica *Je vérifie mes savoir-faire*: **povestești un eveniment**, **vocabularul de la țară și al animalelor**, **passé composé cu avoir** și verbul **dire**."
+durata: cam 20 de minute
+descriere: "Recapitulare franceză, clasa a VII-a, unitatea 7 Mes vacances à la campagne: passé composé cu avoir, verbul dire, animale, la țară, liaison, cu teste cu notă."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🌾</text><text x="290" y="150" font-size="90" text-anchor="middle">🐄</text><text x="110" y="300" font-size="90" text-anchor="middle">⏪</text><text x="290" y="300" font-size="90" text-anchor="middle">🗣️</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Am văzut un film”?"
+  variante: "a) J'ai vu un film. · b) Je vois un film hier. · c) Je suis vu un film."
+  raspuns: |
+    **a) J'ai vu un film.** *Voir* → participiul *vu*, cu *avoir*.
+sectiuni:
+- id: tableau
+  titlu: "Le tableau"
+  toc: Tabelul
+  md: |
+    | Tema | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | Vacanța | *j'ai visité, j'ai goûté, nous avons logé* | [Des vacances à la ferme](vacances-campagne.html) |
+    | Trecutul | *hier, la semaine passée, d'abord, enfin* | [Raconter au passé](parler-passe.html) |
+    | La țară | *un potager, un verger, un champ* | [À la campagne](a-la-campagne.html) |
+    | Animale | *la poule, la vache, le mouton* | [Les animaux](animaux-ferme.html) |
+    | Passé composé | *avoir + participiu; fait, dit, pris* | [Passé composé](passe-compose-avoir.html) |
+    | Dire | *dis, dit, disons, dites, disent* | [Le verbe dire](verbe-dire.html) |
+    | Liaison | *les arbres, un petit ami* | [La liaison](liaison.html) |
+
+    [[lab recap]]
+
+    [[mini]]
+- id: controle
+  titlu: "Je vérifie mes savoir-faire"
+  toc: Verifică-te
+  md: |
+    Proba din manual: ordonezi o povestire la trecut, completezi un text cu cuvinte de la țară, alegi verbul și îl pui la passé composé, completezi cu *dire*.
+
+    :::rezolvat Exemplu rezolvat: passé composé
+    Pune la trecut: *Nous faisons une balade.*
+    - Auxiliar: *avons*.
+    - Participiul lui *faire*: *fait*.
+    - Răspuns: ***Nous avons fait** une balade.*
+    :::
+
+    :::randul Rândul tău: participiul
+    Pune la trecut: *Elle écrit une lettre.* → *Elle a ___ une lettre.*
+    raspuns: écrit
+    indiciu: *Écrire* → participiu neregulat.
+    rezolvare: *Elle a **écrit** une lettre.*
+    :::
+
+    Pentru **note**, fă și [testele recapitulative](teste-u7.html).
+
+    [[mini]]
+pe_scurt:
+- "**Passé composé = avoir + participiu**: **j'ai visité**."
+- "Neregulate: **eu, été, fait, dit, pris, mis, lu, bu, vu**."
+- "**dire**: **dis, dit, disons, dites, disent**."
+- "La țară: **potager, verger, champ, ferme**; animale: **poule, vache, mouton**."
+- "**Liaison**: **les arbres** /z/, **un petit ami** /t/."
+greseli:
+- ["vous disez", "*vous **dites***"]
+- ["il a fais", "*il a **fait***"]
+- ["les hérissons cu liaison", "*h aspirat*: fără legătură"]
+glosar:
+- ["le passé composé", "trecutul compus"]
+- ["un participe", "un participiu"]
+- ["un verger", "o livadă"]
+- ["une liaison", "o legătură"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je vérifie mes savoir-faire”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["projet-region.html", "Lecția anterioară: Projet de groupe : une région en diaporama"]
+- ["teste-u7.html", "Teste recapitulative cu notă"]
+intrebari:
+- {"id": "f7z-m1", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "„J'___ visité.”", "o": ["ai", "as", "a", "ont"], "a": 0, "e": "Ai."}
+- {"id": "f7z-m2", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "Participiul lui „boire”:", "o": ["bu", "boi", "boire", "boit"], "a": 0, "e": "Bu."}
+- {"id": "f7z-m3", "at": "controle", "sec": "controle", "t": "mcq", "q": "„Vous ___ la vérité.”", "o": ["dites", "disez", "disons", "disent"], "a": 0, "e": "Dites."}
+- {"id": "f7z-m4", "at": "controle", "sec": "controle", "t": "tf", "q": "Participiul lui „voir” e „vu”.", "a": true, "e": "Vu."}
+- {"id": "f7z-1", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Nous avons ___ un film.” (voir)", "o": ["vu", "voi", "voyé", "vois"], "a": 0, "e": "Vu."}
+- {"id": "f7z-2", "at": "final", "sec": "tableau", "t": "mcq", "q": "Pomul cu cireșe:", "o": ["un cerisier", "un pommier", "un poirier", "un prunier"], "a": 0, "e": "Cerisier."}
+- {"id": "f7z-3", "at": "final", "sec": "tableau", "t": "mcq", "q": "Cine dă lapte?", "o": ["la vache", "le mouton", "la poule", "le coq"], "a": 0, "e": "Vache."}
+- {"id": "f7z-4", "at": "final", "sec": "tableau", "t": "match", "q": "Asociază.", "pairs": [["faire", "fait"], ["dire", "dit"], ["prendre", "pris"], ["lire", "lu"]], "e": "Participii."}
+- {"id": "f7z-5", "at": "final", "sec": "tableau", "t": "tf", "q": "„Les arbres” are legătură cu /z/.", "a": true, "e": "/z/."}
+- {"id": "f7z-6", "at": "final", "sec": "controle", "t": "mcq", "q": "„Hier, j'___ un bon film.”", "o": ["ai vu", "vois", "suis vu", "avais voir"], "a": 0, "e": "Passé composé."}
+- {"id": "f7z-7", "at": "final", "sec": "controle", "t": "mcq", "q": "Negația corectă:", "o": ["Je n'ai pas dansé.", "Je ne pas ai dansé.", "Je n'ai dansé pas.", "Je ai ne pas dansé."], "a": 0, "e": "N'ai pas."}
+- {"id": "f7z-8", "at": "final", "sec": "controle", "t": "tf", "q": "Un „potager” e o grădină de legume.", "a": true, "e": "Potager."}

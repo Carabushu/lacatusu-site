@@ -1,0 +1,69 @@
+# Teste recapitulative, Limba franceză 7, Unitatea 7: Mes vacances à la campagne. Prefix id: rfr7- (nu se schimbă).
+unitate: 7
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "rfr7-a01", "t": "mcq", "lectie": "vacances-campagne", "sec": "alsace", "q": "Cum spui „am vizitat”?", "o": ["j'ai visité", "je visite", "je suis visité", "j'avais visité"], "a": 0, "e": "Passé composé."}
+- {"id": "rfr7-a02", "t": "mcq", "lectie": "vacances-campagne", "sec": "alsace", "q": "„Loger” înseamnă:", "o": ["a fi cazat", "a mânca", "a vizita", "a călători"], "a": 0, "e": "Loger."}
+- {"id": "rfr7-a03", "t": "mcq", "lectie": "vacances-campagne", "sec": "dialogue", "q": "Cum întrebi unde a fost cineva în vacanță?", "o": ["Où as-tu passé tes vacances ?", "Quand es-tu né ?", "Qui es-tu ?", "Combien coûte ?"], "a": 0, "e": "Où."}
+- {"id": "rfr7-a04", "t": "mcq", "lectie": "parler-passe", "sec": "temps", "q": "„Avant-hier” înseamnă:", "o": ["alaltăieri", "mâine", "ieri", "poimâine"], "a": 0, "e": "Alaltăieri."}
+- {"id": "rfr7-a05", "t": "mcq", "lectie": "parler-passe", "sec": "temps", "q": "„L'été dernier” înseamnă:", "o": ["vara trecută", "vara viitoare", "în vară acum", "toată vara"], "a": 0, "e": "Trecută."}
+- {"id": "rfr7-a06", "t": "mcq", "lectie": "parler-passe", "sec": "questions", "q": "„Quel temps a-t-il fait ?” cere:", "o": ["vremea", "ora", "prețul", "numele"], "a": 0, "e": "Temps."}
+- {"id": "rfr7-a07", "t": "mcq", "lectie": "a-la-campagne", "sec": "lieux", "q": "„Un potager” este:", "o": ["o grădină de legume", "o livadă", "un câmp", "un sat"], "a": 0, "e": "Potager."}
+- {"id": "rfr7-a08", "t": "mcq", "lectie": "a-la-campagne", "sec": "lieux", "q": "„Un verger” este:", "o": ["o livadă", "o fermă", "un drum", "un câmp"], "a": 0, "e": "Verger."}
+- {"id": "rfr7-a09", "t": "mcq", "lectie": "a-la-campagne", "sec": "fleurs", "q": "Pomul care dă mere:", "o": ["un pommier", "un poirier", "un cerisier", "un prunier"], "a": 0, "e": "Pommier."}
+- {"id": "rfr7-a10", "t": "mcq", "lectie": "animaux-ferme", "sec": "animaux", "q": "Cine dă lână?", "o": ["le mouton", "la vache", "la poule", "le coq"], "a": 0, "e": "Mouton."}
+- {"id": "rfr7-a11", "t": "mcq", "lectie": "animaux-ferme", "sec": "animaux", "q": "Cine face cocorico?", "o": ["le coq", "la poule", "le canard", "le cochon"], "a": 0, "e": "Coq."}
+- {"id": "rfr7-a12", "t": "mcq", "lectie": "animaux-ferme", "sec": "chat", "q": "„Les moustaches” sunt:", "o": ["mustățile", "ghearele", "urechile", "ochii"], "a": 0, "e": "Moustaches."}
+- {"id": "rfr7-a13", "t": "mcq", "lectie": "passe-compose-avoir", "sec": "formation", "q": "„J'___ dansé.”", "o": ["ai", "as", "a", "ont"], "a": 0, "e": "Ai."}
+- {"id": "rfr7-a14", "t": "mcq", "lectie": "passe-compose-avoir", "sec": "formation", "q": "Participiul lui „finir”:", "o": ["fini", "finit", "finé", "finis"], "a": 0, "e": "Fini."}
+- {"id": "rfr7-a15", "t": "mcq", "lectie": "passe-compose-avoir", "sec": "irreguliers", "q": "Participiul lui „faire”:", "o": ["fait", "fais", "faire", "faisé"], "a": 0, "e": "Fait."}
+- {"id": "rfr7-a16", "t": "mcq", "lectie": "verbe-dire", "sec": "conjugaison", "q": "„Vous ___ la vérité.”", "o": ["dites", "disez", "disons", "disent"], "a": 0, "e": "Dites."}
+- {"id": "rfr7-a17", "t": "mcq", "lectie": "verbe-dire", "sec": "conjugaison", "q": "„Il ___ bonjour.”", "o": ["dit", "dis", "disent", "dites"], "a": 0, "e": "Dit."}
+- {"id": "rfr7-a18", "t": "mcq", "lectie": "verbe-dire", "sec": "pratique", "q": "„Nous ___ non.”", "o": ["disons", "dites", "disent", "dis"], "a": 0, "e": "Disons."}
+- {"id": "rfr7-a19", "t": "mcq", "lectie": "liaison", "sec": "liaison", "q": "„Les arbres”: sunetul legăturii:", "o": ["/z/", "/t/", "/n/", "nu există"], "a": 0, "e": "/z/."}
+- {"id": "rfr7-a20", "t": "mcq", "lectie": "liaison", "sec": "liaison", "q": "„Un bon ami”: sunetul legăturii:", "o": ["/n/", "/z/", "/t/", "/r/"], "a": 0, "e": "/n/."}
+- {"id": "rfr7-a21", "t": "mcq", "lectie": "liaison", "sec": "pratique", "q": "„Mon petit ami”: sunetul:", "o": ["/t/", "/z/", "/n/", "/s/"], "a": 0, "e": "/t/."}
+- {"id": "rfr7-a22", "t": "mcq", "lectie": "lire-campagne", "sec": "texte-a", "q": "„Un vétérinaire” este:", "o": ["un medic veterinar", "un fermier", "un profesor", "un vânzător"], "a": 0, "e": "Vétérinaire."}
+- {"id": "rfr7-a23", "t": "mcq", "lectie": "village-prefere", "sec": "gagnants", "q": "Câștigătorul din 2022:", "o": ["Bergheim", "Esquelbecq", "Gordes", "Colmar"], "a": 0, "e": "Bergheim."}
+- {"id": "rfr7-a24", "t": "mcq", "lectie": "village-prefere", "sec": "emission", "q": "Cine votează satul preferat?", "o": ["publicul", "prezentatorul", "ministrul", "profesorii"], "a": 0, "e": "Public."}
+- {"id": "rfr7-a25", "t": "mcq", "lectie": "projet-region", "sec": "infos", "q": "„La superficie” este:", "o": ["suprafața", "locuitorii", "tradiția", "orașul"], "a": 0, "e": "Superficie."}
+- {"id": "rfr7-b01", "t": "tf", "lectie": "vacances-campagne", "sec": "dialogue", "q": "Hugo a logat la hotel.", "a": false, "e": "Chez des amis."}
+- {"id": "rfr7-b02", "t": "tf", "lectie": "parler-passe", "sec": "temps", "q": "„Enfin” se pune la sfârșitul povestirii.", "a": true, "e": "Sfârșit."}
+- {"id": "rfr7-b03", "t": "tf", "lectie": "a-la-campagne", "sec": "fleurs", "q": "Perce-neige crește sub zăpadă.", "a": true, "e": "Perce-neige."}
+- {"id": "rfr7-b04", "t": "tf", "lectie": "a-la-campagne", "sec": "lieux", "q": "Un „potager” e o livadă cu pomi.", "a": false, "e": "Legume."}
+- {"id": "rfr7-b05", "t": "tf", "lectie": "animaux-ferme", "sec": "animaux", "q": "Rața dă lapte.", "a": false, "e": "Nu."}
+- {"id": "rfr7-b06", "t": "tf", "lectie": "animaux-ferme", "sec": "chat", "q": "Pisica are „griffes”.", "a": true, "e": "Ghearele."}
+- {"id": "rfr7-b07", "t": "tf", "lectie": "passe-compose-avoir", "sec": "irreguliers", "q": "Participiul lui „voir” e „vu”.", "a": true, "e": "Vu."}
+- {"id": "rfr7-b08", "t": "tf", "lectie": "passe-compose-avoir", "sec": "formation", "q": "Participiul verbelor în -er se termină în -é.", "a": true, "e": "-é."}
+- {"id": "rfr7-b09", "t": "tf", "lectie": "verbe-dire", "sec": "conjugaison", "q": "„Vous disez” e corect.", "a": false, "e": "Dites."}
+- {"id": "rfr7-b10", "t": "tf", "lectie": "verbe-dire", "sec": "pratique", "q": "„Ils disent” e forma corectă.", "a": true, "e": "Disent."}
+- {"id": "rfr7-b11", "t": "tf", "lectie": "liaison", "sec": "pratique", "q": "Se face legătura înaintea unui h aspirat.", "a": false, "e": "Nu."}
+- {"id": "rfr7-b12", "t": "tf", "lectie": "liaison", "sec": "liaison", "q": "Legătura apare între consoană finală și vocală.", "a": true, "e": "Vocală."}
+- {"id": "rfr7-b13", "t": "tf", "lectie": "lire-campagne", "sec": "texte-a", "q": "Mama e alergică la părul de pisică.", "a": true, "e": "Chat."}
+- {"id": "rfr7-b14", "t": "tf", "lectie": "lire-campagne", "sec": "texte-b", "q": "Textul spune că elevii dorm la fermă.", "a": false, "e": "On ne sait pas."}
+- {"id": "rfr7-b15", "t": "tf", "lectie": "village-prefere", "sec": "emission", "q": "Stéphane Bern decide câștigătorul.", "a": false, "e": "Publicul."}
+- {"id": "rfr7-b16", "t": "tf", "lectie": "village-prefere", "sec": "gagnants", "q": "Esquelbecq e în Hauts-de-France.", "a": true, "e": "Hauts-de-France."}
+- {"id": "rfr7-b17", "t": "tf", "lectie": "projet-region", "sec": "infos", "q": "Franța are 13 regiuni metropolitane.", "a": true, "e": "13."}
+- {"id": "rfr7-c01", "t": "fill", "lectie": "passe-compose-avoir", "sec": "formation", "q": "J'___ dansé et nous ___ voyagé.", "a": ["ai", "avons"], "o": ["ai", "avons", "as", "ont"], "e": "Ai; avons."}
+- {"id": "rfr7-c02", "t": "fill", "lectie": "passe-compose-avoir", "sec": "irreguliers", "q": "Elle a ___ une lettre et ils ont ___ un film.", "a": ["écrit", "vu"], "o": ["écrit", "vu", "fait", "pris"], "e": "Écrit; vu."}
+- {"id": "rfr7-c03", "t": "fill", "lectie": "verbe-dire", "sec": "conjugaison", "q": "Je ___ oui, vous ___ non et ils ___ bonjour.", "a": ["dis", "dites", "disent"], "o": ["dis", "dites", "disent", "dit"], "e": "Dire."}
+- {"id": "rfr7-c04", "t": "fill", "lectie": "a-la-campagne", "sec": "fleurs", "q": "Une pomme → un ___ ; une cerise → un ___.", "a": ["pommier", "cerisier"], "o": ["pommier", "cerisier", "prunier", "poirier"], "e": "-ier."}
+- {"id": "rfr7-c05", "t": "fill", "lectie": "animaux-ferme", "sec": "animaux", "q": "La ___ donne du lait et le ___ donne de la laine.", "a": ["vache", "mouton"], "o": ["vache", "mouton", "poule", "coq"], "e": "Vache; mouton."}
+- {"id": "rfr7-c06", "t": "fill", "lectie": "parler-passe", "sec": "temps", "q": "___ , j'ai lu ; ___ , j'ai fini mes devoirs.", "a": ["D'abord", "enfin"], "o": ["D'abord", "enfin", "puis", "jamais"], "e": "D'abord; enfin."}
+- {"id": "rfr7-c07", "t": "fill", "lectie": "vacances-campagne", "sec": "alsace", "q": "J'ai ___ une ferme et j'ai ___ un kouglof.", "a": ["visité", "goûté"], "o": ["visité", "goûté", "logé", "admiré"], "e": "Visité; goûté."}
+- {"id": "rfr7-d01", "t": "match", "lectie": "passe-compose-avoir", "sec": "irreguliers", "q": "Infinitivul și participiul.", "coloane": ["Infinitiv", "Participiu"], "pairs": [["faire", "fait"], ["dire", "dit"], ["prendre", "pris"], ["boire", "bu"]], "e": "Participii."}
+- {"id": "rfr7-d02", "t": "match", "lectie": "verbe-dire", "sec": "conjugaison", "q": "Pronumele și forma.", "coloane": ["Pronume", "Forma"], "pairs": [["je", "dis"], ["il", "dit"], ["vous", "dites"], ["ils", "disent"]], "e": "Dire."}
+- {"id": "rfr7-d03", "t": "match", "lectie": "animaux-ferme", "sec": "animaux", "q": "Animalul și sunetul.", "coloane": ["Animal", "Sunet"], "pairs": [["le chat", "miaule"], ["le chien", "aboie"], ["le cochon", "grogne"], ["le coq", "chante"]], "e": "Sunete."}
+- {"id": "rfr7-d04", "t": "match", "lectie": "a-la-campagne", "sec": "fleurs", "q": "Fructul și pomul.", "coloane": ["Fruct", "Pom"], "pairs": [["une poire", "un poirier"], ["une cerise", "un cerisier"], ["une prune", "un prunier"], ["une fraise", "un fraisier"]], "e": "-ier."}
+- {"id": "rfr7-d05", "t": "match", "lectie": "liaison", "sec": "liaison", "q": "Expresia și sunetul.", "coloane": ["Expresie", "Sunet"], "pairs": [["les arbres", "/z/"], ["un petit ami", "/t/"], ["un avion", "/n/"], ["les hérissons", "fără legătură"]], "e": "Liaison."}
+- {"id": "rfr7-d06", "t": "match", "lectie": "parler-passe", "sec": "temps", "q": "Franceza și româna.", "coloane": ["Franceză", "Română"], "pairs": [["hier", "ieri"], ["avant-hier", "alaltăieri"], ["la semaine passée", "săptămâna trecută"], ["l'été dernier", "vara trecută"]], "e": "Indicatori."}
+- {"id": "rfr7-d07", "t": "match", "lectie": "village-prefere", "sec": "gagnants", "q": "Elementul și ce știm.", "coloane": ["Element", "Răspuns"], "pairs": [["Bergheim", "Alsacia"], ["Esquelbecq", "Hauts-de-France"], ["Stéphane Bern", "prezentatorul emisiunii"]], "e": "Sate."}
+- {"id": "rfr7-e01", "t": "mcq", "aplicatie": true, "lectie": "passe-compose-avoir", "sec": "irreguliers", "q": "Elle écrit une lettre. La trecut: „Elle a ___ une lettre.”", "e": "Écrit.", "o": ["écrit", "écrire", "écrivé", "écris"], "a": 0}
+- {"id": "rfr7-e02", "t": "mcq", "aplicatie": true, "lectie": "passe-compose-avoir", "sec": "formation", "q": "Pune la trecut: „Nous faisons une balade.”", "e": "Avoir + fait.", "o": ["Nous avons fait une balade.", "Nous sommes fait une balade.", "Nous faisons fait une balade.", "Nous avons faisé une balade."], "a": 0}
+- {"id": "rfr7-e03", "t": "fill", "aplicatie": true, "lectie": "verbe-dire", "sec": "pratique", "q": "Vous ne ___ jamais non ; nous ___ « au revoir ».", "e": "Dites; disons.", "a": ["dites", "disons"], "o": ["dites", "disons", "disent", "dis"]}
+- {"id": "rfr7-e04", "t": "mcq", "aplicatie": true, "lectie": "liaison", "sec": "pratique", "q": "În „Nous aimons les animaux” legăturile sunt:", "e": "/z/.", "o": ["nous_aimons, les_animaux", "nous aimons, les animaux fără legătură", "doar nous_aimons", "nicio legătură"], "a": 0}
+- {"id": "rfr7-e05", "t": "mcq", "aplicatie": true, "lectie": "a-la-campagne", "sec": "lieux", "q": "Cultivi legume. Unde?", "e": "Potager.", "o": ["dans un potager", "dans un verger", "dans un village", "pe un drum"], "a": 0}
+- {"id": "rfr7-e06", "t": "fill", "aplicatie": true, "lectie": "animaux-ferme", "sec": "animaux", "q": "Le chien ___ et le chat ___.", "e": "Sunete.", "a": ["aboie", "miaule"], "o": ["aboie", "miaule", "grogne", "chante"]}
+- {"id": "rfr7-e07", "t": "mcq", "aplicatie": true, "lectie": "village-prefere", "sec": "emission", "q": "Cine decide câștigătorul „Village préféré”?", "e": "Vot public.", "o": ["publicul prin vot", "prezentatorul", "un ministru", "sorții"], "a": 0}
+- {"id": "rfr7-e08", "t": "mcq", "aplicatie": true, "lectie": "parler-passe", "sec": "questions", "q": "Cum întrebi cât a durat vacanța?", "e": "Durée.", "o": ["Combien de temps a duré ton séjour ?", "Où as-tu passé ton séjour ?", "Qui a duré ton séjour ?", "Quand a duré ton séjour ?"], "a": 0}

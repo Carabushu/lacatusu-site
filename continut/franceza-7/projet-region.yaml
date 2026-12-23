@@ -1,0 +1,94 @@
+slug: projet-region
+titlu: "Projet de groupe : une région en diaporama"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 10 din 10"
+intrebare: "Cum prezinți o regiune din România într-un diaporama, în franceză?"
+intro: "**Proiectul unității**: în grupe de câte șase, faceți un **diaporama** despre o **regiune din țara voastră**. Rubrica *J'explore Internet*: cauți informații despre una din cele **13 regiuni metropolitane ale Franței**."
+durata: cam 20 de minute
+descriere: "Proiect de grup în franceză, clasa a VII-a: un diaporama, une région, la Transylvanie, superficie, habitants, traditions, J'explore Internet, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🗺️</text><text x="290" y="150" font-size="90" text-anchor="middle">🖼️</text><text x="110" y="300" font-size="90" text-anchor="middle">🏰</text><text x="290" y="300" font-size="90" text-anchor="middle">🎤</text></svg>
+ghiceste:
+  intrebare: "Ce informații pui într-o prezentare de regiune?"
+  variante: "a) poziția, suprafața, locuitorii, tradițiile · b) doar o poză · c) doar numele"
+  raspuns: |
+    **a) poziția, suprafața, locuitorii, tradițiile.** Manualul cere să **ierarhizezi** informațiile: întâi poziția, apoi detaliile.
+sectiuni:
+- id: etapes
+  titlu: "Les étapes"
+  toc: Etapele
+  md: |
+    :::ordine Etapele proiectului
+    intrebare: Pune etapele proiectului în ordine.
+    - Former des groupes de six élèves || Grupuri de câte șase.
+    - Choisir une région || Alegeți regiunea.
+    - Se documenter et hiérarchiser les informations || Căutați și ordonați informațiile.
+    - Insérer des photos || Adăugați imagini libere, cu sursa.
+    - Présenter oralement et répondre aux questions || Prezentarea orală.
+    :::
+
+    **Model (scris de noi): Transilvania**
+
+    *La Transylvanie est une région située au centre de la Roumanie. On y trouve des châteaux, des forteresses médiévales, des villages traditionnels et des mines de sel. Les villes importantes sont Sibiu, Brașov et Cluj-Napoca.*
+
+    [[lab region]]
+
+    [[mini]]
+- id: infos
+  titlu: "Les informations"
+  toc: Informațiile
+  md: |
+    **Ce intră în diaporama:** *où elle est située* (poziția), *sa superficie* (suprafața), *le nombre d'habitants* (locuitorii), *ses traditions* (tradițiile), *ses spécialités* (specialitățile), *ses villes importantes* (orașele importante).
+
+    *J'explore Internet:* alege una dintre cele **13 regiuni** metropolitane ale Franței (*Bretagne, Normandie, Alsace…*) și compară cu colegii. *Aimerais-tu visiter cette région ? Pourquoi ?*
+
+    :::rezolvat Exemplu rezolvat: ce întrebare?
+    Care întrebare cere locul unei regiuni?
+    - Locul = *où*.
+    - Propoziția: *Où est-elle située ?*
+    - Răspuns: ***Où** est-elle située ?*
+    :::
+
+    :::randul Rândul tău: cuvântul
+    Completează: *La Transylvanie est ___ au centre de la Roumanie.* (situată, feminin)
+    raspuns: située
+    indiciu: Participiu feminin singular.
+    rezolvare: *La Transylvanie est **située** au centre de la Roumanie.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Diaporama: **poziția, suprafața, locuitorii, tradițiile, specialitățile**."
+- "Etape: **grupuri → regiune → documentare → imagini → prezentare**."
+- "**Une région** e **située** (acord feminin)."
+- "Franța are **13 regiuni metropolitane** (+ Outre-mer)."
+- "Imagini: **licență liberă**, cu **sursa**."
+greseli:
+- ["le région", "*la* région"]
+- ["située la", "*située **au centre***"]
+- ["fără sursă la poză", "autor + licență"]
+glosar:
+- ["un diaporama", "o prezentare de diapozitive"]
+- ["une région", "o regiune"]
+- ["la superficie", "suprafața"]
+- ["les habitants", "locuitorii"]
+- ["une tradition", "o tradiție"]
+- ["une forteresse", "o fortăreață"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Projet de groupe + J'explore Internet”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Regiunile Franței](https://fr.wikipedia.org/wiki/R%C3%A9gion_fran%C3%A7aise) (Wikipedia): 13 regiuni metropolitane."
+linkuri_subsol:
+- ["village-prefere.html", "Lecția anterioară: Je m'informe : Le village préféré des Français"]
+- ["mes-vacances-a-la-campagne.html", "Lecția următoare: Recapitulare : Mes vacances à la campagne"]
+intrebari:
+- {"id": "f7j-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas:", "o": ["grupuri de șase", "prezentare", "imagini", "vot"], "a": 0, "e": "Grupuri."}
+- {"id": "f7j-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "„Un diaporama” este:", "o": ["o prezentare cu diapozitive", "un tablou", "o hartă", "un dicționar"], "a": 0, "e": "Diaporama."}
+- {"id": "f7j-m3", "at": "infos", "sec": "infos", "t": "mcq", "q": "„La superficie” este:", "o": ["suprafața", "locuitorii", "tradiția", "orașul"], "a": 0, "e": "Superficie."}
+- {"id": "f7j-m4", "at": "infos", "sec": "infos", "t": "tf", "q": "Franța are 13 regiuni metropolitane.", "a": true, "e": "13."}
+- {"id": "f7j-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["prezentarea orală", "alegerea", "imaginile", "documentarea"], "a": 0, "e": "Orală."}
+- {"id": "f7j-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "Câți elevi într-un grup?", "o": ["șase", "doi", "zece", "unul"], "a": 0, "e": "Șase."}
+- {"id": "f7j-3", "at": "final", "sec": "infos", "t": "mcq", "q": "„Les habitants” sunt:", "o": ["locuitorii", "tradițiile", "castelele", "drumurile"], "a": 0, "e": "Habitants."}
+- {"id": "f7j-4", "at": "final", "sec": "infos", "t": "match", "q": "Asociază.", "pairs": [["la superficie", "suprafața"], ["les habitants", "locuitorii"], ["une tradition", "o tradiție"], ["une ville", "un oraș"]], "e": "Informații."}
+- {"id": "f7j-5", "at": "final", "sec": "infos", "t": "tf", "q": "Imaginile au nevoie de sursă și licență liberă.", "a": true, "e": "Sursa."}
+- {"id": "f7j-6", "at": "final", "sec": "infos", "t": "mcq", "q": "„Où est-elle située ?” cere:", "o": ["locul", "data", "motivul", "prețul"], "a": 0, "e": "Locul."}
+- {"id": "f7j-7", "at": "final", "sec": "etapes", "t": "tf", "q": "Prezentarea se termină cu întrebările colegilor.", "a": true, "e": "Répondre."}
+- {"id": "f7j-8", "at": "final", "sec": "infos", "t": "mcq", "q": "„Une région” e de genul:", "o": ["feminin", "masculin", "neutru", "plural"], "a": 0, "e": "La région."}

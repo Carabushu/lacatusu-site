@@ -1,0 +1,95 @@
+slug: village-prefere
+titlu: "Je m'informe : Le village préféré des Français"
+eticheta: "Limba franceză · Unitatea 7 · Lecția 9 din 10"
+intrebare: "Cum aleg francezii „satul lor preferat” și ce au câștigat Bergheim și Esquelbecq?"
+intro: "Rubrica *Je m'informe*: **Le Village préféré des Français**: o emisiune TV în care fiecare regiune propune un sat, iar publicul **votează**. Afli ce spune manualul și ce se verifică pe surse."
+durata: cam 20 de minute
+descriere: "Le Village préféré des Français în franceză, clasa a VII-a: emisiune TV, Stéphane Bern, Bergheim, Esquelbecq, sate frumoase, vot, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🏘️</text><text x="290" y="150" font-size="90" text-anchor="middle">🗳️</text><text x="110" y="300" font-size="90" text-anchor="middle">🏰</text><text x="290" y="300" font-size="90" text-anchor="middle">🍇</text></svg>
+ghiceste:
+  intrebare: "Cine alege satul preferat al francezilor?"
+  variante: "a) publicul, prin vot · b) prezentatorul · c) un ministru"
+  raspuns: |
+    **a) publicul, prin vot.** Prezentatorul (Stéphane Bern) conduce emisiunea; nu el decide câștigătorul.
+sectiuni:
+- id: emission
+  titlu: "L'émission"
+  toc: Emisiunea
+  md: |
+    **Le Village préféré des Français** este o emisiune de televiziune prezentată de **Stéphane Bern** și difuzată pe **France 3**. Fiecare **regiune** alege un sat care o reprezintă; satele sunt prezentate în scurte reportaje, apoi **publicul votează**.
+
+    :::cards
+    **un village candidat** *il représente sa région*
+    **le public** *il vote pour son village préféré*
+    **le gagnant** *le village qui remporte le vote*
+    :::
+
+    [[lab emission]]
+
+    [[mini]]
+- id: gagnants
+  titlu: "Les gagnants"
+  toc: Câștigătorii
+  md: |
+    - **2022:** **Bergheim**, sat medieval din **Alsacia** (Grand-Est), cu **vii**, **case cu cadre de lemn** (*maisons à colombages*), **ziduri medievale** bine păstrate.
+    - **2023:** **Esquelbecq**, sat flamand din **Hauts-de-France**, cu **Grand'Place** (piața mare), **case din cărămidă** și un **castel**.
+
+    :::test
+    Manualul dă date despre emisiune (televiziune, vot public, 2022 și 2023). La test scrii ce spune manualul.
+    ---
+    Emisiunea continuă în fiecare an cu alte sate; câștigătorii din 2022 (Bergheim) și 2023 (Esquelbecq) sunt cei prezentați aici. Informațiile despre emisiune se actualizează mereu, deci verifică pe site-ul France Télévisions.
+    :::
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *C'est Stéphane Bern qui décide du village gagnant.*
+    - Textul: *le public est invité à voter*.
+    - Publicul alege, nu prezentatorul.
+    - Răspuns: **fals**.
+    :::
+
+    :::randul Rândul tău: care sat?
+    Care sat din Alsacia a câștigat în 2022? Un cuvânt.
+    raspuns: Bergheim
+    indiciu: Are vii și zid medieval.
+    rezolvare: **Bergheim.**
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Emisiune: **Le Village préféré des Français**, **Stéphane Bern**, **France 3**."
+- "**Publicul votează** satul preferat."
+- "**2022**: **Bergheim** (Alsacia); **2023**: **Esquelbecq** (Hauts-de-France)."
+- "**Maisons à colombages** = case cu cadre de lemn."
+- "Fiecare **regiune** propune un sat."
+greseli:
+- ["Bern decide câștigătorul", "*publicul* decide, prin vot"]
+- ["Bergheim în Bretania", "Bergheim e în **Alsacia**"]
+- ["Esquelbecq 2022", "Esquelbecq: **2023**"]
+glosar:
+- ["un village", "un sat"]
+- ["une région", "o regiune"]
+- ["voter", "a vota"]
+- ["le gagnant", "câștigătorul"]
+- ["des maisons à colombages", "case cu cadre de lemn"]
+- ["des remparts", "ziduri de apărare"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je m'informe : Le Village préféré des Français”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Le Village préféré des Français](https://fr.wikipedia.org/wiki/Le_Village_pr%C3%A9f%C3%A9r%C3%A9_des_Fran%C3%A7ais) (Wikipedia): emisiunea și câștigătorii."
+- "[Bergheim](https://fr.wikipedia.org/wiki/Bergheim_(Haut-Rhin)) (Wikipedia)."
+linkuri_subsol:
+- ["lire-campagne.html", "Lecția anterioară: Je lis et je comprends : animaux et campagne"]
+- ["projet-region.html", "Lecția următoare: Projet de groupe : une région en diaporama"]
+intrebari:
+- {"id": "f7i-m1", "at": "emission", "sec": "emission", "t": "mcq", "q": "Cine votează?", "o": ["publicul", "prezentatorul", "ministrul", "profesorii"], "a": 0, "e": "Public."}
+- {"id": "f7i-m2", "at": "emission", "sec": "emission", "t": "mcq", "q": "Pe ce canal e difuzată emisiunea?", "o": ["France 3", "TF1", "Arte", "M6"], "a": 0, "e": "France 3."}
+- {"id": "f7i-m3", "at": "gagnants", "sec": "gagnants", "t": "mcq", "q": "Câștigătorul din 2022:", "o": ["Bergheim", "Esquelbecq", "Gordes", "Colmar"], "a": 0, "e": "Bergheim."}
+- {"id": "f7i-m4", "at": "gagnants", "sec": "gagnants", "t": "tf", "q": "Esquelbecq e în Hauts-de-France.", "a": true, "e": "Hauts-de-France."}
+- {"id": "f7i-1", "at": "final", "sec": "emission", "t": "mcq", "q": "„Voter” înseamnă:", "o": ["a vota", "a vedea", "a vinde", "a vizita"], "a": 0, "e": "Voter."}
+- {"id": "f7i-2", "at": "final", "sec": "emission", "t": "mcq", "q": "Cine prezintă emisiunea?", "o": ["Stéphane Bern", "un ministru", "un actor oarecare", "nimeni"], "a": 0, "e": "Bern."}
+- {"id": "f7i-3", "at": "final", "sec": "gagnants", "t": "mcq", "q": "„Maisons à colombages”:", "o": ["case cu cadre de lemn", "castele", "colibe", "blocuri"], "a": 0, "e": "Colombages."}
+- {"id": "f7i-4", "at": "final", "sec": "gagnants", "t": "match", "q": "Asociază.", "pairs": [["Bergheim", "2022"], ["Esquelbecq", "2023"], ["Bergheim", "Alsacia"], ["Esquelbecq", "Hauts-de-France"]], "e": "Câștigători."}
+- {"id": "f7i-5", "at": "final", "sec": "emission", "t": "tf", "q": "Fiecare regiune propune un sat.", "a": true, "e": "Un village."}
+- {"id": "f7i-6", "at": "final", "sec": "emission", "t": "tf", "q": "Stéphane Bern decide câștigătorul.", "a": false, "e": "Publicul."}
+- {"id": "f7i-7", "at": "final", "sec": "gagnants", "t": "mcq", "q": "Esquelbecq are în centru:", "o": ["Grand'Place", "un port", "un deșert", "un aeroport"], "a": 0, "e": "Grand'Place."}
+- {"id": "f7i-8", "at": "final", "sec": "gagnants", "t": "tf", "q": "Bergheim are ziduri medievale păstrate.", "a": true, "e": "Remparts."}
