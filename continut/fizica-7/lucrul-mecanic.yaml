@@ -1,0 +1,191 @@
+slug: lucrul-mecanic
+titlu: "Lucrul mecanic efectuat de forțe constante. Unitatea de măsură"
+eticheta: "Fizică · Unitatea 3 · Lecția 1 din 7"
+intrebare: "De ce nu faci lucru mecanic când ții o halteră nemișcată, deși obosești?"
+intro: "În viața de zi cu zi „lucrul” înseamnă efort. În fizică, **lucrul mecanic** apare doar când o forță **mută** ceva. Afli formula **L = F · d · cos α**, unitatea **joule** și cum recunoști lucrul **motor**, **rezistent** sau **nul**."
+durata: cam 35 de minute
+descriere: "Lucrul mecanic pentru clasa a VII-a: formula L = F · d · cos α, joule, lucru mecanic motor, rezistent și nul, lucrul greutății și al forței elastice, interpretarea grafică, probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O sanie trasă de un fir care face un unghi cu deplasarea: forța F, unghiul α, distanța d și formula L = F · d · cos α">
+  <path d="M20 290 H380" stroke="#fff" stroke-width="4"/>
+  <rect x="120" y="236" width="110" height="54" rx="8" fill="#fff"/>
+  <path d="M230 250 L330 170" stroke="#e9c46a" stroke-width="5" stroke-linecap="round"/><path d="M330 170 l-20 4 l10 14z" fill="#e9c46a"/>
+  <path d="M262 250 A32 32 0 0 0 256 232" fill="none" stroke="#e9c46a" stroke-width="3"/>
+  <g stroke="#fff" stroke-width="3"><path d="M120 330 H330"/><path d="M120 318 V342 M330 318 V342"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="350" y="160" font-size="24" fill="#e9c46a">F</text><text x="236" y="222" font-size="22" fill="#e9c46a">α</text><text x="225" y="372" font-size="22">d</text><text x="200" y="70" font-size="26">L = F · d · cos α</text></g>
+  </svg>
+desen_note:
+  "F": "Forța constantă cu care tragi de sanie, în newtoni."
+  "α": "Unghiul dintre forță și direcția deplasării. Doar componenta F · cos α mută sania."
+  "d": "Deplasarea punctului de aplicație al forței, în metri."
+  "L = F · d · cos α": "Lucrul mecanic al unei forțe constante, în jouli. Pentru α = 0° devine simplu L = F · d."
+ghiceste:
+  intrebare: "Un halterofil ține haltera nemișcată deasupra capului timp de 10 secunde. Ce lucru mecanic efectuează forța cu care o ține?"
+  variante: "a) Mare, pentru că haltera e grea · b) Zero, pentru că haltera nu se mută · c) Cât greutatea ei înmulțită cu 10 s"
+  raspuns: |
+    **b)** Lucrul mecanic depinde de **forță** și de **deplasare**. Haltera stă pe loc, deci punctul de aplicație al forței nu se mută: **L = 0**. Mușchii obosesc totuși, pentru că se contractă mereu în interior, dar asta nu e lucru mecanic în sens fizic.
+toc_extra:
+- [variabile, romania, În România]
+sectiuni:
+- id: ideea
+  titlu: "Când se face lucru mecanic?"
+  toc: Ideea
+  md: |
+    În limbajul de zi cu zi „lucru” poate fi și o temă scrisă sau o problemă rezolvată. La fizică, **lucrul mecanic** are o regulă strictă: o **forță** acționează asupra unui corp și îl **deplasează**.
+
+    :::box Regula
+    Dacă sub acțiunea unei forțe **punctul ei de aplicație se deplasează**, forța efectuează **lucru mecanic**. Dacă nu se deplasează, lucrul mecanic este **zero**.
+    :::
+
+    | Situația | Lucru mecanic? | De ce |
+    |---|---|---|
+    | Halterofilul ține haltera nemișcată | **nu** (L = 0) | punctul de aplicație al forței nu se mută |
+    | Tinerii împing o mașină care se mișcă | **da** | forța deplasează mașina |
+    | Duci un ghiozdan pe orizontală | **nu** (pentru forța care îl ține) | forța e verticală, deplasarea e orizontală |
+    | Cade o picătură de ploaie | **da** | greutatea deplasează picătura |
+
+    [[mini]]
+- id: formula
+  titlu: "L = F · d și unitatea joule"
+  toc: Formula
+  md: |
+    Cel mai simplu caz: o forță **constantă F**, paralelă cu deplasarea și în sensul ei, mută corpul pe distanța **d**.
+
+    :::box Definiție
+    **L = F · d**. Lucrul mecanic este o mărime **scalară**. În SI se măsoară în **joule (J)**: **1 J = 1 N · m**.
+    :::
+
+    Un joule este lucrul mecanic efectuat de o forță constantă de **1 N** care își deplasează punctul de aplicație pe **1 m**, în sensul forței. Aproximativ, ridici o roșie mică (circa 100 g, adică 1 N) cu un metru și faci un joule.
+
+    :::rezolvat Exemplu rezolvat: ladă trasă pe orizontală
+    Tragi o ladă pe podea cu o forță orizontală constantă de **80 N**, pe **6 m**. Ce lucru mecanic efectuezi?
+    - Forța e paralelă cu deplasarea, deci **L = F · d**.
+    - L = 80 N · 6 m = **480 J**.
+    :::
+
+    :::randul Rândul tău: cutia ridicată
+    Ridici uniform o cutie, cu o forță verticală de **50 N**, pe **4 m** în sus. Ce lucru mecanic efectuezi, în jouli?
+    raspuns: 200 | J
+    indiciu: Forța și deplasarea au aceeași direcție și același sens: L = F · d.
+    rezolvare: L = F · d = 50 · 4 = **200 J**.
+    :::
+
+    :::sci De unde vine numele „joule”
+    Unitatea poartă numele fizicianului englez **James Prescott Joule** (1818–1889). El a arătat că lucrul mecanic și căldura se pot transforma unul în altul în raport fix. Manualul vorbește despre un experiment din 1842; în sursele istorice, ideea echivalenței dintre căldură și lucru mecanic apare în **1843**, iar experimentele cu frecare au fost publicate în **1845**. La test, reține doar că joule-ul îi poartă numele.
+    :::
+
+    [[mini]]
+- id: unghi
+  titlu: "Forța oblică: L = F · d · cos α"
+  toc: Forță oblică
+  md: |
+    Cum tragi o sanie cu un fir, forța nu e paralelă cu solul, ci face un **unghi α** cu deplasarea. O descompui în două componente:
+
+    :::cards
+    **F∥ = F · cos α** componenta paralelă cu deplasarea: ea mută corpul.
+    **F⊥ = F · sin α** componenta perpendiculară: nu mută nimic pe direcția deplasării.
+    :::
+
+    Doar componenta paralelă contează, deci:
+
+    :::box Formula generală
+    **L = F · d · cos α**, valabilă pentru orice forță constantă și orice unghi α.
+    :::
+
+    :::cards
+    **α = 0°** cos = 1: **L = F · d**, lucru **motor** (L > 0).
+    **α = 90°** cos = 0: **L = 0**. Forța perpendiculară pe deplasare nu face lucru (greutatea și normala pe o masă orizontală).
+    **α = 180°** cos = −1: **L = −F · d**, lucru **rezistent** (L < 0), cum e frecarea.
+    :::
+
+    O forță care lucrează **în sensul** deplasării efectuează lucru mecanic **motor** (forța motoare). Una care lucrează **împotriva** deplasării efectuează lucru mecanic **rezistent** (forța rezistentă), de exemplu greutatea unui corp pe care îl ridici.
+
+    :::rezolvat Exemplu rezolvat: sania trasă cu un fir oblic
+    Alexandru trage o sanie pe un drum orizontal cu o forță de **210 N**, printr-un fir care face **45°** cu direcția deplasării. Deplasarea e de **19 m**. Ce lucru mecanic efectuează forța?
+    - Forța face un unghi cu deplasarea, deci folosim **L = F · d · cos α**.
+    - L = 210 N · 19 m · cos 45° = 3 990 · 0,7071 J.
+    - **L ≈ 2 821 J**.
+    :::
+
+    :::randul Rândul tău: forța oblică
+    O forță de **100 N** face un unghi de **60°** cu deplasarea și își deplasează punctul de aplicație pe **10 m**. Ce lucru mecanic efectuează, în jouli? (cos 60° = 0,5)
+    raspuns: 500 | J
+    indiciu: L = F · d · cos α.
+    rezolvare: L = 100 · 10 · 0,5 = **500 J**.
+    :::
+
+    [[lab unghi]]
+
+    Dacă asupra corpului acționează **mai multe forțe**, lucrul mecanic **total** este suma algebrică (cu semn!) a lucrurilor mecanice ale fiecărei forțe.
+
+    :::box Exemplu rezolvat: tractor și frecare
+    Un tractor trage pe **20 m** o sanie cu o forță de **5 000 N**, care face **30°** cu solul. Frecarea constantă este **3 500 N**.
+
+    Lucrul forței de tracțiune: 5 000 · 20 · cos 30° ≈ **86 603 J**. Lucrul frecării: 3 500 · 20 · cos 180° = **−70 000 J**. Greutatea și normala sunt perpendiculare pe deplasare: **0**.
+
+    Lucrul total: 86 603 − 70 000 = **16 603 J**.
+    :::
+
+    [[mini]]
+- id: variabile
+  titlu: "Lucrul greutății, al forței elastice și aria sub grafic"
+  toc: Alte forțe
+  md: |
+    **Greutatea.** Un corp de masă m care cade de la înălțimea h: **L_G = G · h = m · g · h** (pozitiv, greutatea e forță motoare). Dacă îl **urci** la înălțimea h, lucrul greutății are același modul, dar e **negativ** (−m · g · h). Dacă îl muți **orizontal**, lucrul greutății este **zero**.
+
+    **Forța elastică.** Un resort de constantă elastică **k** alungit cu **Δl** are o forță care **crește** pe măsură ce îl întinzi. Forța nu e constantă, deci nu poți aplica direct L = F · d. Lucrul ei (rezistent, când întinzi resortul) este:
+
+    :::box Lucrul forței elastice
+    **L = − k · (Δl)² / 2**. Semnul „−” arată că forța elastică se opune alungirii.
+    :::
+
+    **Interpretarea grafică.** Dacă desenezi forța F în funcție de distanța d, **lucrul mecanic este numeric egal cu aria** dintre grafic și axa distanțelor. Pentru o forță constantă aria e un dreptunghi (F · d). Pentru resort aria e un triunghi (de aici factorul 1/2).
+
+    :::ro Transfăgărășan
+    Șoseaua **Transfăgărășan** (DN7C) urcă până la **2 042 m** altitudine, cel mai înalt punct al ei, și a fost inaugurată în **1974**. Exemplu de calcul, cu cifre rotunde: o mașină de 1 000 kg care urcă 1 000 m pe verticală. Greutatea ei efectuează un lucru **rezistent**: L = −m · g · h = −1 000 · 10 · 1 000 = **−10 000 000 J = −10 MJ**. Motorul trebuie să efectueze cel puțin același lucru, motor.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Lucru mecanic** se efectuează doar când punctul de aplicație al **forței** se **deplasează**; **L = F · d · cos α** pentru o forță constantă."
+- "Unitatea de măsură în SI este **joule**: **1 J = 1 N · m**. Lucrul mecanic este o mărime **scalară**."
+- "**α = 0°**: lucru **motor** (L > 0). **α = 180°**: lucru **rezistent** (L < 0). **α = 90°**: **L = 0**."
+- "Lucrul greutății: **L_G = ± m · g · h** (+ la cădere, − la urcare, 0 pe orizontală)."
+- "Lucrul **total** este suma cu semn a lucrurilor mecanice ale tuturor forțelor."
+- "Lucrul mecanic este numeric egal cu **aria** de sub graficul forței în funcție de distanță."
+greseli:
+- ["Ții o greutate nemișcată, deci faci lucru mecanic.", "Fără deplasare, lucrul mecanic este zero, oricât de mare e forța."]
+- ["Lucrul mecanic al frecării e pozitiv, fiindcă frecarea există.", "Frecarea se opune deplasării (α = 180°): lucrul ei e negativ, rezistent."]
+- ["Unitatea lucrului mecanic este newtonul.", "Newtonul măsoară forța. Lucrul mecanic se măsoară în joule (1 J = 1 N · m)."]
+- ["Lucrul mecanic e o mărime vectorială, ca forța.", "Este scalară: are valoare și semn, dar nu direcție."]
+glosar:
+- [lucru mecanic, "mărime fizică scalară egală cu F · d · cos α, efectuată de o forță care își deplasează punctul de aplicație"]
+- [joule, "unitatea de măsură a lucrului mecanic: 1 J = 1 N · m"]
+- [lucru mecanic motor, "lucru pozitiv (L > 0), efectuat de o forță care acționează în sensul deplasării"]
+- [lucru mecanic rezistent, "lucru negativ (L < 0), efectuat de o forță care se opune deplasării"]
+- [forță constantă, "forță cu aceeași mărime, direcție și sens pe toată deplasarea"]
+- [punct de aplicație, "punctul asupra căruia acționează forța"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul III, lecția III.1.1 „Lucrul mecanic efectuat de forțe constante. Unitate de măsură” (definiția, cazurile 1–4, lucrul greutății și al forței elastice, problemele rezolvate)."
+- "[Work (physics)](https://en.wikipedia.org/wiki/Work_(physics)) (Wikipedia): definiția lucrului mecanic, semnul lucrului, joule."
+- "[James Prescott Joule](https://en.wikipedia.org/wiki/James_Prescott_Joule) și [Mechanical equivalent of heat](https://en.wikipedia.org/wiki/Mechanical_equivalent_of_heat) (Wikipedia): echivalența căldură–lucru mecanic propusă în 1843, experimente publicate în 1845."
+- "[Transfăgărășan](https://en.wikipedia.org/wiki/Transf%C4%83g%C4%83r%C4%83%C8%99an) (Wikipedia): cel mai înalt punct, 2 042 m; deschis oficial în 1974."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [puterea-randamentul.html, "Lecția următoare: Puterea mecanică. Randamentul"]
+intrebari:
+- {id: "fwa-m1", at: ideea, sec: ideea, t: tf, q: "Un elev care ține un ghiozdan nemișcat în spate efectuează lucru mecanic.", a: false, e: "Punctul de aplicație al forței nu se deplasează: L = 0."}
+- {id: "fwa-m2", at: formula, sec: formula, t: num, q: "O forță constantă de 50 N, paralelă cu deplasarea, mută un corp pe 4 m. Ce lucru mecanic efectuează, în jouli?", a: 200, e: "L = F · d = 50 · 4 = 200 J."}
+- {id: "fwa-m3", at: formula, sec: formula, t: mcq, q: "Un joule este egal cu:", o: ["1 N · m", "1 N / m", "1 kg · m", "1 N · s"], a: 0, e: "L = F · d, deci [L] = N · m = J."}
+- {id: "fwa-m4", at: unghi, sec: unghi, t: num, q: "O forță de 40 N face un unghi de 60° cu deplasarea de 5 m. Cât este lucrul mecanic, în jouli? (cos 60° = 0,5)", a: 100, e: "L = 40 · 5 · 0,5 = 100 J."}
+- {id: "fwa-m5", at: unghi, sec: unghi, t: mcq, q: "Forța de frecare la alunecare efectuează un lucru mecanic:", o: ["pozitiv", "negativ", "nul", "dublu față de forța motoare"], a: 1, e: "Frecarea se opune deplasării (α = 180°, cos = −1), deci lucrul ei este rezistent."}
+- {id: "fwa-m6", at: variabile, sec: variabile, t: tf, q: "Când un corp se deplasează pe orizontală, greutatea lui efectuează un lucru mecanic nul.", a: true, e: "Greutatea e verticală, deplasarea orizontală: α = 90°, cos 90° = 0."}
+- {id: "fwa-m7", at: variabile, sec: variabile, t: num, q: "Un corp de 3 kg cade de la 5 m înălțime. Cât este lucrul greutății, în jouli? (g = 10 m/s²)", a: 150, e: "L = m · g · h = 3 · 10 · 5 = 150 J."}
+- {id: "fwa-1", at: final, sec: unghi, t: mcq, q: "O forță perpendiculară pe direcția deplasării efectuează:", o: ["lucru motor", "lucru rezistent", "lucru nul", "lucru egal cu F · d"], a: 2, e: "cos 90° = 0, deci L = 0."}
+- {id: "fwa-2", at: final, sec: unghi, t: num, q: "O forță de 100 N face 60° cu deplasarea de 20 m. Ce lucru mecanic efectuează, în jouli? (cos 60° = 0,5)", a: 1000, e: "L = 100 · 20 · 0,5 = 1 000 J."}
+- {id: "fwa-3", at: final, sec: formula, t: num, q: "Sub acțiunea unei forțe de 400 N, paralelă cu deplasarea, s-a efectuat un lucru mecanic de 1 600 J. Care a fost deplasarea, în metri?", a: 4, e: "d = L / F = 1 600 / 400 = 4 m."}
+- {id: "fwa-4", at: final, sec: unghi, t: match, q: "Potrivește forța cu tipul de lucru mecanic.", pairs: [["greutatea unei mingi care cade", "lucru motor (L > 0)"], ["frecarea la alunecare", "lucru rezistent (L < 0)"], ["normala pe o masă, la deplasare orizontală", "lucru nul (L = 0)"]], e: "Greutatea cade în sensul deplasării (motor); frecarea se opune deplasării (rezistent); normala e perpendiculară pe deplasare (nul)."}
+- {id: "fwa-5", at: final, sec: formula, t: num, q: "Un cal trage o trăsură cu o forță orizontală de 400 N, uniform, cu viteza de 0,5 m/s, timp de 1 000 s. Ce lucru mecanic efectuează calul, în jouli?", a: 200000, e: "d = v · t = 0,5 · 1 000 = 500 m; L = F · d = 400 · 500 = 200 000 J."}
+- {id: "fwa-6", at: final, sec: unghi, t: num, q: "Un tractor trage un buștean cu 2 000 N, sub 60° față de sol, pe 30 m. Ce lucru efectuează forța de tracțiune, în jouli? (cos 60° = 0,5)", a: 30000, e: "L = 2 000 · 30 · 0,5 = 30 000 J."}
+- {id: "fwa-7", at: final, sec: formula, t: tf, q: "Lucrul mecanic este o mărime fizică vectorială.", a: false, e: "Corect: lucrul mecanic este o mărime scalară (are valoare și semn, nu direcție)."}
+- {id: "fwa-8", at: final, sec: unghi, t: mcq, q: "O forță face un unghi de 120° cu deplasarea. Lucrul ei mecanic este:", o: ["pozitiv", "negativ", "nul", "nu se poate calcula"], a: 1, e: "cos 120° < 0, deci L < 0: lucru rezistent."}

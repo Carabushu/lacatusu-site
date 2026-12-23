@@ -40532,6 +40532,339 @@ window.BANK = {
   ],
   "unit": "fizica-7-u4"
  },
+ "conservarea-energiei": {
+  "title": "Conservarea energiei mecanice",
+  "subject": "Fizică",
+  "url": "fizica-7/conservarea-energiei.html",
+  "q": [
+   {
+    "id": "fwf-m1",
+    "at": "legea",
+    "sec": "legea",
+    "t": "mcq",
+    "q": "Într-un sistem izolat, fără frecări, energia mecanică totală:",
+    "o": [
+     "crește",
+     "scade",
+     "este constantă",
+     "este mereu zero"
+    ],
+    "a": 2,
+    "e": "E = Ec + Ep = const."
+   },
+   {
+    "id": "fwf-m2",
+    "at": "legea",
+    "sec": "legea",
+    "t": "tf",
+    "q": "În căderea liberă, energia cinetică a corpului scade pe măsură ce el cade.",
+    "a": false,
+    "e": "Corect: Ec crește (viteza crește), iar Ep scade; suma e constantă."
+   },
+   {
+    "id": "fwf-m3",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un corp cade liber de la 20 m. Cu ce viteză ajunge la sol, în m/s? (g = 10 m/s²)",
+    "a": 20,
+    "e": "v = √(2 · 10 · 20) = √400 = 20 m/s."
+   },
+   {
+    "id": "fwf-m4",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O minge e aruncată vertical în sus cu 10 m/s. Până la ce înălțime urcă, în metri? (g = 10 m/s², fără frecare)",
+    "a": 5,
+    "e": "h = v₀² / (2g) = 100 / 20 = 5 m."
+   },
+   {
+    "id": "fwf-m5",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Viteza unui corp care coboară fără frecare de la înălțimea h, din repaus, depinde de:",
+    "o": [
+     "masa lui și h",
+     "doar h (și g)",
+     "doar masa",
+     "forma traseului"
+    ],
+    "a": 1,
+    "e": "v = √(2gh): masa se simplifică; forma traseului nu contează, fără frecare."
+   },
+   {
+    "id": "fwf-m6",
+    "at": "frecare",
+    "sec": "frecare",
+    "t": "tf",
+    "q": "Dacă există frecări, energia totală (mecanică + termică) se conservă, dar cea mecanică scade.",
+    "a": true,
+    "e": "O parte din energia mecanică devine energie termică."
+   },
+   {
+    "id": "fwf-1",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O sanie pornește din repaus din vârful unei pante de 45 m și alunecă fără frecare. Cu ce viteză ajunge jos, în m/s? (g = 10 m/s²)",
+    "a": 30,
+    "e": "v = √(2 · 10 · 45) = 30 m/s."
+   },
+   {
+    "id": "fwf-2",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un con cade din vârful unui copac înalt de 80 m. Cu ce viteză ajunge la sol, în m/s, fără frecarea cu aerul? (g = 10 m/s²)",
+    "a": 40,
+    "e": "v = √(2 · 10 · 80) = √1 600 = 40 m/s."
+   },
+   {
+    "id": "fwf-3",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O minge e aruncată vertical în sus cu 20 m/s. La ce înălțime, în metri, energia ei cinetică este egală cu energia potențială? (g = 10 m/s²)",
+    "a": 10,
+    "e": "E = m · v₀² / 2. La Ec = Ep, Ep = E / 2: m · g · h = m · v₀² / 4 → h = 400 / 40 = 10 m."
+   },
+   {
+    "id": "fwf-4",
+    "at": "final",
+    "sec": "legea",
+    "t": "mcq",
+    "q": "Ce se întâmplă cu energia mecanică a unei mingi care se rostogolește pe orizontală până se oprește?",
+    "o": [
+     "dispare complet",
+     "se transformă în energie termică",
+     "devine energie potențială",
+     "crește"
+    ],
+    "a": 1,
+    "e": "Frecarea transformă energia cinetică în energie termică."
+   },
+   {
+    "id": "fwf-5",
+    "at": "final",
+    "sec": "legea",
+    "t": "match",
+    "q": "Potrivește momentul de pe tobogan cu starea energiei.",
+    "pairs": [
+     [
+      "în vârf, pornind din repaus",
+      "Ep maximă, Ec zero"
+     ],
+     [
+      "la baza pantei",
+      "Ep zero, Ec maximă"
+     ],
+     [
+      "la mijlocul înălțimii",
+      "Ec și Ep egale"
+     ]
+    ],
+    "e": "Fără frecare: sus tot Ep, jos tot Ec, la mijloc jumătate-jumătate."
+   },
+   {
+    "id": "fwf-6",
+    "at": "final",
+    "sec": "legea",
+    "t": "tf",
+    "q": "Legea conservării energiei mecanice se aplică și în prezența frecărilor, fără nicio modificare.",
+    "a": false,
+    "e": "Corect: legea se aplică într-un sistem izolat, fără frecări; cu frecări, energia mecanică scade."
+   },
+   {
+    "id": "fwf-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un trenuleț de 350 kg pornește din repaus de la 125 m și ajunge, fără frecare, la baza unei pante (nivelul zero). Care e viteza lui acolo, în m/s? (g = 10 m/s²)",
+    "a": 50,
+    "e": "v = √(2 · 10 · 125) = √2 500 = 50 m/s."
+   },
+   {
+    "id": "fwf-8",
+    "at": "final",
+    "sec": "legea",
+    "t": "mcq",
+    "q": "Într-un sistem izolat, un corp urcă: ce se întâmplă cu energiile lui?",
+    "o": [
+     "Ec crește, Ep scade",
+     "Ec scade, Ep crește",
+     "ambele cresc",
+     "ambele scad"
+    ],
+    "a": 1,
+    "e": "Suma E rămâne constantă: ce pierde Ec câștigă Ep."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "conversia-energiei": {
+  "title": "Metode de conversie a energiei mecanice (extindere)",
+  "subject": "Fizică",
+  "url": "fizica-7/conversia-energiei.html",
+  "q": [
+   {
+    "id": "fwg-m1",
+    "at": "tobogan",
+    "sec": "tobogan",
+    "t": "mcq",
+    "q": "Pe un tobogan, când trenulețul coboară (fără frecare):",
+    "o": [
+     "Ep crește, Ec scade",
+     "Ep scade, Ec crește",
+     "ambele cresc",
+     "ambele scad"
+    ],
+    "a": 1,
+    "e": "Pierde energie potențială și capătă viteză."
+   },
+   {
+    "id": "fwg-m2",
+    "at": "tobogan",
+    "sec": "tobogan",
+    "t": "tf",
+    "q": "Pe un tobogan fără frecări, suma Ec + Ep rămâne constantă.",
+    "a": true,
+    "e": "Energia mecanică se conservă."
+   },
+   {
+    "id": "fwg-m3",
+    "at": "hidro",
+    "sec": "hidro",
+    "t": "mcq",
+    "q": "Într-o hidrocentrală, turbina e pusă în mișcare de:",
+    "o": [
+     "vânt",
+     "apa care cade din lac",
+     "curentul electric",
+     "Soare"
+    ],
+    "a": 1,
+    "e": "Energia apei (potențială, apoi cinetică) rotește turbina."
+   },
+   {
+    "id": "fwg-m4",
+    "at": "alimente",
+    "sec": "alimente",
+    "t": "num",
+    "q": "Un aliment furnizează 100 kcal. Câți kJ înseamnă, dacă 1 kcal ≈ 4,2 kJ?",
+    "a": 420,
+    "e": "100 · 4,2 = 420 kJ."
+   },
+   {
+    "id": "fwg-m5",
+    "at": "alimente",
+    "sec": "alimente",
+    "t": "tf",
+    "q": "Aproximativ jumătate din energia din hrană e folosită pentru procesele esențiale ale organismului (respirație, circulație, temperatură).",
+    "a": true,
+    "e": "Restul poate fi transformat de mușchi în lucru mecanic."
+   },
+   {
+    "id": "fwg-1",
+    "at": "final",
+    "sec": "alimente",
+    "t": "num",
+    "q": "Bananele au 277 kJ la 100 g. Câți kJ furnizează 200 g de banane?",
+    "a": 554,
+    "e": "200 g = 2 · 100 g, deci 2 · 277 = 554 kJ."
+   },
+   {
+    "id": "fwg-2",
+    "at": "final",
+    "sec": "alimente",
+    "t": "num",
+    "q": "Un aliment furnizează 840 kJ. Câte kcal sunt, dacă 1 kcal ≈ 4,2 kJ?",
+    "a": 200,
+    "e": "840 / 4,2 = 200 kcal."
+   },
+   {
+    "id": "fwg-3",
+    "at": "final",
+    "sec": "alimente",
+    "t": "tf",
+    "q": "Caloria este energia necesară ca să încălzești 1 g de apă cu 1 °C.",
+    "a": true,
+    "e": "Aceasta este definiția caloriei din manual; 1 cal ≈ 4,2 J."
+   },
+   {
+    "id": "fwg-4",
+    "at": "final",
+    "sec": "hidro",
+    "t": "mcq",
+    "q": "Care e ordinea corectă a energiilor într-o hidrocentrală?",
+    "o": [
+     "electrică → cinetică → potențială",
+     "potențială → cinetică → electrică",
+     "cinetică → electrică → potențială",
+     "potențială → electrică → cinetică"
+    ],
+    "a": 1,
+    "e": "Apa de sus (Ep) coboară (Ec), rotește turbina și generatorul dă energie electrică."
+   },
+   {
+    "id": "fwg-5",
+    "at": "final",
+    "sec": "hidro",
+    "t": "match",
+    "q": "Potrivește dispozitivul cu transformarea de energie.",
+    "pairs": [
+     [
+      "toboganul fără frecări",
+      "energie potențială ↔ energie cinetică"
+     ],
+     [
+      "motorul cu ardere",
+      "energie chimică → termică → mecanică"
+     ],
+     [
+      "motorul electric",
+      "energie electrică → mecanică"
+     ]
+    ],
+    "e": "Fiecare dispozitiv transformă energia dintr-o formă în alta."
+   },
+   {
+    "id": "fwg-6",
+    "at": "final",
+    "sec": "alimente",
+    "t": "num",
+    "q": "Pâinea are 1 000 kJ la 100 g. Câte grame de pâine furnizează 500 kJ?",
+    "a": 50,
+    "e": "500 kJ este jumătate din 1 000 kJ, deci 50 g."
+   },
+   {
+    "id": "fwg-7",
+    "at": "final",
+    "sec": "tobogan",
+    "t": "mcq",
+    "q": "Cine compensează frecările mici ale unui tobogan de parc?",
+    "o": [
+     "un motor",
+     "greutatea trenului",
+     "gravitația",
+     "vântul"
+    ],
+    "a": 0,
+    "e": "Un motor adaugă energia pierdută prin frecări."
+   },
+   {
+    "id": "fwg-8",
+    "at": "final",
+    "sec": "alimente",
+    "t": "tf",
+    "q": "Cifra de 10 000 kJ pe zi este orientativă și diferă după vârstă, sex și activitate.",
+    "a": true,
+    "e": "Necesarul de energie nu e același pentru toți."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
  "echilibru-energie": {
   "title": "Echilibrul corpurilor și energia potențială",
   "subject": "Fizică",
@@ -40850,6 +41183,492 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u4"
+ },
+ "energia-cinetica": {
+  "title": "Energia cinetică",
+  "subject": "Fizică",
+  "url": "fizica-7/energia-cinetica.html",
+  "q": [
+   {
+    "id": "fwc-m1",
+    "at": "energie",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "Energia reprezintă:",
+    "o": [
+     "o forță",
+     "capacitatea unui sistem de a efectua lucru mecanic",
+     "o viteză",
+     "o masă"
+    ],
+    "a": 1,
+    "e": "Energia măsoară capacitatea de a efectua lucru mecanic; se exprimă în joule."
+   },
+   {
+    "id": "fwc-m2",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Un corp de 4 kg are viteza de 5 m/s. Ce energie cinetică are, în jouli?",
+    "a": 50,
+    "e": "Ec = 4 · 25 / 2 = 50 J."
+   },
+   {
+    "id": "fwc-m3",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Viteza unui corp se triplează. De câte ori crește energia lui cinetică?",
+    "a": 9,
+    "e": "Ec depinde de v²: 3² = 9."
+   },
+   {
+    "id": "fwc-m4",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "Un autobuz merge cu 72 km/h. Cât este viteza în m/s?",
+    "a": 20,
+    "e": "72 / 3,6 = 20 m/s."
+   },
+   {
+    "id": "fwc-m5",
+    "at": "teorema",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Forța rezultantă efectuează 500 J asupra unui corp aflat inițial în repaus. Ce energie cinetică are corpul la final, în jouli?",
+    "a": 500,
+    "e": "ΔEc = L total = 500 J; Ec inițială = 0, deci Ec finală = 500 J."
+   },
+   {
+    "id": "fwc-m6",
+    "at": "viata",
+    "sec": "viata",
+    "t": "tf",
+    "q": "La aceeași masă, mașina cu viteza de 130 km/h are de 6,76 ori mai multă energie cinetică decât la 50 km/h.",
+    "a": true,
+    "e": "(130 / 50)² = 2,6² = 6,76."
+   },
+   {
+    "id": "fwc-1",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "O minge de 0,1 kg se mișcă cu 20 m/s. Ce energie cinetică are, în jouli?",
+    "a": 20,
+    "e": "Ec = 0,1 · 400 / 2 = 20 J."
+   },
+   {
+    "id": "fwc-2",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "O mașină de 1 500 kg merge cu 20 m/s. Ce energie cinetică are, în jouli?",
+    "a": 300000,
+    "e": "Ec = 1 500 · 400 / 2 = 300 000 J."
+   },
+   {
+    "id": "fwc-3",
+    "at": "final",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Viteza unui corp se dublează. Energia lui cinetică:",
+    "o": [
+     "se dublează",
+     "se împătrește",
+     "se înjumătățește",
+     "rămâne la fel"
+    ],
+    "a": 1,
+    "e": "Ec ~ v²."
+   },
+   {
+    "id": "fwc-4",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Energia cinetică este o mărime vectorială.",
+    "a": false,
+    "e": "Corect: energia cinetică este o mărime scalară; depinde de mărimea vitezei, nu de direcție și sens."
+   },
+   {
+    "id": "fwc-5",
+    "at": "final",
+    "sec": "teorema",
+    "t": "num",
+    "q": "Un autoturism de 900 kg merge cu 10 m/s și frânează până la oprire cu o forță de 3 000 N. Pe ce distanță se oprește, în metri?",
+    "a": 15,
+    "e": "Ec = 900 · 100 / 2 = 45 000 J = F · d → d = 45 000 / 3 000 = 15 m."
+   },
+   {
+    "id": "fwc-6",
+    "at": "final",
+    "sec": "teorema",
+    "t": "match",
+    "q": "Potrivește noțiunea cu expresia ei.",
+    "pairs": [
+     [
+      "energia cinetică",
+      "m · v² / 2"
+     ],
+     [
+      "lucrul forței rezultante",
+      "variația energiei cinetice"
+     ],
+     [
+      "unitatea energiei în SI",
+      "joule (J)"
+     ]
+    ],
+    "e": "Ec = m · v² / 2; ΔEc = L total; energia se măsoară în joule."
+   },
+   {
+    "id": "fwc-7",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Energia cinetică a unui corp depinde de sistemul de referință ales.",
+    "a": true,
+    "e": "Viteza depinde de sistemul de referință, deci și Ec."
+   },
+   {
+    "id": "fwc-8",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "Un corp de 8 kg are energia cinetică de 1 600 J. Cât este viteza lui, în m/s?",
+    "a": 20,
+    "e": "1 600 = 8 · v² / 2 = 4 · v², deci v² = 400 și v = 20 m/s."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "energia-mecanica": {
+  "title": "Energia mecanică",
+  "subject": "Fizică",
+  "url": "fizica-7/energia-mecanica.html",
+  "q": [
+   {
+    "id": "fwe-m1",
+    "at": "forme",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "Energia pe care o au combustibilii (petrolul, cărbunele) se numește:",
+    "o": [
+     "cinetică",
+     "chimică",
+     "electrică",
+     "elastică"
+    ],
+    "a": 1,
+    "e": "Prin ardere, energia chimică se transformă în energie termică."
+   },
+   {
+    "id": "fwe-m2",
+    "at": "forme",
+    "sec": "forme",
+    "t": "tf",
+    "q": "Energia poate fi creată sau distrusă, la fel ca banii.",
+    "a": false,
+    "e": "Corect: energia nu se creează și nu se distruge; doar se transformă sau se transferă."
+   },
+   {
+    "id": "fwe-m3",
+    "at": "suma",
+    "sec": "suma",
+    "t": "num",
+    "q": "Ec = 50 J și Ep = 30 J. Cât este energia mecanică, în jouli?",
+    "a": 80,
+    "e": "E = Ec + Ep = 80 J."
+   },
+   {
+    "id": "fwe-m4",
+    "at": "suma",
+    "sec": "suma",
+    "t": "num",
+    "q": "Un corp de 1 kg se află la 4 m față de sol și are viteza 6 m/s. Ce energie mecanică are, în jouli? (g = 10 m/s²)",
+    "a": 58,
+    "e": "Ep = 1 · 10 · 4 = 40 J; Ec = 1 · 36 / 2 = 18 J; E = 58 J."
+   },
+   {
+    "id": "fwe-m5",
+    "at": "suma",
+    "sec": "suma",
+    "t": "mcq",
+    "q": "Energia mecanică a unui corp aflat în repaus la nivelul zero este:",
+    "o": [
+     "maximă",
+     "negativă",
+     "zero",
+     "infinită"
+    ],
+    "a": 2,
+    "e": "Ec = 0 și Ep = 0."
+   },
+   {
+    "id": "fwe-1",
+    "at": "final",
+    "sec": "suma",
+    "t": "num",
+    "q": "O minge de 1 kg se află la 20 m deasupra solului și are viteza de 10 m/s. Ce energie mecanică are, în jouli? (g = 10 m/s²)",
+    "a": 250,
+    "e": "Ep = 1 · 10 · 20 = 200 J; Ec = 1 · 100 / 2 = 50 J; E = 250 J."
+   },
+   {
+    "id": "fwe-2",
+    "at": "final",
+    "sec": "suma",
+    "t": "num",
+    "q": "Un corp de 2 kg se află la 2 m față de sol și are viteza de 3 m/s. Energia lui mecanică este de câți jouli? (g = 10 m/s²)",
+    "a": 49,
+    "e": "Ep = 2 · 10 · 2 = 40 J; Ec = 2 · 9 / 2 = 9 J; E = 49 J."
+   },
+   {
+    "id": "fwe-3",
+    "at": "final",
+    "sec": "suma",
+    "t": "mcq",
+    "q": "Energia mecanică totală se definește ca:",
+    "o": [
+     "Ec − Ep",
+     "Ec + Ep",
+     "Ec · Ep",
+     "Ec / Ep"
+    ],
+    "a": 1,
+    "e": "E = Ec + Ep."
+   },
+   {
+    "id": "fwe-4",
+    "at": "final",
+    "sec": "suma",
+    "t": "tf",
+    "q": "Un corp aflat în repaus la nivelul solului (nivel zero) are energia mecanică zero.",
+    "a": true,
+    "e": "Nu are nici energie cinetică, nici energie potențială față de acel nivel."
+   },
+   {
+    "id": "fwe-5",
+    "at": "final",
+    "sec": "forme",
+    "t": "match",
+    "q": "Potrivește forma de energie cu exemplul.",
+    "pairs": [
+     [
+      "energie chimică",
+      "benzina din rezervor"
+     ],
+     [
+      "energie electrică",
+      "curentul care pune în funcțiune un motor"
+     ],
+     [
+      "energie nucleară",
+      "energia stocată în nucleele atomilor din stele"
+     ]
+    ],
+    "e": "Combustibilii au energie chimică; motorul electric are nevoie de energie electrică; nucleele atomilor stochează energie nucleară."
+   },
+   {
+    "id": "fwe-6",
+    "at": "final",
+    "sec": "suma",
+    "t": "num",
+    "q": "Energia mecanică a unui corp este 250 J, iar energia cinetică este 90 J. Cât este energia potențială, în jouli?",
+    "a": 160,
+    "e": "Ep = E − Ec = 250 − 90 = 160 J."
+   },
+   {
+    "id": "fwe-7",
+    "at": "final",
+    "sec": "forme",
+    "t": "mcq",
+    "q": "Care dintre următoarele NU este o formă de energie mecanică?",
+    "o": [
+     "energia cinetică",
+     "energia potențială gravitațională",
+     "energia potențială elastică",
+     "energia chimică"
+    ],
+    "a": 3,
+    "e": "Energia mecanică cuprinde cinetica și cele două forme de potențială."
+   },
+   {
+    "id": "fwe-8",
+    "at": "final",
+    "sec": "suma",
+    "t": "tf",
+    "q": "Energia cinetică și energia potențială se măsoară în aceeași unitate, jouli.",
+    "a": true,
+    "e": "Amândouă sunt energii, de aceea se pot aduna în E = Ec + Ep."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "energia-potentiala": {
+  "title": "Energia potențială gravitațională. Energia potențială elastică",
+  "subject": "Fizică",
+  "url": "fizica-7/energia-potentiala.html",
+  "q": [
+   {
+    "id": "fwd-m1",
+    "at": "gravitationala",
+    "sec": "gravitationala",
+    "t": "num",
+    "q": "Un corp de 2 kg se află la 5 m față de sol (nivelul zero). Ce energie potențială gravitațională are, în jouli? (g = 10 m/s²)",
+    "a": 100,
+    "e": "Ep = 2 · 10 · 5 = 100 J."
+   },
+   {
+    "id": "fwd-m2",
+    "at": "gravitationala",
+    "sec": "gravitationala",
+    "t": "mcq",
+    "q": "Energia potențială gravitațională se măsoară în:",
+    "o": [
+     "N",
+     "W",
+     "J",
+     "Pa"
+    ],
+    "a": 2,
+    "e": "Energia se măsoară în joule."
+   },
+   {
+    "id": "fwd-m3",
+    "at": "nivel",
+    "sec": "nivel",
+    "t": "tf",
+    "q": "Nivelul la care energia potențială gravitațională este zero se alege arbitrar.",
+    "a": true,
+    "e": "Contează doar diferențele de înălțime, nu alegerea nivelului zero."
+   },
+   {
+    "id": "fwd-m4",
+    "at": "nivel",
+    "sec": "nivel",
+    "t": "num",
+    "q": "Un raft e la 3 m deasupra podelei, iar nivelul zero este masa, la 1 m deasupra podelei. O carte de 4 kg e pe raft. Ce Ep are, în jouli? (g = 10 m/s²)",
+    "a": 80,
+    "e": "Față de nivelul zero, h = 3 − 1 = 2 m; Ep = 4 · 10 · 2 = 80 J."
+   },
+   {
+    "id": "fwd-m5",
+    "at": "elastica",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort cu k = 200 N/m e comprimat cu 0,1 m. Ce energie elastică are, în jouli?",
+    "a": 1,
+    "e": "Epe = 200 · 0,01 / 2 = 1 J."
+   },
+   {
+    "id": "fwd-m6",
+    "at": "elastica",
+    "sec": "elastica",
+    "t": "tf",
+    "q": "Dacă alungirea unui resort se dublează, energia lui potențială elastică se dublează.",
+    "a": false,
+    "e": "Corect: Epe depinde de Δl², deci se împătrește."
+   },
+   {
+    "id": "fwd-1",
+    "at": "final",
+    "sec": "gravitationala",
+    "t": "num",
+    "q": "Un corp de 0,4 kg are Ep = 40 J față de sol. La ce înălțime se află, în metri? (g = 10 m/s²)",
+    "a": 10,
+    "e": "h = Ep / (m · g) = 40 / (0,4 · 10) = 10 m."
+   },
+   {
+    "id": "fwd-2",
+    "at": "final",
+    "sec": "gravitationala",
+    "t": "num",
+    "q": "Un elev de 60 kg urcă 3 m pe scări. Cu cât crește energia lui potențială, în jouli? (g = 10 m/s²)",
+    "a": 1800,
+    "e": "ΔEp = m · g · Δh = 60 · 10 · 3 = 1 800 J."
+   },
+   {
+    "id": "fwd-3",
+    "at": "final",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort alungit cu 2 cm are Epe = 40 J. Ce energie are alungit cu 4 cm, în jouli?",
+    "a": 160,
+    "e": "Δl dublu → Epe de 4 ori mai mare: 4 · 40 = 160 J."
+   },
+   {
+    "id": "fwd-4",
+    "at": "final",
+    "sec": "nivel",
+    "t": "tf",
+    "q": "Energia potențială gravitațională poate fi negativă dacă nivelul zero e ales deasupra corpului.",
+    "a": true,
+    "e": "Atunci h − z < 0, deci Ep < 0."
+   },
+   {
+    "id": "fwd-5",
+    "at": "final",
+    "sec": "gravitationala",
+    "t": "match",
+    "q": "Potrivește tipul de energie cu exemplul.",
+    "pairs": [
+     [
+      "energie potențială gravitațională",
+      "apa dintr-un lac de acumulare"
+     ],
+     [
+      "energie potențială elastică",
+      "arcul întins al arcașului"
+     ],
+     [
+      "energie cinetică",
+      "vântul care rotește elicea"
+     ]
+    ],
+    "e": "Apa e sus (poziție), arcul e deformat, vântul se mișcă."
+   },
+   {
+    "id": "fwd-6",
+    "at": "final",
+    "sec": "elastica",
+    "t": "num",
+    "q": "Un resort cu k = 800 N/m e alungit cu 5 cm. Ce energie potențială elastică are, în jouli?",
+    "a": 1,
+    "e": "Δl = 0,05 m; Epe = 800 · 0,0025 / 2 = 1 J."
+   },
+   {
+    "id": "fwd-7",
+    "at": "final",
+    "sec": "gravitationala",
+    "t": "mcq",
+    "q": "Care corp are mai multă energie potențială gravitațională (nivelul zero la sol)?",
+    "o": [
+     "1 kg la 10 m",
+     "2 kg la 4 m",
+     "au la fel",
+     "nu se poate ști"
+    ],
+    "a": 0,
+    "e": "Primul: 1 · 10 · 10 = 100 J. Al doilea: 2 · 10 · 4 = 80 J."
+   },
+   {
+    "id": "fwd-8",
+    "at": "final",
+    "sec": "nivel",
+    "t": "mcq",
+    "q": "Un corp coboară de la 6 m la 2 m. Variația energiei lui potențiale:",
+    "o": [
+     "depinde de nivelul zero ales",
+     "nu depinde de nivelul zero ales",
+     "e mereu pozitivă",
+     "e mereu zero"
+    ],
+    "a": 1,
+    "e": "Variația este m · g · Δh, aceeași pentru orice nivel zero."
+   }
+  ],
+  "unit": "fizica-7-u3"
  },
  "legea-arhimede": {
   "title": "Legea lui Arhimede. Aplicații",
@@ -41216,6 +42035,345 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u5"
+ },
+ "lucru-energie-recap": {
+  "title": "Recapitulare: Lucrul mecanic. Energie",
+  "subject": "Fizică",
+  "url": "fizica-7/lucru-energie-recap.html",
+  "q": [
+   {
+    "id": "fwz-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Energia mecanică totală este:",
+    "o": [
+     "Ec − Ep",
+     "Ec + Ep",
+     "Ec · Ep",
+     "Ec / Ep"
+    ],
+    "a": 1,
+    "e": "E = Ec + Ep."
+   },
+   {
+    "id": "fwz-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Puterea mecanică se măsoară în:",
+    "o": [
+     "joule",
+     "newton",
+     "watt",
+     "pascal"
+    ],
+    "a": 2,
+    "e": "1 W = 1 J / 1 s."
+   },
+   {
+    "id": "fwz-m3",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "O forță de 60 N își deplasează punctul de aplicație cu 15 m pe direcția forței, în 30 s. Ce putere medie are, în wați?",
+    "a": 30,
+    "e": "L = 60 · 15 = 900 J; P = 900 / 30 = 30 W."
+   },
+   {
+    "id": "fwz-m4",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "Randamentul mecanic este supraunitar deoarece Lu > Lc.",
+    "a": false,
+    "e": "Corect: randamentul este subunitar, Lu ≤ Lc."
+   },
+   {
+    "id": "fwz-m5",
+    "at": "teste",
+    "sec": "teste",
+    "t": "mcq",
+    "q": "Câte puncte primești din oficiu la testul recapitulativ?",
+    "o": [
+     "0",
+     "1",
+     "2",
+     "3"
+    ],
+    "a": 1,
+    "e": "9 puncte din itemi + 1 punct din oficiu."
+   },
+   {
+    "id": "fwz-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care mărime se măsoară în kWh?",
+    "o": [
+     "puterea",
+     "forța",
+     "lucrul mecanic (energia)",
+     "randamentul"
+    ],
+    "a": 2,
+    "e": "kWh = putere × timp, adică lucru mecanic."
+   },
+   {
+    "id": "fwz-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Ce energie cinetică are un corp de 6 kg care se mișcă cu 10 m/s, în jouli?",
+    "a": 300,
+    "e": "Ec = 6 · 100 / 2 = 300 J."
+   },
+   {
+    "id": "fwz-3",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "O săgeată e aruncată vertical în sus cu 20 m/s. La ce înălțime Ec = Ep, în metri? (g = 10 m/s²)",
+    "a": 10,
+    "e": "h = v₀² / (4g) = 400 / 40 = 10 m."
+   },
+   {
+    "id": "fwz-4",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "Ridici uniform o găleată de 15 kg pe un turn de 12 m. Ce lucru mecanic efectuezi, în jouli? (g = 10 m/s²)",
+    "a": 1800,
+    "e": "L = m · g · h = 15 · 10 · 12 = 1 800 J."
+   },
+   {
+    "id": "fwz-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește mărimea cu formula.",
+    "pairs": [
+     [
+      "energia cinetică",
+      "m · v² / 2"
+     ],
+     [
+      "energia potențială gravitațională",
+      "m · g · h"
+     ],
+     [
+      "puterea",
+      "L / Δt"
+     ]
+    ],
+    "e": "Ec = m · v² / 2; Ep = m · g · h; P = L / Δt."
+   },
+   {
+    "id": "fwz-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Cu frecări, energia mecanică totală a unui sistem scade, dar energia totală (inclusiv cea termică) se conservă.",
+    "a": true,
+    "e": "O parte din energia mecanică se transformă în căldură."
+   },
+   {
+    "id": "fwz-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Un corp coboară liber de la 20 m. Viteza la sol (g = 10 m/s², fără frecare) este:",
+    "o": [
+     "10 m/s",
+     "20 m/s",
+     "40 m/s",
+     "200 m/s"
+    ],
+    "a": 1,
+    "e": "v = √(2 · 10 · 20) = 20 m/s."
+   }
+  ],
+  "unit": "fizica-7-u3"
+ },
+ "lucrul-mecanic": {
+  "title": "Lucrul mecanic efectuat de forțe constante. Unitatea de măsură",
+  "subject": "Fizică",
+  "url": "fizica-7/lucrul-mecanic.html",
+  "q": [
+   {
+    "id": "fwa-m1",
+    "at": "ideea",
+    "sec": "ideea",
+    "t": "tf",
+    "q": "Un elev care ține un ghiozdan nemișcat în spate efectuează lucru mecanic.",
+    "a": false,
+    "e": "Punctul de aplicație al forței nu se deplasează: L = 0."
+   },
+   {
+    "id": "fwa-m2",
+    "at": "formula",
+    "sec": "formula",
+    "t": "num",
+    "q": "O forță constantă de 50 N, paralelă cu deplasarea, mută un corp pe 4 m. Ce lucru mecanic efectuează, în jouli?",
+    "a": 200,
+    "e": "L = F · d = 50 · 4 = 200 J."
+   },
+   {
+    "id": "fwa-m3",
+    "at": "formula",
+    "sec": "formula",
+    "t": "mcq",
+    "q": "Un joule este egal cu:",
+    "o": [
+     "1 N · m",
+     "1 N / m",
+     "1 kg · m",
+     "1 N · s"
+    ],
+    "a": 0,
+    "e": "L = F · d, deci [L] = N · m = J."
+   },
+   {
+    "id": "fwa-m4",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "num",
+    "q": "O forță de 40 N face un unghi de 60° cu deplasarea de 5 m. Cât este lucrul mecanic, în jouli? (cos 60° = 0,5)",
+    "a": 100,
+    "e": "L = 40 · 5 · 0,5 = 100 J."
+   },
+   {
+    "id": "fwa-m5",
+    "at": "unghi",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "Forța de frecare la alunecare efectuează un lucru mecanic:",
+    "o": [
+     "pozitiv",
+     "negativ",
+     "nul",
+     "dublu față de forța motoare"
+    ],
+    "a": 1,
+    "e": "Frecarea se opune deplasării (α = 180°, cos = −1), deci lucrul ei este rezistent."
+   },
+   {
+    "id": "fwa-m6",
+    "at": "variabile",
+    "sec": "variabile",
+    "t": "tf",
+    "q": "Când un corp se deplasează pe orizontală, greutatea lui efectuează un lucru mecanic nul.",
+    "a": true,
+    "e": "Greutatea e verticală, deplasarea orizontală: α = 90°, cos 90° = 0."
+   },
+   {
+    "id": "fwa-m7",
+    "at": "variabile",
+    "sec": "variabile",
+    "t": "num",
+    "q": "Un corp de 3 kg cade de la 5 m înălțime. Cât este lucrul greutății, în jouli? (g = 10 m/s²)",
+    "a": 150,
+    "e": "L = m · g · h = 3 · 10 · 5 = 150 J."
+   },
+   {
+    "id": "fwa-1",
+    "at": "final",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "O forță perpendiculară pe direcția deplasării efectuează:",
+    "o": [
+     "lucru motor",
+     "lucru rezistent",
+     "lucru nul",
+     "lucru egal cu F · d"
+    ],
+    "a": 2,
+    "e": "cos 90° = 0, deci L = 0."
+   },
+   {
+    "id": "fwa-2",
+    "at": "final",
+    "sec": "unghi",
+    "t": "num",
+    "q": "O forță de 100 N face 60° cu deplasarea de 20 m. Ce lucru mecanic efectuează, în jouli? (cos 60° = 0,5)",
+    "a": 1000,
+    "e": "L = 100 · 20 · 0,5 = 1 000 J."
+   },
+   {
+    "id": "fwa-3",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "Sub acțiunea unei forțe de 400 N, paralelă cu deplasarea, s-a efectuat un lucru mecanic de 1 600 J. Care a fost deplasarea, în metri?",
+    "a": 4,
+    "e": "d = L / F = 1 600 / 400 = 4 m."
+   },
+   {
+    "id": "fwa-4",
+    "at": "final",
+    "sec": "unghi",
+    "t": "match",
+    "q": "Potrivește forța cu tipul de lucru mecanic.",
+    "pairs": [
+     [
+      "greutatea unei mingi care cade",
+      "lucru motor (L > 0)"
+     ],
+     [
+      "frecarea la alunecare",
+      "lucru rezistent (L < 0)"
+     ],
+     [
+      "normala pe o masă, la deplasare orizontală",
+      "lucru nul (L = 0)"
+     ]
+    ],
+    "e": "Greutatea cade în sensul deplasării (motor); frecarea se opune deplasării (rezistent); normala e perpendiculară pe deplasare (nul)."
+   },
+   {
+    "id": "fwa-5",
+    "at": "final",
+    "sec": "formula",
+    "t": "num",
+    "q": "Un cal trage o trăsură cu o forță orizontală de 400 N, uniform, cu viteza de 0,5 m/s, timp de 1 000 s. Ce lucru mecanic efectuează calul, în jouli?",
+    "a": 200000,
+    "e": "d = v · t = 0,5 · 1 000 = 500 m; L = F · d = 400 · 500 = 200 000 J."
+   },
+   {
+    "id": "fwa-6",
+    "at": "final",
+    "sec": "unghi",
+    "t": "num",
+    "q": "Un tractor trage un buștean cu 2 000 N, sub 60° față de sol, pe 30 m. Ce lucru efectuează forța de tracțiune, în jouli? (cos 60° = 0,5)",
+    "a": 30000,
+    "e": "L = 2 000 · 30 · 0,5 = 30 000 J."
+   },
+   {
+    "id": "fwa-7",
+    "at": "final",
+    "sec": "formula",
+    "t": "tf",
+    "q": "Lucrul mecanic este o mărime fizică vectorială.",
+    "a": false,
+    "e": "Corect: lucrul mecanic este o mărime scalară (are valoare și semn, nu direcție)."
+   },
+   {
+    "id": "fwa-8",
+    "at": "final",
+    "sec": "unghi",
+    "t": "mcq",
+    "q": "O forță face un unghi de 120° cu deplasarea. Lucrul ei mecanic este:",
+    "o": [
+     "pozitiv",
+     "negativ",
+     "nul",
+     "nu se poate calcula"
+    ],
+    "a": 1,
+    "e": "cos 120° < 0, deci L < 0: lucru rezistent."
+   }
+  ],
+  "unit": "fizica-7-u3"
  },
  "momentul-fortei": {
   "title": "Momentul forței. Unitate de măsură. Echilibrul de rotație",
@@ -41977,6 +43135,180 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u5"
+ },
+ "puterea-randamentul": {
+  "title": "Puterea mecanică. Unități de măsură ale puterii. Randamentul",
+  "subject": "Fizică",
+  "url": "fizica-7/puterea-randamentul.html",
+  "q": [
+   {
+    "id": "fwb-m1",
+    "at": "putere",
+    "sec": "putere",
+    "t": "mcq",
+    "q": "Puterea mecanică arată:",
+    "o": [
+     "cât lucru mecanic s-a făcut",
+     "cât lucru mecanic se face în unitatea de timp",
+     "cât de mare e forța",
+     "cât de lungă e deplasarea"
+    ],
+    "a": 1,
+    "e": "P = L / Δt."
+   },
+   {
+    "id": "fwb-m2",
+    "at": "putere",
+    "sec": "putere",
+    "t": "num",
+    "q": "Un motor efectuează 6 000 J în 30 s. Ce putere are, în wați?",
+    "a": 200,
+    "e": "P = 6 000 / 30 = 200 W."
+   },
+   {
+    "id": "fwb-m3",
+    "at": "putere",
+    "sec": "putere",
+    "t": "tf",
+    "q": "Kilowatt-ora este o unitate de putere.",
+    "a": false,
+    "e": "Corect: kilowatt-ora măsoară lucru mecanic (energie); 1 kWh = 3,6 MJ."
+   },
+   {
+    "id": "fwb-m4",
+    "at": "fv",
+    "sec": "fv",
+    "t": "num",
+    "q": "O forță constantă de 300 N mișcă uniform un corp cu 4 m/s, pe direcția forței. Ce putere are, în wați?",
+    "a": 1200,
+    "e": "P = F · v = 300 · 4 = 1 200 W."
+   },
+   {
+    "id": "fwb-m5",
+    "at": "randament",
+    "sec": "randament",
+    "t": "tf",
+    "q": "Randamentul mecanic poate fi mai mare decât 1.",
+    "a": false,
+    "e": "Lucrul util nu poate depăși lucrul consumat: η ≤ 1."
+   },
+   {
+    "id": "fwb-m6",
+    "at": "randament",
+    "sec": "randament",
+    "t": "num",
+    "q": "Un mecanism are Lu = 360 J și Lc = 450 J. Ce randament are, în procente?",
+    "a": 80,
+    "e": "η = 360 / 450 = 0,8 = 80 %."
+   },
+   {
+    "id": "fwb-m7",
+    "at": "kwh",
+    "sec": "kwh",
+    "t": "num",
+    "q": "Un aparat de 2 kW funcționează 3 ore. Câte kWh consumă?",
+    "a": 6,
+    "e": "E = P · t = 2 · 3 = 6 kWh."
+   },
+   {
+    "id": "fwb-1",
+    "at": "final",
+    "sec": "putere",
+    "t": "num",
+    "q": "O macara ridică uniform 400 kg la 15 m în 30 s. Ce putere are, în wați? (g = 10 m/s²)",
+    "a": 2000,
+    "e": "L = m · g · h = 400 · 10 · 15 = 60 000 J; P = 60 000 / 30 = 2 000 W."
+   },
+   {
+    "id": "fwb-2",
+    "at": "final",
+    "sec": "fv",
+    "t": "num",
+    "q": "O mașină merge uniform cu 90 km/h (25 m/s), cu forța de tracțiune de 1 600 N. Ce putere dezvoltă motorul, în kilowați?",
+    "a": 40,
+    "e": "P = F · v = 1 600 · 25 = 40 000 W = 40 kW."
+   },
+   {
+    "id": "fwb-3",
+    "at": "final",
+    "sec": "putere",
+    "t": "num",
+    "q": "Un motor de 2 000 W trebuie să efectueze un lucru mecanic de 30 000 J. În cât timp, în secunde?",
+    "a": 15,
+    "e": "Δt = L / P = 30 000 / 2 000 = 15 s."
+   },
+   {
+    "id": "fwb-4",
+    "at": "final",
+    "sec": "randament",
+    "t": "mcq",
+    "q": "Randamentul mecanic se exprimă astfel:",
+    "o": [
+     "η = Lc / Lu",
+     "η = Lu / Lc",
+     "η = Lu · Lc",
+     "η = Lu − Lc"
+    ],
+    "a": 1,
+    "e": "Randamentul este raportul dintre ce obții (Lu) și ce consumi (Lc)."
+   },
+   {
+    "id": "fwb-5",
+    "at": "final",
+    "sec": "putere",
+    "t": "match",
+    "q": "Potrivește mărimea cu unitatea de măsură.",
+    "pairs": [
+     [
+      "lucrul mecanic",
+      "joule (J)"
+     ],
+     [
+      "puterea mecanică",
+      "watt (W)"
+     ],
+     [
+      "randamentul mecanic",
+      "nu are unitate de măsură"
+     ]
+    ],
+    "e": "L se măsoară în J, P în W = J/s, iar η este un raport de lucruri mecanice, deci adimensional."
+   },
+   {
+    "id": "fwb-6",
+    "at": "final",
+    "sec": "putere",
+    "t": "tf",
+    "q": "1 kWh este egal cu 3 600 000 J.",
+    "a": true,
+    "e": "1 kWh = 1 000 W · 3 600 s = 3 600 000 J."
+   },
+   {
+    "id": "fwb-7",
+    "at": "final",
+    "sec": "randament",
+    "t": "num",
+    "q": "O macara ridică o greutate de 4 000 N la 10 m, iar forța de tracțiune a motorului face lucrul consumat de 50 000 J. Ce randament are, în procente?",
+    "a": 80,
+    "e": "Lu = 4 000 · 10 = 40 000 J; η = 40 000 / 50 000 = 0,8 = 80 %."
+   },
+   {
+    "id": "fwb-8",
+    "at": "final",
+    "sec": "putere",
+    "t": "mcq",
+    "q": "Două motoare efectuează același lucru mecanic. Motorul care îl efectuează într-un timp mai scurt are:",
+    "o": [
+     "putere mai mică",
+     "putere mai mare",
+     "aceeași putere",
+     "randament mai mare, obligatoriu"
+    ],
+    "a": 1,
+    "e": "P = L / Δt: același L, Δt mai mic înseamnă P mai mare."
+   }
+  ],
+  "unit": "fizica-7-u3"
  },
  "scripetele": {
   "title": "Scripetele",
@@ -63261,4 +64593,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

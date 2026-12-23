@@ -1,0 +1,181 @@
+slug: puterea-randamentul
+titlu: "Puterea mecanică. Unități de măsură ale puterii. Randamentul"
+eticheta: "Fizică · Unitatea 3 · Lecția 2 din 7"
+intrebare: "Două macarale ridică același container la aceeași înălțime. De ce una e „mai puternică”?"
+intro: "Lucrul mecanic nu spune **cât de repede** a fost făcut. Pentru asta există **puterea mecanică** (în **wați**), iar pentru cât de bine lucrează o mașină există **randamentul**. Afli **P = L / Δt**, **P = F · v**, cal-putere, kilowatt-oră și **η = Lu / Lc**."
+durata: cam 35 de minute
+descriere: "Puterea mecanică și randamentul pentru clasa a VII-a: P = L / Δt, watt, cal-putere, kilowatt-oră, P = F · v, randament mecanic, probleme rezolvate cu macara, avion și plan înclinat."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două macarale ridică același corp la aceeași înălțime: cea din dreapta în mai puțin timp, deci are putere mai mare">
+  <path d="M20 350 H380" stroke="#fff" stroke-width="4"/>
+  <g stroke="#fff" stroke-width="5"><path d="M70 350 V110 H150"/><path d="M270 350 V110 H350"/><path d="M130 110 V250 M330 110 V250"/></g>
+  <rect x="105" y="250" width="50" height="40" rx="5" fill="#e9c46a"/><rect x="305" y="250" width="50" height="40" rx="5" fill="#e9c46a"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="110" y="80" font-size="22">50 s</text><text x="310" y="80" font-size="22">20 s</text><text x="200" y="380" font-size="24">P = L / Δt</text></g>
+  </svg>
+desen_note:
+  "50 s": "Prima macara face lucrul în 50 s: puterea ei este mai mică."
+  "20 s": "A doua macara face același lucru în 20 s: puterea ei este mai mare."
+  "P = L / Δt": "Puterea medie: lucrul mecanic efectuat împărțit la timpul în care a fost efectuat."
+ghiceste:
+  intrebare: "Două macarale ridică același container de 5 000 N la 2 m înălțime. Una face asta în 50 s, cealaltă în 20 s. Care efectuează mai mult lucru mecanic?"
+  variante: "a) Cea de 20 s · b) Cea de 50 s · c) Amândouă la fel, dar cea de 20 s e mai puternică"
+  raspuns: |
+    **c)** Lucrul mecanic e același: L = 5 000 N · 2 m = **10 000 J**. Diferă **timpul**, deci și **puterea**: P = L / Δt, adică 200 W pentru prima și **500 W** pentru a doua.
+toc_extra:
+- [fv, romania, În România]
+sectiuni:
+- id: putere
+  titlu: "Puterea mecanică și unitățile ei"
+  toc: Putere
+  md: |
+    Definiția lucrului mecanic nu spune nimic despre timp. **Puterea mecanică** măsoară **cât de repede** se efectuează lucrul mecanic.
+
+    :::box Definiție
+    **Puterea medie** în intervalul Δt este raportul dintre lucrul mecanic efectuat și timpul necesar: **P = L / Δt**. Este o mărime **scalară**. În SI: **watt (W)**, **1 W = 1 J / 1 s**.
+    :::
+
+    :::cards
+    **Watt (W)** puterea unei forțe care efectuează **1 J** în **1 s**.
+    **Cal-putere (CP)** unitate din practică: **1 CP ≈ 736 W**. 1 CP = puterea cu care ridici uniform un corp de 75 kg cu 1 m în 1 s.
+    **Kilowatt-oră (kWh)** unitate de **lucru mecanic** (de energie): **1 kWh = 1 000 W · 3 600 s = 3 600 000 J = 3,6 MJ**.
+    :::
+
+    Din definiția puterii rezultă **L = P · Δt**, de aceea kilowatt-ora (putere × timp) măsoară un lucru mecanic, nu o putere.
+
+    :::rezolvat Exemplu rezolvat: cele două macarale
+    Macarale ridică un container de **5 000 N** la **2 m**: prima în **50 s**, a doua în **20 s**. Ce putere are fiecare?
+    - Lucrul mecanic e același: **L = G · h = 5 000 · 2 = 10 000 J**.
+    - Prima: P = 10 000 / 50 = **200 W**.
+    - A doua: P = 10 000 / 20 = **500 W**, mai puternică, deși a făcut același lucru.
+    :::
+
+    :::sci James Watt
+    Unitatea poartă numele lui **James Watt** (1736–1819), inventator scoțian care a îmbunătățit motorul cu abur. El a introdus **calul-putere** ca să compare puterile mașinilor cu abur din vremea lui cu cele ale cailor.
+    :::
+
+    [[lab macara]]
+
+    [[mini]]
+- id: fv
+  titlu: "Puterea și viteza: P = F · v"
+  toc: P = F · v
+  md: |
+    Când forța e constantă și punctul ei de aplicație se mișcă **uniform**, pe direcția forței: L = F · d și Δt = d / v, deci:
+
+    :::box Puterea unei forțe constante
+    **P = F · v**. Dacă forța face unghiul α cu viteza: **P = F · v · cos α**.
+    :::
+
+    De aceea, la același motor (aceeași putere), într-o treaptă de viteză mică forța de tracțiune e mare, iar într-una mare forța e mică.
+
+    :::rezolvat Exemplu rezolvat: avionul
+    Motorul unui avion dezvoltă o forță de tracțiune de **15 000 N**. Ce putere are când avionul zboară cu **300 m/s**?
+    - Forța și viteza au aceeași direcție, deci **P = F · v**.
+    - P = 15 000 N · 300 m/s = 4 500 000 W = **4,5 MW**.
+    :::
+
+    :::randul Rândul tău: mașina pe șosea
+    O mașină merge uniform cu **20 m/s**, iar forța de tracțiune a motorului este **500 N**. Ce putere dezvoltă motorul, în wați?
+    raspuns: 10000 | W
+    indiciu: P = F · v.
+    rezolvare: P = F · v = 500 · 20 = **10 000 W** = 10 kW.
+    :::
+
+    :::ro Tractorul Universal 650
+    La Brașov a funcționat **Uzina de Tractoare Brașov (UTB)**, unde s-a produs tractorul **Universal 650**, cu motor de **65 CP**. Cu 1 CP ≈ 736 W, puterea lui era de circa 65 · 736 ≈ **47 800 W ≈ 48 kW**. La o viteză de lucru de 2 m/s (7,2 km/h), forța de tracțiune maximă la limita puterii ar fi P / v ≈ 48 000 / 2 = **24 000 N**.
+    :::
+
+    [[mini]]
+- id: randament
+  titlu: "Randamentul mecanic"
+  toc: Randament
+  md: |
+    Nu tot lucrul pe care îl consumi ajunge la ce vrei. O parte se pierde prin frecări. Distingem:
+
+    :::cards
+    **Lucru mecanic consumat (Lc)** lucrul efectuat de forța de tracțiune, adică ce „plătești”.
+    **Lucru mecanic util (Lu)** lucrul efectuat în scopul mecanismului, adică ce „primești”.
+    :::
+
+    :::box Randamentul
+    **η = Lu / Lc**, sau cu puteri: **η = Pu / Pc**. Nu are unitate de măsură și se poate exprima în procente. Este **subunitar**: **η ≤ 1** (egalitatea doar în cazul ideal, fără frecări).
+    :::
+
+    :::rezolvat Exemplu rezolvat: macaraua
+    O macara ridică uniform **500 kg** de cărămizi, cu **0,5 m/s**, timp de **2 minute**. Forța de tracțiune a motorului este **5 500 N**. Ce putere și ce randament are? (g = 10 m/s²)
+    - Înălțimea: h = v · t = 0,5 · 120 = **60 m**.
+    - Lucrul util: Lu = m · g · h = 500 · 10 · 60 = **300 000 J**. Puterea utilă: 300 000 / 120 = **2 500 W**.
+    - Lucrul consumat: Lc = F · h = 5 500 · 60 = **330 000 J**.
+    - **η = 300 000 / 330 000 ≈ 0,91 = 91 %.**
+    :::
+
+    :::randul Rândul tău: randamentul unui scripete
+    Ridici un sac de **200 kg** la **10 m** printr-un mecanism pentru care lucrul consumat este **25 000 J**. Ce randament are mecanismul, în procente? (g = 10 m/s²)
+    raspuns: 80 | %
+    indiciu: Lu = m · g · h, apoi η = Lu / Lc.
+    rezolvare: Lu = 200 · 10 · 10 = 20 000 J; η = 20 000 / 25 000 = 0,8 = **80 %**.
+    :::
+
+    :::sci Planul înclinat
+    La un plan înclinat de lungime l și înălțime h, forța de tracțiune F urcă un corp de greutate G. Lu = G · h, Lc = F · l, deci **η = G · h / (F · l)**. Cu cât frecarea e mai mică, cu atât η e mai aproape de 1.
+    :::
+
+    [[mini]]
+- id: kwh
+  titlu: "Kilowatt-ora și factura de curent"
+  toc: kWh
+  md: |
+    Pe factura de curent apar **kWh**, adică energie (lucru mecanic sau electric), nu putere. Un aparat de **1 kW** care funcționează **1 oră** consumă **1 kWh = 3,6 MJ**.
+
+    | Exemplu | Putere | Timp | Energie |
+    |---|---|---|---|
+    | bec | 100 W = 0,1 kW | 10 h | 0,1 · 10 = **1 kWh** |
+    | cuptor electric | 2 kW | 3 h | 2 · 3 = **6 kWh** |
+
+    Transformare: 6 kWh = 6 · 3,6 MJ = **21,6 MJ**.
+
+    [[mini]]
+pe_scurt:
+- "**Puterea mecanică medie** este **P = L / Δt**; se măsoară în **watt (W)**: 1 W = 1 J / 1 s."
+- "**1 CP ≈ 736 W** (cal-putere); **1 kWh = 3 600 000 J = 3,6 MJ** (unitate de **lucru mecanic**)."
+- "Dacă forța e constantă și mișcarea uniformă: **P = F · v** (cu unghi: P = F · v · cos α)."
+- "**Lucrul consumat (Lc)** e lucrul forței de tracțiune; **lucrul util (Lu)** e lucrul în scopul mecanismului."
+- "**Randamentul** **η = Lu / Lc = Pu / Pc**: fără unitate, **subunitar** (η ≤ 1), se exprimă și în procente."
+- "**L = P · Δt**: de aceea kilowatt-ora măsoară lucru mecanic."
+greseli:
+- ["Kilowatt-ora este o unitate de putere.", "Kilowatt-ora măsoară lucru mecanic (energie): 1 kWh = 3,6 MJ. Puterea se măsoară în watt."]
+- ["Randamentul poate fi mai mare decât 1 dacă mașina e bună.", "Randamentul mecanic este subunitar: lucrul util nu depășește lucrul consumat."]
+- ["Mașina cu putere mai mare face mereu mai mult lucru.", "Puterea arată lucrul pe secundă. Lucrul total depinde și de timp: L = P · Δt."]
+- ["Watt-ul și joule-ul sunt aceeași unitate.", "1 W = 1 J / s: wattul e joule pe secundă."]
+glosar:
+- [putere mecanică, "mărime fizică egală cu lucrul mecanic efectuat în unitatea de timp: P = L / Δt"]
+- [watt, "unitatea de putere în SI: 1 W = 1 J / 1 s"]
+- [cal-putere, "unitate de putere din practică: 1 CP ≈ 736 W"]
+- [kilowatt-oră, "unitate de lucru mecanic (energie): 1 kWh = 3 600 000 J"]
+- [randament, "raportul dintre lucrul mecanic util și lucrul mecanic consumat: η = Lu / Lc"]
+- [lucru mecanic util, "lucrul efectuat în scopul pentru care e folosit mecanismul"]
+- [lucru mecanic consumat, "lucrul efectuat de forța de tracțiune"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul III, lecția III.1.2 „Puterea mecanică. Unități de măsură ale puterii. Randamentul” (definițiile, relațiile P = L / Δt, P = F · v, η = Lu / Lc, problemele rezolvate)."
+- "[Power (physics)](https://en.wikipedia.org/wiki/Power_(physics)), [Horsepower](https://en.wikipedia.org/wiki/Horsepower) și [James Watt](https://en.wikipedia.org/wiki/James_Watt) (Wikipedia): watt, cal-putere, James Watt (1736–1819)."
+- "[UTB/Universal 650](https://tractordata.com/farm-tractors/002/3/2/2326-utbuniversal-650.html) (TractorData): tractor fabricat la Brașov, motor de 65 CP (48,5 kW)."
+- "Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [lucrul-mecanic.html, "Lecția anterioară: Lucrul mecanic"]
+- [energia-cinetica.html, "Lecția următoare: Energia cinetică"]
+intrebari:
+- {id: "fwb-m1", at: putere, sec: putere, t: mcq, q: "Puterea mecanică arată:", o: ["cât lucru mecanic s-a făcut", "cât lucru mecanic se face în unitatea de timp", "cât de mare e forța", "cât de lungă e deplasarea"], a: 1, e: "P = L / Δt."}
+- {id: "fwb-m2", at: putere, sec: putere, t: num, q: "Un motor efectuează 6 000 J în 30 s. Ce putere are, în wați?", a: 200, e: "P = 6 000 / 30 = 200 W."}
+- {id: "fwb-m3", at: putere, sec: putere, t: tf, q: "Kilowatt-ora este o unitate de putere.", a: false, e: "Corect: kilowatt-ora măsoară lucru mecanic (energie); 1 kWh = 3,6 MJ."}
+- {id: "fwb-m4", at: fv, sec: fv, t: num, q: "O forță constantă de 300 N mișcă uniform un corp cu 4 m/s, pe direcția forței. Ce putere are, în wați?", a: 1200, e: "P = F · v = 300 · 4 = 1 200 W."}
+- {id: "fwb-m5", at: randament, sec: randament, t: tf, q: "Randamentul mecanic poate fi mai mare decât 1.", a: false, e: "Lucrul util nu poate depăși lucrul consumat: η ≤ 1."}
+- {id: "fwb-m6", at: randament, sec: randament, t: num, q: "Un mecanism are Lu = 360 J și Lc = 450 J. Ce randament are, în procente?", a: 80, e: "η = 360 / 450 = 0,8 = 80 %."}
+- {id: "fwb-m7", at: kwh, sec: kwh, t: num, q: "Un aparat de 2 kW funcționează 3 ore. Câte kWh consumă?", a: 6, e: "E = P · t = 2 · 3 = 6 kWh."}
+- {id: "fwb-1", at: final, sec: putere, t: num, q: "O macara ridică uniform 400 kg la 15 m în 30 s. Ce putere are, în wați? (g = 10 m/s²)", a: 2000, e: "L = m · g · h = 400 · 10 · 15 = 60 000 J; P = 60 000 / 30 = 2 000 W."}
+- {id: "fwb-2", at: final, sec: fv, t: num, q: "O mașină merge uniform cu 90 km/h (25 m/s), cu forța de tracțiune de 1 600 N. Ce putere dezvoltă motorul, în kilowați?", a: 40, e: "P = F · v = 1 600 · 25 = 40 000 W = 40 kW."}
+- {id: "fwb-3", at: final, sec: putere, t: num, q: "Un motor de 2 000 W trebuie să efectueze un lucru mecanic de 30 000 J. În cât timp, în secunde?", a: 15, e: "Δt = L / P = 30 000 / 2 000 = 15 s."}
+- {id: "fwb-4", at: final, sec: randament, t: mcq, q: "Randamentul mecanic se exprimă astfel:", o: ["η = Lc / Lu", "η = Lu / Lc", "η = Lu · Lc", "η = Lu − Lc"], a: 1, e: "Randamentul este raportul dintre ce obții (Lu) și ce consumi (Lc)."}
+- {id: "fwb-5", at: final, sec: putere, t: match, q: "Potrivește mărimea cu unitatea de măsură.", pairs: [["lucrul mecanic", "joule (J)"], ["puterea mecanică", "watt (W)"], ["randamentul mecanic", "nu are unitate de măsură"]], e: "L se măsoară în J, P în W = J/s, iar η este un raport de lucruri mecanice, deci adimensional."}
+- {id: "fwb-6", at: final, sec: putere, t: tf, q: "1 kWh este egal cu 3 600 000 J.", a: true, e: "1 kWh = 1 000 W · 3 600 s = 3 600 000 J."}
+- {id: "fwb-7", at: final, sec: randament, t: num, q: "O macara ridică o greutate de 4 000 N la 10 m, iar forța de tracțiune a motorului face lucrul consumat de 50 000 J. Ce randament are, în procente?", a: 80, e: "Lu = 4 000 · 10 = 40 000 J; η = 40 000 / 50 000 = 0,8 = 80 %."}
+- {id: "fwb-8", at: final, sec: putere, t: mcq, q: "Două motoare efectuează același lucru mecanic. Motorul care îl efectuează într-un timp mai scurt are:", o: ["putere mai mică", "putere mai mare", "aceeași putere", "randament mai mare, obligatoriu"], a: 1, e: "P = L / Δt: același L, Δt mai mic înseamnă P mai mare."}

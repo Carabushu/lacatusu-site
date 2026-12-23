@@ -1,0 +1,50 @@
+<div class="lab" id="lab-alimente">
+<h3>Laborator: energia din alimente</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-v="ex"><svg viewBox="0 0 400 150" role="img" aria-label="Alegi un aliment și o cantitate; vezi energia în kilojouli și kilocalorii și ce parte din necesarul zilnic reprezintă"><g data-d font-family="Georgia,serif"></g></svg>
+<label style="display:block;font-size:15px">Alimentul (0 pâine · 1 cartofi · 2 măr · 3 banană · 4 ou · 5 lapte · 6 unt · 7 cașcaval · 8 paste · 9 înghețată): <b data-o="i"></b><input type="range" min="0" max="9" step="1" value="0" data-g="i" style="width:100%;accent-color:var(--acc)"></label><label style="display:block;font-size:15px">Cantitatea: <b data-o="q"></b><input type="range" min="25" max="400" step="25" value="100" data-g="q" style="width:100%;accent-color:var(--acc)"></label>
+<div class="out" aria-live="polite"></div></div>
+<div data-v="joc" style="display:none"><p data-q style="font-weight:700"></p><div data-opts class="tabs" style="flex-direction:column;align-items:stretch"></div><div data-res aria-live="polite"></div></div>
+<p class="src" style="margin-bottom:0">Valorile sunt cele din tabelul „Aportul energetic al alimentelor” al manualului, pentru 100 g. Necesarul zilnic de 10 000 kJ e o valoare orientativă.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-alimente'), g = lab.querySelector('[data-d]'), out = lab.querySelector('.out');
+const U = {"i": "", "q": "g"};
+const f = (x, d = 0) => { const s = (+x).toFixed(d).replace('.', ','); const [a, b] = s.split(','); return a.replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + (b ? ',' + b : ''); };
+const V = {};
+function draw() {
+  lab.querySelectorAll('[data-g]').forEach(i => { V[i.dataset.g] = +i.value; lab.querySelector('[data-o="' + i.dataset.g + '"]').textContent = f(i.value, i.step && i.step.includes('.') ? 1 : 0) + ' ' + U[i.dataset.g]; });
+  let s = '', o = '';
+  const F = [['pâine', 1000], ['cartofi fierți', 330], ['măr', 310], ['banană', 277], ['ou', 718], ['lapte', 281], ['unt', 3000], ['cașcaval', 1189], ['paste făinoase', 240], ['înghețată', 170]];
+  const [nume, k100] = F[V.i], kj = k100 * V.q / 100, kcal = kj / 4.2, p = kj / 10000 * 100;
+  s += `<text x="20" y="34" font-size="18" font-weight="700" fill="currentColor">${nume}: ${f(k100)} kJ la 100 g</text>`;
+  s += `<rect x="20" y="70" width="360" height="26" fill="none" stroke="currentColor"/><rect x="20" y="70" width="${Math.min(360, 360 * p / 100)}" height="26" fill="#d4730a"/>`;
+  s += `<text x="20" y="128" font-size="16" fill="currentColor">${f(p, 1)} % din necesarul zilnic (10 000 kJ)</text>`;
+  o = `${f(V.q)} g de ${nume} furnizează <b>${f(kj)} kJ</b> ≈ <b>${f(kcal)} kcal</b> (1 kcal ≈ 4,2 kJ).`;
+  g.innerHTML = s; out.innerHTML = o;
+}
+lab.querySelectorAll('[data-g]').forEach(i => i.addEventListener('input', draw));
+const Q = [["100 g de unt (3 000 kJ) sau 100 g de măr (310 kJ): care furnizează mai multă energie?", ["untul", "mărul", "la fel", "depinde de culoare"], 0, "Untul are de aproape 10 ori mai multă energie la aceeași masă."], ["200 g de banană, cu 277 kJ la 100 g, furnizează:", ["277 kJ", "554 kJ", "138 kJ", "2 770 kJ"], 1, "200 g = 2 · 100 g, deci 2 · 277 = 554 kJ."], ["Un aliment furnizează 840 kJ. În kilocalorii (1 kcal ≈ 4,2 kJ) asta înseamnă:", ["20 kcal", "200 kcal", "840 kcal", "3 528 kcal"], 1, "840 / 4,2 = 200 kcal."], ["Câte grame de pâine (1 000 kJ la 100 g) furnizează 500 kJ?", ["25 g", "50 g", "500 g", "5 g"], 1, "500 kJ este jumătate din 1 000 kJ, deci 50 g."]];
+let qi = 0, sc = 0;
+function ask() {
+  const q = lab.querySelector('[data-q]'), op = lab.querySelector('[data-opts]'), res = lab.querySelector('[data-res]');
+  if (qi >= Q.length) { q.textContent = 'Gata! Scor: ' + sc + ' din ' + Q.length + '.'; op.innerHTML = ''; res.innerHTML = '<button data-again>Încă o dată</button>'; res.querySelector('button').onclick = () => { qi = 0; sc = 0; ask(); }; return; }
+  const c = Q[qi]; q.textContent = c[0]; res.innerHTML = '';
+  op.innerHTML = c[1].map((t, i) => '<button data-i="' + i + '">' + t + '</button>').join('');
+  op.querySelectorAll('button').forEach(b => b.onclick = () => {
+    const ok = +b.dataset.i === c[2]; if (ok) sc++;
+    op.querySelectorAll('button').forEach(x => x.disabled = true);
+    res.innerHTML = (ok ? '<span style="color:var(--good)">✔ Corect.</span> ' : '<span style="color:var(--bad)">✘ Nu chiar.</span> ') + c[3] + ' <button data-next>Mai departe</button>';
+    res.querySelector('[data-next]').onclick = () => { qi++; ask(); };
+  });
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const j = b.dataset.m === 'joc';
+  lab.querySelector('[data-v="ex"]').style.display = j ? 'none' : ''; lab.querySelector('[data-v="joc"]').style.display = j ? '' : 'none';
+  if (j) { qi = 0; sc = 0; ask(); }
+}));
+draw();
+}
+</script>
