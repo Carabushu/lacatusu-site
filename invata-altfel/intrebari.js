@@ -53712,6 +53712,188 @@ window.BANK = {
   ],
   "unit": "franceza-7-u4"
  },
+ "bilan-2": {
+  "title": "Bilan 2 : recapitulare pentru unitățile 5–8",
+  "subject": "Limba franceză",
+  "url": "franceza-7/bilan-2.html",
+  "q": [
+   {
+    "id": "f8y-m1",
+    "at": "communication",
+    "sec": "communication",
+    "t": "mcq",
+    "q": "Cum spui „sens giratoriu”?",
+    "o": [
+     "un rond-point",
+     "un pont",
+     "un passage",
+     "un carrefour"
+    ],
+    "a": 0,
+    "e": "Rond-point."
+   },
+   {
+    "id": "f8y-m2",
+    "at": "communication",
+    "sec": "communication",
+    "t": "mcq",
+    "q": "Intrusul din „lac – mer – océan – rivière”:",
+    "o": [
+     "rivière",
+     "lac",
+     "mer",
+     "océan"
+    ],
+    "a": 0,
+    "e": "Rivière curge."
+   },
+   {
+    "id": "f8y-m3",
+    "at": "grammaire1",
+    "sec": "grammaire1",
+    "t": "mcq",
+    "q": "„Vous ___ tout.” (voir)",
+    "o": [
+     "voyez",
+     "vois",
+     "voient",
+     "voit"
+    ],
+    "a": 0,
+    "e": "Voyez."
+   },
+   {
+    "id": "f8y-m4",
+    "at": "grammaire2",
+    "sec": "grammaire2",
+    "t": "mcq",
+    "q": "„Nous ___ attentifs.” (être, viitor)",
+    "o": [
+     "serons",
+     "sommes",
+     "étions",
+     "serai"
+    ],
+    "a": 0,
+    "e": "Serons."
+   },
+   {
+    "id": "f8y-1",
+    "at": "final",
+    "sec": "communication",
+    "t": "mcq",
+    "q": "„Au bout de la rue” înseamnă:",
+    "o": [
+     "la capătul străzii",
+     "la începutul străzii",
+     "în mijlocul străzii",
+     "pe pod"
+    ],
+    "a": 0,
+    "e": "Bout."
+   },
+   {
+    "id": "f8y-2",
+    "at": "final",
+    "sec": "communication",
+    "t": "mcq",
+    "q": "Intrusul din „dauphin – chien – chat – mouton”:",
+    "o": [
+     "dauphin",
+     "chien",
+     "chat",
+     "mouton"
+    ],
+    "a": 0,
+    "e": "Sălbatic."
+   },
+   {
+    "id": "f8y-3",
+    "at": "final",
+    "sec": "grammaire1",
+    "t": "mcq",
+    "q": "„Ils ___ se reposer.” (pouvoir)",
+    "o": [
+     "peuvent",
+     "peut",
+     "pouvons",
+     "peux"
+    ],
+    "a": 0,
+    "e": "Peuvent."
+   },
+   {
+    "id": "f8y-4",
+    "at": "final",
+    "sec": "grammaire1",
+    "t": "mcq",
+    "q": "Participiul lui „écrire”:",
+    "o": [
+     "écrit",
+     "écrivé",
+     "écri",
+     "écrire"
+    ],
+    "a": 0,
+    "e": "Écrit."
+   },
+   {
+    "id": "f8y-5",
+    "at": "final",
+    "sec": "grammaire2",
+    "t": "mcq",
+    "q": "Feminin: „chanteur”",
+    "o": [
+     "chanteuse",
+     "chanteure",
+     "chantrice",
+     "chanteresse"
+    ],
+    "a": 0,
+    "e": "Chanteuse."
+   },
+   {
+    "id": "f8y-6",
+    "at": "final",
+    "sec": "grammaire2",
+    "t": "mcq",
+    "q": "Plural: „un journal”",
+    "o": [
+     "des journaux",
+     "des journals",
+     "des journales",
+     "des journeaux"
+    ],
+    "a": 0,
+    "e": "Journaux."
+   },
+   {
+    "id": "f8y-7",
+    "at": "final",
+    "sec": "investigation",
+    "t": "mcq",
+    "q": "11 din 20 înseamnă:",
+    "o": [
+     "55 %",
+     "11 %",
+     "20 %",
+     "110 %"
+    ],
+    "a": 0,
+    "e": "0,55."
+   },
+   {
+    "id": "f8y-8",
+    "at": "final",
+    "sec": "investigation",
+    "t": "tf",
+    "q": "Cifrele din exemplul de sondaj sunt inventate.",
+    "a": true,
+    "e": "Pentru exercițiu."
+   }
+  ],
+  "unit": "franceza-7-u8"
+ },
  "commerces-aliments": {
   "title": "Les commerces et les aliments",
   "subject": "Limba franceză",
@@ -55719,6 +55901,176 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u4"
+ },
+ "evaluation-4-delf-a2": {
+  "title": "Évaluation 4 : entraînement au DELF A2",
+  "subject": "Limba franceză",
+  "url": "franceza-7/evaluation-4-delf-a2.html",
+  "q": [
+   {
+    "id": "f8x-m1",
+    "at": "oral",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "La documentul 1, ce faci întâi?",
+    "o": [
+     "citești întrebările",
+     "scrii eseul",
+     "pleci",
+     "dormi"
+    ],
+    "a": 0,
+    "e": "Întrebările."
+   },
+   {
+    "id": "f8x-m2",
+    "at": "oral",
+    "sec": "oral",
+    "t": "tf",
+    "q": "Proba de ascultare are 25 de puncte.",
+    "a": true,
+    "e": "12 + 9 + 4."
+   },
+   {
+    "id": "f8x-m3",
+    "at": "orale",
+    "sec": "orale",
+    "t": "mcq",
+    "q": "„Comment te déplaces-tu ?” cere:",
+    "o": [
+     "mijlocul de transport",
+     "prețul",
+     "ora",
+     "numele"
+    ],
+    "a": 0,
+    "e": "Cum te deplasezi."
+   },
+   {
+    "id": "f8x-m4",
+    "at": "ecrits",
+    "sec": "ecrits",
+    "t": "mcq",
+    "q": "Fête de la Nature durează:",
+    "o": [
+     "cinci zile",
+     "o zi",
+     "o lună",
+     "un an"
+    ],
+    "a": 0,
+    "e": "Cinci."
+   },
+   {
+    "id": "f8x-1",
+    "at": "final",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "„À pied” înseamnă:",
+    "o": [
+     "pe jos",
+     "cu metroul",
+     "cu mașina",
+     "cu avionul"
+    ],
+    "a": 0,
+    "e": "À pied."
+   },
+   {
+    "id": "f8x-2",
+    "at": "final",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "Reclama la fermă: vizite:",
+    "o": [
+     "miercurea și sâmbăta",
+     "în fiecare zi",
+     "doar duminica",
+     "niciodată"
+    ],
+    "a": 0,
+    "e": "Mercredis et samedis."
+   },
+   {
+    "id": "f8x-3",
+    "at": "final",
+    "sec": "orale",
+    "t": "mcq",
+    "q": "„Qu'est-ce que tu aimes faire le soir ?” cere:",
+    "o": [
+     "ce faci seara",
+     "unde locuiești",
+     "cât costă",
+     "cine ești"
+    ],
+    "a": 0,
+    "e": "Seara."
+   },
+   {
+    "id": "f8x-4",
+    "at": "final",
+    "sec": "ecrits",
+    "t": "tf",
+    "q": "Fête de la Nature există în Franța din 2007.",
+    "a": true,
+    "e": "2007."
+   },
+   {
+    "id": "f8x-5",
+    "at": "final",
+    "sec": "ecrits",
+    "t": "mcq",
+    "q": "Condițiile pentru o activitate:",
+    "o": [
+     "în natură, gratuită, deschisă tuturor",
+     "doar pentru adulți",
+     "cu plată",
+     "în interior"
+    ],
+    "a": 0,
+    "e": "Trei condiții."
+   },
+   {
+    "id": "f8x-6",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "mcq",
+    "q": "Cât de lung e textul cerut?",
+    "o": [
+     "80–90 de cuvinte",
+     "5 cuvinte",
+     "500 de cuvinte",
+     "o pagină"
+    ],
+    "a": 0,
+    "e": "80–90."
+   },
+   {
+    "id": "f8x-7",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "mcq",
+    "q": "Cum ordonezi acțiunile într-o descriere?",
+    "o": [
+     "d'abord, ensuite, enfin",
+     "hier, demain, jamais",
+     "oui, non, peut-être",
+     "parce que, car, donc"
+    ],
+    "a": 0,
+    "e": "D'abord."
+   },
+   {
+    "id": "f8x-8",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "tf",
+    "q": "O descriere de activitate trebuie să spună când și unde.",
+    "a": true,
+    "e": "Informații practice."
+   }
+  ],
+  "unit": "franceza-7-u8"
  },
  "evaluation-delf-a2": {
   "title": "Évaluation 3 : entraînement au DELF A2",

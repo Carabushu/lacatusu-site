@@ -1,0 +1,150 @@
+slug: bilan-2
+titlu: "Bilan 2 : recapitulare pentru unitățile 5–8"
+eticheta: "Limba franceză · Unitatea 8 · Bilan 2"
+intrebare: "Ce trebuie să știi din ultimele patru unități de franceză, pe o singură pagină?"
+intro: "Pagina **Bilan 2** din manual: recapitulare pentru **unitățile 5–8**. Treci prin **comunicare și vocabular** (drumul, natura, locurile din oraș), **gramatică** (verbe la prezent, passé composé, viitor, feminin și plural) și **investigația** despre vacanțele adolescenților."
+durata: cam 35 de minute
+descriere: "Bilan 2 franceză clasa a VII-a, unitățile 5–8: orientare în oraș, natură și animale, verbe vouloir savoir dire pouvoir voir, passé composé, futur simple, feminin și plural, sondaj despre vacanțe."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🧭</text><text x="290" y="150" font-size="90" text-anchor="middle">🌲</text><text x="110" y="300" font-size="90" text-anchor="middle">📝</text><text x="290" y="300" font-size="90" text-anchor="middle">🏖️</text></svg>
+ghiceste:
+  intrebare: "Cum e viitorul lui „être” la „nous”?"
+  variante: "a) nous serons · b) nous étons · c) nous soyons"
+  raspuns: |
+    **a) nous serons.** *Être* → *je serai, tu seras, il sera, nous serons, vous serez, ils seront*.
+sectiuni:
+- id: communication
+  titlu: "Communication et vocabulaire"
+  toc: Comunicare și vocabular
+  md: |
+    **Drumul.** Verbe și cuvinte: *Vous prenez la prochaine rue à droite. Vous allez tout droit jusqu'à la rue des Fleurs. Vous traversez le pont. Le restaurant est après l'hôtel, sur votre gauche, au bout de la rue. C'est à dix minutes à pied.*
+
+    **Panouri și mesaje.** *sens interdit* (intrare interzisă), *stationnement interdit* (parcarea interzisă), *passage pour piétons* (trecere de pietoni), *rond-point* (sens giratoriu), *cédez le passage* (cedează trecerea).
+
+    **Natura.** *la forêt* (pădurea), *la rivière* (râul), *un chêne* (stejar), *un sapin* (brad), *un champignon* (ciupercă), *un oiseau* (pasăre), *un écureuil* (veveriță). Un mesaj model, scris de noi: *Le matin, je me promène dans la forêt. J'entends le chant des oiseaux et le murmure de la rivière.*
+
+    **Locuri din oraș:** *à la bibliothèque (cărți), à la piscine (înot), à l'hôpital (când ești bolnav), dans un restaurant (cina), au passage piéton (traversezi).*
+
+    **Animale — chasse l'intrus:** *dauphin – chien – chat – mouton*: delfinul e **sălbatic** (ceilalți sunt animale domestice). Cu *lac – mer – océan – rivière*, intrusul e **rivière** (curge; celelalte sunt întinderi de apă).
+
+    [[lab bilan2]]
+
+    [[mini]]
+- id: grammaire1
+  titlu: "Grammaire : verbe și passé composé"
+  toc: Verbe și trecut
+  md: |
+    **Verbe la prezent:** *vouloir* (*nous voulons, vous voulez*), *savoir* (*il sait, je sais*), *dire* (*ils disent, vous dites*), *pouvoir* (*ils peuvent, je peux*), *voir* (*vous voyez, ils voient*).
+
+    **Passé composé cu avoir:** *avoir* la prezent + participiul: *acheté, trouvé, fini, pris, écrit, fait, participé, réussi, été*. La plural: *Tu as dansé → Vous avez dansé; J'ai lu → Nous avons lu; Il a voyagé → Ils ont voyagé.*
+
+    :::rezolvat Exemplu rezolvat: pune la trecut
+    *Adam voyage à Paris et il prend des photos.*
+    - Verbele: *voyage*, *prend*.
+    - Passé composé: *a voyagé*, *a pris* (participiul lui *prendre* este *pris*).
+    - Răspuns: *Adam **a voyagé** à Paris et il **a pris** des photos.*
+    :::
+
+    :::randul Rândul tău: participiul
+    Completează: *Ils ont ___ leurs devoirs.* (*écrire* la passé composé)
+    raspuns: écrit
+    indiciu: Participiu neregulat.
+    rezolvare: *Ils ont **écrit** leurs devoirs.*
+    :::
+
+    [[lab verbes2]]
+
+    [[mini]]
+- id: grammaire2
+  titlu: "Grammaire : viitor, feminin, plural"
+  toc: Viitor, feminin, plural
+  md: |
+    **Viitorul lui avoir și être:** *j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront*; *je serai, tu seras, il sera, nous serons, vous serez, ils seront*. Exemplu: *Dimanche, les magasins seront fermés.*
+
+    **Feminin la nume de meserii:** *un instituteur → une institutrice; un infirmier → une infirmière; un journaliste → une journaliste; un chanteur → une chanteuse; un sportif → une sportive; un fermier → une fermière; un serveur → une serveuse; un informaticien → une informaticienne.*
+
+    **Plural cu schimbări:** *Ton gâteau → Tes gâteaux; Le journal → Les journaux; Un chapeau → Des chapeaux; Mon copain → Mes copains; Un festival → Des festivals.*
+
+    :::sortare Feminin: ce regulă?
+    nota: Uită-te la terminație: -eur, -ier, -if, -ien.
+    cutii: -euse | -trice | -ère | -ive | -ienne
+    - un chanteur | 1 | une chanteuse
+    - un serveur | 1 | une serveuse
+    - un instituteur | 2 | une institutrice
+    - un acteur | 2 | une actrice
+    - un fermier | 3 | une fermière
+    - un infirmier | 3 | une infirmière
+    - un sportif | 4 | une sportive
+    - un actif | 4 | une active
+    - un informaticien | 5 | une informaticienne
+    - un musicien | 5 | une musicienne
+    :::
+
+    [[mini]]
+- id: investigation
+  titlu: "Investigation : vacances des ados"
+  toc: Investigație
+  md: |
+    Manualul cere o **investigație**: care sunt preferințele adolescenților francezi pentru vacanța de vară și seamănă cu cele ale colegilor tăi? Tu poți face un mic **sondaj** în clasă.
+
+    **Întrebări de sondaj:** *Où pars-tu en vacances ? Avec qui voyages-tu ? Quelles activités aimes-tu ? Pourquoi ?* Variante de răspuns: *à la mer, à la montagne, à la campagne, en ville*; *avec mes parents, avec mes copains*.
+
+    **Cum prezinți rezultatele:** numeri răspunsurile, le scrii ca **procente** și le pui într-un grafic cu bare. Exemplu cu numere **inventate, pentru exercițiu**: din 20 de elevi, 11 aleg marea (55 %), 5 muntele (25 %), 4 satul (20 %).
+
+    :::test
+    Manualul dă procente reale din documentul audio (nu le avem în pagină); la test scrii ce auzi în document.
+    ---
+    Statisticile despre vacanțe se schimbă de la an la an. Dacă vrei cifre actuale, caută pe site-urile institutelor de statistică (de exemplu INSEE pentru Franța). Cifrele din exemplul de mai sus sunt inventate.
+    :::
+
+    :::rezolvat Exemplu rezolvat: procent
+    Din 20 de elevi, 11 aleg marea. Ce procent e?
+    - 11 din 20 = 11 : 20 = 0,55.
+    - 0,55 × 100 = 55 %.
+    - Răspuns: **55 %**.
+    :::
+
+    :::randul Rândul tău: procent
+    Din 20 de elevi, 4 aleg satul. Ce procent e? Doar numărul.
+    raspuns: 20
+    indiciu: 4 : 20 = 0,2.
+    rezolvare: 4 : 20 = 0,2 → **20 %**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Drum: **tout droit, la prochaine rue, traverser le pont, au bout de la rue**."
+- "Natură: **la forêt, la rivière, un chêne, un sapin, un écureuil**."
+- "Prezent: **voulons, sait, disent, peuvent, voyez**; trecut: **avoir + participiu**."
+- "Viitor: **nous serons, vous aurez**."
+- "Feminin: **chanteuse, institutrice, fermière, sportive, informaticienne**; plural: **gâteaux, journaux**."
+greseli:
+- ["il peut (la plural: ils peut)", "*ils **peuvent***"]
+- ["un chanteur → une chanteure", "*une **chanteuse***"]
+- ["des gâteaus", "*des **gâteaux***"]
+- ["ils ont écris", "*ils ont **écrit***"]
+glosar:
+- ["une rivière", "un râu"]
+- ["un chêne", "un stejar"]
+- ["un sapin", "un brad"]
+- ["un écureuil", "o veveriță"]
+- ["un sondage", "un sondaj"]
+- ["un pourcentage", "un procent"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Bilan 2 (unitățile 5–8) și Investigation”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["j-adore-les-voyages.html", "Lecția anterioară: Recapitulare U8"]
+- ["evaluation-4-delf-a2.html", "Lecția următoare: Évaluation 4, antrenament DELF A2"]
+intrebari:
+- {"id": "f8y-m1", "at": "communication", "sec": "communication", "t": "mcq", "q": "Cum spui „sens giratoriu”?", "o": ["un rond-point", "un pont", "un passage", "un carrefour"], "a": 0, "e": "Rond-point."}
+- {"id": "f8y-m2", "at": "communication", "sec": "communication", "t": "mcq", "q": "Intrusul din „lac – mer – océan – rivière”:", "o": ["rivière", "lac", "mer", "océan"], "a": 0, "e": "Rivière curge."}
+- {"id": "f8y-m3", "at": "grammaire1", "sec": "grammaire1", "t": "mcq", "q": "„Vous ___ tout.” (voir)", "o": ["voyez", "vois", "voient", "voit"], "a": 0, "e": "Voyez."}
+- {"id": "f8y-m4", "at": "grammaire2", "sec": "grammaire2", "t": "mcq", "q": "„Nous ___ attentifs.” (être, viitor)", "o": ["serons", "sommes", "étions", "serai"], "a": 0, "e": "Serons."}
+- {"id": "f8y-1", "at": "final", "sec": "communication", "t": "mcq", "q": "„Au bout de la rue” înseamnă:", "o": ["la capătul străzii", "la începutul străzii", "în mijlocul străzii", "pe pod"], "a": 0, "e": "Bout."}
+- {"id": "f8y-2", "at": "final", "sec": "communication", "t": "mcq", "q": "Intrusul din „dauphin – chien – chat – mouton”:", "o": ["dauphin", "chien", "chat", "mouton"], "a": 0, "e": "Sălbatic."}
+- {"id": "f8y-3", "at": "final", "sec": "grammaire1", "t": "mcq", "q": "„Ils ___ se reposer.” (pouvoir)", "o": ["peuvent", "peut", "pouvons", "peux"], "a": 0, "e": "Peuvent."}
+- {"id": "f8y-4", "at": "final", "sec": "grammaire1", "t": "mcq", "q": "Participiul lui „écrire”:", "o": ["écrit", "écrivé", "écri", "écrire"], "a": 0, "e": "Écrit."}
+- {"id": "f8y-5", "at": "final", "sec": "grammaire2", "t": "mcq", "q": "Feminin: „chanteur”", "o": ["chanteuse", "chanteure", "chantrice", "chanteresse"], "a": 0, "e": "Chanteuse."}
+- {"id": "f8y-6", "at": "final", "sec": "grammaire2", "t": "mcq", "q": "Plural: „un journal”", "o": ["des journaux", "des journals", "des journales", "des journeaux"], "a": 0, "e": "Journaux."}
+- {"id": "f8y-7", "at": "final", "sec": "investigation", "t": "mcq", "q": "11 din 20 înseamnă:", "o": ["55 %", "11 %", "20 %", "110 %"], "a": 0, "e": "0,55."}
+- {"id": "f8y-8", "at": "final", "sec": "investigation", "t": "tf", "q": "Cifrele din exemplul de sondaj sunt inventate.", "a": true, "e": "Pentru exercițiu."}
