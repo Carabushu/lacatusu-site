@@ -44316,7 +44316,7 @@ window.BANK = {
      "o reclamă la unelte"
     ],
     "a": 0,
-    "e": "Varianta C din manual: învățare prin echipă, materiale și unelte."
+    "e": "Răspunsul din manual: învățare prin echipă, materiale și unelte."
    },
    {
     "id": "e4a-7",
@@ -86449,7 +86449,7 @@ window.BANK = {
      "AB ≡ AD și CB ≡ CD"
     ],
     "a": 1,
-    "e": "Aceeași pereche de laturi opuse trebuie să fie paralelă și congruentă (teorema 2). Prima variantă poate fi un trapez isoscel, a treia un „zmeu”."
+    "e": "Aceeași pereche de laturi opuse trebuie să fie paralelă și congruentă (teorema 2). Cu AB ∥ CD și AD ≡ BC poate fi un trapez isoscel, iar cu AB ≡ AD și CB ≡ CD poate fi un „zmeu”."
    },
    {
     "id": "m4b-m4",
@@ -98445,7 +98445,7 @@ window.BANK = {
      "a descrie un peisaj"
     ],
     "a": 0,
-    "e": "Manualul alege varianta d: a schimba opinii și informații."
+    "e": "Răspunsul din manual: a schimba opinii și informații."
    },
    {
     "id": "ro5f-m4",
