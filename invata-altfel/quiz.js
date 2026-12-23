@@ -69,10 +69,25 @@ function explain(box, it, r, href) {
   box.querySelector('.ex').innerHTML = `<b style="color:var(${r.ok ? '--good' : '--bad'})">${r.ok ? 'Corect.' : 'Nu chiar.'}</b> ${esc(r.note)} ${esc(it.q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
 }
 
+/* Variantele de la alegere multiplă se amestecă la fiecare afișare, ca răspunsul corect să nu stea mereu pe același loc.
+   Rămân la coadă variantele finale de tipul „toate” / „niciunul” / „nu se poate ști”; un șir de numerale romane (I, II, III) își păstrează ordinea.
+   Întoarce o copie a întrebării (id-ul rămâne același); aceeași regulă e în teste.js. */
+const COADA = /^(toate( acestea)?|niciun(ul|a)( în plus)?|nici un(ul|a)|ambele( identic)?|amândou[ăa]( la fel)?|oricare( dintre acestea)?|both|nobody|nu se (poate|știe)( .*)?|nu este pârghie)$/i;
+const ROMAN = /^[IVX]+$/;
+function mcqMix(q) {
+  if (q.t !== 'mcq') return q;
+  let n = q.o.length;
+  while (n > 0 && COADA.test(q.o[n - 1])) n--;
+  const cap = q.o.map((_, i) => i).slice(0, n);
+  if (cap.every(i => ROMAN.test(q.o[i]))) return q;
+  const order = [...shuffle(cap), ...q.o.map((_, i) => i).slice(n)];
+  return {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
+}
+
 /* items: [{q, lid}]; opts: {score, number, external (link to the lesson page instead of #section)} */
 function render(el, items, opts = {}) {
   let n = 0, good = 0;
-  items.forEach((it, i) => { it.n = opts.number ? i + 1 : 0; });
+  items = items.map((it, i) => ({...it, q: mcqMix(it.q), n: opts.number ? i + 1 : 0}));
   el.innerHTML = items.map(html).join('') + (opts.score ? '<p class="score" aria-live="polite"></p>' : '');
   el.onclick = ev => {
     const b = ev.target.closest('button'); if (!b) return;
@@ -122,14 +137,10 @@ function mission(el, lid) {
       const old = L0.q.filter(q => seen.has(q.id)).map(q => ({q, lid}));
       // întâi întrebările lecției (nevăzute), apoi ale unității, apoi cele deja văzute
       out = [...shuffle(own), ...shuffle(same), ...shuffle(old)].slice(0, size);
-      out = shuffle(out).map(it => it.q.t === 'mcq' ? {...it, q: mcqMix(it.q)} : it);
+      out = shuffle(out);
     }
     out.forEach(it => seen.add(it.q.id));
-    return out;
-  }
-  function mcqMix(q) {
-    const order = shuffle(q.o.map((_, i) => i));
-    return {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
+    return out.map(it => ({...it, q: mcqMix(it.q)}));
   }
   function lock(i) { return `<li class="lc" data-i="${i}"><span class="lc-i">${lacat}</span><span class="sr"> lăcatul ${i + 1}</span></li>`; }
 

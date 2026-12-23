@@ -120,7 +120,7 @@ linkuri_subsol:
 intrebari:
 - {id: "ro5f-m1", at: textul, sec: textul, t: mcq, q: "Cine pune întrebările în interviul studiat?", o: ["Miruna", "Matei Vișniec", "un regizor", "Peter Brook"], a: 0, e: "Miruna este reporterul; Vișniec, intervievatul."}
 - {id: "ro5f-m2", at: textul, sec: textul, t: tf, q: "Matei Vișniec le recomandă copiilor să stea cât mai mult în fața ecranelor.", a: false, e: "Dimpotrivă: cât mai puține ecrane, viață trăită direct."}
-- {id: "ro5f-m3", at: repere, sec: repere, t: mcq, q: "Care este scopul unui interviu?", o: ["schimbul de opinii și informații", "a distra prin rime", "a convinge cu orice preț", "a descrie un peisaj"], a: 0, e: "Manualul alege varianta d: a schimba opinii și informații."}
+- {id: "ro5f-m3", at: repere, sec: repere, t: mcq, q: "Care este scopul unui interviu?", o: ["schimbul de opinii și informații", "a distra prin rime", "a convinge cu orice preț", "a descrie un peisaj"], a: 0, e: "Răspunsul din manual: a schimba opinii și informații."}
 - {id: "ro5f-m4", at: repere, sec: repere, t: mcq, q: "Care întrebare este deschisă?", o: ["Cum v-a inspirat circul?", "Ați fost la circ?", "Vă plac clovnii?", "Locuiți la Paris?"], a: 0, e: "La „cum” nu se poate răspunde cu da/nu."}
 - {id: "ro5f-m5", at: etapele, sec: etapele, t: mcq, q: "Care este ultima etapă a unui interviu?", o: ["transcrierea", "alegerea temei", "documentarea", "pregătirea întrebărilor"], a: 0, e: "După realizare, interviul se transcrie."}
 - {id: "ro5f-1", at: final, sec: repere, t: tf, q: "Interviul este un text nonliterar, jurnalistic, de tip informativ.", a: true, e: "Așa îl definește manualul."}

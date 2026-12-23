@@ -14,6 +14,20 @@ const save = s => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch 
 const id = n => D.key + '-t' + n;
 const LET = 'abcdefgh';
 
+const shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(v => v[1]);
+/* Variantele de la alegere multiplă se amestecă la fiecare deschidere a testului (aceeași regulă ca în quiz.js) */
+const COADA = /^(toate( acestea)?|niciun(ul|a)( în plus)?|nici un(ul|a)|ambele( identic)?|amândou[ăa]( la fel)?|oricare( dintre acestea)?|both|nobody|nu se (poate|știe)( .*)?|nu este pârghie)$/i;
+const ROMAN = /^[IVX]+$/;
+function mcqMix(q) {
+  if (q.t !== 'mcq') return q;
+  let n = q.o.length;
+  while (n > 0 && COADA.test(q.o[n - 1])) n--;
+  const cap = q.o.map((_, i) => i).slice(0, n);
+  if (cap.every(i => ROMAN.test(q.o[i]))) return q;
+  const order = [...shuffle(cap), ...q.o.map((_, i) => i).slice(n)];
+  return {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
+}
+
 function drawGrid() {
   const s = load();
   grid.innerHTML = D.tests.map((t, i) => {
@@ -46,7 +60,7 @@ function open(n, scroll) {
   for (const p of t) {
     const tot = r2(p.pts * p.qs.length);
     h += `<h3 class="part">${p.r}. ${esc(p.title)} <span>${p.qs.length > 1 ? p.qs.length + ' × ' + fmt(p.pts) + ' p = ' : ''}${fmt(tot)} p</span></h3>`;
-    for (const qid of p.qs) { const q = D.q[qid]; cur.items.push({q, pts: p.pts}); h += qHtml(q, k++); }
+    for (const qid of p.qs) { const q = mcqMix(D.q[qid]); cur.items.push({q, pts: p.pts}); h += qHtml(q, k++); }
   }
   h += '<p class="warn" hidden></p><div class="tbtns fin"><button class="btn" data-act="finish">Termină testul</button></div></div>';
   box.innerHTML = h;
