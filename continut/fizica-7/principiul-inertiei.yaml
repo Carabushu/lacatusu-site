@@ -1,0 +1,124 @@
+slug: principiul-inertiei
+titlu: "Principiul inerției"
+eticheta: "Fizică · Unitatea 2 · Lecția 3 din 10"
+intrebare: "De ce vii înainte în autobuz când șoferul frânează brusc?"
+intro: "Corpurile „nu vor” să-și schimbe starea de mișcare. Afli **principiul inerției** (primul principiu al lui Newton), de ce **masa** este măsura inerției și de ce mașinile nu se pot opri pe loc."
+durata: cam 20 de minute
+descriere: "Principiul inerției la fizică, clasa a VII-a: enunțul primului principiu al lui Newton, inerția corpurilor, masa ca măsură a inerției, experimentul cu moneda, exemple din viața de zi cu zi."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un bloc care alunecă cu viteză constantă pe o suprafață fără frecare">
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+  <path d="M30 270 H370"/><rect x="120" y="215" width="60" height="55" rx="6" fill="none"/>
+  <path d="M200 242 H290"/><path d="M320 242 l-32 -16 v32z" stroke-width="2"/>
+  </g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="250" y="215" font-size="28">v = const.</text><text x="200" y="350" font-size="26">fără interacțiuni</text></g>
+  </svg>
+desen_note:
+  "v = const.": "Un corp care nu interacționează cu alte corpuri își păstrează viteza constantă: mișcare rectilinie și uniformă."
+ghiceste:
+  intrebare: "Dai o împinsare unei monede pe o masă foarte lucioasă, apoi încetezi să o mai atingi. Ce credeai că se întâmplă dacă nu ar exista deloc frecare?"
+  variante: "a) S-ar opri imediat · b) Ar încetini treptat, chiar fără frecare · c) Ar merge la nesfârșit, cu viteza constantă"
+  raspuns: |
+    **c)** Fără nicio interacțiune care să o încetinească, moneda și-ar păstra viteza. În realitate se oprește din cauza **frecării**. Ideea aceasta, că un corp nu-și schimbă starea de mișcare fără o interacțiune, este **principiul inerției**.
+sectiuni:
+- id: inertia
+  titlu: "Inerția corpurilor"
+  toc: Inerția
+  md: |
+    **Inerția** este proprietatea corpurilor de a-și **păstra starea** de repaus sau de mișcare. Ai întâlnit-o în clasa a VI-a.
+
+    Experimentul clasic: pui o carte pe masă și o monedă pe carte, apoi tragi brusc de carte. Moneda rămâne pe loc (sau cade pe masă) pentru că „vrea” să-și păstreze starea de repaus.
+
+    :::cards
+    **Corp în repaus** își păstrează repausul dacă nu interacționează cu alte corpuri.
+    **Corp în mișcare** își păstrează viteza constantă (mișcarea rectilinie și uniformă) dacă nu interacționează cu alte corpuri.
+    :::
+
+    [[mini]]
+- id: principiu
+  titlu: "Enunțul principiului"
+  toc: Principiul
+  md: |
+    :::box Principiul inerției (principiul I al lui Newton)
+    Un corp își păstrează **starea de repaus** sau de **mișcare rectilinie și uniformă** atâta timp cât asupra lui **nu acționează alte corpuri** care să-i modifice această stare.
+    :::
+
+    Principiul a fost formulat de **Isaac Newton** în **1687**, în lucrarea *Philosophiæ Naturalis Principia Mathematica*.
+
+    :::sci Ce știe știința azi
+    Manualul spune „nu acționează alte corpuri”. Fizicienii spun mai precis: **rezultanta forțelor este zero**. Un corp poate avea mai multe forțe asupra lui (greutate, normală, tracțiune, frecare) și totuși să nu-și schimbe mișcarea, dacă ele se anulează între ele. Un vagon care merge cu viteză constantă este exact în acest caz.
+    :::
+
+    Încearcă în laborator: cu cât frecarea e mai mică, cu atât blocul merge mai departe.
+
+    [[lab pista]]
+
+    [[mini]]
+- id: masa
+  titlu: "Masa, măsura inerției"
+  toc: Masa
+  md: |
+    Un cărucior gol se pune în mișcare ușor. Același cărucior încărcat cu ciment, mult mai greu. Corpul cu masa mai mare își schimbă mai greu starea de mișcare, deci are **inerție mai mare**.
+
+    :::box Reține
+    - **Masa (m)** este o **măsură a inerției** corpului.
+    - Unitatea de măsură în SI este **kilogramul** (kg).
+    - Masa este o **mărime fundamentală**, iar kilogramul este o **unitate fundamentală**.
+    - Masa se măsoară cu **cântarul (balanța)**, ai cărui talere se echilibrează cu **mase marcate**.
+    :::
+
+    :::box Exemple din viața de zi cu zi
+    Când mașina frânează brusc, corpul tău își păstrează viteza și te duce **înainte**: de aceea ai nevoie de **centura de siguranță**. Pe un drum cu gheață, mașina nu se poate opri pe loc: își păstrează viteza, iar frecarea mică o oprește greu. Când scuturi stiloul care nu mai scrie, penița se oprește brusc, iar cerneala își păstrează mișcarea și ajunge la vârf.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce spune principiul?
+    Un ciclist merge pe o șosea dreaptă și orizontală cu viteză constantă de 5 m/s. Care este rezultanta forțelor care acționează asupra lui și a bicicletei?
+    - Viteza este **constantă** și mișcarea este **rectilinie**.
+    - Conform principiului inerției, starea de mișcare nu se schimbă doar dacă **nu acționează forțe sau ele se anulează**.
+    - Rezultanta forțelor este **zero**: pedalarea compensează frecarea și rezistența aerului.
+    :::
+
+    :::randul Rândul tău: viteza după ce încetează interacțiunea
+    Un puc de hochei alunecă pe gheață practic fără frecare, cu **8 m/s**. După 3 secunde, cu ce viteză se mișcă?
+    raspuns: 8 | m/s
+    indiciu: Ce spune principiul inerției despre viteza unui corp care nu interacționează cu alte corpuri?
+    rezolvare: Viteza rămâne **constantă**: **8 m/s**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Inerția** este proprietatea corpurilor de a-și păstra starea de repaus sau de mișcare."
+- "**Principiul inerției**: un corp își păstrează repausul sau **mișcarea rectilinie și uniformă** dacă nu acționează alte corpuri asupra lui."
+- "Principiul a fost formulat de **Newton**, în **1687**."
+- "**Masa** este o măsură a inerției; se măsoară în **kg**, cu **balanța**."
+greseli:
+- ["Un corp în mișcare se oprește de la sine, dacă nu e împins.", "Se oprește din cauza frecării. Fără interacțiuni, și-ar păstra viteza."]
+- ["Masa și greutatea sunt același lucru.", "Masa măsoară inerția (kg); greutatea este o forță (N)."]
+- ["Inerția e o forță care apasă corpul înainte.", "Inerția este o proprietate a corpurilor, nu o forță."]
+glosar:
+- [inerție, "proprietatea corpurilor de a-și păstra starea de repaus sau de mișcare"]
+- [principiul inerției, "un corp își păstrează repausul sau mișcarea rectilinie uniformă dacă nu acționează alte corpuri asupra lui"]
+- [masă, "măsură a inerției unui corp, în kg"]
+- [mișcare rectilinie uniformă, "mișcare pe o dreaptă, cu viteză constantă"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Principiul inerției”."
+- "[Newton's laws of motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion) (Wikipedia): formularea din Principia, 1687."
+- "Desenul și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [forta-interactiune.html, "Lecția anterioară: Forța, măsură a interacțiunii"]
+- [actiune-reactiune.html, "Lecția următoare: Principiul acțiunii și reacțiunii"]
+intrebari:
+- {id: "fvc-m1", at: inertia, sec: inertia, t: tf, q: "Inerția este proprietatea corpurilor de a-și păstra starea de repaus sau de mișcare.", a: true, e: "Definiția inerției."}
+- {id: "fvc-m2", at: inertia, sec: inertia, t: mcq, q: "Tragi brusc de o carte pe care stă o monedă. Moneda rămâne pe loc din cauza:", o: ["frecării", "inerției", "greutății", "magnetismului"], a: 1, e: "Moneda își păstrează starea de repaus."}
+- {id: "fvc-m3", at: principiu, sec: principiu, t: mcq, q: "Principiul inerției a fost formulat de:", o: ["Arhimede", "Galilei", "Newton", "Pascal"], a: 2, e: "Newton, în 1687."}
+- {id: "fvc-m4", at: principiu, sec: principiu, t: tf, q: "Un corp asupra căruia nu acționează alte corpuri își păstrează viteza constantă.", a: true, e: "Mișcare rectilinie uniformă."}
+- {id: "fvc-m5", at: masa, sec: masa, t: mcq, q: "Masa este o măsură a:", o: ["greutății", "inerției", "vitezei", "forței"], a: 1, e: "Masa măsoară inerția."}
+- {id: "fvc-m6", at: masa, sec: masa, t: mcq, q: "Ce instrument măsoară masa unui corp?", o: ["dinamometrul", "cântarul (balanța)", "termometrul", "cronometrul"], a: 1, e: "Balanța se echilibrează cu mase marcate."}
+- {id: "fvc-1", at: final, sec: principiu, t: mcq, q: "Un corp care se mișcă rectiliniu uniform, fără interacțiuni:", o: ["încetinește", "accelerează", "își păstrează viteza", "se oprește"], a: 2, e: "Principiul inerției."}
+- {id: "fvc-2", at: final, sec: inertia, t: tf, q: "Când autobuzul frânează brusc, călătorii se înclină înainte din cauza inerției.", a: true, e: "Corpul își păstrează viteza."}
+- {id: "fvc-3", at: final, sec: masa, t: mcq, q: "Care corp are inerția cea mai mare?", o: ["o minge de 0,4 kg", "un bolovan de 20 kg", "o carte de 1 kg", "un pix de 10 g"], a: 1, e: "Masa cea mai mare, 20 kg."}
+- {id: "fvc-4", at: final, sec: principiu, t: tf, q: "O mișcare cu viteză constantă pe o dreaptă are nevoie de o forță rezultantă care o menține.", a: false, e: "Nu: rezultanta este zero."}
+- {id: "fvc-5", at: final, sec: masa, t: match, q: "Potrivește mărimea cu unitatea.", pairs: [["masa", "kg"], ["forța", "N"], ["viteza", "m/s"]], e: "Unitățile din SI."}
+- {id: "fvc-6", at: final, sec: principiu, t: num, q: "Un corp fără interacțiuni se mișcă cu 6 m/s. Ce viteză are după 10 secunde, în m/s?", a: 6, e: "Viteza rămâne constantă."}
+- {id: "fvc-7", at: final, sec: masa, t: tf, q: "Masa este o mărime fizică fundamentală.", a: true, e: "Iar kilogramul este o unitate fundamentală."}
+- {id: "fvc-8", at: final, sec: inertia, t: mcq, q: "Mașinile nu se pot opri brusc pentru că:", o: ["nu au frâne", "au inerție", "nu au masă", "nu au greutate"], a: 1, e: "Își păstrează starea de mișcare."}

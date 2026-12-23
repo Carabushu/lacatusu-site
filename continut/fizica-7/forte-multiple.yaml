@@ -1,0 +1,127 @@
+slug: forte-multiple
+titlu: "Mișcarea unui corp sub acțiunea mai multor forțe"
+eticheta: "Fizică · Unitatea 2 · Lecția 7 din 10"
+intrebare: "Poate un singur câine să înlocuiască doi câini care trag o sanie?"
+intro: "De obicei asupra unui corp acționează mai multe forțe deodată. Afli ce este un **sistem de forțe**, ce sunt forțele **concurente** și cum le înlocuiești cu o singură forță: **rezultanta**."
+durata: cam 20 de minute
+descriere: "Mișcarea unui corp sub acțiunea mai multor forțe la fizică, clasa a VII-a: sistem de forțe, forțe concurente, rezultanta, efectul rezultantei, legătura cu accelerația F = m·a."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei forțe care pleacă din același punct și rezultanta lor">
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+  <circle cx="160" cy="220" r="8"/>
+  <path d="M160 220 L260 120"/><path d="M270 110 l-30 6 l24 24z" stroke-width="2"/>
+  <path d="M160 220 H300"/><path d="M320 220 l-30 -14 v28z" stroke-width="2"/>
+  <path d="M160 220 L240 300" stroke-dasharray="2 12"/>
+  </g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-size="26" font-weight="700" text-anchor="middle"><text x="285" y="110">F₁</text><text x="330" y="262">F₂</text><text x="200" y="360">R = rezultanta</text></g>
+  </svg>
+desen_note:
+  "F₁": "Una dintre forțele sistemului; toate forțele concurente au același punct de aplicație."
+  "F₂": "A doua forță a sistemului; împreună cu F₁ poate fi înlocuită de rezultanta R."
+  "R = rezultanta": "Rezultanta produce singură același efect ca toate forțele sistemului."
+ghiceste:
+  intrebare: "Doi câini trag aceeași sanie, unul cu 60 N, celălalt cu 40 N, amândoi înainte, pe aceeași dreaptă. Un singur câine ar produce același efect dacă ar trage cu:"
+  variante: "a) 40 N · b) 50 N · c) 100 N"
+  raspuns: |
+    **c)** Forțele au aceeași direcție și același sens, deci se **adună**: 60 + 40 = **100 N**. Forța unică care produce același efect se numește **rezultantă**.
+sectiuni:
+- id: sistem
+  titlu: "Sistemul de forțe"
+  toc: Sistemul
+  md: |
+    Sania din figură are doi câini înhămați: asupra ei acționează mai multe forțe în același timp.
+
+    :::box Reține
+    1. Totalitatea forțelor care acționează **simultan** asupra unui corp formează un **sistem de forțe**.
+    2. Forțele formează un sistem de **forțe concurente** atunci când au **același punct de aplicație**.
+    :::
+
+    [[mini]]
+- id: rezultanta
+  titlu: "Rezultanta"
+  toc: Rezultanta
+  md: |
+    Efectul unui sistem de forțe poate fi produs și de **o singură forță**. Doi câini care trag o sanie pot fi înlocuiți cu un singur câine, care produce aceeași schimbare a stării de mișcare.
+
+    :::box Definiție
+    **Rezultanta** unui sistem de forțe este forța care, acționând asupra aceluiași corp, produce **aceleași efecte** ca întregul sistem de forțe.
+    :::
+
+    :::box Concluzie
+    Mișcarea unui corp sub acțiunea mai multor forțe se produce **ca și cum** asupra lui ar acționa o singură forță, egală cu **rezultanta** sistemului.
+    :::
+
+    Efectele rezultantei sunt cele ale oricărei forțe: **statice** (deformări) și **dinamice** (schimbarea stării de mișcare).
+
+    [[lab sania]]
+
+    [[mini]]
+- id: acceleratie
+  titlu: "Pentru curioși: rezultanta și accelerația"
+  toc: Accelerația
+  md: |
+    O forță care acționează asupra unui corp îi poate imprima o **accelerație**: viteza lui se schimbă. Experimental se constată că:
+
+    :::cards
+    **Aceeași forță** pe două corpuri cu mase diferite: accelerația e mai mare la cel cu masă mai mică (invers proporțională cu masa).
+    **Forțe diferite** pe același corp: accelerația e mai mare la forța mai mare (direct proporțională cu forța).
+    **Direcția și sensul** accelerației coincid cu ale forței.
+    :::
+
+    Toate se rezumă în **a = F / m**, adică **F = m · a**, cu a în m/s². Când acționează mai multe forțe, F este chiar **rezultanta**.
+
+    :::test
+    Acest paragraf este marcat „pentru curioși” în manual: nu se cere la test, dar te ajută să înțelegi de ce rezultanta contează.
+    ---
+    Principiul fundamental al dinamicii (**F = m · a**) se învață pe larg în clasa a IX-a.
+    :::
+
+    :::rezolvat Exemplu rezolvat: sania și doi câini
+    Doi câini trag o sanie de **20 kg**, pe aceeași dreaptă, în același sens, cu **60 N** și **40 N**. Frecarea se neglijează. Cât este rezultanta și cu ce accelerație pornește sania?
+    - Forțele au același sens: R = F₁ + F₂ = 60 + 40 = **100 N**.
+    - Accelerația: a = R / m = 100 / 20 = **5 m/s²**.
+    - Același efect l-ar produce un singur câine care trage cu 100 N.
+    :::
+
+    :::randul Rândul tău: forțe în sensuri opuse
+    Doi copii trag de o ladă în sensuri opuse, cu **80 N** și **50 N**. Cât este rezultanta?
+    raspuns: 30 | N
+    indiciu: Forțele pe aceeași dreaptă, în sensuri opuse, se scad.
+    rezolvare: R = 80 − 50 = **30 N**, în sensul forței mai mari.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Sistem de forțe**: toate forțele care acționează simultan asupra unui corp."
+- "**Forțe concurente**: au **același punct de aplicație**."
+- "**Rezultanta** este forța care produce **singură aceleași efecte** ca sistemul de forțe."
+- "Mișcarea corpului se produce ca și cum ar acționa **doar rezultanta**."
+greseli:
+- ["Rezultanta este întotdeauna suma numerelor.", "Forțele sunt vectori: contează direcția și sensul."]
+- ["Dacă asupra unui corp acționează forțe, el se mișcă accelerat.", "Dacă rezultanta e zero, corpul își păstrează starea de mișcare."]
+glosar:
+- [sistem de forțe, "totalitatea forțelor care acționează simultan asupra unui corp"]
+- [forțe concurente, "forțe cu același punct de aplicație"]
+- [rezultantă, "forța care produce singură același efect ca sistemul de forțe"]
+- [accelerație, "mărimea care arată cât de repede se schimbă viteza"]
+surse:
+- "Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Mișcarea unui corp sub acțiunea mai multor forțe”."
+- "Desenul și laboratorul sunt făcute special pentru această pagină și sunt schematice."
+linkuri_subsol:
+- [dinamometrul.html, "Lecția anterioară: Măsurarea forțelor. Dinamometrul"]
+- [compunerea-fortelor.html, "Lecția următoare: Compunerea forțelor. Regula paralelogramului"]
+intrebari:
+- {id: "fvg-m1", at: sistem, sec: sistem, t: tf, q: "Forțele concurente au același punct de aplicație.", a: true, e: "Definiția forțelor concurente."}
+- {id: "fvg-m2", at: sistem, sec: sistem, t: mcq, q: "Totalitatea forțelor care acționează simultan asupra unui corp se numește:", o: ["rezultantă", "sistem de forțe", "interacțiune", "inerție"], a: 1, e: "Sistem de forțe."}
+- {id: "fvg-m3", at: rezultanta, sec: rezultanta, t: mcq, q: "Rezultanta este forța care:", o: ["anulează toate forțele", "produce singură aceleași efecte ca sistemul", "e cea mai mare din sistem", "e cea mai mică din sistem"], a: 1, e: "Definiția rezultantei."}
+- {id: "fvg-m4", at: rezultanta, sec: rezultanta, t: num, q: "Două forțe de 30 N și 50 N au același sens și aceeași direcție. Rezultanta (N):", a: 80, e: "30 + 50 = 80 N."}
+- {id: "fvg-m5", at: acceleratie, sec: acceleratie, t: tf, q: "La aceeași forță, un corp cu masă mai mică se accelerează mai tare.", a: true, e: "Accelerația e invers proporțională cu masa."}
+- {id: "fvg-m6", at: acceleratie, sec: acceleratie, t: num, q: "O forță rezultantă de 40 N acționează asupra unui corp de 8 kg. Accelerația (m/s²) este:", a: 5, e: "a = 40 / 8 = 5 m/s²."}
+- {id: "fvg-1", at: final, sec: sistem, t: mcq, q: "Forțele concurente sunt forțele care:", o: ["au aceeași mărime", "au același punct de aplicație", "au același sens", "sunt perpendiculare"], a: 1, e: "Același punct de aplicație."}
+- {id: "fvg-2", at: final, sec: rezultanta, t: tf, q: "Un sistem de forțe poate fi înlocuit cu rezultanta lui, fără să se schimbe efectul.", a: true, e: "Așa e definită rezultanta."}
+- {id: "fvg-3", at: final, sec: rezultanta, t: num, q: "Forțele de 12 N și 12 N au sensuri opuse, pe aceeași dreaptă. Rezultanta (N):", a: 0, e: "Se anulează."}
+- {id: "fvg-4", at: final, sec: acceleratie, t: mcq, q: "Direcția și sensul accelerației coincid cu ale:", o: ["vitezei inițiale", "forței rezultante", "greutății", "frecării"], a: 1, e: "Cu ale forței."}
+- {id: "fvg-5", at: final, sec: rezultanta, t: match, q: "Potrivește situația cu rezultanta.", pairs: [["F₁ = 10 N și F₂ = 10 N, același sens", "20 N"], ["F₁ = 10 N și F₂ = 10 N, sensuri opuse", "0 N"], ["F₁ = 15 N și F₂ = 5 N, sensuri opuse", "10 N"]], e: "La aceeași dreaptă, se adună sau se scad."}
+- {id: "fvg-6", at: final, sec: rezultanta, t: tf, q: "Efectele rezultantei pot fi și statice, și dinamice.", a: true, e: "Ca la orice forță."}
+- {id: "fvg-7", at: final, sec: acceleratie, t: num, q: "Rezultanta este 60 N, iar masa 12 kg. Accelerația (m/s²):", a: 5, e: "60 / 12 = 5."}
+- {id: "fvg-8", at: final, sec: sistem, t: tf, q: "Un corp asupra căruia acționează mai multe forțe se mișcă întotdeauna accelerat.", a: false, e: "Dacă rezultanta este zero, nu."}

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mișcarea pe planul înclinat. Descompunerea unei forțe după două direcții perpendiculare – Fizică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Planul înclinat și descompunerea forței la fizică, clasa a VII-a: componentele Fx = F·cos α și Fy = F·sin α, greutatea tangențială Gt = G·sin α și normală Gn = G·cos α, forța de frecare și rezultanta pe plan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/fizica-7/plan-inclinat.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/fizica-7/plan-inclinat.html">
+<meta property="og:title" content="Mișcarea pe planul înclinat. Descompunerea unei forțe după două direcții perpendiculare – Fizică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Planul înclinat și descompunerea forței la fizică, clasa a VII-a: componentele Fx = F·cos α și Fy = F·sin α, greutatea tangențială Gt = G·sin α și normală Gn = G·cos α, forța de frecare și rezultanta pe plan.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="fiz" data-lesson="plan-inclinat">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#descompunere">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#5a2d91"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 2 · Lecția 10 din 10</p>
+<h1>De ce o sanie coboară tot mai repede pe pârtie, deși greutatea ei e aceeași?</h1>
+<p>O forță oblică poate fi <strong>descompusă</strong> în două forțe perpendiculare, <strong>componentele</strong> ei. Afli cum faci asta cu <strong>sinus</strong> și <strong>cosinus</strong> și o aplici la <strong>planul înclinat</strong>: ce parte din greutate trage sania în jos și ce parte o apasă pe pârtie.</p>
+<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un corp pe un plan înclinat cu greutatea G descompusă în Gt și Gn">
+<g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
+<path d="M40 320 L330 150 V320 Z" fill="none"/>
+<rect x="150" y="190" width="56" height="44" rx="4" fill="none" transform="rotate(-30 178 212)"/>
+<path d="M178 212 V330"/><path d="M178 345 l-12 -26 h24z" stroke-width="2"/>
+<path d="M178 212 L128 242" stroke="#e9c46a"/>
+<path d="M178 212 L204 257" stroke="#e9c46a"/>
+</g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-size="26" font-weight="700" text-anchor="middle"><text x="200" y="372" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="G" data-dd="Greutatea: verticală, în jos; se descompune în Gt și Gn.">G</text><text x="100" y="255" fill="#e9c46a" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="Gt" data-dd="Greutatea tangențială: componenta de-a lungul planului; trage corpul în jos pe plan, Gt = G · sin α.">Gt</text><text x="240" y="268" fill="#e9c46a" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="Gn" data-dd="Greutatea normală: componenta perpendiculară pe plan; apasă corpul pe plan, Gn = G · cos α.">Gn</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#descompunere">Descompunerea</a><a href="#plan">Planul înclinat</a><a href="#probleme">Schiorul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Pe un plan înclinat fără frecare, cu cât înclini mai mult planul, forța care trage corpul în jos pe plan:</p>
+<div class="ghici" data-ok="c">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>scade</span></button><button type="button" data-k="b"><span class="k">b</span><span>rămâne aceeași</span></button><button type="button" data-k="c"><span class="k">c</span><span>crește</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>c)</strong> Componenta greutății de-a lungul planului este <strong>Gt = G · sin α</strong>. Cu cât unghiul crește (până la 90°), cu atât sinusul crește, deci și Gt. Pe un plan orizontal (α = 0) Gt = 0, iar pe unul vertical Gt = G: corpul cade liber.</p>
+</details>
+</div>
+
+<h2 id="descompunere">Descompunerea unei forțe</h2>
+<p>Copilul care urcă pe pârtie cu un teleschi este tras de un fir <strong>oblic</strong>. Totuși, mișcarea lui în lungul pârtiei o produce doar o parte din forța <strong>F</strong>. Înlocuim forța cu două forțe perpendiculare <strong>Fx</strong> și <strong>Fy</strong> (componentele ei), a căror rezultantă este F. Spunem că am <strong>descompus</strong> forța după două direcții perpendiculare.</p>
+<div class="box"><h3>Cum descompui o forță</h3><p>Prin originea O a forței duci două drepte perpendiculare, <strong>Ox</strong> și <strong>Oy</strong>. Prin vârful lui F duci paralele la ele și obții un <strong>dreptunghi</strong> ale cărui laturi din O sunt <strong>componentele</strong> Fx și Fy.</p></div>
+<p>Dacă α este unghiul dintre F și axa Ox, din triunghiul dreptunghic rezultă:</p>
+<div class="box"><h3>Reține</h3><p><strong>Fx = F · cos α</strong> și <strong>Fy = F · sin α</strong></p></div>
+
+<div class="box rez"><h3>Exemplu rezolvat: sfoara oblică</h3><p>O sanie este trasă cu o sfoară cu forța <strong>F = 500 N</strong>, care face unghiul <strong>α = 37°</strong> cu orizontala (sin 37° = 0,6; cos 37° = 0,8). Care sunt componentele orizontală și verticală?</p><ol class="rez-pasi"><li>Orizontală (în sensul mișcării): Fx = F · cos α = 500 · 0,8 = <strong>400 N</strong>.</li><li>Verticală: Fy = F · sin α = 500 · 0,6 = <strong>300 N</strong>.</li><li>Doar Fx trage sania înainte; Fy o ridică puțin de pe zăpadă.</li></ol></div>
+
+<div class="box randul" data-ok="50" data-tip="num"><h3>Rândul tău: componenta orizontală</h3><p>Tragi un cărucior cu o forță de <strong>100 N</strong> care face <strong>60°</strong> cu orizontala (cos 60° = 0,5). Cât este componenta orizontală?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">N</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Fx = F · cos α.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>Fx = 100 · 0,5 = <strong>50 N</strong>.</p><p><b>Răspuns: 50 N</b></p></details></div>
+
+<div class="mini" data-at="descompunere"></div>
+
+
+<h2 id="plan">Greutatea pe planul înclinat</h2>
+<p>Orice suprafață plană care face un unghi ascuțit cu orizontala este un <strong>plan înclinat</strong>. Sania pe pârtie e un exemplu. Ca să afli forța care o pune în mișcare, descompui <strong>greutatea</strong> după două direcții: <strong>de-a lungul planului (Ox)</strong> și <strong>perpendicular pe plan (Oy)</strong>.</p>
+<div class="cards"><div><b>Gt</b>, greutatea <strong>tangențială</strong>: componenta de-a lungul planului. Ea <strong>determină mișcarea</strong> în jos pe plan. <strong>Gt = G · sin α = G · H / L</strong>.</div><div><b>Gn</b>, greutatea <strong>normală</strong>: componenta perpendiculară pe plan. Ea <strong>apasă corpul</strong> pe plan. <strong>Gn = G · cos α = G · √(L² − H²) / L</strong>.</div></div>
+<p>Aici <strong>L</strong> este lungimea planului, <strong>H</strong> înălțimea lui, iar α unghiul cu orizontala. Normala este reacțiunea apăsării: <strong>N = Gn</strong>.</p>
+<div class="lab pasi" id="anim-descompunere">
+<h3>Animație: descompui greutatea pe planul înclinat</h3>
+<svg viewBox="0 0 400 290" role="img" aria-label="Descompunerea greutății unui corp de pe un plan înclinat într-o componentă Gt de-a lungul planului și o componentă Gn perpendiculară pe plan">
+<g id="pd-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă pentru un plan de 30°; săgețile nu sunt la scară exactă.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const u = Pasi.unelte(document.getElementById('pd-desen'));
+const a = 30 * Math.PI / 180, s = Math.sin(a), c = Math.cos(a), L = 300, X0 = 40, Y0 = 265;
+const Px = X0 + L * c, Py = Y0 - L * s;
+u.el('polygon', {points: `${X0},${Y0} ${Px},${Py} ${Px},${Y0}`, fill: '#9aa0a6', 'fill-opacity': .35, stroke: '#5b6270', 'stroke-width': 3});
+const Qx = X0 + 0.5 * L * c, Qy = Y0 - 0.5 * L * s, Cx = Qx - s * 22, Cy = Qy - c * 22, G = 110;
+const bl = u.el('g', {transform: `rotate(-30 ${Cx} ${Cy})`});
+u.el('rect', {x: Cx - 24, y: Cy - 22, width: 48, height: 44, rx: 4, fill: '#d4a24c', stroke: '#7a5a2b', 'stroke-width': 2});
+u.sageata(Cx, Cy, Cx, Cy + G, {c: '#c1121f', p: 'g', w: 4});
+u.el('text', {x: Cx + 16, y: Cy + G, 'font-size': 18, 'font-weight': 700, fill: '#c1121f', 'data-p': 'g'}, 'G');
+u.el('line', {x1: Cx + 90 * c, y1: Cy - 90 * s, x2: Cx - 140 * c, y2: Cy + 140 * s, stroke: 'currentColor', 'stroke-dasharray': '5 5', 'data-p': 'ax'});
+u.el('line', {x1: Cx - 60 * s, y1: Cy - 60 * c, x2: Cx + 90 * s, y2: Cy + 90 * c, stroke: 'currentColor', 'stroke-dasharray': '5 5', 'data-p': 'ax'});
+u.el('text', {x: Cx + 90 * c + 6, y: Cy - 90 * s, 'font-size': 16, fill: 'currentColor', 'data-p': 'ax'}, 'x');
+u.el('text', {x: Cx - 60 * s - 16, y: Cy - 60 * c, 'font-size': 16, fill: 'currentColor', 'data-p': 'ax'}, 'y');
+const tx = Cx - c * G * s, ty = Cy + s * G * s, nx = Cx + s * G * c, ny = Cy + c * G * c;
+u.el('polygon', {points: `${Cx},${Cy} ${tx},${ty} ${Cx},${Cy + G} ${nx},${ny}`, fill: 'none', stroke: '#c1121f', 'stroke-dasharray': '4 4', 'data-p': 'drept'});
+u.sageata(Cx, Cy, tx, ty, {c: '#2a9d8f', p: 'gt', w: 4});
+u.sageata(Cx, Cy, nx, ny, {c: '#0b4f8a', p: 'gn', w: 4});
+u.el('text', {x: tx - 18, y: ty + 18, 'font-size': 18, 'font-weight': 700, fill: '#2a9d8f', 'data-p': 'gt'}, 'Gt');
+u.el('text', {x: nx + 22, y: ny + 8, 'font-size': 18, 'font-weight': 700, fill: '#0b4f8a', 'data-p': 'gn'}, 'Gn');
+u.el('text', {x: 215, y: 40, 'font-size': 17, fill: 'currentColor', 'data-p': 'fin'}, 'Gt = G · sin α');
+u.el('text', {x: 215, y: 66, 'font-size': 17, fill: 'currentColor', 'data-p': 'fin'}, 'Gn = G · cos α');
+Pasi.porneste(document.getElementById('anim-descompunere'), {
+  start: {ax: {o: 0}, drept: {o: 0}, gt: {o: 0}, gn: {o: 0}, fin: {o: 0}},
+  pasi: [
+    {titlu: 'Greutatea', text: 'Corpul stă pe un plan înclinat. Greutatea <b>G</b> este <b>verticală, în jos</b>, aplicată în centrul de greutate.'},
+    {titlu: 'Cele două direcții', text: 'Alegi două direcții perpendiculare prin punctul de aplicație: <b>Ox</b> în lungul planului și <b>Oy</b> perpendiculară pe plan.', fa: {ax: {o: 1}}},
+    {titlu: 'Dreptunghiul', text: 'Din vârful lui G duci paralele la cele două direcții. Obții un <b>dreptunghi</b> ale cărui laturi din O sunt componentele greutății.', fa: {drept: {o: 1}}},
+    {titlu: 'Componentele', text: '<b>Gt</b> (tangențială) trage corpul în jos pe plan; <b>Gn</b> (normală) îl apasă pe plan. Din triunghiul dreptunghic: <b>Gt = G · sin α</b> și <b>Gn = G · cos α</b>.', fa: {gt: {o: 1}, gn: {o: 1, d: 300}, fin: {o: 1, d: 500}}},
+  ]
+});
+}
+</script>
+
+<p>Încearcă tu: schimbă unghiul și masa și urmărește cum se schimbă componentele.</p>
+<div class="lab" id="lab-panta">
+<h3>Laborator: sania pe pârtie</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: calculează componenta</button></div>
+<svg viewBox="0 0 400 260" role="img" aria-label="Un corp pe un plan înclinat, cu greutatea descompusă într-o componentă de-a lungul planului și una perpendiculară pe plan"></svg>
+<label style="display:block">Unghiul planului α: <b data-v="a"></b><input type="range" min="0" max="70" step="1" value="30" data-s="a" style="width:100%"></label>
+<label style="display:block">Masa corpului: <b data-v="m"></b><input type="range" min="1" max="50" step="1" value="20" data-s="m" style="width:100%"></label>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat, g = 10 N/kg, fără frecare. Săgețile au lungimi proporționale cu forțele, dar nu la scară față de desen.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-panta'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sa = lab.querySelector('[data-s="a"]'), sm = lab.querySelector('[data-s="m"]');
+const rad = d => d * Math.PI / 180, f1 = n => String(Math.round(n * 10) / 10).replace('.', ',');
+let mode = 'ex', wins = 0, T = null;
+function arr(x1, y1, x2, y2, c, t) {
+  const L = Math.hypot(x2 - x1, y2 - y1); if (L < 6) return '';
+  const ux = (x2 - x1) / L, uy = (y2 - y1) / L, h = 10, bx = x2 - ux * h, by = y2 - uy * h;
+  return `<line x1="${x1}" y1="${y1}" x2="${bx}" y2="${by}" stroke="${c}" stroke-width="4" stroke-linecap="round"/><path d="M${x2} ${y2} L${bx - uy * 6} ${by + ux * 6} L${bx + uy * 6} ${by - ux * 6}Z" fill="${c}"/><text x="${x2 + ux * 14 + (ux > 0.5 ? 6 : 0)}" y="${y2 + uy * 14 + 5}" font-size="17" font-weight="700" fill="${c}" text-anchor="middle">${t}</text>`;
+}
+function draw() {
+  const a = +sa.value, m = +sm.value, G = m * 10, s = Math.sin(rad(a)), c = Math.cos(rad(a)), L = 240, K = 0.25;
+  lab.querySelector('[data-v="a"]').textContent = a + '°'; lab.querySelector('[data-v="m"]').textContent = m + ' kg';
+  const X0 = 50, Y0 = 235, Px = X0 + L * c, Py = Y0 - L * s;
+  let g = `<polygon points="${X0},${Y0} ${Px},${Py} ${Px},${Y0}" fill="#9aa0a6" fill-opacity=".35" stroke="#5b6270" stroke-width="3"/>`;
+  const Qx = X0 + 0.5 * L * c, Qy = Y0 - 0.5 * L * s, Cx = Qx - s * 20, Cy = Qy - c * 20;
+  g += `<g transform="rotate(${-a} ${Cx} ${Cy})"><rect x="${Cx - 22}" y="${Cy - 20}" width="44" height="40" rx="4" fill="#d4a24c" stroke="#7a5a2b" stroke-width="2"/></g>`;
+  g += arr(Cx, Cy, Cx, Cy + G * K, '#c1121f', 'G');
+  g += arr(Cx, Cy, Cx - c * G * s * K, Cy + s * G * s * K, '#2a9d8f', 'Gt');
+  g += arr(Cx, Cy, Cx + s * G * c * K, Cy + c * G * c * K, '#0b4f8a', 'Gn');
+  svg.innerHTML = g;
+  const Gt = G * s, Gn = G * c;
+  if (mode === 'ex') out.innerHTML = `G = m · g = <b>${f1(G)} N</b>. Gt = G · sin α = <b>${f1(Gt)} N</b> (trage corpul în jos pe plan). Gn = G · cos α = <b>${f1(Gn)} N</b> (apasă corpul pe plan); normala N = Gn.${a === 0 ? ' Pe plan orizontal Gt = 0.' : ''}`;
+}
+function ask() {
+  const k = wins % 4, A = [30, 37, 53, 30][k], M = [20, 20, 20, 50][k], what = k === 3 ? 'Gt' : (k === 1 ? 'Gn' : 'Gt');
+  sa.value = A; sm.value = M; draw();
+  const val = what === 'Gt' ? M * 10 * Math.sin(rad(A)) : M * 10 * Math.cos(rad(A));
+  T = val;
+  out.innerHTML = `<b>Provocarea ${wins + 1}:</b> corpul are <b>${M} kg</b>, planul are <b>${A}°</b>. Cât este <b>${what}</b>, în N (rotunjit la întreg)? <input type="text" inputmode="decimal" aria-label="răspuns în newtoni" style="width:5em"> N <button data-ok>Verifică</button><div data-r></div>`;
+  out.querySelector('[data-ok]').onclick = () => {
+    const v = parseFloat(out.querySelector('input').value.replace(',', '.')), r = out.querySelector('[data-r]');
+    if (Math.abs(v - T) < 1.2) { r.innerHTML = `<span style="color:var(--good)">✔ Corect: ${what} = G · ${what === 'Gt' ? 'sin' : 'cos'} α ≈ ${f1(T)} N.</span> <button data-n>Altă problemă</button>`; r.querySelector('[data-n]').onclick = () => { wins++; ask(); }; }
+    else r.innerHTML = '<span style="color:var(--bad)">✘ Mai încearcă: G = m · g, apoi înmulțește cu sin α (Gt) sau cu cos α (Gn). Ajută desenul.</span>';
+  };
+}
+[sa, sm].forEach(x => x.addEventListener('input', () => { draw(); }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(y => y.setAttribute('aria-pressed', y === b));
+  mode = b.dataset.m; wins = 0; if (mode === 'joc') ask(); else { sa.value = 30; sm.value = 20; draw(); }
+}));
+draw();
+}
+</script>
+
+
+<div class="box ro"><h3>Bobul românesc, bronz la Grenoble</h3><p>La Jocurile Olimpice de iarnă din <strong>1968</strong>, de la Grenoble, echipajul românesc de bob în doi, <strong>Ion Panțuru</strong> și <strong>Nicolae Neagoe</strong>, a câștigat medalia de <strong>bronz</strong>, care rămâne, până azi, singura medalie olimpică a României la sporturile de iarnă. Pista de bob este un plan înclinat cu curbe: componenta greutății de-a lungul pistei accelerează bobul, iar frecarea mică îl lasă să ajungă la viteze foarte mari (peste 130 km/h, spune manualul).</p></div>
+
+<div class="mini" data-at="plan"></div>
+
+
+<h2 id="probleme">Problemă completă: schiorul</h2>
+<div class="box rez"><h3>Exemplu rezolvat: schiorul pe pârtie</h3><p>Un schior de <strong>100 kg</strong> (cu echipament) coboară pe o pârtie considerată plan înclinat, lungă de <strong>L = 3 000 m</strong>, cu diferența de nivel <strong>H = 600 m</strong>. Coeficientul de frecare este <strong>μ = 0,1</strong> (g = 10 N/kg). Calculează componentele greutății, normala, frecarea și rezultanta (se neglijează rezistența aerului).</p><ol class="rez-pasi"><li>Greutatea: G = m · g = <strong>1 000 N</strong>.</li><li>Gt = G · H / L = 1 000 · 600 / 3 000 = <strong>200 N</strong>.</li><li>Gn = G · √(L² − H²) / L ≈ 1 000 · 0,98 = <strong>980 N</strong>; normala N = Gn = <strong>980 N</strong>.</li><li>Frecarea: Ff = μ · N = 0,1 · 980 = <strong>98 N</strong>, în sus pe plan (contrar mișcării).</li><li>Pe direcția Oy: Gn și N se anulează, Ry = 0. Pe Ox: Rx = Gt − Ff = 200 − 98 = <strong>102 N</strong>, în jos pe plan. Deci R = <strong>102 N</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="220" data-tip="num"><h3>Rândul tău: rezultanta pe plan</h3><p>Un corp de <strong>50 kg</strong> coboară pe un plan cu <strong>H / L = 0,6</strong> (deci sin α = 0,6 și cos α = 0,8), cu <strong>μ = 0,2</strong> (g = 10 N/kg). Cât este rezultanta forțelor, în N?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">N</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Gt = G · 0,6; N = Gn = G · 0,8; Ff = μ · N; R = Gt − Ff.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>G = 500 N; Gt = 300 N; N = 400 N; Ff = 0,2 · 400 = 80 N; R = 300 − 80 = <strong>220 N</strong>.</p><p><b>Răspuns: 220 N</b></p></details></div>
+
+<div class="box sci"><h3>Pentru curioși: compunerea vitezelor</h3><p>O barcă traversează un râu cu viteza proprie de 4 m/s față de apă, perpendicular pe maluri, iar apa curge cu 3 m/s față de mal. Viteza bărcii față de mal este suma vectorială <strong>v_bp = v_ba + v_ap</strong> (aici 5 m/s) și barca este dusă la vale. La un râu de 20 m lățime, deplasarea la vale este de 15 m. Regula paralelogramului se aplică și vitezelor.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Descompunerea unei forțe</strong> după două direcții perpendiculare: <strong>Fx = F · cos α</strong>, <strong>Fy = F · sin α</strong>.</li>
+<li>Pe planul înclinat: <strong>Gt = G · sin α</strong> (= G · H / L) trage corpul în jos; <strong>Gn = G · cos α</strong> apasă corpul pe plan.</li>
+<li><strong>Normala</strong> este reacțiunea apăsării: <strong>N = Gn</strong>.</li>
+<li>Pe plan, pe direcția perpendiculară rezultanta este <strong>zero</strong>; rezultanta pe plan este <strong>Gt − Ff</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> după două direcții perpendiculare: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Descompunerea unei forțe</strong> după două direcții perpendiculare: <strong>Fx = F · cos α</strong>, <strong>Fy = F · sin α</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Pe planul înclinat: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (= G · H / L) trage corpul în jos; <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> apasă corpul pe plan.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Pe planul înclinat: <strong>Gt = G · sin α</strong> (= G · H / L) trage corpul în jos; <strong>Gn = G · cos α</strong> apasă corpul pe plan.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> este reacțiunea apăsării: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Normala</strong> este reacțiunea apăsării: <strong>N = Gn</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Pe plan, pe direcția perpendiculară rezultanta este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; rezultanta pe plan este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Pe plan, pe direcția perpendiculară rezultanta este <strong>zero</strong>; rezultanta pe plan este <strong>Gt − Ff</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Greutatea este mereu perpendiculară pe plan.”</s> <strong>Greutatea este verticală; perpendiculară pe plan este doar componenta Gn.</strong></li>
+<li><s>„Gt = G · cos α.”</s> <strong>Gt = G · sin α, unde α e unghiul planului cu orizontala; cos α apare la Gn.</strong></li>
+<li><s>„Pe plan înclinat N = G.”</s> <strong>N = Gn = G · cos α, mai mică decât G.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u2.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 2).</p>
+
+<a class="urm" href="interactiuni-recap.html"><small>Lecția următoare</small><b>Recapitulare: Interacțiuni →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Mișcarea unui corp pe plan înclinat. Descompunerea unei forțe după două direcții reciproc perpendiculare” și problemele rezolvate.</li>
+<li><a href="https://en.wikipedia.org/wiki/Ion_Pan%C8%9Buru">Ion Panțuru</a> (Wikipedia): bronz la bob în doi, Grenoble 1968, cu Nicolae Neagoe; singura medalie olimpică de iarnă a României, la data consultării.</li>
+<li>Desenele și laboratoarele sunt făcute special pentru această pagină și sunt schematice.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>componentă</dt><dd>una dintre cele două forțe perpendiculare în care se descompune o forță</dd>
+<dt>plan înclinat</dt><dd>suprafață plană care face un unghi ascuțit cu orizontala</dd>
+<dt>greutate tangențială (Gt)</dt><dd>componenta greutății de-a lungul planului înclinat</dd>
+<dt>greutate normală (Gn)</dt><dd>componenta greutății perpendiculară pe planul înclinat</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de fizică</a> · <a href="../index.html">Învață altfel</a> · <a href="regula-poligonului.html">Lecția anterioară: Regula poligonului</a> · <a href="interactiuni-recap.html">Recapitulare: Interacțiuni</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

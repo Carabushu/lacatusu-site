@@ -1,0 +1,57 @@
+<div class="lab" id="lab-pista">
+<h3>Laborator: cât alunecă un corp?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: prezice oprirea</button></div>
+<svg viewBox="0 0 400 130" role="img" aria-label="Un bloc lansat pe o pistă orizontală, cu o riglă gradată în metri"></svg>
+<label style="display:block">Coeficientul de frecare μ: <b data-v></b><input type="range" min="0" max="0.4" step="0.05" value="0.2" style="width:100%"></label>
+<div class="tabs"><button data-go>▶ Lansează blocul (4 m/s)</button></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Model simplificat: frecare constantă, fără rezistența aerului. Distanța până la oprire este d = v² / (2 · μ · g), cu g = 10 N/kg. Pista are 20 m.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-pista'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), sl = lab.querySelector('input'), vv = lab.querySelector('[data-v]');
+const V0 = 4, G = 10, PX = 18, S = 18;
+let mode = 'ex', x = 0, raf = 0, T = null, wins = 0;
+const f1 = n => String(Math.round(n * 100) / 100).replace('.', ',');
+const mu = () => +sl.value;
+function draw() {
+  vv.textContent = f1(mu());
+  let g = `<rect x="0" y="92" width="400" height="6" fill="#9aa0a6"/>`;
+  for (let m = 0; m <= 20; m += 2) g += `<line x1="${PX + m * S}" y1="98" x2="${PX + m * S}" y2="108" stroke="currentColor"/><text x="${PX + m * S}" y="124" font-size="12" text-anchor="middle" fill="currentColor">${m}</text>`;
+  g += `<text x="396" y="82" font-size="14" text-anchor="end" fill="currentColor">m</text>`;
+  g += `<rect x="${PX + x * S - 14}" y="62" width="28" height="30" rx="3" fill="#5a2d91"/><line x1="${PX + x * S}" y1="44" x2="${PX + x * S + 36}" y2="44" stroke="#c1121f" stroke-width="3"/>`;
+  svg.innerHTML = g;
+}
+function dist() { return mu() === 0 ? Infinity : V0 * V0 / (2 * mu() * G); }
+function go() {
+  cancelAnimationFrame(raf); x = 0; draw();
+  const t0 = performance.now(), m = mu(), d = dist();
+  const step = now => {
+    const t = (now - t0) / 1000;
+    let s = m === 0 ? V0 * t : Math.min(V0 * t - m * G * t * t / 2, d);
+    if (m > 0 && t > V0 / (m * G)) s = d;
+    x = Math.min(s, 20); draw();
+    if (x >= 20 && m === 0) { fin(true); return; }
+    if (m > 0 && t >= V0 / (m * G)) { fin(false); return; }
+    raf = requestAnimationFrame(step);
+  };
+  raf = requestAnimationFrame(step);
+}
+function fin(inf) {
+  const d = dist();
+  if (mode === 'ex') out.innerHTML = inf ? '<b>Fără frecare</b> nimic nu schimbă viteza: blocul merge rectiliniu uniform până la capătul pistei (și ar continua la nesfârșit). Aceasta este <b>inerția</b>.' : `Frecarea (μ = ${f1(mu())}) l-a oprit după <b>${f1(d)} m</b>. Cu cât frecarea e mai mică, cu atât blocul merge mai departe.`;
+  else out.innerHTML = (Math.abs(T - d) < 0.06 || (T === Infinity && inf) ? '<span style="color:var(--good)">✔ Exact!</span> ' : `Blocul a ajuns la ${inf ? 'capătul pistei' : f1(d) + ' m'}. `) + '<button data-next>Altă încercare</button>';
+  const nb = out.querySelector('[data-next]'); if (nb) nb.onclick = () => { wins++; ask(); };
+}
+const MUS = [0.4, 0.2, 0.1, 0.05, 0.25 - 0.05];
+function ask() { const m = MUS[wins % MUS.length]; sl.value = m; T = dist(); x = 0; draw(); out.innerHTML = `<b>Provocarea ${wins + 1}:</b> cu μ = ${f1(m)}, cât crezi că alunecă blocul? Calculează d = 16 / (20 · μ), apoi apasă Lansează și compară.`; }
+lab.querySelector('[data-go]').onclick = go;
+sl.addEventListener('input', () => { cancelAnimationFrame(raf); x = 0; draw(); if (mode === 'joc') { T = dist(); } });
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(y => y.setAttribute('aria-pressed', y === b));
+  mode = b.dataset.m; cancelAnimationFrame(raf); wins = 0; x = 0; draw();
+  if (mode === 'joc') ask(); else out.textContent = 'Alege μ și apasă Lansează.';
+}));
+out.textContent = 'Alege μ și apasă Lansează.'; draw();
+}
+</script>
