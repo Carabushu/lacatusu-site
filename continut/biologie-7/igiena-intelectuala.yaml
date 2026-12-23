@@ -18,6 +18,7 @@ ghiceste:
   variante: "a) surmenajul intelectual · b) o creștere a numărului de neuroni · c) niciun risc, creierul nu obosește"
   raspuns: |
     **a)** Activitatea intelectuală **intensă și în salturi** poate duce la **oboseală nervoasă** și **surmenaj**: scade atenția și puterea de concentrare. Se previne cu somn, efort disciplinat și activități în aer liber.
+laborator_start: "somn"
 sectiuni:
 - id: factori
   titlu: "Factorii de risc și efectele lor"

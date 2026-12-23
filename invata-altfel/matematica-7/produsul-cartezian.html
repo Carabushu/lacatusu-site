@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 3 · Lecția 1, partea 1 din 3</p>
 <h1>Câte perechi diferite poți obține aruncând două zaruri?</h1>
 <p>Afli ce este o <strong>pereche ordonată</strong>, când sunt două perechi <strong>egale</strong>, ce este <strong>produsul cartezian A × B</strong> și cum calculezi repede câte elemente are: <strong>card(A × B) = m · n</strong>.</p>
-<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 22 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un tabel cu 2 rânduri și 3 coloane în care fiecare celulă este o pereche ordonată formată dintr-un element din A și unul din B">
 <g fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="4"><rect x="40" y="80" width="320" height="160" rx="10"/><path d="M40 160H360M147 80V240M253 80V240" fill="none"/></g>
@@ -36,11 +36,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#pereche">Perechea ordonată</a><a href="#produs">A × B</a><a href="#card">Cardinalul</a><a href="#probleme">Probleme</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#pereche">Perechea ordonată</a><a href="#produs">A × B</a><a href="#card">Cardinalul</a><a href="#probleme">Probleme</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Un meniu are 3 feluri principale și 2 deserturi. Câte meniuri diferite (un fel principal și un desert) poți alcătui?</p>
 <div class="ghici" data-ok="b">
@@ -51,26 +52,8 @@
 </details>
 </div>
 
-<h2 id="pereche">Perechea ordonată</h2>
-<p>Vlad aruncă un zar galben și unul roșu. Rezultatul e o pereche de numere: (cât a dat zarul galben, cât a dat cel roșu). Perechea (2, 5) nu înseamnă același lucru cu (5, 2): într-un caz galbenul a dat 2, în celălalt, 5.</p>
-<div class="box"><h3>Pereche ordonată</h3><p>Fiind date două mulțimi nevide A și B, <strong>(a, b)</strong> este o <strong>pereche ordonată</strong> cu <strong>primul element din A</strong> și <strong>al doilea element din B</strong>. <strong>Ordinea contează.</strong></p></div>
-
-<div class="box"><h3>Când sunt egale două perechi?</h3><p><strong>(a, b) = (c, d)</strong> dacă și numai dacă <strong>a = c</strong> și <strong>b = d</strong>.</p>
-<p>Dacă a ≠ b, atunci (a, b) ≠ (b, a).</p></div>
-
-<div class="box rez"><h3>Exemplu rezolvat: perechi egale</h3><p>Află numerele reale x și y, știind că (x, 5) = (–2, 5) și (3, y) = (3, 0,5).</p><ol class="rez-pasi"><li>Perechile sunt egale când elementele de pe aceleași poziții sunt egale.</li><li>Din (x, 5) = (–2, 5) rezultă <strong>x = –2</strong>.</li><li>Din (3, y) = (3, 0,5) rezultă <strong>y = 0,5</strong>.</li></ol></div>
-
-<div class="mini" data-at="pereche"></div>
-
-
-<h2 id="produs">Produsul cartezian A × B</h2>
-<div class="box"><h3>Definiția</h3><p><strong>Produsul cartezian</strong> al mulțimilor A și B este mulțimea tuturor perechilor ordonate (a, b) cu <strong>a ∈ A</strong> și <strong>b ∈ B</strong>:</p>
-<p><strong>A × B = {(a, b) | a ∈ A și b ∈ B}</strong></p></div>
-<p>Cum îl scrii fără să uiți nimic? Iei pe rând fiecare element din A și îl asociezi cu <strong>toate</strong> elementele din B.</p>
-<p>Exemplu: A = {1, 2} și B = {0, 3}.
-- A × B = {(1, 0), (1, 3), (2, 0), (2, 3)}
-- B × A = {(0, 1), (0, 2), (3, 1), (3, 2)}</p>
-<p>Observă că <strong>A × B ≠ B × A</strong> (dacă A ≠ B): perechile din B × A au primul element din B. Mulțimile au totuși același număr de elemente.</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-pc">
 <h3>Laborator: construiește A × B</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
@@ -146,11 +129,39 @@ show();
 </script>
 
 
-<div class="box"><h3>Știai că?</h3><p>Cuvântul „cartezian” vine de la <strong>René Descartes</strong> (1596–1650), care a publicat în 1637, în <strong>La Géométrie</strong>, ideea de a lega geometria de numere. Sistemul de axe pe care îl vei folosi în lecția următoare se numește tot „cartezian”.</p></div>
 
+</section>
+
+<section class="pas" data-titlu="Perechea ordonată, A × B" data-min="5">
+<h2 id="pereche">Perechea ordonată</h2>
+<p>Vlad aruncă un zar galben și unul roșu. Rezultatul e o pereche de numere: (cât a dat zarul galben, cât a dat cel roșu). Perechea (2, 5) nu înseamnă același lucru cu (5, 2): într-un caz galbenul a dat 2, în celălalt, 5.</p>
+<div class="box"><h3>Pereche ordonată</h3><p>Fiind date două mulțimi nevide A și B, <strong>(a, b)</strong> este o <strong>pereche ordonată</strong> cu <strong>primul element din A</strong> și <strong>al doilea element din B</strong>. <strong>Ordinea contează.</strong></p></div>
+
+<div class="box"><h3>Când sunt egale două perechi?</h3><p><strong>(a, b) = (c, d)</strong> dacă și numai dacă <strong>a = c</strong> și <strong>b = d</strong>.</p>
+<p>Dacă a ≠ b, atunci (a, b) ≠ (b, a).</p></div>
+
+<div class="box rez"><h3>Exemplu rezolvat: perechi egale</h3><p>Află numerele reale x și y, știind că (x, 5) = (–2, 5) și (3, y) = (3, 0,5).</p><ol class="rez-pasi"><li>Perechile sunt egale când elementele de pe aceleași poziții sunt egale.</li><li>Din (x, 5) = (–2, 5) rezultă <strong>x = –2</strong>.</li><li>Din (3, y) = (3, 0,5) rezultă <strong>y = 0,5</strong>.</li></ol></div>
+
+<div class="mini" data-at="pereche"></div>
+
+
+<h2 id="produs">Produsul cartezian A × B</h2>
+<div class="box"><h3>Definiția</h3><p><strong>Produsul cartezian</strong> al mulțimilor A și B este mulțimea tuturor perechilor ordonate (a, b) cu <strong>a ∈ A</strong> și <strong>b ∈ B</strong>:</p>
+<p><strong>A × B = {(a, b) | a ∈ A și b ∈ B}</strong></p></div>
+<p>Cum îl scrii fără să uiți nimic? Iei pe rând fiecare element din A și îl asociezi cu <strong>toate</strong> elementele din B.</p>
+<p>Exemplu: A = {1, 2} și B = {0, 3}.
+- A × B = {(1, 0), (1, 3), (2, 0), (2, 3)}
+- B × A = {(0, 1), (0, 2), (3, 1), (3, 2)}</p>
+<p>Observă că <strong>A × B ≠ B × A</strong> (dacă A ≠ B): perechile din B × A au primul element din B. Mulțimile au totuși același număr de elemente.</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: construiește A × B</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
+<details class="pliat"><summary><b>Știai că?</b></summary><p>Cuvântul „cartezian” vine de la <strong>René Descartes</strong> (1596–1650), care a publicat în 1637, în <strong>La Géométrie</strong>, ideea de a lega geometria de numere. Sistemul de axe pe care îl vei folosi în lecția următoare se numește tot „cartezian”.</p></details>
 <div class="mini" data-at="produs"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Cardinalul, Probleme" data-min="6">
 <h2 id="card">Câte elemente are A × B</h2>
 <div class="box"><h3>Cardinalul produsului cartezian</h3><p>Dacă mulțimile A și B au un număr finit de elemente, <strong>card A = m</strong> și <strong>card B = n</strong>, atunci:</p>
 <p><strong>card(A × B) = m · n</strong>, și tot <strong>card(B × A) = n · m</strong>.</p></div>
@@ -173,6 +184,9 @@ show();
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Perechea ordonată</strong> (a, b): contează ordinea; <strong>(a, b) = (c, d)</strong> când <strong>a = c</strong> și <strong>b = d</strong>.</li>
@@ -212,15 +226,16 @@ show();
 <li>Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 1, „Produsul cartezian a două mulțimi nevide”.</li>
 <li><a href="https://en.wikipedia.org/wiki/La_G%C3%A9om%C3%A9trie">La Géométrie</a> (Wikipedia): publicată în 1637 ca anexă la Discours de la méthode; sistemul de coordonate modern s-a conturat mai târziu, prin lucrările lui van Schooten și ale altora.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>pereche ordonată</dt><dd>două elemente scrise într-o ordine fixată, (a, b)</dd>
 <dt>produs cartezian</dt><dd>mulțimea tuturor perechilor ordonate (a, b), cu a din A și b din B</dd>
 <dt>cardinal</dt><dd>numărul de elemente al unei mulțimi finite (card A)</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Lecția 2 din 8</p>
 <h1>Ce figură apare când două linii de tramvai se încrucișează?</h1>
 <p>Afli ce este un <strong>paralelogram</strong>, ce proprietăți au <strong>laturile</strong>, <strong>unghiurile</strong> și <strong>diagonalele</strong> lui și, mai ales, cum <strong>demonstrezi</strong> că un patrulater este paralelogram, ca la test.</p>
-<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 24 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Două perechi de șine paralele care se încrucișează și formează un paralelogram">
 <g stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M10 150 L390 150"/><path d="M10 260 L390 260"/><path d="M60 360 L210 40"/><path d="M190 360 L340 40"/></g>
@@ -37,11 +37,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiția</a><a href="#laturi">Laturile</a><a href="#unghiuri">Unghiurile</a><a href="#diagonale">Diagonalele</a><a href="#demonstreaza">Demonstrații</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#definitie">Definiția</a><a href="#laturi">Laturile</a><a href="#unghiuri">Unghiurile</a><a href="#diagonale">Diagonalele</a><a href="#demonstreaza">Demonstrații</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Într-un paralelogram, un unghi are 50°. Ce măsuri au celelalte trei unghiuri?</p>
 <div class="ghici" data-ok="b">
@@ -52,89 +53,8 @@
 </details>
 </div>
 
-<h2 id="definitie">Ce este paralelogramul</h2>
-<p>Când două linii de tramvai se încrucișează, șinele formează un patrulater cu <strong>laturile opuse paralele</strong>. Acesta este un paralelogram.</p>
-<div class="box"><h3>Definiția</h3><p><strong>Paralelogramul</strong> este patrulaterul convex cu <strong>laturile opuse paralele două câte două</strong>: ABCD paralelogram ⇔ AB ∥ CD și AD ∥ BC.</p></div>
-<p>Definiția merge în ambele sensuri: dacă știi că ABCD e paralelogram, folosești AB ∥ CD și AD ∥ BC; dacă arăți că AB ∥ CD și AD ∥ BC, ai demonstrat că e paralelogram.</p>
-<p><strong>Cum îl desenezi</strong> (două metode folosite în manual):</p>
-<ol class="chain"><li>Desenezi <strong>două segmente care au același mijloc</strong> (și lungimi diferite). Capetele lor sunt vârfurile unui paralelogram.</li><li>Desenezi <strong>două segmente paralele și congruente</strong>. Capetele lor sunt vârfurile unui paralelogram.</li></ol>
-
-<div class="mini" data-at="definitie"></div>
-
-
-<h2 id="laturi">Laturile opuse sunt congruente</h2>
-<div class="box"><h3>Teorema 1</h3><p>Într-un paralelogram, <strong>laturile opuse sunt congruente</strong> două câte două: AB ≡ CD și AD ≡ BC.</p></div>
-<p><strong>De ce?</strong> Desenează diagonala BD. Unghiurile ∢ADB și ∢CBD sunt <strong>alterne interne</strong> (AD ∥ BC, secanta BD), deci congruente; la fel ∢ABD ≡ ∢CDB (AB ∥ CD). BD este latură comună. După cazul <strong>U.L.U.</strong>, △ADB ≡ △CBD, deci AB ≡ CD și AD ≡ BC.</p>
-<div class="lab pasi" id="anim-lat">
-<h3>Animație: de ce laturile opuse sunt egale</h3>
-<svg viewBox="0 0 400 270" role="img" aria-label="Diagonala BD și unghiurile alterne interne arată că triunghiurile ADB și CBD sunt congruente, deci laturile opuse ale paralelogramului sunt egale">
-<g id="lat-desen" font-family="Georgia,serif"></g>
-</svg>
-<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
-</div>
-<script src="../pasi.js"></script>
-<script>
-{
-const g = document.getElementById('lat-desen'), u = Pasi.unelte(g);
-const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
-const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
-const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
-const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
-const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
-const A = [40, 222], B = [262, 222], C = [360, 70], D = [138, 70], O = mij(B, D);
-poli([A, B, D], {fill: '#0b4f8a', 'fill-opacity': .15, 'data-p': 't1'});
-poli([C, D, B], {fill: '#d4730a', 'fill-opacity': .35, 'data-p': 't2', 'data-o': `${O[0]} ${O[1]}`});
-poli([A, B, C, D], {fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
-seg(B, D, {stroke: 'var(--acc)', 'data-p': 'bd'});
-u.unghi(D, A, B, {c: '#0b4f8a', p: 'u1', r: 30}); u.unghi(B, C, D, {c: '#0b4f8a', p: 'u1', r: 30});
-u.unghi(B, D, A, {c: '#c1121f', p: 'u2', r: 22}); u.unghi(D, B, C, {c: '#c1121f', p: 'u2', r: 22});
-// liniuțe de congruență
-const tic = (P, Q, n, c, p) => { const M = mij(P, Q), dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.hypot(dx, dy), nx = -dy / L * 7, ny = dx / L * 7; for (let i = 0; i < n; i++) { const o = (i - (n - 1) / 2) * 6, cx = M[0] + dx / L * o, cy = M[1] + dy / L * o; seg([cx - nx, cy - ny], [cx + nx, cy + ny], {stroke: c, 'stroke-width': 3, 'data-p': p}); } };
-tic(A, B, 1, '#2a8a3e', 'tk'); tic(D, C, 1, '#2a8a3e', 'tk'); tic(A, D, 2, '#2a8a3e', 'tk'); tic(B, C, 2, '#2a8a3e', 'tk');
-et(A, 'A', -12, 14); et(B, 'B', 4, 20); et(C, 'C', 14, -2); et(D, 'D', -6, -10);
-txt(20, 26, 'AB ∥ CD, AD ∥ BC', {'data-p': 'par'});
-txt(20, 26, 'AB ≡ CD și AD ≡ BC', {'font-weight': 700, fill: '#2a8a3e', 'data-p': 'con'});
-Pasi.porneste(document.getElementById('anim-lat'), {
-  start: {bd: {o: 0}, u1: {o: 0}, u2: {o: 0}, t1: {o: 0}, t2: {o: 0}, tk: {o: 0}, con: {o: 0}},
-  pasi: [
-    { titlu: 'Paralelogramul', text: 'ABCD are laturile opuse paralele: <b>AB ∥ CD</b> și <b>AD ∥ BC</b>. Vrei să arăți că sunt și egale.' },
-    { titlu: 'Diagonala BD', text: 'Desenezi diagonala <b>BD</b>. Ea e latură comună pentru △ADB și △CBD.', fa: {bd: {o: 1}} },
-    { titlu: 'Unghiuri alterne interne', text: 'AD ∥ BC, cu secanta BD: <b>∢ADB ≡ ∢CBD</b> (albastru). AB ∥ CD: <b>∢ABD ≡ ∢CDB</b> (roșu).', fa: {u1: {o: 1}, u2: {o: 1, d: 400}} },
-    { titlu: 'Triunghiuri congruente', text: 'Un unghi, latura BD, un unghi: cazul <b>U.L.U.</b>, deci <b>△ADB ≡ △CBD</b>. Rotit cu 180° în jurul mijlocului lui BD, △CBD cade exact peste △ADB.', fa: {t1: {o: 1}, t2: {o: 1, r: 180, d: 300}} },
-    { titlu: 'Concluzia', text: 'Laturile corespunzătoare sunt egale: <b>AB ≡ CD</b> și <b>AD ≡ BC</b>. Laturile opuse ale unui paralelogram sunt congruente.', fa: {t2: {o: 0}, t1: {o: 0}, tk: {o: 1}, par: {o: 0}, con: {o: 1}} },
-  ]
-});
-}
-</script>
-
-<p><strong>Reciproca:</strong> dacă într-un patrulater convex laturile opuse sunt congruente două câte două, atunci el este paralelogram (cazul <strong>L.L.L.</strong> dă unghiuri alterne interne congruente, deci laturi paralele).</p>
-<div class="box"><h3>Teorema 2 (foarte folosită la probleme)</h3><p>Dacă într-un patrulater convex <strong>două laturi opuse sunt și paralele, și congruente</strong>, atunci patrulaterul este paralelogram.</p></div>
-<p>Atenție: trebuie <strong>aceeași</strong> pereche de laturi să fie paralelă și congruentă. „AB ∥ CD și AD ≡ BC” <strong>nu</strong> ajunge: așa arată și un trapez isoscel.</p>
-<div class="mini" data-at="laturi"></div>
-
-
-<h2 id="unghiuri">Unghiurile: opuse egale, alăturate suplementare</h2>
-<div class="cards"><div><b>Teorema 3</b>unghiurile <strong>alăturate</strong> sunt suplementare: ∢A + ∢B = ∢B + ∢C = ∢C + ∢D = ∢D + ∢A = 180°.</div><div><b>Teorema 4</b>unghiurile <strong>opuse</strong> sunt congruente: ∢A ≡ ∢C și ∢B ≡ ∢D.</div></div>
-<p><strong>De ce?</strong> ∢A și ∢B sunt unghiuri <strong>interne de aceeași parte a secantei</strong> AB, formate de paralelele AD și BC, deci au suma 180°. Apoi ∢A = 180° − ∢B și ∢C = 180° − ∢B, deci ∢A = ∢C.</p>
-<p><strong>Reciprocele</strong> (pentru un patrulater convex):</p>
-<ul>
-<li>dacă un unghi este suplementar cu <strong>ambele</strong> unghiuri alăturate lui, patrulaterul este paralelogram;</li>
-<li>dacă unghiurile opuse sunt congruente două câte două, patrulaterul este paralelogram.</li>
-</ul>
-<div class="box rez"><h3>Exemplu rezolvat</h3><p>În paralelogramul ABCD, ∢A = 2x + 10° și ∢B = 3x + 20°. Află unghiurile paralelogramului.</p><ol class="rez-pasi"><li>∢A și ∢B sunt alăturate, deci suplementare: 2x + 10° + 3x + 20° = 180°.</li><li>5x = 150°, deci <strong>x = 30°</strong>.</li><li>∢A = 2 · 30° + 10° = <strong>70°</strong> și ∢B = 3 · 30° + 20° = <strong>110°</strong>.</li><li>Unghiurile opuse sunt egale: <strong>∢C = 70°</strong>, <strong>∢D = 110°</strong>. Verificare: 70 + 110 + 70 + 110 = 360. ✔</li></ol></div>
-
-<div class="box randul" data-ok="115" data-tip="num"><h3>Rândul tău: unghiul alăturat</h3><p>În paralelogramul ABCD, ∢A = <strong>65°</strong>. Câte grade are ∢B?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">°</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Două unghiuri alăturate ale unui paralelogram sunt suplementare (au suma 180°).</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>∢B = 180° − 65° = <strong>115°</strong>.</p><p><b>Răspuns: 115 °</b></p></details></div>
-
-<div class="mini" data-at="unghiuri"></div>
-
-
-<h2 id="diagonale">Diagonalele se înjumătățesc</h2>
-<div class="box"><h3>Teorema 5</h3><p>Într-un paralelogram, <strong>diagonalele au același mijloc</strong>. Dacă AC ∩ BD = {O}, atunci AO ≡ OC și BO ≡ OD.</p></div>
-<p><strong>De ce?</strong> △AOD ≡ △COB după U.L.U.: AD ≡ BC (laturi opuse), ∢DAO ≡ ∢BCO și ∢ADO ≡ ∢CBO (alterne interne).</p>
-<p><strong>Reciproca:</strong> dacă diagonalele unui patrulater convex au același mijloc, patrulaterul este paralelogram.</p>
-<p>Atenție: diagonalele unui paralelogram <strong>se înjumătățesc</strong>, dar în general <strong>nu sunt egale</strong> și <strong>nu sunt perpendiculare</strong>. Când sunt egale, ai un dreptunghi; când sunt perpendiculare, ai un romb (le vei vedea în lecțiile următoare).</p>
-<div class="cards"><div><b>Centrul de simetrie</b>punctul O, intersecția diagonalelor (centrul paralelogramului).</div><div><b>Ce înseamnă</b>simetricul oricărui punct al paralelogramului față de O este tot pe paralelogram: A ↔ C, B ↔ D, un punct de pe AB ↔ un punct de pe CD.</div><div><b>Consecință</b>segmentele simetrice față de O sunt congruente; așa regăsești AB ≡ CD și AD ≡ BC.</div></div>
-
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-paralelogram">
 <h3>Laborator: paralelogramul articulat</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
@@ -215,6 +135,98 @@ draw();
 </script>
 
 
+
+<h2 id="definitie">Ce este paralelogramul</h2>
+<p>Când două linii de tramvai se încrucișează, șinele formează un patrulater cu <strong>laturile opuse paralele</strong>. Acesta este un paralelogram.</p>
+<div class="box"><h3>Definiția</h3><p><strong>Paralelogramul</strong> este patrulaterul convex cu <strong>laturile opuse paralele două câte două</strong>: ABCD paralelogram ⇔ AB ∥ CD și AD ∥ BC.</p></div>
+<p>Definiția merge în ambele sensuri: dacă știi că ABCD e paralelogram, folosești AB ∥ CD și AD ∥ BC; dacă arăți că AB ∥ CD și AD ∥ BC, ai demonstrat că e paralelogram.</p>
+<p><strong>Cum îl desenezi</strong> (două metode folosite în manual):</p>
+<ol class="chain"><li>Desenezi <strong>două segmente care au același mijloc</strong> (și lungimi diferite). Capetele lor sunt vârfurile unui paralelogram.</li><li>Desenezi <strong>două segmente paralele și congruente</strong>. Capetele lor sunt vârfurile unui paralelogram.</li></ol>
+
+<div class="mini" data-at="definitie"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Laturile, Unghiurile" data-min="7">
+<h2 id="laturi">Laturile opuse sunt congruente</h2>
+<div class="box"><h3>Teorema 1</h3><p>Într-un paralelogram, <strong>laturile opuse sunt congruente</strong> două câte două: AB ≡ CD și AD ≡ BC.</p></div>
+<p><strong>De ce?</strong> Desenează diagonala BD. Unghiurile ∢ADB și ∢CBD sunt <strong>alterne interne</strong> (AD ∥ BC, secanta BD), deci congruente; la fel ∢ABD ≡ ∢CDB (AB ∥ CD). BD este latură comună. După cazul <strong>U.L.U.</strong>, △ADB ≡ △CBD, deci AB ≡ CD și AD ≡ BC.</p>
+<div class="lab pasi" id="anim-lat">
+<h3>Animație: de ce laturile opuse sunt egale</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Diagonala BD și unghiurile alterne interne arată că triunghiurile ADB și CBD sunt congruente, deci laturile opuse ale paralelogramului sunt egale">
+<g id="lat-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('lat-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const A = [40, 222], B = [262, 222], C = [360, 70], D = [138, 70], O = mij(B, D);
+poli([A, B, D], {fill: '#0b4f8a', 'fill-opacity': .15, 'data-p': 't1'});
+poli([C, D, B], {fill: '#d4730a', 'fill-opacity': .35, 'data-p': 't2', 'data-o': `${O[0]} ${O[1]}`});
+poli([A, B, C, D], {fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+seg(B, D, {stroke: 'var(--acc)', 'data-p': 'bd'});
+u.unghi(D, A, B, {c: '#0b4f8a', p: 'u1', r: 30}); u.unghi(B, C, D, {c: '#0b4f8a', p: 'u1', r: 30});
+u.unghi(B, D, A, {c: '#c1121f', p: 'u2', r: 22}); u.unghi(D, B, C, {c: '#c1121f', p: 'u2', r: 22});
+// liniuțe de congruență
+const tic = (P, Q, n, c, p) => { const M = mij(P, Q), dx = Q[0] - P[0], dy = Q[1] - P[1], L = Math.hypot(dx, dy), nx = -dy / L * 7, ny = dx / L * 7; for (let i = 0; i < n; i++) { const o = (i - (n - 1) / 2) * 6, cx = M[0] + dx / L * o, cy = M[1] + dy / L * o; seg([cx - nx, cy - ny], [cx + nx, cy + ny], {stroke: c, 'stroke-width': 3, 'data-p': p}); } };
+tic(A, B, 1, '#2a8a3e', 'tk'); tic(D, C, 1, '#2a8a3e', 'tk'); tic(A, D, 2, '#2a8a3e', 'tk'); tic(B, C, 2, '#2a8a3e', 'tk');
+et(A, 'A', -12, 14); et(B, 'B', 4, 20); et(C, 'C', 14, -2); et(D, 'D', -6, -10);
+txt(20, 26, 'AB ∥ CD, AD ∥ BC', {'data-p': 'par'});
+txt(20, 26, 'AB ≡ CD și AD ≡ BC', {'font-weight': 700, fill: '#2a8a3e', 'data-p': 'con'});
+Pasi.porneste(document.getElementById('anim-lat'), {
+  start: {bd: {o: 0}, u1: {o: 0}, u2: {o: 0}, t1: {o: 0}, t2: {o: 0}, tk: {o: 0}, con: {o: 0}},
+  pasi: [
+    { titlu: 'Paralelogramul', text: 'ABCD are laturile opuse paralele: <b>AB ∥ CD</b> și <b>AD ∥ BC</b>. Vrei să arăți că sunt și egale.' },
+    { titlu: 'Diagonala BD', text: 'Desenezi diagonala <b>BD</b>. Ea e latură comună pentru △ADB și △CBD.', fa: {bd: {o: 1}} },
+    { titlu: 'Unghiuri alterne interne', text: 'AD ∥ BC, cu secanta BD: <b>∢ADB ≡ ∢CBD</b> (albastru). AB ∥ CD: <b>∢ABD ≡ ∢CDB</b> (roșu).', fa: {u1: {o: 1}, u2: {o: 1, d: 400}} },
+    { titlu: 'Triunghiuri congruente', text: 'Un unghi, latura BD, un unghi: cazul <b>U.L.U.</b>, deci <b>△ADB ≡ △CBD</b>. Rotit cu 180° în jurul mijlocului lui BD, △CBD cade exact peste △ADB.', fa: {t1: {o: 1}, t2: {o: 1, r: 180, d: 300}} },
+    { titlu: 'Concluzia', text: 'Laturile corespunzătoare sunt egale: <b>AB ≡ CD</b> și <b>AD ≡ BC</b>. Laturile opuse ale unui paralelogram sunt congruente.', fa: {t2: {o: 0}, t1: {o: 0}, tk: {o: 1}, par: {o: 0}, con: {o: 1}} },
+  ]
+});
+}
+</script>
+
+<p><strong>Reciproca:</strong> dacă într-un patrulater convex laturile opuse sunt congruente două câte două, atunci el este paralelogram (cazul <strong>L.L.L.</strong> dă unghiuri alterne interne congruente, deci laturi paralele).</p>
+<div class="box"><h3>Teorema 2 (foarte folosită la probleme)</h3><p>Dacă într-un patrulater convex <strong>două laturi opuse sunt și paralele, și congruente</strong>, atunci patrulaterul este paralelogram.</p></div>
+<p>Atenție: trebuie <strong>aceeași</strong> pereche de laturi să fie paralelă și congruentă. „AB ∥ CD și AD ≡ BC” <strong>nu</strong> ajunge: așa arată și un trapez isoscel.</p>
+<div class="mini" data-at="laturi"></div>
+
+
+<h2 id="unghiuri">Unghiurile: opuse egale, alăturate suplementare</h2>
+<div class="cards"><div><b>Teorema 3</b>unghiurile <strong>alăturate</strong> sunt suplementare: ∢A + ∢B = ∢B + ∢C = ∢C + ∢D = ∢D + ∢A = 180°.</div><div><b>Teorema 4</b>unghiurile <strong>opuse</strong> sunt congruente: ∢A ≡ ∢C și ∢B ≡ ∢D.</div></div>
+<p><strong>De ce?</strong> ∢A și ∢B sunt unghiuri <strong>interne de aceeași parte a secantei</strong> AB, formate de paralelele AD și BC, deci au suma 180°. Apoi ∢A = 180° − ∢B și ∢C = 180° − ∢B, deci ∢A = ∢C.</p>
+<p><strong>Reciprocele</strong> (pentru un patrulater convex):</p>
+<ul>
+<li>dacă un unghi este suplementar cu <strong>ambele</strong> unghiuri alăturate lui, patrulaterul este paralelogram;</li>
+<li>dacă unghiurile opuse sunt congruente două câte două, patrulaterul este paralelogram.</li>
+</ul>
+<div class="box rez"><h3>Exemplu rezolvat</h3><p>În paralelogramul ABCD, ∢A = 2x + 10° și ∢B = 3x + 20°. Află unghiurile paralelogramului.</p><ol class="rez-pasi"><li>∢A și ∢B sunt alăturate, deci suplementare: 2x + 10° + 3x + 20° = 180°.</li><li>5x = 150°, deci <strong>x = 30°</strong>.</li><li>∢A = 2 · 30° + 10° = <strong>70°</strong> și ∢B = 3 · 30° + 20° = <strong>110°</strong>.</li><li>Unghiurile opuse sunt egale: <strong>∢C = 70°</strong>, <strong>∢D = 110°</strong>. Verificare: 70 + 110 + 70 + 110 = 360. ✔</li></ol></div>
+
+<div class="box randul" data-ok="115" data-tip="num"><h3>Rândul tău: unghiul alăturat</h3><p>În paralelogramul ABCD, ∢A = <strong>65°</strong>. Câte grade are ∢B?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">°</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Două unghiuri alăturate ale unui paralelogram sunt suplementare (au suma 180°).</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>∢B = 180° − 65° = <strong>115°</strong>.</p><p><b>Răspuns: 115 °</b></p></details></div>
+
+<div class="mini" data-at="unghiuri"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Diagonalele, Demonstrații" data-min="5">
+<h2 id="diagonale">Diagonalele se înjumătățesc</h2>
+<div class="box"><h3>Teorema 5</h3><p>Într-un paralelogram, <strong>diagonalele au același mijloc</strong>. Dacă AC ∩ BD = {O}, atunci AO ≡ OC și BO ≡ OD.</p></div>
+<p><strong>De ce?</strong> △AOD ≡ △COB după U.L.U.: AD ≡ BC (laturi opuse), ∢DAO ≡ ∢BCO și ∢ADO ≡ ∢CBO (alterne interne).</p>
+<p><strong>Reciproca:</strong> dacă diagonalele unui patrulater convex au același mijloc, patrulaterul este paralelogram.</p>
+<p>Atenție: diagonalele unui paralelogram <strong>se înjumătățesc</strong>, dar în general <strong>nu sunt egale</strong> și <strong>nu sunt perpendiculare</strong>. Când sunt egale, ai un dreptunghi; când sunt perpendiculare, ai un romb (le vei vedea în lecțiile următoare).</p>
+<div class="cards"><div><b>Centrul de simetrie</b>punctul O, intersecția diagonalelor (centrul paralelogramului).</div><div><b>Ce înseamnă</b>simetricul oricărui punct al paralelogramului față de O este tot pe paralelogram: A ↔ C, B ↔ D, un punct de pe AB ↔ un punct de pe CD.</div><div><b>Consecință</b>segmentele simetrice față de O sunt congruente; așa regăsești AB ≡ CD și AD ≡ BC.</div></div>
+
+<p class="lab-inapoi"><a href="#incearca">Laborator: paralelogramul articulat</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="mini" data-at="diagonale"></div>
 
 
@@ -264,6 +276,9 @@ draw();
 <div class="mini" data-at="demonstreaza"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Paralelogram</strong> = patrulater convex cu laturile opuse paralele: AB ∥ CD și AD ∥ BC.</li>
@@ -306,17 +321,18 @@ draw();
 <li><a href="https://mathshistory.st-andrews.ac.uk/Societies/Romanian">Gazeta Matematică – istoric</a> (MacTutor, University of St Andrews): fondarea de către cinci tineri ingineri, apariția neîntreruptă, legătura cu Societatea de Științe Matematice din România.</li>
 <li><a href="https://ssmr.ro/gazeta/gmb/2018/12/articol.pdf">Gazeta Matematică, seria B</a> (SSMR): un număr recent al revistei.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>paralelogram</dt><dd>patrulater convex cu laturile opuse paralele două câte două</dd>
 <dt>unghiuri suplementare</dt><dd>unghiuri cu suma măsurilor 180°</dd>
 <dt>unghiuri alterne interne</dt><dd>formate de două drepte cu o secantă, între drepte, de o parte și de alta a secantei; la drepte paralele sunt congruente</dd>
 <dt>centru de simetrie</dt><dd>punct față de care simetricul oricărui punct al figurii este tot în figură</dd>
 <dt>reciprocă</dt><dd>teorema în care ipoteza și concluzia își schimbă locurile</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

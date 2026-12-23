@@ -21,6 +21,7 @@ ghiceste:
   variante: "a) Zahăr cubic, apă rece, fără agitare · b) Zahăr pudră, apă caldă, amesteci · c) Zahăr cubic, apă rece, amesteci"
   raspuns: |
     **b)** Toți cei trei factori ajută: **mărunțirea** (pudră), **temperatura** (apă caldă) și **agitarea**. Fiecare grăbește dizolvarea.
+laborator_start: "dizolvare"
 sectiuni:
 - id: solutii
   titlu: "Ce sunt soluțiile"

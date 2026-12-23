@@ -21,6 +21,7 @@ ghiceste:
   variante: "a) e un pește care înoată din coadă dreaptă, ca peștii · b) e un mamifer: are înotătoarea codală orizontală și membrele anterioare transformate în palete · c) e o reptilă acvatică"
   raspuns: |
     **b)** Delfinul e **mamifer**: respiră aer și își alăptează puii. Forma de pește e o **adaptare** la înot, nu o rudenie apropiată. Un indiciu: coada peștelui e verticală și se mișcă stânga-dreapta, pe când înotătoarea codală a delfinului e **orizontală** și se mișcă sus-jos.
+laborator_start: "medii"
 sectiuni:
 - id: acvatic
   titlu: "În apă: înotul"

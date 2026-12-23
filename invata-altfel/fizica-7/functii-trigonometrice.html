@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 1 · Lecția 3 din 5</p>
 <h1>Cum poți afla înălțimea unui copac fără să urci în el?</h1>
 <p>Fizica are nevoie de matematică: cu <strong>sinus, cosinus și tangentă</strong> calculezi laturile unui triunghi dreptunghic dacă știi un unghi și o latură. Descoperi de ce aceste numere depind <strong>doar de unghi</strong> și le folosești la probleme. (În manual, lecția e de <strong>extindere</strong>.)</p>
-<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 22 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un triunghi dreptunghic cu unghiul α și laturile sin α, cos α și 1">
 <polygon points="60,320 340,320 340,110" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
@@ -37,11 +37,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitii">Definiții</a><a href="#relatii">Relații</a><a href="#calcul">Calcul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#definitii">Definiții</a><a href="#relatii">Relații</a><a href="#calcul">Calcul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Desenezi două triunghiuri dreptunghice cu același unghi ascuțit de 30°, unul mic și unul mare. Raportul dintre cateta opusă și ipotenuză este:</p>
 <div class="ghici" data-ok="c">
@@ -52,17 +53,8 @@
 </details>
 </div>
 
-<h2 id="definitii">Sinus, cosinus, tangentă, cotangentă</h2>
-<p>Într-un <strong>triunghi dreptunghic</strong> (cu un unghi de 90°), latura opusă unghiului drept este <strong>ipotenuza</strong>, iar celelalte două sunt <strong>catetele</strong>. Pentru un unghi ascuțit α, o cateta este <strong>alăturată</strong> lui (îl formează împreună cu ipotenuza), iar cealaltă este <strong>opusă</strong>.</p>
-<div class="box"><h3>Reține: definițiile funcțiilor trigonometrice</h3><ul>
-<li><strong>sin α</strong> = cateta opusă / ipotenuza</li>
-<li><strong>cos α</strong> = cateta alăturată / ipotenuza</li>
-<li><strong>tg α</strong> = cateta opusă / cateta alăturată</li>
-<li><strong>ctg α</strong> = cateta alăturată / cateta opusă</li>
-</ul></div>
-<p>Manualul descoperă ceva important printr-un experiment: desenezi mai multe triunghiuri dreptunghice cu <strong>același unghi</strong> (de exemplu 30°), măsori laturile, calculezi rapoartele și constați că ies <strong>aproape la fel</strong>, oricât de mari sunt triunghiurile. Diferențele mici sunt erori de măsurare.</p>
-<div class="box"><h3>Reține</h3><p>Funcțiile trigonometrice ale unui unghi depind <strong>numai de unghi</strong>, nu de lungimile laturilor triunghiului în care se află.</p></div>
-<p>Verifică singur în laborator: schimbă ipotenuza și vezi că sin, cos și tg nu se mișcă.</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-tri">
 <h3>Laborator: sin, cos și tg depind doar de unghi</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: află cateta</button></div>
@@ -115,6 +107,23 @@ sl.querySelector('[data-v="a"]').textContent = a; sl.querySelector('[data-v="h"]
 }
 </script>
 
+
+
+</section>
+
+<section class="pas" data-titlu="Definiții, Relații" data-min="4">
+<h2 id="definitii">Sinus, cosinus, tangentă, cotangentă</h2>
+<p>Într-un <strong>triunghi dreptunghic</strong> (cu un unghi de 90°), latura opusă unghiului drept este <strong>ipotenuza</strong>, iar celelalte două sunt <strong>catetele</strong>. Pentru un unghi ascuțit α, o cateta este <strong>alăturată</strong> lui (îl formează împreună cu ipotenuza), iar cealaltă este <strong>opusă</strong>.</p>
+<div class="box"><h3>Reține: definițiile funcțiilor trigonometrice</h3><ul>
+<li><strong>sin α</strong> = cateta opusă / ipotenuza</li>
+<li><strong>cos α</strong> = cateta alăturată / ipotenuza</li>
+<li><strong>tg α</strong> = cateta opusă / cateta alăturată</li>
+<li><strong>ctg α</strong> = cateta alăturată / cateta opusă</li>
+</ul></div>
+<p>Manualul descoperă ceva important printr-un experiment: desenezi mai multe triunghiuri dreptunghice cu <strong>același unghi</strong> (de exemplu 30°), măsori laturile, calculezi rapoartele și constați că ies <strong>aproape la fel</strong>, oricât de mari sunt triunghiurile. Diferențele mici sunt erori de măsurare.</p>
+<div class="box"><h3>Reține</h3><p>Funcțiile trigonometrice ale unui unghi depind <strong>numai de unghi</strong>, nu de lungimile laturilor triunghiului în care se află.</p></div>
+<p>Verifică singur în laborator: schimbă ipotenuza și vezi că sin, cos și tg nu se mișcă.</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: sin, cos și tg depind doar de unghi</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="definitii"></div>
 
@@ -169,11 +178,14 @@ sl.querySelector('[data-v="a"]').textContent = a; sl.querySelector('[data-v="h"]
 </tbody>
 </table>
 <p>Observi că <strong>cos 30° = sin 60°</strong>, <strong>cos 37° = sin 53°</strong> și așa mai departe. Regula din manual: <strong>cos x° = sin (90° − x°)</strong>. De aceea tabelul de sinusuri ajunge și pentru cosinus.</p>
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Folosești valorile din tabel sau de la calculator; <strong>nu se cere să le demonstrezi</strong>.</p></div><div><h3>Ce știe știința azi</h3><p>Funcțiile trigonometrice sunt definite pentru orice unghi, nu doar pentru cele ascuțite. În clasa a VII-a lucrăm doar cu unghiuri ascuțite într-un triunghi dreptunghic.</p></div></div>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Folosești valorile din tabel sau de la calculator; <strong>nu se cere să le demonstrezi</strong>.</p></div><details class="pliat"><summary><b>Ce știe știința azi</b><small>ce e nou sau diferit față de manual</small></summary><p>Funcțiile trigonometrice sunt definite pentru orice unghi, nu doar pentru cele ascuțite. În clasa a VII-a lucrăm doar cu unghiuri ascuțite într-un triunghi dreptunghic.</p></details></div>
 
 <div class="mini" data-at="relatii"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Calcul" data-min="7">
 <h2 id="calcul">Cum afli o latură necunoscută</h2>
 <p>Rețeta este mereu aceeași: alegi funcția care leagă <strong>latura cunoscută</strong> de <strong>latura căutată</strong>, scrii formula și scoți necunoscuta.</p>
 <div class="box rez"><h3>Exemplu rezolvat: un triunghi cu unghiul de 30°</h3><p>Într-un triunghi dreptunghic, unghiul ascuțit α măsoară <strong>30°</strong>, iar ipotenuza are <strong>12 cm</strong>. Află catetele.</p><ol class="rez-pasi"><li>Cateta opusă: <strong>sin 30° = cateta opusă / ipotenuza</strong>. Cu sin 30° = 0,5: cateta opusă = 12 · 0,5 = <strong>6 cm</strong>.</li><li>Cateta alăturată: <strong>cos 30° = cateta alăturată / ipotenuza</strong>. Cu cos 30° ≈ 0,866: cateta alăturată = 12 · 0,866 ≈ <strong>10,4 cm</strong>.</li><li>Verificare cu Pitagora: 6² + 10,4² = 36 + 108 = 144 = 12². ✔</li></ol></div>
@@ -226,6 +238,9 @@ Pasi.porneste(document.getElementById('anim-copac'), {
 <div class="mini" data-at="calcul"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>sin α</strong> = cateta opusă / ipotenuza; <strong>cos α</strong> = cateta alăturată / ipotenuza; <strong>tg α</strong> = cateta opusă / cateta alăturată; <strong>ctg α</strong> = cateta alăturată / cateta opusă.</li>
@@ -268,10 +283,11 @@ Pasi.porneste(document.getElementById('anim-copac'), {
 <li><a href="https://en.wikipedia.org/wiki/Trigonometric_functions">Trigonometric functions</a> (Wikipedia): definițiile în triunghiul dreptunghic; valorile din tabel sunt rotunjite la 3 zecimale.</li>
 <li>Desenele, animația și laboratorul sunt făcute special pentru această pagină.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>triunghi dreptunghic</dt><dd>triunghi cu un unghi de 90°</dd>
 <dt>ipotenuză</dt><dd>latura opusă unghiului drept, cea mai lungă latură</dd>
@@ -279,7 +295,7 @@ Pasi.porneste(document.getElementById('anim-copac'), {
 <dt>sinus</dt><dd>raportul dintre cateta opusă și ipotenuză</dd>
 <dt>cosinus</dt><dd>raportul dintre cateta alăturată și ipotenuză</dd>
 <dt>tangentă</dt><dd>raportul dintre cateta opusă și cateta alăturată</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
 </aside>
 </div></main>

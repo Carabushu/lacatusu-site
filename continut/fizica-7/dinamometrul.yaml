@@ -22,6 +22,7 @@ ghiceste:
   variante: "a) Dinamometrul s-a stricat · b) Frecarea statică maximă este puțin mai mare decât frecarea la alunecare · c) Dulapul s-a făcut mai ușor"
   raspuns: |
     **b)** Ca să urnești un corp trebuie să învingi **frecarea statică maximă**; după ce corpul alunecă, frecarea scade puțin la valoarea **frecării la alunecare**. De aceea ai nevoie de o forță mai mică ca să-l menții în mișcare.
+laborator_start: "grafic"
 sectiuni:
 - id: dinamometru
   titlu: "Dinamometrul"

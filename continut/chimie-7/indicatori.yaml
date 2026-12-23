@@ -23,6 +23,7 @@ ghiceste:
   variante: "a) Roșie · b) Verde · c) Rămâne albastră"
   raspuns: |
     **a)** **Roșie**. Turnesolul e roșu în mediu acid și albastru în mediu bazic.
+laborator_start: "ph"
 sectiuni:
 - id: indicatori
   titlu: "Indicatorii"

@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Mise en route · Lecția 2 din 11</p>
 <h1>Cum numești rudele și cum spui cine e cine în familie?</h1>
 <p><em>Mise en route</em>: <strong>prezinți familia</strong> (părinți, frați, mătuși, veri, bunici) și spui <strong>profesia, vârsta și calitățile</strong> fiecăruia.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 17 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">👨‍👩‍👧‍👦</text><text x="290" y="150" font-size="90" text-anchor="middle">👵</text><text x="110" y="300" font-size="90" text-anchor="middle">👨‍⚕️</text><text x="290" y="300" font-size="90" text-anchor="middle">🏡</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#membres">Membrii familiei</a><a href="#portraits">Meserii și calități</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#membres">Membrii familiei</a><a href="#portraits">Meserii și calități</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Ce e „un oncle”?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f0b">
+<h3>Laborator: familie</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f0b'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["le père", "tatăl", ""], ["la mère", "mama", ""], ["le frère", "fratele", ""], ["la sœur", "sora", ""], ["l'oncle", "unchiul", ""], ["la tante", "mătușa", ""], ["le cousin", "vărul", ""], ["la nièce", "nepoata (de unchi)", ""], ["les grands-parents", "bunicii", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Ce înseamnă „le père”?", "o": ["tatăl", "fratele", "unchiul", "vărul"], "a": 0, "e": "le père = tatăl.", "spune": "le père"}, {"q": "Ce înseamnă „la mère”?", "o": ["mama", "unchiul", "vărul", "bunicii"], "a": 0, "e": "la mère = mama.", "spune": "la mère"}, {"q": "Ce înseamnă „le frère”?", "o": ["fratele", "vărul", "bunicii", "mama"], "a": 0, "e": "le frère = fratele.", "spune": "le frère"}, {"q": "Ce înseamnă „la sœur”?", "o": ["sora", "bunicii", "mama", "unchiul"], "a": 0, "e": "la sœur = sora.", "spune": "la sœur"}, {"q": "Ce înseamnă „l'oncle”?", "o": ["unchiul", "mama", "sora", "vărul"], "a": 0, "e": "l'oncle = unchiul.", "spune": "l'oncle"}, {"q": "Ce înseamnă „la tante”?", "o": ["mătușa", "sora", "vărul", "bunicii"], "a": 0, "e": "la tante = mătușa.", "spune": "la tante"}, {"q": "Ce înseamnă „le cousin”?", "o": ["vărul", "mătușa", "bunicii", "mama"], "a": 0, "e": "le cousin = vărul.", "spune": "le cousin"}, {"q": "Ce înseamnă „la nièce”?", "o": ["nepoata (de unchi)", "bunicii", "mama", "sora"], "a": 0, "e": "la nièce = nepoata (de unchi).", "spune": "la nièce"}, {"q": "Ce înseamnă „les grands-parents”?", "o": ["bunicii", "mama", "sora", "mătușa"], "a": 0, "e": "les grands-parents = bunicii.", "spune": "les grands-parents"}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Membrii familiei, Meserii și calități" data-min="6">
 <h2 id="membres">Les membres de la famille</h2>
 <table>
 <thead>
@@ -91,31 +124,7 @@
 </tbody>
 </table>
 <p>Un text scris de noi: <em>Ma mère s'appelle Claire. Elle est médecin, elle a 38 ans et elle est calme. Mon père est ingénieur. J'ai un frère, Luc, qui est très sportif. Ma tante Anne est la sœur de ma mère. Sa fille Emma est ma cousine.</em></p>
-<div class="lab" id="lab-f0b">
-<h3>Laborator: familie</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f0b'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["le père", "tatăl", ""], ["la mère", "mama", ""], ["le frère", "fratele", ""], ["la sœur", "sora", ""], ["l'oncle", "unchiul", ""], ["la tante", "mătușa", ""], ["le cousin", "vărul", ""], ["la nièce", "nepoata (de unchi)", ""], ["les grands-parents", "bunicii", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Ce înseamnă „le père”?", "o": ["tatăl", "fratele", "unchiul", "vărul"], "a": 0, "e": "le père = tatăl.", "spune": "le père"}, {"q": "Ce înseamnă „la mère”?", "o": ["mama", "unchiul", "vărul", "bunicii"], "a": 0, "e": "la mère = mama.", "spune": "la mère"}, {"q": "Ce înseamnă „le frère”?", "o": ["fratele", "vărul", "bunicii", "mama"], "a": 0, "e": "le frère = fratele.", "spune": "le frère"}, {"q": "Ce înseamnă „la sœur”?", "o": ["sora", "bunicii", "mama", "unchiul"], "a": 0, "e": "la sœur = sora.", "spune": "la sœur"}, {"q": "Ce înseamnă „l'oncle”?", "o": ["unchiul", "mama", "sora", "vărul"], "a": 0, "e": "l'oncle = unchiul.", "spune": "l'oncle"}, {"q": "Ce înseamnă „la tante”?", "o": ["mătușa", "sora", "vărul", "bunicii"], "a": 0, "e": "la tante = mătușa.", "spune": "la tante"}, {"q": "Ce înseamnă „le cousin”?", "o": ["vărul", "mătușa", "bunicii", "mama"], "a": 0, "e": "le cousin = vărul.", "spune": "le cousin"}, {"q": "Ce înseamnă „la nièce”?", "o": ["nepoata (de unchi)", "bunicii", "mama", "sora"], "a": 0, "e": "la nièce = nepoata (de unchi).", "spune": "la nièce"}, {"q": "Ce înseamnă „les grands-parents”?", "o": ["bunicii", "mama", "sora", "mătușa"], "a": 0, "e": "les grands-parents = bunicii.", "spune": "les grands-parents"}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: familie</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="membres"></div>
 
@@ -130,6 +139,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="portraits"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Rude: <strong>père, mère, frère, sœur, oncle, tante, cousin(e), grands-parents</strong>.</li>
@@ -167,10 +179,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Présenter sa famille. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>un oncle</dt><dd>un unchi</dd>
 <dt>une tante</dt><dd>o mătușă</dd>
@@ -178,7 +191,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>un neveu</dt><dd>un nepot (de unchi)</dd>
 <dt>les grands-parents</dt><dd>bunicii</dd>
 <dt>à la retraite</dt><dd>pensionar</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

@@ -27,18 +27,19 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba română · Unitatea 1 · Recapitulare</p>
 <h1>Un băiat citește despre poli și visează să plece departe. Câte dintre lecțiile unității poți recunoaște într-o singură scenă?</h1>
 <p>Recapitulezi toată <strong>unitatea 1</strong>: textul narativ literar, naratorul, textul nonliterar, fraza, conjuncția, derivarea, compunerea, pleonasmul, categoriile semantice, accentul, etapele scrierii și stilul. Vezi cum arată <strong>evaluarea</strong> din manual și exersezi cu <strong>testele recapitulative</strong>.</p>
-<div class="meta"><span>cam 35 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 19 minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="O hartă cu un drum">
 <path d="M60 120 L150 90 L250 120 L340 90 V300 L250 330 L150 300 L60 330Z" fill="#fff"/><path d="M150 90 V300 M250 120 V330" stroke="#1e6b3a" stroke-width="5"/><path d="M90 250 Q160 160 240 230 T320 160" fill="none" stroke="#ffd166" stroke-width="9" stroke-dasharray="14 12" stroke-linecap="round"/>
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#notiuni">Noțiunile</a><a href="#evaluarea">Evaluarea</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#notiuni">Noțiunile</a><a href="#evaluarea">Evaluarea</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Un copil citește despre expediții la poli și visează să plece departe. Ce fel de text e povestea lui?</p>
 <div class="ghici" data-ok="a">
@@ -48,6 +49,41 @@
 <p><strong>a)</strong> E un <strong>text narativ literar</strong>: întâmplări imaginare, cu personaje și narator. Povestea lui Petruș din manual este un fragment dintr-un roman despre ursul polar Fram.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<style>#lab-ro1z .tw{font:inherit;font-size:17px;min-height:44px;line-height:1.45;text-align:left;padding:4px 8px;margin:6px 0;display:block;width:100%;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-ro1z .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-ro1z .tw.ok{border:2px solid var(--good)}#lab-ro1z .tw.sel{background:var(--acc);color:#fff}#lab-ro1z .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style><div class="lab" id="lab-ro1z">
+<h3>Laborator: din ce parte a evaluării e cerința?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: din ce parte e cerința?</button></div>
+<div class="list"><button class="tw">Precizează tipul de narator, cu un exemplu.</button><button class="tw">Transcrie două diminutive din text.</button><button class="tw">Scrie o recenzie de 100–150 de cuvinte.</button><button class="tw">Delimitează fraza în propoziții și stabilește raporturile.</button><button class="tw">Indică două repere spațiale și unul temporal.</button><button class="tw">Explică în 30–50 de cuvinte un enunț din text.</button></div><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge o cerință ca să vezi din ce parte a evaluării face parte.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Cerințele sunt scrise de noi, după modelul din manual.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-ro1z'), out = lab.querySelector('.out'), C = {"le": "Lectură", "li": "Limba română", "re": "Redactare"}, T = [["le", "Naratorul: lectură."], ["li", "Derivarea: limba română."], ["re", "Redactare."], ["li", "Fraza: limba română."], ["le", "Spațiu și timp: lectură."], ["le", "Interpretare: lectură."]], START = "Atinge o cerință ca să vezi din ce parte a evaluării face parte.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>
+
+
 
 <h2 id="notiuni">Tot ce trebuie să știi</h2>
 <table>
@@ -151,41 +187,14 @@
 </tr>
 </tbody>
 </table>
-<style>#lab-ro1z .tw{font:inherit;font-size:17px;min-height:44px;line-height:1.45;text-align:left;padding:4px 8px;margin:6px 0;display:block;width:100%;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-ro1z .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-ro1z .tw.ok{border:2px solid var(--good)}#lab-ro1z .tw.sel{background:var(--acc);color:#fff}#lab-ro1z .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style><div class="lab" id="lab-ro1z">
-<h3>Laborator: din ce parte a evaluării e cerința?</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: din ce parte e cerința?</button></div>
-<div class="list"><button class="tw">Precizează tipul de narator, cu un exemplu.</button><button class="tw">Transcrie două diminutive din text.</button><button class="tw">Scrie o recenzie de 100–150 de cuvinte.</button><button class="tw">Delimitează fraza în propoziții și stabilește raporturile.</button><button class="tw">Indică două repere spațiale și unul temporal.</button><button class="tw">Explică în 30–50 de cuvinte un enunț din text.</button></div><div class="ctrl"></div>
-<div class="out" aria-live="polite">Atinge o cerință ca să vezi din ce parte a evaluării face parte.</div>
-<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Cerințele sunt scrise de noi, după modelul din manual.</p>
-</div>
-<script>
-{
-const lab = document.getElementById('lab-ro1z'), out = lab.querySelector('.out'), C = {"le": "Lectură", "li": "Limba română", "re": "Redactare"}, T = [["le", "Naratorul: lectură."], ["li", "Derivarea: limba română."], ["re", "Redactare."], ["li", "Fraza: limba română."], ["le", "Spațiu și timp: lectură."], ["le", "Interpretare: lectură."]], START = "Atinge o cerință ca să vezi din ce parte a evaluării face parte.";
-const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
-let mode = 'ex', i = 0, score = 0, miss = false;
-ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
-const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
-const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
-  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Alege de pe butoane.`; } };
-tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
-ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
-    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
-  if (i >= tw.length) return;
-  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
-    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
-  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
-lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
-  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
-  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: din ce parte a evaluării e cerința?</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="notiuni"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Evaluarea" data-min="5">
 <h2 id="evaluarea">Cum arată evaluarea</h2>
 <p>Evaluarea din manual are <strong>două părți</strong> și <strong>10 puncte din oficiu</strong>:</p>
 <div class="cards"><div><b>A. 60 de puncte</b>zece cerințe a câte 6 puncte, pe un fragment narativ.</div><div><b>B. 30 de puncte</b>o <strong>recenzie</strong> de 100–150 de cuvinte despre textul <em>Cum e lumea</em>.</div><div><b>Din oficiu</b>10 puncte.</div></div>
@@ -200,6 +209,9 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 <div class="mini" data-at="evaluarea"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Textul <strong>narativ literar</strong>: acțiune, timp, spațiu, personaje, <strong>narator</strong> (anonim sau personaj), <strong>secvențe</strong>.</li>
@@ -238,17 +250,18 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 <li>Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Recapitulare și Evaluare.</li>
 <li>Textul din manual (Cezar Petrescu, Fram, ursul polar) este citat doar prin titlu; fragmentele lungi nu sunt copiate.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>evaluare</dt><dd>test care verifică ce ai învățat</dd>
 <dt>recenzie</dt><dd>text despre o carte sau un film, cu aprecieri</dd>
 <dt>narator</dt><dd>vocea care povestește</dd>
 <dt>joncțiune</dt><dd>legare cu un conector</dd>
 <dt>paronim</dt><dd>cuvânt asemănător ca formă, cu alt sens</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de română.</p></div>
 </aside>
 </div></main>

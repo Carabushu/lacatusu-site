@@ -25,6 +25,7 @@ ghiceste:
   variante: "a) scade · b) rămâne aceeași · c) crește"
   raspuns: |
     **c)** Componenta greutății de-a lungul planului este **Gt = G · sin α**. Cu cât unghiul crește (până la 90°), cu atât sinusul crește, deci și Gt. Pe un plan orizontal (α = 0) Gt = 0, iar pe unul vertical Gt = G: corpul cade liber.
+laborator_start: "panta"
 sectiuni:
 - id: descompunere
   titlu: "Descompunerea unei forțe"

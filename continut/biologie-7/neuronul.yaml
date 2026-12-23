@@ -29,6 +29,7 @@ ghiceste:
   variante: "a) de la axon spre dendrite · b) de la dendrite spre corpul celular și apoi pe axon · c) în ambele sensuri, la alegere"
   raspuns: |
     **b)** Impulsul merge **într-un singur sens** (unidirecțional): dendrite → corp celular → axon. Dendritele duc semnalul spre corp, axonul îl duce mai departe.
+laborator_start: "neuron"
 sectiuni:
 - id: clasificare
   titlu: "Cum se împarte sistemul nervos"

@@ -24,6 +24,7 @@ ghiceste:
     **c)** 4² = 16 și (−4)² = 16. De aceea ecuația x² = a, cu a > 0, are două soluții opuse: **√a** și **−√a**. Dar x² = −16 nu are soluții reale.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "parabola"
 sectiuni:
 - id: ecuatia
   titlu: "Ce înseamnă să rezolvi x² = a"

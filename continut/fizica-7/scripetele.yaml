@@ -23,6 +23,7 @@ ghiceste:
   variante: "a) 1 000 N · b) 500 N · c) 250 N"
   raspuns: |
     **c)** La scripetele fix ideal forța activă totală este egală cu greutatea: 4F = m · g = 1 000 N, deci F = **250 N**. Scripetele fix nu micșorează efortul total, doar schimbă direcția forței: e mai comod să tragi în jos decât să ridici.
+laborator_start: "scripeti"
 sectiuni:
 - id: alcatuire
   titlu: "Ce este scripetele"

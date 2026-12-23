@@ -26,6 +26,7 @@ ghiceste:
     **b) nu, ordinea contează.** Ca în „Bătălia navală”, poziția unui punct din plan se dă printr-o **pereche ordonată**: întâi coloana (abscisa), apoi rândul (ordonata).
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "punct"
 sectiuni:
 - id: reper
   titlu: "Axe și reper cartezian"

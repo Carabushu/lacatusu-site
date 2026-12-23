@@ -27,6 +27,7 @@ ghiceste:
   variante: "a) au mâncat mult, respectiv puțin în copilărie · b) la amândoi, în copilărie, hipofiza a făcut prea mult, respectiv prea puțin hormon de creștere · c) au o boală a tiroidei"
   raspuns: |
     **b)** se poate. Înălțimea depinde mult de gene și de hrană, dar o talie foarte mare sau foarte mică poate veni și de la **hipofiză**: prea mult **hormon de creștere** în copilărie dă **gigantism**, prea puțin dă **nanism hipofizar**. În ambele cazuri inteligența nu e afectată. Afli totul mai jos.
+laborator_start: "crestere"
 sectiuni:
 - id: glande
   titlu: "Glande cu canal și glande fără canal"

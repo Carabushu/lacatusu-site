@@ -21,6 +21,7 @@ ghiceste:
     **b)** Unghiurile **alăturate** sunt suplementare (180° − 50° = 130°), iar unghiurile **opuse** sunt egale. Deci unghiurile sunt, pe rând, 50°, 130°, 50°, 130°. Suma: 360°, ca la orice patrulater convex.
 toc_extra:
 - [demonstreaza, romania, În România]
+laborator_start: "cadru"
 sectiuni:
 - id: definitie
   titlu: "Ce este paralelogramul"

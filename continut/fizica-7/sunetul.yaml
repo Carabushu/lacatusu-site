@@ -18,6 +18,7 @@ ghiceste:
   variante: "a) Un bubuit puternic · b) Un zgomot slab · c) Nimic"
   raspuns: |
     **c)** În vid nu există particule care să transmită vibrația, deci **sunetul nu se propagă**. Astronauții vorbesc între ei prin **radio** (unde electromagnetice, care merg și prin vid), sau prin atingere, când cască lovește cască.
+laborator_start: "clopot"
 sectiuni:
 - id: acustica
   titlu: "Acustica și sursele sonore"

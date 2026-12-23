@@ -29,6 +29,7 @@ ghiceste:
     **a) 15 cm.** Pătratul catetei este 25 · 9 = 225, deci cateta este √225 = 15 cm. (225 este **pătratul** catetei, nu cateta.) Asta spune teorema catetei.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "catete"
 sectiuni:
 - id: asemenea
   titlu: "Trei triunghiuri asemenea"

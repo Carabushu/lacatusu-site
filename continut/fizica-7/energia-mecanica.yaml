@@ -23,6 +23,7 @@ ghiceste:
     **c)** Energia potențială: Ep = m · g · h = 1 · 10 · 10 = **100 J**. Energia cinetică: Ec = m · v² / 2 = 1 · 100 / 2 = **50 J**. Energia mecanică: E = Ec + Ep = **150 J**.
 toc_extra:
 - [suma, romania, În România]
+laborator_start: "bare"
 sectiuni:
 - id: forme
   titlu: "Formele energiei"

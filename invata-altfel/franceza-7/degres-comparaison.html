@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 4 · Lecția 8 din 12</p>
 <h1>Cel mai lung fluviu, cel mai înalt munte: cum spui „cel mai” în franceză?</h1>
 <p>Adjectivul are <strong>trei grade</strong>: <strong>pozitiv</strong> (<em>joli</em>), <strong>comparativ</strong> (<em>plus joli que</em>) și <strong>superlativ</strong>: <strong>relativ</strong> (<em>le plus joli de tous</em>) și <strong>absolut</strong> (<em>très joli</em>). Le exersezi pe date reale: fluvii, munți, viteze.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 21 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Trei munți de înălțimi diferite pe un podium"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M40 330l70-120 70 120z" fill="#7fa6e8"/><path d="M130 330l90-210 90 210z" fill="#3b6fd8"/><path d="M220 330l60-90 60 90z" fill="#a9c6f5"/><path d="M196 176l24-56 24 56-12-8-12 10-12-10z" fill="#fff"/><text x="220" y="100" text-anchor="middle" font-size="40" font-weight="700" fill="#8e1b5c">+++</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#tableau">Tabelul</a><a href="#superlatif">Superlativul</a><a href="#absolu">Absolut</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#tableau">Tabelul</a><a href="#superlatif">Superlativul</a><a href="#absolu">Absolut</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum spui „Everestul este cel mai înalt munte din lume”?</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,66 @@
 <p><strong>a)</strong> Superlativul relativ: <strong>le / la / les + plus + adjectiv + de</strong> (<em>du monde</em> = de + le monde). Fără articol (<em>plus haut</em>) ar fi doar comparativ.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f4h">
+<h3>Laborator: podiumul cifrelor</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: compară bare</button><button data-m="joc" aria-pressed="false">Provocare: comparativ sau superlativ?</button></div>
+<div data-mod="ex">
+<div class="fr-bar set"></div>
+<svg class="gr" viewBox="0 0 400 230" role="img" aria-label="Grafic cu bare"></svg>
+<div class="fr-bar"><button class="sup">Superlativul: cel mai / cel mai puțin</button></div>
+<div class="out" aria-live="polite">Atinge două bare ca să le compari.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+<p class="fr-nota">Valori aproximative, rotunjite (lungimi după Wikipedia și manual; înălțimi după măsurătorile recente; vitezele, valori obișnuite de croazieră).</p>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f4h'), out = lab.querySelector('[data-mod=ex] .out'), svg = lab.querySelector('.gr');
+const S = [
+  {t: 'Fluvii', nume: 'le fleuve', adj: ['long', 'longue'], u: 'km', d: [["le Danube", "m", 2850], ["la Loire", "f", 1006], ["le Rhône", "m", 812], ["la Seine", "f", 777]]},
+  {t: 'Munți', nume: 'le sommet', adj: ['haut', 'haute'], u: 'm', d: [["l'Everest", "m", 8849], ["le Kilimandjaro", "m", 5895], ["le mont Blanc", "m", 4805], ["le Moldoveanu", "m", 2544]]},
+  {t: 'Viteze', nume: 'le moyen de transport', adj: ['rapide', 'rapide'], u: 'km/h', d: [["l'avion", "m", 900], ["le TGV", "m", 320], ["la voiture", "f", 130], ["le vélo", "m", 20]]}];
+let si = 0, sel = [];
+const cap = s => s[0].toUpperCase() + s.slice(1);
+const que = n => /^[aeiouéèh]/i.test(n) ? "qu'" : 'que ';
+const af = (s, x) => s.adj[x[1] === 'f' ? 1 : 0];
+const comp = (s, x, y) => { const c = x[2] > y[2] ? 'plus' : x[2] < y[2] ? 'moins' : 'aussi'; return `${cap(x[0])} est ${c} ${af(s, x)} ${que(y[0])}${y[0]}.`; };
+const sup = (s, x, max) => `${cap(x[0])} est ${s.nume} ${s.nume.startsWith('la ') ? 'la' : 'le'} ${max ? 'plus' : 'moins'} ${s.adj[s.nume.startsWith('la ') ? 1 : 0]} des quatre.`;
+const set = lab.querySelector('.set');
+set.innerHTML = S.map((s, k) => `<button data-k="${k}" aria-pressed="${k === 0}">${s.t}</button>`).join('');
+const desen = () => { const s = S[si], mx = Math.max(...s.d.map(x => x[2]));
+  svg.innerHTML = s.d.map((x, k) => { const h = Math.max(6, 160 * x[2] / mx), X = 20 + k * 95; const on = sel.includes(k);
+    return `<g class="zone" data-k="${k}" tabindex="0" role="button" aria-label="${x[0]} ${x[2]} ${s.u}"><rect x="${X}" y="${190 - h}" width="76" height="${h}" rx="6" fill="${on ? 'var(--acc)' : '#9db4e0'}"/><text x="${X + 38}" y="${182 - h}" text-anchor="middle" font-size="14" fill="currentColor">${x[2].toLocaleString('fr-FR')} ${s.u}</text><text x="${X + 38}" y="212" text-anchor="middle" font-size="13" fill="currentColor">${x[0]}</text></g>`; }).join('');
+  svg.querySelectorAll('.zone').forEach(g => { const f = () => alege(+g.dataset.k); g.onclick = f; g.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }; }); };
+const alege = k => { const s = S[si];
+  if (sel.length >= 2 || sel.includes(k)) sel = [];
+  sel.push(k); desen();
+  if (sel.length === 1) { out.innerHTML = `Ai ales <b>${s.d[k][0]}</b>. Atinge încă o bară.`; return; }
+  const [x, y] = sel.map(i => s.d[i]), f = comp(s, x, y); FR.spune(f);
+  out.innerHTML = `<b><i>${FR.esc(f)}</i></b><br>${x[2].toLocaleString('fr-FR')} ${s.u} ${x[2] > y[2] ? '>' : x[2] < y[2] ? '<' : '='} ${y[2].toLocaleString('fr-FR')} ${s.u} · adjectivul <b>${af(s, x)}</b> se acordă cu <b>${x[0]}</b>.`; };
+set.querySelectorAll('button').forEach(b => b.onclick = () => { si = +b.dataset.k; sel = []; set.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); desen(); out.innerHTML = 'Atinge două bare ca să le compari.'; });
+lab.querySelector('.sup').onclick = () => { const s = S[si], d = s.d.slice().sort((a, b) => b[2] - a[2]), a = sup(s, d[0], true), b = sup(s, d[3], false);
+  sel = [s.d.indexOf(d[0])]; desen(); FR.spune(a + ' … ' + b);
+  out.innerHTML = `<b><i>${FR.esc(a)}</i></b><br><b><i>${FR.esc(b)}</i></b><br>Superlativ relativ: <b>le plus / le moins + adjectiv + de</b> (aici <i>des quatre</i> = dintre cele patru). Articolul se acordă cu <i>${s.nume}</i>.`; };
+desen();
+const joc = () => { const Q = [];
+  S.forEach(s => { for (let n = 0; n < 3; n++) { const i = Math.floor(Math.random() * 4); let j = Math.floor(Math.random() * 4); if (j === i) j = (i + 1) % 4; const x = s.d[i], y = s.d[j];
+    const c = x[2] > y[2] ? 'plus' : 'moins';
+    Q.push({q: `${x[0]} (${x[2].toLocaleString('fr-FR')} ${s.u}) · ${y[0]} (${y[2].toLocaleString('fr-FR')} ${s.u})<br>${cap(x[0])} est ___ ${af(s, x)} ${que(y[0])}${y[0]}.`, o: ['plus', 'aussi', 'moins', 'le plus'], a: ['plus', 'aussi', 'moins'].indexOf(c), fix: 1, e: `<i>${FR.esc(comp(s, x, y))}</i>`, dupa: comp(s, x, y)}); } });
+  Q.push({q: "Le Nil est ___ du globe.", o: ["le fleuve le plus long", "le fleuve plus long", "le plus fleuve long"], a: 0, e: "Substantiv + articol + plus + adjectiv.", dupa: "Le Nil est le fleuve le plus long du globe."});
+  Q.push({q: "L'Everest est ___ du monde.", o: ["le sommet le plus haut", "le sommet très haut", "plus haut sommet"], a: 0, e: "Superlativ relativ: le … le plus haut du monde.", dupa: "L'Everest est le sommet le plus haut du monde."});
+  Q.push({q: "Un film interminable = un film…", o: ["très long", "très court", "le plus long"], a: 0, e: "Superlativ absolut: très long.", dupa: "un film très long"});
+  Q.push({q: "Un café brûlant = un café…", o: ["très chaud", "très froid", "très bon"], a: 0, e: "Brûlant = foarte fierbinte.", dupa: "un café très chaud"});
+  FR.provocare(lab.querySelector('.joc'), Q, {n: 10}); };
+FR.moduri(lab, {joc});
+}
+</script>
+
+
 
 <h2 id="tableau">Le tableau des degrés</h2>
 <table>
@@ -153,66 +214,14 @@ if (window.FR && FR.activeaza) FR.activeaza(document.getElementById('anim-dc-fle
 </script>
 
 
-<div class="lab" id="lab-f4h">
-<h3>Laborator: podiumul cifrelor</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: compară bare</button><button data-m="joc" aria-pressed="false">Provocare: comparativ sau superlativ?</button></div>
-<div data-mod="ex">
-<div class="fr-bar set"></div>
-<svg class="gr" viewBox="0 0 400 230" role="img" aria-label="Grafic cu bare"></svg>
-<div class="fr-bar"><button class="sup">Superlativul: cel mai / cel mai puțin</button></div>
-<div class="out" aria-live="polite">Atinge două bare ca să le compari.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-<p class="fr-nota">Valori aproximative, rotunjite (lungimi după Wikipedia și manual; înălțimi după măsurătorile recente; vitezele, valori obișnuite de croazieră).</p>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f4h'), out = lab.querySelector('[data-mod=ex] .out'), svg = lab.querySelector('.gr');
-const S = [
-  {t: 'Fluvii', nume: 'le fleuve', adj: ['long', 'longue'], u: 'km', d: [["le Danube", "m", 2850], ["la Loire", "f", 1006], ["le Rhône", "m", 812], ["la Seine", "f", 777]]},
-  {t: 'Munți', nume: 'le sommet', adj: ['haut', 'haute'], u: 'm', d: [["l'Everest", "m", 8849], ["le Kilimandjaro", "m", 5895], ["le mont Blanc", "m", 4805], ["le Moldoveanu", "m", 2544]]},
-  {t: 'Viteze', nume: 'le moyen de transport', adj: ['rapide', 'rapide'], u: 'km/h', d: [["l'avion", "m", 900], ["le TGV", "m", 320], ["la voiture", "f", 130], ["le vélo", "m", 20]]}];
-let si = 0, sel = [];
-const cap = s => s[0].toUpperCase() + s.slice(1);
-const que = n => /^[aeiouéèh]/i.test(n) ? "qu'" : 'que ';
-const af = (s, x) => s.adj[x[1] === 'f' ? 1 : 0];
-const comp = (s, x, y) => { const c = x[2] > y[2] ? 'plus' : x[2] < y[2] ? 'moins' : 'aussi'; return `${cap(x[0])} est ${c} ${af(s, x)} ${que(y[0])}${y[0]}.`; };
-const sup = (s, x, max) => `${cap(x[0])} est ${s.nume} ${s.nume.startsWith('la ') ? 'la' : 'le'} ${max ? 'plus' : 'moins'} ${s.adj[s.nume.startsWith('la ') ? 1 : 0]} des quatre.`;
-const set = lab.querySelector('.set');
-set.innerHTML = S.map((s, k) => `<button data-k="${k}" aria-pressed="${k === 0}">${s.t}</button>`).join('');
-const desen = () => { const s = S[si], mx = Math.max(...s.d.map(x => x[2]));
-  svg.innerHTML = s.d.map((x, k) => { const h = Math.max(6, 160 * x[2] / mx), X = 20 + k * 95; const on = sel.includes(k);
-    return `<g class="zone" data-k="${k}" tabindex="0" role="button" aria-label="${x[0]} ${x[2]} ${s.u}"><rect x="${X}" y="${190 - h}" width="76" height="${h}" rx="6" fill="${on ? 'var(--acc)' : '#9db4e0'}"/><text x="${X + 38}" y="${182 - h}" text-anchor="middle" font-size="14" fill="currentColor">${x[2].toLocaleString('fr-FR')} ${s.u}</text><text x="${X + 38}" y="212" text-anchor="middle" font-size="13" fill="currentColor">${x[0]}</text></g>`; }).join('');
-  svg.querySelectorAll('.zone').forEach(g => { const f = () => alege(+g.dataset.k); g.onclick = f; g.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); f(); } }; }); };
-const alege = k => { const s = S[si];
-  if (sel.length >= 2 || sel.includes(k)) sel = [];
-  sel.push(k); desen();
-  if (sel.length === 1) { out.innerHTML = `Ai ales <b>${s.d[k][0]}</b>. Atinge încă o bară.`; return; }
-  const [x, y] = sel.map(i => s.d[i]), f = comp(s, x, y); FR.spune(f);
-  out.innerHTML = `<b><i>${FR.esc(f)}</i></b><br>${x[2].toLocaleString('fr-FR')} ${s.u} ${x[2] > y[2] ? '>' : x[2] < y[2] ? '<' : '='} ${y[2].toLocaleString('fr-FR')} ${s.u} · adjectivul <b>${af(s, x)}</b> se acordă cu <b>${x[0]}</b>.`; };
-set.querySelectorAll('button').forEach(b => b.onclick = () => { si = +b.dataset.k; sel = []; set.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); desen(); out.innerHTML = 'Atinge două bare ca să le compari.'; });
-lab.querySelector('.sup').onclick = () => { const s = S[si], d = s.d.slice().sort((a, b) => b[2] - a[2]), a = sup(s, d[0], true), b = sup(s, d[3], false);
-  sel = [s.d.indexOf(d[0])]; desen(); FR.spune(a + ' … ' + b);
-  out.innerHTML = `<b><i>${FR.esc(a)}</i></b><br><b><i>${FR.esc(b)}</i></b><br>Superlativ relativ: <b>le plus / le moins + adjectiv + de</b> (aici <i>des quatre</i> = dintre cele patru). Articolul se acordă cu <i>${s.nume}</i>.`; };
-desen();
-const joc = () => { const Q = [];
-  S.forEach(s => { for (let n = 0; n < 3; n++) { const i = Math.floor(Math.random() * 4); let j = Math.floor(Math.random() * 4); if (j === i) j = (i + 1) % 4; const x = s.d[i], y = s.d[j];
-    const c = x[2] > y[2] ? 'plus' : 'moins';
-    Q.push({q: `${x[0]} (${x[2].toLocaleString('fr-FR')} ${s.u}) · ${y[0]} (${y[2].toLocaleString('fr-FR')} ${s.u})<br>${cap(x[0])} est ___ ${af(s, x)} ${que(y[0])}${y[0]}.`, o: ['plus', 'aussi', 'moins', 'le plus'], a: ['plus', 'aussi', 'moins'].indexOf(c), fix: 1, e: `<i>${FR.esc(comp(s, x, y))}</i>`, dupa: comp(s, x, y)}); } });
-  Q.push({q: "Le Nil est ___ du globe.", o: ["le fleuve le plus long", "le fleuve plus long", "le plus fleuve long"], a: 0, e: "Substantiv + articol + plus + adjectiv.", dupa: "Le Nil est le fleuve le plus long du globe."});
-  Q.push({q: "L'Everest est ___ du monde.", o: ["le sommet le plus haut", "le sommet très haut", "plus haut sommet"], a: 0, e: "Superlativ relativ: le … le plus haut du monde.", dupa: "L'Everest est le sommet le plus haut du monde."});
-  Q.push({q: "Un film interminable = un film…", o: ["très long", "très court", "le plus long"], a: 0, e: "Superlativ absolut: très long.", dupa: "un film très long"});
-  Q.push({q: "Un café brûlant = un café…", o: ["très chaud", "très froid", "très bon"], a: 0, e: "Brûlant = foarte fierbinte.", dupa: "un café très chaud"});
-  FR.provocare(lab.querySelector('.joc'), Q, {n: 10}); };
-FR.moduri(lab, {joc});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: podiumul cifrelor</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="tableau"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Superlativul, Absolut" data-min="7">
 <h2 id="superlatif">Le superlatif avec un nom</h2>
 <p>Când adjectivul stă <strong>după</strong> substantiv (cum stau cele mai multe), articolul apare de două ori:</p>
 <ul>
@@ -227,10 +236,9 @@ FR.moduri(lab, {joc});
 </div>
 <p>Adjectivele scurte care stau <strong>înainte</strong> (<em>grand, petit, beau, bon</em>) fac superlativul înaintea substantivului: <em>la plus grande ville</em>, <em>le plus petit continent</em>.</p>
 <p><strong>bon</strong> are forme speciale: <em>bon → meilleur (que) → <strong>le meilleur</strong> (de)</em>: <em>C'est <strong>le meilleur</strong> film de l'année.</em> <em>Elle est <strong>la meilleure</strong> élève de la classe.</em></p>
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul dă ca exemplu: <em>Tokyo est la ville la plus peuplée du monde.</em> Pentru exercițiu, această variantă e cea așteptată.</p></div><div><h3>Ce se știe azi</h3><p>După raportul ONU <em>World Urbanization Prospects 2025</em> (noiembrie 2025), care a schimbat felul în care se măsoară orașele, cea mai populată aglomerare urbană a lumii este acum <strong>Jakarta</strong> (aproximativ 42 de milioane de locuitori), urmată de Dhaka; <strong>Tokyo</strong> a coborât pe locul trei.</p></div></div>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul dă ca exemplu: <em>Tokyo est la ville la plus peuplée du monde.</em> Pentru exercițiu, această variantă e cea așteptată.</p></div><details class="pliat"><summary><b>Ce se știe azi</b><small>ce e nou sau diferit față de manual</small></summary><p>După raportul ONU <em>World Urbanization Prospects 2025</em> (noiembrie 2025), care a schimbat felul în care se măsoară orașele, cea mai populată aglomerare urbană a lumii este acum <strong>Jakarta</strong> (aproximativ 42 de milioane de locuitori), urmată de Dhaka; <strong>Tokyo</strong> a coborât pe locul trei.</p></details></div>
 
-<div class="box sci"><h3>Nilul sau Amazonul?</h3><p>Majoritatea enciclopediilor dau <strong>Nilul</strong> (circa 6 650 km) drept cel mai lung fluviu, dar unii geografi susțin că <strong>Amazonul</strong> e mai lung, după cum se alege izvorul. Pentru test, <em>Le Nil est le fleuve le plus long du globe</em> e răspunsul din manual.</p></div>
-
+<details class="pliat"><summary><b>Pentru curioși: Nilul sau Amazonul?</b></summary><p>Majoritatea enciclopediilor dau <strong>Nilul</strong> (circa 6 650 km) drept cel mai lung fluviu, dar unii geografi susțin că <strong>Amazonul</strong> e mai lung, după cum se alege izvorul. Pentru test, <em>Le Nil est le fleuve le plus long du globe</em> e răspunsul din manual.</p></details>
 <div class="mini" data-at="superlatif"></div>
 
 
@@ -284,6 +292,9 @@ FR.moduri(lab, {joc});
 <div class="mini" data-at="absolu"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Pozitiv</strong>: joli · <strong>comparativ</strong>: plus / aussi / moins joli <strong>que</strong>.</li>
@@ -325,17 +336,18 @@ FR.moduri(lab, {joc});
 <li><a href="https://www.un.org/sustainabledevelopment/blog/2025/11/press-release-wup2025/">Cities are home to 45 per cent of the global population</a> (ONU, noiembrie 2025): Jakarta, cel mai mare oraș; Tokyo pe locul trei.</li>
 <li><a href="https://wikiwand.com/en/articles/Rivers_in_Europe">List of rivers of Europe</a> (Wikipedia): Dunărea circa 2 850 km, Ronul circa 810 km; valorile diferă puțin de la o sursă la alta.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>le superlatif</dt><dd>superlativul</dd>
 <dt>du monde</dt><dd>din lume</dd>
 <dt>peuplé</dt><dd>populat</dd>
 <dt>un sommet</dt><dd>un vârf de munte</dd>
 <dt>extrêmement</dt><dd>extrem de</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Mise en route · Recapitulare</p>
 <h1>Poți să te prezinți, să-ți descrii casa și să conjugi verbele de bază?</h1>
 <p>Recapitulare pentru <em>Mise en route</em>, după rubrica <em>Je vérifie mes savoir-faire</em>: <strong>vocabular</strong>, <strong>comunicare</strong> și <strong>gramatică</strong> (posesive, demonstrative, verbe din toate grupele).</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 16 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎒</text><text x="290" y="150" font-size="90" text-anchor="middle">✅</text><text x="110" y="300" font-size="90" text-anchor="middle">📝</text><text x="290" y="300" font-size="90" text-anchor="middle">🇫🇷</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#tableau">Tabelul</a><a href="#controle">Verifică-te</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#tableau">Tabelul</a><a href="#controle">Verifică-te</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum spui „Aceste mașini”?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f0z">
+<h3>Laborator: recapitulare</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f0z'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["j'ai 13 ans", "am 13 ani", ""], ["mon amie", "prietena mea", ""], ["cet arbre", "acest copac", ""], ["ces voitures", "aceste mașini", ""], ["j'ai mal aux dents", "mă dor dinții", ""], ["il pleut", "plouă", ""], ["nous allons", "mergem", ""], ["vous faites", "faceți", ""], ["je viens", "vin", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Ce înseamnă „j'ai 13 ans”?", "o": ["am 13 ani", "acest copac", "mă dor dinții", "mergem"], "a": 0, "e": "j'ai 13 ans = am 13 ani.", "spune": "j'ai 13 ans"}, {"q": "Ce înseamnă „mon amie”?", "o": ["prietena mea", "mă dor dinții", "mergem", "vin"], "a": 0, "e": "mon amie = prietena mea.", "spune": "mon amie"}, {"q": "Ce înseamnă „cet arbre”?", "o": ["acest copac", "mergem", "vin", "prietena mea"], "a": 0, "e": "cet arbre = acest copac.", "spune": "cet arbre"}, {"q": "Ce înseamnă „ces voitures”?", "o": ["aceste mașini", "vin", "prietena mea", "mă dor dinții"], "a": 0, "e": "ces voitures = aceste mașini.", "spune": "ces voitures"}, {"q": "Ce înseamnă „j'ai mal aux dents”?", "o": ["mă dor dinții", "prietena mea", "aceste mașini", "mergem"], "a": 0, "e": "j'ai mal aux dents = mă dor dinții.", "spune": "j'ai mal aux dents"}, {"q": "Ce înseamnă „il pleut”?", "o": ["plouă", "aceste mașini", "mergem", "vin"], "a": 0, "e": "il pleut = plouă.", "spune": "il pleut"}, {"q": "Ce înseamnă „nous allons”?", "o": ["mergem", "plouă", "vin", "prietena mea"], "a": 0, "e": "nous allons = mergem.", "spune": "nous allons"}, {"q": "Ce înseamnă „vous faites”?", "o": ["faceți", "vin", "prietena mea", "aceste mașini"], "a": 0, "e": "vous faites = faceți.", "spune": "vous faites"}, {"q": "Ce înseamnă „je viens”?", "o": ["vin", "prietena mea", "aceste mașini", "plouă"], "a": 0, "e": "je viens = vin.", "spune": "je viens"}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Tabelul, Verifică-te" data-min="5">
 <h2 id="tableau">Le tableau</h2>
 <table>
 <thead>
@@ -109,31 +142,7 @@
 </tr>
 </tbody>
 </table>
-<div class="lab" id="lab-f0z">
-<h3>Laborator: recapitulare</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f0z'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["j'ai 13 ans", "am 13 ani", ""], ["mon amie", "prietena mea", ""], ["cet arbre", "acest copac", ""], ["ces voitures", "aceste mașini", ""], ["j'ai mal aux dents", "mă dor dinții", ""], ["il pleut", "plouă", ""], ["nous allons", "mergem", ""], ["vous faites", "faceți", ""], ["je viens", "vin", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Ce înseamnă „j'ai 13 ans”?", "o": ["am 13 ani", "acest copac", "mă dor dinții", "mergem"], "a": 0, "e": "j'ai 13 ans = am 13 ani.", "spune": "j'ai 13 ans"}, {"q": "Ce înseamnă „mon amie”?", "o": ["prietena mea", "mă dor dinții", "mergem", "vin"], "a": 0, "e": "mon amie = prietena mea.", "spune": "mon amie"}, {"q": "Ce înseamnă „cet arbre”?", "o": ["acest copac", "mergem", "vin", "prietena mea"], "a": 0, "e": "cet arbre = acest copac.", "spune": "cet arbre"}, {"q": "Ce înseamnă „ces voitures”?", "o": ["aceste mașini", "vin", "prietena mea", "mă dor dinții"], "a": 0, "e": "ces voitures = aceste mașini.", "spune": "ces voitures"}, {"q": "Ce înseamnă „j'ai mal aux dents”?", "o": ["mă dor dinții", "prietena mea", "aceste mașini", "mergem"], "a": 0, "e": "j'ai mal aux dents = mă dor dinții.", "spune": "j'ai mal aux dents"}, {"q": "Ce înseamnă „il pleut”?", "o": ["plouă", "aceste mașini", "mergem", "vin"], "a": 0, "e": "il pleut = plouă.", "spune": "il pleut"}, {"q": "Ce înseamnă „nous allons”?", "o": ["mergem", "plouă", "vin", "prietena mea"], "a": 0, "e": "nous allons = mergem.", "spune": "nous allons"}, {"q": "Ce înseamnă „vous faites”?", "o": ["faceți", "vin", "prietena mea", "aceste mașini"], "a": 0, "e": "vous faites = faceți.", "spune": "vous faites"}, {"q": "Ce înseamnă „je viens”?", "o": ["vin", "prietena mea", "aceste mașini", "plouă"], "a": 0, "e": "je viens = vin.", "spune": "je viens"}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: recapitulare</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="tableau"></div>
 
@@ -147,6 +156,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="controle"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>J'ai 13 ans</strong>, <strong>Je m'appelle…</strong></li>
@@ -184,10 +196,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je vérifie mes savoir-faire. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>se présenter</dt><dd>a se prezenta</dd>
 <dt>un adjectif possessif</dt><dd>un adjectiv posesiv</dd>
@@ -195,7 +208,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>le présent</dt><dd>prezentul</dd>
 <dt>un groupe</dt><dd>o grupă</dd>
 <dt>la météo</dt><dd>meteo</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

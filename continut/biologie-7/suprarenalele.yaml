@@ -27,6 +27,7 @@ ghiceste:
   variante: "a) doar nervii, care se opresc imediat · b) nervii au dat alarma, iar un hormon din sânge, adrenalina, a ținut corpul în alertă · c) insulina, care îți dă energie"
   raspuns: |
     **b)** Sistemul nervos dă alarma în fracțiuni de secundă și comandă **glandelor suprarenale** să elibereze **adrenalină** în sânge. Hormonul ajunge la inimă, plămâni și mușchi și îi ține „în alertă” până se descompune. De aceea emoția nu dispare imediat.
+laborator_start: "alarma"
 sectiuni:
 - id: suprarenale
   titlu: "Două glande deasupra rinichilor"

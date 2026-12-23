@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Chimie · Unitatea 4 · Lecția 4 din 8</p>
 <h1>Ce faci când nimeni nu vrea să-ți dea electroni?</h1>
 <p>Doi atomi de clor vor amândoi un electron în plus. Niciunul nu cedează, așa că <strong>împart</strong>: pun electroni în comun și formează o <strong>moleculă</strong>. Afli cum se formează H₂, Cl₂, HCl, H₂O, NH₃, CH₄ și ce proprietăți au compușii moleculari.</p>
-<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 28 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Modelul compact al unei molecule de apă: o bilă roșie mare de oxigen și două bile albe de hidrogen">
 <circle cx="200" cy="205" r="80" fill="#e63946" stroke="#fff" stroke-width="3"/>
@@ -38,11 +38,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#comun">În comun</a><a href="#exemple">Exemple</a><a href="#modele">Modele</a><a href="#proprietati">Proprietăți</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#comun">În comun</a><a href="#exemple">Exemple</a><a href="#modele">Modele</a><a href="#proprietati">Proprietăți</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="8">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Gazul clor e format din atomi de clor legați câte doi. Fiecare atom de clor are 7 electroni pe ultimul strat. Cum ajung amândoi la octet?</p>
 <div class="ghici" data-ok="b">
@@ -53,104 +54,8 @@
 </details>
 </div>
 
-<h2 id="comun">Electroni puși în comun</h2>
-<p>Clorul își poate completa octetul în <strong>două feluri</strong>:</p>
-<div class="cards"><div><b>Acceptă un electron</b>de la un atom de metal (de exemplu sodiul) → ion Cl⁻ → compus ionic (NaCl).</div><div><b>Pune în comun un electron</b>cu alt atom de nemetal → moleculă (Cl₂, HCl).</div></div>
-<p><strong>Atomii nemetalelor pun în comun unul sau mai mulți electroni de pe ultimul strat, formând molecule.</strong></p>
-<p><strong>Molecula</strong> este cea mai mică particulă dintr-o substanță care poate exista în stare liberă și care, în aceleași condiții, prezintă proprietățile substanței respective.</p>
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Molecula = cea mai mică particulă care <strong>prezintă proprietățile substanței</strong>. Învață definiția așa, pentru test.</p></div><div><h3>Ce știe știința azi</h3><p>Asta e adevărat pentru <strong>proprietățile chimice</strong> (cu ce reacționează substanța). Proprietăți ca <strong>punctul de fierbere, culoarea sau starea de agregare</strong> nu le are o moleculă singură: ele apar doar când sunt foarte multe molecule împreună. O singură moleculă de apă nu e nici lichidă, nici „udă”.</p></div></div>
-
-<div class="mini" data-at="comun"></div>
-
-
-<h2 id="exemple">De la H₂ la CH₄</h2>
-<p><strong>Molecula de hidrogen</strong>, cea mai mică moleculă: doi atomi de hidrogen pun în comun electronii lor. Fiecare ajunge la <strong>dublet</strong>, ca heliul. <strong>H· + ·H → H:H</strong>, scris <strong>H–H</strong>.</p>
-<p><strong>Perechea de electroni pusă în comun se reprezintă printr-o liniuță</strong> între simbolurile celor doi atomi.</p>
-<div class="lab pasi" id="anim-hcl">
-<h3>Animație: hidrogenul și clorul pun în comun o pereche de electroni</h3>
-<svg viewBox="0 0 400 250" role="img" aria-label="Atomul de hidrogen cu un electron și atomul de clor cu șapte; se apropie, electronii lor singuri formează o pereche comună; hidrogenul ajunge la dublet, clorul la octet; molecula se scrie H–Cl">
-<g id="hcl-desen" font-family="Georgia,serif"></g>
-</svg>
-<p class="src" style="margin-bottom:0">Scrierea cu puncte: doar electronii de pe ultimul strat. Desen făcut pentru această pagină.</p>
-</div>
-<script src="../pasi.js"></script>
-<script>
-{
-const root = document.getElementById('hcl-desen'), u = Pasi.unelte(root);
-const gh = u.el('g', {'data-p': 'h'}), gc = u.el('g', {'data-p': 'c'}), uh = Pasi.unelte(gh), uc = Pasi.unelte(gc);
-// dublet în jurul lui H, octet în jurul lui Cl (apar la pasul 3)
-uh.el('circle', {cx: 110, cy: 110, r: 46, fill: 'none', stroke: 'var(--acc)', 'stroke-width': 2.5, 'stroke-dasharray': '5 5', 'data-p': 'dub'});
-uc.el('circle', {cx: 290, cy: 110, r: 54, fill: 'none', stroke: 'var(--acc2)', 'stroke-width': 2.5, 'stroke-dasharray': '5 5', 'data-p': 'oct'});
-uh.el('text', {x: 110, y: 125, 'text-anchor': 'middle', 'font-size': 42, 'font-weight': 700, fill: 'currentColor'}, 'H');
-uc.el('text', {x: 290, y: 125, 'text-anchor': 'middle', 'font-size': 42, 'font-weight': 700, fill: 'currentColor'}, 'Cl');
-uh.puncte({x: 110, y: 110, n: 1, p: 'h', dist: 30});
-uc.puncte({x: 290, y: 110, n: 7, p: 'cl', dist: 34, start: 3});
-u.el('line', {x1: 182, y1: 110, x2: 226, y2: 110, stroke: 'currentColor', 'stroke-width': 4, 'data-p': 'leg'});
-u.el('text', {x: 200, y: 200, 'text-anchor': 'middle', 'font-size': 15, fill: 'currentColor', 'data-p': 'nd'}, 'H: 2 electroni (dublet) · Cl: 8 electroni (octet)');
-u.el('text', {x: 200, y: 232, 'text-anchor': 'middle', 'font-size': 18, 'font-weight': 700, fill: 'var(--good)', 'data-p': 'f'}, 'H· + ·Cl → H:Cl = H–Cl');
-Pasi.porneste(document.getElementById('anim-hcl'), {
-  start: {dub: {o: 0}, oct: {o: 0}, leg: {o: 0}, nd: {o: 0}, f: {o: 0}},
-  pasi: [
-    { titlu: 'Doi atomi de nemetal', text: 'Hidrogenul are <b>1 electron</b>, clorul are <b>7</b> pe ultimul strat. Niciunul nu vrea să cedeze: amândoi vor să primească.' },
-    { titlu: 'Se apropie', text: 'Atomii se apropie, iar electronii lor singuri se întâlnesc între ei.', fa: {h: {x: 52}, c: {x: -42}, 'cl-d3': {y: 0}} },
-    { titlu: 'Perechea comună', text: 'Cei doi electroni formează o <b>pereche pusă în comun</b>, care aparține ambilor atomi. Hidrogenul are acum 2 electroni (<b>dublet</b>, ca heliul), clorul 8 (<b>octet</b>, ca argonul).', fa: {dub: {o: 1}, oct: {o: 1}, nd: {o: 1}} },
-    { titlu: 'Liniuța', text: 'Perechea comună se desenează ca o <b>liniuță</b>: H–Cl. Așa se formează molecula de acid clorhidric (gazul clorură de hidrogen).', fa: {dub: {o: 0}, oct: {o: 0}, 'h-d0': {o: 0}, 'cl-d3': {o: 0}, leg: {o: 1}, f: {o: 1}} }
-  ]
-});
-}
-</script>
-
-<table>
-<thead>
-<tr>
-<th>Moleculă</th>
-<th>Cum se formează</th>
-<th>Scris cu liniuțe</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>H₂, hidrogen</td>
-<td>fiecare H pune în comun 1 e⁻</td>
-<td>H–H</td>
-</tr>
-<tr>
-<td>Cl₂, clor</td>
-<td>fiecare Cl pune în comun 1 e⁻</td>
-<td>Cl–Cl</td>
-</tr>
-<tr>
-<td>HCl, acid clorhidric</td>
-<td>H și Cl pun în comun câte 1 e⁻</td>
-<td>H–Cl</td>
-</tr>
-<tr>
-<td>H₂O, apă</td>
-<td>O pune în comun 2 e⁻, câte unul cu fiecare H</td>
-<td>H–O–H</td>
-</tr>
-<tr>
-<td>NH₃, amoniac</td>
-<td>N pune în comun 3 e⁻, câte unul cu fiecare H</td>
-<td>3 liniuțe N–H</td>
-</tr>
-<tr>
-<td>CH₄, metan</td>
-<td>C pune în comun 4 e⁻, câte unul cu fiecare H</td>
-<td>4 liniuțe C–H</td>
-</tr>
-</tbody>
-</table>
-<p>În toate, atomul de hidrogen ajunge la <strong>dublet</strong>, iar ceilalți la <strong>octet</strong>.</p>
-<div class="cards"><div><b>Molecule diatomice</b>formate din 2 atomi: H₂, Cl₂, O₂, N₂, HCl.</div><div><b>Molecule poliatomice</b>formate din mai mulți atomi: H₂O (3), NH₃ (4), CH₄ (5), H₂O₂ (4, apa oxigenată).</div></div>
-<p>Moleculele pot fi formate din atomi ai <strong>aceluiași element</strong> (H₂, Cl₂) sau din atomi ai <strong>unor elemente diferite</strong> (HCl, H₂O).</p>
-<div class="lab sortare" id="sort-moleculele-1" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;Din câți atomi e formată?&quot;, &quot;cutii&quot;: [&quot;diatomică (2 atomi)&quot;, &quot;poliatomică (mai mulți atomi)&quot;], &quot;carti&quot;: [[&quot;H₂&quot;, 0, &quot;2 atomi de hidrogen.&quot;], [&quot;Cl₂&quot;, 0, &quot;2 atomi de clor.&quot;], [&quot;O₂&quot;, 0, &quot;2 atomi de oxigen.&quot;], [&quot;N₂&quot;, 0, &quot;2 atomi de azot.&quot;], [&quot;HCl&quot;, 0, &quot;1 H + 1 Cl = 2 atomi.&quot;], [&quot;H₂O&quot;, 1, &quot;2 H + 1 O = 3 atomi.&quot;], [&quot;NH₃&quot;, 1, &quot;1 N + 3 H = 4 atomi.&quot;], [&quot;CH₄&quot;, 1, &quot;1 C + 4 H = 5 atomi.&quot;], [&quot;H₂O₂&quot;, 1, &quot;2 H + 2 O = 4 atomi (apa oxigenată).&quot;]]}, {&quot;titlu&quot;: &quot;Din ce fel de atomi?&quot;, &quot;cutii&quot;: [&quot;atomi ai aceluiași element&quot;, &quot;atomi ai unor elemente diferite&quot;], &quot;carti&quot;: [[&quot;H₂&quot;, 0, &quot;Doar hidrogen.&quot;], [&quot;Cl₂&quot;, 0, &quot;Doar clor.&quot;], [&quot;O₂&quot;, 0, &quot;Doar oxigen.&quot;], [&quot;N₂&quot;, 0, &quot;Doar azot.&quot;], [&quot;HCl&quot;, 1, &quot;Hidrogen și clor.&quot;], [&quot;H₂O&quot;, 1, &quot;Hidrogen și oxigen.&quot;], [&quot;NH₃&quot;, 1, &quot;Azot și hidrogen.&quot;], [&quot;CH₄&quot;, 1, &quot;Carbon și hidrogen.&quot;]]}], &quot;runda&quot;: null}">
-<h3>Laborator: Cum arată molecula?</h3>
-<div class="s-fisa"><p class="s-q">Din câți atomi e formată?</p><div class="cards"><div><b>diatomică (2 atomi)</b><span data-e="2 atomi de hidrogen.">H₂</span><br><span data-e="2 atomi de clor.">Cl₂</span><br><span data-e="2 atomi de oxigen.">O₂</span><br><span data-e="2 atomi de azot.">N₂</span><br><span data-e="1 H + 1 Cl = 2 atomi.">HCl</span></div><div><b>poliatomică (mai mulți atomi)</b><span data-e="2 H + 1 O = 3 atomi.">H₂O</span><br><span data-e="1 N + 3 H = 4 atomi.">NH₃</span><br><span data-e="1 C + 4 H = 5 atomi.">CH₄</span><br><span data-e="2 H + 2 O = 4 atomi (apa oxigenată).">H₂O₂</span></div></div><p class="s-q">Din ce fel de atomi?</p><div class="cards"><div><b>atomi ai aceluiași element</b><span data-e="Doar hidrogen.">H₂</span><br><span data-e="Doar clor.">Cl₂</span><br><span data-e="Doar oxigen.">O₂</span><br><span data-e="Doar azot.">N₂</span></div><div><b>atomi ai unor elemente diferite</b><span data-e="Hidrogen și clor.">HCl</span><br><span data-e="Hidrogen și oxigen.">H₂O</span><br><span data-e="Azot și hidrogen.">NH₃</span><br><span data-e="Carbon și hidrogen.">CH₄</span></div></div></div>
-</div>
-
-<div class="box sci"><h3>Numele lui HCl</h3><p>Manualul numește molecula HCl „acid clorhidric” și așa scrii la test. Chimiștii fac o diferență: <strong>gazul</strong> HCl se numește <strong>clorură de hidrogen</strong>, iar <strong>acidul clorhidric</strong> este soluția lui în apă (cea din sticlele de laborator).</p></div>
-
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-molecule">
 <h3>Laborator: atomii pun electroni în comun</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: formează molecula</button></div>
@@ -234,6 +139,112 @@ show();
 }
 </script>
 
+
+
+<h2 id="comun">Electroni puși în comun</h2>
+<p>Clorul își poate completa octetul în <strong>două feluri</strong>:</p>
+<div class="cards"><div><b>Acceptă un electron</b>de la un atom de metal (de exemplu sodiul) → ion Cl⁻ → compus ionic (NaCl).</div><div><b>Pune în comun un electron</b>cu alt atom de nemetal → moleculă (Cl₂, HCl).</div></div>
+<p><strong>Atomii nemetalelor pun în comun unul sau mai mulți electroni de pe ultimul strat, formând molecule.</strong></p>
+<p><strong>Molecula</strong> este cea mai mică particulă dintr-o substanță care poate exista în stare liberă și care, în aceleași condiții, prezintă proprietățile substanței respective.</p>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Molecula = cea mai mică particulă care <strong>prezintă proprietățile substanței</strong>. Învață definiția așa, pentru test.</p></div><details class="pliat"><summary><b>Ce știe știința azi</b><small>ce e nou sau diferit față de manual</small></summary><p>Asta e adevărat pentru <strong>proprietățile chimice</strong> (cu ce reacționează substanța). Proprietăți ca <strong>punctul de fierbere, culoarea sau starea de agregare</strong> nu le are o moleculă singură: ele apar doar când sunt foarte multe molecule împreună. O singură moleculă de apă nu e nici lichidă, nici „udă”.</p></details></div>
+
+<div class="mini" data-at="comun"></div>
+
+
+<h2 id="exemple">De la H₂ la CH₄</h2>
+<p><strong>Molecula de hidrogen</strong>, cea mai mică moleculă: doi atomi de hidrogen pun în comun electronii lor. Fiecare ajunge la <strong>dublet</strong>, ca heliul. <strong>H· + ·H → H:H</strong>, scris <strong>H–H</strong>.</p>
+<p><strong>Perechea de electroni pusă în comun se reprezintă printr-o liniuță</strong> între simbolurile celor doi atomi.</p>
+
+<div class="lab pasi" id="anim-hcl">
+<h3>Animație: hidrogenul și clorul pun în comun o pereche de electroni</h3>
+<svg viewBox="0 0 400 250" role="img" aria-label="Atomul de hidrogen cu un electron și atomul de clor cu șapte; se apropie, electronii lor singuri formează o pereche comună; hidrogenul ajunge la dublet, clorul la octet; molecula se scrie H–Cl">
+<g id="hcl-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Scrierea cu puncte: doar electronii de pe ultimul strat. Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const root = document.getElementById('hcl-desen'), u = Pasi.unelte(root);
+const gh = u.el('g', {'data-p': 'h'}), gc = u.el('g', {'data-p': 'c'}), uh = Pasi.unelte(gh), uc = Pasi.unelte(gc);
+// dublet în jurul lui H, octet în jurul lui Cl (apar la pasul 3)
+uh.el('circle', {cx: 110, cy: 110, r: 46, fill: 'none', stroke: 'var(--acc)', 'stroke-width': 2.5, 'stroke-dasharray': '5 5', 'data-p': 'dub'});
+uc.el('circle', {cx: 290, cy: 110, r: 54, fill: 'none', stroke: 'var(--acc2)', 'stroke-width': 2.5, 'stroke-dasharray': '5 5', 'data-p': 'oct'});
+uh.el('text', {x: 110, y: 125, 'text-anchor': 'middle', 'font-size': 42, 'font-weight': 700, fill: 'currentColor'}, 'H');
+uc.el('text', {x: 290, y: 125, 'text-anchor': 'middle', 'font-size': 42, 'font-weight': 700, fill: 'currentColor'}, 'Cl');
+uh.puncte({x: 110, y: 110, n: 1, p: 'h', dist: 30});
+uc.puncte({x: 290, y: 110, n: 7, p: 'cl', dist: 34, start: 3});
+u.el('line', {x1: 182, y1: 110, x2: 226, y2: 110, stroke: 'currentColor', 'stroke-width': 4, 'data-p': 'leg'});
+u.el('text', {x: 200, y: 200, 'text-anchor': 'middle', 'font-size': 15, fill: 'currentColor', 'data-p': 'nd'}, 'H: 2 electroni (dublet) · Cl: 8 electroni (octet)');
+u.el('text', {x: 200, y: 232, 'text-anchor': 'middle', 'font-size': 18, 'font-weight': 700, fill: 'var(--good)', 'data-p': 'f'}, 'H· + ·Cl → H:Cl = H–Cl');
+Pasi.porneste(document.getElementById('anim-hcl'), {
+  start: {dub: {o: 0}, oct: {o: 0}, leg: {o: 0}, nd: {o: 0}, f: {o: 0}},
+  pasi: [
+    { titlu: 'Doi atomi de nemetal', text: 'Hidrogenul are <b>1 electron</b>, clorul are <b>7</b> pe ultimul strat. Niciunul nu vrea să cedeze: amândoi vor să primească.' },
+    { titlu: 'Se apropie', text: 'Atomii se apropie, iar electronii lor singuri se întâlnesc între ei.', fa: {h: {x: 52}, c: {x: -42}, 'cl-d3': {y: 0}} },
+    { titlu: 'Perechea comună', text: 'Cei doi electroni formează o <b>pereche pusă în comun</b>, care aparține ambilor atomi. Hidrogenul are acum 2 electroni (<b>dublet</b>, ca heliul), clorul 8 (<b>octet</b>, ca argonul).', fa: {dub: {o: 1}, oct: {o: 1}, nd: {o: 1}} },
+    { titlu: 'Liniuța', text: 'Perechea comună se desenează ca o <b>liniuță</b>: H–Cl. Așa se formează molecula de acid clorhidric (gazul clorură de hidrogen).', fa: {dub: {o: 0}, oct: {o: 0}, 'h-d0': {o: 0}, 'cl-d3': {o: 0}, leg: {o: 1}, f: {o: 1}} }
+  ]
+});
+}
+</script>
+
+<table>
+<thead>
+<tr>
+<th>Moleculă</th>
+<th>Cum se formează</th>
+<th>Scris cu liniuțe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>H₂, hidrogen</td>
+<td>fiecare H pune în comun 1 e⁻</td>
+<td>H–H</td>
+</tr>
+<tr>
+<td>Cl₂, clor</td>
+<td>fiecare Cl pune în comun 1 e⁻</td>
+<td>Cl–Cl</td>
+</tr>
+<tr>
+<td>HCl, acid clorhidric</td>
+<td>H și Cl pun în comun câte 1 e⁻</td>
+<td>H–Cl</td>
+</tr>
+<tr>
+<td>H₂O, apă</td>
+<td>O pune în comun 2 e⁻, câte unul cu fiecare H</td>
+<td>H–O–H</td>
+</tr>
+<tr>
+<td>NH₃, amoniac</td>
+<td>N pune în comun 3 e⁻, câte unul cu fiecare H</td>
+<td>3 liniuțe N–H</td>
+</tr>
+<tr>
+<td>CH₄, metan</td>
+<td>C pune în comun 4 e⁻, câte unul cu fiecare H</td>
+<td>4 liniuțe C–H</td>
+</tr>
+</tbody>
+</table>
+<p>În toate, atomul de hidrogen ajunge la <strong>dublet</strong>, iar ceilalți la <strong>octet</strong>.</p>
+<div class="cards"><div><b>Molecule diatomice</b>formate din 2 atomi: H₂, Cl₂, O₂, N₂, HCl.</div><div><b>Molecule poliatomice</b>formate din mai mulți atomi: H₂O (3), NH₃ (4), CH₄ (5), H₂O₂ (4, apa oxigenată).</div></div>
+<p>Moleculele pot fi formate din atomi ai <strong>aceluiași element</strong> (H₂, Cl₂) sau din atomi ai <strong>unor elemente diferite</strong> (HCl, H₂O).</p>
+
+</section>
+
+<section class="pas" data-titlu="Exemple (2), Modele" data-min="6">
+<h2 class="cont">De la H₂ la CH₄ <small>(continuare)</small></h2>
+<div class="lab sortare" id="sort-moleculele-3" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;Din câți atomi e formată?&quot;, &quot;cutii&quot;: [&quot;diatomică (2 atomi)&quot;, &quot;poliatomică (mai mulți atomi)&quot;], &quot;carti&quot;: [[&quot;H₂&quot;, 0, &quot;2 atomi de hidrogen.&quot;], [&quot;Cl₂&quot;, 0, &quot;2 atomi de clor.&quot;], [&quot;O₂&quot;, 0, &quot;2 atomi de oxigen.&quot;], [&quot;N₂&quot;, 0, &quot;2 atomi de azot.&quot;], [&quot;HCl&quot;, 0, &quot;1 H + 1 Cl = 2 atomi.&quot;], [&quot;H₂O&quot;, 1, &quot;2 H + 1 O = 3 atomi.&quot;], [&quot;NH₃&quot;, 1, &quot;1 N + 3 H = 4 atomi.&quot;], [&quot;CH₄&quot;, 1, &quot;1 C + 4 H = 5 atomi.&quot;], [&quot;H₂O₂&quot;, 1, &quot;2 H + 2 O = 4 atomi (apa oxigenată).&quot;]]}, {&quot;titlu&quot;: &quot;Din ce fel de atomi?&quot;, &quot;cutii&quot;: [&quot;atomi ai aceluiași element&quot;, &quot;atomi ai unor elemente diferite&quot;], &quot;carti&quot;: [[&quot;H₂&quot;, 0, &quot;Doar hidrogen.&quot;], [&quot;Cl₂&quot;, 0, &quot;Doar clor.&quot;], [&quot;O₂&quot;, 0, &quot;Doar oxigen.&quot;], [&quot;N₂&quot;, 0, &quot;Doar azot.&quot;], [&quot;HCl&quot;, 1, &quot;Hidrogen și clor.&quot;], [&quot;H₂O&quot;, 1, &quot;Hidrogen și oxigen.&quot;], [&quot;NH₃&quot;, 1, &quot;Azot și hidrogen.&quot;], [&quot;CH₄&quot;, 1, &quot;Carbon și hidrogen.&quot;]]}], &quot;runda&quot;: null}">
+<h3>Laborator: Cum arată molecula?</h3>
+<div class="s-fisa"><p class="s-q">Din câți atomi e formată?</p><div class="cards"><div><b>diatomică (2 atomi)</b><span data-e="2 atomi de hidrogen.">H₂</span><br><span data-e="2 atomi de clor.">Cl₂</span><br><span data-e="2 atomi de oxigen.">O₂</span><br><span data-e="2 atomi de azot.">N₂</span><br><span data-e="1 H + 1 Cl = 2 atomi.">HCl</span></div><div><b>poliatomică (mai mulți atomi)</b><span data-e="2 H + 1 O = 3 atomi.">H₂O</span><br><span data-e="1 N + 3 H = 4 atomi.">NH₃</span><br><span data-e="1 C + 4 H = 5 atomi.">CH₄</span><br><span data-e="2 H + 2 O = 4 atomi (apa oxigenată).">H₂O₂</span></div></div><p class="s-q">Din ce fel de atomi?</p><div class="cards"><div><b>atomi ai aceluiași element</b><span data-e="Doar hidrogen.">H₂</span><br><span data-e="Doar clor.">Cl₂</span><br><span data-e="Doar oxigen.">O₂</span><br><span data-e="Doar azot.">N₂</span></div><div><b>atomi ai unor elemente diferite</b><span data-e="Hidrogen și clor.">HCl</span><br><span data-e="Hidrogen și oxigen.">H₂O</span><br><span data-e="Azot și hidrogen.">NH₃</span><br><span data-e="Carbon și hidrogen.">CH₄</span></div></div></div>
+</div>
+
+<details class="pliat"><summary><b>Pentru curioși: numele lui HCl</b></summary><p>Manualul numește molecula HCl „acid clorhidric” și așa scrii la test. Chimiștii fac o diferență: <strong>gazul</strong> HCl se numește <strong>clorură de hidrogen</strong>, iar <strong>acidul clorhidric</strong> este soluția lui în apă (cea din sticlele de laborator).</p></details>
+<p class="lab-inapoi"><a href="#incearca">Laborator: atomii pun electroni în comun</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="exemple"></div>
 
@@ -418,8 +429,13 @@ scena3d(lab.querySelector('.scena3d'), {
 </script>
 
 
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>La test scrii formula cu liniuțe, așa cum cere manualul: <strong>H–O–H</strong>, <strong>H–Cl</strong>, patru liniuțe C–H la metan.</p></div><div><h3>Ce știe știința azi</h3><p>Molecula de apă e <strong>îndoită</strong> (unghi de circa 104,5°), amoniacul e o <strong>piramidă</strong>, iar metanul e un <strong>tetraedru</strong>, cu unghiuri de circa 109,5° între legături.</p></div></div>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>La test scrii formula cu liniuțe, așa cum cere manualul: <strong>H–O–H</strong>, <strong>H–Cl</strong>, patru liniuțe C–H la metan.</p></div><details class="pliat"><summary><b>Ce știe știința azi</b><small>ce e nou sau diferit față de manual</small></summary><p>Molecula de apă e <strong>îndoită</strong> (unghi de circa 104,5°), amoniacul e o <strong>piramidă</strong>, iar metanul e un <strong>tetraedru</strong>, cu unghiuri de circa 109,5° între legături.</p></details></div>
 
+
+</section>
+
+<section class="pas" data-titlu="Modele (2), Proprietăți" data-min="7">
+<h2 class="cont">Modele de molecule <small>(continuare)</small></h2>
 <div class="box rez"><h3>Exemplu rezolvat: metanul</h3><p><strong>Problema:</strong> Metanul (gazul de la aragaz) e format dintr-un atom de carbon și atomi de hidrogen. Câți atomi de hidrogen are molecula?</p><ol class="rez-pasi"><li>Carbonul (Z = 6): K 2, L 4 → <strong>4 electroni de valență</strong>; îi lipsesc 4 până la octet.</li><li>Fiecare atom de H pune în comun 1 electron, deci trebuie <strong>4 atomi de H</strong>, cu 4 perechi puse în comun.</li><li>Molecula e <strong>CH₄</strong>: carbonul are octet, iar fiecare H are dublet.</li></ol></div>
 
 <div class="box randul" data-ok="3" data-tip="num"><h3>Rândul tău: amoniacul</h3><p>Amoniacul e format dintr-un atom de azot (Z = 7) și atomi de hidrogen. Câți atomi de hidrogen are molecula?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">atomi</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Câți electroni are azotul pe ultimul strat? Câți îi lipsesc până la 8?</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>Azotul: K 2, L 5 → îi lipsesc 3 electroni până la octet. Fiecare H pune în comun unul, deci <strong>3 atomi de H</strong>: NH₃.</p><p><b>Răspuns: 3 atomi</b></p></details></div>
@@ -431,7 +447,7 @@ scena3d(lab.querySelector('.scena3d'), {
 <p>Spre deosebire de compușii ionici (care sunt solizi), <strong>substanțele formate din molecule se găsesc în toate cele trei stări de agregare</strong> la temperatura camerei:</p>
 <div class="cards"><div><b>Gaze</b>hidrogenul, oxigenul, azotul, clorul, acidul clorhidric (HCl), metanul, amoniacul.</div><div><b>Lichide</b>bromul, apa.</div><div><b>Solide</b>sulful, iodul.</div></div>
 
-<div class="lab sortare" id="sort-moleculele-2" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;&quot;, &quot;cutii&quot;: [&quot;gaz&quot;, &quot;lichid&quot;, &quot;solid&quot;], &quot;carti&quot;: [[&quot;hidrogenul&quot;, 0, &quot;H₂ e gaz.&quot;], [&quot;oxigenul&quot;, 0, &quot;O₂ e gaz.&quot;], [&quot;azotul&quot;, 0, &quot;N₂ e gaz; e cea mai mare parte a aerului.&quot;], [&quot;clorul&quot;, 0, &quot;Cl₂ e un gaz galben-verzui.&quot;], [&quot;acidul clorhidric (HCl)&quot;, 0, &quot;HCl pur e gaz.&quot;], [&quot;metanul&quot;, 0, &quot;CH₄ e gaz (gazul natural).&quot;], [&quot;amoniacul&quot;, 0, &quot;NH₃ e gaz.&quot;], [&quot;bromul&quot;, 1, &quot;Unul dintre puținele elemente lichide la temperatura camerei.&quot;], [&quot;apa&quot;, 1, &quot;H₂O e lichidă.&quot;], [&quot;sulful&quot;, 2, &quot;Solid galben.&quot;], [&quot;iodul&quot;, 2, &quot;Solid violet-închis.&quot;]]}], &quot;runda&quot;: null}">
+<div class="lab sortare" id="sort-moleculele-4" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;&quot;, &quot;cutii&quot;: [&quot;gaz&quot;, &quot;lichid&quot;, &quot;solid&quot;], &quot;carti&quot;: [[&quot;hidrogenul&quot;, 0, &quot;H₂ e gaz.&quot;], [&quot;oxigenul&quot;, 0, &quot;O₂ e gaz.&quot;], [&quot;azotul&quot;, 0, &quot;N₂ e gaz; e cea mai mare parte a aerului.&quot;], [&quot;clorul&quot;, 0, &quot;Cl₂ e un gaz galben-verzui.&quot;], [&quot;acidul clorhidric (HCl)&quot;, 0, &quot;HCl pur e gaz.&quot;], [&quot;metanul&quot;, 0, &quot;CH₄ e gaz (gazul natural).&quot;], [&quot;amoniacul&quot;, 0, &quot;NH₃ e gaz.&quot;], [&quot;bromul&quot;, 1, &quot;Unul dintre puținele elemente lichide la temperatura camerei.&quot;], [&quot;apa&quot;, 1, &quot;H₂O e lichidă.&quot;], [&quot;sulful&quot;, 2, &quot;Solid galben.&quot;], [&quot;iodul&quot;, 2, &quot;Solid violet-închis.&quot;]]}], &quot;runda&quot;: null}">
 <h3>Laborator: Gaz, lichid sau solid la temperatura camerei?</h3>
 <div class="s-fisa"><div class="cards"><div><b>gaz</b><span data-e="H₂ e gaz.">hidrogenul</span><br><span data-e="O₂ e gaz.">oxigenul</span><br><span data-e="N₂ e gaz; e cea mai mare parte a aerului.">azotul</span><br><span data-e="Cl₂ e un gaz galben-verzui.">clorul</span><br><span data-e="HCl pur e gaz.">acidul clorhidric (HCl)</span><br><span data-e="CH₄ e gaz (gazul natural).">metanul</span><br><span data-e="NH₃ e gaz.">amoniacul</span></div><div><b>lichid</b><span data-e="Unul dintre puținele elemente lichide la temperatura camerei.">bromul</span><br><span data-e="H₂O e lichidă.">apa</span></div><div><b>solid</b><span data-e="Solid galben.">sulful</span><br><span data-e="Solid violet-închis.">iodul</span></div></div></div>
 <p class="src" style="margin:8px 0 0">Compușii ionici sunt toți solizi; substanțele din molecule pot fi în oricare dintre cele trei stări.</p>
@@ -473,6 +489,9 @@ scena3d(lab.querySelector('.scena3d'), {
 <div class="mini" data-at="proprietati"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Atomii nemetalelor pun în comun electroni</strong> de pe ultimul strat și formează <strong>molecule</strong>. Perechea pusă în comun se notează cu o <strong>liniuță</strong> (H–H, Cl–Cl, H–Cl).</li>
@@ -521,17 +540,18 @@ scena3d(lab.querySelector('.scena3d'), {
 <li><a href="https://en.wikipedia.org/wiki/Van_der_Waals_radius">Van der Waals radius</a> și <a href="https://en.wikipedia.org/wiki/Bond_length">Bond length</a> (Wikipedia): mărimea atomilor și distanțele dintre ei, folosite în modelele 3D.</li>
 <li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>moleculă</dt><dd>cea mai mică particulă dintr-o substanță care poate exista liberă și are proprietățile substanței</dd>
 <dt>punere în comun de electroni</dt><dd>doi atomi folosesc împreună o pereche de electroni (liniuța din formulă)</dd>
 <dt>moleculă diatomică</dt><dd>moleculă formată din 2 atomi (H₂, Cl₂, HCl)</dd>
 <dt>moleculă poliatomică</dt><dd>moleculă formată din mai mulți atomi (H₂O, NH₃, CH₄)</dd>
 <dt>compus molecular</dt><dd>substanță formată din molecule</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de chimie.</p></div>
 </aside>
 </div></main>

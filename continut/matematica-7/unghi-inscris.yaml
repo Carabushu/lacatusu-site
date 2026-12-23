@@ -23,6 +23,7 @@ ghiceste:
     **b) Mereu 90°.** Unghiul BAC „vede” un semicerc, de 180°, iar un unghi înscris măsoară jumătate din arcul cuprins între laturi: 180° : 2 = 90°. În laborator poți muta A oriunde: unghiul rămâne drept.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "inscris"
 sectiuni:
 - id: definitie
   titlu: "Ce este un unghi înscris"

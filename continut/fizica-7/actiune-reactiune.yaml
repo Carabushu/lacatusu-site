@@ -21,6 +21,7 @@ ghiceste:
   variante: "a) Autoturismul, pentru că e mai mic · b) Camionul, pentru că e mai greu · c) Amândouă primesc forțe egale"
   raspuns: |
     **c)** În orice interacțiune, forțele sunt **egale în mărime** și au **sensuri opuse**. Doar că aceeași forță produce o **accelerație mai mare** la autoturism, pentru că masa lui e mai mică. De aceea efectele sunt diferite, deși forțele sunt egale.
+laborator_start: "perechi"
 sectiuni:
 - id: pereche
   titlu: "Forțele apar în pereche"

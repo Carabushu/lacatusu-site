@@ -21,6 +21,7 @@ ghiceste:
   variante: "a) Cele mai lente, de suprafață · b) Undele primare, P · c) Toate deodată"
   raspuns: |
     **b)** Undele **primare (P)** sunt cele mai rapide: de aici „primare”. Urmează undele secundare (S), apoi cele de suprafață. Diferența de timp dintre P și S îi spune seismologului cât de departe a fost cutremurul.
+laborator_start: "seismograf"
 sectiuni:
 - id: cutremurul
   titlu: "Cutremurul și undele lui"

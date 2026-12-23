@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 3 din 5</p>
 <h1>În ce direcție zboară ciocanul când atletul îi dă drumul?</h1>
 <p>Afli când o dreaptă este <strong>exterioară</strong>, <strong>secantă</strong> sau <strong>tangentă</strong> la un cerc, de ce tangenta este <strong>perpendiculară pe rază</strong> și de ce cele <strong>două tangente</strong> duse dintr-un punct exterior sunt <strong>egale</strong>.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 27 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un cerc și două tangente duse dintr-un punct exterior M, cu unghiurile drepte marcate în punctele de tangență">
 <circle cx="150" cy="190" r="100" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6"/>
@@ -40,11 +40,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#pozitii">Poziții</a><a href="#tangenta">Teorema 1</a><a href="#exterior">Teoremele 2 și 3</a><a href="#constructie">Construcția</a><a href="#unghi">Tangentă și coardă</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#pozitii">Poziții</a><a href="#tangenta">Teorema 1</a><a href="#exterior">Teoremele 2 și 3</a><a href="#constructie">Construcția</a><a href="#unghi">Tangentă și coardă</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>O dreaptă atinge un cerc într-un singur punct T. Ce unghi face ea cu raza OT?</p>
 <div class="ghici" data-ok="b">
@@ -55,18 +56,8 @@
 </details>
 </div>
 
-<h2 id="pozitii">Dreapta și cercul: trei poziții</h2>
-<p>O dreaptă și un cerc au <strong>cel mult două puncte comune</strong>. După numărul lor:</p>
-<div class="cards"><div><b>Dreaptă exterioară</b>niciun punct comun. Distanța de la centru la dreaptă este <strong>mai mare</strong> decât raza.</div><div><b>Dreaptă secantă</b>două puncte comune. Distanța de la centru este <strong>mai mică</strong> decât raza.</div><div><b>Dreaptă tangentă</b>un singur punct comun, numit <strong>punct de tangență</strong>. Distanța de la centru este <strong>egală</strong> cu raza.</div></div>
-<p>Ca să decizi poziția, compari <strong>distanța de la O la dreaptă</strong> cu <strong>raza</strong>, exact cum comparai OM cu raza pentru un punct.</p>
-<div class="mini" data-at="pozitii"></div>
-
-
-<h2 id="tangenta">Tangenta este perpendiculară pe rază</h2>
-<div class="box"><h3>Teorema 1</h3><p>Tangenta la un cerc este <strong>perpendiculară pe raza</strong> care conține punctul de tangență: dacă dreapta d atinge cercul în T, atunci <strong>d ⊥ OT</strong>.</p></div>
-<p><strong>De ce?</strong> Prin reducere la absurd. Dacă d nu ar fi perpendiculară pe OT, ducem OA ⊥ d (A ∈ d) și luăm B pe d, de cealaltă parte a lui A, cu AB = AT. Triunghiurile dreptunghice OAT și OAB sunt congruente (C.C.), deci OB = OT = r: B ar fi încă un punct comun al dreptei cu cercul. Dar d are un singur punct comun, contradicție.</p>
-<p><strong>Reciproca:</strong> perpendiculara în T pe raza OT este tangentă la cerc. Așa <strong>construiești</strong> tangenta într-un punct al cercului: desenezi raza și apoi perpendiculara pe ea.</p>
-<p>Vezi teorema în mișcare, la aruncarea ciocanului:</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-ciocan">
 <h3>Laborator: în ce direcție pleacă ciocanul?</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: nimerește steagul</button></div>
@@ -180,9 +171,27 @@ deseneaza(); out.innerHTML = text(); porneste();
 </script>
 
 
+
+<h2 id="pozitii">Dreapta și cercul: trei poziții</h2>
+<p>O dreaptă și un cerc au <strong>cel mult două puncte comune</strong>. După numărul lor:</p>
+<div class="cards"><div><b>Dreaptă exterioară</b>niciun punct comun. Distanța de la centru la dreaptă este <strong>mai mare</strong> decât raza.</div><div><b>Dreaptă secantă</b>două puncte comune. Distanța de la centru este <strong>mai mică</strong> decât raza.</div><div><b>Dreaptă tangentă</b>un singur punct comun, numit <strong>punct de tangență</strong>. Distanța de la centru este <strong>egală</strong> cu raza.</div></div>
+<p>Ca să decizi poziția, compari <strong>distanța de la O la dreaptă</strong> cu <strong>raza</strong>, exact cum comparai OM cu raza pentru un punct.</p>
+<div class="mini" data-at="pozitii"></div>
+
+
+<h2 id="tangenta">Tangenta este perpendiculară pe rază</h2>
+<div class="box"><h3>Teorema 1</h3><p>Tangenta la un cerc este <strong>perpendiculară pe raza</strong> care conține punctul de tangență: dacă dreapta d atinge cercul în T, atunci <strong>d ⊥ OT</strong>.</p></div>
+<p><strong>De ce?</strong> Prin reducere la absurd. Dacă d nu ar fi perpendiculară pe OT, ducem OA ⊥ d (A ∈ d) și luăm B pe d, de cealaltă parte a lui A, cu AB = AT. Triunghiurile dreptunghice OAT și OAB sunt congruente (C.C.), deci OB = OT = r: B ar fi încă un punct comun al dreptei cu cercul. Dar d are un singur punct comun, contradicție.</p>
+<p><strong>Reciproca:</strong> perpendiculara în T pe raza OT este tangentă la cerc. Așa <strong>construiești</strong> tangenta într-un punct al cercului: desenezi raza și apoi perpendiculara pe ea.</p>
+<p>Vezi teorema în mișcare, la aruncarea ciocanului:</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: în ce direcție pleacă ciocanul?</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="mini" data-at="tangenta"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Teoremele 2 și 3, Construcția" data-min="6">
 <h2 id="exterior">Două tangente dintr-un punct exterior</h2>
 <div class="cards"><div><b>Teorema 2</b>Printr-un punct M <strong>exterior</strong> cercului se pot duce <strong>exact două</strong> tangente la cerc.</div><div><b>Teorema 3</b>Segmentele tangente sunt <strong>congruente</strong>: <strong>MT₁ = MT₂</strong>.</div></div>
 <p><strong>De ce sunt egale?</strong> OT₁ ⊥ MT₁ și OT₂ ⊥ MT₂ (teorema 1). Triunghiurile dreptunghice OT₁M și OT₂M au ipotenuza OM comună și catetele OT₁ = OT₂ (raze), deci sunt congruente (I.C.). De aici MT₁ = MT₂.</p>
@@ -342,6 +351,9 @@ draw();
 <div class="mini" data-at="constructie"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Tangentă și coardă, Probleme" data-min="7">
 <h2 id="unghi">Unghiul dintre o tangentă și o coardă. Teorema lui Pitot</h2>
 <div class="box"><h3>Unghiul dintre tangentă și coardă</h3><p>Dacă AB este <strong>tangentă</strong> în A, iar AC este o <strong>coardă</strong>, atunci <strong>∢BAC = ◠AC : 2</strong>, unde ◠AC este arcul din interiorul unghiului. Și <strong>reciproc</strong>: dacă ∢BAC este jumătate din arcul AC din interiorul lui, atunci AB este tangentă.</p></div>
 <p>Așadar unghiul dintre tangentă și coardă se comportă exact ca un <strong>unghi înscris</strong>: jumătate din arcul „prins” între laturi. Reciproca e un mod comod de a arăta că o dreaptă este tangentă.</p>
@@ -368,6 +380,9 @@ draw();
 
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Față de un cerc, o dreaptă poate fi <strong>exterioară</strong> (0 puncte comune), <strong>secantă</strong> (2) sau <strong>tangentă</strong> (1, punctul de tangență).</li>
@@ -410,17 +425,18 @@ draw();
 <li><a href="https://en.wikipedia.org/wiki/Mihaela_Melinte">Mihaela Melinte</a> (Wikipedia): campioană mondială în 1999 la Sevilla (75,20 m), record mondial 76,07 m (13 mai 1999), depășit în iulie 2005.</li>
 <li><a href="https://worldathletics.org/news/news/melinte-sets-hammer-throw-world-record">Melinte sets hammer throw world record</a> (World Athletics, 1999).</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>tangentă</dt><dd>dreaptă care are un singur punct comun cu cercul</dd>
 <dt>punct de tangență</dt><dd>punctul comun al tangentei cu cercul</dd>
 <dt>secantă</dt><dd>dreaptă care taie cercul în două puncte</dd>
 <dt>dreaptă exterioară cercului</dt><dd>dreaptă fără puncte comune cu cercul</dd>
 <dt>mediatoare</dt><dd>dreapta perpendiculară pe un segment prin mijlocul lui</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

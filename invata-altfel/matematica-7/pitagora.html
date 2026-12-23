@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 7 · Lecția 3 din 5</p>
 <h1>Ce au în comun pătratele așezate pe laturile unui triunghi dreptunghic?</h1>
 <p>Afli cea mai cunoscută teoremă din geometrie, <strong>BC² = AB² + AC²</strong>, de ce este adevărată, cum calculezi cu ea diagonale, înălțimi și laturi și cum verifici cu <strong>reciproca</strong> dacă un triunghi este dreptunghic.</p>
-<div class="meta"><span>cam 40 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 26 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un triunghi dreptunghic cu câte un pătrat construit pe fiecare latură; aria pătratului mare este suma ariilor celor două mici">
 <path d="M150 170 H216 V236 H150Z" fill="rgba(255,255,255,.28)" stroke="#fff" stroke-width="3"/>
@@ -45,6 +45,7 @@
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>O scară de 5 m e sprijinită de un perete, cu piciorul la 3 m de perete. La ce înălțime atinge scara peretele?</p>
 <div class="ghici" data-ok="b">
@@ -54,6 +55,7 @@
 <p><strong>b) 4 m.</strong> Scara, peretele și solul formează un triunghi dreptunghic cu ipotenuza 5 și o catetă 3. Cealaltă: 5² − 3² = 16, deci √16 = 4 m. Asta e teorema lui Pitagora, pe care o înveți acum.</p>
 </details>
 </div>
+
 
 <h2 id="patrate">Pătratele de pe laturi</h2>
 <p>Un robot așază piese: roșii într-un pătrat 5 × 5, albastre într-un pătrat 4 × 4, galbene într-un 3 × 3. Cele trei pătrate delimitează un triunghi dreptunghic, iar aria celui roșu (25) este exact suma celorlalte două (16 + 9). Nu e o coincidență.</p>
@@ -127,6 +129,9 @@ Pasi.porneste(document.getElementById('anim-pit'), {
 <div class="mini" data-at="calcul"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Reciproca, Natura" data-min="7">
 <h2 id="reciproca">Reciproca și tripletele pitagoreice</h2>
 <div class="box"><h3>Reciproca teoremei lui Pitagora</h3><p>Dacă într-un triunghi <strong>suma pătratelor a două laturi este egală cu pătratul celei de a treia</strong>, atunci triunghiul este <strong>dreptunghic</strong> (unghiul drept este opus laturii celei mai mari).</p></div>
 <p>Trei numere naturale nenule (a, b, c) cu <strong>a² + b² = c²</strong> formează un <strong>triplet pitagoreic</strong>. Cele mai cunoscute: <strong>(3, 4, 5)</strong>, <strong>(5, 12, 13)</strong>, <strong>(8, 15, 17)</strong>, <strong>(7, 24, 25)</strong>, <strong>(20, 21, 29)</strong>. Dacă înmulțești un triplet cu același număr, obții alt triplet: (6, 8, 10), (9, 12, 15).</p>
@@ -252,6 +257,9 @@ draw();
 <div class="mini" data-at="natura"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Probleme" data-min="5">
 <h2 id="probleme">Probleme ca la test</h2>
 <div class="box rez"><h3>Exemplu rezolvat: dreptunghiul</h3><p>Un dreptunghi are diagonala de 41 cm și lungimea de 40 cm. Află lățimea, perimetrul și aria.</p><ol class="rez-pasi"><li>Diagonala împarte dreptunghiul în două triunghiuri dreptunghice: 40² + l² = 41².</li><li>l² = 1681 − 1600 = 81, deci <strong>lățimea l = 9 cm</strong>.</li><li>Perimetrul: 2 · (40 + 9) = <strong>98 cm</strong>; aria: 40 · 9 = <strong>360 cm²</strong>.</li></ol></div>
 
@@ -274,6 +282,9 @@ draw();
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Teorema lui Pitagora</strong>: în triunghi dreptunghic, <strong>BC² = AB² + AC²</strong> (ipotenuza la pătrat = suma pătratelor catetelor).</li>
@@ -317,10 +328,11 @@ draw();
 <li><a href="https://en.wikipedia.org/wiki/Fermat%27s_Last_Theorem">Fermat's Last Theorem</a> (Wikipedia): afirmația scrisă în jurul lui 1637, cazul n = 3 al lui Euler, demonstrația lui Andrew Wiles.</li>
 <li><a href="https://en.wikipedia.org/wiki/Wooden_churches_of_Maramure%C8%99">Wooden churches of Maramureș</a> (Wikipedia): opt biserici în Patrimoniul UNESCO din 1999, construite în secolele XVII–XIX, cu turnuri înalte deasupra intrării.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>teorema lui Pitagora</dt><dd>BC² = AB² + AC² în triunghiul dreptunghic ABC</dd>
 <dt>triplet pitagoreic</dt><dd>trei numere naturale nenule (a, b, c) cu a² + b² = c²</dd>
@@ -329,7 +341,7 @@ draw();
 <dt>diagonală</dt><dd>segment care unește două vârfuri neconsecutive</dd>
 <dt>ascuțitunghic</dt><dd>triunghi cu toate unghiurile sub 90°</dd>
 <dt>obtuzunghic</dt><dd>triunghi cu un unghi de peste 90°</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

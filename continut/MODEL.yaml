@@ -19,6 +19,7 @@ ghiceste:
     **b) …** Explicația, legată de lecție. (Începe cu litera variantei corecte: așa știe pagina dacă elevul a ghicit.)
 toc_extra:                    # opțional: ancore din interiorul secțiunilor, în bara de sus
 - [id_secțiune, ancora, Eticheta]
+# laborator_start: nume   # opțional: laboratorul care urcă imediat după „Tu ce crezi?” (elevul încearcă, apoi află regula) sau nu; vezi CLAUDE.md, „Lecția în pași”
 sectiuni:
 - id: primul
   titlu: "Titlul secțiunii"

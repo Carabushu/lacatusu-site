@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 6 · Lecția 2 din 11</p>
 <h1>Cum povestești, în franceză, ce experiență trăiești acum: ce faci, de când și ce simți?</h1>
 <p>Rubrica <em>Je pratique</em>: cum <strong>întrebi și spui informații despre o experiență în curs</strong> (<em>Depuis quand ?</em>, <em>Pourquoi ?</em>, <em>Qu'est-ce que cela t'apporte ?</em>), cum <strong>exprimi ce simți</strong> (agréable / désagréable) și cum înțelegi un anunț de <strong>adopție simbolică</strong> a unui animal.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 18 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🐕</text><text x="290" y="150" font-size="90" text-anchor="middle">🐾</text><text x="110" y="300" font-size="90" text-anchor="middle">🙂</text><text x="290" y="300" font-size="90" text-anchor="middle">🐼</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#questions">Întrebările</a><a href="#sentiments">Ce îți aduce</a><a href="#adoption">Adopția simbolică</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#questions">Întrebările</a><a href="#sentiments">Ce îți aduce</a><a href="#adoption">Adopția simbolică</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum întrebi „De când faci asta?”</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,35 @@
 <p><strong>a) Depuis quand tu fais ça ?</strong> <em>Depuis</em> = de când. Răspunsul: <em>depuis septembre, depuis un an, depuis 2023</em>.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f6b">
+<h3>Laborator: interviul voluntarului</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o întrebare</button><button data-m="joc" aria-pressed="false">Provocare: ce întrebare?</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge o întrebare: o auzi, o traduci și vezi un răspuns posibil.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f6b'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["De quelle expérience s'agit-il ?", "Despre ce experiență e vorba?", "Răspuns: Je suis volontaire dans un refuge."], ["Qu'est-ce que tu fais exactement ?", "Ce faci exact?", "Răspuns: Je promène les chiens."], ["Depuis quand tu fais ça ?", "De când faci asta?", "Răspuns: Depuis septembre."], ["Pourquoi tu fais ça ?", "De ce faci asta?", "Răspuns: Parce que j'adore les animaux."], ["Qu'est-ce que cela t'apporte ?", "Ce îți aduce asta?", "Răspuns: Je me sens utile."], ["Je me sens utile.", "Mă simt util.", "Experiență plăcută."], ["Ça me fait plaisir !", "Îmi face plăcere!", "Experiență plăcută."], ["C'est sans intérêt.", "Nu are interes.", "Experiență neplăcută."], ["un refuge", "un adăpost (pentru animale)", ""], ["le braconnage", "braconajul", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Răspuns: „Depuis deux mois.” Ce întrebare?", "o": ["Depuis quand tu fais ça ?", "Pourquoi tu fais ça ?", "Où tu fais ça ?", "Qui fait ça ?"], "a": 0, "e": "Durata = depuis quand.", "spune": null}, {"q": "Răspuns: „Parce que j'aime les animaux.” Ce întrebare?", "o": ["Pourquoi tu fais ça ?", "Depuis quand ?", "Combien ?", "Quand ?"], "a": 0, "e": "Parce que → pourquoi.", "spune": null}, {"q": "Răspuns: „Je donne à manger aux animaux.” Ce întrebare?", "o": ["Qu'est-ce que tu fais exactement ?", "Depuis quand ?", "Où habites-tu ?", "Pourquoi ?"], "a": 0, "e": "Ce faci exact.", "spune": null}, {"q": "Răspuns: „Je me sens utile.” Ce întrebare?", "o": ["Qu'est-ce que cette expérience t'apporte ?", "Depuis quand ?", "Qui es-tu ?", "Quel âge as-tu ?"], "a": 0, "e": "Ce îți aduce.", "spune": null}, {"q": "Ce înseamnă „un refuge”?", "o": ["un adăpost pentru animale", "o grădină", "un restaurant", "un bilet"], "a": 0, "e": "Un refuge.", "spune": null}, {"q": "Care expresie e pozitivă?", "o": ["C'est magnifique !", "C'est sans intérêt.", "Ça ne m'apporte rien.", "Je n'aime pas."], "a": 0, "e": "Magnifique.", "spune": null}, {"q": "Care expresie e negativă?", "o": ["Ça ne m'apporte rien.", "Ça me plaît.", "Je me sens utile.", "J'éprouve de la joie."], "a": 0, "e": "Ne … rien.", "spune": null}, {"q": "„Depuis septembre” spune:", "o": ["de când", "de ce", "unde", "cine"], "a": 0, "e": "Depuis = de când.", "spune": null}, {"q": "„Parce que” se traduce:", "o": ["pentru că", "de ce", "când", "unde"], "a": 0, "e": "Parce que = pentru că.", "spune": null}, {"q": "„Le braconnage” e:", "o": ["vânătoarea ilegală", "o zi de naștere", "un animal", "o floare"], "a": 0, "e": "Braconaj.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
+
+
 
 <h2 id="questions">Les questions</h2>
 <p>Imaginează-ți că Maya e <strong>voluntară la un adăpost pentru animale</strong> (<em>un refuge</em>). Iată interviul, cu cele cinci întrebări de bază:</p>
@@ -80,35 +110,14 @@
 </tbody>
 </table>
 <p><strong>Atenție:</strong> <em>depuis</em> + un moment sau o durată = „de când” (<em>depuis 2024, depuis deux mois</em>); <em>pourquoi</em> → <em>parce que</em> (pentru că).</p>
-<div class="lab" id="lab-f6b">
-<h3>Laborator: interviul voluntarului</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o întrebare</button><button data-m="joc" aria-pressed="false">Provocare: ce întrebare?</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge o întrebare: o auzi, o traduci și vezi un răspuns posibil.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f6b'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["De quelle expérience s'agit-il ?", "Despre ce experiență e vorba?", "Răspuns: Je suis volontaire dans un refuge."], ["Qu'est-ce que tu fais exactement ?", "Ce faci exact?", "Răspuns: Je promène les chiens."], ["Depuis quand tu fais ça ?", "De când faci asta?", "Răspuns: Depuis septembre."], ["Pourquoi tu fais ça ?", "De ce faci asta?", "Răspuns: Parce que j'adore les animaux."], ["Qu'est-ce que cela t'apporte ?", "Ce îți aduce asta?", "Răspuns: Je me sens utile."], ["Je me sens utile.", "Mă simt util.", "Experiență plăcută."], ["Ça me fait plaisir !", "Îmi face plăcere!", "Experiență plăcută."], ["C'est sans intérêt.", "Nu are interes.", "Experiență neplăcută."], ["un refuge", "un adăpost (pentru animale)", ""], ["le braconnage", "braconajul", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Răspuns: „Depuis deux mois.” Ce întrebare?", "o": ["Depuis quand tu fais ça ?", "Pourquoi tu fais ça ?", "Où tu fais ça ?", "Qui fait ça ?"], "a": 0, "e": "Durata = depuis quand.", "spune": null}, {"q": "Răspuns: „Parce que j'aime les animaux.” Ce întrebare?", "o": ["Pourquoi tu fais ça ?", "Depuis quand ?", "Combien ?", "Quand ?"], "a": 0, "e": "Parce que → pourquoi.", "spune": null}, {"q": "Răspuns: „Je donne à manger aux animaux.” Ce întrebare?", "o": ["Qu'est-ce que tu fais exactement ?", "Depuis quand ?", "Où habites-tu ?", "Pourquoi ?"], "a": 0, "e": "Ce faci exact.", "spune": null}, {"q": "Răspuns: „Je me sens utile.” Ce întrebare?", "o": ["Qu'est-ce que cette expérience t'apporte ?", "Depuis quand ?", "Qui es-tu ?", "Quel âge as-tu ?"], "a": 0, "e": "Ce îți aduce.", "spune": null}, {"q": "Ce înseamnă „un refuge”?", "o": ["un adăpost pentru animale", "o grădină", "un restaurant", "un bilet"], "a": 0, "e": "Un refuge.", "spune": null}, {"q": "Care expresie e pozitivă?", "o": ["C'est magnifique !", "C'est sans intérêt.", "Ça ne m'apporte rien.", "Je n'aime pas."], "a": 0, "e": "Magnifique.", "spune": null}, {"q": "Care expresie e negativă?", "o": ["Ça ne m'apporte rien.", "Ça me plaît.", "Je me sens utile.", "J'éprouve de la joie."], "a": 0, "e": "Ne … rien.", "spune": null}, {"q": "„Depuis septembre” spune:", "o": ["de când", "de ce", "unde", "cine"], "a": 0, "e": "Depuis = de când.", "spune": null}, {"q": "„Parce que” se traduce:", "o": ["pentru că", "de ce", "când", "unde"], "a": 0, "e": "Parce que = pentru că.", "spune": null}, {"q": "„Le braconnage” e:", "o": ["vânătoarea ilegală", "o zi de naștere", "un animal", "o floare"], "a": 0, "e": "Braconaj.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: interviul voluntarului</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="questions"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Ce îți aduce, Adopția simbolică" data-min="5">
 <h2 id="sentiments">Ce que cela t'apporte</h2>
 <p>Ca să spui ce simți, alegi expresii pozitive sau negative:</p>
 <div class="cards"><div><b>expérience agréable</b><em>Je me sens utile. J'éprouve de la joie. Ça me fait plaisir ! Ça me plaît ! C'est extraordinaire / fantastique / magnifique.</em></div><div><b>expérience désagréable</b><em>Cette expérience ne m'apporte rien. C'est sans intérêt.</em></div></div>
@@ -129,6 +138,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <div class="mini" data-at="adoption"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Interviul: <strong>De quelle expérience s'agit-il ?</strong> / <strong>Qu'est-ce que tu fais ?</strong> / <strong>Depuis quand ?</strong> / <strong>Pourquoi ?</strong> / <strong>Qu'est-ce que cela t'apporte ?</strong></li>
@@ -168,10 +180,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je pratique : Demander / donner des informations sur des expériences en cours”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 <li><a href="https://www.wwf.fr/">WWF France</a>: organizație care protejează natura și oferă adopții simbolice; ofertele se schimbă, verifică pe site.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>une expérience</dt><dd>o experiență</dd>
 <dt>un refuge</dt><dd>un adăpost (pentru animale)</dd>
@@ -181,7 +194,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <dt>ça me fait plaisir</dt><dd>îmi face plăcere</dd>
 <dt>l&#x27;adoption symbolique</dt><dd>adopția simbolică</dd>
 <dt>le braconnage</dt><dd>braconajul</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

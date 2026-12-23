@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 1 · Lecția 7 din 11</p>
 <h1>Cum spui „prea mult zahăr”, „destul timp” sau „puține mere”?</h1>
 <p>Rubrica <em>Je découvre</em> (2): <strong>adverbele de cantitate</strong> (<em>beaucoup, assez, trop, peu, un peu</em>). Cu un substantiv au <strong>de</strong>; cu un verb stau singure.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 16 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">⚖️</text><text x="290" y="150" font-size="90" text-anchor="middle">🍬</text><text x="110" y="300" font-size="90" text-anchor="middle">🥛</text><text x="290" y="300" font-size="90" text-anchor="middle">🍎</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#adverbes">Adverbele</a><a href="#exercices">Exerciții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#adverbes">Adverbele</a><a href="#exercices">Exerciții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum spui „prea mult zahăr”?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f1g">
+<h3>Laborator: cantități</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f1g'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["beaucoup de fruits", "multe fructe", ""], ["assez de temps", "destul timp", ""], ["trop de sucre", "prea mult zahăr", ""], ["peu de lait", "puțin lapte", "Aproape nimic."], ["un peu de sel", "un pic de sare", "Dar există."], ["plus de légumes", "mai multe legume", ""], ["moins de sucre", "mai puțin zahăr", ""], ["Il mange beaucoup.", "Mănâncă mult.", "Cu verb: fără de."]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Prea mult:", "o": ["trop", "peu", "assez", "plus"], "a": 0, "e": "Trop.", "spune": null}, {"q": "Puțin:", "o": ["peu", "trop", "beaucoup", "assez"], "a": 0, "e": "Peu.", "spune": null}, {"q": "Destul:", "o": ["assez", "trop", "peu", "moins"], "a": 0, "e": "Assez.", "spune": null}, {"q": "Mult:", "o": ["beaucoup", "peu", "moins", "trop"], "a": 0, "e": "Beaucoup.", "spune": null}, {"q": "Il mange ___.", "o": ["beaucoup", "beaucoup de", "de beaucoup", "trop de"], "a": 0, "e": "Fără de.", "spune": null}, {"q": "___ sucre (prea mult)", "o": ["trop de", "trop du", "trop des", "trop le"], "a": 0, "e": "Trop de.", "spune": null}, {"q": "___ lait (un pic)", "o": ["un peu de", "un peu du", "un peu des", "un peu le"], "a": 0, "e": "Un peu de.", "spune": null}, {"q": "Mai mult:", "o": ["plus de", "moins de", "peu de", "assez de"], "a": 0, "e": "Plus.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Adverbele, Exerciții" data-min="5">
 <h2 id="adverbes">Les adverbes de quantité</h2>
 <table>
 <thead>
@@ -91,31 +124,7 @@
 </table>
 <p><strong>Regula:</strong> adverb de cantitate + <strong>de</strong> (<strong>d'</strong>) + substantiv: <em>beaucoup <strong>d'</strong>eau</em>.</p>
 <p><strong>Cu un verb</strong>, adverbul stă singur, după verb: <em>Il mange <strong>beaucoup</strong>. Tu dors <strong>trop</strong>.</em></p>
-<div class="lab" id="lab-f1g">
-<h3>Laborator: cantități</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f1g'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["beaucoup de fruits", "multe fructe", ""], ["assez de temps", "destul timp", ""], ["trop de sucre", "prea mult zahăr", ""], ["peu de lait", "puțin lapte", "Aproape nimic."], ["un peu de sel", "un pic de sare", "Dar există."], ["plus de légumes", "mai multe legume", ""], ["moins de sucre", "mai puțin zahăr", ""], ["Il mange beaucoup.", "Mănâncă mult.", "Cu verb: fără de."]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Prea mult:", "o": ["trop", "peu", "assez", "plus"], "a": 0, "e": "Trop.", "spune": null}, {"q": "Puțin:", "o": ["peu", "trop", "beaucoup", "assez"], "a": 0, "e": "Peu.", "spune": null}, {"q": "Destul:", "o": ["assez", "trop", "peu", "moins"], "a": 0, "e": "Assez.", "spune": null}, {"q": "Mult:", "o": ["beaucoup", "peu", "moins", "trop"], "a": 0, "e": "Beaucoup.", "spune": null}, {"q": "Il mange ___.", "o": ["beaucoup", "beaucoup de", "de beaucoup", "trop de"], "a": 0, "e": "Fără de.", "spune": null}, {"q": "___ sucre (prea mult)", "o": ["trop de", "trop du", "trop des", "trop le"], "a": 0, "e": "Trop de.", "spune": null}, {"q": "___ lait (un pic)", "o": ["un peu de", "un peu du", "un peu des", "un peu le"], "a": 0, "e": "Un peu de.", "spune": null}, {"q": "Mai mult:", "o": ["plus de", "moins de", "peu de", "assez de"], "a": 0, "e": "Plus.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: cantități</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="adverbes"></div>
 
@@ -128,6 +137,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="exercices"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Cantitate: <strong>beaucoup de, assez de, trop de, peu de, un peu de</strong>.</li>
@@ -166,10 +178,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je découvre : les adverbes de quantité”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>beaucoup de</dt><dd>mult</dd>
 <dt>assez de</dt><dd>destul</dd>
@@ -178,7 +191,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>un peu de</dt><dd>un pic de</dd>
 <dt>plus de</dt><dd>mai mult</dd>
 <dt>moins de</dt><dd>mai puțin</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

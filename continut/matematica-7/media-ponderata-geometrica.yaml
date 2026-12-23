@@ -23,6 +23,7 @@ ghiceste:
     **b) 9.** (1 · 6 + 3 · 10) : (1 + 3) = 36 : 4 = 9. Media simplă ar fi 8; teza „cântărește” mai mult, deci media ponderată e mai aproape de 10.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "medii"
 sectiuni:
 - id: ponderata
   titlu: "Media aritmetică ponderată"

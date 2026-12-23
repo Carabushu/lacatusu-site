@@ -19,6 +19,7 @@ ghiceste:
   variante: "a) −8 · b) 1/8 · c) −6"
   raspuns: |
     **b) 1/8.** Exponentul negativ nu face numărul negativ, ci îl **inversează**: 2⁻³ = 1/2³ = 1/8.
+laborator_start: "puteri"
 sectiuni:
 - id: natural
   titlu: "Puterea cu exponent natural"

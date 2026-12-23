@@ -42275,8 +42275,8 @@ window.BANK = {
   "q": [
    {
     "id": "e10k-m1",
-    "at": "quiz",
-    "sec": "quiz",
+    "at": "quizul",
+    "sec": "quizul",
     "t": "mcq",
     "q": "„Illegal” înseamnă…",
     "o": [
@@ -42290,8 +42290,8 @@ window.BANK = {
    },
    {
     "id": "e10k-m2",
-    "at": "quiz",
-    "sec": "quiz",
+    "at": "quizul",
+    "sec": "quizul",
     "t": "mcq",
     "q": "Ce interzice o lege din Singapore?",
     "o": [
@@ -42392,7 +42392,7 @@ window.BANK = {
    {
     "id": "e10k-2",
     "at": "final",
-    "sec": "quiz",
+    "sec": "quizul",
     "t": "tf",
     "q": "În Singapore e interzisă vânzarea de gumă de mestecat.",
     "a": true,
@@ -42440,7 +42440,7 @@ window.BANK = {
    {
     "id": "e10k-6",
     "at": "final",
-    "sec": "quiz",
+    "sec": "quizul",
     "t": "tf",
     "q": "În Regatul Unit, anumiți pești mari pot fi ai coroanei.",
     "a": true,
@@ -42449,7 +42449,7 @@ window.BANK = {
    {
     "id": "e10k-7",
     "at": "final",
-    "sec": "quiz",
+    "sec": "quizul",
     "t": "mcq",
     "q": "„Sturgeon” e…",
     "o": [

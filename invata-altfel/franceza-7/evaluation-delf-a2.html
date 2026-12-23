@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 6 · Evaluare 3</p>
 <h1>Cum arată un examen DELF A2 și cum te antrenezi pas cu pas pentru cele patru probe?</h1>
 <p>Pagina <strong>Évaluation 3</strong> din manual e un antrenament pentru examenul <strong>DELF A2</strong>: <strong>ascultare</strong>, <strong>vorbit</strong>, <strong>citit</strong> și <strong>scris</strong>. Aici înveți cum arată fiecare probă, ce strategie folosești și exersezi pe exemple scrise de noi.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎧</text><text x="290" y="150" font-size="90" text-anchor="middle">🗣️</text><text x="110" y="300" font-size="90" text-anchor="middle">📖</text><text x="290" y="300" font-size="90" text-anchor="middle">✍️</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#format">Cele patru probe</a><a href="#oral">Ascultarea</a><a href="#orale">Vorbitul</a><a href="#ecrits">Citirea</a><a href="#ecrite">Scrisul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#format">Cele patru probe</a><a href="#oral">Ascultarea</a><a href="#orale">Vorbitul</a><a href="#ecrits">Citirea</a><a href="#ecrite">Scrisul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Câte puncte are fiecare dintre cele 4 probe ale evaluării din manual?</p>
 <div class="ghici" data-ok="b">
@@ -46,6 +47,35 @@
 <p><strong>b) 25 de puncte</strong> pe probă, 100 în total: ascultare, vorbit, citit, scris. La examenul DELF A2 oficial, se promovează cu cel puțin 50 din 100.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f6x">
+<h3>Laborator: expresii pentru DELF</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o expresie</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge o expresie utilă pentru probe: o auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f6x'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["Salut ! Comment vas-tu ?", "Salut! Ce mai faci?", "Început de e-mail către un prieten."], ["Ça te dirait de fêter cette journée avec moi ?", "Ți-ar plăcea să sărbătorim ziua asta împreună?", ""], ["On va faire une balade en forêt.", "Vom face o plimbare prin pădure.", "On va + infinitiv = viitor apropiat."], ["Qu'en penses-tu ?", "Ce părere ai?", ""], ["Écris-moi vite !", "Scrie-mi repede!", ""], ["À bientôt !", "Pe curând!", "Final de e-mail."], ["J'aime les paysages et les animaux.", "Îmi plac peisajele și animalele.", ""], ["Mon animal préféré, c'est le loup.", "Animalul meu preferat e lupul.", ""], ["Rendez-vous devant l'entrée.", "Ne vedem la intrare.", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Cum începi un e-mail către un prieten?", "o": ["Salut !", "Cordialement,", "Au revoir !", "Merci beaucoup."], "a": 0, "e": "Salut !", "spune": null}, {"q": "Cum te închei?", "o": ["À bientôt !", "Bonjour !", "Salut !", "Comment vas-tu ?"], "a": 0, "e": "À bientôt !", "spune": null}, {"q": "„Nous allons jouer” = „On ___ jouer.”", "o": ["va", "vont", "vais", "allez"], "a": 0, "e": "On va jouer.", "spune": null}, {"q": "„Qu'en penses-tu ?” înseamnă:", "o": ["Ce părere ai?", "Unde mergi?", "Cine e?", "Cât costă?"], "a": 0, "e": "Ce părere ai.", "spune": null}, {"q": "Ți-ar plăcea…?", "o": ["Ça te dirait de… ?", "Tu es dit… ?", "Ça dit te… ?", "Te dirait ça… ?"], "a": 0, "e": "Ça te dirait de…?", "spune": null}, {"q": "„Rendez-vous devant l'entrée” spune:", "o": ["unde ne întâlnim", "ce mâncăm", "ce oră e", "cât costă"], "a": 0, "e": "Locul.", "spune": null}, {"q": "Câte cuvinte are e-mailul?", "o": ["80–90", "10", "500", "1"], "a": 0, "e": "80–90.", "spune": null}, {"q": "Prima etapă la ascultare:", "o": ["citești întrebările", "scrii", "pleci", "cânți"], "a": 0, "e": "Întrebările.", "spune": null}, {"q": "„Une balade” este:", "o": ["o plimbare", "o bătălie", "o baladă", "un balon"], "a": 0, "e": "Plimbare.", "spune": null}, {"q": "„Observer” înseamnă:", "o": ["a observa", "a opri", "a spune", "a pierde"], "a": 0, "e": "A observa.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
+
+
 
 <h2 id="format">Les quatre épreuves</h2>
 <table>
@@ -80,35 +110,14 @@
 </tbody>
 </table>
 <p><strong>Strategii generale:</strong> citește <strong>întâi întrebările</strong>, apoi ascultă/citește; răspunde chiar dacă nu ești sigur; ține-te de cuvintele din întrebare (<em>Quand ? Combien ? Où ? Qui ?</em>).</p>
-<div class="lab" id="lab-f6x">
-<h3>Laborator: expresii pentru DELF</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o expresie</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge o expresie utilă pentru probe: o auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f6x'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["Salut ! Comment vas-tu ?", "Salut! Ce mai faci?", "Început de e-mail către un prieten."], ["Ça te dirait de fêter cette journée avec moi ?", "Ți-ar plăcea să sărbătorim ziua asta împreună?", ""], ["On va faire une balade en forêt.", "Vom face o plimbare prin pădure.", "On va + infinitiv = viitor apropiat."], ["Qu'en penses-tu ?", "Ce părere ai?", ""], ["Écris-moi vite !", "Scrie-mi repede!", ""], ["À bientôt !", "Pe curând!", "Final de e-mail."], ["J'aime les paysages et les animaux.", "Îmi plac peisajele și animalele.", ""], ["Mon animal préféré, c'est le loup.", "Animalul meu preferat e lupul.", ""], ["Rendez-vous devant l'entrée.", "Ne vedem la intrare.", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Cum începi un e-mail către un prieten?", "o": ["Salut !", "Cordialement,", "Au revoir !", "Merci beaucoup."], "a": 0, "e": "Salut !", "spune": null}, {"q": "Cum te închei?", "o": ["À bientôt !", "Bonjour !", "Salut !", "Comment vas-tu ?"], "a": 0, "e": "À bientôt !", "spune": null}, {"q": "„Nous allons jouer” = „On ___ jouer.”", "o": ["va", "vont", "vais", "allez"], "a": 0, "e": "On va jouer.", "spune": null}, {"q": "„Qu'en penses-tu ?” înseamnă:", "o": ["Ce părere ai?", "Unde mergi?", "Cine e?", "Cât costă?"], "a": 0, "e": "Ce părere ai.", "spune": null}, {"q": "Ți-ar plăcea…?", "o": ["Ça te dirait de… ?", "Tu es dit… ?", "Ça dit te… ?", "Te dirait ça… ?"], "a": 0, "e": "Ça te dirait de…?", "spune": null}, {"q": "„Rendez-vous devant l'entrée” spune:", "o": ["unde ne întâlnim", "ce mâncăm", "ce oră e", "cât costă"], "a": 0, "e": "Locul.", "spune": null}, {"q": "Câte cuvinte are e-mailul?", "o": ["80–90", "10", "500", "1"], "a": 0, "e": "80–90.", "spune": null}, {"q": "Prima etapă la ascultare:", "o": ["citești întrebările", "scrii", "pleci", "cânți"], "a": 0, "e": "Întrebările.", "spune": null}, {"q": "„Une balade” este:", "o": ["o plimbare", "o bătălie", "o baladă", "un balon"], "a": 0, "e": "Plimbare.", "spune": null}, {"q": "„Observer” înseamnă:", "o": ["a observa", "a opri", "a spune", "a pierde"], "a": 0, "e": "A observa.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: expresii pentru DELF</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="format"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Ascultarea" data-min="4">
 <h2 id="oral">Compréhension de l'oral</h2>
 <p>Un mesaj vocal scris de noi (nu cel din manual); citește întâi întrebările, apoi mesajul:</p>
 <p><em>Salut Clara ! C'est Hugo. Dimanche après-midi, ma sœur et moi, on va au parc zoologique. Tu veux venir ? Rendez-vous devant l'entrée à deux heures et quart. Le billet coûte douze euros. N'oublie pas ta casquette, il va faire chaud !</em></p>
@@ -121,6 +130,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <div class="mini" data-at="oral"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Vorbitul, Citirea, Scrisul" data-min="4">
 <h2 id="orale">Production orale</h2>
 <p>Tema din manual: <em>Qu'est-ce que la nature pour toi ?</em> Îți faci un <strong>plan</strong> în capul tău și răspunzi la întrebările din cerință:</p>
 <div class="cards"><div><b><ol>
@@ -143,7 +155,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <p><em>Au collège « Les Tilleuls », les élèves passent une journée sans portable. Pendant la récréation, ils jouent aux cartes, ils discutent ou ils font du sport. Pour les motiver, chaque classe gagne des points. La classe qui a le plus de points part en sortie scolaire à la fin de l'année.</em></p>
 <p>Întrebări tip: <em>Quel défi relèvent les élèves ?</em> (o zi fără telefon) · <em>Comment les motive-t-on ?</em> (cu puncte) · <em>Quelle est la récompense ?</em> (o ieșire școlară).</p>
 <p><strong>Strategie:</strong> subliniază în text cuvintele din întrebare (<em>points, récompense</em>); răspunsul e în aceeași frază.</p>
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>La proba de citit din manual, un articol real cu o școală din Franța e urmat de 7 întrebări (cu variante și cu răspunsuri scurte). Răspunsurile se iau din text, nu din ce știi tu.</p></div><div><h3>Ce se știe azi</h3><p>Exact așa e și la DELF A2: nu ai nevoie să știi subiectul dinainte; trebuie doar să găsești informația în text.</p></div></div>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>La proba de citit din manual, un articol real cu o școală din Franța e urmat de 7 întrebări (cu variante și cu răspunsuri scurte). Răspunsurile se iau din text, nu din ce știi tu.</p></div><details class="pliat"><summary><b>Ce se știe azi</b><small>ce e nou sau diferit față de manual</small></summary><p>Exact așa e și la DELF A2: nu ai nevoie să știi subiectul dinainte; trebuie doar să găsești informația în text.</p></details></div>
 
 <div class="mini" data-at="ecrits"></div>
 
@@ -158,6 +170,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Examenul DELF A2: <strong>4 probe a câte 25 de puncte</strong>: <strong>ascultare, vorbit, citit, scris</strong>.</li>
@@ -197,10 +212,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Évaluation 3 – Entraînement au DELF A2”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 <li><a href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2">DELF A2</a> (France Éducation international): cele 4 competențe notate fiecare din 25.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>la compréhension de l&#x27;oral</dt><dd>înțelegerea unui text ascultat</dd>
 <dt>la production orale</dt><dd>exprimarea orală</dd>
@@ -210,7 +226,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <dt>un corespondant</dt><dd>un corespondent</dd>
 <dt>relever un défi</dt><dd>a accepta o provocare</dd>
 <dt>le paysage</dt><dd>peisajul</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

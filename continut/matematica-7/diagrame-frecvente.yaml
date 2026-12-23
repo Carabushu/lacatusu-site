@@ -22,6 +22,7 @@ ghiceste:
   raspuns: |
     **b) 20%.** Procentele unei diagrame circulare însumează **100%**: 40 + 25 + 15 = 80, deci pentru restul rămâne 100 − 80 = **20%**.
 toc_extra: []
+laborator_start: "date"
 sectiuni:
 - id: reprezentari
   titlu: "Diagrama cu bare și diagrama circulară"

@@ -22,6 +22,7 @@ ghiceste:
     **b) De 6 ori, exact.** O coardă egală cu raza formează cu centrul un triunghi echilateral, deci „vede” din centru un unghi de 60°, iar 360° : 60° = 6. Cele șase puncte sunt vârfurile unui **hexagon regulat**. (Varianta c) amestecă lucrurile: π apare când compari lungimea curbă a cercului cu diametrul, în lecția 5.)
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "n"
 sectiuni:
 - id: definitie
   titlu: "Poligon înscris, poligon regulat"

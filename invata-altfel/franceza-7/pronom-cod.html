@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 3 · Lecția 7 din 10</p>
 <h1>Cum spui „îl invit”, „o salut” și „nu-i oubliez” fără să repeți numele?</h1>
 <p>Rubrica <em>Je m'entraîne en grammaire</em> (3): <strong>pronumele complement direct</strong> (COD): <em>me, te, le/la, nous, vous, les</em>. Înlocuiește un substantiv și are un loc fix în propoziție.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 18 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">👉</text><text x="290" y="150" font-size="90" text-anchor="middle">🎁</text><text x="110" y="300" font-size="90" text-anchor="middle">🧑‍🤝‍🧑</text><text x="290" y="300" font-size="90" text-anchor="middle">✅</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#formes">Formele</a><a href="#pratique">Exerciții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#formes">Formele</a><a href="#pratique">Exerciții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum înlocuiești „mes amis” în „J'invite mes amis”?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f3g">
+<h3>Laborator: pronume COD</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f3g'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["Je les invite.", "Îi invit.", ""], ["Je la salue.", "O salut.", ""], ["Tu le lis.", "Îl citești.", ""], ["Il m'écoute.", "El mă ascultă.", ""], ["Je te vois.", "Te văd.", ""], ["Elle nous attend.", "Ea ne așteaptă.", ""], ["Il vous cherche.", "El vă caută.", ""], ["Je ne la regarde pas.", "Nu o privesc.", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "mes amis → je ___ invite", "o": ["les", "le", "la", "lui"], "a": 0, "e": "Les.", "spune": null}, {"q": "la voisine → je ___ salue", "o": ["la", "le", "les", "lui"], "a": 0, "e": "La.", "spune": null}, {"q": "le livre → tu ___ lis", "o": ["le", "la", "les", "lui"], "a": 0, "e": "Le.", "spune": null}, {"q": "pe mine: Il ___ écoute", "o": ["m'", "l'", "t'", "s'"], "a": 0, "e": "M'.", "spune": null}, {"q": "pe voi: Il ___ cherche", "o": ["vous", "nous", "les", "te"], "a": 0, "e": "Vous.", "spune": null}, {"q": "pe noi: Elle ___ attend", "o": ["nous", "vous", "les", "te"], "a": 0, "e": "Nous.", "spune": null}, {"q": "Nu o privesc:", "o": ["Je ne la regarde pas.", "Je ne regarde pas la.", "Je la ne regarde pas.", "Je ne regarde la pas."], "a": 0, "e": "Ne la … pas.", "spune": null}, {"q": "Imperativ: privește-l", "o": ["Regarde-le !", "Le regarde !", "Regarde le !", "Regarde-lui !"], "a": 0, "e": "-le.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Formele, Exerciții" data-min="7">
 <h2 id="formes">Les formes</h2>
 <table>
 <thead>
@@ -87,31 +120,7 @@
 <ol class="o-fisa"><li><em>Je ne la regarde pas.</em> (Nu o privesc.)<span class="o-ex">Ne + pronume + verb + pas.</span></li><li><em>Il nous attend devant l&#x27;école.</em> (Ne așteaptă în fața școlii.)<span class="o-ex">Pronumele înaintea verbului.</span></li><li><em>Nous les invitons tous.</em> (Îi invităm pe toți.)<span class="o-ex">Les înaintea verbului.</span></li></ol>
 </div>
 
-<div class="lab" id="lab-f3g">
-<h3>Laborator: pronume COD</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f3g'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["Je les invite.", "Îi invit.", ""], ["Je la salue.", "O salut.", ""], ["Tu le lis.", "Îl citești.", ""], ["Il m'écoute.", "El mă ascultă.", ""], ["Je te vois.", "Te văd.", ""], ["Elle nous attend.", "Ea ne așteaptă.", ""], ["Il vous cherche.", "El vă caută.", ""], ["Je ne la regarde pas.", "Nu o privesc.", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "mes amis → je ___ invite", "o": ["les", "le", "la", "lui"], "a": 0, "e": "Les.", "spune": null}, {"q": "la voisine → je ___ salue", "o": ["la", "le", "les", "lui"], "a": 0, "e": "La.", "spune": null}, {"q": "le livre → tu ___ lis", "o": ["le", "la", "les", "lui"], "a": 0, "e": "Le.", "spune": null}, {"q": "pe mine: Il ___ écoute", "o": ["m'", "l'", "t'", "s'"], "a": 0, "e": "M'.", "spune": null}, {"q": "pe voi: Il ___ cherche", "o": ["vous", "nous", "les", "te"], "a": 0, "e": "Vous.", "spune": null}, {"q": "pe noi: Elle ___ attend", "o": ["nous", "vous", "les", "te"], "a": 0, "e": "Nous.", "spune": null}, {"q": "Nu o privesc:", "o": ["Je ne la regarde pas.", "Je ne regarde pas la.", "Je la ne regarde pas.", "Je ne regarde la pas."], "a": 0, "e": "Ne la … pas.", "spune": null}, {"q": "Imperativ: privește-l", "o": ["Regarde-le !", "Le regarde !", "Regarde le !", "Regarde-lui !"], "a": 0, "e": "-le.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: pronume COD</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="formes"></div>
 
@@ -124,6 +133,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="pratique"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>COD: <strong>me/m', te/t', le/la/l', nous, vous, les</strong>.</li>
@@ -162,10 +174,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je m'entraîne en grammaire : Le pronom complément d'objet direct”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>un pronom COD</dt><dd>un pronume complement direct</dd>
 <dt>le</dt><dd>îl</dd>
@@ -175,7 +188,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>te</dt><dd>te</dd>
 <dt>nous</dt><dd>ne</dd>
 <dt>vous</dt><dd>vă</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

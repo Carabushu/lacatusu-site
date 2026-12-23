@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 2 din 5</p>
 <h1>De unde vezi poarta sub același unghi, oriunde ai sta pe un arc?</h1>
 <p>Afli ce este un <strong>unghi înscris în cerc</strong>, de ce măsoară <strong>jumătate din arcul</strong> cuprins între laturile lui și ce urmează de aici: unghiul din semicerc e drept, iar unghiurile care „văd” același arc sunt egale.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 24 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un cerc cu trei unghiuri înscrise care subîntind același arc BC și sunt egale">
 <circle cx="200" cy="190" r="140" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6"/>
@@ -39,11 +39,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiția</a><a href="#teorema">Teorema</a><a href="#consecinte">Consecințe</a><a href="#alte">Alte unghiuri</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#definitie">Definiția</a><a href="#teorema">Teorema</a><a href="#consecinte">Consecințe</a><a href="#alte">Alte unghiuri</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>BC este diametrul unui cerc, iar A este un punct oarecare al cercului (diferit de B și C). Cât măsoară unghiul BAC?</p>
 <div class="ghici" data-ok="b">
@@ -54,63 +55,8 @@
 </details>
 </div>
 
-<h2 id="definitie">Ce este un unghi înscris</h2>
-<div class="box"><h3>Definiția</h3><p>Un unghi cu <strong>vârful pe cerc</strong> se numește <strong>unghi înscris în cerc</strong> dacă <strong>laturile lui conțin coarde</strong> ale cercului.</p></div>
-<p>De exemplu, dacă A, B, C sunt pe cerc, ∢BAC este înscris. Spunem că el <strong>subîntinde arcul BC</strong> (arcul dintre laturi, cel care nu conține vârful A).</p>
-<div class="cards"><div><b>Este înscris</b>vârful pe cerc, ambele laturi taie cercul a doua oară (ex. ∢BAC cu A, B, C pe cerc).</div><div><b>Nu este înscris</b>un unghi la centru (vârful în O, nu pe cerc), sau un unghi cu vârful pe cerc a cărui latură nu mai taie cercul.</div><div><b>Atenție</b>dacă B și C sunt pe cerc, iar O e centrul, ∢OBC <strong>este</strong> înscris: latura lui este <strong>semidreapta</strong> BO, care se prelungește dincolo de O și conține diametrul care pleacă din B.</div></div>
-
-<div class="mini" data-at="definitie"></div>
-
-
-<h2 id="teorema">Teorema unghiului înscris</h2>
-<div class="box"><h3>Teorema</h3><p>Măsura unui unghi înscris este <strong>jumătate din măsura arcului</strong> cuprins între laturile lui: <strong>∢BAC = ◠BC : 2</strong>.</p></div>
-<p>Prin urmare, unghiul înscris este <strong>jumătate din unghiul la centru</strong> care subîntinde același arc: ∢BAC = ∢BOC : 2.</p>
-<p><strong>De ce?</strong> Se demonstrează în trei cazuri, după unde e centrul O față de unghi:</p>
-<ol class="chain"><li><strong>O este pe o latură</strong> (de exemplu pe AC). Triunghiul AOB e isoscel (OA = OB), iar ∢BOC este unghi exterior lui: ∢BOC = ∢OAB + ∢OBA = 2 · ∢BAC. Deci ∢BAC = ∢BOC : 2 = ◠BC : 2.</li><li><strong>O este în interiorul unghiului.</strong> Duci diametrul AD și împarți unghiul în două, fiecare de tipul din primul caz: ∢BAC = ◠BD : 2 + ◠DC : 2 = ◠BC : 2.</li><li><strong>O este în exteriorul unghiului.</strong> Tot cu diametrul AD, dar faci o diferență: ∢BAC = ◠BD : 2 − ◠CD : 2 = ◠BC : 2.</li></ol>
-
-<div class="lab pasi" id="anim-ui">
-<h3>Animație: de ce unghiul înscris e jumătate din arc</h3>
-<svg viewBox="0 0 400 270" role="img" aria-label="Când centrul O e pe o latură, triunghiul AOB e isoscel, iar unghiul exterior BOC e dublul unghiului înscris BAC">
-<g id="ui-desen" font-family="Georgia,serif"></g>
-</svg>
-<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
-</div>
-<script src="../pasi.js"></script>
-<script>
-{
-const g = document.getElementById('ui-desen'), u = Pasi.unelte(g);
-const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
-const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
-const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
-const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
-const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
-const O = [200, 140], R = 100, pt = a => [O[0] + R * Math.cos(a * Math.PI / 180), O[1] + R * Math.sin(a * Math.PI / 180)];
-const A = pt(180), C = pt(0), B = pt(-70);
-u.el('circle', {cx: O[0], cy: O[1], r: R, fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
-u.el('path', {d: `M${B[0].toFixed(1)},${B[1].toFixed(1)} A${R},${R} 0 0 1 ${C[0]},${C[1]}`, fill: 'none', stroke: 'var(--acc)', 'stroke-width': 7, 'stroke-opacity': .45});
-poli([A, O, B], {fill: '#d4730a', 'fill-opacity': .2, 'data-p': 'tri'});
-seg(A, C); seg(A, B);
-seg(O, B, {stroke: '#d4730a', 'data-p': 'ob'});
-u.unghi(A, B, C, {r: 40, text: 'x', dt: 12, c: '#0b4f8a', p: 'ua'});
-u.unghi(B, A, O, {r: 30, text: 'x', dt: 12, c: '#0b4f8a', p: 'ub'});
-u.unghi(O, B, C, {r: 24, text: '2x', dt: 16, c: '#c1121f', p: 'uo'});
-u.el('circle', {cx: O[0], cy: O[1], r: 4, fill: 'currentColor'});
-et(O, 'O', -6, 20); et(A, 'A', -14, 5); et(B, 'B', 2, -10); et(C, 'C', 14, 5);
-txt(10, 24, '∢BOC = x + x = 2x', {'data-p': 'e1'});
-txt(390, 262, '∢BAC = ∢BOC : 2 = ◠BC : 2', {'text-anchor': 'end', 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'e2'});
-Pasi.porneste(document.getElementById('anim-ui'), {
-  start: {tri: {o: 0}, ob: {o: 0}, ub: {o: 0}, uo: {o: 0}, e1: {o: 0}, e2: {o: 0}},
-  pasi: [
-    { titlu: 'Unghiul înscris', text: '∢BAC are vârful pe cerc, iar centrul O e pe latura AC (AC e diametru). Notezi <b>∢BAC = x</b>. Arcul prins între laturi e ◠BC.' },
-    { titlu: 'Raza OB', text: 'Duci raza <b>OB</b>. OA = OB (raze), deci <b>△AOB e isoscel</b> și <b>∢OBA = ∢OAB = x</b>.', fa: {ob: {o: 1}, tri: {o: 1}, ub: {o: 1, d: 300}} },
-    { titlu: 'Unghiul exterior', text: '∢BOC e <b>unghi exterior</b> triunghiului AOB, deci e egal cu suma celor două unghiuri neadiacente: <b>∢BOC = x + x = 2x</b>.', fa: {uo: {o: 1}, e1: {o: 1}} },
-    { titlu: 'Concluzia', text: '∢BOC e unghi la centru, deci are măsura arcului BC. Atunci <b>∢BAC = ∢BOC : 2 = ◠BC : 2</b>: unghiul înscris e jumătate din arc.', fa: {tri: {o: 0}, e2: {o: 1}} },
-  ]
-});
-}
-</script>
-
-
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-inscris">
 <h3>Laborator: unghiul înscris „vede” jumătate din arc</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
@@ -204,6 +150,69 @@ draw();
 </script>
 
 
+
+<h2 id="definitie">Ce este un unghi înscris</h2>
+<div class="box"><h3>Definiția</h3><p>Un unghi cu <strong>vârful pe cerc</strong> se numește <strong>unghi înscris în cerc</strong> dacă <strong>laturile lui conțin coarde</strong> ale cercului.</p></div>
+<p>De exemplu, dacă A, B, C sunt pe cerc, ∢BAC este înscris. Spunem că el <strong>subîntinde arcul BC</strong> (arcul dintre laturi, cel care nu conține vârful A).</p>
+<div class="cards"><div><b>Este înscris</b>vârful pe cerc, ambele laturi taie cercul a doua oară (ex. ∢BAC cu A, B, C pe cerc).</div><div><b>Nu este înscris</b>un unghi la centru (vârful în O, nu pe cerc), sau un unghi cu vârful pe cerc a cărui latură nu mai taie cercul.</div><div><b>Atenție</b>dacă B și C sunt pe cerc, iar O e centrul, ∢OBC <strong>este</strong> înscris: latura lui este <strong>semidreapta</strong> BO, care se prelungește dincolo de O și conține diametrul care pleacă din B.</div></div>
+
+<div class="mini" data-at="definitie"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Teorema, Consecințe, Alte unghiuri" data-min="6">
+<h2 id="teorema">Teorema unghiului înscris</h2>
+<div class="box"><h3>Teorema</h3><p>Măsura unui unghi înscris este <strong>jumătate din măsura arcului</strong> cuprins între laturile lui: <strong>∢BAC = ◠BC : 2</strong>.</p></div>
+<p>Prin urmare, unghiul înscris este <strong>jumătate din unghiul la centru</strong> care subîntinde același arc: ∢BAC = ∢BOC : 2.</p>
+<p><strong>De ce?</strong> Se demonstrează în trei cazuri, după unde e centrul O față de unghi:</p>
+<ol class="chain"><li><strong>O este pe o latură</strong> (de exemplu pe AC). Triunghiul AOB e isoscel (OA = OB), iar ∢BOC este unghi exterior lui: ∢BOC = ∢OAB + ∢OBA = 2 · ∢BAC. Deci ∢BAC = ∢BOC : 2 = ◠BC : 2.</li><li><strong>O este în interiorul unghiului.</strong> Duci diametrul AD și împarți unghiul în două, fiecare de tipul din primul caz: ∢BAC = ◠BD : 2 + ◠DC : 2 = ◠BC : 2.</li><li><strong>O este în exteriorul unghiului.</strong> Tot cu diametrul AD, dar faci o diferență: ∢BAC = ◠BD : 2 − ◠CD : 2 = ◠BC : 2.</li></ol>
+
+<div class="lab pasi" id="anim-ui">
+<h3>Animație: de ce unghiul înscris e jumătate din arc</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Când centrul O e pe o latură, triunghiul AOB e isoscel, iar unghiul exterior BOC e dublul unghiului înscris BAC">
+<g id="ui-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ui-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const O = [200, 140], R = 100, pt = a => [O[0] + R * Math.cos(a * Math.PI / 180), O[1] + R * Math.sin(a * Math.PI / 180)];
+const A = pt(180), C = pt(0), B = pt(-70);
+u.el('circle', {cx: O[0], cy: O[1], r: R, fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+u.el('path', {d: `M${B[0].toFixed(1)},${B[1].toFixed(1)} A${R},${R} 0 0 1 ${C[0]},${C[1]}`, fill: 'none', stroke: 'var(--acc)', 'stroke-width': 7, 'stroke-opacity': .45});
+poli([A, O, B], {fill: '#d4730a', 'fill-opacity': .2, 'data-p': 'tri'});
+seg(A, C); seg(A, B);
+seg(O, B, {stroke: '#d4730a', 'data-p': 'ob'});
+u.unghi(A, B, C, {r: 40, text: 'x', dt: 12, c: '#0b4f8a', p: 'ua'});
+u.unghi(B, A, O, {r: 30, text: 'x', dt: 12, c: '#0b4f8a', p: 'ub'});
+u.unghi(O, B, C, {r: 24, text: '2x', dt: 16, c: '#c1121f', p: 'uo'});
+u.el('circle', {cx: O[0], cy: O[1], r: 4, fill: 'currentColor'});
+et(O, 'O', -6, 20); et(A, 'A', -14, 5); et(B, 'B', 2, -10); et(C, 'C', 14, 5);
+txt(10, 24, '∢BOC = x + x = 2x', {'data-p': 'e1'});
+txt(390, 262, '∢BAC = ∢BOC : 2 = ◠BC : 2', {'text-anchor': 'end', 'font-weight': 700, fill: 'var(--acc)', 'data-p': 'e2'});
+Pasi.porneste(document.getElementById('anim-ui'), {
+  start: {tri: {o: 0}, ob: {o: 0}, ub: {o: 0}, uo: {o: 0}, e1: {o: 0}, e2: {o: 0}},
+  pasi: [
+    { titlu: 'Unghiul înscris', text: '∢BAC are vârful pe cerc, iar centrul O e pe latura AC (AC e diametru). Notezi <b>∢BAC = x</b>. Arcul prins între laturi e ◠BC.' },
+    { titlu: 'Raza OB', text: 'Duci raza <b>OB</b>. OA = OB (raze), deci <b>△AOB e isoscel</b> și <b>∢OBA = ∢OAB = x</b>.', fa: {ob: {o: 1}, tri: {o: 1}, ub: {o: 1, d: 300}} },
+    { titlu: 'Unghiul exterior', text: '∢BOC e <b>unghi exterior</b> triunghiului AOB, deci e egal cu suma celor două unghiuri neadiacente: <b>∢BOC = x + x = 2x</b>.', fa: {uo: {o: 1}, e1: {o: 1}} },
+    { titlu: 'Concluzia', text: '∢BOC e unghi la centru, deci are măsura arcului BC. Atunci <b>∢BAC = ∢BOC : 2 = ◠BC : 2</b>: unghiul înscris e jumătate din arc.', fa: {tri: {o: 0}, e2: {o: 1}} },
+  ]
+});
+}
+</script>
+
+
+<p class="lab-inapoi"><a href="#incearca">Laborator: unghiul înscris „vede” jumătate din arc</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="mini" data-at="teorema"></div>
 
 
@@ -222,6 +231,9 @@ draw();
 <div class="mini" data-at="alte"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Probleme" data-min="5">
 <h2 id="probleme">Probleme ca la test</h2>
 <div class="box rez"><h3>Exemplu rezolvat: unghi la centru din unghi înscris</h3><p>A, B, C sunt pe cerc și ∢ACB = 64°. Află ∢AOB. Apoi, dacă ◠BC = 50°, află ∢BOC și ∢BAC (cu A pe arcul mare BC).</p><ol class="rez-pasi"><li>Unghiul înscris e jumătate din arc: ◠AB = 2 · 64° = 128°, deci <strong>∢AOB = 128°</strong>.</li><li>Unghiul la centru are măsura arcului: ∢BOC = ◠BC = <strong>50°</strong>.</li><li>∢BAC e înscris în același arc: 50° : 2 = <strong>25°</strong>.</li></ol><div class="rez-final"><p><strong>Atenție:</strong> dacă A ar fi pe <strong>arcul mic</strong> BC, unghiul BAC ar subîntinde arcul mare: (360° − 50°) : 2 = 155°. De aceea, la astfel de probleme, întreabă-te <strong>pe ce arc e vârful</strong>.</p></div></div>
 
@@ -242,6 +254,9 @@ draw();
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Unghi înscris</strong>: vârful pe cerc, laturile conțin coarde. Subîntinde arcul dintre laturi.</li>
@@ -285,17 +300,18 @@ draw();
 <li><a href="https://en.wikipedia.org/wiki/Johnson_circles">Johnson circles</a> (Wikipedia): teorema lui Johnson (R. A. Johnson, American Mathematical Monthly, 1916), cunoscută în România ca „problema monedei de 5 lei” a lui Gheorghe Țițeica.</li>
 <li><a href="https://www.cut-the-knot.org/proofs/3circlesFormal.shtml">3 circles having the same radius</a> (Cut the Knot): enunțul și demonstrația teoremei celor trei cercuri congruente.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>unghi înscris</dt><dd>unghi cu vârful pe cerc, ale cărui laturi conțin coarde</dd>
 <dt>a subîntinde un arc</dt><dd>a avea între laturi acel arc</dd>
 <dt>semisumă</dt><dd>suma împărțită la 2</dd>
 <dt>semidiferență</dt><dd>diferența împărțită la 2</dd>
 <dt>unghiuri suplementare</dt><dd>unghiuri cu suma 180°</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

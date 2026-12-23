@@ -20,6 +20,7 @@ ghiceste:
   variante: "a) Da, doar de mărimea forțelor · b) Nu: contează și direcția și sensul în care trag · c) Nu contează nimic, căruciorul oricum stă pe loc"
   raspuns: |
     **b)** Forța are **mărime, direcție, sens și punct de aplicație**. Dacă cele două persoane trag în același sens, căruciorul pornește; dacă trag în sensuri opuse, forțele se anulează. De aceea forța nu e doar un număr: e o **mărime vectorială**.
+laborator_start: "sageata"
 sectiuni:
 - id: forta
   titlu: "Forța măsoară interacțiunea"

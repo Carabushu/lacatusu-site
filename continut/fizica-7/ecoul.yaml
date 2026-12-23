@@ -20,6 +20,7 @@ ghiceste:
   variante: "a) Pentru că peretele e prea aproape și sunetul reflectat se amestecă cu cel inițial · b) Pentru că sala e prea caldă · c) Pentru că ai strigat prea încet"
   raspuns: |
     **a)** Dacă peretele e foarte aproape, sunetul reflectat se întoarce în mai puțin de **0,1 s** și urechea nu-l mai poate separa de sunetul inițial: apare **reverberația**, adică un sunet care „durează” mai mult.
+laborator_start: "perete"
 sectiuni:
 - id: reflexia
   titlu: "Reflexia sunetului"

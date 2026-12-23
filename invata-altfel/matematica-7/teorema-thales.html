@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 6 · Lecția 2 din 4</p>
 <h1>Cum a măsurat Thales o piramidă fără să urce pe ea?</h1>
 <p>Afli <strong>teorema lui Thales</strong> (o paralelă la o latură taie celelalte două laturi în părți proporționale), <strong>reciproca</strong> ei și patru lucruri pe care le poți face cu ele: <strong>paralele neechidistante</strong>, împărțirea unui segment în părți proporționale, <strong>teorema bisectoarei</strong> și diagonalele trapezului.</p>
-<div class="meta"><span>cam 40 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>6 pași, cam 38 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Triunghiul ABC cu paralela DE la baza BC; rapoartele AD supra DB și AE supra EC sunt egale">
 <path d="M200 50 L50 300 L350 300Z" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
@@ -43,6 +43,7 @@
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="9">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>În △ABC, DE ∥ BC, cu D pe AB și E pe AC. Dacă AD = 2 cm, DB = 3 cm și AE = 4 cm, cât este EC?</p>
 <div class="ghici" data-ok="b">
@@ -52,6 +53,7 @@
 <p><strong>b) 6 cm.</strong> Paralela DE împarte cele două laturi în același raport: <strong>AD / DB = AE / EC</strong>, adică 2 / 3 = 4 / EC. Rezultă EC = 3 · 4 : 2 = <strong>6 cm</strong>. Asta e teorema lui Thales; o vei folosi în toată unitatea.</p>
 </details>
 </div>
+
 
 <h2 id="thales">Teorema lui Thales</h2>
 <div class="box"><h3>Teorema lui Thales</h3><p>O <strong>paralelă la una dintre laturile unui triunghi</strong>, care nu conține niciun vârf al triunghiului, determină pe <strong>celelalte două laturi</strong> segmente <strong>proporționale</strong>.</p>
@@ -161,6 +163,9 @@ upd(); draw();
 <div class="mini" data-at="thales"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Reciproca" data-min="5">
 <h2 id="reciproca">Reciproca teoremei lui Thales</h2>
 <div class="box"><h3>Reciproca teoremei lui Thales</h3><p>O dreaptă care determină pe două laturi ale unui triunghi segmente <strong>omoloage proporționale</strong> cu laturile este <strong>paralelă cu a treia latură</strong>.</p>
 <p><strong>Ipoteză:</strong> △ABC, D ∈ AB, E ∈ AC, <strong>AD / AB = AE / AC</strong>. <strong>Concluzie: DE ∥ BC.</strong></p></div>
@@ -174,6 +179,9 @@ upd(); draw();
 <div class="mini" data-at="reciproca"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Aplicații" data-min="6">
 <h2 id="aplicatii">Paralele neechidistante și împărțirea în părți proporționale</h2>
 <div class="box"><h3>Paralele neechidistante</h3><p><strong>Mai multe drepte paralele</strong> determină pe <strong>două secante</strong> segmente <strong>proporționale</strong>: dacă d₁ ∥ d₂ ∥ d₃ ∥ …, atunci</p>
 <p><strong>A₁A₂ / B₁B₂ = A₂A₃ / B₂B₃ = A₃A₄ / B₃B₄ = …</strong></p></div>
@@ -236,6 +244,9 @@ Pasi.porneste(document.getElementById('anim-imp'), {
 <div class="mini" data-at="aplicatii"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Bisectoarea" data-min="7">
 <h2 id="bisectoare">Teorema bisectoarei</h2>
 <div class="box"><h3>Teorema bisectoarei</h3><p>În orice triunghi, <strong>bisectoarea unui unghi</strong> împarte latura opusă în două segmente <strong>proporționale cu celelalte două laturi</strong>.</p>
 <p><strong>Ipoteză:</strong> △ABC, AD bisectoare, D ∈ BC. <strong>Concluzie: DB / DC = AB / AC.</strong></p></div>
@@ -320,6 +331,9 @@ draw();
 <div class="mini" data-at="bisectoare"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Probleme" data-min="4">
 <h2 id="probleme">Probleme ca la test</h2>
 <div class="box rez"><h3>Exemplu rezolvat: diagonalele trapezului</h3><p>În trapezul ABCD, AB ∥ CD, diagonalele se taie în O. Se știe că BD = 24 cm și AO / OC = 3 / 5. Află BO și OD.</p><ol class="rez-pasi"><li>AB ∥ CD, deci dreapta AB este paralelă cu latura CD a triunghiului OCD și taie prelungirile laturilor OC și OD în A și B. Thales dă <strong>AO / OC = BO / OD = 3 / 5</strong>.</li><li>Scrii <strong>BO = 3k</strong>, <strong>OD = 5k</strong>; BD = 8k = 24, deci <strong>k = 3</strong>.</li><li><strong>BO = 9 cm</strong> și <strong>OD = 15 cm</strong>.</li></ol></div>
 
@@ -335,11 +349,14 @@ draw();
 
 <div class="box"><h3>Cine a fost Thales</h3><p><strong>Thales din Milet</strong> (oraș grec din Asia Mică) a trăit în jurul anilor <strong>624–546 î.Hr.</strong> și este considerat unul dintre primii matematicieni greci. Se povestește că a aflat înălțimea unei piramide din Egipt măsurându-i umbra: o variantă spune că a așteptat ora la care umbra unui om este egală cu înălțimea lui, alta (a lui Plutarh) că a înfipt un băț la capătul umbrei piramidei și a comparat cele două triunghiuri formate de razele Soarelui. <strong>Atenție:</strong> niciun scris al lui Thales nu s-a păstrat, iar aceste povești au fost puse pe hârtie după sute de ani, așa că nu știm sigur cât din ele e adevărat. Prima demonstrație păstrată a teoremei apare mai târziu, în <em>Elementele</em> lui Euclid.</p></div>
 
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p><strong>Ce cere testul (după manual)</strong> Enunți teorema lui Thales (paralela la o latură determină segmente proporționale), o aplici pe laturi și, dacă ți se cere, scrii și reciproca.</p></div><div><h3>Ce spun matematicienii</h3><p><strong>Ce mai e bine să știi</strong> În engleză, teorema se numește de obicei „intercept theorem”. Numele „teorema lui Thales” este folosit pentru ea în mai multe țări, dar în altele îl poartă un alt rezultat, cel al unghiului înscris în semicerc (care e drept; tu l-ai întâlnit la unitatea Cercul).</p></div></div>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p><strong>Ce cere testul (după manual)</strong> Enunți teorema lui Thales (paralela la o latură determină segmente proporționale), o aplici pe laturi și, dacă ți se cere, scrii și reciproca.</p></div><details class="pliat"><summary><b>Ce spun matematicienii</b><small>ce e nou sau diferit față de manual</small></summary><p><strong>Ce mai e bine să știi</strong> În engleză, teorema se numește de obicei „intercept theorem”. Numele „teorema lui Thales” este folosit pentru ea în mai multe țări, dar în altele îl poartă un alt rezultat, cel al unghiului înscris în semicerc (care e drept; tu l-ai întâlnit la unitatea Cercul).</p></details></div>
 
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Thales:</strong> dacă <strong>DE ∥ BC</strong> (D ∈ AB, E ∈ AC), atunci <strong>AD / DB = AE / EC</strong>, și <strong>AD / AB = AE / AC</strong>, și <strong>DB / AB = EC / AC</strong>.</li>
@@ -380,17 +397,18 @@ draw();
 <li><a href="https://mathshistory.st-andrews.ac.uk/Biographies/Thales/">Thales of Miletus</a> (MacTutor, Universitatea St Andrews): datele aproximative ale vieții, povestea cu piramida (Hieronymus, prin Diogenes Laertios; Plinius; Plutarh) și faptul că scrierile lui nu s-au păstrat.</li>
 <li><a href="https://en.wikipedia.org/wiki/Intercept_theorem">Intercept theorem</a> (Wikipedia): numele teoremei, atribuirea tradițională lui Thales și prima demonstrație din Elementele lui Euclid.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>teorema lui Thales</dt><dd>o paralelă la o latură a triunghiului determină pe celelalte două laturi segmente proporționale</dd>
 <dt>reciproca teoremei lui Thales</dt><dd>dacă pe două laturi segmentele sunt proporționale, dreapta determinată este paralelă cu a treia latură</dd>
 <dt>proporții derivate</dt><dd>proporții obținute dintr-o proporție dată, de exemplu prin adunarea numărătorului la numitor</dd>
 <dt>bisectoare</dt><dd>semidreaptă care împarte un unghi în două unghiuri congruente</dd>
 <dt>paralele neechidistante</dt><dd>drepte paralele care determină segmente proporționale pe două secante</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

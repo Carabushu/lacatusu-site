@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Chimie · Unitatea 3 · Lecția 3 din 4</p>
 <h1>De ce aleargă toți pe culoarul din interior?</h1>
 <p>Pentru că e drumul cel mai scurt. Electronii fac la fel: stau cât mai aproape de nucleu. Afli cum se așază în jurul lui, cum scrii <strong>configurația electronică</strong> și ce înseamnă <strong>dublet</strong> și <strong>octet</strong>.</p>
-<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 22 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Atomul de sodiu: nucleu și trei straturi de electroni, cu 2, 8 și 1 electroni">
 <g fill="none" stroke="rgba(255,255,255,.55)" stroke-width="2"><circle cx="200" cy="200" r="62"/><circle cx="200" cy="200" r="108"/><circle cx="200" cy="200" r="154"/></g>
@@ -42,11 +42,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#invelis">Învelișul</a><a href="#romania">În România</a><a href="#configuratie">Configurația</a><a href="#stabil">Dublet, octet</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#invelis">Învelișul</a><a href="#romania">În România</a><a href="#configuratie">Configurația</a><a href="#stabil">Dublet, octet</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Atomul de sodiu are 11 electroni. Cum crezi că stau ei în jurul nucleului?</p>
 <div class="ghici" data-ok="b">
@@ -57,6 +58,81 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-straturi">
+<h3>Laborator: așază electronii pe straturi</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: tu îi așezi</button></div>
+<div class="grid">
+<svg viewBox="0 0 400 400" role="img" aria-label="Atomul cu nucleul în centru și straturile de electroni K, L, M, N ca cercuri în jurul lui"></svg>
+<div>
+<div class="ctl ctl-ex"><span>Electroni (Z)</span><button data-d="-1" aria-label="scoate un electron">−</button><b data-v="z">1</b><button data-d="1" aria-label="adaugă un electron">+</button></div>
+<div class="ctl-joc" style="display:none;flex-wrap:wrap;gap:8px;margin-bottom:10px"><button data-s="0">pe K</button><button data-s="1">pe L</button><button data-s="2">pe M</button><button data-s="3">pe N</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+</div>
+<p class="src" style="margin-bottom:0">Model simplificat (cercuri pentru straturi), folosit la clasa a VII-a pentru primele 20 de elemente: K se umple cu 2 electroni, L cu 8, M cu 8, apoi începe N.</p>
+</div>
+<script>
+{
+const EL = [null,['H','hidrogen'],['He','heliu'],['Li','litiu'],['Be','beriliu'],['B','bor'],['C','carbon'],['N','azot'],['O','oxigen'],['F','fluor'],['Ne','neon'],['Na','sodiu'],['Mg','magneziu'],['Al','aluminiu'],['Si','siliciu'],['P','fosfor'],['S','sulf'],['Cl','clor'],['Ar','argon'],['K','potasiu'],['Ca','calciu']];
+const CAP = [2, 8, 8, 2], NAME = ['K', 'L', 'M', 'N'];
+const lab = document.getElementById('lab-straturi'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const conf = z => { const s = []; let l = z; for (const c of CAP) { if (l <= 0) break; s.push(Math.min(c, l)); l -= c; } return s; };
+const txt = s => s.map((k, i) => `${NAME[i]}: ${k}e⁻`).join(', ');
+function draw(sh, Z, hiLast) {
+  let g = '';
+  for (let i = 0; i < 4; i++) { const r = 70 + i * 38; g += `<circle cx="200" cy="200" r="${r}" fill="none" stroke="var(--line)" stroke-width="2" ${i >= sh.length ? 'stroke-dasharray="4 6"' : ''}/><text x="${200 + r * 0.72 + 6}" y="${200 - r * 0.72}" font-size="14" fill="currentColor">${NAME[i]}</text>`; }
+  sh.forEach((k, i) => { const r = 70 + i * 38;
+    for (let j = 0; j < k; j++) { const a = j / (i ? 8 : 2) * 2 * Math.PI - Math.PI / 2, last = hiLast && i === sh.length - 1 && j === k - 1;
+      g += `<circle cx="${200 + r * Math.cos(a)}" cy="${200 + r * Math.sin(a)}" r="${last ? 9 : 7}" fill="${last ? '#e85d04' : '#ffd166'}" stroke="#a07800"/>`; } });
+  g += `<circle cx="200" cy="200" r="30" fill="#c1121f"/><text x="200" y="207" font-size="20" fill="#fff" text-anchor="middle">+${Z}</text>`;
+  svg.innerHTML = g;
+}
+let z = 1;
+function explore() {
+  const s = conf(z), last = s[s.length - 1], i = s.length - 1, full = last === CAP[i];
+  draw(s, z, true);
+  lab.querySelector('[data-v="z"]').textContent = z;
+  let st = full ? (i === 0 ? '<b>Structură de dublet</b>: ultimul strat (K) e complet, cu 2 electroni. Atom stabil.' : (last === 8 ? '<b>Structură de octet</b>: 8 electroni pe ultimul strat. Atom stabil.' : 'Ultimul strat are 2 electroni.')) : `Ultimul strat (${NAME[i]}) e <b>în curs de completare</b>.`;
+  out.innerHTML = `<div class="big">${EL[z][0]}</div><b>${EL[z][1]}</b>, Z = ${z}: ${z} protoni și ${z} electroni<br><b>Configurația:</b> ${txt(s)}<br>Straturi ocupate: <b>${s.length}</b> · electroni pe ultimul strat: <b>${last}</b><br>${st}<br><span style="color:var(--mute)">Portocaliu = electronul distinctiv, cel adăugat față de elementul anterior.</span>`;
+}
+lab.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => { z = Math.max(1, Math.min(20, z + +b.dataset.d)); explore(); }));
+// Provocare
+let goal = 0, cur = [], round = 0, err = 0, total = 0;
+const POOL = [3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 19, 20];
+function newGoal() { goal = POOL[Math.floor(Math.random() * POOL.length)]; cur = []; err = 0; round++; show(''); }
+function show(msg) {
+  const n = cur.reduce((a, b) => a + b, 0);
+  draw(cur, goal, false);
+  out.innerHTML = `<b>Runda ${round}:</b> așază cei <b>${goal}</b> electroni ai atomului de <b>${EL[goal][1]}</b> (${EL[goal][0]}, Z = ${goal}). Apasă stratul pe care merge electronul următor.<br>Așezați: ${n} din ${goal}${n ? ' · ' + txt(cur) : ''}<div class="fb" style="margin-top:6px">${msg}</div>`;
+}
+lab.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => {
+  const n = cur.reduce((a, c) => a + c, 0); if (n >= goal) return;
+  const s = +b.dataset.s, want = cur.length && cur[cur.length - 1] < CAP[cur.length - 1] ? cur.length - 1 : cur.length;
+  if (s !== want) { err++; show(`<span style="color:var(--bad)">✘ Nu acolo.</span> ${s < want ? `Stratul ${NAME[s]} e deja plin (maxim ${CAP[s]} electroni aici).` : `Electronii ocupă întâi straturile apropiate de nucleu: ${NAME[want]} nu e încă plin.`}`); return; }
+  if (s === cur.length) cur.push(1); else cur[s]++;
+  const m = n + 1;
+  if (m === goal) { total++; const last = cur[cur.length - 1];
+    show(`<span style="color:var(--good)">✔ Gata${err ? '' : ', fără nicio greșeală'}!</span> ${EL[goal][0]}: ${txt(cur)}. ${cur.length} straturi ocupate, ${last} electroni pe ultimul strat. <button data-next>Alt element</button>`);
+    out.querySelector('[data-next]').onclick = newGoal; }
+  else show('<span style="color:var(--good)">✔</span>');
+}));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const joc = b.dataset.m === 'joc';
+  lab.querySelector('.ctl-ex').style.display = joc ? 'none' : ''; lab.querySelector('.ctl-joc').style.display = joc ? 'flex' : 'none';
+  if (joc) { round = 0; newGoal(); } else explore();
+}));
+explore();
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Învelișul, Configurația" data-min="7">
 <h2 id="invelis">Electronii, ținuți de nucleu</h2>
 <p><strong>Totalitatea electronilor dintr-un atom formează învelișul de electroni.</strong> Electronii se mișcă foarte repede în jurul nucleului.</p>
 <p>Ce îi ține acolo? <strong>Atracția electrică.</strong> Nucleul are sarcina <strong>+Z</strong>, iar învelișul <strong>−Z</strong>. Sarcinile de semn contrar se atrag, cele de același semn se resping. Atracția e cu atât mai puternică, cu cât particulele sunt <strong>mai aproape</strong>. De aceea electronii tind să stea <strong>cât mai aproape de nucleu</strong>.</p>
@@ -221,80 +297,16 @@ Pasi.porneste(document.getElementById('anim-umplere'), {
 </script>
 
 
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>La clasa a VII-a lucrezi cu primele 20 de elemente: straturile se umplu cu <strong>2, 8, 8</strong>, apoi electronii 19 și 20 merg pe <strong>N</strong> (potasiul: K 2, L 8, M 8, N 1).</p></div><div><h3>Ce știe știința azi</h3><p>Stratul M poate primi până la 18 electroni (2 · 3²), dar după primii 8 e mai „ieftin” energetic pentru electron să înceapă stratul N. Locurile rămase pe M se ocupă abia de la elementul 21 (scandiul), lucru pe care îl vei învăța la liceu.</p></div></div>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>La clasa a VII-a lucrezi cu primele 20 de elemente: straturile se umplu cu <strong>2, 8, 8</strong>, apoi electronii 19 și 20 merg pe <strong>N</strong> (potasiul: K 2, L 8, M 8, N 1).</p></div><details class="pliat"><summary><b>Ce știe știința azi</b><small>ce e nou sau diferit față de manual</small></summary><p>Stratul M poate primi până la 18 electroni (2 · 3²), dar după primii 8 e mai „ieftin” energetic pentru electron să înceapă stratul N. Locurile rămase pe M se ocupă abia de la elementul 21 (scandiul), lucru pe care îl vei învăța la liceu.</p></details></div>
 
-<div class="lab" id="lab-straturi">
-<h3>Laborator: așază electronii pe straturi</h3>
-<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: tu îi așezi</button></div>
-<div class="grid">
-<svg viewBox="0 0 400 400" role="img" aria-label="Atomul cu nucleul în centru și straturile de electroni K, L, M, N ca cercuri în jurul lui"></svg>
-<div>
-<div class="ctl ctl-ex"><span>Electroni (Z)</span><button data-d="-1" aria-label="scoate un electron">−</button><b data-v="z">1</b><button data-d="1" aria-label="adaugă un electron">+</button></div>
-<div class="ctl-joc" style="display:none;flex-wrap:wrap;gap:8px;margin-bottom:10px"><button data-s="0">pe K</button><button data-s="1">pe L</button><button data-s="2">pe M</button><button data-s="3">pe N</button></div>
-<div class="out" aria-live="polite"></div>
-</div>
-</div>
-<p class="src" style="margin-bottom:0">Model simplificat (cercuri pentru straturi), folosit la clasa a VII-a pentru primele 20 de elemente: K se umple cu 2 electroni, L cu 8, M cu 8, apoi începe N.</p>
-</div>
-<script>
-{
-const EL = [null,['H','hidrogen'],['He','heliu'],['Li','litiu'],['Be','beriliu'],['B','bor'],['C','carbon'],['N','azot'],['O','oxigen'],['F','fluor'],['Ne','neon'],['Na','sodiu'],['Mg','magneziu'],['Al','aluminiu'],['Si','siliciu'],['P','fosfor'],['S','sulf'],['Cl','clor'],['Ar','argon'],['K','potasiu'],['Ca','calciu']];
-const CAP = [2, 8, 8, 2], NAME = ['K', 'L', 'M', 'N'];
-const lab = document.getElementById('lab-straturi'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
-const conf = z => { const s = []; let l = z; for (const c of CAP) { if (l <= 0) break; s.push(Math.min(c, l)); l -= c; } return s; };
-const txt = s => s.map((k, i) => `${NAME[i]}: ${k}e⁻`).join(', ');
-function draw(sh, Z, hiLast) {
-  let g = '';
-  for (let i = 0; i < 4; i++) { const r = 70 + i * 38; g += `<circle cx="200" cy="200" r="${r}" fill="none" stroke="var(--line)" stroke-width="2" ${i >= sh.length ? 'stroke-dasharray="4 6"' : ''}/><text x="${200 + r * 0.72 + 6}" y="${200 - r * 0.72}" font-size="14" fill="currentColor">${NAME[i]}</text>`; }
-  sh.forEach((k, i) => { const r = 70 + i * 38;
-    for (let j = 0; j < k; j++) { const a = j / (i ? 8 : 2) * 2 * Math.PI - Math.PI / 2, last = hiLast && i === sh.length - 1 && j === k - 1;
-      g += `<circle cx="${200 + r * Math.cos(a)}" cy="${200 + r * Math.sin(a)}" r="${last ? 9 : 7}" fill="${last ? '#e85d04' : '#ffd166'}" stroke="#a07800"/>`; } });
-  g += `<circle cx="200" cy="200" r="30" fill="#c1121f"/><text x="200" y="207" font-size="20" fill="#fff" text-anchor="middle">+${Z}</text>`;
-  svg.innerHTML = g;
-}
-let z = 1;
-function explore() {
-  const s = conf(z), last = s[s.length - 1], i = s.length - 1, full = last === CAP[i];
-  draw(s, z, true);
-  lab.querySelector('[data-v="z"]').textContent = z;
-  let st = full ? (i === 0 ? '<b>Structură de dublet</b>: ultimul strat (K) e complet, cu 2 electroni. Atom stabil.' : (last === 8 ? '<b>Structură de octet</b>: 8 electroni pe ultimul strat. Atom stabil.' : 'Ultimul strat are 2 electroni.')) : `Ultimul strat (${NAME[i]}) e <b>în curs de completare</b>.`;
-  out.innerHTML = `<div class="big">${EL[z][0]}</div><b>${EL[z][1]}</b>, Z = ${z}: ${z} protoni și ${z} electroni<br><b>Configurația:</b> ${txt(s)}<br>Straturi ocupate: <b>${s.length}</b> · electroni pe ultimul strat: <b>${last}</b><br>${st}<br><span style="color:var(--mute)">Portocaliu = electronul distinctiv, cel adăugat față de elementul anterior.</span>`;
-}
-lab.querySelectorAll('[data-d]').forEach(b => b.addEventListener('click', () => { z = Math.max(1, Math.min(20, z + +b.dataset.d)); explore(); }));
-// Provocare
-let goal = 0, cur = [], round = 0, err = 0, total = 0;
-const POOL = [3, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 19, 20];
-function newGoal() { goal = POOL[Math.floor(Math.random() * POOL.length)]; cur = []; err = 0; round++; show(''); }
-function show(msg) {
-  const n = cur.reduce((a, b) => a + b, 0);
-  draw(cur, goal, false);
-  out.innerHTML = `<b>Runda ${round}:</b> așază cei <b>${goal}</b> electroni ai atomului de <b>${EL[goal][1]}</b> (${EL[goal][0]}, Z = ${goal}). Apasă stratul pe care merge electronul următor.<br>Așezați: ${n} din ${goal}${n ? ' · ' + txt(cur) : ''}<div class="fb" style="margin-top:6px">${msg}</div>`;
-}
-lab.querySelectorAll('[data-s]').forEach(b => b.addEventListener('click', () => {
-  const n = cur.reduce((a, c) => a + c, 0); if (n >= goal) return;
-  const s = +b.dataset.s, want = cur.length && cur[cur.length - 1] < CAP[cur.length - 1] ? cur.length - 1 : cur.length;
-  if (s !== want) { err++; show(`<span style="color:var(--bad)">✘ Nu acolo.</span> ${s < want ? `Stratul ${NAME[s]} e deja plin (maxim ${CAP[s]} electroni aici).` : `Electronii ocupă întâi straturile apropiate de nucleu: ${NAME[want]} nu e încă plin.`}`); return; }
-  if (s === cur.length) cur.push(1); else cur[s]++;
-  const m = n + 1;
-  if (m === goal) { total++; const last = cur[cur.length - 1];
-    show(`<span style="color:var(--good)">✔ Gata${err ? '' : ', fără nicio greșeală'}!</span> ${EL[goal][0]}: ${txt(cur)}. ${cur.length} straturi ocupate, ${last} electroni pe ultimul strat. <button data-next>Alt element</button>`);
-    out.querySelector('[data-next]').onclick = newGoal; }
-  else show('<span style="color:var(--good)">✔</span>');
-}));
-lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
-  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  const joc = b.dataset.m === 'joc';
-  lab.querySelector('.ctl-ex').style.display = joc ? 'none' : ''; lab.querySelector('.ctl-joc').style.display = joc ? 'flex' : 'none';
-  if (joc) { round = 0; newGoal(); } else explore();
-}));
-explore();
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: așază electronii pe straturi</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="configuratie"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Dublet, octet" data-min="4">
 <h2 id="stabil">Dublet și octet: straturi complete</h2>
 <div class="cards"><div><b>Strat complet ocupat</b>are numărul maxim de electroni pe care îl poate primi.</div><div><b>Strat în curs de completare</b>are mai puțini electroni decât maximul.</div><div><b>Dublet</b>2 electroni pe ultimul strat, când acesta e K (heliul). Structură stabilă.</div><div><b>Octet</b>8 electroni pe ultimul strat (neonul, argonul). Structură stabilă.</div></div>
 <p>Heliul are stratul K plin. Următorul element, litiul, își pune electronul distinctiv pe un strat nou, L. Neonul are L plin (octet), iar sodiul începe stratul M. Atomii cu dublet sau octet sunt foarte stabili: de aceea heliul, neonul și argonul aproape că nu reacționează cu nimic.</p>
@@ -305,6 +317,9 @@ explore();
 <div class="mini" data-at="stabil"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Învelișul de electroni</strong> = toți electronii unui atom. Sunt atrași de nucleu (+Z) și stau cât mai aproape de el.</li>
@@ -351,10 +366,11 @@ explore();
 <li><a href="https://en.wikipedia.org/wiki/Bohr_magneton">Bohr magneton</a> (Wikipedia): denumirea de magneton Bohr–Procopiu.</li>
 <li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>înveliș de electroni</dt><dd>totalitatea electronilor dintr-un atom</dd>
 <dt>strat electronic</dt><dd>nivel pe care stau electronii (K, L, M…); primește cel mult 2n² electroni</dd>
@@ -362,7 +378,7 @@ explore();
 <dt>electron distinctiv</dt><dd>electronul în plus față de elementul anterior</dd>
 <dt>dublet</dt><dd>2 electroni pe ultimul strat (K); structură stabilă</dd>
 <dt>octet</dt><dd>8 electroni pe ultimul strat; structură stabilă</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de chimie.</p></div>
 </aside>
 </div></main>

@@ -21,13 +21,13 @@
 </head>
 <!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
 <body class="fiz" data-lesson="unde-sunet-recap">
-<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test-final">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
 <section class="hero" style="background:#5a2d91"><div class="wrap">
 <div>
 <p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 6 · Recapitulare</p>
 <h1>Ești gata de testul despre unde, cutremure și sunet?</h1>
 <p>Toată unitatea pe o singură pagină: <strong>undele mecanice</strong>, <strong>undele seismice</strong>, <strong>valurile</strong>, <strong>sunetul</strong> cu <strong>producerea</strong>, <strong>caracteristicile</strong>, <strong>percepția</strong>, <strong>ecoul</strong> și <strong>calitățile</strong> lui. La final găsești <strong>10 teste cu notă</strong>, ca la școală.</p>
-<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Formulele unității: ν = 1 / T, λ = c · T, d = c · t și d = c · t / 2">
 <path d="M20 110 Q60 40 100 110 T180 110 T260 110 T340 110" fill="none" stroke="#fff" stroke-width="5"/>
@@ -37,11 +37,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#notiuni">Noțiuni</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#notiuni">Noțiuni</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test-final">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Care dintre aceste afirmații este FALSĂ?</p>
 <div class="ghici" data-ok="a">
@@ -51,6 +52,52 @@
 <p><strong>a)</strong> Undele sonore <strong>nu</strong> se propagă prin vid: au nevoie de un mediu elastic. Celelalte două afirmații sunt adevărate. Dacă ai ezitat, recitește tabelul de mai jos.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-potriveste-unde">
+<h3>Laborator: potrivește noțiunea cu descrierea (unde și sunet)</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: potrivește tot</button></div>
+<div class="grid"><div class="tabs" data-k="a" style="flex-direction:column;align-items:stretch"></div><div class="tabs" data-k="b" style="flex-direction:column;align-items:stretch"></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">În provocare: atinge întâi o noțiune din stânga, apoi descrierea ei din dreapta.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-potriveste-unde'), out = lab.querySelector('.out');
+const P = [['Unda mecanică', 'propagarea unei perturbații într-un mediu elastic', 'unde-mecanice'], ['Frecvența', 'ν = 1 / T, în hertzi', 'unde-mecanice'], ['Unda longitudinală', 'oscilația are direcția propagării (sunetul)', 'unde-mecanice'], ['Hipocentrul', 'sursa cutremurului, în interiorul Pământului', 'unde-seismice'], ['Undele P', 'primele ajunse la seismograf, longitudinale', 'unde-seismice'], ['Tsunami', 'val seismic care se propagă prin toată masa apei', 'valuri'], ['Sunetul', 'senzația auditivă produsă de undele sonore; nu se propagă în vid', 'sunetul'], ['Corzile vocale', 'sursa sonoră a vocii, în laringe', 'producerea-sunetelor'], ['Lungimea de undă', 'λ = c · T = c / ν', 'caracteristicile-sunetului'], ['Ultrasunetele', 'frecvențe peste 20 kHz, nu se aud', 'caracteristicile-sunetului'], ['Timpanul', 'membrana care vibrează prima în ureche', 'perceptia-sunetelor'], ['Ecoul', 'sunet reflectat auzit separat, t > 0,1 s', 'ecoul'], ['Timbrul', 'calitatea care deosebește două instrumente care cântă aceeași notă', 'calitatile-sunetului']];
+let mode = 'ex', A = [], B = [], selA = null, done = new Set(), miss = 0;
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+function render() {
+  const ca = lab.querySelector('[data-k="a"]'), cb = lab.querySelector('[data-k="b"]');
+  if (mode === 'ex') {
+    ca.innerHTML = P.map((p, i) => `<button data-i="${i}" aria-pressed="${selA === i}">${p[0]}</button>`).join(''); cb.innerHTML = '';
+    lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { selA = +b.dataset.i; render(); const p = P[selA]; out.innerHTML = `<b>${p[0]}</b>: ${p[1]}. <a href="${p[2]}.html">Recitește lecția</a>`; });
+    return;
+  }
+  ca.innerHTML = A.map(i => `<button data-a="${i}" aria-pressed="${selA === i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][0]}</button>`).join('');
+  cb.innerHTML = B.map(i => `<button data-b="${i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][1]}</button>`).join('');
+  lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { selA = +b.dataset.a; render(); });
+  lab.querySelectorAll('[data-b]').forEach(b => b.onclick = () => {
+    if (selA === null) { out.textContent = 'Alege întâi o noțiune din stânga.'; return; }
+    const j = +b.dataset.b;
+    if (j === selA) { done.add(j); out.innerHTML = `<span style="color:var(--good)">✔ ${P[j][0]}: ${P[j][1]}.</span>`; }
+    else { miss++; out.innerHTML = `<span style="color:var(--bad)">✘ „${P[j][1]}” nu se potrivește cu „${P[selA][0]}”.</span>`; }
+    selA = null;
+    if (done.size === P.length) out.innerHTML = `<span style="color:var(--good)">✔ Gata! Ai potrivit toate cele ${P.length} perechi, cu ${miss} ${miss === 1 ? 'greșeală' : 'greșeli'}.</span> <button data-again>Încă o dată</button>`;
+    render(); const ag = out.querySelector('[data-again]'); if (ag) ag.onclick = start;
+  });
+}
+function start() { A = sh(P.map((p, i) => i)); B = sh(P.map((p, i) => i)); done = new Set(); selA = null; miss = 0; out.textContent = 'Atinge o noțiune din stânga.'; render(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; selA = null; if (mode === 'joc') start(); else { out.textContent = 'Atinge o noțiune ca să vezi ce înseamnă.'; render(); }
+}));
+out.textContent = 'Atinge o noțiune ca să vezi ce înseamnă.'; render();
+}
+</script>
+
+
 
 <h2 id="notiuni">Tot ce trebuie să știi, într-un tabel</h2>
 <table>
@@ -114,52 +161,14 @@
 </tr>
 </tbody>
 </table>
-<div class="lab" id="lab-potriveste-unde">
-<h3>Laborator: potrivește noțiunea cu descrierea (unde și sunet)</h3>
-<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: potrivește tot</button></div>
-<div class="grid"><div class="tabs" data-k="a" style="flex-direction:column;align-items:stretch"></div><div class="tabs" data-k="b" style="flex-direction:column;align-items:stretch"></div></div>
-<div class="out" aria-live="polite"></div>
-<p class="src" style="margin-bottom:0">În provocare: atinge întâi o noțiune din stânga, apoi descrierea ei din dreapta.</p>
-</div>
-<script>
-{
-const lab = document.getElementById('lab-potriveste-unde'), out = lab.querySelector('.out');
-const P = [['Unda mecanică', 'propagarea unei perturbații într-un mediu elastic', 'unde-mecanice'], ['Frecvența', 'ν = 1 / T, în hertzi', 'unde-mecanice'], ['Unda longitudinală', 'oscilația are direcția propagării (sunetul)', 'unde-mecanice'], ['Hipocentrul', 'sursa cutremurului, în interiorul Pământului', 'unde-seismice'], ['Undele P', 'primele ajunse la seismograf, longitudinale', 'unde-seismice'], ['Tsunami', 'val seismic care se propagă prin toată masa apei', 'valuri'], ['Sunetul', 'senzația auditivă produsă de undele sonore; nu se propagă în vid', 'sunetul'], ['Corzile vocale', 'sursa sonoră a vocii, în laringe', 'producerea-sunetelor'], ['Lungimea de undă', 'λ = c · T = c / ν', 'caracteristicile-sunetului'], ['Ultrasunetele', 'frecvențe peste 20 kHz, nu se aud', 'caracteristicile-sunetului'], ['Timpanul', 'membrana care vibrează prima în ureche', 'perceptia-sunetelor'], ['Ecoul', 'sunet reflectat auzit separat, t > 0,1 s', 'ecoul'], ['Timbrul', 'calitatea care deosebește două instrumente care cântă aceeași notă', 'calitatile-sunetului']];
-let mode = 'ex', A = [], B = [], selA = null, done = new Set(), miss = 0;
-const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
-function render() {
-  const ca = lab.querySelector('[data-k="a"]'), cb = lab.querySelector('[data-k="b"]');
-  if (mode === 'ex') {
-    ca.innerHTML = P.map((p, i) => `<button data-i="${i}" aria-pressed="${selA === i}">${p[0]}</button>`).join(''); cb.innerHTML = '';
-    lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { selA = +b.dataset.i; render(); const p = P[selA]; out.innerHTML = `<b>${p[0]}</b>: ${p[1]}. <a href="${p[2]}.html">Recitește lecția</a>`; });
-    return;
-  }
-  ca.innerHTML = A.map(i => `<button data-a="${i}" aria-pressed="${selA === i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][0]}</button>`).join('');
-  cb.innerHTML = B.map(i => `<button data-b="${i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][1]}</button>`).join('');
-  lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { selA = +b.dataset.a; render(); });
-  lab.querySelectorAll('[data-b]').forEach(b => b.onclick = () => {
-    if (selA === null) { out.textContent = 'Alege întâi o noțiune din stânga.'; return; }
-    const j = +b.dataset.b;
-    if (j === selA) { done.add(j); out.innerHTML = `<span style="color:var(--good)">✔ ${P[j][0]}: ${P[j][1]}.</span>`; }
-    else { miss++; out.innerHTML = `<span style="color:var(--bad)">✘ „${P[j][1]}” nu se potrivește cu „${P[selA][0]}”.</span>`; }
-    selA = null;
-    if (done.size === P.length) out.innerHTML = `<span style="color:var(--good)">✔ Gata! Ai potrivit toate cele ${P.length} perechi, cu ${miss} ${miss === 1 ? 'greșeală' : 'greșeli'}.</span> <button data-again>Încă o dată</button>`;
-    render(); const ag = out.querySelector('[data-again]'); if (ag) ag.onclick = start;
-  });
-}
-function start() { A = sh(P.map((p, i) => i)); B = sh(P.map((p, i) => i)); done = new Set(); selA = null; miss = 0; out.textContent = 'Atinge o noțiune din stânga.'; render(); }
-lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
-  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  mode = b.dataset.m; selA = null; if (mode === 'joc') start(); else { out.textContent = 'Atinge o noțiune ca să vezi ce înseamnă.'; render(); }
-}));
-out.textContent = 'Atinge o noțiune ca să vezi ce înseamnă.'; render();
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: potrivește noțiunea cu descrierea (unde și sunet)</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="notiuni"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Testul, Teste" data-min="6">
 <h2 id="test">Cum arată testul din manual</h2>
 <p>Testul de la sfârșitul unității durează <strong>50 de minute</strong>, cu <strong>1 punct din oficiu</strong>: completarea elementelor unui cutremur pe un desen, desenarea undelor transversală și longitudinală, calcul de distanță minimă pentru ecou și lungimi de undă pentru frecvențele auzite de oameni și animale. Iată cerințe de același tip, rezolvate:</p>
 <div class="box"><h3>Exemplu rezolvat: trei cerințe de test</h3><p><strong>1. Completează:</strong> „… este punctul de pe suprafața Pământului situat deasupra hipocentrului.” → <strong>epicentrul</strong>.</p>
@@ -180,6 +189,9 @@ out.textContent = 'Atinge o noțiune ca să vezi ce înseamnă.'; render();
 <div class="mini" data-at="teste"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Unda mecanică</strong> transportă <strong>energie</strong>, nu substanță; nu merge prin <strong>vid</strong>; <strong>ν = 1 / T</strong> (Hz).</li>
@@ -206,7 +218,7 @@ out.textContent = 'Atinge o noțiune ca să vezi ce înseamnă.'; render();
 <li><s>„Frecvența mare = sunet tare.”</s> <strong>Frecvența mare = sunet înalt; tăria vine din amplitudine.</strong></li>
 </ul>
 
-<h2 id="test">Verifică-te</h2>
+<h2 id="test-final">Verifică-te</h2>
 <p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
 <div id="quiz"></div>
 <p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u6.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 6).</p>
@@ -218,17 +230,18 @@ out.textContent = 'Atinge o noțiune ca să vezi ce înseamnă.'; render();
 <li>Manualul de fizică pentru clasa a VII-a, Capitolul VI „Unde mecanice. Sunetul” (Rezumat, activități de evaluare, testul de evaluare).</li>
 <li>Faptele suplimentare și sursele lor sunt în fiecare lecție a unității.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>undă mecanică</dt><dd>propagarea unei perturbații într-un mediu elastic</dd>
 <dt>frecvență</dt><dd>ν = 1 / T, în hertzi</dd>
 <dt>lungime de undă</dt><dd>λ = c · T = c / ν</dd>
 <dt>ecou</dt><dd>sunet reflectat, auzit separat, când t &gt; 0,1 s</dd>
 <dt>timbru</dt><dd>calitatea care deosebește sunete de aceeași înălțime, durată și tărie</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
 </aside>
 </div></main>

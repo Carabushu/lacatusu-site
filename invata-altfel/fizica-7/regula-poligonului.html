@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 2 · Lecția 9 din 10</p>
 <h1>Cum compui cinci forțe fără să construiești patru paralelograme?</h1>
 <p>Când sunt mai multe forțe, e mai simplu să le așezi <strong>una după alta</strong>. Afli <strong>regula poligonului</strong> și două cazuri speciale: forțele pe aceeași dreaptă, în același sens sau în sensuri opuse.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 18 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Trei forțe așezate una după alta și rezultanta care închide poligonul">
 <g stroke="#fff" stroke-width="6" stroke-linecap="round" fill="#fff">
@@ -40,11 +40,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#poligon">Regula</a><a href="#cazuri">Aceeași dreaptă</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#poligon">Regula</a><a href="#cazuri">Aceeași dreaptă</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cinci forțe acționează într-un punct: 8 N spre Est, 10 N spre Nord, 20 N spre Vest, 6 N spre Sud și 4 N spre Sud. Cât crezi că e rezultanta?</p>
 <div class="ghici" data-ok="b">
@@ -55,12 +56,8 @@
 </details>
 </div>
 
-<h2 id="poligon">Regula poligonului</h2>
-<p>Rezultanta a două forțe se poate obține și așezând forțele <strong>una după alta</strong>: în vârful primei forțe pui originea celei de-a doua. Rezultatul este același ca la regula paralelogramului. Pentru două forțe, asta este un caz particular al <strong>regulii poligonului</strong>, folosită când compui <strong>mai multe</strong> forțe.</p>
-<div class="box"><h3>Regula poligonului</h3><p>Suma vectorială a mai multor vectori așezați unul după altul este vectorul care unește <strong>originea primului</strong> cu <strong>vârful ultimului</strong>, cu sensul spre vârful ultimului.</p></div>
-
-<ol class="chain"><li>Desenezi prima forță, la scară.</li><li>În vârful ei pui originea celei de-a doua; apoi în vârful celei de-a doua originea celei de-a treia și tot așa.</li><li>Rezultanta este forța care <strong>închide poligonul</strong>: de la originea primei la vârful ultimei.</li></ol>
-<p>Încearcă: adaugă pe rând forțele din problema de la început.</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-poligon">
 <h3>Laborator: forțele una după alta</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: află rezultanta</button></div>
@@ -124,9 +121,21 @@ boxes(); draw();
 </script>
 
 
+
+<h2 id="poligon">Regula poligonului</h2>
+<p>Rezultanta a două forțe se poate obține și așezând forțele <strong>una după alta</strong>: în vârful primei forțe pui originea celei de-a doua. Rezultatul este același ca la regula paralelogramului. Pentru două forțe, asta este un caz particular al <strong>regulii poligonului</strong>, folosită când compui <strong>mai multe</strong> forțe.</p>
+<div class="box"><h3>Regula poligonului</h3><p>Suma vectorială a mai multor vectori așezați unul după altul este vectorul care unește <strong>originea primului</strong> cu <strong>vârful ultimului</strong>, cu sensul spre vârful ultimului.</p></div>
+
+<ol class="chain"><li>Desenezi prima forță, la scară.</li><li>În vârful ei pui originea celei de-a doua; apoi în vârful celei de-a doua originea celei de-a treia și tot așa.</li><li>Rezultanta este forța care <strong>închide poligonul</strong>: de la originea primei la vârful ultimei.</li></ol>
+<p>Încearcă: adaugă pe rând forțele din problema de la început.</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: forțele una după alta</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="mini" data-at="poligon"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Aceeași dreaptă" data-min="5">
 <h2 id="cazuri">Forțe pe aceeași dreaptă</h2>
 <div class="cards"><div><b>Aceeași direcție, același sens</b>(de ex. 3 N și 5 N): rezultanta are aceeași direcție și sens, iar mărimea <strong>R = F₁ + F₂</strong> = 8 N.</div><div><b>Aceeași direcție, sensuri contrare</b>(3 N și 5 N): rezultanta are sensul forței mai mari, iar mărimea <strong>R = |F₁ − F₂|</strong> = 2 N.</div><div><b>Aceeași direcție, același modul, sensuri contrare</b>: <strong>R = 0</strong>. Corpul nu-și schimbă starea de mișcare: rămâne în repaus sau își păstrează viteza constantă.</div></div>
 
@@ -137,6 +146,9 @@ boxes(); draw();
 <div class="mini" data-at="cazuri"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Regula poligonului</strong>: forțele se așază <strong>una după alta</strong>; rezultanta unește <strong>originea primei cu vârful ultimei</strong>.</li>
@@ -173,14 +185,15 @@ boxes(); draw();
 <li>Manualul de fizică pentru clasa a VII-a, Capitolul II, lecția „Extindere: regula poligonului pentru compunerea mai multor vectori” și Activitățile de evaluare (problema cu forțele spre Est, Nord, Vest, Sud).</li>
 <li>Desenul și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>regula poligonului</dt><dd>metoda de compunere a mai multor forțe, așezate una după alta</dd>
 <dt>rezultantă</dt><dd>forța care închide poligonul și produce același efect ca sistemul</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
 </aside>
 </div></main>

@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 4 din 5</p>
 <h1>Cum desenezi un hexagon perfect doar cu un compas?</h1>
 <p>Afli ce este un <strong>poligon regulat</strong>, cum calculezi <strong>unghiurile</strong> și <strong>arcele</strong> lui și cum construiești, cu rigla și compasul, <strong>pătratul</strong>, <strong>hexagonul regulat</strong> și <strong>triunghiul echilateral</strong> înscrise într-un cerc.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 24 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un hexagon regulat înscris într-un cerc, împărțit în șase triunghiuri echilaterale">
 <circle cx="200" cy="190" r="140" fill="rgba(255,255,255,.1)" stroke="#fff" stroke-width="5"/>
@@ -38,11 +38,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiții</a><a href="#unghiuri">Unghiuri</a><a href="#constructii">Construcții</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#definitie">Definiții</a><a href="#unghiuri">Unghiuri</a><a href="#constructii">Construcții</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Iei în compas exact raza unui cerc și o „plimbi” pe cerc, din punct în punct. De câte ori încape până te întorci de unde ai plecat?</p>
 <div class="ghici" data-ok="b">
@@ -53,78 +54,8 @@
 </details>
 </div>
 
-<h2 id="definitie">Poligon înscris, poligon regulat</h2>
-<div class="cards"><div><b>Poligon înscris</b>un poligon cu <strong>toate vârfurile pe un cerc</strong>. Spunem atunci că cercul este <strong>circumscris</strong> poligonului.</div><div><b>Poligon regulat</b>un poligon <strong>convex</strong> cu <strong>toate laturile congruente</strong> și <strong>toate unghiurile congruente</strong>.</div><div><b>Exemple</b>triunghiul echilateral (3 laturi), pătratul (4), hexagonul regulat (6).</div></div>
-
-<div class="box"><h3>Teorema</h3><p><strong>Orice poligon regulat se poate înscrie într-un cerc.</strong> Centrul acestui cerc se numește și <strong>centrul poligonului</strong>: în el se întâlnesc mediatoarele laturilor și bisectoarele unghiurilor.</p></div>
-<p>Iar dacă un poligon este deja înscris într-un cerc, îți ajunge <strong>o singură</strong> condiție ca să fie regulat:</p>
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul spune că un poligon înscris într-un cerc este regulat dacă are <strong>toate laturile congruente</strong> sau dacă are <strong>toate unghiurile congruente</strong>. Prima afirmație e adevărată pentru orice număr de laturi: laturi egale ⇒ arce egale ⇒ unghiuri egale.</p></div><div><h3>Ce spun matematicienii</h3><p>A doua este adevărată <strong>doar când poligonul are un număr impar de laturi</strong>. Un <strong>dreptunghi</strong> care nu e pătrat are toate unghiurile drepte (deci congruente) și toate vârfurile pe un cerc, dar <strong>nu</strong> este poligon regulat. La fel se pot construi hexagoane sau octogoane înscrise, cu unghiuri egale, dar laturi alternativ lungi și scurte. La test, sigur e să folosești criteriul cu <strong>laturile</strong>.</p></div></div>
-
-<div class="mini" data-at="definitie"></div>
-
-
-<h2 id="unghiuri">Unghiurile și arcele unui poligon regulat</h2>
-<div class="box"><h3>Formulele (n = numărul de laturi, n ≥ 3)</h3><ul>
-<li>fiecare <strong>unghi</strong> al poligonului regulat: <strong>(n − 2) · 180° : n</strong>;</li>
-<li>laturile împart cercul circumscris în <strong>n arce congruente</strong>, fiecare de <strong>360° : n</strong>, iar fiecare <strong>unghi la centru</strong> dintre două vârfuri consecutive are tot <strong>360° : n</strong>.</li>
-</ul></div>
-<p><strong>De unde vine (n − 2) · 180°?</strong> Din un vârf poți duce diagonale care împart poligonul în n − 2 triunghiuri, fiecare cu 180°. Suma tuturor unghiurilor este (n − 2) · 180°, iar la poligonul regulat ele sunt egale.</p>
-<p><strong>Un drum mai scurt:</strong> unghiul <strong>exterior</strong> (suplementul unui unghi al poligonului) are la poligonul regulat <strong>360° : n</strong>, pentru că unghiurile exterioare însumează 360°. De exemplu, la pentagonul regulat: exterior 72°, interior 180° − 72° = <strong>108°</strong>.</p>
-<table>
-<thead>
-<tr>
-<th>Poligonul regulat</th>
-<th>n</th>
-<th>Arcul (unghiul la centru)</th>
-<th>Unghiul poligonului</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>triunghi echilateral</td>
-<td>3</td>
-<td>120°</td>
-<td>60°</td>
-</tr>
-<tr>
-<td>pătrat</td>
-<td>4</td>
-<td>90°</td>
-<td>90°</td>
-</tr>
-<tr>
-<td>pentagon</td>
-<td>5</td>
-<td>72°</td>
-<td>108°</td>
-</tr>
-<tr>
-<td>hexagon</td>
-<td>6</td>
-<td>60°</td>
-<td>120°</td>
-</tr>
-<tr>
-<td>octogon</td>
-<td>8</td>
-<td>45°</td>
-<td>135°</td>
-</tr>
-<tr>
-<td>decagon</td>
-<td>10</td>
-<td>36°</td>
-<td>144°</td>
-</tr>
-<tr>
-<td>dodecagon</td>
-<td>12</td>
-<td>30°</td>
-<td>150°</td>
-</tr>
-</tbody>
-</table>
-<p>Denumiri: pentagon (5), hexagon (6), heptagon (7), octogon (8), eneagon (9), decagon (10), dodecagon (12), icosagon (20).</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-poligon">
 <h3>Laborator: poligonul regulat înscris</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
@@ -216,6 +147,84 @@ draw();
 </script>
 
 
+
+<h2 id="definitie">Poligon înscris, poligon regulat</h2>
+<div class="cards"><div><b>Poligon înscris</b>un poligon cu <strong>toate vârfurile pe un cerc</strong>. Spunem atunci că cercul este <strong>circumscris</strong> poligonului.</div><div><b>Poligon regulat</b>un poligon <strong>convex</strong> cu <strong>toate laturile congruente</strong> și <strong>toate unghiurile congruente</strong>.</div><div><b>Exemple</b>triunghiul echilateral (3 laturi), pătratul (4), hexagonul regulat (6).</div></div>
+
+<div class="box"><h3>Teorema</h3><p><strong>Orice poligon regulat se poate înscrie într-un cerc.</strong> Centrul acestui cerc se numește și <strong>centrul poligonului</strong>: în el se întâlnesc mediatoarele laturilor și bisectoarele unghiurilor.</p></div>
+<p>Iar dacă un poligon este deja înscris într-un cerc, îți ajunge <strong>o singură</strong> condiție ca să fie regulat:</p>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul spune că un poligon înscris într-un cerc este regulat dacă are <strong>toate laturile congruente</strong> sau dacă are <strong>toate unghiurile congruente</strong>. Prima afirmație e adevărată pentru orice număr de laturi: laturi egale ⇒ arce egale ⇒ unghiuri egale.</p></div><details class="pliat"><summary><b>Ce spun matematicienii</b><small>ce e nou sau diferit față de manual</small></summary><p>A doua este adevărată <strong>doar când poligonul are un număr impar de laturi</strong>. Un <strong>dreptunghi</strong> care nu e pătrat are toate unghiurile drepte (deci congruente) și toate vârfurile pe un cerc, dar <strong>nu</strong> este poligon regulat. La fel se pot construi hexagoane sau octogoane înscrise, cu unghiuri egale, dar laturi alternativ lungi și scurte. La test, sigur e să folosești criteriul cu <strong>laturile</strong>.</p></details></div>
+
+<div class="mini" data-at="definitie"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Unghiuri, Construcții" data-min="5">
+<h2 id="unghiuri">Unghiurile și arcele unui poligon regulat</h2>
+<div class="box"><h3>Formulele (n = numărul de laturi, n ≥ 3)</h3><ul>
+<li>fiecare <strong>unghi</strong> al poligonului regulat: <strong>(n − 2) · 180° : n</strong>;</li>
+<li>laturile împart cercul circumscris în <strong>n arce congruente</strong>, fiecare de <strong>360° : n</strong>, iar fiecare <strong>unghi la centru</strong> dintre două vârfuri consecutive are tot <strong>360° : n</strong>.</li>
+</ul></div>
+<p><strong>De unde vine (n − 2) · 180°?</strong> Din un vârf poți duce diagonale care împart poligonul în n − 2 triunghiuri, fiecare cu 180°. Suma tuturor unghiurilor este (n − 2) · 180°, iar la poligonul regulat ele sunt egale.</p>
+<p><strong>Un drum mai scurt:</strong> unghiul <strong>exterior</strong> (suplementul unui unghi al poligonului) are la poligonul regulat <strong>360° : n</strong>, pentru că unghiurile exterioare însumează 360°. De exemplu, la pentagonul regulat: exterior 72°, interior 180° − 72° = <strong>108°</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Poligonul regulat</th>
+<th>n</th>
+<th>Arcul (unghiul la centru)</th>
+<th>Unghiul poligonului</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>triunghi echilateral</td>
+<td>3</td>
+<td>120°</td>
+<td>60°</td>
+</tr>
+<tr>
+<td>pătrat</td>
+<td>4</td>
+<td>90°</td>
+<td>90°</td>
+</tr>
+<tr>
+<td>pentagon</td>
+<td>5</td>
+<td>72°</td>
+<td>108°</td>
+</tr>
+<tr>
+<td>hexagon</td>
+<td>6</td>
+<td>60°</td>
+<td>120°</td>
+</tr>
+<tr>
+<td>octogon</td>
+<td>8</td>
+<td>45°</td>
+<td>135°</td>
+</tr>
+<tr>
+<td>decagon</td>
+<td>10</td>
+<td>36°</td>
+<td>144°</td>
+</tr>
+<tr>
+<td>dodecagon</td>
+<td>12</td>
+<td>30°</td>
+<td>150°</td>
+</tr>
+</tbody>
+</table>
+<p>Denumiri: pentagon (5), hexagon (6), heptagon (7), octogon (8), eneagon (9), decagon (10), dodecagon (12), icosagon (20).</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: poligonul regulat înscris</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="mini" data-at="unghiuri"></div>
 
 
@@ -228,6 +237,9 @@ draw();
 <div class="mini" data-at="constructii"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Probleme" data-min="6">
 <h2 id="probleme">Probleme ca la test</h2>
 <div class="box rez"><h3>Exemplu rezolvat: hexagonul regulat</h3><p>Hexagonul regulat ABCDEF este înscris într-un cerc de centru O și rază 6 cm. a) Află perimetrul. b) Arată că BCEF este dreptunghi. c) Află ∢ACD, ∢ACE și ∢ACF.</p><ol class="rez-pasi"><li>a) Latura hexagonului regulat = raza = 6 cm, deci <strong>P = 6 · 6 = 36 cm</strong>.</li><li>b) Arcul BCDE = 3 · 60° = 180°, deci <strong>BE este diametru</strong>; la fel CF. Diagonalele lui BCEF sunt congruente (diametre) și se înjumătățesc (în O), deci BCEF este <strong>dreptunghi</strong>.</li><li>c) Unghiuri înscrise, fiecare jumătate din arcul prins: ∢ACD vede arcul AFED = 180°, deci <strong>90°</strong>; ∢ACE vede arcul AFE = 120°, deci <strong>60°</strong>; ∢ACF vede arcul AF = 60°, deci <strong>30°</strong>.</li></ol></div>
 
@@ -290,6 +302,9 @@ Pasi.porneste(document.getElementById('anim-hx'), {
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Poligon înscris</strong>: toate vârfurile pe cerc (cercul e <strong>circumscris</strong>). <strong>Poligon regulat</strong>: convex, toate laturile și toate unghiurile congruente.</li>
@@ -331,17 +346,18 @@ Pasi.porneste(document.getElementById('anim-hx'), {
 <li><a href="https://en.wikipedia.org/wiki/Equiangular_polygon">Equiangular polygon</a> (Wikipedia): un poligon înscris are unghiurile egale exact când laturile „din două în două” sunt egale; pentru n impar asta înseamnă regulat, pentru n par nu (contraexemplu: dreptunghiul).</li>
 <li><a href="https://en.wikipedia.org/wiki/Pompeiu%27s_theorem">Pompeiu's theorem</a> (Wikipedia): teorema lui Dimitrie Pompeiu (1936), cazul punctului de pe cercul circumscris, rezultatul mai general al lui Möbius (1852).</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>poligon înscris</dt><dd>poligon cu toate vârfurile pe un cerc</dd>
 <dt>cerc circumscris</dt><dd>cercul care trece prin toate vârfurile unui poligon</dd>
 <dt>poligon regulat</dt><dd>poligon convex cu toate laturile și toate unghiurile congruente</dd>
 <dt>unghi exterior</dt><dd>unghiul format de o latură cu prelungirea laturii vecine; suplementul unghiului poligonului</dd>
 <dt>hexagon</dt><dd>poligon cu 6 laturi</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

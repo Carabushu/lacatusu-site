@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 1 · Lecția 3 din 11</p>
 <h1>Cum ceri „un litru de lapte”, „o cutie de ton” sau „o felie de șuncă”?</h1>
 <p>Rubrica <em>Je pratique</em> (2): <strong>cantitățile</strong> în franceză: măsuri (<em>un kilo de, un litre de, 500 g de</em>) și <strong>ambalaje</strong> (<em>une bouteille de, une boîte de, un pot de, un paquet de, une tranche de</em>). Regula: după cantitate vine <strong>de</strong>, fără articol.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 17 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">⚖️</text><text x="290" y="150" font-size="90" text-anchor="middle">🥛</text><text x="110" y="300" font-size="90" text-anchor="middle">🍯</text><text x="290" y="300" font-size="90" text-anchor="middle">🥫</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#mesures">Cantitățile</a><a href="#liste">Lista</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#mesures">Cantitățile</a><a href="#liste">Lista</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum ceri o sticlă de suc?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f1c">
+<h3>Laborator: cantități</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o cantitate</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge o cantitate: o auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f1c'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["un kilo de sucre", "un kilogram de zahăr", ""], ["un litre de lait", "un litru de lapte", ""], ["une bouteille de jus", "o sticlă de suc", ""], ["une boîte de thon", "o cutie de ton", ""], ["une tranche de jambon", "o felie de șuncă", ""], ["une tasse de café", "o ceașcă de cafea", ""], ["un verre d'eau", "un pahar cu apă", "De + vocală = d'."], ["un pot de confiture", "un borcan de dulceață", ""], ["un paquet de biscuits", "un pachet de biscuiți", ""], ["une barquette de fraises", "o caserolă de căpșuni", ""], ["un bouquet de fleurs", "un buchet de flori", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "___ de lait", "o": ["Un litre", "Une tranche", "Une tasse", "Un bouquet"], "a": 0, "e": "Un litre.", "spune": null}, {"q": "___ de jambon", "o": ["Une tranche", "Un litre", "Un verre", "Un bouquet"], "a": 0, "e": "Tranche.", "spune": null}, {"q": "___ de thon", "o": ["Une boîte", "Une tasse", "Un verre", "Un bouquet"], "a": 0, "e": "Boîte.", "spune": null}, {"q": "___ de confiture", "o": ["Un pot", "Un litre", "Une tranche", "Un verre"], "a": 0, "e": "Pot.", "spune": null}, {"q": "___ de fraises", "o": ["Une barquette", "Un litre", "Une tasse", "Un pot"], "a": 0, "e": "Barquette.", "spune": null}, {"q": "___ de fleurs", "o": ["Un bouquet", "Un paquet", "Un litre", "Un verre"], "a": 0, "e": "Bouquet.", "spune": null}, {"q": "un verre ___ eau", "o": ["d'", "de", "du", "des"], "a": 0, "e": "D'.", "spune": null}, {"q": "un kilo ___ sucre", "o": ["de", "du", "des", "la"], "a": 0, "e": "De.", "spune": null}, {"q": "___ de café", "o": ["Une tasse", "Un litre", "Une tranche", "Un pot"], "a": 0, "e": "Tasse.", "spune": null}, {"q": "___ de jus", "o": ["Une bouteille", "Une tranche", "Un bouquet", "Une barquette"], "a": 0, "e": "Bouteille.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Cantitățile, Lista" data-min="6">
 <h2 id="mesures">Les quantités</h2>
 <table>
 <thead>
@@ -100,31 +133,7 @@
 </tbody>
 </table>
 <p><strong>Regula:</strong> cantitate + <strong>de</strong> + produs, fără articol: <em>un kilo <strong>de</strong> sucre</em> (nu <em>du sucre</em>).</p>
-<div class="lab" id="lab-f1c">
-<h3>Laborator: cantități</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o cantitate</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge o cantitate: o auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f1c'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["un kilo de sucre", "un kilogram de zahăr", ""], ["un litre de lait", "un litru de lapte", ""], ["une bouteille de jus", "o sticlă de suc", ""], ["une boîte de thon", "o cutie de ton", ""], ["une tranche de jambon", "o felie de șuncă", ""], ["une tasse de café", "o ceașcă de cafea", ""], ["un verre d'eau", "un pahar cu apă", "De + vocală = d'."], ["un pot de confiture", "un borcan de dulceață", ""], ["un paquet de biscuits", "un pachet de biscuiți", ""], ["une barquette de fraises", "o caserolă de căpșuni", ""], ["un bouquet de fleurs", "un buchet de flori", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "___ de lait", "o": ["Un litre", "Une tranche", "Une tasse", "Un bouquet"], "a": 0, "e": "Un litre.", "spune": null}, {"q": "___ de jambon", "o": ["Une tranche", "Un litre", "Un verre", "Un bouquet"], "a": 0, "e": "Tranche.", "spune": null}, {"q": "___ de thon", "o": ["Une boîte", "Une tasse", "Un verre", "Un bouquet"], "a": 0, "e": "Boîte.", "spune": null}, {"q": "___ de confiture", "o": ["Un pot", "Un litre", "Une tranche", "Un verre"], "a": 0, "e": "Pot.", "spune": null}, {"q": "___ de fraises", "o": ["Une barquette", "Un litre", "Une tasse", "Un pot"], "a": 0, "e": "Barquette.", "spune": null}, {"q": "___ de fleurs", "o": ["Un bouquet", "Un paquet", "Un litre", "Un verre"], "a": 0, "e": "Bouquet.", "spune": null}, {"q": "un verre ___ eau", "o": ["d'", "de", "du", "des"], "a": 0, "e": "D'.", "spune": null}, {"q": "un kilo ___ sucre", "o": ["de", "du", "des", "la"], "a": 0, "e": "De.", "spune": null}, {"q": "___ de café", "o": ["Une tasse", "Un litre", "Une tranche", "Un pot"], "a": 0, "e": "Tasse.", "spune": null}, {"q": "___ de jus", "o": ["Une bouteille", "Une tranche", "Un bouquet", "Une barquette"], "a": 0, "e": "Bouteille.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: cantități</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="mesures"></div>
 
@@ -137,6 +146,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <div class="mini" data-at="liste"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>După o cantitate vine <strong>de</strong> (<strong>d'</strong>): <strong>un kilo de sucre, un verre d'eau</strong>.</li>
@@ -175,10 +187,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je pratique : Exprimer la quantité”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>une bouteille</dt><dd>o sticlă</dd>
 <dt>une boîte</dt><dd>o cutie</dd>
@@ -188,7 +201,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <dt>une tasse</dt><dd>o ceașcă</dd>
 <dt>un verre</dt><dd>un pahar</dd>
 <dt>une barquette</dt><dd>o caserolă</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

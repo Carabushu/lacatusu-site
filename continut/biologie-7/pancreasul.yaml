@@ -26,6 +26,7 @@ ghiceste:
   variante: "a) a crescut mult și a rămas sus până dimineața · b) a crescut după masă, apoi a revenit aproape de normal și a rămas stabilă peste noapte · c) a scăzut la zero peste noapte"
   raspuns: |
     **b)** După masă, glicemia crește, dar pancreasul eliberează **insulină** și o aduce înapoi. Peste noapte, când nu mănânci, eliberează **glucagon**, iar ficatul scoate glucoză din rezervă. Rezultatul: glicemia rămâne aproape constantă. Asta e treaba pancreasului endocrin.
+laborator_start: "glicemie"
 sectiuni:
 - id: pancreas
   titlu: "O glandă cu două meserii"

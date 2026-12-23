@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 6 · Lecția 4 din 9</p>
 <h1>Cum ajunge sunetul de la sursă până la urechea ta?</h1>
 <p>Auzi vocea unui prieten pentru că vibrațiile lui ajung până la urechile tale printr-un <strong>mediu</strong>, aerul. Afli ce este <strong>acustica</strong>, ce sunt <strong>undele sonore</strong>, de ce sunt <strong>longitudinale</strong>, ce sunt <strong>compresiile</strong> și <strong>rarefierile</strong> și ce se întâmplă cu sunetul acolo unde nu există aer.</p>
-<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un diapazon vibrează și trimite spre dreapta arce concentrice, unde sonore">
 <rect x="60" y="250" width="26" height="110" rx="6" fill="#fff"/><rect x="40" y="110" width="18" height="150" rx="8" fill="#fff"/><rect x="88" y="110" width="18" height="150" rx="8" fill="#fff"/>
@@ -36,11 +36,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#acustica">Acustica</a><a href="#unde">Unde</a><a href="#aplicatii">Aplicații</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#acustica">Acustica</a><a href="#unde">Unde</a><a href="#aplicatii">Aplicații</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Un astronaut lovește cu o cheie o navă spațială, în afara navei, în vid. Un alt astronaut, în vid, la 5 m, fără radio. Ce aude?</p>
 <div class="ghici" data-ok="c">
@@ -51,72 +52,8 @@
 </details>
 </div>
 
-<h2 id="acustica">Acustica și sursele sonore</h2>
-<p><strong>Acustica</strong> este partea fizicii care studiază <strong>producerea, propagarea, percepția</strong> și <strong>proprietățile undelor sonore</strong> în gaze, lichide și solide. Lumina o percepi cu ochii, sunetul cu urechile.</p>
-<div class="box"><h3>Experiment: ce vibrează?</h3><ol>
-<li>Lovește un <strong>diapazon</strong> cu un ciocan de cauciuc și atinge-i brațele cu degetul: <strong>simți vibrația</strong>.</li>
-<li>Lovește un diapazon și apropie de el un al doilea, de aceeași înălțime: și acesta începe să vibreze.</li>
-<li>Întinde un fir elastic între mâini și trage-l cu un deget: firul vibrează și se aude un sunet.</li>
-<li>Pune mâna pe difuzorul unui radio dat tare: <strong>membrana vibrează</strong>.
-Concluzia: orice <strong>sunet</strong> are la origine un corp care <strong>vibrează</strong>.</li>
-</ol></div>
-
-<div class="box"><h3>Definiții</h3><p><strong>Vibrația</strong> este mișcarea rapidă, repetată, periodică, de o parte și de alta a poziției de echilibru a unui corp sau a particulelor unui mediu.
-<strong>Sunetul</strong> este <strong>senzația auditivă</strong> produsă de undele sonore.</p></div>
-
-<div class="mini" data-at="acustica"></div>
-
-
-<h2 id="unde">Undele sonore</h2>
-<p>Brațele unui diapazon, dacă vibrează, împing aerul din jur: particulele din apropiere se <strong>apropie</strong> (zonă deasă = <strong>compresie</strong>), apoi se <strong>depărtează</strong> (zonă rară = <strong>rarefiere</strong>). Aceste zone se succed și se propagă din aproape în aproape.</p>
-<div class="cards"><div><b>Compresia</b>zonă în care particulele aerului sunt mai apropiate; presiunea e mai mare.</div><div><b>Rarefierea</b>zonă în care particulele aerului sunt mai depărtate; presiunea e mai mică.</div><div><b>Unda sonoră</b>variație continuă a presiunii aerului, care se propagă; este o undă mecanică <strong>longitudinală</strong>.</div></div>
-
-<div class="lab pasi" id="anim-diapazon">
-<h3>Animație: cum ajunge vibrația diapazonului până la tine</h3>
-<svg viewBox="0 0 400 230" role="img" aria-label="Un diapazon vibrează, iar șapte coloane de particule de aer se apropie și se depărtează, formând compresii și rarefieri care înaintează">
-<g id="dp-desen" font-family="Georgia,serif"></g>
-</svg>
-<p class="src" style="margin-bottom:0">Desen schematic, nu la scară: deplasările particulelor sunt mărite ca să se vadă. Fiecare coloană reprezintă particule de aer.</p>
-</div>
-<script src="../pasi.js"></script>
-<script>
-{
-const g = document.getElementById('dp-desen'), u = Pasi.unelte(g);
-u.el('rect', {x: 30, y: 150, width: 18, height: 70, rx: 4, fill: '#9aa0a8'});
-u.el('rect', {x: 20, y: 40, width: 12, height: 115, rx: 5, fill: '#b8bcc4'});
-u.el('rect', {x: 46, y: 40, width: 12, height: 115, rx: 5, fill: '#b8bcc4'});
-const N = 7, X = i => 130 + i * 42, dx = (ph, i) => Math.round(13 * Math.sin(ph - 0.95 * i));
-for (let i = 0; i < N; i++) {
-  const c = u.el('g', {'data-p': 'k' + i}), cu = Pasi.unelte(c);
-  [60, 90, 120, 150, 180].forEach(y => cu.el('circle', {cx: X(i), cy: y, r: 6, fill: 'var(--acc)'}));
-}
-u.el('text', {x: 14, y: 28, 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'diapazon');
-u.el('text', {x: 130, y: 218, 'font-size': 16, fill: 'currentColor'}, 'particule de aer');
-const st = {}; for (let i = 0; i < N; i++) st['k' + i] = {x: 0};
-const fa = ph => { const o = {}; for (let i = 0; i < N; i++) o['k' + i] = {x: dx(ph, i)}; return o; };
-Pasi.porneste(document.getElementById('anim-diapazon'), {
-  start: st,
-  pasi: [
-    { titlu: 'În repaus', text: 'Diapazonul nu vibrează. Particulele de aer sunt egal depărtate: presiunea e aceeași peste tot.' },
-    { titlu: 'Brațul împinge aerul', text: 'Brațul diapazonului se mișcă spre dreapta și <b>apropie</b> particulele din fața lui: apare o zonă deasă, o <b>compresie</b>.', fa: fa(Math.PI / 2) },
-    { titlu: 'Brațul se întoarce', text: 'Brațul se întoarce spre stânga și lasă loc: particulele se <b>depărtează</b>, o zonă rară, o <b>rarefiere</b>. Compresia a trecut mai departe.', fa: fa(Math.PI) },
-    { titlu: 'Unda înaintează', text: 'Compresiile și rarefierile se succed. Fiecare particulă oscilează înainte și înapoi <b>pe loc</b>; unda sonoră (longitudinală) înaintează.', fa: fa(1.5 * Math.PI) },
-  ]
-});
-}
-</script>
-
-
-<div class="box"><h3>Sunetul și mediul</h3><p>Undele sonore au nevoie de un <strong>mediu elastic</strong> (gaz, lichid sau solid). <strong>Nu se propagă prin vid.</strong> De aceea exploziile de pe Soare nu se aud pe Pământ.</p></div>
-
-<div class="mini" data-at="unde"></div>
-
-
-<h2 id="aplicatii">Soneria sub clopot</h2>
-<div class="box rez"><h3>Exemplu rezolvat: ceasul sub clopot</h3><p>Un ceas deșteptător sună sub un clopot de sticlă și se aude alarma. Dintr-un clopot din care s-a scos aerul pornești alt ceas. Ce se întâmplă? Explică.</p><ol class="rez-pasi"><li>Soneria vibrează în ambele cazuri: sursa sonoră există.</li><li>Fără aer, nu mai există <strong>particule</strong> care să preia vibrația și s-o transmită din aproape în aproape.</li><li>Concluzie: sunetul <strong>nu se aude</strong>, deși ceasul sună: fără mediu, nu există undă sonoră care să ajungă la tine.</li></ol></div>
-
-<div class="box randul" data-ok="atmosferă / atmosfera / aer" data-tip="text"><h3>Rândul tău: pe Lună</h3><p>Pe Pământ, o persoană strigă într-o prăpastie și ecoul se aude. Pe Lună strigătul n-ar putea fi auzit, deoarece Luna nu are ... (un singur cuvânt: ce lipsește?)</p><div class="r-in"><input type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Sunetul are nevoie de un mediu material care să transmită vibrația.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>Luna nu are <strong>atmosferă</strong> (aer), deci nu există un mediu care să propage undele sonore.</p><p><b>Răspuns: atmosferă / atmosfera / aer</b></p></details></div>
-
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-clopot">
 <h3>Laborator: soneria sub clopotul de sticlă</h3>
 <div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: se aude sau nu?</button></div>
@@ -176,9 +113,84 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 </script>
 
 
+
+<h2 id="acustica">Acustica și sursele sonore</h2>
+<p><strong>Acustica</strong> este partea fizicii care studiază <strong>producerea, propagarea, percepția</strong> și <strong>proprietățile undelor sonore</strong> în gaze, lichide și solide. Lumina o percepi cu ochii, sunetul cu urechile.</p>
+<div class="box"><h3>Experiment: ce vibrează?</h3><ol>
+<li>Lovește un <strong>diapazon</strong> cu un ciocan de cauciuc și atinge-i brațele cu degetul: <strong>simți vibrația</strong>.</li>
+<li>Lovește un diapazon și apropie de el un al doilea, de aceeași înălțime: și acesta începe să vibreze.</li>
+<li>Întinde un fir elastic între mâini și trage-l cu un deget: firul vibrează și se aude un sunet.</li>
+<li>Pune mâna pe difuzorul unui radio dat tare: <strong>membrana vibrează</strong>.
+Concluzia: orice <strong>sunet</strong> are la origine un corp care <strong>vibrează</strong>.</li>
+</ol></div>
+
+<div class="box"><h3>Definiții</h3><p><strong>Vibrația</strong> este mișcarea rapidă, repetată, periodică, de o parte și de alta a poziției de echilibru a unui corp sau a particulelor unui mediu.
+<strong>Sunetul</strong> este <strong>senzația auditivă</strong> produsă de undele sonore.</p></div>
+
+<div class="mini" data-at="acustica"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Unde, Aplicații" data-min="7">
+<h2 id="unde">Undele sonore</h2>
+<p>Brațele unui diapazon, dacă vibrează, împing aerul din jur: particulele din apropiere se <strong>apropie</strong> (zonă deasă = <strong>compresie</strong>), apoi se <strong>depărtează</strong> (zonă rară = <strong>rarefiere</strong>). Aceste zone se succed și se propagă din aproape în aproape.</p>
+<div class="cards"><div><b>Compresia</b>zonă în care particulele aerului sunt mai apropiate; presiunea e mai mare.</div><div><b>Rarefierea</b>zonă în care particulele aerului sunt mai depărtate; presiunea e mai mică.</div><div><b>Unda sonoră</b>variație continuă a presiunii aerului, care se propagă; este o undă mecanică <strong>longitudinală</strong>.</div></div>
+
+<div class="lab pasi" id="anim-diapazon">
+<h3>Animație: cum ajunge vibrația diapazonului până la tine</h3>
+<svg viewBox="0 0 400 230" role="img" aria-label="Un diapazon vibrează, iar șapte coloane de particule de aer se apropie și se depărtează, formând compresii și rarefieri care înaintează">
+<g id="dp-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen schematic, nu la scară: deplasările particulelor sunt mărite ca să se vadă. Fiecare coloană reprezintă particule de aer.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('dp-desen'), u = Pasi.unelte(g);
+u.el('rect', {x: 30, y: 150, width: 18, height: 70, rx: 4, fill: '#9aa0a8'});
+u.el('rect', {x: 20, y: 40, width: 12, height: 115, rx: 5, fill: '#b8bcc4'});
+u.el('rect', {x: 46, y: 40, width: 12, height: 115, rx: 5, fill: '#b8bcc4'});
+const N = 7, X = i => 130 + i * 42, dx = (ph, i) => Math.round(13 * Math.sin(ph - 0.95 * i));
+for (let i = 0; i < N; i++) {
+  const c = u.el('g', {'data-p': 'k' + i}), cu = Pasi.unelte(c);
+  [60, 90, 120, 150, 180].forEach(y => cu.el('circle', {cx: X(i), cy: y, r: 6, fill: 'var(--acc)'}));
+}
+u.el('text', {x: 14, y: 28, 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'diapazon');
+u.el('text', {x: 130, y: 218, 'font-size': 16, fill: 'currentColor'}, 'particule de aer');
+const st = {}; for (let i = 0; i < N; i++) st['k' + i] = {x: 0};
+const fa = ph => { const o = {}; for (let i = 0; i < N; i++) o['k' + i] = {x: dx(ph, i)}; return o; };
+Pasi.porneste(document.getElementById('anim-diapazon'), {
+  start: st,
+  pasi: [
+    { titlu: 'În repaus', text: 'Diapazonul nu vibrează. Particulele de aer sunt egal depărtate: presiunea e aceeași peste tot.' },
+    { titlu: 'Brațul împinge aerul', text: 'Brațul diapazonului se mișcă spre dreapta și <b>apropie</b> particulele din fața lui: apare o zonă deasă, o <b>compresie</b>.', fa: fa(Math.PI / 2) },
+    { titlu: 'Brațul se întoarce', text: 'Brațul se întoarce spre stânga și lasă loc: particulele se <b>depărtează</b>, o zonă rară, o <b>rarefiere</b>. Compresia a trecut mai departe.', fa: fa(Math.PI) },
+    { titlu: 'Unda înaintează', text: 'Compresiile și rarefierile se succed. Fiecare particulă oscilează înainte și înapoi <b>pe loc</b>; unda sonoră (longitudinală) înaintează.', fa: fa(1.5 * Math.PI) },
+  ]
+});
+}
+</script>
+
+
+<div class="box"><h3>Sunetul și mediul</h3><p>Undele sonore au nevoie de un <strong>mediu elastic</strong> (gaz, lichid sau solid). <strong>Nu se propagă prin vid.</strong> De aceea exploziile de pe Soare nu se aud pe Pământ.</p></div>
+
+<div class="mini" data-at="unde"></div>
+
+
+<h2 id="aplicatii">Soneria sub clopot</h2>
+<div class="box rez"><h3>Exemplu rezolvat: ceasul sub clopot</h3><p>Un ceas deșteptător sună sub un clopot de sticlă și se aude alarma. Dintr-un clopot din care s-a scos aerul pornești alt ceas. Ce se întâmplă? Explică.</p><ol class="rez-pasi"><li>Soneria vibrează în ambele cazuri: sursa sonoră există.</li><li>Fără aer, nu mai există <strong>particule</strong> care să preia vibrația și s-o transmită din aproape în aproape.</li><li>Concluzie: sunetul <strong>nu se aude</strong>, deși ceasul sună: fără mediu, nu există undă sonoră care să ajungă la tine.</li></ol></div>
+
+<div class="box randul" data-ok="atmosferă / atmosfera / aer" data-tip="text"><h3>Rândul tău: pe Lună</h3><p>Pe Pământ, o persoană strigă într-o prăpastie și ecoul se aude. Pe Lună strigătul n-ar putea fi auzit, deoarece Luna nu are ... (un singur cuvânt: ce lipsește?)</p><div class="r-in"><input type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Sunetul are nevoie de un mediu material care să transmită vibrația.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>Luna nu are <strong>atmosferă</strong> (aer), deci nu există un mediu care să propage undele sonore.</p><p><b>Răspuns: atmosferă / atmosfera / aer</b></p></details></div>
+
+<p class="lab-inapoi"><a href="#incearca">Laborator: soneria sub clopotul de sticlă</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="mini" data-at="aplicatii"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Acustica</strong> studiază producerea, propagarea și percepția <strong>undelor sonore</strong>.</li>
@@ -220,10 +232,11 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 <li><a href="https://en.wikipedia.org/wiki/Sound">Sound</a> și <a href="https://en.wikipedia.org/wiki/Acoustics">Acoustics</a> (Wikipedia): sunetul ca undă mecanică longitudinală, compresii și rarefieri, nevoia unui mediu.</li>
 <li>Desenele și laboratoarele sunt făcute special pentru această pagină și sunt schematice.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>acustică</dt><dd>partea fizicii care studiază sunetul</dd>
 <dt>sunet</dt><dd>senzația auditivă produsă de undele sonore</dd>
@@ -232,7 +245,7 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 <dt>compresie</dt><dd>zonă în care particulele mediului sunt mai apropiate</dd>
 <dt>rarefiere</dt><dd>zonă în care particulele mediului sunt mai depărtate</dd>
 <dt>diapazon</dt><dd>dispozitiv care vibrează și produce un sunet de înălțime fixă</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
 </aside>
 </div></main>

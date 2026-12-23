@@ -21,24 +21,25 @@
 </head>
 <!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
 <body class="fiz" data-lesson="lucru-energie-recap">
-<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test-final">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
 <section class="hero" style="background:#5a2d91"><div class="wrap">
 <div>
 <p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 3 · Recapitulare</p>
 <h1>Ești gata de testul despre lucru mecanic, putere și energie?</h1>
 <p>Toată unitatea pe o pagină: <strong>lucrul mecanic</strong>, <strong>puterea</strong> și <strong>randamentul</strong>, <strong>energia cinetică</strong>, <strong>energia potențială</strong>, <strong>energia mecanică</strong> și <strong>conservarea ei</strong>. La final găsești <strong>10 teste cu notă</strong>, ca la școală.</p>
-<div class="meta"><span>cam 25 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 20 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Formulele unității: L = F · d · cos α, P = L / Δt, Ec = m · v² / 2, Ep = m · g · h">
 <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="90" font-size="24" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="L = F · d · cos α" data-dd="Lucrul mecanic al unei forțe constante.">L = F · d · cos α</text><text x="200" y="160" font-size="24" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="P = L / Δt" data-dd="Puterea medie: lucrul pe unitatea de timp.">P = L / Δt</text><text x="200" y="230" font-size="24" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="Ec = m · v² / 2" data-dd="Energia cinetică.">Ec = m · v² / 2</text><text x="200" y="300" font-size="24" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="Ep = m · g · h" data-dd="Energia potențială gravitațională, față de un nivel zero.">Ep = m · g · h</text><text x="200" y="370" font-size="22" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="E = Ec + Ep = const." data-dd="Energia mecanică; se conservă într-un sistem izolat, fără frecări.">E = Ec + Ep = const.</text></g>
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#notiuni">Noțiuni</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#notiuni">Noțiuni</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test-final">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>O mașină își triplează viteza. Energia ei cinetică devine:</p>
 <div class="ghici" data-ok="c">
@@ -48,6 +49,52 @@
 <p><strong>c)</strong> Ec = m · v² / 2 depinde de v². Viteza de 3 ori mai mare înseamnă energie cinetică de 3² = <strong>9</strong> ori mai mare.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-potriveste">
+<h3>Laborator: potrivește mărimea cu formula</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: potrivește tot</button></div>
+<div class="grid"><div class="tabs" data-k="a" style="flex-direction:column;align-items:stretch"></div><div class="tabs" data-k="b" style="flex-direction:column;align-items:stretch"></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">În provocare: atinge întâi o noțiune din stânga, apoi relația sau descrierea ei din dreapta.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-potriveste'), out = lab.querySelector('.out');
+const P = [["Lucrul mecanic", "L = F · d · cos α", "lucrul-mecanic"], ["Puterea mecanică", "P = L / Δt", "puterea-randamentul"], ["Puterea la viteză constantă", "P = F · v", "puterea-randamentul"], ["Randamentul", "η = Lu / Lc", "puterea-randamentul"], ["Energia cinetică", "Ec = m · v² / 2", "energia-cinetica"], ["Teorema variației energiei cinetice", "ΔEc = L total", "energia-cinetica"], ["Energia potențială gravitațională", "Ep = m · g · h", "energia-potentiala"], ["Energia potențială elastică", "Epe = k · Δl² / 2", "energia-potentiala"], ["Energia mecanică", "E = Ec + Ep", "energia-mecanica"], ["Conservarea energiei mecanice", "E inițială = E finală", "conservarea-energiei"]];
+let mode = 'ex', A = [], B = [], selA = null, done = new Set(), miss = 0;
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+function render() {
+  const ca = lab.querySelector('[data-k="a"]'), cb = lab.querySelector('[data-k="b"]');
+  if (mode === 'ex') {
+    ca.innerHTML = P.map((p, i) => `<button data-i="${i}" aria-pressed="${selA === i}">${p[0]}</button>`).join(''); cb.innerHTML = '';
+    lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { selA = +b.dataset.i; render(); const p = P[selA]; out.innerHTML = `<b>${p[0]}</b>: ${p[1]}. <a href="${p[2]}.html">Recitește lecția</a>`; });
+    return;
+  }
+  ca.innerHTML = A.map(i => `<button data-a="${i}" aria-pressed="${selA === i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][0]}</button>`).join('');
+  cb.innerHTML = B.map(i => `<button data-b="${i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][1]}</button>`).join('');
+  lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { selA = +b.dataset.a; render(); });
+  lab.querySelectorAll('[data-b]').forEach(b => b.onclick = () => {
+    if (selA === null) { out.textContent = 'Alege întâi o noțiune din stânga.'; return; }
+    const j = +b.dataset.b;
+    if (j === selA) { done.add(j); out.innerHTML = `<span style="color:var(--good)">✔ ${P[j][0]}: ${P[j][1]}.</span>`; }
+    else { miss++; out.innerHTML = `<span style="color:var(--bad)">✘ „${P[j][1]}” nu se potrivește cu „${P[selA][0]}”.</span>`; }
+    selA = null;
+    if (done.size === P.length) out.innerHTML = `<span style="color:var(--good)">✔ Gata! Ai potrivit toate cele ${P.length} perechi, cu ${miss} ${miss === 1 ? 'greșeală' : 'greșeli'}.</span> <button data-again>Încă o dată</button>`;
+    render(); const ag = out.querySelector('[data-again]'); if (ag) ag.onclick = start;
+  });
+}
+function start() { A = sh(P.map((p, i) => i)); B = sh(P.map((p, i) => i)); done = new Set(); selA = null; miss = 0; out.textContent = 'Atinge o noțiune din stânga.'; render(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; selA = null; if (mode === 'joc') start(); else { out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render(); }
+}));
+out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
+}
+</script>
+
+
 
 <h2 id="notiuni">Tot ce trebuie să știi, într-un tabel</h2>
 <table>
@@ -101,52 +148,14 @@
 </tr>
 </tbody>
 </table>
-<div class="lab" id="lab-potriveste">
-<h3>Laborator: potrivește mărimea cu formula</h3>
-<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: potrivește tot</button></div>
-<div class="grid"><div class="tabs" data-k="a" style="flex-direction:column;align-items:stretch"></div><div class="tabs" data-k="b" style="flex-direction:column;align-items:stretch"></div></div>
-<div class="out" aria-live="polite"></div>
-<p class="src" style="margin-bottom:0">În provocare: atinge întâi o noțiune din stânga, apoi relația sau descrierea ei din dreapta.</p>
-</div>
-<script>
-{
-const lab = document.getElementById('lab-potriveste'), out = lab.querySelector('.out');
-const P = [["Lucrul mecanic", "L = F · d · cos α", "lucrul-mecanic"], ["Puterea mecanică", "P = L / Δt", "puterea-randamentul"], ["Puterea la viteză constantă", "P = F · v", "puterea-randamentul"], ["Randamentul", "η = Lu / Lc", "puterea-randamentul"], ["Energia cinetică", "Ec = m · v² / 2", "energia-cinetica"], ["Teorema variației energiei cinetice", "ΔEc = L total", "energia-cinetica"], ["Energia potențială gravitațională", "Ep = m · g · h", "energia-potentiala"], ["Energia potențială elastică", "Epe = k · Δl² / 2", "energia-potentiala"], ["Energia mecanică", "E = Ec + Ep", "energia-mecanica"], ["Conservarea energiei mecanice", "E inițială = E finală", "conservarea-energiei"]];
-let mode = 'ex', A = [], B = [], selA = null, done = new Set(), miss = 0;
-const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
-function render() {
-  const ca = lab.querySelector('[data-k="a"]'), cb = lab.querySelector('[data-k="b"]');
-  if (mode === 'ex') {
-    ca.innerHTML = P.map((p, i) => `<button data-i="${i}" aria-pressed="${selA === i}">${p[0]}</button>`).join(''); cb.innerHTML = '';
-    lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { selA = +b.dataset.i; render(); const p = P[selA]; out.innerHTML = `<b>${p[0]}</b>: ${p[1]}. <a href="${p[2]}.html">Recitește lecția</a>`; });
-    return;
-  }
-  ca.innerHTML = A.map(i => `<button data-a="${i}" aria-pressed="${selA === i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][0]}</button>`).join('');
-  cb.innerHTML = B.map(i => `<button data-b="${i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][1]}</button>`).join('');
-  lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { selA = +b.dataset.a; render(); });
-  lab.querySelectorAll('[data-b]').forEach(b => b.onclick = () => {
-    if (selA === null) { out.textContent = 'Alege întâi o noțiune din stânga.'; return; }
-    const j = +b.dataset.b;
-    if (j === selA) { done.add(j); out.innerHTML = `<span style="color:var(--good)">✔ ${P[j][0]}: ${P[j][1]}.</span>`; }
-    else { miss++; out.innerHTML = `<span style="color:var(--bad)">✘ „${P[j][1]}” nu se potrivește cu „${P[selA][0]}”.</span>`; }
-    selA = null;
-    if (done.size === P.length) out.innerHTML = `<span style="color:var(--good)">✔ Gata! Ai potrivit toate cele ${P.length} perechi, cu ${miss} ${miss === 1 ? 'greșeală' : 'greșeli'}.</span> <button data-again>Încă o dată</button>`;
-    render(); const ag = out.querySelector('[data-again]'); if (ag) ag.onclick = start;
-  });
-}
-function start() { A = sh(P.map((p, i) => i)); B = sh(P.map((p, i) => i)); done = new Set(); selA = null; miss = 0; out.textContent = 'Atinge o noțiune din stânga.'; render(); }
-lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
-  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  mode = b.dataset.m; selA = null; if (mode === 'joc') start(); else { out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render(); }
-}));
-out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: potrivește mărimea cu formula</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="notiuni"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Testul, Teste" data-min="7">
 <h2 id="test">Cum arată testul (exemplu rezolvat)</h2>
 <p>Testul din manual are <strong>9 puncte</strong> (itemi de câte 1 p) plus <strong>1 punct din oficiu</strong>: alegere multiplă, completări, tabel și probleme. Iată trei probleme-tip, cu numere noi.</p>
 <div class="box rez"><h3>Exemplu rezolvat: Ec = Ep</h3><p>O săgeată e aruncată vertical în sus cu <strong>20 m/s</strong>. La ce înălțime energia cinetică este egală cu energia potențială? (g = 10 m/s², fără frecare)</p><ol class="rez-pasi"><li>Energia mecanică se conservă: <strong>E = m · v₀² / 2</strong> (la pornire, nivelul zero).</li><li>Când <strong>Ec = Ep</strong>, atunci Ep = E / 2, deci m · g · h = m · v₀² / 4.</li><li><strong>h = v₀² / (4 · g)</strong> = 400 / 40 = <strong>10 m</strong>.</li></ol></div>
@@ -167,6 +176,9 @@ out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
 <div class="mini" data-at="teste"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>L = F · d · cos α</strong> (J); <strong>P = L / Δt</strong> (W); <strong>P = F · v</strong>; <strong>η = Lu / Lc ≤ 1</strong>.</li>
@@ -197,7 +209,7 @@ out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
 <li><s>„Energia mecanică se conservă mereu.”</s> <strong>Doar fără frecări, într-un sistem izolat.</strong></li>
 </ul>
 
-<h2 id="test">Verifică-te</h2>
+<h2 id="test-final">Verifică-te</h2>
 <p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
 <div id="quiz"></div>
 <p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u3.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 3).</p>
@@ -210,16 +222,17 @@ out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
 <li>Lecțiile de fizică din această unitate, de pe acest site.</li>
 <li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>lucru mecanic</dt><dd>mărime scalară, L = F · d · cos α, în joule</dd>
 <dt>putere mecanică</dt><dd>lucrul mecanic efectuat în unitatea de timp, în wați</dd>
 <dt>energie mecanică</dt><dd>suma dintre energia cinetică și energia potențială</dd>
 <dt>conservarea energiei mecanice</dt><dd>E inițială = E finală în sistem izolat, fără frecări</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
 </aside>
 </div></main>

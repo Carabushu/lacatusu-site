@@ -23,6 +23,7 @@ ghiceste:
     **c)** Aria paralelogramului este **baza ori înălțimea**, nu baza ori latura oblică: 8 · 5 = **40 cm²**, exact ca a dreptunghiului. Dacă tai triunghiul de la un capăt al paralelogramului și îl muți la celălalt capăt, obții dreptunghiul. Perimetrele însă diferă: 26 cm la dreptunghi, 28 cm la paralelogram.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "decupare"
 sectiuni:
 - id: perimetre
   titlu: "Perimetrele (recapitulare)"

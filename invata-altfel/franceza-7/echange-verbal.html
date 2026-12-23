@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 1 · Lecția 2 din 11</p>
 <h1>Cum saluți vânzătorul, ceri politicos ce vrei și plătești?</h1>
 <p>Rubrica <em>Je pratique</em> (1): <strong>cum începi, continui și închei un schimb de replici</strong> la brutărie sau la alt magazin: <em>Bonjour, Vous désirez ?, Et avec ceci ?, Au revoir.</em> și încă o replică, pentru plată</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 16 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🥐</text><text x="290" y="150" font-size="90" text-anchor="middle">💬</text><text x="110" y="300" font-size="90" text-anchor="middle">💶</text><text x="290" y="300" font-size="90" text-anchor="middle">👋</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#etapes">Etapele</a><a href="#dialogue">Dialogul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#etapes">Etapele</a><a href="#dialogue">Dialogul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum întrebi cât costă totul, când ai terminat cumpărăturile?</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,35 @@
 <p><strong>a) Je vous dois combien ?</strong> (Cât vă datorez?). <em>Vous désirez ?</em> spune vânzătorul când te întreabă ce vrei; <em>Et avec ceci ?</em> = „Și cu asta?”.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f1b">
+<h3>Laborator: la brutărie</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o replică</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge o replică: o auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f1b'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["Bonjour, monsieur. Comment allez-vous ?", "Bună ziua. Ce mai faceți?", "Început."], ["Très bien, merci, et vous ?", "Foarte bine, mulțumesc, și dumneavoastră?", ""], ["Vous désirez ?", "Ce doriți?", "Vânzătorul."], ["Je voudrais une baguette, s'il vous plaît.", "Aș vrea o baghetă, vă rog.", "Clientul."], ["Et avec ceci ?", "Și cu asta?", "Vânzătorul."], ["Je vous dois combien ?", "Cât vă datorez?", "Clientul."], ["Ça fait 9,50 €.", "Face 9,50 €.", ""], ["Merci. Au revoir.", "Mulțumesc. La revedere.", ""], ["De rien.", "Cu plăcere.", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Primul cuvânt:", "o": ["Bonjour", "Au revoir", "De rien", "Merci"], "a": 0, "e": "Bonjour.", "spune": null}, {"q": "Cere politicos:", "o": ["Je voudrais…", "Je veux…", "Moi…", "Donne…"], "a": 0, "e": "Je voudrais.", "spune": null}, {"q": "Întrebi prețul:", "o": ["Je vous dois combien ?", "Vous désirez ?", "Et avec ceci ?", "Ce sera tout ?"], "a": 0, "e": "Prețul.", "spune": null}, {"q": "Vânzătorul întreabă:", "o": ["Vous désirez ?", "Je voudrais", "Merci", "Ça fait"], "a": 0, "e": "Vous désirez.", "spune": null}, {"q": "Mulțumești:", "o": ["Merci", "Bonjour", "Voilà", "De rien"], "a": 0, "e": "Merci.", "spune": null}, {"q": "Cu plăcere:", "o": ["De rien", "S'il vous plaît", "Au revoir", "Bonjour"], "a": 0, "e": "De rien.", "spune": null}, {"q": "„Ça fait 5 €”:", "o": ["Face 5 €", "Am 5 €", "Vreau 5 €", "Cinci oameni"], "a": 0, "e": "Ça fait.", "spune": null}, {"q": "Încheiere:", "o": ["Au revoir", "Bonjour", "Voilà", "Ce sera tout"], "a": 0, "e": "Au revoir.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
 
 <h2 id="etapes">Les étapes</h2>
 <p>Un schimb de replici la magazin are patru etape:</p>
@@ -85,35 +115,14 @@
 </tr>
 </tbody>
 </table>
-<div class="lab" id="lab-f1b">
-<h3>Laborator: la brutărie</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o replică</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge o replică: o auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f1b'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["Bonjour, monsieur. Comment allez-vous ?", "Bună ziua. Ce mai faceți?", "Început."], ["Très bien, merci, et vous ?", "Foarte bine, mulțumesc, și dumneavoastră?", ""], ["Vous désirez ?", "Ce doriți?", "Vânzătorul."], ["Je voudrais une baguette, s'il vous plaît.", "Aș vrea o baghetă, vă rog.", "Clientul."], ["Et avec ceci ?", "Și cu asta?", "Vânzătorul."], ["Je vous dois combien ?", "Cât vă datorez?", "Clientul."], ["Ça fait 9,50 €.", "Face 9,50 €.", ""], ["Merci. Au revoir.", "Mulțumesc. La revedere.", ""], ["De rien.", "Cu plăcere.", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Primul cuvânt:", "o": ["Bonjour", "Au revoir", "De rien", "Merci"], "a": 0, "e": "Bonjour.", "spune": null}, {"q": "Cere politicos:", "o": ["Je voudrais…", "Je veux…", "Moi…", "Donne…"], "a": 0, "e": "Je voudrais.", "spune": null}, {"q": "Întrebi prețul:", "o": ["Je vous dois combien ?", "Vous désirez ?", "Et avec ceci ?", "Ce sera tout ?"], "a": 0, "e": "Prețul.", "spune": null}, {"q": "Vânzătorul întreabă:", "o": ["Vous désirez ?", "Je voudrais", "Merci", "Ça fait"], "a": 0, "e": "Vous désirez.", "spune": null}, {"q": "Mulțumești:", "o": ["Merci", "Bonjour", "Voilà", "De rien"], "a": 0, "e": "Merci.", "spune": null}, {"q": "Cu plăcere:", "o": ["De rien", "S'il vous plaît", "Au revoir", "Bonjour"], "a": 0, "e": "De rien.", "spune": null}, {"q": "„Ça fait 5 €”:", "o": ["Face 5 €", "Am 5 €", "Vreau 5 €", "Cinci oameni"], "a": 0, "e": "Ça fait.", "spune": null}, {"q": "Încheiere:", "o": ["Au revoir", "Bonjour", "Voilà", "Ce sera tout"], "a": 0, "e": "Au revoir.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: la brutărie</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="etapes"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Dialogul" data-min="4">
 <h2 id="dialogue">Un dialogue à la boulangerie</h2>
 <p>Un dialog scris de noi:</p>
 <ul>
@@ -132,6 +141,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="dialogue"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Început: <strong>Bonjour, monsieur / madame. Comment allez-vous ?</strong></li>
@@ -170,10 +182,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je pratique : Engager un échange verbal”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>Vous désirez ?</dt><dd>Ce doriți?</dd>
 <dt>Et avec ceci ?</dt><dd>Și cu asta?</dd>
@@ -183,7 +196,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>Je vous dois combien ?</dt><dd>Cât vă datorez?</dd>
 <dt>De rien</dt><dd>Cu plăcere</dd>
 <dt>Ça fait…</dt><dd>Face…</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

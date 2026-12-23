@@ -24,6 +24,7 @@ ghiceste:
     **c)** Energia cinetică depinde de **pătratul vitezei**: Ec = m · v² / 2. Dacă v se dublează, v² se împătrește, deci și **Ec** se împătrește. De aceea frânarea de la viteze mari cere mult mai mult spațiu.
 toc_extra:
 - [viata, romania, În România]
+laborator_start: "viteza"
 sectiuni:
 - id: energie
   titlu: "Ce este energia?"
