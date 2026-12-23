@@ -1,0 +1,98 @@
+slug: projet-menu
+titlu: "Projet de groupe : un menu français"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 11 din 11"
+intrebare: "Cum compui un meniu francez complet: aperitiv, fel principal, desert și băutură?"
+intro: "**Proiectul unității**: în grup, prezentați **un meniu francez** (entrée, plat principal, dessert, boisson), cu ingredientele fiecărui fel. Rubrica *J'explore Internet*: un **top 5** al felurilor preferate ale francezilor."
+durata: cam 20 de minute
+descriere: "Proiect de grup în franceză, clasa a VII-a: un menu français, entrée, plat principal, dessert, boisson, ingrédients, J'explore Internet, top 5, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📋</text><text x="290" y="150" font-size="90" text-anchor="middle">🍲</text><text x="110" y="300" font-size="90" text-anchor="middle">🍮</text><text x="290" y="300" font-size="90" text-anchor="middle">🧃</text></svg>
+ghiceste:
+  intrebare: "Din ce părți are un meniu complet?"
+  variante: "a) entrée, plat principal, dessert, boisson · b) doar felul principal · c) doar desert"
+  raspuns: |
+    **a) entrée, plat principal, dessert, boisson.** Poți adăuga și *le fromage* între fel principal și desert.
+sectiuni:
+- id: etapes
+  titlu: "Les étapes"
+  toc: Etapele
+  md: |
+    :::ordine Etapele proiectului
+    intrebare: Pune etapele proiectului în ordine.
+    - Discuter des plats français || Spuneți ce feluri franțuzești vă plac.
+    - Former des groupes || Vă grupați după preferințe.
+    - Choisir les plats du menu || Alegeți aperitivul, felul principal, desertul și băutura.
+    - Illustrer le menu || Adăugați imagini libere, cu sursa.
+    - Présenter et voter || Prezentați și votați cel mai original meniu.
+    :::
+
+    **Un model scris de noi:**
+
+    | Parte | Fel | Ingrediente |
+    |---|---|---|
+    | **entrée** | soupe à l'oignon | oignons, bouillon, pain, fromage |
+    | **plat principal** | poulet rôti avec des pommes de terre | poulet, pommes de terre, thym |
+    | **dessert** | tarte aux pommes | pommes, farine, beurre, sucre |
+    | **boisson** | jus de pomme | pommes |
+
+    **Pentru prezentare:** *Notre menu commence par… Le plat principal est… Comme dessert, nous proposons… Pour finir, on boit…*
+
+    [[lab menu]]
+
+    [[mini]]
+- id: top5
+  titlu: "J'explore Internet : top 5"
+  toc: Top 5
+  md: |
+    **Temă:** caută pe Internet **felurile preferate ale francezilor** și fă un top 5, cu ingredientele fiecăruia. Apoi compară cu **felurile preferate din România** (ex. *les sarmales* = *choux farcis* ).
+
+    :::rezolvat Exemplu rezolvat: ingredientele
+    Din ce se face o *salade niçoise* (după modelul de meniu)? Dă trei ingrediente cu partitiv.
+    - Salata niçoise are legume, ouă, ton.
+    - Cu partitiv: *du thon, des œufs, des tomates*.
+    - Răspuns: **du thon, des œufs, des tomates**.
+    :::
+
+    :::randul Rândul tău: partitivul
+    Completează: *Pour la tarte, on utilise ___ farine.* (feminin)
+    raspuns: de la
+    indiciu: Farine = feminin.
+    rezolvare: *Pour la tarte, on utilise **de la** farine.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Meniu: **entrée, plat principal, (fromage), dessert, boisson**."
+- "Etape: **discutați → grupați → alegeți → ilustrați → prezentați**."
+- "Ingredientele se scriu cu **partitiv** (**du, de la, de l', des**)."
+- "Prezentare: **Notre menu commence par…**"
+- "Imaginile: **licență liberă**, cu **sursa**."
+greseli:
+- ["du farine", "*de la* farine"]
+- ["des lait", "*du* lait"]
+- ["fără sursă la imagine", "scrie autorul și licența"]
+glosar:
+- ["un menu", "un meniu"]
+- ["un ingrédient", "un ingredient"]
+- ["voter", "a vota"]
+- ["proposer", "a propune"]
+- ["savoureux", "gustos"]
+- ["original", "original"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Projet de groupe + J'explore Internet”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["repas-en-france.html", "Lecția anterioară: Je m'informe : Le repas en France"]
+- ["ma-journee.html", "Lecția următoare: Recapitulare : Ma journée"]
+intrebari:
+- {"id": "f2k-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Câte părți are meniul din model?", "o": ["patru", "două", "șapte", "una"], "a": 0, "e": "Entrée, plat, dessert, boisson."}
+- {"id": "f2k-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas:", "o": ["discutați felurile", "prezentați", "votați", "ilustrați"], "a": 0, "e": "Discuter."}
+- {"id": "f2k-m3", "at": "top5", "sec": "top5", "t": "mcq", "q": "„___ farine” (fem.)", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la."}
+- {"id": "f2k-m4", "at": "top5", "sec": "top5", "t": "tf", "q": "Felurile din top 5 au ingrediente.", "a": true, "e": "Ingrédients."}
+- {"id": "f2k-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["prezentați și votați", "alegeți", "grupați", "ilustrați"], "a": 0, "e": "Voter."}
+- {"id": "f2k-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Voter” înseamnă:", "o": ["a vota", "a gusta", "a găti", "a cumpăra"], "a": 0, "e": "Voter."}
+- {"id": "f2k-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Savoureux” înseamnă:", "o": ["gustos", "scump", "vechi", "rece"], "a": 0, "e": "Savoureux."}
+- {"id": "f2k-4", "at": "final", "sec": "etapes", "t": "match", "q": "Asociază.", "pairs": [["soupe à l'oignon", "entrée"], ["poulet rôti", "plat principal"], ["tarte aux pommes", "dessert"], ["jus de pomme", "boisson"]], "e": "Meniu."}
+- {"id": "f2k-5", "at": "final", "sec": "etapes", "t": "tf", "q": "Imaginile trebuie să aibă licență liberă.", "a": true, "e": "Cu sursa."}
+- {"id": "f2k-6", "at": "final", "sec": "top5", "t": "mcq", "q": "„___ œufs” (plural)", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "Des."}
+- {"id": "f2k-7", "at": "final", "sec": "top5", "t": "mcq", "q": "„Les sarmales” în franceză:", "o": ["les choux farcis", "les crêpes", "les pâtes", "les frites"], "a": 0, "e": "Choux farcis."}
+- {"id": "f2k-8", "at": "final", "sec": "top5", "t": "tf", "q": "Compari top 5-ul tău cu al colegilor.", "a": true, "e": "Comparați."}

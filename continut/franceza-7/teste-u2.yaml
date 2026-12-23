@@ -1,0 +1,71 @@
+# Teste recapitulative, Limba franceză 7, Unitatea 2: Ma journée. Prefix id: rfr2- (nu se schimbă).
+unitate: 2
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "rfr2-a01", "t": "mcq", "lectie": "a-la-cantine", "sec": "menu", "q": "„Un dessert” este:", "o": ["un desert", "un aperitiv", "o băutură", "un fel principal"], "a": 0, "e": "Dessert."}
+- {"id": "rfr2-a02", "t": "mcq", "lectie": "a-la-cantine", "sec": "menu", "q": "„Se dépêcher” înseamnă:", "o": ["a se grăbi", "a se odihni", "a mânca", "a pleca"], "a": 0, "e": "Se grăbi."}
+- {"id": "rfr2-a03", "t": "mcq", "lectie": "a-la-cantine", "sec": "dialogue", "q": "Cum spui „Prefer peștele”?", "o": ["Je préfère le poisson.", "Je préfère du poisson.", "Je préfères poisson.", "Je préféré poisson."], "a": 0, "e": "Je préfère."}
+- {"id": "rfr2-a04", "t": "mcq", "lectie": "moments-journee", "sec": "moments", "q": "Cum spui „la prânz”?", "o": ["à midi", "au midi", "le midi", "dans midi"], "a": 0, "e": "À midi."}
+- {"id": "rfr2-a05", "t": "mcq", "lectie": "moments-journee", "sec": "moments", "q": "Miezul nopții:", "o": ["minuit", "midi", "le soir", "la nuit"], "a": 0, "e": "Minuit."}
+- {"id": "rfr2-a06", "t": "mcq", "lectie": "moments-journee", "sec": "pratique", "q": "„Vers 8 heures” înseamnă:", "o": ["în jur de 8", "exact 8", "după 8", "înainte de 8"], "a": 0, "e": "Vers."}
+- {"id": "rfr2-a07", "t": "mcq", "lectie": "raconter-journee", "sec": "connecteurs", "q": "„D'abord” înseamnă:", "o": ["mai întâi", "în sfârșit", "apoi", "niciodată"], "a": 0, "e": "D'abord."}
+- {"id": "rfr2-a08", "t": "mcq", "lectie": "raconter-journee", "sec": "connecteurs", "q": "Cum spui „între 8 și 13”?", "o": ["entre 8 h et 13 h", "entre 8 h à 13 h", "entre 8 h ou 13 h", "dans 8 h 13 h"], "a": 0, "e": "Et."}
+- {"id": "rfr2-a09", "t": "mcq", "lectie": "raconter-journee", "sec": "ordre", "q": "Ziua se povestește la:", "o": ["prezent", "trecut", "viitor", "condițional"], "a": 0, "e": "Prezent."}
+- {"id": "rfr2-a10", "t": "mcq", "lectie": "repas-journee", "sec": "repas", "q": "Gustarea de după-amiază:", "o": ["le goûter", "le dîner", "le déjeuner", "le dessert"], "a": 0, "e": "Goûter."}
+- {"id": "rfr2-a11", "t": "mcq", "lectie": "repas-journee", "sec": "repas", "q": "Cina:", "o": ["le dîner", "le déjeuner", "le goûter", "le petit déjeuner"], "a": 0, "e": "Dîner."}
+- {"id": "rfr2-a12", "t": "mcq", "lectie": "repas-journee", "sec": "menu", "q": "Desertul se mănâncă:", "o": ["la final", "la început", "în loc de apă", "niciodată"], "a": 0, "e": "Final."}
+- {"id": "rfr2-a13", "t": "mcq", "lectie": "activites-quotidiennes", "sec": "routine", "q": "„Se réveiller” înseamnă:", "o": ["a se trezi", "a se culca", "a se spăla", "a pleca"], "a": 0, "e": "Trezi."}
+- {"id": "rfr2-a14", "t": "mcq", "lectie": "activites-quotidiennes", "sec": "routine", "q": "„Je ___ habille.”", "o": ["m'", "me", "te", "se"], "a": 0, "e": "M'."}
+- {"id": "rfr2-a15", "t": "mcq", "lectie": "activites-quotidiennes", "sec": "pratique", "q": "„Rentrer” înseamnă:", "o": ["a se întoarce acasă", "a ieși", "a mânca", "a dormi"], "a": 0, "e": "Rentrer."}
+- {"id": "rfr2-a16", "t": "mcq", "lectie": "verbes-pronominaux", "sec": "conjugaison", "q": "„Nous ___ préparons.”", "o": ["nous", "se", "me", "vous"], "a": 0, "e": "Nous nous."}
+- {"id": "rfr2-a17", "t": "mcq", "lectie": "verbes-pronominaux", "sec": "conjugaison", "q": "„Il ___ lève.”", "o": ["se", "me", "te", "nous"], "a": 0, "e": "Se."}
+- {"id": "rfr2-a18", "t": "mcq", "lectie": "verbes-pronominaux", "sec": "pratique", "q": "Negația corectă:", "o": ["Je ne me lève pas.", "Je me ne lève pas.", "Je ne lève me pas.", "Je lève ne me pas."], "a": 0, "e": "Ne me … pas."}
+- {"id": "rfr2-a19", "t": "mcq", "lectie": "adjectifs-indefinis", "sec": "tout", "q": "„___ la classe”", "o": ["toute", "tout", "tous", "toutes"], "a": 0, "e": "Toute."}
+- {"id": "rfr2-a20", "t": "mcq", "lectie": "adjectifs-indefinis", "sec": "tout", "q": "„___ les jours”", "o": ["tous", "tout", "toute", "toutes"], "a": 0, "e": "Tous."}
+- {"id": "rfr2-a21", "t": "mcq", "lectie": "adjectifs-indefinis", "sec": "pratique", "q": "„Chaque jour” = ", "o": ["tous les jours", "tout les jours", "toutes les jours", "tous le jour"], "a": 0, "e": "Tous les jours."}
+- {"id": "rfr2-a22", "t": "mcq", "lectie": "verbe-boire", "sec": "conjugaison", "q": "„Il ___ du lait.”", "o": ["boit", "bois", "boivent", "buvons"], "a": 0, "e": "Boit."}
+- {"id": "rfr2-a23", "t": "mcq", "lectie": "verbe-boire", "sec": "conjugaison", "q": "„Vous ___ de la limonade.”", "o": ["buvez", "boivez", "bois", "boivent"], "a": 0, "e": "Buvez."}
+- {"id": "rfr2-a24", "t": "mcq", "lectie": "verbe-boire", "sec": "pratique", "q": "„Ils ___ du jus.”", "o": ["boivent", "buvent", "boit", "bois"], "a": 0, "e": "Boivent."}
+- {"id": "rfr2-a25", "t": "mcq", "lectie": "lire-routines", "sec": "texte-a", "q": "„Une journée type” este:", "o": ["o zi obișnuită", "o zi liberă", "o sărbătoare", "o excursie"], "a": 0, "e": "Obișnuită."}
+- {"id": "rfr2-a26", "t": "mcq", "lectie": "repas-en-france", "sec": "petit-dejeuner", "q": "O „tartine” este:", "o": ["o felie de pâine cu unt sau dulceață", "un croissant", "o supă", "un fruct"], "a": 0, "e": "Tartină."}
+- {"id": "rfr2-a27", "t": "mcq", "lectie": "projet-menu", "sec": "etapes", "q": "Câte părți are meniul din model?", "o": ["patru", "două", "șapte", "una"], "a": 0, "e": "Entrée, plat, dessert, boisson."}
+- {"id": "rfr2-b01", "t": "tf", "lectie": "a-la-cantine", "sec": "dialogue", "q": "Tom are antrenament la ora 13.", "a": true, "e": "13 h."}
+- {"id": "rfr2-b02", "t": "tf", "lectie": "moments-journee", "sec": "pratique", "q": "„Après” înseamnă „înainte de”.", "a": false, "e": "După."}
+- {"id": "rfr2-b03", "t": "tf", "lectie": "moments-journee", "sec": "moments", "q": "„Ce matin” înseamnă „în fiecare dimineață”.", "a": false, "e": "Azi-dimineață."}
+- {"id": "rfr2-b04", "t": "tf", "lectie": "raconter-journee", "sec": "connecteurs", "q": "„Enfin” se folosește la sfârșitul poveștii.", "a": true, "e": "Sfârșit."}
+- {"id": "rfr2-b05", "t": "tf", "lectie": "repas-journee", "sec": "menu", "q": "„Une entrée” e un fel dulce.", "a": false, "e": "Aperitiv."}
+- {"id": "rfr2-b06", "t": "tf", "lectie": "repas-journee", "sec": "repas", "q": "Un goûter poate fi un yaourt cu fructe.", "a": true, "e": "Gustare."}
+- {"id": "rfr2-b07", "t": "tf", "lectie": "activites-quotidiennes", "sec": "routine", "q": "„Je lève à 7 h” e corect.", "a": false, "e": "Je me lève."}
+- {"id": "rfr2-b08", "t": "tf", "lectie": "verbes-pronominaux", "sec": "conjugaison", "q": "„Nous se couchons” e corect.", "a": false, "e": "Nous nous."}
+- {"id": "rfr2-b09", "t": "tf", "lectie": "verbes-pronominaux", "sec": "pratique", "q": "Pronumele reflexiv stă înaintea verbului.", "a": true, "e": "Înainte."}
+- {"id": "rfr2-b10", "t": "tf", "lectie": "adjectifs-indefinis", "sec": "tout", "q": "„Tout les jours” e corect.", "a": false, "e": "Tous."}
+- {"id": "rfr2-b11", "t": "tf", "lectie": "adjectifs-indefinis", "sec": "pratique", "q": "„Chaque” se acordă la plural.", "a": false, "e": "Nu."}
+- {"id": "rfr2-b12", "t": "tf", "lectie": "verbe-boire", "sec": "conjugaison", "q": "„Ils buvent” e forma corectă.", "a": false, "e": "Boivent."}
+- {"id": "rfr2-b13", "t": "tf", "lectie": "verbe-boire", "sec": "pratique", "q": "Negația: „Je ne bois pas de café.”", "a": true, "e": "Pas de."}
+- {"id": "rfr2-b14", "t": "tf", "lectie": "lire-routines", "sec": "texte-b", "q": "Nina își face gesturile anonim.", "a": true, "e": "Personne ne sait."}
+- {"id": "rfr2-b15", "t": "tf", "lectie": "lire-routines", "sec": "texte-a", "q": "Clara se antrenează după-amiaza.", "a": true, "e": "14 h 30–18 h."}
+- {"id": "rfr2-b16", "t": "tf", "lectie": "repas-en-france", "sec": "petit-dejeuner", "q": "Viennoiseriile se mănâncă, după manual, mai ales la weekend.", "a": true, "e": "Weekend."}
+- {"id": "rfr2-b17", "t": "tf", "lectie": "projet-menu", "sec": "etapes", "q": "Imaginile din proiect trebuie să aibă licență liberă și sursa.", "a": true, "e": "Sursa."}
+- {"id": "rfr2-c01", "t": "fill", "lectie": "verbes-pronominaux", "sec": "conjugaison", "q": "Je ___ lève et nous ___ couchons.", "a": ["me", "nous"], "o": ["me", "nous", "se", "te"], "e": "Me; nous."}
+- {"id": "rfr2-c02", "t": "fill", "lectie": "adjectifs-indefinis", "sec": "tout", "q": "Elle travaille ___ la journée et ___ les jours.", "a": ["toute", "tous"], "o": ["toute", "tous", "tout", "toutes"], "e": "Toute; tous."}
+- {"id": "rfr2-c03", "t": "fill", "lectie": "verbe-boire", "sec": "conjugaison", "q": "Tu ___ du thé, mais nous ___ du café.", "a": ["bois", "buvons"], "o": ["bois", "buvons", "boit", "boivent"], "e": "Bois; buvons."}
+- {"id": "rfr2-c04", "t": "fill", "lectie": "moments-journee", "sec": "pratique", "q": "Je dîne ___ 19 heures et je me couche ___ minuit.", "a": ["vers", "avant"], "o": ["vers", "avant", "après", "dans"], "e": "Vers; avant."}
+- {"id": "rfr2-c05", "t": "fill", "lectie": "raconter-journee", "sec": "connecteurs", "q": "___ , je me lève ; ___ , je me couche.", "a": ["D'abord", "enfin"], "o": ["D'abord", "enfin", "puis", "jamais"], "e": "D'abord; enfin."}
+- {"id": "rfr2-c06", "t": "fill", "lectie": "repas-journee", "sec": "repas", "q": "Le matin, je prends mon petit ___ ; l'après-midi, je prends mon ___.", "a": ["déjeuner", "goûter"], "o": ["déjeuner", "goûter", "dîner", "dessert"], "e": "Petit déjeuner; goûter."}
+- {"id": "rfr2-c07", "t": "fill", "lectie": "activites-quotidiennes", "sec": "routine", "q": "Je ___ à 7 h et je ___ à 22 h.", "a": ["me réveille", "me couche"], "o": ["me réveille", "me couche", "me lève", "me lave"], "e": "Réveille; couche."}
+- {"id": "rfr2-d01", "t": "match", "lectie": "moments-journee", "sec": "moments", "q": "Franceza și româna.", "coloane": ["Franceză", "Română"], "pairs": [["le matin", "dimineața"], ["midi", "prânz"], ["le soir", "seara"], ["minuit", "miezul nopții"]], "e": "Momente."}
+- {"id": "rfr2-d02", "t": "match", "lectie": "repas-journee", "sec": "menu", "q": "Felul și partea meniului.", "coloane": ["Fel", "Parte"], "pairs": [["une salade verte", "entrée"], ["du poulet rôti", "plat principal"], ["une crème brûlée", "dessert"], ["de l'eau", "boisson"]], "e": "Meniu."}
+- {"id": "rfr2-d03", "t": "match", "lectie": "verbes-pronominaux", "sec": "conjugaison", "q": "Subiectul și pronumele.", "coloane": ["Subiect", "Pronume"], "pairs": [["je", "me"], ["tu", "te"], ["nous", "nous"], ["ils", "se"]], "e": "Reflexive."}
+- {"id": "rfr2-d04", "t": "match", "lectie": "adjectifs-indefinis", "sec": "tout", "q": "Expresia și acordul.", "coloane": ["Expresie", "Acord"], "pairs": [["tout le gâteau", "masculin singular"], ["toute la classe", "feminin singular"], ["tous les jours", "masculin plural"], ["toutes les semaines", "feminin plural"]], "e": "Acord."}
+- {"id": "rfr2-d05", "t": "match", "lectie": "verbe-boire", "sec": "conjugaison", "q": "Pronumele și forma.", "coloane": ["Pronume", "Forma"], "pairs": [["je", "bois"], ["il", "boit"], ["nous", "buvons"], ["ils", "boivent"]], "e": "Boire."}
+- {"id": "rfr2-d06", "t": "match", "lectie": "activites-quotidiennes", "sec": "routine", "q": "Verbul și sensul.", "coloane": ["Verb", "Sens"], "pairs": [["se lever", "a se da jos din pat"], ["se laver", "a se spăla"], ["s'habiller", "a se îmbrăca"], ["se coucher", "a se culca"]], "e": "Rutina."}
+- {"id": "rfr2-d07", "t": "match", "lectie": "repas-en-france", "sec": "petit-dejeuner", "q": "Alimentul și categoria.", "coloane": ["Aliment", "Categorie"], "pairs": [["du thé", "boisson chaude"], ["du fromage blanc", "produit laitier"], ["des céréales", "produit céréalier"], ["du miel", "produit sucré"]], "e": "Categorii."}
+- {"id": "rfr2-e01", "t": "mcq", "aplicatie": true, "lectie": "verbes-pronominaux", "sec": "pratique", "q": "Marie et Gabriel ___ marient dimanche. Pronumele corect:", "e": "Ils → se.", "o": ["se", "me", "te", "nous"], "a": 0}
+- {"id": "rfr2-e02", "t": "mcq", "aplicatie": true, "lectie": "adjectifs-indefinis", "sec": "pratique", "q": "Reformulează: „Tous les étés, je vais à la mer.”", "e": "Chaque.", "o": ["Chaque été, je vais à la mer.", "Chaque étés, je vais à la mer.", "Tout été, je vais à la mer.", "Toute été, je vais à la mer."], "a": 0}
+- {"id": "rfr2-e03", "t": "fill", "aplicatie": true, "lectie": "verbe-boire", "sec": "pratique", "q": "Mes parents ___ du café ; nous ___ de l'eau.", "e": "Boivent; buvons.", "a": ["boivent", "buvons"], "o": ["boivent", "buvons", "boit", "bois"]}
+- {"id": "rfr2-e04", "t": "mcq", "aplicatie": true, "lectie": "raconter-journee", "sec": "ordre", "q": "Care e prima acțiune din ziua lui Théo?", "e": "7 h 15.", "o": ["se lever", "se coucher", "dîner", "déjeuner"], "a": 0}
+- {"id": "rfr2-e05", "t": "mcq", "aplicatie": true, "lectie": "moments-journee", "sec": "pratique", "q": "Ora 23 h 30. Cum spui?", "e": "Avant.", "o": ["Je me couche avant minuit.", "Je me couche après minuit.", "Je me couche à midi.", "Je me couche le matin."], "a": 0}
+- {"id": "rfr2-e06", "t": "fill", "aplicatie": true, "lectie": "repas-en-france", "sec": "repas", "q": "Un mic dejun cu cafea are o boisson ___ ; pâinea e un produit ___.", "e": "Categorii.", "a": ["chaude", "céréalier"], "o": ["chaude", "céréalier", "laitier", "sucré"]}
+- {"id": "rfr2-e07", "t": "mcq", "aplicatie": true, "lectie": "activites-quotidiennes", "sec": "pratique", "q": "Cum spui „mă culc la 22 h”?", "e": "Me couche.", "o": ["Je me couche à 22 h.", "Je couche me à 22 h.", "Je se couche à 22 h.", "Je me coucher à 22 h."], "a": 0}
+- {"id": "rfr2-e08", "t": "mcq", "aplicatie": true, "lectie": "lire-routines", "sec": "texte-b", "q": "Ce pune Nina în cutiile poștale?", "e": "Un mot gentil.", "o": ["un mesaj drăguț", "bani", "o carte", "un desen"], "a": 0}

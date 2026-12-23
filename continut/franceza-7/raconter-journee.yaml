@@ -1,0 +1,111 @@
+slug: raconter-journee
+titlu: "Raconter sa journée au présent"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 3 din 11"
+intrebare: "Cum povestești o zi întreagă, de la ora 8 până seara, în franceză?"
+intro: "Rubrica *Je pratique* (2): **prezinți activitățile zilnice și povestești o zi la prezent**. Pui acțiunile în **ordine cronologică** și le legi cu *d'abord, puis, ensuite, après, enfin*."
+durata: cam 20 de minute
+descriere: "Povestește o zi în franceză, clasa a VII-a: raconter au présent, activités quotidiennes, d'abord, puis, ensuite, enfin, agenda, ordinea acțiunilor, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📅</text><text x="290" y="150" font-size="90" text-anchor="middle">⏰</text><text x="110" y="300" font-size="90" text-anchor="middle">📚</text><text x="290" y="300" font-size="90" text-anchor="middle">🛏️</text></svg>
+ghiceste:
+  intrebare: "Cu ce cuvânt începi o poveste a zilei?"
+  variante: "a) D'abord · b) Enfin · c) Ensuite"
+  raspuns: |
+    **a) D'abord** (mai întâi). Apoi: *puis, ensuite, après*; la sfârșit: *enfin*.
+sectiuni:
+- id: connecteurs
+  titlu: "Les connecteurs"
+  toc: Cuvintele de legătură
+  md: |
+    | Franceză | Română |
+    |---|---|
+    | **d'abord** | mai întâi |
+    | **puis / ensuite** | apoi |
+    | **après** | după aceea |
+    | **enfin** | în sfârșit |
+    | **à 8 h / vers 8 h / entre 8 h et 13 h** | la / în jur de / între… |
+
+    **Agenda lui Théo** (scrisă de noi, vineri):
+
+    | Ora | Activitatea |
+    |---|---|
+    | 7 h 15 | se lever, faire sa toilette |
+    | 8 h – 13 h | collège |
+    | 13 h 30 | déjeuner à la cantine |
+    | 15 h | rentrer à la maison, goûter |
+    | 17 h | entraînement de football |
+    | 19 h 30 | dîner en famille |
+    | 22 h | se coucher |
+
+    Povestire: *D'abord, Théo se lève à 7 h 15. Il est au collège entre 8 h et 13 h. Ensuite, il déjeune à la cantine. Après, il rentre et prend son goûter. À 17 h, il a entraînement. Enfin, il dîne en famille et se couche à 22 h.*
+
+    [[lab connecteurs]]
+
+    [[mini]]
+- id: ordre
+  titlu: "Dans l'ordre"
+  toc: În ordine
+  md: |
+    :::ordine Pune în ordine ziua lui Théo
+    intrebare: Pune acțiunile în ordinea din agenda lui Théo.
+    - Théo se lève et fait sa toilette. || Se trezește și face baie. || 7 h 15
+    - Théo est au collège. || Orele durează până la prânz. || 8 h – 13 h
+    - Théo déjeune à la cantine. || Masa de prânz. || 13 h 30
+    - Théo rentre et prend son goûter. || Gustarea. || 15 h
+    - Théo va à l'entraînement de football. || Sportul de după-amiază. || 17 h
+    - Théo dîne en famille. || Cina. || 19 h 30
+    - Théo se couche. || Somnul. || 22 h
+    :::
+
+    :::rezolvat Exemplu rezolvat: povestește un moment din agendă
+    Agenda: *17 h – entraînement de football*. Scrie o propoziție cu *à*.
+    - Ora de început cu **à**: *à 17 h*.
+    - Activitatea: *il a entraînement*.
+    - Răspuns: ***À 17 h, il a entraînement de football.***
+    :::
+
+    :::randul Rândul tău: agenda
+    Completează: *Théo dîne en famille ___ 19 h 30.* (la)
+    raspuns: à
+    indiciu: O oră fixă.
+    rezolvare: *Théo dîne en famille **à** 19 h 30.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Legături: **d'abord, puis, ensuite, après, enfin**."
+- "Ora: **à 8 h**, **vers 8 h**, **entre 8 h et 13 h**."
+- "Povestești la **prezent**: *Il se lève, il déjeune*."
+- "Activitățile se spun în **ordine cronologică**."
+- "**Après les cours**, **avant de se coucher**."
+greseli:
+- ["d'abord après", "*d'abord… puis*"]
+- ["il se lèves", "*il se **lève***"]
+- ["entre 8 h à 13 h", "*entre 8 h **et** 13 h*"]
+glosar:
+- ["d'abord", "mai întâi"]
+- ["puis", "apoi"]
+- ["ensuite", "apoi"]
+- ["enfin", "în sfârșit"]
+- ["un agenda", "o agendă"]
+- ["une journée", "o zi"]
+- ["la toilette", "toaleta"]
+- ["un entraînement", "un antrenament"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je pratique : Présenter des activités quotidiennes, raconter au présent”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["moments-journee.html", "Lecția anterioară: Situer dans le temps : les moments de la journée"]
+- ["repas-journee.html", "Lecția următoare: Les repas de la journée"]
+intrebari:
+- {"id": "f2c-m1", "at": "connecteurs", "sec": "connecteurs", "t": "mcq", "q": "„D'abord” înseamnă:", "o": ["mai întâi", "apoi", "în sfârșit", "niciodată"], "a": 0, "e": "Mai întâi."}
+- {"id": "f2c-m2", "at": "connecteurs", "sec": "connecteurs", "t": "mcq", "q": "„Enfin” înseamnă:", "o": ["în sfârșit", "mai întâi", "apoi", "poate"], "a": 0, "e": "Enfin."}
+- {"id": "f2c-m3", "at": "ordre", "sec": "ordre", "t": "mcq", "q": "„Entre 8 h ___ 13 h.”", "o": ["et", "à", "de", "vers"], "a": 0, "e": "Et."}
+- {"id": "f2c-m4", "at": "ordre", "sec": "ordre", "t": "tf", "q": "Povestim ziua la prezent.", "a": true, "e": "Prezent."}
+- {"id": "f2c-1", "at": "final", "sec": "connecteurs", "t": "mcq", "q": "„Puis” înseamnă:", "o": ["apoi", "înainte", "niciodată", "mereu"], "a": 0, "e": "Puis."}
+- {"id": "f2c-2", "at": "final", "sec": "connecteurs", "t": "mcq", "q": "Cum spui „la ora 17”?", "o": ["à 17 h", "au 17 h", "dans 17 h", "vers de 17 h"], "a": 0, "e": "À 17 h."}
+- {"id": "f2c-3", "at": "final", "sec": "connecteurs", "t": "mcq", "q": "„Vers 8 heures” înseamnă:", "o": ["în jur de ora 8", "exact la ora 8", "după ora 8", "înainte de ora 8"], "a": 0, "e": "Vers."}
+- {"id": "f2c-4", "at": "final", "sec": "connecteurs", "t": "match", "q": "Asociază.", "pairs": [["d'abord", "mai întâi"], ["ensuite", "apoi"], ["enfin", "în sfârșit"], ["après", "după"]], "e": "Legături."}
+- {"id": "f2c-5", "at": "final", "sec": "ordre", "t": "tf", "q": "„Il se lève” se scrie „il se lèves”.", "a": false, "e": "Se lève."}
+- {"id": "f2c-6", "at": "final", "sec": "ordre", "t": "mcq", "q": "Ce se întâmplă primul în agenda lui Théo?", "o": ["se lever", "se coucher", "dîner", "déjeuner"], "a": 0, "e": "7 h 15."}
+- {"id": "f2c-7", "at": "final", "sec": "ordre", "t": "mcq", "q": "Cine are antrenament la 17 h?", "o": ["Théo", "Léa", "Tom", "Mina"], "a": 0, "e": "Théo."}
+- {"id": "f2c-8", "at": "final", "sec": "connecteurs", "t": "tf", "q": "„Enfin” se folosește la sfârșitul poveștii.", "a": true, "e": "Sfârșit."}

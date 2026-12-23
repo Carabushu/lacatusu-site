@@ -1,0 +1,92 @@
+slug: repas-journee
+titlu: "Les repas de la journée"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 4 din 11"
+intrebare: "Ce mănâncă un francez la micul dejun, la goûter și la cină?"
+intro: "Rubrica *Je découvre les mots* (1): **mesele zilei** (*le petit déjeuner, le déjeuner, le goûter, le dîner*) și **meniul** (*l'entrée, le plat principal, le dessert, les boissons*)."
+durata: cam 20 de minute
+descriere: "Mesele zilei în franceză, clasa a VII-a: le petit déjeuner, le déjeuner, le goûter, le dîner, le menu, entrée, plat principal, dessert, boissons, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🥐</text><text x="290" y="150" font-size="90" text-anchor="middle">🍝</text><text x="110" y="300" font-size="90" text-anchor="middle">🍪</text><text x="290" y="300" font-size="90" text-anchor="middle">🍲</text></svg>
+ghiceste:
+  intrebare: "Care masă se numește „le goûter”?"
+  variante: "a) gustarea de după-amiază · b) cina · c) micul dejun"
+  raspuns: |
+    **a) gustarea de după-amiază**, în jur de ora 16. *Le dîner* e cina, *le petit déjeuner* micul dejun.
+sectiuni:
+- id: repas
+  titlu: "Les repas"
+  toc: Mesele
+  md: |
+    :::cards
+    **le petit déjeuner** *7 h–8 h: des tartines, du lait, des céréales*
+    **le déjeuner** *12 h–14 h: entrée, plat, dessert*
+    **le goûter** *vers 16 h: un yaourt, des fruits, un petit gâteau*
+    **le dîner** *vers 19 h–20 h: un repas plus léger, souvent en famille*
+    :::
+
+    *Prendre* sau *manger* + masa: *Je prends mon petit déjeuner à 7 h.* Pentru verbul **a lua masa** se spun și: *déjeuner* (a lua prânzul), *dîner* (a lua cina), *goûter* (a gusta).
+
+    [[lab repas]]
+
+    [[mini]]
+- id: menu
+  titlu: "Le menu"
+  toc: Meniul
+  md: |
+    :::cards
+    **une entrée** *une salade verte, une soupe, du pâté*
+    **un plat principal** *du poulet rôti, du saumon à la crème, des pâtes*
+    **un dessert** *une crème brûlée, une mousse au chocolat, une crêpe*
+    **une boisson** *de l'eau minérale, du jus de fruits*
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce fel e?
+    La ce parte a meniului pui *une mousse au chocolat* ?
+    - E dulce și se mănâncă la final.
+    - Partea dulce a meniului: *le dessert*.
+    - Răspuns: **dessert**.
+    :::
+
+    :::randul Rândul tău: partea meniului
+    La ce parte a meniului pui *une salade verte* ? (un cuvânt, fără articol)
+    raspuns: entrée / l'entrée / une entrée
+    indiciu: Se mănâncă înaintea felului principal.
+    rezolvare: *Une salade verte* e o **entrée**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Mese: **le petit déjeuner, le déjeuner, le goûter, le dîner**."
+- "Meniu: **l'entrée, le plat principal, le dessert, la boisson**."
+- "**Goûter** = gustarea de după-amiază (~16 h)."
+- "Verbe: **déjeuner, dîner, goûter**."
+- "Dulce la final: **le dessert**."
+greseli:
+- ["le goûter = cina", "*le goûter* = gustarea; *le dîner* = cina"]
+- ["un entrée", "*une* entrée"]
+- ["le dessert la început", "dessert la **sfârșit**"]
+glosar:
+- ["le petit déjeuner", "micul dejun"]
+- ["le déjeuner", "prânzul"]
+- ["le goûter", "gustarea de după-amiază"]
+- ["le dîner", "cina"]
+- ["un menu", "un meniu"]
+- ["une boisson", "o băutură"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je découvre les mots (1)”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["raconter-journee.html", "Lecția anterioară: Raconter sa journée au présent"]
+- ["activites-quotidiennes.html", "Lecția următoare: Les activités quotidiennes"]
+intrebari:
+- {"id": "f2d-m1", "at": "repas", "sec": "repas", "t": "mcq", "q": "Prânzul:", "o": ["le déjeuner", "le dîner", "le goûter", "le petit déjeuner"], "a": 0, "e": "Déjeuner."}
+- {"id": "f2d-m2", "at": "repas", "sec": "repas", "t": "mcq", "q": "„Le goûter” e la:", "o": ["~16 h", "7 h", "midi", "minuit"], "a": 0, "e": "~16 h."}
+- {"id": "f2d-m3", "at": "menu", "sec": "menu", "t": "mcq", "q": "Desertul se mănâncă:", "o": ["la final", "la început", "în loc de apă", "niciodată"], "a": 0, "e": "Final."}
+- {"id": "f2d-m4", "at": "menu", "sec": "menu", "t": "tf", "q": "„Une entrée” e un fel dulce.", "a": false, "e": "Aperitiv."}
+- {"id": "f2d-1", "at": "final", "sec": "repas", "t": "mcq", "q": "Cina:", "o": ["le dîner", "le déjeuner", "le goûter", "le petit déjeuner"], "a": 0, "e": "Dîner."}
+- {"id": "f2d-2", "at": "final", "sec": "repas", "t": "mcq", "q": "Micul dejun:", "o": ["le petit déjeuner", "le déjeuner", "le dîner", "le goûter"], "a": 0, "e": "Petit déjeuner."}
+- {"id": "f2d-3", "at": "final", "sec": "repas", "t": "mcq", "q": "Verbul „a lua cina”:", "o": ["dîner", "déjeuner", "goûter", "manger"], "a": 0, "e": "Dîner."}
+- {"id": "f2d-4", "at": "final", "sec": "menu", "t": "match", "q": "Asociază.", "pairs": [["une salade verte", "entrée"], ["du poulet rôti", "plat principal"], ["une crème brûlée", "dessert"], ["de l'eau", "boisson"]], "e": "Meniu."}
+- {"id": "f2d-5", "at": "final", "sec": "repas", "t": "tf", "q": "Un goûter poate fi un yaourt cu fructe.", "a": true, "e": "Gustare."}
+- {"id": "f2d-6", "at": "final", "sec": "menu", "t": "mcq", "q": "„Une boisson” este:", "o": ["o băutură", "un desert", "un fel principal", "un aperitiv"], "a": 0, "e": "Boisson."}
+- {"id": "f2d-7", "at": "final", "sec": "menu", "t": "mcq", "q": "„Un plat principal” e:", "o": ["felul principal", "desertul", "băutura", "aperitivul"], "a": 0, "e": "Plat."}
+- {"id": "f2d-8", "at": "final", "sec": "menu", "t": "tf", "q": "„Entrée” e feminin: „une entrée”.", "a": true, "e": "Une."}
