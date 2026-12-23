@@ -91,7 +91,7 @@ glosar:
 surse:
 - "Manualul de limba engleză pentru clasa a VII-a, Unitatea 6 și „Test yourself, Units 5 & 6”. Tipurile de exerciții sunt descrise de noi; exemplele sunt rescrise."
 linkuri_subsol:
-- [blog-entry.html, "Lecția anterioară: A blog entry"]
+- [get-it-right-u6.html, "Lecția anterioară: Get it right"]
 - [teste-u6.html, "Teste recapitulative cu notă, unitatea 6"]
 intrebari:
 - {id: "e6z-m1", at: tabel, sec: tabel, t: mcq, q: "Cum se numește forma „have been playing”?", o: ["present perfect continuous", "past simple", "present simple", "future"], a: 0, e: "have been + -ing."}

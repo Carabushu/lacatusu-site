@@ -1,0 +1,92 @@
+slug: decrire-maison
+titlu: "Décrire sa maison et sa chambre"
+eticheta: "Limba franceză · Mise en route · Lecția 3 din 11"
+intrebare: "Cum îți descrii casa și camera, pe unde sunt mobilele?"
+intro: "*Mise en route*: **descrii casa și camera**: camerele (*le salon, la cuisine, la chambre*), mobilele și **locul lor** (*à gauche de, en face de, à côté de*)."
+durata: cam 20 de minute
+descriere: "Casa și camera în franceză, clasa a VII-a, recapitulare: le salon, la cuisine, la chambre, le lit, l'armoire, à côté de, en face de, adresă, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🏠</text><text x="290" y="150" font-size="90" text-anchor="middle">🛋️</text><text x="110" y="300" font-size="90" text-anchor="middle">🛏️</text><text x="290" y="300" font-size="90" text-anchor="middle">🍳</text></svg>
+ghiceste:
+  intrebare: "Cum spui „bucătăria”?"
+  variante: "a) la cuisine · b) la chambre · c) le salon"
+  raspuns: |
+    **a) la cuisine.** *La chambre* = dormitorul; *le salon* = sufrageria.
+sectiuni:
+- id: pieces
+  titlu: "Les pièces et les meubles"
+  toc: Camerele și mobilele
+  md: |
+    **Camerele:** *l'entrée, le salon, la cuisine, la salle de bains, les toilettes, la chambre.*
+
+    **În cameră:** *un lit, une armoire, une étagère, un bureau, une table de nuit, un placard, une chaise.*
+
+    **Adresa** se scrie: *42, rue de la Liberté, bâtiment A, appartement 2.*
+
+    [[lab maison]]
+
+    [[mini]]
+- id: place
+  titlu: "Où est-ce ?"
+  toc: Unde se află?
+  md: |
+    Un text scris de noi: *Le salon est à gauche de l'entrée, en face de la cuisine. À côté de la salle de bains, il y a ma chambre. Ma chambre est petite et claire : le lit est contre le mur, l'armoire est à droite de la porte et le bureau est devant la fenêtre.*
+
+    :::cards
+    **à gauche / à droite de** în stânga / dreapta
+    **en face de** vizavi de
+    **à côté de** lângă
+    **devant / derrière** în fața / în spatele
+    **contre le mur** lipit de perete
+    :::
+
+    :::rezolvat Exemplu rezolvat: unde?
+    *Le bureau est ___ la fenêtre.* (în fața)
+    - „În fața” = *devant*.
+    - Cu *la fenêtre* (feminin): *devant la fenêtre*.
+    - Răspuns: *Le bureau est **devant** la fenêtre.*
+    :::
+
+    :::randul Rândul tău: unde?
+    Completează: *La cuisine est ___ face du salon.* (vizavi)
+    raspuns: en
+    indiciu: *___ face de* (vizavi de).
+    rezolvare: *La cuisine est **en** face du salon.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Camere: **l'entrée, le salon, la cuisine, la chambre, la salle de bains**."
+- "Mobile: **un lit, une armoire, une étagère, un bureau**."
+- "Poziție: **à gauche / à droite de, en face de, à côté de, devant, derrière**."
+- "Adresă: **rue, bâtiment, appartement**."
+- "Descriere: **petite et claire**."
+greseli:
+- ["en face à la cuisine", "*en face **de** la cuisine*"]
+- ["à côté la salle", "*à côté **de** la salle*"]
+- ["une lit", "*un lit*"]
+glosar:
+- ["un salon", "o sufragerie"]
+- ["une armoire", "un dulap"]
+- ["une étagère", "un raft"]
+- ["un placard", "un dulap încastrat"]
+- ["un mur", "un perete"]
+- ["une fenêtre", "o fereastră"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Décrire sa maison et sa chambre. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["presenter-famille.html", "Lecția anterioară: Présenter sa famille"]
+- ["portrait-physique.html", "Lecția următoare: Je révise : le portrait physique"]
+intrebari:
+- {"id": "f0c-m1", "at": "pieces", "sec": "pieces", "t": "mcq", "q": "„Le salon” este:", "o": ["sufrageria", "bucătăria", "baia", "holul"], "a": 0, "e": "Salon."}
+- {"id": "f0c-m2", "at": "pieces", "sec": "pieces", "t": "mcq", "q": "Unde dormi?", "o": ["dans la chambre", "dans la cuisine", "dans l'entrée", "dans la salle de bains"], "a": 0, "e": "Chambre."}
+- {"id": "f0c-m3", "at": "place", "sec": "place", "t": "mcq", "q": "„À côté de” înseamnă:", "o": ["lângă", "vizavi de", "în spatele", "deasupra"], "a": 0, "e": "À côté."}
+- {"id": "f0c-m4", "at": "place", "sec": "place", "t": "tf", "q": "„En face de” înseamnă „vizavi de”.", "a": true, "e": "En face."}
+- {"id": "f0c-1", "at": "final", "sec": "pieces", "t": "mcq", "q": "Unde gătești?", "o": ["dans la cuisine", "dans le salon", "dans la chambre", "dans l'entrée"], "a": 0, "e": "Cuisine."}
+- {"id": "f0c-2", "at": "final", "sec": "pieces", "t": "mcq", "q": "„Une étagère” este:", "o": ["un raft", "un pat", "un dulap", "un scaun"], "a": 0, "e": "Étagère."}
+- {"id": "f0c-3", "at": "final", "sec": "pieces", "t": "match", "q": "Asociază.", "pairs": [["le lit", "patul"], ["l'armoire", "dulapul"], ["le bureau", "biroul"], ["la chaise", "scaunul"]], "e": "Mobile."}
+- {"id": "f0c-4", "at": "final", "sec": "pieces", "t": "tf", "q": "„Une lit” e corect.", "a": false, "e": "Un lit."}
+- {"id": "f0c-5", "at": "final", "sec": "place", "t": "mcq", "q": "„Devant” înseamnă:", "o": ["în fața", "în spatele", "lângă", "sub"], "a": 0, "e": "Devant."}
+- {"id": "f0c-6", "at": "final", "sec": "place", "t": "mcq", "q": "„À gauche de” înseamnă:", "o": ["în stânga", "în dreapta", "vizavi", "lângă"], "a": 0, "e": "Gauche."}
+- {"id": "f0c-7", "at": "final", "sec": "place", "t": "mcq", "q": "„Derrière la porte” înseamnă:", "o": ["în spatele ușii", "în fața ușii", "lângă ușă", "deasupra ușii"], "a": 0, "e": "Derrière."}
+- {"id": "f0c-8", "at": "final", "sec": "place", "t": "tf", "q": "„Contre le mur” înseamnă lipit de perete.", "a": true, "e": "Contre."}

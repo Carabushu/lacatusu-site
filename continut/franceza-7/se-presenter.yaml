@@ -1,0 +1,102 @@
+slug: se-presenter
+titlu: "Se présenter, parler de soi"
+eticheta: "Limba franceză · Mise en route · Lecția 1 din 11"
+intrebare: "Cum te prezinți în franceză în câteva fraze: nume, vârstă, țară, pasiuni?"
+intro: "Prima pagină din *Mise en route*, recapitularea de început de an: **te prezinți** și **vorbești despre tine**: nume, vârstă, data și locul nașterii, naționalitate, limbi vorbite, pasiuni."
+durata: cam 20 de minute
+descriere: "Cum te prezinți în franceză, clasa a VII-a, recapitulare: je m'appelle, j'ai 13 ans, je suis roumain, je parle, mes passions, fișă de identitate și formular de înscriere."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">👋</text><text x="290" y="150" font-size="90" text-anchor="middle">🪪</text><text x="110" y="300" font-size="90" text-anchor="middle">🎨</text><text x="290" y="300" font-size="90" text-anchor="middle">🌍</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Am 13 ani”?"
+  variante: "a) J'ai 13 ans. · b) Je suis 13 ans. · c) Je fais 13 ans."
+  raspuns: |
+    **a) J'ai 13 ans.** În franceză vârsta se spune cu verbul *avoir* (a avea).
+sectiuni:
+- id: identite
+  titlu: "Ma fiche d'identité"
+  toc: Fișa de identitate
+  md: |
+    Un text de prezentare scris de noi:
+
+    *Salut ! Je m'appelle Noé. J'ai 13 ans. Je suis né le 4 mars à Cluj. Je suis roumain. J'habite à Bucarest. Je parle roumain, français et un peu d'anglais.*
+
+    | Rubrica | Exemplu |
+    |---|---|
+    | **Prénom** | Noé |
+    | **Âge** | 13 ans |
+    | **Date de naissance** | le 4 mars |
+    | **Lieu de naissance** | Cluj |
+    | **Nationalité** | roumaine |
+    | **Ville** | Bucarest |
+    | **Langues parlées** | roumain, français, anglais |
+
+    :::cards
+    **Je m'appelle…** Mă numesc…
+    **J'ai … ans.** Am … ani.
+    **Je suis né(e) le … à …** M-am născut pe … la …
+    **Je suis roumain(e).** Sunt român / româncă.
+    **J'habite à …** Locuiesc în …
+    **Je parle …** Vorbesc …
+    :::
+
+    [[lab identite]]
+
+    [[mini]]
+- id: loisirs
+  titlu: "Mes loisirs"
+  toc: Pasiunile mele
+  md: |
+    Spui ce îți place și ce nu: *J'aime la danse. Je collectionne les timbres. Je n'aime pas le ski. Le dimanche matin, je vais au parc.*
+
+    Formularul de înscriere la un club cere: **nom, prénom, âge, adresse électronique, numéro de téléphone, sports préférés, loisirs préférés**. (Într-un exercițiu nu scrii date personale adevărate: inventează-le.)
+
+    :::rezolvat Exemplu rezolvat: completează
+    *J'___ 13 ans.* (a avea)
+    - Vârsta se spune cu *avoir*.
+    - La *je*: *j'ai*.
+    - Răspuns: ***J'ai** 13 ans.*
+    :::
+
+    :::randul Rândul tău: ce verb?
+    Completează: *Nous ___ 12 ans.* (*avoir*, la *nous*)
+    raspuns: avons
+    indiciu: *Avoir* → *nous avons*.
+    rezolvare: *Nous **avons** 12 ans.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Nume: **Je m'appelle…**; vârstă: **J'ai … ans**."
+- "Naștere: **Je suis né(e) le … à …**"
+- "Naționalitate: **Je suis roumain(e)**; limbi: **Je parle…**"
+- "Pasiuni: **J'aime…, Je collectionne…, Je n'aime pas…**"
+- "Formular: **nom, prénom, âge, adresse électronique, loisirs**."
+greseli:
+- ["Je suis 13 ans", "***J'ai** 13 ans*"]
+- ["Je m'appelle roumain", "*Je suis roumain* (naționalitate)"]
+- ["Je suis né à le 4 mars", "*Je suis né **le** 4 mars*"]
+glosar:
+- ["se présenter", "a se prezenta"]
+- ["un prénom", "un prenume"]
+- ["la nationalité", "naționalitatea"]
+- ["un loisir", "o activitate de timp liber"]
+- ["collectionner", "a colecționa"]
+- ["un formulaire", "un formular"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Se présenter, parler de soi. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["presenter-famille.html", "Lecția următoare: Présenter sa famille"]
+intrebari:
+- {"id": "f0a-m1", "at": "identite", "sec": "identite", "t": "mcq", "q": "Cum spui „Mă numesc Noé”?", "o": ["Je m'appelle Noé.", "Je suis Noé ans.", "J'ai Noé.", "Je fais Noé."], "a": 0, "e": "Je m'appelle."}
+- {"id": "f0a-m2", "at": "identite", "sec": "identite", "t": "mcq", "q": "„J'ai 13 ans” înseamnă:", "o": ["Am 13 ani.", "Sunt la 13 ani.", "Fac 13 ani.", "Am 13 frați."], "a": 0, "e": "Avoir."}
+- {"id": "f0a-m3", "at": "loisirs", "sec": "loisirs", "t": "mcq", "q": "„Je collectionne les timbres” înseamnă:", "o": ["colecționez timbre", "vând timbre", "scriu scrisori", "cumpăr plicuri"], "a": 0, "e": "Collectionner."}
+- {"id": "f0a-m4", "at": "loisirs", "sec": "loisirs", "t": "tf", "q": "Pe un formular se cere „adresse électronique”.", "a": true, "e": "E-mail."}
+- {"id": "f0a-1", "at": "final", "sec": "identite", "t": "mcq", "q": "Cum spui „Sunt român”?", "o": ["Je suis roumain.", "J'ai roumain.", "Je fais roumain.", "Je vais roumain."], "a": 0, "e": "Je suis."}
+- {"id": "f0a-2", "at": "final", "sec": "identite", "t": "mcq", "q": "„Né(e)” înseamnă:", "o": ["născut(ă)", "mort", "crescut", "plecat"], "a": 0, "e": "Né."}
+- {"id": "f0a-3", "at": "final", "sec": "identite", "t": "match", "q": "Asociază.", "pairs": [["le prénom", "prenumele"], ["la nationalité", "naționalitatea"], ["la ville", "orașul"], ["les langues", "limbile"]], "e": "Rubrici."}
+- {"id": "f0a-4", "at": "final", "sec": "identite", "t": "tf", "q": "„Je parle français” înseamnă „vorbesc franceza”.", "a": true, "e": "Parler."}
+- {"id": "f0a-5", "at": "final", "sec": "loisirs", "t": "mcq", "q": "„Je n'aime pas le ski” înseamnă:", "o": ["nu-mi place schiul", "îmi place schiul", "schiez zilnic", "nu am schiuri"], "a": 0, "e": "Négation."}
+- {"id": "f0a-6", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Care rubrică NU e la formular?", "o": ["culoarea ochilor", "nom", "âge", "loisirs préférés"], "a": 0, "e": "Nu se cere."}
+- {"id": "f0a-7", "at": "final", "sec": "loisirs", "t": "tf", "q": "La exercițiu scrii date personale adevărate.", "a": false, "e": "Inventezi."}
+- {"id": "f0a-8", "at": "final", "sec": "loisirs", "t": "mcq", "q": "„Le dimanche matin” înseamnă:", "o": ["duminica dimineața", "sâmbătă seara", "luni la prânz", "în fiecare zi"], "a": 0, "e": "Dimanche matin."}

@@ -85,7 +85,7 @@ surse:
 - "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
 - "Manualul de limba engleză pentru clasa a VII-a, „Test yourself, Units 7 & 8”."
 linkuri_subsol:
-- [river-article.html, "Lecția anterioară: Writing: An article for the school magazine"]
+- [get-it-right-u8.html, "Lecția anterioară: Get it right"]
 - [teste-u8.html, "Teste recapitulative cu notă, unitatea 8"]
 intrebari:
 - {id: "e8z-m1", at: tabel, sec: tabel, t: mcq, q: "Pentru ceva posibil folosim…", o: ["might", "will", "don't", "did"], a: 0, e: "Might."}

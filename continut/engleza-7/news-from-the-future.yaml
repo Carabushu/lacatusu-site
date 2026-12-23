@@ -78,7 +78,7 @@ surse:
 - "Manualul de limba engleză pentru clasa a VII-a, Unitatea 9. Exemplele și textele sunt scrise de noi."
 - "Manualul de limba engleză pentru clasa a VII-a, „Test yourself, Units 9 & 10”."
 linkuri_subsol:
-- [forum-post.html, "Lecția anterioară: Writing: A forum post"]
+- [get-it-right-u9.html, "Lecția anterioară: Get it right"]
 - [teste-u9.html, "Teste recapitulative cu notă, unitatea 9"]
 intrebari:
 - {id: "e9z-m1", at: tabel, sec: tabel, t: mcq, q: "Pentru un orar folosim…", o: ["prezent simplu", "will", "prezent continuu", "going to"], a: 0, e: "Orar."}

@@ -22575,6 +22575,2053 @@ window.BANK = {
   ],
   "unit": "engleza-7-u1"
  },
+ "get-it-right-u1": {
+  "title": "Get it right: have to / don’t have to",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u1.html",
+  "q": [
+   {
+    "id": "eq1-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„She has to ___ her room.”",
+    "o": [
+     "tidy",
+     "tidied",
+     "tidying",
+     "tidies"
+    ],
+    "a": 0,
+    "e": "Forma de bază."
+   },
+   {
+    "id": "eq1-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "You don’t have to go.",
+     "You haven’t to go.",
+     "You not have to go.",
+     "You don’t has to go."
+    ],
+    "a": 0,
+    "e": "Don’t have to."
+   },
+   {
+    "id": "eq1-m3",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„He ___ cook today.” (nu e nevoie)",
+    "o": [
+     "doesn’t have to",
+     "don’t have to",
+     "hasn’t to",
+     "isn’t have to"
+    ],
+    "a": 0,
+    "e": "La persoana a III-a: doesn’t."
+   },
+   {
+    "id": "eq1-m4",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„___ we have to wear a uniform?”",
+    "o": [
+     "Do",
+     "Have",
+     "Are",
+     "Must"
+    ],
+    "a": 0,
+    "e": "Do + have to."
+   },
+   {
+    "id": "eq1-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "După „have to” putem folosi verbul cu -ing.",
+    "a": false,
+    "e": "Doar forma de bază."
+   },
+   {
+    "id": "eq1-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "„haven’t to” e o negație corectă.",
+    "a": false,
+    "e": "Corect: don’t have to."
+   },
+   {
+    "id": "eq1-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„My dad ___ do the cooking.”",
+    "o": [
+     "has to",
+     "have to",
+     "has",
+     "is to"
+    ],
+    "a": 0,
+    "e": "Has to."
+   },
+   {
+    "id": "eq1-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„She has to does her homework.” e corectă.",
+    "a": false,
+    "e": "Has to do."
+   },
+   {
+    "id": "eq1-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "nu e nevoie",
+      "don’t have to"
+     ],
+     [
+      "trebuie (el)",
+      "has to"
+     ],
+     [
+      "întrebare",
+      "Do we have to…?"
+     ],
+     [
+      "forma de bază",
+      "tidy"
+     ]
+    ],
+    "e": "Cele patru forme."
+   },
+   {
+    "id": "eq1-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„I have to ___ early tomorrow.”",
+    "o": [
+     "get up",
+     "getting up",
+     "got up",
+     "gets up"
+    ],
+    "a": 0,
+    "e": "Forma de bază."
+   },
+   {
+    "id": "eq1-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Alege negația corectă:",
+    "o": [
+     "She doesn’t have to cook.",
+     "She hasn’t to cook.",
+     "She not has to cook.",
+     "She don’t have to cook."
+    ],
+    "a": 0,
+    "e": "Doesn’t have to."
+   },
+   {
+    "id": "eq1-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Cum verifici verbul după „have to”?",
+    "o": [
+     "e la forma de bază",
+     "are -ed",
+     "are -ing",
+     "are -s mereu"
+    ],
+    "a": 0,
+    "e": "Doar forma de bază."
+   },
+   {
+    "id": "eq1-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„You ___ help me. I can do it.”",
+    "o": [
+     "don’t have to",
+     "haven’t to",
+     "not have to",
+     "doesn’t have to"
+    ],
+    "a": 0,
+    "e": "Don’t have to."
+   },
+   {
+    "id": "eq1-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "„Do we have to…?” este o întrebare corectă.",
+    "a": true,
+    "e": "Da."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
+ "get-it-right-u10": {
+  "title": "Get it right: future continuous și future simple",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u10.html",
+  "q": [
+   {
+    "id": "e10gr-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Forma future continuous:",
+    "o": [
+     "will be + -ing",
+     "will + -ing",
+     "be + will",
+     "will -ed"
+    ],
+    "a": 0,
+    "e": "Will be + -ing."
+   },
+   {
+    "id": "e10gr-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„This time next week I’ll ___ on the beach.”",
+    "o": [
+     "be sitting",
+     "sit down",
+     "sitting",
+     "sat"
+    ],
+    "a": 0,
+    "e": "În desfășurare."
+   },
+   {
+    "id": "e10gr-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Negativ:",
+    "o": [
+     "won’t be + -ing",
+     "not will be",
+     "don’t be",
+     "isn’t will"
+    ],
+    "a": 0,
+    "e": "Won’t be."
+   },
+   {
+    "id": "e10gr-m4",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Decizie pe loc: „I ___ help you!”",
+    "o": [
+     "’ll",
+     "’ll be",
+     "am",
+     "was"
+    ],
+    "a": 0,
+    "e": "Will simplu."
+   },
+   {
+    "id": "e10gr-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„When you arrive, I ___ for you.”",
+    "o": [
+     "’ll be waiting",
+     "wait",
+     "waited",
+     "am wait"
+    ],
+    "a": 0,
+    "e": "Așteptarea e în desfășurare."
+   },
+   {
+    "id": "e10gr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Pentru o predicție simplă folosim…",
+    "o": [
+     "will",
+     "will be + -ing mereu",
+     "present perfect",
+     "past simple"
+    ],
+    "a": 0,
+    "e": "Will simplu."
+   },
+   {
+    "id": "e10gr-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„This time tomorrow I ___ on a plane.”",
+    "o": [
+     "’ll be sitting",
+     "’ll sit",
+     "sit",
+     "sat"
+    ],
+    "a": 0,
+    "e": "În desfășurare."
+   },
+   {
+    "id": "e10gr-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Future continuous se formează cu will be + -ing.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10gr-3",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Rescrie: „This time next week I’ll do my exams.”",
+    "o": [
+     "…I’ll be doing my exams.",
+     "…I’ll doing my exams.",
+     "…I do my exams.",
+     "…I did my exams."
+    ],
+    "a": 0,
+    "e": "Will be doing."
+   },
+   {
+    "id": "e10gr-4",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Care propoziție rămâne cu will simplu?",
+    "o": [
+     "I’ll have a look in my diary.",
+     "This time next year we’ll be at university.",
+     "I’ll be waiting at 8.",
+     "I’ll be sleeping then."
+    ],
+    "a": 0,
+    "e": "Decizie pe loc."
+   },
+   {
+    "id": "e10gr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Pentru o decizie pe loc folosim future continuous.",
+    "a": false,
+    "e": "Will simplu."
+   },
+   {
+    "id": "e10gr-6",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește propoziția cu timpul.",
+    "pairs": [
+     [
+      "I’ll help you.",
+      "future simple"
+     ],
+     [
+      "I’ll be waiting.",
+      "future continuous"
+     ],
+     [
+      "It’ll rain.",
+      "future simple (predicție)"
+     ],
+     [
+      "This time next week I’ll be sitting on the beach.",
+      "future continuous (moment viitor)"
+     ]
+    ],
+    "e": "Roluri."
+   },
+   {
+    "id": "e10gr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Întrebarea la future continuous:",
+    "o": [
+     "Will you be working?",
+     "Do you be working?",
+     "Are you will work?",
+     "Will be you working?"
+    ],
+    "a": 0,
+    "e": "Will + subiect + be + -ing."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
+ "get-it-right-u2": {
+  "title": "Get it right: past continuous și past simple",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u2.html",
+  "q": [
+   {
+    "id": "eq2-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I ___ TV when the lights went out.”",
+    "o": [
+     "was watching",
+     "watched",
+     "watch",
+     "am watching"
+    ],
+    "a": 0,
+    "e": "Fundal: was watching."
+   },
+   {
+    "id": "eq2-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„Suddenly, the lights ___ out.”",
+    "o": [
+     "went",
+     "were going",
+     "was going",
+     "go"
+    ],
+    "a": 0,
+    "e": "Moment scurt: went."
+   },
+   {
+    "id": "eq2-m3",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„While he ___, the phone rang.”",
+    "o": [
+     "was cooking",
+     "cooked",
+     "cooks",
+     "cooking"
+    ],
+    "a": 0,
+    "e": "Acțiune lungă."
+   },
+   {
+    "id": "eq2-m4",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„She ___ a book when I called.”",
+    "o": [
+     "was reading",
+     "read",
+     "reads",
+     "is reading"
+    ],
+    "a": 0,
+    "e": "Era în desfășurare."
+   },
+   {
+    "id": "eq2-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "Past simple arată mereu o acțiune lungă.",
+    "a": false,
+    "e": "De obicei una scurtă."
+   },
+   {
+    "id": "eq2-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "They were playing when it rained.",
+     "They was playing when it rained.",
+     "They play when it rained.",
+     "They playing when it rained."
+    ],
+    "a": 0,
+    "e": "Were playing."
+   },
+   {
+    "id": "eq2-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„At 9 o’clock we ___ a party.”",
+    "o": [
+     "were having",
+     "had",
+     "have",
+     "was having"
+    ],
+    "a": 0,
+    "e": "Moment precis: were having."
+   },
+   {
+    "id": "eq2-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "fundal",
+      "was watching"
+     ],
+     [
+      "eveniment scurt",
+      "went out"
+     ],
+     [
+      "pe când",
+      "while"
+     ],
+     [
+      "când (scurt)",
+      "when"
+     ]
+    ],
+    "e": "Funcții."
+   },
+   {
+    "id": "eq2-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„They was playing.” e corectă.",
+    "a": false,
+    "e": "They were playing."
+   },
+   {
+    "id": "eq2-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„When I ___ the door, I saw a cat.”",
+    "o": [
+     "opened",
+     "was opening",
+     "open",
+     "am opening"
+    ],
+    "a": 0,
+    "e": "Eveniment scurt."
+   },
+   {
+    "id": "eq2-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„We ___ at nine o’clock yesterday.”",
+    "o": [
+     "were dancing",
+     "danced",
+     "dance",
+     "dancing"
+    ],
+    "a": 0,
+    "e": "Moment precis."
+   },
+   {
+    "id": "eq2-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„While we ___, the music stopped.”",
+    "o": [
+     "were dancing",
+     "danced",
+     "dance",
+     "are dancing"
+    ],
+    "a": 0,
+    "e": "Acțiune lungă."
+   },
+   {
+    "id": "eq2-7",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Past continuous = acțiune în desfășurare la un moment din trecut.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "eq2-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Alege fundalul în „I was cooking when he called.”",
+    "o": [
+     "was cooking",
+     "called",
+     "he",
+     "when"
+    ],
+    "a": 0,
+    "e": "Gătitul."
+   }
+  ],
+  "unit": "engleza-7-u2"
+ },
+ "get-it-right-u3": {
+  "title": "Get it right: present perfect și past simple",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u3.html",
+  "q": [
+   {
+    "id": "eq3-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I ___ many countries in my life.”",
+    "o": [
+     "have visited",
+     "visited",
+     "was visiting",
+     "visit"
+    ],
+    "a": 0,
+    "e": "Fără moment precis."
+   },
+   {
+    "id": "eq3-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I ___ Rome two years ago.”",
+    "o": [
+     "visited",
+     "have visited",
+     "visit",
+     "was visit"
+    ],
+    "a": 0,
+    "e": "Ago → past simple."
+   },
+   {
+    "id": "eq3-m3",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„He ___ to Australia last year.”",
+    "o": [
+     "went",
+     "has been",
+     "has gone",
+     "goes"
+    ],
+    "a": 0,
+    "e": "Last year → past simple."
+   },
+   {
+    "id": "eq3-m4",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„___ you ever eaten sushi?”",
+    "o": [
+     "Have",
+     "Did",
+     "Do",
+     "Are"
+    ],
+    "a": 0,
+    "e": "Ever → present perfect."
+   },
+   {
+    "id": "eq3-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "Cu „yesterday” folosim present perfect.",
+    "a": false,
+    "e": "Past simple."
+   },
+   {
+    "id": "eq3-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "Cu „never” folosim present perfect.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "eq3-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„They ___ in London in 2015.”",
+    "o": [
+     "lived",
+     "have lived",
+     "live",
+     "were live"
+    ],
+    "a": 0,
+    "e": "An precis."
+   },
+   {
+    "id": "eq3-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "ago",
+      "past simple"
+     ],
+     [
+      "ever",
+      "present perfect"
+     ],
+     [
+      "last year",
+      "past simple"
+     ],
+     [
+      "already",
+      "present perfect"
+     ]
+    ],
+    "e": "Indicii."
+   },
+   {
+    "id": "eq3-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„I have seen her yesterday.” e corectă.",
+    "a": false,
+    "e": "I saw her yesterday."
+   },
+   {
+    "id": "eq3-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„She ___ never ___ snow.”",
+    "o": [
+     "has / seen",
+     "did / see",
+     "was / seen",
+     "is / seeing"
+    ],
+    "a": 0,
+    "e": "Has never seen."
+   },
+   {
+    "id": "eq3-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„We ___ to Paris in 2019.”",
+    "o": [
+     "went",
+     "have been",
+     "have gone",
+     "go"
+    ],
+    "a": 0,
+    "e": "An precis."
+   },
+   {
+    "id": "eq3-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "I met her last week.",
+     "I have met her last week.",
+     "I meet her last week.",
+     "I was meet her last week."
+    ],
+    "a": 0,
+    "e": "Last week."
+   },
+   {
+    "id": "eq3-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Have you ___ been to Spain?”",
+    "o": [
+     "ever",
+     "yesterday",
+     "ago",
+     "last"
+    ],
+    "a": 0,
+    "e": "Ever."
+   },
+   {
+    "id": "eq3-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "Present perfect = experiență până acum.",
+    "a": true,
+    "e": "Da."
+   }
+  ],
+  "unit": "engleza-7-u3"
+ },
+ "get-it-right-u4": {
+  "title": "Get it right: present perfect cu for / since",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u4.html",
+  "q": [
+   {
+    "id": "eq4-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I ___ Ana for two years.”",
+    "o": [
+     "have known",
+     "know",
+     "am knowing",
+     "knew"
+    ],
+    "a": 0,
+    "e": "For + present perfect."
+   },
+   {
+    "id": "eq4-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„She ___ here since March.”",
+    "o": [
+     "has lived",
+     "lives",
+     "is living",
+     "lived"
+    ],
+    "a": 0,
+    "e": "Since + present perfect."
+   },
+   {
+    "id": "eq4-m3",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„I have waited ___ an hour.”",
+    "o": [
+     "for",
+     "since",
+     "ago",
+     "from"
+    ],
+    "a": 0,
+    "e": "Durată: for."
+   },
+   {
+    "id": "eq4-m4",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„She has worked here ___ 2019.”",
+    "o": [
+     "since",
+     "for",
+     "ago",
+     "in"
+    ],
+    "a": 0,
+    "e": "Moment: since."
+   },
+   {
+    "id": "eq4-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "„I know her for three months.” e corectă.",
+    "a": false,
+    "e": "I have known her."
+   },
+   {
+    "id": "eq4-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„How long ___ you lived here?”",
+    "o": [
+     "have",
+     "did",
+     "are",
+     "do"
+    ],
+    "a": 0,
+    "e": "Present perfect."
+   },
+   {
+    "id": "eq4-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„We ___ friends since we were ten.”",
+    "o": [
+     "have been",
+     "are",
+     "were",
+     "be"
+    ],
+    "a": 0,
+    "e": "Present perfect."
+   },
+   {
+    "id": "eq4-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "three months",
+      "for"
+     ],
+     [
+      "2020",
+      "since"
+     ],
+     [
+      "an hour",
+      "for"
+     ],
+     [
+      "Monday",
+      "since"
+     ]
+    ],
+    "e": "For sau since."
+   },
+   {
+    "id": "eq4-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Since se folosește cu o durată.",
+    "a": false,
+    "e": "Cu un moment de start."
+   },
+   {
+    "id": "eq4-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„He ___ the guitar for two years.”",
+    "o": [
+     "has played",
+     "plays",
+     "is playing",
+     "played"
+    ],
+    "a": 0,
+    "e": "Present perfect."
+   },
+   {
+    "id": "eq4-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„How long ___ she ___ English?”",
+    "o": [
+     "has / learned",
+     "does / learn",
+     "is / learning",
+     "did / learn"
+    ],
+    "a": 0,
+    "e": "Has learned."
+   },
+   {
+    "id": "eq4-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "I have lived here since 2020.",
+     "I live here since 2020.",
+     "I am living here since 2020.",
+     "I lived here since 2020."
+    ],
+    "a": 0,
+    "e": "Present perfect."
+   },
+   {
+    "id": "eq4-7",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "For arată o durată, since un moment de start.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "eq4-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„They ___ married for ten years.”",
+    "o": [
+     "have been",
+     "are",
+     "were",
+     "be"
+    ],
+    "a": 0,
+    "e": "Present perfect."
+   }
+  ],
+  "unit": "engleza-7-u4"
+ },
+ "get-it-right-u5": {
+  "title": "Get it right: any în întrebări și negații",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u5.html",
+  "q": [
+   {
+    "id": "eq5-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„Do you have ___ brothers?”",
+    "o": [
+     "any",
+     "some",
+     "a",
+     "an"
+    ],
+    "a": 0,
+    "e": "Întrebare."
+   },
+   {
+    "id": "eq5-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I haven’t got ___ money.”",
+    "o": [
+     "any",
+     "some",
+     "a",
+     "an"
+    ],
+    "a": 0,
+    "e": "Negație."
+   },
+   {
+    "id": "eq5-m3",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„There are ___ apples in the bag.”",
+    "o": [
+     "some",
+     "any",
+     "a",
+     "an"
+    ],
+    "a": 0,
+    "e": "Afirmativ."
+   },
+   {
+    "id": "eq5-m4",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„Is there ___ milk in the fridge?”",
+    "o": [
+     "any",
+     "some",
+     "a",
+     "many"
+    ],
+    "a": 0,
+    "e": "Întrebare."
+   },
+   {
+    "id": "eq5-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "În negații folosim some.",
+    "a": false,
+    "e": "Folosim any."
+   },
+   {
+    "id": "eq5-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "„I like dogs.” nu are articol.",
+    "a": true,
+    "e": "În general, plural."
+   },
+   {
+    "id": "eq5-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„She didn’t take ___ notice of it.”",
+    "o": [
+     "any",
+     "some",
+     "a",
+     "the"
+    ],
+    "a": 0,
+    "e": "Negație."
+   },
+   {
+    "id": "eq5-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "întrebare",
+      "any"
+     ],
+     [
+      "negație",
+      "any"
+     ],
+     [
+      "afirmație",
+      "some"
+     ],
+     [
+      "în general (plural)",
+      "fără articol"
+     ]
+    ],
+    "e": "Reguli."
+   },
+   {
+    "id": "eq5-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„Do you have questions?” e corectă.",
+    "a": false,
+    "e": "Do you have any questions?"
+   },
+   {
+    "id": "eq5-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„I don’t have ___ homework today.”",
+    "o": [
+     "any",
+     "some",
+     "a",
+     "an"
+    ],
+    "a": 0,
+    "e": "Negație."
+   },
+   {
+    "id": "eq5-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„We need ___ time to finish.”",
+    "o": [
+     "some",
+     "any",
+     "a",
+     "an"
+    ],
+    "a": 0,
+    "e": "Afirmativ."
+   },
+   {
+    "id": "eq5-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "There aren’t any discos.",
+     "There aren’t discos.",
+     "There aren’t some discos.",
+     "There not any discos."
+    ],
+    "a": 0,
+    "e": "Any."
+   },
+   {
+    "id": "eq5-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Would you like ___ tea?” (ofertă)",
+    "o": [
+     "some",
+     "any",
+     "a",
+     "an"
+    ],
+    "a": 0,
+    "e": "În oferte folosim some."
+   },
+   {
+    "id": "eq5-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "În întrebări folosim de obicei any.",
+    "a": true,
+    "e": "Da."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
+ "get-it-right-u6": {
+  "title": "Get it right: present perfect continuous",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u6.html",
+  "q": [
+   {
+    "id": "e6gr-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I ___ here since 2020.”",
+    "o": [
+     "have been living",
+     "live",
+     "am living",
+     "lived"
+    ],
+    "a": 0,
+    "e": "Since + durează până acum."
+   },
+   {
+    "id": "e6gr-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„for” se folosește cu…",
+    "o": [
+     "o durată",
+     "un moment",
+     "un loc",
+     "un nume"
+    ],
+    "a": 0,
+    "e": "For two hours."
+   },
+   {
+    "id": "e6gr-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„since” se folosește cu…",
+    "o": [
+     "momentul de început",
+     "durata",
+     "un loc",
+     "un nume"
+    ],
+    "a": 0,
+    "e": "Since Monday."
+   },
+   {
+    "id": "e6gr-m4",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„She ___ working here for a year.”",
+    "o": [
+     "has been",
+     "have been",
+     "is",
+     "are"
+    ],
+    "a": 0,
+    "e": "She → has."
+   },
+   {
+    "id": "e6gr-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Corect:",
+    "o": [
+     "How long have you been waiting?",
+     "How long do you wait?",
+     "How long you are waiting?",
+     "How long waiting you?"
+    ],
+    "a": 0,
+    "e": "Have + been + -ing."
+   },
+   {
+    "id": "e6gr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Cu verbe de stare, ca know, se folosește…",
+    "o": [
+     "present perfect simple",
+     "present continuous",
+     "future",
+     "past continuous"
+    ],
+    "a": 0,
+    "e": "I have known him."
+   },
+   {
+    "id": "e6gr-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I ___ English for two years.”",
+    "o": [
+     "have been learning",
+     "learn",
+     "am learning",
+     "learns"
+    ],
+    "a": 0,
+    "e": "For + have been + -ing."
+   },
+   {
+    "id": "e6gr-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Since arată momentul de început.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e6gr-3",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Corect:",
+    "o": [
+     "Since Wednesday I have been going to karate.",
+     "Since Wednesday I go to karate.",
+     "Since Wednesday I am going to karate.",
+     "Since Wednesday I went to karate."
+    ],
+    "a": 0,
+    "e": "Since → have been going."
+   },
+   {
+    "id": "e6gr-4",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„He ___ playing since noon.”",
+    "o": [
+     "has been",
+     "have been",
+     "are",
+     "is been"
+    ],
+    "a": 0,
+    "e": "He → has been."
+   },
+   {
+    "id": "e6gr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Propoziția „I live here for three years” e corectă.",
+    "a": false,
+    "e": "Corect: I have been living."
+   },
+   {
+    "id": "e6gr-6",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește cuvântul cu sensul.",
+    "pairs": [
+     [
+      "for",
+      "cât timp"
+     ],
+     [
+      "since",
+      "de când"
+     ],
+     [
+      "how long",
+      "de cât timp?"
+     ],
+     [
+      "ages",
+      "multă vreme"
+     ]
+    ],
+    "e": "Cuvinte-semnal."
+   },
+   {
+    "id": "e6gr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Unde se pune have în întrebare?",
+    "o": [
+     "înaintea subiectului",
+     "după verb",
+     "la sfârșit",
+     "nu se pune"
+    ],
+    "a": 0,
+    "e": "Have you been waiting?"
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "get-it-right-u7": {
+  "title": "Get it right: will / won’t și present continuous",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u7.html",
+  "q": [
+   {
+    "id": "e7gr-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I think it ___ be hot tomorrow.”",
+    "o": [
+     "will",
+     "is",
+     "am",
+     "are"
+    ],
+    "a": 0,
+    "e": "Părere → will."
+   },
+   {
+    "id": "e7gr-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Pentru un plan cu bilet folosim…",
+    "o": [
+     "present continuous",
+     "will",
+     "past simple",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Aranjament."
+   },
+   {
+    "id": "e7gr-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„won’t” e forma negativă de…",
+    "o": [
+     "will",
+     "be",
+     "do",
+     "can"
+    ],
+    "a": 0,
+    "e": "Won’t = will not."
+   },
+   {
+    "id": "e7gr-m4",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„We ___ on Saturday. The taxi is booked.”",
+    "o": [
+     "are leaving",
+     "will leave",
+     "leave",
+     "left"
+    ],
+    "a": 0,
+    "e": "Plan stabilit."
+   },
+   {
+    "id": "e7gr-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„I’m sure you ___ do well in the test.”",
+    "o": [
+     "will",
+     "are",
+     "am",
+     "is"
+    ],
+    "a": 0,
+    "e": "Predicție."
+   },
+   {
+    "id": "e7gr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "După „I think” alegem de obicei…",
+    "o": [
+     "will",
+     "present continuous",
+     "past simple",
+     "had"
+    ],
+    "a": 0,
+    "e": "I think + will."
+   },
+   {
+    "id": "e7gr-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„I’m sure it ___ rain tomorrow.”",
+    "o": [
+     "won’t",
+     "isn’t",
+     "doesn’t",
+     "am not"
+    ],
+    "a": 0,
+    "e": "Predicție negativă."
+   },
+   {
+    "id": "e7gr-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Present continuous poate arăta un plan stabilit.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e7gr-3",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Cu bilet pentru sâmbătă: „I ___ to a concert on Saturday.”",
+    "o": [
+     "’m going",
+     "will to go",
+     "go",
+     "went"
+    ],
+    "a": 0,
+    "e": "Plan stabilit."
+   },
+   {
+    "id": "e7gr-4",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Corect:",
+    "o": [
+     "I’m sure you’ll do well.",
+     "I’m sure you are doing well next week.",
+     "I’m sure you do well next week.",
+     "I’m sure you did well next week."
+    ],
+    "a": 0,
+    "e": "Predicție → will."
+   },
+   {
+    "id": "e7gr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "„I will go to a party on Saturday” e cea mai bună variantă când invitația e deja primită.",
+    "a": false,
+    "e": "Mai bine: I’m going."
+   },
+   {
+    "id": "e7gr-6",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește propoziția cu rolul ei.",
+    "pairs": [
+     [
+      "I’m sure you’ll win.",
+      "predicție"
+     ],
+     [
+      "I’m meeting Mia at five.",
+      "aranjament"
+     ],
+     [
+      "I’ll carry your bag!",
+      "decizie pe loc"
+     ],
+     [
+      "It won’t be easy.",
+      "predicție negativă"
+     ]
+    ],
+    "e": "Roluri."
+   },
+   {
+    "id": "e7gr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "După will / won’t verbul este…",
+    "o": [
+     "la forma de bază",
+     "cu -ing",
+     "la trecut",
+     "cu -s"
+    ],
+    "a": 0,
+    "e": "Will + base form."
+   }
+  ],
+  "unit": "engleza-7-u7"
+ },
+ "get-it-right-u8": {
+  "title": "Get it right: will, should și viitorul",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u8.html",
+  "q": [
+   {
+    "id": "e8gr-m1",
+    "at": "will",
+    "sec": "will",
+    "t": "mcq",
+    "q": "„When I ___ home, I’ll call you.”",
+    "o": [
+     "get",
+     "will get",
+     "am getting",
+     "got"
+    ],
+    "a": 0,
+    "e": "După when: present simple."
+   },
+   {
+    "id": "e8gr-m2",
+    "at": "will",
+    "sec": "will",
+    "t": "mcq",
+    "q": "„If it rains, we ___ stay in.”",
+    "o": [
+     "’ll",
+     "are",
+     "was",
+     "did"
+    ],
+    "a": 0,
+    "e": "Partea principală: will."
+   },
+   {
+    "id": "e8gr-m3",
+    "at": "will",
+    "sec": "will",
+    "t": "mcq",
+    "q": "„Who ___ the next match?”",
+    "o": [
+     "will win",
+     "wins",
+     "won",
+     "winning"
+    ],
+    "a": 0,
+    "e": "Predicție: will."
+   },
+   {
+    "id": "e8gr-m4",
+    "at": "should",
+    "sec": "should",
+    "t": "mcq",
+    "q": "Pentru sfat folosim…",
+    "o": [
+     "should",
+     "will",
+     "were",
+     "did"
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e8gr-m5",
+    "at": "should",
+    "sec": "should",
+    "t": "mcq",
+    "q": "„You ___ drink fizzy drinks every day.” (sfat negativ)",
+    "o": [
+     "shouldn’t",
+     "won’t",
+     "don’t",
+     "aren’t"
+    ],
+    "a": 0,
+    "e": "Shouldn’t."
+   },
+   {
+    "id": "e8gr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Corect:",
+    "o": [
+     "As soon as I arrive, I’ll call.",
+     "As soon as I will arrive, I call.",
+     "As soon as I arrive, I call.",
+     "As soon as I arriving, I’ll call."
+    ],
+    "a": 0,
+    "e": "Arrive + will call."
+   },
+   {
+    "id": "e8gr-1",
+    "at": "final",
+    "sec": "will",
+    "t": "mcq",
+    "q": "Corect:",
+    "o": [
+     "When I get home, I’ll text you.",
+     "When I will get home, I text you.",
+     "When I get home, I text you will.",
+     "When will I get home, I’ll text."
+    ],
+    "a": 0,
+    "e": "Present simple după when."
+   },
+   {
+    "id": "e8gr-2",
+    "at": "final",
+    "sec": "will",
+    "t": "tf",
+    "q": "După if folosim de obicei will.",
+    "a": false,
+    "e": "Present simple după if."
+   },
+   {
+    "id": "e8gr-3",
+    "at": "final",
+    "sec": "should",
+    "t": "mcq",
+    "q": "„In my opinion, you ___ move schools.” (sfat negativ)",
+    "o": [
+     "should not",
+     "will not",
+     "are not",
+     "do not"
+    ],
+    "a": 0,
+    "e": "Should not."
+   },
+   {
+    "id": "e8gr-4",
+    "at": "final",
+    "sec": "should",
+    "t": "mcq",
+    "q": "Care e un sfat?",
+    "o": [
+     "You should sleep more.",
+     "You will sleep.",
+     "You slept.",
+     "You sleep."
+    ],
+    "a": 0,
+    "e": "Should."
+   },
+   {
+    "id": "e8gr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Present simple poate arăta viitorul la orare.",
+    "a": true,
+    "e": "The train leaves at 7."
+   },
+   {
+    "id": "e8gr-6",
+    "at": "final",
+    "sec": "will",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "will",
+      "predicție"
+     ],
+     [
+      "should",
+      "sfat"
+     ],
+     [
+      "when / if",
+      "după ele present simple"
+     ],
+     [
+      "shouldn’t",
+      "sfat negativ"
+     ]
+    ],
+    "e": "Roluri."
+   },
+   {
+    "id": "e8gr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„So I see you on the 15th.” se corectează în…",
+    "o": [
+     "So I’ll see you on the 15th.",
+     "So I am see you.",
+     "So I seeing you.",
+     "So I saw you."
+    ],
+    "a": 0,
+    "e": "Promisiune: will."
+   }
+  ],
+  "unit": "engleza-7-u8"
+ },
+ "get-it-right-u9": {
+  "title": "Get it right: ordinea cuvintelor și question tags",
+  "subject": "Limba engleză",
+  "url": "engleza-7/get-it-right-u9.html",
+  "q": [
+   {
+    "id": "e9gr-m1",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Corect:",
+    "o": [
+     "He will look at my project this week.",
+     "He will look this week at my project.",
+     "This week he will at my project look.",
+     "He this week will look at my project."
+    ],
+    "a": 0,
+    "e": "Timpul la sfârșit."
+   },
+   {
+    "id": "e9gr-m2",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Timpul stă, de obicei…",
+    "o": [
+     "la sfârșit",
+     "între verb și obiect",
+     "înaintea verbului",
+     "nu se scrie"
+    ],
+    "a": 0,
+    "e": "La sfârșit."
+   },
+   {
+    "id": "e9gr-m3",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "„I can’t help you ___.”",
+    "o": [
+     "straight away",
+     "away straight",
+     "help straight",
+     "straight help"
+    ],
+    "a": 0,
+    "e": "Straight away."
+   },
+   {
+    "id": "e9gr-m4",
+    "at": "taguri",
+    "sec": "taguri",
+    "t": "mcq",
+    "q": "„She can swim, ___ she?”",
+    "o": [
+     "can’t",
+     "doesn’t",
+     "isn’t",
+     "didn’t"
+    ],
+    "a": 0,
+    "e": "Can → can’t."
+   },
+   {
+    "id": "e9gr-m5",
+    "at": "taguri",
+    "sec": "taguri",
+    "t": "mcq",
+    "q": "„You didn’t finish work at six, ___ you?”",
+    "o": [
+     "did",
+     "didn’t",
+     "do",
+     "are"
+    ],
+    "a": 0,
+    "e": "Negativ → did."
+   },
+   {
+    "id": "e9gr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Tag-ul după „I’m right”…",
+    "o": [
+     "aren’t I?",
+     "amn’t I?",
+     "isn’t I?",
+     "don’t I?"
+    ],
+    "a": 0,
+    "e": "Aren’t I."
+   },
+   {
+    "id": "e9gr-1",
+    "at": "final",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Corect:",
+    "o": [
+     "I will talk to him now.",
+     "I will talk now to him.",
+     "Now I will to him talk.",
+     "I now will to him talk."
+    ],
+    "a": 0,
+    "e": "Now la sfârșit."
+   },
+   {
+    "id": "e9gr-2",
+    "at": "final",
+    "sec": "ordine",
+    "t": "tf",
+    "q": "Expresia de timp poate sta între verb și complement.",
+    "a": false,
+    "e": "Nu."
+   },
+   {
+    "id": "e9gr-3",
+    "at": "final",
+    "sec": "taguri",
+    "t": "mcq",
+    "q": "„This is a good idea, ___?”",
+    "o": [
+     "isn’t it",
+     "doesn’t it",
+     "don’t it",
+     "aren’t it"
+    ],
+    "a": 0,
+    "e": "Is → isn’t it."
+   },
+   {
+    "id": "e9gr-4",
+    "at": "final",
+    "sec": "taguri",
+    "t": "mcq",
+    "q": "„He is working on his project, ___ he?”",
+    "o": [
+     "isn’t",
+     "doesn’t",
+     "hasn’t",
+     "didn’t"
+    ],
+    "a": 0,
+    "e": "Is → isn’t."
+   },
+   {
+    "id": "e9gr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Pentru verbe obișnuite folosim do / does / did în tag.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e9gr-6",
+    "at": "final",
+    "sec": "taguri",
+    "t": "match",
+    "q": "Potrivește începutul cu tag-ul.",
+    "pairs": [
+     [
+      "It would be far,",
+      "wouldn’t it?"
+     ],
+     [
+      "He’s driving fast,",
+      "isn’t he?"
+     ],
+     [
+      "They played well,",
+      "didn’t they?"
+     ],
+     [
+      "You don’t finish at six,",
+      "do you?"
+     ]
+    ],
+    "e": "Tag-uri."
+   },
+   {
+    "id": "e9gr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care e corect?",
+    "o": [
+     "I’ll do what you suggested immediately.",
+     "I’ll do immediately what you suggested.",
+     "I immediately will do what you suggested.",
+     "Immediately I will do suggest."
+    ],
+    "a": 0,
+    "e": "Timp la sfârșit."
+   }
+  ],
+  "unit": "engleza-7-u9"
+ },
  "getting-help": {
   "title": "Self-esteem: Getting help",
   "subject": "Limba engleză",
@@ -34703,6 +36750,1842 @@ window.BANK = {
    }
   ],
   "unit": "engleza-7-u3"
+ },
+ "pronunciation-u1": {
+  "title": "Pronunciation: sunetele /ʊ/ și /uː/",
+  "subject": "Limba engleză",
+  "url": "engleza-7/pronunciation-u1.html",
+  "q": [
+   {
+    "id": "ep1-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„moon” are sunetul…",
+    "o": [
+     "lung /uː/",
+     "scurt /ʊ/",
+     "/ʌ/",
+     "/e/"
+    ],
+    "a": 0,
+    "e": "Moon /muːn/."
+   },
+   {
+    "id": "ep1-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Care are sunetul scurt /ʊ/?",
+    "o": [
+     "book",
+     "boots",
+     "school",
+     "food"
+    ],
+    "a": 0,
+    "e": "Book /bʊk/."
+   },
+   {
+    "id": "ep1-m3",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Care cuvânt NU are sunetul scurt?",
+    "o": [
+     "good",
+     "foot",
+     "look",
+     "moon"
+    ],
+    "a": 3,
+    "e": "Moon are sunetul lung."
+   },
+   {
+    "id": "ep1-m4",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„could” se pronunță cu…",
+    "o": [
+     "/ʊ/ scurt",
+     "/uː/ lung",
+     "/aʊ/",
+     "/oʊ/"
+    ],
+    "a": 0,
+    "e": "Could /kʊd/."
+   },
+   {
+    "id": "ep1-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "Doar cuvintele cu „oo” pot avea sunetul /uː/.",
+    "a": false,
+    "e": "Și blue, true, new au /uː/."
+   },
+   {
+    "id": "ep1-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Perechea „full – fool” diferă prin…",
+    "o": [
+     "durata sunetului",
+     "accent",
+     "litera f",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Scurt /ʊ/ față de lung /uː/."
+   },
+   {
+    "id": "ep1-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Sunetul din „good” este…",
+    "o": [
+     "scurt /ʊ/",
+     "lung /uː/",
+     "/ɑː/",
+     "/ɪ/"
+    ],
+    "a": 0,
+    "e": "Good /ɡʊd/."
+   },
+   {
+    "id": "ep1-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește cuvântul cu sunetul.",
+    "pairs": [
+     [
+      "book",
+      "scurt /ʊ/"
+     ],
+     [
+      "moon",
+      "lung /uː/"
+     ],
+     [
+      "blue",
+      "lung /uː/ (ue)"
+     ],
+     [
+      "foot",
+      "scurt /ʊ/ (picior)"
+     ]
+    ],
+    "e": "Cele două grupe."
+   },
+   {
+    "id": "ep1-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„boots” are sunetul lung /uː/.",
+    "a": true,
+    "e": "Boots /buːts/."
+   },
+   {
+    "id": "ep1-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Care cuvânt are sunetul lung?",
+    "o": [
+     "food",
+     "look",
+     "cook",
+     "good"
+    ],
+    "a": 0,
+    "e": "Food /fuːd/."
+   },
+   {
+    "id": "ep1-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "„could” are sunetul lung /uː/.",
+    "a": false,
+    "e": "Could /kʊd/: scurt."
+   },
+   {
+    "id": "ep1-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care pereche diferă doar prin /ʊ/ – /uː/?",
+    "o": [
+     "full – fool",
+     "book – back",
+     "cat – cut",
+     "bed – bad"
+    ],
+    "a": 0,
+    "e": "Full /fʊl/, fool /fuːl/."
+   },
+   {
+    "id": "ep1-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Cum recunoști sunetul unui cuvânt cu „oo”?",
+    "o": [
+     "din dicționar, învățând perechi",
+     "mereu lung",
+     "mereu scurt",
+     "după prima literă"
+    ],
+    "a": 0,
+    "e": "Ortografia nu hotărăște."
+   },
+   {
+    "id": "ep1-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„school” se pronunță…",
+    "o": [
+     "/skuːl/",
+     "/skʊl/",
+     "/skɒl/",
+     "/skɔːl/"
+    ],
+    "a": 0,
+    "e": "Lung /uː/."
+   }
+  ],
+  "unit": "engleza-7-u1"
+ },
+ "pronunciation-u10": {
+  "title": "Pronunciation: intonația când încurajezi pe cineva",
+  "subject": "Limba engleză",
+  "url": "engleza-7/pronunciation-u10.html",
+  "q": [
+   {
+    "id": "e10pr-m1",
+    "at": "ton",
+    "sec": "ton",
+    "t": "mcq",
+    "q": "Voce care încurajează…",
+    "o": [
+     "caldă și expresivă",
+     "plată",
+     "foarte tare",
+     "șoptită"
+    ],
+    "a": 0,
+    "e": "Caldă."
+   },
+   {
+    "id": "e10pr-m2",
+    "at": "ton",
+    "sec": "ton",
+    "t": "mcq",
+    "q": "Accentuezi…",
+    "o": [
+     "cuvintele-cheie",
+     "toate cuvintele",
+     "niciunul",
+     "doar prepozițiile"
+    ],
+    "a": 0,
+    "e": "Cuvintele-cheie."
+   },
+   {
+    "id": "e10pr-m3",
+    "at": "ton",
+    "sec": "ton",
+    "t": "mcq",
+    "q": "O voce plată sună…",
+    "o": [
+     "plictisit",
+     "entuziasmat",
+     "politicos",
+     "furios"
+    ],
+    "a": 0,
+    "e": "Plictisit."
+   },
+   {
+    "id": "e10pr-m4",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "În „I know you CAN do it” accentuezi…",
+    "o": [
+     "can",
+     "it",
+     "you",
+     "do"
+    ],
+    "a": 0,
+    "e": "Arată încredere."
+   },
+   {
+    "id": "e10pr-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Încurajarea se spune de obicei…",
+    "o": [
+     "mai încet și cald",
+     "foarte repede",
+     "ca un strigăt",
+     "fără pauze"
+    ],
+    "a": 0,
+    "e": "Cald."
+   },
+   {
+    "id": "e10pr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Pe hârtie arăți vocea cu…",
+    "o": [
+     "săgeți",
+     "ghilimele",
+     "cifre",
+     "litere mari"
+    ],
+    "a": 0,
+    "e": "Săgeți."
+   },
+   {
+    "id": "e10pr-1",
+    "at": "final",
+    "sec": "ton",
+    "t": "mcq",
+    "q": "Care voce încurajează bine?",
+    "o": [
+     "caldă, cu accent pe cuvântul-cheie",
+     "plată",
+     "foarte repede",
+     "fără accent"
+    ],
+    "a": 0,
+    "e": "Caldă."
+   },
+   {
+    "id": "e10pr-2",
+    "at": "final",
+    "sec": "ton",
+    "t": "tf",
+    "q": "Vocea plată arată interes.",
+    "a": false,
+    "e": "Sună plictisit."
+   },
+   {
+    "id": "e10pr-3",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„Don’t let it get you DOWN.” Accentul cade pe…",
+    "o": [
+     "down",
+     "don’t",
+     "let",
+     "get"
+    ],
+    "a": 0,
+    "e": "Down."
+   },
+   {
+    "id": "e10pr-4",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„It’ll be all RIGHT!” arată…",
+    "o": [
+     "liniște",
+     "supărare",
+     "plictiseală",
+     "furie"
+    ],
+    "a": 0,
+    "e": "Liniștire."
+   },
+   {
+    "id": "e10pr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Pe hârtie intonația se arată cu săgeți.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e10pr-6",
+    "at": "final",
+    "sec": "ton",
+    "t": "match",
+    "q": "Potrivește expresia cu ideea.",
+    "pairs": [
+     [
+      "Don’t worry!",
+      "liniștire"
+     ],
+     [
+      "Well done!",
+      "felicitare"
+     ],
+     [
+      "Good luck!",
+      "urare"
+     ],
+     [
+      "Look on the bright side!",
+      "privește partea bună"
+     ]
+    ],
+    "e": "Expresii."
+   },
+   {
+    "id": "e10pr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Ce poate cere testul la ascultare?",
+    "o": [
+     "să arăți săgeți pe frază",
+     "să traduci cuvânt cu cuvânt",
+     "să cânți",
+     "să tragi o concluzie despre vreme"
+    ],
+    "a": 0,
+    "e": "Săgeți."
+   }
+  ],
+  "unit": "engleza-7-u10"
+ },
+ "pronunciation-u2": {
+  "title": "Pronunciation: was și were (forme slabe și puternice)",
+  "subject": "Limba engleză",
+  "url": "engleza-7/pronunciation-u2.html",
+  "q": [
+   {
+    "id": "ep2-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "În „She was shopping.”, „was” e…",
+    "o": [
+     "slab /wəz/",
+     "puternic /wɒz/",
+     "mut",
+     "/weɪz/"
+    ],
+    "a": 0,
+    "e": "Slab."
+   },
+   {
+    "id": "ep2-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Sunetul /ə/ este…",
+    "o": [
+     "foarte scurt și relaxat",
+     "lung",
+     "puternic",
+     "mut"
+    ],
+    "a": 0,
+    "e": "Se numește schwa."
+   },
+   {
+    "id": "ep2-m3",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "În „Yes, they were.”, „were” e…",
+    "o": [
+     "puternic /wɜː/",
+     "slab /wə/",
+     "mut",
+     "/wɪə/"
+    ],
+    "a": 0,
+    "e": "La final e accentuat."
+   },
+   {
+    "id": "ep2-m4",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "Răspunsul scurt „Yes, I was.” are „was” slab.",
+    "a": false,
+    "e": "E puternic."
+   },
+   {
+    "id": "ep2-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care se pronunță întreg mereu?",
+    "o": [
+     "weren’t",
+     "was (în mijloc)",
+     "were (în mijloc)",
+     "and"
+    ],
+    "a": 0,
+    "e": "Weren’t /wɜːnt/."
+   },
+   {
+    "id": "ep2-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "Formele slabe sunt pronunție greșită.",
+    "a": false,
+    "e": "Așa vorbesc nativii."
+   },
+   {
+    "id": "ep2-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Forma slabă a lui „were” este…",
+    "o": [
+     "/wə/",
+     "/wɜː/",
+     "/wɒz/",
+     "/weə/"
+    ],
+    "a": 0,
+    "e": "Slab: /wə/."
+   },
+   {
+    "id": "ep2-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "was, slab",
+      "/wəz/"
+     ],
+     [
+      "was, puternic",
+      "/wɒz/"
+     ],
+     [
+      "were, slab",
+      "/wə/"
+     ],
+     [
+      "were, puternic",
+      "/wɜː/"
+     ]
+    ],
+    "e": "Cele patru forme."
+   },
+   {
+    "id": "ep2-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„weren’t” se pronunță /wɜːnt/.",
+    "a": true,
+    "e": "Întreg."
+   },
+   {
+    "id": "ep2-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„He was running.” → „was” e…",
+    "o": [
+     "slab",
+     "puternic",
+     "mut",
+     "lung"
+    ],
+    "a": 0,
+    "e": "În mijloc: slab."
+   },
+   {
+    "id": "ep2-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "La final de răspuns scurt, „were” e slab.",
+    "a": false,
+    "e": "Puternic /wɜː/."
+   },
+   {
+    "id": "ep2-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "De ce există forme slabe?",
+    "o": [
+     "vorbim repede, fără să apăsăm cuvintele mici",
+     "e o greșeală",
+     "doar la cântece",
+     "doar la întrebări"
+    ],
+    "a": 0,
+    "e": "Ritmul vorbirii."
+   },
+   {
+    "id": "ep2-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Sunetul /ɒ/ apare în…",
+    "o": [
+     "was (puternic)",
+     "were (slab)",
+     "weren’t",
+     "tired"
+    ],
+    "a": 0,
+    "e": "/wɒz/."
+   },
+   {
+    "id": "ep2-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„Were they doing homework? No, they were.” Al doilea „were” e…",
+    "o": [
+     "puternic",
+     "slab",
+     "mut",
+     "întrebare"
+    ],
+    "a": 0,
+    "e": "La final."
+   }
+  ],
+  "unit": "engleza-7-u2"
+ },
+ "pronunciation-u3": {
+  "title": "Pronunciation: accentul în propoziție (sentence stress)",
+  "subject": "Limba engleză",
+  "url": "engleza-7/pronunciation-u3.html",
+  "q": [
+   {
+    "id": "ep3-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Care se accentuează de obicei?",
+    "o": [
+     "bike",
+     "the",
+     "and",
+     "to"
+    ],
+    "a": 0,
+    "e": "Substantivul."
+   },
+   {
+    "id": "ep3-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Articolul „a” se accentuează de obicei.",
+    "a": false,
+    "e": "E slab."
+   },
+   {
+    "id": "ep3-m3",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„Mia likes the red bag.”: câte accente?",
+    "o": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "a": 0,
+    "e": "Mia, likes, red, bag."
+   },
+   {
+    "id": "ep3-m4",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Ce fel de cuvânt e „blue”?",
+    "o": [
+     "adjectiv, accentuat",
+     "articol, slab",
+     "conjuncție, slabă",
+     "prepoziție, slabă"
+    ],
+    "a": 0,
+    "e": "Adjectivul e de conținut."
+   },
+   {
+    "id": "ep3-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care sunt cuvinte de legătură?",
+    "o": [
+     "and, of, to",
+     "car, bike",
+     "big, blue",
+     "run, play"
+    ],
+    "a": 0,
+    "e": "Cuvinte mici."
+   },
+   {
+    "id": "ep3-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "Propoziția cu mai multe cuvinte mici durează mult mai mult.",
+    "a": false,
+    "e": "Accentele rămân la intervale egale."
+   },
+   {
+    "id": "ep3-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "În „Tom bought a blue bike.”, accentuate sunt…",
+    "o": [
+     "Tom, bought, blue, bike",
+     "a",
+     "Tom, a",
+     "toate"
+    ],
+    "a": 0,
+    "e": "Patru accente."
+   },
+   {
+    "id": "ep3-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "bike",
+      "substantiv"
+     ],
+     [
+      "bought",
+      "verb principal"
+     ],
+     [
+      "blue",
+      "adjectiv"
+     ],
+     [
+      "and",
+      "cuvânt de legătură"
+     ]
+    ],
+    "e": "Tipuri de cuvinte."
+   },
+   {
+    "id": "ep3-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Cuvintele de legătură sunt de obicei slabe.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "ep3-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„My friend likes loud music.”: câte accente?",
+    "o": [
+     "4",
+     "2",
+     "3",
+     "5"
+    ],
+    "a": 0,
+    "e": "friend, likes, loud, music."
+   },
+   {
+    "id": "ep3-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„The children play in the park.”: câte accente?",
+    "o": [
+     "3",
+     "2",
+     "4",
+     "5"
+    ],
+    "a": 0,
+    "e": "children, play, park."
+   },
+   {
+    "id": "ep3-6",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "De ce engleza are ritm?",
+    "o": [
+     "accentele vin la intervale egale",
+     "toate cuvintele sunt la fel de lungi",
+     "nu are ritm",
+     "doar la cântece"
+    ],
+    "a": 0,
+    "e": "Accentele regulate."
+   },
+   {
+    "id": "ep3-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Ce faci cu cuvintele neaccentuate?",
+    "o": [
+     "le pronunți scurt și slab",
+     "le sari",
+     "le strigi",
+     "le dublezi"
+    ],
+    "a": 0,
+    "e": "Slab și repede."
+   },
+   {
+    "id": "ep3-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "Verbele principale se accentuează.",
+    "a": true,
+    "e": "Sunt cuvinte de conținut."
+   }
+  ],
+  "unit": "engleza-7-u3"
+ },
+ "pronunciation-u5": {
+  "title": "Pronunciation: sunetul scurt /ʌ/",
+  "subject": "Limba engleză",
+  "url": "engleza-7/pronunciation-u5.html",
+  "q": [
+   {
+    "id": "ep5-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„sun” are sunetul…",
+    "o": [
+     "/ʌ/",
+     "/ʊ/",
+     "/uː/",
+     "/ɒ/"
+    ],
+    "a": 0,
+    "e": "/sʌn/."
+   },
+   {
+    "id": "ep5-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Care cuvânt are /ʌ/?",
+    "o": [
+     "money",
+     "move",
+     "hot",
+     "book"
+    ],
+    "a": 0,
+    "e": "Money /ˈmʌni/."
+   },
+   {
+    "id": "ep5-m3",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„cousin” se scrie cu ou, dar sună…",
+    "o": [
+     "/ˈkʌzn/",
+     "/ˈkaʊzn/",
+     "/ˈkuːzn/",
+     "/ˈkɒzn/"
+    ],
+    "a": 0,
+    "e": "Ou scris, /ʌ/ pronunțat."
+   },
+   {
+    "id": "ep5-m4",
+    "at": "exercitii",
+    "sec": "exercitii",
+    "t": "tf",
+    "q": "„one” are sunetul /ʌ/.",
+    "a": true,
+    "e": "/wʌn/."
+   },
+   {
+    "id": "ep5-m5",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care cuvânt NU are /ʌ/?",
+    "o": [
+     "hot",
+     "run",
+     "love",
+     "young"
+    ],
+    "a": 0,
+    "e": "Hot /hɒt/."
+   },
+   {
+    "id": "ep5-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "tf",
+    "q": "Litera o se pronunță mereu /ɒ/.",
+    "a": false,
+    "e": "Love, money, Monday au /ʌ/."
+   },
+   {
+    "id": "ep5-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Sunetul /ʌ/ este…",
+    "o": [
+     "scurt",
+     "lung",
+     "diftong",
+     "mut"
+    ],
+    "a": 0,
+    "e": "Scurt."
+   },
+   {
+    "id": "ep5-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "sun",
+      "scris cu u"
+     ],
+     [
+      "love",
+      "scris cu o"
+     ],
+     [
+      "young",
+      "scris cu ou"
+     ],
+     [
+      "hot",
+      "nu are /ʌ/"
+     ]
+    ],
+    "e": "Ortografii."
+   },
+   {
+    "id": "ep5-3",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "„Monday” are sunetul /ʌ/.",
+    "a": true,
+    "e": "/ˈmʌndeɪ/."
+   },
+   {
+    "id": "ep5-4",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "„My cousin loves the sun.” Câte cuvinte cu /ʌ/?",
+    "o": [
+     "3",
+     "2",
+     "4",
+     "1"
+    ],
+    "a": 0,
+    "e": "cousin, loves, sun."
+   },
+   {
+    "id": "ep5-5",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Care cuvânt are /ʌ/?",
+    "o": [
+     "London",
+     "cat",
+     "dog",
+     "bed"
+    ],
+    "a": 0,
+    "e": "London /ˈlʌndən/."
+   },
+   {
+    "id": "ep5-6",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "„move” rimează cu „love”.",
+    "a": false,
+    "e": "Move are /uː/."
+   },
+   {
+    "id": "ep5-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Cum verifici un cuvânt cu o?",
+    "o": [
+     "cu auzul și dicționarul",
+     "mereu /ɒ/",
+     "mereu /ʌ/",
+     "nu se poate"
+    ],
+    "a": 0,
+    "e": "Ortografia nu hotărăște."
+   },
+   {
+    "id": "ep5-8",
+    "at": "final",
+    "sec": "exercitii",
+    "t": "mcq",
+    "q": "Care cuvânt NU are /ʌ/?",
+    "o": [
+     "stop",
+     "money",
+     "come",
+     "lunch"
+    ],
+    "a": 0,
+    "e": "Stop /stɒp/."
+   }
+  ],
+  "unit": "engleza-7-u5"
+ },
+ "pronunciation-u6": {
+  "title": "Pronunciation: been (/biːn/ și /bɪn/)",
+  "subject": "Limba engleză",
+  "url": "engleza-7/pronunciation-u6.html",
+  "q": [
+   {
+    "id": "e6pr-m1",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„Where have you ___?” La sfârșit, been se aude…",
+    "o": [
+     "tare /biːn/",
+     "slab /bɪn/",
+     "ca „ben”",
+     "nu se aude"
+    ],
+    "a": 0,
+    "e": "La final: forma tare."
+   },
+   {
+    "id": "e6pr-m2",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "Forma slabă a lui been rimează cu…",
+    "o": [
+     "bin",
+     "bean",
+     "born",
+     "band"
+    ],
+    "a": 0,
+    "e": "/bɪn/ = bin."
+   },
+   {
+    "id": "e6pr-m3",
+    "at": "regula",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "În „I’ve been working” been e…",
+    "o": [
+     "slab",
+     "tare",
+     "mut",
+     "accentuat"
+    ],
+    "a": 0,
+    "e": "Înaintea unui alt cuvânt: slab."
+   },
+   {
+    "id": "e6pr-m4",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "În „She has been learning” been se aude…",
+    "o": [
+     "/bɪn/",
+     "/biːn/",
+     "/ben/",
+     "/bɔːn/"
+    ],
+    "a": 0,
+    "e": "Slab."
+   },
+   {
+    "id": "e6pr-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Care propoziție are been tare?",
+    "o": [
+     "Yes, I have been.",
+     "I’ve been reading.",
+     "He’s been running.",
+     "We’ve been waiting."
+    ],
+    "a": 0,
+    "e": "Răspuns scurt, la final."
+   },
+   {
+    "id": "e6pr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Ce înseamnă „bean”?",
+    "o": [
+     "fasole",
+     "coș",
+     "bere",
+     "bancă"
+    ],
+    "a": 0,
+    "e": "Bean = fasole."
+   },
+   {
+    "id": "e6pr-1",
+    "at": "final",
+    "sec": "regula",
+    "t": "mcq",
+    "q": "„Where have you been?” Cum se aude been?",
+    "o": [
+     "tare /biːn/",
+     "slab /bɪn/",
+     "ca „bone”",
+     "nu se aude"
+    ],
+    "a": 0,
+    "e": "La sfârșit, tare."
+   },
+   {
+    "id": "e6pr-2",
+    "at": "final",
+    "sec": "regula",
+    "t": "tf",
+    "q": "Forma slabă a lui been are vocala scurtă.",
+    "a": true,
+    "e": "Da: /bɪn/."
+   },
+   {
+    "id": "e6pr-3",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "În „They’ve been playing” been e…",
+    "o": [
+     "slab",
+     "tare",
+     "nepronunțat",
+     "accentuat"
+    ],
+    "a": 0,
+    "e": "Înaintea unui verb: slab."
+   },
+   {
+    "id": "e6pr-4",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Pe care cuvânt îl confunzi ca sunet cu forma slabă?",
+    "o": [
+     "bin",
+     "bean",
+     "born",
+     "beer"
+    ],
+    "a": 0,
+    "e": "/bɪn/."
+   },
+   {
+    "id": "e6pr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Been (participiu) și bin (coș) se scriu la fel.",
+    "a": false,
+    "e": "Se scriu diferit."
+   },
+   {
+    "id": "e6pr-6",
+    "at": "final",
+    "sec": "regula",
+    "t": "match",
+    "q": "Potrivește propoziția cu forma lui been.",
+    "pairs": [
+     [
+      "Where have you been?",
+      "tare, la final"
+     ],
+     [
+      "I’ve been waiting.",
+      "slabă, în mijloc"
+     ],
+     [
+      "bin",
+      "coș de gunoi"
+     ],
+     [
+      "bean",
+      "fasole"
+     ]
+    ],
+    "e": "Tare la final, slabă în mijloc."
+   },
+   {
+    "id": "e6pr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Unde apare forma slabă mai des?",
+    "o": [
+     "have been + -ing",
+     "la final de propoziție",
+     "în răspunsuri scurte",
+     "nicăieri"
+    ],
+    "a": 0,
+    "e": "Present perfect continuous."
+   }
+  ],
+  "unit": "engleza-7-u6"
+ },
+ "pronunciation-u7": {
+  "title": "Pronunciation: sunetul /h/",
+  "subject": "Limba engleză",
+  "url": "engleza-7/pronunciation-u7.html",
+  "q": [
+   {
+    "id": "e7pr-m1",
+    "at": "sunetul",
+    "sec": "sunetul",
+    "t": "mcq",
+    "q": "În care cuvânt se aude h?",
+    "o": [
+     "hot",
+     "hour",
+     "honest",
+     "heir"
+    ],
+    "a": 0,
+    "e": "Hot."
+   },
+   {
+    "id": "e7pr-m2",
+    "at": "sunetul",
+    "sec": "sunetul",
+    "t": "mcq",
+    "q": "Pentru /h/ simți…",
+    "o": [
+     "o suflare",
+     "o vibrație în gât",
+     "limba la dinți",
+     "buzele lipite"
+    ],
+    "a": 0,
+    "e": "Doar aer."
+   },
+   {
+    "id": "e7pr-m3",
+    "at": "sunetul",
+    "sec": "sunetul",
+    "t": "mcq",
+    "q": "„hat” fără h devine…",
+    "o": [
+     "at",
+     "art",
+     "hot",
+     "had"
+    ],
+    "a": 0,
+    "e": "Hat → at."
+   },
+   {
+    "id": "e7pr-m4",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Care cuvânt are h mut?",
+    "o": [
+     "honest",
+     "house",
+     "help",
+     "head"
+    ],
+    "a": 0,
+    "e": "Honest."
+   },
+   {
+    "id": "e7pr-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "În „happy” h…",
+    "o": [
+     "se pronunță",
+     "e mut",
+     "se aude „k”",
+     "dispare"
+    ],
+    "a": 0,
+    "e": "Se pronunță."
+   },
+   {
+    "id": "e7pr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Cuvintele cu h mut sunt…",
+    "o": [
+     "puține",
+     "majoritatea",
+     "toate",
+     "niciunul"
+    ],
+    "a": 0,
+    "e": "Puține: hour, honest, honour, heir."
+   },
+   {
+    "id": "e7pr-1",
+    "at": "final",
+    "sec": "sunetul",
+    "t": "mcq",
+    "q": "Ce simți când spui /h/?",
+    "o": [
+     "o suflare caldă",
+     "o vibrație",
+     "o lovitură a limbii",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Suflare."
+   },
+   {
+    "id": "e7pr-2",
+    "at": "final",
+    "sec": "sunetul",
+    "t": "tf",
+    "q": "„Hour” are h pronunțat.",
+    "a": false,
+    "e": "H mut."
+   },
+   {
+    "id": "e7pr-3",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Care cuvânt se aude cu h?",
+    "o": [
+     "hand",
+     "hour",
+     "honest",
+     "honour"
+    ],
+    "a": 0,
+    "e": "Hand."
+   },
+   {
+    "id": "e7pr-4",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Dintre hotel, hour, house, hat, câte au h mut?",
+    "o": [
+     "1",
+     "2",
+     "3",
+     "0"
+    ],
+    "a": 0,
+    "e": "Doar hour."
+   },
+   {
+    "id": "e7pr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Majoritatea cuvintelor cu h îl pronunță.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e7pr-6",
+    "at": "final",
+    "sec": "sunetul",
+    "t": "match",
+    "q": "Potrivește cuvântul cu felul lui h.",
+    "pairs": [
+     [
+      "hot",
+      "se aude: /hɒt/"
+     ],
+     [
+      "hour",
+      "mut: „aur”"
+     ],
+     [
+      "honest",
+      "mut: „onist”"
+     ],
+     [
+      "hand",
+      "se aude: /hænd/ (fără h: „and”)"
+     ]
+    ],
+    "e": "Hour și honest au h mut."
+   },
+   {
+    "id": "e7pr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Ce se întâmplă dacă omiți h din hat?",
+    "o": [
+     "se schimbă cuvântul",
+     "nimic",
+     "devine mai lung",
+     "devine plural"
+    ],
+    "a": 0,
+    "e": "Hat → at."
+   }
+  ],
+  "unit": "engleza-7-u7"
+ },
+ "pronunciation-u8": {
+  "title": "Pronunciation: sunetele /f/, /v/ și /b/",
+  "subject": "Limba engleză",
+  "url": "engleza-7/pronunciation-u8.html",
+  "q": [
+   {
+    "id": "e8pr-m1",
+    "at": "sunete",
+    "sec": "sunete",
+    "t": "mcq",
+    "q": "Care sunet vibrează în gât?",
+    "o": [
+     "/v/",
+     "/f/",
+     "niciunul",
+     "amândouă la fel"
+    ],
+    "a": 0,
+    "e": "/v/ vibrează (dar și /b/); /f/ nu."
+   },
+   {
+    "id": "e8pr-m2",
+    "at": "sunete",
+    "sec": "sunete",
+    "t": "mcq",
+    "q": "Pentru /b/ buzele…",
+    "o": [
+     "se lipesc",
+     "stau deschise",
+     "ating dinții",
+     "vibrează"
+    ],
+    "a": 0,
+    "e": "Se lipesc."
+   },
+   {
+    "id": "e8pr-m3",
+    "at": "sunete",
+    "sec": "sunete",
+    "t": "mcq",
+    "q": "Pentru /f/ dinții de sus ating…",
+    "o": [
+     "buza de jos",
+     "limba",
+     "buza de sus",
+     "cerul gurii"
+    ],
+    "a": 0,
+    "e": "Buza de jos."
+   },
+   {
+    "id": "e8pr-m4",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Cuvântul „foarte” începe cu…",
+    "o": [
+     "/v/",
+     "/f/",
+     "/b/",
+     "/h/"
+    ],
+    "a": 0,
+    "e": "Very."
+   },
+   {
+    "id": "e8pr-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Care cuvânt se termină în /v/?",
+    "o": [
+     "love",
+     "safe",
+     "leaf",
+     "wolf"
+    ],
+    "a": 0,
+    "e": "Love."
+   },
+   {
+    "id": "e8pr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care cuvânt are /f/ la început?",
+    "o": [
+     "fantastic",
+     "village",
+     "beautiful",
+     "visit"
+    ],
+    "a": 0,
+    "e": "Fantastic."
+   },
+   {
+    "id": "e8pr-1",
+    "at": "final",
+    "sec": "sunete",
+    "t": "mcq",
+    "q": "/f/ și /v/ diferă prin…",
+    "o": [
+     "vibrația gâtului",
+     "poziția limbii",
+     "lungime",
+     "accent"
+    ],
+    "a": 0,
+    "e": "Vibrație."
+   },
+   {
+    "id": "e8pr-2",
+    "at": "final",
+    "sec": "sunete",
+    "t": "tf",
+    "q": "La /b/ buzele se lipesc.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e8pr-3",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Care șir de sunete corespunde cuvintelor fan – van – ban?",
+    "o": [
+     "/f/ – /v/ – /b/",
+     "/b/ – /f/ – /v/",
+     "/v/ – /b/ – /f/",
+     "toate /f/"
+    ],
+    "a": 0,
+    "e": "Fan /f/, van /v/, ban /b/."
+   },
+   {
+    "id": "e8pr-4",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„of” se termină în…",
+    "o": [
+     "/v/",
+     "/f/",
+     "/b/",
+     "/p/"
+    ],
+    "a": 0,
+    "e": "/əv/."
+   },
+   {
+    "id": "e8pr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Village începe cu /v/.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e8pr-6",
+    "at": "final",
+    "sec": "sunete",
+    "t": "match",
+    "q": "Potrivește cuvântul cu sunetul lui.",
+    "pairs": [
+     [
+      "fan",
+      "/f/ la început"
+     ],
+     [
+      "van",
+      "/v/ la început"
+     ],
+     [
+      "ban",
+      "/b/ la început"
+     ],
+     [
+      "save",
+      "/v/ la final"
+     ]
+    ],
+    "e": "Sunetele."
+   },
+   {
+    "id": "e8pr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Care cuvânt are /b/?",
+    "o": [
+     "beautiful",
+     "fantastic",
+     "visit",
+     "five"
+    ],
+    "a": 0,
+    "e": "Beautiful."
+   }
+  ],
+  "unit": "engleza-7-u8"
+ },
+ "pronunciation-u9": {
+  "title": "Pronunciation: intonația question tags",
+  "subject": "Limba engleză",
+  "url": "engleza-7/pronunciation-u9.html",
+  "q": [
+   {
+    "id": "e9pr-m1",
+    "at": "urcare",
+    "sec": "urcare",
+    "t": "mcq",
+    "q": "Nu știi răspunsul. Vocea…",
+    "o": [
+     "urcă",
+     "coboară",
+     "rămâne la fel",
+     "dispare"
+    ],
+    "a": 0,
+    "e": "Întrebare reală."
+   },
+   {
+    "id": "e9pr-m2",
+    "at": "urcare",
+    "sec": "urcare",
+    "t": "mcq",
+    "q": "Ceri doar acordul. Vocea…",
+    "o": [
+     "coboară",
+     "urcă",
+     "tace",
+     "crește mult"
+    ],
+    "a": 0,
+    "e": "Confirmare."
+   },
+   {
+    "id": "e9pr-m3",
+    "at": "urcare",
+    "sec": "urcare",
+    "t": "mcq",
+    "q": "Săgeata ↗ înseamnă…",
+    "o": [
+     "voce care urcă",
+     "voce care coboară",
+     "pauză",
+     "accent"
+    ],
+    "a": 0,
+    "e": "Urcă."
+   },
+   {
+    "id": "e9pr-m4",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„Lovely weather, isn’t it?” Vocea…",
+    "o": [
+     "coboară",
+     "urcă",
+     "e la fel",
+     "se oprește"
+    ],
+    "a": 0,
+    "e": "Sigur → coboară."
+   },
+   {
+    "id": "e9pr-m5",
+    "at": "exersare",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "Tag-ul se schimbă cu intonația?",
+    "o": [
+     "nu",
+     "da, mereu",
+     "doar la plural",
+     "doar la trecut"
+    ],
+    "a": 0,
+    "e": "Doar vocea."
+   },
+   {
+    "id": "e9pr-m6",
+    "at": "test",
+    "sec": "test",
+    "t": "mcq",
+    "q": "„Sam doesn’t know the answer.” Vocea lui…",
+    "o": [
+     "urcă",
+     "coboară",
+     "e la fel",
+     "dispare"
+    ],
+    "a": 0,
+    "e": "Nu știe → urcă."
+   },
+   {
+    "id": "e9pr-1",
+    "at": "final",
+    "sec": "urcare",
+    "t": "mcq",
+    "q": "Când chiar întrebi, vocea…",
+    "o": [
+     "urcă",
+     "coboară",
+     "e plată",
+     "tace"
+    ],
+    "a": 0,
+    "e": "Urcă."
+   },
+   {
+    "id": "e9pr-2",
+    "at": "final",
+    "sec": "urcare",
+    "t": "tf",
+    "q": "Vocea care coboară arată că ceri confirmare.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "e9pr-3",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„You’re not afraid, are you?” (nesigur) Vocea…",
+    "o": [
+     "urcă",
+     "coboară",
+     "nu se aude",
+     "e la fel"
+    ],
+    "a": 0,
+    "e": "Nesigur → ↗."
+   },
+   {
+    "id": "e9pr-4",
+    "at": "final",
+    "sec": "exersare",
+    "t": "mcq",
+    "q": "„It’s a lovely day, isn’t it?” (sigur) Vocea…",
+    "o": [
+     "coboară",
+     "urcă",
+     "e plată",
+     "tace"
+    ],
+    "a": 0,
+    "e": "Sigur → ↘."
+   },
+   {
+    "id": "e9pr-5",
+    "at": "final",
+    "sec": "test",
+    "t": "tf",
+    "q": "Intonația schimbă forma tag-ului.",
+    "a": false,
+    "e": "Tag-ul rămâne la fel."
+   },
+   {
+    "id": "e9pr-6",
+    "at": "final",
+    "sec": "urcare",
+    "t": "match",
+    "q": "Potrivește situația cu intonația.",
+    "pairs": [
+     [
+      "nu știi răspunsul",
+      "↗ urcă"
+     ],
+     [
+      "ești sigur",
+      "↘ coboară"
+     ],
+     [
+      "ceri acordul",
+      "↘ coboară (confirmare)"
+     ],
+     [
+      "întrebi cu adevărat",
+      "↗ urcă (întrebare)"
+     ]
+    ],
+    "e": "Regula."
+   },
+   {
+    "id": "e9pr-7",
+    "at": "final",
+    "sec": "test",
+    "t": "mcq",
+    "q": "Cum arăți intonația pe hârtie?",
+    "o": [
+     "cu săgeți",
+     "cu litere mari",
+     "cu ghilimele",
+     "cu paranteze"
+    ],
+    "a": 0,
+    "e": "Săgeți."
+   }
+  ],
+  "unit": "engleza-7-u9"
  },
  "question-tags": {
   "title": "Grammar: Question tags (review)",
@@ -50478,6 +54361,232 @@ window.BANK = {
   ],
   "unit": "fizica-7-u2"
  },
+ "probleme-recapitulative": {
+  "title": "Probleme recapitulative: toată fizica din clasa a VII-a",
+  "subject": "Fizică",
+  "url": "fizica-7/probleme-recapitulative.html",
+  "q": [
+   {
+    "id": "fpr-m1",
+    "at": "metoda",
+    "sec": "metoda",
+    "t": "mcq",
+    "q": "Care e primul pas la rezolvarea unei probleme de fizică?",
+    "o": [
+     "Calculezi",
+     "Notezi datele și ce se cere",
+     "Verifici rezultatul",
+     "Alegi unitatea rezultatului"
+    ],
+    "a": 1,
+    "e": "Începi cu datele și cu ce se cere; abia apoi alegi relația."
+   },
+   {
+    "id": "fpr-m2",
+    "at": "metoda",
+    "sec": "metoda",
+    "t": "tf",
+    "q": "Masa de 300 g se introduce în formule ca 300, fără transformare.",
+    "a": false,
+    "e": "Corect: 300 g = 0,3 kg, fiindcă formulele se folosesc cu unități SI."
+   },
+   {
+    "id": "fpr-m3",
+    "at": "forte",
+    "sec": "forte",
+    "t": "num",
+    "q": "Un corp are masa de 12 kg. Ce greutate are, în newtoni? (g = 10 m/s²)",
+    "a": 120,
+    "e": "G = m · g = 12 · 10 = 120 N."
+   },
+   {
+    "id": "fpr-m4",
+    "at": "forte",
+    "sec": "forte",
+    "t": "num",
+    "q": "Un vas de 600 g conține 2,5 L de apă (2,5 kg). Cu ce forță apasă pe masă, în newtoni? (g = 10 m/s²)",
+    "a": 31,
+    "e": "Masa totală 0,6 + 2,5 = 3,1 kg, deci F = 3,1 · 10 = 31 N."
+   },
+   {
+    "id": "fpr-m5",
+    "at": "energie",
+    "sec": "energie",
+    "t": "num",
+    "q": "Un corp de 2 kg se află la 5 m înălțime. Ce energie potențială gravitațională are, în jouli? (g = 10 m/s²)",
+    "a": 100,
+    "e": "Ep = m · g · h = 2 · 10 · 5 = 100 J."
+   },
+   {
+    "id": "fpr-m6",
+    "at": "energie",
+    "sec": "energie",
+    "t": "num",
+    "q": "Un motor efectuează 3 000 J în 10 s. Ce putere are, în wați?",
+    "a": 300,
+    "e": "P = L / Δt = 3 000 / 10 = 300 W."
+   },
+   {
+    "id": "fpr-m7",
+    "at": "echilibru",
+    "sec": "echilibru",
+    "t": "num",
+    "q": "Ridici un corp de 80 kg cu un scripete mobil ideal. Ce forță minimă îți trebuie, în newtoni? (g = 10 m/s²)",
+    "a": 400,
+    "e": "G = 800 N; scripetele mobil ideal înjumătățește forța: 400 N."
+   },
+   {
+    "id": "fpr-m8",
+    "at": "echilibru",
+    "sec": "echilibru",
+    "t": "tf",
+    "q": "Cu cât brațul forței e mai lung față de brațul rezistenței, cu atât forța necesară e mai mică.",
+    "a": true,
+    "e": "Din F₁ · b₁ = F₂ · b₂: un braț mai lung la forță înseamnă o forță mai mică."
+   },
+   {
+    "id": "fpr-m9",
+    "at": "fluide",
+    "sec": "fluide",
+    "t": "num",
+    "q": "Pistonul mic al unei prese hidraulice are 10 cm², cel mare 200 cm². Pe cel mic apeși cu 50 N. Ce forță apare pe cel mare, în newtoni?",
+    "a": 1000,
+    "e": "F₂ = F₁ · S₂ / S₁ = 50 · 200 / 10 = 1 000 N."
+   },
+   {
+    "id": "fpr-m10",
+    "at": "fluide",
+    "sec": "fluide",
+    "t": "num",
+    "q": "O forță de 600 N apasă pe o suprafață de 0,03 m². Ce presiune este, în pascali?",
+    "a": 20000,
+    "e": "p = F / S = 600 / 0,03 = 20 000 Pa."
+   },
+   {
+    "id": "fpr-m11",
+    "at": "unde",
+    "sec": "unde",
+    "t": "num",
+    "q": "Un sunet cu frecvența de 20 Hz se propagă cu 340 m/s. Care e lungimea lui de undă, în metri?",
+    "a": 17,
+    "e": "λ = c / ν = 340 / 20 = 17 m."
+   },
+   {
+    "id": "fpr-m12",
+    "at": "unde",
+    "sec": "unde",
+    "t": "tf",
+    "q": "La ecou, distanța până la obstacol e c · t, unde t e timpul până la auzirea ecoului.",
+    "a": false,
+    "e": "Corect: sunetul merge dus-întors, deci d = c · t / 2."
+   },
+   {
+    "id": "fpr-1",
+    "at": "final",
+    "sec": "forte",
+    "t": "num",
+    "q": "Un resort cu k = 100 N/m se alungește cu 5 cm. Ce forță elastică apare, în newtoni?",
+    "a": 5,
+    "e": "Δl = 0,05 m; Fe = k · Δl = 100 · 0,05 = 5 N."
+   },
+   {
+    "id": "fpr-2",
+    "at": "final",
+    "sec": "energie",
+    "t": "num",
+    "q": "Un corp de 2 kg are viteza 6 m/s. Ce energie cinetică are, în jouli?",
+    "a": 36,
+    "e": "Ec = m · v² / 2 = 2 · 36 / 2 = 36 J."
+   },
+   {
+    "id": "fpr-3",
+    "at": "final",
+    "sec": "energie",
+    "t": "num",
+    "q": "Un corp cade liber de la 20 m, fără frecări. Cu ce viteză ajunge la sol, în m/s? (g = 10 m/s²)",
+    "a": 20,
+    "e": "v² = 2 · g · h = 400, deci v = 20 m/s."
+   },
+   {
+    "id": "fpr-4",
+    "at": "final",
+    "sec": "echilibru",
+    "t": "num",
+    "q": "O greutate de 300 N e la 0,5 m de sprijinul unei pârghii. La ce forță, în newtoni, e în echilibru cu un braț de 1,5 m?",
+    "a": 100,
+    "e": "F · 1,5 = 300 · 0,5, deci F = 150 / 1,5 = 100 N."
+   },
+   {
+    "id": "fpr-5",
+    "at": "final",
+    "sec": "fluide",
+    "t": "num",
+    "q": "Ce presiune hidrostatică e în apă (1 000 kg/m³) la adâncimea de 5 m, în pascali? (g = 10 m/s²)",
+    "a": 50000,
+    "e": "p = ρ · g · h = 1 000 · 10 · 5 = 50 000 Pa."
+   },
+   {
+    "id": "fpr-6",
+    "at": "final",
+    "sec": "fluide",
+    "t": "num",
+    "q": "Un corp cu volumul de 0,003 m³ e scufundat complet în apă (1 000 kg/m³). Ce forță arhimedică apare, în newtoni? (g = 10 m/s²)",
+    "a": 30,
+    "e": "FA = ρ · V · g = 1 000 · 0,003 · 10 = 30 N."
+   },
+   {
+    "id": "fpr-7",
+    "at": "final",
+    "sec": "unde",
+    "t": "num",
+    "q": "Un sunet are frecvența de 1 700 Hz, iar viteza lui în aer e 340 m/s. Care e lungimea de undă, în centimetri?",
+    "a": 20,
+    "e": "λ = 340 / 1 700 = 0,2 m = 20 cm."
+   },
+   {
+    "id": "fpr-8",
+    "at": "final",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "Un motor are Lu = 60 J și Lc = 75 J. Randamentul lui este:",
+    "o": [
+     "0,5",
+     "0,8",
+     "1,25",
+     "15"
+    ],
+    "a": 1,
+    "e": "η = 60 / 75 = 0,8 = 80 %."
+   },
+   {
+    "id": "fpr-9",
+    "at": "final",
+    "sec": "relatii",
+    "t": "match",
+    "q": "Potrivește mărimea cu relația ei.",
+    "pairs": [
+     [
+      "greutatea",
+      "G = m · g"
+     ],
+     [
+      "presiunea hidrostatică",
+      "p = ρ · g · h"
+     ],
+     [
+      "forța arhimedică",
+      "FA = ρ · V · g"
+     ],
+     [
+      "lungimea de undă",
+      "λ = c / ν"
+     ]
+    ],
+    "e": "Fiecare relație leagă mărimea de datele din enunț: masa, densitatea, adâncimea, volumul, viteza și frecvența."
+   }
+  ],
+  "unit": "fizica-7-u7"
+ },
  "producerea-sunetelor": {
   "title": "Producerea sunetelor",
   "subject": "Fizică",
@@ -50660,6 +54769,184 @@ window.BANK = {
    }
   ],
   "unit": "fizica-7-u6"
+ },
+ "protectia-muncii-laborator": {
+  "title": "Reguli de protecție a muncii în laboratorul de fizică",
+  "subject": "Fizică",
+  "url": "fizica-7/protectia-muncii-laborator.html",
+  "q": [
+   {
+    "id": "flb-m1",
+    "at": "tinuta",
+    "sec": "tinuta",
+    "t": "tf",
+    "q": "Părul lung se lasă desfăcut, dacă lucrezi cu atenție.",
+    "a": false,
+    "e": "Corect: părul lung se leagă la spate ca să nu se agațe de aparate."
+   },
+   {
+    "id": "flb-m2",
+    "at": "tinuta",
+    "sec": "tinuta",
+    "t": "mcq",
+    "q": "Ce are voie să stea pe masa de lucru?",
+    "o": [
+     "Orice obiect personal",
+     "Doar aparatele pentru experiment și caietul",
+     "Un pachet cu gustări",
+     "Telefoanele colegilor"
+    ],
+    "a": 1,
+    "e": "Pe masă rămân doar dispozitivele necesare și caietul de notițe."
+   },
+   {
+    "id": "flb-m3",
+    "at": "profesor",
+    "sec": "profesor",
+    "t": "mcq",
+    "q": "Cui spui despre un incident în laborator, chiar mic?",
+    "o": [
+     "Nimănui",
+     "Profesorului",
+     "Doar colegului de bancă",
+     "Părinților, a doua zi"
+    ],
+    "a": 1,
+    "e": "Orice incident se raportează profesorului."
+   },
+   {
+    "id": "flb-m4",
+    "at": "profesor",
+    "sec": "profesor",
+    "t": "tf",
+    "q": "Poți face un experiment care nu e în fișa de lucru, dacă ai o idee bună.",
+    "a": false,
+    "e": "Corect: experimentele neautorizate de profesor sunt interzise."
+   },
+   {
+    "id": "flb-m5",
+    "at": "curent",
+    "sec": "curent",
+    "t": "tf",
+    "q": "Folosești aparate electrice doar cu mâinile uscate.",
+    "a": true,
+    "e": "Mâinile ude cresc riscul de șoc electric."
+   },
+   {
+    "id": "flb-m6",
+    "at": "curent",
+    "sec": "curent",
+    "t": "tf",
+    "q": "Poți face singur legături la priză, dacă ai atenție.",
+    "a": false,
+    "e": "Corect: nu se fac legături la priză fără controlul profesorului."
+   },
+   {
+    "id": "flb-1",
+    "at": "final",
+    "sec": "tinuta",
+    "t": "mcq",
+    "q": "Ce faci cu părul lung în laborator?",
+    "o": [
+     "Îl las liber",
+     "Îl leg la spate",
+     "Îl ascund sub o căciulă",
+     "Nu contează"
+    ],
+    "a": 1,
+    "e": "Părul lung se leagă la spate."
+   },
+   {
+    "id": "flb-2",
+    "at": "final",
+    "sec": "profesor",
+    "t": "tf",
+    "q": "Experimentul se pune în aplicare înainte să fie aprobat de profesor, ca să nu pierzi timp.",
+    "a": false,
+    "e": "Corect: întâi aprobă profesorul, apoi se lucrează."
+   },
+   {
+    "id": "flb-3",
+    "at": "final",
+    "sec": "profesor",
+    "t": "mcq",
+    "q": "Care dintre acestea NU e permis în laborator?",
+    "o": [
+     "Să întrebi profesorul",
+     "Să mănânci și să bei",
+     "Să faci ordine",
+     "Să notezi rezultatele"
+    ],
+    "a": 1,
+    "e": "Alimentele, băuturile și guma de mestecat nu sunt permise."
+   },
+   {
+    "id": "flb-4",
+    "at": "final",
+    "sec": "curent",
+    "t": "mcq",
+    "q": "Înainte să folosești un echipament electric, ai:",
+    "o": [
+     "mâinile ude",
+     "mâinile uscate",
+     "mănuși ude",
+     "orice mâini"
+    ],
+    "a": 1,
+    "e": "Mâinile trebuie să fie uscate."
+   },
+   {
+    "id": "flb-5",
+    "at": "final",
+    "sec": "curent",
+    "t": "tf",
+    "q": "Ai voie să folosești aparate cu fire neizolate, dacă nu le atingi mult timp.",
+    "a": false,
+    "e": "Corect: nu se folosesc echipamente electrice cu fire neizolate."
+   },
+   {
+    "id": "flb-6",
+    "at": "final",
+    "sec": "curent",
+    "t": "match",
+    "q": "Potrivește momentul cu gestul.",
+    "pairs": [
+     [
+      "înainte de experiment",
+      "aprobarea profesorului"
+     ],
+     [
+      "cu aparate electrice",
+      "mâinile uscate"
+     ],
+     [
+      "la încheierea activității",
+      "spălatul pe mâini"
+     ],
+     [
+      "înainte de plecare",
+      "aerisirea laboratorului"
+     ]
+    ],
+    "e": "Regulile urmează experimentul: aprobare, prudență la curent, igienă, aerisire."
+   },
+   {
+    "id": "flb-7",
+    "at": "final",
+    "sec": "profesor",
+    "t": "mcq",
+    "q": "Aparatul pornit rămâne singur pe masă, în timp ce mergi la alt coleg. E în regulă?",
+    "o": [
+     "Da, dacă durează puțin",
+     "Nu, nu lași echipamentele nesupravegheate",
+     "Da, dacă e oprit",
+     "Doar dacă e aprobat de colegi"
+    ],
+    "a": 1,
+    "e": "Echipamentele în funcțiune nu se lasă nesupravegheate."
+   }
+  ],
+  "unit": "fizica-7-u1"
  },
  "puterea-randamentul": {
   "title": "Puterea mecanică. Unități de măsură ale puterii. Randamentul",
@@ -54793,6 +59080,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u1"
  },
+ "articles-adjectifs": {
+  "title": "Je révise : les articles et l'adjectif qualificatif",
+  "subject": "Limba franceză",
+  "url": "franceza-7/articles-adjectifs.html",
+  "q": [
+   {
+    "id": "f0h-m1",
+    "at": "articles",
+    "sec": "articles",
+    "t": "mcq",
+    "q": "„___ lit” (ceva nou, masculin)",
+    "o": [
+     "un",
+     "une",
+     "des",
+     "les"
+    ],
+    "a": 0,
+    "e": "Un lit."
+   },
+   {
+    "id": "f0h-m2",
+    "at": "articles",
+    "sec": "articles",
+    "t": "mcq",
+    "q": "„___ étagère” (cunoscută)",
+    "o": [
+     "L'",
+     "Le",
+     "La",
+     "Les"
+    ],
+    "a": 0,
+    "e": "L'."
+   },
+   {
+    "id": "f0h-m3",
+    "at": "adjectifs",
+    "sec": "adjectifs",
+    "t": "mcq",
+    "q": "Femininul lui „grand”:",
+    "o": [
+     "grande",
+     "grand",
+     "grandie",
+     "grandée"
+    ],
+    "a": 0,
+    "e": "Grande."
+   },
+   {
+    "id": "f0h-m4",
+    "at": "adjectifs",
+    "sec": "adjectifs",
+    "t": "tf",
+    "q": "„Timide” are aceeași formă la feminin.",
+    "a": true,
+    "e": "Timide."
+   },
+   {
+    "id": "f0h-1",
+    "at": "final",
+    "sec": "articles",
+    "t": "mcq",
+    "q": "„___ armoires” (ceva cunoscut)",
+    "o": [
+     "Les",
+     "Des",
+     "La",
+     "L'"
+    ],
+    "a": 0,
+    "e": "Les."
+   },
+   {
+    "id": "f0h-2",
+    "at": "final",
+    "sec": "articles",
+    "t": "mcq",
+    "q": "„___ livres” (ceva nou, plural)",
+    "o": [
+     "des",
+     "les",
+     "un",
+     "une"
+    ],
+    "a": 0,
+    "e": "Des."
+   },
+   {
+    "id": "f0h-3",
+    "at": "final",
+    "sec": "articles",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "un",
+      "masculin nou"
+     ],
+     [
+      "une",
+      "feminin nou"
+     ],
+     [
+      "des",
+      "plural nou"
+     ],
+     [
+      "les",
+      "plural cunoscut"
+     ]
+    ],
+    "e": "Articole."
+   },
+   {
+    "id": "f0h-4",
+    "at": "final",
+    "sec": "articles",
+    "t": "tf",
+    "q": "„Le étagère” e corect.",
+    "a": false,
+    "e": "L'étagère."
+   },
+   {
+    "id": "f0h-5",
+    "at": "final",
+    "sec": "adjectifs",
+    "t": "mcq",
+    "q": "Femininul lui „gentil”:",
+    "o": [
+     "gentille",
+     "gentile",
+     "gentil",
+     "gentilee"
+    ],
+    "a": 0,
+    "e": "Gentille."
+   },
+   {
+    "id": "f0h-6",
+    "at": "final",
+    "sec": "adjectifs",
+    "t": "mcq",
+    "q": "Femininul lui „italien”:",
+    "o": [
+     "italienne",
+     "italiene",
+     "italien",
+     "italieinne"
+    ],
+    "a": 0,
+    "e": "Italienne."
+   },
+   {
+    "id": "f0h-7",
+    "at": "final",
+    "sec": "adjectifs",
+    "t": "mcq",
+    "q": "Femininul lui „neuf”:",
+    "o": [
+     "neuve",
+     "neufe",
+     "neuf",
+     "neuvée"
+    ],
+    "a": 0,
+    "e": "Neuve."
+   },
+   {
+    "id": "f0h-8",
+    "at": "final",
+    "sec": "adjectifs",
+    "t": "tf",
+    "q": "„Beau” devine „belle” la feminin.",
+    "a": true,
+    "e": "Belle."
+   }
+  ],
+  "unit": "franceza-7-u9"
+ },
  "attractions-paris": {
   "title": "Je m'informe : attractions touristiques de Paris",
   "subject": "Limba franceză",
@@ -55690,6 +60158,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u8"
  },
+ "college-ville": {
+  "title": "Je révise : les lieux du collège et la ville",
+  "subject": "Limba franceză",
+  "url": "franceza-7/college-ville.html",
+  "q": [
+   {
+    "id": "f0f-m1",
+    "at": "college",
+    "sec": "college",
+    "t": "mcq",
+    "q": "Unde iei prânzul la școală?",
+    "o": [
+     "à la cantine",
+     "au gymnase",
+     "au laboratoire",
+     "à la bibliothèque"
+    ],
+    "a": 0,
+    "e": "Cantine."
+   },
+   {
+    "id": "f0f-m2",
+    "at": "college",
+    "sec": "college",
+    "t": "mcq",
+    "q": "Unde faci sport?",
+    "o": [
+     "au gymnase",
+     "à la cantine",
+     "à la bibliothèque",
+     "en classe"
+    ],
+    "a": 0,
+    "e": "Gymnase."
+   },
+   {
+    "id": "f0f-m3",
+    "at": "ville",
+    "sec": "ville",
+    "t": "mcq",
+    "q": "„Un quartier” este:",
+    "o": [
+     "un cartier",
+     "o stradă",
+     "un parc",
+     "o piață"
+    ],
+    "a": 0,
+    "e": "Quartier."
+   },
+   {
+    "id": "f0f-m4",
+    "at": "ville",
+    "sec": "ville",
+    "t": "tf",
+    "q": "„Des espaces verts” înseamnă spații verzi.",
+    "a": true,
+    "e": "Espaces verts."
+   },
+   {
+    "id": "f0f-1",
+    "at": "final",
+    "sec": "college",
+    "t": "mcq",
+    "q": "Unde faci experimente?",
+    "o": [
+     "au laboratoire",
+     "à la cantine",
+     "au gymnase",
+     "dans la cour"
+    ],
+    "a": 0,
+    "e": "Laboratoire."
+   },
+   {
+    "id": "f0f-2",
+    "at": "final",
+    "sec": "college",
+    "t": "mcq",
+    "q": "„La cour” este:",
+    "o": [
+     "curtea",
+     "scara",
+     "poarta",
+     "clasa"
+    ],
+    "a": 0,
+    "e": "Cour."
+   },
+   {
+    "id": "f0f-3",
+    "at": "final",
+    "sec": "college",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "la cantine",
+      "iei prânzul"
+     ],
+     [
+      "le gymnase",
+      "faci sport"
+     ],
+     [
+      "la bibliothèque",
+      "împrumuți cărți"
+     ],
+     [
+      "le laboratoire",
+      "faci experimente"
+     ]
+    ],
+    "e": "Locuri."
+   },
+   {
+    "id": "f0f-4",
+    "at": "final",
+    "sec": "college",
+    "t": "tf",
+    "q": "„À la laboratoire” e corect.",
+    "a": false,
+    "e": "Au laboratoire."
+   },
+   {
+    "id": "f0f-5",
+    "at": "final",
+    "sec": "ville",
+    "t": "mcq",
+    "q": "„Un commissariat de police” este:",
+    "o": [
+     "o secție de poliție",
+     "o farmacie",
+     "o școală",
+     "un hotel"
+    ],
+    "a": 0,
+    "e": "Commissariat."
+   },
+   {
+    "id": "f0f-6",
+    "at": "final",
+    "sec": "ville",
+    "t": "mcq",
+    "q": "„Un centre commercial” este:",
+    "o": [
+     "un mall",
+     "un parc",
+     "un muzeu",
+     "o gară"
+    ],
+    "a": 0,
+    "e": "Centre commercial."
+   },
+   {
+    "id": "f0f-7",
+    "at": "final",
+    "sec": "ville",
+    "t": "mcq",
+    "q": "„Des bâtiments anciens” sunt:",
+    "o": [
+     "clădiri vechi",
+     "clădiri noi",
+     "străzi lungi",
+     "pieți mari"
+    ],
+    "a": 0,
+    "e": "Anciens."
+   },
+   {
+    "id": "f0f-8",
+    "at": "final",
+    "sec": "ville",
+    "t": "tf",
+    "q": "„De petits commerces” înseamnă magazine mici.",
+    "a": true,
+    "e": "Petits commerces."
+   }
+  ],
+  "unit": "franceza-7-u9"
+ },
  "commerces-aliments": {
   "title": "Les commerces et les aliments",
   "subject": "Limba franceză",
@@ -56054,6 +60703,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u4"
  },
+ "corps-sante": {
+  "title": "Je révise : le corps humain et la santé",
+  "subject": "Limba franceză",
+  "url": "franceza-7/corps-sante.html",
+  "q": [
+   {
+    "id": "f0e-m1",
+    "at": "corps",
+    "sec": "corps",
+    "t": "mcq",
+    "q": "Cu ce simți mirosurile?",
+    "o": [
+     "avec le nez",
+     "avec les yeux",
+     "avec la main",
+     "avec le pied"
+    ],
+    "a": 0,
+    "e": "Nez."
+   },
+   {
+    "id": "f0e-m2",
+    "at": "corps",
+    "sec": "corps",
+    "t": "mcq",
+    "q": "„Le dos” este:",
+    "o": [
+     "spatele",
+     "burta",
+     "gâtul",
+     "mâna"
+    ],
+    "a": 0,
+    "e": "Dos."
+   },
+   {
+    "id": "f0e-m3",
+    "at": "maladie",
+    "sec": "maladie",
+    "t": "mcq",
+    "q": "„J'ai de la fièvre” înseamnă:",
+    "o": [
+     "am febră",
+     "am foame",
+     "am sete",
+     "am frig"
+    ],
+    "a": 0,
+    "e": "Fièvre."
+   },
+   {
+    "id": "f0e-m4",
+    "at": "maladie",
+    "sec": "maladie",
+    "t": "tf",
+    "q": "„J'ai mal aux pieds” e corect.",
+    "a": true,
+    "e": "Aux."
+   },
+   {
+    "id": "f0e-1",
+    "at": "final",
+    "sec": "corps",
+    "t": "mcq",
+    "q": "„Le cou” este:",
+    "o": [
+     "gâtul",
+     "capul",
+     "umărul",
+     "obrazul"
+    ],
+    "a": 0,
+    "e": "Cou."
+   },
+   {
+    "id": "f0e-2",
+    "at": "final",
+    "sec": "corps",
+    "t": "mcq",
+    "q": "Cu ce auzi?",
+    "o": [
+     "avec les oreilles",
+     "avec la bouche",
+     "avec le nez",
+     "avec le bras"
+    ],
+    "a": 0,
+    "e": "Oreilles."
+   },
+   {
+    "id": "f0e-3",
+    "at": "final",
+    "sec": "corps",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "la tête",
+      "capul"
+     ],
+     [
+      "le bras",
+      "brațul"
+     ],
+     [
+      "la jambe",
+      "piciorul"
+     ],
+     [
+      "le doigt",
+      "degetul"
+     ]
+    ],
+    "e": "Corp."
+   },
+   {
+    "id": "f0e-4",
+    "at": "final",
+    "sec": "corps",
+    "t": "tf",
+    "q": "„Le ventre” este spatele.",
+    "a": false,
+    "e": "Burta."
+   },
+   {
+    "id": "f0e-5",
+    "at": "final",
+    "sec": "maladie",
+    "t": "mcq",
+    "q": "Cum spui „Mă doare gâtlejul”?",
+    "o": [
+     "J'ai mal à la gorge.",
+     "J'ai mal au gorge.",
+     "J'ai mal aux gorge.",
+     "Je mal gorge."
+    ],
+    "a": 0,
+    "e": "À la."
+   },
+   {
+    "id": "f0e-6",
+    "at": "final",
+    "sec": "maladie",
+    "t": "mcq",
+    "q": "„Enrhumé” înseamnă:",
+    "o": [
+     "răcit",
+     "obosit",
+     "vesel",
+     "flămând"
+    ],
+    "a": 0,
+    "e": "Enrhumé."
+   },
+   {
+    "id": "f0e-7",
+    "at": "final",
+    "sec": "maladie",
+    "t": "mcq",
+    "q": "Ce spune medicul?",
+    "o": [
+     "Tirez la langue !",
+     "Fermez la lumière !",
+     "Mangez le livre !",
+     "Chantez fort !"
+    ],
+    "a": 0,
+    "e": "Langue."
+   },
+   {
+    "id": "f0e-8",
+    "at": "final",
+    "sec": "maladie",
+    "t": "tf",
+    "q": "Cu „mal” se folosește verbul „avoir”.",
+    "a": true,
+    "e": "J'ai mal."
+   }
+  ],
+  "unit": "franceza-7-u9"
+ },
  "decrire-evenement": {
   "title": "Décrire un événement",
   "subject": "Limba franceză",
@@ -56234,6 +61064,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u3"
+ },
+ "decrire-maison": {
+  "title": "Décrire sa maison et sa chambre",
+  "subject": "Limba franceză",
+  "url": "franceza-7/decrire-maison.html",
+  "q": [
+   {
+    "id": "f0c-m1",
+    "at": "pieces",
+    "sec": "pieces",
+    "t": "mcq",
+    "q": "„Le salon” este:",
+    "o": [
+     "sufrageria",
+     "bucătăria",
+     "baia",
+     "holul"
+    ],
+    "a": 0,
+    "e": "Salon."
+   },
+   {
+    "id": "f0c-m2",
+    "at": "pieces",
+    "sec": "pieces",
+    "t": "mcq",
+    "q": "Unde dormi?",
+    "o": [
+     "dans la chambre",
+     "dans la cuisine",
+     "dans l'entrée",
+     "dans la salle de bains"
+    ],
+    "a": 0,
+    "e": "Chambre."
+   },
+   {
+    "id": "f0c-m3",
+    "at": "place",
+    "sec": "place",
+    "t": "mcq",
+    "q": "„À côté de” înseamnă:",
+    "o": [
+     "lângă",
+     "vizavi de",
+     "în spatele",
+     "deasupra"
+    ],
+    "a": 0,
+    "e": "À côté."
+   },
+   {
+    "id": "f0c-m4",
+    "at": "place",
+    "sec": "place",
+    "t": "tf",
+    "q": "„En face de” înseamnă „vizavi de”.",
+    "a": true,
+    "e": "En face."
+   },
+   {
+    "id": "f0c-1",
+    "at": "final",
+    "sec": "pieces",
+    "t": "mcq",
+    "q": "Unde gătești?",
+    "o": [
+     "dans la cuisine",
+     "dans le salon",
+     "dans la chambre",
+     "dans l'entrée"
+    ],
+    "a": 0,
+    "e": "Cuisine."
+   },
+   {
+    "id": "f0c-2",
+    "at": "final",
+    "sec": "pieces",
+    "t": "mcq",
+    "q": "„Une étagère” este:",
+    "o": [
+     "un raft",
+     "un pat",
+     "un dulap",
+     "un scaun"
+    ],
+    "a": 0,
+    "e": "Étagère."
+   },
+   {
+    "id": "f0c-3",
+    "at": "final",
+    "sec": "pieces",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "le lit",
+      "patul"
+     ],
+     [
+      "l'armoire",
+      "dulapul"
+     ],
+     [
+      "le bureau",
+      "biroul"
+     ],
+     [
+      "la chaise",
+      "scaunul"
+     ]
+    ],
+    "e": "Mobile."
+   },
+   {
+    "id": "f0c-4",
+    "at": "final",
+    "sec": "pieces",
+    "t": "tf",
+    "q": "„Une lit” e corect.",
+    "a": false,
+    "e": "Un lit."
+   },
+   {
+    "id": "f0c-5",
+    "at": "final",
+    "sec": "place",
+    "t": "mcq",
+    "q": "„Devant” înseamnă:",
+    "o": [
+     "în fața",
+     "în spatele",
+     "lângă",
+     "sub"
+    ],
+    "a": 0,
+    "e": "Devant."
+   },
+   {
+    "id": "f0c-6",
+    "at": "final",
+    "sec": "place",
+    "t": "mcq",
+    "q": "„À gauche de” înseamnă:",
+    "o": [
+     "în stânga",
+     "în dreapta",
+     "vizavi",
+     "lângă"
+    ],
+    "a": 0,
+    "e": "Gauche."
+   },
+   {
+    "id": "f0c-7",
+    "at": "final",
+    "sec": "place",
+    "t": "mcq",
+    "q": "„Derrière la porte” înseamnă:",
+    "o": [
+     "în spatele ușii",
+     "în fața ușii",
+     "lângă ușă",
+     "deasupra ușii"
+    ],
+    "a": 0,
+    "e": "Derrière."
+   },
+   {
+    "id": "f0c-8",
+    "at": "final",
+    "sec": "place",
+    "t": "tf",
+    "q": "„Contre le mur” înseamnă lipit de perete.",
+    "a": true,
+    "e": "Contre."
+   }
+  ],
+  "unit": "franceza-7-u9"
  },
  "decrire-monuments": {
   "title": "Décrire des monuments",
@@ -62721,6 +67732,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u7"
  },
+ "meteo": {
+  "title": "Je révise : la météo",
+  "subject": "Limba franceză",
+  "url": "franceza-7/meteo.html",
+  "q": [
+   {
+    "id": "f0g-m1",
+    "at": "temps",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "„Il pleut” înseamnă:",
+    "o": [
+     "plouă",
+     "ninge",
+     "bate vântul",
+     "e cald"
+    ],
+    "a": 0,
+    "e": "Il pleut."
+   },
+   {
+    "id": "f0g-m2",
+    "at": "temps",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "„Il fait froid” înseamnă:",
+    "o": [
+     "e frig",
+     "e cald",
+     "e frumos",
+     "e ceață"
+    ],
+    "a": 0,
+    "e": "Froid."
+   },
+   {
+    "id": "f0g-m3",
+    "at": "bulletin",
+    "sec": "bulletin",
+    "t": "mcq",
+    "q": "„L'ouest” este:",
+    "o": [
+     "vestul",
+     "estul",
+     "nordul",
+     "sudul"
+    ],
+    "a": 0,
+    "e": "Ouest."
+   },
+   {
+    "id": "f0g-m4",
+    "at": "bulletin",
+    "sec": "bulletin",
+    "t": "tf",
+    "q": "„Les températures baissent” înseamnă că scade temperatura.",
+    "a": true,
+    "e": "Baissent."
+   },
+   {
+    "id": "f0g-1",
+    "at": "final",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "Cum spui „Ninge”?",
+    "o": [
+     "Il neige.",
+     "Il fait neige.",
+     "Il y a neiger.",
+     "Il neigent."
+    ],
+    "a": 0,
+    "e": "Il neige."
+   },
+   {
+    "id": "f0g-2",
+    "at": "final",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "„Il y a des nuages” înseamnă:",
+    "o": [
+     "sunt nori",
+     "plouă",
+     "ninge",
+     "e soare"
+    ],
+    "a": 0,
+    "e": "Nuages."
+   },
+   {
+    "id": "f0g-3",
+    "at": "final",
+    "sec": "temps",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "le nord",
+      "nordul"
+     ],
+     [
+      "le sud",
+      "sudul"
+     ],
+     [
+      "l'est",
+      "estul"
+     ],
+     [
+      "l'ouest",
+      "vestul"
+     ]
+    ],
+    "e": "Puncte cardinale."
+   },
+   {
+    "id": "f0g-4",
+    "at": "final",
+    "sec": "temps",
+    "t": "tf",
+    "q": "„Il fait pleut” e corect.",
+    "a": false,
+    "e": "Il pleut."
+   },
+   {
+    "id": "f0g-5",
+    "at": "final",
+    "sec": "temps",
+    "t": "mcq",
+    "q": "„Le brouillard” este:",
+    "o": [
+     "ceața",
+     "furtuna",
+     "vântul",
+     "gheața"
+    ],
+    "a": 0,
+    "e": "Brouillard."
+   },
+   {
+    "id": "f0g-6",
+    "at": "final",
+    "sec": "bulletin",
+    "t": "mcq",
+    "q": "Care frază e despre vânt?",
+    "o": [
+     "Le vent souffle fort.",
+     "Il fait beau.",
+     "Il gèle.",
+     "Il neige."
+    ],
+    "a": 0,
+    "e": "Souffle."
+   },
+   {
+    "id": "f0g-7",
+    "at": "final",
+    "sec": "bulletin",
+    "t": "mcq",
+    "q": "„Un orage” este:",
+    "o": [
+     "o furtună",
+     "un nor",
+     "o ceață",
+     "o ploaie fină"
+    ],
+    "a": 0,
+    "e": "Orage."
+   },
+   {
+    "id": "f0g-8",
+    "at": "final",
+    "sec": "bulletin",
+    "t": "tf",
+    "q": "Temperaturile pot monta sau baissent.",
+    "a": true,
+    "e": "Monter / baisser."
+   }
+  ],
+  "unit": "franceza-7-u9"
+ },
  "milieux-naturels": {
   "title": "Les milieux naturels",
   "subject": "Limba franceză",
@@ -62907,6 +68099,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u6"
+ },
+ "mise-en-route": {
+  "title": "Recapitulare : Mise en route",
+  "subject": "Limba franceză",
+  "url": "franceza-7/mise-en-route.html",
+  "q": [
+   {
+    "id": "f0z-m1",
+    "at": "tableau",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„___ arbre” (acest)",
+    "o": [
+     "Cet",
+     "Ce",
+     "Cette",
+     "Ces"
+    ],
+    "a": 0,
+    "e": "Cet."
+   },
+   {
+    "id": "f0z-m2",
+    "at": "tableau",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„Nous ___ à la plage.” (aller)",
+    "o": [
+     "allons",
+     "allez",
+     "vont",
+     "vais"
+    ],
+    "a": 0,
+    "e": "Allons."
+   },
+   {
+    "id": "f0z-m3",
+    "at": "controle",
+    "sec": "controle",
+    "t": "mcq",
+    "q": "„Elle ___ un croissant.” (choisir)",
+    "o": [
+     "choisit",
+     "choisis",
+     "choisissons",
+     "choisissent"
+    ],
+    "a": 0,
+    "e": "Choisit."
+   },
+   {
+    "id": "f0z-m4",
+    "at": "controle",
+    "sec": "controle",
+    "t": "tf",
+    "q": "„Je viens” e forma corectă la „je”.",
+    "a": true,
+    "e": "Viens."
+   },
+   {
+    "id": "f0z-1",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "Cum spui „Am 13 ani”?",
+    "o": [
+     "J'ai 13 ans.",
+     "Je suis 13 ans.",
+     "Je fais 13 ans.",
+     "Je vais 13 ans."
+    ],
+    "a": 0,
+    "e": "Avoir."
+   },
+   {
+    "id": "f0z-2",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„J'ai mal ___ dents.”",
+    "o": [
+     "aux",
+     "au",
+     "à la",
+     "à l'"
+    ],
+    "a": 0,
+    "e": "Aux."
+   },
+   {
+    "id": "f0z-3",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„Il ___ ” (a ninge)",
+    "o": [
+     "neige",
+     "fait neige",
+     "y a neiger",
+     "neigent"
+    ],
+    "a": 0,
+    "e": "Il neige."
+   },
+   {
+    "id": "f0z-4",
+    "at": "final",
+    "sec": "tableau",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "mon",
+      "al meu"
+     ],
+     [
+      "cette",
+      "această"
+     ],
+     [
+      "ces",
+      "aceste"
+     ],
+     [
+      "leur",
+      "al lor"
+     ]
+    ],
+    "e": "Cuvinte."
+   },
+   {
+    "id": "f0z-5",
+    "at": "final",
+    "sec": "tableau",
+    "t": "tf",
+    "q": "„Ma amie” e corect.",
+    "a": false,
+    "e": "Mon amie."
+   },
+   {
+    "id": "f0z-6",
+    "at": "final",
+    "sec": "controle",
+    "t": "mcq",
+    "q": "„Vous ___ du sport.” (faire)",
+    "o": [
+     "faites",
+     "faisez",
+     "faisons",
+     "font"
+    ],
+    "a": 0,
+    "e": "Faites."
+   },
+   {
+    "id": "f0z-7",
+    "at": "final",
+    "sec": "controle",
+    "t": "mcq",
+    "q": "„Tes amis ___ un beau jardin.” (avoir)",
+    "o": [
+     "ont",
+     "sont",
+     "vont",
+     "a"
+    ],
+    "a": 0,
+    "e": "Ont."
+   },
+   {
+    "id": "f0z-8",
+    "at": "final",
+    "sec": "controle",
+    "t": "tf",
+    "q": "Femininul lui „gentil” e „gentille”.",
+    "a": true,
+    "e": "Gentille."
+   }
+  ],
+  "unit": "franceza-7-u9"
  },
  "moments-journee": {
   "title": "Situer dans le temps : les moments de la journée",
@@ -65126,6 +70499,730 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u5"
+ },
+ "portrait-physique": {
+  "title": "Je révise : le portrait physique",
+  "subject": "Limba franceză",
+  "url": "franceza-7/portrait-physique.html",
+  "q": [
+   {
+    "id": "f0d-m1",
+    "at": "cheveux",
+    "sec": "cheveux",
+    "t": "mcq",
+    "q": "„Roux” înseamnă:",
+    "o": [
+     "roșcat",
+     "blond",
+     "brun",
+     "alb"
+    ],
+    "a": 0,
+    "e": "Roux."
+   },
+   {
+    "id": "f0d-m2",
+    "at": "cheveux",
+    "sec": "cheveux",
+    "t": "mcq",
+    "q": "„Les yeux verts” înseamnă:",
+    "o": [
+     "ochii verzi",
+     "părul verde",
+     "pielea verde",
+     "hainele verzi"
+    ],
+    "a": 0,
+    "e": "Yeux verts."
+   },
+   {
+    "id": "f0d-m3",
+    "at": "questions",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "„De taille moyenne” înseamnă:",
+    "o": [
+     "de înălțime medie",
+     "foarte înalt",
+     "foarte mic",
+     "slab"
+    ],
+    "a": 0,
+    "e": "Taille moyenne."
+   },
+   {
+    "id": "f0d-m4",
+    "at": "questions",
+    "sec": "questions",
+    "t": "tf",
+    "q": "„Marron” rămâne neschimbat la plural.",
+    "a": true,
+    "e": "Invariabil."
+   },
+   {
+    "id": "f0d-1",
+    "at": "final",
+    "sec": "cheveux",
+    "t": "mcq",
+    "q": "„Lisse” înseamnă:",
+    "o": [
+     "drept (despre păr)",
+     "creț",
+     "lung",
+     "scurt"
+    ],
+    "a": 0,
+    "e": "Lisse."
+   },
+   {
+    "id": "f0d-2",
+    "at": "final",
+    "sec": "cheveux",
+    "t": "mcq",
+    "q": "„Bouclé” înseamnă:",
+    "o": [
+     "creț",
+     "drept",
+     "scurt",
+     "roșcat"
+    ],
+    "a": 0,
+    "e": "Bouclé."
+   },
+   {
+    "id": "f0d-3",
+    "at": "final",
+    "sec": "cheveux",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "blond",
+      "blond"
+     ],
+     [
+      "brun",
+      "brun"
+     ],
+     [
+      "roux",
+      "roșcat"
+     ],
+     [
+      "noir",
+      "negru"
+     ]
+    ],
+    "e": "Culori."
+   },
+   {
+    "id": "f0d-4",
+    "at": "final",
+    "sec": "cheveux",
+    "t": "tf",
+    "q": "„Elle est les yeux bleus” e corect.",
+    "a": false,
+    "e": "A les yeux."
+   },
+   {
+    "id": "f0d-5",
+    "at": "final",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "„Comment sont tes cheveux ?” cere:",
+    "o": [
+     "descrierea părului",
+     "prețul",
+     "vârsta",
+     "numele"
+    ],
+    "a": 0,
+    "e": "Cheveux."
+   },
+   {
+    "id": "f0d-6",
+    "at": "final",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "„Elle est petite ?” — „Non, elle est…”",
+    "o": [
+     "de taille moyenne",
+     "petit",
+     "rousse blonde",
+     "verte"
+    ],
+    "a": 0,
+    "e": "Taille."
+   },
+   {
+    "id": "f0d-7",
+    "at": "final",
+    "sec": "questions",
+    "t": "mcq",
+    "q": "Cum spui „ochi albaștri”?",
+    "o": [
+     "des yeux bleus",
+     "des yeux bleue",
+     "des yeux de bleu",
+     "des œils bleus"
+    ],
+    "a": 0,
+    "e": "Yeux bleus."
+   },
+   {
+    "id": "f0d-8",
+    "at": "final",
+    "sec": "questions",
+    "t": "tf",
+    "q": "„Grand” are femininul „grande”.",
+    "a": true,
+    "e": "Grande."
+   }
+  ],
+  "unit": "franceza-7-u9"
+ },
+ "possessifs-demonstratifs": {
+  "title": "Je révise : adjectifs possessifs et démonstratifs",
+  "subject": "Limba franceză",
+  "url": "franceza-7/possessifs-demonstratifs.html",
+  "q": [
+   {
+    "id": "f0i-m1",
+    "at": "possessifs",
+    "sec": "possessifs",
+    "t": "mcq",
+    "q": "„___ nouveau vélo” (al meu)",
+    "o": [
+     "Mon",
+     "Ma",
+     "Mes",
+     "Ta"
+    ],
+    "a": 0,
+    "e": "Mon."
+   },
+   {
+    "id": "f0i-m2",
+    "at": "possessifs",
+    "sec": "possessifs",
+    "t": "mcq",
+    "q": "„___ parents” (ai voștri)",
+    "o": [
+     "Vos",
+     "Votre",
+     "Vot",
+     "Leurs"
+    ],
+    "a": 0,
+    "e": "Vos."
+   },
+   {
+    "id": "f0i-m3",
+    "at": "demonstratifs",
+    "sec": "demonstratifs",
+    "t": "mcq",
+    "q": "„___ arbre”",
+    "o": [
+     "Cet",
+     "Ce",
+     "Cette",
+     "Ces"
+    ],
+    "a": 0,
+    "e": "Cet."
+   },
+   {
+    "id": "f0i-m4",
+    "at": "demonstratifs",
+    "sec": "demonstratifs",
+    "t": "tf",
+    "q": "„Ces” se folosește la plural.",
+    "a": true,
+    "e": "Ces."
+   },
+   {
+    "id": "f0i-1",
+    "at": "final",
+    "sec": "possessifs",
+    "t": "mcq",
+    "q": "„Tu me présentes ___ amie ?”",
+    "o": [
+     "ton",
+     "ta",
+     "tes",
+     "te"
+    ],
+    "a": 0,
+    "e": "Ton amie."
+   },
+   {
+    "id": "f0i-2",
+    "at": "final",
+    "sec": "possessifs",
+    "t": "mcq",
+    "q": "„Ils invitent ___ copains.” (al lor)",
+    "o": [
+     "leurs",
+     "leur",
+     "ses",
+     "leurs copains"
+    ],
+    "a": 0,
+    "e": "Leurs."
+   },
+   {
+    "id": "f0i-3",
+    "at": "final",
+    "sec": "possessifs",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "mon",
+      "al meu (m.)"
+     ],
+     [
+      "ma",
+      "a mea (f.)"
+     ],
+     [
+      "mes",
+      "ai mei / ale mele"
+     ],
+     [
+      "notre",
+      "al nostru / a noastră"
+     ]
+    ],
+    "e": "Posesive."
+   },
+   {
+    "id": "f0i-4",
+    "at": "final",
+    "sec": "possessifs",
+    "t": "tf",
+    "q": "Se spune „ma amie”.",
+    "a": false,
+    "e": "Mon amie."
+   },
+   {
+    "id": "f0i-5",
+    "at": "final",
+    "sec": "demonstratifs",
+    "t": "mcq",
+    "q": "„___ maison” (această)",
+    "o": [
+     "Cette",
+     "Ce",
+     "Cet",
+     "Ces"
+    ],
+    "a": 0,
+    "e": "Cette."
+   },
+   {
+    "id": "f0i-6",
+    "at": "final",
+    "sec": "demonstratifs",
+    "t": "mcq",
+    "q": "„___ collège” (acest)",
+    "o": [
+     "Ce",
+     "Cet",
+     "Cette",
+     "Ces"
+    ],
+    "a": 0,
+    "e": "Ce."
+   },
+   {
+    "id": "f0i-7",
+    "at": "final",
+    "sec": "demonstratifs",
+    "t": "mcq",
+    "q": "„___ voisins” (acești)",
+    "o": [
+     "Ces",
+     "Ce",
+     "Cet",
+     "Cette"
+    ],
+    "a": 0,
+    "e": "Ces."
+   },
+   {
+    "id": "f0i-8",
+    "at": "final",
+    "sec": "demonstratifs",
+    "t": "tf",
+    "q": "„Cet” se folosește înaintea unei vocale (la masculin).",
+    "a": true,
+    "e": "Cet."
+   }
+  ],
+  "unit": "franceza-7-u9"
+ },
+ "present-verbes": {
+  "title": "Je révise : le présent des verbes (trois groupes)",
+  "subject": "Limba franceză",
+  "url": "franceza-7/present-verbes.html",
+  "q": [
+   {
+    "id": "f0j-m1",
+    "at": "groupes",
+    "sec": "groupes",
+    "t": "mcq",
+    "q": "„Tu ___ la radio.” (écouter)",
+    "o": [
+     "écoutes",
+     "écoute",
+     "écoutons",
+     "écoutez"
+    ],
+    "a": 0,
+    "e": "Écoutes."
+   },
+   {
+    "id": "f0j-m2",
+    "at": "groupes",
+    "sec": "groupes",
+    "t": "mcq",
+    "q": "„Je ___ un croissant.” (choisir)",
+    "o": [
+     "choisis",
+     "choisi",
+     "choisit",
+     "choisissons"
+    ],
+    "a": 0,
+    "e": "Choisis."
+   },
+   {
+    "id": "f0j-m3",
+    "at": "irreguliers",
+    "sec": "irreguliers",
+    "t": "mcq",
+    "q": "„Nous ___ à la mer.” (aller)",
+    "o": [
+     "allons",
+     "allez",
+     "vont",
+     "vais"
+    ],
+    "a": 0,
+    "e": "Allons."
+   },
+   {
+    "id": "f0j-m4",
+    "at": "irreguliers",
+    "sec": "irreguliers",
+    "t": "tf",
+    "q": "„Vous faites” e forma corectă.",
+    "a": true,
+    "e": "Faites."
+   },
+   {
+    "id": "f0j-1",
+    "at": "final",
+    "sec": "groupes",
+    "t": "mcq",
+    "q": "„Nous ___ du pain.” (manger)",
+    "o": [
+     "mangeons",
+     "mangons",
+     "mangez",
+     "mangent"
+    ],
+    "a": 0,
+    "e": "Mangeons."
+   },
+   {
+    "id": "f0j-2",
+    "at": "final",
+    "sec": "groupes",
+    "t": "mcq",
+    "q": "„Elle ___ quand elle parle.” (rougir)",
+    "o": [
+     "rougit",
+     "rougis",
+     "rougissons",
+     "rougissent"
+    ],
+    "a": 0,
+    "e": "Rougit."
+   },
+   {
+    "id": "f0j-3",
+    "at": "final",
+    "sec": "groupes",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "je",
+      "écoute"
+     ],
+     [
+      "tu",
+      "écoutes"
+     ],
+     [
+      "nous",
+      "écoutons"
+     ],
+     [
+      "ils",
+      "écoutent"
+     ]
+    ],
+    "e": "Grupa I."
+   },
+   {
+    "id": "f0j-4",
+    "at": "final",
+    "sec": "groupes",
+    "t": "tf",
+    "q": "„Ils applaudissent” e grupa a II-a.",
+    "a": true,
+    "e": "Applaudir."
+   },
+   {
+    "id": "f0j-5",
+    "at": "final",
+    "sec": "irreguliers",
+    "t": "mcq",
+    "q": "„Elles ___ treize ans.” (avoir)",
+    "o": [
+     "ont",
+     "a",
+     "avons",
+     "as"
+    ],
+    "a": 0,
+    "e": "Ont."
+   },
+   {
+    "id": "f0j-6",
+    "at": "final",
+    "sec": "irreguliers",
+    "t": "mcq",
+    "q": "„Il ___ très beau.” (faire)",
+    "o": [
+     "fait",
+     "fais",
+     "font",
+     "faites"
+    ],
+    "a": 0,
+    "e": "Fait."
+   },
+   {
+    "id": "f0j-7",
+    "at": "final",
+    "sec": "irreguliers",
+    "t": "mcq",
+    "q": "„Ils ___ italiens.” (être)",
+    "o": [
+     "sont",
+     "est",
+     "êtes",
+     "sommes"
+    ],
+    "a": 0,
+    "e": "Sont."
+   },
+   {
+    "id": "f0j-8",
+    "at": "final",
+    "sec": "irreguliers",
+    "t": "tf",
+    "q": "„Ils vas” e corect.",
+    "a": false,
+    "e": "Ils vont."
+   }
+  ],
+  "unit": "franceza-7-u9"
+ },
+ "presenter-famille": {
+  "title": "Présenter sa famille",
+  "subject": "Limba franceză",
+  "url": "franceza-7/presenter-famille.html",
+  "q": [
+   {
+    "id": "f0b-m1",
+    "at": "membres",
+    "sec": "membres",
+    "t": "mcq",
+    "q": "„La tante” este:",
+    "o": [
+     "mătușa",
+     "sora",
+     "bunica",
+     "verișoara"
+    ],
+    "a": 0,
+    "e": "Tante."
+   },
+   {
+    "id": "f0b-m2",
+    "at": "membres",
+    "sec": "membres",
+    "t": "mcq",
+    "q": "„Le cousin” este:",
+    "o": [
+     "vărul",
+     "unchiul",
+     "fratele",
+     "bunicul"
+    ],
+    "a": 0,
+    "e": "Cousin."
+   },
+   {
+    "id": "f0b-m3",
+    "at": "portraits",
+    "sec": "portraits",
+    "t": "mcq",
+    "q": "Cum spui „Ea e medic”?",
+    "o": [
+     "Elle est médecin.",
+     "Elle est un médecin.",
+     "Elle a médecin.",
+     "Elle fait médecin."
+    ],
+    "a": 0,
+    "e": "Fără articol."
+   },
+   {
+    "id": "f0b-m4",
+    "at": "portraits",
+    "sec": "portraits",
+    "t": "tf",
+    "q": "„Sportif” la feminin e „sportive”.",
+    "a": true,
+    "e": "Sportive."
+   },
+   {
+    "id": "f0b-1",
+    "at": "final",
+    "sec": "membres",
+    "t": "mcq",
+    "q": "„Le grand-père” este:",
+    "o": [
+     "bunicul",
+     "tatăl",
+     "unchiul",
+     "nepotul"
+    ],
+    "a": 0,
+    "e": "Grand-père."
+   },
+   {
+    "id": "f0b-2",
+    "at": "final",
+    "sec": "membres",
+    "t": "mcq",
+    "q": "„La nièce” este:",
+    "o": [
+     "nepoata de unchi",
+     "verișoara",
+     "sora",
+     "mătușa"
+    ],
+    "a": 0,
+    "e": "Nièce."
+   },
+   {
+    "id": "f0b-3",
+    "at": "final",
+    "sec": "membres",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "le père",
+      "tatăl"
+     ],
+     [
+      "la sœur",
+      "sora"
+     ],
+     [
+      "l'oncle",
+      "unchiul"
+     ],
+     [
+      "la cousine",
+      "verișoara"
+     ]
+    ],
+    "e": "Rude."
+   },
+   {
+    "id": "f0b-4",
+    "at": "final",
+    "sec": "membres",
+    "t": "tf",
+    "q": "„Ma père” e corect.",
+    "a": false,
+    "e": "Mon père."
+   },
+   {
+    "id": "f0b-5",
+    "at": "final",
+    "sec": "portraits",
+    "t": "mcq",
+    "q": "„Il est ingénieur” înseamnă:",
+    "o": [
+     "Este inginer.",
+     "Are un inginer.",
+     "Vrea inginer.",
+     "Face un inginer."
+    ],
+    "a": 0,
+    "e": "Ingénieur."
+   },
+   {
+    "id": "f0b-6",
+    "at": "final",
+    "sec": "portraits",
+    "t": "mcq",
+    "q": "„Organisé” înseamnă:",
+    "o": [
+     "organizat",
+     "obosit",
+     "trist",
+     "zgomotos"
+    ],
+    "a": 0,
+    "e": "Organisé."
+   },
+   {
+    "id": "f0b-7",
+    "at": "final",
+    "sec": "portraits",
+    "t": "tf",
+    "q": "„Les grands-parents” sunt bunicii.",
+    "a": true,
+    "e": "Grands-parents."
+   },
+   {
+    "id": "f0b-8",
+    "at": "final",
+    "sec": "portraits",
+    "t": "mcq",
+    "q": "Femininul lui „infirmier”:",
+    "o": [
+     "infirmière",
+     "infirmiere",
+     "infirmiér",
+     "infirmièra"
+    ],
+    "a": 0,
+    "e": "Infirmière."
+   }
+  ],
+  "unit": "franceza-7-u9"
  },
  "projet-carnet": {
   "title": "Projet de classe : un carnet de voyage",
@@ -67647,6 +73744,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u2"
+ },
+ "se-presenter": {
+  "title": "Se présenter, parler de soi",
+  "subject": "Limba franceză",
+  "url": "franceza-7/se-presenter.html",
+  "q": [
+   {
+    "id": "f0a-m1",
+    "at": "identite",
+    "sec": "identite",
+    "t": "mcq",
+    "q": "Cum spui „Mă numesc Noé”?",
+    "o": [
+     "Je m'appelle Noé.",
+     "Je suis Noé ans.",
+     "J'ai Noé.",
+     "Je fais Noé."
+    ],
+    "a": 0,
+    "e": "Je m'appelle."
+   },
+   {
+    "id": "f0a-m2",
+    "at": "identite",
+    "sec": "identite",
+    "t": "mcq",
+    "q": "„J'ai 13 ans” înseamnă:",
+    "o": [
+     "Am 13 ani.",
+     "Sunt la 13 ani.",
+     "Fac 13 ani.",
+     "Am 13 frați."
+    ],
+    "a": 0,
+    "e": "Avoir."
+   },
+   {
+    "id": "f0a-m3",
+    "at": "loisirs",
+    "sec": "loisirs",
+    "t": "mcq",
+    "q": "„Je collectionne les timbres” înseamnă:",
+    "o": [
+     "colecționez timbre",
+     "vând timbre",
+     "scriu scrisori",
+     "cumpăr plicuri"
+    ],
+    "a": 0,
+    "e": "Collectionner."
+   },
+   {
+    "id": "f0a-m4",
+    "at": "loisirs",
+    "sec": "loisirs",
+    "t": "tf",
+    "q": "Pe un formular se cere „adresse électronique”.",
+    "a": true,
+    "e": "E-mail."
+   },
+   {
+    "id": "f0a-1",
+    "at": "final",
+    "sec": "identite",
+    "t": "mcq",
+    "q": "Cum spui „Sunt român”?",
+    "o": [
+     "Je suis roumain.",
+     "J'ai roumain.",
+     "Je fais roumain.",
+     "Je vais roumain."
+    ],
+    "a": 0,
+    "e": "Je suis."
+   },
+   {
+    "id": "f0a-2",
+    "at": "final",
+    "sec": "identite",
+    "t": "mcq",
+    "q": "„Né(e)” înseamnă:",
+    "o": [
+     "născut(ă)",
+     "mort",
+     "crescut",
+     "plecat"
+    ],
+    "a": 0,
+    "e": "Né."
+   },
+   {
+    "id": "f0a-3",
+    "at": "final",
+    "sec": "identite",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "le prénom",
+      "prenumele"
+     ],
+     [
+      "la nationalité",
+      "naționalitatea"
+     ],
+     [
+      "la ville",
+      "orașul"
+     ],
+     [
+      "les langues",
+      "limbile"
+     ]
+    ],
+    "e": "Rubrici."
+   },
+   {
+    "id": "f0a-4",
+    "at": "final",
+    "sec": "identite",
+    "t": "tf",
+    "q": "„Je parle français” înseamnă „vorbesc franceza”.",
+    "a": true,
+    "e": "Parler."
+   },
+   {
+    "id": "f0a-5",
+    "at": "final",
+    "sec": "loisirs",
+    "t": "mcq",
+    "q": "„Je n'aime pas le ski” înseamnă:",
+    "o": [
+     "nu-mi place schiul",
+     "îmi place schiul",
+     "schiez zilnic",
+     "nu am schiuri"
+    ],
+    "a": 0,
+    "e": "Négation."
+   },
+   {
+    "id": "f0a-6",
+    "at": "final",
+    "sec": "loisirs",
+    "t": "mcq",
+    "q": "Care rubrică NU e la formular?",
+    "o": [
+     "culoarea ochilor",
+     "nom",
+     "âge",
+     "loisirs préférés"
+    ],
+    "a": 0,
+    "e": "Nu se cere."
+   },
+   {
+    "id": "f0a-7",
+    "at": "final",
+    "sec": "loisirs",
+    "t": "tf",
+    "q": "La exercițiu scrii date personale adevărate.",
+    "a": false,
+    "e": "Inventezi."
+   },
+   {
+    "id": "f0a-8",
+    "at": "final",
+    "sec": "loisirs",
+    "t": "mcq",
+    "q": "„Le dimanche matin” înseamnă:",
+    "o": [
+     "duminica dimineața",
+     "sâmbătă seara",
+     "luni la prânz",
+     "în fiecare zi"
+    ],
+    "a": 0,
+    "e": "Dimanche matin."
+   }
+  ],
+  "unit": "franceza-7-u9"
  },
  "sorienter": {
   "title": "S'orienter dans l'espace",

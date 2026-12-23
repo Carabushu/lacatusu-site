@@ -1,0 +1,21 @@
+<div class="lab" id="lab-get-it-right-u3">
+<h3>Laborator: Experiență sau moment precis</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: vezi propoziția corectă și de ce.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../engleza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-get-it-right-u3');
+const W = [["I have met a lot of famous actors.", "Am cunoscut mulți actori celebri.", "fără moment precis: present perfect"], ["Last year I met a famous actor.", "Anul trecut am cunoscut un actor celebru.", "moment precis: past simple"], ["She has visited Rome three times.", "A vizitat Roma de trei ori.", "experiență până acum"], ["We went to Paris in 2019.", "Am fost la Paris în 2019.", "an precis: past simple"]];
+const Q0 = [{"q": "„I ___ many countries in my life.”", "o": ["have visited", "visited", "was visiting", "visit"], "a": 0, "e": "Fără moment precis.", "spune": "„I have visited many countries in my life.”"}, {"q": "„I ___ Rome two years ago.”", "o": ["visited", "have visited", "visit", "was visit"], "a": 0, "e": "Ago.", "spune": "„I visited Rome two years ago.”"}, {"q": "„He ___ to Australia last year.”", "o": ["went", "has been", "has gone", "goes"], "a": 0, "e": "Last year.", "spune": "„He went to Australia last year.”"}, {"q": "„___ you ever eaten sushi?”", "o": ["Have", "Did", "Do", "Are"], "a": 0, "e": "Ever.", "spune": "„Have you ever eaten sushi?”"}, {"q": "„They ___ in London in 2015.”", "o": ["lived", "have lived", "live", "were live"], "a": 0, "e": "2015.", "spune": "„They lived in London in 2015.”"}, {"q": "„I ___ her yesterday.”", "o": ["saw", "have seen", "see", "am seeing"], "a": 0, "e": "Yesterday.", "spune": "„I saw her yesterday.”"}];
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
+  EN.spune(w[0]); out.innerHTML = `<i>${EN.esc(w[0])}</i> = <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
+const Q = Q0.map(q => { const o = EN.amesteca(q.o.map((t, i) => [t, i === q.a])); return {q: q.q, o: o.map(x => x[0]), a: o.findIndex(x => x[1]), e: q.e, spune: q.spune}; });
+EN.moduri(lab, {joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: Math.min(10, Q.length)})});
+}
+</script>

@@ -1,0 +1,91 @@
+slug: get-it-right-u4
+titlu: "Get it right: present perfect cu for / since"
+eticheta: "Limba engleză · Unitatea 4 · Get it right"
+intrebare: "Ce greșeală fac des elevii la present perfect cu for / since?"
+intro: "**Get it right!**: cu *for* și *since* folosim **present perfect**, nu present simple: *I have known her for three months*, nu *I know her for three months*. Atinge propozițiile corecte ca să le auzi."
+durata: cam 20 de minute
+descriere: "Greșeli frecvente cu present perfect, for și since în engleză, clasa a VII-a: how long, for sau since, present perfect în loc de present simple, exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă și o cruce"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M90 210l45 45 80-110" fill="none" stroke="#2a7d3a" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 150l60 60M310 150l-60 60" stroke="#b4230a" stroke-width="22" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care e corectă?"
+  variante: "a) I know her for three months. · b) I have known her for three months."
+  raspuns: |
+    **b)** Cu *for* + durată folosim present perfect.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***I have known her for three months.*** = **for** + o **durată** (*three months*): present perfect.
+    ***She has played the guitar since 2020.*** = **since** + **momentul de start** (*2020*).
+    ***How long have you lived here?*** = întrebarea cu **How long** cere present perfect.
+    ***They have been friends since they were ten.*** = *since* poate fi urmat de o propoziție la past simple.
+    :::
+
+    Acțiunea a început în trecut și **ține și acum**, de aceea nu folosim present simple (*I know her for three months*).
+
+    [[lab for-since-gir]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    Completează: *I ___ (know) Ana for three months.*
+    - *For three months* e o **durată** care ajunge până acum.
+    - Folosim **present perfect**: *have + participiu*.
+    - Participiul lui *know* este *known*.
+    - Răspuns: ***have known***.
+    :::
+
+    :::randul Rândul tău: completează
+    Completează: *She ___ (learn) English since 2022.*
+    raspuns: has learned / has learnt
+    indiciu: Subiectul *she* cere *has*; participiul lui *learn* se scrie în două feluri.
+    rezolvare: ***has learned*** sau ***has learnt***: present perfect cu *since*.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test alegi între *for* (durată: *two years, an hour*) și *since* (moment: *2020, Monday, I was six*) și folosești **present perfect**.
+    ---
+    Cu verbele de stare (*know, be, have*) present perfect simplu se potrivește de obicei; cu acțiuni care continuă poți întâlni și present perfect continuous (U6).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**for** + durată: *for three months*."
+- "**since** + moment: *since 2020*."
+- "Cu ele folosim **present perfect**, nu present simple."
+- "*How long have you …?* cere present perfect."
+greseli:
+- ["I know her for three months.", "I **have known** her for three months."]
+- ["She plays the guitar since 2020.", "She **has played** the guitar since 2020."]
+glosar:
+- ["for", "de (o durată): for two years"]
+- ["since", "din, de când (un moment): since 2020"]
+- ["how long", "de cât timp"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 4 (rubrica Get it right). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
+intrebari:
+- {"id": "eq4-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "„I ___ Ana for two years.”", "o": ["have known", "know", "am knowing", "knew"], "a": 0, "e": "For + present perfect."}
+- {"id": "eq4-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "„She ___ here since March.”", "o": ["has lived", "lives", "is living", "lived"], "a": 0, "e": "Since + present perfect."}
+- {"id": "eq4-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„I have waited ___ an hour.”", "o": ["for", "since", "ago", "from"], "a": 0, "e": "Durată: for."}
+- {"id": "eq4-m4", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„She has worked here ___ 2019.”", "o": ["since", "for", "ago", "in"], "a": 0, "e": "Moment: since."}
+- {"id": "eq4-m5", "at": "test", "sec": "test", "t": "tf", "q": "„I know her for three months.” e corectă.", "a": false, "e": "I have known her."}
+- {"id": "eq4-m6", "at": "test", "sec": "test", "t": "mcq", "q": "„How long ___ you lived here?”", "o": ["have", "did", "are", "do"], "a": 0, "e": "Present perfect."}
+- {"id": "eq4-1", "at": "final", "sec": "regula", "t": "mcq", "q": "„We ___ friends since we were ten.”", "o": ["have been", "are", "were", "be"], "a": 0, "e": "Present perfect."}
+- {"id": "eq4-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește.", "pairs": [["three months", "for"], ["2020", "since"], ["an hour", "for"], ["Monday", "since"]], "e": "For sau since."}
+- {"id": "eq4-3", "at": "final", "sec": "regula", "t": "tf", "q": "Since se folosește cu o durată.", "a": false, "e": "Cu un moment de start."}
+- {"id": "eq4-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„He ___ the guitar for two years.”", "o": ["has played", "plays", "is playing", "played"], "a": 0, "e": "Present perfect."}
+- {"id": "eq4-5", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„How long ___ she ___ English?”", "o": ["has / learned", "does / learn", "is / learning", "did / learn"], "a": 0, "e": "Has learned."}
+- {"id": "eq4-6", "at": "final", "sec": "test", "t": "mcq", "q": "Care e corectă?", "o": ["I have lived here since 2020.", "I live here since 2020.", "I am living here since 2020.", "I lived here since 2020."], "a": 0, "e": "Present perfect."}
+- {"id": "eq4-7", "at": "final", "sec": "test", "t": "tf", "q": "For arată o durată, since un moment de start.", "a": true, "e": "Da."}
+- {"id": "eq4-8", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„They ___ married for ten years.”", "o": ["have been", "are", "were", "be"], "a": 0, "e": "Present perfect."}

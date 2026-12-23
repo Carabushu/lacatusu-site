@@ -1,0 +1,112 @@
+slug: get-it-right-u7
+titlu: 'Get it right: will / won’t și present continuous'
+eticheta: Limba engleză · Unitatea 7 · Lecția 17 din 18
+intrebare: De ce „I will go to a party on Saturday” sună ciudat când ai invitația deja?
+intro: '**Get it right!** Două greșeli se repetă: folosești **present continuous** pentru o **predicție** (*I’m sure you are doing well*) sau **will** pentru un **plan deja stabilit** (*I will go to a party on Saturday*). Vezi când se folosește fiecare. Atinge exemplele în italic ca să le auzi.'
+durata: cam 20 de minute
+descriere: 'Greșeli frecvente cu will / won’t și present continuous în engleză, clasa a VII-a: predicții și aranjamente viitoare, cu exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă verde și o cruce roșie"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M70 210l50 55 90-120" fill="none" stroke="#2a8a3e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 140l90 100M340 140l-90 100" fill="none" stroke="#c1121f" stroke-width="22" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Ai un bilet la concert pentru sâmbătă. Ce spui?
+  variante: a) I’ll go to a concert on Saturday. · b) I’m going to a concert on Saturday.
+  raspuns: |
+    **b)** Planul e stabilit (ai biletul): present continuous. *Will* e pentru predicții și decizii luate pe loc.
+sectiuni:
+- id: regula
+  titlu: Două viitoruri, două roluri
+  toc: Regula
+  md: |
+    :::cards
+    ***I’m sure you’ll do well.*** **Predicție** (părere despre viitor): **will / won’t** + verb de bază.
+    ***It won’t rain tomorrow.*** Predicție negativă: **won’t**.
+    ***I’m going to a party on Saturday.*** **Aranjament** stabilit: **present continuous**.
+    ***We’re leaving at nine.*** Plan cu oră și detalii: present continuous.
+    ***I’ll help you!*** **Decizie pe loc**: *will* e corect.
+    ***I think it’ll be hot.*** *I think* + *will* pentru o predicție.
+    :::
+
+    Regulă simplă: **nu te-ai hotărât înainte** sau **ghicești** → *will*. **Ai stabilit deja**, cu persoane, ore sau bilete → *present continuous*.
+
+    [[lab viitor]]
+
+    [[mini]]
+- id: exersare
+  titlu: Alege forma corectă
+  toc: Exersare
+  md: |
+    Întreabă-te: e o **părere** despre ce va fi, sau un **plan** deja făcut?
+
+    :::rezolvat Exemplu rezolvat: alege
+    *I don’t think ___ (I’ll see / I’m seeing) you before the holiday.*
+    - *I don’t think* arată o părere despre viitor.
+    - Nu e un aranjament cu oră sau loc.
+    - Alegem forma de predicție: ***I’ll see*** you.
+    :::
+
+    :::randul Rândul tău: completează
+    *Tomorrow at 5 o’clock ___ (I / meet) my friend Mia at the cinema. We have tickets.* (scrie forma corectă)
+    raspuns: I am meeting
+    indiciu: Avem bilete, deci planul e stabilit: present continuous.
+    rezolvare: ***I am meeting*** (sau *I’m meeting*): plan stabilit, cu bilete.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: Ce reții pentru test
+  toc: La test
+  md: |
+    La test, textul are de obicei un e-mail în care alegi între două forme. Caută **I think / I’m sure** (→ *will*) și **ore, zile, locuri** (→ present continuous).
+
+    :::test
+    Se poate cere: „Alege: *We’ll leave / We’re leaving on Saturday*.” Dacă plecarea e stabilită: **We’re leaving**.
+    ---
+    În engleza de zi cu zi, *will* se folosește și pentru promisiuni (*I’ll call you*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Will / won’t** + verb de bază = **predicție** sau decizie pe loc.'
+- '**Present continuous** = **aranjament** stabilit (oră, loc, persoane).'
+- După **I think / I’m sure** folosim **will**.
+- 'Nu folosim *are doing well* pentru o părere: spunem *will do well*.'
+- 'Nu folosim *will go* pentru un plan cu bilet: spunem *am going*.'
+greseli:
+- - I’m sure you are doing well in your test next week.
+  - I’m sure you **will do** well in your test next week.
+- - I will go to a party on Saturday. (invitația e deja primită)
+  - I **am going** to a party on Saturday.
+- - It is being hot tomorrow.
+  - It **will be** hot tomorrow.
+glosar:
+- - will / won’t
+  - predicții și decizii pe loc
+- - present continuous
+  - aranjament viitor stabilit
+- - prediction
+  - predicție, părere despre viitor
+- - arrangement
+  - aranjament, plan stabilit
+- - holiday
+  - vacanță
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, Unitatea 7, pagina „Get it right!” (rubrica din manual). Exemplele, dialogurile și exercițiile sunt scrise de noi.
+linkuri_subsol:
+- - pronunciation-u7.html
+  - 'Lecția anterioară: Pronunciation: /h/'
+- - future-bodies-recap.html
+  - 'Lecția următoare: Recapitulare: Future bodies'
+intrebari:
+- {id: e7gr-m1, at: regula, sec: regula, t: mcq, q: „I think it ___ be hot tomorrow.”, o: [will, is, am, are], a: 0, e: Părere → will.}
+- {id: e7gr-m2, at: regula, sec: regula, t: mcq, q: Pentru un plan cu bilet folosim…, o: [present continuous, will, past simple, nimic], a: 0, e: Aranjament.}
+- {id: e7gr-m3, at: regula, sec: regula, t: mcq, q: „won’t” e forma negativă de…, o: [will, be, do, can], a: 0, e: Won’t = will not.}
+- {id: e7gr-m4, at: exersare, sec: exersare, t: mcq, q: „We ___ on Saturday. The taxi is booked.”, o: [are leaving, will leave, leave, left], a: 0, e: Plan stabilit.}
+- {id: e7gr-m5, at: exersare, sec: exersare, t: mcq, q: „I’m sure you ___ do well in the test.”, o: [will, are, am, is], a: 0, e: Predicție.}
+- {id: e7gr-m6, at: test, sec: test, t: mcq, q: După „I think” alegem de obicei…, o: [will, present continuous, past simple, had], a: 0, e: I think + will.}
+- {id: e7gr-1, at: final, sec: regula, t: mcq, q: „I’m sure it ___ rain tomorrow.”, o: [won’t, isn’t, doesn’t, am not], a: 0, e: Predicție negativă.}
+- {id: e7gr-2, at: final, sec: regula, t: tf, q: Present continuous poate arăta un plan stabilit., a: true, e: Da.}
+- {id: e7gr-3, at: final, sec: exersare, t: mcq, q: 'Cu bilet pentru sâmbătă: „I ___ to a concert on Saturday.”', o: [’m going, will to go, go, went], a: 0, e: Plan stabilit.}
+- {id: e7gr-4, at: final, sec: exersare, t: mcq, q: 'Corect:', o: [I’m sure you’ll do well., I’m sure you are doing well next week., I’m sure you do well next week., I’m sure you did well next week.], a: 0, e: Predicție → will.}
+- {id: e7gr-5, at: final, sec: test, t: tf, q: „I will go to a party on Saturday” e cea mai bună variantă când invitația e deja primită., a: false, e: 'Mai bine: I’m going.'}
+- {id: e7gr-6, at: final, sec: regula, t: match, q: Potrivește propoziția cu rolul ei., pairs: [[I’m sure you’ll win., predicție], [I’m meeting Mia at five., aranjament], [I’ll carry your bag!, decizie pe loc], [It won’t be easy., predicție negativă]], e: Roluri.}
+- {id: e7gr-7, at: final, sec: test, t: mcq, q: După will / won’t verbul este…, o: [la forma de bază, cu -ing, la trecut, cu -s], a: 0, e: Will + base form.}

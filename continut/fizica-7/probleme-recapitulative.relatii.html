@@ -1,0 +1,52 @@
+<div class="lab" id="lab-relatii">
+<h3>Laborator: ce relație folosești?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: 8 situații</button></div>
+<div class="out" aria-live="polite"></div>
+<div class="tabs lista" style="flex-direction:column;align-items:stretch"></div>
+<p class="src" style="margin-bottom:0">Explorează: atinge o situație și vezi relația. Provocare: alege relația potrivită dintre patru.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-relatii'), out = lab.querySelector('.out'), box = lab.querySelector('.lista');
+const R = ['G = m · g', 'Fe = k · Δl', 'Ec = m · v² / 2', 'Ep = m · g · h', 'L = F · d', 'P = L / Δt', 'η = Lu / Lc', 'F₁ · b₁ = F₂ · b₂', 'p = F / S', 'p = ρ · g · h', 'FA = ρ · V · g', 'λ = c / ν', 'd = c · t', 'F₁ / S₁ = F₂ / S₂'];
+const S = [
+['Afli cât cântărește un sac de cartofi de 5 kg.', 0, 'Greutatea e forța cu care Pământul atrage sacul.'],
+['Afli cât s-a lungit un resort, când știi forța care îl trage și constanta lui.', 1, 'Forța elastică e proporțională cu alungirea.'],
+['Afli energia unei mașini care merge cu 20 m/s.', 2, 'Energia unui corp în mișcare e energia cinetică.'],
+['Afli energia unei cărămizi aflate pe o schelă, la 6 m înălțime.', 3, 'Energia datorată înălțimii e energia potențială gravitațională.'],
+['Afli lucrul mecanic al unui cal care trage o sanie pe 100 m.', 4, 'Lucrul mecanic = forța pe direcția deplasării înmulțită cu deplasarea.'],
+['Afli cât de repede lucrează un motor, adică puterea lui.', 5, 'Puterea e lucrul mecanic efectuat în unitatea de timp.'],
+['Afli cât din lucrul consumat ajunge la scopul mecanismului.', 6, 'Randamentul e raportul dintre lucrul util și lucrul consumat.'],
+['Afli ce forță trebuie la capătul unei rangi.', 7, 'Rangă, roabă, vinci: echilibrul momentelor.'],
+['Afli cu ce presiune apasă un schior pe zăpadă.', 8, 'Presiunea e forța împărțită la suprafața de sprijin.'],
+['Afli presiunea apei pe un scafandru, la 10 m adâncime.', 9, 'Presiunea hidrostatică depinde de densitate, g și adâncime.'],
+['Afli cu ce forță e împinsă în sus o barcă de apă.', 10, 'Forța arhimedică e greutatea fluidului dezlocuit.'],
+['Afli lungimea de undă a unei note muzicale cunoscând frecvența.', 11, 'Lungimea de undă = viteza împărțită la frecvență.'],
+['Afli cât de departe a căzut fulgerul, după tunet.', 12, 'Distanța parcursă de sunet cu viteză constantă: d = c · t.'],
+['Afli forța de pe pistonul mare al unei prese hidraulice.', 13, 'Presiunea se transmite la fel, deci F/S e aceeași la ambele pistoane.']
+];
+let mode = 'ex', Q = [], k = 0, ok = 0, sel = null;
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+function ex() {
+  box.innerHTML = S.map((s, i) => `<button data-i="${i}" aria-pressed="${sel === i}">${s[0]}</button>`).join('');
+  box.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { sel = +b.dataset.i; const s = S[sel]; ex(); out.innerHTML = `<b>${R[s[1]]}</b>. ${s[2]}`; });
+}
+function ask() {
+  if (k >= Q.length) { box.innerHTML = ''; out.innerHTML = `<span style="color:var(--good)">✔ Ai terminat: ${ok} din ${Q.length} din prima încercare.</span> <button data-again>Încă o dată</button>`; out.querySelector('[data-again]').onclick = start; return; }
+  const s = S[Q[k]], opts = sh([s[1], ...sh(R.map((r, i) => i).filter(i => i !== s[1])).slice(0, 3)]);
+  out.innerHTML = `<b>${k + 1}/${Q.length}.</b> ${s[0]}`;
+  let first = true;
+  box.innerHTML = opts.map(i => `<button data-o="${i}">${R[i]}</button>`).join('');
+  box.querySelectorAll('[data-o]').forEach(b => b.onclick = () => {
+    if (+b.dataset.o === s[1]) { if (first) ok++; out.innerHTML = `<span style="color:var(--good)">✔ ${R[s[1]]}. ${s[2]}</span> <button data-next>Următoarea</button>`; box.querySelectorAll('[data-o]').forEach(x => x.disabled = true); out.querySelector('[data-next]').onclick = () => { k++; ask(); }; }
+    else { first = false; b.disabled = true; b.style.opacity = '.45'; out.innerHTML = `<span style="color:var(--bad)">✘ Nu e ${R[+b.dataset.o]}. Mai încearcă.</span> <i>${s[0]}</i>`; }
+  });
+}
+function start() { Q = sh(S.map((s, i) => i)).slice(0, 8); k = 0; ok = 0; ask(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; if (mode === 'joc') start(); else { sel = null; out.textContent = 'Atinge o situație ca să vezi relația.'; ex(); }
+}));
+out.textContent = 'Atinge o situație ca să vezi relația.'; ex();
+}
+</script>
