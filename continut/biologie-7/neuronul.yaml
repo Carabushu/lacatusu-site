@@ -20,9 +20,9 @@ hero_svg: |
   <text x="230" y="240" fill="#fff" font-size="17" font-family="Georgia,serif">mielină</text>
   </svg>
 desen_note:
-  "dendrite": "Prelungiri ramificate care duc semnalul spre corpul celular (transmitere centripetă)."
+  "dendrite": "Prelungiri ramificate, scurte, care pornesc din corpul celular."
   "corp celular": "Are nucleu și mitocondrii; corpii neuronilor formează substanța cenușie și ganglionii nervoși."
-  "axon": "Prelungirea unică, lungă, care duce semnalul dinspre corpul celular (transmitere centrifugă)."
+  "axon": "Prelungirea unică și lungă a neuronului."
   "mielină": "Teaca albă din jurul axonului: hrănește, protejează și izolează; permite conducerea de zece ori mai rapidă."
 ghiceste:
   intrebare: "Un neuron are un corp celular, mai multe dendrite și un axon. În ce sens călătorește impulsul nervos?"

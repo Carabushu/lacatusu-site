@@ -11,13 +11,13 @@ hero_svg: |
   <rect x="30" y="222" width="340" height="14" rx="5" fill="#fff"/>
   <g fill="#fff"><circle cx="50" cy="160" r="15"/><path d="M36 222 V186 a14 14 0 0 1 28 0 V222Z"/><circle cx="294" cy="140" r="19"/><path d="M275 222 V172 a19 19 0 0 1 38 0 V222Z"/></g>
   <g stroke="#fff" stroke-width="3"><path d="M50 322 H194 M206 322 H294" stroke-dasharray="7 6"/><path d="M50 312 V332 M200 312 V332 M294 312 V332"/></g>
-  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="50" y="125" font-size="20">25 kg</text><text x="294" y="105" font-size="20">40 kg</text><text x="125" y="352" font-size="18">2 m</text><text x="247" y="352" font-size="18">1,25 m</text><text x="200" y="390" font-size="24">Fa · bF = R · bR</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="50" y="125" font-size="20">25 kg</text><text x="294" y="105" font-size="20">40 kg</text><text x="125" y="352" font-size="18">2 m</text><text x="247" y="352" font-size="18">? m</text><text x="200" y="390" font-size="24">Fa · bF = R · bR</text></g>
   </svg>
 desen_note:
   "25 kg": "Copilul mai ușor stă departe de sprijin."
   "40 kg": "Adultul mai greu stă aproape de sprijin."
   "2 m": "Brațul copilului: 25 · 2 = 50."
-  "1,25 m": "Brațul adultului: 40 · 1,25 = 50. Momentele sunt egale, deci balansoarul stă orizontal."
+  "? m": "Brațul adultului: îl afli cu legea pârghiilor, din condiția ca balansoarul să stea orizontal."
   "Fa · bF = R · bR": "Legea pârghiilor, valabilă pentru orice gen de pârghie."
 ghiceste:
   intrebare: "Ana (25 kg) stă la capătul unui balansoar lung de 4 m, adică la 2 m de mijloc. Unde trebuie să stea Vlad (40 kg) ca balansoarul să rămână orizontal?"

@@ -2,7 +2,7 @@ slug: maduva-spinarii
 titlu: "Măduva spinării. Nervii"
 eticheta: "Biologie · Unitatea 2 · Lecția 2 din 5"
 intrebare: "De ce îți tragi mâna de pe o plită fierbinte înainte să apuci să gândești?"
-intro: "Pentru că ordinul pleacă din **măduva spinării**, nu din creier. Afli cum e făcută măduva, ce sunt **nervii** și cum funcționează un **reflex**, de la stimul până la răspuns."
+intro: "Pentru că ordinul nu mai așteaptă să ajungă la creier. Afli cum e făcut organul nervos din coloana ta, ce sunt **nervii** și cum se leagă un stimul de un răspuns."
 durata: cam 25 de minute
 descriere: "Măduva spinării și nervii pentru clasa a VII-a: substanță cenușie și albă, nervi senzitivi, motori și micști, nervul spinal, arcul reflex, reflexe monosinaptice și polisinaptice."
 hero_svg: |
@@ -16,14 +16,14 @@ hero_svg: |
   <text x="30" y="380" fill="#fff" font-size="17" font-family="Georgia,serif">coloana vertebrală</text>
   </svg>
 desen_note:
-  "măduva spinării": "Organ nervos în canalul vertebral, de formă cilindrică; face funcția reflexă (substanța cenușie) și de conducere (substanța albă)."
+  "măduva spinării": "Organ nervos în canalul vertebral, de formă cilindrică; are substanță cenușie (centri nervoși) și substanță albă (căi de conducere)."
   "nerv spinal": "Nerv mixt, format din unirea rădăcinii posterioare (senzitivă) cu cea anterioară (motorie). De la măduvă pornesc 31 de perechi."
   "coloana vertebrală": "Oasele vertebre își suprapun orificiile și formează canalul vertebral, în care stă măduva spinării."
 ghiceste:
-  intrebare: "Atingi o plită fierbinte și mâna se retrage instant. Cine a dat comanda de retragere?"
-  variante: "a) cortexul cerebral, după ce ai gândit · b) măduva spinării, printr-un reflex · c) inima"
+  intrebare: "Atingi o plită fierbinte și mâna se retrage instant. Ce fel de răspuns este acesta?"
+  variante: "a) un răspuns voluntar, hotărât după ce ai gândit · b) un reflex, adică un răspuns rapid, fără decizia creierului · c) un răspuns hormonal, ca la adrenalină"
   raspuns: |
-    **b)** Reflexul de **retragere** se închide în **măduva spinării**: mâna se mișcă cu câteva milisecunde înainte ca semnalul să ajungă la creier. Creierul află abia după aceea.
+    **b)** Retragerea mâinii este un **act reflex**, care se închide în **măduva spinării**: mâna se mișcă cu câteva milisecunde înainte ca semnalul să ajungă la creier. Creierul află abia după aceea.
 sectiuni:
 - id: maduva
   titlu: "Alcătuirea măduvei spinării"

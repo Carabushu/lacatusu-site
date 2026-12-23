@@ -2,7 +2,7 @@ slug: fenomenele
 titlu: "Fenomene fizice și fenomene chimice"
 eticheta: "Chimie · Unitatea 1 · Lecția 4 din 6"
 intrebare: "Ce se schimbă când gheața se topește și ce, când lemnul arde?"
-intro: "Substanțele se transformă mereu. Afli când transformarea e un **fenomen fizic** (compoziția rămâne la fel) și când e un **fenomen chimic**, adică o **reacție** din care ies substanțe noi."
+intro: "Substanțele se transformă mereu. Afli când transformarea e un **fenomen fizic** (compoziția rămâne la fel) și când e un **fenomen chimic**, adică o **reacție**."
 durata: cam 25 de minute
 descriere: "Fenomene fizice și fenomene chimice, chimie clasa a VII-a: topire, ardere, ruginire, fotosinteză, reacții chimice, exemple și joc de sortare."
 hero_svg: |
@@ -16,7 +16,7 @@ hero_svg: |
   </svg>
 desen_note:
   "fenomen fizic": "Transformare care lasă compoziția substanței nemodificată, ca topirea gheții."
-  "fenomen chimic": "Transformare care modifică compoziția substanțelor și din care se obțin substanțe cu proprietăți noi; se mai numește reacție chimică."
+  "fenomen chimic": "Transformare numită și reacție chimică."
 ghiceste:
   intrebare: "Laptele se înăcrește și elimină bule de gaz. Ce fel de transformare e?"
   variante: "a) Fizică, ca topirea gheții · b) Chimică, se formează substanțe noi · c) Nici una"

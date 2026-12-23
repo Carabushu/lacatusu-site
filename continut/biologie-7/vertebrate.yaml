@@ -2,7 +2,7 @@ slug: vertebrate
 titlu: "Particularități ale sensibilității la vertebrate"
 eticheta: "Biologie · Unitatea 3 · Organele de simț"
 intrebare: "Cum „vede” un liliac în întuneric și cum simte un pește apa din jur?"
-intro: "Simțurile omului nu sunt singura variantă. Peștii au o linie care simte curenții, liliecii „văd” cu ecoul, iar ochiul balenei seamănă cu al peștelui. Afli ce are fiecare grupă de vertebrate și de ce."
+intro: "Simțurile omului nu sunt singura variantă. Peștii au o linie care simte curenții, liliecii se orientează noaptea într-un mod special, iar ochiul balenei seamănă cu al peștelui. Afli ce are fiecare grupă de vertebrate și de ce."
 durata: cam 20 de minute
 descriere: "Particularități ale sensibilității la vertebrate, pentru clasa a VII-a: linia laterală la pești, ochii și urechea la amfibieni, reptile, păsări și mamifere, membrana nictitantă și ecolocația, cu laborator interactiv."
 hero_svg: |
@@ -16,10 +16,10 @@ hero_svg: |
   <path d="M300 180 q-14 20 0 40"/><path d="M276 172 q-20 28 0 56"/>
   </g>
   <g fill="#fff"><ellipse cx="340" cy="200" rx="12" ry="6"/><path d="M334 196 l-8 -12 l10 8Z M346 196 l8 -12 l-10 8Z"/></g>
-  <text x="200" y="320" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">strigăt → ecou = ecolocație</text>
+  <text x="200" y="320" fill="#fff" font-size="18" font-family="Georgia,serif" text-anchor="middle">cum se orientează liliacul noaptea?</text>
   </svg>
 desen_note:
-  "strigăt → ecou = ecolocație": "Ecolocația e orientarea prin emiterea de sunete înalte și ascultarea ecoului."
+  "cum se orientează liliacul noaptea?": "Liliacul zboară în întuneric fără să se lovească de obstacole; afli mai jos cum."
 ghiceste:
   intrebare: "Un delfin vânează noaptea, în apă tulbure, unde nu vede aproape nimic. Totuși prinde peștii fără greș. Cum?"
   variante: "a) după miros, pentru că delfinii au mirosul foarte dezvoltat · b) emite sunete înalte și ascultă ecoul care se întoarce de la pești · c) are ochi telescopici, ca peștii abisali"

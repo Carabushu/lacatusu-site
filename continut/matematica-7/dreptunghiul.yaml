@@ -2,19 +2,19 @@ slug: dreptunghiul
 titlu: "Dreptunghiul. Proprietăți"
 eticheta: "Matematică · Unitatea 4 · Lecția 4 din 8"
 intrebare: "Cum verifică un tâmplar că o ramă are colțurile drepte, fără echer?"
-intro: "Afli ce este **dreptunghiul**, de ce are **toate unghiurile drepte** și **diagonalele egale**, cum demonstrezi că un patrulater este dreptunghi și unde îți folosesc aceste proprietăți la probleme."
+intro: "Afli ce este **dreptunghiul**, de ce are **toate unghiurile drepte**, ce proprietăți au **diagonalele** lui, cum demonstrezi că un patrulater este dreptunghi și unde îți folosesc aceste proprietăți la probleme."
 durata: cam 30 de minute
 descriere: "Dreptunghiul pentru clasa a VII-a: definiție (paralelogram cu un unghi drept), toate unghiurile drepte, diagonalele congruente, reciprocele, axele și centrul de simetrie, construcția, probleme rezolvate cu unghiuri de 30° și bisectoare."
 hero_svg: |
-  <svg viewBox="0 0 400 400" role="img" aria-label="O ramă dreptunghiulară cu cele două diagonale egale măsurate cu o ruletă">
+  <svg viewBox="0 0 400 400" role="img" aria-label="O ramă dreptunghiulară cu cele două diagonale desenate">
   <rect x="50" y="90" width="300" height="190" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="12"/>
   <path d="M50 280 L350 90" stroke="#ffd166" stroke-width="5" stroke-dasharray="12 8"/>
   <path d="M50 90 L350 280" stroke="#ffd166" stroke-width="5" stroke-dasharray="12 8"/>
   <g fill="none" stroke="#fff" stroke-width="3"><path d="M50 255 h25 v25"/><path d="M350 255 h-25 v25"/></g>
-  <text x="200" y="350" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="30" text-anchor="middle">AC = BD</text>
+  <text x="200" y="350" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="30" text-anchor="middle">AC și BD</text>
   </svg>
 desen_note:
-  "AC = BD": "Diagonalele dreptunghiului sunt congruente și se înjumătățesc: OA = OB = OC = OD."
+  "AC și BD": "Diagonalele ramei. Mai jos afli ce spun ele despre colțurile ei."
 ghiceste:
   intrebare: "Un tâmplar a făcut o ramă cu laturile opuse egale. Ce măsoară ca să fie sigur că rama are colțuri drepte?"
   variante: "a) Doar cele patru laturi, încă o dată · b) Cele două diagonale · c) Greutatea ramei"
