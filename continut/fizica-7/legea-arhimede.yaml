@@ -23,6 +23,7 @@ ghiceste:
   variante: "a) Tot 10 N · b) Mai puțin de 10 N · c) Mai mult de 10 N"
   raspuns: |
     **b)** Apa împinge bila în sus cu o forță numită **forță arhimedică**, așa că dinamometrul trebuie să țină mai puțin. Greutatea bilei nu s-a schimbat (Pământul o atrage la fel), dar bila pare mai ușoară: dinamometrul arată **greutatea aparentă**, Ga = G − FA.
+laborator_start: "dinamometru"
 sectiuni:
 - id: forta
   titlu: "Lichidul împinge în sus"
@@ -165,7 +166,7 @@ sectiuni:
 
     Ideea: **argintul e mai puțin dens decât aurul** (cam 10 500 kg/m³ față de 19 300 kg/m³). O coroană cu argint, la aceeași masă, are un **volum mai mare** decât un lingou de aur pur, deci dezlocuiește **mai multă apă** și primește o **forță arhimedică mai mare**.
 
-    :::sci Așa s-a întâmplat?
+    :::curios Pentru curioși: așa s-a întâmplat?
     Povestea o cunoaștem de la arhitectul roman **Vitruviu**, care a scris-o cam **două secole** după moartea lui Arhimede. Istoricii o socotesc probabil o legendă. Metoda din poveste (măsori cât urcă apa) e corectă în principiu, dar diferența de nivel ar fi fost de mai puțin de **o jumătate de milimetru**, greu de văzut. În **1586**, tânărul **Galileo Galilei** a propus o metodă mai precisă, care folosește chiar legea lui Arhimede: atârni coroana și un lingou de aur pur, de aceeași masă, la capetele unei balanțe, în aer sunt în echilibru, apoi le scufunzi în apă. Dacă balanța se înclină spre aur, coroana are volum mai mare, deci conține un metal mai ușor.
     :::
 

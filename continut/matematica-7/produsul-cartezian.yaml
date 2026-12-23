@@ -21,6 +21,7 @@ ghiceste:
   raspuns: |
     **b) 6.** Fiecare fel principal se combină cu fiecare dintre cele 2 deserturi: 3 · 2 = **6** perechi. Matematicienii spun că ai calculat numărul de elemente al unui **produs cartezian**.
 toc_extra: []
+laborator_start: "perechi"
 sectiuni:
 - id: pereche
   titlu: "Perechea ordonată"

@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 3 · Lecția 5 din 10</p>
 <h1>De ce francezii spun „patru-douăzeci” pentru 80 și „șaizeci-și-cinsprezece” pentru 75?</h1>
 <p>Rubrica <em>Je m'entraîne en grammaire</em> (1): <strong>numerele de la 60 la 100</strong>. Franceza numără altfel: <strong>soixante-dix</strong> (60+10), <strong>quatre-vingts</strong> (4×20), <strong>quatre-vingt-dix</strong> (4×20+10).</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 16 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">6️⃣</text><text x="290" y="150" font-size="90" text-anchor="middle">8️⃣</text><text x="110" y="300" font-size="90" text-anchor="middle">9️⃣</text><text x="290" y="300" font-size="90" text-anchor="middle">💯</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#nombres">Numerele</a><a href="#pratique">Exerciții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#nombres">Numerele</a><a href="#pratique">Exerciții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum se spune 80?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f3e">
+<h3>Laborator: numere 60–100</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f3e'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["soixante", "60", ""], ["soixante et un", "61", ""], ["soixante-dix", "70", ""], ["soixante et onze", "71", ""], ["soixante-quinze", "75", ""], ["quatre-vingts", "80", ""], ["quatre-vingt-un", "81", ""], ["quatre-vingt-dix", "90", ""], ["quatre-vingt-dix-neuf", "99", ""], ["cent", "100", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "60:", "o": ["soixante", "soixante-dix", "quatre-vingts", "cent"], "a": 0, "e": "Soixante.", "spune": null}, {"q": "70:", "o": ["soixante-dix", "soixante", "quatre-vingts", "septante"], "a": 0, "e": "Soixante-dix.", "spune": null}, {"q": "80:", "o": ["quatre-vingts", "quatre-vingt-dix", "huitante", "soixante-dix"], "a": 0, "e": "Quatre-vingts.", "spune": null}, {"q": "90:", "o": ["quatre-vingt-dix", "quatre-vingts", "nonante", "soixante-dix"], "a": 0, "e": "Quatre-vingt-dix.", "spune": null}, {"q": "100:", "o": ["cent", "mille", "dix", "quatre-vingts"], "a": 0, "e": "Cent.", "spune": null}, {"q": "75:", "o": ["soixante-quinze", "soixante-cinq", "quatre-vingt-cinq", "soixante et quinze"], "a": 0, "e": "Soixante-quinze.", "spune": null}, {"q": "81:", "o": ["quatre-vingt-un", "quatre-vingt et un", "quatre-vingts-un", "huitante-un"], "a": 0, "e": "Fără et.", "spune": null}, {"q": "99:", "o": ["quatre-vingt-dix-neuf", "soixante-dix-neuf", "quatre-vingt-neuf", "cent"], "a": 0, "e": "99.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Numerele, Exerciții" data-min="5">
 <h2 id="nombres">Les nombres</h2>
 <table>
 <thead>
@@ -85,31 +118,7 @@
 </tbody>
 </table>
 <p><strong>Reguli:</strong> 61 și 71 au <strong>et</strong> (soixante <strong>et</strong> un, soixante <strong>et</strong> onze); 81 și 91 <strong>nu</strong> au <em>et</em> (quatre-vingt-un, quatre-vingt-onze). <strong>Quatre-vingts</strong> are <strong>-s</strong> doar când stă singur; cu alt număr: <em>quatre-vingt-trois</em> (fără -s).</p>
-<div class="lab" id="lab-f3e">
-<h3>Laborator: numere 60–100</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f3e'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["soixante", "60", ""], ["soixante et un", "61", ""], ["soixante-dix", "70", ""], ["soixante et onze", "71", ""], ["soixante-quinze", "75", ""], ["quatre-vingts", "80", ""], ["quatre-vingt-un", "81", ""], ["quatre-vingt-dix", "90", ""], ["quatre-vingt-dix-neuf", "99", ""], ["cent", "100", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "60:", "o": ["soixante", "soixante-dix", "quatre-vingts", "cent"], "a": 0, "e": "Soixante.", "spune": null}, {"q": "70:", "o": ["soixante-dix", "soixante", "quatre-vingts", "septante"], "a": 0, "e": "Soixante-dix.", "spune": null}, {"q": "80:", "o": ["quatre-vingts", "quatre-vingt-dix", "huitante", "soixante-dix"], "a": 0, "e": "Quatre-vingts.", "spune": null}, {"q": "90:", "o": ["quatre-vingt-dix", "quatre-vingts", "nonante", "soixante-dix"], "a": 0, "e": "Quatre-vingt-dix.", "spune": null}, {"q": "100:", "o": ["cent", "mille", "dix", "quatre-vingts"], "a": 0, "e": "Cent.", "spune": null}, {"q": "75:", "o": ["soixante-quinze", "soixante-cinq", "quatre-vingt-cinq", "soixante et quinze"], "a": 0, "e": "Soixante-quinze.", "spune": null}, {"q": "81:", "o": ["quatre-vingt-un", "quatre-vingt et un", "quatre-vingts-un", "huitante-un"], "a": 0, "e": "Fără et.", "spune": null}, {"q": "99:", "o": ["quatre-vingt-dix-neuf", "soixante-dix-neuf", "quatre-vingt-neuf", "cent"], "a": 0, "e": "99.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: numere 60–100</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="nombres"></div>
 
@@ -122,6 +131,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="pratique"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>60</strong> soixante, <strong>70</strong> soixante-dix, <strong>80</strong> quatre-vingts, <strong>90</strong> quatre-vingt-dix, <strong>100</strong> cent.</li>
@@ -159,17 +171,18 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je m'entraîne en grammaire : Les nombres de 60 à 100”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>soixante</dt><dd>60</dd>
 <dt>soixante-dix</dt><dd>70</dd>
 <dt>quatre-vingts</dt><dd>80</dd>
 <dt>quatre-vingt-dix</dt><dd>90</dd>
 <dt>cent</dt><dd>100</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

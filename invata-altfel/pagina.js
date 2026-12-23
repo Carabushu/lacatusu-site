@@ -346,3 +346,95 @@ document.querySelectorAll('.flipcards').forEach(box => {
   });
 });
 }
+
+// 9. Lecția în pași: se vede câte un pas (section.pas, făcuți de build.py), cu bara de pași în locul barei de secțiuni și un ecran de final
+//    la fiecare. Fără JavaScript se vede lecția întreagă. Pasul la care a rămas: localStorage 'la7-pasi' = {slug: k}; se șterge la „Verifică-te”.
+//    Un link spre o secțiune din alt pas (#sec, #pescurt, #test) deschide pasul ei; din întrebări apare butonul de întoarcere.
+{
+const pasi = [...document.querySelectorAll('article.txt > .pas')], slug = document.body.dataset.lesson, tocEl = document.querySelector('.toc');
+if (pasi.length > 1 && tocEl) {
+  const KEY = 'la7-pasi', N = pasi.length;
+  const citeste = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };
+  const tine = k => { try { const s = citeste(); if (k > 1) s[slug] = k; else delete s[slug]; localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} };
+  const titlu = p => p.dataset.titlu, min = p => +p.dataset.min === 1 ? 'un minut' : p.dataset.min + ' minute';
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+  let k = 1, departe = 1, intoarcere = null;
+
+  const bara = document.createElement('ol'); bara.className = 'pasi-bar'; bara.setAttribute('aria-label', 'Pașii lecției');
+  bara.innerHTML = pasi.map((p, i) => `<li><button type="button"><span>${i + 1}</span><b>${esc(titlu(p))}</b></button></li>`).join('');
+  const acum = document.createElement('p'); acum.className = 'pas-acum'; acum.setAttribute('aria-hidden', 'true');
+  tocEl.append(bara, acum);
+  const bb = [...bara.querySelectorAll('button')];
+  bb.forEach((b, i) => b.addEventListener('click', () => mergi(i + 1)));
+
+  pasi.slice(0, -1).forEach((p, i) => {
+    const u = pasi[i + 1], g = document.createElement('div'); g.className = 'pas-gata';
+    g.innerHTML = `<h2>Gata cu pasul ${i + 1} din ${N}</h2><p class="pg-st" aria-live="polite"></p><button type="button"><b>Pasul ${i + 2}: ${esc(titlu(u))} ▸</b><small>cam ${min(u)}</small></button><p class="pg-p">Faci o pauză? Lecția se redeschide de unde ai rămas.</p>`;
+    g.querySelector('button').addEventListener('click', () => mergi(i + 2));
+    p.append(g);
+  });
+  // ce a răspuns în pasul acesta („Verifică rapid”)
+  const bilant = p => {
+    const st = p.querySelector('.pg-st'); if (!st) return;
+    const q = [...p.querySelectorAll('.mini .q')], f = q.filter(x => x.classList.contains('done')), bune = f.filter(x => /^\s*Corect/.test(x.querySelector('.ex').textContent)).length;
+    st.textContent = !q.length ? 'Ai încercat. Acum afli de ce.' : f.length < q.length ? (f.length ? `Ai răspuns la ${f.length} din ${q.length} întrebări „Verifică rapid”.` : q.length === 1 ? 'Mai ai o întrebare „Verifică rapid” mai sus.' : `Mai ai ${q.length} întrebări „Verifică rapid” mai sus.`)
+      : bune === q.length ? (q.length === 1 ? 'Ai răspuns corect la întrebarea „Verifică rapid”.' : `Ai răspuns corect la toate cele ${q.length} întrebări.`) : `Ai răspuns corect la ${bune} din ${q.length}. Ce ai greșit revine mâine la „Exersează”.`;
+  };
+  document.addEventListener('click', e => { const p = e.target.closest('.pas'); if (p) setTimeout(() => bilant(p)); });
+
+  const pune = n => {
+    k = n; departe = Math.max(departe, n);
+    pasi.forEach((p, i) => p.classList.toggle('on', i === n - 1));
+    bb.forEach((b, i) => { b.classList.toggle('f', i + 1 < departe && i !== n - 1); if (i === n - 1) b.setAttribute('aria-current', 'step'); else b.removeAttribute('aria-current'); });
+    acum.innerHTML = `Pasul ${n} din ${N}: <b>${esc(titlu(pasi[n - 1]))}</b>`;
+    bilant(pasi[n - 1]);
+    dispatchEvent(new Event('resize'));  // desenele și laboratoarele din pasul nou își refac măsurile
+  };
+  const pilula = document.createElement('button'); pilula.type = 'button'; pilula.className = 'pas-inapoi'; pilula.hidden = true; pilula.textContent = '↩ Înapoi unde erai';
+  document.body.append(pilula);
+  const uita = () => { intoarcere = null; pilula.hidden = true; };
+  pilula.addEventListener('click', () => { const x = intoarcere; uita(); if (!x) return; pune(x.k); scrollTo(0, x.y); });
+  function mergi(n) {
+    uita(); pune(n); tine(n);
+    const r = document.querySelector('.pas-reluat'); if (r) r.remove();
+    scrollTo(0, tocEl.previousElementSibling.getBoundingClientRect().bottom + scrollY);
+    const h = pasi[n - 1].querySelector('h2'); if (h) { h.tabIndex = -1; h.focus({preventScroll: true}); }
+  }
+  const tinta = h => { try { return h.length > 1 ? document.getElementById(decodeURIComponent(h.slice(1))) : null; } catch (e) { return null; } };
+  const laTinta = t => {
+    const p = t && t.closest('.pas'); if (!p) return false;
+    const n = pasi.indexOf(p) + 1;
+    if (n !== k) pune(n);  // un salt dintr-un link nu se ține minte ca „unde ai rămas”
+    const d = t.closest('details'); if (d) d.open = true;
+    t.scrollIntoView({block: 'start'});
+    return true;
+  };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+    const t = tinta(a.getAttribute('href')), p = t && t.closest('.pas');
+    if (!p) return;
+    e.preventDefault();
+    if (a.closest('.pas')) { intoarcere = {k, y: scrollY}; pilula.hidden = false; } else uita();
+    laTinta(t);
+    history.replaceState(null, '', a.getAttribute('href'));
+  });
+  addEventListener('hashchange', () => { uita(); laTinta(tinta(location.hash)); });
+  document.addEventListener('quiz-final', () => tine(1));
+
+  document.documentElement.classList.add('in-pasi');
+  const t0 = tinta(location.hash), salvat = Math.min(N, citeste()[slug] || 1);
+  if (t0 && t0.closest('.pas')) {
+    pune(pasi.indexOf(t0.closest('.pas')) + 1); laTinta(t0);
+    addEventListener('load', () => { if (!intoarcere) laTinta(t0); }, {once: true});
+  } else {
+    pune(salvat);
+    if (salvat > 1) {
+      const r = document.createElement('p'); r.className = 'pas-reluat'; r.innerHTML = `Ai rămas la pasul ${salvat}. <button type="button">Ia-o de la început</button>`;
+      r.querySelector('button').addEventListener('click', () => mergi(1)); tocEl.append(r);
+    }
+  }
+}
+// glosarul stă deschis doar lângă lecție (ecran lat); pe telefon se deschide la atingere
+const cuv = document.querySelector('aside details.cuvinte');
+if (cuv && matchMedia('(max-width:1000px)').matches) cuv.open = false;
+}

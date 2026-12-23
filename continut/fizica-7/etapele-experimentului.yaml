@@ -20,6 +20,7 @@ ghiceste:
   variante: "a) Ai greșit cu siguranță și trebuie să iei totul de la capăt · b) E normal: orice măsurătoare are mici erori, de aceea faci media · c) Bancul și-a schimbat lungimea"
   raspuns: |
     **b)** Mici diferențe între măsurători sunt **normale**: ochiul nu e mereu la același nivel, liniile riglei au grosime, mâna tremură puțin. De aceea fizicienii **măsoară de mai multe ori** și calculează **media**, iar diferențele le spun cât de sigur e rezultatul.
+laborator_start: "masoara"
 sectiuni:
 - id: etape
   titlu: "Cele opt etape"

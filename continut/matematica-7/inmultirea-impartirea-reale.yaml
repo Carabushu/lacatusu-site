@@ -18,6 +18,7 @@ ghiceste:
   variante: "a) √15 · b) 6 · c) 36"
   raspuns: |
     **b) 6.** √3 · √12 = √(3 · 12) = √36 = 6. Radicalii se înmulțesc „sub un singur radical”.
+laborator_start: "produs"
 sectiuni:
 - id: inmultirea
   titlu: "Înmulțirea numerelor reale"

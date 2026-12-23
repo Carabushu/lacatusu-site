@@ -22,6 +22,7 @@ ghiceste:
     **b) Diagonalele.** Laturile opuse egale îi garantează doar că rama e un **paralelogram** (care se poate „strâmba”). Dacă, în plus, **diagonalele sunt egale**, paralelogramul este **dreptunghi**. Încearcă în laboratorul de mai jos.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "rama"
 sectiuni:
 - id: definitie
   titlu: "Ce este dreptunghiul"

@@ -20,6 +20,7 @@ ghiceste:
   variante: "a) S-ar opri imediat · b) Ar încetini treptat, chiar fără frecare · c) Ar merge la nesfârșit, cu viteza constantă"
   raspuns: |
     **c)** Fără nicio interacțiune care să o încetinească, moneda și-ar păstra viteza. În realitate se oprește din cauza **frecării**. Ideea aceasta, că un corp nu-și schimbă starea de mișcare fără o interacțiune, este **principiul inerției**.
+laborator_start: "pista"
 sectiuni:
 - id: inertia
   titlu: "Inerția corpurilor"

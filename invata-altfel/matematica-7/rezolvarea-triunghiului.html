@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 7 · Lecția 5 din 5</p>
 <h1>Cum afli înălțimea unei clădiri pe care nu o poți atinge?</h1>
 <p>Aduni tot ce ai învățat: <strong>rezolvi un triunghi dreptunghic</strong> (afli toate laturile și unghiurile), calculezi <strong>latura, apotema, perimetrul și aria</strong> pentru triunghiul echilateral, pătrat și hexagon regulat și estimezi <strong>distanțe și înălțimi</strong> pe care nu le poți măsura direct.</p>
-<div class="meta"><span>cam 45 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 27 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un observator privește vârful unei clădiri din două poziții, sub unghiuri de 30° și 60°">
 <path d="M20 320 H380" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
@@ -40,11 +40,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#rezolvare">Rezolvare</a><a href="#notatii">Notații</a><a href="#poligoane">Poligoane</a><a href="#distante">Distanțe</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#rezolvare">Rezolvare</a><a href="#notatii">Notații</a><a href="#poligoane">Poligoane</a><a href="#distante">Distanțe</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Un observator vede vârful unei clădiri sub 60°. Se retrage 112 m și îl vede sub 30°. Cât crezi că e înălțimea clădirii?</p>
 <div class="ghici" data-ok="a">
@@ -55,6 +56,104 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-inacc">
+<h3>Laborator: înălțimea unei clădiri inaccesibile</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 280" role="img" aria-label="O clădire și un observator care o privește din două puncte, C și D, sub unghiurile x și y; se calculează înălțimea clădirii" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="ns tabs" style="justify-content:center"><button data-p="60,30" aria-pressed="true">x = 60°, y = 30°</button><button data-p="45,30" aria-pressed="false">x = 45°, y = 30°</button></div>
+<div class="sl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:480px;margin:8px auto"><label for="in-d"><b>Distanța CD</b></label><input type="range" id="in-d" min="20" max="200" step="4" value="112" aria-label="Distanța CD"><b class="tv" style="min-width:5ch">112 m</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Alege perechea de unghiuri și mută cursorul pentru CD. Desenul e la scară; observatorul are 1,65 m (desenat mai înalt).</p>
+</div>
+<script>
+{
+
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const lab = document.getElementById('lab-inacc'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+const sd = lab.querySelector('#in-d'); let pair = [60, 30], mode = 'ex';
+const bp = lab.querySelectorAll('[data-p]');
+bp.forEach(b => b.addEventListener('click', () => { pair = b.dataset.p.split(',').map(Number); bp.forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); }));
+const ct = d => 1 / Math.tan(rad(d));
+function calc(cd, x, y) { const h = cd / (ct(y) - ct(x)), bc = h * ct(x); return {h, bc, bd: bc + cd}; }
+function fig(cd, x, y) {
+  const c = calc(cd, x, y), s = Math.min(300 / c.bd, 150 / c.h), gy = 210, x0 = 30;
+  const D = [x0, gy], Cc = [x0 + cd * s, gy], Bq = [x0 + c.bd * s, gy], A = [Bq[0], gy - c.h * s];
+  let g = line([10, gy], [390, gy], 'stroke="currentColor" stroke-width="3"');
+  g += `<rect x="${Bq[0]}" y="${A[1]}" width="${Math.min(60, 395 - Bq[0])}" height="${c.h * s}" fill="#7a4410" fill-opacity=".25" stroke="#7a4410" stroke-width="3"/>`;
+  g += line(D, A, 'stroke="#d4730a" stroke-width="2.5" stroke-dasharray="7 5"') + line(Cc, A, 'stroke="#0f6e78" stroke-width="2.5" stroke-dasharray="7 5"');
+  g += dot(D, '#d4730a', 7) + dot(Cc, '#0f6e78', 7) + dot(A, '#c1121f', 7);
+  g += line(D, [D[0], gy - 26], 'stroke="#d4730a" stroke-width="4"') + line(Cc, [Cc[0], gy - 26], 'stroke="#0f6e78" stroke-width="4"');
+  g += T(D[0], gy + 26, 'D', NM + ' text-anchor="middle"') + T(Cc[0], gy + 26, 'C', NM + ' text-anchor="middle"') + T(Bq[0], gy + 26, 'B', NM + ' text-anchor="middle"') + T(A[0] - 8, A[1] - 8, 'A', NM + ' text-anchor="end" fill="#c1121f"');
+  g += T(200, 266, `y = ${y}° (din D) · x = ${x}° (din C)`, NM + ' text-anchor="middle"');
+  svg.innerHTML = g; return c;
+}
+function draw() {
+  if (mode !== 'ex') return;
+  const cd = +sd.value; lab.querySelector('#in-d ~ .tv').textContent = cd + ' m';
+  const c = fig(cd, pair[0], pair[1]);
+  out.innerHTML = `Din ctg x = BC : AB și ctg y = BD : AB, cu BD = BC + CD, rezultă AB = CD : (ctg y − ctg x).<br>AB ≈ <b>${f1(c.h)}</b> m · BC ≈ <b>${f1(c.bc)}</b> m (distanța de la C la clădire)<br>Cu înălțimea observatorului, 1,65 m: clădirea are ≈ <b>${f1(c.h + 1.65)}</b> m.`;
+}
+sd.addEventListener('input', draw);
+const SC = [[60, 30, 112, 56, 97], [45, 30, 50, 68, 68]]; // [x, y, CD, BC aprox, h aprox] (informativ)
+function gen(i) {
+  const t = i % 3;
+  if (t === 0) { const cd = pick([40, 60, 80, 100]), h = cd * Math.sqrt(3) / 2; const o = opts(`${cd / 2} m`, [`${cd} m`, `${2 * cd} m`, `${cd / 4} m`]); return {cd, x: 60, y: 30, q: `Observatorul vede vârful clădirii sub 60° din C și sub 30° din D, iar CD = ${cd} m. Cât este BC (în m)?`, ...o, e: `AB = BC · √3 și AB = BD : √3 = (BC + ${cd}) : √3. Din BC · √3 = (BC + ${cd}) : √3 ⇒ 3 · BC = BC + ${cd} ⇒ BC = ${cd / 2} m.`}; }
+  if (t === 1) { const cd = pick([40, 60, 80]); const bc = cd / 2, ab = bc * Math.sqrt(3); const o = opts('√3 · BC', ['BC : √3', 'BC · 2', 'BC + CD']); return {cd, x: 60, y: 30, q: `În triunghiul dreptunghic ABC (∢B = 90°, ∢ACB = 60°), cum afli înălțimea AB din BC?`, ...o, e: 'tg 60° = AB : BC și tg 60° = √3, deci AB = BC · √3.'}; }
+  const o = opts('AB = BC', ['AB = 2 · BC', 'AB = BC : 2', 'AB = BC · √3']); return {cd: 50, x: 45, y: 30, q: 'Dacă ∢ACB = 45° în triunghiul dreptunghic ABC (∢B = 90°), care este legătura dintre AB și BC?', ...o, e: 'tg 45° = 1, deci AB : BC = 1 și AB = BC.'};
+}
+modes(lab, m => { mode = m; lab.querySelector('.sl').style.display = m === 'ex' ? '' : 'none'; lab.querySelector('.ns').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => fig(it.cd, it.x, it.y)); });
+draw();
+
+}
+</script>
+
+
+
 <h2 id="rezolvare">Rezolvarea triunghiului dreptunghic</h2>
 <p>A <strong>rezolva</strong> un triunghi înseamnă să afli <strong>lungimile celor trei laturi și măsurile celor trei unghiuri</strong>. La triunghiul dreptunghic îți ajung <strong>două date</strong> (în afară de unghiul drept): două laturi, sau o latură și un unghi ascuțit.</p>
 <div class="cards"><div><b>Cunosc două laturi</b>Pe a treia o afli cu <strong>Pitagora</strong>. Unghiurile ascuțite le afli dintr-o funcție trigonometrică (sin, cos sau tg), cu calculatorul sau cu tabelul.</div><div><b>Cunosc o latură și un unghi</b>Celălalt unghi ascuțit este <strong>complementul</strong> (90° − x). Laturile le afli din funcția trigonometrică în care apare latura cunoscută.</div></div>
@@ -64,6 +163,9 @@
 <div class="mini" data-at="rezolvare"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Notații, Poligoane" data-min="6">
 <h2 id="notatii">Toate relațiile din triunghiul cu înălțime</h2>
 <p>În ΔABC (∢A = 90°) cu înălțimea AD pe ipotenuză, notezi: <strong>a = BC</strong>, <strong>b = AC</strong>, <strong>c = AB</strong>, <strong>h = AD</strong>, <strong>p = BD</strong>, <strong>q = CD</strong>. Poți rezolva triunghiul dacă știi:</p>
 <ul>
@@ -234,106 +336,16 @@ draw();
 <div class="mini" data-at="poligoane"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Distanțe, Probleme" data-min="8">
 <h2 id="distante">Aproximarea distanțelor în practică</h2>
 <p>Pitagora și trigonometria te ajută să estimezi lungimi pe care nu le poți măsura direct: înălțimea unei clădiri, distanța până la un punct inaccesibil, lungimea unui cablu sau a unui gard. Înainte să cumperi materiale, calculezi.</p>
 <div class="box rez"><h3>Exemplu rezolvat: cablul prin podea</h3><p>Podeaua unei camere este un dreptunghi cu dimensiunile proporționale cu 3 și 4, iar aria ei este 48 m². Un cablu de 9 m ajunge pe diagonală?</p><ol class="rez-pasi"><li>Dimensiunile sunt 3x și 4x, iar 3x · 4x = 48 ⇒ x² = 4 ⇒ x = 2: <strong>6 m și 8 m</strong>.</li><li>Diagonala: d² = 36 + 64 = 100, deci <strong>d = 10 m</strong>.</li><li>9 m &lt; 10 m, deci <strong>cablul de 9 m nu ajunge</strong>.</li></ol></div>
 <p><strong>Înălțimea unei clădiri inaccesibile.</strong> Observatorul vede vârful A al clădirii din C sub unghiul x, apoi din D (mai departe, cu CD cunoscut) sub unghiul y. Cu B piciorul clădirii:</p>
 <ol class="chain"><li>În ΔABC: AB = BC · tg x, deci BC = AB : tg x.</li><li>În ΔABD: AB = BD · tg y, cu BD = BC + CD.</li><li>Egalezi: AB : tg x + CD = AB : tg y, de unde <strong>AB = CD : (ctg y − ctg x)</strong>.</li><li>La rezultat adaugi înălțimea observatorului (aici 1,65 m).</li></ol>
 <p>În exemplul din manual, x = 60°, y = 30°, CD = 112 m dau BC = 56 m și AB ≈ 96,9 m, deci clădirea are ≈ 98,5 m. Încearcă și tu:</p>
-<div class="lab" id="lab-inacc">
-<h3>Laborator: înălțimea unei clădiri inaccesibile</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
-<svg viewBox="0 0 400 280" role="img" aria-label="O clădire și un observator care o privește din două puncte, C și D, sub unghiurile x și y; se calculează înălțimea clădirii" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
-<div class="ns tabs" style="justify-content:center"><button data-p="60,30" aria-pressed="true">x = 60°, y = 30°</button><button data-p="45,30" aria-pressed="false">x = 45°, y = 30°</button></div>
-<div class="sl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:480px;margin:8px auto"><label for="in-d"><b>Distanța CD</b></label><input type="range" id="in-d" min="20" max="200" step="4" value="112" aria-label="Distanța CD"><b class="tv" style="min-width:5ch">112 m</b></div>
-<div class="out" aria-live="polite"></div>
-<p class="src" style="margin-bottom:0">Alege perechea de unghiuri și mută cursorul pentru CD. Desenul e la scară; observatorul are 1,65 m (desenat mai înalt).</p>
-</div>
-<script>
-{
-
-const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
-const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
-const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
-const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
-const rad = d => d * Math.PI / 180;
-const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
-const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
-const NM = 'font-size="18" font-weight="700" fill="currentColor"';
-function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
-function dragger(svg, getPts, onMove) {
-  let act = -1;
-  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
-  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
-  const up = () => { act = -1; };
-  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
-}
-function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
-function quizRunner(el, gen, onShow) {
-  let i = 0;
-  function ask() {
-    const it = gen(i); if (onShow) onShow(it);
-    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
-    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
-      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
-      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
-      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
-      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
-    });
-  }
-  ask();
-}
-const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
-const R = n => Math.floor(Math.random() * n);
-const pick = a => a[R(a.length)];
-const gcd = (a, b) => b ? gcd(b, a % b) : a;
-const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
-const sq = (P, a, b, s = 14) => {
-  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
-  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
-  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
-};
-
-
-const lab = document.getElementById('lab-inacc'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
-const sd = lab.querySelector('#in-d'); let pair = [60, 30], mode = 'ex';
-const bp = lab.querySelectorAll('[data-p]');
-bp.forEach(b => b.addEventListener('click', () => { pair = b.dataset.p.split(',').map(Number); bp.forEach(x => x.setAttribute('aria-pressed', x === b)); draw(); }));
-const ct = d => 1 / Math.tan(rad(d));
-function calc(cd, x, y) { const h = cd / (ct(y) - ct(x)), bc = h * ct(x); return {h, bc, bd: bc + cd}; }
-function fig(cd, x, y) {
-  const c = calc(cd, x, y), s = Math.min(300 / c.bd, 150 / c.h), gy = 210, x0 = 30;
-  const D = [x0, gy], Cc = [x0 + cd * s, gy], Bq = [x0 + c.bd * s, gy], A = [Bq[0], gy - c.h * s];
-  let g = line([10, gy], [390, gy], 'stroke="currentColor" stroke-width="3"');
-  g += `<rect x="${Bq[0]}" y="${A[1]}" width="${Math.min(60, 395 - Bq[0])}" height="${c.h * s}" fill="#7a4410" fill-opacity=".25" stroke="#7a4410" stroke-width="3"/>`;
-  g += line(D, A, 'stroke="#d4730a" stroke-width="2.5" stroke-dasharray="7 5"') + line(Cc, A, 'stroke="#0f6e78" stroke-width="2.5" stroke-dasharray="7 5"');
-  g += dot(D, '#d4730a', 7) + dot(Cc, '#0f6e78', 7) + dot(A, '#c1121f', 7);
-  g += line(D, [D[0], gy - 26], 'stroke="#d4730a" stroke-width="4"') + line(Cc, [Cc[0], gy - 26], 'stroke="#0f6e78" stroke-width="4"');
-  g += T(D[0], gy + 26, 'D', NM + ' text-anchor="middle"') + T(Cc[0], gy + 26, 'C', NM + ' text-anchor="middle"') + T(Bq[0], gy + 26, 'B', NM + ' text-anchor="middle"') + T(A[0] - 8, A[1] - 8, 'A', NM + ' text-anchor="end" fill="#c1121f"');
-  g += T(200, 266, `y = ${y}° (din D) · x = ${x}° (din C)`, NM + ' text-anchor="middle"');
-  svg.innerHTML = g; return c;
-}
-function draw() {
-  if (mode !== 'ex') return;
-  const cd = +sd.value; lab.querySelector('#in-d ~ .tv').textContent = cd + ' m';
-  const c = fig(cd, pair[0], pair[1]);
-  out.innerHTML = `Din ctg x = BC : AB și ctg y = BD : AB, cu BD = BC + CD, rezultă AB = CD : (ctg y − ctg x).<br>AB ≈ <b>${f1(c.h)}</b> m · BC ≈ <b>${f1(c.bc)}</b> m (distanța de la C la clădire)<br>Cu înălțimea observatorului, 1,65 m: clădirea are ≈ <b>${f1(c.h + 1.65)}</b> m.`;
-}
-sd.addEventListener('input', draw);
-const SC = [[60, 30, 112, 56, 97], [45, 30, 50, 68, 68]]; // [x, y, CD, BC aprox, h aprox] (informativ)
-function gen(i) {
-  const t = i % 3;
-  if (t === 0) { const cd = pick([40, 60, 80, 100]), h = cd * Math.sqrt(3) / 2; const o = opts(`${cd / 2} m`, [`${cd} m`, `${2 * cd} m`, `${cd / 4} m`]); return {cd, x: 60, y: 30, q: `Observatorul vede vârful clădirii sub 60° din C și sub 30° din D, iar CD = ${cd} m. Cât este BC (în m)?`, ...o, e: `AB = BC · √3 și AB = BD : √3 = (BC + ${cd}) : √3. Din BC · √3 = (BC + ${cd}) : √3 ⇒ 3 · BC = BC + ${cd} ⇒ BC = ${cd / 2} m.`}; }
-  if (t === 1) { const cd = pick([40, 60, 80]); const bc = cd / 2, ab = bc * Math.sqrt(3); const o = opts('√3 · BC', ['BC : √3', 'BC · 2', 'BC + CD']); return {cd, x: 60, y: 30, q: `În triunghiul dreptunghic ABC (∢B = 90°, ∢ACB = 60°), cum afli înălțimea AB din BC?`, ...o, e: 'tg 60° = AB : BC și tg 60° = √3, deci AB = BC · √3.'}; }
-  const o = opts('AB = BC', ['AB = 2 · BC', 'AB = BC : 2', 'AB = BC · √3']); return {cd: 50, x: 45, y: 30, q: 'Dacă ∢ACB = 45° în triunghiul dreptunghic ABC (∢B = 90°), care este legătura dintre AB și BC?', ...o, e: 'tg 45° = 1, deci AB : BC = 1 și AB = BC.'};
-}
-modes(lab, m => { mode = m; lab.querySelector('.sl').style.display = m === 'ex' ? '' : 'none'; lab.querySelector('.ns').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, it => fig(it.cd, it.x, it.y)); });
-draw();
-
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: înălțimea unei clădiri inaccesibile</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="distante"></div>
 
@@ -357,6 +369,9 @@ draw();
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>A rezolva</strong> un triunghi dreptunghic = a afla cele 3 laturi și cele 2 unghiuri ascuțite; îți trebuie <strong>două date</strong>, dintre care cel puțin o latură.</li>
@@ -396,17 +411,18 @@ draw();
 <li>Manualul de matematică pentru clasa a VII-a, Unitatea 7, Lecția 5 „Rezolvarea triunghiului dreptunghic. Calculul elementelor în poligoane regulate. Aproximarea în practică a distanțelor folosind relații metrice” (formulele pentru poligoane, proiectul clădirii inaccesibile).</li>
 <li><a href="https://en.wikipedia.org/wiki/Detunatele">Detunatele</a> (Wikipedia): coloane de bazalt hexagonale, vârfuri de ≈ 1 258 m în județul Alba.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>rezolvarea triunghiului</dt><dd>aflarea tuturor laturilor și unghiurilor triunghiului</dd>
 <dt>poligon regulat</dt><dd>poligon convex cu toate laturile și toate unghiurile congruente</dd>
 <dt>apotemă</dt><dd>distanța de la centrul poligonului regulat la o latură</dd>
 <dt>cerc circumscris</dt><dd>cercul care trece prin toate vârfurile poligonului</dd>
 <dt>unghi complementar</dt><dd>unghi care completează un alt unghi până la 90°</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

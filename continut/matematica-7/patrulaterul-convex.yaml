@@ -22,6 +22,7 @@ ghiceste:
     **b) 110°.** Suma unghiurilor unui patrulater convex este **360°**, deci al patrulea unghi are 360° − (70° + 80° + 100°) = 360° − 250° = **110°**. Afli de ce în secțiunea „Suma unghiurilor”.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "varfuri"
 sectiuni:
 - id: ce-este
   titlu: "Ce este un patrulater"

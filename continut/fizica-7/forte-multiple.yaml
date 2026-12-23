@@ -24,6 +24,7 @@ ghiceste:
   variante: "a) 40 N · b) 50 N · c) 100 N"
   raspuns: |
     **c)** Forțele au aceeași direcție și același sens, deci se **adună**: 60 + 40 = **100 N**. Forța unică care produce același efect se numește **rezultantă**.
+laborator_start: "sania"
 sectiuni:
 - id: sistem
   titlu: "Sistemul de forțe"

@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 6 · Lecția 5 din 11</p>
 <h1>Cum răspunzi „Nu, nu văd pe nimeni” și „Nu, nu fac nimic” în franceză?</h1>
 <p>Gramatică: <strong>pronumele nehotărâte</strong> <em>quelqu'un / personne</em> (cineva / nimeni) și <em>quelque chose / rien</em> (ceva / nimic), cu <strong>negația</strong> <em>ne … personne</em>, <em>ne … rien</em> și cu <em>de</em> + adjectiv (<em>quelque chose de bon</em>).</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 18 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🙋</text><text x="290" y="150" font-size="90" text-anchor="middle">🤷</text><text x="110" y="300" font-size="90" text-anchor="middle">📦</text><text x="290" y="300" font-size="90" text-anchor="middle">🚫</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#formes">Formele</a><a href="#exercices">Exersează</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#formes">Formele</a><a href="#exercices">Exersează</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum răspunzi negativ la „Tu vois quelqu'un ?”</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,35 @@
 <p><strong>a) Non, je ne vois personne.</strong> <em>Quelqu'un</em> → <em>personne</em>; <em>quelque chose</em> → <em>rien</em>. Negația are două părți: <em>ne</em> înaintea verbului și <em>personne / rien</em> după el.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f6e">
+<h3>Laborator: ceva și nimic</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un exemplu</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un exemplu: îl auzi și vezi traducerea.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f6e'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["Tu connais quelqu'un ?", "Cunoști pe cineva?", "Non, je ne connais personne."], ["Tu vois quelque chose ?", "Vezi ceva?", "Non, je ne vois rien."], ["Je ne connais personne.", "Nu cunosc pe nimeni.", ""], ["Je ne vois rien.", "Nu văd nimic.", ""], ["Personne ne connaît la vérité.", "Nimeni nu cunoaște adevărul.", "Ca subiect."], ["Rien ne me plaît.", "Nimic nu-mi place.", "Ca subiect."], ["quelque chose de bon", "ceva bun", "De + adjectiv la masculin."], ["quelqu'un de sérieux", "cineva serios", ""], ["rien d'intéressant", "nimic interesant", "D' înaintea vocalei."], ["une personne calme", "o persoană calmă", "Aici „personne” e substantiv."]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Tu vois quelqu'un ? – Non, je ne vois ___.", "o": ["personne", "rien", "pas", "jamais"], "a": 0, "e": "Personne.", "spune": null}, {"q": "Tu regardes quelque chose ? – Non, je ne regarde ___.", "o": ["rien", "personne", "pas", "jamais"], "a": 0, "e": "Rien.", "spune": null}, {"q": "Quelqu'un veut du café ? – Non, ___ ne veut du café.", "o": ["personne", "rien", "pas", "jamais"], "a": 0, "e": "Personne ne veut.", "spune": null}, {"q": "Elle voit quelque chose ? – Non, elle ne voit ___.", "o": ["rien", "personne", "de", "pas"], "a": 0, "e": "Rien.", "spune": null}, {"q": "Il ne dit ___ intéressant.", "o": ["rien d'", "rien de", "personne d'", "pas d'"], "a": 0, "e": "Rien d'intéressant.", "spune": null}, {"q": "Je mange quelque chose ___ bon.", "o": ["de", "du", "des", "d'"], "a": 0, "e": "Quelque chose de bon.", "spune": null}, {"q": "Mon ami est quelqu'un ___ sérieux.", "o": ["de", "du", "des", "le"], "a": 0, "e": "Quelqu'un de sérieux.", "spune": null}, {"q": "Vous attendez quelqu'un ? – Non, nous n'attendons ___.", "o": ["personne", "rien", "pas", "jamais"], "a": 0, "e": "Personne.", "spune": null}, {"q": "Tu t'intéresses à quelque chose ? – Non, je ne m'intéresse à ___.", "o": ["rien", "personne", "pas", "de"], "a": 0, "e": "Rien.", "spune": null}, {"q": "Tu comprends quelque chose ? – Non, je ne comprends ___.", "o": ["rien", "personne", "pas", "jamais"], "a": 0, "e": "Rien.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
+
+
 
 <h2 id="formes">Quelqu'un, personne, quelque chose, rien</h2>
 <table>
@@ -74,35 +104,14 @@
 <p><strong>Ca subiect</strong>, cuvintele vin primele, cu <em>ne</em> înaintea verbului: <em>Personne <strong>ne</strong> connaît la vérité.</em> / <em>Rien <strong>ne</strong> me plaît.</em> / <em>Quelqu'un a téléphoné ? – Non, personne <strong>n'</strong>a téléphoné.</em></p>
 <p><strong>Cu adjectiv:</strong> <em>quelqu'un <strong>de</strong> sérieux</em> (cineva serios), <em>quelque chose <strong>de</strong> bon</em> (ceva bun), <em>personne <strong>de</strong> connu</em> (nimeni cunoscut), <em>rien <strong>d'</strong>intéressant</em> (nimic interesant). Adjectivul rămâne la <strong>masculin</strong>.</p>
 <p><strong>Atenție:</strong> <em>personne</em> ca pronume înseamnă „nimeni” (<em>Il ne voit personne</em>), dar <em>une personne</em> (nume feminin) înseamnă „o persoană”: <em>Léa est une personne calme.</em></p>
-<div class="lab" id="lab-f6e">
-<h3>Laborator: ceva și nimic</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un exemplu</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un exemplu: îl auzi și vezi traducerea.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f6e'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["Tu connais quelqu'un ?", "Cunoști pe cineva?", "Non, je ne connais personne."], ["Tu vois quelque chose ?", "Vezi ceva?", "Non, je ne vois rien."], ["Je ne connais personne.", "Nu cunosc pe nimeni.", ""], ["Je ne vois rien.", "Nu văd nimic.", ""], ["Personne ne connaît la vérité.", "Nimeni nu cunoaște adevărul.", "Ca subiect."], ["Rien ne me plaît.", "Nimic nu-mi place.", "Ca subiect."], ["quelque chose de bon", "ceva bun", "De + adjectiv la masculin."], ["quelqu'un de sérieux", "cineva serios", ""], ["rien d'intéressant", "nimic interesant", "D' înaintea vocalei."], ["une personne calme", "o persoană calmă", "Aici „personne” e substantiv."]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Tu vois quelqu'un ? – Non, je ne vois ___.", "o": ["personne", "rien", "pas", "jamais"], "a": 0, "e": "Personne.", "spune": null}, {"q": "Tu regardes quelque chose ? – Non, je ne regarde ___.", "o": ["rien", "personne", "pas", "jamais"], "a": 0, "e": "Rien.", "spune": null}, {"q": "Quelqu'un veut du café ? – Non, ___ ne veut du café.", "o": ["personne", "rien", "pas", "jamais"], "a": 0, "e": "Personne ne veut.", "spune": null}, {"q": "Elle voit quelque chose ? – Non, elle ne voit ___.", "o": ["rien", "personne", "de", "pas"], "a": 0, "e": "Rien.", "spune": null}, {"q": "Il ne dit ___ intéressant.", "o": ["rien d'", "rien de", "personne d'", "pas d'"], "a": 0, "e": "Rien d'intéressant.", "spune": null}, {"q": "Je mange quelque chose ___ bon.", "o": ["de", "du", "des", "d'"], "a": 0, "e": "Quelque chose de bon.", "spune": null}, {"q": "Mon ami est quelqu'un ___ sérieux.", "o": ["de", "du", "des", "le"], "a": 0, "e": "Quelqu'un de sérieux.", "spune": null}, {"q": "Vous attendez quelqu'un ? – Non, nous n'attendons ___.", "o": ["personne", "rien", "pas", "jamais"], "a": 0, "e": "Personne.", "spune": null}, {"q": "Tu t'intéresses à quelque chose ? – Non, je ne m'intéresse à ___.", "o": ["rien", "personne", "pas", "de"], "a": 0, "e": "Rien.", "spune": null}, {"q": "Tu comprends quelque chose ? – Non, je ne comprends ___.", "o": ["rien", "personne", "pas", "jamais"], "a": 0, "e": "Rien.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: ceva și nimic</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="formes"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Exersează" data-min="5">
 <h2 id="exercices">Réponds négativement</h2>
 <div class="box rez"><h3>Exemplu rezolvat: răspunde negativ</h3><p>Întrebarea: <em>Vous attendez quelqu'un ?</em> Răspunde negativ.</p><ol class="rez-pasi"><li><em>Quelqu'un</em> (o persoană) → negativul e <strong><em>personne</em></strong>.</li><li>Păstrezi verbul: <em>vous attendez</em> → <em>nous attendons</em> (răspunzi cu <em>je</em> sau <em>nous</em>).</li><li>Pui <em>ne</em> înaintea verbului și <em>personne</em> după: <em>Non, je <strong>n'</strong>attends <strong>personne</strong>.</em></li></ol></div>
 
@@ -116,6 +125,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <div class="mini" data-at="exercices"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>quelqu'un</strong> (cineva) → <strong>personne</strong> (nimeni); <strong>quelque chose</strong> (ceva) → <strong>rien</strong> (nimic).</li>
@@ -155,10 +167,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je m'entraîne en grammaire : Les pronoms indéfinis”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>quelqu&#x27;un</dt><dd>cineva</dd>
 <dt>personne</dt><dd>nimeni</dd>
@@ -167,7 +180,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <dt>une personne</dt><dd>o persoană</dd>
 <dt>ne … personne</dt><dd>nu … pe nimeni</dd>
 <dt>ne … rien</dt><dd>nu … nimic</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

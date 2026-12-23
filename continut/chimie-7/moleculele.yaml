@@ -24,6 +24,7 @@ ghiceste:
     **b)** Dacă unul i-ar da celuilalt un electron, primul ar rămâne cu 6, mai departe de octet. Așa că **pun în comun** câte un electron: perechea formată se „numără” la amândoi, iar fiecare are 8 electroni în jur. Rezultă molecula **Cl₂**, scrisă și **Cl–Cl**.
 toc_extra:
 - [proprietati, romania, În România]
+laborator_start: "legaturi"
 sectiuni:
 - id: comun
   titlu: "Electroni puși în comun"
@@ -99,7 +100,7 @@ sectiuni:
     - CH₄ | 2 | Carbon și hidrogen.
     :::
 
-    :::sci Numele lui HCl
+    :::curios Pentru curioși: numele lui HCl
     Manualul numește molecula HCl „acid clorhidric” și așa scrii la test. Chimiștii fac o diferență: **gazul** HCl se numește **clorură de hidrogen**, iar **acidul clorhidric** este soluția lui în apă (cea din sticlele de laborator).
     :::
 

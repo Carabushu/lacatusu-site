@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 5 · Lecția 1 din 4</p>
 <h1>De ce te scufunzi în zăpadă cu bocancii, dar nu și cu schiurile?</h1>
 <p>Aceeași greutate poate lăsa o urmă adâncă sau abia vizibilă. Afli ce este <strong>presiunea</strong>, cum se calculează (<strong>p = F / S</strong>), ce sunt <strong>fluidele</strong> și de ce apasă apa tot mai tare cu cât cobori mai adânc: <strong>presiunea hidrostatică</strong>, <strong>p = ρ · g · h</strong>.</p>
-<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 27 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Doi oameni la fel de grei pe zăpadă: cel cu bocanci se afundă, cel cu schiuri rămâne la suprafață">
 <rect x="20" y="250" width="360" height="90" rx="10" fill="#fff" opacity=".9"/>
@@ -43,6 +43,7 @@
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Un vas înalt și îngust și un vas lat, ca o farfurie adâncă, sunt umplute cu apă până la aceeași înălțime, 20 cm. Pe fundul cărui vas presiunea apei este mai mare?</p>
 <div class="ghici" data-ok="c">
@@ -52,6 +53,7 @@
 <p><strong>c)</strong> Presiunea hidrostatică depinde doar de <strong>adâncime</strong>, de <strong>densitatea lichidului</strong> și de <strong>g</strong>: p = ρ · g · h = 1 000 · 10 · 0,2 = <strong>2 000 Pa</strong> în ambele vase. Cantitatea de apă și forma vasului nu contează. Pare ciudat, de aceea fizicienii i-au spus <strong>paradoxul hidrostatic</strong>.</p>
 </details>
 </div>
+
 
 <h2 id="presiunea">Ce este presiunea</h2>
 <p>Pune o carte grea pe un burete, întâi culcată, apoi în picioare. Greutatea e aceeași, dar în al doilea caz buretele se adâncește mult mai tare. Efectul unei apăsări depinde de <strong>forță</strong> și de <strong>aria</strong> pe care se împarte ea.</p>
@@ -65,6 +67,9 @@
 <div class="mini" data-at="presiunea"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Exemple, Fluide, Hidrostatică" data-min="7">
 <h2 id="viata">Presiunea în viața de zi cu zi</h2>
 <p>Ca să <strong>mărești</strong> presiunea, micșorezi aria. Ca să o <strong>micșorezi</strong>, mărești aria.</p>
 <table>
@@ -162,6 +167,9 @@ Pasi.porneste(document.getElementById('anim-coloana'), {
 <div class="mini" data-at="hidrostatica"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Proprietăți" data-min="7">
 <h2 id="proprietati">Ce știi despre presiunea hidrostatică</h2>
 <p>În laborator, presiunea din lichid se măsoară cu <strong>capsula manometrică</strong>: o cutiuță închisă cu o membrană elastică, legată printr-un tub de cauciuc de un <strong>tub manometric</strong> în formă de U, cu lichid colorat. Cu cât lichidul apasă mai tare pe membrană, cu atât <strong>denivelarea</strong> din tubul în U este mai mare.</p>
 <p>Ce arată experimentul:</p>
@@ -248,8 +256,8 @@ draw();
 </script>
 
 
-<div class="box"><h3>Pentru curioși: paradoxul hidrostatic</h3><p>Dacă legi între ele vase de forme diferite și torni apă, apa urcă în toate <strong>la același nivel</strong>: așa funcționează <strong>vasele comunicante</strong> (ceainicul, stropitoarea, ecluzele). Explicația: la baza vaselor, în același plan orizontal, presiunea trebuie să fie aceeași, deci și înălțimea apei.</p>
-<p>Manualul numește acest fenomen „paradoxul hidrostatic”. În cărțile de fizică, paradoxul hidrostatic se referă de obicei la faptul înrudit din „Tu ce crezi?”: presiunea pe fundul vasului depinde doar de înălțimea lichidului, nu de cantitatea lui sau de forma vasului.</p></div>
+<details class="pliat"><summary><b>Pentru curioși: paradoxul hidrostatic</b></summary><p>Dacă legi între ele vase de forme diferite și torni apă, apa urcă în toate <strong>la același nivel</strong>: așa funcționează <strong>vasele comunicante</strong> (ceainicul, stropitoarea, ecluzele). Explicația: la baza vaselor, în același plan orizontal, presiunea trebuie să fie aceeași, deci și înălțimea apei.</p>
+<p>Manualul numește acest fenomen „paradoxul hidrostatic”. În cărțile de fizică, paradoxul hidrostatic se referă de obicei la faptul înrudit din „Tu ce crezi?”: presiunea pe fundul vasului depinde doar de înălțimea lichidului, nu de cantitatea lui sau de forma vasului.</p></details>
 <p>Vezi în 3D: patru vase de forme diferite, legate jos printr-o țeavă cu robinete.</p>
 <div class="lab" id="lab-vase3d">
 <h3>Laborator 3D: vasele comunicante</h3>
@@ -427,6 +435,9 @@ scena3d(lab.querySelector('.scena3d'), {
 <div class="mini" data-at="proprietati"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Presiunea</strong>: p = Fn / S (forța normală împărțită la arie). Mărime <strong>scalară</strong>; se măsoară cu <strong>manometrul</strong>.</li>
@@ -471,17 +482,18 @@ scena3d(lab.querySelector('.scena3d'), {
 <li><a href="https://en.wikipedia.org/wiki/Vidraru_Dam">Vidraru Dam</a> (Wikipedia): înălțimea de 166 m, râul Argeș, terminat în 1966.</li>
 <li>Desenele și laboratorul sunt făcute special pentru această pagină și sunt schematice.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>presiune</dt><dd>p = Fn / S, forța normală pe unitatea de arie</dd>
 <dt>pascal</dt><dd>1 Pa = 1 N/m², unitatea presiunii în SI</dd>
 <dt>fluid</dt><dd>substanță care curge și ia forma vasului (lichid sau gaz)</dd>
 <dt>presiune hidrostatică</dt><dd>presiunea din interiorul unui lichid, datorată greutății lui: p = ρ · g · h</dd>
 <dt>capsulă manometrică</dt><dd>cutiuță cu membrană elastică, legată de un tub în U, care măsoară presiunea din lichid</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
 </aside>
 </div></main>

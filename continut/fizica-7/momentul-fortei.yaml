@@ -25,6 +25,7 @@ ghiceste:
   variante: "a) Aproape de piuliță, perpendicular pe cheie · b) La capătul cheii, perpendicular pe ea · c) La capătul cheii, trăgând de-a lungul ei"
   raspuns: |
     **b)** Efectul de rotație depinde de mărimea forței și de **distanța de la axa de rotație la dreapta pe care acționează forța** (brațul forței). La capătul cheii, cu forța perpendiculară, brațul este cel mai mare. Dacă tragi de-a lungul cheii (c), dreapta forței trece prin piuliță: brațul e zero și cheia nu se rotește deloc.
+laborator_start: "cheia"
 sectiuni:
 - id: rotatie
   titlu: "Forțe care rotesc corpurile"

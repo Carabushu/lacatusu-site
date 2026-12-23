@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 7 · Lecția 2 din 10</p>
 <h1>Cum povestești ce ai făcut ieri, săptămâna trecută sau vara trecută?</h1>
 <p>Rubrica <em>Je pratique</em>: <strong>vorbești despre activități trecute</strong> (<em>hier, avant-hier, la semaine passée</em>) și <strong>povestești un eveniment</strong> în ordine (<em>d'abord, ensuite, puis, après, enfin</em>). Pui și <strong>întrebări despre o experiență trecută</strong>.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 16 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">⏪</text><text x="290" y="150" font-size="90" text-anchor="middle">📅</text><text x="110" y="300" font-size="90" text-anchor="middle">🧭</text><text x="290" y="300" font-size="90" text-anchor="middle">💬</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#temps">Indicatorii</a><a href="#questions">Întrebări</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#temps">Indicatorii</a><a href="#questions">Întrebări</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Care expresie arată trecutul?</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,35 @@
 <p><strong>a) hier.</strong> <em>Hier</em> = ieri; <em>demain</em> = mâine; <em>ce soir</em> = în seara asta.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f7b">
+<h3>Laborator: trecutul</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f7b'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["hier", "ieri", ""], ["avant-hier", "alaltăieri", ""], ["la semaine passée", "săptămâna trecută", ""], ["l'été dernier", "vara trecută", ""], ["il y a deux jours", "acum două zile", ""], ["d'abord", "mai întâi", ""], ["ensuite", "apoi", ""], ["enfin", "în sfârșit", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Ieri:", "o": ["hier", "demain", "aujourd'hui", "ce soir"], "a": 0, "e": "Hier.", "spune": null}, {"q": "Alaltăieri:", "o": ["avant-hier", "après-demain", "hier", "demain"], "a": 0, "e": "Avant-hier.", "spune": null}, {"q": "Vara trecută:", "o": ["l'été dernier", "l'été prochain", "cet été", "tout l'été"], "a": 0, "e": "Dernier.", "spune": null}, {"q": "Acum două zile:", "o": ["il y a deux jours", "dans deux jours", "pendant deux jours", "depuis deux jours"], "a": 0, "e": "Il y a.", "spune": null}, {"q": "Mai întâi:", "o": ["d'abord", "enfin", "ensuite", "après"], "a": 0, "e": "D'abord.", "spune": null}, {"q": "În sfârșit:", "o": ["enfin", "d'abord", "ensuite", "puis"], "a": 0, "e": "Enfin.", "spune": null}, {"q": "Ce a fost vremea?", "o": ["Quel temps a-t-il fait ?", "Quel temps fait-il ?", "Quelle heure est-il ?", "Quand fait-il ?"], "a": 0, "e": "A fait.", "spune": null}, {"q": "Cu cine?", "o": ["Avec qui ?", "Où ?", "Quand ?", "Comment ?"], "a": 0, "e": "Avec qui.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
 
 <h2 id="temps">Les marqueurs du passé</h2>
 <table>
@@ -83,35 +113,14 @@
 </tbody>
 </table>
 <p><strong>Povestirea în ordine:</strong> <em>d'abord, ensuite, puis, après, enfin</em>: <em>D'abord, j'ai lu la leçon. Ensuite, j'ai écrit les mots clés. Enfin, j'ai compris le sujet.</em></p>
-<div class="lab" id="lab-f7b">
-<h3>Laborator: trecutul</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f7b'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["hier", "ieri", ""], ["avant-hier", "alaltăieri", ""], ["la semaine passée", "săptămâna trecută", ""], ["l'été dernier", "vara trecută", ""], ["il y a deux jours", "acum două zile", ""], ["d'abord", "mai întâi", ""], ["ensuite", "apoi", ""], ["enfin", "în sfârșit", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Ieri:", "o": ["hier", "demain", "aujourd'hui", "ce soir"], "a": 0, "e": "Hier.", "spune": null}, {"q": "Alaltăieri:", "o": ["avant-hier", "après-demain", "hier", "demain"], "a": 0, "e": "Avant-hier.", "spune": null}, {"q": "Vara trecută:", "o": ["l'été dernier", "l'été prochain", "cet été", "tout l'été"], "a": 0, "e": "Dernier.", "spune": null}, {"q": "Acum două zile:", "o": ["il y a deux jours", "dans deux jours", "pendant deux jours", "depuis deux jours"], "a": 0, "e": "Il y a.", "spune": null}, {"q": "Mai întâi:", "o": ["d'abord", "enfin", "ensuite", "après"], "a": 0, "e": "D'abord.", "spune": null}, {"q": "În sfârșit:", "o": ["enfin", "d'abord", "ensuite", "puis"], "a": 0, "e": "Enfin.", "spune": null}, {"q": "Ce a fost vremea?", "o": ["Quel temps a-t-il fait ?", "Quel temps fait-il ?", "Quelle heure est-il ?", "Quand fait-il ?"], "a": 0, "e": "A fait.", "spune": null}, {"q": "Cu cine?", "o": ["Avec qui ?", "Où ?", "Quand ?", "Comment ?"], "a": 0, "e": "Avec qui.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: trecutul</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="temps"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Întrebări" data-min="4">
 <h2 id="questions">Poser des questions</h2>
 <p><strong>Întrebări despre vacanță</strong> (și răspunsuri-model):</p>
 <ul>
@@ -128,6 +137,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="questions"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Indicatori: <strong>hier, avant-hier, la semaine passée, l'été dernier, il y a… jours</strong>.</li>
@@ -166,10 +178,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je pratique : Parler des activités au passé”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>hier</dt><dd>ieri</dd>
 <dt>avant-hier</dt><dd>alaltăieri</dd>
@@ -177,7 +190,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>il y a</dt><dd>acum (timp)</dd>
 <dt>durer</dt><dd>a dura</dd>
 <dt>un séjour</dt><dd>o ședere</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

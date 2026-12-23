@@ -19,6 +19,7 @@ ghiceste:
   variante: "a) devin de 2 ori mai mari · b) rămân aceleași · c) devin de 2 ori mai mici"
   raspuns: |
     **b) rămân aceleași.** Când mărești toate laturile de același număr de ori, obții un triunghi cu **aceeași formă**: unghiurile nu se schimbă, doar mărimea. Asta înseamnă triunghiuri **asemenea**, iar numărul de ori (aici 2) se numește **raport de asemănare**.
+laborator_start: "zoom"
 sectiuni:
 - id: ideea
   titlu: "Aceeași formă, altă mărime"

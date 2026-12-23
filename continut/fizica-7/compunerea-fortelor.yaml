@@ -24,6 +24,7 @@ ghiceste:
   variante: "a) 70 N · b) 10 N · c) 50 N"
   raspuns: |
     **c)** Forțele nu sunt pe aceeași dreaptă, deci nu se adună simplu. Diagonala paralelogramului (aici un dreptunghi) are 50 N, ca ipotenuza unui triunghi dreptunghic cu catetele de 30 și 40. Vei vedea cum se construiește.
+laborator_start: "paralelogram"
 sectiuni:
 - id: compunere
   titlu: "Ce înseamnă a compune forțe"

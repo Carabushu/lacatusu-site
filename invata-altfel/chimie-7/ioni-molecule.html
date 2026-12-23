@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Chimie · Unitatea 4 · Recapitulare</p>
 <h1>Ești gata de test la ioni, molecule și calcule?</h1>
 <p>Toată unitatea pe o pagină: cum se formează ionii și moleculele, valența, formulele, molul și calculele cu formula chimică. Apoi exersezi cu <strong>10 teste cu notă</strong>.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 19 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Patru casete: ion, moleculă, formulă, mol, legate între ele">
 <g fill="none" stroke="#fff" stroke-width="3"><rect x="40" y="60" width="140" height="100" rx="14"/><rect x="220" y="60" width="140" height="100" rx="14"/><rect x="40" y="240" width="140" height="100" rx="14"/><rect x="220" y="240" width="140" height="100" rx="14"/>
@@ -39,11 +39,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#tabel">Tabelul</a><a href="#teste">Testul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#tabel">Tabelul</a><a href="#teste">Testul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Care dintre aceste trei substanțe conduce curentul electric când e dizolvată în apă: zahărul, sarea de bucătărie sau alcoolul?</p>
 <div class="ghici" data-ok="b">
@@ -53,6 +54,68 @@
 <p><strong>b)</strong> Sarea (NaCl) este un <strong>compus ionic</strong>: în apă, ionii Na⁺ și Cl⁻ devin mobili și conduc curentul (soluția e un electrolit). Zahărul și alcoolul sunt formate din <strong>molecule</strong>, care rămân întregi în apă și nu transportă sarcină.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-sortare">
+<h3>Laborator de recapitulare: ion, moleculă sau compus ionic?</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: sortează 12</button></div>
+<div class="cards-x tabs" style="margin:10px 0"></div>
+<div class="cats tabs" style="display:none"><button data-c="pos">ion pozitiv</button><button data-c="neg">ion negativ</button><button data-c="mol">moleculă</button><button data-c="ion">compus ionic</button></div>
+<div class="out" aria-live="polite"></div>
+</div>
+<script>
+{
+const IT = [
+ ['Na⁺', 'pos', 'ion pozitiv: atomul de sodiu (metal, grupa 1) a cedat 1 electron; 11 p⁺, 10 e⁻, izoelectronic cu Ne.'],
+ ['Ca²⁺', 'pos', 'ion pozitiv: calciul (grupa 2) a cedat 2 electroni; izoelectronic cu Ar.'],
+ ['Al³⁺', 'pos', 'ion pozitiv: aluminiul (grupa 13) a cedat 3 electroni; izoelectronic cu Ne.'],
+ ['K⁺', 'pos', 'ion pozitiv: potasiul a cedat 1 electron; izoelectronic cu Ar.'],
+ ['Cl⁻', 'neg', 'ion negativ: clorul (grupa 17) a acceptat 1 electron; 17 p⁺, 18 e⁻.'],
+ ['O²⁻', 'neg', 'ion negativ: oxigenul (grupa 16) a acceptat 2 electroni; izoelectronic cu Ne.'],
+ ['S²⁻', 'neg', 'ion negativ: sulful a acceptat 2 electroni; izoelectronic cu Ar.'],
+ ['N³⁻', 'neg', 'ion negativ: azotul (grupa 15) a acceptat 3 electroni.'],
+ ['H₂O', 'mol', 'moleculă poliatomică: oxigenul pune în comun 2 electroni cu 2 atomi de H.'],
+ ['NH₃', 'mol', 'moleculă poliatomică: azotul pune în comun 3 electroni (valența III).'],
+ ['Cl₂', 'mol', 'moleculă diatomică: doi atomi de clor pun în comun câte un electron.'],
+ ['CO₂', 'mol', 'moleculă: carbon (IV) și oxigen (II), ambele nemetale.'],
+ ['CH₄', 'mol', 'moleculă: carbonul (IV) pune în comun 4 electroni cu 4 atomi de H.'],
+ ['HCl', 'mol', 'moleculă diatomică: H și Cl pun în comun câte un electron.'],
+ ['NaCl', 'ion', 'compus ionic: metal + nemetal, perechi de ioni Na⁺Cl⁻ (1 : 1).'],
+ ['CaO', 'ion', 'compus ionic: perechi de ioni Ca²⁺O²⁻ (1 : 1).'],
+ ['MgCl₂', 'ion', 'compus ionic: un ion Mg²⁺ la doi ioni Cl⁻.'],
+ ['Al₂O₃', 'ion', 'compus ionic: 2 ioni Al³⁺ la 3 ioni O²⁻ (6 sarcini + și 6 sarcini −).']];
+const NAME = {pos: 'ion pozitiv', neg: 'ion negativ', mol: 'moleculă', ion: 'compus ionic'};
+const lab = document.getElementById('lab-sortare'), box = lab.querySelector('.cards-x'), cats = lab.querySelector('.cats'), out = lab.querySelector('.out');
+let mode = 'ex', deck = [], cur = 0, good = 0;
+function explore() {
+  cats.style.display = 'none';
+  box.innerHTML = IT.map((x, i) => `<button data-i="${i}">${x[0]}</button>`).join('');
+  box.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { box.querySelectorAll('[data-i]').forEach(y => y.setAttribute('aria-pressed', y === b)); const x = IT[+b.dataset.i]; out.innerHTML = `<b>${x[0]}</b>: ${x[2]}`; });
+  out.innerHTML = 'Atinge o formulă ca să afli ce este. Truc: semn + sau − sus → ion; metal + nemetal → compus ionic; doar nemetale → moleculă.';
+}
+function play() {
+  cats.style.display = 'flex';
+  if (cur >= deck.length) { box.innerHTML = ''; out.innerHTML = `<b>Gata: ${good} din ${deck.length} corecte.</b> ${good === deck.length ? 'Perfect!' : 'Recitește lecțiile la care ai greșit.'} <button data-again>Încă o dată</button>`; cats.style.display = 'none'; out.querySelector('[data-again]').onclick = start; return; }
+  box.innerHTML = `<div style="font-size:34px;font-weight:700;padding:6px 14px;border-radius:10px;background:var(--bg)">${deck[cur][0]}</div>`;
+  out.innerHTML = `<b>${cur + 1} din ${deck.length}</b> · corecte: ${good}. Ce este?`;
+}
+function start() { deck = IT.slice().sort(() => Math.random() - 0.5).slice(0, 12); cur = 0; good = 0; play(); }
+cats.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
+  if (cur >= deck.length) return; const x = deck[cur], ok = b.dataset.c === x[1]; if (ok) good++;
+  cur++;
+  const msg = `${ok ? '<span style="color:var(--good)">✔</span>' : `<span style="color:var(--bad)">✘ E ${NAME[x[1]]}.</span>`} <b>${x[0]}</b>: ${x[2]}`;
+  play(); out.innerHTML = msg + '<br>' + out.innerHTML;
+});
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; if (mode === 'joc') start(); else explore();
+}));
+explore();
+}
+</script>
+
+
 
 <h2 id="tabel">Toată unitatea într-un tabel</h2>
 <table>
@@ -147,68 +210,14 @@ Pasi.porneste(document.getElementById('anim-cai'), {
 </script>
 
 
-<div class="lab" id="lab-sortare">
-<h3>Laborator de recapitulare: ion, moleculă sau compus ionic?</h3>
-<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: sortează 12</button></div>
-<div class="cards-x tabs" style="margin:10px 0"></div>
-<div class="cats tabs" style="display:none"><button data-c="pos">ion pozitiv</button><button data-c="neg">ion negativ</button><button data-c="mol">moleculă</button><button data-c="ion">compus ionic</button></div>
-<div class="out" aria-live="polite"></div>
-</div>
-<script>
-{
-const IT = [
- ['Na⁺', 'pos', 'ion pozitiv: atomul de sodiu (metal, grupa 1) a cedat 1 electron; 11 p⁺, 10 e⁻, izoelectronic cu Ne.'],
- ['Ca²⁺', 'pos', 'ion pozitiv: calciul (grupa 2) a cedat 2 electroni; izoelectronic cu Ar.'],
- ['Al³⁺', 'pos', 'ion pozitiv: aluminiul (grupa 13) a cedat 3 electroni; izoelectronic cu Ne.'],
- ['K⁺', 'pos', 'ion pozitiv: potasiul a cedat 1 electron; izoelectronic cu Ar.'],
- ['Cl⁻', 'neg', 'ion negativ: clorul (grupa 17) a acceptat 1 electron; 17 p⁺, 18 e⁻.'],
- ['O²⁻', 'neg', 'ion negativ: oxigenul (grupa 16) a acceptat 2 electroni; izoelectronic cu Ne.'],
- ['S²⁻', 'neg', 'ion negativ: sulful a acceptat 2 electroni; izoelectronic cu Ar.'],
- ['N³⁻', 'neg', 'ion negativ: azotul (grupa 15) a acceptat 3 electroni.'],
- ['H₂O', 'mol', 'moleculă poliatomică: oxigenul pune în comun 2 electroni cu 2 atomi de H.'],
- ['NH₃', 'mol', 'moleculă poliatomică: azotul pune în comun 3 electroni (valența III).'],
- ['Cl₂', 'mol', 'moleculă diatomică: doi atomi de clor pun în comun câte un electron.'],
- ['CO₂', 'mol', 'moleculă: carbon (IV) și oxigen (II), ambele nemetale.'],
- ['CH₄', 'mol', 'moleculă: carbonul (IV) pune în comun 4 electroni cu 4 atomi de H.'],
- ['HCl', 'mol', 'moleculă diatomică: H și Cl pun în comun câte un electron.'],
- ['NaCl', 'ion', 'compus ionic: metal + nemetal, perechi de ioni Na⁺Cl⁻ (1 : 1).'],
- ['CaO', 'ion', 'compus ionic: perechi de ioni Ca²⁺O²⁻ (1 : 1).'],
- ['MgCl₂', 'ion', 'compus ionic: un ion Mg²⁺ la doi ioni Cl⁻.'],
- ['Al₂O₃', 'ion', 'compus ionic: 2 ioni Al³⁺ la 3 ioni O²⁻ (6 sarcini + și 6 sarcini −).']];
-const NAME = {pos: 'ion pozitiv', neg: 'ion negativ', mol: 'moleculă', ion: 'compus ionic'};
-const lab = document.getElementById('lab-sortare'), box = lab.querySelector('.cards-x'), cats = lab.querySelector('.cats'), out = lab.querySelector('.out');
-let mode = 'ex', deck = [], cur = 0, good = 0;
-function explore() {
-  cats.style.display = 'none';
-  box.innerHTML = IT.map((x, i) => `<button data-i="${i}">${x[0]}</button>`).join('');
-  box.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { box.querySelectorAll('[data-i]').forEach(y => y.setAttribute('aria-pressed', y === b)); const x = IT[+b.dataset.i]; out.innerHTML = `<b>${x[0]}</b>: ${x[2]}`; });
-  out.innerHTML = 'Atinge o formulă ca să afli ce este. Truc: semn + sau − sus → ion; metal + nemetal → compus ionic; doar nemetale → moleculă.';
-}
-function play() {
-  cats.style.display = 'flex';
-  if (cur >= deck.length) { box.innerHTML = ''; out.innerHTML = `<b>Gata: ${good} din ${deck.length} corecte.</b> ${good === deck.length ? 'Perfect!' : 'Recitește lecțiile la care ai greșit.'} <button data-again>Încă o dată</button>`; cats.style.display = 'none'; out.querySelector('[data-again]').onclick = start; return; }
-  box.innerHTML = `<div style="font-size:34px;font-weight:700;padding:6px 14px;border-radius:10px;background:var(--bg)">${deck[cur][0]}</div>`;
-  out.innerHTML = `<b>${cur + 1} din ${deck.length}</b> · corecte: ${good}. Ce este?`;
-}
-function start() { deck = IT.slice().sort(() => Math.random() - 0.5).slice(0, 12); cur = 0; good = 0; play(); }
-cats.querySelectorAll('[data-c]').forEach(b => b.onclick = () => {
-  if (cur >= deck.length) return; const x = deck[cur], ok = b.dataset.c === x[1]; if (ok) good++;
-  cur++;
-  const msg = `${ok ? '<span style="color:var(--good)">✔</span>' : `<span style="color:var(--bad)">✘ E ${NAME[x[1]]}.</span>`} <b>${x[0]}</b>: ${x[2]}`;
-  play(); out.innerHTML = msg + '<br>' + out.innerHTML;
-});
-lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
-  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  mode = b.dataset.m; if (mode === 'joc') start(); else explore();
-}));
-explore();
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: Laborator de recapitulare: ion, moleculă sau compus ionic?</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="tabel"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Testul" data-min="5">
 <h2 id="teste">Cum arată testul</h2>
 <p>Testul de evaluare din manual are patru subiecte (90 de puncte + 10 din oficiu):</p>
 <div class="cards"><div><b>I. Completare (20 p)</b>zece enunțuri cu un cuvânt lipsă: ionizare, compus ionic, valență, electroliți…</div><div><b>II. Alegere (20 p)</b>cinci întrebări cu un singur răspuns corect, unele cu un mic calcul.</div><div><b>III. Problemă (20 p)</b>afli o formulă din raportul atomic și faci un calcul cu moli.</div><div><b>IV. Problemă (30 p)</b>formula din procente, apoi mase de element și impurități.</div></div>
@@ -224,6 +233,9 @@ explore();
 <div class="mini" data-at="teste"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Ionii</strong> se formează prin cedare (metale → ioni pozitivi) sau acceptare (nemetale → ioni negativi) de electroni, până la configurația gazului nobil apropiat (dublet sau octet).</li>
@@ -266,10 +278,11 @@ explore();
 <li>Manualul de chimie pentru clasa a VII-a, Unitatea 4: lecțiile unității și testul de Evaluare (structura și tipurile de subiecte).</li>
 <li>Faptele noi din această pagină sunt verificate în lecțiile unității, unde găsești și sursele lor.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>ion</dt><dd>specie chimică cu sarcină electrică, formată prin cedare sau acceptare de electroni</dd>
 <dt>compus ionic</dt><dd>substanță formată din ioni de semne contrare (NaCl)</dd>
@@ -277,7 +290,7 @@ explore();
 <dt>valență</dt><dd>capacitatea de combinare a unui atom cu alți atomi</dd>
 <dt>mol</dt><dd>cantitatea de substanță cu 6,022 · 10²³ particule</dd>
 <dt>masă molară</dt><dd>masa unui mol, în g/mol</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de chimie.</p></div>
 </aside>
 </div></main>

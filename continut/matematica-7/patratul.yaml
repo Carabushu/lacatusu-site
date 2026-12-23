@@ -21,6 +21,7 @@ ghiceste:
     **b) Un pătrat rotit.** Convenția de la Viena, pe care o respectă și România, îl descrie ca **„un pătrat cu o diagonală verticală”**. Faptul că stă pe vârf nu îl transformă în romb oarecare: unghiurile lui sunt tot drepte. De fapt, pătratul **este** și romb, și dreptunghi, cum vezi în lecție.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "diagonale"
 sectiuni:
 - id: definitie
   titlu: "Ce este pătratul"

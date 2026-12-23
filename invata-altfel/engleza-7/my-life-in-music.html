@@ -21,22 +21,23 @@
 </head>
 <!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
 <body class="eng" data-lesson="my-life-in-music">
-<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Limba engleză 7</a><nav><a href="#tabel">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Limba engleză 7</a><nav><a href="#tabel">Lecția</a><a href="#test-final">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
 <section class="hero" style="background:#b4530a"><div class="wrap">
 <div>
 <p style="font-size:15px;margin-bottom:.4em">Limba engleză · Unitatea 6 · Recapitulare</p>
 <h1>Ce trebuie să știi din unitatea 6 ca să iei o notă mare la test?</h1>
 <p><strong>Recapitularea unității 6</strong> și a testului din manual (<em>Test yourself, Units 5 &amp; 6</em>): tabelul noțiunilor (present perfect continuous, simple vs. continuous, verbe frazale cu <em>out</em>, vocabularul muzicii, sugestii și sentimente, muzica Irlandei), tipurile de exerciții (alegere multiplă, dialog, vocabular, găsește greșeala, scriere, vorbire) și laboratorul de recapitulare. La final: <em>teste-u6</em> cu notă. Atinge cuvintele în italic ca să le auzi.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 19 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o notă muzicală, o bifă și un 10"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M150 90v170M150 90l90-20v170" stroke="#b4530a" stroke-width="14" fill="none" stroke-linecap="round"/><circle cx="125" cy="262" r="26" fill="#b4530a"/><circle cx="215" cy="242" r="26" fill="#b4530a"/><path d="M270 310l24 24 50-60" stroke="#f0a05a" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#tabel">Tabel</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#tabel">Tabel</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test-final">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Care propoziție e corectă?</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,46 @@
 <p><strong>a)</strong> <em>Have been</em> + verb cu -ing + <em>for</em> + durată. <em>Being</em> și <em>since</em> cu durată sunt greșeli frecvente.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-rc6">
+<h3>Laborator: recapitulare mixtă</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: vezi traducerea și auzi expresia.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../engleza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-rc6');
+// [engleză, română / regula, notă, cutia (opțional)]
+const W = [["I've been writing songs since I was ten.", "Scriu cântece de când aveam zece ani.", "have been + -ing; since"], ["She has written 200 poems.", "A scris 200 de poezii.", "rezultat → simple"], ["They released the single two weeks ago.", "Au lansat single-ul acum două săptămâni.", "trecut simplu"], ["Why don't we get him a present?", "De ce nu-i luăm un cadou?", "sugestie"], ["How about entering a competition?", "Ce zici să intri într-un concurs?", "How about + -ing"], ["We've run out of milk.", "Am rămas fără lapte.", "run out of"], ["Music makes me feel better.", "Muzica mă face să mă simt mai bine.", "make me feel"], ["The harp is a national symbol of Ireland.", "Harpa e un simbol național al Irlandei.", "Culture"]];
+const CAT = [];
+const Q0 = [{"q": "„We have ___ playing for two years.”", "o": ["been", "be", "being", "was"], "a": 0, "e": "Been."}, {"q": "Cum propui ceva politicos?", "o": ["How about a book?", "Book now!", "I book.", "A book you."], "a": 0, "e": "How about…?"}, {"q": "„Release” = …", "o": ["a lansa", "a înregistra", "a descărca", "a câștiga"], "a": 0, "e": "Release."}, {"q": "„She ___ 200 poems.” (rezultat)", "o": ["has written", "has been written", "is write", "writes been"], "a": 0, "e": "Simple."}, {"q": "Alege: „I ___ out of money.”", "o": ["'ve run", "'ve sorted", "'ve come", "'ve found"], "a": 0, "e": "Run out of."}, {"q": "Ce simbol național apare pe monedele irlandeze?", "o": ["harpa", "vioara", "toba", "fluierul"], "a": 0, "e": "Harp."}];
+const QF = "<i lang=\"en\">{0}</i> înseamnă…", BOTH = false;
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
+  EN.spune(BOTH && intors ? w[0] + ', ' + w[1] : (BOTH ? w[0] : w[0])); out.innerHTML = `<i>${EN.esc(w[0])}</i> ${BOTH ? '→' : '='} <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
+const sort = () => {
+  if (!CAT.length) return;
+  const ord = EN.amesteca(W.map((w, k) => k).filter(k => W[k][3] !== undefined)).slice(0, 12), cuv = lab.querySelector('.cuv'), o2 = lab.querySelector('.out2'), cut = lab.querySelector('.cutii');
+  let i = 0, scor = 0, gres = false;
+  cut.innerHTML = CAT.map((c, j) => `<div data-c="${j}" style="border:2px dashed var(--line,#ccc);border-radius:10px;padding:6px;min-height:60px"><b>${EN.esc(c)}</b><br></div>`).join('');
+  const arata = () => { cuv.textContent = i < ord.length ? W[ord[i]][0] : '✔'; if (i < ord.length) EN.spune(W[ord[i]][0]); else o2.innerHTML = `<b>Gata: ${scor} din ${ord.length} din prima încercare.</b> <button class="iar">Încă o dată</button>`, o2.querySelector('.iar').onclick = sort; };
+  lab.querySelectorAll('.cut button').forEach(b => b.onclick = () => { if (i >= ord.length) return; const w = W[ord[i]];
+    if (+b.dataset.c === w[3]) { if (!gres) scor++; gres = false; cut.querySelector(`[data-c="${w[3]}"]`).insertAdjacentHTML('beforeend', `<span lang="en" style="display:inline-block;margin:2px 4px">${EN.esc(w[0])}</span>`); o2.innerHTML = `<span style="color:var(--good)">✔</span> <i>${EN.esc(w[0])}</i>${w[2] ? ': ' + w[2] : ''}`; i++; arata(); }
+    else { gres = true; o2.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> ${'Gândește-te la regulă și încearcă din nou.'}`; } });
+  o2.textContent = 'În ce cutie intră?'; arata();
+};
+const Q = Q0.length ? Q0 : W.map((w, k) => { const alt = EN.amesteca(W.filter((x, j) => j !== k && x[1] !== w[1])).slice(0, 2).map(x => x[1]); const o = EN.amesteca([w[1], ...alt]); return {q: QF.replace('{0}', EN.esc(w[0])), o, a: o.indexOf(w[1]), e: `<i lang="en">${EN.esc(w[0])}</i> = ${EN.esc(w[1])}.${w[2] ? ' ' + w[2] : ''}`, spune: w[0]}; });
+EN.moduri(lab, {sort, joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
+
+
 
 <h2 id="tabel">Tabelul noțiunilor</h2>
 <table>
@@ -109,46 +150,14 @@
 </tr>
 </tbody>
 </table>
-<div class="lab" id="lab-rc6">
-<h3>Laborator: recapitulare mixtă</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
-<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: vezi traducerea și auzi expresia.</div></div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../engleza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-rc6');
-// [engleză, română / regula, notă, cutia (opțional)]
-const W = [["I've been writing songs since I was ten.", "Scriu cântece de când aveam zece ani.", "have been + -ing; since"], ["She has written 200 poems.", "A scris 200 de poezii.", "rezultat → simple"], ["They released the single two weeks ago.", "Au lansat single-ul acum două săptămâni.", "trecut simplu"], ["Why don't we get him a present?", "De ce nu-i luăm un cadou?", "sugestie"], ["How about entering a competition?", "Ce zici să intri într-un concurs?", "How about + -ing"], ["We've run out of milk.", "Am rămas fără lapte.", "run out of"], ["Music makes me feel better.", "Muzica mă face să mă simt mai bine.", "make me feel"], ["The harp is a national symbol of Ireland.", "Harpa e un simbol național al Irlandei.", "Culture"]];
-const CAT = [];
-const Q0 = [{"q": "„We have ___ playing for two years.”", "o": ["been", "be", "being", "was"], "a": 0, "e": "Been."}, {"q": "Cum propui ceva politicos?", "o": ["How about a book?", "Book now!", "I book.", "A book you."], "a": 0, "e": "How about…?"}, {"q": "„Release” = …", "o": ["a lansa", "a înregistra", "a descărca", "a câștiga"], "a": 0, "e": "Release."}, {"q": "„She ___ 200 poems.” (rezultat)", "o": ["has written", "has been written", "is write", "writes been"], "a": 0, "e": "Simple."}, {"q": "Alege: „I ___ out of money.”", "o": ["'ve run", "'ve sorted", "'ve come", "'ve found"], "a": 0, "e": "Run out of."}, {"q": "Ce simbol național apare pe monedele irlandeze?", "o": ["harpa", "vioara", "toba", "fluierul"], "a": 0, "e": "Harp."}];
-const QF = "<i lang=\"en\">{0}</i> înseamnă…", BOTH = false;
-const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
-carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
-carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
-  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
-  EN.spune(BOTH && intors ? w[0] + ', ' + w[1] : (BOTH ? w[0] : w[0])); out.innerHTML = `<i>${EN.esc(w[0])}</i> ${BOTH ? '→' : '='} <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
-const sort = () => {
-  if (!CAT.length) return;
-  const ord = EN.amesteca(W.map((w, k) => k).filter(k => W[k][3] !== undefined)).slice(0, 12), cuv = lab.querySelector('.cuv'), o2 = lab.querySelector('.out2'), cut = lab.querySelector('.cutii');
-  let i = 0, scor = 0, gres = false;
-  cut.innerHTML = CAT.map((c, j) => `<div data-c="${j}" style="border:2px dashed var(--line,#ccc);border-radius:10px;padding:6px;min-height:60px"><b>${EN.esc(c)}</b><br></div>`).join('');
-  const arata = () => { cuv.textContent = i < ord.length ? W[ord[i]][0] : '✔'; if (i < ord.length) EN.spune(W[ord[i]][0]); else o2.innerHTML = `<b>Gata: ${scor} din ${ord.length} din prima încercare.</b> <button class="iar">Încă o dată</button>`, o2.querySelector('.iar').onclick = sort; };
-  lab.querySelectorAll('.cut button').forEach(b => b.onclick = () => { if (i >= ord.length) return; const w = W[ord[i]];
-    if (+b.dataset.c === w[3]) { if (!gres) scor++; gres = false; cut.querySelector(`[data-c="${w[3]}"]`).insertAdjacentHTML('beforeend', `<span lang="en" style="display:inline-block;margin:2px 4px">${EN.esc(w[0])}</span>`); o2.innerHTML = `<span style="color:var(--good)">✔</span> <i>${EN.esc(w[0])}</i>${w[2] ? ': ' + w[2] : ''}`; i++; arata(); }
-    else { gres = true; o2.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> ${'Gândește-te la regulă și încearcă din nou.'}`; } });
-  o2.textContent = 'În ce cutie intră?'; arata();
-};
-const Q = Q0.length ? Q0 : W.map((w, k) => { const alt = EN.amesteca(W.filter((x, j) => j !== k && x[1] !== w[1])).slice(0, 2).map(x => x[1]); const o = EN.amesteca([w[1], ...alt]); return {q: QF.replace('{0}', EN.esc(w[0])), o, a: o.indexOf(w[1]), e: `<i lang="en">${EN.esc(w[0])}</i> = ${EN.esc(w[1])}.${w[2] ? ' ' + w[2] : ''}`, spune: w[0]}; });
-EN.moduri(lab, {sort, joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: 10})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: recapitulare mixtă</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="tabel"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Testul, Teste" data-min="5">
 <h2 id="test">Cum arată testul</h2>
 <p>Testul din manual (<em>Test yourself, Units 5 &amp; 6</em> și pagina <em>Let's practise!</em>) are:</p>
 <ol>
@@ -173,6 +182,9 @@ EN.moduri(lab, {sort, joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: 
 
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Present perfect continuous</strong>: <strong>have / has + been + -ing</strong>; <strong>for</strong> + durată, <strong>since</strong> + moment.</li>
@@ -200,7 +212,7 @@ EN.moduri(lab, {sort, joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: 
 <li><s>„We've run out money.”</s> <strong>We've run out <strong>of</strong> money.</strong></li>
 </ul>
 
-<h2 id="test">Verifică-te</h2>
+<h2 id="test-final">Verifică-te</h2>
 <p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
 <div id="quiz"></div>
 <p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u6.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 6).</p>
@@ -211,10 +223,11 @@ EN.moduri(lab, {sort, joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: 
 <ul class="src">
 <li>Manualul de limba engleză pentru clasa a VII-a, Unitatea 6 și „Test yourself, Units 5 &amp; 6”. Tipurile de exerciții sunt descrise de noi; exemplele sunt rescrise.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>present perfect continuous</dt><dd>have / has been + -ing</dd>
 <dt>release</dt><dd>a lansa</dd>
@@ -222,7 +235,7 @@ EN.moduri(lab, {sort, joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: 
 <dt>suggestion</dt><dd>sugestie</dd>
 <dt>run out of</dt><dd>a rămâne fără</dd>
 <dt>oral tradition</dt><dd>tradiție orală</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de engleză.</p></div>
 </aside>
 </div></main>

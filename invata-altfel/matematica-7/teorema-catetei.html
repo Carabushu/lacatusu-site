@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 7 · Lecția 2 din 5</p>
 <h1>De ce „cateta la pătrat” este ipotenuza înmulțită cu proiecția ei?</h1>
 <p>Descoperi că înălțimea dusă pe ipotenuză taie triunghiul în <strong>trei triunghiuri asemenea</strong>, de unde vine <strong>teorema catetei</strong>: <strong>AB² = BC · BD</strong>. La final vezi și cum se văd geometric cele trei medii ale lui Pitagora.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un triunghi dreptunghic ABC cu înălțimea AD; cateta AB și proiecția ei BD sunt evidențiate">
 <path d="M50 290 L150 150 L350 290Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
@@ -41,11 +41,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#asemenea">Asemănare</a><a href="#teorema">Teorema</a><a href="#reciproce">Reciproce</a><a href="#medii">Medii</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#asemenea">Asemănare</a><a href="#teorema">Teorema</a><a href="#reciproce">Reciproce</a><a href="#medii">Medii</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Într-un triunghi dreptunghic, ipotenuza are 25 cm, iar proiecția unei catete pe ea are 9 cm. Cât crezi că este acea catetă?</p>
 <div class="ghici" data-ok="a">
@@ -56,69 +57,8 @@
 </details>
 </div>
 
-<h2 id="asemenea">Trei triunghiuri asemenea</h2>
-<p>Ia un triunghi ABC, dreptunghic în <strong>A</strong>, și duce înălțimea <strong>AD</strong>, D ∈ BC. Decupează triunghiurile de-a lungul lui AD și vei vedea trei triunghiuri dreptunghice: <strong>ABC</strong>, <strong>DBA</strong> și <strong>DAC</strong>.</p>
-<ul>
-<li>ΔDBA și ΔABC au <strong>unghiul B comun</strong> și câte un unghi drept ⇒ ΔDBA ∼ ΔABC.</li>
-<li>ΔDAC și ΔABC au <strong>unghiul C comun</strong> și câte un unghi drept ⇒ ΔDAC ∼ ΔABC.</li>
-</ul>
-<p>Cazul de asemănare folosit este <strong>U.U.</strong> (două unghiuri congruente). Urmărește pașii:</p>
-<div class="lab pasi" id="anim-cat">
-<h3>Animație: de unde vine AB² = BC · BD</h3>
-<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiul dreptunghic ABC cu înălțimea AD; se arată că triunghiurile DBA și DAC sunt asemenea cu ABC">
-<g id="anim-cat-g" font-family="Georgia,serif"></g>
-</svg>
-<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
-</div>
-<script src="../pasi.js"></script>
-<script>
-{
-const g = document.getElementById('anim-cat-g'), u = Pasi.unelte(g);
-const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
-const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
-const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
-const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
-const B = [50, 235], C = [350, 235], D = [160, 235], A = [160, 235 - Math.sqrt(110 * 190)];
-
-poli([B, A, D], {fill: '#0b4f8a', 'fill-opacity': .3, 'data-p': 'tb'});
-poli([A, C, D], {fill: '#d4730a', 'fill-opacity': .3, 'data-p': 'tc'});
-poli([B, A, C], {fill: 'none', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
-seg(A, D, {stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-dasharray': '7 5'});
-u.drept(A, B, C, {}); u.drept(D, A, C, {});
-u.unghi(B, A, C, {r: 34, c: '#c1121f', p: 'ub', text: 'B'});
-u.unghi(C, A, B, {r: 34, c: '#2a9d4a', p: 'uc', text: 'C'});
-nm(A, 'A', -2, -12); nm(B, 'B', -10, 24); nm(C, 'C', 10, 24); nm(D, 'D', 0, 26);
-txt(230, 50, 'ΔDBA ~ ΔABC', {'data-p': 'c1', 'font-weight': 700});
-txt(230, 76, 'DB / AB = AB / BC', {'data-p': 'c1b'});
-txt(230, 102, 'AB² = BC · BD', {'data-p': 'c1c', 'font-weight': 700, fill: 'var(--acc)'});
-txt(230, 138, 'ΔDAC ~ ΔABC', {'data-p': 'c2', 'font-weight': 700});
-txt(230, 164, 'DC / AC = AC / BC', {'data-p': 'c2b'});
-txt(230, 190, 'AC² = BC · CD', {'data-p': 'c2c', 'font-weight': 700, fill: 'var(--acc)'});
-Pasi.porneste(document.getElementById('anim-cat'), {
-  start: {tb: {o: 0}, tc: {o: 0}, ub: {o: 0}, uc: {o: 0}, c1: {o: 0}, c1b: {o: 0}, c1c: {o: 0}, c2: {o: 0}, c2b: {o: 0}, c2c: {o: 0}},
-  pasi: [
-    {titlu: 'Triunghiul și înălțimea', text: 'ΔABC este dreptunghic în A, iar AD este înălțimea pe ipotenuză. Acum vezi <b>trei</b> triunghiuri dreptunghice: ABC, DBA și DAC.'},
-    {titlu: 'Unghiul comun B', text: 'ΔDBA (albastru) și ΔABC au <b>unghiul B comun</b> și câte un unghi drept (în D, respectiv în A). Deci sunt asemenea (U.U.).', fa: {tb: {o: 1}, ub: {o: 1}, c1: {o: 1, d: 300}}},
-    {titlu: 'Prima catetă', text: 'Din asemănare, raportul laturilor care se corespund: DB / AB = AB / BC. De aici <b>AB² = BC · BD</b>.', fa: {c1b: {o: 1}, c1c: {o: 1, d: 300}}},
-    {titlu: 'Unghiul comun C', text: 'La fel, ΔDAC (portocaliu) și ΔABC au <b>unghiul C comun</b> și câte un unghi drept: sunt asemenea.', fa: {tb: {o: 0}, ub: {o: 0}, tc: {o: 1}, uc: {o: 1}, c2: {o: 1, d: 300}}},
-    {titlu: 'A doua catetă', text: 'DC / AC = AC / BC, deci <b>AC² = BC · CD</b>. Fiecare catetă la pătrat este ipotenuza înmulțită cu proiecția ei.', fa: {c2b: {o: 1}, c2c: {o: 1, d: 300}}},
-  ]
-});
-
-}
-</script>
-
-
-<div class="box"><h3>Notă istorică</h3><p>Rezultatul apare în <strong>Elementele</strong> lui Euclid, Cartea a VI-a, Propoziția 8: într-un triunghi dreptunghic, înălțimea pe ipotenuză îl împarte în două triunghiuri asemenea între ele și cu triunghiul inițial. De la această propoziție pornesc teorema înălțimii și teorema catetei.</p></div>
-
-<div class="mini" data-at="asemenea"></div>
-
-
-<h2 id="teorema">Teorema catetei</h2>
-<div class="box"><h3>Teorema catetei</h3><p>Într-un triunghi dreptunghic, <strong>pătratul unei catete</strong> este egal cu <strong>produsul dintre ipotenuză și proiecția catetei pe ipotenuză</strong>.</p>
-<p>În ΔABC (∢A = 90°, AD ⊥ BC): <strong>AB² = BC · BD</strong> și <strong>AC² = BC · CD</strong>.</p></div>
-<p><strong>De ce?</strong> Din ΔDBA ∼ ΔABC rezultă DB / AB = AB / BC, adică AB² = BC · BD. La fel, din ΔDAC ∼ ΔABC: DC / AC = AC / BC, deci AC² = BC · CD.</p>
-<p>Mută punctul A și compară pătratul catetei cu produsul:</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-catete">
 <h3>Laborator: teorema catetei</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
@@ -222,6 +162,75 @@ draw();
 }
 </script>
 
+
+
+<h2 id="asemenea">Trei triunghiuri asemenea</h2>
+<p>Ia un triunghi ABC, dreptunghic în <strong>A</strong>, și duce înălțimea <strong>AD</strong>, D ∈ BC. Decupează triunghiurile de-a lungul lui AD și vei vedea trei triunghiuri dreptunghice: <strong>ABC</strong>, <strong>DBA</strong> și <strong>DAC</strong>.</p>
+<ul>
+<li>ΔDBA și ΔABC au <strong>unghiul B comun</strong> și câte un unghi drept ⇒ ΔDBA ∼ ΔABC.</li>
+<li>ΔDAC și ΔABC au <strong>unghiul C comun</strong> și câte un unghi drept ⇒ ΔDAC ∼ ΔABC.</li>
+</ul>
+<p>Cazul de asemănare folosit este <strong>U.U.</strong> (două unghiuri congruente). Urmărește pașii:</p>
+<div class="lab pasi" id="anim-cat">
+<h3>Animație: de unde vine AB² = BC · BD</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Triunghiul dreptunghic ABC cu înălțimea AD; se arată că triunghiurile DBA și DAC sunt asemenea cu ABC">
+<g id="anim-cat-g" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('anim-cat-g'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0], y1: A[1], x2: B[0], y2: B[1], stroke: 'currentColor', 'stroke-width': 3, 'stroke-linecap': 'round'}, at));
+const nm = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: P[0] + dx, y: P[1] + dy, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 18, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.join(',')).join(' ')}, at));
+const B = [50, 235], C = [350, 235], D = [160, 235], A = [160, 235 - Math.sqrt(110 * 190)];
+
+poli([B, A, D], {fill: '#0b4f8a', 'fill-opacity': .3, 'data-p': 'tb'});
+poli([A, C, D], {fill: '#d4730a', 'fill-opacity': .3, 'data-p': 'tc'});
+poli([B, A, C], {fill: 'none', stroke: 'currentColor', 'stroke-width': 3, 'stroke-linejoin': 'round'});
+seg(A, D, {stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-dasharray': '7 5'});
+u.drept(A, B, C, {}); u.drept(D, A, C, {});
+u.unghi(B, A, C, {r: 34, c: '#c1121f', p: 'ub', text: 'B'});
+u.unghi(C, A, B, {r: 34, c: '#2a9d4a', p: 'uc', text: 'C'});
+nm(A, 'A', -2, -12); nm(B, 'B', -10, 24); nm(C, 'C', 10, 24); nm(D, 'D', 0, 26);
+txt(230, 50, 'ΔDBA ~ ΔABC', {'data-p': 'c1', 'font-weight': 700});
+txt(230, 76, 'DB / AB = AB / BC', {'data-p': 'c1b'});
+txt(230, 102, 'AB² = BC · BD', {'data-p': 'c1c', 'font-weight': 700, fill: 'var(--acc)'});
+txt(230, 138, 'ΔDAC ~ ΔABC', {'data-p': 'c2', 'font-weight': 700});
+txt(230, 164, 'DC / AC = AC / BC', {'data-p': 'c2b'});
+txt(230, 190, 'AC² = BC · CD', {'data-p': 'c2c', 'font-weight': 700, fill: 'var(--acc)'});
+Pasi.porneste(document.getElementById('anim-cat'), {
+  start: {tb: {o: 0}, tc: {o: 0}, ub: {o: 0}, uc: {o: 0}, c1: {o: 0}, c1b: {o: 0}, c1c: {o: 0}, c2: {o: 0}, c2b: {o: 0}, c2c: {o: 0}},
+  pasi: [
+    {titlu: 'Triunghiul și înălțimea', text: 'ΔABC este dreptunghic în A, iar AD este înălțimea pe ipotenuză. Acum vezi <b>trei</b> triunghiuri dreptunghice: ABC, DBA și DAC.'},
+    {titlu: 'Unghiul comun B', text: 'ΔDBA (albastru) și ΔABC au <b>unghiul B comun</b> și câte un unghi drept (în D, respectiv în A). Deci sunt asemenea (U.U.).', fa: {tb: {o: 1}, ub: {o: 1}, c1: {o: 1, d: 300}}},
+    {titlu: 'Prima catetă', text: 'Din asemănare, raportul laturilor care se corespund: DB / AB = AB / BC. De aici <b>AB² = BC · BD</b>.', fa: {c1b: {o: 1}, c1c: {o: 1, d: 300}}},
+    {titlu: 'Unghiul comun C', text: 'La fel, ΔDAC (portocaliu) și ΔABC au <b>unghiul C comun</b> și câte un unghi drept: sunt asemenea.', fa: {tb: {o: 0}, ub: {o: 0}, tc: {o: 1}, uc: {o: 1}, c2: {o: 1, d: 300}}},
+    {titlu: 'A doua catetă', text: 'DC / AC = AC / BC, deci <b>AC² = BC · CD</b>. Fiecare catetă la pătrat este ipotenuza înmulțită cu proiecția ei.', fa: {c2b: {o: 1}, c2c: {o: 1, d: 300}}},
+  ]
+});
+
+}
+</script>
+
+
+<div class="box"><h3>Notă istorică</h3><p>Rezultatul apare în <strong>Elementele</strong> lui Euclid, Cartea a VI-a, Propoziția 8: într-un triunghi dreptunghic, înălțimea pe ipotenuză îl împarte în două triunghiuri asemenea între ele și cu triunghiul inițial. De la această propoziție pornesc teorema înălțimii și teorema catetei.</p></div>
+
+<div class="mini" data-at="asemenea"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Teorema, Reciproce, Medii" data-min="7">
+<h2 id="teorema">Teorema catetei</h2>
+<div class="box"><h3>Teorema catetei</h3><p>Într-un triunghi dreptunghic, <strong>pătratul unei catete</strong> este egal cu <strong>produsul dintre ipotenuză și proiecția catetei pe ipotenuză</strong>.</p>
+<p>În ΔABC (∢A = 90°, AD ⊥ BC): <strong>AB² = BC · BD</strong> și <strong>AC² = BC · CD</strong>.</p></div>
+<p><strong>De ce?</strong> Din ΔDBA ∼ ΔABC rezultă DB / AB = AB / BC, adică AB² = BC · BD. La fel, din ΔDAC ∼ ΔABC: DC / AC = AC / BC, deci AC² = BC · CD.</p>
+<p>Mută punctul A și compară pătratul catetei cu produsul:</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: teorema catetei</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 <p><strong>Atenție la proiecție:</strong> pentru cateta AB folosești proiecția <strong>BD</strong> (cea care are capătul B), iar pentru AC folosești <strong>CD</strong>.</p>
 <div class="mini" data-at="teorema"></div>
 
@@ -354,6 +363,9 @@ draw();
 <div class="mini" data-at="medii"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Probleme" data-min="4">
 <h2 id="probleme">Probleme ca la test</h2>
 <div class="box rez"><h3>Exemplu rezolvat: catetele din proiecții</h3><p>În ΔABC, ∢A = 90°, AD ⊥ BC, BC = 25 cm și AB = 15 cm. Află BD, AC și AD.</p><ol class="rez-pasi"><li>Teorema catetei: <strong>AB² = BC · BD</strong> ⇒ 225 = 25 · BD ⇒ <strong>BD = 9 cm</strong>.</li><li>CD = BC − BD = 25 − 9 = 16 cm. Atunci <strong>AC² = BC · CD</strong> = 25 · 16 = 400, deci <strong>AC = 20 cm</strong>.</li><li>Teorema înălțimii: AD² = BD · CD = 9 · 16 = 144, deci <strong>AD = 12 cm</strong>.</li></ol></div>
 
@@ -373,6 +385,9 @@ draw();
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Înălțimea AD pe ipotenuză creează <strong>trei triunghiuri asemenea</strong>: ABC, DBA, DAC (cazul <strong>U.U.</strong>).</li>
@@ -414,17 +429,18 @@ draw();
 <li><a href="https://en.wikipedia.org/wiki/Geometric_mean_theorem">Geometric mean theorem</a> (Wikipedia): teorema înălțimii și legătura cu Elementele lui Euclid, Cartea a VI-a, Propoziția 8.</li>
 <li><a href="https://en.wikipedia.org/wiki/Romanian_Mathematical_Society">Romanian Mathematical Society</a> (Wikipedia): societatea a fost recunoscută prin lege la 5 aprilie 1910.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>proiecția catetei pe ipotenuză</dt><dd>segmentul de pe ipotenuză cuprins între vârf și piciorul înălțimii</dd>
 <dt>triunghiuri asemenea</dt><dd>triunghiuri cu unghiuri congruente și laturi proporționale</dd>
 <dt>medie aritmetică</dt><dd>(a + b) : 2</dd>
 <dt>medie armonică</dt><dd>2ab : (a + b)</dd>
 <dt>inegalitatea mediilor</dt><dd>mediile a, g și h ale numerelor pozitive respectă ordinea h ≤ g ≤ a</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

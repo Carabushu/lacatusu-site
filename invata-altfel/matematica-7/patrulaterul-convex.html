@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Lecția 1 din 8</p>
 <h1>De ce fac unghiurile oricărei foi rupte în patru colțuri tot 360°?</h1>
 <p>Afli ce este un <strong>patrulater</strong>, cum deosebești un patrulater <strong>convex</strong> de unul <strong>concav</strong>, cum se numesc laturile, unghiurile și diagonalele lui și de ce suma unghiurilor unui patrulater convex este <strong>360°</strong>.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 27 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un patrulater ABCD tăiat de diagonala AC în două triunghiuri; 180° plus 180° fac 360°">
 <path d="M60 300 L330 320 L300 110 L110 80Z" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
@@ -37,11 +37,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#ce-este">Patrulaterul</a><a href="#convex">Convex</a><a href="#elemente">Elemente</a><a href="#suma">Suma unghiurilor</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#ce-este">Patrulaterul</a><a href="#convex">Convex</a><a href="#elemente">Elemente</a><a href="#suma">Suma unghiurilor</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Ai un patrulater convex cu trei unghiuri de 70°, 80° și 100°. Cât măsoară al patrulea unghi?</p>
 <div class="ghici" data-ok="b">
@@ -52,21 +53,8 @@
 </details>
 </div>
 
-<h2 id="ce-este">Ce este un patrulater</h2>
-<p>Ia patru puncte A, B, C, D, astfel încât <strong>oricare trei să fie necoliniare</strong>, și unește-le în ordine: AB, BC, CD, DA. Dacă segmentele AB și CD nu au niciun punct comun și nici BC și DA nu au, figura formată se numește <strong>patrulaterul ABCD</strong>.</p>
-<div class="cards"><div><b>Vârfuri</b>punctele A, B, C, D.</div><div><b>Notare</b>literele vârfurilor, scrise în ordine circulară: ABCD = BCDA = CDAB = DABC = ADCB = DCBA = …</div><div><b>Nu e patrulater</b>dacă trei vârfuri sunt coliniare sau dacă două laturi se intersectează („fundița” de forma lui X).</div></div>
-<p>Atenție la ordinea literelor: cu aceleași patru puncte, ABCD poate să nu fie patrulater (laturile se taie), dar <strong>ABDC</strong> poate fi. Ordinea spune ce vârfuri unești.</p>
-<p>Cuvântul vine din latină: <em>quattuor</em> înseamnă „patru”, iar <em>latus</em> înseamnă „latură”.</p>
-<div class="mini" data-at="ce-este"></div>
-
-
-<h2 id="convex">Convex sau concav</h2>
-<p>Ia o latură a patrulaterului și prelungește-o până devine o dreaptă. Dacă, oricare latură ai lua, <strong>celelalte două vârfuri rămân de aceeași parte a dreptei</strong>, patrulaterul este <strong>convex</strong>.</p>
-<div class="box"><h3>Definiția de la test</h3><p><strong>Patrulaterul convex</strong> este patrulaterul în care dreapta determinată de oricare două vârfuri alăturate <strong>nu separă</strong> celelalte două vârfuri.</p>
-<p>Un patrulater care nu este convex se numește <strong>patrulater concav</strong>: există o latură a cărei dreaptă lasă un vârf de o parte și altul de cealaltă parte.</p></div>
-<p>Cum îl recunoști repede: patrulaterul concav are un colț „scobit” (<em>concavus</em> înseamnă în latină „scobit”, iar <em>convexus</em> înseamnă „bombat”). La un patrulater convex, <strong>diagonalele se intersectează</strong> într-un punct din interior; la unul concav, o diagonală iese în afara figurii.</p>
-<div class="cards"><div><b>Interiorul</b>Int(ABCD): punctele din plan „închise” de laturi.</div><div><b>Exteriorul</b>Ext(ABCD): punctele care nu sunt nici pe laturi, nici în interior.</div><div><b>Convex</b>oricare două puncte din interior pot fi unite cu un segment care rămâne în interior.</div></div>
-
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-patrulater">
 <h3>Laborator: trage de vârfuri</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocări</button></div>
@@ -162,6 +150,27 @@ draw();
 }
 </script>
 
+
+
+<h2 id="ce-este">Ce este un patrulater</h2>
+<p>Ia patru puncte A, B, C, D, astfel încât <strong>oricare trei să fie necoliniare</strong>, și unește-le în ordine: AB, BC, CD, DA. Dacă segmentele AB și CD nu au niciun punct comun și nici BC și DA nu au, figura formată se numește <strong>patrulaterul ABCD</strong>.</p>
+<div class="cards"><div><b>Vârfuri</b>punctele A, B, C, D.</div><div><b>Notare</b>literele vârfurilor, scrise în ordine circulară: ABCD = BCDA = CDAB = DABC = ADCB = DCBA = …</div><div><b>Nu e patrulater</b>dacă trei vârfuri sunt coliniare sau dacă două laturi se intersectează („fundița” de forma lui X).</div></div>
+<p>Atenție la ordinea literelor: cu aceleași patru puncte, ABCD poate să nu fie patrulater (laturile se taie), dar <strong>ABDC</strong> poate fi. Ordinea spune ce vârfuri unești.</p>
+<p>Cuvântul vine din latină: <em>quattuor</em> înseamnă „patru”, iar <em>latus</em> înseamnă „latură”.</p>
+<div class="mini" data-at="ce-este"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Convex, Elemente" data-min="6">
+<h2 id="convex">Convex sau concav</h2>
+<p>Ia o latură a patrulaterului și prelungește-o până devine o dreaptă. Dacă, oricare latură ai lua, <strong>celelalte două vârfuri rămân de aceeași parte a dreptei</strong>, patrulaterul este <strong>convex</strong>.</p>
+<div class="box"><h3>Definiția de la test</h3><p><strong>Patrulaterul convex</strong> este patrulaterul în care dreapta determinată de oricare două vârfuri alăturate <strong>nu separă</strong> celelalte două vârfuri.</p>
+<p>Un patrulater care nu este convex se numește <strong>patrulater concav</strong>: există o latură a cărei dreaptă lasă un vârf de o parte și altul de cealaltă parte.</p></div>
+<p>Cum îl recunoști repede: patrulaterul concav are un colț „scobit” (<em>concavus</em> înseamnă în latină „scobit”, iar <em>convexus</em> înseamnă „bombat”). La un patrulater convex, <strong>diagonalele se intersectează</strong> într-un punct din interior; la unul concav, o diagonală iese în afara figurii.</p>
+<div class="cards"><div><b>Interiorul</b>Int(ABCD): punctele din plan „închise” de laturi.</div><div><b>Exteriorul</b>Ext(ABCD): punctele care nu sunt nici pe laturi, nici în interior.</div><div><b>Convex</b>oricare două puncte din interior pot fi unite cu un segment care rămâne în interior.</div></div>
+
+<p class="lab-inapoi"><a href="#incearca">Laborator: trage de vârfuri</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 <p>Și fără raportor: rupe cele patru colțuri ale foii și lipește-le în jurul unui punct.</p>
 <div class="lab" id="lab-colturi">
 <h3>Laborator: rupe colțurile foii</h3>
@@ -359,6 +368,9 @@ deseneaza();
 <div class="mini" data-at="elemente"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Suma unghiurilor, Probleme" data-min="8">
 <h2 id="suma">Suma unghiurilor: 360°</h2>
 <div class="box"><h3>Teorema</h3><p><strong>Suma măsurilor unghiurilor unui patrulater convex este 360°:</strong> ∢A + ∢B + ∢C + ∢D = 360°.</p></div>
 <p><strong>De ce?</strong> Desenează diagonala AC. Ea taie patrulaterul în două triunghiuri, ABC și ADC. Suma unghiurilor fiecărui triunghi este 180°:</p>
@@ -429,6 +441,9 @@ Pasi.porneste(document.getElementById('anim-diag'), {
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Patrulaterul ABCD</strong>: patru puncte, oricare trei necoliniare, unite în ordine prin segmentele AB, BC, CD, DA, care nu se intersectează (AB cu CD, BC cu DA).</li>
@@ -472,10 +487,11 @@ Pasi.porneste(document.getElementById('anim-diag'), {
 <li><a href="https://en.wikipedia.org/wiki/List_of_International_Mathematical_Olympiads">List of International Mathematical Olympiads</a> (Wikipedia): prima ediție, 1959, Brașov și București, 7 țări, România pe primul loc; edițiile găzduite de România (1959, 1960, 1969, 1978, 1999, 2018).</li>
 <li><a href="https://www.imo-official.org/year_info.aspx?year=1959">IMO 1959</a> (site-ul oficial al olimpiadei).</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>patrulater convex</dt><dd>dreapta prin oricare două vârfuri alăturate nu separă celelalte două vârfuri</dd>
 <dt>patrulater concav</dt><dd>patrulater care nu este convex (are un colț „scobit”)</dd>
@@ -483,7 +499,7 @@ Pasi.porneste(document.getElementById('anim-diag'), {
 <dt>unghiuri consecutive</dt><dd>unghiuri cu o latură comună a patrulaterului (∢A și ∢B)</dd>
 <dt>diagonală</dt><dd>segment care unește două vârfuri opuse (AC, BD)</dd>
 <dt>perimetru</dt><dd>suma lungimilor laturilor: P = AB + BC + CD + DA</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

@@ -21,7 +21,7 @@ if (slug) {
   const citita = () => { const x = load(); x.l = x.l || {}; const r = x.l[slug] = x.l[slug] || {}; if (!r.c) { r.c = 1; save(x); } };
   const t = document.getElementById('pescurt');
   if (t && 'IntersectionObserver' in window) {
-    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { citita(); io.disconnect(); } });
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting && e.intersectionRect.height > 0)) { citita(); io.disconnect(); } });
     io.observe(t);
   } else citita();
   document.addEventListener('quiz-final', e => {

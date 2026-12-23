@@ -24,6 +24,7 @@ ghiceste:
     **b) 60°.** OA și OB sunt raze, deci OA = OB = 5 cm, iar AB = 5 cm: triunghiul AOB este **echilateral**, cu toate unghiurile de 60°. Ideea asta apare des în probleme: o coardă egală cu raza „vede” din centru un unghi de 60°.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "coarde"
 sectiuni:
 - id: cercul
   titlu: "Cercul, interiorul, exteriorul și discul"

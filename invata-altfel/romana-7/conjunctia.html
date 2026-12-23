@@ -27,18 +27,19 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba română · Unitatea 1 · Lecția 10 din 18</p>
 <h1>„Sau vii, sau pleci.” Cum își dau seama cuvinte mici ca „sau”, „dar”, „deci” ce fel de legătură fac?</h1>
 <p>Recunoști <strong>conjuncția</strong>, felurile ei (<strong>copulativă, disjunctivă, adversativă, concluzivă</strong>) și regulile de <strong>virgulă</strong> din jurul ei.</p>
-<div class="meta"><span>cam 30 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 17 minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Verigi legate">
 <g fill="none" stroke="#fff" stroke-width="22"><rect x="40" y="150" width="130" height="80" rx="40"/><rect x="140" y="170" width="130" height="80" rx="40" stroke="#ffd166"/><rect x="240" y="150" width="120" height="80" rx="40"/></g>
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#felurile">Felurile</a><a href="#virgula">Virgula</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#felurile">Felurile</a><a href="#virgula">Virgula</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Care propoziție conține o conjuncție adversativă?</p>
 <div class="ghici" data-ok="b">
@@ -48,6 +49,41 @@
 <p><strong>b)</strong> <em>Însă</em> exprimă <strong>opoziția</strong>, deci e <strong>adversativă</strong>. <em>Și</em> e copulativă, iar perechea <em>sau… sau</em> e disjunctivă.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<style>#lab-ro1j .tw{font:inherit;font-size:17px;min-height:44px;line-height:1.45;text-align:left;padding:4px 8px;margin:6px 0;display:block;width:100%;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-ro1j .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-ro1j .tw.ok{border:2px solid var(--good)}#lab-ro1j .tw.sel{background:var(--acc);color:#fff}#lab-ro1j .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style><div class="lab" id="lab-ro1j">
+<h3>Laborator: ce fel de conjuncție?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce fel de conjuncție?</button></div>
+<div class="list"><button class="tw">Ana și Dan au venit.</button><button class="tw">Nu am citit nici cartea, nici articolul.</button><button class="tw">Vii ori rămâi?</button><button class="tw">Fie plec eu, fie pleci tu.</button><button class="tw">Am căutat, dar n-am găsit nimic.</button><button class="tw">Nu sunt obosit, ci doar flămând.</button><button class="tw">Am învățat mult, deci sunt liniștită.</button></div><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge o propoziție ca să afli ce fel de conjuncție conține.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Propozițiile sunt scrise de noi, pentru exercițiu.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-ro1j'), out = lab.querySelector('.out'), C = {"cop": "copulativă", "dis": "disjunctivă", "adv": "adversativă", "con": "concluzivă"}, T = [["cop", "Și exprimă asocierea."], ["cop", "Nici = copulativă."], ["dis", "Ori exprimă alternativa."], ["dis", "Fie… fie = disjunctive în pereche."], ["adv", "Dar exprimă opoziția."], ["adv", "Ci = adversativă."], ["con", "Deci arată concluzia."]], START = "Atinge o propoziție ca să afli ce fel de conjuncție conține.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>
+
+
 
 <h2 id="felurile">Conjuncția și felurile ei</h2>
 <p><strong>Conjuncția</strong> este partea de vorbire <strong>neflexibilă</strong> care <strong>leagă</strong>, în propoziție, două părți de propoziție <strong>de același fel</strong>, iar în frază, două propoziții de același fel sau diferite.</p>
@@ -89,41 +125,14 @@
 </tbody>
 </table>
 <p>Alte conjuncții <strong>nu sunt coordonatoare</strong>: ele leagă propoziții <strong>diferite</strong> ca fel (<em>că, să, dacă, fiindcă, deși, încât</em>).</p>
-<style>#lab-ro1j .tw{font:inherit;font-size:17px;min-height:44px;line-height:1.45;text-align:left;padding:4px 8px;margin:6px 0;display:block;width:100%;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-ro1j .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-ro1j .tw.ok{border:2px solid var(--good)}#lab-ro1j .tw.sel{background:var(--acc);color:#fff}#lab-ro1j .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style><div class="lab" id="lab-ro1j">
-<h3>Laborator: ce fel de conjuncție?</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce fel de conjuncție?</button></div>
-<div class="list"><button class="tw">Ana și Dan au venit.</button><button class="tw">Nu am citit nici cartea, nici articolul.</button><button class="tw">Vii ori rămâi?</button><button class="tw">Fie plec eu, fie pleci tu.</button><button class="tw">Am căutat, dar n-am găsit nimic.</button><button class="tw">Nu sunt obosit, ci doar flămând.</button><button class="tw">Am învățat mult, deci sunt liniștită.</button></div><div class="ctrl"></div>
-<div class="out" aria-live="polite">Atinge o propoziție ca să afli ce fel de conjuncție conține.</div>
-<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Propozițiile sunt scrise de noi, pentru exercițiu.</p>
-</div>
-<script>
-{
-const lab = document.getElementById('lab-ro1j'), out = lab.querySelector('.out'), C = {"cop": "copulativă", "dis": "disjunctivă", "adv": "adversativă", "con": "concluzivă"}, T = [["cop", "Și exprimă asocierea."], ["cop", "Nici = copulativă."], ["dis", "Ori exprimă alternativa."], ["dis", "Fie… fie = disjunctive în pereche."], ["adv", "Dar exprimă opoziția."], ["adv", "Ci = adversativă."], ["con", "Deci arată concluzia."]], START = "Atinge o propoziție ca să afli ce fel de conjuncție conține.";
-const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
-let mode = 'ex', i = 0, score = 0, miss = false;
-ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
-const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
-const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
-  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Alege de pe butoane.`; } };
-tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
-ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
-    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
-  if (i >= tw.length) return;
-  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
-    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
-  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
-lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
-  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
-  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: ce fel de conjuncție?</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="felurile"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Virgula" data-min="4">
 <h2 id="virgula">Conjuncția și virgula</h2>
 <div class="cards"><div><b>Adversative</b>înainte de ele se pune <strong>mereu virgulă</strong>: Te-am căutat<strong>,</strong> însă nu te-am găsit.</div><div><b>Însă în mijlocul propoziției</b>nu se izolează: Colegul tău a sosit, al meu <strong>însă</strong> întârzie.</div><div><b>Disjunctive în pereche</b>al doilea termen e precedat de <strong>virgulă</strong>: Sau vii<strong>,</strong> sau pleci.</div><div><b>Deci</b>în interiorul propoziției <strong>nu</strong> se desparte prin virgulă: Am început <strong>deci</strong> lecția.</div></div>
 
@@ -134,6 +143,9 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 <div class="mini" data-at="virgula"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Conjuncția</strong> = parte de vorbire <strong>neflexibilă</strong> care <strong>leagă</strong> părți de propoziție sau propoziții.</li>
@@ -171,17 +183,18 @@ lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => 
 <ul class="src">
 <li>Manualul de limba și literatura română pentru clasa a VII-a, Unitatea I, Lecția 10 (Repere și aplicații).</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>conjuncție</dt><dd>cuvânt neflexibil care leagă propoziții sau părți de propoziție</dd>
 <dt>copulativ</dt><dd>care exprimă asocierea (și, nici)</dd>
 <dt>disjunctiv</dt><dd>care exprimă alternativa (sau, ori)</dd>
 <dt>adversativ</dt><dd>care exprimă opoziția (dar, iar, ci, însă)</dd>
 <dt>concluziv</dt><dd>care arată o concluzie (deci)</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de română.</p></div>
 </aside>
 </div></main>

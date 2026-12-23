@@ -27,6 +27,7 @@ ghiceste:
   variante: "a) amândouă au prea mult hormon tiroidian · b) prima are prea mult, a doua prea puțin: gușa apare în ambele cazuri · c) gușa nu are legătură cu hormonii"
   raspuns: |
     **b)** Gușa înseamnă doar că tiroida s-a **mărit**. Se poate mări când face **prea mult** hormon, dar și când face **prea puțin** și „se străduiește” să compenseze. Restul semnelor îți spun care e problema: slăbire și căldură = prea mult; îngrășare și frig = prea puțin.
+laborator_start: "termostat"
 sectiuni:
 - id: tiroida
   titlu: "Unde e și ce face tiroida"

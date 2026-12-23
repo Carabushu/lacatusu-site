@@ -27,6 +27,7 @@ ghiceste:
     **a)** Din cele două unghiuri și distanța de 112 m, cu trigonometria afli înălțimea ≈ 96,9 m (și distanța de 56 m până la clădire). Vezi cum în laboratorul din lecție.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "cladire"
 sectiuni:
 - id: rezolvare
   titlu: "Rezolvarea triunghiului dreptunghic"

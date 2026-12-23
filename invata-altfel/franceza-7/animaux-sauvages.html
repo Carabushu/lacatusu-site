@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 6 · Lecția 3 din 11</p>
 <h1>Care e cel mai înalt animal, cel mai rapid și cel mai mare? Să le numim în franceză!</h1>
 <p>Rubrica <em>Je découvre les mots</em> (1): numele <strong>animalelor sălbatice</strong> (<em>le lion, la girafe, le guépard…</em>), <strong>părțile corpului</strong> (<em>les plumes, la trompe, les nageoires…</em>) și <strong>superlativul</strong> în „cel mai…”: <em>l'animal le plus rapide</em>.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 18 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🦁</text><text x="290" y="150" font-size="90" text-anchor="middle">🦓</text><text x="110" y="300" font-size="90" text-anchor="middle">🐘</text><text x="290" y="300" font-size="90" text-anchor="middle">🐬</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#noms">Numele animalelor</a><a href="#corps">Cine ce are?</a><a href="#superlatifs">Recordurile animalelor</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#noms">Numele animalelor</a><a href="#corps">Cine ce are?</a><a href="#superlatifs">Recordurile animalelor</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum se numește în franceză „cel mai rapid animal terestru”: ghepardul?</p>
 <div class="ghici" data-ok="b">
@@ -46,6 +47,35 @@
 <p><strong>b) le guépard.</strong> <em>Le guépard est l'animal le plus rapide</em> (la sprint, ~100 km/h).</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f6c">
+<h3>Laborator: animale sălbatice</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un animal</button><button data-m="joc" aria-pressed="false">Provocare: ce animal e?</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un animal: îi auzi numele și afli un detaliu.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f6c'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["le lion", "leul", "Regele animalelor."], ["la girafe", "girafa", "Cel mai înalt animal."], ["le guépard", "ghepardul", "Cel mai rapid animal terestru."], ["le zèbre", "zebra", "Dungi alb-negru."], ["le rhinocéros", "rinocerul", "Are un corn (sau două)."], ["le singe", "maimuța", "Se cațără și mănâncă banane."], ["le loup", "lupul", ""], ["le renard", "vulpea", "Coada stufoasă."], ["le serpent", "șarpele", ""], ["l'écureuil", "veverița", "Mănâncă alune."], ["la baleine", "balena", "Mamifer marin."], ["le dauphin", "delfinul", "Mamifer marin."]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Îl cheamă „le roi des animaux”. Cine e?", "o": ["le lion", "le serpent", "le loup", "le zèbre"], "a": 0, "e": "Leul.", "spune": null}, {"q": "Are dungi alb-negru:", "o": ["le zèbre", "le lion", "le renard", "la girafe"], "a": 0, "e": "Zebra.", "spune": null}, {"q": "Adoră alunele și are coada stufoasă:", "o": ["l'écureuil", "le dauphin", "le serpent", "la baleine"], "a": 0, "e": "Veverița.", "spune": null}, {"q": "Mamifer marin:", "o": ["la baleine", "le serpent", "le singe", "le loup"], "a": 0, "e": "Balena.", "spune": null}, {"q": "Se cațără în copaci, mănâncă banane:", "o": ["le singe", "le loup", "le rhinocéros", "la baleine"], "a": 0, "e": "Maimuța.", "spune": null}, {"q": "Are un corn pe nas:", "o": ["le rhinocéros", "le guépard", "le singe", "le renard"], "a": 0, "e": "Rinocerul.", "spune": null}, {"q": "Are gâtul lung:", "o": ["la girafe", "le loup", "le zèbre", "le lion"], "a": 0, "e": "Girafa.", "spune": null}, {"q": "Poate fi veninos:", "o": ["le serpent", "le dauphin", "l'écureuil", "la girafe"], "a": 0, "e": "Șarpele.", "spune": null}, {"q": "Trompă: cine e?", "o": ["l'éléphant", "le lion", "le renard", "le loup"], "a": 0, "e": "Elefantul.", "spune": null}, {"q": "Cel mai rapid animal terestru:", "o": ["le guépard", "la girafe", "la baleine", "le singe"], "a": 0, "e": "Ghepardul.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
+
+
 
 <h2 id="noms">Les noms des animaux</h2>
 <p>Atinge fiecare cuvânt ca să-l auzi. Atenție la <strong>articol</strong> (<em>le / la / l'</em>): face parte din cuvânt!</p>
@@ -111,35 +141,14 @@
 </table>
 <div class="box ro"><h3>Girafa și zebra</h3><p>Numele <strong>girafă</strong> și <strong>zebră</strong> au intrat în română din franceză (<em>girafe</em>, <em>zèbre</em>), după DEX. Atenție: pluralul lui „girafă” e <strong>girafe</strong>, iar în franceză <em>des girafes</em>.</p></div>
 
-<div class="lab" id="lab-f6c">
-<h3>Laborator: animale sălbatice</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un animal</button><button data-m="joc" aria-pressed="false">Provocare: ce animal e?</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un animal: îi auzi numele și afli un detaliu.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f6c'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["le lion", "leul", "Regele animalelor."], ["la girafe", "girafa", "Cel mai înalt animal."], ["le guépard", "ghepardul", "Cel mai rapid animal terestru."], ["le zèbre", "zebra", "Dungi alb-negru."], ["le rhinocéros", "rinocerul", "Are un corn (sau două)."], ["le singe", "maimuța", "Se cațără și mănâncă banane."], ["le loup", "lupul", ""], ["le renard", "vulpea", "Coada stufoasă."], ["le serpent", "șarpele", ""], ["l'écureuil", "veverița", "Mănâncă alune."], ["la baleine", "balena", "Mamifer marin."], ["le dauphin", "delfinul", "Mamifer marin."]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Îl cheamă „le roi des animaux”. Cine e?", "o": ["le lion", "le serpent", "le loup", "le zèbre"], "a": 0, "e": "Leul.", "spune": null}, {"q": "Are dungi alb-negru:", "o": ["le zèbre", "le lion", "le renard", "la girafe"], "a": 0, "e": "Zebra.", "spune": null}, {"q": "Adoră alunele și are coada stufoasă:", "o": ["l'écureuil", "le dauphin", "le serpent", "la baleine"], "a": 0, "e": "Veverița.", "spune": null}, {"q": "Mamifer marin:", "o": ["la baleine", "le serpent", "le singe", "le loup"], "a": 0, "e": "Balena.", "spune": null}, {"q": "Se cațără în copaci, mănâncă banane:", "o": ["le singe", "le loup", "le rhinocéros", "la baleine"], "a": 0, "e": "Maimuța.", "spune": null}, {"q": "Are un corn pe nas:", "o": ["le rhinocéros", "le guépard", "le singe", "le renard"], "a": 0, "e": "Rinocerul.", "spune": null}, {"q": "Are gâtul lung:", "o": ["la girafe", "le loup", "le zèbre", "le lion"], "a": 0, "e": "Girafa.", "spune": null}, {"q": "Poate fi veninos:", "o": ["le serpent", "le dauphin", "l'écureuil", "la girafe"], "a": 0, "e": "Șarpele.", "spune": null}, {"q": "Trompă: cine e?", "o": ["l'éléphant", "le lion", "le renard", "le loup"], "a": 0, "e": "Elefantul.", "spune": null}, {"q": "Cel mai rapid animal terestru:", "o": ["le guépard", "la girafe", "la baleine", "le singe"], "a": 0, "e": "Ghepardul.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: animale sălbatice</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="noms"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Cine ce are?, Recordurile animalelor" data-min="5">
 <h2 id="corps">Qui a quoi ?</h2>
 <p>Fiecare animal are semne speciale:</p>
 <table>
@@ -188,11 +197,14 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <p>Pentru „cel mai…” spui <em>le / la plus</em> + adjectiv (lecția despre comparativ ai făcut-o în U4):</p>
 <div class="cards"><div><b>la baleine</b><em>l'animal marin le plus gros</em> (balena e cel mai mare animal marin)</div><div><b>le guépard</b><em>l'animal terrestre le plus rapide</em> (ghepardul aleargă cel mai repede pe uscat)</div><div><b>la girafe</b><em>l'animal le plus haut</em> (cel mai înalt animal)</div><div><b>l'autruche</b><em>l'oiseau le plus gros</em> (cea mai mare pasăre)</div><div><b>le python</b><em>le serpent le plus long</em></div><div><b>l'éléphant</b><em>l'animal terrestre le plus gros</em> (cel mai mare pe uscat)</div></div>
 
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul asociază <strong>delfinul</strong> cu „nageur le plus rapide” și <strong>elefantul</strong> cu „l'animal le plus gros”. Știința spune mai precis: elefantul e cel mai mare animal <strong>terestru</strong> (balena albastră e cel mai mare animal din lume), iar delfinii sunt printre cei mai rapizi înotători dintre mamifere, dar peștii-vela înoată și mai repede. La test aplici asocierile din manual.</p></div><div><h3>Ce se știe azi</h3><p>Reține: <strong>balena = cel mai mare animal marin</strong>, <strong>elefantul = cel mai mare animal de pe uscat</strong>.</p></div></div>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Manualul asociază <strong>delfinul</strong> cu „nageur le plus rapide” și <strong>elefantul</strong> cu „l'animal le plus gros”. Știința spune mai precis: elefantul e cel mai mare animal <strong>terestru</strong> (balena albastră e cel mai mare animal din lume), iar delfinii sunt printre cei mai rapizi înotători dintre mamifere, dar peștii-vela înoată și mai repede. La test aplici asocierile din manual.</p></div><details class="pliat"><summary><b>Ce se știe azi</b><small>ce e nou sau diferit față de manual</small></summary><p>Reține: <strong>balena = cel mai mare animal marin</strong>, <strong>elefantul = cel mai mare animal de pe uscat</strong>.</p></details></div>
 
 <div class="mini" data-at="superlatifs"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Animale: <strong>le lion, le zèbre, la girafe, le guépard, le singe, le loup, le renard, le dauphin, la baleine</strong>.</li>
@@ -234,10 +246,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <li>dexonline: <a href="https://dexonline.ro/definitie/girafă">girafă</a>, <a href="https://dexonline.ro/definitie/zebră">zebră</a> (din fr. girafe, zèbre).</li>
 <li><a href="https://en.wikipedia.org/wiki/African_bush_elephant">Elefant</a> și <a href="https://en.wikipedia.org/wiki/Blue_whale">balena albastră</a> (Wikipedia): cel mai mare animal terestru, respectiv din lume.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>le lion</dt><dd>leul</dd>
 <dt>le guépard</dt><dd>ghepardul</dd>
@@ -247,7 +260,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <dt>la trompe</dt><dd>trompa</dd>
 <dt>la carapace</dt><dd>carapacea</dd>
 <dt>un mammifère</dt><dd>un mamifer</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

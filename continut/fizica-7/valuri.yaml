@@ -21,6 +21,7 @@ ghiceste:
   variante: "a) Alergi după pești pe fundul mării · b) Te urci repede spre un loc înalt · c) Aștepți să vezi ce se întâmplă"
   raspuns: |
     **b)** O retragere bruscă a apei poate anunța un **tsunami**: urmează un val uriaș. Un val de tsunami se vede mai întâi ca o „maree care urcă repede”, apoi ca un zid de apă. Cel mai bine este să te îndepărtezi cât mai sus și departe de țărm.
+laborator_start: "tsunami"
 sectiuni:
 - id: valuri
   titlu: "Cum se formează valurile"

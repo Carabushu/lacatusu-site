@@ -35,7 +35,7 @@ intrebari:
 - {"id": "ren10-a30", "t": "mcq", "lectie": "what-cheers-me-up", "sec": "explica", "q": "„Help me see things more clearly” înseamnă…", "o": ["mă ajută să văd mai clar", "nu văd", "mă încurcă", "mă obosește"], "a": 0, "e": "Clearly."}
 - {"id": "ren10-a31", "t": "mcq", "lectie": "strange-laws", "sec": "vocabular", "q": "„Upside down” înseamnă…", "o": ["cu susul în jos", "în stânga", "în față", "în afară"], "a": 0, "e": "Upside down."}
 - {"id": "ren10-a32", "t": "mcq", "lectie": "strange-laws", "sec": "mituri", "q": "„Break the law” înseamnă…", "o": ["a încălca legea", "a face o lege", "a ști legea", "a citi legea"], "a": 0, "e": "Break the law."}
-- {"id": "ren10-a33", "t": "mcq", "lectie": "strange-laws", "sec": "quiz", "q": "„Sturgeon” e…", "o": ["un pește (nisetru)", "un pom", "o regină", "o lege"], "a": 0, "e": "Sturgeon."}
+- {"id": "ren10-a33", "t": "mcq", "lectie": "strange-laws", "sec": quizul, "q": "„Sturgeon” e…", "o": ["un pește (nisetru)", "un pom", "o regină", "o lege"], "a": 0, "e": "Sturgeon."}
 - {"id": "ren10-a34", "t": "mcq", "lectie": "a-set-of-rules", "sec": "structura", "q": "Cum arăți glumă?", "o": ["(Well, only if …)", "Never.", "Stop!", "No."], "a": 0, "e": "Ironie."}
 - {"id": "ren10-b01", "t": "tf", "lectie": "bright-side-blog", "sec": "adevarat", "q": "Pasagerii s-au supărat.", "a": false, "e": "S-au amuzat."}
 - {"id": "ren10-b02", "t": "tf", "lectie": "new-perspective", "sec": "povesti", "q": "Tudor l-a ignorat pe băiatul nepoliticos.", "a": true, "e": "Da."}
@@ -47,7 +47,7 @@ intrebari:
 - {"id": "ren10-b08", "t": "tf", "lectie": "feelings-about-the-future", "sec": "cuvinte", "q": "„I'm sure I'm going to fail” exprimă pesimism.", "a": true, "e": "Da."}
 - {"id": "ren10-b09", "t": "tf", "lectie": "cheering-someone-up", "sec": "expresii", "q": "„Don't let it get you down” înseamnă „nu te lăsa doborât”.", "a": true, "e": "Da."}
 - {"id": "ren10-b10", "t": "tf", "lectie": "what-cheers-me-up", "sec": "lista", "q": "Tuturor le prinde bine același lucru.", "a": false, "e": "Fiecare e altfel."}
-- {"id": "ren10-b11", "t": "tf", "lectie": "strange-laws", "sec": "quiz", "q": "În Singapore e interzisă vânzarea de gumă de mestecat.", "a": true, "e": "Da."}
+- {"id": "ren10-b11", "t": "tf", "lectie": "strange-laws", "sec": quizul, "q": "În Singapore e interzisă vânzarea de gumă de mestecat.", "a": true, "e": "Da."}
 - {"id": "ren10-b12", "t": "tf", "lectie": "a-set-of-rules", "sec": "model", "q": "Setul de reguli poate avea umor.", "a": true, "e": "Da."}
 - {"id": "ren10-b13", "t": "tf", "lectie": "short-story", "sec": "plan", "q": "Povestea trebuie să se termine cu expresia dată.", "a": true, "e": "Da."}
 - {"id": "ren10-b14", "t": "tf", "lectie": "always-look-on-the-bright-side", "sec": "tabel", "q": "Pentru dovezi folosim going to.", "a": true, "e": "Da."}

@@ -21,13 +21,13 @@
 </head>
 <!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
 <body class="fiz" data-lesson="interactiuni-recap">
-<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test-final">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
 <section class="hero" style="background:#5a2d91"><div class="wrap">
 <div>
 <p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 2 · Recapitulare</p>
 <h1>Ești gata de testul despre forțe și principiile mecanicii?</h1>
 <p>Toată unitatea pe o pagină: interacțiunea, cele trei principii, forțele cunoscute, rezultanta și planul înclinat. La final găsești <strong>10 teste cu notă</strong>, ca la școală.</p>
-<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 18 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Simbolurile unității: F, R = F₁ + F₂, G = m·g și un plan înclinat">
 <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="110" y="100" font-size="32" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="F₁ = −F₂" data-dd="Principiul acțiunii și reacțiunii: forțele din pereche sunt egale în mărime și de sens opus, pe corpuri diferite.">F₁ = −F₂</text><text x="290" y="100" font-size="32" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="R = F₁ + F₂" data-dd="Rezultanta este suma vectorială a forțelor, adică diagonala paralelogramului construit pe ele.">R = F₁ + F₂</text><text x="200" y="370" font-size="22">Interacțiuni</text></g>
@@ -36,11 +36,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#notiuni">Noțiuni</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#notiuni">Noțiuni</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test-final">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Care afirmație este FALSĂ?</p>
 <div class="ghici" data-ok="a">
@@ -50,6 +51,52 @@
 <p><strong>a)</strong> Acțiunea și reacțiunea acționează pe <strong>corpuri diferite</strong>, de aceea nu se anulează. Celelalte două afirmații sunt adevărate. Dacă ai ezitat, recitește tabelul de mai jos.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-recap">
+<h3>Laborator: potrivește noțiunea cu relația ei</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: potrivește tot</button></div>
+<div class="grid"><div class="tabs" data-k="a" style="flex-direction:column;align-items:stretch"></div><div class="tabs" data-k="b" style="flex-direction:column;align-items:stretch"></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">În provocare: atinge întâi o noțiune din stânga, apoi relația sau descrierea ei din dreapta.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-recap'), out = lab.querySelector('.out');
+const P = [["Interacțiunea", "acțiunea reciprocă dintre două corpuri", "interactiunea"], ["Principiul inerției", "repaus sau mișcare rectilinie uniformă dacă nu acționează alte corpuri", "principiul-inertiei"], ["Acțiune și reacțiune", "F₁ = −F₂, pe corpuri diferite", "actiune-reactiune"], ["Greutatea", "G = m · g", "exemple-forte"], ["Frecarea la alunecare", "Ff = μ · N", "exemple-forte"], ["Forța elastică", "Fe = k · Δℓ", "exemple-forte"], ["Rezultanta (regula paralelogramului)", "diagonala paralelogramului din punctul de aplicație", "compunerea-fortelor"], ["Componentele greutății pe plan", "Gt = G · sin α și Gn = G · cos α", "plan-inclinat"]];
+let mode = 'ex', A = [], B = [], selA = null, done = new Set(), miss = 0;
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+function render() {
+  const ca = lab.querySelector('[data-k="a"]'), cb = lab.querySelector('[data-k="b"]');
+  if (mode === 'ex') {
+    ca.innerHTML = P.map((p, i) => `<button data-i="${i}" aria-pressed="${selA === i}">${p[0]}</button>`).join(''); cb.innerHTML = '';
+    lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { selA = +b.dataset.i; render(); const p = P[selA]; out.innerHTML = `<b>${p[0]}</b>: ${p[1]}. <a href="${p[2]}.html">Recitește lecția</a>`; });
+    return;
+  }
+  ca.innerHTML = A.map(i => `<button data-a="${i}" aria-pressed="${selA === i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][0]}</button>`).join('');
+  cb.innerHTML = B.map(i => `<button data-b="${i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][1]}</button>`).join('');
+  lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { selA = +b.dataset.a; render(); });
+  lab.querySelectorAll('[data-b]').forEach(b => b.onclick = () => {
+    if (selA === null) { out.textContent = 'Alege întâi o noțiune din stânga.'; return; }
+    const j = +b.dataset.b;
+    if (j === selA) { done.add(j); out.innerHTML = `<span style="color:var(--good)">✔ ${P[j][0]}: ${P[j][1]}.</span>`; }
+    else { miss++; out.innerHTML = `<span style="color:var(--bad)">✘ „${P[j][1]}” nu se potrivește cu „${P[selA][0]}”.</span>`; }
+    selA = null;
+    if (done.size === P.length) out.innerHTML = `<span style="color:var(--good)">✔ Gata! Ai potrivit toate cele ${P.length} perechi, cu ${miss} ${miss === 1 ? 'greșeală' : 'greșeli'}.</span> <button data-again>Încă o dată</button>`;
+    render(); const ag = out.querySelector('[data-again]'); if (ag) ag.onclick = start;
+  });
+}
+function start() { A = sh(P.map((p, i) => i)); B = sh(P.map((p, i) => i)); done = new Set(); selA = null; miss = 0; out.textContent = 'Atinge o noțiune din stânga.'; render(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; selA = null; if (mode === 'joc') start(); else { out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render(); }
+}));
+out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
+}
+</script>
+
+
 
 <h2 id="notiuni">Tot ce trebuie să știi, într-un tabel</h2>
 <table>
@@ -103,52 +150,14 @@
 </tr>
 </tbody>
 </table>
-<div class="lab" id="lab-recap">
-<h3>Laborator: potrivește noțiunea cu relația ei</h3>
-<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: potrivește tot</button></div>
-<div class="grid"><div class="tabs" data-k="a" style="flex-direction:column;align-items:stretch"></div><div class="tabs" data-k="b" style="flex-direction:column;align-items:stretch"></div></div>
-<div class="out" aria-live="polite"></div>
-<p class="src" style="margin-bottom:0">În provocare: atinge întâi o noțiune din stânga, apoi relația sau descrierea ei din dreapta.</p>
-</div>
-<script>
-{
-const lab = document.getElementById('lab-recap'), out = lab.querySelector('.out');
-const P = [["Interacțiunea", "acțiunea reciprocă dintre două corpuri", "interactiunea"], ["Principiul inerției", "repaus sau mișcare rectilinie uniformă dacă nu acționează alte corpuri", "principiul-inertiei"], ["Acțiune și reacțiune", "F₁ = −F₂, pe corpuri diferite", "actiune-reactiune"], ["Greutatea", "G = m · g", "exemple-forte"], ["Frecarea la alunecare", "Ff = μ · N", "exemple-forte"], ["Forța elastică", "Fe = k · Δℓ", "exemple-forte"], ["Rezultanta (regula paralelogramului)", "diagonala paralelogramului din punctul de aplicație", "compunerea-fortelor"], ["Componentele greutății pe plan", "Gt = G · sin α și Gn = G · cos α", "plan-inclinat"]];
-let mode = 'ex', A = [], B = [], selA = null, done = new Set(), miss = 0;
-const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
-function render() {
-  const ca = lab.querySelector('[data-k="a"]'), cb = lab.querySelector('[data-k="b"]');
-  if (mode === 'ex') {
-    ca.innerHTML = P.map((p, i) => `<button data-i="${i}" aria-pressed="${selA === i}">${p[0]}</button>`).join(''); cb.innerHTML = '';
-    lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { selA = +b.dataset.i; render(); const p = P[selA]; out.innerHTML = `<b>${p[0]}</b>: ${p[1]}. <a href="${p[2]}.html">Recitește lecția</a>`; });
-    return;
-  }
-  ca.innerHTML = A.map(i => `<button data-a="${i}" aria-pressed="${selA === i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][0]}</button>`).join('');
-  cb.innerHTML = B.map(i => `<button data-b="${i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][1]}</button>`).join('');
-  lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { selA = +b.dataset.a; render(); });
-  lab.querySelectorAll('[data-b]').forEach(b => b.onclick = () => {
-    if (selA === null) { out.textContent = 'Alege întâi o noțiune din stânga.'; return; }
-    const j = +b.dataset.b;
-    if (j === selA) { done.add(j); out.innerHTML = `<span style="color:var(--good)">✔ ${P[j][0]}: ${P[j][1]}.</span>`; }
-    else { miss++; out.innerHTML = `<span style="color:var(--bad)">✘ „${P[j][1]}” nu se potrivește cu „${P[selA][0]}”.</span>`; }
-    selA = null;
-    if (done.size === P.length) out.innerHTML = `<span style="color:var(--good)">✔ Gata! Ai potrivit toate cele ${P.length} perechi, cu ${miss} ${miss === 1 ? 'greșeală' : 'greșeli'}.</span> <button data-again>Încă o dată</button>`;
-    render(); const ag = out.querySelector('[data-again]'); if (ag) ag.onclick = start;
-  });
-}
-function start() { A = sh(P.map((p, i) => i)); B = sh(P.map((p, i) => i)); done = new Set(); selA = null; miss = 0; out.textContent = 'Atinge o noțiune din stânga.'; render(); }
-lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
-  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  mode = b.dataset.m; selA = null; if (mode === 'joc') start(); else { out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render(); }
-}));
-out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: potrivește noțiunea cu relația ei</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="notiuni"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Testul, Teste" data-min="6">
 <h2 id="test">Cum arată testul din manual</h2>
 <p>Testul de evaluare de la sfârșitul unității are <strong>9 întrebări cu alegere</strong> (a, b, c, d), câte <strong>1 punct</strong> fiecare, plus <strong>1 punct din oficiu</strong>. Întrebările tipice, rezolvate:</p>
 <div class="box"><h3>Exemplu rezolvat: trei întrebări de test</h3><p><strong>1. Un corp își păstrează mișcarea rectilinie și uniformă când asupra lui:</strong> a) nu acționează nicio forță b) acționează doar greutatea c) acționează o singură forță d) acționează două forțe perpendiculare.
@@ -172,6 +181,9 @@ out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
 <div class="mini" data-at="teste"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Interacțiunea</strong>: contact sau la distanță; efecte <strong>dinamice</strong> (mișcare) și <strong>statice</strong> (deformări).</li>
@@ -200,7 +212,7 @@ out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
 <li><s>„Rezultanta a două forțe este mereu suma mărimilor lor.”</s> <strong>Doar la forțe pe aceeași dreaptă, același sens; în general depinde de unghi.</strong></li>
 </ul>
 
-<h2 id="test">Verifică-te</h2>
+<h2 id="test-final">Verifică-te</h2>
 <p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
 <div id="quiz"></div>
 <p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u2.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 2).</p>
@@ -212,15 +224,16 @@ out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
 <li>Manualul de fizică pentru clasa a VII-a, Capitolul II „Interacțiuni” (Rezumat, Activități de evaluare, Test de evaluare).</li>
 <li>Faptele suplimentare și sursele lor sunt în fiecare lecție a unității.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>principiul inerției</dt><dd>fără interacțiuni, un corp își păstrează repausul sau mișcarea rectilinie uniformă</dd>
 <dt>rezultantă</dt><dd>forța care produce singură același efect ca sistemul de forțe</dd>
 <dt>greutate tangențială</dt><dd>componenta greutății de-a lungul planului înclinat: Gt = G · sin α</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
 </aside>
 </div></main>

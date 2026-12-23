@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Lecția 3 din 8</p>
 <h1>În ce punct poți ține un triunghi de carton în echilibru pe vârful unui creion?</h1>
 <p>Afli ce este <strong>linia mijlocie</strong> a unui triunghi, de ce este <strong>paralelă cu a treia latură și jumătate din ea</strong>, și cum găsești <strong>centrul de greutate</strong>, punctul în care se întâlnesc medianele, la <strong>două treimi</strong> de vârf.</p>
-<div class="meta"><span>cam 35 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 26 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un triunghi cu linia mijlocie MN paralelă cu baza BC și de două ori mai scurtă; un creion sprijină triunghiul în centrul de greutate">
 <path d="M170 50 L40 300 L360 300Z" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6" stroke-linejoin="round"/>
@@ -40,11 +40,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiția</a><a href="#teorema">Teorema</a><a href="#centrul">Centrul de greutate</a><a href="#aplicatii">Aplicații</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#definitie">Definiția</a><a href="#teorema">Teorema</a><a href="#centrul">Centrul de greutate</a><a href="#aplicatii">Aplicații</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>În triunghiul ABC, BC = 12 cm. Unești mijlocul lui AB cu mijlocul lui AC. Cât de lung este segmentul obținut?</p>
 <div class="ghici" data-ok="b">
@@ -55,77 +56,8 @@
 </details>
 </div>
 
-<h2 id="definitie">Ce este linia mijlocie</h2>
-<div class="box"><h3>Definiția</h3><p><strong>Linia mijlocie</strong> a unui triunghi este segmentul care unește <strong>mijloacele a două laturi</strong>.</p></div>
-<p>Orice triunghi are <strong>trei</strong> linii mijlocii. Dacă M, N, P sunt mijloacele laturilor AB, AC și BC, liniile mijlocii sunt MN, NP și PM. Ele formează un triunghi mai mic, MNP, în interiorul lui ABC.</p>
-<p>Atenție să nu confunzi: <strong>mediana</strong> unește un <strong>vârf</strong> cu mijlocul laturii opuse; <strong>linia mijlocie</strong> unește <strong>două mijloace</strong>.</p>
-<div class="mini" data-at="definitie"></div>
-
-
-<h2 id="teorema">Teorema liniei mijlocii</h2>
-<div class="box"><h3>Teorema 1 (proprietatea liniei mijlocii)</h3><p>Dacă M este mijlocul lui AB și N este mijlocul lui AC, atunci <strong>MN ∥ BC</strong> și <strong>MN = BC : 2</strong>.</p></div>
-<p><strong>De ce? Cu un paralelogram.</strong> Construiește P, simetricul lui M față de N.</p>
-<ol class="chain"><li>N este mijlocul lui MP și al lui AC, deci AMCP este paralelogram (diagonalele au același mijloc). Rezultă CP ∥ AM și CP = AM.</li><li>Dar AM = MB, deci CP ∥ MB și CP = MB: BCPM este paralelogram (o pereche de laturi paralele și congruente).</li><li>Atunci MP ∥ BC și MP = BC. Cum MN este jumătate din MP, <strong>MN ∥ BC și MN = BC : 2</strong>.</li></ol>
-
-<div class="lab pasi" id="anim-lm">
-<h3>Animație: de ce MN = BC : 2</h3>
-<svg viewBox="0 0 400 280" role="img" aria-label="Cu P simetricul lui M față de N se formează paralelogramele AMCP și BCPM, deci MN e paralelă cu BC și e jumătate din ea">
-<g id="lm-desen" font-family="Georgia,serif"></g>
-</svg>
-<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
-</div>
-<script src="../pasi.js"></script>
-<script>
-{
-const g = document.getElementById('lm-desen'), u = Pasi.unelte(g);
-const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
-const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
-const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
-const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
-const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
-const A = [130, 40], B = [20, 240], C = [310, 240], M = mij(A, B), N = mij(A, C), P = [2 * N[0] - M[0], 2 * N[1] - M[1]];
-poli([A, M, C, P], {fill: '#0b4f8a', 'fill-opacity': .16, 'data-p': 'p1'});
-poli([B, C, P, M], {fill: '#d4730a', 'fill-opacity': .18, 'data-p': 'p2'});
-poli([A, B, C], {fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
-seg(M, N, {stroke: 'var(--acc)', 'stroke-width': 4, 'data-p': 'mn'});
-seg(N, P, {stroke: 'var(--acc)', 'stroke-width': 2.5, 'stroke-dasharray': '7 5', 'data-p': 'np'});
-seg(M, C, {stroke: '#0b4f8a', 'stroke-width': 1.5, 'stroke-dasharray': '4 4', 'data-p': 'mc'});
-seg(C, P, {stroke: '#0b4f8a', 'data-p': 'cp'}); seg(A, P, {stroke: '#0b4f8a', 'stroke-dasharray': '4 4', 'data-p': 'ap'});
-seg(B, C, {stroke: '#d4730a', 'stroke-width': 4, 'data-p': 'bc'});
-[M, N].forEach(Q => u.el('circle', {cx: Q[0], cy: Q[1], r: 4.5, fill: 'var(--acc)'}));
-u.el('circle', {cx: P[0], cy: P[1], r: 4.5, fill: 'var(--acc)', 'data-p': 'pp'});
-et(A, 'A', 0, -10); et(B, 'B', -10, 18); et(C, 'C', 10, 18); et(M, 'M', -16, 0); et(N, 'N', 6, -12); et(P, 'P', 0, -12, {'data-p': 'pp'});
-txt(150, 268, 'MP = BC, deci MN = BC : 2', {'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin', 'text-anchor': 'middle'});
-Pasi.porneste(document.getElementById('anim-lm'), {
-  start: {mc: {o: 0}, np: {o: 0}, pp: {o: 0}, cp: {o: 0}, ap: {o: 0}, p1: {o: 0}, p2: {o: 0}, bc: {o: 0}, fin: {o: 0}},
-  pasi: [
-    { titlu: 'Linia mijlocie', text: 'M e mijlocul lui AB, N e mijlocul lui AC. Vrei să arăți că <b>MN ∥ BC</b> și <b>MN = BC : 2</b>.' },
-    { titlu: 'Punctul P', text: 'Prelungești MN cu încă o dată lungimea ei: <b>P</b> e simetricul lui M față de N, deci <b>NP = MN</b>.', fa: {np: {o: 1}, pp: {o: 1}} },
-    { titlu: 'Primul paralelogram', text: 'În AMCP, diagonalele AC și MP au același mijloc, N: e <b>paralelogram</b>. Deci <b>CP ∥ AM</b> și <b>CP = AM</b>.', fa: {p1: {o: 1}, cp: {o: 1}, ap: {o: 1}, mc: {o: 1}} },
-    { titlu: 'Al doilea paralelogram', text: 'Dar AM = MB, deci <b>CP ∥ MB</b> și <b>CP = MB</b>: o pereche de laturi paralele și egale, așa că <b>BCPM</b> e paralelogram.', fa: {p1: {o: 0}, ap: {o: 0}, mc: {o: 0}, p2: {o: 1}} },
-    { titlu: 'Concluzia', text: 'În paralelogramul BCPM, <b>MP ∥ BC</b> și <b>MP = BC</b>. MN e jumătate din MP, deci <b>MN ∥ BC</b> și <b>MN = BC : 2</b>.', fa: {p2: {o: 0}, bc: {o: 1}, fin: {o: 1}} },
-  ]
-});
-}
-</script>
-
-<p>Teorema are două <strong>reciproce</strong>, utile la probleme:</p>
-<div class="cards"><div><b>Reciproca 1</b>dacă M este mijlocul lui AB, N ∈ AC și <strong>MN ∥ BC</strong>, atunci N este mijlocul lui AC. (Paralela prin mijlocul unei laturi la altă latură taie a treia latură la mijloc.)</div><div><b>Reciproca 2</b>dacă M ∈ AB, N ∈ AC, <strong>MN ∥ BC și MN = BC : 2</strong>, atunci MN este linie mijlocie.</div></div>
-
-<div class="box rez"><h3>Exemplu rezolvat</h3><p>În △ABC, punctele M, P, Q sunt mijloacele laturilor AB, BC, CA. Perimetrul △ABC este 28 cm. Află perimetrul △MPQ.</p><ol class="rez-pasi"><li>Fiecare latură a △MPQ este linie mijlocie, deci jumătate dintr-o latură a △ABC: MQ = BC : 2, MP = AC : 2, PQ = AB : 2.</li><li>Adunând: P(MPQ) = (BC + AC + AB) : 2 = P(ABC) : 2.</li><li>P(MPQ) = 28 : 2 = <strong>14 cm</strong>.</li></ol></div>
-
-<div class="box randul" data-ok="9" data-tip="num"><h3>Rândul tău: linia mijlocie</h3><p>În △ABC, M și N sunt mijloacele laturilor AB și AC, iar BC = <strong>18 cm</strong>. Cât are MN?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Linia mijlocie e jumătate din latura cu care e paralelă.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>MN = BC : 2 = 18 : 2 = <strong>9 cm</strong>.</p><p><b>Răspuns: 9 cm</b></p></details></div>
-
-<div class="mini" data-at="teorema"></div>
-
-
-<h2 id="centrul">Centrul de greutate</h2>
-<div class="box"><h3>Teorema 4</h3><p>În orice triunghi, cele trei <strong>mediane sunt concurente</strong> într-un punct G, numit <strong>centrul de greutate</strong>. Pe fiecare mediană, G se află la <strong>două treimi de vârf</strong> și la <strong>o treime de mijlocul laturii opuse</strong>.</p></div>
-<p>Dacă AD este mediană (D mijlocul lui BC), atunci:</p>
-<div class="cards"><div><b>AG = 2/3 · AD</b>distanța de la vârf la G</div><div><b>GD = 1/3 · AD</b>distanța de la G la mijlocul laturii</div><div><b>AG = 2 · GD</b>cele două bucăți sunt în raportul 2 : 1</div></div>
-<p><strong>Ideea demonstrației</strong> (tot cu linii mijlocii): fie BE și CF două mediane, care se taie în G, iar M, N mijloacele lui BG și CG. EF și MN sunt linii mijlocii (în △ABC și △GBC), deci ambele sunt paralele cu BC și egale cu BC : 2. Atunci EFMN este paralelogram, iar G este mijlocul diagonalelor lui: BM = MG = GE, deci GE este o treime din BE.</p>
-<p><strong>Cum construiești G:</strong> e suficientă <strong>o singură mediană</strong>: o împarți în trei părți egale; G este punctul de diviziune mai apropiat de latură.</p>
-<p>De ce „de greutate”? Un triunghi decupat dintr-un carton de grosime egală stă în echilibru dacă îl sprijini exact în G (ai întâlnit centrul de greutate și la fizică). Într-un <strong>triunghi echilateral</strong>, G coincide cu centrul cercului înscris, cu centrul cercului circumscris și cu ortocentrul.</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-linia">
 <h3>Laborator: trage de vârfurile triunghiului</h3>
 <div class="tabs"><button data-m="lm" aria-pressed="true">Linia mijlocie</button><button data-m="cg" aria-pressed="false">Centrul de greutate</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
@@ -218,6 +150,86 @@ draw();
 }
 </script>
 
+
+
+<h2 id="definitie">Ce este linia mijlocie</h2>
+<div class="box"><h3>Definiția</h3><p><strong>Linia mijlocie</strong> a unui triunghi este segmentul care unește <strong>mijloacele a două laturi</strong>.</p></div>
+<p>Orice triunghi are <strong>trei</strong> linii mijlocii. Dacă M, N, P sunt mijloacele laturilor AB, AC și BC, liniile mijlocii sunt MN, NP și PM. Ele formează un triunghi mai mic, MNP, în interiorul lui ABC.</p>
+<p>Atenție să nu confunzi: <strong>mediana</strong> unește un <strong>vârf</strong> cu mijlocul laturii opuse; <strong>linia mijlocie</strong> unește <strong>două mijloace</strong>.</p>
+<div class="mini" data-at="definitie"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Teorema" data-min="6">
+<h2 id="teorema">Teorema liniei mijlocii</h2>
+<div class="box"><h3>Teorema 1 (proprietatea liniei mijlocii)</h3><p>Dacă M este mijlocul lui AB și N este mijlocul lui AC, atunci <strong>MN ∥ BC</strong> și <strong>MN = BC : 2</strong>.</p></div>
+<p><strong>De ce? Cu un paralelogram.</strong> Construiește P, simetricul lui M față de N.</p>
+<ol class="chain"><li>N este mijlocul lui MP și al lui AC, deci AMCP este paralelogram (diagonalele au același mijloc). Rezultă CP ∥ AM și CP = AM.</li><li>Dar AM = MB, deci CP ∥ MB și CP = MB: BCPM este paralelogram (o pereche de laturi paralele și congruente).</li><li>Atunci MP ∥ BC și MP = BC. Cum MN este jumătate din MP, <strong>MN ∥ BC și MN = BC : 2</strong>.</li></ol>
+
+<div class="lab pasi" id="anim-lm">
+<h3>Animație: de ce MN = BC : 2</h3>
+<svg viewBox="0 0 400 280" role="img" aria-label="Cu P simetricul lui M față de N se formează paralelogramele AMCP și BCPM, deci MN e paralelă cu BC și e jumătate din ea">
+<g id="lm-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('lm-desen'), u = Pasi.unelte(g);
+const seg = (A, B, at = {}) => u.el('line', Object.assign({x1: A[0].toFixed(1), y1: A[1].toFixed(1), x2: B[0].toFixed(1), y2: B[1].toFixed(1), stroke: 'currentColor', 'stroke-width': 2.5, 'stroke-linecap': 'round'}, at));
+const et = (P, t, dx, dy, at = {}) => u.el('text', Object.assign({x: (P[0] + dx).toFixed(1), y: (P[1] + dy).toFixed(1), 'text-anchor': 'middle', 'font-size': 15, 'font-weight': 700, fill: 'currentColor'}, at), t);
+const poli = (pts, at = {}) => u.el('polygon', Object.assign({points: pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}, at));
+const mij = (A, B) => [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2];
+const txt = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 15, fill: 'currentColor'}, at), t);
+const A = [130, 40], B = [20, 240], C = [310, 240], M = mij(A, B), N = mij(A, C), P = [2 * N[0] - M[0], 2 * N[1] - M[1]];
+poli([A, M, C, P], {fill: '#0b4f8a', 'fill-opacity': .16, 'data-p': 'p1'});
+poli([B, C, P, M], {fill: '#d4730a', 'fill-opacity': .18, 'data-p': 'p2'});
+poli([A, B, C], {fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5});
+seg(M, N, {stroke: 'var(--acc)', 'stroke-width': 4, 'data-p': 'mn'});
+seg(N, P, {stroke: 'var(--acc)', 'stroke-width': 2.5, 'stroke-dasharray': '7 5', 'data-p': 'np'});
+seg(M, C, {stroke: '#0b4f8a', 'stroke-width': 1.5, 'stroke-dasharray': '4 4', 'data-p': 'mc'});
+seg(C, P, {stroke: '#0b4f8a', 'data-p': 'cp'}); seg(A, P, {stroke: '#0b4f8a', 'stroke-dasharray': '4 4', 'data-p': 'ap'});
+seg(B, C, {stroke: '#d4730a', 'stroke-width': 4, 'data-p': 'bc'});
+[M, N].forEach(Q => u.el('circle', {cx: Q[0], cy: Q[1], r: 4.5, fill: 'var(--acc)'}));
+u.el('circle', {cx: P[0], cy: P[1], r: 4.5, fill: 'var(--acc)', 'data-p': 'pp'});
+et(A, 'A', 0, -10); et(B, 'B', -10, 18); et(C, 'C', 10, 18); et(M, 'M', -16, 0); et(N, 'N', 6, -12); et(P, 'P', 0, -12, {'data-p': 'pp'});
+txt(150, 268, 'MP = BC, deci MN = BC : 2', {'font-weight': 700, fill: 'var(--acc)', 'data-p': 'fin', 'text-anchor': 'middle'});
+Pasi.porneste(document.getElementById('anim-lm'), {
+  start: {mc: {o: 0}, np: {o: 0}, pp: {o: 0}, cp: {o: 0}, ap: {o: 0}, p1: {o: 0}, p2: {o: 0}, bc: {o: 0}, fin: {o: 0}},
+  pasi: [
+    { titlu: 'Linia mijlocie', text: 'M e mijlocul lui AB, N e mijlocul lui AC. Vrei să arăți că <b>MN ∥ BC</b> și <b>MN = BC : 2</b>.' },
+    { titlu: 'Punctul P', text: 'Prelungești MN cu încă o dată lungimea ei: <b>P</b> e simetricul lui M față de N, deci <b>NP = MN</b>.', fa: {np: {o: 1}, pp: {o: 1}} },
+    { titlu: 'Primul paralelogram', text: 'În AMCP, diagonalele AC și MP au același mijloc, N: e <b>paralelogram</b>. Deci <b>CP ∥ AM</b> și <b>CP = AM</b>.', fa: {p1: {o: 1}, cp: {o: 1}, ap: {o: 1}, mc: {o: 1}} },
+    { titlu: 'Al doilea paralelogram', text: 'Dar AM = MB, deci <b>CP ∥ MB</b> și <b>CP = MB</b>: o pereche de laturi paralele și egale, așa că <b>BCPM</b> e paralelogram.', fa: {p1: {o: 0}, ap: {o: 0}, mc: {o: 0}, p2: {o: 1}} },
+    { titlu: 'Concluzia', text: 'În paralelogramul BCPM, <b>MP ∥ BC</b> și <b>MP = BC</b>. MN e jumătate din MP, deci <b>MN ∥ BC</b> și <b>MN = BC : 2</b>.', fa: {p2: {o: 0}, bc: {o: 1}, fin: {o: 1}} },
+  ]
+});
+}
+</script>
+
+<p>Teorema are două <strong>reciproce</strong>, utile la probleme:</p>
+<div class="cards"><div><b>Reciproca 1</b>dacă M este mijlocul lui AB, N ∈ AC și <strong>MN ∥ BC</strong>, atunci N este mijlocul lui AC. (Paralela prin mijlocul unei laturi la altă latură taie a treia latură la mijloc.)</div><div><b>Reciproca 2</b>dacă M ∈ AB, N ∈ AC, <strong>MN ∥ BC și MN = BC : 2</strong>, atunci MN este linie mijlocie.</div></div>
+
+<div class="box rez"><h3>Exemplu rezolvat</h3><p>În △ABC, punctele M, P, Q sunt mijloacele laturilor AB, BC, CA. Perimetrul △ABC este 28 cm. Află perimetrul △MPQ.</p><ol class="rez-pasi"><li>Fiecare latură a △MPQ este linie mijlocie, deci jumătate dintr-o latură a △ABC: MQ = BC : 2, MP = AC : 2, PQ = AB : 2.</li><li>Adunând: P(MPQ) = (BC + AC + AB) : 2 = P(ABC) : 2.</li><li>P(MPQ) = 28 : 2 = <strong>14 cm</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="9" data-tip="num"><h3>Rândul tău: linia mijlocie</h3><p>În △ABC, M și N sunt mijloacele laturilor AB și AC, iar BC = <strong>18 cm</strong>. Cât are MN?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><span class="r-u">cm</span><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Linia mijlocie e jumătate din latura cu care e paralelă.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>MN = BC : 2 = 18 : 2 = <strong>9 cm</strong>.</p><p><b>Răspuns: 9 cm</b></p></details></div>
+
+<div class="mini" data-at="teorema"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Centrul de greutate, Aplicații" data-min="8">
+<h2 id="centrul">Centrul de greutate</h2>
+<div class="box"><h3>Teorema 4</h3><p>În orice triunghi, cele trei <strong>mediane sunt concurente</strong> într-un punct G, numit <strong>centrul de greutate</strong>. Pe fiecare mediană, G se află la <strong>două treimi de vârf</strong> și la <strong>o treime de mijlocul laturii opuse</strong>.</p></div>
+<p>Dacă AD este mediană (D mijlocul lui BC), atunci:</p>
+<div class="cards"><div><b>AG = 2/3 · AD</b>distanța de la vârf la G</div><div><b>GD = 1/3 · AD</b>distanța de la G la mijlocul laturii</div><div><b>AG = 2 · GD</b>cele două bucăți sunt în raportul 2 : 1</div></div>
+<p><strong>Ideea demonstrației</strong> (tot cu linii mijlocii): fie BE și CF două mediane, care se taie în G, iar M, N mijloacele lui BG și CG. EF și MN sunt linii mijlocii (în △ABC și △GBC), deci ambele sunt paralele cu BC și egale cu BC : 2. Atunci EFMN este paralelogram, iar G este mijlocul diagonalelor lui: BM = MG = GE, deci GE este o treime din BE.</p>
+<p><strong>Cum construiești G:</strong> e suficientă <strong>o singură mediană</strong>: o împarți în trei părți egale; G este punctul de diviziune mai apropiat de latură.</p>
+<p>De ce „de greutate”? Un triunghi decupat dintr-un carton de grosime egală stă în echilibru dacă îl sprijini exact în G (ai întâlnit centrul de greutate și la fizică). Într-un <strong>triunghi echilateral</strong>, G coincide cu centrul cercului înscris, cu centrul cercului circumscris și cu ortocentrul.</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: trage de vârfurile triunghiului</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 <p>Acum pune triunghiul pe vârful creionului, ca în întrebarea de la început:</p>
 <div class="lab" id="lab-creion3d">
 <h3>Laborator 3D: triunghiul pe vârful creionului</h3>
@@ -430,6 +442,9 @@ actualizeaza();
 <div class="mini" data-at="aplicatii"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Linia mijlocie</strong> unește mijloacele a două laturi ale triunghiului; un triunghi are 3 linii mijlocii.</li>
@@ -472,17 +487,18 @@ actualizeaza();
 <li><a href="https://en.wikipedia.org/wiki/Varignon%27s_theorem">Varignon's theorem</a> (Wikipedia): demonstrația lui Varignon, publicată postum în 1731.</li>
 <li><a href="https://en.wikipedia.org/wiki/Pompeiu%27s_theorem">Pompeiu's theorem</a> (Wikipedia): enunțul, anul 1936, rezultatul mai general al lui Möbius din 1852.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>linie mijlocie</dt><dd>segmentul care unește mijloacele a două laturi ale unui triunghi</dd>
 <dt>mediană</dt><dd>segmentul care unește un vârf cu mijlocul laturii opuse</dd>
 <dt>centru de greutate</dt><dd>punctul de intersecție al medianelor; la 2/3 de vârf pe fiecare mediană</dd>
 <dt>drepte concurente</dt><dd>drepte care trec toate prin același punct</dd>
 <dt>patrulaterul lui Varignon</dt><dd>paralelogramul format de mijloacele laturilor unui patrulater convex</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 3 · Lecția 1, partea 2 din 3</p>
 <h1>Cum spui exact unde se află un punct, fără să-l arăți cu degetul?</h1>
 <p>Descoperi cum <strong>două axe perpendiculare</strong> transformă orice punct din plan într-o <strong>pereche de numere</strong>, <strong>(abscisă, ordonată)</strong>, și invers, cum reprezinți o pereche ca punct. Afli și când un punct e pe <strong>Ox</strong>, pe <strong>Oy</strong> sau chiar în <strong>origine</strong>.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 22 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un sistem de axe xOy cu un punct M, cu proiecțiile lui pe axe marcate a pe Ox și b pe Oy">
 <g stroke="#fff" stroke-width="4" fill="none"><path d="M50 300H360M100 360V40"/><path d="M360 300l-12-7v14zM100 40l-7 12h14z" fill="#fff"/></g>
@@ -38,11 +38,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#reper">Reperul</a><a href="#coordonate">Coordonate</a><a href="#axe">Pe axe</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#reper">Reperul</a><a href="#coordonate">Coordonate</a><a href="#axe">Pe axe</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>În jocul „Bătălia navală”, o lovitură se cheamă „C4”: o literă (coloana) și un număr (rândul). Dacă ai schimba ordinea și ai spune „4C”, ar fi aceeași poziție?</p>
 <div class="ghici" data-ok="b">
@@ -53,66 +54,8 @@
 </details>
 </div>
 
-<h2 id="reper">Axe și reper cartezian</h2>
-<p>Pe o dreaptă pe care ai fixat o origine, un sens și o unitate de măsură, fiecărui număr real îi corespunde un punct. Pentru <strong>plan</strong> ai nevoie de două astfel de drepte.</p>
-<div class="box"><h3>Sistem de axe ortogonale</h3><p>O dreaptă cu <strong>origine, sens și unitate</strong> este o <strong>axă a numerelor</strong>.</p>
-<p><strong>Două axe perpendiculare, cu aceeași origine și aceeași unitate</strong>, formează un <strong>sistem de axe ortogonale</strong> (sau <strong>reper cartezian</strong>).</p></div>
-
-<div class="cards"><div><b>Ox</b>axa orizontală, <strong>axa absciselor</strong>.</div><div><b>Oy</b>axa verticală, <strong>axa ordonatelor</strong>.</div><div><b>O</b>originea comună; sistemul se notează <strong>xOy</strong>.</div><div><b>Drepte orizontale / verticale</b>Ox și toate paralelele la ea sunt orizontale; Oy și paralelele la ea sunt verticale.</div></div>
-
-<div class="mini" data-at="reper"></div>
-
-
-<h2 id="coordonate">Coordonatele unui punct</h2>
-<div class="box"><h3>Perechea din punct și punctul din pereche</h3><p><strong>Din pereche în punct.</strong> Perechea (a, b) se reprezintă prin punctul M aflat la intersecția <strong>dreptei verticale</strong> prin a (de pe Ox) cu <strong>dreapta orizontală</strong> prin b (de pe Oy).</p>
-<p><strong>Din punct în pereche.</strong> Lui M îi asociezi (a, b), unde <strong>a</strong> este coordonata proiecției lui M pe Ox, iar <strong>b</strong> cea a proiecției pe Oy.</p></div>
-<p>Numerele a și b sunt <strong>coordonatele carteziene</strong> ale lui M: <strong>a = abscisa</strong>, <strong>b = ordonata</strong>. Scrii <strong>M(a, b)</strong> sau M(x<sub>M</sub>, y<sub>M</sub>).</p>
-<p>Urmărește construcția lui M(3, 2) pas cu pas:</p>
-<div class="lab pasi" id="anim-ax">
-<h3>Animație: cum găsești punctul M(3, 2)</h3>
-<svg viewBox="0 0 400 300" role="img" aria-label="În sistemul xOy se duc o verticală prin 3 de pe Ox și o orizontală prin 2 de pe Oy; unde se taie, apare punctul M(3, 2)">
-<g id="ax-desen" font-family="Georgia,serif"></g>
-</svg>
-<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
-</div>
-<script src="../pasi.js"></script>
-<script>
-{
-const g = document.getElementById('ax-desen'), u = Pasi.unelte(g);
-const S = 40, OX = 100, OY = 230, px = x => OX + S * x, py = y => OY - S * y;
-const ln = (x1, y1, x2, y2, at = {}) => u.el('line', Object.assign({x1, y1, x2, y2, stroke: 'currentColor', 'stroke-width': 2.5}, at));
-const tx = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 16, fill: 'currentColor', 'text-anchor': 'middle'}, at), t);
-for (let i = 1; i <= 7; i++) ln(px(i), 20, px(i), 250, {'stroke-opacity': .12, 'stroke-width': 1});
-for (let j = 1; j <= 5; j++) ln(60, py(j), 390, py(j), {'stroke-opacity': .12, 'stroke-width': 1});
-ln(60, OY, 392, OY); ln(OX, 252, OX, 12);
-u.el('path', {d: `M392 ${OY} l-9 -5 v10z M${OX} 10 l-5 9 h10z`, fill: 'currentColor'});
-for (let i = 1; i <= 7; i++) tx(px(i), OY + 20, i);
-for (let j = 1; j <= 5; j++) tx(OX - 12, py(j) + 5, j, {'text-anchor': 'end'});
-tx(OX - 12, OY + 20, 'O', {'text-anchor': 'end', 'font-weight': 700}); tx(384, OY - 8, 'x', {'font-style': 'italic', 'font-weight': 700}); tx(OX + 12, 22, 'y', {'font-style': 'italic', 'font-weight': 700});
-u.el('circle', {cx: px(3), cy: OY, r: 7, fill: '#0b4f8a', 'data-p': 'a1'});
-ln(px(3), OY, px(3), py(2), {stroke: '#0b4f8a', 'stroke-width': 3, 'stroke-dasharray': '7 5', 'data-p': 'v'});
-u.el('circle', {cx: OX, cy: py(2), r: 7, fill: '#d4730a', 'data-p': 'b1'});
-ln(OX, py(2), px(3), py(2), {stroke: '#d4730a', 'stroke-width': 3, 'stroke-dasharray': '7 5', 'data-p': 'h'});
-u.el('circle', {cx: px(3), cy: py(2), r: 9, fill: '#c1121f', 'data-p': 'M'});
-tx(px(3) + 40, py(2) - 12, 'M(3, 2)', {'font-weight': 700, fill: '#c1121f', 'data-p': 'M'});
-tx(px(3), OY + 40, 'abscisa 3', {fill: '#0b4f8a', 'font-weight': 700, 'data-p': 'a1'});
-tx(OX - 12, py(2) - 14, 'ordonata 2', {fill: '#d4730a', 'font-weight': 700, 'text-anchor': 'start', 'data-p': 'b1'});
-Pasi.porneste(document.getElementById('anim-ax'), {
-  start: {a1: {o: 0}, v: {o: 0}, b1: {o: 0}, h: {o: 0}, M: {o: 0}},
-  pasi: [
-    { titlu: 'Sistemul xOy', text: 'Ai axa <b>Ox</b> (orizontală) și axa <b>Oy</b> (verticală), perpendiculare în <b>O</b>, cu aceeași unitate. Vrei să reprezinți perechea <b>(3, 2)</b>.' },
-    { titlu: 'Abscisa', text: 'Marchezi <b>3</b> pe axa Ox și duci prin el <b>dreapta verticală</b>, paralelă cu Oy.', fa: {a1: {o: 1}, v: {o: 1}} },
-    { titlu: 'Ordonata', text: 'Marchezi <b>2</b> pe axa Oy și duci prin el <b>dreapta orizontală</b>, paralelă cu Ox.', fa: {b1: {o: 1}, h: {o: 1}} },
-    { titlu: 'Intersecția', text: 'Cele două drepte se taie într-un singur punct: <b>M(3, 2)</b>. Numărul 3 este abscisa lui M, numărul 2 este ordonata.', fa: {M: {o: 1}} },
-  ]
-});
-}
-</script>
-
-<p>Cum reprezinți un punct, pe scurt:
-1. Pornești din originea O, mergi pe <strong>Ox</strong> până la abscisă (dreapta dacă e pozitivă, stânga dacă e negativă).
-2. De acolo mergi <strong>pe verticală</strong> atâtea unități cât arată ordonata (în sus dacă e pozitivă, în jos dacă e negativă).</p>
-<p>Încearcă tu: pune punctul oriunde și citește coordonatele.</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-punct">
 <h3>Laborator: coordonatele unui punct</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
@@ -232,6 +175,72 @@ show();
 </script>
 
 
+
+<h2 id="reper">Axe și reper cartezian</h2>
+<p>Pe o dreaptă pe care ai fixat o origine, un sens și o unitate de măsură, fiecărui număr real îi corespunde un punct. Pentru <strong>plan</strong> ai nevoie de două astfel de drepte.</p>
+<div class="box"><h3>Sistem de axe ortogonale</h3><p>O dreaptă cu <strong>origine, sens și unitate</strong> este o <strong>axă a numerelor</strong>.</p>
+<p><strong>Două axe perpendiculare, cu aceeași origine și aceeași unitate</strong>, formează un <strong>sistem de axe ortogonale</strong> (sau <strong>reper cartezian</strong>).</p></div>
+
+<div class="cards"><div><b>Ox</b>axa orizontală, <strong>axa absciselor</strong>.</div><div><b>Oy</b>axa verticală, <strong>axa ordonatelor</strong>.</div><div><b>O</b>originea comună; sistemul se notează <strong>xOy</strong>.</div><div><b>Drepte orizontale / verticale</b>Ox și toate paralelele la ea sunt orizontale; Oy și paralelele la ea sunt verticale.</div></div>
+
+<div class="mini" data-at="reper"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Coordonate, Pe axe" data-min="5">
+<h2 id="coordonate">Coordonatele unui punct</h2>
+<div class="box"><h3>Perechea din punct și punctul din pereche</h3><p><strong>Din pereche în punct.</strong> Perechea (a, b) se reprezintă prin punctul M aflat la intersecția <strong>dreptei verticale</strong> prin a (de pe Ox) cu <strong>dreapta orizontală</strong> prin b (de pe Oy).</p>
+<p><strong>Din punct în pereche.</strong> Lui M îi asociezi (a, b), unde <strong>a</strong> este coordonata proiecției lui M pe Ox, iar <strong>b</strong> cea a proiecției pe Oy.</p></div>
+<p>Numerele a și b sunt <strong>coordonatele carteziene</strong> ale lui M: <strong>a = abscisa</strong>, <strong>b = ordonata</strong>. Scrii <strong>M(a, b)</strong> sau M(x<sub>M</sub>, y<sub>M</sub>).</p>
+<p>Urmărește construcția lui M(3, 2) pas cu pas:</p>
+<div class="lab pasi" id="anim-ax">
+<h3>Animație: cum găsești punctul M(3, 2)</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="În sistemul xOy se duc o verticală prin 3 de pe Ox și o orizontală prin 2 de pe Oy; unde se taie, apare punctul M(3, 2)">
+<g id="ax-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ax-desen'), u = Pasi.unelte(g);
+const S = 40, OX = 100, OY = 230, px = x => OX + S * x, py = y => OY - S * y;
+const ln = (x1, y1, x2, y2, at = {}) => u.el('line', Object.assign({x1, y1, x2, y2, stroke: 'currentColor', 'stroke-width': 2.5}, at));
+const tx = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 16, fill: 'currentColor', 'text-anchor': 'middle'}, at), t);
+for (let i = 1; i <= 7; i++) ln(px(i), 20, px(i), 250, {'stroke-opacity': .12, 'stroke-width': 1});
+for (let j = 1; j <= 5; j++) ln(60, py(j), 390, py(j), {'stroke-opacity': .12, 'stroke-width': 1});
+ln(60, OY, 392, OY); ln(OX, 252, OX, 12);
+u.el('path', {d: `M392 ${OY} l-9 -5 v10z M${OX} 10 l-5 9 h10z`, fill: 'currentColor'});
+for (let i = 1; i <= 7; i++) tx(px(i), OY + 20, i);
+for (let j = 1; j <= 5; j++) tx(OX - 12, py(j) + 5, j, {'text-anchor': 'end'});
+tx(OX - 12, OY + 20, 'O', {'text-anchor': 'end', 'font-weight': 700}); tx(384, OY - 8, 'x', {'font-style': 'italic', 'font-weight': 700}); tx(OX + 12, 22, 'y', {'font-style': 'italic', 'font-weight': 700});
+u.el('circle', {cx: px(3), cy: OY, r: 7, fill: '#0b4f8a', 'data-p': 'a1'});
+ln(px(3), OY, px(3), py(2), {stroke: '#0b4f8a', 'stroke-width': 3, 'stroke-dasharray': '7 5', 'data-p': 'v'});
+u.el('circle', {cx: OX, cy: py(2), r: 7, fill: '#d4730a', 'data-p': 'b1'});
+ln(OX, py(2), px(3), py(2), {stroke: '#d4730a', 'stroke-width': 3, 'stroke-dasharray': '7 5', 'data-p': 'h'});
+u.el('circle', {cx: px(3), cy: py(2), r: 9, fill: '#c1121f', 'data-p': 'M'});
+tx(px(3) + 40, py(2) - 12, 'M(3, 2)', {'font-weight': 700, fill: '#c1121f', 'data-p': 'M'});
+tx(px(3), OY + 40, 'abscisa 3', {fill: '#0b4f8a', 'font-weight': 700, 'data-p': 'a1'});
+tx(OX - 12, py(2) - 14, 'ordonata 2', {fill: '#d4730a', 'font-weight': 700, 'text-anchor': 'start', 'data-p': 'b1'});
+Pasi.porneste(document.getElementById('anim-ax'), {
+  start: {a1: {o: 0}, v: {o: 0}, b1: {o: 0}, h: {o: 0}, M: {o: 0}},
+  pasi: [
+    { titlu: 'Sistemul xOy', text: 'Ai axa <b>Ox</b> (orizontală) și axa <b>Oy</b> (verticală), perpendiculare în <b>O</b>, cu aceeași unitate. Vrei să reprezinți perechea <b>(3, 2)</b>.' },
+    { titlu: 'Abscisa', text: 'Marchezi <b>3</b> pe axa Ox și duci prin el <b>dreapta verticală</b>, paralelă cu Oy.', fa: {a1: {o: 1}, v: {o: 1}} },
+    { titlu: 'Ordonata', text: 'Marchezi <b>2</b> pe axa Oy și duci prin el <b>dreapta orizontală</b>, paralelă cu Ox.', fa: {b1: {o: 1}, h: {o: 1}} },
+    { titlu: 'Intersecția', text: 'Cele două drepte se taie într-un singur punct: <b>M(3, 2)</b>. Numărul 3 este abscisa lui M, numărul 2 este ordonata.', fa: {M: {o: 1}} },
+  ]
+});
+}
+</script>
+
+<p>Cum reprezinți un punct, pe scurt:
+1. Pornești din originea O, mergi pe <strong>Ox</strong> până la abscisă (dreapta dacă e pozitivă, stânga dacă e negativă).
+2. De acolo mergi <strong>pe verticală</strong> atâtea unități cât arată ordonata (în sus dacă e pozitivă, în jos dacă e negativă).</p>
+<p>Încearcă tu: pune punctul oriunde și citește coordonatele.</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: coordonatele unui punct</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="mini" data-at="coordonate"></div>
 
 
@@ -242,6 +251,9 @@ show();
 <div class="mini" data-at="axe"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Probleme" data-min="5">
 <h2 id="probleme">Probleme ca la test</h2>
 <div class="box rez"><h3>Exemplu rezolvat: puncte pe axe</h3><p>Punctul M(2m − 6, m + 1) se află pe axa Oy. Află m și coordonatele lui M.</p><ol class="rez-pasi"><li>Pe axa Oy, abscisa este 0: 2m − 6 = 0.</li><li>2m = 6, deci <strong>m = 3</strong>.</li><li>Ordonata: m + 1 = 4. Deci <strong>M(0, 4)</strong>.</li></ol></div>
 
@@ -261,6 +273,9 @@ show();
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Un <strong>sistem de axe ortogonale</strong> (reper cartezian) = două axe <strong>perpendiculare</strong>, cu <strong>aceeași origine</strong> și <strong>aceeași unitate</strong>.</li>
@@ -298,17 +313,18 @@ show();
 <li>Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 1, „Sistem de axe ortogonale în plan”.</li>
 <li><a href="https://epsg.io/3844">EPSG:3844, Pulkovo 1942(58) / Stereo 70</a>: proiecție stereografică oblică centrată la 46° N, 25° E, folosită pentru cadastru și hărți topografice în România.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>sistem de axe ortogonale</dt><dd>două axe perpendiculare cu aceeași origine și aceeași unitate (reper cartezian)</dd>
 <dt>abscisă</dt><dd>prima coordonată a unui punct, citită pe Ox</dd>
 <dt>ordonată</dt><dd>a doua coordonată a unui punct, citită pe Oy</dd>
 <dt>origine</dt><dd>punctul O(0, 0) în care se taie axele</dd>
 <dt>coordonate carteziene</dt><dd>perechea (abscisă, ordonată) care dă poziția unui punct</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

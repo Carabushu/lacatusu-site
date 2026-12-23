@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 6 · Lecția 7 din 11</p>
 <h1>„Știu să înot” sau „Pot să înot”? Când spui *je sais* și când *je peux*?</h1>
 <p>Gramatică: <strong>prezentul verbului <em>savoir</em></strong> (a ști): <em>je sais, tu sais, il sait, nous savons, vous savez, ils savent</em>, cu <strong>infinitiv</strong> (<em>savoir nager</em>), cu <strong>ce</strong> (<em>je sais que…</em>), <strong>negația</strong> și <strong>întrebarea</strong>.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 18 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🧠</text><text x="290" y="150" font-size="90" text-anchor="middle">🏊</text><text x="110" y="300" font-size="90" text-anchor="middle">🎸</text><text x="290" y="300" font-size="90" text-anchor="middle">♟️</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#conjugaison">Conjugarea</a><a href="#negation">Savoir sau pouvoir?</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#conjugaison">Conjugarea</a><a href="#negation">Savoir sau pouvoir?</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum spui „Știu să cânt la chitară”?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f6g">
+<h3>Laborator: prezentul lui savoir</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un pronume</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un pronume sau un exemplu: îl auzi și vezi traducerea.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f6g'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["je sais", "știu", "Se aude: [ʒə sɛ]."], ["tu sais", "știi", "Se aude: [ty sɛ]."], ["il / elle / on sait", "știe", "Se aude la fel ca sais: t-ul nu se aude."], ["nous savons", "știm", ""], ["vous savez", "știți", ""], ["ils / elles savent", "știu", "Terminația -ent nu se aude."], ["Je sais jouer aux échecs.", "Știu să joc șah.", ""], ["Je sais que tu aimes les animaux.", "Știu că îți plac animalele.", "Savoir que…"], ["Il ne sait pas nager.", "El nu știe să înoate.", "Negație."], ["Sais-tu nager ?", "Știi să înoți?", "Inversiune."]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Je ___ jouer aux échecs.", "o": ["sais", "sait", "savons", "savent"], "a": 0, "e": "Je sais.", "spune": null}, {"q": "Tu ___ quel temps il fait demain ?", "o": ["sais", "sait", "savez", "savent"], "a": 0, "e": "Tu sais.", "spune": null}, {"q": "Il / Elle ___ son métier.", "o": ["sait", "sais", "savons", "savent"], "a": 0, "e": "Il sait.", "spune": null}, {"q": "Nous ___ la leçon par cœur.", "o": ["savons", "savez", "savent", "sait"], "a": 0, "e": "Nous savons.", "spune": null}, {"q": "Vous ___ parler espagnol ?", "o": ["savez", "savons", "savent", "sais"], "a": 0, "e": "Vous savez.", "spune": null}, {"q": "Ils ___ conduire une moto.", "o": ["savent", "savons", "savez", "sait"], "a": 0, "e": "Ils savent.", "spune": null}, {"q": "Mes enfants ___ compter jusqu'à cent.", "o": ["savent", "savons", "sait", "sais"], "a": 0, "e": "Ils savent.", "spune": null}, {"q": "Je ne ___ pas quoi faire.", "o": ["sais", "sait", "savons", "savent"], "a": 0, "e": "Je ne sais pas.", "spune": null}, {"q": "Nous ne ___ pas pourquoi il s'absente.", "o": ["savons", "savez", "savent", "sait"], "a": 0, "e": "Nous ne savons pas.", "spune": null}, {"q": "Tu ___ à quelle heure commence le film ?", "o": ["sais", "sait", "savent", "savez"], "a": 0, "e": "Tu sais.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Conjugarea, Savoir sau pouvoir?" data-min="7">
 <h2 id="conjugaison">La conjugaison</h2>
 <table>
 <thead>
@@ -95,31 +128,7 @@
 
 <div class="box randul" data-ok="savons" data-tip="text"><h3>Rândul tău: savoir</h3><p>Completează: <em>Nous ___ que vous avez besoin d'aide.</em></p><div class="r-in"><input type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>La <em>nous</em> verbele din prezent au terminația <em>-ons</em>.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p><em>Nous <strong>savons</strong> que vous avez besoin d'aide.</em> (<em>nous savons</em>).</p><p><b>Răspuns: savons</b></p></details></div>
 
-<div class="lab" id="lab-f6g">
-<h3>Laborator: prezentul lui savoir</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un pronume</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un pronume sau un exemplu: îl auzi și vezi traducerea.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f6g'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["je sais", "știu", "Se aude: [ʒə sɛ]."], ["tu sais", "știi", "Se aude: [ty sɛ]."], ["il / elle / on sait", "știe", "Se aude la fel ca sais: t-ul nu se aude."], ["nous savons", "știm", ""], ["vous savez", "știți", ""], ["ils / elles savent", "știu", "Terminația -ent nu se aude."], ["Je sais jouer aux échecs.", "Știu să joc șah.", ""], ["Je sais que tu aimes les animaux.", "Știu că îți plac animalele.", "Savoir que…"], ["Il ne sait pas nager.", "El nu știe să înoate.", "Negație."], ["Sais-tu nager ?", "Știi să înoți?", "Inversiune."]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Je ___ jouer aux échecs.", "o": ["sais", "sait", "savons", "savent"], "a": 0, "e": "Je sais.", "spune": null}, {"q": "Tu ___ quel temps il fait demain ?", "o": ["sais", "sait", "savez", "savent"], "a": 0, "e": "Tu sais.", "spune": null}, {"q": "Il / Elle ___ son métier.", "o": ["sait", "sais", "savons", "savent"], "a": 0, "e": "Il sait.", "spune": null}, {"q": "Nous ___ la leçon par cœur.", "o": ["savons", "savez", "savent", "sait"], "a": 0, "e": "Nous savons.", "spune": null}, {"q": "Vous ___ parler espagnol ?", "o": ["savez", "savons", "savent", "sais"], "a": 0, "e": "Vous savez.", "spune": null}, {"q": "Ils ___ conduire une moto.", "o": ["savent", "savons", "savez", "sait"], "a": 0, "e": "Ils savent.", "spune": null}, {"q": "Mes enfants ___ compter jusqu'à cent.", "o": ["savent", "savons", "sait", "sais"], "a": 0, "e": "Ils savent.", "spune": null}, {"q": "Je ne ___ pas quoi faire.", "o": ["sais", "sait", "savons", "savent"], "a": 0, "e": "Je ne sais pas.", "spune": null}, {"q": "Nous ne ___ pas pourquoi il s'absente.", "o": ["savons", "savez", "savent", "sait"], "a": 0, "e": "Nous ne savons pas.", "spune": null}, {"q": "Tu ___ à quelle heure commence le film ?", "o": ["sais", "sait", "savent", "savez"], "a": 0, "e": "Tu sais.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: prezentul lui savoir</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="conjugaison"></div>
 
@@ -135,6 +144,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <div class="mini" data-at="negation"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>savoir</strong>: <strong>sais, sais, sait, savons, savez, savent</strong>.</li>
@@ -174,10 +186,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je m'entraîne en grammaire : Le présent du verbe SAVOIR”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>savoir</dt><dd>a ști</dd>
 <dt>je sais</dt><dd>știu</dd>
@@ -187,7 +200,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <dt>un métier</dt><dd>o meserie</dd>
 <dt>conduire</dt><dd>a conduce</dd>
 <dt>les échecs</dt><dd>șahul</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

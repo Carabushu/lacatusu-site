@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 4 · Lecția 6 din 8</p>
 <h1>Indicatorul galben „Drum cu prioritate” este romb sau pătrat?</h1>
 <p>Afli de ce <strong>pătratul este în același timp dreptunghi și romb</strong>, ce proprietăți moștenește de la amândouă, cum demonstrezi că un patrulater este pătrat și de ce are <strong>patru axe de simetrie</strong>.</p>
-<div class="meta"><span>cam 30 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 22 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un indicator rutier galben în formă de pătrat așezat pe un vârf, cu cele patru axe de simetrie desenate">
 <path d="M200 40 L360 200 L200 360 L40 200Z" fill="#fff"/>
@@ -37,11 +37,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#definitie">Definiția</a><a href="#proprietati">Proprietăți</a><a href="#demonstreaza">Demonstrații</a><a href="#simetrie">Simetria</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#definitie">Definiția</a><a href="#proprietati">Proprietăți</a><a href="#demonstreaza">Demonstrații</a><a href="#simetrie">Simetria</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Indicatorul „Drum cu prioritate” are toate laturile egale și este așezat „pe vârf”. Ce figură este conturul lui?</p>
 <div class="ghici" data-ok="b">
@@ -52,6 +53,102 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-diagonale">
+<h3>Laborator: construiește din diagonale</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: ce patrulater este?</button></div>
+<svg viewBox="0 0 400 270" role="img" aria-label="Două diagonale cu același mijloc; capetele lor formează un paralelogram, un dreptunghi, un romb sau un pătrat" style="max-width:560px;margin:0 auto"></svg>
+<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-c="l" data-d="-1" aria-label="scurtează diagonala BD">BD −1</button><button data-c="l" data-d="1" aria-label="lungește diagonala BD">BD +1</button><button data-c="u" data-d="-10" aria-label="micșorează unghiul dintre diagonale">unghi −10°</button><button data-c="u" data-d="10" aria-label="mărește unghiul dintre diagonale">unghi +10°</button></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Diagonala AC are mereu 6 cm. Schimbi lungimea lui BD și unghiul dintre diagonale; mijlocul lor comun este O.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
+const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
+const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+function dragger(svg, pts, cb, lim) {
+  let act = -1;
+  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
+  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
+  const up = () => { if (act >= 0) { act = -1; cb(true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const lab = document.getElementById('lab-diagonale'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+let d2 = 4, u = 60, mode = 'ex';
+const NAME = {p: 'paralelogram', d: 'dreptunghi', r: 'romb', q: 'pătrat'};
+function draw() {
+  if (mode !== 'ex') return;
+  const k = 30, O = [200, 135], r = u * Math.PI / 180;
+  const A = [O[0] - 3 * k, O[1]], C = [O[0] + 3 * k, O[1]], B = [O[0] + Math.cos(r) * d2 / 2 * k, O[1] + Math.sin(r) * d2 / 2 * k], D = [2 * O[0] - B[0], 2 * O[1] - B[1]];
+  const eq = d2 === 6, pe = u === 90, t = eq && pe ? 'q' : eq ? 'd' : pe ? 'r' : 'p';
+  let g = `<polygon points="${[A, B, C, D].map(p => p.join(',')).join(' ')}" fill="${t === 'p' ? 'rgba(15,110,120,.12)' : 'rgba(29,122,58,.18)'}" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
+  g += `<line x1="${A[0]}" y1="${A[1]}" x2="${C[0]}" y2="${C[1]}" stroke="#c1121f" stroke-width="3"/><line x1="${B[0]}" y1="${B[1]}" x2="${D[0]}" y2="${D[1]}" stroke="#0b4f8a" stroke-width="3"/>`;
+  if (pe) g += `<path d="M${O[0] + 12} ${O[1]} V${O[1] - 12} H${O[0]}" fill="none" stroke="currentColor" stroke-width="2"/>`;
+  [[A, 'A', -16, 6], [B, 'B', 14, 16], [C, 'C', 16, 6], [D, 'D', -14, -8], [O, 'O', -10, 22]].forEach(([p, n, dx, dy]) => g += T(p[0] + dx, p[1] + dy, n, 'font-size="17" font-weight="700" text-anchor="middle" fill="currentColor"'));
+  g += T(200, 262, `Acesta este un ${NAME[t]}`, 'font-size="18" font-weight="700" text-anchor="middle" fill="var(--acc)"');
+  svg.innerHTML = g;
+  out.innerHTML = `AC = <b>6 cm</b>, BD = <b>${d2} cm</b>, unghiul dintre diagonale = <b>${u}°</b>.<br>` + {
+    p: 'Diagonalele au doar același mijloc: ai un <b>paralelogram</b>. Fă-le egale (BD = 6) sau perpendiculare (90°).',
+    d: 'Diagonalele sunt <b>congruente</b>: paralelogramul este <b>dreptunghi</b>. Ce se întâmplă dacă le faci și perpendiculare?',
+    r: 'Diagonalele sunt <b>perpendiculare</b>: paralelogramul este <b>romb</b>. Ce se întâmplă dacă le faci și egale?',
+    q: OK('Diagonale <b>congruente și perpendiculare</b>: ai un <b>pătrat</b>, adică un dreptunghi care e și romb.')
+  }[t];
+}
+const D = [
+  ['un romb cu diagonalele congruente', 3, 'Un romb (paralelogram) cu diagonalele congruente este și dreptunghi, deci pătrat (teorema 3).'],
+  ['un dreptunghi cu diagonalele perpendiculare', 3, 'Un dreptunghi (paralelogram) cu diagonalele perpendiculare este și romb, deci pătrat (teorema 1).'],
+  ['un dreptunghi în care o diagonală este bisectoarea unui unghi', 3, 'Diagonala bisectoare face din paralelogram un romb; romb și dreptunghi = pătrat (teorema 2).'],
+  ['un paralelogram cu diagonalele congruente', 1, 'Reciproca teoremei diagonalelor dreptunghiului.'],
+  ['un paralelogram cu diagonalele perpendiculare', 2, 'Reciproca teoremei diagonalelor rombului.'],
+  ['un patrulater cu trei unghiuri drepte', 1, 'Al patrulea unghi e tot drept, deci e dreptunghi. Nu știm nimic despre laturi, deci nu putem spune „pătrat”.'],
+  ['un paralelogram în care o diagonală este bisectoarea unui unghi', 2, 'Aceasta este o reciprocă a proprietăților rombului.'],
+  ['un romb cu un unghi drept', 3, 'Pătratul este rombul cu un unghi drept.'],
+  ['un patrulater convex cu laturile opuse congruente', 0, 'Doar atât: e paralelogram. Fără alte informații nu e neapărat dreptunghi sau romb.'],
+  ['un romb cu un unghi de 60°', 2, 'Unghiul nu e drept, deci rămâne romb (nu pătrat).'],
+  ['un dreptunghi cu două laturi consecutive congruente', 3, 'Aceasta este chiar definiția pătratului.'],
+  ['un patrulater convex cu toate laturile congruente', 2, 'Laturi egale ⇒ romb. Fără unghi drept, nu putem spune pătrat.'],
+  ['un paralelogram cu un unghi de 90°', 1, 'Definiția dreptunghiului.'],
+  ['un patrulater convex ale cărui diagonale au același mijloc', 0, 'Reciproca teoremei 5 a paralelogramului; nimic mai mult.']
+];
+let order = [];
+function gen(i) { if (i % D.length === 0) order = shuffle(D.map((x, k) => k)); const it = D[order[i % D.length]]; return {q: `Ce este ${it[0]}? Alege cel mai precis nume.`, o: ['paralelogram', 'dreptunghi', 'romb', 'pătrat'], a: it[1], e: it[2]}; }
+function tree() {
+  const box = (x, y, w, t) => `<rect x="${x - w / 2}" y="${y - 18}" width="${w}" height="36" rx="8" fill="var(--bg)" stroke="var(--acc)" stroke-width="2"/>` + T(x, y + 6, t, 'font-size="16" font-weight="700" text-anchor="middle" fill="currentColor"');
+  const ln = (a, b, c, d, t, tx, ty) => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="currentColor" stroke-width="2"/>` + T(tx, ty, t, 'font-size="12.5" text-anchor="middle" fill="var(--mute)"');
+  svg.innerHTML = ln(200, 48, 105, 122, '+ un unghi drept', 108, 80) + ln(200, 48, 295, 122, '+ 2 laturi consecutive egale', 300, 80) + ln(105, 158, 200, 222, '+ 2 laturi consec. egale', 92, 200) + ln(295, 158, 200, 222, '+ un unghi drept', 310, 200)
+    + box(200, 30, 150, 'paralelogram') + box(105, 140, 130, 'dreptunghi') + box(295, 140, 100, 'romb') + box(200, 240, 100, 'pătrat');
+}
+lab.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { if (b.dataset.c === 'l') d2 = Math.max(2, Math.min(8, d2 + +b.dataset.d)); else u = Math.max(30, Math.min(150, u + +b.dataset.d)); draw(); });
+modes(lab, m => { mode = m; lab.querySelector('.ctrl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else { tree(); quizRunner(out, gen); } });
+draw();
+}
+</script>
+
+
+
 <h2 id="definitie">Ce este pătratul</h2>
 <div class="box"><h3>Definiția</h3><p><strong>Pătratul</strong> este <strong>dreptunghiul care are două laturi consecutive congruente</strong>.</p></div>
 <p>Asta înseamnă că pătratul este un paralelogram cu un unghi drept <strong>și</strong> cu două laturi consecutive egale, deci este și <strong>romb</strong>. Pătratul este <strong>rombul cu un unghi drept</strong>. Pe scurt:</p>
@@ -60,6 +157,9 @@
 <div class="mini" data-at="definitie"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Proprietăți, Demonstrații, Simetria" data-min="5">
 <h2 id="proprietati">Pătratul are toate proprietățile</h2>
 <p>Fiind și dreptunghi, și romb, pătratul ABCD (cu AC ∩ BD = {O}) are:</p>
 <table>
@@ -159,98 +259,7 @@ Pasi.porneste(document.getElementById('anim-pt'), {
 <p>Pe lângă definiție, folosești trei teoreme:</p>
 <div class="cards"><div><b>Teorema 1</b>un <strong>dreptunghi</strong> cu <strong>diagonalele perpendiculare</strong> este pătrat.</div><div><b>Teorema 2</b>un <strong>dreptunghi</strong> în care <strong>o diagonală este bisectoarea unui unghi</strong> este pătrat.</div><div><b>Teorema 3</b>un <strong>romb</strong> cu <strong>diagonalele congruente</strong> este pătrat.</div></div>
 <p><strong>De ce teorema 1?</strong> Dreptunghiul e paralelogram; un paralelogram cu diagonalele perpendiculare e romb, deci AB ≡ AD; un dreptunghi cu două laturi consecutive egale e pătrat. Celelalte se arată la fel: arăți că figura e <strong>și dreptunghi, și romb</strong>.</p>
-<div class="lab" id="lab-diagonale">
-<h3>Laborator: construiește din diagonale</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: ce patrulater este?</button></div>
-<svg viewBox="0 0 400 270" role="img" aria-label="Două diagonale cu același mijloc; capetele lor formează un paralelogram, un dreptunghi, un romb sau un pătrat" style="max-width:560px;margin:0 auto"></svg>
-<div class="ctrl"><div class="tabs" style="margin-top:8px"><button data-c="l" data-d="-1" aria-label="scurtează diagonala BD">BD −1</button><button data-c="l" data-d="1" aria-label="lungește diagonala BD">BD +1</button><button data-c="u" data-d="-10" aria-label="micșorează unghiul dintre diagonale">unghi −10°</button><button data-c="u" data-d="10" aria-label="mărește unghiul dintre diagonale">unghi +10°</button></div></div>
-<div class="out" aria-live="polite"></div>
-<p class="src" style="margin-bottom:0">Diagonala AC are mereu 6 cm. Schimbi lungimea lui BD și unghiul dintre diagonale; mijlocul lor comun este O.</p>
-</div>
-<script>
-{
-const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
-const dist = (P, Q) => Math.hypot(P[0] - Q[0], P[1] - Q[1]);
-const mid = (P, Q) => [(P[0] + Q[0]) / 2, (P[1] + Q[1]) / 2];
-const angAt = (P, Q, R) => { let a = Math.abs(Math.atan2(P[1] - Q[1], P[0] - Q[0]) - Math.atan2(R[1] - Q[1], R[0] - Q[0])) * 180 / Math.PI; return a > 180 ? 360 - a : a; };
-const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
-const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
-function dragger(svg, pts, cb, lim) {
-  let act = -1;
-  const pos = e => { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; };
-  svg.addEventListener('pointerdown', e => { const q = pos(e); let best = -1, bd = 36; pts.forEach((p, i) => { const d = dist(p, q); if (d < bd && (!lim || lim(i, q) !== null)) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
-  svg.addEventListener('pointermove', e => { if (act < 0) return; let q = pos(e); q = [Math.max(12, Math.min(388, q[0])), Math.max(12, Math.min(+svg.viewBox.baseVal.height - 12, q[1]))]; if (lim) q = lim(act, q); if (q) { pts[act] = q; cb(); } });
-  const up = () => { if (act >= 0) { act = -1; cb(true); } };
-  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
-}
-function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
-function quizRunner(el, gen, onShow) {
-  let i = 0;
-  function ask() {
-    const it = gen(i); if (onShow) onShow(it);
-    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
-    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
-      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
-      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
-      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
-      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
-    });
-  }
-  ask();
-}
-const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
-function opts(ans, wrong) { const o = shuffle([ans, ...wrong.filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
-const lab = document.getElementById('lab-diagonale'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
-let d2 = 4, u = 60, mode = 'ex';
-const NAME = {p: 'paralelogram', d: 'dreptunghi', r: 'romb', q: 'pătrat'};
-function draw() {
-  if (mode !== 'ex') return;
-  const k = 30, O = [200, 135], r = u * Math.PI / 180;
-  const A = [O[0] - 3 * k, O[1]], C = [O[0] + 3 * k, O[1]], B = [O[0] + Math.cos(r) * d2 / 2 * k, O[1] + Math.sin(r) * d2 / 2 * k], D = [2 * O[0] - B[0], 2 * O[1] - B[1]];
-  const eq = d2 === 6, pe = u === 90, t = eq && pe ? 'q' : eq ? 'd' : pe ? 'r' : 'p';
-  let g = `<polygon points="${[A, B, C, D].map(p => p.join(',')).join(' ')}" fill="${t === 'p' ? 'rgba(15,110,120,.12)' : 'rgba(29,122,58,.18)'}" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>`;
-  g += `<line x1="${A[0]}" y1="${A[1]}" x2="${C[0]}" y2="${C[1]}" stroke="#c1121f" stroke-width="3"/><line x1="${B[0]}" y1="${B[1]}" x2="${D[0]}" y2="${D[1]}" stroke="#0b4f8a" stroke-width="3"/>`;
-  if (pe) g += `<path d="M${O[0] + 12} ${O[1]} V${O[1] - 12} H${O[0]}" fill="none" stroke="currentColor" stroke-width="2"/>`;
-  [[A, 'A', -16, 6], [B, 'B', 14, 16], [C, 'C', 16, 6], [D, 'D', -14, -8], [O, 'O', -10, 22]].forEach(([p, n, dx, dy]) => g += T(p[0] + dx, p[1] + dy, n, 'font-size="17" font-weight="700" text-anchor="middle" fill="currentColor"'));
-  g += T(200, 262, `Acesta este un ${NAME[t]}`, 'font-size="18" font-weight="700" text-anchor="middle" fill="var(--acc)"');
-  svg.innerHTML = g;
-  out.innerHTML = `AC = <b>6 cm</b>, BD = <b>${d2} cm</b>, unghiul dintre diagonale = <b>${u}°</b>.<br>` + {
-    p: 'Diagonalele au doar același mijloc: ai un <b>paralelogram</b>. Fă-le egale (BD = 6) sau perpendiculare (90°).',
-    d: 'Diagonalele sunt <b>congruente</b>: paralelogramul este <b>dreptunghi</b>. Ce se întâmplă dacă le faci și perpendiculare?',
-    r: 'Diagonalele sunt <b>perpendiculare</b>: paralelogramul este <b>romb</b>. Ce se întâmplă dacă le faci și egale?',
-    q: OK('Diagonale <b>congruente și perpendiculare</b>: ai un <b>pătrat</b>, adică un dreptunghi care e și romb.')
-  }[t];
-}
-const D = [
-  ['un romb cu diagonalele congruente', 3, 'Un romb (paralelogram) cu diagonalele congruente este și dreptunghi, deci pătrat (teorema 3).'],
-  ['un dreptunghi cu diagonalele perpendiculare', 3, 'Un dreptunghi (paralelogram) cu diagonalele perpendiculare este și romb, deci pătrat (teorema 1).'],
-  ['un dreptunghi în care o diagonală este bisectoarea unui unghi', 3, 'Diagonala bisectoare face din paralelogram un romb; romb și dreptunghi = pătrat (teorema 2).'],
-  ['un paralelogram cu diagonalele congruente', 1, 'Reciproca teoremei diagonalelor dreptunghiului.'],
-  ['un paralelogram cu diagonalele perpendiculare', 2, 'Reciproca teoremei diagonalelor rombului.'],
-  ['un patrulater cu trei unghiuri drepte', 1, 'Al patrulea unghi e tot drept, deci e dreptunghi. Nu știm nimic despre laturi, deci nu putem spune „pătrat”.'],
-  ['un paralelogram în care o diagonală este bisectoarea unui unghi', 2, 'Aceasta este o reciprocă a proprietăților rombului.'],
-  ['un romb cu un unghi drept', 3, 'Pătratul este rombul cu un unghi drept.'],
-  ['un patrulater convex cu laturile opuse congruente', 0, 'Doar atât: e paralelogram. Fără alte informații nu e neapărat dreptunghi sau romb.'],
-  ['un romb cu un unghi de 60°', 2, 'Unghiul nu e drept, deci rămâne romb (nu pătrat).'],
-  ['un dreptunghi cu două laturi consecutive congruente', 3, 'Aceasta este chiar definiția pătratului.'],
-  ['un patrulater convex cu toate laturile congruente', 2, 'Laturi egale ⇒ romb. Fără unghi drept, nu putem spune pătrat.'],
-  ['un paralelogram cu un unghi de 90°', 1, 'Definiția dreptunghiului.'],
-  ['un patrulater convex ale cărui diagonale au același mijloc', 0, 'Reciproca teoremei 5 a paralelogramului; nimic mai mult.']
-];
-let order = [];
-function gen(i) { if (i % D.length === 0) order = shuffle(D.map((x, k) => k)); const it = D[order[i % D.length]]; return {q: `Ce este ${it[0]}? Alege cel mai precis nume.`, o: ['paralelogram', 'dreptunghi', 'romb', 'pătrat'], a: it[1], e: it[2]}; }
-function tree() {
-  const box = (x, y, w, t) => `<rect x="${x - w / 2}" y="${y - 18}" width="${w}" height="36" rx="8" fill="var(--bg)" stroke="var(--acc)" stroke-width="2"/>` + T(x, y + 6, t, 'font-size="16" font-weight="700" text-anchor="middle" fill="currentColor"');
-  const ln = (a, b, c, d, t, tx, ty) => `<line x1="${a}" y1="${b}" x2="${c}" y2="${d}" stroke="currentColor" stroke-width="2"/>` + T(tx, ty, t, 'font-size="12.5" text-anchor="middle" fill="var(--mute)"');
-  svg.innerHTML = ln(200, 48, 105, 122, '+ un unghi drept', 108, 80) + ln(200, 48, 295, 122, '+ 2 laturi consecutive egale', 300, 80) + ln(105, 158, 200, 222, '+ 2 laturi consec. egale', 92, 200) + ln(295, 158, 200, 222, '+ un unghi drept', 310, 200)
-    + box(200, 30, 150, 'paralelogram') + box(105, 140, 130, 'dreptunghi') + box(295, 140, 100, 'romb') + box(200, 240, 100, 'pătrat');
-}
-lab.querySelectorAll('[data-c]').forEach(b => b.onclick = () => { if (b.dataset.c === 'l') d2 = Math.max(2, Math.min(8, d2 + +b.dataset.d)); else u = Math.max(30, Math.min(150, u + +b.dataset.d)); draw(); });
-modes(lab, m => { mode = m; lab.querySelector('.ctrl').style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else { tree(); quizRunner(out, gen); } });
-draw();
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: construiește din diagonale</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="demonstreaza"></div>
 
@@ -265,6 +274,9 @@ draw();
 <div class="mini" data-at="simetrie"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Probleme" data-min="5">
 <h2 id="probleme">Probleme ca la test</h2>
 <div class="box rez"><h3>Exemplu rezolvat: triunghi echilateral în pătrat</h3><p>ABCD este pătrat, iar ABM este un triunghi echilateral cu M în interiorul pătratului. Află ∢MCD.</p><ol class="rez-pasi"><li>BM = AB = BC, deci △BMC este isoscel cu baza MC.</li><li>∢CBM = ∢ABC − ∢ABM = 90° − 60° = 30°.</li><li>∢BCM = (180° − 30°) : 2 = 75°.</li><li>∢MCD = 90° − 75° = <strong>15°</strong>.</li></ol><div class="rez-final"><p>Dacă M ar fi în <strong>exteriorul</strong> pătratului (de cealaltă parte a lui AB), ∢CBM = 90° + 60° = 150°, deci ∢BCM = (180° − 150°) : 2 = 15°. Semidreapta CM trece prin interiorul unghiului BCD, deci ∢MCD = 90° − 15° = <strong>75°</strong>. Fă desenul de fiecare dată: poziția lui M schimbă rezultatul.</p></div></div>
 
@@ -281,6 +293,9 @@ draw();
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Pătrat</strong> = dreptunghi cu două laturi consecutive congruente = romb cu un unghi drept.</li>
@@ -322,15 +337,16 @@ draw();
 <li><a href="https://en.wikipedia.org/wiki/Road_signs_in_Romania">Road signs in Romania</a> (Wikipedia): România a semnat convenția în 1968 și a ratificat-o în 1980.</li>
 <li><a href="https://en.wikipedia.org/wiki/Tangram">Tangram</a> (Wikipedia): șapte piese, apariția în China spre sfârșitul secolului al XVIII-lea, răspândirea în America (1816) și Europa.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>pătrat</dt><dd>dreptunghi cu două laturi consecutive congruente (romb cu un unghi drept)</dd>
 <dt>triunghi dreptunghic isoscel</dt><dd>triunghi cu un unghi drept și catetele egale (unghiurile de 45°)</dd>
 <dt>tangram</dt><dd>puzzle din șapte piese obținute dintr-un pătrat</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

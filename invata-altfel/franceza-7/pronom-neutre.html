@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 8 · Lecția 7 din 12</p>
 <h1>Când spui „c&#x27;est”, când „ce que” și când „ça”?</h1>
 <p>Rubrica <em>Je m'entraîne en grammaire</em>: <strong>pronumele demonstrativ neutru</strong>. Înveți <strong>ce / c'</strong> (înaintea lui <em>être</em> și a pronumelor relative), <strong>ça</strong> (limba vorbită) și expresii: <em>Ça y est ! Ça m'est égal. Ça te dit de… ?</em></p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 16 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">👉</text><text x="290" y="150" font-size="90" text-anchor="middle">💬</text><text x="110" y="300" font-size="90" text-anchor="middle">🎵</text><text x="290" y="300" font-size="90" text-anchor="middle">❓</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#ce">Ce, c’ și ça</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#ce">Ce, c’ și ça</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Care propoziție e corectă?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f8g">
+<h3>Laborator: ce, c' și ça</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f8g'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["c'est", "este", ""], ["ce sont", "sunt", ""], ["ce qui", "ceea ce (subiect)", ""], ["ce que", "ceea ce (complement)", ""], ["ça", "asta", ""], ["Ça y est !", "Gata!", ""], ["Ça m'est égal.", "Mi-e egal.", ""], ["Ça te dit de… ?", "Te tentează să… ?", ""], ["Ça suffit !", "Ajunge!", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Ce înseamnă „c'est”?", "o": ["este", "ceea ce (subiect)", "asta", "Mi-e egal."], "a": 0, "e": "c'est = este.", "spune": "c'est"}, {"q": "Ce înseamnă „ce sont”?", "o": ["sunt", "asta", "Mi-e egal.", "Ajunge!"], "a": 0, "e": "ce sont = sunt.", "spune": "ce sont"}, {"q": "Ce înseamnă „ce qui”?", "o": ["ceea ce (subiect)", "Mi-e egal.", "Ajunge!", "sunt"], "a": 0, "e": "ce qui = ceea ce (subiect).", "spune": "ce qui"}, {"q": "Ce înseamnă „ce que”?", "o": ["ceea ce (complement)", "Ajunge!", "sunt", "asta"], "a": 0, "e": "ce que = ceea ce (complement).", "spune": "ce que"}, {"q": "Ce înseamnă „ça”?", "o": ["asta", "sunt", "ceea ce (complement)", "Mi-e egal."], "a": 0, "e": "ça = asta.", "spune": "ça"}, {"q": "Ce înseamnă „Ça y est !”?", "o": ["Gata!", "ceea ce (complement)", "Mi-e egal.", "Ajunge!"], "a": 0, "e": "Ça y est ! = Gata!.", "spune": "Ça y est !"}, {"q": "Ce înseamnă „Ça m'est égal.”?", "o": ["Mi-e egal.", "Gata!", "Ajunge!", "sunt"], "a": 0, "e": "Ça m'est égal. = Mi-e egal..", "spune": "Ça m'est égal."}, {"q": "Ce înseamnă „Ça te dit de… ?”?", "o": ["Te tentează să… ?", "Ajunge!", "sunt", "ceea ce (complement)"], "a": 0, "e": "Ça te dit de… ? = Te tentează să… ?.", "spune": "Ça te dit de… ?"}, {"q": "Ce înseamnă „Ça suffit !”?", "o": ["Ajunge!", "sunt", "ceea ce (complement)", "Gata!"], "a": 0, "e": "Ça suffit ! = Ajunge!.", "spune": "Ça suffit !"}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Ce, c’ și ça" data-min="5">
 <h2 id="ce">Ce, c' et ça</h2>
 <table>
 <thead>
@@ -76,31 +109,7 @@
 </table>
 <div class="cards"><div><b>Comment ça va ?</b>Ce mai faci?</div><div><b>Comme ci, comme ça.</b>Așa și așa.</div><div><b>Ça te dit de… ?</b>Te tentează să… ?</div><div><b>Ça m'est égal.</b>Mi-e egal.</div><div><b>Ça y est !</b>Gata! Am reușit!</div><div><b>Ça alors !</b>Ei, așa ceva!</div><div><b>Ça suffit !</b>Ajunge!</div></div>
 
-<div class="lab" id="lab-f8g">
-<h3>Laborator: ce, c' și ça</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f8g'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["c'est", "este", ""], ["ce sont", "sunt", ""], ["ce qui", "ceea ce (subiect)", ""], ["ce que", "ceea ce (complement)", ""], ["ça", "asta", ""], ["Ça y est !", "Gata!", ""], ["Ça m'est égal.", "Mi-e egal.", ""], ["Ça te dit de… ?", "Te tentează să… ?", ""], ["Ça suffit !", "Ajunge!", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Ce înseamnă „c'est”?", "o": ["este", "ceea ce (subiect)", "asta", "Mi-e egal."], "a": 0, "e": "c'est = este.", "spune": "c'est"}, {"q": "Ce înseamnă „ce sont”?", "o": ["sunt", "asta", "Mi-e egal.", "Ajunge!"], "a": 0, "e": "ce sont = sunt.", "spune": "ce sont"}, {"q": "Ce înseamnă „ce qui”?", "o": ["ceea ce (subiect)", "Mi-e egal.", "Ajunge!", "sunt"], "a": 0, "e": "ce qui = ceea ce (subiect).", "spune": "ce qui"}, {"q": "Ce înseamnă „ce que”?", "o": ["ceea ce (complement)", "Ajunge!", "sunt", "asta"], "a": 0, "e": "ce que = ceea ce (complement).", "spune": "ce que"}, {"q": "Ce înseamnă „ça”?", "o": ["asta", "sunt", "ceea ce (complement)", "Mi-e egal."], "a": 0, "e": "ça = asta.", "spune": "ça"}, {"q": "Ce înseamnă „Ça y est !”?", "o": ["Gata!", "ceea ce (complement)", "Mi-e egal.", "Ajunge!"], "a": 0, "e": "Ça y est ! = Gata!.", "spune": "Ça y est !"}, {"q": "Ce înseamnă „Ça m'est égal.”?", "o": ["Mi-e egal.", "Gata!", "Ajunge!", "sunt"], "a": 0, "e": "Ça m'est égal. = Mi-e egal..", "spune": "Ça m'est égal."}, {"q": "Ce înseamnă „Ça te dit de… ?”?", "o": ["Te tentează să… ?", "Ajunge!", "sunt", "ceea ce (complement)"], "a": 0, "e": "Ça te dit de… ? = Te tentează să… ?.", "spune": "Ça te dit de… ?"}, {"q": "Ce înseamnă „Ça suffit !”?", "o": ["Ajunge!", "sunt", "ceea ce (complement)", "Gata!"], "a": 0, "e": "Ça suffit ! = Ajunge!.", "spune": "Ça suffit !"}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: ce, c' și ça</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="box rez"><h3>Exemplu rezolvat: ce sau c' ?</h3><p><em>___ qu'il aime, ___ sont les randonnées.</em></p><ol class="rez-pasi"><li>Prima lacună stă înaintea lui <em>que</em>: <strong>ce</strong>.</li><li>A doua stă înaintea lui <em>sont</em> (forma verbului <em>être</em>): <strong>ce</strong>.</li><li>Răspuns: <em><strong>Ce</strong> qu'il aime, <strong>ce</strong> sont les randonnées.</em></li></ol></div>
 
@@ -109,6 +118,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="ce"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>C'est / ce sont</strong> = „este / sunt”.</li>
@@ -147,10 +159,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je m'entraîne en grammaire : Le pronom démonstratif neutre”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>ce (c&#x27;)</dt><dd>acesta, aceasta (neutru)</dd>
 <dt>ça</dt><dd>asta (limba vorbită)</dd>
@@ -158,7 +171,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>ce que</dt><dd>ceea ce (complement)</dd>
 <dt>Ça y est !</dt><dd>Gata!</dd>
 <dt>Ça m&#x27;est égal.</dt><dd>Mi-e egal.</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

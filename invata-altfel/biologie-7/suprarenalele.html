@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Biologie · Unitatea 4 · Lecția 3 din 5</p>
 <h1>Cine îți face inima să bată nebunește când te sperii?</h1>
 <p>Două glande mici, așezate ca niște căciulițe pe rinichi, care te ajută să faci față <strong>stresului</strong>: de la un test greu până la un urs în pădure. Afli ce fac <strong>cortizolul</strong> și <strong>adrenalina</strong>.</p>
-<div class="meta"><span>cam 20 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 20 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Doi rinichi cu glandele suprarenale deasupra, din care pleacă adrenalina spre o inimă care bate">
 <g fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="3">
@@ -44,11 +44,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#suprarenale">Suprarenalele</a><a href="#adrenalina">Adrenalina</a><a href="#disfunctii">Disfuncții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#suprarenale">Suprarenalele</a><a href="#adrenalina">Adrenalina</a><a href="#disfunctii">Disfuncții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Mergi seara pe o stradă și un câine sare brusc la gard, lătrând. În câteva secunde inima îți bate tare, respiri repede și tremuri. Iar după ce câinele a rămas în urmă, inima tot nu se liniștește câteva minute. Ce a pornit și ce a prelungit reacția?</p>
 <div class="ghici" data-ok="b">
@@ -59,67 +60,8 @@
 </details>
 </div>
 
-<h2 id="suprarenale">Două glande deasupra rinichilor</h2>
-<p><strong>Glandele suprarenale</strong> sunt o <strong>pereche</strong>: câte una, în formă de triunghi, <strong>deasupra fiecărui rinichi</strong> (de aici numele: „supra” = deasupra, „ren” = rinichi). Ele te ajută să faci față <strong>stresului</strong> și fac doi hormoni pe care trebuie să-i știi:</p>
-<div class="cards"><div><b>Cortizolul</b>hormonul stresului de zi cu zi. Controlează arderea grăsimilor și a proteinelor, reglează <strong>tensiunea arterială</strong> și face ficatul să elibereze <strong>glucoză</strong> pentru energie rapidă (la stres, la sport).</div><div><b>Adrenalina</b>hormonul situațiilor de urgență (frică, emoție, frig). Acționează <strong>rapid</strong> și pregătește corpul să <strong>lupte sau să fugă</strong>. O produc celule speciale, înrudite cu neuronii, din <strong>partea centrală</strong> a glandei.</div></div>
-
-<div class="lab pasi" id="anim-su-sectiune">
-<h3>Animație: o suprarenală, tăiată în două</h3>
-<svg viewBox="0 0 400 270" role="img" aria-label="Câte o glandă suprarenală stă deasupra fiecărui rinichi; partea exterioară face cortizol, partea centrală face adrenalină, iar hormonii trec direct în sânge">
-<g id="su-sec-desen" font-family="Georgia,serif"></g>
-</svg>
-<p class="src" style="margin-bottom:0">Schemă simplificată, nu la scară. O suprarenală are câțiva centimetri.</p>
-</div>
-<script src="../pasi.js"></script>
-<script>
-{
-const g = document.getElementById('su-sec-desen'), u = Pasi.unelte(g);
-const rinichi = (x, oglinda) => {
-  const k = oglinda ? -1 : 1;
-  u.el('path', {d: `M${x} 120 C${x - 34 * k} 120 ${x - 40 * k} 160 ${x - 34 * k} 190 C${x - 26 * k} 226 ${x + 10 * k} 232 ${x + 22 * k} 214 C${x + 30 * k} 202 ${x + 12 * k} 184 ${x + 16 * k} 170 C${x + 20 * k} 156 ${x + 32 * k} 150 ${x + 26 * k} 136 C${x + 20 * k} 124 ${x + 10 * k} 120 ${x} 120Z`, fill: '#a8434a', stroke: '#6e2a30', 'stroke-width': 2});
-  u.el('path', {d: `M${x - 24 * k} 118 L${x - 4 * k} 84 L${x + 20 * k} 122 Z`, fill: '#e9b949', stroke: '#8a6d00', 'stroke-width': 2, 'data-p': 'gl'});
-};
-rinichi(56, false); rinichi(150, true);
-u.el('text', {x: 103, y: 258, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'rinichii');
-u.el('text', {x: 103, y: 60, 'text-anchor': 'middle', 'font-size': 13, fill: '#8a6d00', 'font-weight': 700}, 'suprarenalele');
-u.el('line', {x1: 158, y1: 96, x2: 216, y2: 60, stroke: 'currentColor', 'stroke-dasharray': '4 4', 'data-p': 'zoom'});
-u.el('line', {x1: 158, y1: 116, x2: 216, y2: 196, stroke: 'currentColor', 'stroke-dasharray': '4 4', 'data-p': 'zoom'});
-// secțiunea mărită
-u.el('path', {d: 'M216 196 L292 40 L372 196 Z', fill: '#e9b949', stroke: '#8a6d00', 'stroke-width': 2, 'data-p': 'ext'});
-u.el('path', {d: 'M256 178 L292 104 L332 178 Z', fill: '#8a4b2a', stroke: '#5a2e18', 'stroke-width': 2, 'data-p': 'cen'});
-u.el('text', {x: 292, y: 30, 'text-anchor': 'middle', 'font-size': 13, fill: '#8a6d00', 'font-weight': 700, 'data-p': 'extT'}, 'partea exterioară: cortizol');
-u.el('text', {x: 294, y: 166, 'text-anchor': 'middle', 'font-size': 12, fill: '#fff', 'font-weight': 700, 'data-p': 'cenT'}, 'adrenalină');
-u.el('text', {x: 292, y: 214, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': 'cenT'}, 'partea centrală');
-// vasul de sânge
-u.el('rect', {x: 200, y: 232, width: 196, height: 20, rx: 10, fill: '#f3c1c5', stroke: '#c1121f', 'stroke-width': 1.5, 'data-p': 'vas'});
-u.el('text', {x: 298, y: 266, 'text-anchor': 'middle', 'font-size': 12, fill: '#c1121f', 'data-p': 'vas'}, 'sânge: spre tot corpul');
-[[262, 150, '#ffd23f'], [300, 140, '#ffd23f'], [236, 186, '#e9b949'], [350, 186, '#e9b949']].forEach(([x, y, c], i) => u.el('circle', {cx: x, cy: y, r: 6, fill: c, stroke: '#5a4a00', 'data-p': 'h' + i}));
-const inSange = {}; [[262, 150], [300, 140], [236, 186], [350, 186]].forEach(([x, y], i) => inSange['h' + i] = {o: 1, x: 230 + i * 44 - x, y: 242 - y, d: i * 120});
-Pasi.porneste(document.getElementById('anim-su-sectiune'), {
-  start: {zoom: {o: 0}, ext: {o: 0}, cen: {o: 0}, extT: {o: 0}, cenT: {o: 0}, vas: {o: 0}, h0: {o: 0}, h1: {o: 0}, h2: {o: 0}, h3: {o: 0}},
-  pasi: [
-    { titlu: 'Unde sunt', text: 'Câte o glandă <b>suprarenală</b>, în formă de triunghi, stă <b>deasupra fiecărui rinichi</b>: „supra” = deasupra, „ren” = rinichi. Sunt o <b>pereche</b>.', fa: {gl: {f: '#ffd166'}} },
-    { titlu: 'Tăiată în două', text: 'Dacă tai o suprarenală, vezi două părți diferite: o parte <b>exterioară</b> și o parte <b>centrală</b>. Fiecare face alți hormoni.', fa: {gl: {f: ''}, zoom: {o: 1}, ext: {o: 1}, cen: {o: 1}} },
-    { titlu: 'Cortizolul', text: 'Partea <b>exterioară</b> face <b>cortizolul</b>, hormonul stresului de zi cu zi (plus hormoni pentru echilibrul sărurilor minerale și pentru caracterele sexuale secundare).', fa: {extT: {o: 1}, h2: {o: 1}, h3: {o: 1}} },
-    { titlu: 'Adrenalina', text: 'Partea <b>centrală</b>, din celule înrudite cu neuronii, face <b>adrenalina</b>, hormonul situațiilor de urgență („luptă sau fugi”).', fa: {cenT: {o: 1}, h0: {o: 1}, h1: {o: 1}} },
-    { titlu: 'Direct în sânge', text: 'Ca orice glandă endocrină, suprarenala <b>n-are canale</b>: hormonii trec <b>direct în sânge</b> și ajung în tot corpul.', fa: {vas: {o: 1}, ...inSange} },
-  ]
-});
-}
-</script>
-
-<p>În mod normal, cortizolul e <strong>mai mult dimineața</strong> și <strong>mai puțin noaptea</strong>. Suprarenalele mai fac hormoni pentru <strong>echilibrul sărurilor minerale</strong> și hormoni care contribuie la apariția <strong>caracterelor sexuale secundare</strong> (barbă și voce mai groasă la băieți, depuneri de grăsime pe șolduri la fete).</p>
-<div class="mini" data-at="suprarenale"></div>
-
-<h2 id="adrenalina">Adrenalina: luptă sau fugi</h2>
-<ol class="chain"><li>Pericol! Sistemul nervos dă alarma.</li><li>Suprarenalele eliberează <strong>adrenalină</strong> în sânge.</li><li>Inima bate <strong>mai repede</strong>, respiri <strong>mai repede</strong>, pupilele se <strong>dilată</strong>.</li><li>Mai multă <strong>glucoză și oxigen</strong> ajung la mușchi.</li><li>Ai energie să fugi sau să te aperi.</li></ol>
-
-<div class="lab ordine" id="ord-suprarenalele-1" data-cfg="{&quot;pasi&quot;: [[&quot;Sistemul nervos dă alarma&quot;, &quot;Pericol!&quot;, &quot;&quot;], [&quot;Suprarenalele eliberează adrenalină în sânge&quot;, &quot;Hormonul alarmei.&quot;, &quot;&quot;], [&quot;Inima și respirația se accelerează, pupilele se dilată&quot;, &quot;Efectele adrenalinei.&quot;, &quot;&quot;], [&quot;Mai multă glucoză și oxigen ajung la mușchi&quot;, &quot;Mușchii primesc combustibil.&quot;, &quot;&quot;], [&quot;Ai energie să fugi sau să te aperi&quot;, &quot;Corpul e pregătit de acțiune.&quot;, &quot;&quot;]], &quot;intrebare&quot;: &quot;Pune în ordine reacția corpului la pericol.&quot;}">
-<h3>Laborator: Ce se întâmplă când te sperii</h3>
-<p class="o-q">Pune în ordine reacția corpului la pericol.</p>
-<ol class="o-fisa"><li>Sistemul nervos dă alarma<span class="o-ex">Pericol!</span></li><li>Suprarenalele eliberează adrenalină în sânge<span class="o-ex">Hormonul alarmei.</span></li><li>Inima și respirația se accelerează, pupilele se dilată<span class="o-ex">Efectele adrenalinei.</span></li><li>Mai multă glucoză și oxigen ajung la mușchi<span class="o-ex">Mușchii primesc combustibil.</span></li><li>Ai energie să fugi sau să te aperi<span class="o-ex">Corpul e pregătit de acțiune.</span></li></ol>
-</div>
-
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-alarma">
 <h3>Laborator: alarma „luptă sau fugi”</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: ce face adrenalina?</button></div>
@@ -177,6 +119,73 @@ set(0);
 </script>
 
 
+
+<h2 id="suprarenale">Două glande deasupra rinichilor</h2>
+<p><strong>Glandele suprarenale</strong> sunt o <strong>pereche</strong>: câte una, în formă de triunghi, <strong>deasupra fiecărui rinichi</strong> (de aici numele: „supra” = deasupra, „ren” = rinichi). Ele te ajută să faci față <strong>stresului</strong> și fac doi hormoni pe care trebuie să-i știi:</p>
+<div class="cards"><div><b>Cortizolul</b>hormonul stresului de zi cu zi. Controlează arderea grăsimilor și a proteinelor, reglează <strong>tensiunea arterială</strong> și face ficatul să elibereze <strong>glucoză</strong> pentru energie rapidă (la stres, la sport).</div><div><b>Adrenalina</b>hormonul situațiilor de urgență (frică, emoție, frig). Acționează <strong>rapid</strong> și pregătește corpul să <strong>lupte sau să fugă</strong>. O produc celule speciale, înrudite cu neuronii, din <strong>partea centrală</strong> a glandei.</div></div>
+
+<div class="lab pasi" id="anim-su-sectiune">
+<h3>Animație: o suprarenală, tăiată în două</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="Câte o glandă suprarenală stă deasupra fiecărui rinichi; partea exterioară face cortizol, partea centrală face adrenalină, iar hormonii trec direct în sânge">
+<g id="su-sec-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată, nu la scară. O suprarenală are câțiva centimetri.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('su-sec-desen'), u = Pasi.unelte(g);
+const rinichi = (x, oglinda) => {
+  const k = oglinda ? -1 : 1;
+  u.el('path', {d: `M${x} 120 C${x - 34 * k} 120 ${x - 40 * k} 160 ${x - 34 * k} 190 C${x - 26 * k} 226 ${x + 10 * k} 232 ${x + 22 * k} 214 C${x + 30 * k} 202 ${x + 12 * k} 184 ${x + 16 * k} 170 C${x + 20 * k} 156 ${x + 32 * k} 150 ${x + 26 * k} 136 C${x + 20 * k} 124 ${x + 10 * k} 120 ${x} 120Z`, fill: '#a8434a', stroke: '#6e2a30', 'stroke-width': 2});
+  u.el('path', {d: `M${x - 24 * k} 118 L${x - 4 * k} 84 L${x + 20 * k} 122 Z`, fill: '#e9b949', stroke: '#8a6d00', 'stroke-width': 2, 'data-p': 'gl'});
+};
+rinichi(56, false); rinichi(150, true);
+u.el('text', {x: 103, y: 258, 'text-anchor': 'middle', 'font-size': 13, fill: 'currentColor'}, 'rinichii');
+u.el('text', {x: 103, y: 60, 'text-anchor': 'middle', 'font-size': 13, fill: '#8a6d00', 'font-weight': 700}, 'suprarenalele');
+u.el('line', {x1: 158, y1: 96, x2: 216, y2: 60, stroke: 'currentColor', 'stroke-dasharray': '4 4', 'data-p': 'zoom'});
+u.el('line', {x1: 158, y1: 116, x2: 216, y2: 196, stroke: 'currentColor', 'stroke-dasharray': '4 4', 'data-p': 'zoom'});
+// secțiunea mărită
+u.el('path', {d: 'M216 196 L292 40 L372 196 Z', fill: '#e9b949', stroke: '#8a6d00', 'stroke-width': 2, 'data-p': 'ext'});
+u.el('path', {d: 'M256 178 L292 104 L332 178 Z', fill: '#8a4b2a', stroke: '#5a2e18', 'stroke-width': 2, 'data-p': 'cen'});
+u.el('text', {x: 292, y: 30, 'text-anchor': 'middle', 'font-size': 13, fill: '#8a6d00', 'font-weight': 700, 'data-p': 'extT'}, 'partea exterioară: cortizol');
+u.el('text', {x: 294, y: 166, 'text-anchor': 'middle', 'font-size': 12, fill: '#fff', 'font-weight': 700, 'data-p': 'cenT'}, 'adrenalină');
+u.el('text', {x: 292, y: 214, 'text-anchor': 'middle', 'font-size': 12, fill: 'currentColor', 'data-p': 'cenT'}, 'partea centrală');
+// vasul de sânge
+u.el('rect', {x: 200, y: 232, width: 196, height: 20, rx: 10, fill: '#f3c1c5', stroke: '#c1121f', 'stroke-width': 1.5, 'data-p': 'vas'});
+u.el('text', {x: 298, y: 266, 'text-anchor': 'middle', 'font-size': 12, fill: '#c1121f', 'data-p': 'vas'}, 'sânge: spre tot corpul');
+[[262, 150, '#ffd23f'], [300, 140, '#ffd23f'], [236, 186, '#e9b949'], [350, 186, '#e9b949']].forEach(([x, y, c], i) => u.el('circle', {cx: x, cy: y, r: 6, fill: c, stroke: '#5a4a00', 'data-p': 'h' + i}));
+const inSange = {}; [[262, 150], [300, 140], [236, 186], [350, 186]].forEach(([x, y], i) => inSange['h' + i] = {o: 1, x: 230 + i * 44 - x, y: 242 - y, d: i * 120});
+Pasi.porneste(document.getElementById('anim-su-sectiune'), {
+  start: {zoom: {o: 0}, ext: {o: 0}, cen: {o: 0}, extT: {o: 0}, cenT: {o: 0}, vas: {o: 0}, h0: {o: 0}, h1: {o: 0}, h2: {o: 0}, h3: {o: 0}},
+  pasi: [
+    { titlu: 'Unde sunt', text: 'Câte o glandă <b>suprarenală</b>, în formă de triunghi, stă <b>deasupra fiecărui rinichi</b>: „supra” = deasupra, „ren” = rinichi. Sunt o <b>pereche</b>.', fa: {gl: {f: '#ffd166'}} },
+    { titlu: 'Tăiată în două', text: 'Dacă tai o suprarenală, vezi două părți diferite: o parte <b>exterioară</b> și o parte <b>centrală</b>. Fiecare face alți hormoni.', fa: {gl: {f: ''}, zoom: {o: 1}, ext: {o: 1}, cen: {o: 1}} },
+    { titlu: 'Cortizolul', text: 'Partea <b>exterioară</b> face <b>cortizolul</b>, hormonul stresului de zi cu zi (plus hormoni pentru echilibrul sărurilor minerale și pentru caracterele sexuale secundare).', fa: {extT: {o: 1}, h2: {o: 1}, h3: {o: 1}} },
+    { titlu: 'Adrenalina', text: 'Partea <b>centrală</b>, din celule înrudite cu neuronii, face <b>adrenalina</b>, hormonul situațiilor de urgență („luptă sau fugi”).', fa: {cenT: {o: 1}, h0: {o: 1}, h1: {o: 1}} },
+    { titlu: 'Direct în sânge', text: 'Ca orice glandă endocrină, suprarenala <b>n-are canale</b>: hormonii trec <b>direct în sânge</b> și ajung în tot corpul.', fa: {vas: {o: 1}, ...inSange} },
+  ]
+});
+}
+</script>
+
+<p>În mod normal, cortizolul e <strong>mai mult dimineața</strong> și <strong>mai puțin noaptea</strong>. Suprarenalele mai fac hormoni pentru <strong>echilibrul sărurilor minerale</strong> și hormoni care contribuie la apariția <strong>caracterelor sexuale secundare</strong> (barbă și voce mai groasă la băieți, depuneri de grăsime pe șolduri la fete).</p>
+<div class="mini" data-at="suprarenale"></div>
+
+</section>
+
+<section class="pas" data-titlu="Adrenalina, Disfuncții" data-min="7">
+<h2 id="adrenalina">Adrenalina: luptă sau fugi</h2>
+<ol class="chain"><li>Pericol! Sistemul nervos dă alarma.</li><li>Suprarenalele eliberează <strong>adrenalină</strong> în sânge.</li><li>Inima bate <strong>mai repede</strong>, respiri <strong>mai repede</strong>, pupilele se <strong>dilată</strong>.</li><li>Mai multă <strong>glucoză și oxigen</strong> ajung la mușchi.</li><li>Ai energie să fugi sau să te aperi.</li></ol>
+
+<div class="lab ordine" id="ord-suprarenalele-1" data-cfg="{&quot;pasi&quot;: [[&quot;Sistemul nervos dă alarma&quot;, &quot;Pericol!&quot;, &quot;&quot;], [&quot;Suprarenalele eliberează adrenalină în sânge&quot;, &quot;Hormonul alarmei.&quot;, &quot;&quot;], [&quot;Inima și respirația se accelerează, pupilele se dilată&quot;, &quot;Efectele adrenalinei.&quot;, &quot;&quot;], [&quot;Mai multă glucoză și oxigen ajung la mușchi&quot;, &quot;Mușchii primesc combustibil.&quot;, &quot;&quot;], [&quot;Ai energie să fugi sau să te aperi&quot;, &quot;Corpul e pregătit de acțiune.&quot;, &quot;&quot;]], &quot;intrebare&quot;: &quot;Pune în ordine reacția corpului la pericol.&quot;}">
+<h3>Laborator: Ce se întâmplă când te sperii</h3>
+<p class="o-q">Pune în ordine reacția corpului la pericol.</p>
+<ol class="o-fisa"><li>Sistemul nervos dă alarma<span class="o-ex">Pericol!</span></li><li>Suprarenalele eliberează adrenalină în sânge<span class="o-ex">Hormonul alarmei.</span></li><li>Inima și respirația se accelerează, pupilele se dilată<span class="o-ex">Efectele adrenalinei.</span></li><li>Mai multă glucoză și oxigen ajung la mușchi<span class="o-ex">Mușchii primesc combustibil.</span></li><li>Ai energie să fugi sau să te aperi<span class="o-ex">Corpul e pregătit de acțiune.</span></li></ol>
+</div>
+
+<p class="lab-inapoi"><a href="#incearca">Laborator: alarma „luptă sau fugi”</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="box rez"><h3>Exemplu rezolvat (ca la test)</h3><p><strong>Cerința:</strong> Un tânăr traversează o pădure și dă nas în nas cu un urs. Ce efecte are întâlnirea asupra lui? a) pupile dilatate; b) inimă mai rapidă; c) respirație mai lentă; d) piele albă.</p><ol class="rez-pasi"><li>Frica pornește eliberarea de <strong>adrenalină</strong>.</li><li>Adrenalina grăbește inima (<strong>b</strong>) și respirația (deci <strong>nu</strong> c).</li><li>Dilată pupilele (<strong>a</strong>) și trimite sângele spre mușchi, iar pielea <strong>pălește</strong> (<strong>d</strong>).</li><li>Răspuns: <strong>a, b, d</strong>.</li></ol></div>
 
 <div class="box randul" data-ok="adrenalină / adrenalina" data-tip="text"><h3>Rândul tău: hormonul fricii</h3><p>Ce hormon eliberează glandele suprarenale când te sperii?</p><div class="r-in"><input type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Numele hormonului vine de la glanda care îl produce (în latină, „ad renes” = lângă rinichi).</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p><strong>Adrenalina</strong>, din medulosuprarenală.</p><p><b>Răspuns: adrenalină / adrenalina</b></p></details></div>
@@ -190,6 +199,9 @@ set(0);
 <p>Și stresul care durează mult timp suprasolicită suprarenalele și poate îmbolnăvi corpul. De aceea somnul, mișcarea și pauzele contează.</p>
 <div class="mini" data-at="disfunctii"></div>
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Suprarenalele</strong> sunt o pereche de glande triunghiulare, <strong>deasupra rinichilor</strong>.</li>
@@ -230,16 +242,17 @@ set(0);
 <li>Manualul de biologie pentru clasa a VII-a, Unitatea IV, lecția „Glandele suprarenale” și testul de evaluare al unității.</li>
 <li><a href="https://www.euronews.com/2025/04/15/new-data-show-romanias-brown-bear-population-higher-than-previously-thought">New data show Romania's brown bear population higher than previously thought</a> (Euronews, aprilie 2025): până la 13.000 de urși, studiu genetic al Institutului de Cercetări Silvice, față de 8.000 estimați anterior; rezervele WWF.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>cortizol</dt><dd>hormon al suprarenalelor pentru stresul zilnic; reglează tensiunea și glucoza</dd>
 <dt>adrenalină</dt><dd>hormon al suprarenalelor care pregătește corpul de „luptă sau fugi”</dd>
 <dt>hipertensiune</dt><dd>tensiune arterială prea mare</dd>
 <dt>pupilodilatație</dt><dd>mărirea pupilei</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p></div>
 </aside>
 </div></main>

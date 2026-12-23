@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Mise en route · Lecția 5 din 11</p>
 <h1>Cum numești părțile corpului și cum spui doctorului ce te doare?</h1>
 <p><em>Je révise le vocabulaire</em>: <strong>corpul uman și sănătatea</strong>: părțile corpului, <em>J'ai mal à…</em>, febra, răceala și vizita la medic.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 16 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🧍</text><text x="290" y="150" font-size="90" text-anchor="middle">🤒</text><text x="110" y="300" font-size="90" text-anchor="middle">👃</text><text x="290" y="300" font-size="90" text-anchor="middle">🦶</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#corps">Părțile corpului</a><a href="#maladie">Mă doare…</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#corps">Părțile corpului</a><a href="#maladie">Mă doare…</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum spui „Mă doare burta”?</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,35 @@
 <p><strong>a) J'ai mal au ventre.</strong> Durerea: <em>avoir mal à + articol contractat</em> (<em>au, à la, aux</em>).</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f0e">
+<h3>Laborator: corp</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f0e'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["la tête", "capul", ""], ["le cou", "gâtul", ""], ["le bras", "brațul", ""], ["la main", "mâna", ""], ["le ventre", "burta", ""], ["le dos", "spatele", ""], ["la jambe", "piciorul", ""], ["le pied", "laba piciorului", ""], ["la gorge", "gâtlejul", ""], ["j'ai mal à la tête", "mă doare capul", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Ce înseamnă „la tête”?", "o": ["capul", "brațul", "burta", "piciorul"], "a": 0, "e": "la tête = capul.", "spune": "la tête"}, {"q": "Ce înseamnă „le cou”?", "o": ["gâtul", "burta", "piciorul", "gâtlejul"], "a": 0, "e": "le cou = gâtul.", "spune": "le cou"}, {"q": "Ce înseamnă „le bras”?", "o": ["brațul", "piciorul", "gâtlejul", "capul"], "a": 0, "e": "le bras = brațul.", "spune": "le bras"}, {"q": "Ce înseamnă „la main”?", "o": ["mâna", "gâtlejul", "capul", "brațul"], "a": 0, "e": "la main = mâna.", "spune": "la main"}, {"q": "Ce înseamnă „le ventre”?", "o": ["burta", "capul", "brațul", "spatele"], "a": 0, "e": "le ventre = burta.", "spune": "le ventre"}, {"q": "Ce înseamnă „le dos”?", "o": ["spatele", "brațul", "burta", "laba piciorului"], "a": 0, "e": "le dos = spatele.", "spune": "le dos"}, {"q": "Ce înseamnă „la jambe”?", "o": ["piciorul", "burta", "laba piciorului", "mă doare capul"], "a": 0, "e": "la jambe = piciorul.", "spune": "la jambe"}, {"q": "Ce înseamnă „le pied”?", "o": ["laba piciorului", "piciorul", "mă doare capul", "gâtul"], "a": 0, "e": "le pied = laba piciorului.", "spune": "le pied"}, {"q": "Ce înseamnă „la gorge”?", "o": ["gâtlejul", "mă doare capul", "gâtul", "mâna"], "a": 0, "e": "la gorge = gâtlejul.", "spune": "la gorge"}, {"q": "Ce înseamnă „j'ai mal à la tête”?", "o": ["mă doare capul", "gâtul", "mâna", "spatele"], "a": 0, "e": "j'ai mal à la tête = mă doare capul.", "spune": "j'ai mal à la tête"}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
 
 <h2 id="corps">Les parties du corps</h2>
 <table>
@@ -83,35 +113,14 @@
 </tbody>
 </table>
 <p><em>Simțurile:</em> <em>On sent les odeurs avec <strong>le nez</strong>. On entend avec <strong>les oreilles</strong>. On voit avec <strong>les yeux</strong>.</em></p>
-<div class="lab" id="lab-f0e">
-<h3>Laborator: corp</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f0e'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["la tête", "capul", ""], ["le cou", "gâtul", ""], ["le bras", "brațul", ""], ["la main", "mâna", ""], ["le ventre", "burta", ""], ["le dos", "spatele", ""], ["la jambe", "piciorul", ""], ["le pied", "laba piciorului", ""], ["la gorge", "gâtlejul", ""], ["j'ai mal à la tête", "mă doare capul", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Ce înseamnă „la tête”?", "o": ["capul", "brațul", "burta", "piciorul"], "a": 0, "e": "la tête = capul.", "spune": "la tête"}, {"q": "Ce înseamnă „le cou”?", "o": ["gâtul", "burta", "piciorul", "gâtlejul"], "a": 0, "e": "le cou = gâtul.", "spune": "le cou"}, {"q": "Ce înseamnă „le bras”?", "o": ["brațul", "piciorul", "gâtlejul", "capul"], "a": 0, "e": "le bras = brațul.", "spune": "le bras"}, {"q": "Ce înseamnă „la main”?", "o": ["mâna", "gâtlejul", "capul", "brațul"], "a": 0, "e": "la main = mâna.", "spune": "la main"}, {"q": "Ce înseamnă „le ventre”?", "o": ["burta", "capul", "brațul", "spatele"], "a": 0, "e": "le ventre = burta.", "spune": "le ventre"}, {"q": "Ce înseamnă „le dos”?", "o": ["spatele", "brațul", "burta", "laba piciorului"], "a": 0, "e": "le dos = spatele.", "spune": "le dos"}, {"q": "Ce înseamnă „la jambe”?", "o": ["piciorul", "burta", "laba piciorului", "mă doare capul"], "a": 0, "e": "la jambe = piciorul.", "spune": "la jambe"}, {"q": "Ce înseamnă „le pied”?", "o": ["laba piciorului", "piciorul", "mă doare capul", "gâtul"], "a": 0, "e": "le pied = laba piciorului.", "spune": "le pied"}, {"q": "Ce înseamnă „la gorge”?", "o": ["gâtlejul", "mă doare capul", "gâtul", "mâna"], "a": 0, "e": "la gorge = gâtlejul.", "spune": "la gorge"}, {"q": "Ce înseamnă „j'ai mal à la tête”?", "o": ["mă doare capul", "gâtul", "mâna", "spatele"], "a": 0, "e": "j'ai mal à la tête = mă doare capul.", "spune": "j'ai mal à la tête"}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: corp</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="corps"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Mă doare…" data-min="4">
 <h2 id="maladie">J'ai mal…</h2>
 <p><strong>Durerea:</strong> <em>J'ai mal à la tête. J'ai mal au ventre. J'ai mal aux dents. J'ai mal à la gorge. J'ai mal aux pieds.</em></p>
 <p><strong>La medic:</strong> <em>Je suis enrhumé(e). J'ai de la fièvre. Je tousse. — Le médecin dit : « Tirez la langue ! »</em></p>
@@ -123,6 +132,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="maladie"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Corp: <strong>tête, cou, épaule, bras, main, doigt, ventre, dos, jambe, pied</strong>.</li>
@@ -160,10 +172,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, „Mise en route”, Je révise le vocabulaire : Le corps humain et la santé. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>le cou</dt><dd>gâtul</dd>
 <dt>le ventre</dt><dd>burta</dd>
@@ -171,7 +184,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>la gorge</dt><dd>gâtlejul</dd>
 <dt>la fièvre</dt><dd>febra</dd>
 <dt>enrhumé</dt><dd>răcit</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

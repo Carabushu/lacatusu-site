@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Biologie · Unitatea 4 · Lecția 4 din 5</p>
 <h1>Ce se întâmplă în corpul tău după ce mănânci o prăjitură?</h1>
 <p>Zahărul din ea ajunge repede în sânge, iar o glandă din spatele stomacului trebuie să-l pună la locul lui. Afli cum țin <strong>insulina</strong> și <strong>glucagonul</strong> glicemia în echilibru și ce este <strong>diabetul zaharat</strong>.</p>
-<div class="meta"><span>cam 25 de minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 19 minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Pancreasul în spatele stomacului, cu o balanță între insulină și glucagon">
 <path d="M150 90 C110 90 100 150 130 190 C160 230 240 230 260 190 C280 150 250 110 220 120 C200 126 190 90 150 90Z" fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="3"/>
@@ -41,11 +41,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#pancreas">Pancreasul</a><a href="#glicemie">Glicemia</a><a href="#diabet">Diabetul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#pancreas">Pancreasul</a><a href="#glicemie">Glicemia</a><a href="#diabet">Diabetul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Ai mâncat la prânz o porție mare de paste, iar seara n-ai mai mâncat nimic până a doua zi. Cum crezi că s-a schimbat cantitatea de glucoză din sângele tău?</p>
 <div class="ghici" data-ok="b">
@@ -56,74 +57,8 @@
 </details>
 </div>
 
-<h2 id="pancreas">O glandă cu două meserii</h2>
-<p><strong>Pancreasul</strong> stă în <strong>abdomen</strong>, <strong>în spatele stomacului</strong>, între <strong>duoden</strong> și <strong>splină</strong>. E o <strong>glandă mixtă</strong>:</p>
-<div class="cards"><div><b>Partea exocrină (cam 98%)</b>face un <strong>suc digestiv</strong> plin de enzime, care ajunge prin <strong>canale</strong> în duoden. Ajută la digestie.</div><div><b>Partea endocrină (cam 2%)</b>grupuri mici de celule care varsă <strong>hormoni direct în sânge</strong>: <strong>insulina</strong> și <strong>glucagonul</strong>.</div></div>
-
-<figure><img src="../img/insula-pancreas.webp" alt="O insulă pancreatică văzută la microscop, cu celule colorate în albastru și roșu" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Partea endocrină a pancreasului: o „insulă” de celule, văzută la microscop după o colorare specială. <strong>Albastru</strong>: celulele care fac <strong>insulină</strong>; <strong>roșu</strong>: celulele care fac <strong>glucagon</strong>. Foto: Afferent, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, prin <a href="https://commons.wikimedia.org/wiki/File:Human_pancreatic_islet.jpg">Wikimedia Commons</a>.</figcaption></figure>
-
-<div class="mini" data-at="pancreas"></div>
-
-<h2 id="glicemie">Insulina și glucagonul</h2>
-<p>Amândoi hormonii reglează <strong>glicemia</strong>, adică <strong>cantitatea de glucoză din sânge</strong>. Manualul dă ca valoare normală <strong>0,8–1 g de glucoză la 1 litru de sânge</strong>.</p>
-<div class="cards"><div><b>Insulina scade glicemia</b>După ce mănânci, glucoza din sânge crește. Pancreasul eliberează insulină, iar glucoza intră în celule, e folosită sau depozitată pentru mai târziu.</div><div><b>Glucagonul crește glicemia</b>Când n-ai mâncat de mult (sau faci efort), glicemia scade. Pancreasul eliberează glucagon, iar ficatul scoate glucoză din rezervă.</div></div>
-
-<div class="lab pasi" id="anim-pa-balanta">
-<h3>Animație: insulina și glucagonul țin glicemia în echilibru</h3>
-<svg viewBox="0 0 400 270" role="img" aria-label="După masă glicemia urcă, pancreasul eliberează insulină și glucoza intră în celule; când n-ai mâncat de mult glicemia scade, pancreasul eliberează glucagon și ficatul scoate glucoză din rezervă">
-<g id="pa-bal-desen" font-family="Georgia,serif"></g>
-</svg>
-<p class="src" style="margin-bottom:0">Schemă simplificată; valorile sunt cele din manual (normal 0,8–1 g de glucoză la 1 litru de sânge), cifrele de după masă și de după post sunt doar exemple.</p>
-</div>
-<script src="../pasi.js"></script>
-<script>
-{
-const g = document.getElementById('pa-bal-desen'), u = Pasi.unelte(g);
-// termometrul glicemiei: 100 px = 1 g/l, 0 la y = 240
-u.el('text', {x: 44, y: 18, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'glicemia');
-u.el('rect', {x: 30, y: 40, width: 28, height: 200, rx: 6, fill: 'var(--bg)', stroke: 'currentColor', 'stroke-width': 1.5});
-u.el('rect', {x: 30, y: 140, width: 28, height: 20, fill: '#2a8a3e', 'fill-opacity': .18});
-u.el('rect', {x: 34, y: 150, width: 20, height: 90, fill: '#e07a20', 'data-p': 'niv', 'data-o': '44 240'});
-u.el('text', {x: 62, y: 144, 'font-size': 16, fill: '#2a8a3e'}, '1');
-u.el('text', {x: 62, y: 164, 'font-size': 16, fill: '#2a8a3e'}, '0,8');
-u.el('text', {x: 44, y: 260, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#e07a20', 'data-p': 'val'}, '0,9 g/l');
-// sângele
-u.el('rect', {x: 92, y: 118, width: 300, height: 34, rx: 17, fill: '#f8d7da', stroke: '#c1121f', 'stroke-width': 1.5});
-u.el('text', {x: 384, y: 112, 'text-anchor': 'end', 'font-size': 16, fill: '#c1121f'}, 'sânge');
-// pancreasul, ficatul, celulele
-u.el('path', {d: 'M120 70 C130 40 190 36 230 46 C262 54 272 70 256 78 C236 86 200 74 176 82 C152 90 116 92 120 70Z', fill: '#f2c48d', stroke: '#9a6a2a', 'stroke-width': 2});
-u.el('text', {x: 190, y: 28, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'pancreasul');
-u.el('path', {d: 'M104 186 C110 168 190 166 214 178 C232 188 222 222 196 226 C160 232 98 214 104 186Z', fill: '#8c3b33', stroke: '#5a2420', 'stroke-width': 2});
-u.el('text', {x: 160, y: 205, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#fff'}, 'ficatul');
-u.el('text', {x: 160, y: 246, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, '(rezervă de glucoză)');
-u.el('rect', {x: 262, y: 172, width: 126, height: 60, rx: 10, fill: 'var(--bg)', stroke: '#5b6270', 'stroke-width': 1.5});
-u.el('text', {x: 325, y: 198, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'celulele');
-u.el('text', {x: 325, y: 216, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, '(mușchi și altele)');
-// glucoza (portocaliu), insulina (albastru), glucagonul (roșu)
-const G = [[120, 135], [176, 135], [232, 135], [288, 135], [344, 135], [196, 184]];
-G.forEach(([x, y], i) => u.el('polygon', {points: [0, 1, 2, 3, 4, 5].map(k => `${(x + 8 * Math.cos(k * Math.PI / 3)).toFixed(1)},${(y + 8 * Math.sin(k * Math.PI / 3)).toFixed(1)}`).join(' '), fill: '#e07a20', 'data-p': 'g' + i}));
-[[160, 62], [190, 58], [220, 62]].forEach(([x, y], i) => u.el('circle', {cx: x, cy: y, r: 6, fill: '#1f5fbf', stroke: '#fff', 'data-p': 'ins'}));
-[[160, 62], [190, 58], [220, 62]].forEach(([x, y], i) => u.el('circle', {cx: x, cy: y, r: 6, fill: '#c1121f', stroke: '#fff', 'data-p': 'glc'}));
-u.el('text', {x: 330, y: 64, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#1f5fbf', 'data-p': 'insT'}, 'insulină');
-u.el('text', {x: 330, y: 64, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#c1121f', 'data-p': 'glcT'}, 'glucagon');
-u.el('text', {x: 330, y: 84, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'insT'}, '(scade glicemia)');
-u.el('text', {x: 330, y: 84, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'glcT'}, '(crește glicemia)');
-const spreCelule = (i, d) => ({o: 0, x: 325 - G[i][0], y: 60, d});
-Pasi.porneste(document.getElementById('anim-pa-balanta'), {
-  start: {g5: {o: 0}, g2: {o: 0}, g3: {o: 0}, g4: {o: 0}, ins: {o: 0}, glc: {o: 0}, insT: {o: 0}, glcT: {o: 0}},
-  pasi: [
-    { titlu: 'Normal', text: 'Între mese, glicemia (glucoza din sânge) stă în jur de <b>0,8–1 g/l</b>, cum spune manualul.' },
-    { titlu: 'După masă', text: 'Mănânci: glucoza din mâncare trece în sânge și <b>glicemia crește</b>.', fa: {g2: {o: 1}, g3: {o: 1, d: 150}, g4: {o: 1, d: 300}, niv: {sy: 1.5}, val: {t: '1,35 g/l'}} },
-    { titlu: 'Insulina', text: 'Pancreasul simte creșterea și eliberează <b>insulină</b> direct în sânge.', fa: {ins: {o: 1, y: 72}, insT: {o: 1}} },
-    { titlu: 'Glucoza intră în celule', text: 'Insulina face glucoza să <b>intre în celule</b>, unde e folosită sau depozitată pentru mai târziu. <b>Insulina scade glicemia</b>, înapoi la normal.', fa: {g2: spreCelule(2, 0), g3: spreCelule(3, 150), g4: spreCelule(4, 300), ins: {o: 0, y: 72}, niv: {sy: 1}, val: {t: '0,9 g/l'}} },
-    { titlu: 'N-ai mâncat de mult', text: 'Faci efort sau n-ai mâncat de mult: celulele consumă glucoza și <b>glicemia scade</b>.', fa: {g1: spreCelule(1, 0), insT: {o: 0}, niv: {sy: .67}, val: {t: '0,6 g/l'}} },
-    { titlu: 'Glucagonul', text: 'Pancreasul eliberează <b>glucagon</b>. El face <b>ficatul</b> să scoată glucoză din rezervă în sânge. <b>Glucagonul crește glicemia</b>: balanța revine la echilibru.', fa: {glc: {o: 1, y: 72}, glcT: {o: 1}, g5: {o: 1, x: -20, y: -49, d: 400}, niv: {sy: 1}, val: {t: '0,9 g/l'}} },
-  ]
-});
-}
-</script>
-
-<p>Cei doi lucrează ca o balanță: unul trage în jos, celălalt în sus, iar glicemia rămâne aproape constantă.</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-glicemie">
 <h3>Laborator: pancreasul și glicemia</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Tu ești pancreasul</button></div>
@@ -210,6 +145,80 @@ draw();
 </script>
 
 
+
+<h2 id="pancreas">O glandă cu două meserii</h2>
+<p><strong>Pancreasul</strong> stă în <strong>abdomen</strong>, <strong>în spatele stomacului</strong>, între <strong>duoden</strong> și <strong>splină</strong>. E o <strong>glandă mixtă</strong>:</p>
+<div class="cards"><div><b>Partea exocrină (cam 98%)</b>face un <strong>suc digestiv</strong> plin de enzime, care ajunge prin <strong>canale</strong> în duoden. Ajută la digestie.</div><div><b>Partea endocrină (cam 2%)</b>grupuri mici de celule care varsă <strong>hormoni direct în sânge</strong>: <strong>insulina</strong> și <strong>glucagonul</strong>.</div></div>
+
+<figure><img src="../img/insula-pancreas.webp" alt="O insulă pancreatică văzută la microscop, cu celule colorate în albastru și roșu" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>Partea endocrină a pancreasului: o „insulă” de celule, văzută la microscop după o colorare specială. <strong>Albastru</strong>: celulele care fac <strong>insulină</strong>; <strong>roșu</strong>: celulele care fac <strong>glucagon</strong>. Foto: Afferent, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>, prin <a href="https://commons.wikimedia.org/wiki/File:Human_pancreatic_islet.jpg">Wikimedia Commons</a>.</figcaption></figure>
+
+<div class="mini" data-at="pancreas"></div>
+
+</section>
+
+<section class="pas" data-titlu="Glicemia, Diabetul" data-min="7">
+<h2 id="glicemie">Insulina și glucagonul</h2>
+<p>Amândoi hormonii reglează <strong>glicemia</strong>, adică <strong>cantitatea de glucoză din sânge</strong>. Manualul dă ca valoare normală <strong>0,8–1 g de glucoză la 1 litru de sânge</strong>.</p>
+<div class="cards"><div><b>Insulina scade glicemia</b>După ce mănânci, glucoza din sânge crește. Pancreasul eliberează insulină, iar glucoza intră în celule, e folosită sau depozitată pentru mai târziu.</div><div><b>Glucagonul crește glicemia</b>Când n-ai mâncat de mult (sau faci efort), glicemia scade. Pancreasul eliberează glucagon, iar ficatul scoate glucoză din rezervă.</div></div>
+
+<div class="lab pasi" id="anim-pa-balanta">
+<h3>Animație: insulina și glucagonul țin glicemia în echilibru</h3>
+<svg viewBox="0 0 400 270" role="img" aria-label="După masă glicemia urcă, pancreasul eliberează insulină și glucoza intră în celule; când n-ai mâncat de mult glicemia scade, pancreasul eliberează glucagon și ficatul scoate glucoză din rezervă">
+<g id="pa-bal-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată; valorile sunt cele din manual (normal 0,8–1 g de glucoză la 1 litru de sânge), cifrele de după masă și de după post sunt doar exemple.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('pa-bal-desen'), u = Pasi.unelte(g);
+// termometrul glicemiei: 100 px = 1 g/l, 0 la y = 240
+u.el('text', {x: 44, y: 18, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, 'glicemia');
+u.el('rect', {x: 30, y: 40, width: 28, height: 200, rx: 6, fill: 'var(--bg)', stroke: 'currentColor', 'stroke-width': 1.5});
+u.el('rect', {x: 30, y: 140, width: 28, height: 20, fill: '#2a8a3e', 'fill-opacity': .18});
+u.el('rect', {x: 34, y: 150, width: 20, height: 90, fill: '#e07a20', 'data-p': 'niv', 'data-o': '44 240'});
+u.el('text', {x: 62, y: 144, 'font-size': 16, fill: '#2a8a3e'}, '1');
+u.el('text', {x: 62, y: 164, 'font-size': 16, fill: '#2a8a3e'}, '0,8');
+u.el('text', {x: 44, y: 260, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#e07a20', 'data-p': 'val'}, '0,9 g/l');
+// sângele
+u.el('rect', {x: 92, y: 118, width: 300, height: 34, rx: 17, fill: '#f8d7da', stroke: '#c1121f', 'stroke-width': 1.5});
+u.el('text', {x: 384, y: 112, 'text-anchor': 'end', 'font-size': 16, fill: '#c1121f'}, 'sânge');
+// pancreasul, ficatul, celulele
+u.el('path', {d: 'M120 70 C130 40 190 36 230 46 C262 54 272 70 256 78 C236 86 200 74 176 82 C152 90 116 92 120 70Z', fill: '#f2c48d', stroke: '#9a6a2a', 'stroke-width': 2});
+u.el('text', {x: 190, y: 28, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'pancreasul');
+u.el('path', {d: 'M104 186 C110 168 190 166 214 178 C232 188 222 222 196 226 C160 232 98 214 104 186Z', fill: '#8c3b33', stroke: '#5a2420', 'stroke-width': 2});
+u.el('text', {x: 160, y: 205, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#fff'}, 'ficatul');
+u.el('text', {x: 160, y: 246, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, '(rezervă de glucoză)');
+u.el('rect', {x: 262, y: 172, width: 126, height: 60, rx: 10, fill: 'var(--bg)', stroke: '#5b6270', 'stroke-width': 1.5});
+u.el('text', {x: 325, y: 198, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: 'currentColor'}, 'celulele');
+u.el('text', {x: 325, y: 216, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor'}, '(mușchi și altele)');
+// glucoza (portocaliu), insulina (albastru), glucagonul (roșu)
+const G = [[120, 135], [176, 135], [232, 135], [288, 135], [344, 135], [196, 184]];
+G.forEach(([x, y], i) => u.el('polygon', {points: [0, 1, 2, 3, 4, 5].map(k => `${(x + 8 * Math.cos(k * Math.PI / 3)).toFixed(1)},${(y + 8 * Math.sin(k * Math.PI / 3)).toFixed(1)}`).join(' '), fill: '#e07a20', 'data-p': 'g' + i}));
+[[160, 62], [190, 58], [220, 62]].forEach(([x, y], i) => u.el('circle', {cx: x, cy: y, r: 6, fill: '#1f5fbf', stroke: '#fff', 'data-p': 'ins'}));
+[[160, 62], [190, 58], [220, 62]].forEach(([x, y], i) => u.el('circle', {cx: x, cy: y, r: 6, fill: '#c1121f', stroke: '#fff', 'data-p': 'glc'}));
+u.el('text', {x: 330, y: 64, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#1f5fbf', 'data-p': 'insT'}, 'insulină');
+u.el('text', {x: 330, y: 64, 'text-anchor': 'middle', 'font-size': 16, 'font-weight': 700, fill: '#c1121f', 'data-p': 'glcT'}, 'glucagon');
+u.el('text', {x: 330, y: 84, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'insT'}, '(scade glicemia)');
+u.el('text', {x: 330, y: 84, 'text-anchor': 'middle', 'font-size': 16, fill: 'currentColor', 'data-p': 'glcT'}, '(crește glicemia)');
+const spreCelule = (i, d) => ({o: 0, x: 325 - G[i][0], y: 60, d});
+Pasi.porneste(document.getElementById('anim-pa-balanta'), {
+  start: {g5: {o: 0}, g2: {o: 0}, g3: {o: 0}, g4: {o: 0}, ins: {o: 0}, glc: {o: 0}, insT: {o: 0}, glcT: {o: 0}},
+  pasi: [
+    { titlu: 'Normal', text: 'Între mese, glicemia (glucoza din sânge) stă în jur de <b>0,8–1 g/l</b>, cum spune manualul.' },
+    { titlu: 'După masă', text: 'Mănânci: glucoza din mâncare trece în sânge și <b>glicemia crește</b>.', fa: {g2: {o: 1}, g3: {o: 1, d: 150}, g4: {o: 1, d: 300}, niv: {sy: 1.5}, val: {t: '1,35 g/l'}} },
+    { titlu: 'Insulina', text: 'Pancreasul simte creșterea și eliberează <b>insulină</b> direct în sânge.', fa: {ins: {o: 1, y: 72}, insT: {o: 1}} },
+    { titlu: 'Glucoza intră în celule', text: 'Insulina face glucoza să <b>intre în celule</b>, unde e folosită sau depozitată pentru mai târziu. <b>Insulina scade glicemia</b>, înapoi la normal.', fa: {g2: spreCelule(2, 0), g3: spreCelule(3, 150), g4: spreCelule(4, 300), ins: {o: 0, y: 72}, niv: {sy: 1}, val: {t: '0,9 g/l'}} },
+    { titlu: 'N-ai mâncat de mult', text: 'Faci efort sau n-ai mâncat de mult: celulele consumă glucoza și <b>glicemia scade</b>.', fa: {g1: spreCelule(1, 0), insT: {o: 0}, niv: {sy: .67}, val: {t: '0,6 g/l'}} },
+    { titlu: 'Glucagonul', text: 'Pancreasul eliberează <b>glucagon</b>. El face <b>ficatul</b> să scoată glucoză din rezervă în sânge. <b>Glucagonul crește glicemia</b>: balanța revine la echilibru.', fa: {glc: {o: 1, y: 72}, glcT: {o: 1}, g5: {o: 1, x: -20, y: -49, d: 400}, niv: {sy: 1}, val: {t: '0,9 g/l'}} },
+  ]
+});
+}
+</script>
+
+<p>Cei doi lucrează ca o balanță: unul trage în jos, celălalt în sus, iar glicemia rămâne aproape constantă.</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: pancreasul și glicemia</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="box rez"><h3>Exemplu rezolvat (ca la test)</h3><p><strong>Cerința:</strong> Completează: „Insulina este un hormon care ... glicemia.” Apoi explică ce se întâmplă cu glicemia unui om la două ore după prânz.</p><ol class="rez-pasi"><li>Insulina <strong>scade</strong> glicemia.</li><li>La prânz, glucoza din mâncare intră în sânge și glicemia <strong>crește</strong>.</li><li>Pancreasul eliberează insulină, iar după aproximativ două ore glicemia a revenit aproape de normal (0,8–1 g/l, după manual).</li></ol></div>
 
 <div class="box randul" data-ok="glucagon / glucagonul" data-tip="text"><h3>Rândul tău: hormonul care crește glicemia</h3><p>Ce hormon al pancreasului <strong>crește</strong> glicemia (când n-ai mai mâncat de mult)?</p><div class="r-in"><input type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>E „perechea” insulinei, cu efect opus.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p><strong>Glucagonul</strong> crește glicemia; insulina o scade.</p><p><b>Răspuns: glucagon / glucagonul</b></p></details></div>
@@ -221,7 +230,7 @@ draw();
 
 <div class="box"><h3>Nu confunda cele două „diabeturi”</h3><p><strong>Diabet zaharat</strong> = prea puțină <strong>insulină</strong> (pancreas): urină <strong>cu glucoză</strong>. <strong>Diabet insipid</strong> = prea puțină <strong>vasopresină</strong> (hipotalamus–hipofiză): urină multă, <strong>diluată</strong>, fără gust dulce („insipid”). Ambele dau sete mare, de aceea se încurcă ușor.</p></div>
 
-<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Glicemia normală: <strong>0,8–1 g/l</strong>. Diabetul zaharat apare când <strong>scade secreția de insulină</strong>.</p></div><div><h3>Ce știe știința azi</h3><p>Laboratoarele dau de obicei, pe nemâncate, <strong>70–99 mg/dl</strong>, adică cam <strong>0,7–1 g/l</strong>; o valoare de <strong>1,26 g/l</strong> sau mai mare indică de obicei diabet. Există mai multe tipuri: în <strong>tipul 1</strong> (cam 6 din 100 de cazuri, adesea la copii) pancreasul nu mai face insulină; în <strong>tipul 2</strong> (cam 9 din 10 cazuri) insulina există, dar celulele <strong>nu mai răspund bine</strong> la ea.</p></div></div>
+<div class="test"><div><h3>Ce cere testul (după manual)</h3><p>Glicemia normală: <strong>0,8–1 g/l</strong>. Diabetul zaharat apare când <strong>scade secreția de insulină</strong>.</p></div><details class="pliat"><summary><b>Ce știe știința azi</b><small>ce e nou sau diferit față de manual</small></summary><p>Laboratoarele dau de obicei, pe nemâncate, <strong>70–99 mg/dl</strong>, adică cam <strong>0,7–1 g/l</strong>; o valoare de <strong>1,26 g/l</strong> sau mai mare indică de obicei diabet. Există mai multe tipuri: în <strong>tipul 1</strong> (cam 6 din 100 de cazuri, adesea la copii) pancreasul nu mai face insulină; în <strong>tipul 2</strong> (cam 9 din 10 cazuri) insulina există, dar celulele <strong>nu mai răspund bine</strong> la ea.</p></details></div>
 
 <div class="box ro"><h3>Paulescu și insulina</h3><figure style="float:right;width:38%;max-width:200px;margin:0 0 8px 14px"><img src="../img/paulescu.webp" alt="Portret al lui Nicolae C. Paulescu" loading="lazy" style="width:100%;height:auto;border-radius:6px"><figcaption>Nicolae C. Paulescu. Domeniu public, prin <a href="https://commons.wikimedia.org/wiki/File:Nicolae_Constantin_Paulescu.jpg">Wikimedia Commons</a>.</figcaption></figure>
 
@@ -229,6 +238,9 @@ draw();
 
 <div class="mini" data-at="diabet"></div>
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>Pancreasul</strong> e în abdomen, <strong>în spatele stomacului</strong>, între duoden și splină. E o <strong>glandă mixtă</strong>: 98% exocrin (suc digestiv, prin canale în duoden), 2% endocrin (hormoni în sânge).</li>
@@ -271,16 +283,17 @@ draw();
 <li><a href="https://www.cdc.gov/mmwr/volumes/67/wr/mm6712a2.htm">Prevalence of Diagnosed Diabetes in Adults by Diabetes Type, 2016</a> (CDC, SUA): tipul 1 cam 5,8%, tipul 2 cam 90,9% din cazurile diagnosticate la adulți.</li>
 <li><a href="https://en.wikipedia.org/wiki/Nicolae_Paulescu">Nicolae Paulescu</a> (Wikipedia): articolul din august 1921, brevetul din 10 aprilie 1922 (nr. 6254), Nobelul din 1923 dat lui Banting și Macleod, ideile antisemite.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>glicemie</dt><dd>cantitatea de glucoză din sânge</dd>
 <dt>insulină</dt><dd>hormon al pancreasului care scade glicemia</dd>
 <dt>glucagon</dt><dd>hormon al pancreasului care crește glicemia</dd>
 <dt>diabet zaharat</dt><dd>boală în care insulina lipsește sau nu acționează, iar glicemia rămâne mare</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de biologie.</p></div>
 </aside>
 </div></main>

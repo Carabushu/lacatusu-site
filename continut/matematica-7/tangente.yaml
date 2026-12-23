@@ -28,6 +28,7 @@ ghiceste:
     **b) 90°.** Tangenta este întotdeauna **perpendiculară pe raza** dusă în punctul de tangență. Aceasta este prima teoremă a lecției și cheia aproape tuturor problemelor cu tangente: unde vezi o tangentă, desenează raza și marchează unghiul drept.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "ciocan"
 sectiuni:
 - id: pozitii
   titlu: "Dreapta și cercul: trei poziții"

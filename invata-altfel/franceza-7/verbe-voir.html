@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 8 · Lecția 8 din 12</p>
 <h1>Cum spui „văd”, „vedem”, „văd ei” și cum faci negația?</h1>
 <p>Rubrica <em>Je m'entraîne en grammaire</em>: <strong>prezentul verbului „voir” (a vedea)</strong>. Un verb neregulat: <em>je vois, tu vois, il voit, nous voyons, vous voyez, ils voient</em>.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 17 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">👀</text><text x="290" y="150" font-size="90" text-anchor="middle">🗼</text><text x="110" y="300" font-size="90" text-anchor="middle">🎭</text><text x="290" y="300" font-size="90" text-anchor="middle">🐿️</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#conjugaison">Conjugarea</a><a href="#emploi">Voir la trecut</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#conjugaison">Conjugarea</a><a href="#emploi">Voir la trecut</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum se spune „Ei văd”?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f8h">
+<h3>Laborator: voir</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f8h'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["je vois", "văd", ""], ["tu vois", "vezi", ""], ["il voit", "el vede", ""], ["nous voyons", "vedem", ""], ["vous voyez", "vedeți", ""], ["ils voient", "ei văd", ""], ["je ne vois pas", "nu văd", ""], ["j'ai vu", "am văzut", ""], ["Je vois !", "Înțeleg!", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Ce înseamnă „je vois”?", "o": ["văd", "el vede", "vedeți", "nu văd"], "a": 0, "e": "je vois = văd.", "spune": "je vois"}, {"q": "Ce înseamnă „tu vois”?", "o": ["vezi", "vedeți", "nu văd", "Înțeleg!"], "a": 0, "e": "tu vois = vezi.", "spune": "tu vois"}, {"q": "Ce înseamnă „il voit”?", "o": ["el vede", "nu văd", "Înțeleg!", "vezi"], "a": 0, "e": "il voit = el vede.", "spune": "il voit"}, {"q": "Ce înseamnă „nous voyons”?", "o": ["vedem", "Înțeleg!", "vezi", "vedeți"], "a": 0, "e": "nous voyons = vedem.", "spune": "nous voyons"}, {"q": "Ce înseamnă „vous voyez”?", "o": ["vedeți", "vezi", "vedem", "nu văd"], "a": 0, "e": "vous voyez = vedeți.", "spune": "vous voyez"}, {"q": "Ce înseamnă „ils voient”?", "o": ["ei văd", "vedem", "nu văd", "Înțeleg!"], "a": 0, "e": "ils voient = ei văd.", "spune": "ils voient"}, {"q": "Ce înseamnă „je ne vois pas”?", "o": ["nu văd", "ei văd", "Înțeleg!", "vezi"], "a": 0, "e": "je ne vois pas = nu văd.", "spune": "je ne vois pas"}, {"q": "Ce înseamnă „j'ai vu”?", "o": ["am văzut", "Înțeleg!", "vezi", "vedem"], "a": 0, "e": "j'ai vu = am văzut.", "spune": "j'ai vu"}, {"q": "Ce înseamnă „Je vois !”?", "o": ["Înțeleg!", "vezi", "vedem", "ei văd"], "a": 0, "e": "Je vois ! = Înțeleg!.", "spune": "Je vois !"}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Conjugarea, Voir la trecut" data-min="6">
 <h2 id="conjugaison">La conjugaison</h2>
 <table>
 <thead>
@@ -85,31 +118,7 @@
 <p><strong>Atenție:</strong> la <em>nous</em> și <em>vous</em>, <em>y</em> apare în rădăcină: <em>voy-ons, voy-ez</em>. Terminațiile sunt <em>-s, -s, -t, -ons, -ez, -ent</em>.</p>
 <p><strong>Negația:</strong> <em>Je <strong>ne</strong> vois <strong>pas</strong> bien.</em> <strong>Întrebarea:</strong> <em>Vois-tu… ?</em> sau <em>Est-ce que tu vois… ?</em></p>
 <p><em>Exemple:</em> <em>Je vois une pièce de théâtre. Tu vois des mouettes sur la plage. Nous voyons un écureuil dans l'arbre. Ils voient des animaux au zoo.</em></p>
-<div class="lab" id="lab-f8h">
-<h3>Laborator: voir</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f8h'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["je vois", "văd", ""], ["tu vois", "vezi", ""], ["il voit", "el vede", ""], ["nous voyons", "vedem", ""], ["vous voyez", "vedeți", ""], ["ils voient", "ei văd", ""], ["je ne vois pas", "nu văd", ""], ["j'ai vu", "am văzut", ""], ["Je vois !", "Înțeleg!", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Ce înseamnă „je vois”?", "o": ["văd", "el vede", "vedeți", "nu văd"], "a": 0, "e": "je vois = văd.", "spune": "je vois"}, {"q": "Ce înseamnă „tu vois”?", "o": ["vezi", "vedeți", "nu văd", "Înțeleg!"], "a": 0, "e": "tu vois = vezi.", "spune": "tu vois"}, {"q": "Ce înseamnă „il voit”?", "o": ["el vede", "nu văd", "Înțeleg!", "vezi"], "a": 0, "e": "il voit = el vede.", "spune": "il voit"}, {"q": "Ce înseamnă „nous voyons”?", "o": ["vedem", "Înțeleg!", "vezi", "vedeți"], "a": 0, "e": "nous voyons = vedem.", "spune": "nous voyons"}, {"q": "Ce înseamnă „vous voyez”?", "o": ["vedeți", "vezi", "vedem", "nu văd"], "a": 0, "e": "vous voyez = vedeți.", "spune": "vous voyez"}, {"q": "Ce înseamnă „ils voient”?", "o": ["ei văd", "vedem", "nu văd", "Înțeleg!"], "a": 0, "e": "ils voient = ei văd.", "spune": "ils voient"}, {"q": "Ce înseamnă „je ne vois pas”?", "o": ["nu văd", "ei văd", "Înțeleg!", "vezi"], "a": 0, "e": "je ne vois pas = nu văd.", "spune": "je ne vois pas"}, {"q": "Ce înseamnă „j'ai vu”?", "o": ["am văzut", "Înțeleg!", "vezi", "vedem"], "a": 0, "e": "j'ai vu = am văzut.", "spune": "j'ai vu"}, {"q": "Ce înseamnă „Je vois !”?", "o": ["Înțeleg!", "vezi", "vedem", "ei văd"], "a": 0, "e": "Je vois ! = Înțeleg!.", "spune": "Je vois !"}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: voir</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="box rez"><h3>Exemplu rezolvat: completează</h3><p><em>Nous ___ la tour Eiffel.</em> (voir)</p><ol class="rez-pasi"><li>Subiectul: <em>nous</em>.</li><li>Terminația: <em>-ons</em>, cu <em>y</em> în rădăcină: <em>voy-ons</em>.</li><li>Răspuns: <em>Nous <strong>voyons</strong> la tour Eiffel.</em></li></ol></div>
 
@@ -127,6 +136,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="emploi"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>je vois, tu vois, il voit</strong>.</li>
@@ -165,10 +177,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je m'entraîne en grammaire : Le présent du verbe voir”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>voir</dt><dd>a vedea</dd>
 <dt>je vois</dt><dd>văd</dd>
@@ -176,7 +189,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>ils voient</dt><dd>ei văd</dd>
 <dt>vu</dt><dd>văzut</dd>
 <dt>Je vois !</dt><dd>Înțeleg!</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

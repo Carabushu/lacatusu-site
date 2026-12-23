@@ -26,6 +26,7 @@ ghiceste:
     **b)** Cel mai greu trebuie să stea mai aproape de punctul de sprijin. Momentele trebuie să fie egale: 250 N · 2 m = 400 N · x, deci x = 500 / 400 = **1,25 m**. Asta e **legea pârghiilor**: forța mai mică are brațul mai mare.
 toc_extra:
 - [corp, romania, În România]
+laborator_start: "balansoar"
 sectiuni:
 - id: mecanisme
   titlu: "Mecanisme simple. Ce este pârghia"
@@ -117,7 +118,7 @@ sectiuni:
 
     [[lab balansoar]]
 
-    :::sci Arhimede și Pământul
+    :::curios Pentru curioși: Arhimede și Pământul
     Lui **Arhimede** (secolul al III-lea î.Hr.) i se atribuie fraza „Dați-mi un punct de sprijin și o pârghie și voi mișca Pământul”. N-a scris-o el: o povestesc autori de mai târziu, ca **Plutarh** (secolul I) și Ioannes **Tzetzes** (secolul al XII-lea). Ideea e corectă după legea pârghiilor, dar pârghia ar fi trebuit să fie de neimaginat de lungă, iar capătul ei s-ar fi deplasat pe distanțe uriașe pentru o mișcare abia măsurabilă a Pământului.
     :::
 

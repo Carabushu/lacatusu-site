@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 6 · Lecția 6 din 11</p>
 <h1>Cum întrebi „La ce te gândești?”, „De ce ai nevoie?” sau „Ce faci mâine?” în franceză?</h1>
 <p>Gramatică: <strong>pronumele interogativ <em>quoi</em></strong> după o prepoziție (<em>À quoi penses-tu ? De quoi as-tu besoin ?</em>), cele trei feluri de a întreba „ce?” (<em>Qu'est-ce que… ? / Que… ? / … quoi ?</em>) și răspunsul <em>rien de spécial</em>.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 17 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">❓</text><text x="290" y="150" font-size="90" text-anchor="middle">🤔</text><text x="110" y="300" font-size="90" text-anchor="middle">💬</text><text x="290" y="300" font-size="90" text-anchor="middle">✏️</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#prepositions">Prepoziție + quoi</a><a href="#trois">Trei feluri de a întreba</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#prepositions">Prepoziție + quoi</a><a href="#trois">Trei feluri de a întreba</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum întrebi „La ce te gândești?”</p>
 <div class="ghici" data-ok="b">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f6f">
+<h3>Laborator: întrebări cu quoi</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o întrebare</button><button data-m="joc" aria-pressed="false">Provocare: alege prepoziția</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge o întrebare: o auzi și afli la ce verb se potrivește prepoziția.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f6f'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["À quoi penses-tu ?", "La ce te gândești?", "Penser à."], ["De quoi as-tu besoin ?", "De ce ai nevoie?", "Avoir besoin de."], ["Sur quoi comptes-tu ?", "Pe ce te bazezi?", "Compter sur."], ["Par quoi commences-tu ?", "Cu ce începi?", "Commencer par."], ["Avec quoi écris-tu ?", "Cu ce scrii?", "Écrire avec."], ["En quoi peut-il t'aider ?", "Cu ce te poate ajuta?", ""], ["Qu'est-ce que tu fais demain ?", "Ce faci mâine?", "Standard."], ["Que fais-tu demain ?", "Ce faci mâine?", "Cu inversiune."], ["Tu fais quoi demain ?", "Ce faci mâine?", "Familiar."]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "___ quoi commencez-vous ?", "o": ["Par", "À", "De", "Sur"], "a": 0, "e": "Commencer par.", "spune": null}, {"q": "___ quoi réfléchissez-vous ?", "o": ["À", "De", "Avec", "Par"], "a": 0, "e": "Réfléchir à.", "spune": null}, {"q": "___ quoi parlent-ils ?", "o": ["De", "À", "Sur", "Par"], "a": 0, "e": "Parler de.", "spune": null}, {"q": "___ quoi peut-on jouer ?", "o": ["À", "De", "En", "Avec"], "a": 0, "e": "Jouer à.", "spune": null}, {"q": "___ quoi comptez-vous ?", "o": ["Sur", "À", "De", "En"], "a": 0, "e": "Compter sur.", "spune": null}, {"q": "___ quoi puis-je vous être utile ?", "o": ["En", "À", "De", "Par"], "a": 0, "e": "En quoi puis-je vous être utile.", "spune": null}, {"q": "Familiar: „Que lisez-vous ?” →", "o": ["Vous lisez quoi ?", "Quoi vous lisez ?", "Lisez quoi vous ?", "Que vous lisez ?"], "a": 0, "e": "Vous lisez quoi ?", "spune": null}, {"q": "Întrebarea la „Elle dessine avec un crayon noir.”", "o": ["Avec quoi dessine-t-elle ?", "De quoi dessine-t-elle ?", "À quoi dessine-t-elle ?", "Sur quoi dessine-t-elle ?"], "a": 0, "e": "Avec quoi.", "spune": null}, {"q": "Întrebarea la „J'ai peur des souris.”", "o": ["De quoi as-tu peur ?", "À quoi as-tu peur ?", "Avec quoi as-tu peur ?", "En quoi as-tu peur ?"], "a": 0, "e": "Avoir peur de.", "spune": null}, {"q": "Întrebarea la „Nous jouons à cache-cache.”", "o": ["À quoi jouez-vous ?", "De quoi jouez-vous ?", "Par quoi jouez-vous ?", "Sur quoi jouez-vous ?"], "a": 0, "e": "Jouer à.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Prepoziție + quoi, Trei feluri de a întreba" data-min="6">
 <h2 id="prepositions">Préposition + quoi</h2>
 <p>Verbul decide prepoziția (<em>penser <strong>à</strong></em>, <em>avoir besoin <strong>de</strong></em>, <em>compter <strong>sur</strong></em>, <em>commencer <strong>par</strong></em>, <em>écrire <strong>avec</strong></em>, <em>aider <strong>en</strong></em>); întrebarea păstrează prepoziția și pune <em>quoi</em> după ea:</p>
 <table>
@@ -87,31 +120,7 @@
 
 <div class="box randul" data-ok="avec" data-tip="text"><h3>Rândul tău: prepoziția</h3><p>Completează: <em>___ quoi écris-tu ? – J'écris avec un crayon.</em> (un singur cuvânt, prepoziția)</p><div class="r-in"><input type="text" inputmode="text" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Răspunsul începe cu <em>avec un crayon</em>.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p><em><strong>Avec</strong> quoi écris-tu ?</em> – prepoziția din răspuns se repetă în întrebare.</p><p><b>Răspuns: avec</b></p></details></div>
 
-<div class="lab" id="lab-f6f">
-<h3>Laborator: întrebări cu quoi</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o întrebare</button><button data-m="joc" aria-pressed="false">Provocare: alege prepoziția</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge o întrebare: o auzi și afli la ce verb se potrivește prepoziția.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f6f'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["À quoi penses-tu ?", "La ce te gândești?", "Penser à."], ["De quoi as-tu besoin ?", "De ce ai nevoie?", "Avoir besoin de."], ["Sur quoi comptes-tu ?", "Pe ce te bazezi?", "Compter sur."], ["Par quoi commences-tu ?", "Cu ce începi?", "Commencer par."], ["Avec quoi écris-tu ?", "Cu ce scrii?", "Écrire avec."], ["En quoi peut-il t'aider ?", "Cu ce te poate ajuta?", ""], ["Qu'est-ce que tu fais demain ?", "Ce faci mâine?", "Standard."], ["Que fais-tu demain ?", "Ce faci mâine?", "Cu inversiune."], ["Tu fais quoi demain ?", "Ce faci mâine?", "Familiar."]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "___ quoi commencez-vous ?", "o": ["Par", "À", "De", "Sur"], "a": 0, "e": "Commencer par.", "spune": null}, {"q": "___ quoi réfléchissez-vous ?", "o": ["À", "De", "Avec", "Par"], "a": 0, "e": "Réfléchir à.", "spune": null}, {"q": "___ quoi parlent-ils ?", "o": ["De", "À", "Sur", "Par"], "a": 0, "e": "Parler de.", "spune": null}, {"q": "___ quoi peut-on jouer ?", "o": ["À", "De", "En", "Avec"], "a": 0, "e": "Jouer à.", "spune": null}, {"q": "___ quoi comptez-vous ?", "o": ["Sur", "À", "De", "En"], "a": 0, "e": "Compter sur.", "spune": null}, {"q": "___ quoi puis-je vous être utile ?", "o": ["En", "À", "De", "Par"], "a": 0, "e": "En quoi puis-je vous être utile.", "spune": null}, {"q": "Familiar: „Que lisez-vous ?” →", "o": ["Vous lisez quoi ?", "Quoi vous lisez ?", "Lisez quoi vous ?", "Que vous lisez ?"], "a": 0, "e": "Vous lisez quoi ?", "spune": null}, {"q": "Întrebarea la „Elle dessine avec un crayon noir.”", "o": ["Avec quoi dessine-t-elle ?", "De quoi dessine-t-elle ?", "À quoi dessine-t-elle ?", "Sur quoi dessine-t-elle ?"], "a": 0, "e": "Avec quoi.", "spune": null}, {"q": "Întrebarea la „J'ai peur des souris.”", "o": ["De quoi as-tu peur ?", "À quoi as-tu peur ?", "Avec quoi as-tu peur ?", "En quoi as-tu peur ?"], "a": 0, "e": "Avoir peur de.", "spune": null}, {"q": "Întrebarea la „Nous jouons à cache-cache.”", "o": ["À quoi jouez-vous ?", "De quoi jouez-vous ?", "Par quoi jouez-vous ?", "Sur quoi jouez-vous ?"], "a": 0, "e": "Jouer à.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: întrebări cu quoi</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="prepositions"></div>
 
@@ -125,6 +134,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <div class="mini" data-at="trois"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>După o <strong>prepoziție</strong> întrebi cu <strong>quoi</strong>: <strong>à quoi, de quoi, avec quoi, sur quoi, par quoi, en quoi</strong>.</li>
@@ -164,10 +176,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Je m'entraîne en grammaire : Le pronom interrogatif QUOI”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>quoi</dt><dd>ce (după prepoziție)</dd>
 <dt>à quoi</dt><dd>la ce</dd>
@@ -177,7 +190,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})})
 <dt>rien de spécial</dt><dd>nimic special</dd>
 <dt>avoir besoin de</dt><dd>a avea nevoie de</dd>
 <dt>compter sur</dt><dd>a conta pe</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

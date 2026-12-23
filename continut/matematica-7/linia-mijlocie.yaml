@@ -27,6 +27,7 @@ ghiceste:
     **b) 6 cm**, oricare ar fi forma triunghiului. Segmentul care unește mijloacele a două laturi (linia mijlocie) este **jumătate** din a treia latură și **paralel** cu ea. În laborator poți trage de vârfuri ca să te convingi.
 toc_extra:
 - [aplicatii, romania, În România]
+laborator_start: "triunghi"
 sectiuni:
 - id: definitie
   titlu: "Ce este linia mijlocie"

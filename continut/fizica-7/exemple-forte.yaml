@@ -24,6 +24,7 @@ ghiceste:
   variante: "a) Cu 0 N, pentru că stă pe loc · b) Cu 100 N, în sus · c) Cu 200 N, în sus"
   raspuns: |
     **b)** Lada este în repaus, deci greutatea (100 N, în jos) este echilibrată de **normala** (100 N, în sus). Podeaua o susține exact cu 100 N.
+laborator_start: "cutia"
 sectiuni:
 - id: greutatea
   titlu: "Greutatea (G)"

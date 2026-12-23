@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 5 din 5</p>
 <h1>Ce pizza e mai avantajoasă: una mică sau una mare?</h1>
 <p>Afli ce este numărul <strong>π</strong>, cum calculezi <strong>lungimea cercului</strong> (2πR), <strong>aria discului</strong> (πR²), <strong>lungimea unui arc</strong> și <strong>aria unui sector de cerc</strong>.</p>
-<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 27 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un cerc desfășurat pe o dreaptă: lungimea lui este puțin mai mult decât de trei ori diametrul">
 <circle cx="75" cy="170" r="60" fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="6"/>
@@ -45,6 +45,7 @@
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="8">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>O pizza mică are diametrul de 24 cm și costă 28 de lei; una mare are diametrul de 40 cm și costă 64 de lei. Diametrul celei mari e de 40 : 24 ≈ 1,7 ori mai mare. De câte ori mai multă pizza primești?</p>
 <div class="ghici" data-ok="b">
@@ -55,6 +56,7 @@
 </details>
 </div>
 
+
 <h2 id="pi">Numărul π</h2>
 <p>Dacă înfășori o sfoară pe un cerc și o compari cu diametrul, găsești mereu cam <strong>3,14</strong> diametre, oricât de mare ar fi cercul.</p>
 <div class="box"><h3>De reținut</h3><p>Raportul dintre <strong>lungimea unui cerc</strong> și <strong>diametrul</strong> lui este același pentru toate cercurile. Această constantă se notează cu <strong>π</strong> (litera grecească „pi”):</p>
@@ -63,8 +65,7 @@
 
 <div class="box"><h3>Atenție la manual</h3><p>La investigația cu sfoara, tabelul din manual are coloana „Raportul <strong>d/l</strong>”, dar exemplul dat calculează de fapt <strong>l : d</strong> (50,3 cm : 16 cm ≈ 3,143). Raportul corect, care dă π, este <strong>lungimea sforii împărțită la diametru</strong>: l : d. Raportul invers, d : l, ar da cam 0,318.</p></div>
 
-<div class="box sci"><h3>Pe scurt din istoria lui π</h3><p><strong>Arhimede</strong> (secolul al III-lea î.Hr.) a încadrat cercul între poligoane regulate cu până la <strong>96 de laturi</strong> și a obținut 223/71 &lt; π &lt; 22/7, adică aproximativ 3,1408 &lt; π &lt; 3,1429. Litera π a fost folosită prima dată cu acest sens de galezul <strong>William Jones</strong>, în <strong>1706</strong>, iar <strong>Leonhard Euler</strong> a răspândit-o din 1737. Că π este irațional a demonstrat <strong>Johann Heinrich Lambert</strong>, în <strong>1761</strong>.</p></div>
-
+<details class="pliat"><summary><b>Pentru curioși: pe scurt din istoria lui π</b></summary><p><strong>Arhimede</strong> (secolul al III-lea î.Hr.) a încadrat cercul între poligoane regulate cu până la <strong>96 de laturi</strong> și a obținut 223/71 &lt; π &lt; 22/7, adică aproximativ 3,1408 &lt; π &lt; 3,1429. Litera π a fost folosită prima dată cu acest sens de galezul <strong>William Jones</strong>, în <strong>1706</strong>, iar <strong>Leonhard Euler</strong> a răspândit-o din 1737. Că π este irațional a demonstrat <strong>Johann Heinrich Lambert</strong>, în <strong>1761</strong>.</p></details>
 <div class="mini" data-at="pi"></div>
 
 
@@ -91,6 +92,11 @@
 
 <div class="box randul" data-ok="9" data-tip="num"><h3>Rândul tău: aria discului</h3><p>Aria unui disc cu raza de <strong>3 cm</strong> se scrie k · π cm². Cât este k?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Aria discului este π · r².</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>A = π · 3² = <strong>9π cm²</strong>, deci k = 9.</p><p><b>Răspuns: 9</b></p></details></div>
 
+
+</section>
+
+<section class="pas" data-titlu="Aria (2)" data-min="6">
+<h2 class="cont">Aria discului și a sectorului de cerc <small>(continuare)</small></h2>
 <div class="lab" id="lab-sector">
 <h3>Laborator: arcul și sectorul de cerc</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare: calculează</button></div>
@@ -309,6 +315,9 @@ deseneaza();
 <div class="mini" data-at="aria"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Hașurate, Probleme" data-min="6">
 <h2 id="hasurate">Suprafețe hașurate</h2>
 <p>Multe probleme cer aria unei figuri „ciudate”. Truc: o scrii ca <strong>diferență</strong> (sau sumă) de figuri pe care le știi.</p>
 <div class="box"><h3>Exemplu rezolvat: pătrat și sfert de disc</h3><p>BA și BC sunt tangente la cercul de centru O și rază 4 cm, iar ∢ABC = 90°. a) Arată că ABCO este pătrat. b) Află aria suprafeței din interiorul pătratului, dar din exteriorul cercului.</p>
@@ -388,6 +397,9 @@ Pasi.porneste(document.getElementById('anim-hs'), {
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>π</strong> = lungimea cercului : diametru ≈ 3,14 (număr irațional; 3,14 &lt; π &lt; 3,15).</li>
@@ -431,17 +443,18 @@ Pasi.porneste(document.getElementById('anim-hs'), {
 <li><a href="https://mathshistory.st-andrews.ac.uk/HistTopics/Pi_through_the_ages/">A history of Pi</a> (MacTutor, Universitatea St Andrews): Arhimede (poligoane cu 96 de laturi, 223/71 &lt; π &lt; 22/7), William Jones (1706), Euler (1737), Lambert (1761).</li>
 <li><a href="https://en.wikipedia.org/wiki/Tropaeum_Traiani">Tropaeum Traiani</a> (Wikipedia): construit în 109, bază cilindrică cu diametrul de 40 m, 54 de metope, reconstituit în 1977.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>π (pi)</dt><dd>raportul dintre lungimea oricărui cerc și diametrul lui, ≈ 3,14</dd>
 <dt>lungimea cercului</dt><dd>lungimea „conturului”, 2πR</dd>
 <dt>aria discului</dt><dd>suprafața din interiorul cercului (cu tot cu cerc), πR²</dd>
 <dt>sector de cerc</dt><dd>porțiune de disc delimitată de două raze și arcul dintre ele</dd>
 <dt>coroană circulară</dt><dd>suprafața dintre două cercuri concentrice</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

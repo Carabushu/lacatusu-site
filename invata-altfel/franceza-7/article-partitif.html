@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 1 · Lecția 6 din 11</p>
 <h1>Cum spui „vreau (puțină) apă, (niște) pâine” fără să spui „o” sau „două”?</h1>
 <p>Rubrica <em>Je découvre</em> (gramatică): <strong>articolul partitiv</strong>: <em>du, de la, de l', des</em> se folosesc pentru ceva ce nu numeri (<em>du lait, de la viande</em>). După o negație, devine <strong>de</strong> / <strong>d'</strong>.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 19 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🥛</text><text x="290" y="150" font-size="90" text-anchor="middle">🍞</text><text x="110" y="300" font-size="90" text-anchor="middle">🥩</text><text x="290" y="300" font-size="90" text-anchor="middle">🥗</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#formes">Formele</a><a href="#negation">După negație</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#formes">Formele</a><a href="#negation">După negație</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum spui „Mănânc supă” (supa e feminin)?</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,35 @@
 <p><strong>a) Je mange de la soupe.</strong> <em>Soupe</em> e feminin, deci <em>de la</em>. Dacă ar fi masculin: <em>du pain</em>.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f1f">
+<h3>Laborator: du, de la, de l', des</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f1f'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["du pain", "pâine (masc.)", ""], ["du lait", "lapte (masc.)", ""], ["de la viande", "carne (fem.)", ""], ["de la soupe", "supă (fem.)", ""], ["de l'eau", "apă (vocală)", ""], ["de l'huile", "ulei (vocală)", ""], ["des pâtes", "paste (plural)", ""], ["des légumes", "legume (plural)", ""], ["pas de lait", "niciun lapte", ""], ["pas d'eau", "nicio apă", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "___ pain", "o": ["du", "de la", "de l'", "des"], "a": 0, "e": "Du.", "spune": null}, {"q": "___ viande", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la.", "spune": null}, {"q": "___ eau", "o": ["de l'", "du", "de la", "des"], "a": 0, "e": "De l'.", "spune": null}, {"q": "___ légumes", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "Des.", "spune": null}, {"q": "Je ne mange pas ___ viande.", "o": ["de", "de la", "du", "des"], "a": 0, "e": "De.", "spune": null}, {"q": "Il ne boit pas ___ eau.", "o": ["d'", "de l'", "du", "de la"], "a": 0, "e": "D'.", "spune": null}, {"q": "___ lait", "o": ["du", "de la", "de l'", "des"], "a": 0, "e": "Du.", "spune": null}, {"q": "___ soupe", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
 
 <h2 id="formes">Les formes</h2>
 <table>
@@ -86,35 +116,14 @@
 <div class="s-fisa"><div class="cards"><div><b>du</b><span data-e="masculin">pain</span><br><span data-e="masculin">lait</span></div><div><b>de la</b><span data-e="feminin">viande</span><br><span data-e="feminin">soupe</span></div><div><b>de l'</b><span data-e="începe cu vocală">eau</span><br><span data-e="începe cu vocală">huile</span></div><div><b>des</b><span data-e="plural">pâtes</span><br><span data-e="plural">légumes</span></div></div></div>
 </div>
 
-<div class="lab" id="lab-f1f">
-<h3>Laborator: du, de la, de l', des</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f1f'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["du pain", "pâine (masc.)", ""], ["du lait", "lapte (masc.)", ""], ["de la viande", "carne (fem.)", ""], ["de la soupe", "supă (fem.)", ""], ["de l'eau", "apă (vocală)", ""], ["de l'huile", "ulei (vocală)", ""], ["des pâtes", "paste (plural)", ""], ["des légumes", "legume (plural)", ""], ["pas de lait", "niciun lapte", ""], ["pas d'eau", "nicio apă", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "___ pain", "o": ["du", "de la", "de l'", "des"], "a": 0, "e": "Du.", "spune": null}, {"q": "___ viande", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la.", "spune": null}, {"q": "___ eau", "o": ["de l'", "du", "de la", "des"], "a": 0, "e": "De l'.", "spune": null}, {"q": "___ légumes", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "Des.", "spune": null}, {"q": "Je ne mange pas ___ viande.", "o": ["de", "de la", "du", "des"], "a": 0, "e": "De.", "spune": null}, {"q": "Il ne boit pas ___ eau.", "o": ["d'", "de l'", "du", "de la"], "a": 0, "e": "D'.", "spune": null}, {"q": "___ lait", "o": ["du", "de la", "de l'", "des"], "a": 0, "e": "Du.", "spune": null}, {"q": "___ soupe", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: du, de la, de l', des</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="formes"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="După negație" data-min="5">
 <h2 id="negation">Après la négation</h2>
 <div class="lab ordine" id="ord-article-partitif-1" data-cfg="{&quot;mod&quot;: &quot;cuvinte&quot;, &quot;fr&quot;: true, &quot;intrebare&quot;: &quot;&quot;, &quot;fraze&quot;: [{&quot;c&quot;: [&quot;Je&quot;, &quot;ne&quot;, &quot;mange&quot;, &quot;pas&quot;, &quot;de viande.&quot;], &quot;e&quot;: &quot;După negație: de.&quot;, &quot;t&quot;: &quot;Nu mănânc carne.&quot;}, {&quot;c&quot;: [&quot;Nous&quot;, &quot;ne&quot;, &quot;buvons&quot;, &quot;jamais&quot;, &quot;de café.&quot;], &quot;e&quot;: &quot;Jamais cere tot de.&quot;, &quot;t&quot;: &quot;Nu bem niciodată cafea.&quot;}, {&quot;c&quot;: [&quot;Elle&quot;, &quot;ne&quot;, &quot;prend&quot;, &quot;pas&quot;, &quot;de sucre.&quot;], &quot;e&quot;: &quot;Pas de sucre.&quot;, &quot;t&quot;: &quot;Ea nu pune zahăr.&quot;}]}">
 <h3>Laborator: Cuvinte în ordine: partitivul după negație</h3>
@@ -128,6 +137,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="negation"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Partitiv: <strong>du</strong> (masc.), <strong>de la</strong> (fem.), <strong>de l'</strong> (vocală), <strong>des</strong> (plural).</li>
@@ -166,10 +178,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je découvre : l'article partitif”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>un article partitif</dt><dd>un articol partitiv</dd>
 <dt>du</dt><dd>articol partitiv masculin</dd>
@@ -177,7 +190,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>de l&#x27;</dt><dd>articol partitiv înaintea vocalei</dd>
 <dt>pas de</dt><dd>nu… (cantitate)</dd>
 <dt>jamais</dt><dd>niciodată</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

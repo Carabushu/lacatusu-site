@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 7 · Lecția 6 din 10</p>
 <h1>De ce spui „vous dites” dar „nous disons” și „ils disent”?</h1>
 <p>Rubrica <em>Je m'entraîne en grammaire</em> (2): verbul <strong>dire</strong> (a spune) la prezent: <em>je dis, tu dis, il dit, nous disons, vous dites, ils disent</em>. Atenție: <strong>vous dites</strong>!</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 16 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🗣️</text><text x="290" y="150" font-size="90" text-anchor="middle">💬</text><text x="110" y="300" font-size="90" text-anchor="middle">🤫</text><text x="290" y="300" font-size="90" text-anchor="middle">❗</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#conjugaison">Conjugarea</a><a href="#pratique">Exerciții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#conjugaison">Conjugarea</a><a href="#pratique">Exerciții</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="4">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum spui „Voi spuneți adevărul”?</p>
 <div class="ghici" data-ok="a">
@@ -47,6 +48,38 @@
 </details>
 </div>
 
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f7f">
+<h3>Laborator: verbul dire</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f7f'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["je dis", "spun", ""], ["tu dis", "spui", ""], ["il dit", "spune", ""], ["nous disons", "spunem", ""], ["vous dites", "spuneți", "Atenție: -tes."], ["ils disent", "spun", ""], ["j'ai dit", "am spus", ""], ["Tu ne dis rien.", "Nu spui nimic.", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "je ___", "o": ["dis", "dit", "disent", "dites"], "a": 0, "e": "Dis.", "spune": null}, {"q": "il ___", "o": ["dit", "dis", "disent", "dites"], "a": 0, "e": "Dit.", "spune": null}, {"q": "nous ___", "o": ["disons", "dites", "disent", "dis"], "a": 0, "e": "Disons.", "spune": null}, {"q": "vous ___", "o": ["dites", "disez", "disons", "disent"], "a": 0, "e": "Dites.", "spune": null}, {"q": "ils ___", "o": ["disent", "dites", "dit", "dis"], "a": 0, "e": "Disent.", "spune": null}, {"q": "tu ___", "o": ["dis", "dit", "dites", "disent"], "a": 0, "e": "Dis.", "spune": null}, {"q": "Am spus:", "o": ["j'ai dit", "j'ai dis", "j'ai dite", "je suis dit"], "a": 0, "e": "Dit.", "spune": null}, {"q": "Nu spui nimic:", "o": ["Tu ne dis rien.", "Tu dis ne rien.", "Tu ne rien dis.", "Tu dis rien ne."], "a": 0, "e": "Ne dis rien.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
+
+</section>
+
+<section class="pas" data-titlu="Conjugarea, Exerciții" data-min="5">
 <h2 id="conjugaison">La conjugaison</h2>
 <table>
 <thead>
@@ -91,31 +124,7 @@
 </table>
 <p><strong>Negația:</strong> <em>Je ne dis pas ça. Tu ne dis rien.</em> <strong>Întrebarea:</strong> <em>Dites-vous la vérité ?</em> / <em>Est-ce que vous dites la vérité ?</em></p>
 <p><strong>Participiu:</strong> <em>dit</em> (<em>j'ai dit</em>). Același <strong>-tes</strong> apare și la <em>vous faites</em> (faire) și <em>vous êtes</em> (être).</p>
-<div class="lab" id="lab-f7f">
-<h3>Laborator: verbul dire</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f7f'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["je dis", "spun", ""], ["tu dis", "spui", ""], ["il dit", "spune", ""], ["nous disons", "spunem", ""], ["vous dites", "spuneți", "Atenție: -tes."], ["ils disent", "spun", ""], ["j'ai dit", "am spus", ""], ["Tu ne dis rien.", "Nu spui nimic.", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "je ___", "o": ["dis", "dit", "disent", "dites"], "a": 0, "e": "Dis.", "spune": null}, {"q": "il ___", "o": ["dit", "dis", "disent", "dites"], "a": 0, "e": "Dit.", "spune": null}, {"q": "nous ___", "o": ["disons", "dites", "disent", "dis"], "a": 0, "e": "Disons.", "spune": null}, {"q": "vous ___", "o": ["dites", "disez", "disons", "disent"], "a": 0, "e": "Dites.", "spune": null}, {"q": "ils ___", "o": ["disent", "dites", "dit", "dis"], "a": 0, "e": "Disent.", "spune": null}, {"q": "tu ___", "o": ["dis", "dit", "dites", "disent"], "a": 0, "e": "Dis.", "spune": null}, {"q": "Am spus:", "o": ["j'ai dit", "j'ai dis", "j'ai dite", "je suis dit"], "a": 0, "e": "Dit.", "spune": null}, {"q": "Nu spui nimic:", "o": ["Tu ne dis rien.", "Tu dis ne rien.", "Tu ne rien dis.", "Tu dis rien ne."], "a": 0, "e": "Ne dis rien.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: verbul dire</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="conjugaison"></div>
 
@@ -128,6 +137,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="pratique"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>dire</strong>: <strong>dis, dis, dit, disons, dites, disent</strong>.</li>
@@ -166,10 +178,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 7, „Je m'entraîne en grammaire : Le présent du verbe dire”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>dire</dt><dd>a spune</dd>
 <dt>je dis</dt><dd>spun</dd>
@@ -177,7 +190,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>vous dites</dt><dd>spuneți</dd>
 <dt>ils disent</dt><dd>ei spun</dd>
 <dt>la vérité</dt><dd>adevărul</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

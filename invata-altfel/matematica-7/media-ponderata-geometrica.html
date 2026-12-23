@@ -27,7 +27,7 @@
 <p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 1 · Lecția 8 din 9</p>
 <h1>De ce un 10 la teză „cântărește” mai mult decât un 10 la o notă orală?</h1>
 <p>Calculezi <strong>media aritmetică ponderată</strong> (cu ponderi) și <strong>media geometrică</strong> a două numere, și afli care dintre medii e mai mare.</p>
-<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 19 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Un dreptunghi 8 pe 18 și un pătrat 12 pe 12 au aceeași arie, 144; media geometrică a lui 8 și 18 este 12">
 <rect x="30" y="50" width="180" height="80" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="4"/>
@@ -36,11 +36,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#ponderata">Ponderată</a><a href="#geometrica">Geometrică</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#ponderata">Ponderată</a><a href="#geometrica">Geometrică</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>La un test ai 6 la o lucrare cu pondere 1 și 10 la teză, cu pondere 3. Media ponderată este:</p>
 <div class="ghici" data-ok="b">
@@ -51,20 +52,8 @@
 </details>
 </div>
 
-<h2 id="ponderata">Media aritmetică ponderată</h2>
-<p>Media aritmetică a numerelor a și b este (a + b) : 2. Dar uneori un număr „cântărește” mai mult decât altul. De aceea fiecărui număr i se dă o <strong>pondere</strong>.</p>
-<div class="box"><h3>Media aritmetică ponderată</h3><p>Numerele a₁, a₂, …, aₙ cu <strong>ponderile</strong> p₁, p₂, …, pₙ &gt; 0 au media aritmetică ponderată</p>
-<p><strong>mₐₚ = (p₁ · a₁ + p₂ · a₂ + … + pₙ · aₙ) : (p₁ + p₂ + … + pₙ)</strong>.</p></div>
-<p>Dacă toate ponderile sunt egale, se obține media aritmetică obișnuită. Media ponderată e întotdeauna între cel mai mic și cel mai mare dintre numere și se apropie de numărul cu ponderea mai mare.</p>
-<div class="mini" data-at="ponderata"></div>
-
-
-<h2 id="geometrica">Media geometrică</h2>
-<div class="box"><h3>Media geometrică</h3><p>Media geometrică (sau <strong>media proporțională</strong>) a numerelor pozitive a și b este <strong>mg = √(a · b)</strong>.</p></div>
-<p>Exemple: mg(10; 40) = √400 = 20; mg(8; 18) = √144 = 12; mg(1/4; 1/9) = √(1/36) = 1/6.</p>
-<p><strong>Sens geometric:</strong> dreptunghiul cu laturile a și b are aceeași arie ca <strong>pătratul</strong> de latură mg. De aceea mg este „latura medie” între a și b.</p>
-<p><strong>Media proporțională:</strong> mg se află între a și b în proporția <strong>a/mg = mg/b</strong> (de aici numele).</p>
-<p>Două proprietăți: dacă 0 &lt; a ≤ b, atunci <strong>a ≤ mg ≤ b</strong> (egalitate doar pentru a = b), iar <strong>mg ≤ ma</strong>, adică √(a · b) ≤ (a + b) : 2. De ce? (√a − √b)² ≥ 0 ⇒ a + b ≥ 2√(ab).</p>
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
 <div class="lab" id="lab-medii">
 <h3>Laborator: mediile a două numere</h3>
 <div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
@@ -135,6 +124,26 @@ draw();
 </script>
 
 
+
+<h2 id="ponderata">Media aritmetică ponderată</h2>
+<p>Media aritmetică a numerelor a și b este (a + b) : 2. Dar uneori un număr „cântărește” mai mult decât altul. De aceea fiecărui număr i se dă o <strong>pondere</strong>.</p>
+<div class="box"><h3>Media aritmetică ponderată</h3><p>Numerele a₁, a₂, …, aₙ cu <strong>ponderile</strong> p₁, p₂, …, pₙ &gt; 0 au media aritmetică ponderată</p>
+<p><strong>mₐₚ = (p₁ · a₁ + p₂ · a₂ + … + pₙ · aₙ) : (p₁ + p₂ + … + pₙ)</strong>.</p></div>
+<p>Dacă toate ponderile sunt egale, se obține media aritmetică obișnuită. Media ponderată e întotdeauna între cel mai mic și cel mai mare dintre numere și se apropie de numărul cu ponderea mai mare.</p>
+<div class="mini" data-at="ponderata"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Geometrică, Probleme" data-min="7">
+<h2 id="geometrica">Media geometrică</h2>
+<div class="box"><h3>Media geometrică</h3><p>Media geometrică (sau <strong>media proporțională</strong>) a numerelor pozitive a și b este <strong>mg = √(a · b)</strong>.</p></div>
+<p>Exemple: mg(10; 40) = √400 = 20; mg(8; 18) = √144 = 12; mg(1/4; 1/9) = √(1/36) = 1/6.</p>
+<p><strong>Sens geometric:</strong> dreptunghiul cu laturile a și b are aceeași arie ca <strong>pătratul</strong> de latură mg. De aceea mg este „latura medie” între a și b.</p>
+<p><strong>Media proporțională:</strong> mg se află între a și b în proporția <strong>a/mg = mg/b</strong> (de aici numele).</p>
+<p>Două proprietăți: dacă 0 &lt; a ≤ b, atunci <strong>a ≤ mg ≤ b</strong> (egalitate doar pentru a = b), iar <strong>mg ≤ ma</strong>, adică √(a · b) ≤ (a + b) : 2. De ce? (√a − √b)² ≥ 0 ⇒ a + b ≥ 2√(ab).</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: mediile a două numere</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+
 <div class="mini" data-at="geometrica"></div>
 
 
@@ -158,6 +167,9 @@ draw();
 <div class="mini" data-at="probleme"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>mₐₚ = (p₁a₁ + … + pₙaₙ) : (p₁ + … + pₙ)</strong>: media aritmetică <strong>ponderată</strong>.</li>
@@ -199,17 +211,18 @@ draw();
 <li><a href="https://en.wikipedia.org/wiki/Inequality_of_arithmetic_and_geometric_means">Inequality of arithmetic and geometric means</a> (Wikipedia): ma ≥ mg, egalitate doar când numerele sunt egale.</li>
 <li><a href="https://ro.wikipedia.org/wiki/Gazeta_Matematic%C4%83">Gazeta Matematică</a> (Wikipedia): revistă apărută din 1895.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>pondere</dt><dd>numărul care arată cât de mult „cântărește” o valoare în medie</dd>
 <dt>media aritmetică ponderată</dt><dd>suma produselor valoare · pondere, împărțită la suma ponderilor</dd>
 <dt>media geometrică</dt><dd>radicalul produsului a două numere pozitive</dd>
 <dt>media proporțională</dt><dd>alt nume pentru media geometrică</dd>
 <dt>media aritmetică</dt><dd>suma numerelor împărțită la câte sunt</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
 </aside>
 </div></main>

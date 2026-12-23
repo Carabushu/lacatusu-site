@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 2 · Lecția 11 din 11</p>
 <h1>Cum compui un meniu francez complet: aperitiv, fel principal, desert și băutură?</h1>
 <p><strong>Proiectul unității</strong>: în grup, prezentați <strong>un meniu francez</strong> (entrée, plat principal, dessert, boisson), cu ingredientele fiecărui fel. Rubrica <em>J'explore Internet</em>: un <strong>top 5</strong> al felurilor preferate ale francezilor.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 18 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📋</text><text x="290" y="150" font-size="90" text-anchor="middle">🍲</text><text x="110" y="300" font-size="90" text-anchor="middle">🍮</text><text x="290" y="300" font-size="90" text-anchor="middle">🧃</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#etapes">Etapele</a><a href="#top5">Top 5</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#etapes">Etapele</a><a href="#top5">Top 5</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="7">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Din ce părți are un meniu complet?</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,35 @@
 <p><strong>a) entrée, plat principal, dessert, boisson.</strong> Poți adăuga și <em>le fromage</em> între fel principal și desert.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f2k">
+<h3>Laborator: meniul</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f2k'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["une entrée", "un aperitiv", ""], ["un plat principal", "felul principal", ""], ["un dessert", "un desert", ""], ["une boisson", "o băutură", ""], ["la soupe à l'oignon", "supa de ceapă", ""], ["la tarte aux pommes", "tarta cu mere", ""], ["Notre menu commence par…", "Meniul nostru începe cu…", ""], ["voter", "a vota", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Aperitiv:", "o": ["une entrée", "un dessert", "une boisson", "un plat"], "a": 0, "e": "Entrée.", "spune": null}, {"q": "Desert:", "o": ["un dessert", "une entrée", "une boisson", "un plat"], "a": 0, "e": "Dessert.", "spune": null}, {"q": "Băutură:", "o": ["une boisson", "un dessert", "une entrée", "un plat"], "a": 0, "e": "Boisson.", "spune": null}, {"q": "___ farine", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la.", "spune": null}, {"q": "___ œufs", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "Des.", "spune": null}, {"q": "Supă de ceapă:", "o": ["la soupe à l'oignon", "la tarte aux pommes", "le poulet rôti", "le jus de pomme"], "a": 0, "e": "Soupe.", "spune": null}, {"q": "Tartă cu mere:", "o": ["la tarte aux pommes", "la soupe à l'oignon", "le poulet", "le jus"], "a": 0, "e": "Tarte.", "spune": null}, {"q": "A vota:", "o": ["voter", "votre", "vouloir", "voir"], "a": 0, "e": "Voter.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
 
 <h2 id="etapes">Les étapes</h2>
 <div class="lab ordine" id="ord-projet-menu-1" data-cfg="{&quot;pasi&quot;: [[&quot;Discuter des plats français&quot;, &quot;&quot;, &quot;Spuneți ce feluri franțuzești vă plac.&quot;], [&quot;Former des groupes&quot;, &quot;&quot;, &quot;Vă grupați după preferințe.&quot;], [&quot;Choisir les plats du menu&quot;, &quot;&quot;, &quot;Alegeți aperitivul, felul principal, desertul și băutura.&quot;], [&quot;Illustrer le menu&quot;, &quot;&quot;, &quot;Adăugați imagini libere, cu sursa.&quot;], [&quot;Présenter et voter&quot;, &quot;&quot;, &quot;Prezentați și votați cel mai original meniu.&quot;]], &quot;intrebare&quot;: &quot;Pune etapele proiectului în ordine.&quot;}">
@@ -86,35 +116,14 @@
 </tbody>
 </table>
 <p><strong>Pentru prezentare:</strong> <em>Notre menu commence par… Le plat principal est… Comme dessert, nous proposons… Pour finir, on boit…</em></p>
-<div class="lab" id="lab-f2k">
-<h3>Laborator: meniul</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f2k'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["une entrée", "un aperitiv", ""], ["un plat principal", "felul principal", ""], ["un dessert", "un desert", ""], ["une boisson", "o băutură", ""], ["la soupe à l'oignon", "supa de ceapă", ""], ["la tarte aux pommes", "tarta cu mere", ""], ["Notre menu commence par…", "Meniul nostru începe cu…", ""], ["voter", "a vota", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Aperitiv:", "o": ["une entrée", "un dessert", "une boisson", "un plat"], "a": 0, "e": "Entrée.", "spune": null}, {"q": "Desert:", "o": ["un dessert", "une entrée", "une boisson", "un plat"], "a": 0, "e": "Dessert.", "spune": null}, {"q": "Băutură:", "o": ["une boisson", "un dessert", "une entrée", "un plat"], "a": 0, "e": "Boisson.", "spune": null}, {"q": "___ farine", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la.", "spune": null}, {"q": "___ œufs", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "Des.", "spune": null}, {"q": "Supă de ceapă:", "o": ["la soupe à l'oignon", "la tarte aux pommes", "le poulet rôti", "le jus de pomme"], "a": 0, "e": "Soupe.", "spune": null}, {"q": "Tartă cu mere:", "o": ["la tarte aux pommes", "la soupe à l'oignon", "le poulet", "le jus"], "a": 0, "e": "Tarte.", "spune": null}, {"q": "A vota:", "o": ["voter", "votre", "vouloir", "voir"], "a": 0, "e": "Voter.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: meniul</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="etapes"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Top 5" data-min="4">
 <h2 id="top5">J'explore Internet : top 5</h2>
 <p><strong>Temă:</strong> caută pe Internet <strong>felurile preferate ale francezilor</strong> și fă un top 5, cu ingredientele fiecăruia. Apoi compară cu <strong>felurile preferate din România</strong> (ex. <em>les sarmales</em> = <em>choux farcis</em> ).</p>
 <div class="box rez"><h3>Exemplu rezolvat: ingredientele</h3><p>Din ce se face o <em>salade niçoise</em> (după modelul de meniu)? Dă trei ingrediente cu partitiv.</p><ol class="rez-pasi"><li>Salata niçoise are legume, ouă, ton.</li><li>Cu partitiv: <em>du thon, des œufs, des tomates</em>.</li><li>Răspuns: <strong>du thon, des œufs, des tomates</strong>.</li></ol></div>
@@ -124,6 +133,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="top5"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Meniu: <strong>entrée, plat principal, (fromage), dessert, boisson</strong>.</li>
@@ -162,10 +174,11 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Projet de groupe + J'explore Internet”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>un menu</dt><dd>un meniu</dd>
 <dt>un ingrédient</dt><dd>un ingredient</dd>
@@ -173,7 +186,7 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <dt>proposer</dt><dd>a propune</dd>
 <dt>savoureux</dt><dd>gustos</dd>
 <dt>original</dt><dd>original</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

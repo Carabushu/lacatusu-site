@@ -21,13 +21,13 @@
 </head>
 <!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
 <body class="fiz" data-lesson="statica-fluidelor">
-<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Fizică 7</a><nav><a href="#notiuni">Lecția</a><a href="#test-final">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
 <section class="hero" style="background:#5a2d91"><div class="wrap">
 <div>
 <p style="font-size:15px;margin-bottom:.4em">Fizică · Unitatea 5 · Recapitulare</p>
 <h1>Ești gata de testul despre presiune, Pascal și Arhimede?</h1>
 <p>Toată unitatea pe o singură pagină: presiunea, presiunea hidrostatică, presiunea atmosferică, legea lui Pascal și legea lui Arhimede. La final găsești <strong>10 teste cu notă</strong>, ca la școală.</p>
-<div class="meta"><span>cam 25 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>4 pași, cam 21 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="group" aria-label="Formulele unității: p = F / S, p = ρ · g · h, F₁ / S₁ = F₂ / S₂ și FA = ρ · V · g">
 <rect x="40" y="190" width="320" height="140" rx="10" fill="#fff" opacity=".3"/><path d="M40 190 H360" stroke="#fff" stroke-width="3" stroke-dasharray="10 6"/>
@@ -37,11 +37,12 @@
 </svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#notiuni">Noțiuni</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#notiuni">Noțiuni</a><a href="#test">Testul</a><a href="#teste">Teste</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test-final">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="6">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Care dintre aceste afirmații este FALSĂ?</p>
 <div class="ghici" data-ok="b">
@@ -51,6 +52,52 @@
 <p><strong>b)</strong> Presiunea atmosferică <strong>scade</strong> cu altitudinea, pentru că deasupra ta rămâne tot mai puțin aer. Celelalte două afirmații sunt adevărate. Dacă ai ezitat, recitește tabelul de mai jos.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-potriveste-fluide">
+<h3>Laborator: potrivește noțiunea cu relația (statica fluidelor)</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: potrivește tot</button></div>
+<div class="grid"><div class="tabs" data-k="a" style="flex-direction:column;align-items:stretch"></div><div class="tabs" data-k="b" style="flex-direction:column;align-items:stretch"></div></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">În provocare: atinge întâi o noțiune din stânga, apoi relația sau descrierea ei din dreapta.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-potriveste-fluide'), out = lab.querySelector('.out');
+const P = [['Presiunea', 'p = Fn / S, în Pa', 'presiunea'], ['Presiunea hidrostatică', 'p = ρ · g · h', 'presiunea'], ['Fluid', 'substanță care curge și ia forma vasului', 'presiunea'], ['Presiunea atmosferică normală', '760 mmHg ≈ 101 325 Pa', 'presiunea-atmosferica'], ['Barometrul', 'măsoară presiunea atmosferică', 'presiunea-atmosferica'], ['Camera barometrică', 'vidul de deasupra mercurului din tub', 'presiunea-atmosferica'], ['Legea lui Pascal', 'presiunea exterioară se transmite la fel în tot lichidul', 'legea-pascal'], ['Presa hidraulică', 'F₂ = F₁ · S₂ / S₁', 'legea-pascal'], ['Forța arhimedică', 'FA = ρf · Vf · g', 'legea-arhimede'], ['Greutatea aparentă', 'Ga = G − FA', 'legea-arhimede'], ['Corp care plutește la suprafață', 'ρcorp < ρfluid', 'legea-arhimede']];
+let mode = 'ex', A = [], B = [], selA = null, done = new Set(), miss = 0;
+const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+function render() {
+  const ca = lab.querySelector('[data-k="a"]'), cb = lab.querySelector('[data-k="b"]');
+  if (mode === 'ex') {
+    ca.innerHTML = P.map((p, i) => `<button data-i="${i}" aria-pressed="${selA === i}">${p[0]}</button>`).join(''); cb.innerHTML = '';
+    lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { selA = +b.dataset.i; render(); const p = P[selA]; out.innerHTML = `<b>${p[0]}</b>: ${p[1]}. <a href="${p[2]}.html">Recitește lecția</a>`; });
+    return;
+  }
+  ca.innerHTML = A.map(i => `<button data-a="${i}" aria-pressed="${selA === i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][0]}</button>`).join('');
+  cb.innerHTML = B.map(i => `<button data-b="${i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][1]}</button>`).join('');
+  lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { selA = +b.dataset.a; render(); });
+  lab.querySelectorAll('[data-b]').forEach(b => b.onclick = () => {
+    if (selA === null) { out.textContent = 'Alege întâi o noțiune din stânga.'; return; }
+    const j = +b.dataset.b;
+    if (j === selA) { done.add(j); out.innerHTML = `<span style="color:var(--good)">✔ ${P[j][0]}: ${P[j][1]}.</span>`; }
+    else { miss++; out.innerHTML = `<span style="color:var(--bad)">✘ „${P[j][1]}” nu se potrivește cu „${P[selA][0]}”.</span>`; }
+    selA = null;
+    if (done.size === P.length) out.innerHTML = `<span style="color:var(--good)">✔ Gata! Ai potrivit toate cele ${P.length} perechi, cu ${miss} ${miss === 1 ? 'greșeală' : 'greșeli'}.</span> <button data-again>Încă o dată</button>`;
+    render(); const ag = out.querySelector('[data-again]'); if (ag) ag.onclick = start;
+  });
+}
+function start() { A = sh(P.map((p, i) => i)); B = sh(P.map((p, i) => i)); done = new Set(); selA = null; miss = 0; out.textContent = 'Atinge o noțiune din stânga.'; render(); }
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  mode = b.dataset.m; selA = null; if (mode === 'joc') start(); else { out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render(); }
+}));
+out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
+}
+</script>
+
+
 
 <h2 id="notiuni">Tot ce trebuie să știi, într-un tabel</h2>
 <table>
@@ -104,52 +151,14 @@
 </tr>
 </tbody>
 </table>
-<div class="lab" id="lab-potriveste-fluide">
-<h3>Laborator: potrivește noțiunea cu relația (statica fluidelor)</h3>
-<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: potrivește tot</button></div>
-<div class="grid"><div class="tabs" data-k="a" style="flex-direction:column;align-items:stretch"></div><div class="tabs" data-k="b" style="flex-direction:column;align-items:stretch"></div></div>
-<div class="out" aria-live="polite"></div>
-<p class="src" style="margin-bottom:0">În provocare: atinge întâi o noțiune din stânga, apoi relația sau descrierea ei din dreapta.</p>
-</div>
-<script>
-{
-const lab = document.getElementById('lab-potriveste-fluide'), out = lab.querySelector('.out');
-const P = [['Presiunea', 'p = Fn / S, în Pa', 'presiunea'], ['Presiunea hidrostatică', 'p = ρ · g · h', 'presiunea'], ['Fluid', 'substanță care curge și ia forma vasului', 'presiunea'], ['Presiunea atmosferică normală', '760 mmHg ≈ 101 325 Pa', 'presiunea-atmosferica'], ['Barometrul', 'măsoară presiunea atmosferică', 'presiunea-atmosferica'], ['Camera barometrică', 'vidul de deasupra mercurului din tub', 'presiunea-atmosferica'], ['Legea lui Pascal', 'presiunea exterioară se transmite la fel în tot lichidul', 'legea-pascal'], ['Presa hidraulică', 'F₂ = F₁ · S₂ / S₁', 'legea-pascal'], ['Forța arhimedică', 'FA = ρf · Vf · g', 'legea-arhimede'], ['Greutatea aparentă', 'Ga = G − FA', 'legea-arhimede'], ['Corp care plutește la suprafață', 'ρcorp < ρfluid', 'legea-arhimede']];
-let mode = 'ex', A = [], B = [], selA = null, done = new Set(), miss = 0;
-const sh = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
-function render() {
-  const ca = lab.querySelector('[data-k="a"]'), cb = lab.querySelector('[data-k="b"]');
-  if (mode === 'ex') {
-    ca.innerHTML = P.map((p, i) => `<button data-i="${i}" aria-pressed="${selA === i}">${p[0]}</button>`).join(''); cb.innerHTML = '';
-    lab.querySelectorAll('[data-i]').forEach(b => b.onclick = () => { selA = +b.dataset.i; render(); const p = P[selA]; out.innerHTML = `<b>${p[0]}</b>: ${p[1]}. <a href="${p[2]}.html">Recitește lecția</a>`; });
-    return;
-  }
-  ca.innerHTML = A.map(i => `<button data-a="${i}" aria-pressed="${selA === i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][0]}</button>`).join('');
-  cb.innerHTML = B.map(i => `<button data-b="${i}" ${done.has(i) ? 'disabled style="opacity:.45;border-color:var(--good)"' : ''}>${P[i][1]}</button>`).join('');
-  lab.querySelectorAll('[data-a]').forEach(b => b.onclick = () => { selA = +b.dataset.a; render(); });
-  lab.querySelectorAll('[data-b]').forEach(b => b.onclick = () => {
-    if (selA === null) { out.textContent = 'Alege întâi o noțiune din stânga.'; return; }
-    const j = +b.dataset.b;
-    if (j === selA) { done.add(j); out.innerHTML = `<span style="color:var(--good)">✔ ${P[j][0]}: ${P[j][1]}.</span>`; }
-    else { miss++; out.innerHTML = `<span style="color:var(--bad)">✘ „${P[j][1]}” nu se potrivește cu „${P[selA][0]}”.</span>`; }
-    selA = null;
-    if (done.size === P.length) out.innerHTML = `<span style="color:var(--good)">✔ Gata! Ai potrivit toate cele ${P.length} perechi, cu ${miss} ${miss === 1 ? 'greșeală' : 'greșeli'}.</span> <button data-again>Încă o dată</button>`;
-    render(); const ag = out.querySelector('[data-again]'); if (ag) ag.onclick = start;
-  });
-}
-function start() { A = sh(P.map((p, i) => i)); B = sh(P.map((p, i) => i)); done = new Set(); selA = null; miss = 0; out.textContent = 'Atinge o noțiune din stânga.'; render(); }
-lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
-  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
-  mode = b.dataset.m; selA = null; if (mode === 'joc') start(); else { out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render(); }
-}));
-out.textContent = 'Atinge o noțiune ca să vezi relația ei.'; render();
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: potrivește noțiunea cu relația (statica fluidelor)</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="notiuni"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Testul" data-min="7">
 <h2 id="test">Cum arată testul din manual</h2>
 <p>Manualul are la sfârșitul unității două teste de evaluare, cu câte <strong>9 cerințe</strong> de câte <strong>1 punct</strong>, plus <strong>1 punct din oficiu</strong>: unul despre presiunea atmosferică (citești un grafic al presiunii în funcție de altitudine) și unul despre fluide (alegere, adevărat/fals, explicații și probleme). Iată câteva cerințe de același tip, rezolvate:</p>
 <div class="box"><h3>Exemplu rezolvat: patru cerințe de test</h3><p><strong>1. Alege afirmația care NU este corectă:</strong> a) presiunea se măsoară în Pa b) presiunea hidrostatică crește liniar cu adâncimea c) presiunea se măsoară cu dinamometrul d) forța arhimedică e egală cu greutatea fluidului dezlocuit.
@@ -211,6 +220,9 @@ Pasi.porneste(document.getElementById('anim-pluta'), {
 <div class="mini" data-at="test"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Teste" data-min="1">
 <h2 id="teste">Testele recapitulative</h2>
 <p>Ai pregătite <strong><a href="teste-u5.html">10 teste recapitulative cu notă</a></strong>, a câte 10 întrebări, ca la școală:</p>
 <div class="cards"><div><b>I. Alegere</b>4 întrebări cu 4 variante (0,75 p fiecare)</div><div><b>II. Adevărat / fals</b>3 afirmații (0,5 p fiecare)</div><div><b>III. Completare</b>un text cu spații libere (1,5 p)</div><div><b>IV. Asociere</b>două coloane de potrivit (1,5 p)</div><div><b>V. Aplicație</b>o problemă cu calcul (1,5 p)</div></div>
@@ -218,6 +230,9 @@ Pasi.porneste(document.getElementById('anim-pluta'), {
 <div class="mini" data-at="teste"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li><strong>p = Fn / S</strong>, în Pa; arie mică → presiune mare.</li>
@@ -248,7 +263,7 @@ Pasi.porneste(document.getElementById('anim-pluta'), {
 <li><s>„Forța arhimedică depinde de masa corpului.”</s> <strong>Depinde de densitatea fluidului și de volumul dezlocuit.</strong></li>
 </ul>
 
-<h2 id="test">Verifică-te</h2>
+<h2 id="test-final">Verifică-te</h2>
 <p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
 <div id="quiz"></div>
 <p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
@@ -260,17 +275,18 @@ Pasi.porneste(document.getElementById('anim-pluta'), {
 <li>Manualul de fizică pentru clasa a VII-a, Capitolul V „Statica fluidelor” (Rezumat, Activități de evaluare, cele două teste de evaluare).</li>
 <li>Faptele suplimentare și sursele lor sunt în fiecare lecție a unității.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>presiune</dt><dd>p = Fn / S</dd>
 <dt>presiune hidrostatică</dt><dd>p = ρ · g · h</dd>
 <dt>presiune atmosferică normală</dt><dd>760 mmHg ≈ 101 325 Pa</dd>
 <dt>presa hidraulică</dt><dd>F₁ / S₁ = F₂ / S₂</dd>
 <dt>forța arhimedică</dt><dd>FA = ρf · Vf · g</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de fizică.</p></div>
 </aside>
 </div></main>

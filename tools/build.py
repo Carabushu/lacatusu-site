@@ -36,6 +36,7 @@ determinist din banca unității, notate ca la școală (9 puncte + 1 din oficiu
 """
 import html, json, random, re, sys
 from pathlib import Path
+import math
 import markdown, yaml
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -71,21 +72,104 @@ def desen_atingibil(svg, note, slug):
     # role="img" ascunde copiii față de cititoarele de ecran: desenul devine grup cu aceeași etichetă
     return re.sub(r'(<svg\b[^>]*?)\brole="img"', r'\1role="group"', svg, count=1)
 
-def blocks(text, lesson_dir, slug):
+# ---------- Lecția în pași (pentru telefon) ----------
+PLIAT = re.compile(r'curio|știai|^ce (se )?(știe|știu)\b.*\bazi\b', re.I)  # titlurile de casetă care se pliază singure
+PAS_MAX, PASI_MAX = 7.5, 5  # minute pe pas; câți pași cel mult
+START = {}   # slug → numele laboratorului mutat imediat după „Tu ce crezi?”
+SPRIJIN = {} # slug → [întrebările lecției]: o casetă pe care se sprijină o întrebare rămâne deschisă
+VIZIBIL = {} # slug → rădăcinile cuvintelor din textul mereu vizibil
+radacini = lambda t: {w[:6] for w in re.findall(r'\w{4,}|\d+', re.sub(r'[*_]|<[^>]+>', '', str(t).lower()))}
+
+def raspuns_text(q):
+    if q['t'] == 'mcq': return str(q['o'][q['a']])
+    if q['t'] == 'tf': return q['q']
+    if q['t'] == 'fill': return ' '.join(map(str, q['a']))
+    if q['t'] == 'match': return ' '.join(f'{x} {y}' for x, y in q['pairs'])
+    return str(q['a'])
+
+def pliat(titlu, corp, slug, sub='', sursa=''):
+    """Casetă pliată („Pentru curioși”, „Ce știe știința azi”). Rămâne deschisă dacă răspunsul unei întrebări din lecție apare doar în ea."""
+    ale = radacini(sursa or corp) - VIZIBIL.get(slug, set())
+    deschis = any(len(radacini(raspuns_text(q)) & ale) >= (2 if q['t'] == 'tf' else 1) for q in SPRIJIN.get(slug, []))
+    return (f'<details class="pliat"{" open" if deschis else ""}><summary><b>{inline(titlu)}</b>' + (f'<small>{esc(sub)}</small>' if sub else '') + f'</summary>{corp}</details>')
+
+def text_vizibil(L):
+    """Tot textul lecției în afara casetelor care se pliază (pentru regula din pliat)."""
+    def fara(m):
+        k, t, c = m.group(1), m.group(2), m.group(3)
+        if k == 'curios' or (k in ('sci', 'box') and PLIAT.search(t)): return ''
+        return c.partition('\n---\n')[0] if k == 'test' else m.group(0)
+    secs = [re.sub(r'^:::(\w+) ?(.*?)\n(.*?)\n:::$', fara, s.get('md') or s.get('html') or '', flags=re.S | re.M) for s in L['sectiuni']]
+    return ' '.join([L['intro'], *secs, *L['pe_scurt'], *(b for _, b in L['greseli']), *(f'{a} {b}' for a, b in L['glosar'])])
+
+def lab_start(L, lesson_dir):
+    """Laboratorul care urcă imediat după „Tu ce crezi?” (elevul încearcă, apoi află regula). Cheia `laborator_start`: numele lui sau `nu`;
+    fără cheie: primul laborator din prima secțiune, dacă are „Explorează” și nu e animație cu pași sau model 3D."""
+    c, slug = L.get('laborator_start'), L['slug']
+    nume = [re.findall(r'^\s*\[\[lab\s+([\w-]+)\]\]\s*$', s.get('md') or s.get('html') or '', re.M) for s in L['sectiuni']]
+    if c in (False, 'nu'): return None
+    if c:
+        assert any(c in n for n in nume), f'{slug}: laborator_start: {c}, dar lecția nu are [[lab {c}]]'
+        return c
+    for n in nume[0]:
+        h = (lesson_dir / f'{slug}.{n}.html').read_text()
+        if 'Explorează' in h and 'lab pasi' not in h and 'scena3d' not in h and 'organ3d' not in h: return n
+    return None
+
+def lab_html(lesson_dir, slug, nume, inapoi=True):
+    h = (lesson_dir / f'{slug}.{nume}.html').read_text()
+    if not inapoi or START.get(slug) != nume: return h
+    t = re.search(r'<h3[^>]*>(.*?)</h3>', h, re.S)
+    t = re.sub(r'^\s*Laborator( 3D)?:\s*', '', re.sub(r'<[^>]+>', '', t.group(1))) if t else 'laboratorul'
+    return f'<p class="lab-inapoi"><a href="#incearca">Laborator: {t.strip()}</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>'
+
+def minute(h, mini):
+    """Cât durează, estimat, o bucată de lecție: ~140 de cuvinte pe minut plus timpul pentru ce se rezolvă."""
+    if 'class="lab pasi' in h: return 1
+    if 'class="lab ordine' in h: return 1.5
+    if 'class="lab sortare' in h: return 2
+    if 'class="lab"' in h: return 2.5
+    if h.startswith('<details class="pliat">'): return 0
+    if h == '[[mini]]': return 0.5 * mini
+    t = re.sub(r'<svg.*?</svg>|<script.*?</script>|<details class="r-.*?</details>|<details class="pliat">.*?</details>|<[^>]+>', ' ', h, flags=re.S)
+    return len(re.findall(r'\w+', t)) / 140 + (1.5 if 'box randul' in h else 0.7 if 'box rez' in h else 0)
+
+def imparte(buc, k):
+    """Împarte lista [(html, minute, titlu)] în k grupe la rând, cât mai egale (cea mai lungă să fie cât mai scurtă)."""
+    n, INF = len(buc), 1e9
+    s = [0]
+    for x in buc: s.append(s[-1] + x[1])
+    best = [[(INF, INF, 0)] * (k + 1) for _ in range(n + 1)]
+    best[0][0] = (0, 0, 0)
+    for i in range(1, n + 1):
+        for j in range(1, min(i, k) + 1):
+            best[i][j] = min((max(best[p][j - 1][0], s[i] - s[p]), best[p][j - 1][1] + (s[i] - s[p]) ** 2, p) for p in range(j - 1, i))
+    out, i = [], n
+    for j in range(k, 0, -1):
+        p = best[i][j][2]; out.append(buc[p:i]); i = p
+    return out[::-1]
+
+def blocks(text, lesson_dir, slug, lista=False):
     out, buf, i, lines = [], [], 0, (text or '').split('\n')
     def flush():
         if buf: out.append(md('\n'.join(buf))); buf.clear()
     while i < len(lines):
         ln = lines[i]
         m = re.match(r'^:::(\w+)\s*(.*)$', ln)
-        if m and m.group(1) in ('box', 'sci', 'ro', 'cards', 'test', 'chain', 'sortare', 'ordine', 'rezolvat', 'randul'):
+        if m and m.group(1) in ('box', 'sci', 'ro', 'cards', 'test', 'chain', 'sortare', 'ordine', 'rezolvat', 'randul', 'curios'):
             flush()
             kind, title, body = m.group(1), m.group(2).strip(), []
             i += 1
             while i < len(lines) and lines[i].strip() != ':::':
                 body.append(lines[i]); i += 1
             b = '\n'.join(body)
-            if kind in ('box', 'sci', 'ro'):
+            if kind == 'curios' or (kind in ('box', 'sci') and PLIAT.search(title)):
+                corp = md(b)
+                while i + 1 < len(lines) and not lines[i + 1].strip(): i += 1  # o imagine imediat după casetă ține de ea
+                f = FIG.match(lines[i + 1]) if i + 1 < len(lines) else None
+                if f: corp += fig_html(f); i += 1
+                out.append(pliat(title or 'Pentru curioși', corp, slug, sursa=title + ' ' + b))
+            elif kind in ('box', 'sci', 'ro'):
                 cls = {'box': 'box', 'sci': 'box sci', 'ro': 'box ro'}[kind]
                 out.append(f'<div class="{cls}">' + (f'<h3>{inline(title)}</h3>' if title else '') + md(b) + '</div>')
             elif kind == 'cards':
@@ -106,21 +190,25 @@ def blocks(text, lesson_dir, slug):
                 out.append(randul_html(title, body, slug))
             elif kind == 'test':
                 a, _, c = b.partition('\n---\n')
-                out.append(f'<div class="test"><div><h3>Ce cere testul (după manual)</h3>{md(a)}</div><div><h3>{AZI[0]}</h3>{md(c)}</div></div>')
+                out.append(f'<div class="test"><div><h3>Ce cere testul (după manual)</h3>{md(a)}</div>{pliat(AZI[0], md(c), slug, 'ce e nou sau diferit față de manual', c)}</div>')
             i += 1; continue
         m = re.match(r'^\[\[lab\s+([\w-]+)\]\]\s*$', ln)
         if m:
-            flush(); out.append((lesson_dir / f'{slug}.{m.group(1)}.html').read_text()); i += 1; continue
-        m = re.match(r'^\[\[fig\s+(.+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\]\]\s*$', ln)
+            flush(); out.append(lab_html(lesson_dir, slug, m.group(1))); i += 1; continue
+        m = FIG.match(ln)
         if m:
             flush()
-            out.append(f'<figure><img src="../img/{esc(m.group(1))}" alt="{esc(m.group(2))}" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>{inline(m.group(3))}</figcaption></figure>')
+            out.append(fig_html(m))
             i += 1; continue
         if ln.strip() == '[[mini]]':
             flush(); out.append('[[mini]]'); i += 1; continue
         buf.append(ln); i += 1
     flush()
-    return '\n'.join(out)
+    return out if lista else '\n'.join(out)
+
+FIG = re.compile(r'^\[\[fig\s+(.+?)\s*\|\s*(.+?)\s*\|\s*(.+?)\]\]\s*$')
+def fig_html(m):
+    return f'<figure><img src="../img/{esc(m.group(1))}" alt="{esc(m.group(2))}" loading="lazy" style="width:100%;height:auto;border-radius:8px"><figcaption>{inline(m.group(3))}</figcaption></figure>'
 
 SORT_N = {}
 def rezolvat_html(title, body, slug):
@@ -223,14 +311,37 @@ def sortare_html(title, body, slug):
     return (f'<div class="lab sortare" id="sort-{slug}-{SORT_N[slug]}" data-cfg="{cfg}">\n<h3>Laborator: {inline(title)}</h3>\n'
             f'<div class="s-fisa">{fisa}</div>\n' + (f'<p class="src" style="margin:8px 0 0">{inline(nota)}</p>\n' if nota else '') + '</div>')
 
-def section_html(sec, lesson_dir, slug, has_mini):
+def section_html(sec, lesson_dir, slug, n_mini, fin=False):
+    """Secțiunea ca listă de bucăți [(html, minute, titlu scurt, titlul de continuare)]: de obicei una; una prea lungă (sau cu fin=True) se taie între blocuri,
+    la un titlu de casetă sau de laborator. Titlul de continuare se scrie doar dacă bucata ajunge prima într-un pas."""
     if 'html' in sec:  # și în secțiunile scrise în HTML merge [[lab nume]] pe un rând separat
-        body = re.sub(r'^[ \t]*\[\[lab\s+([\w-]+)\]\][ \t]*$', lambda m: (lesson_dir / f'{slug}.{m.group(1)}.html').read_text(), sec['html'], flags=re.M)
+        body = re.sub(r'^[ \t]*\[\[lab\s+([\w-]+)\]\][ \t]*$', lambda m: lab_html(lesson_dir, slug, m.group(1)), sec['html'], flags=re.M)
+        body = re.sub(r'<div class="box sci"><h3>([^<]*)</h3>((?:(?!<div|</div>).)*)</div>', lambda m: pliat(m.group(1), m.group(2), slug) if PLIAT.search(m.group(1)) else m.group(0), body, flags=re.S)
+        bl = [body]
+        if n_mini and '[[mini]]' not in body: bl.append('[[mini]]')
+        mins = [minute(re.sub(r'<div class="lab.*?</script>', '', body, flags=re.S), 0) + 2.5 * len(re.findall(r'<div class="lab[" ]', body)), 0.5 * n_mini][:len(bl)]
     else:
-        body = blocks(sec.get('md', ''), lesson_dir, slug)
-    mini = f'<div class="mini" data-at="{esc(sec["id"])}"></div>' if has_mini else ''
-    body = body.replace('[[mini]]', mini) if '[[mini]]' in body else body + ('\n' + mini if mini else '')
-    return f'<h2 id="{esc(sec["id"])}">{inline(sec["titlu"])}</h2>\n{body}\n'
+        bl = blocks(sec.get('md', ''), lesson_dir, slug, True)
+        if n_mini and '[[mini]]' not in bl: bl.append('[[mini]]')
+        mins = [minute(x, n_mini) for x in bl]
+    mini = f'<div class="mini" data-at="{esc(sec["id"])}"></div>' if n_mini else ''
+    toc = str(sec.get('toc', sec['titlu']))
+    grupe = [list(zip(bl, mins))]
+    if (fin and sum(mins) >= 5) or sum(mins) > PAS_MAX + 0.5:
+        # locuri unde se poate tăia: înaintea unei casete cu titlu sau a unui laborator, dar nu între exemplu și „Rândul tău”, nici după un rând care anunță ce urmează („:”)
+        taie = [i for i in range(1, len(bl)) if re.match(r'<div class="(box(?! randul)|lab)', bl[i]) and not re.search(r':\s*(</\w+>\s*)*$', bl[i - 1])]
+        buc = [(bl[a:z], sum(mins[a:z]), '') for a, z in zip([0, *taie], [*taie, len(bl)])]
+        n = len(buc) if fin else min(len(buc), math.ceil(sum(mins) / PAS_MAX))
+        grupe = []
+        for g in imparte(buc, n):
+            a = sum(len(x) for x in grupe); z = a + sum(len(x[0]) for x in g)
+            grupe.append(list(zip(bl[a:z], mins[a:z])))
+    out = []
+    for i, g in enumerate(grupe):
+        h = '\n'.join(x for x, _ in g).replace('[[mini]]', mini)
+        cap = f'<h2 id="{esc(sec["id"])}">{inline(sec["titlu"])}</h2>\n' if i == 0 else ''
+        out.append((cap + h + '\n', sum(m for _, m in g), toc, f'<h2 class="cont">{inline(sec["titlu"])} <small>(continuare)</small></h2>\n' if i else ''))
+    return out
 
 HEAD = '''<!DOCTYPE html>
 <html lang="ro">
@@ -272,32 +383,58 @@ def carduri_html(puncte):
 def lesson_page(M, L, lesson_dir, tests_link=None, next_link=None):
     slug, qs = L['slug'], L.get('intrebari', [])
     finals = [q for q in qs if q.get('at') == 'final']
-    with_mini = {q['at'] for q in qs if q.get('at') != 'final'}
     secs = L['sectiuni']
-    toc = [('incepe', 'Tu ce crezi?')]
+    START[slug], SPRIJIN[slug], VIZIBIL[slug] = lab_start(L, lesson_dir), qs, radacini(text_vizibil(L))
+    ocupate = {s['id'] for s in secs} | {x[1] for x in L.get('toc_extra', [])}
+    assert not ocupate & {'quiz', 'incepe', 'incearca', 'pescurt'}, f'{slug}: id de secțiune rezervat: {ocupate & {"quiz", "incepe", "incearca", "pescurt"}}'
+    ID = {x: x + '-final' if x in ocupate else x for x in ('test', 'greseli', 'surse')}  # secțiunile finale nu se încurcă cu una a lecției care are același id
+    toc = [('incepe', 'Tu ce crezi?')] + ([('incearca', 'Laborator')] if START[slug] else [])
     for s in secs:  # toc_extra: [[după_secțiunea, ancora, eticheta]] pentru ancore din interiorul secțiunilor
         toc.append((s['id'], s.get('toc', s['titlu'])))
         toc += [(x[1], x[2]) for x in L.get('toc_extra', []) if x[0] == s['id']]
-    toc += [('pescurt', 'Pe scurt'), ('greseli', 'Greșeli frecvente'), ('test', 'Verifică-te')]
+    toc += [('pescurt', 'Pe scurt'), (ID['greseli'], 'Greșeli frecvente'), (ID['test'], 'Verifică-te')]
     g = L['ghiceste']
     p = [HEAD.format(title=esc(f'{L["titlu"]} – {M.get("nume_scurt", M["nume"])} clasa {M["clasa_text"]}, lecție interactivă'), desc=esc(L.get('descriere', L['intro'])), extra=''), GEN,
          f'<body class="{M["clasa_css"]}" data-lesson="{slug}">\n',
-         f'<header class="top"><div class="wrap"><a href="index.html">Învață altfel · {esc(M["nume"])} {M["clasa"]}</a><nav><a href="#{secs[0]["id"]}">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>\n',
+         f'<header class="top"><div class="wrap"><a href="index.html">Învață altfel · {esc(M["nume"])} {M["clasa"]}</a><nav><a href="#{secs[0]["id"]}">Lecția</a><a href="#{ID["test"]}">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#{ID["surse"]}">Surse</a></nav></div></header>\n',
          f'<section class="hero" style="background:{M["culoare"]}"><div class="wrap">\n<div>\n<p style="font-size:15px;margin-bottom:.4em">{esc(L["eticheta"])}</p>\n<h1>{esc(L["intrebare"])}</h1>\n<p>{inline(L["intro"])}</p>\n',
-         f'<div class="meta"><span>{esc(L["durata"])}</span><span>{len(finals)} întrebări de verificare</span><span>după programa și manualul de clasa {esc(M["clasa_text"])}</span></div>\n</div>\n{desen_atingibil(L.get("hero_svg", "").strip(), L.get("desen_note"), slug)}\n</div></section>\n\n',
+         f'<div class="meta"><span>@@DURATA@@</span><span>{len(finals)} întrebări de verificare</span><span>după programa și manualul de clasa {esc(M["clasa_text"])}</span></div>\n</div>\n{desen_atingibil(L.get("hero_svg", "").strip(), L.get("desen_note"), slug)}\n</div></section>\n\n',
          '<div class="toc"><div class="scroll">' + ''.join(f'<a href="#{esc(i)}">{esc(t)}</a>' for i, t in toc) + '</div></div>\n\n',
          '<main><div class="wrap">\n<article class="txt">\n\n',
-         f'<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>\n{md(g["intrebare"])}\n{ghiceste_html(g, slug)}\n\n']
-    for s in secs:
-        p.append(section_html(s, lesson_dir, slug, s['id'] in with_mini) + '\n')
+         '@@PASI@@']
+    inceput = f'<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>\n{md(g["intrebare"])}\n{ghiceste_html(g, slug)}\n\n'
+    if START[slug]:
+        inceput += '<h2 id="incearca">Încearcă întâi</h2>\n<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>\n' + lab_html(lesson_dir, slug, START[slug], False) + '\n\n'
+    nr_mini = lambda i: sum(q.get('at') == i for q in qs)
+    buc = [(inceput, 1.2 + (2.5 if START[slug] else 0), 'Încearcă', '')]
+    for s in secs: buc += section_html(s, lesson_dir, slug, nr_mini(s['id']))
+    final = 1.5 + 1 + 0.6 * len(finals)
+    # pasul 1 = „Tu ce crezi?” + laboratorul; ultimul = „Pe scurt” + „Verifică-te”; între ele, cât mai puțini pași de cel mult PAS_MAX minute
+    greu = lambda b, k: max(sum(x[1] for x in g) for g in imparte(b, min(k, len(b))))
+    k = next((k for k in range(2, PASI_MAX) if k >= len(buc) or greu(buc, k) <= PAS_MAX + (k == 3)), PASI_MAX - 1)  # mai bine 4 pași puțin mai lungi decât 5
+    if k > 3:  # ar ieși 5 pași: dacă se pot tăia și secțiunile, ajung 4
+        fin = buc[:1] + [y for s in secs for y in section_html(s, lesson_dir, slug, nr_mini(s['id']), True)]
+        if greu(fin, 3) <= PAS_MAX + 0.5: buc, k = fin, 3
+    if k == PASI_MAX - 1 and greu(buc, k) > 9: k += 1  # câteva lecții foarte lungi (ochiul): 6 pași
+    grupe = imparte(buc, min(k, len(buc)))
+    def titlu_pas(g):
+        t = list(dict.fromkeys(x[2] for x in g))
+        if g[0][3]: t[0] += ' (2)'
+        return t[0] if t[0] == 'Încearcă' else ', '.join(t) if len(t) < 3 or len(', '.join(t)) <= 42 else f'{t[0]}, {t[1]} + {len(t) - 2}'
+    def pas(i, titlu, minu, corp): return f'<section class="pas{" on" if i == 1 else ""}" data-titlu="{esc(titlu)}" data-min="{max(1, round(minu))}">\n{corp}\n</section>\n\n'
+    corp_pasi = ''.join(pas(i, titlu_pas(g_), sum(x[1] for x in g_), g_[0][3] + '\n'.join(x[0] for x in g_)) for i, g_ in enumerate(grupe, 1))
+    durata = sum(max(1, round(sum(x[1] for x in g_))) for g_ in grupe) + round(final)
+    p[-1] = corp_pasi
+    p = [x.replace('@@DURATA@@', f'{len(grupe) + 1} pași, cam {durata} {"de " if durata >= 20 else ""}minute') for x in p]
+    p.append(f'<section class="pas" data-titlu="Fixează" data-min="{round(final)}">\n')
     p.append('<h2 id="pescurt">Pe scurt</h2>\n<ol class="sum">\n' + ''.join(f'<li>{inline(x)}</li>\n' for x in L['pe_scurt']) + '</ol>\n\n')
     p.append(carduri_html(L['pe_scurt']))
-    p.append('<h2 id="greseli">Greșeli frecvente</h2>\n<ul class="err">\n' + ''.join(f'<li><s>„{inline(a)}”</s> <strong>{inline(b)}</strong></li>\n' for a, b in L['greseli']) + '</ul>\n\n')
-    p.append('<h2 id="test">Verifică-te</h2>\n<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>\n<div id="quiz"></div>\n' + (f'<p class="tests-link">Gata cu toată unitatea? Dă un <a href="{tests_link[0]}">test recapitulativ cu notă</a> ({esc(tests_link[1])}).</p>\n' if tests_link else '') + '\n')
+    p.append(f'<h2 id="{ID["greseli"]}">Greșeli frecvente</h2>\n<ul class="err">\n' + ''.join(f'<li><s>„{inline(a)}”</s> <strong>{inline(b)}</strong></li>\n' for a, b in L['greseli']) + '</ul>\n\n')
+    p.append(f'<h2 id="{ID["test"]}">Verifică-te</h2>\n<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>\n<div id="quiz"></div>\n' + (f'<p class="tests-link">Gata cu toată unitatea? Dă un <a href="{tests_link[0]}">test recapitulativ cu notă</a> ({esc(tests_link[1])}).</p>\n' if tests_link else '') + '\n')
     if next_link:
         p.append(f'<a class="urm" href="{esc(next_link[0])}"><small>{esc(next_link[2])}</small><b>{esc(next_link[1])} →</b></a>\n\n')
-    p.append('<h2 id="surse">Surse</h2>\n<ul class="src">\n' + ''.join(f'<li>{inline(x)}</li>\n' for x in L['surse']) + '</ul>\n</article>\n\n')
-    p.append('<aside>\n<div class="side"><h3>Cuvinte de știut</h3>\n<dl class="gl">\n' + ''.join(f'<dt>{esc(a)}</dt><dd>{inline(b)}</dd>\n' for a, b in L['glosar']) + '</dl></div>\n')
+    p.append(f'<h2 id="{ID["surse"]}">Surse</h2>\n<ul class="src">\n' + ''.join(f'<li>{inline(x)}</li>\n' for x in L['surse']) + '</ul>\n</section>\n</article>\n\n')
+    p.append('<aside>\n<details class="side cuvinte" open><summary>Cuvinte de știut</summary>\n<dl class="gl">\n' + ''.join(f'<dt>{esc(a)}</dt><dd>{inline(b)}</dd>\n' for a, b in L['glosar']) + '</dl></details>\n')
     p.append(f'<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa {esc(M["clasa_text"])}. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de {esc(M["profesor"])}.</p></div>\n</aside>\n</div></main>\n\n')
     nxt = ''.join(f' · <a href="{esc(h)}">{esc(t)}</a>' for h, t in L.get('linkuri_subsol', []))
     p.append(f'<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de {esc(M["nume"].lower())}</a> · <a href="../index.html">Învață altfel</a>{nxt}</div></footer>\n\n')

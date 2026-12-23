@@ -27,6 +27,7 @@ ghiceste:
     **b) 6 cm.** Nu e media aritmetică (6,5), ci **media geometrică**: AD² = 4 · 9 = 36, deci AD = 6 cm. Asta spune teorema înălțimii din această lecție.
 toc_extra:
 - [probleme, romania, În România]
+laborator_start: "inaltimea"
 sectiuni:
 - id: punct
   titlu: "Proiecția unui punct pe o dreaptă"

@@ -27,16 +27,17 @@
 <p style="font-size:15px;margin-bottom:.4em">Limba franceză · Unitatea 2 · Recapitulare</p>
 <h1>Poți să-ți povestești ziua în franceză, de la trezire până la culcare, cu mese, ore și verbe pronominale?</h1>
 <p>Recapitulare pentru unitatea 2, după rubrica <em>Je vérifie mes savoir-faire</em>: <strong>povestești la prezent</strong>, folosești <strong>vocabularul zilei</strong>, <strong>verbele pronominale</strong>, adjectivul <strong>tout</strong> și verbul <strong>boire</strong>.</p>
-<div class="meta"><span>cam 20 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+<div class="meta"><span>3 pași, cam 16 minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
 </div>
 <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">📅</text><text x="290" y="150" font-size="90" text-anchor="middle">🍽️</text><text x="110" y="300" font-size="90" text-anchor="middle">🛏️</text><text x="290" y="300" font-size="90" text-anchor="middle">🥤</text></svg>
 </div></section>
 
-<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#tableau">Tabelul</a><a href="#controle">Verifică-te</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#tableau">Tabelul</a><a href="#controle">Verifică-te</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
 
 <main><div class="wrap">
 <article class="txt">
 
+<section class="pas on" data-titlu="Încearcă" data-min="5">
 <h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
 <p>Cum spui „mă culc la ora 22”?</p>
 <div class="ghici" data-ok="a">
@@ -46,6 +47,35 @@
 <p><strong>a) Je me couche à 22 h.</strong> Pronumele <em>me</em> stă înaintea verbului.</p>
 </details>
 </div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<div class="lab" id="lab-f2z">
+<h3>Laborator: recapitulare</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f2z'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["le matin", "dimineața", ""], ["le goûter", "gustarea", ""], ["je me lève", "mă trezesc", ""], ["nous nous couchons", "ne culcăm", ""], ["toute la journée", "toată ziua", ""], ["tous les jours", "în fiecare zi", ""], ["chaque matin", "în fiecare dimineață", ""], ["nous buvons", "bem", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Dimineața:", "o": ["le matin", "le soir", "midi", "minuit"], "a": 0, "e": "Matin.", "spune": null}, {"q": "Nous ___ couchons", "o": ["nous", "se", "me", "vous"], "a": 0, "e": "Nous nous.", "spune": null}, {"q": "Il ___ lève", "o": ["se", "me", "te", "nous"], "a": 0, "e": "Se.", "spune": null}, {"q": "___ la journée", "o": ["toute", "tout", "tous", "toutes"], "a": 0, "e": "Toute.", "spune": null}, {"q": "___ les jours", "o": ["tous", "tout", "toute", "toutes"], "a": 0, "e": "Tous.", "spune": null}, {"q": "Ils ___", "o": ["boivent", "buvent", "boit", "bois"], "a": 0, "e": "Boivent.", "spune": null}, {"q": "Nous ___", "o": ["buvons", "boivons", "bois", "boit"], "a": 0, "e": "Buvons.", "spune": null}, {"q": "Cina:", "o": ["le dîner", "le déjeuner", "le goûter", "le petit déjeuner"], "a": 0, "e": "Dîner.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
+}
+</script>
+
+
 
 <h2 id="tableau">Le tableau</h2>
 <table>
@@ -99,35 +129,14 @@
 </tr>
 </tbody>
 </table>
-<div class="lab" id="lab-f2z">
-<h3>Laborator: recapitulare</h3>
-<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge un cuvânt</button><button data-m="joc" aria-pressed="false">Provocare: provocare</button></div>
-<div data-mod="ex">
-<div class="fr-bar chips"></div>
-<div class="out" aria-live="polite">Atinge un cuvânt: îl auzi și afli ce înseamnă.</div>
-</div>
-<div data-mod="joc" hidden><div class="joc"></div></div>
-</div>
-<script src="../franceza.js"></script>
-<script>
-{
-const lab = document.getElementById('lab-f2z'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
-// [franceză, română, notă]
-const W = [["le matin", "dimineața", ""], ["le goûter", "gustarea", ""], ["je me lève", "mă trezesc", ""], ["nous nous couchons", "ne culcăm", ""], ["toute la journée", "toată ziua", ""], ["tous les jours", "în fiecare zi", ""], ["chaque matin", "în fiecare dimineață", ""], ["nous buvons", "bem", ""]];
-chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
-chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
-  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
-const R = [{"q": "Dimineața:", "o": ["le matin", "le soir", "midi", "minuit"], "a": 0, "e": "Matin.", "spune": null}, {"q": "Nous ___ couchons", "o": ["nous", "se", "me", "vous"], "a": 0, "e": "Nous nous.", "spune": null}, {"q": "Il ___ lève", "o": ["se", "me", "te", "nous"], "a": 0, "e": "Se.", "spune": null}, {"q": "___ la journée", "o": ["toute", "tout", "tous", "toutes"], "a": 0, "e": "Toute.", "spune": null}, {"q": "___ les jours", "o": ["tous", "tout", "toute", "toutes"], "a": 0, "e": "Tous.", "spune": null}, {"q": "Ils ___", "o": ["boivent", "buvent", "boit", "bois"], "a": 0, "e": "Boivent.", "spune": null}, {"q": "Nous ___", "o": ["buvons", "boivons", "bois", "boit"], "a": 0, "e": "Buvons.", "spune": null}, {"q": "Cina:", "o": ["le dîner", "le déjeuner", "le goûter", "le petit déjeuner"], "a": 0, "e": "Dîner.", "spune": null}];
-const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
-FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
-}
-</script>
-
+<p class="lab-inapoi"><a href="#incearca">Laborator: recapitulare</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
 
 <div class="mini" data-at="tableau"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Verifică-te" data-min="4">
 <h2 id="controle">Je vérifie mes savoir-faire</h2>
 <p>Proba din manual are șase exerciții: ordonezi acțiunile unei zile, completezi cuvintele zilei și ale meselor, asociezi fraze cu același sens, completezi pronumele reflexive, alegi forma lui <em>tout</em> și conjugi <em>boire</em>.</p>
 <div class="box rez"><h3>Exemplu rezolvat: reflexiv și tout</h3><p>Completează: <em>Ils ___ rencontrent ___ les jours.</em></p><ol class="rez-pasi"><li><em>Ils</em> → <em>se</em>.</li><li><em>Les jours</em> (plural masculin) → <em>tous</em>.</li><li>Răspuns: <strong><em>Ils se rencontrent tous les jours.</em></strong></li></ol></div>
@@ -137,6 +146,9 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <div class="mini" data-at="controle"></div>
 
 
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
 <h2 id="pescurt">Pe scurt</h2>
 <ol class="sum">
 <li>Momente: <strong>le matin, midi, l'après-midi, le soir, minuit</strong>; <strong>avant, après, vers</strong>.</li>
@@ -175,16 +187,17 @@ FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 8})});
 <ul class="src">
 <li>Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je vérifie mes savoir-faire”. Exemplele, dialogurile și textele din lecție sunt scrise independent.</li>
 </ul>
+</section>
 </article>
 
 <aside>
-<div class="side"><h3>Cuvinte de știut</h3>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
 <dl class="gl">
 <dt>une routine</dt><dd>o rutină</dd>
 <dt>un verbe pronominal</dt><dd>un verb reflexiv</dd>
 <dt>tout</dt><dd>tot, toți</dd>
 <dt>chaque</dt><dd>fiecare</dd>
-</dl></div>
+</dl></details>
 <div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de franceză.</p></div>
 </aside>
 </div></main>

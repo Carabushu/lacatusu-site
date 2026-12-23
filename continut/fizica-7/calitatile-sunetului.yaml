@@ -20,6 +20,7 @@ ghiceste:
   variante: "a) După frecvență · b) După timbru · c) Nu le poți deosebi"
   raspuns: |
     **b)** Le deosebești după **timbru**: caracteristica prin care se deosebesc sunetele de aceeași înălțime, durată și tărie, în funcție de sursa sonoră. Frecvența (înălțimea) e aceeași.
+laborator_start: "clapa"
 sectiuni:
 - id: instrumente
   titlu: "Instrumente muzicale"
