@@ -1,0 +1,92 @@
+slug: j-adore-les-voyages
+titlu: "Recapitulare : J'adore les voyages"
+eticheta: "Limba franceză · Unitatea 8 · Recapitulare"
+intrebare: "Poți descrie un monument, cere drumul și vorbi despre o călătorie la Paris?"
+intro: "Recapitulare pentru unitatea 8, după rubrica *Je vérifie mes savoir-faire*: **monumente**, **drumul**, **locurile din oraș**, **articolul contractat**, **ce / ça** și verbul **voir**."
+durata: cam 20 de minute
+descriere: "Recapitulare franceză, clasa a VII-a, unitatea 8 J'adore les voyages: monumente, orientare, articole contractate, ce și ça, verbul voir, cu teste cu notă."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🗼</text><text x="290" y="150" font-size="90" text-anchor="middle">🧭</text><text x="110" y="300" font-size="90" text-anchor="middle">🔗</text><text x="290" y="300" font-size="90" text-anchor="middle">👀</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Merg la piscină”?"
+  variante: "a) Je vais à la piscine. · b) Je vais au piscine. · c) Je vais du piscine."
+  raspuns: |
+    **a) Je vais à la piscine.** *Piscine* e feminin: *à la*.
+sectiuni:
+- id: tableau
+  titlu: "Le tableau"
+  toc: Tabelul
+  md: |
+    | Tema | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | Ieșire în oraș | *prendre le métro, descendre à la station* | [Une sortie à Paris](visite-paris.html) |
+    | Monumente | *se trouve, a été bâti, à l'intérieur* | [Décrire des monuments](decrire-monuments.html) |
+    | Drumul | *tout droit, à gauche, vous traversez* | [S'orienter](sorienter.html) |
+    | Oraș | *un musée, un stade, une pharmacie* | [En ville](en-ville.html) |
+    | Călătorie | *faire un voyage, préparer les bagages* | [Voyage et tourisme](voyage-tourisme.html) |
+    | Articole contractate | *au, aux, du, des* | [L'article contracté](article-contracte.html) |
+    | Pronumele neutru | *ce, c', ça* | [Ce, c' et ça](pronom-neutre.html) |
+    | Voir | *vois, voit, voyons, voyez, voient* | [Le verbe voir](verbe-voir.html) |
+    | Accent și intonație | *mu-sée; Tu vas à Paris ?* | [Accent](accent-intonation.html) |
+
+    [[lab recap]]
+
+    [[mini]]
+- id: controle
+  titlu: "Je vérifie mes savoir-faire"
+  toc: Verifică-te
+  md: |
+    Proba din manual: citești un text despre o atracție, completezi un text cu locuri din oraș, asociezi verbe cu perechile lor, alegi articolul contractat, completezi cu *ce / c' / ça* și conjugi *voir*.
+
+    :::rezolvat Exemplu rezolvat: articolul contractat
+    Completează: *Je descends ___ bus.* (de + le)
+    - *Bus* e masculin și începe cu consoană, deci *de + le* se contractă.
+    - *de + le = du*.
+    - Răspuns: *Je descends **du** bus.*
+    :::
+
+    :::randul Rândul tău: ce formă?
+    Completează: *Ils vont ___ musée.*
+    raspuns: au
+    indiciu: *à + le*.
+    rezolvare: *Ils vont **au** musée.*
+    :::
+
+    Pentru **note**, fă și [testele recapitulative](teste-u8.html).
+
+    [[mini]]
+pe_scurt:
+- "**à + le = au**, **à + les = aux**, **de + le = du**, **de + les = des**."
+- "**Ce / c'** înaintea lui *être*; **ce qui / ce que**; **ça** (vorbit)."
+- "**voir**: **vois, voit, voyons, voyez, voient**; participiul **vu**."
+- "Drum: **tout droit, à gauche, à droite, traverser, tourner**."
+- "Monumente: **se trouve, a été bâti, a été fini, inspiré de**."
+greseli:
+- ["à le musée", "*au musée*"]
+- ["ils voyent", "*ils **voient***"]
+- ["ça est", "*c'est*"]
+glosar:
+- ["le métro", "metroul"]
+- ["tout droit", "drept înainte"]
+- ["un article contracté", "un articol contractat"]
+- ["voir", "a vedea"]
+- ["un monument", "un monument"]
+- ["un séjour", "o ședere"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je vérifie mes savoir-faire”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["projet-carnet.html", "Lecția anterioară: Projet de classe : un carnet de voyage"]
+- ["teste-u8.html", "Teste recapitulative cu notă"]
+intrebari:
+- {"id": "f8z-m1", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "„à + le” =", "o": ["au", "du", "aux", "à la"], "a": 0, "e": "Au."}
+- {"id": "f8z-m2", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "„Nous ___ un écureuil.” (voir)", "o": ["voyons", "voient", "voit", "vois"], "a": 0, "e": "Voyons."}
+- {"id": "f8z-m3", "at": "controle", "sec": "controle", "t": "mcq", "q": "„___ que j'aime, c'est la musique.”", "o": ["Ce", "Ça", "C'", "Que"], "a": 0, "e": "Ce que."}
+- {"id": "f8z-m4", "at": "controle", "sec": "controle", "t": "tf", "q": "„Elle va aux toilettes” este corect.", "a": true, "e": "Aux."}
+- {"id": "f8z-1", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Je vais ___ piscine.”", "o": ["à la", "au", "aux", "du"], "a": 0, "e": "À la."}
+- {"id": "f8z-2", "at": "final", "sec": "tableau", "t": "mcq", "q": "Unde cumperi medicamente?", "o": ["à la pharmacie", "à la poste", "au stade", "au musée"], "a": 0, "e": "Pharmacie."}
+- {"id": "f8z-3", "at": "final", "sec": "tableau", "t": "mcq", "q": "Cum ceri drumul?", "o": ["Excusez-moi, où est la gare ?", "Je suis la gare.", "Tu es la gare ?", "Gare où ?"], "a": 0, "e": "Excusez-moi."}
+- {"id": "f8z-4", "at": "final", "sec": "tableau", "t": "match", "q": "Asociază.", "pairs": [["tout droit", "drept înainte"], ["à gauche", "la stânga"], ["à droite", "la dreapta"], ["traverser", "a traversa"]], "e": "Direcții."}
+- {"id": "f8z-5", "at": "final", "sec": "tableau", "t": "tf", "q": "Arcul de Triumf a fost terminat în 1836.", "a": true, "e": "1836."}
+- {"id": "f8z-6", "at": "final", "sec": "controle", "t": "mcq", "q": "„Il vient ___ marché.”", "o": ["du", "de le", "au", "des"], "a": 0, "e": "Du."}
+- {"id": "f8z-7", "at": "final", "sec": "controle", "t": "mcq", "q": "„Elles ___ beaucoup de spectacles.” (voir)", "o": ["voient", "voit", "vois", "voyons"], "a": 0, "e": "Voient."}
+- {"id": "f8z-8", "at": "final", "sec": "controle", "t": "tf", "q": "Accentul în franceză cade pe ultima silabă pronunțată.", "a": true, "e": "Ultima."}

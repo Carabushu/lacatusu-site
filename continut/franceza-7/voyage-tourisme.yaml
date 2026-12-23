@@ -1,0 +1,118 @@
+slug: voyage-tourisme
+titlu: "Je découvre les mots : voyage et tourisme"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 5 din 12"
+intrebare: "Ce spui când pleci în vacanță, și ce loc alegi după ce îți place?"
+intro: "Rubrica *Je découvre les mots*, partea a doua: **vocabularul călătoriei** (*faire un voyage, préparer les bagages, un séjour, une croisière*) și **locurile de agrement** (*un zoo, une patinoire, un parc aquatique*)."
+durata: cam 20 de minute
+descriere: "Vocabular de călătorie și turism în franceză, clasa a VII-a: voyage, séjour, croisière, bagages, zoo, patinoire, parc aquatique, cu joc de sortare."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🧳</text><text x="290" y="150" font-size="90" text-anchor="middle">🛳️</text><text x="110" y="300" font-size="90" text-anchor="middle">🎡</text><text x="290" y="300" font-size="90" text-anchor="middle">🐘</text></svg>
+ghiceste:
+  intrebare: "Ce faci cu „les bagages”?"
+  variante: "a) îi pregătești înainte de plecare · b) îi mănânci · c) îi citești"
+  raspuns: |
+    **a)** *Préparer les bagages* = a pregăti bagajele.
+sectiuni:
+- id: voyage
+  titlu: "Partir en voyage"
+  toc: A pleca în călătorie
+  md: |
+    Verbele de călătorie merg mereu cu același cuvânt, ca niște perechi:
+
+    :::cards
+    **faire un voyage** / **faire du tourisme** *Je fais un voyage en Italie.*
+    **partir en vacances / en voyage** *Nous partons en vacances.*
+    **visiter un beau pays** *Il visite un beau pays.*
+    **préparer les bagages** *Je prépare les bagages.*
+    **prendre des photos** *Elle prend des photos.*
+    **emporter un appareil photo** *J'emporte mon appareil photo.*
+    :::
+
+    Cuvinte despre sejur: **un séjour** (ședere), **une croisière** (croazieră), **une escale** (escală), **un circuit** (traseu), **une randonnée** (drumeție), **un guide** (ghid), **un plan** (hartă a orașului), **un dépliant** (pliant), **des renseignements** (informații), **des touristes**.
+
+    [[lab voyage]]
+
+    :::rezolvat Exemplu rezolvat: ce verb?
+    *Je ___ des photos.* (a face poze)
+    - În franceză pozele se „iau”: *prendre des photos*.
+    - La *je*: *je prends*.
+    - Răspuns: *Je **prends** des photos.*
+    :::
+
+    :::randul Rândul tău: ce verb?
+    Completează: *Nous ___ les bagages avant le départ.* (a pregăti, la *nous*)
+    raspuns: préparons
+    indiciu: *Préparer* → *nous préparons*.
+    rezolvare: *Nous **préparons** les bagages.*
+    :::
+
+    [[mini]]
+- id: loisirs
+  titlu: "Les lieux de loisirs"
+  toc: Locuri de agrement
+  md: |
+    Alegi locul după ce îți place:
+
+    | Îți place… | Mergi la… |
+    |---|---|
+    | acrobații, clovni | **un cirque** |
+    | animale | **un zoo** |
+    | patinajul | **une patinoire** |
+    | ciclismul | **un vélodrome** |
+    | filmele | **un cinéma** |
+    | plante și copaci | **un jardin botanique** |
+    | toboganele, vara | **un parc aquatique** |
+    | roller coaster | **un parc d'attractions** |
+    | stelele | **un observatoire** |
+    | excursii și bilete | **une agence de voyages** |
+
+    :::sortare Unde mergem?
+    nota: Cele trei cutii sunt Sport, Spectacol și Natură.
+    cutii: Sport | Spectacol | Natură și animale
+    - la patinoire | 1 | Patinaj
+    - le vélodrome | 1 | Ciclism
+    - le stade | 1 | Fotbal și atletism
+    - le cirque | 2 | Acrobați și clovni
+    - le cinéma | 2 | Filme
+    - le théâtre | 2 | Piese de teatru
+    - l'opéra | 2 | Balet și operă
+    - le zoo | 3 | Animale
+    - le jardin botanique | 3 | Plante și copaci
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Verbe de călătorie: **faire un voyage, partir en vacances, visiter, préparer les bagages, prendre des photos**."
+- "Sejur: **un séjour, une croisière, une escale, un circuit, une randonnée**."
+- "Informare: **un guide, un plan, un dépliant, des renseignements**."
+- "Agrement: **un zoo, une patinoire, un cirque, un vélodrome, un parc aquatique**."
+- "**Prendre des photos**, nu *faire*."
+greseli:
+- ["faire des photos", "*prendre des photos*"]
+- ["un plan = un plan (idee)", "*un plan* = harta orașului"]
+- ["partir à vacances", "*partir **en** vacances*"]
+glosar:
+- ["un séjour", "o ședere"]
+- ["une croisière", "o croazieră"]
+- ["une escale", "o escală"]
+- ["un guide", "un ghid"]
+- ["un dépliant", "un pliant"]
+- ["les bagages", "bagajele"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je découvre les mots : Voyage et tourisme”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["en-ville.html", "Lecția anterioară: Je découvre les mots : en ville"]
+- ["article-contracte.html", "Lecția următoare: L'article contracté"]
+intrebari:
+- {"id": "f8e-m1", "at": "voyage", "sec": "voyage", "t": "mcq", "q": "„Préparer les bagages” înseamnă:", "o": ["a pregăti bagajele", "a vinde bagaje", "a pierde bagajele", "a mânca"], "a": 0, "e": "Bagages."}
+- {"id": "f8e-m2", "at": "voyage", "sec": "voyage", "t": "mcq", "q": "Cum se spune „a face poze”?", "o": ["prendre des photos", "faire des photos", "mettre des photos", "dire des photos"], "a": 0, "e": "Prendre."}
+- {"id": "f8e-m3", "at": "loisirs", "sec": "loisirs", "t": "mcq", "q": "Unde mergi dacă îți plac animalele?", "o": ["au zoo", "au stade", "à la patinoire", "au cinéma"], "a": 0, "e": "Zoo."}
+- {"id": "f8e-m4", "at": "loisirs", "sec": "loisirs", "t": "tf", "q": "La patinoire patinezi.", "a": true, "e": "Patinoire."}
+- {"id": "f8e-1", "at": "final", "sec": "voyage", "t": "mcq", "q": "„Une croisière” este:", "o": ["o croazieră", "o drumeție", "o ședere", "o escală"], "a": 0, "e": "Croisière."}
+- {"id": "f8e-2", "at": "final", "sec": "voyage", "t": "mcq", "q": "„Un dépliant” este:", "o": ["un pliant cu informații", "un bilet", "o hartă", "un hotel"], "a": 0, "e": "Dépliant."}
+- {"id": "f8e-3", "at": "final", "sec": "voyage", "t": "match", "q": "Asociază.", "pairs": [["un guide", "un ghid"], ["un séjour", "o ședere"], ["une escale", "o escală"], ["une randonnée", "o drumeție"]], "e": "Cuvinte."}
+- {"id": "f8e-4", "at": "final", "sec": "voyage", "t": "tf", "q": "„Partir à vacances” e corect.", "a": false, "e": "Partir en vacances."}
+- {"id": "f8e-5", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Unde vezi acrobați și clovni?", "o": ["au cirque", "au zoo", "à l'opéra", "au stade"], "a": 0, "e": "Cirque."}
+- {"id": "f8e-6", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Unde mergi vara să te bucuri de apă și tobogane?", "o": ["dans un parc aquatique", "dans un observatoire", "dans un jardin botanique", "dans une agence de voyages"], "a": 0, "e": "Parc aquatique."}
+- {"id": "f8e-7", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Unde rezervi un sejur?", "o": ["dans une agence de voyages", "dans un zoo", "dans un vélodrome", "dans un cirque"], "a": 0, "e": "Agence."}
+- {"id": "f8e-8", "at": "final", "sec": "loisirs", "t": "tf", "q": "Un observatoire e un loc pentru a privi stelele.", "a": true, "e": "Observatoire."}

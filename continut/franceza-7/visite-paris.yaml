@@ -1,0 +1,97 @@
+slug: visite-paris
+titlu: "Je repère : Une sortie à Paris"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 1 din 12"
+intrebare: "Cum îți planifici o ieșire în Paris: metrou sau pe jos, și pe unde o iei?"
+intro: "Prima lecție a unității 8, rubrica *Je repère*: doi prieteni pregătesc o **ieșire în Paris**. Afli cum se spune **cum ajungi** (*prendre le métro, descendre à la station, aller à pied*) și cum **pui întrebări** ca să te organizezi."
+durata: cam 20 de minute
+descriere: "O ieșire în Paris în franceză, clasa a VII-a: prendre le métro, descendre à la station, aller à pied, le carrefour, tout droit, dialog și exerciții cu răspuns."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🚇</text><text x="290" y="150" font-size="90" text-anchor="middle">🗼</text><text x="110" y="300" font-size="90" text-anchor="middle">🗺️</text><text x="290" y="300" font-size="90" text-anchor="middle">🥂</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Luăm metroul”?"
+  variante: "a) On prend le métro. · b) On prends le métro. · c) On prend métro."
+  raspuns: |
+    **a) On prend le métro.** *On* (noi, în vorbirea de zi cu zi) cere forma *prend*, ca *il/elle*.
+sectiuni:
+- id: metro
+  titlu: "Prendre le métro"
+  toc: Cu metroul
+  md: |
+    Parisul are o rețea mare de **metrou** (*le métro*). Fiecare **linie** (*la ligne*) are un număr, iar **direcția** e capătul spre care merge trenul. Cuvintele de care ai nevoie:
+
+    :::cards
+    **prendre le métro** *Nous prenons le métro.* (a lua metroul)
+    **descendre à la station** *Je descends à la station Opéra.* (a coborî la stație)
+    **changer de ligne** *Il faut changer de ligne.* (a schimba linia)
+    **aller à pied** *Le musée est près, on y va à pied.* (a merge pe jos)
+    **le carrefour** *Au carrefour, on tourne à gauche.* (intersecția)
+    **la direction** *Prends la ligne 1, direction La Défense.* (direcția)
+    :::
+
+    [[lab metro]]
+
+    [[mini]]
+- id: dialogue
+  titlu: "Un dialogue"
+  toc: Dialogul
+  md: |
+    Un dialog scris de noi:
+
+    - *Lina : Alors, qu'est-ce qu'on visite demain ?*
+    - *Théo : D'abord l'Opéra. On y va à pied ou en métro ?*
+    - *Lina : À pied, c'est près. Ensuite, nous allons voir l'Arc de Triomphe.*
+    - *Théo : Comment est-ce qu'on y arrive ?*
+    - *Lina : De la place de la Concorde, nous prenons la ligne 1, direction La Défense, et nous descendons à la station Charles-de-Gaulle–Étoile.*
+    - *Théo : Super ! Et pour rentrer, on descend l'avenue des Champs-Élysées.*
+    - *Lina : Bonne idée ! À la fin, on prend un jus sur une terrasse.*
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Lina et Théo descendent à la station Charles-de-Gaulle–Étoile.*
+    - Caută în dialog stația: *nous descendons à la station Charles-de-Gaulle–Étoile*.
+    - Afirmația spune exact asta.
+    - Răspuns: **adevărat**.
+    :::
+
+    :::randul Rândul tău: ce linie?
+    Ce număr are linia de metrou pe care o iau cei doi prieteni ca să ajungă la Arcul de Triumf? Doar numărul.
+    raspuns: 1
+    indiciu: Caută „la ligne” în dialog.
+    rezolvare: Linia **1**: *nous prenons la ligne 1, direction La Défense*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Transport: **prendre le métro, aller à pied, prendre le bus**."
+- "La stație: **descendre à la station**, **changer de ligne**."
+- "Metroul: **la ligne** (numărul) și **la direction** (capătul)."
+- "**On prend** (nu *on prends*)."
+- "Plan: **D'abord… ensuite… à la fin…**"
+greseli:
+- ["on prends le métro", "*on **prend** le métro*"]
+- ["descendre sur la station", "*descendre **à** la station*"]
+- ["la direction = linia", "*direction* = capătul spre care merge trenul"]
+glosar:
+- ["le métro", "metroul"]
+- ["une station", "o stație"]
+- ["une ligne", "o linie"]
+- ["un carrefour", "o intersecție"]
+- ["à pied", "pe jos"]
+- ["changer", "a schimba"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je repère”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Ligne 1 du métro de Paris](https://fr.wikipedia.org/wiki/Ligne_1_du_métro_de_Paris) (Wikipedia): trece prin Concorde și Charles de Gaulle–Étoile."
+linkuri_subsol:
+- ["decrire-monuments.html", "Lecția următoare: Décrire des monuments"]
+intrebari:
+- {"id": "f8a-m1", "at": "metro", "sec": "metro", "t": "mcq", "q": "„Descendre à la station” înseamnă:", "o": ["a coborî la stație", "a urca în tren", "a schimba linia", "a merge pe jos"], "a": 0, "e": "Descendre."}
+- {"id": "f8a-m2", "at": "metro", "sec": "metro", "t": "mcq", "q": "„Le carrefour” este:", "o": ["intersecția", "stația", "podul", "parcul"], "a": 0, "e": "Carrefour."}
+- {"id": "f8a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Cei doi merg la Arcul de Triumf cu linia 1.", "a": true, "e": "Ligne 1."}
+- {"id": "f8a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce vor să bea la sfârșit?", "o": ["un suc", "o cafea", "un ceai", "apă"], "a": 0, "e": "Un jus."}
+- {"id": "f8a-1", "at": "final", "sec": "metro", "t": "mcq", "q": "Cum spui „Luăm metroul”?", "o": ["On prend le métro.", "On prends le métro.", "On prendre le métro.", "On pris le métro."], "a": 0, "e": "On prend."}
+- {"id": "f8a-2", "at": "final", "sec": "metro", "t": "mcq", "q": "„Aller à pied” înseamnă:", "o": ["a merge pe jos", "a merge cu mașina", "a merge cu metroul", "a merge cu avionul"], "a": 0, "e": "À pied."}
+- {"id": "f8a-3", "at": "final", "sec": "metro", "t": "match", "q": "Asociază.", "pairs": [["changer de ligne", "a schimba linia"], ["la direction", "direcția"], ["une station", "o stație"], ["aller à pied", "a merge pe jos"]], "e": "Cuvinte din metrou."}
+- {"id": "f8a-4", "at": "final", "sec": "metro", "t": "tf", "q": "„Direction La Défense” arată capătul liniei.", "a": true, "e": "Direcția."}
+- {"id": "f8a-5", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce vizitează cei doi „d'abord”?", "o": ["l'Opéra", "le Louvre", "la tour Eiffel", "Notre-Dame"], "a": 0, "e": "D'abord."}
+- {"id": "f8a-6", "at": "final", "sec": "dialogue", "t": "tf", "q": "Pentru Opéra, Lina propune metroul.", "a": false, "e": "À pied, c'est près."}
+- {"id": "f8a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Cum ajung la Arc de Triomphe?", "o": ["cu metroul, linia 1", "pe jos", "cu autobuzul", "cu barca"], "a": 0, "e": "Ligne 1."}
+- {"id": "f8a-8", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Pe unde se întorc?", "o": ["pe Champs-Élysées", "prin metrou", "cu taxiul", "pe Sena"], "a": 0, "e": "Champs-Élysées."}

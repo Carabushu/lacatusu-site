@@ -1,0 +1,116 @@
+slug: attractions-paris
+titlu: "Je m'informe : attractions touristiques de Paris"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 11 din 12"
+intrebare: "Louvre, Opéra Garnier sau Sacré-Cœur: care monument ți se potrivește?"
+intro: "Rubrica *Je m'informe*: **atracții turistice din Paris**. Citești fișe scurte despre **Luvru**, **Opéra Garnier** și **Sacré-Cœur** și le asociezi cu informațiile potrivite."
+durata: cam 20 de minute
+descriere: "Atracții turistice din Paris în franceză, clasa a VII-a: Louvre, Opéra Garnier, Sacré-Cœur, Musée d'Orsay, fișe și joc de asociere, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🏛️</text><text x="290" y="150" font-size="90" text-anchor="middle">🎭</text><text x="110" y="300" font-size="90" text-anchor="middle">⛪</text><text x="290" y="300" font-size="90" text-anchor="middle">🖼️</text></svg>
+ghiceste:
+  intrebare: "Ce era Luvrul înainte să fie muzeu?"
+  variante: "a) palatul regilor Franței · b) o gară · c) o școală"
+  raspuns: |
+    **a) palatul regilor Franței.** (Gara a fost Musée d'Orsay, un alt muzeu.)
+sectiuni:
+- id: fiches
+  titlu: "Trois lieux célèbres"
+  toc: Trei locuri celebre
+  md: |
+    **Le Louvre** (*le musée du Louvre*) a fost **palat regal**; azi e un muzeu cu **antichități și opere de artă** celebre, cel mai vizitat muzeu din lume. Intrarea principală e o **piramidă de sticlă**, proiectată de arhitectul **I. M. Pei** și terminată în **1989**, în curtea Napoléon.
+
+    **L'Opéra Garnier** (*le Palais Garnier*) a fost proiectat de **Charles Garnier** și deschis în **1875**. Aici se joacă **balet, operă și concerte**. Are o scară mare de marmură, iar tavanul sălii a fost pictat de **Marc Chagall** în **1964**.
+
+    **La basilique du Sacré-Cœur** se află pe dealul **Montmartre**, cartierul artiștilor. A fost terminată în **1914** și sfințită în **1919**. De la **dom** se vede un panoramă largă a Parisului.
+
+    **Le musée d'Orsay** e într-o **fostă gară** (*une ancienne gare*), unde acum vezi pictură, sculptură și fotografie.
+
+    :::sortare Care monument?
+    nota: Asociază fiecare informație cu monumentul potrivit.
+    cutii: Le Louvre | L'Opéra Garnier | Le Sacré-Cœur
+    - ancien palais royal | 1 | Înainte de a fi muzeu, a fost palat.
+    - pyramide de verre | 1 | Intrarea principală, de I. M. Pei.
+    - antiquités et collections d'art | 1 | Colecții celebre.
+    - le musée le plus visité du monde | 1 | Cel mai vizitat muzeu.
+    - ballets et concerts | 2 | Spectacole.
+    - plafond peint par Chagall | 2 | Tavan pictat în 1964.
+    - grand escalier de marbre | 2 | Scara mare.
+    - architecte Charles Garnier | 2 | Deschis în 1875.
+    - colline de Montmartre | 3 | Cartierul artiștilor.
+    - basilique avec un dôme | 3 | Construcție religioasă.
+    - vue panoramique sur Paris | 3 | De la dom.
+    - consacrée en 1919 | 3 | După 1914.
+    :::
+
+    [[lab fiches]]
+
+    :::rezolvat Exemplu rezolvat: care loc?
+    Unde poți asculta un balet într-o sală cu tavan pictat de Chagall?
+    - Balet + tavan Chagall = *Opéra Garnier*.
+    - Nu e Luvrul (muzeu) și nu e Sacré-Cœur (bazilică).
+    - Răspuns: **l'Opéra Garnier**.
+    :::
+
+    :::randul Rândul tău: cine a pictat?
+    Cine a pictat tavanul sălii de la Opéra Garnier? Un nume.
+    raspuns: Chagall / Marc Chagall
+    indiciu: Pictor născut în Belarus, celebru pentru culori.
+    rezolvare: **Marc Chagall** (1964).
+    :::
+
+    [[mini]]
+- id: video
+  titlu: "Pour aller plus loin"
+  toc: Mai departe
+  md: |
+    Alte întrebări de explorat (în videoclipul din manual sau pe site-urile oficiale):
+    - Câte **piramide** are Luvrul? (Răspuns verificat: **cinci**: piramida mare, trei piramide mici și o piramidă inversată.)
+    - De ce e turnul Eiffel puțin mai scund iarna? (Metalul se **contractă** la frig.)
+    - Cât a durat construcția Arcului de Triumf? (**Aproape 30 de ani**: 1806–1836.)
+    - Ce era *Musée d'Orsay* înainte? (**O gară.**)
+
+    :::test
+    La test scrii ce se cere din fișele manualului: Luvrul = fost palat, cel mai vizitat muzeu; Opéra = tavan Chagall; Sacré-Cœur = Montmartre, dom.
+    ---
+    Toate aceste monumente există și azi, deschise vizitatorilor. Programul și prețurile **se schimbă**, așa că pentru o vizită adevărată te uiți pe site-ul oficial al fiecăruia.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Le Louvre**: fost **palat regal**, **pyramide de verre** (1989), muzeu foarte vizitat."
+- "**L'Opéra Garnier**: **balet, operă**, **plafond de Chagall** (1964)."
+- "**Le Sacré-Cœur**: **Montmartre**, **dôme**, **vue panoramique**."
+- "**Le musée d'Orsay**: **ancienne gare**."
+- "Turnul Eiffel, Arcul de Triumf, Notre-Dame: lecțiile de mai înainte."
+greseli:
+- ["Opéra Garnier = muzeu de artă", "e teatru de operă și balet"]
+- ["Sacré-Cœur pe Sena", "e pe dealul Montmartre"]
+- ["Luvru = gară", "*gara* = Musée d'Orsay"]
+glosar:
+- ["un palais", "un palat"]
+- ["une pyramide", "o piramidă"]
+- ["une basilique", "o bazilică"]
+- ["un dôme", "un dom"]
+- ["une colline", "un deal"]
+- ["une ancienne gare", "o fostă gară"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je m'informe : Attractions touristiques de Paris”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Louvre Pyramid](https://en.wikipedia.org/wiki/Louvre_Pyramid) (Wikipedia): I. M. Pei, 1989, cinci piramide."
+- "[Palais Garnier](https://en.wikipedia.org/wiki/Palais_Garnier) (Wikipedia): 1875, Chagall 1964."
+- "[Sacré-Cœur](https://en.wikipedia.org/wiki/Sacré-Cœur,_Paris) (Wikipedia): terminat 1914, sfințit 1919."
+linkuri_subsol:
+- ["lire-eiffel.html", "Lecția anterioară: Je lis et je comprends : la tour Eiffel"]
+- ["projet-carnet.html", "Lecția următoare: Projet de classe : un carnet de voyage"]
+intrebari:
+- {"id": "f8k-m1", "at": "fiches", "sec": "fiches", "t": "mcq", "q": "Cine a pictat tavanul Operei Garnier?", "o": ["Marc Chagall", "Claude Monet", "Pablo Picasso", "Vincent van Gogh"], "a": 0, "e": "Chagall."}
+- {"id": "f8k-m2", "at": "fiches", "sec": "fiches", "t": "mcq", "q": "Sacré-Cœur se află pe dealul:", "o": ["Montmartre", "Louvre", "Orsay", "Eiffel"], "a": 0, "e": "Montmartre."}
+- {"id": "f8k-m3", "at": "video", "sec": "video", "t": "mcq", "q": "Câte piramide are Luvrul?", "o": ["cinci", "una", "două", "zece"], "a": 0, "e": "Cinci."}
+- {"id": "f8k-m4", "at": "video", "sec": "video", "t": "tf", "q": "Musée d'Orsay a fost o gară.", "a": true, "e": "Ancienne gare."}
+- {"id": "f8k-1", "at": "final", "sec": "fiches", "t": "mcq", "q": "Intrarea principală a Luvrului e:", "o": ["o piramidă de sticlă", "un arc", "un turn", "o scară"], "a": 0, "e": "Pyramide."}
+- {"id": "f8k-2", "at": "final", "sec": "fiches", "t": "tf", "q": "Luvrul a fost palat regal.", "a": true, "e": "Palais."}
+- {"id": "f8k-3", "at": "final", "sec": "fiches", "t": "mcq", "q": "Ce se joacă la Opéra Garnier?", "o": ["balet și operă", "meciuri", "filme", "circ"], "a": 0, "e": "Ballets."}
+- {"id": "f8k-4", "at": "final", "sec": "fiches", "t": "match", "q": "Asociază.", "pairs": [["Le Louvre", "piramidă de sticlă"], ["Opéra Garnier", "plafon de Chagall"], ["Sacré-Cœur", "Montmartre"], ["Musée d'Orsay", "fostă gară"]], "e": "Monumente."}
+- {"id": "f8k-5", "at": "final", "sec": "fiches", "t": "mcq", "q": "Arhitectul piramidei:", "o": ["I. M. Pei", "Charles Garnier", "Gustave Eiffel", "Chalgrin"], "a": 0, "e": "Pei."}
+- {"id": "f8k-6", "at": "final", "sec": "fiches", "t": "mcq", "q": "Sacré-Cœur a fost sfințit în:", "o": ["1919", "1875", "1989", "1889"], "a": 0, "e": "1919."}
+- {"id": "f8k-7", "at": "final", "sec": "video", "t": "tf", "q": "Arcul de Triumf s-a construit în aproape 30 de ani.", "a": true, "e": "1806–1836."}
+- {"id": "f8k-8", "at": "final", "sec": "video", "t": "mcq", "q": "De ce e turnul Eiffel mai scund iarna?", "o": ["metalul se contractă la frig", "e acoperit de zăpadă", "e demontat", "e mai mult vopsit"], "a": 0, "e": "Contractare."}

@@ -1,0 +1,114 @@
+slug: article-contracte
+titlu: "L'article contracté"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 6 din 12"
+intrebare: "De ce nu spunem „à le musée”, ci „au musée”?"
+intro: "Rubrica *Je m'entraîne en grammaire*: **articolul contractat**. Când **à** sau **de** se întâlnește cu **le** sau **les**, cele două cuvinte se lipesc: *à + le = au*, *à + les = aux*, *de + le = du*, *de + les = des*."
+durata: cam 20 de minute
+descriere: "Articolul contractat în franceză, clasa a VII-a: au, aux, du, des, à la, à l', de la, de l', regula, tabel și exerciții cu răspuns."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🔗</text><text x="290" y="150" font-size="90" text-anchor="middle">🏫</text><text x="110" y="300" font-size="90" text-anchor="middle">🏊</text><text x="290" y="300" font-size="90" text-anchor="middle">🎠</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Merg la muzeu”?"
+  variante: "a) Je vais au musée. · b) Je vais à le musée. · c) Je vais du musée."
+  raspuns: |
+    **a) Je vais au musée.** *à + le = au*.
+sectiuni:
+- id: tableau
+  titlu: "Le tableau"
+  toc: Tabelul
+  md: |
+    | | **Il va…** (à +) | **Il vient…** (de +) |
+    |---|---|---|
+    | masculin singular | **au** musée (à + le) | **du** musée (de + le) |
+    | masculin cu vocală | **à l'**hôpital | **de l'**hôpital |
+    | feminin singular | **à la** piscine | **de la** piscine |
+    | feminin cu vocală | **à l'**école | **de l'**école |
+    | plural | **aux** toilettes (à + les) | **des** toilettes (de + les) |
+
+    **Regula:** se contractă doar **le** și **les**. Cu **la** și **l'** nu se întâmplă nimic.
+
+    :::cards
+    **à + le = au** *Il va au cinéma.*
+    **à + les = aux** *Elle parle aux voisins.*
+    **de + le = du** *Il vient du marché.*
+    **de + les = des** *Les photos des enfants.*
+    :::
+
+    [[lab contracte]]
+
+    :::sortare Care formă?
+    nota: Alege forma potrivită pentru „à + articol”.
+    cutii: au | aux | à la | à l'
+    - le stade | 1 | à + le = au
+    - le musée | 1 | à + le = au
+    - le cinéma | 1 | à + le = au
+    - les toilettes | 2 | à + les = aux
+    - les urgences | 2 | à + les = aux
+    - la piscine | 3 | à + la = à la
+    - la gare | 3 | à + la = à la
+    - la bibliothèque | 3 | à + la = à la
+    - l'hôtel | 4 | à + l' = à l'
+    - l'école | 4 | à + l' = à l'
+    - l'aéroport | 4 | à + l' = à l'
+    :::
+
+    [[mini]]
+- id: exercices
+  titlu: "Je m'entraîne"
+  toc: Exersăm
+  md: |
+    - *Il va **au** collège. Elle va **à la** plage. Ils vont **aux** urgences. Je vais **à l'**aéroport.*
+    - *Elle vient **du** marché. Nous venons **de la** bibliothèque. Tu viens **de l'**école. Les photos **des** enfants.*
+
+    Cu **jouer** se spune: *jouer **au** football* (sport, cu **à**), dar *jouer **du** piano* (instrument, cu **de**).
+
+    :::rezolvat Exemplu rezolvat: au sau du?
+    *Il cherche l'adresse ___ musée.*
+    - Adresa „muzeului”: legătură cu **de** (a cui adresă?).
+    - *de + le = du*.
+    - Răspuns: *Il cherche l'adresse **du** musée.*
+    :::
+
+    :::randul Rândul tău: ce articol?
+    Completează: *Elle vient ___ marché.*
+    raspuns: du
+    indiciu: *de + le* se contractă.
+    rezolvare: *Elle vient **du** marché.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**à + le = au**; **à + les = aux**."
+- "**de + le = du**; **de + les = des**."
+- "Cu **la** și **l'**: **à la**, **à l'**, **de la**, **de l'** (fără contracție)."
+- "**jouer au** (sport) / **jouer du** (instrument)."
+- "Il **va au** musée, il **vient du** musée."
+greseli:
+- ["à le musée", "*au musée*"]
+- ["de le marché", "*du marché*"]
+- ["à la aéroport", "*à l'aéroport*"]
+glosar:
+- ["un article contracté", "un articol contractat"]
+- ["au", "la (m.)"]
+- ["aux", "la (pl.)"]
+- ["du", "de la (m.)"]
+- ["des", "de (pl.)"]
+- ["jouer au / du", "a juca (sport / instrument)"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je m'entraîne en grammaire : L'article contracté”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["voyage-tourisme.html", "Lecția anterioară: Je découvre les mots : voyage et tourisme"]
+- ["pronom-neutre.html", "Lecția următoare: Le pronom démonstratif neutre"]
+intrebari:
+- {"id": "f8f-m1", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "à + le =", "o": ["au", "à le", "du", "aux"], "a": 0, "e": "Au."}
+- {"id": "f8f-m2", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "de + les =", "o": ["des", "du", "de la", "aux"], "a": 0, "e": "Des."}
+- {"id": "f8f-m3", "at": "exercices", "sec": "exercices", "t": "mcq", "q": "„Il vient ___ marché.”", "o": ["du", "de le", "au", "des"], "a": 0, "e": "Du."}
+- {"id": "f8f-m4", "at": "exercices", "sec": "exercices", "t": "tf", "q": "„À la bibliothèque” este corect.", "a": true, "e": "La nu se contractă."}
+- {"id": "f8f-1", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Je vais ___ restaurant.”", "o": ["au", "à le", "du", "des"], "a": 0, "e": "Au."}
+- {"id": "f8f-2", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Il va ___ urgences.”", "o": ["aux", "au", "à la", "du"], "a": 0, "e": "Aux."}
+- {"id": "f8f-3", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Elle va ___ piscine.”", "o": ["à la", "au", "aux", "du"], "a": 0, "e": "À la."}
+- {"id": "f8f-4", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Nous allons ___ école.”", "o": ["à l'", "au", "aux", "de l'"], "a": 0, "e": "À l'."}
+- {"id": "f8f-5", "at": "final", "sec": "tableau", "t": "match", "q": "Asociază.", "pairs": [["à + le", "au"], ["à + les", "aux"], ["de + le", "du"], ["de + les", "des"]], "e": "Contracții."}
+- {"id": "f8f-6", "at": "final", "sec": "exercices", "t": "tf", "q": "„De le marché” e forma corectă.", "a": false, "e": "Du marché."}
+- {"id": "f8f-7", "at": "final", "sec": "exercices", "t": "mcq", "q": "Cum spui „a cânta la pian”?", "o": ["jouer du piano", "jouer au piano", "jouer le piano", "jouer de piano"], "a": 0, "e": "Instrument: de."}
+- {"id": "f8f-8", "at": "final", "sec": "exercices", "t": "mcq", "q": "Cum spui „a juca fotbal”?", "o": ["jouer au football", "jouer du football", "jouer de football", "jouer le football"], "a": 0, "e": "Sport: à."}
