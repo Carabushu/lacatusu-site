@@ -102,7 +102,7 @@ surse:
 - "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 6 (Text auxiliar, Discutarea textului, Biblioteci deschise)."
 - "Ioana Pârvulescu, *Inocenții* (roman): fragment rezumat de noi; nu e reprodus."
 linkuri_subsol:
-- [semnificatiile-textului.html, "Lecția anterioară: Semnificațiile textului"]
+- [semnificatiile-nuvelei.html, "Lecția anterioară: Semnificațiile textului"]
 - [limba-tarilor-vecine.html, "Lecția următoare: Despre limba și cultura țărilor vecine"]
 intrebari:
 - {id: "ro2f-m1", at: textul, sec: textul, t: mcq, q: "Cine povestește în fragmentul din Inocenții?", o: ["Ana, una dintre nepoate", "mama‑mare", "vecina cea rea", "un narator care nu apare"], a: 0, e: "Ana povestește la persoana I."}

@@ -70434,10 +70434,10 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
- "semnificatiile-textului": {
+ "semnificatiile-nuvelei": {
   "title": "Semnificațiile textului",
   "subject": "Limba și literatura română",
-  "url": "romana-7/semnificatiile-textului.html",
+  "url": "romana-7/semnificatiile-nuvelei.html",
   "q": [
    {
     "id": "ro2e-m1",

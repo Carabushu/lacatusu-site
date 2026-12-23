@@ -113,7 +113,7 @@ surse:
 - "[Astrology and science, Wikipedia](https://en.wikipedia.org/wiki/Astrology_and_science): lipsa dovezilor științifice pentru astrologie. [Psychology Today: astrologia și personalitatea](https://www.psychologytoday.com/ie/blog/unique-like-everybody-else/202206/the-final-word-on-astrology-and-personality)."
 linkuri_subsol:
 - [personajul.html, "Lecția anterioară: Personajul. Mijloacele de caracterizare"]
-- [semnificatiile-textului.html, "Lecția următoare: Semnificațiile textului"]
+- [semnificatiile-nuvelei.html, "Lecția următoare: Semnificațiile textului"]
 intrebari:
 - {id: "ro2d-m1", at: conflict, sec: conflict, t: mcq, q: "Conflictul dintre părintele Trandafir și sătenii din Sărăceni este:", o: ["exterior", "interior", "inexistent", "simbolic"], a: 0, e: "Se ciocnesc preotul și un grup de oameni."}
 - {id: "ro2d-m2", at: conflict, sec: conflict, t: tf, q: "Disperarea preotului din biserică ilustrează un conflict interior.", a: true, e: "Zbuciumul e în sufletul lui."}

@@ -14,7 +14,7 @@ intrebari:
 - {id: rro2-a08, t: mcq, lectie: personajul, sec: repetitia, q: "Reluarea replicii „Popa e omul dracului!” este:", o: ["repetiție", "comparație", "epitet", "enumerație"], a: 0, e: "Figură de stil prin reluare."}
 - {id: rro2-a09, t: mcq, lectie: conflictul, sec: conflict, q: "Un zbucium în sufletul personajului este un conflict:", o: ["interior", "exterior", "social", "istoric"], a: 0, e: "Se petrece în el."}
 - {id: rro2-a10, t: mcq, lectie: conflictul, sec: simplu-complex, q: "Personajul complex este:", o: ["cel care evoluează și surprinde", "cel care nu se schimbă", "cel secundar", "cel fără nume"], a: 0, e: "Personajul simplu rămâne egal cu sine."}
-- {id: rro2-a11, t: mcq, lectie: semnificatiile-textului, sec: replici, q: "Ce arată replica „omul lui Dumnezeu” la finalul nuvelei?", o: ["respectul sătenilor", "furia sătenilor", "teama sătenilor", "nepăsarea sătenilor"], a: 0, e: "Părerea lor s-a schimbat."}
+- {id: rro2-a11, t: mcq, lectie: semnificatiile-nuvelei, sec: replici, q: "Ce arată replica „omul lui Dumnezeu” la finalul nuvelei?", o: ["respectul sătenilor", "furia sătenilor", "teama sătenilor", "nepăsarea sătenilor"], a: 0, e: "Părerea lor s-a schimbat."}
 - {id: rro2-a12, t: mcq, lectie: societatea-sil, sec: textul, q: "Cine povestește în fragmentul din „Inocenții”?", o: ["Ana, una dintre nepoate", "mama‑mare", "vecina", "un narator din afară"], a: 0, e: "Narator‑personaj, la persoana I."}
 - {id: rro2-a13, t: mcq, lectie: limba-tarilor-vecine, sec: vecinii, q: "Cuvântul „pernă” vine din limba:", o: ["sârbă", "bulgară", "ucraineană", "maghiară"], a: 0, e: "Din sb. perina."}
 - {id: rro2-a14, t: mcq, lectie: limba-tarilor-vecine, sec: aisberg, q: "Ce ține de cultura de adâncime?", o: ["valorile", "mâncarea", "drapelul", "sărbătorile"], a: 0, e: "Valorile se descoperă greu."}
@@ -37,7 +37,7 @@ intrebari:
 - {id: rro2-b06, t: tf, lectie: personajul, sec: repetitia, q: "Repetiția este o figură de stil.", a: true, e: "Reia cuvinte sau enunțuri."}
 - {id: rro2-b07, t: tf, lectie: conflictul, sec: conflict, q: "Disperarea preotului din biserică este un conflict exterior.", a: false, e: "Corect: este un conflict interior."}
 - {id: rro2-b08, t: tf, lectie: conflictul, sec: lentile, q: "Zodiile au bază științifică în descrierea personalității.", a: false, e: "Corect: nu există dovezi științifice."}
-- {id: rro2-b09, t: tf, lectie: semnificatiile-textului, sec: final, q: "Părintele citește parabola fiului risipitor în prima lui predică.", a: true, e: "Evanghelia fiului risipitor."}
+- {id: rro2-b09, t: tf, lectie: semnificatiile-nuvelei, sec: final, q: "Părintele citește parabola fiului risipitor în prima lui predică.", a: true, e: "Evanghelia fiului risipitor."}
 - {id: rro2-b10, t: tf, lectie: societatea-sil, sec: sil, q: "SIL înseamnă Societatea Inventatorilor Liberi.", a: false, e: "Corect: Societatea (de) Îndreptat Lumea."}
 - {id: rro2-b11, t: tf, lectie: limba-tarilor-vecine, sec: vecinii, q: "România se învecinează cu cinci țări.", a: true, e: "Ucraina, Moldova, Bulgaria, Serbia, Ungaria."}
 - {id: rro2-b12, t: tf, lectie: fapte-opinii, sec: fapte, q: "Opiniile pot fi dovedite ca faptele.", a: false, e: "Corect: opiniile sunt păreri personale."}
