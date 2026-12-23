@@ -479,6 +479,9 @@ def main():
             L = yaml.safe_load(f.read_text())
             assert L['slug'] == f.stem, f'{f}: slug diferit de numele fișierului'
             for q in L.get('intrebari', []):
+                assert q.get('t') in ('mcq', 'tf', 'num', 'match', 'fill'), f'{q["id"]}: tip de întrebare necunoscut {q.get("t")}: quiz.js nu l-ar desena și elevul ar rămâne blocat'
+                if q['t'] == 'fill':
+                    assert q['q'].count('___') == len(q['a']) >= 1 and all(a in q['o'] for a in q['a']), f'{q["id"]}: completare invalidă (număr de ___, răspunsuri sau variante)'
                 assert q['id'] not in ids, f'id de întrebare duplicat: {q["id"]}'
                 ids.add(q['id'])
                 assert q.get('at') == 'final' or q['at'] in {s['id'] for s in L['sectiuni']}, f'{q["id"]}: secțiune necunoscută {q["at"]}'
