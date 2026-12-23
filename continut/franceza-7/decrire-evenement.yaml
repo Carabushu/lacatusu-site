@@ -1,0 +1,96 @@
+slug: decrire-evenement
+titlu: "Décrire un événement"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 2 din 10"
+intrebare: "Cum descrii o sărbătoare în franceză: ce, când, unde, cine, de ce și cum?"
+intro: "Rubrica *Je pratique*: **descrii un eveniment** cu cele șase întrebări (*Quoi ? Quand ? Où ? Qui ? Pourquoi ? Comment ?*) și îl povestești în ordine: *d'abord, ensuite, enfin*."
+durata: cam 20 de minute
+descriere: "Descrie un eveniment în franceză, clasa a VII-a: décrire un événement, quoi, quand, où, qui, pourquoi, comment, Fête des Mères, anniversaire, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎉</text><text x="290" y="150" font-size="90" text-anchor="middle">📍</text><text x="110" y="300" font-size="90" text-anchor="middle">👥</text><text x="290" y="300" font-size="90" text-anchor="middle">🎂</text></svg>
+ghiceste:
+  intrebare: "Care întrebare cere data evenimentului?"
+  variante: "a) Quand ? · b) Où ? · c) Qui ?"
+  raspuns: |
+    **a) Quand ?** *Où ?* cere locul, *Qui ?* participanții, *Pourquoi ?* motivul, *Comment ?* modul.
+sectiuni:
+- id: questions
+  titlu: "Les six questions"
+  toc: Cele șase întrebări
+  md: |
+    | Întrebare | Ce afli | Exemplu (Fête des Mères) |
+    |---|---|---|
+    | **Quoi ?** | ce eveniment | *une fête annuelle populară* |
+    | **Quand ?** | data | *în Franța, ultima duminică din mai* |
+    | **Où ?** | locul | *acasă sau la școală* |
+    | **Qui ?** | participanții | *copiii și adulții* |
+    | **Pourquoi ?** | motivul | *pentru a le mulțumi mamelor* |
+    | **Comment ?** | cum se desfășoară | *copiii oferă obiecte făcute de ei* |
+
+    *(Sărbătoarea Mamei se ține în Franța, de obicei, ultima duminică din mai, dar în unii ani e mutată, ca să nu cadă în aceeași zi cu Rusaliile; data nu e aceeași în toate țările.)*
+
+    [[lab questions]]
+
+    [[mini]]
+- id: anniversaire
+  titlu: "Mon anniversaire"
+  toc: Aniversarea
+  md: |
+    :::ordine Pregătirea unei aniversări
+    intrebare: Pune în ordine ce faci.
+    - D'abord, je fais la liste des invités. || Lista invitaților.
+    - Ensuite, j'envoie les invitations. || Invitațiile.
+    - Le jour de la fête, je décore la maison. || Decorarea.
+    - Mes invités arrivent vers 17 heures. || Sosirea.
+    - Enfin, on souffle les bougies et on mange le gâteau. || Final.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce întrebare?
+    Răspunsul: *La réunion est prévue à 10 heures.* La ce întrebare răspunde?
+    - Se vorbește despre **oră**.
+    - Ora = *Quand ?*.
+    - Răspuns: **Quand ?**
+    :::
+
+    :::randul Rândul tău: întrebarea
+    Răspunsul: *La fête a lieu dans la salle des fêtes.* La ce întrebare răspunde? (un cuvânt + „?”, scris fără semn: ex. *Quand*)
+    raspuns: Où / où
+    indiciu: Locul.
+    rezolvare: **Où ?**
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Cele șase întrebări: **Quoi ? Quand ? Où ? Qui ? Pourquoi ? Comment ?**"
+- "**Quand** = data; **Où** = locul; **Qui** = participanții."
+- "Povestea: **d'abord, ensuite, enfin**."
+- "**Fête des Mères**: ultima duminică din mai (în Franța, de regulă)."
+- "Descrierea unui eveniment: **programul, atmosfera**."
+greseli:
+- ["Où = când", "*Où* = unde; *Quand* = când"]
+- ["Qui = ce", "*Qui* = cine; *Quoi* = ce"]
+- ["d'abord la final", "*d'abord* = la început"]
+glosar:
+- ["un événement", "un eveniment"]
+- ["une fête", "o sărbătoare"]
+- ["le programme", "programul"]
+- ["l'atmosphère", "atmosfera"]
+- ["la salle des fêtes", "sala de festivități"]
+- ["un invité", "un invitat"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je pratique : Décrire un événement / une activité”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["vitrine-fetes.html", "Lecția anterioară: Je repère : Dans la vitrine"]
+- ["fetes-famille.html", "Lecția următoare: Les fêtes de famille"]
+intrebari:
+- {"id": "f3b-m1", "at": "questions", "sec": "questions", "t": "mcq", "q": "„Quand ?” cere:", "o": ["data", "locul", "persoana", "motivul"], "a": 0, "e": "Data."}
+- {"id": "f3b-m2", "at": "questions", "sec": "questions", "t": "mcq", "q": "„Où ?” cere:", "o": ["locul", "data", "persoana", "motivul"], "a": 0, "e": "Locul."}
+- {"id": "f3b-m3", "at": "anniversaire", "sec": "anniversaire", "t": "mcq", "q": "Prima acțiune la o aniversare:", "o": ["lista invitaților", "sufli lumânările", "decorezi", "mănânci tort"], "a": 0, "e": "Liste."}
+- {"id": "f3b-m4", "at": "anniversaire", "sec": "anniversaire", "t": "tf", "q": "„Enfin” se folosește la început.", "a": false, "e": "La sfârșit."}
+- {"id": "f3b-1", "at": "final", "sec": "questions", "t": "mcq", "q": "„Pourquoi ?” cere:", "o": ["motivul", "locul", "data", "numărul"], "a": 0, "e": "Motivul."}
+- {"id": "f3b-2", "at": "final", "sec": "questions", "t": "mcq", "q": "„Qui ?” cere:", "o": ["cine participă", "unde", "când", "cum"], "a": 0, "e": "Qui."}
+- {"id": "f3b-3", "at": "final", "sec": "questions", "t": "mcq", "q": "„Comment ?” cere:", "o": ["modul", "data", "locul", "prețul"], "a": 0, "e": "Comment."}
+- {"id": "f3b-4", "at": "final", "sec": "questions", "t": "match", "q": "Asociază.", "pairs": [["Quand ?", "data"], ["Où ?", "locul"], ["Qui ?", "participanții"], ["Pourquoi ?", "motivul"]], "e": "Întrebări."}
+- {"id": "f3b-5", "at": "final", "sec": "questions", "t": "tf", "q": "Data Sărbătorii Mamei diferă de la țară la țară.", "a": true, "e": "Nu e aceeași."}
+- {"id": "f3b-6", "at": "final", "sec": "anniversaire", "t": "mcq", "q": "„Une salle des fêtes” este:", "o": ["o sală de festivități", "o bucătărie", "o clasă", "o curte"], "a": 0, "e": "Salle."}
+- {"id": "f3b-7", "at": "final", "sec": "anniversaire", "t": "mcq", "q": "Ce faci „le jour de la fête”?", "o": ["decorezi casa", "trimiți invitațiile", "faci lista", "nimic"], "a": 0, "e": "Décorer."}
+- {"id": "f3b-8", "at": "final", "sec": "anniversaire", "t": "tf", "q": "„Un invité” e un oaspete.", "a": true, "e": "Invité."}

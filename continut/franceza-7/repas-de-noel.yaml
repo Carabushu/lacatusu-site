@@ -1,0 +1,93 @@
+slug: repas-de-noel
+titlu: "Je m'informe : Le repas de Noël"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 9 din 10"
+intrebare: "De ce tortul de Crăciun din Franța e în formă de buștean?"
+intro: "Rubrica *Je m'informe*: **le repas de Noël**: povestea **bûche de Noël**, cum se face un tort rulat și ce prăjituri de Crăciun se mănâncă în alte țări."
+durata: cam 20 de minute
+descriere: "Masa de Crăciun în Franța, clasa a VII-a: la bûche de Noël, tradiția bușteanului, rețetă în pași, panettone, melomakarona, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🪵</text><text x="290" y="150" font-size="90" text-anchor="middle">🍫</text><text x="110" y="300" font-size="90" text-anchor="middle">🎄</text><text x="290" y="300" font-size="90" text-anchor="middle">🍰</text></svg>
+ghiceste:
+  intrebare: "Ce înseamnă „une bûche” în limbajul de zi cu zi?"
+  variante: "a) un buștean, un lemn pentru foc · b) un tort · c) o masă"
+  raspuns: |
+    **a) un buștean, un lemn pentru foc.** Tortul poartă numele tradiției de a arde un buștean mare în șemineu în noaptea de Crăciun.
+sectiuni:
+- id: buche
+  titlu: "La bûche de Noël"
+  toc: Bûche de Noël
+  md: |
+    Tradiția spune că, în noaptea de Crăciun, se ardea în șemineu **un buștean mare** (*une bûche*). Mai târziu, desertul în formă de buștean i-a luat locul: **un tort rulat**, umplut cu cremă și acoperit cu ciocolată, cu urme făcute cu furculița ca să semene cu scoarța.
+
+    **Ingrediente (idee de bază):** *des œufs, du sucre, de la farine, du chocolat, du beurre*.
+
+    :::ordine Cum se face un tort rulat
+    intrebare: Pune etapele în ordine.
+    - Séparer les blancs des jaunes d'œufs || Prima etapă: oușele se separă.
+    - Préparer le biscuit et le cuire au four || Aluatul se coace.
+    - Rouler le biscuit chaud et le laisser refroidir || Se rulează și se răcește.
+    - Faire fondre le chocolat avec le beurre || Crema de ciocolată.
+    - Dérouler, garnir, rouler de nouveau || Se umple.
+    - Décorer avec une fourchette comme l'écorce || Aspectul de buștean.
+    :::
+
+    [[lab buche]]
+
+    [[mini]]
+- id: monde
+  titlu: "Dans le monde"
+  toc: În lume
+  md: |
+    Și alte țări au prăjituri de sărbători: **panettone** (Italia), **Christmas cake** (Regatul Unit), **melomakarona** (Grecia).
+
+    :::rezolvat Exemplu rezolvat: unde se mănâncă?
+    Panettone e un tort de Crăciun din ce țară?
+    - *Panettone* e un cuvânt italian.
+    - E o brioșă înaltă, tradițională în Italia.
+    - Răspuns: **Italia**.
+    :::
+
+    :::randul Rândul tău: țara
+    Melomakarona sunt prăjituri de Crăciun din ce țară? (în română)
+    raspuns: Grecia
+    indiciu: E țara cu Atena.
+    rezolvare: **Grecia**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Une bûche** = buștean; **la bûche de Noël** = tortul rulat."
+- "Tradiția: **un buștean ars în șemineu** în noaptea de Crăciun."
+- "Etape: **separi, coci, rulezi, umpli, decorezi**."
+- "**Panettone** = Italia; **melomakarona** = Grecia; **Christmas cake** = Regatul Unit."
+- "Ingrediente: **œufs, sucre, farine, chocolat, beurre**."
+greseli:
+- ["bûche = pâine", "*une bûche* = buștean"]
+- ["le bûche", "*la* bûche"]
+- ["panettone = Grecia", "*panettone* = **Italia**"]
+glosar:
+- ["une bûche", "un buștean"]
+- ["une cheminée", "un șemineu"]
+- ["un biscuit (pâtisserie)", "un blat de tort"]
+- ["rouler", "a rula"]
+- ["fondre", "a topi"]
+- ["un four", "un cuptor"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je m'informe : Le repas de Noël”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Bûche de Noël](https://fr.wikipedia.org/wiki/B%C3%BBche_de_No%C3%ABl) (Wikipedia): originea tradiției bușteanului și a tortului."
+linkuri_subsol:
+- ["lire-fetes.html", "Lecția anterioară: Je lis et je comprends : des fêtes"]
+- ["projet-livret.html", "Lecția următoare: Projet de classe : un livret de cuisine"]
+intrebari:
+- {"id": "f3i-m1", "at": "buche", "sec": "buche", "t": "mcq", "q": "O „bûche” este, la origine:", "o": ["un buștean", "un tort", "un brad", "o sanie"], "a": 0, "e": "Buștean."}
+- {"id": "f3i-m2", "at": "buche", "sec": "buche", "t": "mcq", "q": "Tortul are formă de:", "o": ["buștean", "stea", "brad", "cerc"], "a": 0, "e": "Buștean."}
+- {"id": "f3i-m3", "at": "monde", "sec": "monde", "t": "mcq", "q": "Panettone e din:", "o": ["Italia", "Grecia", "Franța", "Spania"], "a": 0, "e": "Italia."}
+- {"id": "f3i-m4", "at": "monde", "sec": "monde", "t": "tf", "q": "Melomakarona sunt din Grecia.", "a": true, "e": "Grecia."}
+- {"id": "f3i-1", "at": "final", "sec": "buche", "t": "mcq", "q": "„Un four” este:", "o": ["un cuptor", "un șemineu", "o lingură", "un pahar"], "a": 0, "e": "Four."}
+- {"id": "f3i-2", "at": "final", "sec": "buche", "t": "mcq", "q": "„Rouler” înseamnă:", "o": ["a rula", "a ridica", "a tăia", "a mânca"], "a": 0, "e": "Rouler."}
+- {"id": "f3i-3", "at": "final", "sec": "buche", "t": "mcq", "q": "Cu ce se imită scoarța?", "o": ["cu o furculiță", "cu un cuțit", "cu o lingură", "cu mâna"], "a": 0, "e": "Fourchette."}
+- {"id": "f3i-4", "at": "final", "sec": "monde", "t": "match", "q": "Asociază.", "pairs": [["panettone", "Italia"], ["melomakarona", "Grecia"], ["Christmas cake", "Regatul Unit"], ["bûche de Noël", "Franța"]], "e": "Prăjituri."}
+- {"id": "f3i-5", "at": "final", "sec": "buche", "t": "tf", "q": "Tortul bûche e făcut doar din legume.", "a": false, "e": "Ouă, zahăr, ciocolată."}
+- {"id": "f3i-6", "at": "final", "sec": "buche", "t": "mcq", "q": "Prima etapă a rețetei:", "o": ["separi albușurile de gălbenușuri", "decorezi", "rulezi", "servești"], "a": 0, "e": "Séparer."}
+- {"id": "f3i-7", "at": "final", "sec": "buche", "t": "tf", "q": "Tradiția bușteanului vine dintr-o obișnuință din noaptea de Crăciun.", "a": true, "e": "Șemineu."}
+- {"id": "f3i-8", "at": "final", "sec": "monde", "t": "mcq", "q": "„Une cheminée” este:", "o": ["un șemineu", "o fereastră", "o ușă", "o scară"], "a": 0, "e": "Cheminée."}

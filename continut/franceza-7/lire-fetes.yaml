@@ -1,0 +1,90 @@
+slug: lire-fetes
+titlu: "Je lis et je comprends : des fêtes"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 8 din 10"
+intrebare: "Ce faci când ziua ta cade chiar înainte de Crăciun și părinții vor să „combine” sărbătorile?"
+intro: "Rubrica *Je lis et je comprends*: două texte despre **sărbători**: un copil cu ziua de naștere în preajma Crăciunului și **piața de Crăciun din Strasbourg**. Textele sunt scrise de noi, pe aceeași temă. Citești și răspunzi *vrai, faux* sau **on ne sait pas**."
+durata: cam 20 de minute
+descriere: "Texte despre sărbători în franceză, clasa a VII-a: anniversaire avant Noël, marché de Noël de Strasbourg, vrai faux on ne sait pas, strategii de citire, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎂</text><text x="290" y="150" font-size="90" text-anchor="middle">🎄</text><text x="110" y="300" font-size="90" text-anchor="middle">🏘️</text><text x="290" y="300" font-size="90" text-anchor="middle">🍪</text></svg>
+ghiceste:
+  intrebare: "Ce înseamnă „on ne sait pas” la o întrebare de citit?"
+  variante: "a) textul nu spune nimic despre asta · b) e fals · c) e adevărat"
+  raspuns: |
+    **a) textul nu spune nimic despre asta.** Nu răspunzi „adevărat” sau „fals” după ce știi tu, ci după ce scrie în text.
+sectiuni:
+- id: texte-a
+  titlu: "Texte A : un anniversaire"
+  toc: Aniversarea
+  md: |
+    *Tim fête aujourd'hui ses douze ans. Son anniversaire est le 22 décembre, trois jours avant Noël. Ses parents lui expliquent : « Cette année, on va fêter ton anniversaire et Noël ensemble ! » Tim est déçu. Il rêve d'un vélo rouge, mais ses parents ne disent rien. Il demande poliment un seul cadeau, un vrai, pour son anniversaire. Sa mère sourit. Le soir, sur la table, il y a un gâteau avec douze bougies.*
+
+    (Text scris de noi.)
+
+    :::rezolvat Exemplu rezolvat: vrai, faux ou on ne sait pas ?
+    Afirmația: *Tim a reçu un vélo.*
+    - Textul spune că visează la bicicletă.
+    - Nu spune dacă a primit-o.
+    - Răspuns: **on ne sait pas**.
+    :::
+
+    :::randul Rândul tău: vârsta
+    Câți ani împlinește Tim? Scrie numărul.
+    raspuns: 12
+    indiciu: *douze ans*.
+    rezolvare: **12**.
+    :::
+
+    [[mini]]
+- id: texte-b
+  titlu: "Texte B : le marché de Noël"
+  toc: Piața de Crăciun
+  md: |
+    *Chaque décembre, la ville de Strasbourg, en Alsace, accueille un grand marché de Noël. Dans les chalets de bois illuminés, on vend des décorations, des jouets en bois et du pain d'épices. Beaucoup de touristes viennent chaque année. On y trouve aussi des boissons chaudes pour se réchauffer.*
+
+    (Text scris de noi.)
+
+    :::test
+    Manualul spune că prima piață de Crăciun a apărut în Alsacia, în secolul XVI, ca piață a Sfântului Nicolae.
+    ---
+    Strasbourg are una dintre cele mai vechi piețe de Crăciun din Europa, atestată din secolul XVI (1570 este data citată cel mai des). Piețele de Crăciun de tip german există în multe orașe europene azi.
+    :::
+
+    [[lab lire]]
+
+    [[mini]]
+pe_scurt:
+- "La citire: **vrai, faux, on ne sait pas**."
+- "Răspunzi **după text**, nu după ce știi."
+- "**Anniversaire** + **Noël**: *deux fêtes*."
+- "**Le marché de Noël**: chalets, pain d'épices, jouets en bois."
+- "Strasbourg: **piață de Crăciun veche**, secolul XVI."
+greseli:
+- ["on ne sait pas = fals", "*on ne sait pas* = textul nu spune"]
+- ["trois jours avant Noël (25) → 22", "22 + 3 = **25**"]
+- ["le pain d'épice", "*le pain d'épices*"]
+glosar:
+- ["un marché de Noël", "o piață de Crăciun"]
+- ["un chalet", "o căsuță de lemn"]
+- ["le pain d'épices", "turtă dulce (pâine cu mirodenii)"]
+- ["déçu", "dezamăgit"]
+- ["un touriste", "un turist"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je lis et je comprends”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Strasbourg: marché de Noël](https://fr.wikipedia.org/wiki/March%C3%A9_de_No%C3%ABl_de_Strasbourg) (Wikipedia): Christkindelsmärik, atestat din 1570."
+linkuri_subsol:
+- ["pronom-cod.html", "Lecția anterioară: Le pronom complément d'objet direct"]
+- ["repas-de-noel.html", "Lecția următoare: Je m'informe : Le repas de Noël"]
+intrebari:
+- {"id": "f3h-m1", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Tim împlinește 12 ani.", "a": true, "e": "Douze."}
+- {"id": "f3h-m2", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Când e ziua lui Tim?", "o": ["22 décembre", "25 décembre", "1er janvier", "24 décembre"], "a": 0, "e": "22."}
+- {"id": "f3h-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Unde e piața din text?", "o": ["Strasbourg", "Paris", "Marseille", "Lyon"], "a": 0, "e": "Strasbourg."}
+- {"id": "f3h-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "În piață se vând jucării din lemn.", "a": true, "e": "Jouets en bois."}
+- {"id": "f3h-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Déçu” înseamnă:", "o": ["dezamăgit", "fericit", "speriat", "obosit"], "a": 0, "e": "Déçu."}
+- {"id": "f3h-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce visează Tim?", "o": ["un vélo rouge", "un câine", "o montre", "un livre"], "a": 0, "e": "Vélo."}
+- {"id": "f3h-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce e pe masă seara?", "o": ["un tort cu 12 lumânări", "o bûche", "o dinde", "un agenda"], "a": 0, "e": "Gâteau."}
+- {"id": "f3h-4", "at": "final", "sec": "texte-b", "t": "mcq", "q": "„Un chalet” este:", "o": ["o căsuță de lemn", "un brad", "un cadou", "o sanie"], "a": 0, "e": "Chalet."}
+- {"id": "f3h-5", "at": "final", "sec": "texte-b", "t": "tf", "q": "Piața din text e în Alsacia.", "a": true, "e": "Alsace."}
+- {"id": "f3h-6", "at": "final", "sec": "texte-a", "t": "tf", "q": "Textul spune că Tim a primit bicicleta.", "a": false, "e": "On ne sait pas."}
+- {"id": "f3h-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce se vinde în piață?", "o": ["pain d'épices", "sticle", "mașini", "haine de vară"], "a": 0, "e": "Pain d'épices."}
+- {"id": "f3h-8", "at": "final", "sec": "texte-b", "t": "tf", "q": "Turiștii vin doar în ianuarie.", "a": false, "e": "Chaque décembre."}

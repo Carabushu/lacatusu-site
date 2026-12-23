@@ -1,0 +1,99 @@
+slug: pronom-cod
+titlu: "Le pronom complément d'objet direct"
+eticheta: "Limba franceză · Unitatea 3 · Lecția 7 din 10"
+intrebare: "Cum spui „îl invit”, „o salut” și „nu-i oubliez” fără să repeți numele?"
+intro: "Rubrica *Je m'entraîne en grammaire* (3): **pronumele complement direct** (COD): *me, te, le/la, nous, vous, les*. Înlocuiește un substantiv și stă **înaintea verbului**: *Je les invite*."
+durata: cam 20 de minute
+descriere: "Pronumele complement direct în franceză, clasa a VII-a: me, te, le, la, l', nous, vous, les, negație, imperativ, cu exemple rezolvate și exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">👉</text><text x="290" y="150" font-size="90" text-anchor="middle">🎁</text><text x="110" y="300" font-size="90" text-anchor="middle">🧑‍🤝‍🧑</text><text x="290" y="300" font-size="90" text-anchor="middle">✅</text></svg>
+ghiceste:
+  intrebare: "Cum înlocuiești „mes amis” în „J'invite mes amis”?"
+  variante: "a) Je les invite. · b) Je le invite. · c) Je lui invite."
+  raspuns: |
+    **a) Je les invite.** *Mes amis* e plural → *les*; pronumele stă înaintea verbului.
+sectiuni:
+- id: formes
+  titlu: "Les formes"
+  toc: Formele
+  md: |
+    | Persoana | singular | plural |
+    |---|---|---|
+    | 1 | **me / m'** | **nous** |
+    | 2 | **te / t'** | **vous** |
+    | 3 masculin | **le / l'** | **les** |
+    | 3 feminin | **la / l'** | **les** |
+
+    *Il me regarde. Je te vois. Tu **le** lis (le livre) et tu **l'**aimes. Je **la** salue (la voisine). Elle **les** adore (les fleurs).*
+
+    **Negația:** pronumele rămâne lângă verb: *Je **ne la** regarde **pas**.*
+
+    **Imperativ:** afirmativ: *Regarde-**le** !* (după verb, cu cratimă); negativ: *Ne **le** regarde pas !*
+
+    :::ordine Cuvinte în ordine: pronumele COD
+    mod: cuvinte
+    limba: fr
+    - Je / ne / la / regarde / pas. || Ne + pronume + verb + pas. || Nu o privesc.
+    - Il / nous / attend / devant / l'école. || Pronumele înaintea verbului. || Ne așteaptă în fața școlii.
+    - Nous / les / invitons / tous. || Les înaintea verbului. || Îi invităm pe toți.
+    :::
+
+    [[lab cod]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: înlocuiește
+    *J'invite mes amis.* Înlocuiește *mes amis* cu un pronume.
+    - *Mes amis* = plural.
+    - Pronumele COD plural: *les*.
+    - Răspuns: ***Je les invite.***
+    :::
+
+    :::randul Rândul tău: pronumele
+    *Tu écoutes cette interview ?* Răspunde negativ cu un pronume: *Non, je ne ___ écoute pas.*
+    raspuns: l'
+    indiciu: *Interview* e feminin, singular; *l'* înaintea vocalei.
+    rezolvare: *Non, je ne **l'**écoute pas.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "COD: **me/m', te/t', le/la/l', nous, vous, les**."
+- "Pronumele stă **înaintea verbului**: **Je les invite**."
+- "Negația: **Je ne la regarde pas**."
+- "Imperativ afirmativ: **Regarde-le !**; negativ: **Ne le regarde pas !**"
+- "**Le** = masculin; **la** = feminin; **les** = plural."
+greseli:
+- ["Je invite les.", "*Je **les** invite.*"]
+- ["Je ne regarde pas la.", "*Je ne **la** regarde pas.*"]
+- ["Regarde le !", "*Regarde-**le** !*"]
+glosar:
+- ["un pronom COD", "un pronume complement direct"]
+- ["le", "îl"]
+- ["la", "o"]
+- ["les", "îi / le"]
+- ["me", "mă"]
+- ["te", "te"]
+- ["nous", "ne"]
+- ["vous", "vă"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 3, „Je m'entraîne en grammaire : Le pronom complément d'objet direct”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["verbe-vouloir.html", "Lecția anterioară: Le présent du verbe « vouloir »"]
+- ["lire-fetes.html", "Lecția următoare: Je lis et je comprends : des fêtes"]
+intrebari:
+- {"id": "f3g-m1", "at": "formes", "sec": "formes", "t": "mcq", "q": "„J'invite mes amis.” → „Je ___ invite.”", "o": ["les", "le", "la", "lui"], "a": 0, "e": "Les."}
+- {"id": "f3g-m2", "at": "formes", "sec": "formes", "t": "mcq", "q": "„Je salue la voisine.” → „Je ___ salue.”", "o": ["la", "le", "les", "l'"], "a": 0, "e": "La."}
+- {"id": "f3g-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Tu lis le livre.” → „Tu ___ lis.”", "o": ["le", "la", "les", "l'"], "a": 0, "e": "Le."}
+- {"id": "f3g-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "Pronumele COD stă după verb (la indicativ).", "a": false, "e": "Înainte."}
+- {"id": "f3g-1", "at": "final", "sec": "formes", "t": "mcq", "q": "Persoana a 2-a plural:", "o": ["vous", "te", "les", "nous"], "a": 0, "e": "Vous."}
+- {"id": "f3g-2", "at": "final", "sec": "formes", "t": "mcq", "q": "Înaintea vocalei „te” devine:", "o": ["t'", "l'", "m'", "s'"], "a": 0, "e": "T'."}
+- {"id": "f3g-3", "at": "final", "sec": "formes", "t": "mcq", "q": "„Il ___ attend.” (pe noi)", "o": ["nous", "vous", "les", "te"], "a": 0, "e": "Nous."}
+- {"id": "f3g-4", "at": "final", "sec": "formes", "t": "match", "q": "Asociază.", "pairs": [["mes amis", "les"], ["mon frère", "le"], ["ma sœur", "la"], ["moi", "me"]], "e": "COD."}
+- {"id": "f3g-5", "at": "final", "sec": "formes", "t": "tf", "q": "Negația: „Je ne la regarde pas.”", "a": true, "e": "Corect."}
+- {"id": "f3g-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "Imperativ negativ:", "o": ["Ne le regarde pas !", "Regarde-ne le !", "Ne regarde le pas !", "Ne regarde pas-le !"], "a": 0, "e": "Ne le … pas."}
+- {"id": "f3g-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "Imperativ afirmativ:", "o": ["Regarde-le !", "Le regarde !", "Regarde le !", "Regardele !"], "a": 0, "e": "Cratimă."}
+- {"id": "f3g-8", "at": "final", "sec": "pratique", "t": "tf", "q": "„Les” poate înlocui un substantiv masculin plural.", "a": true, "e": "Les."}

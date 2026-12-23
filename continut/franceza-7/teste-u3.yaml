@@ -1,0 +1,69 @@
+# Teste recapitulative, Limba franceză 7, Unitatea 3: On va faire la fête. Prefix id: rfr3- (nu se schimbă).
+unitate: 3
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "rfr3-a01", "t": "mcq", "lectie": "vitrine-fetes", "sec": "vitrine", "q": "„Offrir” înseamnă:", "o": ["a dărui", "a primi", "a vinde", "a cumpăra"], "a": 0, "e": "Offrir."}
+- {"id": "rfr3-a02", "t": "mcq", "lectie": "vitrine-fetes", "sec": "vitrine", "q": "„Recevoir” înseamnă:", "o": ["a primi", "a dărui", "a pierde", "a scrie"], "a": 0, "e": "Recevoir."}
+- {"id": "rfr3-a03", "t": "mcq", "lectie": "vitrine-fetes", "sec": "dialogue", "q": "Cum spui „Aș vrea să ofer”?", "o": ["Je voudrais offrir", "Je voudrais offre", "Je veux offert", "J'offre voulons"], "a": 0, "e": "Je voudrais."}
+- {"id": "rfr3-a04", "t": "mcq", "lectie": "decrire-evenement", "sec": "questions", "q": "„Quand ?” cere:", "o": ["data", "locul", "persoana", "motivul"], "a": 0, "e": "Data."}
+- {"id": "rfr3-a05", "t": "mcq", "lectie": "decrire-evenement", "sec": "questions", "q": "„Où ?” cere:", "o": ["locul", "data", "persoana", "motivul"], "a": 0, "e": "Locul."}
+- {"id": "rfr3-a06", "t": "mcq", "lectie": "decrire-evenement", "sec": "anniversaire", "q": "Prima acțiune la o aniversare:", "o": ["lista invitaților", "sufli lumânările", "decorezi", "mănânci tort"], "a": 0, "e": "Liste."}
+- {"id": "rfr3-a07", "t": "mcq", "lectie": "fetes-famille", "sec": "objets", "q": "„Gonfler” se folosește cu:", "o": ["les ballons", "les bougies", "les cadeaux", "les amis"], "a": 0, "e": "Ballons."}
+- {"id": "rfr3-a08", "t": "mcq", "lectie": "fetes-famille", "sec": "voeux", "q": "1 ianuarie:", "o": ["Bonne année !", "Joyeux Noël !", "Bon appétit !", "Bonne nuit !"], "a": 0, "e": "Année."}
+- {"id": "rfr3-a09", "t": "mcq", "lectie": "fetes-famille", "sec": "objets", "q": "„Une bougie” este:", "o": ["o lumânare", "un balon", "un tort", "un cadou"], "a": 0, "e": "Bougie."}
+- {"id": "rfr3-a10", "t": "mcq", "lectie": "fete-de-noel", "sec": "vocabulaire", "q": "„Le traîneau” este:", "o": ["sania", "bradul", "steaua", "ieslea"], "a": 0, "e": "Sanie."}
+- {"id": "rfr3-a11", "t": "mcq", "lectie": "fete-de-noel", "sec": "vocabulaire", "q": "„Le réveillon” este:", "o": ["masa festivă din noaptea de Crăciun", "o sanie", "un cadou", "un brad"], "a": 0, "e": "Réveillon."}
+- {"id": "rfr3-a12", "t": "mcq", "lectie": "fete-de-noel", "sec": "menu", "q": "Desertul de Crăciun:", "o": ["la bûche de Noël", "la dinde", "le foie gras", "le champagne"], "a": 0, "e": "Bûche."}
+- {"id": "rfr3-a13", "t": "mcq", "lectie": "nombres-60-100", "sec": "nombres", "q": "70 în franceză:", "o": ["soixante-dix", "septante", "quatre-vingts", "soixante et un"], "a": 0, "e": "60+10."}
+- {"id": "rfr3-a14", "t": "mcq", "lectie": "nombres-60-100", "sec": "nombres", "q": "80 în franceză:", "o": ["quatre-vingts", "huitante", "octante", "soixante-dix"], "a": 0, "e": "4×20."}
+- {"id": "rfr3-a15", "t": "mcq", "lectie": "nombres-60-100", "sec": "nombres", "q": "71:", "o": ["soixante et onze", "soixante-onze", "septante et un", "soixante et dix"], "a": 0, "e": "Et onze."}
+- {"id": "rfr3-a16", "t": "mcq", "lectie": "verbe-vouloir", "sec": "conjugaison", "q": "„Il ___ aller au cinéma.”", "o": ["veut", "veux", "voulons", "veulent"], "a": 0, "e": "Veut."}
+- {"id": "rfr3-a17", "t": "mcq", "lectie": "verbe-vouloir", "sec": "conjugaison", "q": "„Nous ___ faire du ski.”", "o": ["voulons", "voulez", "veulent", "veut"], "a": 0, "e": "Voulons."}
+- {"id": "rfr3-a18", "t": "mcq", "lectie": "verbe-vouloir", "sec": "pratique", "q": "„Ils ___ chanter.”", "o": ["veulent", "voulent", "veut", "voulez"], "a": 0, "e": "Veulent."}
+- {"id": "rfr3-a19", "t": "mcq", "lectie": "pronom-cod", "sec": "formes", "q": "„J'invite mes amis.” → „Je ___ invite.”", "o": ["les", "le", "la", "lui"], "a": 0, "e": "Les."}
+- {"id": "rfr3-a20", "t": "mcq", "lectie": "pronom-cod", "sec": "formes", "q": "„Je salue la voisine.” → „Je ___ salue.”", "o": ["la", "le", "les", "l'"], "a": 0, "e": "La."}
+- {"id": "rfr3-a21", "t": "mcq", "lectie": "pronom-cod", "sec": "pratique", "q": "Imperativ negativ:", "o": ["Ne le regarde pas !", "Regarde-ne le !", "Ne regarde le pas !", "Ne regarde pas-le !"], "a": 0, "e": "Ne le … pas."}
+- {"id": "rfr3-a22", "t": "mcq", "lectie": "lire-fetes", "sec": "texte-a", "q": "„Déçu” înseamnă:", "o": ["dezamăgit", "fericit", "speriat", "obosit"], "a": 0, "e": "Déçu."}
+- {"id": "rfr3-a23", "t": "mcq", "lectie": "repas-de-noel", "sec": "buche", "q": "O „bûche” este, la origine:", "o": ["un buștean", "un tort", "un brad", "o sanie"], "a": 0, "e": "Buștean."}
+- {"id": "rfr3-a24", "t": "mcq", "lectie": "repas-de-noel", "sec": "monde", "q": "Panettone e din:", "o": ["Italia", "Grecia", "Franța", "Spania"], "a": 0, "e": "Italia."}
+- {"id": "rfr3-a25", "t": "mcq", "lectie": "projet-livret", "sec": "recette", "q": "Etapele rețetei se scriu la:", "o": ["infinitiv", "trecut", "viitor", "condițional"], "a": 0, "e": "Infinitiv."}
+- {"id": "rfr3-b01", "t": "tf", "lectie": "vitrine-fetes", "sec": "dialogue", "q": "Jade caută un cadou pentru tatăl ei.", "a": true, "e": "Mon père."}
+- {"id": "rfr3-b02", "t": "tf", "lectie": "decrire-evenement", "sec": "questions", "q": "Data Sărbătorii Mamei diferă de la țară la țară.", "a": true, "e": "Nu e aceeași."}
+- {"id": "rfr3-b03", "t": "tf", "lectie": "decrire-evenement", "sec": "anniversaire", "q": "„Enfin” se folosește la început.", "a": false, "e": "La sfârșit."}
+- {"id": "rfr3-b04", "t": "tf", "lectie": "fetes-famille", "sec": "voeux", "q": "„Joyeux année” e corect.", "a": false, "e": "Bonne année."}
+- {"id": "rfr3-b05", "t": "tf", "lectie": "fetes-famille", "sec": "objets", "q": "Sufli lumânările la aniversare.", "a": true, "e": "Souffler."}
+- {"id": "rfr3-b06", "t": "tf", "lectie": "fete-de-noel", "sec": "menu", "q": "Brânzeturile vin după desert.", "a": false, "e": "Înainte."}
+- {"id": "rfr3-b07", "t": "tf", "lectie": "fete-de-noel", "sec": "vocabulaire", "q": "Calendarul Adventului are o surpriză pe zi.", "a": true, "e": "Une par jour."}
+- {"id": "rfr3-b08", "t": "tf", "lectie": "nombres-60-100", "sec": "nombres", "q": "În Franța se spune „huitante” pentru 80.", "a": false, "e": "Quatre-vingts."}
+- {"id": "rfr3-b09", "t": "tf", "lectie": "nombres-60-100", "sec": "pratique", "q": "„Cent” înseamnă 100.", "a": true, "e": "Cent."}
+- {"id": "rfr3-b10", "t": "tf", "lectie": "verbe-vouloir", "sec": "conjugaison", "q": "„Ils voulent” e forma corectă.", "a": false, "e": "Veulent."}
+- {"id": "rfr3-b11", "t": "tf", "lectie": "verbe-vouloir", "sec": "pratique", "q": "După „vouloir” verbul e la infinitiv.", "a": true, "e": "Infinitiv."}
+- {"id": "rfr3-b12", "t": "tf", "lectie": "pronom-cod", "sec": "formes", "q": "Pronumele COD stă după verb la indicativ.", "a": false, "e": "Înainte."}
+- {"id": "rfr3-b13", "t": "tf", "lectie": "pronom-cod", "sec": "formes", "q": "Negația: „Je ne la regarde pas.”", "a": true, "e": "Corect."}
+- {"id": "rfr3-b14", "t": "tf", "lectie": "lire-fetes", "sec": "texte-a", "q": "Textul spune că Tim a primit bicicleta.", "a": false, "e": "On ne sait pas."}
+- {"id": "rfr3-b15", "t": "tf", "lectie": "lire-fetes", "sec": "texte-b", "q": "Piața din text e în Alsacia.", "a": true, "e": "Alsace."}
+- {"id": "rfr3-b16", "t": "tf", "lectie": "repas-de-noel", "sec": "buche", "q": "Tortul bûche e făcut doar din legume.", "a": false, "e": "Ouă, zahăr, ciocolată."}
+- {"id": "rfr3-b17", "t": "tf", "lectie": "projet-livret", "sec": "projet", "q": "Fotografiile trebuie să aibă licență liberă și sursa.", "a": true, "e": "Sursa."}
+- {"id": "rfr3-c01", "t": "fill", "lectie": "verbe-vouloir", "sec": "conjugaison", "q": "Je ___ partir et nous ___ venir.", "a": ["veux", "voulons"], "o": ["veux", "voulons", "veut", "veulent"], "e": "Veux; voulons."}
+- {"id": "rfr3-c02", "t": "fill", "lectie": "pronom-cod", "sec": "formes", "q": "Je ___ salue (la voisine) et je ___ invite (mes amis).", "a": ["la", "les"], "o": ["la", "les", "le", "lui"], "e": "La; les."}
+- {"id": "rfr3-c03", "t": "fill", "lectie": "fete-de-noel", "sec": "vocabulaire", "q": "On décore le ___ ; on met l' ___ au sommet.", "a": ["sapin", "étoile"], "o": ["sapin", "étoile", "traîneau", "renne"], "e": "Sapin; étoile."}
+- {"id": "rfr3-c04", "t": "fill", "lectie": "nombres-60-100", "sec": "nombres", "q": "Quatre-vingt-___ = 83 ; soixante-___ = 75.", "a": ["trois", "quinze"], "o": ["trois", "quinze", "dix", "vingt"], "e": "83; 75."}
+- {"id": "rfr3-c05", "t": "fill", "lectie": "fetes-famille", "sec": "objets", "q": "On ___ les bougies et on ___ les ballons.", "a": ["souffle", "gonfle"], "o": ["souffle", "gonfle", "offre", "invite"], "e": "Souffler; gonfler."}
+- {"id": "rfr3-c06", "t": "fill", "lectie": "decrire-evenement", "sec": "questions", "q": "___ ? (la date) ; ___ ? (le lieu)", "a": ["Quand", "Où"], "o": ["Quand", "Où", "Qui", "Comment"], "e": "Quand; où."}
+- {"id": "rfr3-c07", "t": "fill", "lectie": "vitrine-fetes", "sec": "vitrine", "q": "Je voudrais ___ un cadeau à mon père et ___ un livre.", "a": ["offrir", "recevoir"], "o": ["offrir", "recevoir", "perdre", "vendre"], "e": "Offrir; recevoir."}
+- {"id": "rfr3-d01", "t": "match", "lectie": "fetes-famille", "sec": "voeux", "q": "Ocazia și urarea.", "coloane": ["Ocazie", "Urare"], "pairs": [["25 décembre", "Joyeux Noël !"], ["1er janvier", "Bonne année !"], ["anniversaire", "Joyeux anniversaire !"], ["fête des mères", "Bonne fête, maman !"]], "e": "Urări."}
+- {"id": "rfr3-d02", "t": "match", "lectie": "fete-de-noel", "sec": "vocabulaire", "q": "Cuvântul și sensul.", "coloane": ["Cuvânt", "Sens"], "pairs": [["le traîneau", "sania"], ["les rennes", "renii"], ["la crèche", "ieslea"], ["le sapin", "bradul"]], "e": "Crăciun."}
+- {"id": "rfr3-d03", "t": "match", "lectie": "nombres-60-100", "sec": "nombres", "q": "Numărul și cifrele.", "coloane": ["Număr", "Cifre"], "pairs": [["soixante-quinze", "75"], ["quatre-vingts", "80"], ["quatre-vingt-quinze", "95"], ["cent", "100"]], "e": "Numere."}
+- {"id": "rfr3-d04", "t": "match", "lectie": "verbe-vouloir", "sec": "conjugaison", "q": "Pronumele și forma.", "coloane": ["Pronume", "Forma"], "pairs": [["je", "veux"], ["il", "veut"], ["nous", "voulons"], ["ils", "veulent"]], "e": "Vouloir."}
+- {"id": "rfr3-d05", "t": "match", "lectie": "pronom-cod", "sec": "formes", "q": "Substantivul și pronumele.", "coloane": ["Substantiv", "Pronume"], "pairs": [["mes amis", "les"], ["mon frère", "le"], ["ma sœur", "la"], ["moi", "me"]], "e": "COD."}
+- {"id": "rfr3-d06", "t": "match", "lectie": "decrire-evenement", "sec": "questions", "q": "Întrebarea și ce afli.", "coloane": ["Întrebare", "Ce afli"], "pairs": [["Quand ?", "data"], ["Où ?", "locul"], ["Qui ?", "participanții"], ["Pourquoi ?", "motivul"]], "e": "Întrebări."}
+- {"id": "rfr3-d07", "t": "match", "lectie": "repas-de-noel", "sec": "monde", "q": "Prăjitura și țara.", "coloane": ["Prăjitură", "Țară"], "pairs": [["panettone", "Italia"], ["melomakarona", "Grecia"], ["bûche de Noël", "Franța"]], "e": "Prăjituri."}
+- {"id": "rfr3-e01", "t": "mcq", "aplicatie": true, "lectie": "pronom-cod", "sec": "pratique", "q": "Tu écoutes cette interview ? Non, je ne ___ écoute pas.", "e": "Interview feminin → la → l'.", "o": ["l'", "le", "les", "lui"], "a": 0}
+- {"id": "rfr3-e02", "t": "mcq", "aplicatie": true, "lectie": "nombres-60-100", "sec": "pratique", "q": "Cum scrii 93 în litere?", "e": "80+13.", "o": ["quatre-vingt-treize", "soixante-treize", "quatre-vingts-treize", "quatre-vingt et treize"], "a": 0}
+- {"id": "rfr3-e03", "t": "fill", "aplicatie": true, "lectie": "verbe-vouloir", "sec": "pratique", "q": "Mes amis ___ chanter ; vous ___ venir ?", "e": "Veulent; voulez.", "a": ["veulent", "voulez"], "o": ["veulent", "voulez", "veut", "voulons"]}
+- {"id": "rfr3-e04", "t": "mcq", "aplicatie": true, "lectie": "decrire-evenement", "sec": "questions", "q": "Răspuns: „La fête a lieu dans la salle des fêtes.” La ce întrebare?", "e": "Locul.", "o": ["Où ?", "Quand ?", "Qui ?", "Pourquoi ?"], "a": 0}
+- {"id": "rfr3-e05", "t": "mcq", "aplicatie": true, "lectie": "fete-de-noel", "sec": "menu", "q": "Care e ordinea corectă a meniului de réveillon?", "e": "Meniu.", "o": ["apéritif, entrée, plat, fromages, dessert", "dessert, plat, entrée", "plat, apéritif, dessert", "fromages, apéritif, plat"], "a": 0}
+- {"id": "rfr3-e06", "t": "fill", "aplicatie": true, "lectie": "repas-de-noel", "sec": "buche", "q": "Une ___ de Noël est un tort rulat ; panettone vient d'___.", "e": "Bûche; Italie.", "a": ["bûche", "Italie"], "o": ["bûche", "Italie", "Grèce", "boule"]}
+- {"id": "rfr3-e07", "t": "mcq", "aplicatie": true, "lectie": "fetes-famille", "sec": "voeux", "q": "Cum scrii o urare pe 25 decembrie?", "e": "Noël.", "o": ["Joyeux Noël !", "Bonne année !", "Bon appétit !", "Bonne nuit !"], "a": 0}
+- {"id": "rfr3-e08", "t": "mcq", "aplicatie": true, "lectie": "lire-fetes", "sec": "texte-a", "q": "Când întrebarea nu e în text: răspunsul e…", "e": "On ne sait pas.", "o": ["on ne sait pas", "vrai", "faux", "toujours"], "a": 0}
