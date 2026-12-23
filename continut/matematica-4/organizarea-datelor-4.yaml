@@ -1,0 +1,213 @@
+slug: organizarea-datelor-4
+titlu: 'Recapitulare: date, grafice și probleme'
+eticheta: Matematică · Unitatea 6 · Recapitulare
+intrebare: Ai o poveste despre o faptă bună?
+intro: 'Recapitulezi tot ce ai învățat în unitate: culegerea datelor, tabelele, graficele, planul problemei și metoda grafică.'
+durata: cam 20 de minute
+descriere: 'Recapitulare Organizarea și reprezentarea datelor pentru clasa a IV-a: tabele, grafice, probleme cu mai mulți pași, metoda grafică, exemple ca la evaluare.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru bare colorate, de la mică la mare">
+  <path d="M40 340 H370 M40 340 V60" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <rect x="60" y="290" width="57" height="50" rx="6" fill="#ffd166"/>
+  <rect x="135" y="240" width="57" height="100" rx="6" fill="#fff"/>
+  <rect x="210" y="200" width="57" height="140" rx="6" fill="#ff9f6b"/>
+  <rect x="285" y="150" width="57" height="190" rx="6" fill="#9be3b0"/>
+  </svg>
+ghiceste:
+  intrebare: Care este cea mai bună metodă ca să afli două numere când știi suma și diferența lor?
+  variante: a) desenezi segmente · b) le ghicești · c) le aduni
+  raspuns: |
+    **a)** Cu **segmente** vezi ușor ce scazi și ce împarți: scoți diferența din sumă, apoi împarți la 2.
+laborator_start: nu
+sectiuni:
+- id: reguli
+  titlu: Ce am învățat
+  toc: Ce am învățat
+  md: |
+    Pe scurt, ce ai în trusa de matematician:
+
+    [[lab misiune]]
+
+    | Ai… | Faci… |
+    |---|---|
+    | o imagine cu date | citești datele, alegi ce-ți trebuie |
+    | un tabel | rând = orizontal, coloană = vertical; aduni sau scazi |
+    | un grafic cu bare | citești scara, apoi aduni sau scazi |
+    | o pictogramă | citești legenda: cât valorează un desen |
+    | o problemă mai lungă | plan: citești, alegi datele, calculezi, verifici |
+    | sumă / diferență / raport | desenezi segmente |
+
+    [[mini]]
+- id: evaluare
+  titlu: Ca la evaluare
+  toc: Evaluare
+  md: |
+    La evaluare întâlnești:
+
+    - **Probleme cu date**: care dintre informații sunt cunoscute și care se află prin calcul.
+    - **Un tabel** pe care îl completezi din text: „24 de nasturi verzi, dintre care 4 mari…”.
+    - **Grafice** cu întrebări: cine a folosit cel mai mult, cu cât mai mult decât…
+    - **Probleme cu mai multe operații** și **reprezentare grafică**.
+
+    Fiecare problemă se rezolvă cu un **plan**: ce afli întâi, ce afli apoi.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: suma și câtul
+    Suma a două numere este 100. Împărțind primul număr la al doilea obținem câtul 3 și restul 4. Care sunt cele două numere?
+    - Notez cu **b** al doilea număr. Primul este 3 × b + 4.
+    - Suma: (3 × b + 4) + b = 100.
+    - Segmentele: 4 segmente (3 + 1) și încă 4 în plus fac 100.
+    - 100 − 4 = 96, iar 96 : 4 = **24**. Al doilea număr este 24.
+    - Primul: 3 × 24 + 4 = **76**. Verific: 76 + 24 = 100.
+    :::
+
+    :::randul Rândul tău: tot cu rest
+    Suma a două numere este 58. Împărțind primul număr la al doilea obținem câtul 2 și restul 4. Care este numărul mai mic?
+    raspuns: 18
+    indiciu: Scoate restul din sumă: 58 − 4 = 54. Apoi împarte la 3 (2 + 1 segmente).
+    rezolvare: 58 − 4 = 54; 54 : 3 = **18** este numărul mai mic. Primul este 2 × 18 + 4 = 40. Verific: 40 + 18 = 58.
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Tabelul** are rânduri (orizontale) și coloane (verticale); din el afli **totaluri** și **diferențe**.'
+- La **grafic** și **pictogramă** citești **scara** și **legenda**.
+- O problemă cu mai mulți pași are nevoie de un **plan** și de **verificare**.
+- 'Metoda grafică: **segmente** egale, pentru sumă, diferență și raport.'
+- Răspunsul se scrie cu **unitatea de măsură**.
+greseli:
+- - Citesc graficul fără scară.
+  - Citește valoarea pe **scară**.
+- - Adun toate numerele din enunț.
+  - Alege **datele necesare** pentru întrebare.
+- - Uit să verific.
+  - După calcul **verifici** dacă răspunsul se potrivește cu enunțul.
+glosar:
+- - recapitulare
+  - repetare a ceea ce ai învățat
+- - evaluare
+  - verificare a cunoștințelor, ca la test
+- - tabel
+  - date așezate pe rânduri și coloane
+- - grafic
+  - desen care arată valori prin bare, simboluri sau segmente
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, lecția „Recapitulare”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - metoda-grafica.html
+  - 'Lecția anterioară: Probleme care se rezolvă prin metoda grafică'
+- - ../matematica-4/teste-u6.html
+  - Testele recapitulative ale unității
+intrebari:
+- id: miv6z-m1
+  at: reguli
+  sec: reguli
+  t: tf
+  q: Într-un tabel, coloana este verticală.
+  a: true
+  e: Coloana merge de sus în jos.
+- id: miv6z-m2
+  at: reguli
+  sec: reguli
+  t: num
+  q: 'Legenda: ⭐ = 20. Cât arată 4 stele?'
+  a: 80
+  e: 4 × 20 = 80.
+- id: miv6z-m3
+  at: evaluare
+  sec: evaluare
+  t: mcq
+  q: Care informație este cunoscută în problemă și nu se află prin calcul?
+  o:
+  - numărul de dopuri verzi, de 3 ori mai multe
+  - 'numărul de dopuri roșii: 112'
+  - jumătate din numărul celor verzi
+  - dublul numărului de dopuri roșii
+  a: 1
+  e: Informația dată direct în enunț este cunoscută.
+- id: miv6z-m4
+  at: evaluare
+  sec: evaluare
+  t: num
+  q: Un grafic arată 60 de pahare pentru Mona și 100 pentru Delia. Cu cât mai multe a folosit Delia?
+  a: 40
+  e: 100 − 60 = 40.
+- id: miv6z-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: Suma a două numere este 24, iar unul e cu 4 mai mare. Care este numărul mai mic?
+  a: 10
+  e: '(24 − 4) : 2 = 10.'
+- id: miv6z-1
+  at: final
+  sec: reguli
+  t: mcq
+  q: Ce ți se cere întotdeauna să faci la final, după ce calculezi?
+  o:
+  - să schimbi datele
+  - să ștergi planul
+  - să verifici răspunsul
+  - să desenezi iar graficul
+  a: 2
+  e: Verificarea încheie rezolvarea.
+- id: miv6z-2
+  at: final
+  sec: reguli
+  t: tf
+  q: Un grafic se citește corect doar dacă ții seama de scară.
+  a: true
+  e: Scara dă valoarea fiecărei bare.
+- id: miv6z-3
+  at: final
+  sec: reguli
+  t: fill
+  q: În tabel, ___ este orizontal, iar ___ este vertical.
+  a:
+  - rândul
+  - coloana
+  o:
+  - rândul
+  - coloana
+  - celula
+  e: Rând = orizontal, coloană = vertical.
+- id: miv6z-4
+  at: final
+  sec: evaluare
+  t: num
+  q: Pentru o expoziție s-au făcut 4 tablouri a câte 25 de stele. Câte stele sunt în total?
+  a: 100
+  e: 4 × 25 = 100.
+- id: miv6z-5
+  at: final
+  sec: reguli
+  t: match
+  q: Potrivește fiecare unealtă cu ce o folosești.
+  pairs:
+  - - tabel
+    - totaluri pe rând sau coloană
+  - - grafic cu bare
+    - citit pe scară
+  - - pictogramă
+    - citită cu legenda
+  - - segmente
+    - probleme cu sumă și diferență
+  e: Fiecare reprezentare are rolul ei.
+- id: miv6z-6
+  at: final
+  sec: evaluare
+  t: num
+  q: Suma a două numere este 192. Primul împărțit la al doilea dă câtul 2 și restul 12. Care este al doilea număr?
+  a: 60
+  e: '192 − 12 = 180; 180 : 3 = 60.'
+- id: miv6z-7
+  at: final
+  sec: aplic
+  t: num
+  q: Sonia crește 26 de porumbei albi și gri. Albii sunt cu 4 mai mulți decât cei gri. Câți porumbei gri are?
+  a: 11
+  e: '(26 − 4) : 2 = 11.'

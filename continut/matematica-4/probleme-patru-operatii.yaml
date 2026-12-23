@@ -1,0 +1,218 @@
+slug: probleme-patru-operatii
+titlu: Probleme care se rezolvă prin cele patru operații
+eticheta: Matematică · Unitatea 6 · Lecția 4 din 5
+intrebare: Cum rezolvi o problemă lungă, fără să te încurci?
+intro: Înveți să rezolvi pe etape o problemă cu mai mulți pași, folosind un plan clar și o verificare la final.
+durata: cam 20 de minute
+descriere: 'Probleme care se rezolvă prin cele patru operații pentru clasa a IV-a: etapele rezolvării, planul de la întrebare spre date și de la date spre întrebare, probleme cu mai mulți pași, laborator și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un plan în formă de arbore, cu un rezultat sus și mai multe date jos">
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M200 90 L110 200 M200 90 L290 200 M110 200 L60 310 M110 200 L160 310 M290 200 L240 310 M290 200 L340 310"/></g><g fill="#ffd166"><circle cx="200" cy="90" r="30"/><circle cx="110" cy="200" r="26"/><circle cx="290" cy="200" r="26"/></g><g fill="#fff"><circle cx="60" cy="310" r="22"/><circle cx="160" cy="310" r="22"/><circle cx="240" cy="310" r="22"/><circle cx="340" cy="310" r="22"/></g>
+  </svg>
+ghiceste:
+  intrebare: Care este primul lucru pe care îl faci când rezolvi o problemă?
+  variante: a) calculezi imediat · b) citești enunțul și îl înțelegi · c) scrii răspunsul
+  raspuns: |
+    **b)** Mai întâi **citești enunțul și îl înțelegi**. Abia apoi alegi datele, faci planul și calculezi.
+laborator_start: plan
+sectiuni:
+- id: etape
+  titlu: Etapele rezolvării
+  toc: Etapele
+  md: |
+    O problemă cu mai mulți pași se rezolvă mai ușor dacă ai un **plan**.
+
+    [[lab plan]]
+
+    :::chain
+    **Citește** enunțul și redă-l cu cuvintele tale.
+    **Alege** datele și scrie ce înseamnă fiecare.
+    **Citește** întrebarea: ce trebuie să afli?
+    **Fă** planul: ce afli întâi, ce afli apoi.
+    **Calculează** și scrie răspunsul cu unitatea de măsură.
+    **Verifică** dacă răspunsul are sens.
+    :::
+
+    [[mini]]
+- id: plan
+  titlu: Planul de rezolvare
+  toc: Planul
+  md: |
+    Planul se poate face în două feluri:
+
+    :::cards
+    **De la întrebare spre date** *Pornești de la ce se cere: „suma totală”. Te întrebi: din ce o aflu? Din două sume mai mici. Apoi cauți datele pentru fiecare.*
+    **De la date spre întrebare** *Pornești de la datele din enunț: 12 copii, 11 lei, 14 lei. Calculezi pe rând ce poți afla, până ajungi la răspuns.*
+    :::
+
+    Exemplu: 12 copii, echipament 11 lei, hrană 14 lei. Suma totală:
+
+    - echipament: 12 × 11 = 132 lei,
+    - hrană: 12 × 14 = 168 lei,
+    - total: 132 + 168 = **300 lei**.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: economiile Sarei
+    Sara economisește câte 50 de lei pe lună, timp de 4 luni. Cumpără o carte de 60 de lei și un joc de două ori mai scump decât cartea. Cu restul banilor cumpără 4 pixuri la fel. Cât costă un pix?
+    - Banii economisiți: 50 × 4 = 200 de lei.
+    - Jocul costă: 60 × 2 = 120 de lei.
+    - Carte și joc: 60 + 120 = 180 de lei.
+    - Rămân: 200 − 180 = 20 de lei.
+    - Un pix: 20 : 4 = **5 lei**.
+    :::
+
+    :::randul Rândul tău: economiile lui Tudor
+    Tudor economisește câte 40 de lei pe lună, timp de 5 luni. Cumpără o minge de 35 de lei și o pereche de ghete de două ori mai scumpe decât mingea. Cu restul banilor cumpără 5 sticle cu apă la fel. Cât costă o sticlă?
+    raspuns: 19 | lei
+    indiciu: Calculează întâi banii economisiți, apoi prețul ghetelor, apoi restul de bani.
+    rezolvare: 40 × 5 = 200; ghete: 35 × 2 = 70; 200 − 35 − 70 = 95; 95 : 5 = **19 lei**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- 'Etapele: **citești**, alegi **datele**, citești **întrebarea**, faci **planul**, **calculezi**, **verifici**.'
+- Planul se poate face **de la întrebare spre date** sau **de la date spre întrebare**.
+- O problemă cu mai mulți pași se rezolvă prin **mai multe operații**, pe rând.
+- '**De două ori mai scump** înseamnă că **înmulțești cu 2**.'
+- La final **verifici** dacă răspunsul are sens și îl scrii cu **unitatea de măsură**.
+greseli:
+- - Folosesc toate numerele din enunț.
+  - Folosește doar **datele necesare** pentru întrebare.
+- - Calculez fără să citesc întrebarea.
+  - Citește **întrebarea** înainte de plan.
+- - Uit unitatea de măsură în răspuns.
+  - Scrie **lei**, **kg**, **copii** după număr.
+glosar:
+- - plan de rezolvare
+  - ordinea în care calculezi ce ai nevoie, până la răspuns
+- - enunț
+  - textul unei probleme
+- - dată
+  - număr din enunț, folosit în calcul
+- - operație
+  - adunare, scădere, înmulțire sau împărțire
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, lecția „Probleme care se rezolvă prin cele patru operații”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - reprezentari-grafice.html
+  - 'Lecția anterioară: Reprezentări grafice'
+- - metoda-grafica.html
+  - 'Lecția următoare: Probleme care se rezolvă prin metoda grafică'
+intrebari:
+- id: miv6d-m1
+  at: etape
+  sec: etape
+  t: mcq
+  q: Ce faci după ce citești enunțul problemei?
+  o:
+  - scrii răspunsul final
+  - alegi datele necesare
+  - ștergi întrebarea
+  - schimbi numerele
+  a: 1
+  e: După citire alegi datele și vezi ce se cere.
+- id: miv6d-m2
+  at: etape
+  sec: etape
+  t: tf
+  q: La final verifici dacă răspunsul are sens.
+  a: true
+  e: Verificarea este ultima etapă.
+- id: miv6d-m3
+  at: plan
+  sec: plan
+  t: mcq
+  q: Ce înseamnă „de două ori mai scump”?
+  o:
+  - prețul se înmulțește cu 2
+  - prețul se adună cu încă 2 lei
+  - prețul se împarte la 2, ca la jumătate
+  - prețul rămâne la fel ca înainte
+  a: 0
+  e: De 2 ori mai mult → × 2.
+- id: miv6d-m4
+  at: plan
+  sec: plan
+  t: num
+  q: Sunt 20 de copii. Fiecare cumpără o carte de 15 lei. Cât plătesc toți?
+  a: 300
+  e: 20 × 15 = 300 de lei.
+- id: miv6d-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: Ai 200 de lei și cheltui 180. Câți lei rămân?
+  a: 20
+  e: 200 − 180 = 20.
+- id: miv6d-1
+  at: final
+  sec: etape
+  t: mcq
+  q: Care este ultima etapă a rezolvării unei probleme?
+  o:
+  - citirea enunțului problemei
+  - alegerea datelor necesare
+  - verificarea răspunsului
+  - desenarea planului de rezolvare
+  a: 2
+  e: Verifici la sfârșit.
+- id: miv6d-2
+  at: final
+  sec: plan
+  t: tf
+  q: Planul se poate face pornind de la întrebare spre date.
+  a: true
+  e: Poți porni de la întrebare sau de la date.
+- id: miv6d-3
+  at: final
+  sec: etape
+  t: fill
+  q: Mai întâi ___ enunțul, apoi alegi datele, faci planul, calculezi și ___ .
+  a:
+  - citești
+  - verifici
+  o:
+  - citești
+  - verifici
+  - ștergi
+  e: 'Etapele: citești … verifici.'
+- id: miv6d-4
+  at: final
+  sec: plan
+  t: num
+  q: La o acțiune participă 85 de copii. Fiecare primește mănuși de 11 lei. Câți lei costă toate mănușile?
+  a: 935
+  e: 85 × 11 = 935 de lei.
+- id: miv6d-5
+  at: final
+  sec: plan
+  t: match
+  q: Potrivește fiecare expresie cu operația.
+  pairs:
+  - - de 3 ori mai mult
+    - înmulțire
+  - - cu 5 mai puțin
+    - scădere
+  - - jumătate din
+    - împărțire
+  - - în total
+    - adunare
+  e: De ori → ×; cu mai puțin → −; jumătate → :; în total → +.
+- id: miv6d-6
+  at: final
+  sec: aplic
+  t: num
+  q: Un colet are 1 024 kg de mere. Se vinde un sfert în prima zi. Câte kg se vând?
+  a: 256
+  e: '1 024 : 4 = 256 kg.'
+- id: miv6d-7
+  at: final
+  sec: aplic
+  t: num
+  q: Adrian economisește 80 de lei pe lună, timp de 6 luni. Câți lei are după 6 luni?
+  a: 480
+  e: 80 × 6 = 480 de lei.
