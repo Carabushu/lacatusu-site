@@ -1,0 +1,154 @@
+slug: adunarea-scaderea-reale
+titlu: "Adunarea și scăderea numerelor reale"
+eticheta: "Matematică · Unitatea 1 · Lecția 4 din 9"
+intrebare: "De ce √2 + √2 se poate aduna, dar √2 + √3 nu?"
+intro: "Aduni și scazi numere reale, reduci **radicali asemenea**, aproximezi sume de iraționale și lucrezi cu **suma algebrică**."
+durata: cam 35 de minute
+descriere: "Adunarea și scăderea numerelor reale în clasa a VII-a: proprietățile adunării, reducerea radicalilor asemenea, scăderea ca adunare cu opusul, suma algebrică, aproximări și exemple rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Doi radicali asemenea se adună ca niște obiecte de același fel: 3 rădical din 2 plus 2 rădical din 2 egal 5 rădical din 2">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="100" font-size="40">3√2 + 2√2</text><text x="200" y="190" font-size="40" fill="#ffd166">= 5√2</text><text x="200" y="290" font-size="30">√2 + √3 rămâne</text><text x="200" y="340" font-size="28">√2 + √3</text></g>
+  </svg>
+desen_note:
+  "3√2 + 2√2": "Radicali asemenea: același număr (2) sub radical, deci se adună coeficienții 3 + 2."
+  "= 5√2": "Suma coeficienților înmulțește același radical: (3 + 2)√2 = 5√2."
+  "√2 + √3": "Radicalii nu sunt asemenea, deci suma nu se mai reduce."
+ghiceste:
+  intrebare: "Cât este √2 + √2?"
+  variante: "a) √4 · b) 2√2 · c) 2"
+  raspuns: |
+    **b) 2√2.** Ca la x + x = 2x, doi radicali la fel se adună: √2 + √2 = 2√2 ≈ 2,83. √4 = 2 ar fi un alt număr.
+sectiuni:
+- id: adunarea
+  titlu: "Adunarea numerelor reale"
+  toc: Adunarea
+  md: |
+    Prin adunarea a două numere reale a și b se obține **suma** a + b; a și b se numesc **termenii** sumei. Proprietățile sunt cele cunoscute de la numerele raționale:
+
+    :::cards
+    **Asociativă** (a + b) + c = a + (b + c)
+    **Comutativă** a + b = b + a
+    **Element neutru** a + 0 = 0 + a = a
+    **Opusul** a + (−a) = 0; opusul lui a este −a
+    :::
+
+    Exemplu: (√2 + 5) + (−√2) = 5, pentru că √2 și −√2 sunt opuse.
+
+    Suma a două iraționale poate fi rațională: √3 + (−√3) = 0 sau (2 + √5) + (3 − √5) = 5. Dar suma a două iraționale poate fi și irațională: √2 + √3.
+
+    [[mini]]
+- id: asemenea
+  titlu: "Radicali asemenea"
+  toc: Asemenea
+  md: |
+    Doi radicali sunt **asemenea** dacă, după simplificare, au **același număr sub radical**. Ei se adună ca niște termeni asemenea: **a√b + c√b = (a + c)√b**.
+
+    Exemple: 3√2 + 2√2 = 5√2; 2√3 − 7√3 = −5√3. Dacă radicalii nu par asemenea, **scoate factorii** de sub radical:
+
+    :::chain
+    - √12 + √27;
+    - √12 = 2√3 și √27 = 3√3;
+    - suma: 2√3 + 3√3 = **5√3**.
+    :::
+
+    Radicali care nu sunt asemenea (√2 + √3) **nu se pot reduce**: rămân scriși așa.
+
+    [[lab asemenea]]
+
+    :::sortare Se pot aduna într-un singur termen?
+    nota: Simplifică întâi radicalii, apoi compară numerele de sub radical.
+    cutii: da, sunt asemenea | nu, nu sunt asemenea
+    - √8 + √18 | 1 | 2√2 + 3√2 = 5√2
+    - √12 + √75 | 1 | 2√3 + 5√3 = 7√3
+    - √20 + √45 | 1 | 2√5 + 3√5 = 5√5
+    - 2√2 + 5√2 | 1 | același radical
+    - √2 + √3 | 2 | √2 și √3 sunt diferiți
+    - √12 + √8 | 2 | 2√3 și 2√2
+    - √5 + √10 | 2 | √5 și √10
+    - √18 + √27 | 2 | 3√2 și 3√3
+    :::
+
+    [[mini]]
+- id: scaderea
+  titlu: "Scăderea numerelor reale"
+  toc: Scăderea
+  md: |
+    :::box Scăderea
+    **Diferența** a − b este numărul real d cu a = b + d. Se calculează adunând **opusul** scăzătorului: **a − b = a + (−b)**.
+    :::
+
+    Exemple: 7√2 − 3√2 = 4√2; (2 + √5) − (√5 − 3) = 2 + √5 − √5 + 3 = 5.
+
+    O succesiune de adunări și scăderi este o **sumă algebrică**. Opusul unei sume algebrice se obține schimbând semnul **fiecărui** termen: −(2√3 − 7 + 5) = −2√3 + 7 − 5.
+
+    Aproximări: pentru a aproxima o sumă de iraționale, încadrezi fiecare termen. Din 1,41 < √2 < 1,42 și 1,73 < √3 < 1,74 rezultă 3,14 < √2 + √3 < 3,16. Cu mai multe zecimale, aproximarea e mai bună.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: reducerea termenilor
+    Calculează 2√12 − √27 + √75 − √3.
+    - Scoți factorii: 2√12 = 4√3; √27 = 3√3; √75 = 5√3.
+    - Rescrii: 4√3 − 3√3 + 5√3 − √3.
+    - Aduni coeficienții (4 − 3 + 5 − 1 = 5): **5√3**.
+    :::
+
+    :::randul Rândul tău: reducerea termenilor
+    Calculează (√27 + √12) : √3.
+    raspuns: 5
+    indiciu: Scoate factorii: √27 = 3√3 și √12 = 2√3.
+    rezolvare: √27 + √12 = 3√3 + 2√3 = 5√3, iar 5√3 : √3 = **5**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Mai întâi **scoate factorii** de sub radical, apoi caută radicali asemenea.
+    - Nu aduna numerele de sub radical: √2 + √3 ≠ √5.
+    - La scădere cu paranteză: −(a − b) = −a + b.
+    :::
+
+    :::box Calculatorul și forma exactă
+    Calculatorul arată doar o **aproximare** a lui √2 (ex. 1,414213562…). De aceea, la test, rezultatul „5√3” este mai exact decât 8,66 și se cere de obicei în forma exactă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Adunarea numerelor reale este **asociativă**, **comutativă**, are element neutru **0**, iar **opusul** lui a este −a."
+- "Radicalii **asemenea** (același număr sub radical, după simplificare) se adună: **a√b + c√b = (a + c)√b**."
+- "**√a + √b ≠ √(a + b)**: radicalii diferiți nu se reduc."
+- "**Scăderea**: a − b = a + (−b); opusul unei sume algebrice schimbă semnul **fiecărui** termen."
+- "Pentru sume de iraționale, **încadrezi** fiecare termen și aduni aproximările."
+greseli:
+- ["√2 + √3 = √5.", "Radicalii nu sunt asemenea: suma rămâne √2 + √3 ≈ 3,15, iar √5 ≈ 2,24."]
+- ["3√2 + 2√2 = 5√4.", "Se adună doar coeficienții: 3√2 + 2√2 = **5√2**."]
+- ["−(√2 − 3) = −√2 − 3.", "Schimbi semnul fiecărui termen: −√2 + 3."]
+- ["√8 + √2 nu se poate aduna.", "√8 = 2√2, deci √8 + √2 = 3√2."]
+glosar:
+- [radicali asemenea, "radicali cu același număr sub radical, după simplificare"]
+- [sumă algebrică, "o succesiune de adunări și scăderi"]
+- [termeni, "numerele care se adună"]
+- [opus, "numărul −a, care adunat cu a dă 0"]
+- [element neutru, "numărul care adunat nu schimbă nimic: 0"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 4."
+linkuri_subsol:
+- [reguli-radicali.html, "Lecția anterioară: Reguli de calcul cu radicali"]
+- [inmultirea-impartirea-reale.html, "Lecția următoare: Înmulțirea și împărțirea numerelor reale"]
+intrebari:
+- {id: "m1d-m1", at: adunarea, sec: adunarea, t: tf, q: "Opusul lui √5 este −√5.", a: true, e: "√5 + (−√5) = 0."}
+- {id: "m1d-m2", at: adunarea, sec: adunarea, t: num, q: "Calculează (3 + √7) + (2 − √7).", a: 5, e: "√7 și −√7 se reduc: 3 + 2 = 5."}
+- {id: "m1d-m3", at: asemenea, sec: asemenea, t: mcq, q: "5√3 + 2√3 =", o: ["7√6", "7√3", "10√3", "√21"], a: 1, e: "Se adună coeficienții: 5 + 2 = 7."}
+- {id: "m1d-m4", at: asemenea, sec: asemenea, t: mcq, q: "√12 + √27 =", o: ["√39", "5√3", "6√3", "5√6"], a: 1, e: "2√3 + 3√3 = 5√3."}
+- {id: "m1d-m5", at: scaderea, sec: scaderea, t: num, q: "9√2 − 4√2 − √2 = a√2. Cât este a?", a: 4, e: "9 − 4 − 1 = 4."}
+- {id: "m1d-m6", at: scaderea, sec: scaderea, t: tf, q: "−(2 − √3) = −2 + √3.", a: true, e: "Se schimbă semnul fiecărui termen."}
+- {id: "m1d-m7", at: probleme, sec: probleme, t: mcq, q: "√50 − √8 =", o: ["√42", "3√2", "5√2", "7√2"], a: 1, e: "5√2 − 2√2 = 3√2."}
+- {id: "m1d-m8", at: probleme, sec: probleme, t: tf, q: "√2 + √3 = √5.", a: false, e: "√2 + √3 ≈ 3,15, iar √5 ≈ 2,24."}
+- {id: "m1d-1", at: final, sec: asemenea, t: mcq, q: "√18 + √8 − √2 =", o: ["4√2", "√24", "6√2", "2√2"], a: 0, e: "3√2 + 2√2 − √2 = 4√2."}
+- {id: "m1d-2", at: final, sec: asemenea, t: tf, q: "√20 + √45 = 5√5.", a: true, e: "2√5 + 3√5 = 5√5."}
+- {id: "m1d-3", at: final, sec: scaderea, t: mcq, q: "Opusul sumei 2√3 − 7 + 5 este:", o: ["−2√3 + 7 − 5", "2√3 + 7 − 5", "−2√3 − 7 − 5", "2√3 − 7 + 5"], a: 0, e: "Se schimbă semnul fiecărui termen."}
+- {id: "m1d-4", at: final, sec: scaderea, t: num, q: "Calculează (2√5 + 3) − (2√5 − 4).", a: 7, e: "2√5 − 2√5 + 3 + 4 = 7."}
+- {id: "m1d-5", at: final, sec: adunarea, t: tf, q: "Suma a două numere iraționale este întotdeauna irațională.", a: false, e: "√2 + (−√2) = 0, care e rațional."}
+- {id: "m1d-6", at: final, sec: asemenea, t: match, q: "Reduce radicalii.", pairs: [["√8 + √18", "5√2"], ["√12 + √27", "5√3"], ["√20 + √5", "3√5"], ["√50 − √32", "√2"]], e: "2√2 + 3√2; 2√3 + 3√3; 2√5 + √5; 5√2 − 4√2."}
+- {id: "m1d-7", at: final, sec: probleme, t: num, q: "Calculează (√27 + √48) : √3.", a: 7, e: "3√3 + 4√3 = 7√3, iar 7√3 : √3 = 7."}
+- {id: "m1d-8", at: final, sec: scaderea, t: mcq, q: "Din 1,41 < √2 < 1,42 și 1,73 < √3 < 1,74 rezultă pentru √2 + √3:", o: ["3,14 < √2 + √3 < 3,16", "2,14 < √2 + √3 < 2,16", "3 < √2 + √3 < 3,1", "√2 + √3 = √5"], a: 0, e: "1,41 + 1,73 = 3,14 și 1,42 + 1,74 = 3,16."}

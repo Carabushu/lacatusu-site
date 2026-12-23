@@ -1,0 +1,148 @@
+slug: puterea-intreaga
+titlu: "Puterea cu exponent întreg a unui număr real. Ordinea efectuării operațiilor cu numere reale"
+eticheta: "Matematică · Unitatea 1 · Lecția 6 din 9"
+intrebare: "Cât este (√2)⁻⁴ și ce înseamnă un exponent negativ?"
+intro: "Ridici numere reale la puteri cu exponent **întreg**, aplici regulile de calcul cu puteri și ordonezi corect **operațiile** dintr-un exercițiu lung."
+durata: cam 40 de minute
+descriere: "Puterea cu exponent întreg a unui număr real în clasa a VII-a: puteri cu exponent natural, a⁰, a⁻ⁿ, regulile de calcul cu puteri, ordinea efectuării operațiilor și paranteze, cu exemple rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Puterile lui rădăcină din 2: exponentul pozitiv, zero și negativ">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="66" font-size="30">(√2)² = 2</text><text x="200" y="124" font-size="30">(√2)¹ = √2</text><text x="200" y="182" font-size="30" fill="#ffd166">(√2)⁰ = 1</text><text x="200" y="240" font-size="30">(√2)⁻¹ = 1/√2</text><text x="200" y="298" font-size="30">(√2)⁻² = 1/2</text><text x="200" y="360" font-size="26" fill="#ffd166">exponent −1 ⇒ inversul</text></g>
+  </svg>
+desen_note:
+  "(√2)² = 2": "Pătratul lui √2 este chiar 2."
+  "(√2)⁰ = 1": "Orice număr real nenul la puterea 0 este 1."
+  "(√2)⁻¹ = 1/√2": "Exponentul −1 dă inversul numărului."
+  "(√2)⁻² = 1/2": "(√2)⁻² = 1 / (√2)² = 1/2."
+ghiceste:
+  intrebare: "Cât este 2⁻³?"
+  variante: "a) −8 · b) 1/8 · c) −6"
+  raspuns: |
+    **b) 1/8.** Exponentul negativ nu face numărul negativ, ci îl **inversează**: 2⁻³ = 1/2³ = 1/8.
+sectiuni:
+- id: natural
+  titlu: "Puterea cu exponent natural"
+  toc: Exponent natural
+  md: |
+    Pentru un număr real a și un număr natural **n ≥ 2**, puterea **aⁿ** este produsul a n factori egali cu a: aⁿ = a · a · … · a (n factori). Prin convenție, a¹ = a, iar **a⁰ = 1** pentru a ≠ 0.
+
+    Exemple cu radicali: (√3)² = 3, (√3)³ = 3√3, (√3)⁴ = 9. Regula: puterile **pare** ale unui radical dau numere întregi, iar cele impare lasă un radical.
+
+    Pentru a·√b la o putere: **(a√b)ⁿ = aⁿ · (√b)ⁿ**. De exemplu (2√5)³ = 8 · 5√5 = 40√5 și (2√3)² = 4 · 3 = 12. Atenție la **semn**: (−2)⁴ = 16, dar −2⁴ = −16.
+
+    [[mini]]
+- id: negativ
+  titlu: "Exponentul întreg negativ"
+  toc: Exponent negativ
+  md: |
+    :::box Puterea cu exponent negativ
+    Pentru a ≠ 0 și n natural: **a⁻ⁿ = 1/aⁿ**. Exponentul negativ înseamnă **inversul puterii**.
+    :::
+
+    Exemple: 3⁻² = 1/9; (√2)⁻⁴ = 1/(√2)⁴ = 1/4; (−2)⁻³ = −1/8; **(a/b)⁻ⁿ = (b/a)ⁿ**, deci (2/3)⁻² = (3/2)² = 9/4.
+
+    Observă tiparul: la fiecare scădere cu 1 a exponentului, rezultatul se împarte la bază: 2³ = 8, 2² = 4, 2¹ = 2, 2⁰ = 1, 2⁻¹ = 1/2, 2⁻² = 1/4.
+
+    [[lab puteri]]
+
+    [[mini]]
+- id: reguli
+  titlu: "Reguli de calcul cu puteri"
+  toc: Reguli
+  md: |
+    Pentru x, y numere reale nenule și m, n numere **întregi**:
+
+    :::cards
+    **Produs, aceeași bază** xᵐ · xⁿ = xᵐ⁺ⁿ
+    **Cât, aceeași bază** xᵐ : xⁿ = xᵐ⁻ⁿ
+    **Puterea unei puteri** (xᵐ)ⁿ = xᵐⁿ
+    **Puterea unui produs** (x · y)ⁿ = xⁿ · yⁿ
+    **Puterea unui cât** (x : y)ⁿ = xⁿ : yⁿ
+    :::
+
+    Exemple: (√2)³ · (√2)⁵ = (√2)⁸ = 16; (√3)⁴ · (√3)⁻⁷ = (√3)⁻³ = 1/(3√3); ((√5)²)³ = 5³ = 125.
+
+    [[mini]]
+- id: ordine
+  titlu: "Ordinea efectuării operațiilor"
+  toc: Ordinea
+  md: |
+    :::chain
+    - Mai întâi **ridicările la putere** (operații de ordinul III);
+    - apoi **înmulțirile și împărțirile**, în ordinea în care sunt scrise (ordinul II);
+    - apoi **adunările și scăderile**, în ordinea scrierii (ordinul I).
+    :::
+
+    Dacă apar **paranteze**, calculezi mai întâi parantezele mici (rotunde), apoi cele drepte [ ], apoi acoladele { }. Exemplu: 2 · [3 + (√5)²] − 2³ = 2 · [3 + 5] − 8 = 16 − 8 = 8.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: puteri și ordinea operațiilor
+    Calculează (2√3)² + (√5)⁴ : 5 − 3⁻¹ · 3.
+    - Puterile: (2√3)² = 4 · 3 = 12; (√5)⁴ = 25; 3⁻¹ = 1/3.
+    - Înmulțirea și împărțirea: 25 : 5 = 5; 1/3 · 3 = 1.
+    - Adunarea și scăderea: 12 + 5 − 1 = **16**.
+    :::
+
+    :::randul Rândul tău: puteri
+    Calculează (3√2)² − (√3)⁴ + 2⁻² · 4.
+    raspuns: 10
+    indiciu: (3√2)² = 9 · 2 și (√3)⁴ = 3² = 9; 2⁻² = 1/4.
+    rezolvare: 18 − 9 + 1/4 · 4 = 18 − 9 + 1 = **10**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Exponentul negativ **inversează**, nu schimbă semnul: 2⁻³ = 1/8.
+    - Orice număr nenul la puterea 0 este **1**: (√7)⁰ = 1.
+    - (−a)ⁿ este pozitiv dacă n e par și negativ dacă n e impar.
+    - Respectă ordinea: puteri → ×, : → +, −; parantezele întâi.
+    :::
+
+    :::box Puteri ale lui 10 în viața de zi cu zi
+    Micimile se scriu cu exponenți negativi: un milimetru este 10⁻³ m, iar un nanometru 10⁻⁹ m. Sistemul internațional de unități (SI) folosește chiar prefixe pentru aceste puteri ale lui 10 (mili, micro, nano).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**aⁿ** = produs de n factori egali cu a; **a⁰ = 1** (a ≠ 0); **a¹ = a**."
+- "**a⁻ⁿ = 1/aⁿ**: exponentul negativ dă **inversul**; (a/b)⁻ⁿ = (b/a)ⁿ."
+- "Reguli: **xᵐ · xⁿ = xᵐ⁺ⁿ**, **xᵐ : xⁿ = xᵐ⁻ⁿ**, **(xᵐ)ⁿ = xᵐⁿ**, **(xy)ⁿ = xⁿyⁿ**."
+- "**(√a)² = a**; puterile pare ale unui radical sunt numere fără radical."
+- "**Ordinea**: puteri, apoi × și :, apoi + și −; parantezele întâi (rotunde, drepte, acolade)."
+greseli:
+- ["2⁻³ = −8.", "2⁻³ = 1/2³ = **1/8**."]
+- ["(−3)² = −9.", "(−3)² = 9, dar −3² = −9."]
+- ["2³ · 2⁴ = 2¹².", "Se **adună** exponenții: 2³ · 2⁴ = 2⁷."]
+- ["(√3)⁴ = 3√3.", "(√3)⁴ = ((√3)²)² = 3² = **9**."]
+glosar:
+- [exponent, "numărul care arată de câte ori se înmulțește baza"]
+- [bază, "numărul care se ridică la putere"]
+- [exponent întreg, "exponent număr întreg: pozitiv, zero sau negativ"]
+- [ordinea operațiilor, "puteri, apoi înmulțiri și împărțiri, apoi adunări și scăderi"]
+- [inversul unui număr, "numărul 1/a, care înmulțit cu a dă 1"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 6."
+- "[Metric prefix](https://en.wikipedia.org/wiki/Metric_prefix) (Wikipedia): prefixele SI mili (10⁻³), micro (10⁻⁶), nano (10⁻⁹)."
+linkuri_subsol:
+- [inmultirea-impartirea-reale.html, "Lecția anterioară: Înmulțirea și împărțirea numerelor reale"]
+- [rationalizarea.html, "Lecția următoare: Raționalizarea numitorului"]
+intrebari:
+- {id: "m1f-m1", at: natural, sec: natural, t: num, q: "Cât este (√3)⁴?", a: 9, e: "(√3)² = 3, deci (√3)⁴ = 3² = 9."}
+- {id: "m1f-m2", at: natural, sec: natural, t: mcq, q: "(2√5)² =", o: ["20", "10", "4√5", "2√25"], a: 0, e: "4 · 5 = 20."}
+- {id: "m1f-m3", at: negativ, sec: negativ, t: mcq, q: "3⁻² =", o: ["−9", "−6", "1/9", "1/6"], a: 2, e: "3⁻² = 1/3² = 1/9."}
+- {id: "m1f-m4", at: negativ, sec: negativ, t: tf, q: "(√7)⁰ = 1.", a: true, e: "Orice număr nenul la puterea 0 este 1."}
+- {id: "m1f-m5", at: reguli, sec: reguli, t: num, q: "Calculează (√2)³ · (√2)⁵.", a: 16, e: "(√2)⁸ = 2⁴ = 16."}
+- {id: "m1f-m6", at: reguli, sec: reguli, t: mcq, q: "(5²)³ =", o: ["5⁵", "5⁶", "25³ = 5⁸", "5⁹"], a: 1, e: "(xᵐ)ⁿ = xᵐⁿ = 5⁶."}
+- {id: "m1f-m7", at: ordine, sec: ordine, t: num, q: "Calculează 2 + 3 · 2².", a: 14, e: "Întâi puterea: 3 · 4 = 12, apoi 2 + 12."}
+- {id: "m1f-m8", at: probleme, sec: probleme, t: mcq, q: "(2/3)⁻² =", o: ["4/9", "9/4", "−4/9", "−9/4"], a: 1, e: "(2/3)⁻² = (3/2)² = 9/4."}
+- {id: "m1f-1", at: final, sec: negativ, t: mcq, q: "(√2)⁻⁴ =", o: ["1/4", "−4", "4", "−1/4"], a: 0, e: "1/(√2)⁴ = 1/4."}
+- {id: "m1f-2", at: final, sec: reguli, t: tf, q: "2³ · 2⁴ = 2¹².", a: false, e: "Se adună exponenții: 2⁷."}
+- {id: "m1f-3", at: final, sec: natural, t: tf, q: "(−2)⁴ = −2⁴.", a: false, e: "(−2)⁴ = 16, iar −2⁴ = −16."}
+- {id: "m1f-4", at: final, sec: reguli, t: num, q: "Calculează (√5)⁴ : (√5)².", a: 5, e: "(√5)² = 5."}
+- {id: "m1f-5", at: final, sec: ordine, t: num, q: "Calculează 20 − 2 · [3 + (√4)²].", a: 6, e: "(√4)² = 4; 3 + 4 = 7; 2 · 7 = 14; 20 − 14 = 6."}
+- {id: "m1f-6", at: final, sec: negativ, t: match, q: "Calculează puterea.", pairs: [["2⁻²", "1/4"], ["(−2)³", "−8"], ["5⁰", "1"], ["(1/2)⁻³", "8"]], e: "1/2²; (−2)(−2)(−2); orice la 0; (2/1)³."}
+- {id: "m1f-7", at: final, sec: probleme, t: num, q: "Calculează (3√2)² − 2⁻¹ · 4.", a: 16, e: "18 − 2 = 16."}
+- {id: "m1f-8", at: final, sec: negativ, t: tf, q: "Un număr real nenul la o putere negativă este întotdeauna negativ.", a: false, e: "2⁻³ = 1/8 este pozitiv."}

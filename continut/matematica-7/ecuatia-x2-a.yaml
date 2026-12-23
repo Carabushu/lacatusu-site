@@ -1,0 +1,161 @@
+slug: ecuatia-x2-a
+titlu: "Ecuația de forma x² = a, unde a ∈ ℝ"
+eticheta: "Matematică · Unitatea 1 · Lecția 9 din 9"
+intrebare: "Câte numere au pătratul egal cu 9? Și cu −9?"
+intro: "Rezolvi ecuația **x² = a** în mulțimea numerelor reale: afli când are **două soluții**, când **una** și când **niciuna**, și reduci alte ecuații la această formă."
+durata: cam 30 de minute
+descriere: "Ecuația x² = a în clasa a VII-a: soluții în mulțimea numerelor reale, cazurile a > 0, a = 0 și a < 0, ecuații care se reduc la x² = a, mulțimea soluțiilor S, cu exemple rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Parabola y egal x pătrat taie dreapta y egal 9 în două puncte, cu abscisele minus 3 și 3">
+  <line x1="30" y1="330" x2="370" y2="330" stroke="#fff" stroke-width="3"/><line x1="200" y1="40" x2="200" y2="340" stroke="#fff" stroke-width="3"/>
+  <path d="M90 60 Q200 600 310 60" fill="none" stroke="#ffd166" stroke-width="5"/>
+  <line x1="40" y1="130" x2="360" y2="130" stroke="#fff" stroke-width="3" stroke-dasharray="8 6"/>
+  <circle cx="130" cy="130" r="9" fill="#fff"/><circle cx="270" cy="130" r="9" fill="#fff"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle"><text x="110" y="110">−3</text><text x="290" y="110">3</text><text x="200" y="378" fill="#ffd166" font-size="28">x² = 9 ⇒ x = ±3</text></g>
+  </svg>
+desen_note:
+  "−3": "Una dintre cele două soluții ale ecuației x² = 9: (−3)² = 9."
+  "3": "Cealaltă soluție: 3² = 9."
+  "x² = 9 ⇒ x = ±3": "Ecuația x² = a, cu a > 0, are două soluții opuse: √a și −√a."
+ghiceste:
+  intrebare: "Câte numere reale x verifică ecuația x² = 16?"
+  variante: "a) niciunul · b) unul (4) · c) două (4 și −4)"
+  raspuns: |
+    **c)** 4² = 16 și (−4)² = 16. De aceea ecuația x² = a, cu a > 0, are două soluții opuse: **√a** și **−√a**. Dar x² = −16 nu are soluții reale.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: ecuatia
+  titlu: "Ce înseamnă să rezolvi x² = a"
+  toc: Ecuația
+  md: |
+    A **rezolva ecuația x² = a în ℝ** înseamnă a găsi **toate** numerele reale x pentru care egalitatea e adevărată. Aceste numere se numesc **soluțiile** ecuației, iar mulțimea lor se notează de obicei cu **S**.
+
+    Exemple: x² = 25 ⇒ x = 5 sau x = −5, deci **S = {−5; 5}**. x² = 2 ⇒ x = √2 sau x = −√2, deci S = {−√2; √2}.
+
+    :::sortare Câte soluții reale are?
+    nota: Gândește-te la semnul lui a.
+    cutii: nicio soluție | o soluție | două soluții
+    - x² = −4 | 1 | un pătrat nu e negativ
+    - x² = −1 | 1 | un pătrat nu e negativ
+    - x² = −√2 | 1 | −√2 este negativ
+    - x² = 0 | 2 | doar x = 0
+    - x² = 49 | 3 | x = ±7
+    - x² = 3 | 3 | x = ±√3
+    - x² = 0,25 | 3 | x = ±0,5
+    - x² = 12 | 3 | x = ±2√3
+    :::
+
+    [[mini]]
+- id: cazuri
+  titlu: "Cele trei cazuri"
+  toc: Cazuri
+  md: |
+    :::box Soluțiile ecuației x² = a
+    1. Dacă **a < 0**, ecuația **nu are soluții** reale (un pătrat nu e negativ): S = ∅.
+    2. Dacă **a = 0**, are o **singură soluție**: x = 0.
+    3. Dacă **a > 0**, are **două soluții**: x₁ = √a și x₂ = −√a, adică **x = ±√a**.
+    :::
+
+    Dacă a nu e pătrat perfect, simplifici radicalul: x² = 12 ⇒ x = ±√12 = ±2√3.
+
+    Cum vezi asta pe grafic: soluțiile sunt abscisele punctelor în care dreapta y = a taie parabola y = x².
+
+    [[lab parabola]]
+
+    [[lab pasi]]
+
+    [[mini]]
+- id: reducere
+  titlu: "Ecuații care se reduc la x² = a"
+  toc: Reducere
+  md: |
+    Multe ecuații devin x² = a după câteva calcule: muți termenii și împarți.
+
+    :::chain
+    - 2x² + 15 = 35;
+    - 2x² = 35 − 15 = 20;
+    - x² = 10;
+    - x = ±√10, deci **S = {−√10; √10}**.
+    :::
+
+    Dacă un pătrat de forma **(x − b)²** este egal cu a > 0, atunci x − b = ±√a. Exemplu: (x − 3)² = 16 ⇒ x − 3 = 4 sau x − 3 = −4 ⇒ x = 7 sau x = −1.
+
+    Dacă după reducere obții x² = număr negativ, ecuația nu are soluții în ℝ.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: ecuație care se reduce
+    Rezolvă în ℝ ecuația 2x² + 15 = 35.
+    - Scazi 15 din ambii membri: 2x² = 20.
+    - Împarți la 2: x² = 10.
+    - 10 > 0, deci x = √10 sau x = −√10.
+    - Mulțimea soluțiilor: **S = {−√10; √10}**.
+    :::
+
+    :::randul Rândul tău: ecuație care se reduce
+    Rezolvă în ℝ ecuația 3x² − 7 = 41. Care este soluția pozitivă?
+    raspuns: 4
+    indiciu: Aduni 7 și împarți la 3: obții x² = 16.
+    rezolvare: 3x² = 48, deci x² = 16 și x = ±4. Soluția pozitivă este **4**.
+    :::
+
+    :::box Exemplu rezolvat: ecuație fără soluții
+    Câte soluții reale are x² + 5 = 1?
+
+    **Rezolvare.** x² = 1 − 5 = −4 < 0. Un pătrat nu poate fi negativ, deci ecuația **nu are soluții** în ℝ: S = ∅.
+    :::
+
+    :::box Sfaturi pentru test
+    - Nu uita **ambele** soluții: ±√a (la x² = a, a > 0).
+    - Scrie mulțimea soluțiilor: S = {…}. Dacă nu există, S = ∅.
+    - Simplifică radicalul din soluție dacă se poate: ±√18 = ±3√2.
+    - Verifică prin înlocuire în ecuația inițială.
+    :::
+
+    :::ro Gazeta Matematică
+    **Gazeta Matematică** apare în România din **1895** și publică probleme și soluții trimise de elevi și profesori.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "A rezolva **x² = a** în **ℝ** înseamnă a afla toate numerele reale cu pătratul a; mulțimea lor este **S**."
+- "**a < 0**: **nicio soluție** (S = ∅); **a = 0**: **x = 0**; **a > 0**: **două soluții** x = ±√a."
+- "Ecuațiile ca **2x² + 15 = 35** se reduc la x² = a prin mutarea termenilor și împărțire."
+- "**(x − b)² = a** (a > 0) ⇒ x − b = ±√a."
+- "Soluțiile se **simplifică** (±√12 = ±2√3) și se pot **verifica** prin înlocuire."
+greseli:
+- ["x² = 9 ⇒ x = 3.", "Sunt **două** soluții: x = 3 și x = −3, S = {−3; 3}."]
+- ["x² = −4 ⇒ x = −2.", "x² nu poate fi negativ: **S = ∅**."]
+- ["x² = 10 ⇒ x = 5.", "Nu împărți la 2: x = ±√10, iar √10 este irațional."]
+- ["√(x²) = x oricând.", "√(x²) = |x|; pentru x = −3, √9 = 3."]
+glosar:
+- [ecuație, "egalitate cu o necunoscută"]
+- [soluție, "valoarea necunoscutei care face egalitatea adevărată"]
+- [mulțimea soluțiilor, "mulțimea S a tuturor soluțiilor ecuației"]
+- [mulțime vidă, "mulțimea fără elemente, notată ∅"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 9."
+- "[Gazeta Matematică](https://ro.wikipedia.org/wiki/Gazeta_Matematic%C4%83) (Wikipedia): revistă apărută din 1895."
+linkuri_subsol:
+- [media-ponderata-geometrica.html, "Lecția anterioară: Media ponderată și media geometrică"]
+- [numere-reale.html, "Recapitulare: Mulțimea numerelor reale"]
+intrebari:
+- {id: "m1i-m1", at: ecuatia, sec: ecuatia, t: mcq, q: "Soluțiile ecuației x² = 49 în ℝ:", o: ["7", "−7", "−7 și 7", "49"], a: 2, e: "x = ±7."}
+- {id: "m1i-m2", at: ecuatia, sec: ecuatia, t: tf, q: "Ecuația x² = −9 are soluții reale.", a: false, e: "Un pătrat nu e negativ."}
+- {id: "m1i-m3", at: cazuri, sec: cazuri, t: mcq, q: "Ecuația x² = 0 are:", o: ["nicio soluție", "o soluție", "două soluții", "infinit de multe"], a: 1, e: "Doar x = 0."}
+- {id: "m1i-m4", at: cazuri, sec: cazuri, t: mcq, q: "x² = 12 are soluțiile:", o: ["±6", "±2√3", "±3√2", "±12"], a: 1, e: "√12 = 2√3."}
+- {id: "m1i-m5", at: reducere, sec: reducere, t: num, q: "Rezolvă 5x² = 45. Care e soluția pozitivă?", a: 3, e: "x² = 9, x = ±3."}
+- {id: "m1i-m6", at: reducere, sec: reducere, t: tf, q: "Ecuația x² + 3 = 1 nu are soluții reale.", a: true, e: "x² = −2."}
+- {id: "m1i-m7", at: probleme, sec: probleme, t: mcq, q: "Soluțiile ecuației (x − 3)² = 16:", o: ["7 și −1", "7 și 1", "19 și −13", "4"], a: 0, e: "x − 3 = ±4."}
+- {id: "m1i-1", at: final, sec: cazuri, t: tf, q: "Dacă a > 0, ecuația x² = a are două soluții opuse.", a: true, e: "√a și −√a."}
+- {id: "m1i-2", at: final, sec: reducere, t: mcq, q: "Mulțimea soluțiilor ecuației 2x² + 15 = 35 este:", o: ["{−√10; √10}", "{√10}", "{−5; 5}", "∅"], a: 0, e: "x² = 10."}
+- {id: "m1i-3", at: final, sec: ecuatia, t: match, q: "Potrivește ecuația cu numărul de soluții reale.", pairs: [["x² = −1", "nicio soluție"], ["x² = 0", "o soluție"], ["x² = 1", "două soluții"], ["x² = −√3", "nicio soluție"]], e: "Pătratul nu e negativ; doar 0 are o soluție."}
+- {id: "m1i-4", at: final, sec: reducere, t: num, q: "Rezolvă 4x² − 5 = 11. Care e soluția pozitivă?", a: 2, e: "4x² = 16, x² = 4, x = ±2."}
+- {id: "m1i-5", at: final, sec: reducere, t: num, q: "Cât este suma pătratelor soluțiilor ecuației x² = 7?", a: 14, e: "Cele două soluții sunt ±√7, iar 7 + 7 = 14."}
+- {id: "m1i-6", at: final, sec: cazuri, t: tf, q: "Ecuația x² = 2 are soluțiile ±√2.", a: true, e: "√2 este irațional, dar e soluție."}
+- {id: "m1i-7", at: final, sec: reducere, t: mcq, q: "Câte soluții reale are x² + 4 = 0?", o: ["0", "1", "2", "4"], a: 0, e: "x² = −4."}
+- {id: "m1i-8", at: final, sec: probleme, t: num, q: "Aria unui pătrat este 49 cm². Câți cm are latura?", a: 7, e: "Latura e pozitivă: √49 = 7."}

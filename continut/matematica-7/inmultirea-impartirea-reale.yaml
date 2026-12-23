@@ -1,0 +1,136 @@
+slug: inmultirea-impartirea-reale
+titlu: "Înmulțirea și împărțirea numerelor reale"
+eticheta: "Matematică · Unitatea 1 · Lecția 5 din 9"
+intrebare: "Cât este (√5 + 2)(√5 − 2) și de ce iese un număr atât de curat?"
+intro: "Înmulțești și împarți numere reale cu radicali, folosești **distributivitatea** și **formulele de calcul prescurtat** și afli ce este **inversul** unui număr real."
+durata: cam 40 de minute
+descriere: "Înmulțirea și împărțirea numerelor reale în clasa a VII-a: produsul a√b·c√d, proprietățile, distributivitatea, formule de calcul prescurtat, inversul unui număr real, câtul, cu exemple rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Produsul suma ori diferența a doi termeni cu radical dă un număr întreg: rădical din 5 plus 2 ori rădical din 5 minus 2 este 1">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="100" font-size="30">(√5 + 2)(√5 − 2)</text><text x="200" y="170" font-size="26" fill="#ffd166">= (√5)² − 2²</text><text x="200" y="240" font-size="30">= 5 − 4</text><text x="200" y="320" font-size="52" fill="#ffd166">= 1</text></g>
+  </svg>
+desen_note:
+  "(√5 + 2)(√5 − 2)": "Produs de forma (a + b)(a − b), cu a = √5 și b = 2."
+  "= (√5)² − 2²": "Formula (a + b)(a − b) = a² − b² înlătură radicalul."
+  "= 5 − 4": "(√5)² = 5, iar 2² = 4."
+ghiceste:
+  intrebare: "Cât este √3 · √12?"
+  variante: "a) √15 · b) 6 · c) 36"
+  raspuns: |
+    **b) 6.** √3 · √12 = √(3 · 12) = √36 = 6. Radicalii se înmulțesc „sub un singur radical”.
+sectiuni:
+- id: inmultirea
+  titlu: "Înmulțirea numerelor reale"
+  toc: Înmulțirea
+  md: |
+    Prin înmulțirea a două numere reale a și b se obține **produsul** a · b; a și b sunt **factorii**. Proprietățile sunt cele de la numerele raționale:
+
+    :::cards
+    **Asociativă** (a · b) · c = a · (b · c)
+    **Comutativă** a · b = b · a
+    **Element neutru** a · 1 = a
+    **Distributivă** a · (b + c) = a · b + a · c
+    :::
+
+    Dacă un factor e 0, produsul e 0; dacă produsul e 0, cel puțin un factor e 0. Pentru numere cu radicali: **a√b · c√d = a · c · √(b · d)** (b, d ≥ 0). Coeficienții se înmulțesc între ei, radicalii între ei.
+
+    Exemple: 2√3 · 5√2 = 10√6; √6 · √3 = √18 = 3√2; (3√2)² = 9 · 2 = 18.
+
+    [[mini]]
+- id: distributiva
+  titlu: "Distributivitatea și calculul prescurtat"
+  toc: Distributivitate
+  md: |
+    Cu **distributivitatea** desfaci parantezele: √3 · (√3 + √2) = 3 + √6. Formulele de calcul prescurtat rămân valabile pentru numere reale:
+
+    :::cards
+    **(a + b)(a − b)** = a² − b²
+    **(a + b)²** = a² + 2ab + b²
+    **(a − b)²** = a² − 2ab + b²
+    :::
+
+    Exemple: (2 + √3)² = 4 + 4√3 + 3 = 7 + 4√3. (√7 + 3)(√7 − 3) = 7 − 9 = −2. (√2 − 1)² = 2 − 2√2 + 1 = 3 − 2√2.
+
+    [[mini]]
+- id: impartirea
+  titlu: "Împărțirea numerelor reale"
+  toc: Împărțirea
+  md: |
+    **Câtul** a : b (b ≠ 0) este numărul c cu a = b · c. Se calculează înmulțind deîmpărțitul cu **inversul** împărțitorului: **a : b = a · (1/b)**. Inversul unui număr nenul b este **1/b** și **b · (1/b) = 1**.
+
+    Exemple: inversul lui √2 este 1/√2 (iar √2 · 1/√2 = 1); inversul lui −5 este −1/5. Pentru radicali: **a√b : (c√d) = (a/c) · √(b/d)** (c ≠ 0, d > 0).
+
+    Exemplu: 12√6 : (4√3) = 3√2. Iar pentru 6 : √3 = 6√3/3 = 2√3 vei învăța scrierea fără radical la numitor, la lecția despre **raționalizare**.
+
+    [[lab produs]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: calcul prescurtat
+    Calculează (√5 + 2)(√5 − 2) + (√3 − 1)².
+    - Prima parte: (√5)² − 2² = 5 − 4 = 1.
+    - A doua: (√3)² − 2√3 + 1 = 3 − 2√3 + 1 = 4 − 2√3.
+    - Suma: 1 + 4 − 2√3 = **5 − 2√3**.
+    :::
+
+    :::randul Rândul tău: calcul prescurtat
+    Calculează (√7 + 3)(√7 − 3).
+    raspuns: -2
+    indiciu: Folosește (a + b)(a − b) = a² − b².
+    rezolvare: (√7)² − 3² = 7 − 9 = **−2**.
+    :::
+
+    :::box Sfaturi pentru test
+    - (√a)² = a, pentru a ≥ 0: așa dispare radicalul.
+    - (a + b)² ≠ a² + b²: nu uita termenul din mijloc 2ab.
+    - Simplifică rezultatul: 2√3 · 3√3 = 6 · 3 = 18.
+    :::
+
+    :::box De ce contează formula diferenței de pătrate
+    Ea este cheia pentru **raționalizare**: un numitor ca √3 + 1 se rezolvă amplificând cu **√3 − 1**, pentru a obține diferența de pătrate.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**a√b · c√d = ac√(bd)**: coeficienții între ei, radicalii între ei."
+- "Înmulțirea este **asociativă**, **comutativă**, are element neutru **1** și este **distributivă** față de adunare."
+- "**(a + b)(a − b) = a² − b²**, **(a ± b)² = a² ± 2ab + b²**."
+- "**(√a)² = a** pentru a ≥ 0; produsul e 0 doar dacă un factor e 0."
+- "Împărțirea înseamnă înmulțire cu **inversul**: **a : b = a · (1/b)**."
+greseli:
+- ["(√3 + 1)² = 3 + 1 = 4.", "(√3 + 1)² = 3 + 2√3 + 1 = 4 + 2√3."]
+- ["2√3 · 3√3 = 6√3.", "2 · 3 · √3 · √3 = 6 · 3 = **18**."]
+- ["(√a)² = 2√a.", "(√a)² = **a**."]
+- ["Inversul lui 3 este −3.", "Opusul lui 3 este −3; **inversul** lui 3 este 1/3."]
+glosar:
+- [produs, "rezultatul înmulțirii"]
+- [factori, "numerele care se înmulțesc"]
+- [distributivitate, "a · (b + c) = a · b + a · c"]
+- [calcul prescurtat, "formule ca (a + b)(a − b) = a² − b²"]
+- [invers, "numărul 1/b, care înmulțit cu b dă 1"]
+- [cât, "rezultatul împărțirii"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 5."
+linkuri_subsol:
+- [adunarea-scaderea-reale.html, "Lecția anterioară: Adunarea și scăderea numerelor reale"]
+- [puterea-intreaga.html, "Lecția următoare: Puterea cu exponent întreg"]
+intrebari:
+- {id: "m1e-m1", at: inmultirea, sec: inmultirea, t: num, q: "Calculează 2√3 · 3√3.", a: 18, e: "2 · 3 · 3 = 18."}
+- {id: "m1e-m2", at: inmultirea, sec: inmultirea, t: mcq, q: "√6 · √3 =", o: ["√9", "3√2", "2√3", "9"], a: 1, e: "√18 = 3√2."}
+- {id: "m1e-m3", at: distributiva, sec: distributiva, t: num, q: "Calculează (√3 + 1)(√3 − 1).", a: 2, e: "3 − 1 = 2."}
+- {id: "m1e-m4", at: distributiva, sec: distributiva, t: mcq, q: "(2 + √3)² =", o: ["4 + 3", "7 + 4√3", "7 + 2√3", "4 + 3√3"], a: 1, e: "4 + 4√3 + 3."}
+- {id: "m1e-m5", at: impartirea, sec: impartirea, t: tf, q: "Inversul lui 5 este −5.", a: false, e: "Inversul lui 5 este 1/5."}
+- {id: "m1e-m6", at: impartirea, sec: impartirea, t: num, q: "12√6 : (4√3) = a√2. Cât este a?", a: 3, e: "(12/4) · √(6/3) = 3√2."}
+- {id: "m1e-m7", at: probleme, sec: probleme, t: mcq, q: "(√5)² =", o: ["5", "2√5", "25", "√10"], a: 0, e: "Pătratul rădăcinii este numărul."}
+- {id: "m1e-m8", at: probleme, sec: probleme, t: tf, q: "(a + b)² = a² + b².", a: false, e: "(a + b)² = a² + 2ab + b²."}
+- {id: "m1e-1", at: final, sec: distributiva, t: num, q: "Calculează (√10 + 2)(√10 − 2).", a: 6, e: "10 − 4 = 6."}
+- {id: "m1e-2", at: final, sec: distributiva, t: mcq, q: "(√2 − 1)² =", o: ["3 − 2√2", "1", "3 + 2√2", "2 − 1"], a: 0, e: "2 − 2√2 + 1 = 3 − 2√2."}
+- {id: "m1e-3", at: final, sec: inmultirea, t: match, q: "Calculează produsul.", pairs: [["√2 · √8", "4"], ["√3 · √6", "3√2"], ["2√2 · 3√2", "12"], ["√5 · √5", "5"]], e: "√16; √18; 6 · 2; 5."}
+- {id: "m1e-4", at: final, sec: inmultirea, t: tf, q: "Dacă a · b = 0, atunci a = 0 sau b = 0.", a: true, e: "Proprietatea produsului nul."}
+- {id: "m1e-5", at: final, sec: impartirea, t: mcq, q: "Inversul lui −5 este:", o: ["5", "−1/5", "1/5", "−5"], a: 1, e: "(−5) · (−1/5) = 1."}
+- {id: "m1e-6", at: final, sec: impartirea, t: num, q: "Calculează √48 : √3.", a: 4, e: "√16 = 4."}
+- {id: "m1e-7", at: final, sec: probleme, t: num, q: "Calculează (√7 − 2)(√7 + 2) + 5.", a: 8, e: "7 − 4 + 5 = 8."}
+- {id: "m1e-8", at: final, sec: distributiva, t: mcq, q: "√3 · (√3 + √2) =", o: ["3 + √6", "√3 + √6", "3√5", "3 + √5"], a: 0, e: "√3·√3 + √3·√2 = 3 + √6."}

@@ -1,0 +1,168 @@
+slug: reguli-radicali
+titlu: "Reguli de calcul cu radicali"
+eticheta: "Matematică · Unitatea 1 · Lecția 3 din 9"
+intrebare: "Cum faci ca √72 să arate mai simplu?"
+intro: "Înveți regulile **produsului** și **câtului** de radicali, scoți și introduci **factori sub radical** și afli de ce radicalul unei sume **nu** este suma radicalilor."
+durata: cam 40 de minute
+descriere: "Reguli de calcul cu radicali în clasa a VII-a: radicalul produsului și al câtului, scoaterea și introducerea factorilor sub radical, descompunerea în factori primi, radicalul sumei, cu exemple rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Rădical din 72 devine 6 rădical din 2 prin scoaterea factorilor sub radical">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="90" font-size="48">√72</text><text x="200" y="168" font-size="28" fill="#ffd166">72 = 36 · 2</text><text x="200" y="236" font-size="30">√(36 · 2)</text><text x="200" y="320" font-size="48" fill="#ffd166">6√2</text></g>
+  <path d="M200 106V138M200 182V208M200 252V280" stroke="#fff" stroke-width="4" stroke-linecap="round" marker-end="none"/>
+  </svg>
+desen_note:
+  "√72": "Radicalul de la care pornim; 72 nu e pătrat perfect, dar are un factor pătrat perfect."
+  "72 = 36 · 2": "Descompunem 72 în produs cu un pătrat perfect: 36 = 6²."
+  "√(36 · 2)": "Radicalul produsului este produsul radicalilor: √36 · √2."
+  "6√2": "Rezultatul simplificat: factorul 6 a ieșit de sub radical."
+ghiceste:
+  intrebare: "Cât este √9 · √16?"
+  variante: "a) 7 · b) 12 · c) 25"
+  raspuns: |
+    **b) 12.** √9 · √16 = 3 · 4 = 12 = √144 = √(9 · 16). Radicalul produsului este produsul radicalilor. Atenție însă: √(9 + 16) = 5, nu 7!
+sectiuni:
+- id: produs
+  titlu: "Radicalul produsului"
+  toc: Produs
+  md: |
+    :::box Radicalul unui produs
+    Pentru a ≥ 0 și b ≥ 0: **√a · √b = √(a · b)**, adică √(a · b) = √a · √b (descompunerea unui radical în produs de radicali).
+    :::
+
+    Exemple: √4 · √9 = 2 · 3 = 6 = √36; √2 · √8 = √16 = 4; √3 · √12 = √36 = 6.
+
+    Regula e utilă și invers: ca să calculezi √(36 · 25), spargi în √36 · √25 = 6 · 5 = 30.
+
+    [[mini]]
+- id: cat
+  titlu: "Radicalul câtului"
+  toc: Cât
+  md: |
+    :::box Radicalul unui cât
+    Pentru a ≥ 0 și b > 0: **√a : √b = √(a : b)**, adică √(a/b) = √a / √b.
+    :::
+
+    Exemple: √50 : √2 = √25 = 5; √(9/16) = 3/4; √(72 : 8) = √9 = 3.
+
+    :::box Radicalul sumei NU se desparte
+    **√(a + b) ≠ √a + √b**. Verifică: a = 16, b = 25: √(16 + 25) = √41 ≈ 6,40, dar √16 + √25 = 4 + 5 = 9. La fel pentru diferență.
+    :::
+
+    [[mini]]
+- id: scoatere
+  titlu: "Scoaterea factorilor de sub radical"
+  toc: Scoatere
+  md: |
+    :::box Scoaterea factorilor
+    Pentru a ≥ 0 și b ≥ 0: **√(a² · b) = a · √b**. Factorul **a** a ieșit de sub radical.
+    :::
+
+    Dacă numărul de sub radical nu arată gata, îl **descompui în factori primi** și scoți câte o pereche de factori egali:
+
+    :::chain
+    - 72 = 2 · 2 · 2 · 3 · 3 = 2³ · 3²;
+    - √72 = √(2² · 3² · 2);
+    - perechile ies: 2 · 3 · √2 = **6√2**.
+    :::
+
+    [[lab pasi]]
+
+    Alte exemple: √12 = √(2² · 3) = 2√3; √300 = √(10² · 3) = 10√3. Pentru un număr negativ în față: √((−5)² · 3) = |−5| · √3 = 5√3.
+
+    Joacă-te cu perechile de factori:
+
+    [[lab scoatere]]
+
+    [[mini]]
+- id: introducere
+  titlu: "Introducerea factorilor sub radical"
+  toc: Introducere
+  md: |
+    Operația inversă: **a · √b = √(a² · b)**, pentru a, b ≥ 0. Factorul din față se ridică la pătrat și intră sub radical.
+
+    Exemple: 3√11 = √(9 · 11) = √99; 7√3 = √(49 · 3) = √147; 2√5 = √20.
+
+    Utilă la comparări: care e mai mare, 3√2 sau 2√5? 3√2 = √18, 2√5 = √20 și 18 < 20, deci 3√2 < 2√5.
+
+    :::sortare Scoate sau introdu?
+    nota: Hotărăște ce operație ai nevoie.
+    cutii: se scoate un factor | se introduce un factor
+    - √48 → 4√3 | 1 | 48 = 16 · 3
+    - √75 → 5√3 | 1 | 75 = 25 · 3
+    - √200 → 10√2 | 1 | 200 = 100 · 2
+    - 2√6 → √24 | 2 | 2² · 6 = 24
+    - 5√2 → √50 | 2 | 5² · 2 = 50
+    - 10√3 → √300 | 2 | 10² · 3 = 300
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: produs și cât
+    Calculează √8 · √50 − √(98 : 2).
+    - Produsul: √8 · √50 = √400 = 20.
+    - Câtul: √(98 : 2) = √49 = 7.
+    - Diferența: 20 − 7 = **13**.
+    :::
+
+    :::randul Rândul tău: produs și cât
+    Calculează √18 · √32 : √9.
+    raspuns: 8
+    indiciu: Înmulțește sub un singur radical, apoi împarte la 3.
+    rezolvare: √18 · √32 = √576 = 24, iar 24 : √9 = 24 : 3 = **8**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Nu uita să simplifici rezultatul: √8 ⇒ 2√2.
+    - Dacă un radical dă un număr natural, calculează-l direct: √36 = 6.
+    - La descompunere, scoate **perechi** de factori egali; factorul rămas fără pereche rămâne sub radical.
+    :::
+
+    :::box De unde vine semnul √
+    Semnul √ a apărut tipărit într-o formă apropiată de cea de azi în **1525**, în cartea de algebră a matematicianului german Christoff Rudolff. Înainte, rădăcina pătrată era notată cu litera R (de la „radix”, rădăcină).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**√a · √b = √(a · b)** (a, b ≥ 0): radicalul produsului este produsul radicalilor."
+- "**√a : √b = √(a : b)** (a ≥ 0, b > 0): radicalul câtului este câtul radicalilor."
+- "**√(a + b) ≠ √a + √b**: radicalul **sumei** nu se desparte."
+- "**Scoaterea factorilor**: √(a² · b) = a√b; descompui în **factori primi** și scoți perechile."
+- "**Introducerea factorilor**: a√b = √(a² · b), pentru a, b ≥ 0."
+greseli:
+- ["√(9 + 16) = √9 + √16 = 7.", "√(9 + 16) = √25 = 5; radicalul sumei nu se desparte în suma radicalilor."]
+- ["√72 = 2√36.", "Scoți un factor **pătrat perfect**: √72 = √(36 · 2) = 6√2."]
+- ["3√2 = √6.", "Factorul din față se ridică la pătrat: 3√2 = √(9 · 2) = √18."]
+- ["√8 = 4.", "√8 = 2√2 ≈ 2,83; 4 ar fi √16."]
+glosar:
+- [descompunere în factori primi, "scrierea unui număr ca produs de numere prime"]
+- [scoaterea factorilor de sub radical, "scrierea √(a²·b) ca a√b"]
+- [introducerea factorilor sub radical, "scrierea a√b ca √(a²·b)"]
+- [radicalul produsului, "√(a·b) = √a · √b"]
+- [radicalul câtului, "√(a:b) = √a : √b"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 3."
+- "[Radical symbol](https://en.wikipedia.org/wiki/Radical_symbol) (Wikipedia): istoricul semnului √, Christoff Rudolff, 1525."
+linkuri_subsol:
+- [multimea-reale.html, "Lecția anterioară: Mulțimea numerelor reale"]
+- [adunarea-scaderea-reale.html, "Lecția următoare: Adunarea și scăderea numerelor reale"]
+intrebari:
+- {id: "m1c-m1", at: produs, sec: produs, t: num, q: "Cât este √4 · √25?", a: 10, e: "2 · 5 = 10 = √100."}
+- {id: "m1c-m2", at: produs, sec: produs, t: num, q: "Calculează √2 · √18.", a: 6, e: "√36 = 6."}
+- {id: "m1c-m3", at: cat, sec: cat, t: num, q: "Cât este √98 : √2?", a: 7, e: "√(98 : 2) = √49 = 7."}
+- {id: "m1c-m4", at: cat, sec: cat, t: tf, q: "√(25 + 144) = √25 + √144.", a: false, e: "√169 = 13, dar √25 + √144 = 17."}
+- {id: "m1c-m5", at: scoatere, sec: scoatere, t: mcq, q: "√50 este egal cu:", o: ["5√2", "2√5", "25√2", "10√5"], a: 0, e: "50 = 25 · 2."}
+- {id: "m1c-m6", at: scoatere, sec: scoatere, t: mcq, q: "√27 este egal cu:", o: ["9√3", "3√3", "3√9", "27√1"], a: 1, e: "27 = 9 · 3."}
+- {id: "m1c-m7", at: introducere, sec: introducere, t: mcq, q: "4√3 este egal cu:", o: ["√12", "√48", "√19", "√64"], a: 1, e: "4² · 3 = 48."}
+- {id: "m1c-m8", at: introducere, sec: introducere, t: tf, q: "3√2 < 2√5.", a: true, e: "3√2 = √18 și 2√5 = √20."}
+- {id: "m1c-m9", at: probleme, sec: probleme, t: num, q: "Cât este √12 · √3?", a: 6, e: "√36 = 6."}
+- {id: "m1c-1", at: final, sec: scoatere, t: mcq, q: "Forma simplificată a lui √300 este:", o: ["3√10", "10√3", "30√10", "100√3"], a: 1, e: "300 = 100 · 3."}
+- {id: "m1c-2", at: final, sec: scoatere, t: num, q: "√((−7)² · 2) = a√2. Cât este a?", a: 7, e: "√((−7)²) = |−7| = 7."}
+- {id: "m1c-3", at: final, sec: introducere, t: match, q: "Introdu factorul sub radical.", pairs: [["2√3", "√12"], ["3√2", "√18"], ["5√2", "√50"], ["10√3", "√300"]], e: "2² · 3 = 12; 3² · 2 = 18; 5² · 2 = 50; 10² · 3 = 300."}
+- {id: "m1c-4", at: final, sec: cat, t: num, q: "Calculează √45 : √5.", a: 3, e: "√(45 : 5) = √9 = 3."}
+- {id: "m1c-5", at: final, sec: probleme, t: num, q: "Calculează √20 · √45 : √4.", a: 15, e: "√900 = 30, iar 30 : 2 = 15."}
+- {id: "m1c-6", at: final, sec: introducere, t: tf, q: "5√2 > 4√3.", a: true, e: "5√2 = √50 și 4√3 = √48; 50 > 48."}
+- {id: "m1c-7", at: final, sec: cat, t: tf, q: "Radicalul sumei a două numere pozitive este egal cu suma radicalilor.", a: false, e: "√(a + b) ≠ √a + √b."}
+- {id: "m1c-8", at: final, sec: produs, t: mcq, q: "Calculând √6 · √24 se obține:", o: ["12", "30", "√30", "144"], a: 0, e: "√144 = 12."}

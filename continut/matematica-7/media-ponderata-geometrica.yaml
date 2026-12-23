@@ -1,0 +1,137 @@
+slug: media-ponderata-geometrica
+titlu: "Media aritmetică ponderată a două sau mai multe numere reale. Media geometrică a două numere reale pozitive"
+eticheta: "Matematică · Unitatea 1 · Lecția 8 din 9"
+intrebare: "De ce un 10 la teză „cântărește” mai mult decât un 10 la o notă orală?"
+intro: "Calculezi **media aritmetică ponderată** (cu ponderi) și **media geometrică** a două numere, și afli care dintre medii e mai mare."
+durata: cam 35 de minute
+descriere: "Media aritmetică ponderată și media geometrică în clasa a VII-a: formule, ponderi, mg între cel mai mic și cel mai mare număr, mg ≤ ma, un dreptunghi și pătratul de aceeași arie, cu exemple rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un dreptunghi 8 pe 18 și un pătrat 12 pe 12 au aceeași arie, 144; media geometrică a lui 8 și 18 este 12">
+  <rect x="30" y="50" width="180" height="80" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="4"/>
+  <rect x="250" y="30" width="120" height="120" fill="rgba(255,209,102,.4)" stroke="#fff" stroke-width="4"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="120" y="98" font-size="28">8 · 18</text><text x="310" y="100" font-size="28">12²</text><text x="200" y="224" font-size="28">aria = 144 în ambele</text><text x="200" y="300" font-size="34" fill="#ffd166">mg(8; 18) = 12</text><text x="200" y="360" font-size="26">√(8 · 18) = √144</text></g>
+  </svg>
+desen_note:
+  "8 · 18": "Dreptunghi cu laturile 8 și 18: aria 144."
+  "12²": "Pătrat cu latura 12: aria 144, aceeași cu a dreptunghiului."
+  "mg(8; 18) = 12": "Media geometrică este latura pătratului cu aceeași arie ca dreptunghiul de laturi 8 și 18."
+  "√(8 · 18) = √144": "Formula mg = √(a · b)."
+ghiceste:
+  intrebare: "La un test ai 6 la o lucrare cu pondere 1 și 10 la teză, cu pondere 3. Media ponderată este:"
+  variante: "a) 8 · b) 9 · c) 7"
+  raspuns: |
+    **b) 9.** (1 · 6 + 3 · 10) : (1 + 3) = 36 : 4 = 9. Media simplă ar fi 8; teza „cântărește” mai mult, deci media ponderată e mai aproape de 10.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: ponderata
+  titlu: "Media aritmetică ponderată"
+  toc: Ponderată
+  md: |
+    Media aritmetică a numerelor a și b este (a + b) : 2. Dar uneori un număr „cântărește” mai mult decât altul. De aceea fiecărui număr i se dă o **pondere**.
+
+    :::box Media aritmetică ponderată
+    Numerele a₁, a₂, …, aₙ cu **ponderile** p₁, p₂, …, pₙ > 0 au media aritmetică ponderată
+
+    **mₐₚ = (p₁ · a₁ + p₂ · a₂ + … + pₙ · aₙ) : (p₁ + p₂ + … + pₙ)**.
+    :::
+
+    Dacă toate ponderile sunt egale, se obține media aritmetică obișnuită. Media ponderată e întotdeauna între cel mai mic și cel mai mare dintre numere și se apropie de numărul cu ponderea mai mare.
+
+    [[mini]]
+- id: geometrica
+  titlu: "Media geometrică"
+  toc: Geometrică
+  md: |
+    :::box Media geometrică
+    Media geometrică (sau **media proporțională**) a numerelor pozitive a și b este **mg = √(a · b)**.
+    :::
+
+    Exemple: mg(10; 40) = √400 = 20; mg(8; 18) = √144 = 12; mg(1/4; 1/9) = √(1/36) = 1/6.
+
+    **Sens geometric:** dreptunghiul cu laturile a și b are aceeași arie ca **pătratul** de latură mg. De aceea mg este „latura medie” între a și b.
+
+    **Media proporțională:** mg se află între a și b în proporția **a/mg = mg/b** (de aici numele).
+
+    Două proprietăți: dacă 0 < a ≤ b, atunci **a ≤ mg ≤ b** (egalitate doar pentru a = b), iar **mg ≤ ma**, adică √(a · b) ≤ (a + b) : 2. De ce? (√a − √b)² ≥ 0 ⇒ a + b ≥ 2√(ab).
+
+    [[lab medii]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: media ponderată
+    Notele 9 (pondere 3), 7 (pondere 2) și 10 (pondere 1). Care este media ponderată?
+    - Înmulțești fiecare notă cu ponderea: 3 · 9 = 27, 2 · 7 = 14, 1 · 10 = 10.
+    - Aduni produsele: 27 + 14 + 10 = 51.
+    - Aduni ponderile: 3 + 2 + 1 = 6.
+    - Media: 51 : 6 = **8,5**.
+    :::
+
+    :::randul Rândul tău: media ponderată
+    Notele 6 (pondere 1), 8 (pondere 1) și 9 (pondere 2). Care este media ponderată?
+    raspuns: 8
+    indiciu: Suma ponderilor este 1 + 1 + 2 = 4.
+    rezolvare: (1 · 6 + 1 · 8 + 2 · 9) : 4 = (6 + 8 + 18) : 4 = 32 : 4 = **8**.
+    :::
+
+    :::box Exemplu rezolvat: aflarea unui număr din media geometrică
+    Media geometrică a două numere naturale este 12. Unul dintre ele este 9. Care este celălalt?
+
+    **Rezolvare.** √(9 · x) = 12, deci 9x = 144 și **x = 16**.
+    :::
+
+    :::box Sfaturi pentru test
+    - La media ponderată **împarți la suma ponderilor**, nu la numărul de termeni.
+    - mg este definită doar pentru numere pozitive (sau zero).
+    - Verifică: mg trebuie să fie între cele două numere (mg(8; 18) = 12 e între 8 și 18).
+    - mg ≤ ma: media aritmetică e mai mare sau egală cu media geometrică.
+    :::
+
+    :::ro Gazeta Matematică
+    **Gazeta Matematică** (apărută din **1895**) publică probleme și soluții trimise de elevi și profesori; inegalitatea dintre mediile aritmetică și geometrică este un instrument clasic la astfel de probleme.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**mₐₚ = (p₁a₁ + … + pₙaₙ) : (p₁ + … + pₙ)**: media aritmetică **ponderată**."
+- "Cu ponderi egale, media ponderată este media **aritmetică** obișnuită."
+- "**mg(a, b) = √(a · b)**, pentru a, b ≥ 0 (media **geometrică** sau **proporțională**)."
+- "Dacă **a ≤ b**, atunci **a ≤ mg ≤ b**; și **mg ≤ ma**, cu egalitate doar la a = b."
+- "Sens geometric: pătratul de latură mg are aceeași **arie** ca dreptunghiul a × b."
+greseli:
+- ["map = (a + b) : 2 mereu.", "Asta e media aritmetică simplă; media ponderată ține cont de **ponderi** și se împarte la suma lor."]
+- ["mg(4; 9) = 6,5.", "mg(4; 9) = √36 = **6**; 6,5 este media aritmetică."]
+- ["mg(a, b) = √a + √b.", "mg = √(a · b), cu produs sub radical."]
+- ["Împart la numărul notelor la media ponderată.", "Împarți la **suma ponderilor**: (3·9 + 2·7 + 1·10) : 6."]
+glosar:
+- [pondere, "numărul care arată cât de mult „cântărește” o valoare în medie"]
+- [media aritmetică ponderată, "suma produselor valoare · pondere, împărțită la suma ponderilor"]
+- [media geometrică, "radicalul produsului a două numere pozitive"]
+- [media proporțională, "alt nume pentru media geometrică"]
+- [media aritmetică, "suma numerelor împărțită la câte sunt"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 8."
+- "[Inequality of arithmetic and geometric means](https://en.wikipedia.org/wiki/Inequality_of_arithmetic_and_geometric_means) (Wikipedia): ma ≥ mg, egalitate doar când numerele sunt egale."
+- "[Gazeta Matematică](https://ro.wikipedia.org/wiki/Gazeta_Matematic%C4%83) (Wikipedia): revistă apărută din 1895."
+linkuri_subsol:
+- [rationalizarea.html, "Lecția anterioară: Raționalizarea numitorului"]
+- [ecuatia-x2-a.html, "Lecția următoare: Ecuația x² = a"]
+intrebari:
+- {id: "m1h-m1", at: ponderata, sec: ponderata, t: num, q: "Notele 4 (pondere 1) și 8 (pondere 3). Care este media ponderată?", a: 7, e: "(4 + 24) : 4 = 7."}
+- {id: "m1h-m2", at: ponderata, sec: ponderata, t: tf, q: "Cu ponderi egale, media ponderată este media aritmetică.", a: true, e: "(p·a + p·b) : (2p) = (a + b) : 2."}
+- {id: "m1h-m3", at: geometrica, sec: geometrica, t: num, q: "Calculează mg(5; 20).", a: 10, e: "√100 = 10."}
+- {id: "m1h-m4", at: geometrica, sec: geometrica, t: mcq, q: "mg(2; 8) este:", o: ["4", "5", "√10", "16"], a: 0, e: "√16 = 4."}
+- {id: "m1h-m5", at: geometrica, sec: geometrica, t: tf, q: "Media geometrică a două numere pozitive este mai mare decât media lor aritmetică.", a: false, e: "mg ≤ ma, cu egalitate doar când numerele sunt egale."}
+- {id: "m1h-m6", at: probleme, sec: probleme, t: num, q: "Media geometrică a două numere naturale este 6. Unul este 4. Care e celălalt?", a: 9, e: "4x = 36, x = 9."}
+- {id: "m1h-m7", at: probleme, sec: probleme, t: mcq, q: "Care valoare poate fi media ponderată a numerelor 6 și 10?", o: ["5", "12", "8,5", "11"], a: 2, e: "Media ponderată e între numere."}
+- {id: "m1h-1", at: final, sec: ponderata, t: num, q: "Notele 10 (pondere 3) și 6 (pondere 1). Media ponderată?", a: 9, e: "(30 + 6) : 4 = 9."}
+- {id: "m1h-2", at: final, sec: ponderata, t: mcq, q: "Media ponderată a numerelor 5 și 9, cu ponderile 3 și 1, este:", o: ["6", "7", "8", "5"], a: 0, e: "(15 + 9) : 4 = 6."}
+- {id: "m1h-3", at: final, sec: geometrica, t: num, q: "Calculează mg(18; 2).", a: 6, e: "√36 = 6."}
+- {id: "m1h-4", at: final, sec: geometrica, t: mcq, q: "Care este adevărat pentru a = 9 și b = 16?", o: ["mg = 12,5", "mg = 12 și ma = 12,5", "mg = ma", "mg > ma"], a: 1, e: "mg = √144 = 12; ma = 25 : 2 = 12,5."}
+- {id: "m1h-5", at: final, sec: probleme, t: num, q: "Media geometrică a două numere naturale este 15, iar unul este 9. Care e celălalt?", a: 25, e: "9x = 225, x = 25."}
+- {id: "m1h-6", at: final, sec: geometrica, t: tf, q: "Dacă 0 < a ≤ b, atunci a ≤ mg(a, b) ≤ b.", a: true, e: "mg este între cele două numere."}
+- {id: "m1h-7", at: final, sec: geometrica, t: match, q: "Calculează mg.", pairs: [["mg(4; 9)", "6"], ["mg(10; 40)", "20"], ["mg(8; 18)", "12"], ["mg(3; 27)", "9"]], e: "√36; √400; √144; √81."}
+- {id: "m1h-8", at: final, sec: probleme, t: tf, q: "Media ponderată a unor note poate fi mai mare decât cea mai mare notă.", a: false, e: "Este întotdeauna între cea mai mică și cea mai mare."}

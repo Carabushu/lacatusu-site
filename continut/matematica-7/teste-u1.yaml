@@ -1,0 +1,77 @@
+# Testele recapitulative ale unității 1 (Mulțimea numerelor reale), matematică clasa a VII-a.
+# Id-urile rm1-* nu se schimbă niciodată.
+unitate: 1
+timp: 30
+nr_teste: 10
+intrebari:
+- {id: "rm1-a01", t: "mcq", lectie: "radacina-patrata", sec: "perfect", q: "Rădăcina pătrată a lui 169 este:", o: ["12", "13", "14", "84,5"], a: 1, e: "13² = 169."}
+- {id: "rm1-a02", t: "mcq", lectie: "radacina-patrata", sec: "perfect", q: "Care dintre numere este pătrat perfect?", o: ["200", "225", "250", "300"], a: 1, e: "15² = 225."}
+- {id: "rm1-a03", t: "mcq", lectie: "radacina-patrata", sec: "rational", q: "√(49/81) =", o: ["7/9", "49/9", "7/81", "9/7"], a: 0, e: "(7/9)² = 49/81."}
+- {id: "rm1-a04", t: "mcq", lectie: "radacina-patrata", sec: "rational", q: "√0,0081 =", o: ["0,9", "0,09", "0,009", "0,081"], a: 1, e: "0,09² = 0,0081."}
+- {id: "rm1-a05", t: "mcq", lectie: "radacina-patrata", sec: "estimare", q: "√110 se află între:", o: ["9 și 10", "10 și 11", "11 și 12", "55 și 56"], a: 1, e: "100 < 110 < 121."}
+- {id: "rm1-a06", t: "mcq", lectie: "radacina-patrata", sec: "estimare", q: "Cel mai mare număr natural mai mic decât √200 este:", o: ["13", "14", "15", "10"], a: 1, e: "196 < 200 < 225, deci 14 < √200 < 15."}
+- {id: "rm1-a07", t: "mcq", lectie: "multimea-reale", sec: "irationale", q: "Care dintre numere este irațional?", o: ["−√81", "√(16/25)", "√15", "0,(18)"], a: 2, e: "15 nu e pătrat perfect; celelalte sunt −9, 4/5 și 18/99."}
+- {id: "rm1-a08", t: "mcq", lectie: "multimea-reale", sec: "axa", q: "Opusul numărului −√5 este:", o: ["√5", "−√5", "1/√5", "5"], a: 0, e: "Opusul lui −x este x."}
+- {id: "rm1-a09", t: "mcq", lectie: "multimea-reale", sec: "modul", q: "|−3,5| + |2| =", o: ["5,5", "1,5", "−5,5", "6"], a: 0, e: "3,5 + 2 = 5,5."}
+- {id: "rm1-a10", t: "mcq", lectie: "multimea-reale", sec: "comparare", q: "Ordinea crescătoare a numerelor −√3, −2, 0, √2 este:", o: ["−2; −√3; 0; √2", "−√3; −2; 0; √2", "−2; 0; −√3; √2", "0; √2; −√3; −2"], a: 0, e: "−2 < −√3 ≈ −1,73 < 0 < √2 ≈ 1,41."}
+- {id: "rm1-a11", t: "mcq", lectie: "reguli-radicali", sec: "scoatere", q: "√98 =", o: ["7√2", "14√7", "49√2", "2√7"], a: 0, e: "98 = 49 · 2."}
+- {id: "rm1-a12", t: "mcq", lectie: "reguli-radicali", sec: "introducere", q: "5√3 este egal cu:", o: ["√75", "√15", "√30", "√8"], a: 0, e: "5² · 3 = 75."}
+- {id: "rm1-a13", t: "mcq", lectie: "reguli-radicali", sec: "produs", q: "√12 · √3 =", o: ["6", "√15", "36", "12"], a: 0, e: "√36 = 6."}
+- {id: "rm1-a14", t: "mcq", lectie: "reguli-radicali", sec: "cat", q: "√72 : √2 =", o: ["6", "36", "√70", "2"], a: 0, e: "√36 = 6."}
+- {id: "rm1-a15", t: "mcq", lectie: "adunarea-scaderea-reale", sec: "asemenea", q: "√27 − √12 =", o: ["√3", "3√3", "5√3", "√15"], a: 0, e: "3√3 − 2√3 = √3."}
+- {id: "rm1-a16", t: "mcq", lectie: "adunarea-scaderea-reale", sec: "asemenea", q: "Care dintre sume NU se reduce la un singur termen?", o: ["√8 + √2", "√12 + √3", "√5 + √10", "√18 + √50"], a: 2, e: "√5 și √10 nu sunt radicali asemenea."}
+- {id: "rm1-a17", t: "mcq", lectie: "inmultirea-impartirea-reale", sec: "distributiva", q: "(√3 + 2)(√3 − 2) =", o: ["−1", "1", "7", "5"], a: 0, e: "3 − 4 = −1."}
+- {id: "rm1-a18", t: "mcq", lectie: "inmultirea-impartirea-reale", sec: "distributiva", q: "(√2 + 1)² =", o: ["3 + 2√2", "3", "2 + √2", "3 + √2"], a: 0, e: "2 + 2√2 + 1."}
+- {id: "rm1-a19", t: "mcq", lectie: "inmultirea-impartirea-reale", sec: "impartirea", q: "Inversul numărului 2/3 este:", o: ["3/2", "−2/3", "−3/2", "1/6"], a: 0, e: "(2/3) · (3/2) = 1."}
+- {id: "rm1-a20", t: "mcq", lectie: "puterea-intreaga", sec: "negativ", q: "(−3)⁻² =", o: ["1/9", "−1/9", "9", "−9"], a: 0, e: "1/(−3)² = 1/9."}
+- {id: "rm1-a21", t: "mcq", lectie: "puterea-intreaga", sec: "reguli", q: "(√6)² · 6⁻¹ =", o: ["1", "6", "1/6", "36"], a: 0, e: "6 · 1/6 = 1."}
+- {id: "rm1-a22", t: "mcq", lectie: "puterea-intreaga", sec: "ordine", q: "Rezultatul calculului 2 + 3 · [4 − (√3)²] este:", o: ["5", "15", "3", "−1"], a: 0, e: "4 − 3 = 1; 3 · 1 = 3; 2 + 3 = 5."}
+- {id: "rm1-a23", t: "mcq", lectie: "rationalizarea", sec: "radical", q: "10/√5 =", o: ["2√5", "10√5", "√5", "5√2"], a: 0, e: "10√5/5 = 2√5."}
+- {id: "rm1-a24", t: "mcq", lectie: "rationalizarea", sec: "conjugat", q: "1/(√5 + 2) =", o: ["√5 − 2", "√5 + 2", "1/9", "5 − 2"], a: 0, e: "(√5 − 2)/(5 − 4)."}
+- {id: "rm1-a25", t: "mcq", lectie: "media-ponderata-geometrica", sec: "geometrica", q: "mg(2; 50) =", o: ["10", "26", "5", "100"], a: 0, e: "√100 = 10."}
+- {id: "rm1-a26", t: "mcq", lectie: "media-ponderata-geometrica", sec: "ponderata", q: "Media ponderată a numerelor 4 și 10, cu ponderile 2 și 1, este:", o: ["6", "7", "5", "8"], a: 0, e: "(8 + 10) : 3 = 6."}
+- {id: "rm1-a27", t: "mcq", lectie: "ecuatia-x2-a", sec: "cazuri", q: "Soluțiile ecuației x² = 81 în ℝ sunt:", o: ["±9", "9", "±81", "nu există"], a: 0, e: "x = ±√81 = ±9."}
+- {id: "rm1-a28", t: "mcq", lectie: "ecuatia-x2-a", sec: "cazuri", q: "Mulțimea soluțiilor ecuației x² = 18 în ℝ este:", o: ["{−3√2; 3√2}", "{3√2}", "{−9; 9}", "{−18; 18}"], a: 0, e: "√18 = 3√2."}
+- {id: "rm1-b01", t: "tf", lectie: "radacina-patrata", sec: "rational", q: "√(a²) = a, pentru orice număr real a.", a: false, e: "Corect: √(a²) = |a|."}
+- {id: "rm1-b02", t: "tf", lectie: "radacina-patrata", sec: "perfect", q: "Rădăcina pătrată a unui pătrat perfect este un număr natural.", a: true, e: "Așa se definește rădăcina unui pătrat perfect."}
+- {id: "rm1-b03", t: "tf", lectie: "radacina-patrata", sec: "rational", q: "√0,49 = 0,7.", a: true, e: "0,7² = 0,49."}
+- {id: "rm1-b04", t: "tf", lectie: "multimea-reale", sec: "reale", q: "Orice număr rațional este număr real.", a: true, e: "ℚ ⊂ ℝ."}
+- {id: "rm1-b05", t: "tf", lectie: "multimea-reale", sec: "irationale", q: "√25 este număr irațional.", a: false, e: "Corect: √25 = 5 este natural."}
+- {id: "rm1-b06", t: "tf", lectie: "multimea-reale", sec: "modul", q: "Modulul unui număr real este întotdeauna pozitiv sau zero.", a: true, e: "|x| ≥ 0."}
+- {id: "rm1-b07", t: "tf", lectie: "reguli-radicali", sec: "produs", q: "√(16 · 25) = √16 · √25.", a: true, e: "√400 = 20 = 4 · 5."}
+- {id: "rm1-b08", t: "tf", lectie: "reguli-radicali", sec: "cat", q: "√(36 + 64) = 6 + 8.", a: false, e: "Corect: √100 = 10, dar 6 + 8 = 14."}
+- {id: "rm1-b09", t: "tf", lectie: "adunarea-scaderea-reale", sec: "asemenea", q: "√12 + √3 = 3√3.", a: true, e: "2√3 + √3."}
+- {id: "rm1-b10", t: "tf", lectie: "adunarea-scaderea-reale", sec: "adunarea", q: "Suma a două numere iraționale poate fi un număr rațional.", a: true, e: "√2 + (−√2) = 0."}
+- {id: "rm1-b11", t: "tf", lectie: "inmultirea-impartirea-reale", sec: "distributiva", q: "(√5)² = 5.", a: true, e: "(√a)² = a."}
+- {id: "rm1-b12", t: "tf", lectie: "inmultirea-impartirea-reale", sec: "distributiva", q: "(a − b)² = a² − b².", a: false, e: "Corect: (a − b)² = a² − 2ab + b²."}
+- {id: "rm1-b13", t: "tf", lectie: "puterea-intreaga", sec: "natural", q: "5⁰ = 0.", a: false, e: "Corect: 5⁰ = 1."}
+- {id: "rm1-b14", t: "tf", lectie: "puterea-intreaga", sec: "negativ", q: "2⁻⁴ = 1/16.", a: true, e: "2⁻⁴ = 1/2⁴."}
+- {id: "rm1-b15", t: "tf", lectie: "rationalizarea", sec: "radical", q: "Raționalizând 1/√3 se obține √3/3.", a: true, e: "Amplificare cu √3."}
+- {id: "rm1-b16", t: "tf", lectie: "media-ponderata-geometrica", sec: "geometrica", q: "Media geometrică a numerelor pozitive a și b este mereu mai mare decât media lor aritmetică.", a: false, e: "Corect: mg ≤ ma."}
+- {id: "rm1-b17", t: "tf", lectie: "ecuatia-x2-a", sec: "cazuri", q: "Ecuația x² = 0 are o singură soluție în ℝ.", a: true, e: "x = 0."}
+- {id: "rm1-b18", t: "tf", lectie: "ecuatia-x2-a", sec: "cazuri", q: "Ecuația x² = −5 are două soluții reale.", a: false, e: "Corect: nu are soluții reale (un pătrat nu e negativ)."}
+- {id: "rm1-c01", t: "fill", lectie: "radacina-patrata", sec: "perfect", q: "Un număr natural care este pătratul unui alt număr natural se numește ___ ___.", o: ["pătrat", "perfect", "irațional", "rațional"], a: ["pătrat", "perfect"], e: "Pătrat perfect."}
+- {id: "rm1-c02", t: "fill", lectie: "multimea-reale", sec: "irationale", q: "Numerele cu scrierea zecimală infinită și ___ se numesc ___.", o: ["neperiodică", "iraționale", "periodică", "raționale"], a: ["neperiodică", "iraționale"], e: "Numere iraționale, de exemplu √2."}
+- {id: "rm1-c03", t: "fill", lectie: "reguli-radicali", sec: "scoatere", q: "√(a² · b) = ___ · √b, pentru a, b ≥ 0.", o: ["a", "a²", "b", "2a"], a: ["a"], e: "Factorul a iese de sub radical."}
+- {id: "rm1-c04", t: "fill", lectie: "adunarea-scaderea-reale", sec: "asemenea", q: "Radicalii care, după simplificare, au același număr sub radical se numesc ___.", o: ["asemenea", "conjugați", "opuși", "iraționali"], a: ["asemenea"], e: "Radicali asemenea."}
+- {id: "rm1-c05", t: "fill", lectie: "puterea-intreaga", sec: "negativ", q: "a⁻ⁿ este ___ puterii aⁿ, iar a⁰ = ___.", o: ["inversul", "opusul", "1", "0"], a: ["inversul", "1"], e: "a⁻ⁿ = 1/aⁿ și a⁰ = 1."}
+- {id: "rm1-c06", t: "fill", lectie: "rationalizarea", sec: "conjugat", q: "Pentru a raționaliza 1/(√a + √b), amplifici cu ___ numitorului, adică √a − √b.", o: ["conjugatul", "opusul", "inversul", "pătratul"], a: ["conjugatul"], e: "Conjugatul lui √a + √b."}
+- {id: "rm1-c07", t: "fill", lectie: "media-ponderata-geometrica", sec: "geometrica", q: "Media ___ a numerelor pozitive a și b se mai numește și media ___.", o: ["geometrică", "proporțională", "aritmetică", "ponderată"], a: ["geometrică", "proporțională"], e: "mg = √(a · b)."}
+- {id: "rm1-c08", t: "fill", lectie: "ecuatia-x2-a", sec: "cazuri", q: "Dacă a < 0, ecuația x² = a nu are ___ în ℝ, adică mulțimea soluțiilor este ___.", o: ["soluții", "∅", "rădăcini", "{0}"], a: ["soluții", "∅"], e: "S = ∅."}
+- {id: "rm1-d01", t: "match", lectie: "radacina-patrata", sec: "rational", q: "Potrivește radicalul cu valoarea lui.", pairs: [["√36", "6"], ["√(1/4)", "1/2"], ["√0,09", "0,3"], ["√121", "11"]], extra: ["0,03"], e: "6² = 36; (1/2)² = 1/4; 0,3² = 0,09; 11² = 121."}
+- {id: "rm1-d02", t: "match", lectie: "multimea-reale", sec: "axa", q: "Potrivește fiecare număr cu opusul lui.", pairs: [["√3", "−√3"], ["−2,5", "2,5"], ["−π", "π"], ["0", "0"]], e: "Opusul lui x este −x; opusul lui 0 este 0."}
+- {id: "rm1-d03", t: "match", lectie: "reguli-radicali", sec: "scoatere", q: "Scoate factorii de sub radical.", pairs: [["√8", "2√2"], ["√45", "3√5"], ["√75", "5√3"], ["√48", "4√3"]], extra: ["8√2"], e: "8 = 4 · 2; 45 = 9 · 5; 75 = 25 · 3; 48 = 16 · 3."}
+- {id: "rm1-d04", t: "match", lectie: "adunarea-scaderea-reale", sec: "asemenea", q: "Reduce radicalii.", pairs: [["2√3 + 3√3", "5√3"], ["√12 + √3", "3√3"], ["√8 + √2", "3√2"], ["√20 − √5", "√5"]], e: "Se scot factorii și se adună coeficienții."}
+- {id: "rm1-d05", t: "match", lectie: "inmultirea-impartirea-reale", sec: "distributiva", q: "Calculează.", pairs: [["(√2 + 1)(√2 − 1)", "1"], ["(√3)²", "3"], ["√2 · √18", "6"], ["(2√2)²", "8"]], extra: ["2√2"], e: "2 − 1; 3; √36; 4 · 2."}
+- {id: "rm1-d06", t: "match", lectie: "puterea-intreaga", sec: "negativ", q: "Calculează puterea.", pairs: [["3⁻²", "1/9"], ["(−2)³", "−8"], ["(1/2)⁻²", "4"], ["7⁰", "1"]], extra: ["−6"], e: "1/9; (−2)(−2)(−2); (2/1)²; orice număr nenul la puterea 0."}
+- {id: "rm1-d07", t: "match", lectie: "rationalizarea", sec: "conjugat", q: "Raționalizează numitorul.", pairs: [["4/√2", "2√2"], ["9/√3", "3√3"], ["1/(√2 + 1)", "√2 − 1"], ["6/√6", "√6"]], e: "Amplificări cu √2, √3, √2 − 1 și √6."}
+- {id: "rm1-d08", t: "match", lectie: "ecuatia-x2-a", sec: "cazuri", q: "Potrivește ecuația cu mulțimea soluțiilor.", pairs: [["x² = 25", "S = {−5; 5}"], ["x² = 0", "S = {0}"], ["x² = −3", "S = ∅"], ["x² = 7", "S = {−√7; √7}"]], e: "Două soluții pentru a > 0, una pentru 0, niciuna pentru a < 0."}
+- {id: "rm1-e01", t: "num", aplicatie: true, lectie: "radacina-patrata", sec: "probleme", q: "Un teren pătrat are aria de 2 025 m². Află perimetrul lui.", a: 180, u: "m", e: "Latura: √2025 = 45 m. Perimetrul: 4 · 45 = 180 m."}
+- {id: "rm1-e02", t: "num", aplicatie: true, lectie: "multimea-reale", sec: "comparare", q: "Câte numere întregi se află între −√50 și √50?", a: 15, e: "7² = 49 < 50 < 64: −8 < −√50 < −7 și 7 < √50 < 8. Întregii sunt −7, …, 7: 15 numere."}
+- {id: "rm1-e03", t: "num", aplicatie: true, lectie: "reguli-radicali", sec: "probleme", q: "Calculează √72 · √8 : √9.", a: 8, e: "√576 = 24, iar 24 : 3 = 8."}
+- {id: "rm1-e04", t: "num", aplicatie: true, lectie: "adunarea-scaderea-reale", sec: "probleme", q: "Calculează (√45 + √20 − √80) : √5.", a: 1, e: "3√5 + 2√5 − 4√5 = √5, iar √5 : √5 = 1."}
+- {id: "rm1-e05", t: "num", aplicatie: true, lectie: "inmultirea-impartirea-reale", sec: "probleme", q: "Un dreptunghi are laturile 3 + √5 cm și 3 − √5 cm. Află aria lui.", a: 4, u: "cm²", e: "(3 + √5)(3 − √5) = 9 − 5 = 4 cm²."}
+- {id: "rm1-e06", t: "num", aplicatie: true, lectie: "puterea-intreaga", sec: "probleme", q: "Calculează (2√3)² + (√2)⁶ : 2 − 3⁻¹ · 6.", a: 14, e: "12 + 8 : 2 − 2 = 12 + 4 − 2 = 14."}
+- {id: "rm1-e07", t: "num", aplicatie: true, lectie: "rationalizarea", sec: "probleme", q: "Calculează 4/(√3 − 1) − 2√3.", a: 2, e: "4(√3 + 1)/(3 − 1) = 2√3 + 2; apoi 2√3 + 2 − 2√3 = 2."}
+- {id: "rm1-e08", t: "num", aplicatie: true, lectie: "media-ponderata-geometrica", sec: "probleme", q: "Media geometrică a numerelor naturale x și 4x este 10. Află x.", a: 5, e: "√(x · 4x) = 2x = 10, deci x = 5."}
+- {id: "rm1-e09", t: "num", aplicatie: true, lectie: "ecuatia-x2-a", sec: "probleme", q: "Un pătrat are aceeași arie ca un dreptunghi cu laturile de 8 cm și 18 cm. Află latura pătratului.", a: 12, u: "cm", e: "l² = 8 · 18 = 144, deci l = 12 cm."}

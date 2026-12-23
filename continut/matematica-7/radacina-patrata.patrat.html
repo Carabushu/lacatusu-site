@@ -1,0 +1,66 @@
+<div class="lab" id="lab-patrat">
+<h3>Laborator: pătrat cu aria dată</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 220" role="img" aria-label="Un pătrat împărțit în pătrățele; aria aleasă cu cursorul și latura calculată" style="max-width:520px;margin:0 auto;touch-action:none"></svg>
+<div class="ctrl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:460px;margin:8px auto"><label for="pt-a"><b>Aria</b></label><input type="range" id="pt-a" min="1" max="100" value="36" step="1" aria-label="Aria"><b class="tv" id="pt-av" style="min-width:3ch">36</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Mută cursorul pentru aria pătratului. Când aria e pătrat perfect, latura e un număr natural.</p>
+</div>
+<script>
+{
+
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const R = n => Math.floor(Math.random() * n), pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
+const fz = x => String(Math.round(x * 1000) / 1000).replace('.', ',');
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+// a√b în formă simplă: {c, r} cu r fără factori pătrați
+function simp(n) { let c = 1, r = n; for (let k = Math.floor(Math.sqrt(n)); k > 1; k--) if (r % (k * k) === 0) { c *= k; r /= k * k; } return {c, r}; }
+const rad = (c, r) => r === 1 ? String(c) : (c === 1 ? '' : c === -1 ? '−' : String(c).replace('-', '−')) + '√' + r;
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0, ok = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const good = +b.dataset.k === it.a; if (good) ok++; b.style.borderColor = good ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (good ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ` <span class="src">(${ok} corecte)</span> <button data-nx>Următoarea</button>`;
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+
+const lab = document.getElementById('lab-patrat'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl');
+let mode = 'ex';
+
+const sa = document.getElementById('pt-a'), sv = document.getElementById('pt-av');
+function draw() {
+  if (mode !== 'ex') return;
+  const a = +sa.value; sv.textContent = a;
+  const k = Math.floor(Math.sqrt(a)), perf = k * k === a, s = Math.sqrt(a), cell = 18, n = Math.ceil(s);
+  const sz = Math.min(190, s * cell), c = sz / s, x0 = 200 - sz / 2, y0 = 14;
+  let g = `<rect x="${x0}" y="${y0}" width="${sz}" height="${sz}" fill="#0f6e78" fill-opacity=".2" stroke="#0f6e78" stroke-width="3"/>`;
+  if (perf && k <= 14) for (let i = 1; i < k; i++) g += `<line x1="${x0 + i * c}" y1="${y0}" x2="${x0 + i * c}" y2="${y0 + sz}" stroke="#0f6e78" stroke-opacity=".5"/><line x1="${x0}" y1="${y0 + i * c}" x2="${x0 + sz}" y2="${y0 + i * c}" stroke="#0f6e78" stroke-opacity=".5"/>`;
+  g += `<text x="200" y="${y0 + sz / 2 + 7}" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">${a}</text><text x="${x0 + sz / 2}" y="${y0 + sz + 22}" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">l = ${perf ? k : '√' + a + ' ≈ ' + fz(s)}</text>`;
+  svg.innerHTML = g;
+  out.innerHTML = perf ? OK(`${a} = ${k}² este <b>pătrat perfect</b>, deci √${a} = <b>${k}</b>.`) : `${a} nu este pătrat perfect: ${k}² = ${k * k} &lt; ${a} &lt; ${(k + 1) ** 2} = ${k + 1}², deci √${a} este între <b>${k}</b> și <b>${k + 1}</b> (≈ ${fz(s)}).`;
+}
+sa.addEventListener('input', draw);
+
+function gen(i) {
+
+const t = R(3);
+if (t === 0) { const k = 4 + R(17), w = [k + 1, k - 1, 2 * k].map(x => x), r = opts(k, w); return {q: `Cât este √${k * k}?`, o: r.o, a: r.a, e: `${k}² = ${k * k}, deci √${k * k} = ${k}.`}; }
+if (t === 1) { const k = 2 + R(11), a = k * k + 1 + R(2 * k), r = opts(`între ${k} și ${k + 1}`, [`între ${k - 1} și ${k}`, `între ${k + 1} și ${k + 2}`, `între ${k + 2} și ${k + 3}`]); return {q: `√${a} se află:`, o: r.o, a: r.a, e: `${k}² = ${k * k} < ${a} < ${(k + 1) ** 2}.`}; }
+const k = 2 + R(9), r = opts(k * k, [k * 2, k + k, k * k + k]);
+return {q: `Un teren pătrat are latura de ${k} m. Câți m² are aria?`, o: r.o, a: r.a, e: `Aria = l² = ${k}² = ${k * k} m².`};
+
+}
+modes(lab, m => { mode = m; ctrl.style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, typeof onShow === 'function' ? onShow : null); });
+draw();
+}
+</script>

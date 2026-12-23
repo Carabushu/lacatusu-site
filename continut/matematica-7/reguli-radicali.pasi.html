@@ -1,0 +1,22 @@
+<div class="lab pasi" id="anim-scoatere">
+<h3>Animație: scoate factorii de sub radical</h3>
+<svg viewBox="0 0 400 130" role="img" aria-label="Pașii prin care √72 devine 6√2">
+<text data-p="e" x="200" y="78" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="28" fill="currentColor">√72</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+Pasi.porneste(document.getElementById('anim-scoatere'), {
+  start: {},
+  pasi: [
+    {titlu: 'Începem', text: 'Vrem să simplificăm √72.', fa: {e: {t: '√72'}}},
+    {titlu: 'Descompunem', text: '72 = 2 · 2 · 2 · 3 · 3 = 2³ · 3². Căutăm perechi de factori egali.', fa: {e: {t: '√(2·2·2·3·3)'}}},
+    {titlu: 'Grupăm perechile', text: 'Perechea 3 · 3 = 3² și perechea 2 · 2 = 2²; rămâne un 2 fără pereche.', fa: {e: {t: '√(3²·2²·2)'}}},
+    {titlu: 'Scoatem perechile', text: 'Fiecare pătrat iese de sub radical ca un factor: √(3²) = 3 și √(2²) = 2.', fa: {e: {t: '3 · 2 · √2'}}},
+    {titlu: 'Rezultat', text: 'Înmulțim factorii din față: 3 · 2 = 6.', fa: {e: {t: '√72 = 6√2'}}}
+  ]
+});
+}
+</script>

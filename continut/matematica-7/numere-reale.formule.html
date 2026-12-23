@@ -1,0 +1,67 @@
+<div class="lab" id="lab-formule">
+<h3>Laborator: formulele unității</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 220" role="img" aria-label="Alege o regulă și vezi un exemplu" style="max-width:520px;margin:0 auto;touch-action:none"></svg>
+<div class="ctrl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:460px;margin:8px auto"><span></span><select id="fo-r" aria-label="Alege regula" style="min-height:44px;font-size:1rem"></select><span></span></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Alege o regulă din unitate. În Provocare primești întrebări amestecate din toate lecțiile.</p>
+</div>
+<script>
+{
+
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const R = n => Math.floor(Math.random() * n), pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
+const fz = x => String(Math.round(x * 1000) / 1000).replace('.', ',');
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+// a√b în formă simplă: {c, r} cu r fără factori pătrați
+function simp(n) { let c = 1, r = n; for (let k = Math.floor(Math.sqrt(n)); k > 1; k--) if (r % (k * k) === 0) { c *= k; r /= k * k; } return {c, r}; }
+const rad = (c, r) => r === 1 ? String(c) : (c === 1 ? '' : c === -1 ? '−' : String(c).replace('-', '−')) + '√' + r;
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0, ok = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const good = +b.dataset.k === it.a; if (good) ok++; b.style.borderColor = good ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (good ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ` <span class="src">(${ok} corecte)</span> <button data-nx>Următoarea</button>`;
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+
+const lab = document.getElementById('lab-formule'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl');
+let mode = 'ex';
+
+const F = [['Rădăcina pătrată', 'x = √a ⇔ x² = a și x ≥ 0', '√49 = 7, pentru că 7² = 49'], ['Modulul', '|x| = x dacă x ≥ 0, |x| = −x dacă x < 0', '|−√5| = √5'], ['Produs de radicali', '√a · √b = √(a·b)', '√3 · √12 = √36 = 6'], ['Cât de radicali', '√a : √b = √(a : b)', '√50 : √2 = √25 = 5'], ['Scoaterea factorilor', '√(a²·b) = a√b', '√72 = √(36·2) = 6√2'], ['Puteri', 'xᵐ · xⁿ = xᵐ⁺ⁿ; x⁻ⁿ = 1/xⁿ; x⁰ = 1', '(√2)⁻² = 1/2'], ['Rationalizare', '1/√b = √b / b; 1/(√a − √b) = (√a + √b)/(a − b)', '6/√3 = 2√3'], ['Medii', 'mg = √(a·b); map = (p·a + q·b)/(p + q)', 'mg(4; 9) = 6'], ['Ecuația x² = a', 'a > 0: x = ±√a; a = 0: x = 0; a < 0: fără soluții', 'x² = 12 ⇒ x = ±2√3']];
+const sel = document.getElementById('fo-r'); F.forEach((f, i) => sel.insertAdjacentHTML('beforeend', `<option value="${i}">${f[0]}</option>`));
+function draw() {
+  if (mode !== 'ex') return;
+  const f = F[+sel.value];
+  svg.innerHTML = `<text x="200" y="70" text-anchor="middle" font-size="22" font-weight="700" fill="#0f6e78">${f[0]}</text>`;
+  out.innerHTML = `<b>Regula:</b> ${f[1]}<br><b>Exemplu:</b> ${f[2]}`;
+}
+sel.addEventListener('change', draw);
+function onShow() { svg.innerHTML = ''; }
+
+function gen(i) {
+
+const L = [
+ () => { const k = 3 + R(12), o = opts(k, [k * 2, k * k, k + 1]); return {q: `√${k * k} = ?`, o: o.o, a: o.a, e: `${k}² = ${k * k}.`}; },
+ () => { const x = 1 + R(9), o = opts(x, [-x, x * x, 0]); return {q: `|−${x}| = ?`, o: o.o, a: o.a, e: 'Modulul unui număr negativ este opusul lui.'}; },
+ () => { const c = 2 + R(6), r = pick([2, 3, 5]), o = opts(`${c}√${r}`, [`${c * r}`, `${r}√${c}`, `${c}√${c * r}`]); return {q: `Scoate factorii: √${c * c * r}`, o: o.o, a: o.a, e: `√(${c}²·${r}) = ${c}√${r}.`}; },
+ () => { const a = pick([2, 3, 5]), o = opts(a, [a * a, 2 * a, 1]); return {q: `(√${a})² = ?`, o: o.o, a: o.a, e: 'Pătratul rădăcinii pătrate a unui număr pozitiv este chiar numărul.'}; },
+ () => { const k = 2 + R(8), o = opts(`{−${k}; ${k}}`, [`{${k}}`, `{${k * k}}`, 'S = ∅']); return {q: `x² = ${k * k}, x ∈ ℝ. Soluțiile:`, o: o.o, a: o.a, e: `x = ±${k}.`}; },
+ () => { const r = pick([2, 3, 5, 7]), o = opts(`${r}√${r} / ${r}`.replace(/^(\d)√\d \/ \d$/, '√' + r), [`${r}`, `1/${r}`, `√${r}/${r}`]); return {q: `Rationalizează: ${r}/√${r}`, o: o.o, a: o.a, e: `${r}√${r}/${r} = √${r}.`}; }
+];
+return pick(L)();
+
+}
+modes(lab, m => { mode = m; ctrl.style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, typeof onShow === 'function' ? onShow : null); });
+draw();
+}
+</script>

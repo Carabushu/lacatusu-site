@@ -1,0 +1,21 @@
+<div class="lab pasi" id="anim-ec">
+<h3>Animație: rezolvă x² = 12</h3>
+<svg viewBox="0 0 400 130" role="img" aria-label="Pașii rezolvării ecuației x² = 12">
+<text data-p="e" x="200" y="78" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="30" fill="currentColor">x² = 12</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+Pasi.porneste(document.getElementById('anim-ec'), {
+  start: {},
+  pasi: [
+    {titlu: 'Ecuația', text: 'Căutăm toate numerele reale al căror pătrat este 12.', fa: {e: {t: 'x² = 12'}}},
+    {titlu: 'Cele două rădăcini', text: '12 > 0, deci sunt două soluții opuse: x = √12 și x = −√12.', fa: {e: {t: 'x = ±√12'}}},
+    {titlu: 'Simplificăm', text: '√12 = √(4·3) = 2√3.', fa: {e: {t: 'x = ±2√3'}}},
+    {titlu: 'Mulțimea soluțiilor', text: 'Scriem S = {−2√3; 2√3}.', fa: {e: {t: 'S = {−2√3; 2√3}'}}}
+  ]
+});
+}
+</script>

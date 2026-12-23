@@ -1,0 +1,67 @@
+<div class="lab" id="lab-asemenea">
+<h3>Laborator: radicali asemenea</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 220" role="img" aria-label="Doi radicali, reduși la forma simplă și adunați" style="max-width:520px;margin:0 auto;touch-action:none"></svg>
+<div class="ctrl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:460px;margin:8px auto"><label for="as-a"><b>Coeficientul a</b></label><input type="range" id="as-a" min="-5" max="5" value="3" step="1" aria-label="Coeficientul a"><b class="tv" id="as-av" style="min-width:3ch">3</b><label for="as-b"><b>Radicalul √b</b></label><input type="range" id="as-b" min="2" max="75" value="12" step="1" aria-label="Radicalul √b"><b class="tv" id="as-bv" style="min-width:3ch">12</b><label for="as-c"><b>Coeficientul c</b></label><input type="range" id="as-c" min="-5" max="5" value="2" step="1" aria-label="Coeficientul c"><b class="tv" id="as-cv" style="min-width:3ch">2</b><label for="as-d"><b>Radicalul √d</b></label><input type="range" id="as-d" min="2" max="75" value="27" step="1" aria-label="Radicalul √d"><b class="tv" id="as-dv" style="min-width:3ch">27</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Mută cursoarele: radicalii se pot aduna doar dacă, după simplificare, au același număr sub radical.</p>
+</div>
+<script>
+{
+
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const R = n => Math.floor(Math.random() * n), pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
+const fz = x => String(Math.round(x * 1000) / 1000).replace('.', ',');
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+// a√b în formă simplă: {c, r} cu r fără factori pătrați
+function simp(n) { let c = 1, r = n; for (let k = Math.floor(Math.sqrt(n)); k > 1; k--) if (r % (k * k) === 0) { c *= k; r /= k * k; } return {c, r}; }
+const rad = (c, r) => r === 1 ? String(c) : (c === 1 ? '' : c === -1 ? '−' : String(c).replace('-', '−')) + '√' + r;
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0, ok = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const good = +b.dataset.k === it.a; if (good) ok++; b.style.borderColor = good ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (good ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ` <span class="src">(${ok} corecte)</span> <button data-nx>Următoarea</button>`;
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+
+const lab = document.getElementById('lab-asemenea'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl');
+let mode = 'ex';
+
+const ids = ['as-a', 'as-b', 'as-c', 'as-d'].map(i => document.getElementById(i));
+function draw() {
+  if (mode !== 'ex') return;
+  ids.forEach(e => document.getElementById(e.id + 'v').textContent = e.value);
+  const [a, b, c, d] = ids.map(e => +e.value), s1 = simp(b), s2 = simp(d);
+  const A = a * s1.c, C = c * s2.c;
+  const ex = (a, b) => (a === 1 ? '' : a === -1 ? '−' : String(a).replace('-', '−')) + '√' + b;
+  let g = `<text x="200" y="60" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">${ex(a, b)} + (${ex(c, d)})</text><text x="200" y="100" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">= ${rad(A, s1.r)} + (${rad(C, s2.r)})</text>`;
+  let res;
+  if (s1.r === s2.r) { res = rad(A + C, s1.r); if (A + C === 0) res = '0'; g += `<text x="200" y="145" text-anchor="middle" font-size="24" font-weight="700" fill="#2a9d4a">= ${res}</text>`; out.innerHTML = OK(`Radicalii sunt <b>asemenea</b> (√${s1.r}): se adună coeficienții ${A} + (${C}) = ${A + C}.`); }
+  else { g += `<text x="200" y="145" text-anchor="middle" font-size="20" font-weight="700" fill="#c1121f">√${s1.r} și √${s2.r} nu sunt asemenea</text>`; out.innerHTML = NO(`După simplificare ai √${s1.r} și √${s2.r}: nu se pot reduce, suma rămâne scrisă ca atare.`); }
+  svg.innerHTML = g;
+}
+ids.forEach(e => e.addEventListener('input', draw));
+
+function gen(i) {
+
+const r = pick([2, 3, 5]), a = 1 + R(5), b = 1 + R(5), k1 = pick([2, 3, 4]), k2 = pick([2, 3, 5]);
+const t = R(2);
+if (t === 0) { const o = opts(`${a + b}√${r}`, [`${a * b}√${r}`, `${a + b}√${r * r}`, `${a}√${r + b}`]); return {q: `${a}√${r} + ${b}√${r} = ?`, o: o.o, a: o.a, e: `Radicalii sunt asemenea: (${a} + ${b})√${r}.`}; }
+const n1 = k1 * k1 * r, n2 = k2 * k2 * r, tot = k1 + k2, o = opts(`${tot}√${r}`, [`√${n1 + n2}`, `${k1 * k2}√${r}`, `${tot}√${r * r}`]);
+return {q: `√${n1} + √${n2} = ?`, o: o.o, a: o.a, e: `√${n1} = ${k1}√${r} și √${n2} = ${k2}√${r}; suma: ${tot}√${r}.`};
+
+}
+modes(lab, m => { mode = m; ctrl.style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, typeof onShow === 'function' ? onShow : null); });
+draw();
+}
+</script>

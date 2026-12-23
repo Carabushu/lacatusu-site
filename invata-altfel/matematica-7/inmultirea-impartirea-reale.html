@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Înmulțirea și împărțirea numerelor reale – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Înmulțirea și împărțirea numerelor reale în clasa a VII-a: produsul a√b·c√d, proprietățile, distributivitatea, formule de calcul prescurtat, inversul unui număr real, câtul, cu exemple rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/inmultirea-impartirea-reale.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/inmultirea-impartirea-reale.html">
+<meta property="og:title" content="Înmulțirea și împărțirea numerelor reale – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Înmulțirea și împărțirea numerelor reale în clasa a VII-a: produsul a√b·c√d, proprietățile, distributivitatea, formule de calcul prescurtat, inversul unui număr real, câtul, cu exemple rezolvate.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="inmultirea-impartirea-reale">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#inmultirea">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 1 · Lecția 5 din 9</p>
+<h1>Cât este (√5 + 2)(√5 − 2) și de ce iese un număr atât de curat?</h1>
+<p>Înmulțești și împarți numere reale cu radicali, folosești <strong>distributivitatea</strong> și <strong>formulele de calcul prescurtat</strong> și afli ce este <strong>inversul</strong> unui număr real.</p>
+<div class="meta"><span>cam 40 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Produsul suma ori diferența a doi termeni cu radical dă un număr întreg: rădical din 5 plus 2 ori rădical din 5 minus 2 este 1">
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="100" font-size="30" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="(√5 + 2)(√5 − 2)" data-dd="Produs de forma (a + b)(a − b), cu a = √5 și b = 2.">(√5 + 2)(√5 − 2)</text><text x="200" y="170" font-size="26" fill="#ffd166" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="= (√5)² − 2²" data-dd="Formula (a + b)(a − b) = a² − b² înlătură radicalul.">= (√5)² − 2²</text><text x="200" y="240" font-size="30" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="= 5 − 4" data-dd="(√5)² = 5, iar 2² = 4.">= 5 − 4</text><text x="200" y="320" font-size="52" fill="#ffd166">= 1</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#inmultirea">Înmulțirea</a><a href="#distributiva">Distributivitate</a><a href="#impartirea">Împărțirea</a><a href="#probleme">Probleme</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Cât este √3 · √12?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>√15</span></button><button type="button" data-k="b"><span class="k">b</span><span>6</span></button><button type="button" data-k="c"><span class="k">c</span><span>36</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) 6.</strong> √3 · √12 = √(3 · 12) = √36 = 6. Radicalii se înmulțesc „sub un singur radical”.</p>
+</details>
+</div>
+
+<h2 id="inmultirea">Înmulțirea numerelor reale</h2>
+<p>Prin înmulțirea a două numere reale a și b se obține <strong>produsul</strong> a · b; a și b sunt <strong>factorii</strong>. Proprietățile sunt cele de la numerele raționale:</p>
+<div class="cards"><div><b>Asociativă</b>(a · b) · c = a · (b · c)</div><div><b>Comutativă</b>a · b = b · a</div><div><b>Element neutru</b>a · 1 = a</div><div><b>Distributivă</b>a · (b + c) = a · b + a · c</div></div>
+<p>Dacă un factor e 0, produsul e 0; dacă produsul e 0, cel puțin un factor e 0. Pentru numere cu radicali: <strong>a√b · c√d = a · c · √(b · d)</strong> (b, d ≥ 0). Coeficienții se înmulțesc între ei, radicalii între ei.</p>
+<p>Exemple: 2√3 · 5√2 = 10√6; √6 · √3 = √18 = 3√2; (3√2)² = 9 · 2 = 18.</p>
+<div class="mini" data-at="inmultirea"></div>
+
+
+<h2 id="distributiva">Distributivitatea și calculul prescurtat</h2>
+<p>Cu <strong>distributivitatea</strong> desfaci parantezele: √3 · (√3 + √2) = 3 + √6. Formulele de calcul prescurtat rămân valabile pentru numere reale:</p>
+<div class="cards"><div><b>(a + b)(a − b)</b>= a² − b²</div><div><b>(a + b)²</b>= a² + 2ab + b²</div><div><b>(a − b)²</b>= a² − 2ab + b²</div></div>
+<p>Exemple: (2 + √3)² = 4 + 4√3 + 3 = 7 + 4√3. (√7 + 3)(√7 − 3) = 7 − 9 = −2. (√2 − 1)² = 2 − 2√2 + 1 = 3 − 2√2.</p>
+<div class="mini" data-at="distributiva"></div>
+
+
+<h2 id="impartirea">Împărțirea numerelor reale</h2>
+<p><strong>Câtul</strong> a : b (b ≠ 0) este numărul c cu a = b · c. Se calculează înmulțind deîmpărțitul cu <strong>inversul</strong> împărțitorului: <strong>a : b = a · (1/b)</strong>. Inversul unui număr nenul b este <strong>1/b</strong> și <strong>b · (1/b) = 1</strong>.</p>
+<p>Exemple: inversul lui √2 este 1/√2 (iar √2 · 1/√2 = 1); inversul lui −5 este −1/5. Pentru radicali: <strong>a√b : (c√d) = (a/c) · √(b/d)</strong> (c ≠ 0, d &gt; 0).</p>
+<p>Exemplu: 12√6 : (4√3) = 3√2. Iar pentru 6 : √3 = 6√3/3 = 2√3 vei învăța scrierea fără radical la numitor, la lecția despre <strong>raționalizare</strong>.</p>
+<div class="lab" id="lab-produs">
+<h3>Laborator: produs și cât de radicali</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 220" role="img" aria-label="Calculul a√b ori c√d și a√b împărțit la c√d" style="max-width:520px;margin:0 auto;touch-action:none"></svg>
+<div class="ctrl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:460px;margin:8px auto"><label for="pr-a"><b>a</b></label><input type="range" id="pr-a" min="-5" max="5" value="2" step="1" aria-label="a"><b class="tv" id="pr-av" style="min-width:3ch">2</b><label for="pr-b"><b>√b, b =</b></label><input type="range" id="pr-b" min="1" max="20" value="6" step="1" aria-label="√b, b ="><b class="tv" id="pr-bv" style="min-width:3ch">6</b><label for="pr-c"><b>c</b></label><input type="range" id="pr-c" min="-5" max="5" value="3" step="1" aria-label="c"><b class="tv" id="pr-cv" style="min-width:3ch">3</b><label for="pr-d"><b>√d, d =</b></label><input type="range" id="pr-d" min="1" max="20" value="2" step="1" aria-label="√d, d ="><b class="tv" id="pr-dv" style="min-width:3ch">2</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Coeficienții se înmulțesc între ei, radicalii între ei. Rezultatul se simplifică.</p>
+</div>
+<script>
+{
+
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const R = n => Math.floor(Math.random() * n), pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
+const fz = x => String(Math.round(x * 1000) / 1000).replace('.', ',');
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+// a√b în formă simplă: {c, r} cu r fără factori pătrați
+function simp(n) { let c = 1, r = n; for (let k = Math.floor(Math.sqrt(n)); k > 1; k--) if (r % (k * k) === 0) { c *= k; r /= k * k; } return {c, r}; }
+const rad = (c, r) => r === 1 ? String(c) : (c === 1 ? '' : c === -1 ? '−' : String(c).replace('-', '−')) + '√' + r;
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0, ok = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const good = +b.dataset.k === it.a; if (good) ok++; b.style.borderColor = good ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (good ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ` <span class="src">(${ok} corecte)</span> <button data-nx>Următoarea</button>`;
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+
+const lab = document.getElementById('lab-produs'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl');
+let mode = 'ex';
+
+const ids = ['pr-a', 'pr-b', 'pr-c', 'pr-d'].map(i => document.getElementById(i));
+function draw() {
+  if (mode !== 'ex') return;
+  ids.forEach(e => document.getElementById(e.id + 'v').textContent = e.value);
+  const [a, b, c, d] = ids.map(e => +e.value);
+  const f = (k, r) => k === 0 ? '0' : (k === 1 ? '' : k === -1 ? '−' : String(k).replace('-', '−')) + '√' + r;
+  const p = a * c, s = simp(b * d), pr = a === 0 || c === 0 ? '0' : rad(p * s.c, s.r);
+  let g = `<text x="200" y="45" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">${f(a, b)} · (${f(c, d)})</text><text x="200" y="85" text-anchor="middle" font-size="20" fill="currentColor">= ${a} · ${c} · √${b} · √${d} = ${p}√${b * d}</text><text x="200" y="125" text-anchor="middle" font-size="24" font-weight="700" fill="#2a9d4a">= ${pr}</text>`;
+  svg.innerHTML = g;
+  let q = '';
+  if (c !== 0 && a !== 0) { const gg = gcd(a, c), qa = a / gg, qc = c / gg, s2 = simp(b * d), ratio = b % d === 0 ? ` = ${qa * (qc < 0 ? -1 : 1) / Math.abs(qc)}√${b / d}` : ''; q = `<br>Câtul: ${f(a, b)} : (${f(c, d)}) = (${a}/${c}) · √(${b}/${d})${b % d === 0 ? ` = ${a / c} · √${b / d}` : ''}.`; }
+  out.innerHTML = `Produsul: √${b} · √${d} = √${b * d} = ${rad(s.c, s.r)}; coeficienții se înmulțesc separat.` + q;
+}
+ids.forEach(e => e.addEventListener('input', draw));
+
+function gen(i) {
+
+const t = R(3);
+if (t === 0) { const a = 1 + R(4), b = 1 + R(4), r = pick([2, 3, 5, 7]), o = opts(`${a * b * r}`, [`${a * b}√${r}`, `${(a + b) * r}`, `${a * b * r * r}`]); return {q: `${a}√${r} · ${b}√${r} = ?`, o: o.o, a: o.a, e: `${a} · ${b} · √${r} · √${r} = ${a * b} · ${r} = ${a * b * r}.`}; }
+if (t === 1) { const a = 2 + R(4), b = pick([2, 3, 5]), q = pick([2, 3, 4]), o = opts(`${a}√${b}`, [`${a}√${b * q}`, `${a * q}√${b}`, `${a}√${b + q}`]); return {q: `√${q * q * b * a * a} : √${q * q} = ?`, o: o.o, a: o.a, e: `√(${q * q * b * a * a} : ${q * q}) = √${a * a * b} = ${a}√${b}.`}; }
+const m = pick([[2, 8, 4], [3, 12, 6], [2, 18, 6], [5, 20, 10], [3, 27, 9], [6, 24, 12]]), o = opts(m[2], [m[0] + m[1], m[2] * 2, m[2] + 1]);
+return {q: `√${m[0]} · √${m[1]} = ?`, o: o.o, a: o.a, e: `√${m[0] * m[1]} = ${m[2]}, fiindcă ${m[2]}² = ${m[0] * m[1]}.`};
+
+}
+modes(lab, m => { mode = m; ctrl.style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, typeof onShow === 'function' ? onShow : null); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="impartirea"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: calcul prescurtat</h3><p>Calculează (√5 + 2)(√5 − 2) + (√3 − 1)².</p><ol class="rez-pasi"><li>Prima parte: (√5)² − 2² = 5 − 4 = 1.</li><li>A doua: (√3)² − 2√3 + 1 = 3 − 2√3 + 1 = 4 − 2√3.</li><li>Suma: 1 + 4 − 2√3 = <strong>5 − 2√3</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="-2" data-tip="num"><h3>Rândul tău: calcul prescurtat</h3><p>Calculează (√7 + 3)(√7 − 3).</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Folosește (a + b)(a − b) = a² − b².</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>(√7)² − 3² = 7 − 9 = <strong>−2</strong>.</p><p><b>Răspuns: -2</b></p></details></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>(√a)² = a, pentru a ≥ 0: așa dispare radicalul.</li>
+<li>(a + b)² ≠ a² + b²: nu uita termenul din mijloc 2ab.</li>
+<li>Simplifică rezultatul: 2√3 · 3√3 = 6 · 3 = 18.</li>
+</ul></div>
+
+<div class="box"><h3>De ce contează formula diferenței de pătrate</h3><p>Ea este cheia pentru <strong>raționalizare</strong>: un numitor ca √3 + 1 se rezolvă amplificând cu <strong>√3 − 1</strong>, pentru a obține diferența de pătrate.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>a√b · c√d = ac√(bd)</strong>: coeficienții între ei, radicalii între ei.</li>
+<li>Înmulțirea este <strong>asociativă</strong>, <strong>comutativă</strong>, are element neutru <strong>1</strong> și este <strong>distributivă</strong> față de adunare.</li>
+<li><strong>(a + b)(a − b) = a² − b²</strong>, <strong>(a ± b)² = a² ± 2ab + b²</strong>.</li>
+<li><strong>(√a)² = a</strong> pentru a ≥ 0; produsul e 0 doar dacă un factor e 0.</li>
+<li>Împărțirea înseamnă înmulțire cu <strong>inversul</strong>: <strong>a : b = a · (1/b)</strong>.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: coeficienții între ei, radicalii între ei.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>a√b · c√d = ac√(bd)</strong>: coeficienții între ei, radicalii între ei.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Înmulțirea este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, are element neutru <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> față de adunare.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Înmulțirea este <strong>asociativă</strong>, <strong>comutativă</strong>, are element neutru <strong>1</strong> și este <strong>distributivă</strong> față de adunare.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>(a + b)(a − b) = a² − b²</strong>, <strong>(a ± b)² = a² ± 2ab + b²</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> pentru a ≥ 0; produsul e 0 doar dacă un factor e 0.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>(√a)² = a</strong> pentru a ≥ 0; produsul e 0 doar dacă un factor e 0.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Împărțirea înseamnă înmulțire cu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Împărțirea înseamnă înmulțire cu <strong>inversul</strong>: <strong>a : b = a · (1/b)</strong>.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„(√3 + 1)² = 3 + 1 = 4.”</s> <strong>(√3 + 1)² = 3 + 2√3 + 1 = 4 + 2√3.</strong></li>
+<li><s>„2√3 · 3√3 = 6√3.”</s> <strong>2 · 3 · √3 · √3 = 6 · 3 = <strong>18</strong>.</strong></li>
+<li><s>„(√a)² = 2√a.”</s> <strong>(√a)² = <strong>a</strong>.</strong></li>
+<li><s>„Inversul lui 3 este −3.”</s> <strong>Opusul lui 3 este −3; <strong>inversul</strong> lui 3 este 1/3.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u1.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 1).</p>
+
+<a class="urm" href="puterea-intreaga.html"><small>Lecția următoare</small><b>Puterea cu exponent întreg a unui număr real. Ordinea efectuării operațiilor cu numere reale →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 5.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>produs</dt><dd>rezultatul înmulțirii</dd>
+<dt>factori</dt><dd>numerele care se înmulțesc</dd>
+<dt>distributivitate</dt><dd>a · (b + c) = a · b + a · c</dd>
+<dt>calcul prescurtat</dt><dd>formule ca (a + b)(a − b) = a² − b²</dd>
+<dt>invers</dt><dd>numărul 1/b, care înmulțit cu b dă 1</dd>
+<dt>cât</dt><dd>rezultatul împărțirii</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="adunarea-scaderea-reale.html">Lecția anterioară: Adunarea și scăderea numerelor reale</a> · <a href="puterea-intreaga.html">Lecția următoare: Puterea cu exponent întreg</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

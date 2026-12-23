@@ -1,0 +1,137 @@
+slug: rationalizarea
+titlu: "Raționalizarea numitorului unei fracții"
+eticheta: "Matematică · Unitatea 1 · Lecția 7 din 9"
+intrebare: "Cum scapi de radical de la numitorul unei fracții?"
+intro: "Înveți să **amplifici** o fracție ca numitorul să devină **rațional**, cu √b sau cu **conjugatul** unei sume sau diferențe de radicali."
+durata: cam 35 de minute
+descriere: "Raționalizarea numitorului în clasa a VII-a: amplificarea cu √b, conjugatul, formula (a + b)(a − b) = a² − b², exemple rezolvate și calcule cu fracții cu radicali."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Fracția 6 supra rădăcină din 3 se amplifică cu rădăcină din 3 și devine 2 rădăcină din 3">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="90" font-size="44">6 / √3</text><text x="200" y="180" font-size="30" fill="#ffd166">· √3 / √3 (= 1)</text><text x="200" y="262" font-size="36">6√3 / 3</text><text x="200" y="350" font-size="46" fill="#ffd166">= 2√3</text></g>
+  </svg>
+desen_note:
+  "6 / √3": "Fracție cu numitor irațional (√3)."
+  "· √3 / √3 (= 1)": "Amplificăm cu √3: înmulțim numărătorul și numitorul cu același număr, deci valoarea nu se schimbă."
+  "6√3 / 3": "La numitor: √3 · √3 = 3, un număr rațional."
+  "= 2√3": "Simplificăm cu 3: 6 : 3 = 2."
+ghiceste:
+  intrebare: "Cu ce amplifici fracția 5/√2 ca să dispară radicalul de la numitor?"
+  variante: "a) cu 2 · b) cu √2 · c) cu 5"
+  raspuns: |
+    **b) cu √2.** 5/√2 = 5√2/(√2 · √2) = 5√2/2. Amplificarea nu schimbă valoarea fracției, iar √2 · √2 = 2 este rațional.
+sectiuni:
+- id: radical
+  titlu: "Numitor de forma a√b"
+  toc: a√b
+  md: |
+    **A raționaliza numitorul** unei fracții înseamnă a o **amplifica** cu un număr irațional astfel încât numitorul să devină **rațional**.
+
+    :::box Raționalizarea cu √b
+    Dacă numitorul este **a√b** (a ≠ 0, b > 0), amplifici fracția cu **√b**:
+
+    **x / (a√b) = x · √b / (a√b · √b) = x√b / (a · b)**
+    :::
+
+    Exemple: 1/√2 = √2/2; 6/√3 = 6√3/3 = 2√3; 10/(5√2) = 2/√2 = **√2**.
+
+    Pașii, unul câte unul:
+
+    [[lab pasi]]
+
+    [[lab amplifica]]
+
+    [[mini]]
+- id: conjugat
+  titlu: "Numitor cu sumă sau diferență de radicali"
+  toc: Conjugat
+  md: |
+    Pentru un numitor ca **√a + √b** sau **√a − 1**, amplifici cu **conjugatul**: același doi termeni, cu semnul dintre ei schimbat. Produsul lor este o diferență de pătrate: **(√a + √b)(√a − √b) = a − b**.
+
+    :::cards
+    **Numitor √a − √b** amplifici cu √a + √b: x/(√a − √b) = x(√a + √b)/(a − b)
+    **Numitor √a + √b** amplifici cu √a − √b: x/(√a + √b) = x(√a − √b)/(a − b)
+    **Numitor √a + c** amplifici cu √a − c: numitorul devine a − c²
+    :::
+
+    Exemple: 1/(√3 − 1) = (√3 + 1)/(3 − 1) = (√3 + 1)/2; 6/(√5 + 2) = 6(√5 − 2)/(5 − 4) = 6√5 − 12.
+
+    :::sortare Cu ce amplifici?
+    nota: Alege numărul cu care amplifici numitorul.
+    cutii: cu √3 | cu √3 + 1 | cu √3 − 1 | cu √5
+    - 4 / √3 | 1 | √3 · √3 = 3
+    - 7 / (3√3) | 1 | √3 · √3 = 3
+    - 2 / (√3 − 1) | 2 | conjugatul lui √3 − 1 este √3 + 1
+    - 5 / (1 − √3) | 2 | conjugatul lui 1 − √3 este 1 + √3 (la fel ca √3 + 1)
+    - 1 / (√3 + 1) | 3 | conjugatul lui √3 + 1 este √3 − 1
+    - 8 / (√3 + 1) | 3 | conjugatul lui √3 + 1 este √3 − 1
+    - 6 / √5 | 4 | √5 · √5 = 5
+    - 3 / (2√5) | 4 | √5 · √5 = 5
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: numitor cu diferență
+    Raționalizează 10/(√7 − √2) și simplifică.
+    - Conjugatul lui √7 − √2 este √7 + √2: amplifici cu el.
+    - Numitorul: (√7 − √2)(√7 + √2) = 7 − 2 = 5.
+    - Fracția devine 10(√7 + √2)/5 = **2(√7 + √2)**.
+    :::
+
+    :::randul Rândul tău: două fracții
+    Calculează 1/(√5 − 2) − 1/(√5 + 2).
+    raspuns: 4
+    indiciu: Raționalizează fiecare fracție cu conjugatul ei: √5 + 2, respectiv √5 − 2.
+    rezolvare: 1/(√5 − 2) = (√5 + 2)/1 și 1/(√5 + 2) = (√5 − 2)/1, deci diferența este (√5 + 2) − (√5 − 2) = **4**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Amplifici **și** numărătorul, **și** numitorul cu același număr.
+    - Conjugatul lui √a + b este √a − b (se schimbă doar semnul dintre termeni).
+    - Verifică la final că nu mai ai radical la numitor și că ai simplificat.
+    - 1/√a = √a/a: o fracție cu 1 la numărător merge direct.
+    :::
+
+    :::box De ce raționalizăm
+    Rezultatul **2√3** se compară, se aproximează și se adună mult mai ușor decât 6/√3. Raționalizarea e unealta cu care aduci o fracție cu radicali la o formă simplă, în care poți calcula mai departe.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**A raționaliza** numitorul înseamnă a **amplifica** fracția ca numitorul să devină **rațional**."
+- "Pentru numitor **a√b** amplifici cu **√b**: x/(a√b) = x√b/(ab)."
+- "Pentru **√a ± √b** amplifici cu **conjugatul** √a ∓ √b; numitorul devine **a − b**."
+- "(√a + √b)(√a − √b) = **a − b** (diferență de pătrate)."
+- "La final **simplifici** fracția și verifici că nu mai ai radical la numitor."
+greseli:
+- ["Amplific doar numitorul.", "Amplifici **numărătorul și numitorul** cu același număr, altfel valoarea fracției se schimbă."]
+- ["Conjugatul lui √3 + 1 este 1 − √3... mereu.", "Conjugatul lui √3 + 1 este **√3 − 1**: schimbi doar semnul dintre termeni."]
+- ["1/(√2 + 1) = 1/√2 + 1/1.", "Nu se desparte numitorul: amplifici cu √2 − 1 și obții √2 − 1."]
+- ["6/√3 = 6√3.", "6/√3 = 6√3/3 = 2√3: nu uita să împarți la 3."]
+glosar:
+- [raționalizarea numitorului, "amplificarea unei fracții ca numitorul să devină rațional"]
+- [amplificare, "înmulțirea numărătorului și a numitorului cu același număr nenul"]
+- [conjugat, "expresia √a − √b pentru √a + √b (și invers)"]
+- [diferența de pătrate, "formula (a + b)(a − b) = a² − b²"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 7."
+linkuri_subsol:
+- [puterea-intreaga.html, "Lecția anterioară: Puterea cu exponent întreg"]
+- [media-ponderata-geometrica.html, "Lecția următoare: Media aritmetică ponderată. Media geometrică"]
+intrebari:
+- {id: "m1g-m1", at: radical, sec: radical, t: mcq, q: "6/√3 =", o: ["2√3", "√3", "6√3", "3√2"], a: 0, e: "6√3/3 = 2√3."}
+- {id: "m1g-m2", at: radical, sec: radical, t: tf, q: "1/√2 = √2/2.", a: true, e: "Amplificare cu √2."}
+- {id: "m1g-m3", at: conjugat, sec: conjugat, t: mcq, q: "Conjugatul lui √5 + 2 este:", o: ["√5 − 2", "−√5 + 2", "√5 + 2", "5 − 2"], a: 0, e: "Schimbi semnul dintre termeni."}
+- {id: "m1g-m4", at: conjugat, sec: conjugat, t: num, q: "Calculează (√6 + 2)(√6 − 2).", a: 2, e: "6 − 4 = 2."}
+- {id: "m1g-m5", at: probleme, sec: probleme, t: tf, q: "Amplificarea unei fracții cu √3 schimbă valoarea fracției.", a: false, e: "Numărătorul și numitorul se înmulțesc cu același număr, deci valoarea e aceeași."}
+- {id: "m1g-m6", at: probleme, sec: probleme, t: mcq, q: "1/(√3 + 1) =", o: ["(√3 − 1)/2", "(√3 + 1)/2", "√3 − 1", "1/2"], a: 0, e: "(√3 − 1)/(3 − 1)."}
+- {id: "m1g-1", at: final, sec: radical, t: mcq, q: "Raționalizând 12/√6 se obține:", o: ["2√6", "12√6", "√6", "6√2"], a: 0, e: "12√6/6 = 2√6."}
+- {id: "m1g-2", at: final, sec: conjugat, t: mcq, q: "Raționalizând 1/(√5 − 2) se obține:", o: ["√5 + 2", "√5 − 2", "5 + 2", "1/3"], a: 0, e: "(√5 + 2)/(5 − 4) = √5 + 2."}
+- {id: "m1g-3", at: final, sec: conjugat, t: num, q: "Calculează 1/(√3 − 1) − 1/(√3 + 1).", a: 1, e: "(√3 + 1)/2 − (√3 − 1)/2 = 2/2 = 1."}
+- {id: "m1g-4", at: final, sec: radical, t: num, q: "Calculează 15/√5 : √5.", a: 3, e: "15/√5 = 3√5, iar 3√5 : √5 = 3."}
+- {id: "m1g-5", at: final, sec: conjugat, t: match, q: "Raționalizează.", pairs: [["2/√2", "√2"], ["3/√3", "√3"], ["4/√2", "2√2"], ["6/√3", "2√3"]], e: "Amplificare cu √2 sau √3."}
+- {id: "m1g-6", at: final, sec: radical, t: tf, q: "Fracția 10/√5 raționalizată este 2√5.", a: true, e: "10√5/5 = 2√5."}
+- {id: "m1g-7", at: final, sec: conjugat, t: tf, q: "(√7 + √3)(√7 − √3) = 4.", a: true, e: "7 − 3 = 4."}
+- {id: "m1g-8", at: final, sec: probleme, t: num, q: "Calculează 4/(√7 − √3) − (√7 + √3).", a: 0, e: "4(√7 + √3)/(7 − 3) = √7 + √3, deci diferența este 0."}

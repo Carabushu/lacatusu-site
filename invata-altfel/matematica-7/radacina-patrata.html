@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rădăcina pătrată a pătratului unui număr natural. Estimarea rădăcinii pătrate dintr-un număr rațional pozitiv – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Rădăcina pătrată în clasa a VII-a: pătrat perfect, radical dintr-un număr natural și rațional, √(x²) = |x|, estimarea unui radical între două numere naturale consecutive și aproximări zecimale, cu exemple rezolvate.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/radacina-patrata.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/radacina-patrata.html">
+<meta property="og:title" content="Rădăcina pătrată a pătratului unui număr natural. Estimarea rădăcinii pătrate dintr-un număr rațional pozitiv – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Rădăcina pătrată în clasa a VII-a: pătrat perfect, radical dintr-un număr natural și rațional, √(x²) = |x|, estimarea unui radical între două numere naturale consecutive și aproximări zecimale, cu exemple rezolvate.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="radacina-patrata">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#perfect">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 1 · Lecția 1 din 9</p>
+<h1>Ce latură are un teren pătrat cu aria de 6 400 m²?</h1>
+<p>Afli ce înseamnă <strong>pătrat perfect</strong> și <strong>radical</strong>, calculezi rădăcina pătrată a numerelor naturale și raționale și înveți să estimezi un radical între două numere naturale consecutive.</p>
+<div class="meta"><span>cam 35 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un pătrat de 5 pe 5 pătrățele cu aria 25 și latura 5">
+<rect x="80" y="40" width="240" height="240" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="4"/>
+<g stroke="rgba(255,255,255,.55)" stroke-width="2"><path d="M128 40V280M176 40V280M224 40V280M272 40V280M80 88H320M80 136H320M80 184H320M80 232H320"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="176" font-size="44" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="25" data-dd="Aria pătratului: 5 · 5 = 5² = 25 de pătrățele.">25</text><text x="200" y="316" font-size="26" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="latura: 5" data-dd="Latura se află extrăgând rădăcina pătrată din arie: 5, pentru că 5² = 25.">latura: 5</text><text x="200" y="368" font-size="28" fill="#ffd166" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="√25 = 5" data-dd="Se citește „radical din 25 este 5”: numărul pozitiv care ridicat la pătrat dă 25.">√25 = 5</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#perfect">Pătrat perfect</a><a href="#rational">Rațional</a><a href="#estimare">Estimare</a><a href="#probleme">Probleme</a><a href="#romania">În România</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Un teren pătrat are aria de 6 400 m². Cât măsoară latura lui?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>3 200 m</span></button><button type="button" data-k="b"><span class="k">b</span><span>80 m</span></button><button type="button" data-k="c"><span class="k">c</span><span>800 m</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b) 80 m.</strong> Aria unui pătrat este latura la pătrat, iar 80² = 6 400. Căutarea numărului care, ridicat la pătrat, dă aria se numește <strong>extragerea rădăcinii pătrate</strong>.</p>
+</details>
+</div>
+
+<h2 id="perfect">Pătrat perfect și radical</h2>
+<p>Dacă știi <strong>latura</strong> unui pătrat, aria o afli ridicând la pătrat: l². Invers, dacă știi <strong>aria</strong>, latura o afli „desfăcând” pătratul. Operația aceasta se numește <strong>extragerea rădăcinii pătrate</strong>.</p>
+<div class="box"><h3>Definiție</h3><p>Un număr natural care este pătratul unui alt număr natural se numește <strong>pătrat perfect</strong>.</p>
+<p>Dacă a este pătrat perfect, <strong>rădăcina pătrată</strong> a lui este numărul natural n cu <strong>n² = a</strong>. Se notează <strong>√a</strong> și se citește „radical din a”.</p>
+<p><strong>√a = n</strong> dacă și numai dacă <strong>n² = a</strong>.</p></div>
+<p>Exemple: √0 = 0 (0² = 0), √25 = 5 (5² = 25), √121 = 11, √729 = 27 (27² = 729), √1024 = 32.</p>
+<p>Ridicarea la pătrat și extragerea rădăcinii pătrate sunt <strong>operații inverse</strong>: √(n²) = n și (√a)² = a, când a este pătrat perfect. Unde se întâmplă asta, vezi în laborator:</p>
+<div class="lab" id="lab-patrat">
+<h3>Laborator: pătrat cu aria dată</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 220" role="img" aria-label="Un pătrat împărțit în pătrățele; aria aleasă cu cursorul și latura calculată" style="max-width:520px;margin:0 auto;touch-action:none"></svg>
+<div class="ctrl" style="display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;max-width:460px;margin:8px auto"><label for="pt-a"><b>Aria</b></label><input type="range" id="pt-a" min="1" max="100" value="36" step="1" aria-label="Aria"><b class="tv" id="pt-av" style="min-width:3ch">36</b></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Mută cursorul pentru aria pătratului. Când aria e pătrat perfect, latura e un număr natural.</p>
+</div>
+<script>
+{
+
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const R = n => Math.floor(Math.random() * n), pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : Math.abs(a);
+const fz = x => String(Math.round(x * 1000) / 1000).replace('.', ',');
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+// a√b în formă simplă: {c, r} cu r fără factori pătrați
+function simp(n) { let c = 1, r = n; for (let k = Math.floor(Math.sqrt(n)); k > 1; k--) if (r % (k * k) === 0) { c *= k; r /= k * k; } return {c, r}; }
+const rad = (c, r) => r === 1 ? String(c) : (c === 1 ? '' : c === -1 ? '−' : String(c).replace('-', '−')) + '√' + r;
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0, ok = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const good = +b.dataset.k === it.a; if (good) ok++; b.style.borderColor = good ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (good ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ` <span class="src">(${ok} corecte)</span> <button data-nx>Următoarea</button>`;
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+
+const lab = document.getElementById('lab-patrat'), svg = lab.querySelector('svg'), out = lab.querySelector('.out'), ctrl = lab.querySelector('.ctrl');
+let mode = 'ex';
+
+const sa = document.getElementById('pt-a'), sv = document.getElementById('pt-av');
+function draw() {
+  if (mode !== 'ex') return;
+  const a = +sa.value; sv.textContent = a;
+  const k = Math.floor(Math.sqrt(a)), perf = k * k === a, s = Math.sqrt(a), cell = 18, n = Math.ceil(s);
+  const sz = Math.min(190, s * cell), c = sz / s, x0 = 200 - sz / 2, y0 = 14;
+  let g = `<rect x="${x0}" y="${y0}" width="${sz}" height="${sz}" fill="#0f6e78" fill-opacity=".2" stroke="#0f6e78" stroke-width="3"/>`;
+  if (perf && k <= 14) for (let i = 1; i < k; i++) g += `<line x1="${x0 + i * c}" y1="${y0}" x2="${x0 + i * c}" y2="${y0 + sz}" stroke="#0f6e78" stroke-opacity=".5"/><line x1="${x0}" y1="${y0 + i * c}" x2="${x0 + sz}" y2="${y0 + i * c}" stroke="#0f6e78" stroke-opacity=".5"/>`;
+  g += `<text x="200" y="${y0 + sz / 2 + 7}" text-anchor="middle" font-size="22" font-weight="700" fill="currentColor">${a}</text><text x="${x0 + sz / 2}" y="${y0 + sz + 22}" text-anchor="middle" font-size="18" font-weight="700" fill="currentColor">l = ${perf ? k : '√' + a + ' ≈ ' + fz(s)}</text>`;
+  svg.innerHTML = g;
+  out.innerHTML = perf ? OK(`${a} = ${k}² este <b>pătrat perfect</b>, deci √${a} = <b>${k}</b>.`) : `${a} nu este pătrat perfect: ${k}² = ${k * k} &lt; ${a} &lt; ${(k + 1) ** 2} = ${k + 1}², deci √${a} este între <b>${k}</b> și <b>${k + 1}</b> (≈ ${fz(s)}).`;
+}
+sa.addEventListener('input', draw);
+
+function gen(i) {
+
+const t = R(3);
+if (t === 0) { const k = 4 + R(17), w = [k + 1, k - 1, 2 * k].map(x => x), r = opts(k, w); return {q: `Cât este √${k * k}?`, o: r.o, a: r.a, e: `${k}² = ${k * k}, deci √${k * k} = ${k}.`}; }
+if (t === 1) { const k = 2 + R(11), a = k * k + 1 + R(2 * k), r = opts(`între ${k} și ${k + 1}`, [`între ${k - 1} și ${k}`, `între ${k + 1} și ${k + 2}`, `între ${k + 2} și ${k + 3}`]); return {q: `√${a} se află:`, o: r.o, a: r.a, e: `${k}² = ${k * k} < ${a} < ${(k + 1) ** 2}.`}; }
+const k = 2 + R(9), r = opts(k * k, [k * 2, k + k, k * k + k]);
+return {q: `Un teren pătrat are latura de ${k} m. Câți m² are aria?`, o: r.o, a: r.a, e: `Aria = l² = ${k}² = ${k * k} m².`};
+
+}
+modes(lab, m => { mode = m; ctrl.style.display = m === 'ex' ? '' : 'none'; if (m === 'ex') draw(); else quizRunner(out, gen, typeof onShow === 'function' ? onShow : null); });
+draw();
+}
+</script>
+
+
+<div class="mini" data-at="perfect"></div>
+
+
+<h2 id="rational">Rădăcina pătrată a unui număr rațional pozitiv</h2>
+<p>Definiția se extinde la numerele raționale: dacă a ≥ 0 este pătratul unui număr rațional, <strong>√a este numărul rațional pozitiv (sau 0) al cărui pătrat este a</strong>.</p>
+<div class="cards"><div><b>Zecimale</b>√0,04 = 0,2, pentru că 0,2² = 0,04; √11,56 = 3,4.</div><div><b>Fracții</b>√(9/49) = 3/7, pentru că (3/7)² = 9/49; √(121/729) = 11/27.</div></div>
+
+<div class="box"><h3>Atenție: rezultatul unui radical nu e negativ</h3><p>Numerele 2,4 și −2,4 au același pătrat, 5,76. Dar <strong>√5,76 = 2,4</strong>, nu −2,4, fiindcă rădăcina pătrată este, prin definiție, un număr <strong>pozitiv sau zero</strong>. Pentru orice număr rațional x se păstrează regula <strong>√(x²) = |x|</strong>: de exemplu √((−7)²) = |−7| = 7.</p></div>
+<p>Reține trei relații pentru a ≥ 0: <strong>√a = x ⇔ x² = a, x ≥ 0</strong>; <strong>(√a)² = a</strong>; <strong>√(a²) = |a|</strong>.</p>
+<div class="mini" data-at="rational"></div>
+
+
+<h2 id="estimare">Estimarea unui radical</h2>
+<p>Cele mai multe numere nu sunt pătrate perfecte, deci radicalul lor nu e un număr natural. Îl <strong>încadrăm</strong> între două pătrate perfecte consecutive.</p>
+<ol class="chain"><li>Caută cel mai mare pătrat perfect mai mic decât numărul.</li><li>Caută cel mai mic pătrat perfect mai mare decât numărul.</li><li>Radicalul este între rădăcinile acestor două pătrate.</li></ol>
+<p>Exemplu: 7² = 49 &lt; 50 &lt; 64 = 8², deci <strong>7 &lt; √50 &lt; 8</strong>. Pentru o aproximare mai bună folosești calculatorul sau încerci zecimale: 7,0² = 49 și 7,1² = 50,41, deci 7,0 &lt; √50 &lt; 7,1.</p>
+<p>Ține minte câteva valori aproximative: √2 ≈ 1,41, √3 ≈ 1,73, √5 ≈ 2,24, √6 ≈ 2,45, √7 ≈ 2,65. Dintre două numere pozitive, are radicalul mai mare cel mai mare: dacă x &lt; y, atunci √x &lt; √y.</p>
+<div class="lab sortare" id="sort-radacina-patrata-1" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;&quot;, &quot;cutii&quot;: [&quot;între 2 și 3&quot;, &quot;între 5 și 6&quot;, &quot;între 7 și 8&quot;, &quot;între 9 și 10&quot;], &quot;carti&quot;: [[&quot;√5&quot;, 0, &quot;4 &amp;lt; 5 &amp;lt; 9&quot;], [&quot;√7&quot;, 0, &quot;4 &amp;lt; 7 &amp;lt; 9&quot;], [&quot;√30&quot;, 1, &quot;25 &amp;lt; 30 &amp;lt; 36&quot;], [&quot;√33&quot;, 1, &quot;25 &amp;lt; 33 &amp;lt; 36&quot;], [&quot;√50&quot;, 2, &quot;49 &amp;lt; 50 &amp;lt; 64&quot;], [&quot;√60&quot;, 2, &quot;49 &amp;lt; 60 &amp;lt; 64&quot;], [&quot;√82&quot;, 3, &quot;81 &amp;lt; 82 &amp;lt; 100&quot;], [&quot;√95&quot;, 3, &quot;81 &amp;lt; 95 &amp;lt; 100&quot;]]}], &quot;runda&quot;: null}">
+<h3>Laborator: Între ce numere naturale consecutive se află?</h3>
+<div class="s-fisa"><div class="cards"><div><b>între 2 și 3</b><span data-e="4 &amp;lt; 5 &amp;lt; 9">√5</span><br><span data-e="4 &amp;lt; 7 &amp;lt; 9">√7</span></div><div><b>între 5 și 6</b><span data-e="25 &amp;lt; 30 &amp;lt; 36">√30</span><br><span data-e="25 &amp;lt; 33 &amp;lt; 36">√33</span></div><div><b>între 7 și 8</b><span data-e="49 &amp;lt; 50 &amp;lt; 64">√50</span><br><span data-e="49 &amp;lt; 60 &amp;lt; 64">√60</span></div><div><b>între 9 și 10</b><span data-e="81 &amp;lt; 82 &amp;lt; 100">√82</span><br><span data-e="81 &amp;lt; 95 &amp;lt; 100">√95</span></div></div></div>
+<p class="src" style="margin:8px 0 0">Încadrează numărul între două pătrate perfecte consecutive.</p>
+</div>
+
+<div class="mini" data-at="estimare"></div>
+
+
+<h2 id="probleme">Probleme ca la test</h2>
+<div class="box rez"><h3>Exemplu rezolvat: calcul cu radicali</h3><p>Calculează √0,81 + √(4/9) · √2,25.</p><ol class="rez-pasi"><li>Radicalii: √0,81 = 0,9, pentru că 0,9² = 0,81; √(4/9) = 2/3; √2,25 = 1,5.</li><li>Înmulțirea se face înaintea adunării: 2/3 · 1,5 = 2/3 · 3/2 = 1.</li><li>Adunarea: 0,9 + 1 = <strong>1,9</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="1,3" data-tip="num"><h3>Rândul tău: radicali raționali</h3><p>Calculează √0,16 + √1,21 − √0,04.</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Află fiecare radical separat: 0,4 · 0,4 = 0,16 și așa mai departe.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>√0,16 = 0,4, √1,21 = 1,1 și √0,04 = 0,2, deci 0,4 + 1,1 − 0,2 = <strong>1,3</strong>.</p><p><b>Răspuns: 1,3</b></p></details></div>
+
+<div class="box"><h3>Exemplu rezolvat: cel mai mare număr natural mai mic decât un radical</h3><p>Care este cel mai mare număr natural mai mic decât √60?</p>
+<p><strong>Rezolvare.</strong> 49 &lt; 60 &lt; 64, deci 7 &lt; √60 &lt; 8. Cel mai mare număr natural mai mic decât √60 este <strong>7</strong>.</p></div>
+
+<div class="box"><h3>Sfaturi pentru test</h3><ul>
+<li>Rădăcina pătrată nu e niciodată negativă: √25 = 5, nu ±5.</li>
+<li>Nu există √(−4) printre numerele pe care le cunoști: sub radical stă un număr pozitiv sau zero.</li>
+<li>Învață pătratele numerelor de la 1 la 25 (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256, …).</li>
+<li>√(a²) = |a|: pentru a negativ, rezultatul e opusul lui a.</li>
+</ul></div>
+
+<div class="box ro" id="romania"><h3>Gazeta Matematică, de peste 130 de ani cu probleme</h3><p><strong>Gazeta Matematică</strong> a început să apară în <strong>1895</strong>, la București, înființată de un grup de ingineri (printre ei Ion Ionescu, Vasile Cristescu, Mihail Roco, Victor Balaban și Ioan Zottu). De-a lungul timpului a publicat probleme și soluții trimise de elevi, profesori și ingineri. Problemele cu pătrate perfecte și radicali apar și în ea.</p></div>
+
+<div class="mini" data-at="probleme"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li>Un număr natural este <strong>pătrat perfect</strong> dacă e pătratul unui număr natural.</li>
+<li><strong>√a = n</strong> dacă și numai dacă <strong>n² = a</strong> (n ≥ 0); se citește „<strong>radical din a</strong>”.</li>
+<li>Rădăcina pătrată este <strong>pozitivă sau zero</strong>: <strong>√(x²) = |x|</strong> și <strong>(√a)² = a</strong>.</li>
+<li>Dacă a nu e pătrat perfect, √a se <strong>încadrează</strong> între două numere naturale consecutive: <strong>k² &lt; a &lt; (k + 1)²</strong> ⇒ <strong>k &lt; √a &lt; k + 1</strong>.</li>
+<li>Dacă <strong>x &lt; y</strong>, atunci <strong>√x &lt; √y</strong> (numere pozitive).</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Un număr natural este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> dacă e pătratul unui număr natural.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Un număr natural este <strong>pătrat perfect</strong> dacă e pătratul unui număr natural.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> dacă și numai dacă <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (n ≥ 0); se citește „<span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>”.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>√a = n</strong> dacă și numai dacă <strong>n² = a</strong> (n ≥ 0); se citește „<strong>radical din a</strong>”.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Rădăcina pătrată este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Rădăcina pătrată este <strong>pozitivă sau zero</strong>: <strong>√(x²) = |x|</strong> și <strong>(√a)² = a</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Dacă a nu e pătrat perfect, √a se <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> între două numere naturale consecutive: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> ⇒ <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Dacă a nu e pătrat perfect, √a se <strong>încadrează</strong> între două numere naturale consecutive: <strong>k² &lt; a &lt; (k + 1)²</strong> ⇒ <strong>k &lt; √a &lt; k + 1</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Dacă <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, atunci <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (numere pozitive).</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Dacă <strong>x &lt; y</strong>, atunci <strong>√x &lt; √y</strong> (numere pozitive).</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„√25 = ±5.”</s> <strong>√25 = <strong>5</strong>: rădăcina pătrată este pozitivă. (Ecuația x² = 25 are două soluții, ±5, dar asta e altceva.)</strong></li>
+<li><s>„√(a + b) = √a + √b.”</s> <strong>Radicalul unei <strong>sume</strong> nu e suma radicalilor: √(9 + 16) = 5, dar √9 + √16 = 7.</strong></li>
+<li><s>„√36 = 18.”</s> <strong>Nu împărți la 2: √36 = 6, pentru că 6² = 36.</strong></li>
+<li><s>„√((−3)²) = −3.”</s> <strong>√((−3)²) = |−3| = <strong>3</strong>.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u1.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 1).</p>
+
+<a class="urm" href="multimea-reale.html"><small>Lecția următoare</small><b>Mulțimea numerelor reale →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 1.</li>
+<li><a href="https://ro.wikipedia.org/wiki/Gazeta_Matematic%C4%83">Gazeta Matematică</a> (Wikipedia): revistă apărută din 1895.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>pătrat perfect</dt><dd>număr natural care este pătratul unui alt număr natural</dd>
+<dt>rădăcină pătrată</dt><dd>numărul pozitiv (sau zero) al cărui pătrat este numărul dat</dd>
+<dt>radical</dt><dd>numele rădăcinii pătrate și al semnului √</dd>
+<dt>extragerea rădăcinii pătrate</dt><dd>operația inversă ridicării la pătrat</dd>
+<dt>operații inverse</dt><dd>operații care se anulează una pe alta</dd>
+<dt>încadrare</dt><dd>scrierea unui număr între două numere cunoscute</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="multimea-reale.html">Lecția următoare: Mulțimea numerelor reale</a></div></footer>
+
+<script src="../sortare.js"></script>
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

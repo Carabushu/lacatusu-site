@@ -58825,6 +58825,211 @@ window.BANK = {
   ],
   "unit": "istorie-7-u1"
  },
+ "adunarea-scaderea-reale": {
+  "title": "Adunarea și scăderea numerelor reale",
+  "subject": "Matematică",
+  "url": "matematica-7/adunarea-scaderea-reale.html",
+  "q": [
+   {
+    "id": "m1d-m1",
+    "at": "adunarea",
+    "sec": "adunarea",
+    "t": "tf",
+    "q": "Opusul lui √5 este −√5.",
+    "a": true,
+    "e": "√5 + (−√5) = 0."
+   },
+   {
+    "id": "m1d-m2",
+    "at": "adunarea",
+    "sec": "adunarea",
+    "t": "num",
+    "q": "Calculează (3 + √7) + (2 − √7).",
+    "a": 5,
+    "e": "√7 și −√7 se reduc: 3 + 2 = 5."
+   },
+   {
+    "id": "m1d-m3",
+    "at": "asemenea",
+    "sec": "asemenea",
+    "t": "mcq",
+    "q": "5√3 + 2√3 =",
+    "o": [
+     "7√6",
+     "7√3",
+     "10√3",
+     "√21"
+    ],
+    "a": 1,
+    "e": "Se adună coeficienții: 5 + 2 = 7."
+   },
+   {
+    "id": "m1d-m4",
+    "at": "asemenea",
+    "sec": "asemenea",
+    "t": "mcq",
+    "q": "√12 + √27 =",
+    "o": [
+     "√39",
+     "5√3",
+     "6√3",
+     "5√6"
+    ],
+    "a": 1,
+    "e": "2√3 + 3√3 = 5√3."
+   },
+   {
+    "id": "m1d-m5",
+    "at": "scaderea",
+    "sec": "scaderea",
+    "t": "num",
+    "q": "9√2 − 4√2 − √2 = a√2. Cât este a?",
+    "a": 4,
+    "e": "9 − 4 − 1 = 4."
+   },
+   {
+    "id": "m1d-m6",
+    "at": "scaderea",
+    "sec": "scaderea",
+    "t": "tf",
+    "q": "−(2 − √3) = −2 + √3.",
+    "a": true,
+    "e": "Se schimbă semnul fiecărui termen."
+   },
+   {
+    "id": "m1d-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "√50 − √8 =",
+    "o": [
+     "√42",
+     "3√2",
+     "5√2",
+     "7√2"
+    ],
+    "a": 1,
+    "e": "5√2 − 2√2 = 3√2."
+   },
+   {
+    "id": "m1d-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "√2 + √3 = √5.",
+    "a": false,
+    "e": "√2 + √3 ≈ 3,15, iar √5 ≈ 2,24."
+   },
+   {
+    "id": "m1d-1",
+    "at": "final",
+    "sec": "asemenea",
+    "t": "mcq",
+    "q": "√18 + √8 − √2 =",
+    "o": [
+     "4√2",
+     "√24",
+     "6√2",
+     "2√2"
+    ],
+    "a": 0,
+    "e": "3√2 + 2√2 − √2 = 4√2."
+   },
+   {
+    "id": "m1d-2",
+    "at": "final",
+    "sec": "asemenea",
+    "t": "tf",
+    "q": "√20 + √45 = 5√5.",
+    "a": true,
+    "e": "2√5 + 3√5 = 5√5."
+   },
+   {
+    "id": "m1d-3",
+    "at": "final",
+    "sec": "scaderea",
+    "t": "mcq",
+    "q": "Opusul sumei 2√3 − 7 + 5 este:",
+    "o": [
+     "−2√3 + 7 − 5",
+     "2√3 + 7 − 5",
+     "−2√3 − 7 − 5",
+     "2√3 − 7 + 5"
+    ],
+    "a": 0,
+    "e": "Se schimbă semnul fiecărui termen."
+   },
+   {
+    "id": "m1d-4",
+    "at": "final",
+    "sec": "scaderea",
+    "t": "num",
+    "q": "Calculează (2√5 + 3) − (2√5 − 4).",
+    "a": 7,
+    "e": "2√5 − 2√5 + 3 + 4 = 7."
+   },
+   {
+    "id": "m1d-5",
+    "at": "final",
+    "sec": "adunarea",
+    "t": "tf",
+    "q": "Suma a două numere iraționale este întotdeauna irațională.",
+    "a": false,
+    "e": "√2 + (−√2) = 0, care e rațional."
+   },
+   {
+    "id": "m1d-6",
+    "at": "final",
+    "sec": "asemenea",
+    "t": "match",
+    "q": "Reduce radicalii.",
+    "pairs": [
+     [
+      "√8 + √18",
+      "5√2"
+     ],
+     [
+      "√12 + √27",
+      "5√3"
+     ],
+     [
+      "√20 + √5",
+      "3√5"
+     ],
+     [
+      "√50 − √32",
+      "√2"
+     ]
+    ],
+    "e": "2√2 + 3√2; 2√3 + 3√3; 2√5 + √5; 5√2 − 4√2."
+   },
+   {
+    "id": "m1d-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Calculează (√27 + √48) : √3.",
+    "a": 7,
+    "e": "3√3 + 4√3 = 7√3, iar 7√3 : √3 = 7."
+   },
+   {
+    "id": "m1d-8",
+    "at": "final",
+    "sec": "scaderea",
+    "t": "mcq",
+    "q": "Din 1,41 < √2 < 1,42 și 1,73 < √3 < 1,74 rezultă pentru √2 + √3:",
+    "o": [
+     "3,14 < √2 + √3 < 3,16",
+     "2,14 < √2 + √3 < 2,16",
+     "3 < √2 + √3 < 3,1",
+     "√2 + √3 = √5"
+    ],
+    "a": 0,
+    "e": "1,41 + 1,73 = 3,14 și 1,42 + 1,74 = 3,16."
+   }
+  ],
+  "unit": "matematica-7-u1"
+ },
  "asemanarea": {
   "title": "Recapitulare: Asemănarea triunghiurilor",
   "subject": "Matematică",
@@ -60299,6 +60504,202 @@ window.BANK = {
   ],
   "unit": "matematica-7-u4"
  },
+ "ecuatia-x2-a": {
+  "title": "Ecuația de forma x² = a, unde a ∈ ℝ",
+  "subject": "Matematică",
+  "url": "matematica-7/ecuatia-x2-a.html",
+  "q": [
+   {
+    "id": "m1i-m1",
+    "at": "ecuatia",
+    "sec": "ecuatia",
+    "t": "mcq",
+    "q": "Soluțiile ecuației x² = 49 în ℝ:",
+    "o": [
+     "7",
+     "−7",
+     "−7 și 7",
+     "49"
+    ],
+    "a": 2,
+    "e": "x = ±7."
+   },
+   {
+    "id": "m1i-m2",
+    "at": "ecuatia",
+    "sec": "ecuatia",
+    "t": "tf",
+    "q": "Ecuația x² = −9 are soluții reale.",
+    "a": false,
+    "e": "Un pătrat nu e negativ."
+   },
+   {
+    "id": "m1i-m3",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "Ecuația x² = 0 are:",
+    "o": [
+     "nicio soluție",
+     "o soluție",
+     "două soluții",
+     "infinit de multe"
+    ],
+    "a": 1,
+    "e": "Doar x = 0."
+   },
+   {
+    "id": "m1i-m4",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "x² = 12 are soluțiile:",
+    "o": [
+     "±6",
+     "±2√3",
+     "±3√2",
+     "±12"
+    ],
+    "a": 1,
+    "e": "√12 = 2√3."
+   },
+   {
+    "id": "m1i-m5",
+    "at": "reducere",
+    "sec": "reducere",
+    "t": "num",
+    "q": "Rezolvă 5x² = 45. Care e soluția pozitivă?",
+    "a": 3,
+    "e": "x² = 9, x = ±3."
+   },
+   {
+    "id": "m1i-m6",
+    "at": "reducere",
+    "sec": "reducere",
+    "t": "tf",
+    "q": "Ecuația x² + 3 = 1 nu are soluții reale.",
+    "a": true,
+    "e": "x² = −2."
+   },
+   {
+    "id": "m1i-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Soluțiile ecuației (x − 3)² = 16:",
+    "o": [
+     "7 și −1",
+     "7 și 1",
+     "19 și −13",
+     "4"
+    ],
+    "a": 0,
+    "e": "x − 3 = ±4."
+   },
+   {
+    "id": "m1i-1",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "tf",
+    "q": "Dacă a > 0, ecuația x² = a are două soluții opuse.",
+    "a": true,
+    "e": "√a și −√a."
+   },
+   {
+    "id": "m1i-2",
+    "at": "final",
+    "sec": "reducere",
+    "t": "mcq",
+    "q": "Mulțimea soluțiilor ecuației 2x² + 15 = 35 este:",
+    "o": [
+     "{−√10; √10}",
+     "{√10}",
+     "{−5; 5}",
+     "∅"
+    ],
+    "a": 0,
+    "e": "x² = 10."
+   },
+   {
+    "id": "m1i-3",
+    "at": "final",
+    "sec": "ecuatia",
+    "t": "match",
+    "q": "Potrivește ecuația cu numărul de soluții reale.",
+    "pairs": [
+     [
+      "x² = −1",
+      "nicio soluție"
+     ],
+     [
+      "x² = 0",
+      "o soluție"
+     ],
+     [
+      "x² = 1",
+      "două soluții"
+     ],
+     [
+      "x² = −√3",
+      "nicio soluție"
+     ]
+    ],
+    "e": "Pătratul nu e negativ; doar 0 are o soluție."
+   },
+   {
+    "id": "m1i-4",
+    "at": "final",
+    "sec": "reducere",
+    "t": "num",
+    "q": "Rezolvă 4x² − 5 = 11. Care e soluția pozitivă?",
+    "a": 2,
+    "e": "4x² = 16, x² = 4, x = ±2."
+   },
+   {
+    "id": "m1i-5",
+    "at": "final",
+    "sec": "reducere",
+    "t": "num",
+    "q": "Cât este suma pătratelor soluțiilor ecuației x² = 7?",
+    "a": 14,
+    "e": "Cele două soluții sunt ±√7, iar 7 + 7 = 14."
+   },
+   {
+    "id": "m1i-6",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "tf",
+    "q": "Ecuația x² = 2 are soluțiile ±√2.",
+    "a": true,
+    "e": "√2 este irațional, dar e soluție."
+   },
+   {
+    "id": "m1i-7",
+    "at": "final",
+    "sec": "reducere",
+    "t": "mcq",
+    "q": "Câte soluții reale are x² + 4 = 0?",
+    "o": [
+     "0",
+     "1",
+     "2",
+     "4"
+    ],
+    "a": 0,
+    "e": "x² = −4."
+   },
+   {
+    "id": "m1i-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Aria unui pătrat este 49 cm². Câți cm are latura?",
+    "a": 7,
+    "e": "Latura e pozitivă: √49 = 7."
+   }
+  ],
+  "unit": "matematica-7-u1"
+ },
  "ecuatii-gradul-1": {
   "title": "Ecuații de forma ax + b = 0. Mulțimea soluțiilor. Ecuații echivalente",
   "subject": "Matematică",
@@ -60905,6 +61306,211 @@ window.BANK = {
   ],
   "unit": "matematica-7-u2"
  },
+ "inmultirea-impartirea-reale": {
+  "title": "Înmulțirea și împărțirea numerelor reale",
+  "subject": "Matematică",
+  "url": "matematica-7/inmultirea-impartirea-reale.html",
+  "q": [
+   {
+    "id": "m1e-m1",
+    "at": "inmultirea",
+    "sec": "inmultirea",
+    "t": "num",
+    "q": "Calculează 2√3 · 3√3.",
+    "a": 18,
+    "e": "2 · 3 · 3 = 18."
+   },
+   {
+    "id": "m1e-m2",
+    "at": "inmultirea",
+    "sec": "inmultirea",
+    "t": "mcq",
+    "q": "√6 · √3 =",
+    "o": [
+     "√9",
+     "3√2",
+     "2√3",
+     "9"
+    ],
+    "a": 1,
+    "e": "√18 = 3√2."
+   },
+   {
+    "id": "m1e-m3",
+    "at": "distributiva",
+    "sec": "distributiva",
+    "t": "num",
+    "q": "Calculează (√3 + 1)(√3 − 1).",
+    "a": 2,
+    "e": "3 − 1 = 2."
+   },
+   {
+    "id": "m1e-m4",
+    "at": "distributiva",
+    "sec": "distributiva",
+    "t": "mcq",
+    "q": "(2 + √3)² =",
+    "o": [
+     "4 + 3",
+     "7 + 4√3",
+     "7 + 2√3",
+     "4 + 3√3"
+    ],
+    "a": 1,
+    "e": "4 + 4√3 + 3."
+   },
+   {
+    "id": "m1e-m5",
+    "at": "impartirea",
+    "sec": "impartirea",
+    "t": "tf",
+    "q": "Inversul lui 5 este −5.",
+    "a": false,
+    "e": "Inversul lui 5 este 1/5."
+   },
+   {
+    "id": "m1e-m6",
+    "at": "impartirea",
+    "sec": "impartirea",
+    "t": "num",
+    "q": "12√6 : (4√3) = a√2. Cât este a?",
+    "a": 3,
+    "e": "(12/4) · √(6/3) = 3√2."
+   },
+   {
+    "id": "m1e-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "(√5)² =",
+    "o": [
+     "5",
+     "2√5",
+     "25",
+     "√10"
+    ],
+    "a": 0,
+    "e": "Pătratul rădăcinii este numărul."
+   },
+   {
+    "id": "m1e-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "(a + b)² = a² + b².",
+    "a": false,
+    "e": "(a + b)² = a² + 2ab + b²."
+   },
+   {
+    "id": "m1e-1",
+    "at": "final",
+    "sec": "distributiva",
+    "t": "num",
+    "q": "Calculează (√10 + 2)(√10 − 2).",
+    "a": 6,
+    "e": "10 − 4 = 6."
+   },
+   {
+    "id": "m1e-2",
+    "at": "final",
+    "sec": "distributiva",
+    "t": "mcq",
+    "q": "(√2 − 1)² =",
+    "o": [
+     "3 − 2√2",
+     "1",
+     "3 + 2√2",
+     "2 − 1"
+    ],
+    "a": 0,
+    "e": "2 − 2√2 + 1 = 3 − 2√2."
+   },
+   {
+    "id": "m1e-3",
+    "at": "final",
+    "sec": "inmultirea",
+    "t": "match",
+    "q": "Calculează produsul.",
+    "pairs": [
+     [
+      "√2 · √8",
+      "4"
+     ],
+     [
+      "√3 · √6",
+      "3√2"
+     ],
+     [
+      "2√2 · 3√2",
+      "12"
+     ],
+     [
+      "√5 · √5",
+      "5"
+     ]
+    ],
+    "e": "√16; √18; 6 · 2; 5."
+   },
+   {
+    "id": "m1e-4",
+    "at": "final",
+    "sec": "inmultirea",
+    "t": "tf",
+    "q": "Dacă a · b = 0, atunci a = 0 sau b = 0.",
+    "a": true,
+    "e": "Proprietatea produsului nul."
+   },
+   {
+    "id": "m1e-5",
+    "at": "final",
+    "sec": "impartirea",
+    "t": "mcq",
+    "q": "Inversul lui −5 este:",
+    "o": [
+     "5",
+     "−1/5",
+     "1/5",
+     "−5"
+    ],
+    "a": 1,
+    "e": "(−5) · (−1/5) = 1."
+   },
+   {
+    "id": "m1e-6",
+    "at": "final",
+    "sec": "impartirea",
+    "t": "num",
+    "q": "Calculează √48 : √3.",
+    "a": 4,
+    "e": "√16 = 4."
+   },
+   {
+    "id": "m1e-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Calculează (√7 − 2)(√7 + 2) + 5.",
+    "a": 8,
+    "e": "7 − 4 + 5 = 8."
+   },
+   {
+    "id": "m1e-8",
+    "at": "final",
+    "sec": "distributiva",
+    "t": "mcq",
+    "q": "√3 · (√3 + √2) =",
+    "o": [
+     "3 + √6",
+     "√3 + √6",
+     "3√5",
+     "3 + √5"
+    ],
+    "a": 0,
+    "e": "√3·√3 + √3·√2 = 3 + √6."
+   }
+  ],
+  "unit": "matematica-7-u1"
+ },
  "linia-mijlocie": {
   "title": "Aplicații ale paralelogramului în geometria triunghiului. Linia mijlocie în triunghi, centrul de greutate al unui triunghi",
   "subject": "Matematică",
@@ -61251,6 +61857,621 @@ window.BANK = {
    }
   ],
   "unit": "matematica-7-u5"
+ },
+ "media-ponderata-geometrica": {
+  "title": "Media aritmetică ponderată a două sau mai multe numere reale. Media geometrică a două numere reale pozitive",
+  "subject": "Matematică",
+  "url": "matematica-7/media-ponderata-geometrica.html",
+  "q": [
+   {
+    "id": "m1h-m1",
+    "at": "ponderata",
+    "sec": "ponderata",
+    "t": "num",
+    "q": "Notele 4 (pondere 1) și 8 (pondere 3). Care este media ponderată?",
+    "a": 7,
+    "e": "(4 + 24) : 4 = 7."
+   },
+   {
+    "id": "m1h-m2",
+    "at": "ponderata",
+    "sec": "ponderata",
+    "t": "tf",
+    "q": "Cu ponderi egale, media ponderată este media aritmetică.",
+    "a": true,
+    "e": "(p·a + p·b) : (2p) = (a + b) : 2."
+   },
+   {
+    "id": "m1h-m3",
+    "at": "geometrica",
+    "sec": "geometrica",
+    "t": "num",
+    "q": "Calculează mg(5; 20).",
+    "a": 10,
+    "e": "√100 = 10."
+   },
+   {
+    "id": "m1h-m4",
+    "at": "geometrica",
+    "sec": "geometrica",
+    "t": "mcq",
+    "q": "mg(2; 8) este:",
+    "o": [
+     "4",
+     "5",
+     "√10",
+     "16"
+    ],
+    "a": 0,
+    "e": "√16 = 4."
+   },
+   {
+    "id": "m1h-m5",
+    "at": "geometrica",
+    "sec": "geometrica",
+    "t": "tf",
+    "q": "Media geometrică a două numere pozitive este mai mare decât media lor aritmetică.",
+    "a": false,
+    "e": "mg ≤ ma, cu egalitate doar când numerele sunt egale."
+   },
+   {
+    "id": "m1h-m6",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Media geometrică a două numere naturale este 6. Unul este 4. Care e celălalt?",
+    "a": 9,
+    "e": "4x = 36, x = 9."
+   },
+   {
+    "id": "m1h-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Care valoare poate fi media ponderată a numerelor 6 și 10?",
+    "o": [
+     "5",
+     "12",
+     "8,5",
+     "11"
+    ],
+    "a": 2,
+    "e": "Media ponderată e între numere."
+   },
+   {
+    "id": "m1h-1",
+    "at": "final",
+    "sec": "ponderata",
+    "t": "num",
+    "q": "Notele 10 (pondere 3) și 6 (pondere 1). Media ponderată?",
+    "a": 9,
+    "e": "(30 + 6) : 4 = 9."
+   },
+   {
+    "id": "m1h-2",
+    "at": "final",
+    "sec": "ponderata",
+    "t": "mcq",
+    "q": "Media ponderată a numerelor 5 și 9, cu ponderile 3 și 1, este:",
+    "o": [
+     "6",
+     "7",
+     "8",
+     "5"
+    ],
+    "a": 0,
+    "e": "(15 + 9) : 4 = 6."
+   },
+   {
+    "id": "m1h-3",
+    "at": "final",
+    "sec": "geometrica",
+    "t": "num",
+    "q": "Calculează mg(18; 2).",
+    "a": 6,
+    "e": "√36 = 6."
+   },
+   {
+    "id": "m1h-4",
+    "at": "final",
+    "sec": "geometrica",
+    "t": "mcq",
+    "q": "Care este adevărat pentru a = 9 și b = 16?",
+    "o": [
+     "mg = 12,5",
+     "mg = 12 și ma = 12,5",
+     "mg = ma",
+     "mg > ma"
+    ],
+    "a": 1,
+    "e": "mg = √144 = 12; ma = 25 : 2 = 12,5."
+   },
+   {
+    "id": "m1h-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Media geometrică a două numere naturale este 15, iar unul este 9. Care e celălalt?",
+    "a": 25,
+    "e": "9x = 225, x = 25."
+   },
+   {
+    "id": "m1h-6",
+    "at": "final",
+    "sec": "geometrica",
+    "t": "tf",
+    "q": "Dacă 0 < a ≤ b, atunci a ≤ mg(a, b) ≤ b.",
+    "a": true,
+    "e": "mg este între cele două numere."
+   },
+   {
+    "id": "m1h-7",
+    "at": "final",
+    "sec": "geometrica",
+    "t": "match",
+    "q": "Calculează mg.",
+    "pairs": [
+     [
+      "mg(4; 9)",
+      "6"
+     ],
+     [
+      "mg(10; 40)",
+      "20"
+     ],
+     [
+      "mg(8; 18)",
+      "12"
+     ],
+     [
+      "mg(3; 27)",
+      "9"
+     ]
+    ],
+    "e": "√36; √400; √144; √81."
+   },
+   {
+    "id": "m1h-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "Media ponderată a unor note poate fi mai mare decât cea mai mare notă.",
+    "a": false,
+    "e": "Este întotdeauna între cea mai mică și cea mai mare."
+   }
+  ],
+  "unit": "matematica-7-u1"
+ },
+ "multimea-reale": {
+  "title": "Mulțimea numerelor reale",
+  "subject": "Matematică",
+  "url": "matematica-7/multimea-reale.html",
+  "q": [
+   {
+    "id": "m1b-m1",
+    "at": "irationale",
+    "sec": "irationale",
+    "t": "tf",
+    "q": "√2 este număr rațional.",
+    "a": false,
+    "e": "2 nu e pătrat perfect, deci √2 este irațional."
+   },
+   {
+    "id": "m1b-m2",
+    "at": "irationale",
+    "sec": "irationale",
+    "t": "mcq",
+    "q": "Care dintre numere este irațional?",
+    "o": [
+     "√25",
+     "√(9/4)",
+     "√7",
+     "0,(7)"
+    ],
+    "a": 2,
+    "e": "7 nu e pătrat perfect; celelalte sunt 5, 3/2 și 7/9."
+   },
+   {
+    "id": "m1b-m3",
+    "at": "reale",
+    "sec": "reale",
+    "t": "mcq",
+    "q": "Care relație este adevărată?",
+    "o": [
+     "ℚ ⊂ ℤ",
+     "ℤ ⊂ ℕ",
+     "ℕ ⊂ ℤ",
+     "ℝ ⊂ ℚ"
+    ],
+    "a": 2,
+    "e": "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ."
+   },
+   {
+    "id": "m1b-m4",
+    "at": "reale",
+    "sec": "reale",
+    "t": "tf",
+    "q": "√36 aparține mulțimii ℕ.",
+    "a": true,
+    "e": "√36 = 6."
+   },
+   {
+    "id": "m1b-m5",
+    "at": "axa",
+    "sec": "axa",
+    "t": "tf",
+    "q": "Fiecărui număr real îi corespunde un singur punct pe axa numerelor.",
+    "a": true,
+    "e": "Așa se definește axa: corespondență unu-la-unu."
+   },
+   {
+    "id": "m1b-m6",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "Opusul numărului −√3 este:",
+    "o": [
+     "√3",
+     "−√3",
+     "1/√3",
+     "3"
+    ],
+    "a": 0,
+    "e": "Opusul lui −x este x."
+   },
+   {
+    "id": "m1b-m7",
+    "at": "modul",
+    "sec": "modul",
+    "t": "num",
+    "q": "Cât este |−7|?",
+    "a": 7,
+    "e": "Modulul unui număr negativ e opusul lui."
+   },
+   {
+    "id": "m1b-m8",
+    "at": "modul",
+    "sec": "modul",
+    "t": "mcq",
+    "q": "|√5 − 3| este egal cu:",
+    "o": [
+     "√5 − 3",
+     "3 − √5",
+     "√5 + 3",
+     "−3 − √5"
+    ],
+    "a": 1,
+    "e": "√5 < 3, deci √5 − 3 < 0; modulul e opusul lui."
+   },
+   {
+    "id": "m1b-m9",
+    "at": "comparare",
+    "sec": "comparare",
+    "t": "mcq",
+    "q": "Care este adevărată?",
+    "o": [
+     "−√3 > −√2",
+     "√7 < 2,5",
+     "√7 > 2,5",
+     "−2 > −1"
+    ],
+    "a": 2,
+    "e": "2,5² = 6,25 < 7."
+   },
+   {
+    "id": "m1b-m10",
+    "at": "comparare",
+    "sec": "comparare",
+    "t": "mcq",
+    "q": "√20 se află între:",
+    "o": [
+     "3 și 4",
+     "4 și 5",
+     "5 și 6",
+     "10 și 11"
+    ],
+    "a": 1,
+    "e": "16 < 20 < 25."
+   },
+   {
+    "id": "m1b-1",
+    "at": "final",
+    "sec": "irationale",
+    "t": "tf",
+    "q": "Dacă n nu este pătrat perfect, atunci √n este irațional.",
+    "a": true,
+    "e": "Așa afirmă manualul și așa e."
+   },
+   {
+    "id": "m1b-2",
+    "at": "final",
+    "sec": "reale",
+    "t": "mcq",
+    "q": "Care dintre numerele următoare este irațional?",
+    "o": [
+     "−0,(7)",
+     "−4",
+     "√9",
+     "−√10"
+    ],
+    "a": 3,
+    "e": "10 nu e pătrat perfect; −0,(7) = −7/9, −4 și √9 = 3 sunt raționale."
+   },
+   {
+    "id": "m1b-3",
+    "at": "final",
+    "sec": "reale",
+    "t": "tf",
+    "q": "Un număr irațional are scriere zecimală infinită și neperiodică.",
+    "a": true,
+    "e": "Definiția numerelor iraționale."
+   },
+   {
+    "id": "m1b-4",
+    "at": "final",
+    "sec": "modul",
+    "t": "num",
+    "q": "Calculează |−3| + |3| + |0|.",
+    "a": 6,
+    "e": "3 + 3 + 0 = 6."
+   },
+   {
+    "id": "m1b-5",
+    "at": "final",
+    "sec": "comparare",
+    "t": "mcq",
+    "q": "Ordinea crescătoare a numerelor −√2, 1, −2, √3 este:",
+    "o": [
+     "−√2, −2, 1, √3",
+     "−2, −√2, 1, √3",
+     "−2, 1, −√2, √3",
+     "√3, 1, −√2, −2"
+    ],
+    "a": 1,
+    "e": "−2 < −√2 ≈ −1,41 < 1 < √3 ≈ 1,73."
+   },
+   {
+    "id": "m1b-6",
+    "at": "final",
+    "sec": "comparare",
+    "t": "match",
+    "q": "Încadrează numărul între două întregi consecutive.",
+    "pairs": [
+     [
+      "√10",
+      "între 3 și 4"
+     ],
+     [
+      "−√10",
+      "între −4 și −3"
+     ],
+     [
+      "√50",
+      "între 7 și 8"
+     ],
+     [
+      "−√50",
+      "între −8 și −7"
+     ]
+    ],
+    "e": "9 < 10 < 16 și 49 < 50 < 64; pentru negative se iau opusele."
+   },
+   {
+    "id": "m1b-7",
+    "at": "final",
+    "sec": "modul",
+    "t": "num",
+    "q": "Calculează |3 − √10| + |√10 − 4|.",
+    "a": 1,
+    "e": "3 < √10 < 4: (√10 − 3) + (4 − √10) = 1."
+   },
+   {
+    "id": "m1b-8",
+    "at": "final",
+    "sec": "axa",
+    "t": "tf",
+    "q": "Opusul unui număr irațional este tot irațional.",
+    "a": true,
+    "e": "Zecimalele lui −x sunt aceleași ca ale lui x, deci tot infinite neperiodice."
+   }
+  ],
+  "unit": "matematica-7-u1"
+ },
+ "numere-reale": {
+  "title": "Recapitulare: Mulțimea numerelor reale",
+  "subject": "Matematică",
+  "url": "matematica-7/numere-reale.html",
+  "q": [
+   {
+    "id": "m1z-m1",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Calculează √49 + √(25 − 9).",
+    "a": 11,
+    "e": "7 + 4 = 11."
+   },
+   {
+    "id": "m1z-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care număr este irațional?",
+    "o": [
+     "√0,25",
+     "√(4/9)",
+     "√8",
+     "−√16"
+    ],
+    "a": 2,
+    "e": "8 nu e pătrat perfect."
+   },
+   {
+    "id": "m1z-m3",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "|−√3| = √3.",
+    "a": true,
+    "e": "Modulul este pozitiv."
+   },
+   {
+    "id": "m1z-m4",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Soluțiile lui x² = 36:",
+    "o": [
+     "6",
+     "±6",
+     "±18",
+     "∅"
+    ],
+    "a": 1,
+    "e": "x = ±6."
+   },
+   {
+    "id": "m1z-m5",
+    "at": "testul",
+    "sec": "testul",
+    "t": "num",
+    "q": "Calculează 2⁻² · 8.",
+    "a": 2,
+    "e": "1/4 · 8 = 2."
+   },
+   {
+    "id": "m1z-m6",
+    "at": "testul",
+    "sec": "testul",
+    "t": "mcq",
+    "q": "6/√2 =",
+    "o": [
+     "3√2",
+     "6√2",
+     "√3",
+     "3"
+    ],
+    "a": 0,
+    "e": "6√2/2 = 3√2."
+   },
+   {
+    "id": "m1z-m7",
+    "at": "testul",
+    "sec": "testul",
+    "t": "tf",
+    "q": "mg(4; 16) = 8.",
+    "a": true,
+    "e": "√64 = 8."
+   },
+   {
+    "id": "m1z-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Forma simplificată a lui √125 este:",
+    "o": [
+     "5√5",
+     "25√5",
+     "5√25",
+     "√125"
+    ],
+    "a": 0,
+    "e": "125 = 25 · 5."
+   },
+   {
+    "id": "m1z-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "num",
+    "q": "Calculează (√3 + 1)(√3 − 1) + 3⁰.",
+    "a": 3,
+    "e": "2 + 1 = 3."
+   },
+   {
+    "id": "m1z-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "√18 + √8 = 5√2.",
+    "a": true,
+    "e": "3√2 + 2√2."
+   },
+   {
+    "id": "m1z-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Mulțimea soluțiilor lui 3x² = 48 este:",
+    "o": [
+     "{−4; 4}",
+     "{4}",
+     "{−16; 16}",
+     "∅"
+    ],
+    "a": 0,
+    "e": "x² = 16."
+   },
+   {
+    "id": "m1z-5",
+    "at": "final",
+    "sec": "testul",
+    "t": "num",
+    "q": "Media ponderată a notelor 6 (pondere 1) și 10 (pondere 3).",
+    "a": 9,
+    "e": "(6 + 30) : 4 = 9."
+   },
+   {
+    "id": "m1z-6",
+    "at": "final",
+    "sec": "testul",
+    "t": "mcq",
+    "q": "(√5 − 2)(√5 + 2) =",
+    "o": [
+     "1",
+     "3",
+     "9",
+     "−1"
+    ],
+    "a": 0,
+    "e": "5 − 4 = 1."
+   },
+   {
+    "id": "m1z-7",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "√2 · √8",
+      "4"
+     ],
+     [
+      "1/√2",
+      "√2/2"
+     ],
+     [
+      "3⁻²",
+      "1/9"
+     ],
+     [
+      "√(x²), x = −5",
+      "5"
+     ]
+    ],
+    "e": "√16; amplificare cu √2; 1/3²; |−5|."
+   },
+   {
+    "id": "m1z-8",
+    "at": "final",
+    "sec": "testul",
+    "t": "tf",
+    "q": "Un număr real nenul la puterea 0 este 0.",
+    "a": false,
+    "e": "Este 1."
+   }
+  ],
+  "unit": "matematica-7-u1"
  },
  "organizarea-datelor": {
   "title": "Recapitulare: Organizarea datelor",
@@ -63272,6 +64493,793 @@ window.BANK = {
    }
   ],
   "unit": "matematica-7-u7"
+ },
+ "puterea-intreaga": {
+  "title": "Puterea cu exponent întreg a unui număr real. Ordinea efectuării operațiilor cu numere reale",
+  "subject": "Matematică",
+  "url": "matematica-7/puterea-intreaga.html",
+  "q": [
+   {
+    "id": "m1f-m1",
+    "at": "natural",
+    "sec": "natural",
+    "t": "num",
+    "q": "Cât este (√3)⁴?",
+    "a": 9,
+    "e": "(√3)² = 3, deci (√3)⁴ = 3² = 9."
+   },
+   {
+    "id": "m1f-m2",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "(2√5)² =",
+    "o": [
+     "20",
+     "10",
+     "4√5",
+     "2√25"
+    ],
+    "a": 0,
+    "e": "4 · 5 = 20."
+   },
+   {
+    "id": "m1f-m3",
+    "at": "negativ",
+    "sec": "negativ",
+    "t": "mcq",
+    "q": "3⁻² =",
+    "o": [
+     "−9",
+     "−6",
+     "1/9",
+     "1/6"
+    ],
+    "a": 2,
+    "e": "3⁻² = 1/3² = 1/9."
+   },
+   {
+    "id": "m1f-m4",
+    "at": "negativ",
+    "sec": "negativ",
+    "t": "tf",
+    "q": "(√7)⁰ = 1.",
+    "a": true,
+    "e": "Orice număr nenul la puterea 0 este 1."
+   },
+   {
+    "id": "m1f-m5",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "num",
+    "q": "Calculează (√2)³ · (√2)⁵.",
+    "a": 16,
+    "e": "(√2)⁸ = 2⁴ = 16."
+   },
+   {
+    "id": "m1f-m6",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "(5²)³ =",
+    "o": [
+     "5⁵",
+     "5⁶",
+     "25³ = 5⁸",
+     "5⁹"
+    ],
+    "a": 1,
+    "e": "(xᵐ)ⁿ = xᵐⁿ = 5⁶."
+   },
+   {
+    "id": "m1f-m7",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "num",
+    "q": "Calculează 2 + 3 · 2².",
+    "a": 14,
+    "e": "Întâi puterea: 3 · 4 = 12, apoi 2 + 12."
+   },
+   {
+    "id": "m1f-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "(2/3)⁻² =",
+    "o": [
+     "4/9",
+     "9/4",
+     "−4/9",
+     "−9/4"
+    ],
+    "a": 1,
+    "e": "(2/3)⁻² = (3/2)² = 9/4."
+   },
+   {
+    "id": "m1f-1",
+    "at": "final",
+    "sec": "negativ",
+    "t": "mcq",
+    "q": "(√2)⁻⁴ =",
+    "o": [
+     "1/4",
+     "−4",
+     "4",
+     "−1/4"
+    ],
+    "a": 0,
+    "e": "1/(√2)⁴ = 1/4."
+   },
+   {
+    "id": "m1f-2",
+    "at": "final",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "2³ · 2⁴ = 2¹².",
+    "a": false,
+    "e": "Se adună exponenții: 2⁷."
+   },
+   {
+    "id": "m1f-3",
+    "at": "final",
+    "sec": "natural",
+    "t": "tf",
+    "q": "(−2)⁴ = −2⁴.",
+    "a": false,
+    "e": "(−2)⁴ = 16, iar −2⁴ = −16."
+   },
+   {
+    "id": "m1f-4",
+    "at": "final",
+    "sec": "reguli",
+    "t": "num",
+    "q": "Calculează (√5)⁴ : (√5)².",
+    "a": 5,
+    "e": "(√5)² = 5."
+   },
+   {
+    "id": "m1f-5",
+    "at": "final",
+    "sec": "ordine",
+    "t": "num",
+    "q": "Calculează 20 − 2 · [3 + (√4)²].",
+    "a": 6,
+    "e": "(√4)² = 4; 3 + 4 = 7; 2 · 7 = 14; 20 − 14 = 6."
+   },
+   {
+    "id": "m1f-6",
+    "at": "final",
+    "sec": "negativ",
+    "t": "match",
+    "q": "Calculează puterea.",
+    "pairs": [
+     [
+      "2⁻²",
+      "1/4"
+     ],
+     [
+      "(−2)³",
+      "−8"
+     ],
+     [
+      "5⁰",
+      "1"
+     ],
+     [
+      "(1/2)⁻³",
+      "8"
+     ]
+    ],
+    "e": "1/2²; (−2)(−2)(−2); orice la 0; (2/1)³."
+   },
+   {
+    "id": "m1f-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Calculează (3√2)² − 2⁻¹ · 4.",
+    "a": 16,
+    "e": "18 − 2 = 16."
+   },
+   {
+    "id": "m1f-8",
+    "at": "final",
+    "sec": "negativ",
+    "t": "tf",
+    "q": "Un număr real nenul la o putere negativă este întotdeauna negativ.",
+    "a": false,
+    "e": "2⁻³ = 1/8 este pozitiv."
+   }
+  ],
+  "unit": "matematica-7-u1"
+ },
+ "radacina-patrata": {
+  "title": "Rădăcina pătrată a pătratului unui număr natural. Estimarea rădăcinii pătrate dintr-un număr rațional pozitiv",
+  "subject": "Matematică",
+  "url": "matematica-7/radacina-patrata.html",
+  "q": [
+   {
+    "id": "m1a-m1",
+    "at": "perfect",
+    "sec": "perfect",
+    "t": "num",
+    "q": "Cât este √144?",
+    "a": 12,
+    "e": "12² = 144."
+   },
+   {
+    "id": "m1a-m2",
+    "at": "perfect",
+    "sec": "perfect",
+    "t": "tf",
+    "q": "50 este pătrat perfect.",
+    "a": false,
+    "e": "7² = 49 și 8² = 64: între ele nu mai e niciun pătrat perfect."
+   },
+   {
+    "id": "m1a-m3",
+    "at": "rational",
+    "sec": "rational",
+    "t": "mcq",
+    "q": "√(9/49) este:",
+    "o": [
+     "3/7",
+     "9/7",
+     "3/49",
+     "81/49"
+    ],
+    "a": 0,
+    "e": "(3/7)² = 9/49."
+   },
+   {
+    "id": "m1a-m4",
+    "at": "rational",
+    "sec": "rational",
+    "t": "tf",
+    "q": "√((−5)²) = −5.",
+    "a": false,
+    "e": "√(x²) = |x|, deci √((−5)²) = 5."
+   },
+   {
+    "id": "m1a-m5",
+    "at": "estimare",
+    "sec": "estimare",
+    "t": "mcq",
+    "q": "√40 se află între:",
+    "o": [
+     "5 și 6",
+     "6 și 7",
+     "7 și 8",
+     "20 și 21"
+    ],
+    "a": 1,
+    "e": "36 < 40 < 49."
+   },
+   {
+    "id": "m1a-m6",
+    "at": "estimare",
+    "sec": "estimare",
+    "t": "tf",
+    "q": "√10 > √11.",
+    "a": false,
+    "e": "Dacă x < y, atunci √x < √y: √10 < √11."
+   },
+   {
+    "id": "m1a-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Care este cel mai mare număr natural mai mic decât √90?",
+    "a": 9,
+    "e": "81 < 90 < 100, deci 9 < √90 < 10."
+   },
+   {
+    "id": "m1a-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Un teren pătrat are aria de 225 m². Câți metri are latura?",
+    "a": 15,
+    "e": "15² = 225."
+   },
+   {
+    "id": "m1a-1",
+    "at": "final",
+    "sec": "perfect",
+    "t": "num",
+    "q": "Cât este √1024?",
+    "a": 32,
+    "e": "32² = 1024."
+   },
+   {
+    "id": "m1a-2",
+    "at": "final",
+    "sec": "perfect",
+    "t": "tf",
+    "q": "(√49)² = 49.",
+    "a": true,
+    "e": "Ridicarea la pătrat și radicalul sunt operații inverse."
+   },
+   {
+    "id": "m1a-3",
+    "at": "final",
+    "sec": "rational",
+    "t": "mcq",
+    "q": "Cât este √1,44?",
+    "o": [
+     "1,2",
+     "0,12",
+     "12",
+     "1,22"
+    ],
+    "a": 0,
+    "e": "1,2² = 1,44."
+   },
+   {
+    "id": "m1a-4",
+    "at": "final",
+    "sec": "rational",
+    "t": "mcq",
+    "q": "Care dintre afirmații este adevărată?",
+    "o": [
+     "√9 = −3",
+     "√9 = ±3",
+     "√9 = 3",
+     "√9 = 4,5"
+    ],
+    "a": 2,
+    "e": "Rădăcina pătrată este pozitivă."
+   },
+   {
+    "id": "m1a-5",
+    "at": "final",
+    "sec": "estimare",
+    "t": "mcq",
+    "q": "√75 se află între:",
+    "o": [
+     "7 și 8",
+     "8 și 9",
+     "9 și 10",
+     "37 și 38"
+    ],
+    "a": 1,
+    "e": "64 < 75 < 81."
+   },
+   {
+    "id": "m1a-6",
+    "at": "final",
+    "sec": "estimare",
+    "t": "match",
+    "q": "Potrivește radicalul cu încadrarea.",
+    "pairs": [
+     [
+      "√10",
+      "între 3 și 4"
+     ],
+     [
+      "√20",
+      "între 4 și 5"
+     ],
+     [
+      "√30",
+      "între 5 și 6"
+     ],
+     [
+      "√50",
+      "între 7 și 8"
+     ]
+    ],
+    "e": "9 < 10 < 16; 16 < 20 < 25; 25 < 30 < 36; 49 < 50 < 64."
+   },
+   {
+    "id": "m1a-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Calculează √0,25 + √0,36.",
+    "a": 1.1,
+    "e": "0,5 + 0,6 = 1,1."
+   },
+   {
+    "id": "m1a-8",
+    "at": "final",
+    "sec": "rational",
+    "t": "tf",
+    "q": "√(a + b) = √a + √b, pentru orice a, b ≥ 0.",
+    "a": false,
+    "e": "√(9 + 16) = 5, dar √9 + √16 = 7."
+   }
+  ],
+  "unit": "matematica-7-u1"
+ },
+ "rationalizarea": {
+  "title": "Raționalizarea numitorului unei fracții",
+  "subject": "Matematică",
+  "url": "matematica-7/rationalizarea.html",
+  "q": [
+   {
+    "id": "m1g-m1",
+    "at": "radical",
+    "sec": "radical",
+    "t": "mcq",
+    "q": "6/√3 =",
+    "o": [
+     "2√3",
+     "√3",
+     "6√3",
+     "3√2"
+    ],
+    "a": 0,
+    "e": "6√3/3 = 2√3."
+   },
+   {
+    "id": "m1g-m2",
+    "at": "radical",
+    "sec": "radical",
+    "t": "tf",
+    "q": "1/√2 = √2/2.",
+    "a": true,
+    "e": "Amplificare cu √2."
+   },
+   {
+    "id": "m1g-m3",
+    "at": "conjugat",
+    "sec": "conjugat",
+    "t": "mcq",
+    "q": "Conjugatul lui √5 + 2 este:",
+    "o": [
+     "√5 − 2",
+     "−√5 + 2",
+     "√5 + 2",
+     "5 − 2"
+    ],
+    "a": 0,
+    "e": "Schimbi semnul dintre termeni."
+   },
+   {
+    "id": "m1g-m4",
+    "at": "conjugat",
+    "sec": "conjugat",
+    "t": "num",
+    "q": "Calculează (√6 + 2)(√6 − 2).",
+    "a": 2,
+    "e": "6 − 4 = 2."
+   },
+   {
+    "id": "m1g-m5",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "Amplificarea unei fracții cu √3 schimbă valoarea fracției.",
+    "a": false,
+    "e": "Numărătorul și numitorul se înmulțesc cu același număr, deci valoarea e aceeași."
+   },
+   {
+    "id": "m1g-m6",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "1/(√3 + 1) =",
+    "o": [
+     "(√3 − 1)/2",
+     "(√3 + 1)/2",
+     "√3 − 1",
+     "1/2"
+    ],
+    "a": 0,
+    "e": "(√3 − 1)/(3 − 1)."
+   },
+   {
+    "id": "m1g-1",
+    "at": "final",
+    "sec": "radical",
+    "t": "mcq",
+    "q": "Raționalizând 12/√6 se obține:",
+    "o": [
+     "2√6",
+     "12√6",
+     "√6",
+     "6√2"
+    ],
+    "a": 0,
+    "e": "12√6/6 = 2√6."
+   },
+   {
+    "id": "m1g-2",
+    "at": "final",
+    "sec": "conjugat",
+    "t": "mcq",
+    "q": "Raționalizând 1/(√5 − 2) se obține:",
+    "o": [
+     "√5 + 2",
+     "√5 − 2",
+     "5 + 2",
+     "1/3"
+    ],
+    "a": 0,
+    "e": "(√5 + 2)/(5 − 4) = √5 + 2."
+   },
+   {
+    "id": "m1g-3",
+    "at": "final",
+    "sec": "conjugat",
+    "t": "num",
+    "q": "Calculează 1/(√3 − 1) − 1/(√3 + 1).",
+    "a": 1,
+    "e": "(√3 + 1)/2 − (√3 − 1)/2 = 2/2 = 1."
+   },
+   {
+    "id": "m1g-4",
+    "at": "final",
+    "sec": "radical",
+    "t": "num",
+    "q": "Calculează 15/√5 : √5.",
+    "a": 3,
+    "e": "15/√5 = 3√5, iar 3√5 : √5 = 3."
+   },
+   {
+    "id": "m1g-5",
+    "at": "final",
+    "sec": "conjugat",
+    "t": "match",
+    "q": "Raționalizează.",
+    "pairs": [
+     [
+      "2/√2",
+      "√2"
+     ],
+     [
+      "3/√3",
+      "√3"
+     ],
+     [
+      "4/√2",
+      "2√2"
+     ],
+     [
+      "6/√3",
+      "2√3"
+     ]
+    ],
+    "e": "Amplificare cu √2 sau √3."
+   },
+   {
+    "id": "m1g-6",
+    "at": "final",
+    "sec": "radical",
+    "t": "tf",
+    "q": "Fracția 10/√5 raționalizată este 2√5.",
+    "a": true,
+    "e": "10√5/5 = 2√5."
+   },
+   {
+    "id": "m1g-7",
+    "at": "final",
+    "sec": "conjugat",
+    "t": "tf",
+    "q": "(√7 + √3)(√7 − √3) = 4.",
+    "a": true,
+    "e": "7 − 3 = 4."
+   },
+   {
+    "id": "m1g-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Calculează 4/(√7 − √3) − (√7 + √3).",
+    "a": 0,
+    "e": "4(√7 + √3)/(7 − 3) = √7 + √3, deci diferența este 0."
+   }
+  ],
+  "unit": "matematica-7-u1"
+ },
+ "reguli-radicali": {
+  "title": "Reguli de calcul cu radicali",
+  "subject": "Matematică",
+  "url": "matematica-7/reguli-radicali.html",
+  "q": [
+   {
+    "id": "m1c-m1",
+    "at": "produs",
+    "sec": "produs",
+    "t": "num",
+    "q": "Cât este √4 · √25?",
+    "a": 10,
+    "e": "2 · 5 = 10 = √100."
+   },
+   {
+    "id": "m1c-m2",
+    "at": "produs",
+    "sec": "produs",
+    "t": "num",
+    "q": "Calculează √2 · √18.",
+    "a": 6,
+    "e": "√36 = 6."
+   },
+   {
+    "id": "m1c-m3",
+    "at": "cat",
+    "sec": "cat",
+    "t": "num",
+    "q": "Cât este √98 : √2?",
+    "a": 7,
+    "e": "√(98 : 2) = √49 = 7."
+   },
+   {
+    "id": "m1c-m4",
+    "at": "cat",
+    "sec": "cat",
+    "t": "tf",
+    "q": "√(25 + 144) = √25 + √144.",
+    "a": false,
+    "e": "√169 = 13, dar √25 + √144 = 17."
+   },
+   {
+    "id": "m1c-m5",
+    "at": "scoatere",
+    "sec": "scoatere",
+    "t": "mcq",
+    "q": "√50 este egal cu:",
+    "o": [
+     "5√2",
+     "2√5",
+     "25√2",
+     "10√5"
+    ],
+    "a": 0,
+    "e": "50 = 25 · 2."
+   },
+   {
+    "id": "m1c-m6",
+    "at": "scoatere",
+    "sec": "scoatere",
+    "t": "mcq",
+    "q": "√27 este egal cu:",
+    "o": [
+     "9√3",
+     "3√3",
+     "3√9",
+     "27√1"
+    ],
+    "a": 1,
+    "e": "27 = 9 · 3."
+   },
+   {
+    "id": "m1c-m7",
+    "at": "introducere",
+    "sec": "introducere",
+    "t": "mcq",
+    "q": "4√3 este egal cu:",
+    "o": [
+     "√12",
+     "√48",
+     "√19",
+     "√64"
+    ],
+    "a": 1,
+    "e": "4² · 3 = 48."
+   },
+   {
+    "id": "m1c-m8",
+    "at": "introducere",
+    "sec": "introducere",
+    "t": "tf",
+    "q": "3√2 < 2√5.",
+    "a": true,
+    "e": "3√2 = √18 și 2√5 = √20."
+   },
+   {
+    "id": "m1c-m9",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Cât este √12 · √3?",
+    "a": 6,
+    "e": "√36 = 6."
+   },
+   {
+    "id": "m1c-1",
+    "at": "final",
+    "sec": "scoatere",
+    "t": "mcq",
+    "q": "Forma simplificată a lui √300 este:",
+    "o": [
+     "3√10",
+     "10√3",
+     "30√10",
+     "100√3"
+    ],
+    "a": 1,
+    "e": "300 = 100 · 3."
+   },
+   {
+    "id": "m1c-2",
+    "at": "final",
+    "sec": "scoatere",
+    "t": "num",
+    "q": "√((−7)² · 2) = a√2. Cât este a?",
+    "a": 7,
+    "e": "√((−7)²) = |−7| = 7."
+   },
+   {
+    "id": "m1c-3",
+    "at": "final",
+    "sec": "introducere",
+    "t": "match",
+    "q": "Introdu factorul sub radical.",
+    "pairs": [
+     [
+      "2√3",
+      "√12"
+     ],
+     [
+      "3√2",
+      "√18"
+     ],
+     [
+      "5√2",
+      "√50"
+     ],
+     [
+      "10√3",
+      "√300"
+     ]
+    ],
+    "e": "2² · 3 = 12; 3² · 2 = 18; 5² · 2 = 50; 10² · 3 = 300."
+   },
+   {
+    "id": "m1c-4",
+    "at": "final",
+    "sec": "cat",
+    "t": "num",
+    "q": "Calculează √45 : √5.",
+    "a": 3,
+    "e": "√(45 : 5) = √9 = 3."
+   },
+   {
+    "id": "m1c-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Calculează √20 · √45 : √4.",
+    "a": 15,
+    "e": "√900 = 30, iar 30 : 2 = 15."
+   },
+   {
+    "id": "m1c-6",
+    "at": "final",
+    "sec": "introducere",
+    "t": "tf",
+    "q": "5√2 > 4√3.",
+    "a": true,
+    "e": "5√2 = √50 și 4√3 = √48; 50 > 48."
+   },
+   {
+    "id": "m1c-7",
+    "at": "final",
+    "sec": "cat",
+    "t": "tf",
+    "q": "Radicalul sumei a două numere pozitive este egal cu suma radicalilor.",
+    "a": false,
+    "e": "√(a + b) ≠ √a + √b."
+   },
+   {
+    "id": "m1c-8",
+    "at": "final",
+    "sec": "produs",
+    "t": "mcq",
+    "q": "Calculând √6 · √24 se obține:",
+    "o": [
+     "12",
+     "30",
+     "√30",
+     "144"
+    ],
+    "a": 0,
+    "e": "√144 = 12."
+   }
+  ],
+  "unit": "matematica-7-u1"
  },
  "rezolvarea-triunghiului": {
   "title": "Rezolvarea triunghiului dreptunghic. Poligoane regulate. Aproximarea distanțelor",
@@ -81065,4 +83073,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
