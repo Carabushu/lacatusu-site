@@ -1,0 +1,77 @@
+# Teste recapitulative, Limba engleză 7, Unitatea 3: Travellers' tales. Prefix id: ren3- (nu se schimbă).
+unitate: 3
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "ren3-a01", "t": "mcq", "lectie": "non-stop-traveller", "sec": "blog", "q": "„She's visited” e…", "o": ["present perfect", "past simple", "future", "imperativ"], "a": 0, "e": "Has visited."}
+- {"id": "ren3-a02", "t": "mcq", "lectie": "non-stop-traveller", "sec": "blog", "q": "Ce face Nora ca să explice altora?", "o": ["a pornit un blog", "a scris o carte", "a făcut un film", "nimic"], "a": 0, "e": "Blog."}
+- {"id": "ren3-a03", "t": "mcq", "lectie": "non-stop-traveller", "sec": "cuvinte", "q": "„Necessary” înseamnă…", "o": ["necesar", "inutil", "periculos", "scump"], "a": 0, "e": "Necessary."}
+- {"id": "ren3-a04", "t": "mcq", "lectie": "travel-broadens-the-mind", "sec": "exercitiu", "q": "Cine decide care valoare e mai importantă?", "o": ["fiecare elev, cu motive", "profesorul", "nimeni", "calculatorul"], "a": 0, "e": "Opinie."}
+- {"id": "ren3-a05", "t": "mcq", "lectie": "travel-broadens-the-mind", "sec": "exercitiu", "q": "„Worry” e un…", "o": ["verb", "număr", "loc", "animal"], "a": 0, "e": "Verb."}
+- {"id": "ren3-a06", "t": "mcq", "lectie": "travel-broadens-the-mind", "sec": "cuvinte", "q": "„Understand” înseamnă…", "o": ["a înțelege", "a vedea", "a vinde", "a merge"], "a": 0, "e": "Understand."}
+- {"id": "ren3-a07", "t": "mcq", "lectie": "present-perfect-simple", "sec": "exercitii", "q": "„They ___ (win) the cup.”", "o": ["have won", "has win", "are won", "won to"], "a": 0, "e": "Have won."}
+- {"id": "ren3-a08", "t": "mcq", "lectie": "present-perfect-simple", "sec": "participii", "q": "Participiul lui „fly”:", "o": ["flown", "flew", "flied", "flying"], "a": 0, "e": "Flown."}
+- {"id": "ren3-a09", "t": "mcq", "lectie": "present-perfect-simple", "sec": "regula", "q": "Răspuns scurt corect:", "o": ["Yes, she has.", "Yes, she is.", "Yes, she does.", "Yes, she did."], "a": 0, "e": "Has."}
+- {"id": "ren3-a10", "t": "mcq", "lectie": "transport-and-travel", "sec": "exercitii", "q": "„I have never ___ in a helicopter.”", "o": ["flown", "flew", "fly", "flies"], "a": 0, "e": "Flown."}
+- {"id": "ren3-a11", "t": "mcq", "lectie": "transport-and-travel", "sec": "exercitii", "q": "„I ran fast but I didn't ___ the train.”", "o": ["catch", "ride", "fly", "drive"], "a": 0, "e": "Catch."}
+- {"id": "ren3-a12", "t": "mcq", "lectie": "transport-and-travel", "sec": "verbe", "q": "„Take a taxi” înseamnă…", "o": ["a lua un taxi", "a conduce un taxi", "a pierde un taxi", "a vinde"], "a": 0, "e": "Take."}
+- {"id": "ren3-a13", "t": "mcq", "lectie": "ever-never", "sec": "dialog", "q": "Răspuns scurt corect:", "o": ["Yes, I have.", "Yes, I did.", "Yes, I am.", "Yes, I do."], "a": 0, "e": "Have."}
+- {"id": "ren3-a14", "t": "mcq", "lectie": "ever-never", "sec": "dialog", "q": "Care e corectă?", "o": ["Have you ever been to Spain?", "Do you ever been to Spain?", "Are you ever to Spain?", "You ever have been Spain?"], "a": 0, "e": "Corectă."}
+- {"id": "ren3-a15", "t": "mcq", "lectie": "ever-never", "sec": "regula", "q": "Poziția lui „ever” în „Have you ___ played tennis?”", "o": ["ever, după have", "la final", "la început", "nu se pune"], "a": 0, "e": "Ever."}
+- {"id": "ren3-a16", "t": "mcq", "lectie": "exploring-differences", "sec": "structuri", "q": "„A bike has two wheels, ___ a car has four.”", "o": ["whereas", "because", "and also", "so"], "a": 0, "e": "Whereas."}
+- {"id": "ren3-a17", "t": "mcq", "lectie": "exploring-differences", "sec": "exersare", "q": "Ce faci la comparație oral?", "o": ["spui la fel și diferit", "citești o listă", "cânți", "desenezi"], "a": 0, "e": "Oral."}
+- {"id": "ren3-a18", "t": "mcq", "lectie": "exploring-differences", "sec": "modele", "q": "„A holiday” e…", "o": ["o vacanță", "un tren", "un taxi", "un bilet"], "a": 0, "e": "Holiday."}
+- {"id": "ren3-a19", "t": "mcq", "lectie": "taxi-driver", "sec": "interviu", "q": "„Have passengers ever left anything?” folosește…", "o": ["present perfect", "past simple", "will", "imperativ"], "a": 0, "e": "Present perfect."}
+- {"id": "ren3-a20", "t": "mcq", "lectie": "taxi-driver", "sec": "exercitii", "q": "Past simple al lui „leave”:", "o": ["left", "leaved", "leaves", "leaving"], "a": 0, "e": "Left."}
+- {"id": "ren3-a21", "t": "mcq", "lectie": "taxi-driver", "sec": "cuvinte", "q": "„Taxi driver” e…", "o": ["șofer de taxi", "mecanic", "pilot", "profesor"], "a": 0, "e": "Driver."}
+- {"id": "ren3-a22", "t": "mcq", "lectie": "present-perfect-vs-past-simple", "sec": "test", "q": "„It ___ really scary last month.”", "o": ["was", "has been", "is", "been"], "a": 0, "e": "Was."}
+- {"id": "ren3-a23", "t": "mcq", "lectie": "present-perfect-vs-past-simple", "sec": "test", "q": "„I ___ some crazy things in my life.”", "o": ["have done", "did done", "am do", "do done"], "a": 0, "e": "Perfect."}
+- {"id": "ren3-a24", "t": "mcq", "lectie": "present-perfect-vs-past-simple", "sec": "sortare", "q": "„in 2019” indică…", "o": ["moment precis", "experiență vagă", "viitor", "regulă"], "a": 0, "e": "Precis."}
+- {"id": "ren3-a25", "t": "mcq", "lectie": "look-and-expressions", "sec": "look", "q": "„Hey, look ___ that man!”", "o": ["at", "after", "up", "into"], "a": 0, "e": "At."}
+- {"id": "ren3-a26", "t": "mcq", "lectie": "look-and-expressions", "sec": "look", "q": "„We need to look ___ why he is homeless.”", "o": ["into", "for", "after", "at"], "a": 0, "e": "Into."}
+- {"id": "ren3-a27", "t": "mcq", "lectie": "look-and-expressions", "sec": "expresii", "q": "„I know what you mean.”", "o": ["Știu ce vrei să spui.", "Nu știu.", "Pleacă.", "Sunt trist."], "a": 0, "e": "Know."}
+- {"id": "ren3-a28", "t": "mcq", "lectie": "making-suggestions", "sec": "raspunsuri", "q": "Cum refuzi politicos?", "o": ["I don't think that's a good idea.", "Great!", "Yes!", "OK!"], "a": 0, "e": "Refuz."}
+- {"id": "ren3-a29", "t": "mcq", "lectie": "making-suggestions", "sec": "dialog", "q": "„Why don't we help him?” e…", "o": ["o propunere", "un refuz", "un ordin", "o glumă"], "a": 0, "e": "Propunere."}
+- {"id": "ren3-a30", "t": "mcq", "lectie": "making-suggestions", "sec": "propuneri", "q": "„How about asking?” folosește…", "o": ["-ing", "to", "-ed", "nimic"], "a": 0, "e": "-ing."}
+- {"id": "ren3-b01", "t": "tf", "lectie": "non-stop-traveller", "sec": "blog", "q": "Nora a dormit într-un far.", "a": true, "e": "Lighthouse."}
+- {"id": "ren3-b02", "t": "tf", "lectie": "travel-broadens-the-mind", "sec": "comentarii", "q": "„Not worrying about money” e o valoare din lecție.", "a": true, "e": "Da."}
+- {"id": "ren3-b03", "t": "tf", "lectie": "present-perfect-simple", "sec": "regula", "q": "„She hasn't seen it” e negativ.", "a": true, "e": "Da."}
+- {"id": "ren3-b04", "t": "tf", "lectie": "transport-and-travel", "sec": "verbe", "q": "Zbori într-un elicopter: fly.", "a": true, "e": "Da."}
+- {"id": "ren3-b05", "t": "tf", "lectie": "ever-never", "sec": "regula", "q": "„Ever” se folosește în întrebări.", "a": true, "e": "Da."}
+- {"id": "ren3-b06", "t": "tf", "lectie": "exploring-differences", "sec": "modele", "q": "Un tourist și un traveller sunt identici.", "a": false, "e": "Diferă."}
+- {"id": "ren3-b07", "t": "tf", "lectie": "taxi-driver", "sec": "interviu", "q": "Un pasager a uitat o chitară.", "a": true, "e": "Da."}
+- {"id": "ren3-b08", "t": "tf", "lectie": "present-perfect-vs-past-simple", "sec": "regula", "q": "„Two years ago” cere present perfect.", "a": false, "e": "Past simple."}
+- {"id": "ren3-b09", "t": "tf", "lectie": "look-and-expressions", "sec": "look", "q": "„Look for” = a căuta.", "a": true, "e": "Da."}
+- {"id": "ren3-b10", "t": "tf", "lectie": "making-suggestions", "sec": "propuneri", "q": "„We could” e o propunere.", "a": true, "e": "Da."}
+- {"id": "ren3-b11", "t": "tf", "lectie": "hard-journeys", "sec": "texte", "q": "Copiii din India merg pe șine.", "a": true, "e": "Da."}
+- {"id": "ren3-b12", "t": "tf", "lectie": "personal-profile", "sec": "structura", "q": "Profilul are trei paragrafe.", "a": true, "e": "Da."}
+- {"id": "ren3-b13", "t": "tf", "lectie": "travellers-tales", "sec": "tabel", "q": "Present perfect arată o experiență fără moment.", "a": true, "e": "Da."}
+- {"id": "ren3-b14", "t": "tf", "lectie": "non-stop-traveller", "sec": "blog", "q": "Nora are părinți bogați.", "a": false, "e": "Nu are."}
+- {"id": "ren3-b15", "t": "tf", "lectie": "non-stop-traveller", "sec": "corecteaza", "q": "Nora lucrează în cafenele sau hoteluri.", "a": true, "e": "Da."}
+- {"id": "ren3-b16", "t": "tf", "lectie": "travel-broadens-the-mind", "sec": "comentarii", "q": "Călătoria nu te poate ajuta să înțelegi oameni.", "a": false, "e": "Poate."}
+- {"id": "ren3-b17", "t": "tf", "lectie": "travel-broadens-the-mind", "sec": "exercitiu", "q": "La „valori” există un singur răspuns corect.", "a": false, "e": "Opinie."}
+- {"id": "ren3-b18", "t": "tf", "lectie": "present-perfect-simple", "sec": "regula", "q": "După present perfect pui „yesterday”.", "a": false, "e": "Nu."}
+- {"id": "ren3-c01", "t": "fill", "lectie": "present-perfect-simple", "sec": "regula", "q": "I ___ visited Rome. She ___ seen the sea. They ___ eaten there.", "a": ["have", "has", "have"], "o": ["have", "has", "had", "is", "are"], "e": "Have/has."}
+- {"id": "ren3-c02", "t": "fill", "lectie": "ever-never", "sec": "regula", "q": "Have you ___ seen a snake? I've ___ eaten curry. ___ she ever won?", "a": ["ever", "never", "Has"], "o": ["ever", "never", "Has", "Have", "Is"], "e": "Ever/never."}
+- {"id": "ren3-c03", "t": "fill", "lectie": "present-perfect-vs-past-simple", "sec": "regula", "q": "I ___ to Paris last year. She has ___ to Spain twice. We ___ the museum yesterday.", "a": ["went", "been", "visited"], "o": ["went", "been", "visited", "gone", "go"], "e": "Timpuri."}
+- {"id": "ren3-c04", "t": "fill", "lectie": "transport-and-travel", "sec": "verbe", "q": "We ___ the last bus. He can ___ a motorbike. They ___ over the mountains.", "a": ["missed", "ride", "flew"], "o": ["missed", "ride", "flew", "drove", "caught"], "e": "Verbe."}
+- {"id": "ren3-c05", "t": "fill", "lectie": "making-suggestions", "sec": "propuneri", "q": "___ ask the teacher. ___ don't we help? How about ___ him?", "a": ["Let's", "Why", "asking"], "o": ["Let's", "Why", "asking", "to ask", "Do"], "e": "Propuneri."}
+- {"id": "ren3-c06", "t": "fill", "lectie": "look-and-expressions", "sec": "look", "q": "Hey, look ___ that man. She looks ___ the baby. Let's look it ___ in the dictionary.", "a": ["at", "after", "up"], "o": ["at", "after", "up", "into", "for"], "e": "Look."}
+- {"id": "ren3-c07", "t": "fill", "lectie": "hard-journeys", "sec": "cuvinte", "q": "Trains move on ___. A ___ village is very small. They arrive ___ time.", "a": ["tracks", "tiny", "on"], "o": ["tracks", "tiny", "on", "at", "big"], "e": "Cuvinte."}
+- {"id": "ren3-c08", "t": "fill", "lectie": "personal-profile", "sec": "structura", "q": "I was born ___ 1990. I live ___ Peru. We are getting married ___ July.", "a": ["in", "in", "in"], "o": ["in", "at", "on", "of", "for"], "e": "In."}
+- {"id": "ren3-d01", "t": "match", "lectie": "non-stop-traveller", "sec": "cuvinte", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["rucksack", "rucsac"], ["decision", "decizie"], ["cheaply", "ieftin"], ["earn", "a câștiga"]], "e": "Cuvinte."}
+- {"id": "ren3-d02", "t": "match", "lectie": "travel-broadens-the-mind", "sec": "cuvinte", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["broaden", "a lărgi"], ["worry", "a-și face griji"], ["understand", "a înțelege"], ["culture", "cultură"]], "e": "Cuvinte."}
+- {"id": "ren3-d03", "t": "match", "lectie": "present-perfect-simple", "sec": "participii", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["be", "been"], ["do", "done"], ["see", "seen"], ["eat", "eaten"]], "e": "Participii."}
+- {"id": "ren3-d04", "t": "match", "lectie": "transport-and-travel", "sec": "transport", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["helicopter", "elicopter"], ["minibus", "microbuz"], ["tram", "tramvai"], ["scooter", "scuter"]], "e": "Transport."}
+- {"id": "ren3-d05", "t": "match", "lectie": "ever-never", "sec": "cuvinte", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["ever", "vreodată"], ["never", "niciodată"], ["snake", "șarpe"], ["prize", "premiu"]], "e": "Cuvinte."}
+- {"id": "ren3-d06", "t": "match", "lectie": "exploring-differences", "sec": "structuri", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["both", "amândouă"], ["but", "dar"], ["whereas", "în timp ce"], ["different", "diferit"]], "e": "Structuri."}
+- {"id": "ren3-d07", "t": "match", "lectie": "taxi-driver", "sec": "cuvinte", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["passenger", "pasager"], ["traffic", "trafic"], ["leave", "a lăsa"], ["independent", "independent"]], "e": "Cuvinte."}
+- {"id": "ren3-d08", "t": "match", "lectie": "look-and-expressions", "sec": "look", "q": "Potrivește.", "coloane": ["Cuvânt", "Sens"], "pairs": [["look at", "a privi"], ["look for", "a căuta"], ["look after", "a avea grijă de"], ["look into", "a investiga"]], "e": "Look."}
+- {"id": "ren3-e01", "t": "mcq", "aplicatie": true, "lectie": "hard-journeys", "sec": "texte", "q": "De ce merg copiii totuși la școală?", "o": ["vor un viitor mai bun", "sunt forțați", "e distractiv", "nu au altceva"], "a": 0, "e": "Better future."}
+- {"id": "ren3-e02", "t": "mcq", "aplicatie": true, "lectie": "hard-journeys", "sec": "cuvinte", "q": "„On time” înseamnă…", "o": ["la timp", "târziu", "devreme foarte", "niciodată"], "a": 0, "e": "On time."}
+- {"id": "ren3-e03", "t": "mcq", "aplicatie": true, "lectie": "hard-journeys", "sec": "texte", "q": "Brazilia: școala e într-un…", "o": ["sat foarte mic", "oraș mare", "port", "aeroport"], "a": 0, "e": "Tiny."}
+- {"id": "ren3-e04", "t": "mcq", "aplicatie": true, "lectie": "personal-profile", "sec": "model", "q": "„I worked at a school in Rome” e…", "o": ["past simple", "present perfect", "future", "continuu"], "a": 0, "e": "Past simple."}
+- {"id": "ren3-e05", "t": "mcq", "aplicatie": true, "lectie": "personal-profile", "sec": "model", "q": "„I've learned a lot of Spanish” e…", "o": ["present perfect", "past simple", "future", "imperativ"], "a": 0, "e": "Present perfect."}
+- {"id": "ren3-e06", "t": "mcq", "aplicatie": true, "lectie": "personal-profile", "sec": "structura", "q": "„I was born ___ 1990.”", "o": ["in", "at", "on", "of"], "a": 0, "e": "In."}
+- {"id": "ren3-e07", "t": "mcq", "aplicatie": true, "lectie": "travellers-tales", "sec": "test", "q": "„We ___ the last train home and slept in the station.”", "o": ["missed", "caught", "rode", "drove"], "a": 0, "e": "Missed."}
+- {"id": "ren3-e08", "t": "mcq", "aplicatie": true, "lectie": "travellers-tales", "sec": "test", "q": "„He goes to work by ___ and lands on the roof.”", "o": ["helicopter", "scooter", "tram", "bicycle"], "a": 0, "e": "Helicopter."}

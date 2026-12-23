@@ -1,0 +1,104 @@
+slug: present-perfect-vs-past-simple
+titlu: "Grammar: Present perfect vs. past simple"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 8 din 12"
+intrebare: "„Am fost la Paris” sau „am fost la Paris vara trecută”? Care timp?"
+intro: "**Grammar**: *present perfect vs. past simple*. **Past simple** = ceva început și terminat în trecut, cu moment precis (*yesterday, last year, in 2019*). **Present perfect** = experiență până acum, fără moment. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Present perfect vs. past simple în engleză, clasa a VII-a: cum alegi timpul, cuvinte-cheie (yesterday, last year, ever), joc de sortare și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„I ___ to Paris last year.” Ce timp pui?"
+  variante: "a) have been · b) went · c) am going"
+  raspuns: |
+    **b)** Cu „last year” (un moment precis) folosim past simple: *went*.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***Past simple*** = acțiune terminată, **cu moment precis**: *I went to Paris last year.*
+    ***Present perfect*** = experiență **până acum**, fără moment: *I’ve been to Paris.*
+    ***Cuvinte pentru past simple*** = *yesterday, last week, in 2019, two years ago, when…*
+    ***Cuvinte pentru present perfect*** = *ever, never, already, just, so far*.
+    :::
+
+    [[lab pp_ps]]
+
+    [[mini]]
+- id: sortare
+  titlu: "Joc"
+  toc: Joc
+  md: |
+    :::sortare Present perfect sau past simple?
+    nota: Alege timpul potrivit.
+    cutii: present perfect | past simple
+    - I've never eaten snake. | 1 | Experiență, fără moment.
+    - I saw a snake yesterday. | 2 | Cu „yesterday”.
+    - She has visited Rome twice. | 1 | Până acum.
+    - We went to the Taj Mahal last year. | 2 | Cu „last year”.
+    :::
+
+    :::rezolvat Exemplu rezolvat: alege
+    *I ___ to Spain in 2019.* (go)*
+    - „In 2019” = moment precis.
+    - Răspuns: ***went***
+    :::
+
+    :::randul Rândul tău: completează
+    *She ___ never ___ a camel.* (ride, present perfect)
+    raspuns: has ridden
+    indiciu: Nu „rode”.
+    rezolvare: ***has ridden*** (în propoziție: *She has never ridden a camel.*)
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test alegi forma corectă din două: *I’ve been / I was very lucky*; cauți „yesterday, last year” (past simple) sau „ever, never” (present perfect).
+    ---
+    Dacă spui când, folosești past simple; dacă vorbești despre experiență până acum, present perfect.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Past simple** = moment precis (yesterday, last year, in 2019)."
+- "**Present perfect** = experiență până acum."
+- "**ever, never, already, just** → present perfect."
+- "**ago, last…, in + an** → past simple."
+- "**I've been / I was**: alegi după moment."
+greseli:
+- ["I have seen him yesterday.", "I **saw** him yesterday."]
+- ["I went there never.", "I have **never** been there."]
+glosar:
+- ["I went to Spain last year", "Am fost în Spania anul trecut."]
+- ["I've been to Spain", "Am fost în Spania."]
+- ["yesterday", "ieri"]
+- ["ever", "vreodată"]
+- ["two years ago", "acum doi ani"]
+- ["just", "tocmai"]
+- ["never", "niciodată"]
+- ["last month", "luna trecută"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [taxi-driver.html, "Lecția anterioară: Reading: The taxi driver"]
+- [look-and-expressions.html, "Lecția următoare: Photostory and Phrases for fluency"]
+intrebari:
+- {id: "e3h-m1", at: regula, sec: regula, t: mcq, q: "„Last year” cere…", o: ["past simple", "present perfect", "will", "imperativ"], a: 0, e: "Past simple."}
+- {id: "e3h-m2", at: regula, sec: regula, t: mcq, q: "„Ever” cere…", o: ["present perfect", "past simple", "will", "gerund"], a: 0, e: "Perfect."}
+- {id: "e3h-m3", at: sortare, sec: sortare, t: mcq, q: "„I saw a snake yesterday.”", o: ["past simple", "present perfect", "future", "perfect continuu"], a: 0, e: "Past."}
+- {id: "e3h-m4", at: sortare, sec: sortare, t: mcq, q: "„She has visited Rome twice.”", o: ["present perfect", "past simple", "future", "continuu"], a: 0, e: "Perfect."}
+- {id: "e3h-m5", at: test, sec: test, t: mcq, q: "„We ___ the Taj Mahal last year.”", o: ["saw", "have seen", "see", "are seeing"], a: 0, e: "Saw."}
+- {id: "e3h-m6", at: test, sec: test, t: mcq, q: "„I ___ never ___ curry.”", o: ["have, tried", "did, try", "am, try", "was, try"], a: 0, e: "Perfect."}
+- {id: "e3h-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["yesterday", "past simple"], ["ever", "present perfect"], ["two years ago", "past simple"], ["just", "present perfect"]], e: "Cuvinte-cheie."}
+- {id: "e3h-2", at: final, sec: regula, t: tf, q: "„Two years ago” cere present perfect.", a: false, e: "Past simple."}
+- {id: "e3h-3", at: final, sec: regula, t: tf, q: "„Never” merge cu present perfect.", a: true, e: "Da."}
+- {id: "e3h-4", at: final, sec: test, t: mcq, q: "„It ___ really scary last month.”", o: ["was", "has been", "is", "been"], a: 0, e: "Was."}
+- {id: "e3h-5", at: final, sec: test, t: mcq, q: "„I ___ some crazy things in my life.”", o: ["have done", "did done", "am do", "do done"], a: 0, e: "Perfect."}
+- {id: "e3h-6", at: final, sec: test, t: tf, q: "Dacă spui când, folosești past simple.", a: true, e: "Da."}
+- {id: "e3h-7", at: final, sec: sortare, t: mcq, q: "„in 2019” indică…", o: ["moment precis", "experiență vagă", "viitor", "regulă"], a: 0, e: "Precis."}

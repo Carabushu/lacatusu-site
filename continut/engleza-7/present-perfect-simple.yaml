@@ -1,0 +1,118 @@
+slug: present-perfect-simple
+titlu: "Grammar: Present perfect simple"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 3 din 12"
+intrebare: "„Am fost la Paris” sau „am fost la Paris în 2019”? Care e present perfect?"
+intro: "**Grammar**: *present perfect simple* (have / has + participiul trecut): experiențe din viață până acum, **fără** a spune când. Ai forma pozitivă, negativă, întrebarea și răspunsul scurt, participii neregulate (*been, done, gone, seen, written, met*) și diferența *has gone* / *has been*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Present perfect simple în engleză, clasa a VII-a: forma have/has + participiu, propoziții negative, întrebări, participii neregulate (been, gone, seen) și been vs. gone."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„I have visited Rome.” Spune când?"
+  variante: "a) nu spune când · b) ieri · c) în 2010"
+  raspuns: |
+    **a)** Present perfect arată o experiență, fără moment precis.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***I / you / we / they have worked*** = **’ve worked**
+    ***He / she / it has worked*** = **’s worked**
+    ***Negativ*** = *haven’t / hasn’t worked*
+    ***Întrebare*** = *Have you worked? Has she worked?*
+    ***Răspuns scurt*** = *Yes, I have. No, she hasn’t.*
+    :::
+
+    Folosești present perfect pentru experiențe sau stări „până acum”, **fără** să spui când.
+
+    [[lab pp]]
+
+    [[mini]]
+- id: participii
+  titlu: "Participii"
+  toc: Participii
+  md: |
+    :::cards
+    ***be – been***
+    ***do – done***
+    ***go – gone / been***
+    ***see – seen***
+    ***write – written***
+    ***meet – met***
+    ***speak – spoken***
+    ***eat – eaten***
+    ***take – taken***
+    ***fly – flown***
+    ***swim – swum***
+    ***win – won***
+    :::
+
+    *She has gone to New York* = nu e aici acum. *She has been to New York* = a fost acolo și s-a întors.
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::sortare Gone sau been?
+    nota: Alege forma care se potrivește.
+    cutii: nu e aici acum (gone) | a fost și s-a întors (been)
+    - She has gone to Paris. | 1 | Încă e acolo.
+    - She has been to Paris. | 2 | S-a întors.
+    - He has gone to the shop. | 1 | Nu e acasă.
+    - I have been to Spain twice. | 2 | Am fost și m-am întors.
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *Diana ___ (learn) French.*
+    - Subiect la persoana a III-a: **has** + participiul.
+    - Răspuns: ***has learned***
+    :::
+
+    :::randul Rândul tău: completează
+    *We ___ (see) a snake.* (present perfect)
+    raspuns: have seen
+    indiciu: have + seen.
+    rezolvare: ***have seen***
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**have / has + participiu** = present perfect."
+- "**Experiențe** fără dată."
+- "**has gone** = nu e aici; **has been** = a fost și s-a întors."
+- "**haven't / hasn't** = negativ."
+- "**be – been; go – gone; see – seen; write – written**."
+greseli:
+- ["She has went to Rome.", "She has **gone** to Rome."]
+- ["He have seen it.", "He **has** seen it."]
+glosar:
+- ["I have visited Rome", "Am vizitat Roma."]
+- ["She has gone", "A plecat (nu e aici)."]
+- ["She has been to Rome", "A fost la Roma."]
+- ["We have seen it", "L-am văzut."]
+- ["He hasn't written", "Nu a scris."]
+- ["Have you met her", "Ai cunoscut-o?"]
+- ["been", "fost"]
+- ["flown", "zburat"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [travel-broadens-the-mind.html, "Lecția anterioară: Values: Travel broadens the mind"]
+- [transport-and-travel.html, "Lecția următoare: Vocabulary: Transport and travel verbs"]
+intrebari:
+- {id: "e3c-m1", at: regula, sec: regula, t: mcq, q: "Forma pentru „he”:", o: ["has + participiu", "have + participiu", "is + participiu", "had + -ing"], a: 0, e: "Has."}
+- {id: "e3c-m2", at: regula, sec: regula, t: mcq, q: "Present perfect arată…", o: ["o experiență fără dată", "o acțiune de ieri", "viitorul", "o regulă"], a: 0, e: "Fără dată."}
+- {id: "e3c-m3", at: participii, sec: participii, t: mcq, q: "Participiul lui „go”:", o: ["gone", "went", "goed", "going"], a: 0, e: "Gone."}
+- {id: "e3c-m4", at: participii, sec: participii, t: mcq, q: "Participiul lui „write”:", o: ["written", "wrote", "writed", "writing"], a: 0, e: "Written."}
+- {id: "e3c-m5", at: exercitii, sec: exercitii, t: mcq, q: "„She has gone to Paris.”", o: ["e încă acolo", "s-a întors", "nu a plecat", "a murit"], a: 0, e: "Gone."}
+- {id: "e3c-m6", at: exercitii, sec: exercitii, t: mcq, q: "„I have ___ (be) to Spain twice.”", o: ["been", "was", "is", "gone"], a: 0, e: "Been."}
+- {id: "e3c-1", at: final, sec: participii, t: match, q: "Potrivește.", pairs: [["be", "been"], ["do", "done"], ["see", "seen"], ["eat", "eaten"]], e: "Participii."}
+- {id: "e3c-2", at: final, sec: regula, t: tf, q: "„She hasn't seen it” e negativ.", a: true, e: "Da."}
+- {id: "e3c-3", at: final, sec: regula, t: tf, q: "După present perfect pui „yesterday”.", a: false, e: "Nu."}
+- {id: "e3c-4", at: final, sec: exercitii, t: mcq, q: "„They ___ (win) the cup.”", o: ["have won", "has win", "are won", "won to"], a: 0, e: "Have won."}
+- {id: "e3c-5", at: final, sec: participii, t: mcq, q: "Participiul lui „fly”:", o: ["flown", "flew", "flied", "flying"], a: 0, e: "Flown."}
+- {id: "e3c-6", at: final, sec: participii, t: tf, q: "Participiul lui „meet” e „met”.", a: true, e: "Da."}
+- {id: "e3c-7", at: final, sec: regula, t: mcq, q: "Răspuns scurt corect:", o: ["Yes, she has.", "Yes, she is.", "Yes, she does.", "Yes, she did."], a: 0, e: "Has."}

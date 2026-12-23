@@ -1,0 +1,106 @@
+slug: exploring-differences
+titlu: "Train to exams: Exploring differences"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 6 din 12"
+intrebare: "Ce au în comun un tren și un avion? Și ce e diferit?"
+intro: "**Train to exams**: *Exploring differences*. Compari perechi (*a car and a taxi, a train and a plane, a holiday and a journey, a tourist and a traveller*) și spui ce e la fel și ce e diferit, cu *both, but, whereas*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Exploring differences în engleză, clasa a VII-a: cum compari două lucruri (same / different), both, whereas, but, cu perechi car-taxi, train-plane, tourist-traveller."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un becu"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Ce au în comun un tren și un avion?"
+  variante: "a) amândouă transportă oameni · b) amândouă au aripi · c) nimic"
+  raspuns: |
+    **a)** Amândouă transportă pasageri. Diferența: avionul zboară, trenul merge pe șine.
+sectiuni:
+- id: modele
+  titlu: "Modele"
+  toc: Modele
+  md: |
+    :::cards
+    ***A car and a taxi.*** *Same:* both have wheels, doors and a driver. *Different:* you drive your own car, but a taxi driver drives the taxi, and you pay.
+    ***A train and a plane.*** *Same:* both carry many passengers. *Different:* a train travels on rails, whereas a plane flies.
+    ***A holiday and a journey.*** *Same:* both can be long. *Different:* a holiday is a time of rest; a journey is the trip from one place to another.
+    ***A tourist and a traveller.*** *Same:* both visit places. *Different:* a tourist usually stays a short time; a traveller often stays longer.
+    :::
+
+    [[lab diferente]]
+
+    [[mini]]
+- id: structuri
+  titlu: "Structuri"
+  toc: Structuri
+  md: |
+    :::cards
+    ***Both … have …*** = amândouă au
+    ***… but …*** = dar
+    ***… whereas …*** = în timp ce
+    ***The same: …*** = La fel: …
+    ***Different: …*** = Diferit: …
+    :::
+
+    :::rezolvat Exemplu rezolvat: compară
+    *A bus and a tram.*
+    - La fel: ambele transportă mulți oameni.
+    - Diferit: tramvaiul merge pe șine.
+    - Răspuns: ***Both carry many people, but a tram runs on rails.***
+    :::
+
+    :::randul Rândul tău: completează
+    *A bicycle has two wheels, ___ a car has four.* (în timp ce)
+    raspuns: whereas
+    indiciu: Contrast.
+    rezolvare: ***whereas***
+    :::
+
+    [[mini]]
+- id: exersare
+  titlu: "Exersează"
+  toc: Exersează
+  md: |
+    Încearcă singur: *a boat and a plane; a bus and a taxi; a holiday and a day at school.* Spune oral ce e la fel și ce e diferit, în 2–3 propoziții.
+
+    :::test
+    La test compari două lucruri oral: *What is the same? What is different?* Folosești *both, but, whereas*.
+    ---
+    Nu există un singur răspuns corect; contează să dai motive clare.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**The same** / **different** = la fel / diferit."
+- "**both** = amândouă."
+- "**but, whereas** = dar, în timp ce."
+- "**Compari** cu cuvinte simple."
+- "**Motive** clare contează."
+greseli:
+- ["Both is the same.", "Both **are** the same."]
+- ["A car is different of a taxi.", "A car is different **from** a taxi."]
+glosar:
+- ["both", "amândouă"]
+- ["but", "dar"]
+- ["whereas", "în timp ce"]
+- ["the same", "la fel"]
+- ["different", "diferit"]
+- ["a tourist", "un turist"]
+- ["a traveller", "un călător"]
+- ["a journey", "o călătorie"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [ever-never.html, "Lecția anterioară: Grammar: Present perfect with ever / never"]
+- [taxi-driver.html, "Lecția următoare: Reading: The taxi driver"]
+intrebari:
+- {id: "e3f-m1", at: modele, sec: modele, t: mcq, q: "„Whereas” înseamnă…", o: ["în timp ce", "pentru că", "dacă", "sau"], a: 0, e: "Whereas."}
+- {id: "e3f-m2", at: modele, sec: modele, t: mcq, q: "Care e diferența tren/avion?", o: ["trenul e pe șine, avionul zboară", "nu e nicio diferență", "trenul zboară", "avionul e pe șine"], a: 0, e: "Rails."}
+- {id: "e3f-m3", at: structuri, sec: structuri, t: mcq, q: "„Both” înseamnă…", o: ["amândouă", "niciuna", "una", "multe"], a: 0, e: "Both."}
+- {id: "e3f-m4", at: structuri, sec: structuri, t: mcq, q: "„Different” înseamnă…", o: ["diferit", "la fel", "scurt", "vechi"], a: 0, e: "Different."}
+- {id: "e3f-m5", at: exersare, sec: exersare, t: mcq, q: "O frază de comparație:", o: ["Both are vehicles, but a boat floats.", "Boat plane big.", "Both is on rails.", "The same different."], a: 0, e: "Comparație."}
+- {id: "e3f-m6", at: exersare, sec: exersare, t: mcq, q: "Câte răspunsuri corecte are „what is different?”", o: ["mai multe", "unul", "zero", "două"], a: 0, e: "Mai multe."}
+- {id: "e3f-1", at: final, sec: structuri, t: match, q: "Potrivește.", pairs: [["both", "amândouă"], ["but", "dar"], ["whereas", "în timp ce"], ["different", "diferit"]], e: "Structuri."}
+- {id: "e3f-2", at: final, sec: modele, t: tf, q: "Un tourist și un traveller sunt identici.", a: false, e: "Diferă."}
+- {id: "e3f-3", at: final, sec: modele, t: tf, q: "Un taxi are un șofer, pe care îl plătești.", a: true, e: "Da."}
+- {id: "e3f-4", at: final, sec: structuri, t: mcq, q: "„A bike has two wheels, ___ a car has four.”", o: ["whereas", "because", "and also", "so"], a: 0, e: "Whereas."}
+- {id: "e3f-5", at: final, sec: exersare, t: mcq, q: "Ce faci la comparație oral?", o: ["spui la fel și diferit", "citești o listă", "cânți", "desenezi"], a: 0, e: "Oral."}
+- {id: "e3f-6", at: final, sec: exersare, t: tf, q: "Contează să dai motive.", a: true, e: "Da."}
+- {id: "e3f-7", at: final, sec: modele, t: mcq, q: "„A holiday” e…", o: ["o vacanță", "un tren", "un taxi", "un bilet"], a: 0, e: "Holiday."}

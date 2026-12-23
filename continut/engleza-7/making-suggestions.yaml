@@ -1,0 +1,102 @@
+slug: making-suggestions
+titlu: "Functions: Making suggestions"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 10 din 12"
+intrebare: "„Hai să…”, „Ce-ar fi dacă…”: cum faci o propunere și cum răspunzi?"
+intro: "**Functions**: *making suggestions*. Propui (*Let’s…, How about…?, Why don’t we…?, We could…*) și răspunzi: de acord (*Great idea!, I think that’s a good idea.*) sau nu (*I’m not so sure, I don’t think that’s a good idea.*). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Making suggestions în engleză, clasa a VII-a: Let’s, How about, Why don’t we, We could; cum accepți sau refuzi o propunere, dialoguri și joc de sortare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un bec"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 60a90 90 0 0 1 50 165v40h-100v-40A90 90 0 0 1 200 60z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M160 290h80M170 320h60" stroke="#b4530a" stroke-width="12" stroke-linecap="round"/><path d="M200 140v60" stroke="#f0a05a" stroke-width="12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Cum propui, în engleză, ceva prietenilor?"
+  variante: "a) Let's go! · b) Go away · c) I never go"
+  raspuns: |
+    **a)** *Let’s go!* e o propunere.
+sectiuni:
+- id: propuneri
+  titlu: "Propuneri"
+  toc: Propuneri
+  md: |
+    :::cards
+    ***Let’s + verb*** = Hai să… (*Let’s ask the teacher.*)
+    ***How about + -ing?*** = Ce-ar fi să…? (*How about asking our parents?*)
+    ***Why don’t we + verb?*** = De ce nu…? (*Why don’t we help him?*)
+    ***We could + verb*** = Am putea… (*We could take him some food.*)
+    :::
+
+    [[lab sugestii]]
+
+    [[mini]]
+- id: raspunsuri
+  titlu: "Răspunsuri"
+  toc: Răspunsuri
+  md: |
+    :::sortare De acord sau nu?
+    nota: Pune fiecare răspuns în cutia lui.
+    cutii: de acord | nu sunt de acord
+    - Great idea! | 1 | Accepți.
+    - I think that's a good idea. | 1 | Accepți.
+    - I'm not so sure. | 2 | Ai îndoieli.
+    - I don't think that's a good idea. | 2 | Refuzi.
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *A: ___ about asking our parents for money? B: I don't think that's a good idea.*
+    - Propunerea cu -ing: **How**.
+    - Răspuns: ***How***
+    :::
+
+    :::randul Rândul tău: completează
+    *___ don't we try and help him?*
+    raspuns: Why
+    indiciu: Întrebare cu „don't we”.
+    rezolvare: ***Why***
+    :::
+
+    [[mini]]
+- id: dialog
+  titlu: "Dialog"
+  toc: Dialog
+  md: |
+    :::box Dialog scris de noi
+    ***A: Why don't we collect old books for the school library? B: I'm not so sure. Where could we keep them? A: We could use the empty classroom. B: Great idea! Let's ask the teacher.***
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Let's + verb**; **How about + -ing**."
+- "**Why don't we + verb?**"
+- "**We could + verb**."
+- "**Great idea!** = de acord."
+- "**I'm not so sure.** = nu sunt sigur."
+greseli:
+- ["How about to ask?", "How about **asking**?"]
+- ["Let's to go.", "Let's **go**."]
+glosar:
+- ["Let's ask", "Hai să întrebăm."]
+- ["How about asking", "Ce-ar fi să întrebăm?"]
+- ["Why don't we help", "De ce nu ajutăm?"]
+- ["We could help", "Am putea ajuta."]
+- ["Great idea", "Idee grozavă!"]
+- ["I'm not so sure", "Nu sunt sigur."]
+- ["Good idea", "Idee bună."]
+- ["Not a good idea", "Nu e o idee bună."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [look-and-expressions.html, "Lecția anterioară: Photostory and Phrases for fluency"]
+- [hard-journeys.html, "Lecția următoare: Culture: Hard journeys for schoolchildren"]
+intrebari:
+- {id: "e3j-m1", at: propuneri, sec: propuneri, t: mcq, q: "„Let's ask the teacher” înseamnă…", o: ["Hai să-l întrebăm pe profesor", "Nu întreba", "Am întrebat", "Întreabă-mă"], a: 0, e: "Lets."}
+- {id: "e3j-m2", at: propuneri, sec: propuneri, t: mcq, q: "După „How about” pui…", o: ["verb cu -ing", "to + verb", "verb simplu", "participiu"], a: 0, e: "-ing."}
+- {id: "e3j-m3", at: raspunsuri, sec: raspunsuri, t: mcq, q: "„Great idea!” e…", o: ["acord", "refuz", "întrebare", "salut"], a: 0, e: "Acord."}
+- {id: "e3j-m4", at: raspunsuri, sec: raspunsuri, t: mcq, q: "„I'm not so sure” e…", o: ["îndoială", "acord total", "salut", "număr"], a: 0, e: "Îndoială."}
+- {id: "e3j-m5", at: dialog, sec: dialog, t: mcq, q: "Ce propune A la început?", o: ["să strângă cărți vechi", "să plece", "să joace", "să doarmă"], a: 0, e: "Books."}
+- {id: "e3j-m6", at: dialog, sec: dialog, t: mcq, q: "Ce răspunde B la „We could use the empty classroom”?", o: ["Great idea!", "Nu.", "Nu știu.", "Pleacă."], a: 0, e: "Great."}
+- {id: "e3j-1", at: final, sec: raspunsuri, t: match, q: "Potrivește.", pairs: [["Great idea!", "sunt de acord"], ["I'm not so sure.", "am îndoieli"], ["Let's go!", "propunere"], ["Why don't we?", "propunere"]], e: "Roluri."}
+- {id: "e3j-2", at: final, sec: propuneri, t: tf, q: "„We could” e o propunere.", a: true, e: "Da."}
+- {id: "e3j-3", at: final, sec: propuneri, t: tf, q: "După „Let's” pui „to”.", a: false, e: "Nu."}
+- {id: "e3j-4", at: final, sec: raspunsuri, t: mcq, q: "Cum refuzi politicos?", o: ["I don't think that's a good idea.", "Great!", "Yes!", "OK!"], a: 0, e: "Refuz."}
+- {id: "e3j-5", at: final, sec: dialog, t: mcq, q: "„Why don't we help him?” e…", o: ["o propunere", "un refuz", "un ordin", "o glumă"], a: 0, e: "Propunere."}
+- {id: "e3j-6", at: final, sec: dialog, t: tf, q: "„Not so sure” înseamnă că ești 100% de acord.", a: false, e: "Nu."}
+- {id: "e3j-7", at: final, sec: propuneri, t: mcq, q: "„How about asking?” folosește…", o: ["-ing", "to", "-ed", "nimic"], a: 0, e: "-ing."}

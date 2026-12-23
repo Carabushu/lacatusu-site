@@ -1,0 +1,110 @@
+slug: transport-and-travel
+titlu: "Vocabulary: Transport and travel verbs"
+eticheta: "Limba engleză · Unitatea 3 · Lecția 4 din 12"
+intrebare: "Poți „prinde” un autobuz și să-l „pierzi”? Ce verbe merg cu transportul?"
+intro: "**Vocabulary**: *transport and travel*: *bicycle, bus, boat, car, plane, train, minibus, helicopter, tram, motorbike, scooter, underground train*; și verbele *miss, fly, catch, take, ride, drive*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Transport and travel în engleză, clasa a VII-a: mijloace de transport (tram, scooter, helicopter) și verbe (catch, miss, ride, drive, fly, take), cu sortare și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un om în mișcare"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="230" cy="90" r="30" fill="#b4530a"/><path d="M220 130l-30 80 60 40M190 210l-60 20M220 140l60 30M250 250l20 70" stroke="#b4530a" stroke-width="16" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Pierzi trenul. Ce verb englezesc folosești?"
+  variante: "a) miss · b) ride · c) fly"
+  raspuns: |
+    **a)** Pierzi trenul = *miss the train*.
+sectiuni:
+- id: transport
+  titlu: "Mijloace de transport"
+  toc: Transport
+  md: |
+    :::cards
+    ***a bicycle, a bus, a boat, a car, a plane, a train*** = bicicletă, autobuz, barcă, mașină, avion, tren
+    ***a minibus*** = microbuz
+    ***a helicopter*** = elicopter
+    ***a tram*** = tramvai
+    ***a motorbike*** = motocicletă
+    ***a scooter*** = trotinetă / scuter
+    ***an underground train*** = metrou
+    :::
+
+    [[lab transport]]
+
+    [[mini]]
+- id: verbe
+  titlu: "Verbe de călătorie"
+  toc: Verbe
+  md: |
+    :::cards
+    ***catch*** a bus / a train = a prinde
+    ***miss*** the bus = a pierde
+    ***ride*** a bike / a motorbike = a merge pe (călare)
+    ***drive*** a car = a conduce
+    ***fly*** a plane / in a helicopter = a zbura
+    ***take*** a taxi / a tram = a lua
+    :::
+
+    :::sortare Ride sau drive?
+    nota: Alege verbul potrivit.
+    cutii: ride | drive
+    - a bicycle | 1 | Mergi pe ea.
+    - a motorbike | 1 | Mergi pe ea.
+    - a car | 2 | Conduci.
+    - a minibus | 2 | Conduci.
+    :::
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    *I had to walk home because I ___ the bus.*
+    - Nu ai prins autobuzul: l-ai pierdut.
+    - Răspuns: ***missed***
+    :::
+
+    :::randul Rândul tău: completează
+    *My brother can ___ a motorbike.*
+    raspuns: ride
+    indiciu: Verbul cu „pe”.
+    rezolvare: ***ride***
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**catch / miss** the bus or train."
+- "**ride** a bike or motorbike; **drive** a car."
+- "**fly** in a plane or helicopter."
+- "**take** a taxi or tram."
+- "**minibus, tram, scooter, helicopter, underground train**."
+greseli:
+- ["I rode a car.", "I **drove** a car."]
+- ["I caught the plane yesterday late (and flew not).", "I **missed** the plane."]
+glosar:
+- ["a bicycle", "o bicicletă"]
+- ["a minibus", "un microbuz"]
+- ["a helicopter", "un elicopter"]
+- ["a tram", "un tramvai"]
+- ["a motorbike", "o motocicletă"]
+- ["a scooter", "un scuter"]
+- ["catch the train", "a prinde trenul"]
+- ["miss the bus", "a pierde autobuzul"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [present-perfect-simple.html, "Lecția anterioară: Grammar: Present perfect simple"]
+- [ever-never.html, "Lecția următoare: Grammar: Present perfect with ever / never"]
+intrebari:
+- {id: "e3d-m1", at: transport, sec: transport, t: mcq, q: "„A tram” înseamnă…", o: ["un tramvai", "un avion", "o barcă", "o bicicletă"], a: 0, e: "Tram."}
+- {id: "e3d-m2", at: transport, sec: transport, t: mcq, q: "„An underground train” înseamnă…", o: ["metrou", "tren de noapte", "avion", "barcă"], a: 0, e: "Underground."}
+- {id: "e3d-m3", at: verbe, sec: verbe, t: mcq, q: "„Miss the bus” înseamnă…", o: ["a pierde autobuzul", "a prinde", "a conduce", "a lua"], a: 0, e: "Miss."}
+- {id: "e3d-m4", at: verbe, sec: verbe, t: mcq, q: "Verb pentru motocicletă:", o: ["ride", "drive", "fly", "catch"], a: 0, e: "Ride."}
+- {id: "e3d-m5", at: exercitii, sec: exercitii, t: mcq, q: "„We ___ to France by car.” (conduce, trecut)", o: ["drove", "rode", "flew", "caught"], a: 0, e: "Drove."}
+- {id: "e3d-m6", at: exercitii, sec: exercitii, t: mcq, q: "„The rain was terrible so we ___ a taxi.”", o: ["took", "rode", "flew", "missed"], a: 0, e: "Took."}
+- {id: "e3d-1", at: final, sec: transport, t: match, q: "Potrivește.", pairs: [["helicopter", "elicopter"], ["minibus", "microbuz"], ["tram", "tramvai"], ["scooter", "scuter"]], e: "Transport."}
+- {id: "e3d-2", at: final, sec: verbe, t: tf, q: "Zbori într-un elicopter: fly.", a: true, e: "Da."}
+- {id: "e3d-3", at: final, sec: verbe, t: tf, q: "Conduci o bicicletă.", a: false, e: "Ride."}
+- {id: "e3d-4", at: final, sec: exercitii, t: mcq, q: "„I have never ___ in a helicopter.”", o: ["flown", "flew", "fly", "flies"], a: 0, e: "Flown."}
+- {id: "e3d-5", at: final, sec: exercitii, t: mcq, q: "„I ran fast but I didn't ___ the train.”", o: ["catch", "ride", "fly", "drive"], a: 0, e: "Catch."}
+- {id: "e3d-6", at: final, sec: transport, t: tf, q: "O motocicletă se numește „motorbike”.", a: true, e: "Da."}
+- {id: "e3d-7", at: final, sec: verbe, t: mcq, q: "„Take a taxi” înseamnă…", o: ["a lua un taxi", "a conduce un taxi", "a pierde un taxi", "a vinde"], a: 0, e: "Take."}
