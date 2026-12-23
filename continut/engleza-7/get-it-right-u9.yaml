@@ -1,0 +1,115 @@
+slug: get-it-right-u9
+titlu: 'Get it right: ordinea cuvintelor și question tags'
+eticheta: Limba engleză · Unitatea 9 · Lecția 17 din 18
+intrebare: Unde pui „next year” sau „straight away” ca să sune natural?
+intro: '**Get it right!** Două greșeli: **ordinea cuvintelor** (*He will look this week at my project*) și **verbul greșit în question tag** (*This is a good idea, doesn’t it?*). Vezi regulile și exersează. Atinge exemplele în italic ca să le auzi.'
+durata: cam 20 de minute
+descriere: 'Greșeli frecvente în engleză, clasa a VII-a: locul expresiilor de timp în propoziție și verbul corect în question tags, cu exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă verde și o cruce roșie"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M70 210l50 55 90-120" fill="none" stroke="#2a8a3e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 140l90 100M340 140l-90 100" fill="none" stroke="#c1121f" stroke-width="22" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Care e corect?
+  variante: a) He will look at my project this week. · b) He will look this week at my project.
+  raspuns: |
+    **a)** Expresia de timp (*this week*) stă **după** verb și obiect.
+sectiuni:
+- id: ordine
+  titlu: Unde stă expresia de timp
+  toc: Ordinea
+  md: |
+    :::cards
+    ***I hope you will come with me next year.*** ✓ Timpul stă la **sfârșit**, după verb și complement.
+    ***I can’t help you straight away.*** ✓ *straight away* după obiect.
+    ***I’ll do what you’ve suggested immediately.*** ✓ Timpul după obiect.
+    ***I will talk to him now.*** ✓ *now* la sfârșit.
+    ***I hope you will come next year with me.*** ✗ Timpul nu se pune între verb și complement.
+    ***Will you have it finished by Friday?*** ✓ Într-o întrebare, *by Friday* stă la final.
+    :::
+
+    Regula: **verb + obiect / complement + expresia de timp**. Poți pune timpul și la începutul propoziției (*Next year I will visit them*), dar nu în mijloc.
+
+    [[lab ordine9]]
+
+    [[mini]]
+- id: taguri
+  titlu: Verbul corect în tag
+  toc: Question tags
+  md: |
+    În tag repetăm **verbul auxiliar sau modal** din propoziție (*be, have, can, will*). Pentru celelalte verbe folosim **do / does / did**, la același timp, cu pronumele potrivit.
+
+    :::rezolvat Exemplu rezolvat: corectează tag-ul
+    *He played the whole game, isn’t it?* → corectează.
+    - *Played* e verb obișnuit la past simple, deci tag-ul se face cu **did**.
+    - Propoziția e pozitivă, deci tag-ul e **negativ**: *didn’t*.
+    - Pronumele se potrivește cu *He*: **he**.
+    - Corect: ***He played the whole game, didn’t he?***
+    :::
+
+    :::randul Rândul tău: completează tag-ul
+    *We have always wanted to travel, ___ we?* (scrie doar tag-ul fără „we”)
+    raspuns: haven’t
+    indiciu: În propoziție avem *have* ca auxiliar și e pozitivă.
+    rezolvare: ***haven’t***: *We have always wanted to travel, haven’t we?*
+    :::
+
+    [[mini]]
+- id: test
+  titlu: Ce reții pentru test
+  toc: La test
+  md: |
+    La test corectezi propoziții cu timpul pus greșit sau cu tag greșit. Verifică **verbul din propoziție**, apoi **pozitiv/negativ**, apoi **pronumele**.
+
+    :::test
+    Se poate cere: „Corectează: *I’ll do immediately what you’ve suggested.*” Răspuns: ***I’ll do what you’ve suggested immediately.***
+    ---
+    Atenție: *I am* cere tag-ul *aren’t I?* (*I’m right, aren’t I?*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Timpul** stă de obicei **la sfârșit**: verb + obiect + **time phrase**.'
+- Nu pune timpul **între** verb și obiect.
+- În tag repetăm **be, have, modalul**; altfel folosim **do / does / did**.
+- Pozitiv → tag **negativ**; negativ → tag **pozitiv**.
+- Tag-ul are **pronumele** subiectului.
+greseli:
+- - He will look this week at my project.
+  - He will look at my project **this week**.
+- - I’ll do immediately what you suggested.
+  - I’ll do what you suggested **immediately**.
+- - This is a good idea, doesn’t it?
+  - This is a good idea, **isn’t it**?
+- - He played the whole game, isn’t it?
+  - He played the whole game, **didn’t he**?
+glosar:
+- - time phrase
+  - expresie de timp
+- - straight away
+  - imediat
+- - by Friday
+  - până vineri
+- - immediately
+  - imediat
+- - question tag
+  - întrebare-final
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, Unitatea 9, pagina „Get it right!” (rubrica din manual). Exemplele, dialogurile și exercițiile sunt scrise de noi.
+linkuri_subsol:
+- - pronunciation-u9.html
+  - 'Lecția anterioară: Pronunciation: question tags'
+- - news-from-the-future.html
+  - 'Lecția următoare: Recapitulare: News from the future'
+intrebari:
+- {id: e9gr-m1, at: ordine, sec: ordine, t: mcq, q: 'Corect:', o: [He will look at my project this week., He will look this week at my project., This week he will at my project look., He this week will look at my project.], a: 0, e: Timpul la sfârșit.}
+- {id: e9gr-m2, at: ordine, sec: ordine, t: mcq, q: 'Timpul stă, de obicei…', o: [la sfârșit, între verb și obiect, înaintea verbului, nu se scrie], a: 0, e: La sfârșit.}
+- {id: e9gr-m3, at: ordine, sec: ordine, t: mcq, q: „I can’t help you ___.”, o: [straight away, away straight, help straight, straight help], a: 0, e: Straight away.}
+- {id: e9gr-m4, at: taguri, sec: taguri, t: mcq, q: '„She can swim, ___ she?”', o: [can’t, doesn’t, isn’t, didn’t], a: 0, e: Can → can’t.}
+- {id: e9gr-m5, at: taguri, sec: taguri, t: mcq, q: '„You didn’t finish work at six, ___ you?”', o: [did, didn’t, do, are], a: 0, e: Negativ → did.}
+- {id: e9gr-m6, at: test, sec: test, t: mcq, q: Tag-ul după „I’m right”…, o: ['aren’t I?', 'amn’t I?', 'isn’t I?', 'don’t I?'], a: 0, e: Aren’t I.}
+- {id: e9gr-1, at: final, sec: ordine, t: mcq, q: 'Corect:', o: [I will talk to him now., I will talk now to him., Now I will to him talk., I now will to him talk.], a: 0, e: Now la sfârșit.}
+- {id: e9gr-2, at: final, sec: ordine, t: tf, q: Expresia de timp poate sta între verb și complement., a: false, e: Nu.}
+- {id: e9gr-3, at: final, sec: taguri, t: mcq, q: '„This is a good idea, ___?”', o: [isn’t it, doesn’t it, don’t it, aren’t it], a: 0, e: Is → isn’t it.}
+- {id: e9gr-4, at: final, sec: taguri, t: mcq, q: '„He is working on his project, ___ he?”', o: [isn’t, doesn’t, hasn’t, didn’t], a: 0, e: Is → isn’t.}
+- {id: e9gr-5, at: final, sec: test, t: tf, q: Pentru verbe obișnuite folosim do / does / did în tag., a: true, e: Da.}
+- {id: e9gr-6, at: final, sec: taguri, t: match, q: Potrivește începutul cu tag-ul., pairs: [['It would be far,', 'wouldn’t it?'], ['He’s driving fast,', 'isn’t he?'], ['They played well,', 'didn’t they?'], ['You don’t finish at six,', 'do you?']], e: Tag-uri.}
+- {id: e9gr-7, at: final, sec: test, t: mcq, q: 'Care e corect?', o: [I’ll do what you suggested immediately., I’ll do immediately what you suggested., I immediately will do what you suggested., Immediately I will do suggest.], a: 0, e: Timp la sfârșit.}

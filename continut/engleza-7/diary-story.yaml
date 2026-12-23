@@ -1,6 +1,6 @@
 slug: diary-story
 titlu: "Writing: A story"
-eticheta: "Limba engleză · Unitatea 7 · Lecția 15 din 15"
+eticheta: "Limba engleză · Unitatea 7 · Lecția 15 din 18"
 intrebare: "Cum povestești o întâmplare dintr-o zi, ca să nu te plictisești nici tu, nici cititorul?"
 intro: "**Writing: A story**: o poveste în trei paragrafe (scena, situația dramatică, soluția), cu timpurile trecute potrivite (*past simple* și *past continuous*), cuvinte de timp și de ordine (*suddenly, at first, ten minutes later, finally, while, as soon as*) și un model scris de noi. Atinge cuvintele în italic ca să le auzi."
 durata: cam 30 de minute
@@ -99,7 +99,7 @@ surse:
 - "Manualul de limba engleză pentru clasa a VII-a, Unitatea 7. Exemplele și textele sunt scrise de noi."
 linkuri_subsol:
 - [keeping-healthy.html, "Lecția anterioară: Culture: Keeping healthy"]
-- [future-bodies-recap.html, "Lecția următoare: Recapitulare: Future bodies"]
+- [pronunciation-u7.html, "Lecția următoare: Pronunciation"]
 intrebari:
 - {id: "e7o-m1", at: structura, sec: structura, t: mcq, q: "Paragraful 1 prezintă…", o: ["scena", "soluția", "problema", "concluzia"], a: 0, e: "Scena."}
 - {id: "e7o-m2", at: structura, sec: structura, t: mcq, q: "Past continuous se folosește pentru…", o: ["fundal", "acțiuni terminate", "viitor", "ordine"], a: 0, e: "Fundal."}

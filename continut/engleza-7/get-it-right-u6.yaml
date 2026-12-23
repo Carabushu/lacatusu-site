@@ -1,0 +1,117 @@
+slug: get-it-right-u6
+titlu: 'Get it right: present perfect continuous'
+eticheta: Limba engleză · Unitatea 6 · Lecția 12 din 13
+intrebare: De ce „I live here for three years” sună greșit în engleză?
+intro: '**Get it right!** Greșeala clasică: spui *I live here for three years* sau *I am learning since 2019*, când engleza cere **present perfect continuous**: *have / has been + -ing*, cu *for* sau *since*. Vezi regula, greșelile și cum le corectezi. Atinge exemplele în italic ca să le auzi.'
+durata: cam 20 de minute
+descriere: 'Greșeli frecvente cu present perfect continuous în engleză, clasa a VII-a: for și since, have been + -ing, cu corectări și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă verde și o cruce roșie"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M70 210l50 55 90-120" fill="none" stroke="#2a8a3e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 140l90 100M340 140l-90 100" fill="none" stroke="#c1121f" stroke-width="22" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Care propoziție e corectă?
+  variante: a) I live here for three years. · b) I am living here for three years. · c) I have been living here for three years.
+  raspuns: |
+    **c)** Cu *for* + o durată care continuă până acum folosim *have been + -ing*.
+sectiuni:
+- id: regula
+  titlu: Regula și greșelile
+  toc: Regula
+  md: |
+    Când spunem **de cât timp** face cineva ceva (și încă o face), folosim **have / has been + -ing**, nu present simple sau present continuous.
+
+    :::cards
+    ***I have been living here for three years.*** ✓ *for* + **durata**.
+    ***She has been working here since 2022.*** ✓ *since* + **momentul de început**.
+    ***I live here for three years.*** ✗ Present simple nu merge cu *for* pentru o acțiune începută în trecut.
+    ***I am learning English since 2019.*** ✗ Present continuous nu merge cu *since*.
+    ***How long have you been waiting?*** ✓ Întrebarea se face cu *How long + have + ... + been + -ing*.
+    ***They have been playing for an hour.*** ✓ *Have* la plural, *has* la singular (*he, she, it*).
+    :::
+
+    **For** = cât timp (*for two hours, for ages*). **Since** = de când (*since Monday, since I was six*).
+
+    [[lab greseli]]
+
+    [[mini]]
+- id: exersare
+  titlu: Corectează propozițiile
+  toc: Exersare
+  md: |
+    Caută verbul și cuvântul *for* / *since*. Dacă acțiunea durează până acum, scrie **have / has been + -ing**.
+
+    :::rezolvat Exemplu rezolvat: corectează
+    *Since last Wednesday I go to karate lessons.* → corectează.
+    - Vezi *since last Wednesday*: acțiunea a început atunci și continuă.
+    - Deci nu *go*, ci **have been going**.
+    - Subiectul e *I*, deci *have*.
+    - Propoziția corectă: ***Since last Wednesday I have been going to karate lessons.***
+    :::
+
+    :::randul Rândul tău: completează
+    *How long ___ (you / wait) for the bus?* (scrie forma cu have/has)
+    raspuns: have you been waiting
+    indiciu: Întrebare cu *How long*: have + subiect + been + -ing.
+    rezolvare: ***have you been waiting***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: Ce reții pentru test
+  toc: La test
+  md: |
+    Testul cere să **alegi** forma corectă sau să **corectezi** o propoziție. Întâi caută cuvintele-semnal: *for*, *since*, *how long*.
+
+    :::test
+    Se poate cere: „Corectează: *I try to do that for ages, but I can’t manage it.*” Răspuns: ***I have been trying*** to do that for ages.
+    ---
+    Cu verbe de stare (*know, like, be*) se folosește de obicei present perfect simple: *I have known him for three months.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- 'Pentru **cât timp** durează o acțiune: **have / has been + -ing**.'
+- '**For** + **durata**; **since** + **momentul de început**.'
+- Nu spunem *I live here for three years*; spunem *I have been living here for three years*.
+- 'Întrebarea: **How long** + have/has + subiect + been + -ing.'
+- '*She* / *he* / *it* cer **has**.'
+greseli:
+- - I live here for three years.
+  - I **have been living** here for three years.
+- - I am learning English since 2019.
+  - I **have been learning** English since 2019.
+- - How long do you wait?
+  - How long **have you been waiting**?
+- - She have been working here.
+  - She **has** been working here.
+glosar:
+- - present perfect continuous
+  - have / has been + -ing
+- - for
+  - cât timp, durata
+- - since
+  - de când, începutul
+- - how long
+  - de cât timp
+- - ages
+  - multă vreme
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, Unitatea 6, pagina „Get it right!” (rubrica din manual). Exemplele, dialogurile și exercițiile sunt scrise de noi.
+linkuri_subsol:
+- - pronunciation-u6.html
+  - 'Lecția anterioară: Pronunciation: been'
+- - my-life-in-music.html
+  - 'Lecția următoare: Recapitulare: My life in music'
+intrebari:
+- {id: e6gr-m1, at: regula, sec: regula, t: mcq, q: „I ___ here since 2020.”, o: [have been living, live, am living, lived], a: 0, e: Since + durează până acum.}
+- {id: e6gr-m2, at: regula, sec: regula, t: mcq, q: „for” se folosește cu…, o: [o durată, un moment, un loc, un nume], a: 0, e: For two hours.}
+- {id: e6gr-m3, at: regula, sec: regula, t: mcq, q: „since” se folosește cu…, o: [momentul de început, durata, un loc, un nume], a: 0, e: Since Monday.}
+- {id: e6gr-m4, at: exersare, sec: exersare, t: mcq, q: „She ___ working here for a year.”, o: [has been, have been, is, are], a: 0, e: She → has.}
+- {id: e6gr-m5, at: exersare, sec: exersare, t: mcq, q: 'Corect:', o: ['How long have you been waiting?', 'How long do you wait?', 'How long you are waiting?', 'How long waiting you?'], a: 0, e: Have + been + -ing.}
+- {id: e6gr-m6, at: test, sec: test, t: mcq, q: 'Cu verbe de stare, ca know, se folosește…', o: [present perfect simple, present continuous, future, past continuous], a: 0, e: I have known him.}
+- {id: e6gr-1, at: final, sec: regula, t: mcq, q: „I ___ English for two years.”, o: [have been learning, learn, am learning, learns], a: 0, e: For + have been + -ing.}
+- {id: e6gr-2, at: final, sec: regula, t: tf, q: Since arată momentul de început., a: true, e: Da.}
+- {id: e6gr-3, at: final, sec: exersare, t: mcq, q: 'Corect:', o: [Since Wednesday I have been going to karate., Since Wednesday I go to karate., Since Wednesday I am going to karate., Since Wednesday I went to karate.], a: 0, e: Since → have been going.}
+- {id: e6gr-4, at: final, sec: exersare, t: mcq, q: „He ___ playing since noon.”, o: [has been, have been, are, is been], a: 0, e: He → has been.}
+- {id: e6gr-5, at: final, sec: test, t: tf, q: Propoziția „I live here for three years” e corectă., a: false, e: 'Corect: I have been living.'}
+- {id: e6gr-6, at: final, sec: regula, t: match, q: Potrivește cuvântul cu sensul., pairs: [[for, cât timp], [since, de când], [how long, 'de cât timp?'], [ages, multă vreme]], e: Cuvinte-semnal.}
+- {id: e6gr-7, at: final, sec: test, t: mcq, q: 'Unde se pune have în întrebare?', o: [înaintea subiectului, după verb, la sfârșit, nu se pune], a: 0, e: 'Have you been waiting?'}

@@ -1,0 +1,112 @@
+slug: pronunciation-u9
+titlu: 'Pronunciation: intonația question tags'
+eticheta: Limba engleză · Unitatea 9 · Lecția 16 din 18
+intrebare: Cum spui „don’t you?” când chiar întrebi și cum când ceri doar acordul?
+intro: '**Pronunție**: aceleași **question tags** se pot rosti în două feluri. Dacă vocea **urcă** la sfârșit, **chiar întrebi** (nu știi răspunsul). Dacă vocea **coboară**, **ceri confirmare** pentru ceva ce știi sau crezi. Atinge exemplele în italic ca să le auzi.'
+durata: cam 20 de minute
+descriere: 'Intonația question tags în engleză, clasa a VII-a: vocea care urcă pentru întrebare reală și coboară pentru confirmare, cu exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire cu unde de sunet"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="90" width="230" height="140" rx="26" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 230l-12 56 58-42" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><path d="M100 160q20-40 40 0t40 0t40 0" fill="none" stroke="#b4530a" stroke-width="10" stroke-linecap="round"/><path d="M310 130q30 30 0 60M335 110q48 50 0 100" fill="none" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: „You’re coming, aren’t you?” Vorbitorul nu știe dacă vii. Cum îi merge vocea la „aren’t you”?
+  variante: a) coboară · b) urcă
+  raspuns: |
+    **b)** Când întrebi cu adevărat, vocea **urcă** (↗). Când ceri doar acordul, coboară (↘).
+sectiuni:
+- id: urcare
+  titlu: Vocea urcă sau coboară
+  toc: Intonația
+  md: |
+    :::cards
+    ***You do want to come, don’t you?↗*** Vocea **urcă**: nu știi răspunsul, **întrebi**.
+    ***Lovely weather, isn’t it?↘*** Vocea **coboară**: crezi deja asta, **ceri acordul**.
+    ***You’re not afraid, are you?↗*** Urcă: nu ești sigur.
+    ***It’s Friday today, isn’t it?↘*** Coboară: ești aproape sigur.
+    ***Jane’s got big dogs, hasn’t she?↗*** Urcă: chiar întrebi.
+    ***That was a great film, wasn’t it?↘*** Coboară: ceri părerea ta.
+    :::
+
+    Regula: **sigur / acord → ↘**; **nesigur / întrebare adevărată → ↗**. Tag-ul e același, doar vocea se schimbă.
+
+    [[lab intonatie9]]
+
+    [[mini]]
+- id: exersare
+  titlu: Exersează cu vocea
+  toc: Exersare
+  md: |
+    Spune fiecare propoziție de două ori: o dată cu vocea în sus, o dată în jos, și ascultă cum se schimbă sensul. Atinge italicul ca să auzi modelul.
+
+    :::rezolvat Exemplu rezolvat: ce face vocea?
+    *Max isn’t sure. He asks: Jane’s got big dogs, hasn’t she?* Vocea lui Max la *hasn’t she* urcă sau coboară?
+    - Max **nu știe** dacă Jane are câini mari.
+    - Când nu știi, **întrebi cu adevărat**.
+    - Vocea **urcă** (↗).
+    :::
+
+    :::randul Rândul tău: urcă sau coboară?
+    *Lola looks at the sunny sky: It’s a beautiful day, isn’t it?* Ea știe deja că ziua e frumoasă. Vocea la *isn’t it* urcă sau coboară?
+    raspuns: coboară
+    indiciu: Ea crede deja asta și vrea doar acordul.
+    rezolvare: **coboară** (↘): ea ceri acordul, nu informație.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: Ce reții pentru test
+  toc: La test
+  md: |
+    Pe hârtie intonația se arată cu **săgeți** (↗ ↘) peste tag. La ascultare aleg: „vorbitorul știe / nu știe răspunsul”.
+
+    :::test
+    Se poate cere: „Alege: *Sam knows / doesn’t know the answer. His voice goes up / down.*” Pentru *You do want to come, don’t you?* de la Sam, care întreabă cu adevărat: **doesn’t know**, **up**.
+    ---
+    În conversație reală, mulți vorbitori coboară vocea și când sunt doar puțin nesiguri. La test însă te ții de regula de mai sus.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Aceeași **question tag** poate avea două **intonații**.
+- '**Vocea urcă** (↗) când **nu știi** răspunsul: întrebare reală.'
+- '**Vocea coboară** (↘) când ești **sigur** și ceri acordul.'
+- Pe hârtie notezi intonația cu **săgeți**.
+- Tag-ul nu se schimbă; se schimbă **doar vocea**.
+greseli:
+- - voce care coboară când nu știi răspunsul
+  - voce care **urcă** (↗) când întrebi cu adevărat
+- - voce care urcă când ceri doar acordul
+  - voce care **coboară** (↘) pentru confirmare
+- - credem că tag-ul se schimbă cu intonația
+  - tag-ul rămâne **același**; se schimbă doar intonația
+glosar:
+- - rising intonation
+  - vocea urcă ↗
+- - falling intonation
+  - vocea coboară ↘
+- - question tag
+  - întrebare-final
+- - confirm
+  - a confirma
+- - voice
+  - voce
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, Unitatea 9, pagina „Pronunciation” (rubrica din manual). Exemplele, dialogurile și exercițiile sunt scrise de noi. Transcrierile fonetice (IPA) după dicționarele Cambridge și Oxford Learner’s.
+linkuri_subsol:
+- - forum-post.html
+  - 'Lecția anterioară: Writing: A forum post'
+- - get-it-right-u9.html
+  - 'Lecția următoare: Get it right: ordinea cuvintelor, tags'
+intrebari:
+- {id: e9pr-m1, at: urcare, sec: urcare, t: mcq, q: Nu știi răspunsul. Vocea…, o: [urcă, coboară, rămâne la fel, dispare], a: 0, e: Întrebare reală.}
+- {id: e9pr-m2, at: urcare, sec: urcare, t: mcq, q: Ceri doar acordul. Vocea…, o: [coboară, urcă, tace, crește mult], a: 0, e: Confirmare.}
+- {id: e9pr-m3, at: urcare, sec: urcare, t: mcq, q: Săgeata ↗ înseamnă…, o: [voce care urcă, voce care coboară, pauză, accent], a: 0, e: Urcă.}
+- {id: e9pr-m4, at: exersare, sec: exersare, t: mcq, q: '„Lovely weather, isn’t it?” Vocea…', o: [coboară, urcă, e la fel, se oprește], a: 0, e: Sigur → coboară.}
+- {id: e9pr-m5, at: exersare, sec: exersare, t: mcq, q: 'Tag-ul se schimbă cu intonația?', o: [nu, 'da, mereu', doar la plural, doar la trecut], a: 0, e: Doar vocea.}
+- {id: e9pr-m6, at: test, sec: test, t: mcq, q: „Sam doesn’t know the answer.” Vocea lui…, o: [urcă, coboară, e la fel, dispare], a: 0, e: Nu știe → urcă.}
+- {id: e9pr-1, at: final, sec: urcare, t: mcq, q: 'Când chiar întrebi, vocea…', o: [urcă, coboară, e plată, tace], a: 0, e: Urcă.}
+- {id: e9pr-2, at: final, sec: urcare, t: tf, q: Vocea care coboară arată că ceri confirmare., a: true, e: Da.}
+- {id: e9pr-3, at: final, sec: exersare, t: mcq, q: '„You’re not afraid, are you?” (nesigur) Vocea…', o: [urcă, coboară, nu se aude, e la fel], a: 0, e: Nesigur → ↗.}
+- {id: e9pr-4, at: final, sec: exersare, t: mcq, q: '„It’s a lovely day, isn’t it?” (sigur) Vocea…', o: [coboară, urcă, e plată, tace], a: 0, e: Sigur → ↘.}
+- {id: e9pr-5, at: final, sec: test, t: tf, q: Intonația schimbă forma tag-ului., a: false, e: Tag-ul rămâne la fel.}
+- {id: e9pr-6, at: final, sec: urcare, t: match, q: Potrivește situația cu intonația., pairs: [[nu știi răspunsul, ↗ urcă], [ești sigur, ↘ coboară], [ceri acordul, ↘ coboară (confirmare)], [întrebi cu adevărat, ↗ urcă (întrebare)]], e: Regula.}
+- {id: e9pr-7, at: final, sec: test, t: mcq, q: 'Cum arăți intonația pe hârtie?', o: [cu săgeți, cu litere mari, cu ghilimele, cu paranteze], a: 0, e: Săgeți.}

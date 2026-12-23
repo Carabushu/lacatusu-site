@@ -1,0 +1,112 @@
+slug: pronunciation-u10
+titlu: 'Pronunciation: intonația când încurajezi pe cineva'
+eticheta: Limba engleză · Unitatea 10 · Lecția 14 din 16
+intrebare: De ce „Don’t worry!” poate suna plictisit sau cald, deși are aceleași cuvinte?
+intro: '**Pronunție**: când vrei să **încurajezi** pe cineva, **cum** spui contează la fel de mult ca **ce** spui. Vocea trebuie să aibă **urcușuri și coborâșuri** clare, iar cuvântul-cheie se **accentuează**. O voce plată sună plictisit, chiar dacă propoziția e prietenoasă. Atinge exemplele în italic ca să le auzi.'
+durata: cam 20 de minute
+descriere: 'Intonația pentru încurajare în engleză, clasa a VII-a: voce caldă, cuvinte accentuate, urcușuri și coborâșuri, cu exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire cu unde de sunet"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="90" width="230" height="140" rx="26" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 230l-12 56 58-42" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><path d="M100 160q20-40 40 0t40 0t40 0" fill="none" stroke="#b4530a" stroke-width="10" stroke-linecap="round"/><path d="M310 130q30 30 0 60M335 110q48 50 0 100" fill="none" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Care voce încurajează mai bine?
+  variante: a) o voce plată, fără variații · b) o voce cu urcușuri și coborâșuri, caldă
+  raspuns: |
+    **b)** Vocea **expresivă** arată interes. Vocea plată sună ca și cum nu-ți pasă.
+sectiuni:
+- id: ton
+  titlu: Vocea caldă
+  toc: Vocea
+  md: |
+    :::cards
+    ***Don’t let it get you down.*** Accentuează **down**: cobori vocea la final, ca o consolare.
+    ***Look on the bright side!*** Accentuează **bright**: voce vioaie.
+    ***I know you can do it!*** Accentuează **know** și **can**: arată încredere.
+    ***Plenty of people fail the first time.*** Accentuează **plenty** și **first**.
+    ***You just need a bit more practice.*** Accentuează **bit more practice**, ton liniștit.
+    ***It’ll be all right!*** Accentuează **all right**, voce caldă.
+    :::
+
+    Trei reguli: **vorbește mai încet**, **accentuează cuvintele-cheie**, **lasă vocea să urce și să coboare**. Zâmbește: se aude în voce.
+
+    [[lab ton10]]
+
+    [[mini]]
+- id: exersare
+  titlu: Exersează
+  toc: Exersare
+  md: |
+    Alege o propoziție de mai sus și spune-o în trei feluri: **plat**, **prea tare**, **cald**. Ultima e cea potrivită pentru încurajare.
+
+    :::rezolvat Exemplu rezolvat: ce cuvânt accentuezi?
+    *I know you can do it!* Ce cuvânt accentuezi cel mai mult ca să arăți încredere?
+    - Vrei să spui că **tu** ești sigur că el poate.
+    - Cuvintele care arată încrederea sunt *know* și *can*.
+    - Accentuezi ***can***: *I know you CAN do it!*
+    :::
+
+    :::randul Rândul tău: ce cuvânt?
+    *Don’t worry, it’ll be all right!* Care cuvânt accentuezi mai mult ca să liniștești pe cineva: *worry* sau *right*?
+    raspuns: right
+    indiciu: Vrei să spui că totul va fi bine.
+    rezolvare: ***right***: *it’ll be all RIGHT!* (accentul cade pe ideea de „bine”).
+    :::
+
+    [[mini]]
+- id: test
+  titlu: Ce reții pentru test
+  toc: La test
+  md: |
+    La ascultare sau la citit cu voce tare, cineva poate cere „Spune propozițiile cu intonație de încurajare”. Nu există o singură variantă „corectă”, dar trebuie să se audă **expresivitate** și **accent pe cuvinte-cheie**.
+
+    :::test
+    Se poate cere: „Desenează săgeți deasupra frazelor din dialog ca să arăți cum urcă și coboară vocea lui Becky.” Răspuns: săgeți **în sus** pe cuvinte-cheie, **în jos** la final de propoziție.
+    ---
+    Culturile diferă: unii vorbitori sunt mai expresivi decât alții. Important e ca încurajarea să sune sinceră.
+    :::
+
+    [[mini]]
+pe_scurt:
+- La **încurajare** vocea trebuie să fie **caldă** și **expresivă**.
+- '**Accentuezi** cuvintele-cheie: *can, bright, all right*.'
+- Vocea **urcă și coboară**; **plat** sună plictisit.
+- '**Vorbești mai încet** și **zâmbești**.'
+- Pe hârtie arăți vocea cu **săgeți**.
+greseli:
+- - voce plată la „Don’t worry!”
+  - voce **caldă**, cu accent pe cuvântul-cheie
+- - accent pe orice cuvânt
+  - accent doar pe **cuvintele-cheie**
+- - vorbit foarte repede
+  - '**mai încet**, ca să sune sincer'
+glosar:
+- - intonation
+  - intonație
+- - stress
+  - accent
+- - cheer up
+  - încurajează
+- - bright side
+  - partea bună
+- - encourage
+  - a încuraja
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, Unitatea 10, pagina „Pronunciation” (rubrica din manual). Exemplele, dialogurile și exercițiile sunt scrise de noi. Transcrierile fonetice (IPA) după dicționarele Cambridge și Oxford Learner’s.
+linkuri_subsol:
+- - short-story.html
+  - 'Lecția anterioară: Writing: A short story'
+- - get-it-right-u10.html
+  - 'Lecția următoare: Get it right: future continuous'
+intrebari:
+- {id: e10pr-m1, at: ton, sec: ton, t: mcq, q: Voce care încurajează…, o: [caldă și expresivă, plată, foarte tare, șoptită], a: 0, e: Caldă.}
+- {id: e10pr-m2, at: ton, sec: ton, t: mcq, q: Accentuezi…, o: [cuvintele-cheie, toate cuvintele, niciunul, doar prepozițiile], a: 0, e: Cuvintele-cheie.}
+- {id: e10pr-m3, at: ton, sec: ton, t: mcq, q: O voce plată sună…, o: [plictisit, entuziasmat, politicos, furios], a: 0, e: Plictisit.}
+- {id: e10pr-m4, at: exersare, sec: exersare, t: mcq, q: În „I know you CAN do it” accentuezi…, o: [can, it, you, do], a: 0, e: Arată încredere.}
+- {id: e10pr-m5, at: exersare, sec: exersare, t: mcq, q: Încurajarea se spune de obicei…, o: [mai încet și cald, foarte repede, ca un strigăt, fără pauze], a: 0, e: Cald.}
+- {id: e10pr-m6, at: test, sec: test, t: mcq, q: Pe hârtie arăți vocea cu…, o: [săgeți, ghilimele, cifre, litere mari], a: 0, e: Săgeți.}
+- {id: e10pr-1, at: final, sec: ton, t: mcq, q: 'Care voce încurajează bine?', o: ['caldă, cu accent pe cuvântul-cheie', plată, foarte repede, fără accent], a: 0, e: Caldă.}
+- {id: e10pr-2, at: final, sec: ton, t: tf, q: Vocea plată arată interes., a: false, e: Sună plictisit.}
+- {id: e10pr-3, at: final, sec: exersare, t: mcq, q: „Don’t let it get you DOWN.” Accentul cade pe…, o: [down, don’t, let, get], a: 0, e: Down.}
+- {id: e10pr-4, at: final, sec: exersare, t: mcq, q: „It’ll be all RIGHT!” arată…, o: [liniște, supărare, plictiseală, furie], a: 0, e: Liniștire.}
+- {id: e10pr-5, at: final, sec: test, t: tf, q: Pe hârtie intonația se arată cu săgeți., a: true, e: Da.}
+- {id: e10pr-6, at: final, sec: ton, t: match, q: Potrivește expresia cu ideea., pairs: [[Don’t worry!, liniștire], [Well done!, felicitare], [Good luck!, urare], [Look on the bright side!, privește partea bună]], e: Expresii.}
+- {id: e10pr-7, at: final, sec: test, t: mcq, q: 'Ce poate cere testul la ascultare?', o: [să arăți săgeți pe frază, să traduci cuvânt cu cuvânt, să cânți, să tragi o concluzie despre vreme], a: 0, e: Săgeți.}

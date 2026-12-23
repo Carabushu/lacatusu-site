@@ -1,6 +1,6 @@
 slug: short-story
 titlu: "Writing: A short story"
-eticheta: "Limba engleză · Unitatea 10 · Lecția 13 din 13"
+eticheta: "Limba engleză · Unitatea 10 · Lecția 13 din 16"
 intrebare: "Cum scrii o poveste de 120 de cuvinte care se termină cu „Every cloud has a silver lining”?"
 intro: "**Writing**: *A short story*. Scrii o poveste de aproximativ 120 de cuvinte care se termină cu *Every cloud has a silver lining*. Ai nevoie de: un incident nefericit, o soluție neașteptată și cum a schimbat el viața personajului. Vezi un model scris de noi și un plan de scriere. Atinge cuvintele în italic ca să le auzi."
 durata: cam 30 de minute
@@ -96,7 +96,7 @@ surse:
 - "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
 linkuri_subsol:
 - [a-set-of-rules.html, "Lecția anterioară: Writing: A set of rules"]
-- [always-look-on-the-bright-side.html, "Lecția următoare: Recapitulare: Always look on the bright side"]
+- [pronunciation-u10.html, "Lecția următoare: Pronunciation"]
 intrebari:
 - {id: "e10m-m1", at: model, sec: model, t: mcq, q: "Ce s-a întâmplat cu umbrela Ioanei?", o: ["s-a rupt", "a fost vândută", "a dispărut", "era roșie"], a: 0, e: "Broke."}
 - {id: "e10m-m2", at: model, sec: model, t: mcq, q: "Cine a ajutat-o?", o: ["o fată din altă stradă", "profesorul", "mama", "nimeni"], a: 0, e: "Girl."}

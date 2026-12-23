@@ -1,6 +1,6 @@
 slug: river-article
 titlu: "Writing: An article for the school magazine"
-eticheta: "Limba engleză · Unitatea 8 · Lecția 12 din 12"
+eticheta: "Limba engleză · Unitatea 8 · Lecția 12 din 15"
 intrebare: "Cum scrii un articol pentru revista școlii despre un râu poluat?"
 intro: "**Writing: An article for the school magazine**: structura (titlu, introducere, descrierea problemei, consecințe, sugestii, speranță), expresii pentru consecințe (*unless, might, if…*) și sugestii (*should, we need*). Model scris de noi și plan de scris. Atinge cuvintele în italic ca să le auzi."
 durata: cam 30 de minute
@@ -92,7 +92,7 @@ surse:
 - "Manualul de limba engleză pentru clasa a VII-a, Unitatea 8. Exemplele și textele sunt scrise de noi."
 linkuri_subsol:
 - [before-its-too-late.html, "Lecția anterioară: Culture: Stop! Before it's too late"]
-- [making-a-difference.html, "Lecția următoare: Recapitulare: Making a difference"]
+- [pronunciation-u8.html, "Lecția următoare: Pronunciation"]
 intrebari:
 - {id: "e8l-m1", at: model, sec: model, t: mcq, q: "Articolul prezintă…", o: ["un râu poluat", "un oraș", "un meci", "o petrecere"], a: 0, e: "River."}
 - {id: "e8l-m2", at: model, sec: model, t: mcq, q: "„Stricter laws” înseamnă…", o: ["legi mai stricte", "legi vechi", "legi noi", "fără legi"], a: 0, e: "Stricter."}

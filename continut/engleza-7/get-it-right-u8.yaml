@@ -1,0 +1,114 @@
+slug: get-it-right-u8
+titlu: 'Get it right: will, should și viitorul'
+eticheta: Limba engleză · Unitatea 8 · Lecția 14 din 15
+intrebare: Când spui „you will” și când „you should” ca să dai un sfat?
+intro: '**Get it right!** Trei greșeli în jurul viitorului: **present simple** în loc de *will* pentru o predicție, **will** după *when / if / as soon as*, și **will** în loc de **should** când dai un sfat. Vezi regulile și exersează. Atinge exemplele în italic ca să le auzi.'
+durata: cam 20 de minute
+descriere: 'Greșeli frecvente cu viitorul în engleză, clasa a VII-a: will pentru predicții, when/if + present simple, will sau should pentru sfaturi.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o bifă verde și o cruce roșie"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M70 210l50 55 90-120" fill="none" stroke="#2a8a3e" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/><path d="M250 140l90 100M340 140l-90 100" fill="none" stroke="#c1121f" stroke-width="22" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: Ce e corect?
+  variante: a) When I will get home, I’ll text you. · b) When I get home, I’ll text you.
+  raspuns: |
+    **b)** După *when, if, as soon as* folosim **present simple**, nu *will*. *Will* rămâne în partea principală.
+sectiuni:
+- id: will
+  titlu: Will, nu present simple
+  toc: Will
+  md: |
+    :::cards
+    ***I think you will love it.*** **Predicție**: *will* + verb de bază.
+    ***We will meet at 9 p.m. tomorrow.*** **Promisiune / plan**: *will*, nu *We meet*.
+    ***Who will win the next match?*** Întrebare despre viitor: *will*.
+    ***When I get home, I’ll send you a text.*** După **when**: present simple.
+    ***If it rains, we’ll stay inside.*** După **if**: present simple.
+    ***I’ll call you as soon as I arrive.*** După **as soon as**: present simple.
+    :::
+
+    Present simple pentru viitor se folosește și la orare (*The train leaves at 7*), dar nu pentru predicții.
+
+    [[lab viitor8]]
+
+    [[mini]]
+- id: should
+  titlu: Will sau should?
+  toc: Should
+  md: |
+    Pentru **sfat** folosim **should** (*ar trebui*), nu *will*. *Will* spune ce se va întâmpla, *should* spune ce e bine să faci.
+
+    :::rezolvat Exemplu rezolvat: will sau should?
+    *In my opinion, you ___ (will / should) not move schools.*
+    - E un **sfat** (*in my opinion*).
+    - Pentru sfat folosim *should*.
+    - Negativ: ***should not*** (*shouldn’t*).
+    :::
+
+    :::randul Rândul tău: alege
+    *If you like the seaside, you ___ (will / should) go to the south coast.* Ce cuvânt alegi?
+    raspuns: should
+    indiciu: Aici dai un sfat, nu o predicție.
+    rezolvare: ***should***: sfat pentru cine iubește marea.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: Ce reții pentru test
+  toc: La test
+  md: |
+    La test corectezi propoziții precum *When I will get home, I’ll send you a text.*
+
+    :::test
+    Se poate cere: „Corectează: *So I see you on the 15th.*” Răspuns: ***So I’ll see you*** on the 15th. Sau: „Alege *will / should*.”
+    ---
+    *Will* și *should* au sensuri diferite: *We will win* (o predicție), *We should win* (probabil vom câștiga / ar fi bine).
+    :::
+
+    [[mini]]
+pe_scurt:
+- 'Predicții și promisiuni: **will** + verb de bază.'
+- 'După **when, if, as soon as**: **present simple**.'
+- '**Should** = sfat; **will** = ce se va întâmpla.'
+- Present simple pentru viitor doar la **orare**.
+- 'Întrebarea: **Will** + subiect + verb.'
+greseli:
+- - We normally will go there every Wednesday.
+  - 'We **will** normally go there every Wednesday (sau: We normally go).'
+- - When I will get home, I’ll send you a text.
+  - When I **get** home, I’ll send you a text.
+- - In my opinion, you will not move schools.
+  - In my opinion, you **should not** move schools.
+- - Who wins the next football match?
+  - Who **will win** the next football match?
+glosar:
+- - will
+  - 'viitor: predicții și promisiuni'
+- - should
+  - 'sfat: ar trebui'
+- - shouldn’t
+  - nu ar trebui
+- - as soon as
+  - de îndată ce
+- - opinion
+  - părere
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, Unitatea 8, pagina „Get it right!” (rubrica din manual). Exemplele, dialogurile și exercițiile sunt scrise de noi.
+linkuri_subsol:
+- - pronunciation-u8.html
+  - 'Lecția anterioară: Pronunciation: /f/, /v/, /b/'
+- - making-a-difference.html
+  - 'Lecția următoare: Recapitulare: Making a difference'
+intrebari:
+- {id: e8gr-m1, at: will, sec: will, t: mcq, q: '„When I ___ home, I’ll call you.”', o: [get, will get, am getting, got], a: 0, e: 'După when: present simple.'}
+- {id: e8gr-m2, at: will, sec: will, t: mcq, q: '„If it rains, we ___ stay in.”', o: [’ll, are, was, did], a: 0, e: 'Partea principală: will.'}
+- {id: e8gr-m3, at: will, sec: will, t: mcq, q: '„Who ___ the next match?”', o: [will win, wins, won, winning], a: 0, e: 'Predicție: will.'}
+- {id: e8gr-m4, at: should, sec: should, t: mcq, q: Pentru sfat folosim…, o: [should, will, were, did], a: 0, e: Should.}
+- {id: e8gr-m5, at: should, sec: should, t: mcq, q: „You ___ drink fizzy drinks every day.” (sfat negativ), o: [shouldn’t, won’t, don’t, aren’t], a: 0, e: Shouldn’t.}
+- {id: e8gr-m6, at: test, sec: test, t: mcq, q: 'Corect:', o: ['As soon as I arrive, I’ll call.', 'As soon as I will arrive, I call.', 'As soon as I arrive, I call.', 'As soon as I arriving, I’ll call.'], a: 0, e: Arrive + will call.}
+- {id: e8gr-1, at: final, sec: will, t: mcq, q: 'Corect:', o: ['When I get home, I’ll text you.', 'When I will get home, I text you.', 'When I get home, I text you will.', 'When will I get home, I’ll text.'], a: 0, e: Present simple după when.}
+- {id: e8gr-2, at: final, sec: will, t: tf, q: După if folosim de obicei will., a: false, e: Present simple după if.}
+- {id: e8gr-3, at: final, sec: should, t: mcq, q: '„In my opinion, you ___ move schools.” (sfat negativ)', o: [should not, will not, are not, do not], a: 0, e: Should not.}
+- {id: e8gr-4, at: final, sec: should, t: mcq, q: 'Care e un sfat?', o: [You should sleep more., You will sleep., You slept., You sleep.], a: 0, e: Should.}
+- {id: e8gr-5, at: final, sec: test, t: tf, q: Present simple poate arăta viitorul la orare., a: true, e: The train leaves at 7.}
+- {id: e8gr-6, at: final, sec: will, t: match, q: Potrivește., pairs: [[will, predicție], [should, sfat], [when / if, după ele present simple], [shouldn’t, sfat negativ]], e: Roluri.}
+- {id: e8gr-7, at: final, sec: test, t: mcq, q: „So I see you on the 15th.” se corectează în…, o: [So I’ll see you on the 15th., So I am see you., So I seeing you., So I saw you.], a: 0, e: 'Promisiune: will.'}

@@ -77,7 +77,7 @@ surse:
 - "Manualul de limba engleză pentru clasa a VII-a, Unitatea 10. Exemplele și textele sunt scrise de noi."
 - "Manualul de limba engleză pentru clasa a VII-a, „Test yourself, Units 9 & 10”."
 linkuri_subsol:
-- [short-story.html, "Lecția anterioară: Writing: A short story"]
+- [get-it-right-u10.html, "Lecția anterioară: Get it right"]
 - [teste-u10.html, "Teste recapitulative cu notă, unitatea 10"]
 intrebari:
 - {id: "e10z-m1", at: tabel, sec: tabel, t: mcq, q: "„This time tomorrow I ___ on a train.”", o: ["will be sitting", "will sit", "sat", "sit"], a: 0, e: "Continuu."}

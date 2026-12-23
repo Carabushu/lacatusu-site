@@ -1,0 +1,116 @@
+slug: pronunciation-u7
+titlu: 'Pronunciation: sunetul /h/'
+eticheta: Limba engleză · Unitatea 7 · Lecția 16 din 18
+intrebare: De ce „hour” nu începe cu un h pronunțat, dar „house” da?
+intro: '**Pronunție**: sunetul **/h/** de la începutul cuvintelor *hot, help, happy, head*. E o simplă **suflare** de aer, fără ca limba să atingă ceva. Afli și câteva cuvinte în care **h nu se pronunță** (*hour, honest*). Atinge cuvintele în italic ca să le auzi.'
+durata: cam 20 de minute
+descriere: 'Pronunția sunetului /h/ în engleză, clasa a VII-a: suflarea de aer, cuvinte cu h pronunțat și cuvinte cu h mut, cu exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire cu unde de sunet"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><rect x="60" y="90" width="230" height="140" rx="26" fill="#fff" stroke="#b4530a" stroke-width="10"/><path d="M110 230l-12 56 58-42" fill="#fff" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/><path d="M100 160q20-40 40 0t40 0t40 0" fill="none" stroke="#b4530a" stroke-width="10" stroke-linecap="round"/><path d="M310 130q30 30 0 60M335 110q48 50 0 100" fill="none" stroke="#f0a05a" stroke-width="10" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: În care cuvânt NU se aude h?
+  variante: a) house · b) hour · c) hot
+  raspuns: |
+    **b)** În *hour* h e mut: se aude „aur”. În *house* și *hot* se aude clar.
+sectiuni:
+- id: sunetul
+  titlu: Cum faci sunetul /h/
+  toc: Sunetul
+  md: |
+    Pune mâna în fața gurii și spune *ha*: simți o **suflare caldă**. Asta e /h/. Gâtul nu vibrează, limba și buzele nu se opresc nicăieri; doar aerul iese.
+
+    :::cards
+    ***hot*** /hɒt/ h pronunțat: suflă ușor, apoi vocala.
+    ***help*** /help/ la fel, h pronunțat.
+    ***happy*** /ˈhæpi/ h pronunțat.
+    ***head*** /hed/ h pronunțat (capul).
+    ***hour*** h **mut**: se aude „aur”.
+    ***honest*** h **mut**: se aude „onist”.
+    :::
+
+    Dacă omiți /h/, schimbi cuvântul: *at* ≠ *hat*, *and* ≠ *hand*.
+
+    [[lab sunetul-h]]
+
+    [[mini]]
+- id: exersare
+  titlu: Exersează
+  toc: Exersare
+  md: |
+    Spune cu voce tare: *Harry has a hot head.* Dacă simți aerul la fiecare h, e bine. Apoi caută în fiecare cuvânt dacă h se aude sau nu.
+
+    :::rezolvat Exemplu rezolvat: unde se aude h?
+    În *house, hour, hotel, honest*, în câte cuvinte se pronunță h?
+    - *House* /haʊs/: h se aude.
+    - *Hour* /ˈaʊə/: h mut.
+    - *Hotel* /həʊˈtel/: h se aude.
+    - *Honest* /ˈɒnɪst/: h mut.
+    - Răspuns: **2** cuvinte (*house* și *hotel*).
+    :::
+
+    :::randul Rândul tău: câte cuvinte?
+    Dintre *hand, hour, happy, honour*, în câte cuvinte se pronunță h?
+    raspuns: 2
+    indiciu: *Hour* și *honour* au h mut.
+    rezolvare: **2**: *hand* și *happy*.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: Ce reții pentru test
+  toc: La test
+  md: |
+    La test poți primi o listă de cuvinte și să le spui cu voce tare sau să alegi cuvântul fără h pronunțat.
+
+    :::test
+    Se poate cere: „Spune cuvintele cu sunetul /h/” (de exemplu *hot, hear, home*) sau „Care cuvânt are h mut?” (*hour, honest, honour*).
+    ---
+    Pe lângă *hour* și *honest*, h e mut și în *heir* (moștenitor) și în *honour*. Sunt puține: majoritatea cuvintelor cu h îl pronunță.
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**/h/** e o **suflare** de aer, fără vibrația gâtului.'
+- 'La începutul majorității cuvintelor **h se pronunță**: *hot, help, happy*.'
+- În **hour**, **honest**, **honour**, **heir**, h e **mut**.
+- 'Dacă omiți /h/, schimbi cuvântul: *hat* → *at*.'
+- 'Exersează cu mâna în fața gurii: trebuie să simți aerul.'
+greseli:
+- - „ot” pentru hot
+  - '**hot** /hɒt/ cu suflare'
+- - „hour” cu h pronunțat
+  - '**hour** se aude ca „aur”'
+- - „at” în loc de hat
+  - '**hat** /hæt/ ≠ **at** /æt/'
+glosar:
+- - /h/
+  - 'sunet: suflare de aer'
+- - hour
+  - oră (h mut)
+- - honest
+  - sincer (h mut)
+- - silent letter
+  - literă care nu se pronunță
+- - hat
+  - pălărie
+surse:
+- Manualul de limba engleză pentru clasa a VII-a, Unitatea 7, pagina „Pronunciation” (rubrica din manual). Exemplele, dialogurile și exercițiile sunt scrise de noi. Transcrierile fonetice (IPA) după dicționarele Cambridge și Oxford Learner’s.
+linkuri_subsol:
+- - diary-story.html
+  - 'Lecția anterioară: Writing: A story'
+- - get-it-right-u7.html
+  - 'Lecția următoare: Get it right: will și present continuous'
+intrebari:
+- {id: e7pr-m1, at: sunetul, sec: sunetul, t: mcq, q: 'În care cuvânt se aude h?', o: [hot, hour, honest, heir], a: 0, e: Hot.}
+- {id: e7pr-m2, at: sunetul, sec: sunetul, t: mcq, q: Pentru /h/ simți…, o: [o suflare, o vibrație în gât, limba la dinți, buzele lipite], a: 0, e: Doar aer.}
+- {id: e7pr-m3, at: sunetul, sec: sunetul, t: mcq, q: „hat” fără h devine…, o: [at, art, hot, had], a: 0, e: Hat → at.}
+- {id: e7pr-m4, at: exersare, sec: exersare, t: mcq, q: 'Care cuvânt are h mut?', o: [honest, house, help, head], a: 0, e: Honest.}
+- {id: e7pr-m5, at: exersare, sec: exersare, t: mcq, q: În „happy” h…, o: [se pronunță, e mut, se aude „k”, dispare], a: 0, e: Se pronunță.}
+- {id: e7pr-m6, at: test, sec: test, t: mcq, q: Cuvintele cu h mut sunt…, o: [puține, majoritatea, toate, niciunul], a: 0, e: 'Puține: hour, honest, honour, heir.'}
+- {id: e7pr-1, at: final, sec: sunetul, t: mcq, q: 'Ce simți când spui /h/?', o: [o suflare caldă, o vibrație, o lovitură a limbii, nimic], a: 0, e: Suflare.}
+- {id: e7pr-2, at: final, sec: sunetul, t: tf, q: „Hour” are h pronunțat., a: false, e: H mut.}
+- {id: e7pr-3, at: final, sec: exersare, t: mcq, q: 'Care cuvânt se aude cu h?', o: [hand, hour, honest, honour], a: 0, e: Hand.}
+- {id: e7pr-4, at: final, sec: exersare, t: mcq, q: 'Dintre hotel, hour, house, hat, câte au h mut?', o: ['1', '2', '3', '0'], a: 0, e: Doar hour.}
+- {id: e7pr-5, at: final, sec: test, t: tf, q: Majoritatea cuvintelor cu h îl pronunță., a: true, e: Da.}
+- {id: e7pr-6, at: final, sec: sunetul, t: match, q: Potrivește cuvântul cu felul lui h., pairs: [[hot, 'se aude: /hɒt/'], [hour, 'mut: „aur”'], [honest, 'mut: „onist”'], [hand, 'se aude: /hænd/ (fără h: „and”)']], e: Hour și honest au h mut.}
+- {id: e7pr-7, at: final, sec: test, t: mcq, q: 'Ce se întâmplă dacă omiți h din hat?', o: [se schimbă cuvântul, nimic, devine mai lung, devine plural], a: 0, e: Hat → at.}
