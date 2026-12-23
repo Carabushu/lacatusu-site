@@ -1,0 +1,92 @@
+slug: pronunciation-u3
+titlu: "Pronunciation: accentul în propoziție (sentence stress)"
+eticheta: "Limba engleză · Unitatea 3 · Pronunție"
+intrebare: "De ce engleza are un „ritm” al ei?"
+intro: "**Pronunciation**: în propoziție se accentuează **cuvintele importante** (substantive, verbe principale, adjective), iar cuvintele mici (*a, the, and, to*) se pronunță slab și repede. Așa apare ritmul englezesc. Atinge propozițiile ca să le auzi."
+durata: cam 20 de minute
+descriere: "Accentul în propoziție în engleză, clasa a VII-a: sentence stress, cuvinte de conținut și cuvinte de legătură, ritmul vorbirii și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un balon de vorbire"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M90 130h220a30 30 0 0 1 30 30v80a30 30 0 0 1-30 30H220l-50 50v-50H90a30 30 0 0 1-30-30v-80a30 30 0 0 1 30-30z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M110 200h30M160 180v40M200 165v70M240 180v40M280 200h20" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "În „Tom bought a blue bike.” care cuvânt NU se accentuează?"
+  variante: "a) bought · b) a · c) bike"
+  raspuns: |
+    **b)** Articolul *a* e un cuvânt mic și rămâne slab.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***Car, plane, bike, train.*** = fiecare cuvânt e accentuat.
+    ***A car, a plane, a bike, a train.*** = tot patru accente: *car, plane, bike, train*; *a* e slab.
+    ***A car and a plane and a bike and a train.*** = tot patru accente; *and* și *a* se strâng între ele.
+    ***Tom bought a blue bike.*** = accentuate: *Tom, bought, blue, bike*.
+    :::
+
+    Accentuăm **cuvintele de conținut**: substantive (*bike*), verbe principale (*bought*), adjective (*blue*), adverbe (*quickly*). Cuvintele de legătură (articole, *and*, *to*, *of*, verbe ajutătoare) rămân slabe. De aceea cele patru propoziții din prima fișă durează aproape la fel: accentele vin la intervale egale, iar cuvintele mici se înghesuie între ele.
+
+    [[lab accent]]
+
+    [[mini]]
+- id: exercitii
+  titlu: "Exerciții"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: numără accentele
+    Câte cuvinte accentuate are propoziția *Mia likes the red bag.*?
+    - *Mia* e un nume: **accentuat**.
+    - *likes* e verbul principal: **accentuat**.
+    - *the* e articol: **slab**.
+    - *red* (adjectiv) și *bag* (substantiv): **accentuate**.
+    - Răspuns: **4**.
+    :::
+
+    :::randul Rândul tău: numără accentele
+    Câte cuvinte accentuate are propoziția *The cat and the dog are in the garden.*?
+    raspuns: 3
+    indiciu: Accentuezi doar substantivele; *the, and, are, in* sunt slabe.
+    rezolvare: Accentuate: ***cat, dog, garden***. Deci **3**.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test ți se poate cere să **subliniezi cuvintele accentuate** sau să repeți o propoziție cu ritmul corect. Caută substantivele, verbele principale, adjectivele și adverbele.
+    ---
+    Un vorbitor poate muta accentul ca să sublinieze o idee (*I said BLUE bike, not red*). Regula de bază rămâne cea de mai sus.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Accentuăm **cuvintele de conținut**: substantive, verbe principale, adjective."
+- "Cuvintele de legătură (*a, the, and, to*) sunt **slabe**."
+- "Accentele vin la **intervale egale**: de aici ritmul englezesc."
+- "Propoziția mai lungă nu durează mult mai mult dacă are aceleași accente."
+greseli:
+- ["Accentuezi fiecare cuvânt la fel de tare.", "Accentuezi doar **cuvintele importante**; celelalte rămân slabe."]
+- ["Accentuezi articolul *the*.", "Articolul rămâne **slab**."]
+glosar:
+- ["accent în propoziție", "cuvintele importante se pronunță mai tare și mai lung"]
+- ["cuvânt de conținut", "substantiv, verb principal, adjectiv sau adverb"]
+- ["cuvânt de legătură", "articol, conjuncție sau prepoziție, de obicei slab"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 3 (rubrica Pronunciation). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
+intrebari:
+- {"id": "ep3-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "Care se accentuează de obicei?", "o": ["bike", "the", "and", "to"], "a": 0, "e": "Substantivul."}
+- {"id": "ep3-m2", "at": "regula", "sec": "regula", "t": "tf", "q": "Articolul „a” se accentuează de obicei.", "a": false, "e": "E slab."}
+- {"id": "ep3-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„Mia likes the red bag.”: câte accente?", "o": ["4", "2", "3", "5"], "a": 0, "e": "Mia, likes, red, bag."}
+- {"id": "ep3-m4", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "Ce fel de cuvânt e „blue”?", "o": ["adjectiv, accentuat", "articol, slab", "conjuncție, slabă", "prepoziție, slabă"], "a": 0, "e": "Adjectivul e de conținut."}
+- {"id": "ep3-m5", "at": "test", "sec": "test", "t": "mcq", "q": "Care sunt cuvinte de legătură?", "o": ["and, of, to", "car, bike", "big, blue", "run, play"], "a": 0, "e": "Cuvinte mici."}
+- {"id": "ep3-m6", "at": "test", "sec": "test", "t": "tf", "q": "Propoziția cu mai multe cuvinte mici durează mult mai mult.", "a": false, "e": "Accentele rămân la intervale egale."}
+- {"id": "ep3-1", "at": "final", "sec": "regula", "t": "mcq", "q": "În „Tom bought a blue bike.”, accentuate sunt…", "o": ["Tom, bought, blue, bike", "a", "Tom, a", "toate"], "a": 0, "e": "Patru accente."}
+- {"id": "ep3-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește.", "pairs": [["bike", "substantiv"], ["bought", "verb principal"], ["blue", "adjectiv"], ["and", "cuvânt de legătură"]], "e": "Tipuri de cuvinte."}
+- {"id": "ep3-3", "at": "final", "sec": "regula", "t": "tf", "q": "Cuvintele de legătură sunt de obicei slabe.", "a": true, "e": "Da."}
+- {"id": "ep3-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„My friend likes loud music.”: câte accente?", "o": ["4", "2", "3", "5"], "a": 0, "e": "friend, likes, loud, music."}
+- {"id": "ep3-5", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„The children play in the park.”: câte accente?", "o": ["3", "2", "4", "5"], "a": 0, "e": "children, play, park."}
+- {"id": "ep3-6", "at": "final", "sec": "test", "t": "mcq", "q": "De ce engleza are ritm?", "o": ["accentele vin la intervale egale", "toate cuvintele sunt la fel de lungi", "nu are ritm", "doar la cântece"], "a": 0, "e": "Accentele regulate."}
+- {"id": "ep3-7", "at": "final", "sec": "test", "t": "mcq", "q": "Ce faci cu cuvintele neaccentuate?", "o": ["le pronunți scurt și slab", "le sari", "le strigi", "le dublezi"], "a": 0, "e": "Slab și repede."}
+- {"id": "ep3-8", "at": "final", "sec": "exercitii", "t": "tf", "q": "Verbele principale se accentuează.", "a": true, "e": "Sunt cuvinte de conținut."}

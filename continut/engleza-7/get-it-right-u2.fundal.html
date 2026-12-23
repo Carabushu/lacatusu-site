@@ -1,0 +1,21 @@
+<div class="lab" id="lab-get-it-right-u2">
+<h3>Laborator: Fundal și moment</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: vezi propoziția corectă și de ce.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../engleza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-get-it-right-u2');
+const W = [["I was watching TV when the lights went out.", "Mă uitam la TV când s-a stins lumina.", "fundal: was watching; moment: went out"], ["While we were dancing, the music stopped.", "Pe când dansam, a încetat muzica.", "while + past continuous"], ["She opened the door and saw a cat.", "Ea a deschis ușa și a văzut o pisică.", "acțiuni scurte, una după alta: past simple"], ["At nine o’clock we were having a party.", "La ora nouă dădeam o petrecere.", "un moment precis, acțiune în desfășurare"]];
+const Q0 = [{"q": "„I ___ TV when the lights went out.”", "o": ["was watching", "watched", "watch", "am watching"], "a": 0, "e": "Fundal.", "spune": "„I was watching TV when the lights went out.”"}, {"q": "„When I ___ the door, I saw a cat.”", "o": ["opened", "was opening", "open", "am opening"], "a": 0, "e": "Moment scurt.", "spune": "„When I opened the door, I saw a cat.”"}, {"q": "„We ___ at 9 o’clock yesterday.”", "o": ["were dancing", "danced", "dance", "dancing"], "a": 0, "e": "În desfășurare.", "spune": "„We were dancing at 9 o’clock yesterday.”"}, {"q": "„While he ___, the phone rang.”", "o": ["was cooking", "cooked", "cooks", "cooking"], "a": 0, "e": "Fundal.", "spune": "„While he was cooking, the phone rang.”"}, {"q": "„Suddenly, the lights ___ out.”", "o": ["went", "were going", "was going", "go"], "a": 0, "e": "Moment.", "spune": "„Suddenly, the lights went out.”"}, {"q": "„She ___ a book when I called.”", "o": ["was reading", "read", "reads", "is reading"], "a": 0, "e": "Fundal.", "spune": "„She was reading a book when I called.”"}];
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
+  EN.spune(w[0]); out.innerHTML = `<i>${EN.esc(w[0])}</i> = <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
+const Q = Q0.map(q => { const o = EN.amesteca(q.o.map((t, i) => [t, i === q.a])); return {q: q.q, o: o.map(x => x[0]), a: o.findIndex(x => x[1]), e: q.e, spune: q.spune}; });
+EN.moduri(lab, {joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: Math.min(10, Q.length)})});
+}
+</script>

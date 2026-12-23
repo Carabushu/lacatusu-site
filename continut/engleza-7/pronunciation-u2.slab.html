@@ -1,0 +1,21 @@
+<div class="lab" id="lab-pronunciation-u2">
+<h3>Laborator: was / were: forme slabe și puternice</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: întoarce cartonașele</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div data-mod="ex"><div class="carti" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px"></div><div class="out" aria-live="polite">Atinge un cartonaș: vezi sensul și auzi cuvântul.</div></div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../engleza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-pronunciation-u2');
+const W = [["I was tired.", "Eram obosit.", "was slab /wəz/: nu e accentuat"], ["She was shopping.", "Ea făcea cumpărături.", "was slab /wəz/"], ["They were learning to surf.", "Învățau să facă surf.", "were slab /wə/"], ["We were at home.", "Eram acasă.", "were slab /wə/"], ["Yes, she was.", "Da, așa era.", "was la final = puternic /wɒz/"], ["Yes, they were.", "Da, așa erau.", "were la final = puternic /wɜː/"], ["No, he wasn’t.", "Nu, nu era.", "wasn’t se pronunță întreg /ˈwɒznt/"], ["No, they weren’t.", "Nu, nu erau.", "weren’t se pronunță întreg /wɜːnt/"]];
+const Q0 = [{"q": "În „<i lang=\"en\">I was tired.</i>”, cuvântul <i lang=\"en\">was</i> se pronunță…", "o": ["slab (/wəz/)", "puternic (/wɒz/)"], "a": 0, "e": "Slab.", "spune": "I was tired."}, {"q": "În „<i lang=\"en\">Yes, I was.</i>”, cuvântul <i lang=\"en\">was</i> se pronunță…", "o": ["slab (/wəz/)", "puternic (/wɒz/)"], "a": 1, "e": "Puternic.", "spune": "Yes, I was."}, {"q": "În „<i lang=\"en\">He was playing football.</i>”, cuvântul <i lang=\"en\">was</i> se pronunță…", "o": ["slab (/wəz/)", "puternic (/wɒz/)"], "a": 0, "e": "Slab.", "spune": "He was playing football."}, {"q": "În „<i lang=\"en\">They were having lunch.</i>”, cuvântul <i lang=\"en\">were</i> se pronunță…", "o": ["slab (/wə/)", "puternic (/wɜː/)"], "a": 0, "e": "Slab.", "spune": "They were having lunch."}, {"q": "În „<i lang=\"en\">Yes, we were.</i>”, cuvântul <i lang=\"en\">were</i> se pronunță…", "o": ["slab (/wə/)", "puternic (/wɜː/)"], "a": 1, "e": "Puternic.", "spune": "Yes, we were."}, {"q": "În „<i lang=\"en\">She was at the park.</i>”, cuvântul <i lang=\"en\">was</i> se pronunță…", "o": ["slab (/wəz/)", "puternic (/wɒz/)"], "a": 0, "e": "Slab.", "spune": "She was at the park."}, {"q": "În „<i lang=\"en\">I was at school.</i>”, cuvântul <i lang=\"en\">was</i> se pronunță…", "o": ["slab (/wəz/)", "puternic (/wɒz/)"], "a": 0, "e": "Slab.", "spune": "I was at school."}, {"q": "În „<i lang=\"en\">Were you there? Yes, we were.</i>”, cuvântul <i lang=\"en\">were</i> se pronunță…", "o": ["slab (/wə/)", "puternic (/wɜː/)"], "a": 1, "e": "Puternic.", "spune": "Were you there? Yes, we were."}];
+const carti = lab.querySelector('.carti'), out = lab.querySelector('.out');
+carti.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false" style="min-height:56px" lang="en">${EN.esc(w[0])}</button>`).join('');
+carti.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k], intors = b.getAttribute('aria-pressed') !== 'true';
+  b.setAttribute('aria-pressed', intors); b.textContent = intors ? w[1] : w[0]; if (intors) b.removeAttribute('lang'); else b.setAttribute('lang', 'en');
+  EN.spune(w[0]); out.innerHTML = `<i>${EN.esc(w[0])}</i> = <b>${EN.esc(w[1])}</b>${w[2] ? '. ' + w[2] : ''}`; });
+const Q = Q0.map(q => { const o = EN.amesteca(q.o.map((t, i) => [t, i === q.a])); return {q: q.q, o: o.map(x => x[0]), a: o.findIndex(x => x[1]), e: q.e, spune: q.spune}; });
+EN.moduri(lab, {joc: () => EN.provocare(lab.querySelector('.joc'), Q, {n: Math.min(10, Q.length)})});
+}
+</script>
