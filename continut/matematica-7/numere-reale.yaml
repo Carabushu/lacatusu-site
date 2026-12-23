@@ -1,0 +1,115 @@
+slug: numere-reale
+titlu: "Recapitulare: Mulțimea numerelor reale"
+eticheta: "Matematică · Unitatea 1 · Recapitulare"
+intrebare: "Ești gata de testul despre numerele reale?"
+intro: "Toată unitatea pe o singură pagină: radicali, numere reale, calcule cu radicali, puteri, raționalizare, medii și ecuația x² = a. La final găsești **10 teste cu notă**, ca la școală."
+durata: cam 30 de minute
+descriere: "Recapitulare pentru unitatea Mulțimea numerelor reale, matematică clasa a VII-a: tabelul noțiunilor și formulelor, radicali, puteri, raționalizare, medii, ecuația x² = a, cum arată testul, probleme rezolvate pas cu pas și 10 teste recapitulative cu notă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Formulele unității: radical din a ori radical din b, puteri, raționalizare, medii și ecuația x pătrat egal a">
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="70" font-size="28">√a · √b = √(ab)</text><text x="200" y="130" font-size="28">a⁻ⁿ = 1/aⁿ</text><text x="200" y="190" font-size="28">1/√a = √a / a</text><text x="200" y="250" font-size="28">mg = √(a · b)</text><text x="200" y="320" font-size="34" fill="#ffd166">x² = a ⇒ x = ±√a</text></g>
+  </svg>
+desen_note:
+  "√a · √b = √(ab)": "Radicalul produsului este produsul radicalilor (a, b ≥ 0)."
+  "a⁻ⁿ = 1/aⁿ": "Exponentul negativ dă inversul puterii."
+  "1/√a = √a / a": "Raționalizarea numitorului: amplifici cu √a."
+  "mg = √(a · b)": "Media geometrică a două numere pozitive."
+  "x² = a ⇒ x = ±√a": "Pentru a > 0, ecuația x² = a are două soluții opuse."
+ghiceste:
+  intrebare: "Care dintre afirmații este FALSĂ?"
+  variante: "a) √16 = 4 · b) √(9 + 16) = 3 + 4 · c) √144 = 12"
+  raspuns: |
+    **b)** √(9 + 16) = √25 = 5, nu 7. Radicalul se desparte la **produs** și **cât**, dar nu la **sumă**. Dacă ai ezitat, parcurge tabelul de mai jos.
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce trebuie să știi, într-un tabel"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce reții | Lecția |
+    |---|---|---|
+    | **Rădăcina pătrată** | √a = n ⇔ n² = a, n ≥ 0; √(x²) = \|x\|; (√a)² = a; estimare între pătrate perfecte | [L1](radacina-patrata.html) |
+    | **Numere reale** | ℝ = ℚ ∪ (ℝ∖ℚ); iraționale: zecimale infinite neperiodice, √n pentru n nepătrat perfect, π; axa, opusul, modulul | [L2](multimea-reale.html) |
+    | **Radicali** | √a · √b = √(ab); √a : √b = √(a : b); √(a²b) = a√b; √(a+b) ≠ √a + √b | [L3](reguli-radicali.html) |
+    | **Adunare, scădere** | radicali asemenea: a√b + c√b = (a + c)√b; a − b = a + (−b) | [L4](adunarea-scaderea-reale.html) |
+    | **Înmulțire, împărțire** | a√b · c√d = ac√(bd); (a ± b)² și (a + b)(a − b); a : b = a · 1/b | [L5](inmultirea-impartirea-reale.html) |
+    | **Puteri, ordinea operațiilor** | a⁰ = 1; a⁻ⁿ = 1/aⁿ; xᵐ · xⁿ = xᵐ⁺ⁿ; puteri → × și : → + și − | [L6](puterea-intreaga.html) |
+    | **Raționalizarea** | 1/√a = √a/a; amplifici cu conjugatul: (√a + √b)(√a − √b) = a − b | [L7](rationalizarea.html) |
+    | **Medii** | map = Σ(p·a) : Σp; mg = √(ab); a ≤ mg ≤ b; mg ≤ ma | [L8](media-ponderata-geometrica.html) |
+    | **Ecuația x² = a** | a < 0: S = ∅; a = 0: S = {0}; a > 0: S = {−√a; √a} | [L9](ecuatia-x2-a.html) |
+
+    **Legături utile:** pentru încadrare: k² < n < (k+1)² ⇒ k < √n < k+1; produsul (a + b)(a − b) scapă de radicali; la ecuații verifici ambele soluții.
+
+    [[lab formule]]
+
+    [[mini]]
+- id: testul
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    Evaluarea unității din manual are exerciții **cu variante** (radical, opus, număr irațional, încadrare, calcul cu radicali), **adevărat/fals**, **asocieri** (expresia cu valoarea ei), completarea unui **tabel** (deîmpărțit, împărțitor, cât) și calcule mai lungi cu rădăcini, puteri, raționalizare și medii.
+
+    :::rezolvat Exemplu rezolvat: calcul cu rădăcini
+    Calculează √81 − √(13² − 5²) + 5√0,04.
+    - Primul radical: √81 = 9.
+    - Al doilea: 13² − 5² = 169 − 25 = 144, iar √144 = 12.
+    - Al treilea: √0,04 = 0,2, deci 5 · 0,2 = 1.
+    - Rezultat: 9 − 12 + 1 = **−2**.
+    :::
+
+    :::randul Rândul tău: calcul cu rădăcini
+    Calculează √100 − √(10² − 6²) + 2√0,25.
+    raspuns: 3
+    indiciu: 10² − 6² = 64.
+    rezolvare: √100 = 10, √64 = 8 și 2 · √0,25 = 2 · 0,5 = 1, deci 10 − 8 + 1 = **3**.
+    :::
+
+    :::box Greșelile care costă cel mai mult puncte
+    - **√(a + b) = √a + √b** (nu se desparte la sumă).
+    - **2⁻³ = −8** (corect: 1/8).
+    - **x² = 9 ⇒ x = 3** (corect: ±3).
+    - Uiți să **simplifici** rezultatul: √8 ⇒ 2√2.
+    - La modul: |√5 − 3| = 3 − √5.
+    :::
+
+    Gata? Dă un [test recapitulativ cu notă](teste-u1.html): 10 teste diferite, a câte 10 întrebări.
+
+    [[mini]]
+pe_scurt:
+- "**Rădăcina pătrată**: √a = n ⇔ n² = a, n ≥ 0; **√(x²) = |x|**; pătrat perfect ⇒ radical natural, altfel **irațional**."
+- "**ℝ = ℚ ∪ (ℝ∖ℚ)**; axa numerelor; **opus** −x și **modul** |x|."
+- "Radicalii se **înmulțesc** și **împart**; se **adună** doar cei **asemenea**; **√(a + b) ≠ √a + √b**."
+- "**a⁻ⁿ = 1/aⁿ**, **a⁰ = 1**; ordinea: puteri, × și :, + și −."
+- "**Raționalizare** cu √a sau cu **conjugatul**; **mg = √(ab)**; **x² = a ⇒ x = ±√a** (a > 0)."
+greseli:
+- ["√(a + b) = √a + √b.", "Nu se desparte la sumă: √(9 + 16) = 5, dar √9 + √16 = 7."]
+- ["x² = 25 ⇒ x = 5.", "S = {−5; 5}: două soluții."]
+- ["2⁻² = −4.", "2⁻² = 1/4."]
+- ["√8 = 4.", "√8 = 2√2."]
+glosar:
+- [număr irațional, "număr cu zecimale infinite și neperiodice"]
+- [radicali asemenea, "radicali cu același număr sub radical, după simplificare"]
+- [raționalizare, "înlăturarea radicalului de la numitor prin amplificare"]
+- [conjugat, "expresia cu semnul dintre termeni schimbat"]
+- [media geometrică, "√(a · b), pentru a, b pozitive"]
+- [mulțimea soluțiilor, "mulțimea S a tuturor soluțiilor unei ecuații"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, „Recapitulare și evaluare”."
+linkuri_subsol:
+- [ecuatia-x2-a.html, "Lecția anterioară: Ecuația x² = a"]
+- [teste-u1.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "m1z-m1", at: notiuni, sec: notiuni, t: num, q: "Calculează √49 + √(25 − 9).", a: 11, e: "7 + 4 = 11."}
+- {id: "m1z-m2", at: notiuni, sec: notiuni, t: mcq, q: "Care număr este irațional?", o: ["√0,25", "√(4/9)", "√8", "−√16"], a: 2, e: "8 nu e pătrat perfect."}
+- {id: "m1z-m3", at: notiuni, sec: notiuni, t: tf, q: "|−√3| = √3.", a: true, e: "Modulul este pozitiv."}
+- {id: "m1z-m4", at: notiuni, sec: notiuni, t: mcq, q: "Soluțiile lui x² = 36:", o: ["6", "±6", "±18", "∅"], a: 1, e: "x = ±6."}
+- {id: "m1z-m5", at: testul, sec: testul, t: num, q: "Calculează 2⁻² · 8.", a: 2, e: "1/4 · 8 = 2."}
+- {id: "m1z-m6", at: testul, sec: testul, t: mcq, q: "6/√2 =", o: ["3√2", "6√2", "√3", "3"], a: 0, e: "6√2/2 = 3√2."}
+- {id: "m1z-m7", at: testul, sec: testul, t: tf, q: "mg(4; 16) = 8.", a: true, e: "√64 = 8."}
+- {id: "m1z-1", at: final, sec: notiuni, t: mcq, q: "Forma simplificată a lui √125 este:", o: ["5√5", "25√5", "5√25", "√125"], a: 0, e: "125 = 25 · 5."}
+- {id: "m1z-2", at: final, sec: notiuni, t: num, q: "Calculează (√3 + 1)(√3 − 1) + 3⁰.", a: 3, e: "2 + 1 = 3."}
+- {id: "m1z-3", at: final, sec: notiuni, t: tf, q: "√18 + √8 = 5√2.", a: true, e: "3√2 + 2√2."}
+- {id: "m1z-4", at: final, sec: notiuni, t: mcq, q: "Mulțimea soluțiilor lui 3x² = 48 este:", o: ["{−4; 4}", "{4}", "{−16; 16}", "∅"], a: 0, e: "x² = 16."}
+- {id: "m1z-5", at: final, sec: testul, t: num, q: "Media ponderată a notelor 6 (pondere 1) și 10 (pondere 3).", a: 9, e: "(6 + 30) : 4 = 9."}
+- {id: "m1z-6", at: final, sec: testul, t: mcq, q: "(√5 − 2)(√5 + 2) =", o: ["1", "3", "9", "−1"], a: 0, e: "5 − 4 = 1."}
+- {id: "m1z-7", at: final, sec: notiuni, t: match, q: "Potrivește.", pairs: [["√2 · √8", "4"], ["1/√2", "√2/2"], ["3⁻²", "1/9"], ["√(x²), x = −5", "5"]], e: "√16; amplificare cu √2; 1/3²; |−5|."}
+- {id: "m1z-8", at: final, sec: testul, t: tf, q: "Un număr real nenul la puterea 0 este 0.", a: false, e: "Este 1."}

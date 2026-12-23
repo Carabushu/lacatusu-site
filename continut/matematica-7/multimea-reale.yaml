@@ -1,0 +1,211 @@
+slug: multimea-reale
+titlu: "Mulțimea numerelor reale"
+eticheta: "Matematică · Unitatea 1 · Lecția 2 din 9"
+intrebare: "Există numere care nu se pot scrie ca fracție?"
+intro: "Descoperi numerele **iraționale** (√2, π), construiești **mulțimea numerelor reale** ℝ, le așezi pe **axa numerelor** și înveți **opusul**, **modulul** și compararea numerelor reale."
+durata: cam 40 de minute
+descriere: "Mulțimea numerelor reale în clasa a VII-a: numere iraționale (√2, π), ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ, axa numerelor, opusul și modulul, compararea și încadrarea numerelor reale, cu exemple rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Axa numerelor cu punctele pentru minus 1, 0, 1, rădical din 2 și pi">
+  <line x1="20" y1="210" x2="380" y2="210" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <g stroke="#fff" stroke-width="3"><path d="M80 198V222M140 198V222M200 198V222M260 198V222M320 198V222"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="22" text-anchor="middle"><text x="80" y="252">−1</text><text x="140" y="252">0</text><text x="200" y="252">1</text><text x="260" y="252">2</text><text x="320" y="252">3</text></g>
+  <circle cx="225" cy="210" r="9" fill="#ffd166"/><circle cx="329" cy="210" r="9" fill="#ffd166"/>
+  <g font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" font-size="26" text-anchor="middle"><text x="225" y="170">√2</text><text x="332" y="170">π</text></g>
+  <text x="200" y="320" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="30" text-anchor="middle">ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ</text>
+  <text x="200" y="100" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle">fiecare punct = un număr real</text>
+  </svg>
+desen_note:
+  "√2": "Numărul irațional √2 ≈ 1,414…: lungimea diagonalei unui pătrat cu latura 1."
+  "π": "Numărul irațional π ≈ 3,14159…: raportul dintre lungimea unui cerc și diametrul lui."
+  "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ": "Fiecare mulțime o conține pe precedenta: numerele naturale sunt întregi, cele întregi sunt raționale, cele raționale sunt reale."
+ghiceste:
+  intrebare: "Un pătrat cu latura de 1 dm are diagonala de √2 dm. Poți scrie exact acest număr ca fracție zecimală cu un număr finit de zecimale?"
+  variante: "a) Da, 1,41 · b) Da, 1,4142 · c) Nu, are zecimale infinite și neperiodice"
+  raspuns: |
+    **c)** √2 = 1,41421356…, cu zecimale care nu se opresc și nu se repetă periodic. 1,41 și 1,4142 sunt doar **aproximări**. Un astfel de număr se numește **irațional**.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: irationale
+  titlu: "Numere iraționale"
+  toc: Iraționale
+  md: |
+    Un pătrat cu latura de 1 dm are diagonala de √2 dm, iar √2 = 1,4142135623… Zecimalele nu se opresc și **nu se repetă periodic**. Un număr rațional se scrie ca zecimală finită sau periodică, deci √2 **nu este rațional**.
+
+    :::box Număr irațional
+    Numerele care se scriu ca **fracții zecimale infinite și neperiodice** se numesc **numere iraționale**.
+
+    Dacă n este număr natural care **nu e pătrat perfect**, atunci **√n este irațional**: √2, √3, √5, √6, √7, … Opusul unui număr irațional e tot irațional: −√2.
+    :::
+
+    Alte exemple: **π** = 3,14159… (raportul dintre lungimea unui cerc și diametrul său) și **φ** = 1,6180339… (raportul de aur).
+
+    De ce nu e √2 rațional? Presupunem prin **reducere la absurd** că √2 = p/q, cu p, q naturale prime între ele. Atunci p² = 2q², deci p² e par, deci p e par, p = 2s. Rezultă 4s² = 2q², adică q² = 2s², deci și q e par. Dar p și q ar fi amândouă pare, contrazicând faptul că sunt prime între ele. Presupunerea e falsă.
+
+    :::test
+    Manualul spune că demonstrația de mai sus îi aparține lui **Euclid** și că **φ** este „primul număr irațional descoperit”, apărând în ADN, în sistemul solar și chiar pe piața acțiunilor. La test, e suficient să știi ce este un număr irațional și să dai exemple (√2, π).
+    ---
+    Descoperirea iraționalității lui √2 (incomensurabilitatea diagonalei pătratului față de latură) se atribuie de obicei **pitagoreicilor**, în secolul al V-lea î.H.; legenda spune că a fost descoperită de **Hippasus**, dar sursele antice sunt nesigure. Demonstrația prin paritate apare în tradiția Elementelor lui Euclid. **φ** nu e „primul” număr irațional descoperit. Multe afirmații despre apariția numărului de aur în natură, ADN sau bursă sunt **exagerate sau false**: proporțiile se potrivesc de multe ori doar dacă alegi unde măsori.
+    :::
+
+    [[mini]]
+- id: reale
+  titlu: "Mulțimea numerelor reale"
+  toc: Mulțimea ℝ
+  md: |
+    :::box Mulțimea numerelor reale
+    **ℝ** este reuniunea dintre mulțimea numerelor **raționale** (ℚ) și mulțimea numerelor **iraționale** (ℝ∖ℚ).
+
+    ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ
+    :::
+
+    :::cards
+    **ℕ** 0, 1, 2, 3, … (și √4 = 2, pentru că e natural)
+    **ℤ** …, −2, −1, 0, 1, 2, … (naturale și opusele lor)
+    **ℚ** fracții și zecimale finite sau periodice: −1,5; 0,(3); 7/4
+    **ℝ∖ℚ** zecimale infinite neperiodice: √2, −√5, π, 0,1010010001…
+    :::
+
+    Fiecare număr real are o **scriere zecimală**: finită sau periodică (rațional) ori infinită neperiodică (irațional). Un număr poate fi scris sub mai multe forme: √16 = 4 este natural, nu irațional.
+
+    :::sortare Cărei mulțimi îi aparține cel mai mic?
+    nota: Alege cea mai „mică” mulțime care conține numărul.
+    cutii: natural | întreg, nu natural | rațional, nu întreg | irațional
+    - 7 | 1 | 7 ∈ ℕ
+    - √49 | 1 | √49 = 7, natural
+    - 0 | 1 | zero este număr natural
+    - −3 | 2 | întreg negativ
+    - −√16 | 2 | −√16 = −4, întreg
+    - −12 | 2 | întreg negativ
+    - 1,5 | 3 | zecimal finit, 3/2
+    - −0,(3) | 3 | periodic, −1/3
+    - √(9/4) | 3 | √(9/4) = 3/2
+    - 2/5 | 3 | fracție, nu întreg
+    - √2 | 4 | 2 nu e pătrat perfect
+    - −√5 | 4 | opusul unui irațional
+    - π | 4 | zecimale infinite neperiodice
+    - 1,010010001… | 4 | zecimale infinite, fără perioadă
+    :::
+
+    [[lab axa]]
+
+    [[mini]]
+- id: axa
+  titlu: "Axa numerelor"
+  toc: Axa
+  md: |
+    O dreaptă pe care se fixează o **origine** (punctul 0), un **sens pozitiv** (spre dreapta) și o **unitate de măsură** se numește **axa numerelor**. Fiecărui număr real îi corespunde **un singur punct** pe axă și fiecărui punct îi corespunde **un singur număr real**, numit **abscisă** sau **coordonată**: A(x_A).
+
+    Numerele reale din dreapta originii sunt **pozitive** (ℝ₊), cele din stânga sunt **negative**. √2 se poate construi exact: diagonala pătratului cu latura 1 are lungimea √2, iar cu compasul o mutăm pe axă. Deci √2 are un loc precis, chiar dacă nu-l putem scrie cu zecimale.
+
+    **Opusul** unui număr real x este **−x**: cele două puncte sunt la aceeași distanță de origine, de o parte și de alta. Opusul lui 0 este 0; opusul lui √3 este −√3; opusul lui −1,(5) este 1,(5).
+
+    [[mini]]
+- id: modul
+  titlu: "Modulul unui număr real"
+  toc: Modul
+  md: |
+    :::box Modulul (valoarea absolută)
+    **Modulul** lui x, notat **|x|**, este **distanța de la origine** la punctul x.
+
+    **|x| = x** dacă x ≥ 0, **|x| = −x** dacă x < 0.
+    :::
+
+    Exemple: |7| = 7, |−√3| = √3, |0| = 0. Modulul nu e niciodată negativ: |x| ≥ 0. Proprietăți: |x| = |−x| (opuse au același modul) și |x + y| ≤ |x| + |y|.
+
+    Atenție când expresia din modul nu e un număr evident: |√5 − 3|. Cum √5 < 3 (5 < 9), numărul din modul e negativ, deci |√5 − 3| = 3 − √5.
+
+    [[mini]]
+- id: comparare
+  titlu: "Compararea și încadrarea"
+  toc: Comparare
+  md: |
+    Dintre două numere reale, este mai mare cel mai **din dreapta** pe axă. Câteva reguli:
+
+    :::cards
+    **Pozitive** x, y > 0: x < y ⇔ x² < y². Deci √7 și 2,5: 2,5² = 6,25 < 7, deci √7 > 2,5.
+    **Negative** Se compară opusele și se inversează semnul: √3 > √2 ⇒ −√3 < −√2.
+    **Semne diferite** Orice număr negativ este mai mic decât orice număr pozitiv.
+    **Încadrare** 4 < 5 < 9 ⇒ 2 < √5 < 3; atunci −3 < −√5 < −2.
+    :::
+
+    :::rezolvat Exemplu rezolvat: modulul și încadrarea
+    Calculează |2 − √5| + |√5 − 3|.
+    - Încadrare: 4 < 5 < 9, deci 2 < √5 < 3.
+    - 2 − √5 este negativ, deci |2 − √5| = √5 − 2.
+    - √5 − 3 este negativ, deci |√5 − 3| = 3 − √5.
+    - Suma: (√5 − 2) + (3 − √5) = **1**.
+    :::
+
+    :::randul Rândul tău: încadrare
+    Care este cel mai mic număr întreg mai mare decât −√30?
+    raspuns: -5
+    indiciu: Încadrează √30 între două numere naturale consecutive, apoi ia opusele.
+    rezolvare: 25 < 30 < 36 ⇒ 5 < √30 < 6 ⇒ −6 < −√30 < −5. Cel mai mic număr întreg mai mare decât −√30 este **−5**.
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Sfaturi pentru test"
+  toc: Test
+  md: |
+    :::box Sfaturi pentru test
+    - Un număr nu e irațional doar pentru că are radical: √16 = 4 este natural.
+    - Dacă n nu e pătrat perfect, √n este irațional. Dacă e pătrat perfect, √n e natural.
+    - Pentru încadrări: caută pătratele perfecte vecine și apoi ia opusele cu grijă la numerele negative.
+    - |x| nu e „x fără semn” când x e o expresie: |√5 − 3| = 3 − √5, pentru că √5 − 3 < 0.
+    :::
+
+    :::ro Gazeta Matematică
+    **Gazeta Matematică** apare în România din **1895** și publică probleme și soluții trimise de elevi și profesori.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Numerele cu zecimale infinite și neperiodice sunt **iraționale**; dacă n nu e pătrat perfect, **√n** e **irațional** (√2, √3, √5)."
+- "**ℝ** = numerele **raționale** ∪ numerele **iraționale**; **ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ**."
+- "Fiecărui număr real îi corespunde un punct pe **axa numerelor**, numit **abscisa**."
+- "**Opusul** lui x este **−x**; **modulul** |x| este distanța la origine: |x| = x dacă x ≥ 0, |x| = −x dacă x < 0."
+- "Se compară numerele pe axă; pentru pozitive x < y ⇔ **x² < y²**; pentru **încadrare** folosești pătratele perfecte vecine."
+greseli:
+- ["Orice număr cu radical e irațional.", "√16 = 4 este natural. Doar radicalii din numere care **nu** sunt pătrate perfecte sunt iraționali."]
+- ["|−5| = −5.", "Modulul nu e negativ: |−5| = **5**."]
+- ["−√3 > −√2, pentru că √3 > √2.", "La negative, ordinea se **inversează**: −√3 < −√2."]
+- ["π = 3,14.", "3,14 este doar o aproximare; π este irațional, cu zecimale infinite și neperiodice."]
+glosar:
+- [număr irațional, "număr cu scriere zecimală infinită și neperiodică"]
+- [număr rațional, "număr care se scrie ca fracție sau ca zecimală finită ori periodică"]
+- [mulțimea numerelor reale, "reuniunea dintre numerele raționale și cele iraționale"]
+- [axa numerelor, "dreaptă cu origine, sens pozitiv și unitate de măsură"]
+- [abscisă, "numărul real corespunzător unui punct de pe axă"]
+- [opus, "numărul −x, simetricul lui x față de origine"]
+- [modul, "distanța de la origine la punctul x; se notează |x|"]
+- [reducere la absurd, "metodă de demonstrație: presupui contrariul și ajungi la o contradicție"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 2."
+- "[Square root of 2](https://en.wikipedia.org/wiki/Square_root_of_2) (Wikipedia): iraționalitatea lui √2, istoricul descoperirii."
+- "[How a Secret Society Discovered Irrational Numbers](https://www.scientificamerican.com/article/how-a-secret-society-discovered-irrational-numbers/) (Scientific American): pitagoreicii și legenda lui Hippasus."
+- "[Golden ratio](https://en.wikipedia.org/wiki/Golden_ratio) (Wikipedia), secțiunea despre observațiile disputate: afirmațiile despre numărul de aur în natură și artă sunt adesea exagerate."
+linkuri_subsol:
+- [radacina-patrata.html, "Lecția anterioară: Rădăcina pătrată"]
+- [reguli-radicali.html, "Lecția următoare: Reguli de calcul cu radicali"]
+intrebari:
+- {id: "m1b-m1", at: irationale, sec: irationale, t: tf, q: "√2 este număr rațional.", a: false, e: "2 nu e pătrat perfect, deci √2 este irațional."}
+- {id: "m1b-m2", at: irationale, sec: irationale, t: mcq, q: "Care dintre numere este irațional?", o: ["√25", "√(9/4)", "√7", "0,(7)"], a: 2, e: "7 nu e pătrat perfect; celelalte sunt 5, 3/2 și 7/9."}
+- {id: "m1b-m3", at: reale, sec: reale, t: mcq, q: "Care relație este adevărată?", o: ["ℚ ⊂ ℤ", "ℤ ⊂ ℕ", "ℕ ⊂ ℤ", "ℝ ⊂ ℚ"], a: 2, e: "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ."}
+- {id: "m1b-m4", at: reale, sec: reale, t: tf, q: "√36 aparține mulțimii ℕ.", a: true, e: "√36 = 6."}
+- {id: "m1b-m5", at: axa, sec: axa, t: tf, q: "Fiecărui număr real îi corespunde un singur punct pe axa numerelor.", a: true, e: "Așa se definește axa: corespondență unu-la-unu."}
+- {id: "m1b-m6", at: axa, sec: axa, t: mcq, q: "Opusul numărului −√3 este:", o: ["√3", "−√3", "1/√3", "3"], a: 0, e: "Opusul lui −x este x."}
+- {id: "m1b-m7", at: modul, sec: modul, t: num, q: "Cât este |−7|?", a: 7, e: "Modulul unui număr negativ e opusul lui."}
+- {id: "m1b-m8", at: modul, sec: modul, t: mcq, q: "|√5 − 3| este egal cu:", o: ["√5 − 3", "3 − √5", "√5 + 3", "−3 − √5"], a: 1, e: "√5 < 3, deci √5 − 3 < 0; modulul e opusul lui."}
+- {id: "m1b-m9", at: comparare, sec: comparare, t: mcq, q: "Care este adevărată?", o: ["−√3 > −√2", "√7 < 2,5", "√7 > 2,5", "−2 > −1"], a: 2, e: "2,5² = 6,25 < 7."}
+- {id: "m1b-m10", at: comparare, sec: comparare, t: mcq, q: "√20 se află între:", o: ["3 și 4", "4 și 5", "5 și 6", "10 și 11"], a: 1, e: "16 < 20 < 25."}
+- {id: "m1b-1", at: final, sec: irationale, t: tf, q: "Dacă n nu este pătrat perfect, atunci √n este irațional.", a: true, e: "Așa afirmă manualul și așa e."}
+- {id: "m1b-2", at: final, sec: reale, t: mcq, q: "Care dintre numerele următoare este irațional?", o: ["−0,(7)", "−4", "√9", "−√10"], a: 3, e: "10 nu e pătrat perfect; −0,(7) = −7/9, −4 și √9 = 3 sunt raționale."}
+- {id: "m1b-3", at: final, sec: reale, t: tf, q: "Un număr irațional are scriere zecimală infinită și neperiodică.", a: true, e: "Definiția numerelor iraționale."}
+- {id: "m1b-4", at: final, sec: modul, t: num, q: "Calculează |−3| + |3| + |0|.", a: 6, e: "3 + 3 + 0 = 6."}
+- {id: "m1b-5", at: final, sec: comparare, t: mcq, q: "Ordinea crescătoare a numerelor −√2, 1, −2, √3 este:", o: ["−√2, −2, 1, √3", "−2, −√2, 1, √3", "−2, 1, −√2, √3", "√3, 1, −√2, −2"], a: 1, e: "−2 < −√2 ≈ −1,41 < 1 < √3 ≈ 1,73."}
+- {id: "m1b-6", at: final, sec: comparare, t: match, q: "Încadrează numărul între două întregi consecutive.", pairs: [["√10", "între 3 și 4"], ["−√10", "între −4 și −3"], ["√50", "între 7 și 8"], ["−√50", "între −8 și −7"]], e: "9 < 10 < 16 și 49 < 50 < 64; pentru negative se iau opusele."}
+- {id: "m1b-7", at: final, sec: modul, t: num, q: "Calculează |3 − √10| + |√10 − 4|.", a: 1, e: "3 < √10 < 4: (√10 − 3) + (4 − √10) = 1."}
+- {id: "m1b-8", at: final, sec: axa, t: tf, q: "Opusul unui număr irațional este tot irațional.", a: true, e: "Zecimalele lui −x sunt aceleași ca ale lui x, deci tot infinite neperiodice."}

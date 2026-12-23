@@ -9,6 +9,7 @@ descriere: Numere reale, ecuații, date, geometria patrulaterului și a cercului
 manual: E:\AI_Work\Manuale_Alternative\Input\Matematica_7 (pe calculatorul lui Ciprian)
 unitati:
   - titlu: Mulțimea numerelor reale
+    lectii: [radacina-patrata, multimea-reale, reguli-radicali, adunarea-scaderea-reale, inmultirea-impartirea-reale, puterea-intreaga, rationalizarea, media-ponderata-geometrica, ecuatia-x2-a, numere-reale]
   - titlu: Ecuații și sisteme de ecuații liniare
   - titlu: Elemente de organizare a datelor
   - titlu: Patrulaterul

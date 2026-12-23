@@ -1,0 +1,21 @@
+<div class="lab pasi" id="anim-rat">
+<h3>Animație: rationalizarea lui 6/√3</h3>
+<svg viewBox="0 0 400 130" role="img" aria-label="Pașii prin care 6 supra rădical din 3 devine 2 radical din 3">
+<text data-p="e" x="200" y="78" text-anchor="middle" font-family="Georgia,serif" font-weight="700" font-size="28" fill="currentColor">6 / √3</text>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+Pasi.porneste(document.getElementById('anim-rat'), {
+  start: {},
+  pasi: [
+    {titlu: 'Începem', text: 'Numitorul √3 este irațional; vrem să-l facem rațional.', fa: {e: {t: '6 / √3'}}},
+    {titlu: 'Amplificăm', text: 'Înmulțim și numărătorul, și numitorul cu √3 (fracția nu se schimbă).', fa: {e: {t: '6·√3 / (√3·√3)'}}},
+    {titlu: 'Numitorul devine rațional', text: '√3 · √3 = 3.', fa: {e: {t: '6√3 / 3'}}},
+    {titlu: 'Simplificăm', text: '6 : 3 = 2.', fa: {e: {t: '6/√3 = 2√3'}}}
+  ]
+});
+}
+</script>

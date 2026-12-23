@@ -1,0 +1,170 @@
+slug: radacina-patrata
+titlu: "Rădăcina pătrată a pătratului unui număr natural. Estimarea rădăcinii pătrate dintr-un număr rațional pozitiv"
+eticheta: "Matematică · Unitatea 1 · Lecția 1 din 9"
+intrebare: "Ce latură are un teren pătrat cu aria de 6 400 m²?"
+intro: "Afli ce înseamnă **pătrat perfect** și **radical**, calculezi rădăcina pătrată a numerelor naturale și raționale și înveți să estimezi un radical între două numere naturale consecutive."
+durata: cam 35 de minute
+descriere: "Rădăcina pătrată în clasa a VII-a: pătrat perfect, radical dintr-un număr natural și rațional, √(x²) = |x|, estimarea unui radical între două numere naturale consecutive și aproximări zecimale, cu exemple rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un pătrat de 5 pe 5 pătrățele cu aria 25 și latura 5">
+  <rect x="80" y="40" width="240" height="240" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="4"/>
+  <g stroke="rgba(255,255,255,.55)" stroke-width="2"><path d="M128 40V280M176 40V280M224 40V280M272 40V280M80 88H320M80 136H320M80 184H320M80 232H320"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" text-anchor="middle"><text x="200" y="176" font-size="44">25</text><text x="200" y="316" font-size="26">latura: 5</text><text x="200" y="368" font-size="28" fill="#ffd166">√25 = 5</text></g>
+  </svg>
+desen_note:
+  "25": "Aria pătratului: 5 · 5 = 5² = 25 de pătrățele."
+  "latura: 5": "Latura se află extrăgând rădăcina pătrată din arie: 5, pentru că 5² = 25."
+  "√25 = 5": "Se citește „radical din 25 este 5”: numărul pozitiv care ridicat la pătrat dă 25."
+ghiceste:
+  intrebare: "Un teren pătrat are aria de 6 400 m². Cât măsoară latura lui?"
+  variante: "a) 3 200 m · b) 80 m · c) 800 m"
+  raspuns: |
+    **b) 80 m.** Aria unui pătrat este latura la pătrat, iar 80² = 6 400. Căutarea numărului care, ridicat la pătrat, dă aria se numește **extragerea rădăcinii pătrate**.
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: perfect
+  titlu: "Pătrat perfect și radical"
+  toc: Pătrat perfect
+  md: |
+    Dacă știi **latura** unui pătrat, aria o afli ridicând la pătrat: l². Invers, dacă știi **aria**, latura o afli „desfăcând” pătratul. Operația aceasta se numește **extragerea rădăcinii pătrate**.
+
+    :::box Definiție
+    Un număr natural care este pătratul unui alt număr natural se numește **pătrat perfect**.
+
+    Dacă a este pătrat perfect, **rădăcina pătrată** a lui este numărul natural n cu **n² = a**. Se notează **√a** și se citește „radical din a”.
+
+    **√a = n** dacă și numai dacă **n² = a**.
+    :::
+
+    Exemple: √0 = 0 (0² = 0), √25 = 5 (5² = 25), √121 = 11, √729 = 27 (27² = 729), √1024 = 32.
+
+    Ridicarea la pătrat și extragerea rădăcinii pătrate sunt **operații inverse**: √(n²) = n și (√a)² = a, când a este pătrat perfect. Unde se întâmplă asta, vezi în laborator:
+
+    [[lab patrat]]
+
+    [[mini]]
+- id: rational
+  titlu: "Rădăcina pătrată a unui număr rațional pozitiv"
+  toc: Rațional
+  md: |
+    Definiția se extinde la numerele raționale: dacă a ≥ 0 este pătratul unui număr rațional, **√a este numărul rațional pozitiv (sau 0) al cărui pătrat este a**.
+
+    :::cards
+    **Zecimale** √0,04 = 0,2, pentru că 0,2² = 0,04; √11,56 = 3,4.
+    **Fracții** √(9/49) = 3/7, pentru că (3/7)² = 9/49; √(121/729) = 11/27.
+    :::
+
+    :::box Atenție: rezultatul unui radical nu e negativ
+    Numerele 2,4 și −2,4 au același pătrat, 5,76. Dar **√5,76 = 2,4**, nu −2,4, fiindcă rădăcina pătrată este, prin definiție, un număr **pozitiv sau zero**. Pentru orice număr rațional x se păstrează regula **√(x²) = |x|**: de exemplu √((−7)²) = |−7| = 7.
+    :::
+
+    Reține trei relații pentru a ≥ 0: **√a = x ⇔ x² = a, x ≥ 0**; **(√a)² = a**; **√(a²) = |a|**.
+
+    [[mini]]
+- id: estimare
+  titlu: "Estimarea unui radical"
+  toc: Estimare
+  md: |
+    Cele mai multe numere nu sunt pătrate perfecte, deci radicalul lor nu e un număr natural. Îl **încadrăm** între două pătrate perfecte consecutive.
+
+    :::chain
+    - Caută cel mai mare pătrat perfect mai mic decât numărul.
+    - Caută cel mai mic pătrat perfect mai mare decât numărul.
+    - Radicalul este între rădăcinile acestor două pătrate.
+    :::
+
+    Exemplu: 7² = 49 < 50 < 64 = 8², deci **7 < √50 < 8**. Pentru o aproximare mai bună folosești calculatorul sau încerci zecimale: 7,0² = 49 și 7,1² = 50,41, deci 7,0 < √50 < 7,1.
+
+    Ține minte câteva valori aproximative: √2 ≈ 1,41, √3 ≈ 1,73, √5 ≈ 2,24, √6 ≈ 2,45, √7 ≈ 2,65. Dintre două numere pozitive, are radicalul mai mare cel mai mare: dacă x < y, atunci √x < √y.
+
+    :::sortare Între ce numere naturale consecutive se află?
+    nota: Încadrează numărul între două pătrate perfecte consecutive.
+    cutii: între 2 și 3 | între 5 și 6 | între 7 și 8 | între 9 și 10
+    - √5 | 1 | 4 < 5 < 9
+    - √7 | 1 | 4 < 7 < 9
+    - √30 | 2 | 25 < 30 < 36
+    - √33 | 2 | 25 < 33 < 36
+    - √50 | 3 | 49 < 50 < 64
+    - √60 | 3 | 49 < 60 < 64
+    - √82 | 4 | 81 < 82 < 100
+    - √95 | 4 | 81 < 95 < 100
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: calcul cu radicali
+    Calculează √0,81 + √(4/9) · √2,25.
+    - Radicalii: √0,81 = 0,9, pentru că 0,9² = 0,81; √(4/9) = 2/3; √2,25 = 1,5.
+    - Înmulțirea se face înaintea adunării: 2/3 · 1,5 = 2/3 · 3/2 = 1.
+    - Adunarea: 0,9 + 1 = **1,9**.
+    :::
+
+    :::randul Rândul tău: radicali raționali
+    Calculează √0,16 + √1,21 − √0,04.
+    raspuns: 1,3
+    indiciu: Află fiecare radical separat: 0,4 · 0,4 = 0,16 și așa mai departe.
+    rezolvare: √0,16 = 0,4, √1,21 = 1,1 și √0,04 = 0,2, deci 0,4 + 1,1 − 0,2 = **1,3**.
+    :::
+
+    :::box Exemplu rezolvat: cel mai mare număr natural mai mic decât un radical
+    Care este cel mai mare număr natural mai mic decât √60?
+
+    **Rezolvare.** 49 < 60 < 64, deci 7 < √60 < 8. Cel mai mare număr natural mai mic decât √60 este **7**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Rădăcina pătrată nu e niciodată negativă: √25 = 5, nu ±5.
+    - Nu există √(−4) printre numerele pe care le cunoști: sub radical stă un număr pozitiv sau zero.
+    - Învață pătratele numerelor de la 1 la 25 (1, 4, 9, 16, 25, 36, 49, 64, 81, 100, 121, 144, 169, 196, 225, 256, …).
+    - √(a²) = |a|: pentru a negativ, rezultatul e opusul lui a.
+    :::
+
+    :::ro Gazeta Matematică, de peste 130 de ani cu probleme
+    **Gazeta Matematică** a început să apară în **1895**, la București, înființată de un grup de ingineri (printre ei Ion Ionescu, Vasile Cristescu, Mihail Roco, Victor Balaban și Ioan Zottu). De-a lungul timpului a publicat probleme și soluții trimise de elevi, profesori și ingineri. Problemele cu pătrate perfecte și radicali apar și în ea.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Un număr natural este **pătrat perfect** dacă e pătratul unui număr natural."
+- "**√a = n** dacă și numai dacă **n² = a** (n ≥ 0); se citește „**radical din a**”."
+- "Rădăcina pătrată este **pozitivă sau zero**: **√(x²) = |x|** și **(√a)² = a**."
+- "Dacă a nu e pătrat perfect, √a se **încadrează** între două numere naturale consecutive: **k² < a < (k + 1)²** ⇒ **k < √a < k + 1**."
+- "Dacă **x < y**, atunci **√x < √y** (numere pozitive)."
+greseli:
+- ["√25 = ±5.", "√25 = **5**: rădăcina pătrată este pozitivă. (Ecuația x² = 25 are două soluții, ±5, dar asta e altceva.)"]
+- ["√(a + b) = √a + √b.", "Radicalul unei **sume** nu e suma radicalilor: √(9 + 16) = 5, dar √9 + √16 = 7."]
+- ["√36 = 18.", "Nu împărți la 2: √36 = 6, pentru că 6² = 36."]
+- ["√((−3)²) = −3.", "√((−3)²) = |−3| = **3**."]
+glosar:
+- [pătrat perfect, "număr natural care este pătratul unui alt număr natural"]
+- [rădăcină pătrată, "numărul pozitiv (sau zero) al cărui pătrat este numărul dat"]
+- [radical, "numele rădăcinii pătrate și al semnului √"]
+- [extragerea rădăcinii pătrate, "operația inversă ridicării la pătrat"]
+- [operații inverse, "operații care se anulează una pe alta"]
+- [încadrare, "scrierea unui număr între două numere cunoscute"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 1, Lecția 1."
+- "[Gazeta Matematică](https://ro.wikipedia.org/wiki/Gazeta_Matematic%C4%83) (Wikipedia): revistă apărută din 1895."
+linkuri_subsol:
+- [multimea-reale.html, "Lecția următoare: Mulțimea numerelor reale"]
+intrebari:
+- {id: "m1a-m1", at: perfect, sec: perfect, t: num, q: "Cât este √144?", a: 12, e: "12² = 144."}
+- {id: "m1a-m2", at: perfect, sec: perfect, t: tf, q: "50 este pătrat perfect.", a: false, e: "7² = 49 și 8² = 64: între ele nu mai e niciun pătrat perfect."}
+- {id: "m1a-m3", at: rational, sec: rational, t: mcq, q: "√(9/49) este:", o: ["3/7", "9/7", "3/49", "81/49"], a: 0, e: "(3/7)² = 9/49."}
+- {id: "m1a-m4", at: rational, sec: rational, t: tf, q: "√((−5)²) = −5.", a: false, e: "√(x²) = |x|, deci √((−5)²) = 5."}
+- {id: "m1a-m5", at: estimare, sec: estimare, t: mcq, q: "√40 se află între:", o: ["5 și 6", "6 și 7", "7 și 8", "20 și 21"], a: 1, e: "36 < 40 < 49."}
+- {id: "m1a-m6", at: estimare, sec: estimare, t: tf, q: "√10 > √11.", a: false, e: "Dacă x < y, atunci √x < √y: √10 < √11."}
+- {id: "m1a-m7", at: probleme, sec: probleme, t: num, q: "Care este cel mai mare număr natural mai mic decât √90?", a: 9, e: "81 < 90 < 100, deci 9 < √90 < 10."}
+- {id: "m1a-m8", at: probleme, sec: probleme, t: num, q: "Un teren pătrat are aria de 225 m². Câți metri are latura?", a: 15, e: "15² = 225."}
+- {id: "m1a-1", at: final, sec: perfect, t: num, q: "Cât este √1024?", a: 32, e: "32² = 1024."}
+- {id: "m1a-2", at: final, sec: perfect, t: tf, q: "(√49)² = 49.", a: true, e: "Ridicarea la pătrat și radicalul sunt operații inverse."}
+- {id: "m1a-3", at: final, sec: rational, t: mcq, q: "Cât este √1,44?", o: ["1,2", "0,12", "12", "1,22"], a: 0, e: "1,2² = 1,44."}
+- {id: "m1a-4", at: final, sec: rational, t: mcq, q: "Care dintre afirmații este adevărată?", o: ["√9 = −3", "√9 = ±3", "√9 = 3", "√9 = 4,5"], a: 2, e: "Rădăcina pătrată este pozitivă."}
+- {id: "m1a-5", at: final, sec: estimare, t: mcq, q: "√75 se află între:", o: ["7 și 8", "8 și 9", "9 și 10", "37 și 38"], a: 1, e: "64 < 75 < 81."}
+- {id: "m1a-6", at: final, sec: estimare, t: match, q: "Potrivește radicalul cu încadrarea.", pairs: [["√10", "între 3 și 4"], ["√20", "între 4 și 5"], ["√30", "între 5 și 6"], ["√50", "între 7 și 8"]], e: "9 < 10 < 16; 16 < 20 < 25; 25 < 30 < 36; 49 < 50 < 64."}
+- {id: "m1a-7", at: final, sec: probleme, t: num, q: "Calculează √0,25 + √0,36.", a: 1.1, e: "0,5 + 0,6 = 1,1."}
+- {id: "m1a-8", at: final, sec: rational, t: tf, q: "√(a + b) = √a + √b, pentru orice a, b ≥ 0.", a: false, e: "√(9 + 16) = 5, dar √9 + √16 = 7."}
