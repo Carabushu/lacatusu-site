@@ -1,0 +1,152 @@
+slug: metale-nemetale
+titlu: "Metale și nemetale. Aliaje"
+eticheta: "Chimie · Unitatea 5 · Lecția 2 din 8"
+intrebare: "De ce becul se aprinde cu sârmă de aluminiu, dar nu cu o bucată de sulf?"
+intro: "Substanțele simple sunt **metale** sau **nemetale**. Afli proprietățile lor fizice, de ce metalele se folosesc ca **aliaje** și cum deosebești un metal de un nemetal."
+durata: cam 30 de minute
+descriere: "Metale și nemetale, aliaje, chimie clasa a VII-a: proprietăți fizice ale metalelor și nemetalelor, metale ușoare și grele, bronz, duraluminiu, oțel."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un circuit cu bec și o bucată de metal, spre deosebire de sulf">
+  <rect x="50" y="120" width="300" height="140" rx="14" fill="none" stroke="#fff" stroke-width="5"/>
+  <circle cx="200" cy="120" r="30" fill="#ffe066" stroke="#fff" stroke-width="4"/>
+  <rect x="80" y="236" width="90" height="48" rx="6" fill="#adb5bd" stroke="#fff" stroke-width="3"/>
+  <rect x="230" y="236" width="90" height="48" rx="6" fill="#f2c94c" stroke="#fff" stroke-width="3"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="18" font-weight="700"><text x="125" y="316">aluminiu</text><text x="275" y="316">sulf</text><text x="200" y="70">conductor sau izolator?</text></g>
+  </svg>
+desen_note:
+  "aluminiu": "Metal: se deformează plastic, conduce curentul electric, e insolubil în apă și are luciu metalic."
+  "sulf": "Nemetal: solid galben, sfărâmicios, insolubil în apă, nu conduce curentul electric."
+ghiceste:
+  intrebare: "Care e singurul nemetal care conduce curentul electric?"
+  variante: "a) Sulful · b) Grafitul · c) Iodul"
+  raspuns: |
+    **b)** **Grafitul** (o formă alotropică a carbonului) conduce curentul electric. Toate celelalte nemetale sunt izolatoare electrice.
+toc_extra:
+- [metale, romania, În România]
+sectiuni:
+- id: metale
+  titlu: "Proprietățile metalelor"
+  toc: Metale
+  md: |
+    După caracterul chimic al elementului, substanțele simple sunt **metale** sau **nemetale**. Experimentul 1 compară aluminiul cu sulful: aluminiul se deformează **plastic**, e insolubil în apă și **închide circuitul** (becul se aprinde); sulful e **sfărâmicios**, insolubil în apă și **nu conduce** curentul.
+
+    **Proprietățile fizice ale metalelor:**
+    - la temperatura camerei sunt **solide** (excepție: **mercurul**, lichid);
+    - sunt **opace**, cu **luciu** metalic; metalele nobile (aur, platină) își păstrează luciul;
+    - culoare alb-argintie în stare compactă (excepții: **cuprul** arămiu, **aurul** galben);
+    - **conductibilitate electrică și termică**: cele mai bune sunt argintul, cuprul, aurul, aluminiul;
+    - **maleabile** (se fac foi) și **ductile** (se trag în fire): aur, aluminiu, cupru, argint, platină, nichel;
+    - puncte de topire între −39 °C (mercur) și 3422 °C (wolfram);
+    - insolubile în apă și în alți solvenți;
+    - **metale ușoare** (ρ < 5 g/cm³: litiu, magneziu, aluminiu) și **grele** (ρ > 5 g/cm³: nichel, plumb, platină);
+    - duritate variabilă: moi (sodiu, potasiu), dure (crom, titan).
+
+    :::cards
+    **Curiozitate** din aur se pot face foițe de 0,08 μm (de aproximativ 600 de ori mai subțiri decât un fir de păr).
+    **Curiozitate** galiul se topește la 30 °C, deci în palmă.
+    **Curiozitate** cel mai dens metal e osmiul (22,59 g/cm³).
+    :::
+
+    :::ro Aurul de la Roșia Montană
+    La **Roșia Montană** (Apuseni) se exploatează aur din antichitate: romanii au întemeiat aici localitatea **Alburnus Maior** (atestată pe o tăbliță cerată din anul 131). Din **2021**, „Peisajul minier Roșia Montană” e în **Patrimoniul Mondial UNESCO**.
+    :::
+
+    [[lab proprietati]]
+
+    [[mini]]
+- id: nemetale
+  titlu: "Proprietățile nemetalelor"
+  toc: Nemetale
+  md: |
+    - Stări de agregare: **gaze** (O₂, N₂, H₂, F₂, Cl₂, gazele rare) sau **solide** (B, C, S, P₄, I₂); **bromul** e singurul nemetal **lichid**.
+    - Duritatea variază mult: **sulful** e sfărâmicios, **diamantul** e cel mai dur material natural.
+    - Culori: O₂, H₂, N₂, He, Ne incolore; S galben, Cl₂ galben-verzui, I₂ violet, Br₂ brun-roșcat.
+    - S, Cl₂ și Br₂ au miros specific.
+    - Cu excepția grafitului, **nemetalele nu conduc curentul** electric (sunt izolatoare).
+
+    **Utilizări:** oxigen (medicină, sudare), hidrogen (margarină, îngrășăminte, baloane), carbon (diamante pentru tăiat sticla, combustibili, electrozi), sulf (vulcanizarea cauciucului, chibrituri).
+
+    :::sortare Metal sau nemetal?
+    cutii: metal | nemetal
+    - aluminiul | 1 | Conduce curentul, plastic.
+    - fierul | 1 | Metal.
+    - cuprul | 1 | Arămiu, bun conducător.
+    - aurul | 1 | Metal nobil.
+    - argintul | 1 | Cel mai bun conductor.
+    - mercurul | 1 | Singurul metal lichid.
+    - sulful | 2 | Galben, sfărâmicios.
+    - oxigenul | 2 | Gaz.
+    - clorul | 2 | Gaz galben-verzui.
+    - iodul | 2 | Solid violet.
+    - bromul | 2 | Nemetal lichid.
+    - diamantul | 2 | Carbon, foarte dur.
+    :::
+
+    [[mini]]
+- id: aliaje
+  titlu: "Aliaje"
+  toc: Aliaje
+  md: |
+    În stare pură, metalele au utilizări limitate: unele se degradează ușor, altele sunt puțin rezistente. Topite împreună, metalele formează **aliaje**.
+
+    **Aliajul** = amestec cu proprietăți metalice format din două sau mai multe substanțe simple, din care **cel puțin una e metal** și se află în cantitate mai mare. Prin aliere se obțin materiale **mai rezistente la mediu**, cu **duritate mai mare** și **temperaturi de topire mai scăzute**.
+
+    | Aliajul | Compoziție | Utilizări |
+    |---|---|---|
+    | bronz | cupru + staniu | robinete, statui, roți dințate, monede |
+    | duraluminiu | aluminiu + cupru, magneziu, mangan | avioane, mașini, biciclete |
+    | oțel | fier + carbon (uneori nichel, crom etc.) | construcții metalice, vehicule, aparate casnice |
+
+    :::rezolvat Exemplu rezolvat: metal într-un aliaj
+    Un obiect de bronz cântărește 200 g și conține 90% cupru. Câte grame de cupru conține?
+    - Bronzul e amestec de cupru și staniu.
+    - Masa de cupru = 90% din 200 g.
+    - m(Cu) = 90 · 200 / 100 = **180 g**.
+    :::
+
+    :::randul Rândul tău: duraluminiu
+    Un cadru de bicicletă din duraluminiu cântărește 400 g și are 95% aluminiu. Câte grame de aluminiu conține?
+    raspuns: 380 | g
+    indiciu: Calculează 95% din 400 g.
+    rezolvare: 95 · 400 / 100 = **380 g**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Metalele**: solide (exceptând **mercurul**), opace, **luciu**, **conductoare** de curent și căldură, **maleabile**, **ductile**, insolubile în apă."
+- "**Metale ușoare** (ρ < 5 g/cm³) și **grele** (ρ > 5 g/cm³)."
+- "**Nemetalele**: gaze sau solide (**bromul** lichid), **izolatoare**, cu excepția **grafitului**."
+- "**Aliajul** = amestec cu proprietăți metalice, cu cel puțin un **metal** în cantitate mai mare."
+- "**Bronz** (Cu + Sn), **duraluminiu** (Al + Cu, Mg, Mn), **oțel** (Fe + C)."
+greseli:
+- ["Toate metalele sunt alb-argintii.", "Cuprul e arămiu, aurul galben."]
+- ["Toate nemetalele sunt izolatoare.", "Grafitul conduce curentul."]
+- ["Aliajele sunt substanțe pure.", "Aliajele sunt amestecuri."]
+glosar:
+- [metal, "substanță simplă cu luciu, conductoare de curent și căldură"]
+- [nemetal, "substanță simplă care, în general, nu conduce curentul electric"]
+- [aliaj, "amestec cu proprietăți metalice format din cel puțin un metal și alte substanțe simple"]
+- [maleabil, "care poate fi prelucrat în foi"]
+- [ductil, "care poate fi tras în fire"]
+- [conductibilitate electrică, "capacitatea de a conduce curentul electric"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 5, lecția „Metale și nemetale. Aliaje”."
+- "[Roșia Montană](https://en.wikipedia.org/wiki/Ro%C8%99ia_Montan%C4%83) (Wikipedia): Alburnus Maior, tăbliță din 131, UNESCO 2021."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [substante-simple.html, "Lecția anterioară: Substanțe simple"]
+- [substante-compuse.html, "Lecția următoare: Substanțe compuse. Clasificare"]
+intrebari:
+- {id: "u5b-m1", at: metale, sec: metale, t: mcq, q: "Metalul lichid la temperatura camerei este:", o: ["aluminiul", "mercurul", "fierul", "aurul"], a: 1, e: "Mercurul."}
+- {id: "u5b-m2", at: metale, sec: metale, t: tf, q: "Cuprul este alb-argintiu.", a: false, e: "Corect: cuprul e arămiu."}
+- {id: "u5b-m3", at: nemetale, sec: nemetale, t: mcq, q: "Singurul nemetal lichid:", o: ["clorul", "bromul", "iodul", "sulful"], a: 1, e: "Bromul."}
+- {id: "u5b-m4", at: aliaje, sec: aliaje, t: mcq, q: "Bronzul este aliajul cuprului cu:", o: ["staniul", "fierul", "zincul", "plumbul"], a: 0, e: "Cu + Sn."}
+- {id: "u5b-m5", at: aliaje, sec: aliaje, t: num, q: "Un aliaj de 500 g are 80% fier. Câte grame de fier (g)?", a: 400, e: "80 · 500 / 100 = 400 g."}
+- {id: "u5b-1", at: final, sec: metale, t: mcq, q: "Sunt metale ușoare:", o: ["litiu, magneziu, aluminiu", "plumb, nichel", "aur, platină", "mercur, osmiu"], a: 0, e: "Densitate sub 5 g/cm³."}
+- {id: "u5b-2", at: final, sec: metale, t: tf, q: "Metalele sunt insolubile în apă.", a: true, e: "Și în alți solvenți."}
+- {id: "u5b-3", at: final, sec: metale, t: mcq, q: "Ductil înseamnă că metalul:", o: ["se face foi", "se trage în fire", "se topește ușor", "se dizolvă"], a: 1, e: "Maleabil = foi."}
+- {id: "u5b-4", at: final, sec: nemetale, t: tf, q: "Grafitul conduce curentul electric.", a: true, e: "Excepția dintre nemetale."}
+- {id: "u5b-5", at: final, sec: nemetale, t: match, q: "Asociază nemetalul cu culoarea.", pairs: [["sulf", "galben"], ["iod", "violet"], ["clor", "galben-verzui"], ["brom", "brun-roșcat"]], e: "Culori de reținut."}
+- {id: "u5b-6", at: final, sec: aliaje, t: mcq, q: "Duraluminiul se folosește la:", o: ["avioane", "monede", "baloane", "chibrituri"], a: 0, e: "Aliaj dur și ușor."}
+- {id: "u5b-7", at: final, sec: aliaje, t: tf, q: "Prin aliere crește rezistența la acțiunea mediului.", a: true, e: "Și duritatea; scade temperatura de topire."}
+- {id: "u5b-8", at: final, sec: aliaje, t: mcq, q: "Oțelul este aliajul fierului cu:", o: ["carbon", "staniu", "cupru", "aluminiu"], a: 0, e: "Fier + carbon."}

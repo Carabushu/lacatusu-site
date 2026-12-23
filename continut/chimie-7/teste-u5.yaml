@@ -1,0 +1,73 @@
+# Banca testelor recapitulative pentru Chimie 7, Unitatea 5. Model: continut/MODEL-teste.yaml
+# Id-urile (prefix rc5-, unic în tot site-ul) nu se schimbă niciodată. Tipurile urmează testul de evaluare al unității din manual, rescrise, cu numere noi.
+unitate: 5
+timp: 30
+nr_teste: 10
+intrebari:
+
+
+- {id: "rc5-a01", t: "mcq", lectie: "substante-simple", sec: "simple", q: "Substanța simplă este formată din:", o: ["atomi de același fel", "atomi de mai multe feluri", "doar molecule", "doar ioni"], a: 0, e: "O substanță simplă are un singur fel de atomi."}
+- {id: "rc5-a02", t: "mcq", lectie: "substante-simple", sec: "alotropie", q: "Diamantul și grafitul sunt:", o: ["izotopi", "forme alotropice ale carbonului", "oxizi", "aliaje"], a: 1, e: "Același element, structuri diferite."}
+- {id: "rc5-a03", t: "mcq", lectie: "metale-nemetale", sec: "metale", q: "Metalul lichid la temperatura camerei:", o: ["Fe", "Hg", "Al", "Cu"], a: 1, e: "Mercurul."}
+- {id: "rc5-a04", t: "mcq", lectie: "metale-nemetale", sec: "metale", q: "Un metal ușor are densitatea:", o: ["peste 5 g/cm³", "sub 5 g/cm³", "exact 5 g/cm³", "nu are densitate"], a: 1, e: "Metale ușoare: ρ < 5 g/cm³."}
+- {id: "rc5-a05", t: "mcq", lectie: "metale-nemetale", sec: "nemetale", q: "Nemetalul lichid:", o: ["sulful", "iodul", "bromul", "carbonul"], a: 2, e: "Bromul."}
+- {id: "rc5-a06", t: "mcq", lectie: "metale-nemetale", sec: "aliaje", q: "Bronzul este aliajul cuprului cu:", o: ["zincul", "staniul", "fierul", "plumbul"], a: 1, e: "Cu + Sn."}
+- {id: "rc5-a07", t: "mcq", lectie: "substante-compuse", sec: "clase", q: "Formula generală a sărurilor:", o: ["E₂Oₙ", "M(OH)ₙ", "HₙA", "MₙAₘ"], a: 3, e: "Metal + radical acid."}
+- {id: "rc5-a08", t: "mcq", lectie: "substante-compuse", sec: "clase", q: "Substanța KOH face parte din clasa:", o: ["oxizilor", "bazelor", "acizilor", "sărurilor"], a: 1, e: "Metal + OH."}
+- {id: "rc5-a09", t: "mcq", lectie: "oxizii", sec: "formula", q: "Formula oxidului de aluminiu:", o: ["AlO", "Al₂O₃", "Al₃O₂", "AlO₃"], a: 1, e: "Al (III), O (II)."}
+- {id: "rc5-a10", t: "mcq", lectie: "oxizii", sec: "formula", q: "CO₂ se numește:", o: ["monoxid de carbon", "dioxid de carbon", "oxid de cărbune", "carbonat"], a: 1, e: "Dioxid de carbon."}
+- {id: "rc5-a11", t: "mcq", lectie: "oxizii", sec: "mase", q: "Raportul de mase Ca : O în CaO (Ca = 40):", o: ["1 : 1", "5 : 2", "2 : 5", "40 : 1"], a: 1, e: "40 : 16 = 5 : 2."}
+- {id: "rc5-a12", t: "mcq", lectie: "bazele", sec: "formula", q: "Formula hidroxidului de fier (III):", o: ["Fe(OH)₂", "Fe(OH)₃", "Fe₃OH", "FeOH₃"], a: 1, e: "Fe (III) → 3 grupe OH."}
+- {id: "rc5-a13", t: "mcq", lectie: "bazele", sec: "apa", q: "Este foarte solubil în apă:", o: ["Cu(OH)₂", "Fe(OH)₃", "NaOH", "Al(OH)₃"], a: 2, e: "Hidroxizii alcalini."}
+- {id: "rc5-a14", t: "mcq", lectie: "acizii", sec: "formula", q: "H₂S se numește:", o: ["acid sulfuric", "acid sulfuros", "acid sulfhidric", "sulfură de apă"], a: 2, e: "Hidracid: -hidric."}
+- {id: "rc5-a15", t: "mcq", lectie: "acizii", sec: "formula", q: "Este oxiacid:", o: ["HCl", "H₂S", "HNO₃", "HBr"], a: 2, e: "Conține oxigen."}
+- {id: "rc5-a16", t: "mcq", lectie: "acizii", sec: "siguranta", q: "Diluarea acidului sulfuric se face:", o: ["turnând apă peste acid", "turnând acidul în apă", "fără apă", "încălzind acidul"], a: 1, e: "Acidul în apă, încet."}
+- {id: "rc5-a17", t: "mcq", lectie: "sarurile", sec: "radicali", q: "Radicalul acidului azotic:", o: ["NO₃", "NO₂", "N", "HNO₃"], a: 0, e: "Azotat."}
+- {id: "rc5-a18", t: "mcq", lectie: "sarurile", sec: "formula", q: "Formula sulfatului de sodiu:", o: ["NaSO₄", "Na₂SO₄", "Na(SO₄)₂", "Na₂S"], a: 1, e: "Na (I), SO₄ (II)."}
+- {id: "rc5-a19", t: "mcq", lectie: "sarurile", sec: "radicali", q: "Sărurile acidului carbonic se numesc:", o: ["carbonați", "carburi", "carbonili", "carbonuri"], a: 0, e: "Carbonați."}
+- {id: "rc5-a20", t: "mcq", lectie: "sarurile", sec: "tipuri", q: "Bicarbonatul de sodiu este:", o: ["NaHCO₃", "Na₂CO₃", "NaOH", "NaCl"], a: 0, e: "Sare acidă."}
+- {id: "rc5-a21", t: "mcq", lectie: "indicatori", sec: "indicatori", q: "Turnesolul în soluție acidă:", o: ["albastru", "roșu", "incolor", "verde"], a: 1, e: "Roșu în acid."}
+- {id: "rc5-a22", t: "mcq", lectie: "indicatori", sec: "indicatori", q: "Fenolftaleina în soluție bazică:", o: ["incoloră", "roz-violet", "roșie", "galbenă"], a: 1, e: "Zmeurie."}
+- {id: "rc5-a23", t: "mcq", lectie: "indicatori", sec: "ph", q: "O soluție cu pH 4 este:", o: ["acidă", "neutră", "bazică", "nu se știe"], a: 0, e: "Sub 7."}
+- {id: "rc5-a24", t: "mcq", lectie: "substante-chimice", sec: "tabel", q: "Este oxid:", o: ["NaOH", "HCl", "Fe₂O₃", "CuSO₄"], a: 2, e: "Fier + oxigen."}
+
+- {id: "rc5-b01", t: "tf", lectie: "substante-simple", sec: "simple", q: "Oxigenul O₂ este o substanță simplă.", a: true, e: "Un singur element."}
+- {id: "rc5-b02", t: "tf", lectie: "substante-simple", sec: "alotropie", q: "Diamantul și grafitul sunt formate din același element.", a: true, e: "Ambele din carbon."}
+- {id: "rc5-b03", t: "tf", lectie: "metale-nemetale", sec: "metale", q: "Toate metalele sunt solide la temperatura camerei.", a: false, e: "Corect: mercurul e lichid."}
+- {id: "rc5-b04", t: "tf", lectie: "metale-nemetale", sec: "nemetale", q: "Grafitul conduce curentul electric.", a: true, e: "Excepție între nemetale."}
+- {id: "rc5-b05", t: "tf", lectie: "metale-nemetale", sec: "aliaje", q: "Aliajele sunt substanțe pure.", a: false, e: "Corect: sunt amestecuri cu proprietăți metalice."}
+- {id: "rc5-b06", t: "tf", lectie: "substante-compuse", sec: "obtinere", q: "Oxidul de magneziu e un solid alb.", a: true, e: "Rezultă din arderea magneziului."}
+- {id: "rc5-b07", t: "tf", lectie: "substante-compuse", sec: "clase", q: "HCl este o sare.", a: false, e: "Corect: HCl e un acid."}
+- {id: "rc5-b08", t: "tf", lectie: "oxizii", sec: "formula", q: "Un oxid conține oxigen și încă un element.", a: true, e: "Compus binar."}
+- {id: "rc5-b09", t: "tf", lectie: "oxizii", sec: "micsti", q: "Fe₃O₄ este un oxid mixt.", a: true, e: "FeO · Fe₂O₃."}
+- {id: "rc5-b10", t: "tf", lectie: "bazele", sec: "formula", q: "Formula Ca(OH)₂ are două grupe hidroxid.", a: true, e: "Valența calciului: II."}
+- {id: "rc5-b11", t: "tf", lectie: "bazele", sec: "apa", q: "NaOH poate fi atins cu mâna fără protecție.", a: false, e: "Corect: arde pielea."}
+- {id: "rc5-b12", t: "tf", lectie: "acizii", sec: "formula", q: "HNO₃ este un hidracid.", a: false, e: "Corect: are oxigen, deci e oxiacid."}
+- {id: "rc5-b13", t: "tf", lectie: "acizii", sec: "calcule", q: "Masa molară a H₂SO₄ este 98 g/mol.", a: true, e: "2 + 32 + 64."}
+- {id: "rc5-b14", t: "tf", lectie: "sarurile", sec: "formula", q: "CaCO₃ este carbonat de calciu.", a: true, e: "Calcar, marmură."}
+- {id: "rc5-b15", t: "tf", lectie: "indicatori", sec: "indicatori", q: "Fenolftaleina e roz-violet în acizi.", a: false, e: "Corect: e incoloră în acizi."}
+- {id: "rc5-b16", t: "tf", lectie: "indicatori", sec: "ph", q: "Apa pură are pH 7.", a: true, e: "Neutră."}
+
+- {id: "rc5-c01", t: "fill", lectie: "substante-simple", sec: "simple", q: "Substanțele simple sunt ___ sau ___.", o: ["metale", "nemetale", "oxizi", "săruri"], a: ["metale", "nemetale"], e: "Clasificarea substanțelor simple."}
+- {id: "rc5-c02", t: "fill", lectie: "metale-nemetale", sec: "aliaje", q: "Oțelul este aliajul fierului cu ___, iar bronzul al cuprului cu ___.", o: ["carbon", "staniu", "zinc", "aluminiu"], a: ["carbon", "staniu"], e: "Fe + C; Cu + Sn."}
+- {id: "rc5-c03", t: "fill", lectie: "substante-compuse", sec: "clase", q: "Acizii conțin atomi de ___ și un radical ___.", o: ["hidrogen", "acid", "oxigen", "bazic"], a: ["hidrogen", "acid"], e: "HₙA."}
+- {id: "rc5-c04", t: "fill", lectie: "oxizii", sec: "formula", q: "Oxizii au formula generală ___ și conțin ___.", o: ["E₂Oₙ", "oxigen", "M(OH)ₙ", "hidrogen"], a: ["E₂Oₙ", "oxigen"], e: "Compuși binari ai oxigenului."}
+- {id: "rc5-c05", t: "fill", lectie: "bazele", sec: "formula", q: "Bazele conțin una sau mai multe grupe ___, iar numărul lor e egal cu ___ metalului.", o: ["hidroxid", "valența", "hidrogen", "masa"], a: ["hidroxid", "valența"], e: "M(OH)ₙ."}
+- {id: "rc5-c06", t: "fill", lectie: "sarurile", sec: "radicali", q: "Sărurile hidracizilor se numesc ___, iar ale acizilor cu terminația -ic se numesc ___.", o: ["cloruri", "săruri în -at", "săruri în -it", "oxizi"], a: ["cloruri", "săruri în -at"], e: "-ură / -at."}
+- {id: "rc5-c07", t: "fill", lectie: "indicatori", sec: "ph", q: "O soluție cu pH sub 7 este ___, iar una cu pH peste 7 este ___.", o: ["acidă", "bazică", "neutră", "concentrată"], a: ["acidă", "bazică"], e: "Scala pH."}
+
+- {id: "rc5-d01", t: "match", lectie: "substante-simple", sec: "alotropie", q: "Asociază substanța cu felul ei.", coloane: ["Substanța", "Felul"], pairs: [["fierul", "metal"], ["sulful", "nemetal"], ["oțelul", "aliaj"], ["apa", "substanță compusă"]], e: "Clasificări."}
+- {id: "rc5-d02", t: "match", lectie: "metale-nemetale", sec: "aliaje", q: "Asociază aliajul cu un component.", coloane: ["Aliaj", "Component"], pairs: [["bronz", "staniu"], ["oțel", "carbon"], ["duraluminiu", "magneziu"]], e: "Compoziția aliajelor."}
+- {id: "rc5-d03", t: "match", lectie: "oxizii", sec: "formula", q: "Asociază formula cu denumirea.", coloane: ["Formula", "Denumirea"], pairs: [["CaO", "oxid de calciu"], ["CO₂", "dioxid de carbon"], ["Fe₂O₃", "oxid de fier (III)"], ["SiO₂", "dioxid de siliciu"]], e: "Oxizi uzuali."}
+- {id: "rc5-d04", t: "match", lectie: "bazele", sec: "formula", q: "Asociază formula cu denumirea.", coloane: ["Formula", "Denumirea"], pairs: [["NaOH", "hidroxid de sodiu"], ["Ca(OH)₂", "hidroxid de calciu"], ["Al(OH)₃", "hidroxid de aluminiu"], ["KOH", "hidroxid de potasiu"]], e: "Baze uzuale."}
+- {id: "rc5-d05", t: "match", lectie: "acizii", sec: "formula", q: "Asociază formula cu denumirea.", coloane: ["Formula", "Denumirea"], pairs: [["HCl", "acid clorhidric"], ["H₂SO₄", "acid sulfuric"], ["HNO₃", "acid azotic"], ["H₃PO₄", "acid fosforic"]], e: "Acizi uzuali."}
+- {id: "rc5-d06", t: "match", lectie: "sarurile", sec: "formula", q: "Asociază formula cu denumirea.", coloane: ["Formula", "Denumirea"], pairs: [["NaCl", "clorură de sodiu"], ["CaCO₃", "carbonat de calciu"], ["CuSO₄", "sulfat de cupru"], ["KNO₃", "azotat de potasiu"]], e: "Săruri uzuale."}
+- {id: "rc5-d07", t: "match", lectie: "indicatori", sec: "indicatori", q: "Asociază soluția cu culoarea turnesolului.", coloane: ["Soluția", "Culoarea"], pairs: [["acid", "roșu"], ["bază", "albastru"], ["apă pură", "violet"]], e: "Turnesol."}
+
+- {id: "rc5-e01", t: "num", aplicatie: true, lectie: "metale-nemetale", sec: "aliaje", q: "Un obiect din bronz de 250 g conține 88% cupru. Câte grame de cupru conține?", a: 220, u: "g", e: "88 · 250 / 100 = 220 g."}
+- {id: "rc5-e02", t: "num", aplicatie: true, lectie: "oxizii", sec: "mase", q: "Câte grame de oxigen sunt în 112 g de CaO? (Ca = 40, O = 16)", a: 32, u: "g", e: "56 g CaO conțin 16 g O; 112 g conțin 32 g."}
+- {id: "rc5-e03", t: "num", aplicatie: true, lectie: "bazele", sec: "formula", q: "Care e masa molară a NaOH, în g/mol? (Na = 23, O = 16, H = 1)", a: 40, u: "g/mol", e: "23 + 16 + 1 = 40."}
+- {id: "rc5-e04", t: "num", aplicatie: true, lectie: "acizii", sec: "calcule", q: "Câți moli sunt în 196 g de H₂SO₄ (M = 98 g/mol)?", a: 2, u: "mol", e: "196 / 98 = 2 mol."}
+- {id: "rc5-e05", t: "num", aplicatie: true, lectie: "sarurile", sec: "formula", q: "Care e masa molară a Al₂(SO₄)₃, în g/mol? (Al = 27, S = 32, O = 16)", a: 342, u: "g/mol", e: "54 + 288 = 342."}
+- {id: "rc5-e06", t: "mcq", aplicatie: true, lectie: "indicatori", sec: "ph", q: "O soluție face turnesolul roșu și fenolftaleina incoloră. pH-ul ei este:", o: ["3", "7", "9", "13"], a: 0, e: "Turnesol roșu = acid, deci pH sub 7."}
+- {id: "rc5-e07", t: "mcq", aplicatie: true, lectie: "substante-compuse", sec: "clase", q: "Substanța Cu(NO₃)₂ face parte din clasa:", o: ["oxizilor", "bazelor", "acizilor", "sărurilor"], a: 3, e: "Metal + radical azotat."}

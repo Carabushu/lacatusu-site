@@ -1,0 +1,51 @@
+<div class="lab" id="lab-ph">
+<h3>Laborator: indicatori și pH</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ph-grid" role="group" aria-label="pH"></div>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Fenolftaleină: incoloră în mediu neutru și acid, roșu-carmin în mediu bazic. Turnesol: violet, roșu (acid), albastru (bazic).</p>
+</div>
+<style>
+#lab-ph .ph-grid{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+#lab-ph .ph-grid button{min-height:48px;min-width:48px;padding:6px 12px;font-size:1rem;border-radius:12px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;text-align:center}
+#lab-ph .ph-grid button[aria-pressed="true"]{border-color:var(--acc,#0b4f8a);background:rgba(11,79,138,.12);font-weight:700}
+#lab-ph .ph-grid .em{display:block;font-size:1.5rem;line-height:1.2}
+#lab-ph .ph-opt{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#lab-ph .ph-opt button{min-height:44px;padding:6px 12px;border-radius:10px;border:2px solid var(--line,#ccd);background:var(--card,#fff);color:inherit;cursor:pointer;font-size:1rem}
+#lab-ph .out{margin-top:8px}
+</style>
+<script>
+{
+const lab = document.getElementById('lab-ph'), grid = lab.querySelector('.ph-grid'), out = lab.querySelector('.out');
+const IT = [["1️⃣", "pH 1–2 (suc gastric)", "Mediu <b>acid</b>: turnesol roșu, fenolftaleină incoloră."], ["3️⃣", "pH 2–3 (oțet, suc de lămâie)", "Mediu <b>acid</b>: turnesol roșu, fenolftaleină incoloră."], ["7️⃣", "pH 7 (apă pură)", "Mediu <b>neutru</b>: turnesol violet, fenolftaleină incoloră."], ["9️⃣", "pH ≈ 9 (săpun, praf de copt)", "Mediu <b>bazic</b>: turnesol albastru, fenolftaleină roșu-carmin."], ["🔟", "pH ≈ 11 (soluție de amoniac)", "Mediu <b>bazic</b>: turnesol albastru, fenolftaleină roșu-carmin."], ["1️⃣", "pH ≈ 13 (soluție de NaOH)", "Mediu <b>bazic</b>: turnesol albastru, fenolftaleină roșu-carmin."]];
+const Q = [["Soluția cu pH = 4 este:", ["acidă", "neutră", "bazică", "saturată"], 0, "pH < 7: acidă."], ["Turnesolul în mediu bazic este:", ["roșu", "violet", "albastru", "incolor"], 2, "Albastru."], ["Fenolftaleina în mediu acid este:", ["roșu-carmin", "incoloră", "albastră", "galbenă"], 1, "Incoloră."], ["Apa pură are pH:", ["1", "7", "10", "14"], 1, "Neutră."], ["O soluție cu pH 2 este față de una cu pH 3:", ["de 10 ori mai acidă", "de 10 ori mai bazică", "la fel", "de 2 ori mai acidă"], 0, "Fiecare unitate = de 10 ori."], ["Soluția de săpun are pH:", ["sub 7", "7", "peste 7", "0"], 2, "Bazică."]];
+let joc = false;
+function esc(s){return String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
+function explora(sel) {
+  grid.innerHTML = IT.map((x, i) => `<button data-i="${i}" aria-pressed="${i === sel}"><span class="em" aria-hidden="true">${x[0]}</span>${esc(x[1])}</button>`).join('');
+  grid.querySelectorAll('[data-i]').forEach(b => b.addEventListener('click', () => { const i = +b.dataset.i; explora(i); out.innerHTML = `<b>${esc(IT[i][1])}.</b> ${IT[i][2]}`; grid.querySelector(`[data-i="${i}"]`).focus(); }));
+  if (sel < 0) out.innerHTML = 'Alege un pH și vezi culorile indicatorilor.';
+}
+let ord = [], k = 0, ok = 0, prima = true;
+function intreaba() {
+  grid.innerHTML = '';
+  if (k >= ord.length) { out.innerHTML = `<b>Gata: ${ok} din ${ord.length} din prima încercare.</b> Apasă din nou „Provocare” pentru altă ordine.`; return; }
+  const q = Q[ord[k]];
+  out.innerHTML = `<b>${k + 1} din ${ord.length}:</b> ${q[0]}<div class="ph-opt">${q[1].map((o, i) => `<button data-a="${i}">${esc(o)}</button>`).join('')}</div><div class="fb" style="margin-top:8px"></div>`;
+  out.querySelectorAll('[data-a]').forEach(b => b.addEventListener('click', () => {
+    const fb = out.querySelector('.fb');
+    if (+b.dataset.a === q[2]) {
+      if (prima) ok++; prima = true; out.querySelectorAll('[data-a]').forEach(x => x.disabled = true);
+      fb.innerHTML = `<span style="color:var(--good)">✔ Corect.</span> ${q[3]} <button class="nxt" style="min-height:44px;margin-left:6px">${k + 1 < ord.length ? 'Următoarea ▸' : 'Vezi scorul ▸'}</button>`;
+      fb.querySelector('.nxt').addEventListener('click', () => { k++; intreaba(); }); fb.querySelector('.nxt').focus();
+    } else { prima = false; b.disabled = true; fb.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Încearcă altă variantă.'; }
+  }));
+}
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  joc = b.dataset.m === 'joc';
+  if (joc) { ord = Q.map((x, i) => i).sort(() => Math.random() - .5).slice(0, 6); k = 0; ok = 0; prima = true; intreaba(); } else explora(-1);
+}));
+explora(-1);
+}
+</script>

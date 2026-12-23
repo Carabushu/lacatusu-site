@@ -1,0 +1,101 @@
+slug: substante-chimice
+titlu: "Recapitulare: Substanțe chimice"
+eticheta: "Chimie · Unitatea 5 · Recapitulare"
+intrebare: "Ești gata să pui orice substanță în cutia ei?"
+intro: "Recapitulăm tot din unitate: metale și nemetale, cele patru clase de substanțe compuse, formulele, denumirile și pH-ul. La final găsești **teste recapitulative cu notă**."
+durata: cam 30 de minute
+descriere: "Recapitulare chimie clasa a VII-a, unitatea Substanțe chimice: substanțe simple, oxizi, baze, acizi, săruri, indicatori și pH, cu teste recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Substanțe simple și patru clase de substanțe compuse">
+  <g stroke="#fff" stroke-width="4"><rect x="40" y="90" width="130" height="80" rx="12" fill="#e03131"/><rect x="230" y="90" width="130" height="80" rx="12" fill="#1971c2"/><rect x="40" y="200" width="130" height="80" rx="12" fill="#f08c00"/><rect x="230" y="200" width="130" height="80" rx="12" fill="#2f9e44"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-size="22" font-weight="700"><text x="105" y="140">oxizi</text><text x="295" y="140">baze</text><text x="105" y="250">acizi</text><text x="295" y="250">săruri</text><text x="200" y="335">recapitulare</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Câte clase de substanțe compuse anorganice ai învățat în unitate?"
+  variante: "a) Două · b) Patru · c) Șapte"
+  raspuns: |
+    **b)** **Patru**: oxizi, baze, acizi, săruri.
+sectiuni:
+- id: tabel
+  titlu: "Tabelul noțiunilor"
+  toc: Noțiuni
+  md: |
+    | Noțiunea | Ce reții | Exemple |
+    |---|---|---|
+    | substanțe simple | metale (conduc curentul, maleabile) și nemetale (în general izolatoare) | Fe, Al, S, O₂ |
+    | alotropie | același element, forme diferite | diamant, grafit |
+    | aliaje | amestecuri cu proprietăți metalice | bronz, oțel, duraluminiu |
+    | oxizi | E₂Oₙ | CaO, CO₂, Fe₂O₃ |
+    | baze | M(OH)ₙ | NaOH, Ca(OH)₂ |
+    | acizi | HₙA (hidracizi, oxiacizi) | HCl, H₂SO₄, HNO₃ |
+    | săruri | MₙAₘ | NaCl, CaCO₃, Al₂(SO₄)₃ |
+    | indicatori și pH | turnesol, fenolftaleină; pH < 7 / = 7 / > 7 | lămâie, apă, săpun |
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: evaluare
+  titlu: "Cum arată testul"
+  toc: Test
+  md: |
+    Testul din manual cere, pe scurt: **(1)** clasificarea unor substanțe, **(2)** scrierea formulelor cu regula în cruce, **(3)** denumiri, **(4)** calcule cu mase molare și rapoarte de mase, **(5)** culoarea indicatorilor, **(6)** o problemă cu moli.
+
+    :::rezolvat Exemplu rezolvat: ce metal?
+    Un hidroxid al unui metal divalent are raportul de mase metal : oxigen = 3 : 4. Care e metalul? (A: O = 16.)
+    - Formula: M(OH)₂, cu doi atomi de oxigen: m(O) = 2 · 16 = 32.
+    - Din 3 : 4 = m(M) : 32 rezultă m(M) = 24.
+    - Metalul cu masa atomică 24 e **magneziul**: Mg(OH)₂.
+    :::
+
+    :::randul Rândul tău: oxidul unui metal
+    Într-un oxid E₂O₃ raportul de mase metal : oxigen e 7 : 3 (O = 16). Care e masa atomică a metalului?
+    raspuns: 56
+    indiciu: În E₂O₃ sunt 3 atomi de oxigen (48) și 2 atomi de metal.
+    rezolvare: 2 · A : 48 = 7 : 3 → 2A = 112 → A = **56** (fier, Fe₂O₃).
+    :::
+
+    :::rezolvat Exemplu rezolvat: moli
+    Câți moli de NaCl se obțin din 4,6 g de sodiu? (A: Na = 23.)
+    - n(Na) = 4,6 / 23 = 0,2 mol.
+    - Un atom de sodiu dă o unitate NaCl.
+    - n(NaCl) = **0,2 mol**.
+    :::
+
+    Pregătit? Mergi la [testele recapitulative](teste-u5.html).
+
+    [[mini]]
+pe_scurt:
+- "**Metale** conductoare; **nemetale** izolatoare (mai puțin **grafitul**)."
+- "**Oxizi** E₂Oₙ, **baze** M(OH)ₙ, **acizi** HₙA, **săruri** MₙAₘ."
+- "Formulele se scriu cu **regula în cruce**; denumiri: oxid, hidroxid, acid, **-ură / -at / -it**."
+- "**Turnesol**: roșu în acid, albastru în bază; **fenolftaleina**: roz-violet în bază."
+- "**pH < 7** acid, **7** neutru, **> 7** bazic."
+greseli:
+- ["Toate substanțele cu oxigen sunt oxizi.", "Oxid = doar două elemente."]
+- ["Fenolftaleina e roz în acid.", "Incoloră în acid."]
+- ["Sulfuros și sulfuric sunt același acid.", "-os și -ic sunt acizi diferiți."]
+glosar:
+- [substanță compusă, "substanță formată din mai multe elemente"]
+- [oxid, "compus binar al oxigenului"]
+- [bază, "metal + grupe hidroxid"]
+- [acid, "hidrogen + radical acid"]
+- [sare, "metal + radical acid"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 5, recapitulare și evaluare."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [indicatori.html, "Lecția anterioară: Indicatori acido-bazici. Scala pH"]
+- [teste-u5.html, "Teste recapitulative: Substanțe chimice"]
+intrebari:
+- {id: "u5z-m1", at: tabel, sec: tabel, t: mcq, q: "Formula generală a bazelor:", o: ["M(OH)ₙ", "HₙA", "E₂Oₙ", "MₙAₘ"], a: 0, e: "Metal + OH."}
+- {id: "u5z-m2", at: tabel, sec: tabel, t: tf, q: "Grafitul conduce curentul electric.", a: true, e: "Excepția nemetalelor."}
+- {id: "u5z-m3", at: evaluare, sec: evaluare, t: num, q: "Câți moli sunt în 9,2 g de Na (Na = 23)? Răspunde în zecimi de mol (0,4 mol = 4).", a: 4, e: "9,2 / 23 = 0,4 mol = 4 zecimi."}
+- {id: "u5z-m4", at: evaluare, sec: evaluare, t: mcq, q: "Fenolftaleina într-o bază:", o: ["roz-violet", "roșie", "albastră", "incoloră"], a: 0, e: "Zmeurie."}
+- {id: "u5z-1", at: final, sec: tabel, t: mcq, q: "NaOH este:", o: ["oxid", "bază", "acid", "sare"], a: 1, e: "Metal + OH."}
+- {id: "u5z-2", at: final, sec: tabel, t: mcq, q: "CaCO₃ este:", o: ["oxid", "bază", "acid", "sare"], a: 3, e: "Carbonat de calciu."}
+- {id: "u5z-3", at: final, sec: tabel, t: match, q: "Asociază clasa cu exemplul.", pairs: [["oxid", "CO₂"], ["bază", "Ca(OH)₂"], ["acid", "HNO₃"], ["sare", "NaCl"]], e: "Cele patru clase."}
+- {id: "u5z-4", at: final, sec: tabel, t: tf, q: "Bronzul este o substanță pură.", a: false, e: "Corect: e aliaj, adică amestec."}
+- {id: "u5z-5", at: final, sec: evaluare, t: num, q: "Masa molară a H₂SO₄ (S = 32), în g/mol:", a: 98, e: "2 + 32 + 64 = 98."}
+- {id: "u5z-6", at: final, sec: evaluare, t: mcq, q: "Mg(OH)₂ conține raportul de mase Mg : O :", o: ["3 : 4", "1 : 1", "3 : 2", "24 : 17"], a: 0, e: "24 : 32 = 3 : 4."}
+- {id: "u5z-7", at: final, sec: evaluare, t: tf, q: "O soluție cu pH 3 e bazică.", a: false, e: "Corect: e acidă."}
+- {id: "u5z-8", at: final, sec: evaluare, t: mcq, q: "Formula sulfatului de aluminiu:", o: ["Al₂(SO₄)₃", "AlSO₄", "Al₃(SO₄)₂", "Al₂S₃"], a: 0, e: "Regula în cruce."}

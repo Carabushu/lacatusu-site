@@ -1,0 +1,119 @@
+slug: acizii
+titlu: "Acizi"
+eticheta: "Chimie · Unitatea 5 · Lecția 6 din 8"
+intrebare: "De ce lămâia e acră, iar acidul din baterii poate găuri hainele?"
+intro: "**Acizii** au hidrogen și un **radical acid**. Afli formula lor, cum se împart în hidracizi și oxiacizi, cum se denumesc și cum se diluează în siguranță."
+durata: cam 30 de minute
+descriere: "Acizi, chimie clasa a VII-a: formula HₙA, hidracizi și oxiacizi, denumire, HCl, H₂SO₄, HNO₃, diluarea acizilor în siguranță."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Formula generală a acizilor HnA, cu hidrogenul și radicalul acid">
+  <circle cx="120" cy="190" r="50" fill="#f08c00" stroke="#fff" stroke-width="5"/>
+  <rect x="200" y="135" width="150" height="110" rx="18" fill="#e03131" stroke="#fff" stroke-width="5"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" text-anchor="middle" font-weight="700"><text x="120" y="200" font-size="30">H</text><text x="275" y="200" font-size="30">A</text><text x="200" y="320" font-size="28">HₙA</text><text x="200" y="85" font-size="20">acid</text></g>
+  </svg>
+desen_note:
+  "acid": "Substanță formată din atomi de hidrogen și un radical acid."
+  "HₙA": "Formula generală a acizilor: n e numărul atomilor de hidrogen, egal cu valența radicalului acid A."
+ghiceste:
+  intrebare: "Cum se diluează un acid concentrat, ca să fie sigur?"
+  variante: "a) Se toarnă apă peste acid · b) Se toarnă acidul, încet, în apă · c) Nu contează ordinea"
+  raspuns: |
+    **b)** Acidul se toarnă **încet, în apă**, amestecând. Invers, apa se poate încălzi brusc și stropii de acid pot sări.
+sectiuni:
+- id: formula
+  titlu: "Formula și clasificarea acizilor"
+  toc: Formula
+  md: |
+    **Acizii** sunt substanțe formate din **atomi de hidrogen** și un **radical acid** (A). Formula generală: **HₙA**, unde n = numărul atomilor de hidrogen = valența radicalului acid.
+
+    Se clasifică după conținutul în oxigen:
+    - **hidracizi** (fără oxigen): HCl, HBr, HI, H₂S;
+    - **oxiacizi** (cu oxigen): H₂SO₄, H₂SO₃, HNO₃, H₃PO₄, H₂CO₃.
+
+    **Denumirea hidracizilor:** „acid” + numele nemetalului cu terminația **-hidric**: HCl = acid clorhidric, H₂S = acid sulfhidric.
+
+    **Denumirea oxiacizilor:** terminația **-ic** (mai mult oxigen) sau **-os** (mai puțin): H₂SO₄ = acid sulfuric, H₂SO₃ = acid sulfuros, HNO₃ = acid azotic, H₃PO₄ = acid fosforic, H₂CO₃ = acid carbonic.
+
+    :::sortare Hidracid sau oxiacid?
+    cutii: hidracid | oxiacid
+    - HCl | 1 | Fără oxigen.
+    - H₂S | 1 | Fără oxigen.
+    - HBr | 1 | Fără oxigen.
+    - H₂SO₄ | 2 | Conține oxigen.
+    - HNO₃ | 2 | Conține oxigen.
+    - H₃PO₄ | 2 | Conține oxigen.
+    - H₂CO₃ | 2 | Conține oxigen.
+    :::
+
+    [[lab clase]]
+
+    [[mini]]
+- id: calcule
+  titlu: "Calcule cu acizi"
+  toc: Calcule
+  md: |
+    Masa molară și raportul de mase se calculează ca la celelalte formule. Pentru H₂SO₄ (H = 1, S = 32, O = 16): M = 2 · 1 + 32 + 4 · 16 = **98 g/mol**.
+
+    :::rezolvat Exemplu rezolvat: raport de mase
+    Care e raportul de mase H : S : O în H₂SO₄? (A: H = 1, S = 32, O = 16.)
+    - 2 atomi de H: 2 · 1 = 2.
+    - 1 atom de S: 32.
+    - 4 atomi de O: 4 · 16 = 64.
+    - Raport: 2 : 32 : 64 = **1 : 16 : 32**.
+    :::
+
+    :::randul Rândul tău: acidul sulfuros
+    Ce masă molară are H₂SO₃, în g/mol? (A: H = 1, S = 32, O = 16.)
+    raspuns: 82 | g/mol
+    indiciu: M = 2 · 1 + 32 + 3 · 16.
+    rezolvare: 2 + 32 + 48 = **82 g/mol**.
+    :::
+
+    [[mini]]
+- id: siguranta
+  titlu: "Proprietăți și siguranță"
+  toc: Siguranță
+  md: |
+    Acizii au gust **acru** (ca lămâia sau oțetul: aici e vorba de acizi slabi, care se pot gusta; în laborator nu se gustă nimic) și **înroșesc** hârtia de turnesol albastră.
+
+    :::box Siguranță
+    Acizii concentrați (H₂SO₄, HCl, HNO₃) **ard pielea și hainele**. **Diluarea**: acidul se toarnă **încet în apă**, niciodată invers. Se lucrează cu ochelari și mănuși, la indicațiile profesorului.
+    :::
+
+    **Utilizări:** HCl în stomac (suc gastric) și la curățare; H₂SO₄ în baterii și îngrășăminte; HNO₃ la îngrășăminte; H₃PO₄ în băuturi acidulate (cola); H₂CO₃ în apa minerală.
+
+    [[mini]]
+pe_scurt:
+- "**Acizii**: atomi de **hidrogen** + **radical acid**; formula **HₙA**."
+- "**Hidracizi** (fără oxigen: HCl, H₂S) și **oxiacizi** (H₂SO₄, HNO₃, H₃PO₄, H₂CO₃)."
+- "Denumire: hidracizi **-hidric** (acid clorhidric); oxiacizi **-ic** sau **-os** (acid sulfuric, acid sulfuros)."
+- "H₂SO₄: M = **98 g/mol**, raport de mase H : S : O = **1 : 16 : 32**."
+- "Diluare: acidul se toarnă **în apă**, nu invers."
+greseli:
+- ["Apa se toarnă peste acidul concentrat.", "Acidul se toarnă încet în apă."]
+- ["HNO₃ e hidracid.", "Are oxigen: e oxiacid."]
+- ["H₂SO₃ și H₂SO₄ sunt același acid.", "Sulfuros și sulfuric sunt acizi diferiți."]
+glosar:
+- [acid, "substanță formată din hidrogen și un radical acid"]
+- [radical acid, "atomul sau grupul de atomi legat de hidrogen în acid"]
+- [hidracid, "acid fără oxigen"]
+- [oxiacid, "acid care conține oxigen"]
+surse:
+- "Manualul de chimie pentru clasa a VII-a, Unitatea 5, lecția „Acizi”."
+- "Desenul și laboratorul sunt făcute special pentru această pagină."
+linkuri_subsol:
+- [bazele.html, "Lecția anterioară: Baze"]
+- [sarurile.html, "Lecția următoare: Săruri"]
+intrebari:
+- {id: "u5f-m1", at: formula, sec: formula, t: mcq, q: "HCl se numește:", o: ["acid clorhidric", "acid cloric", "clorură de hidrogen sodică", "oxid de clor"], a: 0, e: "Hidracid: -hidric."}
+- {id: "u5f-m2", at: formula, sec: formula, t: tf, q: "H₂SO₄ este un hidracid.", a: false, e: "Corect: e oxiacid."}
+- {id: "u5f-m3", at: calcule, sec: calcule, t: num, q: "Masa molară a HNO₃ (H = 1, N = 14, O = 16), în g/mol:", a: 63, e: "1 + 14 + 48 = 63."}
+- {id: "u5f-m4", at: siguranta, sec: siguranta, t: mcq, q: "La diluare:", o: ["acidul în apă", "apa în acid", "nu contează", "se amestecă uscat"], a: 0, e: "Acidul se toarnă încet în apă."}
+- {id: "u5f-1", at: final, sec: formula, t: mcq, q: "Formula generală a acizilor:", o: ["HₙA", "M(OH)ₙ", "E₂Oₙ", "MₙAₘ"], a: 0, e: "Hidrogen + radical acid."}
+- {id: "u5f-2", at: final, sec: formula, t: mcq, q: "H₃PO₄ se numește:", o: ["acid fosforic", "acid fosforos", "acid fosfhidric", "oxid de fosfor"], a: 0, e: "Oxiacid cu -ic."}
+- {id: "u5f-3", at: final, sec: formula, t: match, q: "Asociază formula cu denumirea.", pairs: [["H₂S", "acid sulfhidric"], ["H₂SO₄", "acid sulfuric"], ["HNO₃", "acid azotic"], ["H₂CO₃", "acid carbonic"]], e: "Denumirile acizilor."}
+- {id: "u5f-4", at: final, sec: formula, t: tf, q: "H₂S nu conține oxigen.", a: true, e: "E hidracid."}
+- {id: "u5f-5", at: final, sec: calcule, t: num, q: "Masa molară a H₂SO₄ (S = 32), în g/mol:", a: 98, e: "2 + 32 + 64 = 98."}
+- {id: "u5f-6", at: final, sec: calcule, t: mcq, q: "Raportul de mase H : S : O în H₂SO₄:", o: ["1 : 16 : 32", "2 : 1 : 4", "1 : 32 : 64", "2 : 16 : 16"], a: 0, e: "2 : 32 : 64 = 1 : 16 : 32."}
+- {id: "u5f-7", at: final, sec: siguranta, t: tf, q: "Acizii concentrați pot arde pielea.", a: true, e: "Se folosesc mănuși și ochelari."}
+- {id: "u5f-8", at: final, sec: siguranta, t: mcq, q: "Acidul fosforic se găsește în:", o: ["cola", "oțet", "apă minerală", "baterii"], a: 0, e: "H₃PO₄ în băuturi acidulate."}
