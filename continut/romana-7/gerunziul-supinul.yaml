@@ -1,0 +1,122 @@
+slug: gerunziul-supinul
+titlu: "Forme verbale nepersonale: gerunziul și supinul"
+eticheta: "Limba română · Unitatea 2 · Lecția 12 din 15"
+intrebare: "Ce au în comun „plângând”, „de făcut” și „a pleca”, dacă niciunul nu are persoană sau număr?"
+intro: "Încheiem cele patru forme verbale **nepersonale**: după **infinitiv** și **participiu**, vin **gerunziul** (*mergând*) și **supinul** (*de făcut*). Înveți cum le recunoști, ce **funcții** au și cum se **neagă**."
+durata: cam 30 de minute
+descriere: "Gerunziul și supinul în clasa a VII-a: sufixele -ând și -ind, forma negativă, funcții sintactice (circumstanțial de mod, de timp, atribut verbal, complement direct), supinul cu prepoziție și participiu, exemple din Popa Tanda."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un om care merge cu un rucsac, lăsând în urmă o urmă de pași">
+  <circle cx="210" cy="110" r="36" fill="#fff"/><rect x="180" y="150" width="62" height="100" rx="22" fill="#fff"/>
+  <path d="M195 250 L170 320 M228 250 L255 320" stroke="#fff" stroke-width="18" stroke-linecap="round"/><rect x="150" y="160" width="36" height="70" rx="10" fill="#ffd166"/>
+  <g fill="#10131a" opacity=".55"><ellipse cx="60" cy="350" rx="16" ry="8"/><ellipse cx="110" cy="338" rx="16" ry="8"/><ellipse cx="160" cy="350" rx="16" ry="8"/></g></svg>
+ghiceste:
+  intrebare: "Care cuvânt este gerunziu?"
+  variante: "a) citind · b) citit · c) de citit"
+  raspuns: |
+    **a)** **Citind** are sufixul **-ind**: **gerunziu**. *Citit* este participiu, iar *de citit* este **supin** (prepoziție + participiu).
+sectiuni:
+- id: gerunziul
+  titlu: "Gerunziul"
+  toc: Gerunziul
+  md: |
+    **Gerunziul** denumește o **acțiune în desfășurare**, fără referire precisă la momentul vorbirii. **Sufixele**: **-ând** (*lucrând, mergând, hotărând*) și **-ind** (*muncind, fugind, subliniind*).
+
+    **Forma negativă** se face cu **ne‑** (*neauzind*), iar între ne‑ și gerunziu poate intra **mai** (*nemaiauzind*). Gerunziul poate primi **clitice** după el (*văzându‑mă*, *văzând‑o*). Dacă se acordă cu un substantiv (*buzele tremurânde*), devine **gerunziu acordat** (adjectiv).
+
+    **Funcții sintactice** (exemple scrise de noi, după modelul manualului):
+
+    :::cards
+    **circumstanțial de mod** *Cântă atingând clapele cu grație.*
+    **circumstanțial de timp** *Trecând prin parc, a văzut‑o pe Maria.*
+    **atribut verbal** *Cu hainele fluturând, alerga spre pădure.*
+    **complement direct** *Văd fulgerând în noapte.*
+    :::
+
+    Slavici folosește des gerunziul: „Școlile cele mari nu se fac numai iac‑așa, **mergând** și **venind**.”
+
+    :::rezolvat Exemplu rezolvat: analiza gerunziului
+    „Părintele a plecat, mergând încet.” (scrisă de noi) Analizează „mergând”.
+    - Verbul este **a merge**, **predicativ**.
+    - Este din **conjugarea a III‑a**, la **gerunziu** (sufixul -ând).
+    - Arată **cum** pleacă, deci este **circumstanțial de mod**.
+    :::
+
+    :::randul Rândul tău: gerunziul
+    Care este gerunziul verbului „a munci”?
+    raspuns: muncind
+    indiciu: „A munci” e din conjugarea a IV‑a: sufixul -ind.
+    rezolvare: *munc-* + **-ind** = **muncind**.
+    :::
+
+    [[mini]]
+- id: supinul
+  titlu: "Supinul"
+  toc: Supinul
+  md: |
+    **Supinul** denumește o acțiune, ca infinitivul. Este alcătuit din **prepoziție + participiu**. Prepozițiile pot fi: **de**, **din**, **după**, **la**, **pentru** etc. Are formă **afirmativă** (*Justificarea ei este de înțeles.*) și **negativă** (*de neînțeles*).
+
+    **Funcții sintactice**:
+
+    :::cards
+    **subiect** *De spus e ușor, de făcut e mai greu.*
+    **nume predicativ** *Îndemnul lui este de urmat.*
+    **atribut verbal** *cartofi de copt, cartofi de fiert*
+    **complement direct** *Am terminat de citit.*
+    **complement prepozițional** *M‑am plictisit de așteptat în stație.*
+    :::
+
+    :::rezolvat Exemplu rezolvat: supinul
+    „Am o carte de citit.” (scrisă de noi) Ce formă este „de citit”?
+    - Are prepoziția **de** și participiul **citit**.
+    - Arată acțiunea, ca un infinitiv, și determină substantivul „carte”.
+    - Deci este **supin**, cu funcția de **atribut verbal**.
+    :::
+
+    :::randul Rândul tău: ce formă e?
+    Cum se numește forma verbală „de rezolvat” din „Mai am trei probleme de rezolvat”?
+    raspuns: supin / supinul
+    indiciu: E alcătuită din prepoziție + participiu.
+    rezolvare: **De** + participiul **rezolvat** = **supin** (atribut verbal pentru „probleme”).
+    :::
+
+    [[lab gerunziu]]
+
+    [[mini]]
+pe_scurt:
+- "**Gerunziul** arată o acțiune **în desfășurare**; sufixele **-ând** și **-ind**; negativ cu **ne‑**."
+- "Gerunziul are funcții de **circumstanțial de mod**, **circumstanțial de timp**, **atribut verbal**, **complement direct**."
+- "**Supinul** = **prepoziție** (de, la, din, după, pentru) + **participiu**."
+- "Funcțiile supinului: **subiect**, **nume predicativ**, **atribut verbal**, **complement direct**, **complement prepozițional**."
+- "Negativul supinului: *de neînțeles*."
+- "Gerunziu, supin, infinitiv, participiu = cele patru forme **nepersonale**."
+greseli:
+- ["Gerunziul are doar sufixul -ând.", "Are și **-ind** (*muncind*)."]
+- ["Supinul se formează cu infinitiv.", "Se formează cu **prepoziție + participiu**."]
+- ["Gerunziul nu poate fi negat.", "Se neagă cu **ne‑**: *neauzind*."]
+- ["„De citit” e participiu.", "E **supin**: are prepoziția de înainte."]
+glosar:
+- [gerunziu, "formă nepersonală cu sufixul -ând sau -ind; acțiune în desfășurare"]
+- [supin, "formă nepersonală: prepoziție + participiu (de făcut)"]
+- [circumstanțial de mod, "arată cum se desfășoară o acțiune"]
+- [circumstanțial de timp, "arată când se desfășoară o acțiune"]
+- [clitic, "cuvânt scurt (pronume) lipit de verb: văzându‑mă"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 12 (Gerunziul, Supinul)."
+- "Ioan Slavici, *Popa Tanda* (1875), domeniu public."
+linkuri_subsol:
+- [infinitiv-participiu.html, "Lecția anterioară: Infinitivul și participiul"]
+- [posibilitati-combinatorii.html, "Lecția următoare: Posibilități combinatorii ale verbului. Circumstanțialul de cauză"]
+intrebari:
+- {id: "ro2l-m1", at: gerunziul, sec: gerunziul, t: mcq, q: "Care este gerunziul verbului „a fugi”?", o: ["fugind", "fugând", "fugit", "de fugit"], a: 0, e: "Conjugarea a IV‑a: -ind."}
+- {id: "ro2l-m2", at: gerunziul, sec: gerunziul, t: tf, q: "„Trecând prin parc, a văzut‑o pe Maria” conține un gerunziu cu funcție de circumstanțial de timp.", a: true, e: "Arată când a văzut‑o."}
+- {id: "ro2l-m3", at: gerunziul, sec: gerunziul, t: mcq, q: "Forma negativă a gerunziului „auzind” este:", o: ["neauzind", "nu auzind", "deauzind", "auzind‑ne"], a: 0, e: "Prefixul ne‑."}
+- {id: "ro2l-m4", at: supinul, sec: supinul, t: mcq, q: "Supinul este alcătuit din:", o: ["prepoziție + participiu", "prepoziție + infinitiv", "auxiliar + participiu", "să + infinitiv"], a: 0, e: "De terminat, la făcut, pentru auzit."}
+- {id: "ro2l-m5", at: supinul, sec: supinul, t: tf, q: "„De neînțeles” este forma negativă a supinului.", a: true, e: "Se neagă cu ne‑ la participiu."}
+- {id: "ro2l-1", at: final, sec: gerunziul, t: match, q: "Potrivește forma cu felul ei.", pairs: [["mergând", "gerunziu"], ["de făcut", "supin"], ["a pleca", "infinitiv"], ["citit", "participiu"]], e: "Cele patru forme nepersonale."}
+- {id: "ro2l-2", at: final, sec: gerunziul, t: mcq, q: "În „Cântă atingând clapele”, „atingând” este:", o: ["circumstanțial de mod", "subiect", "atribut verbal", "nume predicativ"], a: 0, e: "Arată cum cântă."}
+- {id: "ro2l-3", at: final, sec: supinul, t: mcq, q: "În „Am terminat de scris”, „de scris” este:", o: ["complement direct", "subiect", "atribut verbal", "nume predicativ"], a: 0, e: "Răspunde la „ce am terminat?”."}
+- {id: "ro2l-4", at: final, sec: supinul, t: tf, q: "Supinul poate fi subiect: „De spus e ușor”.", a: true, e: "Da, de spus este subiect."}
+- {id: "ro2l-5", at: final, sec: gerunziul, t: fill, q: "Gerunziul are sufixele ___ și ___.", a: ["-ând", "-ind"], o: ["-ând", "-ind", "-at", "-it"], e: "Mergând, muncind."}
+- {id: "ro2l-6", at: final, sec: gerunziul, t: tf, q: "Gerunziul poate primi clitice: „văzându‑mă”.", a: true, e: "Clitice pronominale după verb."}
+- {id: "ro2l-7", at: final, sec: supinul, t: mcq, q: "Care prepoziție NU poate intra în alcătuirea supinului?", o: ["fără", "de", "la", "pentru"], a: 0, e: "De, din, după, la, pentru etc."}

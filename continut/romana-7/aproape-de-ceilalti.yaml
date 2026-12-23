@@ -1,0 +1,128 @@
+slug: aproape-de-ceilalti
+titlu: "Recapitulare: Aproape de ceilalți"
+eticheta: "Limba română · Unitatea 2 · Recapitulare și evaluare"
+intrebare: "Ce rămâne după șase luni de poveste, gramatică și valori: ce ai învățat despre ceilalți și despre limbă?"
+intro: "Aici strângi **unitatea 2** într-un loc: noțiunile de lectură, comunicare și gramatică, **proiectul de grup** „Valorile mele, valorile comunității” și felul în care arată **recapitularea** și **evaluarea** din manual. Apoi exersezi la **testele recapitulative** ale unității."
+durata: cam 35 de minute
+descriere: "Recapitulare Limba română clasa a VII-a, unitatea 2 Aproape de ceilalți: text narativ, personaj, conflict, verb, moduri, forme nepersonale, circumstanțiale de cauză și scop, caracterizare, proiect de grup și model de evaluare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Mai multe siluete de oameni în cerc, ținându-se de mână în jurul unei inimi">
+  <path d="M200 270 C130 220 130 170 165 155 C185 148 200 160 200 175 C200 160 215 148 235 155 C270 170 270 220 200 270Z" fill="#ffd166"/>
+  <g fill="#fff"><circle cx="90" cy="150" r="22"/><rect x="72" y="176" width="36" height="52" rx="14"/><circle cx="310" cy="150" r="22"/><rect x="292" y="176" width="36" height="52" rx="14"/><circle cx="150" cy="320" r="22"/><rect x="132" y="346" width="36" height="46" rx="14"/><circle cx="250" cy="320" r="22"/><rect x="232" y="346" width="36" height="46" rx="14"/></g>
+  <path d="M108 190 Q150 120 200 100 Q250 120 292 190" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="2 12" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "Care este ordinea corectă a pașilor într-o caracterizare scrisă?"
+  variante: "a) concluzie, introducere, trăsături · b) introducere, trăsături fizice și morale, comparație, concluzie · c) comparație, concluzie, introducere"
+  raspuns: |
+    **b)** Se pornește de la **introducere** (identitate, statut), apoi **trăsăturile**, apoi **comparația**, iar la sfârșit **concluzia** cu valorile și părerea ta.
+sectiuni:
+- id: notiuni
+  titlu: "Noțiunile unității"
+  toc: Noțiuni
+  md: |
+    :::cards
+    **Lectură** **Textul narativ**: narator, narațiune, descriere, dialog. **Momentele**: situație inițială, element declanșator, desfășurare, punct culminant, deznodământ, situație finală. **Personaj**: caracterizare **directă** și **indirectă**, **repetiția**; **conflict exterior** și **interior**; personaj **simplu** și **complex**.
+    **Comunicare orală** **Fapte** (se verifică) și **opinii** (păreri); **text explicativ**: De ce? Pentru că… / Cum? Astfel…
+    **Interculturalitate** Cinci vecini; împrumuturi; minorități; **aisbergul cultural**.
+    **Limba română** **Verb**: predicativ, auxiliar, copulativ; **predicat** verbal/nominal; **locuțiune verbală**; **moduri** (indicativ, imperativ, conjunctiv, condițional‑optativ); **forme nepersonale** (infinitiv, participiu, gerunziu, supin); **circumstanțial de cauză** și **de scop**.
+    **Redactare** **Caracterizarea personajului**: plan, ciornă, revizie.
+    :::
+
+    :::rezolvat Exemplu rezolvat: analiza unui predicat
+    Analizează „Piticul a devenit vrednic.” (scrisă de noi)
+    - **A devenit** este verb **copulativ** (întotdeauna copulativ), la **indicativ perfect compus**, persoana a III‑a, singular.
+    - **Vrednic** este **numele predicativ** (adjectiv).
+    - Împreună: **a devenit vrednic** = **predicat nominal**.
+    :::
+
+    :::randul Rândul tău: participiul
+    Care este participiul verbului „a găsi”?
+    raspuns: găsit
+    indiciu: „A găsi” e din conjugarea a IV‑a, cu sufixul -it.
+    rezolvare: *găs-* + **-it** = **găsit**.
+    :::
+
+    [[lab recapitulare]]
+
+    [[mini]]
+- id: proiect
+  titlu: "Proiectul de grup: Valorile mele, valorile comunității"
+  toc: Proiect
+  md: |
+    Lucrezi în **grupe de 4–5 elevi**, în trei săptămâni. Fiecare grupă primește o **comunitate** (de exemplu o etnie sau un cult din regiunea ta) și face **două materiale**: un **poster** cu **diamantul valorilor** comunității și o **prezentare digitală** cu **activități de voluntariat** prin care viața comunității poate fi îmbunătățită.
+
+    :::chain
+    - **Săptămâna I**: împărțiți **responsabilitățile** (documentare, poster, prezentare, cine prezintă) și căutați domenii de voluntariat.
+    - **Săptămâna II**: fiecare spune ce a descoperit; alegeți cele mai bune idei; pregătiți cele două materiale.
+    - **Săptămâna III**: prezentați proiectul, discutați ce e comun și ce e diferit între comunități și evaluați proiectele pe baza grilei.
+    :::
+
+    **Tipuri de voluntari** (din manual): voluntarul **medic**, **verde** (reciclare), **translator**, **jurnalist**, **profesor**, **multimedia**, **grafician**. Posterul trebuie să prezinte valorile **clar și fără stereotipuri**.
+
+    :::box Fără stereotipuri
+    A spune „toți din comunitatea X sunt la fel” este un stereotip. Fiecare om e diferit; valorile unei comunități se află vorbind cu oameni din ea și citind surse de încredere.
+    :::
+
+    [[mini]]
+- id: evaluare
+  titlu: "Cum arată recapitularea și evaluarea"
+  toc: Evaluare
+  md: |
+    **Recapitularea** din manual pornește de la un fragment din **Povestea ceasului cu inimă** de **Vladimir Colin**: un ceasornicar găsește în pădure un ceas minunat fără pitic; împăratul îl cumpără și nu mai are răbdare cu nevoiașii, pentru că piticul cu inimă pune ceasul să meargă altfel pentru ei; boierii se plâng, iar un ceasornicar rău face un **pitic de fier, fără inimă**. Textul are **trei episoade** legate prin înlănțuire. Cerințele: titluri pentru episoade, indicii de timp și spațiu (vagi, ca în povești), personaje (care fac bine / care fac rău), diagramă Venn între cei doi ceasornicari, trăsăturile împăratului și ale piticului, **repetiția** din replică, predicat verbal și nominal, forme nepersonale, locuțiuni verbale, complemente și circumstanțiale (cu **cauză** și **scop**), apoi **caracterizarea piticului**, în 15–20 de rânduri.
+
+    **Evaluarea** are două părți:
+
+    :::cards
+    **A. 60 de puncte** zece cerințe de câte 6 puncte: predicat verbal și nominal, locuțiune verbală, felul complementelor, felul circumstanțialelor, asociere de personaje, o trăsătură a unui personaj, alegere de variantă, două trăsături cu mijlocul de caracterizare, o opinie despre cei care îi ajută pe alții (6–10 rânduri).
+    **B. 30 de puncte** **caracterizarea unui personaj**, de cel puțin **200 de cuvinte**, cu structură, coerență, corectitudine și așezare în pagină.
+    :::
+
+    La aceste puncte se adaugă **10 puncte din oficiu**.
+
+    :::rezolvat Exemplu rezolvat: felul circumstanțialelor
+    „A sărit iute din pat dimineața.” (scrisă de noi) Precizează felul circumstanțialelor.
+    - **Cum** a sărit? **iute** → circumstanțial de **mod**.
+    - **De unde** a sărit? **din pat** → circumstanțial de **loc**.
+    - **Când**? **dimineața** → circumstanțial de **timp**.
+    :::
+
+    Acum te poți testa cu cele **10 teste recapitulative** (câte 10 întrebări, notă de la 1 la 10): **[Testele unității 2](teste-u2.html)**.
+
+    [[mini]]
+pe_scurt:
+- "**Textul narativ**: narator, narațiune, descriere, dialog; **momentele**: situație inițială → declanșator → desfășurare → **punct culminant** → deznodământ → situație finală."
+- "**Personajul**: caracterizare **directă** și **indirectă**; **conflict** exterior și interior; personaj **simplu** și **complex**."
+- "**Fapte** (se verifică) și **opinii** (păreri); **text explicativ** cu De ce? Pentru că… / Cum? Astfel…"
+- "**Verbul**: predicativ, **auxiliar**, **copulativ**; **predicat** verbal și nominal; **locuțiune verbală**."
+- "**Moduri**: indicativ, imperativ, conjunctiv, condițional‑optativ; **forme nepersonale**: infinitiv, participiu, gerunziu, supin."
+- "**Circumstanțial de cauză** (din ce cauză?) și **de scop** (în ce scop?); **caracterizarea** are cel puțin 200 de cuvinte la test."
+greseli:
+- ["Recapitularea înseamnă să citești tot manualul.", "E mai eficient să repeți **noțiunile** și să rezolvi **teste**."]
+- ["La caracterizare povestești toată acțiunea.", "Alegi trăsături și le dovedești cu exemple."]
+- ["Cauza și scopul se confundă.", "Cauza arată **ce a provocat** acțiunea; scopul, **ce urmărești**."]
+- ["„Aș veni” este conjunctiv.", "Este **condițional‑optativ** prezent."]
+glosar:
+- [recapitulare, "reluarea noțiunilor învățate, pentru a le fixa"]
+- [evaluare, "verificarea a ceea ce ai învățat, cu punctaj"]
+- [diamantul valorilor, "schemă în care îți așezi valorile importante"]
+- [voluntariat, "ajutor dat altora, fără plată"]
+- [stereotip, "idee gata făcută și nedreaptă despre un grup de oameni"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II (Proiect de grup, Recapitulare, Evaluare)."
+- "Vladimir Colin, *Povestea ceasului cu inimă*: fragmentul din manual, rezumat de noi."
+linkuri_subsol:
+- [caracterizarea-personajului.html, "Lecția anterioară: Caracterizarea personajului"]
+- [teste-u2.html, "Testele recapitulative ale unității 2"]
+intrebari:
+- {id: "ro2z-m1", at: notiuni, sec: noțiuni, t: mcq, q: "Care este momentul de maximă tensiune al unei narațiuni?", o: ["punctul culminant", "situația inițială", "deznodământul", "elementul declanșator"], a: 0, e: "De la el povestea se îndreaptă spre rezolvare."}
+- {id: "ro2z-m2", at: notiuni, sec: noțiuni, t: mcq, q: "„Aș pleca” este la modul:", o: ["condițional‑optativ", "conjunctiv", "imperativ", "indicativ"], a: 0, e: "A avea + infinitiv."}
+- {id: "ro2z-m3", at: notiuni, sec: noțiuni, t: tf, q: "Gerunziul, supinul, infinitivul și participiul sunt forme verbale nepersonale.", a: true, e: "Nu au persoană și număr."}
+- {id: "ro2z-m4", at: proiect, sec: proiect, t: tf, q: "Posterul proiectului trebuie să evite stereotipurile.", a: true, e: "Fiecare om e diferit."}
+- {id: "ro2z-m5", at: evaluare, sec: evaluare, t: mcq, q: "Câte puncte se acordă din oficiu la evaluare?", o: ["10", "6", "30", "60"], a: 0, e: "60 + 30 + 10 = 100."}
+- {id: "ro2z-1", at: final, sec: notiuni, t: match, q: "Potrivește noțiunea cu exemplul.", pairs: [["circumstanțial de scop", "pentru a ajuta"], ["circumstanțial de cauză", "de bucurie"], ["supin", "de făcut"], ["gerunziu", "mergând"]], e: "Noțiuni din lecțiile 11–14."}
+- {id: "ro2z-2", at: final, sec: notiuni, t: mcq, q: "Care verb este copulativ?", o: ["a deveni", "a citi", "a merge", "a scrie"], a: 0, e: "A deveni cere mereu un nume predicativ."}
+- {id: "ro2z-3", at: final, sec: notiuni, t: tf, q: "Personajul complex evoluează și surprinde.", a: true, e: "Personajul simplu rămâne egal cu sine."}
+- {id: "ro2z-4", at: final, sec: proiect, t: mcq, q: "Câte săptămâni ia proiectul de grup?", o: ["trei", "una", "zece", "două zile"], a: 0, e: "Săptămâna I, II și III."}
+- {id: "ro2z-5", at: final, sec: evaluare, t: mcq, q: "Câte cuvinte trebuie să aibă, cel puțin, caracterizarea de la evaluare?", o: ["200", "20", "2000", "50"], a: 0, e: "Subiectul B are 30 de puncte."}
+- {id: "ro2z-6", at: final, sec: evaluare, t: tf, q: "Evaluarea are două părți: A (60 de puncte) și B (30 de puncte).", a: true, e: "Plus 10 puncte din oficiu."}
+- {id: "ro2z-7", at: final, sec: notiuni, t: mcq, q: "Care este participiul verbului „a vorbi”?", o: ["vorbit", "vorbat", "vorbind", "de vorbit"], a: 0, e: "Conjugarea a IV‑a: -it."}

@@ -1,0 +1,118 @@
+slug: personajul
+titlu: "Personajul. Mijloacele de caracterizare. Repetiția"
+eticheta: "Limba română · Unitatea 2 · Lecția 3 din 15"
+intrebare: "Cum afli cum este un om: din ce spune despre el altcineva sau din ce face el?"
+intro: "Un personaj se cunoaște în două feluri: **direct** (cineva spune cum este) și **indirect** (se vede din faptele, vorbele, numele lui). Înveți **mijloacele de caracterizare**, **repetiția** ca figură de stil și le aplici părintelui Trandafir."
+durata: cam 25 de minute
+descriere: "Personajul și mijloacele de caracterizare în clasa a VII-a: caracterizare directă și indirectă, numele și porecla, repetiția ca figură de stil, exemple din nuvela Popa Tanda de Ioan Slavici."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un om cu o lupă mare care îi arată fața, mâinile și pașii">
+  <circle cx="170" cy="130" r="55" fill="#fff"/><rect x="120" y="185" width="100" height="120" rx="30" fill="#fff"/>
+  <circle cx="150" cy="122" r="7" fill="#1e6b3a"/><circle cx="190" cy="122" r="7" fill="#1e6b3a"/><path d="M148 150 Q170 170 192 150" fill="none" stroke="#1e6b3a" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="290" cy="270" r="62" fill="none" stroke="#ffd166" stroke-width="14"/><path d="M335 315 L380 365" stroke="#ffd166" stroke-width="18" stroke-linecap="round"/>
+  <path d="M265 270 l18 18 l34 -38" fill="none" stroke="#1e6b3a" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "„Popa e omul dracului!” spun sătenii. Ce fel de caracterizare este?"
+  variante: "a) directă, făcută de alte personaje · b) indirectă, din fapte · c) autocaracterizare"
+  raspuns: |
+    **a)** Sătenii **numesc direct** o trăsătură (în ochii lor, preotul e „ciudat”, scos din rânduială). Caracterizarea directă o poate face **naratorul**, **alte personaje** sau **personajul însuși**.
+sectiuni:
+- id: mijloace
+  titlu: "Mijloacele de caracterizare"
+  toc: Mijloace
+  md: |
+    Mijloacele de caracterizare arată **portretul fizic și moral** al personajului. Ele sunt de două feluri:
+
+    :::cards
+    **Directe** Trăsăturile sunt **numite**: de **narator**, de **alte personaje** sau de **personajul însuși** (autocaracterizare).
+    **Indirecte** Trăsăturile **rezultă** din **fapte**, **gânduri**, **vorbe**, felul de a vorbi, **îmbrăcăminte**, **mediul** în care trăiește, relațiile cu alții și chiar din **nume**.
+    :::
+
+    Exemple din *Popa Tanda*:
+
+    :::cards
+    **Direct, de narator** „Este om bun; a învățat multă carte […] și harnic și grijitor om este părintele Trandafir.”
+    **Direct, de alte personaje** Sătenii: „Popa e omul dracului!”; un sătean, la final: „omul lui Dumnezeu”.
+    **Indirect, din fapte** Își repară casa, face gard, straturi, lucrează pământul: reiese că e **harnic** și **perseverent**.
+    **Indirect, din vorbe** „Așteptați! […] Dacă nu veniți voi la mine, mă duc eu la voi!”: e **hotărât**.
+    :::
+
+    [[lab caracterizare]]
+
+    :::rezolvat Exemplu rezolvat: direct sau indirect?
+    „Mult s‑a ostenit părintele Trandafir în tinerețea lui.” Ce fel de caracterizare este și ce trăsătură arată?
+    - Cine vorbește? **Naratorul**, nu un personaj și nu preotul.
+    - Naratorul spune el însuși cum e personajul: caracterizare **directă**.
+    - Trăsătura: a muncit mult, deci e **muncitor** (harnic).
+    :::
+
+    :::randul Rândul tău: direct sau indirect?
+    „Radu își împarte sandvișul cu un coleg flămând.” (scrisă de noi) Ce fel de caracterizare este: directă sau indirectă?
+    raspuns: indirectă / indirecta / indirect
+    indiciu: Cineva spune „Radu e generos” sau o arată fapta lui?
+    rezolvare: Nu e numită nicio trăsătură; **fapta** lui Radu arată că e generos: caracterizare **indirectă**.
+    :::
+
+    [[mini]]
+- id: nume
+  titlu: "Numele și porecla"
+  toc: Nume
+  md: |
+    Numele unui personaj poate sugera o trăsătură: este un mijloc **indirect**. **Trandafir** amintește de floarea trandafirului, frumoasă, dar cu spini, ca și el: bun, dar aspru la vorbă. Este o **interpretare**, nu o regulă.
+
+    Porecla **Popa Tanda** vine, după nota din manual, de la expresia **a umbla tanda**, adică a umbla fără rost: sătenii o spun ironic, după multe sfaturi și batjocuri care nu aduc nimic. Numele spune deci și ce **cred sătenii** despre el.
+
+    [[mini]]
+- id: repetitia
+  titlu: "Repetiția"
+  toc: Repetiție
+  md: |
+    **Repetiția** este o **figură de stil** care constă în reluarea unor cuvinte, îmbinări de cuvinte sau enunțuri, pentru a le **evidenția** sau a **întări o idee**.
+
+    În nuvelă, replica „**Popa e omul dracului!**” se repetă de mai multe ori, mereu după ce preotul face ceva nou (casa, straturile, câmpul): arată că sătenii **nu înțeleg** ce face și îl privesc cu neîncredere. La final, replica se schimbă: „omul lui Dumnezeu”, semn că părerea lor s-a schimbat.
+
+    O altă repetiție, de data aceasta de epitete: preotul e numit de mai multe ori **bun** și **harnic** („om bun”, „tot bun om rămâne”, „harnic și grijitor”, „verde, vesel și harnic”).
+
+    :::sci Figura de stil din „capra în grădina cu curechi”
+    „Părintele Trandafir e însă ca și **capra în grădina cu curechi**” este o **comparație**: preotul, care nu se oprește după un „nu”, e asemănat cu o capră care intră în grădină pe oriunde. Trăsătura: **insistent**, **încăpățânat**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Mijloacele de caracterizare** sunt **directe** (trăsăturile sunt numite) și **indirecte** (reies din fapte, vorbe, gânduri, nume, mediu)."
+- "Directă poate fi făcută de **narator**, de **alte personaje** sau de **personajul însuși** (autocaracterizare)."
+- "**Numele** și **porecla** sunt mijloace indirecte; *Popa Tanda* vine de la „a umbla tanda”."
+- "**Repetiția** este o figură de stil: reluarea unor cuvinte sau enunțuri pentru a întări o idee."
+- "„Popa e omul dracului!” se repetă; la final apare „**omul lui Dumnezeu**”."
+- "Părintele Trandafir este **harnic**, **perseverent**, **bun**, dar și **aspru** și **insistent** (comparația cu capra)."
+greseli:
+- ["Caracterizarea directă se face doar de narator.", "Se face și de **alte personaje** și de personajul însuși (autocaracterizare)."]
+- ["Dacă o trăsătură se vede din faptă, e caracterizare directă.", "E **indirectă**: nimeni nu o numește, o deduci tu."]
+- ["Repetiția înseamnă că autorul nu avea alte cuvinte.", "E o figură de stil, folosită ca să **evidențieze** o idee."]
+- ["Numele personajului nu spune nimic despre el.", "Poate fi un mijloc **indirect** (Trandafir, Tanda)."]
+glosar:
+- [caracterizare directă, "trăsăturile sunt numite de narator, de alt personaj sau de personajul însuși"]
+- [caracterizare indirectă, "trăsăturile rezultă din fapte, vorbe, gânduri, nume, mediu"]
+- [autocaracterizare, "personajul își spune singur trăsăturile"]
+- [repetiție, "figură de stil: reluarea unor cuvinte sau enunțuri pentru a întări o idee"]
+- [epitet, "cuvânt care arată o însușire a unui lucru sau a unei ființe"]
+- [comparație, "figură de stil care apropie două lucruri prin „ca”, „precum”"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 3 (Repere, Aplicații, note de subsol)."
+- "Ioan Slavici, *Popa Tanda* (1875), domeniu public."
+linkuri_subsol:
+- [structura-narativ.html, "Lecția anterioară: Structura textului narativ"]
+- [conflictul.html, "Lecția următoare: Conflictul. Complexitatea personajului"]
+intrebari:
+- {id: "ro2c-m1", at: mijloace, sec: mijloace, t: mcq, q: "Care este un mijloc direct de caracterizare?", o: ["cuvintele naratorului despre personaj", "faptele personajului", "numele personajului", "felul în care vorbește"], a: 0, e: "Direct = trăsătura e numită; indirect = rezultă din fapte, nume, vorbe."}
+- {id: "ro2c-m2", at: mijloace, sec: mijloace, t: tf, q: "Caracterizarea prin fapte este directă.", a: false, e: "Faptele sugerează trăsături: caracterizare indirectă."}
+- {id: "ro2c-m3", at: nume, sec: nume, t: mcq, q: "Porecla „Popa Tanda” vine de la expresia:", o: ["a umbla tanda", "a bate toba", "a face tămbălău", "a umbla cu capul gol"], a: 0, e: "A umbla tanda = a umbla fără rost."}
+- {id: "ro2c-m4", at: repetitia, sec: repetitia, t: mcq, q: "Ce figură de stil este reluarea replicii „Popa e omul dracului!”?", o: ["repetiția", "comparația", "epitetul", "personificarea"], a: 0, e: "Se reia același enunț, ca să sublinieze neîncrederea sătenilor."}
+- {id: "ro2c-m5", at: repetitia, sec: repetitia, t: tf, q: "„Ca și capra în grădina cu curechi” este o comparație.", a: true, e: "Apropie preotul de o capră, prin „ca”."}
+- {id: "ro2c-1", at: final, sec: mijloace, t: match, q: "Potrivește fragmentul cu felul caracterizării.", pairs: [["„Este om bun”", "direct, de narator"], ["„Popa e omul dracului!”", "direct, de alte personaje"], ["își repară singur casa", "indirect, din fapte"]], e: "Cine numește trăsătura contează."}
+- {id: "ro2c-2", at: final, sec: mijloace, t: mcq, q: "Autocaracterizarea apare când:", o: ["personajul își spune singur trăsăturile", "naratorul descrie personajul", "alt personaj îl judecă", "cititorul deduce trăsătura"], a: 0, e: "Personajul vorbește despre sine."}
+- {id: "ro2c-3", at: final, sec: mijloace, t: mcq, q: "Replica „Așteptați! Dacă nu veniți voi la mine, mă duc eu la voi!” arată că preotul este:", o: ["hotărât", "leneș", "timid", "nepăsător"], a: 0, e: "Caracterizare indirectă, din vorbe."}
+- {id: "ro2c-4", at: final, sec: repetitia, t: tf, q: "Repetiția este o figură de stil.", a: true, e: "Reia cuvinte sau enunțuri pentru a întări o idee."}
+- {id: "ro2c-5", at: final, sec: repetitia, t: mcq, q: "Ce arată schimbarea replicii „omul dracului” în „omul lui Dumnezeu”?", o: ["schimbarea părerii sătenilor", "că preotul s-a mutat", "că a murit", "că a primit un premiu"], a: 0, e: "Sătenii îl apreciază acum."}
+- {id: "ro2c-6", at: final, sec: nume, t: tf, q: "Numele unui personaj poate fi un mijloc indirect de caracterizare.", a: true, e: "Poate sugera o trăsătură (Trandafir, Tanda)."}
+- {id: "ro2c-7", at: final, sec: repetitia, t: mcq, q: "Care epitet revine des când e vorba de părintele Trandafir?", o: ["harnic", "leneș", "zgârcit", "fricos"], a: 0, e: "Harnic și grijitor; verde, vesel și harnic."}

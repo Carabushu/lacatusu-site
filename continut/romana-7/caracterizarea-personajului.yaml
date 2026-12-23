@@ -1,0 +1,129 @@
+slug: caracterizarea-personajului
+titlu: "Caracterizarea personajului"
+eticheta: "Limba română · Unitatea 2 · Lecția 15 din 15"
+intrebare: "Cum scrii despre un personaj așa încât cititorul să-l vadă ca și cum l-ar fi cunoscut?"
+intro: "Ai învățat trăsăturile și mijloacele de caracterizare; acum le **scrii**. Înveți **structura unei caracterizări**, cum **argumentezi** fiecare trăsătură cu exemple din text, cum te **reiei și îți corectezi** textul (planul, ciorna, revizia) și cum îl **evaluezi** cu grila."
+durata: cam 35 de minute
+descriere: "Caracterizarea personajului în clasa a VII-a, redactare: planul pe paragrafe, trăsături fizice și morale, mijloace directe și indirecte, comparația cu alte personaje, concluzia, revizia și grila de evaluare, cu exemplul Popa Tanda."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O foaie de hârtie cu rânduri scrise și un creion">
+  <rect x="80" y="50" width="240" height="300" rx="14" fill="#fff"/><path d="M115 110 H285 M115 150 H285 M115 190 H285 M115 230 H240" stroke="#1e6b3a" stroke-width="10" stroke-linecap="round"/>
+  <path d="M290 330 L340 160 L370 170 L320 340Z" fill="#ffd166"/><path d="M290 330 L320 340 L282 372Z" fill="#10131a"/></svg>
+ghiceste:
+  intrebare: "Într-o caracterizare, ce trebuie să faci pentru fiecare trăsătură?"
+  variante: "a) să o numești și atât · b) să o justifici cu exemple din text · c) să o copiezi din manual"
+  raspuns: |
+    **b)** Fiecare trăsătură trebuie **susținută cu exemple din text**, iar mijlocul de caracterizare (direct sau indirect) se subordonează trăsăturii pe care o scoate în evidență.
+sectiuni:
+- id: structura
+  titlu: "Structura caracterizării"
+  toc: Structura
+  md: |
+    **Caracterizarea personajului** este o compunere în care prezinți **trăsăturile fizice și morale** ale unui personaj dintr-o operă literară, pe baza a ceea ce rămâne important pentru tine din text. Analizezi și **mijloacele** prin care sunt arătate trăsăturile.
+
+    O caracterizare cuprinde:
+
+    :::chain
+    - **Introducerea**: **identitatea** personajului (nume, poreclă, vârstă), **statutul** (în familie, în societate), **locul** în operă (principal sau secundar) și parcursul lui.
+    - **Trăsăturile fizice**: figură, mimică, statură, gesturi, îmbrăcăminte, cu exemple.
+    - **Trăsăturile morale**: din caracterizarea **directă** (naratorul, alte personaje, personajul însuși) și **indirectă** (fapte, gânduri, vorbe, relații). Fiecare cu exemplu.
+    - **Comparația** cu alte personaje din aceeași operă sau din alte texte citite.
+    - **Concluzia**: valorile pe care le reprezintă personajul și **părerea ta** (ce-ți place și de ce, ce nu-ți place, dacă e memorabil).
+    :::
+
+    :::rezolvat Exemplu rezolvat: o trăsătură argumentată
+    Scrie o trăsătură a părintelui Trandafir, cu dovadă și mijloc.
+    - **Trăsătura**: harnic.
+    - **Dovada** din text: „Este om bun […] Și harnic și grijitor om este părintele Trandafir.” (naratorul) și faptele: își repară casa, face gard, straturi, lucrează pământul.
+    - **Mijloacele**: **direct** (naratorul) și **indirect** (din fapte).
+    - O frază bună: „Părintele Trandafir este **harnic**, lucru spus direct de narator și dovedit prin faptele lui: își ridică singur gardul și grădina.”
+    :::
+
+    :::randul Rândul tău: ce paragraf?
+    În ce parte a caracterizării scrii ce îți place sau ce nu îți place la personaj și dacă e memorabil?
+    raspuns: concluzie / concluzia / încheiere / încheierea
+    indiciu: Este ultimul paragraf.
+    rezolvare: Părerea ta despre personaj se scrie în **concluzie** (încheiere).
+    :::
+
+    [[lab paragrafe]]
+
+    [[mini]]
+- id: pasii
+  titlu: "Pașii redactării"
+  toc: Pași
+  md: |
+    O caracterizare bună nu iese din prima. Lucrezi pe etape:
+
+    :::ordine Pune în ordine: pașii redactării
+    intrebare: Pune în ordine etapele redactării caracterizării.
+    - Recitești exercițiile despre personaj, ca să-ți reamintești trăsăturile. | Te ajută să ai la îndemână exemplele.
+    - Faci un plan al caracterizării, pe paragrafe. | Notezi ce idei intră în fiecare paragraf.
+    - Schimbi planul cu un coleg și primești sugestii. | Un cititor din afară vede ce nu e clar.
+    - Scrii ciorna, ținând legătura dintre idei. | Contează să curgă logic.
+    - Revezi ciorna cu o listă de întrebări: ai tot, ai exemple, ai repetiții? | Corectezi ce nu e clar și verifici citatele.
+    - Scrii varianta finală. | Textul curat, cu ortografie și așezare în pagină.
+    :::
+
+    Întrebări de revizie: am inclus tot ce era important? Există legătură logică între idei? Am suficiente exemple? Există repetiții de eliminat? Am pus citatele între **ghilimele**? Fiecare paragraf are o **idee nouă**? Am respectat normele de exprimare corectă?
+
+    [[mini]]
+- id: grila
+  titlu: "Grila de evaluare"
+  toc: Grila
+  md: |
+    După ce ai scris, îți evaluezi textul după aceste criterii:
+
+    :::cards
+    **Structură clară** introducere, cuprins, încheiere.
+    **Idei clare** fiecare paragraf are o idee.
+    **Legătură logică** între paragrafe și în interiorul lor.
+    **Exemple convingătoare** pentru trăsături, cu mijloacele directe și indirecte.
+    **Perspectivă clară** asupra personajului și a rolului lui în text.
+    **Comparații** cu alte personaje, din nuvelă sau din alte texte.
+    **Punct de vedere** față de valorile personajului.
+    :::
+
+    :::box La test
+    La evaluare ți se cere să scrii o caracterizare de **cel puțin 200 de cuvinte**, cu conținut și structură specifice, coerență, corectitudinea exprimării, lizibilitate și așezare în pagină. Folosește planul de mai sus.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Caracterizarea** prezintă trăsăturile **fizice** și **morale** ale unui personaj, cu **mijloacele** folosite."
+- "Cuprinde: **introducere** (identitate, statut, loc), **trăsături fizice**, **trăsături morale**, **comparație**, **concluzie**."
+- "Fiecare trăsătură e **justificată** cu **exemple din text**; citatele se pun între **ghilimele**."
+- "Mijloacele pot fi **directe** (narator, alte personaje, personajul) și **indirecte** (fapte, vorbe, gânduri, relații)."
+- "Pașii: **recitire**, **plan**, **ciornă**, **revizie**, **varianta finală**."
+- "La test: cel puțin **200 de cuvinte**, cu structură clară și legătură între idei."
+greseli:
+- ["Caracterizarea e o povestire a întâmplărilor.", "Ea arată **trăsăturile** și le dovedește cu exemple; nu povestește toată acțiunea."]
+- ["Trăsăturile nu au nevoie de exemple.", "Fiecare se **justifică** cu text."]
+- ["Părerea ta nu are loc într-o caracterizare.", "Își are locul în **concluzie**."]
+- ["Ciorna e varianta finală.", "După ciornă urmează **revizia** și apoi varianta finală."]
+glosar:
+- [caracterizare, "compunere care prezintă trăsăturile unui personaj"]
+- [trăsătură morală, "însușire a caracterului: curaj, bunătate, hărnicie"]
+- [trăsătură fizică, "însușire a înfățișării: figură, statură, haine"]
+- [ciornă, "prima variantă scrisă a unui text, înainte de corectură"]
+- [revizie, "recitirea și corectarea unui text"]
+- [citat, "fragment luat exact din text, pus între ghilimele"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 15 (Repere, Aplicații, grilă)."
+- "Ioan Slavici, *Popa Tanda* (1875), domeniu public."
+linkuri_subsol:
+- [circumstantialul-de-scop.html, "Lecția anterioară: Circumstanțialul de scop"]
+- [aproape-de-ceilalti.html, "Lecția următoare: Recapitulare, Aproape de ceilalți"]
+intrebari:
+- {id: "ro2o-m1", at: structura, sec: structura, t: mcq, q: "Unde apar numele și porecla personajului?", o: ["în introducere", "în concluzie", "doar în titlu", "nicăieri"], a: 0, e: "Introducerea dă identitatea și statutul."}
+- {id: "ro2o-m2", at: structura, sec: structura, t: tf, q: "Părerea ta despre personaj se scrie în concluzie.", a: true, e: "Împreună cu valorile personajului."}
+- {id: "ro2o-m3", at: pasii, sec: pasii, t: mcq, q: "Ce urmează după ciornă?", o: ["revizia", "planul", "introducerea", "recitirea inițială"], a: 0, e: "Planul vine înainte de ciornă."}
+- {id: "ro2o-m4", at: pasii, sec: pasii, t: tf, q: "Citatele din text se pun între ghilimele.", a: true, e: "Altfel pare că ideea e a ta."}
+- {id: "ro2o-m5", at: grila, sec: grila, t: mcq, q: "La test, caracterizarea cere cel puțin:", o: ["200 de cuvinte", "50 de cuvinte", "5 rânduri", "o frază"], a: 0, e: "Textul de la subiectul B."}
+- {id: "ro2o-1", at: final, sec: structura, t: mcq, q: "Care NU face parte dintr-o caracterizare?", o: ["rezumatul tuturor capitolelor", "trăsături morale", "comparația cu alt personaj", "concluzia"], a: 0, e: "Caracterizarea nu povestește toată acțiunea."}
+- {id: "ro2o-2", at: final, sec: structura, t: tf, q: "O trăsătură morală se justifică prin exemple din text.", a: true, e: "Altfel e doar o afirmație."}
+- {id: "ro2o-3", at: final, sec: structura, t: mcq, q: "Care este un mijloc indirect de caracterizare?", o: ["faptele personajului", "cuvintele naratorului „este harnic”", "autocaracterizarea", "părerea unui alt personaj"], a: 0, e: "Faptele sugerează trăsăturile."}
+- {id: "ro2o-4", at: final, sec: pasii, t: mcq, q: "Care este primul pas recomandat?", o: ["recitirea exercițiilor despre personaj", "scrierea variantei finale", "revizia", "concluzia"], a: 0, e: "Te ajută cu exemplele."}
+- {id: "ro2o-5", at: final, sec: pasii, t: tf, q: "Planul se poate schimba cu un coleg pentru sugestii.", a: true, e: "Un cititor din afară ajută."}
+- {id: "ro2o-6", at: final, sec: structura, t: match, q: "Potrivește paragraful cu conținutul lui.", pairs: [["introducere", "identitate și loc în operă"], ["trăsături morale", "fapte, vorbe și citate"], ["concluzie", "valorile și părerea ta"]], e: "Fiecare paragraf are o idee."}
+- {id: "ro2o-7", at: final, sec: grila, t: mcq, q: "Între criteriile grilei NU se află:", o: ["copierea textului din manual", "structura clară", "legătura logică între idei", "punctul de vedere față de valori"], a: 0, e: "Textul se scrie cu cuvintele tale."}

@@ -1,0 +1,152 @@
+slug: structura-narativ
+titlu: "Structura textului narativ"
+eticheta: "Limba română · Unitatea 2 · Lecția 2 din 15"
+intrebare: "Dacă o poveste ar fi un tren, care ar fi locomotiva și care vagoanele?"
+intro: "Orice poveste are o **structură**: un început, o problemă, întâmplări care se înlănțuie, un **punct culminant** și un final. Înveți **momentele narațiunii**, rolul **descrierii** și al **dialogului** într-un text epic și le găsești în *Popa Tanda*."
+durata: cam 25 de minute
+descriere: "Structura textului narativ în clasa a VII-a: text epic, specii epice, momentele narațiunii (situație inițială, element declanșator, desfășurare, punct culminant, deznodământ, situație finală), rolul descrierii și al dialogului, aplicate nuvelei Popa Tanda."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un tren cu locomotivă și trei vagoane pe o cale ferată">
+  <rect x="20" y="290" width="360" height="10" fill="#10131a"/>
+  <g fill="#fff"><rect x="40" y="220" width="70" height="60" rx="8"/><rect x="125" y="220" width="70" height="60" rx="8"/><rect x="210" y="220" width="70" height="60" rx="8"/></g>
+  <rect x="295" y="195" width="85" height="85" rx="10" fill="#ffd166"/><rect x="340" y="160" width="26" height="40" fill="#10131a"/>
+  <g fill="#10131a"><circle cx="70" cy="290" r="14"/><circle cx="155" cy="290" r="14"/><circle cx="240" cy="290" r="14"/><circle cx="325" cy="290" r="14"/><circle cx="360" cy="290" r="14"/></g>
+  <g fill="#1e6b3a"><circle cx="75" cy="248" r="14"/><circle cx="160" cy="248" r="14"/><circle cx="245" cy="248" r="14"/></g>
+  <circle cx="345" cy="120" r="16" fill="#fff" opacity=".8"/><circle cx="370" cy="85" r="22" fill="#fff" opacity=".6"/></svg>
+ghiceste:
+  intrebare: "Ce se întâmplă în punctul culminant al unei narațiuni?"
+  variante: "a) începe povestea · b) tensiunea ajunge cea mai mare · c) povestea se încheie liniștit"
+  raspuns: |
+    **b)** **Punctul culminant** este momentul de maximă tensiune, de la care povestea se îndreaptă spre deznodământ.
+sectiuni:
+- id: epicul
+  titlu: "Textul epic și speciile lui"
+  toc: Epic
+  md: |
+    **Textul epic** este o operă literară bazată pe **narațiune**: un narator relatează întâmplări într-o succesiune logică și în timp, iar personajele au roluri în acțiune.
+
+    :::cards
+    **În versuri**: epopeea (poem epic de mari dimensiuni, cu fapte eroice, ca *Iliada* și *Odiseea*), balada, legenda, poemul, fabula.
+    **În proză**: legenda, basmul, povestirea, schița, nuvela, romanul.
+    :::
+
+    :::ro Epic în literatura română
+    **Miorița** este o baladă, **Povestea lui Harap‑Alb** de Ion Creangă este un basm, iar **Două loturi** de I.L. Caragiale, pe care o cunoști din unitatea 4, este o schiță. *Popa Tanda* este o nuvelă.
+    :::
+
+    [[mini]]
+- id: momentele
+  titlu: "Momentele narațiunii"
+  toc: Momente
+  md: |
+    Structura unui text epic este în primul rând **narativă**: are în centru **acțiunea**, cu evenimente legate prin relația **cauză → efect**. O narațiune cu **un singur episod** are, de obicei, aceste momente:
+
+    :::chain
+    - **Situația inițială** (**expozițiunea**): cine, unde, când; lumea de la început.
+    - **Elementul declanșator** (**intriga**): ce strică echilibrul și pune povestea în mișcare.
+    - **Desfășurarea acțiunii**: întâmplările care urmează, una după alta.
+    - **Punctul culminant**: momentul de cea mai mare tensiune.
+    - **Deznodământul** (**rezolvarea**): cum se rezolvă problema.
+    - **Situația finală**: cum arată lumea după întâmplări.
+    :::
+
+    O narațiune cu **mai multe episoade** repetă schema: are o problemă, un scop al acțiunilor, mai multe evenimente și o rezolvare, legate între ele.
+
+    :::rezolvat Exemplu rezolvat: ce moment este?
+    Povestea noastră: „Într-o zi, Ana vede că i-a dispărut caietul de română.” (scrisă de noi) Ce moment al narațiunii este?
+    - Înainte, Ana era liniștită, cu caietul la ea: asta era situația inițială.
+    - Fraza aduce o **problemă nouă**, care schimbă echilibrul.
+    - Un eveniment care pornește povestea este **elementul declanșator**.
+    :::
+
+    :::randul Rândul tău: ce moment este?
+    „Ana găsește caietul în ghiozdanul prietenei ei, iar fetele se împacă.” (scrisă de noi) Ce moment al narațiunii este acesta?
+    raspuns: deznodământ / deznodamant / rezolvare
+    indiciu: Problema se rezolvă și tensiunea scade.
+    rezolvare: Caietul e găsit și fetele se împacă: problema se **rezolvă**, deci este **deznodământul** (rezolvarea).
+    :::
+
+    [[mini]]
+- id: popa-tanda
+  titlu: "Momentele în Popa Tanda"
+  toc: Popa Tanda
+  md: |
+    Manualul îți cere să alegi singur structura potrivită. Iată o variantă de citire a nuvelei (ai voie să împarți diferit, dacă îți poți susține alegerea):
+
+    :::cards
+    **Situația inițială** Părintele e mutat la Sărăceni, un sat sărac și leneș.
+    **Elementul declanșator** Prima predică, în care hotărăște să schimbe oamenii.
+    **Desfășurarea** Sfaturi, batjocură, ocări; apoi munca prin exemplu: casa, grădina, câmpul.
+    **Punctul culminant** Disperarea din biserică: „Puternice Doamne! Ajută‑mă!”
+    **Deznodământul** Exemplul părintelui schimbă încet satul.
+    **Situația finală** Satul schimbat, părintele bătrân, „omul lui Dumnezeu”.
+    :::
+
+    :::ordine Pune în ordine: întâmplările din Popa Tanda
+    intrebare: Pune în ordine întâmplările, așa cum se petrec în nuvelă.
+    - Părintele Trandafir ajunge preot în satul sărac Sărăceni. | Un sat în care „toate încuietorile erau de lemn”.
+    - Ține o predică în prima duminică, apoi începe să le dea sfaturi sătenilor. | Predica pornește de la parabola fiului risipitor.
+    - Îi batjocorește și apoi îi ocărăște pe oameni, iar ei îi pun numele „Popa Tanda”. | Metoda cu vorbe nu a avut efect.
+    - Strigă din biserică, disperat: „Puternice Doamne! Ajută‑mă!” | Familia lui era săracă, iar speranța pierdută.
+    - Își repară casa, face gard, straturi și lucrează pământul. | Sătenii spun: „Popa e omul dracului!”
+    - Drumul și satul sunt schimbate, iar părintele, bătrân, se joacă cu nepoții. | Un sătean spune: „omul lui Dumnezeu”.
+    :::
+
+    [[lab momente]]
+
+    [[mini]]
+- id: descriere-dialog
+  titlu: "Descrierea și dialogul în text"
+  toc: Descriere și dialog
+  md: |
+    **Descrierea** arată **cadrul** acțiunii (locul, timpul), **personajele** sau **atmosfera**. Ea oprește o clipă acțiunea, ca o **pauză**, și apare de obicei la început și la sfârșit sau înainte de un moment de **suspans**.
+
+    **Dialogul** arată **relațiile** dintre personaje, gândurile și atitudinile lor, iar uneori face acțiunea să înainteze.
+
+    În *Popa Tanda* începutul și sfârșitul au **descrierea satului**: la început, casele sunt câteva lemne cu acoperiș de paie; la final, un drum neted, grădini cu pomi, școală și primărie. Așezarea **simetrică** a celor două descrieri face cititorul să vadă ușor cât s-a schimbat satul.
+
+    :::box Un început neobișnuit
+    Multe narațiuni din secolul al XIX-lea încep cu descrierea locului. Slavici începe cu **personajul**: primele rânduri sunt despre dascălul Pintilie și despre fiul lui, Trandafir. Așa, cititorul se leagă mai întâi de om, nu de loc.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Textul epic** are la bază **narațiunea**; poate fi în **versuri** (baladă, fabulă) sau în **proză** (basm, schiță, nuvelă, roman)."
+- "Momentele unui episod: **situația inițială**, **elementul declanșator**, **desfășurarea**, **punctul culminant**, **deznodământul**, **situația finală**."
+- "Acțiunea se leagă prin relația **cauză–efect**; un text poate avea **un episod** sau **mai multe**."
+- "**Descrierea** arată cadrul, personajele sau atmosfera și funcționează ca o **pauză** în acțiune."
+- "**Dialogul** arată **relațiile** dintre personaje și poate împinge acțiunea înainte."
+- "În *Popa Tanda*, descrierea satului apare **simetric**, la început și la sfârșit."
+greseli:
+- ["Punctul culminant e finalul poveștii.", "Finalul este **situația finală**; punctul culminant e momentul de maximă tensiune, înainte de deznodământ."]
+- ["Descrierea face acțiunea să înainteze.", "Descrierea e o **pauză** în acțiune; dialogul, în schimb, poate împinge acțiunea."]
+- ["Epopeea e în proză.", "Epopeea este un poem epic **în versuri**."]
+- ["Elementul declanșator vine la sfârșit.", "Vine **la început**, după situația inițială."]
+glosar:
+- [text epic, "operă literară bazată pe narațiune, cu narator și personaje"]
+- [epopee, "poem epic de mari dimensiuni, în versuri, despre fapte eroice"]
+- [element declanșator, "întâmplarea care strică echilibrul și pornește acțiunea"]
+- [punct culminant, "momentul de cea mai mare tensiune din poveste"]
+- [deznodământ, "momentul în care se rezolvă problema poveștii"]
+- [situație inițială, "începutul poveștii: cine, unde, când"]
+- [situație finală, "cum arată lumea după întâmplări"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 2 (Repere, Aplicații)."
+- "Ioan Slavici, *Popa Tanda* (1875), domeniu public."
+linkuri_subsol:
+- [textul-narativ.html, "Lecția anterioară: Textul narativ literar"]
+- [personajul.html, "Lecția următoare: Personajul. Mijloacele de caracterizare"]
+intrebari:
+- {id: "ro2b-m1", at: epicul, sec: epicul, t: mcq, q: "Care este o specie epică în versuri?", o: ["balada", "nuvela", "romanul", "schița"], a: 0, e: "Balada e în versuri; celelalte sunt în proză."}
+- {id: "ro2b-m2", at: epicul, sec: epicul, t: tf, q: "Iliada și Odiseea sunt exemple de epopee.", a: true, e: "Sunt poeme epice de mari dimensiuni, în versuri."}
+- {id: "ro2b-m3", at: momentele, sec: momentele, t: mcq, q: "Momentul de maximă tensiune este:", o: ["punctul culminant", "situația inițială", "deznodământul", "situația finală"], a: 0, e: "De la el povestea se îndreaptă spre rezolvare."}
+- {id: "ro2b-m4", at: momentele, sec: momentele, t: mcq, q: "Cum se numește și elementul declanșator?", o: ["intrigă", "expozițiune", "epilog", "încheiere"], a: 0, e: "Intriga pune povestea în mișcare."}
+- {id: "ro2b-m5", at: popa-tanda, sec: popa-tanda, t: tf, q: "Descrierea satului apare simetric, la începutul și la sfârșitul nuvelei.", a: true, e: "Așa se vede schimbarea satului."}
+- {id: "ro2b-m6", at: descriere-dialog, sec: descriere-dialog, t: mcq, q: "Descrierea într-un text epic funcționează ca:", o: ["o pauză în acțiune", "o replică", "un titlu", "un deznodământ"], a: 0, e: "Oprește acțiunea ca să arate cadrul, personajele sau atmosfera."}
+- {id: "ro2b-1", at: final, sec: epicul, t: match, q: "Potrivește specia cu felul ei.", pairs: [["balada", "în versuri"], ["nuvela", "în proză"], ["epopeea", "poem epic de mari dimensiuni"]], e: "Balada și epopeea sunt în versuri; nuvela e în proză."}
+- {id: "ro2b-2", at: final, sec: momentele, t: mcq, q: "Cum se numește momentul în care problema poveștii se rezolvă?", o: ["deznodământ", "intrigă", "expozițiune", "punct culminant"], a: 0, e: "Se mai numește rezolvare."}
+- {id: "ro2b-3", at: final, sec: momentele, t: tf, q: "Evenimentele unui text epic sunt legate prin relația cauză–efect.", a: true, e: "Fiecare întâmplare o provoacă pe următoarea."}
+- {id: "ro2b-4", at: final, sec: descriere-dialog, t: mcq, q: "Ce arată dialogul într-un text epic?", o: ["relațiile și atitudinile personajelor", "doar locul acțiunii", "doar timpul acțiunii", "titlul textului"], a: 0, e: "Din replici afli cum gândesc și cum se raportează personajele."}
+- {id: "ro2b-5", at: final, sec: popa-tanda, t: mcq, q: "Cum începe nuvela Popa Tanda?", o: ["cu personajul, nu cu descrierea locului", "cu o descriere a satului", "cu un dialog", "cu finalul"], a: 0, e: "Primele rânduri sunt despre dascălul Pintilie și fiul lui."}
+- {id: "ro2b-6", at: final, sec: popa-tanda, t: tf, q: "În Popa Tanda există un singur personaj: preotul.", a: false, e: "Există și sătenii, preoteasa, protopopul, episcopul."}
+- {id: "ro2b-7", at: final, sec: momentele, t: mcq, q: "O narațiune cu mai multe episoade are:", o: ["o problemă, un scop și mai multe evenimente", "o singură replică", "doar descriere", "doar un deznodământ"], a: 0, e: "Episoadele se leagă între ele."}

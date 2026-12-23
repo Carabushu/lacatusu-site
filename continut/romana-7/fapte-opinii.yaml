@@ -1,0 +1,112 @@
+slug: fapte-opinii
+titlu: "Fapte și opinii. Textul explicativ"
+eticheta: "Limba română · Unitatea 2 · Lecția 8 din 15"
+intrebare: "„Pisicile sunt cele mai bune animale” e adevărat sau doar părerea cuiva?"
+intro: "Când cineva îți spune ceva, merită să știi dacă îți dă o **informație** care se poate verifica (un **fapt**) sau o **părere** (o **opinie**). Înveți cum le deosebești, cuvintele care le dau de gol și cum se face un **text explicativ**: ce spui, de ce și cum."
+durata: cam 20 de minute
+descriere: "Fapte și opinii în clasa a VII-a, comunicare orală: cum le deosebești, cuvinte-cheie, textul explicativ (De ce? Pentru că…, Cum? Astfel…), structura explicației, cu exemple și exerciții."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O balanță cu o riglă pe un talger și un balon de gând pe celălalt">
+  <rect x="190" y="110" width="20" height="230" fill="#fff"/><rect x="120" y="340" width="160" height="22" rx="8" fill="#fff"/>
+  <path d="M60 160 H340" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <path d="M60 160 L30 240 H90Z M340 160 L310 240 H370Z" fill="#ffd166"/>
+  <rect x="38" y="205" width="44" height="10" fill="#1e6b3a"/><path d="M45 200 v-8 M55 200 v-12 M65 200 v-8 M75 200 v-12" stroke="#1e6b3a" stroke-width="3"/>
+  <circle cx="340" cy="200" r="22" fill="#fff"/><circle cx="318" cy="228" r="7" fill="#fff"/></svg>
+ghiceste:
+  intrebare: "Care enunț exprimă o opinie?"
+  variante: "a) Azi-dimineață au fost 8 grade Celsius. · b) Cartea asta e cea mai frumoasă din lume. · c) Romanul a apărut în 2 000 de exemplare."
+  raspuns: |
+    **b)** „Cea mai frumoasă” depinde de gustul fiecăruia, deci e o **opinie**. Celelalte două se pot **verifica** (cu termometrul, cu tirajul): sunt **fapte**.
+sectiuni:
+- id: fapte
+  titlu: "Fapte și opinii"
+  toc: Fapte și opinii
+  md: |
+    :::cards
+    **Faptele** se referă la întâmplări, lucruri sau fenomene care **există** și pot fi **observate, măsurate, dovedite**. Prezintă **certitudini**. Cuvinte‑cheie: **numerale**, verbele *a verifica*, *a înregistra*, *a dovedi*, substantivele *document*, *raport*, *fotografie*, *martor*.
+    **Opiniile** sunt **puncte de vedere**, **păreri**, judecăți personale despre idei, comportamente, persoane. Cuvinte‑cheie: adjective ca *bun*, *rău*, *plăcut*, verbele *a crede*, *a considera*, substantivele *interpretare*, *punct de vedere*, *perspectivă*, adverbele *întotdeauna*, *niciodată*.
+    :::
+
+    Când deosebești faptele de opinii, înțelegi **intenția** celui care vorbește: să te **informeze** (fapte) sau să te **convingă** (opinii).
+
+    Exemple din nuvela citită:
+
+    :::cards
+    **Fapt** Părintele Trandafir a fost mutat de la Butucani la Sărăceni.
+    **Opinie** Părintele Trandafir ar fi trebuit să fie mai blând cu sătenii.
+    :::
+
+    [[lab fapt]]
+
+    :::rezolvat Exemplu rezolvat: fapt sau opinie?
+    „Matematica este cea mai grea materie.” (enunț scris de noi) Ce exprimă?
+    - Se poate **măsura** sau **dovedi**? Nu: „cea mai grea” depinde de fiecare elev.
+    - Conține cuvinte de părere? Da: superlativul „cea mai grea”.
+    - Deci este o **opinie**.
+    :::
+
+    :::randul Rândul tău: fapt sau opinie?
+    „Un an are 12 luni.” (scris de noi) Ce exprimă?
+    raspuns: fapt / un fapt
+    indiciu: Se poate verifica în calendar?
+    rezolvare: Se verifică ușor, deci e un **fapt**.
+    :::
+
+    [[mini]]
+- id: explicativ
+  titlu: "Textul explicativ"
+  toc: Textul explicativ
+  md: |
+    **Textul explicativ** prezintă **cum** sau **de ce** se întâmplă ceva și are scopul de a te face să **înțelegi** lucrul respectiv. O explicație poate cuprinde și fapte, și opinii.
+
+    **Structura** unui text explicativ:
+
+    :::chain
+    - **Precizarea temei**: la ce se referă explicația.
+    - **Explicația** (formulată după unul dintre două modele): **De ce? Pentru că…** sau **Cum? Astfel…**
+    - **Formularea unei concluzii** sau a unei **evaluări**.
+    :::
+
+    Exemplu scris de noi: *De ce nu se văd stelele ziua?* (tema) *Pentru că* lumina Soarelui împrăștiată în atmosferă este mult mai puternică decât lumina lor. (explicație, modelul „De ce? Pentru că…”) Seara, când Soarele a apus, stelele se văd. (concluzie)
+
+    :::box Spune‑le oral
+    Când explici ceva unui coleg, încearcă mai întâi **doar faptele**, apoi, separat, ce crezi tu. Ascultătorul înțelege mult mai ușor.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Faptele** se pot **verifica**, **măsura**, **dovedi**; exprimă **certitudini**."
+- "**Opiniile** sunt **păreri**, judecăți personale; adesea au cuvinte ca *bun*, *rău*, *a crede*, *a considera*, *întotdeauna*."
+- "Deosebind faptele de opinii, înțelegi **intenția** vorbitorului: să **informeze** sau să **convingă**."
+- "**Textul explicativ** arată **cum** sau **de ce** se întâmplă ceva."
+- "Structură: **tema**, **explicația** (De ce? Pentru că… / Cum? Astfel…), **concluzia**."
+- "O explicație poate avea și fapte, și opinii."
+greseli:
+- ["Orice enunț cu o cifră e fapt.", "Cifra trebuie să fie **adevărată și verificabilă**; „cele mai bune 5 filme” e opinie."]
+- ["Opinia e mereu greșită.", "Nu e nici adevărată, nici falsă: e o **părere**, mai bună dacă o sprijini cu fapte."]
+- ["Textul explicativ doar descrie un obiect.", "Explică **de ce** sau **cum** se întâmplă ceva."]
+- ["„Pentru că” se folosește la modelul „Cum?”.", "„Pentru că” = **De ce?**; „Astfel” = **Cum?**."]
+glosar:
+- [fapt, "lucru care există sau s-a întâmplat și se poate verifica"]
+- [opinie, "părere personală, care nu se poate dovedi ca un fapt"]
+- [certitudine, "lucru despre care ești sigur, pe care îl poți dovedi"]
+- [text explicativ, "text care arată cum sau de ce se întâmplă ceva"]
+- [intenție de comunicare, "scopul pentru care vorbești: să informezi sau să convingi"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 8 (Repere, Aplicații)."
+linkuri_subsol:
+- [limba-tarilor-vecine.html, "Lecția anterioară: Despre limba și cultura țărilor vecine"]
+- [verbul.html, "Lecția următoare: Verbul. Tipuri de verbe. Locuțiunea verbală"]
+intrebari:
+- {id: "ro2h-m1", at: fapte, sec: fapte, t: mcq, q: "Care enunț este un fapt?", o: ["Azi au fost 8 grade Celsius.", "Vremea e plăcută.", "Satul e frumos.", "E cea mai bună carte."], a: 0, e: "Se poate măsura cu termometrul."}
+- {id: "ro2h-m2", at: fapte, sec: fapte, t: tf, q: "Opinia poate fi dovedită ca un fapt.", a: false, e: "Opinia e o părere personală."}
+- {id: "ro2h-m3", at: fapte, sec: fapte, t: mcq, q: "Care cuvânt aparține de obicei exprimării unei opinii?", o: ["a considera", "a înregistra", "document", "raport"], a: 0, e: "Celelalte sunt legate de fapte."}
+- {id: "ro2h-m4", at: explicativ, sec: explicativ, t: mcq, q: "Modelul „Pentru că…” răspunde la întrebarea:", o: ["De ce?", "Cum?", "Cine?", "Unde?"], a: 0, e: "De ce? Pentru că…"}
+- {id: "ro2h-m5", at: explicativ, sec: explicativ, t: tf, q: "Un text explicativ poate conține și fapte, și opinii.", a: true, e: "Explicația poate avea ambele."}
+- {id: "ro2h-1", at: final, sec: fapte, t: match, q: "Potrivește enunțul cu ce exprimă.", pairs: [["Pământul are un singur satelit natural, Luna.", "fapt"], ["Ciocolata e cel mai bun desert.", "opinie"], ["Nuvela a apărut în 1875.", "fapt"]], e: "Faptele se verifică; opiniile sunt păreri."}
+- {id: "ro2h-2", at: final, sec: fapte, t: tf, q: "Faptele prezintă certitudini.", a: true, e: "Se pot observa, măsura, dovedi."}
+- {id: "ro2h-3", at: final, sec: fapte, t: mcq, q: "Care adverb poate semnala o opinie?", o: ["niciodată", "ieri", "acolo", "mâine"], a: 0, e: "„Niciodată” și „întotdeauna” exprimă judecăți generale."}
+- {id: "ro2h-4", at: final, sec: explicativ, t: mcq, q: "Care este prima parte a unui text explicativ?", o: ["precizarea temei", "concluzia", "evaluarea", "explicația"], a: 0, e: "Mai întâi spui despre ce e vorba."}
+- {id: "ro2h-5", at: final, sec: explicativ, t: tf, q: "Modelul „Cum? Astfel…” este unul dintre modelele explicației.", a: true, e: "Celălalt este „De ce? Pentru că…”."}
+- {id: "ro2h-6", at: final, sec: fapte, t: mcq, q: "Cu ce intenție folosește cineva mai ales opinii?", o: ["să convingă", "să măsoare", "să înregistreze", "să dovedească un fapt"], a: 0, e: "Opiniile vor să convingă."}
+- {id: "ro2h-7", at: final, sec: explicativ, t: mcq, q: "Cum se formulează ultima parte a explicației?", o: ["ca o concluzie sau o evaluare", "ca o întrebare", "ca titlu", "ca o replică"], a: 0, e: "Se încheie cu o concluzie."}

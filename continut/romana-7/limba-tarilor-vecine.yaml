@@ -1,0 +1,119 @@
+slug: limba-tarilor-vecine
+titlu: "Despre limba și cultura țărilor vecine"
+eticheta: "Limba română · Unitatea 2 · Lecția 7 din 15"
+intrebare: "Câte cuvinte din cămara ta au venit de peste granițe?"
+intro: "Borcanul, paharul, perna și polonicul sunt cuvinte românești, dar au venit din limbile vecinilor. Înveți ce **țări** se învecinează cu România, cum **se împrumută** cuvintele, ce sunt **minoritățile** și **aisbergul cultural**: partea de cultură pe care o vezi și partea pe care o descoperi greu."
+durata: cam 20 de minute
+descriere: "Limba și cultura țărilor vecine României în clasa a VII-a: vecinii, împrumuturile (borcan, pahar, pernă, polonic), minorități și limbi oficiale, româna în Republica Moldova, aisbergul cultural."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un aisberg: vârful deasupra apei, partea mare dedesubt, cu o linie albastră între ele">
+  <rect x="0" y="170" width="400" height="230" fill="#cfe8d6" opacity=".6"/>
+  <path d="M150 170 L200 80 L250 170Z" fill="#fff"/>
+  <path d="M110 170 H290 L330 250 L260 340 L190 360 L120 300 L90 240Z" fill="#fff" opacity=".8"/>
+  <path d="M0 170 H400" stroke="#1e6b3a" stroke-width="6"/>
+  <circle cx="60" cy="60" r="26" fill="#ffd166"/></svg>
+ghiceste:
+  intrebare: "De unde vine cuvântul „polonic”?"
+  variante: "a) din ucraineană · b) din franceză · c) din latină"
+  raspuns: |
+    **a)** Potrivit DEX, **polonic** vine din ucraineană (*polonnyk*). Ucraina este una dintre țările vecine României, iar contactele dintre oameni au dus cuvintele dintr-o limbă în alta.
+sectiuni:
+- id: vecinii
+  titlu: "Vecinii și cuvintele lor"
+  toc: Vecini
+  md: |
+    România se învecinează cu **cinci țări**: **Ucraina**, **Republica Moldova**, **Bulgaria**, **Serbia** și **Ungaria**. De-a lungul timpului, oamenii din aceste țări au intrat în contact, așa că limbile și obiceiurile lor s-au amestecat. Unele cuvinte românești vin din limbile vecinilor:
+
+    :::cards
+    **borcan** din bulgară (*burkan*)
+    **pahar** din maghiară (*pohár*) și sârbă (*pehar*)
+    **pernă** din sârbă (*perina*)
+    **polonic** din ucraineană (*polonnyk*)
+    :::
+
+    (originile sunt cele date de DEX).
+
+    :::rezolvat Exemplu rezolvat: din ce limbă vine cuvântul?
+    Din ce limbă s-a împrumutat „borcan”, după DEX?
+    - Căutăm cuvântul într-un dicționar (DEX), la rubrica „etimologie”.
+    - DEX scrie: „Din bg. *burkan*”.
+    - Abrevierea *bg.* înseamnă **bulgară**: România are în vecini Bulgaria.
+    :::
+
+    :::randul Rândul tău: din ce limbă vine?
+    Din ce limbă s-a împrumutat „polonic” (după DEX)?
+    raspuns: ucraineană / ucraineana / ucr.
+    indiciu: Este vecina din nord a României.
+    rezolvare: DEX: „Din ucr. *polonnyk*”, adică din **ucraineană**.
+    :::
+
+    [[mini]]
+- id: minoritati
+  titlu: "Minorități și limbi oficiale"
+  toc: Minorități
+  md: |
+    În fiecare dintre aceste țări trăiesc **minorități naționale**. De obicei, limba maternă a minorității este recunoscută ca **limbă regională sau minoritară** cu statut oficial și poate fi folosită în administrație, justiție și învățământ. După tabelul din manual, **româna** are un astfel de statut în **Serbia**, în **Ucraina** și în **Ungaria**, iar în România au statut oficial limbi ale minorităților din țările vecine (de exemplu **maghiara**, **ucraineana**, **sârba**, **bulgara**).
+
+    **În Republica Moldova**, limba **română** este limbă oficială. Între româna din Moldova și româna standard sunt diferențe mici, în special de **vocabular** și de **pronunție**; oamenii se înțeleg între ei, la fel cum în România oltenii se înțeleg cu ardelenii sau cu moldovenii.
+
+    :::sci Ce știu specialiștii azi: când a devenit limba română „oficială” în Moldova?
+    Manualul scrie că limba română a fost decretată limbă oficială la **13 martie 2023**. În sursele găsite de noi: Parlamentul de la Chișinău a votat legea pe **16 martie 2023**, iar președinta Maia Sandu a promulgat-o pe **22 martie 2023**; legea înlocuiește sintagma „limba moldovenească” cu „limba română”. Dacă la test apare data din manual, scrie ce cere manualul, dar ține minte și datele verificate.
+    :::
+
+    [[mini]]
+- id: aisberg
+  titlu: "Aisbergul cultural"
+  toc: Aisberg
+  md: |
+    **Cultura** unei comunități este un mod de viață: comportamente, credințe, **valori**, limbă și tradiții împărtășite de membrii ei. Unele elemente se văd ușor, altele sunt ascunse. De aceea cultura se compară cu un **aisberg**:
+
+    :::cards
+    **Cultura de suprafață** (deasupra apei) Mâncare, sărbători, drapel, vestimentație, limbă, folclor.
+    **Cultura de adâncime** (sub apă) Stil de comunicare, maniere, relații familiale, **valori**. O descoperi vizitând, trăind acolo sau citind despre țara respectivă.
+    :::
+
+    [[lab aisberg]]
+
+    :::box Cum privești alte culturi?
+    Manualul te invită să te întrebi: cât de des încerci să afli despre alte culturi? Îi aprobi pe cei care fac glume umilitoare despre alții? Cât de des eviți să te porți ofensator? Atitudinea corectă: **curiozitate** și **respect**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "România se învecinează cu **Ucraina**, **Republica Moldova**, **Bulgaria**, **Serbia** și **Ungaria**."
+- "Cuvinte împrumutate: **borcan** (bulgară), **pahar** (maghiară, sârbă), **pernă** (sârbă), **polonic** (ucraineană)."
+- "Minoritățile au adesea limba maternă recunoscută ca **limbă oficială regională sau minoritară**."
+- "În Republica Moldova, limba oficială este **româna**; diferențele față de româna standard sunt mici (vocabular, pronunție)."
+- "**Cultura** = mod de viață, valori, limbă, tradiții."
+- "**Aisbergul cultural**: cultura de **suprafață** (mâncare, sărbători…) și cea de **adâncime** (valori, maniere…)."
+greseli:
+- ["Cuvântul „pernă” vine din maghiară.", "Vine din **sârbă** (*perina*); „pahar” e din maghiară și sârbă."]
+- ["România se învecinează cu șase țări.", "Cu **cinci**: Ucraina, Moldova, Bulgaria, Serbia, Ungaria."]
+- ["Valorile unei culturi se văd imediat.", "Sunt în **adâncime**, le afli cunoscând oamenii."]
+- ["Limba din Moldova e altă limbă decât româna.", "E **limba română**, cu diferențe mici de vocabular și pronunție."]
+glosar:
+- [minoritate națională, "grup de oameni dintr-o țară care are altă origine sau limbă decât majoritatea"]
+- [cultură, "mod de viață: comportamente, valori, limbă, tradiții"]
+- [aisberg cultural, "model care împarte cultura în partea vizibilă și cea ascunsă"]
+- [împrumut, "cuvânt luat dintr-o altă limbă"]
+- [interculturalitate, "întâlnirea și respectul dintre culturi diferite"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea II, Lecția 7 (Pentru început, Explorare, Repere, Aplicații)."
+- "DEX: etimologia cuvintelor borcan, pahar, pernă, polonic (după manual)."
+- "[Digi24: Maia Sandu a promulgat legea prin care limba română devine limba oficială în Republica Moldova](https://www.digi24.ro/stiri/externe/maia-sandu-a-promulgat-legea-prin-care-limba-romana-devine-limba-oficiala-in-republica-moldova-2291235): votul din 16 martie 2023 și promulgarea din 22 martie 2023."
+linkuri_subsol:
+- [societatea-sil.html, "Lecția anterioară: Noi pagini – alte idei"]
+- [fapte-opinii.html, "Lecția următoare: Fapte și opinii. Textul explicativ"]
+intrebari:
+- {id: "ro2g-m1", at: vecinii, sec: vecinii, t: mcq, q: "Cu câte țări se învecinează România?", o: ["cinci", "trei", "patru", "șase"], a: 0, e: "Ucraina, Moldova, Bulgaria, Serbia, Ungaria."}
+- {id: "ro2g-m2", at: vecinii, sec: vecinii, t: mcq, q: "„Pernă” vine din limba:", o: ["sârbă", "bulgară", "ucraineană", "turcă"], a: 0, e: "Din sârbă (perina)."}
+- {id: "ro2g-m3", at: minoritati, sec: minoritati, t: tf, q: "Româna din Republica Moldova diferă de cea standard mai ales prin vocabular și pronunție.", a: true, e: "Diferențele sunt mici; oamenii se înțeleg."}
+- {id: "ro2g-m4", at: aisberg, sec: aisberg, t: mcq, q: "Care element ține de cultura de adâncime?", o: ["valorile", "mâncarea", "drapelul", "sărbătorile"], a: 0, e: "Valorile se descoperă greu, sub „apă”."}
+- {id: "ro2g-m5", at: aisberg, sec: aisberg, t: tf, q: "Cultura de suprafață este cea vizibilă imediat.", a: true, e: "Mâncare, sărbători, drapel, vestimentație."}
+- {id: "ro2g-1", at: final, sec: vecinii, t: match, q: "Potrivește cuvântul cu limba din care a venit.", pairs: [["borcan", "bulgară"], ["polonic", "ucraineană"], ["pernă", "sârbă"]], extra: ["franceză"], e: "După DEX."}
+- {id: "ro2g-2", at: final, sec: vecinii, t: tf, q: "Cuvântul „pahar” este atestat din maghiară și din sârbă.", a: true, e: "Din magh. pohár, sb. pehar."}
+- {id: "ro2g-3", at: final, sec: minoritati, t: mcq, q: "Limba oficială din Republica Moldova este:", o: ["româna", "rusa", "ucraineana", "găgăuza"], a: 0, e: "Româna; rusa, ucraineana și găgăuza sunt limbi minoritare cu statut."}
+- {id: "ro2g-4", at: final, sec: minoritati, t: mcq, q: "Când a votat Parlamentul de la Chișinău legea limbii române (după sursele noastre)?", o: ["16 martie 2023", "13 martie 2023", "1 martie 2020", "22 martie 2023"], a: 0, e: "Promulgarea a fost pe 22 martie 2023; manualul dă 13 martie."}
+- {id: "ro2g-5", at: final, sec: aisberg, t: mcq, q: "Cum se numește modelul în care cultura are o parte vizibilă și una ascunsă?", o: ["aisbergul cultural", "piramida alimentară", "diamantul valorilor", "axa timpului"], a: 0, e: "Suprafață și adâncime."}
+- {id: "ro2g-6", at: final, sec: aisberg, t: tf, q: "Stilul de comunicare și manierele sunt cultură de suprafață.", a: false, e: "Sunt cultură de adâncime."}
+- {id: "ro2g-7", at: final, sec: minoritati, t: tf, q: "În țările vecine nu există minorități naționale.", a: false, e: "În fiecare există minorități, cu limba lor maternă recunoscută adesea ca oficială."}
