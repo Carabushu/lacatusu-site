@@ -83658,6 +83658,165 @@ window.BANK = {
   ],
   "unit": "matematica-4-u5"
  },
+ "metoda-comparatiei": {
+  "title": "Probleme care se rezolvă prin metoda comparației",
+  "subject": "Matematică",
+  "url": "matematica-4/metoda-comparatiei.html",
+  "q": [
+   {
+    "id": "miv7c-m1",
+    "at": "compar",
+    "sec": "compar",
+    "t": "mcq",
+    "q": "Două cumpărături au aceleași caiete. A doua are 2 pixuri în plus și costă cu 10 lei mai mult. Cât costă un pix?",
+    "o": [
+     "10 lei",
+     "20 lei",
+     "2 lei",
+     "5 lei"
+    ],
+    "a": 3,
+    "e": "10 : 2 = 5 lei."
+   },
+   {
+    "id": "miv7c-m2",
+    "at": "compar",
+    "sec": "compar",
+    "t": "tf",
+    "q": "În metoda comparației scazi sumele și scazi numărul de obiecte din cele două cumpărături.",
+    "a": true,
+    "e": "Diferența de bani se împarte la diferența de obiecte."
+   },
+   {
+    "id": "miv7c-m3",
+    "at": "compar",
+    "sec": "compar",
+    "t": "num",
+    "q": "3 mere și 1 pară costă 17 lei. 3 mere și 4 pere costă 38 de lei. Cât costă o pară, în lei?",
+    "a": 7,
+    "e": "38 − 17 = 21 lei pentru 3 pere. 21 : 3 = 7 lei."
+   },
+   {
+    "id": "miv7c-m4",
+    "at": "egalam",
+    "sec": "egalam",
+    "t": "mcq",
+    "q": "2 pixuri și 3 creioane costă 19 lei. Vrei să ai 4 pixuri, ca în altă cumpărătură. Ce faci?",
+    "o": [
+     "aduni 2 la numărul de pixuri",
+     "înmulțești tot rândul cu 2",
+     "împarți tot rândul la 2",
+     "scazi 2 pixuri"
+    ],
+    "a": 1,
+    "e": "Înmulțești și pixurile, și creioanele, și banii cu 2."
+   },
+   {
+    "id": "miv7c-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "2 sucuri și 3 covrigi costă 17 lei. 2 sucuri și 5 covrigi costă 23 de lei. Cât costă un covrig?",
+    "a": 3,
+    "e": "23 − 17 = 6 lei pentru 2 covrigi. 6 : 2 = 3 lei."
+   },
+   {
+    "id": "miv7c-1",
+    "at": "final",
+    "sec": "compar",
+    "t": "mcq",
+    "q": "Care este primul pas când folosești metoda comparației?",
+    "o": [
+     "scrii cele două cumpărături pe rânduri",
+     "aduni toate numerele",
+     "împarți suma la 2",
+     "alegi răspunsul"
+    ],
+    "a": 0,
+    "e": "Pe rânduri, una sub alta, poți compara ce e la fel și ce e diferit."
+   },
+   {
+    "id": "miv7c-2",
+    "at": "final",
+    "sec": "compar",
+    "t": "tf",
+    "q": "Dacă două cumpărături au același număr de caiete, diferența de preț vine din celelalte obiecte.",
+    "a": true,
+    "e": "Caietele se anulează la comparație."
+   },
+   {
+    "id": "miv7c-3",
+    "at": "final",
+    "sec": "compar",
+    "t": "fill",
+    "q": "Diferența de bani se împarte la diferența dintre ___ ca să afli ___.",
+    "a": [
+     "cantități",
+     "prețul unui obiect"
+    ],
+    "o": [
+     "cantități",
+     "prețul unui obiect",
+     "zile"
+    ],
+    "e": "Așa afli cât costă un singur obiect."
+   },
+   {
+    "id": "miv7c-4",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "3 caiete și 2 pixuri costă 26 de lei. 3 caiete și 5 pixuri costă 38 de lei. Cât costă un pix, în lei?",
+    "a": 4,
+    "e": "38 − 26 = 12 lei pentru 3 pixuri. 12 : 3 = 4 lei."
+   },
+   {
+    "id": "miv7c-5",
+    "at": "final",
+    "sec": "compar",
+    "t": "match",
+    "q": "Potrivește fiecare diferență cu prețul unui obiect.",
+    "pairs": [
+     [
+      "12 lei pentru 3 obiecte",
+      "4 lei"
+     ],
+     [
+      "18 lei pentru 6 obiecte",
+      "3 lei"
+     ],
+     [
+      "20 de lei pentru 4 obiecte",
+      "5 lei"
+     ],
+     [
+      "14 lei pentru 2 obiecte",
+      "7 lei"
+     ]
+    ],
+    "e": "Împarți diferența de bani la diferența de obiecte."
+   },
+   {
+    "id": "miv7c-6",
+    "at": "final",
+    "sec": "egalam",
+    "t": "num",
+    "q": "2 pixuri și 3 creioane costă 19 lei. 4 pixuri și 1 creion costă 23 de lei. Cât costă un creion, în lei?",
+    "a": 3,
+    "e": "Înmulțești primul rând cu 2: 4 pixuri și 6 creioane costă 38 de lei. Diferența: 5 creioane costă 15 lei, deci un creion 3 lei."
+   },
+   {
+    "id": "miv7c-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "4 mere și 2 pere costă 22 de lei. 4 mere și 5 pere costă 37 de lei. Cât costă un măr, în lei?",
+    "a": 3,
+    "e": "O pară costă 15 : 3 = 5 lei. 2 pere costă 10 lei, deci 4 mere costă 12 lei și un măr 3 lei."
+   }
+  ],
+  "unit": "matematica-4-u7"
+ },
  "metoda-grafica": {
   "title": "Probleme care se rezolvă prin metoda grafică",
   "subject": "Matematică",
@@ -83806,6 +83965,165 @@ window.BANK = {
    }
   ],
   "unit": "matematica-4-u6"
+ },
+ "metoda-mersului-invers": {
+  "title": "Metoda mersului invers",
+  "subject": "Matematică",
+  "url": "matematica-4/metoda-mersului-invers.html",
+  "q": [
+   {
+    "id": "miv7d-m1",
+    "at": "inverse",
+    "sec": "inverse",
+    "t": "mcq",
+    "q": "Care este operația inversă adunării?",
+    "o": [
+     "înmulțirea",
+     "împărțirea",
+     "scăderea",
+     "nicio operație"
+    ],
+    "a": 2,
+    "e": "Ce adaugi prin adunare scoți prin scădere."
+   },
+   {
+    "id": "miv7d-m2",
+    "at": "inverse",
+    "sec": "inverse",
+    "t": "tf",
+    "q": "Operația inversă înmulțirii este împărțirea.",
+    "a": true,
+    "e": "Ce ai înmulțit cu 5 desfaci împărțind la 5."
+   },
+   {
+    "id": "miv7d-m3",
+    "at": "pasi",
+    "sec": "pasi",
+    "t": "num",
+    "q": "Scad 6 dintr-un număr și obțin 9. Care e numărul?",
+    "a": 15,
+    "e": "Desfaci scăderea: 9 + 6 = 15."
+   },
+   {
+    "id": "miv7d-m4",
+    "at": "pasi",
+    "sec": "pasi",
+    "t": "mcq",
+    "q": "În ce direcție mergi la metoda mersului invers?",
+    "o": [
+     "de la primul număr spre ultimul",
+     "de la rezultat spre începutul problemei",
+     "de la datele mici la cele mari",
+     "de la stânga la dreapta, ca la citit"
+    ],
+    "a": 1,
+    "e": "Pornești de la sfârșit și desfaci pașii."
+   },
+   {
+    "id": "miv7d-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "a − 4 + 6 = 12. Care este a?",
+    "a": 10,
+    "e": "12 − 6 = 6, apoi 6 + 4 = 10."
+   },
+   {
+    "id": "miv7d-1",
+    "at": "final",
+    "sec": "pasi",
+    "t": "mcq",
+    "q": "Ultima operație dintr-un șir este + 5, iar rezultatul este 20. Ce număr era înainte de + 5?",
+    "o": [
+     "25",
+     "20",
+     "5",
+     "15"
+    ],
+    "a": 3,
+    "e": "20 − 5 = 15."
+   },
+   {
+    "id": "miv7d-2",
+    "at": "final",
+    "sec": "pasi",
+    "t": "tf",
+    "q": "La mersul invers faci operațiile în aceeași ordine ca în enunț.",
+    "a": false,
+    "e": "Mergi de la ultima operație spre prima."
+   },
+   {
+    "id": "miv7d-3",
+    "at": "final",
+    "sec": "inverse",
+    "t": "fill",
+    "q": "Adunarea se desface prin ___, iar înmulțirea prin ___ .",
+    "a": [
+     "scădere",
+     "împărțire"
+    ],
+    "o": [
+     "scădere",
+     "împărțire",
+     "adunare"
+    ],
+    "e": "Fiecare operație se desface cu inversa ei."
+   },
+   {
+    "id": "miv7d-4",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Un număr înmulțit cu 4, din care scazi 6, dă 30. Care e numărul?",
+    "a": 9,
+    "e": "30 + 6 = 36 și 36 : 4 = 9."
+   },
+   {
+    "id": "miv7d-5",
+    "at": "final",
+    "sec": "inverse",
+    "t": "match",
+    "q": "Potrivește fiecare operație cu inversa ei.",
+    "pairs": [
+     [
+      "+ 8",
+      "− 8"
+     ],
+     [
+      "× 5",
+      ": 5"
+     ],
+     [
+      "− 3",
+      "+ 3"
+     ],
+     [
+      ": 2",
+      "× 2"
+     ]
+    ],
+    "e": "Adunarea și scăderea se desfac una pe alta, la fel înmulțirea și împărțirea."
+   },
+   {
+    "id": "miv7d-6",
+    "at": "final",
+    "sec": "pasi",
+    "t": "num",
+    "q": "Un număr înmulțit cu 3, plus 4, împărțit la 2, dă 11. Care e numărul?",
+    "a": 6,
+    "e": "11 × 2 = 22, 22 − 4 = 18, 18 : 3 = 6."
+   },
+   {
+    "id": "miv7d-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Într-un autobuz au urcat 5 călători, au coborât 3 și au urcat 8. Acum sunt 20. Câți erau la început?",
+    "a": 10,
+    "e": "20 − 8 = 12, 12 + 3 = 15, 15 − 5 = 10."
+   }
+  ],
+  "unit": "matematica-4-u7"
  },
  "necunoscut-impartire": {
   "title": "Aflarea unui număr necunoscut dintr-o operație de înmulțire sau de împărțire",
@@ -84121,6 +84439,324 @@ window.BANK = {
   ],
   "unit": "matematica-4-u5"
  },
+ "operatii-si-metode-4": {
+  "title": "Recapitulare: operații, paranteze și metode",
+  "subject": "Matematică",
+  "url": "matematica-4/operatii-si-metode-4.html",
+  "q": [
+   {
+    "id": "miv7z-m1",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "tf",
+    "q": "Parantezele rotunde se calculează înaintea înmulțirii din afara lor.",
+    "a": true,
+    "e": "Paranteza spune ce se face primul."
+   },
+   {
+    "id": "miv7z-m2",
+    "at": "reguli",
+    "sec": "reguli",
+    "t": "num",
+    "q": "Calculează 50 − ( 6 + 4 ) × 3.",
+    "a": 20,
+    "e": "6 + 4 = 10, 10 × 3 = 30, 50 − 30 = 20."
+   },
+   {
+    "id": "miv7z-m3",
+    "at": "exersam",
+    "sec": "exersam",
+    "t": "mcq",
+    "q": "Ce metodă folosești dacă ai două cumpărături la aceleași prețuri?",
+    "o": [
+     "mersul invers",
+     "comparația",
+     "metoda grafică",
+     "estimarea"
+    ],
+    "a": 1,
+    "e": "Compari cele două cumpărături."
+   },
+   {
+    "id": "miv7z-m4",
+    "at": "exersam",
+    "sec": "exersam",
+    "t": "mcq",
+    "q": "Știi rezultatul final și pașii care au dus la el. Ce metodă alegi?",
+    "o": [
+     "comparația",
+     "ordinea operațiilor",
+     "mersul invers",
+     "tabelul"
+    ],
+    "a": 2,
+    "e": "Pornești de la rezultat."
+   },
+   {
+    "id": "miv7z-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Un număr înmulțit cu 2, plus 5, dă 17. Care e numărul?",
+    "a": 6,
+    "e": "17 − 5 = 12 și 12 : 2 = 6."
+   },
+   {
+    "id": "miv7z-1",
+    "at": "final",
+    "sec": "reguli",
+    "t": "mcq",
+    "q": "În ce ordine calculezi 6 + 2 × ( 9 − 5 )?",
+    "o": [
+     "paranteza, înmulțirea, adunarea",
+     "adunarea, paranteza, înmulțirea",
+     "înmulțirea, adunarea, paranteza",
+     "paranteza, adunarea, înmulțirea"
+    ],
+    "a": 0,
+    "e": "Paranteza prima, apoi ordinul II, apoi ordinul I."
+   },
+   {
+    "id": "miv7z-2",
+    "at": "final",
+    "sec": "exersam",
+    "t": "tf",
+    "q": "Operația inversă a scăderii este adunarea.",
+    "a": true,
+    "e": "Ce ai scăzut desfaci adunând."
+   },
+   {
+    "id": "miv7z-3",
+    "at": "final",
+    "sec": "exersam",
+    "t": "fill",
+    "q": "Metoda ___ pornește de la rezultat, iar metoda ___ compară două cumpărături.",
+    "a": [
+     "mersului invers",
+     "comparației"
+    ],
+    "o": [
+     "mersului invers",
+     "comparației",
+     "grafică"
+    ],
+    "e": "Fiecare metodă are rolul ei."
+   },
+   {
+    "id": "miv7z-4",
+    "at": "final",
+    "sec": "reguli",
+    "t": "num",
+    "q": "Calculează [ 2 × ( 15 + 5 ) + 8 ] : 6.",
+    "a": 8,
+    "e": "15 + 5 = 20, 2 × 20 = 40, 40 + 8 = 48, 48 : 6 = 8."
+   },
+   {
+    "id": "miv7z-5",
+    "at": "final",
+    "sec": "reguli",
+    "t": "match",
+    "q": "Potrivește fiecare calcul cu rezultatul lui.",
+    "pairs": [
+     [
+      "( 2 + 3 ) × 4",
+      "20"
+     ],
+     [
+      "2 + 3 × 4",
+      "14"
+     ],
+     [
+      "24 : 4 + 2",
+      "8"
+     ],
+     [
+      "24 : ( 4 + 2 )",
+      "4"
+     ]
+    ],
+    "e": "Parantezele schimbă ordinea."
+   },
+   {
+    "id": "miv7z-6",
+    "at": "final",
+    "sec": "exersam",
+    "t": "num",
+    "q": "Un număr înmulțit cu 3, din care scazi 5, dă 22. Care e numărul?",
+    "a": 9,
+    "e": "22 + 5 = 27 și 27 : 3 = 9."
+   },
+   {
+    "id": "miv7z-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "3 caiete și 1 creion costă 15 lei. 3 caiete și 3 creioane costă 21 de lei. Cât costă un caiet, în lei?",
+    "a": 4,
+    "e": "2 creioane costă 6 lei, deci un creion 3 lei. 3 caiete costă 15 − 3 = 12 lei, deci un caiet 4 lei."
+   }
+  ],
+  "unit": "matematica-4-u7"
+ },
+ "ordinea-operatiilor": {
+  "title": "Ordinea efectuării operațiilor",
+  "subject": "Matematică",
+  "url": "matematica-4/ordinea-operatiilor.html",
+  "q": [
+   {
+    "id": "miv7a-m1",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Ce operații se fac întâi într-un calcul fără paranteze?",
+    "o": [
+     "adunarea și scăderea",
+     "înmulțirea și împărțirea",
+     "operațiile cu numere mari",
+     "operațiile scrise primele"
+    ],
+    "a": 1,
+    "e": "Operațiile de ordinul II se fac înaintea celor de ordinul I."
+   },
+   {
+    "id": "miv7a-m2",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "tf",
+    "q": "La 8 + 2 × 5 faci întâi adunarea.",
+    "a": false,
+    "e": "Întâi 2 × 5 = 10, apoi 8 + 10 = 18."
+   },
+   {
+    "id": "miv7a-m3",
+    "at": "ordine",
+    "sec": "ordine",
+    "t": "num",
+    "q": "Calculează 8 + 2 × 5.",
+    "a": 18,
+    "e": "2 × 5 = 10, apoi 8 + 10 = 18."
+   },
+   {
+    "id": "miv7a-m4",
+    "at": "calc",
+    "sec": "calc",
+    "t": "mcq",
+    "q": "În 24 : 6 × 2 cele două operații au același ordin. Cum le faci?",
+    "o": [
+     "de la dreapta la stânga",
+     "înmulțirea întâi, oricum",
+     "de la stânga la dreapta",
+     "în orice ordine"
+    ],
+    "a": 2,
+    "e": "24 : 6 = 4 și 4 × 2 = 8. Altă ordine dă alt rezultat."
+   },
+   {
+    "id": "miv7a-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Calculează 30 − 4 × 5.",
+    "a": 10,
+    "e": "4 × 5 = 20 și 30 − 20 = 10."
+   },
+   {
+    "id": "miv7a-1",
+    "at": "final",
+    "sec": "ordine",
+    "t": "mcq",
+    "q": "Care calcul se face primul în 7 + 6 : 3?",
+    "o": [
+     "6 : 3",
+     "7 + 6",
+     "7 + 3",
+     "niciunul în mod special"
+    ],
+    "a": 0,
+    "e": "Împărțirea e de ordinul II, deci se face înaintea adunării."
+   },
+   {
+    "id": "miv7a-2",
+    "at": "final",
+    "sec": "calc",
+    "t": "tf",
+    "q": "10 − 2 × 3 = 24.",
+    "a": false,
+    "e": "2 × 3 = 6 și 10 − 6 = 4. Nu scazi întâi 2 din 10."
+   },
+   {
+    "id": "miv7a-3",
+    "at": "final",
+    "sec": "ordine",
+    "t": "fill",
+    "q": "Înmulțirea și împărțirea sunt operații de ordinul ___, iar adunarea și scăderea de ordinul ___.",
+    "a": [
+     "al II-lea",
+     "I"
+    ],
+    "o": [
+     "I",
+     "al II-lea",
+     "al III-lea"
+    ],
+    "e": "Ordinul II se face înaintea ordinului I."
+   },
+   {
+    "id": "miv7a-4",
+    "at": "final",
+    "sec": "calc",
+    "t": "num",
+    "q": "Calculează 36 : 4 + 6 × 5 − 12.",
+    "a": 27,
+    "e": "9 + 30 − 12 = 27."
+   },
+   {
+    "id": "miv7a-5",
+    "at": "final",
+    "sec": "calc",
+    "t": "match",
+    "q": "Potrivește fiecare calcul cu rezultatul lui.",
+    "pairs": [
+     [
+      "2 + 3 × 4",
+      "14"
+     ],
+     [
+      "20 − 12 : 4",
+      "17"
+     ],
+     [
+      "9 × 2 − 6",
+      "12"
+     ],
+     [
+      "18 : 3 + 5",
+      "11"
+     ]
+    ],
+    "e": "Întâi înmulțirea sau împărțirea, apoi adunarea sau scăderea."
+   },
+   {
+    "id": "miv7a-6",
+    "at": "final",
+    "sec": "calc",
+    "t": "num",
+    "q": "Calculează 100 − 20 : 5 × 2.",
+    "a": 92,
+    "e": "20 : 5 = 4, apoi 4 × 2 = 8, iar 100 − 8 = 92."
+   },
+   {
+    "id": "miv7a-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Ana cumpără 3 caiete de câte 4 lei și un pix de 5 lei. Plătește cu 20 de lei. Câți lei primește rest? (20 − 3 × 4 − 5)",
+    "a": 3,
+    "e": "3 × 4 = 12, apoi 20 − 12 − 5 = 3 lei."
+   }
+  ],
+  "unit": "matematica-4-u7"
+ },
  "organizarea-datelor-4": {
   "title": "Recapitulare: date, grafice și probleme",
   "subject": "Matematică",
@@ -84273,6 +84909,165 @@ window.BANK = {
    }
   ],
   "unit": "matematica-4-u6"
+ },
+ "parantezele": {
+  "title": "Folosirea parantezelor rotunde și pătrate",
+  "subject": "Matematică",
+  "url": "matematica-4/parantezele.html",
+  "q": [
+   {
+    "id": "miv7b-m1",
+    "at": "rotunde",
+    "sec": "rotunde",
+    "t": "mcq",
+    "q": "Ce faci întâi într-un calcul cu paranteze rotunde?",
+    "o": [
+     "faci înmulțirile din afara parantezei",
+     "faci adunările de la început",
+     "scazi ultimul număr",
+     "calculezi ce e în paranteză"
+    ],
+    "a": 3,
+    "e": "Parantezele rotunde se calculează primele."
+   },
+   {
+    "id": "miv7b-m2",
+    "at": "rotunde",
+    "sec": "rotunde",
+    "t": "tf",
+    "q": "( 2 + 3 ) × 4 = 14.",
+    "a": false,
+    "e": "2 + 3 = 5 și 5 × 4 = 20. 14 este rezultatul lui 2 + 3 × 4."
+   },
+   {
+    "id": "miv7b-m3",
+    "at": "rotunde",
+    "sec": "rotunde",
+    "t": "num",
+    "q": "Calculează ( 7 + 5 ) : 4.",
+    "a": 3,
+    "e": "7 + 5 = 12 și 12 : 4 = 3."
+   },
+   {
+    "id": "miv7b-m4",
+    "at": "patrate",
+    "sec": "patrate",
+    "t": "mcq",
+    "q": "Care paranteze se calculează înaintea celorlalte?",
+    "o": [
+     "cele pătrate, mari",
+     "cele scrise ultimele",
+     "cele rotunde, mici",
+     "nu contează"
+    ],
+    "a": 2,
+    "e": "Parantezele rotunde sunt în interiorul celor pătrate."
+   },
+   {
+    "id": "miv7b-m5",
+    "at": "aplic",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Calculează [ 2 × ( 3 + 4 ) + 1 ] : 5.",
+    "a": 3,
+    "e": "3 + 4 = 7, 2 × 7 = 14, 14 + 1 = 15, apoi 15 : 5 = 3."
+   },
+   {
+    "id": "miv7b-1",
+    "at": "final",
+    "sec": "rotunde",
+    "t": "mcq",
+    "q": "Cum arată ( 6 + 4 ) × 3 după primul pas?",
+    "o": [
+     "10 × 3",
+     "6 + 12",
+     "6 + 4 + 3",
+     "24 × 3"
+    ],
+    "a": 0,
+    "e": "Paranteza se transformă în rezultatul ei: 6 + 4 = 10."
+   },
+   {
+    "id": "miv7b-2",
+    "at": "final",
+    "sec": "patrate",
+    "t": "tf",
+    "q": "Parantezele pătrate se folosesc când în interior există paranteze rotunde.",
+    "a": true,
+    "e": "Așa nu confunzi parantezele între ele."
+   },
+   {
+    "id": "miv7b-3",
+    "at": "final",
+    "sec": "patrate",
+    "t": "fill",
+    "q": "Mai întâi calculezi parantezele ___, apoi parantezele ___.",
+    "a": [
+     "rotunde",
+     "pătrate"
+    ],
+    "o": [
+     "rotunde",
+     "pătrate",
+     "mari"
+    ],
+    "e": "Cele rotunde sunt în interiorul celor pătrate."
+   },
+   {
+    "id": "miv7b-4",
+    "at": "final",
+    "sec": "rotunde",
+    "t": "num",
+    "q": "Calculează 40 − ( 9 + 3 ) × 2.",
+    "a": 16,
+    "e": "9 + 3 = 12, 12 × 2 = 24, iar 40 − 24 = 16."
+   },
+   {
+    "id": "miv7b-5",
+    "at": "final",
+    "sec": "rotunde",
+    "t": "match",
+    "q": "Potrivește fiecare calcul cu rezultatul lui.",
+    "pairs": [
+     [
+      "( 2 + 3 ) × 4",
+      "20"
+     ],
+     [
+      "2 + 3 × 4",
+      "14"
+     ],
+     [
+      "( 20 − 8 ) : 3",
+      "4"
+     ],
+     [
+      "20 − 8 : 2",
+      "16"
+     ]
+    ],
+    "e": "Parantezele schimbă ordinea calculelor."
+   },
+   {
+    "id": "miv7b-6",
+    "at": "final",
+    "sec": "patrate",
+    "t": "num",
+    "q": "Calculează [ 3 × ( 24 + 12 ) + 9 ] : 9.",
+    "a": 13,
+    "e": "24 + 12 = 36, 3 × 36 = 108, 108 + 9 = 117, 117 : 9 = 13."
+   },
+   {
+    "id": "miv7b-7",
+    "at": "final",
+    "sec": "aplic",
+    "t": "num",
+    "q": "Mihai are 5 pachete cu câte 6 bomboane și 4 pachete cu câte 3 bomboane. Împarte toate bomboanele egal la 6 prieteni. Câte primește fiecare? ( 5 × 6 + 4 × 3 ) : 6",
+    "a": 7,
+    "e": "30 + 12 = 42 și 42 : 6 = 7 bomboane."
+   }
+  ],
+  "unit": "matematica-4-u7"
  },
  "probleme-patru-operatii": {
   "title": "Probleme care se rezolvă prin cele patru operații",
@@ -111428,4 +112223,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

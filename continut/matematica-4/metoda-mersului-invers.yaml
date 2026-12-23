@@ -1,0 +1,216 @@
+slug: metoda-mersului-invers
+titlu: Metoda mersului invers
+eticheta: Matematică · Unitatea 7 · Lecția 4 din 4
+intrebare: Cum găsești începutul când știi doar sfârșitul?
+intro: Înveți să porniți de la rezultat și să desfaci pașii unei probleme, unul câte unul.
+durata: cam 20 de minute
+descriere: 'Metoda mersului invers pentru clasa a IV-a: operații inverse, rezolvarea problemelor de la rezultat spre început, verificare, exemple, laborator și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei bare care cresc una după alta">
+  <path d="M40 340 H370 M40 340 V60" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <rect x="60" y="280" width="82" height="60" rx="6" fill="#ffd166"/>
+  <rect x="160" y="240" width="82" height="100" rx="6" fill="#fff"/>
+  <rect x="260" y="200" width="82" height="140" rx="6" fill="#ff9f6b"/>
+  </svg>
+ghiceste:
+  intrebare: Mă gândesc la un număr. Îl dublez și adaug 5. Obțin 17. Care este numărul?
+  variante: a) 6 · b) 12 · c) 11
+  raspuns: |
+    **a)** **6**. Desfaci pașii de la sfârșit: 17 − 5 = 12, apoi 12 : 2 = 6.
+laborator_start: nu
+sectiuni:
+- id: inverse
+  titlu: Operațiile inverse
+  toc: Inverse
+  md: |
+    Fiecare operație are una **inversă**, care o desface:
+
+    :::cards
+    **+ și −** *se desfac una pe alta*
+    **× și :** *se desfac una pe alta*
+    :::
+
+    - Dacă am adăugat 8, desfac **scăzând 8**.
+    - Dacă am înmulțit cu 5, desfac **împărțind la 5**.
+
+    Exemplu: număr + 7 = 20. Desfaci adunarea: 20 − 7 = **13**.
+
+    [[mini]]
+- id: pasi
+  titlu: Mergem de la rezultat spre început
+  toc: Mers invers
+  md: |
+    Într-o problemă cu mai mulți pași, pornești de la **sfârșit** și refaci pașii în **ordine inversă**, cu operațiile inverse.
+
+    Exemplu: într-un autobuz erau a călători. În stații au coborât 3, au urcat 7, au coborât 4 și au urcat 5. Acum sunt 20.
+
+    Scrii: a − 3 + 7 − 4 + 5 = 20.
+
+    1. Ultima operație e + 5. Înainte: 20 − 5 = 15.
+    2. Înainte de − 4: 15 + 4 = 19.
+    3. Înainte de + 7: 19 − 7 = 12.
+    4. Înainte de − 3: 12 + 3 = **15**.
+    5. **Verifici**: 15 − 3 + 7 − 4 + 5 = 20.
+
+    [[lab autobuz]]
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: numărul gândit
+    Mă gândesc la un număr. Îl înmulțesc cu 4, scad 6 și obțin 30. Care este numărul?
+    - Ultimul pas a fost − 6. Înainte: 30 + 6 = 36.
+    - Înainte de × 4: 36 : 4 = **9**.
+    - Verific: 9 × 4 = 36 și 36 − 6 = 30.
+    :::
+
+    :::randul Rândul tău: numărul ascuns
+    Mă gândesc la un număr. Adun 15, împart la 3, scad 2 și obțin 8. Care este numărul?
+    raspuns: 15
+    indiciu: Pornește de la 8. Desfă scăderea cu 2, apoi împărțirea la 3, apoi adunarea cu 15.
+    rezolvare: Înainte de − 2: 8 + 2 = 10. Înainte de : 3: 10 × 3 = 30. Înainte de + 15: 30 − 15 = **15**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Mersul invers** pornește de la **rezultat** spre început.'
+- 'Folosești **operațiile inverse**: + cu −, × cu :.'
+- Refaci pașii în **ordine inversă**.
+- La final **verifici** mergând înainte cu numărul găsit.
+greseli:
+- - Adun când trebuie să scad și invers.
+  - Desfă fiecare operație cu **inversa** ei.
+- - Desfac pașii în ordinea din enunț.
+  - Mergi de la **ultimul pas spre primul**.
+- - Nu verific răspunsul.
+  - Pornește de la numărul găsit și **refă calculele înainte**.
+glosar:
+- - operație inversă
+  - operația care desface o altă operație
+- - rezultat
+  - numărul care se obține după calcul
+- - verificare
+  - calculul care arată că răspunsul e bun
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 7, lecția „Metoda mersului invers”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - metoda-comparatiei.html
+  - 'Lecția anterioară: Probleme care se rezolvă prin metoda comparației'
+- - operatii-si-metode-4.html
+  - 'Lecția următoare: Recapitulare: operații, paranteze și metode'
+intrebari:
+- id: miv7d-m1
+  at: inverse
+  sec: inverse
+  t: mcq
+  q: Care este operația inversă adunării?
+  o:
+  - înmulțirea
+  - împărțirea
+  - scăderea
+  - nicio operație
+  a: 2
+  e: Ce adaugi prin adunare scoți prin scădere.
+- id: miv7d-m2
+  at: inverse
+  sec: inverse
+  t: tf
+  q: Operația inversă înmulțirii este împărțirea.
+  a: true
+  e: Ce ai înmulțit cu 5 desfaci împărțind la 5.
+- id: miv7d-m3
+  at: pasi
+  sec: pasi
+  t: num
+  q: Scad 6 dintr-un număr și obțin 9. Care e numărul?
+  a: 15
+  e: 'Desfaci scăderea: 9 + 6 = 15.'
+- id: miv7d-m4
+  at: pasi
+  sec: pasi
+  t: mcq
+  q: În ce direcție mergi la metoda mersului invers?
+  o:
+  - de la primul număr spre ultimul
+  - de la rezultat spre începutul problemei
+  - de la datele mici la cele mari
+  - de la stânga la dreapta, ca la citit
+  a: 1
+  e: Pornești de la sfârșit și desfaci pașii.
+- id: miv7d-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: a − 4 + 6 = 12. Care este a?
+  a: 10
+  e: 12 − 6 = 6, apoi 6 + 4 = 10.
+- id: miv7d-1
+  at: final
+  sec: pasi
+  t: mcq
+  q: Ultima operație dintr-un șir este + 5, iar rezultatul este 20. Ce număr era înainte de + 5?
+  o:
+  - '25'
+  - '20'
+  - '5'
+  - '15'
+  a: 3
+  e: 20 − 5 = 15.
+- id: miv7d-2
+  at: final
+  sec: pasi
+  t: tf
+  q: La mersul invers faci operațiile în aceeași ordine ca în enunț.
+  a: false
+  e: Mergi de la ultima operație spre prima.
+- id: miv7d-3
+  at: final
+  sec: inverse
+  t: fill
+  q: Adunarea se desface prin ___, iar înmulțirea prin ___ .
+  a:
+  - scădere
+  - împărțire
+  o:
+  - scădere
+  - împărțire
+  - adunare
+  e: Fiecare operație se desface cu inversa ei.
+- id: miv7d-4
+  at: final
+  sec: aplic
+  t: num
+  q: Un număr înmulțit cu 4, din care scazi 6, dă 30. Care e numărul?
+  a: 9
+  e: '30 + 6 = 36 și 36 : 4 = 9.'
+- id: miv7d-5
+  at: final
+  sec: inverse
+  t: match
+  q: Potrivește fiecare operație cu inversa ei.
+  pairs:
+  - - + 8
+    - − 8
+  - - × 5
+    - ': 5'
+  - - − 3
+    - + 3
+  - - ': 2'
+    - × 2
+  e: Adunarea și scăderea se desfac una pe alta, la fel înmulțirea și împărțirea.
+- id: miv7d-6
+  at: final
+  sec: pasi
+  t: num
+  q: Un număr înmulțit cu 3, plus 4, împărțit la 2, dă 11. Care e numărul?
+  a: 6
+  e: '11 × 2 = 22, 22 − 4 = 18, 18 : 3 = 6.'
+- id: miv7d-7
+  at: final
+  sec: aplic
+  t: num
+  q: Într-un autobuz au urcat 5 călători, au coborât 3 și au urcat 8. Acum sunt 20. Câți erau la început?
+  a: 10
+  e: 20 − 8 = 12, 12 + 3 = 15, 15 − 5 = 10.

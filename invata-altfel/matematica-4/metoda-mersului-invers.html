@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metoda mersului invers – Matematică clasa a IV-a, lecție interactivă</title>
+<meta name="description" content="Metoda mersului invers pentru clasa a IV-a: operații inverse, rezolvarea problemelor de la rezultat spre început, verificare, exemple, laborator și exerciții.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-4/metoda-mersului-invers.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-4/metoda-mersului-invers.html">
+<meta property="og:title" content="Metoda mersului invers – Matematică clasa a IV-a, lecție interactivă">
+<meta property="og:description" content="Metoda mersului invers pentru clasa a IV-a: operații inverse, rezolvarea problemelor de la rezultat spre început, verificare, exemple, laborator și exerciții.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="metoda-mersului-invers">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 4</a><nav><a href="#inverse">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 7 · Lecția 4 din 4</p>
+<h1>Cum găsești începutul când știi doar sfârșitul?</h1>
+<p>Înveți să porniți de la rezultat și să desfaci pașii unei probleme, unul câte unul.</p>
+<div class="meta"><span>3 pași, cam 17 minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a IV-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Trei bare care cresc una după alta">
+<path d="M40 340 H370 M40 340 V60" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<rect x="60" y="280" width="82" height="60" rx="6" fill="#ffd166"/>
+<rect x="160" y="240" width="82" height="100" rx="6" fill="#fff"/>
+<rect x="260" y="200" width="82" height="140" rx="6" fill="#ff9f6b"/>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#inverse">Inverse</a><a href="#pasi">Mers invers</a><a href="#aplic">Aplic</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<section class="pas on" data-titlu="Încearcă" data-min="7">
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Mă gândesc la un număr. Îl dublez și adaug 5. Obțin 17. Care este numărul?</p>
+<div class="ghici" data-ok="a">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>6</span></button><button type="button" data-k="b"><span class="k">b</span><span>12</span></button><button type="button" data-k="c"><span class="k">c</span><span>11</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>a)</strong> <strong>6</strong>. Desfaci pașii de la sfârșit: 17 − 5 = 12, apoi 12 : 2 = 6.</p>
+</details>
+</div>
+
+
+<h2 id="inverse">Operațiile inverse</h2>
+<p>Fiecare operație are una <strong>inversă</strong>, care o desface:</p>
+<div class="cards"><div><b><ul>
+<li>și −</li>
+</ul></b><em>se desfac una pe alta</em></div><div><b>× și :</b><em>se desfac una pe alta</em></div></div>
+<ul>
+<li>Dacă am adăugat 8, desfac <strong>scăzând 8</strong>.</li>
+<li>Dacă am înmulțit cu 5, desfac <strong>împărțind la 5</strong>.</li>
+</ul>
+<p>Exemplu: număr + 7 = 20. Desfaci adunarea: 20 − 7 = <strong>13</strong>.</p>
+<div class="mini" data-at="inverse"></div>
+
+
+<h2 id="pasi">Mergem de la rezultat spre început</h2>
+<p>Într-o problemă cu mai mulți pași, pornești de la <strong>sfârșit</strong> și refaci pașii în <strong>ordine inversă</strong>, cu operațiile inverse.</p>
+<p>Exemplu: într-un autobuz erau a călători. În stații au coborât 3, au urcat 7, au coborât 4 și au urcat 5. Acum sunt 20.</p>
+<p>Scrii: a − 3 + 7 − 4 + 5 = 20.</p>
+<ol>
+<li>Ultima operație e + 5. Înainte: 20 − 5 = 15.</li>
+<li>Înainte de − 4: 15 + 4 = 19.</li>
+<li>Înainte de + 7: 19 − 7 = 12.</li>
+<li>Înainte de − 3: 12 + 3 = <strong>15</strong>.</li>
+<li><strong>Verifici</strong>: 15 − 3 + 7 − 4 + 5 = 20.</li>
+</ol>
+<style>#lab-m7d .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m7d button,#lab-m7d input[type=text]{min-height:48px;font-size:18px}#lab-m7d .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m7d .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m7d .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m7d .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m7d .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m7d .dot.r{background:#c1121f}
+#lab-m7d .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m7d .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m7d .task{font-size:20px;margin:10px 0}#lab-m7d pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m7d ol{padding-left:22px}#lab-m7d li{margin:6px 0}#lab-m7d input[type=range]{width:100%;min-height:36px}#lab-m7d .num{font-weight:700}
+#lab-m7d table{border-collapse:collapse;width:100%;font-size:17px;margin:8px 0}#lab-m7d th,#lab-m7d td{border:1px solid var(--line);padding:8px 6px;text-align:center}#lab-m7d th{background:var(--soft)}#lab-m7d td.hl,#lab-m7d th.hl{background:#ffd166;color:#10131a}
+#lab-m7d .chart{display:flex;align-items:flex-end;gap:8px;height:190px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:0 6px;margin:10px 0}#lab-m7d .chart button{flex:1;min-height:40px;border:0;background:var(--acc);color:#fff;border-radius:6px 6px 0 0;padding:0;font-size:16px;position:relative}#lab-m7d .chart button.hl{background:#e8a317;color:#10131a}
+#lab-m7d .lbl{display:flex;gap:8px;padding:0 6px 0 9px}#lab-m7d .lbl span{flex:1;text-align:center;font-size:16px}
+#lab-m7d .seg{height:26px;border-radius:5px;margin:5px 0;display:flex;align-items:center;color:#fff;font-size:15px;padding-left:6px;transition:width .4s}#lab-m7d .sg1{background:var(--acc)}#lab-m7d .sg2{background:#e8a317;color:#10131a}
+</style><div class="lab" id="lab-m7d">
+<h3>Laborator: mersul invers</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div id="i1"></div><div class="ctrl" id="i2"></div><div class="out" aria-live="polite">Pornește de la rezultat și întoarce operațiile.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m7d'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();lab.__cur=cur;tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Numărul de la început:"];
+
+function GEN(){ if(Math.random()<.5){const s=ri(10,50);let v=s;const ops=[];const n=4;for(let i=0;i<n;i++){const add=i%2===0?true:false;const k=ri(2,12);if(add){v+=k;ops.push('au intrat '+k);}else{const kk=Math.min(k,v-1);v-=kk;ops.push('au ieșit '+kk);}}
+ return {q:'Într-un autobuz erau câțiva călători. În stații: '+ops.join(', ')+'. Acum sunt <b>'+v+'</b> călători. Câți erau la început?',a:[s],h:'Pornește de la final și fă operațiile inverse: ce a intrat se scade, ce a ieșit se adună.',e:'Mers invers: pornești de la '+v+' și refaci pașii în sens invers. La început erau '+s+' călători.'};}
+ const x=ri(3,15),k=ri(2,6),a=ri(2,20),R=x*k+a;return {q:'Mă gândesc la un număr. Îl înmulțesc cu <b>'+k+'</b>, apoi adaug <b>'+a+'</b> și obțin <b>'+R+'</b>. Care este numărul?',a:[x],h:'Fă operațiile inverse, de la sfârșit: scazi '+a+', apoi împarți la '+k+'.',e:R+' − '+a+' = '+(R-a)+'; '+(R-a)+' : '+k+' = '+x+'.'};}
+
+
+const IS=[['Notez: a − 3 + 7 − 4 + 5 = 20, unde a este numărul de călători de la început.',''],['Merg de la sfârșit. Ultima operație: + 5. Înainte de ea: 20 − 5 = 15.','a − 3 + 7 − 4 = 15'],['Înainte de − 4 am avut: 15 + 4 = 19.','a − 3 + 7 = 19'],['Înainte de + 7 am avut: 19 − 7 = 12.','a − 3 = 12'],['Înainte de − 3 am avut: 12 + 3 = 15.','a = 15'],['Verific: 15 − 3 + 7 − 4 + 5 = 20 ✔','Răspuns: <b>15 călători</b>.']];let ii=0;
+const i1=lab.querySelector('#i1'), i2=lab.querySelector('#i2');
+function r(){i1.innerHTML='<ol>'+IS.slice(0,ii).map(x=>'<li>'+x[0]+(x[1]?'<br><b>'+x[1]+'</b>':'')+'</li>').join('')+'</ol>';
+ i2.innerHTML=ii<IS.length?'<button type="button" class="n">Pasul următor ▸</button>':'<button type="button" class="n">De la început</button>';
+ i2.querySelector('button').addEventListener('click',()=>{ii=ii<IS.length?ii+1:0;r();});
+ out.innerHTML=ii===0?'Pornești de la rezultat și refaci operațiile în sens invers. Apasă „Pasul următor”.':ii<IS.length?'Pas '+ii+' din '+IS.length+'.':'<b>Gata!</b>';}
+r();
+
+
+}
+</script>
+
+
+<div class="mini" data-at="pasi"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Aplic" data-min="3">
+<h2 id="aplic">Aplic</h2>
+<div class="box rez"><h3>Exemplu rezolvat: numărul gândit</h3><p>Mă gândesc la un număr. Îl înmulțesc cu 4, scad 6 și obțin 30. Care este numărul?</p><ol class="rez-pasi"><li>Ultimul pas a fost − 6. Înainte: 30 + 6 = 36.</li><li>Înainte de × 4: 36 : 4 = <strong>9</strong>.</li><li>Verific: 9 × 4 = 36 și 36 − 6 = 30.</li></ol></div>
+
+<div class="box randul" data-ok="15" data-tip="num"><h3>Rândul tău: numărul ascuns</h3><p>Mă gândesc la un număr. Adun 15, împart la 3, scad 2 și obțin 8. Care este numărul?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Pornește de la 8. Desfă scăderea cu 2, apoi împărțirea la 3, apoi adunarea cu 15.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>Înainte de − 2: 8 + 2 = 10. Înainte de : 3: 10 × 3 = 30. Înainte de + 15: 30 − 15 = <strong>15</strong>.</p><p><b>Răspuns: 15</b></p></details></div>
+
+<div class="mini" data-at="aplic"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>Mersul invers</strong> pornește de la <strong>rezultat</strong> spre început.</li>
+<li>Folosești <strong>operațiile inverse</strong>: + cu −, × cu :.</li>
+<li>Refaci pașii în <strong>ordine inversă</strong>.</li>
+<li>La final <strong>verifici</strong> mergând înainte cu numărul găsit.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> pornește de la <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> spre început.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Mersul invers</strong> pornește de la <strong>rezultat</strong> spre început.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Folosești <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: + cu −, × cu :.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Folosești <strong>operațiile inverse</strong>: + cu −, × cu :.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Refaci pașii în <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Refaci pașii în <strong>ordine inversă</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>La final <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> mergând înainte cu numărul găsit.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>La final <strong>verifici</strong> mergând înainte cu numărul găsit.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„Adun când trebuie să scad și invers.”</s> <strong>Desfă fiecare operație cu <strong>inversa</strong> ei.</strong></li>
+<li><s>„Desfac pașii în ordinea din enunț.”</s> <strong>Mergi de la <strong>ultimul pas spre primul</strong>.</strong></li>
+<li><s>„Nu verific răspunsul.”</s> <strong>Pornește de la numărul găsit și <strong>refă calculele înainte</strong>.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u7.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 7).</p>
+
+<a class="urm" href="operatii-si-metode-4.html"><small>Lecția următoare</small><b>Recapitulare: operații, paranteze și metode →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 7, lecția „Metoda mersului invers”. Exemplele și problemele sunt scrise de noi.</li>
+</ul>
+</section>
+</article>
+
+<aside>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
+<dl class="gl">
+<dt>operație inversă</dt><dd>operația care desface o altă operație</dd>
+<dt>rezultat</dt><dd>numărul care se obține după calcul</dd>
+<dt>verificare</dt><dd>calculul care arată că răspunsul e bun</dd>
+</dl></details>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a IV-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de învățământ primar.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="metoda-comparatiei.html">Lecția anterioară: Probleme care se rezolvă prin metoda comparației</a> · <a href="operatii-si-metode-4.html">Lecția următoare: Recapitulare: operații, paranteze și metode</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

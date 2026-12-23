@@ -22,7 +22,12 @@ unitati:
   - titlu: Organizarea și reprezentarea datelor. Probleme
     lectii: [culegerea-informatiilor, tabele-date, reprezentari-grafice, probleme-patru-operatii, metoda-grafica, organizarea-datelor-4]
   - titlu: Ordinea efectuării operațiilor și folosirea parantezelor
-    lectii: []
+    lectii:
+      - ordinea-operatiilor
+      - parantezele
+      - metoda-comparatiei
+      - metoda-mersului-invers
+      - operatii-si-metode-4
   - titlu: Fracții
     lectii: []
   - titlu: Elemente de geometrie

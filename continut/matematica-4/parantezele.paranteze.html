@@ -1,0 +1,76 @@
+<style>#lab-m7b .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m7b button,#lab-m7b input[type=text]{min-height:48px;font-size:18px}#lab-m7b .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m7b .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m7b .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m7b .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m7b .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m7b .dot.r{background:#c1121f}
+#lab-m7b .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m7b .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m7b .task{font-size:20px;margin:10px 0}#lab-m7b pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m7b ol{padding-left:22px}#lab-m7b li{margin:6px 0}#lab-m7b input[type=range]{width:100%;min-height:36px}#lab-m7b .num{font-weight:700}
+</style><div class="lab" id="lab-m7b">
+<h3>Laborator: parantezele schimbă ordinea</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div id="xe" style="margin:10px 0;line-height:2.4"></div><div id="xl"></div><div class="ctrl" id="xp"></div><div class="out" aria-live="polite">Atinge semnul operației pe care o faci prima.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m7b'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();lab.__cur=cur;tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Rezultat:"];
+
+const PR={'+':1,'−':1,'×':2,':':2};
+function nextOp(t){let start=-1,end=t.length;
+ for(let i=0;i<t.length;i++){if(t[i]==='('||t[i]==='[')start=i;else if(t[i]===')'||t[i]===']'){end=i;break;}}
+ const lo=start+1,hi=end;let f1=-1,f2=-1;
+ for(let i=lo;i<hi;i++){if(PR[t[i]]===2&&f2<0)f2=i;if(PR[t[i]]===1&&f1<0)f1=i;}
+ if(f2>=0)return {i:f2,lo:lo,hi:hi};if(f1>=0)return {i:f1,lo:lo,hi:hi};
+ if(start>=0)return {strip:[start,end]};return null;}
+function app(t,i){const a=+t[i-1],b=+t[i+1],o=t[i];let r=o==='+'?a+b:o==='−'?a-b:o==='×'?a*b:a/b;return t.slice(0,i-1).concat([String(r)],t.slice(i+2));}
+function step(t){const n=nextOp(t);if(!n)return null;if(n.strip){const [s,e]=n.strip;return t.slice(0,s).concat([t[s+1]],t.slice(e+1));}return app(t,n.i);}
+function solveT(t){const hist=[t];let c=t,g=0;while(g++<40){const n=step(c);if(!n)break;c=n;hist.push(c);}return hist;}
+function okT(t){try{let c=t,g=0;while(g++<40){const n=nextOp(c);if(!n)break;if(n.i!==undefined){const a=+c[n.i-1],b=+c[n.i+1],o=c[n.i];if(o==='−'&&b>a)return false;if(o===':'&&(b===0||a%b!==0))return false;}c=step(c);}return c.length===1&&+c[0]>=0&&+c[0]<=2000;}catch(e){return false;}}
+function ans(t){const h=solveT(t);return +h[h.length-1][0];}
+function sp(s){return s.split(' ');}
+
+function GEN(){let s;for(let g=0;g<400;g++){const a=ri(2,12),b=ri(2,12),c=ri(2,9),d=ri(2,9),e=ri(2,9),f=ri(2,6),k=ri(2,9);
+ const T=['( '+a+' + '+b+' ) × '+c+' − '+d,
+  a+' × ( '+(e*k)+' + '+(e*ri(1,6))+' ) : '+e,
+  '[ '+a+' × ( '+(b+c)+' − '+c+' ) + '+d+' ] : '+e,
+  a+' + [ '+(e*k+b)+' − ( '+(e*ri(2,9))+' + '+(e*ri(1,5))+' ) : '+e+' ] × '+f,
+  '( '+(a*b)+' − '+a+' ) : '+a+' + '+c+' × ( '+d+' + '+e+' )'];
+ s=pick(T);if(okT(sp(s)))break;}
+ const t=sp(s),h=solveT(t);return {q:'Calculează: <b>'+s+'</b>',a:[ans(t)],h:'Întâi parantezele rotunde (cele mici), apoi cele pătrate; înăuntru respecți ordinea operațiilor.',e:h.map(x=>x.join(' ')).join(' = ')};}
+
+
+const PRE=['( 2 + 3 ) × 4','[ 2 × ( 15 + 5 ) + 8 ] : 6','2 + 3 × 4','[ 3 × ( 24 + 12 ) + 9 ] : 9'];let cs=sp(PRE[0]),log=[],msg='';
+const hd=lab.querySelector('#xe'), lg=lab.querySelector('#xl'), pb=lab.querySelector('#xp');
+function rule(t,tapped){const n=nextOp(t);if(!n)return '';const oi=n.i;
+ if(n.lo>0||n.hi<t.length){if(tapped<n.lo||tapped>=n.hi)return 'Întâi calculezi ce e în <b>paranteze</b>: rotunde (mici) înaintea celor pătrate (mari).';}
+ const seg=t.slice(n.lo,n.hi);const has2=seg.some(x=>PR[x]===2);if(PR[t[tapped]]===1&&has2)return 'Mai întâi <b>înmulțirile și împărțirile</b> (operațiile de ordinul al II-lea).';
+ return 'Operațiile de același fel se fac <b>în ordinea în care sunt scrise</b>, de la stânga la dreapta.';}
+function draw(){hd.innerHTML=cs.map((x,i)=>PR[x]?'<button type="button" data-i="'+i+'" style="min-width:44px;font-size:22px;font-weight:700">'+x+'</button>':'<span style="font-size:22px;font-weight:700;padding:0 3px">'+x+'</span>').join(' ');
+ hd.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.i,n=nextOp(cs);if(n&&n.i===i){const before=cs.join(' ');cs=step(cs);let n2;while((n2=nextOp(cs))&&n2.strip)cs=step(cs);log.push(cs.join(' '));msg='<span style="color:var(--good)">✔ Bine!</span>';}else{msg='<span style="color:var(--bad)">✘ Nu încă.</span> '+rule(cs,i);}draw();}));
+ if(cs.length===1){const f=cs[0];hd.innerHTML='<span style="font-size:26px;font-weight:700">Rezultat: '+f+'</span>';}
+ lg.innerHTML=log.length?'<ol>'+log.map(x=>'<li>'+x+'</li>').join('')+'</ol>':'';
+ pb.innerHTML=PRE.map((p,i)=>'<button type="button" data-p="'+i+'">'+p.replace(/ /g,'')+'</button>').join('')+'<button type="button" data-hint="1">Arată ce urmează</button>';
+ pb.querySelectorAll('[data-p]').forEach(b=>b.addEventListener('click',()=>{cs=sp(PRE[+b.dataset.p]);log=[];msg='';draw();}));
+ pb.querySelector('[data-hint]').addEventListener('click',()=>{const n=nextOp(cs);if(!n)return;const hs=hd.querySelectorAll('button');hs.forEach(x=>x.style.outline='');const t=n.i!==undefined?hd.querySelector('button[data-i="'+n.i+'"]'):null;if(t)t.style.outline='4px solid #e8a317';});
+ out.innerHTML=msg||'Atinge semnul operației pe care o faci <b>prima</b>.';}
+draw();
+
+
+}
+</script>
