@@ -18,10 +18,10 @@ sectiuni:
   toc: Tabelul
   md: |
     :::cards
-    ***Prezent simplu*** = eveniment fix (*The match starts at 3 pm.*)
+    **Prezent simplu** = eveniment fix (*The match starts at 3 pm.*)
     ***be going to*** = plan, intenție (*I'm going to train.*)
     ***will / won't*** = predicție (*Robots will clean.*)
-    ***Prezent continuu*** = aranjament (*I'm meeting him on Friday.*)
+    **Prezent continuu** = aranjament (*I'm meeting him on Friday.*)
     ***Question tag*** = pozitiv + tag negativ, negativ + tag pozitiv
     ***So / Neither / Nor*** = acord (*So do I. Neither did I.*)
     :::

@@ -18,8 +18,8 @@ sectiuni:
   toc: Diferența
   md: |
     :::cards
-    ***When** I see Martin, I'll give him your message.* = Știu că îl voi vedea.
-    ***If** I see Martin, I'll give him your message.* = Nu știu dacă îl voi vedea.
+    ***When*** *When I see Martin, I'll give him your message.* = Știu că îl voi vedea.
+    ***If*** *If I see Martin, I'll give him your message.* = Nu știu dacă îl voi vedea.
     :::
 
     Reguli: ***when*** = sigur, ***if*** = posibil. Exemple: *I'll phone you when I get home.* (ajung sigur) / *If there's a good film on, I'll go to the cinema.* (poate e) / *I'll be very happy if my team wins.* (poate câștigă).

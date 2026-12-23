@@ -4,6 +4,8 @@
 {
 const KEY = 'la7-srs', STEPS = [1, 2, 7, 21, 60];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+// Markdown scurt în întrebări: **îngroșat**, *italic*
+const rt = s => esc(s).replace(/\*\*(.+?)\*\*(?!\*)/g, '<b>$1</b>').replace(/\*(\p{L}[^*]*)\*/gu, '<em>$1</em>');
 const shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(v => v[1]);
 const pad = n => String(n).padStart(2, '0');
 const day = (d = new Date()) => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
@@ -41,9 +43,9 @@ function html(item, k) {
     body = `<div class="row"><input type="number" inputmode="numeric" aria-label="Răspuns"><button class="btn" data-num>Verifică</button></div>`;
   } else if (q.t === 'match') {
     const rights = shuffle(q.pairs.map(p => p[1]));
-    body = q.pairs.map(p => `<div class="row"><span>${esc(p[0])}</span><select aria-label="${esc(p[0])}"><option value="">alege…</option>${rights.map(r => `<option>${esc(r)}</option>`).join('')}</select></div>`).join('') + `<button class="btn" data-match>Verifică</button>`;
+    body = q.pairs.map(p => `<div class="row"><span>${rt(p[0])}</span><select aria-label="${esc(p[0].replace(/\*/g, ''))}"><option value="">alege…</option>${rights.map(r => `<option>${esc(r)}</option>`).join('')}</select></div>`).join('') + `<button class="btn" data-match>Verifică</button>`;
   }
-  let text = esc(q.q);
+  let text = rt(q.q);
   if (q.t === 'fill') {
     const opts = shuffle(q.o);
     const sel = `<select aria-label="spațiu liber"><option value="">…</option>${opts.map(o => `<option>${esc(o)}</option>`).join('')}</select>`;
@@ -85,7 +87,7 @@ function grade(box, it, b) {
 function explain(box, it, r, href, devreme) {
   const days = record(it.q.id, r.ok, devreme);
   box.classList.add('done');
-  box.querySelector('.ex').innerHTML = `<b style="color:var(${r.ok ? '--good' : '--bad'})">${r.ok ? 'Corect.' : 'Nu chiar.'}</b> ${esc(r.note)} ${esc(it.q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
+  box.querySelector('.ex').innerHTML = `<b style="color:var(${r.ok ? '--good' : '--bad'})">${r.ok ? 'Corect.' : 'Nu chiar.'}</b> ${esc(r.note)} ${rt(it.q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
 }
 
 /* Variantele de la alegere multiplă se amestecă la fiecare afișare, ca răspunsul corect să nu stea mereu pe același loc.
