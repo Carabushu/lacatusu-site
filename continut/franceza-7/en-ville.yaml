@@ -1,0 +1,111 @@
+slug: en-ville
+titlu: "Je découvre les mots : en ville"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 4 din 12"
+intrebare: "Cum numești locurile din oraș și cum rezervi o cameră la hotel?"
+intro: "Rubrica *Je découvre les mots*, partea „En ville”: **locurile din oraș** (*un musée, un stade, un gratte-ciel…*) și un **dialog la hotel** (*réserver une chambre, avec vue sur…, petit-déjeuner inclus*)."
+durata: cam 20 de minute
+descriere: "Vocabular „En ville” în franceză, clasa a VII-a: musée, hôtel, stade, gratte-ciel, salle de spectacle, rezervare la hotel, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🏙️</text><text x="290" y="150" font-size="90" text-anchor="middle">🏨</text><text x="110" y="300" font-size="90" text-anchor="middle">🏟️</text><text x="290" y="300" font-size="90" text-anchor="middle">🎭</text></svg>
+ghiceste:
+  intrebare: "Ce e „un gratte-ciel”?"
+  variante: "a) o clădire foarte înaltă · b) un tren · c) o piață"
+  raspuns: |
+    **a) o clădire foarte înaltă.** Literal: „zgârie-cer” (*gratter* = a zgâria, *ciel* = cer).
+sectiuni:
+- id: lieux
+  titlu: "Les lieux de la ville"
+  toc: Locurile din oraș
+  md: |
+    | Loc | Pentru ce mergi acolo |
+    |---|---|
+    | **un musée** | vezi tablouri și sculpturi |
+    | **un stade** | meciuri și competiții sportive |
+    | **une salle de spectacle** | concerte, teatru |
+    | **un hôtel** | dormi când călătorești |
+    | **un restaurant** | mănânci |
+    | **un gratte-ciel** | clădire foarte înaltă |
+    | **la gare** | iei trenul |
+    | **la poste** | cumperi timbre |
+    | **une librairie** | cumperi cărți |
+    | **une pharmacie** | cumperi medicamente |
+    | **une école** | înveți |
+    | **une piscine** | înoți |
+
+    [[lab ville]]
+
+    [[mini]]
+- id: hotel
+  titlu: "À l'hôtel"
+  toc: La hotel
+  md: |
+    Un dialog scris de noi, pentru rezervare:
+
+    - *— Bonjour, je voudrais réserver une chambre pour deux personnes, pour ce week-end.*
+    - *— Nous avons une chambre libre, avec salle de bains.*
+    - *— Elle a vue sur le jardin ?*
+    - *— Non, elle a vue sur la rue.*
+    - *— Combien ça coûte ?*
+    - *— 80 euros, petit-déjeuner inclus.*
+    - *— Très bien. — Comment vous appelez-vous ? — Je m'appelle Marie Roux. Mon adresse électronique est…*
+    - *— C'est noté. Vous allez recevoir la confirmation par courriel.*
+
+    :::cards
+    **une chambre** o cameră
+    **libre** liberă
+    **avec vue sur** cu vedere spre
+    **petit-déjeuner inclus** micul dejun inclus
+    **une adresse électronique** o adresă de e-mail
+    **une confirmation** o confirmare
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce cuvânt lipsește?
+    *Je voudrais ___ une chambre.* (a rezerva)
+    - Cauți verbul „a rezerva”.
+    - În franceză: *réserver*.
+    - Răspuns: *Je voudrais **réserver** une chambre.*
+    :::
+
+    :::randul Rândul tău: unde mergi?
+    Vrei să cumperi medicamente. Completează: *Je vais à la ___.*
+    raspuns: pharmacie
+    indiciu: Medicamente → ...
+    rezolvare: *Je vais à la **pharmacie**.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Locuri: **un musée, un stade, un hôtel, une salle de spectacle, un gratte-ciel**."
+- "Servicii: **la gare, la poste, la pharmacie, la librairie**."
+- "Rezervare: **réserver une chambre**, **libre**, **avec vue sur**."
+- "Preț: **Combien ça coûte ? — … euros, petit-déjeuner inclus**."
+- "Contact: **adresse électronique**, **confirmation**."
+greseli:
+- ["un stade = un muzeu", "*un musée* = muzeu; *un stade* = stadion"]
+- ["une pharmacie = o librărie", "*une librairie* = librărie; *une pharmacie* = farmacie"]
+- ["un gratte-ciel (la plural)", "*des gratte-ciel* (rămâne neschimbat)"]
+glosar:
+- ["un musée", "un muzeu"]
+- ["un stade", "un stadion"]
+- ["un gratte-ciel", "un zgârie-nori"]
+- ["une chambre", "o cameră"]
+- ["réserver", "a rezerva"]
+- ["une confirmation", "o confirmare"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je découvre les mots : En ville”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["sorienter.html", "Lecția anterioară: S'orienter dans l'espace"]
+- ["voyage-tourisme.html", "Lecția următoare: Je découvre les mots : voyage et tourisme"]
+intrebari:
+- {"id": "f8d-m1", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "Unde vezi tablouri și sculpturi?", "o": ["au musée", "au stade", "à la piscine", "à la gare"], "a": 0, "e": "Musée."}
+- {"id": "f8d-m2", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "„Un stade” este:", "o": ["un stadion", "un muzeu", "un hotel", "o gară"], "a": 0, "e": "Stade."}
+- {"id": "f8d-m3", "at": "hotel", "sec": "hotel", "t": "mcq", "q": "„Réserver une chambre” înseamnă:", "o": ["a rezerva o cameră", "a vizita un muzeu", "a cumpăra un bilet", "a lua un tren"], "a": 0, "e": "Réserver."}
+- {"id": "f8d-m4", "at": "hotel", "sec": "hotel", "t": "tf", "q": "„Petit-déjeuner inclus” înseamnă micul dejun inclus.", "a": true, "e": "Inclus."}
+- {"id": "f8d-1", "at": "final", "sec": "lieux", "t": "mcq", "q": "Unde cumperi medicamente?", "o": ["à la pharmacie", "à la librairie", "à la poste", "au stade"], "a": 0, "e": "Pharmacie."}
+- {"id": "f8d-2", "at": "final", "sec": "lieux", "t": "mcq", "q": "Unde cumperi timbre?", "o": ["à la poste", "à la gare", "au musée", "au stade"], "a": 0, "e": "Poste."}
+- {"id": "f8d-3", "at": "final", "sec": "lieux", "t": "mcq", "q": "Unde iei trenul?", "o": ["à la gare", "à la poste", "à la piscine", "à l'école"], "a": 0, "e": "Gare."}
+- {"id": "f8d-4", "at": "final", "sec": "lieux", "t": "match", "q": "Asociază locul cu ce faci acolo.", "pairs": [["la piscine", "înoți"], ["la librairie", "cumperi cărți"], ["la pharmacie", "cumperi medicamente"], ["la poste", "cumperi timbre"]], "e": "Locuri."}
+- {"id": "f8d-5", "at": "final", "sec": "lieux", "t": "tf", "q": "„Un gratte-ciel” e o clădire foarte joasă.", "a": false, "e": "Foarte înaltă."}
+- {"id": "f8d-6", "at": "final", "sec": "hotel", "t": "mcq", "q": "Cum întrebi prețul?", "o": ["Combien ça coûte ?", "Comment ça va ?", "Où est-ce ?", "Qui est-ce ?"], "a": 0, "e": "Combien."}
+- {"id": "f8d-7", "at": "final", "sec": "hotel", "t": "mcq", "q": "„Elle a vue sur le jardin” înseamnă:", "o": ["Are vedere spre grădină.", "E în grădină.", "E departe de grădină.", "Nu are vedere."], "a": 0, "e": "Vue sur."}
+- {"id": "f8d-8", "at": "final", "sec": "hotel", "t": "tf", "q": "La final, clientul primește o confirmare.", "a": true, "e": "Confirmation."}

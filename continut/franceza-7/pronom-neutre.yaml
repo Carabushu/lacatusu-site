@@ -1,0 +1,87 @@
+slug: pronom-neutre
+titlu: "Le pronom démonstratif neutre"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 7 din 12"
+intrebare: "Când spui „c'est”, când „ce que” și când „ça”?"
+intro: "Rubrica *Je m'entraîne en grammaire*: **pronumele demonstrativ neutru**. Înveți **ce / c'** (înaintea lui *être* și a pronumelor relative), **ça** (limba vorbită) și expresii: *Ça y est ! Ça m'est égal. Ça te dit de… ?*"
+durata: cam 20 de minute
+descriere: "Pronumele demonstrativ neutru în franceză, clasa a VII-a: ce, c', ça, ce qui, ce que, ça y est, ça te dit, cu exerciții cu răspuns."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">👉</text><text x="290" y="150" font-size="90" text-anchor="middle">💬</text><text x="110" y="300" font-size="90" text-anchor="middle">🎵</text><text x="290" y="300" font-size="90" text-anchor="middle">❓</text></svg>
+ghiceste:
+  intrebare: "Care propoziție e corectă?"
+  variante: "a) Ce que j'aime, c'est la musique. · b) Ça que j'aime, c'est la musique. · c) Ce j'aime, ça est la musique."
+  raspuns: |
+    **a)** *Ce que* + subiect + verb, apoi *c'est*.
+sectiuni:
+- id: ce
+  titlu: "Ce, c' et ça"
+  toc: Ce, c’ și ça
+  md: |
+    | Pronume | Când | Exemple |
+    |---|---|---|
+    | **ce (c')** | înaintea lui *être* | *C'est amusant. **Ce sont** mes copains.* |
+    | **ce qui / ce que** | înaintea unui pronume relativ | ***Ce qui** me plaît, ce sont les voyages. **Ce que** j'aime, c'est la musique.* |
+    | **ça** | limba vorbită; înlocuiește un lucru sau o acțiune | *Les jeux vidéo, il adore **ça**. Je fais du sport et **ça** me plaît.* |
+
+    :::cards
+    **Comment ça va ?** Ce mai faci?
+    **Comme ci, comme ça.** Așa și așa.
+    **Ça te dit de… ?** Te tentează să… ?
+    **Ça m'est égal.** Mi-e egal.
+    **Ça y est !** Gata! Am reușit!
+    **Ça alors !** Ei, așa ceva!
+    **Ça suffit !** Ajunge!
+    :::
+
+    [[lab ce]]
+
+    :::rezolvat Exemplu rezolvat: ce sau c' ?
+    *___ qu'il aime, ___ sont les randonnées.*
+    - Prima lacună stă înaintea lui *que*: **ce**.
+    - A doua stă înaintea lui *sont* (forma verbului *être*): **ce**.
+    - Răspuns: ***Ce** qu'il aime, **ce** sont les randonnées.*
+    :::
+
+    :::randul Rândul tău: ce, c' sau ça ?
+    Completează: *___ qui me plaît, c'est la danse.* (un cuvânt)
+    raspuns: Ce / ce
+    indiciu: Înainte de „qui”.
+    rezolvare: ***Ce** qui me plaît, c'est la danse.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**C'est / ce sont** = „este / sunt”."
+- "**Ce qui / ce que** + verb, apoi **c'est / ce sont**."
+- "**Ça** = pronume din limba vorbită: **Il adore ça**."
+- "Expresii: **Ça va ? Ça te dit de… ? Ça m'est égal.**"
+- "Nu pune **ça** înainte de **être**: **c'est** (nu *ça est*)."
+greseli:
+- ["ça est", "*c'est*"]
+- ["ce sont (cu un singular)", "*c'est* + singular; *ce sont* + plural"]
+- ["ça que j'aime", "*ce que j'aime*"]
+glosar:
+- ["ce (c')", "acesta, aceasta (neutru)"]
+- ["ça", "asta (limba vorbită)"]
+- ["ce qui", "ceea ce (subiect)"]
+- ["ce que", "ceea ce (complement)"]
+- ["Ça y est !", "Gata!"]
+- ["Ça m'est égal.", "Mi-e egal."]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je m'entraîne en grammaire : Le pronom démonstratif neutre”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["article-contracte.html", "Lecția anterioară: L'article contracté"]
+- ["verbe-voir.html", "Lecția următoare: Le présent du verbe « voir »"]
+intrebari:
+- {"id": "f8g-m1", "at": "ce", "sec": "ce", "t": "mcq", "q": "„___ est facile.”", "o": ["C'", "Ça", "Ce qui", "Que"], "a": 0, "e": "C'est."}
+- {"id": "f8g-m2", "at": "ce", "sec": "ce", "t": "mcq", "q": "„Ce sont mes amis” — „ce sont” se folosește cu:", "o": ["plural", "singular", "verb", "adjectiv"], "a": 0, "e": "Plural."}
+- {"id": "f8g-m3", "at": "ce", "sec": "ce", "t": "mcq", "q": "„Comme ci, comme ça” înseamnă:", "o": ["Așa și așa.", "Ce mai faci?", "Mi-e egal.", "Ajunge!"], "a": 0, "e": "Comme ci."}
+- {"id": "f8g-m4", "at": "ce", "sec": "ce", "t": "tf", "q": "„Ça y est !” înseamnă „Gata!”.", "a": true, "e": "Ça y est."}
+- {"id": "f8g-1", "at": "final", "sec": "ce", "t": "mcq", "q": "„___ que j'aime, c'est la musique.”", "o": ["Ce", "Ça", "C'", "Que"], "a": 0, "e": "Ce que."}
+- {"id": "f8g-2", "at": "final", "sec": "ce", "t": "mcq", "q": "„Les jeux vidéo, il adore ___.”", "o": ["ça", "ce", "c'", "ceci est"], "a": 0, "e": "Adore ça."}
+- {"id": "f8g-3", "at": "final", "sec": "ce", "t": "mcq", "q": "„___ me plaît, ce sont les voyages.”", "o": ["Ce qui", "Ça qui", "C'est qui", "Ce"], "a": 0, "e": "Ce qui."}
+- {"id": "f8g-4", "at": "final", "sec": "ce", "t": "match", "q": "Asociază.", "pairs": [["Ça suffit !", "Ajunge!"], ["Ça m'est égal.", "Mi-e egal."], ["Ça y est !", "Gata!"], ["Ça alors !", "Ei, așa ceva!"]], "e": "Expresii."}
+- {"id": "f8g-5", "at": "final", "sec": "ce", "t": "tf", "q": "„Ça est difficile” e corect.", "a": false, "e": "C'est."}
+- {"id": "f8g-6", "at": "final", "sec": "ce", "t": "mcq", "q": "„Ça te dit d'aller au cinéma ?” înseamnă:", "o": ["Te tentează să mergi la cinema?", "Mergi la cinema?", "Ai fost la cinema?", "Ai bilete?"], "a": 0, "e": "Ça te dit."}
+- {"id": "f8g-7", "at": "final", "sec": "ce", "t": "tf", "q": "„Ce sont mes copains” este corect.", "a": true, "e": "Plural."}
+- {"id": "f8g-8", "at": "final", "sec": "ce", "t": "mcq", "q": "„___ n'est pas grave.”", "o": ["Ce", "Ça", "C'", "Ceux"], "a": 0, "e": "Ce n'est pas."}

@@ -1,0 +1,101 @@
+slug: lire-eiffel
+titlu: "Je lis et je comprends : la tour Eiffel"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 10 din 12"
+intrebare: "Ce simți când vezi pentru prima oară turnul Eiffel, și de ce voiau cândva să-l dărâme?"
+intro: "Rubrica *Je lis et je comprends*: citești **două texte** (scrise de noi) despre **turnul Eiffel**, o poveste și câteva cifre, apoi răspunzi la întrebări: adevărat/fals și completări."
+durata: cam 20 de minute
+descriere: "Citire în franceză, clasa a VII-a: tour Eiffel, Gustave Eiffel, Exposition universelle 1889, vrai ou faux, completează și întrebări de înțelegere."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🗼</text><text x="290" y="150" font-size="90" text-anchor="middle">🚇</text><text x="110" y="300" font-size="90" text-anchor="middle">📸</text><text x="290" y="300" font-size="90" text-anchor="middle">🌃</text></svg>
+ghiceste:
+  intrebare: "În ce an a fost construit turnul Eiffel?"
+  variante: "a) 1889 · b) 1789 · c) 1989"
+  raspuns: |
+    **a) 1889**, pentru Expoziția universală din Paris.
+sectiuni:
+- id: texte-a
+  titlu: "Texte A : une visite"
+  toc: Textul A
+  md: |
+    *Samedi matin, Clara et sa mère prennent le métro. Elles descendent près des jardins du Trocadéro. En sortant, Clara la voit enfin : la tour Eiffel ! Elle est immense.*
+
+    *— C'est l'œuvre de l'ingénieur Gustave Eiffel et de son équipe, explique sa mère. On l'a construite pour l'Exposition universelle de 1889.*
+
+    *— Elle a toujours plu aux gens ?*
+
+    *— Pas du tout ! Au début, beaucoup de gens la trouvaient laide. Elle devait même être démontée au bout de vingt ans. Mais elle servait à la radio, alors on l'a gardée.*
+
+    *Elles prennent l'ascenseur. Au sommet, Clara admire Paris : les toits, les monuments, la Seine. « Quelle vue magnifique ! » dit-elle. Elle est très contente.*
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Clara et sa mère prennent le bus.*
+    - Text: *prennent le métro*.
+    - Nu e autobuzul.
+    - Răspuns: **fals**.
+    :::
+
+    :::randul Rândul tău: în ce an?
+    Pentru ce expoziție universală a fost construit turnul? Scrie anul.
+    raspuns: 1889
+    indiciu: Prima frază a mamei.
+    rezolvare: **1889**.
+    :::
+
+    [[lab lire-eiffel]]
+
+    [[mini]]
+- id: texte-b
+  titlu: "Texte B : la tour en chiffres"
+  toc: Textul B
+  md: |
+    *La tour Eiffel est le symbole de Paris. Elle mesure 330 mètres depuis 2022. Environ tous les sept ans, on la repeint : il faut à peu près 60 tonnes de peinture ! Elle a eu plusieurs couleurs : au début un brun rougeâtre, puis d'autres nuances de brun et de jaune. Plus de 300 millions de personnes l'ont visitée depuis 1889. Le soir, elle brille : pendant cinq minutes au début de chaque heure, des milliers de petites lumières scintillent.*
+
+    :::test
+    La fișa manualului turnul are **324 m** și e „monumentul cu plată cel mai vizitat din lume”; la test scrii ce spune manualul.
+    ---
+    Înălțimea oficială a **crescut la 330 m** pe 15 martie 2022, când s-a montat o nouă antenă radio; 324 m era valoarea din anul 2000 până atunci. La început, în 1889, turnul avea aproximativ 300 m.
+    :::
+
+    Răspunde:
+    - *Combien de mètres mesure la tour ?* → 330 m (azi).
+    - *À quelle fréquence la repeint-on ?* → aproximativ la fiecare **7 ani**.
+    - *Quand brille-t-elle ?* → **5 minute** la începutul fiecărei ore, seara.
+
+    [[mini]]
+pe_scurt:
+- "Turnul Eiffel: **opera lui Gustave Eiffel**, pentru **Expoziția universală din 1889**."
+- "La început, mulți nu-l iubeau; a fost salvat de **radio**."
+- "Azi: **330 m**; se repictează la **aproximativ 7 ani**."
+- "Seara **scânteiază 5 minute** la începutul orei."
+- "Verbe utile: **prendre le métro, descendre, voir, admirer**."
+greseli:
+- ["ascenseur = escalier", "*ascenseur* = lift; *escalier* = scări"]
+- ["la tour = turnul (masculin)", "*la tour* e feminin (turn); *le tour* = tur / ocol"]
+- ["tour Eiffel = 1789", "1889, nu 1789"]
+glosar:
+- ["une tour", "un turn"]
+- ["un ascenseur", "un lift"]
+- ["le sommet", "vârful"]
+- ["laid", "urât"]
+- ["repeindre", "a revopsi"]
+- ["scintiller", "a scânteia"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je lis et je comprends”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Tour Eiffel, înălțimea](https://www.toureiffel.paris/en/news/history-and-culture/300-330-meters-story-towers-height) (site-ul oficial): 330 m din 15 martie 2022."
+- "[Eiffel Tower](https://en.wikipedia.org/wiki/Eiffel_Tower) (Wikipedia): amenințarea cu demontarea, radiotelegrafia, repictare."
+linkuri_subsol:
+- ["accent-intonation.html", "Lecția anterioară: Coin phonétique : l'accentuation et l'intonation"]
+- ["attractions-paris.html", "Lecția următoare: Je m'informe : attractions touristiques de Paris"]
+intrebari:
+- {"id": "f8j-m1", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Cine a construit turnul?", "o": ["Gustave Eiffel și echipa lui", "Napoléon", "Charles Garnier", "I. M. Pei"], "a": 0, "e": "Eiffel."}
+- {"id": "f8j-m2", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "În textul A, mama și Clara urcă cu liftul.", "a": true, "e": "Ascenseur."}
+- {"id": "f8j-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Ce înălțime are turnul azi?", "o": ["330 m", "324 m", "300 m", "500 m"], "a": 0, "e": "330."}
+- {"id": "f8j-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "Turnul Eiffel se repictează la aproximativ 7 ani.", "a": true, "e": "7 ani."}
+- {"id": "f8j-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce a salvat turnul de la demontare?", "o": ["radioul", "războiul", "banii", "un incendiu"], "a": 0, "e": "Radio."}
+- {"id": "f8j-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "De unde coboară cele două?", "o": ["de la Trocadéro", "de la Opéra", "de la Concorde", "de la Louvre"], "a": 0, "e": "Trocadéro."}
+- {"id": "f8j-3", "at": "final", "sec": "texte-a", "t": "tf", "q": "La început, mulți oameni îl găseau urât.", "a": true, "e": "Laid."}
+- {"id": "f8j-4", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Clara spune despre priveliște:", "o": ["Quelle vue magnifique !", "Quel bruit !", "Quelle chaleur !", "Quel dommage !"], "a": 0, "e": "Vue."}
+- {"id": "f8j-5", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Câte tone de vopsea sunt necesare?", "o": ["aproximativ 60", "aproximativ 6", "aproximativ 600", "aproximativ 6000"], "a": 0, "e": "60 t."}
+- {"id": "f8j-6", "at": "final", "sec": "texte-b", "t": "tf", "q": "Turnul scânteiază 5 minute la începutul fiecărei ore.", "a": true, "e": "Cinq minutes."}
+- {"id": "f8j-7", "at": "final", "sec": "texte-b", "t": "match", "q": "Asociază.", "pairs": [["1889", "construcția"], ["2022", "330 m"], ["7 ani", "repictare"], ["300 milioane", "vizitatori din 1889"]], "e": "Cifre."}
+- {"id": "f8j-8", "at": "final", "sec": "texte-b", "t": "mcq", "q": "„Un ascenseur” este:", "o": ["un lift", "o scară", "o antenă", "un ghid"], "a": 0, "e": "Ascenseur."}

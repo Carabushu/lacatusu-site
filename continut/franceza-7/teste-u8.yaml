@@ -1,0 +1,73 @@
+# Teste recapitulative, Limba franceză 7, Unitatea 8: J'adore les voyages. Prefix id: rfr8- (nu se schimbă).
+unitate: 8
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "rfr8-a01", "t": "mcq", "lectie": "visite-paris", "sec": "metro", "q": "„Descendre à la station” înseamnă:", "o": ["a coborî la stație", "a urca în tren", "a merge pe jos", "a schimba linia"], "a": 0, "e": "Descendre."}
+- {"id": "rfr8-a02", "t": "mcq", "lectie": "visite-paris", "sec": "metro", "q": "Cum spui „Luăm metroul”?", "o": ["On prend le métro.", "On prends le métro.", "On prendre le métro.", "On pris le métro."], "a": 0, "e": "On prend."}
+- {"id": "rfr8-a03", "t": "mcq", "lectie": "visite-paris", "sec": "dialogue", "q": "Cu ce linie ajung la Arcul de Triumf?", "o": ["linia 1", "linia 5", "linia 9", "linia 14"], "a": 0, "e": "Ligne 1."}
+- {"id": "rfr8-a04", "t": "mcq", "lectie": "decrire-monuments", "sec": "arc", "q": "Cine a hotărât construirea Arcului de Triumf?", "o": ["Napoléon", "Louis XIV", "Gustave Eiffel", "Charles Garnier"], "a": 0, "e": "Napoléon."}
+- {"id": "rfr8-a05", "t": "mcq", "lectie": "decrire-monuments", "sec": "arc", "q": "Arcul de Triumf a fost terminat în:", "o": ["1836", "1806", "1889", "1989"], "a": 0, "e": "1836."}
+- {"id": "rfr8-a06", "t": "mcq", "lectie": "decrire-monuments", "sec": "notredame", "q": "Notre-Dame a început să fie construită în:", "o": ["1163", "1889", "1989", "1500"], "a": 0, "e": "1163."}
+- {"id": "rfr8-a07", "t": "mcq", "lectie": "sorienter", "sec": "demander", "q": "Cum ceri politicos drumul?", "o": ["Excusez-moi, où est la gare, s'il vous plaît ?", "Où gare ?", "Je suis la gare.", "Gare, où ?"], "a": 0, "e": "Excusez-moi."}
+- {"id": "rfr8-a08", "t": "mcq", "lectie": "sorienter", "sec": "indiquer", "q": "„Tout droit” înseamnă:", "o": ["drept înainte", "la stânga", "la dreapta", "înapoi"], "a": 0, "e": "Tout droit."}
+- {"id": "rfr8-a09", "t": "mcq", "lectie": "sorienter", "sec": "indiquer", "q": "Vous ___ le boulevard. (a traversa)", "o": ["traversez", "traverse", "traversons", "traversent"], "a": 0, "e": "Traversez."}
+- {"id": "rfr8-a10", "t": "mcq", "lectie": "en-ville", "sec": "lieux", "q": "Unde cumperi cărți?", "o": ["à la librairie", "à la pharmacie", "à la poste", "au stade"], "a": 0, "e": "Librairie."}
+- {"id": "rfr8-a11", "t": "mcq", "lectie": "en-ville", "sec": "lieux", "q": "„Un gratte-ciel” este:", "o": ["o clădire foarte înaltă", "o piață", "o gară", "un parc"], "a": 0, "e": "Gratte-ciel."}
+- {"id": "rfr8-a12", "t": "mcq", "lectie": "en-ville", "sec": "hotel", "q": "Cum întrebi prețul?", "o": ["Combien ça coûte ?", "Comment ça va ?", "Où est-ce ?", "Qui est-ce ?"], "a": 0, "e": "Combien."}
+- {"id": "rfr8-a13", "t": "mcq", "lectie": "voyage-tourisme", "sec": "voyage", "q": "Cum se spune „a face poze”?", "o": ["prendre des photos", "faire des photos", "mettre des photos", "dire des photos"], "a": 0, "e": "Prendre."}
+- {"id": "rfr8-a14", "t": "mcq", "lectie": "voyage-tourisme", "sec": "voyage", "q": "„Une croisière” este:", "o": ["o croazieră", "o drumeție", "o ședere", "o escală"], "a": 0, "e": "Croisière."}
+- {"id": "rfr8-a15", "t": "mcq", "lectie": "voyage-tourisme", "sec": "loisirs", "q": "Unde vezi acrobați și clovni?", "o": ["au cirque", "au zoo", "à l'opéra", "au stade"], "a": 0, "e": "Cirque."}
+- {"id": "rfr8-a16", "t": "mcq", "lectie": "article-contracte", "sec": "tableau", "q": "à + le =", "o": ["au", "à le", "du", "aux"], "a": 0, "e": "Au."}
+- {"id": "rfr8-a17", "t": "mcq", "lectie": "article-contracte", "sec": "tableau", "q": "de + les =", "o": ["des", "du", "de la", "aux"], "a": 0, "e": "Des."}
+- {"id": "rfr8-a18", "t": "mcq", "lectie": "article-contracte", "sec": "exercices", "q": "„Il vient ___ marché.”", "o": ["du", "de le", "au", "des"], "a": 0, "e": "Du."}
+- {"id": "rfr8-a19", "t": "mcq", "lectie": "pronom-neutre", "sec": "ce", "q": "„___ que j'aime, c'est la musique.”", "o": ["Ce", "Ça", "C'", "Que"], "a": 0, "e": "Ce que."}
+- {"id": "rfr8-a20", "t": "mcq", "lectie": "pronom-neutre", "sec": "ce", "q": "„Ça y est !” înseamnă:", "o": ["Gata!", "Ajunge!", "Mi-e egal.", "Ce mai faci?"], "a": 0, "e": "Ça y est."}
+- {"id": "rfr8-a21", "t": "mcq", "lectie": "verbe-voir", "sec": "conjugaison", "q": "„Nous ___ un écureuil.” (voir)", "o": ["voyons", "voient", "voit", "vois"], "a": 0, "e": "Voyons."}
+- {"id": "rfr8-a22", "t": "mcq", "lectie": "verbe-voir", "sec": "conjugaison", "q": "„Elles ___ des animaux.” (voir)", "o": ["voient", "voyent", "voit", "voyons"], "a": 0, "e": "Voient."}
+- {"id": "rfr8-a23", "t": "mcq", "lectie": "accent-intonation", "sec": "accent", "q": "Accentul în franceză cade pe:", "o": ["ultima silabă pronunțată", "prima silabă", "silaba din mijloc", "oricare"], "a": 0, "e": "Ultima."}
+- {"id": "rfr8-a24", "t": "mcq", "lectie": "accent-intonation", "sec": "intonation", "q": "Întrebarea are intonația:", "o": ["ascendentă", "descendentă", "plată", "șoptită"], "a": 0, "e": "Ascendentă."}
+- {"id": "rfr8-a25", "t": "mcq", "lectie": "lire-eiffel", "sec": "texte-a", "q": "Turnul Eiffel a fost construit pentru Expoziția universală din:", "o": ["1889", "1789", "1989", "1939"], "a": 0, "e": "1889."}
+- {"id": "rfr8-a26", "t": "mcq", "lectie": "lire-eiffel", "sec": "texte-b", "q": "Ce înălțime are turnul azi (oficial)?", "o": ["330 m", "324 m", "300 m", "500 m"], "a": 0, "e": "330."}
+- {"id": "rfr8-a27", "t": "mcq", "lectie": "attractions-paris", "sec": "fiches", "q": "Cine a pictat tavanul Operei Garnier?", "o": ["Marc Chagall", "Claude Monet", "Pablo Picasso", "Vincent van Gogh"], "a": 0, "e": "Chagall."}
+- {"id": "rfr8-a28", "t": "mcq", "lectie": "attractions-paris", "sec": "video", "q": "Câte piramide are Luvrul?", "o": ["cinci", "una", "două", "zece"], "a": 0, "e": "Cinci."}
+- {"id": "rfr8-a29", "t": "mcq", "lectie": "projet-carnet", "sec": "etapes", "q": "Câți elevi are un grup din proiect?", "o": ["4–5", "1–2", "10", "toată clasa"], "a": 0, "e": "4–5."}
+- {"id": "rfr8-b01", "t": "tf", "lectie": "visite-paris", "sec": "dialogue", "q": "Cei doi merg la Arcul de Triumf cu linia 1.", "a": true, "e": "Ligne 1."}
+- {"id": "rfr8-b02", "t": "tf", "lectie": "visite-paris", "sec": "metro", "q": "„Le carrefour” este intersecția.", "a": true, "e": "Carrefour."}
+- {"id": "rfr8-b03", "t": "tf", "lectie": "decrire-monuments", "sec": "arc", "q": "Arcul de Triumf a fost terminat în 1836.", "a": true, "e": "1836."}
+- {"id": "rfr8-b04", "t": "tf", "lectie": "decrire-monuments", "sec": "notredame", "q": "Notre-Dame a fost redeschisă în decembrie 2024.", "a": true, "e": "7 decembrie 2024."}
+- {"id": "rfr8-b05", "t": "tf", "lectie": "sorienter", "sec": "indiquer", "q": "„À gauche” înseamnă la dreapta.", "a": false, "e": "La stânga."}
+- {"id": "rfr8-b06", "t": "tf", "lectie": "sorienter", "sec": "demander", "q": "„Excusez-moi” e o formulă politicoasă.", "a": true, "e": "Politicos."}
+- {"id": "rfr8-b07", "t": "tf", "lectie": "en-ville", "sec": "lieux", "q": "Un „stade” e un muzeu.", "a": false, "e": "Stadion."}
+- {"id": "rfr8-b08", "t": "tf", "lectie": "en-ville", "sec": "hotel", "q": "„Petit-déjeuner inclus” = micul dejun inclus.", "a": true, "e": "Inclus."}
+- {"id": "rfr8-b09", "t": "tf", "lectie": "voyage-tourisme", "sec": "voyage", "q": "„Partir à vacances” e corect.", "a": false, "e": "En vacances."}
+- {"id": "rfr8-b10", "t": "tf", "lectie": "voyage-tourisme", "sec": "loisirs", "q": "La patinoire patinezi.", "a": true, "e": "Patinoire."}
+- {"id": "rfr8-b11", "t": "tf", "lectie": "article-contracte", "sec": "tableau", "q": "„À le musée” e corect.", "a": false, "e": "Au musée."}
+- {"id": "rfr8-b12", "t": "tf", "lectie": "article-contracte", "sec": "exercices", "q": "Jouer au football, dar jouer du piano.", "a": true, "e": "Sport: à; instrument: de."}
+- {"id": "rfr8-b13", "t": "tf", "lectie": "pronom-neutre", "sec": "ce", "q": "„Ça est difficile” e corect.", "a": false, "e": "C'est."}
+- {"id": "rfr8-b14", "t": "tf", "lectie": "verbe-voir", "sec": "conjugaison", "q": "„Ils voyent” e forma corectă.", "a": false, "e": "Voient."}
+- {"id": "rfr8-b15", "t": "tf", "lectie": "accent-intonation", "sec": "intonation", "q": "Enunțul coboară la sfârșit.", "a": true, "e": "Coboară."}
+- {"id": "rfr8-b16", "t": "tf", "lectie": "lire-eiffel", "sec": "texte-b", "q": "Turnul se repictează la aproximativ 7 ani.", "a": true, "e": "7 ani."}
+- {"id": "rfr8-b17", "t": "tf", "lectie": "attractions-paris", "sec": "fiches", "q": "Luvrul a fost palat regal.", "a": true, "e": "Palais."}
+- {"id": "rfr8-c01", "t": "fill", "lectie": "article-contracte", "sec": "tableau", "q": "Il va ___ musée et elle va ___ piscine.", "a": ["au", "à la"], "o": ["au", "à la", "aux", "du"], "e": "Au; à la."}
+- {"id": "rfr8-c02", "t": "fill", "lectie": "article-contracte", "sec": "exercices", "q": "Elle vient ___ marché et nous venons ___ école.", "a": ["du", "de l'"], "o": ["du", "de l'", "de la", "des"], "e": "Du; de l'."}
+- {"id": "rfr8-c03", "t": "fill", "lectie": "verbe-voir", "sec": "conjugaison", "q": "Je ___ la mer, tu ___ des mouettes et ils ___ un bateau.", "a": ["vois", "vois", "voient"], "o": ["vois", "voient", "voit", "voyons"], "e": "Voir."}
+- {"id": "rfr8-c04", "t": "fill", "lectie": "pronom-neutre", "sec": "ce", "q": "___ que j'aime, ___ est la musique.", "a": ["Ce", "c'"], "o": ["Ce", "c'", "ça", "que"], "e": "Ce que … c'est."}
+- {"id": "rfr8-c05", "t": "fill", "lectie": "sorienter", "sec": "indiquer", "q": "Vous ___ tout droit et vous ___ à gauche.", "a": ["continuez", "tournez"], "o": ["continuez", "tournez", "traversez", "prenez"], "e": "Indicații."}
+- {"id": "rfr8-c06", "t": "fill", "lectie": "voyage-tourisme", "sec": "voyage", "q": "Je ___ les bagages et je ___ des photos.", "a": ["prépare", "prends"], "o": ["prépare", "prends", "fais", "emporte"], "e": "Préparer; prendre."}
+- {"id": "rfr8-c07", "t": "fill", "lectie": "decrire-monuments", "sec": "arc", "q": "L'Arc de Triomphe ___ sur la place Charles-de-Gaulle ; il a été ___ en 1836.", "a": ["se trouve", "fini"], "o": ["se trouve", "fini", "bâti", "inspiré"], "e": "Se trouve; fini."}
+- {"id": "rfr8-d01", "t": "match", "lectie": "article-contracte", "sec": "tableau", "q": "Contracția și forma.", "coloane": ["Contracție", "Formă"], "pairs": [["à + le", "au"], ["à + les", "aux"], ["de + le", "du"], ["de + les", "des"]], "e": "Contracții."}
+- {"id": "rfr8-d02", "t": "match", "lectie": "verbe-voir", "sec": "conjugaison", "q": "Pronumele și forma.", "coloane": ["Pronume", "Formă"], "pairs": [["je", "vois"], ["il", "voit"], ["nous", "voyons"], ["ils", "voient"]], "e": "Voir."}
+- {"id": "rfr8-d03", "t": "match", "lectie": "sorienter", "sec": "indiquer", "q": "Franceza și româna.", "coloane": ["Franceză", "Română"], "pairs": [["tout droit", "drept înainte"], ["à gauche", "la stânga"], ["à droite", "la dreapta"], ["au coin de", "la colțul"]], "e": "Direcții."}
+- {"id": "rfr8-d04", "t": "match", "lectie": "en-ville", "sec": "lieux", "q": "Locul și ce faci acolo.", "coloane": ["Loc", "Ce faci"], "pairs": [["la piscine", "înoți"], ["la librairie", "cumperi cărți"], ["la pharmacie", "cumperi medicamente"], ["la poste", "cumperi timbre"]], "e": "Locuri."}
+- {"id": "rfr8-d05", "t": "match", "lectie": "pronom-neutre", "sec": "ce", "q": "Expresia și sensul.", "coloane": ["Expresie", "Sens"], "pairs": [["Ça suffit !", "Ajunge!"], ["Ça m'est égal.", "Mi-e egal."], ["Ça y est !", "Gata!"], ["Ça alors !", "Ei, așa ceva!"]], "e": "Expresii."}
+- {"id": "rfr8-d06", "t": "match", "lectie": "attractions-paris", "sec": "fiches", "q": "Monumentul și o informație.", "coloane": ["Monument", "Informație"], "pairs": [["Le Louvre", "piramidă de sticlă"], ["Opéra Garnier", "plafon de Chagall"], ["Sacré-Cœur", "Montmartre"], ["Musée d'Orsay", "fostă gară"]], "e": "Monumente."}
+- {"id": "rfr8-d07", "t": "match", "lectie": "lire-eiffel", "sec": "texte-b", "q": "Cifra și ce arată.", "coloane": ["Cifră", "Ce arată"], "pairs": [["1889", "construcția"], ["330 m", "înălțimea azi"], ["7 ani", "repictare"], ["300 milioane", "vizitatori din 1889"]], "e": "Cifre."}
+- {"id": "rfr8-e01", "t": "mcq", "aplicatie": true, "lectie": "article-contracte", "sec": "tableau", "q": "Completează: „Je vais ___ aéroport.”", "e": "À l'.", "o": ["à l'", "au", "aux", "du"], "a": 0}
+- {"id": "rfr8-e02", "t": "mcq", "aplicatie": true, "lectie": "article-contracte", "sec": "exercices", "q": "Completează: „Nous parlons ___ voisins.”", "e": "À + les = aux.", "o": ["aux", "au", "à la", "du"], "a": 0}
+- {"id": "rfr8-e03", "t": "fill", "aplicatie": true, "lectie": "verbe-voir", "sec": "conjugaison", "q": "Vous ne ___ pas bien ; ils ___ la mer.", "e": "Voir.", "a": ["voyez", "voient"], "o": ["voyez", "voient", "vois", "voit"]}
+- {"id": "rfr8-e04", "t": "mcq", "aplicatie": true, "lectie": "sorienter", "sec": "indiquer", "q": "Cineva întreabă drumul spre bibliotecă. Care răspuns e bun?", "e": "Indicații.", "o": ["Vous continuez tout droit, puis vous prenez la première rue à gauche.", "Vous tout droit première rue.", "La bibliothèque est une grande maison.", "Je suis fatigué."], "a": 0}
+- {"id": "rfr8-e05", "t": "mcq", "aplicatie": true, "lectie": "pronom-neutre", "sec": "ce", "q": "Completează: „___ qui me plaît, c'est la danse.”", "e": "Ce qui.", "o": ["Ce", "Ça", "C'", "Que"], "a": 0}
+- {"id": "rfr8-e06", "t": "fill", "aplicatie": true, "lectie": "article-contracte", "sec": "tableau", "q": "Les photos ___ enfants ; la tombe ___ Soldat inconnu.", "e": "De + les = des; de + le = du.", "a": ["des", "du"], "o": ["des", "du", "aux", "au"]}
+- {"id": "rfr8-e07", "t": "mcq", "aplicatie": true, "lectie": "accent-intonation", "sec": "accent", "q": "Pe ce silabă cade accentul în „musée”?", "e": "Ultima silabă.", "o": ["sée", "mu", "amândouă", "nicio silabă"], "a": 0}
+- {"id": "rfr8-e08", "t": "mcq", "aplicatie": true, "lectie": "decrire-monuments", "sec": "arc", "q": "Care frază descrie corect Arcul de Triumf?", "e": "Descriere.", "o": ["Il se trouve sur la place Charles-de-Gaulle ; il a été fini en 1836.", "Il se trouvent sur la Seine ; il a été fini en 1889.", "Il est une gare.", "Il est un musée de peinture."], "a": 0}

@@ -1,0 +1,99 @@
+slug: sorienter
+titlu: "S'orienter dans l'espace"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 3 din 12"
+intrebare: "Cum întrebi drumul și cum îl explici cuiva fără hartă?"
+intro: "Rubrica *Je pratique*: **te orientezi în oraș**. Înveți să **ceri** și să **indici drumul**: *Excusez-moi, je cherche… ; Vous continuez tout droit ; Vous prenez la deuxième rue à gauche*."
+durata: cam 20 de minute
+descriere: "Cum ceri și cum arăți drumul în franceză, clasa a VII-a: tout droit, à gauche, à droite, traverser, tourner, la première rue, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🧭</text><text x="290" y="150" font-size="90" text-anchor="middle">⬅️</text><text x="110" y="300" font-size="90" text-anchor="middle">➡️</text><text x="290" y="300" font-size="90" text-anchor="middle">⬆️</text></svg>
+ghiceste:
+  intrebare: "Cum ceri drumul politicos?"
+  variante: "a) Excusez-moi, où est la gare, s'il vous plaît ? · b) Où gare ? · c) Je suis la gare."
+  raspuns: |
+    **a)** *Excusez-moi* + întrebarea + *s'il vous plaît* = politicos.
+sectiuni:
+- id: demander
+  titlu: "Demander le chemin"
+  toc: A cere drumul
+  md: |
+    | Franceză | Română |
+    |---|---|
+    | *Excusez-moi, je cherche la rue Voltaire.* | Scuzați-mă, caut strada Voltaire. |
+    | *Où est la gare, s'il vous plaît ?* | Unde e gara, vă rog? |
+    | *Pour aller à la mairie, s'il vous plaît ?* | Cum ajung la primărie, vă rog? |
+    | *C'est loin d'ici ?* | E departe de aici? |
+
+    :::cards
+    **Excusez-moi** pentru a atrage atenția politicos.
+    **Je cherche…** *Je cherche la poste.*
+    **Où est… ?** *Où est la pharmacie ?*
+    **C'est loin ?** / **C'est près ?**
+    :::
+
+    [[mini]]
+- id: indiquer
+  titlu: "Indiquer le chemin"
+  toc: A indica drumul
+  md: |
+    | Franceză | Română |
+    |---|---|
+    | **Vous allez / continuez tout droit.** | Mergeți / continuați drept înainte. |
+    | **Vous traversez le boulevard / la place.** | Traversați bulevardul / piața. |
+    | **Vous prenez la première / la deuxième rue à droite / à gauche.** | Luați prima / a doua stradă la dreapta / la stânga. |
+    | **Vous tournez à droite / à gauche.** | Faceți la dreapta / la stânga. |
+    | **C'est au coin de la rue.** | E la colțul străzii. |
+    | **C'est en face de… / à côté de… / devant… / derrière…** | E vizavi de… / lângă… / în fața… / în spatele… |
+
+    [[lab chemin]]
+
+    :::rezolvat Exemplu rezolvat: dă drumul
+    Tu ești în fața școlii. Biblioteca e pe prima stradă la dreapta. Ce spui?
+    - Ești la școală și mergi înainte până la prima stradă: *Vous continuez tout droit.*
+    - Apoi ceri să o ia la dreapta: *Vous prenez la première rue à droite.*
+    - Răspuns: *Vous continuez tout droit, puis vous prenez **la première rue à droite**.*
+    :::
+
+    :::randul Rândul tău: ce verb?
+    Completează: *Vous ___ le boulevard, puis vous tournez à gauche.* (a traversa, la forma cu *vous*)
+    raspuns: traversez
+    indiciu: *Traverser* → *vous traversez*.
+    rezolvare: *Vous **traversez** le boulevard.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Ceri: **Excusez-moi, je cherche… / Où est… ?**"
+- "Spui: **tout droit, à gauche, à droite**."
+- "Verbe: **continuer, traverser, prendre, tourner**."
+- "**la première / la deuxième rue**."
+- "Poziții: **au coin de, en face de, à côté de, devant, derrière**."
+greseli:
+- ["vous traverse", "*vous **traversez***"]
+- ["à la droite", "*à droite* (fără articol)"]
+- ["la deuxième rue de gauche", "*la deuxième rue **à gauche***"]
+glosar:
+- ["tout droit", "drept înainte"]
+- ["à gauche", "la stânga"]
+- ["à droite", "la dreapta"]
+- ["traverser", "a traversa"]
+- ["tourner", "a întoarce, a vira"]
+- ["au coin de", "la colțul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je pratique : S'orienter dans l'espace”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["decrire-monuments.html", "Lecția anterioară: Décrire des monuments"]
+- ["en-ville.html", "Lecția următoare: Je découvre les mots : en ville"]
+intrebari:
+- {"id": "f8c-m1", "at": "demander", "sec": "demander", "t": "mcq", "q": "„Je cherche la poste” înseamnă:", "o": ["Caut poșta.", "Merg la poștă.", "Poșta e închisă.", "Am fost la poștă."], "a": 0, "e": "Je cherche."}
+- {"id": "f8c-m2", "at": "demander", "sec": "demander", "t": "mcq", "q": "Cum ceri politicos ajutorul?", "o": ["Excusez-moi…", "Écoute…", "Dis donc…", "Tiens…"], "a": 0, "e": "Excusez-moi."}
+- {"id": "f8c-m3", "at": "indiquer", "sec": "indiquer", "t": "mcq", "q": "„Tout droit” înseamnă:", "o": ["drept înainte", "la stânga", "la dreapta", "înapoi"], "a": 0, "e": "Tout droit."}
+- {"id": "f8c-m4", "at": "indiquer", "sec": "indiquer", "t": "tf", "q": "„À gauche” înseamnă la dreapta.", "a": false, "e": "La stânga."}
+- {"id": "f8c-1", "at": "final", "sec": "demander", "t": "mcq", "q": "Cum ceri drumul spre gară?", "o": ["Où est la gare, s'il vous plaît ?", "Qui est la gare ?", "Quand est la gare ?", "Combien la gare ?"], "a": 0, "e": "Où est."}
+- {"id": "f8c-2", "at": "final", "sec": "demander", "t": "tf", "q": "„C'est loin ?” întreabă dacă e departe.", "a": true, "e": "Loin."}
+- {"id": "f8c-3", "at": "final", "sec": "demander", "t": "mcq", "q": "„Pour aller à la mairie, s'il vous plaît ?” cere:", "o": ["drumul spre primărie", "ora", "prețul", "numele"], "a": 0, "e": "Drumul."}
+- {"id": "f8c-4", "at": "final", "sec": "indiquer", "t": "mcq", "q": "Vous ___ le boulevard. (a traversa)", "o": ["traversez", "traverse", "traversons", "traversent"], "a": 0, "e": "Vous traversez."}
+- {"id": "f8c-5", "at": "final", "sec": "indiquer", "t": "mcq", "q": "„À côté de” înseamnă:", "o": ["lângă", "vizavi de", "în spatele", "dedesubt"], "a": 0, "e": "À côté de."}
+- {"id": "f8c-6", "at": "final", "sec": "indiquer", "t": "match", "q": "Asociază.", "pairs": [["tout droit", "drept înainte"], ["à gauche", "la stânga"], ["à droite", "la dreapta"], ["au coin de", "la colțul"]], "e": "Direcții."}
+- {"id": "f8c-7", "at": "final", "sec": "indiquer", "t": "tf", "q": "„Vous tournez à droite” înseamnă „faceți la dreapta”.", "a": true, "e": "Tourner."}
+- {"id": "f8c-8", "at": "final", "sec": "indiquer", "t": "mcq", "q": "„En face de” înseamnă:", "o": ["vizavi de", "în spatele", "lângă", "sub"], "a": 0, "e": "En face."}

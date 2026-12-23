@@ -1,0 +1,98 @@
+slug: verbe-voir
+titlu: "Le présent du verbe « voir »"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 8 din 12"
+intrebare: "Cum spui „văd”, „vedem”, „văd ei” și cum faci negația?"
+intro: "Rubrica *Je m'entraîne en grammaire*: **prezentul verbului „voir” (a vedea)**. Un verb neregulat: *je vois, tu vois, il voit, nous voyons, vous voyez, ils voient*."
+durata: cam 20 de minute
+descriere: "Verbul voir (a vedea) la prezent în franceză, clasa a VII-a: je vois, tu vois, nous voyons, vous voyez, ils voient, negație, întrebare, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">👀</text><text x="290" y="150" font-size="90" text-anchor="middle">🗼</text><text x="110" y="300" font-size="90" text-anchor="middle">🎭</text><text x="290" y="300" font-size="90" text-anchor="middle">🐿️</text></svg>
+ghiceste:
+  intrebare: "Cum se spune „Ei văd”?"
+  variante: "a) Ils voient. · b) Ils voyent. · c) Ils voit."
+  raspuns: |
+    **a) Ils voient.** La *ils / elles*: *voient* (nu *voyent*).
+sectiuni:
+- id: conjugaison
+  titlu: "La conjugaison"
+  toc: Conjugarea
+  md: |
+    | Pronume | **voir** |
+    |---|---|
+    | je | **vois** |
+    | tu | **vois** |
+    | il / elle / on | **voit** |
+    | nous | **voyons** |
+    | vous | **voyez** |
+    | ils / elles | **voient** |
+
+    **Atenție:** la *nous* și *vous*, *y* apare în rădăcină: *voy-ons, voy-ez*. Terminațiile sunt *-s, -s, -t, -ons, -ez, -ent*.
+
+    **Negația:** *Je **ne** vois **pas** bien.* **Întrebarea:** *Vois-tu… ?* sau *Est-ce que tu vois… ?*
+
+    *Exemple:* *Je vois une pièce de théâtre. Tu vois des mouettes sur la plage. Nous voyons un écureuil dans l'arbre. Ils voient des animaux au zoo.*
+
+    [[lab voir]]
+
+    :::rezolvat Exemplu rezolvat: completează
+    *Nous ___ la tour Eiffel.* (voir)
+    - Subiectul: *nous*.
+    - Terminația: *-ons*, cu *y* în rădăcină: *voy-ons*.
+    - Răspuns: *Nous **voyons** la tour Eiffel.*
+    :::
+
+    :::randul Rândul tău: ce formă?
+    Completează: *Ils ___ beaucoup de spectacles.* (voir)
+    raspuns: voient
+    indiciu: Pentru *ils / elles*: terminația *-ent*.
+    rezolvare: *Ils **voient** beaucoup de spectacles.*
+    :::
+
+    [[mini]]
+- id: emploi
+  titlu: "Voir au passé"
+  toc: Voir la trecut
+  md: |
+    La trecut, *voir* are participiul **vu**: *J'ai **vu** un film. Nous avons **vu** le Louvre.* (cum ai învățat în lecția despre *passé composé*).
+
+    Cu **voir** poți exprima:
+    - ce vezi: *Je vois la mer de chez moi.*
+    - ce înțelegi: *Je vois ! Je vois ce que tu veux dire.* (Înțeleg!)
+    - o vizită: *On va voir le Louvre demain.*
+
+    [[mini]]
+pe_scurt:
+- "**je vois, tu vois, il voit**."
+- "**nous voyons, vous voyez** (cu *y*)."
+- "**ils voient** (cu *-ent*)."
+- "Negație: **je ne vois pas**; întrebare: **vois-tu… ?**"
+- "Participiu: **vu**: **j'ai vu**."
+greseli:
+- ["nous voions", "*nous **voyons***"]
+- ["ils voyent", "*ils **voient***"]
+- ["il vois", "*il **voit***"]
+glosar:
+- ["voir", "a vedea"]
+- ["je vois", "văd"]
+- ["nous voyons", "vedem"]
+- ["ils voient", "ei văd"]
+- ["vu", "văzut"]
+- ["Je vois !", "Înțeleg!"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je m'entraîne en grammaire : Le présent du verbe voir”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["pronom-neutre.html", "Lecția anterioară: Le pronom démonstratif neutre"]
+- ["accent-intonation.html", "Lecția următoare: Coin phonétique : l'accentuation et l'intonation"]
+intrebari:
+- {"id": "f8h-m1", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Tu ___ bien.” (voir)", "o": ["vois", "voit", "voyons", "voient"], "a": 0, "e": "Vois."}
+- {"id": "f8h-m2", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Il ___ un film.” (voir)", "o": ["voit", "vois", "voyons", "voient"], "a": 0, "e": "Voit."}
+- {"id": "f8h-m3", "at": "emploi", "sec": "emploi", "t": "mcq", "q": "Participiul lui „voir”:", "o": ["vu", "voi", "voyé", "vois"], "a": 0, "e": "Vu."}
+- {"id": "f8h-m4", "at": "emploi", "sec": "emploi", "t": "tf", "q": "„Je vois !” poate însemna „Înțeleg!”.", "a": true, "e": "Da."}
+- {"id": "f8h-1", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Nous ___ un écureuil.” (voir)", "o": ["voyons", "voient", "voit", "vois"], "a": 0, "e": "Voyons."}
+- {"id": "f8h-2", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Vous ___ la mer ?” (voir)", "o": ["voyez", "vois", "voient", "voit"], "a": 0, "e": "Voyez."}
+- {"id": "f8h-3", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Elles ___ des animaux.” (voir)", "o": ["voient", "voyent", "voit", "voyons"], "a": 0, "e": "Voient."}
+- {"id": "f8h-4", "at": "final", "sec": "conjugaison", "t": "match", "q": "Asociază.", "pairs": [["je", "vois"], ["il", "voit"], ["nous", "voyons"], ["ils", "voient"]], "e": "Conjugare."}
+- {"id": "f8h-5", "at": "final", "sec": "conjugaison", "t": "tf", "q": "„Ils voyent” e forma corectă.", "a": false, "e": "Voient."}
+- {"id": "f8h-6", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "Negația: „Je ___ vois ___ bien.”", "o": ["ne … pas", "pas … ne", "non … pas", "ne … plus pas"], "a": 0, "e": "Ne … pas."}
+- {"id": "f8h-7", "at": "final", "sec": "emploi", "t": "mcq", "q": "„Nous avons ___ le Louvre.” (voir)", "o": ["vu", "voit", "vois", "voir"], "a": 0, "e": "Avoir + vu."}
+- {"id": "f8h-8", "at": "final", "sec": "emploi", "t": "tf", "q": "„Vois-tu ?” este o întrebare.", "a": true, "e": "Inversiune."}

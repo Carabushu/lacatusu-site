@@ -1,0 +1,90 @@
+slug: accent-intonation
+titlu: "Coin phonétique : l'accentuation et l'intonation"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 9 din 12"
+intrebare: "De ce o frază franceză sună ca un cântec: pe ce silabă se apasă și când urcă vocea?"
+intro: "*Coin phonétique*: **accentuarea** și **intonația**. În franceză, accentul cade mereu pe **ultima silabă pronunțată**, iar vocea **urcă** la întrebare, **coboară** la enunț și **pornește sus** la exclamație."
+durata: cam 20 de minute
+descriere: "Accentuarea și intonația în franceză, clasa a VII-a: accent pe ultima silabă, mu-sée, mé-tro, intonație declarativă, interogativă, exclamativă, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎤</text><text x="290" y="150" font-size="90" text-anchor="middle">🎵</text><text x="110" y="300" font-size="90" text-anchor="middle">❓</text><text x="290" y="300" font-size="90" text-anchor="middle">❗</text></svg>
+ghiceste:
+  intrebare: "Pe ce silabă cade accentul în „musée”?"
+  variante: "a) mu · b) sée · c) pe amândouă la fel"
+  raspuns: |
+    **b) sée.** Accentul francez cade pe **ultima silabă pronunțată**: mu-**SÉE**.
+sectiuni:
+- id: accent
+  titlu: "L'accentuation"
+  toc: Accentuarea
+  md: |
+    Spre deosebire de română, unde accentul poate cădea pe silabe diferite, în franceză **accentul cade mereu pe ultima silabă pronunțată** a cuvântului (sau a grupului de cuvinte): *mu-**sée**, jar-**din**, ca-**fé**, mé-**tro**, Pa-**ris**, ci-né-**ma***.
+
+    Dacă un cuvânt se termină cu **-e mut** (care nu se pronunță), accentul cade pe silaba dinaintea lui: *la **vil**le*, *une **por**te*.
+
+    [[lab accent]]
+
+    :::rezolvat Exemplu rezolvat: unde e accentul?
+    Cuvântul *cinéma*: pe ce silabă cade accentul?
+    - Împarte în silabe: *ci-né-ma*.
+    - Ultima silabă pronunțată este *ma*.
+    - Răspuns: accentul cade pe **ma**.
+    :::
+
+    :::randul Rândul tău: ce silabă?
+    În cuvântul *métro*, pe ce silabă cade accentul? Scrie silaba.
+    raspuns: tro
+    indiciu: Ultima silabă pronunțată.
+    rezolvare: Pe **tro**: *mé-**tro***.
+    :::
+
+    [[mini]]
+- id: intonation
+  titlu: "L'intonation"
+  toc: Intonația
+  md: |
+    | Tip | Melodia vocii | Exemplu |
+    |---|---|---|
+    | **declarativă** (enunț) | coboară la sfârșit ↘ | *Il vient ce soir.* |
+    | **interogativă** (întrebare) | urcă la sfârșit ↗ | *Tu vas à Paris ?* |
+    | **exclamativă** | pornește sus și coboară | *Quelle belle ville !* |
+
+    În scris te ajută semnele: **.** (enunț), **?** (întrebare), **!** (exclamație). La citit cu voce tare, încearcă să le „cânți” cu glasul.
+
+    *Exemplu:* *Tu viens ? — Oui, je viens ! — Il fait beau.*
+
+    [[mini]]
+pe_scurt:
+- "**Accentul** cade pe **ultima silabă pronunțată**."
+- "**-e mut** nu se numără: **la vil-le**."
+- "Enunț: **vocea coboară ↘**."
+- "Întrebare: **vocea urcă ↗**."
+- "Exclamație: **începe sus și coboară**."
+greseli:
+- ["accent pe prima silabă („MÚ-sée”)", "*mu-**SÉE***"]
+- ["întrebare cu voce coborâtoare", "vocea **urcă** la întrebare"]
+- ["numărăm și -e mut", "-e mut nu se pronunță, nu se numără"]
+glosar:
+- ["une syllabe", "o silabă"]
+- ["l'accent", "accentul"]
+- ["l'intonation", "intonația"]
+- ["la phrase déclarative", "propoziția enunțiativă"]
+- ["la phrase interrogative", "propoziția interogativă"]
+- ["la phrase exclamative", "propoziția exclamativă"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Coin phonétique : L'accentuation et l'intonation”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["verbe-voir.html", "Lecția anterioară: Le présent du verbe « voir »"]
+- ["lire-eiffel.html", "Lecția următoare: Je lis et je comprends : la tour Eiffel"]
+intrebari:
+- {"id": "f8i-m1", "at": "accent", "sec": "accent", "t": "mcq", "q": "Accentul în franceză cade pe:", "o": ["ultima silabă pronunțată", "prima silabă", "silaba din mijloc", "oricare"], "a": 0, "e": "Ultima."}
+- {"id": "f8i-m2", "at": "accent", "sec": "accent", "t": "mcq", "q": "„Mé-tro”: silaba accentuată e:", "o": ["tro", "mé", "amândouă", "niciuna"], "a": 0, "e": "Tro."}
+- {"id": "f8i-m3", "at": "intonation", "sec": "intonation", "t": "mcq", "q": "Întrebarea are intonația:", "o": ["ascendentă", "descendentă", "plată", "șoptită"], "a": 0, "e": "Urcă."}
+- {"id": "f8i-m4", "at": "intonation", "sec": "intonation", "t": "tf", "q": "Enunțul coboară la sfârșit.", "a": true, "e": "Coboară."}
+- {"id": "f8i-1", "at": "final", "sec": "accent", "t": "mcq", "q": "„Pa-ris”: accentul e pe:", "o": ["ris", "pa", "amândouă", "niciuna"], "a": 0, "e": "Ris."}
+- {"id": "f8i-2", "at": "final", "sec": "accent", "t": "mcq", "q": "„Ci-né-ma”: accentul e pe:", "o": ["ma", "ci", "né", "toate"], "a": 0, "e": "Ma."}
+- {"id": "f8i-3", "at": "final", "sec": "accent", "t": "tf", "q": "În „la ville” accentul cade pe „vil”.", "a": true, "e": "-e mut nu se numără."}
+- {"id": "f8i-4", "at": "final", "sec": "accent", "t": "mcq", "q": "„Ca-fé”: accentul e pe:", "o": ["fé", "ca", "amândouă", "niciuna"], "a": 0, "e": "Fé."}
+- {"id": "f8i-5", "at": "final", "sec": "intonation", "t": "mcq", "q": "„Quelle belle ville !” e o propoziție:", "o": ["exclamativă", "interogativă", "declarativă", "negativă"], "a": 0, "e": "Exclamativă."}
+- {"id": "f8i-6", "at": "final", "sec": "intonation", "t": "mcq", "q": "„Tu vas à Paris ?” are vocea care:", "o": ["urcă", "coboară", "rămâne plată", "dispare"], "a": 0, "e": "Urcă."}
+- {"id": "f8i-7", "at": "final", "sec": "intonation", "t": "match", "q": "Asociază.", "pairs": [["Il vient ce soir.", "coboară"], ["Tu vas à Paris ?", "urcă"], ["Quelle belle ville !", "pornește sus"], ["Elle chante.", "coboară"]], "e": "Intonații."}
+- {"id": "f8i-8", "at": "final", "sec": "intonation", "t": "tf", "q": "La o exclamație vocea pornește sus.", "a": true, "e": "Sus."}

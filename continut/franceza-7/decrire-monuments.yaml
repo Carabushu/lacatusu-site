@@ -1,0 +1,112 @@
+slug: decrire-monuments
+titlu: "Décrire des monuments"
+eticheta: "Limba franceză · Unitatea 8 · Lecția 2 din 12"
+intrebare: "Cum descrii un monument faimos: unde se află, când a fost construit și ce ascunde?"
+intro: "Rubrica *Je pratique*: **descrii monumente** din Paris: Arcul de Triumf și catedrala Notre-Dame. Înveți expresiile utile: **se trouve, a été bâti, a été fini, inspiré de, à l'intérieur, sous**."
+durata: cam 20 de minute
+descriere: "Descrie monumente în franceză, clasa a VII-a: Arc de Triomphe, Notre-Dame de Paris, se trouve, a été bâti, à l'intérieur, ani, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🏛️</text><text x="290" y="150" font-size="90" text-anchor="middle">⛪</text><text x="110" y="300" font-size="90" text-anchor="middle">🏰</text><text x="290" y="300" font-size="90" text-anchor="middle">🗼</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Se află pe o piață”?"
+  variante: "a) Il se trouve sur une place. · b) Il se trouvent sur une place. · c) Il trouve sur une place."
+  raspuns: |
+    **a) Il se trouve sur une place.** *Se trouver* = a se afla; la singular: *il se trouve*.
+sectiuni:
+- id: arc
+  titlu: "L'Arc de Triomphe"
+  toc: Arcul de Triumf
+  md: |
+    Descrierea unui monument răspunde la întrebări: **Unde se află? Cine a vrut să-l construiască? Când a fost gata? Ce se află sub / în interiorul lui?**
+
+    :::cards
+    **se trouver** *Il se trouve sur la place Charles-de-Gaulle.* (a se afla)
+    **a été bâti / construit** *Il a été bâti à la demande de Napoléon.* (a fost construit)
+    **a été fini** *Il a été fini en 1836.* (a fost terminat)
+    **inspiré de** *Il est inspiré des arcs de triomphe antiques.* (inspirat de)
+    **à l'intérieur** *À l'intérieur, il y a un petit musée.* (înăuntru)
+    **sous** *Sous l'arc, il y a la tombe du Soldat inconnu.* (dedesubt)
+    :::
+
+    **Fișa Arcului** (verificată): se află la capătul de vest al avenidei Champs-Élysées; Napoleon a hotărât să-l construiască în **1806**, după victoria de la **Austerlitz** (1805); lucrările au durat aproape **30 de ani** și arcul a fost inaugurat în **1836**. Sub el se află **Mormântul Soldatului Necunoscut** (din 1921), iar înăuntru e o expoziție despre istoria lui.
+
+    :::test
+    La test scrii ce spune manualul: arcul e „inspirat de arhitectura **romană**”.
+    ---
+    În franceză, *l'architecture romane* înseamnă stilul **romanic** (secolele XI–XII), iar arhitectura Romei antice e *romaine*. Arcul de Triumf a fost proiectat după modele **antice**, în special arcul lui Titus din Roma, deci „*romaine*”, nu „*romane*”. Fii atent la această diferență.
+    :::
+
+    [[lab arc]]
+
+    [[mini]]
+- id: notredame
+  titlu: "Notre-Dame de Paris"
+  toc: Notre-Dame
+  md: |
+    Cum descrii o catedrală? Cu **stilul**, **începutul construcției**, **dimensiunile** și **ce o face celebră**.
+
+    - **Stil:** gotic. Construcția a început în **1163**.
+    - **Dimensiuni:** turnurile au **69 m** înălțime; catedrala are aproximativ **128 m** lungime (de aproape trei ori mai lungă decât lată, ca în fișa din manual).
+    - **Celebră pentru:** vitraliile și **marea rozetă** de la vest.
+    - **Kilometrul 0:** în fața catedralei, o placă marchează punctul de unde se măsoară distanțele pe șoselele Franței.
+
+    :::test
+    La test scrii informațiile din fișa manualului (stil gotic, început în secolul al XII-lea, turnuri de până la 69 m).
+    ---
+    La **15 aprilie 2019** un incendiu a distrus acoperișul și turla; catedrala a fost reconstruită și **redeschisă pe 7 decembrie 2024**. Fișa din manual rămâne corectă pentru stil și dimensiuni, dar azi poți spune și povestea renașterii ei.
+    :::
+
+    *Exemplu de descriere:* *Notre-Dame de Paris est une cathédrale gothique. La construction a commencé en 1163. Ses tours mesurent 69 mètres de haut. Elle est célèbre pour ses vitraux.*
+
+    :::rezolvat Exemplu rezolvat: completează fișa
+    Completează: *L'Arc de Triomphe a été ___ en 1836.* (bâti / fini)
+    - 1836 e anul **terminării**, nu al începutului (1806).
+    - Deci verbul este *fini*.
+    - Răspuns: *L'Arc de Triomphe a été **fini** en 1836.*
+    :::
+
+    :::randul Rândul tău: în ce an?
+    În ce an a început construcția catedralei Notre-Dame de Paris? Doar anul.
+    raspuns: 1163
+    indiciu: Secolul al XII-lea.
+    rezolvare: **1163**, stil gotic.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Unde? **Il se trouve sur la place… / à Paris**."
+- "Când? **a été bâti en…**, **a été fini en 1836**."
+- "Cum? **inspiré de**, **de style gothique**."
+- "Ce ascunde? **à l'intérieur** (înăuntru), **sous** (dedesubt)."
+- "**Arc de Triomphe**: 1806–1836; **Notre-Dame**: început în 1163."
+greseli:
+- ["inspiré de l'architecture romane (pentru Arc)", "Arcul e inspirat de *arcurile antice romane* (*romaine*)"]
+- ["il se trouvent", "*il se **trouve***"]
+- ["a été bâtie (la masculin)", "*Il a été **bâti***"]
+glosar:
+- ["se trouver", "a se afla"]
+- ["bâti", "construit"]
+- ["fini", "terminat"]
+- ["inspiré", "inspirat"]
+- ["à l'intérieur", "înăuntru"]
+- ["un vitrail", "un vitraliu"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 8, „Je pratique : Décrire des monuments”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[Arc de Triomphe](https://fr.wikipedia.org/wiki/Arc_de_triomphe_de_l%27%C3%89toile) (Wikipedia): 1806–1836; modele: arcul lui Titus și arcul lui Janus."
+- "[Notre-Dame de Paris](https://en.wikipedia.org/wiki/Notre-Dame_de_Paris) (Wikipedia): început 1163, incendiu 15 aprilie 2019, redeschidere 7 decembrie 2024."
+linkuri_subsol:
+- ["visite-paris.html", "Lecția anterioară: Je repère : Une sortie à Paris"]
+- ["sorienter.html", "Lecția următoare: S'orienter dans l'espace"]
+intrebari:
+- {"id": "f8b-m1", "at": "arc", "sec": "arc", "t": "mcq", "q": "„Il a été bâti” înseamnă:", "o": ["a fost construit", "a fost vizitat", "a fost pictat", "a fost vândut"], "a": 0, "e": "Bâti."}
+- {"id": "f8b-m2", "at": "arc", "sec": "arc", "t": "mcq", "q": "„Sous l'arc” înseamnă:", "o": ["sub arc", "pe arc", "lângă arc", "în fața arcului"], "a": 0, "e": "Sous."}
+- {"id": "f8b-m3", "at": "notredame", "sec": "notredame", "t": "mcq", "q": "Stilul catedralei Notre-Dame:", "o": ["gotic", "roman", "baroc", "modern"], "a": 0, "e": "Gotique."}
+- {"id": "f8b-m4", "at": "notredame", "sec": "notredame", "t": "tf", "q": "Notre-Dame a început să fie construită în 1163.", "a": true, "e": "1163."}
+- {"id": "f8b-1", "at": "final", "sec": "arc", "t": "mcq", "q": "Cine a hotărât construirea Arcului de Triumf?", "o": ["Napoléon", "Louis XIV", "Gustave Eiffel", "Charles Garnier"], "a": 0, "e": "Napoléon, 1806."}
+- {"id": "f8b-2", "at": "final", "sec": "arc", "t": "mcq", "q": "După ce victorie?", "o": ["Austerlitz", "Waterloo", "Verdun", "Marengo"], "a": 0, "e": "Austerlitz, 1805."}
+- {"id": "f8b-3", "at": "final", "sec": "arc", "t": "tf", "q": "Arcul a fost terminat în 1836.", "a": true, "e": "1836."}
+- {"id": "f8b-4", "at": "final", "sec": "arc", "t": "mcq", "q": "Ce se află sub Arcul de Triumf?", "o": ["mormântul Soldatului Necunoscut", "o stație de metrou", "un muzeu de artă", "o fântână"], "a": 0, "e": "Soldat inconnu."}
+- {"id": "f8b-5", "at": "final", "sec": "arc", "t": "match", "q": "Asociază.", "pairs": [["se trouver", "a se afla"], ["bâti", "construit"], ["fini", "terminat"], ["à l'intérieur", "înăuntru"]], "e": "Vocabular."}
+- {"id": "f8b-6", "at": "final", "sec": "notredame", "t": "mcq", "q": "Cât măsoară turnurile (aproximativ)?", "o": ["69 m", "20 m", "324 m", "500 m"], "a": 0, "e": "69 m."}
+- {"id": "f8b-7", "at": "final", "sec": "notredame", "t": "tf", "q": "Notre-Dame a fost redeschisă în decembrie 2024.", "a": true, "e": "7 decembrie 2024."}
+- {"id": "f8b-8", "at": "final", "sec": "notredame", "t": "mcq", "q": "Ce arată manualul că e celebră în Notre-Dame?", "o": ["vitraliile", "metroul", "grădina", "acoperișul de sticlă"], "a": 0, "e": "Vitraux."}
