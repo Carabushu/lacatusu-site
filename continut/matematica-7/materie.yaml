@@ -11,6 +11,7 @@ unitati:
   - titlu: Mulțimea numerelor reale
   - titlu: Ecuații și sisteme de ecuații liniare
   - titlu: Elemente de organizare a datelor
+    lectii: [produsul-cartezian, sistem-axe, distanta-puncte, dependente-functionale, diagrame-frecvente, organizarea-datelor]
   - titlu: Patrulaterul
     lectii: [patrulaterul-convex, paralelogramul, linia-mijlocie, dreptunghiul, rombul, patratul, trapezul, perimetre-arii, patrulaterul]
   - titlu: Cercul

@@ -1,0 +1,162 @@
+slug: sistem-axe
+titlu: "Sistemul de axe ortogonale. Reprezentarea punctelor"
+eticheta: "Matematică · Unitatea 3 · Lecția 1, partea 2 din 3"
+intrebare: "Cum spui exact unde se află un punct, fără să-l arăți cu degetul?"
+intro: "Descoperi cum **două axe perpendiculare** transformă orice punct din plan într-o **pereche de numere**, **(abscisă, ordonată)**, și invers, cum reprezinți o pereche ca punct. Afli și când un punct e pe **Ox**, pe **Oy** sau chiar în **origine**."
+durata: cam 30 de minute
+descriere: "Sistemul de axe ortogonale (reperul cartezian) pentru clasa a VII-a: axa absciselor Ox, axa ordonatelor Oy, originea, coordonatele unui punct, abscisa și ordonata, reprezentarea perechilor de numere reale, puncte pe axe, exemple rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un sistem de axe xOy cu un punct M, cu proiecțiile lui pe axe marcate a pe Ox și b pe Oy">
+  <g stroke="#fff" stroke-width="4" fill="none"><path d="M50 300H360M100 360V40"/><path d="M360 300l-12-7v14zM100 40l-7 12h14z" fill="#fff"/></g>
+  <path d="M250 300V130H100" stroke="#ffd166" stroke-width="4" stroke-dasharray="9 7" fill="none"/>
+  <circle cx="250" cy="130" r="10" fill="#ffd166"/><circle cx="250" cy="300" r="7" fill="#fff"/><circle cx="100" cy="130" r="7" fill="#fff"/>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24"><text x="262" y="118" fill="#ffd166">M(a, b)</text><text x="244" y="340">a</text><text x="64" y="138">b</text><text x="72" y="326">O</text><text x="340" y="282" font-style="italic">x</text><text x="112" y="62" font-style="italic">y</text></g>
+  <text x="200" y="390" font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle">abscisa a, ordonata b</text>
+  </svg>
+desen_note:
+  "M(a, b)": "Punctul M de abscisă a și ordonată b. Se scrie M(a, b)."
+  "a": "Abscisa: coordonata proiecției punctului pe axa Ox."
+  "b": "Ordonata: coordonata proiecției punctului pe axa Oy."
+  "O": "Originea sistemului, punctul în care se taie axele: O(0, 0)."
+  "abscisa a, ordonata b": "Prima coordonată se numește abscisă, a doua ordonată."
+ghiceste:
+  intrebare: "În jocul „Bătălia navală”, o lovitură se cheamă „C4”: o literă (coloana) și un număr (rândul). Dacă ai schimba ordinea și ai spune „4C”, ar fi aceeași poziție?"
+  variante: "a) da, e aceeași poziție · b) nu, ordinea contează · c) depinde de jucător"
+  raspuns: |
+    **b) nu, ordinea contează.** Ca în „Bătălia navală”, poziția unui punct din plan se dă printr-o **pereche ordonată**: întâi coloana (abscisa), apoi rândul (ordonata).
+toc_extra:
+- [probleme, romania, În România]
+sectiuni:
+- id: reper
+  titlu: "Axe și reper cartezian"
+  toc: Reperul
+  md: |
+    Pe o dreaptă pe care ai fixat o origine, un sens și o unitate de măsură, fiecărui număr real îi corespunde un punct. Pentru **plan** ai nevoie de două astfel de drepte.
+
+    :::box Sistem de axe ortogonale
+    O dreaptă cu **origine, sens și unitate** este o **axă a numerelor**.
+
+    **Două axe perpendiculare, cu aceeași origine și aceeași unitate**, formează un **sistem de axe ortogonale** (sau **reper cartezian**).
+    :::
+
+    :::cards
+    **Ox** axa orizontală, **axa absciselor**.
+    **Oy** axa verticală, **axa ordonatelor**.
+    **O** originea comună; sistemul se notează **xOy**.
+    **Drepte orizontale / verticale** Ox și toate paralelele la ea sunt orizontale; Oy și paralelele la ea sunt verticale.
+    :::
+
+    [[mini]]
+- id: coordonate
+  titlu: "Coordonatele unui punct"
+  toc: Coordonate
+  md: |
+    :::box Perechea din punct și punctul din pereche
+    **Din pereche în punct.** Perechea (a, b) se reprezintă prin punctul M aflat la intersecția **dreptei verticale** prin a (de pe Ox) cu **dreapta orizontală** prin b (de pe Oy).
+
+    **Din punct în pereche.** Lui M îi asociezi (a, b), unde **a** este coordonata proiecției lui M pe Ox, iar **b** cea a proiecției pe Oy.
+    :::
+
+    Numerele a și b sunt **coordonatele carteziene** ale lui M: **a = abscisa**, **b = ordonata**. Scrii **M(a, b)** sau M(x<sub>M</sub>, y<sub>M</sub>).
+
+    Urmărește construcția lui M(3, 2) pas cu pas:
+
+    [[lab construieste]]
+
+    Cum reprezinți un punct, pe scurt:
+    1. Pornești din originea O, mergi pe **Ox** până la abscisă (dreapta dacă e pozitivă, stânga dacă e negativă).
+    2. De acolo mergi **pe verticală** atâtea unități cât arată ordonata (în sus dacă e pozitivă, în jos dacă e negativă).
+
+    Încearcă tu: pune punctul oriunde și citește coordonatele.
+
+    [[lab punct]]
+
+    [[mini]]
+- id: axe
+  titlu: "Puncte pe axe și originea"
+  toc: Pe axe
+  md: |
+    :::cards
+    **Originea** O are ambele coordonate 0: **O(0, 0)**.
+    **Pe Ox** M(a, 0): **ordonata este 0**. Dacă M ∈ Ox, atunci y<sub>M</sub> = 0.
+    **Pe Oy** M(0, b): **abscisa este 0**. Dacă M ∈ Oy, atunci x<sub>M</sub> = 0.
+    :::
+
+    De ce? Punctul M(a, 0) are ordonata 0: dreapta orizontală prin 0 de pe Oy este chiar axa Ox, deci M e punctul de coordonată a pe Ox. La fel, M(0, b) e punctul de coordonată b de pe Oy.
+
+    Atenție: **(a, b) ≠ (b, a)** dacă a ≠ b. De exemplu, A(2, 5) și B(5, 2) sunt puncte diferite.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: puncte pe axe
+    Punctul M(2m − 6, m + 1) se află pe axa Oy. Află m și coordonatele lui M.
+    - Pe axa Oy, abscisa este 0: 2m − 6 = 0.
+    - 2m = 6, deci **m = 3**.
+    - Ordonata: m + 1 = 4. Deci **M(0, 4)**.
+    :::
+
+    :::randul Rândul tău: un punct pe axa Ox
+    Punctul P(3, 2a − 8) se află pe axa Ox. Cât este a?
+    raspuns: 4
+    indiciu: Pe Ox ordonata este 0.
+    rezolvare: 2a − 8 = 0, deci 2a = 8 și **a = 4**.
+    :::
+
+    :::box Exemplu rezolvat: reprezentarea punctelor
+    Reprezintă punctele A(2, 4), B(–1, 3), C(–3, –2), D(4, –4), E(3, 0) și F(0, –3).
+
+    **Rezolvare.** Pentru fiecare punct: (1) pornești din O pe axa Ox până la abscisă; (2) mergi pe verticală cât arată ordonata. A: 2 la dreapta, 4 în sus. B: 1 la stânga, 3 în sus. C: 3 la stânga, 2 în jos. D: 4 la dreapta, 4 în jos. E(3, 0) e pe Ox, în dreapta lui O; F(0, –3) e pe Oy, sub O.
+    :::
+
+    :::ro Coordonatele din hărțile României
+    Hărțile topografice și cadastrul României folosesc un sistem de coordonate plane numit **Stereo 70**, construit cu o proiecție stereografică centrată în jurul punctului de latitudine 46° N și longitudine 25° E, în centrul țării. Un loc din țară se dă și acolo printr-o pereche de numere, măsurate în metri.
+    :::
+
+    :::box Sfaturi pentru test
+    - Scrie întotdeauna **(abscisa, ordonata)**: întâi x, apoi y.
+    - Un punct pe axa **Ox** are **y = 0**; pe axa **Oy** are **x = 0**.
+    - Desenează caroiajul cu aceeași unitate pe ambele axe.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Un **sistem de axe ortogonale** (reper cartezian) = două axe **perpendiculare**, cu **aceeași origine** și **aceeași unitate**."
+- "Axa orizontală **Ox** este axa **absciselor**, axa verticală **Oy** este axa **ordonatelor**."
+- "Punctul **M(a, b)** are **abscisa a** și **ordonata b**; ordinea contează."
+- "**Origine**: O(0, 0). **Pe Ox**: ordonata este 0. **Pe Oy**: abscisa este 0."
+greseli:
+- ["Scriu coordonatele în ordinea (ordonată, abscisă).", "Întâi **abscisa** (pe Ox), apoi **ordonata** (pe Oy): (x, y)."]
+- ["Punctul (0, 4) e pe axa Ox.", "Abscisa 0 înseamnă că punctul e pe **Oy**."]
+- ["Pot alege unități diferite pe cele două axe.", "Reperul cartezian are aceeași unitate pe ambele axe."]
+glosar:
+- [sistem de axe ortogonale, "două axe perpendiculare cu aceeași origine și aceeași unitate (reper cartezian)"]
+- [abscisă, "prima coordonată a unui punct, citită pe Ox"]
+- [ordonată, "a doua coordonată a unui punct, citită pe Oy"]
+- [origine, "punctul O(0, 0) în care se taie axele"]
+- [coordonate carteziene, "perechea (abscisă, ordonată) care dă poziția unui punct"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 1, „Sistem de axe ortogonale în plan”."
+- "[EPSG:3844, Pulkovo 1942(58) / Stereo 70](https://epsg.io/3844): proiecție stereografică oblică centrată la 46° N, 25° E, folosită pentru cadastru și hărți topografice în România."
+linkuri_subsol:
+- [produsul-cartezian.html, "Lecția anterioară: Produsul cartezian"]
+- [distanta-puncte.html, "Lecția următoare: Distanța dintre două puncte"]
+intrebari:
+- {id: "m3b-m1", at: reper, sec: reper, t: mcq, q: "Axa orizontală a unui sistem de axe ortogonale se numește:", o: ["axa ordonatelor", "axa absciselor", "originea", "bisectoarea"], a: 1, e: "Ox este axa absciselor, Oy este axa ordonatelor."}
+- {id: "m3b-m2", at: reper, sec: reper, t: tf, q: "Cele două axe ale reperului cartezian sunt perpendiculare.", a: true, e: "De aceea sistemul se numește ortogonal."}
+- {id: "m3b-m3", at: coordonate, sec: coordonate, t: mcq, q: "În punctul M(–2, 5), ordonata este:", o: ["–2", "5", "3", "–5"], a: 1, e: "A doua coordonată este ordonata."}
+- {id: "m3b-m4", at: coordonate, sec: coordonate, t: tf, q: "Punctele A(1, 4) și B(4, 1) coincid.", a: false, e: "Ordinea contează: (1, 4) ≠ (4, 1)."}
+- {id: "m3b-m5", at: axe, sec: axe, t: mcq, q: "Punctul N(0, –3) se află:", o: ["pe axa Ox", "pe axa Oy", "în origine", "pe niciuna dintre axe"], a: 1, e: "Abscisa este 0, deci N e pe Oy."}
+- {id: "m3b-m6", at: axe, sec: axe, t: num, q: "Punctul M(a, 0) cu a = 5 se află pe axa Ox. Care este ordonata lui M?", a: 0, e: "Pe Ox ordonata este 0."}
+- {id: "m3b-m7", at: probleme, sec: probleme, t: num, q: "Punctul P(k − 4, 3) se află pe axa Oy. Cât este k?", a: 4, e: "k − 4 = 0, deci k = 4."}
+- {id: "m3b-m8", at: probleme, sec: probleme, t: tf, q: "Originea sistemului de axe are coordonatele (0, 0).", a: true, e: "Ambele coordonate ale lui O sunt 0."}
+- {id: "m3b-1", at: final, sec: coordonate, t: mcq, q: "Cum se reprezintă punctul M(–3, 2)?", o: ["3 la dreapta, 2 în sus", "3 la stânga, 2 în sus", "3 la stânga, 2 în jos", "2 la stânga, 3 în sus"], a: 1, e: "Abscisa –3: 3 unități la stânga; ordonata 2: 2 în sus."}
+- {id: "m3b-2", at: final, sec: axe, t: num, q: "Punctul M(2m − 10, 7) se află pe axa Oy. Cât este m?", a: 5, e: "2m − 10 = 0, deci m = 5."}
+- {id: "m3b-3", at: final, sec: axe, t: mcq, q: "Care dintre puncte se află pe axa Ox?", o: ["A(0, 6)", "B(6, 0)", "C(6, 6)", "D(–6, 6)"], a: 1, e: "Pe Ox ordonata este 0: B(6, 0). A e pe Oy."}
+- {id: "m3b-4", at: final, sec: reper, t: tf, q: "Într-un reper cartezian putem folosi unități diferite pe cele două axe.", a: false, e: "Aceeași unitate pe ambele axe, altfel sistemul nu e un reper cartezian."}
+- {id: "m3b-5", at: final, sec: coordonate, t: match, q: "Potrivește, pentru M(–4, 6).", pairs: [["abscisa lui M", "–4"], ["ordonata lui M", "6"], ["proiecția lui M pe Ox", "punctul de coordonată –4"], ["proiecția lui M pe Oy", "punctul de coordonată 6"]], e: "Abscisa e prima coordonată, ordonata a doua; proiecțiile pe axe au chiar aceste coordonate."}
+- {id: "m3b-6", at: final, sec: axe, t: tf, q: "Punctul O(0, 0) se află și pe Ox, și pe Oy.", a: true, e: "Are ordonata 0 și abscisa 0."}
+- {id: "m3b-7", at: final, sec: probleme, t: num, q: "Punctul A(5, 3a − 9) se află pe axa Ox. Cât este a?", a: 3, e: "3a − 9 = 0 ⇒ a = 3."}
+- {id: "m3b-8", at: final, sec: coordonate, t: mcq, q: "Punctul E(3, 0) se află:", o: ["în dreapta originii, pe Ox", "deasupra originii, pe Oy", "în stânga originii", "în origine"], a: 0, e: "Ordonata 0 ⇒ pe Ox; abscisa 3 > 0 ⇒ în dreapta lui O."}

@@ -1,0 +1,147 @@
+slug: distanta-puncte
+titlu: "Distanța dintre două puncte. Mijlocul și simetricul"
+eticheta: "Matematică · Unitatea 3 · Lecția 1, partea 3 din 3"
+intrebare: "Poți afla cât de departe sunt două puncte doar din coordonatele lor?"
+intro: "Cu ajutorul **teoremei lui Pitagora** descoperi formula **AB = √((x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)²)**. Apoi folosești coordonatele ca să afli **mijlocul** unui segment și **simetricul** unui punct față de alt punct."
+durata: cam 35 de minute
+descriere: "Distanța dintre două puncte în plan (formula cu teorema lui Pitagora), coordonatele mijlocului unui segment, simetricul unui punct față de alt punct, perimetrul și aria unui triunghi în reper cartezian, probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două puncte A și B într-un reper, un punct ajutător C și triunghiul dreptunghic ACB, cu relația AB² = AC² + BC²">
+  <g stroke="#fff" stroke-width="3" fill="none" opacity=".6"><path d="M40 320H360M70 360V40"/></g>
+  <path d="M110 280L300 280L300 120Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M110 280L300 120" stroke="#ffd166" stroke-width="7" stroke-linecap="round"/>
+  <path d="M286 280V266H300" fill="none" stroke="#fff" stroke-width="3"/>
+  <g fill="#fff"><circle cx="110" cy="280" r="9"/><circle cx="300" cy="120" r="9"/><circle cx="300" cy="280" r="7"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="26"><text x="84" y="268">A</text><text x="318" y="116">B</text><text x="312" y="304">C</text></g>
+  <text x="200" y="372" font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" font-size="28" text-anchor="middle">AB² = AC² + BC²</text>
+  </svg>
+desen_note:
+  "A": "Primul punct. Din coordonatele lui A și B afli lungimea AB."
+  "B": "Al doilea punct, extremitatea segmentului AB."
+  "C": "Punctul ajutător: are abscisa lui B și ordonata lui A, deci triunghiul ACB este dreptunghic în C."
+  "AB² = AC² + BC²": "Teorema lui Pitagora în triunghiul ACB: din ea iese formula distanței dintre două puncte."
+ghiceste:
+  intrebare: "Punctele A(1, 1) și B(4, 5). Cam cât este lungimea segmentului AB?"
+  variante: "a) 3 · b) 5 · c) 7"
+  raspuns: |
+    **b) 5.** Diferența absciselor este 3, a ordonatelor este 4: AB = √(3² + 4²) = √25 = **5**. Nu e nici 7 (3 + 4), nici 3, fiindcă segmentul e oblic: lungimea lui vine din **teorema lui Pitagora**.
+toc_extra: []
+sectiuni:
+- id: distanta
+  titlu: "Distanța dintre două puncte"
+  toc: Distanța
+  md: |
+    Pe axa numerelor, distanța dintre punctele de abscise x<sub>A</sub> și x<sub>B</sub> este **AB = |x<sub>B</sub> − x<sub>A</sub>|**. În plan segmentul poate fi oblic, deci ai nevoie de o idee nouă: **un triunghi dreptunghic**.
+
+    [[lab pitagora]]
+
+    :::box Formula distanței dintre două puncte
+    Dacă **A(x<sub>A</sub>, y<sub>A</sub>)** și **B(x<sub>B</sub>, y<sub>B</sub>)**, atunci
+
+    **AB = √((x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)²)**
+    :::
+
+    De ce? Duci prin A paralela la Ox și prin B paralela la Oy; se taie în C(x<sub>B</sub>, y<sub>A</sub>). În triunghiul dreptunghic ACB: AC = |x<sub>B</sub> − x<sub>A</sub>|, BC = |y<sub>B</sub> − y<sub>A</sub>|, iar AB² = AC² + BC².
+
+    Cazuri particulare: dacă segmentul e **orizontal** (y<sub>A</sub> = y<sub>B</sub>), AB = |x<sub>B</sub> − x<sub>A</sub>|; dacă e **vertical** (x<sub>A</sub> = x<sub>B</sub>), AB = |y<sub>B</sub> − y<sub>A</sub>|.
+
+    Trage punctele A și B și urmărește triunghiul, distanța și mijlocul:
+
+    [[lab puncte]]
+
+    [[mini]]
+- id: mijloc
+  titlu: "Mijlocul unui segment"
+  toc: Mijlocul
+  md: |
+    :::box Coordonatele mijlocului
+    Dacă M este mijlocul segmentului AB, unde A(x<sub>A</sub>, y<sub>A</sub>) și B(x<sub>B</sub>, y<sub>B</sub>), atunci
+
+    **x<sub>M</sub> = (x<sub>A</sub> + x<sub>B</sub>) : 2** și **y<sub>M</sub> = (y<sub>A</sub> + y<sub>B</sub>) : 2**.
+    :::
+
+    Mijlocul are drept coordonate **media aritmetică** a absciselor și a ordonatelor.
+
+    Exemplu: A(–2, 1) și B(4, 3). x<sub>M</sub> = (–2 + 4) : 2 = 1, y<sub>M</sub> = (1 + 3) : 2 = 2, deci **M(1, 2)**.
+
+    **De ce?** Proiectezi A, M, B pe Ox, în A′, M′, B′. Cum M e mijlocul lui AB, și M′ e mijlocul lui A′B′ (paralelele AA′, MM′, BB′ sunt perpendiculare pe Ox), deci abscisa lui M este media absciselor. La fel, proiectând pe Oy, obții ordonata.
+
+    [[mini]]
+- id: simetric
+  titlu: "Simetricul unui punct față de alt punct"
+  toc: Simetricul
+  md: |
+    Simetricul lui A față de M este punctul A′ pentru care **M este mijlocul segmentului AA′**. Deci poți folosi formula mijlocului „pe dos”:
+
+    x<sub>M</sub> = (x<sub>A</sub> + x<sub>A′</sub>) : 2 ⇒ **x<sub>A′</sub> = 2x<sub>M</sub> − x<sub>A</sub>**, și la fel **y<sub>A′</sub> = 2y<sub>M</sub> − y<sub>A</sub>**.
+
+    Exemplu: A(3, –2), M(1, 1). x<sub>A′</sub> = 2 · 1 − 3 = –1, y<sub>A′</sub> = 2 · 1 − (–2) = 4, deci **A′(–1, 4)**.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: perimetrul și aria unui triunghi
+    Fie A(0, 8), B(–6, 0), C(6, 0). Calculează perimetrul și aria triunghiului ABC.
+    - AB = √((–6 − 0)² + (0 − 8)²) = √(36 + 64) = **10** și AC = √(6² + (–8)²) = **10**.
+    - BC e pe axa Ox: BC = |6 − (–6)| = **12**.
+    - Perimetrul: 10 + 10 + 12 = **32**.
+    - Înălțimea din A pe BC este chiar AO = 8, deci aria = 12 · 8 : 2 = **48**.
+    :::
+
+    :::randul Rândul tău: distanța
+    Fie A(1, 2) și B(7, 10). Cât este lungimea segmentului AB?
+    raspuns: 10
+    indiciu: Diferențele sunt 6 și 8: gândește-te la tripletul 6, 8, 10.
+    rezolvare: AB = √((7 − 1)² + (10 − 2)²) = √(36 + 64) = √100 = **10**.
+    :::
+
+    :::box Exemplu rezolvat: un capăt necunoscut
+    Punctul M(1, 1) este mijlocul segmentului AB, iar A(–3, 5). Află B.
+
+    **Rezolvare.** 1 = (–3 + x<sub>B</sub>) : 2 ⇒ x<sub>B</sub> = 5; 1 = (5 + y<sub>B</sub>) : 2 ⇒ y<sub>B</sub> = –3. Deci **B(5, –3)**.
+    :::
+
+    :::box Sfaturi pentru test
+    - **Desenează** punctele în reper: vezi imediat dacă un segment e orizontal sau vertical și poți evita formula.
+    - În formula distanței scazi **în aceeași ordine** abscisele și ordonatele (ordinea nu schimbă rezultatul, fiindcă ridici la pătrat).
+    - Mijlocul: **media**, nu diferența. Simetricul: **2M − A**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**AB = √((x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)²)**: formula vine din **teorema lui Pitagora**."
+- "Segment **orizontal**: AB = |x<sub>B</sub> − x<sub>A</sub>|; **vertical**: AB = |y<sub>B</sub> − y<sub>A</sub>|."
+- "**Mijlocul** lui AB: **x<sub>M</sub> = (x<sub>A</sub> + x<sub>B</sub>) : 2**, **y<sub>M</sub> = (y<sub>A</sub> + y<sub>B</sub>) : 2**."
+- "**Simetricul** lui A față de M: **x<sub>A′</sub> = 2x<sub>M</sub> − x<sub>A</sub>**, **y<sub>A′</sub> = 2y<sub>M</sub> − y<sub>A</sub>**."
+greseli:
+- ["AB = (x_B − x_A) + (y_B − y_A).", "Se ridică la pătrat și se extrage rădăcina: AB = √((x_B − x_A)² + (y_B − y_A)²)."]
+- ["Uit rădăcina și las AB = 25 în loc de AB = 5.", "25 este AB²; lungimea este √25 = 5."]
+- ["Mijlocul are coordonatele diferențele împărțite la 2.", "Mijlocul se obține cu **suma** împărțită la 2: media."]
+glosar:
+- [distanța dintre două puncte, "lungimea segmentului care le unește"]
+- [mijlocul unui segment, "punctul din interiorul segmentului aflat la aceeași distanță de capete"]
+- [simetricul unui punct, "punctul A′ față de M pentru care M este mijlocul lui AA′"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 1, „Distanța dintre două puncte în plan”."
+linkuri_subsol:
+- [sistem-axe.html, "Lecția anterioară: Sistemul de axe ortogonale"]
+- [dependente-functionale.html, "Lecția următoare: Dependențe funcționale"]
+intrebari:
+- {id: "m3c-m1", at: distanta, sec: distanta, t: num, q: "A(0, 0) și B(6, 8). Cât este AB?", a: 10, e: "AB = √(36 + 64) = 10."}
+- {id: "m3c-m2", at: distanta, sec: distanta, t: tf, q: "Dacă A(2, 5) și B(7, 5), atunci AB = 5.", a: true, e: "Segment orizontal: |7 − 2| = 5."}
+- {id: "m3c-m3", at: mijloc, sec: mijloc, t: num, q: "Care este abscisa mijlocului segmentului cu capetele A(2, 1) și B(10, 3)?", a: 6, e: "(2 + 10) : 2 = 6."}
+- {id: "m3c-m4", at: mijloc, sec: mijloc, t: mcq, q: "Mijlocul segmentului AB, cu A(–2, 0) și B(4, 6), este:", o: ["(1, 3)", "(2, 6)", "(3, 3)", "(–1, 3)"], a: 0, e: "((–2 + 4) : 2, (0 + 6) : 2) = (1, 3)."}
+- {id: "m3c-m5", at: simetric, sec: simetric, t: tf, q: "Simetricul lui A față de M este punctul A′ pentru care M este mijlocul lui AA′.", a: true, e: "Aceasta este definiția simetricului față de un punct."}
+- {id: "m3c-m6", at: simetric, sec: simetric, t: num, q: "Care este abscisa simetricului lui A(5, 2) față de M(1, 1)?", a: -3, e: "2 · 1 − 5 = –3."}
+- {id: "m3c-m7", at: probleme, sec: probleme, t: num, q: "A(0, 3) și B(4, 0). Cât este AB?", a: 5, e: "√(16 + 9) = 5."}
+- {id: "m3c-m8", at: probleme, sec: probleme, t: tf, q: "Mijlocul unui segment are coordonatele egale cu suma coordonatelor capetelor.", a: false, e: "Are coordonatele egale cu media (suma : 2)."}
+- {id: "m3c-1", at: final, sec: distanta, t: num, q: "A(–1, 2) și B(3, 5). Cât este AB?", a: 5, e: "√(4² + 3²) = 5."}
+- {id: "m3c-2", at: final, sec: distanta, t: num, q: "A(1, 4) și B(1, 11). Cât este AB?", a: 7, e: "Segment vertical: |11 − 4| = 7."}
+- {id: "m3c-3", at: final, sec: mijloc, t: mcq, q: "Mijlocul segmentului AB, cu A(–4, 3) și B(2, –1), este:", o: ["(–1, 1)", "(–2, 2)", "(–1, 2)", "(3, –2)"], a: 0, e: "((–4 + 2) : 2, (3 − 1) : 2) = (–1, 1)."}
+- {id: "m3c-4", at: final, sec: simetric, t: mcq, q: "Simetricul punctului A(1, 3) față de B(–2, 1) este:", o: ["(–1, 4)", "(5, 1)", "(–5, –1)", "(–5, 1)"], a: 2, e: "x = 2 · (–2) − 1 = –5, y = 2 · 1 − 3 = –1."}
+- {id: "m3c-5", at: final, sec: probleme, t: num, q: "A(0, 6), B(–8, 0), C(8, 0). Care este perimetrul triunghiului ABC?", a: 36, e: "AB = AC = √(64 + 36) = 10, BC = 16: 10 + 10 + 16 = 36."}
+- {id: "m3c-6", at: final, sec: probleme, t: num, q: "A(0, 6), B(–8, 0), C(8, 0). Care este aria triunghiului ABC?", a: 48, e: "BC = 16, înălțimea din A este 6: 16 · 6 : 2 = 48."}
+- {id: "m3c-7", at: final, sec: distanta, t: tf, q: "Distanța dintre A(1, 1) și B(4, 5) este 7.", a: false, e: "AB = √(3² + 4²) = 5, nu 3 + 4."}
+- {id: "m3c-8", at: final, sec: simetric, t: match, q: "Potrivește, pentru A(2, 6) și B(8, 2).", pairs: [["mijlocul lui AB", "(5, 4)"], ["abscisa simetricului lui A față de B", "14"], ["AB² = ", "52"], ["ordonata simetricului lui A față de B", "–2"]], e: "Mijloc: (5, 4). Simetric: x = 16 − 2 = 14, y = 4 − 6 = –2. AB² = 36 + 16 = 52."}

@@ -59558,6 +59558,578 @@ window.BANK = {
   ],
   "unit": "matematica-7-u6"
  },
+ "dependente-functionale": {
+  "title": "Dependențe funcționale: tabel, diagramă, grafic",
+  "subject": "Matematică",
+  "url": "matematica-7/dependente-functionale.html",
+  "q": [
+   {
+    "id": "m3d-m1",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Într-o dependență funcțională, din fiecare element din A pornește exact o săgeată.",
+    "a": true,
+    "e": "Fiecărui element din A i se asociază un unic element din B."
+   },
+   {
+    "id": "m3d-m2",
+    "at": "definitie",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Dacă 1 → 3 și 1 → 4, regula poate fi o dependență funcțională.",
+    "a": false,
+    "e": "Lui 1 i s-ar asocia două elemente."
+   },
+   {
+    "id": "m3d-m3",
+    "at": "reprezentari",
+    "sec": "reprezentari",
+    "t": "mcq",
+    "q": "Care NU este un mod de reprezentare a unei dependențe funcționale?",
+    "o": [
+     "tabel",
+     "diagramă cu săgeți",
+     "grafic",
+     "ecuație cu necunoscută"
+    ],
+    "a": 3,
+    "e": "Se folosesc tabelul, diagrama și graficul."
+   },
+   {
+    "id": "m3d-m4",
+    "at": "reprezentari",
+    "sec": "reprezentari",
+    "t": "num",
+    "q": "Pentru y = 2x, ce valoare are y când x = 7?",
+    "a": 14,
+    "e": "2 · 7 = 14."
+   },
+   {
+    "id": "m3d-m5",
+    "at": "reprezentari",
+    "sec": "reprezentari",
+    "t": "mcq",
+    "q": "Dacă tabelul are x = 3 și y = 9, punctul din grafic este:",
+    "o": [
+     "(9, 3)",
+     "(3, 9)",
+     "(3, 3)",
+     "(9, 9)"
+    ],
+    "a": 1,
+    "e": "Punctul este (x, y) = (3, 9)."
+   },
+   {
+    "id": "m3d-m6",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Dacă y = x + 4, cât este y pentru x = 11?",
+    "a": 15,
+    "e": "11 + 4 = 15."
+   },
+   {
+    "id": "m3d-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "Două elemente din A pot fi asociate aceluiași element din B într-o dependență funcțională.",
+    "a": true,
+    "e": "Contează doar ca fiecare element din A să aibă exact o săgeată."
+   },
+   {
+    "id": "m3d-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "O bucată costă 6 lei. Cât costă 9 bucăți?",
+    "a": 54,
+    "e": "y = 6x = 54 lei."
+   },
+   {
+    "id": "m3d-1",
+    "at": "final",
+    "sec": "definitie",
+    "t": "mcq",
+    "q": "A = {1, 2, 3}, B = {a, b}. Care regulă este dependență funcțională de la A la B?",
+    "o": [
+     "1 → a, 2 → b",
+     "1 → a, 2 → b, 2 → a, 3 → b",
+     "1 → a, 2 → a, 3 → b",
+     "1 → a, 1 → b, 2 → b, 3 → b"
+    ],
+    "a": 2,
+    "e": "Doar a treia: fiecare element din A are exact o săgeată."
+   },
+   {
+    "id": "m3d-2",
+    "at": "final",
+    "sec": "definitie",
+    "t": "tf",
+    "q": "Regula 1 → 4, 2 → 5 de la A = {1, 2, 3} la B = {4, 5} este dependență funcțională.",
+    "a": false,
+    "e": "Elementul 3 din A nu are nicio săgeată."
+   },
+   {
+    "id": "m3d-3",
+    "at": "final",
+    "sec": "reprezentari",
+    "t": "num",
+    "q": "Un kilogram de portocale costă 4 lei. Cât costă 15 kg?",
+    "a": 60,
+    "e": "y = 4x = 60 lei."
+   },
+   {
+    "id": "m3d-4",
+    "at": "final",
+    "sec": "reprezentari",
+    "t": "num",
+    "q": "Un autoturism merge cu 90 km pe oră. Câți kilometri parcurge în 5 ore?",
+    "a": 450,
+    "e": "y = 90x = 450 km."
+   },
+   {
+    "id": "m3d-5",
+    "at": "final",
+    "sec": "reprezentari",
+    "t": "mcq",
+    "q": "Regula y = x + 1 pentru x = –1, 0, 1 dă punctele:",
+    "o": [
+     "(–1, 0), (0, 1), (1, 2)",
+     "(0, –1), (1, 0), (2, 1)",
+     "(–1, 1), (0, 1), (1, 1)",
+     "(–1, –2), (0, –1), (1, 0)"
+    ],
+    "a": 0,
+    "e": "y = 0, 1, 2 respectiv."
+   },
+   {
+    "id": "m3d-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "match",
+    "q": "Potrivește regula cu valoarea lui y pentru x = 4.",
+    "pairs": [
+     [
+      "y = x + 1",
+      "5"
+     ],
+     [
+      "y = 2x",
+      "8"
+     ],
+     [
+      "y = x − 2",
+      "2"
+     ],
+     [
+      "y = 3x − 1",
+      "11"
+     ]
+    ],
+    "e": "4 + 1 = 5; 2 · 4 = 8; 4 − 2 = 2; 3 · 4 − 1 = 11."
+   },
+   {
+    "id": "m3d-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "Graficul dependenței dintre masa merelor și sumă are puncte de forma (masă, sumă).",
+    "a": true,
+    "e": "Primul număr din pereche e din A (masa), al doilea din B (suma)."
+   },
+   {
+    "id": "m3d-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Latura unui triunghi echilateral este 18 cm. Care este perimetrul (în cm)?",
+    "a": 54,
+    "e": "P = 3 · 18 = 54 cm (regula y = 3x)."
+   }
+  ],
+  "unit": "matematica-7-u3"
+ },
+ "diagrame-frecvente": {
+  "title": "Diagrame, frecvență și poligonul frecvențelor",
+  "subject": "Matematică",
+  "url": "matematica-7/diagrame-frecvente.html",
+  "q": [
+   {
+    "id": "m3e-m1",
+    "at": "reprezentari",
+    "sec": "reprezentari",
+    "t": "mcq",
+    "q": "Care diagramă arată cel mai bine părțile unui întreg, în procente?",
+    "o": [
+     "diagrama cu bare",
+     "diagrama circulară",
+     "poligonul frecvențelor",
+     "tabelul de înmulțire"
+    ],
+    "a": 1,
+    "e": "Diagrama circulară arată cât din întreg e fiecare parte."
+   },
+   {
+    "id": "m3e-m2",
+    "at": "reprezentari",
+    "sec": "reprezentari",
+    "t": "num",
+    "q": "În diagrama a 200 de elevi, 25% aleg handbalul. Câți sunt?",
+    "a": 50,
+    "e": "25% din 200 = 50."
+   },
+   {
+    "id": "m3e-m3",
+    "at": "frecventa",
+    "sec": "frecventa",
+    "t": "tf",
+    "q": "Frecvența notei 7 este numărul elevilor care au luat 7.",
+    "a": true,
+    "e": "Frecvența = de câte ori apare valoarea."
+   },
+   {
+    "id": "m3e-m4",
+    "at": "frecventa",
+    "sec": "frecventa",
+    "t": "mcq",
+    "q": "Punctele poligonului frecvențelor sunt de forma:",
+    "o": [
+     "(frecvență, valoare)",
+     "(valoare, frecvență)",
+     "(valoare, valoare)",
+     "(procent, nume)"
+    ],
+    "a": 1,
+    "e": "Pe orizontală valoarea, pe verticală frecvența."
+   },
+   {
+    "id": "m3e-m5",
+    "at": "alege",
+    "sec": "alege",
+    "t": "mcq",
+    "q": "Vrei să vezi imediat care sport e ales de cei mai mulți. Ce alegi?",
+    "o": [
+     "diagrama cu bare",
+     "tabelul numerelor prime",
+     "un desen oarecare",
+     "nimic"
+    ],
+    "a": 0,
+    "e": "Barele arată ușor maximul."
+   },
+   {
+    "id": "m3e-m6",
+    "at": "alege",
+    "sec": "alege",
+    "t": "tf",
+    "q": "Suma procentelor dintr-o diagramă circulară este 100%.",
+    "a": true,
+    "e": "Cercul întreg reprezintă totalul, 100%."
+   },
+   {
+    "id": "m3e-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Pe o diagramă circulară, 30% + 45% + 10% sunt trei felii. Ce procent are a patra felie?",
+    "a": 15,
+    "e": "100 − 85 = 15."
+   },
+   {
+    "id": "m3e-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Nota 5 apare de 2 ori, nota 9 de 2 ori. Care este media?",
+    "a": 7,
+    "e": "(5 · 2 + 9 · 2) : 4 = 28 : 4 = 7."
+   },
+   {
+    "id": "m3e-1",
+    "at": "final",
+    "sec": "reprezentari",
+    "t": "num",
+    "q": "În diagrama a 400 de elevi, 20% vin pe jos. Câți elevi vin pe jos?",
+    "a": 80,
+    "e": "20% din 400 = 80."
+   },
+   {
+    "id": "m3e-2",
+    "at": "final",
+    "sec": "reprezentari",
+    "t": "num",
+    "q": "Într-o diagramă circulară sunt felii de 35%, 25% și 15%. Ce procent are felia lipsă?",
+    "a": 25,
+    "e": "100 − 75 = 25."
+   },
+   {
+    "id": "m3e-3",
+    "at": "final",
+    "sec": "frecventa",
+    "t": "mcq",
+    "q": "Tabelul: nota 8 de 5 ori, nota 9 de 3 ori, nota 10 de 1 ori. Câți elevi au luat cel puțin 9?",
+    "o": [
+     "1",
+     "3",
+     "4",
+     "9"
+    ],
+    "a": 2,
+    "e": "Notele 9 și 10: 3 + 1 = 4."
+   },
+   {
+    "id": "m3e-4",
+    "at": "final",
+    "sec": "frecventa",
+    "t": "tf",
+    "q": "Poligonul frecvențelor se obține unind prin segmente punctele (valoare, frecvență).",
+    "a": true,
+    "e": "Aceasta este definiția lui."
+   },
+   {
+    "id": "m3e-5",
+    "at": "final",
+    "sec": "alege",
+    "t": "match",
+    "q": "Potrivește ce vrei să arăți cu reprezentarea potrivită.",
+    "pairs": [
+     [
+      "care valoare e cea mai mare",
+      "diagrama cu bare"
+     ],
+     [
+      "procentul fiecărei părți",
+      "diagrama circulară"
+     ],
+     [
+      "frecvența fiecărei valori",
+      "poligonul frecvențelor"
+     ]
+    ],
+    "extra": [
+     "tabelul înmulțirii"
+    ],
+    "e": "Bare = comparare; cerc = procente; poligon = frecvențe."
+   },
+   {
+    "id": "m3e-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Nota 6 apare de 2 ori, nota 8 de 2 ori, nota 10 de 2 ori. Care este media?",
+    "a": 8,
+    "e": "(12 + 16 + 20) : 6 = 48 : 6 = 8."
+   },
+   {
+    "id": "m3e-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Notele 4, 4, 6, 6, 8, 8 apar o dată fiecare. Care este media celor 6 note?",
+    "a": 6,
+    "e": "(4 + 4 + 6 + 6 + 8 + 8) : 6 = 36 : 6 = 6."
+   },
+   {
+    "id": "m3e-8",
+    "at": "final",
+    "sec": "reprezentari",
+    "t": "tf",
+    "q": "O diagramă circulară cu felii de 40%, 40% și 40% este corectă.",
+    "a": false,
+    "e": "Suma ar fi 120%; cercul întreg are 100%."
+   }
+  ],
+  "unit": "matematica-7-u3"
+ },
+ "distanta-puncte": {
+  "title": "Distanța dintre două puncte. Mijlocul și simetricul",
+  "subject": "Matematică",
+  "url": "matematica-7/distanta-puncte.html",
+  "q": [
+   {
+    "id": "m3c-m1",
+    "at": "distanta",
+    "sec": "distanta",
+    "t": "num",
+    "q": "A(0, 0) și B(6, 8). Cât este AB?",
+    "a": 10,
+    "e": "AB = √(36 + 64) = 10."
+   },
+   {
+    "id": "m3c-m2",
+    "at": "distanta",
+    "sec": "distanta",
+    "t": "tf",
+    "q": "Dacă A(2, 5) și B(7, 5), atunci AB = 5.",
+    "a": true,
+    "e": "Segment orizontal: |7 − 2| = 5."
+   },
+   {
+    "id": "m3c-m3",
+    "at": "mijloc",
+    "sec": "mijloc",
+    "t": "num",
+    "q": "Care este abscisa mijlocului segmentului cu capetele A(2, 1) și B(10, 3)?",
+    "a": 6,
+    "e": "(2 + 10) : 2 = 6."
+   },
+   {
+    "id": "m3c-m4",
+    "at": "mijloc",
+    "sec": "mijloc",
+    "t": "mcq",
+    "q": "Mijlocul segmentului AB, cu A(–2, 0) și B(4, 6), este:",
+    "o": [
+     "(1, 3)",
+     "(2, 6)",
+     "(3, 3)",
+     "(–1, 3)"
+    ],
+    "a": 0,
+    "e": "((–2 + 4) : 2, (0 + 6) : 2) = (1, 3)."
+   },
+   {
+    "id": "m3c-m5",
+    "at": "simetric",
+    "sec": "simetric",
+    "t": "tf",
+    "q": "Simetricul lui A față de M este punctul A′ pentru care M este mijlocul lui AA′.",
+    "a": true,
+    "e": "Aceasta este definiția simetricului față de un punct."
+   },
+   {
+    "id": "m3c-m6",
+    "at": "simetric",
+    "sec": "simetric",
+    "t": "num",
+    "q": "Care este abscisa simetricului lui A(5, 2) față de M(1, 1)?",
+    "a": -3,
+    "e": "2 · 1 − 5 = –3."
+   },
+   {
+    "id": "m3c-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "A(0, 3) și B(4, 0). Cât este AB?",
+    "a": 5,
+    "e": "√(16 + 9) = 5."
+   },
+   {
+    "id": "m3c-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "Mijlocul unui segment are coordonatele egale cu suma coordonatelor capetelor.",
+    "a": false,
+    "e": "Are coordonatele egale cu media (suma : 2)."
+   },
+   {
+    "id": "m3c-1",
+    "at": "final",
+    "sec": "distanta",
+    "t": "num",
+    "q": "A(–1, 2) și B(3, 5). Cât este AB?",
+    "a": 5,
+    "e": "√(4² + 3²) = 5."
+   },
+   {
+    "id": "m3c-2",
+    "at": "final",
+    "sec": "distanta",
+    "t": "num",
+    "q": "A(1, 4) și B(1, 11). Cât este AB?",
+    "a": 7,
+    "e": "Segment vertical: |11 − 4| = 7."
+   },
+   {
+    "id": "m3c-3",
+    "at": "final",
+    "sec": "mijloc",
+    "t": "mcq",
+    "q": "Mijlocul segmentului AB, cu A(–4, 3) și B(2, –1), este:",
+    "o": [
+     "(–1, 1)",
+     "(–2, 2)",
+     "(–1, 2)",
+     "(3, –2)"
+    ],
+    "a": 0,
+    "e": "((–4 + 2) : 2, (3 − 1) : 2) = (–1, 1)."
+   },
+   {
+    "id": "m3c-4",
+    "at": "final",
+    "sec": "simetric",
+    "t": "mcq",
+    "q": "Simetricul punctului A(1, 3) față de B(–2, 1) este:",
+    "o": [
+     "(–1, 4)",
+     "(5, 1)",
+     "(–5, –1)",
+     "(–5, 1)"
+    ],
+    "a": 2,
+    "e": "x = 2 · (–2) − 1 = –5, y = 2 · 1 − 3 = –1."
+   },
+   {
+    "id": "m3c-5",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "A(0, 6), B(–8, 0), C(8, 0). Care este perimetrul triunghiului ABC?",
+    "a": 36,
+    "e": "AB = AC = √(64 + 36) = 10, BC = 16: 10 + 10 + 16 = 36."
+   },
+   {
+    "id": "m3c-6",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "A(0, 6), B(–8, 0), C(8, 0). Care este aria triunghiului ABC?",
+    "a": 48,
+    "e": "BC = 16, înălțimea din A este 6: 16 · 6 : 2 = 48."
+   },
+   {
+    "id": "m3c-7",
+    "at": "final",
+    "sec": "distanta",
+    "t": "tf",
+    "q": "Distanța dintre A(1, 1) și B(4, 5) este 7.",
+    "a": false,
+    "e": "AB = √(3² + 4²) = 5, nu 3 + 4."
+   },
+   {
+    "id": "m3c-8",
+    "at": "final",
+    "sec": "simetric",
+    "t": "match",
+    "q": "Potrivește, pentru A(2, 6) și B(8, 2).",
+    "pairs": [
+     [
+      "mijlocul lui AB",
+      "(5, 4)"
+     ],
+     [
+      "abscisa simetricului lui A față de B",
+      "14"
+     ],
+     [
+      "AB² = ",
+      "52"
+     ],
+     [
+      "ordonata simetricului lui A față de B",
+      "–2"
+     ]
+    ],
+    "e": "Mijloc: (5, 4). Simetric: x = 16 − 2 = 14, y = 4 − 6 = –2. AB² = 36 + 16 = 52."
+   }
+  ],
+  "unit": "matematica-7-u3"
+ },
  "dreptunghiul": {
   "title": "Dreptunghiul. Proprietăți",
   "subject": "Matematică",
@@ -60073,6 +60645,193 @@ window.BANK = {
    }
   ],
   "unit": "matematica-7-u5"
+ },
+ "organizarea-datelor": {
+  "title": "Recapitulare: Organizarea datelor",
+  "subject": "Matematică",
+  "url": "matematica-7/organizarea-datelor.html",
+  "q": [
+   {
+    "id": "m3z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "num",
+    "q": "card A = 4 și card B = 6. Cât este card(A × B)?",
+    "a": 24,
+    "e": "4 · 6 = 24."
+   },
+   {
+    "id": "m3z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Punctul P(0, 7) se află:",
+    "o": [
+     "pe Ox",
+     "pe Oy",
+     "în origine",
+     "nu se știe"
+    ],
+    "a": 1,
+    "e": "Abscisa 0 ⇒ pe Oy."
+   },
+   {
+    "id": "m3z-m3",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "num",
+    "q": "A(2, 0) și B(2, 9). Cât este AB?",
+    "a": 9,
+    "e": "Segment vertical: 9 − 0 = 9."
+   },
+   {
+    "id": "m3z-m4",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "tf",
+    "q": "Frecvența unei valori este numărul de apariții ale acelei valori.",
+    "a": true,
+    "e": "Aceasta este definiția frecvenței."
+   },
+   {
+    "id": "m3z-m5",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "num",
+    "q": "Mijlocul lui AB, cu A(0, 0) și B(8, 6), are abscisa:",
+    "a": 4,
+    "e": "(0 + 8) : 2 = 4."
+   },
+   {
+    "id": "m3z-m6",
+    "at": "sortare",
+    "sec": "sortare",
+    "t": "tf",
+    "q": "Într-o dependență funcțională, pot exista două săgeți care pornesc din același element din A.",
+    "a": false,
+    "e": "Fiecărui element din A i se asociază un unic element din B."
+   },
+   {
+    "id": "m3z-m7",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "Dacă x² + 9 = 25 și x > 0, cât este x?",
+    "a": 4,
+    "e": "x² = 16, x = 4."
+   },
+   {
+    "id": "m3z-m8",
+    "at": "test",
+    "sec": "test",
+    "t": "num",
+    "q": "Într-o clasă sunt 12 + 9 + 4 + 5 elevi și încă 2 fără sport. Câți elevi are clasa?",
+    "a": 32,
+    "e": "12 + 9 + 4 + 5 + 2 = 32."
+   },
+   {
+    "id": "m3z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "num",
+    "q": "A = {1, 2, 3} și B = {0, 5}. Câte elemente are B × A?",
+    "a": 6,
+    "e": "2 · 3 = 6."
+   },
+   {
+    "id": "m3z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Dacă (x, 5) = (–2, 5), atunci x este:",
+    "o": [
+     "5",
+     "–2",
+     "3",
+     "–5"
+    ],
+    "a": 1,
+    "e": "Elementele de pe aceleași poziții sunt egale."
+   },
+   {
+    "id": "m3z-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "num",
+    "q": "A(–3, 1) și B(3, 9). Cât este AB?",
+    "a": 10,
+    "e": "√(6² + 8²) = 10."
+   },
+   {
+    "id": "m3z-4",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Simetricul lui A(1, 1) față de M(2, 3) este:",
+    "o": [
+     "(3, 5)",
+     "(1, 3)",
+     "(0, –1)",
+     "(–3, –5)"
+    ],
+    "a": 0,
+    "e": "(2 · 2 − 1, 2 · 3 − 1) = (3, 5)."
+   },
+   {
+    "id": "m3z-5",
+    "at": "final",
+    "sec": "sortare",
+    "t": "tf",
+    "q": "Regula 1 → a, 1 → b de la A = {1} la B = {a, b} este dependență funcțională.",
+    "a": false,
+    "e": "Lui 1 i se asociază două elemente."
+   },
+   {
+    "id": "m3z-6",
+    "at": "final",
+    "sec": "sortare",
+    "t": "num",
+    "q": "În diagrama circulară a 500 de elevi, 24% aleg înotul. Câți elevi sunt?",
+    "a": 120,
+    "e": "24% din 500 = 120."
+   },
+   {
+    "id": "m3z-7",
+    "at": "final",
+    "sec": "test",
+    "t": "num",
+    "q": "A(x, 2) și B(0, 6), cu x > 0. Pentru ce x avem AB = 5?",
+    "a": 3,
+    "e": "x² + 16 = 25 ⇒ x = 3."
+   },
+   {
+    "id": "m3z-8",
+    "at": "final",
+    "sec": "test",
+    "t": "match",
+    "q": "Potrivește.",
+    "pairs": [
+     [
+      "card(A × B)",
+      "card A · card B"
+     ],
+     [
+      "mijlocul lui AB",
+      "media coordonatelor"
+     ],
+     [
+      "frecvența",
+      "numărul de apariții"
+     ],
+     [
+      "diagrama circulară",
+      "suma 100%"
+     ]
+    ],
+    "e": "Noțiunile de bază ale unității."
+   }
+  ],
+  "unit": "matematica-7-u3"
  },
  "paralelogramul": {
   "title": "Paralelogramul. Proprietăți",
@@ -61343,6 +62102,199 @@ window.BANK = {
   ],
   "unit": "matematica-7-u5"
  },
+ "produsul-cartezian": {
+  "title": "Produsul cartezian a două mulțimi nevide",
+  "subject": "Matematică",
+  "url": "matematica-7/produsul-cartezian.html",
+  "q": [
+   {
+    "id": "m3a-m1",
+    "at": "pereche",
+    "sec": "pereche",
+    "t": "tf",
+    "q": "Perechile ordonate (3, 7) și (7, 3) sunt egale.",
+    "a": false,
+    "e": "Ordinea contează: (a, b) = (c, d) doar dacă a = c și b = d."
+   },
+   {
+    "id": "m3a-m2",
+    "at": "pereche",
+    "sec": "pereche",
+    "t": "num",
+    "q": "Dacă (x, 4) = (6, 4), cât este x?",
+    "a": 6,
+    "e": "Elementele de pe aceeași poziție sunt egale, deci x = 6."
+   },
+   {
+    "id": "m3a-m3",
+    "at": "produs",
+    "sec": "produs",
+    "t": "mcq",
+    "q": "Dacă A = {1, 2} și B = {m}, atunci A × B este:",
+    "o": [
+     "{(m, 1), (m, 2)}",
+     "{(1, m), (2, m)}",
+     "{1, 2, m}",
+     "{(1, 2), (m, m)}"
+    ],
+    "a": 1,
+    "e": "Primul element din A, al doilea din B: (1, m), (2, m)."
+   },
+   {
+    "id": "m3a-m4",
+    "at": "produs",
+    "sec": "produs",
+    "t": "tf",
+    "q": "Dacă A ≠ B, atunci A × B = B × A.",
+    "a": false,
+    "e": "Perechile din B × A au primul element din B, deci mulțimile sunt diferite."
+   },
+   {
+    "id": "m3a-m5",
+    "at": "card",
+    "sec": "card",
+    "t": "num",
+    "q": "card A = 4 și card B = 5. Cât este card(A × B)?",
+    "a": 20,
+    "e": "4 · 5 = 20."
+   },
+   {
+    "id": "m3a-m6",
+    "at": "card",
+    "sec": "card",
+    "t": "num",
+    "q": "Câte elemente are A × A, dacă A are 6 elemente?",
+    "a": 36,
+    "e": "6 · 6 = 36."
+   },
+   {
+    "id": "m3a-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "A are 5 elemente, B are 8. Mulțimea A × B are:",
+    "o": [
+     "13 elemente",
+     "40 de elemente",
+     "58 de elemente",
+     "85 de elemente"
+    ],
+    "a": 1,
+    "e": "5 · 8 = 40."
+   },
+   {
+    "id": "m3a-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "card(A × B) = card(B × A).",
+    "a": true,
+    "e": "Ambele sunt m · n."
+   },
+   {
+    "id": "m3a-1",
+    "at": "final",
+    "sec": "pereche",
+    "t": "num",
+    "q": "Dacă (y, 9) = (–3, 9), cât este y?",
+    "a": -3,
+    "e": "y = –3."
+   },
+   {
+    "id": "m3a-2",
+    "at": "final",
+    "sec": "produs",
+    "t": "mcq",
+    "q": "Fie A = {0, 1} și B = {5}. Care este B × A?",
+    "o": [
+     "{(0, 5), (1, 5)}",
+     "{(5, 0), (5, 1)}",
+     "{(5, 5)}",
+     "{(0, 1)}"
+    ],
+    "a": 1,
+    "e": "Primul element din B, al doilea din A: (5, 0), (5, 1)."
+   },
+   {
+    "id": "m3a-3",
+    "at": "final",
+    "sec": "card",
+    "t": "num",
+    "q": "card A = 3 și card B = 9. Câte elemente are A × B?",
+    "a": 27,
+    "e": "3 · 9 = 27."
+   },
+   {
+    "id": "m3a-4",
+    "at": "final",
+    "sec": "card",
+    "t": "tf",
+    "q": "Dacă A are 3 elemente, atunci A × A are 6 elemente.",
+    "a": false,
+    "e": "Are 3 · 3 = 9 elemente."
+   },
+   {
+    "id": "m3a-5",
+    "at": "final",
+    "sec": "produs",
+    "t": "tf",
+    "q": "Perechea (5, 1) aparține lui A × B, unde A = {1, 2} și B = {5, 6}.",
+    "a": false,
+    "e": "Primul element, 5, nu este din A; (5, 1) aparține lui B × A."
+   },
+   {
+    "id": "m3a-6",
+    "at": "final",
+    "sec": "produs",
+    "t": "match",
+    "q": "Potrivește, pentru A = {1, 2} și B = {3}.",
+    "pairs": [
+     [
+      "A × B",
+      "{(1, 3), (2, 3)}"
+     ],
+     [
+      "B × A",
+      "{(3, 1), (3, 2)}"
+     ],
+     [
+      "card(A × B)",
+      "2"
+     ],
+     [
+      "card(A × A)",
+      "4"
+     ]
+    ],
+    "e": "Primul element vine din prima mulțime; cardinalele se înmulțesc."
+   },
+   {
+    "id": "m3a-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "A = {1, 3, 5} și B = {2, 4}. Câte perechi din A × B au primul element egal cu 3?",
+    "a": 2,
+    "e": "(3, 2) și (3, 4): cât are B."
+   },
+   {
+    "id": "m3a-8",
+    "at": "final",
+    "sec": "probleme",
+    "t": "mcq",
+    "q": "Cardul lui A × B este 15, iar B are 3 elemente. Câte elemente are A?",
+    "o": [
+     "5",
+     "12",
+     "18",
+     "45"
+    ],
+    "a": 0,
+    "e": "15 : 3 = 5."
+   }
+  ],
+  "unit": "matematica-7-u3"
+ },
  "proiectii-inaltimea": {
   "title": "Proiecții ortogonale pe o dreaptă. Teorema înălțimii",
   "subject": "Matematică",
@@ -62063,6 +63015,211 @@ window.BANK = {
    }
   ],
   "unit": "matematica-7-u6"
+ },
+ "sistem-axe": {
+  "title": "Sistemul de axe ortogonale. Reprezentarea punctelor",
+  "subject": "Matematică",
+  "url": "matematica-7/sistem-axe.html",
+  "q": [
+   {
+    "id": "m3b-m1",
+    "at": "reper",
+    "sec": "reper",
+    "t": "mcq",
+    "q": "Axa orizontală a unui sistem de axe ortogonale se numește:",
+    "o": [
+     "axa ordonatelor",
+     "axa absciselor",
+     "originea",
+     "bisectoarea"
+    ],
+    "a": 1,
+    "e": "Ox este axa absciselor, Oy este axa ordonatelor."
+   },
+   {
+    "id": "m3b-m2",
+    "at": "reper",
+    "sec": "reper",
+    "t": "tf",
+    "q": "Cele două axe ale reperului cartezian sunt perpendiculare.",
+    "a": true,
+    "e": "De aceea sistemul se numește ortogonal."
+   },
+   {
+    "id": "m3b-m3",
+    "at": "coordonate",
+    "sec": "coordonate",
+    "t": "mcq",
+    "q": "În punctul M(–2, 5), ordonata este:",
+    "o": [
+     "–2",
+     "5",
+     "3",
+     "–5"
+    ],
+    "a": 1,
+    "e": "A doua coordonată este ordonata."
+   },
+   {
+    "id": "m3b-m4",
+    "at": "coordonate",
+    "sec": "coordonate",
+    "t": "tf",
+    "q": "Punctele A(1, 4) și B(4, 1) coincid.",
+    "a": false,
+    "e": "Ordinea contează: (1, 4) ≠ (4, 1)."
+   },
+   {
+    "id": "m3b-m5",
+    "at": "axe",
+    "sec": "axe",
+    "t": "mcq",
+    "q": "Punctul N(0, –3) se află:",
+    "o": [
+     "pe axa Ox",
+     "pe axa Oy",
+     "în origine",
+     "pe niciuna dintre axe"
+    ],
+    "a": 1,
+    "e": "Abscisa este 0, deci N e pe Oy."
+   },
+   {
+    "id": "m3b-m6",
+    "at": "axe",
+    "sec": "axe",
+    "t": "num",
+    "q": "Punctul M(a, 0) cu a = 5 se află pe axa Ox. Care este ordonata lui M?",
+    "a": 0,
+    "e": "Pe Ox ordonata este 0."
+   },
+   {
+    "id": "m3b-m7",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Punctul P(k − 4, 3) se află pe axa Oy. Cât este k?",
+    "a": 4,
+    "e": "k − 4 = 0, deci k = 4."
+   },
+   {
+    "id": "m3b-m8",
+    "at": "probleme",
+    "sec": "probleme",
+    "t": "tf",
+    "q": "Originea sistemului de axe are coordonatele (0, 0).",
+    "a": true,
+    "e": "Ambele coordonate ale lui O sunt 0."
+   },
+   {
+    "id": "m3b-1",
+    "at": "final",
+    "sec": "coordonate",
+    "t": "mcq",
+    "q": "Cum se reprezintă punctul M(–3, 2)?",
+    "o": [
+     "3 la dreapta, 2 în sus",
+     "3 la stânga, 2 în sus",
+     "3 la stânga, 2 în jos",
+     "2 la stânga, 3 în sus"
+    ],
+    "a": 1,
+    "e": "Abscisa –3: 3 unități la stânga; ordonata 2: 2 în sus."
+   },
+   {
+    "id": "m3b-2",
+    "at": "final",
+    "sec": "axe",
+    "t": "num",
+    "q": "Punctul M(2m − 10, 7) se află pe axa Oy. Cât este m?",
+    "a": 5,
+    "e": "2m − 10 = 0, deci m = 5."
+   },
+   {
+    "id": "m3b-3",
+    "at": "final",
+    "sec": "axe",
+    "t": "mcq",
+    "q": "Care dintre puncte se află pe axa Ox?",
+    "o": [
+     "A(0, 6)",
+     "B(6, 0)",
+     "C(6, 6)",
+     "D(–6, 6)"
+    ],
+    "a": 1,
+    "e": "Pe Ox ordonata este 0: B(6, 0). A e pe Oy."
+   },
+   {
+    "id": "m3b-4",
+    "at": "final",
+    "sec": "reper",
+    "t": "tf",
+    "q": "Într-un reper cartezian putem folosi unități diferite pe cele două axe.",
+    "a": false,
+    "e": "Aceeași unitate pe ambele axe, altfel sistemul nu e un reper cartezian."
+   },
+   {
+    "id": "m3b-5",
+    "at": "final",
+    "sec": "coordonate",
+    "t": "match",
+    "q": "Potrivește, pentru M(–4, 6).",
+    "pairs": [
+     [
+      "abscisa lui M",
+      "–4"
+     ],
+     [
+      "ordonata lui M",
+      "6"
+     ],
+     [
+      "proiecția lui M pe Ox",
+      "punctul de coordonată –4"
+     ],
+     [
+      "proiecția lui M pe Oy",
+      "punctul de coordonată 6"
+     ]
+    ],
+    "e": "Abscisa e prima coordonată, ordonata a doua; proiecțiile pe axe au chiar aceste coordonate."
+   },
+   {
+    "id": "m3b-6",
+    "at": "final",
+    "sec": "axe",
+    "t": "tf",
+    "q": "Punctul O(0, 0) se află și pe Ox, și pe Oy.",
+    "a": true,
+    "e": "Are ordonata 0 și abscisa 0."
+   },
+   {
+    "id": "m3b-7",
+    "at": "final",
+    "sec": "probleme",
+    "t": "num",
+    "q": "Punctul A(5, 3a − 9) se află pe axa Ox. Cât este a?",
+    "a": 3,
+    "e": "3a − 9 = 0 ⇒ a = 3."
+   },
+   {
+    "id": "m3b-8",
+    "at": "final",
+    "sec": "coordonate",
+    "t": "mcq",
+    "q": "Punctul E(3, 0) se află:",
+    "o": [
+     "în dreapta originii, pe Ox",
+     "deasupra originii, pe Oy",
+     "în stânga originii",
+     "în origine"
+    ],
+    "a": 0,
+    "e": "Ordonata 0 ⇒ pe Ox; abscisa 3 > 0 ⇒ în dreapta lui O."
+   }
+  ],
+  "unit": "matematica-7-u3"
  },
  "tangente": {
   "title": "Tangente la cerc",
@@ -78928,4 +80085,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

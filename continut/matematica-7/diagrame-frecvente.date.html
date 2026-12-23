@@ -1,0 +1,129 @@
+<div class="lab" id="lab-dat">
+<h3>Laborator: aceleași date, trei desene</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<svg viewBox="0 0 400 300" role="img" aria-label="Notele unei clase afișate ca diagramă cu bare, diagramă circulară sau poligonul frecvențelor" style="max-width:560px;margin:0 auto;touch-action:none"></svg>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Aceleași 25 de note, aceleași frecvențe: se schimbă doar desenul. Atinge o bară, o felie sau un punct.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+
+const S = 34, OX = 200, OY = 150;
+const px = x => OX + S * x, py = y => OY - S * y;
+const sn = n => String(n).replace('-', '–');
+const pt = (x, y) => `(${sn(x)}, ${sn(y)})`;
+function plane() {
+  let g = '';
+  for (let i = -5; i <= 5; i++) g += `<line x1="${px(i)}" y1="0" x2="${px(i)}" y2="300" stroke="currentColor" stroke-opacity=".13"/>`;
+  for (let j = -4; j <= 4; j++) g += `<line x1="0" y1="${py(j)}" x2="400" y2="${py(j)}" stroke="currentColor" stroke-opacity=".13"/>`;
+  g += `<line x1="4" y1="${OY}" x2="394" y2="${OY}" stroke="currentColor" stroke-width="2.5"/><line x1="${OX}" y1="296" x2="${OX}" y2="6" stroke="currentColor" stroke-width="2.5"/>`;
+  g += `<path d="M394 ${OY} l-9 -5 v10z M${OX} 4 l-5 9 h10z" fill="currentColor"/>`;
+  for (let i = -5; i <= 5; i++) if (i) g += T(px(i), OY + 18, sn(i), 'font-size="16" text-anchor="middle" fill="currentColor"');
+  for (let j = -4; j <= 4; j++) if (j) g += T(OX - 7, py(j) + 5, sn(j), 'font-size="16" text-anchor="end" fill="currentColor"');
+  g += T(OX - 7, OY + 18, 'O', 'font-size="16" text-anchor="end" font-weight="700" fill="currentColor"');
+  g += T(386, OY - 8, 'x', 'font-size="16" font-weight="700" font-style="italic" fill="currentColor"') + T(OX + 10, 18, 'y', 'font-size="16" font-weight="700" font-style="italic" fill="currentColor"');
+  return g;
+}
+const P = (x, y, c = '#c1121f', r = 7) => `<circle cx="${px(x)}" cy="${py(y)}" r="${r}" fill="${c}"/>`;
+const L = (a, b, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${px(a[0])}" y1="${py(a[1])}" x2="${px(b[0])}" y2="${py(b[1])}" ${o}/>`;
+const snap = (svg, e) => { const q = svgPos(svg, e); return [Math.max(-5, Math.min(5, Math.round((q[0] - OX) / S))), Math.max(-4, Math.min(4, Math.round((OY - q[1]) / S)))]; };
+const ri = (a, b) => a + R(b - a + 1);
+
+const lab = document.getElementById('lab-dat'), svg = lab.querySelector('svg'), out = lab.querySelector('.out');
+
+const G = [4, 5, 6, 7, 8, 9, 10], F = [2, 3, 5, 6, 5, 3, 1], N = 25, COL = ['#c1121f', '#d4730a', '#e9b200', '#2a9d3f', '#0f6e78', '#0b4f8a', '#7a3db5'];
+let kind = 'bare', sel = -1, mode = 'ex';
+function bare() {
+  let g = '';
+  const x0 = 40, w = 48, h = 30;
+  for (let v = 0; v <= 6; v++) g += `<line x1="34" y1="${260 - v * h}" x2="394" y2="${260 - v * h}" stroke="currentColor" stroke-opacity=".15"/>` + T(30, 266 - v * h, v, 'font-size="16" text-anchor="end" fill="currentColor"');
+  G.forEach((n, i) => { const x = x0 + i * 50 + 3, hh = F[i] * h; g += `<rect x="${x}" y="${260 - hh}" width="${w - 6}" height="${hh}" fill="${COL[i]}" ${sel === i ? 'stroke="currentColor" stroke-width="4"' : ''} data-i="${i}" style="cursor:pointer"/>` + T(x + (w - 6) / 2, 284, n, 'font-size="16" text-anchor="middle" font-weight="700" fill="currentColor"'); });
+  return g;
+}
+function pie() {
+  let g = '', a0 = -Math.PI / 2;
+  G.forEach((n, i) => { const a1 = a0 + 2 * Math.PI * F[i] / N, big = a1 - a0 > Math.PI ? 1 : 0, c = [200, 150], r = 100;
+    const p0 = [c[0] + r * Math.cos(a0), c[1] + r * Math.sin(a0)], p1 = [c[0] + r * Math.cos(a1), c[1] + r * Math.sin(a1)], am = (a0 + a1) / 2;
+    g += `<path d="M200 150 L${p0[0]} ${p0[1]} A${r} ${r} 0 ${big} 1 ${p1[0]} ${p1[1]}Z" fill="${COL[i]}" ${sel === i ? 'stroke="currentColor" stroke-width="4"' : 'stroke="var(--bg,#fff)" stroke-width="2"'} data-i="${i}" style="cursor:pointer"/>`;
+    g += T(200 + 128 * Math.cos(am), 156 + 128 * Math.sin(am), n + ': ' + F[i] * 4 + '%', 'font-size="16" font-weight="700" text-anchor="middle" fill="currentColor"');
+    a0 = a1; });
+  return g;
+}
+function poli() {
+  let g = '', x0 = 50, h = 30;
+  for (let v = 0; v <= 6; v++) g += `<line x1="34" y1="${260 - v * h}" x2="394" y2="${260 - v * h}" stroke="currentColor" stroke-opacity=".15"/>` + T(30, 266 - v * h, v, 'font-size="16" text-anchor="end" fill="currentColor"');
+  const pts = G.map((n, i) => [x0 + i * 50, 260 - F[i] * h]);
+  g += `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="#0f6e78" stroke-width="4" stroke-linejoin="round"/>`;
+  pts.forEach((p, i) => g += `<circle cx="${p[0]}" cy="${p[1]}" r="${sel === i ? 10 : 7}" fill="${COL[i]}" data-i="${i}" style="cursor:pointer"/>` + T(p[0], 284, G[i], 'font-size="16" text-anchor="middle" font-weight="700" fill="currentColor"'));
+  return g;
+}
+function show() {
+  svg.innerHTML = kind === 'bare' ? bare() : kind === 'pie' ? pie() : poli();
+  svg.querySelectorAll('[data-i]').forEach(e => e.addEventListener('click', () => { sel = +e.dataset.i; show(); }));
+  const tabs = `<div class="tabs">${[['bare', 'Diagrama cu bare'], ['pie', 'Diagrama circulară'], ['poli', 'Poligonul frecvențelor']].map(k => `<button data-k="${k[0]}" aria-pressed="${kind === k[0]}">${k[1]}</button>`).join('')}</div>`;
+  const info = sel < 0 ? 'Atinge o bară, o felie sau un punct.' : `Nota <b>${G[sel]}</b>: frecvența este <b>${F[sel]}</b> (au luat-o ${F[sel]} elevi din 25, adică <b>${F[sel] * 4}%</b>).`;
+  out.innerHTML = tabs + `<p>${info}</p><p class="src">Clasa are 25 de elevi: 2 + 3 + 5 + 6 + 5 + 3 + 1 = 25.</p>`;
+  out.querySelectorAll('[data-k]').forEach(b => b.onclick = () => { kind = b.dataset.k; show(); });
+}
+const QS = [
+  ['Vrei să vezi imediat <b>care notă a fost luată de cei mai mulți</b> elevi. Ce alegi?', 0, 'Barele se compară ușor după înălțime: cea mai înaltă arată maximul.'],
+  ['Vrei să arăți ce <b>procent</b> din clasă a luat fiecare notă. Ce alegi?', 1, 'Diagrama circulară arată părțile unui întreg, deci procentele.'],
+  ['Vrei să arăți <b>frecvența</b> fiecărei note și cum urcă și coboară de la o notă la alta. Ce alegi?', 2, 'Poligonul frecvențelor unește punctele (notă, frecvență) prin segmente.'],
+  ['Vrei să compari rapid <b>patru sporturi</b> după numărul de elevi. Ce alegi?', 0, 'Pentru comparații între categorii, bare.'],
+  ['Vrei să arăți ce parte din buget se duce pe mâncare, haine și transport. Ce alegi?', 1, 'Părți dintr-un întreg: diagrama circulară.']
+];
+function gen(i) {
+  if (i % 2 === 0) { const [q, a, e] = QS[(i / 2) % QS.length]; return {q, o: ['diagrama cu bare', 'diagrama circulară', 'poligonul frecvențelor'], a, e}; }
+  const t = (i - 1) / 2 % 3, n = ri(0, 6);
+  if (t === 0) { const ans = F.slice(4).reduce((s, x) => s + x, 0); return {q: 'Câți elevi au luat <b>cel puțin 8</b>? (clasa din laborator)', ...opts(ans, [F[4], F[4] + F[5], ans + 1, 25 - ans]), e: '5 + 3 + 1 = 9 elevi (notele 8, 9, 10).'}; }
+  if (t === 1) { return {q: 'Ce procent din clasă a luat nota 7?', ...opts('24%', ['6%', '20%', '25%', '12%']), e: '6 din 25 înseamnă 6 · 4 = 24%.'}; }
+  return {q: 'Care este nota cu cea mai mare frecvență?', ...opts('7', ['6', '8', '10', '5']), e: 'Nota 7 a fost luată de 6 elevi, mai mulți decât oricare alta.'};
+}
+modes(lab, m => { mode = m; if (m === 'ex') show(); else { kind = 'bare'; sel = -1; svg.innerHTML = bare(); quizRunner(out, gen); } });
+show();
+
+}
+</script>

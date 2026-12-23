@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recapitulare: Organizarea datelor – Matematică clasa a VII-a, lecție interactivă</title>
+<meta name="description" content="Recapitulare pentru unitatea Elemente de organizare a datelor, matematică clasa a VII-a: produs cartezian, sistem de axe ortogonale, distanța dintre două puncte, mijlocul unui segment, dependențe funcționale, diagrame și frecvențe, cu exemple rezolvate și teste recapitulative.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-7/organizarea-datelor.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-7/organizarea-datelor.html">
+<meta property="og:title" content="Recapitulare: Organizarea datelor – Matematică clasa a VII-a, lecție interactivă">
+<meta property="og:description" content="Recapitulare pentru unitatea Elemente de organizare a datelor, matematică clasa a VII-a: produs cartezian, sistem de axe ortogonale, distanța dintre două puncte, mijlocul unui segment, dependențe funcționale, diagrame și frecvențe, cu exemple rezolvate și teste recapitulative.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="organizarea-datelor">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 7</a><nav><a href="#tabel">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 3 · Recapitulare</p>
+<h1>Poți rezolva tot testul de la finalul unității 3, fără manual?</h1>
+<p>Aici strângi tot ce ai învățat în unitate: <strong>produsul cartezian</strong>, <strong>sistemul de axe</strong>, <strong>distanța, mijlocul și simetricul</strong>, <strong>dependențele funcționale</strong> și <strong>diagramele</strong>. Apoi încerci testele recapitulative, cu notă.</p>
+<div class="meta"><span>cam 40 de minute</span><span>8 întrebări de verificare</span><span>după programa și manualul de clasa a VII-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="group" aria-label="Un sistem de axe cu trei puncte unite într-un triunghi și, alături, trei bare de diagramă">
+<g stroke="#fff" stroke-width="3" fill="none" opacity=".7"><path d="M40 300H230M70 340V70"/></g>
+<path d="M100 270L190 270L145 150Z" fill="rgba(255,255,255,.18)" stroke="#fff" stroke-width="5" stroke-linejoin="round"/>
+<g fill="#ffd166"><circle cx="100" cy="270" r="8"/><circle cx="190" cy="270" r="8"/><circle cx="145" cy="150" r="8"/></g>
+<g fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3"><rect x="260" y="230" width="30" height="70"/><rect x="300" y="170" width="30" height="130"/><rect x="340" y="200" width="30" height="100"/></g>
+<g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle"><text x="150" y="60" fill="#ffd166" class="parte" tabindex="0" role="button" aria-expanded="false" data-dt="Unitatea 3" data-dd="Unitatea cuprinde două lecții: produsul cartezian cu reperul cartezian și dependențele funcționale cu diagramele.">Unitatea 3</text><text x="200" y="372">Organizarea datelor</text></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#tabel">Tabelul noțiunilor</a><a href="#sortare">Sortare</a><a href="#test">Testul</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Care dintre afirmații este adevărată pentru orice mulțimi nevide finite A și B?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>A × B = B × A</span></button><button type="button" data-k="b"><span class="k">b</span><span>card(A × B) = card(B × A)</span></button><button type="button" data-k="c"><span class="k">c</span><span>card(A × B) = card A + card B</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b)</strong> card(A × B) = card A · card B = card(B × A). Dar A × B și B × A <strong>nu</strong> sunt în general egale (perechile sunt ordonate), iar cardinalul se <strong>înmulțește</strong>, nu se adună.</p>
+</details>
+</div>
+
+<h2 id="tabel">Tot ce trebuie să știi</h2>
+<div class="cards"><div><b>Perechea ordonată</b>(a, b) = (c, d) ⇔ a = c și b = d.</div><div><b>Produsul cartezian</b>A × B = {(a, b) | a ∈ A, b ∈ B}; card(A × B) = card A · card B.</div><div><b>Reperul cartezian</b>Ox (abscisele), Oy (ordonatele); M(a, b); pe Ox ordonata e 0, pe Oy abscisa e 0.</div><div><b>Distanța</b>AB = √((x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)²).</div><div><b>Mijlocul</b>M((x<sub>A</sub> + x<sub>B</sub>) : 2, (y<sub>A</sub> + y<sub>B</sub>) : 2); simetricul: x<sub>A′</sub> = 2x<sub>M</sub> − x<sub>A</sub>.</div><div><b>Dependența funcțională</b>din fiecare element din A pornește exact o săgeată; tabel, diagramă, grafic.</div><div><b>Date</b>frecvența, bare, cerc (100%), poligonul frecvențelor, media.</div></div>
+
+<div class="mini" data-at="tabel"></div>
+
+
+<h2 id="sortare">Ce formulă pentru ce?</h2>
+<div class="lab sortare" id="sort-organizarea-datelor-1" data-cfg="{&quot;seturi&quot;: [{&quot;titlu&quot;: &quot;&quot;, &quot;cutii&quot;: [&quot;Produsul cartezian&quot;, &quot;Reperul și distanța&quot;, &quot;Dependențe și date&quot;], &quot;carti&quot;: [[&quot;card(A × B) = m · n&quot;, 0, &quot;Cardinalul produsului se obține prin înmulțire.&quot;], [&quot;(a, b) = (c, d) ⇒ a = c și b = d&quot;, 0, &quot;Egalitatea perechilor ordonate.&quot;], [&quot;A × B ≠ B × A&quot;, 0, &quot;Ordinea elementelor într-o pereche contează.&quot;], [&quot;AB² = (x&lt;sub&gt;B&lt;/sub&gt; − x&lt;sub&gt;A&lt;/sub&gt;)² + (y&lt;sub&gt;B&lt;/sub&gt; − y&lt;sub&gt;A&lt;/sub&gt;)²&quot;, 1, &quot;Teorema lui Pitagora în reper.&quot;], [&quot;x&lt;sub&gt;M&lt;/sub&gt; = (x&lt;sub&gt;A&lt;/sub&gt; + x&lt;sub&gt;B&lt;/sub&gt;) : 2&quot;, 1, &quot;Mijlocul unui segment.&quot;], [&quot;punctul M(a, 0) este pe axa Ox&quot;, 1, &quot;Un punct pe Ox are ordonata 0.&quot;], [&quot;fiecărui element din A i se asociază unul singur din B&quot;, 2, &quot;Definiția dependenței funcționale.&quot;], [&quot;frecvența = de câte ori apare o valoare&quot;, 2, &quot;Noțiune din organizarea datelor.&quot;], [&quot;suma felilor este 100%&quot;, 2, &quot;Diagrama circulară reprezintă un întreg.&quot;], [&quot;poligonul frecvențelor&quot;, 2, &quot;Unește punctele (valoare, frecvență).&quot;]]}], &quot;runda&quot;: null}">
+<h3>Laborator: Din ce lecție vine?</h3>
+<div class="s-fisa"><div class="cards"><div><b>Produsul cartezian</b><span data-e="Cardinalul produsului se obține prin înmulțire.">card(A × B) = m · n</span><br><span data-e="Egalitatea perechilor ordonate.">(a, b) = (c, d) ⇒ a = c și b = d</span><br><span data-e="Ordinea elementelor într-o pereche contează.">A × B ≠ B × A</span></div><div><b>Reperul și distanța</b><span data-e="Teorema lui Pitagora în reper.">AB² = (x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)²</span><br><span data-e="Mijlocul unui segment.">x<sub>M</sub> = (x<sub>A</sub> + x<sub>B</sub>) : 2</span><br><span data-e="Un punct pe Ox are ordonata 0.">punctul M(a, 0) este pe axa Ox</span></div><div><b>Dependențe și date</b><span data-e="Definiția dependenței funcționale.">fiecărui element din A i se asociază unul singur din B</span><br><span data-e="Noțiune din organizarea datelor.">frecvența = de câte ori apare o valoare</span><br><span data-e="Diagrama circulară reprezintă un întreg.">suma felilor este 100%</span><br><span data-e="Unește punctele (valoare, frecvență).">poligonul frecvențelor</span></div></div></div>
+<p class="src" style="margin:8px 0 0">La test, recunoașterea lecției te ajută să alegi repede formula potrivită.</p>
+</div>
+
+<div class="lab" id="lab-at">
+<h3>Laborator de recapitulare: atelierul unității</h3>
+<div class="out" aria-live="polite"></div>
+<p class="src" style="margin-bottom:0">Întrebări amestecate din toată unitatea; de fiecare dată altele.</p>
+</div>
+<script>
+{
+const f1 = x => String(Math.round(x * 10) / 10).replace('.', ',');
+const f2 = x => String(Math.round(x * 100) / 100).replace('.', ',');
+const T = (x, y, s, o = '') => `<text x="${x}" y="${y}" ${o}>${s}</text>`;
+const OK = s => `<span style="color:var(--good)">✔ ${s}</span>`, NO = s => `<span style="color:var(--bad)">✘ ${s}</span>`;
+const rad = d => d * Math.PI / 180;
+const dot = (p, c = 'currentColor', rr = 6) => `<circle cx="${p[0]}" cy="${p[1]}" r="${rr}" fill="${c}"/>`;
+const line = (P, Q, o = 'stroke="currentColor" stroke-width="3"') => `<line x1="${P[0]}" y1="${P[1]}" x2="${Q[0]}" y2="${Q[1]}" ${o}/>`;
+const NM = 'font-size="18" font-weight="700" fill="currentColor"';
+function svgPos(svg, e) { const p = svg.createSVGPoint(); p.x = e.clientX; p.y = e.clientY; const q = p.matrixTransform(svg.getScreenCTM().inverse()); return [q.x, q.y]; }
+function dragger(svg, getPts, onMove) {
+  let act = -1;
+  svg.addEventListener('pointerdown', e => { const q = svgPos(svg, e); let best = -1, bd = 34; getPts().forEach((p, i) => { const d = Math.hypot(p[0] - q[0], p[1] - q[1]); if (d < bd) { bd = d; best = i; } }); if (best < 0) return; act = best; svg.setPointerCapture(e.pointerId); e.preventDefault(); });
+  svg.addEventListener('pointermove', e => { if (act < 0) return; onMove(act, svgPos(svg, e)); });
+  const up = () => { act = -1; };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+}
+function modes(lab, fn) { lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); fn(b.dataset.m); })); }
+function quizRunner(el, gen, onShow) {
+  let i = 0;
+  function ask() {
+    const it = gen(i); if (onShow) onShow(it);
+    el.innerHTML = `<b>Întrebarea ${i + 1}.</b> ${it.q}<div class="tabs" style="margin-top:8px">${it.o.map((o, k) => `<button data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div>`;
+    el.querySelectorAll('[data-k]').forEach(b => b.onclick = () => {
+      const fb = el.querySelector('.fb'); if (fb.dataset.done) return; fb.dataset.done = 1;
+      const ok = +b.dataset.k === it.a; b.style.borderColor = ok ? 'var(--good)' : 'var(--bad)';
+      fb.innerHTML = (ok ? OK('Corect.') : NO(`Răspunsul corect: ${it.o[it.a]}.`)) + ' ' + it.e + ' <button data-nx>Următoarea</button>';
+      fb.querySelector('[data-nx]').onclick = () => { i++; ask(); };
+    });
+  }
+  ask();
+}
+const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function opts(ans, wrong) { ans = String(ans); const o = shuffle([ans, ...wrong.map(String).filter((w, i, a) => w !== ans && a.indexOf(w) === i).slice(0, 3)]); return {o, a: o.indexOf(ans)}; }
+const R = n => Math.floor(Math.random() * n);
+const pick = a => a[R(a.length)];
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+const fr = (a, b) => { const g = gcd(a, b); return `${a / g}/${b / g}`; };
+const sq = (P, a, b, s = 14) => {
+  const u = [a[0] - P[0], a[1] - P[1]], v = [b[0] - P[0], b[1] - P[1]], lu = Math.hypot(...u), lv = Math.hypot(...v);
+  const p1 = [P[0] + u[0] / lu * s, P[1] + u[1] / lu * s], p2 = [P[0] + v[0] / lv * s, P[1] + v[1] / lv * s], p3 = [p1[0] + v[0] / lv * s, p1[1] + v[1] / lv * s];
+  return `<path d="M${p1[0]} ${p1[1]} L${p3[0]} ${p3[1]} L${p2[0]} ${p2[1]}" fill="none" stroke="#c1121f" stroke-width="2"/>`;
+};
+
+const lab = document.getElementById('lab-at'), out = lab.querySelector('.out');
+const ri = (a, b) => a + R(b - a + 1), sn = n => String(n).replace('-', '–'), pt = (x, y) => `(${sn(x)}, ${sn(y)})`;
+const GEN = [
+  () => { const m = ri(2, 7), n = ri(2, 7); return {q: `A are ${m} elemente, B are ${n}. Câte elemente are A × B?`, ...opts(m * n, [m + n, m * n + m, m * m, m * n - 1]), e: `${m} · ${n} = ${m * n}.`}; },
+  () => { const x = ri(1, 4), y = ri(-3, 3); return {q: `Dacă (x, ${sn(y)}) = (${x}, ${sn(y)}), cât este x?`, ...opts(x, [y, x + 1, -x, 0]), e: 'Perechile ordonate sunt egale când au egale elementele de pe aceleași poziții: x = ' + x + '.'}; },
+  () => { const a = ri(-4, 4), b = ri(-3, 3); return {q: `Care este abscisa punctului M${pt(a, b)}?`, ...opts(sn(a), [sn(b), sn(-a), '0', sn(a + 1)]), e: 'Abscisa este primul număr din pereche.'}; },
+  () => { const [dx, dy] = pick([[3, 4], [6, 8], [5, 12], [8, 6], [9, 12]]), a = ri(-3, 3), b = ri(-3, 3), d = Math.hypot(dx, dy); return {q: `A${pt(a, b)} și B${pt(a + dx, b + dy)}. Cât este AB?`, ...opts(d, [dx + dy, d + 1, d * d, dy]), e: `AB = √(${dx}² + ${dy}²) = √${dx * dx + dy * dy} = ${d}.`}; },
+  () => { const a = ri(-4, 0), b = ri(-3, 0), m = [ri(1, 3), ri(1, 3)]; return {q: `Mijlocul segmentului cu capetele A${pt(a, b)} și B${pt(a + 2 * m[0], b + 2 * m[1])} este:`, ...opts(pt(a + m[0], b + m[1]), [pt(m[0], m[1]), pt(a + 2 * m[0], b + 2 * m[1]), pt(a + m[0] + 1, b + m[1]), pt(b + m[1], a + m[0])]), e: 'Media absciselor și media ordonatelor.'}; },
+  () => { const k = ri(2, 5), x = ri(2, 6); return {q: `Un kilogram de caise costă ${k} lei. Cât costă ${x} kg?`, ...opts(k * x, [k + x, k * x + k, x, k * x - 1]), e: `y = ${k}x = ${k} · ${x} = ${k * x} lei.`}; },
+  () => { const n = pick([20, 25, 40, 50]), p = pick([10, 20, 30, 40]); return {q: `Într-o diagramă circulară, ${p}% din ${n * 10} de elevi aleg fotbalul. Câți sunt?`, ...opts(n * p / 10, [n * p, p, n, n * 10 - p]), e: `${p}% din ${n * 10} = ${n * p / 10}.`}; },
+  () => ({q: 'Care reprezentare arată cel mai bine <b>procentele</b> din întreg?', o: ['diagrama circulară', 'diagrama cu bare', 'poligonul frecvențelor'], a: 0, e: 'Părți dintr-un întreg: diagrama circulară.'})
+];
+let bag = [];
+quizRunner(out, () => { if (!bag.length) bag = shuffle([...GEN.keys()]); return GEN[bag.pop()](); });
+}
+</script>
+
+
+<div class="mini" data-at="sortare"></div>
+
+
+<h2 id="test">Cum arată testul</h2>
+<p>Testul de la finalul unității are exerciții cu <strong>alegere</strong> (egalitatea perechilor, cardinalul produsului), <strong>completare</strong> (coordonatele unui punct, un tabel de preț, un procent dintr-o diagramă), <strong>adevărat/fals</strong> pe un grafic și <strong>probleme</strong> cu rezolvare completă: A × B și B × A, puncte în reper, distanțe, o distanță dată.</p>
+<div class="box rez"><h3>Exemplu rezolvat: un capăt necunoscut</h3><p>Fie A(x, 1) și B(0, 4). Află x pentru care AB = 5.</p><ol class="rez-pasi"><li>AB² = (0 − x)² + (4 − 1)² = x² + 9.</li><li>Din AB = 5 obții x² + 9 = 25, deci x² = 16.</li><li>Rezultă <strong>x = 4</strong> sau <strong>x = –4</strong> (ambele convin).</li></ol></div>
+
+<div class="box randul" data-ok="30" data-tip="num"><h3>Rândul tău: un tabel de frecvențe</h3><p>Într-o clasă, 7 elevi fac baschet, 10 fotbal, 5 handbal și 3 volei; ceilalți 5 nu fac niciun sport. Câți elevi are clasa?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Adună toate grupurile, inclusiv elevii fără sport.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>7 + 10 + 5 + 3 + 5 = <strong>30</strong> de elevi.</p><p><b>Răspuns: 30</b></p></details></div>
+<p>Treci acum la testele cu notă, 10 variante a câte 10 întrebări:</p>
+<div class="box"><h3>Testele recapitulative</h3><p><strong><a href="teste-u3.html">Teste recapitulative, unitatea 3</a></strong>: 10 teste a câte 10 întrebări, cu notă de la 1 la 10.</p></div>
+
+<div class="mini" data-at="test"></div>
+
+
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li><strong>(a, b) = (c, d)</strong> ⇔ <strong>a = c</strong> și <strong>b = d</strong>; <strong>card(A × B) = card A · card B</strong>.</li>
+<li><strong>M(a, b)</strong>: abscisa a pe <strong>Ox</strong>, ordonata b pe <strong>Oy</strong>; pe Ox ordonata este 0, pe Oy abscisa este 0.</li>
+<li><strong>AB = √((x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)²)</strong>; mijlocul = <strong>media</strong> coordonatelor.</li>
+<li><strong>Dependență funcțională</strong>: din <strong>fiecare</strong> element din A pornește <strong>o singură</strong> săgeată.</li>
+<li><strong>Diagrama circulară</strong> (100%) pentru procente, <strong>barele</strong> pentru comparații, <strong>poligonul frecvențelor</strong> pentru frecvențe.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> ⇔ <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>(a, b) = (c, d)</strong> ⇔ <strong>a = c</strong> și <strong>b = d</strong>; <strong>card(A × B) = card A · card B</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: abscisa a pe <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, ordonata b pe <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; pe Ox ordonata este 0, pe Oy abscisa este 0.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>M(a, b)</strong>: abscisa a pe <strong>Ox</strong>, ordonata b pe <strong>Oy</strong>; pe Ox ordonata este 0, pe Oy abscisa este 0.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>; mijlocul = <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> coordonatelor.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>AB = √((x<sub>B</sub> − x<sub>A</sub>)² + (y<sub>B</sub> − y<sub>A</sub>)²)</strong>; mijlocul = <strong>media</strong> coordonatelor.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: din <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> element din A pornește <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> săgeată.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Dependență funcțională</strong>: din <strong>fiecare</strong> element din A pornește <strong>o singură</strong> săgeată.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> (100%) pentru procente, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> pentru comparații, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> pentru frecvențe.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Diagrama circulară</strong> (100%) pentru procente, <strong>barele</strong> pentru comparații, <strong>poligonul frecvențelor</strong> pentru frecvențe.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„card(A × B) = card A + card B.”</s> <strong>Cardinalul se obține <strong>înmulțind</strong>.</strong></li>
+<li><s>„Mijlocul are coordonatele diferențelor.”</s> <strong>Mijlocul are coordonatele <strong>mediilor</strong> coordonatelor capetelor.</strong></li>
+<li><s>„Din orice element din A pot porni mai multe săgeți.”</s> <strong>Într-o dependență funcțională, din fiecare element din A pornește <strong>exact o</strong> săgeată.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u3.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 3).</p>
+
+<a class="urm" href="patrulaterul-convex.html"><small>Lecția următoare · unitatea 4</small><b>Patrulaterul convex. Suma măsurilor unghiurilor unui patrulater convex →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a VII-a, Unitatea 3, „Recapitulare și evaluare”.</li>
+</ul>
+</article>
+
+<aside>
+<div class="side"><h3>Cuvinte de știut</h3>
+<dl class="gl">
+<dt>produs cartezian</dt><dd>mulțimea tuturor perechilor ordonate cu primul element din A și al doilea din B</dd>
+<dt>reper cartezian</dt><dd>două axe perpendiculare cu aceeași origine și aceeași unitate</dd>
+<dt>frecvență</dt><dd>numărul care arată de câte ori apare o valoare</dd>
+</dl></div>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a VII-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de matematică.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="diagrame-frecvente.html">Lecția anterioară: Diagrame și poligonul frecvențelor</a> · <a href="teste-u3.html">Teste recapitulative: unitatea 3</a></div></footer>
+
+<script src="../sortare.js"></script>
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

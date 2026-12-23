@@ -1,0 +1,40 @@
+<div class="lab pasi" id="anim-ax">
+<h3>Animație: cum găsești punctul M(3, 2)</h3>
+<svg viewBox="0 0 400 300" role="img" aria-label="În sistemul xOy se duc o verticală prin 3 de pe Ox și o orizontală prin 2 de pe Oy; unde se taie, apare punctul M(3, 2)">
+<g id="ax-desen" font-family="Georgia,serif"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Desen făcut pentru această pagină.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const g = document.getElementById('ax-desen'), u = Pasi.unelte(g);
+const S = 40, OX = 100, OY = 230, px = x => OX + S * x, py = y => OY - S * y;
+const ln = (x1, y1, x2, y2, at = {}) => u.el('line', Object.assign({x1, y1, x2, y2, stroke: 'currentColor', 'stroke-width': 2.5}, at));
+const tx = (x, y, t, at = {}) => u.el('text', Object.assign({x, y, 'font-size': 16, fill: 'currentColor', 'text-anchor': 'middle'}, at), t);
+for (let i = 1; i <= 7; i++) ln(px(i), 20, px(i), 250, {'stroke-opacity': .12, 'stroke-width': 1});
+for (let j = 1; j <= 5; j++) ln(60, py(j), 390, py(j), {'stroke-opacity': .12, 'stroke-width': 1});
+ln(60, OY, 392, OY); ln(OX, 252, OX, 12);
+u.el('path', {d: `M392 ${OY} l-9 -5 v10z M${OX} 10 l-5 9 h10z`, fill: 'currentColor'});
+for (let i = 1; i <= 7; i++) tx(px(i), OY + 20, i);
+for (let j = 1; j <= 5; j++) tx(OX - 12, py(j) + 5, j, {'text-anchor': 'end'});
+tx(OX - 12, OY + 20, 'O', {'text-anchor': 'end', 'font-weight': 700}); tx(384, OY - 8, 'x', {'font-style': 'italic', 'font-weight': 700}); tx(OX + 12, 22, 'y', {'font-style': 'italic', 'font-weight': 700});
+u.el('circle', {cx: px(3), cy: OY, r: 7, fill: '#0b4f8a', 'data-p': 'a1'});
+ln(px(3), OY, px(3), py(2), {stroke: '#0b4f8a', 'stroke-width': 3, 'stroke-dasharray': '7 5', 'data-p': 'v'});
+u.el('circle', {cx: OX, cy: py(2), r: 7, fill: '#d4730a', 'data-p': 'b1'});
+ln(OX, py(2), px(3), py(2), {stroke: '#d4730a', 'stroke-width': 3, 'stroke-dasharray': '7 5', 'data-p': 'h'});
+u.el('circle', {cx: px(3), cy: py(2), r: 9, fill: '#c1121f', 'data-p': 'M'});
+tx(px(3) + 40, py(2) - 12, 'M(3, 2)', {'font-weight': 700, fill: '#c1121f', 'data-p': 'M'});
+tx(px(3), OY + 40, 'abscisa 3', {fill: '#0b4f8a', 'font-weight': 700, 'data-p': 'a1'});
+tx(OX - 12, py(2) - 14, 'ordonata 2', {fill: '#d4730a', 'font-weight': 700, 'text-anchor': 'start', 'data-p': 'b1'});
+Pasi.porneste(document.getElementById('anim-ax'), {
+  start: {a1: {o: 0}, v: {o: 0}, b1: {o: 0}, h: {o: 0}, M: {o: 0}},
+  pasi: [
+    { titlu: 'Sistemul xOy', text: 'Ai axa <b>Ox</b> (orizontală) și axa <b>Oy</b> (verticală), perpendiculare în <b>O</b>, cu aceeași unitate. Vrei să reprezinți perechea <b>(3, 2)</b>.' },
+    { titlu: 'Abscisa', text: 'Marchezi <b>3</b> pe axa Ox și duci prin el <b>dreapta verticală</b>, paralelă cu Oy.', fa: {a1: {o: 1}, v: {o: 1}} },
+    { titlu: 'Ordonata', text: 'Marchezi <b>2</b> pe axa Oy și duci prin el <b>dreapta orizontală</b>, paralelă cu Ox.', fa: {b1: {o: 1}, h: {o: 1}} },
+    { titlu: 'Intersecția', text: 'Cele două drepte se taie într-un singur punct: <b>M(3, 2)</b>. Numărul 3 este abscisa lui M, numărul 2 este ordonata.', fa: {M: {o: 1}} },
+  ]
+});
+}
+</script>
