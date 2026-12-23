@@ -8,6 +8,7 @@ descriere: Forțe, lucru mecanic, energie, echilibru, fluide și sunet, cu calcu
 manual: E:\AI_Work\Manuale_Alternative\Input\Fizica_7 (pe calculatorul lui Ciprian)
 unitati:
   - titlu: Concepte și modele matematice de studiu în fizică
+    lectii: [marimi-fenomene, etapele-experimentului, functii-trigonometrice, marimi-scalare, marimi-vectoriale, concepte-modele-recap]
   - titlu: Interacțiuni
     lectii: [interactiunea, forta-interactiune, principiul-inertiei, actiune-reactiune, exemple-forte, dinamometrul, forte-multiple, compunerea-fortelor, regula-poligonului, plan-inclinat, interactiuni-recap]
   - titlu: Lucrul mecanic. Energie
