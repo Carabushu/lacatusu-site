@@ -1,0 +1,149 @@
+slug: evaluation-delf-a2
+titlu: "Évaluation 3 : entraînement au DELF A2"
+eticheta: "Limba franceză · Unitatea 6 · Evaluare 3"
+intrebare: "Cum arată un examen DELF A2 și cum te antrenezi pas cu pas pentru cele patru probe?"
+intro: "Pagina **Évaluation 3** din manual e un antrenament pentru examenul **DELF A2**: **ascultare**, **vorbit**, **citit** și **scris**. Aici înveți cum arată fiecare probă, ce strategie folosești și exersezi pe exemple scrise de noi."
+durata: cam 30 de minute
+descriere: "Antrenament DELF A2 în franceză, clasa a VII-a: compréhension de l’oral, production orale, compréhension des écrits, production écrite, strategii, model de e-mail de 80–90 de cuvinte și exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎧</text><text x="290" y="150" font-size="90" text-anchor="middle">🗣️</text><text x="110" y="300" font-size="90" text-anchor="middle">📖</text><text x="290" y="300" font-size="90" text-anchor="middle">✍️</text></svg>
+ghiceste:
+  intrebare: "Câte puncte are fiecare dintre cele 4 probe ale evaluării din manual?"
+  variante: "a) 10 · b) 25 · c) 50"
+  raspuns: |
+    **b) 25 de puncte** pe probă, 100 în total: ascultare, vorbit, citit, scris. La examenul DELF A2 oficial, se promovează cu cel puțin 50 din 100.
+sectiuni:
+- id: format
+  titlu: "Les quatre épreuves"
+  toc: Cele patru probe
+  md: |
+    | Proba | Ce faci | Puncte |
+    |---|---|---|
+    | *Compréhension de l'oral* | asculți un mesaj vocal și un dialog, bifezi răspunsuri | 25 (12 + 8 + 5) |
+    | *Production orale* | vorbești despre natură: peisaje, plante, animale, activități | 25 |
+    | *Compréhension des écrits* | citești un articol scurt și răspunzi la 7 întrebări | 25 |
+    | *Production écrite* | scrii un e-mail de **80–90 de cuvinte** | 25 |
+
+    **Strategii generale:** citește **întâi întrebările**, apoi ascultă/citește; răspunde chiar dacă nu ești sigur; ține-te de cuvintele din întrebare (*Quand ? Combien ? Où ? Qui ?*).
+
+    [[lab delf]]
+
+    [[mini]]
+- id: oral
+  titlu: "Compréhension de l'oral"
+  toc: Ascultarea
+  md: |
+    Un mesaj vocal scris de noi (nu cel din manual); citește întâi întrebările, apoi mesajul:
+
+    *Salut Clara ! C'est Hugo. Dimanche après-midi, ma sœur et moi, on va au parc zoologique. Tu veux venir ? Rendez-vous devant l'entrée à deux heures et quart. Le billet coûte douze euros. N'oublie pas ta casquette, il va faire chaud !*
+
+    **Întrebări:** *Où est-ce que Hugo invite Clara ?* (au parc zoologique) · *Quel jour ?* (dimanche) · *À quelle heure ?* (deux heures et quart = 14:15) · *Combien coûte le billet ?* (12 €) · *Que doit-elle apporter ?* (sa casquette).
+
+    **Indicii:** în mesaj ascultă **numerele** (*douze euros*), **zilele** (*dimanche*), **locul** (*devant l'entrée*) și **cererile** (*N'oublie pas…*).
+
+    :::rezolvat Exemplu rezolvat: ora întâlnirii
+    Mesajul spune: *Rendez-vous à deux heures et quart.* La ce oră e întâlnirea?
+    - *Deux heures* = ora 2 (după-amiaza, 14:00).
+    - *Et quart* = și un sfert (+ 15 minute).
+    - Răspuns: **14:15**.
+    :::
+
+    :::randul Rândul tău: câte puncte?
+    Evaluarea din manual are 4 probe a câte 25 de puncte. Câte puncte are în total? Scrie numărul.
+    raspuns: 100
+    indiciu: 4 × 25.
+    rezolvare: 4 × 25 = **100** de puncte.
+    :::
+
+    [[mini]]
+- id: orale
+  titlu: "Production orale"
+  toc: Vorbitul
+  md: |
+    Tema din manual: *Qu'est-ce que la nature pour toi ?* Îți faci un **plan** în capul tău și răspunzi la întrebările din cerință:
+
+    :::cards
+    **1. Ce îți place?** *J'aime les paysages, les plantes et les animaux.*
+    **2. Ce activități faci?** *Je fais des balades en forêt et des randonnées à la montagne.*
+    **3. Unde / cu cine?** *Je vais souvent au bord d'une rivière avec ma famille.*
+    **4. Animalul preferat?** *Mon animal préféré, c'est le loup, parce qu'il est intelligent.*
+    **5. Încheiere** *Pour moi, la nature, c'est important : il faut la protéger.*
+    :::
+
+    Reține: *faire des balades en forêt* (a face plimbări prin pădure), *camper au bord d'une rivière* (a campa lângă un râu), *observer les animaux* (a observa animalele), *les paysages* (peisajele).
+
+    [[mini]]
+- id: ecrits
+  titlu: "Compréhension des écrits"
+  toc: Citirea
+  md: |
+    Un text scurt scris de noi, pe tema „o zi fără telefon la școală”:
+
+    *Au collège « Les Tilleuls », les élèves passent une journée sans portable. Pendant la récréation, ils jouent aux cartes, ils discutent ou ils font du sport. Pour les motiver, chaque classe gagne des points. La classe qui a le plus de points part en sortie scolaire à la fin de l'année.*
+
+    Întrebări tip: *Quel défi relèvent les élèves ?* (o zi fără telefon) · *Comment les motive-t-on ?* (cu puncte) · *Quelle est la récompense ?* (o ieșire școlară).
+
+    **Strategie:** subliniază în text cuvintele din întrebare (*points, récompense*); răspunsul e în aceeași frază.
+
+    :::test
+    La proba de citit din manual, un articol real cu o școală din Franța e urmat de 7 întrebări (cu variante și cu răspunsuri scurte). Răspunsurile se iau din text, nu din ce știi tu.
+    ---
+    Exact așa e și la DELF A2: nu ai nevoie să știi subiectul dinainte; trebuie doar să găsești informația în text.
+    :::
+
+    [[mini]]
+- id: ecrite
+  titlu: "Production écrite"
+  toc: Scrisul
+  md: |
+    Cerința din manual: un **e-mail** (80–90 de cuvinte) către un corespondent francofon, în care îl inviți să sărbătorești împreună o **zi fără telefon** și spui ce activități veți face. Model scris de noi:
+
+    *Salut Léa ! Comment vas-tu ? Samedi, c'est la journée sans portable : tu veux la fêter avec moi ? Le matin, on va faire une balade en forêt et on va observer les animaux. L'après-midi, on va jouer aux cartes et préparer un gâteau. Le soir, on va regarder un film en famille, sans écran ! Qu'en penses-tu ? Écris-moi vite. À bientôt ! Maya*
+
+    **Structura:** *salut* → *de ce scrii* → *ce propui* (cu *on va* + infinitiv) → *întrebare / rugăminte* → *formulă de final* (*À bientôt !*).
+
+    Folosește forme din unitate: *Ça te dirait de… ?*, *Tu veux venir… ?*, *Avec plaisir !*, *on va* + infinitiv.
+
+    :::ro Un e-mail în română și în franceză
+    La fel ca în română, e-mailul către un prieten începe cu *Salut !* și se termină cu *À bientôt !* (Pe curând!). Dacă scrii unui adult, folosești *Bonjour* și *Cordialement*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Examenul DELF A2: **4 probe a câte 25 de puncte**: **ascultare, vorbit, citit, scris**."
+- "Ascultare: citești **întâi întrebările**; notezi **numere, zile, locuri, cereri**."
+- "Vorbit: **plan** în 4–5 idei (ce îți place, activități, animal preferat, încheiere)."
+- "Citit: răspunsul e **în text**; subliniezi cuvintele din întrebare."
+- "Scris: e-mail de **80–90 de cuvinte**: **salut, motiv, propunere (on va + inf.), întrebare, final**."
+greseli:
+- ["Răspund fără să citesc întrebările.", "Citește **întâi întrebările**"]
+- ["On va regarder un film (trecut).", "*On **va** regarder* = viitor apropiat (vom privi)"]
+- ["Écrire 20 de cuvinte.", "Scrie **80–90** de cuvinte"]
+glosar:
+- ["la compréhension de l'oral", "înțelegerea unui text ascultat"]
+- ["la production orale", "exprimarea orală"]
+- ["la compréhension des écrits", "înțelegerea unui text citit"]
+- ["la production écrite", "exprimarea scrisă"]
+- ["un message vocal", "un mesaj vocal"]
+- ["un corespondant", "un corespondent"]
+- ["relever un défi", "a accepta o provocare"]
+- ["le paysage", "peisajul"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 6, „Évaluation 3 – Entraînement au DELF A2”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[DELF A2](https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2) (France Éducation international): cele 4 competențe notate fiecare din 25."
+linkuri_subsol:
+- ["projet-depliant.html", "Lecția anterioară: Projet de classe"]
+- ["nos-amis-les-animaux.html", "Recapitulare: Nos amis, les animaux"]
+intrebari:
+- {"id": "f6x-m1", "at": "format", "sec": "format", "t": "mcq", "q": "Câte puncte are proba „production écrite” în manual?", "o": ["25", "10", "50", "5"], "a": 0, "e": "25."}
+- {"id": "f6x-m2", "at": "oral", "sec": "oral", "t": "mcq", "q": "Ce faci primul la ascultare?", "o": ["citești întrebările", "închizi ochii", "scrii eseul", "pleci"], "a": 0, "e": "Întâi întrebările."}
+- {"id": "f6x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„Observer les animaux” înseamnă:", "o": ["a observa animalele", "a hrăni animalele", "a desena animalele", "a cumpăra animale"], "a": 0, "e": "Observer."}
+- {"id": "f6x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "Unde găsești răspunsul la proba de citit?", "o": ["în text", "pe Internet", "în dicționar", "în manual de istorie"], "a": 0, "e": "În text."}
+- {"id": "f6x-1", "at": "final", "sec": "format", "t": "mcq", "q": "Câte probe are evaluarea?", "o": ["4", "2", "6", "10"], "a": 0, "e": "Patru."}
+- {"id": "f6x-2", "at": "final", "sec": "format", "t": "match", "q": "Asociază proba cu ce faci.", "pairs": [["compréhension de l'oral", "asculți și bifezi"], ["production orale", "vorbești"], ["compréhension des écrits", "citești și răspunzi"], ["production écrite", "scrii un e-mail"]], "e": "Cele 4 probe."}
+- {"id": "f6x-3", "at": "final", "sec": "oral", "t": "mcq", "q": "„Deux heures et quart” este:", "o": ["14:15", "14:45", "14:30", "2:15 dimineața"], "a": 0, "e": "Et quart = +15 min."}
+- {"id": "f6x-4", "at": "final", "sec": "oral", "t": "tf", "q": "La ascultare notezi numerele, zilele și locurile.", "a": true, "e": "Indicii importante."}
+- {"id": "f6x-5", "at": "final", "sec": "orale", "t": "mcq", "q": "Pentru vorbit, ce faci întâi?", "o": ["îți faci un plan", "taci", "cânți", "citești tot manualul"], "a": 0, "e": "Plan."}
+- {"id": "f6x-6", "at": "final", "sec": "ecrits", "t": "mcq", "q": "Cum găsești răspunsul?", "o": ["subliniezi cuvintele din întrebare", "ghicești", "iei prima variantă", "nu răspunzi"], "a": 0, "e": "Cuvinte din întrebare."}
+- {"id": "f6x-7", "at": "final", "sec": "ecrite", "t": "tf", "q": "Un e-mail DELF A2 are 80–90 de cuvinte.", "a": true, "e": "Cerința din manual."}
+- {"id": "f6x-8", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cu ce formulă se încheie un e-mail către un prieten?", "o": ["À bientôt !", "Cordialement, Monsieur", "Au revoir, madame", "Bonsoir le monde"], "a": 0, "e": "À bientôt !"}

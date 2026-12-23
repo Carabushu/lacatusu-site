@@ -1,0 +1,24 @@
+<div class="lab" id="lab-f6x">
+<h3>Laborator: expresii pentru DELF</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează: atinge o expresie</button><button data-m="joc" aria-pressed="false">Provocare: completează</button></div>
+<div data-mod="ex">
+<div class="fr-bar chips"></div>
+<div class="out" aria-live="polite">Atinge o expresie utilă pentru probe: o auzi și afli ce înseamnă.</div>
+</div>
+<div data-mod="joc" hidden><div class="joc"></div></div>
+</div>
+<script src="../franceza.js"></script>
+<script>
+{
+const lab = document.getElementById('lab-f6x'), out = lab.querySelector('[data-mod=ex] .out'), chips = lab.querySelector('.chips');
+// [franceză, română, notă]
+const W = [["Salut ! Comment vas-tu ?", "Salut! Ce mai faci?", "Început de e-mail către un prieten."], ["Ça te dirait de fêter cette journée avec moi ?", "Ți-ar plăcea să sărbătorim ziua asta împreună?", ""], ["On va faire une balade en forêt.", "Vom face o plimbare prin pădure.", "On va + infinitiv = viitor apropiat."], ["Qu'en penses-tu ?", "Ce părere ai?", ""], ["Écris-moi vite !", "Scrie-mi repede!", ""], ["À bientôt !", "Pe curând!", "Final de e-mail."], ["J'aime les paysages et les animaux.", "Îmi plac peisajele și animalele.", ""], ["Mon animal préféré, c'est le loup.", "Animalul meu preferat e lupul.", ""], ["Rendez-vous devant l'entrée.", "Ne vedem la intrare.", ""]];
+chips.innerHTML = W.map((w, k) => `<button data-k="${k}" aria-pressed="false">${FR.esc(w[0])}</button>`).join('');
+chips.querySelectorAll('button').forEach(b => b.onclick = () => { const w = W[+b.dataset.k];
+  chips.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  FR.spune(w[0]); out.innerHTML = `<span style="font-size:22px"><i>${FR.esc(w[0])}</i></span><br>= ${FR.esc(w[1])}` + (w[2] ? `<br>${FR.esc(w[2])}` : ''); });
+const R = [{"q": "Cum începi un e-mail către un prieten?", "o": ["Salut !", "Cordialement,", "Au revoir !", "Merci beaucoup."], "a": 0, "e": "Salut !", "spune": null}, {"q": "Cum te închei?", "o": ["À bientôt !", "Bonjour !", "Salut !", "Comment vas-tu ?"], "a": 0, "e": "À bientôt !", "spune": null}, {"q": "„Nous allons jouer” = „On ___ jouer.”", "o": ["va", "vont", "vais", "allez"], "a": 0, "e": "On va jouer.", "spune": null}, {"q": "„Qu'en penses-tu ?” înseamnă:", "o": ["Ce părere ai?", "Unde mergi?", "Cine e?", "Cât costă?"], "a": 0, "e": "Ce părere ai.", "spune": null}, {"q": "Ți-ar plăcea…?", "o": ["Ça te dirait de… ?", "Tu es dit… ?", "Ça dit te… ?", "Te dirait ça… ?"], "a": 0, "e": "Ça te dirait de…?", "spune": null}, {"q": "„Rendez-vous devant l'entrée” spune:", "o": ["unde ne întâlnim", "ce mâncăm", "ce oră e", "cât costă"], "a": 0, "e": "Locul.", "spune": null}, {"q": "Câte cuvinte are e-mailul?", "o": ["80–90", "10", "500", "1"], "a": 0, "e": "80–90.", "spune": null}, {"q": "Prima etapă la ascultare:", "o": ["citești întrebările", "scrii", "pleci", "cânți"], "a": 0, "e": "Întrebările.", "spune": null}, {"q": "„Une balade” este:", "o": ["o plimbare", "o bătălie", "o baladă", "un balon"], "a": 0, "e": "Plimbare.", "spune": null}, {"q": "„Observer” înseamnă:", "o": ["a observa", "a opri", "a spune", "a pierde"], "a": 0, "e": "A observa.", "spune": null}];
+const Q = R.map(r => ({q: FR.esc(r.q), o: r.o, a: r.a, e: r.e, spune: r.spune || undefined}));
+FR.moduri(lab, {joc: () => FR.provocare(lab.querySelector('.joc'), Q, {n: 10})});
+}
+</script>
