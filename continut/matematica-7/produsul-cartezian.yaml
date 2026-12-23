@@ -1,0 +1,149 @@
+slug: produsul-cartezian
+titlu: "Produsul cartezian a două mulțimi nevide"
+eticheta: "Matematică · Unitatea 3 · Lecția 1, partea 1 din 3"
+intrebare: "Câte perechi diferite poți obține aruncând două zaruri?"
+intro: "Afli ce este o **pereche ordonată**, când sunt două perechi **egale**, ce este **produsul cartezian A × B** și cum calculezi repede câte elemente are: **card(A × B) = m · n**."
+durata: cam 25 de minute
+descriere: "Produsul cartezian pentru clasa a VII-a: perechea ordonată, egalitatea a două perechi, A × B și B × A, cardinalul produsului cartezian (card A · card B), exemple și probleme rezolvate pas cu pas."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un tabel cu 2 rânduri și 3 coloane în care fiecare celulă este o pereche ordonată formată dintr-un element din A și unul din B">
+  <g fill="rgba(255,255,255,.15)" stroke="#fff" stroke-width="4"><rect x="40" y="80" width="320" height="160" rx="10"/><path d="M40 160H360M147 80V240M253 80V240" fill="none"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle"><text x="93" y="127">(1, m)</text><text x="200" y="127">(2, m)</text><text x="307" y="127">(3, m)</text><text x="93" y="207">(1, n)</text><text x="200" y="207">(2, n)</text><text x="307" y="207">(3, n)</text></g>
+  <g font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" text-anchor="middle"><text x="200" y="300" font-size="28">A × B</text><text x="200" y="350" font-size="26">3 · 2 = 6 perechi</text></g>
+  </svg>
+desen_note:
+  "A × B": "Produsul cartezian: mulțimea tuturor perechilor ordonate (a, b) cu a din A și b din B."
+  "3 · 2 = 6 perechi": "Numărul de perechi este produsul numerelor de elemente: card(A × B) = card A · card B."
+  "(1, m)": "O pereche ordonată: primul element e din A, al doilea din B."
+ghiceste:
+  intrebare: "Un meniu are 3 feluri principale și 2 deserturi. Câte meniuri diferite (un fel principal și un desert) poți alcătui?"
+  variante: "a) 5 · b) 6 · c) 9"
+  raspuns: |
+    **b) 6.** Fiecare fel principal se combină cu fiecare dintre cele 2 deserturi: 3 · 2 = **6** perechi. Matematicienii spun că ai calculat numărul de elemente al unui **produs cartezian**.
+toc_extra: []
+sectiuni:
+- id: pereche
+  titlu: "Perechea ordonată"
+  toc: Perechea ordonată
+  md: |
+    Vlad aruncă un zar galben și unul roșu. Rezultatul e o pereche de numere: (cât a dat zarul galben, cât a dat cel roșu). Perechea (2, 5) nu înseamnă același lucru cu (5, 2): într-un caz galbenul a dat 2, în celălalt, 5.
+
+    :::box Pereche ordonată
+    Fiind date două mulțimi nevide A și B, **(a, b)** este o **pereche ordonată** cu **primul element din A** și **al doilea element din B**. **Ordinea contează.**
+    :::
+
+    :::box Când sunt egale două perechi?
+    **(a, b) = (c, d)** dacă și numai dacă **a = c** și **b = d**.
+
+    Dacă a ≠ b, atunci (a, b) ≠ (b, a).
+    :::
+
+    :::rezolvat Exemplu rezolvat: perechi egale
+    Află numerele reale x și y, știind că (x, 5) = (–2, 5) și (3, y) = (3, 0,5).
+    - Perechile sunt egale când elementele de pe aceleași poziții sunt egale.
+    - Din (x, 5) = (–2, 5) rezultă **x = –2**.
+    - Din (3, y) = (3, 0,5) rezultă **y = 0,5**.
+    :::
+
+    [[mini]]
+- id: produs
+  titlu: "Produsul cartezian A × B"
+  toc: A × B
+  md: |
+    :::box Definiția
+    **Produsul cartezian** al mulțimilor A și B este mulțimea tuturor perechilor ordonate (a, b) cu **a ∈ A** și **b ∈ B**:
+
+    **A × B = {(a, b) | a ∈ A și b ∈ B}**
+    :::
+
+    Cum îl scrii fără să uiți nimic? Iei pe rând fiecare element din A și îl asociezi cu **toate** elementele din B.
+
+    Exemplu: A = {1, 2} și B = {0, 3}.
+    - A × B = {(1, 0), (1, 3), (2, 0), (2, 3)}
+    - B × A = {(0, 1), (0, 2), (3, 1), (3, 2)}
+
+    Observă că **A × B ≠ B × A** (dacă A ≠ B): perechile din B × A au primul element din B. Mulțimile au totuși același număr de elemente.
+
+    [[lab perechi]]
+
+    :::box Știai că?
+    Cuvântul „cartezian” vine de la **René Descartes** (1596–1650), care a publicat în 1637, în **La Géométrie**, ideea de a lega geometria de numere. Sistemul de axe pe care îl vei folosi în lecția următoare se numește tot „cartezian”.
+    :::
+
+    [[mini]]
+- id: card
+  titlu: "Câte elemente are A × B"
+  toc: Cardinalul
+  md: |
+    :::box Cardinalul produsului cartezian
+    Dacă mulțimile A și B au un număr finit de elemente, **card A = m** și **card B = n**, atunci:
+
+    **card(A × B) = m · n**, și tot **card(B × A) = n · m**.
+    :::
+
+    De ce? Fiecare dintre cele **m** elemente din A formează perechi cu toate cele **n** elemente din B: m rânduri a câte n perechi, ca într-un tabel.
+
+    Cazuri particulare: card(A × A) = (card A)². Dacă A = {1, 3, 5}, atunci A × A are 3 · 3 = 9 perechi.
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: A × B, B × A și cardinalele
+    Fie A = {2, 4} și B = {0, 5, 7}. Determină A × B, B × A și numărul elementelor lor.
+    - Asociezi fiecare element din A cu toate din B: **A × B = {(2, 0), (2, 5), (2, 7), (4, 0), (4, 5), (4, 7)}**.
+    - Inversezi ordinea în fiecare pereche: **B × A = {(0, 2), (0, 4), (5, 2), (5, 4), (7, 2), (7, 4)}**.
+    - card A = 2, card B = 3, deci **card(A × B) = card(B × A) = 2 · 3 = 6**.
+    :::
+
+    :::randul Rândul tău: câte perechi
+    Mulțimea A are 7 elemente, iar mulțimea B are 6 elemente. Câte elemente are A × B?
+    raspuns: 42
+    indiciu: Înmulțești numărul de elemente al lui A cu cel al lui B.
+    rezolvare: card(A × B) = 7 · 6 = **42**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Scrie **toate** perechile, pe rând, începând cu primul element din A; apoi numără-le și verifică cu m · n.
+    - Verifică prima componentă: în A × B ea vine din A, în B × A vine din B.
+    - La „alege varianta corectă” pentru card(A × B), **înmulțești**, nu aduni.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Perechea ordonată** (a, b): contează ordinea; **(a, b) = (c, d)** când **a = c** și **b = d**."
+- "**Produsul cartezian** **A × B** = mulțimea perechilor (a, b) cu **a ∈ A** și **b ∈ B**."
+- "Dacă A ≠ B, atunci **A × B ≠ B × A**."
+- "**card(A × B) = m · n**, unde m = card A și n = card B."
+- "**card(A × A) = m²**."
+greseli:
+- ["card(A × B) = card A + card B.", "Se **înmulțesc**: card(A × B) = card A · card B."]
+- ["A × B = B × A, pentru că au aceleași elemente.", "Perechile sunt **ordonate**: (a, b) ≠ (b, a) dacă a ≠ b, deci A × B ≠ B × A."]
+- ["Pun în A × B doar perechile (a, a).", "Se formează **toate** perechile (a, b) cu a ∈ A și b ∈ B."]
+glosar:
+- [pereche ordonată, "două elemente scrise într-o ordine fixată, (a, b)"]
+- [produs cartezian, "mulțimea tuturor perechilor ordonate (a, b), cu a din A și b din B"]
+- [cardinal, "numărul de elemente al unei mulțimi finite (card A)"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 1, „Produsul cartezian a două mulțimi nevide”."
+- "[La Géométrie](https://en.wikipedia.org/wiki/La_G%C3%A9om%C3%A9trie) (Wikipedia): publicată în 1637 ca anexă la Discours de la méthode; sistemul de coordonate modern s-a conturat mai târziu, prin lucrările lui van Schooten și ale altora."
+linkuri_subsol:
+- [sistem-axe.html, "Lecția următoare: Sistemul de axe ortogonale"]
+intrebari:
+- {id: "m3a-m1", at: pereche, sec: pereche, t: tf, q: "Perechile ordonate (3, 7) și (7, 3) sunt egale.", a: false, e: "Ordinea contează: (a, b) = (c, d) doar dacă a = c și b = d."}
+- {id: "m3a-m2", at: pereche, sec: pereche, t: num, q: "Dacă (x, 4) = (6, 4), cât este x?", a: 6, e: "Elementele de pe aceeași poziție sunt egale, deci x = 6."}
+- {id: "m3a-m3", at: produs, sec: produs, t: mcq, q: "Dacă A = {1, 2} și B = {m}, atunci A × B este:", o: ["{(m, 1), (m, 2)}", "{(1, m), (2, m)}", "{1, 2, m}", "{(1, 2), (m, m)}"], a: 1, e: "Primul element din A, al doilea din B: (1, m), (2, m)."}
+- {id: "m3a-m4", at: produs, sec: produs, t: tf, q: "Dacă A ≠ B, atunci A × B = B × A.", a: false, e: "Perechile din B × A au primul element din B, deci mulțimile sunt diferite."}
+- {id: "m3a-m5", at: card, sec: card, t: num, q: "card A = 4 și card B = 5. Cât este card(A × B)?", a: 20, e: "4 · 5 = 20."}
+- {id: "m3a-m6", at: card, sec: card, t: num, q: "Câte elemente are A × A, dacă A are 6 elemente?", a: 36, e: "6 · 6 = 36."}
+- {id: "m3a-m7", at: probleme, sec: probleme, t: mcq, q: "A are 5 elemente, B are 8. Mulțimea A × B are:", o: ["13 elemente", "40 de elemente", "58 de elemente", "85 de elemente"], a: 1, e: "5 · 8 = 40."}
+- {id: "m3a-m8", at: probleme, sec: probleme, t: tf, q: "card(A × B) = card(B × A).", a: true, e: "Ambele sunt m · n."}
+- {id: "m3a-1", at: final, sec: pereche, t: num, q: "Dacă (y, 9) = (–3, 9), cât este y?", a: -3, e: "y = –3."}
+- {id: "m3a-2", at: final, sec: produs, t: mcq, q: "Fie A = {0, 1} și B = {5}. Care este B × A?", o: ["{(0, 5), (1, 5)}", "{(5, 0), (5, 1)}", "{(5, 5)}", "{(0, 1)}"], a: 1, e: "Primul element din B, al doilea din A: (5, 0), (5, 1)."}
+- {id: "m3a-3", at: final, sec: card, t: num, q: "card A = 3 și card B = 9. Câte elemente are A × B?", a: 27, e: "3 · 9 = 27."}
+- {id: "m3a-4", at: final, sec: card, t: tf, q: "Dacă A are 3 elemente, atunci A × A are 6 elemente.", a: false, e: "Are 3 · 3 = 9 elemente."}
+- {id: "m3a-5", at: final, sec: produs, t: tf, q: "Perechea (5, 1) aparține lui A × B, unde A = {1, 2} și B = {5, 6}.", a: false, e: "Primul element, 5, nu este din A; (5, 1) aparține lui B × A."}
+- {id: "m3a-6", at: final, sec: produs, t: match, q: "Potrivește, pentru A = {1, 2} și B = {3}.", pairs: [["A × B", "{(1, 3), (2, 3)}"], ["B × A", "{(3, 1), (3, 2)}"], ["card(A × B)", "2"], ["card(A × A)", "4"]], e: "Primul element vine din prima mulțime; cardinalele se înmulțesc."}
+- {id: "m3a-7", at: final, sec: probleme, t: num, q: "A = {1, 3, 5} și B = {2, 4}. Câte perechi din A × B au primul element egal cu 3?", a: 2, e: "(3, 2) și (3, 4): cât are B."}
+- {id: "m3a-8", at: final, sec: probleme, t: mcq, q: "Cardul lui A × B este 15, iar B are 3 elemente. Câte elemente are A?", o: ["5", "12", "18", "45"], a: 0, e: "15 : 3 = 5."}

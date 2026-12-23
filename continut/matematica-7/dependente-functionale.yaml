@@ -1,0 +1,145 @@
+slug: dependente-functionale
+titlu: "Dependențe funcționale: tabel, diagramă, grafic"
+eticheta: "Matematică · Unitatea 3 · Lecția 2, partea 1 din 2"
+intrebare: "Când spunem că un număr „depinde” de altul, ce înseamnă exact în matematică?"
+intro: "Afli ce este o **dependență funcțională** de la o mulțime A la o mulțime B și cum o reprezinți în trei feluri: printr-un **tabel**, printr-o **diagramă cu săgeți** și printr-un **grafic**."
+durata: cam 30 de minute
+descriere: "Dependența funcțională pentru clasa a VII-a: definiție (fiecărui element din A i se asociază un unic element din B), legea de corespondență a → b, reprezentarea prin tabel, diagramă și grafic, exemple cu prețuri și viteze, probleme rezolvate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două mulțimi A și B desenate ca ovale, cu trei săgeți care leagă fiecare element din A de un singur element din B">
+  <g fill="rgba(255,255,255,.14)" stroke="#fff" stroke-width="4"><ellipse cx="95" cy="190" rx="62" ry="120"/><ellipse cx="305" cy="190" rx="62" ry="120"/></g>
+  <g stroke="#ffd166" stroke-width="5" stroke-linecap="round"><path d="M115 120L285 120M115 190L285 150M115 260L285 260"/></g>
+  <g fill="#fff"><circle cx="115" cy="120" r="7"/><circle cx="115" cy="190" r="7"/><circle cx="115" cy="260" r="7"/><circle cx="285" cy="120" r="7"/><circle cx="285" cy="150" r="7"/><circle cx="285" cy="260" r="7"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="28" text-anchor="middle"><text x="95" y="50">A</text><text x="305" y="50">B</text></g>
+  <text x="200" y="360" font-family="Literata,Georgia,serif" fill="#ffd166" font-weight="700" font-size="26" text-anchor="middle">a → b, un singur b</text>
+  </svg>
+desen_note:
+  "A": "Mulțimea de plecare: fiecare element al ei are o săgeată."
+  "B": "Mulțimea de sosire: aici ajung săgețile."
+  "a → b, un singur b": "Regula a → b: fiecărui element a din A i se asociază un unic element b din B."
+ghiceste:
+  intrebare: "Un biciclist merge cu 10 km pe oră. Ce spune legea „timp → distanță” despre timpul de 2 ore?"
+  variante: "a) i se asociază mai multe distanțe · b) i se asociază exact o distanță, 20 km · c) nu i se asociază nimic"
+  raspuns: |
+    **b)** Pentru fiecare timp există **exact o** distanță: y = 10x. Pentru x = 2 ore, y = **20 km**. Asta e o **dependență funcțională**: fiecărui element de plecare i se asociază **unul singur** de sosire.
+toc_extra: []
+sectiuni:
+- id: definitie
+  titlu: "Ce este o dependență funcțională"
+  toc: Definiția
+  md: |
+    Un sportiv aleargă în fiecare zi cu 5 km mai mult decât numărul zilei: ziua 1 → 6 km, ziua 2 → 7 km, ziua 3 → 8 km. Fiecărei zile îi corespunde **un singur** număr de kilometri.
+
+    :::box Dependență funcțională
+    Fie A și B două mulțimi nevide. Există o **dependență funcțională de la A la B** dacă **oricărui element din A i se asociază un unic element din B**.
+
+    Regula se numește **lege de corespondență** (relație funcțională) și se notează **a → b**.
+    :::
+
+    O regulă a → b este dependență funcțională dacă:
+    - **fiecărui** a ∈ A i se asociază un element b ∈ B (niciun element din A nu rămâne fără săgeată);
+    - dacă a → b și a → c, atunci **b = c** (din a pornește **o singură** săgeată).
+
+    Nu contează dacă două elemente din A ajung în **același** element din B; contează doar ca din fiecare element din A să pornească **exact o** săgeată.
+
+    :::rezolvat Exemplu rezolvat: este sau nu dependență funcțională?
+    Fie A = {1, 2, 3} și B = {4, 5, 6}. Regula R: 1 → 4, 2 → 5, 2 → 6, 3 → 6. Este R o dependență funcțională?
+    - Verifici fiecare element din A: 1 are o săgeată, 3 are o săgeată.
+    - Elementul 2 are **două** săgeți (spre 5 și spre 6).
+    - Deci lui 2 nu i se asociază un **unic** element: **nu** este dependență funcțională.
+    :::
+
+    [[mini]]
+- id: reprezentari
+  titlu: "Tabel, diagramă, grafic"
+  toc: Reprezentări
+  md: |
+    Aceeași dependență funcțională se poate arăta în trei feluri.
+
+    :::cards
+    **Tabel** pe un rând scrii elementele din A, pe celălalt valorile asociate din B.
+    **Diagramă** două ovale (A și B) cu **săgeți** de la a la b.
+    **Grafic** punctele (a, b) într-un sistem de axe ortogonale.
+    :::
+
+    Exemplu: un kilogram de mere costă 2 lei. Notezi masa cu x (kg) și suma cu y (lei): **y = 2x**, pentru x ∈ {1, 2, 3, 5}.
+
+    | Masa x (kg) | 1 | 2 | 3 | 5 |
+    |---|---|---|---|---|
+    | Suma y (lei) | 2 | 4 | 6 | 10 |
+
+    Diagrama are săgețile 1 → 2, 2 → 4, 3 → 6, 5 → 10, iar graficul are punctele **(1, 2), (2, 4), (3, 6), (5, 10)**: perechile (x, y) din tabel.
+
+    Alege o regulă și vezi cum se schimbă tabelul și graficul:
+
+    [[lab reguli]]
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: tabel, diagramă și grafic
+    Regula x → y, de la A = {0, 1, 2, 3} la B = {–1, 2, 5, 8, 11}, este dată prin y = 3x − 1. Reprezint-o.
+    - Calculezi: x = 0 ⇒ y = –1; x = 1 ⇒ y = 2; x = 2 ⇒ y = 5; x = 3 ⇒ y = 8.
+    - **Tabel**: x: 0, 1, 2, 3 și y: –1, 2, 5, 8.
+    - **Diagramă**: 0 → –1, 1 → 2, 2 → 5, 3 → 8 (11 din B nu primește săgeată: nu e nevoie, doar elementele din A trebuie să aibă săgeată).
+    - **Grafic**: punctele (0, –1), (1, 2), (2, 5), (3, 8).
+    :::
+
+    :::randul Rândul tău: o regulă
+    Un autoturism merge cu viteza constantă de 80 km pe oră, deci distanța este y = 80x (x = timpul în ore). Câți kilometri parcurge în 4,5 ore?
+    raspuns: 360 | km
+    indiciu: Înlocuiește x cu 4,5 în y = 80x.
+    rezolvare: y = 80 · 4,5 = **360 km**.
+    :::
+
+    :::box Exemplu rezolvat: alegerea regulii
+    Completează tabelul pentru un pachet de 4 lei pe bucată: bucăți 1, 2, 5, 9 → sume 4, 8, 20, 36 (y = 4x).
+
+    **Rezolvare.** Fiecare sumă se obține înmulțind numărul de bucăți cu 4: 4 · 1 = 4, 4 · 2 = 8, 4 · 5 = 20, 4 · 9 = 36.
+    :::
+
+    :::box Sfaturi pentru test
+    - La „este dependență funcțională?” verifică **fiecare** element din A: să aibă **exact o** săgeată.
+    - Două săgeți care ajung în același element din B sunt permise; două săgeți care **pornesc** din același element din A nu sunt.
+    - Din tabel scrii perechile (x, y) și obții punctele graficului.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Dependență funcțională** de la A la B: **fiecărui** element din A i se asociază **un unic** element din B (a → b)."
+- "Nu e dependență funcțională dacă un element din A are **două** săgeți sau **nicio** săgeată."
+- "Se poate reprezenta printr-un **tabel**, o **diagramă** (săgeți) sau un **grafic** (puncte (x, y))."
+- "Regula poate fi o formulă: **y = 2x**, **y = x + 1** etc."
+greseli:
+- ["Dacă două elemente din A ajung în același element din B, regula nu e dependență funcțională.", "E în regulă: contează doar ca din **fiecare** element din A să plece **o singură** săgeată."]
+- ["Un element din A poate rămâne fără săgeată.", "**Fiecărui** element din A i se asociază un element din B."]
+- ["Punctele graficului sunt (y, x).", "Sunt (x, y): întâi elementul din A, apoi cel asociat din B."]
+glosar:
+- [dependență funcțională, "regulă prin care fiecărui element din A i se asociază un unic element din B"]
+- [lege de corespondență, "regula a → b care leagă un element din A de elementul asociat din B"]
+- [diagramă, "desen cu două mulțimi și săgeți de la elementele lui A la ale lui B"]
+- [grafic, "reprezentarea perechilor (x, y) ca puncte într-un sistem de axe"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 2, „Reprezentarea și interpretarea unor dependențe funcționale prin tabele, diagrame și grafice”."
+linkuri_subsol:
+- [distanta-puncte.html, "Lecția anterioară: Distanța dintre două puncte"]
+- [diagrame-frecvente.html, "Lecția următoare: Diagrame și poligonul frecvențelor"]
+intrebari:
+- {id: "m3d-m1", at: definitie, sec: definitie, t: tf, q: "Într-o dependență funcțională, din fiecare element din A pornește exact o săgeată.", a: true, e: "Fiecărui element din A i se asociază un unic element din B."}
+- {id: "m3d-m2", at: definitie, sec: definitie, t: tf, q: "Dacă 1 → 3 și 1 → 4, regula poate fi o dependență funcțională.", a: false, e: "Lui 1 i s-ar asocia două elemente."}
+- {id: "m3d-m3", at: reprezentari, sec: reprezentari, t: mcq, q: "Care NU este un mod de reprezentare a unei dependențe funcționale?", o: ["tabel", "diagramă cu săgeți", "grafic", "ecuație cu necunoscută"], a: 3, e: "Se folosesc tabelul, diagrama și graficul."}
+- {id: "m3d-m4", at: reprezentari, sec: reprezentari, t: num, q: "Pentru y = 2x, ce valoare are y când x = 7?", a: 14, e: "2 · 7 = 14."}
+- {id: "m3d-m5", at: reprezentari, sec: reprezentari, t: mcq, q: "Dacă tabelul are x = 3 și y = 9, punctul din grafic este:", o: ["(9, 3)", "(3, 9)", "(3, 3)", "(9, 9)"], a: 1, e: "Punctul este (x, y) = (3, 9)."}
+- {id: "m3d-m6", at: probleme, sec: probleme, t: num, q: "Dacă y = x + 4, cât este y pentru x = 11?", a: 15, e: "11 + 4 = 15."}
+- {id: "m3d-m7", at: probleme, sec: probleme, t: tf, q: "Două elemente din A pot fi asociate aceluiași element din B într-o dependență funcțională.", a: true, e: "Contează doar ca fiecare element din A să aibă exact o săgeată."}
+- {id: "m3d-m8", at: probleme, sec: probleme, t: num, q: "O bucată costă 6 lei. Cât costă 9 bucăți?", a: 54, e: "y = 6x = 54 lei."}
+- {id: "m3d-1", at: final, sec: definitie, t: mcq, q: "A = {1, 2, 3}, B = {a, b}. Care regulă este dependență funcțională de la A la B?", o: ["1 → a, 2 → b", "1 → a, 2 → b, 2 → a, 3 → b", "1 → a, 2 → a, 3 → b", "1 → a, 1 → b, 2 → b, 3 → b"], a: 2, e: "Doar a treia: fiecare element din A are exact o săgeată."}
+- {id: "m3d-2", at: final, sec: definitie, t: tf, q: "Regula 1 → 4, 2 → 5 de la A = {1, 2, 3} la B = {4, 5} este dependență funcțională.", a: false, e: "Elementul 3 din A nu are nicio săgeată."}
+- {id: "m3d-3", at: final, sec: reprezentari, t: num, q: "Un kilogram de portocale costă 4 lei. Cât costă 15 kg?", a: 60, e: "y = 4x = 60 lei."}
+- {id: "m3d-4", at: final, sec: reprezentari, t: num, q: "Un autoturism merge cu 90 km pe oră. Câți kilometri parcurge în 5 ore?", a: 450, e: "y = 90x = 450 km."}
+- {id: "m3d-5", at: final, sec: reprezentari, t: mcq, q: "Regula y = x + 1 pentru x = –1, 0, 1 dă punctele:", o: ["(–1, 0), (0, 1), (1, 2)", "(0, –1), (1, 0), (2, 1)", "(–1, 1), (0, 1), (1, 1)", "(–1, –2), (0, –1), (1, 0)"], a: 0, e: "y = 0, 1, 2 respectiv."}
+- {id: "m3d-6", at: final, sec: probleme, t: match, q: "Potrivește regula cu valoarea lui y pentru x = 4.", pairs: [["y = x + 1", "5"], ["y = 2x", "8"], ["y = x − 2", "2"], ["y = 3x − 1", "11"]], e: "4 + 1 = 5; 2 · 4 = 8; 4 − 2 = 2; 3 · 4 − 1 = 11."}
+- {id: "m3d-7", at: final, sec: probleme, t: tf, q: "Graficul dependenței dintre masa merelor și sumă are puncte de forma (masă, sumă).", a: true, e: "Primul număr din pereche e din A (masa), al doilea din B (suma)."}
+- {id: "m3d-8", at: final, sec: probleme, t: num, q: "Latura unui triunghi echilateral este 18 cm. Care este perimetrul (în cm)?", a: 54, e: "P = 3 · 18 = 54 cm (regula y = 3x)."}

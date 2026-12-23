@@ -1,0 +1,144 @@
+slug: diagrame-frecvente
+titlu: "Diagrame, frecvență și poligonul frecvențelor"
+eticheta: "Matematică · Unitatea 3 · Lecția 2, partea 2 din 2"
+intrebare: "Cum alegi desenul potrivit pentru a arăta datele unui sondaj?"
+intro: "Înveți să citești și să alegi **diagrama cu bare**, **diagrama circulară** și **poligonul frecvențelor**, afli ce este **frecvența** unei valori și cum calculezi **procente** și **media** dintr-un tabel."
+durata: cam 35 de minute
+descriere: "Organizarea datelor pentru clasa a VII-a: diagrama cu bare, diagrama circulară, frecvența, poligonul frecvențelor, citirea tabelelor și a graficelor, procentele dintr-o diagramă circulară, media dintr-un tabel de frecvențe, alegerea reprezentării potrivite."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Cinci bare de înălțimi diferite și, peste ele, o linie frântă care unește vârfurile barelor: poligonul frecvențelor">
+  <g stroke="#fff" stroke-width="3" fill="none" opacity=".7"><path d="M50 300H370M50 300V60"/></g>
+  <g fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"><rect x="75" y="220" width="40" height="80"/><rect x="135" y="160" width="40" height="140"/><rect x="195" y="100" width="40" height="200"/><rect x="255" y="140" width="40" height="160"/><rect x="315" y="240" width="40" height="60"/></g>
+  <polyline points="95,220 155,160 215,100 275,140 335,240" fill="none" stroke="#ffd166" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#ffd166"><circle cx="95" cy="220" r="8"/><circle cx="155" cy="160" r="8"/><circle cx="215" cy="100" r="8"/><circle cx="275" cy="140" r="8"/><circle cx="335" cy="240" r="8"/></g>
+  <g font-family="Literata,Georgia,serif" fill="#fff" font-weight="700" font-size="24" text-anchor="middle"><text x="210" y="338">nota</text><text x="210" y="380" fill="#ffd166">poligonul frecvențelor</text></g>
+  </svg>
+desen_note:
+  "nota": "Valorile studiate (aici notele) stau pe axa orizontală."
+  "poligonul frecvențelor": "Linia frântă obținută unind prin segmente punctele (valoare, frecvență)."
+ghiceste:
+  intrebare: "La un sondaj, 40% dintre elevi aleg fotbalul, 25% baschetul, 15% voleiul. Ce parte rămâne pentru alte sporturi?"
+  variante: "a) 15% · b) 20% · c) 80%"
+  raspuns: |
+    **b) 20%.** Procentele unei diagrame circulare însumează **100%**: 40 + 25 + 15 = 80, deci pentru restul rămâne 100 − 80 = **20%**.
+toc_extra: []
+sectiuni:
+- id: reprezentari
+  titlu: "Diagrama cu bare și diagrama circulară"
+  toc: Diagrame
+  md: |
+    Un tabel de date (note, răspunsuri la un sondaj) poate fi desenat în mai multe feluri.
+
+    :::cards
+    **Diagrama cu bare** câte o bară pentru fiecare valoare; înălțimea arată **câte** sunt. Ușor de **comparat**: vezi ce e mai mare.
+    **Diagrama circulară** un cerc împărțit în felii; fiecare felie e o **parte din întreg**, exprimată de obicei în **procente**. Suma felilor e **100%**.
+    :::
+
+    Cum citești o diagramă circulară: dacă într-o școală de 800 de elevi 15% merg pe jos, numărul lor este 15% din 800 = 15 : 100 · 800 = **120**. Dacă lipsește o felie, o afli scăzând din 100% procentele celorlalte.
+
+    [[mini]]
+- id: frecventa
+  titlu: "Frecvența și poligonul frecvențelor"
+  toc: Poligonul
+  md: |
+    La un test, nota 5 apare de 3 ori, nota 7 de 6 ori. Numărul care arată **de câte ori apare o valoare** se numește **frecvență**.
+
+    :::box Poligonul frecvențelor
+    Pe axa orizontală pui **valorile** (notele), pe cea verticală **frecvențele**. Marchezi punctele **(valoare, frecvență)** și le **unești prin segmente**: obții **poligonul frecvențelor**.
+    :::
+
+    **Media** (un rezultat pe care îl poți calcula dintr-un tabel de frecvențe) se obține **înmulțind** fiecare valoare cu frecvența ei, adunând produsele și împărțind la numărul total de elevi.
+
+    Atinge aceleași date în cele trei desene și compară:
+
+    [[lab date]]
+
+    [[mini]]
+- id: alege
+  titlu: "Ce reprezentare alegi"
+  toc: Alegerea
+  md: |
+    Cu aceleași date, desenul trebuie ales după **ce vrei să arăți**:
+
+    :::cards
+    **Care valoare e cea mai mare?** → diagrama cu **bare**.
+    **Ce parte din întreg e fiecare?** (procente) → diagrama **circulară**.
+    **Care e frecvența fiecărei valori și cum variază?** → **poligonul frecvențelor** (sau barele).
+    :::
+
+    De exemplu, pentru un sondaj despre sportul preferat: barele arată imediat sportul ales de cei mai mulți, cercul arată procentul fiecăruia, poligonul arată frecvența pentru fiecare sport.
+
+    :::box Știai că?
+    Barele și cercurile pe care le folosești azi au fost introduse de scoțianul **William Playfair**: diagramele cu bare apar în *Commercial and Political Atlas* (1786), iar diagramele circulare, în *The Statistical Breviary* (1801).
+    :::
+
+    [[mini]]
+- id: probleme
+  titlu: "Probleme ca la test"
+  toc: Probleme
+  md: |
+    :::rezolvat Exemplu rezolvat: o diagramă circulară
+    În diagrama circulară a celor 600 de elevi ai unei școli, 40% vin cu autobuzul, 25% cu mașina, 10% pe jos, iar restul cu bicicleta. Ce procent vine cu bicicleta și câți elevi vin pe jos?
+    - Suma procentelor trebuie să fie 100%: 40 + 25 + 10 = 75.
+    - Bicicleta: 100 − 75 = **25%**.
+    - Pe jos: 10% din 600 = 10 : 100 · 600 = **60 de elevi**.
+    :::
+
+    :::randul Rândul tău: un procent din diagramă
+    În diagrama circulară a 800 de elevi, 35% au ales fotbalul. Câți elevi sunt?
+    raspuns: 280
+    indiciu: Calculezi 35% din 800.
+    rezolvare: 35 : 100 · 800 = 35 · 8 = **280** de elevi.
+    :::
+
+    :::box Exemplu rezolvat: media dintr-un tabel
+    Notele unei clase: nota 6 de 2 ori, nota 7 de 3 ori, nota 8 de 3 ori, nota 9 de 2 ori. Care e media?
+
+    **Rezolvare.** Total: 2 + 3 + 3 + 2 = 10 elevi. Suma notelor: 6 · 2 + 7 · 3 + 8 · 3 + 9 · 2 = 12 + 21 + 24 + 18 = 75. Media = 75 : 10 = **7,5**.
+    :::
+
+    :::box Sfaturi pentru test
+    - Citește cu atenție **axele** și titlul diagramei înainte de a răspunde.
+    - Într-o diagramă circulară suma procentelor este 100%; cu ea afli felia lipsă.
+    - „Cel puțin 8” înseamnă 8, 9 și 10 (se adună frecvențele lor).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Diagrama cu bare**: compari ușor valorile; **diagrama circulară**: părțile unui întreg, în **procente** (suma = 100%)."
+- "**Frecvența** unei valori = de câte ori apare ea."
+- "**Poligonul frecvențelor** unește prin segmente punctele **(valoare, frecvență)**."
+- "Alegi **barele** pentru maxim, **cercul** pentru procente, **poligonul** pentru frecvențe."
+- "**Media** = (suma produselor valoare · frecvență) : numărul total."
+greseli:
+- ["La „cel puțin 8” iau doar nota 8.", "„Cel puțin 8” înseamnă 8, 9 și 10: adaugi frecvențele lor."]
+- ["Procentele unei diagrame circulare pot da în total 90%.", "Întregul înseamnă 100%; felia lipsă se află prin scădere."]
+- ["Media notelor este suma notelor distincte împărțită la numărul lor.", "Înmulțești fiecare notă cu frecvența ei, aduni, apoi împarți la numărul total de elevi."]
+glosar:
+- [frecvență, "numărul care arată de câte ori apare o valoare"]
+- [poligonul frecvențelor, "linia frântă care unește punctele (valoare, frecvență)"]
+- [diagramă circulară, "cerc împărțit în felii care arată părțile unui întreg"]
+- [diagramă cu bare, "diagramă cu bare a căror înălțime arată frecvența fiecărei valori"]
+surse:
+- "Manualul de matematică pentru clasa a VII-a, Unitatea 3, Lecția 2, „Poligonul frecvențelor”."
+- "[William Playfair](https://en.wikipedia.org/wiki/William_Playfair) (Wikipedia): diagrama cu bare, în Commercial and Political Atlas (1786); diagrama circulară, în The Statistical Breviary (1801)."
+linkuri_subsol:
+- [dependente-functionale.html, "Lecția anterioară: Dependențe funcționale"]
+- [organizarea-datelor.html, "Lecția următoare: Recapitulare, Organizarea datelor"]
+intrebari:
+- {id: "m3e-m1", at: reprezentari, sec: reprezentari, t: mcq, q: "Care diagramă arată cel mai bine părțile unui întreg, în procente?", o: ["diagrama cu bare", "diagrama circulară", "poligonul frecvențelor", "tabelul de înmulțire"], a: 1, e: "Diagrama circulară arată cât din întreg e fiecare parte."}
+- {id: "m3e-m2", at: reprezentari, sec: reprezentari, t: num, q: "În diagrama a 200 de elevi, 25% aleg handbalul. Câți sunt?", a: 50, e: "25% din 200 = 50."}
+- {id: "m3e-m3", at: frecventa, sec: frecventa, t: tf, q: "Frecvența notei 7 este numărul elevilor care au luat 7.", a: true, e: "Frecvența = de câte ori apare valoarea."}
+- {id: "m3e-m4", at: frecventa, sec: frecventa, t: mcq, q: "Punctele poligonului frecvențelor sunt de forma:", o: ["(frecvență, valoare)", "(valoare, frecvență)", "(valoare, valoare)", "(procent, nume)"], a: 1, e: "Pe orizontală valoarea, pe verticală frecvența."}
+- {id: "m3e-m5", at: alege, sec: alege, t: mcq, q: "Vrei să vezi imediat care sport e ales de cei mai mulți. Ce alegi?", o: ["diagrama cu bare", "tabelul numerelor prime", "un desen oarecare", "nimic"], a: 0, e: "Barele arată ușor maximul."}
+- {id: "m3e-m6", at: alege, sec: alege, t: tf, q: "Suma procentelor dintr-o diagramă circulară este 100%.", a: true, e: "Cercul întreg reprezintă totalul, 100%."}
+- {id: "m3e-m7", at: probleme, sec: probleme, t: num, q: "Pe o diagramă circulară, 30% + 45% + 10% sunt trei felii. Ce procent are a patra felie?", a: 15, e: "100 − 85 = 15."}
+- {id: "m3e-m8", at: probleme, sec: probleme, t: num, q: "Nota 5 apare de 2 ori, nota 9 de 2 ori. Care este media?", a: 7, e: "(5 · 2 + 9 · 2) : 4 = 28 : 4 = 7."}
+- {id: "m3e-1", at: final, sec: reprezentari, t: num, q: "În diagrama a 400 de elevi, 20% vin pe jos. Câți elevi vin pe jos?", a: 80, e: "20% din 400 = 80."}
+- {id: "m3e-2", at: final, sec: reprezentari, t: num, q: "Într-o diagramă circulară sunt felii de 35%, 25% și 15%. Ce procent are felia lipsă?", a: 25, e: "100 − 75 = 25."}
+- {id: "m3e-3", at: final, sec: frecventa, t: mcq, q: "Tabelul: nota 8 de 5 ori, nota 9 de 3 ori, nota 10 de 1 ori. Câți elevi au luat cel puțin 9?", o: ["1", "3", "4", "9"], a: 2, e: "Notele 9 și 10: 3 + 1 = 4."}
+- {id: "m3e-4", at: final, sec: frecventa, t: tf, q: "Poligonul frecvențelor se obține unind prin segmente punctele (valoare, frecvență).", a: true, e: "Aceasta este definiția lui."}
+- {id: "m3e-5", at: final, sec: alege, t: match, q: "Potrivește ce vrei să arăți cu reprezentarea potrivită.", pairs: [["care valoare e cea mai mare", "diagrama cu bare"], ["procentul fiecărei părți", "diagrama circulară"], ["frecvența fiecărei valori", "poligonul frecvențelor"]], extra: ["tabelul înmulțirii"], e: "Bare = comparare; cerc = procente; poligon = frecvențe."}
+- {id: "m3e-6", at: final, sec: probleme, t: num, q: "Nota 6 apare de 2 ori, nota 8 de 2 ori, nota 10 de 2 ori. Care este media?", a: 8, e: "(12 + 16 + 20) : 6 = 48 : 6 = 8."}
+- {id: "m3e-7", at: final, sec: probleme, t: num, q: "Notele 4, 4, 6, 6, 8, 8 apar o dată fiecare. Care este media celor 6 note?", a: 6, e: "(4 + 4 + 6 + 6 + 8 + 8) : 6 = 36 : 6 = 6."}
+- {id: "m3e-8", at: final, sec: reprezentari, t: tf, q: "O diagramă circulară cu felii de 40%, 40% și 40% este corectă.", a: false, e: "Suma ar fi 120%; cercul întreg are 100%."}

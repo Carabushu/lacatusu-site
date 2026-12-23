@@ -12,6 +12,7 @@ unitati:
   - titlu: Ecuații și sisteme de ecuații liniare
     lectii: [egalitati, ecuatii-gradul-1, sisteme-ecuatii, probleme-ecuatii, ecuatii-sisteme]
   - titlu: Elemente de organizare a datelor
+    lectii: [produsul-cartezian, sistem-axe, distanta-puncte, dependente-functionale, diagrame-frecvente, organizarea-datelor]
   - titlu: Patrulaterul
     lectii: [patrulaterul-convex, paralelogramul, linia-mijlocie, dreptunghiul, rombul, patratul, trapezul, perimetre-arii, patrulaterul]
   - titlu: Cercul
