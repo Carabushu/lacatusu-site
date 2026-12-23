@@ -1,0 +1,138 @@
+slug: substantivul
+titlu: "Substantivul: felurile, categoriile gramaticale și locuțiunea substantivală"
+eticheta: "Limba română · Unitatea 3 · Lecția 12 din 19"
+intrebare: "De ce există cuvinte care nu au plural (jale) sau nu au singular (zori)?"
+intro: "Recapitulezi și adâncești **substantivul**: comun și propriu, simplu și compus, genul și numărul, substantivele **numărabile** și **nonnumărabile**, cele **colective**, cazurile și **locuțiunea substantivală**."
+durata: cam 35 de minute
+descriere: "Substantivul în clasa a VII-a: comun și propriu, simplu și compus, gen, număr, singularia și pluralia tantum, substantive masive și colective, articol, cele cinci cazuri și locuțiunea substantivală."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei cutii cu etichete: persoană, lucru, loc">
+  <rect x="50" y="170" width="90" height="90" rx="10" fill="#fff"/><rect x="155" y="170" width="90" height="90" rx="10" fill="#ffd166"/><rect x="260" y="170" width="90" height="90" rx="10" fill="#fff"/>
+  <circle cx="95" cy="205" r="14" fill="#1e6b3a"/><path d="M75 245 q20 -22 40 0" fill="#1e6b3a"/>
+  <path d="M185 230 l15 -30 l15 30Z" fill="#1e6b3a"/>
+  <path d="M290 245 V200 h30 V245" stroke="#1e6b3a" stroke-width="7" fill="none"/>
+  <path d="M60 110 H340" stroke="#fff" stroke-width="7" stroke-linecap="round" stroke-dasharray="2 18"/>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre cuvinte NU are plural?"
+  variante: "a) carte · b) jale · c) zori"
+  raspuns: |
+    **b)** **Jale** are numai singular: este un substantiv **defectiv de plural** (*singularia tantum*). *Zori* are numai plural (*pluralia tantum*).
+sectiuni:
+- id: felurile
+  titlu: "Comun, propriu, simplu, compus, colectiv"
+  toc: Felurile
+  md: |
+    **Substantivul** este partea de vorbire **flexibilă** care denumește ființe, lucruri, fenomene ale naturii, însușiri, acțiuni, stări sufletești, în sens larg, obiecte.
+
+    :::cards
+    **Comune**: denumesc clase de obiecte de același fel (*carte, emoție, bucurie*).
+    **Proprii**: denumesc individualități (*Eminescu, Brașov, Dunărea*).
+    **Simple**: un singur termen (*bucurie*). **Compuse**: mai multe cuvinte unite (*floare-de-colț, prim-ministru, după-amiază, nou-născut*).
+    **Colective**: au la singular înțeles de plural (*haită, roi, flotă, juriu*); multe se obțin prin **sufixe**: *făget* (-et), *stejăriș* (-iș), *dăscălime* (-ime), *rufărie* (-ărie).
+    :::
+
+    **Formarea substantivelor:** prin **derivare** (*ajutor → ajutoare, elev → elevă*) și **compunere**. În limba română, de la masculine se pot forma feminine și invers prin **sufixe moționale**: *doctor → doctoriță, lup → lupoaică, român → româncă, mire → mireasă*.
+
+    **Genul:** masculin, feminin, neutru. Unele substantive (nume de animale, de funcții) au **o singură formă** pentru masculin și feminin: *albină, elefant, părinte, rector, vultur*.
+
+    [[mini]]
+- id: numar
+  titlu: "Numărul: numărabile și nonnumărabile"
+  toc: Numărul
+  md: |
+    Substantivele au două numere: **singular** (un obiect) și **plural** (două sau mai multe).
+
+    | Fel | Explicație | Exemple |
+    |---|---|---|
+    | **numărabile** | se pot număra | carte, ac, ochi |
+    | **defective de plural** (*singularia tantum*) | au doar singular | jale, pace, volei |
+    | **defective de singular** (*pluralia tantum*) | au doar plural | zori, câlți |
+    | **masive** | denumesc materii și își păstrează însușirile chiar împărțite | lapte, unt, ulei |
+
+    La cele **masive**, diferența de sens se vede la plural: *cumpăr ulei* (materia) față de *am cumpărat trei uleiuri diferite* (sortimente).
+
+    **Pluralul substantivelor compuse:** *cal-putere → cai-putere*, *floare-de-colț → flori-de-colț*, *prim-ministru → prim-miniștri*, *nou-născut → nou-născuți*, *după-amiază → după-amieze*.
+
+    [[lab substantive]]
+
+    :::rezolvat Exemplu rezolvat: analiza unui substantiv
+    Analizează substantivul **prietena** din „Prietena mea a venit.”
+    - **Fel**: comun, simplu (nu e compus).
+    - **Gen**: feminin. **Număr**: singular.
+    - **Articulare**: articulat cu articolul hotărât **-a** (prieten-a).
+    - **Caz**: nominativ.
+    - **Funcție sintactică**: subiect.
+    :::
+
+    :::randul Rândul tău: pluralul unui compus
+    Care este pluralul substantivului compus „prim-ministru”?
+    raspuns: prim-miniștri
+    indiciu: Se schimbă ambele părți: prim → prim; ministru → miniștri.
+    rezolvare: **prim-miniștri**.
+    :::
+
+    [[mini]]
+- id: cazuri
+  titlu: "Articolul, cazurile și locuțiunea substantivală"
+  toc: Cazurile
+  md: |
+    **Articolul**: substantivul poate fi **nearticulat**, **articulat hotărât** (*prietena*) sau cu **articol nehotărât** (*o prietenă*).
+
+    **Cele cinci cazuri** și funcțiile lor:
+
+    :::cards
+    **Nominativ**: subiect și nume predicativ.
+    **Acuzativ**: complement direct, complement prepozițional, circumstanțial, atribut prepozițional.
+    **Dativ**: complement indirect.
+    **Genitiv**: atribut genitival (uneori cu articol genitival).
+    **Vocativ**: chemare, atenționare; **nu are funcție sintactică**.
+    :::
+
+    **Locuțiunea substantivală** este un grup unitar de cuvinte, sinonim cu un substantiv, care se comportă ca substantivul și poate avea atribut. Cele mai multe provin din locuțiuni **verbale** cu verbul substantivizat: *a părea rău → **părere de rău***, *a băga de seamă → **băgare de seamă***, *a trage pe sfoară → **tragere pe sfoară***. În „Constat cu părere de rău că nu toți prietenii mei au **tragere de inimă** pentru învățat”, *părere de rău* înseamnă „regret”, iar *tragere de inimă* înseamnă „interes”.
+
+    :::ro Magda Isanos, o poetă a bucuriei
+    Magda Isanos (1916–1944), născută în Iași, a scris versuri pline de bucuria de a trăi: „*Mă scald în zi ca un copil în râu.*” Substantivele *zi*, *copil*, *râu* arată cât de simple pot fi cuvintele unei poezii luminoase.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Substantiv** = parte de vorbire **flexibilă**; **comun** (clase), **propriu** (individualități), **simplu** sau **compus**."
+- "**Genuri**: masculin, feminin, neutru; **sufixe moționale** formează feminine din masculine (*doctor → doctoriță*)."
+- "**Numere**: singular, plural; **singularia tantum** (*jale*), **pluralia tantum** (*zori*), **masive** (*lapte*)."
+- "**Colective**: singular cu înțeles de plural (*haită, flotă*); sufixe: *-et, -iș, -ime, -ărie*."
+- "**Cazuri**: **nominativ** (subiect, nume predicativ), **acuzativ** (CD, circumstanțial, complement prepozițional), **dativ** (CI), **genitiv** (atribut genitival), **vocativ** (fără funcție)."
+- "**Locuțiunea substantivală** = grup unitar, sinonim cu un substantiv (*părere de rău = regret*)."
+greseli:
+- ["Vocativul are funcție de subiect.", "Vocativul **nu are funcție sintactică**; e doar o chemare."]
+- ["Toate substantivele au și singular, și plural.", "Există **singularia tantum** (*jale*) și **pluralia tantum** (*zori*)."]
+- ["Pluralul lui „prim-ministru” este „prim-ministrii”.", "Corect: **prim-miniștri**."]
+- ["Substantivele colective au înțeles de singular.", "Au la singular **înțeles de plural**."]
+glosar:
+- [substantiv, "partea de vorbire flexibilă care denumește ființe, lucruri, fenomene, stări"]
+- [substantiv colectiv, "substantiv la singular cu înțeles de plural, ca haită"]
+- [singularia tantum, "substantiv defectiv de plural, cu doar singular"]
+- [pluralia tantum, "substantiv defectiv de singular, cu doar plural"]
+- [substantiv masiv, "substantiv care denumește o materie, ca lapte sau ulei"]
+- [sufix moțional, "sufix care formează masculinul sau femininul de la substantivul opus"]
+- [locuțiune substantivală, "grup unitar de cuvinte, sinonim cu un substantiv"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 12 (Repere și aplicații)."
+- "Pluralul compuselor: *Dicționarul ortografic, ortoepic și morfologic al limbii române* (DOOM), ediția a III-a."
+- "Magda Isanos, *Mă scald în zi* (domeniu public): [Wikipedia](https://ro.wikipedia.org/wiki/Magda_Isanos)."
+linkuri_subsol:
+- [descrierea-chipului.html, "Lecția anterioară: Textul descriptiv (oral)"]
+- [prepozitia.html, "Lecția următoare: Prepoziția"]
+intrebari:
+- {id: "ro3l-m1", at: felurile, sec: felurile, t: mcq, q: "Care este un substantiv colectiv?", o: ["haită", "elev", "bucurie", "Brașov"], a: 0, e: "La singular are înțeles de plural."}
+- {id: "ro3l-m2", at: felurile, sec: felurile, t: mcq, q: "Femininul substantivului „lup” este:", o: ["lupoaică", "lupă", "lupiță", "lupeasă"], a: 0, e: "Cu sufixul moțional -oaică."}
+- {id: "ro3l-m3", at: numar, sec: numar, t: mcq, q: "„Zori” este un substantiv:", o: ["defectiv de singular (pluralia tantum)", "defectiv de plural", "masiv", "propriu"], a: 0, e: "Are numai plural."}
+- {id: "ro3l-m4", at: numar, sec: numar, t: tf, q: "„Lapte” este un substantiv masiv.", a: true, e: "Denumește o materie."}
+- {id: "ro3l-m5", at: cazuri, sec: cazuri, t: mcq, q: "Care caz nu are funcție sintactică?", o: ["vocativ", "dativ", "genitiv", "nominativ"], a: 0, e: "E doar o chemare."}
+- {id: "ro3l-1", at: final, sec: cazuri, t: match, q: "Potrivește cazul cu funcția.", pairs: [["nominativ", "subiect"], ["dativ", "complement indirect"], ["genitiv", "atribut genitival"]], e: "Vocativul nu are funcție."}
+- {id: "ro3l-2", at: final, sec: felurile, t: mcq, q: "Care substantiv are o singură formă pentru masculin și feminin?", o: ["părinte", "doctor", "elev", "român"], a: 0, e: "Părinte, rector, vultur etc."}
+- {id: "ro3l-3", at: final, sec: numar, t: tf, q: "„Pace” este un substantiv numărabil.", a: false, e: "Este nonnumărabil, singularia tantum."}
+- {id: "ro3l-4", at: final, sec: cazuri, t: mcq, q: "„Părere de rău” este:", o: ["locuțiune substantivală", "locuțiune verbală", "substantiv simplu", "adjectiv"], a: 0, e: "Sinonim cu „regret”."}
+- {id: "ro3l-5", at: final, sec: felurile, t: mcq, q: "Sufixul din „stejăriș” formează un substantiv:", o: ["colectiv", "propriu", "defectiv", "masiv"], a: 0, e: "Mulțime de stejari."}
+- {id: "ro3l-6", at: final, sec: numar, t: mcq, q: "Pluralul lui „floare-de-colț” este:", o: ["flori-de-colț", "floare-de-colțuri", "flori-de-colțuri", "floarea-de-colț"], a: 0, e: "Se schimbă primul element."}
+- {id: "ro3l-7", at: final, sec: cazuri, t: tf, q: "Genitivul poate fi atribut genitival.", a: true, e: "Ex.: cartea copilului."}

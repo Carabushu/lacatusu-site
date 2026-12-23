@@ -1,0 +1,127 @@
+slug: descrierea-scrisa
+titlu: "Redactarea unui text descriptiv: portretul unei persoane"
+eticheta: "Limba română · Unitatea 3 · Lecția 17 din 19"
+intrebare: "Ai putea descrie o persoană dintr-un tablou fără s-o fi văzut pe viu? Cum începi?"
+intro: "Scrii o **descriere** de **150–300 de cuvinte**. Înveți să faci un **plan**, să alegi **adjectivele**, **verbele** și **figurile de stil**, să scrii o **ciornă**, să o verifici cu **grila** și să o transcrii."
+durata: cam 30 de minute
+descriere: "Redactarea unui text descriptiv în clasa a VII-a: plan, listă de detalii (chip, statură, îmbrăcăminte), trăsături morale, impresie generală, ciornă de 150-300 de cuvinte, grilă de autoevaluare, portretul Ecaterinei Manu de Constantin Lecca."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O foaie de caiet cu un portret schițat și un creion">
+  <rect x="90" y="60" width="220" height="280" rx="12" fill="#fff"/>
+  <circle cx="200" cy="170" r="45" fill="none" stroke="#1e6b3a" stroke-width="7"/>
+  <path d="M140 260 Q200 210 260 260" fill="none" stroke="#1e6b3a" stroke-width="7"/>
+  <path d="M120 300 H280 M120 320 H240" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <path d="M310 90 L350 50 L365 65 L325 105Z" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: "Care este corect pentru o descriere subiectivă a părului?"
+  variante: "a) Părul ei este șaten, tuns scurt. · b) Părul ei curgea ca o cascadă de mătase neagră. · c) Părul are 12 cm."
+  raspuns: |
+    **b)** Descrierea subiectivă folosește **figuri de stil** (aici o comparație cu *cascadă*) și exprimă o **impresie**. Celelalte două sunt obiective.
+sectiuni:
+- id: continut
+  titlu: "Ce pui în descriere"
+  toc: Conținut
+  md: |
+    Manualul îți cere să descrii **tânăra din portretul Ecaterinei Manu** (pictat de **Constantin Lecca**, 1807–1887). Pentru orice portret, în **conținut** include:
+
+    - o **schemă cât mai exactă** a elementelor și a proprietăților lor;
+    - **detalii semnificative** despre **chip, statură, îmbrăcăminte**;
+    - **trăsături morale** sugerate de înfățișare, de comportament sau de emoțiile persoanei;
+    - **impresia lăsată** asupra celui care descrie.
+
+    **Materialul tău:**
+
+    :::cards
+    **Ochi**: *vii, pătrunzători, triști, melancolici*.
+    **Verbe sinonime**: *poartă / s-a îmbrăcat cu / s-a înveșmântat cu / și-a pus / are o rochie albă*.
+    **Figuri**: *Are un șal subțire ca o boare de vânt* (comparație).
+    :::
+
+    **Întrebări pentru un portret:** ce impresie lasă tabloul? cum sunt ochii (culoare, formă, expresie)? nasul, buzele, fruntea? cum evidențiază **coafura** chipul? ce spun **mâinile**? ce **haine** și **bijuterii**? ce se vede în planul îndepărtat? ce **trăsături morale** sugerează tot ce vezi?
+
+    [[mini]]
+- id: redactarea
+  titlu: "Planul, ciorna, grila"
+  toc: Redactarea
+  md: |
+    :::ordine Pune în ordine: cum redactezi o descriere
+    intrebare: În ce ordine lucrezi la o descriere?
+    nota: Fiecare etapă pregătește următoarea.
+    - Observi tabloul și faci lista detaliilor | Notezi ochii, părul, haina, mâinile, fundalul și ce îți sugerează.
+    - Alcătuiești planul | Schema: subiect, elemente, proprietăți, impresie generală.
+    - Scrii o ciornă de 150–300 de cuvinte | Pui adjective, verbe variate și figuri de stil.
+    - Verifici ciorna cu grila de autoevaluare | Conținut, exprimare, structură, ortografie.
+    - Transcrii textul final, citeț | Cu scris lizibil și așezare corectă în pagină.
+    :::
+
+    **Grila de autoevaluare** (după manual) are patru criterii:
+
+    1. **Prezintă** tânăra din tablou: **chip, statură, îmbrăcăminte, trăsături de personalitate**.
+    2. **Exprimare** clară, corectă, expresivă.
+    3. **Structură**: respectă structura textului descriptiv (elemente, proprietăți ale subiectului).
+    4. **Ortografie și punctuație**, așezare corectă în pagină, scris lizibil.
+
+    **Model scurt** (scris de noi, pentru alt personaj):
+
+    > *Ioana are un chip oval, cu fruntea înaltă și sprâncene arcuite. Ochii ei, verzi și vii, privesc curioși, ca ai unei pisici. Poartă o rochie albastră, simplă, și un șal subțire ca o boare de vânt. Mâinile ei, așezate calm în poală, arată blândețe și răbdare. Chipul ei mi-a lăsat o impresie de liniște.*
+
+    :::rezolvat Exemplu rezolvat: planul unei descrieri
+    Alcătuiește planul pentru descrierea unei fetițe dintr-o fotografie veche.
+    - **Subiect**: fetița din fotografie.
+    - **Chip**: ochi mari, sprâncene arcuite, obraji rotunzi.
+    - **Statură și ținută**: mică, dreaptă, cu mâinile împreunate.
+    - **Îmbrăcăminte**: rochiță cu guler alb, fundă în păr.
+    - **Trăsături morale**: sfioasă, blândă.
+    - **Impresie generală**: tandrețe.
+    :::
+
+    :::randul Rândul tău: lungimea
+    Câte cuvinte are cel puțin o descriere, după cerința din manual?
+    raspuns: 150
+    indiciu: Manualul cere între 150 și 300 de cuvinte.
+    rezolvare: **150** de cuvinte, cel puțin (până la aproximativ 300).
+    :::
+
+    :::ro Ecaterina Manu și Constantin Lecca
+    **Constantin Lecca** (1807–1887) a fost un pictor român, unul dintre pionierii portretului la noi, născut la Brașov. Portretul **Ecaterinei Manu** e un exemplu de portret din secolul al XIX-lea, cu rochie elegantă și atitudine nobilă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Descrierea cere: **schemă** (subiect, elemente, proprietăți), **detalii** despre **chip, statură, îmbrăcăminte**, **trăsături morale**, **impresie generală**."
+- "Lungime: **150–300 de cuvinte**."
+- "Etape: **observi → plan → ciornă → verifici cu grila → transcrii**."
+- "Grila: **conținut**, **exprimare**, **structură**, **ortografie și punctuație**, **scris lizibil**."
+- "Pentru expresivitate: **epitete**, **comparații**, **verbe sinonime** (*poartă, s-a înveșmântat cu*)."
+- "Descrierea subiectivă poate folosi **persoana I**; cea obiectivă, persoana a III-a."
+greseli:
+- ["Impresia generală se scrie la început.", "Se scrie **la final**."]
+- ["O descriere are mai puțin de 100 de cuvinte.", "Are **150–300**."]
+- ["Verbul „a avea” e singurul pentru haine.", "Poți varia: *poartă, s-a îmbrăcat cu, s-a înveșmântat cu*."]
+- ["Ciorna e textul final.", "După ciornă urmează **verificarea** și **transcrierea**."]
+glosar:
+- [ciornă, "prima formă a unui text, care se corectează"]
+- [portret, "descriere a chipului și a firii unei persoane"]
+- [schemă, "plan al elementelor și proprietăților pe care le descrii"]
+- [grilă de autoevaluare, "listă de criterii cu care îți verifici singur textul"]
+- [impresie generală, "ce simte cel care descrie, spusă la final"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 17 (Repere și aplicații)."
+- "Constantin Lecca (1807–1887), pictor român: [Wikipedia](https://ro.wikipedia.org/wiki/Constantin_Lecca). Modelul de text este scris de noi."
+linkuri_subsol:
+- [combinatii-adjectiv.html, "Lecția anterioară: Posibilități combinatorii ale adjectivului"]
+- [descrierea-unei-emotii.html, "Lecția următoare: Comentarea unor pasaje. Descrierea unei emoții"]
+intrebari:
+- {id: "ro3q-m1", at: continut, sec: continut, t: mcq, q: "Cine a pictat portretul Ecaterinei Manu?", o: ["Constantin Lecca", "Theodor Aman", "Camil Ressu", "Nicolae Grigorescu"], a: 0, e: "Constantin Lecca (1807–1887)."}
+- {id: "ro3q-m2", at: continut, sec: continut, t: tf, q: "În descrierea unei persoane poți include trăsături morale sugerate de înfățișare.", a: true, e: "Împreună cu detalii despre chip și îmbrăcăminte."}
+- {id: "ro3q-m3", at: redactarea, sec: redactarea, t: mcq, q: "Câte cuvinte cere manualul pentru ciorna descrierii?", o: ["150–300", "20–50", "500–800", "1000"], a: 0, e: "Cel puțin 150, până la aproximativ 300."}
+- {id: "ro3q-m4", at: redactarea, sec: redactarea, t: mcq, q: "După ciornă, urmează:", o: ["verificarea cu grila", "predarea imediată", "ștergerea textului", "o poezie"], a: 0, e: "Apoi transcrii."}
+- {id: "ro3q-m5", at: redactarea, sec: redactarea, t: tf, q: "Impresia generală se scrie la finalul descrierii.", a: true, e: "După elemente și proprietăți."}
+- {id: "ro3q-1", at: final, sec: redactarea, t: match, q: "Potrivește criteriul grilei cu ce verifici.", pairs: [["conținut", "chip, statură, îmbrăcăminte, trăsături"], ["exprimare", "clară, corectă, expresivă"], ["ortografie și punctuație", "scris lizibil, așezare în pagină"]], e: "Grila de autoevaluare."}
+- {id: "ro3q-2", at: final, sec: continut, t: mcq, q: "Care este un verb potrivit în loc de „are o rochie”?", o: ["s-a înveșmântat cu o rochie", "a mâncat o rochie", "aleargă o rochie", "plouă o rochie"], a: 0, e: "Sinonime: poartă, și-a pus."}
+- {id: "ro3q-3", at: final, sec: continut, t: mcq, q: "„Un șal subțire ca o boare de vânt” conține o:", o: ["comparație", "enumerație", "rimă", "inversiune"], a: 0, e: "Cuvântul „ca” leagă termenii."}
+- {id: "ro3q-4", at: final, sec: redactarea, t: tf, q: "Ciorna este varianta finală, transcrisă.", a: false, e: "E prima formă; urmează verificarea și transcrierea."}
+- {id: "ro3q-5", at: final, sec: continut, t: mcq, q: "Ce nu se descrie la un portret?", o: ["rezultatul unui meci", "ochii", "îmbrăcămintea", "mâinile"], a: 0, e: "Se descriu chipul, statura, hainele, trăsăturile."}
+- {id: "ro3q-6", at: final, sec: redactarea, t: mcq, q: "Primul pas în redactare este:", o: ["observarea și lista detaliilor", "transcrierea", "semnătura", "titlul"], a: 0, e: "Apoi planul și ciorna."}
+- {id: "ro3q-7", at: final, sec: redactarea, t: tf, q: "Textul final trebuie să fie scris lizibil și bine așezat în pagină.", a: true, e: "Este un criteriu din grilă."}

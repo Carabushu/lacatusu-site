@@ -1,0 +1,30 @@
+<style>#lab-r3b .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-r3b .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-r3b .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-r3b .tw.ok{border:2px solid var(--good);background:transparent}#lab-r3b .tw.sel{background:var(--acc);color:#fff}#lab-r3b .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style><div class="lab" id="lab-r3b">
+<h3>Laborator: ce persoană și ce număr?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: clasifică verbul</button></div>
+<p class="txt2">Și eu <button class="tw">trec</button> de-a lung de maluri, parc-<button class="tw">ascult</button> și parc-<button class="tw">aștept</button></p><p class="txt2"><button class="tw">Să sărim</button> în luntrea mică și <button class="tw">să plutim</button> cuprinși de farmec.</p><p class="txt2">Dar nu <button class="tw">vine</button>... În zadar <button class="tw">suspin</button> și <button class="tw">sufăr</button></p><p class="txt2">Vântu-n trestii lin <button class="tw">foșnească</button></p><p class="txt2">„O, <button class="tw">rămâi</button>, rămâi la mine!” (Eminescu, O, rămâi…)</p><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge un fragment încadrat ca să afli ce este.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Fragmentele sunt de Eminescu (domeniu public).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-r3b'), out = lab.querySelector('.out'), C = {"p1s": "persoana I singular", "p1p": "persoana I plural", "p2": "persoana a II-a", "p3": "persoana a III-a"}, T = [["p1s", "Persoana I singular: „eu trec”. Arată o acțiune a vocii poeziei."], ["p1s", "Persoana I singular: „eu ascult”. Arată starea de așteptare."], ["p1s", "Persoana I singular: „eu aștept”."], ["p1p", "Persoana I plural, conjunctiv: „noi să sărim”. Tânărul se închipuie în barcă împreună cu iubita (cuplul)."], ["p1p", "Persoana I plural, conjunctiv: „noi să plutim”. Acțiune dorită, imaginată."], ["p3", "Persoana a III-a singular: „ea nu vine”. Iubita lipsește, e doar visată."], ["p1s", "Persoana I singular: „eu suspin”. Exprimă tristețea."], ["p1s", "Persoana I singular: „eu sufăr”. Exprimă tristețea și resemnarea."], ["p3", "Persoana a III-a singular, conjunctiv: „vântul să foșnească”. Natura participă la visare."], ["p2", "Persoana a II-a singular, imperativ: „tu rămâi”. Vocea se adresează cuiva."]], START = "Atinge un fragment încadrat ca să afli ce este.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Ce este? Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>

@@ -1,0 +1,119 @@
+slug: descrierea-unei-emotii
+titlu: "Comentarea unor pasaje și descrierea unei emoții"
+eticheta: "Limba română · Unitatea 3 · Lecția 18 din 19"
+intrebare: "Cum scrii despre o emoție fără să spui doar „am fost fericit”?"
+intro: "Două tipuri de compuneri pe care le primești la test: **comentariul** unui **pasaj** dintr-un text și **descrierea unei emoții** trăite de tine. Afli cum le scrii pas cu pas, cu **citate**, **figuri de stil** și **detalii**."
+durata: cam 30 de minute
+descriere: "Redactare în clasa a VII-a: comentarea unor pasaje dintr-un text literar (liric, citate, figuri de stil) și descrierea unei emoții personale (persoana I, timpul trecut, de la impresii generale la detalii), cu exemplu din poezia Dorința de Ana Blandiana."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un caiet deschis, cu o inimă desenată și rânduri scrise">
+  <path d="M60 100 H200 V330 H60Z M200 100 H340 V330 H200Z" fill="#fff"/>
+  <path d="M130 200 C100 175 105 150 125 150 C138 150 145 160 130 175 C115 160 122 150 135 150 C155 150 160 175 130 200Z" fill="#c1121f" transform="translate(0 20)"/>
+  <path d="M230 150 H310 M230 180 H300 M230 210 H310 M230 240 H280" stroke="#1e6b3a" stroke-width="7" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "Într-un comentariu de text, cum introduci o afirmație despre poezie?"
+  variante: "a) o spui fără dovezi · b) o susții cu un citat din text, introdus corect · c) o copiezi din manual"
+  raspuns: |
+    **b)** Afirmațiile se susțin cu **exemple convingătoare din text** și cu **citate introduse corect** (între ghilimele, fără să schimbi cuvintele).
+sectiuni:
+- id: comentariul
+  titlu: "Comentarea unui pasaj"
+  toc: Comentariul
+  md: |
+    **Comentariul** explică ce spune un fragment și cum o spune. Manualul recomandă să:
+
+    1. **Citești cu atenție** întregul text și să stabilești dacă e **liric** sau **epic** (se abordează altfel).
+    2. **Identifici ideile** din fragment și să le legi de **întregul text** sau de alte lucrări.
+    3. **Prezinți semnificația** și o legi de **figurile de stil** sau de alte mijloace de expresie.
+    4. **Oferi exemple convingătoare**, cu **citate introduse corect**.
+    5. Folosești un **limbaj clar, concis, sobru**, fără exprimări metaforice, aprecieri exagerate, exclamații sau expresii tocite.
+
+    **Exemplu de lucru (poezia „Dorința” de Ana Blandiana):** poeziei îi sunt asociate o **dimineață „copilăroasă și moale”**, **lumina**, **hârtia „neîncepută”** și, la final, întrebarea „*Știți cumva în ce an suntem?*”. Textul e **liric**: exprimă o stare, nu povestește o întâmplare. Emoția dominantă este **bucuria de a trăi**, amestecată cu **uimirea** și **neastâmpărul**. Verbele la **conjunctiv** (*să ies, să întreb*) arată **dorințe**, iar **epitetele** (*copilăroasă, moale*) și **metafora** luminii care „scoate foșnet” fac emoția să se vadă și să se audă. (Poezia nu e reprodusă: autoarea trăiește și textul e protejat.)
+
+    [[mini]]
+- id: emotia
+  titlu: "Descrierea unei emoții personale"
+  toc: Emoția
+  md: |
+    Când descrii o **emoție trăită de tine**:
+
+    :::cards
+    **Momentul**: precizezi când s-a petrecut și în ce **stare de spirit** erai (singur sau cu cineva).
+    **De la general la particular**: întâi **impresia generală**, apoi **detaliile** (obiecte, flori, sunete, mirosuri) care ți-o amintesc.
+    **Persoana I, singular, timpul trecut**: *am simțit, mi-a bătut inima*.
+    :::
+
+    **Planul** potrivit: (1) când și unde, (2) ce ai simțit în general, (3) detalii ale locului, (4) cum s-a încheiat și ce a rămas din emoție.
+
+    :::sortare Comentariu sau descrierea unei emoții?
+    cutii: Comentariul unui pasaj | Descrierea unei emoții
+    nota: Unele sfaturi sunt valabile în ambele cazuri (citeț, fără greșeli), dar aici contează ce e specific.
+    - stabilești dacă textul e liric sau epic | 1 | La comentariu citești întâi textul și îi stabilești felul.
+    - susții afirmațiile cu citate din text | 1 | Citatele sunt dovezi.
+    - folosești un limbaj sobru, fără exclamații | 1 | Comentariul cere ton sobru.
+    - legi semnificația de figurile de stil | 1 | Se explică ce sugerează epitetele, metaforele.
+    - precizezi momentul în care s-a produs emoția | 2 | Începi cu când și unde.
+    - treci de la impresii generale la detalii | 2 | Obiecte, sunete, mirosuri care îți amintesc emoția.
+    - scrii la persoana I, singular, timpul trecut | 2 | Povestești ce ai trăit tu.
+    - amintești de o stare sufletească trăită de tine | 2 | E o compunere personală.
+    :::
+
+    :::rezolvat Exemplu rezolvat: începutul unei descrieri de emoție
+    Începe descrierea unei emoții din copilărie: prima ta zi de școală.
+    - **Momentul**: „În prima zi de școală, în septembrie, mergeam de mână cu mama.”
+    - **Impresia generală**: „Eram emoționat și, în același timp, încântat.”
+    - **Detalii**: „Țineam strâns o ghiozdănel nouă, cu miros de piele; clopoțelul suna undeva departe.”
+    - **Finalul**: „Când am intrat în clasă, emoția s-a transformat în curiozitate.”
+    :::
+
+    :::randul Rândul tău: persoana
+    La ce persoană și număr se scrie descrierea unei emoții personale?
+    raspuns: persoana I singular / persoana întâi singular / I singular
+    indiciu: Povestești despre tine.
+    rezolvare: **Persoana I, singular** (*am simțit*), la **timpul trecut**.
+    :::
+
+    :::ro Un pictor al fetelor
+    **Camil Ressu** (1880–1962), pictorul tabloului „Portret de fată” din manual, a fost un pictor român născut la Galați. Portretele lui arată cum o culoare și o privire pot descrie o emoție fără niciun cuvânt, exact ce încerci tu cu cuvinte.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Comentariul** = citești întregul text, stabilești dacă e **liric** sau **epic**, legi **ideile** de **figurile de stil**, susții cu **citate** și scrii **sobru**."
+- "Fără **exclamații**, aprecieri exagerate sau expresii tocite în comentariu."
+- "**Descrierea unei emoții**: momentul, starea de spirit, **impresie generală → detalii**."
+- "Se scrie la **persoana I singular**, **timpul trecut**."
+- "Detaliile pot fi **obiecte**, **flori**, **sunete**, **mirosuri**."
+- "La final: **revizuiești** și **transcrii** citeț."
+greseli:
+- ["În comentariu e bine să folosești multe exclamații.", "Limbajul trebuie să fie **sobru**."]
+- ["Descrierea emoției se scrie la persoana a III-a.", "La **persoana I singular**."]
+- ["Citatul se poate schimba ca să sune mai bine.", "Citatul se reproduce **exact**, între ghilimele."]
+- ["Impresia generală vine după detalii.", "Impresia generală vine **înaintea** detaliilor."]
+glosar:
+- [comentariu, "text în care explici semnificația unui fragment"]
+- [pasaj, "fragment dintr-un text mai lung"]
+- [citat, "cuvintele autorului, reproduse exact între ghilimele"]
+- [text liric, "text în care autorul își exprimă emoțiile și sentimentele"]
+- [text epic, "text în care sunt povestite întâmplări"]
+- [revizuire, "recitirea și îmbunătățirea unui text înainte să-l transcrii"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 18 (Repere și aplicații)."
+- "Camil Ressu: [Wikipedia](https://ro.wikipedia.org/wiki/Camil_Ressu). Ana Blandiana, *Dorința*: doar rezumat și citate foarte scurte; poezia nu este în domeniul public."
+linkuri_subsol:
+- [descrierea-scrisa.html, "Lecția anterioară: Textul descriptiv (redactare)"]
+- [harta-sentimentelor.html, "Lecția următoare: Recapitulare, Harta sentimentelor"]
+intrebari:
+- {id: "ro3r-m1", at: comentariul, sec: comentariul, t: mcq, q: "Primul pas la comentarea unui text este:", o: ["să-l citești atent și să stabilești dacă e liric sau epic", "să-l copiezi", "să-l recitești fără să înțelegi", "să-l traduci"], a: 0, e: "Apoi ideile și figurile."}
+- {id: "ro3r-m2", at: comentariul, sec: comentariul, t: tf, q: "Comentariul poate folosi multe exclamații și exprimări metaforice.", a: false, e: "Limbajul trebuie sobru și concis."}
+- {id: "ro3r-m3", at: emotia, sec: emotia, t: mcq, q: "Descrierea unei emoții personale se scrie la:", o: ["persoana I, singular, timpul trecut", "persoana a III-a, viitor", "persoana a II-a, imperativ", "persoana I, plural, viitor"], a: 0, e: "Povestești ce ai trăit."}
+- {id: "ro3r-m4", at: emotia, sec: emotia, t: mcq, q: "Într-o descriere de emoție mergi:", o: ["de la impresia generală la detalii", "de la detalii la impresia generală", "doar cu detalii", "doar cu impresii"], a: 0, e: "Așa cere manualul."}
+- {id: "ro3r-m5", at: emotia, sec: emotia, t: tf, q: "Printre detalii poți aminti sunete și mirosuri.", a: true, e: "Obiecte, flori, sunete, mirosuri."}
+- {id: "ro3r-1", at: final, sec: comentariul, t: match, q: "Potrivește noțiunea cu sensul.", pairs: [["text liric", "exprimă emoții și sentimente"], ["text epic", "povestește întâmplări"], ["citat", "cuvintele autorului, reproduse exact"]], e: "Noțiuni de bază pentru comentariu."}
+- {id: "ro3r-2", at: final, sec: comentariul, t: mcq, q: "„Dorința” de Ana Blandiana exprimă mai ales:", o: ["bucuria de a trăi", "frica de întuneric", "furia", "plictiseala"], a: 0, e: "Cu uimire și neastâmpăr."}
+- {id: "ro3r-3", at: final, sec: comentariul, t: tf, q: "Verbele la conjunctiv din „Dorința” arată dorințe.", a: true, e: "Să ies, să întreb."}
+- {id: "ro3r-4", at: final, sec: emotia, t: mcq, q: "Prima informație dintr-o descriere de emoție este:", o: ["momentul și starea de spirit", "concluzia", "titlul unui film", "o definiție"], a: 0, e: "Când și cum te simțeai."}
+- {id: "ro3r-5", at: final, sec: comentariul, t: mcq, q: "Cum se introduce corect un citat?", o: ["între ghilimele, fără modificări", "fără ghilimele", "schimbând cuvintele", "în paranteză, rezumat"], a: 0, e: "Reproduci exact."}
+- {id: "ro3r-6", at: final, sec: emotia, t: tf, q: "Descrierea unei emoții trebuie să aibă 5–10 rânduri.", a: false, e: "Compunerea are 150–300 de cuvinte; 5–10 rânduri e comentariul grupei."}
+- {id: "ro3r-7", at: final, sec: comentariul, t: mcq, q: "„Copilăroasă și moale” (dimineață) sunt:", o: ["epitete", "comparații", "enumerații", "rime"], a: 0, e: "Însușiri ale dimineții."}

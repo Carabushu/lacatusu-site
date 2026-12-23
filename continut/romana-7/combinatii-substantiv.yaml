@@ -1,0 +1,139 @@
+slug: combinatii-substantiv
+titlu: "Posibilități combinatorii ale substantivului: funcțiile sintactice"
+eticheta: "Limba română · Unitatea 3 · Lecția 14 din 19"
+intrebare: "Același substantiv poate fi subiect, complement sau atribut. Cum afli ce este?"
+intro: "Un substantiv nu stă singur într-o propoziție: se leagă de alte cuvinte și primește o **funcție sintactică**. Învață să le recunoști: **subiect**, **nume predicativ**, **atribut substantival**, **complement direct**, **complement indirect**, **complement prepozițional** și **circumstanțiale**."
+durata: cam 40 de minute
+descriere: "Funcțiile sintactice ale substantivului în clasa a VII-a: subiect (exprimat, neexprimat), nume predicativ, atribut substantival (genitival, prepozițional, în nominativ, în dativ), complement direct, indirect, prepozițional, circumstanțial."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cuvânt în centru legat prin săgeți de alte cuvinte">
+  <circle cx="200" cy="200" r="48" fill="#fff"/>
+  <g fill="#ffd166"><circle cx="70" cy="110" r="30"/><circle cx="330" cy="110" r="30"/><circle cx="70" cy="300" r="30"/><circle cx="330" cy="300" r="30"/></g>
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M100 128 L160 175"/><path d="M300 128 L240 175"/><path d="M100 282 L160 225"/><path d="M300 282 L240 225"/></g>
+  </svg>
+ghiceste:
+  intrebare: "În „Cartea copilului e pe masă”, ce funcție are „copilului”?"
+  variante: "a) subiect · b) atribut substantival genitival · c) complement direct"
+  raspuns: |
+    **b)** „Copilului” determină substantivul **carte** și răspunde la întrebarea *a cui?*: este **atribut substantival genitival**, la cazul genitiv.
+sectiuni:
+- id: subiect-np
+  titlu: "Subiectul și numele predicativ"
+  toc: Subiect, NP
+  md: |
+    Pe lângă verbul-predicat, substantivul are două funcții speciale: **subiect** și **nume predicativ**. Subiectul și predicatul sunt în **interdependență**: verbul impune subiectului **nominativul**, iar subiectul impune verbului **persoana** și **numărul**.
+
+    **Subiectul** poate fi:
+
+    :::cards
+    **Exprimat simplu**: un singur termen (*Mihai este elev bun.*).
+    **Exprimat multiplu**: doi sau mai mulți termeni coordonați (*Supărarea, neliniștea, îngrijorarea sunt reacții.*).
+    **Neexprimat subînțeles**: a fost spus mai înainte, la persoana a III-a (*Mihai a venit. [El] a ținut o carte.*).
+    **Neexprimat inclus**: se deduce din desinența verbului, la persoana I sau a II-a (*Merg la școală.*).
+    :::
+
+    **Numele predicativ** face parte dintr-un **predicat nominal** (verb copulativ + nume predicativ). Substantivul poate fi:
+
+    - la **nominativ**: *Ana este o prietenă bună.*
+    - la **acuzativ cu prepoziție** sau locuțiune prepozițională: *Penarul este din plastic.*
+    - la **genitiv cu prepoziție** sau locuțiune: *El este contra conflictelor.*
+
+    [[mini]]
+- id: atribut
+  titlu: "Atributul substantival"
+  toc: Atributul
+  md: |
+    Când substantivul este **centru**, îi pot fi adăugați adjuncți cu funcția de **atribut**. Atributul poate fi: **substantival, pronominal, adjectival, verbal, adverbial**.
+
+    **Atributul substantival** poate fi:
+
+    | Fel | Caz | Exemplu |
+    |---|---|---|
+    | **genitival** | genitiv fără prepoziție | *Cartea **copilului** e pe masă.* |
+    | **prepozițional** | acuzativ cu prepoziție | *Cartea **de la bunica** e frumoasă.* |
+    | **prepozițional** | genitiv cu prepoziție/locuțiune | *Lupta **contra violenței** e importantă.* |
+    | **prepozițional** | dativ cu prepoziție | *Succesul **datorită perseverenței** e lăudabil.* |
+    | **în nominativ** | nominativ | *Orașul **Brașov** e frumos.* |
+    | **în dativ** | dativ fără prepoziție | *Dan este nepot **de soră Mariei**.* |
+
+    [[mini]]
+- id: complemente
+  titlu: "Complementele și circumstanțialele"
+  toc: Complemente
+  md: |
+    Ca adjunct al **verbului** (sau al unui adjectiv), substantivul are funcțiile:
+
+    | Funcție | Când | Exemplu |
+    |---|---|---|
+    | **complement direct** | acuzativ fără prepoziție sau cu „pe” | *Citesc **o revistă**. Îl văd **pe Dan**.* |
+    | **complement indirect** | dativ | *Îi dau **băiatului** un sfat.* |
+    | **complement prepozițional** | acuzativ sau genitiv cu prepoziție | *Mă gândesc **la vacanță**.* |
+    | **circumstanțial de loc** | acuzativ/genitiv cu prepoziție | *Pune cărțile **în bibliotecă**.* |
+    | **circumstanțial de timp** | acuzativ/genitiv | *A ajuns **după ora stabilită**.* |
+    | **circumstanțial de mod** | acuzativ cu prepoziție | *Scrie **fără grabă**.* |
+    | **circumstanțial de cauză** | acuzativ cu prepoziție | *E roșu **de furie**.* |
+    | **circumstanțial de scop** | acuzativ cu prepoziție | *Mergem **la cumpărături**.* |
+
+    **Sfat la test:** găsește mai întâi **verbul** și **subiectul**; apoi pune întrebările *ce?, pe cine?* (CD), *cui?* (CI), *unde? când? cum? de ce? pentru ce?* (circumstanțiale), *a cui?, care?* (atribut).
+
+    [[lab functii]]
+
+    :::rezolvat Exemplu rezolvat: analiza unui substantiv
+    Analizează substantivul **copilului** din „Cartea copilului e pe masă.”
+    - **Fel**: comun, simplu, masculin, singular.
+    - **Articulare**: articulat hotărât (-ul-ui).
+    - **Caz**: genitiv.
+    - **Funcție**: atribut substantival genitival, pentru că determină substantivul *carte*, la întrebarea „a cui?”.
+    :::
+
+    :::randul Rândul tău: funcția
+    În „Îi dau băiatului un sfat.”, ce funcție sintactică are „băiatului”?
+    raspuns: complement indirect / CI
+    indiciu: Pune întrebarea „cui dau sfatul?”.
+    rezolvare: „Băiatului” răspunde la *cui?* și este la **dativ**: **complement indirect**.
+    :::
+
+    :::ro Analiza la test
+    La test, manualul cere analiza după un model: *„duduia” – substantiv comun, simplu, genul feminin, numărul singular, cazul nominativ, articulat cu articolul hotărât „-a”, funcția sintactică de subiect.* Ține-te de ordinea asta: **fel, gen, număr, caz, articol, funcție**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Subiectul**: exprimat (simplu, multiplu) sau neexprimat (**subînțeles**, **inclus**); stă la **nominativ**."
+- "**Numele predicativ** (predicat nominal): nominativ sau acuzativ/genitiv cu prepoziție."
+- "**Atributul substantival**: **genitival** (fără prepoziție), **prepozițional**, **în nominativ**, **în dativ**."
+- "**Complement direct** (ce? pe cine?), **indirect** (cui? dativ), **prepozițional** (cu prepoziție)."
+- "**Circumstanțiale**: loc (unde?), timp (când?), mod (cum?), cauză (de ce?), scop (pentru ce?)."
+- "La analiză: **fel, gen, număr, caz, articol, funcție sintactică**."
+greseli:
+- ["Subiectul neexprimat nu există.", "Poate fi **subînțeles** sau **inclus**."]
+- ["Atributul genitival stă la acuzativ.", "Stă la **genitiv**, fără prepoziție."]
+- ["Complementul indirect este mereu la acuzativ.", "Este la **dativ**."]
+- ["Numele predicativ apare lângă orice verb.", "Apare după un verb **copulativ** (a fi, a părea…)."]
+glosar:
+- [funcție sintactică, "rolul unui cuvânt în propoziție"]
+- [subiect, "cel care face sau suferă acțiunea; stă la nominativ"]
+- [nume predicativ, "parte a predicatului nominal, după verbul copulativ"]
+- [atribut, "determină un substantiv sau un substitut"]
+- [complement direct, "răspunde la ce? sau pe cine?"]
+- [complement indirect, "răspunde la cui?; stă la dativ"]
+- [circumstanțial, "arată loc, timp, mod, cauză sau scop"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 14 (Repere și aplicații)."
+- "Exemplele sunt create pentru exercițiu sau luate din manual."
+linkuri_subsol:
+- [prepozitia.html, "Lecția anterioară: Prepoziția"]
+- [adjectivul.html, "Lecția următoare: Adjectivul"]
+intrebari:
+- {id: "ro3n-m1", at: subiect-np, sec: subiect-np, t: mcq, q: "Subiectul „inclus” se recunoaște:", o: ["din desinența verbului", "din prepoziție", "din articol", "din rimă"], a: 0, e: "La persoana I sau a II-a: „Merg la școală”."}
+- {id: "ro3n-m2", at: subiect-np, sec: subiect-np, t: tf, q: "Subiectul stă la cazul nominativ.", a: true, e: "Verbul impune nominativul."}
+- {id: "ro3n-m3", at: atribut, sec: atribut, t: mcq, q: "În „Cartea copilului”, „copilului” este:", o: ["atribut substantival genitival", "complement direct", "subiect", "nume predicativ"], a: 0, e: "Determină substantivul „carte”; genitiv."}
+- {id: "ro3n-m4", at: complemente, sec: complemente, t: mcq, q: "„Îi dau băiatului un sfat”: „băiatului” este:", o: ["complement indirect", "complement direct", "subiect", "circumstanțial de loc"], a: 0, e: "Dativ."}
+- {id: "ro3n-m5", at: complemente, sec: complemente, t: mcq, q: "„Mergem la cumpărături”: „la cumpărături” este circumstanțial de:", o: ["scop", "loc", "timp", "cauză"], a: 0, e: "Răspunde la „pentru ce?”."}
+- {id: "ro3n-1", at: final, sec: complemente, t: match, q: "Potrivește funcția cu întrebarea.", pairs: [["complement direct", "ce? pe cine?"], ["complement indirect", "cui?"], ["circumstanțial de timp", "când?"]], e: "Întrebările te ajută să recunoști funcția."}
+- {id: "ro3n-2", at: final, sec: subiect-np, t: mcq, q: "„Penarul este din plastic.” „Din plastic” este:", o: ["nume predicativ", "subiect", "complement direct", "atribut"], a: 0, e: "După verbul copulativ „este”, cu prepoziție."}
+- {id: "ro3n-3", at: final, sec: atribut, t: tf, q: "„Orașul Brașov”: „Brașov” este atribut în nominativ.", a: true, e: "Substantiv propriu, în nominativ."}
+- {id: "ro3n-4", at: final, sec: atribut, t: mcq, q: "„Lupta contra violenței”: „contra violenței” este:", o: ["atribut substantival prepozițional", "subiect", "complement indirect", "nume predicativ"], a: 0, e: "Genitiv cu prepoziție."}
+- {id: "ro3n-5", at: final, sec: complemente, t: tf, q: "„Mă gândesc la vacanță”: „la vacanță” este complement prepozițional.", a: true, e: "Acuzativ cu prepoziție, după verbul „a se gândi”."}
+- {id: "ro3n-6", at: final, sec: complemente, t: mcq, q: "„Scrie fără grabă”: „fără grabă” arată:", o: ["modul", "locul", "timpul", "cauza"], a: 0, e: "Răspunde la „cum?”."}
+- {id: "ro3n-7", at: final, sec: subiect-np, t: mcq, q: "„Mihai a venit. A ținut o carte.” Subiectul din a doua propoziție este:", o: ["neexprimat subînțeles", "neexprimat inclus", "exprimat multiplu", "exprimat simplu"], a: 0, e: "Reiese din propoziția anterioară, la persoana a III-a."}

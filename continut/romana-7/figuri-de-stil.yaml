@@ -1,0 +1,130 @@
+slug: figuri-de-stil
+titlu: "Limbajul figurat în „Lacul”: epitet, personificare, comparație, enumerație"
+eticheta: "Limba română · Unitatea 3 · Lecția 3 din 19"
+intrebare: "Cum poate un lac să „tresară” și un nufăr să fie „galben” în mintea ta?"
+intro: "Poetul nu spune doar ce vede, ci **colorează** și **animă** lucrurile. Înveți patru **figuri de stil**: **epitetul**, **personificarea**, **comparația** și **enumerația**, găsite în „Lacul”, și afli ce rol au culorile și sunetele repetate."
+durata: cam 30 de minute
+descriere: "Figuri de stil în clasa a VII-a: epitetul (cromatic), personificarea, comparația și enumerația, cu exemple din poezia Lacul de Mihai Eminescu, plus rolul culorilor și al sunetelor care se repetă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un nufăr galben pe apă, cu o față zâmbitoare în valuri">
+  <path d="M30 250 Q120 220 200 250 T370 250 V340 H30Z" fill="#fff" opacity=".28"/>
+  <g fill="#ffd166"><ellipse cx="200" cy="230" rx="46" ry="30"/><ellipse cx="150" cy="240" rx="30" ry="20"/><ellipse cx="250" cy="240" rx="30" ry="20"/></g>
+  <circle cx="200" cy="228" r="14" fill="#fff"/>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M110 290 H290"/><path d="M140 315 H260"/></g>
+  <circle cx="300" cy="80" r="36" fill="#fff" opacity=".9"/>
+  </svg>
+ghiceste:
+  intrebare: "În „Lacul codrilor albastru”, ce face cuvântul „albastru”?"
+  variante: "a) spune ce culoare are lacul, ca un adjectiv obișnuit și atât · b) dă o însușire deosebită lacului și creează o imagine · c) compară lacul cu cerul"
+  raspuns: |
+    **b)** „Albastru” este un **epitet**: dă lacului o însușire care îl face să se vadă în minte. Fiind o culoare, este un **epitet cromatic**.
+sectiuni:
+- id: figuri
+  titlu: "Patru figuri de stil"
+  toc: Figurile
+  md: |
+    **Figurile de stil** sunt procedee prin care cuvintele spun ceva mai expresiv decât în vorbirea obișnuită. Patru dintre ele apar în lecția asta:
+
+    :::cards
+    **Epitetul** determină un substantiv sau un verb prin cuvinte care arată o însușire deosebită. Se poate exprima prin adjectiv (*nuferi galbeni*), adverb (*să-mi cadă lin pe piept*) sau substantiv care arată un metal sau un material (*pădurea de argint*).
+    **Personificarea** dă însușiri omenești unor ființe necuvântătoare, lucruri sau fenomene ale naturii: *lacul… tresărind*, *blândei lune*, *vântu-n trestii lin foșnească*. Se formează cu un verb sau un adjectiv omenesc sau cu un substantiv la **vocativ** (*Doină, doină, cântic dulce*).
+    **Comparația** arată o asemănare între două lucruri, cu ajutorul unor cuvinte-legătură: *ca, precum, cât, asemenea, aidoma, întocmai*. Ex.: „Pe un deal răsare luna, **ca** o vatră de jăratic.”
+    **Enumerația** este o înșiruire de termeni de același fel (substantive, adjective, verbe) care subliniază o idee. Ex.: *suspin și sufăr*; „Povești și doine, ghicitori, eresuri.”
+    :::
+
+    [[mini]]
+- id: in-lacul
+  titlu: "Figurile din „Lacul”"
+  toc: În „Lacul”
+  md: |
+    **Epitetele cromatice** (de culoare): *lacul codrilor **albastru**, nuferi **galbeni**, cercuri **albe***. Culorile fac imaginea limpede și blândă, ca într-o pictură.
+
+    În strofa a IV-a există epitete exprimate prin **adjectiv** (*blândei* lune, *unduioasa* apă) și prin **adverb** (*lin* foșnească). Ele sugerează **liniște și armonie**.
+
+    **Personificarea** din prima strofă: lacul **tresare** și **cutremură** o barcă, ca o ființă vie. Lacul pare să trăiască emoția tânărului.
+
+    **Enumerația** *suspin și sufăr* (ultima strofă) arată **durerea** care se adună.
+
+    **Inversiunea** (schimbarea ordinii firești a cuvintelor): în loc de „Lacul albastru al codrilor”, Eminescu scrie „Lacul codrilor albastru”, așa că epitetul vine la sfârșit, în rimă, și sună ca o rază de culoare. În ultima strofă, epitetul **singuratic** pus chiar la începutul propoziției spune dintr-odată starea tânărului: este **singur**.
+
+    **Sunetele care se repetă** dau muzicalitate. În primul vers revine consoana **l** (*Lacul codrilor albastru*), care sugerează unduirea apei. Versul „Unduioasa apă sune” repetă vocala **u**, care sugerează sunetul valurilor. (La alte lecții afli că se numesc **aliterație**, pentru consoane, și **asonanță**, pentru vocale.)
+
+    **Repetiția** cuvântului *parc* în „parc-ascult și parc-aștept” arată că întâlnirea este doar o **visare**: tânărul **nu e sigur** de ce aude și așteaptă.
+
+    Strofa întâi și ultima descriu lacul: prima, calm și plin de nuferi; ultima, cu același lac, dar „singuratic”. Simetria arată că **lacul oglindește trăirile** tânărului.
+
+    [[lab figuri]]
+
+    :::rezolvat Exemplu rezolvat: figurile din primele două versuri
+    „Lacul codrilor albastru / Nuferi galbeni îl încarcă.” Ce figuri de stil găsești?
+    - *Albastru* determină *lacul* și arată culoarea: **epitet cromatic**, exprimat prin adjectiv.
+    - *Galbeni* determină *nuferi*: tot **epitet cromatic**, exprimat prin adjectiv.
+    - Cuvintele *lacul codrilor albastru* sunt în ordine neobișnuită: **inversiune**.
+    - Rolul: o imagine plină de culoare, calmă, ca într-un tablou.
+    :::
+
+    :::randul Rândul tău: epitetul
+    În „să-mi cadă **lin** pe piept”, ce parte de vorbire exprimă epitetul „lin”?
+    raspuns: adverb
+    indiciu: „Lin” spune cum cade, adică determină un verb.
+    rezolvare: *Lin* determină verbul *să cadă* și arată felul acțiunii: **epitet exprimat prin adverb**.
+    :::
+
+    [[mini]]
+- id: alte-exemple
+  titlu: "Alte exemple din Eminescu"
+  toc: Exemple
+  md: |
+    Aceleași figuri apar și în alte poezii. Verifică-te pe fragmente scurte:
+
+    - „Pe un deal răsare luna, **ca** o vatră de jăratic.” (*Călin – file din poveste*): **comparație** între lună și jăratic; arată culoarea și căldura.
+    - „Arde-n candel-o lumină **cât** un sâmbure de mac.”: **comparație** care arată cât de mică e lumina.
+    - „Trecut-au anii **ca nori lungi pe șesuri**”: **comparație** pentru trecerea timpului.
+    - „Povești și doine, ghicitori, eresuri”: **enumerație** a lucrurilor din copilărie.
+    - „mândra glăsuire a pădurii **de argint**”: **epitet** exprimat prin substantivul care arată un metal.
+
+    :::ro Nufărul termal de lângă Oradea
+    În România există un nufăr cu totul special: **nufărul termal** (*Nymphaea lotus* var. *thermalis*). Crește **numai** în apa caldă (în jur de 30 °C) a pârâului **Peța**, lângă Oradea, la Sânmartin, în județul Bihor. Din 1932 pârâul e rezervație, iar planta e declarată monument al naturii.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Epitetul** = însușire deosebită dată unui substantiv sau verb; poate fi exprimat prin **adjectiv**, **adverb** sau **substantiv** (metal, material)."
+- "**Personificarea** = însușiri omenești date lucrurilor și naturii (*lacul tresărind*)."
+- "**Comparația** = asemănare cu termen de legătură (*ca, cât, precum*)."
+- "**Enumerația** = înșiruire de termeni de același fel (*suspin și sufăr*)."
+- "Epitetele **cromatice** (albastru, galbeni, albe) fac imaginea limpede ca într-un tablou."
+- "**Inversiunea** și **repetiția** (*parc… parc…*) arată emoția și visarea."
+greseli:
+- ["Orice adjectiv este epitet.", "Epitetul scoate în evidență o însușire deosebită; nu orice adjectiv o face."]
+- ["Epitetul se exprimă doar prin adjectiv.", "Poate fi și **adverb** (*lin*) sau **substantiv** (*pădure de argint*)."]
+- ["Comparația nu are cuvânt de legătură.", "Are: *ca, cât, precum, asemenea, aidoma*."]
+- ["Personificarea înseamnă că poetul vorbește despre oameni.", "Înseamnă că **lucrurile** primesc însușiri **omenești**."]
+glosar:
+- [figură de stil, "procedeu prin care limbajul devine mai expresiv"]
+- [epitet, "figură de stil care arată o însușire deosebită a unui substantiv sau verb"]
+- [personificare, "atribuirea de însușiri omenești unor lucruri sau ființe necuvântătoare"]
+- [comparație, "figură de stil care arată o asemănare între două lucruri"]
+- [enumerație, "înșiruire de termeni de același fel"]
+- [inversiune, "schimbarea ordinii obișnuite a cuvintelor în enunț"]
+- [epitet cromatic, "epitet care arată o culoare"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 3 (Repere și aplicații)."
+- "Mihai Eminescu, *Lacul*, *Călin (file din poveste)*, *Trecut-au anii…* (domeniu public)."
+- "Nufărul termal din pârâul Peța: [Wikipedia](https://en.wikipedia.org/wiki/Nymphaea_lotus_f._thermalis)."
+linkuri_subsol:
+- [textul-liric.html, "Lecția anterioară: Textul liric"]
+- [semnificatii-lacul.html, "Lecția următoare: Semnificațiile textului „Lacul”"]
+intrebari:
+- {id: "ro3c-m1", at: figuri, sec: figuri, t: mcq, q: "„Nuferi galbeni” este un epitet:", o: ["cromatic, exprimat prin adjectiv", "exprimat prin adverb", "exprimat prin substantiv", "o personificare"], a: 0, e: "Galbeni arată culoarea nuferilor."}
+- {id: "ro3c-m2", at: figuri, sec: figuri, t: tf, q: "Epitetul poate fi exprimat și prin adverb.", a: true, e: "Exemplu: „să-mi cadă lin pe piept”."}
+- {id: "ro3c-m3", at: in-lacul, sec: in-lacul, t: mcq, q: "„Lacul… tresărind” este o:", o: ["personificare", "enumerație", "comparație", "inversiune"], a: 0, e: "Lacul face un gest omenesc."}
+- {id: "ro3c-m4", at: in-lacul, sec: in-lacul, t: mcq, q: "Repetiția lui „parc” arată că întâlnirea este:", o: ["o visare, nesigură", "reală", "ținută în secret", "un joc"], a: 0, e: "Tânărul nu e sigur de ce aude."}
+- {id: "ro3c-m5", at: alte-exemple, sec: alte-exemple, t: mcq, q: "„Luna ca o vatră de jăratic” este:", o: ["comparație", "enumerație", "epitet", "personificare"], a: 0, e: "Cuvântul „ca” leagă cei doi termeni."}
+- {id: "ro3c-1", at: final, sec: figuri, t: match, q: "Potrivește figura de stil cu exemplul.", pairs: [["epitet", "nuferi galbeni"], ["personificare", "lacul tresărind"], ["enumerație", "suspin și sufăr"]], e: "Fiecare figură are un rol: culoare, viață, intensitate."}
+- {id: "ro3c-2", at: final, sec: figuri, t: mcq, q: "Care cuvânt este un termen de legătură al comparației?", o: ["cât", "dar", "și", "sau"], a: 0, e: "Ca, cât, precum, asemenea, aidoma, întocmai."}
+- {id: "ro3c-3", at: final, sec: in-lacul, t: tf, q: "„Singuratic”, pus la începutul ultimei strofe, scoate în evidență starea tânărului.", a: true, e: "Poziția de la început o subliniază."}
+- {id: "ro3c-4", at: final, sec: in-lacul, t: mcq, q: "Ce sugerează consoana „l” repetată în „Lacul codrilor albastru”?", o: ["unduirea apei", "mânia", "frica", "zgomot de unelte"], a: 0, e: "Sunetul curge ca apa."}
+- {id: "ro3c-5", at: final, sec: figuri, t: tf, q: "O personificare poate fi făcută cu un substantiv la vocativ.", a: true, e: "Exemplu: „Doină, doină, cântic dulce”."}
+- {id: "ro3c-6", at: final, sec: alte-exemple, t: mcq, q: "„Povești și doine, ghicitori, eresuri” este:", o: ["o enumerație", "o comparație", "un epitet", "o personificare"], a: 0, e: "Șir de substantive de același fel."}
+- {id: "ro3c-7", at: final, sec: in-lacul, t: mcq, q: "Epitetele din strofa a IV-a (blândei, unduioasa, lin) sugerează:", o: ["liniște și armonie", "furie", "frică", "grabă"], a: 0, e: "Peisajul e calm, ca într-un vis."}

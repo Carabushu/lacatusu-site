@@ -1,0 +1,124 @@
+slug: combinatii-adjectiv
+titlu: "Posibilități combinatorii ale adjectivului: atribut, nume predicativ, adjectiv centru"
+eticheta: "Limba română · Unitatea 3 · Lecția 16 din 19"
+intrebare: "„Fata e veselă” și „fata veselă”: au același adjectiv, dar nu aceeași funcție. Care e diferența?"
+intro: "Adjectivul se leagă de alte cuvinte. Învață când este **adjunct** (**atribut adjectival** sau **nume predicativ**) și când este **centru**, adică are el însuși un **complement** sau un **circumstanțial**."
+durata: cam 35 de minute
+descriere: "Funcțiile sintactice ale adjectivului în clasa a VII-a: atribut adjectival, nume predicativ, adjectivul centru cu complement prepozițional, indirect și circumstanțiale, dublul rol adjunct și centru."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cuvânt-adjectiv cu două săgeți: spre un substantiv și spre un complement">
+  <rect x="150" y="170" width="100" height="60" rx="14" fill="#ffd166"/>
+  <rect x="30" y="170" width="90" height="60" rx="14" fill="#fff"/><rect x="280" y="170" width="90" height="60" rx="14" fill="#fff" opacity=".8"/>
+  <g stroke="#fff" stroke-width="6" stroke-linecap="round"><path d="M122 200 H148"/><path d="M252 200 H278"/></g>
+  </svg>
+ghiceste:
+  intrebare: "În „El pare vesel”, ce funcție are „vesel”?"
+  variante: "a) atribut adjectival · b) nume predicativ · c) complement direct"
+  raspuns: |
+    **b)** „Vesel” vine după un verb copulativ (*a pare*) și face parte din predicat: este **nume predicativ**. Un atribut adjectival, în schimb, determină direct un substantiv: *băiatul vesel*.
+sectiuni:
+- id: adjunct
+  titlu: "Adjectivul ca adjunct"
+  toc: Adjunct
+  md: |
+    Când adjectivul **determină** un alt cuvânt, el este **adjunct** și poate avea funcția de:
+
+    :::cards
+    **Atribut adjectival**, în grupul nominal: *Fata s-a bucurat de **nota mare**.*
+    **Nume predicativ**, în grupul verbal, lângă un verb copulativ: *El pare **vesel**.*
+    :::
+
+    **Atributul adjectival** poate determina:
+
+    - un **substantiv**: *Fata s-a bucurat de nota **mare**.*
+    - un **pronume**: *Dumnealui **mai îndrăzneț** a vorbit.*
+    - un **numeral cu valoare pronominală**: *Doi **mai triști** scriu poezii.*
+
+    Se poate exprima prin:
+
+    - **adjectiv propriu-zis**, la orice grad: *dispoziție **schimbătoare***;
+    - **adjectiv din participiu**: *emoția **trăită** l-a îmbujorat*;
+    - **adjectiv din gerunziu** (gerunziu acordat): *vocea **tremurândă** i-a dezvăluit emoția*;
+    - **adjectiv din adverb**: *băiat **bine***.
+
+    **Numele predicativ** se află într-o relație **ternară**: depinde atât de **subiect**, cât și de **verbul copulativ**: *El **pare vesel**.*
+
+    [[mini]]
+- id: centru
+  titlu: "Adjectivul ca centru"
+  toc: Centru
+  md: |
+    Adjectivul poate fi el însuși **centru**: are cuvinte care îl determină, numite **adjuncți**. Poate fi determinat de:
+
+    | Adjunct | Exemplu |
+    |---|---|
+    | **complement prepozițional** | *El este **plin de griji**. Este **vrednic de respect**.* |
+    | **complement indirect** (dativ) | *Ea este recunoscătoare **colegilor de clasă**.* |
+    | **circumstanțial de loc** | *Ea este veselă **la petreceri**.* |
+    | **circumstanțial de timp** | *El este îngândurat **de zile bune**.* |
+    | **circumstanțial de mod** | *Este un copil frumos **sufletește**.* |
+    | **circumstanțial de cauză** | *Ana este slabă **de nemâncată**.* |
+    | **circumstanțial de scop** | *Este foarte atentă **pentru a înțelege lecția**.* |
+
+    Un adjectiv poate avea **dublu rol**: **adjunct** pentru un substantiv și **centru** pentru propriul complement. În „*Fata **surprinsă** de emoțiile ei vorbește cu mama*”, *surprinsă* este **adjunct** (atribut) pentru *fata* și **centru** pentru *de emoțiile ei* (complement prepozițional).
+
+    [[lab adjectiv]]
+
+    :::rezolvat Exemplu rezolvat: analiza unui adjectiv
+    Analizează adjectivul **veselă** din „Ea este veselă la petreceri.”
+    - **Fel**: adjectiv propriu-zis, variabil, cu patru forme.
+    - **Acord**: cu *ea* (feminin, singular, nominativ). **Grad**: pozitiv.
+    - **Funcție**: **nume predicativ** (după verbul copulativ *este*).
+    - Ca **centru**: este determinat de *la petreceri*, **circumstanțial de loc**.
+    :::
+
+    :::randul Rândul tău: funcția adjectivului
+    În „Fata mare a plecat.”, ce funcție are adjectivul „mare”?
+    raspuns: atribut adjectival
+    indiciu: Determină substantivul „fata”, nu stă după un verb copulativ.
+    rezolvare: **Atribut adjectival**, pentru că determină substantivul *fata*.
+    :::
+
+    :::ro Adolescenții și grupul
+    Textul din manual spune că **influența grupului** asupra adolescentului e puternică: dorința de a petrece timpul liber cu prietenii și de a fi acceptat de ceilalți. O poți observa și tu la școală, în felul în care vă alegeți hainele sau muzica.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Adjunct**: **atribut adjectival** (*nota mare*) sau **nume predicativ** (*El pare vesel*)."
+- "Atributul adjectival determină un **substantiv**, **pronume** sau **numeral pronominal**."
+- "Se exprimă prin adjectiv **propriu-zis**, din **participiu**, din **gerunziu** acordat sau din **adverb**."
+- "**Numele predicativ** depinde de **subiect** și de **verbul copulativ** (relație ternară)."
+- "**Adjectivul centru** poate avea **complement prepozițional**, **complement indirect** și **circumstanțiale**."
+- "Un adjectiv poate fi **adjunct** și **centru** în același timp."
+greseli:
+- ["Numele predicativ nu depinde de subiect.", "Depinde de **subiect** și de **verbul copulativ**."]
+- ["Atributul adjectival stă doar după substantiv.", "Poate sta și înainte (*Bunul tată*)."]
+- ["Adjectivul nu poate avea complement.", "Poate: *plin **de griji***."]
+- ["„Fata veselă” și „Fata e veselă” au aceeași funcție.", "Primul e **atribut**, al doilea **nume predicativ**."]
+glosar:
+- [adjunct, "cuvânt care determină un alt cuvânt (centru)"]
+- [centru, "cuvântul determinat de adjuncți"]
+- [atribut adjectival, "adjectiv care determină un substantiv sau un substitut al lui"]
+- [nume predicativ, "parte a predicatului nominal, după verbul copulativ"]
+- [verb copulativ, "verb ca a fi, a părea, care leagă subiectul de numele predicativ"]
+- [gerunziu acordat, "gerunziu care se acordă ca un adjectiv (vocea tremurândă)"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 16 (Repere și aplicații)."
+- "Exemplele sunt create pentru exercițiu sau luate din manual."
+linkuri_subsol:
+- [adjectivul.html, "Lecția anterioară: Adjectivul"]
+- [descrierea-scrisa.html, "Lecția următoare: Textul descriptiv (redactare)"]
+intrebari:
+- {id: "ro3p-m1", at: adjunct, sec: adjunct, t: mcq, q: "În „Nota mare m-a bucurat”, „mare” este:", o: ["atribut adjectival", "nume predicativ", "complement direct", "subiect"], a: 0, e: "Determină substantivul „nota”."}
+- {id: "ro3p-m2", at: adjunct, sec: adjunct, t: tf, q: "Numele predicativ se află după un verb copulativ.", a: true, e: "A fi, a părea, a deveni…"}
+- {id: "ro3p-m3", at: centru, sec: centru, t: mcq, q: "„Plin de griji”: „de griji” este:", o: ["complement prepozițional al adjectivului", "subiect", "atribut substantival", "nume predicativ"], a: 0, e: "Adjectivul „plin” e centru."}
+- {id: "ro3p-m4", at: centru, sec: centru, t: tf, q: "Un adjectiv poate fi, în același timp, adjunct și centru.", a: true, e: "De exemplu: fata surprinsă de emoțiile ei."}
+- {id: "ro3p-m5", at: centru, sec: centru, t: mcq, q: "„Ea este recunoscătoare colegilor”: „colegilor” este:", o: ["complement indirect", "complement direct", "subiect", "atribut"], a: 0, e: "La dativ, determină adjectivul."}
+- {id: "ro3p-1", at: final, sec: adjunct, t: match, q: "Potrivește exemplul cu funcția adjectivului.", pairs: [["fata mare", "atribut adjectival"], ["El pare vesel", "nume predicativ"], ["plin de griji", "adjectiv centru"]], e: "Funcția depinde de cuvintele din jur."}
+- {id: "ro3p-2", at: final, sec: adjunct, t: mcq, q: "„Vocea tremurândă” conține un adjectiv provenit din:", o: ["gerunziu", "participiu", "adverb", "verb la infinitiv"], a: 0, e: "Gerunziu acordat."}
+- {id: "ro3p-3", at: final, sec: centru, t: mcq, q: "„Este atentă pentru a înțelege lecția.” „Pentru a înțelege lecția” este circumstanțial de:", o: ["scop", "loc", "timp", "cauză"], a: 0, e: "Răspunde la „pentru ce?”."}
+- {id: "ro3p-4", at: final, sec: adjunct, t: tf, q: "Atributul adjectival poate determina un pronume.", a: true, e: "Dumnealui mai îndrăzneț."}
+- {id: "ro3p-5", at: final, sec: centru, t: mcq, q: "„Ana este slabă de nemâncată.” „De nemâncată” este circumstanțial de:", o: ["cauză", "scop", "mod", "loc"], a: 0, e: "De ce este slabă? Din cauza nemâncării."}
+- {id: "ro3p-6", at: final, sec: adjunct, t: mcq, q: "Numele predicativ este într-o relație:", o: ["ternară", "binară", "de coordonare", "de rimă"], a: 0, e: "Depinde de subiect și de verbul copulativ."}
+- {id: "ro3p-7", at: final, sec: centru, t: tf, q: "În „fata surprinsă de emoții”, „surprinsă” este doar adjunct, nu și centru.", a: false, e: "Este și adjunct (pentru „fata”), și centru (pentru „de emoții”)."}

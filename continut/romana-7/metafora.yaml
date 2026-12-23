@@ -1,0 +1,115 @@
+slug: metafora
+titlu: "Limbajul figurat: metafora"
+eticheta: "Limba română · Unitatea 3 · Lecția 6 din 19"
+intrebare: "Cum poate un foșnet de frunze să fie un „hohot”?"
+intro: "O **metaforă** este o **comparație scurtată**: scoți cuvântul „ca” și unul dintre termeni, iar cuvintele capătă alt sens. Descoperi cum se formează, ce înseamnă **metaforă explicită** și **implicită** și cum le transformi pe una în alta."
+durata: cam 30 de minute
+descriere: "Metafora în clasa a VII-a: sens propriu și sens figurat, metafora ca comparație prescurtată, metafora explicită și implicită, transformarea comparației în metaforă, exemple din Eminescu, Alecsandri, Goga și Coșbuc."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O seceră de lună care se transformă într-o barcă de argint">
+  <path d="M120 130 A90 90 0 1 0 280 210 A70 70 0 1 1 120 130Z" fill="#ffd166"/>
+  <path d="M60 300 H340" stroke="#fff" stroke-width="7" stroke-linecap="round"/>
+  <path d="M120 270 H280 L255 300 H145Z" fill="#fff"/>
+  <path d="M190 270 V215 L240 270Z" fill="#fff" opacity=".7"/>
+  </svg>
+ghiceste:
+  intrebare: "„Hohot de frunze” înseamnă:"
+  variante: "a) un râs puternic al frunzelor, care pot să râdă · b) foșnetul puternic al frunzelor, comparat cu un hohot de râs · c) frunze uscate"
+  raspuns: |
+    **b)** Foșnetul frunzelor este **asemănat** cu un hohot. Dacă scoți primul termen al comparației, rămâne „hohot de frunze”: o **metaforă**.
+sectiuni:
+- id: sensul-figurat
+  titlu: "De la comparație la metaforă"
+  toc: Sens figurat
+  md: |
+    Cuvintele au un **sens propriu** („hohot” = râs zgomotos) și pot căpăta un **sens figurat**. Un fel de a obține sensul figurat: pleci de la o comparație și **îi scoți primul termen**.
+
+    :::chain
+    - Comparație: **foșnetul** de frunze este **ca** un hohot.
+    - Scoți cuvântul de legătură **ca** și primul termen (comparatul).
+    - Rămâne **hohot de frunze**: comparantul ia locul primului termen. Ai o **metaforă**.
+    :::
+
+    **Metafora** este figura de stil prin care se trece de la sensul obișnuit al unui cuvânt la alt sens, pe baza unei **comparații subînțelese**. Numele vine din greacă și înseamnă „transfer”. De aceea i se spune și **„comparație prescurtată”**.
+
+    Ca părți de vorbire, metaforele pot fi **substantive** sau **verbe** (*a lega*, *zâmbetul*). Se pot combina cu alte figuri: **epitet** (*hohot* *de frunze*), **repetiție**, **enumerație**.
+
+    [[mini]]
+- id: felurile
+  titlu: "Metafora explicită și implicită"
+  toc: Felurile
+  md: |
+    :::cards
+    **Metafora explicită (clară)**: apare în text și termenul **la care se referă**. Ex.: „*Lună tu, stăpâna mării*”: *stăpâna* e metafora, iar *luna* este numită.
+    **Metafora implicită (mai puțin clară)**: termenul la care se referă **nu apare**. Ex.: „*Cu o zale argintie se îmbracă mândra țară*” (Alecsandri): *zale argintie* înseamnă zăpada, dar zăpada nu e pomenită în vers.
+    :::
+
+    Alte exemple:
+
+    - „*Stăpâne codru, crai bătrân*” (Goga): **explicită**, *codrul* este numit „crai”.
+    - „Pe vodă-l zărește… cu *fulgeru-n mână*” (Coșbuc): **implicită**, *fulgerul* = sabia, dar sabia nu e numită.
+    - „Un bătrân și o bătrână – *două jucării stricate*” (Minulescu): **explicită**, bătrânii sunt numiți.
+
+    Uneori un **întreg text** poate fi o metaforă, ca **ghicitorile**: într-un text despre un „gogoloi” plin de ace nu apare cuvântul „arici”, dar tu îl descoperi.
+
+    **În poezia secolului XX**, expresivitatea vine mai puțin din figuri și mai mult din **amestecul de limbaje** (de exemplu, limbajul bancar: „furtuna bursieră”, „înghețarea prețurilor”, „bani lichizi”).
+
+    [[lab metafore]]
+
+    :::rezolvat Exemplu rezolvat: comparație → metaforă
+    Transformă comparația „Ploaia, ca o perdea de sticlă, acoperea orașul” în metaforă.
+    - Găsește cei doi termeni: *ploaia* (comparatul) și *perdea de sticlă* (comparantul).
+    - Scoți „ca” și primul termen: ploaia dispare din propoziție.
+    - Rămâne comparantul, care preia rolul: „**Perdeaua de sticlă** acoperea orașul.”
+    - Termenul „ploaia” nu mai apare, deci metafora e **implicită**.
+    :::
+
+    :::randul Rândul tău: explicită sau implicită?
+    În „Lună tu, stăpâna mării”, metafora „stăpâna” este explicită sau implicită?
+    raspuns: explicită / explicita
+    indiciu: Se pomenește în vers și termenul la care se referă?
+    rezolvare: Da, luna este numită („Lună tu”), deci metafora este **explicită**.
+    :::
+
+    :::ro Metafora în folclorul nostru
+    Ghicitorile din popor sunt mici metafore ascunse. Una descrie un „gogoloi” plin de ace, de care te înțepi dacă îl iei în mână, iar răspunsul este **ariciul**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Metafora** = trecere de la sensul obișnuit la alt sens, pe baza unei **comparații subînțelese** („comparație prescurtată”)."
+- "Se obține scoțând **termenul de legătură** și primul termen al comparației."
+- "**Metafora explicită (clară)**: termenul la care se referă **apare** în text (*Lună tu, stăpâna mării*)."
+- "**Metafora implicită**: termenul **nu apare** (*zale argintie* = zăpadă)."
+- "Metaforele pot fi **substantive** sau **verbe** și se pot combina cu **epitet**, **repetiție**, **enumerație**."
+- "Un text întreg poate fi o metaforă (**ghicitoarea**); în poezia modernă contează și **amestecul de limbaje**."
+greseli:
+- ["Metafora și comparația sunt același lucru.", "Comparația are „ca”; metafora **scoate** termenul de legătură și un termen."]
+- ["Metafora implicită are termenul de referință în text.", "Cea **implicită** nu are termenul la care se referă în text."]
+- ["Metafora are mereu sens propriu.", "Ea are **sens figurat**."]
+- ["Orice cuvânt neobișnuit este o metaforă.", "Trebuie să existe o **comparație subînțeleasă**."]
+glosar:
+- [metaforă, "figura de stil prin care un cuvânt capătă alt sens, pe baza unei comparații subînțelese"]
+- [sens figurat, "sensul neobișnuit al unui cuvânt, obținut prin comparație"]
+- [metaforă explicită, "metaforă la care apare în text termenul la care se referă"]
+- [metaforă implicită, "metaforă la care termenul de referință nu apare în text"]
+- [comparant, "al doilea termen al comparației"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 6 (Repere și aplicații)."
+- "Octavian Goga, *Reîntors*; George Coșbuc, *Pașa Hassan*; Vasile Alecsandri, *Iarna*; Mihai Eminescu, *Scrisoarea I*; Ion Minulescu, *Acuarelă* (domeniu public)."
+linkuri_subsol:
+- [am-legat.html, "Lecția anterioară: „Am legat…” de Marin Sorescu"]
+- [semnificatii-am-legat.html, "Lecția următoare: Semnificațiile poeziei „Am legat…”"]
+intrebari:
+- {id: "ro3f-m1", at: sensul-figurat, sec: sensul-figurat, t: mcq, q: "Metafora se mai numește:", o: ["comparație prescurtată", "enumerație lungă", "repetiție", "rimă"], a: 0, e: "Se obține dintr-o comparație."}
+- {id: "ro3f-m2", at: sensul-figurat, sec: sensul-figurat, t: tf, q: "Cuvântul „metaforă” vine din greacă și înseamnă „transfer”.", a: true, e: "Trecerea de la un sens la altul."}
+- {id: "ro3f-m3", at: felurile, sec: felurile, t: mcq, q: "„Lună tu, stăpâna mării” conține o metaforă:", o: ["explicită", "implicită", "o rimă", "o enumerație"], a: 0, e: "Termenul „lună” apare în vers."}
+- {id: "ro3f-m4", at: felurile, sec: felurile, t: mcq, q: "„Zale argintie” (Alecsandri) înseamnă, în poezie:", o: ["zăpadă", "armură adevărată", "ploaie", "soare"], a: 0, e: "Metaforă implicită: zăpada nu e numită."}
+- {id: "ro3f-m5", at: felurile, sec: felurile, t: tf, q: "O ghicitoare poate fi o metaforă care durează cât tot textul.", a: true, e: "Obiectul căutat nu e numit."}
+- {id: "ro3f-1", at: final, sec: felurile, t: match, q: "Potrivește exemplul cu felul metaforei.", pairs: [["Stăpâne codru, crai bătrân", "explicită"], ["cu fulgeru-n mână", "implicită"], ["două jucării stricate (despre doi bătrâni)", "explicită"]], e: "Explicită = termenul de referință apare."}
+- {id: "ro3f-2", at: final, sec: sensul-figurat, t: mcq, q: "Din comparația „foșnetul de frunze este ca un hohot” iese metafora:", o: ["hohot de frunze", "foșnet de hohot", "frunze ca hohot", "ca un hohot"], a: 0, e: "Comparantul preia locul primului termen."}
+- {id: "ro3f-3", at: final, sec: felurile, t: tf, q: "Metaforele pot fi substantive sau verbe.", a: true, e: "Ex.: „zâmbet” (substantiv), „a lega” (verb)."}
+- {id: "ro3f-4", at: final, sec: sensul-figurat, t: mcq, q: "Transformă în metaforă: „Cuvintele lui, ca un potop, se revărsau peste mine.”", o: ["Potopul cuvintelor lui se revărsa peste mine.", "Cuvintele lui ca potop.", "Se revărsau peste mine ca potopul.", "Potop, cuvinte, revărsare."], a: 0, e: "Scoți „ca” și primul termen."}
+- {id: "ro3f-5", at: final, sec: felurile, t: mcq, q: "În poezia secolului XX, expresivitatea vine mai ales din:", o: ["amestecul de limbaje", "rima încrucișată", "măsura de 8 silabe", "ritmul trohaic"], a: 0, e: "De exemplu, limbaj bancar sau colocvial."}
+- {id: "ro3f-6", at: final, sec: sensul-figurat, t: tf, q: "O metaforă nu se poate combina cu epitetul.", a: false, e: "Se poate: „hohot de frunze”."}
+- {id: "ro3f-7", at: final, sec: felurile, t: mcq, q: "În „Cu o zale argintie se îmbracă mândra țară”, metafora este:", o: ["implicită", "explicită", "inexistentă", "o comparație"], a: 0, e: "Zăpada nu e pomenită."}

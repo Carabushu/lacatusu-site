@@ -1,0 +1,138 @@
+slug: structura-poetica
+titlu: "Structura textului poetic: „Lacul” de Mihai Eminescu"
+eticheta: "Limba română · Unitatea 3 · Lecția 1 din 19"
+intrebare: "De unde știi că ceva este poezie, chiar dacă nu ai citit încă niciun cuvânt?"
+intro: "Te uiți la pagină și vezi **rânduri scurte**, grupate în **bucăți** separate de spații albe. Înveți cum se numesc aceste părți: **vers**, **strofă**, **măsură**, **rimă** și **ritm**. Le descoperi pe „Lacul” de **Mihai Eminescu**."
+durata: cam 25 de minute
+descriere: "Structura textului poetic în clasa a VII-a: vers, strofă, catren, măsură, rimă (împerecheată, încrucișată, îmbrățișată, monorimă, semirimă) și ritm, explicate pe poezia Lacul de Mihai Eminescu."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un lac cu nuferi și o barcă sub lună, cu versuri ca niște valuri">
+  <circle cx="300" cy="90" r="38" fill="#fff" opacity=".9"/>
+  <path d="M30 230 Q120 200 200 230 T370 230 V330 H30Z" fill="#fff" opacity=".25"/>
+  <g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round"><path d="M60 260 H340"/><path d="M80 285 H320"/><path d="M100 310 H300"/></g>
+  <path d="M140 220 H260 L240 245 H160Z" fill="#ffd166"/>
+  <g fill="#ffd166"><circle cx="90" cy="250" r="12"/><circle cx="320" cy="270" r="12"/></g>
+  </svg>
+ghiceste:
+  intrebare: "Ce arată rândurile unei poezii, spre deosebire de rândurile unui text în proză?"
+  variante: "a) doar cât de lat e caietul · b) o unitate numită vers, care poate începe și cu literă mică · c) fiecare rând e o propoziție întreagă"
+  raspuns: |
+    **b)** Rândul unei poezii se numește **vers**. Poate începe cu literă mare sau mică și nu este neapărat o propoziție întreagă.
+sectiuni:
+- id: poezia
+  titlu: "Poezia „Lacul” și autorul ei"
+  toc: Lacul
+  md: |
+    **Mihai Eminescu** (1850–1889) este cel mai important poet român. S-a născut la Botoșani, a copilărit la Ipotești și a debutat la 16 ani. A făcut parte din gruparea „Junimea”. „**Lacul**” a apărut la **1 septembrie 1876** în revista *Convorbiri literare* și vorbește despre două teme mari ale poetului: **dragostea** și **natura**.
+
+    Eminescu a murit în 1889, deci poezia lui e **de domeniu public**: o poți citi aici întreagă.
+
+    > Lacul codrilor albastru<br>Nuferi galbeni îl încarcă;<br>Tresărind în cercuri albe<br>El cutremură o barcă.
+    >
+    > Și eu trec de-a lung de maluri,<br>Parc-ascult și parc-aștept<br>Ea din trestii să răsară<br>Și să-mi cadă lin pe piept;
+    >
+    > Să sărim în luntrea mică,<br>Îngânați de glas de ape,<br>Și să scap din mână cârma,<br>Și lopețile să-mi scape;
+    >
+    > Să plutim cuprinși de farmec<br>Sub lumina blândei lune –<br>Vântu-n trestii lin foșnească,<br>Unduioasa apă sune!
+    >
+    > Dar nu vine... Singuratic<br>În zadar suspin și sufăr<br>Lângă lacul cel albastru<br>Încărcat cu flori de nufăr.
+
+    Poezia sugerează mai degrabă **suferință**: tânărul așteaptă o întâlnire care nu are loc. Imaginile ei se potrivesc și cu pictura, de pildă „Cu barca” de Theodor Aman, și cu muzica, pentru că poezia are un **ritm** ușor de cântat.
+
+    [[mini]]
+- id: elemente
+  titlu: "Vers, strofă, măsură, rimă, ritm"
+  toc: Elemente
+  md: |
+    **Poezia** este o operă literară cu anumite trăsături de formă: rimă, măsură, ritm, felul în care sunt așezate versurile. Cuvântul vine din greaca veche, de la *poiesis* („creare”). Până în Evul Mediu, poezia a mers mereu împreună cu muzica.
+
+    :::cards
+    **Versul** este un rând al poeziei. Poate începe cu literă mare sau mică.
+    **Strofa** este un grup de versuri despărțit de altele printr-un rând alb (blanc). Strofa de patru versuri se numește **catren**.
+    **Măsura** este numărul de silabe dintr-un vers: **scurtă** (5–8), **medie** (9–11) sau **lungă** (12–18).
+    **Rima** este potrivirea sunetelor de la sfârșitul versurilor, începând cu **ultima vocală accentuată**.
+    **Ritmul** este succesiunea regulată a silabelor accentuate și neaccentuate.
+    **Versificația** (prozodia) cuprinde regulile după care se construiește poezia.
+    :::
+
+    **În „Lacul”:** poezia are **5 strofe**, toate **catrene**, deci **20 de versuri**. Versurile au **7–8 silabe** (măsură scurtă). Primul vers se desparte așa: *La-cul co-dri-lor al-bas-tru* = 8 silabe, iar accentele cad pe silabele 1, 3, 5, 7, ca într-un cântec cu pași regulați. Acest ritm (accent, apoi silabă neaccentuată) se numește **ritm trohaic** și dă impresia de legănare, ca a bărcii pe apă.
+
+    [[mini]]
+- id: rime
+  titlu: "Tipurile de rimă dintr-un catren"
+  toc: Rima
+  md: |
+    Notăm cu litere versurile care rimează: aceeași literă = aceeași rimă.
+
+    | Tip de rimă | Schema | Cum rimează |
+    |---|---|---|
+    | **împerecheată** | a a b b | 1 cu 2, 3 cu 4 |
+    | **încrucișată** | a b a b | 1 cu 3, 2 cu 4 |
+    | **îmbrățișată** | a b b a | 1 cu 4, 2 cu 3 |
+    | **monorimă** | a a a a | toate versurile rimează |
+
+    Mai sunt două cazuri: **rima imperfectă** (se potrivesc doar vocalele accentuate de la sfârșit, consoanele diferă: *creștet – veșted*) și **semirima** (a b c b), când rimează doar versurile 2 și 4, iar celelalte rămân fără rimă.
+
+    **„Lacul” are semirimă.** În prima strofă: *albastru* (a), *încarcă* (b), *albe* (c), *barcă* (b). Rimează doar *încarcă – barcă*.
+
+    [[lab rime]]
+
+    :::rezolvat Exemplu rezolvat: rima din „Lacul”
+    Stabilește tipul de rimă din a doua strofă a poeziei „Lacul”: *Și eu trec de-a lung de maluri, / Parc-ascult și parc-aștept / Ea din trestii să răsară / Și să-mi cadă lin pe piept.*
+    - Notează ultimul cuvânt din fiecare vers: **maluri, aștept, răsară, piept**.
+    - Caută ce se potrivește: **aștept – piept** rimează (versurile 2 și 4).
+    - **maluri** și **răsară** nu rimează cu nimic (versurile 1 și 3).
+    - Schema este **a b c b**, deci rima este o **semirimă**.
+    :::
+
+    :::randul Rândul tău: rima dintr-un catren
+    Stabilește tipul de rimă: „A fost odată ca-n povești, / A fost ca niciodată, / Din rude mari împărătești, / O prea frumoasă fată.” (Mihai Eminescu, *Luceafărul*)
+    raspuns: încrucișată / incrucisata
+    indiciu: Scrie ultimele cuvinte și notează cu litere ce rimează: povești, niciodată, împărătești, fată.
+    rezolvare: *povești – împărătești* (versurile 1 și 3) și *niciodată – fată* (versurile 2 și 4): schema **a b a b**, deci rimă **încrucișată**.
+    :::
+
+    :::ro Eminescu, la el acasă
+    Eminescu s-a născut la **Botoșani** și a copilărit la **Ipotești**, în județul Botoșani. Prima poezie publicată, *La mormântul lui Aron Pumnul* (1866), a fost scrisă când avea 16 ani, în memoria profesorului lui de română.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Versul** este rândul poeziei; **strofa** este grupul de versuri despărțit prin rând alb; strofa de patru versuri este **catrenul**."
+- "**Măsura** = numărul de silabe dintr-un vers: **scurtă** (5–8), **medie** (9–11), **lungă** (12–18)."
+- "**Rima** = potrivirea sunetelor de la sfârșit, începând cu **ultima vocală accentuată**."
+- "Tipuri de rimă: **împerecheată** (a a b b), **încrucișată** (a b a b), **îmbrățișată** (a b b a), **monorimă** (a a a a)."
+- "**Semirima** (a b c b) are rimă doar la versurile 2 și 4; așa e „Lacul”."
+- "**Ritmul** = succesiunea silabelor accentuate și neaccentuate; în „Lacul” (7–8 silabe) e **trohaic**, ca o legănare."
+greseli:
+- ["Strofa și versul sunt același lucru.", "**Versul** e un rând; **strofa** e un grup de versuri."]
+- ["Rima = ultimele litere ale cuvântului.", "Rima = potrivirea sunetelor de la **ultima vocală accentuată**."]
+- ["„Lacul” are rimă încrucișată.", "Are **semirimă** (a b c b): rimează doar versurile 2 și 4."]
+- ["Versurile încep mereu cu literă mare.", "Pot începe și cu literă mică."]
+glosar:
+- [vers, "rândul unei poezii"]
+- [strofă, "grup de versuri despărțit de altele printr-un rând alb"]
+- [catren, "strofa de patru versuri"]
+- [măsură, "numărul de silabe dintr-un vers"]
+- [rimă, "potrivirea sunetelor de la sfârșitul versurilor"]
+- [ritm, "succesiunea regulată a silabelor accentuate și neaccentuate"]
+- [semirimă, "schema a b c b: rimează doar versurile 2 și 4"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 1 (Repere și aplicații)."
+- "Mihai Eminescu, *Lacul* (1876) și *Luceafărul*: domeniu public. Aman, *Cu barca*, pictură de domeniu public."
+linkuri_subsol:
+- [textul-liric.html, "Lecția următoare: Textul liric. Emoții și sentimente"]
+intrebari:
+- {id: "ro3a-m1", at: poezia, sec: poezia, t: mcq, q: "În ce an a apărut poezia „Lacul” în Convorbiri literare?", o: ["1876", "1850", "1889", "1866"], a: 0, e: "Pe 1 septembrie 1876."}
+- {id: "ro3a-m2", at: poezia, sec: poezia, t: tf, q: "Poezia „Lacul” are două teme mari: dragostea și natura.", a: true, e: "Tânărul visează o întâlnire într-un peisaj de lac și de codru."}
+- {id: "ro3a-m3", at: elemente, sec: elemente, t: mcq, q: "Cum se numește strofa de patru versuri?", o: ["catren", "distih", "terțină", "cvintet"], a: 0, e: "Catren = strofă de patru versuri."}
+- {id: "ro3a-m4", at: elemente, sec: elemente, t: mcq, q: "Un vers de 7–8 silabe are măsură:", o: ["scurtă", "medie", "lungă", "variabilă"], a: 0, e: "Scurtă este între 5 și 8 silabe."}
+- {id: "ro3a-m5", at: rime, sec: rime, t: mcq, q: "Schema a b b a corespunde rimei:", o: ["îmbrățișate", "încrucișate", "împerecheate", "monorime"], a: 0, e: "Primul vers rimează cu al patrulea, al doilea cu al treilea."}
+- {id: "ro3a-1", at: final, sec: elemente, t: mcq, q: "Câte strofe are poezia „Lacul”?", o: ["5", "4", "6", "3"], a: 0, e: "Cinci catrene, adică 20 de versuri."}
+- {id: "ro3a-2", at: final, sec: rime, t: tf, q: "În „Lacul”, versurile 1 și 3 dintr-o strofă rimează.", a: false, e: "Rimează doar versurile 2 și 4 (semirimă a b c b)."}
+- {id: "ro3a-3", at: final, sec: rime, t: match, q: "Potrivește tipul de rimă cu schema.", pairs: [["împerecheată", "a a b b"], ["încrucișată", "a b a b"], ["îmbrățișată", "a b b a"]], e: "Schemele se citesc cu litere: aceeași literă = aceeași rimă."}
+- {id: "ro3a-4", at: final, sec: elemente, t: mcq, q: "Rima începe de la:", o: ["ultima vocală accentuată", "prima literă a versului", "începutul strofei", "ultima consoană"], a: 0, e: "Se potrivesc sunetele de la ultima vocală accentuată până la sfârșit."}
+- {id: "ro3a-5", at: final, sec: elemente, t: tf, q: "Ritmul este numărul de silabe dintr-un vers.", a: false, e: "Numărul de silabe este măsura; ritmul e succesiunea silabelor accentuate și neaccentuate."}
+- {id: "ro3a-6", at: final, sec: rime, t: mcq, q: "„Peste vârfuri trece lună, / Codru-și bate frunza lin, / Dintre ramuri de arin / Melancolic cornul sună.” Rima este:", o: ["îmbrățișată", "împerecheată", "încrucișată", "monorimă"], a: 0, e: "lună – sună (1 cu 4), lin – arin (2 cu 3): a b b a."}
+- {id: "ro3a-7", at: final, sec: rime, t: mcq, q: "„Ți-aduci aminte cum pe-atunci / Când ne primblam prin văi și lunci, / Te ridicam de subsuori / De-atâtea ori, de-atâtea ori?” Rima este:", o: ["împerecheată", "îmbrățișată", "încrucișată", "semirimă"], a: 0, e: "pe-atunci – lunci, subsuori – ori: a a b b."}
+- {id: "ro3a-8", at: final, sec: rime, t: tf, q: "Rima imperfectă înseamnă că se potrivesc doar vocalele accentuate, nu și consoanele.", a: true, e: "Exemplul din manual: creștet – veșted."}

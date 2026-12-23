@@ -1,0 +1,30 @@
+<style>#lab-r3i .txt2{font-size:17px;line-height:2.5;background:var(--bg);border-radius:8px;padding:10px 14px;margin:0 0 10px}#lab-r3i .tw{font:inherit;font-size:17px;min-height:38px;line-height:1.45;text-align:left;padding:4px 6px;margin:0 1px;border-radius:6px;border:2px dashed var(--acc);background:transparent;color:var(--ink);cursor:pointer}#lab-r3i .tw.cur{background:#ffd166;color:#10131a;border-style:solid}#lab-r3i .tw.ok{border:2px solid var(--good);background:transparent}#lab-r3i .tw.sel{background:var(--acc);color:#fff}#lab-r3i .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}</style><div class="lab" id="lab-r3i">
+<h3>Laborator: ce tradiție este?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: potrivește tradiția</button></div>
+<p class="txt2"><button class="tw">Fetele și băieții merg la pădure să adune flori.</button></p><p class="txt2"><button class="tw">O ființă fantastică intră noaptea prin horn și se face flăcău frumos.</button></p><p class="txt2"><button class="tw">Un cântec liric în care „dorul” e cuvânt-cheie.</button></p><p class="txt2"><button class="tw">Se trimit felicitări cu mesaje de dragoste, la 14 februarie.</button></p><p class="txt2"><button class="tw">A fost inclusă în patrimoniul UNESCO în 2009.</button></p><p class="txt2"><button class="tw">Fetele slăbesc și se îmbolnăvesc de „lipitură”, iar babele le vindecă cu descântece.</button></p><p class="txt2"><button class="tw">La prânz se joacă „zburătoritul”: fetele fug, băieții aleargă să le prindă.</button></p><p class="txt2"><button class="tw">Sfântul Valentin, cel care îi căsătorea pe îndrăgostiți, e patronul zilei.</button></p><div class="ctrl"></div>
+<div class="out" aria-live="polite">Atinge un fragment încadrat ca să afli ce este.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Informațiile sunt din manual, verificate pentru doină pe site-ul UNESCO.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-r3i'), out = lab.querySelector('.out'), C = {"doina": "doina", "zbur": "Zburătorul", "drag": "Dragobetele", "val": "Ziua îndrăgostiților"}, T = [["drag", "Dragobetele, 24 februarie: protectorul iubirii în tradiția românească."], ["zbur", "Zburătorul, mit al iubirii."], ["doina", "Doina, operă lirică a folclorului."], ["val", "Ziua îndrăgostiților, obicei venit din Occident."], ["doina", "Doina, înscrisă în lista patrimoniului imaterial."], ["zbur", "Zburătorul."], ["drag", "Dragobetele."], ["val", "Ziua îndrăgostiților."]], START = "Atinge un fragment încadrat ca să afli ce este.";
+const tw = [...lab.querySelectorAll('.tw')], ctrl = lab.querySelector('.ctrl');
+let mode = 'ex', i = 0, score = 0, miss = false;
+ctrl.innerHTML = Object.keys(C).map(k => `<button data-c="${k}">${C[k]}</button>`).join('');
+const say = (k, pre) => { const t = T[k]; out.innerHTML = (pre || '') + `<b>${tw[k].textContent}</b> → <b>${C[t[0]]}</b>. ${t[1]}`; };
+const setCur = () => { tw.forEach((b, k) => b.classList.toggle('cur', mode === 'joc' && k === i));
+  if (mode === 'joc' && i < tw.length) { tw[i].scrollIntoView({block: 'nearest'}); out.innerHTML = `Marcat cu galben: <b>${tw[i].textContent}</b>. Ce este? Alege de pe butoane.`; } };
+tw.forEach((b, k) => b.addEventListener('click', () => { if (mode === 'ex') { tw.forEach(x => x.classList.remove('sel')); b.classList.add('sel'); say(k); } }));
+ctrl.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+  if (mode === 'ex') { const ks = tw.map((x, k) => k).filter(k => T[k][0] === b.dataset.c); tw.forEach((x, k) => x.classList.toggle('sel', ks.includes(k)));
+    out.innerHTML = ks.length ? `<b>${C[b.dataset.c]}</b>: ${ks.map(k => tw[k].textContent).join(' · ')}` : `Nu există <b>${C[b.dataset.c]}</b> aici.`; return; }
+  if (i >= tw.length) return;
+  if (T[i][0] === b.dataset.c) { if (!miss) score++; miss = false; tw[i].classList.add('ok'); say(i, '<span style="color:var(--good)">✔ Corect.</span> '); i++;
+    if (i === tw.length) { tw.forEach(x => x.classList.remove('cur')); out.innerHTML += `<br><b>Gata: ${score} din ${tw.length} din prima încercare.</b>`; } else { const msg = out.innerHTML; setCur(); out.innerHTML = msg + `<br>Următorul: <b>${tw[i].textContent}</b>.`; } }
+  else { miss = true; out.innerHTML = `<span style="color:var(--bad)">✘ Nu încă.</span> <b>${tw[i].textContent}</b> nu este „${C[b.dataset.c]}”. Mai încearcă.`; } }));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  i = 0; score = 0; miss = false; tw.forEach(x => x.classList.remove('ok', 'sel', 'cur'));
+  if (mode === 'joc') setCur(); else out.innerHTML = START; }));
+}
+</script>

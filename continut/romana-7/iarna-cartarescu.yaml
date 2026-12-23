@@ -1,0 +1,118 @@
+slug: iarna-cartarescu
+titlu: "Poezia „Iarna” de Mircea Cărtărescu"
+eticheta: "Limba română · Unitatea 3 · Lecția 8 din 19"
+intrebare: "Poate o bucătărie micuță, la lumina aragazului, să devină poezie?"
+intro: "Un cuplu, o seară de iarnă, două pahare aburite și **lumina albastră a aragazului**. Citești o poezie despre **dragostea de fiecare zi** și afli cum o scenă banală devine **poezie**, cu **pleonasm**, **diminutiv**, **epitete cromatice** și **metafore**."
+durata: cam 30 de minute
+descriere: "Poezia Iarna de Mircea Cărtărescu în clasa a VII-a: spațiul cotidian, simțurile, epitetele cromatice, pleonasmul vorbim discuții, diminutivul, repetiția, metafora și legătura cu mitul lui Filemon și Baucis."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un aragaz cu flăcări albastre într-o bucătărie, cu două pahare">
+  <rect x="90" y="200" width="220" height="130" rx="14" fill="#fff"/>
+  <g fill="#6fa8ff"><path d="M130 190 q10 -34 20 0Z"/><path d="M180 190 q10 -34 20 0Z"/><path d="M230 190 q10 -34 20 0Z"/><path d="M275 190 q10 -30 20 0Z"/></g>
+  <circle cx="145" cy="265" r="22" fill="#1e6b3a"/><circle cx="255" cy="265" r="22" fill="#1e6b3a"/>
+  <rect x="115" y="60" width="170" height="90" rx="10" fill="#fff" opacity=".5"/>
+  <circle cx="200" cy="105" r="22" fill="#fff"/>
+  </svg>
+ghiceste:
+  intrebare: "Când un autor scrie „vorbim discuții”, ce a făcut?"
+  variante: "a) o greșeală pe care n-a observat-o nimeni · b) un pleonasm folosit intenționat, cu un efect (ironie, simplitate, intimitate) · c) o rimă"
+  raspuns: |
+    **b)** Este un **pleonasm** (a spune de două ori același lucru), folosit **intenționat**, ca să arate o conversație simplă, fără pretenții.
+sectiuni:
+- id: poemul
+  titlu: "Autorul și poezia"
+  toc: Poezia
+  md: |
+    **Mircea Cărtărescu** (n. 1956) este cel mai cunoscut scriitor român contemporan și a condus **generația anilor ’80**. A atras atenția încă de la debutul cu volumul de poezii ***Faruri, vitrine, fotografii…*** și prin proza lui. În poezie prinde aspecte din **viața cotidiană** și le dă o perspectivă neașteptată.
+
+    Poezia *Iarna* face parte din volumul **Dublu CD** (1998). Autorul trăiește și azi, deci nu o reproduc întreagă; o citești în manual. Pe scurt: **iarna, noaptea**, doi oameni stau în **bucătărie**, la lumina albastră a aragazului, vorbesc până spre dimineață, își țin mâinile, privesc focul. Afară sunt geamurile înghețate și întunericul; lumea doarme. La final, cei doi se simt ca și cum ar fi **o singură ființă**.
+
+    :::cards
+    **Spațiul**: o bucătărie micuță, cu aragaz, pahare aburite, geamuri înghețate.
+    **Timpul**: o noapte de iarnă, până spre dimineață.
+    **Personajele**: un cuplu (verbele la **persoana I plural**: *stăm, vorbim, privim*).
+    **Simțurile**: **văzul** (lumina albastră, focul), **auzul** (vorbim), **pipăitul** (căldura, mâinile), **mirosul/gustul** (paharele cu băutură caldă).
+    :::
+
+    [[mini]]
+- id: mijloace
+  titlu: "Mijloacele de expresie"
+  toc: Mijloace
+  md: |
+    **Epitete cromatice și repetiție**: „lumina **albastră** a aragazului”, „focul **albastru**”. Albastrul răcește, dar flacăra e caldă: contrastul arată o **liniște intimă**. Repetiția lui „lumina albastră a aragazului” creează **simetrie** între începutul și finalul poeziei; „focul albastru” e o repetare diferită, pentru același lucru, ca o variantă.
+
+    **Metafora**: „*ne cuprinde un farmec*” arată că dragostea vine ca o **vrajă**, ca în „Lacul”: „*Să plutim cuprinși de farmec.*” La Eminescu însă farmecul e visat; la Cărtărescu e **trăit**.
+
+    **Pleonasmul** *vorbim discuții* spune de două ori același lucru. Ar putea însemna: ironie la adresa traiului intelectualului, fericire simplă, fără pretenții, sau sfidarea limbajului pretențios din poezie. **Repetat**, el arată **rutina fericită** a conversațiilor lungi.
+
+    **Diminutivul** *micuță* (bucătăria) arată **tandrețe** și intimitate. **Metafora finală** „bucătăria… ne-mbracă strâns” sugerează că spațiul mic îi **îmbracă** pe cei doi ca pe o haină, apropiindu-i.
+
+    **Geamurile înghețate** și **aerul negru de-afară** fac lumea din afară rece și ostilă; de aceea interiorul e **cald și ocrotitor**. **Aburii** care ies pe geamul deschis arată căldura dinăuntru.
+
+    Gesturile prin care cei doi își arată sentimentele: își țin **mâna**, stau **față în față**, nu se privesc în ochi, dar își spun lucruri neașteptate.
+
+    :::box Filemon și Baucis
+    Un mit grecesc: **Zeus** și **Hermes**, deghizați în oameni, sunt primiți de doi bătrâni săraci, **Filemon** și **Baucis**, căsătoriți de peste 70 de ani. Zeus îi cruță și le împlinește dorința: să moară împreună. Ei se transformă în **doi copaci îmbrățișați**: un **stejar** și un **tei**. Același tip de iubire, simplă, răbdătoare și pașnică, apare la Cărtărescu.
+    :::
+
+    [[lab iarna]]
+
+    :::rezolvat Exemplu rezolvat: pleonasmul
+    Ce figură este „vorbim discuții” și ce efect are?
+    - *A vorbi* și *discuții* spun de fapt același lucru (**vorbim = purtăm discuții**).
+    - Când spui de două ori același lucru, ai un **pleonasm**.
+    - Efect: arată o seară **simplă, fără pretenții**, o fericire de zi cu zi.
+    - Prin repetare, devine o **ironie blândă** la adresa exprimării „frumoase”.
+    :::
+
+    :::randul Rândul tău: figura
+    Cum se numește exprimarea în care aceeași idee e spusă de două ori, de exemplu „a coborî jos”?
+    raspuns: pleonasm
+    indiciu: E ca „vorbim discuții”.
+    rezolvare: „A coborî jos” este un **pleonasm**, pentru că „a coborî” înseamnă deja „spre jos”.
+    :::
+
+    :::ro Generația anilor ’80
+    Poeții și prozatorii **generației ’80** (așa-numiții *optzeciști*) au scris despre **viața de zi cu zi**, cu blocuri, străzi și bucătării, nu despre eroi sau pădurile din vechile poezii. Manualul îl numește cel mai cunoscut scriitor contemporan.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Mircea Cărtărescu** (n. 1956), **generația ’80**; poezia *Iarna* face parte din volumul **Dublu CD** (1998)."
+- "Spațiul: **bucătărie**, noapte de **iarnă**, **lumina albastră** a aragazului; personajele: un **cuplu** (persoana I plural)."
+- "**Epitete cromatice** (*albastră*, *negru*) și **repetiție**; **diminutivul** *micuță* arată tandrețe."
+- "**Pleonasmul** *vorbim discuții*: două cuvinte cu același sens, cu efect de simplitate sau ironie."
+- "**Metafora** *ne cuprinde un farmec* (comparată cu *cuprinși de farmec* din „Lacul”)."
+- "Mitul lui **Filemon și Baucis**: iubire simplă, care se încheie cu doi copaci îmbrățișați."
+greseli:
+- ["Poezia „Iarna” descrie un peisaj de afară.", "Descrie un interior: **bucătăria** unui cuplu."]
+- ["Pleonasmul este mereu o greșeală.", "Aici e folosit **intenționat**, cu efect."]
+- ["Diminutivul arată doar mărimea mică.", "Aici arată și **tandrețe**."]
+- ["Epitetele „albastră” și „negru” sunt simple adjective fără rol.", "Sunt **epitete cromatice** care sugerează atmosfera."]
+glosar:
+- [pleonasm, "exprimare în care aceeași idee e spusă de două ori"]
+- [diminutiv, "cuvânt care arată mărime mică sau tandrețe, cu sufix"]
+- [generația ’80, "grupul de scriitori care au debutat în anii 1980"]
+- [epitet cromatic, "epitet care arată culoarea"]
+- [cotidian, "de fiecare zi, obișnuit"]
+- [Filemon și Baucis, "cuplu de bătrâni din mitul grecesc, transformați în copaci îmbrățișați"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III, Lecția 8 (Noi pagini, alte idei)."
+- "Mircea Cărtărescu, *Iarna* din *Dublu CD* (1998): doar rezumat și citate scurte; poezia nu e în domeniul public."
+- "Ovidiu, *Metamorfoze* (mitul lui Filemon și Baucis); Mihai Eminescu, *Lacul* (domeniu public)."
+linkuri_subsol:
+- [semnificatii-am-legat.html, "Lecția anterioară: Semnificațiile poeziei „Am legat…”"]
+- [dorul-si-iubirea.html, "Lecția următoare: Tradiții și obiceiuri legate de sentimente"]
+intrebari:
+- {id: "ro3h-m1", at: poemul, sec: poemul, t: mcq, q: "Din ce volum face parte poezia „Iarna” a lui Cărtărescu?", o: ["Dublu CD (1998)", "Poeme", "Faruri, vitrine, fotografii…", "Cântecele inocenței"], a: 0, e: "Volumul Dublu CD a apărut în 1998."}
+- {id: "ro3h-m2", at: poemul, sec: poemul, t: tf, q: "Poezia se petrece într-o bucătărie, iarna, la lumina aragazului.", a: true, e: "Un spațiu cotidian."}
+- {id: "ro3h-m3", at: mijloace, sec: mijloace, t: mcq, q: "„Vorbim discuții” este un:", o: ["pleonasm", "epitet", "enumerație", "vocativ"], a: 0, e: "Verbul și substantivul au același sens."}
+- {id: "ro3h-m4", at: mijloace, sec: mijloace, t: mcq, q: "Diminutivul „micuță” din poezie arată:", o: ["tandrețe și intimitate", "furie", "frică", "ironie rece"], a: 0, e: "Spațiul mic apropie pe cei doi."}
+- {id: "ro3h-m5", at: mijloace, sec: mijloace, t: mcq, q: "În mitul lui Filemon și Baucis, în ce se transformă cei doi?", o: ["doi copaci îmbrățișați: stejar și tei", "două păsări", "doi nori", "două flori"], a: 0, e: "El stejar, ea tei."}
+- {id: "ro3h-1", at: final, sec: mijloace, t: match, q: "Potrivește termenul cu exemplul din poezie.", pairs: [["epitet cromatic", "lumina albastră"], ["pleonasm", "vorbim discuții"], ["diminutiv", "micuță"]], e: "Trei mijloace de expresie din „Iarna”."}
+- {id: "ro3h-2", at: final, sec: poemul, t: mcq, q: "Ce simț este implicat de „lumina albastră a aragazului”?", o: ["văzul", "auzul", "mirosul", "gustul"], a: 0, e: "Lumina și culoarea se văd."}
+- {id: "ro3h-3", at: final, sec: mijloace, t: tf, q: "Geamurile înghețate fac din bucătărie un loc mai ocrotitor.", a: true, e: "Lumea de afară e rece, interiorul e cald."}
+- {id: "ro3h-4", at: final, sec: mijloace, t: mcq, q: "„Ne cuprinde un farmec” seamănă cu ce vers din „Lacul”?", o: ["Să plutim cuprinși de farmec", "Lacul codrilor albastru", "Dar nu vine… Singuratic", "Și eu trec de-a lung de maluri"], a: 0, e: "În ambele, farmecul e ca o vrajă."}
+- {id: "ro3h-5", at: final, sec: poemul, t: tf, q: "Cărtărescu a debutat cu volumul de poezii „Faruri, vitrine, fotografii…”.", a: true, e: "A fost debutul care a atras atenția criticii."}
+- {id: "ro3h-6", at: final, sec: poemul, t: mcq, q: "Verbele „stăm, vorbim, privim” sunt la:", o: ["persoana I plural", "persoana I singular", "persoana a II-a singular", "persoana a III-a plural"], a: 0, e: "Cuplul vorbește la „noi”."}
+- {id: "ro3h-7", at: final, sec: mijloace, t: mcq, q: "Mitul lui Filemon și Baucis seamănă cu poezia prin:", o: ["iubirea simplă și răbdătoare a unui cuplu", "o bătălie", "o călătorie", "un concurs"], a: 0, e: "Bătrânii cer să nu fie despărțiți."}

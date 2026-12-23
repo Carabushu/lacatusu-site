@@ -63883,6 +63883,177 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "adjectivul": {
+  "title": "Adjectivul: felurile, gradele de comparație, locuțiunea adjectivală",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/adjectivul.html",
+  "q": [
+   {
+    "id": "ro3o-m1",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Câte forme flexionare are adjectivul „grijuliu”?",
+    "o": [
+     "3",
+     "4",
+     "2",
+     "1"
+    ],
+    "a": 0,
+    "e": "Grijuliu, grijulie, grijulii."
+   },
+   {
+    "id": "ro3o-m2",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "Adjectivul se acordă în gen, număr și caz cu substantivul determinat.",
+    "a": true,
+    "e": "Rochia roșie, rochii roșii."
+   },
+   {
+    "id": "ro3o-m3",
+    "at": "grade",
+    "sec": "grade",
+    "t": "mcq",
+    "q": "„Mai puțin bun” este:",
+    "o": [
+     "comparativ de inferioritate",
+     "comparativ de superioritate",
+     "superlativ relativ",
+     "pozitiv"
+    ],
+    "a": 0,
+    "e": "Se formează cu „mai puțin”."
+   },
+   {
+    "id": "ro3o-m4",
+    "at": "grade",
+    "sec": "grade",
+    "t": "mcq",
+    "q": "„Foarte frumoasă” este:",
+    "o": [
+     "superlativ absolut",
+     "superlativ relativ",
+     "comparativ",
+     "pozitiv"
+    ],
+    "a": 0,
+    "e": "Cu adverbul „foarte”."
+   },
+   {
+    "id": "ro3o-m5",
+    "at": "locutiunea",
+    "sec": "locutiunea",
+    "t": "tf",
+    "q": "„De treabă” este o locuțiune adjectivală.",
+    "a": true,
+    "e": "Sinonim cu „harnic, cumsecade”."
+   },
+   {
+    "id": "ro3o-1",
+    "at": "final",
+    "sec": "grade",
+    "t": "match",
+    "q": "Potrivește exemplul cu gradul.",
+    "pairs": [
+     [
+      "la fel de înalt",
+      "comparativ de egalitate"
+     ],
+     [
+      "cel mai înalt",
+      "superlativ relativ"
+     ],
+     [
+      "foarte înalt",
+      "superlativ absolut"
+     ]
+    ],
+    "e": "Trei grade des întâlnite."
+   },
+   {
+    "id": "ro3o-2",
+    "at": "final",
+    "sec": "grade",
+    "t": "mcq",
+    "q": "„Frumoasă foc” exprimă:",
+    "o": [
+     "superlativ absolut expresiv",
+     "comparativ",
+     "pozitiv",
+     "superlativ relativ"
+    ],
+    "a": 0,
+    "e": "Adverb din substantiv: sănătos tun, singur cuc."
+   },
+   {
+    "id": "ro3o-3",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "„Lumânare fumegândă”: adjectivul provine din:",
+    "o": [
+     "gerunziu",
+     "participiu",
+     "adverb",
+     "substantiv"
+    ],
+    "a": 0,
+    "e": "Fumegând → fumegândă."
+   },
+   {
+    "id": "ro3o-4",
+    "at": "final",
+    "sec": "grade",
+    "t": "tf",
+    "q": "Adjectivul „unic” are grade de comparație.",
+    "a": false,
+    "e": "Însușirea este negradabilă."
+   },
+   {
+    "id": "ro3o-5",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care adjectiv este invariabil?",
+    "o": [
+     "bordo",
+     "bun",
+     "limpede",
+     "grijuliu"
+    ],
+    "a": 0,
+    "e": "Nu își schimbă forma."
+   },
+   {
+    "id": "ro3o-6",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Când adjectivul stă înaintea substantivului, preia de obicei:",
+    "o": [
+     "articolul hotărât",
+     "articolul nehotărât",
+     "o prepoziție",
+     "o rimă"
+    ],
+    "a": 0,
+    "e": "Bunul tată."
+   },
+   {
+    "id": "ro3o-7",
+    "at": "final",
+    "sec": "grade",
+    "t": "tf",
+    "q": "Repetiția adjectivului („dulce, dulce”) poate exprima superlativul absolut.",
+    "a": true,
+    "e": "Mijloc expresiv."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
  "adverbul": {
   "title": "Adverbul. Posibilități combinatorii ale adverbului",
   "subject": "Limba și literatura română",
@@ -64059,6 +64230,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u5"
+ },
+ "am-legat": {
+  "title": "Poezia modernă: „Am legat…” de Marin Sorescu",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/am-legat.html",
+  "q": [
+   {
+    "id": "ro3e-m1",
+    "at": "poemul",
+    "sec": "poemul",
+    "t": "mcq",
+    "q": "În ce volum a apărut poezia „Am legat…” a lui Marin Sorescu?",
+    "o": [
+     "Poeme (1965)",
+     "Singur printre poeți",
+     "Iona",
+     "Răceala"
+    ],
+    "a": 0,
+    "e": "Volumul Poeme a primit Premiul Uniunii Scriitorilor."
+   },
+   {
+    "id": "ro3e-m2",
+    "at": "poemul",
+    "sec": "poemul",
+    "t": "tf",
+    "q": "În poezie, cei legați la ochi sunt cei care caută.",
+    "a": true,
+    "e": "Copacii, păsările, tristețea și soarele sunt legați la ochi și trebuie să-l găsească pe poet."
+   },
+   {
+    "id": "ro3e-m3",
+    "at": "forma",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "Versurile fără rimă și fără ritm, cu măsură variabilă, sunt:",
+    "o": [
+     "libere",
+     "albe",
+     "clasice",
+     "monorimate"
+    ],
+    "a": 0,
+    "e": "Cele albe păstrează ritmul și măsura."
+   },
+   {
+    "id": "ro3e-m4",
+    "at": "forma",
+    "sec": "forma",
+    "t": "mcq",
+    "q": "Strofa de trei versuri se numește:",
+    "o": [
+     "terțină",
+     "distih",
+     "catren",
+     "cvintet"
+    ],
+    "a": 0,
+    "e": "Distih = 2, terțină = 3, catren = 4, cvintet = 5."
+   },
+   {
+    "id": "ro3e-m5",
+    "at": "ironie",
+    "sec": "ironie",
+    "t": "mcq",
+    "q": "„Ce vreme frumoasă!” spus în timpul unei ploi torențiale este ironie:",
+    "o": [
+     "verbală",
+     "situațională",
+     "un epitet",
+     "o enumerație"
+    ],
+    "a": 0,
+    "e": "Enunț folosit cu sens contrar celui literal."
+   },
+   {
+    "id": "ro3e-1",
+    "at": "final",
+    "sec": "forma",
+    "t": "match",
+    "q": "Potrivește termenul cu explicația.",
+    "pairs": [
+     [
+      "vers alb",
+      "fără rimă, cu ritm și măsură"
+     ],
+     [
+      "vers liber",
+      "fără rimă și fără ritm"
+     ],
+     [
+      "catren",
+      "strofă de patru versuri"
+     ]
+    ],
+    "e": "Termenii se cer la test."
+   },
+   {
+    "id": "ro3e-2",
+    "at": "final",
+    "sec": "forma",
+    "t": "tf",
+    "q": "Poezia modernă folosește uneori vorbirea colocvială.",
+    "a": true,
+    "e": "Exprimarea pretențioasă e înlocuită de limbajul de zi cu zi."
+   },
+   {
+    "id": "ro3e-3",
+    "at": "final",
+    "sec": "ironie",
+    "t": "mcq",
+    "q": "Faptul că poetul legat la ochi este găsit imediat de copaci este ironie:",
+    "o": [
+     "situațională",
+     "verbală",
+     "o personificare",
+     "o rimă"
+    ],
+    "a": 0,
+    "e": "Este opusul a ceea ce te aștepți la un joc de ascunselea."
+   },
+   {
+    "id": "ro3e-4",
+    "at": "final",
+    "sec": "ironie",
+    "t": "mcq",
+    "q": "Locuțiunea verbală „a lega la ochi” înseamnă:",
+    "o": [
+     "a păcăli, a înșela",
+     "a ajuta",
+     "a pune o basma",
+     "a ghici"
+    ],
+    "a": 0,
+    "e": "În plan figurat, a înșela."
+   },
+   {
+    "id": "ro3e-5",
+    "at": "final",
+    "sec": "poemul",
+    "t": "mcq",
+    "q": "Cum a numit Creangă jocul de-a v-ați ascunselea în „Amintiri din copilărie”?",
+    "o": [
+     "de-a mijoarca",
+     "de-a baba-oarba",
+     "de-a prinselea",
+     "de-a v-ați ascuns"
+    ],
+    "a": 0,
+    "e": "Denumirea apare la Creangă."
+   },
+   {
+    "id": "ro3e-6",
+    "at": "final",
+    "sec": "forma",
+    "t": "tf",
+    "q": "În același text modern pot apărea strofe de lungimi diferite.",
+    "a": true,
+    "e": "Strofele nu își mai păstrează structura."
+   },
+   {
+    "id": "ro3e-7",
+    "at": "final",
+    "sec": "ironie",
+    "t": "tf",
+    "q": "Ironia situațională înseamnă același lucru cu ironia verbală.",
+    "a": false,
+    "e": "Cea situațională e o opoziție între așteptare și ce se întâmplă; cea verbală e un enunț cu sens contrar."
+   }
+  ],
+  "unit": "romana-7-u3"
  },
  "aproape-de-ceilalti": {
   "title": "Recapitulare: Aproape de ceilalți",
@@ -64567,6 +64909,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u5"
+ },
+ "atitudini-comunicative": {
+  "title": "Atitudini comunicative: respect, toleranță și emoții",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/atitudini-comunicative.html",
+  "q": [
+   {
+    "id": "ro3j-m1",
+    "at": "dialogul",
+    "sec": "dialogul",
+    "t": "mcq",
+    "q": "În dialogul formal se folosesc:",
+    "o": [
+     "formule de adresare protocolare",
+     "doar prenume",
+     "strigături",
+     "numai gesturi"
+    ],
+    "a": 0,
+    "e": "De exemplu: domnule director, dumneavoastră."
+   },
+   {
+    "id": "ro3j-m2",
+    "at": "dialogul",
+    "sec": "dialogul",
+    "t": "tf",
+    "q": "Dialogul informal are afectivitate redusă.",
+    "a": false,
+    "e": "Afectivitatea e exprimată; redusă e la dialogul formal."
+   },
+   {
+    "id": "ro3j-m3",
+    "at": "respect",
+    "sec": "respect",
+    "t": "mcq",
+    "q": "Care este un pronume de politețe?",
+    "o": [
+     "dumneavoastră",
+     "tu",
+     "eu",
+     "ei"
+    ],
+    "a": 0,
+    "e": "Și dumneata."
+   },
+   {
+    "id": "ro3j-m4",
+    "at": "respect",
+    "sec": "respect",
+    "t": "mcq",
+    "q": "Care replică este intolerantă?",
+    "o": [
+     "Taci, mă, că vreau să văd ce zice!",
+     "Aș vrea să înțeleg părerea ta.",
+     "Te ascult cu atenție.",
+     "Poți continua, te rog."
+    ],
+    "a": 0,
+    "e": "Îl oprește pe celălalt din vorbit."
+   },
+   {
+    "id": "ro3j-m5",
+    "at": "emotii",
+    "sec": "emotii",
+    "t": "mcq",
+    "q": "Tonul și pauzele sunt mijloace:",
+    "o": [
+     "paraverbale",
+     "nonverbale",
+     "scrise",
+     "grafice"
+    ],
+    "a": 0,
+    "e": "Țin de felul rostirii."
+   },
+   {
+    "id": "ro3j-1",
+    "at": "final",
+    "sec": "dialogul",
+    "t": "match",
+    "q": "Potrivește tipul de replică cu exemplul.",
+    "pairs": [
+     [
+      "dialog formal",
+      "Vă găsesc în Sabinelor, 15?"
+     ],
+     [
+      "dialog informal",
+      "Salut! Dă-mi și mie laptopul tău."
+     ],
+     [
+      "replică intolerantă",
+      "Taci, mă, că vreau să văd ce zice!"
+     ]
+    ],
+    "e": "Formal: formule de politețe; informal: „salut”, „tu”; intolerant: oprește pe celălalt din vorbit."
+   },
+   {
+    "id": "ro3j-2",
+    "at": "final",
+    "sec": "respect",
+    "t": "tf",
+    "q": "A accepta puncte de vedere diferite e un semn de toleranță.",
+    "a": true,
+    "e": "Împreună cu curiozitatea față de păreri."
+   },
+   {
+    "id": "ro3j-3",
+    "at": "final",
+    "sec": "respect",
+    "t": "mcq",
+    "q": "Care formă verbală este reverențioasă?",
+    "o": [
+     "Ați putea să mă ajutați?",
+     "Dă-mi ajutor!",
+     "Ajută-mă!",
+     "Hai, repede!"
+    ],
+    "a": 0,
+    "e": "Persoana a II-a plural față de o singură persoană."
+   },
+   {
+    "id": "ro3j-4",
+    "at": "final",
+    "sec": "emotii",
+    "t": "mcq",
+    "q": "Silabisirea („Floa-rea… e pentru mine?”) este un mijloc:",
+    "o": [
+     "verbal de exprimare a emoției",
+     "de politețe",
+     "nonverbal",
+     "muzical"
+    ],
+    "a": 0,
+    "e": "Alte mijloace verbale: inversiune, pauză, repetiție, interjecții."
+   },
+   {
+    "id": "ro3j-5",
+    "at": "final",
+    "sec": "emotii",
+    "t": "tf",
+    "q": "Gesturile și mimica sunt mijloace nonverbale de exprimare a emoțiilor.",
+    "a": true,
+    "e": "Împreună cu mișcările corpului."
+   },
+   {
+    "id": "ro3j-6",
+    "at": "final",
+    "sec": "emotii",
+    "t": "mcq",
+    "q": "Câte tipuri de intonație enumeră lecția?",
+    "o": [
+     "3 (interogativă, asertivă, exclamativă)",
+     "1",
+     "2",
+     "5"
+    ],
+    "a": 0,
+    "e": "Interogativă, asertivă, exclamativă."
+   },
+   {
+    "id": "ro3j-7",
+    "at": "final",
+    "sec": "dialogul",
+    "t": "tf",
+    "q": "Un dialog între un elev și secretara școlii este de obicei informal.",
+    "a": false,
+    "e": "Este formal, cu respect."
+   }
+  ],
+  "unit": "romana-7-u3"
  },
  "baba-dochia": {
   "title": "Elemente de mitologie românească: Baba-Dochia și mărțișorul",
@@ -65802,6 +66315,177 @@ window.BANK = {
   ],
   "unit": "romana-7-u2"
  },
+ "combinatii-adjectiv": {
+  "title": "Posibilități combinatorii ale adjectivului: atribut, nume predicativ, adjectiv centru",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/combinatii-adjectiv.html",
+  "q": [
+   {
+    "id": "ro3p-m1",
+    "at": "adjunct",
+    "sec": "adjunct",
+    "t": "mcq",
+    "q": "În „Nota mare m-a bucurat”, „mare” este:",
+    "o": [
+     "atribut adjectival",
+     "nume predicativ",
+     "complement direct",
+     "subiect"
+    ],
+    "a": 0,
+    "e": "Determină substantivul „nota”."
+   },
+   {
+    "id": "ro3p-m2",
+    "at": "adjunct",
+    "sec": "adjunct",
+    "t": "tf",
+    "q": "Numele predicativ se află după un verb copulativ.",
+    "a": true,
+    "e": "A fi, a părea, a deveni…"
+   },
+   {
+    "id": "ro3p-m3",
+    "at": "centru",
+    "sec": "centru",
+    "t": "mcq",
+    "q": "„Plin de griji”: „de griji” este:",
+    "o": [
+     "complement prepozițional al adjectivului",
+     "subiect",
+     "atribut substantival",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Adjectivul „plin” e centru."
+   },
+   {
+    "id": "ro3p-m4",
+    "at": "centru",
+    "sec": "centru",
+    "t": "tf",
+    "q": "Un adjectiv poate fi, în același timp, adjunct și centru.",
+    "a": true,
+    "e": "De exemplu: fata surprinsă de emoțiile ei."
+   },
+   {
+    "id": "ro3p-m5",
+    "at": "centru",
+    "sec": "centru",
+    "t": "mcq",
+    "q": "„Ea este recunoscătoare colegilor”: „colegilor” este:",
+    "o": [
+     "complement indirect",
+     "complement direct",
+     "subiect",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "La dativ, determină adjectivul."
+   },
+   {
+    "id": "ro3p-1",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "match",
+    "q": "Potrivește exemplul cu funcția adjectivului.",
+    "pairs": [
+     [
+      "fata mare",
+      "atribut adjectival"
+     ],
+     [
+      "El pare vesel",
+      "nume predicativ"
+     ],
+     [
+      "plin de griji",
+      "adjectiv centru"
+     ]
+    ],
+    "e": "Funcția depinde de cuvintele din jur."
+   },
+   {
+    "id": "ro3p-2",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "mcq",
+    "q": "„Vocea tremurândă” conține un adjectiv provenit din:",
+    "o": [
+     "gerunziu",
+     "participiu",
+     "adverb",
+     "verb la infinitiv"
+    ],
+    "a": 0,
+    "e": "Gerunziu acordat."
+   },
+   {
+    "id": "ro3p-3",
+    "at": "final",
+    "sec": "centru",
+    "t": "mcq",
+    "q": "„Este atentă pentru a înțelege lecția.” „Pentru a înțelege lecția” este circumstanțial de:",
+    "o": [
+     "scop",
+     "loc",
+     "timp",
+     "cauză"
+    ],
+    "a": 0,
+    "e": "Răspunde la „pentru ce?”."
+   },
+   {
+    "id": "ro3p-4",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "tf",
+    "q": "Atributul adjectival poate determina un pronume.",
+    "a": true,
+    "e": "Dumnealui mai îndrăzneț."
+   },
+   {
+    "id": "ro3p-5",
+    "at": "final",
+    "sec": "centru",
+    "t": "mcq",
+    "q": "„Ana este slabă de nemâncată.” „De nemâncată” este circumstanțial de:",
+    "o": [
+     "cauză",
+     "scop",
+     "mod",
+     "loc"
+    ],
+    "a": 0,
+    "e": "De ce este slabă? Din cauza nemâncării."
+   },
+   {
+    "id": "ro3p-6",
+    "at": "final",
+    "sec": "adjunct",
+    "t": "mcq",
+    "q": "Numele predicativ este într-o relație:",
+    "o": [
+     "ternară",
+     "binară",
+     "de coordonare",
+     "de rimă"
+    ],
+    "a": 0,
+    "e": "Depinde de subiect și de verbul copulativ."
+   },
+   {
+    "id": "ro3p-7",
+    "at": "final",
+    "sec": "centru",
+    "t": "tf",
+    "q": "În „fata surprinsă de emoții”, „surprinsă” este doar adjunct, nu și centru.",
+    "a": false,
+    "e": "Este și adjunct (pentru „fata”), și centru (pentru „de emoții”)."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
  "combinatii-pronume": {
   "title": "Posibilități combinatorii ale pronumelui și ale adjectivului pronominal",
   "subject": "Limba și literatura română",
@@ -65978,6 +66662,183 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u4"
+ },
+ "combinatii-substantiv": {
+  "title": "Posibilități combinatorii ale substantivului: funcțiile sintactice",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/combinatii-substantiv.html",
+  "q": [
+   {
+    "id": "ro3n-m1",
+    "at": "subiect-np",
+    "sec": "subiect-np",
+    "t": "mcq",
+    "q": "Subiectul „inclus” se recunoaște:",
+    "o": [
+     "din desinența verbului",
+     "din prepoziție",
+     "din articol",
+     "din rimă"
+    ],
+    "a": 0,
+    "e": "La persoana I sau a II-a: „Merg la școală”."
+   },
+   {
+    "id": "ro3n-m2",
+    "at": "subiect-np",
+    "sec": "subiect-np",
+    "t": "tf",
+    "q": "Subiectul stă la cazul nominativ.",
+    "a": true,
+    "e": "Verbul impune nominativul."
+   },
+   {
+    "id": "ro3n-m3",
+    "at": "atribut",
+    "sec": "atribut",
+    "t": "mcq",
+    "q": "În „Cartea copilului”, „copilului” este:",
+    "o": [
+     "atribut substantival genitival",
+     "complement direct",
+     "subiect",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Determină substantivul „carte”; genitiv."
+   },
+   {
+    "id": "ro3n-m4",
+    "at": "complemente",
+    "sec": "complemente",
+    "t": "mcq",
+    "q": "„Îi dau băiatului un sfat”: „băiatului” este:",
+    "o": [
+     "complement indirect",
+     "complement direct",
+     "subiect",
+     "circumstanțial de loc"
+    ],
+    "a": 0,
+    "e": "Dativ."
+   },
+   {
+    "id": "ro3n-m5",
+    "at": "complemente",
+    "sec": "complemente",
+    "t": "mcq",
+    "q": "„Mergem la cumpărături”: „la cumpărături” este circumstanțial de:",
+    "o": [
+     "scop",
+     "loc",
+     "timp",
+     "cauză"
+    ],
+    "a": 0,
+    "e": "Răspunde la „pentru ce?”."
+   },
+   {
+    "id": "ro3n-1",
+    "at": "final",
+    "sec": "complemente",
+    "t": "match",
+    "q": "Potrivește funcția cu întrebarea.",
+    "pairs": [
+     [
+      "complement direct",
+      "ce? pe cine?"
+     ],
+     [
+      "complement indirect",
+      "cui?"
+     ],
+     [
+      "circumstanțial de timp",
+      "când?"
+     ]
+    ],
+    "e": "Întrebările te ajută să recunoști funcția."
+   },
+   {
+    "id": "ro3n-2",
+    "at": "final",
+    "sec": "subiect-np",
+    "t": "mcq",
+    "q": "„Penarul este din plastic.” „Din plastic” este:",
+    "o": [
+     "nume predicativ",
+     "subiect",
+     "complement direct",
+     "atribut"
+    ],
+    "a": 0,
+    "e": "După verbul copulativ „este”, cu prepoziție."
+   },
+   {
+    "id": "ro3n-3",
+    "at": "final",
+    "sec": "atribut",
+    "t": "tf",
+    "q": "„Orașul Brașov”: „Brașov” este atribut în nominativ.",
+    "a": true,
+    "e": "Substantiv propriu, în nominativ."
+   },
+   {
+    "id": "ro3n-4",
+    "at": "final",
+    "sec": "atribut",
+    "t": "mcq",
+    "q": "„Lupta contra violenței”: „contra violenței” este:",
+    "o": [
+     "atribut substantival prepozițional",
+     "subiect",
+     "complement indirect",
+     "nume predicativ"
+    ],
+    "a": 0,
+    "e": "Genitiv cu prepoziție."
+   },
+   {
+    "id": "ro3n-5",
+    "at": "final",
+    "sec": "complemente",
+    "t": "tf",
+    "q": "„Mă gândesc la vacanță”: „la vacanță” este complement prepozițional.",
+    "a": true,
+    "e": "Acuzativ cu prepoziție, după verbul „a se gândi”."
+   },
+   {
+    "id": "ro3n-6",
+    "at": "final",
+    "sec": "complemente",
+    "t": "mcq",
+    "q": "„Scrie fără grabă”: „fără grabă” arată:",
+    "o": [
+     "modul",
+     "locul",
+     "timpul",
+     "cauza"
+    ],
+    "a": 0,
+    "e": "Răspunde la „cum?”."
+   },
+   {
+    "id": "ro3n-7",
+    "at": "final",
+    "sec": "subiect-np",
+    "t": "mcq",
+    "q": "„Mihai a venit. A ținut o carte.” Subiectul din a doua propoziție este:",
+    "o": [
+     "neexprimat subînțeles",
+     "neexprimat inclus",
+     "exprimat multiplu",
+     "exprimat simplu"
+    ],
+    "a": 0,
+    "e": "Reiese din propoziția anterioară, la persoana a III-a."
+   }
+  ],
+  "unit": "romana-7-u3"
  },
  "compunerea": {
   "title": "Compunerea. Familia lexicală",
@@ -67018,6 +67879,690 @@ window.BANK = {
   ],
   "unit": "romana-7-u1"
  },
+ "descrierea-chipului": {
+  "title": "Textul descriptiv oral: descrierea unui chip",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/descrierea-chipului.html",
+  "q": [
+   {
+    "id": "ro3k-m1",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Descrierea obiectivă se face, de obicei, la:",
+    "o": [
+     "persoana a III-a",
+     "persoana I",
+     "persoana a II-a",
+     "vocativ"
+    ],
+    "a": 0,
+    "e": "Fără impresii personale."
+   },
+   {
+    "id": "ro3k-m2",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "În descrierea subiectivă pot apărea figuri de stil.",
+    "a": true,
+    "e": "Exprimă impresii și emoții."
+   },
+   {
+    "id": "ro3k-m3",
+    "at": "chipul",
+    "sec": "chipul",
+    "t": "mcq",
+    "q": "„Pletele-i curg râu” este o:",
+    "o": [
+     "metaforă",
+     "enumerație",
+     "comparație",
+     "inversiune"
+    ],
+    "a": 0,
+    "e": "Pletele sunt asemănate cu un râu."
+   },
+   {
+    "id": "ro3k-m4",
+    "at": "chipul",
+    "sec": "chipul",
+    "t": "mcq",
+    "q": "Colțurile gurii ridicate și obrajii ridicați arată:",
+    "o": [
+     "bucurie",
+     "tristețe",
+     "frică",
+     "furie"
+    ],
+    "a": 0,
+    "e": "Este expresia bucuriei."
+   },
+   {
+    "id": "ro3k-m5",
+    "at": "chipul",
+    "sec": "chipul",
+    "t": "tf",
+    "q": "Mitul lui Pygmalion e legat de un sculptor care se îndrăgostește de propria statuie.",
+    "a": true,
+    "e": "Statuia e Galateea."
+   },
+   {
+    "id": "ro3k-1",
+    "at": "final",
+    "sec": "felurile",
+    "t": "match",
+    "q": "Potrivește tipul de descriere cu o trăsătură.",
+    "pairs": [
+     [
+      "obiectivă",
+      "limbaj neutru, fără figuri de stil"
+     ],
+     [
+      "subiectivă",
+      "impresii personale și figuri de stil"
+     ],
+     [
+      "schema descrierii",
+      "subiect, elemente, proprietăți"
+     ]
+    ],
+    "e": "Tipuri de descriere și etapele ei."
+   },
+   {
+    "id": "ro3k-2",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care propoziție este obiectivă?",
+    "o": [
+     "Ana are ochii căprui și părul șaten.",
+     "Ochii ei sunt două lacuri adânci.",
+     "Privirea ei mă topește ca soarele.",
+     "Fața ei e o poveste frumoasă."
+    ],
+    "a": 0,
+    "e": "Informații reale, fără figuri de stil."
+   },
+   {
+    "id": "ro3k-3",
+    "at": "final",
+    "sec": "chipul",
+    "t": "tf",
+    "q": "Epitetele din „Păru-i galben… ochii ei albaștri” sunt cromatice.",
+    "a": true,
+    "e": "Arată culori."
+   },
+   {
+    "id": "ro3k-4",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Impresia generală a descrierii se pune:",
+    "o": [
+     "la final",
+     "la început, înainte de subiect",
+     "doar în titlu",
+     "niciodată"
+    ],
+    "a": 0,
+    "e": "După elemente și proprietăți."
+   },
+   {
+    "id": "ro3k-5",
+    "at": "final",
+    "sec": "chipul",
+    "t": "mcq",
+    "q": "Care este o metaforă din portretul lui Eminescu?",
+    "o": [
+     "„toate basmele s-adună” în ochii ei",
+     "„ochii ei albaștri”",
+     "„Păru-i galben”",
+     "„Fața ei lucesc în lună”"
+    ],
+    "a": 0,
+    "e": "Basmele nu stau, de fapt, în ochi."
+   },
+   {
+    "id": "ro3k-6",
+    "at": "final",
+    "sec": "chipul",
+    "t": "tf",
+    "q": "Când descrii emoțiile, urmărești și poziția mâinilor.",
+    "a": true,
+    "e": "Împreună cu ochii, sprâncenele, gura."
+   },
+   {
+    "id": "ro3k-7",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Primul pas într-o descriere este:",
+    "o": [
+     "să numești subiectul descris",
+     "să dai impresia generală",
+     "să scrii o concluzie",
+     "să pui o întrebare"
+    ],
+    "a": 0,
+    "e": "Apoi elementele și proprietățile."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
+ "descrierea-scrisa": {
+  "title": "Redactarea unui text descriptiv: portretul unei persoane",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/descrierea-scrisa.html",
+  "q": [
+   {
+    "id": "ro3q-m1",
+    "at": "continut",
+    "sec": "continut",
+    "t": "mcq",
+    "q": "Cine a pictat portretul Ecaterinei Manu?",
+    "o": [
+     "Constantin Lecca",
+     "Theodor Aman",
+     "Camil Ressu",
+     "Nicolae Grigorescu"
+    ],
+    "a": 0,
+    "e": "Constantin Lecca (1807–1887)."
+   },
+   {
+    "id": "ro3q-m2",
+    "at": "continut",
+    "sec": "continut",
+    "t": "tf",
+    "q": "În descrierea unei persoane poți include trăsături morale sugerate de înfățișare.",
+    "a": true,
+    "e": "Împreună cu detalii despre chip și îmbrăcăminte."
+   },
+   {
+    "id": "ro3q-m3",
+    "at": "redactarea",
+    "sec": "redactarea",
+    "t": "mcq",
+    "q": "Câte cuvinte cere manualul pentru ciorna descrierii?",
+    "o": [
+     "150–300",
+     "20–50",
+     "500–800",
+     "1000"
+    ],
+    "a": 0,
+    "e": "Cel puțin 150, până la aproximativ 300."
+   },
+   {
+    "id": "ro3q-m4",
+    "at": "redactarea",
+    "sec": "redactarea",
+    "t": "mcq",
+    "q": "După ciornă, urmează:",
+    "o": [
+     "verificarea cu grila",
+     "predarea imediată",
+     "ștergerea textului",
+     "o poezie"
+    ],
+    "a": 0,
+    "e": "Apoi transcrii."
+   },
+   {
+    "id": "ro3q-m5",
+    "at": "redactarea",
+    "sec": "redactarea",
+    "t": "tf",
+    "q": "Impresia generală se scrie la finalul descrierii.",
+    "a": true,
+    "e": "După elemente și proprietăți."
+   },
+   {
+    "id": "ro3q-1",
+    "at": "final",
+    "sec": "redactarea",
+    "t": "match",
+    "q": "Potrivește criteriul grilei cu ce verifici.",
+    "pairs": [
+     [
+      "conținut",
+      "chip, statură, îmbrăcăminte, trăsături"
+     ],
+     [
+      "exprimare",
+      "clară, corectă, expresivă"
+     ],
+     [
+      "ortografie și punctuație",
+      "scris lizibil, așezare în pagină"
+     ]
+    ],
+    "e": "Grila de autoevaluare."
+   },
+   {
+    "id": "ro3q-2",
+    "at": "final",
+    "sec": "continut",
+    "t": "mcq",
+    "q": "Care este un verb potrivit în loc de „are o rochie”?",
+    "o": [
+     "s-a înveșmântat cu o rochie",
+     "a mâncat o rochie",
+     "aleargă o rochie",
+     "plouă o rochie"
+    ],
+    "a": 0,
+    "e": "Sinonime: poartă, și-a pus."
+   },
+   {
+    "id": "ro3q-3",
+    "at": "final",
+    "sec": "continut",
+    "t": "mcq",
+    "q": "„Un șal subțire ca o boare de vânt” conține o:",
+    "o": [
+     "comparație",
+     "enumerație",
+     "rimă",
+     "inversiune"
+    ],
+    "a": 0,
+    "e": "Cuvântul „ca” leagă termenii."
+   },
+   {
+    "id": "ro3q-4",
+    "at": "final",
+    "sec": "redactarea",
+    "t": "tf",
+    "q": "Ciorna este varianta finală, transcrisă.",
+    "a": false,
+    "e": "E prima formă; urmează verificarea și transcrierea."
+   },
+   {
+    "id": "ro3q-5",
+    "at": "final",
+    "sec": "continut",
+    "t": "mcq",
+    "q": "Ce nu se descrie la un portret?",
+    "o": [
+     "rezultatul unui meci",
+     "ochii",
+     "îmbrăcămintea",
+     "mâinile"
+    ],
+    "a": 0,
+    "e": "Se descriu chipul, statura, hainele, trăsăturile."
+   },
+   {
+    "id": "ro3q-6",
+    "at": "final",
+    "sec": "redactarea",
+    "t": "mcq",
+    "q": "Primul pas în redactare este:",
+    "o": [
+     "observarea și lista detaliilor",
+     "transcrierea",
+     "semnătura",
+     "titlul"
+    ],
+    "a": 0,
+    "e": "Apoi planul și ciorna."
+   },
+   {
+    "id": "ro3q-7",
+    "at": "final",
+    "sec": "redactarea",
+    "t": "tf",
+    "q": "Textul final trebuie să fie scris lizibil și bine așezat în pagină.",
+    "a": true,
+    "e": "Este un criteriu din grilă."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
+ "descrierea-unei-emotii": {
+  "title": "Comentarea unor pasaje și descrierea unei emoții",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/descrierea-unei-emotii.html",
+  "q": [
+   {
+    "id": "ro3r-m1",
+    "at": "comentariul",
+    "sec": "comentariul",
+    "t": "mcq",
+    "q": "Primul pas la comentarea unui text este:",
+    "o": [
+     "să-l citești atent și să stabilești dacă e liric sau epic",
+     "să-l copiezi",
+     "să-l recitești fără să înțelegi",
+     "să-l traduci"
+    ],
+    "a": 0,
+    "e": "Apoi ideile și figurile."
+   },
+   {
+    "id": "ro3r-m2",
+    "at": "comentariul",
+    "sec": "comentariul",
+    "t": "tf",
+    "q": "Comentariul poate folosi multe exclamații și exprimări metaforice.",
+    "a": false,
+    "e": "Limbajul trebuie sobru și concis."
+   },
+   {
+    "id": "ro3r-m3",
+    "at": "emotia",
+    "sec": "emotia",
+    "t": "mcq",
+    "q": "Descrierea unei emoții personale se scrie la:",
+    "o": [
+     "persoana I, singular, timpul trecut",
+     "persoana a III-a, viitor",
+     "persoana a II-a, imperativ",
+     "persoana I, plural, viitor"
+    ],
+    "a": 0,
+    "e": "Povestești ce ai trăit."
+   },
+   {
+    "id": "ro3r-m4",
+    "at": "emotia",
+    "sec": "emotia",
+    "t": "mcq",
+    "q": "Într-o descriere de emoție mergi:",
+    "o": [
+     "de la impresia generală la detalii",
+     "de la detalii la impresia generală",
+     "doar cu detalii",
+     "doar cu impresii"
+    ],
+    "a": 0,
+    "e": "Așa cere manualul."
+   },
+   {
+    "id": "ro3r-m5",
+    "at": "emotia",
+    "sec": "emotia",
+    "t": "tf",
+    "q": "Printre detalii poți aminti sunete și mirosuri.",
+    "a": true,
+    "e": "Obiecte, flori, sunete, mirosuri."
+   },
+   {
+    "id": "ro3r-1",
+    "at": "final",
+    "sec": "comentariul",
+    "t": "match",
+    "q": "Potrivește noțiunea cu sensul.",
+    "pairs": [
+     [
+      "text liric",
+      "exprimă emoții și sentimente"
+     ],
+     [
+      "text epic",
+      "povestește întâmplări"
+     ],
+     [
+      "citat",
+      "cuvintele autorului, reproduse exact"
+     ]
+    ],
+    "e": "Noțiuni de bază pentru comentariu."
+   },
+   {
+    "id": "ro3r-2",
+    "at": "final",
+    "sec": "comentariul",
+    "t": "mcq",
+    "q": "„Dorința” de Ana Blandiana exprimă mai ales:",
+    "o": [
+     "bucuria de a trăi",
+     "frica de întuneric",
+     "furia",
+     "plictiseala"
+    ],
+    "a": 0,
+    "e": "Cu uimire și neastâmpăr."
+   },
+   {
+    "id": "ro3r-3",
+    "at": "final",
+    "sec": "comentariul",
+    "t": "tf",
+    "q": "Verbele la conjunctiv din „Dorința” arată dorințe.",
+    "a": true,
+    "e": "Să ies, să întreb."
+   },
+   {
+    "id": "ro3r-4",
+    "at": "final",
+    "sec": "emotia",
+    "t": "mcq",
+    "q": "Prima informație dintr-o descriere de emoție este:",
+    "o": [
+     "momentul și starea de spirit",
+     "concluzia",
+     "titlul unui film",
+     "o definiție"
+    ],
+    "a": 0,
+    "e": "Când și cum te simțeai."
+   },
+   {
+    "id": "ro3r-5",
+    "at": "final",
+    "sec": "comentariul",
+    "t": "mcq",
+    "q": "Cum se introduce corect un citat?",
+    "o": [
+     "între ghilimele, fără modificări",
+     "fără ghilimele",
+     "schimbând cuvintele",
+     "în paranteză, rezumat"
+    ],
+    "a": 0,
+    "e": "Reproduci exact."
+   },
+   {
+    "id": "ro3r-6",
+    "at": "final",
+    "sec": "emotia",
+    "t": "tf",
+    "q": "Descrierea unei emoții trebuie să aibă 5–10 rânduri.",
+    "a": false,
+    "e": "Compunerea are 150–300 de cuvinte; 5–10 rânduri e comentariul grupei."
+   },
+   {
+    "id": "ro3r-7",
+    "at": "final",
+    "sec": "comentariul",
+    "t": "mcq",
+    "q": "„Copilăroasă și moale” (dimineață) sunt:",
+    "o": [
+     "epitete",
+     "comparații",
+     "enumerații",
+     "rime"
+    ],
+    "a": 0,
+    "e": "Însușiri ale dimineții."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
+ "dorul-si-iubirea": {
+  "title": "Dorul și iubirea în tradițiile românești",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/dorul-si-iubirea.html",
+  "q": [
+   {
+    "id": "ro3i-m1",
+    "at": "dorul",
+    "sec": "dorul",
+    "t": "mcq",
+    "q": "Cuvântul „dor” vine din latinescul:",
+    "o": [
+     "dolus",
+     "dormire",
+     "amor",
+     "dolor"
+    ],
+    "a": 0,
+    "e": "Dolus = durere."
+   },
+   {
+    "id": "ro3i-m2",
+    "at": "dorul",
+    "sec": "dorul",
+    "t": "tf",
+    "q": "Doina a fost inclusă de UNESCO în patrimoniul imaterial în 2009.",
+    "a": true,
+    "e": "Pe lista reprezentativă."
+   },
+   {
+    "id": "ro3i-m3",
+    "at": "mituri",
+    "sec": "mituri",
+    "t": "mcq",
+    "q": "Cine amintește prima dată mitul Zburătorului în Descrierea Moldovei?",
+    "o": [
+     "Dimitrie Cantemir",
+     "Ion Heliade Rădulescu",
+     "Mihai Eminescu",
+     "Ion Creangă"
+    ],
+    "a": 0,
+    "e": "Heliade Rădulescu i-a făcut balada."
+   },
+   {
+    "id": "ro3i-m4",
+    "at": "mituri",
+    "sec": "mituri",
+    "t": "mcq",
+    "q": "Dragobetele se sărbătorește pe:",
+    "o": [
+     "24 februarie",
+     "14 februarie",
+     "13 mai",
+     "1 martie"
+    ],
+    "a": 0,
+    "e": "14 februarie e Ziua îndrăgostiților."
+   },
+   {
+    "id": "ro3i-m5",
+    "at": "mituri",
+    "sec": "mituri",
+    "t": "tf",
+    "q": "Ritualul este un ceremonial cu reguli, la momente importante ale vieții.",
+    "a": true,
+    "e": "De exemplu nunta, plugușorul."
+   },
+   {
+    "id": "ro3i-1",
+    "at": "final",
+    "sec": "mituri",
+    "t": "match",
+    "q": "Potrivește noțiunea cu explicația.",
+    "pairs": [
+     [
+      "mit",
+      "povestire fabuloasă despre zei și eroi"
+     ],
+     [
+      "ritual",
+      "ceremonial cu reguli, la momente importante"
+     ],
+     [
+      "doină",
+      "operă lirică a folclorului, cu dor"
+     ]
+    ],
+    "e": "Definiții din manual."
+   },
+   {
+    "id": "ro3i-2",
+    "at": "final",
+    "sec": "mituri",
+    "t": "mcq",
+    "q": "Cum se numește jocul de Dragobete în care fetele fug și băieții le prind?",
+    "o": [
+     "zburătoritul",
+     "mijoarca",
+     "baba-oarba",
+     "ascunselea"
+    ],
+    "a": 0,
+    "e": "Se joacă la prânz."
+   },
+   {
+    "id": "ro3i-3",
+    "at": "final",
+    "sec": "mituri",
+    "t": "tf",
+    "q": "Ziua îndrăgostiților este un obicei împrumutat din culturile occidentale.",
+    "a": true,
+    "e": "Vine din zona anglo-saxonă."
+   },
+   {
+    "id": "ro3i-4",
+    "at": "final",
+    "sec": "dorul",
+    "t": "mcq",
+    "q": "George Enescu considera dorul:",
+    "o": [
+     "o caracteristică originală a cântecelor românești",
+     "o boală",
+     "un sentiment străin",
+     "o muzică de dans"
+    ],
+    "a": 0,
+    "e": "Dorul e cel mai des cântat în doină."
+   },
+   {
+    "id": "ro3i-5",
+    "at": "final",
+    "sec": "mituri",
+    "t": "mcq",
+    "q": "Fetele „lovite” de Zburător se îmbolnăvesc de:",
+    "o": [
+     "lipitură",
+     "febră",
+     "dor de mare",
+     "frică de lup"
+    ],
+    "a": 0,
+    "e": "Erau vindecate cu descântece."
+   },
+   {
+    "id": "ro3i-6",
+    "at": "final",
+    "sec": "mituri",
+    "t": "mcq",
+    "q": "Cine este protectorul iubirii în tradiția greacă, comparat cu Dragobetele?",
+    "o": [
+     "Eros",
+     "Zeus",
+     "Apolo",
+     "Hades"
+    ],
+    "a": 0,
+    "e": "Eros e zeul iubirii."
+   },
+   {
+    "id": "ro3i-7",
+    "at": "final",
+    "sec": "dorul",
+    "t": "tf",
+    "q": "Doina are ritm strict și mereu aceeași scară melodică.",
+    "a": false,
+    "e": "Are scară unitonală și ritm liber."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
  "doua-loturi": {
   "title": "Textul narativ literar: „Două loturi” de I.L. Caragiale",
   "subject": "Limba și literatura română",
@@ -67730,6 +69275,183 @@ window.BANK = {
   ],
   "unit": "romana-7-u2"
  },
+ "figuri-de-stil": {
+  "title": "Limbajul figurat în „Lacul”: epitet, personificare, comparație, enumerație",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/figuri-de-stil.html",
+  "q": [
+   {
+    "id": "ro3c-m1",
+    "at": "figuri",
+    "sec": "figuri",
+    "t": "mcq",
+    "q": "„Nuferi galbeni” este un epitet:",
+    "o": [
+     "cromatic, exprimat prin adjectiv",
+     "exprimat prin adverb",
+     "exprimat prin substantiv",
+     "o personificare"
+    ],
+    "a": 0,
+    "e": "Galbeni arată culoarea nuferilor."
+   },
+   {
+    "id": "ro3c-m2",
+    "at": "figuri",
+    "sec": "figuri",
+    "t": "tf",
+    "q": "Epitetul poate fi exprimat și prin adverb.",
+    "a": true,
+    "e": "Exemplu: „să-mi cadă lin pe piept”."
+   },
+   {
+    "id": "ro3c-m3",
+    "at": "in-lacul",
+    "sec": "in-lacul",
+    "t": "mcq",
+    "q": "„Lacul… tresărind” este o:",
+    "o": [
+     "personificare",
+     "enumerație",
+     "comparație",
+     "inversiune"
+    ],
+    "a": 0,
+    "e": "Lacul face un gest omenesc."
+   },
+   {
+    "id": "ro3c-m4",
+    "at": "in-lacul",
+    "sec": "in-lacul",
+    "t": "mcq",
+    "q": "Repetiția lui „parc” arată că întâlnirea este:",
+    "o": [
+     "o visare, nesigură",
+     "reală",
+     "ținută în secret",
+     "un joc"
+    ],
+    "a": 0,
+    "e": "Tânărul nu e sigur de ce aude."
+   },
+   {
+    "id": "ro3c-m5",
+    "at": "alte-exemple",
+    "sec": "alte-exemple",
+    "t": "mcq",
+    "q": "„Luna ca o vatră de jăratic” este:",
+    "o": [
+     "comparație",
+     "enumerație",
+     "epitet",
+     "personificare"
+    ],
+    "a": 0,
+    "e": "Cuvântul „ca” leagă cei doi termeni."
+   },
+   {
+    "id": "ro3c-1",
+    "at": "final",
+    "sec": "figuri",
+    "t": "match",
+    "q": "Potrivește figura de stil cu exemplul.",
+    "pairs": [
+     [
+      "epitet",
+      "nuferi galbeni"
+     ],
+     [
+      "personificare",
+      "lacul tresărind"
+     ],
+     [
+      "enumerație",
+      "suspin și sufăr"
+     ]
+    ],
+    "e": "Fiecare figură are un rol: culoare, viață, intensitate."
+   },
+   {
+    "id": "ro3c-2",
+    "at": "final",
+    "sec": "figuri",
+    "t": "mcq",
+    "q": "Care cuvânt este un termen de legătură al comparației?",
+    "o": [
+     "cât",
+     "dar",
+     "și",
+     "sau"
+    ],
+    "a": 0,
+    "e": "Ca, cât, precum, asemenea, aidoma, întocmai."
+   },
+   {
+    "id": "ro3c-3",
+    "at": "final",
+    "sec": "in-lacul",
+    "t": "tf",
+    "q": "„Singuratic”, pus la începutul ultimei strofe, scoate în evidență starea tânărului.",
+    "a": true,
+    "e": "Poziția de la început o subliniază."
+   },
+   {
+    "id": "ro3c-4",
+    "at": "final",
+    "sec": "in-lacul",
+    "t": "mcq",
+    "q": "Ce sugerează consoana „l” repetată în „Lacul codrilor albastru”?",
+    "o": [
+     "unduirea apei",
+     "mânia",
+     "frica",
+     "zgomot de unelte"
+    ],
+    "a": 0,
+    "e": "Sunetul curge ca apa."
+   },
+   {
+    "id": "ro3c-5",
+    "at": "final",
+    "sec": "figuri",
+    "t": "tf",
+    "q": "O personificare poate fi făcută cu un substantiv la vocativ.",
+    "a": true,
+    "e": "Exemplu: „Doină, doină, cântic dulce”."
+   },
+   {
+    "id": "ro3c-6",
+    "at": "final",
+    "sec": "alte-exemple",
+    "t": "mcq",
+    "q": "„Povești și doine, ghicitori, eresuri” este:",
+    "o": [
+     "o enumerație",
+     "o comparație",
+     "un epitet",
+     "o personificare"
+    ],
+    "a": 0,
+    "e": "Șir de substantive de același fel."
+   },
+   {
+    "id": "ro3c-7",
+    "at": "final",
+    "sec": "in-lacul",
+    "t": "mcq",
+    "q": "Epitetele din strofa a IV-a (blândei, unduioasa, lin) sugerează:",
+    "o": [
+     "liniște și armonie",
+     "furie",
+     "frică",
+     "grabă"
+    ],
+    "a": 0,
+    "e": "Peisajul e calm, ca într-un vis."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
  "fraza": {
   "title": "Fraza. Norme de punctuație",
   "subject": "Limba și literatura română",
@@ -68078,6 +69800,354 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u2"
+ },
+ "harta-sentimentelor": {
+  "title": "Recapitulare: Harta sentimentelor",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/harta-sentimentelor.html",
+  "q": [
+   {
+    "id": "ro3z-m1",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Care este un tip de rimă?",
+    "o": [
+     "îmbrățișată",
+     "trohaică",
+     "colectivă",
+     "cromatică"
+    ],
+    "a": 0,
+    "e": "Rima: împerecheată, încrucișată, îmbrățișată, monorimă."
+   },
+   {
+    "id": "ro3z-m2",
+    "at": "tabel",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "Emoția este mai de durată decât sentimentul.",
+    "a": false,
+    "e": "Sentimentul e de lungă durată."
+   },
+   {
+    "id": "ro3z-m3",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Câte puncte are partea A a evaluării din manual?",
+    "o": [
+     "60",
+     "30",
+     "10",
+     "90"
+    ],
+    "a": 0,
+    "e": "A=60, B=30, 10 din oficiu."
+   },
+   {
+    "id": "ro3z-m4",
+    "at": "model",
+    "sec": "model",
+    "t": "tf",
+    "q": "Compunerea cu un prieten descris trebuie să aibă cel puțin 150 de cuvinte.",
+    "a": true,
+    "e": "Cu patru epitete și o comparație."
+   },
+   {
+    "id": "ro3z-m5",
+    "at": "model",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Rima unui catren cu schema a b a b este:",
+    "o": [
+     "încrucișată",
+     "împerecheată",
+     "îmbrățișată",
+     "monorimă"
+    ],
+    "a": 0,
+    "e": "Versurile 1–3 și 2–4."
+   },
+   {
+    "id": "ro3z-1",
+    "at": "final",
+    "sec": "tabel",
+    "t": "match",
+    "q": "Potrivește noțiunea cu domeniul.",
+    "pairs": [
+     [
+      "semirimă",
+      "poezie"
+     ],
+     [
+      "superlativ relativ",
+      "adjectiv"
+     ],
+     [
+      "datorită",
+      "prepoziție"
+     ]
+    ],
+    "e": "Noțiuni din cele trei capitole."
+   },
+   {
+    "id": "ro3z-2",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„Jale” este un substantiv:",
+    "o": [
+     "defectiv de plural",
+     "defectiv de singular",
+     "colectiv",
+     "propriu"
+    ],
+    "a": 0,
+    "e": "Are numai singular (singularia tantum)."
+   },
+   {
+    "id": "ro3z-3",
+    "at": "final",
+    "sec": "tabel",
+    "t": "tf",
+    "q": "„Lacul codrilor albastru” conține un epitet cromatic.",
+    "a": true,
+    "e": "„Albastru” arată culoarea."
+   },
+   {
+    "id": "ro3z-4",
+    "at": "final",
+    "sec": "model",
+    "t": "mcq",
+    "q": "Ce funcție are substantivul „băiatului” în „Îi dau băiatului un sfat”?",
+    "o": [
+     "complement indirect",
+     "subiect",
+     "atribut",
+     "circumstanțial"
+    ],
+    "a": 0,
+    "e": "La dativ."
+   },
+   {
+    "id": "ro3z-5",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "„Datorită” cere cazul:",
+    "o": [
+     "dativ",
+     "genitiv",
+     "acuzativ",
+     "nominativ"
+    ],
+    "a": 0,
+    "e": "Datorită, mulțumită, grație."
+   },
+   {
+    "id": "ro3z-6",
+    "at": "final",
+    "sec": "model",
+    "t": "tf",
+    "q": "Un comentariu de text se scrie într-un limbaj sobru, fără exclamații.",
+    "a": true,
+    "e": "Cerință din manual."
+   },
+   {
+    "id": "ro3z-7",
+    "at": "final",
+    "sec": "tabel",
+    "t": "mcq",
+    "q": "Versurile fără rimă și fără ritm sunt:",
+    "o": [
+     "libere",
+     "albe",
+     "împerecheate",
+     "monorimate"
+    ],
+    "a": 0,
+    "e": "Cele albe au ritm și măsură."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
+ "iarna-cartarescu": {
+  "title": "Poezia „Iarna” de Mircea Cărtărescu",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/iarna-cartarescu.html",
+  "q": [
+   {
+    "id": "ro3h-m1",
+    "at": "poemul",
+    "sec": "poemul",
+    "t": "mcq",
+    "q": "Din ce volum face parte poezia „Iarna” a lui Cărtărescu?",
+    "o": [
+     "Dublu CD (1998)",
+     "Poeme",
+     "Faruri, vitrine, fotografii…",
+     "Cântecele inocenței"
+    ],
+    "a": 0,
+    "e": "Volumul Dublu CD a apărut în 1998."
+   },
+   {
+    "id": "ro3h-m2",
+    "at": "poemul",
+    "sec": "poemul",
+    "t": "tf",
+    "q": "Poezia se petrece într-o bucătărie, iarna, la lumina aragazului.",
+    "a": true,
+    "e": "Un spațiu cotidian."
+   },
+   {
+    "id": "ro3h-m3",
+    "at": "mijloace",
+    "sec": "mijloace",
+    "t": "mcq",
+    "q": "„Vorbim discuții” este un:",
+    "o": [
+     "pleonasm",
+     "epitet",
+     "enumerație",
+     "vocativ"
+    ],
+    "a": 0,
+    "e": "Verbul și substantivul au același sens."
+   },
+   {
+    "id": "ro3h-m4",
+    "at": "mijloace",
+    "sec": "mijloace",
+    "t": "mcq",
+    "q": "Diminutivul „micuță” din poezie arată:",
+    "o": [
+     "tandrețe și intimitate",
+     "furie",
+     "frică",
+     "ironie rece"
+    ],
+    "a": 0,
+    "e": "Spațiul mic apropie pe cei doi."
+   },
+   {
+    "id": "ro3h-m5",
+    "at": "mijloace",
+    "sec": "mijloace",
+    "t": "mcq",
+    "q": "În mitul lui Filemon și Baucis, în ce se transformă cei doi?",
+    "o": [
+     "doi copaci îmbrățișați: stejar și tei",
+     "două păsări",
+     "doi nori",
+     "două flori"
+    ],
+    "a": 0,
+    "e": "El stejar, ea tei."
+   },
+   {
+    "id": "ro3h-1",
+    "at": "final",
+    "sec": "mijloace",
+    "t": "match",
+    "q": "Potrivește termenul cu exemplul din poezie.",
+    "pairs": [
+     [
+      "epitet cromatic",
+      "lumina albastră"
+     ],
+     [
+      "pleonasm",
+      "vorbim discuții"
+     ],
+     [
+      "diminutiv",
+      "micuță"
+     ]
+    ],
+    "e": "Trei mijloace de expresie din „Iarna”."
+   },
+   {
+    "id": "ro3h-2",
+    "at": "final",
+    "sec": "poemul",
+    "t": "mcq",
+    "q": "Ce simț este implicat de „lumina albastră a aragazului”?",
+    "o": [
+     "văzul",
+     "auzul",
+     "mirosul",
+     "gustul"
+    ],
+    "a": 0,
+    "e": "Lumina și culoarea se văd."
+   },
+   {
+    "id": "ro3h-3",
+    "at": "final",
+    "sec": "mijloace",
+    "t": "tf",
+    "q": "Geamurile înghețate fac din bucătărie un loc mai ocrotitor.",
+    "a": true,
+    "e": "Lumea de afară e rece, interiorul e cald."
+   },
+   {
+    "id": "ro3h-4",
+    "at": "final",
+    "sec": "mijloace",
+    "t": "mcq",
+    "q": "„Ne cuprinde un farmec” seamănă cu ce vers din „Lacul”?",
+    "o": [
+     "Să plutim cuprinși de farmec",
+     "Lacul codrilor albastru",
+     "Dar nu vine… Singuratic",
+     "Și eu trec de-a lung de maluri"
+    ],
+    "a": 0,
+    "e": "În ambele, farmecul e ca o vrajă."
+   },
+   {
+    "id": "ro3h-5",
+    "at": "final",
+    "sec": "poemul",
+    "t": "tf",
+    "q": "Cărtărescu a debutat cu volumul de poezii „Faruri, vitrine, fotografii…”.",
+    "a": true,
+    "e": "A fost debutul care a atras atenția criticii."
+   },
+   {
+    "id": "ro3h-6",
+    "at": "final",
+    "sec": "poemul",
+    "t": "mcq",
+    "q": "Verbele „stăm, vorbim, privim” sunt la:",
+    "o": [
+     "persoana I plural",
+     "persoana I singular",
+     "persoana a II-a singular",
+     "persoana a III-a plural"
+    ],
+    "a": 0,
+    "e": "Cuplul vorbește la „noi”."
+   },
+   {
+    "id": "ro3h-7",
+    "at": "final",
+    "sec": "mijloace",
+    "t": "mcq",
+    "q": "Mitul lui Filemon și Baucis seamănă cu poezia prin:",
+    "o": [
+     "iubirea simplă și răbdătoare a unui cuplu",
+     "o bătălie",
+     "o călătorie",
+     "un concurs"
+    ],
+    "a": 0,
+    "e": "Bătrânii cer să nu fie despărțiți."
+   }
+  ],
+  "unit": "romana-7-u3"
  },
  "infinitiv-participiu": {
   "title": "Forme verbale nepersonale: infinitivul și participiul",
@@ -69297,6 +71367,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u5"
+ },
+ "metafora": {
+  "title": "Limbajul figurat: metafora",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/metafora.html",
+  "q": [
+   {
+    "id": "ro3f-m1",
+    "at": "sensul-figurat",
+    "sec": "sensul-figurat",
+    "t": "mcq",
+    "q": "Metafora se mai numește:",
+    "o": [
+     "comparație prescurtată",
+     "enumerație lungă",
+     "repetiție",
+     "rimă"
+    ],
+    "a": 0,
+    "e": "Se obține dintr-o comparație."
+   },
+   {
+    "id": "ro3f-m2",
+    "at": "sensul-figurat",
+    "sec": "sensul-figurat",
+    "t": "tf",
+    "q": "Cuvântul „metaforă” vine din greacă și înseamnă „transfer”.",
+    "a": true,
+    "e": "Trecerea de la un sens la altul."
+   },
+   {
+    "id": "ro3f-m3",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "„Lună tu, stăpâna mării” conține o metaforă:",
+    "o": [
+     "explicită",
+     "implicită",
+     "o rimă",
+     "o enumerație"
+    ],
+    "a": 0,
+    "e": "Termenul „lună” apare în vers."
+   },
+   {
+    "id": "ro3f-m4",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "„Zale argintie” (Alecsandri) înseamnă, în poezie:",
+    "o": [
+     "zăpadă",
+     "armură adevărată",
+     "ploaie",
+     "soare"
+    ],
+    "a": 0,
+    "e": "Metaforă implicită: zăpada nu e numită."
+   },
+   {
+    "id": "ro3f-m5",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "O ghicitoare poate fi o metaforă care durează cât tot textul.",
+    "a": true,
+    "e": "Obiectul căutat nu e numit."
+   },
+   {
+    "id": "ro3f-1",
+    "at": "final",
+    "sec": "felurile",
+    "t": "match",
+    "q": "Potrivește exemplul cu felul metaforei.",
+    "pairs": [
+     [
+      "Stăpâne codru, crai bătrân",
+      "explicită"
+     ],
+     [
+      "cu fulgeru-n mână",
+      "implicită"
+     ],
+     [
+      "două jucării stricate (despre doi bătrâni)",
+      "explicită"
+     ]
+    ],
+    "e": "Explicită = termenul de referință apare."
+   },
+   {
+    "id": "ro3f-2",
+    "at": "final",
+    "sec": "sensul-figurat",
+    "t": "mcq",
+    "q": "Din comparația „foșnetul de frunze este ca un hohot” iese metafora:",
+    "o": [
+     "hohot de frunze",
+     "foșnet de hohot",
+     "frunze ca hohot",
+     "ca un hohot"
+    ],
+    "a": 0,
+    "e": "Comparantul preia locul primului termen."
+   },
+   {
+    "id": "ro3f-3",
+    "at": "final",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "Metaforele pot fi substantive sau verbe.",
+    "a": true,
+    "e": "Ex.: „zâmbet” (substantiv), „a lega” (verb)."
+   },
+   {
+    "id": "ro3f-4",
+    "at": "final",
+    "sec": "sensul-figurat",
+    "t": "mcq",
+    "q": "Transformă în metaforă: „Cuvintele lui, ca un potop, se revărsau peste mine.”",
+    "o": [
+     "Potopul cuvintelor lui se revărsa peste mine.",
+     "Cuvintele lui ca potop.",
+     "Se revărsau peste mine ca potopul.",
+     "Potop, cuvinte, revărsare."
+    ],
+    "a": 0,
+    "e": "Scoți „ca” și primul termen."
+   },
+   {
+    "id": "ro3f-5",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "În poezia secolului XX, expresivitatea vine mai ales din:",
+    "o": [
+     "amestecul de limbaje",
+     "rima încrucișată",
+     "măsura de 8 silabe",
+     "ritmul trohaic"
+    ],
+    "a": 0,
+    "e": "De exemplu, limbaj bancar sau colocvial."
+   },
+   {
+    "id": "ro3f-6",
+    "at": "final",
+    "sec": "sensul-figurat",
+    "t": "tf",
+    "q": "O metaforă nu se poate combina cu epitetul.",
+    "a": false,
+    "e": "Se poate: „hohot de frunze”."
+   },
+   {
+    "id": "ro3f-7",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "În „Cu o zale argintie se îmbracă mândra țară”, metafora este:",
+    "o": [
+     "implicită",
+     "explicită",
+     "inexistentă",
+     "o comparație"
+    ],
+    "a": 0,
+    "e": "Zăpada nu e pomenită."
+   }
+  ],
+  "unit": "romana-7-u3"
  },
  "modurile-timpurile": {
   "title": "Modurile și timpurile verbului",
@@ -70886,6 +73127,177 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u2"
+ },
+ "prepozitia": {
+  "title": "Prepoziția și locuțiunea prepozițională",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/prepozitia.html",
+  "q": [
+   {
+    "id": "ro3m-m1",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "„De pe lângă” este o prepoziție:",
+    "o": [
+     "compusă",
+     "simplă",
+     "adverbială",
+     "interjecție"
+    ],
+    "a": 0,
+    "e": "Are mai mulți termeni."
+   },
+   {
+    "id": "ro3m-m2",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "„Față de” este o locuțiune prepozițională.",
+    "a": true,
+    "e": "Grup unitar care se poartă ca o prepoziție."
+   },
+   {
+    "id": "ro3m-m3",
+    "at": "cazul",
+    "sec": "cazul",
+    "t": "mcq",
+    "q": "Prepoziția „grație” cere:",
+    "o": [
+     "dativ",
+     "acuzativ",
+     "genitiv",
+     "vocativ"
+    ],
+    "a": 0,
+    "e": "Datorită, mulțumită, grație."
+   },
+   {
+    "id": "ro3m-m4",
+    "at": "cazul",
+    "sec": "cazul",
+    "t": "mcq",
+    "q": "Care este corect?",
+    "o": [
+     "Am aflat la știri despre accident.",
+     "Am aflat pe știri despre accident.",
+     "Am aflat în știri despre accident.",
+     "Am aflat de știri despre accident."
+    ],
+    "a": 0,
+    "e": "Se aude la radio sau la televizor."
+   },
+   {
+    "id": "ro3m-m5",
+    "at": "cazul",
+    "sec": "cazul",
+    "t": "tf",
+    "q": "„Conform” este prepoziție.",
+    "a": false,
+    "e": "Este adverb."
+   },
+   {
+    "id": "ro3m-1",
+    "at": "final",
+    "sec": "cazul",
+    "t": "match",
+    "q": "Potrivește prepoziția cu cazul cerut.",
+    "pairs": [
+     [
+      "contra",
+      "genitiv"
+     ],
+     [
+      "datorită",
+      "dativ"
+     ],
+     [
+      "pe",
+      "acuzativ"
+     ]
+    ],
+    "e": "Majoritatea cer acuzativul."
+   },
+   {
+    "id": "ro3m-2",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "În „Îl aștept pe Alex”, prepoziția „pe” este:",
+    "o": [
+     "fără sens, doar legătură",
+     "de loc",
+     "de timp",
+     "adverb"
+    ],
+    "a": 0,
+    "e": "Nu arată un loc."
+   },
+   {
+    "id": "ro3m-3",
+    "at": "final",
+    "sec": "cazul",
+    "t": "tf",
+    "q": "Când mai multe substantive la genitiv sunt cerute de o prepoziție de genitiv, articolul genitival se repetă.",
+    "a": true,
+    "e": "Asupra satelor, a orașelor, a câmpiilor."
+   },
+   {
+    "id": "ro3m-4",
+    "at": "final",
+    "sec": "cazul",
+    "t": "mcq",
+    "q": "Care construcție cu „ca și” este permisă?",
+    "o": [
+     "Sunt la fel de înalt ca și Dan.",
+     "L-am ajutat ca și coleg.",
+     "Ca și prieten, sunt săritor.",
+     "A venit ca și invitat."
+    ],
+    "a": 0,
+    "e": "La comparativul de egalitate."
+   },
+   {
+    "id": "ro3m-5",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care NU este locuțiune prepozițională?",
+    "o": [
+     "aproape de (aproape = adverb cu funcție proprie)",
+     "față de",
+     "în loc de",
+     "de-a lungul"
+    ],
+    "a": 0,
+    "e": "Grupurile cu adverb care are funcție proprie nu sunt locuțiuni."
+   },
+   {
+    "id": "ro3m-6",
+    "at": "final",
+    "sec": "cazul",
+    "t": "mcq",
+    "q": "„În fața magazinului” cere cazul:",
+    "o": [
+     "genitiv",
+     "acuzativ",
+     "dativ",
+     "nominativ"
+    ],
+    "a": 0,
+    "e": "„Magazinului” este genitiv."
+   },
+   {
+    "id": "ro3m-7",
+    "at": "final",
+    "sec": "felurile",
+    "t": "tf",
+    "q": "Prepoziția este parte de vorbire flexibilă.",
+    "a": false,
+    "e": "Este neflexibilă: nu își schimbă forma."
+   }
+  ],
+  "unit": "romana-7-u3"
  },
  "principii-interactiune": {
   "title": "Principii de interacțiune în comunicare",
@@ -72666,6 +75078,183 @@ window.BANK = {
   ],
   "unit": "romana-7-u4"
  },
+ "semnificatii-am-legat": {
+  "title": "Semnificațiile poeziei „Am legat…”: măștile omului",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/semnificatii-am-legat.html",
+  "q": [
+   {
+    "id": "ro3g-m1",
+    "at": "caiatori",
+    "sec": "caiatori",
+    "t": "mcq",
+    "q": "Primii căutători din poezie sunt:",
+    "o": [
+     "copacii",
+     "păsările",
+     "soarele",
+     "tristețea"
+    ],
+    "a": 0,
+    "e": "Copacii, apoi păsările, tristețea și soarele."
+   },
+   {
+    "id": "ro3g-m2",
+    "at": "caiatori",
+    "sec": "caiatori",
+    "t": "mcq",
+    "q": "Pasărea care renaște din propria cenușă este:",
+    "o": [
+     "Phoenix",
+     "pasărea măiastră",
+     "porumbelul",
+     "vulturul"
+    ],
+    "a": 0,
+    "e": "Phoenix, pasăre mitică."
+   },
+   {
+    "id": "ro3g-m3",
+    "at": "masca",
+    "sec": "masca",
+    "t": "mcq",
+    "q": "Zâmbetul cu care e legată tristețea este:",
+    "o": [
+     "o mască",
+     "o bucurie sinceră",
+     "o comparație",
+     "o rimă"
+    ],
+    "a": 0,
+    "e": "Ascunde trăirea adevărată."
+   },
+   {
+    "id": "ro3g-m4",
+    "at": "masca",
+    "sec": "masca",
+    "t": "tf",
+    "q": "Soarele este ultimul căutător și îi spune omului să nu se mai ascundă.",
+    "a": true,
+    "e": "Soarele e simbolul divinului și al cunoașterii."
+   },
+   {
+    "id": "ro3g-m5",
+    "at": "masca",
+    "sec": "masca",
+    "t": "mcq",
+    "q": "Verbul „am încercat” din ultima strofă arată:",
+    "o": [
+     "eșecul încercării",
+     "o victorie",
+     "o glumă fără sens",
+     "un ordin"
+    ],
+    "a": 0,
+    "e": "Omul recunoaște că nu a reușit."
+   },
+   {
+    "id": "ro3g-1",
+    "at": "final",
+    "sec": "caiatori",
+    "t": "match",
+    "q": "Potrivește pasărea cu simbolul ei.",
+    "pairs": [
+     [
+      "pasărea măiastră",
+      "întinerește pe cine o ascultă"
+     ],
+     [
+      "Phoenix",
+      "renaște din cenușă"
+     ],
+     [
+      "porumbelul cu ramura de măslin",
+      "vestea că apele potopului s-au retras"
+     ]
+    ],
+    "e": "Cele trei păsări sunt date în manual."
+   },
+   {
+    "id": "ro3g-2",
+    "at": "final",
+    "sec": "caiatori",
+    "t": "tf",
+    "q": "Pomul cunoașterii binelui și răului din Biblie a fost interzis lui Adam și Evei.",
+    "a": true,
+    "e": "Ei au încălcat porunca și au fost izgoniți din rai."
+   },
+   {
+    "id": "ro3g-3",
+    "at": "final",
+    "sec": "masca",
+    "t": "mcq",
+    "q": "Ce încearcă omul să înșele, de fapt, în poezie?",
+    "o": [
+     "propria condiție de muritor, timpul",
+     "pe prieteni",
+     "pe copii",
+     "profesorul"
+    ],
+    "a": 0,
+    "e": "Vrea să scape de gândul morții."
+   },
+   {
+    "id": "ro3g-4",
+    "at": "final",
+    "sec": "masca",
+    "t": "tf",
+    "q": "Jocul din poezie este numai amuzant, fără nimic grav.",
+    "a": false,
+    "e": "Este și amuzant, și grav."
+   },
+   {
+    "id": "ro3g-5",
+    "at": "final",
+    "sec": "masca",
+    "t": "mcq",
+    "q": "Prin ce figură de stil este prezentat soarele?",
+    "o": [
+     "personificare",
+     "enumerație",
+     "comparație",
+     "inversiune"
+    ],
+    "a": 0,
+    "e": "Soarele vorbește, ca o ființă."
+   },
+   {
+    "id": "ro3g-6",
+    "at": "final",
+    "sec": "caiatori",
+    "t": "mcq",
+    "q": "Ce simbolizează copacii care leagă rădăcinile de coroană?",
+    "o": [
+     "legătura dintre lumea de jos și cea de sus",
+     "doar umbra",
+     "vânătoarea",
+     "iarna"
+    ],
+    "a": 0,
+    "e": "Copacul unește, simbolic, lumi diferite."
+   },
+   {
+    "id": "ro3g-7",
+    "at": "final",
+    "sec": "masca",
+    "t": "mcq",
+    "q": "Cine spune că „poetul ori e un gânditor, ori nu e nimic”?",
+    "o": [
+     "Marin Sorescu",
+     "Mihai Eminescu",
+     "Ion Creangă",
+     "Platon"
+    ],
+    "a": 0,
+    "e": "Din postfața volumului Tinerețea lui Don Quijote."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
  "semnificatii-ferestre": {
   "title": "Semnificațiile textului „Vrem să vă dăruim câte o fereastră”",
   "subject": "Limba și literatura română",
@@ -72827,6 +75416,183 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u5"
+ },
+ "semnificatii-lacul": {
+  "title": "Semnificațiile poeziei „Lacul”: simbolurile din peisaj",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/semnificatii-lacul.html",
+  "q": [
+   {
+    "id": "ro3d-m1",
+    "at": "peisajul",
+    "sec": "peisajul",
+    "t": "mcq",
+    "q": "Ce simbolizează luciul lacului, în care se văd cerul și luna?",
+    "o": [
+     "o legătură între planul terestru și cel ceresc",
+     "o furtună",
+     "un obstacol",
+     "o fântână"
+    ],
+    "a": 0,
+    "e": "Lacul-oglindă unește pământul cu cerul."
+   },
+   {
+    "id": "ro3d-m2",
+    "at": "peisajul",
+    "sec": "peisajul",
+    "t": "tf",
+    "q": "Nufărul simbolizează puritatea și renașterea.",
+    "a": true,
+    "e": "Crește curat din apa liniștită."
+   },
+   {
+    "id": "ro3d-m3",
+    "at": "barca",
+    "sec": "barca",
+    "t": "mcq",
+    "q": "Cine conduce luntrea care duce sufletele în lumea lui Hades?",
+    "o": [
+     "Caron",
+     "Zeus",
+     "Eros",
+     "Apolo"
+    ],
+    "a": 0,
+    "e": "Luntrea lui Caron leagă lumea vie de lumea morților."
+   },
+   {
+    "id": "ro3d-m4",
+    "at": "barca",
+    "sec": "barca",
+    "t": "mcq",
+    "q": "Faptul că luna dispare și reapare simbolizează:",
+    "o": [
+     "transformarea și trecerea de la viață la moarte și înapoi",
+     "o stricăciune",
+     "un joc",
+     "somnul"
+    ],
+    "a": 0,
+    "e": "Fazele lunii sunt un simbol al transformării."
+   },
+   {
+    "id": "ro3d-m5",
+    "at": "brancusi",
+    "sec": "brancusi",
+    "t": "mcq",
+    "q": "Câte scaune are Masa tăcerii a lui Brâncuși?",
+    "o": [
+     "12",
+     "10",
+     "7",
+     "4"
+    ],
+    "a": 0,
+    "e": "Cele 12 scaune pot fi legate de cele 12 luni."
+   },
+   {
+    "id": "ro3d-1",
+    "at": "final",
+    "sec": "brancusi",
+    "t": "match",
+    "q": "Potrivește lucrarea lui Brâncuși cu semnificația.",
+    "pairs": [
+     [
+      "Masa tăcerii",
+      "mișcarea ciclică a timpului, în 12 luni"
+     ],
+     [
+      "Poarta sărutului",
+      "iubirea care poate învinge timpul"
+     ],
+     [
+      "Coloana infinită",
+      "eternizarea omului prin șirul urmașilor"
+     ]
+    ],
+    "e": "Cele trei lucrări sunt pe Calea eroilor, la Târgu Jiu."
+   },
+   {
+    "id": "ro3d-2",
+    "at": "final",
+    "sec": "peisajul",
+    "t": "tf",
+    "q": "Tânărul alege un loc izolat pentru că dragostea are nevoie de adăpost, departe de lume.",
+    "a": true,
+    "e": "Natura îi face cercuri protectoare."
+   },
+   {
+    "id": "ro3d-3",
+    "at": "final",
+    "sec": "barca",
+    "t": "mcq",
+    "q": "Luna reflectă lumina:",
+    "o": [
+     "soarelui",
+     "lacului",
+     "stelelor",
+     "nufărului"
+    ],
+    "a": 0,
+    "e": "Luna nu are lumină proprie."
+   },
+   {
+    "id": "ro3d-4",
+    "at": "final",
+    "sec": "barca",
+    "t": "tf",
+    "q": "Barca din poezie poate fi și simbol al trecerii dintr-o lume în alta.",
+    "a": true,
+    "e": "Prin analogie cu luntrea lui Caron."
+   },
+   {
+    "id": "ro3d-5",
+    "at": "final",
+    "sec": "brancusi",
+    "t": "mcq",
+    "q": "Când a fost inaugurat ansamblul lui Brâncuși de la Târgu Jiu?",
+    "o": [
+     "1938",
+     "1876",
+     "1950",
+     "1889"
+    ],
+    "a": 0,
+    "e": "La 27 octombrie 1938."
+   },
+   {
+    "id": "ro3d-6",
+    "at": "final",
+    "sec": "peisajul",
+    "t": "mcq",
+    "q": "Care dintre aceste sensuri se potrivește nufărului din poezie?",
+    "o": [
+     "puritate",
+     "furie",
+     "foame",
+     "război"
+    ],
+    "a": 0,
+    "e": "Puritate, frumusețe, armonie, renaștere."
+   },
+   {
+    "id": "ro3d-7",
+    "at": "final",
+    "sec": "peisajul",
+    "t": "mcq",
+    "q": "Care NU este un „cerc protector” al îndrăgostiților?",
+    "o": [
+     "un oraș mare",
+     "codrul",
+     "trestiile",
+     "lacul"
+    ],
+    "a": 0,
+    "e": "Cercurile sunt create de natură: codrul, trestiile, lacul."
+   }
+  ],
+  "unit": "romana-7-u3"
  },
  "semnificatii-loturi": {
   "title": "Semnificațiile textului „Două loturi”",
@@ -74214,6 +76980,369 @@ window.BANK = {
   ],
   "unit": "romana-7-u2"
  },
+ "structura-poetica": {
+  "title": "Structura textului poetic: „Lacul” de Mihai Eminescu",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/structura-poetica.html",
+  "q": [
+   {
+    "id": "ro3a-m1",
+    "at": "poezia",
+    "sec": "poezia",
+    "t": "mcq",
+    "q": "În ce an a apărut poezia „Lacul” în Convorbiri literare?",
+    "o": [
+     "1876",
+     "1850",
+     "1889",
+     "1866"
+    ],
+    "a": 0,
+    "e": "Pe 1 septembrie 1876."
+   },
+   {
+    "id": "ro3a-m2",
+    "at": "poezia",
+    "sec": "poezia",
+    "t": "tf",
+    "q": "Poezia „Lacul” are două teme mari: dragostea și natura.",
+    "a": true,
+    "e": "Tânărul visează o întâlnire într-un peisaj de lac și de codru."
+   },
+   {
+    "id": "ro3a-m3",
+    "at": "elemente",
+    "sec": "elemente",
+    "t": "mcq",
+    "q": "Cum se numește strofa de patru versuri?",
+    "o": [
+     "catren",
+     "distih",
+     "terțină",
+     "cvintet"
+    ],
+    "a": 0,
+    "e": "Catren = strofă de patru versuri."
+   },
+   {
+    "id": "ro3a-m4",
+    "at": "elemente",
+    "sec": "elemente",
+    "t": "mcq",
+    "q": "Un vers de 7–8 silabe are măsură:",
+    "o": [
+     "scurtă",
+     "medie",
+     "lungă",
+     "variabilă"
+    ],
+    "a": 0,
+    "e": "Scurtă este între 5 și 8 silabe."
+   },
+   {
+    "id": "ro3a-m5",
+    "at": "rime",
+    "sec": "rime",
+    "t": "mcq",
+    "q": "Schema a b b a corespunde rimei:",
+    "o": [
+     "îmbrățișate",
+     "încrucișate",
+     "împerecheate",
+     "monorime"
+    ],
+    "a": 0,
+    "e": "Primul vers rimează cu al patrulea, al doilea cu al treilea."
+   },
+   {
+    "id": "ro3a-1",
+    "at": "final",
+    "sec": "elemente",
+    "t": "mcq",
+    "q": "Câte strofe are poezia „Lacul”?",
+    "o": [
+     "5",
+     "4",
+     "6",
+     "3"
+    ],
+    "a": 0,
+    "e": "Cinci catrene, adică 20 de versuri."
+   },
+   {
+    "id": "ro3a-2",
+    "at": "final",
+    "sec": "rime",
+    "t": "tf",
+    "q": "În „Lacul”, versurile 1 și 3 dintr-o strofă rimează.",
+    "a": false,
+    "e": "Rimează doar versurile 2 și 4 (semirimă a b c b)."
+   },
+   {
+    "id": "ro3a-3",
+    "at": "final",
+    "sec": "rime",
+    "t": "match",
+    "q": "Potrivește tipul de rimă cu schema.",
+    "pairs": [
+     [
+      "împerecheată",
+      "a a b b"
+     ],
+     [
+      "încrucișată",
+      "a b a b"
+     ],
+     [
+      "îmbrățișată",
+      "a b b a"
+     ]
+    ],
+    "e": "Schemele se citesc cu litere: aceeași literă = aceeași rimă."
+   },
+   {
+    "id": "ro3a-4",
+    "at": "final",
+    "sec": "elemente",
+    "t": "mcq",
+    "q": "Rima începe de la:",
+    "o": [
+     "ultima vocală accentuată",
+     "prima literă a versului",
+     "începutul strofei",
+     "ultima consoană"
+    ],
+    "a": 0,
+    "e": "Se potrivesc sunetele de la ultima vocală accentuată până la sfârșit."
+   },
+   {
+    "id": "ro3a-5",
+    "at": "final",
+    "sec": "elemente",
+    "t": "tf",
+    "q": "Ritmul este numărul de silabe dintr-un vers.",
+    "a": false,
+    "e": "Numărul de silabe este măsura; ritmul e succesiunea silabelor accentuate și neaccentuate."
+   },
+   {
+    "id": "ro3a-6",
+    "at": "final",
+    "sec": "rime",
+    "t": "mcq",
+    "q": "„Peste vârfuri trece lună, / Codru-și bate frunza lin, / Dintre ramuri de arin / Melancolic cornul sună.” Rima este:",
+    "o": [
+     "îmbrățișată",
+     "împerecheată",
+     "încrucișată",
+     "monorimă"
+    ],
+    "a": 0,
+    "e": "lună – sună (1 cu 4), lin – arin (2 cu 3): a b b a."
+   },
+   {
+    "id": "ro3a-7",
+    "at": "final",
+    "sec": "rime",
+    "t": "mcq",
+    "q": "„Ți-aduci aminte cum pe-atunci / Când ne primblam prin văi și lunci, / Te ridicam de subsuori / De-atâtea ori, de-atâtea ori?” Rima este:",
+    "o": [
+     "împerecheată",
+     "îmbrățișată",
+     "încrucișată",
+     "semirimă"
+    ],
+    "a": 0,
+    "e": "pe-atunci – lunci, subsuori – ori: a a b b."
+   },
+   {
+    "id": "ro3a-8",
+    "at": "final",
+    "sec": "rime",
+    "t": "tf",
+    "q": "Rima imperfectă înseamnă că se potrivesc doar vocalele accentuate, nu și consoanele.",
+    "a": true,
+    "e": "Exemplul din manual: creștet – veșted."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
+ "substantivul": {
+  "title": "Substantivul: felurile, categoriile gramaticale și locuțiunea substantivală",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/substantivul.html",
+  "q": [
+   {
+    "id": "ro3l-m1",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care este un substantiv colectiv?",
+    "o": [
+     "haită",
+     "elev",
+     "bucurie",
+     "Brașov"
+    ],
+    "a": 0,
+    "e": "La singular are înțeles de plural."
+   },
+   {
+    "id": "ro3l-m2",
+    "at": "felurile",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Femininul substantivului „lup” este:",
+    "o": [
+     "lupoaică",
+     "lupă",
+     "lupiță",
+     "lupeasă"
+    ],
+    "a": 0,
+    "e": "Cu sufixul moțional -oaică."
+   },
+   {
+    "id": "ro3l-m3",
+    "at": "numar",
+    "sec": "numar",
+    "t": "mcq",
+    "q": "„Zori” este un substantiv:",
+    "o": [
+     "defectiv de singular (pluralia tantum)",
+     "defectiv de plural",
+     "masiv",
+     "propriu"
+    ],
+    "a": 0,
+    "e": "Are numai plural."
+   },
+   {
+    "id": "ro3l-m4",
+    "at": "numar",
+    "sec": "numar",
+    "t": "tf",
+    "q": "„Lapte” este un substantiv masiv.",
+    "a": true,
+    "e": "Denumește o materie."
+   },
+   {
+    "id": "ro3l-m5",
+    "at": "cazuri",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "Care caz nu are funcție sintactică?",
+    "o": [
+     "vocativ",
+     "dativ",
+     "genitiv",
+     "nominativ"
+    ],
+    "a": 0,
+    "e": "E doar o chemare."
+   },
+   {
+    "id": "ro3l-1",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "match",
+    "q": "Potrivește cazul cu funcția.",
+    "pairs": [
+     [
+      "nominativ",
+      "subiect"
+     ],
+     [
+      "dativ",
+      "complement indirect"
+     ],
+     [
+      "genitiv",
+      "atribut genitival"
+     ]
+    ],
+    "e": "Vocativul nu are funcție."
+   },
+   {
+    "id": "ro3l-2",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Care substantiv are o singură formă pentru masculin și feminin?",
+    "o": [
+     "părinte",
+     "doctor",
+     "elev",
+     "român"
+    ],
+    "a": 0,
+    "e": "Părinte, rector, vultur etc."
+   },
+   {
+    "id": "ro3l-3",
+    "at": "final",
+    "sec": "numar",
+    "t": "tf",
+    "q": "„Pace” este un substantiv numărabil.",
+    "a": false,
+    "e": "Este nonnumărabil, singularia tantum."
+   },
+   {
+    "id": "ro3l-4",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "mcq",
+    "q": "„Părere de rău” este:",
+    "o": [
+     "locuțiune substantivală",
+     "locuțiune verbală",
+     "substantiv simplu",
+     "adjectiv"
+    ],
+    "a": 0,
+    "e": "Sinonim cu „regret”."
+   },
+   {
+    "id": "ro3l-5",
+    "at": "final",
+    "sec": "felurile",
+    "t": "mcq",
+    "q": "Sufixul din „stejăriș” formează un substantiv:",
+    "o": [
+     "colectiv",
+     "propriu",
+     "defectiv",
+     "masiv"
+    ],
+    "a": 0,
+    "e": "Mulțime de stejari."
+   },
+   {
+    "id": "ro3l-6",
+    "at": "final",
+    "sec": "numar",
+    "t": "mcq",
+    "q": "Pluralul lui „floare-de-colț” este:",
+    "o": [
+     "flori-de-colț",
+     "floare-de-colțuri",
+     "flori-de-colțuri",
+     "floarea-de-colț"
+    ],
+    "a": 0,
+    "e": "Se schimbă primul element."
+   },
+   {
+    "id": "ro3l-7",
+    "at": "final",
+    "sec": "cazuri",
+    "t": "tf",
+    "q": "Genitivul poate fi atribut genitival.",
+    "a": true,
+    "e": "Ex.: cartea copilului."
+   }
+  ],
+  "unit": "romana-7-u3"
+ },
  "textul-dialogat": {
   "title": "Textul dialogat. Tracul comunicativ",
   "subject": "Limba și literatura română",
@@ -74555,6 +77684,183 @@ window.BANK = {
    }
   ],
   "unit": "romana-7-u5"
+ },
+ "textul-liric": {
+  "title": "Textul liric: emoții, sentimente și vocea poeziei",
+  "subject": "Limba și literatura română",
+  "url": "romana-7/textul-liric.html",
+  "q": [
+   {
+    "id": "ro3b-m1",
+    "at": "lirism",
+    "sec": "lirism",
+    "t": "mcq",
+    "q": "Transmiterea emoțiilor și a sentimentelor într-o operă se numește:",
+    "o": [
+     "lirism",
+     "epic",
+     "dramă",
+     "ritm"
+    ],
+    "a": 0,
+    "e": "Lirismul caracterizează textul liric."
+   },
+   {
+    "id": "ro3b-m2",
+    "at": "lirism",
+    "sec": "lirism",
+    "t": "tf",
+    "q": "Sentimentul este de scurtă durată, spre deosebire de emoție.",
+    "a": false,
+    "e": "Sentimentul e de lungă durată și conștientizat; emoția e puternică, dar scurtă."
+   },
+   {
+    "id": "ro3b-m3",
+    "at": "lacul",
+    "sec": "lacul",
+    "t": "mcq",
+    "q": "Verbele la conjunctiv din „Lacul” (să sărim, să plutim) arată:",
+    "o": [
+     "acțiuni dorite, imaginate",
+     "fapte sigure",
+     "acțiuni trecute",
+     "întrebări"
+    ],
+    "a": 0,
+    "e": "Tânărul visează la întâlnire."
+   },
+   {
+    "id": "ro3b-m4",
+    "at": "vocea",
+    "sec": "vocea",
+    "t": "mcq",
+    "q": "Vocea din poezie este:",
+    "o": [
+     "ficțională",
+     "mereu a autorului real",
+     "a unui narator",
+     "a cititorului"
+    ],
+    "a": 0,
+    "e": "Este un „eu” imaginar."
+   },
+   {
+    "id": "ro3b-m5",
+    "at": "vocea",
+    "sec": "vocea",
+    "t": "mcq",
+    "q": "Persoana I plural în poezie poate sugera:",
+    "o": [
+     "ideea de cuplu sau de colectivitate",
+     "doar un grup de elevi",
+     "o întrebare",
+     "un citat"
+    ],
+    "a": 0,
+    "e": "„Să sărim, să plutim” sugerează cuplul."
+   },
+   {
+    "id": "ro3b-1",
+    "at": "final",
+    "sec": "lirism",
+    "t": "match",
+    "q": "Potrivește noțiunea cu explicația.",
+    "pairs": [
+     [
+      "emoție",
+      "reacție puternică și scurtă"
+     ],
+     [
+      "sentiment",
+      "atitudine afectivă de lungă durată"
+     ],
+     [
+      "lirism",
+      "transmiterea emoțiilor într-o operă"
+     ]
+    ],
+    "e": "Aceste trei noțiuni se cer la test."
+   },
+   {
+    "id": "ro3b-2",
+    "at": "final",
+    "sec": "lacul",
+    "t": "mcq",
+    "q": "Care este un sentiment, nu o emoție, în „Lacul”?",
+    "o": [
+     "dragostea",
+     "nerăbdarea de moment",
+     "surpriza",
+     "teama"
+    ],
+    "a": 0,
+    "e": "Dragostea este o atitudine de durată."
+   },
+   {
+    "id": "ro3b-3",
+    "at": "final",
+    "sec": "vocea",
+    "t": "tf",
+    "q": "„Sunt pipa unui scriitor” poate fi rostit de autorul real.",
+    "a": false,
+    "e": "Nimeni nu e o pipă: vocea este ficțională."
+   },
+   {
+    "id": "ro3b-4",
+    "at": "final",
+    "sec": "vocea",
+    "t": "mcq",
+    "q": "Care exemplu arată subiectivitate la persoana a III-a?",
+    "o": [
+     "o exclamație ca „vai!”",
+     "o dată istorică",
+     "un număr",
+     "un nume propriu"
+    ],
+    "a": 0,
+    "e": "Exclamațiile și întrebările retorice arată emoții."
+   },
+   {
+    "id": "ro3b-5",
+    "at": "final",
+    "sec": "lacul",
+    "t": "tf",
+    "q": "În „Lacul”, iubita este descrisă amănunțit, cu portret.",
+    "a": false,
+    "e": "Nu are portret: este o proiecție imaginară a dorinței tânărului."
+   },
+   {
+    "id": "ro3b-6",
+    "at": "final",
+    "sec": "lacul",
+    "t": "mcq",
+    "q": "Ce exprimă verbele „suspin și sufăr”?",
+    "o": [
+     "tristețe, resemnare",
+     "bucurie",
+     "furie",
+     "plictiseală"
+    ],
+    "a": 0,
+    "e": "Sunt în ultima strofă, după ce iubita nu vine."
+   },
+   {
+    "id": "ro3b-7",
+    "at": "final",
+    "sec": "lacul",
+    "t": "mcq",
+    "q": "Cine spune că oamenii au fost odată ființe întregi, bărbat și femeie laolaltă?",
+    "o": [
+     "Platon",
+     "Eminescu",
+     "Zeus",
+     "Eros"
+    ],
+    "a": 0,
+    "e": "În *Banchetul*, mitul androginului."
+   }
+  ],
+  "unit": "romana-7-u3"
  },
  "textul-narativ-literar": {
   "title": "Textul narativ literar în proză",
@@ -75622,4 +78928,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

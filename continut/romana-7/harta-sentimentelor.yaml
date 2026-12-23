@@ -1,0 +1,129 @@
+slug: harta-sentimentelor
+titlu: "Recapitulare: Harta sentimentelor"
+eticheta: "Limba română · Unitatea 3 · Recapitulare"
+intrebare: "Ai la îndemână tot ce îți trebuie pentru un test despre poezie, emoții și gramatică?"
+intro: "O singură pagină pentru **toată unitatea**: poezia lirică și figurile de stil, descrierea, **substantivul**, **prepoziția** și **adjectivul**. Vezi **cum arată testul din manual** și rezolvi un exemplu. La final ai linkul spre **testele recapitulative cu notă**."
+durata: cam 35 de minute
+descriere: "Recapitulare pentru unitatea Harta sentimentelor, clasa a VII-a: poezia lirică, figurile de stil, metafora, descrierea, substantivul, prepoziția, adjectivul și exemplu de test după manual, cu link către testele recapitulative."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O hartă cu o inimă ca destinație și drumuri care duc spre ea">
+  <rect x="50" y="70" width="300" height="260" rx="16" fill="#fff" opacity=".9"/>
+  <path d="M80 300 Q150 220 200 250 T330 120" fill="none" stroke="#1e6b3a" stroke-width="7" stroke-dasharray="2 14" stroke-linecap="round"/>
+  <path d="M310 150 C285 128 288 108 303 108 C312 108 318 114 310 124 C302 114 308 108 318 108 C333 108 335 128 310 150Z" fill="#c1121f"/>
+  <circle cx="90" cy="295" r="12" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste lucruri face parte din unitatea „Harta sentimentelor”?"
+  variante: "a) o piesă de teatru cu didascalii · b) poezii despre dor, iubire și joc, plus substantivul, prepoziția și adjectivul · c) pronumele"
+  raspuns: |
+    **b)** Unitatea are **poezie lirică** (Eminescu, Sorescu, Cărtărescu), **tradiții**, **comunicare orală**, **substantiv, prepoziție, adjectiv** și **redactare**.
+sectiuni:
+- id: tabel
+  titlu: "Tot ce trebuie să știi"
+  toc: Tabelul
+  md: |
+    | Tema | Ce trebuie să știi |
+    |---|---|
+    | **Poezia lirică** | vers, strofă, catren, măsură, rimă (împerecheată, încrucișată, îmbrățișată, monorimă, semirimă), ritm |
+    | **Lirism** | emoție ≠ sentiment; vocea ficțională; persoana I singular și plural |
+    | **Figuri de stil** | epitet (cromatic), personificare, comparație, enumerație, metaforă (explicită / implicită) |
+    | **Poezia modernă** | versuri libere și albe, strofe inegale, ironie, limbaj colocvial |
+    | **Tradiții** | dorul, doina, Zburătorul, Dragobetele, Ziua îndrăgostiților; mit, ritual |
+    | **Comunicare** | dialog formal / informal; respect și toleranță; emoții verbale, paraverbale, nonverbale |
+    | **Descriere** | obiectivă / subiectivă; schemă; portret de 150–300 de cuvinte |
+    | **Substantivul** | comun / propriu, gen, număr, colective, 5 cazuri, funcții sintactice |
+    | **Prepoziția** | simple / compuse, locuțiuni, acuzativ / genitiv / dativ |
+    | **Adjectivul** | 4, 3, 2 forme; grade de comparație; atribut adjectival, nume predicativ |
+
+    :::sortare Ce noțiune la ce capitol?
+    cutii: Poezie | Figuri de stil | Substantiv | Prepoziție | Adjectiv
+    nota: Aici ai câte un singur răspuns corect pentru fiecare noțiune.
+    - catren | 1 | Strofa de patru versuri.
+    - semirimă | 1 | Schema a b c b, ca în „Lacul”.
+    - ritm trohaic | 1 | Succesiune de silabe accentuate și neaccentuate.
+    - epitet cromatic | 2 | Arată o culoare, de exemplu nuferi galbeni.
+    - metaforă implicită | 2 | Termenul la care se referă nu apare.
+    - enumerație | 2 | Înșiruire de termeni de același fel.
+    - singularia tantum | 3 | Substantiv doar la singular, ca jale.
+    - substantiv colectiv | 3 | La singular are înțeles de plural.
+    - vocativ | 3 | Caz fără funcție sintactică.
+    - datorită | 4 | Prepoziție care cere dativul.
+    - de-a lungul | 4 | Locuțiune prepozițională care cere genitivul.
+    - superlativ relativ | 5 | Cel mai bun.
+    - nume predicativ | 5 | Adjectivul de lângă verbul copulativ.
+    - locuțiune adjectivală | 5 | De treabă.
+    :::
+
+    [[mini]]
+- id: model
+  titlu: "Cum arată testul din manual"
+  toc: Testul
+  md: |
+    Evaluarea din manual are **două părți**: **A (60 de puncte, 10 cerințe × 6 puncte)** și **B (30 de puncte)**, plus **10 puncte din oficiu**.
+
+    :::cards
+    **A. Text literar**: cerințe despre substantiv (caz, funcție), adjectiv (număr de forme, caz, funcție), enunțuri cu grade de comparație, sentimentul dominant, un epitet, o comparație, o metaforă și un comentariu de 6–10 rânduri.
+    **B. Redactare**: o compunere de **cel puțin 150 de cuvinte** în care descrii un prieten: chip, statură, îmbrăcăminte, **două trăsături morale**, **două activități preferate**, **patru epitete** și **o comparație**, plus ortografie și așezare corectă.
+    :::
+
+    Textul din recapitulare e poezia *Pelerinaj sentimental*, de Otilia Cazimir (nu o reproduc; o ai în manual). Despre ea, manualul cere, între altele, **emoții** (bucurie, tristețe, nostalgie), **figuri de stil**, **tipul rimei** și **analiza substantivelor** și a **adjectivelor**.
+
+    :::rezolvat Exemplu rezolvat: rima unei strofe
+    Primele patru versuri ale unei poezii se termină cu *mele – alei – pansele – mei*. Ce tip de rimă are strofa?
+    - Notează schema: *mele* (a), *alei* (b), *pansele* (a), *mei* (b).
+    - Versurile **1 și 3** rimează între ele, la fel **2 și 4**.
+    - Schema **a b a b** = rimă **încrucișată**.
+    :::
+
+    :::randul Rândul tău: funcția substantivului
+    În „păianjenul tăcerii țese pânze”, ce funcție are substantivul „tăcerii”?
+    raspuns: atribut substantival genitival / atribut genitival
+    indiciu: Determină substantivul „păianjenul” și răspunde la „al cui?”.
+    rezolvare: „Tăcerii” este la **genitiv** și determină *păianjenul*: **atribut substantival genitival**.
+    :::
+
+    :::ro Nostalgia casei bunicilor
+    Mulți elevi din România au bunici la țară și își petrec vacanțele acolo. Poezia despre casa bunicilor din manual vorbește despre o **nostalgie** pe care o pot recunoaște mulți dintre noi: mirosul de gutui și de tutun, cărțile cu poze, feliile de pâine cu dulceață.
+    :::
+
+    :::box Testele recapitulative cu notă
+    Exersează pentru test cu **[testele recapitulative ale unității III](teste-u3.html)**: 10 teste a câte 10 întrebări, cu notă de la 1 la 10.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Poezia lirică**: vers, strofă, **catren**, măsură, **rimă** (4 tipuri + **semirimă**), **ritm**; emoție ≠ sentiment."
+- "**Figuri de stil**: **epitet**, **personificare**, **comparație**, **enumerație**, **metaforă** (explicită / implicită)."
+- "**Poezia modernă**: versuri **libere** și **albe**, **ironie**, strofe inegale."
+- "**Descrierea**: **obiectivă** (persoana a III-a) și **subiectivă**; schemă și 150–300 de cuvinte."
+- "**Substantivul**: 5 **cazuri**; **prepoziția** cere acuzativ / genitiv / dativ; **adjectivul**: grade, **atribut**, **nume predicativ**."
+- "Testul: **60 + 30 + 10 puncte din oficiu**."
+greseli:
+- ["Semirima și rima încrucișată sunt același lucru.", "Semirima are doar versurile 2 și 4 în rimă (a b c b)."]
+- ["Vocativul are funcție sintactică.", "Vocativul **nu** are."]
+- ["„Cel mai bun” e superlativ absolut.", "E **superlativ relativ**."]
+- ["„Conform” e prepoziție.", "E **adverb**."]
+glosar:
+- [recapitulare, "reluarea noțiunilor importante înainte de test"]
+- [evaluare, "testul de la finalul unității"]
+- [nostalgie, "dor de ceva trecut"]
+- [lirism, "transmiterea emoțiilor și sentimentelor într-o operă"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a VII-a, Unitatea III (recapitulare și evaluare, rezumate și rescrise de noi)."
+- "Otilia Cazimir, *Pelerinaj sentimental*: doar cuvinte-rimă; poezia nu e în domeniul public. Lecțiile din unitate au surse proprii."
+linkuri_subsol:
+- [descrierea-unei-emotii.html, "Lecția anterioară: Comentarea unor pasaje. Descrierea unei emoții"]
+- [teste-u3.html, "Testele recapitulative ale unității III"]
+intrebari:
+- {id: "ro3z-m1", at: tabel, sec: tabel, t: mcq, q: "Care este un tip de rimă?", o: ["îmbrățișată", "trohaică", "colectivă", "cromatică"], a: 0, e: "Rima: împerecheată, încrucișată, îmbrățișată, monorimă."}
+- {id: "ro3z-m2", at: tabel, sec: tabel, t: tf, q: "Emoția este mai de durată decât sentimentul.", a: false, e: "Sentimentul e de lungă durată."}
+- {id: "ro3z-m3", at: model, sec: model, t: mcq, q: "Câte puncte are partea A a evaluării din manual?", o: ["60", "30", "10", "90"], a: 0, e: "A=60, B=30, 10 din oficiu."}
+- {id: "ro3z-m4", at: model, sec: model, t: tf, q: "Compunerea cu un prieten descris trebuie să aibă cel puțin 150 de cuvinte.", a: true, e: "Cu patru epitete și o comparație."}
+- {id: "ro3z-m5", at: model, sec: model, t: mcq, q: "Rima unui catren cu schema a b a b este:", o: ["încrucișată", "împerecheată", "îmbrățișată", "monorimă"], a: 0, e: "Versurile 1–3 și 2–4."}
+- {id: "ro3z-1", at: final, sec: tabel, t: match, q: "Potrivește noțiunea cu domeniul.", pairs: [["semirimă", "poezie"], ["superlativ relativ", "adjectiv"], ["datorită", "prepoziție"]], e: "Noțiuni din cele trei capitole."}
+- {id: "ro3z-2", at: final, sec: tabel, t: mcq, q: "„Jale” este un substantiv:", o: ["defectiv de plural", "defectiv de singular", "colectiv", "propriu"], a: 0, e: "Are numai singular (singularia tantum)."}
+- {id: "ro3z-3", at: final, sec: tabel, t: tf, q: "„Lacul codrilor albastru” conține un epitet cromatic.", a: true, e: "„Albastru” arată culoarea."}
+- {id: "ro3z-4", at: final, sec: model, t: mcq, q: "Ce funcție are substantivul „băiatului” în „Îi dau băiatului un sfat”?", o: ["complement indirect", "subiect", "atribut", "circumstanțial"], a: 0, e: "La dativ."}
+- {id: "ro3z-5", at: final, sec: tabel, t: mcq, q: "„Datorită” cere cazul:", o: ["dativ", "genitiv", "acuzativ", "nominativ"], a: 0, e: "Datorită, mulțumită, grație."}
+- {id: "ro3z-6", at: final, sec: model, t: tf, q: "Un comentariu de text se scrie într-un limbaj sobru, fără exclamații.", a: true, e: "Cerință din manual."}
+- {id: "ro3z-7", at: final, sec: tabel, t: mcq, q: "Versurile fără rimă și fără ritm sunt:", o: ["libere", "albe", "împerecheate", "monorimate"], a: 0, e: "Cele albe au ritm și măsură."}
