@@ -20,7 +20,7 @@ unitati:
   - titlu: Împărțirea numerelor naturale 0 – 1 000 000
     lectii: [operatia-de-impartire, impartirea-sumei, impartirea-cu-rest, impartirea-o-cifra, impartirea-doua-cifre, impartirea-10-100-1000, necunoscut-impartire, impartirea-numerelor]
   - titlu: Organizarea și reprezentarea datelor. Probleme
-    lectii: []
+    lectii: [culegerea-informatiilor, tabele-date, reprezentari-grafice, probleme-patru-operatii, metoda-grafica, organizarea-datelor-4]
   - titlu: Ordinea efectuării operațiilor și folosirea parantezelor
     lectii: []
   - titlu: Fracții

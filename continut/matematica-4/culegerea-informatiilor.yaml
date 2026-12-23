@@ -1,0 +1,229 @@
+slug: culegerea-informatiilor
+titlu: Culegere de informații. Probleme
+eticheta: Matematică · Unitatea 6 · Lecția 1 din 5
+intrebare: De unde afli ce ai nevoie ca să rezolvi o problemă?
+intro: Înveți să cauți informațiile dintr-o imagine, dintr-o listă de prețuri sau dintr-un orar și să le folosești în calcule.
+durata: cam 20 de minute
+descriere: 'Culegerea de informații pentru clasa a IV-a: citirea datelor dintr-o imagine, o listă de prețuri sau un orar, probleme rezolvate cu bani și timp, laborator și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei coșuri cu monede și bancnote la o casă de bilete">
+  <g transform="translate(0,91)"><rect x="34" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="138" r="11" fill="#ffd166"/>
+  <rect x="147" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="169" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="108" r="11" fill="#ffd166"/>
+  <rect x="260" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="282" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="108" r="11" fill="#ffd166"/></g>
+  </svg>
+ghiceste:
+  intrebare: O clasă intră în parc la 14:30, iar microbuzul îi așteaptă la ieșire la 17:00. Cât timp au pentru vizită?
+  variante: a) 3 ore · b) 2 ore și 30 de minute · c) 2 ore și 15 minute
+  raspuns: |
+    **b)** De la 14:30 la 17:00 sunt **2 ore și 30 de minute**: 30 de minute până la 15:00, apoi încă 2 ore.
+laborator_start: bilete
+sectiuni:
+- id: citim
+  titlu: Citim informațiile
+  toc: Citim
+  md: |
+    Înainte să calculezi, **culegi informații**. Ele se găsesc în imagini, liste de prețuri, orare, tabele sau în textul unei probleme.
+
+    [[lab bilete]]
+
+    La casa de bilete a unui parc ai aceste prețuri:
+
+    :::cards
+    **Bilet copil** *5 lei*
+    **Bilet adult** *9 lei*
+    **Hartă** *3 lei*
+    :::
+
+    Când citești o imagine, pune-ți trei întrebări:
+
+    1. **Ce văd?** (obiecte, prețuri, ore)
+    2. **Ce numere am?** Ce reprezintă fiecare?
+    3. **Ce mi se cere?**
+
+    [[mini]]
+- id: calc
+  titlu: Calculăm cu datele
+  toc: Calculăm
+  md: |
+    După ce ai găsit datele, alegi operațiile.
+
+    - **Câte lucruri la fel, cu același preț?** Înmulțești: 3 bilete de copil → 3 × 5 = 15 lei.
+    - **Lucruri diferite?** Calculezi separat, apoi **aduni**: 15 lei + 9 lei = 24 lei.
+    - **Cât mai ai după ce plătești?** **Scazi** din bani.
+    - **Câte lucruri poți cumpăra?** **Împarți** banii la preț.
+
+    Pentru **timp** citești ceasul și numeri minutele: de la 14:30 la 15:00 sunt 30 de minute.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: excursia clasei
+    O clasă cu 8 copii și o învățătoare vizitează parcul. Un bilet de copil costă 5 lei, iar unul de adult 9 lei. Cât plătesc în total?
+    - Copiii plătesc: 8 × 5 = 40 de lei.
+    - Învățătoarea plătește 9 lei.
+    - În total: 40 + 9 = **49 de lei**.
+    :::
+
+    :::randul Rândul tău: o familie în parc
+    O familie cumpără 2 bilete de adult și 3 bilete de copil. Cât plătește în total, știind că biletul de adult costă 9 lei, iar cel de copil 5 lei?
+    raspuns: 33 | lei
+    indiciu: Calculează separat adulții și copiii: 2 × 9 și 3 × 5. Apoi adună.
+    rezolvare: 2 × 9 = 18 lei și 3 × 5 = 15 lei. Total: 18 + 15 = **33 de lei**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Informațiile se **culeg** din imagini, liste de prețuri, orare sau text.
+- 'Întrebări utile: **ce văd**, **ce numere am**, **ce mi se cere**.'
+- Obiecte la fel, cu același preț → **înmulțești**; lucruri diferite → calculezi separat și **aduni**.
+- Pentru **rest** scazi, pentru **câte poți cumpăra** împarți.
+- 'La **timp** numeri minutele între ore: 14:30 → 17:00 = 2 ore și 30 de minute.'
+greseli:
+- - Adun toate numerele din imagine.
+  - Alege doar **datele de care ai nevoie** pentru întrebare.
+- - 3 bilete de 5 lei = 3 + 5 = 8 lei
+  - 'Obiecte la fel → **înmulțești**: 3 × 5 = 15 lei.'
+- - De la 14:30 la 17:00 sunt 3 ore.
+  - Sunt **2 ore și 30 de minute**.
+glosar:
+- - informație
+  - un lucru pe care îl afli dintr-o imagine, tabel sau text
+- - preț
+  - suma de bani cât costă un lucru
+- - orar
+  - listă cu ore la care se petrece ceva
+- - dată
+  - număr din enunț sau din imagine, folosit în calcul
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, lecția „Culegere de informații. Probleme”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - tabele-date.html
+  - 'Lecția următoare: Tabele. Organizarea, analiza și interpretarea datelor'
+intrebari:
+- id: miv6a-m1
+  at: citim
+  sec: citim
+  t: mcq
+  q: Un bilet de copil costă 5 lei. Cât costă 4 bilete de copil?
+  o:
+  - 9 lei
+  - 20 de lei
+  - 15 lei
+  - 54 de lei
+  a: 1
+  e: 4 × 5 = 20 de lei.
+- id: miv6a-m2
+  at: citim
+  sec: citim
+  t: tf
+  q: Informațiile pentru o problemă se pot afla dintr-o imagine.
+  a: true
+  e: Datele pot fi într-un text, tabel, listă de prețuri sau imagine.
+- id: miv6a-m3
+  at: calc
+  sec: calc
+  t: num
+  q: Un adult plătește 9 lei, iar un copil 5 lei. Cât plătesc împreună un adult și un copil?
+  a: 14
+  e: 9 + 5 = 14 lei.
+- id: miv6a-m4
+  at: calc
+  sec: calc
+  t: mcq
+  q: Ai 20 de lei și un caiet costă 4 lei. Câte caiete poți cumpăra?
+  o:
+  - '4'
+  - '16'
+  - '5'
+  - '24'
+  a: 2
+  e: '20 : 4 = 5 caiete.'
+- id: miv6a-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: Un bilet de copil costă 5 lei. Cât costă 6 bilete de copil, în lei?
+  a: 30
+  e: 6 × 5 = 30 de lei.
+- id: miv6a-1
+  at: final
+  sec: citim
+  t: mcq
+  q: Care este prima întrebare utilă când citești o imagine cu date?
+  o:
+  - ce văd în imagine?
+  - ce răspuns scriu?
+  - cât durează problema?
+  - cine a desenat imaginea?
+  a: 0
+  e: Începi prin a observa ce informații ai.
+- id: miv6a-2
+  at: final
+  sec: calc
+  t: tf
+  q: Pentru obiecte la fel, cu același preț, se poate folosi înmulțirea.
+  a: true
+  e: 3 obiecte de 5 lei costă 3 × 5 lei.
+- id: miv6a-3
+  at: final
+  sec: calc
+  t: fill
+  q: Pentru lucruri diferite calculezi separat, apoi ___; pentru rest ___ din bani suma plătită.
+  a:
+  - aduni
+  - scazi
+  o:
+  - aduni
+  - scazi
+  - împarți
+  e: Adunare pentru total, scădere pentru rest.
+- id: miv6a-4
+  at: final
+  sec: calc
+  t: num
+  q: Ana plătește cu 50 de lei un cadou de 37 de lei. Câți lei primește rest?
+  a: 13
+  e: 50 − 37 = 13 lei.
+- id: miv6a-5
+  at: final
+  sec: calc
+  t: match
+  q: Potrivește fiecare situație cu operația care o rezolvă.
+  pairs:
+  - - 4 bilete de câte 5 lei
+    - înmulțire
+  - - rest după plată
+    - scădere
+  - - 20 de lei, un obiect de 4 lei
+    - împărțire
+  - - cadou și carte, împreună
+    - adunare
+  e: Înmulțire pentru obiecte la fel, scădere pentru rest, împărțire pentru „câte încap”, adunare pentru total.
+- id: miv6a-6
+  at: final
+  sec: calc
+  t: num
+  q: O familie cumpără 2 bilete de adult de 9 lei și o hartă de 3 lei. Cât plătește?
+  a: 21
+  e: 2 × 9 = 18, iar 18 + 3 = 21 de lei.
+- id: miv6a-7
+  at: final
+  sec: aplic
+  t: num
+  q: O clasă are 10 copii. Fiecare plătește un bilet de 5 lei. Câți lei plătește clasa?
+  a: 50
+  e: 10 × 5 = 50 de lei.
