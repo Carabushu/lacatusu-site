@@ -1,0 +1,108 @@
+slug: past-continuous-vs-simple
+titlu: "Grammar: Past continuous vs. past simple"
+eticheta: "Limba engleză · Unitatea 2 · Lecția 8 din 11"
+intrebare: "„Mă uitam la film când a venit curentul”: care acțiune e lungă și care întrerupe?"
+intro: "**Grammar**: *past continuous vs. past simple* și *when* / *while*. Acțiunea lungă, în desfășurare (*was reading*) e întreruptă de una scurtă (*phone rang*). *While* + continuu, *when* + simplu. Exerciții de completare și de unit propoziții. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Past continuous vs. past simple în engleză, clasa a VII-a: acțiune lungă și acțiune scurtă, when și while, exerciții, joc de sortare și greșeli frecvente."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un ceas"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><circle cx="200" cy="200" r="120" fill="#fff" stroke="#b4530a" stroke-width="12"/><path d="M200 200V120M200 200l55 30" stroke="#b4530a" stroke-width="14" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "„I was writing an email when my phone rang.” Care acțiune a fost mai lungă?"
+  variante: "a) phone rang · b) I was writing · c) la fel"
+  raspuns: |
+    **b)** Scrisul e în desfășurare (continuu); telefonul sună o clipă (simplu) și îl întrerupe.
+sectiuni:
+- id: regula
+  titlu: "Regula"
+  toc: Regula
+  md: |
+    :::cards
+    ***I was writing an email when my phone rang.*** = acțiunea lungă (*was writing*) + acțiunea scurtă (*rang*) cu **when**.
+    ***While I was writing an email, my phone rang.*** = **while** + continuu.
+    ***He was running when he felt a pain.***
+    ***The electricity went off while we were watching a match.***
+    :::
+
+    Regula: **past continuous** pentru acțiunea în desfășurare; **past simple** pentru acțiunea scurtă care o întrerupe. *When* stă de obicei înaintea acțiunii scurte, *while* înaintea celei lungi.
+
+    [[lab cont_simplu]]
+
+    [[mini]]
+- id: sortare
+  titlu: "Joc: lungă sau scurtă?"
+  toc: Joc
+  md: |
+    :::sortare Acțiune lungă sau scurtă?
+    nota: Pune verbul în cutia lui.
+    cutii: lungă (continuu) | scurtă (simplu)
+    - was watching a film | 1 | În desfășurare.
+    - rang | 2 | Un moment.
+    - were walking in the mountains | 1 | În desfășurare.
+    - saw a strange bird | 2 | Un moment.
+    - was having breakfast | 1 | În desfășurare.
+    - had a great idea | 2 | Un moment.
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *Alex and Sue (watch) a film. Their friends (arrive).*
+    - Acțiunea lungă: *were watching*; scurtă: *arrived*.
+    - Răspuns: ***Alex and Sue were watching a film when their friends arrived.***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::randul Rândul tău: completează
+    *I ___ (walk) in the park when it started to rain.*
+    raspuns: was walking
+    indiciu: Acțiunea lungă.
+    rezolvare: ***was walking***
+    :::
+
+    :::test
+    La test completezi cu *continuu* sau *simplu* și unești propoziții cu *when* / *while*: *I was cooking when she phoned* ↔ *While I was cooking, she phoned.*
+    ---
+    Dacă două acțiuni se desfășoară în paralel, se pot folosi două continue cu *while* (*I was cooking while she was reading*).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Past continuous** = acțiunea lungă, în desfășurare."
+- "**Past simple** = acțiunea scurtă care întrerupe."
+- "**while** + continuu; **when** + simplu."
+- "**While I was writing, my phone rang.**"
+- "Două acțiuni paralele: **while** + două continue."
+greseli:
+- ["I was reading when she was calling.", "I was reading when she **called**."]
+- ["While I read, she phoned.", "While I **was reading**, she phoned."]
+glosar:
+- ["I was writing an email", "Scriam un email."]
+- ["My phone rang", "Mi-a sunat telefonul."]
+- ["while", "în timp ce"]
+- ["when", "când"]
+- ["The electricity went off", "S-a luat curentul."]
+- ["We were watching a match", "Ne uitam la un meci."]
+- ["They were walking", "Mergeau."]
+- ["He saw a bird", "A văzut o pasăre."]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [sequencing.html, "Lecția anterioară: Train to exams: Sequencing"]
+- [adverbs-of-sequence.html, "Lecția următoare: Vocabulary: Adverbs of sequence"]
+intrebari:
+- {id: "e2h-m1", at: regula, sec: regula, t: mcq, q: "Pentru acțiunea lungă folosim…", o: ["past continuous", "past simple", "present", "will"], a: 0, e: "Continuu."}
+- {id: "e2h-m2", at: regula, sec: regula, t: mcq, q: "Pentru acțiunea scurtă care întrerupe…", o: ["past simple", "past continuous", "present", "will"], a: 0, e: "Simplu."}
+- {id: "e2h-m3", at: regula, sec: regula, t: mcq, q: "„___ I was writing, my phone rang.”", o: ["While", "When he", "Then not", "Because of"], a: 0, e: "While."}
+- {id: "e2h-m4", at: regula, sec: regula, t: mcq, q: "„I was writing when my phone ___.”", o: ["rang", "was ringing all", "ringing", "rings"], a: 0, e: "Rang."}
+- {id: "e2h-m5", at: sortare, sec: sortare, t: mcq, q: "„was watching” e…", o: ["acțiune lungă", "acțiune scurtă", "viitor", "întrebare"], a: 0, e: "Lungă."}
+- {id: "e2h-m6", at: sortare, sec: sortare, t: mcq, q: "„rang” e…", o: ["acțiune scurtă", "acțiune lungă", "viitor", "negativ"], a: 0, e: "Scurtă."}
+- {id: "e2h-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["was watching", "lungă"], ["rang", "scurtă"], ["while", "+ continuu"], ["when", "+ simplu"]], e: "Reguli."}
+- {id: "e2h-2", at: final, sec: regula, t: tf, q: "Two actions at the same time pot folosi while + două continue.", a: true, e: "Da."}
+- {id: "e2h-3", at: final, sec: test, t: mcq, q: "„The electricity ___ while we were watching.”", o: ["went off", "was going off", "goes", "going"], a: 0, e: "Went."}
+- {id: "e2h-4", at: final, sec: test, t: mcq, q: "„Marco ___ breakfast when he had a great idea.”", o: ["was having", "had", "has", "have"], a: 0, e: "Continuu."}
+- {id: "e2h-5", at: final, sec: test, t: tf, q: "După while folosim de obicei past continuous.", a: true, e: "Da."}
+- {id: "e2h-6", at: final, sec: test, t: mcq, q: "„They were walking when they ___ a strange bird.”", o: ["saw", "were seeing", "see", "seeing"], a: 0, e: "Saw."}
+- {id: "e2h-7", at: final, sec: regula, t: mcq, q: "Care e corectă?", o: ["I was reading when she called.", "I read when she was calling.", "I reading when she call.", "I am reading when she called."], a: 0, e: "Corectă."}

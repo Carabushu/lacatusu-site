@@ -1,0 +1,107 @@
+slug: adverbs-of-sequence
+titlu: "Vocabulary: Adverbs of sequence"
+eticheta: "Limba engleză · Unitatea 2 · Lecția 9 din 11"
+intrebare: "„La început, apoi, după, în sfârșit”: cum povestești ceva în ordine?"
+intro: "**Vocabulary**: *adverbs of sequence*: *at first, then, after (two seconds), finally, in the end, an hour later*. Le folosești ca să povestești un moment din sport (o cursă, un vis olimpic). Completezi o poveste și potrivești începuturile cu final. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "Adverbs of sequence în engleză, clasa a VII-a: at first, then, after, finally, an hour later, cum povestești în ordine, cu exerciții și un text de completat."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 300l20-70 150-150 50 50-150 150z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M130 230l50 50M260 100l50 50" stroke="#f0a05a" stroke-width="10"/></svg>
+ghiceste:
+  intrebare: "Cu ce cuvânt începe de obicei povestea unei curse?"
+  variante: "a) finally · b) at first · c) in the end"
+  raspuns: |
+    **b)** *At first* = la început. *Finally* și *in the end* vin la sfârșit.
+sectiuni:
+- id: cuvinte
+  titlu: "Cuvintele"
+  toc: Cuvintele
+  md: |
+    :::cards
+    ***At first, …*** = La început, …
+    ***Then …*** = Apoi …
+    ***After two seconds, …*** = După două secunde, …
+    ***Finally, …*** = În sfârșit, …
+    ***In the end, …*** = Până la urmă, …
+    ***An hour later, …*** = O oră mai târziu, …
+    :::
+
+    [[lab secventa]]
+
+    [[mini]]
+- id: poveste
+  titlu: "Completează povestea"
+  toc: Povestea
+  md: |
+    :::ordine Un vis olimpic
+    limba: en
+    intrebare: Pune propozițiile în ordine.
+    - I was very nervous. | Începutul.
+    - The starter fired the gun. | Startul.
+    - I crossed the finish line and won. | Finalul cursei.
+    - The photographers took photos of me. | După cursă.
+    - I woke up. | Surpriza.
+    :::
+
+    :::rezolvat Exemplu rezolvat: completează
+    *At first, he was very happy. ___ two seconds, he lost control.*
+    - Un moment de după: *after*.
+    - Răspuns: ***After***
+    :::
+
+    :::randul Rândul tău: completează
+    *___, he fell off.* (în sfârșit)
+    raspuns: Finally
+    indiciu: Ultima etapă.
+    rezolvare: ***Finally***
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "La test"
+  toc: Testul
+  md: |
+    :::test
+    La test completezi o poveste cu *at first, then, after, finally* și potrivești începutul cu final (*At first → he was very happy*; *Finally → he fell off*).
+    ---
+    *At the end* și *in the end* nu sunt același lucru: *at the end of the race* = la sfârșitul cursei; *in the end* = până la urmă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**at first** = la început; **then** = apoi."
+- "**after** + timp = după."
+- "**finally / in the end** = în sfârșit / până la urmă."
+- "**an hour later** = o oră mai târziu."
+- "Povestești **în ordine**."
+greseli:
+- ["At the first, I was nervous.", "**At first**, I was nervous."]
+- ["Finaly", "**Finally**"]
+glosar:
+- ["at first", "la început"]
+- ["then", "apoi"]
+- ["after two seconds", "după două secunde"]
+- ["finally", "în sfârșit"]
+- ["in the end", "până la urmă"]
+- ["an hour later", "o oră mai târziu"]
+- ["the starter", "starterul"]
+- ["the gold medal", "medalia de aur"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [past-continuous-vs-simple.html, "Lecția anterioară: Grammar: Past continuous vs. past simple"]
+- [olympic-moments.html, "Lecția următoare: Culture: The Olympic Games"]
+intrebari:
+- {id: "e2i-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„At first” înseamnă…", o: ["la început", "în sfârșit", "apoi", "niciodată"], a: 0, e: "At first."}
+- {id: "e2i-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Finally” înseamnă…", o: ["în sfârșit", "la început", "apoi", "niciodată"], a: 0, e: "Finally."}
+- {id: "e2i-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Then” înseamnă…", o: ["apoi", "înainte", "mereu", "ieri"], a: 0, e: "Then."}
+- {id: "e2i-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„An hour later” înseamnă…", o: ["o oră mai târziu", "o oră mai devreme", "în fiecare oră", "peste o oră întreagă"], a: 0, e: "Later."}
+- {id: "e2i-m5", at: poveste, sec: poveste, t: mcq, q: "Primul moment în povestea olimpică:", o: ["I was very nervous.", "I woke up.", "I won.", "Photos."], a: 0, e: "Început."}
+- {id: "e2i-m6", at: poveste, sec: poveste, t: mcq, q: "Ultimul moment:", o: ["I woke up.", "Photos.", "Starter.", "Won."], a: 0, e: "Final."}
+- {id: "e2i-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["at first", "la început"], ["then", "apoi"], ["finally", "în sfârșit"], ["after", "după"]], e: "Adverbe."}
+- {id: "e2i-2", at: final, sec: cuvinte, t: tf, q: "Finally e la începutul unei povești.", a: false, e: "La final."}
+- {id: "e2i-3", at: final, sec: test, t: mcq, q: "„At first, he was happy. ___ two seconds he lost control.”", o: ["After", "Before", "Never", "Finally"], a: 0, e: "After."}
+- {id: "e2i-4", at: final, sec: test, t: mcq, q: "„___, he fell off the bike.”", o: ["Finally", "At first", "Never", "Before"], a: 0, e: "Finally."}
+- {id: "e2i-5", at: final, sec: test, t: tf, q: "„In the end” = până la urmă.", a: true, e: "Da."}
+- {id: "e2i-6", at: final, sec: cuvinte, t: mcq, q: "Care exprimă o succesiune?", o: ["then", "and not", "but", "or"], a: 0, e: "Then."}
+- {id: "e2i-7", at: final, sec: poveste, t: mcq, q: "Ce a făcut starterul?", o: ["a tras cu pistolul de start", "a câștigat", "a plecat", "a dormit"], a: 0, e: "Gun."}

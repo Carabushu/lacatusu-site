@@ -1,0 +1,113 @@
+slug: sporting-event-article
+titlu: "Writing: An article about a sporting event"
+eticheta: "Limba engleză · Unitatea 2 · Lecția 11 din 11"
+intrebare: "Cum povestești un meci la care ai fost, ca să-l „vadă” cititorul?"
+intro: "**Writing**: *An article about a sporting event*. Citești un articol de revistă școlară scris de noi (un meci de baschet la care a mers un elev), observi cele trei paragrafe (*introduction, details, after*) și adjectivele (*lucky, full, excited, great, fantastic*), apoi scrii al tău (80–100 de cuvinte). Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "A sporting event article în engleză, clasa a VII-a: cum scrii un articol despre un meci (trei paragrafe), adjective (excited, fantastic), model și plan de scriere."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: un creion"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M110 300l20-70 150-150 50 50-150 150z" fill="#fff" stroke="#b4530a" stroke-width="12" stroke-linejoin="round"/><path d="M130 230l50 50M260 100l50 50" stroke="#f0a05a" stroke-width="10"/></svg>
+ghiceste:
+  intrebare: "Ce spui în primul paragraf al unui articol despre un meci?"
+  variante: "a) ce s-a întâmplat după meci · b) introducerea: când, unde, cu cine · c) doar rezultatul"
+  raspuns: |
+    **b)** Introducerea spune când a fost, unde și cu cine ai fost.
+sectiuni:
+- id: model
+  titlu: "Modelul"
+  toc: Modelul
+  md: |
+    Articol **scris de noi**:
+
+    :::box A great evening at the basketball final
+    ***(1) Last Friday was the final of our city's school basketball tournament. My cousin and I were lucky enough to get tickets. When we got there, we found our seats. The hall was full and everyone was very excited. It was brilliant! (2) At seven o'clock the teams came out. At first, I was sure the blue team would win, but the red team played really well. In the second half the red team scored five points in a row. The crowd stood up and clapped. In the end the red team won 52–48. (3) After the match, we waited outside and got a few autographs. Then we went home. We had a great time. It was fantastic to see a big match live.***
+    :::
+
+    [[lab articol]]
+
+    [[mini]]
+- id: structura
+  titlu: "Structura"
+  toc: Structura
+  md: |
+    :::cards
+    ***Paragraph 1*** = introducerea: când, unde, cu cine, cum a fost atmosfera.
+    ***Paragraph 2*** = detaliile meciului.
+    ***Paragraph 3*** = după eveniment: ce ai făcut, ce ai simțit.
+    ***lucky, full, excited, great, fantastic*** = adjective care descriu persoane și locuri.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce paragraf?
+    *We waited outside and got a few autographs.*
+    - Se întâmplă după meci.
+    - Răspuns: ***Paragraph 3***
+    :::
+
+    :::randul Rândul tău: completează
+    *The hall was ___ and everyone was excited.* (plin)
+    raspuns: full
+    indiciu: Opusul lui *empty*.
+    rezolvare: ***full***
+    :::
+
+    [[mini]]
+- id: scrie
+  titlu: "Scrie tu"
+  toc: Scrie
+  md: |
+    Răspunde: *When was the event? Where was it? What was the atmosphere like? What happened? How did you feel?* Scrie 80–100 de cuvinte, în trei paragrafe.
+
+    :::ordine Cum scrii articolul
+    limba: en
+    intrebare: Pune pașii în ordine.
+    - Choose an event. | Alegi evenimentul.
+    - Answer the five questions. | Notițe.
+    - Write paragraph 1. | Introducerea.
+    - Write paragraphs 2 and 3. | Detalii și final.
+    - Check your spelling. | Verificare.
+    :::
+
+    :::test
+    La test scrii un articol de 80–100 de cuvinte despre un eveniment sportiv, cu trei paragrafe și adjective potrivite.
+    ---
+    Nu pune în articol date personale (nume complet, adresă, școala exactă); folosește prenume sau nume inventate.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**3 paragrafe**: introducere, detalii, după eveniment."
+- "Adjective: **lucky, full, excited, great, fantastic**."
+- "**80–100 de cuvinte**."
+- "Întrebări: **when, where, atmosphere, what happened, how did you feel**."
+- "Fără **date personale**."
+greseli:
+- ["The hall was fulled.", "The hall was **full**."]
+- ["It was a fantastic.", "It was **fantastic**."]
+glosar:
+- ["the final", "finala"]
+- ["lucky", "norocos"]
+- ["full", "plin"]
+- ["excited", "entuziasmat"]
+- ["great", "grozav"]
+- ["fantastic", "fantastic"]
+- ["an autograph", "un autograf"]
+- ["live", "în direct"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+linkuri_subsol:
+- [olympic-moments.html, "Lecția anterioară: Culture: The Olympic Games"]
+- [sporting-moments.html, "Lecția următoare: Recapitulare: Sporting moments"]
+intrebari:
+- {id: "e2k-m1", at: model, sec: model, t: mcq, q: "Cine a câștigat finala?", o: ["echipa roșie", "echipa albastră", "nimeni", "arbitrul"], a: 0, e: "Red."}
+- {id: "e2k-m2", at: model, sec: model, t: mcq, q: "Cu cine a mers autorul la meci?", o: ["cu vărul lui", "singur", "cu profesorul", "cu antrenorul"], a: 0, e: "Cousin."}
+- {id: "e2k-m3", at: structura, sec: structura, t: mcq, q: "Paragraful 3 descrie…", o: ["ce s-a întâmplat după", "introducerea", "detaliile meciului", "numele jucătorilor"], a: 0, e: "După."}
+- {id: "e2k-m4", at: structura, sec: structura, t: mcq, q: "„Lucky” înseamnă…", o: ["norocos", "trist", "obosit", "plictisit"], a: 0, e: "Lucky."}
+- {id: "e2k-m5", at: scrie, sec: scrie, t: mcq, q: "Câte cuvinte are articolul?", o: ["80–100", "5", "1000", "2"], a: 0, e: "80–100."}
+- {id: "e2k-m6", at: scrie, sec: scrie, t: mcq, q: "Ce NU pui în articol?", o: ["date personale", "adjective", "titlu", "paragrafe"], a: 0, e: "Date personale."}
+- {id: "e2k-1", at: final, sec: structura, t: match, q: "Potrivește.", pairs: [["paragraph 1", "introducere"], ["paragraph 2", "detaliile meciului"], ["paragraph 3", "după eveniment"], ["adjective", "cuvânt care descrie"]], e: "Structura."}
+- {id: "e2k-2", at: final, sec: structura, t: tf, q: "Articolul are trei paragrafe.", a: true, e: "Da."}
+- {id: "e2k-3", at: final, sec: model, t: mcq, q: "„The hall was full” înseamnă…", o: ["sala era plină", "sala era goală", "sala era mică", "sala era închisă"], a: 0, e: "Full."}
+- {id: "e2k-4", at: final, sec: model, t: mcq, q: "„Excited” înseamnă…", o: ["entuziasmat", "plictisit", "obosit", "trist"], a: 0, e: "Excited."}
+- {id: "e2k-5", at: final, sec: scrie, t: tf, q: "În primul paragraf spui ce s-a întâmplat după meci.", a: false, e: "Introducere."}
+- {id: "e2k-6", at: final, sec: scrie, t: mcq, q: "„Autograph” înseamnă…", o: ["autograf", "fotografie", "bilet", "steag"], a: 0, e: "Autograph."}
+- {id: "e2k-7", at: final, sec: structura, t: mcq, q: "„Fantastic” e…", o: ["un adjectiv", "un verb", "o prepoziție", "un număr"], a: 0, e: "Adjectiv."}

@@ -1,0 +1,111 @@
+slug: olympic-moments
+titlu: "Culture: The Olympic Games"
+eticheta: "Limba engleză · Unitatea 2 · Lecția 10 din 11"
+intrebare: "Cine a câștigat un maraton desculț, și cine a sărit mai mult decât oricine?"
+intro: "**Culture**: *The Olympic Games*. Patru momente celebre, rescrise de noi: maratonul din Londra 1908 (Dorando Pietri), maratonul din Roma 1960 (Abebe Bikila, desculț), săritura lui Bob Beamon la Mexico 1968 și Vanderlei de Lima la Atena 2004. Vocabular: *bronze, marathon, take place, spectators, gold, crossed*. Atinge cuvintele în italic ca să le auzi."
+durata: cam 30 de minute
+descriere: "The Olympic Games în engleză, clasa a VII-a: momente celebre (Dorando Pietri 1908, Abebe Bikila 1960, Bob Beamon 1968, Vanderlei de Lima 2004), vocabular și date verificate."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Desen: o stea"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><path d="M200 50l45 95 105 12-78 70 22 103-94-54-94 54 22-103-78-70 105-12z" fill="#f0a05a" stroke="#b4530a" stroke-width="10" stroke-linejoin="round"/></svg>
+ghiceste:
+  intrebare: "Un maratonist a câștigat fără pantofi în 1960. În ce oraș?"
+  variante: "a) Roma · b) Londra · c) Paris"
+  raspuns: |
+    **a)** La Roma, în 1960, etiopianul Abebe Bikila a câștigat maratonul desculț.
+sectiuni:
+- id: momente
+  titlu: "Patru momente"
+  toc: Momentele
+  md: |
+    Rezumate scrise de noi, cu fapte verificate:
+
+    :::cards
+    ***1908 London – the marathon.*** Dorando Pietri of Italy was first to enter the stadium, but he was very tired and fell several times. Officials helped him across the line, so he was disqualified. He became very famous anyway.
+    ***1960 Rome – a winner with no shoes.*** Abebe Bikila of Ethiopia ran the marathon barefoot and won the gold medal.
+    ***1968 Mexico City – a big jump.*** Mexico City is high above sea level and the air is thin. American Bob Beamon jumped 8.90 metres in the long jump, a huge world record.
+    ***2004 Athens – an attack.*** Brazilian Vanderlei de Lima was leading the marathon when a spectator ran out and pushed him. He started running again and won the bronze medal.
+    :::
+
+    [[lab olimpic]]
+
+    [[mini]]
+- id: cuvinte
+  titlu: "Cuvinte"
+  toc: Cuvinte
+  md: |
+    :::cards
+    ***marathon*** = maraton (42,2 km)
+    ***take place*** = a avea loc
+    ***spectators*** = spectatori
+    ***bronze / silver / gold*** = bronz / argint / aur
+    ***barefoot*** = desculț
+    ***cross the line*** = a trece linia
+    :::
+
+    :::rezolvat Exemplu rezolvat: potrivește
+    *The prize given to the athlete who finishes third.*
+    - Locul 3 → **bronze**.
+    - Răspuns: ***the bronze medal***
+    :::
+
+    :::randul Rândul tău: completează
+    *A marathon is ___ kilometres long.* (cu zecimale: 42.2)
+    raspuns: 42.2
+    indiciu: Lungimea oficială.
+    rezolvare: ***42.2***
+    :::
+
+    [[mini]]
+- id: azi
+  titlu: "Ce se știe azi"
+  toc: Azi
+  md: |
+    :::test
+    La test (după manual): *Pietri a căzut de patru ori; Bikila a câștigat desculț; Beamon a sărit 8,9 m, record 23 de ani; de Lima a ajuns al treilea.*
+    ---
+    Cifrele din povești variază în surse (de exemplu cât de des a căzut Pietri). Sigur: Pietri a fost **descalificat** pentru că a primit ajutor; Bikila a câștigat la **Roma 1960**; Beamon a sărit **8,90 m** la **Mexico 1968**, record mondial până în 1991; de Lima a luat **bronzul** la **Atena 2004**. [Wikipedia, Bob Beamon](https://en.wikipedia.org/wiki/Bob_Beamon)
+    :::
+
+    :::ro În România
+    România are medaliați olimpici la gimnastică (Nadia Comăneci, 10 la Montreal 1976), canotaj, atletism și alte sporturi.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**1908 Londra**: Pietri a fost descalificat (ajutat)."
+- "**1960 Roma**: Bikila a câștigat desculț."
+- "**1968 Mexico**: Beamon, **8,90 m**, record mondial."
+- "**2004 Atena**: de Lima, **bronz**."
+- "**marathon** = 42,2 km; **spectators** = spectatori."
+greseli:
+- ["Pietri won the gold medal in 1908.", "Pietri was **disqualified** in 1908."]
+- ["Bikila ran with shoes.", "Bikila ran **barefoot**."]
+glosar:
+- ["a marathon", "un maraton"]
+- ["take place", "a avea loc"]
+- ["spectators", "spectatori"]
+- ["gold medal", "medalie de aur"]
+- ["bronze medal", "medalie de bronz"]
+- ["barefoot", "desculț"]
+- ["cross the line", "a trece linia"]
+- ["a world record", "un record mondial"]
+surse:
+- "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2. Exemplele și textele sunt scrise de noi."
+- "[Wikipedia, Bob Beamon](https://en.wikipedia.org/wiki/Bob_Beamon): salt de 8,90 m, Mexico 1968; Nadia Comăneci, Montreal 1976: fapt cunoscut, verificabil pe site-ul oficial olimpic."
+linkuri_subsol:
+- [adverbs-of-sequence.html, "Lecția anterioară: Vocabulary: Adverbs of sequence"]
+- [sporting-event-article.html, "Lecția următoare: Writing: An article about a sporting event"]
+intrebari:
+- {id: "e2j-m1", at: momente, sec: momente, t: mcq, q: "Cine a câștigat desculț?", o: ["Abebe Bikila", "Dorando Pietri", "Bob Beamon", "Vanderlei de Lima"], a: 0, e: "Bikila."}
+- {id: "e2j-m2", at: momente, sec: momente, t: mcq, q: "Cine a fost descalificat în 1908?", o: ["Dorando Pietri", "Abebe Bikila", "Bob Beamon", "de Lima"], a: 0, e: "Pietri."}
+- {id: "e2j-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Barefoot” înseamnă…", o: ["desculț", "cu pantofi", "pe loc", "rapid"], a: 0, e: "Barefoot."}
+- {id: "e2j-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„Spectators” înseamnă…", o: ["spectatori", "arbitri", "sportivi", "antrenori"], a: 0, e: "Spectators."}
+- {id: "e2j-m5", at: azi, sec: azi, t: mcq, q: "Beamon a sărit…", o: ["8,90 m", "6 m", "10 m", "7 m"], a: 0, e: "8.90."}
+- {id: "e2j-m6", at: azi, sec: azi, t: mcq, q: "De Lima a luat…", o: ["bronzul", "aurul", "argintul", "nimic"], a: 0, e: "Bronze."}
+- {id: "e2j-1", at: final, sec: momente, t: match, q: "Potrivește.", pairs: [["1908", "Londra"], ["1960", "Roma"], ["1968", "Mexico City"], ["2004", "Atena"]], e: "Orașe."}
+- {id: "e2j-2", at: final, sec: momente, t: tf, q: "Bikila a alergat cu pantofi.", a: false, e: "Desculț."}
+- {id: "e2j-3", at: final, sec: cuvinte, t: mcq, q: "„Take place” înseamnă…", o: ["a avea loc", "a lua loc", "a cădea", "a strica"], a: 0, e: "Take place."}
+- {id: "e2j-4", at: final, sec: cuvinte, t: mcq, q: "„Marathon” are…", o: ["42,2 km", "10 km", "100 m", "1 km"], a: 0, e: "42.2."}
+- {id: "e2j-5", at: final, sec: azi, t: tf, q: "Cifrele din povești variază în surse.", a: true, e: "Da."}
+- {id: "e2j-6", at: final, sec: momente, t: mcq, q: "De ce era Mexico City special?", o: ["aer rarefiat", "avea mare", "era în deșert", "avea zăpadă"], a: 0, e: "Thin air."}
+- {id: "e2j-7", at: final, sec: azi, t: mcq, q: "Nadia Comăneci a luat nota 10 la…", o: ["Montreal 1976", "Londra 2012", "Roma 1960", "Atena 2004"], a: 0, e: "1976."}
