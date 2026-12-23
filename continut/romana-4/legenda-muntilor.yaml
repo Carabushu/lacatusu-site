@@ -1,0 +1,135 @@
+slug: legenda-muntilor
+titlu: "Legenda. Legenda munților"
+eticheta: "Limba română · Unitatea 6 · Lecția 3 din 5"
+intrebare: "Pe vremea când nu existau cărți de geografie, cum își explicau oamenii lumea din jur?"
+intro: "Citești o legendă veche, din popor, despre începuturile lumii. Afli ce este o **legendă**, cum se amestecă în ea realul cu imaginarul și prin ce se deosebește de un text informativ."
+durata: cam 25 de minute
+descriere: "Legenda pentru clasa a IV-a: Legenda munților (legendă populară), ce este legenda, elementele reale și imaginare, comparația cu textul informativ, ideea principală a unui fragment."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Munți înalți și o întrebare: de unde au apărut?">
+  <rect width="400" height="400" fill="#7fb8e0"/><path d="M0 330 q50 -14 100 0 t100 0 t100 0 t100 0" stroke="#fff" stroke-opacity=".6" stroke-width="5" fill="none"/>
+  <path d="M30 310 L120 170 L170 230 L240 110 L320 230 L370 190 L390 310Z" fill="#8a6d4b"/><path d="M240 110 L215 150 L265 150Z M120 170 L102 198 L138 198Z" fill="#fff"/>
+  <rect x="20" y="300" width="360" height="22" rx="8" fill="#6b8f4e"/>
+  <circle cx="320" cy="70" r="40" fill="#fff"/><text x="320" y="86" text-anchor="middle" font-size="48" font-weight="700" fill="#1e6b3a">?</text></svg>
+ghiceste:
+  intrebare: "O legendă veche spune că, la început, Pământul era drept ca o scândură și plutea pe apă. Cum s-au format munții, după această legendă?"
+  variante: "a) i-au construit uriașii din pietre · b) au crescut din semințe uriașe · c) Pământul s-a clătinat când peștii care îl țineau s-au certat"
+  raspuns: |
+    **c)** Pământul stătea pe spinarea a **patru pești uriași**. Doi dintre ei s-au certat și s-au zvârcolit: Pământul s-a cutremurat, unele locuri s-au lăsat (**văile**), altele s-au ridicat (**munții** și dealurile). E o explicație **imaginară**, din popor.
+laborator_start: nu
+sectiuni:
+- id: povestea
+  titlu: "Legenda munților, pe scurt"
+  toc: Povestea
+  md: |
+    Iată o legendă populară românească, povestită cu cuvintele noastre.
+
+    La început, pe lume nu era decât **apă**. Apoi a ieșit la lumină **Pământul**. Nu era rotund, ci **drept**, ca un șes, fără dealuri și fără văi, și plutea pe apă ca o scândură pe un lac.
+
+    Ca să nu se scufunde, Pământul stătea pe spinarea a **patru pești** foarte mari:
+
+    | Unde stătea | Cum se numea | De ce |
+    |---|---|---|
+    | spre răsărit | **Începătorul** | începea tot ce urmau să facă frații lui |
+    | spre apus | **Ascultătorul** | primea sfaturi de la Începător |
+    | spre miazăzi | **Arătătorul** | conducea soarele și îi arăta încotro să meargă |
+    | spre miazănoapte | **Somnorosul** | dormea toată ziua, iar noaptea conducea luna și stelele |
+
+    Într-o zi, Somnorosul s-a trezit buimac și s-a certat cu Arătătorul. Ceilalți doi, rămași singuri cu Pământul în spinare, au obosit și s-au zvârcolit. Atunci Pământul s-a clătinat și s-a **cutremurat**: în unele locuri a crăpat și s-au format **văile**, în altele valurile l-au ridicat și s-au format **munții** și **dealurile**. Tot atunci au apărut și **izvoarele**.
+
+    De atunci, spune legenda, Pământul nu mai e drept, iar când **se cutremură**, de vină sunt peștii care se mișcă.
+
+    :::ordine Pune în ordine întâmplările
+    - Pe lume nu era decât apă. | Începutul legendei.
+    - Pământul iese la lumină, drept ca o scândură. | Plutea pe apă.
+    - Patru pești uriași țin Pământul pe spinare. | Ca să nu se scufunde.
+    - Somnorosul și Arătătorul se ceartă. | Somnorosul se trezise buimac.
+    - Pământul se cutremură; apar văile, munții și dealurile. | Ceilalți doi pești obosiseră.
+    :::
+
+    [[mini]]
+- id: legenda
+  titlu: "Ce este o legendă?"
+  toc: Legenda
+  md: |
+    **Legenda** este un **text narativ** (care povestește) despre **apariția** unor ființe, lucruri, locuri sau despre **faptele unor eroi**, în care **elementele reale** se îmbină cu cele **imaginare**.
+
+    :::cards
+    **Real** Pământul, apa, munții, văile, dealurile, izvoarele și cutremurele există cu adevărat.
+    **Imaginar** Pământul ca o scândură, peștii uriași care îl țin, peștii care conduc soarele și luna.
+    :::
+
+    Legendele populare nu au un autor cunoscut: au fost spuse din om în om, de un **povestitor anonim, din popor**. Așa încercau oamenii de demult să explice lucruri pe care nu le înțelegeau.
+
+    [[lab real]]
+
+    [[mini]]
+- id: compar
+  titlu: "Legendă sau text informativ?"
+  toc: Compar
+  md: |
+    Compară *Legenda munților* cu textul despre *Parcul Natural Bucegi*:
+
+    | Întrebarea | Parcul Natural Bucegi | Legenda munților |
+    |---|---|---|
+    | Cine prezintă? | un autor care cunoaște geografia | un povestitor anonim, din popor |
+    | Ce prezintă? | **date reale** | fapte și întâmplări **imaginate** |
+    | Cum prezintă? | limbaj **clar și exact** | limbaj **artistic**, ca într-o poveste |
+    | De ce prezintă? | ca să **informeze** | ca să **explice în mod imaginar** și să ne încânte |
+    | Ce fel de text e? | **nonliterar** (informativ) | **literar** |
+
+    :::rezolvat Exemplu rezolvat: ideea principală a fragmentului cu cearta peștilor
+    Ne ajutăm de întrebări ca să găsim ideile secundare, apoi ideea principală.
+    - **Cine s-a certat?** Somnorosul și Arătătorul.
+    - **Ce au făcut ceilalți doi?** Au obosit și s-au zvârcolit.
+    - **Ce s-a întâmplat cu Pământul?** S-a clătinat și s-a cutremurat; au apărut văile, munții, dealurile și izvoarele.
+    - **Ideea principală**: *Munții și dealurile s-au format când peștii care țineau Pământul s-au certat.*
+    :::
+
+    :::randul Rândul tău: numele peștelui
+    Cum se numea peștele dinspre răsărit, care începea tot ce urmau să facă ceilalți?
+    raspuns: Începătorul / incepator / începător
+    indiciu: Numele lui vine de la verbul „a începe”.
+    rezolvare: Se numea **Începătorul**.
+    :::
+
+    :::ro Legende despre locuri din România
+    Multe locuri din țara noastră au legende: Babele și Sfinxul din Bucegi, râurile Mureș și Olt, Lacul Sfânta Ana. Le găsești în culegeri de *Legende populare românești*, la biblioteca școlii.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Legenda** este un text **narativ** despre apariția unor ființe, lucruri, locuri sau despre faptele unor eroi."
+- "În legendă, elementele **reale** se îmbină cu cele **imaginare**."
+- "Legendele populare sunt spuse de un povestitor **anonim**, din popor."
+- "Legenda este un text **literar**; textul informativ este **nonliterar**."
+- "În *Legenda munților*, munții apar când Pământul, ținut de **patru pești**, se **cutremură**."
+greseli:
+- ["Legenda prezintă doar date reale, exacte.", "Legenda îmbină **realul cu imaginarul**; datele exacte sunt în textul informativ."]
+- ["Legendele populare au un autor cunoscut.", "Sunt **anonime**: au fost spuse din om în om."]
+- ["Legenda munților e un text nonliterar.", "Este un text **literar**."]
+glosar:
+- [legendă, "text narativ despre apariția unor ființe, lucruri, locuri, cu elemente reale și imaginare"]
+- [anonim, "al cărui autor nu se cunoaște"]
+- [imaginar, "inventat, care nu există în realitate"]
+- [miazăzi, "sud"]
+- [miazănoapte, "nord"]
+- [buimac, "amețit, încă nedezmeticit din somn"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, lecția „Legenda”, cu textul „Legenda munților”, din volumul *Legende populare românești*. Repovestire scrisă de noi."
+linkuri_subsol:
+- [proiectul-documentare.html, "Lecția anterioară: Proiectul de documentare"]
+- [cartea-postala.html, "Lecția următoare: Cartea poștală"]
+intrebari:
+- {id: "iv6c-m1", at: povestea, sec: povestea, t: mcq, q: "Pe ce stătea Pământul, după legendă?", o: ["pe un elefant uriaș", "pe spinarea a patru pești", "pe un nor alb, pufos", "pe stâlpi înalți de piatră"], a: 1, e: "Patru pești uriași îl țineau pe spinare."}
+- {id: "iv6c-m2", at: povestea, sec: povestea, t: tf, q: "În legendă, Somnorosul conducea noaptea luna și stelele.", a: true, e: "Ziua dormea, noaptea conducea luna și stelele."}
+- {id: "iv6c-m3", at: legenda, sec: legenda, t: mcq, q: "Ce element din legendă este imaginar?", o: ["munții", "izvoarele", "cutremurele care zguduie Pământul", "peștii care țin Pământul"], a: 3, e: "Munții, izvoarele și cutremurele sunt reale."}
+- {id: "iv6c-m4", at: legenda, sec: legenda, t: tf, q: "Legendele populare sunt anonime.", a: true, e: "Nu li se cunoaște autorul."}
+- {id: "iv6c-m5", at: compar, sec: compar, t: mcq, q: "Cum este limbajul unei legende?", o: ["artistic", "clar și exact, cu cifre", "ca într-un dicționar", "ca într-un orar"], a: 0, e: "Ca într-o poveste."}
+- {id: "iv6c-1", at: final, sec: legenda, t: fill, q: "Legenda este un text ___ în care elementele reale se îmbină cu cele ___.", a: ["narativ", "imaginare"], o: ["narativ", "imaginare", "informativ", "exacte"], e: "Povestește și amestecă realul cu imaginarul."}
+- {id: "iv6c-2", at: final, sec: compar, t: mcq, q: "De ce se scrie un text informativ, spre deosebire de o legendă?", o: ["ca să ne sperie", "ca să rimeze", "ca să ne informeze", "ca să explice imaginar"], a: 2, e: "Informativ = informează, cu date reale."}
+- {id: "iv6c-3", at: final, sec: compar, t: match, q: "Potrivește textul cu felul lui.", pairs: [["Legenda munților", "text literar"], ["Parcul Natural Bucegi", "text nonliterar"]], e: "Legenda e literară; textul informativ e nonliterar."}
+- {id: "iv6c-4", at: final, sec: povestea, t: mcq, q: "Ce s-a întâmplat când peștii s-au certat?", o: ["a început să ningă", "Pământul s-a cutremurat și s-au format munții", "a apărut soarele", "peștii au plecat"], a: 1, e: "Unele locuri s-au lăsat, altele s-au ridicat."}
+- {id: "iv6c-5", at: final, sec: legenda, t: tf, q: "Legenda explică apariția unor ființe, lucruri sau locuri.", a: true, e: "Ex.: cum au apărut munții."}
+- {id: "iv6c-6", at: final, sec: povestea, t: match, q: "Potrivește peștele cu direcția.", pairs: [["Începătorul", "răsărit"], ["Ascultătorul", "apus"], ["Arătătorul", "miazăzi"], ["Somnorosul", "miazănoapte"]], e: "Fiecare stătea spre altă parte."}
+- {id: "iv6c-7", at: final, sec: compar, t: tf, q: "Cine prezintă o legendă populară? Un savant cunoscut.", a: false, e: "Un **povestitor anonim, din popor**."}

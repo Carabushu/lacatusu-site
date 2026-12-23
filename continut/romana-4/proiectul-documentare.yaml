@@ -1,0 +1,127 @@
+slug: proiectul-documentare
+titlu: "Proiectul de documentare"
+eticheta: "Limba română · Unitatea 6 · Lecția 2 din 5"
+intrebare: "Mergi cu clasa în tabără la munte. Cum afli dinainte tot ce trebuie despre locul acela?"
+intro: "Afli cum se face un **proiect de documentare**, pas cu pas: ce întrebări îți pui la început, de unde iei informațiile, ce faci la fața locului și cum îți dai seama, la final, dacă ai reușit."
+durata: cam 20 de minute
+descriere: "Proiectul de documentare pentru clasa a IV-a: Ce vom face? De ce? Cum? Cum vom ști dacă am reușit? Etapele proiectului, sursele de informare (manual, ghid turistic, internet), jurnalul și grila de evaluare."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O mapă de proiect cu o hartă, un binoclu și o lupă">
+  <rect x="60" y="80" width="280" height="250" rx="12" fill="#f4ecd8"/><rect x="60" y="80" width="280" height="40" rx="12" fill="#e0a030"/>
+  <path d="M90 280 Q140 200 190 240 T300 170" stroke="#c0392b" stroke-width="7" fill="none" stroke-dasharray="14 10"/><circle cx="300" cy="170" r="12" fill="#c0392b"/>
+  <path d="M100 180 l30 -40 l30 40z M150 180 l30 -50 l30 50z" fill="#6b8f4e"/>
+  <g transform="translate(230 260)"><circle r="30" fill="none" stroke="#2c3e50" stroke-width="10"/><path d="M22 22 L52 52" stroke="#2c3e50" stroke-width="14" stroke-linecap="round"/></g>
+  <g transform="translate(110 340)"><rect x="-40" y="-18" width="34" height="40" rx="10" fill="#2c3e50"/><rect x="6" y="-18" width="34" height="40" rx="10" fill="#2c3e50"/><rect x="-8" y="-8" width="16" height="12" fill="#2c3e50"/></g></svg>
+ghiceste:
+  intrebare: "Clasa ta pregătește un proiect despre locul unde merge în tabără. Care e primul lucru de făcut?"
+  variante: "a) stabiliți ce vreți să aflați și de unde · b) faceți direct fotografiile pentru prezentare · c) scrieți jurnalul de vacanță"
+  raspuns: |
+    **a)** Orice proiect începe cu un **plan**: ce vom face, de ce, cum, cine ce face și din ce **surse** ne informăm. Fotografiile și jurnalul vin abia **la fața locului**.
+laborator_start: nu
+sectiuni:
+- id: intrebari
+  titlu: "Patru întrebări la început"
+  toc: Întrebările
+  md: |
+    Maria și Luca pregătesc, cu colegii, proiectul **Vacanță la munte**. Înainte de orice, își pun patru întrebări:
+
+    :::cards
+    **Ce vom face?** Proiectul *Vacanță la munte*.
+    **De ce vom face?** Ca să ne documentăm despre un loc unde să ne petrecem vacanța.
+    **Cum vom face?** Pe etape: un plan, informații din surse, informații la fața locului, organizarea informațiilor.
+    **Cum vom ști dacă am reușit?** Prezentăm proiectul, iar celelalte grupuri îl evaluează după o **grilă**.
+    :::
+
+    A te **documenta** înseamnă a căuta informații adevărate despre ceva, din mai multe surse.
+
+    [[mini]]
+- id: etape
+  titlu: "Etapele proiectului"
+  toc: Etapele
+  md: |
+    :::chain
+    - **1. Strategia de lucru**: alegem locul, stabilim de unde ne informăm (hartă, imagini, date despre tabără și activități) și împărțim rolurile în grupuri.
+    - **2. Informații din surse**: fiecare caută ce i s-a cerut, notează informațiile principale, alege imagini și le pune în **mapa proiectului**; stabilim echipamentul (binoclu, lupă, bocanci).
+    - **3. Informații la fața locului**: drumeții, vizite, ateliere; notăm, facem fotografii, schițe, desene și scriem în **jurnalul de vacanță**.
+    - **4. Organizăm informațiile** pentru prezentare: destinația, sursele, desene, planuri, hărți, fotografii și jurnalul.
+    :::
+
+    :::ordine Pune în ordine etapele proiectului
+    - Alegem locul și împărțim rolurile în grupuri. | Strategia de lucru.
+    - Căutăm informații în ghid, pe hartă și pe internet. | Informații din surse, înainte de plecare.
+    - Facem fotografii și scriem în jurnalul de vacanță. | La fața locului.
+    - Așezăm informațiile, desenele și fotografiile în mapă. | Organizăm pentru prezentare.
+    - Prezentăm proiectul, iar colegii îl evaluează. | Așa aflăm dacă am reușit.
+    :::
+
+    [[lab etapa]]
+
+    [[mini]]
+- id: surse
+  titlu: "Surse de informare și grila de evaluare"
+  toc: Sursele
+  md: |
+    **Sursele de informare** sunt locurile din care afli informații: **manualul de geografie**, un **ghid turistic**, **internetul**, o hartă, o enciclopedie. Pe internet, alege site-uri de încredere și verifică informația în mai multe locuri.
+
+    :::sortare Sursă de informare sau echipament?
+    cutii: sursă de informare | echipament pentru drum
+    - ghidul turistic | 1 | Din el afli trasee, cabane, obiective.
+    - manualul de geografie | 1 | Îți dă informații despre munți și ape.
+    - o hartă a zonei | 1 | Arată traseul și locurile.
+    - o enciclopedie | 1 | Are informații verificate.
+    - binoclul | 2 | Îl folosești la fața locului, ca să vezi departe.
+    - lupa | 2 | Ca să observi de aproape frunze, pietre.
+    - bocancii | 2 | Pentru urcuș.
+    :::
+
+    La final, proiectul se evaluează cu o **grilă de evaluare**: un tabel cu întrebări (*Sunt prezentate sursele? Informațiile sunt importante? Prezentarea e atractivă?*) și trei răspunsuri posibile: **în totalitate**, **parțial**, **deloc**. Grila se **gândește de la început** (ca să știi ce ți se cere) și se **completează la sfârșit**.
+
+    :::rezolvat Exemplu rezolvat: o grilă pentru proiectul vostru
+    Vrem să evaluăm proiectul *La pas prin localitatea natală*.
+    - Alegem 3–4 întrebări: *Sunt prezentate sursele? Sunt informații importante despre loc? Fotografiile sunt potrivite? Prezentarea e atractivă?*
+    - Lângă fiecare punem trei coloane: **în totalitate**, **parțial**, **deloc**.
+    - La prezentare, fiecare grup bifează grila pentru proiectele celorlalte grupuri.
+    :::
+
+    :::randul Rândul tău: cum se numește tabelul?
+    Tabelul cu care colegii evaluează proiectul, cu coloanele „în totalitate”, „parțial”, „deloc”, se numește ___ de evaluare.
+    raspuns: grilă / grila
+    indiciu: Începe cu „g”. Îl folosești și la autoevaluare.
+    rezolvare: Este **grila de evaluare**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Un proiect începe cu patru întrebări: **Ce** vom face? **De ce**? **Cum**? Cum vom ști dacă am **reușit**?"
+- "A te **documenta** înseamnă a căuta informații adevărate, din mai multe **surse**."
+- "**Surse de informare**: manualul de geografie, **ghidul turistic**, **internetul**, harta."
+- "Etape: **strategia** de lucru, informații din **surse**, informații la **fața locului**, **organizarea** pentru prezentare."
+- "La final, proiectul se evaluează cu o **grilă de evaluare** (în totalitate, parțial, deloc)."
+greseli:
+- ["Facem fotografiile înainte să alegem locul.", "Întâi stabilim **strategia** (locul, sursele, rolurile), apoi ne documentăm."]
+- ["Binoclul e o sursă de informare.", "Binoclul e **echipament**; sursele sunt ghidul, harta, manualul, internetul."]
+- ["Grila de evaluare se inventează abia la sfârșit.", "Se **gândește de la început** și se **completează la sfârșit**."]
+glosar:
+- [proiect, "lucrare făcută pe etape, de unul sau mai mulți elevi, cu un rezultat la final"]
+- [a se documenta, "a căuta informații despre ceva, din mai multe surse"]
+- [sursă de informare, "loc din care afli informații: carte, hartă, ghid, internet"]
+- [grilă de evaluare, "tabel cu întrebări după care apreciezi o lucrare"]
+- [jurnal, "caiet în care scrii zi de zi ce ai făcut și ce ai simțit"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, „Proiect de documentare” (proiectul Vacanță la munte). Rezumat și exemple scrise de noi."
+linkuri_subsol:
+- [bucegi.html, "Lecția anterioară: Textul informativ. Parcul Natural Bucegi"]
+- [legenda-muntilor.html, "Lecția următoare: Legenda"]
+intrebari:
+- {id: "iv6b-m1", at: intrebari, sec: intrebari, t: mcq, q: "Ce înseamnă „a te documenta”?", o: ["a desena o hartă a orașului", "a căuta informații din mai multe surse", "a pleca într-o vacanță lungă", "a scrie o poezie despre munte"], a: 1, e: "Cauți informații adevărate."}
+- {id: "iv6b-m2", at: intrebari, sec: intrebari, t: tf, q: "„Cum vom ști dacă am reușit?” este una dintre întrebările de la începutul proiectului.", a: true, e: "Ce? De ce? Cum? Cum vom ști dacă am reușit?"}
+- {id: "iv6b-m3", at: etape, sec: etape, t: mcq, q: "Când scrii în jurnalul de vacanță?", o: ["la fața locului", "înainte să alegi locul", "când împarți rolurile", "niciodată"], a: 0, e: "Etapa 3: informații la fața locului."}
+- {id: "iv6b-m4", at: surse, sec: surse, t: mcq, q: "Care este o sursă de informare?", o: ["bocancii de munte", "lupa cea mare", "binoclul cu lentile", "ghidul turistic"], a: 3, e: "Din ghid afli informații; celelalte sunt echipament."}
+- {id: "iv6b-m5", at: surse, sec: surse, t: tf, q: "Grila de evaluare se completează la sfârșitul proiectului.", a: true, e: "Dar se gândește de la început."}
+- {id: "iv6b-1", at: final, sec: etape, t: mcq, q: "Care este prima etapă a unui proiect de documentare?", o: ["prezentarea proiectului în fața clasei", "fotografiile făcute la fața locului", "stabilirea strategiei de lucru", "scrierea jurnalului de vacanță"], a: 2, e: "Alegi locul, sursele și rolurile."}
+- {id: "iv6b-2", at: final, sec: surse, t: match, q: "Potrivește.", pairs: [["ghidul turistic", "sursă de informare"], ["bocancii", "echipament"], ["grila", "evaluare"]], e: "Fiecare are rolul lui în proiect."}
+- {id: "iv6b-3", at: final, sec: surse, t: fill, q: "La grila de evaluare bifezi: în totalitate, ___ sau ___.", a: ["parțial", "deloc"], o: ["parțial", "deloc", "mereu", "rapid"], e: "Trei variante: în totalitate, parțial, deloc."}
+- {id: "iv6b-4", at: final, sec: surse, t: tf, q: "Pe internet, e bine să verifici informația în mai multe locuri.", a: true, e: "Nu tot ce e pe internet e adevărat."}
+- {id: "iv6b-5", at: final, sec: etape, t: mcq, q: "Ce pui în mapa proiectului?", o: ["doar bocancii", "informații, imagini, desene", "doar numele colegilor", "nimic, totul e în minte"], a: 1, e: "Informațiile importante, imagini, desene, hărți."}
+- {id: "iv6b-6", at: final, sec: intrebari, t: mcq, q: "Cum afli, la final, dacă proiectul a reușit?", o: ["îl prezinți și e evaluat după o grilă", "îl ascunzi în bancă", "îl arunci", "nu afli niciodată"], a: 0, e: "Celelalte grupuri îl evaluează după grilă."}
+- {id: "iv6b-7", at: final, sec: etape, t: tf, q: "Rolurile din grup se împart abia după prezentare.", a: false, e: "Se împart la început, în etapa strategiei de lucru."}

@@ -1,0 +1,131 @@
+slug: bucegi
+titlu: "Textul informativ. Parcul Natural Bucegi"
+eticheta: "Limba română · Unitatea 6 · Lecția 1 din 5"
+intrebare: "Cum citești un text plin de informații ca să ții minte ce e important?"
+intro: "Descoperi Parcul Natural Bucegi: stânci cu forme ciudate, o cascadă care „urlă”, flori și animale ocrotite de lege. Pe drum afli ce este un **text informativ** și cum îl citești ca un detectiv."
+durata: cam 25 de minute
+descriere: "Textul informativ pentru clasa a IV-a, pe exemplul Parcului Natural Bucegi: Babele și Sfinxul, Cascada Urlătoarea, floarea-de-colț, capra neagră; informații principale și secundare, tabelul Știu / Vreau să știu / Am învățat."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Stânci în formă de ciupercă pe vârful unui munte, sub cerul albastru">
+  <path d="M0 330 L90 200 L150 260 L230 150 L320 250 L400 190 V400 H0Z" fill="#6b8f4e"/><path d="M0 360 L120 290 L260 330 L400 280 V400 H0Z" fill="#4f7a3a"/>
+  <g fill="#b9a68a" stroke="#7d6a50" stroke-width="3"><ellipse cx="150" cy="170" rx="60" ry="22"/><path d="M128 178 Q120 230 135 262 H168 Q180 230 172 178Z"/><ellipse cx="265" cy="150" rx="44" ry="18"/><path d="M250 158 Q244 200 255 232 H278 Q286 200 280 158Z"/></g>
+  <circle cx="340" cy="70" r="30" fill="#ffd166"/><path d="M40 60 q20 -14 40 0 q20 -14 40 0" stroke="#fff" stroke-width="5" fill="none"/>
+  <g transform="translate(70 300)"><circle r="7" fill="#fff"/><circle cx="-9" cy="-4" r="7" fill="#fff"/><circle cx="9" cy="-4" r="7" fill="#fff"/><circle cx="-6" cy="8" r="7" fill="#fff"/><circle cx="6" cy="8" r="7" fill="#fff"/><circle r="4" fill="#e0c040"/></g></svg>
+ghiceste:
+  intrebare: "În Munții Bucegi sunt două stânci uriașe, cu forme ciudate, numite Babele și Sfinxul. Cum crezi că s-au format?"
+  variante: "a) le-au sculptat oamenii de demult · b) le-au modelat, în timp, apa și vântul · c) au căzut din cer"
+  raspuns: |
+    **b)** Cercetătorii cred că **apa și vântul**, ajutate de îngheț și dezgheț, au ros stânca mii de ani. Rocile mai moi s-au tocit mai repede, cele tari au rămas: așa au apărut formele ciudate. Fenomenul se numește **eroziune**.
+laborator_start: nu
+sectiuni:
+- id: parcul
+  titlu: "Parcul Natural Bucegi"
+  toc: Bucegi
+  md: |
+    Înainte să citești, fă-ți în minte (sau pe caiet) un tabel cu trei coloane: **Știu** (ce știi deja despre Bucegi), **Vreau să știu** (ce întrebări ai), **Am învățat** (completezi la sfârșit).
+
+    :::cards
+    **Prezentare generală** Munții Bucegi se află în **Carpații Meridionali**, deasupra **Văii Prahovei**, unde sunt orașele Sinaia, Bușteni, Azuga, Predeal. Ca natura de aici să fie ocrotită, zona a fost declarată arie protejată: **Parcul Natural Bucegi**.
+    **Monumente ale naturii** Stâncile **Babele** și **Sfinxul**, la peste 2 200 de metri, s-au format prin **eroziune**. Tot aici e **Cascada Urlătoarea**, unde apa cade de la aproximativ 15 metri, cu un zgomot puternic.
+    **Flora** Păduri de **conifere** (brazi, molizi), tufișuri de **jnepeni**, pajiști cu flori. Pe stâncile înalte crește **floarea-de-colț**, numită și **albumeală**, cu frunze pufoase, ca de pâslă. E ocrotită de lege.
+    **Fauna** Trăiesc aici **capra neagră**, **cocoșul-de-munte**, **râsul**, **pisica sălbatică**, **ursul brun**. În pâraie înoată **păstrăvi**.
+    :::
+
+    :::box O problemă reală
+    Turiștii care lasă mâncare și gunoaie îi obișnuiesc pe urși să coboare în orașe, după resturi. Pentru urși (și pentru oameni) asta e periculos. De aceea, în Bucegi, **nu hrănim animalele sălbatice**.
+    :::
+
+    [[mini]]
+- id: informativ
+  titlu: "Ce este un text informativ?"
+  toc: Informativ
+  md: |
+    Textul despre Bucegi nu spune o poveste inventată. El îți dă **informații** adevărate. Este un **text informativ**.
+
+    :::cards
+    **Ce prezintă** informații despre **fapte**, **fenomene**, **obiecte**, **locuri**, **personalități**.
+    **Cum** limbajul este **clar și precis** (cifre, nume, date).
+    **De ce** ca să te **informeze**, nu ca să te emoționeze.
+    **Unde îl găsești** în **enciclopedii**, **reviste**, **ziare**, **manuale școlare**.
+    :::
+
+    [[lab care-e]]
+
+    Un text informativ e împărțit în **fragmente** (secvențe informative), adesea cu **titluri**: *Prezentare generală, Flora, Fauna*. Fiecare fragment are o **informație principală** (cea mai importantă) și **informații secundare** (detalii). Textul poate fi însoțit de **scheme**, **tabele**, **desene**, **hărți**, care te ajută să înveți mai ușor.
+
+    :::sortare În ce fragment găsești informația?
+    cutii: Prezentare generală | Flora | Fauna
+    - Parcul e în Carpații Meridionali, deasupra Văii Prahovei. | 1 | Spune unde se află parcul.
+    - Babele și Sfinxul s-au format prin eroziune. | 1 | Monumentele naturii, în prezentarea generală.
+    - floarea-de-colț crește pe stânci înalte | 2 | Floarea e o plantă: flora.
+    - tufișuri de jnepeni | 2 | Plante.
+    - păduri de conifere | 2 | Plante.
+    - capra neagră | 3 | Un animal: fauna.
+    - cocoșul-de-munte | 3 | O pasăre: fauna.
+    - ursul brun | 3 | Un animal: fauna.
+    :::
+
+    [[mini]]
+- id: aplic
+  titlu: "Aplic: informația principală și detaliile"
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: informația principală și cele secundare
+    Fragmentul: *Prezentare generală*.
+    - **Informația principală**: În Parcul Natural Bucegi se află monumente ale naturii, precum Babele, Sfinxul și Cascada Urlătoarea.
+    - Secundară 1: **Unde** se află parcul? În Carpații Meridionali, deasupra Văii Prahovei.
+    - Secundară 2: **Cum** s-au format Babele și Sfinxul? Prin eroziune (apa, vântul, înghețul).
+    - Secundară 3: **Unde** e Cascada Urlătoarea? Lângă traseul de la Bușteni spre Platoul Bucegi.
+    :::
+
+    :::randul Rândul tău: alt nume al florii
+    Floarea-de-colț se mai numește și ___. Scrie numele.
+    raspuns: albumeală / albumeala
+    indiciu: Cauți în fragmentul despre floră. Numele vine de la culoarea ei albă, pufoasă.
+    rezolvare: Floarea-de-colț se mai numește **albumeală**.
+    :::
+
+    :::ro Ziua Florii-de-colț
+    Floarea-de-colț a fost declarată **monument al naturii** în România în **1931**. Pe **5 martie** se sărbătorește Ziua Florii-de-colț. Dacă o vezi la munte, o admiri și o fotografiezi, dar nu o rupi!
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Textul informativ** prezintă informații despre fapte, fenomene, obiecte, **locuri**, personalități."
+- "Limbajul lui este **clar** și **precis**; scopul lui este să **informeze**."
+- "Îl găsești în **enciclopedii**, reviste, ziare, **manuale**."
+- "E format din **fragmente** (secvențe informative); fiecare are o informație **principală** și informații **secundare**."
+- "Poate fi însoțit de **scheme**, **tabele**, desene, **hărți**."
+- "În **Parcul Natural Bucegi** sunt Babele, Sfinxul, Cascada Urlătoarea, **floarea-de-colț** (albumeala), capra neagră."
+greseli:
+- ["Textul informativ e scris ca să ne emoționeze.", "E scris ca să ne **informeze**, cu un limbaj clar și precis."]
+- ["Babele au fost sculptate de oameni.", "S-au format prin **eroziune** (apa, vântul, înghețul)."]
+- ["Capra neagră face parte din flora Bucegilor.", "Animalele sunt **fauna**; plantele sunt **flora**."]
+glosar:
+- [text informativ, "text care prezintă informații reale, într-un limbaj clar și precis"]
+- [eroziune, "roaderea pământului și a stâncilor de către apă și vânt"]
+- [floră, "plantele dintr-un loc"]
+- [faună, "animalele dintr-un loc"]
+- [monument al naturii, "loc, plantă sau animal ocrotit de lege pentru că e rar sau deosebit"]
+- [pâslos, "des și moale, ca pâsla"]
+- [țanc, "vârf ascuțit și înalt de stâncă"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, lecția „Textul informativ”, cu textul „Parcul Natural Bucegi”. Textul nostru e un rezumat rescris."
+- "[Babele](https://en.wikipedia.org/wiki/Babele) (Wikipedia): formațiunile s-au format prin eroziune, din roci de tărie diferită."
+- "[Ziua Florii de Colț](https://www.g4media.ro/5-martie-ziua-florii-de-colt-declarata-monument-al-naturii-inca-din-1931.html) (G4Media): monument al naturii din 1931, ziua ei e pe 5 martie."
+linkuri_subsol:
+- [primim-si-daruim.html, "Unitatea anterioară: Primim și dăruim"]
+- [proiectul-documentare.html, "Lecția următoare: Proiectul de documentare"]
+intrebari:
+- {id: "iv6a-m1", at: parcul, sec: parcul, t: mcq, q: "Unde se află Munții Bucegi?", o: ["în Delta Dunării, lângă Tulcea", "în Carpații Meridionali", "lângă Marea Neagră, la Constanța", "în Câmpia Română"], a: 1, e: "Deasupra Văii Prahovei, în Carpații Meridionali."}
+- {id: "iv6a-m2", at: parcul, sec: parcul, t: tf, q: "Floarea-de-colț este ocrotită de lege.", a: true, e: "E monument al naturii; nu se rupe."}
+- {id: "iv6a-m3", at: informativ, sec: informativ, t: mcq, q: "Unde găsești de obicei texte informative?", o: ["în basme cu zâne", "în poezii despre iarnă", "în enciclopedii", "în ghicitori"], a: 2, e: "Enciclopedii, reviste, ziare, manuale."}
+- {id: "iv6a-m4", at: informativ, sec: informativ, t: tf, q: "Un fragment informativ are o informație principală și informații secundare.", a: true, e: "Principală = cea mai importantă; secundare = detalii."}
+- {id: "iv6a-m5", at: aplic, sec: aplic, t: mcq, q: "Cum s-au format stâncile Babele și Sfinxul?", o: ["prin eroziune", "le-au sculptat oamenii", "dintr-un cutremur", "dintr-un vulcan"], a: 0, e: "Apa și vântul, cu înghețul și dezghețul."}
+- {id: "iv6a-1", at: final, sec: informativ, t: mcq, q: "De ce se scrie un text informativ?", o: ["ca să ne sperie", "ca să ne informeze", "ca să rimeze", "ca să ne facă să râdem"], a: 1, e: "Scopul lui e să informeze."}
+- {id: "iv6a-2", at: final, sec: informativ, t: tf, q: "Limbajul textului informativ este clar și precis.", a: true, e: "Folosește cifre, nume, date exacte."}
+- {id: "iv6a-3", at: final, sec: parcul, t: match, q: "Potrivește.", pairs: [["capra neagră", "fauna"], ["jnepenii", "flora"], ["Cascada Urlătoarea", "monument al naturii"]], e: "Animale = faună; plante = floră."}
+- {id: "iv6a-4", at: final, sec: aplic, t: fill, q: "Floarea-de-colț se mai numește ___ și are frunze ___.", a: ["albumeală", "pâsloase"], o: ["albumeală", "pâsloase", "ghiocel", "lucioase"], e: "Frunze pufoase, ca pâsla."}
+- {id: "iv6a-5", at: final, sec: informativ, t: mcq, q: "Ce poate însoți un text informativ, ca să înveți mai ușor?", o: ["rime și strofe", "dialoguri inventate", "formule magice", "scheme, tabele, hărți"], a: 3, e: "Scheme, tabele, desene, hărți."}
+- {id: "iv6a-6", at: final, sec: parcul, t: tf, q: "E bine să hrănim urșii din Bucegi cu resturi de mâncare.", a: false, e: "Așa îi obișnuim să coboare în orașe; nu hrănim animalele sălbatice."}
+- {id: "iv6a-7", at: final, sec: informativ, t: mcq, q: "Care propoziție este dintr-un text informativ?", o: ["„A fost odată un munte fermecat…”", "„Cascada Urlătoarea se află lângă Bușteni.”", "„Munte, munte, frate drag…”", "„Hai să zburăm cu un zmeu!”"], a: 1, e: "Dă o informație reală, precisă."}

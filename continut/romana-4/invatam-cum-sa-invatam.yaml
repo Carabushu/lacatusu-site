@@ -1,0 +1,123 @@
+slug: invatam-cum-sa-invatam
+titlu: "Recapitulare: Învățăm cum să învățăm"
+eticheta: "Limba română · Unitatea 6 · Recapitulare"
+intrebare: "Ești gata de test? Verifică tot ce ai învățat în unitatea „Învățăm cum să învățăm”."
+intro: "Repeți pe scurt toată unitatea: textul informativ, proiectul de documentare, legenda, cartea poștală și cuvintele vremii. Citești o legendă despre două râuri și un text informativ despre aceleași râuri, apoi încerci testele cu notă."
+durata: cam 25 de minute
+descriere: "Recapitulare Unitatea 6 „Învățăm cum să învățăm”, limba română clasa a IV-a: Legenda Mureșului și a Oltului, textul informativ despre Mureș și Olt, legendă vs text informativ, cartea poștală, cu teste."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Două râuri care pornesc din același munte și curg în direcții opuse">
+  <rect width="400" height="400" fill="#a8d08d"/><path d="M140 150 L200 60 L260 150Z" fill="#8a6d4b"/><path d="M200 60 L185 85 H215Z" fill="#fff"/>
+  <path d="M195 150 C160 200 120 210 90 260 S40 340 20 390" stroke="#2f7fc0" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <path d="M205 150 C250 190 300 230 320 280 S360 350 390 390" stroke="#5ba3d9" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <circle cx="70" cy="80" r="26" fill="#ffd166"/></svg>
+ghiceste:
+  intrebare: "Un text spune: „Doi frați au plecat să-și caute tatăl, s-au despărțit și s-au transformat în două râuri.” Ce fel de text este?"
+  variante: "a) o legendă · b) un text informativ · c) o carte poștală"
+  raspuns: |
+    **a) O legendă.** Explică **apariția** a două râuri (ceva real) printr-o întâmplare **imaginară** (frații care devin râuri). Un text informativ ar da date exacte: lungimea, izvorul, vărsarea.
+laborator_start: nu
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce ai învățat, pe scurt"
+  toc: Noțiunile
+  md: |
+    | Noțiunea | Ce trebuie să știi |
+    |---|---|
+    | **textul informativ** | informații reale (fapte, locuri, fenomene), limbaj clar și precis, scop: să informeze; fragmente cu informație principală și secundare |
+    | **proiectul de documentare** | Ce? De ce? Cum? Cum vom ști dacă am reușit?; etape; surse de informare; grila de evaluare |
+    | **legenda** | text narativ despre apariția unor ființe, lucruri, locuri; real + imaginar; autor anonim |
+    | **cartea poștală** | text scurt: formulă de adresare, de încheiere, semnătură; destinatar, adresă, cod, timbru |
+    | **buletinul meteo** | cer senin / noros / acoperit, precipitații, temperatura maximă și minimă, vânt |
+
+    :::sortare Literar sau nonliterar?
+    cutii: text literar | text nonliterar
+    - Legenda munților | 1 | Legendă: îmbină realul cu imaginarul.
+    - Legenda Mureșului și a Oltului | 1 | Tot o legendă.
+    - o poveste cu Moș Crăciun | 1 | Întâmplări imaginate.
+    - Parcul Natural Bucegi | 2 | Text informativ, date reale.
+    - un articol despre râul Mureș | 2 | Informații exacte.
+    - buletinul meteo | 2 | Informații despre vreme.
+    - o carte poștală din vacanță | 2 | Mesaj adevărat, către o persoană reală.
+    :::
+
+    [[mini]]
+- id: legenda
+  titlu: "Legenda Mureșului și a Oltului, pe scurt"
+  toc: Legenda
+  md: |
+    O legendă populară povestește că într-o cetate cu **două turnuri** trăia o împărăteasă. Împăratul plecase la război și nu se mai întorsese. Cei doi fii ai lor crescuseră: unul în turnul dinspre **miazănoapte**, celălalt în turnul dinspre **miazăzi**. Semănau la chip, dar erau diferiți la fire.
+
+    Când s-au făcut mari, au plecat să-și caute tatăl. Mama i-a sfătuit să meargă mereu împreună. Dar pe drum nu s-au mai înțeles și, de pe un vârf de munte, li s-a despărțit cărarea. **Mureșul** a pornit spre miazănoapte, liniștit și „cu inima de pace”. **Oltul** a apucat-o spre miazăzi, iute și nebunatic, la vale.
+
+    Mama a alergat să-i oprească, dar n-a mai putut să-i ajungă. Și chiar atunci, amândoi băieții **s-au făcut râuri**. De aceea, spune legenda, Oltul curge vijelios printre munți, iar Mureșul curge liniștit, spre câmpie.
+
+    [[lab cine]]
+
+    [[mini]]
+- id: informativ
+  titlu: "Mureșul și Oltul, în text informativ"
+  toc: Râurile
+  md: |
+    Acum citește despre aceleași râuri, dar într-un **text informativ**:
+
+    :::cards
+    **Mureșul** izvorăște din **Munții Hășmașu Mare**, trece pe lângă **Arad** și se varsă în râul **Tisa**, în Ungaria. Pe teritoriul României are **761 km**.
+    **Oltul** are **615 km**. Izvorăște tot din Carpații Orientali și se varsă în **Dunăre**, lângă **Turnu Măgurele**.
+    :::
+
+    Vezi diferența? Legenda **explică imaginar** de ce cele două râuri curg altfel. Textul informativ îți dă **date exacte**: izvor, lungime, vărsare.
+
+    :::rezolvat Exemplu rezolvat: cartea poștală de la Turnu Măgurele
+    Le trimiți bunicilor o carte poștală din Turnu Măgurele, unde Oltul se varsă în Dunăre.
+    - Sus: **locul și data**: *Turnu Măgurele, 20 iulie*.
+    - **Formula de adresare**: *Dragi bunici,*
+    - **Textul**, scurt: *Azi am văzut locul unde Oltul se varsă în Dunăre. E minunat!*
+    - **Încheierea** și **semnătura**: *Vă pup, Andrei.* În dreapta: destinatarul, adresa, codul poștal.
+    :::
+
+    :::randul Rândul tău: un număr din text
+    Câți kilometri are râul Olt? Scrie doar numărul.
+    raspuns: 615 | km
+    indiciu: Caută în cartonașul despre Olt.
+    rezolvare: Oltul are **615 km**.
+    :::
+
+    **Gata?** Încearcă [testele cu notă ale Unității 6](teste-u6.html): 10 teste a câte 10 întrebări, ca la școală.
+
+    [[mini]]
+pe_scurt:
+- "**Textul informativ** dă informații **reale**, într-un limbaj clar și precis, ca să **informeze**."
+- "**Legenda** explică apariția unor ființe, lucruri, **locuri**, îmbinând **realul** cu **imaginarul**."
+- "Un proiect: **Ce?** **De ce?** **Cum?** Cum vom ști dacă am **reușit**?"
+- "Cartea poștală: **formulă de adresare**, **formulă de încheiere**, **semnătură**; destinatarul în dreapta."
+- "Buletinul meteo: cer **senin** / acoperit, **precipitații**, temperatura maximă și minimă."
+greseli:
+- ["Legenda Mureșului și a Oltului este un text informativ.", "Este o **legendă** (text literar)."]
+- ["Mureșul se varsă în Dunăre.", "Mureșul se varsă în **Tisa**; **Oltul** se varsă în Dunăre."]
+- ["Cartea poștală nu are nevoie de semnătură.", "Semnătura e **obligatorie**."]
+glosar:
+- [legendă, "text narativ despre apariția unor ființe, lucruri, locuri, cu elemente reale și imaginare"]
+- [text informativ, "text care prezintă informații reale, într-un limbaj clar și precis"]
+- [făptură, "înfățișare, statură"]
+- [destoinic, "vrednic, harnic"]
+- [a curma, "a întrerupe, a opri"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 6: Recapitulare (Legenda Mureșului și a Oltului, Mureșul și Oltul), Evaluare. Repovestirea legendei este a noastră."
+- "[Mureș (râu)](https://en.wikipedia.org/wiki/Mure%C8%99_(river)) (Wikipedia): izvorăște din Munții Hășmașu Mare, 761 km în România, se varsă în Tisa."
+- "[Olt (râu)](https://en.wikipedia.org/wiki/Olt_(river)) (Wikipedia): 615 km, se varsă în Dunăre lângă Turnu Măgurele."
+linkuri_subsol:
+- [buletinul-meteo.html, "Lecția anterioară: Ascultăm și comunicăm"]
+- [teste-u6.html, "Teste cu notă: Unitatea 6"]
+intrebari:
+- {id: "iv6z-m1", at: notiuni, sec: notiuni, t: mcq, q: "Care text este nonliterar?", o: ["Legenda munților", "o poveste cu zâne", "un articol despre râul Mureș", "o poezie despre iarnă"], a: 2, e: "Articolul dă informații reale."}
+- {id: "iv6z-m2", at: legenda, sec: legenda, t: mcq, q: "Încotro a pornit Mureșul, în legendă?", o: ["spre miazănoapte", "spre miazăzi", "spre răsărit", "spre mare"], a: 0, e: "Mureșul spre miazănoapte, Oltul spre miazăzi."}
+- {id: "iv6z-m3", at: legenda, sec: legenda, t: tf, q: "În legendă, Oltul era iute și nebunatic.", a: true, e: "A apucat-o nebunește la vale."}
+- {id: "iv6z-m4", at: informativ, sec: informativ, t: mcq, q: "În ce râu se varsă Mureșul?", o: ["în Dunăre", "în Olt", "în Prut", "în Tisa"], a: 3, e: "Mureșul se varsă în Tisa, în Ungaria."}
+- {id: "iv6z-1", at: final, sec: informativ, t: match, q: "Potrivește râul cu informația.", pairs: [["Oltul", "se varsă în Dunăre lângă Turnu Măgurele"], ["Mureșul", "izvorăște din Munții Hășmașu Mare"]], e: "Date din textul informativ."}
+- {id: "iv6z-2", at: final, sec: legenda, t: mcq, q: "Ce s-a întâmplat cu cei doi frați la sfârșitul legendei?", o: ["s-au întors acasă", "s-au făcut râuri", "l-au găsit pe tatăl lor", "au construit un turn"], a: 1, e: "Amândoi s-au făcut râuri."}
+- {id: "iv6z-3", at: final, sec: notiuni, t: fill, q: "Legenda îmbină elementele ___ cu cele ___.", a: ["reale", "imaginare"], o: ["reale", "imaginare", "exacte", "precise"], e: "Real + imaginar."}
+- {id: "iv6z-4", at: final, sec: notiuni, t: tf, q: "Textul informativ are scopul de a informa.", a: true, e: "Prezintă date reale."}
+- {id: "iv6z-5", at: final, sec: informativ, t: mcq, q: "Ce lungime are Oltul?", o: ["761 km", "22 km", "615 km", "484 km"], a: 2, e: "Oltul are 615 km."}
+- {id: "iv6z-6", at: final, sec: notiuni, t: mcq, q: "Ce NU face parte din textul unei cărți poștale?", o: ["formula de adresare", "semnătura", "formula de încheiere", "grila de evaluare"], a: 3, e: "Grila e pentru evaluarea unui proiect."}
+- {id: "iv6z-7", at: final, sec: legenda, t: tf, q: "Legenda Mureșului și a Oltului are un autor cunoscut.", a: false, e: "Este o legendă **populară**, anonimă."}

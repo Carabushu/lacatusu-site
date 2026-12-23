@@ -548,7 +548,7 @@ def unitati_index(subjects):
     return 'window.UNITATI = ' + json.dumps(out, ensure_ascii=False, separators=(',', ':')) + ';\n'
 
 CHEI = ('nume', 'clasa', 'clasa_text', 'clasa_css', 'culoare', 'profesor', 'descriere', 'unitati')
-ROMANE = {5: 'a V-a', 6: 'a VI-a', 7: 'a VII-a', 8: 'a VIII-a', 9: 'a IX-a', 10: 'a X-a', 11: 'a XI-a', 12: 'a XII-a'}
+ROMANE = {1: 'I', 2: 'a II-a', 3: 'a III-a', 4: 'a IV-a', 5: 'a V-a', 6: 'a VI-a', 7: 'a VII-a', 8: 'a VIII-a', 9: 'a IX-a', 10: 'a X-a', 11: 'a XI-a', 12: 'a XII-a'}
 def verifica_materie(dname, M):
     """Fișa unei materii noi trebuie să fie completă: altfel build-ul se oprește și spune ce lipsește."""
     f = f'continut/{dname}/materie.yaml'

@@ -1,0 +1,126 @@
+slug: primim-si-daruim
+titlu: "Recapitulare: Primim și dăruim"
+eticheta: "Limba română · Unitatea 5 · Recapitulare"
+intrebare: "Ești gata de test? Verifică tot ce ai învățat în unitatea „Primim și dăruim”."
+intro: "Repeți pe scurt toată unitatea: pronumele personal (persoana, numărul, genul, pronumele de politețe), solicitările, formulele unei discuții, invitația și plicul. La final, te poți încerca la testele cu notă."
+durata: cam 25 de minute
+descriere: "Recapitulare Unitatea 5 „Primim și dăruim”, limba română clasa a IV-a: pronumele personal, pronumele de politețe, formule de solicitare, de început, menținere și încheiere a dialogului, invitația, ortogramele nea/ne-a, va/v-a, cu teste."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un cadou mare deschis din care ies cuvinte și stele">
+  <rect x="100" y="200" width="200" height="150" rx="10" fill="#e05252"/><rect x="185" y="200" width="30" height="150" fill="#ffd166"/>
+  <path d="M90 170 L310 170 L300 205 L100 205Z" fill="#c0392b" transform="rotate(-12 200 190)"/>
+  <path d="M200 175 c-30 -40 -80 -20 -50 5z M200 175 c30 -40 80 -20 50 5z" fill="#ffd166" transform="rotate(-12 200 190)"/>
+  <g fill="#fff"><path d="M120 90 l6 14 15 2 -11 10 3 15 -13 -8 -13 8 3 -15 -11 -10 15 -2z"/><path d="M290 70 l5 11 12 2 -9 8 2 12 -10 -6 -10 6 2 -12 -9 -8 12 -2z"/><circle cx="210" cy="60" r="7"/><circle cx="330" cy="140" r="6"/><circle cx="70" cy="150" r="5"/></g>
+  <rect x="150" y="100" width="70" height="40" rx="8" fill="#fff"/><rect x="230" y="120" width="60" height="36" rx="8" fill="#fff"/></svg>
+ghiceste:
+  intrebare: "„Vă rog, am nevoie de ajutorul dumneavoastră!” În această propoziție, ce fel de pronume este „dumneavoastră”?"
+  variante: "a) pronume personal de persoana I · b) pronume personal de persoana a III-a · c) pronume personal de politețe"
+  raspuns: |
+    **c)** „Dumneavoastră” este un **pronume personal de politețe** (persoana a II-a): îl folosești când vorbești cu respect cuiva. Toată propoziția este o **solicitare** de sprijin.
+laborator_start: nu
+sectiuni:
+- id: notiuni
+  titlu: "Tot ce ai învățat, pe scurt"
+  toc: Noțiunile
+  md: |
+    | Noțiunea | Ce trebuie să știi | Exemplu |
+    |---|---|---|
+    | **pronumele personal** | ține locul unui substantiv și arată persoanele dintr-o discuție | *Mayrie a plâns. **Ea** voia o pisică.* |
+    | **numărul** | singular: eu, tu, el, ea · plural: noi, voi, ei, ele | *el → ei* |
+    | **persoana** | I: cine vorbește · a II-a: cu cine · a III-a: despre cine | *eu · tu · el* |
+    | **genul** (doar la pers. a III-a) | masculin: el, ei · feminin: ea, ele | *ea → ele* |
+    | **pronumele de politețe** | arată respect | *dumneavoastră, dumnealui, dânsa* |
+    | **solicitarea** | ții seama de relație, vârstă, scop | *Fiți amabil, îmi puteți spune…?* |
+    | **schimbul verbal** | formule de început, continuare, încheiere | *Ce mai faceți? · Chiar așa? · Pe curând!* |
+    | **invitația** | cine invită, evenimentul, data, locul | *destinatar pe față, expeditor pe spate* |
+    | **ortograme** | nea / ne-a, va / v-a | *nea = zăpadă; ne-a adus* |
+
+    :::sortare Recapitulare: persoana pronumelui
+    nota: Pronumele de politețe sunt și ele de persoana a II-a (dumneavoastră) sau a III-a (dumnealui, dânsa...).
+    cutii: persoana I | persoana a II-a | persoana a III-a
+    - eu | 1 | Cel care vorbește.
+    - noi | 1 | Cei care vorbesc.
+    - tu | 2 | Cel cu care se vorbește.
+    - voi | 2 | Cei cu care se vorbește.
+    - dumneavoastră | 2 | Cel cu care vorbești, cu respect.
+    - el | 3 | Cel despre care se vorbește.
+    - ele | 3 | Cele despre care se vorbește.
+    - dumnealui | 3 | Cel despre care vorbești cu respect.
+    - dânsa | 3 | Cea despre care vorbești cu respect.
+    :::
+
+    [[mini]]
+- id: text
+  titlu: "Un text de recapitulare: Dragonul nerăbdător"
+  toc: Textul
+  md: |
+    Citește povestea scrisă de noi și găsește pronumele personale.
+
+    [[lab dragonul]]
+
+    :::ordine Ce s-a întâmplat în poveste?
+    - Dragonul deschide toate ferestruicile din calendar. | Nu mai avea răbdare până la Crăciun.
+    - Dragonul ia, noaptea, toate televizoarele din sat. | Nu mai avea ce face până la Crăciun.
+    - Sătenii îi cer televizoarele înapoi. | Vin cu toții la peștera lui.
+    - Dragonul le cere sătenilor povești în fiecare seară. | Așa trece mai ușor timpul.
+    - Sătenii spun povești, iar bunica satului le spune pe cele mai frumoase. | Toți așteaptă Crăciunul împreună.
+    :::
+
+    [[mini]]
+- id: test
+  titlu: "Cum arată testul"
+  toc: Testul
+  md: |
+    La evaluarea din manual vei avea exerciții ca acestea: identifici formule de început, de menținere și de încheiere a unei discuții; scrii formule de solicitare pentru o colegă, un vecin, un unchi; scrii o invitație și datele de pe plic; completezi un tabel cu pronume.
+
+    :::rezolvat Exemplu rezolvat: tabelul pronumelor
+    Text: *„Noi vom cânta colinde. Ei vin din clasa vecină. Ea a scris invitația.”* Completăm tabelul: pronume · persoană · număr · gen (doar la persoana a III-a).
+    - **noi** · persoana I · plural · (fără gen)
+    - **ei** · persoana a III-a · plural · masculin
+    - **ea** · persoana a III-a · singular · feminin
+    :::
+
+    :::randul Rândul tău: formula de solicitare
+    Vrei să împrumuți o carte de la un vecin în vârstă. Completează: „Bună ziua! ___ amabil, îmi puteți împrumuta cartea, vă rog?”
+    raspuns: Fiți / fiti
+    indiciu: E primul cuvânt al formulei „___ amabil!”, la forma de politețe.
+    rezolvare: „Bună ziua! **Fiți** amabil, îmi puteți împrumuta cartea, vă rog?”
+    :::
+
+    **Gata?** Încearcă [testele cu notă ale Unității 5](teste-u5.html): 10 teste a câte 10 întrebări, ca la școală.
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele personal** ține locul unui substantiv: *eu, tu, el, ea, noi, voi, ei, ele*."
+- "**Persoana**: I (cine vorbește), a II-a (cu cine se vorbește), a III-a (despre cine se vorbește)."
+- "**Pronumele de politețe**: *dumneavoastră*, *dumnealui*, *dumneaei*, *dumnealor*, *dânsul*, *dânsa*, *dânșii*, *dânsele*."
+- "O **solicitare** ține seama de **relație**, **vârstă** și **scop**."
+- "Un dialog are formule de **început**, **continuare** și **încheiere**."
+- "Invitația: cine invită, evenimentul, data, locul; pe plic, **destinatarul** pe față, **expeditorul** pe spate."
+greseli:
+- ["Pronumele de politețe nu sunt pronume personale.", "Sunt **pronume personale de politețe**."]
+- ["„Va” și „v-a” se scriu la fel.", "**va** = ce se va întâmpla; **v-a** = a … vouă."]
+- ["„Pe curând!” se spune la începutul discuției.", "E o formulă de **încheiere**."]
+glosar:
+- [pronume personal, "ține locul unui substantiv și arată persoanele dintr-o discuție"]
+- [pronume de politețe, "pronume care arată respect"]
+- [solicitare, "rugăminte prin care ceri ceva"]
+- [schimb verbal, "discuție între două sau mai multe persoane"]
+- [invitație, "text prin care chemi pe cineva la un eveniment"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 5: Recapitulare, Evaluare, Exersăm, corectăm, progresăm. Textul „Dragonul nerăbdător” este scris de noi, pe tema textului din manual."
+linkuri_subsol:
+- [parola-mosului.html, "Lecția anterioară: Ascultăm și comunicăm"]
+- [teste-u5.html, "Teste cu notă: Unitatea 5"]
+intrebari:
+- {id: "iv5z-m1", at: notiuni, sec: notiuni, t: mcq, q: "Ce pronume este „dânsul”?", o: ["pronume de persoana I", "pronume de politețe", "pronume la plural", "substantiv"], a: 1, e: "Arată respect față de un bărbat despre care se vorbește."}
+- {id: "iv5z-m2", at: notiuni, sec: notiuni, t: tf, q: "Genul pronumelui personal se vede doar la persoana a III-a.", a: true, e: "El, ei (masculin); ea, ele (feminin)."}
+- {id: "iv5z-m3", at: text, sec: text, t: mcq, q: "În „Noi venim să ne luăm televizoarele!”, ce persoană are „noi”?", o: ["persoana a II-a", "persoana a III-a", "persoana I", "nu e pronume"], a: 2, e: "Noi = cei care vorbesc."}
+- {id: "iv5z-m4", at: test, sec: test, t: mcq, q: "Ce scrii pe spatele plicului?", o: ["datele destinatarului", "invitația", "un desen", "datele expeditorului"], a: 3, e: "Expeditorul = cine trimite."}
+- {id: "iv5z-1", at: final, sec: notiuni, t: match, q: "Potrivește pronumele cu persoana.", pairs: [["noi", "persoana I"], ["tu", "persoana a II-a"], ["dumnealor", "persoana a III-a"]], e: "Dumnealor = despre cine se vorbește, cu respect."}
+- {id: "iv5z-2", at: final, sec: notiuni, t: mcq, q: "Care este o formulă de menținere a dialogului?", o: ["Drum bun!", "Chiar așa?", "Ce surpriză!", "Mulțumesc!"], a: 1, e: "„Chiar așa?” arată că asculți și vrei să afli mai mult."}
+- {id: "iv5z-3", at: final, sec: notiuni, t: fill, q: "Un strat de ___ acoperă satul, iar Moșul ___ adus daruri nouă.", a: ["nea", "ne-a"], o: ["nea", "ne-a", "va", "v-a"], e: "nea = zăpadă; ne-a = a adus nouă."}
+- {id: "iv5z-4", at: final, sec: test, t: mcq, q: "„Ea a scris invitația.” Ce persoană, număr și gen are „ea”?", o: ["a III-a, singular, feminin", "I, singular, feminin", "a III-a, plural, feminin", "a II-a, singular, masculin"], a: 0, e: "Despre o fată se vorbește: a III-a, singular, feminin."}
+- {id: "iv5z-5", at: final, sec: notiuni, t: tf, q: "Cu cât persoana e mai în vârstă, cu atât solicitarea e mai politicoasă.", a: true, e: "Gradul de politețe crește cu vârsta."}
+- {id: "iv5z-6", at: final, sec: notiuni, t: mcq, q: "Ce NU trebuie să lipsească dintr-o invitație?", o: ["un desen", "o poezie", "data și locul", "lista invitaților"], a: 2, e: "Cine invită, evenimentul, data și locul."}
+- {id: "iv5z-7", at: final, sec: notiuni, t: tf, q: "„Voi” este pluralul pronumelui „el”.", a: false, e: "„Voi” este pluralul lui **tu**; pluralul lui „el” este **ei**."}

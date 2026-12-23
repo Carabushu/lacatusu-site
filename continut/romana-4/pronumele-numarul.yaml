@@ -1,0 +1,112 @@
+slug: pronumele-numarul
+titlu: "Pronumele personal. Numărul pronumelui personal"
+eticheta: "Limba română · Unitatea 5 · Lecția 3 din 7"
+intrebare: "Cum vorbești despre cineva fără să-i repeți numele de zece ori?"
+intro: "Descoperi cuvintele mici care țin locul numelor de persoane și de lucruri, cum le recunoști într-un text și când arată o singură persoană sau mai multe."
+durata: cam 20 de minute
+descriere: "Pronumele personal și numărul pronumelui personal pentru clasa a IV-a: eu, tu, el, ea la singular; noi, voi, ei, ele la plural; înlocuirea substantivelor cu pronume, exerciții și joc."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un copil, apoi un grup de copii, fiecare cu un balon de vorbire">
+  <g><circle cx="90" cy="150" r="34" fill="#f2c9a0"/><rect x="58" y="190" width="64" height="110" rx="26" fill="#2f8f57"/></g>
+  <g><circle cx="230" cy="150" r="30" fill="#e8b48a"/><rect x="202" y="186" width="56" height="100" rx="24" fill="#e0a030"/><circle cx="300" cy="150" r="30" fill="#f2c9a0"/><rect x="272" y="186" width="56" height="100" rx="24" fill="#c0392b"/><circle cx="265" cy="215" r="28" fill="#d9a77c"/><rect x="239" y="248" width="52" height="80" rx="22" fill="#1e6b3a"/></g>
+  <rect x="40" y="50" width="100" height="54" rx="14" fill="#fff"/><path d="M80 104 l10 18 l10 -18z" fill="#fff"/>
+  <rect x="210" y="40" width="130" height="58" rx="14" fill="#fff"/><path d="M260 98 l10 18 l10 -18z" fill="#fff"/>
+  <path d="M60 330 H350" stroke="#ffffff" stroke-opacity=".5" stroke-width="6" stroke-linecap="round"/></svg>
+ghiceste:
+  intrebare: "În propoziția „Mama frământă cozonacii”, ce cuvânt poți pune în locul cuvântului „Mama”, fără să schimbi înțelesul?"
+  variante: "a) el · b) ele · c) ea"
+  raspuns: |
+    **c) ea.** „Ea frământă cozonacii.” *Ea* ține locul unei singure persoane, de gen feminin. Cuvintele ca *ea* se numesc **pronume personale**.
+laborator_start: inlocuieste
+sectiuni:
+- id: inlocuieste
+  titlu: "Cuvinte care țin locul numelor"
+  toc: Înlocuiește
+  md: |
+    Încearcă întâi: ce cuvânt mic poate ține locul cuvintelor de pe fiecare cartonaș?
+
+    [[lab inlocuieste]]
+
+    Cuvintele *el, ea, ei, ele* țin locul unor **substantive** (nume de ființe sau de lucruri). Așa nu repeți mereu același nume:
+
+    :::cards
+    **Fără pronume** *Mayrie a plâns. Mayrie voia o pisică. Mayrie a primit o leoaică.*
+    **Cu pronume** *Mayrie a plâns. **Ea** voia o pisică. **Ea** a primit o leoaică.*
+    :::
+
+    Părțile de vorbire care țin locul unor substantive se numesc **pronume**. Pronumele care arată **persoanele** care participă la o discuție (cine vorbește, cu cine se vorbește, despre cine se vorbește) se numesc **pronume personale**.
+
+    [[mini]]
+- id: numarul
+  titlu: "Una sau mai multe? Numărul"
+  toc: Numărul
+  md: |
+    Ca și substantivul, pronumele personal are **număr**:
+
+    | Numărul | Pronumele personale |
+    |---|---|
+    | **singular** (o singură persoană) | **eu**, **tu**, **el**, **ea** |
+    | **plural** (mai multe persoane) | **noi**, **voi**, **ei**, **ele** |
+
+    Trucul: **eu** devine **noi** când vorbesc mai mulți, **tu** devine **voi**, **el** devine **ei**, iar **ea** devine **ele**.
+
+    [[lab gaseste]]
+
+    [[mini]]
+- id: aplic
+  titlu: "Aplic: înlocuiesc substantivele"
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: „Fata și băiatul aduc lemnele.”
+    Înlocuim cuvintele „Fata și băiatul” cu un pronume personal.
+    - Sunt **două** persoane, deci pronumele e la **plural**.
+    - Una dintre ele e băiat. Când în grup e măcar un băiat, folosim **ei**.
+    - Rezultatul: **Ei** aduc lemnele.
+    :::
+
+    :::randul Rândul tău: „Bunica și mama fac cozonaci.”
+    Scrie pronumele personal care poate ține locul cuvintelor „Bunica și mama”.
+    raspuns: ele
+    indiciu: Sunt două persoane (plural) și amândouă sunt de gen feminin.
+    rezolvare: **Ele** fac cozonaci. Plural, două persoane de gen feminin → *ele*.
+    :::
+
+    :::ro Scrisori către Moș Crăciun
+    În multe orașe din România, înainte de Crăciun, copiii lasă scrisori în cutii speciale pentru Moș Crăciun. Când scrii una, folosești des pronumele: *„**Eu** m-am purtat frumos anul acesta. **Tu** ce mai faci?”*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Pronumele** sunt părți de vorbire care țin locul unor **substantive**."
+- "**Pronumele personale** arată persoanele care participă la o discuție."
+- "La **singular** (o persoană): **eu**, **tu**, **el**, **ea**."
+- "La **plural** (mai multe persoane): **noi**, **voi**, **ei**, **ele**."
+- "Pronumele te ajută să nu repeți același nume: *Mayrie a plâns. **Ea** voia o pisică.*"
+greseli:
+- ["„Mama și tata” = ele.", "„Mama și tata” = **ei** (în grup e și un bărbat)."]
+- ["„Noi” e la singular.", "„Noi” e la **plural**: mai multe persoane."]
+- ["Pronumele ține locul unui verb.", "Pronumele ține locul unui **substantiv**."]
+glosar:
+- [pronume, "parte de vorbire care ține locul unui substantiv"]
+- [pronume personal, "pronume care arată persoanele dintr-o discuție"]
+- [singular, "număr care arată o singură ființă sau un singur lucru"]
+- [plural, "număr care arată mai multe ființe sau lucruri"]
+- [substantiv, "cuvânt care denumește ființe, lucruri, fenomene"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Pronumele personal. Numărul pronumelui personal”. Exemplele sunt scrise de noi."
+linkuri_subsol:
+- [solicitarile.html, "Lecția anterioară: Formularea unor solicitări"]
+- [schimbul-verbal.html, "Lecția următoare: Cum începi, continui și închei o discuție"]
+intrebari:
+- {id: "iv5c-m1", at: inlocuieste, sec: inlocuieste, t: mcq, q: "Ce pronume ține locul cuvântului „Tata” în „Tata aprinde focul”?", o: ["ea", "el", "ei", "noi"], a: 1, e: "Un singur bărbat → el."}
+- {id: "iv5c-m2", at: inlocuieste, sec: inlocuieste, t: tf, q: "Pronumele ține locul unui substantiv.", a: true, e: "Așa evităm repetarea."}
+- {id: "iv5c-m3", at: numarul, sec: numarul, t: mcq, q: "Care pronume este la plural?", o: ["tu", "ea", "voi", "eu"], a: 2, e: "Voi = mai multe persoane."}
+- {id: "iv5c-m4", at: numarul, sec: numarul, t: match, q: "Potrivește singularul cu pluralul.", pairs: [["eu", "noi"], ["tu", "voi"], ["el", "ei"], ["ea", "ele"]], e: "Fiecare pronume are o pereche la plural."}
+- {id: "iv5c-m5", at: aplic, sec: aplic, t: mcq, q: "„Sora și mătușa pregătesc colăcei.” Cu ce pronume înlocuiești „Sora și mătușa”?", o: ["ele", "ei", "ea", "voi"], a: 0, e: "Două persoane de gen feminin → ele."}
+- {id: "iv5c-1", at: final, sec: inlocuieste, t: mcq, q: "Ce sunt pronumele?", o: ["cuvinte care arată acțiuni", "cuvinte care arată însușiri", "cuvinte care țin locul substantivelor", "semne de punctuație"], a: 2, e: "Pronumele țin locul unor substantive."}
+- {id: "iv5c-2", at: final, sec: numarul, t: tf, q: "„Eu”, „tu”, „el” și „ea” sunt pronume personale la singular.", a: true, e: "Fiecare arată o singură persoană."}
+- {id: "iv5c-3", at: final, sec: numarul, t: fill, q: "Pronumele „noi” este la numărul ___, iar „tu” este la numărul ___.", a: ["plural", "singular"], o: ["plural", "singular", "feminin"], e: "Noi = mai mulți; tu = unul singur."}
+- {id: "iv5c-4", at: final, sec: aplic, t: mcq, q: "„Fata și băiatul aduc lemnele.” Ce pronume ține locul cuvintelor „Fata și băiatul”?", o: ["ele", "ea", "el", "ei"], a: 3, e: "Plural, cu un băiat în grup → ei."}
+- {id: "iv5c-5", at: final, sec: numarul, t: tf, q: "„Ele” este un pronume personal la singular.", a: false, e: "„Ele” este la **plural** (pluralul lui „ea”)."}
+- {id: "iv5c-6", at: final, sec: inlocuieste, t: mcq, q: "În care propoziție este un pronume personal?", o: ["Mayrie a plâns.", "Ea voia o pisică.", "Leoaica era fioroasă.", "Copiii au fugit."], a: 1, e: "„Ea” ține locul numelui Mayrie."}
+- {id: "iv5c-7", at: final, sec: numarul, t: match, q: "Potrivește pronumele cu numărul.", pairs: [["voi", "plural"], ["el", "singular"]], e: "Voi = mai mulți; el = unul."}

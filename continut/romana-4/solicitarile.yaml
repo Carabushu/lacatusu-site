@@ -1,0 +1,138 @@
+slug: solicitarile
+titlu: "Formularea unor solicitări"
+eticheta: "Limba română · Unitatea 5 · Lecția 2 din 7"
+intrebare: "De ce aceeași rugăminte sună altfel când vorbești cu un prieten și cu directorul școlii?"
+intro: "Afli cum ceri ceva (o carte, un ajutor, o informație) astfel încât celălalt să te asculte cu plăcere, și ce trebuie să ai în minte înainte să vorbești."
+durata: cam 20 de minute
+descriere: "Formularea unor solicitări pentru clasa a IV-a: cum ceri o informație, un obiect, sprijin sau repetarea unui mesaj, în funcție de relația cu persoana, vârsta ei și scop, cu formule politicoase."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Doi copii, unul îi întinde celuilalt o carte">
+  <circle cx="120" cy="140" r="38" fill="#f2c9a0"/><path d="M82 128 Q120 80 158 128 Q150 100 120 98 Q90 100 82 128Z" fill="#6b3d1f"/><rect x="80" y="185" width="80" height="120" rx="30" fill="#2f8f57"/>
+  <circle cx="280" cy="140" r="38" fill="#e8b48a"/><path d="M242 135 Q280 70 318 135 L322 175 Q300 120 280 118 Q260 120 238 175Z" fill="#c0392b"/><rect x="240" y="185" width="80" height="120" rx="30" fill="#e0a030"/>
+  <rect x="170" y="215" width="60" height="44" rx="4" fill="#1e6b3a" transform="rotate(-8 200 237)"/><rect x="176" y="221" width="48" height="32" fill="#fff" transform="rotate(-8 200 237)"/>
+  <path d="M150 225 L178 232" stroke="#2f8f57" stroke-width="18" stroke-linecap="round"/><path d="M250 225 L222 238" stroke="#e0a030" stroke-width="18" stroke-linecap="round"/>
+  <path d="M60 40 h120 a14 14 0 0 1 14 14 v36 a14 14 0 0 1 -14 14 h-80 l-20 18 v-18 h-20 a14 14 0 0 1 -14 -14 v-36 a14 14 0 0 1 14 -14z" fill="#fff"/><text x="120" y="84" text-anchor="middle" font-size="34" fill="#1e6b3a" font-weight="700">?</text>
+  <path d="M220 40 h120 a14 14 0 0 1 14 14 v36 a14 14 0 0 1 -14 14 h-20 v18 l-20 -18 h-80 a14 14 0 0 1 -14 -14 v-36 a14 14 0 0 1 14 -14z" fill="#fff"/><text x="280" y="84" text-anchor="middle" font-size="34" fill="#c0392b" font-weight="700">!</text></svg>
+ghiceste:
+  intrebare: "Vrei să împrumuți o carte de la doamna bibliotecară a școlii. Ce îi spui?"
+  variante: "a) „Salut! Ai cartea asta?” · b) „Dă-mi și mie cartea asta!” · c) „Bună ziua! Îmi puteți împrumuta, vă rog, cartea aceasta?”"
+  raspuns: |
+    **c)** Bibliotecara este un **adult** și nu ești prietenul ei de joacă. Îi spui „Bună ziua!”, folosești „îmi **puteți**” și „**vă** rog”. Cu un coleg, „Salut! Îmi împrumuți și mie cartea, te rog?” ar fi fost foarte potrivit.
+laborator_start: cui
+sectiuni:
+- id: cui
+  titlu: "Cui îi ceri?"
+  toc: Cui îi ceri?
+  md: |
+    O **solicitare** este o rugăminte: ceri ceva cuiva. Încearcă întâi singur: cui i se potrivește fiecare rugăminte?
+
+    [[lab cui]]
+
+    Ai observat? Același lucru se cere **altfel**, în funcție de persoana cu care vorbești. Uite cum a cerut Radu o carte cu povești de Crăciun de la trei persoane:
+
+    | Cui îi vorbește | Ce spune Radu |
+    |---|---|
+    | Ioana, colega de bancă | *Salut, Ioana! Îmi împrumuți și mie cartea, te rog?* |
+    | doamna bibliotecară | *Bună ziua! Fiți amabilă, îmi puteți împrumuta cartea aceasta?* |
+    | bunicul | *Bunicule, îmi dai și mie cartea, te rog frumos?* |
+
+    [[mini]]
+- id: reguli
+  titlu: "Trei lucruri la care te gândești"
+  toc: Reguli
+  md: |
+    Înainte să ceri ceva, gândește-te la:
+
+    :::cards
+    **1. Relația cu persoana** E un străin, o rudă sau cineva cunoscut (un coleg, un vecin)?
+    **2. Vârsta persoanei** Cu cât persoana e **mai în vârstă**, cu atât vorbești **mai politicos**. Asta nu înseamnă că poți fi nepoliticos cu cei de vârsta ta!
+    **3. Scopul solicitării** Ce vrei să obții: o informație, un obiect, un ajutor sau să auzi din nou ce s-a spus?
+    :::
+
+    **Formule** care te ajută: *Puteți să îmi spuneți, vă rog…*, *Aș vrea să știu…*, *Poți să repeți ce ai spus?*, *Vă rog, aș avea nevoie de…*, *M-ar interesa…*, *Fiți amabil…*
+
+    [[mini]]
+- id: scopul
+  titlu: "Ce vrei să obții?"
+  toc: Scopul
+  md: |
+    După **scop**, solicitările sunt de patru feluri:
+
+    :::sortare Ce cere fiecare?
+    cutii: o informație | repetarea unui mesaj | sprijin | un obiect
+    - Aș vrea să știu cât e ceasul. | 1 | Vrei să afli ceva: o informație.
+    - Ne puteți spune unde e biblioteca? | 1 | Afli unde se află ceva.
+    - Nu am auzit. Repetă, te rog! | 2 | Vrei să auzi din nou.
+    - Poți să repeți ce ai spus? | 2 | Ceri repetarea mesajului.
+    - Vă rog, am nevoie de ajutorul vostru! | 3 | Ceri sprijin.
+    - Mă ajuți să car cutia cu cărți? | 3 | Ceri ajutor la o treabă.
+    - Te rog să-mi dai o pisică de lemn! | 4 | Ceri un lucru.
+    - Îmi împrumuți și mie radiera? | 4 | Ceri un obiect.
+    :::
+
+    :::rezolvat Exemplu rezolvat: „Bună ziua! Fiți amabil, îmi puteți spune când pleacă autobuzul?”
+    Analizăm solicitarea ca la exercițiile din manual.
+    - **Cine** vorbește? Un copil. **Cui?** Unui adult necunoscut, în stație.
+    - **Relația**: persoane străine. Deci politețe: „Bună ziua!”, „Fiți amabil”, „îmi **puteți**”.
+    - **Scopul**: vrea să afle ceva, deci cere **o informație**.
+    :::
+
+    :::randul Rândul tău: „Vă rog, am nevoie de sprijinul vostru!”
+    Ce cere vorbitorul? Scrie un cuvânt: informație, repetare, sprijin sau obiect.
+    raspuns: sprijin / sprijinul / ajutor / ajutorul
+    indiciu: Vorbitorul spune „am nevoie de…”. De ce are nevoie?
+    rezolvare: Cere **sprijin** (ajutor). Nu cere un lucru, nici o informație.
+    :::
+
+    [[mini]]
+- id: politicos
+  titlu: "Politicos, dar nu încurcat"
+  toc: Politicos
+  md: |
+    Uneori, oamenii vorbesc nepotrivit: prea familiar cu un adult sau prea „sus” cu un prieten. Compară:
+
+    :::cards
+    **Nepotrivit** *Salut, bătrâne! Spune-mi repede cât costă biletul!* (unui domn necunoscut)
+    **Potrivit** *Bună ziua! Mă scuzați, cât costă un bilet, vă rog?*
+    :::
+
+    Cu **colegii** poți spune *te rog*, *poți*, *îmi dai*. Cu **adulții** pe care nu-i cunoști bine spui *vă rog*, *puteți*, *fiți amabil*. Și cu toți: **mulțumesc** la final!
+
+    :::ro Campania „Dăruiește o carte!”
+    Multe școli din România strâng cărți pentru copiii care nu au. Ca să ceri o carte pentru campanie, ai nevoie exact de ce ai învățat: *„Bună ziua! Ne-ați putea dărui o carte pentru campania clasei noastre?”*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "O **solicitare** este o rugăminte prin care ceri ceva cuiva."
+- "Ții seama de **relația** cu persoana (străin, rudă, cunoscut), de **vârsta** ei și de **scop**."
+- "Cu cât persoana e mai în vârstă, cu atât vorbești **mai politicos** (*vă rog*, *puteți*, *fiți amabil*)."
+- "Poți cere o **informație**, **repetarea** unui mesaj, **sprijin** sau un **obiect**."
+- "Formule: *Aș vrea să știu…*, *Poți să repeți?*, *Vă rog, aș avea nevoie de…*, *M-ar interesa…*"
+greseli:
+- ["„Dă-mi cartea!” (bibliotecarei)", "„Bună ziua! Îmi puteți împrumuta, vă rog, cartea?”"]
+- ["Cu colegii pot fi nepoliticos, doar cu adulții trebuie politețe.", "Ești politicos cu toată lumea; cu adulții folosești în plus *vă rog*, *puteți*."]
+- ["„Repetă, te rog!” cere un obiect.", "Cere **repetarea** unui mesaj."]
+glosar:
+- [solicitare, "rugăminte prin care ceri ceva cuiva"]
+- [interlocutor, "persoana cu care vorbești"]
+- [scop, "ce vrei să obții"]
+- [politicos, "care vorbește frumos, cu respect"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Formularea unor solicitări”. Exemplele sunt scrise de noi."
+linkuri_subsol:
+- [micuta-mayrie.html, "Lecția anterioară: Cum s-a speriat micuța Mayrie"]
+- [pronumele-numarul.html, "Lecția următoare: Pronumele personal. Numărul"]
+intrebari:
+- {id: "iv5b-m1", at: cui, sec: cui, t: mcq, q: "Cum îi ceri o carte doamnei bibliotecare?", o: ["„Dă-mi și mie cartea aceea de acolo!”", "„Salut! Ai și pentru mine cartea asta?”", "„Bună ziua! Îmi puteți împrumuta cartea?”", "„Hei, vreau cartea asta!”"], a: 2, e: "Adultului îi spui „Bună ziua”, „puteți”, „vă rog”."}
+- {id: "iv5b-m2", at: reguli, sec: reguli, t: tf, q: "Cu cât persoana e mai în vârstă, cu atât vorbim mai politicos.", a: true, e: "Gradul de politețe crește cu vârsta interlocutorului."}
+- {id: "iv5b-m3", at: reguli, sec: reguli, t: mcq, q: "La ce NU trebuie să te gândești când formulezi o solicitare?", o: ["la culoarea hainelor persoanei", "la vârsta persoanei căreia îi vorbești", "la relația ta cu acea persoană", "la scopul solicitării"], a: 0, e: "Contează relația, vârsta și scopul."}
+- {id: "iv5b-m4", at: scopul, sec: scopul, t: mcq, q: "Ce cere cineva care spune „Nu am auzit. Repetă, te rog!”?", o: ["un obiect de împrumut", "repetarea mesajului", "o informație nouă despre ceva", "sprijin"], a: 1, e: "Vrea să audă din nou ce s-a spus."}
+- {id: "iv5b-m5", at: politicos, sec: politicos, t: tf, q: "„Salut, bătrâne!” este o formulă potrivită pentru un domn necunoscut.", a: false, e: "Unui necunoscut îi spui „Bună ziua!” și folosești „vă rog”."}
+- {id: "iv5b-1", at: final, sec: scopul, t: match, q: "Potrivește solicitarea cu scopul ei.", pairs: [["„Aș vrea să știu cât e ceasul.”", "o informație"], ["„Îmi împrumuți radiera?”", "un obiect"], ["„Mă ajuți să car cutia?”", "sprijin"], ["„Poți să repeți?”", "repetarea mesajului"]], e: "Fiecare solicitare are un scop."}
+- {id: "iv5b-2", at: final, sec: reguli, t: mcq, q: "Ce este o solicitare?", o: ["o poveste scurtă cu personaje", "o rugăminte prin care ceri ceva", "un salut la plecarea din clasă", "o întrebare fără răspuns"], a: 1, e: "Prin solicitare ceri ceva cuiva."}
+- {id: "iv5b-3", at: final, sec: cui, t: mcq, q: "Care formulă e cea mai potrivită pentru un vecin în vârstă?", o: ["„Fiți amabil, îmi puteți spune cât e ora?”", "„Zi-mi cât e ora!”", "„Salut! Cât e ora?”", "„Hei, cât e ceasul?”"], a: 0, e: "„Fiți amabil”, „puteți”: politețe față de un adult."}
+- {id: "iv5b-4", at: final, sec: reguli, t: tf, q: "Cu colegii de aceeași vârstă putem vorbi nepoliticos.", a: false, e: "Politețea mai mică nu înseamnă nepoliticos: cu colegii spunem „te rog”, „mulțumesc”."}
+- {id: "iv5b-5", at: final, sec: reguli, t: fill, q: "Când formulezi o solicitare, ții seama de ___ cu persoana, de ___ ei și de scop.", a: ["relația", "vârsta"], o: ["relația", "vârsta", "înălțimea", "numele"], e: "Relația, vârsta și scopul."}
+- {id: "iv5b-6", at: final, sec: scopul, t: mcq, q: "„Vă rog, am nevoie de ajutorul vostru!” cere:", o: ["un obiect", "o informație", "repetarea mesajului", "sprijin"], a: 3, e: "„Am nevoie de ajutor” = solicitarea sprijinului."}
+- {id: "iv5b-7", at: final, sec: politicos, t: tf, q: "„Mulțumesc!” se potrivește la sfârșitul oricărei solicitări, și cu colegii, și cu adulții.", a: true, e: "Mulțumim după ce primim ce am cerut."}

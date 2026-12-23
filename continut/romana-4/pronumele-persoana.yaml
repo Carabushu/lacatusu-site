@@ -1,0 +1,117 @@
+slug: pronumele-persoana
+titlu: "Persoana pronumelui personal"
+eticheta: "Limba română · Unitatea 5 · Lecția 5 din 7"
+intrebare: "Într-o discuție sunt trei feluri de „roluri”. Le poți ghici?"
+intro: "Afli cum arată pronumele personal cine vorbește, cu cine se vorbește și despre cine se vorbește, adică **persoana** lui, și cum scrii corect pronumele care se aud cu „ie”."
+durata: cam 20 de minute
+descriere: "Persoana pronumelui personal pentru clasa a IV-a: persoana I (eu, noi), a II-a (tu, voi), a III-a (el, ea, ei, ele), genul la persoana a III-a, scrierea corectă cu e, nu cu ie, și tabelul de analiză."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei copii: unul vorbește, unul ascultă, iar despre al treilea se vorbește">
+  <circle cx="80" cy="170" r="30" fill="#f2c9a0"/><rect x="52" y="206" width="56" height="100" rx="22" fill="#2f8f57"/>
+  <circle cx="200" cy="170" r="30" fill="#e8b48a"/><rect x="172" y="206" width="56" height="100" rx="22" fill="#e0a030"/>
+  <circle cx="320" cy="200" r="28" fill="#d9a77c"/><path d="M290 196 Q320 150 350 196 L354 236 Q340 180 320 178 Q300 180 286 236Z" fill="#6b3d1f"/><rect x="294" y="232" width="52" height="90" rx="22" fill="#c0392b"/>
+  <path d="M30 60 h110 a14 14 0 0 1 14 14 v30 a14 14 0 0 1 -14 14 h-60 l-16 18 v-18 h-34 a14 14 0 0 1 -14 -14 v-30 a14 14 0 0 1 14 -14z" fill="#fff"/><text x="85" y="100" text-anchor="middle" font-size="30" font-weight="700" fill="#1e6b3a">1</text>
+  <path d="M175 230 q20 -10 0 -20" stroke="#fff" stroke-width="5" fill="none"/><text x="200" y="120" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">2</text>
+  <text x="320" y="140" text-anchor="middle" font-size="30" font-weight="700" fill="#fff">3</text>
+  <path d="M115 120 Q200 60 300 150" stroke="#fff" stroke-width="4" stroke-dasharray="8 8" fill="none"/></svg>
+ghiceste:
+  intrebare: "Ioana îi spune lui Matei: „Tu ce cărți dăruiești?” Pe cine arată cuvântul „tu”?"
+  variante: "a) persoana despre care se vorbește · b) persoana cu care se vorbește · c) persoana care vorbește"
+  raspuns: |
+    **b)** „Tu” este **Matei**, cel căruia îi vorbește Ioana. El este **persoana a II-a**. Ioana, care vorbește, ar spune despre ea „eu”: **persoana I**.
+laborator_start: cine
+sectiuni:
+- id: cine
+  titlu: "Cine vorbește? Cu cine? Despre cine?"
+  toc: Cine?
+  md: |
+    Clasa ta strânge cărți pentru campania *Dăruiește o carte!*. Încearcă întâi: ce arată pronumele scris îngroșat?
+
+    [[lab cine]]
+
+    Fiecare pronume personal arată un „rol” în discuție. Acest rol se numește **persoana** pronumelui:
+
+    :::cards
+    **Persoana I** cine **vorbește**: *Eu dăruiesc o carte.* *Noi dăruim cărți.*
+    **Persoana a II-a** cu cine **se vorbește**: *Tu ce dăruiești?* *Voi ce dăruiți?*
+    **Persoana a III-a** despre cine **se vorbește**: *Ea dăruiește o carte.* *Ei dăruiesc cărți.*
+    :::
+
+    [[mini]]
+- id: tabel
+  titlu: "Tabelul pronumelui personal"
+  toc: Tabelul
+  md: |
+    | Ce arată | Persoana | Singular | Plural |
+    |---|---|---|---|
+    | cine vorbește | **I** | eu | noi |
+    | cu cine se vorbește | **a II-a** | tu | voi |
+    | despre cine se vorbește | **a III-a** | **el** (masculin), **ea** (feminin) | **ei** (masculin), **ele** (feminin) |
+
+    Doar la **persoana a III-a** pronumele arată și **genul**: *el, ei* pentru masculin, *ea, ele* pentru feminin.
+
+    Același pronume are **mai multe forme**. De exemplu, la persoana I: *eu*, dar și *mie*, *mi-*, *pe mine*, *m-*: ***Mie** **mi**-a spus Mara.* La persoana a III-a: *el, îl, l-, lui, îi, i-, pe el*… Toate sunt pronume personale!
+
+    [[lab gaseste]]
+
+    [[mini]]
+- id: scriu
+  titlu: "Scriu corect: eu, el, ea, ei, ele"
+  toc: Scriu corect
+  md: |
+    Când spui pronumele *eu, el, ea, ei, ele*, se aude parcă un „i” la început: „ieu”, „iel”, „ia”. **Dar se scriu cu e, nu cu ie!**
+
+    :::cards
+    **Corect** eu, el, ea, ei, ele
+    **Greșit** ieu, iel, ia, iei, iele
+    :::
+
+    :::rezolvat Exemplu rezolvat: analizăm pronumele „ele”
+    Propoziția: *Ele au adus cărți cu povești.*
+    - **Pronumele**: *ele*. Ține locul unor fete sau femei.
+    - **Persoana**: se vorbește **despre** ele, deci persoana **a III-a**.
+    - **Numărul**: mai multe persoane, deci **plural**.
+    - **Genul**: **feminin**. Tabelul: *ele* · a III-a · plural · feminin.
+    :::
+
+    :::randul Rândul tău: „Noi plecăm la munte.”
+    La ce persoană este pronumele „noi”? Scrie I, a II-a sau a III-a.
+    raspuns: I / intai / persoana I / prima / 1
+    indiciu: Cine spune „noi”? Cei care vorbesc sau cei despre care se vorbește?
+    rezolvare: „Noi” sunt **cei care vorbesc**, deci **persoana I**, numărul plural.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Persoana I** arată cine vorbește: **eu**, **noi**."
+- "**Persoana a II-a** arată cu cine se vorbește: **tu**, **voi**."
+- "**Persoana a III-a** arată despre cine se vorbește: **el**, **ea**, **ei**, **ele**."
+- "La persoana a III-a pronumele arată și **genul**: *el, ei* (**masculin**), *ea, ele* (**feminin**)."
+- "Pronumele *eu, el, ea, ei, ele* se scriu cu **e**, nu cu **ie**."
+greseli:
+- ["„Tu” e persoana I.", "„Tu” e persoana **a II-a** (cu cine se vorbește)."]
+- ["Ieu am adus o carte.", "**Eu** am adus o carte."]
+- ["„Ea” e de gen masculin.", "„Ea” e de gen **feminin**; „el” e masculin."]
+glosar:
+- [persoana I, "persoana care vorbește: eu, noi"]
+- [persoana a II-a, "persoana cu care se vorbește: tu, voi"]
+- [persoana a III-a, "persoana despre care se vorbește: el, ea, ei, ele"]
+- [gen, "masculin sau feminin"]
+surse:
+- "Manualul de limba și literatura română pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Persoana pronumelui personal”. Exemplele sunt scrise de noi."
+linkuri_subsol:
+- [schimbul-verbal.html, "Lecția anterioară: Cum începi, continui și închei o discuție"]
+- [invitatia.html, "Lecția următoare: Invitația"]
+intrebari:
+- {id: "iv5e-m1", at: cine, sec: cine, t: mcq, q: "Ce arată pronumele de persoana I?", o: ["cu cine se vorbește", "cine vorbește", "despre cine se vorbește", "un lucru"], a: 1, e: "Eu, noi = cei care vorbesc."}
+- {id: "iv5e-m2", at: cine, sec: cine, t: tf, q: "În „Voi ce dăruiți?”, pronumele „voi” este de persoana a II-a.", a: true, e: "Voi = cei cu care se vorbește."}
+- {id: "iv5e-m3", at: tabel, sec: tabel, t: mcq, q: "La ce persoană pronumele arată și genul?", o: ["la persoana I", "la persoana a II-a", "la persoana a III-a", "la toate"], a: 2, e: "El, ei (masculin); ea, ele (feminin)."}
+- {id: "iv5e-m4", at: tabel, sec: tabel, t: mcq, q: "Care cuvânt e tot un pronume personal de persoana I?", o: ["mie", "lui", "voi", "ea"], a: 0, e: "„Mie” e o formă a lui „eu”."}
+- {id: "iv5e-m5", at: scriu, sec: scriu, t: mcq, q: "Care scriere este corectă?", o: ["Iel a venit.", "El a venit.", "Iele au venit.", "Ieu am venit."], a: 1, e: "Se scrie cu e: el, ele, eu."}
+- {id: "iv5e-1", at: final, sec: cine, t: match, q: "Potrivește pronumele cu persoana.", pairs: [["eu", "persoana I"], ["voi", "persoana a II-a"], ["ele", "persoana a III-a"]], e: "Cine vorbește / cu cine / despre cine."}
+- {id: "iv5e-2", at: final, sec: tabel, t: fill, q: "Pronumele „ei” este de persoana a III-a, numărul ___, genul ___.", a: ["plural", "masculin"], o: ["plural", "masculin", "singular", "feminin"], e: "Ei = mai mulți, masculin."}
+- {id: "iv5e-3", at: final, sec: cine, t: mcq, q: "„Ea dăruiește o carte cu povești.” Pronumele „ea” arată:", o: ["persoana care vorbește", "persoana despre care se vorbește", "persoana cu care se vorbește", "un grup de băieți"], a: 1, e: "Ea = persoana a III-a."}
+- {id: "iv5e-4", at: final, sec: scriu, t: tf, q: "Pronumele „eu” se scrie „ieu”, așa cum se aude.", a: false, e: "Se scrie **eu**, cu e."}
+- {id: "iv5e-5", at: final, sec: tabel, t: mcq, q: "Care este pluralul pronumelui „tu”?", o: ["noi", "ei", "voi", "ele"], a: 2, e: "Tu → voi (persoana a II-a)."}
+- {id: "iv5e-6", at: final, sec: tabel, t: tf, q: "Pronumele personal poate avea mai multe forme pentru aceeași persoană (de exemplu: eu, mie, pe mine).", a: true, e: "Toate sunt forme ale pronumelui de persoana I."}
+- {id: "iv5e-7", at: final, sec: scriu, t: mcq, q: "„Noi plecăm la munte.” Ce persoană și ce număr are „noi”?", o: ["a III-a, plural", "I, singular", "a II-a, plural", "I, plural"], a: 3, e: "Cei care vorbesc, mai mulți: persoana I, plural."}

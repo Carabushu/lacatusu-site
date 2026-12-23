@@ -1,0 +1,59 @@
+<style>#lab-iv5g .poveste{font-size:18px;line-height:1.6;background:var(--bg);border-radius:8px;padding:10px 14px;margin:10px 0}#lab-iv5g .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}#lab-iv5g .ctrl button,#lab-iv5g .var button{min-height:48px;font-size:17px}#lab-iv5g .var{display:flex;flex-direction:column;gap:8px;margin:8px 0}#lab-iv5g .var button{text-align:left}#lab-iv5g .var button.ok{border-color:var(--good);background:var(--good);color:#fff}#lab-iv5g .var button.no{border-color:var(--bad);background:var(--bad);color:#fff}#lab-iv5g .out{font-size:17px}#lab-iv5g .intr{font-weight:700;font-size:18px;margin:12px 0 4px}</style><div class="lab" id="lab-iv5g">
+<h3>Laborator: ascultă și răspunde</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Ascultă</button><button data-m="joc" aria-pressed="false">Provocare: ce ai reținut?</button></div>
+<div data-mod="ex">
+<p>Apasă „Ascultă povestea”: telefonul sau calculatorul ți-o citește cu voce tare. Ascultă atent, fără să citești. Dacă nu se aude nimic, apasă „Arată textul”.</p>
+<div class="ctrl"><button type="button" class="play">▶ Ascultă povestea</button><button type="button" class="stop">■ Oprește</button><button type="button" class="arata">Arată textul</button></div>
+<div class="poveste" hidden>
+<p>Cu o săptămână înainte de Crăciun, Moș Crăciun și-a pus ochelarii și s-a așezat la calculator. Trebuia să scrie lista cu darurile tuturor copiilor. L-a ajutat zâna Bițica, cea mai pricepută zână la calculatoare din tot Polul Nord.</p>
+<p>Seara, Moșul a plecat să hrănească renii. Atunci, motanul Pufan a sărit pe masă și s-a plimbat agale peste tastatură. Lista s-a amestecat de tot!</p>
+<p>A doua zi, spiridușii au împachetat darurile după listă. Copiii din deșert, unde e cald tot anul, trebuiau să primească schiuri și patine. Copiii mari, care ceruseră cărți, primeau păpuși. Iar un bebeluș primea o tablă de șah uriașă!</p>
+<p>Moșul a văzut încurcătura și a chemat-o pe zâna Bițica. Ea a pus o parolă la calculator, ca nimeni să nu mai poată schimba lista. Parola era o formulă politicoasă de solicitare. Apoi zâna și Moșul au refăcut lista împreună, până dimineața.</p>
+<p>De atunci, motanul Pufan doarme liniștit lângă sobă, iar calculatorul Moșului are parolă.</p>
+</div>
+</div>
+<div data-mod="joc" hidden><div class="qq"></div></div>
+<div class="out" aria-live="polite"></div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Poveste scrisă de noi, după tema din manual. Vocea este a dispozitivului tău (gratuit, fără internet în plus).</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-iv5g'), out = lab.querySelector('.out'), pov = lab.querySelector('.poveste');
+const areVoce = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+const voce = () => { if (!areVoce) return null; const v = speechSynthesis.getVoices(); return v.find(x => /^ro/i.test(x.lang)) || null; };
+lab.querySelector('.play').addEventListener('click', () => {
+  if (!areVoce) { pov.hidden = false; out.textContent = 'Dispozitivul tău nu poate citi cu voce tare. Citește povestea de mai sus.'; return; }
+  speechSynthesis.cancel();
+  const v = voce(), u = new SpeechSynthesisUtterance([...pov.querySelectorAll('p')].map(p => p.textContent).join(' '));
+  u.lang = 'ro-RO'; u.rate = 0.9; if (v) u.voice = v;
+  u.onend = () => { out.textContent = 'Gata! Acum treci la Provocare și vezi ce ai reținut.'; };
+  speechSynthesis.speak(u);
+  out.textContent = v ? 'Ascultă cu atenție…' : 'Ascultă cu atenție… (Dacă nu se aude în română, apasă „Arată textul” și citește.)';
+});
+lab.querySelector('.stop').addEventListener('click', () => { if (areVoce) speechSynthesis.cancel(); out.textContent = 'Oprit.'; });
+lab.querySelector('.arata').addEventListener('click', e => { pov.hidden = !pov.hidden; e.target.textContent = pov.hidden ? 'Arată textul' : 'Ascunde textul'; });
+const Q = [
+  ['Cine l-a ajutat pe Moș Crăciun la calculator?', ['zâna Bițica', 'motanul Pufan', 'un spiriduș', 'renul cel mic'], 0],
+  ['Cine a amestecat lista cu daruri?', ['un copil curios', 'motanul Pufan', 'zâna Bițica', 'vântul de la fereastră'], 1],
+  ['Ce urmau să primească copiii din deșert?', ['cărți cu povești', 'păpuși', 'schiuri și patine', 'o tablă de șah'], 2],
+  ['Cum a apărat zâna lista?', ['a ascuns calculatorul', 'a închis motanul afară', 'a scris lista pe hârtie', 'a pus o parolă'], 3],
+  ['Ce fel de cuvinte erau în parolă?', ['o formulă politicoasă de solicitare', 'numele renilor', 'o listă de cifre', 'numele motanului'], 0]];
+const qq = lab.querySelector('.qq'); let k = 0, scor = 0, gresit = false;
+const mix = a => a.map(x => [Math.random(), x]).sort((x, y) => x[0] - y[0]).map(x => x[1]);
+const arata = () => {
+  if (k >= Q.length) { qq.innerHTML = ''; out.innerHTML = `<b>Gata! ${scor} din ${Q.length} din prima încercare.</b> ${scor === Q.length ? 'Ai ascultat foarte atent!' : 'Mai ascultă o dată povestea și încearcă din nou.'}`; return; }
+  const [q, o, a] = Q[k]; gresit = false;
+  qq.innerHTML = `<p class="intr">${k + 1}. ${q}</p><div class="var">` + mix(o.map((t, i) => [t, i])).map(([t, i]) => `<button type="button" data-i="${i}">${t}</button>`).join('') + '</div>';
+  out.textContent = '';
+  qq.querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    if (+b.dataset.i === a) { b.classList.add('ok'); if (!gresit) scor++; out.innerHTML = '<span style="color:var(--good)">✔ Corect!</span>'; k++; setTimeout(arata, 900); }
+    else { gresit = true; b.classList.add('no'); out.innerHTML = '<span style="color:var(--bad)">✘ Nu încă.</span> Mai încearcă!'; } }));
+};
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  lab.querySelectorAll('[data-mod]').forEach(x => x.hidden = x.dataset.mod !== b.dataset.m);
+  if (areVoce) speechSynthesis.cancel();
+  if (b.dataset.m === 'joc') { k = 0; scor = 0; arata(); } else out.textContent = '';
+}));
+}
+</script>

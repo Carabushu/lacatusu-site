@@ -1,0 +1,35 @@
+nume: Limba și literatura română
+nume_scurt: Limba română
+clasa: 4
+ordine: 1
+nume_buton: Limba română
+clasa_text: a IV-a
+clasa_css: rom
+culoare: "#1e6b3a"
+profesor: învățământ primar
+azi: Ce spun specialiștii azi
+descriere: Povești citite cu plăcere, pronumele personal, cum ceri ceva politicos, cum începi și închei o discuție, invitația, textul informativ, legenda și cartea poștală, cu jocuri și exerciții ca la test.
+manual: /mnt/project-files/Romana_4 (Limba și literatura română, clasa a IV-a, Intuitext 2021)
+unitati:
+  - titlu: Recapitulare
+    lectii: []
+  - titlu: O carte, un prieten în plus
+    lectii: []
+  - titlu: Din natură, în cartea de lectură
+    lectii: []
+  - titlu: Să facem cunoștință cu personajele!
+    lectii: []
+  - titlu: Primim și dăruim
+    lectii: [micuta-mayrie, solicitarile, pronumele-numarul, schimbul-verbal, pronumele-persoana, invitatia, parola-mosului, primim-si-daruim]
+  - titlu: Învățăm cum să învățăm
+    lectii: [bucegi, proiectul-documentare, legenda-muntilor, cartea-postala, buletinul-meteo, invatam-cum-sa-invatam]
+  - titlu: Universul școlii
+    lectii: []
+  - titlu: Comunicăm
+    lectii: []
+  - titlu: A ști, a face, a fi împreună
+    lectii: []
+  - titlu: Planeta copilăriei
+    lectii: []
+  - titlu: Doar un pas până la vacanță
+    lectii: []
