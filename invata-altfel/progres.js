@@ -29,6 +29,11 @@ if (slug) {
     const [g, n] = r.q || [-1, 1];
     if (e.detail.good / e.detail.total > g / n) r.q = [e.detail.good, e.detail.total];
     r.c = 1; save(x);
+    // lecția e în planul „Am test”: linkul înapoi, o singură dată
+    let pl = null; try { pl = JSON.parse(localStorage.getItem('la7-plan')); } catch (err) {}
+    const quiz = document.getElementById('quiz');
+    if (pl && quiz && pl.l.some(l => l.s === slug) && !document.querySelector('.inapoi-plan'))
+      quiz.insertAdjacentHTML('afterend', '<p class="tests-link inapoi-plan">Lecția e în planul tău pentru test. <a href="../plan.html">Înapoi la plan</a></p>');
   });
 }
 

@@ -51,6 +51,7 @@ function qHtml(q, k) {
 }
 
 let cur = null;
+const dinPlan = () => { try { const p = JSON.parse(localStorage.getItem('la7-plan')); return !!p && p.u.includes(D.key); } catch (e) { return false; } };
 
 function open(n, scroll) {
   const t = D.tests[n - 1]; if (!t) return;
@@ -120,7 +121,7 @@ function finish() {
   pts = r2(pts);
   const total = r2(pts + OFICIU), nota = grade(total), min = Math.max(1, Math.round((Date.now() - cur.start) / 60000));
   const s = load(), key = id(cur.n), prev = s[key];
-  s[key] = {best: Math.max(nota, prev ? prev.best : 0), last: nota, date: new Date().toISOString().slice(0, 10)};
+  s[key] = {best: Math.max(nota, prev ? prev.best : 0), last: nota, date: new Date().toISOString().slice(0, 10), g: [...reread.keys()]};  // g = lecțiile cu greșeli, pentru planul „Am test”
   save(s); drawGrid();
   [...grid.children].forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === cur.n));
   const msg = nota >= 9 ? 'Foarte bine! Știi unitatea.' : nota >= 7 ? 'Bine. Recitește ce ai greșit și încearcă un alt test.' : nota >= 5 ? 'Ai trecut, dar mai e de lucru: recitește lecțiile de mai jos.' : 'Încă nu. Recitește lecțiile de mai jos, apoi reia testul.';
@@ -128,7 +129,7 @@ function finish() {
   res.hidden = false;
   res.innerHTML = `<div class="nota"><span>Nota</span><b>${nota}</b></div><div><p><b>${esc(msg)}</b></p><p>Punctaj: ${fmt(pts)} p din 9 + 1 p din oficiu = <b>${fmt(total)}</b>. Ai lucrat cam ${min} ${min === 1 ? 'minut' : 'minute'}.${prev ? ` Nota ta cea mai bună la acest test: ${s[key].best}.` : ''}</p>` +
     (reread.size ? `<p>De recitit: ${[...reread.values()].map(L => `<a href="${esc(L.url)}">${esc(L.title)}</a>`).join(', ')}.</p>` : '') +
-    `<p class="tbtns"><button class="btn" data-act="again">Reia testul</button>${cur.n < D.tests.length ? `<button class="btn alt" data-act="next">Testul ${cur.n + 1}</button>` : ''}</p></div>`;
+    `<p class="tbtns"><button class="btn" data-act="again">Reia testul</button>${cur.n < D.tests.length ? `<button class="btn alt" data-act="next">Testul ${cur.n + 1}</button>` : ''}${dinPlan() ? '<a class="btn alt" href="../plan.html">Înapoi la planul tău</a>' : ''}</p></div>`;
   box.querySelector('.fin').hidden = true;
   res.scrollIntoView({behavior: 'smooth', block: 'start'});
 }

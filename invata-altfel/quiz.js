@@ -11,8 +11,13 @@ const addDays = n => { const d = new Date(); d.setDate(d.getDate() + n); return 
 const load = () => { try { return JSON.parse(localStorage.getItem(KEY) || '{}'); } catch (e) { return {}; } };
 const save = s => { try { localStorage.setItem(KEY, JSON.stringify(s)); } catch (e) {} };
 
-function record(id, ok) {
+/* devreme (planul „Am test”, plan.html): o întrebare știută, repetată înainte de data ei, nu urcă treapta, ca să nu dispară luni întregi după test */
+function record(id, ok, devreme) {
   const s = load(), r = s[id] || {b: 0};
+  if (devreme && ok && r.due > day()) {
+    r.seen = day(); s[id] = r; save(s);
+    return Math.max(1, Math.round((new Date(r.due + 'T12:00') - new Date(day() + 'T12:00')) / 864e5));
+  }
   r.b = ok ? Math.min(r.b + 1, STEPS.length - 1) : 0;
   const days = STEPS[r.b];
   r.due = addDays(days); r.seen = day();
@@ -77,8 +82,8 @@ function grade(box, it, b) {
   } else return null;
   return {ok, note};
 }
-function explain(box, it, r, href) {
-  const days = record(it.q.id, r.ok);
+function explain(box, it, r, href, devreme) {
+  const days = record(it.q.id, r.ok, devreme);
   box.classList.add('done');
   box.querySelector('.ex').innerHTML = `<b style="color:var(${r.ok ? '--good' : '--bad'})">${r.ok ? 'Corect.' : 'Nu chiar.'}</b> ${esc(r.note)} ${esc(it.q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
 }
@@ -98,9 +103,11 @@ function mcqMix(q) {
   return {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
 }
 
-/* items: [{q, lid}]; opts: {score, number, external (link to the lesson page instead of #section)} */
+/* items: [{q, lid}]; opts: {score, number, external (link to the lesson page instead of #section), devreme (vezi record)}.
+   Cu score, la final trimite „quiz-final” cu {good, total, rasp: [{lid, id, ok}]}. */
 function render(el, items, opts = {}) {
   let n = 0, good = 0;
+  const rasp = [];
   items = items.map((it, i) => ({...it, q: mcqMix(it.q), n: opts.number ? i + 1 : 0}));
   el.innerHTML = items.map(html).join('') + (opts.score ? '<p class="score" aria-live="polite"></p>' : '');
   el.onclick = ev => {
@@ -109,12 +116,13 @@ function render(el, items, opts = {}) {
     const it = items[+box.dataset.k], q = it.q;
     const r = grade(box, it, b); if (!r) return;
     const L = window.BANK[it.lid];
-    explain(box, it, r, opts.external ? `${L.url}#${q.sec}` : `#${q.sec}`);
+    explain(box, it, r, opts.external ? `${L.url}#${q.sec}` : `#${q.sec}`, opts.devreme);
     const ok = r.ok;
+    rasp.push({lid: it.lid, id: q.id, ok});
     n++; if (ok) good++;
     const sc = el.querySelector('.score');
     if (sc) sc.textContent = `Ai răspuns la ${n} din ${items.length}. Corecte: ${good}.` + (n === items.length ? (good === n ? ' Excelent!' : ' Întrebările greșite revin mâine la „Exersează”.') : '');
-    if (opts.score && n === items.length) document.dispatchEvent(new CustomEvent('quiz-final', {detail: {good, total: n}}));
+    if (opts.score && n === items.length) document.dispatchEvent(new CustomEvent('quiz-final', {detail: {good, total: n, rasp}}));
   };
 }
 
@@ -122,7 +130,7 @@ function render(el, items, opts = {}) {
 /* Misiunea „Verifică-te”: întrebările finale sunt lăcate ale unui seif. Răspuns corect = lăcat deschis; greșit = lăcatul rămâne
    stins (explicația se vede, iar întrebarea revine la repetare). Seiful se deschide la cel puțin 3/4 din lăcate, iar la toate apare sărbătoarea.
    „Altă rundă”: întrebări noi din aceeași lecție (cele de la „Verifică rapid”), apoi din alte lecții ale aceleiași unități, apoi, dacă nu mai sunt,
-   cele văzute deja; niciodată aceeași întrebare de două ori într-o rundă. Cel mai bun scor: localStorage 'la7-misiune' = {slug: {b: [corecte, total], r: runde, s: 1 dacă a avut seiful complet}}. */
+   cele văzute deja; niciodată aceeași întrebare de două ori într-o rundă. Cel mai bun scor: localStorage 'la7-misiune' = {slug: {b: [corecte, total], r: runde, u: [corecte, total] la ultima rundă, s: 1 dacă a avut seiful complet}}. */
 const MKEY = 'la7-misiune';
 const mload = () => { try { return JSON.parse(localStorage.getItem(MKEY) || '{}'); } catch (e) { return {}; } };
 const msave = s => { try { localStorage.setItem(MKEY, JSON.stringify(s)); } catch (e) {} };
@@ -199,7 +207,7 @@ function mission(el, lid) {
     const b = r.b || [-1, 1];
     const wasBest = good / n > b[0] / b[1];
     if (wasBest) r.b = [good, n];
-    r.r = (r.r || 0) + 1; if (full) r.s = 1;
+    r.r = (r.r || 0) + 1; r.u = [good, n]; if (full) r.s = 1;
     msave(s);
     const mq = el.querySelector('.mis-q');
     mq.innerHTML = '';
