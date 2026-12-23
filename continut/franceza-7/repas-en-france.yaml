@@ -1,0 +1,95 @@
+slug: repas-en-france
+titlu: "Je m'informe : Le repas en France"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 10 din 11"
+intrebare: "Ce pui pe masă la un mic dejun franțuzesc „clasic” și când mănâncă francezii viennoiserii?"
+intro: "Rubrica *Je m'informe*: **Le repas en France**: cum arată micul dejun tradițional (băutură caldă, produs lactat, cereale, ceva dulce, fruct) și cum se organizează mesele zilei."
+durata: cam 20 de minute
+descriere: "Masa în Franța, clasa a VII-a: le petit déjeuner français, tartines, croissants, café, jus d'orange, les repas en France, ce spune manualul și ce se știe, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">☕</text><text x="290" y="150" font-size="90" text-anchor="middle">🥖</text><text x="110" y="300" font-size="90" text-anchor="middle">🍊</text><text x="290" y="300" font-size="90" text-anchor="middle">🥐</text></svg>
+ghiceste:
+  intrebare: "Care e băutura cea mai tipică la micul dejun francez?"
+  variante: "a) cafeaua, ciocolata caldă sau ceaiul · b) berea · c) laptele rece"
+  raspuns: |
+    **a) cafeaua, ciocolata caldă sau ceaiul.** Micul dejun clasic are o băutură caldă, un produs lactat, ceva din cereale, ceva dulce și un fruct sau suc.
+sectiuni:
+- id: petit-dejeuner
+  titlu: "Le petit déjeuner"
+  toc: Micul dejun
+  md: |
+    :::cards
+    **une boisson chaude** *du café, du chocolat, du thé*
+    **un produit laitier** *du lait, du yaourt, du fromage blanc*
+    **un produit céréalier** *du pain, des céréales, des viennoiseries*
+    **un produit sucré** *de la confiture, du miel*
+    **un fruit ou un jus** *une orange, du jus d'orange*
+    :::
+
+    Mulți francezi mănâncă **des tartines** (felii de pâine cu unt sau dulceață), uneori înmuiate în cafea sau în lapte. **Les viennoiseries** (croissants, pains au chocolat) sunt, de obicei, pentru **weekend** sau ocazii speciale.
+
+    :::test
+    Manualul spune că francezii mănâncă viennoiserii mai ales la weekend și că jus d'orange, café și croissants sunt „emblema” micului dejun francez.
+    ---
+    E o generalizare: obiceiurile diferă de la familie la familie (mulți iau doar cafea sau cereale). La test scrii ce spune manualul, dar știi că e o **tendință**, nu o regulă.
+    :::
+
+    [[lab petit]]
+
+    [[mini]]
+- id: repas
+  titlu: "Les repas"
+  toc: Mesele
+  md: |
+    În Franța, masa e împărțită, de obicei, în **trei mese principale** (*petit déjeuner, déjeuner, dîner*), plus **le goûter** la copii. Prânzul se ia, în general, în jurul prânzului (*à midi*), iar cina seara, mai devreme decât în alte țări. (Orele diferă de la o familie la alta.)
+
+    :::rezolvat Exemplu rezolvat: ce lipsește?
+    Un mic dejun cu *du pain, du beurre, du café*: ce categorie de aliment lipsește din lista manualului (băutură caldă, lactat, cereale, dulce, fruct)?
+    - Băutură caldă: *du café* ✓.
+    - Cereale: *du pain* ✓.
+    - Lactat: *du beurre* ✓ (unt = produs lactat).
+    - Lipsesc: dulce și fruct.
+    - Răspuns: **un produit sucré și un fruit**.
+    :::
+
+    :::randul Rândul tău: categoria
+    În ce categorie intră *du chocolat chaud* ? (două cuvinte: ex. „une boisson …”)
+    raspuns: une boisson chaude / boisson chaude
+    indiciu: E o băutură și e fierbinte.
+    rezolvare: **une boisson chaude**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Micul dejun clasic: **boisson chaude, produit laitier, produit céréalier, produit sucré, fruit/jus**."
+- "**Une tartine** = felie de pâine cu unt sau dulceață."
+- "**Les viennoiseries** = mai ales la **weekend**."
+- "Mese: **petit déjeuner, déjeuner, dîner** (+ **goûter**)."
+- "Manualul generalizează: sunt **tendințe**."
+greseli:
+- ["les français mangent des croissants zilnic", "de obicei **la weekend**"]
+- ["du chocolat = băutură rece", "*du chocolat chaud* = ciocolată caldă"]
+- ["le goûter = cina", "*le goûter* = gustarea"]
+glosar:
+- ["une tartine", "o felie de pâine cu unt"]
+- ["une viennoiserie", "un produs de patiserie"]
+- ["un produit laitier", "un produs lactat"]
+- ["un produit céréalier", "un produs din cereale"]
+- ["le fromage blanc", "brânză proaspătă (fromage blanc)"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je m'informe : Le repas en France”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["lire-routines.html", "Lecția anterioară: Je lis et je comprends : des journées bien remplies"]
+- ["projet-menu.html", "Lecția următoare: Projet de groupe : un menu français"]
+intrebari:
+- {"id": "f2j-m1", "at": "petit-dejeuner", "sec": "petit-dejeuner", "t": "mcq", "q": "O „tartine” este:", "o": ["o felie de pâine cu unt sau dulceață", "un croissant", "o supă", "un fruct"], "a": 0, "e": "Tartină."}
+- {"id": "f2j-m2", "at": "petit-dejeuner", "sec": "petit-dejeuner", "t": "mcq", "q": "Viennoiseriile se mănâncă, de obicei:", "o": ["la weekend", "zilnic", "noaptea", "la cină"], "a": 0, "e": "Weekend."}
+- {"id": "f2j-m3", "at": "repas", "sec": "repas", "t": "mcq", "q": "„Du café” e:", "o": ["o băutură caldă", "un lactat", "un fruct", "un dulce"], "a": 0, "e": "Boisson chaude."}
+- {"id": "f2j-m4", "at": "repas", "sec": "repas", "t": "tf", "q": "Micul dejun are cinci categorii de aliment.", "a": true, "e": "Cinq."}
+- {"id": "f2j-1", "at": "final", "sec": "petit-dejeuner", "t": "mcq", "q": "„Un produit laitier” este:", "o": ["du yaourt", "du pain", "du miel", "du café"], "a": 0, "e": "Yaourt."}
+- {"id": "f2j-2", "at": "final", "sec": "petit-dejeuner", "t": "mcq", "q": "Produs din cereale:", "o": ["du pain", "du lait", "de la confiture", "du jus"], "a": 0, "e": "Pain."}
+- {"id": "f2j-3", "at": "final", "sec": "petit-dejeuner", "t": "mcq", "q": "Produs dulce:", "o": ["de la confiture", "du pain", "du lait", "du café"], "a": 0, "e": "Confiture."}
+- {"id": "f2j-4", "at": "final", "sec": "petit-dejeuner", "t": "match", "q": "Asociază.", "pairs": [["du thé", "boisson chaude"], ["du fromage blanc", "produit laitier"], ["des céréales", "produit céréalier"], ["du miel", "produit sucré"]], "e": "Categorii."}
+- {"id": "f2j-5", "at": "final", "sec": "petit-dejeuner", "t": "tf", "q": "Francezii înmoaie uneori tartina în cafea.", "a": true, "e": "Trempent."}
+- {"id": "f2j-6", "at": "final", "sec": "repas", "t": "tf", "q": "Viennoiseriile se mănâncă în fiecare zi (după manual).", "a": false, "e": "Weekend."}
+- {"id": "f2j-7", "at": "final", "sec": "repas", "t": "mcq", "q": "Care e „emblema” micului dejun francez (manual)?", "o": ["croissants, jus d'orange, café", "supă, cartofi", "pizza, cola", "paste, vin"], "a": 0, "e": "Emblematice."}
+- {"id": "f2j-8", "at": "final", "sec": "repas", "t": "tf", "q": "Obiceiurile alimentare diferă de la familie la familie.", "a": true, "e": "Tendință."}

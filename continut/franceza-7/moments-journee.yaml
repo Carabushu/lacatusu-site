@@ -1,0 +1,92 @@
+slug: moments-journee
+titlu: "Situer dans le temps : les moments de la journée"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 2 din 11"
+intrebare: "Cum spui în franceză „dimineața”, „la prânz”, „după-amiaza”, „seara” și „la miezul nopții”?"
+intro: "Rubrica *Je pratique* (1): **momentele zilei** (*le matin, midi, l'après-midi, le soir, la nuit, minuit*) și cuvintele care le leagă de ore: **avant, après, vers**."
+durata: cam 20 de minute
+descriere: "Momentele zilei în franceză, clasa a VII-a: le matin, midi, l'après-midi, le soir, la nuit, minuit, avant, après, vers, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🌅</text><text x="290" y="150" font-size="90" text-anchor="middle">☀️</text><text x="110" y="300" font-size="90" text-anchor="middle">🌆</text><text x="290" y="300" font-size="90" text-anchor="middle">🌙</text></svg>
+ghiceste:
+  intrebare: "Cum spui „la prânz”?"
+  variante: "a) à midi · b) au midi · c) dans midi"
+  raspuns: |
+    **a) à midi.** *Midi* (12:00) are *à*; *minuit* (00:00) la fel: *à minuit*.
+sectiuni:
+- id: moments
+  titlu: "Les moments de la journée"
+  toc: Momentele
+  md: |
+    | Franceză | Română | Exemplu |
+    |---|---|---|
+    | **le matin** | dimineața | *Le matin, je me lève à 7 h.* |
+    | **midi** | prânz (12:00) | *À midi, je déjeune.* |
+    | **l'après-midi** | după-amiaza | *L'après-midi, j'ai sport.* |
+    | **le soir** | seara | *Le soir, je regarde un film.* |
+    | **la nuit** | noaptea | *La nuit, je dors.* |
+    | **minuit** | miezul nopții | *Je me couche avant minuit.* |
+
+    **avant** (înainte de), **après** (după), **vers** (în jur de): *Je dîne **vers** 19 heures. **Après** les cours, je rentre.*
+
+    **Atenție:** *le matin* = în fiecare dimineață; *ce matin* = azi-dimineață.
+
+    [[lab moments]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: avant, après sau vers ?
+    Completează: *Je me couche ___ minuit, à 23 h 30.*
+    - 23:30 vine **înainte** de miezul nopții.
+    - Cuvântul potrivit: *avant*.
+    - Răspuns: *Je me couche **avant** minuit.*
+    :::
+
+    :::randul Rândul tău: avant, après, vers
+    Completează: *Je rentre à la maison ___ les cours, à 14 h 30.* (după)
+    raspuns: après
+    indiciu: După = opusul lui *avant*.
+    rezolvare: *Je rentre **après** les cours.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Momente: **le matin, midi, l'après-midi, le soir, la nuit, minuit**."
+- "**À midi, à minuit**; **le matin, le soir**."
+- "**avant** = înainte, **après** = după, **vers** = în jur de."
+- "**Ce matin** = azi-dimineață; **le matin** = obișnuit."
+- "**Avant minuit**, **vers 8 h**, **après les cours**."
+greseli:
+- ["au midi", "*à midi*"]
+- ["dans le matin", "*le matin*"]
+- ["vers de 8 h", "*vers 8 h*"]
+glosar:
+- ["le matin", "dimineața"]
+- ["midi", "prânzul (12:00)"]
+- ["l'après-midi", "după-amiaza"]
+- ["le soir", "seara"]
+- ["la nuit", "noaptea"]
+- ["minuit", "miezul nopții"]
+- ["avant", "înainte de"]
+- ["après", "după"]
+- ["vers", "în jur de"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je pratique : Situer dans le temps”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["a-la-cantine.html", "Lecția anterioară: Je repère : À la cantine"]
+- ["raconter-journee.html", "Lecția următoare: Raconter sa journée au présent"]
+intrebari:
+- {"id": "f2b-m1", "at": "moments", "sec": "moments", "t": "mcq", "q": "Dimineața:", "o": ["le matin", "le soir", "la nuit", "midi"], "a": 0, "e": "Matin."}
+- {"id": "f2b-m2", "at": "moments", "sec": "moments", "t": "mcq", "q": "Miezul nopții:", "o": ["minuit", "midi", "le matin", "le soir"], "a": 0, "e": "Minuit."}
+- {"id": "f2b-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Je dîne ___ 19 heures.” (în jur de)", "o": ["vers", "avant", "après", "dans"], "a": 0, "e": "Vers."}
+- {"id": "f2b-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Après” înseamnă „înainte de”.", "a": false, "e": "După."}
+- {"id": "f2b-1", "at": "final", "sec": "moments", "t": "mcq", "q": "Cum spui „la prânz”?", "o": ["à midi", "au midi", "le midi", "dans midi"], "a": 0, "e": "À midi."}
+- {"id": "f2b-2", "at": "final", "sec": "moments", "t": "mcq", "q": "Seara:", "o": ["le soir", "le matin", "midi", "minuit"], "a": 0, "e": "Soir."}
+- {"id": "f2b-3", "at": "final", "sec": "moments", "t": "mcq", "q": "„L'après-midi” este:", "o": ["după-amiaza", "dimineața", "noaptea", "seara"], "a": 0, "e": "Après-midi."}
+- {"id": "f2b-4", "at": "final", "sec": "moments", "t": "match", "q": "Asociază.", "pairs": [["le matin", "dimineața"], ["midi", "prânz"], ["le soir", "seara"], ["minuit", "miezul nopții"]], "e": "Momente."}
+- {"id": "f2b-5", "at": "final", "sec": "moments", "t": "tf", "q": "„Ce matin” înseamnă „în fiecare dimineață”.", "a": false, "e": "Azi-dimineață."}
+- {"id": "f2b-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Je me couche ___ minuit.” (înainte)", "o": ["avant", "après", "vers", "dans"], "a": 0, "e": "Avant."}
+- {"id": "f2b-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Après les cours” înseamnă:", "o": ["după ore", "înainte de ore", "în timpul orelor", "fără ore"], "a": 0, "e": "Après."}
+- {"id": "f2b-8", "at": "final", "sec": "pratique", "t": "tf", "q": "Spui „à minuit”.", "a": true, "e": "À minuit."}

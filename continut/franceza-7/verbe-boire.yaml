@@ -1,0 +1,90 @@
+slug: verbe-boire
+titlu: "Le présent du verbe « boire »"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 8 din 11"
+intrebare: "Cum spui „beau apă”, „bem suc” și „ei nu beau cafea”?"
+intro: "Rubrica *Je m'entraîne en grammaire* (3): verbul **boire** (a bea) la prezent: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*. Verb neregulat: tulpina se schimbă (**boi- / buv-**)."
+durata: cam 20 de minute
+descriere: "Verbul boire la prezent în franceză, clasa a VII-a: je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent, negație, întrebare, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🥤</text><text x="290" y="150" font-size="90" text-anchor="middle">☕</text><text x="110" y="300" font-size="90" text-anchor="middle">💧</text><text x="290" y="300" font-size="90" text-anchor="middle">🍹</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Voi beți apă”?"
+  variante: "a) Vous buvez de l'eau. · b) Vous boivez de l'eau. · c) Vous bois de l'eau."
+  raspuns: |
+    **a) Vous buvez de l'eau.** La *nous* și *vous* tulpina e **buv-**; la *ils* e **boiv-**.
+sectiuni:
+- id: conjugaison
+  titlu: "La conjugaison"
+  toc: Conjugarea
+  md: |
+    | Pronume | boire | Exemplu |
+    |---|---|---|
+    | je | **bois** | *Je bois une tasse de café.* |
+    | tu | **bois** | *Tu bois du thé au citron.* |
+    | il / elle / on | **boit** | *Il boit du coca.* |
+    | nous | **buvons** | *Nous buvons de l'eau minérale.* |
+    | vous | **buvez** | *Vous buvez de la limonade.* |
+    | ils / elles | **boivent** | *Ils boivent du jus de fruits.* |
+
+    **Negația:** *Je ne bois pas de café.* (**de** după negație, ca la partitiv)
+    **Întrebarea:** *Bois-tu du thé ?* / *Est-ce que tu bois du thé ?*
+
+    Tulpini: **boi-** (je, tu, il, ils: boivent) și **buv-** (nous, vous).
+
+    [[lab boire]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: conjugă
+    Completează: *Ils ___ de la limonade.*
+    - *Ils* → forma de plural la *boire*.
+    - Aici tulpina e *boiv-*: *boivent*.
+    - Răspuns: *Ils **boivent** de la limonade.*
+    :::
+
+    :::randul Rândul tău: forma verbului
+    Completează: *Nous ___ de l'eau fraîche.*
+    raspuns: buvons
+    indiciu: Cu *nous*, tulpina e *buv-*.
+    rezolvare: *Nous **buvons** de l'eau fraîche.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**boire**: **bois, bois, boit, buvons, buvez, boivent**."
+- "Tulpini: **boi-** (je/tu/il) și **buv-** (nous/vous); **ils boivent**."
+- "Negația: **ne bois pas de**."
+- "Întrebare: **Bois-tu… ?**"
+- "Băuturi: **de l'eau, du jus, du lait, du thé**."
+greseli:
+- ["il bois", "*il **boit***"]
+- ["nous boivons", "*nous **buvons***"]
+- ["ils boient", "*ils **boivent***"]
+glosar:
+- ["boire", "a bea"]
+- ["je bois", "beau"]
+- ["nous buvons", "bem"]
+- ["ils boivent", "ei beau"]
+- ["une boisson", "o băutură"]
+- ["de l'eau minérale", "apă minerală"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je m'entraîne en grammaire : Le présent du verbe boire”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["adjectifs-indefinis.html", "Lecția anterioară: Les adjectifs indéfinis : tout, chaque"]
+- ["lire-routines.html", "Lecția următoare: Je lis et je comprends : des journées bien remplies"]
+intrebari:
+- {"id": "f2h-m1", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Il ___ du lait.”", "o": ["boit", "bois", "boivent", "buvons"], "a": 0, "e": "Boit."}
+- {"id": "f2h-m2", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Nous ___ de l'eau.”", "o": ["buvons", "boivons", "bois", "boit"], "a": 0, "e": "Buvons."}
+- {"id": "f2h-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Ils ___ du jus.”", "o": ["boivent", "buvent", "boit", "bois"], "a": 0, "e": "Boivent."}
+- {"id": "f2h-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Je ne bois pas de café.”", "a": true, "e": "Pas de."}
+- {"id": "f2h-1", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Tu ___ du thé.”", "o": ["bois", "boit", "buvez", "boivent"], "a": 0, "e": "Bois."}
+- {"id": "f2h-2", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Vous ___ de la limonade.”", "o": ["buvez", "boivez", "bois", "boivent"], "a": 0, "e": "Buvez."}
+- {"id": "f2h-3", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Elle ___ de l'eau.”", "o": ["boit", "bois", "buvons", "boivent"], "a": 0, "e": "Boit."}
+- {"id": "f2h-4", "at": "final", "sec": "conjugaison", "t": "match", "q": "Asociază.", "pairs": [["je", "bois"], ["il", "boit"], ["nous", "buvons"], ["ils", "boivent"]], "e": "Boire."}
+- {"id": "f2h-5", "at": "final", "sec": "conjugaison", "t": "tf", "q": "„Ils buvent” e forma corectă.", "a": false, "e": "Boivent."}
+- {"id": "f2h-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "Negația corectă:", "o": ["Je ne bois pas de lait.", "Je ne bois pas du lait.", "Je bois ne pas lait.", "Je pas bois de lait."], "a": 0, "e": "Pas de."}
+- {"id": "f2h-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "Întrebare:", "o": ["Bois-tu du thé ?", "Tu bois-tu thé ?", "Boit tu thé ?", "Bois du thé tu ?"], "a": 0, "e": "Inversiune."}
+- {"id": "f2h-8", "at": "final", "sec": "pratique", "t": "tf", "q": "La „nous” și „vous” tulpina e buv-.", "a": true, "e": "Buv-."}

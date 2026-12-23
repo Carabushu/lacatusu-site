@@ -1,0 +1,95 @@
+slug: a-la-cantine
+titlu: "Je repère : À la cantine"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 1 din 11"
+intrebare: "Ce comanzi la cantină la prânz, când ai doar 20 de minute?"
+intro: "Prima lecție a unității 2, rubrica *Je repère*: înțelegi un dialog de la **cantina școlii**: ora, meniul, **ce preferă fiecare** și ce fac după-amiază. Vocabular: *la cantine, l'entrée, le plat, le dessert*."
+durata: cam 20 de minute
+descriere: "La cantină în franceză, clasa a VII-a: la cantine, le menu, une salade, un yaourt, je préfère, vrai ou faux, dialog și exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🍽️</text><text x="290" y="150" font-size="90" text-anchor="middle">🥗</text><text x="110" y="300" font-size="90" text-anchor="middle">🥛</text><text x="290" y="300" font-size="90" text-anchor="middle">⏰</text></svg>
+ghiceste:
+  intrebare: "Cum spui că preferi peștele?"
+  variante: "a) Je préfère le poisson. · b) Je préfère du poisson. · c) Je préfère de poisson."
+  raspuns: |
+    **a) Je préfère le poisson.** După *préférer* (a prefera) folosești articolul hotărât: *le poisson*.
+sectiuni:
+- id: menu
+  titlu: "Le menu de la cantine"
+  toc: Meniul
+  md: |
+    :::cards
+    **l'entrée** *une salade verte, une soupe, une salade de crudités*
+    **le plat principal** *du poulet rôti, du poisson, des pâtes*
+    **le fromage** *du camembert, du yaourt nature*
+    **le dessert** *un fruit, une crêpe, un yaourt aux cerises*
+    **la boisson** *de l'eau, du jus de fruits*
+    :::
+
+    **Cuvinte:** *la cantine* (cantina), *la cafétéria*, *le restaurant*, *se dépêcher* (a se grăbi), *avoir faim* (a-i fi foame).
+
+    [[lab cantine]]
+
+    [[mini]]
+- id: dialogue
+  titlu: "Un dialogue"
+  toc: Dialogul
+  md: |
+    Un dialog scris de noi:
+
+    - *Léa : Il est midi et quart ! On va à la cantine ?*
+    - *Tom : Oui, je me dépêche, parce que j'ai entraînement à treize heures.*
+    - *Léa : Que prends-tu ? Moi, je préfère le poulet rôti.*
+    - *Tom : Je prends une salade de crudités, puis du poisson. Et comme dessert, un yaourt aux fruits.*
+    - *Léa : Moi, de l'eau. Et toi ?*
+    - *Tom : Du jus d'orange. Ce soir, on va chez Mina pour son anniversaire.*
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Tom se dépêche parce qu'il a entraînement.*
+    - În dialog: *je me dépêche, parce que j'ai entraînement à treize heures*.
+    - Afirmația e identică cu textul.
+    - Răspuns: **adevărat**.
+    :::
+
+    :::randul Rândul tău: ce bea Tom?
+    Ce bea Tom la cantină? Răspunde cu două cuvinte, de exemplu *du jus …*.
+    raspuns: du jus d'orange / jus d'orange
+    indiciu: Léa bea apă; Tom altceva.
+    rezolvare: Tom bea **du jus d'orange**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Masa de prânz: **l'entrée, le plat principal, le fromage, le dessert**."
+- "**La cantine** = cantina școlii; **se dépêcher** = a se grăbi."
+- "Preferințe: **Je préfère + articol hotărât**: *le poulet*."
+- "Ora: **Il est midi et quart.**"
+- "Comanda: **Je prends…**, **comme dessert…**"
+greseli:
+- ["Je préfère du poulet.", "*Je préfère **le** poulet.*"]
+- ["Je me dépêche parce j'ai…", "*Je me dépêche parce **que**…*"]
+- ["à midi et quarte", "*midi et **quart***"]
+glosar:
+- ["la cantine", "cantina școlii"]
+- ["une entrée", "un aperitiv"]
+- ["un plat principal", "felul principal"]
+- ["un dessert", "desert"]
+- ["se dépêcher", "a se grăbi"]
+- ["préférer", "a prefera"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je repère”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["evaluation-1-delf-a2.html", "Evaluare: Évaluation 1"]
+- ["moments-journee.html", "Lecția următoare: Situer dans le temps : les moments de la journée"]
+intrebari:
+- {"id": "f2a-m1", "at": "menu", "sec": "menu", "t": "mcq", "q": "„Le dessert” este:", "o": ["desertul", "aperitivul", "felul principal", "băutura"], "a": 0, "e": "Dessert."}
+- {"id": "f2a-m2", "at": "menu", "sec": "menu", "t": "mcq", "q": "„Se dépêcher” înseamnă:", "o": ["a se grăbi", "a se odihni", "a mânca", "a pleca"], "a": 0, "e": "Se grăbi."}
+- {"id": "f2a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Tom are antrenament la ora 13.", "a": true, "e": "À treize heures."}
+- {"id": "f2a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce preferă Léa?", "o": ["le poulet rôti", "le poisson", "les pâtes", "la soupe"], "a": 0, "e": "Poulet rôti."}
+- {"id": "f2a-1", "at": "final", "sec": "menu", "t": "mcq", "q": "„Une entrée” este:", "o": ["un aperitiv", "un desert", "o băutură", "un cuțit"], "a": 0, "e": "Entrée."}
+- {"id": "f2a-2", "at": "final", "sec": "menu", "t": "mcq", "q": "„La cantine” este:", "o": ["cantina școlii", "biblioteca", "curtea", "sala de sport"], "a": 0, "e": "Cantine."}
+- {"id": "f2a-3", "at": "final", "sec": "menu", "t": "mcq", "q": "„Il est midi et quart” înseamnă:", "o": ["e prânzul și un sfert", "e miezul nopții", "e ora 12 fix", "e 11 fără un sfert"], "a": 0, "e": "12:15."}
+- {"id": "f2a-4", "at": "final", "sec": "menu", "t": "match", "q": "Asociază.", "pairs": [["le dessert", "un yaourt aux cerises"], ["le plat principal", "du poulet rôti"], ["l'entrée", "une salade verte"], ["la boisson", "de l'eau"]], "e": "Meniul."}
+- {"id": "f2a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Tom bea apă.", "a": false, "e": "Jus d'orange."}
+- {"id": "f2a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Unde merg seara?", "o": ["la ziua lui Mina", "la cinema", "la școală", "la bunici"], "a": 0, "e": "Anniversaire."}
+- {"id": "f2a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Cum spui „Eu prefer…”?", "o": ["Je préfère", "Je préfères", "Je préférons", "Je préféré"], "a": 0, "e": "Je préfère."}
+- {"id": "f2a-8", "at": "final", "sec": "menu", "t": "tf", "q": "„Un yaourt” e un produs lactat.", "a": true, "e": "Lactat."}

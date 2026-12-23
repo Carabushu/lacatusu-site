@@ -1,0 +1,92 @@
+slug: activites-quotidiennes
+titlu: "Les activités quotidiennes"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 5 din 11"
+intrebare: "Cum spui în franceză „mă trezesc, mă spăl, mă îmbrac, mă culc”?"
+intro: "Rubrica *Je découvre les mots* (2): **activitățile de zi cu zi** (*se réveiller, se lever, se laver, s'habiller, prendre le petit déjeuner, se coucher…*) și **întrebările** despre rutina ta."
+durata: cam 20 de minute
+descriere: "Activități zilnice în franceză, clasa a VII-a: se réveiller, se lever, se laver, s'habiller, se brosser les dents, se coucher, rutină, întrebări, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">⏰</text><text x="290" y="150" font-size="90" text-anchor="middle">🪥</text><text x="110" y="300" font-size="90" text-anchor="middle">👕</text><text x="290" y="300" font-size="90" text-anchor="middle">🛏️</text></svg>
+ghiceste:
+  intrebare: "Cum spui „mă îmbrac”?"
+  variante: "a) je m'habille · b) j'habille · c) je habille"
+  raspuns: |
+    **a) je m'habille.** Verbele de rutină sunt **pronominale**: *me / m'* înaintea vocalei sau a lui *h* mut.
+sectiuni:
+- id: routine
+  titlu: "La routine"
+  toc: Rutina
+  md: |
+    :::cards
+    **se réveiller** *Je me réveille à 7 h.* (a se trezi)
+    **se lever** *Je me lève tout de suite.* (a se da jos din pat)
+    **se laver / faire sa toilette** *Je me lave, je me brosse les dents.*
+    **s'habiller** *Je m'habille et je prends mon petit déjeuner.*
+    **quitter la maison** *Je quitte la maison à 7 h 30.* (a pleca de acasă)
+    **rentrer** *Je rentre à 14 h.* (a se întoarce acasă)
+    **faire ses devoirs** *Je fais mes devoirs l'après-midi.*
+    **se coucher** *Je me couche vers 22 h.*
+    :::
+
+    **Întrebări utile:** *À quelle heure te lèves-tu ? À quelle heure vas-tu au collège ? Que fais-tu après les cours ? À quelle heure te couches-tu ?*
+
+    [[lab routine]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: ordinea logică
+    Care activitate vine înaintea celorlalte: *s'habiller*, *se lever*, *se réveiller* ?
+    - Mai întâi te trezești.
+    - Apoi te dai jos din pat.
+    - Apoi te îmbraci.
+    - Răspuns: **se réveiller**.
+    :::
+
+    :::randul Rândul tău: verbul
+    Completează: *Le soir, je ___ vers 22 h.* (mă culc, un verb pronominal, forma cu *me*: ex. „me …”)
+    raspuns: me couche
+    indiciu: A se culca = *se coucher*.
+    rezolvare: *Je **me couche** vers 22 h.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Rutina: **se réveiller, se lever, se laver, s'habiller, se coucher**."
+- "**Quitter la maison**, **rentrer**, **faire ses devoirs**."
+- "Verbele de rutină sunt **pronominale**: **je me lève**."
+- "Ora: **À quelle heure te lèves-tu ?**"
+- "**Faire sa toilette** = a se spăla (complet)."
+greseli:
+- ["je lève", "*je **me** lève*"]
+- ["je me habille", "*je **m'**habille*"]
+- ["je me brosse les dents (fără pronume)", "*je **me** brosse les dents*"]
+glosar:
+- ["se réveiller", "a se trezi"]
+- ["se lever", "a se da jos din pat"]
+- ["se laver", "a se spăla"]
+- ["s'habiller", "a se îmbrăca"]
+- ["se coucher", "a se culca"]
+- ["quitter la maison", "a pleca de acasă"]
+- ["rentrer", "a se întoarce acasă"]
+- ["faire ses devoirs", "a face temele"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je découvre les mots (2)”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["repas-journee.html", "Lecția anterioară: Les repas de la journée"]
+- ["verbes-pronominaux.html", "Lecția următoare: Le présent des verbes pronominaux en -er"]
+intrebari:
+- {"id": "f2e-m1", "at": "routine", "sec": "routine", "t": "mcq", "q": "„Se réveiller” înseamnă:", "o": ["a se trezi", "a se culca", "a se spăla", "a pleca"], "a": 0, "e": "Se trezi."}
+- {"id": "f2e-m2", "at": "routine", "sec": "routine", "t": "mcq", "q": "„Je ___ habille.”", "o": ["m'", "me", "te", "se"], "a": 0, "e": "M'habille."}
+- {"id": "f2e-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "Prima activitate a zilei:", "o": ["se réveiller", "se coucher", "dîner", "faire ses devoirs"], "a": 0, "e": "Trezire."}
+- {"id": "f2e-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Je me couche” înseamnă „mă culc”.", "a": true, "e": "Culc."}
+- {"id": "f2e-1", "at": "final", "sec": "routine", "t": "mcq", "q": "„Quitter la maison” înseamnă:", "o": ["a pleca de acasă", "a intra acasă", "a curăța casa", "a cumpăra o casă"], "a": 0, "e": "Quitter."}
+- {"id": "f2e-2", "at": "final", "sec": "routine", "t": "mcq", "q": "„Rentrer” înseamnă:", "o": ["a se întoarce acasă", "a ieși", "a mânca", "a dormi"], "a": 0, "e": "Rentrer."}
+- {"id": "f2e-3", "at": "final", "sec": "routine", "t": "mcq", "q": "Cum spui „fac temele”?", "o": ["je fais mes devoirs", "je me devoirs", "je suis devoirs", "je vais devoirs"], "a": 0, "e": "Faire."}
+- {"id": "f2e-4", "at": "final", "sec": "routine", "t": "match", "q": "Asociază.", "pairs": [["se lever", "a se da jos din pat"], ["se laver", "a se spăla"], ["s'habiller", "a se îmbrăca"], ["se coucher", "a se culca"]], "e": "Rutina."}
+- {"id": "f2e-5", "at": "final", "sec": "routine", "t": "tf", "q": "„Je lève à 7 h” e corect.", "a": false, "e": "Je me lève."}
+- {"id": "f2e-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "„À quelle heure te lèves-tu ?” întreabă:", "o": ["ora trezirii", "ora cinei", "ora plecării la școală", "ora somnului"], "a": 0, "e": "Lever."}
+- {"id": "f2e-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Faire sa toilette” înseamnă:", "o": ["a se spăla și a se pregăti", "a găti", "a cumpăra", "a juca"], "a": 0, "e": "Toilette."}
+- {"id": "f2e-8", "at": "final", "sec": "pratique", "t": "tf", "q": "Cu „je” și verb pronominal vocalic: „je m'habille”.", "a": true, "e": "M'."}

@@ -1,0 +1,98 @@
+slug: verbes-pronominaux
+titlu: "Le présent des verbes pronominaux en -er"
+eticheta: "Limba franceză · Unitatea 2 · Lecția 6 din 11"
+intrebare: "De ce spui „je me lève”, dar „il se lève” și „nous nous levons”?"
+intro: "Rubrica *Je m'entraîne en grammaire* (1): **verbele pronominale în -er** la prezent: pronumele *me, te, se, nous, vous, se* stă **înaintea verbului** și arată că acțiunea se întoarce asupra subiectului."
+durata: cam 20 de minute
+descriere: "Verbe pronominale la prezent în franceză, clasa a VII-a: se préparer, s'amuser, je me lève, nous nous couchons, negație și întrebare, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🪞</text><text x="290" y="150" font-size="90" text-anchor="middle">🪥</text><text x="110" y="300" font-size="90" text-anchor="middle">🛌</text><text x="290" y="300" font-size="90" text-anchor="middle">👟</text></svg>
+ghiceste:
+  intrebare: "Care e forma corectă?"
+  variante: "a) Nous nous préparons. · b) Nous préparons nous. · c) Nous se préparons."
+  raspuns: |
+    **a) Nous nous préparons.** Pronumele reflexiv stă înaintea verbului și are aceeași persoană ca subiectul.
+sectiuni:
+- id: conjugaison
+  titlu: "La conjugaison"
+  toc: Conjugarea
+  md: |
+    | Subiect | se préparer | s'amuser |
+    |---|---|---|
+    | je | **me** prépare | **m'**amuse |
+    | tu | **te** prépares | **t'**amuses |
+    | il / elle / on | **se** prépare | **s'**amuse |
+    | nous | **nous** préparons | **nous** amusons |
+    | vous | **vous** préparez | **vous** amusez |
+    | ils / elles | **se** préparent | **s'**amusent |
+
+    **Negația:** *ne* + pronume + verb + *pas*: *Je **ne me** prépare **pas**.* *Nous **ne nous** amusons **pas**.*
+    **Întrebarea (inversiune):** *Te prépares-tu ?* *Vous amusez-vous ?*; sau cu *est-ce que*: *Est-ce que tu te prépares ?*
+
+    **Atenție la verbele cu schimbări:** *se lever → je me lève, nous nous levons*.
+
+    :::ordine Cuvinte în ordine: verbe pronominal
+    mod: cuvinte
+    limba: fr
+    - Je / ne / me / lève / pas / tôt. || Ne + pronume + verb + pas. || Nu mă trezesc devreme.
+    - Nous / ne / nous / couchons / pas / tard. || Nous nous. || Nu ne culcăm târziu.
+    - Elle / se / dépêche / pour / arriver / à l'heure. || Se + verb. || Ea se grăbește ca să ajungă la timp.
+    :::
+
+    [[lab pronominaux]]
+
+    [[mini]]
+- id: pratique
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: pronumele
+    Completează: *Marie et Gabriel ___ marient dimanche.*
+    - Subiectul: *Marie et Gabriel* = *ils*.
+    - Cu *ils* pronumele e *se*.
+    - Răspuns: *Marie et Gabriel **se** marient dimanche.*
+    :::
+
+    :::randul Rândul tău: pronumele
+    Completează: *Tu ___ promènes dans le parc.*
+    raspuns: te
+    indiciu: Cu *tu* pronumele e *te*.
+    rezolvare: *Tu **te** promènes dans le parc.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Pronume reflexive: **me, te, se, nous, vous, se**."
+- "Pronumele stă **înaintea verbului**: **je me prépare**."
+- "Înaintea vocalei: **m', t', s'**: **je m'amuse**."
+- "Negația: **ne + pronume + verb + pas**."
+- "Întrebare: **Te prépares-tu ?** / **Est-ce que tu te prépares ?**"
+greseli:
+- ["Je prépare me.", "*Je **me** prépare.*"]
+- ["Nous se couchons.", "*Nous **nous** couchons.*"]
+- ["Je ne prépare pas me.", "*Je **ne me** prépare **pas**.*"]
+glosar:
+- ["un verbe pronominal", "un verb reflexiv"]
+- ["se préparer", "a se pregăti"]
+- ["s'amuser", "a se distra"]
+- ["se dépêcher", "a se grăbi"]
+- ["se reposer", "a se odihni"]
+- ["se promener", "a se plimba"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 2, „Je m'entraîne en grammaire : Le présent des verbes pronominaux en -er”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["activites-quotidiennes.html", "Lecția anterioară: Les activités quotidiennes"]
+- ["adjectifs-indefinis.html", "Lecția următoare: Les adjectifs indéfinis : tout, chaque"]
+intrebari:
+- {"id": "f2f-m1", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Nous ___ préparons.”", "o": ["nous", "se", "me", "vous"], "a": 0, "e": "Nous nous."}
+- {"id": "f2f-m2", "at": "conjugaison", "sec": "conjugaison", "t": "mcq", "q": "„Il ___ lève.”", "o": ["se", "me", "te", "vous"], "a": 0, "e": "Se."}
+- {"id": "f2f-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Tu ___ promènes.”", "o": ["te", "me", "se", "nous"], "a": 0, "e": "Te."}
+- {"id": "f2f-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "Negația: „Je ne me prépare pas.”", "a": true, "e": "Corect."}
+- {"id": "f2f-1", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Je ___ amuse.”", "o": ["m'", "me", "te", "se"], "a": 0, "e": "M'."}
+- {"id": "f2f-2", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Ils ___ dépêchent.”", "o": ["se", "me", "te", "vous"], "a": 0, "e": "Se."}
+- {"id": "f2f-3", "at": "final", "sec": "conjugaison", "t": "mcq", "q": "„Vous ___ reposez.”", "o": ["vous", "nous", "se", "te"], "a": 0, "e": "Vous vous."}
+- {"id": "f2f-4", "at": "final", "sec": "conjugaison", "t": "match", "q": "Asociază.", "pairs": [["je", "me"], ["tu", "te"], ["nous", "nous"], ["ils", "se"]], "e": "Reflexive."}
+- {"id": "f2f-5", "at": "final", "sec": "conjugaison", "t": "tf", "q": "„Nous se couchons” e corect.", "a": false, "e": "Nous nous."}
+- {"id": "f2f-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "Negația corectă:", "o": ["Je ne me lève pas.", "Je me ne lève pas.", "Je ne lève me pas.", "Je me lève ne pas."], "a": 0, "e": "Ne me … pas."}
+- {"id": "f2f-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "Întrebare cu inversiune:", "o": ["Te prépares-tu ?", "Tu prépares-te ?", "Te tu prépares ?", "Prépares te tu ?"], "a": 0, "e": "Inversiune."}
+- {"id": "f2f-8", "at": "final", "sec": "pratique", "t": "tf", "q": "Pronumele reflexiv stă înaintea verbului.", "a": true, "e": "Înainte."}
