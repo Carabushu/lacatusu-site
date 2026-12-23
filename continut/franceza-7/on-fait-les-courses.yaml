@@ -1,0 +1,89 @@
+slug: on-fait-les-courses
+titlu: "Recapitulare: On fait les courses !"
+eticheta: "Limba franceză · Unitatea 1 · Recapitulare"
+intrebare: "Ești gata să faci cumpărături în franceză, de la lista de cumpărături până la casă?"
+intro: "Recapitulare pentru unitatea 1, după rubrica *Je vérifie mes savoir-faire*: lectura, magazinele, **cantitățile**, **partitivul** și verbul **devoir**."
+durata: cam 20 de minute
+descriere: "Recapitulare franceză, clasa a VII-a, unitatea 1 On fait les courses: magazine, cantități, articolul partitiv, adverbe de cantitate, verbul devoir, cu teste cu notă."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🛒</text><text x="290" y="150" font-size="90" text-anchor="middle">🥖</text><text x="110" y="300" font-size="90" text-anchor="middle">🥛</text><text x="290" y="300" font-size="90" text-anchor="middle">💶</text></svg>
+ghiceste:
+  intrebare: "Ce ai nevoie să ceri o felie de șuncă?"
+  variante: "a) une tranche de jambon · b) une tranche du jambon · c) une tranche des jambon"
+  raspuns: |
+    **a) une tranche de jambon.** După o cantitate vine **de**.
+sectiuni:
+- id: tableau
+  titlu: "Le tableau"
+  toc: Tabelul
+  md: |
+    | Tema | Ce trebuie să știi | Lecția |
+    |---|---|---|
+    | Cumpărături | *faire les courses, la liste, le rayon* | [Au supermarché](au-supermarche.html) |
+    | Dialog | *Vous désirez ? Je voudrais… Je vous dois combien ?* | [Engager un échange](echange-verbal.html) |
+    | Cantități | *un kilo de, une bouteille de, une tranche de* | [Exprimer la quantité](exprimer-quantite.html) |
+    | Magazine | *la boulangerie, la boucherie, la crémerie* | [Les commerces](commerces-aliments.html) |
+    | Legume și fructe | *la carotte, la pomme de terre, des choux* | [Légumes et fruits](legumes-fruits.html) |
+    | Partitiv | *du, de la, de l', des; pas de* | [L'article partitif](article-partitif.html) |
+    | Adverbe | *beaucoup de, assez de, trop de, peu de* | [Adverbes de quantité](adverbes-quantite.html) |
+    | Verbul devoir | *je dois, nous devons, ils doivent* | [Le verbe devoir](verbe-devoir.html) |
+
+    [[lab recap]]
+
+    [[mini]]
+- id: controle
+  titlu: "Je vérifie mes savoir-faire"
+  toc: Verifică-te
+  md: |
+    Proba din manual are cinci exerciții: **lectură** (*vrai/faux*), **asociere** magazin–produs, **cantități**, **partitiv**, **devoir**. Cele pe care le poți antrena aici:
+
+    :::rezolvat Exemplu rezolvat: partitiv și devoir
+    Completează: *Ils ___ acheter ___ pain.*
+    - *Ils* → *doivent*.
+    - *Pain* e masculin → *du*.
+    - Răspuns: ***Ils doivent acheter du pain.***
+    :::
+
+    :::randul Rândul tău: devoir
+    Completează: *Nous ___ payer à la caisse.*
+    raspuns: devons
+    indiciu: Cu *nous*: terminația -ons.
+    rezolvare: *Nous **devons** payer à la caisse.*
+    :::
+
+    Pentru **note**, fă și [testele recapitulative](teste-u1.html) (10 teste a câte 10 întrebări).
+
+    [[mini]]
+pe_scurt:
+- "Cantități: **un kilo de, une bouteille de, une tranche de**."
+- "Partitiv: **du, de la, de l', des**; după negație **de**."
+- "Adverbe: **beaucoup de, trop de, peu de**."
+- "Verbul **devoir**: **dois, doit, devons, devez, doivent**."
+- "Magazine: **boulangerie, boucherie, crémerie, charcuterie**."
+greseli:
+- ["un kilo du sucre", "*un kilo **de** sucre*"]
+- ["Je ne mange pas du pain.", "*Je ne mange pas **de** pain.*"]
+- ["nous doivent", "*nous **devons***"]
+glosar:
+- ["un partitif", "articol partitiv"]
+- ["une quantité", "o cantitate"]
+- ["un commerce", "un magazin"]
+- ["devoir", "a trebui; a datora"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je vérifie mes savoir-faire”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["evaluation-1-delf-a2.html", "Lecția anterioară: Évaluation 1"]
+- ["teste-u1.html", "Teste recapitulative cu notă"]
+intrebari:
+- {"id": "f1z-m1", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "„Une tranche ___ jambon.”", "o": ["de", "du", "des", "la"], "a": 0, "e": "De."}
+- {"id": "f1z-m2", "at": "tableau", "sec": "tableau", "t": "mcq", "q": "Pâine se cumpără la:", "o": ["la boulangerie", "la boucherie", "la crémerie", "la poissonnerie"], "a": 0, "e": "Boulangerie."}
+- {"id": "f1z-m3", "at": "controle", "sec": "controle", "t": "mcq", "q": "„Vous ___ payer.”", "o": ["devez", "devons", "doivent", "doit"], "a": 0, "e": "Devez."}
+- {"id": "f1z-m4", "at": "controle", "sec": "controle", "t": "tf", "q": "După negație, partitivul devine „de”.", "a": true, "e": "De."}
+- {"id": "f1z-1", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Je ne mange pas ___ viande.”", "o": ["de", "de la", "du", "des"], "a": 0, "e": "De."}
+- {"id": "f1z-2", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Il mange ___.” (prea mult)", "o": ["trop", "trop de", "de trop", "peu de"], "a": 0, "e": "Trop."}
+- {"id": "f1z-3", "at": "final", "sec": "tableau", "t": "mcq", "q": "„Elle ___ acheter du lait.”", "o": ["doit", "dois", "devons", "doivent"], "a": 0, "e": "Doit."}
+- {"id": "f1z-4", "at": "final", "sec": "tableau", "t": "match", "q": "Asociază.", "pairs": [["un litre", "de lait"], ["une boîte", "de thon"], ["un paquet", "de biscuits"], ["une tranche", "de jambon"]], "e": "Ambalaje."}
+- {"id": "f1z-5", "at": "final", "sec": "tableau", "t": "tf", "q": "„Pomme de terre” înseamnă măr.", "a": false, "e": "Cartof."}
+- {"id": "f1z-6", "at": "final", "sec": "controle", "t": "mcq", "q": "„___ eau”", "o": ["de l'", "du", "de la", "des"], "a": 0, "e": "De l'."}
+- {"id": "f1z-7", "at": "final", "sec": "controle", "t": "mcq", "q": "Cum ceri prețul?", "o": ["Je vous dois combien ?", "Vous désirez ?", "Et avec ceci ?", "Ce sera tout ?"], "a": 0, "e": "Je vous dois."}
+- {"id": "f1z-8", "at": "final", "sec": "controle", "t": "tf", "q": "Pâinea tradițională franceză: decret 1993.", "a": true, "e": "1993."}

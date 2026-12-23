@@ -1,0 +1,98 @@
+slug: commerces-aliments
+titlu: "Les commerces et les aliments"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 4 din 11"
+intrebare: "La ce magazin cumperi baghete, carne, pește sau brânză în Franța?"
+intro: "Rubrica *Je découvre les mots* (1): **magazinele mici** (*les commerces*) și ce se vinde în fiecare. În Franța, mulți oameni cumpără pâinea de la brutărie, nu de la supermarket."
+durata: cam 20 de minute
+descriere: "Magazine și alimente în franceză, clasa a VII-a: la boulangerie, la boucherie, la poissonnerie, la crémerie, la charcuterie, l'épicerie, vocabular cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🥖</text><text x="290" y="150" font-size="90" text-anchor="middle">🥩</text><text x="110" y="300" font-size="90" text-anchor="middle">🐟</text><text x="290" y="300" font-size="90" text-anchor="middle">🧀</text></svg>
+ghiceste:
+  intrebare: "Unde cumperi un pește proaspăt?"
+  variante: "a) à la poissonnerie · b) à la boucherie · c) à la boulangerie"
+  raspuns: |
+    **a) à la poissonnerie.** *Le poisson* = peștele, deci magazinul se numește *la poissonnerie*; la *boucherie* se vinde carne.
+sectiuni:
+- id: commerces
+  titlu: "Les commerces"
+  toc: Magazinele
+  md: |
+    :::cards
+    **la boulangerie** *le pain, la baguette, le croissant* (pâine, baghetă, corn)
+    **la pâtisserie** *un gâteau, une tarte, un éclair* (prăjituri)
+    **la boucherie** *la viande, le bœuf, le poulet* (carne)
+    **la charcuterie** *le jambon, le saucisson, le pâté* (mezeluri)
+    **la poissonnerie** *le poisson, les crevettes* (pește, creveți)
+    **la crémerie** *le lait, le fromage, le beurre* (lactate)
+    **l'épicerie** *le riz, les pâtes, l'huile, le sucre* (băcănie)
+    **le marchand de fruits et légumes** *les pommes, les carottes* (legume și fructe)
+    :::
+
+    Cel care vinde se numește **le commerçant** / **la commerçante**; la brutărie, *le boulanger* / *la boulangère*; la măcelărie, *le boucher* / *la bouchère*.
+
+    [[lab commerces]]
+
+    [[mini]]
+- id: aliments
+  titlu: "Les aliments"
+  toc: Alimentele
+  md: |
+    **Grupe de alimente:**
+    - *la viande*: *le bœuf, le porc, le poulet, l'agneau*
+    - *le poisson* și *les fruits de mer*: *le saumon, les crevettes*
+    - *les produits laitiers*: *le lait, le yaourt, le fromage, le beurre, la crème*
+    - *les produits céréaliers*: *le pain, les pâtes, le riz, les céréales*
+    - *les œufs*, *le sucre*, *le sel*, *l'huile*
+
+    :::rezolvat Exemplu rezolvat: unde cumperi?
+    Unde cumperi *du jambon* ?
+    - *Jambon* e un mezel (carne preparată).
+    - Mezelurile se vând la *la charcuterie*.
+    - Răspuns: **à la charcuterie**.
+    :::
+
+    :::randul Rândul tău: la ce magazin?
+    Cumperi *des gâteaux* pentru o aniversare. La ce magazin mergi? (cu *la*)
+    raspuns: la pâtisserie / à la pâtisserie / pâtisserie
+    indiciu: *Gâteau* = prăjitură.
+    rezolvare: Prăjiturile se cumpără **à la pâtisserie**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Magazine: **la boulangerie, la pâtisserie, la boucherie, la charcuterie, la poissonnerie, la crémerie, l'épicerie**."
+- "Cine vinde: **le commerçant / la commerçante**, **le boulanger**, **le boucher**."
+- "Grupe: **la viande, le poisson, les produits laitiers, les œufs**."
+- "Cu **à la / au / à l'** spui *unde* cumperi: **à la boulangerie**."
+- "La **crémerie** se vând lapte, brânză, unt."
+greseli:
+- ["à la boulanger", "*à la **boulangerie***"]
+- ["du pain à la boucherie", "*du pain à la **boulangerie***"]
+- ["la fromage", "*le fromage*"]
+glosar:
+- ["une boulangerie", "o brutărie"]
+- ["une pâtisserie", "o cofetărie"]
+- ["une boucherie", "o măcelărie"]
+- ["une charcuterie", "un magazin de mezeluri"]
+- ["une poissonnerie", "un magazin de pește"]
+- ["une crémerie", "un magazin de lactate"]
+- ["une épicerie", "o băcănie"]
+- ["un commerçant", "un comerciant"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je découvre les mots (1)”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["exprimer-quantite.html", "Lecția anterioară: Exprimer la quantité"]
+- ["legumes-fruits.html", "Lecția următoare: Les légumes et les fruits"]
+intrebari:
+- {"id": "f1d-m1", "at": "commerces", "sec": "commerces", "t": "mcq", "q": "Unde cumperi pâine?", "o": ["à la boulangerie", "à la boucherie", "à la poissonnerie", "à la crémerie"], "a": 0, "e": "Boulangerie."}
+- {"id": "f1d-m2", "at": "commerces", "sec": "commerces", "t": "mcq", "q": "Cine vinde carne?", "o": ["le boucher", "le boulanger", "le pâtissier", "le poissonnier"], "a": 0, "e": "Boucher."}
+- {"id": "f1d-m3", "at": "aliments", "sec": "aliments", "t": "mcq", "q": "„Du fromage” se cumpără la:", "o": ["la crémerie", "la boulangerie", "la poissonnerie", "la boucherie"], "a": 0, "e": "Crémerie."}
+- {"id": "f1d-m4", "at": "aliments", "sec": "aliments", "t": "tf", "q": "Peștele se cumpără de la poissonnerie.", "a": true, "e": "Poisson."}
+- {"id": "f1d-1", "at": "final", "sec": "commerces", "t": "mcq", "q": "O cofetărie se numește:", "o": ["une pâtisserie", "une épicerie", "une crémerie", "une boucherie"], "a": 0, "e": "Pâtisserie."}
+- {"id": "f1d-2", "at": "final", "sec": "commerces", "t": "mcq", "q": "„Du jambon” se cumpără la:", "o": ["la charcuterie", "la crémerie", "la poissonnerie", "la boulangerie"], "a": 0, "e": "Charcuterie."}
+- {"id": "f1d-3", "at": "final", "sec": "commerces", "t": "mcq", "q": "Orezul și uleiul se cumpără de la:", "o": ["l'épicerie", "la boucherie", "la poissonnerie", "la pâtisserie"], "a": 0, "e": "Épicerie."}
+- {"id": "f1d-4", "at": "final", "sec": "commerces", "t": "match", "q": "Asociază.", "pairs": [["le pain", "la boulangerie"], ["la viande", "la boucherie"], ["le poisson", "la poissonnerie"], ["le lait", "la crémerie"]], "e": "Magazin și produs."}
+- {"id": "f1d-5", "at": "final", "sec": "commerces", "t": "tf", "q": "„Le boulanger” vinde pește.", "a": false, "e": "Boulanger = brutar."}
+- {"id": "f1d-6", "at": "final", "sec": "aliments", "t": "mcq", "q": "Care e un produs lactat?", "o": ["le yaourt", "le bœuf", "le saumon", "le pain"], "a": 0, "e": "Yaourt."}
+- {"id": "f1d-7", "at": "final", "sec": "aliments", "t": "mcq", "q": "„Le poulet” este:", "o": ["carne de pui", "pește", "brânză", "pâine"], "a": 0, "e": "Poulet = pui."}
+- {"id": "f1d-8", "at": "final", "sec": "aliments", "t": "tf", "q": "„Le beurre” este un produs lactat.", "a": true, "e": "Unt."}

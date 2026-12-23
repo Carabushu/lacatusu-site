@@ -1,0 +1,102 @@
+slug: legumes-fruits
+titlu: "Les légumes et les fruits"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 5 din 11"
+intrebare: "Cum ceri la piață cartofi, roșii, mere și căpșuni în franceză?"
+intro: "Rubrica *Je découvre les mots* (2): **legumele și fructele** (*les légumes, les fruits*), la piață sau în supermarket, cu articolul lor (*le, la, l', les*) și forma de plural."
+durata: cam 20 de minute
+descriere: "Legume și fructe în franceză, clasa a VII-a: la carotte, la tomate, la pomme de terre, la pomme, la fraise, la banane, la cerise, genul și pluralul, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🥕</text><text x="290" y="150" font-size="90" text-anchor="middle">🍅</text><text x="110" y="300" font-size="90" text-anchor="middle">🍎</text><text x="290" y="300" font-size="90" text-anchor="middle">🍓</text></svg>
+ghiceste:
+  intrebare: "Cum se spune „cartofi” în franceză?"
+  variante: "a) des pommes de terre · b) des pommes · c) des terres"
+  raspuns: |
+    **a) des pommes de terre.** Cartoful se numește, literal, „mărul pământului”: *la pomme de terre*; *la pomme* e mărul.
+sectiuni:
+- id: legumes
+  titlu: "Les légumes"
+  toc: Legumele
+  md: |
+    :::cards
+    **la carotte** *des carottes* (morcov)
+    **la tomate** *des tomates* (roșie)
+    **la pomme de terre** *des pommes de terre* (cartof)
+    **l'oignon** *des oignons* (ceapă)
+    **le concombre** *des concombres* (castravete)
+    **le poivron** *des poivrons* (ardei gras)
+    **le chou** *des choux* (varză; la plural **-x**)
+    **la salade** *des salades* (salată verde)
+    :::
+
+    **Atenție:** *le chou* → *les choux* (nu *-s*). *L'oignon* se scrie cu **oi** și se citește „oniion”.
+
+    [[lab legumes]]
+
+    [[mini]]
+- id: fruits
+  titlu: "Les fruits"
+  toc: Fructele
+  md: |
+    :::cards
+    **la pomme** *des pommes* (măr)
+    **la poire** *des poires* (pară)
+    **la banane** *des bananes* (banană)
+    **l'orange** *des oranges* (portocală)
+    **la fraise** *des fraises* (căpșună)
+    **la cerise** *des cerises* (cireașă)
+    **la pêche** *des pêches* (piersică)
+    **le raisin** *du raisin* (strugure: se spune de obicei „du raisin”)
+    :::
+
+    :::rezolvat Exemplu rezolvat: pune la plural
+    *La tomate* la plural: ?
+    - Regula generală: se adaugă **-s**.
+    - Articolul devine *des*.
+    - Răspuns: **des tomates**.
+    :::
+
+    :::randul Rândul tău: pluralul
+    *Le chou* la plural (cu articolul *des*):
+    raspuns: des choux
+    indiciu: Cuvintele în **-ou** de aici (chou) fac pluralul în **-x**.
+    rezolvare: **des choux**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Legume: **la carotte, la tomate, la pomme de terre, l'oignon, le concombre**."
+- "Fructe: **la pomme, la poire, la banane, l'orange, la fraise, la cerise**."
+- "**La pomme de terre** = cartoful; **la pomme** = mărul."
+- "Plural: **-s** (*des tomates*); **chou → choux** (**-x**)."
+- "La piață: **un kilo de…**, **des + produs**."
+greseli:
+- ["des chous", "*des **choux***"]
+- ["le tomate", "***la** tomate*"]
+- ["la pomme pentru cartof", "*la **pomme de terre***"]
+glosar:
+- ["une carotte", "un morcov"]
+- ["une tomate", "o roșie"]
+- ["une pomme de terre", "un cartof"]
+- ["un oignon", "o ceapă"]
+- ["un concombre", "un castravete"]
+- ["une fraise", "o căpșună"]
+- ["une cerise", "o cireașă"]
+- ["une pêche", "o piersică"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je découvre les mots (2)”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["commerces-aliments.html", "Lecția anterioară: Les commerces et les aliments"]
+- ["article-partitif.html", "Lecția următoare: L'article partitif"]
+intrebari:
+- {"id": "f1e-m1", "at": "legumes", "sec": "legumes", "t": "mcq", "q": "„Une carotte” este:", "o": ["un morcov", "un cartof", "o roșie", "o ceapă"], "a": 0, "e": "Morcov."}
+- {"id": "f1e-m2", "at": "legumes", "sec": "legumes", "t": "mcq", "q": "Pluralul lui „le chou”:", "o": ["les choux", "les chous", "les chouses", "les chouts"], "a": 0, "e": "Choux."}
+- {"id": "f1e-m3", "at": "fruits", "sec": "fruits", "t": "mcq", "q": "„Une fraise” este:", "o": ["o căpșună", "o cireașă", "o piersică", "o pară"], "a": 0, "e": "Căpșună."}
+- {"id": "f1e-m4", "at": "fruits", "sec": "fruits", "t": "tf", "q": "„La pomme de terre” este un fruct.", "a": false, "e": "Legumă."}
+- {"id": "f1e-1", "at": "final", "sec": "legumes", "t": "mcq", "q": "Cartoful se numește:", "o": ["la pomme de terre", "la pomme", "la poire", "la tomate"], "a": 0, "e": "Pomme de terre."}
+- {"id": "f1e-2", "at": "final", "sec": "legumes", "t": "mcq", "q": "„Un oignon” este:", "o": ["o ceapă", "o roșie", "un ardei", "un morcov"], "a": 0, "e": "Ceapă."}
+- {"id": "f1e-3", "at": "final", "sec": "legumes", "t": "mcq", "q": "„Le concombre” este:", "o": ["castravetele", "varza", "salata", "ardeiul"], "a": 0, "e": "Castravete."}
+- {"id": "f1e-4", "at": "final", "sec": "fruits", "t": "match", "q": "Asociază.", "pairs": [["la pomme", "măr"], ["la poire", "pară"], ["la cerise", "cireașă"], ["la pêche", "piersică"]], "e": "Fructe."}
+- {"id": "f1e-5", "at": "final", "sec": "fruits", "t": "tf", "q": "Pluralul lui „la banane” este „des bananes”.", "a": true, "e": "-s."}
+- {"id": "f1e-6", "at": "final", "sec": "legumes", "t": "mcq", "q": "Care e masculin?", "o": ["le poivron", "la carotte", "la tomate", "la salade"], "a": 0, "e": "Le poivron."}
+- {"id": "f1e-7", "at": "final", "sec": "fruits", "t": "mcq", "q": "Care e un fruct?", "o": ["l'orange", "l'oignon", "le chou", "la carotte"], "a": 0, "e": "Portocala."}
+- {"id": "f1e-8", "at": "final", "sec": "legumes", "t": "tf", "q": "Pluralul lui „chou” se scrie „choux”.", "a": true, "e": "-x."}

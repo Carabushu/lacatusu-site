@@ -1,0 +1,90 @@
+slug: adverbes-quantite
+titlu: "Les adverbes de quantité"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 7 din 11"
+intrebare: "Cum spui „prea mult zahăr”, „destul timp” sau „puține mere”?"
+intro: "Rubrica *Je découvre* (2): **adverbele de cantitate** (*beaucoup, assez, trop, peu, un peu*). Cu un substantiv au **de**; cu un verb stau singure."
+durata: cam 20 de minute
+descriere: "Adverbe de cantitate în franceză, clasa a VII-a: beaucoup de, assez de, trop de, peu de, un peu de, plus de, moins de, cu exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">⚖️</text><text x="290" y="150" font-size="90" text-anchor="middle">🍬</text><text x="110" y="300" font-size="90" text-anchor="middle">🥛</text><text x="290" y="300" font-size="90" text-anchor="middle">🍎</text></svg>
+ghiceste:
+  intrebare: "Cum spui „prea mult zahăr”?"
+  variante: "a) trop de sucre · b) trop du sucre · c) trop sucre de"
+  raspuns: |
+    **a) trop de sucre.** După adverbul de cantitate vine **de**, fără articol (exact ca după *un kilo de*).
+sectiuni:
+- id: adverbes
+  titlu: "Les adverbes de quantité"
+  toc: Adverbele
+  md: |
+    | Adverb | Sens | Exemplu |
+    |---|---|---|
+    | **beaucoup de** | mult | *beaucoup de fruits* |
+    | **assez de** | destul | *assez de temps* |
+    | **trop de** | prea mult | *trop de sucre* |
+    | **peu de** | puțin (aproape deloc) | *peu de lait* |
+    | **un peu de** | puțin (dar e) | *un peu de sel* |
+    | **plus de / moins de** | mai mult / mai puțin | *plus de légumes* |
+
+    **Regula:** adverb de cantitate + **de** (**d'**) + substantiv: *beaucoup **d'**eau*.
+
+    **Cu un verb**, adverbul stă singur, după verb: *Il mange **beaucoup**. Tu dors **trop**.*
+
+    [[lab adverbes]]
+
+    [[mini]]
+- id: exercices
+  titlu: "Pratique"
+  toc: Exerciții
+  md: |
+    :::rezolvat Exemplu rezolvat: completează
+    *Elle prend ___ de sucre dans son thé : c'est trop sucré !* (prea mult)
+    - Spune „prea mult”.
+    - Adverbul pentru „prea mult” este *trop*.
+    - Răspuns: *Elle prend **trop** de sucre.*
+    :::
+
+    :::randul Rândul tău: adverbul
+    *Il y a ___ de fruits sur la table : une pomme seulement.* (foarte puțin)
+    raspuns: peu
+    indiciu: O singură mărime: „aproape nimic”.
+    rezolvare: *Il y a **peu** de fruits.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Cantitate: **beaucoup de, assez de, trop de, peu de, un peu de**."
+- "După adverb: **de / d'** fără articol: **beaucoup d'eau**."
+- "Cu verb: **Il mange beaucoup.**"
+- "**Peu de** = foarte puțin; **un peu de** = puțin, dar există."
+- "Comparație: **plus de, moins de, autant de**."
+greseli:
+- ["beaucoup des fruits", "*beaucoup **de** fruits*"]
+- ["trop du sucre", "*trop **de** sucre*"]
+- ["beaucoup de mange", "*Il mange **beaucoup***"]
+glosar:
+- ["beaucoup de", "mult"]
+- ["assez de", "destul"]
+- ["trop de", "prea mult"]
+- ["peu de", "puțin"]
+- ["un peu de", "un pic de"]
+- ["plus de", "mai mult"]
+- ["moins de", "mai puțin"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je découvre : les adverbes de quantité”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["article-partitif.html", "Lecția anterioară: L'article partitif"]
+- ["verbe-devoir.html", "Lecția următoare: Le présent du verbe « devoir »"]
+intrebari:
+- {"id": "f1g-m1", "at": "adverbes", "sec": "adverbes", "t": "mcq", "q": "„Prea mult” se spune:", "o": ["trop", "peu", "assez", "plus"], "a": 0, "e": "Trop."}
+- {"id": "f1g-m2", "at": "adverbes", "sec": "adverbes", "t": "mcq", "q": "„Beaucoup ___ fruits.”", "o": ["de", "du", "des", "le"], "a": 0, "e": "De."}
+- {"id": "f1g-m3", "at": "exercices", "sec": "exercices", "t": "mcq", "q": "„Il mange ___.” (mult, cu verb)", "o": ["beaucoup", "beaucoup de", "de beaucoup", "trop de"], "a": 0, "e": "Fără de."}
+- {"id": "f1g-m4", "at": "exercices", "sec": "exercices", "t": "tf", "q": "„Peu de” înseamnă „mult”.", "a": false, "e": "Puțin."}
+- {"id": "f1g-1", "at": "final", "sec": "adverbes", "t": "mcq", "q": "„Assez de temps” înseamnă:", "o": ["destul timp", "prea mult timp", "puțin timp", "mult timp"], "a": 0, "e": "Assez."}
+- {"id": "f1g-2", "at": "final", "sec": "adverbes", "t": "mcq", "q": "„___ d'eau.” (foarte mult)", "o": ["Beaucoup", "Peu", "Assez de", "Trop de"], "a": 0, "e": "Beaucoup d'."}
+- {"id": "f1g-3", "at": "final", "sec": "adverbes", "t": "mcq", "q": "„Moins de sucre” înseamnă:", "o": ["mai puțin zahăr", "mai mult zahăr", "prea mult zahăr", "destul zahăr"], "a": 0, "e": "Moins."}
+- {"id": "f1g-4", "at": "final", "sec": "adverbes", "t": "match", "q": "Asociază.", "pairs": [["beaucoup de", "mult"], ["assez de", "destul"], ["trop de", "prea mult"], ["peu de", "puțin"]], "e": "Adverbe."}
+- {"id": "f1g-5", "at": "final", "sec": "adverbes", "t": "tf", "q": "După „beaucoup” vine „des” (beaucoup des pommes).", "a": false, "e": "De."}
+- {"id": "f1g-6", "at": "final", "sec": "exercices", "t": "mcq", "q": "„Tu dors ___.” (prea mult)", "o": ["trop", "trop de", "de trop", "beaucoup de"], "a": 0, "e": "Fără de."}
+- {"id": "f1g-7", "at": "final", "sec": "exercices", "t": "mcq", "q": "„Un peu de sel” înseamnă:", "o": ["un pic de sare", "multă sare", "nicio sare", "prea multă sare"], "a": 0, "e": "Un peu."}
+- {"id": "f1g-8", "at": "final", "sec": "adverbes", "t": "tf", "q": "„Plus de légumes” înseamnă mai multe legume.", "a": true, "e": "Plus."}

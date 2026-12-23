@@ -1,0 +1,107 @@
+slug: article-partitif
+titlu: "L'article partitif"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 6 din 11"
+intrebare: "Cum spui „vreau (puțină) apă, (niște) pâine” fără să spui „o” sau „două”?"
+intro: "Rubrica *Je découvre* (gramatică): **articolul partitiv**: *du, de la, de l', des* se folosesc pentru ceva ce nu numeri (*du lait, de la viande*). După o negație, devine **de** / **d'**."
+durata: cam 20 de minute
+descriere: "Articolul partitiv în franceză, clasa a VII-a: du, de la, de l', des, pas de, partitiv vs articol hotărât, cu exemple rezolvate și exerciții."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🥛</text><text x="290" y="150" font-size="90" text-anchor="middle">🍞</text><text x="110" y="300" font-size="90" text-anchor="middle">🥩</text><text x="290" y="300" font-size="90" text-anchor="middle">🥗</text></svg>
+ghiceste:
+  intrebare: "Cum spui „Mănânc supă” (supa e feminin)?"
+  variante: "a) Je mange de la soupe. · b) Je mange la soupe. · c) Je mange du soupe."
+  raspuns: |
+    **a) Je mange de la soupe.** *Soupe* e feminin, deci *de la*. Dacă ar fi masculin: *du pain*.
+sectiuni:
+- id: formes
+  titlu: "Les formes"
+  toc: Formele
+  md: |
+    | Cuvânt | Articol partitiv | Exemplu |
+    |---|---|---|
+    | masculin | **du** | *du pain, du lait* |
+    | feminin | **de la** | *de la viande, de la soupe* |
+    | înaintea vocalei / h mut | **de l'** | *de l'eau, de l'huile* |
+    | plural | **des** | *des pâtes, des légumes* |
+
+    **Folosire:** pentru ce nu numeri sau pentru o cantitate nedefinită: *Je bois **du** lait.* (nu *un lait*). Pentru lucruri numărate: articol nehotărât: *Je mange **une** pomme.*
+
+    **După negație** (*ne … pas, ne … jamais*) partitivul devine **de** (**d'** înaintea vocalei): *Je mange du pain.* → *Je ne mange **pas de** pain.*
+
+    :::sortare Du, de la, de l' sau des ?
+    cutii: du | de la | de l' | des
+    - pain | 1 | masculin
+    - lait | 1 | masculin
+    - viande | 2 | feminin
+    - soupe | 2 | feminin
+    - eau | 3 | începe cu vocală
+    - huile | 3 | începe cu vocală
+    - pâtes | 4 | plural
+    - légumes | 4 | plural
+    :::
+
+    [[lab partitif]]
+
+    [[mini]]
+- id: negation
+  titlu: "Après la négation"
+  toc: După negație
+  md: |
+    :::ordine Cuvinte în ordine: partitivul după negație
+    mod: cuvinte
+    limba: fr
+    - Je / ne / mange / pas / de viande. || După negație: de. || Nu mănânc carne.
+    - Nous / ne / buvons / jamais / de café. || Jamais cere tot de. || Nu bem niciodată cafea.
+    - Elle / ne / prend / pas / de sucre. || Pas de sucre. || Ea nu pune zahăr.
+    :::
+
+    :::rezolvat Exemplu rezolvat: partitiv sau de?
+    Completează: *Je ne bois pas ___ lait.*
+    - Propoziția e **negativă** (*ne … pas*).
+    - După o negație partitivul devine **de**.
+    - Răspuns: *Je ne bois pas **de** lait.*
+    :::
+
+    :::randul Rândul tău: partitivul
+    Completează: *Ma sœur mange ___ salade.* (afirmativ, *salade* e feminin)
+    raspuns: de la
+    indiciu: Salade e feminin și nu e numărat.
+    rezolvare: *Ma sœur mange **de la** salade.*
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Partitiv: **du** (masc.), **de la** (fem.), **de l'** (vocală), **des** (plural)."
+- "Se folosește pentru **ce nu numeri**: *du lait, de la viande*."
+- "După **negație**: **de / d'**: *pas de lait*."
+- "Lucruri numărate: articol nehotărât **un, une, des**."
+- "**Je bois de l'eau**, nu *du eau*."
+greseli:
+- ["Je ne mange pas du pain.", "*Je ne mange pas **de** pain.*"]
+- ["du eau", "*de l'eau*"]
+- ["de la lait", "*du lait*"]
+glosar:
+- ["un article partitif", "un articol partitiv"]
+- ["du", "articol partitiv masculin"]
+- ["de la", "articol partitiv feminin"]
+- ["de l'", "articol partitiv înaintea vocalei"]
+- ["pas de", "nu… (cantitate)"]
+- ["jamais", "niciodată"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je découvre : l'article partitif”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["legumes-fruits.html", "Lecția anterioară: Les légumes et les fruits"]
+- ["adverbes-quantite.html", "Lecția următoare: Les adverbes de quantité"]
+intrebari:
+- {"id": "f1f-m1", "at": "formes", "sec": "formes", "t": "mcq", "q": "„___ lait” (masc.)", "o": ["du", "de la", "de l'", "des"], "a": 0, "e": "Du."}
+- {"id": "f1f-m2", "at": "formes", "sec": "formes", "t": "mcq", "q": "„___ eau”", "o": ["de l'", "du", "de la", "des"], "a": 0, "e": "De l'."}
+- {"id": "f1f-m3", "at": "negation", "sec": "negation", "t": "mcq", "q": "„Je ne mange pas ___ viande.”", "o": ["de", "de la", "du", "des"], "a": 0, "e": "De."}
+- {"id": "f1f-m4", "at": "negation", "sec": "negation", "t": "tf", "q": "După „ne … pas” partitivul rămâne „du”.", "a": false, "e": "De."}
+- {"id": "f1f-1", "at": "final", "sec": "formes", "t": "mcq", "q": "„___ soupe” (fem.)", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la."}
+- {"id": "f1f-2", "at": "final", "sec": "formes", "t": "mcq", "q": "„___ pâtes” (plural)", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "Des."}
+- {"id": "f1f-3", "at": "final", "sec": "formes", "t": "mcq", "q": "„Elle boit ___ jus.”", "o": ["du", "de la", "des", "l'"], "a": 0, "e": "Du."}
+- {"id": "f1f-4", "at": "final", "sec": "formes", "t": "match", "q": "Asociază.", "pairs": [["pain", "du"], ["viande", "de la"], ["huile", "de l'"], ["légumes", "des"]], "e": "Partitiv."}
+- {"id": "f1f-5", "at": "final", "sec": "formes", "t": "tf", "q": "Partitivul se folosește pentru lucruri nenumărate.", "a": true, "e": "Nenumărate."}
+- {"id": "f1f-6", "at": "final", "sec": "negation", "t": "mcq", "q": "„Il n'y a pas ___ eau.”", "o": ["d'", "de la", "de l'", "des"], "a": 0, "e": "D'."}
+- {"id": "f1f-7", "at": "final", "sec": "negation", "t": "mcq", "q": "Negativul lui „Je prends du sucre”:", "o": ["Je ne prends pas de sucre.", "Je ne prends pas du sucre.", "Je prends pas du sucre.", "Je ne prends du pas sucre."], "a": 0, "e": "Pas de."}
+- {"id": "f1f-8", "at": "final", "sec": "negation", "t": "tf", "q": "„Je mange une pomme” are articol partitiv.", "a": false, "e": "Nehotărât."}

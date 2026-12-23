@@ -1,0 +1,115 @@
+slug: evaluation-1-delf-a2
+titlu: "Évaluation 1 : entraînement au DELF A2"
+eticheta: "Limba franceză · Unitatea 1 · Evaluare"
+intrebare: "Cum te antrenezi pentru DELF A2 cu subiecte despre cumpărături?"
+intro: "Antrenament pentru **DELF A2**, ca în pagina *Évaluation 1* din manual: ascultare, vorbit, citit, scris, **câte 25 de puncte**. Textele și subiectele sunt scrise de noi, pe aceeași temă (**cumpărături**)."
+durata: cam 20 de minute
+descriere: "Antrenament DELF A2 în franceză, clasa a VII-a, Évaluation 1: ascultare, vorbit, citit, scris, cumpărături, cu modele de răspuns și strategii."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🎧</text><text x="290" y="150" font-size="90" text-anchor="middle">🗣️</text><text x="110" y="300" font-size="90" text-anchor="middle">📖</text><text x="290" y="300" font-size="90" text-anchor="middle">✍️</text></svg>
+ghiceste:
+  intrebare: "Câte puncte are fiecare probă DELF A2?"
+  variante: "a) 25 · b) 10 · c) 100"
+  raspuns: |
+    **a) 25.** Cele patru probe (ascultare, citit, scris, vorbit) valorează câte 25 de puncte, în total 100.
+sectiuni:
+- id: oral
+  titlu: "Compréhension de l'oral"
+  toc: Ascultarea
+  md: |
+    La ascultare auzi **de două ori** fiecare document. Manualul are doi: **documentul 1** (potrivești 4 persoane cu 4 magazine, **5 puncte**) și **documentul 2** (ziua de naștere a mamei: **16 + 4 puncte**), în total **25**.
+
+    **Strategie:** înainte de ascultare **citește întrebările**; în timpul ascultării notezi **numele magazinelor, cantitățile, prețurile**. Mini-model scris de noi:
+
+    *— Tu vas à la boulangerie ? — Oui, et toi, tu vas à la crémerie pour du fromage ? — Moi, je vais à la boucherie.*
+
+    :::rezolvat Exemplu rezolvat: cine merge unde?
+    Din minidialog: cine merge la măcelărie?
+    - Prima persoană merge la brutărie.
+    - A doua la crémerie.
+    - A treia: *Moi, je vais à la boucherie*.
+    - Răspuns: **a treia persoană**.
+    :::
+
+    :::randul Rândul tău: magazinul
+    Cineva spune: *Je vais acheter du lait et du beurre.* La ce tip de magazin merge? (cu *la*)
+    raspuns: la crémerie / crémerie
+    indiciu: Lactate.
+    rezolvare: **la crémerie**.
+    :::
+
+    [[lab delf1]]
+
+    [[mini]]
+- id: orale
+  titlu: "Production orale"
+  toc: Vorbitul
+  md: |
+    Proba de vorbit (manual): **îți descrii obiceiurile alimentare** (ce mănânci, la ce oră, ce îți place). Un model scris de noi:
+
+    *Le matin, je mange du pain avec du beurre et je bois du lait. À midi, je mange à la cantine. Le soir, nous mangeons de la soupe ou des pâtes. Je n'aime pas le poisson, mais j'adore les fruits, surtout les fraises.*
+
+    **Structură:** *le matin / à midi / le soir* + **partitiv** (*du pain, de la soupe*) + **negație** (*je ne mange pas de…*) + **opinie** (*j'adore, je n'aime pas*).
+
+    :::test
+    Proba cere să vorbești despre obiceiurile tale; examinatorul pune și întrebări („Et le week-end ?”).
+    ---
+    Nu inventa fapte dificile: vorbește despre ce **știi să spui** (partitiv, cantități). Dacă nu știi un cuvânt, descrie-l (*c'est un fruit rouge*).
+    :::
+
+    [[mini]]
+- id: ecrits
+  titlu: "Compréhension des écrits"
+  toc: Citirea
+  md: |
+    Proba de citit (manual): **o scrisoare** de la o tabără de vară, cu întrebări (25 de puncte). Un text scris de noi:
+
+    *Salut Léa ! Je suis en colonie de vacances depuis trois jours. Ici, nous mangeons beaucoup de fruits et nous buvons du jus d'orange. Le matin, nous devons faire notre lit. L'après-midi, on joue au volley. Écris-moi vite ! Théo*
+
+    **Strategie:** după fiecare întrebare cauți în text **un cuvânt-cheie** (*devons, beaucoup de fruits*).
+
+    [[mini]]
+- id: ecrite
+  titlu: "Production écrite"
+  toc: Scrisul
+  md: |
+    Cerința: un **e-mail** (80–90 de cuvinte) despre **„journée idéale de vacances”**, la prezent. Model scris de noi:
+
+    *Salut ! Ma journée idéale de vacances commence tard. Je me lève à dix heures et je mange du pain avec de la confiture. Ensuite, je vais à la plage avec mes amis. Nous jouons au ballon et nous nageons beaucoup. À midi, nous mangeons des sandwichs et des fruits. Le soir, nous dînons au restaurant. C'est une journée parfaite ! Grosses bises.*
+
+    **Structura:** salut → dimineața → după-amiaza → seara → încheiere.
+
+    [[mini]]
+pe_scurt:
+- "Fiecare probă = **25 de puncte**."
+- "Ascultare: **întrebările înainte**, **notezi** magazinele și cantitățile."
+- "Vorbit: **le matin, à midi, le soir** + partitiv."
+- "Citit: caută **cuvântul-cheie** al întrebării."
+- "Scris: **80–90 de cuvinte**, la **prezent**."
+greseli:
+- ["Je mange pas du pain.", "*Je ne mange pas **de** pain.*"]
+- ["je vais à la boulanger", "*à la **boulangerie***"]
+- ["des pomme", "*des **pommes***"]
+glosar:
+- ["une colonie de vacances", "o tabără de vară"]
+- ["les habitudes alimentaires", "obiceiurile alimentare"]
+- ["une journée idéale", "o zi ideală"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Évaluation 1”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+- "[DELF A2](https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a2) (France Éducation international)."
+linkuri_subsol:
+- ["projet-specialite.html", "Lecția anterioară: Projet de groupe"]
+- ["on-fait-les-courses.html", "Lecția următoare: Recapitulare"]
+intrebari:
+- {"id": "f1x-m1", "at": "oral", "sec": "oral", "t": "tf", "q": "Documentele se aud de două ori.", "a": true, "e": "De două ori."}
+- {"id": "f1x-m2", "at": "oral", "sec": "oral", "t": "mcq", "q": "„Je vais à la boucherie” înseamnă:", "o": ["merg la măcelărie", "merg la brutărie", "merg acasă", "merg la școală"], "a": 0, "e": "Boucherie."}
+- {"id": "f1x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„Le matin” înseamnă:", "o": ["dimineața", "seara", "la prânz", "noaptea"], "a": 0, "e": "Matin."}
+- {"id": "f1x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "„Nous devons faire notre lit” înseamnă:", "o": ["trebuie să ne facem patul", "ne place patul", "cumpărăm un pat", "dormim mult"], "a": 0, "e": "Devons."}
+- {"id": "f1x-1", "at": "final", "sec": "oral", "t": "mcq", "q": "Ce faci înainte de ascultare?", "o": ["citești întrebările", "scrii eseul", "pleci", "dormi"], "a": 0, "e": "Întrebările."}
+- {"id": "f1x-2", "at": "final", "sec": "orale", "t": "mcq", "q": "Care propoziție e corectă?", "o": ["Je ne mange pas de poisson.", "Je ne mange pas du poisson.", "Je mange pas de poisson.", "Je ne pas mange poisson."], "a": 0, "e": "Pas de."}
+- {"id": "f1x-3", "at": "final", "sec": "ecrits", "t": "mcq", "q": "„Une colonie de vacances” este:", "o": ["o tabără de vară", "un hotel", "un magazin", "o școală"], "a": 0, "e": "Tabără."}
+- {"id": "f1x-4", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Câte cuvinte are e-mailul?", "o": ["80–90", "8", "800", "1"], "a": 0, "e": "80–90."}
+- {"id": "f1x-5", "at": "final", "sec": "orale", "t": "tf", "q": "Poți descrie un cuvânt pe care nu-l știi.", "a": true, "e": "C'est un fruit rouge."}
+- {"id": "f1x-6", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Timpul verbelor din e-mail:", "o": ["prezent", "trecut", "condițional", "viitor"], "a": 0, "e": "Prezent."}
+- {"id": "f1x-7", "at": "final", "sec": "orale", "t": "match", "q": "Asociază.", "pairs": [["le matin", "dimineața"], ["à midi", "la prânz"], ["le soir", "seara"], ["la nuit", "noaptea"]], "e": "Momente."}
+- {"id": "f1x-8", "at": "final", "sec": "oral", "t": "tf", "q": "Notezi numele magazinelor și cantitățile.", "a": true, "e": "Informații."}

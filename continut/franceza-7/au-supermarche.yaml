@@ -1,0 +1,98 @@
+slug: au-supermarche
+titlu: "Je repère : Au supermarché"
+eticheta: "Limba franceză · Unitatea 1 · Lecția 1 din 11"
+intrebare: "Ce spui când mergi la cumpărături cu un prieten: pâine, fructe, brânză, lapte?"
+intro: "Prima lecție a unității 1: **cumpărăturile**. Ca la rubrica *Je repère*, înțelegi un dialog despre **lista de cumpărături**, rafturile din supermarket (*le rayon*) și răspunzi la întrebări. Înveți și cum faci **o listă**."
+durata: cam 20 de minute
+descriere: "Cumpărături în franceză, clasa a VII-a: faire les courses, la liste de courses, le rayon, la boulangerie, le supermarché, cu dialog, vrai / faux și pronunție."
+hero_svg: |
+    <svg viewBox="0 0 400 400" role="img" aria-label="Desene cu animale"><circle cx="200" cy="200" r="190" fill="#fff" opacity=".93"/><text x="110" y="150" font-size="90" text-anchor="middle">🛒</text><text x="290" y="150" font-size="90" text-anchor="middle">🥖</text><text x="110" y="300" font-size="90" text-anchor="middle">🧀</text><text x="290" y="300" font-size="90" text-anchor="middle">🍎</text></svg>
+ghiceste:
+  intrebare: "Cum se spune „a face cumpărături” în franceză?"
+  variante: "a) faire les courses · b) faire la course · c) faire du commerce"
+  raspuns: |
+    **a) faire les courses.** Atenție la plural: *les courses* = cumpărăturile (*la course* = alergarea, cursa).
+sectiuni:
+- id: liste
+  titlu: "La liste de courses"
+  toc: Lista de cumpărături
+  md: |
+    Înainte să mergi la magazin, scrii **lista** (*la liste de courses*). Un exemplu scris de noi:
+
+    :::cards
+    **à la boulangerie** *une baguette, deux croissants*
+    **au rayon fruits et légumes** *des pommes, des bananes, des tomates*
+    **au rayon laitier** *du lait, du beurre, du fromage*
+    **à l'épicerie** *du riz, de l'huile, du sucre*
+    :::
+
+    **Cuvinte:** *le supermarché* (supermarketul), *le rayon* (raionul), *le chariot* (cărucior), *la caisse* (casa), *acheter* (a cumpăra), *oublier* (a uita).
+
+    [[lab supermarche]]
+
+    [[mini]]
+- id: dialogue
+  titlu: "Un dialogue"
+  toc: Dialogul
+  md: |
+    Un dialog scris de noi (nu cel din manual):
+
+    - *Lola : On va faire les courses ? Le supermarché n'est pas loin.*
+    - *Max : D'accord. J'ai la liste sur mon portable.*
+    - *Lola : Qu'est-ce qu'on prend à la boulangerie ?*
+    - *Max : Des croissants et une baguette. Ensuite, des pommes de terre et des bananes.*
+    - *Lola : Et au rayon des fromages ?*
+    - *Max : Du fromage et du beurre. Pour le dîner, il nous faut aussi du lait.*
+    - *Lola : Alors, c'est parti !*
+
+    :::rezolvat Exemplu rezolvat: vrai ou faux ?
+    Afirmația: *Le supermarché est très loin.* Adevărat sau fals?
+    - În dialog: *Le supermarché n'est pas loin.*
+    - Afirmația spune contrariul.
+    - Răspuns: **fals**.
+    :::
+
+    :::randul Rândul tău: ce cumpără la raionul de brânzeturi?
+    Citește din nou dialogul. Ce produs cumpără Max la raionul de brânzeturi, pe lângă unt (*beurre*)? Un cuvânt, fără articol.
+    raspuns: fromage / du fromage
+    indiciu: Raionul se numește „des fromages”.
+    rezolvare: Cumpără *du **fromage*** și *du beurre*.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**faire les courses** = a face cumpărături; **la liste de courses** = lista de cumpărături."
+- "Locuri: **le supermarché, le rayon, la boulangerie, l'épicerie**."
+- "Produse: **le pain, le lait, le beurre, le fromage, les fruits**."
+- "Dialog: **Qu'est-ce qu'on prend ? / Il nous faut… / C'est parti !**"
+- "**Courses** (plural) = cumpărături; **course** = cursă."
+greseli:
+- ["faire la course (cumpărături)", "*faire **les courses***"]
+- ["du pain frais (feminin)", "*le pain* e masculin: *du pain*"]
+- ["Je suis une liste", "*J'ai une liste*"]
+glosar:
+- ["faire les courses", "a face cumpărături"]
+- ["une liste de courses", "o listă de cumpărături"]
+- ["un rayon", "un raion"]
+- ["un chariot", "un cărucior"]
+- ["une caisse", "o casă de marcat"]
+- ["acheter", "a cumpăra"]
+- ["oublier", "a uita"]
+- ["C'est parti !", "Să mergem!"]
+surse:
+- "Manualul de limba franceză (limba modernă 2) pentru clasa a VII-a, Editura Booklet, Unitatea 1, „Je repère”. Exemplele, dialogurile și textele din lecție sunt scrise independent."
+linkuri_subsol:
+- ["echange-verbal.html", "Lecția următoare: Engager un échange verbal"]
+intrebari:
+- {"id": "f1a-m1", "at": "liste", "sec": "liste", "t": "mcq", "q": "Ce înseamnă „faire les courses”?", "o": ["a face cumpărături", "a alerga", "a găti", "a învăța"], "a": 0, "e": "Les courses = cumpărăturile."}
+- {"id": "f1a-m2", "at": "liste", "sec": "liste", "t": "mcq", "q": "Unde cumperi croissante?", "o": ["à la boulangerie", "à la librairie", "à la poissonnerie", "à la pharmacie"], "a": 0, "e": "Boulangerie."}
+- {"id": "f1a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "În dialog, supermarketul e departe.", "a": false, "e": "N'est pas loin."}
+- {"id": "f1a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce ia Max la raionul de lactate?", "o": ["du fromage et du beurre", "du pain", "des pommes", "des croissants"], "a": 0, "e": "Du fromage et du beurre."}
+- {"id": "f1a-1", "at": "final", "sec": "liste", "t": "mcq", "q": "„Un rayon” este:", "o": ["un raion", "o cursă", "un preț", "o pungă"], "a": 0, "e": "Raion."}
+- {"id": "f1a-2", "at": "final", "sec": "liste", "t": "mcq", "q": "„La caisse” este:", "o": ["casa de marcat", "sacoșa", "lista", "banana"], "a": 0, "e": "Caisse."}
+- {"id": "f1a-3", "at": "final", "sec": "liste", "t": "mcq", "q": "„Du lait” înseamnă:", "o": ["lapte", "pâine", "unt", "brânză"], "a": 0, "e": "Lait."}
+- {"id": "f1a-4", "at": "final", "sec": "liste", "t": "match", "q": "Asociază.", "pairs": [["la baguette", "la boulangerie"], ["les pommes", "le rayon fruits"], ["le fromage", "le rayon laitier"]], "e": "Produs și raion."}
+- {"id": "f1a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Max are lista pe portabil.", "a": true, "e": "Sur mon portable."}
+- {"id": "f1a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "„C'est parti !” înseamnă:", "o": ["Să mergem!", "E gata.", "Am plecat deja.", "E scump."], "a": 0, "e": "Să mergem."}
+- {"id": "f1a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce cumpără Lola și Max pentru cină, în afară de lapte?", "o": ["brânză și unt", "pește", "rochie", "cărți"], "a": 0, "e": "Du fromage et du beurre."}
+- {"id": "f1a-8", "at": "final", "sec": "liste", "t": "tf", "q": "„Les courses” (plural) înseamnă cumpărături.", "a": true, "e": "Faire les courses."}

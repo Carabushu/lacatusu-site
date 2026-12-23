@@ -49312,6 +49312,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u5"
  },
+ "adverbes-quantite": {
+  "title": "Les adverbes de quantité",
+  "subject": "Limba franceză",
+  "url": "franceza-7/adverbes-quantite.html",
+  "q": [
+   {
+    "id": "f1g-m1",
+    "at": "adverbes",
+    "sec": "adverbes",
+    "t": "mcq",
+    "q": "„Prea mult” se spune:",
+    "o": [
+     "trop",
+     "peu",
+     "assez",
+     "plus"
+    ],
+    "a": 0,
+    "e": "Trop."
+   },
+   {
+    "id": "f1g-m2",
+    "at": "adverbes",
+    "sec": "adverbes",
+    "t": "mcq",
+    "q": "„Beaucoup ___ fruits.”",
+    "o": [
+     "de",
+     "du",
+     "des",
+     "le"
+    ],
+    "a": 0,
+    "e": "De."
+   },
+   {
+    "id": "f1g-m3",
+    "at": "exercices",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Il mange ___.” (mult, cu verb)",
+    "o": [
+     "beaucoup",
+     "beaucoup de",
+     "de beaucoup",
+     "trop de"
+    ],
+    "a": 0,
+    "e": "Fără de."
+   },
+   {
+    "id": "f1g-m4",
+    "at": "exercices",
+    "sec": "exercices",
+    "t": "tf",
+    "q": "„Peu de” înseamnă „mult”.",
+    "a": false,
+    "e": "Puțin."
+   },
+   {
+    "id": "f1g-1",
+    "at": "final",
+    "sec": "adverbes",
+    "t": "mcq",
+    "q": "„Assez de temps” înseamnă:",
+    "o": [
+     "destul timp",
+     "prea mult timp",
+     "puțin timp",
+     "mult timp"
+    ],
+    "a": 0,
+    "e": "Assez."
+   },
+   {
+    "id": "f1g-2",
+    "at": "final",
+    "sec": "adverbes",
+    "t": "mcq",
+    "q": "„___ d'eau.” (foarte mult)",
+    "o": [
+     "Beaucoup",
+     "Peu",
+     "Assez de",
+     "Trop de"
+    ],
+    "a": 0,
+    "e": "Beaucoup d'."
+   },
+   {
+    "id": "f1g-3",
+    "at": "final",
+    "sec": "adverbes",
+    "t": "mcq",
+    "q": "„Moins de sucre” înseamnă:",
+    "o": [
+     "mai puțin zahăr",
+     "mai mult zahăr",
+     "prea mult zahăr",
+     "destul zahăr"
+    ],
+    "a": 0,
+    "e": "Moins."
+   },
+   {
+    "id": "f1g-4",
+    "at": "final",
+    "sec": "adverbes",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "beaucoup de",
+      "mult"
+     ],
+     [
+      "assez de",
+      "destul"
+     ],
+     [
+      "trop de",
+      "prea mult"
+     ],
+     [
+      "peu de",
+      "puțin"
+     ]
+    ],
+    "e": "Adverbe."
+   },
+   {
+    "id": "f1g-5",
+    "at": "final",
+    "sec": "adverbes",
+    "t": "tf",
+    "q": "După „beaucoup” vine „des” (beaucoup des pommes).",
+    "a": false,
+    "e": "De."
+   },
+   {
+    "id": "f1g-6",
+    "at": "final",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Tu dors ___.” (prea mult)",
+    "o": [
+     "trop",
+     "trop de",
+     "de trop",
+     "beaucoup de"
+    ],
+    "a": 0,
+    "e": "Fără de."
+   },
+   {
+    "id": "f1g-7",
+    "at": "final",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Un peu de sel” înseamnă:",
+    "o": [
+     "un pic de sare",
+     "multă sare",
+     "nicio sare",
+     "prea multă sare"
+    ],
+    "a": 0,
+    "e": "Un peu."
+   },
+   {
+    "id": "f1g-8",
+    "at": "final",
+    "sec": "adverbes",
+    "t": "tf",
+    "q": "„Plus de légumes” înseamnă mai multe legume.",
+    "a": true,
+    "e": "Plus."
+   }
+  ],
+  "unit": "franceza-7-u1"
+ },
  "animaux-sauvages": {
   "title": "Les animaux sauvages",
   "subject": "Limba franceză",
@@ -49498,6 +49679,364 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u6"
+ },
+ "article-partitif": {
+  "title": "L'article partitif",
+  "subject": "Limba franceză",
+  "url": "franceza-7/article-partitif.html",
+  "q": [
+   {
+    "id": "f1f-m1",
+    "at": "formes",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„___ lait” (masc.)",
+    "o": [
+     "du",
+     "de la",
+     "de l'",
+     "des"
+    ],
+    "a": 0,
+    "e": "Du."
+   },
+   {
+    "id": "f1f-m2",
+    "at": "formes",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„___ eau”",
+    "o": [
+     "de l'",
+     "du",
+     "de la",
+     "des"
+    ],
+    "a": 0,
+    "e": "De l'."
+   },
+   {
+    "id": "f1f-m3",
+    "at": "negation",
+    "sec": "negation",
+    "t": "mcq",
+    "q": "„Je ne mange pas ___ viande.”",
+    "o": [
+     "de",
+     "de la",
+     "du",
+     "des"
+    ],
+    "a": 0,
+    "e": "De."
+   },
+   {
+    "id": "f1f-m4",
+    "at": "negation",
+    "sec": "negation",
+    "t": "tf",
+    "q": "După „ne … pas” partitivul rămâne „du”.",
+    "a": false,
+    "e": "De."
+   },
+   {
+    "id": "f1f-1",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„___ soupe” (fem.)",
+    "o": [
+     "de la",
+     "du",
+     "de l'",
+     "des"
+    ],
+    "a": 0,
+    "e": "De la."
+   },
+   {
+    "id": "f1f-2",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„___ pâtes” (plural)",
+    "o": [
+     "des",
+     "du",
+     "de la",
+     "de l'"
+    ],
+    "a": 0,
+    "e": "Des."
+   },
+   {
+    "id": "f1f-3",
+    "at": "final",
+    "sec": "formes",
+    "t": "mcq",
+    "q": "„Elle boit ___ jus.”",
+    "o": [
+     "du",
+     "de la",
+     "des",
+     "l'"
+    ],
+    "a": 0,
+    "e": "Du."
+   },
+   {
+    "id": "f1f-4",
+    "at": "final",
+    "sec": "formes",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "pain",
+      "du"
+     ],
+     [
+      "viande",
+      "de la"
+     ],
+     [
+      "huile",
+      "de l'"
+     ],
+     [
+      "légumes",
+      "des"
+     ]
+    ],
+    "e": "Partitiv."
+   },
+   {
+    "id": "f1f-5",
+    "at": "final",
+    "sec": "formes",
+    "t": "tf",
+    "q": "Partitivul se folosește pentru lucruri nenumărate.",
+    "a": true,
+    "e": "Nenumărate."
+   },
+   {
+    "id": "f1f-6",
+    "at": "final",
+    "sec": "negation",
+    "t": "mcq",
+    "q": "„Il n'y a pas ___ eau.”",
+    "o": [
+     "d'",
+     "de la",
+     "de l'",
+     "des"
+    ],
+    "a": 0,
+    "e": "D'."
+   },
+   {
+    "id": "f1f-7",
+    "at": "final",
+    "sec": "negation",
+    "t": "mcq",
+    "q": "Negativul lui „Je prends du sucre”:",
+    "o": [
+     "Je ne prends pas de sucre.",
+     "Je ne prends pas du sucre.",
+     "Je prends pas du sucre.",
+     "Je ne prends du pas sucre."
+    ],
+    "a": 0,
+    "e": "Pas de."
+   },
+   {
+    "id": "f1f-8",
+    "at": "final",
+    "sec": "negation",
+    "t": "tf",
+    "q": "„Je mange une pomme” are articol partitiv.",
+    "a": false,
+    "e": "Nehotărât."
+   }
+  ],
+  "unit": "franceza-7-u1"
+ },
+ "au-supermarche": {
+  "title": "Je repère : Au supermarché",
+  "subject": "Limba franceză",
+  "url": "franceza-7/au-supermarche.html",
+  "q": [
+   {
+    "id": "f1a-m1",
+    "at": "liste",
+    "sec": "liste",
+    "t": "mcq",
+    "q": "Ce înseamnă „faire les courses”?",
+    "o": [
+     "a face cumpărături",
+     "a alerga",
+     "a găti",
+     "a învăța"
+    ],
+    "a": 0,
+    "e": "Les courses = cumpărăturile."
+   },
+   {
+    "id": "f1a-m2",
+    "at": "liste",
+    "sec": "liste",
+    "t": "mcq",
+    "q": "Unde cumperi croissante?",
+    "o": [
+     "à la boulangerie",
+     "à la librairie",
+     "à la poissonnerie",
+     "à la pharmacie"
+    ],
+    "a": 0,
+    "e": "Boulangerie."
+   },
+   {
+    "id": "f1a-m3",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "În dialog, supermarketul e departe.",
+    "a": false,
+    "e": "N'est pas loin."
+   },
+   {
+    "id": "f1a-m4",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Ce ia Max la raionul de lactate?",
+    "o": [
+     "du fromage et du beurre",
+     "du pain",
+     "des pommes",
+     "des croissants"
+    ],
+    "a": 0,
+    "e": "Du fromage et du beurre."
+   },
+   {
+    "id": "f1a-1",
+    "at": "final",
+    "sec": "liste",
+    "t": "mcq",
+    "q": "„Un rayon” este:",
+    "o": [
+     "un raion",
+     "o cursă",
+     "un preț",
+     "o pungă"
+    ],
+    "a": 0,
+    "e": "Raion."
+   },
+   {
+    "id": "f1a-2",
+    "at": "final",
+    "sec": "liste",
+    "t": "mcq",
+    "q": "„La caisse” este:",
+    "o": [
+     "casa de marcat",
+     "sacoșa",
+     "lista",
+     "banana"
+    ],
+    "a": 0,
+    "e": "Caisse."
+   },
+   {
+    "id": "f1a-3",
+    "at": "final",
+    "sec": "liste",
+    "t": "mcq",
+    "q": "„Du lait” înseamnă:",
+    "o": [
+     "lapte",
+     "pâine",
+     "unt",
+     "brânză"
+    ],
+    "a": 0,
+    "e": "Lait."
+   },
+   {
+    "id": "f1a-4",
+    "at": "final",
+    "sec": "liste",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "la baguette",
+      "la boulangerie"
+     ],
+     [
+      "les pommes",
+      "le rayon fruits"
+     ],
+     [
+      "le fromage",
+      "le rayon laitier"
+     ]
+    ],
+    "e": "Produs și raion."
+   },
+   {
+    "id": "f1a-5",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "Max are lista pe portabil.",
+    "a": true,
+    "e": "Sur mon portable."
+   },
+   {
+    "id": "f1a-6",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "„C'est parti !” înseamnă:",
+    "o": [
+     "Să mergem!",
+     "E gata.",
+     "Am plecat deja.",
+     "E scump."
+    ],
+    "a": 0,
+    "e": "Să mergem."
+   },
+   {
+    "id": "f1a-7",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Ce cumpără Lola și Max pentru cină, în afară de lapte?",
+    "o": [
+     "brânză și unt",
+     "pește",
+     "rochie",
+     "cărți"
+    ],
+    "a": 0,
+    "e": "Du fromage et du beurre."
+   },
+   {
+    "id": "f1a-8",
+    "at": "final",
+    "sec": "liste",
+    "t": "tf",
+    "q": "„Les courses” (plural) înseamnă cumpărături.",
+    "a": true,
+    "e": "Faire les courses."
+   }
+  ],
+  "unit": "franceza-7-u1"
  },
  "au-zoo": {
   "title": "Je repère : Au zoo",
@@ -49855,6 +50394,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u4"
+ },
+ "commerces-aliments": {
+  "title": "Les commerces et les aliments",
+  "subject": "Limba franceză",
+  "url": "franceza-7/commerces-aliments.html",
+  "q": [
+   {
+    "id": "f1d-m1",
+    "at": "commerces",
+    "sec": "commerces",
+    "t": "mcq",
+    "q": "Unde cumperi pâine?",
+    "o": [
+     "à la boulangerie",
+     "à la boucherie",
+     "à la poissonnerie",
+     "à la crémerie"
+    ],
+    "a": 0,
+    "e": "Boulangerie."
+   },
+   {
+    "id": "f1d-m2",
+    "at": "commerces",
+    "sec": "commerces",
+    "t": "mcq",
+    "q": "Cine vinde carne?",
+    "o": [
+     "le boucher",
+     "le boulanger",
+     "le pâtissier",
+     "le poissonnier"
+    ],
+    "a": 0,
+    "e": "Boucher."
+   },
+   {
+    "id": "f1d-m3",
+    "at": "aliments",
+    "sec": "aliments",
+    "t": "mcq",
+    "q": "„Du fromage” se cumpără la:",
+    "o": [
+     "la crémerie",
+     "la boulangerie",
+     "la poissonnerie",
+     "la boucherie"
+    ],
+    "a": 0,
+    "e": "Crémerie."
+   },
+   {
+    "id": "f1d-m4",
+    "at": "aliments",
+    "sec": "aliments",
+    "t": "tf",
+    "q": "Peștele se cumpără de la poissonnerie.",
+    "a": true,
+    "e": "Poisson."
+   },
+   {
+    "id": "f1d-1",
+    "at": "final",
+    "sec": "commerces",
+    "t": "mcq",
+    "q": "O cofetărie se numește:",
+    "o": [
+     "une pâtisserie",
+     "une épicerie",
+     "une crémerie",
+     "une boucherie"
+    ],
+    "a": 0,
+    "e": "Pâtisserie."
+   },
+   {
+    "id": "f1d-2",
+    "at": "final",
+    "sec": "commerces",
+    "t": "mcq",
+    "q": "„Du jambon” se cumpără la:",
+    "o": [
+     "la charcuterie",
+     "la crémerie",
+     "la poissonnerie",
+     "la boulangerie"
+    ],
+    "a": 0,
+    "e": "Charcuterie."
+   },
+   {
+    "id": "f1d-3",
+    "at": "final",
+    "sec": "commerces",
+    "t": "mcq",
+    "q": "Orezul și uleiul se cumpără de la:",
+    "o": [
+     "l'épicerie",
+     "la boucherie",
+     "la poissonnerie",
+     "la pâtisserie"
+    ],
+    "a": 0,
+    "e": "Épicerie."
+   },
+   {
+    "id": "f1d-4",
+    "at": "final",
+    "sec": "commerces",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "le pain",
+      "la boulangerie"
+     ],
+     [
+      "la viande",
+      "la boucherie"
+     ],
+     [
+      "le poisson",
+      "la poissonnerie"
+     ],
+     [
+      "le lait",
+      "la crémerie"
+     ]
+    ],
+    "e": "Magazin și produs."
+   },
+   {
+    "id": "f1d-5",
+    "at": "final",
+    "sec": "commerces",
+    "t": "tf",
+    "q": "„Le boulanger” vinde pește.",
+    "a": false,
+    "e": "Boulanger = brutar."
+   },
+   {
+    "id": "f1d-6",
+    "at": "final",
+    "sec": "aliments",
+    "t": "mcq",
+    "q": "Care e un produs lactat?",
+    "o": [
+     "le yaourt",
+     "le bœuf",
+     "le saumon",
+     "le pain"
+    ],
+    "a": 0,
+    "e": "Yaourt."
+   },
+   {
+    "id": "f1d-7",
+    "at": "final",
+    "sec": "aliments",
+    "t": "mcq",
+    "q": "„Le poulet” este:",
+    "o": [
+     "carne de pui",
+     "pește",
+     "brânză",
+     "pâine"
+    ],
+    "a": 0,
+    "e": "Poulet = pui."
+   },
+   {
+    "id": "f1d-8",
+    "at": "final",
+    "sec": "aliments",
+    "t": "tf",
+    "q": "„Le beurre” este un produs lactat.",
+    "a": true,
+    "e": "Unt."
+   }
+  ],
+  "unit": "franceza-7-u1"
  },
  "comparer-qualites": {
   "title": "Comparer des qualités : plus, aussi, moins … que",
@@ -50420,6 +51140,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u4"
  },
+ "echange-verbal": {
+  "title": "Engager un échange verbal",
+  "subject": "Limba franceză",
+  "url": "franceza-7/echange-verbal.html",
+  "q": [
+   {
+    "id": "f1b-m1",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Cum începi o conversație la magazin?",
+    "o": [
+     "Bonjour",
+     "Au revoir",
+     "Merci",
+     "De rien"
+    ],
+    "a": 0,
+    "e": "Bonjour."
+   },
+   {
+    "id": "f1b-m2",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "„Et avec ceci ?” înseamnă:",
+    "o": [
+     "Și cu asta?",
+     "Cu cine?",
+     "Când?",
+     "Unde?"
+    ],
+    "a": 0,
+    "e": "Et avec ceci."
+   },
+   {
+    "id": "f1b-m3",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "Cum ceri politicos o baghetă?",
+    "o": [
+     "Je voudrais une baguette, s'il vous plaît.",
+     "Donne baguette.",
+     "Je baguette.",
+     "Baguette ici."
+    ],
+    "a": 0,
+    "e": "Je voudrais."
+   },
+   {
+    "id": "f1b-m4",
+    "at": "dialogue",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "După „Merci” se poate răspunde „De rien”.",
+    "a": true,
+    "e": "Cu plăcere."
+   },
+   {
+    "id": "f1b-1",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Cum închei?",
+    "o": [
+     "Au revoir.",
+     "Bonjour.",
+     "Vous désirez ?",
+     "Et avec ceci ?"
+    ],
+    "a": 0,
+    "e": "Au revoir."
+   },
+   {
+    "id": "f1b-2",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "„Ce sera tout ?” înseamnă:",
+    "o": [
+     "Asta e tot?",
+     "Ce preț?",
+     "Cine e?",
+     "Ce oră e?"
+    ],
+    "a": 0,
+    "e": "Ce sera tout."
+   },
+   {
+    "id": "f1b-3",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Cum răspunzi la „Merci” ?",
+    "o": [
+     "De rien.",
+     "Bonjour.",
+     "Je voudrais.",
+     "Ça fait."
+    ],
+    "a": 0,
+    "e": "De rien."
+   },
+   {
+    "id": "f1b-4",
+    "at": "final",
+    "sec": "etapes",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "Bonjour",
+      "început"
+     ],
+     [
+      "Je voudrais…",
+      "cerere"
+     ],
+     [
+      "Je vous dois combien ?",
+      "preț"
+     ],
+     [
+      "Au revoir",
+      "încheiere"
+     ]
+    ],
+    "e": "Etape."
+   },
+   {
+    "id": "f1b-5",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "tf",
+    "q": "Vânzătorul întreabă „Vous désirez ?” la început.",
+    "a": true,
+    "e": "Ce doriți."
+   },
+   {
+    "id": "f1b-6",
+    "at": "final",
+    "sec": "dialogue",
+    "t": "mcq",
+    "q": "„Ça fait 8 €” înseamnă:",
+    "o": [
+     "Face 8 €.",
+     "Am 8 €.",
+     "Costă 18 €.",
+     "Sunt 80 €."
+    ],
+    "a": 0,
+    "e": "Ça fait."
+   },
+   {
+    "id": "f1b-7",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Care e mai politicos?",
+    "o": [
+     "Je voudrais…",
+     "Je veux…",
+     "Donne-moi…",
+     "Moi, …"
+    ],
+    "a": 0,
+    "e": "Je voudrais."
+   },
+   {
+    "id": "f1b-8",
+    "at": "final",
+    "sec": "etapes",
+    "t": "tf",
+    "q": "„Je vous dois combien ?” se spune când ceri prețul.",
+    "a": true,
+    "e": "Plata."
+   }
+  ],
+  "unit": "franceza-7-u1"
+ },
  "elision": {
   "title": "Coin phonétique : l'élision",
   "subject": "Limba franceză",
@@ -50600,6 +51501,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u6"
+ },
+ "evaluation-1-delf-a2": {
+  "title": "Évaluation 1 : entraînement au DELF A2",
+  "subject": "Limba franceză",
+  "url": "franceza-7/evaluation-1-delf-a2.html",
+  "q": [
+   {
+    "id": "f1x-m1",
+    "at": "oral",
+    "sec": "oral",
+    "t": "tf",
+    "q": "Documentele se aud de două ori.",
+    "a": true,
+    "e": "De două ori."
+   },
+   {
+    "id": "f1x-m2",
+    "at": "oral",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "„Je vais à la boucherie” înseamnă:",
+    "o": [
+     "merg la măcelărie",
+     "merg la brutărie",
+     "merg acasă",
+     "merg la școală"
+    ],
+    "a": 0,
+    "e": "Boucherie."
+   },
+   {
+    "id": "f1x-m3",
+    "at": "orale",
+    "sec": "orale",
+    "t": "mcq",
+    "q": "„Le matin” înseamnă:",
+    "o": [
+     "dimineața",
+     "seara",
+     "la prânz",
+     "noaptea"
+    ],
+    "a": 0,
+    "e": "Matin."
+   },
+   {
+    "id": "f1x-m4",
+    "at": "ecrits",
+    "sec": "ecrits",
+    "t": "mcq",
+    "q": "„Nous devons faire notre lit” înseamnă:",
+    "o": [
+     "trebuie să ne facem patul",
+     "ne place patul",
+     "cumpărăm un pat",
+     "dormim mult"
+    ],
+    "a": 0,
+    "e": "Devons."
+   },
+   {
+    "id": "f1x-1",
+    "at": "final",
+    "sec": "oral",
+    "t": "mcq",
+    "q": "Ce faci înainte de ascultare?",
+    "o": [
+     "citești întrebările",
+     "scrii eseul",
+     "pleci",
+     "dormi"
+    ],
+    "a": 0,
+    "e": "Întrebările."
+   },
+   {
+    "id": "f1x-2",
+    "at": "final",
+    "sec": "orale",
+    "t": "mcq",
+    "q": "Care propoziție e corectă?",
+    "o": [
+     "Je ne mange pas de poisson.",
+     "Je ne mange pas du poisson.",
+     "Je mange pas de poisson.",
+     "Je ne pas mange poisson."
+    ],
+    "a": 0,
+    "e": "Pas de."
+   },
+   {
+    "id": "f1x-3",
+    "at": "final",
+    "sec": "ecrits",
+    "t": "mcq",
+    "q": "„Une colonie de vacances” este:",
+    "o": [
+     "o tabără de vară",
+     "un hotel",
+     "un magazin",
+     "o școală"
+    ],
+    "a": 0,
+    "e": "Tabără."
+   },
+   {
+    "id": "f1x-4",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "mcq",
+    "q": "Câte cuvinte are e-mailul?",
+    "o": [
+     "80–90",
+     "8",
+     "800",
+     "1"
+    ],
+    "a": 0,
+    "e": "80–90."
+   },
+   {
+    "id": "f1x-5",
+    "at": "final",
+    "sec": "orale",
+    "t": "tf",
+    "q": "Poți descrie un cuvânt pe care nu-l știi.",
+    "a": true,
+    "e": "C'est un fruit rouge."
+   },
+   {
+    "id": "f1x-6",
+    "at": "final",
+    "sec": "ecrite",
+    "t": "mcq",
+    "q": "Timpul verbelor din e-mail:",
+    "o": [
+     "prezent",
+     "trecut",
+     "condițional",
+     "viitor"
+    ],
+    "a": 0,
+    "e": "Prezent."
+   },
+   {
+    "id": "f1x-7",
+    "at": "final",
+    "sec": "orale",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "le matin",
+      "dimineața"
+     ],
+     [
+      "à midi",
+      "la prânz"
+     ],
+     [
+      "le soir",
+      "seara"
+     ],
+     [
+      "la nuit",
+      "noaptea"
+     ]
+    ],
+    "e": "Momente."
+   },
+   {
+    "id": "f1x-8",
+    "at": "final",
+    "sec": "oral",
+    "t": "tf",
+    "q": "Notezi numele magazinelor și cantitățile.",
+    "a": true,
+    "e": "Informații."
+   }
+  ],
+  "unit": "franceza-7-u1"
  },
  "evaluation-2-delf-a2": {
   "title": "Évaluation 2 : entraînement au DELF A2",
@@ -51319,6 +52401,193 @@ window.BANK = {
   ],
   "unit": "franceza-7-u5"
  },
+ "exprimer-quantite": {
+  "title": "Exprimer la quantité",
+  "subject": "Limba franceză",
+  "url": "franceza-7/exprimer-quantite.html",
+  "q": [
+   {
+    "id": "f1c-m1",
+    "at": "mesures",
+    "sec": "mesures",
+    "t": "mcq",
+    "q": "„Un litre ___ lait.”",
+    "o": [
+     "de",
+     "du",
+     "des",
+     "le"
+    ],
+    "a": 0,
+    "e": "Un litre de lait."
+   },
+   {
+    "id": "f1c-m2",
+    "at": "mesures",
+    "sec": "mesures",
+    "t": "mcq",
+    "q": "„Un verre ___ eau.”",
+    "o": [
+     "d'",
+     "de",
+     "du",
+     "des"
+    ],
+    "a": 0,
+    "e": "D'eau."
+   },
+   {
+    "id": "f1c-m3",
+    "at": "liste",
+    "sec": "liste",
+    "t": "mcq",
+    "q": "O felie de șuncă:",
+    "o": [
+     "une tranche de jambon",
+     "un pot de jambon",
+     "une tasse de jambon",
+     "un litre de jambon"
+    ],
+    "a": 0,
+    "e": "Tranche."
+   },
+   {
+    "id": "f1c-m4",
+    "at": "liste",
+    "sec": "liste",
+    "t": "tf",
+    "q": "După „un kilo” se folosește „du”.",
+    "a": false,
+    "e": "De."
+   },
+   {
+    "id": "f1c-1",
+    "at": "final",
+    "sec": "mesures",
+    "t": "mcq",
+    "q": "Un borcan de dulceață:",
+    "o": [
+     "un pot de confiture",
+     "une tasse de confiture",
+     "un verre de confiture",
+     "un litre de confiture"
+    ],
+    "a": 0,
+    "e": "Pot."
+   },
+   {
+    "id": "f1c-2",
+    "at": "final",
+    "sec": "mesures",
+    "t": "mcq",
+    "q": "O cutie de ton:",
+    "o": [
+     "une boîte de thon",
+     "une tranche de thon",
+     "un verre de thon",
+     "un pot de thon"
+    ],
+    "a": 0,
+    "e": "Boîte."
+   },
+   {
+    "id": "f1c-3",
+    "at": "final",
+    "sec": "mesures",
+    "t": "mcq",
+    "q": "Un pachet de biscuiți:",
+    "o": [
+     "un paquet de biscuits",
+     "une tasse de biscuits",
+     "un verre de biscuits",
+     "une bouteille de biscuits"
+    ],
+    "a": 0,
+    "e": "Paquet."
+   },
+   {
+    "id": "f1c-4",
+    "at": "final",
+    "sec": "mesures",
+    "t": "mcq",
+    "q": "O ceașcă de cafea:",
+    "o": [
+     "une tasse de café",
+     "un pot de café",
+     "un verre de café",
+     "une boîte de café"
+    ],
+    "a": 0,
+    "e": "Tasse."
+   },
+   {
+    "id": "f1c-5",
+    "at": "final",
+    "sec": "mesures",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "une bouteille de",
+      "eau"
+     ],
+     [
+      "un paquet de",
+      "biscuits"
+     ],
+     [
+      "une tranche de",
+      "jambon"
+     ],
+     [
+      "un pot de",
+      "confiture"
+     ]
+    ],
+    "e": "Ambalaje."
+   },
+   {
+    "id": "f1c-6",
+    "at": "final",
+    "sec": "mesures",
+    "t": "tf",
+    "q": "„5 pommes” are „de” între număr și produs.",
+    "a": false,
+    "e": "Fără de."
+   },
+   {
+    "id": "f1c-7",
+    "at": "final",
+    "sec": "mesures",
+    "t": "mcq",
+    "q": "Un buchet de flori:",
+    "o": [
+     "un bouquet de fleurs",
+     "un pot de fleurs",
+     "une tranche de fleurs",
+     "un litre de fleurs"
+    ],
+    "a": 0,
+    "e": "Bouquet."
+   },
+   {
+    "id": "f1c-8",
+    "at": "final",
+    "sec": "liste",
+    "t": "mcq",
+    "q": "„Une barquette de fraises” este:",
+    "o": [
+     "o caserolă de căpșuni",
+     "o sticlă de suc",
+     "un pahar de apă",
+     "o ceașcă de ceai"
+    ],
+    "a": 0,
+    "e": "Barquette."
+   }
+  ],
+  "unit": "franceza-7-u1"
+ },
  "feminin-adjectifs": {
   "title": "Le féminin des adjectifs",
   "subject": "Limba franceză",
@@ -51892,6 +53161,181 @@ window.BANK = {
   ],
   "unit": "franceza-7-u5"
  },
+ "gouts-de-france": {
+  "title": "Je m'informe : Goûts de France",
+  "subject": "Limba franceză",
+  "url": "franceza-7/gouts-de-france.html",
+  "q": [
+   {
+    "id": "f1j-m1",
+    "at": "croissant",
+    "sec": "croissant",
+    "t": "mcq",
+    "q": "Povestea croissantului din 1683 este:",
+    "o": [
+     "o legendă",
+     "un fapt sigur",
+     "o lege",
+     "o rețetă"
+    ],
+    "a": 0,
+    "e": "Legendă."
+   },
+   {
+    "id": "f1j-m2",
+    "at": "croissant",
+    "sec": "croissant",
+    "t": "mcq",
+    "q": "Croissantul cu foi apare în:",
+    "o": [
+     "începutul secolului XX",
+     "1683",
+     "1500",
+     "1999"
+    ],
+    "a": 0,
+    "e": "~1905–1915."
+   },
+   {
+    "id": "f1j-m3",
+    "at": "baguette",
+    "sec": "baguette",
+    "t": "mcq",
+    "q": "Baghetă intră pe lista UNESCO în:",
+    "o": [
+     "2022",
+     "1993",
+     "1683",
+     "2010"
+    ],
+    "a": 0,
+    "e": "2022."
+   },
+   {
+    "id": "f1j-m4",
+    "at": "baguette",
+    "sec": "baguette",
+    "t": "tf",
+    "q": "Camembertul e din Normandia.",
+    "a": true,
+    "e": "Normandia."
+   },
+   {
+    "id": "f1j-1",
+    "at": "final",
+    "sec": "croissant",
+    "t": "mcq",
+    "q": "Cine a deschis la Paris o boulangerie viennoise?",
+    "o": [
+     "August Zang",
+     "Marie Harel",
+     "Napoleon",
+     "Louis XIV"
+    ],
+    "a": 0,
+    "e": "Zang."
+   },
+   {
+    "id": "f1j-2",
+    "at": "final",
+    "sec": "baguette",
+    "t": "mcq",
+    "q": "Decretul despre pâinea tradițională e din:",
+    "o": [
+     "1993",
+     "1793",
+     "2022",
+     "1683"
+    ],
+    "a": 0,
+    "e": "1993."
+   },
+   {
+    "id": "f1j-3",
+    "at": "final",
+    "sec": "baguette",
+    "t": "mcq",
+    "q": "Camembertul are AOP din:",
+    "o": [
+     "1992",
+     "1993",
+     "2022",
+     "1683"
+    ],
+    "a": 0,
+    "e": "1992."
+   },
+   {
+    "id": "f1j-4",
+    "at": "final",
+    "sec": "baguette",
+    "t": "tf",
+    "q": "Marie Harel e legată de camembert.",
+    "a": true,
+    "e": "Brânzăreasa."
+   },
+   {
+    "id": "f1j-5",
+    "at": "final",
+    "sec": "baguette",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "baghetă",
+      "UNESCO 2022"
+     ],
+     [
+      "camembert",
+      "AOP 1992"
+     ],
+     [
+      "masa franceză",
+      "UNESCO 2010"
+     ],
+     [
+      "August Zang",
+      "1838–1839"
+     ]
+    ],
+    "e": "Date."
+   },
+   {
+    "id": "f1j-6",
+    "at": "final",
+    "sec": "croissant",
+    "t": "tf",
+    "q": "Marie-Antoinette a adus croissantul din Viena (fapt dovedit).",
+    "a": false,
+    "e": "Legendă."
+   },
+   {
+    "id": "f1j-7",
+    "at": "final",
+    "sec": "croissant",
+    "t": "mcq",
+    "q": "„Le beurre” este:",
+    "o": [
+     "untul",
+     "laptele",
+     "pâinea",
+     "zahărul"
+    ],
+    "a": 0,
+    "e": "Beurre."
+   },
+   {
+    "id": "f1j-8",
+    "at": "final",
+    "sec": "baguette",
+    "t": "tf",
+    "q": "La test scrii ce cere manualul, chiar dacă știi că e legendă.",
+    "a": true,
+    "e": "Strategie."
+   }
+  ],
+  "unit": "franceza-7-u1"
+ },
  "gouts-preferences": {
   "title": "Exprimer ses goûts et ses préférences",
   "subject": "Limba franceză",
@@ -52283,6 +53727,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u4"
+ },
+ "legumes-fruits": {
+  "title": "Les légumes et les fruits",
+  "subject": "Limba franceză",
+  "url": "franceza-7/legumes-fruits.html",
+  "q": [
+   {
+    "id": "f1e-m1",
+    "at": "legumes",
+    "sec": "legumes",
+    "t": "mcq",
+    "q": "„Une carotte” este:",
+    "o": [
+     "un morcov",
+     "un cartof",
+     "o roșie",
+     "o ceapă"
+    ],
+    "a": 0,
+    "e": "Morcov."
+   },
+   {
+    "id": "f1e-m2",
+    "at": "legumes",
+    "sec": "legumes",
+    "t": "mcq",
+    "q": "Pluralul lui „le chou”:",
+    "o": [
+     "les choux",
+     "les chous",
+     "les chouses",
+     "les chouts"
+    ],
+    "a": 0,
+    "e": "Choux."
+   },
+   {
+    "id": "f1e-m3",
+    "at": "fruits",
+    "sec": "fruits",
+    "t": "mcq",
+    "q": "„Une fraise” este:",
+    "o": [
+     "o căpșună",
+     "o cireașă",
+     "o piersică",
+     "o pară"
+    ],
+    "a": 0,
+    "e": "Căpșună."
+   },
+   {
+    "id": "f1e-m4",
+    "at": "fruits",
+    "sec": "fruits",
+    "t": "tf",
+    "q": "„La pomme de terre” este un fruct.",
+    "a": false,
+    "e": "Legumă."
+   },
+   {
+    "id": "f1e-1",
+    "at": "final",
+    "sec": "legumes",
+    "t": "mcq",
+    "q": "Cartoful se numește:",
+    "o": [
+     "la pomme de terre",
+     "la pomme",
+     "la poire",
+     "la tomate"
+    ],
+    "a": 0,
+    "e": "Pomme de terre."
+   },
+   {
+    "id": "f1e-2",
+    "at": "final",
+    "sec": "legumes",
+    "t": "mcq",
+    "q": "„Un oignon” este:",
+    "o": [
+     "o ceapă",
+     "o roșie",
+     "un ardei",
+     "un morcov"
+    ],
+    "a": 0,
+    "e": "Ceapă."
+   },
+   {
+    "id": "f1e-3",
+    "at": "final",
+    "sec": "legumes",
+    "t": "mcq",
+    "q": "„Le concombre” este:",
+    "o": [
+     "castravetele",
+     "varza",
+     "salata",
+     "ardeiul"
+    ],
+    "a": 0,
+    "e": "Castravete."
+   },
+   {
+    "id": "f1e-4",
+    "at": "final",
+    "sec": "fruits",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "la pomme",
+      "măr"
+     ],
+     [
+      "la poire",
+      "pară"
+     ],
+     [
+      "la cerise",
+      "cireașă"
+     ],
+     [
+      "la pêche",
+      "piersică"
+     ]
+    ],
+    "e": "Fructe."
+   },
+   {
+    "id": "f1e-5",
+    "at": "final",
+    "sec": "fruits",
+    "t": "tf",
+    "q": "Pluralul lui „la banane” este „des bananes”.",
+    "a": true,
+    "e": "-s."
+   },
+   {
+    "id": "f1e-6",
+    "at": "final",
+    "sec": "legumes",
+    "t": "mcq",
+    "q": "Care e masculin?",
+    "o": [
+     "le poivron",
+     "la carotte",
+     "la tomate",
+     "la salade"
+    ],
+    "a": 0,
+    "e": "Le poivron."
+   },
+   {
+    "id": "f1e-7",
+    "at": "final",
+    "sec": "fruits",
+    "t": "mcq",
+    "q": "Care e un fruct?",
+    "o": [
+     "l'orange",
+     "l'oignon",
+     "le chou",
+     "la carotte"
+    ],
+    "a": 0,
+    "e": "Portocala."
+   },
+   {
+    "id": "f1e-8",
+    "at": "final",
+    "sec": "legumes",
+    "t": "tf",
+    "q": "Pluralul lui „chou” se scrie „choux”.",
+    "a": true,
+    "e": "-x."
+   }
+  ],
+  "unit": "franceza-7-u1"
  },
  "les-accessoires": {
   "title": "Les accessoires",
@@ -52834,6 +54459,164 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u6"
+ },
+ "lire-courses": {
+  "title": "Je lis et je comprends : les courses",
+  "subject": "Limba franceză",
+  "url": "franceza-7/lire-courses.html",
+  "q": [
+   {
+    "id": "f1i-m1",
+    "at": "marche",
+    "sec": "marche",
+    "t": "tf",
+    "q": "Inès merge la piață duminică.",
+    "a": false,
+    "e": "Sâmbătă."
+   },
+   {
+    "id": "f1i-m2",
+    "at": "marche",
+    "sec": "marche",
+    "t": "mcq",
+    "q": "Ce cumpără Inès la fromager?",
+    "o": [
+     "du fromage de chèvre",
+     "du pain",
+     "du poisson",
+     "des fraises"
+    ],
+    "a": 0,
+    "e": "Fromage de chèvre."
+   },
+   {
+    "id": "f1i-m3",
+    "at": "sans-caisse",
+    "sec": "sans-caisse",
+    "t": "tf",
+    "q": "Magazinul fără casă are casieri.",
+    "a": false,
+    "e": "Pas de caisse."
+   },
+   {
+    "id": "f1i-m4",
+    "at": "sans-caisse",
+    "sec": "sans-caisse",
+    "t": "mcq",
+    "q": "Cum plătește clientul?",
+    "o": [
+     "automat",
+     "în numerar",
+     "prin cec",
+     "nu plătește"
+    ],
+    "a": 0,
+    "e": "Automat."
+   },
+   {
+    "id": "f1i-1",
+    "at": "final",
+    "sec": "marche",
+    "t": "mcq",
+    "q": "„Un panier” este:",
+    "o": [
+     "un coș",
+     "o casă",
+     "un raion",
+     "un preț"
+    ],
+    "a": 0,
+    "e": "Panier."
+   },
+   {
+    "id": "f1i-2",
+    "at": "final",
+    "sec": "marche",
+    "t": "mcq",
+    "q": "„Tout est très frais” înseamnă:",
+    "o": [
+     "totul e foarte proaspăt",
+     "totul e scump",
+     "totul e vechi",
+     "totul e gratis"
+    ],
+    "a": 0,
+    "e": "Frais."
+   },
+   {
+    "id": "f1i-3",
+    "at": "final",
+    "sec": "marche",
+    "t": "tf",
+    "q": "Bunica și Inès cumpără și morcovi.",
+    "a": true,
+    "e": "Des carottes."
+   },
+   {
+    "id": "f1i-4",
+    "at": "final",
+    "sec": "sans-caisse",
+    "t": "mcq",
+    "q": "„Un capteur” este:",
+    "o": [
+     "un senzor",
+     "un casier",
+     "un client",
+     "un produs"
+    ],
+    "a": 0,
+    "e": "Capteur."
+   },
+   {
+    "id": "f1i-5",
+    "at": "final",
+    "sec": "sans-caisse",
+    "t": "tf",
+    "q": "Camerele văd ce ia clientul.",
+    "a": true,
+    "e": "Caméras."
+   },
+   {
+    "id": "f1i-6",
+    "at": "final",
+    "sec": "sans-caisse",
+    "t": "mcq",
+    "q": "Avantajul spus în text:",
+    "o": [
+     "câștigi timp",
+     "plătești mai puțin",
+     "găsești mai multe produse",
+     "vorbești cu vânzătorul"
+    ],
+    "a": 0,
+    "e": "Gagner du temps."
+   },
+   {
+    "id": "f1i-7",
+    "at": "final",
+    "sec": "sans-caisse",
+    "t": "mcq",
+    "q": "Dezavantajul spus în text:",
+    "o": [
+     "pierzi contactul cu vânzătorii",
+     "e prea ieftin",
+     "e închis",
+     "nu are produse"
+    ],
+    "a": 0,
+    "e": "Contact."
+   },
+   {
+    "id": "f1i-8",
+    "at": "final",
+    "sec": "sans-caisse",
+    "t": "tf",
+    "q": "La „vrai ou faux” cauți fraza din text care dă dreptate.",
+    "a": true,
+    "e": "Justifiez."
+   }
+  ],
+  "unit": "franceza-7-u1"
  },
  "lire-la-mode": {
   "title": "Je lis et je comprends : la mode des ados",
@@ -53750,6 +55533,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u6"
+ },
+ "on-fait-les-courses": {
+  "title": "Recapitulare: On fait les courses !",
+  "subject": "Limba franceză",
+  "url": "franceza-7/on-fait-les-courses.html",
+  "q": [
+   {
+    "id": "f1z-m1",
+    "at": "tableau",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„Une tranche ___ jambon.”",
+    "o": [
+     "de",
+     "du",
+     "des",
+     "la"
+    ],
+    "a": 0,
+    "e": "De."
+   },
+   {
+    "id": "f1z-m2",
+    "at": "tableau",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "Pâine se cumpără la:",
+    "o": [
+     "la boulangerie",
+     "la boucherie",
+     "la crémerie",
+     "la poissonnerie"
+    ],
+    "a": 0,
+    "e": "Boulangerie."
+   },
+   {
+    "id": "f1z-m3",
+    "at": "controle",
+    "sec": "controle",
+    "t": "mcq",
+    "q": "„Vous ___ payer.”",
+    "o": [
+     "devez",
+     "devons",
+     "doivent",
+     "doit"
+    ],
+    "a": 0,
+    "e": "Devez."
+   },
+   {
+    "id": "f1z-m4",
+    "at": "controle",
+    "sec": "controle",
+    "t": "tf",
+    "q": "După negație, partitivul devine „de”.",
+    "a": true,
+    "e": "De."
+   },
+   {
+    "id": "f1z-1",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„Je ne mange pas ___ viande.”",
+    "o": [
+     "de",
+     "de la",
+     "du",
+     "des"
+    ],
+    "a": 0,
+    "e": "De."
+   },
+   {
+    "id": "f1z-2",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„Il mange ___.” (prea mult)",
+    "o": [
+     "trop",
+     "trop de",
+     "de trop",
+     "peu de"
+    ],
+    "a": 0,
+    "e": "Trop."
+   },
+   {
+    "id": "f1z-3",
+    "at": "final",
+    "sec": "tableau",
+    "t": "mcq",
+    "q": "„Elle ___ acheter du lait.”",
+    "o": [
+     "doit",
+     "dois",
+     "devons",
+     "doivent"
+    ],
+    "a": 0,
+    "e": "Doit."
+   },
+   {
+    "id": "f1z-4",
+    "at": "final",
+    "sec": "tableau",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "un litre",
+      "de lait"
+     ],
+     [
+      "une boîte",
+      "de thon"
+     ],
+     [
+      "un paquet",
+      "de biscuits"
+     ],
+     [
+      "une tranche",
+      "de jambon"
+     ]
+    ],
+    "e": "Ambalaje."
+   },
+   {
+    "id": "f1z-5",
+    "at": "final",
+    "sec": "tableau",
+    "t": "tf",
+    "q": "„Pomme de terre” înseamnă măr.",
+    "a": false,
+    "e": "Cartof."
+   },
+   {
+    "id": "f1z-6",
+    "at": "final",
+    "sec": "controle",
+    "t": "mcq",
+    "q": "„___ eau”",
+    "o": [
+     "de l'",
+     "du",
+     "de la",
+     "des"
+    ],
+    "a": 0,
+    "e": "De l'."
+   },
+   {
+    "id": "f1z-7",
+    "at": "final",
+    "sec": "controle",
+    "t": "mcq",
+    "q": "Cum ceri prețul?",
+    "o": [
+     "Je vous dois combien ?",
+     "Vous désirez ?",
+     "Et avec ceci ?",
+     "Ce sera tout ?"
+    ],
+    "a": 0,
+    "e": "Je vous dois."
+   },
+   {
+    "id": "f1z-8",
+    "at": "final",
+    "sec": "controle",
+    "t": "tf",
+    "q": "Pâinea tradițională franceză: decret 1993.",
+    "a": true,
+    "e": "1993."
+   }
+  ],
+  "unit": "franceza-7-u1"
  },
  "ordinateur-internet": {
   "title": "Je découvre les mots : l'ordinateur et Internet",
@@ -54679,6 +56643,187 @@ window.BANK = {
   ],
   "unit": "franceza-7-u6"
  },
+ "projet-specialite": {
+  "title": "Projet de groupe : une spécialité",
+  "subject": "Limba franceză",
+  "url": "franceza-7/projet-specialite.html",
+  "q": [
+   {
+    "id": "f1k-m1",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Primul pas:",
+    "o": [
+     "alegeți specialitatea",
+     "prezentați",
+     "ilustrați",
+     "scrieți textul"
+    ],
+    "a": 0,
+    "e": "Alegerea."
+   },
+   {
+    "id": "f1k-m2",
+    "at": "etapes",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "„Les ingrédients” sunt:",
+    "o": [
+     "ingredientele",
+     "rețetele",
+     "magazinele",
+     "prețurile"
+    ],
+    "a": 0,
+    "e": "Ingrediente."
+   },
+   {
+    "id": "f1k-m3",
+    "at": "modele",
+    "sec": "modele",
+    "t": "mcq",
+    "q": "„___ farine” (fem.)",
+    "o": [
+     "de la",
+     "du",
+     "de l'",
+     "des"
+    ],
+    "a": 0,
+    "e": "De la."
+   },
+   {
+    "id": "f1k-m4",
+    "at": "modele",
+    "sec": "modele",
+    "t": "tf",
+    "q": "Imaginile folosite trebuie să aibă o licență liberă.",
+    "a": true,
+    "e": "Cu sursa."
+   },
+   {
+    "id": "f1k-1",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Ultimul pas:",
+    "o": [
+     "prezentați",
+     "alegeți",
+     "căutați",
+     "ilustrați"
+    ],
+    "a": 0,
+    "e": "Présenter."
+   },
+   {
+    "id": "f1k-2",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "Ce intră în prezentare?",
+    "o": [
+     "nume, origine, ingrediente, preparare",
+     "doar prețul",
+     "doar numele",
+     "doar o poză"
+    ],
+    "a": 0,
+    "e": "Complet."
+   },
+   {
+    "id": "f1k-3",
+    "at": "final",
+    "sec": "modele",
+    "t": "mcq",
+    "q": "„___ œufs” (plural)",
+    "o": [
+     "des",
+     "du",
+     "de la",
+     "de l'"
+    ],
+    "a": 0,
+    "e": "Des."
+   },
+   {
+    "id": "f1k-4",
+    "at": "final",
+    "sec": "modele",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "la farine",
+      "de la farine"
+     ],
+     [
+      "le lait",
+      "du lait"
+     ],
+     [
+      "l'huile",
+      "de l'huile"
+     ],
+     [
+      "les œufs",
+      "des œufs"
+     ]
+    ],
+    "e": "Partitiv."
+   },
+   {
+    "id": "f1k-5",
+    "at": "final",
+    "sec": "modele",
+    "t": "tf",
+    "q": "„Les choux farcis” sunt sarmale (varză umplută).",
+    "a": true,
+    "e": "Choux farcis."
+   },
+   {
+    "id": "f1k-6",
+    "at": "final",
+    "sec": "modele",
+    "t": "mcq",
+    "q": "„Beaucoup de fromage” înseamnă:",
+    "o": [
+     "multă brânză",
+     "puțină brânză",
+     "nicio brânză",
+     "prea puțină brânză"
+    ],
+    "a": 0,
+    "e": "Beaucoup."
+   },
+   {
+    "id": "f1k-7",
+    "at": "final",
+    "sec": "etapes",
+    "t": "tf",
+    "q": "Textul are 5–6 propoziții.",
+    "a": true,
+    "e": "Scurt."
+   },
+   {
+    "id": "f1k-8",
+    "at": "final",
+    "sec": "etapes",
+    "t": "mcq",
+    "q": "De unde cauți informații?",
+    "o": [
+     "Internet (J'explore Internet)",
+     "nicăieri",
+     "doar din memorie",
+     "de la vecin"
+    ],
+    "a": 0,
+    "e": "Internet."
+   }
+  ],
+  "unit": "franceza-7-u1"
+ },
  "pronom-quoi": {
   "title": "Le pronom interrogatif « quoi »",
   "subject": "Limba franceză",
@@ -55044,6 +57189,187 @@ window.BANK = {
    }
   ],
   "unit": "franceza-7-u6"
+ },
+ "verbe-devoir": {
+  "title": "Le présent du verbe « devoir »",
+  "subject": "Limba franceză",
+  "url": "franceza-7/verbe-devoir.html",
+  "q": [
+   {
+    "id": "f1h-m1",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Il ___ payer.”",
+    "o": [
+     "doit",
+     "dois",
+     "devons",
+     "doivent"
+    ],
+    "a": 0,
+    "e": "Doit."
+   },
+   {
+    "id": "f1h-m2",
+    "at": "conjugaison",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Vous ___ attendre.”",
+    "o": [
+     "devez",
+     "devons",
+     "doivent",
+     "doit"
+    ],
+    "a": 0,
+    "e": "Devez."
+   },
+   {
+    "id": "f1h-m3",
+    "at": "exercices",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Ils ___ partir.”",
+    "o": [
+     "doivent",
+     "doit",
+     "devez",
+     "devons"
+    ],
+    "a": 0,
+    "e": "Doivent."
+   },
+   {
+    "id": "f1h-m4",
+    "at": "exercices",
+    "sec": "exercices",
+    "t": "tf",
+    "q": "După „devoir” verbul rămâne la infinitiv.",
+    "a": true,
+    "e": "Infinitiv."
+   },
+   {
+    "id": "f1h-1",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Je ___ faire les courses.”",
+    "o": [
+     "dois",
+     "doit",
+     "devons",
+     "devez"
+    ],
+    "a": 0,
+    "e": "Dois."
+   },
+   {
+    "id": "f1h-2",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Tu ___ choisir.”",
+    "o": [
+     "dois",
+     "doit",
+     "doivent",
+     "devez"
+    ],
+    "a": 0,
+    "e": "Dois."
+   },
+   {
+    "id": "f1h-3",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "mcq",
+    "q": "„Nous ___ acheter du lait.”",
+    "o": [
+     "devons",
+     "devez",
+     "doivent",
+     "doit"
+    ],
+    "a": 0,
+    "e": "Devons."
+   },
+   {
+    "id": "f1h-4",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "match",
+    "q": "Asociază.",
+    "pairs": [
+     [
+      "je",
+      "dois"
+     ],
+     [
+      "il",
+      "doit"
+     ],
+     [
+      "nous",
+      "devons"
+     ],
+     [
+      "ils",
+      "doivent"
+     ]
+    ],
+    "e": "Devoir."
+   },
+   {
+    "id": "f1h-5",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "tf",
+    "q": "„Je vous dois 8 €” înseamnă „vă datorez 8 €”.",
+    "a": true,
+    "e": "Datorie."
+   },
+   {
+    "id": "f1h-6",
+    "at": "final",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "„Elle ___ être au supermarché.” (probabil)",
+    "o": [
+     "doit",
+     "dois",
+     "devons",
+     "devez"
+    ],
+    "a": 0,
+    "e": "Doit."
+   },
+   {
+    "id": "f1h-7",
+    "at": "final",
+    "sec": "exercices",
+    "t": "mcq",
+    "q": "Care e corectă?",
+    "o": [
+     "Il doit acheter du pain.",
+     "Il doit acheté du pain.",
+     "Il dois acheter du pain.",
+     "Il doivent acheter du pain."
+    ],
+    "a": 0,
+    "e": "Infinitiv."
+   },
+   {
+    "id": "f1h-8",
+    "at": "final",
+    "sec": "conjugaison",
+    "t": "tf",
+    "q": "„Vous devons” e o formă corectă.",
+    "a": false,
+    "e": "Vous devez."
+   }
+  ],
+  "unit": "franceza-7-u1"
  },
  "verbe-mettre": {
   "title": "Le présent du verbe mettre",
@@ -85780,4 +88106,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
