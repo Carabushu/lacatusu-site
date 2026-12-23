@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Împărțirea unui număr natural la un număr de o cifră – Matematică clasa a IV-a, lecție interactivă</title>
+<meta name="description" content="Împărțirea unui număr natural la un număr de o cifră pentru clasa a IV-a: algoritmul în scris pas cu pas, cifra 0 în cât, proba prin înmulțire, exerciții rezolvate și probleme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-4/impartirea-o-cifra.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-4/impartirea-o-cifra.html">
+<meta property="og:title" content="Împărțirea unui număr natural la un număr de o cifră – Matematică clasa a IV-a, lecție interactivă">
+<meta property="og:description" content="Împărțirea unui număr natural la un număr de o cifră pentru clasa a IV-a: algoritmul în scris pas cu pas, cifra 0 în cât, proba prin înmulțire, exerciții rezolvate și probleme.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="impartirea-o-cifra">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 4</a><nav><a href="#pasi">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 4 din 7</p>
+<h1>Cum împarți un număr mare fără să te încurci?</h1>
+<p>Înveți să împarți în scris, cifră cu cifră, un număr mare la un număr de o cifră și să verifici cu proba.</p>
+<div class="meta"><span>3 pași, cam 17 minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a IV-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Patru pachete de cărți, fiecare cu același număr de cărți">
+<g transform="translate(0,16)"><rect x="34" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="56" cy="78" r="11" fill="#ffd166"/>
+<circle cx="86" cy="78" r="11" fill="#ffd166"/>
+<circle cx="56" cy="108" r="11" fill="#ffd166"/>
+<circle cx="86" cy="108" r="11" fill="#ffd166"/>
+<circle cx="56" cy="138" r="11" fill="#ffd166"/>
+<circle cx="86" cy="138" r="11" fill="#ffd166"/>
+<rect x="147" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="169" cy="78" r="11" fill="#ffd166"/>
+<circle cx="199" cy="78" r="11" fill="#ffd166"/>
+<circle cx="169" cy="108" r="11" fill="#ffd166"/>
+<circle cx="199" cy="108" r="11" fill="#ffd166"/>
+<circle cx="169" cy="138" r="11" fill="#ffd166"/>
+<circle cx="199" cy="138" r="11" fill="#ffd166"/>
+<rect x="260" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="282" cy="78" r="11" fill="#ffd166"/>
+<circle cx="312" cy="78" r="11" fill="#ffd166"/>
+<circle cx="282" cy="108" r="11" fill="#ffd166"/>
+<circle cx="312" cy="108" r="11" fill="#ffd166"/>
+<circle cx="282" cy="138" r="11" fill="#ffd166"/>
+<circle cx="312" cy="138" r="11" fill="#ffd166"/>
+<rect x="34" y="204" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="56" cy="228" r="11" fill="#ffd166"/>
+<circle cx="86" cy="228" r="11" fill="#ffd166"/>
+<circle cx="56" cy="258" r="11" fill="#ffd166"/>
+<circle cx="86" cy="258" r="11" fill="#ffd166"/>
+<circle cx="56" cy="288" r="11" fill="#ffd166"/>
+<circle cx="86" cy="288" r="11" fill="#ffd166"/></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#pasi">Pas cu pas</a><a href="#zero">Cifra 0</a><a href="#aplic">Aplic</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<section class="pas on" data-titlu="Încearcă" data-min="5">
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Câte cifre are câtul împărțirii 2 472 : 4 ?</p>
+<div class="ghici" data-ok="b">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>două cifre</span></button><button type="button" data-k="b"><span class="k">b</span><span>trei cifre</span></button><button type="button" data-k="c"><span class="k">c</span><span>patru cifre</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>b)</strong> Câtul are <strong>trei cifre</strong>: 2 472 : 4 = 618. Vei vedea cum îl afli, cifră cu cifră.</p>
+</details>
+</div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<style>#lab-m5d .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m5d button,#lab-m5d input[type=text]{min-height:48px;font-size:18px}#lab-m5d .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m5d .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m5d .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m5d .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m5d .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m5d .dot.r{background:#c1121f}
+#lab-m5d .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m5d .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m5d .task{font-size:20px;margin:10px 0}#lab-m5d pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m5d ol{padding-left:22px}#lab-m5d li{margin:6px 0}#lab-m5d input[type=range]{width:100%;min-height:36px}#lab-m5d .num{font-weight:700}
+</style><div class="lab" id="lab-m5d">
+<h3>Laborator: împărțirea în scris, pas cu pas</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div class="ctrl" id="u4p"></div><div id="u4l"></div><div class="ctrl" id="u4s"></div><div class="out" aria-live="polite">Alege un exercițiu și apasă „Pasul următor”.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m5d'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Cât:", "Rest:"];
+
+function GEN(){const d=ri(2,9),c=ri(12,999),r=pick([0,0,ri(0,d-1)]),n=d*c+r; return {q:'Calculează în scris: <b>'+fmt(n)+' : '+d+'</b>. Scrie câtul și restul (0 dacă se împarte exact).',a:[c,r],h:'Împarte cifră cu cifră. Probă: cât × '+d+' + rest = '+fmt(n)+'.',e:fmt(n)+' : '+d+' = '+c+', rest '+r+'. Proba: '+c+' × '+d+' + '+r+' = '+fmt(n)+'.'};}
+
+const PRE=[[84,2],[127,5],[2472,4],[13456,5]];const RND=()=>{const d=ri(2,9);return [d*ri(20,900)+ri(0,d-1),d];};
+
+function steps(n,d){const s=String(n);let i=0,cur=0,q='',st=[],first=true;
+ while(i<s.length){cur=cur*10+ +s[i];i++;if(cur>=d)break;}
+ while(true){const c=Math.floor(cur/d),p=c*d,r=cur-p;q+=c;
+  const intro=first?'Luăm primele cifre, până când avem un număr cel puțin cât '+d+': <b>'+fmt(cur)+'</b>.':'Coborâm cifra următoare: avem <b>'+fmt(cur)+'</b>.';
+  st.push({q:q,t:intro+' '+(c===0?d+' nu se cuprinde în '+fmt(cur)+': scriem 0 la cât.':d+' se cuprinde în '+fmt(cur)+' de <b>'+c+'</b> ori. Scriem '+c+' la cât. '+c+' × '+d+' = '+fmt(p)+'. '+fmt(cur)+' − '+fmt(p)+' = <b>'+r+'</b>.'),r:r});
+  first=false;if(i<s.length){cur=r*10+ +s[i];i++;}else break;}
+ return st;}
+let SN=PRE[0][0],SD=PRE[0][1],si=0,ST=[];
+const sp=lab.querySelector('#u4p'), sl=lab.querySelector('#u4l'), sh=lab.querySelector('#u4s');
+function init(){ST=steps(SN,SD);si=0;rd();}
+function rd(){sp.innerHTML=PRE.map((p,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(p[0]===SN&&p[1]===SD)+'">'+fmt(p[0])+' : '+p[1]+'</button>').join('')+'<button type="button" data-r="1">Alt exercițiu</button>';
+ sp.querySelectorAll('[data-i]').forEach(b=>b.addEventListener('click',()=>{SN=PRE[+b.dataset.i][0];SD=PRE[+b.dataset.i][1];init();}));
+ sp.querySelector('[data-r]').addEventListener('click',()=>{const g=RND();SN=g[0];SD=g[1];init();});
+ const last=si>=ST.length;const shown=ST.slice(0,si);const fq=ST[ST.length-1].q.replace(/^0+(?=\d)/,'');
+ sl.innerHTML='<div class="eq">'+fmt(SN)+' : '+SD+' = '+(si?ST[si-1].q.replace(/^0+(?=\d)/,''):'…')+(last?'<small> rest '+ST[ST.length-1].r+'</small>':'')+'</div><ol>'+shown.map(x=>'<li>'+x.t+'</li>').join('')+'</ol>';
+ sh.innerHTML=last?'':'<button type="button" class="nxt">Pasul următor ▸</button> <button type="button" class="all">Arată tot</button>';
+ if(!last){sh.querySelector('.nxt').addEventListener('click',()=>{si++;rd();});sh.querySelector('.all').addEventListener('click',()=>{si=ST.length;rd();});}
+ out.innerHTML=last?'<b>Gata!</b> Cât '+fq+', rest '+ST[ST.length-1].r+'. Proba: '+fq+' × '+SD+' + '+ST[ST.length-1].r+' = '+fmt(SN)+'.':'Apasă „Pasul următor” și urmărește cifră cu cifră.';}
+init();
+
+
+}
+</script>
+
+
+
+<h2 id="pasi">Cifră cu cifră</h2>
+<p>Împarți în scris, de la <strong>stânga la dreapta</strong>, cifră cu cifră. Încearcă întâi singur cu 127 : 5.</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: împărțirea în scris, pas cu pas</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+<p>La fiecare pas faci patru mici lucruri:</p>
+<ol class="chain"></ol>
+<p>La 127 : 5: 5 se cuprinde de 2 ori în 12 (2 × 5 = 10, rest 2). Cobori 7 → 27. 5 se cuprinde de 5 ori în 27 (5 × 5 = 25, rest 2). Rezultat: <strong>25, rest 2</strong>.</p>
+<div class="mini" data-at="pasi"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Cifra 0, Aplic" data-min="5">
+<h2 id="zero">Când nu se cuprinde</h2>
+<p>Uneori împărțitorul <strong>nu se cuprinde</strong> în numărul pe care l-ai obținut. Atunci scrii <strong>0</strong> la cât și cobori următoarea cifră.</p>
+<p>Exemplu: <strong>2 412 : 4</strong>.</p>
+<ul>
+<li>24 : 4 = 6 → scrii 6.</li>
+<li>Cobori 1. 4 nu se cuprinde în 1 → scrii <strong>0</strong> la cât.</li>
+<li>Cobori 2: avem 12. 12 : 4 = 3 → scrii 3.</li>
+<li>Câtul este <strong>603</strong>.</li>
+</ul>
+<p>Verifici cu proba: <strong>603 × 4 = 2 412</strong>. Dacă împărțirea are rest, proba este: cât × împărțitor + rest = deîmpărțit.</p>
+<div class="mini" data-at="zero"></div>
+
+
+<h2 id="aplic">Aplic</h2>
+<div class="box rez"><h3>Exemplu rezolvat: 1 296 : 6</h3><p>Împarte în scris 1 296 la 6 și verifică.</p><ol class="rez-pasi"><li>12 : 6 = 2. Scriem 2 la cât. 2 × 6 = 12, 12 − 12 = 0.</li><li>Coborâm 9: 9 : 6 = 1, rest 3. Scriem 1 la cât.</li><li>Coborâm 6: avem 36. 36 : 6 = 6. Scriem 6 la cât.</li><li>Câtul este <strong>216</strong>. Proba: 216 × 6 = 1 296.</li></ol></div>
+
+<div class="box randul" data-ok="609" data-tip="num"><h3>Rândul tău: 3 654 : 6</h3><p>Calculează în scris câtul 3 654 : 6.</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Atenție: după 36 : 6 = 6, cifra 5 nu se cuprinde în 6; scrie 0 la cât.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>36 : 6 = 6; cobor 5: 6 nu se cuprinde în 5, scriu 0; cobor 4: 54 : 6 = 9. Câtul este <strong>609</strong>. Proba: 609 × 6 = 3 654.</p><p><b>Răspuns: 609</b></p></details></div>
+
+<div class="mini" data-at="aplic"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li>Împărțești în scris <strong>de la stânga la dreapta</strong>, cifră cu cifră.</li>
+<li>Pașii: <strong>împarți</strong>, <strong>înmulțești</strong>, <strong>scazi</strong>, <strong>cobori</strong> următoarea cifră.</li>
+<li>Dacă împărțitorul <strong>nu se cuprinde</strong>, scrii <strong>0</strong> la cât.</li>
+<li>Câtul se verifică prin <strong>proba înmulțirii</strong>: cât × împărțitor (+ rest) = deîmpărțit.</li>
+<li>Restul este mereu <strong>mai mic</strong> decât împărțitorul.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Împărțești în scris <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, cifră cu cifră.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Împărțești în scris <strong>de la stânga la dreapta</strong>, cifră cu cifră.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Pașii: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> următoarea cifră.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Pașii: <strong>împarți</strong>, <strong>înmulțești</strong>, <strong>scazi</strong>, <strong>cobori</strong> următoarea cifră.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Dacă împărțitorul <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, scrii <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> la cât.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Dacă împărțitorul <strong>nu se cuprinde</strong>, scrii <strong>0</strong> la cât.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Câtul se verifică prin <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: cât × împărțitor (+ rest) = deîmpărțit.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Câtul se verifică prin <strong>proba înmulțirii</strong>: cât × împărțitor (+ rest) = deîmpărțit.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Restul este mereu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> decât împărțitorul.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Restul este mereu <strong>mai mic</strong> decât împărțitorul.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„2 412 : 4 = 63”</s> <strong>Ai uitat un 0: după ce cobori cifra 1, scrii 0 la cât. <strong>603</strong>.</strong></li>
+<li><s>„Uit să cobor următoarea cifră.”</s> <strong>După scădere <strong>cobori</strong> cifra următoare și continui.</strong></li>
+<li><s>„Restul poate fi egal cu împărțitorul.”</s> <strong>Restul este <strong>mai mic</strong> decât împărțitorul; altfel mai încape încă o dată.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
+
+<a class="urm" href="impartirea-doua-cifre.html"><small>Lecția următoare</small><b>Împărțirea unui număr natural la un număr de două cifre →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Împărțirea unui număr natural la un număr de o cifră”. Exemplele și problemele sunt scrise de noi.</li>
+</ul>
+</section>
+</article>
+
+<aside>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
+<dl class="gl">
+<dt>împărțire în scris</dt><dd>calcul făcut cifră cu cifră, de la stânga la dreapta</dd>
+<dt>a coborî o cifră</dt><dd>a lipi următoarea cifră a deîmpărțitului lângă rest</dd>
+<dt>proba înmulțirii</dt><dd>verificare: cât × împărțitor (+ rest) = deîmpărțit</dd>
+</dl></details>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a IV-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de învățământ primar.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="impartirea-cu-rest.html">Lecția anterioară: Împărțirea cu rest</a> · <a href="impartirea-doua-cifre.html">Lecția următoare: Împărțirea la un număr de două cifre</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

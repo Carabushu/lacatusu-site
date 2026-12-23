@@ -1,0 +1,228 @@
+slug: impartirea-sumei
+titlu: Împărțirea unei sume sau a unei diferențe la un număr
+eticheta: Matematică · Unitatea 5 · Lecția 2 din 7
+intrebare: Cum își împart doi copii steluțele decupate din hârtie?
+intro: Descoperi două drumuri care duc la același rezultat când împarți o sumă sau o diferență la un număr, și când un drum nu merge.
+durata: cam 20 de minute
+descriere: 'Împărțirea unei sume sau a unei diferențe la un număr pentru clasa a IV-a: (a + b) : c și (a − b) : c, două procedee, exemple rezolvate, joc și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Patru rânduri de steluțe galbene și albastre, așezate în șiruri">
+  <g transform="translate(0,16)"><rect x="34" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="138" r="11" fill="#ffd166"/>
+  <rect x="147" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="169" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="138" r="11" fill="#ffd166"/>
+  <rect x="260" y="54" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="282" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="138" r="11" fill="#ffd166"/>
+  <rect x="34" y="204" width="101" height="110" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="258" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="258" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="288" r="11" fill="#ffd166"/></g>
+  </svg>
+ghiceste:
+  intrebare: 'Cât este (18 + 12) : 6 ?'
+  variante: a) 5 · b) 15 · c) 30
+  raspuns: |
+    **a)** (18 + 12) : 6 = 30 : 6 = **5**. Același rezultat îl obții dacă împarți fiecare număr: 18 : 6 + 12 : 6 = 3 + 2 = 5.
+laborator_start: doua-cai
+sectiuni:
+- id: doua
+  titlu: Două procedee
+  toc: Două procedee
+  md: |
+    Doi prieteni au câte 4 rânduri de steluțe: într-un rând sunt 5 galbene și 3 albastre. Ei vor să afle câte steluțe revin fiecărui rând. Pot socoti în două feluri.
+
+    [[lab doua-cai]]
+
+    **Procedeul 1.** Împarți **fiecare număr** la 4, apoi aduni câturile:
+    (20 + 12) : 4 = 20 : 4 + 12 : 4 = 5 + 3 = **8**.
+
+    **Procedeul 2.** Faci **întâi paranteza** (suma), apoi împarți:
+    (20 + 12) : 4 = 32 : 4 = **8**.
+
+    Obții același rezultat. Alege procedeul care te ajută mai mult!
+
+    [[mini]]
+- id: diferenta
+  titlu: Și la diferență
+  toc: Diferența
+  md: |
+    Regula merge la fel pentru **scădere**:
+
+    :::cards
+    **Procedeul 1** *(64 − 24) : 8 = 64 : 8 − 24 : 8 = 8 − 3 = **5***
+    **Procedeul 2** *(64 − 24) : 8 = 40 : 8 = **5***
+    :::
+
+    **Atenție!** Procedeul 1 merge doar dacă **fiecare** număr se împarte exact la împărțitor. La (11 + 4) : 3 nu poți face 11 : 3 fără rest, deci calculezi întâi paranteza: 15 : 3 = 5.
+
+    Poți împărți și o sumă cu mai mulți termeni: (21 + 14 + 35) : 7 = 3 + 2 + 5 = 10.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: (48 + 36) : 6
+    Calculează în două moduri exercițiul (48 + 36) : 6.
+    - Procedeul 1: 48 : 6 + 36 : 6 = 8 + 6 = 14.
+    - Procedeul 2: 48 + 36 = 84, apoi 84 : 6 = 14.
+    - Ambele moduri dau același rezultat: **14**.
+    :::
+
+    :::randul Rândul tău: (56 + 28) : 7
+    Calculează (56 + 28) : 7.
+    raspuns: 12
+    indiciu: Împarte fiecare număr la 7 sau fă întâi suma 56 + 28.
+    rezolvare: 56 : 7 + 28 : 7 = 8 + 4 = **12**. Sau 84 : 7 = 12.
+    :::
+
+    [[mini]]
+pe_scurt:
+- 'Pentru **(a + b) : c** poți împărți **fiecare termen** la c și apoi **aduni** câturile.'
+- 'Pentru **(a − b) : c** împarți fiecare termen la c și apoi **scazi** câturile.'
+- 'Al doilea procedeu: faci **întâi paranteza**, apoi împarți rezultatul.'
+- Procedeul cu câturi merge doar când **fiecare** număr se împarte **exact** la c.
+- Ambele procedee dau **același** rezultat.
+greseli:
+- - '(18 + 12) : 6 = 18 : 6 + 12 = 15'
+  - 'Împarți **ambii** termeni: 18 : 6 + 12 : 6 = 3 + 2 = **5**.'
+- - '(30 − 12) : 6 = 30 : 6 + 12 : 6'
+  - 'La diferență **scazi** câturile: 5 − 2 = **3**.'
+- - '(11 + 4) : 3 = 11 : 3 + 4 : 3'
+  - '11 și 4 nu se împart exact la 3: fă **întâi suma**: 15 : 3 = 5.'
+glosar:
+- - sumă
+  - rezultatul unei adunări
+- - diferență
+  - rezultatul unei scăderi
+- - termen
+  - numărul care se adună sau se scade
+- - paranteză
+  - semn care arată ce calcul faci primul
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Împărțirea unei sume sau a unei diferențe la un număr”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - operatia-de-impartire.html
+  - 'Lecția anterioară: Operația de împărțire'
+- - impartirea-cu-rest.html
+  - 'Lecția următoare: Împărțirea cu rest'
+intrebari:
+- id: miv5b-m1
+  at: doua
+  sec: doua
+  t: num
+  q: 'Calculează (24 + 18) : 6.'
+  a: 7
+  e: '24 : 6 + 18 : 6 = 4 + 3 = 7. Sau 42 : 6 = 7.'
+- id: miv5b-m2
+  at: doua
+  sec: doua
+  t: tf
+  q: '(40 + 16) : 8 = 40 : 8 + 16 : 8'
+  a: true
+  e: 'Împarți fiecare termen la 8 și aduni câturile: 5 + 2 = 7.'
+- id: miv5b-m3
+  at: diferenta
+  sec: diferenta
+  t: mcq
+  q: Care egalitate este corectă?
+  o:
+  - '(30 − 12) : 6 = 30 : 6 + 12 : 6'
+  - '(30 − 12) : 6 = 30 − 12 : 6'
+  - '(30 − 12) : 6 = 30 : 6 − 12 : 6'
+  - '(30 − 12) : 6 = 30 : 6 − 12'
+  a: 2
+  e: 'Împarți fiecare termen la 6 și scazi câturile: 5 − 2 = 3.'
+- id: miv5b-m4
+  at: diferenta
+  sec: diferenta
+  t: num
+  q: 'Calculează (72 − 24) : 8.'
+  a: 6
+  e: '72 : 8 − 24 : 8 = 9 − 3 = 6.'
+- id: miv5b-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: 'Calculează (35 + 28) : 7.'
+  a: 9
+  e: '35 : 7 + 28 : 7 = 5 + 4 = 9. Sau 63 : 7 = 9.'
+- id: miv5b-1
+  at: final
+  sec: doua
+  t: mcq
+  q: 'Care este rezultatul lui (45 + 27) : 9 ?'
+  o:
+  - '8'
+  - '9'
+  - '14'
+  - '72'
+  a: 0
+  e: '45 : 9 + 27 : 9 = 5 + 3 = 8. Sau 72 : 9 = 8.'
+- id: miv5b-2
+  at: final
+  sec: doua
+  t: tf
+  q: 'Rezultatul lui (a + b) : c nu depinde de procedeul ales.'
+  a: true
+  e: Ambele procedee dau același număr.
+- id: miv5b-3
+  at: final
+  sec: diferenta
+  t: fill
+  q: 'Pentru (a − b) : c împart fiecare termen la c și apoi ___ câturile; pentru (a + b) : c le ___.'
+  a:
+  - scad
+  - adun
+  o:
+  - scad
+  - adun
+  - înmulțesc
+  e: Diferența dă scădere de câturi, suma dă adunare.
+- id: miv5b-4
+  at: final
+  sec: diferenta
+  t: num
+  q: 'Calculează (81 − 27) : 9.'
+  a: 6
+  e: '81 : 9 − 27 : 9 = 9 − 3 = 6.'
+- id: miv5b-5
+  at: final
+  sec: diferenta
+  t: mcq
+  q: 'De ce nu poți calcula (11 + 4) : 3 împărțind fiecare termen?'
+  o:
+  - 4 este prea mic
+  - 3 este număr impar
+  - suma este număr par
+  - 11 nu se împarte exact la 3
+  a: 3
+  e: 'Împărțirea 11 : 3 are rest. Calculezi întâi suma: 15 : 3 = 5.'
+- id: miv5b-6
+  at: final
+  sec: doua
+  t: num
+  q: 'Calculează (21 + 14 + 35) : 7.'
+  a: 10
+  e: '3 + 2 + 5 = 10. Sau 70 : 7 = 10.'
+- id: miv5b-7
+  at: final
+  sec: aplic
+  t: num
+  q: Ilinca a decupat 48 de steluțe roșii, iar Pavel 40 de steluțe galbene. Le așază câte 8 într-o cutie. De câte cutii au nevoie?
+  a: 11
+  e: '(48 + 40) : 8 = 88 : 8 = 11.'

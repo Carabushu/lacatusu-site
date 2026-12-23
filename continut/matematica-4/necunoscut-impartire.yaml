@@ -1,0 +1,221 @@
+slug: necunoscut-impartire
+titlu: Aflarea unui număr necunoscut dintr-o operație de înmulțire sau de împărțire
+eticheta: Matematică · Unitatea 5 · Lecția 7 din 7
+intrebare: Cum afli numărul ascuns sub o literă?
+intro: Înveți să afli numărul necunoscut dintr-o înmulțire sau dintr-o împărțire, cu ajutorul probei și al unei balanțe imaginare.
+durata: cam 20 de minute
+descriere: 'Aflarea numărului necunoscut din înmulțire și împărțire pentru clasa a IV-a: factor necunoscut, deîmpărțit și împărțitor necunoscut, cu rest, proba, exemple rezolvate.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O balanță cu cuburi pe un taler și cu bile pe celălalt">
+  <path d="M200 90 V330 M130 330 H270" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M80 120 H320" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M80 120 L40 220 H120Z M320 120 L280 220 H360Z" fill="#ffd166" fill-opacity=".9"/><circle cx="200" cy="90" r="14" fill="#fff"/><g fill="#fff"><rect x="62" y="190" width="34" height="30" rx="4"/><rect x="298" y="170" width="30" height="30" rx="4"/><rect x="332" y="190" width="26" height="30" rx="4"/></g>
+  </svg>
+ghiceste:
+  intrebare: 'Dacă x : 4 = 6, ce număr este x ?'
+  variante: a) 2 · b) 24 · c) 10
+  raspuns: |
+    **b)** x = **24**, pentru că 24 : 4 = 6. Deîmpărțitul se află înmulțind împărțitorul cu câtul: 4 × 6 = 24.
+laborator_start: nu
+sectiuni:
+- id: factor
+  titlu: Factorul necunoscut
+  toc: Factorul
+  md: |
+    Un număr ascuns se numește **necunoscut** și îl notezi cu o literă: **a**, **x**, **b**.
+
+    Gândește-te la o **balanță**: de o parte sunt 2 săculeți cu **a** bile fiecare, de cealaltă 10 cuburi. Balanța stă dreaptă, deci **2 × a = 10**. Înjumătățești ambele părți: un săculeț cântărește 5, deci **a = 5**.
+
+    :::box Regula
+    **Factorul necunoscut** = **produsul** împărțit la **factorul cunoscut**.
+    :::
+
+    Din 5 × 7 = 35 scrii: 35 : 7 = 5 și 35 : 5 = 7. Verifici prin înmulțire: 5 × 7 = 35.
+
+    [[mini]]
+- id: deimp
+  titlu: Deîmpărțitul și împărțitorul
+  toc: Împărțirea
+  md: |
+    Într-o împărțire pot fi necunoscute trei lucruri:
+
+    :::cards
+    **Deîmpărțit necunoscut** *x : 4 = 6 → x = 4 × 6 = **24***
+    **Împărțitor necunoscut** *24 : x = 6 → x = 24 : 6 = **4***
+    **Cât necunoscut** *24 : 4 = x → x = **6***
+    :::
+
+    Regulile: **d = î × c** și **î = d : c**. Verifici mereu: pui numărul găsit în loc de x.
+
+    [[lab reguli]]
+
+    [[mini]]
+- id: rest
+  titlu: Împărțire cu rest
+  toc: Cu rest
+  md: |
+    Când împărțirea are **rest**, proba te ajută la fel:
+
+    - **d = î × c + r** → afli deîmpărțitul.
+    - **î = (d − r) : c** → afli împărțitorul.
+
+    Exemplu: într-o bibliotecă se aduc cărți și se împart la 5 săli. Rămân 4 cărți, iar câtul este 147 de cărți pe sală. Câte cărți au fost?
+    d = 5 × 147 + 4 = 735 + 4 = **739**.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: pozele lui Vlad
+    Ana are 35 de poze, adică de 5 ori mai multe decât Vlad. Câte poze are Vlad?
+    - Notăm cu **x** numărul pozelor lui Vlad.
+    - „De 5 ori mai multe” înseamnă 5 × x = 35.
+    - Factorul necunoscut: x = 35 : 5 = **7**.
+    - Verificare: 5 × 7 = 35.
+    :::
+
+    :::randul Rândul tău: d : 7 = 15
+    Află numărul d, dacă d : 7 = 15.
+    raspuns: 105
+    indiciu: Deîmpărțitul este egal cu împărțitorul înmulțit cu câtul.
+    rezolvare: d = 7 × 15 = **105**. Verificare: 105 : 7 = 15.
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Factorul necunoscut** = **produsul** : factorul cunoscut.'
+- '**Deîmpărțitul** = **împărțitor × cât**.'
+- '**Împărțitorul** = **deîmpărțit : cât**.'
+- 'La împărțirea cu rest: **d = î × c + r** și **î = (d − r) : c**.'
+- Verifici mereu **punând numărul găsit** în loc de x.
+greseli:
+- - 'x : 4 = 6 → x = 6 : 4'
+  - 'Deîmpărțitul se **înmulțește**: x = 4 × 6 = **24**.'
+- - '24 : x = 6 → x = 24 × 6'
+  - 'Împărțitorul se află **împărțind**: x = 24 : 6 = **4**.'
+- - Uit restul la d = î × c.
+  - 'Dacă există rest: d = î × c **+ r**.'
+glosar:
+- - necunoscut
+  - număr ascuns pe care îl cauți, notat cu o literă
+- - factor
+  - numărul care se înmulțește cu un alt număr
+- - produs
+  - rezultatul unei înmulțiri
+- - probă
+  - verificare prin înlocuirea necunoscutei
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Aflarea unui număr necunoscut dintr-o operație de înmulțire sau de împărțire”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - impartirea-10-100-1000.html
+  - 'Lecția anterioară: Împărțirea la 10, 100, 1 000'
+- - impartirea-numerelor.html
+  - 'Lecția următoare: Recapitulare: împărțirea numerelor naturale'
+intrebari:
+- id: miv5g-m1
+  at: factor
+  sec: factor
+  t: num
+  q: 'Află a: 8 × a = 72.'
+  a: 9
+  e: 'a = 72 : 8 = 9.'
+- id: miv5g-m2
+  at: factor
+  sec: factor
+  t: mcq
+  q: Cum afli factorul necunoscut?
+  o:
+  - împarți produsul la factorul cunoscut
+  - aduni cei doi factori
+  - scazi factorul din produs
+  - înmulțești produsul cu factorul
+  a: 0
+  e: 'f = p : factorul cunoscut.'
+- id: miv5g-m3
+  at: deimp
+  sec: deimp
+  t: num
+  q: 'Află x: x : 5 = 9.'
+  a: 45
+  e: x = 5 × 9 = 45.
+- id: miv5g-m4
+  at: deimp
+  sec: deimp
+  t: num
+  q: 'Află x: 56 : x = 8.'
+  a: 7
+  e: 'x = 56 : 8 = 7.'
+- id: miv5g-m5
+  at: rest
+  sec: rest
+  t: num
+  q: Un număr, împărțit la 6, dă câtul 12 și restul 1. Care este numărul?
+  a: 73
+  e: 6 × 12 + 1 = 73.
+- id: miv5g-1
+  at: final
+  sec: factor
+  t: mcq
+  q: Cum afli deîmpărțitul când știi împărțitorul și câtul?
+  o:
+  - împarți câtul la împărțitor
+  - aduni împărțitorul și câtul
+  - scazi câtul din împărțitor
+  - înmulțești împărțitorul cu câtul
+  a: 3
+  e: d = î × c.
+- id: miv5g-2
+  at: final
+  sec: deimp
+  t: tf
+  q: 'Dacă 24 : x = 6, atunci x = 4.'
+  a: true
+  e: 'x = 24 : 6 = 4.'
+- id: miv5g-3
+  at: final
+  sec: deimp
+  t: fill
+  q: Deîmpărțitul se află ___ împărțitorul cu câtul, iar împărțitorul se află ___ deîmpărțitul la cât.
+  a:
+  - înmulțind
+  - împărțind
+  o:
+  - înmulțind
+  - împărțind
+  - adunând
+  e: 'd = î × c și î = d : c.'
+- id: miv5g-4
+  at: final
+  sec: factor
+  t: num
+  q: 'Află b: b × 6 = 1 272.'
+  a: 212
+  e: 'b = 1 272 : 6 = 212.'
+- id: miv5g-5
+  at: final
+  sec: deimp
+  t: match
+  q: Potrivește fiecare egalitate cu numărul necunoscut.
+  pairs:
+  - - 'c : 25 = 31'
+    - '775'
+  - - '344 : e = 4'
+    - '86'
+  - - 'm : 123 = 4'
+    - '492'
+  - - '1 450 : n = 25'
+    - '58'
+  e: 'c = 25 × 31 = 775; e = 344 : 4 = 86; m = 123 × 4 = 492; n = 1 450 : 25 = 58.'
+- id: miv5g-6
+  at: final
+  sec: rest
+  t: num
+  q: Un număr, împărțit la 25, dă câtul 356 și restul 3. Care este numărul?
+  a: 8903
+  e: 25 × 356 + 3 = 8 900 + 3 = 8 903.
+- id: miv5g-7
+  at: final
+  sec: aplic
+  t: num
+  q: Emil are 10 portocale, adică de 5 ori mai multe decât Dana. Câte portocale are Dana?
+  a: 2
+  e: '5 × x = 10, deci x = 10 : 5 = 2.'

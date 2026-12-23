@@ -1,0 +1,221 @@
+slug: impartirea-numerelor
+titlu: 'Recapitulare: împărțirea numerelor naturale'
+eticheta: Matematică · Unitatea 5 · Recapitulare
+intrebare: Ești gata să colinzi cu împărțirea?
+intro: 'Recapitulezi tot ce ai învățat despre împărțire: regulile, cazurile speciale, restul, împărțirea în scris, zerourile și numărul necunoscut.'
+durata: cam 20 de minute
+descriere: 'Recapitulare Împărțirea numerelor naturale 0 – 1 000 000 pentru clasa a IV-a: reguli, rest, împărțire în scris, împărțire la 10, 100, 1 000, număr necunoscut, probleme ca la evaluare.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei case cu ferestre luminate, într-o seară de iarnă">
+  <g transform="translate(0,106)"><rect x="34" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="108" r="11" fill="#ffd166"/>
+  <rect x="147" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="169" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="108" r="11" fill="#ffd166"/>
+  <rect x="260" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="282" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="108" r="11" fill="#ffd166"/></g>
+  </svg>
+ghiceste:
+  intrebare: Care este cel mai mare rest posibil la o împărțire la 8 ?
+  variante: a) 8 · b) 7 · c) 9
+  raspuns: |
+    **b)** Cel mai mare rest este **7**. Restul trebuie să fie mai mic decât împărțitorul, deci la împărțirea la 8 poate fi 0, 1, 2, … 7.
+laborator_start: nu
+sectiuni:
+- id: reguli
+  titlu: Regulile pe scurt
+  toc: Regulile
+  md: |
+    Hai să le punem pe toate la un loc.
+
+    [[lab misiune]]
+
+    | Ce faci | Regula |
+    |---|---|
+    | Împărțirea | **d : î = c**; nu împărțim la 0 |
+    | Cazuri speciale | n : n = 1; n : 1 = n; 0 : n = 0 |
+    | Cu rest | **d = î × c + r**, cu **r < î** |
+    | Sumă sau diferență | (a + b) : c = a : c + b : c; la fel la scădere |
+    | La 10, 100, 1 000 | ștergi 1, 2 sau 3 zerouri |
+    | Necunoscut | f = p : f; d = î × c; î = d : c |
+
+    [[mini]]
+- id: evaluare
+  titlu: Ca la evaluare
+  toc: Evaluare
+  md: |
+    La evaluare întâlnești exerciții ca acestea:
+
+    - **Împărțiri în scris**, cu verificare prin probă: 648 : 8, 3 483 : 9.
+    - **Numere necunoscute**: 7 × a = 2 268.
+    - **Adevărat sau fals**: „împărțind 651 la 10 obții câtul 65 și restul 1” (adevărat).
+    - **Probleme** cu doi sau trei pași.
+
+    La probleme: citești, scrii ce se cere, alegi operațiile și verifici dacă răspunsul are sens.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: prăjiturile bunicii
+    Bunica are 83 de prăjituri. Dă câte 5 prăjituri fiecăruia dintre cei 3 nepoți, iar restul le împarte egal la 4 vecini. Câte prăjituri primește fiecare vecin?
+    - Nepoții primesc: 3 × 5 = 15 prăjituri.
+    - Au rămas: 83 − 15 = 68 de prăjituri.
+    - Fiecare vecin primește: 68 : 4 = **17** prăjituri.
+    - Proba: 17 × 4 = 68 și 68 + 15 = 83.
+    :::
+
+    :::randul Rândul tău: globulețele din brad
+    Elevii au 150 de globulețe. Pun 30 în brad, iar restul le împart egal la 8 copii. Câte globulețe primește fiecare copil?
+    raspuns: 15
+    indiciu: Întâi afli câte globulețe rămân: 150 − 30. Apoi împarți la 8.
+    rezolvare: 150 − 30 = 120, iar 120 : 8 = **15** globulețe.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Împărțirea are **deîmpărțit**, **împărțitor** și **cât**; la **0** nu se împarte.
+- 'Cu rest: **d = î × c + r**, iar **r < î**.'
+- 'Împărțirea în scris: **împarți, înmulțești, scazi, cobori**.'
+- La **10, 100, 1 000** ștergi **unul, două, trei** zerouri.
+- 'Necunoscutul se află cu regulile: **f = p : f**, **d = î × c**, **î = d : c**.'
+greseli:
+- - '3 : 0 = 0'
+  - La 0 **nu se poate** împărți.
+- - Restul poate fi egal cu împărțitorul.
+  - Restul este **mai mic** decât împărțitorul.
+- - 'x : 4 = 6 → x = 6 : 4'
+  - 'Deîmpărțitul: **x = 4 × 6 = 24**.'
+glosar:
+- - recapitulare
+  - repetare a ceea ce ai învățat
+- - evaluare
+  - verificare a cunoștințelor, ca la test
+- - cât
+  - rezultatul unei împărțiri
+- - rest
+  - ce rămâne după împărțire, mai mic decât împărțitorul
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Recapitulare”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - necunoscut-impartire.html
+  - 'Lecția anterioară: Aflarea unui număr necunoscut'
+intrebari:
+- id: miv5z-m1
+  at: reguli
+  sec: reguli
+  t: num
+  q: 'Calculează 6 000 : 100.'
+  a: 60
+  e: Ștergi două zerouri.
+- id: miv5z-m2
+  at: reguli
+  sec: reguli
+  t: tf
+  q: La o împărțire la 7 restul poate fi 7.
+  a: false
+  e: Restul este mai mic decât împărțitorul.
+- id: miv5z-m3
+  at: evaluare
+  sec: evaluare
+  t: mcq
+  q: Care exercițiu are câtul 12 ?
+  o:
+  - '420 : 42'
+  - '420 : 35'
+  - '420 : 30'
+  - '420 : 21'
+  a: 1
+  e: 35 × 12 = 420.
+- id: miv5z-m4
+  at: evaluare
+  sec: evaluare
+  t: num
+  q: 'Află a: 7 × a = 2 268.'
+  a: 324
+  e: 'a = 2 268 : 7 = 324.'
+- id: miv5z-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: 'Calculează (84 − 36) : 6.'
+  a: 8
+  e: '84 : 6 − 36 : 6 = 14 − 6 = 8.'
+- id: miv5z-1
+  at: final
+  sec: reguli
+  t: mcq
+  q: 'Care este proba împărțirii 38 : 6 = 6, rest 2 ?'
+  o:
+  - 6 × 6 + 2 = 38
+  - 6 × 6 = 38
+  - 6 + 6 + 2 = 38
+  - 6 × 2 + 6 = 38
+  a: 0
+  e: d = î × c + r.
+- id: miv5z-2
+  at: final
+  sec: reguli
+  t: tf
+  q: Un număr împărțit la 1 rămâne la fel.
+  a: true
+  e: 'n : 1 = n.'
+- id: miv5z-3
+  at: final
+  sec: reguli
+  t: fill
+  q: La orice împărțire cu rest, restul este mai ___ decât ___ .
+  a:
+  - mic
+  - împărțitorul
+  o:
+  - mic
+  - împărțitorul
+  - câtul
+  - mare
+  e: r < î.
+- id: miv5z-4
+  at: final
+  sec: evaluare
+  t: num
+  q: 'Calculează 3 483 : 9.'
+  a: 387
+  e: '3 483 : 9 = 387.'
+- id: miv5z-5
+  at: final
+  sec: reguli
+  t: match
+  q: Potrivește operația cu regula.
+  pairs:
+  - - '(a + b) : c'
+    - 'a : c + b : c'
+  - - 'n : n'
+    - '1'
+  - - 'd : î = c'
+    - d = î × c
+  - - 10, 100, 1 000
+    - ștergi zerouri
+  e: Fiecare operație are o regulă a ei.
+- id: miv5z-6
+  at: final
+  sec: evaluare
+  t: num
+  q: 'Care este restul împărțirii 651 : 10 ?'
+  a: 1
+  e: 651 = 10 × 65 + 1.
+- id: miv5z-7
+  at: final
+  sec: aplic
+  t: num
+  q: Mama a cumpărat 98 de mere. A dat câte 2 mere fiecăruia dintre cei 4 membri ai familiei, iar restul le-a împărțit egal la 45 de copii. Câte mere a primit fiecare copil?
+  a: 2
+  e: '98 − 4 × 2 = 90; 90 : 45 = 2.'

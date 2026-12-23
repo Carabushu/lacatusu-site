@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Împărțirea cu rest. Proba împărțirii cu rest – Matematică clasa a IV-a, lecție interactivă</title>
+<meta name="description" content="Împărțirea cu rest pentru clasa a IV-a: câtul și restul, regula restul mai mic decât împărțitorul, proba împărțirii cu rest d = î × c + r, exerciții rezolvate și joc.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&display=swap">
+<link rel="stylesheet" href="../style.css">
+<!-- seo -->
+<link rel="canonical" href="https://lacatusu.com/invata-altfel/matematica-4/impartirea-cu-rest.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:site_name" content="lacatusu.com">
+<meta property="og:url" content="https://lacatusu.com/invata-altfel/matematica-4/impartirea-cu-rest.html">
+<meta property="og:title" content="Împărțirea cu rest. Proba împărțirii cu rest – Matematică clasa a IV-a, lecție interactivă">
+<meta property="og:description" content="Împărțirea cu rest pentru clasa a IV-a: câtul și restul, regula restul mai mic decât împărțitorul, proba împărțirii cu rest d = î × c + r, exerciții rezolvate și joc.">
+<!-- /seo -->
+<script data-goatcounter="https://lacatusu.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<!-- Pagină generată de tools/build.py din continut/. Nu o edita direct: editează fișierul YAML și rulează generatorul. -->
+<body class="mate" data-lesson="impartirea-cu-rest">
+<header class="top"><div class="wrap"><a href="index.html">Învață altfel · Matematică 4</a><nav><a href="#rest">Lecția</a><a href="#test">Verifică-te</a><a href="../exerseaza.html">Exersează</a><a href="#surse">Surse</a></nav></div></header>
+<section class="hero" style="background:#0f6e78"><div class="wrap">
+<div>
+<p style="font-size:15px;margin-bottom:.4em">Matematică · Unitatea 5 · Lecția 3 din 7</p>
+<h1>Ce faci cu jucăria care nu se potrivește în nicio cutie?</h1>
+<p>Afli ce este restul unei împărțiri, cum se scrie o împărțire cu rest și cum o verifici cu proba.</p>
+<div class="meta"><span>3 pași, cam 17 minute</span><span>7 întrebări de verificare</span><span>după programa și manualul de clasa a IV-a</span></div>
+</div>
+<svg viewBox="0 0 400 400" role="img" aria-label="Șapte jucării așezate în două cutii, iar una rămâne afară">
+<g transform="translate(0,106)"><rect x="34" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="56" cy="78" r="11" fill="#ffd166"/>
+<circle cx="86" cy="78" r="11" fill="#ffd166"/>
+<circle cx="56" cy="108" r="11" fill="#ffd166"/>
+<rect x="147" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="169" cy="78" r="11" fill="#ffd166"/>
+<circle cx="199" cy="78" r="11" fill="#ffd166"/>
+<circle cx="169" cy="108" r="11" fill="#ffd166"/>
+<rect x="260" y="54" width="101" height="80" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+<circle cx="282" cy="78" r="11" fill="#ffd166"/></g>
+</svg>
+</div></section>
+
+<div class="toc"><div class="scroll"><a href="#incepe">Tu ce crezi?</a><a href="#incearca">Laborator</a><a href="#rest">Restul</a><a href="#proba">Proba</a><a href="#aplic">Aplic</a><a href="#pescurt">Pe scurt</a><a href="#greseli">Greșeli frecvente</a><a href="#test">Verifică-te</a></div></div>
+
+<main><div class="wrap">
+<article class="txt">
+
+<section class="pas on" data-titlu="Încearcă" data-min="5">
+<h2 id="incepe">Înainte să citești: tu ce crezi?</h2>
+<p>Împărțim 17 : 5. Care sunt câtul și restul?</p>
+<div class="ghici" data-ok="c">
+<div class="opts" role="group" aria-label="Alege răspunsul tău"><button type="button" data-k="a"><span class="k">a</span><span>cât 2, rest 7</span></button><button type="button" data-k="b"><span class="k">b</span><span>cât 3, rest 5</span></button><button type="button" data-k="c"><span class="k">c</span><span>cât 3, rest 2</span></button></div>
+<p class="ghici-fb" aria-live="polite"></p>
+<details><summary>Vezi răspunsul</summary>
+<p><strong>c)</strong> <strong>cât 3, rest 2</strong>. Verifici: 5 × 3 + 2 = 17. Restul trebuie să fie mai mic decât împărțitorul 5, deci restul 7 sau 5 nu poate fi.</p>
+</details>
+</div>
+
+<h2 id="incearca">Încearcă întâi</h2>
+<p>Nu trebuie să știi regula. Joacă-te puțin cu laboratorul și vezi ce observi. Apoi afli de ce.</p>
+<style>#lab-m5c .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m5c button,#lab-m5c input[type=text]{min-height:48px;font-size:18px}#lab-m5c .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m5c .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m5c .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m5c .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m5c .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m5c .dot.r{background:#c1121f}
+#lab-m5c .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m5c .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m5c .task{font-size:20px;margin:10px 0}#lab-m5c pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m5c ol{padding-left:22px}#lab-m5c li{margin:6px 0}#lab-m5c input[type=range]{width:100%;min-height:36px}#lab-m5c .num{font-weight:700}
+</style><div class="lab" id="lab-m5c">
+<h3>Laborator: jucării în cutii</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div class="ctrl"><label>Câte jucării? <b class="num" id="u3n">7</b> <input type="range" min="1" max="30" value="7" id="u3r" aria-label="Numărul de jucării"></label></div>
+<div class="ctrl"><label>Câte cutii? <b class="num" id="u3d">2</b> <input type="range" min="2" max="9" value="2" id="u3q" aria-label="Numărul de cutii"></label></div>
+<div class="eq" id="u3e"></div><div class="boxes" id="u3b"></div><div class="out" aria-live="polite">Mută cursoarele: câte jucării și câte cutii? Punctele roșii sunt restul.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m5c'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Cât:", "Rest:"];
+
+function GEN(){const d=ri(3,9),n=ri(10,80),c=Math.floor(n/d),r=n-d*c; return {q:'Împarte <b>'+n+' : '+d+'</b>. Scrie câtul și restul.',a:[c,r],h:'Caută cel mai mare număr din tabla lui '+d+' care nu depășește '+n+'.',e:n+' = '+d+' × '+c+' + '+r+', iar '+r+' < '+d+'.'};}
+
+
+const nr=lab.querySelector('#u3r'), dr=lab.querySelector('#u3q'), nn=lab.querySelector('#u3n'), dd=lab.querySelector('#u3d'), e3=lab.querySelector('#u3e'), b3=lab.querySelector('#u3b');
+function d3(){const n=+nr.value,d=+dr.value,c=Math.floor(n/d),r=n-c*d;nn.textContent=n;dd.textContent=d;
+ b3.innerHTML=Array.from({length:d},()=>'<span class="grp">'+'<i class="dot"></i>'.repeat(c)+'</span>').join('')+(r?'<span class="grp" style="border-color:#c1121f">'+'<i class="dot r"></i>'.repeat(r)+'</span>':'');
+ e3.textContent=n+' : '+d+' → cât '+c+', rest '+r;
+ out.innerHTML='Proba: <b>'+n+' = '+d+' × '+c+' + '+r+'</b>. '+(r===0?'Restul este 0: împărțire exactă.':'Restul (punctele roșii) este <b>'+r+'</b>, mai mic decât împărțitorul <b>'+d+'</b>.');}
+nr.addEventListener('input',d3);dr.addEventListener('input',d3);d3();
+
+
+}
+</script>
+
+
+
+<h2 id="rest">Rămâne ceva</h2>
+<p>Ai <strong>7 jucării</strong> și le așezi egal în <strong>2 cutii</strong>. În fiecare cutie intră 3, iar una rămâne pe afară.</p>
+<p class="lab-inapoi"><a href="#incearca">Laborator: jucării în cutii</a> L-ai încercat la început. Acum, că știi regula, mai încearcă o dată.</p>
+<p>Scrii: <strong>7 : 2 = 3, rest 1</strong>. Este o <strong>împărțire cu rest</strong>.</p>
+<div class="cards"><div><b>cât</b><em>Câte jucării intră în fiecare cutie: 3.</em></div><div><b>rest</b><em>Jucăriile care nu mai ajung: 1.</em></div></div>
+<p>Restul este <strong>mereu mai mic</strong> decât împărțitorul. Dacă ai rămas cu 2 jucării și ai 2 cutii, mai poți pune câte una în fiecare cutie: restul nu e încă gata.</p>
+<div class="mini" data-at="rest"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Proba, Aplic" data-min="5">
+<h2 id="proba">Proba împărțirii</h2>
+<p>Cum te asiguri că ai împărțit corect? Faci <strong>proba</strong>:</p>
+<div class="box"><h3>Proba împărțirii cu rest</h3><p><strong>deîmpărțit = împărțitor × cât + rest</strong>, adică <strong>d = î × c + r</strong>, iar <strong>r &lt; î</strong>.</p></div>
+<p>La 7 : 2 = 3, rest 1: <strong>2 × 3 + 1 = 7</strong>. Dacă dă deîmpărțitul, ai calculat bine.</p>
+<p>Poți scrie și așa: 25 = 3 × 8 + 1, deoarece 25 : 3 = 8, rest 1.</p>
+<p>Un șir de împărțiri la 5 are resturile 0, 1, 2, 3 sau 4. Restul 5 nu există: ar mai intra încă un 5 în cât.</p>
+<div class="mini" data-at="proba"></div>
+
+
+<h2 id="aplic">Aplic</h2>
+<div class="box rez"><h3>Exemplu rezolvat: 38 : 6</h3><p>Împarte 38 la 6 și verifică prin probă.</p><ol class="rez-pasi"><li>Caut cel mai mare număr din tabla lui 6 care nu depășește 38: 6 × 6 = 36.</li><li>Câtul este 6. Restul: 38 − 36 = 2.</li><li>Verific: 6 × 6 + 2 = 38. Restul 2 este mai mic decât 6.</li><li>Rezultat: <strong>38 : 6 = 6, rest 2</strong>.</li></ol></div>
+
+<div class="box randul" data-ok="2" data-tip="num"><h3>Rândul tău: 47 : 9</h3><p>Împarte 47 la 9. Care este restul?</p><div class="r-in"><input type="text" inputmode="decimal" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău"><button type="button">Verifică</button></div><p class="r-fb" aria-live="polite"></p><details class="r-ind"><summary>Un indiciu</summary><p>Caută în tabla lui 9 cel mai mare număr care nu depășește 47.</p></details><details class="r-rez"><summary>Vezi rezolvarea</summary><p>9 × 5 = 45, iar 47 − 45 = <strong>2</strong>. Proba: 9 × 5 + 2 = 47.</p><p><b>Răspuns: 2</b></p></details></div>
+
+<div class="mini" data-at="aplic"></div>
+
+
+</section>
+
+<section class="pas" data-titlu="Fixează" data-min="7">
+<h2 id="pescurt">Pe scurt</h2>
+<ol class="sum">
+<li>La o împărțire cu rest scrii <strong>câtul</strong> și <strong>restul</strong>: 7 : 2 = 3, rest 1.</li>
+<li><strong>Restul</strong> este mereu <strong>mai mic decât împărțitorul</strong>.</li>
+<li>Proba: <strong>d = î × c + r</strong>.</li>
+<li>Dacă restul este <strong>0</strong>, împărțirea este <strong>exactă</strong>.</li>
+<li>Câtul este cel mai mare număr din tabla împărțitorului care <strong>nu depășește</strong> deîmpărțitul.</li>
+</ol>
+
+<div class="flipcards" aria-label="Cartonașe de autotestare">
+<h3>Testează-te: ce lipsește?</h3>
+<div class="flipgrid">
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>La o împărțire cu rest scrii <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> și <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>: 7 : 2 = 3, rest 1.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>La o împărțire cu rest scrii <strong>câtul</strong> și <strong>restul</strong>: 7 : 2 = 3, rest 1.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small><span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> este mereu <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small><strong>Restul</strong> este mereu <strong>mai mic decât împărțitorul</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Proba: <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Proba: <strong>d = î × c + r</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Dacă restul este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>, împărțirea este <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span>.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Dacă restul este <strong>0</strong>, împărțirea este <strong>exactă</strong>.</span></button>
+<button type="button" class="flip" aria-pressed="false"><span class="fata"><small>Ce lipsește? Atinge ca să afli</small>Câtul este cel mai mare număr din tabla împărțitorului care <span class="gol">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</span> deîmpărțitul.</span><span class="spate" aria-hidden="true"><small>Răspuns</small>Câtul este cel mai mare număr din tabla împărțitorului care <strong>nu depășește</strong> deîmpărțitul.</span></button>
+</div>
+</div>
+
+<h2 id="greseli">Greșeli frecvente</h2>
+<ul class="err">
+<li><s>„17 : 5 = 2, rest 7”</s> <strong>Restul 7 e mai mare decât 5. Mai încape un 5: <strong>17 : 5 = 3, rest 2</strong>.</strong></li>
+<li><s>„Proba: 5 × 3 = 17”</s> <strong>Nu uita restul: 5 × 3 <strong>+ 2</strong> = 17.</strong></li>
+<li><s>„La 29 : 4 restul poate fi 4”</s> <strong>Restul este <strong>mai mic</strong> decât 4: 0, 1, 2 sau 3. Aici: 29 : 4 = 7, rest 1.</strong></li>
+</ul>
+
+<h2 id="test">Verifică-te</h2>
+<p>Fiecare răspuns programează o repetare la <a href="../exerseaza.html">Exersează</a>: greșelile revin mâine, iar răspunsurile bune peste câteva zile. Progresul rămâne doar pe acest dispozitiv.</p>
+<div id="quiz"></div>
+<p class="tests-link">Gata cu toată unitatea? Dă un <a href="teste-u5.html">test recapitulativ cu notă</a> (10 teste pentru unitatea 5).</p>
+
+<a class="urm" href="impartirea-o-cifra.html"><small>Lecția următoare</small><b>Împărțirea unui număr natural la un număr de o cifră →</b></a>
+
+<h2 id="surse">Surse</h2>
+<ul class="src">
+<li>Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Împărțirea cu rest. Proba împărțirii cu rest”. Exemplele și problemele sunt scrise de noi.</li>
+</ul>
+</section>
+</article>
+
+<aside>
+<details class="side cuvinte" open><summary>Cuvinte de știut</summary>
+<dl class="gl">
+<dt>rest</dt><dd>ce mai rămâne după împărțire, mai mic decât împărțitorul</dd>
+<dt>împărțire exactă</dt><dd>împărțire cu restul 0</dd>
+<dt>probă</dt><dd>calcul prin care verifici o împărțire</dd>
+<dt>tabla înmulțirii</dt><dd>șirul produselor unui număr: 6, 12, 18, 24…</dd>
+</dl></details>
+<div class="side"><h3>Despre această pagină</h3><p>Lecție alternativă, scrisă independent după programa școlară și manualul de clasa a IV-a. Nu este un manual aprobat de minister și nu a fost încă verificată de un profesor de învățământ primar.</p></div>
+</aside>
+</div></main>
+
+<footer><div class="wrap">Învață altfel · <a href="index.html">Toate lecțiile de matematică</a> · <a href="../index.html">Învață altfel</a> · <a href="impartirea-sumei.html">Lecția anterioară: Împărțirea unei sume sau a unei diferențe la un număr</a> · <a href="impartirea-o-cifra.html">Lecția următoare: Împărțirea la un număr de o cifră</a></div></footer>
+
+<script src="../intrebari.js"></script>
+<script src="../quiz.js"></script>
+<script src="../pagina.js"></script>
+<script src="../progres.js"></script>
+</body>
+</html>

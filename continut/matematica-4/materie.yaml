@@ -1,0 +1,33 @@
+nume: Matematică
+clasa: 4
+ordine: 2
+clasa_text: a IV-a
+clasa_css: mate
+culoare: "#0f6e78"
+profesor: învățământ primar
+azi: Ce spun matematicienii
+descriere: Împărțirea numerelor naturale, tabele și grafice, probleme cu metoda grafică, ordinea operațiilor și parantezele, cu jocuri și exerciții ca la test.
+manual: /mnt/project-files/Matematica_4 (Matematică, clasa a IV-a, Intuitext 2021)
+unitati:
+  - titlu: Să ne amintim din clasa a III-a!
+    lectii: []
+  - titlu: Numerele naturale cuprinse între 0 și 1 000 000
+    lectii: []
+  - titlu: Adunarea și scăderea numerelor naturale 0 – 1 000 000
+    lectii: []
+  - titlu: Înmulțirea numerelor naturale 0 – 1 000 000
+    lectii: []
+  - titlu: Împărțirea numerelor naturale 0 – 1 000 000
+    lectii: [operatia-de-impartire, impartirea-sumei, impartirea-cu-rest, impartirea-o-cifra, impartirea-doua-cifre, impartirea-10-100-1000, necunoscut-impartire, impartirea-numerelor]
+  - titlu: Organizarea și reprezentarea datelor. Probleme
+    lectii: []
+  - titlu: Ordinea efectuării operațiilor și folosirea parantezelor
+    lectii: []
+  - titlu: Fracții
+    lectii: []
+  - titlu: Elemente de geometrie
+    lectii: []
+  - titlu: Unități de măsură
+    lectii: []
+  - titlu: Recapitulare finală
+    lectii: []

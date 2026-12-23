@@ -1,0 +1,242 @@
+slug: impartirea-doua-cifre
+titlu: Împărțirea unui număr natural la un număr de două cifre
+eticheta: Matematică · Unitatea 5 · Lecția 5 din 7
+intrebare: Cum împarți 420 de figurine în cutii de câte 35?
+intro: Înveți să alegi cifra câtului la împărțirea cu un număr de două cifre și să verifici dacă ai ales bine.
+durata: cam 20 de minute
+descriere: 'Împărțirea unui număr natural la un număr de două cifre pentru clasa a IV-a: alegerea cifrei câtului, restul mai mic decât împărțitorul, proba, exemple rezolvate și probleme.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Cinci cutii mari, fiecare cu mai multe figurine">
+  <g transform="translate(0,2)"><rect x="34" y="54" width="101" height="138" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="138" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="138" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="168" r="11" fill="#ffd166"/>
+  <rect x="147" y="54" width="101" height="138" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="169" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="138" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="138" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="168" r="11" fill="#ffd166"/>
+  <rect x="260" y="54" width="101" height="138" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="282" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="78" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="108" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="138" r="11" fill="#ffd166"/>
+  <circle cx="312" cy="138" r="11" fill="#ffd166"/>
+  <circle cx="282" cy="168" r="11" fill="#ffd166"/>
+  <rect x="34" y="204" width="101" height="138" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="56" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="258" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="258" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="288" r="11" fill="#ffd166"/>
+  <circle cx="86" cy="288" r="11" fill="#ffd166"/>
+  <circle cx="56" cy="318" r="11" fill="#ffd166"/>
+  <rect x="147" y="204" width="101" height="138" rx="14" fill="#fff" fill-opacity=".22" stroke="#fff" stroke-width="3"/>
+  <circle cx="169" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="228" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="258" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="258" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="288" r="11" fill="#ffd166"/>
+  <circle cx="199" cy="288" r="11" fill="#ffd166"/>
+  <circle cx="169" cy="318" r="11" fill="#ffd166"/></g>
+  </svg>
+ghiceste:
+  intrebare: De câte ori se cuprinde 25 în 100 ?
+  variante: a) de 4 ori · b) de 25 de ori · c) de 75 de ori
+  raspuns: |
+    **a)** 25 se cuprinde în 100 de **4 ori**, pentru că 25 × 4 = 100. Banii și sferturile te ajută: 4 monede de 25 fac 100.
+laborator_start: pasi
+sectiuni:
+- id: alege
+  titlu: Alegem cifra câtului
+  toc: Cifra câtului
+  md: |
+    Împărțirea la un număr de **două cifre** merge la fel ca împărțirea la un număr de o cifră. Diferența: trebuie să **alegi** cu grijă câte ori se cuprinde împărțitorul.
+
+    [[lab pasi]]
+
+    Exemplu: **420 : 35**.
+
+    - Luăm 42. De câte ori se cuprinde 35 în 42? De **1** ori (1 × 35 = 35). Rest: 42 − 35 = 7.
+    - Coborâm 0: avem 70. 35 se cuprinde în 70 de **2** ori (2 × 35 = 70). Rest 0.
+    - Câtul este **12**.
+
+    Un truc: privește doar prima cifră. 35 → „3”, 42 → „4”. 3 se cuprinde în 4 o dată.
+
+    [[mini]]
+- id: verif
+  titlu: Am ales bine?
+  toc: Verific
+  md: |
+    Dacă după scădere restul este **mai mare sau egal** cu împărțitorul, ai ales o cifră prea mică. Mărești cifra câtului cu 1.
+
+    Dacă înmulțirea **depășește** numărul pe care îl împarți, ai ales o cifră prea mare. Micșorezi cifra câtului.
+
+    La **530 : 25**: 25 se cuprinde în 53 de 2 ori (50), rest 3. Cobori 0: 30. 25 se cuprinde în 30 o dată (25), rest 5. Câtul **21**, restul **5**.
+
+    Proba: **21 × 25 + 5 = 530**.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: 756 : 18
+    Calculează 756 : 18 și verifică.
+    - 75 : 18: 18 se cuprinde de 4 ori în 75 (4 × 18 = 72). Rest 75 − 72 = 3.
+    - Coborâm 6: avem 36. 36 : 18 = 2 (2 × 18 = 36). Rest 0.
+    - Câtul este **42**. Proba: 42 × 18 = 756.
+    :::
+
+    :::randul Rândul tău: 1 080 : 24
+    Calculează 1 080 : 24.
+    raspuns: 45
+    indiciu: Începe cu 108 : 24. 24 se cuprinde de 4 ori în 108 (4 × 24 = 96).
+    rezolvare: 108 : 24 = 4, rest 12. Cobor 0: 120 : 24 = 5. Câtul este **45**. Proba: 45 × 24 = 1 080.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Împărțirea la **două cifre** se face tot **în scris**, cifră cu cifră.
+- 'Alegi cifra câtului: de câte ori se cuprinde **împărțitorul** în numărul luat.'
+- Restul este mereu **mai mic** decât împărțitorul.
+- Dacă restul e prea mare, **mărești** cifra câtului; dacă produsul e prea mare, o **micșorezi**.
+- 'Proba: **cât × împărțitor + rest = deîmpărțit**.'
+greseli:
+- - '420 : 35: 35 nu se cuprinde în 4, deci câtul e 0.'
+  - Iei **42** (două cifre), nu doar 4, fiindcă 35 are două cifre.
+- - Restul poate fi mai mare decât împărțitorul.
+  - Dacă restul ≥ împărțitor, cifra câtului era **prea mică**.
+- - 'Proba: cât × deîmpărțit.'
+  - 'Proba: cât × **împărțitor** + rest = deîmpărțit.'
+glosar:
+- - cifra câtului
+  - cifra pe care o alegi la fiecare pas al împărțirii
+- - număr de două cifre
+  - număr între 10 și 99
+- - rest
+  - ce mai rămâne după împărțire, mai mic decât împărțitorul
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Împărțirea unui număr natural la un număr de două cifre”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - impartirea-o-cifra.html
+  - 'Lecția anterioară: Împărțirea la un număr de o cifră'
+- - impartirea-10-100-1000.html
+  - 'Lecția următoare: Împărțirea la 10, 100, 1 000'
+intrebari:
+- id: miv5e-m1
+  at: alege
+  sec: alege
+  t: num
+  q: 'Calculează 420 : 35.'
+  a: 12
+  e: '42 : 35 = 1, apoi 70 : 35 = 2. Câtul 12.'
+- id: miv5e-m2
+  at: alege
+  sec: alege
+  t: mcq
+  q: 'La 420 : 35, ce număr iei la primul pas?'
+  o:
+  - '4'
+  - '20'
+  - '42'
+  - '35'
+  a: 2
+  e: '35 are două cifre, deci iei primele două cifre: 42.'
+- id: miv5e-m3
+  at: verif
+  sec: verif
+  t: tf
+  q: Dacă restul este mai mare decât împărțitorul, ai ales o cifră prea mică.
+  a: true
+  e: Mărești cifra câtului.
+- id: miv5e-m4
+  at: verif
+  sec: verif
+  t: num
+  q: 'Care este restul împărțirii 530 : 25 ?'
+  a: 5
+  e: 530 = 25 × 21 + 5.
+- id: miv5e-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: 'Calculează 756 : 18.'
+  a: 42
+  e: '75 : 18 = 4, apoi 36 : 18 = 2.'
+- id: miv5e-1
+  at: final
+  sec: alege
+  t: mcq
+  q: 'Care este câtul împărțirii 3 648 : 12 ?'
+  o:
+  - '304'
+  - '34'
+  - '340'
+  - '403'
+  a: 0
+  e: '36 : 12 = 3; 4 : 12 = 0; 48 : 12 = 4. Câtul 304.'
+- id: miv5e-2
+  at: final
+  sec: verif
+  t: tf
+  q: 'La 530 : 25 câtul este 21, iar restul este 5.'
+  a: true
+  e: 25 × 21 = 525 și 530 − 525 = 5.
+- id: miv5e-3
+  at: final
+  sec: verif
+  t: fill
+  q: Dacă la un pas restul este mai mare decât împărțitorul, cifra câtului era prea ___ și trebuie ___ .
+  a:
+  - mică
+  - mărită
+  o:
+  - mică
+  - mărită
+  - mare
+  e: Restul trebuie să fie mai mic decât împărțitorul.
+- id: miv5e-4
+  at: final
+  sec: alege
+  t: num
+  q: 'Calculează 1 625 : 25.'
+  a: 65
+  e: '162 : 25 = 6 (rest 12), apoi 125 : 25 = 5. Câtul 65.'
+- id: miv5e-5
+  at: final
+  sec: alege
+  t: match
+  q: Potrivește fiecare împărțire cu câtul ei.
+  pairs:
+  - - '144 : 12'
+    - '12'
+  - - '672 : 16'
+    - '42'
+  - - '225 : 75'
+    - '3'
+  - - '880 : 20'
+    - '44'
+  e: '144 : 12 = 12; 672 : 16 = 42; 225 : 75 = 3; 880 : 20 = 44.'
+- id: miv5e-6
+  at: final
+  sec: verif
+  t: num
+  q: 'Care este câtul împărțirii 249 : 11 ?'
+  a: 22
+  e: 11 × 22 = 242, rest 7.
+- id: miv5e-7
+  at: final
+  sec: aplic
+  t: num
+  q: Într-un depozit s-au ambalat 3 648 de portocale în plase de câte 12. Câte plase s-au obținut?
+  a: 304
+  e: '3 648 : 12 = 304.'

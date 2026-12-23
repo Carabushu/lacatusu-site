@@ -1,0 +1,679 @@
+unitate: 5
+timp: 30
+nr_teste: 10
+intrebari:
+- id: rmiv5-a01
+  t: mcq
+  lectie: operatia-de-impartire
+  sec: feluri
+  q: 'În 28 : 4 = 7, numărul 28 se numește:'
+  o:
+  - împărțitor
+  - deîmpărțit
+  - cât
+  - rest
+  a: 1
+  e: Numărul care se împarte este deîmpărțitul.
+- id: rmiv5-a02
+  t: mcq
+  lectie: operatia-de-impartire
+  sec: feluri
+  q: Ai 30 de bomboane și le pui câte 5 într-o pungă. Câte pungi obții?
+  o:
+  - '5'
+  - '25'
+  - '6'
+  - '35'
+  a: 2
+  e: '30 : 5 = 6 (împărțire prin cuprindere).'
+- id: rmiv5-a03
+  t: mcq
+  lectie: operatia-de-impartire
+  sec: speciale
+  q: Care dintre împărțiri nu se poate efectua?
+  o:
+  - '9 : 0'
+  - '0 : 9'
+  - '9 : 1'
+  - '9 : 9'
+  a: 0
+  e: La 0 nu se poate împărți.
+- id: rmiv5-a04
+  t: mcq
+  lectie: operatia-de-impartire
+  sec: speciale
+  q: 'Care este rezultatul lui 0 : 25 ?'
+  o:
+  - '25'
+  - '1'
+  - nu se poate efectua
+  - '0'
+  a: 3
+  e: Zero împărțit la un număr diferit de zero dă zero.
+- id: rmiv5-a05
+  t: mcq
+  lectie: impartirea-sumei
+  sec: doua
+  q: Care egalitate este adevărată?
+  o:
+  - '(40 + 16) : 8 = 40 + 16 : 8'
+  - '(40 + 16) : 8 = 40 : 8 + 16'
+  - '(40 + 16) : 8 = 40 : 8 + 16 : 8'
+  - '(40 + 16) : 8 = 40 : 8 × 16 : 8'
+  a: 2
+  e: Împarți ambii termeni la 8 și aduni câturile.
+- id: rmiv5-a06
+  t: mcq
+  lectie: impartirea-sumei
+  sec: diferenta
+  q: 'De ce nu poți împărți separat termenii în (11 + 4) : 3 ?'
+  o:
+  - 11 nu se împarte exact la 3
+  - 4 este mai mic decât 11
+  - 3 este număr impar
+  - suma este 15
+  a: 0
+  e: '11 : 3 are rest, deci calculezi întâi suma.'
+- id: rmiv5-a07
+  t: mcq
+  lectie: impartirea-cu-rest
+  sec: proba
+  q: 'Care este proba împărțirii 25 : 3 = 8, rest 1 ?'
+  o:
+  - 3 × 8 = 25
+  - 8 × 1 + 3 = 25
+  - 3 + 8 + 1 = 25
+  - 3 × 8 + 1 = 25
+  a: 3
+  e: î × c + r = d.
+- id: rmiv5-a08
+  t: mcq
+  lectie: impartirea-cu-rest
+  sec: rest
+  q: La o împărțire la 9, care rest NU este posibil?
+  o:
+  - '0'
+  - '9'
+  - '5'
+  - '8'
+  a: 1
+  e: Restul este mai mic decât 9.
+- id: rmiv5-a09
+  t: mcq
+  lectie: impartirea-o-cifra
+  sec: pasi
+  q: Ce faci după ce scazi, la împărțirea în scris?
+  o:
+  - aduni câtul
+  - cobori următoarea cifră
+  - împarți la 10
+  - schimbi împărțitorul
+  a: 1
+  e: 'Cei patru pași: împarți, înmulțești, scazi, cobori.'
+- id: rmiv5-a10
+  t: mcq
+  lectie: impartirea-o-cifra
+  sec: zero
+  q: 'Câte cifre are câtul 4 020 : 4 ?'
+  o:
+  - trei
+  - două
+  - patru
+  - cinci
+  a: 2
+  e: '4 020 : 4 = 1 005, cu patru cifre (apare cifra 0).'
+- id: rmiv5-a11
+  t: mcq
+  lectie: impartirea-doua-cifre
+  sec: alege
+  q: 'La 420 : 35, ce număr iei la primul pas?'
+  o:
+  - '42'
+  - '4'
+  - '2'
+  - '35'
+  a: 0
+  e: 35 are două cifre, deci iei două cifre din deîmpărțit.
+- id: rmiv5-a12
+  t: mcq
+  lectie: impartirea-doua-cifre
+  sec: verif
+  q: Dacă după scădere restul este mai mare decât împărțitorul, ce faci?
+  o:
+  - micșorezi împărțitorul
+  - scrii 0 la cât
+  - aduni restul la cât
+  - mărești cifra câtului
+  a: 3
+  e: Cifra aleasă era prea mică.
+- id: rmiv5-a13
+  t: mcq
+  lectie: impartirea-10-100-1000
+  sec: regula
+  q: Câte zerouri ștergi când împarți la 100 ?
+  o:
+  - unul
+  - trei
+  - două
+  - patru
+  a: 2
+  e: 100 are două zerouri.
+- id: rmiv5-a14
+  t: mcq
+  lectie: impartirea-10-100-1000
+  sec: proba
+  q: 'Care înmulțire verifică 1 250 : 10 = 125 ?'
+  o:
+  - 125 × 10 = 1 250
+  - 125 × 100 = 1 250
+  - 125 × 1 = 1 250
+  - 12 × 50 = 1 250
+  a: 0
+  e: Câtul × împărțitorul dă deîmpărțitul.
+- id: rmiv5-a15
+  t: mcq
+  lectie: necunoscut-impartire
+  sec: deimp
+  q: Cum afli împărțitorul când știi deîmpărțitul și câtul?
+  o:
+  - înmulțești deîmpărțitul cu câtul
+  - scazi câtul din deîmpărțit
+  - aduni deîmpărțitul și câtul
+  - împarți deîmpărțitul la cât
+  a: 3
+  e: 'î = d : c.'
+- id: rmiv5-a16
+  t: mcq
+  lectie: necunoscut-impartire
+  sec: factor
+  q: Cum afli factorul necunoscut dintr-o înmulțire?
+  o:
+  - aduni cei doi factori
+  - împarți produsul la celălalt factor
+  - înmulțești produsul cu factorul
+  - scazi factorul din produs
+  a: 1
+  e: 'f = p : f cunoscut.'
+- id: rmiv5-a17
+  t: mcq
+  lectie: necunoscut-impartire
+  sec: rest
+  q: 'La o împărțire cu rest, deîmpărțitul se află cu formula:'
+  o:
+  - d = î × c − r
+  - d = î × c + r
+  - d = î + c + r
+  - 'd = c : î + r'
+  a: 1
+  e: Proba împărțirii cu rest.
+- id: rmiv5-a18
+  t: mcq
+  lectie: impartirea-o-cifra
+  sec: pasi
+  q: 'Care este câtul împărțirii 648 : 2 ?'
+  o:
+  - '424'
+  - 3 240
+  - '324'
+  - '224'
+  a: 2
+  e: '648 : 2 = 324. Proba: 324 × 2 = 648.'
+- id: rmiv5-a19
+  t: mcq
+  lectie: impartirea-o-cifra
+  sec: pasi
+  q: 'Care este câtul împărțirii 906 : 6 ?'
+  o:
+  - '151'
+  - '161'
+  - '150'
+  - '141'
+  a: 0
+  e: '906 : 6 = 151. Proba: 151 × 6 = 906.'
+- id: rmiv5-a20
+  t: mcq
+  lectie: impartirea-o-cifra
+  sec: zero
+  q: 'Care este câtul împărțirii 2 305 : 5 ?'
+  o:
+  - '462'
+  - '46'
+  - '471'
+  - '461'
+  a: 3
+  e: '2 305 : 5 = 461. Proba: 461 × 5 = 2 305.'
+- id: rmiv5-a21
+  t: mcq
+  lectie: impartirea-doua-cifre
+  sec: alege
+  q: 'Care este câtul împărțirii 1 288 : 23 ?'
+  o:
+  - '65'
+  - '112'
+  - '56'
+  - '560'
+  a: 2
+  e: '1 288 : 23 = 56. Proba: 56 × 23 = 1 288.'
+- id: rmiv5-a22
+  t: mcq
+  lectie: impartirea-doua-cifre
+  sec: alege
+  q: 'Care este câtul împărțirii 3 640 : 26 ?'
+  o:
+  - '140'
+  - '150'
+  - '139'
+  - 1 400
+  a: 0
+  e: '3 640 : 26 = 140. Proba: 140 × 26 = 3 640.'
+- id: rmiv5-a23
+  t: mcq
+  lectie: impartirea-doua-cifre
+  sec: verif
+  q: 'Care este câtul împărțirii 672 : 16 ?'
+  o:
+  - '52'
+  - '4'
+  - '84'
+  - '42'
+  a: 3
+  e: '672 : 16 = 42. Proba: 42 × 16 = 672.'
+- id: rmiv5-a24
+  t: mcq
+  lectie: impartirea-cu-rest
+  sec: rest
+  q: 'Care este restul împărțirii 23 : 5 ?'
+  o:
+  - '0'
+  - '3'
+  - '4'
+  - '2'
+  a: 1
+  e: 23 = 5 × 4 + 3.
+- id: rmiv5-a25
+  t: mcq
+  lectie: impartirea-cu-rest
+  sec: rest
+  q: 'Care este restul împărțirii 45 : 8 ?'
+  o:
+  - '2'
+  - '5'
+  - '6'
+  - '0'
+  a: 1
+  e: 45 = 8 × 5 + 5.
+- id: rmiv5-a26
+  t: mcq
+  lectie: impartirea-cu-rest
+  sec: rest
+  q: 'Care este restul împărțirii 61 : 7 ?'
+  o:
+  - '1'
+  - '3'
+  - '5'
+  - '6'
+  a: 2
+  e: 61 = 7 × 8 + 5.
+- id: rmiv5-b01
+  t: tf
+  lectie: operatia-de-impartire
+  sec: speciale
+  q: Un număr împărțit la 1 rămâne la fel.
+  a: true
+  e: 'n : 1 = n.'
+- id: rmiv5-b02
+  t: tf
+  lectie: operatia-de-impartire
+  sec: speciale
+  q: Se poate împărți un număr la 0.
+  a: false
+  e: La 0 nu se poate împărți.
+- id: rmiv5-b03
+  t: tf
+  lectie: operatia-de-impartire
+  sec: feluri
+  q: 'În 18 : 3 = 6, numărul 3 este câtul.'
+  a: false
+  e: 3 este împărțitorul; câtul este 6.
+- id: rmiv5-b04
+  t: tf
+  lectie: impartirea-sumei
+  sec: doua
+  q: '(36 + 12) : 6 = 36 : 6 + 12 : 6'
+  a: true
+  e: '6 + 2 = 8 și 48 : 6 = 8.'
+- id: rmiv5-b05
+  t: tf
+  lectie: impartirea-sumei
+  sec: diferenta
+  q: '(30 − 12) : 6 = 30 : 6 + 12 : 6'
+  a: false
+  e: 'La diferență scazi câturile: 5 − 2 = 3.'
+- id: rmiv5-b06
+  t: tf
+  lectie: impartirea-cu-rest
+  sec: proba
+  q: La o împărțire la 6, restul poate fi 6.
+  a: false
+  e: Restul este mai mic decât 6.
+- id: rmiv5-b07
+  t: tf
+  lectie: impartirea-cu-rest
+  sec: rest
+  q: Dacă restul este 0, împărțirea este exactă.
+  a: true
+  e: Restul 0 înseamnă împărțire exactă.
+- id: rmiv5-b08
+  t: tf
+  lectie: impartirea-cu-rest
+  sec: proba
+  q: Proba împărțirii cu rest este d = î × c + r.
+  a: true
+  e: Așa verifici împărțirea.
+- id: rmiv5-b09
+  t: tf
+  lectie: impartirea-o-cifra
+  sec: zero
+  q: 'La 2 412 : 4 câtul este 603.'
+  a: true
+  e: 603 × 4 = 2 412.
+- id: rmiv5-b10
+  t: tf
+  lectie: impartirea-o-cifra
+  sec: pasi
+  q: Împărțirea în scris începe de la cifra unităților.
+  a: false
+  e: Începe de la stânga, cu prima cifră sau primele cifre.
+- id: rmiv5-b11
+  t: tf
+  lectie: impartirea-doua-cifre
+  sec: alege
+  q: 'La 530 : 25 câtul este 21 și restul 5.'
+  a: true
+  e: 25 × 21 + 5 = 530.
+- id: rmiv5-b12
+  t: tf
+  lectie: impartirea-doua-cifre
+  sec: verif
+  q: Restul poate fi egal cu împărțitorul.
+  a: false
+  e: Restul este mai mic decât împărțitorul.
+- id: rmiv5-b13
+  t: tf
+  lectie: impartirea-10-100-1000
+  sec: regula
+  q: '12 500 : 100 = 125'
+  a: true
+  e: Ștergi două zerouri.
+- id: rmiv5-b14
+  t: tf
+  lectie: impartirea-10-100-1000
+  sec: regula
+  q: '4 500 : 100 = 450'
+  a: false
+  e: '4 500 : 100 = 45.'
+- id: rmiv5-b15
+  t: tf
+  lectie: necunoscut-impartire
+  sec: deimp
+  q: 'Dacă x : 4 = 6, atunci x = 24.'
+  a: true
+  e: x = 4 × 6 = 24.
+- id: rmiv5-b16
+  t: tf
+  lectie: necunoscut-impartire
+  sec: deimp
+  q: 'Dacă 24 : x = 6, atunci x = 144.'
+  a: false
+  e: 'x = 24 : 6 = 4.'
+- id: rmiv5-c01
+  t: fill
+  lectie: operatia-de-impartire
+  sec: feluri
+  q: 'În 20 : 4 = 5, numărul 4 este ___, iar numărul 5 este ___.'
+  a:
+  - împărțitorul
+  - câtul
+  o:
+  - împărțitorul
+  - câtul
+  - deîmpărțitul
+  e: '20 : 4 = 5: 20 deîmpărțit, 4 împărțitor, 5 cât.'
+- id: rmiv5-c02
+  t: fill
+  lectie: impartirea-sumei
+  sec: doua
+  q: 'Pentru (a + b) : c împart fiecare termen la c și apoi ___ câturile.'
+  a:
+  - adun
+  o:
+  - adun
+  - scad
+  - înmulțesc
+  e: Suma dă adunare de câturi.
+- id: rmiv5-c03
+  t: fill
+  lectie: impartirea-cu-rest
+  sec: proba
+  q: 'Proba împărțirii cu rest: deîmpărțit = împărțitor × ___ + ___.'
+  a:
+  - cât
+  - rest
+  o:
+  - cât
+  - rest
+  - deîmpărțit
+  e: d = î × c + r.
+- id: rmiv5-c04
+  t: fill
+  lectie: impartirea-o-cifra
+  sec: pasi
+  q: La împărțirea în scris împarți, înmulțești, ___ și apoi ___ o cifră.
+  a:
+  - scazi
+  - cobori
+  o:
+  - scazi
+  - cobori
+  - aduni
+  e: Cei patru pași ai împărțirii în scris.
+- id: rmiv5-c05
+  t: fill
+  lectie: impartirea-doua-cifre
+  sec: verif
+  q: Dacă restul este mai mare decât împărțitorul, cifra câtului era prea ___ .
+  a:
+  - mică
+  o:
+  - mică
+  - mare
+  - bună
+  e: Mărești cifra câtului.
+- id: rmiv5-c06
+  t: fill
+  lectie: impartirea-10-100-1000
+  sec: regula
+  q: Când împarți la 1 000 ștergi ___ zerouri din ___ numărului.
+  a:
+  - trei
+  - dreapta
+  o:
+  - trei
+  - dreapta
+  - stânga
+  - două
+  e: 1 000 are trei zerouri, iar ele se șterg din dreapta.
+- id: rmiv5-c07
+  t: fill
+  lectie: necunoscut-impartire
+  sec: deimp
+  q: Deîmpărțitul se află ___ împărțitorul cu câtul.
+  a:
+  - înmulțind
+  o:
+  - înmulțind
+  - împărțind
+  - scăzând
+  e: d = î × c.
+- id: rmiv5-d01
+  t: match
+  lectie: operatia-de-impartire
+  sec: speciale
+  q: Potrivește împărțirea cu rezultatul.
+  pairs:
+  - - '9 : 9'
+    - '1'
+  - - '9 : 1'
+    - '9'
+  - - '0 : 9'
+    - '0'
+  extra:
+  - nu se poate
+  e: 'n : n = 1; n : 1 = n; 0 : n = 0.'
+- id: rmiv5-d02
+  t: match
+  lectie: impartirea-cu-rest
+  sec: rest
+  q: Potrivește fiecare împărțire cu restul.
+  pairs:
+  - - '8 : 3'
+    - '2'
+  - - '7 : 4'
+    - '3'
+  - - '9 : 5'
+    - '4'
+  - - '11 : 6'
+    - '5'
+  e: 8 = 3 × 2 + 2; 7 = 4 × 1 + 3; 9 = 5 × 1 + 4; 11 = 6 × 1 + 5.
+- id: rmiv5-d03
+  t: match
+  lectie: impartirea-o-cifra
+  sec: pasi
+  q: Potrivește împărțirea cu câtul.
+  pairs:
+  - - '56 : 2'
+    - '28'
+  - - '96 : 4'
+    - '24'
+  - - '285 : 5'
+    - '57'
+  - - '446 : 2'
+    - '223'
+  e: Calculezi în scris, cifră cu cifră.
+- id: rmiv5-d04
+  t: match
+  lectie: impartirea-doua-cifre
+  sec: alege
+  q: Potrivește împărțirea cu câtul.
+  pairs:
+  - - '144 : 12'
+    - '12'
+  - - '672 : 16'
+    - '42'
+  - - '225 : 75'
+    - '3'
+  - - '880 : 20'
+    - '44'
+  e: Verifici prin înmulțire.
+- id: rmiv5-d05
+  t: match
+  lectie: impartirea-10-100-1000
+  sec: regula
+  q: Potrivește împărțirea cu rezultatul.
+  pairs:
+  - - '5 000 : 1 000'
+    - '5'
+  - - '93 000 : 100'
+    - '930'
+  - - '500 000 : 10'
+    - 50 000
+  - - '250 000 : 1 000'
+    - '250'
+  e: Ștergi atâtea zerouri câte are împărțitorul.
+- id: rmiv5-d06
+  t: match
+  lectie: necunoscut-impartire
+  sec: deimp
+  q: Află numărul necunoscut din fiecare egalitate.
+  pairs:
+  - - 'c : 25 = 31'
+    - '775'
+  - - '344 : e = 4'
+    - '86'
+  - - 'm : 123 = 4'
+    - '492'
+  - - '1 450 : n = 25'
+    - '58'
+  e: 'c = 25 × 31; e = 344 : 4; m = 123 × 4; n = 1 450 : 25.'
+- id: rmiv5-d07
+  t: match
+  lectie: impartirea-sumei
+  sec: doua
+  q: Potrivește exercițiul cu rezultatul.
+  pairs:
+  - - '(35 + 42) : 7'
+    - '11'
+  - - '(63 + 27) : 9'
+    - '10'
+  - - '(56 − 32) : 8'
+    - '3'
+  - - '(48 − 24) : 6'
+    - '4'
+  e: Poți împărți fiecare termen sau calcula întâi paranteza.
+- id: rmiv5-e01
+  t: num
+  aplicatie: true
+  lectie: operatia-de-impartire
+  sec: aplic
+  q: Află dublul câtului numerelor 45 și 9.
+  a: 10
+  e: '45 : 9 = 5, iar 5 × 2 = 10.'
+- id: rmiv5-e02
+  t: num
+  aplicatie: true
+  lectie: impartirea-sumei
+  sec: aplic
+  q: Elevii decupează 48 de steluțe roșii și 40 de steluțe galbene. Le așază câte 8 într-o cutie. Câte cutii au nevoie?
+  a: 11
+  e: '(48 + 40) : 8 = 88 : 8 = 11.'
+- id: rmiv5-e03
+  t: num
+  aplicatie: true
+  lectie: impartirea-cu-rest
+  sec: aplic
+  q: Câte jucării rămân dacă 29 de jucării se pun câte 4 în cutii?
+  a: 1
+  e: 29 = 4 × 7 + 1, deci rămâne 1 jucărie.
+- id: rmiv5-e04
+  t: num
+  aplicatie: true
+  lectie: impartirea-o-cifra
+  sec: aplic
+  q: La o tipografie, 2 472 de cărți se pun câte 4 într-un pachet. Câte pachete se fac?
+  a: 618
+  e: '2 472 : 4 = 618.'
+- id: rmiv5-e05
+  t: num
+  aplicatie: true
+  lectie: impartirea-doua-cifre
+  sec: aplic
+  q: 1 625 de cuburi se așază egal în 25 de cutii. Câte cuburi sunt într-o cutie?
+  a: 65
+  e: '1 625 : 25 = 65.'
+- id: rmiv5-e06
+  t: num
+  aplicatie: true
+  lectie: impartirea-10-100-1000
+  sec: aplic
+  q: 100 de metri de beteală costă 300 de lei. Câți lei costă un metru?
+  a: 3
+  u: lei
+  e: '300 : 100 = 3 lei.'
+- id: rmiv5-e07
+  t: num
+  aplicatie: true
+  lectie: necunoscut-impartire
+  sec: aplic
+  q: Un număr împărțit la 25 dă câtul 356 și restul 3. Care este numărul?
+  a: 8903
+  e: 25 × 356 + 3 = 8 903.

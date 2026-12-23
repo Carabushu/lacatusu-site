@@ -1,0 +1,56 @@
+<style>#lab-m5g .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m5g button,#lab-m5g input[type=text]{min-height:48px;font-size:18px}#lab-m5g .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m5g .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m5g .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m5g .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m5g .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m5g .dot.r{background:#c1121f}
+#lab-m5g .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m5g .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m5g .task{font-size:20px;margin:10px 0}#lab-m5g pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m5g ol{padding-left:22px}#lab-m5g li{margin:6px 0}#lab-m5g input[type=range]{width:100%;min-height:36px}#lab-m5g .num{font-weight:700}
+</style><div class="lab" id="lab-m5g">
+<h3>Laborator: caut numărul necunoscut</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div class="ctrl" id="u7p"></div><div class="eq" id="u7e"></div><div id="u7s"></div><div class="out" aria-live="polite">Alege o egalitate și vezi regula.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m5g'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["x:"];
+
+function GEN(){const t=ri(1,5);let a,b,c;
+ if(t===1){a=ri(3,9);b=ri(12,99);c=a*b;return {q:'Află <b>x</b>: '+a+' × x = '+fmt(c),a:[b],h:'Factorul necunoscut = produsul : factorul cunoscut.',e:'x = '+fmt(c)+' : '+a+' = '+b+'. Verificare: '+a+' × '+b+' = '+fmt(c)+'.'};}
+ if(t===2){a=ri(3,9);b=ri(12,99);c=a*b;return {q:'Află <b>x</b>: x × '+a+' = '+fmt(c),a:[b],h:'Împarte produsul la factorul cunoscut.',e:'x = '+fmt(c)+' : '+a+' = '+b+'.'};}
+ if(t===3){a=ri(3,9);b=ri(12,99);c=a*b;return {q:'Află <b>x</b>: x : '+a+' = '+b,a:[c],h:'Deîmpărțitul = împărțitor × cât.',e:'x = '+b+' × '+a+' = '+c+'. Verificare: '+c+' : '+a+' = '+b+'.'};}
+ if(t===4){a=ri(3,9);b=ri(12,99);c=a*b;return {q:'Află <b>x</b>: '+fmt(c)+' : x = '+b,a:[a],h:'Împărțitorul = deîmpărțit : cât.',e:'x = '+fmt(c)+' : '+b+' = '+a+'. Verificare: '+fmt(c)+' : '+a+' = '+b+'.'};}
+ const d=ri(5,12),q=ri(20,99),r=ri(0,d-1);return {q:'La împărțirea numărului <b>n</b> la '+d+' se obține câtul '+q+' și restul '+r+'. Află <b>n</b>.',a:[d*q+r],h:'Deîmpărțit = împărțitor × cât + rest.',e:'n = '+d+' × '+q+' + '+r+' = '+(d*q+r)+'.'};}
+
+
+const EQ=[['8 × a = 72',72,8,'f'],['a × 5 = 35',35,5,'f'],['c : 25 = 31',31,25,'d'],['24 : b = 8',24,8,'i'],['d : 25 → cât 356, rest 3',0,25,'r']];let ei=0;
+const e7p=lab.querySelector('#u7p'), e7e=lab.querySelector('#u7e'), e7s=lab.querySelector('#u7s');
+function r7(){e7p.innerHTML=EQ.map((x,i)=>'<button type="button" data-i="'+i+'" aria-pressed="'+(i===ei)+'">'+x[0]+'</button>').join('');
+ e7p.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{ei=+b.dataset.i;r7();}));
+ const x=EQ[ei];e7e.textContent=x[0];let h='';
+ if(x[3]==='f')h='<b>Factor necunoscut.</b> Produsul este '+x[1]+', un factor este '+x[2]+'. Factorul necunoscut = produs : factor cunoscut → '+x[1]+' : '+x[2]+' = <b>'+(x[1]/x[2])+'</b>. Verificare: '+x[2]+' × '+(x[1]/x[2])+' = '+x[1]+'.';
+ if(x[3]==='d')h='<b>Deîmpărțit necunoscut.</b> Deîmpărțit = împărțitor × cât → '+x[2]+' × '+x[1]+' = <b>'+(x[1]*x[2])+'</b>. Verificare: '+(x[1]*x[2])+' : '+x[2]+' = '+x[1]+'.';
+ if(x[3]==='i')h='<b>Împărțitor necunoscut.</b> Împărțitor = deîmpărțit : cât → '+x[1]+' : '+x[2]+' = <b>'+(x[1]/x[2])+'</b>. Verificare: '+x[1]+' : '+(x[1]/x[2])+' = '+x[2]+'.';
+ if(x[3]==='r')h='<b>Cu rest.</b> d = î × c + r → d = 25 × 356 + 3 = 8 900 + 3 = <b>8 903</b>.';
+ e7s.innerHTML='<p>'+h+'</p>';out.innerHTML='Alege o egalitate și vezi ce regulă folosești.';}
+r7();
+
+
+}
+</script>

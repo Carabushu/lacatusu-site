@@ -1,0 +1,212 @@
+slug: impartirea-10-100-1000
+titlu: Împărțirea la 10, 100, 1 000
+eticheta: Matematică · Unitatea 5 · Lecția 6 din 7
+intrebare: Cum împarți repede la numere „rotunde”?
+intro: Descoperi un truc cu zerouri care îți permite să împarți numere mari la 10, 100 sau 1 000 fără să calculezi în scris.
+durata: cam 20 de minute
+descriere: 'Împărțirea la 10, 100 și 1 000 pentru clasa a IV-a: regula zerourilor, proba prin înmulțire, exemple rezolvate, exerciții și probleme cu bani.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei coloane de monede, de la mică la mare">
+  <path d="M40 340 H370 M40 340 V60" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <rect x="60" y="280" width="82" height="60" rx="6" fill="#ffd166"/>
+  <rect x="160" y="190" width="82" height="150" rx="6" fill="#fff"/>
+  <rect x="260" y="80" width="82" height="260" rx="6" fill="#ff9f6b"/>
+  </svg>
+ghiceste:
+  intrebare: 'Cât este 4 500 : 100 ?'
+  variante: a) 450 · b) 4 · c) 45
+  raspuns: |
+    **c)** 4 500 : 100 = **45**. 100 are două zerouri, deci ștergi două zerouri din dreapta lui 4 500.
+laborator_start: zerouri
+sectiuni:
+- id: regula
+  titlu: Regula zerourilor
+  toc: Zerourile
+  md: |
+    Împărțirea la **10, 100 sau 1 000** e foarte simplă dacă numărul se termină cu zerouri.
+
+    [[lab zerouri]]
+
+    :::box Regula
+    Ca să împarți la **10, 100 sau 1 000** un număr terminat cu zerouri, **ștergi unul, două, respectiv trei zerouri** din dreapta lui.
+    :::
+
+    :::cards
+    **1 250 : 10** *ștergi un zero → **125***
+    **12 500 : 100** *ștergi două zerouri → **125***
+    **125 000 : 1 000** *ștergi trei zerouri → **125***
+    :::
+
+    Numărul de zerouri șterse este egal cu numărul de zerouri ale împărțitorului: 10 are 1, 100 are 2, 1 000 are 3.
+
+    [[mini]]
+- id: proba
+  titlu: Proba cu înmulțirea
+  toc: Proba
+  md: |
+    Împărțirea și înmulțirea merg „în oglindă”:
+
+    - 125 × 10 = 1 250, deci **1 250 : 10 = 125**.
+    - 125 × 100 = 12 500, deci **12 500 : 100 = 125**.
+    - 125 × 1 000 = 125 000, deci **125 000 : 1 000 = 125**.
+
+    Când **înmulțești** adaugi zerouri; când **împarți** le ștergi.
+
+    Dacă numărul nu are destule zerouri (de exemplu 1 250 : 100), regula nu se aplică direct: împarți în scris, iar câtul are rest.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: agrafe
+    100 de agrafe cântăresc 300 g. Cât cântărește o agrafă?
+    - Aflăm cât cântărește una: 300 g : 100.
+    - 100 are două zerouri, deci ștergem două zerouri din 300.
+    - Rezultat: **3 g**. Proba: 3 g × 100 = 300 g.
+    :::
+
+    :::randul Rândul tău: clemele
+    1 000 de cleme cântăresc 9 000 g. Câte grame cântărește o clemă?
+    raspuns: 9 | g
+    indiciu: 1 000 are trei zerouri: șterge trei zerouri din 9 000.
+    rezolvare: 9 000 g : 1 000 = **9 g**. Proba: 9 × 1 000 = 9 000.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Pentru **10** ștergi **un zero**, pentru **100** două, pentru **1 000** trei.
+- Regula merge când numărul se termină cu **cel puțin** atâtea zerouri.
+- 'Proba: **câtul × 10 (100, 1 000)** dă înapoi numărul.'
+- Când **înmulțești** la 10, 100, 1 000 adaugi zerouri; când **împarți** le ștergi.
+- Numărul de zerouri șterse = numărul de zerouri ale **împărțitorului**.
+greseli:
+- - '4 500 : 100 = 450'
+  - '100 are **două** zerouri: 4 500 : 100 = **45**.'
+- - '1 250 : 100 = 12 (șterg două zerouri)'
+  - '1 250 are un singur zero. Nu mai poți aplica regula: împarți în scris (12, rest 50).'
+- - Șterg zerouri din stânga.
+  - Zerourile se șterg din **dreapta** numărului.
+glosar:
+- - zero
+  - cifra 0 de la sfârșitul unui număr rotund
+- - număr rotund
+  - 'număr terminat cu zerouri: 240, 6 700, 15 000'
+- - probă
+  - verificare făcută cu operația inversă
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 5, lecția „Împărțirea la 10, 100, 1 000”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - impartirea-doua-cifre.html
+  - 'Lecția anterioară: Împărțirea la un număr de două cifre'
+- - necunoscut-impartire.html
+  - 'Lecția următoare: Aflarea unui număr necunoscut'
+intrebari:
+- id: miv5f-m1
+  at: regula
+  sec: regula
+  t: num
+  q: 'Calculează 240 : 10.'
+  a: 24
+  e: 'Ștergi un zero: 24.'
+- id: miv5f-m2
+  at: regula
+  sec: regula
+  t: mcq
+  q: Câte zerouri ștergi când împarți la 1 000 ?
+  o:
+  - unul
+  - două
+  - patru
+  - trei
+  a: 3
+  e: 1 000 are trei zerouri.
+- id: miv5f-m3
+  at: proba
+  sec: proba
+  t: num
+  q: 'Calculează 6 700 : 100.'
+  a: 67
+  e: Ștergi două zerouri.
+- id: miv5f-m4
+  at: proba
+  sec: proba
+  t: tf
+  q: 'Dacă 3 400 : 100 = 34, atunci 34 × 100 = 3 400.'
+  a: true
+  e: Proba înmulțirii dă deîmpărțitul.
+- id: miv5f-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: 'Calculează 32 000 : 1 000.'
+  a: 32
+  e: Ștergi trei zerouri.
+- id: miv5f-1
+  at: final
+  sec: regula
+  t: mcq
+  q: 'Care este rezultatul împărțirii 15 600 : 100 ?'
+  o:
+  - 1 560
+  - 15 6
+  - '156'
+  - '16'
+  a: 2
+  e: 'Ștergi două zerouri: 156.'
+- id: miv5f-2
+  at: final
+  sec: regula
+  t: tf
+  q: Pentru a împărți la 10 un număr terminat cu zerouri, ștergi un zero.
+  a: true
+  e: 10 are un zero, deci ștergi un zero.
+- id: miv5f-3
+  at: final
+  sec: proba
+  t: fill
+  q: Când împarți la 1 000 ștergi ___ zerouri, iar când înmulțești la 1 000 ___ trei zerouri.
+  a:
+  - trei
+  - adaugi
+  o:
+  - trei
+  - adaugi
+  - două
+  e: La împărțire ștergi, la înmulțire adaugi.
+- id: miv5f-4
+  at: final
+  sec: regula
+  t: num
+  q: 'Calculează 340 000 : 10.'
+  a: 34000
+  e: 'Ștergi un zero: 34 000.'
+- id: miv5f-5
+  at: final
+  sec: regula
+  t: match
+  q: Potrivește fiecare împărțire cu câtul ei.
+  pairs:
+  - - '5 000 : 1 000'
+    - '5'
+  - - '93 000 : 100'
+    - '930'
+  - - '500 000 : 10'
+    - 50 000
+  - - '250 000 : 1 000'
+    - '250'
+  e: Ștergi atâtea zerouri câte are împărțitorul.
+- id: miv5f-6
+  at: final
+  sec: proba
+  t: num
+  q: Dacă un număr a este 24 000 și b este de 100 de ori mai mic decât a, cât este b?
+  a: 240
+  e: '24 000 : 100 = 240.'
+- id: miv5f-7
+  at: final
+  sec: aplic
+  t: num
+  q: Pentru 100 de metri de beteală s-a plătit 300 de lei. Câți lei costă un metru?
+  a: 3
+  e: '300 : 100 = 3 lei.'
