@@ -92,17 +92,17 @@ linkuri_subsol:
 - [the-environment.html, "Lecția anterioară: Vocabulary: The environment"]
 - [surprise-enthusiasm.html, "Lecția următoare: Functions: Surprise and enthusiasm"]
 intrebari:
-- {id: "e8e-m1", at: povestea, sec: povestea, t: mcq, q: "„Radish” este…", o: ["ridiche", "morcov", "roșie", "ceapă"], a: 0, e: "Radish."}
-- {id: "e8e-m2", at: povestea, sec: povestea, t: mcq, q: "Unde e Todmorden?", o: ["în nordul Angliei", "în Franța", "în SUA", "în Romania"], a: 0, e: "North of England."}
+- {id: "e8e-m1", at: povestea, sec: povestea, t: mcq, q: "„Radish” este…", o: ["ridiche", "morcov", "roșie", "ceapă"], a: 0, e: "*Radish* este ridiche."}
+- {id: "e8e-m2", at: povestea, sec: povestea, t: mcq, q: "Unde e Todmorden?", o: ["în nordul Angliei", "în Franța", "în SUA", "în România"], a: 0, e: "North of England."}
 - {id: "e8e-m3", at: intrebari, sec: intrebari, t: mcq, q: "Despre ce e proiectul?", o: ["legume în spații publice", "mașini", "muzică", "fotbal"], a: 0, e: "Vegetables."}
-- {id: "e8e-m4", at: intrebari, sec: intrebari, t: mcq, q: "Cine poate lua legumele?", o: ["oricine", "doar copiii", "doar poliția", "nimeni"], a: 0, e: "Everyone."}
-- {id: "e8e-m5", at: tu, sec: tu, t: mcq, q: "Completează: „If everybody helps, it ___ work.”", o: ["will", "would", "is", "does"], a: 0, e: "First conditional."}
-- {id: "e8e-m6", at: tu, sec: tu, t: mcq, q: "„Council” înseamnă…", o: ["primărie", "școală", "spital", "magazin"], a: 0, e: "Council."}
+- {id: "e8e-m4", at: intrebari, sec: intrebari, t: mcq, q: "Cine poate lua legumele?", o: ["oricine", "doar copiii", "doar poliția", "nimeni"], a: 0, e: "Everyone.", g: {1: "Legumele cresc pe teren public și nu costă nimic. Nu sunt rezervate cuiva."}}
+- {id: "e8e-m5", at: tu, sec: tu, t: mcq, q: "Completează: „If everybody helps, it ___ work.”", o: ["will", "would", "is", "does"], a: 0, e: "*If everybody helps, it will work.* First conditional.", g: {1: "*Would* e pentru situații imaginare. *Helps* arată o condiție reală.", 3: "*Does* face prezentul. Rezultatul lui *if* e la viitor."}}
+- {id: "e8e-m6", at: tu, sec: tu, t: mcq, q: "„Council” înseamnă…", o: ["primărie", "școală", "spital", "magazin"], a: 0, e: "*Council* = primărie."}
 - {id: "e8e-1", at: final, sec: povestea, t: match, q: "Potrivește.", pairs: [["carrot", "morcov"], ["vegetables", "legume"], ["community", "comunitate"], ["neighbourhood", "cartier"]], e: "Cuvinte."}
-- {id: "e8e-2", at: final, sec: povestea, t: tf, q: "Legumele din proiect sunt vândute scump.", a: false, e: "Gratuite."}
-- {id: "e8e-3", at: final, sec: povestea, t: mcq, q: "„Herbs” înseamnă…", o: ["ierburi aromatice", "flori", "pomi", "copaci"], a: 0, e: "Herbs."}
+- {id: "e8e-2", at: final, sec: povestea, t: tf, q: "Legumele din proiect sunt vândute scump.", a: false, e: "Legumele cresc în locuri publice și le poate lua oricine, gratuit.", g: "Ideea proiectului e să împarți mâncarea, nu să câștigi din ea."}
+- {id: "e8e-3", at: final, sec: povestea, t: mcq, q: "„Herbs” înseamnă…", o: ["ierburi aromatice", "flori", "pomi", "copaci"], a: 0, e: "*Herbs* = ierburi aromatice."}
 - {id: "e8e-4", at: final, sec: intrebari, t: mcq, q: "Unde se plantează legumele?", o: ["în locuri publice", "doar acasă", "doar în sere", "pe lună"], a: 0, e: "Public places."}
 - {id: "e8e-5", at: final, sec: intrebari, t: mcq, q: "În ce an a început proiectul?", o: ["2008", "1900", "2020", "1990"], a: 0, e: "2008."}
 - {id: "e8e-6", at: final, sec: tu, t: tf, q: "Proiectul a fost copiat și în alte țări.", a: true, e: "Da."}
 - {id: "e8e-7", at: final, sec: tu, t: mcq, q: "„Would you like to see a similar experiment?” cere…", o: ["părerea ta", "banii tăi", "ajutor", "o rețetă"], a: 0, e: "Părere."}
-- {id: "e8e-8", at: final, sec: povestea, t: mcq, q: "„Roundabout” înseamnă…", o: ["sens giratoriu", "pod", "stradă", "semafor"], a: 0, e: "Roundabout."}
+- {id: "e8e-8", at: final, sec: povestea, t: mcq, q: "„Roundabout” înseamnă…", o: ["sens giratoriu", "pod", "stradă", "semafor"], a: 0, e: "*Roundabout* = sens giratoriu."}

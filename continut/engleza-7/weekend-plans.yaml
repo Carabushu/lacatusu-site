@@ -110,12 +110,12 @@ intrebari:
 - {id: "e9k-m2", at: poveste, sec: poveste, t: mcq, q: "Ce face Cora?", o: ["merge la cumpărături", "înoată", "merge la bunica", "citește"], a: 0, e: "Shopping."}
 - {id: "e9k-m3", at: poveste, sec: poveste, t: mcq, q: "De ce nu vine Dan?", o: ["are competiție de înot", "e bolnav", "merge la cinema", "e plecat"], a: 0, e: "Swimming."}
 - {id: "e9k-m4", at: poveste, sec: poveste, t: mcq, q: "Ce va face Ada?", o: ["citește o carte", "merge la mare", "se joacă", "doarme"], a: 0, e: "Reads."}
-- {id: "e9k-m5", at: expresii, sec: expresii, t: mcq, q: "„That's a shame.” înseamnă…", o: ["Ce păcat.", "Ce noroc.", "Slavă Domnului.", "Ce părere ai?"], a: 0, e: "Shame."}
-- {id: "e9k-m6", at: expresii, sec: expresii, t: mcq, q: "„Lucky you!” înseamnă…", o: ["Ce noroc ai!", "Ce păcat!", "Cu alte cuvinte", "Nu ai noroc"], a: 0, e: "Lucky."}
+- {id: "e9k-m5", at: expresii, sec: expresii, t: mcq, q: "„That's a shame.” înseamnă…", o: ["Ce păcat.", "Ce noroc.", "Slavă Domnului.", "Ce părere ai?"], a: 0, e: "*That's a shame* = Ce păcat.", g: {1: "Noroc e *Lucky you!*. *Shame* arată părere de rău."}}
+- {id: "e9k-m6", at: expresii, sec: expresii, t: mcq, q: "„Lucky you!” înseamnă…", o: ["Ce noroc ai!", "Ce păcat!", "Cu alte cuvinte", "Nu ai noroc"], a: 0, e: "*Lucky you!* = Ce noroc ai!"}
 - {id: "e9k-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Thank goodness.", "Slavă Domnului."], ["What do you reckon?", "Ce părere ai?"], ["In other words,", "Cu alte cuvinte,"], ["That's a shame.", "Ce păcat."]], e: "Expresii."}
 - {id: "e9k-2", at: final, sec: poveste, t: tf, q: "Toți prietenii pot veni la picnic.", a: false, e: "Nu pot."}
-- {id: "e9k-3", at: final, sec: expresii, t: mcq, q: "Când spui „Thank goodness”?", o: ["când ești ușurat", "când ești trist", "când pleci", "când ceri ceva"], a: 0, e: "Ușurare."}
+- {id: "e9k-3", at: final, sec: expresii, t: mcq, q: "Când spui „Thank goodness”?", o: ["când ești ușurat", "când ești trist", "când pleci", "când ceri ceva"], a: 0, e: "Ușurare.", g: {1: "*Goodness* sună bine: spui asta când un pericol a trecut."}}
 - {id: "e9k-4", at: final, sec: ordine, t: mcq, q: "Cine propune picnicul?", o: ["Ada", "Ben", "Cora", "Dan"], a: 0, e: "Ada."}
-- {id: "e9k-5", at: final, sec: expresii, t: mcq, q: "„In other words,…” introduce…", o: ["o reformulare", "o întrebare", "un ordin", "o glumă"], a: 0, e: "Reformulare."}
+- {id: "e9k-5", at: final, sec: expresii, t: mcq, q: "„In other words,…” introduce…", o: ["o reformulare", "o întrebare", "un ordin", "o glumă"], a: 0, e: "*In other words,…* introduce o reformulare."}
 - {id: "e9k-6", at: final, sec: expresii, t: tf, q: "„What do you reckon?” cere o părere.", a: true, e: "Da."}
-- {id: "e9k-7", at: final, sec: poveste, t: mcq, q: "Ben spune „Nor can I” după „I can't wait”: ce exprimă?", o: ["acord", "refuz", "întrebare", "dorință de plecare"], a: 0, e: "Acord negativ."}
+- {id: "e9k-7", at: final, sec: poveste, t: mcq, q: "Ben spune „Nor can I” după „I can't wait”: ce exprimă?", o: ["acord", "refuz", "întrebare", "dorință de plecare"], a: 0, e: "Acord negativ.", g: {1: "*Nor* pare refuz, dar *I can't wait* înseamnă „abia aștept”. Ben simte la fel."}}

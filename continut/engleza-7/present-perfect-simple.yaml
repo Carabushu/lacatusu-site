@@ -103,16 +103,16 @@ linkuri_subsol:
 - [travel-broadens-the-mind.html, "Lecția anterioară: Values: Travel broadens the mind"]
 - [transport-and-travel.html, "Lecția următoare: Vocabulary: Transport and travel verbs"]
 intrebari:
-- {id: "e3c-m1", at: regula, sec: regula, t: mcq, q: "Forma pentru „he”:", o: ["has + participiu", "have + participiu", "is + participiu", "had + -ing"], a: 0, e: "Has."}
-- {id: "e3c-m2", at: regula, sec: regula, t: mcq, q: "Present perfect arată…", o: ["o experiență fără dată", "o acțiune de ieri", "viitorul", "o regulă"], a: 0, e: "Fără dată."}
-- {id: "e3c-m3", at: participii, sec: participii, t: mcq, q: "Participiul lui „go”:", o: ["gone", "went", "goed", "going"], a: 0, e: "Gone."}
-- {id: "e3c-m4", at: participii, sec: participii, t: mcq, q: "Participiul lui „write”:", o: ["written", "wrote", "writed", "writing"], a: 0, e: "Written."}
-- {id: "e3c-m5", at: exercitii, sec: exercitii, t: mcq, q: "„She has gone to Paris.”", o: ["e încă acolo", "s-a întors", "nu a plecat", "a murit"], a: 0, e: "Gone."}
-- {id: "e3c-m6", at: exercitii, sec: exercitii, t: mcq, q: "„I have ___ (be) to Spain twice.”", o: ["been", "was", "is", "gone"], a: 0, e: "Been."}
+- {id: "e3c-m1", at: regula, sec: regula, t: mcq, q: "Forma pentru „he”:", o: ["has + participiu", "have + participiu", "is + participiu", "had + -ing"], a: 0, e: "*He, she, it* cer *has*: *He has gone.*", g: {1: "*Have* merge cu *I*, *you*, *we*, *they*. *He* cere altă formă.", 2: "*Is* + participiu e altceva („este făcut”). Aici ai nevoie de *have* sau *has*."}}
+- {id: "e3c-m2", at: regula, sec: regula, t: mcq, q: "Present perfect arată…", o: ["o experiență fără dată", "o acțiune de ieri", "viitorul", "o regulă"], a: 0, e: "*I've been to Rome*: spui că ai fost, nu când.", g: {1: "*Yesterday* cere past simple. Present perfect nu spune când."}}
+- {id: "e3c-m3", at: participii, sec: participii, t: mcq, q: "Participiul lui „go”:", o: ["gone", "went", "goed", "going"], a: 0, e: "*Go – went – gone*. Participiul e a treia formă.", g: {1: "Aceasta e a doua formă, trecutul. Participiul e a treia.", 2: "Verbul e neregulat, deci nu primește *-ed*."}}
+- {id: "e3c-m4", at: participii, sec: participii, t: mcq, q: "Participiul lui „write”:", o: ["written", "wrote", "writed", "writing"], a: 0, e: "*Write – wrote – written*. Participiul e a treia formă.", g: {1: "Aceasta e a doua formă, trecutul. Participiul e a treia.", 2: "Verbul e neregulat, deci nu primește *-ed*."}}
+- {id: "e3c-m5", at: exercitii, sec: exercitii, t: mcq, q: "„She has gone to Paris.”", o: ["e încă acolo", "s-a întors", "nu a plecat", "a murit"], a: 0, e: "*Gone* = a plecat și nu s-a întors. Dacă s-a întors: *She has been to Paris.*", g: {1: "S-a întors ar fi *has been to Paris*. *Gone* înseamnă că e plecată."}}
+- {id: "e3c-m6", at: exercitii, sec: exercitii, t: mcq, q: "„I have ___ (be) to Spain twice.”", o: ["been", "was", "is", "gone"], a: 0, e: "*I have been to Spain twice.*", g: {1: "*Was* e past simple. După *have* vine participiul.", 3: "*Gone* ar însemna că ești încă în Spania. *Twice* arată că te-ai întors."}}
 - {id: "e3c-1", at: final, sec: participii, t: match, q: "Potrivește.", pairs: [["be", "been"], ["do", "done"], ["see", "seen"], ["eat", "eaten"]], e: "Participii."}
-- {id: "e3c-2", at: final, sec: regula, t: tf, q: "„She hasn't seen it” e negativ.", a: true, e: "Da."}
-- {id: "e3c-3", at: final, sec: regula, t: tf, q: "După present perfect pui „yesterday”.", a: false, e: "Nu."}
-- {id: "e3c-4", at: final, sec: exercitii, t: mcq, q: "„They ___ (win) the cup.”", o: ["have won", "has win", "are won", "won to"], a: 0, e: "Have won."}
-- {id: "e3c-5", at: final, sec: participii, t: mcq, q: "Participiul lui „fly”:", o: ["flown", "flew", "flied", "flying"], a: 0, e: "Flown."}
-- {id: "e3c-6", at: final, sec: participii, t: tf, q: "Participiul lui „meet” e „met”.", a: true, e: "Da."}
-- {id: "e3c-7", at: final, sec: regula, t: mcq, q: "Răspuns scurt corect:", o: ["Yes, she has.", "Yes, she is.", "Yes, she does.", "Yes, she did."], a: 0, e: "Has."}
+- {id: "e3c-2", at: final, sec: regula, t: tf, q: "„She hasn't seen it” e negativ.", a: true, e: "*Hasn't* = *has not*."}
+- {id: "e3c-3", at: final, sec: regula, t: tf, q: "După present perfect pui „yesterday”.", a: false, e: "Cu *yesterday* spui *I saw it*, la past simple.", g: "*Yesterday* s-a terminat. Present perfect nu primește momente terminate."}
+- {id: "e3c-4", at: final, sec: exercitii, t: mcq, q: "„They ___ (win) the cup.”", o: ["have won", "has win", "are won", "won to"], a: 0, e: "*They have won the cup.*", g: {1: "*They* cere *have*, iar verbul trebuie să fie participiu."}}
+- {id: "e3c-5", at: final, sec: participii, t: mcq, q: "Participiul lui „fly”:", o: ["flown", "flew", "flied", "flying"], a: 0, e: "*Fly – flew – flown*.", g: {1: "Aceasta e a doua formă, trecutul. Participiul e a treia.", 2: "Verbul e neregulat, deci nu primește *-ed*."}}
+- {id: "e3c-6", at: final, sec: participii, t: tf, q: "Participiul lui „meet” e „met”.", a: true, e: "*Meet – met – met*."}
+- {id: "e3c-7", at: final, sec: regula, t: mcq, q: "Răspuns scurt corect:", o: ["Yes, she has.", "Yes, she is.", "Yes, she does.", "Yes, she did."], a: 0, e: "Răspunsul scurt repetă auxiliarul din întrebare: *Have you…? Yes, I have.*", g: {1: "Întrebarea începe cu *Has*. Răspunsul scurt repetă același auxiliar.", 2: "Întrebarea începe cu *Has*. Răspunsul scurt repetă același auxiliar.", 3: "Întrebarea începe cu *Has*. Răspunsul scurt repetă același auxiliar."}}

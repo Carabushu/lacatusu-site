@@ -86,16 +86,16 @@ linkuri_subsol:
 - [never-give-up.html, "Lecția anterioară: Reading: If you don't give up, you can't fail"]
 - [past-continuous.html, "Lecția următoare: Grammar: Past continuous"]
 intrebari:
-- {id: "e2b-m1", at: idei, sec: idei, t: mcq, q: "„Try” înseamnă…", o: ["a încerca", "a pierde", "a câștiga", "a renunța"], a: 0, e: "Try."}
-- {id: "e2b-m2", at: idei, sec: idei, t: mcq, q: "„Keep going” înseamnă…", o: ["a continua", "a pleca", "a dormi", "a striga"], a: 0, e: "Keep going."}
+- {id: "e2b-m1", at: idei, sec: idei, t: mcq, q: "„Try” înseamnă…", o: ["a încerca", "a pierde", "a câștiga", "a renunța"], a: 0, e: "*Try* = a încerca.", g: {3: "A renunța e *give up*. *Try* e opusul."}}
+- {id: "e2b-m2", at: idei, sec: idei, t: mcq, q: "„Keep going” înseamnă…", o: ["a continua", "a pleca", "a dormi", "a striga"], a: 0, e: "*Keep going* = a continua."}
 - {id: "e2b-m3", at: parere, sec: parere, t: mcq, q: "Cum îți susții părerea?", o: ["I think … because …", "Maybe yes no", "Because I", "Never mind"], a: 0, e: "Because."}
 - {id: "e2b-m4", at: parere, sec: parere, t: mcq, q: "„Win” este opusul lui…", o: ["lose", "try", "run", "jump"], a: 0, e: "Lose."}
 - {id: "e2b-m5", at: discutie, sec: discutie, t: mcq, q: "Ce faci la durere mare?", o: ["îți îngrijești corpul", "continui oricum", "nu spui nimănui", "ignori"], a: 0, e: "Îngrijire."}
 - {id: "e2b-m6", at: discutie, sec: discutie, t: mcq, q: "Un răspuns la valori este…", o: ["o părere cu motiv", "un singur răspuns corect", "o glumă", "un număr"], a: 0, e: "Părere."}
 - {id: "e2b-1", at: final, sec: idei, t: match, q: "Potrivește.", pairs: [["try", "a încerca"], ["win", "a câștiga"], ["lose", "a pierde"], ["finish", "a termina"]], e: "Cuvinte."}
 - {id: "e2b-2", at: final, sec: idei, t: tf, q: "„You fail” înseamnă că ai eșuat.", a: true, e: "Fail."}
-- {id: "e2b-3", at: final, sec: parere, t: mcq, q: "„I agree because Derek kept going.” e…", o: ["o părere cu motiv", "o întrebare", "un ordin", "un nume"], a: 0, e: "Părere."}
-- {id: "e2b-4", at: final, sec: parere, t: mcq, q: "„It's important to …” exprimă…", o: ["importanță", "trecut", "distanță", "culoare"], a: 0, e: "Important."}
-- {id: "e2b-5", at: final, sec: discutie, t: tf, q: "Orice continuare e bună, chiar dacă te doare foarte tare.", a: false, e: "Îngrijirea contează."}
-- {id: "e2b-6", at: final, sec: idei, t: mcq, q: "„Finish” înseamnă…", o: ["a termina", "a începe", "a rata", "a pierde"], a: 0, e: "Finish."}
-- {id: "e2b-7", at: final, sec: idei, t: mcq, q: "„Fail” înseamnă…", o: ["a eșua", "a reuși", "a juca", "a sări"], a: 0, e: "Fail."}
+- {id: "e2b-3", at: final, sec: parere, t: mcq, q: "„I agree because Derek kept going.” e…", o: ["o părere cu motiv", "o întrebare", "un ordin", "un nume"], a: 0, e: "*I agree because Derek kept going* e o părere cu motiv."}
+- {id: "e2b-4", at: final, sec: parere, t: mcq, q: "„It's important to …” exprimă…", o: ["importanță", "trecut", "distanță", "culoare"], a: 0, e: "*It's important to …* exprimă importanță."}
+- {id: "e2b-5", at: final, sec: discutie, t: tf, q: "Orice continuare e bună, chiar dacă te doare foarte tare.", a: false, e: "Să continui e bine, dar nu cu prețul sănătății.", g: "Curajul nu înseamnă să te rănești. Uneori continui altă dată."}
+- {id: "e2b-6", at: final, sec: idei, t: mcq, q: "„Finish” înseamnă…", o: ["a termina", "a începe", "a rata", "a pierde"], a: 0, e: "*Finish* = a termina."}
+- {id: "e2b-7", at: final, sec: idei, t: mcq, q: "„Fail” înseamnă…", o: ["a eșua", "a reuși", "a juca", "a sări"], a: 0, e: "*Fail* = a eșua.", g: {1: "A reuși e *succeed*. *Fail* e opusul."}}

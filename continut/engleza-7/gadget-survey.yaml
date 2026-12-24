@@ -87,16 +87,16 @@ linkuri_subsol:
 - [housework-paragraph.html, "Lecția anterioară: Writing: A paragraph about housework"]
 - [the-easy-life.html, "Lecția următoare: Recapitulare: The easy life"]
 intrebari:
-- {id: "e1o-m1", at: intrebari, sec: intrebari, t: mcq, q: "„Survey” înseamnă…", o: ["sondaj", "test", "cadou", "joc"], a: 0, e: "Survey."}
-- {id: "e1o-m2", at: intrebari, sec: intrebari, t: mcq, q: "„Gadget” înseamnă…", o: ["aparat", "joc", "oraș", "nume"], a: 0, e: "Gadget."}
-- {id: "e1o-m3", at: grafic, sec: grafic, t: mcq, q: "10 colegi, 5 aleg smartphone. Procent:", o: ["50%", "5%", "500%", "15%"], a: 0, e: "50%."}
-- {id: "e1o-m4", at: grafic, sec: grafic, t: mcq, q: "20 colegi, 5 aleg tabletă. Procent:", o: ["25%", "5%", "50%", "10%"], a: 0, e: "25%."}
-- {id: "e1o-m5", at: scriere, sec: scriere, t: mcq, q: "„Most students chose…” înseamnă…", o: ["cei mai mulți au ales", "nimeni nu a ales", "toți au ales", "doi au ales"], a: 0, e: "Most."}
-- {id: "e1o-m6", at: scriere, sec: scriere, t: mcq, q: "„Nobody chose” înseamnă…", o: ["nimeni nu a ales", "toți au ales", "unii", "mulți"], a: 0, e: "Nobody."}
+- {id: "e1o-m1", at: intrebari, sec: intrebari, t: mcq, q: "„Survey” înseamnă…", o: ["sondaj", "test", "cadou", "joc"], a: 0, e: "*Survey* = sondaj."}
+- {id: "e1o-m2", at: intrebari, sec: intrebari, t: mcq, q: "„Gadget” înseamnă…", o: ["aparat", "joc", "oraș", "nume"], a: 0, e: "*Gadget* = aparat."}
+- {id: "e1o-m3", at: grafic, sec: grafic, t: mcq, q: "10 colegi, 5 aleg smartphone. Procent:", o: ["50%", "5%", "500%", "15%"], a: 0, e: "5 din 10: 5 : 10 · 100 = 50%.", g: {1: "5 e numărul de colegi. Procentul arată câți ar fi din 100."}}
+- {id: "e1o-m4", at: grafic, sec: grafic, t: mcq, q: "20 colegi, 5 aleg tabletă. Procent:", o: ["25%", "5%", "50%", "10%"], a: 0, e: "5 din 20: 5 : 20 · 100 = 25%.", g: {1: "5 e numărul de colegi. Împarte la 20, apoi înmulțește cu 100.", 2: "50% ar fi jumătate, adică 10 colegi. Aici sunt 5 din 20."}}
+- {id: "e1o-m5", at: scriere, sec: scriere, t: mcq, q: "„Most students chose…” înseamnă…", o: ["cei mai mulți au ales", "nimeni nu a ales", "toți au ales", "doi au ales"], a: 0, e: "*Most students chose…* = cei mai mulți au ales.", g: {2: "Toți ar fi *all*. *Most* înseamnă mai mult de jumătate."}}
+- {id: "e1o-m6", at: scriere, sec: scriere, t: mcq, q: "„Nobody chose” înseamnă…", o: ["nimeni nu a ales", "toți au ales", "unii", "mulți"], a: 0, e: "*Nobody chose* = nimeni nu a ales."}
 - {id: "e1o-1", at: final, sec: intrebari, t: match, q: "Potrivește.", pairs: [["survey", "sondaj"], ["pie chart", "diagramă circulară"], ["favourite", "preferat"], ["useful", "util"]], e: "Cuvinte."}
-- {id: "e1o-2", at: final, sec: scriere, t: tf, q: "Un sondaj într-o clasă reprezintă toată țara.", a: false, e: "Doar clasa."}
+- {id: "e1o-2", at: final, sec: scriere, t: tf, q: "Un sondaj într-o clasă reprezintă toată țara.", a: false, e: "Arată doar ce cred cei întrebați, adică elevii din clasa ta.", g: "Clasa ta nu seamănă cu toată țara: aveți aceeași vârstă și același oraș."}
 - {id: "e1o-3", at: final, sec: intrebari, t: mcq, q: "Care e o întrebare de sondaj?", o: ["How often do you use it?", "What blue?", "Who rain?", "Be you?"], a: 0, e: "Întrebare."}
-- {id: "e1o-4", at: final, sec: grafic, t: mcq, q: "10 colegi, 3 aleg laptop. Procent:", o: ["30%", "3%", "13%", "7%"], a: 0, e: "30%."}
-- {id: "e1o-5", at: final, sec: grafic, t: tf, q: "Procentul = parte / total × 100.", a: true, e: "Da."}
+- {id: "e1o-4", at: final, sec: grafic, t: mcq, q: "10 colegi, 3 aleg laptop. Procent:", o: ["30%", "3%", "13%", "7%"], a: 0, e: "3 din 10: 3 : 10 · 100 = 30%.", g: {1: "3 e numărul de colegi. Procentul arată câți ar fi din 100."}}
+- {id: "e1o-5", at: final, sec: grafic, t: tf, q: "Procentul = parte / total × 100.", a: true, e: "De exemplu, 3 din 12: 3 : 12 · 100 = 25%."}
 - {id: "e1o-6", at: final, sec: scriere, t: mcq, q: "Ce nu pui în tabel?", o: ["numele colegilor", "răspunsurile", "datele", "categoriile"], a: 0, e: "Fără nume."}
-- {id: "e1o-7", at: final, sec: scriere, t: mcq, q: "„Fewer” înseamnă…", o: ["mai puțini", "mai mulți", "toți", "niciunul"], a: 0, e: "Fewer."}
+- {id: "e1o-7", at: final, sec: scriere, t: mcq, q: "„Fewer” înseamnă…", o: ["mai puțini", "mai mulți", "toți", "niciunul"], a: 0, e: "*Fewer* = mai puțini.", g: {1: "„Mai mulți” e *more*. *Few* înseamnă puțini."}}

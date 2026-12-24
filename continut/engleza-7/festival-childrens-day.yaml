@@ -122,6 +122,7 @@ intrebari:
   at: lume
   sec: lume
   t: mcq
+  g: {1: "1 iunie e ziua din România. ONU a ales o zi de toamnă."}
   q: Ziua Internațională a Copilului (ONU) se sărbătorește pe…
   o:
   - 20 noiembrie
@@ -134,6 +135,7 @@ intrebari:
   at: lume
   sec: lume
   t: mcq
+  g: {1: "20 noiembrie e ziua ONU. În România, ziua cade la început de vară."}
   q: În România, Ziua Copilului este…
   o:
   - 1 iunie
@@ -158,6 +160,7 @@ intrebari:
   at: tari
   sec: tari
   t: mcq
+  g: {1: "Gandhi e mai cunoscut, dar ziua e a primului prim-ministru al Indiei."}
   q: În India, Ziua Copilului este în ziua de naștere a lui…
   o:
   - Jawaharlal Nehru
@@ -264,7 +267,7 @@ intrebari:
   - o petrecere
   - un joc
   a: 0
-  e: UNICEF este o organizație.
+  e: "*An organisation* este un grup de oameni cu un scop. UNICEF este o organizație."
 - id: ef5-7
   at: final
   sec: azi

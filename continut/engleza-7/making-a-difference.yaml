@@ -88,17 +88,17 @@ linkuri_subsol:
 - [get-it-right-u8.html, "Lecția anterioară: Get it right"]
 - [teste-u8.html, "Teste recapitulative cu notă, unitatea 8"]
 intrebari:
-- {id: "e8z-m1", at: tabel, sec: tabel, t: mcq, q: "Pentru ceva posibil folosim…", o: ["might", "will", "don't", "did"], a: 0, e: "Might."}
-- {id: "e8z-m2", at: tabel, sec: tabel, t: mcq, q: "„Unless” înseamnă…", o: ["if … not", "if", "when", "and"], a: 0, e: "Unless."}
+- {id: "e8z-m1", at: tabel, sec: tabel, t: mcq, q: "Pentru ceva posibil folosim…", o: ["might", "will", "don't", "did"], a: 0, e: "*Might* înseamnă „s-ar putea”: *It might rain.*", g: {1: "*Will* e pentru ceva sigur. Aici lucrul doar se poate întâmpla."}}
+- {id: "e8z-m2", at: tabel, sec: tabel, t: mcq, q: "„Unless” înseamnă…", o: ["if … not", "if", "when", "and"], a: 0, e: "*Unless* = if … not.", g: {1: "*If* e doar jumătate. *Unless* are și o negație în el."}}
 - {id: "e8z-m3", at: tabel, sec: tabel, t: mcq, q: "Cuvântul pentru „dispărut”:", o: ["extinct", "melt", "flood", "waste"], a: 0, e: "Extinct."}
 - {id: "e8z-m4", at: tabel, sec: tabel, t: tf, q: "„Recycle” înseamnă a prelucra deșeuri pentru materiale noi.", a: true, e: "Da."}
-- {id: "e8z-m5", at: test, sec: test, t: mcq, q: "„___ you switch off the TV, it will use electricity.”", o: ["Unless", "If not", "When", "Because"], a: 0, e: "Unless."}
+- {id: "e8z-m5", at: test, sec: test, t: mcq, q: "„___ you switch off the TV, it will use electricity.”", o: ["Unless", "If not", "When", "Because"], a: 0, e: "*Unless you switch off the TV, it will use electricity.*", g: {1: "*If not* nu stă la început înaintea lui *you*. Există un singur cuvânt pentru „dacă nu”."}}
 - {id: "e8z-m6", at: test, sec: test, t: mcq, q: "Definiția: „to fill up an empty battery again”", o: ["charge", "waste", "save", "melt"], a: 0, e: "Charge."}
 - {id: "e8z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["flood", "inundație"], ["melt", "a se topi"], ["pollution", "poluare"], ["waste", "deșeuri"]], e: "Mediu."}
 - {id: "e8z-2", at: final, sec: tabel, t: mcq, q: "Care arată entuziasm?", o: ["How exciting!", "Whatever.", "No.", "I don't know."], a: 0, e: "Excitement."}
-- {id: "e8z-3", at: final, sec: test, t: mcq, q: "„I'm not sure. I ___ not go to school tomorrow.”", o: ["might", "will", "won't", "don't"], a: 0, e: "Might."}
-- {id: "e8z-4", at: final, sec: test, t: mcq, q: "Găsește greșeala: „She will help him unless he asks nicely.”", o: ["will → won't", "unless → if", "he → she", "help → helps"], a: 0, e: "Won't."}
+- {id: "e8z-3", at: final, sec: test, t: mcq, q: "„I'm not sure. I ___ not go to school tomorrow.”", o: ["might", "will", "won't", "don't"], a: 0, e: "*I'm not sure. I might not go to school tomorrow.*", g: {1: "*Will not* e sigur. *I'm not sure* cere ceva mai nesigur.", 2: "*Won't* conține deja *not* și e sigur."}}
+- {id: "e8z-4", at: final, sec: test, t: mcq, q: "Găsește greșeala: „She will help him unless he asks nicely.”", o: ["will → won't", "unless → if", "he → she", "help → helps"], a: 0, e: "*Unless he asks nicely* = dacă nu cere frumos. Atunci nu îl va ajuta: *She won't help him.*", g: {1: "Cu *if* s-ar schimba sensul întregii propoziții. Greșeala e în prima parte."}}
 - {id: "e8z-5", at: final, sec: tabel, t: mcq, q: "Care e cel mai mare pericol pentru Amazon?", o: ["deforestarea", "cutremurele", "vulcanii", "gheața"], a: 0, e: "Deforestation."}
 - {id: "e8z-6", at: final, sec: tabel, t: tf, q: "Incredible Edible înseamnă legume pe teren public, pentru oricine.", a: true, e: "Da."}
-- {id: "e8z-7", at: final, sec: test, t: mcq, q: "„Standby” înseamnă…", o: ["în așteptare", "oprit complet", "stricat", "nou"], a: 0, e: "Standby."}
-- {id: "e8z-8", at: final, sec: test, t: mcq, q: "Care e sugestie?", o: ["We should recycle.", "We recycled.", "It was big.", "He is here."], a: 0, e: "Should."}
+- {id: "e8z-7", at: final, sec: test, t: mcq, q: "„Standby” înseamnă…", o: ["în așteptare", "oprit complet", "stricat", "nou"], a: 0, e: "*Standby* = în așteptare.", g: {1: "Oprit complet e *switched off*. *Standby* consumă încă puțin curent."}}
+- {id: "e8z-8", at: final, sec: test, t: mcq, q: "Care e sugestie?", o: ["We should recycle.", "We recycled.", "It was big.", "He is here."], a: 0, e: "*Should* spune ce ar fi bine să faci: *You should sleep more.*"}

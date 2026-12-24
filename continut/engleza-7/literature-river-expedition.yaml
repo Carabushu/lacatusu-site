@@ -126,13 +126,14 @@ intrebari:
   - ghida Rosa
   - profesorul
   - fotograful
-  - cuiva de pe mal
+  - cineva de pe mal
   a: 0
   e: Rosa.
 - id: el5-m3
   at: poveste
   sec: poveste
   t: mcq
+  g: {1: "Așa cred călătorii la început. Rosa le explică ce se aude de fapt."}
   q: Sunetul vine, de fapt, de la…
   o:
   - maimuțe urlătoare
@@ -145,6 +146,7 @@ intrebari:
   at: cuvinte
   sec: cuvinte
   t: mcq
+  g: {1: "Seara e *dusk* sau *evening*. *Dawn* e începutul zilei."}
   q: „Dawn” înseamnă…
   o:
   - zori
@@ -164,7 +166,7 @@ intrebari:
   - vesel
   - zgomotos
   a: 0
-  e: Motionless.
+  e: "*Motionless* = nemișcat."
 - id: el5-m6
   at: cuvinte
   sec: cuvinte
@@ -176,7 +178,7 @@ intrebari:
   - un lac
   - un pește
   a: 0
-  e: Anchor.
+  e: "*An anchor* este o ancoră."
 - id: el5-1
   at: final
   sec: cuvinte
@@ -220,6 +222,7 @@ intrebari:
   at: final
   sec: poveste
   t: mcq
+  g: {1: "Rosa spune că strigă în zori. Se aud și spre seară, nu la mijlocul zilei."}
   q: Sunetul se aude cel mai tare…
   o:
   - dimineața devreme și seara
@@ -239,6 +242,7 @@ intrebari:
   at: final
   sec: poveste
   t: tf
+  g: "Teama a venit din necunoscut. Rosa arată că nu era niciun pericol."
   q: În povestea noastră, localnicii sunt periculoși.
   a: false
   e: Povestea se termină cu o explicație naturală.

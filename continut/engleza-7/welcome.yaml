@@ -82,6 +82,7 @@ intrebari:
   at: recap
   sec: recap
   t: mcq
+  g: {1: "*Do* apare la present simple. *-ing* cere *be*."}
   q: Present continuous se formează cu…
   o:
   - be + verb-ing
@@ -94,6 +95,7 @@ intrebari:
   at: recap
   sec: recap
   t: mcq
+  g: {1: "Verbul e neregulat, deci nu primește *-ed*."}
   q: Trecutul lui „run” este…
   o:
   - ran
@@ -106,6 +108,7 @@ intrebari:
   at: recap
   sec: recap
   t: mcq
+  g: {1: "*Did* arată deja trecutul. Verbul nu-l mai repetă."}
   q: După „did” verbul este la…
   o:
   - forma de bază
@@ -113,7 +116,7 @@ intrebari:
   - -ing
   - persoana a III-a
   a: 0
-  e: Did you go? (nu went).
+  e: "*Did you go?* Trecutul e deja în *did*."
 - id: ewz-m4
   at: recap
   sec: recap
@@ -130,6 +133,7 @@ intrebari:
   at: recap
   sec: recap
   t: mcq
+  g: {1: "*Some* e pentru propoziții afirmative. Aici e o negație."}
   q: „There aren’t ___ olives.”
   o:
   - any
@@ -137,11 +141,12 @@ intrebari:
   - a
   - an
   a: 0
-  e: 'Negativ: any.'
+  e: "*There aren’t any olives.* Negativ: any."
 - id: ewz-m6
   at: recap
   sec: recap
   t: mcq
+  g: {1: "*At* merge cu ora. Luni e o zi.", 2: "*In* merge cu luni și ani. *Monday* e o zi."}
   q: „My birthday is ___ Monday.”
   o:
   - 'on'
@@ -149,7 +154,7 @@ intrebari:
   - in
   - by
   a: 0
-  e: On + zi.
+  e: "*My birthday is on Monday.*"
 - id: ewz-1
   at: final
   sec: recap
@@ -169,6 +174,7 @@ intrebari:
   at: final
   sec: recap
   t: mcq
+  g: {1: "*Seen* e a treia formă și stă după *have*. Trecutul e a doua.", 3: "Trecutul apare de două ori. După *did* sau *didn't*, verbul rămâne simplu."}
   q: Care propoziție e corectă?
   o:
   - I saw her last week.
@@ -181,6 +187,7 @@ intrebari:
   at: final
   sec: recap
   t: mcq
+  g: {1: "*Did* arată deja trecutul. Verbul rămâne la forma de bază."}
   q: „Did you ___ him yesterday?”
   o:
   - meet
@@ -188,7 +195,7 @@ intrebari:
   - meeting
   - meets
   a: 0
-  e: Did + forma de bază.
+  e: "*Did you meet him yesterday?* Did + forma de bază."
 - id: ewz-4
   at: final
   sec: recap
@@ -205,6 +212,7 @@ intrebari:
   at: final
   sec: recap
   t: mcq
+  g: {1: "*Any* merge în întrebări și negații. La cereri politicoase e alt cuvânt."}
   q: „I’d like ___ cheese, please.”
   o:
   - some
@@ -212,11 +220,12 @@ intrebari:
   - an
   - many
   a: 0
-  e: 'Cerere: some.'
+  e: "*I’d like some cheese, please.* Cerere: some."
 - id: ewz-6
   at: final
   sec: recap
   t: mcq
+  g: {1: "*At* merge cu ora sau locul. „Pe jos” are altă prepoziție."}
   q: „We go home ___ foot.”
   o:
   - 'on'
@@ -224,7 +233,7 @@ intrebari:
   - in
   - to
   a: 0
-  e: On foot.
+  e: "*We go home on foot.*"
 - id: ewz-7
   at: final
   sec: recap
@@ -236,6 +245,7 @@ intrebari:
   at: final
   sec: recap
   t: tf
+  g: "Unchiul e *uncle*. *Cousin* e copilul lui."
   q: „Cousin” înseamnă „unchi”.
   a: false
   e: Cousin = văr, verișoară.

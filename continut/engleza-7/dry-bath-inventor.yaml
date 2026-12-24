@@ -86,15 +86,15 @@ surse:
 linkuri_subsol:
 - [caring-for-people.html, "Lecția următoare: Values: Caring for people and the environment"]
 intrebari:
-- {id: "e1a-m1", at: text, sec: text, t: mcq, q: "„Invent” înseamnă…", o: ["a inventa", "a vinde", "a spăla", "a bea"], a: 0, e: "Invent."}
+- {id: "e1a-m1", at: text, sec: text, t: mcq, q: "„Invent” înseamnă…", o: ["a inventa", "a vinde", "a spăla", "a bea"], a: 0, e: "*Invent* = a inventa."}
 - {id: "e1a-m2", at: text, sec: text, t: mcq, q: "DryBath este…", o: ["un gel pentru piele", "un săpun lichid", "o mașină", "un robinet"], a: 0, e: "Gel."}
-- {id: "e1a-m3", at: adevarat, sec: adevarat, t: mcq, q: "Ludwick Marishane e din…", o: ["Africa de Sud", "Anglia", "Brazilia", "Japonia"], a: 0, e: "South Africa."}
-- {id: "e1a-m4", at: adevarat, sec: adevarat, t: mcq, q: "„Shocking” înseamnă…", o: ["șocant", "plăcut", "scurt", "vechi"], a: 0, e: "Shocking."}
+- {id: "e1a-m3", at: adevarat, sec: adevarat, t: mcq, q: "Ludwick Marishane e din…", o: ["Africa de Sud", "Anglia", "Brazilia", "Japonia"], a: 0, e: "South Africa.", g: {1: "Povestea e în engleză, dar Ludwick a crescut în Africa de Sud."}}
+- {id: "e1a-m4", at: adevarat, sec: adevarat, t: mcq, q: "„Shocking” înseamnă…", o: ["șocant", "plăcut", "scurt", "vechi"], a: 0, e: "*Shocking* = șocant."}
 - {id: "e1a-m5", at: azi, sec: azi, t: mcq, q: "Trachomul este…", o: ["o infecție a ochilor", "o boală de dinți", "o răceală", "o alergie"], a: 0, e: "Eye infection."}
 - {id: "e1a-m6", at: azi, sec: azi, t: mcq, q: "Ce ajută la prevenirea trachomului?", o: ["spălatul feței cu apă curată", "mai multă ciocolată", "somn mai puțin", "jocuri"], a: 0, e: "Face washing."}
 - {id: "e1a-1", at: final, sec: text, t: match, q: "Potrivește.", pairs: [["research", "a cerceta"], ["blind", "orb"], ["infection", "infecție"], ["inventor", "inventator"]], e: "Cuvinte."}
 - {id: "e1a-2", at: final, sec: adevarat, t: tf, q: "DryBath economisește apă.", a: true, e: "Da."}
-- {id: "e1a-3", at: final, sec: azi, t: mcq, q: "Câte persoane au vedere slabă sau sunt orbi din cauza trachomului (OMS)?", o: ["circa 1,9 milioane", "8 milioane pe an", "1 miliard", "100"], a: 0, e: "1,9 milioane."}
+- {id: "e1a-3", at: final, sec: azi, t: mcq, q: "Câte persoane au vedere slabă sau sunt orbi din cauza trachomului (OMS)?", o: ["circa 1,9 milioane", "8 milioane pe an", "1 miliard", "100"], a: 0, e: "1,9 milioane.", g: {1: "8 milioane e cifra din manual și arată altceva: cazuri noi pe an. Întrebarea cere datele OMS."}}
 - {id: "e1a-4", at: final, sec: azi, t: tf, q: "Manualul spune 8 milioane de cazuri noi pe an; OMS dă alte cifre.", a: true, e: "Verifică sursa."}
 - {id: "e1a-5", at: final, sec: text, t: mcq, q: "„Research” se face…", o: ["pe internet sau în cărți", "doar pe stradă", "în somn", "în mașină"], a: 0, e: "Research."}
 - {id: "e1a-6", at: final, sec: adevarat, t: mcq, q: "Ludwick a vrut să facă un produs…", o: ["pentru piele", "pentru mâncare", "pentru mașini", "pentru haine"], a: 0, e: "Skin."}

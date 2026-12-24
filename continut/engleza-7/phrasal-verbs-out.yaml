@@ -105,17 +105,17 @@ linkuri_subsol:
 - [perfect-simple-vs-continuous.html, "Lecția anterioară: Grammar, simple vs. continuous"]
 - [music-of-ireland.html, "Lecția următoare: Culture, The music of Ireland"]
 intrebari:
-- {id: "e6h-m1", at: sensuri, sec: sensuri, t: mcq, q: "„Run out of milk” înseamnă…", o: ["a rămâne fără lapte", "a fugi cu laptele", "a cumpăra lapte", "a vărsa laptele"], a: 0, e: "Run out of = a rămâne fără."}
-- {id: "e6h-m2", at: sensuri, sec: sensuri, t: mcq, q: "„A new single comes out” înseamnă că…", o: ["apare în magazine", "iese pe ușă", "se termină", "e foarte slab"], a: 0, e: "Come out = lansat."}
-- {id: "e6h-m3", at: sensuri, sec: sensuri, t: mcq, q: "„Find out” înseamnă…", o: ["a afla", "a pierde", "a ieși", "a lansa"], a: 0, e: "Find out."}
-- {id: "e6h-m4", at: reguli, sec: reguli, t: mcq, q: "Care e corect?", o: ["Sort it out.", "Sort out it.", "Out sort it.", "Sort it of."], a: 0, e: "Pronume între părți."}
-- {id: "e6h-m5", at: reguli, sec: reguli, t: tf, q: "După „run out” vine „of”: „run out of time”.", a: true, e: "Run out of."}
-- {id: "e6h-m6", at: exercitii, sec: exercitii, t: mcq, q: "Verbul lipsă: „We've ___ out of milk.”", o: ["run", "sorted", "started", "found"], a: 0, e: "Run out of."}
+- {id: "e6h-m1", at: sensuri, sec: sensuri, t: mcq, q: "„Run out of milk” înseamnă…", o: ["a rămâne fără lapte", "a fugi cu laptele", "a cumpăra lapte", "a vărsa laptele"], a: 0, e: "Run out of = a rămâne fără.", g: {1: "*Run* singur înseamnă a fugi. *Run out of* e altceva."}}
+- {id: "e6h-m2", at: sensuri, sec: sensuri, t: mcq, q: "„A new single comes out” înseamnă că…", o: ["apare în magazine", "iese pe ușă", "se termină", "e foarte slab"], a: 0, e: "Come out = lansat.", g: {1: "O persoană iese pe ușă. Un cântec „iese” altfel."}}
+- {id: "e6h-m3", at: sensuri, sec: sensuri, t: mcq, q: "„Find out” înseamnă…", o: ["a afla", "a pierde", "a ieși", "a lansa"], a: 0, e: "*Find out* = a afla."}
+- {id: "e6h-m4", at: reguli, sec: reguli, t: mcq, q: "Care e corect?", o: ["Sort it out.", "Sort out it.", "Out sort it.", "Sort it of."], a: 0, e: "Pronumele stă între verb și particulă: *turn it off*, *sort it out*, *throw it away*.", g: {1: "Pronumele (*it*, *them*) nu poate sta după particulă. Locul lui e între verb și particulă."}}
+- {id: "e6h-m5", at: reguli, sec: reguli, t: tf, q: "După „run out” vine „of”: „run out of time”.", a: true, e: "*Run out of* + ce s-a terminat: *We've run out of milk.*"}
+- {id: "e6h-m6", at: exercitii, sec: exercitii, t: mcq, q: "Verbul lipsă: „We've ___ out of milk.”", o: ["run", "sorted", "started", "found"], a: 0, e: "*We've run out of milk.*", g: {3: "*Find out* înseamnă a afla. Laptele sau banii se termină."}}
 - {id: "e6h-1", at: final, sec: sensuri, t: match, q: "Potrivește verbul cu sensul.", pairs: [["start out", "a începe o carieră"], ["find out", "a afla"], ["come out", "a apărea în magazine"], ["sort out", "a rezolva"]], e: "Verbe cu out."}
-- {id: "e6h-2", at: final, sec: sensuri, t: mcq, q: "„Lots of famous musicians ___ out playing on the streets of London.”", o: ["started", "came", "ran", "found"], a: 0, e: "Started out."}
-- {id: "e6h-3", at: final, sec: sensuri, t: mcq, q: "„His fans ___ out and bought all the copies.”", o: ["went", "found", "ran", "sorted"], a: 0, e: "Went out."}
-- {id: "e6h-4", at: final, sec: reguli, t: mcq, q: "„Come on, Luke. I'm sure we'll ___ something out.”", o: ["find", "go", "start", "come"], a: 0, e: "Find something out."}
-- {id: "e6h-5", at: final, sec: reguli, t: mcq, q: "„I've ___ out of money.”", o: ["run", "sort", "come", "find"], a: 0, e: "Run out of."}
-- {id: "e6h-6", at: final, sec: reguli, t: tf, q: "„Run out money” (fără of) este corect.", a: false, e: "Run out of money."}
-- {id: "e6h-7", at: final, sec: exercitii, t: mcq, q: "„We had some problems with the computer, but we ___ them out yesterday.”", o: ["sorted", "found", "ran", "started"], a: 0, e: "Sorted … out."}
-- {id: "e6h-8", at: final, sec: exercitii, t: mcq, q: "„She's a famous singer now, but she ___ out as a dancer.”", o: ["started", "sorted", "ran", "found"], a: 0, e: "Started out as."}
+- {id: "e6h-2", at: final, sec: sensuri, t: mcq, q: "„Lots of famous musicians ___ out playing on the streets of London.”", o: ["started", "came", "ran", "found"], a: 0, e: "*Lots of famous musicians started out playing on the streets of London.*", g: {1: "*Come out* e pentru discuri sau cărți. Muzicienii „încep” o carieră."}}
+- {id: "e6h-3", at: final, sec: sensuri, t: mcq, q: "„His fans ___ out and bought all the copies.”", o: ["went", "found", "ran", "sorted"], a: 0, e: "*His fans went out and bought all the copies.*", g: {1: "*Find out* înseamnă a afla. Fanii au ieșit din casă și au cumpărat."}}
+- {id: "e6h-4", at: final, sec: reguli, t: mcq, q: "„Come on, Luke. I'm sure we'll ___ something out.”", o: ["find", "go", "start", "come"], a: 0, e: "*Come on, Luke. I'm sure we'll find something out.*", g: {1: "*Go out* înseamnă a ieși. Luke caută un răspuns."}}
+- {id: "e6h-5", at: final, sec: reguli, t: mcq, q: "„I've ___ out of money.”", o: ["run", "sort", "come", "find"], a: 0, e: "*I've run out of money.*", g: {3: "*Find out* înseamnă a afla. Laptele sau banii se termină."}}
+- {id: "e6h-6", at: final, sec: reguli, t: tf, q: "„Run out money” (fără of) este corect.", a: false, e: "*Run out of* + ce s-a terminat: *We've run out of milk.*", g: "*Run out* singur înseamnă „s-a terminat”. Ce s-a terminat vine după *of*."}
+- {id: "e6h-7", at: final, sec: exercitii, t: mcq, q: "„We had some problems with the computer, but we ___ them out yesterday.”", o: ["sorted", "found", "ran", "started"], a: 0, e: "*We had some problems with the computer, but we sorted them out yesterday.* Sorted … out.", g: {1: "*Found out* înseamnă a afla. Problemele au fost rezolvate."}}
+- {id: "e6h-8", at: final, sec: exercitii, t: mcq, q: "„She's a famous singer now, but she ___ out as a dancer.”", o: ["started", "sorted", "ran", "found"], a: 0, e: "*She's a famous singer now, but she started out as a dancer.*", g: {1: "*Sort out* înseamnă a rezolva. Aici e începutul carierei."}}

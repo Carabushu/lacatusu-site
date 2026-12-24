@@ -82,16 +82,16 @@ linkuri_subsol:
 - [gadget-survey.html, "Lecția anterioară: Writing: A gadget investigation"]
 - [teste-u1.html, "Teste recapitulative cu notă, unitatea 1"]
 intrebari:
-- {id: "e1z-m1", at: tabel, sec: tabel, t: mcq, q: "„She ___ hurry.” (nu e necesar)", o: ["doesn't have to", "mustn't", "must", "has to not"], a: 0, e: "Doesn't."}
-- {id: "e1z-m2", at: tabel, sec: tabel, t: mcq, q: "„You ___ swim here: sharks!”", o: ["mustn't", "don't have to", "should", "have to"], a: 0, e: "Mustn't."}
-- {id: "e1z-m3", at: tabel, sec: tabel, t: mcq, q: "„You ___ go to bed.” (sfat)", o: ["should", "must not", "have", "are"], a: 0, e: "Should."}
-- {id: "e1z-m4", at: tabel, sec: tabel, t: mcq, q: "„It's very dark.” — „___”", o: ["Here's a torch for you.", "You need headphones.", "Use a calculator.", "Use a docking station."], a: 0, e: "Torch."}
+- {id: "e1z-m1", at: tabel, sec: tabel, t: mcq, q: "„She ___ hurry.” (nu e necesar)", o: ["doesn't have to", "mustn't", "must", "has to not"], a: 0, e: "*She doesn't have to hurry.*", g: {1: "*Mustn't* înseamnă interzis. Aici doar nu e nevoie."}}
+- {id: "e1z-m2", at: tabel, sec: tabel, t: mcq, q: "„You ___ swim here: sharks!”", o: ["mustn't", "don't have to", "should", "have to"], a: 0, e: "*You mustn't swim here: sharks!*", g: {1: "*Don't have to* înseamnă că nu e nevoie. Cu rechini, e interzis."}}
+- {id: "e1z-m3", at: tabel, sec: tabel, t: mcq, q: "„You ___ go to bed.” (sfat)", o: ["should", "must not", "have", "are"], a: 0, e: "*You should go to bed.*", g: {1: "*Must not* interzice. Aici e un sfat."}}
+- {id: "e1z-m4", at: tabel, sec: tabel, t: mcq, q: "„It's very dark.” — „___”", o: ["Here's a torch for you.", "You need headphones.", "Use a calculator.", "Use a docking station."], a: 0, e: "*Here's a torch for you.*"}
 - {id: "e1z-m5", at: test, sec: test, t: mcq, q: "„Opening hours 9–11.30” spune…", o: ["magazinul e deschis dimineața", "magazinul e închis", "e gratuit", "e interzis"], a: 0, e: "Hours."}
-- {id: "e1z-m6", at: test, sec: test, t: mcq, q: "„Free to children under nine” înseamnă…", o: ["copiii sub nouă ani nu plătesc", "toți plătesc", "copiii plătesc mai mult", "adulții intră gratis"], a: 0, e: "Free."}
+- {id: "e1z-m6", at: test, sec: test, t: mcq, q: "„Free to children under nine” înseamnă…", o: ["copiii sub nouă ani nu plătesc", "toți plătesc", "copiii plătesc mai mult", "adulții intră gratis"], a: 0, e: "*Free to children under nine* = copiii sub nouă ani nu plătesc."}
 - {id: "e1z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["torch", "lanternă"], ["vacuum the floor", "a da cu aspiratorul"], ["looks like", "arată ca"], ["must", "obligatoriu"]], e: "Cuvinte."}
-- {id: "e1z-2", at: final, sec: tabel, t: tf, q: "„Don't have to” înseamnă „interzis”.", a: false, e: "Nu e necesar."}
-- {id: "e1z-3", at: final, sec: test, t: mcq, q: "„Like what?” înseamnă…", o: ["de exemplu?", "ce e asta?", "cine ești?", "unde?"], a: 0, e: "Exemplu."}
-- {id: "e1z-4", at: final, sec: test, t: mcq, q: "„You should call for more information” înseamnă…", o: ["ar trebui să suni", "trebuie să suni", "nu suna", "e interzis să suni"], a: 0, e: "Should."}
-- {id: "e1z-5", at: final, sec: tabel, t: mcq, q: "„Do the washing-up” înseamnă…", o: ["a spăla vasele", "a călca", "a găti", "a mătura"], a: 0, e: "Washing-up."}
+- {id: "e1z-2", at: final, sec: tabel, t: tf, q: "„Don't have to” înseamnă „interzis”.", a: false, e: "Nu e necesar.", g: "Interzis e *mustn't*. *Don't have to* te lasă să alegi."}
+- {id: "e1z-3", at: final, sec: test, t: mcq, q: "„Like what?” înseamnă…", o: ["de exemplu?", "ce e asta?", "cine ești?", "unde?"], a: 0, e: "*Like what?* = de exemplu?"}
+- {id: "e1z-4", at: final, sec: test, t: mcq, q: "„You should call for more information” înseamnă…", o: ["ar trebui să suni", "trebuie să suni", "nu suna", "e interzis să suni"], a: 0, e: "*You should call for more information* = ar trebui să suni.", g: {1: "„Trebuie” e *must* sau *have to*. *Should* e mai blând."}}
+- {id: "e1z-5", at: final, sec: tabel, t: mcq, q: "„Do the washing-up” înseamnă…", o: ["a spăla vasele", "a călca", "a găti", "a mătura"], a: 0, e: "*Do the washing-up* = a spăla vasele."}
 - {id: "e1z-6", at: final, sec: test, t: tf, q: "„Mustn't” se folosește pentru ceva interzis.", a: true, e: "Da."}
-- {id: "e1z-7", at: final, sec: tabel, t: mcq, q: "Pentru o persoană a III-a: „He ___ study.” (nu e necesar)", o: ["doesn't have to", "don't have to", "not has to", "haven't to"], a: 0, e: "Doesn't."}
+- {id: "e1z-7", at: final, sec: tabel, t: mcq, q: "Pentru o persoană a III-a: „He ___ study.” (nu e necesar)", o: ["doesn't have to", "don't have to", "not has to", "haven't to"], a: 0, e: "*He doesn't have to study.*", g: {1: "*Don't* merge cu *I*, *you*, *we*, *they*. *He* cere altă formă."}}

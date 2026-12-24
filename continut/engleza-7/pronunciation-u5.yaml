@@ -79,17 +79,17 @@ glosar:
 surse:
 - "Manualul de limba engleză pentru clasa a VII-a, Unitatea 5 (rubrica Pronunciation). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
 intrebari:
-- {"id": "ep5-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "„sun” are sunetul…", "o": ["/ʌ/", "/ʊ/", "/uː/", "/ɒ/"], "a": 0, "e": "/sʌn/."}
-- {"id": "ep5-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "Care cuvânt are /ʌ/?", "o": ["money", "move", "hot", "book"], "a": 0, "e": "Money /ˈmʌni/."}
-- {"id": "ep5-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„cousin” se scrie cu ou, dar sună…", "o": ["/ˈkʌzn/", "/ˈkaʊzn/", "/ˈkuːzn/", "/ˈkɒzn/"], "a": 0, "e": "Ou scris, /ʌ/ pronunțat."}
+- {"id": "ep5-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "„sun” are sunetul…", "o": ["/ʌ/", "/ʊ/", "/uː/", "/ɒ/"], "a": 0, "e": "/sʌn/.", "g": {1: "Acesta e din *book*. *Sun* are un sunet apropiat de „a” scurt."}}
+- {"id": "ep5-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "Care cuvânt are /ʌ/?", "o": ["money", "move", "hot", "book"], "a": 0, "e": "Money /ˈmʌni/.", "g": {1: "*Move* e cu „u” lung. Se scrie cu *o*, dar se aude altfel.", 2: "*Hot* are „o” scurt."}}
+- {"id": "ep5-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "„cousin” se scrie cu ou, dar sună…", "o": ["/ˈkʌzn/", "/ˈkaʊzn/", "/ˈkuːzn/", "/ˈkɒzn/"], "a": 0, "e": "Ou scris, /ʌ/ pronunțat.", "g": {1: "Literele *ou* din *house* sună așa. În *cousin* sună altfel."}}
 - {"id": "ep5-m4", "at": "exercitii", "sec": "exercitii", "t": "tf", "q": "„one” are sunetul /ʌ/.", "a": true, "e": "/wʌn/."}
 - {"id": "ep5-m5", "at": "test", "sec": "test", "t": "mcq", "q": "Care cuvânt NU are /ʌ/?", "o": ["hot", "run", "love", "young"], "a": 0, "e": "Hot /hɒt/."}
-- {"id": "ep5-m6", "at": "test", "sec": "test", "t": "tf", "q": "Litera o se pronunță mereu /ɒ/.", "a": false, "e": "Love, money, Monday au /ʌ/."}
+- {"id": "ep5-m6", "at": "test", "sec": "test", "t": "tf", "q": "Litera o se pronunță mereu /ɒ/.", "a": false, "e": "Love, money, Monday au /ʌ/.", "g": "Spune *hot* și apoi *love*: aceeași literă, două sunete."}
 - {"id": "ep5-1", "at": "final", "sec": "regula", "t": "mcq", "q": "Sunetul /ʌ/ este…", "o": ["scurt", "lung", "diftong", "mut"], "a": 0, "e": "Scurt."}
 - {"id": "ep5-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește.", "pairs": [["sun", "scris cu u"], ["love", "scris cu o"], ["young", "scris cu ou"], ["hot", "nu are /ʌ/"]], "e": "Ortografii."}
 - {"id": "ep5-3", "at": "final", "sec": "regula", "t": "tf", "q": "„Monday” are sunetul /ʌ/.", "a": true, "e": "/ˈmʌndeɪ/."}
 - {"id": "ep5-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„My cousin loves the sun.” Câte cuvinte cu /ʌ/?", "o": ["3", "2", "4", "1"], "a": 0, "e": "cousin, loves, sun."}
 - {"id": "ep5-5", "at": "final", "sec": "exercitii", "t": "mcq", "q": "Care cuvânt are /ʌ/?", "o": ["London", "cat", "dog", "bed"], "a": 0, "e": "London /ˈlʌndən/."}
-- {"id": "ep5-6", "at": "final", "sec": "test", "t": "tf", "q": "„move” rimează cu „love”.", "a": false, "e": "Move are /uː/."}
+- {"id": "ep5-6", "at": "final", "sec": "test", "t": "tf", "q": "„move” rimează cu „love”.", "a": false, "e": "Move are /uː/.", "g": "Se scriu la fel la sfârșit, dar *move* are „u” lung."}
 - {"id": "ep5-7", "at": "final", "sec": "test", "t": "mcq", "q": "Cum verifici un cuvânt cu o?", "o": ["cu auzul și dicționarul", "mereu /ɒ/", "mereu /ʌ/", "nu se poate"], "a": 0, "e": "Ortografia nu hotărăște."}
 - {"id": "ep5-8", "at": "final", "sec": "exercitii", "t": "mcq", "q": "Care cuvânt NU are /ʌ/?", "o": ["stop", "money", "come", "lunch"], "a": 0, "e": "Stop /stɒp/."}

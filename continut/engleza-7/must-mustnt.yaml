@@ -92,16 +92,16 @@ linkuri_subsol:
 - [robot-reviews-2066.html, "Lecția anterioară: Reading: Robots in 2066"]
 - [housework.html, "Lecția următoare: Vocabulary: Housework"]
 intrebari:
-- {id: "e1g-m1", at: regula, sec: regula, t: mcq, q: "„You ___ tell your teachers!” (interzis)", o: ["mustn't", "don't have to", "must", "have to"], a: 0, e: "Mustn't."}
-- {id: "e1g-m2", at: regula, sec: regula, t: mcq, q: "„You ___ switch it off at night.” (obligatoriu)", o: ["must", "mustn't", "don't have to", "shouldn't"], a: 0, e: "Must."}
-- {id: "e1g-m3", at: regula, sec: regula, t: mcq, q: "„You ___ come.” (nu e necesar)", o: ["don't have to", "mustn't", "must", "can't"], a: 0, e: "Nu e necesar."}
-- {id: "e1g-m4", at: regula, sec: regula, t: mcq, q: "Care e corectă?", o: ["He must go.", "He musts go.", "He must goes.", "He must to go."], a: 0, e: "Must go."}
-- {id: "e1g-m5", at: sortare, sec: sortare, t: mcq, q: "„Run across the road.” (periculos)", o: ["mustn't", "must", "don't have to", "should"], a: 0, e: "Mustn't."}
-- {id: "e1g-m6", at: sortare, sec: sortare, t: mcq, q: "„Wear a seat belt.” (regulă)", o: ["must", "mustn't", "don't have to", "can't"], a: 0, e: "Must."}
+- {id: "e1g-m1", at: regula, sec: regula, t: mcq, q: "„You ___ tell your teachers!” (interzis)", o: ["mustn't", "don't have to", "must", "have to"], a: 0, e: "*You mustn't tell your teachers!*", g: {1: "*Don't have to* înseamnă că nu e nevoie. Aici e interzis."}}
+- {id: "e1g-m2", at: regula, sec: regula, t: mcq, q: "„You ___ switch it off at night.” (obligatoriu)", o: ["must", "mustn't", "don't have to", "shouldn't"], a: 0, e: "*You must switch it off at night.*", g: {2: "*Don't have to* înseamnă că nu e nevoie. Aici e o regulă."}}
+- {id: "e1g-m3", at: regula, sec: regula, t: mcq, q: "„You ___ come.” (nu e necesar)", o: ["don't have to", "mustn't", "must", "can't"], a: 0, e: "*You don't have to come.* Nu e necesar.", g: {1: "*Mustn't* înseamnă interzis. Aici poți alege."}}
+- {id: "e1g-m4", at: regula, sec: regula, t: mcq, q: "Care e corectă?", o: ["He must go.", "He musts go.", "He must goes.", "He must to go."], a: 0, e: "Must go.", g: {1: "Verbele modale nu primesc *-s*, nici la *he*.", 2: "*-s* dispare după *must*. Verbul rămâne simplu.", 3: "*To* apare la *have to*, nu la *must*."}}
+- {id: "e1g-m5", at: sortare, sec: sortare, t: mcq, q: "„Run across the road.” (periculos)", o: ["mustn't", "must", "don't have to", "should"], a: 0, e: "Mustn't.", g: {2: "*Don't have to* înseamnă că nu e nevoie. Aici e interzis."}}
+- {id: "e1g-m6", at: sortare, sec: sortare, t: mcq, q: "„Wear a seat belt.” (regulă)", o: ["must", "mustn't", "don't have to", "can't"], a: 0, e: "Must.", g: {2: "*Don't have to* înseamnă că nu e nevoie. Aici e o regulă."}}
 - {id: "e1g-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["must", "obligatoriu"], ["mustn't", "interzis"], ["don't have to", "nu e necesar"], ["should", "sfat"]], e: "Sensuri."}
-- {id: "e1g-2", at: final, sec: regula, t: tf, q: "„You mustn't come” = „You don't have to come”.", a: false, e: "Sensuri diferite."}
-- {id: "e1g-3", at: final, sec: test, t: mcq, q: "„A: I don't want to go to the park. B: No problem. You ___ come.”", o: ["don't have to", "mustn't", "must", "can't"], a: 0, e: "Nu e necesar."}
-- {id: "e1g-4", at: final, sec: test, t: mcq, q: "„Stop! You ___ drink that!” (periculos)", o: ["mustn't", "don't have to", "must", "should"], a: 0, e: "Mustn't."}
+- {id: "e1g-2", at: final, sec: regula, t: tf, q: "„You mustn't come” = „You don't have to come”.", a: false, e: "Sensuri diferite.", g: "Prima înseamnă „nu ai voie”, a doua „nu e nevoie”. În română par apropiate."}
+- {id: "e1g-3", at: final, sec: test, t: mcq, q: "„A: I don't want to go to the park. B: No problem. You ___ come.”", o: ["don't have to", "mustn't", "must", "can't"], a: 0, e: "*A: I don't want to go to the park. B: No problem. You don't have to come.* Nu e necesar.", g: {1: "*Mustn't* înseamnă interzis. Aici poți alege."}}
+- {id: "e1g-4", at: final, sec: test, t: mcq, q: "„Stop! You ___ drink that!” (periculos)", o: ["mustn't", "don't have to", "must", "should"], a: 0, e: "*Stop! You mustn't drink that!*", g: {1: "*Don't have to* înseamnă că nu e nevoie. Aici e interzis."}}
 - {id: "e1g-5", at: final, sec: test, t: tf, q: "După mustn't urmează verb fără to.", a: true, e: "Da."}
 - {id: "e1g-6", at: final, sec: sortare, t: mcq, q: "„Switch off your phone in the exam.” (regulă)", o: ["must", "mustn't", "don't have to", "shouldn't"], a: 0, e: "Must."}
-- {id: "e1g-7", at: final, sec: regula, t: mcq, q: "„She ___ go to the dentist.” (e foarte necesar)", o: ["must", "mustn't", "doesn't have", "don't have"], a: 0, e: "Must."}
+- {id: "e1g-7", at: final, sec: regula, t: mcq, q: "„She ___ go to the dentist.” (e foarte necesar)", o: ["must", "mustn't", "doesn't have", "don't have"], a: 0, e: "*She must go to the dentist.*", g: {2: "E foarte necesar, deci propoziția nu e negativă.", 3: "E foarte necesar, deci propoziția nu e negativă."}}

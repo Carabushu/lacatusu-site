@@ -92,17 +92,17 @@ linkuri_subsol:
 - [photostory-phrases.html, "Lecția anterioară: Photostory and Phrases for fluency"]
 - [sympathising.html, "Lecția următoare: Functions: Sympathising"]
 intrebari:
-- {id: "e7l-m1", at: expresii, sec: expresii, t: mcq, q: "Cu „homework” folosim…", o: ["do", "make", "play", "take"], a: 0, e: "Do homework."}
-- {id: "e7l-m2", at: expresii, sec: expresii, t: mcq, q: "„Do well” înseamnă…", o: ["a o scoate bine", "a face rău", "a mânca", "a pleca"], a: 0, e: "Do well."}
-- {id: "e7l-m3", at: intrebari, sec: intrebari, t: mcq, q: "„Who ___ the cleaning?”", o: ["does", "do", "is", "make"], a: 0, e: "Who does."}
-- {id: "e7l-m4", at: intrebari, sec: intrebari, t: mcq, q: "„Mum has a rest on Sundays and we all do the ___.”", o: ["cooking", "noise", "face", "well"], a: 0, e: "Cooking."}
-- {id: "e7l-m5", at: do-make, sec: do-make, t: mcq, q: "„Make a noise” folosește…", o: ["make", "do", "take", "play"], a: 0, e: "Make a noise."}
-- {id: "e7l-m6", at: do-make, sec: do-make, t: mcq, q: "Care e corect?", o: ["do exercise", "make exercise", "play exercise", "take exercise"], a: 0, e: "Do exercise."}
+- {id: "e7l-m1", at: expresii, sec: expresii, t: mcq, q: "Cu „homework” folosim…", o: ["do", "make", "play", "take"], a: 0, e: "Do homework.", g: {1: "În română „faci” teme, dar engleza are două verbe. *Make* e pentru ce creezi: *make a cake*."}}
+- {id: "e7l-m2", at: expresii, sec: expresii, t: mcq, q: "„Do well” înseamnă…", o: ["a o scoate bine", "a face rău", "a mânca", "a pleca"], a: 0, e: "*Do well* = a o scoate bine."}
+- {id: "e7l-m3", at: intrebari, sec: intrebari, t: mcq, q: "„Who ___ the cleaning?”", o: ["does", "do", "is", "make"], a: 0, e: "*Who does the cleaning?*", g: {1: "*Who* se poartă ca *he*: verbul primește terminația de la persoana a III-a."}}
+- {id: "e7l-m4", at: intrebari, sec: intrebari, t: mcq, q: "„Mum has a rest on Sundays and we all do the ___.”", o: ["cooking", "noise", "face", "well"], a: 0, e: "*Mum has a rest on Sundays and we all do the cooking.*"}
+- {id: "e7l-m5", at: do-make, sec: do-make, t: mcq, q: "„Make a noise” folosește…", o: ["make", "do", "take", "play"], a: 0, e: "Make a noise.", g: {1: "*Do* e pentru activități și treburi. Zgomotul „îl creezi”."}}
+- {id: "e7l-m6", at: do-make, sec: do-make, t: mcq, q: "Care e corect?", o: ["do exercise", "make exercise", "play exercise", "take exercise"], a: 0, e: "Do exercise.", g: {1: "În română „faci” sport. Aici engleza folosește verbul pentru activități."}}
 - {id: "e7l-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["do homework", "a-ți face tema"], ["do well", "a o scoate bine"], ["do the cleaning", "a face curat"], ["do the cooking", "a găti"]], e: "Do."}
-- {id: "e7l-2", at: final, sec: do-make, t: tf, q: "„Make homework” este corectă.", a: false, e: "Do homework."}
-- {id: "e7l-3", at: final, sec: intrebari, t: mcq, q: "„___ you doing OK with your schoolwork?”", o: ["Are", "Do", "Does", "Is"], a: 0, e: "Are you doing."}
-- {id: "e7l-4", at: final, sec: intrebari, t: mcq, q: "„Where do you ___ your homework?”", o: ["do", "make", "have", "play"], a: 0, e: "Do your homework."}
-- {id: "e7l-5", at: final, sec: expresii, t: mcq, q: "„She's doing OK” înseamnă…", o: ["o duce bine", "face un prăjitură", "pleacă", "mănâncă"], a: 0, e: "OK."}
-- {id: "e7l-6", at: final, sec: do-make, t: mcq, q: "„Make a face” = …", o: ["a face grimase", "a face curat", "a face mișcare", "a face tema"], a: 0, e: "Face."}
+- {id: "e7l-2", at: final, sec: do-make, t: tf, q: "„Make homework” este corectă.", a: false, e: "Do homework.", g: "În română „faci” teme, dar engleza folosește aici *do*. *Make* e pentru ce creezi."}
+- {id: "e7l-3", at: final, sec: intrebari, t: mcq, q: "„___ you doing OK with your schoolwork?”", o: ["Are", "Do", "Does", "Is"], a: 0, e: "*Are you doing OK with your schoolwork?*", g: {1: "Ai văzut *you* și ai pus *do*. Dar verbul e *doing*, cu *-ing*, deci cere *be*."}}
+- {id: "e7l-4", at: final, sec: intrebari, t: mcq, q: "„Where do you ___ your homework?”", o: ["do", "make", "have", "play"], a: 0, e: "*Where do you do your homework?*", g: {1: "În română „faci” teme, dar engleza are două verbe. *Make* e pentru ce creezi: *make a cake*."}}
+- {id: "e7l-5", at: final, sec: expresii, t: mcq, q: "„She's doing OK” înseamnă…", o: ["o duce bine", "face o prăjitură", "pleacă", "mănâncă"], a: 0, e: "*She's doing OK* = o duce bine."}
+- {id: "e7l-6", at: final, sec: do-make, t: mcq, q: "„Make a face” = …", o: ["a face grimase", "a face curat", "a face mișcare", "a face tema"], a: 0, e: "*Make a face* = a face grimase.", g: {1: "Curat nu apare. *Face* înseamnă față, deci e ceva ce faci cu ea."}}
 - {id: "e7l-7", at: final, sec: expresii, t: tf, q: "„They do great ice cream” poate însemna că o fac (o prepară).", a: true, e: "Do = a face/prepara."}
-- {id: "e7l-8", at: final, sec: do-make, t: mcq, q: "„Do a lot of exercise” = …", o: ["a face mult sport", "a face mult zgomot", "a face mult de mâncare", "a face o grimasă"], a: 0, e: "Exercise."}
+- {id: "e7l-8", at: final, sec: do-make, t: mcq, q: "„Do a lot of exercise” = …", o: ["a face mult sport", "a face mult zgomot", "a face mult de mâncare", "a face o grimasă"], a: 0, e: "*Do a lot of exercise* = a face mult sport."}

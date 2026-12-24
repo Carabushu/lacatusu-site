@@ -125,17 +125,17 @@ linkuri_subsol:
 - [brain-change.html, "Lecția anterioară: Learning is brain change"]
 - [articles.html, "Lecția următoare: a, an, the sau fără articol"]
 intrebari:
-- {id: "e4f-m1", at: verbe, sec: verbe, t: mcq, q: "„To guess” înseamnă…", o: ["a da un răspuns fără toate faptele", "a înțelege brusc", "a se concentra", "a-și aminti"], a: 0, e: "Guess = ghicești."}
-- {id: "e4f-m2", at: verbe, sec: verbe, t: mcq, q: "„To realise” înseamnă…", o: ["a-și da seama", "a ghici", "a-și imagina", "a se întreba"], a: 0, e: "Realise = a-ți da seama."}
-- {id: "e4f-m3", at: constructii, sec: constructii, t: mcq, q: "„I wonder ___ it will rain.”", o: ["if", "to", "for", "at"], a: 0, e: "Wonder if…"}
-- {id: "e4f-m4", at: constructii, sec: constructii, t: mcq, q: "„Do you believe ___ ghosts?”", o: ["on", "in", "at", "of"], a: 1, e: "Believe in."}
-- {id: "e4f-m5", at: capcane, sec: capcane, t: tf, q: "„Realise” are același sens cu „a realiza” din română („a duce la îndeplinire”).", a: false, e: "Realise = a-ți da seama."}
-- {id: "e4f-m6", at: capcane, sec: capcane, t: mcq, q: "Care verb: „Ceri unui prieten să-și amintească numele profesorului”?", o: ["remember", "wonder", "guess", "imagine"], a: 0, e: "Remember = a-ți aminti."}
+- {id: "e4f-m1", at: verbe, sec: verbe, t: mcq, q: "„To guess” înseamnă…", o: ["a da un răspuns fără toate faptele", "a înțelege brusc", "a se concentra", "a-și aminti"], a: 0, e: "Guess = ghicești.", g: {3: "A-și aminti e *remember*. Când ghicești, nu știi sigur."}}
+- {id: "e4f-m2", at: verbe, sec: verbe, t: mcq, q: "„To realise” înseamnă…", o: ["a-și da seama", "a ghici", "a-și imagina", "a se întreba"], a: 0, e: "Realise = a-ți da seama.", g: {1: "A ghici e *guess*. *Realise* e momentul „Aha!”."}}
+- {id: "e4f-m3", at: constructii, sec: constructii, t: mcq, q: "„I wonder ___ it will rain.”", o: ["if", "to", "for", "at"], a: 0, e: "*I wonder if it will rain.*"}
+- {id: "e4f-m4", at: constructii, sec: constructii, t: mcq, q: "„Do you believe ___ ghosts?”", o: ["on", "in", "at", "of"], a: 1, e: "*Do you believe in ghosts?*", g: {0: "În română crezi „în” ceva. Și engleza folosește același cuvânt, nu *on*."}}
+- {id: "e4f-m5", at: capcane, sec: capcane, t: tf, q: "„Realise” are același sens cu „a realiza” din română („a duce la îndeplinire”).", a: false, e: "Realise = a-ți da seama.", g: "E un prieten fals. „A realiza un proiect” e *carry out* sau *achieve*."}
+- {id: "e4f-m6", at: capcane, sec: capcane, t: mcq, q: "Care verb: „Ceri unui prieten să-și amintească numele profesorului”?", o: ["remember", "wonder", "guess", "imagine"], a: 0, e: "Remember = a-ți aminti.", g: {2: "*Guess* înseamnă să ghicească. El trebuie să-și aducă aminte."}}
 - {id: "e4f-1", at: final, sec: verbe, t: match, q: "Potrivește verbul cu traducerea.", pairs: [["wonder", "a se întreba"], ["suppose", "a presupune"], ["imagine", "a-și imagina"], ["concentrate", "a se concentra"]], e: "Verbele din lecție."}
-- {id: "e4f-2", at: final, sec: constructii, t: mcq, q: "„Concentrate ___ your homework.”", o: ["on", "in", "to", "for"], a: 0, e: "Concentrate on."}
+- {id: "e4f-2", at: final, sec: constructii, t: mcq, q: "„Concentrate ___ your homework.”", o: ["on", "in", "to", "for"], a: 0, e: "*Concentrate on your homework.*", g: {1: "În română te concentrezi „la” ceva. *In* nu se potrivește aici."}}
 - {id: "e4f-3", at: final, sec: verbe, t: tf, q: "„Believe in” = „a crede în” (și a crede că există).", a: true, e: "Believe in ghosts."}
-- {id: "e4f-4", at: final, sec: constructii, t: mcq, q: "Care propoziție e corectă?", o: ["I wonder what time it is.", "I wonder what time is it.", "I wonder to the time.", "I wonder when time."], a: 0, e: "Ordine afirmativă după wonder."}
-- {id: "e4f-5", at: final, sec: capcane, t: mcq, q: "„I ___ you are right.” (cred că, probabil)", o: ["suppose", "concentrate", "wonder", "imagine"], a: 0, e: "Suppose = presupun."}
+- {id: "e4f-4", at: final, sec: constructii, t: mcq, q: "Care propoziție e corectă?", o: ["I wonder what time it is.", "I wonder what time is it.", "I wonder to the time.", "I wonder when time."], a: 0, e: "Ordine afirmativă după wonder.", g: {1: "Pare întrebare, dar nu e: după *I wonder* ordinea rămâne ca într-o afirmație."}}
+- {id: "e4f-5", at: final, sec: capcane, t: mcq, q: "„I ___ you are right.” (cred că, probabil)", o: ["suppose", "concentrate", "wonder", "imagine"], a: 0, e: "*I suppose you are right.* Suppose = presupun.", g: {2: "*Wonder* înseamnă că te întrebi. Aici ești destul de sigur."}}
 - {id: "e4f-6", at: final, sec: verbe, t: mcq, q: "Cum se citește „realise”?", o: ["/ˈrɪəlaɪz/", "/rɪˈlɪs/", "/reɪˈlaɪz/", "/ˈrilis/"], a: 0, e: "Accent pe prima silabă."}
-- {id: "e4f-7", at: final, sec: capcane, t: tf, q: "„I believe you” și „I believe in you” înseamnă același lucru.", a: false, e: "Te cred / am încredere în tine."}
+- {id: "e4f-7", at: final, sec: capcane, t: tf, q: "„I believe you” și „I believe in you” înseamnă același lucru.", a: false, e: "Te cred / am încredere în tine.", g: "*In* schimbă sensul: una e despre ce ai spus, cealaltă despre tine ca om."}
 - {id: "e4f-8", at: final, sec: verbe, t: mcq, q: "Cuvântul „imagine” are accent pe…", o: ["a doua silabă", "prima", "a treia", "nu are"], a: 0, e: "/ɪˈmædʒɪn/."}

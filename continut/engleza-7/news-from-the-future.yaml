@@ -81,16 +81,16 @@ linkuri_subsol:
 - [get-it-right-u9.html, "Lecția anterioară: Get it right"]
 - [teste-u9.html, "Teste recapitulative cu notă, unitatea 9"]
 intrebari:
-- {id: "e9z-m1", at: tabel, sec: tabel, t: mcq, q: "Pentru un orar folosim…", o: ["prezent simplu", "will", "prezent continuu", "going to"], a: 0, e: "Orar."}
-- {id: "e9z-m2", at: tabel, sec: tabel, t: mcq, q: "Pentru o predicție folosim…", o: ["will", "prezent simplu", "not going", "tag"], a: 0, e: "Will."}
-- {id: "e9z-m3", at: tabel, sec: tabel, t: mcq, q: "„She sings, ___ she?”", o: ["doesn't", "does", "isn't", "didn't"], a: 0, e: "Tag."}
-- {id: "e9z-m4", at: tabel, sec: tabel, t: mcq, q: "„I can't swim.” — ___", o: ["Nor can I.", "So can I.", "So do I.", "Neither I can."], a: 0, e: "Nor."}
+- {id: "e9z-m1", at: tabel, sec: tabel, t: mcq, q: "Pentru un orar folosim…", o: ["prezent simplu", "will", "prezent continuu", "going to"], a: 0, e: "Orele din program sunt fixe, de aceea stau la prezentul simplu: *The train leaves at 7.*", g: {1: "*Will* e pentru predicții și decizii. Un orar e fix, ca o regulă."}}
+- {id: "e9z-m2", at: tabel, sec: tabel, t: mcq, q: "Pentru o predicție folosim…", o: ["will", "prezent simplu", "not going", "tag"], a: 0, e: "O părere despre viitor se spune cu *will*: *I think it will rain.*", g: {1: "Prezentul simplu e pentru orare. O predicție e o părere despre viitor."}}
+- {id: "e9z-m3", at: tabel, sec: tabel, t: mcq, q: "„She sings, ___ she?”", o: ["doesn't", "does", "isn't", "didn't"], a: 0, e: "*She sings, doesn't she?*", g: {1: "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.", 2: "Verbul e *sings*, nu *is*. La present simple, tag-ul se face cu *does*."}}
+- {id: "e9z-m4", at: tabel, sec: tabel, t: mcq, q: "„I can't swim.” — ___", o: ["Nor can I.", "So can I.", "So do I.", "Neither I can."], a: 0, e: "Nor.", g: {1: "*So* merge la propoziții afirmative. *Can't* e o negație.", 3: "Ordinea se inversează: auxiliarul vine înaintea subiectului."}}
 - {id: "e9z-m5", at: test, sec: test, t: mcq, q: "Găsește greșeala: „It's Diana's birthday and she will have a party on Saturday.”", o: ["will have → is having", "birthday → party", "Saturday → Sunday", "she → he"], a: 0, e: "Aranjament."}
-- {id: "e9z-m6", at: test, sec: test, t: mcq, q: "„Before too long” înseamnă…", o: ["în curând", "niciodată", "ieri", "acum"], a: 0, e: "Curând."}
+- {id: "e9z-m6", at: test, sec: test, t: mcq, q: "„Before too long” înseamnă…", o: ["în curând", "niciodată", "ieri", "acum"], a: 0, e: "*Before too long* = în curând."}
 - {id: "e9z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["hire", "a angaja"], ["decorate", "a decora"], ["draw up", "a face (o listă)"], ["send out", "a trimite"]], e: "Verbe."}
-- {id: "e9z-2", at: final, sec: tabel, t: mcq, q: "Care e un plan?", o: ["I'm going to learn Spanish.", "The film starts at 7.", "It will be cold.", "He meets her on Friday."], a: 0, e: "Going to."}
-- {id: "e9z-3", at: final, sec: test, t: mcq, q: "„The week after next” e…", o: ["peste două săptămâni", "săptămâna viitoare", "anul viitor", "poimâine"], a: 0, e: "Two weeks."}
-- {id: "e9z-4", at: final, sec: tabel, t: mcq, q: "„Lucky you!” înseamnă…", o: ["Ce noroc ai!", "Ce păcat", "Cu alte cuvinte", "Slavă Domnului"], a: 0, e: "Lucky."}
-- {id: "e9z-5", at: final, sec: test, t: mcq, q: "„I'm about to go.” înseamnă…", o: ["sunt pe cale să plec", "am plecat", "nu plec", "aproximativ plec"], a: 0, e: "About to."}
+- {id: "e9z-2", at: final, sec: tabel, t: mcq, q: "Care e un plan?", o: ["I'm going to learn Spanish.", "The film starts at 7.", "It will be cold.", "He meets her on Friday."], a: 0, e: "Going to.", g: {1: "Ora filmului e un orar. Planul arată ce ai de gând."}}
+- {id: "e9z-3", at: final, sec: test, t: mcq, q: "„The week after next” e…", o: ["peste două săptămâni", "săptămâna viitoare", "anul viitor", "poimâine"], a: 0, e: "*The week after next* e peste două săptămâni.", g: {1: "Săptămâna viitoare e *next week*. *After next* mai sare una."}}
+- {id: "e9z-4", at: final, sec: tabel, t: mcq, q: "„Lucky you!” înseamnă…", o: ["Ce noroc ai!", "Ce păcat", "Cu alte cuvinte", "Slavă Domnului"], a: 0, e: "*Lucky you!* = Ce noroc ai!"}
+- {id: "e9z-5", at: final, sec: test, t: mcq, q: "„I'm about to go.” înseamnă…", o: ["sunt pe cale să plec", "am plecat", "nu plec", "aproximativ plec"], a: 0, e: "*I'm about to go* = sunt pe cale să plec.", g: {3: "*About* înseamnă și „aproximativ”, dar *about to* + verb e altceva."}}
 - {id: "e9z-6", at: final, sec: tabel, t: tf, q: "După un negativ folosim tag pozitiv.", a: true, e: "Da."}
 - {id: "e9z-7", at: final, sec: test, t: mcq, q: "Care e acord politicos?", o: ["I agree with you.", "No way.", "I disagree.", "I don't think so."], a: 0, e: "Acord."}

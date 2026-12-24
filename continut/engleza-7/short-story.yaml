@@ -108,6 +108,6 @@ intrebari:
 - {id: "e10m-2", at: final, sec: plan, t: tf, q: "Povestea trebuie să se termine cu expresia dată.", a: true, e: "Da."}
 - {id: "e10m-3", at: final, sec: model, t: mcq, q: "Ce au descoperit fetele?", o: ["le place desenul", "le place fotbalul", "le place gătitul", "au aceeași umbrelă"], a: 0, e: "Drawing."}
 - {id: "e10m-4", at: final, sec: model, t: mcq, q: "Ce au pornit fetele?", o: ["un club de artă", "o echipă de fotbal", "un magazin", "un blog"], a: 0, e: "Art club."}
-- {id: "e10m-5", at: final, sec: scrie, t: tf, q: "Poți pune adresa ta completă în poveste.", a: false, e: "Nu pui date personale."}
-- {id: "e10m-6", at: final, sec: scrie, t: mcq, q: "„Broke” e trecutul lui…", o: ["break", "brake", "broke", "breaks"], a: 0, e: "Break."}
+- {id: "e10m-5", at: final, sec: scrie, t: tf, q: "Poți pune adresa ta completă în poveste.", a: false, e: "Nu pui date personale.", g: "O poveste poate fi citită de oricine. Inventează o stradă."}
+- {id: "e10m-6", at: final, sec: scrie, t: mcq, q: "„Broke” e trecutul lui…", o: ["break", "brake", "broke", "breaks"], a: 0, e: "Break.", g: {1: "*Brake* sună la fel, dar înseamnă frână."}}
 - {id: "e10m-7", at: final, sec: plan, t: mcq, q: "Care e „soluția neașteptată” din model?", o: ["o fată îi oferă umbrela", "umbrela se repară singură", "ploaia încetează", "autobuzul se întoarce"], a: 0, e: "Solution."}

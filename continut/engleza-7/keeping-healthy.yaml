@@ -96,16 +96,16 @@ linkuri_subsol:
 - [diary-story.html, "Lecția următoare: Writing: A story"]
 intrebari:
 - {id: "e7n-m1", at: alergare, sec: alergare, t: mcq, q: "Cine a început Color Run?", o: ["Travis Snyder", "Tai Chi", "Jim", "Kylie"], a: 0, e: "Travis Snyder."}
-- {id: "e7n-m2", at: alergare, sec: alergare, t: mcq, q: "„Raise money” înseamnă…", o: ["a strânge bani", "a cheltui bani", "a pierde bani", "a fura"], a: 0, e: "Raise."}
+- {id: "e7n-m2", at: alergare, sec: alergare, t: mcq, q: "„Raise money” înseamnă…", o: ["a strânge bani", "a cheltui bani", "a pierde bani", "a fura"], a: 0, e: "*Raise money* = a strânge bani.", g: {1: "A cheltui e *spend*. *Raise* înseamnă a ridica: suma crește."}}
 - {id: "e7n-m3", at: tai-chi, sec: tai-chi, t: mcq, q: "Tai chi ajută…", o: ["la concentrare", "la zgomot", "la alergare", "la scufundare"], a: 0, e: "Concentrate."}
 - {id: "e7n-m4", at: tai-chi, sec: tai-chi, t: mcq, q: "Cine trebuie să încerce înotul pe gheață?", o: ["doar cei fit și sănătoși", "toți", "nimeni", "doar copiii"], a: 0, e: "Fit and healthy."}
-- {id: "e7n-m5", at: test, sec: test, t: mcq, q: "„Charity” înseamnă…", o: ["organizație de caritate", "alergare", "costum", "premiu"], a: 0, e: "Charity."}
-- {id: "e7n-m6", at: test, sec: test, t: mcq, q: "„Nearby” înseamnă…", o: ["aproape", "departe", "sus", "jos"], a: 0, e: "Nearby."}
+- {id: "e7n-m5", at: test, sec: test, t: mcq, q: "„Charity” înseamnă…", o: ["organizație de caritate", "alergare", "costum", "premiu"], a: 0, e: "*Charity* = organizație de caritate."}
+- {id: "e7n-m6", at: test, sec: test, t: mcq, q: "„Nearby” înseamnă…", o: ["aproape", "departe", "sus", "jos"], a: 0, e: "*Nearby* = aproape."}
 - {id: "e7n-1", at: final, sec: alergare, t: match, q: "Potrivește.", pairs: [["charity", "organizație de caritate"], ["strengthen", "a face mai puternic"], ["concentrate", "a-ți da toată atenția"], ["popular", "iubit de mulți"]], e: "Cuvinte."}
-- {id: "e7n-2", at: final, sec: alergare, t: tf, q: "La Color Run începi în culori.", a: false, e: "În alb."}
+- {id: "e7n-2", at: final, sec: alergare, t: tf, q: "La Color Run începi în culori.", a: false, e: "Începi în tricou alb și termini plin de culori.", g: "În alb se văd cel mai bine culorile aruncate pe parcurs."}
 - {id: "e7n-3", at: final, sec: tai-chi, t: mcq, q: "Unde e tai chi în parcuri?", o: ["în China", "în Finlanda", "în Rusia", "în SUA"], a: 0, e: "China."}
 - {id: "e7n-4", at: final, sec: tai-chi, t: mcq, q: "Unde e popular ice swimming?", o: ["Rusia și Finlanda", "China", "SUA", "Franța"], a: 0, e: "Russia, Finland."}
 - {id: "e7n-5", at: final, sec: test, t: mcq, q: "Ce spun înotătorii pe gheață?", o: ["îmbunătățește circulația sângelui", "te face mai înalt", "te face mai rapid", "te vindecă de orice"], a: 0, e: "Blood circulation."}
-- {id: "e7n-6", at: final, sec: test, t: tf, q: "Ice swimming e recomandat tuturor.", a: false, e: "Doar celor fit."}
+- {id: "e7n-6", at: final, sec: test, t: tf, q: "Ice swimming e recomandat tuturor.", a: false, e: "Apa foarte rece solicită inima, de aceea e doar pentru oameni sănătoși și antrenați.", g: "Apa înghețată solicită inima. Textul îi numește doar pe cei antrenați."}
 - {id: "e7n-7", at: final, sec: alergare, t: mcq, q: "Câți participanți au fost la prima Color Run (după manual)?", o: ["aproximativ 6 000", "60", "600 000", "6 milioane"], a: 0, e: "6,000."}
 - {id: "e7n-8", at: final, sec: alergare, t: mcq, q: "Color Run = …", o: ["alergare vesel colorată", "înot", "tai chi", "maraton obișnuit"], a: 0, e: "Color Run."}

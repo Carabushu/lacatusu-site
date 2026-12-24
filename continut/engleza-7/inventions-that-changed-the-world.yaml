@@ -93,14 +93,14 @@ linkuri_subsol:
 - [asking-for-repetition.html, "Lecția anterioară: Functions: Asking for repetition and clarification"]
 - [housework-paragraph.html, "Lecția următoare: Writing: A paragraph about housework"]
 intrebari:
-- {id: "e1m-m1", at: text, sec: text, t: mcq, q: "Cine a inventat draisine?", o: ["Karl Drais", "Ernest Michaux", "Richard Trevithick", "nimeni"], a: 0, e: "Drais."}
-- {id: "e1m-m2", at: text, sec: text, t: mcq, q: "Draisine avea…", o: ["roți și fără pedale", "pedale", "motor", "vele"], a: 0, e: "No pedals."}
-- {id: "e1m-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Patent” înseamnă…", o: ["brevet", "pantof", "obiect", "joc"], a: 0, e: "Patent."}
-- {id: "e1m-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„Wooden” înseamnă…", o: ["din lemn", "din metal", "din hârtie", "din plastic"], a: 0, e: "Wooden."}
+- {id: "e1m-m1", at: text, sec: text, t: mcq, q: "Cine a inventat draisine?", o: ["Karl Drais", "Ernest Michaux", "Richard Trevithick", "nimeni"], a: 0, e: "Drais.", g: {1: "Michaux e legat de pedale, venite mai târziu. Draisine seamănă cu numele inventatorului."}}
+- {id: "e1m-m2", at: text, sec: text, t: mcq, q: "Draisine avea…", o: ["roți și fără pedale", "pedale", "motor", "vele"], a: 0, e: "No pedals.", g: {1: "Pedalele au apărut abia prin 1860. Draisine se împingea cu picioarele."}}
+- {id: "e1m-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Patent” înseamnă…", o: ["brevet", "pantof", "obiect", "joc"], a: 0, e: "*Patent* = brevet."}
+- {id: "e1m-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„Wooden” înseamnă…", o: ["din lemn", "din metal", "din hârtie", "din plastic"], a: 0, e: "*Wooden* = din lemn.", g: {1: "*Wood* înseamnă lemn. *-en* arată materialul, ca la *golden*."}}
 - {id: "e1m-m5", at: azi, sec: azi, t: mcq, q: "Draisine a apărut în…", o: ["1817", "1917", "1517", "1717"], a: 0, e: "1817."}
-- {id: "e1m-m6", at: azi, sec: azi, t: mcq, q: "Cine a pus primii pedalele e…", o: ["discutat de istorici", "sigur Michaux", "sigur Lallement", "necunoscut mereu"], a: 0, e: "Disputat."}
+- {id: "e1m-m6", at: azi, sec: azi, t: mcq, q: "Cine a pus primele pedale e un lucru…", o: ["discutat de istorici", "sigur Michaux", "sigur Lallement", "necunoscut mereu"], a: 0, e: "Disputat."}
 - {id: "e1m-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["improvement", "îmbunătățire"], ["ingenuity", "ingeniozitate"], ["to push", "a împinge"], ["aristocrat", "aristocrat"]], e: "Cuvinte."}
-- {id: "e1m-2", at: final, sec: azi, t: tf, q: "Povestea cu vicontele și Ernest este sigur adevărată.", a: false, e: "E o legendă."}
+- {id: "e1m-2", at: final, sec: azi, t: tf, q: "Povestea cu vicontele și Ernest este sigur adevărată.", a: false, e: "E o legendă.", g: "Povestea sună frumos, dar nu are dovezi. Istoricii o socotesc legendă."}
 - {id: "e1m-3", at: final, sec: text, t: mcq, q: "Bicicleta a devenit ce știm azi…", o: ["treptat, cu ajutorul multor oameni", "într-o zi", "prin magie", "dintr-un joc"], a: 0, e: "Treptat."}
 - {id: "e1m-4", at: final, sec: text, t: mcq, q: "Bicicleta e…", o: ["un mijloc de transport ecologic", "un avion", "o navă", "un tren"], a: 0, e: "Eco."}
 - {id: "e1m-5", at: final, sec: cuvinte, t: tf, q: "„Ingenuity” înseamnă ingeniozitate.", a: true, e: "Da."}

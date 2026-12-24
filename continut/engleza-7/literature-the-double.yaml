@@ -78,7 +78,7 @@ pe_scurt:
 - '**Narrator la persoana I** (*I walked*).'
 - '**Vocabular**: *narrow, doorway, pavement, knock over, hurry, key ring*.'
 - '**Răspunsuri complete** la întrebări de înțelegere.'
-- '**Mister**: un detaliu lipsește (breloc-ul).'
+- '**Mister**: un detaliu lipsește (brelocul).'
 greseli:
 - - I was walk home.
   - I was **walking** home.
@@ -115,6 +115,7 @@ intrebari:
   at: poveste
   sec: poveste
   t: mcq
+  g: {1: "Past simple ar fi *It snowed*. *Was* + *-ing* arată altceva."}
   q: „It was snowing” este la…
   o:
   - past continuous
@@ -163,6 +164,7 @@ intrebari:
   at: cuvinte
   sec: cuvinte
   t: mcq
+  g: {1: "*Ring* înseamnă și inel, dar aici e *key ring*: ține cheile."}
   q: „A key ring” este…
   o:
   - un breloc cu chei
@@ -175,6 +177,7 @@ intrebari:
   at: cuvinte
   sec: cuvinte
   t: mcq
+  g: {1: "Largi e *wide*. *Narrow* e opusul."}
   q: „Narrow” descrie străzile care sunt…
   o:
   - înguste
@@ -228,7 +231,7 @@ intrebari:
   t: mcq
   q: Care e problema din final?
   o:
-  - naratoarea nu mai are breloc-ul
+  - naratoarea nu mai are brelocul
   - fata s-a pierdut
   - ninge prea tare
   - cartea e grea
@@ -245,6 +248,7 @@ intrebari:
   at: final
   sec: poveste
   t: tf
+  g: "Galben e doar un nasture. Haina are culoarea hainei naratoarei."
   q: Fata purta o haină galbenă.
   a: false
   e: Roșie, cu un nasture galben.

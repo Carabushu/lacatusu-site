@@ -95,12 +95,12 @@ intrebari:
 - {id: "e1f-m2", at: recenzii, sec: recenzii, t: mcq, q: "Ce face Fly Bed?", o: ["te duce într-un oraș", "spală vasele", "curăță casa", "face poze"], a: 0, e: "Flies."}
 - {id: "e1f-m3", at: intrebari, sec: intrebari, t: mcq, q: "Când nu folosești Home Helper?", o: ["când plouă", "când e soare", "seara", "dimineața"], a: 0, e: "Rainy."}
 - {id: "e1f-m4", at: intrebari, sec: intrebari, t: mcq, q: "Ce trebuie să faci cu Fly Bed noaptea?", o: ["îl oprești", "îl lași pornit", "îl vinzi", "îl speli"], a: 0, e: "Switch off."}
-- {id: "e1f-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„A review” înseamnă…", o: ["o recenzie", "un robot", "un pat", "un test"], a: 0, e: "Review."}
-- {id: "e1f-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Switch off” înseamnă…", o: ["a opri", "a porni", "a vinde", "a cumpăra"], a: 0, e: "Switch off."}
+- {id: "e1f-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„A review” înseamnă…", o: ["o recenzie", "un robot", "un pat", "un test"], a: 0, e: "*A review* = o recenzie."}
+- {id: "e1f-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Switch off” înseamnă…", o: ["a opri", "a porni", "a vinde", "a cumpăra"], a: 0, e: "*Switch off* = a opri.", g: {1: "A porni e *switch on*. *Off* înseamnă oprit."}}
 - {id: "e1f-1", at: final, sec: recenzii, t: match, q: "Potrivește.", pairs: [["wake up", "a trezi"], ["pack", "a împacheta"], ["careful", "atent"], ["angry", "supărat"]], e: "Cuvinte."}
-- {id: "e1f-2", at: final, sec: intrebari, t: tf, q: "Home Helper se folosește în zilele ploioase.", a: false, e: "Mustn't."}
-- {id: "e1f-3", at: final, sec: recenzii, t: mcq, q: "„You don't have to do anything” înseamnă…", o: ["nu e necesar", "e interzis", "e obligatoriu", "e periculos"], a: 0, e: "Nu e necesar."}
-- {id: "e1f-4", at: final, sec: recenzii, t: mcq, q: "„You mustn't tell your teachers” înseamnă…", o: ["e interzis să spui", "trebuie să spui", "nu e necesar", "poți spune"], a: 0, e: "Mustn't."}
+- {id: "e1f-2", at: final, sec: intrebari, t: tf, q: "Home Helper se folosește în zilele ploioase.", a: false, e: "Mustn't.", g: "Recenzia spune *you mustn't* pentru zilele cu ploaie."}
+- {id: "e1f-3", at: final, sec: recenzii, t: mcq, q: "„You don't have to do anything” înseamnă…", o: ["nu e necesar", "e interzis", "e obligatoriu", "e periculos"], a: 0, e: "*You don't have to do anything* = nu e necesar.", g: {1: "Interzis e *mustn't*. *Don't have to* te lasă să alegi.", 2: "Obligatoriu ar fi *have to*. *Don't* îl neagă."}}
+- {id: "e1f-4", at: final, sec: recenzii, t: mcq, q: "„You mustn't tell your teachers” înseamnă…", o: ["e interzis să spui", "trebuie să spui", "nu e necesar", "poți spune"], a: 0, e: "*You mustn't tell your teachers* = e interzis să spui.", g: {2: "„Nu e necesar” e *don't have to*. *Mustn't* interzice."}}
 - {id: "e1f-5", at: final, sec: cuvinte, t: tf, q: "Roboții din recenzii sunt inventați.", a: true, e: "Da."}
-- {id: "e1f-6", at: final, sec: cuvinte, t: mcq, q: "„Get angry” înseamnă…", o: ["a se supăra", "a se bucura", "a dormi", "a pleca"], a: 0, e: "Angry."}
-- {id: "e1f-7", at: final, sec: intrebari, t: mcq, q: "„You must switch it off” înseamnă…", o: ["trebuie să-l oprești", "nu trebuie", "poți să-l oprești", "nu-l opri"], a: 0, e: "Must."}
+- {id: "e1f-6", at: final, sec: cuvinte, t: mcq, q: "„Get angry” înseamnă…", o: ["a se supăra", "a se bucura", "a dormi", "a pleca"], a: 0, e: "*Get angry* = a se supăra."}
+- {id: "e1f-7", at: final, sec: intrebari, t: mcq, q: "„You must switch it off” înseamnă…", o: ["trebuie să-l oprești", "nu trebuie", "poți să-l oprești", "nu-l opri"], a: 0, e: "*You must switch it off* = trebuie să-l oprești.", g: {1: "„Nu trebuie” e *mustn't* sau *don't have to*. *Must* obligă."}}

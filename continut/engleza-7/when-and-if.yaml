@@ -82,17 +82,17 @@ linkuri_subsol:
 - [time-clauses.html, "Lecția anterioară: Grammar: Time clauses with when / as soon as"]
 - [phone-message.html, "Lecția următoare: Writing: A phone message"]
 intrebari:
-- {id: "e7i-m1", at: diferenta, sec: diferenta, t: mcq, q: "Pentru ceva sigur folosim…", o: ["when", "if", "unless", "but"], a: 0, e: "When."}
-- {id: "e7i-m2", at: diferenta, sec: diferenta, t: mcq, q: "„If I see Martin” înseamnă că…", o: ["poate îl văd", "sigur îl văd", "nu-l văd", "l-am văzut"], a: 0, e: "Posibil."}
-- {id: "e7i-m3", at: unless, sec: unless, t: mcq, q: "„Unless” înseamnă…", o: ["dacă nu", "dacă", "când", "pentru că"], a: 0, e: "If … not."}
-- {id: "e7i-m4", at: unless, sec: unless, t: mcq, q: "„We won't go for a walk ___ it stops raining.”", o: ["unless", "if", "as", "so"], a: 0, e: "Unless."}
-- {id: "e7i-m5", at: test, sec: test, t: mcq, q: "„I ___ not go to school tomorrow. I'm not sure.”", o: ["might", "will", "am", "do"], a: 0, e: "Might = poate."}
-- {id: "e7i-m6", at: test, sec: test, t: mcq, q: "Corectează: „unless you don't study”", o: ["unless you study", "if you don't not", "unless not study", "if don't"], a: 0, e: "Unless + afirmativ."}
+- {id: "e7i-m1", at: diferenta, sec: diferenta, t: mcq, q: "Pentru ceva sigur folosim…", o: ["when", "if", "unless", "but"], a: 0, e: "*When* arată că se va întâmpla sigur: *When I get home, I'll phone you.*", g: {1: "*If* lasă loc de îndoială. Pentru ceva sigur e alt cuvânt."}}
+- {id: "e7i-m2", at: diferenta, sec: diferenta, t: mcq, q: "„If I see Martin” înseamnă că…", o: ["poate îl văd", "sigur îl văd", "nu-l văd", "l-am văzut"], a: 0, e: "*If* lasă loc de îndoială: poate îl întâlnești, poate nu.", g: {1: "„Sigur” ar fi *when I see Martin*. *If* înseamnă că poate nu."}}
+- {id: "e7i-m3", at: unless, sec: unless, t: mcq, q: "„Unless” înseamnă…", o: ["dacă nu", "dacă", "când", "pentru că"], a: 0, e: "*Unless* = dacă nu.", g: {1: "*If* e doar jumătate. *Unless* are și o negație în el."}}
+- {id: "e7i-m4", at: unless, sec: unless, t: mcq, q: "„We won't go for a walk ___ it stops raining.”", o: ["unless", "if", "as", "so"], a: 0, e: "*We won't go for a walk unless it stops raining.*", g: {1: "Cu *if* ar ieși „nu mergem dacă se oprește ploaia”. Sensul e invers."}}
+- {id: "e7i-m5", at: test, sec: test, t: mcq, q: "„I ___ not go to school tomorrow. I'm not sure.”", o: ["might", "will", "am", "do"], a: 0, e: "*I might not go to school tomorrow. I'm not sure.* Might = poate.", g: {1: "*Will not* e sigur. *I'm not sure* cere ceva mai nesigur."}}
+- {id: "e7i-m6", at: test, sec: test, t: mcq, q: "Corectează: „unless you don't study”", o: ["unless you study", "if you don't not", "unless not study", "if don't"], a: 0, e: "*Unless* conține deja negația („dacă nu”), deci verbul de după el e afirmativ."}
 - {id: "e7i-1", at: final, sec: diferenta, t: match, q: "Potrivește.", pairs: [["when", "sigur"], ["if", "posibil"], ["unless", "dacă nu"], ["might", "poate"]], e: "Cuvinte."}
-- {id: "e7i-2", at: final, sec: diferenta, t: mcq, q: "„___ I get home, I'll phone you.” (ajungi sigur)", o: ["When", "If", "Unless", "But"], a: 0, e: "When."}
-- {id: "e7i-3", at: final, sec: unless, t: mcq, q: "„I'll be very happy ___ my team wins.”", o: ["if", "when", "unless", "than"], a: 0, e: "If = posibil."}
-- {id: "e7i-4", at: final, sec: unless, t: mcq, q: "După unless verbul este…", o: ["la prezent", "la will", "la trecut", "în -ing"], a: 0, e: "Prezent."}
-- {id: "e7i-5", at: final, sec: test, t: tf, q: "„Unless you don't help me” este corectă.", a: false, e: "Unless are sens negativ."}
-- {id: "e7i-6", at: final, sec: test, t: mcq, q: "„You can watch TV ___ you finish your homework, and not before.”", o: ["when", "if not", "unless", "than"], a: 0, e: "When = sigur, după ce termini."}
-- {id: "e7i-7", at: final, sec: diferenta, t: mcq, q: "„There's a good film on” → „___ there's a good film on, I'll go.”", o: ["If", "When", "Unless", "Than"], a: 0, e: "Posibil."}
+- {id: "e7i-2", at: final, sec: diferenta, t: mcq, q: "„___ I get home, I'll phone you.” (ajungi sigur)", o: ["When", "If", "Unless", "But"], a: 0, e: "*When I get home, I'll phone you.*", g: {1: "*If* ar însemna că poate nu ajungi. Aici ajungi sigur."}}
+- {id: "e7i-3", at: final, sec: unless, t: mcq, q: "„I'll be very happy ___ my team wins.”", o: ["if", "when", "unless", "than"], a: 0, e: "*I'll be very happy if my team wins.* If = posibil.", g: {1: "*When* ar însemna că sigur câștigă. La un meci nu știi."}}
+- {id: "e7i-4", at: final, sec: unless, t: mcq, q: "După unless verbul este…", o: ["la prezent", "la will", "la trecut", "în -ing"], a: 0, e: "Ca după *if*, se pune prezentul: *unless it stops raining*.", g: {1: "*Will* stă în cealaltă parte. După *unless* vine prezentul."}}
+- {id: "e7i-5", at: final, sec: test, t: tf, q: "„Unless you don't help me” este corectă.", a: false, e: "*Unless* conține deja negația („dacă nu”), deci verbul de după el e afirmativ.", g: "*Unless* înseamnă „dacă nu”. Cu încă o negație, sensul se întoarce."}
+- {id: "e7i-6", at: final, sec: test, t: mcq, q: "„You can watch TV ___ you finish your homework, and not before.”", o: ["when", "if not", "unless", "than"], a: 0, e: "*You can watch TV when you finish your homework, and not before.* When = sigur, după ce termini.", g: {2: "*Unless* ar însemna „dacă nu termini”. Sensul e invers."}}
+- {id: "e7i-7", at: final, sec: diferenta, t: mcq, q: "„There's a good film on” → „___ there's a good film on, I'll go.”", o: ["If", "When", "Unless", "Than"], a: 0, e: "*If there's a good film on, I'll go.*", g: {1: "*When* ar însemna că sigur e un film bun. Aici doar e posibil."}}
 - {id: "e7i-8", at: final, sec: diferenta, t: tf, q: "„When” poate începe o întrebare.", a: true, e: "When will you arrive?"}

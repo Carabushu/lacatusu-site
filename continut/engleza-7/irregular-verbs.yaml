@@ -212,6 +212,7 @@ intrebari:
   at: regula
   sec: regula
   t: mcq
+  g: {1: "*I saw* e a doua formă. Participiul e a treia și stă după *have*."}
   q: „Past participle” se folosește la…
   o:
   - present perfect (have seen)
@@ -219,11 +220,12 @@ intrebari:
   - viitor
   - imperativ
   a: 0
-  e: Have + participiu.
+  e: "A treia formă stă după *have*: *I have seen it.* A doua stă singură: *I saw it.*"
 - id: eiv-m2
   at: regula
   sec: regula
   t: mcq
+  g: {1: "*Go – went – gone* are trei forme diferite."}
   q: Care verb are toate cele trei forme la fel?
   o:
   - cut
@@ -236,6 +238,7 @@ intrebari:
   at: aaa
   sec: aaa
   t: mcq
+  g: {1: "Verbul e neregulat, deci nu primește *-ed*."}
   q: Trecutul lui „put” este…
   o:
   - put
@@ -248,6 +251,7 @@ intrebari:
   at: aaa
   sec: aaa
   t: mcq
+  g: {1: "*Buy* e neregulat, deci nu primește *-ed*."}
   q: Past simple și participiul lui „buy” sunt…
   o:
   - bought, bought
@@ -260,6 +264,7 @@ intrebari:
   at: abc
   sec: abc
   t: mcq
+  g: {2: "Verbul e neregulat, deci nu primește *-ed*.", 1: "Aceasta e a doua formă, trecutul. Participiul e a treia."}
   q: Participiul lui „take” este…
   o:
   - taken
@@ -267,11 +272,12 @@ intrebari:
   - taked
   - takes
   a: 0
-  e: Take – took – taken.
+  e: "*Take – took – taken*. Participiul e a treia formă."
 - id: eiv-m6
   at: abc
   sec: abc
   t: mcq
+  g: {1: "Aceasta e a doua formă, trecutul. Participiul e a treia.", 2: "Verbul e neregulat, deci nu primește *-ed*."}
   q: Participiul lui „go” este…
   o:
   - gone
@@ -279,7 +285,7 @@ intrebari:
   - goed
   - going
   a: 0
-  e: Go – went – gone.
+  e: "*Go – went – gone*. Participiul e a treia formă."
 - id: eiv-1
   at: final
   sec: regula
@@ -299,6 +305,7 @@ intrebari:
   at: final
   sec: aaa
   t: mcq
+  g: {1: "*Break – broke – broken*: ultimele două diferă.", 2: "La *come – came – come* seamănă prima cu a treia. Se cer a doua și a treia."}
   q: Care verb are a doua și a treia formă la fel?
   o:
   - bring
@@ -311,6 +318,7 @@ intrebari:
   at: final
   sec: abc
   t: mcq
+  g: {2: "La *win – won – won* seamănă a doua cu a treia. Se cer prima și a treia."}
   q: Care verb are prima și a treia formă la fel?
   o:
   - run
@@ -323,6 +331,7 @@ intrebari:
   at: final
   sec: abc
   t: mcq
+  g: {1: "Aceasta e a doua formă, trecutul. Participiul e a treia.", 2: "Verbul e neregulat, deci nu primește *-ed*."}
   q: Past participle al lui „write” este…
   o:
   - written
@@ -330,11 +339,12 @@ intrebari:
   - writed
   - writing
   a: 0
-  e: Write – wrote – written.
+  e: "*Write – wrote – written*. Participiul e a treia formă."
 - id: eiv-5
   at: final
   sec: abc
   t: mcq
+  g: {1: "*Eaten* e a treia formă și stă după *have*. Past simple e a doua."}
   q: Past simple al lui „eat” este…
   o:
   - ate
@@ -342,11 +352,12 @@ intrebari:
   - eated
   - eats
   a: 0
-  e: Eat – ate – eaten.
+  e: "*Eat – ate – eaten*. Past simple e a doua formă."
 - id: eiv-6
   at: final
   sec: regula
   t: mcq
+  g: {1: "*Seen* e participiul și are nevoie de *have*. *Yesterday* cere past simple."}
   q: 'Past simple: „I ___ him yesterday.” (see)'
   o:
   - saw
@@ -354,11 +365,12 @@ intrebari:
   - see
   - seeing
   a: 0
-  e: 'Yesterday → past simple: saw.'
+  e: "*I saw him yesterday.* Yesterday → past simple: saw."
 - id: eiv-7
   at: final
   sec: regula
   t: mcq
+  g: {1: "*Saw* e past simple. După *have* vine a treia formă.", 3: "*Sawn* vine de la *saw*, a tăia cu ferăstrăul. Verbul aici e *see*."}
   q: 'Present perfect: „I have ___ the film.” (see)'
   o:
   - seen
@@ -366,11 +378,12 @@ intrebari:
   - see
   - sawn
   a: 0
-  e: 'Have + participiu: seen.'
+  e: "*I have seen the film.* Have + participiu: seen."
 - id: eiv-8
   at: final
   sec: regula
   t: tf
+  g: "Se scrie la fel, dar se aude altfel: la trecut, ca și culoarea *red*."
   q: „Read” se pronunță /red/ la trecut.
   a: true
   e: Read /riːd/ – read /red/ – read /red/.
@@ -378,6 +391,7 @@ intrebari:
   at: final
   sec: regula
   t: tf
+  g: "*Costed* sau altă formă ar părea logic, dar *cost* nu se schimbă deloc."
   q: „Cost” are forme diferite la past simple și participiu.
   a: false
   e: Cost – cost – cost.

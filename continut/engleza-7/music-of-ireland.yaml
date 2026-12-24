@@ -115,15 +115,15 @@ linkuri_subsol:
 - [blog-entry.html, "Lecția următoare: Writing, A blog entry"]
 intrebari:
 - {id: "e6i-m1", at: traditie, sec: traditie, t: mcq, q: "„Bard” este…", o: ["cântăreț-poet", "o tobă", "un instrument", "o monedă"], a: 0, e: "Bard = cântăreț-poet."}
-- {id: "e6i-m2", at: traditie, sec: traditie, t: mcq, q: "„By heart” înseamnă…", o: ["pe de rost", "cu mult drag", "repede", "tare"], a: 0, e: "Pe de rost."}
+- {id: "e6i-m2", at: traditie, sec: traditie, t: mcq, q: "„By heart” înseamnă…", o: ["pe de rost", "cu mult drag", "repede", "tare"], a: 0, e: "*By heart* = pe de rost.", g: {1: "„Cu drag” e *with love*. *By heart* ține de memorie."}}
 - {id: "e6i-m3", at: traditie, sec: traditie, t: tf, q: "Harpa apare pe monedele irlandeze de euro.", a: true, e: "ECB."}
-- {id: "e6i-m4", at: instrumente, sec: instrumente, t: mcq, q: "Care instrument e din metal, cu șase găuri?", o: ["the tin whistle", "the fiddle", "the bodhrán", "the harp"], a: 0, e: "Tin whistle."}
-- {id: "e6i-m5", at: instrumente, sec: instrumente, t: mcq, q: "Bodhrán-ul este…", o: ["o tobă", "o vioară", "un cimpoi", "o chitară"], a: 0, e: "Frame drum."}
-- {id: "e6i-m6", at: romania, sec: romania, t: mcq, q: "Care instrument românesc e de suflat?", o: ["fluierul", "cobza", "țambalul", "harpa"], a: 0, e: "Fluier = wind."}
+- {id: "e6i-m4", at: instrumente, sec: instrumente, t: mcq, q: "Care instrument e din metal, cu șase găuri?", o: ["the tin whistle", "the fiddle", "the bodhrán", "the harp"], a: 0, e: "Tin whistle.", g: {1: "*Fiddle* e vioara, din lemn, cu corzi. Se cere un fluier."}}
+- {id: "e6i-m5", at: instrumente, sec: instrumente, t: mcq, q: "Bodhrán-ul este…", o: ["o tobă", "o vioară", "un cimpoi", "o chitară"], a: 0, e: "Frame drum.", g: {2: "Cimpoiul irlandez e *uilleann pipes*. Bodhrán-ul se lovește cu un bețișor."}}
+- {id: "e6i-m6", at: romania, sec: romania, t: mcq, q: "Care instrument românesc e de suflat?", o: ["fluierul", "cobza", "țambalul", "harpa"], a: 0, e: "Fluier = wind.", g: {1: "Cobza are corzi. La suflat ai nevoie de aer."}}
 - {id: "e6i-1", at: final, sec: traditie, t: match, q: "Potrivește termenul cu sensul.", pairs: [["oral tradition", "tradiție orală"], ["bard", "cântăreț-poet"], ["harp", "harpă"], ["by heart", "pe de rost"]], e: "Termeni din lecție."}
 - {id: "e6i-2", at: final, sec: traditie, t: mcq, q: "Cum se cântă la harpă?", o: ["vertical", "orizontal", "doar în picioare", "întors"], a: 0, e: "Played vertically."}
-- {id: "e6i-3", at: final, sec: traditie, t: mcq, q: "Manualul spune că celții au ajuns în Irlanda în…", o: ["500 AD", "500 BC", "1500", "2000"], a: 0, e: "La test: 500 AD (manual)."}
-- {id: "e6i-4", at: final, sec: instrumente, t: tf, q: "Uilleann pipes se umflă cu gura.", a: false, e: "Se umflă cu un burduf, ținut sub braț."}
+- {id: "e6i-3", at: final, sec: traditie, t: mcq, q: "Manualul spune că celții au ajuns în Irlanda în…", o: ["500 AD", "500 BC", "1500", "2000"], a: 0, e: "La test: 500 AD (manual).", g: {1: "Istoricii dau o dată mai veche, dar întrebarea cere ce scrie în manual."}}
+- {id: "e6i-4", at: final, sec: instrumente, t: tf, q: "Uilleann pipes se umflă cu gura.", a: false, e: "Se umflă cu un burduf, ținut sub braț.", g: "Așa se umflă cimpoiul scoțian. Cel irlandez se umflă cu un burduf, sub braț."}
 - {id: "e6i-5", at: final, sec: instrumente, t: mcq, q: "Un „céilí” este…", o: ["o seară de dansuri populare", "o tobă", "o monedă", "un cântec"], a: 0, e: "Folk-dance get-together."}
 - {id: "e6i-6", at: final, sec: instrumente, t: mcq, q: "Fiddle-ul diferă de vioara clasică prin…", o: ["stilul de cântat", "numărul de corzi", "material", "mărime"], a: 0, e: "Playing style."}
 - {id: "e6i-7", at: final, sec: romania, t: mcq, q: "Categoria „percussion” include…", o: ["bodhrán", "fiddle", "tin whistle", "harp"], a: 0, e: "Percussion = tobe."}

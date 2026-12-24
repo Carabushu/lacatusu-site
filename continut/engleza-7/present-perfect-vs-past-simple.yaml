@@ -89,16 +89,16 @@ linkuri_subsol:
 - [taxi-driver.html, "Lecția anterioară: Reading: The taxi driver"]
 - [look-and-expressions.html, "Lecția următoare: Photostory and Phrases for fluency"]
 intrebari:
-- {id: "e3h-m1", at: regula, sec: regula, t: mcq, q: "„Last year” cere…", o: ["past simple", "present perfect", "will", "imperativ"], a: 0, e: "Past simple."}
-- {id: "e3h-m2", at: regula, sec: regula, t: mcq, q: "„Ever” cere…", o: ["present perfect", "past simple", "will", "gerund"], a: 0, e: "Perfect."}
-- {id: "e3h-m3", at: sortare, sec: sortare, t: mcq, q: "„I saw a snake yesterday.”", o: ["past simple", "present perfect", "future", "perfect continuu"], a: 0, e: "Past."}
-- {id: "e3h-m4", at: sortare, sec: sortare, t: mcq, q: "„She has visited Rome twice.”", o: ["present perfect", "past simple", "future", "continuu"], a: 0, e: "Perfect."}
-- {id: "e3h-m5", at: test, sec: test, t: mcq, q: "„We ___ the Taj Mahal last year.”", o: ["saw", "have seen", "see", "are seeing"], a: 0, e: "Saw."}
-- {id: "e3h-m6", at: test, sec: test, t: mcq, q: "„I ___ never ___ curry.”", o: ["have, tried", "did, try", "am, try", "was, try"], a: 0, e: "Perfect."}
+- {id: "e3h-m1", at: regula, sec: regula, t: mcq, q: "„Last year” cere…", o: ["past simple", "present perfect", "will", "imperativ"], a: 0, e: "*Last year* s-a încheiat, deci past simple: *I went there last year.*", g: {1: "*Last year* s-a încheiat. Present perfect nu primește momente terminate."}}
+- {id: "e3h-m2", at: regula, sec: regula, t: mcq, q: "„Ever” cere…", o: ["present perfect", "past simple", "will", "gerund"], a: 0, e: "*Ever* întreabă despre toată viața până acum: *Have you ever tried curry?*", g: {1: "*Ever* întreabă despre toată viața, până acum, nu despre un moment."}}
+- {id: "e3h-m3", at: sortare, sec: sortare, t: mcq, q: "„I saw a snake yesterday.”", o: ["past simple", "present perfect", "future", "perfect continuu"], a: 0, e: "*Saw* e trecutul lui *see*, iar *yesterday* e un moment terminat.", g: {1: "Present perfect ar avea *have*. Aici e doar *saw*."}}
+- {id: "e3h-m4", at: sortare, sec: sortare, t: mcq, q: "„She has visited Rome twice.”", o: ["present perfect", "past simple", "future", "continuu"], a: 0, e: "*Has* + participiu. *Twice* spune de câte ori, nu când.", g: {1: "Past simple n-ar avea *has*. *Twice* nu spune când."}}
+- {id: "e3h-m5", at: test, sec: test, t: mcq, q: "„We ___ the Taj Mahal last year.”", o: ["saw", "have seen", "see", "are seeing"], a: 0, e: "*We saw the Taj Mahal last year.*", g: {1: "*Last year* s-a încheiat. Present perfect nu primește momente terminate."}}
+- {id: "e3h-m6", at: test, sec: test, t: mcq, q: "„I ___ never ___ curry.”", o: ["have, tried", "did, try", "am, try", "was, try"], a: 0, e: "*Never* + experiență până acum: *I have never tried curry.*", g: {1: "*Never* arată o experiență de până acum, nu un moment terminat."}}
 - {id: "e3h-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["yesterday", "past simple"], ["ever", "present perfect"], ["two years ago", "past simple"], ["just", "present perfect"]], e: "Cuvinte-cheie."}
-- {id: "e3h-2", at: final, sec: regula, t: tf, q: "„Two years ago” cere present perfect.", a: false, e: "Past simple."}
-- {id: "e3h-3", at: final, sec: regula, t: tf, q: "„Never” merge cu present perfect.", a: true, e: "Da."}
-- {id: "e3h-4", at: final, sec: test, t: mcq, q: "„It ___ really scary last month.”", o: ["was", "has been", "is", "been"], a: 0, e: "Was."}
-- {id: "e3h-5", at: final, sec: test, t: mcq, q: "„I ___ some crazy things in my life.”", o: ["have done", "did done", "am do", "do done"], a: 0, e: "Perfect."}
-- {id: "e3h-6", at: final, sec: test, t: tf, q: "Dacă spui când, folosești past simple.", a: true, e: "Da."}
-- {id: "e3h-7", at: final, sec: sortare, t: mcq, q: "„in 2019” indică…", o: ["moment precis", "experiență vagă", "viitor", "regulă"], a: 0, e: "Precis."}
+- {id: "e3h-2", at: final, sec: regula, t: tf, q: "„Two years ago” cere present perfect.", a: false, e: "*Ago* arată un moment terminat: *I saw it two years ago.*", g: "*Ago* arată un moment terminat. Present perfect nu spune când."}
+- {id: "e3h-3", at: final, sec: regula, t: tf, q: "„Never” merge cu present perfect.", a: true, e: "*I have never seen snow*: experiență până acum."}
+- {id: "e3h-4", at: final, sec: test, t: mcq, q: "„It ___ really scary last month.”", o: ["was", "has been", "is", "been"], a: 0, e: "*It was really scary last month.*", g: {1: "*Last month* s-a încheiat. Present perfect nu primește momente terminate."}}
+- {id: "e3h-5", at: final, sec: test, t: mcq, q: "„I ___ some crazy things in my life.”", o: ["have done", "did done", "am do", "do done"], a: 0, e: "*I have done some crazy things in my life.*", g: {1: "*Did* și *done* nu merg împreună. *Done* are nevoie de *have*."}}
+- {id: "e3h-6", at: final, sec: test, t: tf, q: "Dacă spui când, folosești past simple.", a: true, e: "*I went to Rome in 2019.* Momentul e spus, deci past simple."}
+- {id: "e3h-7", at: final, sec: sortare, t: mcq, q: "„in 2019” indică…", o: ["moment precis", "experiență vagă", "viitor", "regulă"], a: 0, e: "Un an anume arată când s-a întâmplat, deci cere past simple."}

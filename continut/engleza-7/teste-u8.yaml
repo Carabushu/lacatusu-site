@@ -31,7 +31,7 @@ intrebari:
 - {"id": "ren8-a26", "t": "mcq", "lectie": "unless-conditional", "sec": "exercitii", "q": "„They won't pass the exam ___ they study hard.”", "o": ["unless", "if", "when", "than"], "a": 0, "e": "Unless."}
 - {"id": "ren8-a27", "t": "mcq", "lectie": "unless-conditional", "sec": "exercitii", "q": "Transformă: „if I don't get help” →", "o": ["unless I get help", "unless I don't get help", "if I get help", "when not"], "a": 0, "e": "Unless."}
 - {"id": "ren8-a28", "t": "mcq", "lectie": "energy-verbs", "sec": "verbe", "q": "„Leave on standby” = …", "o": ["a lăsa în așteptare", "a opri", "a arunca", "a cumpăra"], "a": 0, "e": "Standby."}
-- {"id": "ren8-a29", "t": "mcq", "lectie": "energy-verbs", "sec": "exercitii", "q": "„They've recorded a new CD. They ___ it next week.” alege altceva: „Don't ___ water.”", "o": ["waste", "charge", "melt", "float"], "a": 0, "e": "Waste."}
+- {"id": "ren8-a29", "t": "mcq", "lectie": "energy-verbs", "sec": "exercitii", "q": "„Turn off the tap! Don't ___ water.”", "o": ["waste", "charge", "melt", "float"], "a": 0, "e": "Waste."}
 - {"id": "ren8-a30", "t": "mcq", "lectie": "energy-verbs", "sec": "exercitii", "q": "Definiția „to get rid of something”:", "o": ["to throw away", "to reuse", "to charge", "to save"], "a": 0, "e": "Throw away."}
 - {"id": "ren8-a31", "t": "mcq", "lectie": "before-its-too-late", "sec": "locuri", "q": "Care animal e din Galapagos?", "o": ["broasca țestoasă uriașă", "tigrul", "jaguarul", "leopardul zăpezilor"], "a": 0, "e": "Giant tortoise."}
 - {"id": "ren8-a32", "t": "mcq", "lectie": "before-its-too-late", "sec": "locuri", "q": "Ce amenință Himalaya?", "o": ["global warming", "cutremurele", "lipsa de apă", "vânătorii"], "a": 0, "e": "Warming."}

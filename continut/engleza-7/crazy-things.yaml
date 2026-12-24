@@ -98,17 +98,17 @@ linkuri_subsol:
 - [getting-help.html, "Lecția anterioară: Self-esteem: Getting help"]
 - [first-conditional.html, "Lecția următoare: Grammar: First conditional"]
 intrebari:
-- {id: "e7f-m1", at: chat, sec: chat, t: mcq, q: "„Make a noise” înseamnă…", o: ["a face zgomot", "a face o grimasă", "a cânta", "a tăcea"], a: 0, e: "Noise."}
+- {id: "e7f-m1", at: chat, sec: chat, t: mcq, q: "„Make a noise” înseamnă…", o: ["a face zgomot", "a face o grimasă", "a cânta", "a tăcea"], a: 0, e: "*Make a noise* = a face zgomot."}
 - {id: "e7f-m2", at: chat, sec: chat, t: mcq, q: "„Square eyes” înseamnă…", o: ["ochi pătrați", "ochi mari", "ochi albaștri", "ochelari"], a: 0, e: "Square = pătrat."}
 - {id: "e7f-m3", at: mituri, sec: mituri, t: mcq, q: "Cine vorbește despre morcovi?", o: ["Zara", "Alex", "Maya", "Mike"], a: 0, e: "Zara."}
-- {id: "e7f-m4", at: mituri, sec: mituri, t: tf, q: "Morcovii te fac să vezi în întuneric.", a: false, e: "Mit."}
-- {id: "e7f-m5", at: voi, sec: voi, t: mcq, q: "Structura: „If you ___, you'll …”", o: ["go out", "will go out", "going out", "went out will"], a: 0, e: "If + present."}
+- {id: "e7f-m4", at: mituri, sec: mituri, t: tf, q: "Morcovii te fac să vezi în întuneric.", a: false, e: "Morcovii au vitamina A, bună pentru ochi, dar nu dau vedere de noapte.", g: "E o vorbă de părinte. Morcovii au vitamina A, bună pentru ochi, dar nu dau vedere de noapte."}
+- {id: "e7f-m5", at: voi, sec: voi, t: mcq, q: "Structura: „If you ___, you'll …”", o: ["go out", "will go out", "going out", "went out will"], a: 0, e: "*If you go out, you'll …*. If + present.", g: {1: "În română spui „dacă vei ieși”. În engleză, după *if* se pune prezentul, iar *will* stă în cealaltă parte."}}
 - {id: "e7f-m6", at: voi, sec: voi, t: tf, q: "„If you eat all your carrots, you'll see in the dark” e o replică de părinte.", a: true, e: "Da."}
 - {id: "e7f-1", at: final, sec: chat, t: match, q: "Potrivește.", pairs: [["carrot", "morcov"], ["go blind", "a orbi"], ["make a face", "a face grimase"], ["square", "pătrat"]], e: "Cuvinte."}
 - {id: "e7f-2", at: final, sec: chat, t: mcq, q: "Cine a vorbit despre zgomot?", o: ["Maya", "Zara", "Alex", "Mike"], a: 0, e: "Maya."}
-- {id: "e7f-3", at: final, sec: mituri, t: mcq, q: "După „if” în aceste propoziții folosim…", o: ["present simple", "will", "past", "present perfect"], a: 0, e: "If + present."}
+- {id: "e7f-3", at: final, sec: mituri, t: mcq, q: "După „if” în aceste propoziții folosim…", o: ["present simple", "will", "past", "present perfect"], a: 0, e: "După *if* se pune prezentul simplu, deși vorbești despre viitor: *If it rains…*", g: {1: "În română spui „dacă vei ieși”. În engleză, după *if* se pune prezentul, iar *will* stă în cealaltă parte."}}
 - {id: "e7f-4", at: final, sec: mituri, t: mcq, q: "Ce adevăr spune „Ce se știe azi”?", o: ["TV nu strică ochii", "TV face ochii pătrați", "TV dă vedere de noapte", "TV vindecă"], a: 0, e: "TV nu strică ochii."}
-- {id: "e7f-5", at: final, sec: voi, t: mcq, q: "Cum continui: „If you go out with wet hair, you ___ a cold.”", o: ["'ll catch", "catch will", "will catching", "caught"], a: 0, e: "Will catch."}
-- {id: "e7f-6", at: final, sec: voi, t: tf, q: "„Will” se folosește în partea cu if.", a: false, e: "If + present; will în rezultat."}
+- {id: "e7f-5", at: final, sec: voi, t: mcq, q: "Cum continui: „If you go out with wet hair, you ___ a cold.”", o: ["'ll catch", "catch will", "will catching", "caught"], a: 0, e: "*If you go out with wet hair, you'll catch a cold.* Will catch.", g: {1: "Ai schimbat ordinea. *Will* vine înaintea verbului.", 2: "După *will* verbul rămâne simplu, fără *-ing*."}}
+- {id: "e7f-6", at: final, sec: voi, t: tf, q: "„Will” se folosește în partea cu if.", a: false, e: "If + present; will în rezultat.", g: "În română spui „dacă vei ieși”. În engleză, după *if* se pune prezentul, iar *will* stă în cealaltă parte."}
 - {id: "e7f-7", at: final, sec: chat, t: mcq, q: "„Go on making a face” = …", o: ["a continua să faci grimase", "a opri", "a merge", "a pleca"], a: 0, e: "Go on = a continua."}
 - {id: "e7f-8", at: final, sec: mituri, t: mcq, q: "Mike a vorbit despre…", o: ["grimase", "zgomot", "carrots", "TV"], a: 0, e: "Face."}

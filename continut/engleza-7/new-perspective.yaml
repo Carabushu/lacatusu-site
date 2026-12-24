@@ -95,14 +95,14 @@ linkuri_subsol:
 intrebari:
 - {id: "e10b-m1", at: povesti, sec: povesti, t: mcq, q: "Cine a schimbat atitudinea Rinei?", o: ["profesorul", "prietena", "mama", "un vecin"], a: 0, e: "Teacher."}
 - {id: "e10b-m2", at: povesti, sec: povesti, t: mcq, q: "Cine l-a ajutat pe Tudor?", o: ["cel mai bun prieten", "profesorul", "tatăl", "nimeni"], a: 0, e: "Best friend."}
-- {id: "e10b-m3", at: cine, sec: cine, t: mcq, q: "„Make fun of” înseamnă…", o: ["a-și bate joc de", "a ajuta", "a lăuda", "a căuta"], a: 0, e: "Make fun of."}
-- {id: "e10b-m4", at: cine, sec: cine, t: mcq, q: "„Solution” înseamnă…", o: ["soluție", "problemă", "poveste", "lecție"], a: 0, e: "Solution."}
+- {id: "e10b-m3", at: cine, sec: cine, t: mcq, q: "„Make fun of” înseamnă…", o: ["a-și bate joc de", "a ajuta", "a lăuda", "a căuta"], a: 0, e: "*Make fun of* = a-și bate joc de.", g: {1: "*Fun* pare ceva vesel, dar *make fun of* pe seama cuiva doare."}}
+- {id: "e10b-m4", at: cine, sec: cine, t: mcq, q: "„Solution” înseamnă…", o: ["soluție", "problemă", "poveste", "lecție"], a: 0, e: "*Solution* = soluție."}
 - {id: "e10b-m5", at: aplicare, sec: aplicare, t: mcq, q: "Dacă o glumă te rănește, ce faci?", o: ["spui unui adult", "tot ignori mereu", "te superi", "nu faci nimic"], a: 0, e: "Adult."}
-- {id: "e10b-m6", at: aplicare, sec: aplicare, t: mcq, q: "Ce faci dacă nu există soluție?", o: ["nu-ți mai faci griji", "te ceri", "plângi mereu", "renunți la școală"], a: 0, e: "Never mind."}
+- {id: "e10b-m6", at: aplicare, sec: aplicare, t: mcq, q: "Ce faci dacă nu există soluție?", o: ["nu-ți mai faci griji", "te cerți", "plângi mereu", "renunți la școală"], a: 0, e: "Never mind."}
 - {id: "e10b-1", at: final, sec: povesti, t: match, q: "Potrivește.", pairs: [["ignore", "a ignora"], ["solution", "soluție"], ["worry", "a se îngrijora"], ["perspective", "punct de vedere"]], e: "Cuvinte."}
 - {id: "e10b-2", at: final, sec: povesti, t: tf, q: "Tudor l-a ignorat pe băiatul nepoliticos.", a: true, e: "Da."}
 - {id: "e10b-3", at: final, sec: cine, t: mcq, q: "„So what?” spune prietenul pentru că…", o: ["nu contează părerea băiatului", "vrea să se certe", "nu înțelege", "e obosit"], a: 0, e: "So what."}
 - {id: "e10b-4", at: final, sec: aplicare, t: mcq, q: "Care situație cere ajutorul unui adult?", o: ["cineva te sperie", "o notă slabă", "o minge pierdută", "o ploaie"], a: 0, e: "Adult."}
 - {id: "e10b-5", at: final, sec: aplicare, t: tf, q: "Perspectiva se poate schimba.", a: true, e: "Da."}
-- {id: "e10b-6", at: final, sec: povesti, t: mcq, q: "„Worried about everything” înseamnă…", o: ["îngrijorat de toate", "vesel", "obosit", "plecat"], a: 0, e: "Worried."}
+- {id: "e10b-6", at: final, sec: povesti, t: mcq, q: "„Worried about everything” înseamnă…", o: ["îngrijorat de toate", "vesel", "obosit", "plecat"], a: 0, e: "*Worried about everything* = îngrijorat de toate."}
 - {id: "e10b-7", at: final, sec: cine, t: mcq, q: "Povestea A conține sfatul…", o: ["dacă există soluție, caut-o", "nu mai merge la școală", "mănâncă mai mult", "dormi"], a: 0, e: "Solution."}

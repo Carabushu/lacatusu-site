@@ -94,14 +94,14 @@ linkuri_subsol:
 intrebari:
 - {id: "e3k-m1", at: texte, sec: texte, t: mcq, q: "Ce fac copiii din Alaska?", o: ["merg la școală pe vreme foarte rece", "merg cu barca", "merg cu trenul", "nu merg"], a: 0, e: "Cold."}
 - {id: "e3k-m2", at: texte, sec: texte, t: mcq, q: "Cum ajunge un copil în Brazilia la școală?", o: ["pe un măgar", "cu avionul", "cu metroul", "cu tramvaiul"], a: 0, e: "Donkey."}
-- {id: "e3k-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Tracks” înseamnă…", o: ["șine", "pistă", "case", "vecini"], a: 0, e: "Tracks."}
-- {id: "e3k-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„Tiny” înseamnă…", o: ["foarte mic", "foarte mare", "vechi", "rapid"], a: 0, e: "Tiny."}
+- {id: "e3k-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Tracks” înseamnă…", o: ["șine", "pistă", "case", "vecini"], a: 0, e: "*Tracks* = șine.", g: {1: "Aici *tracks* sunt cele de tren, pe care merg copiii din India."}}
+- {id: "e3k-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„Tiny” înseamnă…", o: ["foarte mic", "foarte mare", "vechi", "rapid"], a: 0, e: "*Tiny* = foarte mic.", g: {1: "Foarte mare e *huge*. *Tiny* e opusul."}}
 - {id: "e3k-m5", at: azi, sec: azi, t: mcq, q: "Unde e Chetla?", o: ["în Kolkata", "în Delhi", "în Mumbai", "în Chennai"], a: 0, e: "Kolkata."}
-- {id: "e3k-m6", at: azi, sec: azi, t: mcq, q: "Lungimea Ciliwung:", o: ["119 km", "15 km", "2 km", "5000 km"], a: 0, e: "119."}
+- {id: "e3k-m6", at: azi, sec: azi, t: mcq, q: "Lungimea Ciliwung:", o: ["119 km", "15 km", "2 km", "5000 km"], a: 0, e: "119.", g: {1: "15 km e cifra din manual, pentru lățime, și e greșită. Întrebarea cere lungimea."}}
 - {id: "e3k-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["tracks", "șine"], ["tiny", "foarte mic"], ["village", "sat"], ["neighbours", "vecini"]], e: "Cuvinte."}
 - {id: "e3k-2", at: final, sec: texte, t: tf, q: "Copiii din India merg pe șine.", a: true, e: "Da."}
-- {id: "e3k-3", at: final, sec: azi, t: tf, q: "Chetla e în Delhi.", a: false, e: "Kolkata."}
+- {id: "e3k-3", at: final, sec: azi, t: tf, q: "Chetla e în Delhi.", a: false, e: "Chetla e un cartier din Kolkata, în estul Indiei.", g: "Orașele mari din India se confundă ușor. Chetla e în est, în Kolkata."}
 - {id: "e3k-4", at: final, sec: texte, t: mcq, q: "De ce merg copiii totuși la școală?", o: ["vor un viitor mai bun", "sunt forțați", "e distractiv", "nu au altceva"], a: 0, e: "Better future."}
-- {id: "e3k-5", at: final, sec: cuvinte, t: mcq, q: "„On time” înseamnă…", o: ["la timp", "târziu", "devreme foarte", "niciodată"], a: 0, e: "On time."}
-- {id: "e3k-6", at: final, sec: azi, t: tf, q: "Ciliwung are 15 km lățime.", a: false, e: "Nu."}
+- {id: "e3k-5", at: final, sec: cuvinte, t: mcq, q: "„On time” înseamnă…", o: ["la timp", "târziu", "devreme foarte", "niciodată"], a: 0, e: "*On time* = la timp."}
+- {id: "e3k-6", at: final, sec: azi, t: tf, q: "Ciliwung are 15 km lățime.", a: false, e: "Râul are 119 km lungime. 15 km lățime e o greșeală din manual.", g: "15 km ar fi cât un oraș întreg. Râul are 119 km lungime și e mult mai îngust."}
 - {id: "e3k-7", at: final, sec: texte, t: mcq, q: "Brazilia: școala e într-un…", o: ["sat foarte mic", "oraș mare", "port", "aeroport"], a: 0, e: "Tiny."}

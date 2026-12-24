@@ -123,17 +123,17 @@ linkuri_subsol:
 - [music-and-me.html, "Lecția anterioară: Music and me"]
 - [perfect-simple-vs-continuous.html, "Lecția următoare: Grammar, simple vs. continuous"]
 intrebari:
-- {id: "e6f-m1", at: text, sec: text, t: mcq, q: "Când a lansat Otway primul disc?", o: ["în 1972", "în 1977", "în 2002", "în 2012"], a: 0, e: "1972."}
-- {id: "e6f-m2", at: text, sec: text, t: mcq, q: "Pe ce loc a ajuns „Really Free” în 1977?", o: ["27", "9", "1", "40"], a: 0, e: "Number 27."}
+- {id: "e6f-m1", at: text, sec: text, t: mcq, q: "Când a lansat Otway primul disc?", o: ["în 1972", "în 1977", "în 2002", "în 2012"], a: 0, e: "1972.", g: {1: "1977 e anul primului hit. Primul disc e cu câțiva ani mai devreme."}}
+- {id: "e6f-m2", at: text, sec: text, t: mcq, q: "Pe ce loc a ajuns „Really Free” în 1977?", o: ["27", "9", "1", "40"], a: 0, e: "Number 27.", g: {1: "9 e locul celuilalt hit, „Bunsen Burner”, din 2002."}}
 - {id: "e6f-m3", at: text, sec: text, t: tf, q: "Fanii l-au ajutat pe Otway să aibă un al doilea hit.", a: true, e: "Au cumpărat Bunsen Burner."}
-- {id: "e6f-m4", at: rwd, sec: rwd, t: mcq, q: "„C” la exercițiul Right/Wrong/Doesn't say înseamnă…", o: ["textul nu spune nimic despre asta", "textul contrazice", "textul confirmă", "nu știu"], a: 0, e: "C = Doesn't say."}
-- {id: "e6f-m5", at: rwd, sec: rwd, t: mcq, q: "Textul nu spune nimic despre casa lui Otway. Răspunsul este…", o: ["Doesn't say", "Right", "Wrong", "Maybe"], a: 0, e: "Nu e în text."}
+- {id: "e6f-m4", at: rwd, sec: rwd, t: mcq, q: "„C” la exercițiul Right/Wrong/Doesn't say înseamnă…", o: ["textul nu spune nimic despre asta", "textul contrazice", "textul confirmă", "nu știu"], a: 0, e: "C = Doesn't say.", g: {1: "Când textul contrazice, răspunsul e B, *Wrong*."}}
+- {id: "e6f-m5", at: rwd, sec: rwd, t: mcq, q: "Textul nu spune nimic despre casa lui Otway. Răspunsul este…", o: ["Doesn't say", "Right", "Wrong", "Maybe"], a: 0, e: "Nu e în text.", g: {2: "*Wrong* cere ca textul să spună altceva. Aici nu spune nimic."}}
 - {id: "e6f-m6", at: vocabular, sec: vocabular, t: mcq, q: "„Chart” înseamnă…", o: ["top, clasament", "chitară", "scenă", "concert"], a: 0, e: "Chart = top."}
-- {id: "e6f-1", at: final, sec: text, t: mcq, q: "„Bunsen Burner” a ajuns pe locul…", o: ["9", "27", "3", "1"], a: 0, e: "Number nine."}
+- {id: "e6f-1", at: final, sec: text, t: mcq, q: "„Bunsen Burner” a ajuns pe locul…", o: ["9", "27", "3", "1"], a: 0, e: "Number nine.", g: {1: "27 e locul lui „Really Free”, din 1977."}}
 - {id: "e6f-2", at: final, sec: text, t: tf, q: "Otway a scris două autobiografii.", a: true, e: "Two autobiographies."}
 - {id: "e6f-3", at: final, sec: text, t: mcq, q: "Ce a vrut Otway la 50 de ani?", o: ["a second hit", "o chitară", "un film", "un turneu"], a: 0, e: "A second hit."}
-- {id: "e6f-4", at: final, sec: rwd, t: mcq, q: "Textul spune că Otway a lansat primul disc în 1972. „Otway released his first record in 1980.” este…", o: ["Wrong", "Right", "Doesn't say", "Hit"], a: 0, e: "Contrazice textul."}
-- {id: "e6f-5", at: final, sec: rwd, t: tf, q: "Dacă un fapt e adevărat în realitate, dar nu e în text, la acest exercițiu se alege Right.", a: false, e: "Se alege Doesn't say."}
+- {id: "e6f-4", at: final, sec: rwd, t: mcq, q: "Textul spune că Otway a lansat primul disc în 1972. „Otway released his first record in 1980.” este…", o: ["Wrong", "Right", "Doesn't say", "Hit"], a: 0, e: "Contrazice textul.", g: {2: "Textul spune un an, deci avem informația. Compară cei doi ani."}}
+- {id: "e6f-5", at: final, sec: rwd, t: tf, q: "Dacă un fapt e adevărat în realitate, dar nu e în text, la acest exercițiu se alege Right.", a: false, e: "Se alege Doesn't say.", g: "Contează doar ce scrie în text, nu ce știi tu."}
 - {id: "e6f-6", at: final, sec: vocabular, t: match, q: "Potrivește cuvântul cu sensul.", pairs: [["hit", "piesă de succes"], ["chart", "top"], ["loyal", "fidel"], ["reach", "a ajunge la"]], e: "Cuvinte din text."}
-- {id: "e6f-7", at: final, sec: vocabular, t: mcq, q: "„He has been playing music for forty years.” Timpul este…", o: ["present perfect continuous", "present perfect simple", "past simple", "present simple"], a: 0, e: "has been playing."}
+- {id: "e6f-7", at: final, sec: vocabular, t: mcq, q: "„He has been playing music for forty years.” Timpul este…", o: ["present perfect continuous", "present perfect simple", "past simple", "present simple"], a: 0, e: "has been playing.", g: {1: "Varianta simplă ar fi *has played*. Aici e și *been* + *-ing*."}}
 - {id: "e6f-8", at: final, sec: vocabular, t: mcq, q: "„Loyal fans” sunt…", o: ["fani fideli", "fani furioși", "fani noi", "fani străini"], a: 0, e: "Loyal = fidel."}

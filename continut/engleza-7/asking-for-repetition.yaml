@@ -98,15 +98,15 @@ linkuri_subsol:
 - [inventions-that-changed-the-world.html, "Lecția următoare: Culture: Inventions that changed the world"]
 intrebari:
 - {id: "e1l-m1", at: expresii, sec: expresii, t: mcq, q: "„Sorry?” când ceri…", o: ["repetarea", "un cadou", "o scuză mare", "o carte"], a: 0, e: "Repetare."}
-- {id: "e1l-m2", at: expresii, sec: expresii, t: mcq, q: "„Like what?” înseamnă…", o: ["de exemplu?", "ce e asta?", "cine ești?", "unde?"], a: 0, e: "Exemplu."}
-- {id: "e1l-m3", at: expresii, sec: expresii, t: mcq, q: "„What do you mean?” înseamnă…", o: ["ce vrei să spui?", "cine ești?", "unde mergi?", "cât costă?"], a: 0, e: "Mean."}
+- {id: "e1l-m2", at: expresii, sec: expresii, t: mcq, q: "„Like what?” înseamnă…", o: ["de exemplu?", "ce e asta?", "cine ești?", "unde?"], a: 0, e: "*Like what?* = de exemplu?", g: {1: "„Ce e asta?” e *What's that?*. *Like* cere aici un exemplu."}}
+- {id: "e1l-m3", at: expresii, sec: expresii, t: mcq, q: "„What do you mean?” înseamnă…", o: ["ce vrei să spui?", "cine ești?", "unde mergi?", "cât costă?"], a: 0, e: "*What do you mean?* = ce vrei să spui?", g: {3: "„Cât costă?” e *How much is it?*. *Mean* înseamnă a vrea să spui."}}
 - {id: "e1l-m4", at: expresii, sec: expresii, t: mcq, q: "Cum ceri politicos să repete?", o: ["Can you say that again, please?", "Say it!", "Again!", "Repeat now!"], a: 0, e: "Politicos."}
-- {id: "e1l-m5", at: dialoguri, sec: dialoguri, t: mcq, q: "„Come to my house.” — „Sorry, no chance.” — „___?”", o: ["Like what?", "Sorry the", "Never.", "So."], a: 0, e: "Like what."}
+- {id: "e1l-m5", at: dialoguri, sec: dialoguri, t: mcq, q: "„Come to my house.” — „Sorry, no chance.” — „___?”", o: ["Like what?", "Sorry the", "Never.", "So."], a: 0, e: "*Like what?*"}
 - {id: "e1l-m6", at: dialoguri, sec: dialoguri, t: mcq, q: "Ce zici când nu ai auzit?", o: ["Sorry?", "Great!", "Never mind!", "No chance!"], a: 0, e: "Sorry."}
 - {id: "e1l-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Sorry?", "repetă"], ["Like what?", "exemplu"], ["What do you mean?", "explică"], ["I don't understand.", "nu înțeleg"]], e: "Funcții."}
 - {id: "e1l-2", at: final, sec: expresii, t: tf, q: "„What do you mean?” cere o explicație.", a: true, e: "Da."}
-- {id: "e1l-3", at: final, sec: joc, t: mcq, q: "Care expresie cere un exemplu?", o: ["Like what?", "Sorry?", "I'm busy.", "Goodbye."], a: 0, e: "Exemplu."}
-- {id: "e1l-4", at: final, sec: joc, t: mcq, q: "Care expresie cere repetarea?", o: ["Can you say that again?", "Like what?", "What do you mean?", "Never mind."], a: 0, e: "Repetă."}
+- {id: "e1l-3", at: final, sec: joc, t: mcq, q: "Care expresie cere un exemplu?", o: ["Like what?", "Sorry?", "I'm busy.", "Goodbye."], a: 0, e: "Exemplu.", g: {1: "*Sorry?* cere să repete. Aici vrei un exemplu."}}
+- {id: "e1l-4", at: final, sec: joc, t: mcq, q: "Care expresie cere repetarea?", o: ["Can you say that again?", "Like what?", "What do you mean?", "Never mind."], a: 0, e: "Repetă.", g: {2: "*What do you mean?* cere o explicație, nu o repetare.", 1: "*Like what?* cere un exemplu, nu o repetare."}}
 - {id: "e1l-5", at: final, sec: joc, t: tf, q: "Când nu înțelegi, e normal să ceri o repetare.", a: true, e: "Da."}
 - {id: "e1l-6", at: final, sec: dialoguri, t: mcq, q: "„What do you mean?” cere…", o: ["o explicație", "un cadou", "o poezie", "un drum"], a: 0, e: "Explicație."}
 - {id: "e1l-7", at: final, sec: joc, t: mcq, q: "În joc de rol, B…", o: ["cere repetarea și un exemplu", "ignoră pe A", "pleacă", "doarme"], a: 0, e: "Roluri."}

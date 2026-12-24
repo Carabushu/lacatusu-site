@@ -102,16 +102,16 @@ linkuri_subsol:
 - [pronunciation-u7.html, "Lecția următoare: Pronunciation"]
 intrebari:
 - {id: "e7o-m1", at: structura, sec: structura, t: mcq, q: "Paragraful 1 prezintă…", o: ["scena", "soluția", "problema", "concluzia"], a: 0, e: "Scena."}
-- {id: "e7o-m2", at: structura, sec: structura, t: mcq, q: "Past continuous se folosește pentru…", o: ["fundal", "acțiuni terminate", "viitor", "ordine"], a: 0, e: "Fundal."}
-- {id: "e7o-m3", at: model, sec: model, t: mcq, q: "„Suddenly” înseamnă…", o: ["deodată", "încet", "mereu", "poate"], a: 0, e: "Suddenly."}
-- {id: "e7o-m4", at: model, sec: model, t: mcq, q: "„Luckily” înseamnă…", o: ["din fericire", "din păcate", "mereu", "încet"], a: 0, e: "Luckily."}
+- {id: "e7o-m2", at: structura, sec: structura, t: mcq, q: "Past continuous se folosește pentru…", o: ["fundal", "acțiuni terminate", "viitor", "ordine"], a: 0, e: "Fundal.", g: {1: "Acțiunile terminate, pe rând, sunt la past simple. Fundalul arată ce se petrecea în jur."}}
+- {id: "e7o-m3", at: model, sec: model, t: mcq, q: "„Suddenly” înseamnă…", o: ["deodată", "încet", "mereu", "poate"], a: 0, e: "*Suddenly* = deodată."}
+- {id: "e7o-m4", at: model, sec: model, t: mcq, q: "„Luckily” înseamnă…", o: ["din fericire", "din păcate", "mereu", "încet"], a: 0, e: "*Luckily* = din fericire.", g: {1: "Din păcate e *unluckily* sau *unfortunately*. *Lucky* înseamnă norocos."}}
 - {id: "e7o-m5", at: plan, sec: plan, t: mcq, q: "Câte cuvinte are textul cerut?", o: ["aproximativ 120", "10", "1000", "50"], a: 0, e: "About 120."}
 - {id: "e7o-m6", at: plan, sec: plan, t: mcq, q: "Prima linie a unui jurnal:", o: ["Dear Diary,", "Dear Sir,", "Hello, boss,", "The end"], a: 0, e: "Dear Diary."}
 - {id: "e7o-1", at: final, sec: model, t: match, q: "Potrivește.", pairs: [["suddenly", "deodată"], ["at first", "la început"], ["eventually", "în cele din urmă"], ["luckily", "din fericire"]], e: "Cuvinte."}
-- {id: "e7o-2", at: final, sec: structura, t: tf, q: "Past simple descrie fundalul.", a: false, e: "Past continuous descrie fundalul."}
-- {id: "e7o-3", at: final, sec: model, t: mcq, q: "„As soon as” înseamnă…", o: ["imediat ce", "în loc de", "cât timp", "deși"], a: 0, e: "As soon as."}
-- {id: "e7o-4", at: final, sec: model, t: mcq, q: "Care e past continuous?", o: ["we were running", "we ran", "we run", "we will run"], a: 0, e: "Were + -ing."}
+- {id: "e7o-2", at: final, sec: structura, t: tf, q: "Past simple descrie fundalul.", a: false, e: "Past continuous descrie fundalul.", g: "Past simple spune ce s-a întâmplat. Fundalul (ploua, mergeam) cere forma cu *-ing*."}
+- {id: "e7o-3", at: final, sec: model, t: mcq, q: "„As soon as” înseamnă…", o: ["imediat ce", "în loc de", "cât timp", "deși"], a: 0, e: "*As soon as* = imediat ce.", g: {2: "„Cât timp” e *as long as*. *Soon* înseamnă curând."}}
+- {id: "e7o-4", at: final, sec: model, t: mcq, q: "Care e past continuous?", o: ["we were running", "we ran", "we run", "we will run"], a: 0, e: "Were + -ing.", g: {1: "*Ran* e trecutul lui *run*, dar simplu. Caută forma cu *-ing*."}}
 - {id: "e7o-5", at: final, sec: plan, t: mcq, q: "Ce faci după ce notezi ideile?", o: ["scrii textul", "trimiți", "ștergi", "cânți"], a: 0, e: "Scrii."}
 - {id: "e7o-6", at: final, sec: plan, t: tf, q: "Verifici timpurile verbelor la final.", a: true, e: "Da."}
 - {id: "e7o-7", at: final, sec: structura, t: mcq, q: "Paragraful 3 conține…", o: ["soluția", "scena", "titlul", "nimic"], a: 0, e: "Soluția."}
-- {id: "e7o-8", at: final, sec: structura, t: mcq, q: "„While” înseamnă…", o: ["în timp ce", "înainte", "după", "fără"], a: 0, e: "While."}
+- {id: "e7o-8", at: final, sec: structura, t: mcq, q: "„While” înseamnă…", o: ["în timp ce", "înainte", "după", "fără"], a: 0, e: "*While* = în timp ce.", g: {1: "„Înainte” e *before*. *While* leagă două lucruri petrecute în același timp."}}

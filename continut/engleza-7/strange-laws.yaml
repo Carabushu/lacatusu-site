@@ -99,16 +99,16 @@ linkuri_subsol:
 - [what-cheers-me-up.html, "Lecția anterioară: Self-esteem: What cheers me up"]
 - [a-set-of-rules.html, "Lecția următoare: Writing: A set of rules"]
 intrebari:
-- {id: "e10k-m1", at: quizul, sec: quizul, t: mcq, q: "„Illegal” înseamnă…", o: ["ilegal", "legal", "vechi", "nou"], a: 0, e: "Illegal."}
-- {id: "e10k-m2", at: quizul, sec: quizul, t: mcq, q: "Ce interzice o lege din Singapore?", o: ["vânzarea gumei de mestecat", "mestecatul oricărui lucru", "mersul pe jos", "schimbul de bani"], a: 0, e: "Selling gum."}
-- {id: "e10k-m3", at: vocabular, sec: vocabular, t: mcq, q: "„A crime” înseamnă…", o: ["o infracțiune", "o glumă", "o carte", "un joc"], a: 0, e: "Crime."}
-- {id: "e10k-m4", at: vocabular, sec: vocabular, t: mcq, q: "„Prison” înseamnă…", o: ["închisoare", "școală", "spital", "magazin"], a: 0, e: "Prison."}
-- {id: "e10k-m5", at: mituri, sec: mituri, t: mcq, q: "Multe „legi ciudate” de pe internet sunt…", o: ["mituri sau legi vechi", "mereu adevărate", "în vigoare azi", "scrise de poliție"], a: 0, e: "Mituri."}
+- {id: "e10k-m1", at: quizul, sec: quizul, t: mcq, q: "„Illegal” înseamnă…", o: ["ilegal", "legal", "vechi", "nou"], a: 0, e: "*Illegal* = ilegal."}
+- {id: "e10k-m2", at: quizul, sec: quizul, t: mcq, q: "Ce interzice o lege din Singapore?", o: ["vânzarea gumei de mestecat", "mestecatul oricărui lucru", "mersul pe jos", "schimbul de bani"], a: 0, e: "Legea interzice vânzarea. Guma medicală, din farmacii, face excepție.", g: {1: "Se vinde altceva de mestecat. Legea privește guma și vânzarea ei."}}
+- {id: "e10k-m3", at: vocabular, sec: vocabular, t: mcq, q: "„A crime” înseamnă…", o: ["o infracțiune", "o glumă", "o carte", "un joc"], a: 0, e: "*A crime* = o infracțiune."}
+- {id: "e10k-m4", at: vocabular, sec: vocabular, t: mcq, q: "„Prison” înseamnă…", o: ["închisoare", "școală", "spital", "magazin"], a: 0, e: "*Prison* = închisoare."}
+- {id: "e10k-m5", at: mituri, sec: mituri, t: mcq, q: "Multe „legi ciudate” de pe internet sunt…", o: ["mituri sau legi vechi", "mereu adevărate", "în vigoare azi", "scrise de poliție"], a: 0, e: "Multe sunt mituri sau legi vechi, care nu se mai aplică."}
 - {id: "e10k-m6", at: mituri, sec: mituri, t: mcq, q: "Cum afli dacă o lege există?", o: ["cauți legea oficială", "întrebi un prieten", "te bazezi pe o listă virală", "ghicești"], a: 0, e: "Sursă oficială."}
 - {id: "e10k-1", at: final, sec: vocabular, t: match, q: "Potrivește.", pairs: [["illegal", "ilegal"], ["crime", "infracțiune"], ["prison", "închisoare"], ["own", "a deține"]], e: "Cuvinte."}
-- {id: "e10k-2", at: final, sec: quizul, t: tf, q: "În Singapore e interzisă vânzarea de gumă de mestecat.", a: true, e: "Da."}
-- {id: "e10k-3", at: final, sec: vocabular, t: mcq, q: "„Upside down” înseamnă…", o: ["cu susul în jos", "în stânga", "în față", "în afară"], a: 0, e: "Upside down."}
-- {id: "e10k-4", at: final, sec: mituri, t: mcq, q: "„Break the law” înseamnă…", o: ["a încălca legea", "a face o lege", "a ști legea", "a citi legea"], a: 0, e: "Break the law."}
-- {id: "e10k-5", at: final, sec: mituri, t: tf, q: "Toate legile ciudate din liste sunt mereu în vigoare.", a: false, e: "Multe sunt mituri."}
+- {id: "e10k-2", at: final, sec: quizul, t: tf, q: "În Singapore e interzisă vânzarea de gumă de mestecat.", a: true, e: "Legea interzice vânzarea. Guma medicală, din farmacii, face excepție."}
+- {id: "e10k-3", at: final, sec: vocabular, t: mcq, q: "„Upside down” înseamnă…", o: ["cu susul în jos", "în stânga", "în față", "în afară"], a: 0, e: "*Upside down* = cu susul în jos."}
+- {id: "e10k-4", at: final, sec: mituri, t: mcq, q: "„Break the law” înseamnă…", o: ["a încălca legea", "a face o lege", "a ști legea", "a citi legea"], a: 0, e: "*Break the law* = a încălca legea.", g: {1: "A face o lege e *make a law*. *Break* înseamnă a sparge."}}
+- {id: "e10k-5", at: final, sec: mituri, t: tf, q: "Toate legile ciudate din liste sunt mereu în vigoare.", a: false, e: "Multe sunt mituri sau legi vechi, care nu se mai aplică.", g: "Listele de pe internet amestecă legi vechi, mituri și glume."}
 - {id: "e10k-6", at: final, sec: quizul, t: tf, q: "În Regatul Unit, anumiți pești mari pot fi ai coroanei.", a: true, e: "Royal fish."}
-- {id: "e10k-7", at: final, sec: quizul, t: mcq, q: "„Sturgeon” e…", o: ["un pește (nisetru)", "un pom", "o regină", "o lege"], a: 0, e: "Sturgeon."}
+- {id: "e10k-7", at: final, sec: quizul, t: mcq, q: "„Sturgeon” e…", o: ["un pește (nisetru)", "un pom", "o regină", "o lege"], a: 0, e: "*Sturgeon* e un pește (nisetru)."}

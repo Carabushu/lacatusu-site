@@ -87,16 +87,16 @@ linkuri_subsol:
 - [future-time-words.html, "Lecția anterioară: Grammar: Future time expressions"]
 - [party-chat.html, "Lecția următoare: Reading: Arranging a party"]
 intrebari:
-- {id: "e9e-m1", at: scopuri, sec: scopuri, t: mcq, q: "„In my lifetime” înseamnă…", o: ["în viața mea", "azi", "mâine", "săptămâna asta"], a: 0, e: "Lifetime."}
-- {id: "e9e-m2", at: scopuri, sec: scopuri, t: mcq, q: "„This year” înseamnă…", o: ["anul acesta", "anul trecut", "mâine", "azi"], a: 0, e: "This year."}
+- {id: "e9e-m1", at: scopuri, sec: scopuri, t: mcq, q: "„In my lifetime” înseamnă…", o: ["în viața mea", "azi", "mâine", "săptămâna asta"], a: 0, e: "*In my lifetime* = în viața mea.", g: {1: "Azi e *today*. *Life* înseamnă viață."}}
+- {id: "e9e-m2", at: scopuri, sec: scopuri, t: mcq, q: "„This year” înseamnă…", o: ["anul acesta", "anul trecut", "mâine", "azi"], a: 0, e: "*This year* = anul acesta."}
 - {id: "e9e-m3", at: cum, sec: cum, t: mcq, q: "„How are you going to do it?” întreabă…", o: ["cum", "când", "unde", "cine"], a: 0, e: "Cum."}
-- {id: "e9e-m4", at: cum, sec: cum, t: mcq, q: "„I'm not going to watch TV” înseamnă…", o: ["nu am de gând să mă uit la TV", "mă uit la TV", "m-am uitat", "mă voi uita mâine"], a: 0, e: "Not going to."}
+- {id: "e9e-m4", at: cum, sec: cum, t: mcq, q: "„I'm not going to watch TV” înseamnă…", o: ["nu am de gând să mă uit la TV", "mă uit la TV", "m-am uitat", "mă voi uita mâine"], a: 0, e: "*I'm not going to watch TV* = nu am de gând să mă uit la TV.", g: {1: "*Not* e ușor de sărit. Propoziția e negativă."}}
 - {id: "e9e-m5", at: sentimente, sec: sentimente, t: mcq, q: "Ce te ajută să atingi un scop mare?", o: ["scopuri mici, pe rând", "să nu faci nimic", "să aștepți", "să renunți"], a: 0, e: "Pas cu pas."}
-- {id: "e9e-m6", at: sentimente, sec: sentimente, t: mcq, q: "„That sounds good.” exprimă…", o: ["aprobare", "refuz", "întrebare", "ordin"], a: 0, e: "Aprobare."}
+- {id: "e9e-m6", at: sentimente, sec: sentimente, t: mcq, q: "„That sounds good.” exprimă…", o: ["aprobare", "refuz", "întrebare", "ordin"], a: 0, e: "*That sounds good* exprimă aprobare."}
 - {id: "e9e-1", at: final, sec: scopuri, t: match, q: "Potrivește.", pairs: [["today", "azi"], ["this week", "săptămâna asta"], ["this year", "anul acesta"], ["in my lifetime", "în viața mea"]], e: "Perioade."}
-- {id: "e9e-2", at: final, sec: cum, t: mcq, q: "Completează: „I'm going ___ study.”", o: ["to", "for", "at", "of"], a: 0, e: "Going to."}
-- {id: "e9e-3", at: final, sec: cum, t: tf, q: "„I'm going to start as soon as I get home” e un plan.", a: true, e: "Plan."}
+- {id: "e9e-2", at: final, sec: cum, t: mcq, q: "Completează: „I'm going ___ study.”", o: ["to", "for", "at", "of"], a: 0, e: "*I'm going to study.*", g: {1: "În română spui „pentru a”, dar expresia e *going* + altă particulă + verb."}}
+- {id: "e9e-3", at: final, sec: cum, t: tf, q: "„I'm going to start as soon as I get home” e un plan.", a: true, e: "*I'm going to* spune ce ai hotărât să faci."}
 - {id: "e9e-4", at: final, sec: sentimente, t: mcq, q: "Un scop precis este…", o: ["mai ușor de urmat", "mai greu de urmat", "inutil", "periculos"], a: 0, e: "Precis."}
-- {id: "e9e-5", at: final, sec: cum, t: mcq, q: "Cum spui „Nu am de gând să stau târziu”?", o: ["I'm not going to stay up late.", "I don't going stay.", "I not going stay.", "I am no going."], a: 0, e: "Not going to."}
+- {id: "e9e-5", at: final, sec: cum, t: mcq, q: "Cum spui „Nu am de gând să stau târziu”?", o: ["I'm not going to stay up late.", "I don't going stay.", "I not going stay.", "I am no going."], a: 0, e: "*I'm not going to* + verb = nu am de gând să.", g: {1: "*Going* cere *be*, nu *do*. Mai lipsește și *to*."}}
 - {id: "e9e-6", at: final, sec: scopuri, t: tf, q: "„I want to tidy my room by Friday” e un scop pentru săptămâna asta.", a: true, e: "This week."}
-- {id: "e9e-7", at: final, sec: sentimente, t: mcq, q: "„Goals” înseamnă…", o: ["scopuri", "jocuri", "cărți", "teste"], a: 0, e: "Goals."}
+- {id: "e9e-7", at: final, sec: sentimente, t: mcq, q: "„Goals” înseamnă…", o: ["scopuri", "jocuri", "cărți", "teste"], a: 0, e: "*Goals* = scopuri."}

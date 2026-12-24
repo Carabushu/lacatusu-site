@@ -98,16 +98,16 @@ linkuri_subsol:
 - [future-forms.html, "Lecția anterioară: Grammar: Future forms (1)"]
 - [personal-goals.html, "Lecția următoare: Self-esteem: Personal goals"]
 intrebari:
-- {id: "e9d-m1", at: expresii, sec: expresii, t: mcq, q: "„The day after tomorrow” înseamnă…", o: ["poimâine", "ieri", "mâine", "azi"], a: 0, e: "Poimâine."}
-- {id: "e9d-m2", at: expresii, sec: expresii, t: mcq, q: "„Later today” înseamnă…", o: ["mai târziu azi", "ieri", "în două zile", "mereu"], a: 0, e: "Later today."}
-- {id: "e9d-m3", at: expresii, sec: expresii, t: mcq, q: "„Before too long” înseamnă…", o: ["în curând", "niciodată", "de ieri", "totdeauna"], a: 0, e: "Curând."}
-- {id: "e9d-m4", at: expresii, sec: expresii, t: mcq, q: "„Four years from now” înseamnă…", o: ["peste patru ani", "acum patru ani", "în fiecare an", "patru luni"], a: 0, e: "From now = de acum."}
+- {id: "e9d-m1", at: expresii, sec: expresii, t: mcq, q: "„The day after tomorrow” înseamnă…", o: ["poimâine", "ieri", "mâine", "azi"], a: 0, e: "*The day after tomorrow* = poimâine.", g: {2: "Mâine e *tomorrow*. *The day after* mai adaugă o zi."}}
+- {id: "e9d-m2", at: expresii, sec: expresii, t: mcq, q: "„Later today” înseamnă…", o: ["mai târziu azi", "ieri", "în două zile", "mereu"], a: 0, e: "*Later today* = mai târziu azi."}
+- {id: "e9d-m3", at: expresii, sec: expresii, t: mcq, q: "„Before too long” înseamnă…", o: ["în curând", "niciodată", "de ieri", "totdeauna"], a: 0, e: "*Before too long* = în curând.", g: {1: "*Before too long* înseamnă „nu peste mult timp”."}}
+- {id: "e9d-m4", at: expresii, sec: expresii, t: mcq, q: "„Four years from now” înseamnă…", o: ["peste patru ani", "acum patru ani", "în fiecare an", "patru luni"], a: 0, e: "From now = de acum.", g: {1: "„Acum patru ani” e *four years ago*. *From now* merge înainte, spre viitor."}}
 - {id: "e9d-m5", at: ordine, sec: ordine, t: mcq, q: "Care e cea mai apropiată?", o: ["later today", "four years from now", "in two weeks' time", "next weekend"], a: 0, e: "Azi."}
 - {id: "e9d-m6", at: ordine, sec: ordine, t: mcq, q: "Care e cea mai îndepărtată?", o: ["four years from now", "tomorrow morning", "later today", "the day after tomorrow"], a: 0, e: "Patru ani."}
 - {id: "e9d-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["tomorrow", "mâine"], ["next weekend", "weekendul viitor"], ["in the near future", "în viitorul apropiat"], ["later today", "mai târziu azi"]], e: "Expresii."}
-- {id: "e9d-2", at: final, sec: folosire, t: mcq, q: "„I think robots will clean our houses ___.”", o: ["in the near future", "yesterday", "last year", "ago"], a: 0, e: "Predicție."}
-- {id: "e9d-3", at: final, sec: expresii, t: tf, q: "„The week after next” înseamnă săptămâna viitoare.", a: false, e: "E peste două săptămâni."}
-- {id: "e9d-4", at: final, sec: folosire, t: mcq, q: "„___ two weeks' time” se completează cu…", o: ["In", "At", "On", "By day"], a: 0, e: "In."}
-- {id: "e9d-5", at: final, sec: folosire, t: mcq, q: "Azi e luni. „The day after tomorrow” e…", o: ["miercuri", "marți", "joi", "duminică"], a: 0, e: "Miercuri."}
-- {id: "e9d-6", at: final, sec: folosire, t: mcq, q: "„In the long run” înseamnă…", o: ["pe termen lung", "mâine", "imediat", "ieri"], a: 0, e: "Termen lung."}
+- {id: "e9d-2", at: final, sec: folosire, t: mcq, q: "„I think robots will clean our houses ___.”", o: ["in the near future", "yesterday", "last year", "ago"], a: 0, e: "*I think robots will clean our houses in the near future.* Predicție.", g: {3: "*Ago* și *last* privesc spre trecut. *Will* arată viitorul."}}
+- {id: "e9d-3", at: final, sec: expresii, t: tf, q: "„The week after next” înseamnă săptămâna viitoare.", a: false, e: "E peste două săptămâni.", g: "Săptămâna viitoare e *next week*. *After next* mai sare una."}
+- {id: "e9d-4", at: final, sec: folosire, t: mcq, q: "„___ two weeks' time” se completează cu…", o: ["In", "At", "On", "By day"], a: 0, e: "*In two weeks' time* = peste două săptămâni.", g: {1: "*At* merge cu ore, *on* cu zile. Pentru „peste două săptămâni” e altă prepoziție.", 2: "*At* merge cu ore, *on* cu zile. Pentru „peste două săptămâni” e altă prepoziție."}}
+- {id: "e9d-5", at: final, sec: folosire, t: mcq, q: "Azi e luni. „The day after tomorrow” e…", o: ["miercuri", "marți", "joi", "duminică"], a: 0, e: "Miercuri.", g: {1: "Marți e *tomorrow*. *The day after* mai adaugă o zi."}}
+- {id: "e9d-6", at: final, sec: folosire, t: mcq, q: "„In the long run” înseamnă…", o: ["pe termen lung", "mâine", "imediat", "ieri"], a: 0, e: "*In the long run* = pe termen lung."}
 - {id: "e9d-7", at: final, sec: folosire, t: tf, q: "„In two weeks' time” se scrie cu apostrof după weeks.", a: true, e: "weeks' time."}

@@ -101,17 +101,17 @@ linkuri_subsol:
 - [will-wont.html, "Lecția anterioară: Grammar: will / won't for predictions"]
 - [getting-help.html, "Lecția următoare: Self-esteem: Getting help"]
 intrebari:
-- {id: "e7d-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„Elbow” înseamnă…", o: ["cot", "umăr", "genunchi", "gleznă"], a: 0, e: "Elbow."}
-- {id: "e7d-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Throat” înseamnă…", o: ["gât (interior)", "spate", "stomac", "genunchi"], a: 0, e: "Throat."}
+- {id: "e7d-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„Elbow” înseamnă…", o: ["cot", "umăr", "genunchi", "gleznă"], a: 0, e: "*Elbow* = cot.", g: {2: "Genunchiul e *knee*. *Elbow* e la braț."}}
+- {id: "e7d-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Throat” înseamnă…", o: ["gât (interior)", "spate", "stomac", "genunchi"], a: 0, e: "*Throat* = gât (interior)."}
 - {id: "e7d-m3", at: ache, sec: ache, t: mcq, q: "„Toothache” înseamnă…", o: ["durere de dinți", "durere de cap", "durere de ureche", "durere de spate"], a: 0, e: "Tooth = dinte."}
-- {id: "e7d-m4", at: ache, sec: ache, t: mcq, q: "Cum spui „mă doare umărul”?", o: ["My shoulder hurts.", "My shoulder ache.", "I hurt shoulder.", "Shoulder hurts me."], a: 0, e: "My … hurts."}
-- {id: "e7d-m5", at: test, sec: test, t: mcq, q: "„He sprained his ___.”", o: ["ankle", "stomach ache", "toothache", "hair"], a: 0, e: "Sprained his ankle."}
-- {id: "e7d-m6", at: test, sec: test, t: mcq, q: "„I've got a ___. I think it was something I ate.”", o: ["stomach ache", "shoulder", "knee", "elbow"], a: 0, e: "Stomach ache."}
+- {id: "e7d-m4", at: ache, sec: ache, t: mcq, q: "Cum spui „mă doare umărul”?", o: ["My shoulder hurts.", "My shoulder ache.", "I hurt shoulder.", "Shoulder hurts me."], a: 0, e: "My … hurts.", g: {1: "*Ache* nu merge cu *my shoulder* fără *-s*, iar uzual se spune cu *hurt*.", 2: "În română „mă doare” începe cu mine. În engleză partea corpului e subiectul.", 3: "Ai tradus „mă”. În engleză nu se pune *me*, ci *my* înaintea părții corpului."}}
+- {id: "e7d-m5", at: test, sec: test, t: mcq, q: "„He sprained his ___.”", o: ["ankle", "stomach ache", "toothache", "hair"], a: 0, e: "*He sprained his ankle.*"}
+- {id: "e7d-m6", at: test, sec: test, t: mcq, q: "„I've got a ___. I think it was something I ate.”", o: ["stomach ache", "shoulder", "knee", "elbow"], a: 0, e: "*I've got a stomach ache. I think it was something I ate.*"}
 - {id: "e7d-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["ankle", "gleznă"], ["neck", "gât (exterior)"], ["shoulder", "umăr"], ["knees", "genunchi"]], e: "Corp."}
-- {id: "e7d-2", at: final, sec: cuvinte, t: mcq, q: "„Back” înseamnă…", o: ["spate", "piept", "picior", "deget"], a: 0, e: "Back."}
+- {id: "e7d-2", at: final, sec: cuvinte, t: mcq, q: "„Back” înseamnă…", o: ["spate", "piept", "picior", "deget"], a: 0, e: "*Back* = spate."}
 - {id: "e7d-3", at: final, sec: ache, t: mcq, q: "Cuvântul pentru durere de cap:", o: ["headache", "toothache", "earache", "backache"], a: 0, e: "Headache."}
 - {id: "e7d-4", at: final, sec: ache, t: tf, q: "„Does it hurt?” înseamnă „Te doare?”.", a: true, e: "Hurt = a durea."}
 - {id: "e7d-5", at: final, sec: ache, t: mcq, q: "„Earache” este durere de…", o: ["ureche", "ochi", "mână", "picior"], a: 0, e: "Ear."}
-- {id: "e7d-6", at: final, sec: test, t: mcq, q: "„Sprain” înseamnă…", o: ["a scrânti", "a tăia", "a fura", "a lovi"], a: 0, e: "Sprain."}
-- {id: "e7d-7", at: final, sec: test, t: tf, q: "„Neck” și „throat” sunt același lucru.", a: false, e: "Neck = exterior; throat = interior."}
-- {id: "e7d-8", at: final, sec: test, t: mcq, q: "„I always sleep on my ___.”", o: ["back", "knee", "elbow", "throat"], a: 0, e: "Sleep on my back."}
+- {id: "e7d-6", at: final, sec: test, t: mcq, q: "„Sprain” înseamnă…", o: ["a scrânti", "a tăia", "a fura", "a lovi"], a: 0, e: "*Sprain* = a scrânti.", g: {1: "A tăia e *cut*. *Sprain* se întâmplă când calci strâmb."}}
+- {id: "e7d-7", at: final, sec: test, t: tf, q: "„Neck” și „throat” sunt același lucru.", a: false, e: "Neck = exterior; throat = interior.", g: "Ambele se traduc „gât”. *Neck* se vede din afară, *throat* te doare când răcești."}
+- {id: "e7d-8", at: final, sec: test, t: mcq, q: "„I always sleep on my ___.”", o: ["back", "knee", "elbow", "throat"], a: 0, e: "*I always sleep on my back.*"}

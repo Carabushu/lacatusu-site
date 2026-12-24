@@ -98,13 +98,13 @@ linkuri_subsol:
   - 'Lecția următoare: Get it right: future continuous'
 intrebari:
 - {id: e10pr-m1, at: ton, sec: ton, t: mcq, q: Voce care încurajează…, o: [caldă și expresivă, plată, foarte tare, șoptită], a: 0, e: Caldă.}
-- {id: e10pr-m2, at: ton, sec: ton, t: mcq, q: Accentuezi…, o: [cuvintele-cheie, toate cuvintele, niciunul, doar prepozițiile], a: 0, e: Cuvintele-cheie.}
+- {id: e10pr-m2, at: ton, sec: ton, t: mcq, q: Accentuezi…, o: [cuvintele-cheie, toate cuvintele, niciunul, doar prepozițiile], a: 0, e: Cuvintele-cheie., g: {1: "Dacă apeși pe toate, niciunul nu mai iese în evidență."}}
 - {id: e10pr-m3, at: ton, sec: ton, t: mcq, q: O voce plată sună…, o: [plictisit, entuziasmat, politicos, furios], a: 0, e: Plictisit.}
 - {id: e10pr-m4, at: exersare, sec: exersare, t: mcq, q: În „I know you CAN do it” accentuezi…, o: [can, it, you, do], a: 0, e: Arată încredere.}
 - {id: e10pr-m5, at: exersare, sec: exersare, t: mcq, q: Încurajarea se spune de obicei…, o: [mai încet și cald, foarte repede, ca un strigăt, fără pauze], a: 0, e: Cald.}
 - {id: e10pr-m6, at: test, sec: test, t: mcq, q: Pe hârtie arăți vocea cu…, o: [săgeți, ghilimele, cifre, litere mari], a: 0, e: Săgeți.}
 - {id: e10pr-1, at: final, sec: ton, t: mcq, q: 'Care voce încurajează bine?', o: ['caldă, cu accent pe cuvântul-cheie', plată, foarte repede, fără accent], a: 0, e: Caldă.}
-- {id: e10pr-2, at: final, sec: ton, t: tf, q: Vocea plată arată interes., a: false, e: Sună plictisit.}
+- {id: e10pr-2, at: final, sec: ton, t: tf, q: Vocea plată arată interes., a: false, e: Sună plictisit., g: "Vocea plată sună ca și cum nu ți-ar păsa, oricât de frumoase sunt cuvintele."}
 - {id: e10pr-3, at: final, sec: exersare, t: mcq, q: „Don’t let it get you DOWN.” Accentul cade pe…, o: [down, don’t, let, get], a: 0, e: Down.}
 - {id: e10pr-4, at: final, sec: exersare, t: mcq, q: „It’ll be all RIGHT!” arată…, o: [liniște, supărare, plictiseală, furie], a: 0, e: Liniștire.}
 - {id: e10pr-5, at: final, sec: test, t: tf, q: Pe hârtie intonația se arată cu săgeți., a: true, e: Da.}

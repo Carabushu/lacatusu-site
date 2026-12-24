@@ -97,16 +97,16 @@ linkuri_subsol:
 - - future-bodies-recap.html
   - 'Lecția următoare: Recapitulare: Future bodies'
 intrebari:
-- {id: e7gr-m1, at: regula, sec: regula, t: mcq, q: „I think it ___ be hot tomorrow.”, o: [will, is, am, are], a: 0, e: Părere → will.}
-- {id: e7gr-m2, at: regula, sec: regula, t: mcq, q: Pentru un plan cu bilet folosim…, o: [present continuous, will, past simple, nimic], a: 0, e: Aranjament.}
+- {id: e7gr-m1, at: regula, sec: regula, t: mcq, q: „I think it ___ be hot tomorrow.”, o: [will, is, am, are], a: 0, e: "*I think it will be hot tomorrow.* Părere → will.", g: {1: "Urmează *be*, forma simplă. Înaintea ei stă un verb modal.", 3: "Urmează *be*, forma simplă. Înaintea ei stă un verb modal."}}
+- {id: e7gr-m2, at: regula, sec: regula, t: mcq, q: Pentru un plan cu bilet folosim…, o: [present continuous, will, past simple, nimic], a: 0, e: "Biletul e cumpărat, deci planul e stabilit: *I'm going to a concert on Saturday.*", g: {1: "*Will* e pentru predicții și decizii pe loc. Cu biletul în mână, totul e stabilit."}}
 - {id: e7gr-m3, at: regula, sec: regula, t: mcq, q: „won’t” e forma negativă de…, o: [will, be, do, can], a: 0, e: Won’t = will not.}
-- {id: e7gr-m4, at: exersare, sec: exersare, t: mcq, q: „We ___ on Saturday. The taxi is booked.”, o: [are leaving, will leave, leave, left], a: 0, e: Plan stabilit.}
-- {id: e7gr-m5, at: exersare, sec: exersare, t: mcq, q: „I’m sure you ___ do well in the test.”, o: [will, are, am, is], a: 0, e: Predicție.}
-- {id: e7gr-m6, at: test, sec: test, t: mcq, q: După „I think” alegem de obicei…, o: [will, present continuous, past simple, had], a: 0, e: I think + will.}
-- {id: e7gr-1, at: final, sec: regula, t: mcq, q: „I’m sure it ___ rain tomorrow.”, o: [won’t, isn’t, doesn’t, am not], a: 0, e: Predicție negativă.}
-- {id: e7gr-2, at: final, sec: regula, t: tf, q: Present continuous poate arăta un plan stabilit., a: true, e: Da.}
-- {id: e7gr-3, at: final, sec: exersare, t: mcq, q: 'Cu bilet pentru sâmbătă: „I ___ to a concert on Saturday.”', o: [’m going, will to go, go, went], a: 0, e: Plan stabilit.}
-- {id: e7gr-4, at: final, sec: exersare, t: mcq, q: 'Corect:', o: [I’m sure you’ll do well., I’m sure you are doing well next week., I’m sure you do well next week., I’m sure you did well next week.], a: 0, e: Predicție → will.}
-- {id: e7gr-5, at: final, sec: test, t: tf, q: „I will go to a party on Saturday” e cea mai bună variantă când invitația e deja primită., a: false, e: 'Mai bine: I’m going.'}
+- {id: e7gr-m4, at: exersare, sec: exersare, t: mcq, q: „We ___ on Saturday. The taxi is booked.”, o: [are leaving, will leave, leave, left], a: 0, e: "*We are leaving on Saturday. The taxi is booked.* Plan stabilit.", g: {1: "*Will* ar fi o decizie pe loc. Taxiul e deja rezervat."}}
+- {id: e7gr-m5, at: exersare, sec: exersare, t: mcq, q: „I’m sure you ___ do well in the test.”, o: [will, are, am, is], a: 0, e: "*I’m sure you will do well in the test.* Predicție.", g: {1: "*Are* cere *-ing*. Aici urmează verbul simplu, *do*."}}
+- {id: e7gr-m6, at: test, sec: test, t: mcq, q: După „I think” alegem de obicei…, o: [will, present continuous, past simple, had], a: 0, e: "*I think* introduce o părere despre viitor: *I think it will rain.*", g: {1: "Forma cu *-ing* e pentru planuri stabilite. *I think* introduce o părere."}}
+- {id: e7gr-1, at: final, sec: regula, t: mcq, q: „I’m sure it ___ rain tomorrow.”, o: [won’t, isn’t, doesn’t, am not], a: 0, e: "*I’m sure it won’t rain tomorrow.* Predicție negativă.", g: {1: "*Isn't* cere *-ing*. Aici urmează verbul simplu.", 2: "*Doesn't* e pentru prezent, pentru obiceiuri. *Tomorrow* cere viitorul."}}
+- {id: e7gr-2, at: final, sec: regula, t: tf, q: Present continuous poate arăta un plan stabilit., a: true, e: "Biletul e cumpărat, deci planul e stabilit: *I'm going to a concert on Saturday.*"}
+- {id: e7gr-3, at: final, sec: exersare, t: mcq, q: 'Cu bilet pentru sâmbătă: „I ___ to a concert on Saturday.”', o: [’m going, will to go, go, went], a: 0, e: "*I’m going to a concert on Saturday.* Plan stabilit.", g: {1: "După *will* nu se pune *to*, iar biletul arată un plan deja stabilit."}}
+- {id: e7gr-4, at: final, sec: exersare, t: mcq, q: 'Corect:', o: [I’m sure you’ll do well., I’m sure you are doing well next week., I’m sure you do well next week., I’m sure you did well next week.], a: 0, e: "Nu știi sigur, doar prezici: *I'm sure you'll do well.*", g: {1: "Forma cu *-ing* arată un plan stabilit. Nota la test e doar o predicție."}}
+- {id: e7gr-5, at: final, sec: test, t: tf, q: „I will go to a party on Saturday” e cea mai bună variantă când invitația e deja primită., a: false, e: "Planul e deja stabilit, deci sună mai bine *I'm going to a party on Saturday.*", g: "Cu invitația primită, planul e stabilit. Atunci se potrivește mai bine forma cu *-ing*."}
 - {id: e7gr-6, at: final, sec: regula, t: match, q: Potrivește propoziția cu rolul ei., pairs: [[I’m sure you’ll win., predicție], [I’m meeting Mia at five., aranjament], [I’ll carry your bag!, decizie pe loc], [It won’t be easy., predicție negativă]], e: Roluri.}
-- {id: e7gr-7, at: final, sec: test, t: mcq, q: După will / won’t verbul este…, o: [la forma de bază, cu -ing, la trecut, cu -s], a: 0, e: Will + base form.}
+- {id: e7gr-7, at: final, sec: test, t: mcq, q: După will / won’t verbul este…, o: [la forma de bază, cu -ing, la trecut, cu -s], a: 0, e: "După *will* verbul rămâne simplu: *She will come*, *it won't rain*.", g: {3: "Verbele modale nu lasă *-s*, nici la *he* sau *she*.", 1: "*-ing* ar avea nevoie și de *be*."}}

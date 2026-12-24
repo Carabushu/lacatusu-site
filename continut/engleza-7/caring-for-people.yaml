@@ -88,16 +88,16 @@ linkuri_subsol:
 - [dry-bath-inventor.html, "Lecția anterioară: Reading: A young inventor"]
 - [have-to.html, "Lecția următoare: Grammar: have to / don't have to"]
 intrebari:
-- {id: "e1b-m1", at: valori, sec: valori, t: mcq, q: "„Caring about the environment” înseamnă…", o: ["îți pasă de mediu", "îți place cartea", "ești supărat", "mergi pe jos"], a: 0, e: "Environment."}
-- {id: "e1b-m2", at: valori, sec: valori, t: mcq, q: "„Appearance” înseamnă…", o: ["aspect", "ajutor", "mediu", "muncă"], a: 0, e: "Appearance."}
+- {id: "e1b-m1", at: valori, sec: valori, t: mcq, q: "„Caring about the environment” înseamnă…", o: ["îți pasă de mediu", "îți place cartea", "ești supărat", "mergi pe jos"], a: 0, e: "*Caring about the environment* = îți pasă de mediu."}
+- {id: "e1b-m2", at: valori, sec: valori, t: mcq, q: "„Appearance” înseamnă…", o: ["aspect", "ajutor", "mediu", "muncă"], a: 0, e: "*Appearance* = aspect."}
 - {id: "e1b-m3", at: intrebari, sec: intrebari, t: mcq, q: "„Are you cold? I can give you my jumper.” arată grijă pentru…", o: ["alți oameni", "mediu", "muncă", "aspect"], a: 0, e: "Other people."}
-- {id: "e1b-m4", at: intrebari, sec: intrebari, t: mcq, q: "„She cares about her work” înseamnă…", o: ["îi pasă de muncă", "nu-i pasă", "e obosită", "a plecat"], a: 0, e: "Work."}
-- {id: "e1b-m5", at: tu, sec: tu, t: mcq, q: "Completează: „He ___ about the environment.”", o: ["cares", "care", "caring", "cared not"], a: 0, e: "Cares."}
+- {id: "e1b-m4", at: intrebari, sec: intrebari, t: mcq, q: "„She cares about her work” înseamnă…", o: ["îi pasă de muncă", "nu-i pasă", "e obosită", "a plecat"], a: 0, e: "*She cares about her work* = îi pasă de muncă."}
+- {id: "e1b-m5", at: tu, sec: tu, t: mcq, q: "Completează: „He ___ about the environment.”", o: ["cares", "care", "caring", "cared not"], a: 0, e: "*He cares about the environment.*", g: {1: "Subiectul e *he*, la present simple. Ce primește verbul la persoana a III-a?", 2: "Subiectul e *he*, la present simple. Ce primește verbul la persoana a III-a?", 3: "Trecutul negativ s-ar face cu *didn't*. Aici e prezent, afirmativ."}}
 - {id: "e1b-m6", at: tu, sec: tu, t: mcq, q: "Ce faci când îți pasă de mediu?", o: ["reciclezi", "arunci peste tot", "lași apa deschisă", "tai copacii"], a: 0, e: "Recycle."}
 - {id: "e1b-1", at: final, sec: valori, t: match, q: "Potrivește.", pairs: [["environment", "mediu"], ["appearance", "aspect"], ["quality", "calitate"], ["care about", "a-ți păsa de"]], e: "Cuvinte."}
 - {id: "e1b-2", at: final, sec: valori, t: tf, q: "Să-ți pese de aspectul tău e și el o valoare.", a: true, e: "Da."}
-- {id: "e1b-3", at: final, sec: intrebari, t: mcq, q: "„Does he care about other people?”", o: ["Yes, he does.", "Yes, he do.", "Yes, he is.", "No, he not."], a: 0, e: "Does."}
-- {id: "e1b-4", at: final, sec: intrebari, t: mcq, q: "Cum răspunzi: „Does she care about the environment?” (da)", o: ["Yes, she does.", "Yes, she cares.", "Yes, she is.", "Yes, she has."], a: 0, e: "Does."}
+- {id: "e1b-3", at: final, sec: intrebari, t: mcq, q: "„Does he care about other people?”", o: ["Yes, he does.", "Yes, he do.", "Yes, he is.", "No, he not."], a: 0, e: "Răspunsul scurt repetă auxiliarul din întrebare: *Does he…? Yes, he does.*", g: {1: "*Do* merge cu *I*, *you*, *we*, *they*. Pentru *he* are altă formă.", 2: "Întrebarea începe cu *Does*, nu cu *Is*. Răspunsul scurt repetă același cuvânt."}}
+- {id: "e1b-4", at: final, sec: intrebari, t: mcq, q: "Cum răspunzi: „Does she care about the environment?” (da)", o: ["Yes, she does.", "Yes, she cares.", "Yes, she is.", "Yes, she has."], a: 0, e: "Răspunsul scurt repetă auxiliarul din întrebare: *Does he…? Yes, he does.*", g: {2: "Întrebarea începe cu *Does*, nu cu *Is*. Răspunsul scurt repetă același cuvânt.", 1: "În răspunsul scurt nu repeți verbul, ci auxiliarul din întrebare.", 3: "*Has* nu apare în întrebare. Răspunsul scurt repetă auxiliarul ei."}}
 - {id: "e1b-5", at: final, sec: tu, t: tf, q: "„I care about my work” înseamnă că îți pasă de calitatea muncii.", a: true, e: "Da."}
 - {id: "e1b-6", at: final, sec: valori, t: mcq, q: "„Switch off the radio, please” arată grijă pentru…", o: ["alt om", "mediu", "aspect", "muncă"], a: 0, e: "Respect."}
-- {id: "e1b-7", at: final, sec: tu, t: mcq, q: "„Environment” înseamnă…", o: ["mediu", "educație", "examen", "mașină"], a: 0, e: "Environment."}
+- {id: "e1b-7", at: final, sec: tu, t: mcq, q: "„Environment” înseamnă…", o: ["mediu", "educație", "examen", "mașină"], a: 0, e: "*Environment* = mediu."}

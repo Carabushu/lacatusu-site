@@ -135,6 +135,7 @@ intrebari:
   at: expr
   sec: expr
   t: mcq
+  g: {1: "Certitudinea e *I'm sure*. *Maybe* înseamnă poate."}
   q: „Maybe” exprimă…
   o:
   - nesiguranță
@@ -147,6 +148,7 @@ intrebari:
   at: expr
   sec: expr
   t: mcq
+  g: {1: "Aceasta arată siguranță totală. Caută una care lasă loc de îndoială.", 2: "Aceasta arată siguranță totală. Caută una care lasă loc de îndoială."}
   q: Care expresie arată siguranță medie?
   o:
   - I think it’s probably …
@@ -171,6 +173,7 @@ intrebari:
   at: text
   sec: text
   t: mcq
+  g: {1: "Concluzia vine la final. La început cititorul află faptele."}
   q: Paragraful 1 spune de obicei…
   o:
   - ce s-a întâmplat
@@ -210,6 +213,7 @@ intrebari:
   at: final
   sec: expr
   t: mcq
+  g: {1: "*Definitely* și *certainly* arată siguranță totală. Caută cuvântul pentru „poate”.", 3: "*Definitely* și *certainly* arată siguranță totală. Caută cuvântul pentru „poate”."}
   q: Care frază exprimă nesiguranță?
   o:
   - It might be a prank.
@@ -241,6 +245,7 @@ intrebari:
   at: final
   sec: text
   t: tf
+  g: "Un mister poate rămâne fără răspuns. Autorul dă explicații și o părere."
   q: Într-un articol despre un mister dai întotdeauna răspunsul exact.
   a: false
   e: Misterele pot rămâne nelămurite.

@@ -85,13 +85,13 @@ intrebari:
 - {id: "e2a-m1", at: povesti, sec: povesti, t: mcq, q: "Cine a ajuns pe K2 în 2011?", o: ["Gerlinde Kaltenbrunner", "Derek Redmond", "Fredrik Ericsson", "Jim Redmond"], a: 0, e: "Gerlinde."}
 - {id: "e2a-m2", at: povesti, sec: povesti, t: mcq, q: "Cine l-a ajutat pe Derek Redmond?", o: ["tatăl lui", "antrenorul", "un medic", "un concurent"], a: 0, e: "Jim."}
 - {id: "e2a-m3", at: corecteaza, sec: corecteaza, t: mcq, q: "Derek a alergat în cursa de…", o: ["400 m", "200 m", "100 m", "1500 m"], a: 0, e: "400 m."}
-- {id: "e2a-m4", at: corecteaza, sec: corecteaza, t: mcq, q: "„Slip” înseamnă…", o: ["a aluneca", "a urca", "a zbura", "a dormi"], a: 0, e: "Slip."}
-- {id: "e2a-m5", at: azi, sec: azi, t: mcq, q: "K2 se află la granița dintre…", o: ["Pakistan și China", "Nepal și India", "Italia și Elveția", "Franța și Spania"], a: 0, e: "Karakoram."}
+- {id: "e2a-m4", at: corecteaza, sec: corecteaza, t: mcq, q: "„Slip” înseamnă…", o: ["a aluneca", "a urca", "a zbura", "a dormi"], a: 0, e: "*Slip* = a aluneca."}
+- {id: "e2a-m5", at: azi, sec: azi, t: mcq, q: "K2 se află la granița dintre…", o: ["Pakistan și China", "Nepal și India", "Italia și Elveția", "Franța și Spania"], a: 0, e: "Karakoram.", g: {1: "Acolo e Everest. K2 e mai la vest."}}
 - {id: "e2a-m6", at: azi, sec: azi, t: mcq, q: "Gerlinde a ajuns pe vârful K2 în…", o: ["2011", "2001", "2021", "1991"], a: 0, e: "2011."}
 - {id: "e2a-1", at: final, sec: povesti, t: match, q: "Potrivește.", pairs: [["injury", "accidentare"], ["crowd", "mulțime"], ["track", "pistă"], ["give up", "a renunța"]], e: "Cuvinte."}
-- {id: "e2a-2", at: final, sec: povesti, t: tf, q: "Derek Redmond a abandonat fără să mai încerce.", a: false, e: "A continuat."}
-- {id: "e2a-3", at: final, sec: corecteaza, t: mcq, q: "„Keep going” înseamnă…", o: ["a continua", "a pleca", "a dormi", "a striga"], a: 0, e: "Keep going."}
-- {id: "e2a-4", at: final, sec: azi, t: mcq, q: "Manualul spune că K2 e în…", o: ["Nepal (greșit)", "Pakistan", "China", "Anglia"], a: 0, e: "Manualul greșește."}
+- {id: "e2a-2", at: final, sec: povesti, t: tf, q: "Derek Redmond a abandonat fără să mai încerce.", a: false, e: "A continuat.", g: "S-a oprit din cauza durerii, dar s-a ridicat și a mers mai departe."}
+- {id: "e2a-3", at: final, sec: corecteaza, t: mcq, q: "„Keep going” înseamnă…", o: ["a continua", "a pleca", "a dormi", "a striga"], a: 0, e: "*Keep going* = a continua."}
+- {id: "e2a-4", at: final, sec: azi, t: mcq, q: "Manualul spune că K2 e în…", o: ["Nepal (greșit)", "Pakistan", "China", "Anglia"], a: 0, e: "Manualul greșește.", g: {1: "Acolo este de fapt, la granița cu China. Întrebarea cere ce scrie greșit în manual."}}
 - {id: "e2a-5", at: final, sec: azi, t: tf, q: "Gerlinde a urcat pe K2 în 2011, la a șaptea expediție.", a: true, e: "Da."}
 - {id: "e2a-6", at: final, sec: povesti, t: mcq, q: "Fredrik Ericsson a murit în…", o: ["2010", "2020", "1992", "1908"], a: 0, e: "2010."}
 - {id: "e2a-7", at: final, sec: corecteaza, t: mcq, q: "Derek și tatăl lui au trecut linia de finiș…", o: ["împreună", "separat", "niciodată", "a doua zi"], a: 0, e: "Together."}

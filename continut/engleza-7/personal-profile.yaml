@@ -95,13 +95,13 @@ intrebari:
 - {id: "e3l-m1", at: model, sec: model, t: mcq, q: "Unde s-a născut Alex?", o: ["în Italia", "în Peru", "în Spania", "în Germania"], a: 0, e: "Italy."}
 - {id: "e3l-m2", at: model, sec: model, t: mcq, q: "Cu ce călătorește Alex?", o: ["autobuz și barcă", "avion", "metrou", "mașină"], a: 0, e: "Bus."}
 - {id: "e3l-m3", at: structura, sec: structura, t: mcq, q: "Paragraful 3 e despre…", o: ["planuri", "naștere", "locuință", "vacanță"], a: 0, e: "Plans."}
-- {id: "e3l-m4", at: structura, sec: structura, t: mcq, q: "„in” se folosește cu…", o: ["an", "ora exactă", "aceeași zi", "ieri"], a: 0, e: "In."}
+- {id: "e3l-m4", at: structura, sec: structura, t: mcq, q: "„in” se folosește cu…", o: ["an", "ora exactă", "aceeași zi", "ieri"], a: 0, e: "In.", g: {1: "Ora exactă merge cu *at*. *In* merge cu ceva mai lung."}}
 - {id: "e3l-m5", at: scrie, sec: scrie, t: mcq, q: "Cât ar trebui să fie profilul?", o: ["~80 de cuvinte", "5", "1000", "2"], a: 0, e: "80."}
 - {id: "e3l-m6", at: scrie, sec: scrie, t: mcq, q: "Ce NU pui în profil?", o: ["adresa", "anul nașterii", "ce îți place", "planuri"], a: 0, e: "Adresa."}
 - {id: "e3l-1", at: final, sec: structura, t: match, q: "Potrivește.", pairs: [["in 1990", "an"], ["in July", "lună"], ["in Rome", "oraș"], ["in Peru", "țară"]], e: "In."}
 - {id: "e3l-2", at: final, sec: structura, t: tf, q: "Profilul are trei paragrafe.", a: true, e: "Da."}
-- {id: "e3l-3", at: final, sec: scrie, t: tf, q: "Pui în profil numele complet.", a: false, e: "Nu."}
-- {id: "e3l-4", at: final, sec: model, t: mcq, q: "„I worked at a school in Rome” e…", o: ["past simple", "present perfect", "future", "continuu"], a: 0, e: "Past simple."}
-- {id: "e3l-5", at: final, sec: model, t: mcq, q: "„I've learned a lot of Spanish” e…", o: ["present perfect", "past simple", "future", "imperativ"], a: 0, e: "Present perfect."}
+- {id: "e3l-3", at: final, sec: scrie, t: tf, q: "Pui în profil numele complet.", a: false, e: "Nu.", g: "Un profil îl pot citi și necunoscuții. Ajunge prenumele."}
+- {id: "e3l-4", at: final, sec: model, t: mcq, q: "„I worked at a school in Rome” e…", o: ["past simple", "present perfect", "future", "continuu"], a: 0, e: "*I worked at a school in Rome* e past simple.", g: {1: "Present perfect ar fi *I've worked*. Aici verbul e singur, cu *-ed*."}}
+- {id: "e3l-5", at: final, sec: model, t: mcq, q: "„I've learned a lot of Spanish” e…", o: ["present perfect", "past simple", "future", "imperativ"], a: 0, e: "*I've learned a lot of Spanish* e present perfect.", g: {1: "Past simple ar fi *I learned*. *'ve* schimbă timpul."}}
 - {id: "e3l-6", at: final, sec: model, t: tf, q: "Alex vrea să plece curând.", a: false, e: "Vrea să rămână."}
-- {id: "e3l-7", at: final, sec: structura, t: mcq, q: "„I was born ___ 1990.”", o: ["in", "at", "on", "of"], a: 0, e: "In."}
+- {id: "e3l-7", at: final, sec: structura, t: mcq, q: "„I was born ___ 1990.”", o: ["in", "at", "on", "of"], a: 0, e: "*I was born in 1990.*", g: {1: "*At* merge cu ora. 1990 e un an.", 2: "*On* merge cu o zi: *on 5 May*. Aici e doar anul."}}

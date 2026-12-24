@@ -88,17 +88,17 @@ linkuri_subsol:
 - [parts-of-the-body.html, "Lecția anterioară: Vocabulary: Parts of the body"]
 - [crazy-things.html, "Lecția următoare: Reading: Crazy things parents say"]
 intrebari:
-- {id: "e7e-m1", at: intrebari, sec: intrebari, t: mcq, q: "„Does it hurt?” înseamnă…", o: ["Te doare?", "Cine e?", "Ești bine?", "Unde ești?"], a: 0, e: "Hurt = a durea."}
-- {id: "e7e-m2", at: intrebari, sec: intrebari, t: mcq, q: "„What's the matter?”", o: ["Ce s-a întâmplat?", "Ce oră e?", "Cine ești?", "Unde mergi?"], a: 0, e: "Ce s-a întâmplat."}
+- {id: "e7e-m1", at: intrebari, sec: intrebari, t: mcq, q: "„Does it hurt?” înseamnă…", o: ["Te doare?", "Cine e?", "Ești bine?", "Unde ești?"], a: 0, e: "Hurt = a durea.", g: {2: "„Ești bine?” e *Are you OK?*. *Hurt* ține de durere."}}
+- {id: "e7e-m2", at: intrebari, sec: intrebari, t: mcq, q: "„What's the matter?”", o: ["Ce s-a întâmplat?", "Ce oră e?", "Cine ești?", "Unde mergi?"], a: 0, e: "*What's the matter?* întreabă ce problemă ai.", g: {1: "„Ce oră e?” e *What's the time?*. *Matter* înseamnă problemă."}}
 - {id: "e7e-m3", at: dialoguri, sec: dialoguri, t: mcq, q: "Cine a căzut de pe skateboard?", o: ["Lena", "Dan", "Ben", "Mum"], a: 0, e: "Lena."}
-- {id: "e7e-m4", at: dialoguri, sec: dialoguri, t: mcq, q: "Ce are Ben?", o: ["backache", "headache", "toothache", "earache"], a: 0, e: "Backache."}
+- {id: "e7e-m4", at: dialoguri, sec: dialoguri, t: mcq, q: "Ce are Ben?", o: ["backache", "headache", "toothache", "earache"], a: 0, e: "Backache.", g: {1: "*Head* înseamnă cap. Ben are altă problemă, la spate."}}
 - {id: "e7e-m5", at: ajutor, sec: ajutor, t: mcq, q: "Care atitudine e bună?", o: ["It's OK to get help.", "I never tell anyone.", "Doctors are bad.", "I don't want help."], a: 0, e: "Să ceri ajutor e bine."}
-- {id: "e7e-m6", at: ajutor, sec: ajutor, t: tf, q: "Dacă ai mereu aceeași problemă, e important să mergi la doctor.", a: true, e: "Da."}
+- {id: "e7e-m6", at: ajutor, sec: ajutor, t: tf, q: "Dacă ai mereu aceeași problemă, e important să mergi la doctor.", a: true, e: "O durere care se repetă trebuie văzută de medic."}
 - {id: "e7e-1", at: final, sec: intrebari, t: match, q: "Potrivește.", pairs: [["What's the matter?", "Ce s-a întâmplat?"], ["Does it hurt?", "Te doare?"], ["It hurts a bit.", "Mă doare puțin."], ["Are you all right?", "Ești bine?"]], e: "Fraze."}
 - {id: "e7e-2", at: final, sec: dialoguri, t: mcq, q: "„I'll take you to the doctor.”", o: ["Te duc la doctor.", "Te văd la doctor.", "Te sun la doctor.", "Mergi singur."], a: 0, e: "Take you."}
 - {id: "e7e-3", at: final, sec: dialoguri, t: mcq, q: "Cine spune „Does it hurt a lot?”", o: ["profesorul", "Ben", "mama lui Dan", "doctorul"], a: 0, e: "Teacher."}
 - {id: "e7e-4", at: final, sec: intrebari, t: tf, q: "„It hurts a bit” = mă doare puțin.", a: true, e: "A bit."}
-- {id: "e7e-5", at: final, sec: ajutor, t: mcq, q: "Cui spui dacă ai un cap care te doare?", o: ["unui adult", "nimănui", "unui străin", "unui animal"], a: 0, e: "Un adult."}
+- {id: "e7e-5", at: final, sec: ajutor, t: mcq, q: "Cui spui dacă te doare capul?", o: ["unui adult", "nimănui", "unui străin", "unui animal"], a: 0, e: "Un adult."}
 - {id: "e7e-6", at: final, sec: intrebari, t: mcq, q: "Care e întrebarea despre durere?", o: ["Does it hurt?", "Does it rain?", "Does it work?", "Does it open?"], a: 0, e: "Hurt."}
-- {id: "e7e-7", at: final, sec: ajutor, t: mcq, q: "„Backache” = …", o: ["durere de spate", "durere de cap", "durere de dinți", "durere de mână"], a: 0, e: "Back."}
-- {id: "e7e-8", at: final, sec: ajutor, t: tf, q: "Doar adulții cer ajutor.", a: false, e: "Toți cer ajutor."}
+- {id: "e7e-7", at: final, sec: ajutor, t: mcq, q: "„Backache” = …", o: ["durere de spate", "durere de cap", "durere de dinți", "durere de mână"], a: 0, e: "*Backache* = durere de spate.", g: {1: "*Head* e cap, *back* e spate. *-ache* înseamnă durere."}}
+- {id: "e7e-8", at: final, sec: ajutor, t: tf, q: "Doar adulții cer ajutor.", a: false, e: "Oricine are voie să ceară ajutor, oricât de mic sau de mare ar fi.", g: "Oricine poate cere ajutor. În dialog îl cer chiar elevii."}

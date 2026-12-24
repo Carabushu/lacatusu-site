@@ -138,6 +138,7 @@ intrebari:
   at: secv
   sec: secv
   t: mcq
+  g: {3: "*After that* continuă explicația. Pentru ultimul pas e alt cuvânt."}
   q: Care cuvânt vine ultimul într-o explicație?
   o:
   - finally
@@ -150,6 +151,7 @@ intrebari:
   at: secv
   sec: secv
   t: mcq
+  g: {1: "„Înainte” e *before*. *Then* arată ce urmează."}
   q: „Then” înseamnă…
   o:
   - apoi
@@ -174,6 +176,7 @@ intrebari:
   at: avion
   sec: avion
   t: mcq
+  g: {1: "În jos trage greutatea. *Lift* înseamnă a ridica."}
   q: „Lift” înseamnă forța care…
   o:
   - împinge avionul în sus
@@ -254,6 +257,7 @@ intrebari:
   at: final
   sec: avion
   t: tf
+  g: "Explicația apare des în cărți, dar e greșită: aerul de deasupra ajunge chiar mai repede."
   q: Explicația că aerul de deasupra aripii „trebuie să ajungă” odată cu cel de dedesubt e greșită.
   a: true
   e: Teoria timpului egal de tranzit e greșită.
@@ -261,6 +265,7 @@ intrebari:
   at: final
   sec: secv
   t: tf
+  g: "O explicație bună are pași pe care îi poți urma, legați cu *first*, *then*, *finally*."
   q: O explicație are doar teorii, fără pași.
   a: false
   e: Pași + teorie.

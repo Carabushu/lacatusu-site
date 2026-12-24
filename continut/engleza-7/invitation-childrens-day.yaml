@@ -110,6 +110,7 @@ intrebari:
   at: fraze
   sec: fraze
   t: mcq
+  g: {1: "Refuzul ar fi *I'm sorry, I can't*. *Would you like* oferă ceva."}
   q: „Would you like to come to my party?” este…
   o:
   - o invitație
@@ -117,11 +118,12 @@ intrebari:
   - o poruncă
   - o scuză
   a: 0
-  e: Invitation.
+  e: "*Would you like to come to my party?* este o invitație."
 - id: ef6-m2
   at: fraze
   sec: fraze
   t: mcq
+  g: {1: "*I'd love* arată bucurie. Refuzul ar avea *but I can't*."}
   q: „I’d love to come.” înseamnă…
   o:
   - aș veni cu plăcere
@@ -129,7 +131,7 @@ intrebari:
   - vino aici
   - am venit
   a: 0
-  e: Acceptare.
+  e: "*I’d love to come* = aș veni cu plăcere."
 - id: ef6-m3
   at: fraze
   sec: fraze
@@ -141,7 +143,7 @@ intrebari:
   - o ofertă
   - o întrebare
   a: 0
-  e: Refusal.
+  e: "*I’m sorry, I can’t come* este un refuz politicos."
 - id: ef6-m4
   at: continut
   sec: continut
@@ -165,11 +167,12 @@ intrebari:
   - o întrebare
   - o urare
   a: 0
-  e: Request.
+  e: "*Make a playlist, please* este o cerere."
 - id: ef6-m6
   at: continut
   sec: continut
   t: mcq
+  g: {1: "*Don't* interzice. Secretul nu trebuie să ajungă la Dana."}
   q: „Don’t tell Dana.” înseamnă…
   o:
   - nu-i spune lui Dana
@@ -209,6 +212,7 @@ intrebari:
   at: final
   sec: fraze
   t: mcq
+  g: {1: "Porunca ar începe direct cu verbul. *But I can't* arată refuzul."}
   q: „I’d love to come, but I can’t.” este…
   o:
   - o refuzare politicoasă
@@ -216,7 +220,7 @@ intrebari:
   - o urare
   - o descriere
   a: 0
-  e: Politicos.
+  e: "*I’d love to come, but I can’t* este o refuzare politicoasă."
 - id: ef6-4
   at: final
   sec: continut
@@ -235,7 +239,7 @@ intrebari:
   t: tf
   q: După „Don’t” verbul e la forma de bază.
   a: true
-  e: Don’t tell.
+  e: "*Don't tell Dana. Don't run.* Verbul rămâne simplu."
 - id: ef6-6
   at: final
   sec: continut
@@ -247,6 +251,7 @@ intrebari:
   at: final
   sec: continut
   t: tf
+  g: "Manualul cere chiar atât: un text scurt, cu ziua, ora și locul."
   q: O invitație de 50 de cuvinte e prea lungă pentru manual.
   a: false
   e: Manualul cere 50 de cuvinte.

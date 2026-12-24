@@ -105,16 +105,16 @@ linkuri_subsol:
 - [past-continuous.html, "Lecția anterioară: Grammar: Past continuous"]
 - [feelings-about-sports.html, "Lecția următoare: Functions: Talking about feelings"]
 intrebari:
-- {id: "e2d-m1", at: verbe, sec: verbe, t: mcq, q: "„___ volleyball”", o: ["play", "go", "do", "have"], a: 0, e: "Play."}
-- {id: "e2d-m2", at: verbe, sec: verbe, t: mcq, q: "„___ skiing”", o: ["go", "play", "do", "have"], a: 0, e: "Go."}
-- {id: "e2d-m3", at: verbe, sec: verbe, t: mcq, q: "„___ gymnastics”", o: ["do", "play", "go", "have"], a: 0, e: "Do."}
-- {id: "e2d-m4", at: verbe, sec: verbe, t: mcq, q: "„___ rugby”", o: ["play", "go", "do", "make"], a: 0, e: "Play."}
-- {id: "e2d-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Sailing” înseamnă…", o: ["navigație cu pânze", "scufundări", "golf", "schi"], a: 0, e: "Sailing."}
-- {id: "e2d-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Diving” înseamnă…", o: ["scufundări", "golf", "escaladă", "volei"], a: 0, e: "Diving."}
+- {id: "e2d-m1", at: verbe, sec: verbe, t: mcq, q: "„___ volleyball”", o: ["play", "go", "do", "have"], a: 0, e: "Jocurile cu mingea merg cu *play*: *play volleyball, play rugby*.", g: {1: "*Go* e pentru sporturi cu *-ing*. Voleiul e un joc cu mingea.", 2: "În română „faci” volei. Jocurile cu mingea au alt verb."}}
+- {id: "e2d-m2", at: verbe, sec: verbe, t: mcq, q: "„___ skiing”", o: ["go", "play", "do", "have"], a: 0, e: "Sporturile terminate în *-ing* merg cu *go*: *go skiing, go sailing*.", g: {1: "*Play* e pentru jocuri, mai ales cu mingea. Sporturile cu *-ing* au alt verb.", 2: "*Do* e pentru gimnastică, atletism, judo. Sporturile cu *-ing* au alt verb."}}
+- {id: "e2d-m3", at: verbe, sec: verbe, t: mcq, q: "„___ gymnastics”", o: ["do", "play", "go", "have"], a: 0, e: "Fără minge și fără *-ing*, se pune *do*: *do gymnastics, do athletics*.", g: {1: "*Play* e pentru jocuri. La gimnastică nu e minge și nu joci contra cuiva.", 2: "*Go* e pentru sporturi cu *-ing*. *Gymnastics* nu se termină așa."}}
+- {id: "e2d-m4", at: verbe, sec: verbe, t: mcq, q: "„___ rugby”", o: ["play", "go", "do", "make"], a: 0, e: "Jocurile cu mingea merg cu *play*: *play volleyball, play rugby*.", g: {1: "*Go* e pentru sporturi cu *-ing*. Rugbyul e un joc cu mingea.", 2: "În română „faci” rugby. Jocurile cu mingea au alt verb."}}
+- {id: "e2d-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Sailing” înseamnă…", o: ["navigație cu pânze", "scufundări", "golf", "schi"], a: 0, e: "*Sailing* = navigație cu pânze."}
+- {id: "e2d-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Diving” înseamnă…", o: ["scufundări", "golf", "escaladă", "volei"], a: 0, e: "*Diving* = scufundări."}
 - {id: "e2d-1", at: final, sec: verbe, t: match, q: "Potrivește.", pairs: [["football", "play"], ["skiing", "go"], ["athletics", "do"], ["sailing", "go"]], e: "Verbe."}
-- {id: "e2d-2", at: final, sec: verbe, t: tf, q: "Cu sporturile terminate în -ing folosim go.", a: true, e: "Da."}
+- {id: "e2d-2", at: final, sec: verbe, t: tf, q: "Cu sporturile terminate în -ing folosim go.", a: true, e: "*Go skiing, go sailing, go swimming.*"}
 - {id: "e2d-3", at: final, sec: tu, t: mcq, q: "Care sport e din Olimpiada de iarnă?", o: ["snowboarding", "golf", "rugby", "volleyball"], a: 0, e: "Snowboarding."}
 - {id: "e2d-4", at: final, sec: tu, t: mcq, q: "Persoana care se scufundă:", o: ["a diver", "a golfer", "a sailor", "a gymnast"], a: 0, e: "Diver."}
-- {id: "e2d-5", at: final, sec: tu, t: tf, q: "Judo folosește do.", a: true, e: "Excepție."}
-- {id: "e2d-6", at: final, sec: cuvinte, t: mcq, q: "„Windsurfing” înseamnă…", o: ["windsurfing", "schi", "golf", "rugby"], a: 0, e: "Windsurfing."}
-- {id: "e2d-7", at: final, sec: verbe, t: mcq, q: "„___ athletics”", o: ["do", "play", "go", "make"], a: 0, e: "Do."}
+- {id: "e2d-5", at: final, sec: tu, t: tf, q: "Judo folosește do.", a: true, e: "Judo e o activitate, nu un joc cu mingea: *do judo*, ca *do gymnastics*."}
+- {id: "e2d-6", at: final, sec: cuvinte, t: mcq, q: "„Windsurfing” înseamnă…", o: ["windsurfing", "schi", "golf", "rugby"], a: 0, e: "*Windsurfing* = windsurfing."}
+- {id: "e2d-7", at: final, sec: verbe, t: mcq, q: "„___ athletics”", o: ["do", "play", "go", "make"], a: 0, e: "Fără minge și fără *-ing*, se pune *do*: *do gymnastics, do athletics*.", g: {1: "*Play* e pentru jocuri. La atletism alergi și sari, nu joci.", 2: "*Go* e pentru sporturi cu *-ing*. *Athletics* nu se termină așa."}}

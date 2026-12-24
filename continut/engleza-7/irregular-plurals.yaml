@@ -126,17 +126,17 @@ linkuri_subsol:
 - [articles.html, "Lecția anterioară: a, an, the sau fără articol"]
 - [subject-verb.html, "Lecția următoare: Subject–verb agreement"]
 intrebari:
-- {id: "e4h-m1", at: schimbari, sec: schimbari, t: mcq, q: "Pluralul lui „foot”:", o: ["foots", "feet", "feets", "foot"], a: 1, e: "foot → feet."}
-- {id: "e4h-m2", at: schimbari, sec: schimbari, t: mcq, q: "Pluralul lui „child”:", o: ["childs", "childes", "children", "childrens"], a: 2, e: "Child → children."}
-- {id: "e4h-m3", at: terminatii, sec: terminatii, t: mcq, q: "Pluralul lui „tomato”:", o: ["tomatos", "tomatoes", "tomatoz", "tomati"], a: 1, e: "Consoană + o → -oes (tomatoes)."}
-- {id: "e4h-m4", at: terminatii, sec: terminatii, t: tf, q: "„Sheep” are același plural ca singularul.", a: true, e: "One sheep, two sheep."}
-- {id: "e4h-m5", at: exercitiu, sec: exercitiu, t: mcq, q: "Pluralul lui „half”:", o: ["halfs", "halves", "halfes", "halvs"], a: 1, e: "f → v + es."}
-- {id: "e4h-m6", at: exercitiu, sec: exercitiu, t: tf, q: "Pluralul lui „person” este „persons” în exprimarea curentă.", a: false, e: "Se folosește people."}
+- {id: "e4h-m1", at: schimbari, sec: schimbari, t: mcq, q: "Pluralul lui „foot”:", o: ["foots", "feet", "feets", "foot"], a: 1, e: "Se schimbă vocala: *foot – feet*, ca *tooth – teeth*.", g: {0: "*Foot* e neregulat: nu primește *-s*, ci schimbă vocala din mijloc.", 2: "Ai schimbat vocala, dar ai mai pus și *-s*. Ajunge schimbarea vocalei."}}
+- {id: "e4h-m2", at: schimbari, sec: schimbari, t: mcq, q: "Pluralul lui „child”:", o: ["childs", "childes", "children", "childrens"], a: 2, e: "Plural neregulat: *one child, two children*.", g: {0: "*Child* e neregulat: nu primește *-s*.", 3: "*Children* e deja plural. *-s* e în plus."}}
+- {id: "e4h-m3", at: terminatii, sec: terminatii, t: mcq, q: "Pluralul lui „tomato”:", o: ["tomatos", "tomatoes", "tomatoz", "tomati"], a: 1, e: "Consoană + o → -oes (tomatoes).", g: {0: "Consoană + *o*: de obicei mai apare o literă înainte de *-s*."}}
+- {id: "e4h-m4", at: terminatii, sec: terminatii, t: tf, q: "„Sheep” are același plural ca singularul.", a: true, e: "*One sheep, two sheep.* La fel și *fish*."}
+- {id: "e4h-m5", at: exercitiu, sec: exercitiu, t: mcq, q: "Pluralul lui „half”:", o: ["halfs", "halves", "halfes", "halvs"], a: 1, e: "*F* devine *v* și se adaugă *-es*: *half – halves*, *wolf – wolves*.", g: {0: "*F* de la sfârșit se schimbă în altă literă, ca la *wolf*.", 2: "Ai pus *-es*, dar *f* trebuie să devină altă literă."}}
+- {id: "e4h-m6", at: exercitiu, sec: exercitiu, t: tf, q: "Pluralul lui „person” este „persons” în exprimarea curentă.", a: false, e: "În vorbire: *one person, two people*.", g: "*Persons* apare în texte oficiale. Când vorbești, folosești alt cuvânt."}
 - {id: "e4h-1", at: final, sec: schimbari, t: match, q: "Potrivește singularul cu pluralul.", pairs: [["man", "men"], ["mouse", "mice"], ["tooth", "teeth"], ["woman", "women"]], e: "Vocală schimbată."}
 - {id: "e4h-2", at: final, sec: terminatii, t: match, q: "Potrivește singularul cu pluralul.", pairs: [["half", "halves"], ["tomato", "tomatoes"], ["sheep", "sheep"], ["knife", "knives"]], e: "-ves, -oes, la fel."}
-- {id: "e4h-3", at: final, sec: schimbari, t: mcq, q: "„My ___ hurt.” (picioarele mele)", o: ["feet", "foots", "feets", "foot"], a: 0, e: "Plural: feet."}
-- {id: "e4h-4", at: final, sec: terminatii, t: mcq, q: "Care cuvânt are pluralul „criteria”?", o: ["criterion", "criteron", "crite", "criteria"], a: 0, e: "Criterion → criteria."}
-- {id: "e4h-5", at: final, sec: schimbari, t: tf, q: "„Woman” și „women” au aceeași pronunție la prima silabă.", a: false, e: "Woman /ˈwʊmən/, women /ˈwɪmɪn/."}
-- {id: "e4h-6", at: final, sec: terminatii, t: mcq, q: "Care plural e greșit?", o: ["wolves", "halves", "photoes", "tomatoes"], a: 2, e: "Photos (excepție)."}
+- {id: "e4h-3", at: final, sec: schimbari, t: mcq, q: "„My ___ hurt.” (picioarele mele)", o: ["feet", "foots", "feets", "foot"], a: 0, e: "*My feet hurt.* Plural: feet.", g: {1: "*Foot* e neregulat: nu primește *-s*, ci schimbă vocala din mijloc.", 2: "Ai schimbat vocala, dar ai mai pus și *-s*. Ajunge schimbarea vocalei.", 3: "*Foot* e un singur picior. *My feet* ar avea și verbul la plural, *hurt*."}}
+- {id: "e4h-4", at: final, sec: terminatii, t: mcq, q: "Care cuvânt are pluralul „criteria”?", o: ["criterion", "criteron", "crite", "criteria"], a: 0, e: "Cuvânt grecesc: *one criterion, two criteria*.", g: {3: "*Criteria* e chiar pluralul. Se cere singularul."}}
+- {id: "e4h-5", at: final, sec: schimbari, t: tf, q: "„Woman” și „women” au aceeași pronunție la prima silabă.", a: false, e: "Woman /ˈwʊmən/, women /ˈwɪmɪn/.", g: "La scris se schimbă doar *a* în *e*, dar se aude altfel prima parte: „wu” și „wi”."}
+- {id: "e4h-6", at: final, sec: terminatii, t: mcq, q: "Care plural e greșit?", o: ["wolves", "halves", "photoes", "tomatoes"], a: 2, e: "*Photo* și *piano* primesc doar *-s*: *photos*, *pianos*.", g: {3: "*Tomatoes* e corect, cu *-es*. *Photo* și *piano* fac excepție."}}
 - {id: "e4h-7", at: final, sec: schimbari, t: mcq, q: "Cuvântul „oxen” este pluralul lui…", o: ["ox", "oxe", "oxens", "oxn"], a: 0, e: "Ox → oxen."}
-- {id: "e4h-8", at: final, sec: terminatii, t: mcq, q: "Pluralul lui „sheep” într-o propoziție: „There are five ___ in the field.”", o: ["sheep", "sheeps", "sheepes", "shee"], a: 0, e: "La fel."}
+- {id: "e4h-8", at: final, sec: terminatii, t: mcq, q: "Pluralul lui „sheep” într-o propoziție: „There are five ___ in the field.”", o: ["sheep", "sheeps", "sheepes", "shee"], a: 0, e: "*There are five sheep in the field.*", g: {1: "În română spui „cinci oi”, cu altă formă. *Sheep* nu se schimbă deloc."}}

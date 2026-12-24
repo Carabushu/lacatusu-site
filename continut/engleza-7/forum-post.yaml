@@ -113,12 +113,12 @@ intrebari:
 - {id: "e9o-m2", at: postare, sec: postare, t: mcq, q: "Ce făceau oamenii înainte de TV (în postare)?", o: ["ascultau radioul și citeau", "jucau doar jocuri video", "dormeau tot timpul", "nu făceau nimic"], a: 0, e: "Radio, books."}
 - {id: "e9o-m3", at: pasi, sec: pasi, t: mcq, q: "Primul pas al scrisului:", o: ["înțelegi scopul postării", "scrii textul", "notezi ideile", "te ridici"], a: 0, e: "Purpose."}
 - {id: "e9o-m4", at: pasi, sec: pasi, t: mcq, q: "Ultimul pas:", o: ["scrii răspunsul", "alegi punctul", "înțelegi scopul", "te grăbești"], a: 0, e: "Write."}
-- {id: "e9o-m5", at: expresii, sec: expresii, t: mcq, q: "Care exprimă acord?", o: ["You're right.", "No way.", "I disagree.", "I don't think so."], a: 0, e: "Acord."}
-- {id: "e9o-m6", at: expresii, sec: expresii, t: mcq, q: "Care exprimă dezacord politicos?", o: ["I'm not so sure about that.", "Absolutely.", "That's so true.", "You're right."], a: 0, e: "Dezacord politicos."}
+- {id: "e9o-m5", at: expresii, sec: expresii, t: mcq, q: "Care exprimă acord?", o: ["You're right.", "No way.", "I disagree.", "I don't think so."], a: 0, e: "Acord.", g: {1: "*No way* e un refuz categoric."}}
+- {id: "e9o-m6", at: expresii, sec: expresii, t: mcq, q: "Care exprimă dezacord politicos?", o: ["I'm not so sure about that.", "Absolutely.", "That's so true.", "You're right."], a: 0, e: "Dezacord politicos.", g: {1: "*Absolutely* arată acordul total."}}
 - {id: "e9o-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["I agree with you.", "acord"], ["I disagree.", "dezacord"], ["Absolutely.", "acord total"], ["No way.", "dezacord puternic"]], e: "Expresii."}
 - {id: "e9o-2", at: final, sec: pasi, t: tf, q: "Răspunsul pe forum are 80–100 de cuvinte.", a: true, e: "Da."}
 - {id: "e9o-3", at: final, sec: pasi, t: mcq, q: "Răspunsul are…", o: ["două paragrafe", "zece paragrafe", "un cuvânt", "nici unul"], a: 0, e: "Două."}
 - {id: "e9o-4", at: final, sec: postare, t: mcq, q: "Primul serviciu regulat de televiziune BBC a început în…", o: ["1936", "1996", "1856", "2006"], a: 0, e: "Noiembrie 1936."}
-- {id: "e9o-5", at: final, sec: expresii, t: tf, q: "„I am agree” este corect.", a: false, e: "I agree."}
-- {id: "e9o-6", at: final, sec: expresii, t: mcq, q: "„I couldn't agree with you more” înseamnă…", o: ["sunt total de acord", "nu sunt de acord", "poate", "nu știu"], a: 0, e: "Acord total."}
+- {id: "e9o-5", at: final, sec: expresii, t: tf, q: "„I am agree” este corect.", a: false, e: "*Agree* e verb, deci nu are nevoie de *am*: *I agree with you.*", g: "În română spui „sunt de acord”. În engleză *agree* e verb, deci nu are nevoie de *am*."}
+- {id: "e9o-6", at: final, sec: expresii, t: mcq, q: "„I couldn't agree with you more” înseamnă…", o: ["sunt total de acord", "nu sunt de acord", "poate", "nu știu"], a: 0, e: "*I couldn't agree with you more* = sunt total de acord.", g: {1: "Ai citit *couldn't agree* ca pe un refuz. *More* schimbă sensul: nu se poate mai mult de atât."}}
 - {id: "e9o-7", at: final, sec: pasi, t: tf, q: "Pe forum rămâi politicos, chiar dacă nu ești de acord.", a: true, e: "Da."}

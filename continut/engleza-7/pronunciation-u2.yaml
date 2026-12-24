@@ -76,17 +76,17 @@ glosar:
 surse:
 - "Manualul de limba engleză pentru clasa a VII-a, Unitatea 2 (rubrica Pronunciation). Exemplele sunt scrise de noi. Transcrierile fonetice urmează Cambridge Dictionary și Oxford Learner's Dictionaries."
 intrebari:
-- {"id": "ep2-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "În „She was shopping.”, „was” e…", "o": ["slab /wəz/", "puternic /wɒz/", "mut", "/weɪz/"], "a": 0, "e": "Slab."}
+- {"id": "ep2-m1", "at": "regula", "sec": "regula", "t": "mcq", "q": "În „She was shopping.”, „was” e…", "o": ["slab /wəz/", "puternic /wɒz/", "mut", "/weɪz/"], "a": 0, "e": "În mijlocul propoziției *was* abia se aude: /wəz/.", "g": {1: "Puternic se aude la final sau când insiști. Aici urmează *shopping*."}}
 - {"id": "ep2-m2", "at": "regula", "sec": "regula", "t": "mcq", "q": "Sunetul /ə/ este…", "o": ["foarte scurt și relaxat", "lung", "puternic", "mut"], "a": 0, "e": "Se numește schwa."}
-- {"id": "ep2-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "În „Yes, they were.”, „were” e…", "o": ["puternic /wɜː/", "slab /wə/", "mut", "/wɪə/"], "a": 0, "e": "La final e accentuat."}
-- {"id": "ep2-m4", "at": "exercitii", "sec": "exercitii", "t": "tf", "q": "Răspunsul scurt „Yes, I was.” are „was” slab.", "a": false, "e": "E puternic."}
+- {"id": "ep2-m3", "at": "exercitii", "sec": "exercitii", "t": "mcq", "q": "În „Yes, they were.”, „were” e…", "o": ["puternic /wɜː/", "slab /wə/", "mut", "/wɪə/"], "a": 0, "e": "La sfârșit, *was* și *were* se aud întregi: *Yes, they were.*", "g": {1: "Slab e în mijloc, înaintea verbului. Aici e ultimul cuvânt."}}
+- {"id": "ep2-m4", "at": "exercitii", "sec": "exercitii", "t": "tf", "q": "Răspunsul scurt „Yes, I was.” are „was” slab.", "a": false, "e": "La sfârșit, *was* și *were* se aud întregi: *Yes, they were.*", "g": "Slab e în mijlocul propoziției. La sfârșit, cuvântul se aude întreg."}
 - {"id": "ep2-m5", "at": "test", "sec": "test", "t": "mcq", "q": "Care se pronunță întreg mereu?", "o": ["weren’t", "was (în mijloc)", "were (în mijloc)", "and"], "a": 0, "e": "Weren’t /wɜːnt/."}
-- {"id": "ep2-m6", "at": "test", "sec": "test", "t": "tf", "q": "Formele slabe sunt pronunție greșită.", "a": false, "e": "Așa vorbesc nativii."}
-- {"id": "ep2-1", "at": "final", "sec": "regula", "t": "mcq", "q": "Forma slabă a lui „were” este…", "o": ["/wə/", "/wɜː/", "/wɒz/", "/weə/"], "a": 0, "e": "Slab: /wə/."}
+- {"id": "ep2-m6", "at": "test", "sec": "test", "t": "tf", "q": "Formele slabe sunt pronunție greșită.", "a": false, "e": "Așa vorbesc nativii.", "g": "Nu e lene, e ritmul limbii. Dacă le apeși pe toate, suni ca un robot."}
+- {"id": "ep2-1", "at": "final", "sec": "regula", "t": "mcq", "q": "Forma slabă a lui „were” este…", "o": ["/wə/", "/wɜː/", "/wɒz/", "/weə/"], "a": 0, "e": "Slab: /wə/.", "g": {1: "Aceasta e forma puternică, de la final. Cea slabă e mai scurtă."}}
 - {"id": "ep2-2", "at": "final", "sec": "regula", "t": "match", "q": "Potrivește.", "pairs": [["was, slab", "/wəz/"], ["was, puternic", "/wɒz/"], ["were, slab", "/wə/"], ["were, puternic", "/wɜː/"]], "e": "Cele patru forme."}
-- {"id": "ep2-3", "at": "final", "sec": "regula", "t": "tf", "q": "„weren’t” se pronunță /wɜːnt/.", "a": true, "e": "Întreg."}
-- {"id": "ep2-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„He was running.” → „was” e…", "o": ["slab", "puternic", "mut", "lung"], "a": 0, "e": "În mijloc: slab."}
-- {"id": "ep2-5", "at": "final", "sec": "exercitii", "t": "tf", "q": "La final de răspuns scurt, „were” e slab.", "a": false, "e": "Puternic /wɜː/."}
+- {"id": "ep2-3", "at": "final", "sec": "regula", "t": "tf", "q": "„weren’t” se pronunță /wɜːnt/.", "a": true, "e": "*Weren't* nu are formă slabă: se aude mereu întreg."}
+- {"id": "ep2-4", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„He was running.” → „was” e…", "o": ["slab", "puternic", "mut", "lung"], "a": 0, "e": "În mijlocul propoziției *was* abia se aude: /wəz/.", "g": {1: "Puternic se aude la final. Aici urmează *running*."}}
+- {"id": "ep2-5", "at": "final", "sec": "exercitii", "t": "tf", "q": "La final de răspuns scurt, „were” e slab.", "a": false, "e": "La sfârșit, *was* și *were* se aud întregi: *Yes, they were.*", "g": "Slab e în mijlocul propoziției. La sfârșit, cuvântul se aude întreg."}
 - {"id": "ep2-6", "at": "final", "sec": "test", "t": "mcq", "q": "De ce există forme slabe?", "o": ["vorbim repede, fără să apăsăm cuvintele mici", "e o greșeală", "doar la cântece", "doar la întrebări"], "a": 0, "e": "Ritmul vorbirii."}
 - {"id": "ep2-7", "at": "final", "sec": "test", "t": "mcq", "q": "Sunetul /ɒ/ apare în…", "o": ["was (puternic)", "were (slab)", "weren’t", "tired"], "a": 0, "e": "/wɒz/."}
-- {"id": "ep2-8", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„Were they doing homework? No, they were.” Al doilea „were” e…", "o": ["puternic", "slab", "mut", "întrebare"], "a": 0, "e": "La final."}
+- {"id": "ep2-8", "at": "final", "sec": "exercitii", "t": "mcq", "q": "„Were they doing homework? Yes, they were.” Al doilea „were” e…", "o": ["puternic", "slab", "mut", "întrebare"], "a": 0, "e": "La sfârșit, *was* și *were* se aud întregi: *Yes, they were.*", "g": {1: "Primul e slab. Al doilea stă la sfârșit."}}

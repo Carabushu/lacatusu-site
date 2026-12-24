@@ -99,16 +99,16 @@ linkuri_subsol:
 - - get-it-right-u8.html
   - 'Lecția următoare: Get it right: will, should'
 intrebari:
-- {id: e8pr-m1, at: sunete, sec: sunete, t: mcq, q: 'Care sunet vibrează în gât?', o: [/v/, /f/, niciunul, amândouă la fel], a: 0, e: /v/ vibrează (dar și /b/); /f/ nu.}
-- {id: e8pr-m2, at: sunete, sec: sunete, t: mcq, q: Pentru /b/ buzele…, o: [se lipesc, stau deschise, ating dinții, vibrează], a: 0, e: Se lipesc.}
+- {id: e8pr-m1, at: sunete, sec: sunete, t: mcq, q: 'Care sunet vibrează în gât?', o: [/v/, /f/, niciunul, amândouă la fel], a: 0, e: /v/ vibrează (dar și /b/); /f/ nu., g: {1: "Pune mâna pe gât: la /f/ iese doar aer."}}
+- {id: e8pr-m2, at: sunete, sec: sunete, t: mcq, q: Pentru /b/ buzele…, o: [se lipesc, stau deschise, ating dinții, vibrează], a: 0, e: Se lipesc., g: {2: "Dinții ating buza la /f/ și /v/. La /b/ lucrează doar buzele."}}
 - {id: e8pr-m3, at: sunete, sec: sunete, t: mcq, q: Pentru /f/ dinții de sus ating…, o: [buza de jos, limba, buza de sus, cerul gurii], a: 0, e: Buza de jos.}
-- {id: e8pr-m4, at: exersare, sec: exersare, t: mcq, q: Cuvântul „foarte” începe cu…, o: [/v/, /f/, /b/, /h/], a: 0, e: Very.}
-- {id: e8pr-m5, at: exersare, sec: exersare, t: mcq, q: 'Care cuvânt se termină în /v/?', o: [love, safe, leaf, wolf], a: 0, e: Love.}
+- {id: e8pr-m4, at: exersare, sec: exersare, t: mcq, q: Cuvântul „foarte” începe cu…, o: [/v/, /f/, /b/, /h/], a: 0, e: Very., g: {2: "Dacă îl spui cu buzele lipite, iese *berry*, o fructă de pădure."}}
+- {id: e8pr-m5, at: exersare, sec: exersare, t: mcq, q: 'Care cuvânt se termină în /v/?', o: [love, safe, leaf, wolf], a: 0, e: Love., g: {1: "La acesta se aude /f/, doar aer. Caută unul la care vibrează gâtul.", 2: "La acesta se aude /f/, doar aer. Caută unul la care vibrează gâtul.", 3: "La acesta se aude /f/, doar aer. Caută unul la care vibrează gâtul."}}
 - {id: e8pr-m6, at: test, sec: test, t: mcq, q: 'Care cuvânt are /f/ la început?', o: [fantastic, village, beautiful, visit], a: 0, e: Fantastic.}
 - {id: e8pr-1, at: final, sec: sunete, t: mcq, q: /f/ și /v/ diferă prin…, o: [vibrația gâtului, poziția limbii, lungime, accent], a: 0, e: Vibrație.}
 - {id: e8pr-2, at: final, sec: sunete, t: tf, q: La /b/ buzele se lipesc., a: true, e: Da.}
 - {id: e8pr-3, at: final, sec: exersare, t: mcq, q: 'Care șir de sunete corespunde cuvintelor fan – van – ban?', o: [/f/ – /v/ – /b/, /b/ – /f/ – /v/, /v/ – /b/ – /f/, toate /f/], a: 0, e: 'Fan /f/, van /v/, ban /b/.'}
-- {id: e8pr-4, at: final, sec: exersare, t: mcq, q: „of” se termină în…, o: [/v/, /f/, /b/, /p/], a: 0, e: /əv/.}
+- {id: e8pr-4, at: final, sec: exersare, t: mcq, q: „of” se termină în…, o: [/v/, /f/, /b/, /p/], a: 0, e: /əv/., g: {1: "Se scrie cu *f*, dar se aude altfel. /f/ e la *off*."}}
 - {id: e8pr-5, at: final, sec: test, t: tf, q: Village începe cu /v/., a: true, e: Da.}
 - {id: e8pr-6, at: final, sec: sunete, t: match, q: Potrivește cuvântul cu sunetul lui., pairs: [[fan, /f/ la început], [van, /v/ la început], [ban, /b/ la început], [save, /v/ la final]], e: Sunetele.}
 - {id: e8pr-7, at: final, sec: test, t: mcq, q: 'Care cuvânt are /b/?', o: [beautiful, fantastic, visit, five], a: 0, e: Beautiful.}

@@ -93,16 +93,16 @@ linkuri_subsol:
 - [sequencing.html, "Lecția anterioară: Train to exams: Sequencing"]
 - [adverbs-of-sequence.html, "Lecția următoare: Vocabulary: Adverbs of sequence"]
 intrebari:
-- {id: "e2h-m1", at: regula, sec: regula, t: mcq, q: "Pentru acțiunea lungă folosim…", o: ["past continuous", "past simple", "present", "will"], a: 0, e: "Continuu."}
-- {id: "e2h-m2", at: regula, sec: regula, t: mcq, q: "Pentru acțiunea scurtă care întrerupe…", o: ["past simple", "past continuous", "present", "will"], a: 0, e: "Simplu."}
-- {id: "e2h-m3", at: regula, sec: regula, t: mcq, q: "„___ I was writing, my phone rang.”", o: ["While", "When he", "Then not", "Because of"], a: 0, e: "While."}
-- {id: "e2h-m4", at: regula, sec: regula, t: mcq, q: "„I was writing when my phone ___.”", o: ["rang", "was ringing all", "ringing", "rings"], a: 0, e: "Rang."}
-- {id: "e2h-m5", at: sortare, sec: sortare, t: mcq, q: "„was watching” e…", o: ["acțiune lungă", "acțiune scurtă", "viitor", "întrebare"], a: 0, e: "Lungă."}
-- {id: "e2h-m6", at: sortare, sec: sortare, t: mcq, q: "„rang” e…", o: ["acțiune scurtă", "acțiune lungă", "viitor", "negativ"], a: 0, e: "Scurtă."}
+- {id: "e2h-m1", at: regula, sec: regula, t: mcq, q: "Pentru acțiunea lungă folosim…", o: ["past continuous", "past simple", "present", "will"], a: 0, e: "Continuu.", g: {1: "Ai schimbat perechea. Forma cu *-ing* arată fundalul, cea simplă arată ce îl întrerupe."}}
+- {id: "e2h-m2", at: regula, sec: regula, t: mcq, q: "Pentru acțiunea scurtă care întrerupe…", o: ["past simple", "past continuous", "present", "will"], a: 0, e: "Simplu.", g: {1: "Ai schimbat perechea. Forma cu *-ing* arată fundalul, cea simplă arată ce îl întrerupe."}}
+- {id: "e2h-m3", at: regula, sec: regula, t: mcq, q: "„___ I was writing, my phone rang.”", o: ["While", "When he", "Then not", "Because of"], a: 0, e: "*While I was writing, my phone rang.*"}
+- {id: "e2h-m4", at: regula, sec: regula, t: mcq, q: "„I was writing when my phone ___.”", o: ["rang", "was ringing all", "ringing", "rings"], a: 0, e: "*I was writing when my phone rang.*", g: {3: "*Rings* e la prezent. Povestea e în trecut."}}
+- {id: "e2h-m5", at: sortare, sec: sortare, t: mcq, q: "„was watching” e…", o: ["acțiune lungă", "acțiune scurtă", "viitor", "întrebare"], a: 0, e: "*was watching* e acțiune lungă.", g: {1: "Ai schimbat perechea. Forma cu *-ing* arată fundalul, cea simplă arată ce îl întrerupe."}}
+- {id: "e2h-m6", at: sortare, sec: sortare, t: mcq, q: "„rang” e…", o: ["acțiune scurtă", "acțiune lungă", "viitor", "negativ"], a: 0, e: "*rang* e acțiune scurtă.", g: {1: "Ai schimbat perechea. Forma cu *-ing* arată fundalul, cea simplă arată ce îl întrerupe."}}
 - {id: "e2h-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["was watching", "lungă"], ["rang", "scurtă"], ["while", "+ continuu"], ["when", "+ simplu"]], e: "Reguli."}
 - {id: "e2h-2", at: final, sec: regula, t: tf, q: "Two actions at the same time pot folosi while + două continue.", a: true, e: "Da."}
-- {id: "e2h-3", at: final, sec: test, t: mcq, q: "„The electricity ___ while we were watching.”", o: ["went off", "was going off", "goes", "going"], a: 0, e: "Went."}
-- {id: "e2h-4", at: final, sec: test, t: mcq, q: "„Marco ___ breakfast when he had a great idea.”", o: ["was having", "had", "has", "have"], a: 0, e: "Continuu."}
+- {id: "e2h-3", at: final, sec: test, t: mcq, q: "„The electricity ___ while we were watching.”", o: ["went off", "was going off", "goes", "going"], a: 0, e: "*The electricity went off while we were watching.*", g: {1: "Curentul se oprește într-o clipă. Forma cu *-ing* e pentru acțiuni lungi."}}
+- {id: "e2h-4", at: final, sec: test, t: mcq, q: "„Marco ___ breakfast when he had a great idea.”", o: ["was having", "had", "has", "have"], a: 0, e: "*Marco was having breakfast when he had a great idea.* Continuu.", g: {1: "*Had* ar arăta că micul dejun s-a terminat. El era în mijlocul lui."}}
 - {id: "e2h-5", at: final, sec: test, t: tf, q: "După while folosim de obicei past continuous.", a: true, e: "Da."}
-- {id: "e2h-6", at: final, sec: test, t: mcq, q: "„They were walking when they ___ a strange bird.”", o: ["saw", "were seeing", "see", "seeing"], a: 0, e: "Saw."}
-- {id: "e2h-7", at: final, sec: regula, t: mcq, q: "Care e corectă?", o: ["I was reading when she called.", "I read when she was calling.", "I reading when she call.", "I am reading when she called."], a: 0, e: "Corectă."}
+- {id: "e2h-6", at: final, sec: test, t: mcq, q: "„They were walking when they ___ a strange bird.”", o: ["saw", "were seeing", "see", "seeing"], a: 0, e: "*They were walking when they saw a strange bird.*", g: {1: "Pasărea o zărești dintr-odată, iar *see* nu primește de obicei *-ing*."}}
+- {id: "e2h-7", at: final, sec: regula, t: mcq, q: "Care e corectă?", o: ["I was reading when she called.", "I read when she was calling.", "I reading when she call.", "I am reading when she called."], a: 0, e: "Acțiunea lungă e cu *-ing*, cea scurtă o întrerupe.", g: {1: "Ai inversat: cititul era fundalul, telefonul l-a întrerupt.", 3: "*Am* e la prezent. *Called* arată trecutul."}}

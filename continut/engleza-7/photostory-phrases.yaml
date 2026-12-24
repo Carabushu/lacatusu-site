@@ -97,15 +97,15 @@ linkuri_subsol:
 intrebari:
 - {id: "e7k-m1", at: poveste, sec: poveste, t: mcq, q: "De ce e stresat tatăl Norei?", o: ["are o ședință importantă", "a pierdut cheile", "e bolnav", "a uitat tema"], a: 0, e: "Business meeting."}
 - {id: "e7k-m2", at: poveste, sec: poveste, t: mcq, q: "Cine sună în parc?", o: ["tatăl Norei", "Dan", "Eli", "profesorul"], a: 0, e: "Her dad."}
-- {id: "e7k-m3", at: expresii, sec: expresii, t: mcq, q: "„I can't wait” înseamnă…", o: ["abia aștept", "nu pot aștepta", "nu vreau", "pot aștepta"], a: 0, e: "Abia aștept."}
-- {id: "e7k-m4", at: expresii, sec: expresii, t: mcq, q: "„Whatever” = …", o: ["nu-mi pasă", "mulțumesc", "bună", "bine"], a: 0, e: "Nu-mi pasă."}
+- {id: "e7k-m3", at: expresii, sec: expresii, t: mcq, q: "„I can't wait” înseamnă…", o: ["abia aștept", "nu pot aștepta", "nu vreau", "pot aștepta"], a: 0, e: "*I can't wait* = abia aștept.", g: {1: "Așa se traduce cuvânt cu cuvânt. Ca expresie, arată nerăbdare."}}
+- {id: "e7k-m4", at: expresii, sec: expresii, t: mcq, q: "„Whatever” = …", o: ["nu-mi pasă", "mulțumesc", "bună", "bine"], a: 0, e: "*Whatever* = nu-mi pasă.", g: {3: "*Whatever* poate fi și „orice”, dar singur, ca răspuns, sună rece."}}
 - {id: "e7k-m5", at: dialog, sec: dialog, t: mcq, q: "Cum răspunzi când nu vrei să spui o surpriză?", o: ["Wait and see.", "Tell me.", "I suppose so.", "Whatever."], a: 0, e: "Wait and see."}
-- {id: "e7k-m6", at: dialog, sec: dialog, t: mcq, q: "„Tell you what…” introduce…", o: ["o propunere", "o întrebare", "un salut", "o supărare"], a: 0, e: "Propunere."}
+- {id: "e7k-m6", at: dialog, sec: dialog, t: mcq, q: "„Tell you what…” introduce…", o: ["o propunere", "o întrebare", "un salut", "o supărare"], a: 0, e: "*Tell you what…* introduce o propunere."}
 - {id: "e7k-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["I suppose so.", "cred că da"], ["I mean…", "vreau să spun"], ["Wait and see.", "vei afla"], ["I can't wait.", "abia aștept"]], e: "Expresii."}
 - {id: "e7k-2", at: final, sec: expresii, t: tf, q: "„I suppose so” e un acord nesigur.", a: true, e: "Da."}
-- {id: "e7k-3", at: final, sec: poveste, t: mcq, q: "„Business meeting” înseamnă…", o: ["ședință de afaceri", "petrecere", "concert", "joc"], a: 0, e: "Meeting."}
-- {id: "e7k-4", at: final, sec: dialog, t: mcq, q: "„___ you what, let's have an ice cream.”", o: ["Tell", "Say", "Speak", "Ask"], a: 0, e: "Tell you what."}
-- {id: "e7k-5", at: final, sec: dialog, t: mcq, q: "„I mean” introduce…", o: ["o explicație", "o ofertă", "un salut", "o plecare"], a: 0, e: "Explicație."}
-- {id: "e7k-6", at: final, sec: dialog, t: tf, q: "„Whatever” e mereu politicos.", a: false, e: "Poate suna rece."}
+- {id: "e7k-3", at: final, sec: poveste, t: mcq, q: "„Business meeting” înseamnă…", o: ["ședință de afaceri", "petrecere", "concert", "joc"], a: 0, e: "*Business meeting* = ședință de afaceri."}
+- {id: "e7k-4", at: final, sec: dialog, t: mcq, q: "„___ you what, let's have an ice cream.”", o: ["Tell", "Say", "Speak", "Ask"], a: 0, e: "*Tell you what, let's have an ice cream.*", g: {1: "În română „îți spun” poate fi *say* sau *tell*. *Say* nu e urmat direct de *you*."}}
+- {id: "e7k-5", at: final, sec: dialog, t: mcq, q: "„I mean” introduce…", o: ["o explicație", "o ofertă", "un salut", "o plecare"], a: 0, e: "*I mean* introduce o explicație."}
+- {id: "e7k-6", at: final, sec: dialog, t: tf, q: "„Whatever” e mereu politicos.", a: false, e: "Poate suna rece.", g: "Spus singur, sună ca „nu-mi pasă”. Depinde mult de ton."}
 - {id: "e7k-7", at: final, sec: expresii, t: mcq, q: "Care expresie arată nerăbdare?", o: ["I can't wait.", "I suppose so.", "Whatever.", "I mean."], a: 0, e: "Abia aștept."}
-- {id: "e7k-8", at: final, sec: poveste, t: mcq, q: "„Suddenly” înseamnă…", o: ["deodată", "încet", "mereu", "poate"], a: 0, e: "Suddenly."}
+- {id: "e7k-8", at: final, sec: poveste, t: mcq, q: "„Suddenly” înseamnă…", o: ["deodată", "încet", "mereu", "poate"], a: 0, e: "*Suddenly* = deodată."}

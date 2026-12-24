@@ -94,16 +94,16 @@ linkuri_subsol:
 - [feelings-about-the-future.html, "Lecția anterioară: Vocabulary: Feelings about future events"]
 - [what-cheers-me-up.html, "Lecția următoare: Self-esteem: What cheers me up"]
 intrebari:
-- {id: "e10i-m1", at: expresii, sec: expresii, t: mcq, q: "„Cheer up!” înseamnă…", o: ["Fii mai vesel!", "Pleacă!", "Taci!", "Aleargă!"], a: 0, e: "Cheer up."}
-- {id: "e10i-m2", at: expresii, sec: expresii, t: mcq, q: "„Hang in there.” înseamnă…", o: ["Rezistă.", "Atârnă acolo.", "Pleacă.", "Dormi."], a: 0, e: "Hang in there."}
-- {id: "e10i-m3", at: expresii, sec: expresii, t: mcq, q: "„Don't let it get you ___.”", o: ["down", "up", "out", "in"], a: 0, e: "Down."}
-- {id: "e10i-m4", at: expresii, sec: expresii, t: mcq, q: "„Look on the ___ side.”", o: ["bright", "dark", "left", "small"], a: 0, e: "Bright."}
-- {id: "e10i-m5", at: dialog, sec: dialog, t: mcq, q: "„There is ___ at the end of the tunnel.”", o: ["light", "a car", "a wall", "the end"], a: 0, e: "Light."}
+- {id: "e10i-m1", at: expresii, sec: expresii, t: mcq, q: "„Cheer up!” înseamnă…", o: ["Fii mai vesel!", "Pleacă!", "Taci!", "Aleargă!"], a: 0, e: "*Cheer up!* = Fii mai vesel!"}
+- {id: "e10i-m2", at: expresii, sec: expresii, t: mcq, q: "„Hang in there.” înseamnă…", o: ["Rezistă.", "Atârnă acolo.", "Pleacă.", "Dormi."], a: 0, e: "*Hang in there* = Rezistă.", g: {1: "Ai tradus cuvânt cu cuvânt. E un idiom: îl spui cuiva care trece prin ceva greu."}}
+- {id: "e10i-m3", at: expresii, sec: expresii, t: mcq, q: "„Don't let it get you ___.”", o: ["down", "up", "out", "in"], a: 0, e: "*Don't let it get you down.*", g: {1: "*Up* înveselește: *Cheer up!* Tristețea trage în direcția opusă."}}
+- {id: "e10i-m4", at: expresii, sec: expresii, t: mcq, q: "„Look on the ___ side.”", o: ["bright", "dark", "left", "small"], a: 0, e: "*Look on the bright side.*", g: {1: "Partea întunecată ar fi un sfat trist. Prietenul are nevoie de contrariu."}}
+- {id: "e10i-m5", at: dialog, sec: dialog, t: mcq, q: "„There is ___ at the end of the tunnel.”", o: ["light", "a car", "a wall", "the end"], a: 0, e: "*There is light at the end of the tunnel.*"}
 - {id: "e10i-m6", at: dialog, sec: dialog, t: mcq, q: "Care e încurajare potrivită?", o: ["Hang in there.", "It's your fault.", "You're boring.", "Go away."], a: 0, e: "Hang in there."}
 - {id: "e10i-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Cheer up!", "Fii vesel!"], ["Hang in there.", "Rezistă."], ["bright side", "partea bună"], ["light at the end of the tunnel", "speranță"]], e: "Expresii."}
 - {id: "e10i-2", at: final, sec: expresii, t: tf, q: "„Don't let it get you down” înseamnă „nu te lăsa doborât”.", a: true, e: "Da."}
 - {id: "e10i-3", at: final, sec: situatii, t: mcq, q: "Prietenul a pierdut meciul. Ce spui?", o: ["Cheer up! It's early in the season.", "Good, you lost.", "Who cares.", "Never play again."], a: 0, e: "Încurajare."}
 - {id: "e10i-4", at: final, sec: situatii, t: mcq, q: "Prietenul se teme de examen. Ce spui?", o: ["Hang in there. It'll be over soon.", "You will fail.", "It's impossible.", "Forget it."], a: 0, e: "Încurajare."}
 - {id: "e10i-5", at: final, sec: situatii, t: tf, q: "Când cineva e foarte trist mult timp, ajută să te interesezi și de un adult.", a: true, e: "Da."}
-- {id: "e10i-6", at: final, sec: dialog, t: mcq, q: "„It's not the end of the world.” înseamnă…", o: ["nu e sfârșitul lumii", "lumea s-a terminat", "lumea e rea", "lumea e mică"], a: 0, e: "Idiom."}
-- {id: "e10i-7", at: final, sec: expresii, t: mcq, q: "Care e corectă?", o: ["Cheer up!", "Cheers you up!", "Cheered up!", "Cheering up you!"], a: 0, e: "Cheer up."}
+- {id: "e10i-6", at: final, sec: dialog, t: mcq, q: "„It's not the end of the world.” înseamnă…", o: ["nu e sfârșitul lumii", "lumea s-a terminat", "lumea e rea", "lumea e mică"], a: 0, e: "*It's not the end of the world* = nu e sfârșitul lumii."}
+- {id: "e10i-7", at: final, sec: expresii, t: mcq, q: "Care e corectă?", o: ["Cheer up!", "Cheers you up!", "Cheered up!", "Cheering up you!"], a: 0, e: "*Cheer up!* se spune scurt, ca un îndemn.", g: {1: "În expresie nu se pune *you*. Se spune scurt, ca un îndemn."}}

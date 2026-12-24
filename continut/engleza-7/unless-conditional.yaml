@@ -94,17 +94,17 @@ linkuri_subsol:
 - [small-changes.html, "Lecția anterioară: Reading: Small changes, big consequences"]
 - [energy-verbs.html, "Lecția următoare: Vocabulary: Verbs to talk about energy"]
 intrebari:
-- {id: "e8i-m1", at: regula, sec: regula, t: mcq, q: "„Unless” înseamnă…", o: ["if … not", "if", "because", "but"], a: 0, e: "Unless."}
-- {id: "e8i-m2", at: regula, sec: regula, t: mcq, q: "După unless folosim…", o: ["prezent simplu afirmativ", "will", "past", "-ing"], a: 0, e: "Present."}
-- {id: "e8i-m3", at: exercitii, sec: exercitii, t: mcq, q: "„___ you hurry, you'll miss the bus.”", o: ["Unless", "If not", "When", "Because"], a: 0, e: "Unless."}
-- {id: "e8i-m4", at: exercitii, sec: exercitii, t: mcq, q: "„Unless we recycle, the environment ___ suffer.”", o: ["will", "would", "is", "does"], a: 0, e: "Will."}
-- {id: "e8i-m5", at: test, sec: test, t: mcq, q: "Corectează: „unless you don't study”", o: ["unless you study", "unless not study", "if don't unless", "unless you studying"], a: 0, e: "Fără not."}
-- {id: "e8i-m6", at: test, sec: test, t: tf, q: "„Unless” se poate folosi cu „not”.", a: false, e: "Are deja sens negativ."}
+- {id: "e8i-m1", at: regula, sec: regula, t: mcq, q: "„Unless” înseamnă…", o: ["if … not", "if", "because", "but"], a: 0, e: "*Unless* = if … not.", g: {1: "*If* e doar jumătate. *Unless* are și o negație în el."}}
+- {id: "e8i-m2", at: regula, sec: regula, t: mcq, q: "După unless folosim…", o: ["prezent simplu afirmativ", "will", "past", "-ing"], a: 0, e: "Ca după *if*, se pune prezentul: *unless it stops raining*.", g: {1: "*Will* stă în cealaltă parte. După *unless*, ca după *if*, vine prezentul."}}
+- {id: "e8i-m3", at: exercitii, sec: exercitii, t: mcq, q: "„___ you hurry, you'll miss the bus.”", o: ["Unless", "If not", "When", "Because"], a: 0, e: "*Unless you hurry, you'll miss the bus.*", g: {1: "*If not* nu stă înaintea lui *you*. Există un singur cuvânt pentru „dacă nu”."}}
+- {id: "e8i-m4", at: exercitii, sec: exercitii, t: mcq, q: "„Unless we recycle, the environment ___ suffer.”", o: ["will", "would", "is", "does"], a: 0, e: "*Unless we recycle, the environment will suffer.*", g: {1: "*Would* e pentru situații imaginare. *Recycle*, la prezent, arată o condiție reală."}}
+- {id: "e8i-m5", at: test, sec: test, t: mcq, q: "Corectează: „unless you don't study”", o: ["unless you study", "unless not study", "if don't unless", "unless you studying"], a: 0, e: "*Unless* conține deja negația („dacă nu”), deci verbul de după el e afirmativ."}
+- {id: "e8i-m6", at: test, sec: test, t: tf, q: "„Unless” se poate folosi cu „not”.", a: false, e: "*Unless* = *if … not*. Ori unul, ori celălalt: *unless you hurry* sau *if you don't hurry*.", g: "*Unless* înseamnă „dacă nu”. Cu încă o negație, sensul se întoarce."}
 - {id: "e8i-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["unless", "if not"], ["will", "sigur"], ["might", "posibil"], ["when", "sigur în timp"]], e: "Cuvinte."}
-- {id: "e8i-2", at: final, sec: regula, t: mcq, q: "„We won't go ___ it stops raining.”", o: ["unless", "if not", "when not", "as"], a: 0, e: "Unless."}
-- {id: "e8i-3", at: final, sec: exercitii, t: mcq, q: "„They won't pass the exam ___ they study hard.”", o: ["unless", "if", "when", "than"], a: 0, e: "Unless."}
-- {id: "e8i-4", at: final, sec: exercitii, t: mcq, q: "Transformă: „if I don't get help” →", o: ["unless I get help", "unless I don't get help", "if I get help", "when not"], a: 0, e: "Unless."}
-- {id: "e8i-5", at: final, sec: test, t: mcq, q: "„She ___ him unless he asks nicely.” (nu-l ajută)", o: ["won't help", "will help", "helps", "helped"], a: 0, e: "Won't help."}
-- {id: "e8i-6", at: final, sec: test, t: tf, q: "Unless și if se folosesc împreună.", a: false, e: "Nu."}
-- {id: "e8i-7", at: final, sec: regula, t: mcq, q: "„Unless the weather ___ bad, we'll go to the beach.”", o: ["is", "will be", "was", "be"], a: 0, e: "Present."}
-- {id: "e8i-8", at: final, sec: regula, t: mcq, q: "„Won't she miss the train ___ she leaves now?”", o: ["unless", "if", "when", "since"], a: 0, e: "Unless."}
+- {id: "e8i-2", at: final, sec: regula, t: mcq, q: "„We won't go ___ it stops raining.”", o: ["unless", "if not", "when not", "as"], a: 0, e: "*We won't go unless it stops raining.*", g: {1: "*If not* nu stă înaintea lui *it*. Există un singur cuvânt pentru „dacă nu”."}}
+- {id: "e8i-3", at: final, sec: exercitii, t: mcq, q: "„They won't pass the exam ___ they study hard.”", o: ["unless", "if", "when", "than"], a: 0, e: "*They won't pass the exam unless they study hard.*", g: {1: "Cu *if* ar ieși „nu vor trece dacă învață”. Sensul e invers."}}
+- {id: "e8i-4", at: final, sec: exercitii, t: mcq, q: "Transformă: „if I don't get help” →", o: ["unless I get help", "unless I don't get help", "if I get help", "when not"], a: 0, e: "*Unless* conține deja negația („dacă nu”), deci verbul de după el e afirmativ.", g: {1: "*Unless* conține deja negația. *Don't* e în plus.", 2: "Ai pierdut negația. Sensul s-a întors."}}
+- {id: "e8i-5", at: final, sec: test, t: mcq, q: "„She ___ him unless he asks nicely.” (nu-l ajută)", o: ["won't help", "will help", "helps", "helped"], a: 0, e: "*She won't help him unless he asks nicely.*", g: {1: "Citește cu „dacă nu”: „dacă nu cere frumos…”. Îl ajută?"}}
+- {id: "e8i-6", at: final, sec: test, t: tf, q: "Unless și if se folosesc împreună.", a: false, e: "*Unless* = *if … not*. Ori unul, ori celălalt: *unless you hurry* sau *if you don't hurry*.", g: "*Unless* înlocuiește *if … not*. Amândouă deodată spun de două ori același lucru."}
+- {id: "e8i-7", at: final, sec: regula, t: mcq, q: "„Unless the weather ___ bad, we'll go to the beach.”", o: ["is", "will be", "was", "be"], a: 0, e: "*Unless the weather is bad, we'll go to the beach.*", g: {1: "*Will* stă în cealaltă parte. După *unless* vine prezentul."}}
+- {id: "e8i-8", at: final, sec: regula, t: mcq, q: "„Won't she miss the train ___ she leaves now?”", o: ["unless", "if", "when", "since"], a: 0, e: "*Won't she miss the train unless she leaves now?*", g: {1: "Cu *if* ar ieși că pierde trenul dacă pleacă. Sensul e invers."}}

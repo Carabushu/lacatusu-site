@@ -86,12 +86,12 @@ intrebari:
 - {id: "e3g-m2", at: interviu, sec: interviu, t: mcq, q: "Ce a fost înainte?", o: ["șofer de autobuz", "profesor", "doctor", "pilot"], a: 0, e: "Bus."}
 - {id: "e3g-m3", at: exercitii, sec: exercitii, t: mcq, q: "De ce a pierdut cântăreața avionul?", o: ["trafic", "a dormit", "a uitat biletul", "ploaie"], a: 0, e: "Traffic."}
 - {id: "e3g-m4", at: exercitii, sec: exercitii, t: mcq, q: "Partea cea mai rea a meseriei:", o: ["așteptarea", "pasagerii", "banii", "mașina"], a: 0, e: "Waiting."}
-- {id: "e3g-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Passenger” înseamnă…", o: ["pasager", "șofer", "bilet", "drum"], a: 0, e: "Passenger."}
-- {id: "e3g-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Traffic” înseamnă…", o: ["trafic", "vitezometru", "zăpadă", "șină"], a: 0, e: "Traffic."}
+- {id: "e3g-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Passenger” înseamnă…", o: ["pasager", "șofer", "bilet", "drum"], a: 0, e: "*Passenger* = pasager."}
+- {id: "e3g-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Traffic” înseamnă…", o: ["trafic", "vitezometru", "zăpadă", "șină"], a: 0, e: "*Traffic* = trafic."}
 - {id: "e3g-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["passenger", "pasager"], ["traffic", "trafic"], ["leave", "a lăsa"], ["independent", "independent"]], e: "Cuvinte."}
 - {id: "e3g-2", at: final, sec: interviu, t: tf, q: "Un pasager a uitat o chitară.", a: true, e: "Da."}
-- {id: "e3g-3", at: final, sec: interviu, t: tf, q: "Ioana nu a avut niciodată pasageri celebri.", a: false, e: "A avut."}
-- {id: "e3g-4", at: final, sec: interviu, t: mcq, q: "„Have passengers ever left anything?” folosește…", o: ["present perfect", "past simple", "will", "imperativ"], a: 0, e: "Present perfect."}
-- {id: "e3g-5", at: final, sec: exercitii, t: mcq, q: "Past simple al lui „leave”:", o: ["left", "leaved", "leaves", "leaving"], a: 0, e: "Left."}
-- {id: "e3g-6", at: final, sec: exercitii, t: tf, q: "„Last year a singer got in” e past simple.", a: true, e: "Da."}
-- {id: "e3g-7", at: final, sec: cuvinte, t: mcq, q: "„Taxi driver” e…", o: ["șofer de taxi", "mecanic", "pilot", "profesor"], a: 0, e: "Driver."}
+- {id: "e3g-3", at: final, sec: interviu, t: tf, q: "Ioana nu a avut niciodată pasageri celebri.", a: false, e: "A avut.", g: "Textul povestește chiar despre o cântăreață cunoscută, prinsă în trafic."}
+- {id: "e3g-4", at: final, sec: interviu, t: mcq, q: "„Have passengers ever left anything?” folosește…", o: ["present perfect", "past simple", "will", "imperativ"], a: 0, e: "*Have* + *left* (participiu) + *ever*.", g: {1: "Past simple ar începe cu *Did*. Aici e *Have* + participiu."}}
+- {id: "e3g-5", at: final, sec: exercitii, t: mcq, q: "Past simple al lui „leave”:", o: ["left", "leaved", "leaves", "leaving"], a: 0, e: "*Leave – left – left*.", g: {1: "*Leave* e neregulat, deci nu primește *-d*."}}
+- {id: "e3g-6", at: final, sec: exercitii, t: tf, q: "„Last year a singer got in” e past simple.", a: true, e: "*Last year* e un moment terminat, iar *got* e trecutul lui *get*."}
+- {id: "e3g-7", at: final, sec: cuvinte, t: mcq, q: "„Taxi driver” e…", o: ["șofer de taxi", "mecanic", "pilot", "profesor"], a: 0, e: "*Taxi driver* e șofer de taxi."}

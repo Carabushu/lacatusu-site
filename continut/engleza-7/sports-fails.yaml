@@ -96,12 +96,12 @@ intrebari:
 - {id: "e2f-m2", at: povesti, sec: povesti, t: mcq, q: "Ce făcea ciclistul când a căzut?", o: ["sărbătorea cu brațele în aer", "bea apă", "se oprise", "își lega pantofii"], a: 0, e: "Celebrating."}
 - {id: "e2f-m3", at: intrebari, sec: intrebari, t: mcq, q: "De ce nu a văzut fata mingea?", o: ["se uita în altă parte", "dormea", "era orbită", "nu era acolo"], a: 0, e: "Other way."}
 - {id: "e2f-m4", at: intrebari, sec: intrebari, t: mcq, q: "Pe ce loc a ajuns ciclistul?", o: ["al doilea", "primul", "al treilea", "nu a terminat"], a: 0, e: "Second."}
-- {id: "e2f-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Celebrate” înseamnă…", o: ["a sărbători", "a pierde", "a cădea", "a ajuta"], a: 0, e: "Celebrate."}
-- {id: "e2f-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Lose control” înseamnă…", o: ["a pierde controlul", "a câștiga", "a opri", "a cânta"], a: 0, e: "Lose control."}
+- {id: "e2f-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Celebrate” înseamnă…", o: ["a sărbători", "a pierde", "a cădea", "a ajuta"], a: 0, e: "*Celebrate* = a sărbători."}
+- {id: "e2f-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Lose control” înseamnă…", o: ["a pierde controlul", "a câștiga", "a opri", "a cânta"], a: 0, e: "*Lose control* = a pierde controlul."}
 - {id: "e2f-1", at: final, sec: povesti, t: match, q: "Potrivește.", pairs: [["fell off", "a căzut (de pe)"], ["pass", "a depăși"], ["worried", "îngrijorat"], ["bird", "pasăre"]], e: "Cuvinte."}
-- {id: "e2f-2", at: final, sec: povesti, t: tf, q: "Pasărea nu a mai zburat.", a: false, e: "A zburat."}
-- {id: "e2f-3", at: final, sec: intrebari, t: mcq, q: "„While he was cycling, he put his arms up” — acțiunea lungă e…", o: ["was cycling", "put", "arms", "up"], a: 0, e: "Continuu."}
-- {id: "e2f-4", at: final, sec: intrebari, t: mcq, q: "Care e past simple?", o: ["lost", "was cycling", "were playing", "was winning"], a: 0, e: "Lost."}
+- {id: "e2f-2", at: final, sec: povesti, t: tf, q: "Pasărea nu a mai zburat.", a: false, e: "A zburat.", g: "Pasărea s-a speriat, dar și-a revenit și a plecat în zbor."}
+- {id: "e2f-3", at: final, sec: intrebari, t: mcq, q: "„While he was cycling, he put his arms up” — acțiunea lungă e…", o: ["was cycling", "put", "arms", "up"], a: 0, e: "Continuu.", g: {1: "*Put* e întreruperea, scurtă. Acțiunea lungă are *-ing*."}}
+- {id: "e2f-4", at: final, sec: intrebari, t: mcq, q: "Care e past simple?", o: ["lost", "was cycling", "were playing", "was winning"], a: 0, e: "Lost.", g: {3: "*Was* + *-ing* e past continuous. Caută un singur cuvânt.", 1: "*Was* + *-ing* e past continuous. Caută un singur cuvânt."}}
 - {id: "e2f-5", at: final, sec: cuvinte, t: tf, q: "„While” se folosește de obicei cu past continuous.", a: true, e: "Da."}
-- {id: "e2f-6", at: final, sec: cuvinte, t: mcq, q: "„Everyone was worried” înseamnă…", o: ["toți erau îngrijorați", "toți râdeau", "toți plecau", "toți dormeau"], a: 0, e: "Worried."}
+- {id: "e2f-6", at: final, sec: cuvinte, t: mcq, q: "„Everyone was worried” înseamnă…", o: ["toți erau îngrijorați", "toți râdeau", "toți plecau", "toți dormeau"], a: 0, e: "*Everyone was worried* = toți erau îngrijorați."}
 - {id: "e2f-7", at: final, sec: povesti, t: mcq, q: "Cine a ajutat-o pe fată după ce a căzut?", o: ["un jucător a verificat dacă e bine", "nimeni", "arbitrul a plecat", "a plecat singură"], a: 0, e: "Hugged."}

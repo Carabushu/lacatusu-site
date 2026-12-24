@@ -158,6 +158,7 @@ intrebari:
   at: prepozitii
   sec: prepozitii
   t: mcq
+  g: {1: "*On* merge cu zilele. Aici e o oră.", 2: "*In* merge cu luni și ani. Aici e o oră."}
   q: „We have lessons ___ ten o’clock.”
   o:
   - at
@@ -165,11 +166,12 @@ intrebari:
   - in
   - of
   a: 0
-  e: At + oră.
+  e: "*We have lessons at ten o’clock.* At + oră."
 - id: ewd-m4
   at: prepozitii
   sec: prepozitii
   t: mcq
+  g: {1: "*On* merge cu zilele: *on 5 June*. Aici e doar luna.", 2: "*At* merge cu ora. Aici e o lună."}
   q: „My birthday is ___ June.”
   o:
   - in
@@ -177,7 +179,7 @@ intrebari:
   - at
   - to
   a: 0
-  e: In + lună.
+  e: "*My birthday is in June.* In + lună."
 - id: ewd-m5
   at: email
   sec: email
@@ -221,6 +223,7 @@ intrebari:
   at: final
   sec: prepozitii
   t: mcq
+  g: {3: "*By* merge cu vehicule: *by bus*. Pentru „pe jos” e altă prepoziție."}
   q: „I go to school ___ foot.” (pe jos)
   o:
   - 'on'
@@ -228,11 +231,12 @@ intrebari:
   - in
   - by
   a: 0
-  e: On foot = pe jos.
+  e: "*I go to school on foot.* On foot = pe jos."
 - id: ewd-3
   at: final
   sec: prepozitii
   t: mcq
+  g: {1: "În română poți spune „plin cu oameni”. *Full* cere altă prepoziție."}
   q: „The room was full ___ people.”
   o:
   - of
@@ -240,11 +244,12 @@ intrebari:
   - to
   - in
   a: 0
-  e: Full of.
+  e: "*The room was full of people.*"
 - id: ewd-4
   at: final
   sec: prepozitii
   t: mcq
+  g: {1: "*At* merge cu ora. Sâmbătă e o zi.", 2: "*In* merge cu luni și ani. Sâmbătă e o zi."}
   q: „See you ___ Saturday!”
   o:
   - 'on'
@@ -252,11 +257,12 @@ intrebari:
   - in
   - by
   a: 0
-  e: On + zi.
+  e: "*See you on Saturday!*"
 - id: ewd-5
   at: final
   sec: prepozitii
   t: mcq
+  g: {1: "*Between* înseamnă între doi. Aici e doar lângă tine."}
   q: „She sat ___ me at the restaurant.” (lângă)
   o:
   - next to
@@ -264,11 +270,12 @@ intrebari:
   - under
   - through
   a: 0
-  e: Next to = lângă.
+  e: "*She sat next to me at the restaurant.* Next to = lângă."
 - id: ewd-6
   at: final
   sec: timp
   t: mcq
+  g: {1: "*Did* arată deja trecutul. Verbul rămâne la forma de bază.", 2: "Lipsește auxiliarul. Întrebarea la trecut se face cu *did*."}
   q: Care propoziție e corectă?
   o:
   - Where did you go last weekend?

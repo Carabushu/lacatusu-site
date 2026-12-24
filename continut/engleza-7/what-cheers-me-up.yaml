@@ -88,16 +88,16 @@ linkuri_subsol:
 - [cheering-someone-up.html, "Lecția anterioară: Functions: Cheering someone up"]
 - [strange-laws.html, "Lecția următoare: Culture: Strange laws around the world"]
 intrebari:
-- {id: "e10j-m1", at: lista, sec: lista, t: mcq, q: "„Outdoors” înseamnă…", o: ["afară", "înăuntru", "sus", "jos"], a: 0, e: "Outdoors."}
-- {id: "e10j-m2", at: lista, sec: lista, t: mcq, q: "„Chatting with a friend” înseamnă…", o: ["a sta de vorbă cu un prieten", "a certa un prieten", "a pleca", "a mânca"], a: 0, e: "Chatting."}
-- {id: "e10j-m3", at: lista, sec: lista, t: mcq, q: "„Sleep” înseamnă…", o: ["somn", "joc", "carte", "poveste"], a: 0, e: "Sleep."}
-- {id: "e10j-m4", at: lista, sec: lista, t: mcq, q: "„Shopping” înseamnă…", o: ["cumpărături", "curățenie", "teme", "mers"], a: 0, e: "Shopping."}
-- {id: "e10j-m5", at: explica, sec: explica, t: mcq, q: "„It helps me ___ my problems.” (a uita)", o: ["forget", "forgetting", "forgot", "forgets"], a: 0, e: "Forget."}
+- {id: "e10j-m1", at: lista, sec: lista, t: mcq, q: "„Outdoors” înseamnă…", o: ["afară", "înăuntru", "sus", "jos"], a: 0, e: "*Outdoors* = afară.", g: {1: "Înăuntru e *indoors*. *Out* înseamnă afară."}}
+- {id: "e10j-m2", at: lista, sec: lista, t: mcq, q: "„Chatting with a friend” înseamnă…", o: ["a sta de vorbă cu un prieten", "a certa un prieten", "a pleca", "a mânca"], a: 0, e: "*Chatting with a friend* = a sta de vorbă cu un prieten."}
+- {id: "e10j-m3", at: lista, sec: lista, t: mcq, q: "„Sleep” înseamnă…", o: ["somn", "joc", "carte", "poveste"], a: 0, e: "*Sleep* = somn."}
+- {id: "e10j-m4", at: lista, sec: lista, t: mcq, q: "„Shopping” înseamnă…", o: ["cumpărături", "curățenie", "teme", "mers"], a: 0, e: "*Shopping* = cumpărături."}
+- {id: "e10j-m5", at: explica, sec: explica, t: mcq, q: "„It helps me ___ my problems.” (a uita)", o: ["forget", "forgetting", "forgot", "forgets"], a: 0, e: "*It helps me forget my problems.*", g: {1: "După *help me* nu merge *-ing*. Verbul rămâne simplu.", 3: "*-s* apare deja la *helps*. Al doilea verb rămâne simplu."}}
 - {id: "e10j-m6", at: explica, sec: explica, t: mcq, q: "Cum te ajută mersul afară?", o: ["uiți de probleme", "te îmbolnăvește", "te plictisește mereu", "nu te ajută"], a: 0, e: "Forget."}
 - {id: "e10j-1", at: final, sec: lista, t: match, q: "Potrivește.", pairs: [["outdoors", "afară"], ["sleep", "somn"], ["chocolate", "ciocolată"], ["party", "petrecere"]], e: "Cuvinte."}
-- {id: "e10j-2", at: final, sec: lista, t: tf, q: "Tuturor le prinde bine același lucru.", a: false, e: "Fiecare e altfel."}
+- {id: "e10j-2", at: final, sec: lista, t: tf, q: "Tuturor le prinde bine același lucru.", a: false, e: "Fiecare e altfel.", g: "Unul aleargă, altul citește. Nu există o rețetă pentru toți."}
 - {id: "e10j-3", at: final, sec: discutie, t: mcq, q: "Întrebarea pentru un coleg:", o: ["What cheers you up?", "Where is the cheer?", "Why you up?", "Cheer who?"], a: 0, e: "Întrebare."}
 - {id: "e10j-4", at: final, sec: discutie, t: mcq, q: "Un lucru sănătos care ajută:", o: ["mișcare și somn", "mult zahăr mereu", "ecrane toată noaptea", "nimic"], a: 0, e: "Sănătos."}
 - {id: "e10j-5", at: final, sec: explica, t: tf, q: "„I forget about problems” explică cum te ajută o activitate.", a: true, e: "Da."}
-- {id: "e10j-6", at: final, sec: explica, t: mcq, q: "„Help me see things more clearly” înseamnă…", o: ["mă ajută să văd mai clar", "nu văd", "mă încurcă", "mă obosește"], a: 0, e: "Clearly."}
-- {id: "e10j-7", at: final, sec: lista, t: mcq, q: "„Talking with family” înseamnă…", o: ["a vorbi cu familia", "a merge singur", "a face teme", "a dormi"], a: 0, e: "Family."}
+- {id: "e10j-6", at: final, sec: explica, t: mcq, q: "„Help me see things more clearly” înseamnă…", o: ["mă ajută să văd mai clar", "nu văd", "mă încurcă", "mă obosește"], a: 0, e: "*Help me see things more clearly* = mă ajută să văd mai clar."}
+- {id: "e10j-7", at: final, sec: lista, t: mcq, q: "„Talking with family” înseamnă…", o: ["a vorbi cu familia", "a merge singur", "a face teme", "a dormi"], a: 0, e: "*Talking with family* = a vorbi cu familia."}

@@ -129,16 +129,16 @@ linkuri_subsol:
 - [asking-permission.html, "Lecția anterioară: Asking for permission"]
 - [verbs-thinking.html, "Lecția următoare: Verbs about thinking"]
 intrebari:
-- {id: "e4e-m1", at: idei, sec: idei, t: mcq, q: "Ce spune textul despre creier?", o: ["E un hard disk.", "Nu e un hard disk, ci un sistem de rețele care crește.", "E un container.", "Nu se schimbă."], a: 1, e: "The brain is not a computer disk."}
+- {id: "e4e-m1", at: idei, sec: idei, t: mcq, q: "Ce spune textul despre creier?", o: ["E un hard disk.", "Nu e un hard disk, ci un sistem de rețele care crește.", "E un container.", "Nu se schimbă."], a: 1, e: "The brain is not a computer disk.", g: {0: "Textul pomenește hard disk-ul doar ca să spună că nu e așa."}}
 - {id: "e4e-m2", at: idei, sec: idei, t: tf, q: "Neuronal networks cresc în jurul neuronilor (nerve cells).", a: true, e: "Textul spune exact asta."}
-- {id: "e4e-m3", at: cum, sec: cum, t: mcq, q: "Care NU e condiție pentru schimbarea puternică a creierului?", o: ["să te intereseze", "să ai control", "să înveți doar noaptea", "să te concentrezi la sarcini grele"], a: 2, e: "Zull nu spune nimic despre noapte."}
+- {id: "e4e-m3", at: cum, sec: cum, t: mcq, q: "Care NU e condiție pentru schimbarea puternică a creierului?", o: ["să te intereseze", "să ai control", "să înveți doar noaptea", "să te concentrezi la sarcini grele"], a: 2, e: "Zull nu spune nimic despre noapte.", g: {3: "Concentrarea la sarcini grele e una dintre condiții. Caută ce nu apare în text."}}
 - {id: "e4e-m4", at: cum, sec: cum, t: mcq, q: "„Learning is brain change” înseamnă…", o: ["învățarea schimbă creierul", "creierul învață singur", "învățarea e boală", "creierul e un hard disk"], a: 0, e: "Zull: fără învățare nu se schimbă nimic."}
-- {id: "e4e-m5", at: vocab, sec: vocab, t: mcq, q: "„A weed” este…", o: ["o buruiană", "un neuron", "un recipient", "o rețea"], a: 0, e: "A wild plant in a garden."}
+- {id: "e4e-m5", at: vocab, sec: vocab, t: mcq, q: "„A weed” este…", o: ["o buruiană", "un neuron", "un recipient", "o rețea"], a: 0, e: "*A weed* este o buruiană. A wild plant in a garden."}
 - {id: "e4e-m6", at: titluri, sec: titluri, t: mcq, q: "Ce fel de text este „Learning is brain change”?", o: ["un articol de revistă", "o poveste de aventuri", "o reclamă", "o poezie"], a: 0, e: "Dă informații despre creier."}
 - {id: "e4e-1", at: final, sec: vocab, t: match, q: "Potrivește cuvântul cu sensul.", pairs: [["to store", "a păstra"], ["a container", "un recipient"], ["a weed", "o buruiană"], ["to concentrate", "a se concentra"]], e: "Cuvintele din text."}
-- {id: "e4e-2", at: final, sec: idei, t: tf, q: "The brain is like a hard disk. (conform textului)", a: false, e: "Textul spune contrariul."}
+- {id: "e4e-2", at: final, sec: idei, t: tf, q: "The brain is like a hard disk. (conform textului)", a: false, e: "Textul spune contrariul.", g: "Textul începe chiar cu contrariul: creierul crește și se schimbă, un disc nu."}
 - {id: "e4e-3", at: final, sec: idei, t: tf, q: "Whenever we learn something, a change happens in our brain.", a: true, e: "Fiecare învățare = o rețea nouă."}
-- {id: "e4e-4", at: final, sec: idei, t: tf, q: "We can’t really make our brain stronger.", a: false, e: "Zull spune că putem, în trei feluri."}
+- {id: "e4e-4", at: final, sec: idei, t: tf, q: "We can’t really make our brain stronger.", a: false, e: "Zull spune că putem, în trei feluri.", g: "*We can't* contrazice textul: paragraful 3 dă trei feluri de a-l întări."}
 - {id: "e4e-5", at: final, sec: titluri, t: mcq, q: "Titlul potrivit paragrafului 3 este…", o: ["How to make your brain stronger", "The brain – a fantastic computer", "What people believe about the brain", "Where to buy a brain"], a: 0, e: "Paragraful 3 dă sfaturi."}
 - {id: "e4e-6", at: final, sec: cum, t: mcq, q: "Când e schimbarea creierului cea mai puternică?", o: ["când te plictisești", "când ești interesat și ai control", "când nu faci nimic", "când ți se spune ce să faci mereu"], a: 1, e: "Interes și control."}
 - {id: "e4e-7", at: final, sec: vocab, t: mcq, q: "„Nerve cell” este…", o: ["neuron", "mușchi", "os", "sânge"], a: 0, e: "Nerve cell = neuron."}

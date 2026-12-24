@@ -165,6 +165,7 @@ intrebari:
   at: somany
   sec: somany
   t: mcq
+  g: {1: "*Some* e pentru propoziții afirmative. Aici e o negație.", 2: "*Isn't* e pentru singular. *Mushrooms* e plural."}
   q: Care propoziție e corectă?
   o:
   - There aren’t any mushrooms.
@@ -172,11 +173,12 @@ intrebari:
   - There isn’t any mushrooms.
   - There not any mushrooms.
   a: 0
-  e: 'În negativ: any.'
+  e: "*Mushrooms* e plural și propoziția e negativă: *aren't any*."
 - id: ewc-m4
   at: somany
   sec: somany
   t: mcq
+  g: {1: "*Any* merge în întrebări și negații. La cereri politicoase e alt cuvânt.", 2: "*A few* cere plural. Cafeaua nu se numără."}
   q: „I’d like ___ coffee, please.” (cerere politicoasă)
   o:
   - some
@@ -184,7 +186,7 @@ intrebari:
   - a few
   - many
   a: 0
-  e: 'La cereri și oferte: some.'
+  e: "*I’d like some coffee, please.* La cereri și oferte: some."
 - id: ewc-m5
   at: magazin
   sec: magazin
@@ -201,6 +203,7 @@ intrebari:
   at: magazin
   sec: magazin
   t: mcq
+  g: {1: "Factura e *bill*. *Change* sunt monedele pe care le primești înapoi."}
   q: „Here’s your change” înseamnă…
   o:
   - Iată restul
@@ -228,6 +231,7 @@ intrebari:
   at: final
   sec: somany
   t: mcq
+  g: {1: "*Some* e pentru propoziții afirmative. Întrebările obișnuite cer alt cuvânt."}
   q: „Are there ___ tomatoes?”
   o:
   - any
@@ -235,11 +239,12 @@ intrebari:
   - a
   - an
   a: 0
-  e: 'Întrebare: any.'
+  e: "*Are there any tomatoes?* Întrebare: any."
 - id: ewc-3
   at: final
   sec: somany
   t: mcq
+  g: {1: "*Any* merge în întrebări și negații. Aici propoziția e afirmativă.", 2: "*Many* cere plural. Iaurtul nu se numără."}
   q: „There’s ___ yoghurt in the fridge.” (afirmativ)
   o:
   - some
@@ -247,11 +252,12 @@ intrebari:
   - many
   - a few
   a: 0
-  e: 'Afirmativ: some.'
+  e: "*There’s some yoghurt in the fridge.* Afirmativ: some."
 - id: ewc-4
   at: final
   sec: somany
   t: mcq
+  g: {1: "*A* cere ceva ce poți număra. Laptele nu se numără.", 3: "*Many* cere plural. Laptele nu se numără."}
   q: „Is there ___ milk in the fridge?”
   o:
   - any
@@ -259,11 +265,12 @@ intrebari:
   - an
   - many
   a: 0
-  e: 'Întrebare + substantiv nenumărabil: any.'
+  e: "*Is there any milk in the fridge?* Întrebare + substantiv nenumărabil: any."
 - id: ewc-5
   at: final
   sec: magazin
   t: mcq
+  g: {1: "*Many* e pentru lucruri pe care le numeri. Prețul se întreabă cu alt cuvânt."}
   q: Cum întrebi „Cât costă?”
   o:
   - How much is that?

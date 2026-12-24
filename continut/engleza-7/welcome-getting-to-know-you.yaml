@@ -182,6 +182,7 @@ intrebari:
   at: intrebari
   sec: intrebari
   t: mcq
+  g: {1: "Ai schimbat perechea. *Are you doing* e chiar acum, *do you do* e în general."}
   q: „What do you do?” întreabă despre…
   o:
   - ce meserie / ocupație ai
@@ -194,6 +195,7 @@ intrebari:
   at: intrebari
   sec: intrebari
   t: mcq
+  g: {1: "Ai schimbat perechea. *Are you doing* e chiar acum, *do you do* e în general."}
   q: „What are you doing?” se referă la…
   o:
   - ce faci chiar acum
@@ -245,6 +247,7 @@ intrebari:
   at: final
   sec: intrebari
   t: mcq
+  g: {2: "*Like* e verb obișnuit. Întrebarea se face cu *do*, nu cu *be*.", 1: "*Does* merge cu *he*, *she*, *it*. Subiectul e *you*."}
   q: „___ you like studying English?” (întrebare cu răspuns Yes/No)
   o:
   - Do
@@ -252,11 +255,12 @@ intrebari:
   - Are
   - Is
   a: 0
-  e: 'Present simple cu you: Do you…?'
+  e: "*Do you like studying English?* Present simple cu you: Do you…?"
 - id: ewa-3
   at: final
   sec: intrebari
   t: mcq
+  g: {1: "Nu urmează niciun verb. „De unde ești” cere *be*.", 3: "*Is* merge cu *he*, *she*, *it*. Subiectul e *you*."}
   q: „Where ___ you from?”
   o:
   - are
@@ -264,11 +268,12 @@ intrebari:
   - does
   - is
   a: 0
-  e: Where are you from? – verbul to be.
+  e: "*Where are you from?* Întrebarea se face cu verbul *to be*."
 - id: ewa-4
   at: final
   sec: intrebari
   t: mcq
+  g: {1: "Întrebarea începe cu *Are*, deci răspunsul nu folosește *do*.", 3: "*Amn't* nu se folosește. Se spune *I'm not*."}
   q: '„Are you 14?” – răspuns scurt corect, dacă ai 13 ani:'
   o:
   - No, I’m 13.
@@ -300,7 +305,7 @@ intrebari:
   - cousin
   - grandma
   a: 0
-  e: Husband (soț) and wife (soție).
+  e: "*Husband* = soț, *wife* = soție."
 - id: ewa-7
   at: final
   sec: intrebari
@@ -312,6 +317,7 @@ intrebari:
   at: final
   sec: familie
   t: tf
+  g: "În română ai „văr” și „verișoară”. Engleza are un singur cuvânt."
   q: „Cousin” se folosește doar pentru băieți.
   a: false
   e: Cousin = văr / verișoară, pentru ambele.

@@ -83,16 +83,16 @@ linkuri_subsol:
 - [housework.html, "Lecția anterioară: Vocabulary: Housework"]
 - [treasure-hunt.html, "Lecția următoare: Photostory: The treasure hunt"]
 intrebari:
-- {id: "e1i-m1", at: reguli, sec: reguli, t: mcq, q: "„Students have to study for tests” înseamnă…", o: ["e necesar", "e interzis", "e o idee", "e un joc"], a: 0, e: "Have to."}
-- {id: "e1i-m2", at: reguli, sec: reguli, t: mcq, q: "„Rubbish” înseamnă…", o: ["gunoi", "carte", "pix", "scaun"], a: 0, e: "Rubbish."}
-- {id: "e1i-m3", at: parere, sec: parere, t: mcq, q: "„It's not fair” înseamnă…", o: ["nu e corect", "e frumos", "e ușor", "e vechi"], a: 0, e: "Not fair."}
+- {id: "e1i-m1", at: reguli, sec: reguli, t: mcq, q: "„Students have to study for tests” înseamnă…", o: ["e necesar", "e interzis", "e o idee", "e un joc"], a: 0, e: "*Students have to study for tests* = e necesar.", g: {2: "O idee ar fi cu *should*. *Have to* arată o obligație."}}
+- {id: "e1i-m2", at: reguli, sec: reguli, t: mcq, q: "„Rubbish” înseamnă…", o: ["gunoi", "carte", "pix", "scaun"], a: 0, e: "*Rubbish* = gunoi."}
+- {id: "e1i-m3", at: parere, sec: parere, t: mcq, q: "„It's not fair” înseamnă…", o: ["nu e corect", "e frumos", "e ușor", "e vechi"], a: 0, e: "*It's not fair* = nu e corect."}
 - {id: "e1i-m4", at: parere, sec: parere, t: mcq, q: "Cum spui că ești de acord?", o: ["I agree because …", "No way", "Maybe never", "Stop"], a: 0, e: "Agree."}
 - {id: "e1i-m5", at: vot, sec: vot, t: mcq, q: "O regulă bună este…", o: ["clară și respectată de toți", "secretă", "foarte lungă", "impusă fără explicație"], a: 0, e: "Clară."}
 - {id: "e1i-m6", at: vot, sec: vot, t: mcq, q: "Ce faceți cu regulile?", o: ["le votați și le puneți pe afiș", "le ascundeți", "le ștergeți", "le uitați"], a: 0, e: "Votați."}
 - {id: "e1i-1", at: final, sec: reguli, t: match, q: "Potrivește.", pairs: [["have to", "necesar"], ["should", "sfat"], ["mustn't", "interzis"], ["don't have to", "nu e necesar"]], e: "Moduri."}
-- {id: "e1i-2", at: final, sec: reguli, t: tf, q: "Elevii trebuie să lase gunoi pe bănci.", a: false, e: "Mustn't."}
-- {id: "e1i-3", at: final, sec: parere, t: mcq, q: "„I think it's fair that …” exprimă…", o: ["o părere", "o întrebare", "un ordin", "un nume"], a: 0, e: "Părere."}
+- {id: "e1i-2", at: final, sec: reguli, t: tf, q: "Elevii trebuie să lase gunoi pe bănci.", a: false, e: "Mustn't.", g: "*Rubbish* înseamnă gunoi. Regula spune că e interzis să-l lași pe bănci."}
+- {id: "e1i-3", at: final, sec: parere, t: mcq, q: "„I think it's fair that …” exprimă…", o: ["o părere", "o întrebare", "un ordin", "un nume"], a: 0, e: "*I think it's fair that …* exprimă o părere."}
 - {id: "e1i-4", at: final, sec: parere, t: mcq, q: "Regulile se discută…", o: ["în clasă, cu respect", "în secret", "doar cu directorul", "niciodată"], a: 0, e: "Discuție."}
 - {id: "e1i-5", at: final, sec: vot, t: tf, q: "Votul ajută ca toți să respecte regulile.", a: true, e: "Da."}
-- {id: "e1i-6", at: final, sec: reguli, t: mcq, q: "„Students should speak English as much as possible” e…", o: ["un sfat", "o interdicție", "o obligație", "o glumă"], a: 0, e: "Should."}
-- {id: "e1i-7", at: final, sec: vot, t: mcq, q: "„A poster” înseamnă…", o: ["un afiș", "un pix", "un test", "un scaun"], a: 0, e: "Poster."}
+- {id: "e1i-6", at: final, sec: reguli, t: mcq, q: "„Students should speak English as much as possible” e…", o: ["un sfat", "o interdicție", "o obligație", "o glumă"], a: 0, e: "*Students should speak English as much as possible* e un sfat.", g: {2: "*Should* e mai blând decât *must*: recomandă, nu obligă."}}
+- {id: "e1i-7", at: final, sec: vot, t: mcq, q: "„A poster” înseamnă…", o: ["un afiș", "un pix", "un test", "un scaun"], a: 0, e: "*A poster* = un afiș."}
