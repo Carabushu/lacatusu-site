@@ -19,7 +19,12 @@ window.BANK = {
      "spori"
     ],
     "a": 1,
-    "e": "Tuberculii sunt tulpini subterane; ceapa are bulb, căpșunul rizom."
+    "e": "Tuberculii sunt tulpini subterane; ceapa are bulb, căpșunul rizom.",
+    "g": {
+     "0": "Bulb are ceapa: e făcut din foi suprapuse. Cartoful e plin.",
+     "2": "Rizom are căpșunul. Cartoful e o tulpină îngroșată, cu rezerve.",
+     "3": "Sporii sunt la ferigi, mușchi și ciuperci. Cartoful are flori și tulpini subterane."
+    }
    },
    {
     "id": "at-m2",
@@ -28,7 +33,8 @@ window.BANK = {
     "t": "tf",
     "q": "La altoire, planta fixată în pământ se numește portaltoi.",
     "a": true,
-    "e": "Altoiul e partea îmbinată."
+    "e": "Portaltoiul poartă altoiul: el are rădăcina. Altoiul e partea îmbinată pe el.",
+    "g": "Descompune cuvântul: „port-altoi” poartă altoiul. Cine are rădăcina?"
    },
    {
     "id": "at-m3",
@@ -43,7 +49,12 @@ window.BANK = {
      "flori"
     ],
     "a": 2,
-    "e": "Sorii sunt grupări ruginii de sporangi."
+    "e": "Sorii sunt grupări ruginii de sporangi.",
+    "g": {
+     "0": "Capsula e la mușchi. La ferigi, uită-te pe dosul frunzei.",
+     "1": "Sub pălărie sunt sporii ciupercilor. Feriga are frunze.",
+     "3": "Ferigile nu fac flori: de aceea se înmulțesc prin spori."
+    }
    },
    {
     "id": "at-m4",
@@ -52,7 +63,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mușchii formează spori în capsula din vârful tulpiniței.",
     "a": true,
-    "e": "Capsula e locul sporilor la mușchi."
+    "e": "Capsula e locul sporilor la mușchi.",
+    "g": "Poate te-ai gândit la ferigi, care au sporii pe frunze. Mușchii au o capsulă."
    },
    {
     "id": "at-m5",
@@ -67,7 +79,12 @@ window.BANK = {
      "marcotaj"
     ],
     "a": 0,
-    "e": "Celula face un mugur."
+    "e": "Celula de drojdie face un mugur, care crește și devine o celulă nouă.",
+    "g": {
+     "1": "Butășirea folosește fragmente de plantă. Drojdia are o singură celulă.",
+     "2": "Aceasta e o metodă pentru plante cu tulpină. Drojdia are o singură celulă.",
+     "3": "Aceasta e o metodă pentru plante cu tulpină. Drojdia are o singură celulă."
+    }
    },
    {
     "id": "at-m6",
@@ -76,7 +93,12 @@ window.BANK = {
     "t": "num",
     "q": "O bacterie se împarte la fiecare 20 de minute. Câte diviziuni au loc în 40 de minute?",
     "a": 2,
-    "e": "40 : 20 = 2."
+    "e": "40 : 20 = 2 diviziuni. Dintr-o bacterie ies astfel 4.",
+    "g": {
+     "4": "Ai numărat bacteriile de la final. Întrebarea cere de câte ori s-au împărțit.",
+     "20": "Aici nu scazi și nu înmulțești. Vezi de câte ori încap 20 de minute în 40.",
+     "800": "Aici nu scazi și nu înmulțești. Vezi de câte ori încap 20 de minute în 40."
+    }
    },
    {
     "id": "at-1",
@@ -102,7 +124,7 @@ window.BANK = {
       "ceapa"
      ]
     ],
-    "e": "Exemple din lecție."
+    "e": "Butașii sunt fragmente de plantă; la marcotaj lăstarul se înrădăcinează înainte de desprindere; tuberculul și bulbul sunt tulpini subterane."
    },
    {
     "id": "at-2",
@@ -117,7 +139,11 @@ window.BANK = {
      "a face semințe"
     ],
     "a": 0,
-    "e": "Crește calitatea și rezistența."
+    "e": "Altoiul dă fructele dorite, iar portaltoiul poate da rezistență.",
+    "g": {
+     "1": "Sporii apar la plantele fără flori. Altoirea se face la pomi și la vița-de-vie.",
+     "3": "Semințele se fac fără ajutorul omului. Altoirea îmbină două plante."
+    }
    },
    {
     "id": "at-3",
@@ -126,7 +152,8 @@ window.BANK = {
     "t": "tf",
     "q": "Înmulțirea vegetativă poate fi și artificială, făcută de om.",
     "a": true,
-    "e": "Butășirea și altoirea sunt exemple."
+    "e": "Butășirea și altoirea sunt exemple.",
+    "g": "Gândește-te cine taie butașii și cine face altoirea."
    },
    {
     "id": "at-4",
@@ -141,7 +168,12 @@ window.BANK = {
      "în fruct"
     ],
     "a": 0,
-    "e": "Sub pălăria ciupercilor."
+    "e": "Sub pălăria ciupercii sunt locurile unde se formează sporii.",
+    "g": {
+     "1": "Ciupercile nu au rădăcină. Uită-te sub partea lată de sus.",
+     "2": "Ciupercile nu au flori și fructe. De aceea se înmulțesc prin spori.",
+     "3": "Ciupercile nu au flori și fructe. De aceea se înmulțesc prin spori."
+    }
    },
    {
     "id": "at-5",
@@ -150,7 +182,8 @@ window.BANK = {
     "t": "tf",
     "q": "Diviziunea celulară înlocuiește și celulele moarte la organismele pluricelulare.",
     "a": true,
-    "e": "Asigură creșterea și înlocuirea celulelor."
+    "e": "Asigură creșterea și înlocuirea celulelor.",
+    "g": "Gândește-te cum se vindecă o rană: de unde vin celulele noi?"
    },
    {
     "id": "at-6",
@@ -172,7 +205,7 @@ window.BANK = {
       "spori"
      ]
     ],
-    "e": "Fiecare are modul ei."
+    "e": "Drojdia face muguri, bacteria se împarte în două, iar feriga formează spori pe dosul frunzelor."
    },
    {
     "id": "at-7",
@@ -187,7 +220,11 @@ window.BANK = {
      "germinație"
     ],
     "a": 0,
-    "e": "Drojdia de bere la pâine și bere, cea de vin la vin."
+    "e": "Drojdia de bere la pâine și bere, cea de vin la vin.",
+    "g": {
+     "1": "Aceasta ține de plante. Drojdia e o ciupercă cu o singură celulă, folosită la aluat.",
+     "2": "Aceasta ține de plante. Drojdia e o ciupercă cu o singură celulă, folosită la aluat."
+    }
    }
   ],
   "unit": "biologie-7-u6"
@@ -209,7 +246,11 @@ window.BANK = {
      "fixe"
     ],
     "a": 2,
-    "e": "Oasele cutiei craniene sunt unite prin suturi, articulații fixe, cu margini dințate sau solzoase."
+    "e": "Oasele cutiei craniene sunt unite prin suturi, articulații fixe, cu margini dințate sau solzoase.",
+    "g": {
+     "0": "Mobile sunt genunchiul sau umărul. Oasele craniului nu se mișcă între ele.",
+     "1": "Semimobile sunt cele dintre vertebre. Oasele craniului nu se mișcă deloc între ele."
+    }
    },
    {
     "id": "ar-m2",
@@ -218,7 +259,8 @@ window.BANK = {
     "t": "tf",
     "q": "Poziția corectă a oaselor în articulațiile mobile este menținută de ligamente.",
     "a": true,
-    "e": "Ligamentele țin oasele la locul lor; capsula le ține în contact."
+    "e": "Ligamentele țin oasele la locul lor; capsula le ține în contact.",
+    "g": "Poate te-ai gândit la tendoane, dar ele prind mușchiul de os. Ligamentele leagă os de os."
    },
    {
     "id": "ar-m3",
@@ -232,7 +274,11 @@ window.BANK = {
      "punctul de sprijin"
     ],
     "a": 2,
-    "e": "Ordinul I: S la mijloc (capul pe coloană)."
+    "e": "Ordinul I: S la mijloc (capul pe coloană).",
+    "g": {
+     "0": "Cu forța la mijloc e ordinul III, ca la antebraț.",
+     "1": "Cu rezistența la mijloc e ordinul II, ca la ridicarea pe vârfuri."
+    }
    },
    {
     "id": "ar-m4",
@@ -246,7 +292,11 @@ window.BANK = {
      "deltoidul"
     ],
     "a": 1,
-    "e": "Tricepsul, din spatele brațului, întinde antebrațul; bicepsul îl îndoaie."
+    "e": "Tricepsul, din spatele brațului, întinde antebrațul; bicepsul îl îndoaie.",
+    "g": {
+     "0": "Bicepsul îndoaie antebrațul. Extensia e mișcarea inversă.",
+     "2": "Deltoidul e la umăr și ridică brațul. Aici se mișcă antebrațul."
+    }
    },
    {
     "id": "ar-1",
@@ -261,7 +311,12 @@ window.BANK = {
      "prezintă discuri intervertebrale"
     ],
     "a": 3,
-    "e": "Semimobile = între vertebre, cu discuri intervertebrale. Marginea dințată e la cele fixe; capsula și rotația, la cele mobile."
+    "e": "Semimobile = între vertebre, cu discuri intervertebrale. Marginea dințată e la cele fixe; capsula și rotația, la cele mobile.",
+    "g": {
+     "0": "Marginea dințată e la oasele craniului, deci la articulațiile fixe.",
+     "1": "Aceasta e la articulațiile mobile, ca umărul. Cele semimobile sunt între vertebre.",
+     "2": "Aceasta e la articulațiile mobile, ca umărul. Cele semimobile sunt între vertebre."
+    }
    },
    {
     "id": "ar-2",
@@ -276,7 +331,12 @@ window.BANK = {
      "ține capul în echilibru"
     ],
     "a": 1,
-    "e": "Ordinul II = ridicarea pe vârfuri. Mușchii gâtului și echilibrul capului țin de ordinul I; cele mai răspândite sunt de ordinul III."
+    "e": "Ordinul II = ridicarea pe vârfuri. Mușchii gâtului și echilibrul capului țin de ordinul I; cele mai răspândite sunt de ordinul III.",
+    "g": {
+     "0": "Capul ținut în echilibru e pârghie de ordinul I: sprijinul e la mijloc.",
+     "3": "Capul ținut în echilibru e pârghie de ordinul I: sprijinul e la mijloc.",
+     "2": "Cele mai răspândite sunt pârghiile de ordinul III, ca antebrațul."
+    }
    },
    {
     "id": "ar-3",
@@ -291,7 +351,12 @@ window.BANK = {
      "humerusul și omoplatul"
     ],
     "a": 3,
-    "e": "La umăr se articulează humerusul cu omoplatul."
+    "e": "La umăr se articulează humerusul cu omoplatul.",
+    "g": {
+     "2": "Omoplatul și clavicula formează centura. Ca brațul să se miște, trebuie și osul brațului.",
+     "1": "Trei oase lungi se întâlnesc la cot, nu la umăr. Aici e și un os lat.",
+     "0": "Osul lat e bun, dar celălalt e osul brațului, iar el e lung."
+    }
    },
    {
     "id": "ar-4",
@@ -322,7 +387,8 @@ window.BANK = {
     "t": "tf",
     "q": "Genunchiul este cea mai complexă articulație și are menisc.",
     "a": true,
-    "e": "Genunchiul are meniscuri, ligamente, capsulă, iar în față rotula."
+    "e": "Genunchiul are meniscuri, ligamente, capsulă, iar în față rotula.",
+    "g": "Gândește-te ce apără genunchiul la sărituri: între oase sunt două perne de cartilaj."
    },
    {
     "id": "ar-6",
@@ -331,7 +397,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mușchii antagoniști se contractă în același timp ca să miște articulația.",
     "a": false,
-    "e": "Când unul se contractă, celălalt se relaxează; au efecte opuse."
+    "e": "Când unul se contractă, celălalt se relaxează; au efecte opuse.",
+    "g": "Dacă ar trage amândoi odată, antebrațul ar sta pe loc."
    },
    {
     "id": "ar-7",
@@ -368,7 +435,11 @@ window.BANK = {
      "mușchi ai feței"
     ],
     "a": 1,
-    "e": "Fontanelele permit creșterea craniului și a encefalului; apoi se închid."
+    "e": "Fontanelele permit creșterea craniului și a encefalului; apoi se închid.",
+    "g": {
+     "0": "Discurile dintre vertebre sunt la coloană. Fontanelele sunt pe capul bebelușului.",
+     "2": "Cartilajele din genunchi sunt meniscurile. Fontanelele sunt pe capul bebelușului."
+    }
    }
   ],
   "unit": "biologie-7-u5"
@@ -391,7 +462,11 @@ window.BANK = {
      "săptămânal"
     ],
     "a": 0,
-    "e": "Alternanța somn–veghe."
+    "e": "Circadian înseamnă „cam o zi”: exemplul din lecție e alternanța somn–veghe.",
+    "g": {
+     "1": "Lunar e, de exemplu, ciclul ovarian. 24 de ore înseamnă o zi.",
+     "2": "Anual e, de exemplu, migrația păsărilor. 24 de ore înseamnă o zi."
+    }
    },
    {
     "id": "bi-m2",
@@ -400,7 +475,8 @@ window.BANK = {
     "t": "tf",
     "q": "Bioritmurile sunt determinate genetic și influențate de factorii de mediu.",
     "a": true,
-    "e": "Așa spune lecția."
+    "e": "Ritmul e moștenit prin gene, iar factorii de mediu, ca lumina și temperatura, îl influențează.",
+    "g": "Contează ambele: ce moștenești și ce e în jur, de exemplu lumina."
    },
    {
     "id": "bi-m3",
@@ -415,7 +491,12 @@ window.BANK = {
      "hiemal"
     ],
     "a": 0,
-    "e": "Prevernal."
+    "e": "Prevernal: „pre-” înseamnă înainte, iar vernalul e sezonul primăverii.",
+    "g": {
+     "1": "Estival ține de vară. Caută sezonul dinaintea vernalului.",
+     "2": "Și acesta e un sezon de trecere, dar de la vară la toamnă.",
+     "3": "Hiemal e chiar iarna. Se cere trecerea spre primăvară."
+    }
    },
    {
     "id": "bi-m4",
@@ -424,7 +505,8 @@ window.BANK = {
     "t": "tf",
     "q": "Toamna frunzele se îngălbenesc pentru că scade cantitatea de clorofilă.",
     "a": true,
-    "e": "Lumina e mai puțină."
+    "e": "Toamna e mai puțină lumină, deci mai puțină clorofilă, pigmentul verde.",
+    "g": "Galbenul era deja în frunză, acoperit de verde. Verdele e clorofila."
    },
    {
     "id": "bi-m5",
@@ -439,7 +521,11 @@ window.BANK = {
      "se îngroapă în mâl"
     ],
     "a": 0,
-    "e": "Caută hrană."
+    "e": "Iarna, lupii coboară la altitudini mai mici în căutarea hranei.",
+    "g": {
+     "1": "Spre sud migrează păsările: aceea e migrația orizontală. „Vertical” înseamnă sus-jos.",
+     "2": "Hibernează ariciul și liliecii. Lupii sunt activi și iarna."
+    }
    },
    {
     "id": "bi-m6",
@@ -448,7 +534,8 @@ window.BANK = {
     "t": "tf",
     "q": "Păsările și mamiferele sunt homeoterme.",
     "a": true,
-    "e": "Își mențin constantă temperatura corpului."
+    "e": "Își mențin constantă temperatura corpului.",
+    "g": "Gândește-te la tine: ai cam aceeași temperatură vara și iarna."
    },
    {
     "id": "bi-1",
@@ -470,7 +557,7 @@ window.BANK = {
       "migrația păsărilor"
      ]
     ],
-    "e": "După durata ciclului."
+    "e": "Gândește-te cât durează un ciclu: o zi, cam o lună sau un an."
    },
    {
     "id": "bi-2",
@@ -479,7 +566,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ciclurile de 23, 28 și 33 de zile („biorhythm”) sunt confirmate științific.",
     "a": false,
-    "e": "Studiile controlate nu le-au confirmat."
+    "e": "Studiile controlate nu le-au confirmat, chiar dacă se vorbește mult despre ele.",
+    "g": "Sunt cunoscute, dar asta nu e o dovadă. Contează ce au arătat studiile controlate."
    },
    {
     "id": "bi-3",
@@ -494,7 +582,10 @@ window.BANK = {
      "opt"
     ],
     "a": 2,
-    "e": "Hiemal, prevernal, vernal, estival, serotinal, autumnal (patru anotimpuri)."
+    "e": "Hiemal, prevernal, vernal, estival, serotinal, autumnal (patru anotimpuri).",
+    "g": {
+     "1": "Patru sunt anotimpurile. Manualul împarte anul și în sezoane, care sunt mai multe."
+    }
    },
    {
     "id": "bi-4",
@@ -509,7 +600,12 @@ window.BANK = {
      "vânt"
     ],
     "a": 0,
-    "e": "Fotosinteza se reduce."
+    "e": "Cu lumină mai puțină, fotosinteza se reduce, iar frunzele nu mai aduc folos plantei.",
+    "g": {
+     "1": "Toamna temperatura scade, nu crește. Gândește-te și la cât de scurte sunt zilele.",
+     "2": "Toamna plouă, deci apa din sol nu lipsește. Ce se schimbă la zile?",
+     "3": "Vântul doar smulge frunzele deja pregătite să cadă. Ce le-a pregătit?"
+    }
    },
    {
     "id": "bi-5",
@@ -524,7 +620,12 @@ window.BANK = {
      "cocorul"
     ],
     "a": 0,
-    "e": "Își face rezerve de grăsime și se trezește din când în când."
+    "e": "Își face rezerve de grăsime și se trezește din când în când.",
+    "g": {
+     "1": "Acesta hibernează: stă complet nemișcat. În letargie, animalul se mai trezește.",
+     "2": "Acesta hibernează: stă complet nemișcat. În letargie, animalul se mai trezește.",
+     "3": "Cocorul pleacă iarna în țări calde. Caută un animal care rămâne și doarme."
+    }
    },
    {
     "id": "bi-6",
@@ -533,7 +634,8 @@ window.BANK = {
     "t": "tf",
     "q": "Estivația este somnul de vară al unor animale din zone tropicale secetoase.",
     "a": true,
-    "e": "Durează 2–5 luni."
+    "e": "Animalele trec așa peste seceta de vară; estivația durează 2–5 luni.",
+    "g": "Ai putea crede că animalele dorm lung doar iarna. „Estival” înseamnă de vară."
    },
    {
     "id": "bi-7",
@@ -559,7 +661,7 @@ window.BANK = {
       "letargie"
      ]
     ],
-    "e": "Adaptări la iarnă."
+    "e": "Barza zboară spre țări calde, lupul coboară din munte, ariciul hibernează, iar ursul doarme și se mai trezește."
    }
   ],
   "unit": "biologie-7-u7"
@@ -582,7 +684,12 @@ window.BANK = {
      "talamus și hipotalamus"
     ],
     "a": 0,
-    "e": "Trunchiul are trei etaje: bulb rahidian, punte și mezencefal."
+    "e": "Trunchiul are trei etaje: bulb rahidian, punte și mezencefal.",
+    "g": {
+     "1": "Aceștia sunt lobi ai emisferelor cerebrale. Trunchiul e dedesubt, spre măduvă.",
+     "2": "Vermisul și cele două emisfere sunt părțile cerebelului.",
+     "3": "Talamusul și hipotalamusul sunt deasupra trunchiului cerebral, nu etaje ale lui."
+    }
    },
    {
     "id": "en-m2",
@@ -591,7 +698,8 @@ window.BANK = {
     "t": "tf",
     "q": "Reflexul respirator se închide în trunchiul cerebral.",
     "a": true,
-    "e": "Respirația, deglutiția, tusea, cardioinhibitorul sunt reflexe vitale ale trunchiului."
+    "e": "Respirația, deglutiția, tusea, cardioinhibitorul sunt reflexe vitale ale trunchiului.",
+    "g": "Respiri și când dormi, fără să te gândești. Reflexele vitale nu depind de scoarță."
    },
    {
     "id": "en-m3",
@@ -606,7 +714,12 @@ window.BANK = {
      "forma senzațiile"
     ],
     "a": 0,
-    "e": "Cerebelul: tonus muscular, coordonare, echilibru."
+    "e": "Cerebelul: tonus muscular, coordonare, echilibru.",
+    "g": {
+     "1": "Hormoni produce hipotalamusul. Cerebelul ține de mișcare.",
+     "2": "Temperatura o reglează hipotalamusul. Cerebelul ține de mișcare.",
+     "3": "Senzațiile se formează în scoarța cerebrală. Cerebelul ține de mișcare."
+    }
    },
    {
     "id": "en-m4",
@@ -615,7 +728,8 @@ window.BANK = {
     "t": "tf",
     "q": "Hipotalamusul controlează temperatura corpului.",
     "a": true,
-    "e": "Reglează și foamea, setea, somnul; e numit „creier vegetativ”."
+    "e": "Reglează și foamea, setea, somnul; e numit „creier vegetativ”.",
+    "g": "Hipotalamusul nu face doar hormoni: reglează și foamea, setea, somnul."
    },
    {
     "id": "en-m5",
@@ -630,7 +744,12 @@ window.BANK = {
      "occipital"
     ],
     "a": 3,
-    "e": "Ochi – lob occipital."
+    "e": "Ochii sunt în față, dar aria văzului e în spatele creierului, în lobul occipital.",
+    "g": {
+     "0": "Pare logic, fiindcă ochii sunt în față. Aria văzului e însă în partea opusă.",
+     "1": "În lobul parietal ajung atingerea, căldura și durerea.",
+     "2": "În lobul temporal ajung auzul și mirosul."
+    }
    },
    {
     "id": "en-m6",
@@ -671,7 +790,12 @@ window.BANK = {
      "cerebel"
     ],
     "a": 2,
-    "e": "Se închid la nivelul scoarței."
+    "e": "Reflexele condiționate se învață, iar centrii lor sunt în scoarța cerebrală.",
+    "g": {
+     "0": "Măduva are centrii unor reflexe înnăscute, ca cel rotulian. Cele condiționate se învață.",
+     "1": "Trunchiul are centrii reflexelor vitale, înnăscute. Cele condiționate se învață.",
+     "3": "Cerebelul coordonează mișcările și echilibrul. Reflexele condiționate se învață."
+    }
    },
    {
     "id": "en-m8",
@@ -680,7 +804,8 @@ window.BANK = {
     "t": "tf",
     "q": "Reflexele necondiționate sunt caracteristice speciei.",
     "a": true,
-    "e": "Se manifestă la toți indivizii din aceeași specie."
+    "e": "Se manifestă la toți indivizii din aceeași specie.",
+    "g": "Ai schimbat perechea: ale individului sunt cele învățate, adică cele condiționate."
    },
    {
     "id": "en-1",
@@ -689,7 +814,12 @@ window.BANK = {
     "t": "num",
     "q": "Câte perechi de nervi cranieni sunt în total?",
     "a": 12,
-    "e": "12 perechi; 10 dintre ele (III–XII) își au originea în trunchiul cerebral."
+    "e": "12 perechi; 10 dintre ele (III–XII) își au originea în trunchiul cerebral.",
+    "g": {
+     "10": "10 sunt doar cei cu originea în trunchiul cerebral. Se cere totalul.",
+     "31": "31 sunt perechile de nervi spinali. Aici e vorba de nervii cranieni.",
+     "24": "Ai numărat nervii unul câte unul. Se cer perechile."
+    }
    },
    {
     "id": "en-2",
@@ -698,7 +828,8 @@ window.BANK = {
     "t": "tf",
     "q": "Nervii cranieni I, II și VIII sunt nervi senzoriali (miros, văz, auz și echilibru).",
     "a": true,
-    "e": "Aduc informații despre miros, văz, auz și echilibru."
+    "e": "Aduc informații despre miros, văz, auz și echilibru.",
+    "g": "Gândește-te la simțuri: mirosul, văzul, auzul. Nervii lor doar aduc informații."
    },
    {
     "id": "en-3",
@@ -713,7 +844,12 @@ window.BANK = {
      "pierderea auzului"
     ],
     "a": 0,
-    "e": "Pot apărea obezitate, pierderea capacității de a menține temperatura și a apetitului."
+    "e": "Pot apărea obezitate, pierderea capacității de a menține temperatura și a apetitului.",
+    "g": {
+     "1": "Mișcarea mâinilor e comandată de scoarță. Hipotalamusul reglează foamea, setea și temperatura.",
+     "2": "Văzul ține de lobul occipital. Hipotalamusul reglează foamea, setea și temperatura.",
+     "3": "Auzul ține de lobul temporal. Hipotalamusul reglează foamea, setea și temperatura."
+    }
    },
    {
     "id": "en-4",
@@ -722,7 +858,8 @@ window.BANK = {
     "t": "tf",
     "q": "Extirparea totală a cerebelului nu e compatibilă cu supraviețuirea.",
     "a": false,
-    "e": "E compatibilă cu supraviețuirea; apar tulburări de locomoție și echilibru, care dispar după câteva săptămâni."
+    "e": "E compatibilă cu supraviețuirea; apar tulburări de locomoție și echilibru, care dispar după câteva săptămâni.",
+    "g": "Funcțiile vitale sunt în trunchiul cerebral. Cerebelul coordonează mișcarea."
    },
    {
     "id": "en-5",
@@ -785,7 +922,12 @@ window.BANK = {
      "o funcție a cerebelului"
     ],
     "a": 1,
-    "e": "Cuvântul e „semnalul semnalelor”, propriu omului."
+    "e": "Cuvântul e „semnalul semnalelor”, propriu omului.",
+    "g": {
+     "0": "Primul sistem îl au și animalele: lumini, sunete, mirosuri. Cuvântul vine după ele.",
+     "2": "Nu te naști vorbind: limbajul se învață.",
+     "3": "Cerebelul coordonează mișcările. Limbajul ține de scoarța cerebrală."
+    }
    },
    {
     "id": "en-8",
@@ -794,7 +936,8 @@ window.BANK = {
     "t": "tf",
     "q": "Reflexele condiționate sunt caracteristice speciei.",
     "a": false,
-    "e": "Sunt caracteristice individului; speciei îi sunt caracteristice cele necondiționate."
+    "e": "Sunt caracteristice individului; speciei îi sunt caracteristice cele necondiționate.",
+    "g": "Ai schimbat perechea: reflexele condiționate se învață, deci diferă de la un individ la altul."
    }
   ],
   "unit": "biologie-7-u2"
@@ -817,7 +960,11 @@ window.BANK = {
      "nidație"
     ],
     "a": 0,
-    "e": "Rezultă din mecanismele de autoreglare."
+    "e": "Rezultă din mecanismele de autoreglare.",
+    "g": {
+     "1": "Metamorfoza e transformarea larvei în adult.",
+     "3": "Nidația e fixarea embrionului în uter."
+    }
    },
    {
     "id": "fbt-m2",
@@ -826,7 +973,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mecanismele de autoreglare sunt conexiunea directă și conexiunea inversă.",
     "a": true,
-    "e": "Reglarea poate fi nervoasă sau endocrină."
+    "e": "Reglarea poate fi nervoasă sau endocrină.",
+    "g": "Gândește-te la două sensuri: comanda pleacă, apoi rezultatul se întoarce ca informație."
    },
    {
     "id": "fbt-m3",
@@ -841,7 +989,11 @@ window.BANK = {
      "nu se modifică"
     ],
     "a": 0,
-    "e": "Vasoconstricție."
+    "e": "Asta se numește vasoconstricție: prin piele trece mai puțin sânge și se pierde mai puțină căldură.",
+    "g": {
+     "1": "Vasele se dilată la cald, ca să cedeze căldură. La frig corpul vrea s-o păstreze.",
+     "3": "Uită-te la piele când îți e frig: devine palidă. Ce s-a întâmplat cu sângele?"
+    }
    },
    {
     "id": "fbt-m4",
@@ -850,7 +1002,8 @@ window.BANK = {
     "t": "tf",
     "q": "Frisonul produce căldură.",
     "a": true,
-    "e": "Contracții ale mușchilor scheletici."
+    "e": "Mușchii scheletici se contractă repede și involuntar, iar contracțiile lor produc căldură.",
+    "g": "Tremurul nu te răcește: e un semn că mușchii lucrează."
    },
    {
     "id": "fbt-m5",
@@ -865,7 +1018,12 @@ window.BANK = {
      "apare doar la naștere"
     ],
     "a": 0,
-    "e": "Este cel mai frecvent."
+    "e": "Feedbackul negativ se opune creșterii, deci scade valoarea parametrului. E cel mai frecvent.",
+    "g": {
+     "1": "Creșterea e întărită de feedbackul pozitiv. Cel negativ i se opune.",
+     "2": "„Negativ” nu înseamnă că ceva s-a oprit sau e rău. Înseamnă că răspunsul se opune creșterii.",
+     "3": "La naștere, cu oxitocina, e feedbackul pozitiv."
+    }
    },
    {
     "id": "fbt-m6",
@@ -880,7 +1038,12 @@ window.BANK = {
      "tiroxina"
     ],
     "a": 1,
-    "e": "Efect hiperglicemiant."
+    "e": "Glucagonul crește glicemia (efect hiperglicemiant), iar insulina o scade.",
+    "g": {
+     "0": "Insulina scade glicemia. Aici se cere hormonul cu efect opus.",
+     "2": "Oxitocina ține de naștere, nu de glicemie.",
+     "3": "Tiroxina grăbește arderile. Glicemia e reglată de hormonii pancreasului."
+    }
    },
    {
     "id": "fbt-1",
@@ -889,7 +1052,8 @@ window.BANK = {
     "t": "tf",
     "q": "Homeostazia rezultă din funcționarea mecanismelor de autoreglare.",
     "a": true,
-    "e": "Conexiune directă sau inversă."
+    "e": "Conexiunea directă și cea inversă readuc parametrii între limite, când aceștia se abat.",
+    "g": "Homeostazia nu vine de la sine: ceva readuce mereu parametrii între limite."
    },
    {
     "id": "fbt-2",
@@ -915,7 +1079,7 @@ window.BANK = {
       "contracții musculare care produc căldură"
      ]
     ],
-    "e": "Răspunsurile la frig."
+    "e": "Unele răspunsuri păstrează căldura (vasele îngustate, transpirația redusă), altele o produc (hormonii tiroidieni, frisonul)."
    },
    {
     "id": "fbt-3",
@@ -930,7 +1094,11 @@ window.BANK = {
      "stomacul"
     ],
     "a": 0,
-    "e": "Aici se analizează influxurile și se emite comanda."
+    "e": "Aici se analizează influxurile și se emite comanda.",
+    "g": {
+     "1": "Măduva doar conduce impulsul. Senzația apare unde ajunge el la final.",
+     "2": "Cerebelul ține de echilibru și de coordonarea mișcărilor."
+    }
    },
    {
     "id": "fbt-4",
@@ -939,7 +1107,8 @@ window.BANK = {
     "t": "tf",
     "q": "Oxitocina la naștere este un exemplu de feedback pozitiv.",
     "a": true,
-    "e": "Contracțiile cresc secreția de oxitocină."
+    "e": "Contracțiile cresc secreția de oxitocină, iar oxitocina întărește contracțiile.",
+    "g": "Întreabă-te dacă efectul crește sau scade cauza: contracțiile aduc și mai multă oxitocină."
    },
    {
     "id": "fbt-5",
@@ -954,7 +1123,12 @@ window.BANK = {
      "reflex condiționat"
     ],
     "a": 0,
-    "e": "Efectul se opune schimbării."
+    "e": "Efectul se opune schimbării: hormonii mulți opresc comanda care îi produce.",
+    "g": {
+     "1": "La feedbackul pozitiv, creșterea ar aduce și mai multă creștere. Aici secreția scade.",
+     "2": "Conexiunea directă duce comanda de la hipofiză la glandă. Aici informația vine înapoi.",
+     "3": "Reflexul condiționat se învață. Aici lucrează hormonii."
+    }
    },
    {
     "id": "fbt-6",
@@ -963,7 +1137,8 @@ window.BANK = {
     "t": "tf",
     "q": "Hipoglicemia înseamnă glicemie sub limita minimă.",
     "a": true,
-    "e": "Poate da slăbiciune, amețeală, leșin."
+    "e": "Poate da slăbiciune, amețeală, leșin.",
+    "g": "„Hipo-” înseamnă sub, „hiper-” înseamnă peste."
    },
    {
     "id": "fbt-7",
@@ -989,7 +1164,7 @@ window.BANK = {
       "efect hiperglicemiant"
      ]
     ],
-    "e": "Termeni din lecție."
+    "e": "„Hiper-” înseamnă peste, „hipo-” înseamnă sub. Insulina scade glicemia, glucagonul o crește."
    }
   ],
   "unit": "biologie-7-u7"
@@ -1028,7 +1203,8 @@ window.BANK = {
     "t": "tf",
     "q": "Rădăcina are geotropism pozitiv.",
     "a": true,
-    "e": "Crește în jos, în direcția gravitației."
+    "e": "Crește în jos, în direcția gravitației.",
+    "g": "Gravitația trage în jos, iar rădăcina crește în jos. Același sens înseamnă pozitiv."
    },
    {
     "id": "fr1-m3",
@@ -1043,7 +1219,12 @@ window.BANK = {
      "mișcare pasivă"
     ],
     "a": 0,
-    "e": "Stimulul e lumina, iar mișcarea e neorientată: fotonastie."
+    "e": "Stimulul e lumina, iar mișcarea e neorientată: fotonastie.",
+    "g": {
+     "1": "Și aici stimulul e lumina, dar tropismul e o creștere orientată. Floarea doar se închide.",
+     "2": "Chemotactismul e mișcarea unei celule spre o substanță chimică.",
+     "3": "La o mișcare pasivă planta nu consumă energie. Floarea se închide activ."
+    }
    },
    {
     "id": "fr1-m4",
@@ -1058,7 +1239,12 @@ window.BANK = {
      "chemotactismul"
     ],
     "a": 0,
-    "e": "Pasivele se fac fără consum de energie."
+    "e": "Pasivele se fac fără consum de energie.",
+    "g": {
+     "1": "Aceasta e o mișcare activă: planta răspunde la un stimul. Caută una făcută de vânt sau de animale.",
+     "2": "Aceasta e o mișcare activă: planta răspunde la un stimul. Caută una făcută de vânt sau de animale.",
+     "3": "Aceasta e o mișcare activă: planta răspunde la un stimul. Caută una făcută de vânt sau de animale."
+    }
    },
    {
     "id": "fr1-1",
@@ -1073,7 +1259,12 @@ window.BANK = {
      "pasive"
     ],
     "a": 1,
-    "e": "Neorientate, ale organelor plantei."
+    "e": "Nastiile sunt mișcări neorientate ale organelor plantei; cele orientate sunt tropismele.",
+    "g": {
+     "0": "Orientate sunt tropismele. Nastiile nu depind de direcția stimulului.",
+     "2": "Ale celulelor sunt tactismele. Nastiile sunt ale organelor, de exemplu ale florii.",
+     "3": "Pasivă e răspândirea semințelor. Nastiile sunt mișcări active."
+    }
    },
    {
     "id": "fr1-2",
@@ -1082,7 +1273,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tulpina are geotropism pozitiv.",
     "a": false,
-    "e": "Tulpina are geotropism negativ (în sus)."
+    "e": "Tulpina crește în sus, invers față de gravitație: geotropismul ei e negativ.",
+    "g": "Pozitiv înseamnă spre stimul. Gravitația trage în jos, iar tulpina crește în sus."
    },
    {
     "id": "fr1-3",
@@ -1097,7 +1289,12 @@ window.BANK = {
      "un tactism"
     ],
     "a": 0,
-    "e": "Tulpina crește spre lumină."
+    "e": "Tulpina crește spre lumină, deci spre stimul: fototropism pozitiv.",
+    "g": {
+     "1": "Negativ ar însemna că fuge de lumină. Gândește-te la planta de pe pervaz.",
+     "2": "Neorientate sunt nastiile. Tropismul are mereu o direcție.",
+     "3": "Tactismele sunt mișcări ale celulelor. Tulpina e un organ."
+    }
    },
    {
     "id": "fr1-4",
@@ -1112,7 +1309,12 @@ window.BANK = {
      "florilor"
     ],
     "a": 2,
-    "e": "Tactismele țin de celule."
+    "e": "Tactismele sunt mișcări ale celulelor; tropismele și nastiile sunt ale organelor.",
+    "g": {
+     "0": "Frunzele și florile fac nastii. Tactismele sunt ale unor unități mult mai mici.",
+     "3": "Frunzele și florile fac nastii. Tactismele sunt ale unor unități mult mai mici.",
+     "1": "Rădăcinile au tropisme. Tactismele sunt ale unor unități mult mai mici."
+    }
    },
    {
     "id": "fr1-5",
@@ -1127,7 +1329,12 @@ window.BANK = {
      "chemotropism"
     ],
     "a": 0,
-    "e": "Stimulul e atingerea."
+    "e": "Stimulul e atingerea, iar mișcarea e neorientată: seismonastie.",
+    "g": {
+     "1": "„Termo-” înseamnă căldură. Aici stimulul e atingerea.",
+     "2": "Geotropismul e creșterea față de gravitație. Aici stimulul e atingerea.",
+     "3": "„Chemo-” înseamnă substanțe chimice. Aici stimulul e atingerea."
+    }
    },
    {
     "id": "fr1-6",
@@ -1136,7 +1343,8 @@ window.BANK = {
     "t": "tf",
     "q": "Deschiderea florii de lalea la căldură este o termonastie.",
     "a": true,
-    "e": "Stimulul e temperatura."
+    "e": "Stimulul e temperatura („termo-”), iar mișcarea florii e neorientată.",
+    "g": "Desparte cuvântul: „termo-” e căldura, iar „nastie” e o mișcare neorientată."
    },
    {
     "id": "fr1-7",
@@ -1151,7 +1359,11 @@ window.BANK = {
      "aer"
     ],
     "a": 1,
-    "e": "Hidro = apă."
+    "e": "„Hidro-” înseamnă apă: rădăcina se orientează spre zonele umede.",
+    "g": {
+     "0": "Spre lumină e fototropismul. „Hidro-” are alt sens.",
+     "2": "Spre celula feminină merg celulele masculine, prin chemotactism."
+    }
    }
   ],
   "unit": "biologie-7-u1"
@@ -1194,7 +1406,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sistemul endocrin acționează mai lent, dar mai mult timp decât sistemul nervos.",
     "a": true,
-    "e": "Hormonii circulă prin sânge și se descompun treptat; impulsul nervos e rapid și scurt."
+    "e": "Hormonii circulă prin sânge și se descompun treptat; impulsul nervos e rapid și scurt.",
+    "g": "Compară: un mesaj prin nervi ajunge într-o clipă, un hormon trebuie să circule prin sânge."
    },
    {
     "id": "ge-3",
@@ -1261,7 +1474,12 @@ window.BANK = {
      "suprarenala"
     ],
     "a": 1,
-    "e": "Hipofiza e la baza encefalului, în cutia craniană."
+    "e": "Hipofiza e la baza encefalului, în cutia craniană.",
+    "g": {
+     "0": "Tiroida e în gât, în fața traheii.",
+     "2": "Pancreasul e în abdomen, în spatele stomacului.",
+     "3": "Suprarenalele sunt în abdomen, deasupra rinichilor."
+    }
    },
    {
     "id": "gr-3",
@@ -1270,7 +1488,8 @@ window.BANK = {
     "t": "tf",
     "q": "Boala Cushing și boala Addison sunt disfuncții ale glandelor suprarenale.",
     "a": true,
-    "e": "Cushing = prea mult cortizol; Addison = prea puțini hormoni ai părții externe a suprarenalelor."
+    "e": "Cushing = prea mult cortizol; Addison = prea puțini hormoni ai părții externe a suprarenalelor.",
+    "g": "Diferă doar cantitatea de hormoni: la una sunt prea mulți, la cealaltă prea puțini. Glanda e aceeași."
    },
    {
     "id": "gr-4",
@@ -1285,7 +1504,12 @@ window.BANK = {
      "vasopresina – elimină apa din corp"
     ],
     "a": 2,
-    "e": "Hormonii tiroidieni stimulează metabolismul. Insulina scade glicemia, adrenalina accelerează inima, vasopresina reține apa."
+    "e": "Hormonii tiroidieni stimulează metabolismul. Insulina scade glicemia, adrenalina accelerează inima, vasopresina reține apa.",
+    "g": {
+     "0": "Insulina scade glicemia. Glucagonul o crește.",
+     "1": "Adrenalina e hormonul de „luptă sau fugi”: inima bate mai repede.",
+     "3": "Vasopresina reține apa. Fără ea se elimină multă urină."
+    }
    },
    {
     "id": "gr-5",
@@ -1294,7 +1518,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gigantismul și acromegalia au aceeași cauză, dar apar la vârste diferite.",
     "a": true,
-    "e": "Amândouă vin din prea mult hormon de creștere: gigantism la copil, acromegalie la adult."
+    "e": "Amândouă vin din prea mult hormon de creștere: gigantism la copil, acromegalie la adult.",
+    "g": "Arată diferit pentru că un copil încă poate crește în înălțime, iar un adult nu. Hormonul e același."
    },
    {
     "id": "gr-6",
@@ -1309,7 +1534,12 @@ window.BANK = {
      "suprarenala"
     ],
     "a": 2,
-    "e": "Hipofiza produce hormoni care controlează alte glande endocrine."
+    "e": "Hipofiza produce hormoni care controlează alte glande endocrine.",
+    "g": {
+     "0": "Această glandă primește comenzi de la „dirijor”. Caută glanda de la baza encefalului.",
+     "3": "Această glandă primește comenzi de la „dirijor”. Caută glanda de la baza encefalului.",
+     "1": "Pancreasul reglează glicemia, dar nu comandă alte glande."
+    }
    }
   ],
   "unit": "biologie-7-u4"
@@ -1324,6 +1554,10 @@ window.BANK = {
     "at": "alcatuire",
     "sec": "alcatuire",
     "t": "mcq",
+    "g": {
+     "2": "Saliva dizolvă substanțele, dar nu le simte. Receptorii sunt celule din mucoasa limbii.",
+     "3": "Nervii doar conduc impulsul. El pornește de la receptori, care sunt pe limbă."
+    },
     "q": "Unde se află receptorii gustativi?",
     "o": [
      "Direct pe dinți",
@@ -1339,6 +1573,11 @@ window.BANK = {
     "at": "papile",
     "sec": "papile",
     "t": "mcq",
+    "g": {
+     "0": "Caliciformele sunt mari și formează un V la baza limbii. „Fung-” vine de la ciupercă.",
+     "2": "„Foliate” vine de la foaie. „Fung-” vine de la ciupercă.",
+     "3": "„Filiforme” înseamnă ca un fir. „Fung-” vine de la ciupercă."
+    },
     "q": "Care papile au formă de ciupercă?",
     "o": [
      "Caliciforme",
@@ -1354,6 +1593,7 @@ window.BANK = {
     "at": "papile",
     "sec": "papile",
     "t": "tf",
+    "g": "Fungiformele sunt pe vârf și pe margini. Cele mari, în V, sunt la bază.",
     "q": "Papilele caliciforme sunt așezate în formă de V la baza limbii.",
     "a": true,
     "e": "Caliciformele (circumvalate) formează un V cu deschiderea spre vârful limbii."
@@ -1363,6 +1603,10 @@ window.BANK = {
     "at": "mugure",
     "sec": "mugure",
     "t": "mcq",
+    "g": {
+     "1": "Celulele bazale sunt la fundul mugurelui și le înlocuiesc pe cele uzate. Cilii ies prin partea de sus.",
+     "2": "Nervii pleacă de la baza celulelor. Cilii ies prin partea de sus a mugurelui."
+    },
     "q": "Prin ce ajung cilii celulelor receptoare la suprafața limbii?",
     "o": [
      "Prin porul gustativ",
@@ -1377,6 +1621,10 @@ window.BANK = {
     "at": "drum",
     "sec": "drum",
     "t": "mcq",
+    "g": {
+     "1": "Mecanică e atingerea hranei. Gustul vine de la substanțele dizolvate în salivă.",
+     "3": "Termic e cald sau rece. Gustul vine de la substanțele dizolvate în salivă."
+    },
     "q": "Ce fel de stimul este cel al gustului?",
     "o": [
      "Luminos",
@@ -1392,6 +1640,10 @@ window.BANK = {
     "at": "gusturi",
     "sec": "gusturi",
     "t": "mcq",
+    "g": {
+     "0": "Pe vârful limbii manualul pune dulcele.",
+     "1": "Pe părțile laterale manualul pune alte gusturi. Amarul e mai în spate."
+    },
     "q": "Pe harta din manual, unde se simte gustul amar?",
     "o": [
      "Pe vârful limbii",
@@ -1406,6 +1658,7 @@ window.BANK = {
     "at": "gusturi",
     "sec": "gusturi",
     "t": "tf",
+    "g": "Încearcă cu o bomboană ținută pe loc: la început e foarte dulce, apoi tot mai puțin.",
     "q": "Dacă ții un aliment nemișcat pe limbă, gustul lui slăbește.",
     "a": true,
     "e": "Gustul se adaptează rapid; de aceea mișcăm mâncarea prin gură."
@@ -1415,6 +1668,11 @@ window.BANK = {
     "at": "final",
     "sec": "drum",
     "t": "mcq",
+    "g": {
+     "0": "Pe limbă doar pornește impulsul nervos. Senzația apare abia în creier.",
+     "3": "Pe limbă doar pornește impulsul nervos. Senzația apare abia în creier.",
+     "1": "Nervii doar conduc impulsul. Senzația apare la capătul drumului, în creier."
+    },
     "q": "Unde se formează senzația de gust?",
     "o": [
      "În celulele receptoare gustative",
@@ -1430,6 +1688,7 @@ window.BANK = {
     "at": "final",
     "sec": "mugure",
     "t": "tf",
+    "g": "Dacă cilii ar sta închiși în mugure, substanțele nu ar ajunge la ei.",
     "q": "Celulele receptoare gustative au cili care ies prin porul gustativ.",
     "a": true,
     "e": "Cilii de la polul apical ies prin porul gustativ și vin în contact cu substanțele dizolvate în salivă."
@@ -1465,6 +1724,7 @@ window.BANK = {
     "at": "final",
     "sec": "papile",
     "t": "tf",
+    "g": "Filiformele sunt cele mai multe, dar simt doar atingerea, temperatura și durerea.",
     "q": "Papilele filiforme conțin receptori gustativi.",
     "a": false,
     "e": "Filiformele au receptori tactili, termici și pentru durere, dar nu gustativi."
@@ -1474,6 +1734,11 @@ window.BANK = {
     "at": "final",
     "sec": "drum",
     "t": "mcq",
+    "g": {
+     "0": "Mâncarea prea fierbinte se simte chiar mai slab. Gândește-te ce face saliva.",
+     "2": "Mestecatul ajută, dar o bomboană suptă se simte și ea. Ce se întâmplă cu zahărul în gură?",
+     "3": "Gustul se simte pe mai multe zone ale limbii. Contează ce se întâmplă cu substanța în salivă."
+    },
     "q": "Ce condiție trebuie să îndeplinească un aliment ca să-i simțim gustul?",
     "o": [
      "Să fie fierbinte",
@@ -1489,6 +1754,10 @@ window.BANK = {
     "at": "final",
     "sec": "gusturi",
     "t": "mcq",
+    "g": {
+     "0": "Fierbintele nu face gustul mai puternic. Gustul se simte cel mai bine între 10 și 35 °C.",
+     "2": "Zahărul e același, dar limba nu simte la fel la orice temperatură."
+    },
     "q": "Ana bea un ceai cu aceeași cantitate de zahăr, o dată la 30 °C și o dată la 75 °C. Când îl simte mai dulce?",
     "o": [
      "La 75 °C",
@@ -1503,6 +1772,10 @@ window.BANK = {
     "at": "final",
     "sec": "mugure",
     "t": "mcq",
+    "g": {
+     "0": "Celulele de susținere stau în jurul receptorilor. Ele sunt înlocuite, nu înlocuiesc.",
+     "1": "Celulele receptoare sunt chiar cele care se uzează."
+    },
     "q": "Care celule se divid permanent și înlocuiesc celulele uzate din mugurele gustativ?",
     "o": [
      "Celulele de susținere",
@@ -1532,7 +1805,11 @@ window.BANK = {
      "Produce doar substanțe digestive"
     ],
     "a": 1,
-    "e": "Glandele endocrine n-au canal de excreție: hormonul ajunge direct în sânge. Cele exocrine (sudoripare, salivare) au canal."
+    "e": "Glandele endocrine n-au canal de excreție: hormonul ajunge direct în sânge. Cele exocrine (sudoripare, salivare) au canal.",
+    "g": {
+     "0": "Mărimea nu contează. Întreabă-te pe unde pleacă produsul glandei.",
+     "2": "Substanțe digestive fac glandele exocrine, ca cele salivare."
+    }
    },
    {
     "id": "ge-m2",
@@ -1541,7 +1818,8 @@ window.BANK = {
     "t": "tf",
     "q": "Acțiunea sistemului endocrin este mai rapidă și mai scurtă decât a sistemului nervos.",
     "a": false,
-    "e": "Invers: hormonii acționează mai lent, dar efectul lor durează mai mult."
+    "e": "Invers: hormonii acționează mai lent, dar efectul lor durează mai mult.",
+    "g": "Ai schimbat perechea: rapid și scurt lucrează sistemul nervos."
    },
    {
     "id": "hp-m1",
@@ -1555,7 +1833,11 @@ window.BANK = {
      "excreție"
     ],
     "a": 1,
-    "e": "„Hipo” = sub, prea puțin. „Hiper” = peste, prea mult."
+    "e": "„Hipo” = sub, prea puțin. „Hiper” = peste, prea mult.",
+    "g": {
+     "0": "„Hiper-” înseamnă prea mult. Ai nevoie de prefixul pentru prea puțin.",
+     "2": "Excreția înseamnă eliminare. Caută cuvântul cu „secreție” și prefixul potrivit."
+    }
    },
    {
     "id": "ge-m4",
@@ -1564,7 +1846,8 @@ window.BANK = {
     "t": "tf",
     "q": "Hipofiza produce hormoni care controlează activitatea altor glande endocrine.",
     "a": true,
-    "e": "De aceea e numită „dirijorul” sistemului endocrin; ea însăși e controlată de hipotalamus."
+    "e": "De aceea e numită „dirijorul” sistemului endocrin; ea însăși e controlată de hipotalamus.",
+    "g": "Gândește-te de ce i se spune „dirijorul”: pe cine conduce?"
    },
    {
     "id": "ge-m3",
@@ -1578,7 +1861,11 @@ window.BANK = {
      "Nanism hipofizar"
     ],
     "a": 1,
-    "e": "La adult, excesul de hormon de creștere produce acromegalie: cresc extremitățile, nu înălțimea."
+    "e": "La adult, excesul de hormon de creștere produce acromegalie: cresc extremitățile, nu înălțimea.",
+    "g": {
+     "0": "Gigantismul apare la copil, cât oasele mai pot crește în lungime. Persoana e adultă, iar hormonul e în exces.",
+     "2": "Nanismul înseamnă creștere prea mică. Aici crește prea mult ceva."
+    }
    },
    {
     "id": "hp-m2",
@@ -1592,7 +1879,11 @@ window.BANK = {
      "hormonul de creștere"
     ],
     "a": 1,
-    "e": "Oxitocina declanșează nașterea și ajută la eliminarea laptelui. Vasopresina reține apa în corp."
+    "e": "Oxitocina declanșează nașterea și ajută la eliminarea laptelui. Vasopresina reține apa în corp.",
+    "g": {
+     "0": "Vasopresina reține apa în corp. Numele seamănă, rolul e altul.",
+     "2": "Hormonul de creștere face oasele să crească. Nu are rol la naștere."
+    }
    },
    {
     "id": "ge-2",
@@ -1607,7 +1898,12 @@ window.BANK = {
      "nanism hipofizar"
     ],
     "a": 2,
-    "e": "Lipsa vasopresinei face ca rinichii să nu rețină apa: urină multă, diluată, și sete mare."
+    "e": "Lipsa vasopresinei face ca rinichii să nu rețină apa: urină multă, diluată, și sete mare.",
+    "g": {
+     "0": "Gigantismul se vede la înălțime. Aici problema e apa pierdută prin urină.",
+     "1": "Nanismul tiroidian vine de la tiroidă și afectează creșterea. Aici problema e apa pierdută.",
+     "3": "Nanismul hipofizar se vede la înălțime. Aici problema e apa pierdută prin urină."
+    }
    },
    {
     "id": "ge-4",
@@ -1616,7 +1912,8 @@ window.BANK = {
     "t": "tf",
     "q": "Hormonul vasopresină este produs de hipofiză.",
     "a": false,
-    "e": "Vasopresina e produsă de hipotalamus; hipofiza o depozitează și o eliberează în sânge."
+    "e": "Vasopresina e produsă de hipotalamus; hipofiza o depozitează și o eliberează în sânge.",
+    "g": "Hipofiza doar o depozitează și o eliberează. Cine o fabrică?"
    },
    {
     "id": "ge-7",
@@ -1631,7 +1928,12 @@ window.BANK = {
      "glanda salivară"
     ],
     "a": 1,
-    "e": "Pancreasul face suc digestiv (exocrin, prin canale) și insulină și glucagon (endocrin, în sânge)."
+    "e": "Pancreasul face suc digestiv (exocrin, prin canale) și insulină și glucagon (endocrin, în sânge).",
+    "g": {
+     "0": "Aceasta își varsă toți hormonii în sânge, deci e doar endocrină.",
+     "2": "Aceasta își varsă toți hormonii în sânge, deci e doar endocrină.",
+     "3": "Glanda salivară are canal și nu face hormoni, deci e doar exocrină."
+    }
    },
    {
     "id": "hp-1",
@@ -1646,7 +1948,12 @@ window.BANK = {
      "hiposecreția de hormon de creștere"
     ],
     "a": 2,
-    "e": "Acromegalia apare la adult, când hipofiza face prea mult hormon de creștere."
+    "e": "Acromegalia apare la adult, când hipofiza face prea mult hormon de creștere.",
+    "g": {
+     "0": "Hormonii tiroidieni în exces dau boala Basedow–Graves. „Megalia” înseamnă mărire: ce hormon face corpul să crească?",
+     "1": "Lipsa hormonilor tiroidieni dă, la adult, mixedem. Aici extremitățile cresc.",
+     "3": "Prea puțin hormon de creștere dă nanism hipofizar. Aici extremitățile cresc."
+    }
    },
    {
     "id": "hp-2",
@@ -1655,7 +1962,8 @@ window.BANK = {
     "t": "tf",
     "q": "În gigantism și în nanismul hipofizar, intelectul nu este afectat.",
     "a": true,
-    "e": "Hormonul de creștere nu acționează asupra creierului, așa că inteligența rămâne normală."
+    "e": "Hormonul de creștere nu acționează asupra creierului, așa că inteligența rămâne normală.",
+    "g": "Intelectul e afectat în nanismul tiroidian. În cel hipofizar se schimbă doar înălțimea."
    },
    {
     "id": "hp-3",
@@ -1670,7 +1978,12 @@ window.BANK = {
      "în spatele stomacului"
     ],
     "a": 2,
-    "e": "Hipofiza stă la baza encefalului, sub hipotalamus. În fața traheii e tiroida, deasupra rinichilor sunt suprarenalele, în spatele stomacului e pancreasul."
+    "e": "Hipofiza stă la baza encefalului, sub hipotalamus. În fața traheii e tiroida, deasupra rinichilor sunt suprarenalele, în spatele stomacului e pancreasul.",
+    "g": {
+     "0": "În fața traheii e tiroida.",
+     "1": "Deasupra rinichilor sunt suprarenalele.",
+     "3": "În spatele stomacului e pancreasul."
+    }
    },
    {
     "id": "hp-4",
@@ -1701,7 +2014,8 @@ window.BANK = {
     "t": "tf",
     "q": "Hipofiza funcționează sub controlul hipotalamusului.",
     "a": true,
-    "e": "Hipotalamusul, parte a creierului, trimite hormoni prin tijă și pornește sau oprește hipofiza."
+    "e": "Hipotalamusul, parte a creierului, trimite hormoni prin tijă și pornește sau oprește hipofiza.",
+    "g": "Hipofiza e „dirijorul” glandelor, dar și ea primește comenzi de la creier."
    }
   ],
   "unit": "biologie-7-u4"
@@ -1724,7 +2038,12 @@ window.BANK = {
      "biologici"
     ],
     "a": 2,
-    "e": "Substanțele chimice: alcool, nicotină, cofeină, droguri."
+    "e": "Substanțele chimice: alcool, nicotină, cofeină, droguri.",
+    "g": {
+     "0": "Mecanici sunt loviturile și accidentele. Alcoolul e o substanță.",
+     "1": "Fizici sunt radiațiile, de exemplu razele X. Alcoolul e o substanță.",
+     "3": "Biologici sunt virusurile și bacteriile. Alcoolul e o substanță."
+    }
    },
    {
     "id": "ii-m2",
@@ -1733,7 +2052,8 @@ window.BANK = {
     "t": "tf",
     "q": "Meningita și poliomielita sunt boli produse de factori biologici.",
     "a": true,
-    "e": "Virusuri și bacterii pot lăsa leziuni ale organelor nervoase: meningită, poliomielită, turbare, sifilis."
+    "e": "Virusuri și bacterii pot lăsa leziuni ale organelor nervoase: meningită, poliomielită, turbare, sifilis.",
+    "g": "Bolile acestea se iau de la microbi, iar microbii sunt vii."
    },
    {
     "id": "ii-m3",
@@ -1748,7 +2068,11 @@ window.BANK = {
      "efort intelectual"
     ],
     "a": 0,
-    "e": "Plimbările și sportul sunt odihnă activă."
+    "e": "Plimbările și sportul sunt odihnă activă.",
+    "g": {
+     "1": "La odihna activă te miști: plimbare, sport. Când dormi, stai.",
+     "3": "Creierul lucrează și noaptea, dar somnul îl reface, nu îl obosește."
+    }
    },
    {
     "id": "ii-m4",
@@ -1757,7 +2081,8 @@ window.BANK = {
     "t": "tf",
     "q": "Activitatea intelectuală în salturi poate duce la surmenaj.",
     "a": true,
-    "e": "Intensă și în salturi, plus viața agitată, sunt cauze ale surmenajului."
+    "e": "Intensă și în salturi, plus viața agitată, sunt cauze ale surmenajului.",
+    "g": "„În salturi” înseamnă pauze lungi, apoi efort mare dintr-odată. Creierul obosește mai tare așa."
    },
    {
     "id": "ii-1",
@@ -1772,7 +2097,11 @@ window.BANK = {
      "psihic"
     ],
     "a": 1,
-    "e": "Pot produce boli grave, de exemplu cancer."
+    "e": "Radiațiile sunt un factor fizic și pot produce boli grave, de exemplu cancer.",
+    "g": {
+     "0": "Mecanice sunt loviturile. Radiația nu lovește: transportă energie.",
+     "2": "Chimice sunt substanțele, ca alcoolul. Radiația nu e o substanță."
+    }
    },
    {
     "id": "ii-2",
@@ -1807,7 +2136,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lipsa vitaminelor PP și B1 e un factor de risc chimic.",
     "a": true,
-    "e": "Carențele în vitamine (avitaminozele) sunt incluse la factorii chimici."
+    "e": "Carențele în vitamine (avitaminozele) sunt incluse la factorii chimici.",
+    "g": "Pare ciudat ca o lipsă să fie un factor, dar vitaminele sunt substanțe chimice."
    },
    {
     "id": "ii-4",
@@ -1822,7 +2152,11 @@ window.BANK = {
      "mărirea numărului de neuroni"
     ],
     "a": 1,
-    "e": "Scad atenția, recepționarea semnalelor, gândirea și randamentul."
+    "e": "Scad atenția, recepționarea semnalelor, gândirea și randamentul.",
+    "g": {
+     "0": "Când ești obosit se întâmplă invers. Gândește-te la ultima oră dintr-o zi grea.",
+     "2": "Când ești obosit se întâmplă invers. Gândește-te la ultima oră dintr-o zi grea."
+    }
    },
    {
     "id": "ii-5",
@@ -1837,7 +2171,12 @@ window.BANK = {
      "vitamina D"
     ],
     "a": 0,
-    "e": "Activitatea cerebrală normală cere cantități mari de oxigen și aport constant de glucoză."
+    "e": "Activitatea cerebrală normală cere cantități mari de oxigen și aport constant de glucoză.",
+    "g": {
+     "1": "Neuronii ard altceva decât grăsimi. Gândește-te la ce scade când ți-e foame și amețești.",
+     "2": "Apa e necesară, dar nu dă energie.",
+     "3": "Vitamina D ajută oasele. Creierul cere energie fără oprire."
+    }
    },
    {
     "id": "ii-6",
@@ -1846,7 +2185,8 @@ window.BANK = {
     "t": "tf",
     "q": "Activitățile în aer liber ajută la prevenirea surmenajului.",
     "a": true,
-    "e": "Plimbările, excursiile și sportul sunt odihnă activă."
+    "e": "Plimbările, excursiile și sportul sunt odihnă activă.",
+    "g": "Odihna nu înseamnă doar să stai: mișcarea în aer liber e odihnă activă."
    },
    {
     "id": "ii-7",
@@ -1861,7 +2201,11 @@ window.BANK = {
      "o infecție a nervilor"
     ],
     "a": 0,
-    "e": "E consecința unei oboseli nervoase prelungite."
+    "e": "E consecința unei oboseli nervoase prelungite.",
+    "g": {
+     "1": "Pofta de mâncare nu e semnul principal. Gândește-te la starea sufletească și la puterea de muncă.",
+     "3": "Infecția nervilor e dată de microbi. Aici cauza e oboseala prelungită."
+    }
    },
    {
     "id": "ii-8",
@@ -1870,7 +2214,8 @@ window.BANK = {
     "t": "tf",
     "q": "Paraziții și viermii intestinali pot fi factori de risc biologici.",
     "a": true,
-    "e": "Împreună cu virusurile, bacteriile și protozoarele."
+    "e": "Împreună cu virusurile, bacteriile și protozoarele.",
+    "g": "Biologic înseamnă dat de ființe vii. Viermii intestinali sunt și ei vii."
    }
   ],
   "unit": "biologie-7-u2"
@@ -1892,7 +2237,11 @@ window.BANK = {
      "scolioză"
     ],
     "a": 2,
-    "e": "Scolioza e laterală; cifoza e curbura toracală accentuată, lordoza e curbura lombară accentuată."
+    "e": "Scolioza e laterală; cifoza e curbura toracală accentuată, lordoza e curbura lombară accentuată.",
+    "g": {
+     "0": "Cifoza e curbura prea mare a spatelui, în zona toracală. Se cere devierea într-o parte.",
+     "1": "Lordoza e curbura prea mare din zona lombară. Se cere devierea într-o parte."
+    }
    },
    {
     "id": "ig-m2",
@@ -1901,7 +2250,8 @@ window.BANK = {
     "t": "tf",
     "q": "La luxație, capetele osoase ies din articulație.",
     "a": true,
-    "e": "Asta deosebește luxația de entorsă, unde oasele rămân la locul lor."
+    "e": "Asta deosebește luxația de entorsă, unde oasele rămân la locul lor.",
+    "g": "Poate te-ai gândit la entorsă: acolo oasele rămân la locul lor."
    },
    {
     "id": "ig-m3",
@@ -1915,7 +2265,11 @@ window.BANK = {
      "efortul brusc și intens"
     ],
     "a": 1,
-    "e": "Crești efortul treptat și eviți sedentarismul."
+    "e": "Crești efortul treptat și eviți sedentarismul.",
+    "g": {
+     "0": "Fără mișcare, mușchii slăbesc și obosesc mai repede.",
+     "2": "Efortul brusc obosește și poate întinde mușchiul."
+    }
    },
    {
     "id": "ig-m4",
@@ -1924,7 +2278,8 @@ window.BANK = {
     "t": "tf",
     "q": "Vitamina D, făcută în piele la soare, ajută la fixarea calciului în oase.",
     "a": true,
-    "e": "De aceea expunerea treptată la soare face parte din igiena sistemului locomotor."
+    "e": "De aceea expunerea treptată la soare face parte din igiena sistemului locomotor.",
+    "g": "Gândește-te de ce bebelușii primesc vitamina D: pentru oase."
    },
    {
     "id": "ig-1",
@@ -1939,7 +2294,12 @@ window.BANK = {
      "osul iese prin piele"
     ],
     "a": 0,
-    "e": "Entorsa: durere locală, umflătură, vânătăi, fără deformare și fără deplasarea oaselor."
+    "e": "Entorsa: durere locală, umflătură, vânătăi, fără deformare și fără deplasarea oaselor.",
+    "g": {
+     "1": "Oasele ies din articulație la luxație. La entorsă rămân la locul lor.",
+     "2": "Deformarea și scurtarea arată o fractură. La entorsă oasele sunt întregi.",
+     "3": "Osul iese prin piele la fractura deschisă. La entorsă oasele sunt întregi."
+    }
    },
    {
     "id": "ig-2",
@@ -1974,7 +2334,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cifoza apare des la persoanele care stau mult în poziție aplecată.",
     "a": true,
-    "e": "Statul aplecat accentuează și fixează curbura toracală: cifoză."
+    "e": "Statul aplecat accentuează și fixează curbura toracală: cifoză.",
+    "g": "Lordoza e în zona lombară. Statul aplecat rotunjește spatele sus, iar asta e cifoza."
    },
    {
     "id": "ig-4",
@@ -1989,7 +2350,12 @@ window.BANK = {
      "nu contează"
     ],
     "a": 1,
-    "e": "Ghiozdanul ținut mereu într-o parte poate favoriza scolioza; pe spate greutatea se împarte egal."
+    "e": "Ghiozdanul ținut mereu într-o parte poate favoriza scolioza; pe spate greutatea se împarte egal.",
+    "g": {
+     "0": "Toată greutatea trage într-o parte, iar coloana se poate îndoaie lateral.",
+     "2": "Toată greutatea trage într-o parte, iar coloana se poate îndoaie lateral.",
+     "3": "Contează: coloana ta crește încă, iar greutatea o poate deforma."
+    }
    },
    {
     "id": "ig-5",
@@ -1998,7 +2364,8 @@ window.BANK = {
     "t": "tf",
     "q": "Fracturile deschise sunt însoțite de hemoragie.",
     "a": true,
-    "e": "Osul rupt străpunge mușchii și pielea, deci rupe și vase de sânge."
+    "e": "Osul rupt străpunge mușchii și pielea, deci rupe și vase de sânge.",
+    "g": "„Deschisă” înseamnă că osul a străpuns pielea. Ce se mai rupe pe drum?"
    },
    {
     "id": "ig-6",
@@ -2013,7 +2380,12 @@ window.BANK = {
      "o fractură închisă"
     ],
     "a": 1,
-    "e": "Așa descrie manualul întinderea musculară."
+    "e": "Așa descrie manualul întinderea musculară.",
+    "g": {
+     "0": "La luxație oasele ies din articulație. Aici articulațiile sunt în regulă.",
+     "2": "Scolioza e o deviere a coloanei și apare treptat, nu după un efort brusc.",
+     "3": "La fractură osul e rupt. Aici oasele sunt în regulă."
+    }
    },
    {
     "id": "ig-7",
@@ -2028,7 +2400,12 @@ window.BANK = {
      "evitarea totală a soarelui"
     ],
     "a": 1,
-    "e": "Purtatul alternativ împarte efortul și protejează coloana."
+    "e": "Purtatul alternativ împarte efortul și protejează coloana.",
+    "g": {
+     "0": "Hainele strâmte împiedică circulația sângelui și mișcarea.",
+     "2": "Statul aplecat favorizează cifoza.",
+     "3": "Fără soare, pielea nu mai face vitamina D. Se recomandă expunerea treptată, nu evitarea totală."
+    }
    },
    {
     "id": "ig-8",
@@ -2037,7 +2414,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lordoza este accentuarea curburii toracale a coloanei vertebrale.",
     "a": false,
-    "e": "Lordoza privește curbura lombară; accentuarea curburii toracale este cifoza."
+    "e": "Lordoza privește curbura lombară; accentuarea curburii toracale este cifoza.",
+    "g": "Ai schimbat perechea: la curbura toracală se numește cifoză."
    }
   ],
   "unit": "biologie-7-u5"
@@ -2059,7 +2437,11 @@ window.BANK = {
      "doar glandele endocrine"
     ],
     "a": 1,
-    "e": "Organele de simț primesc stimulii, sistemul nervos îi transformă în senzații. Mișcarea o face sistemul locomotor."
+    "e": "Organele de simț primesc stimulii, sistemul nervos îi transformă în senzații. Mișcarea o face sistemul locomotor.",
+    "g": {
+     "0": "Oasele și mușchii fac mișcarea. Sensibilitatea înseamnă să simți.",
+     "2": "Glandele endocrine trimit hormoni. Sensibilitatea înseamnă să simți."
+    }
    },
    {
     "id": "fr-m2",
@@ -2068,7 +2450,8 @@ window.BANK = {
     "t": "tf",
     "q": "Activitatea glandelor endocrine este controlată de sistemul nervos prin hipotalamus.",
     "a": true,
-    "e": "Hipotalamusul e legătura dintre sistemul nervos și cel endocrin."
+    "e": "Hipotalamusul e legătura dintre sistemul nervos și cel endocrin.",
+    "g": "Cele două sisteme nu lucrează separat: hipotalamusul face legătura dintre ele."
    },
    {
     "id": "fr-m3",
@@ -2082,7 +2465,11 @@ window.BANK = {
      "un efect al hormonilor"
     ],
     "a": 0,
-    "e": "E un reflex: legătură directă între receptor și mușchi, prin măduva spinării."
+    "e": "E un reflex: legătură directă între receptor și mușchi, prin măduva spinării.",
+    "g": {
+     "1": "Mâna se retrage înainte să apuci să te gândești.",
+     "2": "Hormonii lucrează lent. Mâna se retrage într-o clipă."
+    }
    },
    {
     "id": "fr-m4",
@@ -2096,7 +2483,11 @@ window.BANK = {
      "nu se schimbă"
     ],
     "a": 1,
-    "e": "Pupilele se dilată ca să intre mai multă lumină și să vezi mai bine."
+    "e": "Pupilele se dilată ca să intre mai multă lumină și să vezi mai bine.",
+    "g": {
+     "0": "Pupilele se micșorează la lumină puternică. În pericol, ochiul vrea să vadă cât mai mult.",
+     "2": "În pericol, tot corpul se pregătește, inclusiv ochii."
+    }
    },
    {
     "id": "fr-1",
@@ -2111,7 +2502,12 @@ window.BANK = {
      "forma senzațiile"
     ],
     "a": 1,
-    "e": "Receptorii transformă stimulii în impulsuri nervoase; senzațiile se formează în creier."
+    "e": "Receptorii transformă stimulii în impulsuri nervoase; senzațiile se formează în creier.",
+    "g": {
+     "0": "Mușchii se contractă la comanda nervilor motori. Receptorul e la începutul drumului.",
+     "2": "Hormonii vin din glande. Receptorul primește stimulul.",
+     "3": "Senzațiile se formează în scoarța cerebrală. Receptorul doar pornește semnalul."
+    }
    },
    {
     "id": "fr-2",
@@ -2120,7 +2516,8 @@ window.BANK = {
     "t": "tf",
     "q": "Răspunsurile sistemului endocrin sunt rapide și de scurtă durată.",
     "a": false,
-    "e": "Răspunsurile endocrine sunt lente și de lungă durată; cele nervoase sunt rapide și scurte."
+    "e": "Răspunsurile endocrine sunt lente și de lungă durată; cele nervoase sunt rapide și scurte.",
+    "g": "Ai schimbat perechea: rapid și scurt răspunde sistemul nervos."
    },
    {
     "id": "fr-3",
@@ -2135,7 +2532,12 @@ window.BANK = {
      "se dublează"
     ],
     "a": 1,
-    "e": "Activitățile care nu ajută la luptă sau fugă se opresc, ca sângele să meargă la mușchi."
+    "e": "Activitățile care nu ajută la luptă sau fugă se opresc, ca sângele să meargă la mușchi.",
+    "g": {
+     "0": "În pericol, sângele merge la mușchi. Ce rămâne pentru stomac?",
+     "3": "În pericol, sângele merge la mușchi. Ce rămâne pentru stomac?",
+     "2": "Corpul face economie: activitățile care nu ajută la fugă se schimbă și ele."
+    }
    },
    {
     "id": "fr-4",
@@ -2176,7 +2578,12 @@ window.BANK = {
      "hormonii tiroidieni"
     ],
     "a": 1,
-    "e": "Adrenalina și noradrenalina accelerează inima și respirația."
+    "e": "Adrenalina și noradrenalina accelerează inima și respirația.",
+    "g": {
+     "0": "Insulina și glucagonul vin din pancreas și reglează glicemia.",
+     "2": "Oxitocina și vasopresina vin de la hipotalamus și hipofiză.",
+     "3": "Hormonii tiroidieni vin din tiroidă."
+    }
    },
    {
     "id": "fr-6",
@@ -2185,7 +2592,8 @@ window.BANK = {
     "t": "tf",
     "q": "Locomoția este rezultatul contracției mușchilor, stimulată de semnale nervoase.",
     "a": true,
-    "e": "Mușchii se contractă la comanda nervilor (reflex sau creier) și trag de oase."
+    "e": "Mușchii se contractă la comanda nervilor (reflex sau creier) și trag de oase.",
+    "g": "Mușchiul nu pornește singur: are nevoie de o comandă de la nerv."
    },
    {
     "id": "fr-7",
@@ -2200,7 +2608,12 @@ window.BANK = {
      "doar sistemul nervos"
     ],
     "a": 0,
-    "e": "Sistemul locomotor face mișcarea; sistemul nervos o comandă."
+    "e": "Sistemul locomotor face mișcarea; sistemul nervos o comandă.",
+    "g": {
+     "1": "Organele de simț aduc informații. Mișcarea o fac oasele și mușchii.",
+     "2": "Glandele trimit hormoni. Mișcarea cere ceva care trage de oase.",
+     "3": "Sistemul nervos doar comandă. Altcineva execută."
+    }
    }
   ],
   "unit": "biologie-7-u5"
@@ -2222,7 +2635,11 @@ window.BANK = {
      "mucusul"
     ],
     "a": 0,
-    "e": "Înotătoarea codală împinge peștele înainte; vezica înotătoare îi schimbă adâncimea; mucusul ușurează alunecarea."
+    "e": "Înotătoarea codală împinge peștele înainte; vezica înotătoare îi schimbă adâncimea; mucusul ușurează alunecarea.",
+    "g": {
+     "1": "Vezica înotătoare schimbă adâncimea. Propulsia înseamnă împingere înainte.",
+     "2": "Mucusul doar ușurează alunecarea. Propulsia înseamnă împingere înainte."
+    }
    },
    {
     "id": "lv-m2",
@@ -2231,7 +2648,8 @@ window.BANK = {
     "t": "tf",
     "q": "Delfinul are înotătoarea codală dispusă orizontal.",
     "a": true,
-    "e": "La delfin și balenă coada e orizontală și se mișcă sus-jos; la pești e verticală."
+    "e": "La delfin și balenă coada e orizontală și se mișcă sus-jos; la pești e verticală.",
+    "g": "Poate te-ai gândit la pești: coada lor e verticală. Delfinul e mamifer și își mișcă coada sus-jos."
    },
    {
     "id": "lv-m3",
@@ -2267,7 +2685,11 @@ window.BANK = {
      "sacii aerieni"
     ],
     "a": 1,
-    "e": "Mușchii pectorali puternici, care ridică și coboară aripile, se prind pe carena sternală."
+    "e": "Mușchii pectorali puternici, care ridică și coboară aripile, se prind pe carena sternală.",
+    "g": {
+     "0": "Penele cozii ajută la cârmire. Carena e pe stern, la piept.",
+     "2": "Sacii aerieni ușurează corpul. De carenă se prinde ceva care mișcă aripile."
+    }
    },
    {
     "id": "lv-1",
@@ -2282,7 +2704,11 @@ window.BANK = {
      "lipsesc"
     ],
     "a": 1,
-    "e": "Membrele posterioare lungi, în Z, cu membrană interdigitală o ajută la salt și înot."
+    "e": "Membrele posterioare lungi, în Z, cu membrană interdigitală o ajută la salt și înot.",
+    "g": {
+     "0": "Scurte, cu 4 degete, sunt membrele din față.",
+     "2": "Aripi au păsările și liliecii. Broasca sare și înoată."
+    }
    },
    {
     "id": "lv-2",
@@ -2291,7 +2717,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mersul este cel mai frecvent tip de locomoție în mediul terestru.",
     "a": true,
-    "e": "Așa scrie în manual: la mers, greutatea se sprijină alternativ pe membre."
+    "e": "Așa scrie în manual: la mers, greutatea se sprijină alternativ pe membre.",
+    "g": "Salturile și târâtul sunt mai rare. Gândește-te la câte animale merg pe patru picioare."
    },
    {
     "id": "lv-3",
@@ -2306,7 +2733,12 @@ window.BANK = {
      "înot exclusiv"
     ],
     "a": 2,
-    "e": "Șerpii n-au membre; se târăsc sprijinindu-se pe solzii lați de pe burtă, pe asperitățile solului, pe coaste și pe mușchi."
+    "e": "Șerpii n-au membre; se târăsc sprijinindu-se pe solzii lați de pe burtă, pe asperitățile solului, pe coaste și pe mușchi.",
+    "g": {
+     "0": "Pentru asta ar avea nevoie de picioare, iar șerpii nu au.",
+     "1": "Pentru asta ar avea nevoie de picioare, iar șerpii nu au.",
+     "3": "Unii șerpi înoată, dar cei mai mulți trăiesc pe uscat."
+    }
    },
    {
     "id": "lv-4",
@@ -2321,7 +2753,11 @@ window.BANK = {
      "membrane interdigitale ale picioarelor posterioare"
     ],
     "a": 1,
-    "e": "Liliacul e mamifer: aripile sunt pliuri de piele întinse între degete, trunchi, membrele posterioare și uneori coadă."
+    "e": "Liliacul e mamifer: aripile sunt pliuri de piele întinse între degete, trunchi, membrele posterioare și uneori coadă.",
+    "g": {
+     "0": "Pene au păsările. Liliacul e mamifer.",
+     "3": "Membrana dintre degetele de la picioare o are broasca. La liliac, pielea e întinsă la mâini."
+    }
    },
    {
     "id": "lv-5",
@@ -2330,7 +2766,8 @@ window.BANK = {
     "t": "tf",
     "q": "Calul are mers digitigrad.",
     "a": false,
-    "e": "Calul are mers unguligrad (calcă pe vârful degetului, cu copită). Digitigrade sunt pisica, câinele, leopardul."
+    "e": "Calul are mers unguligrad (calcă pe vârful degetului, cu copită). Digitigrade sunt pisica, câinele, leopardul.",
+    "g": "Digitigradele calcă pe degete, ca pisica. Uită-te cu ce atinge calul pământul."
    },
    {
     "id": "lv-6",
@@ -2367,7 +2804,12 @@ window.BANK = {
      "mucusul"
     ],
     "a": 1,
-    "e": "Vezica înotătoare schimbă densitatea corpului."
+    "e": "Vezica înotătoare schimbă densitatea corpului.",
+    "g": {
+     "0": "Înotătoarea codală împinge înainte. Adâncimea o schimbă altă parte, plină cu gaz.",
+     "2": "Aceasta protejează pielea și ușurează alunecarea. Adâncimea o schimbă o parte plină cu gaz.",
+     "3": "Aceasta protejează pielea și ușurează alunecarea. Adâncimea o schimbă o parte plină cu gaz."
+    }
    },
    {
     "id": "lv-8",
@@ -2376,7 +2818,8 @@ window.BANK = {
     "t": "tf",
     "q": "La cangur, membrele posterioare sunt mai dezvoltate și mai lungi decât cele anterioare.",
     "a": true,
-    "e": "Ca la iepure și la broasca de lac: membrele posterioare funcționează ca niște resorturi la salt."
+    "e": "Ca la iepure și la broasca de lac: membrele posterioare funcționează ca niște resorturi la salt.",
+    "g": "Gândește-te la cum se deplasează: cu ce sare?"
    }
   ],
   "unit": "biologie-7-u5"
@@ -2410,7 +2853,7 @@ window.BANK = {
       "igiena sistemului locomotor"
      ]
     ],
-    "e": "Vezi tabelul unității."
+    "e": "Oseina e în oase, tonusul e al mușchilor, meniscul e în genunchi, iar scolioza e o deviere a coloanei."
    },
    {
     "id": "rl-m2",
@@ -2419,7 +2862,11 @@ window.BANK = {
     "t": "num",
     "q": "Scheletul unei persoane cântărește 10 kg. Oasele au 80% substanță uscată. Câte kilograme de substanță uscată are scheletul?",
     "a": 8,
-    "e": "80% din 10 kg = 10 × 80 : 100 = 8 kg."
+    "e": "80% din 10 kg = 10 × 80 : 100 = 8 kg.",
+    "g": {
+     "2": "2 kg e apa, adică restul de 20%. Se cere substanța uscată.",
+     "80": "80 e procentul. Calculează cât înseamnă din 10 kg."
+    }
    },
    {
     "id": "rl-1",
@@ -2434,7 +2881,12 @@ window.BANK = {
      "articulațiile dintre corpurile vertebrelor sunt mobile"
     ],
     "a": 2,
-    "e": "Diafragma are formă de cupolă. Sacrumul e din vertebre sacrale, cubitusul e în antebraț, iar între corpurile vertebrelor articulațiile sunt semimobile."
+    "e": "Diafragma are formă de cupolă. Sacrumul e din vertebre sacrale, cubitusul e în antebraț, iar între corpurile vertebrelor articulațiile sunt semimobile.",
+    "g": {
+     "0": "Vertebrele cervicale sunt la gât. Sacrumul e jos, între oasele bazinului.",
+     "1": "Cubitusul e în antebraț. De stern se prind coastele și claviculele.",
+     "3": "Între corpurile vertebrelor sunt discuri, care permit mișcări mici. Articulațiile sunt semimobile."
+    }
    },
    {
     "id": "rl-2",
@@ -2449,7 +2901,12 @@ window.BANK = {
      "țesut osos compact – măduvă roșie"
     ],
     "a": 1,
-    "e": "Fibra striată are mulți nuclei. Spongiosul e în capetele oaselor lungi, bicepsul îndoaie antebrațul, măduva roșie e în țesutul spongios."
+    "e": "Fibra striată are mulți nuclei. Spongiosul e în capetele oaselor lungi, bicepsul îndoaie antebrațul, măduva roșie e în țesutul spongios.",
+    "g": {
+     "0": "Spongiosul e în capetele oaselor lungi. La mijloc e țesut compact.",
+     "2": "Bicepsul îndoaie antebrațul. Tricepsul îl întinde.",
+     "3": "Măduva roșie stă în cămăruțele țesutului spongios."
+    }
    },
    {
     "id": "rl-3",
@@ -2480,7 +2937,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ulna se află în braț.",
     "a": false,
-    "e": "Ulna (cubitusul) e în antebraț, alături de radius; în braț e humerusul."
+    "e": "Ulna (cubitusul) e în antebraț, alături de radius; în braț e humerusul.",
+    "g": "În braț e un singur os, humerusul. Ulna are lângă ea radiusul."
    },
    {
     "id": "rl-5",
@@ -2489,7 +2947,11 @@ window.BANK = {
     "t": "num",
     "q": "Scheletul unei persoane cântărește 15 kg și conține 20% apă. Câte kilograme de apă sunt în schelet?",
     "a": 3,
-    "e": "20% din 15 kg = 15 × 20 : 100 = 3 kg."
+    "e": "20% din 15 kg = 15 × 20 : 100 = 3 kg.",
+    "g": {
+     "12": "12 kg e substanța uscată, restul de 80%. Se cere apa.",
+     "20": "20 e procentul. Calculează cât înseamnă din 15 kg."
+    }
    },
    {
     "id": "rl-6",
@@ -2504,7 +2966,12 @@ window.BANK = {
      "meniscuri"
     ],
     "a": 1,
-    "e": "Tendoanele prind mușchii de oase; ligamentele leagă oasele între ele în articulații."
+    "e": "Tendoanele prind mușchii de oase; ligamentele leagă oasele între ele în articulații.",
+    "g": {
+     "0": "Ligamentele leagă os de os, în articulații.",
+     "2": "Cartilajele acoperă capetele oaselor în articulații.",
+     "3": "Meniscurile sunt în genunchi, între oase."
+    }
    },
    {
     "id": "rl-7",
@@ -2513,7 +2980,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mandibula este un os mobil al craniului.",
     "a": true,
-    "e": "Mandibula e singurul os mobil al craniului."
+    "e": "Mandibula e singurul os mobil al craniului.",
+    "g": "Pune mâna pe obraz și mestecă: ce os se mișcă?"
    }
   ],
   "unit": "biologie-7-u5"
@@ -2536,7 +3004,12 @@ window.BANK = {
      "S"
     ],
     "a": 0,
-    "e": "Brațele H se numesc coarne."
+    "e": "În secțiune, substanța cenușie arată ca un H; brațele lui se numesc coarne.",
+    "g": {
+     "1": "Gândește-te la secțiunea prin măduvă: două brațe de fiecare parte, unite la mijloc.",
+     "2": "Gândește-te la secțiunea prin măduvă: două brațe de fiecare parte, unite la mijloc.",
+     "3": "Gândește-te la secțiunea prin măduvă: două brațe de fiecare parte, unite la mijloc."
+    }
    },
    {
     "id": "md-m2",
@@ -2573,7 +3046,12 @@ window.BANK = {
      "cranieni"
     ],
     "a": 2,
-    "e": "Au și fibre senzitive, și motorii."
+    "e": "Cei mai mulți nervi au și fibre senzitive, și fibre motorii, deci sunt micști.",
+    "g": {
+     "0": "Există și nervi doar de acest fel, dar cei mai mulți au ambele tipuri de fibre.",
+     "1": "Există și nervi doar de acest fel, dar cei mai mulți au ambele tipuri de fibre.",
+     "3": "Cranieni sunt doar 12 perechi. Întrebarea e despre fibrele din nervi."
+    }
    },
    {
     "id": "md-m4",
@@ -2582,7 +3060,8 @@ window.BANK = {
     "t": "tf",
     "q": "Rădăcina anterioară (ventrală) a nervului spinal este senzitivă.",
     "a": false,
-    "e": "Rădăcina anterioară e motorie; cea posterioară e senzitivă."
+    "e": "Rădăcina anterioară e motorie; cea posterioară e senzitivă.",
+    "g": "Ai inversat rădăcinile: senzitivă e cea posterioară, prin care intră informația."
    },
    {
     "id": "md-m5",
@@ -2597,7 +3076,12 @@ window.BANK = {
      "nervii spinali"
     ],
     "a": 1,
-    "e": "Funcția reflexă e îndeplinită de substanța cenușie."
+    "e": "Funcția reflexă e îndeplinită de substanța cenușie.",
+    "g": {
+     "0": "Substanța albă conduce impulsurile. Centrul are nevoie de corpurile neuronilor.",
+     "2": "Meningele sunt învelișuri protectoare.",
+     "3": "Nervii doar duc și aduc impulsul. Centrul e în măduvă."
+    }
    },
    {
     "id": "md-m6",
@@ -2606,7 +3090,8 @@ window.BANK = {
     "t": "tf",
     "q": "Reflexul de retragere la un obiect fierbinte este polisinaptic.",
     "a": true,
-    "e": "Are cel puțin trei neuroni: senzitiv, de asociație, motor."
+    "e": "Are cel puțin trei neuroni: senzitiv, de asociație, motor.",
+    "g": "Poate te-ai gândit la reflexul rotulian, care are o singură sinapsă. La retragere apare și un neuron de asociație."
    },
    {
     "id": "md-1",
@@ -2621,7 +3106,12 @@ window.BANK = {
      "doar impulsuri vegetative"
     ],
     "a": 1,
-    "e": "Ascendente = urcă informații spre encefal; descendente = coboară comenzi."
+    "e": "Ascendente = urcă informații spre encefal; descendente = coboară comenzi.",
+    "g": {
+     "0": "Comenzile coboară, prin fascicule descendente. „Ascendent” înseamnă care urcă.",
+     "2": "Lichidul cefalorahidian e între meninge. Fasciculele sunt fibre nervoase.",
+     "3": "Prin substanța albă trec multe feluri de informații. Gândește-te la sensul lor: „ascendent” urcă."
+    }
    },
    {
     "id": "md-2",
@@ -2630,7 +3120,12 @@ window.BANK = {
     "t": "num",
     "q": "Câte perechi de nervi spinali pornesc de la măduva spinării?",
     "a": 31,
-    "e": "31 de perechi de nervi spinali, micști."
+    "e": "31 de perechi de nervi spinali, micști.",
+    "g": {
+     "12": "12 sunt perechile de nervi cranieni. Aici e vorba de cei spinali.",
+     "62": "Ai numărat nervii unul câte unul. Se cer perechile.",
+     "33": "33 e numărul vertebrelor. Perechile de nervi sunt ceva mai puține."
+    }
    },
    {
     "id": "md-3",
@@ -2639,7 +3134,8 @@ window.BANK = {
     "t": "tf",
     "q": "Capul și gâtul sunt inervate de nervii spinali.",
     "a": false,
-    "e": "De nervii cranieni; cei spinali inervează restul corpului."
+    "e": "De nervii cranieni; cei spinali inervează restul corpului.",
+    "g": "Nervii spinali pornesc din măduvă, de sub craniu. Capul e lângă encefal: ce nervi pleacă de acolo?"
    },
    {
     "id": "md-4",
@@ -2676,7 +3172,12 @@ window.BANK = {
      "efectorul"
     ],
     "a": 3,
-    "e": "Efectorul: mușchi sau glandă."
+    "e": "Efectorul e mușchiul sau glanda care execută comanda.",
+    "g": {
+     "0": "Receptorul e la început: primește stimulul.",
+     "1": "Calea aferentă duce informația spre centru.",
+     "2": "Centrul prelucrează și dă comanda. Altcineva o execută."
+    }
    },
    {
     "id": "md-6",
@@ -2691,7 +3192,12 @@ window.BANK = {
      "condiționat"
     ],
     "a": 1,
-    "e": "Are o singură sinapsă, între neuronul senzitiv și cel motor."
+    "e": "Are o singură sinapsă, între neuronul senzitiv și cel motor.",
+    "g": {
+     "0": "Polisinaptic e reflexul de retragere. La cel rotulian, neuronul senzitiv se leagă direct de cel motor.",
+     "2": "Vegetative sunt reflexele organelor interne. Aici se mișcă gamba.",
+     "3": "Condiționate sunt reflexele învățate. Cu acesta te naști."
+    }
    },
    {
     "id": "md-7",
@@ -2700,7 +3206,8 @@ window.BANK = {
     "t": "tf",
     "q": "Reflexele vegetative au centrii în coarnele laterale ale măduvei.",
     "a": true,
-    "e": "Receptorii sunt în organele interne; efectorii sunt glande sau mușchi netezi, ori miocardul."
+    "e": "Receptorii sunt în organele interne; efectorii sunt glande sau mușchi netezi, ori miocardul.",
+    "g": "Coarnele din spate sunt senzitive, cele din față motorii. Pentru organele interne rămân cele dintre ele."
    },
    {
     "id": "md-8",
@@ -2715,7 +3222,12 @@ window.BANK = {
      "reflexul de retragere"
     ],
     "a": 2,
-    "e": "Micțiunea (și defecația) sunt reflexe vegetative; celelalte sunt somatice."
+    "e": "Micțiunea (și defecația) sunt reflexe vegetative; celelalte sunt somatice.",
+    "g": {
+     "0": "Aici se mișcă un mușchi al piciorului sau al mâinii, deci e reflex somatic. Caută unul al organelor interne.",
+     "1": "Aici se mișcă un mușchi al piciorului sau al mâinii, deci e reflex somatic. Caută unul al organelor interne.",
+     "3": "Aici se mișcă un mușchi al piciorului sau al mâinii, deci e reflex somatic. Caută unul al organelor interne."
+    }
    }
   ],
   "unit": "biologie-7-u2"
@@ -2738,7 +3250,12 @@ window.BANK = {
      "cortizolul"
     ],
     "a": 0,
-    "e": "Insulina are efect hipoglicemiant."
+    "e": "Insulina scade glicemia (efect hipoglicemiant); glucagonul și cortizolul o cresc.",
+    "g": {
+     "1": "Glucagonul crește glicemia. Se cere hormonul cu efect opus.",
+     "2": "Oxitocina ține de naștere, nu de glicemie.",
+     "3": "Cortizolul, hormonul stresului, crește glicemia."
+    }
    },
    {
     "id": "ma-m2",
@@ -2747,7 +3264,8 @@ window.BANK = {
     "t": "tf",
     "q": "Feedbackul negativ este cel mai frecvent întâlnit în organism.",
     "a": true,
-    "e": "Scade valoarea parametrului."
+    "e": "El se opune creșterii și scade valoarea parametrului, ca să rămână între limite.",
+    "g": "Feedbackul pozitiv e rar, de exemplu la naștere. Cele mai multe reglări readuc parametrul la normal."
    },
    {
     "id": "ma-m3",
@@ -2762,7 +3280,12 @@ window.BANK = {
      "al tiroidei"
     ],
     "a": 0,
-    "e": "Comandat de sistemul nervos somatic."
+    "e": "Comandat de sistemul nervos somatic.",
+    "g": {
+     "1": "Hormonii tiroidieni ajută și ei la frig, dar lent. La frison se contractă mușchii, la comanda unui nerv.",
+     "3": "Hormonii tiroidieni ajută și ei la frig, dar lent. La frison se contractă mușchii, la comanda unui nerv.",
+     "2": "Pancreasul reglează glicemia. La frison se contractă mușchii."
+    }
    },
    {
     "id": "ma-m4",
@@ -2771,7 +3294,8 @@ window.BANK = {
     "t": "tf",
     "q": "Oxitocina este un hormon.",
     "a": true,
-    "e": "Crește contracțiile uterine la naștere."
+    "e": "Oxitocina crește contracțiile uterine la naștere.",
+    "g": "Oxitocina e eliberată în sânge de hipofiză. Cum se numesc astfel de substanțe?"
    },
    {
     "id": "ma-m5",
@@ -2786,7 +3310,12 @@ window.BANK = {
      "face frison"
     ],
     "a": 0,
-    "e": "Pierde căldură."
+    "e": "Vasele dilatate aduc mai mult sânge la piele, iar corpul pierde căldură.",
+    "g": {
+     "1": "Vasele se îngustează la frig, ca să păstreze căldura. Aici corpul vrea s-o piardă.",
+     "2": "Transpirația răcește corpul, deci la cald pornește, nu se oprește.",
+     "3": "Frisonul produce căldură și apare la frig."
+    }
    },
    {
     "id": "ma-1",
@@ -2812,7 +3341,7 @@ window.BANK = {
       "glucoza din sânge"
      ]
     ],
-    "e": "Noțiunile unității."
+    "e": "Homeostazia e starea de echilibru, conexiunea inversă e mecanismul, iar termoreglarea și glicemia sunt exemplele din unitate."
    },
    {
     "id": "ma-2",
@@ -2827,7 +3356,10 @@ window.BANK = {
      "metamorfoza"
     ],
     "a": 0,
-    "e": "De la receptor la efector."
+    "e": "Informația merge de la receptor, prin centrul nervos, la efector, ca într-un arc reflex.",
+    "g": {
+     "1": "Curba lui Gauss arată cum variază o valoare. Conexiunea directă e un drum al informației."
+    }
    },
    {
     "id": "ma-3",
@@ -2836,7 +3368,8 @@ window.BANK = {
     "t": "tf",
     "q": "Hormonii tiroidieni accelerează arderile din celule.",
     "a": true,
-    "e": "Produc mai multă căldură la frig."
+    "e": "Arderile mai rapide produc mai multă căldură, utilă la frig.",
+    "g": "Gândește-te la mixedem: când hormonii lipsesc, omului îi e frig."
    },
    {
     "id": "ma-4",
@@ -2851,7 +3384,11 @@ window.BANK = {
      "rinichii"
     ],
     "a": 0,
-    "e": "La comanda glucagonului."
+    "e": "Ficatul are rezerva de glucoză și o eliberează la comanda glucagonului.",
+    "g": {
+     "1": "Stomacul digeră hrana, dar nu ține rezerva de glucoză.",
+     "3": "Rinichii filtrează sângele. Rezerva de glucoză e în alt organ."
+    }
    },
    {
     "id": "ma-5",
@@ -2860,7 +3397,8 @@ window.BANK = {
     "t": "tf",
     "q": "Bioritmul circadian durează 24 de ore.",
     "a": true,
-    "e": "Alternanța somn–veghe."
+    "e": "„Circadian” înseamnă cam o zi, ca alternanța somn–veghe.",
+    "g": "„Circadian” conține ideea de „zi”. Cel de o lună se numește lunar."
    },
    {
     "id": "ma-6",
@@ -2875,7 +3413,12 @@ window.BANK = {
      "nevertebratele"
     ],
     "a": 0,
-    "e": "Își mențin constantă temperatura corpului."
+    "e": "Își mențin constantă temperatura corpului.",
+    "g": {
+     "1": "La acestea temperatura corpului se schimbă odată cu mediul. „Homeo-” înseamnă la fel.",
+     "2": "La acestea temperatura corpului se schimbă odată cu mediul. „Homeo-” înseamnă la fel.",
+     "3": "La acestea temperatura corpului se schimbă odată cu mediul. „Homeo-” înseamnă la fel."
+    }
    },
    {
     "id": "ma-7",
@@ -2884,7 +3427,8 @@ window.BANK = {
     "t": "tf",
     "q": "Frunzele cad toamna ca adaptare la scăderea cantității de lumină.",
     "a": true,
-    "e": "Se reduce prepararea hranei."
+    "e": "Cu mai puțină lumină, frunzele nu mai pot prepara destulă hrană, iar planta renunță la ele.",
+    "g": "Nu frigul e semnalul principal: toamna zilele se scurtează."
    }
   ],
   "unit": "biologie-7-u7"
@@ -2907,7 +3451,12 @@ window.BANK = {
      "a unei celule"
     ],
     "a": 1,
-    "e": "Se face fără consum de energie al plantei: e mișcare pasivă."
+    "e": "Se face fără consum de energie al plantei: e mișcare pasivă.",
+    "g": {
+     "0": "La mișcările active planta consumă energie. Semințele sunt duse de vânt, apă sau animale.",
+     "2": "Orientate sunt tropismele. Sămânța ajunge unde o duce vântul.",
+     "3": "Ale celulelor sunt tactismele. Fructele și semințele sunt organe."
+    }
    },
    {
     "id": "mp-m2",
@@ -2916,7 +3465,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tulpina are fototropism pozitiv.",
     "a": true,
-    "e": "Tulpina crește spre lumină, în direcția stimulului."
+    "e": "Tulpina crește spre lumină, în direcția stimulului.",
+    "g": "Gândește-te la planta de pe pervaz: se apleacă spre geam sau spre cameră?"
    },
    {
     "id": "mp-m3",
@@ -2931,7 +3481,12 @@ window.BANK = {
      "celula sexuală feminină"
     ],
     "a": 1,
-    "e": "Hidro = apă. Spre substanțe chimice se orientează prin chemotropism."
+    "e": "Hidro = apă. Spre substanțe chimice se orientează prin chemotropism.",
+    "g": {
+     "0": "Spre lumină e fototropismul, iar el e al tulpinii.",
+     "2": "Spre substanțe chimice e chemotropismul. „Hidro-” are alt sens.",
+     "3": "Spre celula feminină merg celulele masculine, prin chemotactism."
+    }
    },
    {
     "id": "mp-m4",
@@ -2946,7 +3501,12 @@ window.BANK = {
      "geotropism"
     ],
     "a": 1,
-    "e": "Stimulul e temperatura, deci termonastie."
+    "e": "Stimulul e temperatura, deci termonastie.",
+    "g": {
+     "0": "„Foto-” înseamnă lumină. Aici stimulul e temperatura.",
+     "2": "Seismonastia e răspunsul la atingere. Aici stimulul e temperatura.",
+     "3": "Geotropismul e creșterea față de gravitație. Aici stimulul e temperatura."
+    }
    },
    {
     "id": "mp-m5",
@@ -2955,7 +3515,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tactismele sunt mișcări ale celulelor.",
     "a": true,
-    "e": "Exemplu: chemotactismul celulei sexuale masculine spre cea feminină."
+    "e": "Exemplu: chemotactismul celulei sexuale masculine spre cea feminină.",
+    "g": "Organele plantei fac tropisme și nastii. Pentru celule rămân tactismele."
    },
    {
     "id": "mp-1",
@@ -2970,7 +3531,12 @@ window.BANK = {
      "celula sexuală feminină"
     ],
     "a": 0,
-    "e": "Tulpina crește în sus, în sens opus gravitației."
+    "e": "Tulpina crește în sus, în sens opus gravitației.",
+    "g": {
+     "1": "Celulele sexuale au tactisme. Geotropismul e al organelor care cresc.",
+     "3": "Celulele sexuale au tactisme. Geotropismul e al organelor care cresc.",
+     "2": "Rădăcina crește în jos, în sensul gravitației: geotropismul ei e pozitiv."
+    }
    },
    {
     "id": "mp-2",
@@ -2985,7 +3551,12 @@ window.BANK = {
      "chemotactism"
     ],
     "a": 2,
-    "e": "Stimulul e atingerea: seismonastie (mecanonastie)."
+    "e": "Stimulul e atingerea: seismonastie (mecanonastie).",
+    "g": {
+     "0": "„Foto-” înseamnă lumină. Aici stimulul e atingerea.",
+     "1": "„Termo-” înseamnă căldură. Aici stimulul e atingerea.",
+     "3": "Chemotactismul e al celulelor. Foliolele sunt părți ale frunzei."
+    }
    },
    {
     "id": "mp-3",
@@ -2994,7 +3565,8 @@ window.BANK = {
     "t": "tf",
     "q": "Nastiile sunt mișcări orientate ale organelor plantei.",
     "a": false,
-    "e": "Nastiile sunt neorientate; tropismele sunt orientate."
+    "e": "Nastiile sunt neorientate; tropismele sunt orientate.",
+    "g": "Ai schimbat perechea: orientate sunt tropismele."
    },
    {
     "id": "mp-4",
@@ -3057,7 +3629,12 @@ window.BANK = {
      "rădăcina plantulei"
     ],
     "a": 1,
-    "e": "Celula sexuală masculină, mobilă, e atrasă de substanțele chimice emise de celula feminină."
+    "e": "Celula sexuală masculină, mobilă, e atrasă de substanțele chimice emise de celula feminină.",
+    "g": {
+     "0": "Mimoza răspunde la atingere, prin seismonastie.",
+     "2": "Laleaua răspunde la temperatură, prin termonastie.",
+     "3": "Rădăcina e un organ, deci are tropisme. Tactismele sunt ale celulelor."
+    }
    },
    {
     "id": "mp-7",
@@ -3066,7 +3643,8 @@ window.BANK = {
     "t": "tf",
     "q": "În experimentul cu fasole, rădăcinile se curbează în jos oricare ar fi poziția inițială.",
     "a": true,
-    "e": "Geotropism pozitiv; tulpinile se curbează în sus."
+    "e": "Geotropism pozitiv; tulpinile se curbează în sus.",
+    "g": "Rădăcina simte gravitația oricum ai așeza sămânța."
    },
    {
     "id": "mp-8",
@@ -3081,7 +3659,12 @@ window.BANK = {
      "doar nastii"
     ],
     "a": 0,
-    "e": "Cele trei tipuri de mișcări active: tropisme, nastii, tactisme."
+    "e": "Cele trei tipuri de mișcări active: tropisme, nastii, tactisme.",
+    "g": {
+     "1": "Acestea sunt doar o parte. Mai sunt și alte tipuri, inclusiv ale celulelor.",
+     "3": "Acestea sunt doar o parte. Mai sunt și alte tipuri, inclusiv ale celulelor.",
+     "2": "Răspândirea semințelor e o mișcare pasivă: o fac vântul, apa, animalele."
+    }
    }
   ],
   "unit": "biologie-7-u1"
@@ -3103,7 +3686,11 @@ window.BANK = {
      "deltoidul"
     ],
     "a": 1,
-    "e": "Sternocleidomastoidianul merge de la ureche la stern și claviculă și înclină, rotește și apleacă capul."
+    "e": "Sternocleidomastoidianul merge de la ureche la stern și claviculă și înclină, rotește și apleacă capul.",
+    "g": {
+     "0": "Trapezul e un mușchi al spatelui, lat. Se cere cel lung, de la ureche la stern.",
+     "2": "Deltoidul acoperă umărul."
+    }
    },
    {
     "id": "ms-m2",
@@ -3112,7 +3699,8 @@ window.BANK = {
     "t": "tf",
     "q": "Deltoidul face parte din mușchii centurii scapulare (ai umărului).",
     "a": true,
-    "e": "Deltoidul acoperă umărul și ridică brațul lateral."
+    "e": "Deltoidul acoperă umărul și ridică brațul lateral.",
+    "g": "Pune mâna pe umăr și ridică brațul lateral: mușchiul care se întărește e deltoidul."
    },
    {
     "id": "ms-m3",
@@ -3126,7 +3714,11 @@ window.BANK = {
      "doar în inimă"
     ],
     "a": 1,
-    "e": "Mușchii netezi (viscerali) sunt în stomac, intestin, vase de sânge. Inima are mușchi striat de tip cardiac."
+    "e": "Mușchii netezi (viscerali) sunt în stomac, intestin, vase de sânge. Inima are mușchi striat de tip cardiac.",
+    "g": {
+     "0": "De oase se prind mușchii striați, scheletici.",
+     "2": "Inima are mușchi striat de tip cardiac, nu neted."
+    }
    },
    {
     "id": "ms-m4",
@@ -3135,7 +3727,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tendoanele sunt alcătuite din țesut conjunctiv fibros.",
     "a": true,
-    "e": "Tendoanele, albe-sidefii, sunt din țesut conjunctiv fibros și prind mușchiul de os."
+    "e": "Tendoanele, albe-sidefii, sunt din țesut conjunctiv fibros și prind mușchiul de os.",
+    "g": "Tendonul nu se contractă, deci nu e țesut muscular. E o funie rezistentă, din fibre."
    },
    {
     "id": "ms-m5",
@@ -3149,7 +3742,11 @@ window.BANK = {
      "excitabilitatea"
     ],
     "a": 1,
-    "e": "Extensibilitatea = se întinde; elasticitatea = revine."
+    "e": "Extensibilitatea = se întinde; elasticitatea = revine.",
+    "g": {
+     "0": "Extensibilitatea e chiar întinderea. Aici mușchiul revine, ca un elastic.",
+     "2": "Excitabilitatea e răspunsul la un stimul. Aici mușchiul revine, ca un elastic."
+    }
    },
    {
     "id": "ms-1",
@@ -3164,7 +3761,12 @@ window.BANK = {
      "excitabilitatea"
     ],
     "a": 2,
-    "e": "Extensibilitatea = întinderea sub o greutate sau un efort."
+    "e": "Extensibilitatea = întinderea sub o greutate sau un efort.",
+    "g": {
+     "0": "Elasticitatea e revenirea după întindere. Se cere întinderea.",
+     "1": "Contractilitatea e scurtarea mușchiului. Se cere întinderea.",
+     "3": "Excitabilitatea e răspunsul la un stimul. Se cere întinderea."
+    }
    },
    {
     "id": "ms-2",
@@ -3173,7 +3775,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mușchii netezi au contracții voluntare și de scurtă durată.",
     "a": false,
-    "e": "Mușchii netezi au contracții involuntare, lente și de lungă durată."
+    "e": "Mușchii netezi au contracții involuntare, lente și de lungă durată.",
+    "g": "Gândește-te la stomac: îl poți opri când vrei? Voluntari sunt mușchii scheletici."
    },
    {
     "id": "ms-3",
@@ -3182,7 +3785,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mușchii scheletici reprezintă cam 40% din greutatea corpului.",
     "a": true,
-    "e": "Așa scrie în manual: mușchii scheletici reprezintă cam 40% din greutatea corpului."
+    "e": "Așa scrie în manual: mușchii scheletici reprezintă cam 40% din greutatea corpului.",
+    "g": "Pare mult, dar în corp sunt sute de mușchi. Recitește procentul din manual."
    },
    {
     "id": "ms-4",
@@ -3223,7 +3827,12 @@ window.BANK = {
      "extensibilitatea"
     ],
     "a": 1,
-    "e": "Amândouă răspund la stimuli: excitabilitatea."
+    "e": "Amândouă răspund la stimuli: excitabilitatea.",
+    "g": {
+     "0": "Se contractă doar mușchiul. Neuronul conduce impulsuri.",
+     "2": "Aceasta o are mușchiul, nu și neuronul. Ce fac amândoi când primesc un stimul?",
+     "3": "Aceasta o are mușchiul, nu și neuronul. Ce fac amândoi când primesc un stimul?"
+    }
    },
    {
     "id": "ms-6",
@@ -3238,7 +3847,12 @@ window.BANK = {
      "formă de fus și mulți nuclei"
     ],
     "a": 1,
-    "e": "Fibra striată e cilindrică, cu mulți nuclei la periferie; fibra netedă e fusiformă, cu un nucleu."
+    "e": "Fibra striată e cilindrică, cu mulți nuclei la periferie; fibra netedă e fusiformă, cu un nucleu.",
+    "g": {
+     "0": "Formă de fus și un singur nucleu are fibra netedă.",
+     "3": "Formă de fus are fibra netedă. Partea cu mulți nuclei e bună.",
+     "2": "Formă de stea au unii neuroni. Fibra musculară e alungită."
+    }
    },
    {
     "id": "ms-7",
@@ -3247,7 +3861,8 @@ window.BANK = {
     "t": "tf",
     "q": "La frig, tonusul muscular scade.",
     "a": false,
-    "e": "La frig tonusul muscular crește și mușchii produc căldură suplimentară."
+    "e": "La frig tonusul muscular crește și mușchii produc căldură suplimentară.",
+    "g": "La frig te încordezi și începi să tremuri. Ce fac atunci mușchii?"
    },
    {
     "id": "ms-8",
@@ -3262,7 +3877,12 @@ window.BANK = {
      "e un os lat"
     ],
     "a": 1,
-    "e": "Diafragma, între torace și abdomen, se contractă în inspirație și se relaxează în expirație."
+    "e": "Diafragma, între torace și abdomen, se contractă în inspirație și se relaxează în expirație.",
+    "g": {
+     "0": "Diafragma e mai jos: desparte toracele de abdomen.",
+     "2": "Când se contractă, diafragma coboară și face loc aerului. Aerul intră sau iese?",
+     "3": "Diafragma se contractă, deci e mușchi, nu os."
+    }
    }
   ],
   "unit": "biologie-7-u5"
@@ -3284,7 +3904,11 @@ window.BANK = {
      "Pe sept, lângă nări"
     ],
     "a": 1,
-    "e": "Mucoasa olfactivă, gălbuie, e doar în partea de sus a foselor nazale."
+    "e": "Mucoasa olfactivă, gălbuie, e doar în partea de sus a foselor nazale.",
+    "g": {
+     "0": "Aerul trece prin toată cavitatea, dar receptorii ocupă doar o zonă mică.",
+     "2": "Lângă nări sunt perii care opresc praful. Receptorii sunt mai adânc."
+    }
    },
    {
     "id": "na-m2",
@@ -3315,7 +3939,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cilii olfactivi sunt mobili și împing mucusul spre faringe.",
     "a": false,
-    "e": "Cilii olfactivi sunt imobili; ei doar măresc suprafața de contact cu substanțele odorante."
+    "e": "Cilii olfactivi sunt imobili; ei doar măresc suprafața de contact cu substanțele odorante.",
+    "g": "Cilii care împing mucusul sunt în mucoasa respiratorie. Cei olfactivi stau nemișcați."
    },
    {
     "id": "na-m4",
@@ -3329,7 +3954,11 @@ window.BANK = {
      "Să ajungă în sânge"
     ],
     "a": 1,
-    "e": "Substanța volatilă trebuie să se dizolve în mucusul de pe mucoasa olfactivă."
+    "e": "Substanța volatilă trebuie să se dizolve în mucusul de pe mucoasa olfactivă.",
+    "g": {
+     "0": "Miros au și lucrurile reci. Gândește-te ce acoperă mucoasa.",
+     "2": "Substanța nu trebuie să intre în sânge: receptorii sunt chiar la suprafața mucoasei."
+    }
    },
    {
     "id": "na-m5",
@@ -3369,7 +3998,11 @@ window.BANK = {
      "Ca să nu fie toxic"
     ],
     "a": 1,
-    "e": "Metanul n-are miros; substanța adăugată (THT sau mercaptani) te avertizează la o scăpare."
+    "e": "Metanul n-are miros; substanța adăugată (THT sau mercaptani) te avertizează la o scăpare.",
+    "g": {
+     "0": "Mirosul nu schimbă arderea. Metanul curat nu miroase: cum ai ști că scapă?",
+     "2": "Gazul rămâne la fel de periculos. Mirosul e un semnal."
+    }
    },
    {
     "id": "na-1",
@@ -3383,7 +4016,11 @@ window.BANK = {
      "În aria olfactivă din lobul temporal"
     ],
     "a": 2,
-    "e": "Impulsul trece prin nervii olfactivi, bulbul și tractul olfactiv până în aria olfactivă din lobul temporal."
+    "e": "Impulsul trece prin nervii olfactivi, bulbul și tractul olfactiv până în aria olfactivă din lobul temporal.",
+    "g": {
+     "0": "În mucoasă doar pornește impulsul nervos. Senzația apare la capătul drumului.",
+     "1": "Bulbul e o stație pe drum. Senzația apare în scoarța cerebrală."
+    }
    },
    {
     "id": "na-2",
@@ -3392,7 +4029,8 @@ window.BANK = {
     "t": "tf",
     "q": "Celulele receptoare olfactive sunt neuroni bipolari.",
     "a": true,
-    "e": "Au o dendrită cu buton olfactiv și un axon care intră în nervul olfactiv."
+    "e": "Au o dendrită cu buton olfactiv și un axon care intră în nervul olfactiv.",
+    "g": "Bipolar înseamnă cu două prelungiri. Una ajunge la mucoasă, cealaltă pleacă spre creier."
    },
    {
     "id": "na-3",
@@ -3406,7 +4044,11 @@ window.BANK = {
      "Prin maxilar"
     ],
     "a": 0,
-    "e": "Lama ciuruită a etmoidului are multe găuri, ca o sită, prin care trec nervii olfactivi."
+    "e": "Lama ciuruită a etmoidului are multe găuri, ca o sită, prin care trec nervii olfactivi.",
+    "g": {
+     "1": "În lobul temporal ajunge impulsul la final. Osul prin care trec nervii e deasupra nasului.",
+     "2": "Maxilarul e dedesubt. Bulbul olfactiv e deasupra foselor nazale."
+    }
    },
    {
     "id": "na-4",
@@ -3415,7 +4057,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă stai mult timp lângă un miros, îl simți din ce în ce mai puternic.",
     "a": false,
-    "e": "Invers: mirosul se adaptează rapid și senzația scade până dispare."
+    "e": "Invers: mirosul se adaptează rapid și senzația scade până dispare.",
+    "g": "Gândește-te când intri într-o bucătărie: după câteva minute mai simți mirosul la fel?"
    },
    {
     "id": "na-5",
@@ -3429,7 +4072,11 @@ window.BANK = {
      "Bulbul olfactiv se inflamează"
     ],
     "a": 0,
-    "e": "Umiditatea exagerată a mucoasei olfactive suspendă mirosul."
+    "e": "Umiditatea exagerată a mucoasei olfactive suspendă mirosul.",
+    "g": {
+     "1": "Dacă nervii s-ar rupe, mirosul nu ar mai reveni după răceală.",
+     "2": "Bulbul e în craniu. Guturaiul e o problemă a mucoasei din nas."
+    }
    },
    {
     "id": "na-6",
@@ -3443,7 +4090,11 @@ window.BANK = {
      "Luminoasă"
     ],
     "a": 1,
-    "e": "Excitantul e chimic: o substanță odorantă, volatilă."
+    "e": "Excitantul e chimic: o substanță odorantă, volatilă.",
+    "g": {
+     "0": "Mecanică e atingerea. Mirosul vine de la o substanță din aer.",
+     "2": "Luminos e excitantul văzului. Mirosul vine de la o substanță din aer."
+    }
    },
    {
     "id": "na-7",
@@ -3452,7 +4103,8 @@ window.BANK = {
     "t": "tf",
     "q": "Celulele bazale ale mucoasei olfactive se divid permanent.",
     "a": true,
-    "e": "Ele se transformă în celule receptoare și de susținere noi."
+    "e": "Ele se transformă în celule receptoare și de susținere noi.",
+    "g": "Receptorii olfactivi se uzează și trebuie înlocuiți mereu. Cine face celulele noi?"
    },
    {
     "id": "na-8",
@@ -3466,7 +4118,11 @@ window.BANK = {
      "Culoarea substanței"
     ],
     "a": 2,
-    "e": "Contează concentrația, solubilitatea, umiditatea mucoasei, vârsta și starea organismului, nu culoarea."
+    "e": "Contează concentrația, solubilitatea, umiditatea mucoasei, vârsta și starea organismului, nu culoarea.",
+    "g": {
+     "0": "Aceasta schimbă cât de tare simți mirosul. Se cere ce NU contează.",
+     "1": "Aceasta schimbă cât de tare simți mirosul. Se cere ce NU contează."
+    }
    }
   ],
   "unit": "biologie-7-u3"
@@ -3489,7 +4145,12 @@ window.BANK = {
      "neuroni și celule gliale"
     ],
     "a": 1,
-    "e": "S.N.C. = encefal + măduva spinării; nervii și ganglionii formează sistemul periferic."
+    "e": "S.N.C. = encefal + măduva spinării; nervii și ganglionii formează sistemul periferic.",
+    "g": {
+     "0": "Nervii și ganglionii formează sistemul nervos periferic.",
+     "2": "Encefalul e doar o parte. Mai e ceva, în canalul vertebral.",
+     "3": "Din aceste celule e făcut tot sistemul nervos, și cel central, și cel periferic."
+    }
    },
    {
     "id": "nu-m2",
@@ -3498,7 +4159,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sistemul nervos vegetativ coordonează activitatea organelor interne.",
     "a": true,
-    "e": "Cel somatic leagă organismul de mediu; cel vegetativ coordonează organele interne."
+    "e": "Cel somatic leagă organismul de mediu; cel vegetativ coordonează organele interne.",
+    "g": "Cel somatic te leagă de mediu, prin mușchi. Pentru inimă și stomac e celălalt."
    },
    {
     "id": "nu-m3",
@@ -3513,7 +4175,12 @@ window.BANK = {
      "sinapsa"
     ],
     "a": 1,
-    "e": "Axonul e unic; dendritele sunt mai multe și pot lipsi."
+    "e": "Axonul e unic; dendritele sunt mai multe și pot lipsi.",
+    "g": {
+     "0": "Dendritele sunt mai multe și pot lipsi. Se cere cea unică.",
+     "2": "Nucleul e în corpul celulei, nu e o prelungire.",
+     "3": "Sinapsa e legătura dintre doi neuroni, nu o prelungire."
+    }
    },
    {
     "id": "nu-m4",
@@ -3522,7 +4189,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dendritele transmit semnalul dinspre corpul celular.",
     "a": false,
-    "e": "Dendritele duc semnalul spre corpul celular (centripet); axonul îl duce dinspre corp (centrifug)."
+    "e": "Dendritele duc semnalul spre corpul celular (centripet); axonul îl duce dinspre corp (centrifug).",
+    "g": "Ai schimbat perechea: dinspre corpul celular pleacă axonul."
    },
    {
     "id": "nu-m5",
@@ -3537,7 +4205,12 @@ window.BANK = {
      "doar spre dendrite"
     ],
     "a": 0,
-    "e": "Impulsul sare între nodurile Ranvier, deci conducerea e mult mai rapidă."
+    "e": "Impulsul sare între nodurile Ranvier, deci conducerea e mult mai rapidă.",
+    "g": {
+     "1": "Teaca de mielină nu frânează impulsul: el sare dintr-un nod în altul.",
+     "2": "Impulsul sare între nodurile Ranvier. Cum e, comparativ cu mersul pas cu pas?",
+     "3": "Sensul impulsului e același la toți neuronii. Diferă viteza."
+    }
    },
    {
     "id": "nu-m6",
@@ -3568,7 +4241,8 @@ window.BANK = {
     "t": "tf",
     "q": "Celulele gliale se pot înmulți.",
     "a": true,
-    "e": "Spre deosebire de neuroni, celulele gliale se pot înmulți."
+    "e": "Spre deosebire de neuroni, celulele gliale se pot înmulți.",
+    "g": "Neuronii sunt cei care nu se înmulțesc. Celulele gliale sunt altfel."
    },
    {
     "id": "nu-1",
@@ -3583,7 +4257,12 @@ window.BANK = {
      "produce mielină"
     ],
     "a": 0,
-    "e": "Structurală: alcătuiește organele; funcțională: produce și conduce impulsul."
+    "e": "Structurală: alcătuiește organele; funcțională: produce și conduce impulsul.",
+    "g": {
+     "1": "Mărimea nu îl face unitate de bază. Gândește-te la ce alcătuiește și ce face.",
+     "2": "Neuronii nu se divid. Gândește-te la ce alcătuiesc și ce conduc.",
+     "3": "Mielina o produc celulele gliale."
+    }
    },
    {
     "id": "nu-2",
@@ -3618,7 +4297,8 @@ window.BANK = {
     "t": "tf",
     "q": "Corpii neuronilor formează în S.N.C. substanța albă.",
     "a": false,
-    "e": "Formează substanța cenușie; prelungirile formează substanța albă."
+    "e": "Formează substanța cenușie; prelungirile formează substanța albă.",
+    "g": "Ai schimbat perechea: albe sunt prelungirile, din cauza mielinei."
    },
    {
     "id": "nu-4",
@@ -3633,7 +4313,12 @@ window.BANK = {
      "ganglioni"
     ],
     "a": 1,
-    "e": "Teaca e discontinuă; între segmente sunt nodurile Ranvier."
+    "e": "Teaca e discontinuă; între segmente sunt nodurile Ranvier.",
+    "g": {
+     "0": "Butonii terminali sunt la capătul axonului.",
+     "2": "Sinapsa e legătura dintre două celule. Aici e vorba de o întrerupere a tecii.",
+     "3": "Ganglionii sunt grupări de corpuri neuronale. Aici e vorba de o întrerupere a tecii."
+    }
    },
    {
     "id": "nu-5",
@@ -3648,7 +4333,12 @@ window.BANK = {
      "un os"
     ],
     "a": 1,
-    "e": "În S.N.C. e tot un neuron; în afara lui poate fi mușchi sau glandă."
+    "e": "În S.N.C. e tot un neuron; în afara lui poate fi mușchi sau glandă.",
+    "g": {
+     "0": "Doar cu alt neuron se leagă în S.N.C. În afara lui, impulsul trebuie să ajungă la un organ care răspunde.",
+     "2": "Celulele gliale hrănesc și protejează. Impulsul merge la o celulă care răspunde.",
+     "3": "Osul nu răspunde la comandă. Mușchiul care îl mișcă, da."
+    }
    },
    {
     "id": "nu-6",
@@ -3657,7 +4347,8 @@ window.BANK = {
     "t": "tf",
     "q": "Celulele gliale produc mielina.",
     "a": true,
-    "e": "Ele oferă neuronilor suport, protecție, hrană, produc mielina și consumă neuronii morți."
+    "e": "Ele oferă neuronilor suport, protecție, hrană, produc mielina și consumă neuronii morți.",
+    "g": "Mielina învelește axonul, dar nu o face neuronul singur. Cine îl ajută și îl hrănește?"
    },
    {
     "id": "nu-7",
@@ -3666,7 +4357,8 @@ window.BANK = {
     "t": "tf",
     "q": "Impulsul nervos se transmite unidirecțional: dendrite → corp celular → axon.",
     "a": true,
-    "e": "Un singur sens, nu și invers."
+    "e": "Un singur sens, nu și invers.",
+    "g": "Impulsul nu se întoarce: intră prin dendrite și iese prin axon."
    },
    {
     "id": "nu-8",
@@ -3709,7 +4401,8 @@ window.BANK = {
     "t": "tf",
     "q": "Oasele sunt organele active ale mișcării.",
     "a": false,
-    "e": "Oasele sunt organe pasive; mușchii sunt organele active, care trag de oase."
+    "e": "Oasele sunt organe pasive; mușchii sunt organele active, care trag de oase.",
+    "g": "Oasele nu se mișcă singure. Active sunt cele care trag de ele, mușchii."
    },
    {
     "id": "os-m2",
@@ -3723,7 +4416,11 @@ window.BANK = {
      "scurt"
     ],
     "a": 1,
-    "e": "Omoplatul e subțire, ca o placă: os lat. Humerusul e lung, vertebra toracală e scurtă."
+    "e": "Omoplatul e subțire, ca o placă: os lat. Humerusul e lung, vertebra toracală e scurtă.",
+    "g": {
+     "0": "Lung e humerusul. Omoplatul e subțire, ca o placă.",
+     "2": "Scurte sunt vertebrele. Omoplatul e subțire, ca o placă."
+    }
    },
    {
     "id": "os-m3",
@@ -3737,7 +4434,11 @@ window.BANK = {
      "apa"
     ],
     "a": 1,
-    "e": "Oseina (organică, cu fibre de colagen) dă flexibilitate; sărurile minerale dau duritate."
+    "e": "Oseina (organică, cu fibre de colagen) dă flexibilitate; sărurile minerale dau duritate.",
+    "g": {
+     "0": "Sărurile de calciu dau duritatea. Osul ținut în oțet le pierde și se îndoaie.",
+     "2": "Apa e și ea în os, dar flexibilitatea vine de la o substanță organică."
+    }
    },
    {
     "id": "os-m4",
@@ -3746,7 +4447,8 @@ window.BANK = {
     "t": "tf",
     "q": "Măduva roșie se află în țesutul osos spongios și produce celulele sângelui.",
     "a": true,
-    "e": "Exact: cămăruțele țesutului spongios sunt pline cu măduvă roșie."
+    "e": "Exact: cămăruțele țesutului spongios sunt pline cu măduvă roșie.",
+    "g": "Poate te-ai gândit la măduva galbenă, din canalul osului. Cea roșie e în cămăruțele spongiosului."
    },
    {
     "id": "os-m5",
@@ -3760,7 +4462,11 @@ window.BANK = {
      "cutia toracică"
     ],
     "a": 1,
-    "e": "Măduva spinării stă în canalul vertebral, format de vertebre. Encefalul e în cutia craniană."
+    "e": "Măduva spinării stă în canalul vertebral, format de vertebre. Encefalul e în cutia craniană.",
+    "g": {
+     "0": "Cutia craniană protejează encefalul. Măduva spinării coboară prin coloană.",
+     "2": "Cutia toracică protejează inima și plămânii. Măduva spinării coboară prin coloană."
+    }
    },
    {
     "id": "os-m6",
@@ -3801,7 +4507,12 @@ window.BANK = {
      "sunt albe"
     ],
     "a": 1,
-    "e": "Vasele de sânge și nervii arată că osul e viu: se hrănește, crește și se repară."
+    "e": "Vasele de sânge și nervii arată că osul e viu: se hrănește, crește și se repară.",
+    "g": {
+     "0": "Tare, alb sau cu calciu poate fi și un os uscat, de muzeu. Ce are în plus un os viu?",
+     "2": "Tare, alb sau cu calciu poate fi și un os uscat, de muzeu. Ce are în plus un os viu?",
+     "3": "Tare, alb sau cu calciu poate fi și un os uscat, de muzeu. Ce are în plus un os viu?"
+    }
    },
    {
     "id": "os-2",
@@ -3816,7 +4527,12 @@ window.BANK = {
      "occipitalul"
     ],
     "a": 2,
-    "e": "Mandibula se mișcă atunci când mesteci și vorbești; celelalte oase ale craniului sunt fixe."
+    "e": "Mandibula se mișcă atunci când mesteci și vorbești; celelalte oase ale craniului sunt fixe.",
+    "g": {
+     "0": "Maxila e osul de sus, cu dinții superiori, și stă pe loc. Pune mâna pe față și mestecă.",
+     "1": "Acest os e unit fix cu celelalte ale craniului. Pune mâna pe față și mestecă.",
+     "3": "Acest os e unit fix cu celelalte ale craniului. Pune mâna pe față și mestecă."
+    }
    },
    {
     "id": "os-3",
@@ -3847,7 +4563,8 @@ window.BANK = {
     "t": "tf",
     "q": "La oasele lungi, țesutul osos spongios se află în capetele osului.",
     "a": true,
-    "e": "La oasele lungi: spongios în capete, compact la exterior și la mijloc."
+    "e": "La oasele lungi: spongios în capete, compact la exterior și la mijloc.",
+    "g": "Poate te-ai gândit la mijlocul osului: acolo e țesut compact."
    },
    {
     "id": "os-5",
@@ -3856,7 +4573,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cutia toracică este formată din vertebrele lombare, coaste și stern.",
     "a": false,
-    "e": "Cutia toracică e formată din vertebrele toracale, coaste și stern. Vertebrele lombare sunt mai jos, în zona taliei."
+    "e": "Cutia toracică e formată din vertebrele toracale, coaste și stern. Vertebrele lombare sunt mai jos, în zona taliei.",
+    "g": "Coastele se prind de vertebrele din zona pieptului. Cele lombare sunt în zona taliei."
    },
    {
     "id": "os-6",
@@ -3871,7 +4589,12 @@ window.BANK = {
      "stern și coaste"
     ],
     "a": 1,
-    "e": "Omoplatul și clavicula leagă membrul superior de trunchi. Ilionul, ischionul și pubisul formează centura pelviană."
+    "e": "Omoplatul și clavicula leagă membrul superior de trunchi. Ilionul, ischionul și pubisul formează centura pelviană.",
+    "g": {
+     "0": "Acestea formează centura pelviană, la bazin. „Scapular” ține de umăr.",
+     "2": "Radiusul și ulna sunt în antebraț. „Scapular” ține de umăr.",
+     "3": "Sternul și coastele sunt în cutia toracică. „Scapular” ține de umăr."
+    }
    },
    {
     "id": "os-7",
@@ -3881,7 +4604,12 @@ window.BANK = {
     "q": "Scheletul unei persoane de 50 kg reprezintă 20% din greutatea corpului, iar oasele conțin 20% apă. Câte kilograme de apă sunt în schelet?",
     "a": 2,
     "u": "kg",
-    "e": "Scheletul: 20% din 50 kg = 10 kg. Apa: 20% din 10 kg = 2 kg."
+    "e": "Scheletul: 20% din 50 kg = 10 kg. Apa: 20% din 10 kg = 2 kg.",
+    "g": {
+     "10": "10 kg cântărește scheletul. Mai e un pas: cât din el e apă?",
+     "20": "Ai adunat procentele. Calculează întâi masa scheletului, apoi apa din el.",
+     "8": "8 kg e substanța uscată din schelet. Se cere apa."
+    }
    },
    {
     "id": "os-8",
@@ -3896,7 +4624,12 @@ window.BANK = {
      "24 de vertebre, toate toracale"
     ],
     "a": 1,
-    "e": "33–34 de vertebre: cervicale, toracale, lombare, sacrale, coccigiene."
+    "e": "33–34 de vertebre: cervicale, toracale, lombare, sacrale, coccigiene.",
+    "g": {
+     "0": "12 sunt doar vertebrele toracale. Coloana are mai multe regiuni.",
+     "2": "206 e numărul oaselor din tot corpul.",
+     "3": "24 sunt vertebrele cervicale, toracale și lombare la un loc. Mai sunt cele sacrale și coccigiene."
+    }
    }
   ],
   "unit": "biologie-7-u5"
@@ -3918,7 +4651,11 @@ window.BANK = {
      "Tunica internă (retina)"
     ],
     "a": 2,
-    "e": "Retina, tunica internă, e de natură nervoasă și conține conurile și bastonașele."
+    "e": "Retina, tunica internă, e de natură nervoasă și conține conurile și bastonașele.",
+    "g": {
+     "0": "Sclerotica protejează ochiul, ca un înveliș tare.",
+     "1": "Coroida are vase de sânge și hrănește ochiul. Fotoreceptorii sunt mai la interior."
+    }
    },
    {
     "id": "oc-m2",
@@ -3927,7 +4664,8 @@ window.BANK = {
     "t": "tf",
     "q": "La lumină puternică se contractă mușchii circulari ai irisului, iar pupila se micșorează.",
     "a": true,
-    "e": "Mușchii circulari strâng pupila la lumină; la întuneric se contractă cei radiari și pupila se mărește."
+    "e": "Mușchii circulari strâng pupila la lumină; la întuneric se contractă cei radiari și pupila se mărește.",
+    "g": "Uită-te în oglindă și aprinde lumina: pupila se strânge sau se mărește?"
    },
    {
     "id": "oc-m3",
@@ -3954,7 +4692,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pata oarbă este locul unde se formează imaginea cea mai clară.",
     "a": false,
-    "e": "Pata oarbă n-are fotoreceptori. Imaginea cea mai clară se formează în pata galbenă, în fovea centralis."
+    "e": "Pata oarbă n-are fotoreceptori. Imaginea cea mai clară se formează în pata galbenă, în fovea centralis.",
+    "g": "Ai schimbat petele: imaginea clară e în pata galbenă. „Oarbă” spune că acolo nu vezi."
    },
    {
     "id": "oc-m5",
@@ -3963,7 +4702,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți mușchi externi are fiecare glob ocular?",
     "a": 6,
-    "e": "Patru mușchi drepți (superior, inferior, intern, extern) și doi oblici (superior, inferior)."
+    "e": "Patru mușchi drepți (superior, inferior, intern, extern) și doi oblici (superior, inferior).",
+    "g": {
+     "4": "4 sunt doar mușchii drepți. Mai sunt și cei oblici.",
+     "2": "2 sunt doar mușchii oblici. Mai sunt și cei drepți.",
+     "12": "12 e pentru ambii ochi. Se cere pentru unul singur."
+    }
    },
    {
     "id": "oc-m6",
@@ -3977,7 +4721,11 @@ window.BANK = {
      "Melanina"
     ],
     "a": 1,
-    "e": "Lizozima dă lacrimilor rolul bactericid."
+    "e": "Lizozima dă lacrimilor rolul bactericid.",
+    "g": {
+     "0": "Rodopsina e pigmentul din bastonașe, pentru vederea pe întuneric.",
+     "2": "Melanina e pigmentul care dă culoare. Aici se cere apărarea de bacterii."
+    }
    },
    {
     "id": "oc-m7",
@@ -3991,7 +4739,11 @@ window.BANK = {
      "Virtuală, răsturnată, de aceeași mărime"
     ],
     "a": 1,
-    "e": "Mediile transparente refractă lumina și formează pe pata galbenă o imagine reală, răsturnată și mai mică."
+    "e": "Mediile transparente refractă lumina și formează pe pata galbenă o imagine reală, răsturnată și mai mică.",
+    "g": {
+     "0": "Imaginea e mult mai mică decât obiectul și nu e dreaptă. Creierul o îndreaptă.",
+     "2": "Virtuală e imaginea din oglindă. Cea de pe retină se formează chiar acolo, pe un „ecran”."
+    }
    },
    {
     "id": "oc-m8",
@@ -4005,7 +4757,11 @@ window.BANK = {
      "În aria vizuală din lobul occipital"
     ],
     "a": 2,
-    "e": "Retina face impulsul nervos, nervul optic îl conduce, iar senzația apare în aria vizuală din lobul occipital."
+    "e": "Retina face impulsul nervos, nervul optic îl conduce, iar senzația apare în aria vizuală din lobul occipital.",
+    "g": {
+     "0": "Retina transformă lumina în impuls nervos. Senzația apare la capătul drumului.",
+     "1": "Nervul optic doar conduce impulsul. Senzația apare în creier."
+    }
    },
    {
     "id": "oc-m9",
@@ -4014,7 +4770,8 @@ window.BANK = {
     "t": "tf",
     "q": "Când privești un obiect apropiat, cristalinul se bombează.",
     "a": true,
-    "e": "Pentru aproape cristalinul se bombează, pentru departe se aplatizează: asta e acomodarea."
+    "e": "Pentru aproape cristalinul se bombează, pentru departe se aplatizează: asta e acomodarea.",
+    "g": "Pentru aproape e nevoie de o lentilă mai puternică, deci mai groasă. Aplatizat e la distanță."
    },
    {
     "id": "oc-m10",
@@ -4046,7 +4803,11 @@ window.BANK = {
      "Alb"
     ],
     "a": 2,
-    "e": "Câmpul vizual e cel mai larg pentru alb, apoi se îngustează: albastru, roșu, verde."
+    "e": "Câmpul vizual e cel mai larg pentru alb, apoi se îngustează: albastru, roșu, verde.",
+    "g": {
+     "0": "Pentru verde câmpul e cel mai îngust.",
+     "1": "Pentru roșu câmpul e printre cele mai înguste."
+    }
    },
    {
     "id": "oc-m12",
@@ -4055,7 +4816,8 @@ window.BANK = {
     "t": "tf",
     "q": "Conjunctivita poate avea cauze infecțioase, alergice sau traumatice.",
     "a": true,
-    "e": "Conjunctivita e inflamarea conjunctivei și are mai multe cauze posibile."
+    "e": "Conjunctivita e inflamarea conjunctivei și are mai multe cauze posibile.",
+    "g": "Nu e mereu de la microbi: ochii se înroșesc și de la polen sau de la o lovitură."
    },
    {
     "id": "oc-1",
@@ -4096,7 +4858,12 @@ window.BANK = {
      "Umoarea apoasă"
     ],
     "a": 2,
-    "e": "Coroida e o tunică brună, cu vase de sânge. Mediile transparente: cornee, umoare apoasă, cristalin, umoare sticloasă."
+    "e": "Coroida e o tunică brună, cu vase de sânge. Mediile transparente: cornee, umoare apoasă, cristalin, umoare sticloasă.",
+    "g": {
+     "0": "Prin acesta trece lumina spre retină, deci e transparent. Se cere ce NU e transparent.",
+     "1": "Prin acesta trece lumina spre retină, deci e transparent. Se cere ce NU e transparent.",
+     "3": "Prin acesta trece lumina spre retină, deci e transparent. Se cere ce NU e transparent."
+    }
    },
    {
     "id": "oc-3",
@@ -4105,7 +4872,10 @@ window.BANK = {
     "t": "num",
     "q": "La câți metri de ochi se află punctul remotum, după manual?",
     "a": 6,
-    "e": "De la 6 m încolo ochiul vede clar fără efort de acomodare."
+    "e": "De la 6 m încolo ochiul vede clar fără efort de acomodare.",
+    "g": {
+     "25": "25 e în centimetri și ține de vederea de aproape. Punctul remotum e cel îndepărtat."
+    }
    },
    {
     "id": "oc-4",
@@ -4114,7 +4884,8 @@ window.BANK = {
     "t": "tf",
     "q": "Miopul vede bine la distanță, dar nu vede bine de aproape.",
     "a": false,
-    "e": "Invers: miopul nu vede bine la distanță (imaginea cade în fața retinei). Hipermetropul nu vede bine de aproape."
+    "e": "Invers: miopul nu vede bine la distanță (imaginea cade în fața retinei). Hipermetropul nu vede bine de aproape.",
+    "g": "Ai schimbat perechea: cel care nu vede bine de aproape e hipermetropul."
    },
    {
     "id": "oc-5",
@@ -4128,7 +4899,11 @@ window.BANK = {
      "Pe cornee"
     ],
     "a": 0,
-    "e": "Fovea centralis e adâncitura din centrul petei galbene, cu foarte multe conuri: aici vezi cel mai clar."
+    "e": "Fovea centralis e adâncitura din centrul petei galbene, cu foarte multe conuri: aici vezi cel mai clar.",
+    "g": {
+     "1": "Pata oarbă nu are fotoreceptori. Fovea are cei mai mulți.",
+     "2": "Corneea e în fața ochiului și e transparentă. Fovea e pe retină."
+    }
    },
    {
     "id": "oc-6",
@@ -4142,7 +4917,11 @@ window.BANK = {
      "Plânsul irită mucoasa nazală"
     ],
     "a": 0,
-    "e": "Lacrimile se adună în unghiul intern al ochiului și trec printr-un canal în fosele nazale."
+    "e": "Lacrimile se adună în unghiul intern al ochiului și trec printr-un canal în fosele nazale.",
+    "g": {
+     "1": "Glandele lacrimale sunt sus, lângă ochi. Lacrimile curg însă undeva mai departe.",
+     "2": "Nu nasul produce lichidul în plus. Pe unde se scurg lacrimile din ochi?"
+    }
    },
    {
     "id": "oc-7",
@@ -4156,7 +4935,11 @@ window.BANK = {
      "Pupila nu se mai poate micșora"
     ],
     "a": 1,
-    "e": "Cristalinul nu se mai poate bomba destul, așa că omul trebuie să țină obiectele mai departe ca să le vadă clar."
+    "e": "Cristalinul nu se mai poate bomba destul, așa că omul trebuie să țină obiectele mai departe ca să le vadă clar.",
+    "g": {
+     "0": "Retina primește imaginea, nu o focalizează. Cine se bombează pentru aproape?",
+     "2": "Pupila reglează cantitatea de lumină. Pentru aproape se bombează altă parte."
+    }
    },
    {
     "id": "oc-8",
@@ -4165,7 +4948,8 @@ window.BANK = {
     "t": "tf",
     "q": "Daltonismul apare când lipsesc unii pigmenți din celulele cu conuri.",
     "a": true,
-    "e": "Fără unii pigmenți, anumite culori nu se văd sau se confundă. Numele vine de la John Dalton, care avea un astfel de defect."
+    "e": "Fără unii pigmenți, anumite culori nu se văd sau se confundă. Numele vine de la John Dalton, care avea un astfel de defect.",
+    "g": "Culorile se văd cu conurile, iar ele au pigmenți. Ce se întâmplă dacă unul lipsește?"
    }
   ],
   "unit": "biologie-7-u3"
@@ -4182,7 +4966,10 @@ window.BANK = {
     "t": "num",
     "q": "Pancreasul are cam 98% secreție exocrină. Cam ce procent din el este endocrin?",
     "a": 2,
-    "e": "Restul de aproximativ 2% sunt grupurile de celule care fac insulină și glucagon."
+    "e": "Restul de aproximativ 2% sunt grupurile de celule care fac insulină și glucagon.",
+    "g": {
+     "98": "98% e partea exocrină, cu suc digestiv. Se cere restul."
+    }
    },
    {
     "id": "ge-m9",
@@ -4196,7 +4983,11 @@ window.BANK = {
      "Adrenalină"
     ],
     "a": 1,
-    "e": "După masă glicemia crește, iar insulina o scade la loc. Glucagonul face invers, când n-ai mâncat de mult."
+    "e": "După masă glicemia crește, iar insulina o scade la loc. Glucagonul face invers, când n-ai mâncat de mult.",
+    "g": {
+     "0": "Glucagonul crește glicemia, când n-ai mâncat de mult. După prăjitură glicemia e deja mare.",
+     "2": "Adrenalina vine din suprarenale, la frică sau emoție."
+    }
    },
    {
     "id": "pa-m1",
@@ -4205,7 +4996,8 @@ window.BANK = {
     "t": "tf",
     "q": "În diabetul zaharat, urina conține glucoză.",
     "a": true,
-    "e": "Glicemia e atât de mare încât rinichii lasă glucoza să treacă în urină; de aceea se pierde și multă apă."
+    "e": "Glicemia e atât de mare încât rinichii lasă glucoza să treacă în urină; de aceea se pierde și multă apă.",
+    "g": "În mod normal nu apare glucoză în urină. Aici însă glicemia e prea mare pentru rinichi."
    },
    {
     "id": "ge-8",
@@ -4220,7 +5012,12 @@ window.BANK = {
      "crește secreția de glucagon"
     ],
     "a": 0,
-    "e": "După manual, diabetul zaharat apare la scăderea secreției de insulină: glicemie mare, glucoză în urină, sete, oboseală."
+    "e": "După manual, diabetul zaharat apare la scăderea secreției de insulină: glicemie mare, glucoză în urină, sete, oboseală.",
+    "g": {
+     "1": "Prea multă insulină ar scădea glicemia. În diabetul zaharat glicemia e mare.",
+     "2": "Lipsa vasopresinei dă diabetul insipid. Numele seamănă, dar cauza e alta.",
+     "3": "Glucagonul crește și el glicemia, dar manualul leagă boala de celălalt hormon al pancreasului."
+    }
    },
    {
     "id": "pa-1",
@@ -4235,7 +5032,12 @@ window.BANK = {
      "creșterea cantității de glucoză din sânge"
     ],
     "a": 1,
-    "e": "Insulina scade glicemia: glucoza intră în celule sau e depozitată."
+    "e": "Insulina scade glicemia: glucoza intră în celule sau e depozitată.",
+    "g": {
+     "0": "Apa e reglată de vasopresină. Insulina ține de glucoză.",
+     "2": "Apa e reglată de vasopresină. Insulina ține de glucoză.",
+     "3": "Glucoza o crește glucagonul. Insulina face invers."
+    }
    },
    {
     "id": "pa-2",
@@ -4244,7 +5046,8 @@ window.BANK = {
     "t": "tf",
     "q": "Glucagonul este eliberat când glicemia scade prea mult și are rolul de a o crește.",
     "a": true,
-    "e": "Glucagonul face ficatul să scoată glucoză din rezervă; lucrează invers față de insulină."
+    "e": "Glucagonul face ficatul să scoată glucoză din rezervă; lucrează invers față de insulină.",
+    "g": "Poate l-ai confundat cu insulina, care scade glicemia. Ei lucrează în sensuri opuse."
    },
    {
     "id": "pa-3",
@@ -4259,7 +5062,12 @@ window.BANK = {
      "deasupra rinichilor"
     ],
     "a": 2,
-    "e": "Pancreasul e în cavitatea abdominală, în spatele stomacului, între duoden și splină."
+    "e": "Pancreasul e în cavitatea abdominală, în spatele stomacului, între duoden și splină.",
+    "g": {
+     "0": "În cutia craniană e hipofiza.",
+     "1": "În fața traheii e tiroida.",
+     "3": "Deasupra rinichilor sunt suprarenalele."
+    }
    },
    {
     "id": "pa-4",
@@ -4296,7 +5104,12 @@ window.BANK = {
      "acromegalie"
     ],
     "a": 1,
-    "e": "Prea multă insulină scade glicemia prea mult; creierul suferă primul."
+    "e": "Prea multă insulină scade glicemia prea mult; creierul suferă primul.",
+    "g": {
+     "0": "Setea și urina multă apar când insulina lipsește sau când lipsește vasopresina.",
+     "2": "Gușa ține de tiroidă.",
+     "3": "Acromegalia vine de la hormonul de creștere."
+    }
    },
    {
     "id": "pa-6",
@@ -4305,7 +5118,8 @@ window.BANK = {
     "t": "tf",
     "q": "Diabetul zaharat și diabetul insipid au aceeași cauză.",
     "a": false,
-    "e": "Diabetul zaharat vine din lipsa insulinei (pancreas), diabetul insipid din lipsa vasopresinei (hipotalamus–hipofiză)."
+    "e": "Diabetul zaharat vine din lipsa insulinei (pancreas), diabetul insipid din lipsa vasopresinei (hipotalamus–hipofiză).",
+    "g": "Au în comun setea și urina multă, de aici și numele. Uită-te ce hormon lipsește la fiecare."
    }
   ],
   "unit": "biologie-7-u4"
@@ -4327,7 +5141,11 @@ window.BANK = {
      "Hipoderma"
     ],
     "a": 0,
-    "e": "Epiderma e un țesut epitelial nevascularizat; vasele sunt în dermă și hipodermă."
+    "e": "Epiderma e un țesut epitelial nevascularizat; vasele sunt în dermă și hipodermă.",
+    "g": {
+     "1": "Derma e plină de vase: din ea curge sângele când te tai.",
+     "2": "Hipoderma are grăsime și vase de sânge. Caută stratul de la suprafață."
+    }
    },
    {
     "id": "pi-m2",
@@ -4358,7 +5176,8 @@ window.BANK = {
     "t": "tf",
     "q": "Amprentele sunt urma crestelor papilare de pe pulpa degetelor.",
     "a": true,
-    "e": "Papilele dermice înalte de pe degete formează crestele papilare; urma lor e amprenta."
+    "e": "Papilele dermice înalte de pe degete formează crestele papilare; urma lor e amprenta.",
+    "g": "Uită-te atent la vârful degetului: liniile acelea sunt crestele, iar ele lasă urma."
    },
    {
     "id": "pi-m4",
@@ -4372,7 +5191,11 @@ window.BANK = {
      "Receptorii de durere sunt doar în hipodermă"
     ],
     "a": 0,
-    "e": "Lama e nevie; doar rădăcina, ascunsă sub piele, e vie."
+    "e": "Lama e nevie; doar rădăcina, ascunsă sub piele, e vie.",
+    "g": {
+     "1": "Unghia are rădăcină, ascunsă sub piele. Tu tai însă altă parte.",
+     "2": "Receptorii de durere sunt și mai aproape de suprafață. Contează din ce e făcută lama unghiei."
+    }
    },
    {
     "id": "pi-m5",
@@ -4408,7 +5231,11 @@ window.BANK = {
      "Rămân la fel"
     ],
     "a": 1,
-    "e": "Vasoconstricția reduce pierderea de căldură. La cald, vasele se dilată și cedează căldură."
+    "e": "Vasoconstricția reduce pierderea de căldură. La cald, vasele se dilată și cedează căldură.",
+    "g": {
+     "0": "Vasele se dilată la cald: te înroșești și pierzi căldură. La frig corpul o păstrează.",
+     "2": "Uită-te la mâini iarna: devin palide. Ce s-a schimbat?"
+    }
    },
    {
     "id": "pi-m7",
@@ -4422,7 +5249,11 @@ window.BANK = {
      "Pe buza superioară"
     ],
     "a": 2,
-    "e": "Pe buza superioară pragul e de 1 mm; pe spate, 50–60 mm."
+    "e": "Pe buza superioară pragul e de 1 mm; pe spate, 50–60 mm.",
+    "g": {
+     "0": "Pe spate simți cel mai puțin precis: pragul e de 50–60 mm.",
+     "1": "Antebrațul e mai puțin sensibil decât fața. Caută zona cu pragul cel mai mic."
+    }
    },
    {
     "id": "pi-m8",
@@ -4458,7 +5289,11 @@ window.BANK = {
      "În receptorii din dermă"
     ],
     "a": 0,
-    "e": "Receptorii fac impulsul, măduva îl conduce, senzația apare în lobul parietal."
+    "e": "Receptorii fac impulsul, măduva îl conduce, senzația apare în lobul parietal.",
+    "g": {
+     "1": "Măduva doar conduce impulsul. Senzația apare în scoarța cerebrală.",
+     "2": "În receptori doar pornește impulsul. Senzația apare în scoarța cerebrală."
+    }
    },
    {
     "id": "pi-2",
@@ -4467,7 +5302,8 @@ window.BANK = {
     "t": "tf",
     "q": "Stratul superficial al epidermei are celule vii, care se divid intens.",
     "a": false,
-    "e": "Stratul superficial are celule moarte, cu cheratină. Celulele vii, care se divid, sunt în stratul profund."
+    "e": "Stratul superficial are celule moarte, cu cheratină. Celulele vii, care se divid, sunt în stratul profund.",
+    "g": "La suprafață pielea se cojește. Celulele care se divid sunt în stratul profund."
    },
    {
     "id": "pi-3",
@@ -4481,7 +5317,11 @@ window.BANK = {
      "Unge pielea și părul"
     ],
     "a": 1,
-    "e": "Impermeabilitatea vine de la cheratină, iar sebumul unge pielea."
+    "e": "Impermeabilitatea vine de la cheratină, iar sebumul unge pielea.",
+    "g": {
+     "0": "Impermeabilă o face cheratina.",
+     "2": "Pielea o unge sebumul. Melanina e un pigment."
+    }
    },
    {
     "id": "pi-4",
@@ -4516,7 +5356,8 @@ window.BANK = {
     "t": "tf",
     "q": "Rădăcina firului de păr este vie și are vase de sânge și fibre nervoase în bulb.",
     "a": true,
-    "e": "Rădăcina e vie (de aceea doare smulgerea); tulpina e nevie."
+    "e": "Rădăcina e vie (de aceea doare smulgerea); tulpina e nevie.",
+    "g": "Tunsul nu doare, dar smulgerea doare. Ce parte a firului e vie?"
    },
    {
     "id": "pi-6",
@@ -4525,7 +5366,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți milimetri este pragul de discriminare tactilă pe frunte, după manual?",
     "a": 4,
-    "e": "Fruntea și palma: 4 mm. Buza superioară: 1 mm. Spatele: 50–60 mm."
+    "e": "Fruntea și palma: 4 mm. Buza superioară: 1 mm. Spatele: 50–60 mm.",
+    "g": {
+     "1": "1 mm e pentru buza superioară. Fruntea e puțin mai puțin sensibilă.",
+     "50": "50–60 mm e pentru spate. Fruntea e mult mai sensibilă.",
+     "60": "50–60 mm e pentru spate. Fruntea e mult mai sensibilă."
+    }
    },
    {
     "id": "pi-7",
@@ -4539,7 +5385,11 @@ window.BANK = {
      "Pui unt sau ulei"
     ],
     "a": 1,
-    "e": "Apă rece (medicii recomandă 20 de minute), nu spargi veziculele, pansament curat. Fără unt sau ulei."
+    "e": "Apă rece (medicii recomandă 20 de minute), nu spargi veziculele, pansament curat. Fără unt sau ulei.",
+    "g": {
+     "0": "Bășica e un pansament natural. Dacă o spargi, pot intra microbi.",
+     "2": "Untul și uleiul țin căldura în piele și pot murdări rana. Arsura trebuie răcită."
+    }
    },
    {
     "id": "pi-8",
@@ -4553,7 +5403,11 @@ window.BANK = {
      "Rădăcina moare"
     ],
     "a": 1,
-    "e": "Fără pigmenți și cu aer în celule, firul de păr pare alb."
+    "e": "Fără pigmenți și cu aer în celule, firul de păr pare alb.",
+    "g": {
+     "0": "Sebumul unge părul, dar nu îi schimbă culoarea.",
+     "2": "Dacă rădăcina ar muri, firul ar cădea. Părul alb crește în continuare."
+    }
    }
   ],
   "unit": "biologie-7-u3"
@@ -4576,7 +5430,12 @@ window.BANK = {
      "gineceul"
     ],
     "a": 1,
-    "e": "Sepalele formează caliciul, petalele corola."
+    "e": "Sepalele formează caliciul, petalele corola.",
+    "g": {
+     "0": "Caliciul e format din sepale, cele verzi.",
+     "2": "Androceul e format din stamine.",
+     "3": "Gineceul e partea femeiască: ovar, stil, stigmat."
+    }
    },
    {
     "id": "pf-m2",
@@ -4585,7 +5444,8 @@ window.BANK = {
     "t": "tf",
     "q": "Porumbul are flori unisexuate monoice.",
     "a": true,
-    "e": "Flori bărbătești și femeiești pe aceeași plantă."
+    "e": "Flori bărbătești și femeiești pe aceeași plantă.",
+    "g": "„Monoice” înseamnă „într-o singură casă”. Florile din vârf și știuleții sunt pe aceeași plantă."
    },
    {
     "id": "pf-m3",
@@ -4600,7 +5460,11 @@ window.BANK = {
      "pe petale"
     ],
     "a": 1,
-    "e": "Directă = aceeași floare."
+    "e": "La cea încrucișată polenul ajunge la altă floare; la cea directă rămâne în aceeași floare.",
+    "g": {
+     "0": "Pe aceeași floare e polenizarea directă.",
+     "2": "Polenul ajunge întâi pe stigmat. La ovul ajunge gametul, mai târziu."
+    }
    },
    {
     "id": "pf-m4",
@@ -4609,7 +5473,8 @@ window.BANK = {
     "t": "tf",
     "q": "După fecundație, ovarul devine fruct.",
     "a": true,
-    "e": "Ovulele devin semințe."
+    "e": "Ovarul devine fruct, iar ovulele din el devin semințe.",
+    "g": "Poate te-ai gândit la sămânță: ea vine din ovul. Ovarul e ce o învelește."
    },
    {
     "id": "pf-m5",
@@ -4624,7 +5489,12 @@ window.BANK = {
      "fals"
     ],
     "a": 0,
-    "e": "Se deschide în două la maturitate."
+    "e": "Se deschide în două la maturitate.",
+    "g": {
+     "1": "Indehiscent înseamnă că nu se deschide. Păstaia coaptă ce face?",
+     "2": "Cărnoase sunt prunele și roșiile. Păstaia coaptă e uscată.",
+     "3": "False sunt măceșul și căpșunul. Păstaia se formează doar din ovar."
+    }
    },
    {
     "id": "pf-m6",
@@ -4639,7 +5509,11 @@ window.BANK = {
      "bienale"
     ],
     "a": 1,
-    "e": "Fasolea și cartoful sunt dicotiledonate."
+    "e": "Fasolea și cartoful sunt dicotiledonate.",
+    "g": {
+     "0": "Dicotiledonate sunt fasolea și cartoful. Câte cotiledoane are bobul de porumb?",
+     "2": "Gimnospermele, ca bradul, nu au flori și fructe adevărate. Porumbul are."
+    }
    },
    {
     "id": "pf-1",
@@ -4665,7 +5539,7 @@ window.BANK = {
       "conține ovulele"
      ]
     ],
-    "e": "Fiecare parte are rolul ei."
+    "e": "Sepalele apără bobocul, petalele colorate atrag insectele, staminele fac polenul, iar ovarul ține ovulele."
    },
    {
     "id": "pf-2",
@@ -4680,7 +5554,11 @@ window.BANK = {
      "altoire"
     ],
     "a": 1,
-    "e": "Rezultă zigotul."
+    "e": "Fecundația e unirea gameților; din ea rezultă zigotul.",
+    "g": {
+     "0": "Polenizarea e doar drumul polenului până la stigmat. Unirea gameților vine după.",
+     "2": "Germinația e încolțirea seminței, mult mai târziu."
+    }
    },
    {
     "id": "pf-3",
@@ -4689,7 +5567,8 @@ window.BANK = {
     "t": "tf",
     "q": "Măceșul și căpșunul sunt fructe false.",
     "a": true,
-    "e": "Se formează din ovar și alte elemente florale."
+    "e": "Se formează din ovar și alte elemente florale.",
+    "g": "Partea roșie a căpșunului nu vine doar din ovar. De aceea i se spune fals."
    },
    {
     "id": "pf-4",
@@ -4698,7 +5577,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sămânța se formează din ovul.",
     "a": true,
-    "e": "Iar fructul din ovar."
+    "e": "Ovulul devine sămânță, iar ovarul devine fruct.",
+    "g": "Poate ai schimbat perechea: ovarul devine fruct."
    },
    {
     "id": "pf-5",
@@ -4713,7 +5593,12 @@ window.BANK = {
      "embrionul viu"
     ],
     "a": 3,
-    "e": "Embrionul viu e o condiție internă."
+    "e": "Embrionul viu e o condiție internă.",
+    "g": {
+     "0": "Aceasta vine din mediu, deci e externă. Se cere ce NU e extern.",
+     "1": "Aceasta vine din mediu, deci e externă. Se cere ce NU e extern.",
+     "2": "Aceasta vine din mediu, deci e externă. Se cere ce NU e extern."
+    }
    },
    {
     "id": "pf-6",
@@ -4744,7 +5629,8 @@ window.BANK = {
     "t": "tf",
     "q": "Creșterea e un proces calitativ, iar dezvoltarea unul cantitativ.",
     "a": false,
-    "e": "Invers: creșterea e cantitativă (mai multe celule), dezvoltarea e calitativă (stadii)."
+    "e": "Invers: creșterea e cantitativă (mai multe celule), dezvoltarea e calitativă (stadii).",
+    "g": "Ai schimbat perechea: creșterea se măsoară, deci ține de cantitate."
    }
   ],
   "unit": "biologie-7-u6"
@@ -4767,7 +5653,12 @@ window.BANK = {
      "mamifere"
     ],
     "a": 0,
-    "e": "Și la unii amfibieni."
+    "e": "La pești, gameții se întâlnesc în apă. La fel e și la unii amfibieni.",
+    "g": {
+     "1": "La acestea fecundația e internă: gameții se întâlnesc în corpul femelei. Caută animalele care depun gameții în apă.",
+     "2": "La acestea fecundația e internă: gameții se întâlnesc în corpul femelei. Caută animalele care depun gameții în apă.",
+     "3": "La acestea fecundația e internă: gameții se întâlnesc în corpul femelei. Caută animalele care depun gameții în apă."
+    }
    },
    {
     "id": "rv-m2",
@@ -4776,7 +5667,8 @@ window.BANK = {
     "t": "tf",
     "q": "La pești, ouăle sunt, în general, îngrijite de părinți.",
     "a": false,
-    "e": "De regulă nu; de aceea puține ajung adulți."
+    "e": "De regulă nu; de aceea puține ajung adulți.",
+    "g": "Unele specii își păzesc ouăle, dar sunt excepții. De aceea peștii depun atât de multe."
    },
    {
     "id": "rv-m3",
@@ -4791,7 +5683,11 @@ window.BANK = {
      "icră"
     ],
     "a": 0,
-    "e": "Are branhii externe."
+    "e": "Mormolocul trăiește în apă și respiră prin branhii.",
+    "g": {
+     "2": "Embrionul e încă în ou. Larva a ieșit deja și înoată.",
+     "3": "Icrele sunt ouăle peștilor."
+    }
    },
    {
     "id": "rv-m4",
@@ -4800,7 +5696,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ultima modificare a metamorfozei este dispariția cozii.",
     "a": true,
-    "e": "Apar mai întâi membrele posterioare, apoi cele anterioare."
+    "e": "Apar mai întâi membrele posterioare, apoi cele anterioare.",
+    "g": "Broscuța tânără are deja picioare, dar încă un rest de coadă. Ce mai rămâne să dispară?"
    },
    {
     "id": "rv-m5",
@@ -4815,7 +5712,11 @@ window.BANK = {
      "cameră cu aer"
     ],
     "a": 0,
-    "e": "Albușul = rezervă de apă."
+    "e": "Gălbenușul hrănește embrionul, iar albușul e rezerva de apă.",
+    "g": {
+     "1": "Rezerva de apă e albușul.",
+     "3": "Camera cu aer e la capătul mai lat al oului."
+    }
    },
    {
     "id": "rv-m6",
@@ -4830,7 +5731,12 @@ window.BANK = {
      "câinele"
     ],
     "a": 1,
-    "e": "Ornitorincul."
+    "e": "Ornitorincul depune ouă, dar își hrănește puii cu lapte, ca orice mamifer.",
+    "g": {
+     "0": "Cangurul naște pui foarte mici, care cresc în marsupiu.",
+     "2": "Acesta naște pui vii. Se cere o excepție, din Australia.",
+     "3": "Acesta naște pui vii. Se cere o excepție, din Australia."
+    }
    },
    {
     "id": "rv-1",
@@ -4865,7 +5771,8 @@ window.BANK = {
     "t": "tf",
     "q": "Reptilele trec printr-un stadiu de larvă, ca amfibienii.",
     "a": false,
-    "e": "Au dezvoltare directă."
+    "e": "Reptilele au dezvoltare directă: din ou iese un pui asemănător cu adultul.",
+    "g": "Stadiu de larvă au amfibienii: mormolocul. Din oul de șopârlă iese o șopârlă mică."
    },
    {
     "id": "rv-3",
@@ -4880,7 +5787,12 @@ window.BANK = {
      "hrană"
     ],
     "a": 0,
-    "e": "Coaja îl protejează de uscăciune."
+    "e": "Coaja apără embrionul de uscăciune, așa că ouăle pot sta pe uscat.",
+    "g": {
+     "2": "Ouăle de reptile au nevoie de căldură, deci de temperatură depind.",
+     "3": "Hrana e în ou, dar toate ouăle au hrană. Compară cu amfibienii: unde depun ei ouăle?",
+     "1": "Embrionul respiră prin coajă, deci are nevoie de aer."
+    }
    },
    {
     "id": "rv-4",
@@ -4906,7 +5818,7 @@ window.BANK = {
       "protejează embrionul"
      ]
     ],
-    "e": "Alcătuirea oului."
+    "e": "Coaja apără de uscăciune, albușul are apă și proteine, gălbenușul e hrana, iar lichidul amniotic protejează embrionul."
    },
    {
     "id": "rv-5",
@@ -4915,7 +5827,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dansurile nupțiale și clocirea sunt comportamente ale păsărilor.",
     "a": true,
-    "e": "Instincte complexe."
+    "e": "Sunt instincte complexe: păsările le au din naștere, nu le învață.",
+    "g": "Gândește-te la o găină pe ouă sau la dansul păunului."
    },
    {
     "id": "rv-6",
@@ -4930,7 +5843,11 @@ window.BANK = {
      "cuib"
     ],
     "a": 0,
-    "e": "Părăsește marsupiul după circa nouă luni."
+    "e": "Părăsește marsupiul după circa nouă luni.",
+    "g": {
+     "1": "Din uter a ieșit deja, la naștere. Se cere locul de după.",
+     "3": "Cuib au păsările. Cangurul își poartă puiul cu el."
+    }
    },
    {
     "id": "rv-7",
@@ -4939,7 +5856,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mamiferele placentare nasc pui complet dezvoltați.",
     "a": true,
-    "e": "Include omul."
+    "e": "Placenta îl hrănește pe făt până la naștere. Și omul e mamifer placentar.",
+    "g": "Placenta hrănește fătul până e gata. Născuți foarte devreme sunt puii marsupialelor."
    }
   ],
   "unit": "biologie-7-u6"
@@ -4962,7 +5880,11 @@ window.BANK = {
      "plămânilor"
     ],
     "a": 0,
-    "e": "Hipotalamusul stimulează hipofiza."
+    "e": "Hipotalamusul stimulează hipofiza, iar ea pornește ovarele sau testiculele.",
+    "g": {
+     "1": "Ovarul primește comanda, dar nu el pornește totul. Semnalul vine de la creier.",
+     "2": "Uterul se schimbă la comanda hormonilor. Semnalul vine de la creier."
+    }
    },
    {
     "id": "rm-m2",
@@ -4971,7 +5893,8 @@ window.BANK = {
     "t": "tf",
     "q": "Maturizarea psihică se încheie, de obicei, în jur de 18–20 de ani.",
     "a": true,
-    "e": "Spre deosebire de maturitatea fizică."
+    "e": "Maturitatea psihică vine, de obicei, mai târziu decât cea fizică.",
+    "g": "Corpul se maturizează mai repede. Gândirea și stăpânirea de sine mai au nevoie de timp."
    },
    {
     "id": "rm-m3",
@@ -4986,7 +5909,12 @@ window.BANK = {
      "travaliu"
     ],
     "a": 1,
-    "e": "Nidația."
+    "e": "Nidația vine de la „nid”, cuib: embrionul se fixează în mucoasa uterină.",
+    "g": {
+     "0": "Ovulația e eliberarea ovulului din ovar.",
+     "2": "Fecundația e unirea ovulului cu spermatozoidul. Implantarea vine după.",
+     "3": "Travaliul e la naștere."
+    }
    },
    {
     "id": "rm-m4",
@@ -4995,7 +5923,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cordonul ombilical are în componență două artere și o venă.",
     "a": true,
-    "e": "Vena aduce oxigen și nutrimente."
+    "e": "Vena aduce oxigen și nutrimente.",
+    "g": "Poate te-a încurcat numărul: arterele duc de la făt, iar una singură, vena, aduce."
    },
    {
     "id": "rm-m5",
@@ -5010,7 +5939,12 @@ window.BANK = {
      "diafragma"
     ],
     "a": 2,
-    "e": "Prezervativul (și abstinența)."
+    "e": "Dintre metodele din listă, doar prezervativul protejează și de infecții.",
+    "g": {
+     "0": "Pilulele împiedică ovulația, dar nu opresc microbii.",
+     "1": "Steriletul e în uter. Nu împiedică trecerea microbilor.",
+     "3": "Diafragma oprește spermatozoizii, dar nu protejează de infecții."
+    }
    },
    {
     "id": "rm-m6",
@@ -5025,7 +5959,10 @@ window.BANK = {
      "plămânilor"
     ],
     "a": 0,
-    "e": "Poate duce la sterilitate."
+    "e": "Bacteriile inflamează trompele uterine. Netratată, anexita poate duce la sterilitate.",
+    "g": {
+     "1": "Prostata e un organ masculin. Anexita apare la femei."
+    }
    },
    {
     "id": "rm-1",
@@ -5034,7 +5971,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pubertatea apare la fete și la băieți exact la aceeași vârstă.",
     "a": false,
-    "e": "La fete 9–14 ani, la băieți 11–16 ani."
+    "e": "La fete 9–14 ani, la băieți 11–16 ani.",
+    "g": "Gândește-te la colegi: fetele încep, de obicei, mai devreme."
    },
    {
     "id": "rm-2",
@@ -5060,7 +5998,7 @@ window.BANK = {
       "protejează de șocuri"
      ]
     ],
-    "e": "Etapele sarcinii."
+    "e": "Zigotul e prima celulă, nidația îl fixează pe embrion în uter, placenta face schimburile cu mama, iar lichidul amniotic amortizează șocurile."
    },
    {
     "id": "rm-3",
@@ -5069,7 +6007,8 @@ window.BANK = {
     "t": "tf",
     "q": "Oxigenul și nutrimentele ajung la făt prin arterele ombilicale.",
     "a": false,
-    "e": "Prin vena ombilicală; arterele duc CO₂ și reziduuri."
+    "e": "Prin vena ombilicală; arterele duc CO₂ și reziduuri.",
+    "g": "Numele te poate păcăli: aici vena aduce oxigenul, iar arterele duc reziduurile."
    },
    {
     "id": "rm-4",
@@ -5084,7 +6023,11 @@ window.BANK = {
      "mușchi"
     ],
     "a": 0,
-    "e": "Secretă hormoni sexuali feminini."
+    "e": "Placenta secretă hormoni sexuali feminini și există doar în timpul sarcinii.",
+    "g": {
+     "1": "Placenta se formează în uter, nu în trompă.",
+     "3": "Mușchiul e în peretele uterului. Placenta face schimburi și secretă hormoni."
+    }
    },
    {
     "id": "rm-5",
@@ -5093,7 +6036,8 @@ window.BANK = {
     "t": "tf",
     "q": "Avortul este o metodă contraceptivă.",
     "a": false,
-    "e": "Nu e; e o intervenție invazivă, cu riscuri."
+    "e": "Nu e; e o intervenție invazivă, cu riscuri.",
+    "g": "Contracepția previne sarcina. Avortul intervine după ce ea a început."
    },
    {
     "id": "rm-6",
@@ -5108,7 +6052,12 @@ window.BANK = {
      "nidație"
     ],
     "a": 0,
-    "e": "Asertivitatea se câștigă prin exersare."
+    "e": "Asertivitatea se câștigă prin exersare.",
+    "g": {
+     "1": "Acesta e un proces din corp. Se cere numele unei atitudini.",
+     "3": "Acesta e un proces din corp. Se cere numele unei atitudini.",
+     "2": "Incubația e timpul până la primele semne ale unei infecții."
+    }
    },
    {
     "id": "rm-7",
@@ -5134,7 +6083,7 @@ window.BANK = {
       "virusul HIV"
      ]
     ],
-    "e": "Agenți din tabelul lecției."
+    "e": "Gonoreea și sifilisul sunt date de bacterii, candidoza de o ciupercă, iar SIDA de un virus."
    },
    {
     "id": "rm-8",
@@ -5143,7 +6092,8 @@ window.BANK = {
     "t": "tf",
     "q": "Persoana infectată poate transmite o I.T.S. și în perioada de incubație.",
     "a": true,
-    "e": "De aceea se spune „infecție”."
+    "e": "În perioada de incubație nu sunt semne, dar agentul e deja în corp.",
+    "g": "Fără semne nu înseamnă fără microbi. În incubație, agentul e deja în corp."
    }
   ],
   "unit": "biologie-7-u6"
@@ -5166,7 +6116,11 @@ window.BANK = {
      "polenul"
     ],
     "a": 0,
-    "e": "Ovarul devine fruct."
+    "e": "Ovulul devine sămânță, iar ovarul devine fruct.",
+    "g": {
+     "1": "Fructul se formează din ovar. Ovulul e în interiorul lui.",
+     "3": "Polenul se formează în stamine, înainte de fecundație."
+    }
    },
    {
     "id": "rr-m2",
@@ -5175,7 +6129,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lumina e necesară pentru încolțirea semințelor.",
     "a": false,
-    "e": "Încolțirea cere apă, aer și căldură."
+    "e": "Încolțirea cere apă, aer și căldură.",
+    "g": "Semințele încolțesc în pământ, pe întuneric. Lumina devine necesară după ce apar frunzele."
    },
    {
     "id": "rr-m3",
@@ -5190,7 +6145,12 @@ window.BANK = {
      "vagin"
     ],
     "a": 0,
-    "e": "Embrionul se fixează în mucoasa îngroșată."
+    "e": "Embrionul se fixează în mucoasa îngroșată.",
+    "g": {
+     "1": "În trompă are loc fecundația. Nidația vine la câteva zile după.",
+     "2": "Din ovar pleacă ovulul. Embrionul se fixează în altă parte.",
+     "3": "Vaginul e ultima parte a căilor genitale. Embrionul se fixează mai sus."
+    }
    },
    {
     "id": "rr-m4",
@@ -5199,7 +6159,8 @@ window.BANK = {
     "t": "tf",
     "q": "Albușul oului de pasăre e rezerva de hrană.",
     "a": false,
-    "e": "Rezerva de hrană e gălbenușul; albușul e rezerva de apă."
+    "e": "Rezerva de hrană e gălbenușul; albușul e rezerva de apă.",
+    "g": "Ai schimbat perechea: hrana e în partea galbenă."
    },
    {
     "id": "rr-m5",
@@ -5214,7 +6175,12 @@ window.BANK = {
      "diafragma"
     ],
     "a": 0,
-    "e": "Și abstinența."
+    "e": "Dintre metodele din listă, doar prezervativul protejează și de infecții.",
+    "g": {
+     "1": "Aceasta previne sarcina, dar nu oprește microbii.",
+     "2": "Aceasta previne sarcina, dar nu oprește microbii.",
+     "3": "Aceasta previne sarcina, dar nu oprește microbii."
+    }
    },
    {
     "id": "rr-1",
@@ -5240,7 +6206,7 @@ window.BANK = {
       "sepale"
      ]
     ],
-    "e": "Părțile florii."
+    "e": "Androceul e partea bărbătească, gineceul e cea femeiască, petalele formează corola, iar sepalele formează caliciul."
    },
    {
     "id": "rr-2",
@@ -5255,14 +6221,19 @@ window.BANK = {
      "reptile"
     ],
     "a": 0,
-    "e": "Și la unii amfibieni."
+    "e": "La pești, gameții se întâlnesc în apă. La fel e și la unii amfibieni.",
+    "g": {
+     "1": "La acestea fecundația e internă. Caută animalele care depun gameții în apă.",
+     "2": "La acestea fecundația e internă. Caută animalele care depun gameții în apă.",
+     "3": "La acestea fecundația e internă. Caută animalele care depun gameții în apă."
+    }
    },
    {
     "id": "rr-3",
     "at": "final",
     "sec": "joc",
     "t": "mcq",
-    "q": "Ordinea corectă: zigot, fecundație, nidație, embrion?",
+    "q": "Care este ordinea corectă a etapelor?",
     "o": [
      "fecundație, zigot, embrion, nidație",
      "zigot, embrion, fecundație, nidație",
@@ -5270,7 +6241,12 @@ window.BANK = {
      "nidație, zigot, fecundație, embrion"
     ],
     "a": 0,
-    "e": "Fecundația dă zigotul, el se divide în embrion, apoi are loc nidația."
+    "e": "Fecundația dă zigotul, el se divide în embrion, apoi are loc nidația.",
+    "g": {
+     "1": "Zigotul nu poate fi primul: el rezultă din fecundație.",
+     "2": "Embrionul se formează din zigot, deci vine după el.",
+     "3": "Nidația e ultima: se fixează un embrion deja format."
+    }
    },
    {
     "id": "rr-4",
@@ -5279,7 +6255,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cordonul ombilical are două artere și o venă.",
     "a": true,
-    "e": "Vena aduce oxigen și nutrimente."
+    "e": "Vena aduce oxigen și nutrimente.",
+    "g": "Poate te-a încurcat numărul: arterele duc de la făt, iar o singură venă aduce."
    },
    {
     "id": "rr-5",
@@ -5288,7 +6265,8 @@ window.BANK = {
     "t": "tf",
     "q": "Avortul este o metodă contraceptivă.",
     "a": false,
-    "e": "Nu e; e invaziv și cu riscuri."
+    "e": "Avortul nu previne sarcina, ci o întrerupe. E o metodă invazivă, cu riscuri.",
+    "g": "Contracepția previne sarcina. Avortul intervine după ce ea a început."
    },
    {
     "id": "rr-6",
@@ -5303,7 +6281,12 @@ window.BANK = {
      "peștilor"
     ],
     "a": 0,
-    "e": "Cu branhii externe."
+    "e": "Mormolocul e larva amfibienilor: trăiește în apă și are branhii externe.",
+    "g": {
+     "1": "Aceștia nu au stadiu de larvă: din ou iese un pui.",
+     "2": "Aceștia nu au stadiu de larvă: din ou iese un pui.",
+     "3": "Și peștii au ouă în apă, dar mormolocul devine broască."
+    }
    },
    {
     "id": "rr-7",
@@ -5318,7 +6301,12 @@ window.BANK = {
      "spori"
     ],
     "a": 0,
-    "e": "Celula face un mugur."
+    "e": "Celula de drojdie face un mugur, care devine o celulă nouă.",
+    "g": {
+     "1": "Aceasta e o metodă pentru plante cu tulpină. Drojdia are o singură celulă.",
+     "2": "Aceasta e o metodă pentru plante cu tulpină. Drojdia are o singură celulă.",
+     "3": "Prin spori se înmulțesc ciupercile cu pălărie. Lecția dă altă metodă pentru drojdie."
+    }
    }
   ],
   "unit": "biologie-7-u6"
@@ -5361,7 +6349,8 @@ window.BANK = {
     "t": "tf",
     "q": "Axonul duce semnalul dinspre corpul celular.",
     "a": true,
-    "e": "Dendritele îl duc spre corp, axonul dinspre corp."
+    "e": "Dendritele îl duc spre corp, axonul dinspre corp.",
+    "g": "Dendritele aduc semnalul, axonul îl duce mai departe."
    },
    {
     "id": "sn-m3",
@@ -5376,7 +6365,12 @@ window.BANK = {
      "un reflex"
     ],
     "a": 0,
-    "e": "Nervul cranian care ajunge până în abdomen."
+    "e": "Nervul cranian care ajunge până în abdomen.",
+    "g": {
+     "1": "Nervii spinali pornesc din măduvă. Vagul are numărul X printre cei 12 care pornesc din encefal.",
+     "2": "Vagul e un nerv, deci e în afara măduvei. Uită-te la numărul X.",
+     "3": "Reflexul e o reacție. Vagul e un nerv, cu numărul X."
+    }
    },
    {
     "id": "sn-m4",
@@ -5385,7 +6379,8 @@ window.BANK = {
     "t": "tf",
     "q": "Componenta simpatică a sistemului autonom crește ritmul cardiac.",
     "a": true,
-    "e": "Ca „accelerația” unei mașini."
+    "e": "Simpaticul e ca accelerația unei mașini; parasimpaticul e frâna.",
+    "g": "Simpaticul nu te liniștește, chiar dacă numele pare blând. El pregătește corpul de acțiune."
    },
    {
     "id": "sn-m5",
@@ -5400,7 +6395,12 @@ window.BANK = {
      "nu se schimbă niciodată"
     ],
     "a": 0,
-    "e": "Cele folosite se consolidează; cele nefolosite slăbesc și dispar."
+    "e": "Cele folosite se consolidează; cele nefolosite slăbesc și dispar.",
+    "g": {
+     "1": "Dispar cele nefolosite.",
+     "3": "Creierul se schimbă mereu: așa înveți. Ce se întâmplă cu un drum folosit des?",
+     "2": "Sinapsa e legătura dintre neuroni, nu o celulă."
+    }
    },
    {
     "id": "sn-1",
@@ -5415,7 +6415,12 @@ window.BANK = {
      "neuroni și glie"
     ],
     "a": 1,
-    "e": "Central = encefal + măduvă; periferic = ganglioni + nervi."
+    "e": "Central = encefal + măduvă; periferic = ganglioni + nervi.",
+    "g": {
+     "0": "Acestea formează sistemul nervos central. Periferic e ce e în afara lor.",
+     "2": "Mai sunt și nervii spinali, și ganglionii.",
+     "3": "Din aceste celule e făcut tot sistemul nervos."
+    }
    },
    {
     "id": "sn-2",
@@ -5424,7 +6429,8 @@ window.BANK = {
     "t": "tf",
     "q": "Corpii neuronilor formează substanța cenușie în S.N.C.",
     "a": true,
-    "e": "Prelungirile formează substanța albă."
+    "e": "Prelungirile formează substanța albă.",
+    "g": "Ai schimbat perechea: albe sunt prelungirile, din cauza mielinei."
    },
    {
     "id": "sn-3",
@@ -5439,7 +6445,12 @@ window.BANK = {
      "condiționat"
     ],
     "a": 0,
-    "e": "Doi neuroni, o singură sinapsă."
+    "e": "Are doi neuroni și o singură sinapsă între ei: monosinaptic.",
+    "g": {
+     "1": "Polisinaptic e reflexul de retragere. La cel rotulian neuronul senzitiv se leagă direct de cel motor.",
+     "2": "Vegetative sunt reflexele organelor interne. Aici se mișcă gamba.",
+     "3": "Condiționate sunt reflexele învățate. Cu acesta te naști."
+    }
    },
    {
     "id": "sn-4",
@@ -5448,7 +6459,8 @@ window.BANK = {
     "t": "tf",
     "q": "Reflexele condiționate sunt înnăscute.",
     "a": false,
-    "e": "Sunt dobândite prin învățare."
+    "e": "Reflexele condiționate se dobândesc prin învățare; înnăscute sunt cele necondiționate.",
+    "g": "Ai schimbat perechea: înnăscute sunt cele necondiționate."
    },
    {
     "id": "sn-5",
@@ -5466,7 +6478,7 @@ window.BANK = {
       "scade ritmul cardiac"
      ]
     ],
-    "e": "Accelerație și frână."
+    "e": "Simpaticul e accelerația, parasimpaticul e frâna."
    },
    {
     "id": "sn-6",
@@ -5481,7 +6493,12 @@ window.BANK = {
      "niciodată"
     ],
     "a": 0,
-    "e": "E una dintre regiunile care se maturizează cel mai târziu."
+    "e": "E una dintre regiunile care se maturizează cel mai târziu.",
+    "g": {
+     "1": "La această vârstă creierul are încă mult de crescut. Gândește-te la impulsurile adolescenților.",
+     "2": "La această vârstă creierul are încă mult de crescut. Gândește-te la impulsurile adolescenților.",
+     "3": "Se maturizează, doar că târziu."
+    }
    },
    {
     "id": "sn-7",
@@ -5490,7 +6507,8 @@ window.BANK = {
     "t": "tf",
     "q": "Nervii sunt formați din axoni acoperiți de țesut conjunctiv.",
     "a": true,
-    "e": "Ca niște cabluri electrice: mii de axoni într-o teacă protectoare."
+    "e": "Ca niște cabluri electrice: mii de axoni într-o teacă protectoare.",
+    "g": "Un nerv nu e o singură celulă: e un mănunchi de prelungiri, într-o teacă."
    }
   ],
   "unit": "biologie-7-u2"
@@ -5513,7 +6531,12 @@ window.BANK = {
      "uterul"
     ],
     "a": 0,
-    "e": "Prostata."
+    "e": "Prostata e o glandă anexă; secreția ei intră în compoziția spermei.",
+    "g": {
+     "1": "Scrotul e un pliu al pielii care acoperă testiculele.",
+     "2": "Testiculul e în scrot, în afara abdomenului. Se cere o glandă anexă.",
+     "3": "Uterul e un organ feminin."
+    }
    },
    {
     "id": "sr-m2",
@@ -5522,7 +6545,8 @@ window.BANK = {
     "t": "tf",
     "q": "Uretra masculină elimină atât urina, cât și sperma.",
     "a": true,
-    "e": "E un segment comun."
+    "e": "Uretra masculină e un segment comun sistemului excretor și celui reproducător.",
+    "g": "La femeie căile sunt separate. La bărbat, ultima parte e comună."
    },
    {
     "id": "sr-m3",
@@ -5537,7 +6561,12 @@ window.BANK = {
      "tiroxina"
     ],
     "a": 1,
-    "e": "Progesteronul continuă îngroșarea mucoasei uterine."
+    "e": "Progesteronul continuă îngroșarea mucoasei uterine.",
+    "g": {
+     "0": "Testosteronul e hormonul masculin.",
+     "2": "Insulina reglează glicemia.",
+     "3": "Tiroxina vine din tiroidă și grăbește arderile."
+    }
    },
    {
     "id": "sr-m4",
@@ -5546,7 +6575,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ovulația are loc, în medie, în ziua a 14-a a ciclului de 28 de zile.",
     "a": true,
-    "e": "Așa spune manualul."
+    "e": "Ziua a 14-a e media dată de manual, pentru un ciclu de 28 de zile.",
+    "g": "Împarte ciclul în două: ovulația e, în medie, la mijloc."
    },
    {
     "id": "sr-m5",
@@ -5561,7 +6591,12 @@ window.BANK = {
      "scrot"
     ],
     "a": 1,
-    "e": "Aici se întâlnește ovulul cu spermatozoidul."
+    "e": "Aici se întâlnește ovulul cu spermatozoidul.",
+    "g": {
+     "0": "Prin vagin spermatozoizii doar trec. Ovulul nu ajunge acolo ca să-i întâlnească.",
+     "2": "Din ovar ovulul pleacă. Întâlnirea are loc pe drumul spre uter.",
+     "3": "Scrotul e la bărbat."
+    }
    },
    {
     "id": "sr-m6",
@@ -5576,7 +6611,11 @@ window.BANK = {
      "vulvă"
     ],
     "a": 0,
-    "e": "În mucoasa uterină."
+    "e": "Placenta se formează acolo unde se fixează embrionul: în mucoasa uterină.",
+    "g": {
+     "1": "În trompă are loc fecundația. Placenta apare unde se fixează embrionul.",
+     "2": "Din ovar pleacă ovulul. Placenta apare unde se fixează embrionul."
+    }
    },
    {
     "id": "sr-1",
@@ -5602,7 +6641,7 @@ window.BANK = {
       "lichidul spermatic hrănește spermatozoizii"
      ]
     ],
-    "e": "Aplicația din manual."
+    "e": "Testiculele produc, scrotul acoperă, uretra elimină, iar glandele anexe hrănesc spermatozoizii."
    },
    {
     "id": "sr-2",
@@ -5611,7 +6650,8 @@ window.BANK = {
     "t": "tf",
     "q": "Testosteronul determină apariția bărbii și îngroșarea vocii.",
     "a": true,
-    "e": "Caractere sexuale secundare masculine."
+    "e": "Barba și vocea groasă sunt caractere sexuale secundare masculine.",
+    "g": "Barba și vocea groasă apar la pubertate, la băieți. Ce hormon produc testiculele?"
    },
    {
     "id": "sr-3",
@@ -5620,7 +6660,10 @@ window.BANK = {
     "t": "num",
     "q": "Un spermatozoid parcurge 3 mm/min. Câți mm parcurge în 10 minute?",
     "a": 30,
-    "e": "3 × 10 = 30."
+    "e": "3 mm/min × 10 min = 30 mm, adică 3 cm.",
+    "g": {
+     "13": "Ai adunat. La fiecare minut mai parcurge 3 mm, deci înmulțești."
+    }
    },
    {
     "id": "sr-4",
@@ -5635,7 +6678,12 @@ window.BANK = {
      "se produce în testicul"
     ],
     "a": 1,
-    "e": "Ovulul e imobil și are circa 120 µm."
+    "e": "Ovulul e imobil și are circa 120 µm.",
+    "g": {
+     "0": "Flagel are spermatozoidul: cu el înoată.",
+     "2": "Ovulul e una dintre cele mai mari celule ale corpului, cu mult peste 5 µm.",
+     "3": "În testicul se produc spermatozoizii."
+    }
    },
    {
     "id": "sr-5",
@@ -5644,7 +6692,8 @@ window.BANK = {
     "t": "tf",
     "q": "Producerea ovulelor e funcția endocrină a ovarului.",
     "a": false,
-    "e": "E funcția exocrină; funcția endocrină e secreția hormonilor."
+    "e": "E funcția exocrină; funcția endocrină e secreția hormonilor.",
+    "g": "Endocrin înseamnă hormoni, vărsați în sânge. Ovulul nu e un hormon."
    },
    {
     "id": "sr-6",
@@ -5670,7 +6719,7 @@ window.BANK = {
       "secretă lapte"
      ]
     ],
-    "e": "Descrieri din lecție."
+    "e": "Ovulul trece din ovar în trompă, sarcina se dezvoltă în uter, vaginul e ultima parte a căilor genitale, iar laptele vine din glandele mamare."
    },
    {
     "id": "sr-7",
@@ -5679,7 +6728,8 @@ window.BANK = {
     "t": "tf",
     "q": "Laptele matern poate fi, până la circa 6 luni, unica hrană și sursă de imunitate a copilului.",
     "a": true,
-    "e": "Apoi se introduc treptat alte alimente."
+    "e": "Apoi se introduc treptat alte alimente.",
+    "g": "Laptele matern are și apă, și hrană, și anticorpi, deci la început ajunge singur."
    }
   ],
   "unit": "biologie-7-u6"
@@ -5701,7 +6751,11 @@ window.BANK = {
      "la baza encefalului"
     ],
     "a": 0,
-    "e": "„Supra” = deasupra, „ren” = rinichi."
+    "e": "„Supra” = deasupra, „ren” = rinichi.",
+    "g": {
+     "1": "În fața traheii e tiroida.",
+     "2": "La baza encefalului e hipofiza."
+    }
    },
    {
     "id": "ge-m7",
@@ -5715,7 +6769,11 @@ window.BANK = {
      "Încetinește respirația"
     ],
     "a": 2,
-    "e": "Adrenalina pregătește corpul de „luptă sau fugi”: inimă și respirație mai rapide, pupile dilatate, mai multă glucoză și oxigen în sânge."
+    "e": "Adrenalina pregătește corpul de „luptă sau fugi”: inimă și respirație mai rapide, pupile dilatate, mai multă glucoză și oxigen în sânge.",
+    "g": {
+     "0": "Adrenalina face chiar asta. Se cere efectul pe care NU îl are.",
+     "1": "Adrenalina face chiar asta. Se cere efectul pe care NU îl are."
+    }
    },
    {
     "id": "ge-m8",
@@ -5742,7 +6800,8 @@ window.BANK = {
     "t": "tf",
     "q": "Glandele suprarenale secretă hormoni cu rol în adaptarea organismului la stres.",
     "a": true,
-    "e": "Cortizolul (stresul zilnic) și adrenalina (urgențe, „luptă sau fugi”) vin din suprarenale."
+    "e": "Cortizolul (stresul zilnic) și adrenalina (urgențe, „luptă sau fugi”) vin din suprarenale.",
+    "g": "Gândește-te la cortizol și la adrenalină: de unde vin și când cresc?"
    },
    {
     "id": "su-1",
@@ -5757,7 +6816,12 @@ window.BANK = {
      "când bem multă apă"
     ],
     "a": 1,
-    "e": "Adrenalina e hormonul urgențelor: frică, emoție, frig."
+    "e": "Adrenalina e hormonul urgențelor: frică, emoție, frig.",
+    "g": {
+     "0": "După masă se eliberează insulină.",
+     "2": "În somnul adânc corpul se odihnește. Adrenalina e pentru urgențe.",
+     "3": "Apa e reglată de vasopresină. Adrenalina e pentru urgențe."
+    }
    },
    {
     "id": "su-2",
@@ -5766,7 +6830,8 @@ window.BANK = {
     "t": "tf",
     "q": "Nivelul de cortizol este, în mod normal, mai mare dimineața și mai mic noaptea.",
     "a": true,
-    "e": "Cortizolul urmează un ritm zilnic: crește dimineața, scade noaptea."
+    "e": "Cortizolul urmează un ritm zilnic: crește dimineața, scade noaptea.",
+    "g": "Cortizolul te ajută să te trezești. Când e nevoie de el cel mai mult?"
    },
    {
     "id": "su-3",
@@ -5781,7 +6846,12 @@ window.BANK = {
      "diabetului insipid"
     ],
     "a": 1,
-    "e": "Boala Cushing vine din prea mult cortizol."
+    "e": "Boala Cushing vine din prea mult cortizol.",
+    "g": {
+     "0": "În boala Addison hormonii sunt prea puțini, iar tensiunea e scăzută.",
+     "2": "Mixedemul vine de la tiroidă și încetinește metabolismul.",
+     "3": "În diabetul insipid se pierde multă apă prin urină, iar glicemia nu crește."
+    }
    },
    {
     "id": "su-4",
@@ -5790,7 +6860,8 @@ window.BANK = {
     "t": "tf",
     "q": "Boala Addison se manifestă prin deshidratare, tensiune arterială scăzută și ten închis la culoare.",
     "a": true,
-    "e": "Addison = prea puțini hormoni ai părții externe a suprarenalelor."
+    "e": "Addison = prea puțini hormoni ai părții externe a suprarenalelor.",
+    "g": "Tensiunea mare și obezitatea sunt la boala Cushing. La Addison, hormonii lipsesc."
    },
    {
     "id": "su-5",
@@ -5823,7 +6894,12 @@ window.BANK = {
      "ca să se depoziteze grăsime"
     ],
     "a": 1,
-    "e": "Mușchii au nevoie de glucoză și oxigen ca să producă rapid energie."
+    "e": "Mușchii au nevoie de glucoză și oxigen ca să producă rapid energie.",
+    "g": {
+     "0": "Adrenalina te ține treaz și alert.",
+     "2": "Adrenalina crește tensiunea. Gândește-te ce ard mușchii când fugi.",
+     "3": "În pericol corpul consumă energie, nu o depozitează."
+    }
    }
   ],
   "unit": "biologie-7-u4"
@@ -5845,7 +6921,11 @@ window.BANK = {
      "fier"
     ],
     "a": 1,
-    "e": "Hormonii tiroidieni conțin iod; de aceea sarea se iodează."
+    "e": "Hormonii tiroidieni conțin iod; de aceea sarea se iodează.",
+    "g": {
+     "0": "Calciul e pentru oase și e reglat de paratiroide.",
+     "2": "Fierul e pentru sânge. Gândește-te ce se adaugă în sarea de bucătărie."
+    }
    },
    {
     "id": "ge-m5",
@@ -5859,7 +6939,11 @@ window.BANK = {
      "Intoleranță la căldură și transpirație"
     ],
     "a": 0,
-    "e": "Prea puțin hormon tiroidian încetinește metabolismul: frig, îngrășare, puls mic, căderea părului. Celelalte sunt semne ale bolii Basedow–Graves."
+    "e": "Prea puțin hormon tiroidian încetinește metabolismul: frig, îngrășare, puls mic, căderea părului. Celelalte sunt semne ale bolii Basedow–Graves.",
+    "g": {
+     "1": "Acestea apar la prea mulți hormoni, când metabolismul merge prea repede. Aici sunt prea puțini.",
+     "2": "Acestea apar la prea mulți hormoni, când metabolismul merge prea repede. Aici sunt prea puțini."
+    }
    },
    {
     "id": "ge-m6",
@@ -5868,7 +6952,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gușa apare doar când tiroida produce prea mult hormon.",
     "a": false,
-    "e": "Gușa (tiroida mărită) poate apărea și la hiposecreție (glanda crește ca să compenseze), și la hipersecreție."
+    "e": "Gușa (tiroida mărită) poate apărea și la hiposecreție (glanda crește ca să compenseze), și la hipersecreție.",
+    "g": "„Gușă” înseamnă doar că tiroida e mărită. Fără iod, ea crește și când produce puțin."
    },
    {
     "id": "ti-m2",
@@ -5877,7 +6962,8 @@ window.BANK = {
     "t": "tf",
     "q": "Paratiroidele eliberează din oase calciul necesar contracției musculare și impulsului nervos.",
     "a": true,
-    "e": "Cele patru paratiroide, de pe spatele tiroidei, reglează calciul."
+    "e": "Cele patru paratiroide, de pe spatele tiroidei, reglează calciul.",
+    "g": "Paratiroidele sunt mici și stau pe tiroidă, dar au alt rol: calciul."
    },
    {
     "id": "ge-1",
@@ -5892,7 +6978,12 @@ window.BANK = {
      "reducerea metabolismului"
     ],
     "a": 1,
-    "e": "Prea mult hormon tiroidian grăbește metabolismul: slăbire, inimă rapidă, căldură, nervozitate (boala Basedow–Graves)."
+    "e": "Prea mult hormon tiroidian grăbește metabolismul: slăbire, inimă rapidă, căldură, nervozitate (boala Basedow–Graves).",
+    "g": {
+     "0": "Metabolismul încetinește și omul se îngrașă la hiposecreție. „Hiper-” înseamnă prea mult.",
+     "3": "Metabolismul încetinește și omul se îngrașă la hiposecreție. „Hiper-” înseamnă prea mult.",
+     "2": "Mixedemul apare la hiposecreție. „Hiper-” înseamnă prea mult."
+    }
    },
    {
     "id": "ge-5",
@@ -5901,7 +6992,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tiroida se află în spatele traheii.",
     "a": false,
-    "e": "Tiroida e în fața traheii, la baza laringelui, sub cartilajul tiroid."
+    "e": "Tiroida e în fața traheii, la baza laringelui, sub cartilajul tiroid.",
+    "g": "Pune mâna pe gât: tiroida se simte în față."
    },
    {
     "id": "ge-9",
@@ -5910,7 +7002,11 @@ window.BANK = {
     "t": "num",
     "q": "Câte glande paratiroide se află pe spatele tiroidei?",
     "a": 4,
-    "e": "Patru paratiroide (două perechi); hormonul lor eliberează calciu din oase."
+    "e": "Patru paratiroide (două perechi); hormonul lor eliberează calciu din oase.",
+    "g": {
+     "2": "2 sunt perechile. Se cere numărul glandelor.",
+     "8": "Ai dublat o dată în plus: sunt două perechi, nu patru."
+    }
    },
    {
     "id": "ti-1",
@@ -5919,7 +7015,8 @@ window.BANK = {
     "t": "tf",
     "q": "Hormonii secretați de tiroidă au efect de reducere a metabolismului.",
     "a": false,
-    "e": "Hormonii tiroidieni stimulează metabolismul (arderile din celule); de aceea excesul lor slăbește, iar lipsa îngrașă."
+    "e": "Hormonii tiroidieni stimulează metabolismul (arderile din celule); de aceea excesul lor slăbește, iar lipsa îngrașă.",
+    "g": "Gândește-te la cine are prea mulți: slăbește și îi e cald. Arderile merg mai repede."
    },
    {
     "id": "ti-2",
@@ -5956,7 +7053,12 @@ window.BANK = {
      "umflarea țesuturilor"
     ],
     "a": 1,
-    "e": "Exoftalmia (ochi „ieșiți”) e un semn al bolii Basedow–Graves, numită și gușă exoftalmică."
+    "e": "Exoftalmia (ochi „ieșiți”) e un semn al bolii Basedow–Graves, numită și gușă exoftalmică.",
+    "g": {
+     "0": "Mărirea tiroidei se numește gușă. În „exoftalmie”, „oftalm-” înseamnă ochi.",
+     "2": "Acesta e un semn al mixedemului. În „exoftalmie”, „oftalm-” înseamnă ochi.",
+     "3": "Acesta e un semn al mixedemului. În „exoftalmie”, „oftalm-” înseamnă ochi."
+    }
    },
    {
     "id": "ti-4",
@@ -5971,7 +7073,12 @@ window.BANK = {
      "vitamina C"
     ],
     "a": 1,
-    "e": "Gușa endemică vine din lipsa iodului din apă și sol; sarea iodată aduce iodul necesar."
+    "e": "Gușa endemică vine din lipsa iodului din apă și sol; sarea iodată aduce iodul necesar.",
+    "g": {
+     "0": "În apa și solul din unele zone lipsește o substanță. Pe aceea trebuie s-o adaugi.",
+     "2": "În apa și solul din unele zone lipsește o substanță. Pe aceea trebuie s-o adaugi.",
+     "3": "Vitamina C previne scorbutul. Tiroida are nevoie de altă substanță."
+    }
    }
   ],
   "unit": "biologie-7-u4"
@@ -5993,7 +7100,11 @@ window.BANK = {
      "Conține receptorii auditivi"
     ],
     "a": 1,
-    "e": "Trompa leagă urechea medie de faringe și egalează presiunea aerului de o parte și de alta a timpanului."
+    "e": "Trompa leagă urechea medie de faringe și egalează presiunea aerului de o parte și de alta a timpanului.",
+    "g": {
+     "0": "Undele sonore vin prin conductul auditiv extern. Trompa leagă urechea medie de faringe.",
+     "2": "Receptorii auditivi sunt în melc. Gândește-te ce simți în avion și cum trece când înghiți."
+    }
    },
    {
     "id": "ur-m2",
@@ -6024,7 +7135,8 @@ window.BANK = {
     "t": "tf",
     "q": "Între labirintul osos și cel membranos se află endolimfa.",
     "a": false,
-    "e": "Între ele e perilimfa; endolimfa se află în interiorul labirintului membranos."
+    "e": "Între ele e perilimfa; endolimfa se află în interiorul labirintului membranos.",
+    "g": "Ai schimbat lichidele: „endo-” înseamnă înăuntru, „peri-” înseamnă în jur."
    },
    {
     "id": "ur-m4",
@@ -6038,7 +7150,11 @@ window.BANK = {
      "În timpan"
     ],
     "a": 1,
-    "e": "Organul Corti, din canalul cohlear, are celulele receptoare ciliate ale auzului."
+    "e": "Organul Corti, din canalul cohlear, are celulele receptoare ciliate ale auzului.",
+    "g": {
+     "0": "În canalele semicirculare sunt receptorii pentru rotația capului.",
+     "2": "Timpanul doar vibrează. Receptorul e în urechea internă."
+    }
    },
    {
     "id": "ur-m5",
@@ -6047,7 +7163,13 @@ window.BANK = {
     "t": "num",
     "q": "Care este frecvența maximă (în Hz) pe care o aude urechea omului, după manual?",
     "a": 20000,
-    "e": "Omul aude între 16 și 20.000 Hz. Peste 20.000 Hz sunt ultrasunetele."
+    "e": "Omul aude între 16 și 20.000 Hz. Peste 20.000 Hz sunt ultrasunetele.",
+    "g": {
+     "16": "16 Hz e frecvența minimă. Se cere maxima.",
+     "2000": "Ai pus alt număr de zerouri. Verifică valoarea din lecție.",
+     "200000": "Ai pus alt număr de zerouri. Verifică valoarea din lecție.",
+     "20": "20 ar fi în kHz. Întrebarea cere rezultatul în Hz."
+    }
    },
    {
     "id": "ur-m6",
@@ -6056,7 +7178,8 @@ window.BANK = {
     "t": "tf",
     "q": "Intensitatea unui sunet depinde de amplitudinea undei.",
     "a": true,
-    "e": "Intensitatea depinde de amplitudine, înălțimea de frecvență, timbrul de armonice."
+    "e": "Intensitatea depinde de amplitudine, înălțimea de frecvență, timbrul de armonice.",
+    "g": "Poate te-ai gândit la frecvență: ea dă înălțimea sunetului. Tare sau încet ține de amplitudine."
    },
    {
     "id": "ur-m7",
@@ -6070,7 +7193,11 @@ window.BANK = {
      "În organul Corti"
     ],
     "a": 1,
-    "e": "În dilatările de la baza canalelor semicirculare. Utricula și sacula simt echilibrul static și mișcarea rectilinie."
+    "e": "În dilatările de la baza canalelor semicirculare. Utricula și sacula simt echilibrul static și mișcarea rectilinie.",
+    "g": {
+     "0": "Utricula și sacula simt poziția capului și mișcarea în linie dreaptă.",
+     "2": "Organul Corti e pentru auz."
+    }
    },
    {
     "id": "ur-m8",
@@ -6079,7 +7206,8 @@ window.BANK = {
     "t": "tf",
     "q": "Otolitele sunt cristale de carbonat de calciu aflate în utriculă și saculă.",
     "a": true,
-    "e": "Ele îndoaie cilii receptorilor când capul se înclină."
+    "e": "Ele îndoaie cilii receptorilor când capul se înclină.",
+    "g": "„Oto-” înseamnă ureche, „-lit” înseamnă piatră: sunt niște pietricele fine."
    },
    {
     "id": "ur-m9",
@@ -6093,7 +7221,11 @@ window.BANK = {
      "Nu au cerumen"
     ],
     "a": 1,
-    "e": "Infecția din faringe urcă ușor pe trompa scurtă și orizontală în urechea medie."
+    "e": "Infecția din faringe urcă ușor pe trompa scurtă și orizontală în urechea medie.",
+    "g": {
+     "0": "Infecția nu vine prin timpan, ci din faringe. Pe unde urcă?",
+     "2": "Și copiii au cerumen. Infecția vine din faringe: pe unde urcă?"
+    }
    },
    {
     "id": "ur-1",
@@ -6133,7 +7265,11 @@ window.BANK = {
      "Scărița"
     ],
     "a": 2,
-    "e": "Ciocanul e prins de timpan, nicovala e la mijloc, scărița se sprijină pe fereastra ovală."
+    "e": "Ciocanul e prins de timpan, nicovala e la mijloc, scărița se sprijină pe fereastra ovală.",
+    "g": {
+     "0": "Ciocanul e prins de timpan, la celălalt capăt.",
+     "1": "Nicovala e la mijloc, între celelalte două."
+    }
    },
    {
     "id": "ur-3",
@@ -6147,7 +7283,11 @@ window.BANK = {
      "În lobul occipital"
     ],
     "a": 1,
-    "e": "Organul Corti produce impulsul; senzația apare în aria auditivă din lobul temporal. Lobul occipital e pentru văz."
+    "e": "Organul Corti produce impulsul; senzația apare în aria auditivă din lobul temporal. Lobul occipital e pentru văz.",
+    "g": {
+     "0": "Organul Corti produce impulsul nervos. Senzația apare în creier.",
+     "2": "Lobul occipital e pentru văz."
+    }
    },
    {
     "id": "ur-4",
@@ -6156,7 +7296,8 @@ window.BANK = {
     "t": "tf",
     "q": "Perforarea timpanului duce întotdeauna la surditate.",
     "a": false,
-    "e": "Duce doar la scăderea acuității auditive la urechea respectivă."
+    "e": "Duce doar la scăderea acuității auditive la urechea respectivă.",
+    "g": "Timpanul se poate vindeca, iar sunetul ajunge parțial la urechea internă și fără el."
    },
    {
     "id": "ur-5",
@@ -6165,7 +7306,11 @@ window.BANK = {
     "t": "num",
     "q": "Câte canale semicirculare are o ureche internă?",
     "a": 3,
-    "e": "Trei, perpendiculare între ele, câte unul pentru fiecare direcție a spațiului."
+    "e": "Trei, perpendiculare între ele, câte unul pentru fiecare direcție a spațiului.",
+    "g": {
+     "6": "6 sunt în ambele urechi. Se cere pentru una singură.",
+     "2": "Gândește-te la direcțiile spațiului: sus-jos, stânga-dreapta și încă una."
+    }
    },
    {
     "id": "ur-6",
@@ -6179,7 +7324,11 @@ window.BANK = {
      "Este normal"
     ],
     "a": 0,
-    "e": "La o deficiență vestibulară corpul se înclină spre partea urechii afectate."
+    "e": "La o deficiență vestibulară corpul se înclină spre partea urechii afectate.",
+    "g": {
+     "1": "Proba Romberg verifică echilibrul, iar el ține de urechea internă.",
+     "2": "În mod normal stai drept. Înclinarea mereu în aceeași parte e un semn."
+    }
    },
    {
     "id": "ur-7",
@@ -6188,7 +7337,8 @@ window.BANK = {
     "t": "tf",
     "q": "Nervul acustico-vestibular este perechea a VIII-a de nervi cranieni.",
     "a": true,
-    "e": "El duce impulsurile de la receptorii auditivi și vestibulari spre creier."
+    "e": "El duce impulsurile de la receptorii auditivi și vestibulari spre creier.",
+    "g": "Amintește-ți perechile senzoriale: I miros, II văz. Auzul are și el un număr."
    },
    {
     "id": "ur-8",
@@ -6202,7 +7352,11 @@ window.BANK = {
      "Motorul cu reacție"
     ],
     "a": 2,
-    "e": "Artificiile, motorul cu reacție și focul de armă depășesc 120 dB și pot produce efecte permanente."
+    "e": "Artificiile, motorul cu reacție și focul de armă depășesc 120 dB și pot produce efecte permanente.",
+    "g": {
+     "0": "Acest zgomot e moderat și nu doare. Caută ceva ce nu poți asculta de aproape fără protecție.",
+     "1": "Acest zgomot e moderat și nu doare. Caută ceva ce nu poți asculta de aproape fără protecție."
+    }
    }
   ],
   "unit": "biologie-7-u3"
@@ -6224,7 +7378,11 @@ window.BANK = {
      "Gustul hranei"
     ],
     "a": 1,
-    "e": "Linia laterală, din pielea de pe laturile corpului, simte curenții de apă."
+    "e": "Linia laterală, din pielea de pe laturile corpului, simte curenții de apă.",
+    "g": {
+     "0": "Lumina o simt ochii. Linia laterală e pe corp, în piele.",
+     "2": "Gustul îl simt mugurii gustativi. Linia laterală simte ceva din apa din jur."
+    }
    },
    {
     "id": "ve-m2",
@@ -6233,7 +7391,8 @@ window.BANK = {
     "t": "tf",
     "q": "Peștii osoși au pleoape mobile.",
     "a": false,
-    "e": "Peștii osoși n-au pleoape; ochii lor stau mereu deschiși."
+    "e": "Peștii osoși n-au pleoape; ochii lor stau mereu deschiși.",
+    "g": "Ai văzut vreodată un pește clipind?"
    },
    {
     "id": "ve-m3",
@@ -6247,7 +7406,11 @@ window.BANK = {
      "Păsări"
     ],
     "a": 1,
-    "e": "Peștii au doar ureche internă; urechea medie apare la amfibieni."
+    "e": "Peștii au doar ureche internă; urechea medie apare la amfibieni.",
+    "g": {
+     "0": "Peștii au doar ureche internă.",
+     "2": "Păsările au ureche medie, dar ea apăruse deja la o grupă mai veche."
+    }
    },
    {
     "id": "ve-m4",
@@ -6256,7 +7419,8 @@ window.BANK = {
     "t": "tf",
     "q": "La șerpi, pleoapele sunt sudate și transparente.",
     "a": true,
-    "e": "De aceea ochii lor par de sticlă, cu privire fixă."
+    "e": "De aceea ochii lor par de sticlă, cu privire fixă.",
+    "g": "Șerpii nu clipesc, dar ochii lor sunt acoperiți. Gândește-te la o lentilă fixă."
    },
    {
     "id": "ve-m5",
@@ -6270,7 +7434,11 @@ window.BANK = {
      "Celulele de susținere"
     ],
     "a": 1,
-    "e": "Bastonașele sunt pentru vederea nocturnă; la păsările de zi predomină conurile."
+    "e": "Bastonașele sunt pentru vederea nocturnă; la păsările de zi predomină conurile.",
+    "g": {
+     "0": "Conurile văd culorile, la lumină. Noaptea e nevoie de celulele sensibile la lumină slabă.",
+     "2": "Celulele de susținere nu văd. Noaptea contează fotoreceptorii pentru lumină slabă."
+    }
    },
    {
     "id": "ve-m6",
@@ -6301,7 +7469,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ecolocația se bazează pe ecoul sunetelor de frecvență înaltă.",
     "a": true,
-    "e": "Animalul emite ultrasunete și ascultă ecoul întors de obiecte."
+    "e": "Animalul emite ultrasunete și ascultă ecoul întors de obiecte.",
+    "g": "Desparte cuvântul: „eco-” vine aici de la ecou."
    },
    {
     "id": "ve-1",
@@ -6341,7 +7510,11 @@ window.BANK = {
      "Pielea care acoperă ochii cârtiței"
     ],
     "a": 0,
-    "e": "Există la amfibieni, reptile, păsări și unele mamifere, dar nu la om."
+    "e": "Există la amfibieni, reptile, păsări și unele mamifere, dar nu la om.",
+    "g": {
+     "1": "Timpanul ține de auz. Membrana nictitantă ține de ochi.",
+     "2": "Pielea de pe ochii cârtiței nu e transparentă. Aceasta e o pleoapă."
+    }
    },
    {
     "id": "ve-3",
@@ -6355,7 +7528,11 @@ window.BANK = {
      "Pentru că balena trăiește în peșteri"
     ],
     "a": 1,
-    "e": "Mediul acvatic: lipsesc glandele lacrimale, cristalinul e rotund, corneea e turtită."
+    "e": "Mediul acvatic: lipsesc glandele lacrimale, cristalinul e rotund, corneea e turtită.",
+    "g": {
+     "0": "Balena e mamifer: respiră aer și își alăptează puii. Ce au în comun cele două?",
+     "2": "Balena trăiește în mări și oceane. Ce are în comun cu peștii?"
+    }
    },
    {
     "id": "ve-4",
@@ -6369,7 +7546,11 @@ window.BANK = {
      "Trăiesc în apă"
     ],
     "a": 0,
-    "e": "Hrana nu stă în gură ca să fie gustată."
+    "e": "Hrana nu stă în gură ca să fie gustată.",
+    "g": {
+     "1": "Reptilele au limbă, șerpii chiar o scot des. Gândește-te cum mănâncă un șarpe.",
+     "2": "Multe reptile trăiesc pe uscat. Gândește-te cum mănâncă un șarpe."
+    }
    },
    {
     "id": "ve-5",
@@ -6378,7 +7559,8 @@ window.BANK = {
     "t": "tf",
     "q": "Peștii care trăiesc în peșteri pot avea ochi fără cristalin și chiar fără nerv optic.",
     "a": true,
-    "e": "În întuneric total, ochii nu folosesc și devin rudimentari."
+    "e": "În întuneric total, ochii nu folosesc și devin rudimentari.",
+    "g": "Pare ciudat, dar în întuneric total ochii nu ajută, iar cu timpul s-au redus."
    },
    {
     "id": "ve-6",
@@ -6387,7 +7569,8 @@ window.BANK = {
     "t": "tf",
     "q": "La păsări, pielea de la cioc are rol tactil.",
     "a": true,
-    "e": "Ciocul simte atingerea, iar echilibrul și auzul sunt foarte perfecționate."
+    "e": "Ciocul simte atingerea, iar echilibrul și auzul sunt foarte perfecționate.",
+    "g": "Ciocul pare doar un corn tare, dar pielea de la baza lui simte atingerea."
    },
    {
     "id": "ve-7",
@@ -6401,7 +7584,11 @@ window.BANK = {
      "Broasca"
     ],
     "a": 2,
-    "e": "Liliecii și delfinii folosesc ecolocația; broasca nu."
+    "e": "Liliecii și delfinii folosesc ecolocația; broasca nu.",
+    "g": {
+     "0": "Acesta se orientează după ecou. Se cere animalul care NU face asta.",
+     "1": "Acesta se orientează după ecou. Se cere animalul care NU face asta."
+    }
    },
    {
     "id": "ve-8",
@@ -6415,7 +7602,11 @@ window.BANK = {
      "Au trei pleoape"
     ],
     "a": 1,
-    "e": "Exemplu: cârtița. În subteran, văzul contează puțin."
+    "e": "Exemplu: cârtița. În subteran, văzul contează puțin.",
+    "g": {
+     "0": "Telescopici sunt ochii peștilor din adâncuri. Sub pământ e întuneric.",
+     "2": "Mai multe pleoape nu ajută sub pământ. Cât de folositor e văzul acolo?"
+    }
    }
   ],
   "unit": "biologie-7-u3"
