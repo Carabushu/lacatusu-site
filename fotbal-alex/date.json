@@ -1,7 +1,7 @@
 {
  "proba": false,
- "actualizat": "2026-12-23T18:30+02:00",
- "ziua": "2026-12-22",
+ "actualizat": "2026-12-24T13:38+02:00",
+ "ziua": "2026-12-23",
  "meciuri": [],
  "clasamente": {
   "PD": [
@@ -2748,10 +2748,10 @@
   {
    "liga": "SA",
    "data": "2027-01-23T16:00+02:00",
-   "gazde": "Genoa",
-   "oaspeti": "Parma",
-   "gazde_full": "Genoa CFC",
-   "oaspeti_full": "Parma Calcio 1913",
+   "gazde": "Fiorentina",
+   "oaspeti": "Sassuolo",
+   "gazde_full": "ACF Fiorentina",
+   "oaspeti_full": "US Sassuolo Calcio",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -3045,10 +3045,10 @@
   {
    "liga": "SA",
    "data": "2027-01-24T13:30+02:00",
-   "gazde": "Fiorentina",
-   "oaspeti": "Sassuolo",
-   "gazde_full": "ACF Fiorentina",
-   "oaspeti_full": "US Sassuolo Calcio",
+   "gazde": "Genoa",
+   "oaspeti": "Parma",
+   "gazde_full": "Genoa CFC",
+   "oaspeti_full": "Parma Calcio 1913",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -4394,6 +4394,72 @@
    "sg": null,
    "so": null,
    "stare": "SCHEDULED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-07T16:00+02:00",
+   "gazde": "Everton",
+   "oaspeti": "Newcastle",
+   "gazde_full": "Everton FC",
+   "oaspeti_full": "Newcastle United FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-07T16:00+02:00",
+   "gazde": "Fulham",
+   "oaspeti": "Man City",
+   "gazde_full": "Fulham FC",
+   "oaspeti_full": "Manchester City FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "BL1",
+   "data": "2027-02-07T16:30+02:00",
+   "gazde": "Bayern",
+   "oaspeti": "Elversberg",
+   "gazde_full": "FC Bayern München",
+   "oaspeti_full": "SV 07 Elversberg",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "BL1",
+   "data": "2027-02-07T18:30+02:00",
+   "gazde": "SC Paderborn",
+   "oaspeti": "Dortmund",
+   "gazde_full": "SC Paderborn 07",
+   "oaspeti_full": "Borussia Dortmund",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-07T18:30+02:00",
+   "gazde": "Arsenal",
+   "oaspeti": "Liverpool",
+   "gazde_full": "Arsenal FC",
+   "oaspeti_full": "Liverpool FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2027-02-07T21:45+02:00",
+   "gazde": "PSG",
+   "oaspeti": "Marseille",
+   "gazde_full": "Paris Saint-Germain FC",
+   "oaspeti_full": "Olympique de Marseille",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
   }
  ]
 }
