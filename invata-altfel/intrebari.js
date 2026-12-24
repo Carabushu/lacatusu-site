@@ -86877,7 +86877,11 @@ window.BANK = {
      "Congo"
     ],
     "a": 2,
-    "e": "Congo; Nilul e cel mai lung."
+    "e": "Congo are cel mai întins bazin, iar Nilul e cel mai lung.",
+    "g": {
+     "0": "Nilul e cel mai lung fluviu. Bazinul înseamnă suprafața de pe care se adună apa.",
+     "1": "Nigerul are un bazin mare, dar nu cel mai mare. Gândește-te unde plouă tot anul."
+    }
    },
    {
     "id": "af3-m3",
@@ -86886,7 +86890,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cele mai multe lacuri naturale ale Africii sunt de origine tectonică.",
     "a": true,
-    "e": "Sunt în șanțul Marelui Rift: Tanganyika, Malawi, Albert, Kivu."
+    "e": "Sunt în șanțul Marelui Rift: Tanganyika, Malawi, Albert, Kivu.",
+    "g": "Gândește-te la Marele Rift: când scoarța se rupe și se lasă, ce umple șanțul?"
    },
    {
     "id": "af3-m4",
@@ -86900,7 +86905,11 @@ window.BANK = {
      "sărat (șot)"
     ],
     "a": 1,
-    "e": "E construit de om pe Nil, în spatele barajului de la Assuan."
+    "e": "E construit de om pe Nil, în spatele barajului de la Assuan.",
+    "g": {
+     "0": "Tectonice sunt lacurile din Marele Rift. Nasser a apărut odată cu un baraj.",
+     "2": "Șoturile sunt lacuri sărate din Sahara. Nasser are apa Nilului."
+    }
    },
    {
     "id": "af3-m5",
@@ -86914,7 +86923,11 @@ window.BANK = {
      "mediteraneană"
     ],
     "a": 0,
-    "e": "La Ecuator e calm ecuatorial."
+    "e": "La Ecuator e cald și ploios tot anul, iar vânturile lipsesc: e zona de calm ecuatorial.",
+    "g": {
+     "1": "În clima subecuatorială e și un anotimp secetos.",
+     "2": "În clima mediteraneană verile sunt uscate, iar iernile ploioase."
+    }
    },
    {
     "id": "af3-m6",
@@ -86923,7 +86936,8 @@ window.BANK = {
     "t": "tf",
     "q": "Baobabul este un arbore specific savanei.",
     "a": true,
-    "e": "Savana are ierburi înalte, cu acacii și baobabi."
+    "e": "Savana are ierburi înalte, cu acacii și baobabi.",
+    "g": "Poate te-ai gândit la pădurea ecuatorială. Baobabul își face rezerve de apă pentru anotimpul secetos."
    },
    {
     "id": "af3-1",
@@ -86938,7 +86952,12 @@ window.BANK = {
      "Limpopo"
     ],
     "a": 2,
-    "e": "Cascada Victoria e pe Zambezi."
+    "e": "Cascada Victoria e pe fluviul Zambezi, în sudul Africii.",
+    "g": {
+     "0": "Congo are și el cascade, dar Victoria e mai la sud.",
+     "1": "Te-a încurcat numele: Lacul Victoria ține de Nil, cascada nu.",
+     "3": "Limpopo e și mai la sud. Cascada e pe fluviul vecin, dintre Zambia și Zimbabwe."
+    }
    },
    {
     "id": "af3-2",
@@ -86953,7 +86972,12 @@ window.BANK = {
      "Albert"
     ],
     "a": 1,
-    "e": "Lacul Ciad: evaporare, mai puțină apă din râuri, irigații."
+    "e": "Lacul Ciad: evaporare, mai puțină apă din râuri, irigații.",
+    "g": {
+     "0": "Victoria e cel mai întins lac al Africii. Caută unul de la marginea Saharei.",
+     "2": "Acest lac tectonic e adânc, deci pierde greu apa. Caută unul puțin adânc, de la marginea Saharei.",
+     "3": "Acest lac tectonic e adânc, deci pierde greu apa. Caută unul puțin adânc, de la marginea Saharei."
+    }
    },
    {
     "id": "af3-3",
@@ -86968,7 +86992,12 @@ window.BANK = {
      "tropicală aridă"
     ],
     "a": 2,
-    "e": "Vara e anotimpul ploios, iarna cel secetos, când bat alizeele."
+    "e": "Vara e anotimpul ploios, iarna cel secetos, când bat alizeele.",
+    "g": {
+     "0": "La Ecuator calmul rămâne tot anul, deci nu apar două anotimpuri.",
+     "1": "Clima mediteraneană e la marginile de nord și de sud ale Africii, departe de calmul ecuatorial.",
+     "3": "În clima tropicală aridă e uscat tot anul."
+    }
    },
    {
     "id": "af3-4",
@@ -86983,7 +87012,12 @@ window.BANK = {
      "mahonul"
     ],
     "a": 1,
-    "e": "Baobabul și acacia sunt arborii savanei; stejarul de plută e mediteranean."
+    "e": "Baobabul și acacia sunt arborii savanei; stejarul de plută e mediteranean.",
+    "g": {
+     "0": "Stejarul de plută crește în zona mediteraneană, în nord.",
+     "2": "Bradul e un arbore de climă rece.",
+     "3": "Mahonul crește în pădurea ecuatorială, unde plouă tot anul."
+    }
    },
    {
     "id": "af3-5",
@@ -87010,7 +87044,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pădurea ecuatorială este veșnic verde pentru că acolo e cald și plouă tot anul.",
     "a": true,
-    "e": "Plantele cresc fără pauză, fără anotimp rece sau secetos."
+    "e": "Plantele cresc fără pauză, fără anotimp rece sau secetos.",
+    "g": "Copacii își pierd frunzele când e frig sau secetă. Se întâmplă asta la Ecuator?"
    },
    {
     "id": "af3-7",
@@ -87045,7 +87080,8 @@ window.BANK = {
     "t": "tf",
     "q": "Toate fluviile Africii sunt navigabile pe tot cursul lor.",
     "a": false,
-    "e": "Fals: cele mai multe au praguri și cascade, deci sunt navigabile doar pe porțiuni."
+    "e": "Fals: cele mai multe au praguri și cascade, deci sunt navigabile doar pe porțiuni.",
+    "g": "Gândește-te la cascade și praguri: poate trece un vapor peste ele?"
    }
   ],
   "unit": "geografie-7-u2"
@@ -87067,7 +87103,11 @@ window.BANK = {
      "în Depresiunea Congo"
     ],
     "a": 1,
-    "e": "Kilimanjaro, Kenya, Nyiragongo sunt în zona riftului."
+    "e": "Kilimanjaro, Kenya, Nyiragongo sunt în zona riftului.",
+    "g": {
+     "0": "Atlas sunt munți de încrețire. Vulcanii apar unde scoarța se rupe.",
+     "2": "Depresiunea Congo e o zonă joasă și liniștită. Vulcanii apar unde scoarța se rupe."
+    }
    },
    {
     "id": "af4-m2",
@@ -87076,7 +87116,8 @@ window.BANK = {
     "t": "tf",
     "q": "Madagascar este cea mai întinsă insulă a Africii.",
     "a": true,
-    "e": "Și a patra insulă a lumii."
+    "e": "Madagascar e cea mai întinsă insulă a Africii și a patra din lume.",
+    "g": "Celelalte insule africane sunt mici. Madagascar e cam cât Franța."
    },
    {
     "id": "af4-m3",
@@ -87090,7 +87131,11 @@ window.BANK = {
      "Tanganyika"
     ],
     "a": 2,
-    "e": "Tanganyika are 1 470 m adâncime."
+    "e": "Tanganyika, din șanțul Marelui Rift, are 1 470 m adâncime.",
+    "g": {
+     "0": "Victoria e cel mai întins, dar e puțin adânc.",
+     "1": "Ciad e foarte puțin adânc și se micșorează."
+    }
    },
    {
     "id": "af4-m4",
@@ -87104,7 +87149,11 @@ window.BANK = {
      "Niger"
     ],
     "a": 0,
-    "e": "Nilul."
+    "e": "Nilul curge spre nord și se varsă în Marea Mediterană printr-o deltă.",
+    "g": {
+     "1": "Congo face un arc și se varsă în Oceanul Atlantic.",
+     "2": "Nigerul se varsă în Golful Guineei."
+    }
    },
    {
     "id": "af4-1",
@@ -87119,7 +87168,12 @@ window.BANK = {
      "Oceanul Indian"
     ],
     "a": 3,
-    "e": "Peninsula Somalia e la Oceanul Indian."
+    "e": "Peninsula Somalia e la Oceanul Indian.",
+    "g": {
+     "0": "La Marea Mediterană e nordul Africii. Somalia e în est.",
+     "1": "Marea Roșie e puțin mai la nord, între Africa și Peninsula Arabia.",
+     "2": "Atlanticul e în partea opusă, la vest."
+    }
    },
    {
     "id": "af4-2",
@@ -87152,7 +87206,12 @@ window.BANK = {
      "Nil"
     ],
     "a": 1,
-    "e": "Nigerul face delta interioară în marginea Saharei."
+    "e": "Nigerul face delta interioară în marginea Saharei.",
+    "g": {
+     "0": "Zambezi se varsă în Oceanul Indian.",
+     "2": "Orange e în sud și se varsă direct în Atlantic.",
+     "3": "Nilul are delta chiar la vărsare, în Marea Mediterană."
+    }
    },
    {
     "id": "af4-4",
@@ -87161,7 +87220,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Africa s-au format prin vulcanism Munții Capului.",
     "a": false,
-    "e": "Fals: Munții Capului sunt de încrețire; vulcanici sunt Kilimanjaro, Kenya, Camerun."
+    "e": "Fals: Munții Capului sunt de încrețire; vulcanici sunt Kilimanjaro, Kenya, Camerun.",
+    "g": "Munții Capului s-au format ca Atlas. Vulcanii sunt mai ales lângă Marele Rift."
    },
    {
     "id": "af4-5",
@@ -87202,7 +87262,12 @@ window.BANK = {
      "tundra"
     ],
     "a": 1,
-    "e": "Savana, cu ierburi înalte și arbori rari."
+    "e": "Savana, cu ierburi înalte și arbori rari.",
+    "g": {
+     "0": "Pădurea ecuatorială are nevoie de ploaie tot anul. În clima subecuatorială e și un anotimp secetos.",
+     "2": "Vegetația mediteraneană e la marginile de nord și de sud ale Africii.",
+     "3": "Tundra e în zonele reci, lângă Cercul Polar."
+    }
    },
    {
     "id": "af4-7",
@@ -87211,7 +87276,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cea mai importantă paralelă care traversează Africa este Ecuatorul.",
     "a": true,
-    "e": "De aici simetria latitudinală a continentului."
+    "e": "De aici simetria latitudinală a continentului.",
+    "g": "Prin Africa trec și tropicele, dar gândește-te ce linie o împarte aproape în două."
    }
   ],
   "unit": "geografie-7-u2"
@@ -87233,7 +87299,11 @@ window.BANK = {
      "Namibia"
     ],
     "a": 1,
-    "e": "De aceea Africa de Sud are formă perforată."
+    "e": "De aceea Africa de Sud are formă perforată.",
+    "g": {
+     "0": "Acest stat e vecin cu Africa de Sud, dar are graniță și cu alte state.",
+     "2": "Acest stat e vecin cu Africa de Sud, dar are graniță și cu alte state."
+    }
    },
    {
     "id": "afs-m2",
@@ -87242,7 +87312,8 @@ window.BANK = {
     "t": "tf",
     "q": "Capul Acelor este punctul extrem sudic al Africii.",
     "a": true,
-    "e": "Se află în Africa de Sud."
+    "e": "Capul Acelor e în Africa de Sud, mai la sud decât Capul Bunei Speranțe.",
+    "g": "Mulți se gândesc la Capul Bunei Speranțe, mai vestit. El e puțin mai la nord."
    },
    {
     "id": "afs-m3",
@@ -87256,7 +87327,11 @@ window.BANK = {
      "curentul Canarelor"
     ],
     "a": 0,
-    "e": "Curentul Benguelei, din Oceanul Atlantic."
+    "e": "Curentul Benguelei, din Oceanul Atlantic.",
+    "g": {
+     "1": "Curentul Golfului e cald și curge în nordul Atlanticului.",
+     "2": "Curentul Canarelor e și el rece, dar în nord-vestul Africii."
+    }
    },
    {
     "id": "afs-m4",
@@ -87265,7 +87340,8 @@ window.BANK = {
     "t": "tf",
     "q": "Africa de Sud are o singură limbă oficială, engleza.",
     "a": false,
-    "e": "Fals: are 12 limbi oficiale, printre care isiZulu, afrikaans, engleza și limbajul semnelor."
+    "e": "Fals: are 12 limbi oficiale, printre care isiZulu, afrikaans, engleza și limbajul semnelor.",
+    "g": "Engleza se folosește des, dar țara are multe popoare, fiecare cu limba lui."
    },
    {
     "id": "afs-m5",
@@ -87279,7 +87355,11 @@ window.BANK = {
      "cultura cafelei"
     ],
     "a": 1,
-    "e": "Aur, diamante, platină, uraniu, cărbune, fier."
+    "e": "Aur, diamante, platină, uraniu, cărbune, fier.",
+    "g": {
+     "0": "Are pescuit, dar bogăția ei e în subsol.",
+     "2": "Cafeaua e legată de Etiopia și Kenya. Bogăția Africii de Sud e în subsol."
+    }
    },
    {
     "id": "afs-1",
@@ -87316,7 +87396,12 @@ window.BANK = {
      "Drakensberg"
     ],
     "a": 3,
-    "e": "Drakensberg, „Muntele Dragonului”, cu vârful Mafadi."
+    "e": "Drakensberg, „Muntele Dragonului”, cu vârful Mafadi.",
+    "g": {
+     "0": "Atlas e în nord-vestul Africii.",
+     "1": "Ruwenzori e la granița R.D. Congo cu Uganda.",
+     "2": "Kilimanjaro e un vulcan din Tanzania."
+    }
    },
    {
     "id": "afs-3",
@@ -87325,7 +87410,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Africa de Sud, ploile cresc de la est spre vest.",
     "a": false,
-    "e": "Fals: ploile vin dinspre Oceanul Indian și scad spre vest."
+    "e": "Fals: ploile vin dinspre Oceanul Indian și scad spre vest.",
+    "g": "Aerul umed vine dinspre Oceanul Indian. Unde ajunge întâi?"
    },
    {
     "id": "afs-4",
@@ -87352,7 +87438,10 @@ window.BANK = {
     "t": "num",
     "q": "Câte limbi oficiale are Africa de Sud?",
     "a": 12,
-    "e": "Din 2023, și limbajul semnelor e limbă oficială."
+    "e": "Din 2023, și limbajul semnelor e limbă oficială.",
+    "g": {
+     "11": "Atâtea erau înainte de 2023. Atunci s-a adăugat și limbajul semnelor."
+    }
    },
    {
     "id": "afs-6",
@@ -87367,7 +87456,11 @@ window.BANK = {
      "o migrație a populației"
     ],
     "a": 0,
-    "e": "Între 1948 și 1994, negrii erau lipsiți de multe drepturi."
+    "e": "Între 1948 și 1994, negrii erau lipsiți de multe drepturi.",
+    "g": {
+     "1": "Independența e altceva. „Apart” înseamnă separat: cine era separat de cine?",
+     "3": "Oamenii au fost mutați cu forța, dar asta era doar o parte a politicii."
+    }
    },
    {
     "id": "afs-7",
@@ -87382,7 +87475,12 @@ window.BANK = {
      "Durban"
     ],
     "a": 2,
-    "e": "Johannesburg nu e capitală, dar e cel mai mare oraș."
+    "e": "Johannesburg nu e capitală, dar e cel mai mare oraș.",
+    "g": {
+     "0": "Pretoria e una dintre cele trei capitale, dar nu cel mai mare oraș.",
+     "1": "Bloemfontein e capitala juridică, un oraș mai mic.",
+     "3": "Durban e un port mare, dar al altcuiva e primul loc."
+    }
    },
    {
     "id": "afs-8",
@@ -87391,7 +87489,8 @@ window.BANK = {
     "t": "tf",
     "q": "Africa de Sud are ieșire atât la Oceanul Atlantic, cât și la Oceanul Indian.",
     "a": true,
-    "e": "E singurul stat cu ieșire la ambele oceane care mărginesc Africa."
+    "e": "E singurul stat cu ieșire la ambele oceane care mărginesc Africa.",
+    "g": "Uită-te la hartă: țara ține tot capătul de sud al continentului."
    }
   ],
   "unit": "geografie-7-u2"
@@ -87413,7 +87512,11 @@ window.BANK = {
      "54"
     ],
     "a": 0,
-    "e": "Africa de Sud, Egipt, Etiopia și Liberia."
+    "e": "Africa de Sud, Egipt, Etiopia și Liberia.",
+    "g": {
+     "1": "17 state și-au câștigat independența într-un singur an, 1960.",
+     "2": "54 sunt statele de azi. În 1945 cele mai multe erau colonii."
+    }
    },
    {
     "id": "af5-m2",
@@ -87422,7 +87525,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sudanul de Sud a devenit independent în 2011.",
     "a": true,
-    "e": "E cel mai nou stat al Africii și al lumii."
+    "e": "S-a desprins de Sudan și e cel mai nou stat al Africii și al lumii.",
+    "g": "Poate te-ai gândit la Sudan, independent din 1956. Sudul s-a desprins mai târziu."
    },
    {
     "id": "af5-m3",
@@ -87436,7 +87540,11 @@ window.BANK = {
      "Gambia"
     ],
     "a": 1,
-    "e": "Lesotho e în întregime în interiorul Africii de Sud."
+    "e": "Lesotho e în întregime în interiorul Africii de Sud.",
+    "g": {
+     "0": "Eswatini are graniță cu două state: Africa de Sud și Mozambic.",
+     "2": "Gambia e aproape înconjurată de Senegal, dar are ieșire la ocean."
+    }
    },
    {
     "id": "af5-m4",
@@ -87458,7 +87566,7 @@ window.BANK = {
       "cel mai mic"
      ]
     ],
-    "e": "Recordurile hărții politice."
+    "e": "Algeria are cea mai mare suprafață, Nigeria cei mai mulți locuitori, iar Seychelles e un mic stat insular."
    },
    {
     "id": "af5-m5",
@@ -87472,7 +87580,11 @@ window.BANK = {
      "cinci"
     ],
     "a": 2,
-    "e": "Nord, Vest, Centrală, Est și Sud."
+    "e": "Cele cinci regiuni sunt: Nord, Vest, Centrală, Est și Sud.",
+    "g": {
+     "0": "Ai uitat ceva. Numără punctele cardinale și mai adaugă mijlocul.",
+     "1": "Ai uitat ceva. Numără punctele cardinale și mai adaugă mijlocul."
+    }
    },
    {
     "id": "af5-1",
@@ -87487,7 +87599,12 @@ window.BANK = {
      "XXI"
     ],
     "a": 2,
-    "e": "După 1945, mai ales în anii 1960."
+    "e": "După 1945, mai ales în anii 1960.",
+    "g": {
+     "0": "În secolul al XVIII-lea europenii abia aveau câteva colonii pe coastă.",
+     "1": "În secolul al XIX-lea s-a întâmplat invers: Africa a fost împărțită între europeni.",
+     "3": "În secolul XXI a apărut doar Sudanul de Sud."
+    }
    },
    {
     "id": "af5-2",
@@ -87502,7 +87619,12 @@ window.BANK = {
      "Mozambic"
     ],
     "a": 0,
-    "e": "Marocul e o monarhie, ca Lesotho și Eswatini."
+    "e": "Marocul e o monarhie, ca Lesotho și Eswatini.",
+    "g": {
+     "1": "Acest stat e republică, deci are președinte. Caută o monarhie din nordul Africii.",
+     "2": "Acest stat e republică, deci are președinte. Caută o monarhie din nordul Africii.",
+     "3": "Acest stat e republică, deci are președinte. Caută o monarhie din nordul Africii."
+    }
    },
    {
     "id": "af5-3",
@@ -87511,7 +87633,8 @@ window.BANK = {
     "t": "tf",
     "q": "Egiptul este un stat transcontinental, cu Peninsula Sinai în Asia.",
     "a": true,
-    "e": "Cam 6% din teritoriul lui e în Asia."
+    "e": "Cam 6% din teritoriul lui e în Asia.",
+    "g": "Canalul Suez desparte continentele. Ce rămâne din Egipt la est de el?"
    },
    {
     "id": "af5-4",
@@ -87552,7 +87675,12 @@ window.BANK = {
      "Libia"
     ],
     "a": 0,
-    "e": "Algeria, cu peste 2,38 milioane km²; R.D. Congo e a doua."
+    "e": "Algeria, cu peste 2,38 milioane km²; R.D. Congo e a doua.",
+    "g": {
+     "1": "R.D. Congo e pe locul al doilea.",
+     "2": "Sudan era primul, dar în 2011 a pierdut partea de sud.",
+     "3": "Libia e mare, dar pe locul al patrulea."
+    }
    },
    {
     "id": "af5-6",
@@ -87579,7 +87707,8 @@ window.BANK = {
     "t": "tf",
     "q": "Africa de Sud este singurul stat african cu ieșire atât la Oceanul Atlantic, cât și la Oceanul Indian.",
     "a": true,
-    "e": "Țărmul ei trece de la un ocean la altul, pe la Capul Acelor."
+    "e": "Țărmul ei trece de la un ocean la altul, pe la Capul Acelor.",
+    "g": "Uită-te la hartă: doar la capătul de sud se întâlnesc cele două oceane."
    },
    {
     "id": "af5-8",
@@ -87588,7 +87717,12 @@ window.BANK = {
     "t": "num",
     "q": "Câte state are azi Africa?",
     "a": 54,
-    "e": "54 de state, cele mai multe dintre continente."
+    "e": "54 de state, cele mai multe dintre continente.",
+    "g": {
+     "47": "47 de state are Asia.",
+     "4": "4 erau statele independente în 1945. Azi sunt mult mai multe.",
+     "53": "Atâtea erau înainte de 2011. Atunci a apărut Sudanul de Sud."
+    }
    }
   ],
   "unit": "geografie-7-u2"
@@ -87605,7 +87739,8 @@ window.BANK = {
     "t": "tf",
     "q": "Africa are cel mai mic grad de urbanizare dintre continente.",
     "a": true,
-    "e": "Doar cam 46% din africani trăiesc la oraș."
+    "e": "Doar cam 46% din africani trăiesc la oraș.",
+    "g": "Orașele africane sunt uriașe, dar mai mult de jumătate din oameni stau la sate."
    },
    {
     "id": "af7-m2",
@@ -87614,7 +87749,12 @@ window.BANK = {
     "t": "num",
     "q": "În 2020, Africa avea 3 orașe cu peste 10 milioane de locuitori, 6 cu 5–10 milioane și 59 cu 1–5 milioane. Câte orașe milionare avea?",
     "a": 68,
-    "e": "3 + 6 + 59 = 68."
+    "e": "Aduni toate cele trei grupe: 3 + 6 + 59 = 68 de orașe milionare.",
+    "g": {
+     "59": "Și orașele mai mari, cu peste 5 sau 10 milioane, sunt tot milionare.",
+     "9": "Ai adunat doar grupele mari. Orașele cu 1–5 milioane sunt și ele milionare.",
+     "65": "Ai uitat o grupă: orașele cu peste 10 milioane sunt și ele milionare."
+    }
    },
    {
     "id": "af7-m3",
@@ -87628,7 +87768,11 @@ window.BANK = {
      "Republica Congo"
     ],
     "a": 1,
-    "e": "Kinshasa e capitala R.D. Congo, pe malul stâng al fluviului Congo; vecina Republica Congo are capitala Brazzaville."
+    "e": "Kinshasa e capitala R.D. Congo, pe malul stâng al fluviului Congo; vecina Republica Congo are capitala Brazzaville.",
+    "g": {
+     "0": "Capitala Angolei e Luanda.",
+     "2": "Republica Congo e țara de peste fluviu, cu capitala Brazzaville."
+    }
    },
    {
     "id": "af7-m4",
@@ -87642,7 +87786,11 @@ window.BANK = {
      "Dar es Salaam"
     ],
     "a": 0,
-    "e": "Nairobi, capitala Kenyei, e înconjurat de un parc național."
+    "e": "Nairobi, capitala Kenyei, e înconjurat de un parc național.",
+    "g": {
+     "1": "Cairo e vestit pentru piramide.",
+     "2": "Dar es Salaam e un port din Tanzania. Se cere orașul cu un parc național chiar lângă el."
+    }
    },
    {
     "id": "af7-m5",
@@ -87651,7 +87799,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mahalalele sunt cartiere sărace de la marginea marilor orașe.",
     "a": true,
-    "e": "De exemplu Kibera, în Nairobi."
+    "e": "De exemplu Kibera, în Nairobi.",
+    "g": "Aici ajung mulți oameni veniți de la sat, care nu își permit o casă în oraș."
    },
    {
     "id": "af7-1",
@@ -87666,7 +87815,12 @@ window.BANK = {
      "Johannesburg"
     ],
     "a": 2,
-    "e": "Cairo, capitala Egiptului."
+    "e": "Cairo, capitala Egiptului, e cel mai populat oraș al Africii.",
+    "g": {
+     "0": "Lagos e uriaș și crește repede, dar manualul pune alt oraș pe primul loc.",
+     "1": "Kinshasa e pe locurile următoare. Caută un oraș de pe Nil.",
+     "3": "Johannesburg e cel mai mare din Africa de Sud, nu din toată Africa."
+    }
    },
    {
     "id": "af7-2",
@@ -87693,7 +87847,8 @@ window.BANK = {
     "t": "tf",
     "q": "Orașele Africii cresc mai repede decât ale oricărui alt continent.",
     "a": true,
-    "e": "Africa are cea mai rapidă creștere urbană din lume."
+    "e": "Africa are cea mai rapidă creștere urbană din lume.",
+    "g": "Poate te-ai gândit că Africa are puțină populație urbană. Tocmai de aceea creșterea e rapidă."
    },
    {
     "id": "af7-4",
@@ -87708,7 +87863,12 @@ window.BANK = {
      "e interzis să construiești în centru"
     ],
     "a": 0,
-    "e": "Migrația rapidă de la sat la oraș creează cartiere sărace, fără apă și canalizare."
+    "e": "Migrația rapidă de la sat la oraș creează cartiere sărace, fără apă și canalizare.",
+    "g": {
+     "1": "Mahalalele sunt cartiere sărace. Bogații locuiesc în alte zone.",
+     "2": "Orașele au prea mulți locuitori noi, nu prea puțini.",
+     "3": "Nu e o interdicție: casele din centru sunt prea scumpe pentru cei nou-veniți."
+    }
    },
    {
     "id": "af7-5",
@@ -87734,7 +87894,7 @@ window.BANK = {
       "Tanzania"
      ]
     ],
-    "e": "Marile orașe ale Africii."
+    "e": "Cairo e pe Nil, Lagos la Golful Guineei, iar Nairobi și Dar es Salaam în Africa de Est."
    },
    {
     "id": "af7-6",
@@ -87749,7 +87909,12 @@ window.BANK = {
      "în Insula Madagascar"
     ],
     "a": 1,
-    "e": "Coridorul Abidjan–Lagos, lung de aproape 1 000 km; celălalt e Delta Nilului."
+    "e": "Coridorul Abidjan–Lagos, lung de aproape 1 000 km; celălalt e Delta Nilului.",
+    "g": {
+     "0": "Pe Congo sunt puține orașe mari, despărțite de pădure.",
+     "2": "Pentru un megalopolis e nevoie de multe orașe mari, apropiate. Uită-te pe coasta de vest.",
+     "3": "Pentru un megalopolis e nevoie de multe orașe mari, apropiate. Uită-te pe coasta de vest."
+    }
    },
    {
     "id": "af7-7",
@@ -87758,7 +87923,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mahalalele sunt considerate focare de boli pentru că nu au apă curată și canalizare.",
     "a": true,
-    "e": "Lipsa apei curate și a canalizării răspândește bolile."
+    "e": "Lipsa apei curate și a canalizării răspândește bolile.",
+    "g": "Gândește-te ce se întâmplă când apa de băut se amestecă cu cea murdară."
    }
   ],
   "unit": "geografie-7-u2"
@@ -87780,7 +87946,11 @@ window.BANK = {
      "al cincilea"
     ],
     "a": 1,
-    "e": "Locul 2, după Asia."
+    "e": "Africa e pe locul doi, după Asia.",
+    "g": {
+     "0": "Pe primul loc e Asia, cu peste 4,75 miliarde de locuitori.",
+     "2": "Africa are mult mai mulți locuitori. E mai sus în clasament."
+    }
    },
    {
     "id": "af6-m2",
@@ -87789,7 +87959,11 @@ window.BANK = {
     "t": "num",
     "q": "Într-un an, natalitatea e 36,8‰ și mortalitatea 10,1‰. Cât e bilanțul natural, rotunjit la un număr întreg (în ‰)?",
     "a": 27,
-    "e": "36,8 − 10,1 = 26,7‰, aproape 27‰."
+    "e": "36,8 − 10,1 = 26,7‰, aproape 27‰.",
+    "g": {
+     "47": "Ai adunat. Bilanțul natural e diferența dintre natalitate și mortalitate.",
+     "26": "Diferența e 26,7. La rotunjire, 7 zecimi duc numărul în sus."
+    }
    },
    {
     "id": "af6-m3",
@@ -87798,7 +87972,8 @@ window.BANK = {
     "t": "tf",
     "q": "Densități foarte mari ale populației se întâlnesc în lungul văii Nilului.",
     "a": true,
-    "e": "Apa și pământul fertil au atras oamenii de mii de ani."
+    "e": "Apa și pământul fertil au atras oamenii de mii de ani.",
+    "g": "În jur e deșert, dar valea are apă și pământ bun. Unde ai locui tu?"
    },
    {
     "id": "af6-m4",
@@ -87812,7 +87987,11 @@ window.BANK = {
      "în deșert"
     ],
     "a": 0,
-    "e": "Circa 54% din populație e rurală."
+    "e": "Circa 54% din populație e rurală, deci puțin peste jumătate.",
+    "g": {
+     "1": "Orașele cresc repede, dar încă nu au majoritatea.",
+     "2": "În deșert trăiesc foarte puțini oameni, în oaze."
+    }
    },
    {
     "id": "af6-m5",
@@ -87834,7 +88013,7 @@ window.BANK = {
       "Kalahari, în sud"
      ]
     ],
-    "e": "Diversitatea umană a Africii."
+    "e": "Tuaregii trăiesc în Sahara, pigmeii în pădurile din centru, iar boșimanii în Kalahari, în sud."
    },
    {
     "id": "af6-1",
@@ -87849,7 +88028,12 @@ window.BANK = {
      "predominarea populației rurale"
     ],
     "a": 3,
-    "e": "Majoritatea africanilor trăiesc la sate; populația e tânără și repartizată neuniform."
+    "e": "Majoritatea africanilor trăiesc la sate; populația e tânără și repartizată neuniform.",
+    "g": {
+     "0": "Oamenii se mută mai ales spre orașe și spre coaste.",
+     "1": "Populația e foarte neuniformă: compară Sahara cu valea Nilului.",
+     "2": "E invers: Africa are cea mai tânără populație."
+    }
    },
    {
     "id": "af6-2",
@@ -87858,7 +88042,8 @@ window.BANK = {
     "t": "tf",
     "q": "Bilanțul natural al Africii este mult mai mare decât media lumii.",
     "a": true,
-    "e": "E de aproape 2,5 ori mai mare."
+    "e": "Bilanțul natural al Africii e de aproape 2,5 ori mai mare decât media lumii.",
+    "g": "În Africa se nasc mult mai mulți copii decât în Europa. Ce face asta cu bilanțul?"
    },
    {
     "id": "af6-3",
@@ -87873,7 +88058,12 @@ window.BANK = {
      "Africa de Sud"
     ],
     "a": 2,
-    "e": "Arabii și berberii trăiesc în Africa de Nord."
+    "e": "Arabii și berberii trăiesc în Africa de Nord.",
+    "g": {
+     "0": "Aici trăiesc mai ales popoare bantu. Arabii și berberii sunt lângă Sahara și Marea Mediterană.",
+     "1": "Aici trăiesc mai ales popoare bantu. Arabii și berberii sunt lângă Sahara și Marea Mediterană.",
+     "3": "În sud trăiesc popoare bantu, boșimani și urmași ai europenilor."
+    }
    },
    {
     "id": "af6-4",
@@ -87888,7 +88078,12 @@ window.BANK = {
      "hinduși"
     ],
     "a": 1,
-    "e": "La sud de Sahara domină creștinismul; în nord, islamul."
+    "e": "La sud de Sahara domină creștinismul; în nord, islamul.",
+    "g": {
+     "2": "Musulmanii sunt majoritari în nordul Africii.",
+     "0": "Această religie e răspândită în Asia.",
+     "3": "Această religie e răspândită în Asia."
+    }
    },
    {
     "id": "af6-5",
@@ -87921,7 +88116,12 @@ window.BANK = {
      "pentru că plouă tot timpul"
     ],
     "a": 1,
-    "e": "Fără apă nu se poate cultiva și trăi; oamenii se adună în oaze și pe văile râurilor."
+    "e": "Fără apă nu se poate cultiva și trăi; oamenii se adună în oaze și pe văile râurilor.",
+    "g": {
+     "0": "Deșerturile Africii sunt fierbinți ziua. Altceva lipsește.",
+     "2": "Mare parte din Sahara e joasă. Altceva lipsește.",
+     "3": "Un deșert e tocmai locul unde aproape nu plouă."
+    }
    },
    {
     "id": "af6-7",
@@ -87930,7 +88130,8 @@ window.BANK = {
     "t": "tf",
     "q": "Populația Africii a crescut repede după 1950 mai ales pentru că a scăzut mortalitatea.",
     "a": true,
-    "e": "Mortalitatea a scăzut de la 26,6‰ la 8‰, iar natalitatea a rămas mare."
+    "e": "Mortalitatea a scăzut de la 26,6‰ la 8‰, iar natalitatea a rămas mare.",
+    "g": "Medicamentele și vaccinurile au făcut ca mai puțini oameni să moară, iar nașterile au rămas multe."
    }
   ],
   "unit": "geografie-7-u2"
@@ -87952,7 +88153,11 @@ window.BANK = {
      "America de Sud"
     ],
     "a": 1,
-    "e": "Africa este al doilea continent ca mărime, după Asia."
+    "e": "Africa este al doilea continent ca mărime, după Asia.",
+    "g": {
+     "0": "Europa e de aproape trei ori mai mică decât Africa.",
+     "2": "America de Sud e mai mică decât Africa."
+    }
    },
    {
     "id": "af1-m2",
@@ -87961,7 +88166,8 @@ window.BANK = {
     "t": "tf",
     "q": "Simetria latitudinală a Africii înseamnă că partea de nord și cea de sud au aceeași formă.",
     "a": false,
-    "e": "Fals: simetria e a poziției față de Ecuator; nordul e mult mai lat decât sudul."
+    "e": "Fals: simetria e a poziției față de Ecuator; nordul e mult mai lat decât sudul.",
+    "g": "Uită-te la formă: nordul e lat, sudul se îngustează. Simetrică e doar așezarea față de Ecuator."
    },
    {
     "id": "af1-m3",
@@ -88001,7 +88207,11 @@ window.BANK = {
      "Bosfor"
     ],
     "a": 0,
-    "e": "Strâmtoarea Gibraltar, lată de cel puțin 14 km."
+    "e": "Strâmtoarea Gibraltar, lată de cel puțin 14 km.",
+    "g": {
+     "1": "Bab el-Mandeb desparte Africa de Asia, la capătul Mării Roșii.",
+     "2": "Bosfor desparte Europa de Asia, la Istanbul."
+    }
    },
    {
     "id": "af1-m5",
@@ -88010,7 +88220,8 @@ window.BANK = {
     "t": "tf",
     "q": "Țărmul Africii este mai lung decât al Europei, pentru că Africa este mai mare.",
     "a": false,
-    "e": "Fals: țărmul Africii (28 000 km) e mai scurt, pentru că e puțin crestat."
+    "e": "Fals: țărmul Africii (28 000 km) e mai scurt, pentru că e puțin crestat.",
+    "g": "Suprafața mare nu înseamnă țărm lung. Contează cât de crestat e țărmul."
    },
    {
     "id": "af1-m6",
@@ -88024,7 +88235,11 @@ window.BANK = {
      "prin desprinderea din continent"
     ],
     "a": 2,
-    "e": "Madagascar e o insulă continentală, desprinsă din Africa acum circa 100 de milioane de ani."
+    "e": "Madagascar e o insulă continentală, desprinsă din Africa acum circa 100 de milioane de ani.",
+    "g": {
+     "0": "Vulcanice sunt insule mici, ca Réunion.",
+     "1": "Coralii fac insule joase și mici. Madagascar are munți și e uriașă."
+    }
    },
    {
     "id": "af1-1",
@@ -88039,7 +88254,12 @@ window.BANK = {
      "Tropicul Capricornului"
     ],
     "a": 1,
-    "e": "Ecuatorul trece aproape prin mijlocul Africii; de aici simetria latitudinală."
+    "e": "Ecuatorul trece aproape prin mijlocul Africii; de aici simetria latitudinală.",
+    "g": {
+     "0": "Acest tropic trece și el prin Africa, dar spre margine. Se cere linia din mijloc.",
+     "3": "Acest tropic trece și el prin Africa, dar spre margine. Se cere linia din mijloc.",
+     "2": "Cercul Polar de Nord e departe, în zona rece."
+    }
    },
    {
     "id": "af1-2",
@@ -88048,7 +88268,8 @@ window.BANK = {
     "t": "tf",
     "q": "Uscatul african (fără insule) se află în toate cele patru emisfere ale Globului.",
     "a": true,
-    "e": "Ecuatorul și meridianul 0 trec amândouă peste Africa."
+    "e": "Ecuatorul și meridianul 0 trec amândouă peste Africa.",
+    "g": "Pe lângă Ecuator, prin Africa trece și meridianul 0. În câte părți o împart ele?"
    },
    {
     "id": "af1-3",
@@ -88063,7 +88284,12 @@ window.BANK = {
      "Africa nu are deșerturi"
     ],
     "a": 0,
-    "e": "Simetria latitudinală face ca zonele de climă și de vegetație să se succeadă aproape la fel în cele două emisfere."
+    "e": "Simetria latitudinală face ca zonele de climă și de vegetație să se succeadă aproape la fel în cele două emisfere.",
+    "g": {
+     "1": "Africa are chiar puține insule.",
+     "2": "Țărmurile Africii sunt puțin crestate, iar asta nu depinde de Ecuator.",
+     "3": "Africa are deșerturi și în nord, și în sud: tocmai un exemplu de simetrie."
+    }
    },
    {
     "id": "af1-4",
@@ -88104,7 +88330,12 @@ window.BANK = {
      "Golful Guineei"
     ],
     "a": 2,
-    "e": "Canalul Suez (1869) a tăiat istmul care lega cele două continente; Bab el-Mandeb leagă Marea Roșie de Oceanul Indian."
+    "e": "Canalul Suez (1869) a tăiat istmul care lega cele două continente; Bab el-Mandeb leagă Marea Roșie de Oceanul Indian.",
+    "g": {
+     "0": "Acestea sunt în vest și în nord, spre Europa.",
+     "1": "Canalul Mozambic desparte continentul de Madagascar.",
+     "3": "Golful Guineei e în Oceanul Atlantic, la vest."
+    }
    },
    {
     "id": "af1-6",
@@ -88113,7 +88344,8 @@ window.BANK = {
     "t": "tf",
     "q": "Africa este continentul cu cele mai puține insule.",
     "a": true,
-    "e": "Cele mai multe insule africane sunt mici și grupate în arhipelaguri; excepția e Madagascar."
+    "e": "Cele mai multe insule africane sunt mici și grupate în arhipelaguri; excepția e Madagascar.",
+    "g": "Madagascar te poate încurca, fiindcă e uriașă. Întrebarea e despre număr."
    },
    {
     "id": "af1-7",
@@ -88128,7 +88360,12 @@ window.BANK = {
      "Golful Guineei"
     ],
     "a": 1,
-    "e": "Peninsula Somalia, din estul Africii, e numită „Cornul Africii” după forma ei."
+    "e": "Peninsula Somalia, din estul Africii, e numită „Cornul Africii” după forma ei.",
+    "g": {
+     "0": "Capul Bunei Speranțe e în sud. Somalia e în est.",
+     "2": "Aceasta e în vestul Africii. Somalia e în est.",
+     "3": "Aceasta e în vestul Africii. Somalia e în est."
+    }
    },
    {
     "id": "af1-8",
@@ -88137,7 +88374,10 @@ window.BANK = {
     "t": "num",
     "q": "Punctul extrem nordic al Africii e la 37° lat. N, iar cel sudic la 35° lat. S (rotunjit). Pe câte grade de latitudine se întinde Africa?",
     "a": 72,
-    "e": "Punctele sunt de o parte și de alta a Ecuatorului, deci aduni: 37 + 35 = 72 de grade."
+    "e": "Punctele sunt de o parte și de alta a Ecuatorului, deci aduni: 37 + 35 = 72 de grade.",
+    "g": {
+     "2": "Ai scăzut. Un punct e la nord de Ecuator, celălalt la sud: distanțele până la Ecuator se adună."
+    }
    }
   ],
   "unit": "geografie-7-u2"
@@ -88154,7 +88394,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mai mult de o treime din africani nu au acces la apă potabilă.",
     "a": true,
-    "e": "Mai ales cei de la sate."
+    "e": "Cei mai afectați sunt oamenii de la sate.",
+    "g": "Pare greu de crezut, dar la multe sate apa vine din râuri sau bălți."
    },
    {
     "id": "af8-m2",
@@ -88168,7 +88409,11 @@ window.BANK = {
      "camioanele-cisternă"
     ],
     "a": 0,
-    "e": "În medie, ei merg cam 6 km până la o sursă de apă."
+    "e": "În medie, ei merg cam 6 km până la o sursă de apă.",
+    "g": {
+     "1": "Bărbații lucrează de obicei în altă parte. Aceasta e o povară pentru alți membri ai familiei.",
+     "2": "Cisternele ajung rar la sate, fiindcă lipsesc drumurile."
+    }
    },
    {
     "id": "af8-m3",
@@ -88190,7 +88435,7 @@ window.BANK = {
       "Botswana"
      ]
     ],
-    "e": "Câteva bogății ale Africii."
+    "e": "Coltanul vine mai ales din R.D. Congo, aurul e legat de Africa de Sud, iar diamantele de Botswana."
    },
    {
     "id": "af8-m4",
@@ -88204,7 +88449,11 @@ window.BANK = {
      "prin aer, ca gripa"
     ],
     "a": 1,
-    "e": "Malaria e transmisă de țânțari."
+    "e": "Malaria e transmisă de țânțari.",
+    "g": {
+     "0": "Apa stătătoare contează, dar numai fiindcă acolo cresc insectele care o transmit.",
+     "2": "Prin aer se transmite gripa. Malaria are nevoie de o înțepătură."
+    }
    },
    {
     "id": "af8-1",
@@ -88219,7 +88468,12 @@ window.BANK = {
      "bilanțul natural negativ"
     ],
     "a": 1,
-    "e": "Mai mult de o treime din africani nu au apă potabilă; bilanțul natural e, dimpotrivă, foarte mare."
+    "e": "Mai mult de o treime din africani nu au apă potabilă; bilanțul natural e, dimpotrivă, foarte mare.",
+    "g": {
+     "0": "Petrolul aduce bani. Se cere o problemă a oamenilor.",
+     "2": "Pădurile se micșorează, nu sunt prea mari.",
+     "3": "Bilanțul natural e pozitiv și foarte mare."
+    }
    },
    {
     "id": "af8-2",
@@ -88228,7 +88482,8 @@ window.BANK = {
     "t": "tf",
     "q": "Africa este continentul cu cele mai sărace țări ale lumii, deși are resurse naturale bogate.",
     "a": true,
-    "e": "Banii din resurse nu ajung la populație, iar conflictele și lipsa educației întrețin sărăcia."
+    "e": "Banii din resurse nu ajung la populație, iar conflictele și lipsa educației întrețin sărăcia.",
+    "g": "Pare o contradicție: subsol bogat, oameni săraci. Întreabă-te cine câștigă din resurse."
    },
    {
     "id": "af8-3",
@@ -88243,7 +88498,12 @@ window.BANK = {
      "minereul de fier"
     ],
     "a": 1,
-    "e": "Coltanul, extras mai ales în R.D. Congo și Rwanda."
+    "e": "Coltanul, extras mai ales în R.D. Congo și Rwanda.",
+    "g": {
+     "0": "Din bauxită se obține aluminiul.",
+     "2": "Cuprul e în fire, dar e el însuși un metal.",
+     "3": "Din minereul de fier se face oțelul."
+    }
    },
    {
     "id": "af8-4",
@@ -88258,7 +88518,12 @@ window.BANK = {
      "Kenya"
     ],
     "a": 2,
-    "e": "Africa de Sud."
+    "e": "Cel mai mare zăcământ de aur e în Africa de Sud, unde mineritul e foarte dezvoltat.",
+    "g": {
+     "0": "Și aici se găsește aur, dar mai puțin. Caută țara vestită pentru minerit.",
+     "1": "Și aici se găsește aur, dar mai puțin. Caută țara vestită pentru minerit.",
+     "3": "Și aici se găsește aur, dar mai puțin. Caută țara vestită pentru minerit."
+    }
    },
    {
     "id": "af8-5",
@@ -88267,7 +88532,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lipsa educației școlare ajută la scăderea sărăciei.",
     "a": false,
-    "e": "Fals: lipsa educației adâncește sărăcia, pentru că oamenii găsesc greu locuri de muncă bine plătite."
+    "e": "Fals: lipsa educației adâncește sărăcia, pentru că oamenii găsesc greu locuri de muncă bine plătite.",
+    "g": "Cine nu a mers la școală își găsește mai greu o slujbă bine plătită."
    },
    {
     "id": "af8-6",
@@ -88300,7 +88566,12 @@ window.BANK = {
      "mai multă apă potabilă"
     ],
     "a": 0,
-    "e": "Conflictele închid școli și spitale, alungă oamenii și adâncesc sărăcia."
+    "e": "Conflictele închid școli și spitale, alungă oamenii și adâncesc sărăcia.",
+    "g": {
+     "1": "În război școlile se închid.",
+     "2": "În război se distrug drumuri, fântâni și case. Situația se înrăutățește.",
+     "3": "În război se distrug drumuri, fântâni și case. Situația se înrăutățește."
+    }
    }
   ],
   "unit": "geografie-7-u2"
@@ -88322,7 +88593,11 @@ window.BANK = {
      "Africa Centrală"
     ],
     "a": 1,
-    "e": "Egiptul e în nord-estul Africii de Nord."
+    "e": "Egiptul e în nord-estul Africii de Nord.",
+    "g": {
+     "0": "Africa de Est are Kenya și Etiopia. Egiptul e la Marea Mediterană.",
+     "2": "Africa Centrală e lângă Ecuator. Egiptul e la Marea Mediterană."
+    }
    },
    {
     "id": "afr-m2",
@@ -88331,7 +88606,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cele mai multe state africane și-au obținut independența în secolul al XX-lea.",
     "a": true,
-    "e": "Mai ales în jurul anului 1960."
+    "e": "Multe state și-au câștigat independența în jurul anului 1960.",
+    "g": "În secolul al XIX-lea Africa era împărțită între europeni. Libertatea a venit mai târziu."
    },
    {
     "id": "afr-m3",
@@ -88345,7 +88621,11 @@ window.BANK = {
      "Algeria"
     ],
     "a": 2,
-    "e": "Algeria; R.D. Congo e a doua."
+    "e": "Algeria e cel mai întins, iar R.D. Congo e pe locul doi.",
+    "g": {
+     "0": "R.D. Congo e pe locul al doilea.",
+     "1": "Sudan era primul, dar în 2011 a pierdut partea de sud."
+    }
    },
    {
     "id": "afr-m4",
@@ -88354,7 +88634,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lesotho este o enclavă în Africa de Sud.",
     "a": true,
-    "e": "Lesotho e înconjurat complet de Africa de Sud."
+    "e": "Lesotho e înconjurat complet de Africa de Sud.",
+    "g": "Enclavă înseamnă înconjurat complet de alt stat. Caută Lesotho pe hartă."
    },
    {
     "id": "afr-1",
@@ -88369,7 +88650,12 @@ window.BANK = {
      "migrația spre deșert"
     ],
     "a": 2,
-    "e": "Cei mai mulți africani trăiesc încă la sate, iar populația e foarte tânără."
+    "e": "Cei mai mulți africani trăiesc încă la sate, iar populația e foarte tânără.",
+    "g": {
+     "0": "Africa are cea mai tânără populație dintre continente.",
+     "1": "Populația e foarte neuniformă: compară Sahara cu valea Nilului.",
+     "3": "Spre deșert aproape nimeni nu se mută, fiindcă lipsește apa."
+    }
    },
    {
     "id": "afr-2",
@@ -88395,7 +88681,7 @@ window.BANK = {
       "Addis Abeba"
      ]
     ],
-    "e": "Capitale cerute la test."
+    "e": "Kinshasa e pe fluviul Congo, Cairo pe Nil, Nairobi în Kenya, iar Addis Abeba în podișul înalt al Etiopiei."
    },
    {
     "id": "afr-3",
@@ -88410,7 +88696,12 @@ window.BANK = {
      "în Africa de Est"
     ],
     "a": 0,
-    "e": "La nord de Sahara și în Sahara; la sud de Sahara trăiesc alte popoare."
+    "e": "La nord de Sahara și în Sahara; la sud de Sahara trăiesc alte popoare.",
+    "g": {
+     "1": "Aici trăiesc mai ales popoare bantu. Gândește-te la zona de lângă Marea Mediterană.",
+     "3": "Aici trăiesc mai ales popoare bantu. Gândește-te la zona de lângă Marea Mediterană.",
+     "2": "În sud trăiesc alte popoare. Gândește-te la zona de lângă Marea Mediterană."
+    }
    },
    {
     "id": "afr-4",
@@ -88419,7 +88710,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tuaregii sunt un popor nomad din Sahara.",
     "a": true,
-    "e": "Sunt berberi nomazi."
+    "e": "Tuaregii sunt berberi nomazi, care se deplasează cu dromaderii.",
+    "g": "Poate te-ai gândit la beduini. Tuaregii sunt berberi și trec deșertul cu caravanele."
    },
    {
     "id": "afr-5",
@@ -88452,7 +88744,12 @@ window.BANK = {
      "prea mulți vârstnici"
     ],
     "a": 1,
-    "e": "Lipsa apei potabile, alături de sărăcie, foamete și boli."
+    "e": "Lipsa apei potabile, alături de sărăcie, foamete și boli.",
+    "g": {
+     "0": "Pădurile Africii se micșorează.",
+     "2": "Bilanțul natural e pozitiv și foarte mare.",
+     "3": "Africa are cea mai tânără populație."
+    }
    },
    {
     "id": "afr-7",
@@ -88461,7 +88758,11 @@ window.BANK = {
     "t": "num",
     "q": "În ce an și-a proclamat independența Sudanul de Sud, cel mai nou stat african?",
     "a": 2011,
-    "e": "În 2011, cu capitala Juba."
+    "e": "Sudanul de Sud și-a proclamat independența în 2011. Capitala lui e Juba.",
+    "g": {
+     "1956": "Atunci a devenit independent Sudanul întreg. Sudul s-a desprins mult mai târziu.",
+     "1960": "1960 e anul în care multe state africane au devenit independente. Acesta e cel mai nou."
+    }
    },
    {
     "id": "afr-8",
@@ -88470,7 +88771,8 @@ window.BANK = {
     "t": "tf",
     "q": "La sud de Sahara, majoritatea africanilor sunt creștini.",
     "a": true,
-    "e": "Creștinismul predomină la sud de Sahara; islamul, în nord."
+    "e": "Creștinismul predomină la sud de Sahara; islamul, în nord.",
+    "g": "Islamul e majoritar în nord. Sahara e aproape o graniță între religii."
    }
   ],
   "unit": "geografie-7-u2"
@@ -88492,7 +88794,11 @@ window.BANK = {
      "podișurile"
     ],
     "a": 2,
-    "e": "Africa e un continent-podiș, pe un scut vechi de roci dure."
+    "e": "Africa e un continent-podiș, pe un scut vechi de roci dure.",
+    "g": {
+     "0": "Africa are puțini munți înalți, mai ales la margini și în est.",
+     "1": "Câmpiile sunt înguste, mai ales pe lângă țărm."
+    }
    },
    {
     "id": "af2-m2",
@@ -88506,7 +88812,11 @@ window.BANK = {
      "Podișul Angolei"
     ],
     "a": 0,
-    "e": "Are 3 000–3 500 m altitudine medie."
+    "e": "Podișul Etiopiei are o altitudine medie de 3 000–3 500 m.",
+    "g": {
+     "1": "Acest podiș e mai jos. Caută-l pe cel numit „acoperișul Africii”, în est.",
+     "2": "Acest podiș e mai jos. Caută-l pe cel numit „acoperișul Africii”, în est."
+    }
    },
    {
     "id": "af2-m3",
@@ -88515,7 +88825,8 @@ window.BANK = {
     "t": "tf",
     "q": "Munții Atlas s-au format prin vulcanism.",
     "a": false,
-    "e": "Fals: Atlas sunt munți de încrețire, ca Munții Capului."
+    "e": "Fals: Atlas sunt munți de încrețire, ca Munții Capului.",
+    "g": "Vulcani sunt Kilimanjaro și Kenya. Atlas s-au ridicat când două plăci s-au împins."
    },
    {
     "id": "af2-m4",
@@ -88524,7 +88835,11 @@ window.BANK = {
     "t": "num",
     "q": "Kilimanjaro are 5 895 m, iar vârful Moldoveanu 2 544 m. Cu câți metri e mai înalt Kilimanjaro?",
     "a": 3351,
-    "e": "5 895 − 2 544 = 3 351 m."
+    "e": "5 895 − 2 544 = 3 351 m.",
+    "g": {
+     "8439": "Ai adunat. „Cu cât e mai înalt” cere o diferență.",
+     "3451": "Verifică împrumutul la sute: 5 895 − 2 544."
+    }
    },
    {
     "id": "af2-m5",
@@ -88555,7 +88870,8 @@ window.BANK = {
     "t": "tf",
     "q": "În șanțul Marelui Rift s-au format lacuri tectonice lungi și adânci.",
     "a": true,
-    "e": "De exemplu Tanganyika și Malawi."
+    "e": "Exemple: Tanganyika și Malawi, lacuri lungi și adânci.",
+    "g": "Când scoarța se rupe apare un șanț lung. Apa îl umple, de aceea lacurile sunt lungi și adânci."
    },
    {
     "id": "af2-1",
@@ -88570,7 +88886,12 @@ window.BANK = {
      "Munții Scorpiei"
     ],
     "a": 1,
-    "e": "Kilimanjaro e un vulcan; Atlas și Capului sunt de încrețire, Scorpiei din mișcări pe verticală."
+    "e": "Kilimanjaro e un vulcan; Atlas și Capului sunt de încrețire, Scorpiei din mișcări pe verticală.",
+    "g": {
+     "0": "Acești munți s-au format prin încrețire, când plăcile s-au împins.",
+     "2": "Acești munți s-au format prin încrețire, când plăcile s-au împins.",
+     "3": "Munții Scorpiei s-au format prin mișcări pe verticală ale scoarței."
+    }
    },
    {
     "id": "af2-2",
@@ -88585,7 +88906,12 @@ window.BANK = {
      "Capului și Kenya"
     ],
     "a": 2,
-    "e": "Atlas (nord-vest) și Munții Capului (extremul sud)."
+    "e": "Prin încrețire s-au format Atlas, în nord-vest, și Munții Capului, în extremul sud.",
+    "g": {
+     "0": "Atlas e bun, dar Hoggar e un masiv vechi din Sahara.",
+     "1": "Aceștia sunt vulcani.",
+     "3": "Capului e bun, dar Kenya e vulcan."
+    }
    },
    {
     "id": "af2-3",
@@ -88600,7 +88926,12 @@ window.BANK = {
      "hamade"
     ],
     "a": 3,
-    "e": "Hamadele; ergurile sunt câmpuri de dune."
+    "e": "Hamadele sunt platouri cu pietre, iar ergurile sunt câmpuri de dune.",
+    "g": {
+     "0": "Ergurile sunt câmpurile de dune, din nisip.",
+     "1": "Oazele sunt locurile cu apă și palmieri.",
+     "2": "Uedurile sunt văi care au apă doar după ploaie."
+    }
    },
    {
     "id": "af2-4",
@@ -88609,7 +88940,8 @@ window.BANK = {
     "t": "tf",
     "q": "Marele Rift African se întinde de la Marea Roșie până spre fluviul Zambezi.",
     "a": true,
-    "e": "E un șanț tectonic lung de mii de kilometri, cu vulcani și lacuri."
+    "e": "E un șanț tectonic lung de mii de kilometri, cu vulcani și lacuri.",
+    "g": "E o ruptură uriașă a scoarței, în estul Africii. Urmărește pe hartă lacurile lungi."
    },
    {
     "id": "af2-5",
@@ -88624,7 +88956,12 @@ window.BANK = {
      "pentru că e la mare altitudine"
     ],
     "a": 0,
-    "e": "Aerul de deasupra curentului rece nu formează nori de ploaie."
+    "e": "Aerul de deasupra curentului rece nu formează nori de ploaie.",
+    "g": {
+     "1": "Namib e departe de Ecuator. Lângă Ecuator plouă mult.",
+     "2": "Musonii aduc ploi, iar aici aproape nu plouă.",
+     "3": "Namib e chiar pe țărm, deci la altitudine mică."
+    }
    },
    {
     "id": "af2-6",
@@ -88659,7 +88996,8 @@ window.BANK = {
     "t": "tf",
     "q": "Activitatea vulcanică din zona Marelui Rift s-a încheiat de mult.",
     "a": false,
-    "e": "Fals: există vulcani activi, de exemplu Nyiragongo și Nyamuragira."
+    "e": "Fals: există vulcani activi, de exemplu Nyiragongo și Nyamuragira.",
+    "g": "Riftul se lărgește și azi, puțin în fiecare an. Vulcanul Nyiragongo a erupt și în anii noștri."
    },
    {
     "id": "af2-8",
@@ -88674,7 +89012,12 @@ window.BANK = {
      "Atlantida"
     ],
     "a": 2,
-    "e": "Africa e cel mai mare fragment din Gondwana, continentul din sudul Globului."
+    "e": "Africa e cel mai mare fragment din Gondwana, continentul din sudul Globului.",
+    "g": {
+     "0": "Laurasia era în nord. Africa vine din vechiul continent sudic.",
+     "1": "Eurasia e uscatul de azi format din Europa și Asia.",
+     "3": "Atlantida e o legendă."
+    }
    }
   ],
   "unit": "geografie-7-u2"
@@ -88696,7 +89039,11 @@ window.BANK = {
      "o calotă glaciară foarte întinsă"
     ],
     "a": 0,
-    "e": "Curentul rece (plus munții din est) reduce ploile."
+    "e": "Curentul rece (plus munții din est) reduce ploile.",
+    "g": {
+     "1": "Pădurea crește unde plouă. Aici aproape nu plouă deloc.",
+     "2": "În Atacama nu e o calotă. Gândește-te la apa din ocean, de lângă țărm."
+    }
    },
    {
     "id": "g4a-m2",
@@ -88705,7 +89052,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lanțurile muntoase din vestul Americii de Nord opresc aerul umed venit din Pacific.",
     "a": true,
-    "e": "Interiorul continentului primește mai puțină umezeală."
+    "e": "Interiorul continentului primește mai puțină umezeală.",
+    "g": "Aerul umed urcă pe munte, se răcește și plouă. Ce mai rămâne pentru cealaltă parte?"
    },
    {
     "id": "g4a-m3",
@@ -88719,7 +89067,11 @@ window.BANK = {
      "tierra fría, între 2 000 și 3 000 m"
     ],
     "a": 0,
-    "e": "Tierra caliente, cu ploi bogate."
+    "e": "„Caliente” înseamnă cald: e etajul de jos, cu ploi bogate.",
+    "g": {
+     "1": "„Helada” înseamnă înghețată: e etajul de sus.",
+     "2": "„Fría” înseamnă rece. La poale e cald."
+    }
    },
    {
     "id": "g4a-m4",
@@ -88728,7 +89080,8 @@ window.BANK = {
     "t": "tf",
     "q": "America de Sud e în mare parte în zona caldă.",
     "a": true,
-    "e": "Are clima ecuatorială, tropicală și subecuatorială pe cele mai mari suprafețe."
+    "e": "Are clima ecuatorială, tropicală și subecuatorială pe cele mai mari suprafețe.",
+    "g": "Doar sudul ei e mai rece. Ecuatorul trece prin partea cea mai lată."
    },
    {
     "id": "g4a-m5",
@@ -88742,7 +89095,11 @@ window.BANK = {
      "selvas"
     ],
     "a": 1,
-    "e": "Pampas e stepa sud-americană."
+    "e": "Preria e stepa din America de Nord, iar pampas e cea din America de Sud.",
+    "g": {
+     "0": "Pampas e stepa din America de Sud.",
+     "2": "Selvas e pădurea ecuatorială din Amazonia."
+    }
    },
    {
     "id": "g4a-m6",
@@ -88778,7 +89135,11 @@ window.BANK = {
      "Aleutine, din nordul Pacificului"
     ],
     "a": 1,
-    "e": "Galápagos, în Pacific, pe Ecuator."
+    "e": "Insulele Galápagos sunt în Oceanul Pacific, pe Ecuator.",
+    "g": {
+     "0": "Antilele sunt în Atlantic. Darwin a studiat insule din Pacific, de pe Ecuator.",
+     "2": "Aleutinele sunt reci, lângă Alaska. Darwin a studiat insule de pe Ecuator."
+    }
    },
    {
     "id": "g4a-1",
@@ -88793,7 +89154,12 @@ window.BANK = {
      "pentru că munții merg pe direcția nord–sud"
     ],
     "a": 3,
-    "e": "Nu există lanțuri est–vest care să-l oprească."
+    "e": "Nu există lanțuri est–vest care să-l oprească.",
+    "g": {
+     "0": "Dacă ar merge est–vest, munții ar opri aerul rece. Verifică direcția lor pe hartă.",
+     "1": "Munții din vest sunt înalți. Contează direcția în care se întind.",
+     "2": "Curenții există, dar aici e vorba de aerul rece de pe uscat."
+    }
    },
    {
     "id": "g4a-2",
@@ -88808,7 +89174,12 @@ window.BANK = {
      "pentru că are mai mulți vulcani"
     ],
     "a": 0,
-    "e": "Curentul rece al Labradorului, în contrast cu apele calde ale Atlanticului de Nord."
+    "e": "Curentul rece al Labradorului, în contrast cu apele calde ale Atlanticului de Nord.",
+    "g": {
+     "1": "Sunt la aceeași latitudine, deci la aceeași distanță de Ecuator.",
+     "2": "Acest lucru nu răcește coasta. Gândește-te la apa oceanului, de o parte și de alta.",
+     "3": "Acest lucru nu răcește coasta. Gândește-te la apa oceanului, de o parte și de alta."
+    }
    },
    {
     "id": "g4a-3",
@@ -88839,7 +89210,11 @@ window.BANK = {
     "t": "num",
     "q": "Temperatura scade cu aproximativ 6 °C la fiecare 1 000 m. Cu câte grade e mai rece la 3 000 m decât la nivelul mării?",
     "a": 18,
-    "e": "3 × 6 = 18 °C."
+    "e": "3 × 6 = 18 °C.",
+    "g": {
+     "6": "6 °C e scăderea pentru 1 000 m. Câte mii de metri sunt?",
+     "9": "Ai adunat 3 și 6. La fiecare mie de metri temperatura mai scade o dată."
+    }
    },
    {
     "id": "g4a-5",
@@ -88848,7 +89223,8 @@ window.BANK = {
     "t": "tf",
     "q": "Deșertul Atacama e un deșert aflat în vestul Anzilor, lângă Pacific.",
     "a": true,
-    "e": "E considerat cel mai arid deșert din lume."
+    "e": "E considerat cel mai arid deșert din lume.",
+    "g": "E o coastă fără ploaie, deși vede oceanul. Curentul rece și munții explică de ce."
    },
    {
     "id": "g4a-6",
@@ -88881,7 +89257,12 @@ window.BANK = {
      "în deșertul Sonora, din vest"
     ],
     "a": 2,
-    "e": "Pe versanții Apalașilor și în regiunile din jur."
+    "e": "Pe versanții Apalașilor și în regiunile din jur.",
+    "g": {
+     "0": "În nordul Groenlandei e gheață.",
+     "1": "În Amazonia e pădure ecuatorială, mereu verde.",
+     "3": "În deșert cresc cactuși. Foioasele au nevoie de ploaie și de anotimpuri."
+    }
    },
    {
     "id": "g4a-8",
@@ -88896,7 +89277,12 @@ window.BANK = {
      "hărți detaliate ale țărmurilor"
     ],
     "a": 2,
-    "e": "Țestoase, iguane și păsări diferite pe fiecare insulă."
+    "e": "Țestoase, iguane și păsări diferite pe fiecare insulă.",
+    "g": {
+     "0": "Insulele sunt vulcanice, dar pe Darwin l-au interesat animalele.",
+     "1": "Alții făceau hărți și măsurători. Pe Darwin l-au interesat ființele vii.",
+     "3": "Alții făceau hărți și măsurători. Pe Darwin l-au interesat ființele vii."
+    }
    }
   ],
   "unit": "geografie-7-u3"
@@ -88918,7 +89304,11 @@ window.BANK = {
      "în Altiplano, la mare altitudine"
     ],
     "a": 0,
-    "e": "Pe coasta atlantică, în regiunea Marilor Lacuri, în sud-estul Braziliei și la La Plata."
+    "e": "Pe coasta atlantică, în regiunea Marilor Lacuri, în sud-estul Braziliei și la La Plata.",
+    "g": {
+     "1": "În Alaska e foarte frig, iar oamenii sunt puțini.",
+     "2": "Altiplano e la mare altitudine și are puțini oameni. Gândește-te unde au ajuns navele din Europa."
+    }
    },
    {
     "id": "g6a-m2",
@@ -88927,7 +89317,8 @@ window.BANK = {
     "t": "tf",
     "q": "SUA are o populație de aproape 9 ori mai numeroasă decât Canada.",
     "a": true,
-    "e": "340 de milioane față de 39 de milioane."
+    "e": "SUA au 340 de milioane de locuitori, iar Canada 39 de milioane.",
+    "g": "Canada e mai întinsă, dar mare parte e rece și nelocuită."
    },
    {
     "id": "g6a-m3",
@@ -88941,7 +89332,11 @@ window.BANK = {
      "în Patagonia, în sudul îndepărtat"
     ],
     "a": 0,
-    "e": "Alaska, Arhipelagul Arctic Canadian, Groenlanda."
+    "e": "Inuiții trăiesc în Alaska, în Arhipelagul Arctic Canadian și în Groenlanda.",
+    "g": {
+     "1": "Inuiții sunt adaptați la gheață și ger. Caută zona de lângă Cercul Polar de Nord.",
+     "2": "Inuiții sunt adaptați la gheață și ger. Caută zona de lângă Cercul Polar de Nord."
+    }
    },
    {
     "id": "g6a-m4",
@@ -88955,7 +89350,11 @@ window.BANK = {
      "zambos"
     ],
     "a": 1,
-    "e": "Mulatrii sunt albi și negri; zambos, negri și amerindieni."
+    "e": "Mulatrii sunt albi și negri; zambos, negri și amerindieni.",
+    "g": {
+     "0": "Mulatrii au părinți albi și negri.",
+     "2": "Zambos au părinți negri și amerindieni."
+    }
    },
    {
     "id": "g6a-m5",
@@ -88964,7 +89363,8 @@ window.BANK = {
     "t": "tf",
     "q": "Canada face parte din America Latină.",
     "a": false,
-    "e": "Fals: face parte din America Anglo-Saxonă."
+    "e": "Fals: face parte din America Anglo-Saxonă.",
+    "g": "În Canada se vorbesc engleza și franceza. Latină e America unde s-au impus spaniola și portugheza."
    },
    {
     "id": "g6a-m6",
@@ -88978,7 +89378,11 @@ window.BANK = {
      "engleza, ca în SUA"
     ],
     "a": 1,
-    "e": "Portugheza; Brazilia e singurul stat american cu această limbă."
+    "e": "Portugheza; Brazilia e singurul stat american cu această limbă.",
+    "g": {
+     "0": "Spaniola e în aproape toate statele vecine. Brazilia a avut alt colonizator.",
+     "2": "Engleza a venit cu britanicii, mai ales în nord."
+    }
    },
    {
     "id": "g6a-1",
@@ -88993,7 +89397,12 @@ window.BANK = {
      "pentru că suprafețe mari sunt greu locuibile"
     ],
     "a": 3,
-    "e": "Mari spații sunt reci, aride, ecuatoriale sau muntoase."
+    "e": "Mari spații sunt reci, aride, ecuatoriale sau muntoase.",
+    "g": {
+     "0": "America are orașe uriașe. Gândește-te la Alaska, Amazonia și deșerturi.",
+     "1": "Populația crește în cele mai multe state.",
+     "2": "America s-a format tocmai prin imigrație."
+    }
    },
    {
     "id": "g6a-2",
@@ -89002,7 +89411,11 @@ window.BANK = {
     "t": "num",
     "q": "Un stat are 100 de milioane de locuitori pe 4 milioane km². Care e densitatea medie, în loc./km²?",
     "a": 25,
-    "e": "100 : 4 = 25."
+    "e": "100 de milioane : 4 milioane km² = 25 loc./km².",
+    "g": {
+     "400": "Ai înmulțit. Densitatea arată câți oameni revin la un km², deci împarți.",
+     "2.5": "Verifică zerourile: atât 100, cât și 4 sunt în milioane, deci se simplifică."
+    }
    },
    {
     "id": "g6a-3",
@@ -89028,7 +89441,7 @@ window.BANK = {
       "39 milioane"
      ]
     ],
-    "e": "Cifre din 2023, după manual."
+    "e": "SUA au cei mai mulți locuitori. Canada e imensă, dar are puțini. Cifrele sunt din 2023, după manual."
    },
    {
     "id": "g6a-4",
@@ -89043,7 +89456,12 @@ window.BANK = {
      "Cuba și Jamaica, în Marile Antile"
     ],
     "a": 0,
-    "e": "În aceste state populația indigenă e mare."
+    "e": "În aceste state, populația indigenă e numeroasă.",
+    "g": {
+     "1": "Aici urmașii europenilor sunt majoritari.",
+     "2": "Aici urmașii europenilor sunt majoritari.",
+     "3": "În Antile populația indigenă aproape a dispărut după colonizare."
+    }
    },
    {
     "id": "g6a-5",
@@ -89061,7 +89479,7 @@ window.BANK = {
      "zambos",
      "coloniști"
     ],
-    "e": "Zambos: negri și amerindieni."
+    "e": "Africanii au fost aduși ca sclavi. Zambos au părinți negri și amerindieni, iar mulatrii au părinți albi și negri."
    },
    {
     "id": "g6a-6",
@@ -89076,7 +89494,12 @@ window.BANK = {
      "doar America de Sud, fără Mexic"
     ],
     "a": 2,
-    "e": "Spațiul cu limbi și cultură spaniolă și portugheză."
+    "e": "Aici s-au impus limbile și cultura spaniolă și portugheză, aduse de coloniști.",
+    "g": {
+     "0": "E doar o parte. Mexicul vorbește spaniola, deci unde se încadrează?",
+     "3": "E doar o parte. Mexicul vorbește spaniola, deci unde se încadrează?",
+     "1": "Aceasta e America Anglo-Saxonă."
+    }
    },
    {
     "id": "g6a-7",
@@ -89085,7 +89508,8 @@ window.BANK = {
     "t": "tf",
     "q": "În America Latină predomină religia catolică.",
     "a": true,
-    "e": "Brazilia are cel mai mare număr de catolici din lume."
+    "e": "Brazilia are cel mai mare număr de catolici din lume.",
+    "g": "Spaniolii și portughezii erau catolici și și-au adus religia. Protestanții au venit mai ales în nord."
    },
    {
     "id": "g6a-8",
@@ -89133,7 +89557,11 @@ window.BANK = {
      "Peru și Paraguay"
     ],
     "a": 0,
-    "e": "După manual: SUA și Canada."
+    "e": "SUA și Canada sunt singurele două state foarte dezvoltate din America, după manual.",
+    "g": {
+     "1": "Aceste state au economii mult mai slabe. Gândește-te la cele două state mari din nord.",
+     "2": "Aceste state au economii mult mai slabe. Gândește-te la cele două state mari din nord."
+    }
    },
    {
     "id": "g8a-m2",
@@ -89142,7 +89570,8 @@ window.BANK = {
     "t": "tf",
     "q": "Brazilia este un stat slab dezvoltat.",
     "a": false,
-    "e": "Fals: e în curs de dezvoltare, cu industrializare rapidă."
+    "e": "Fals: e în curs de dezvoltare, cu industrializare rapidă.",
+    "g": "Are și sărăcie, dar are fabrici, avioane și export uriaș. E la mijloc."
    },
    {
     "id": "g8a-m3",
@@ -89156,7 +89585,11 @@ window.BANK = {
      "în Haiti, în Caraibe"
     ],
     "a": 0,
-    "e": "Mecanizare mare, puțini angajați în agricultură."
+    "e": "Mecanizare mare, puțini angajați în agricultură.",
+    "g": {
+     "1": "Aici se lucrează mult manual, pentru hrana familiei. Intensiv înseamnă mașini și producții mari.",
+     "2": "Aici se lucrează mult manual, pentru hrana familiei. Intensiv înseamnă mașini și producții mari."
+    }
    },
    {
     "id": "g8a-m4",
@@ -89170,7 +89603,11 @@ window.BANK = {
      "Autostrada Atlanta"
     ],
     "a": 1,
-    "e": "Panamericana, din Alaska în Țara de Foc."
+    "e": "Panamericana merge din Alaska până în Țara de Foc.",
+    "g": {
+     "0": "Transamazoniana trece doar prin Brazilia.",
+     "2": "Caută numele care spune că trece prin toată America."
+    }
    },
    {
     "id": "g8a-m5",
@@ -89179,7 +89616,8 @@ window.BANK = {
     "t": "tf",
     "q": "Canalul Panama leagă Oceanul Atlantic de Pacific.",
     "a": true,
-    "e": "Inaugurat în 1914."
+    "e": "Canalul a fost inaugurat în 1914 și scurtează mult drumul navelor între cele două oceane.",
+    "g": "Poate te-ai gândit la Suez, care leagă Marea Mediterană de Marea Roșie."
    },
    {
     "id": "g8a-m6",
@@ -89193,7 +89631,11 @@ window.BANK = {
      "Canada"
     ],
     "a": 1,
-    "e": "SUA e primul ca venituri."
+    "e": "SUA sunt pe primul loc ca venituri din turism.",
+    "g": {
+     "0": "Mexicul are foarte mulți turiști, dar încasările cele mai mari sunt în alt stat.",
+     "2": "Canada e printre primele, dar vecina ei câștigă mai mult."
+    }
    },
    {
     "id": "g8a-1",
@@ -89208,7 +89650,12 @@ window.BANK = {
      "factori naturali, istorici, sociali și politici"
     ],
     "a": 3,
-    "e": "Combinație de factori."
+    "e": "Diferențele vin din mai mulți factori la un loc: naturali, istorici, sociali și politici.",
+    "g": {
+     "0": "Un singur factor nu ajunge. Compară state cu climă asemănătoare, dar cu economii diferite.",
+     "1": "Un singur factor nu ajunge. Compară state cu climă asemănătoare, dar cu economii diferite.",
+     "2": "Un singur factor nu ajunge. Compară state cu climă asemănătoare, dar cu economii diferite."
+    }
    },
    {
     "id": "g8a-2",
@@ -89233,7 +89680,7 @@ window.BANK = {
     "extra": [
      "nedezvoltat"
     ],
-    "e": "După manual."
+    "e": "SUA sunt foarte dezvoltate, Mexicul e în curs de dezvoltare, iar Haiti e printre cele mai sărace state americane."
    },
    {
     "id": "g8a-3",
@@ -89242,7 +89689,10 @@ window.BANK = {
     "t": "num",
     "q": "Un stat are 44% teren agricol, iar altul 6%. Cu câte puncte procentuale are primul mai mult?",
     "a": 38,
-    "e": "44 − 6 = 38."
+    "e": "44 − 6 = 38 de puncte procentuale.",
+    "g": {
+     "50": "Ai adunat. „Cu câte mai mult” cere o diferență."
+    }
    },
    {
     "id": "g8a-4",
@@ -89257,7 +89707,12 @@ window.BANK = {
      "în Mexic, la graniță"
     ],
     "a": 0,
-    "e": "Zonă de păduri tropicale și mlaștini."
+    "e": "În Darién sunt păduri tropicale și mlaștini greu de traversat.",
+    "g": {
+     "1": "Acesta e un capăt al drumului, nu o întrerupere.",
+     "2": "Acesta e un capăt al drumului, nu o întrerupere.",
+     "3": "Prin Mexic drumul trece. Întreruperea e unde istmul se leagă de America de Sud."
+    }
    },
    {
     "id": "g8a-5",
@@ -89275,7 +89730,7 @@ window.BANK = {
      "1869",
      "1914"
     ],
-    "e": "Suez e în Africa, 1869."
+    "e": "Canalul Panama a fost inaugurat în 1914. Suez, din 1869, e în Africa."
    },
    {
     "id": "g8a-6",
@@ -89284,7 +89739,8 @@ window.BANK = {
     "t": "tf",
     "q": "SUA are cea mai lungă rețea rutieră și feroviară din lume.",
     "a": true,
-    "e": "Locul 1 la ambele."
+    "e": "SUA sunt pe primul loc în lume și la șosele, și la căi ferate.",
+    "g": "China are și ea rețele uriașe, dar după manual primul loc e al altcuiva."
    },
    {
     "id": "g8a-7",
@@ -89310,7 +89766,7 @@ window.BANK = {
       "SUA și Canada"
      ]
     ],
-    "e": "Obiective din manual."
+    "e": "Machu Picchu e orașul incașilor din Peru, Perito Moreno e un ghețar din Argentina, iar Niagara e la granița dintre SUA și Canada."
    },
    {
     "id": "g8a-8",
@@ -89325,7 +89781,12 @@ window.BANK = {
      "Doar Brazilia, în exclusivitate"
     ],
     "a": 2,
-    "e": "Fluxurile mari de turiști sunt în câteva state."
+    "e": "Cei mai mulți turiști merg în câteva state: SUA, Mexic și Canada.",
+    "g": {
+     "0": "Aici vin puțini turiști. Gândește-te unde sunt plaje, parcuri și orașe vestite.",
+     "1": "Aici vin puțini turiști. Gândește-te unde sunt plaje, parcuri și orașe vestite.",
+     "3": "Brazilia are Carnavalul, dar nu e singura. Alte state câștigă mai mult."
+    }
    }
   ],
   "unit": "geografie-7-u3"
@@ -89347,7 +89808,11 @@ window.BANK = {
      "aztecii"
     ],
     "a": 0,
-    "e": "Incașii; mayașii și aztecii au trăit în Mexic și America Centrală."
+    "e": "Incașii; mayașii și aztecii au trăit în Mexic și America Centrală.",
+    "g": {
+     "1": "Mayașii au trăit în America Centrală și în sudul Mexicului.",
+     "2": "Aztecii au trăit în Mexicul de azi."
+    }
    },
    {
     "id": "g5a-m2",
@@ -89356,7 +89821,8 @@ window.BANK = {
     "t": "tf",
     "q": "Alaska a fost cumpărată de SUA de la Rusia în 1867.",
     "a": true,
-    "e": "Prețul a fost de 7,2 milioane de dolari."
+    "e": "Prețul a fost de 7,2 milioane de dolari.",
+    "g": "Rusia avea într-adevăr Alaska, peste Strâmtoarea Bering. A vândut-o fiindcă era greu de apărat."
    },
    {
     "id": "g5a-m3",
@@ -89370,7 +89836,11 @@ window.BANK = {
      "12"
     ],
     "a": 0,
-    "e": "7 continentale și 13 insulare."
+    "e": "Are 7 state continentale și 13 insulare: 7 + 13 = 20.",
+    "g": {
+     "1": "3 state are America de Nord: Canada, SUA și Mexic.",
+     "2": "12 state are America de Sud."
+    }
    },
    {
     "id": "g5a-m4",
@@ -89379,7 +89849,8 @@ window.BANK = {
     "t": "tf",
     "q": "SUA sunt 50 de state independente.",
     "a": false,
-    "e": "Fals: e un singur stat, cu 50 de state federale."
+    "e": "Fals: e un singur stat, cu 50 de state federale.",
+    "g": "Statele federale au legi proprii, dar o singură armată, un singur președinte și un loc la ONU."
    },
    {
     "id": "g5a-m5",
@@ -89393,7 +89864,11 @@ window.BANK = {
      "Uruguay și Guyana, la Atlantic"
     ],
     "a": 1,
-    "e": "Bolivia și Paraguay."
+    "e": "Bolivia și Paraguay sunt în interiorul Americii de Sud, fără țărm la ocean.",
+    "g": {
+     "0": "Chile și Peru au țărm lung la Pacific.",
+     "2": "Uruguay și Guyana au ieșire la Atlantic. Caută în interiorul continentului."
+    }
    },
    {
     "id": "g5a-m6",
@@ -89402,7 +89877,8 @@ window.BANK = {
     "t": "tf",
     "q": "Canada este o monarhie constituțională.",
     "a": true,
-    "e": "Șeful statului e regele Regatului Unit, reprezentat de un guvernator general."
+    "e": "Șeful statului e regele Regatului Unit, reprezentat de un guvernator general.",
+    "g": "Canada are prim-ministru, dar șeful statului e regele Regatului Unit."
    },
    {
     "id": "g5a-1",
@@ -89417,7 +89893,12 @@ window.BANK = {
      "Rusia și Germania"
     ],
     "a": 1,
-    "e": "Spania și Portugalia au colonizat America Centrală și de Sud; britanicii și francezii au colonizat mai ales nordul."
+    "e": "Spania și Portugalia au colonizat America Centrală și de Sud; britanicii și francezii au colonizat mai ales nordul.",
+    "g": {
+     "0": "Britanicii și francezii au colonizat mai ales nordul.",
+     "2": "Aceste țări au avut puține teritorii în America. Gândește-te ce limbi se vorbesc acolo.",
+     "3": "Aceste țări au avut puține teritorii în America. Gândește-te ce limbi se vorbesc acolo."
+    }
    },
    {
     "id": "g5a-2",
@@ -89426,7 +89907,11 @@ window.BANK = {
     "t": "num",
     "q": "Un teritoriu de 1 500 000 km² a fost vândut cu 7 500 000 de dolari. Cât a costat un km²?",
     "a": 5,
-    "e": "7 500 000 : 1 500 000 = 5 dolari pe km²."
+    "e": "7 500 000 : 1 500 000 = 5 dolari pe km².",
+    "g": {
+     "0.2": "Ai împărțit invers. Prețul unui km² = prețul total împărțit la suprafață.",
+     "50": "Verifică zerourile: ambele numere au cinci zerouri la sfârșit, care se simplifică."
+    }
    },
    {
     "id": "g5a-3",
@@ -89441,7 +89926,11 @@ window.BANK = {
      "America Centrală"
     ],
     "a": 3,
-    "e": "E o insulă mare din Antilele Mari."
+    "e": "Cuba e o insulă mare din Antilele Mari, iar manualul include Antilele la America Centrală.",
+    "g": {
+     "0": "Cuba e aproape de Florida, dar manualul pune insulele din Caraibe în altă regiune.",
+     "1": "Cuba nu e la Pacific, ci în Marea Caraibilor."
+    }
    },
    {
     "id": "g5a-4",
@@ -89450,7 +89939,8 @@ window.BANK = {
     "t": "tf",
     "q": "Groenlanda este cel mai mare teritoriu autonom din lume.",
     "a": true,
-    "e": "Aparține Danemarcei."
+    "e": "Groenlanda aparține politic Danemarcei, dar se conduce în mare parte singură.",
+    "g": "Pare o țară, dar nu e independentă. Cui îi aparține politic?"
    },
    {
     "id": "g5a-5",
@@ -89476,7 +89966,7 @@ window.BANK = {
       "ieșire la trei oceane"
      ]
     ],
-    "e": "Particularități din manual."
+    "e": "Chile e lung și îngust, Bolivia are două capitale, Saint Kitts și Nevis e minuscul, iar Canada atinge trei oceane."
    },
    {
     "id": "g5a-6",
@@ -89491,7 +89981,12 @@ window.BANK = {
      "SUA"
     ],
     "a": 0,
-    "e": "Canada, cu aproape 10 milioane km²."
+    "e": "Canada, cu aproape 10 milioane km².",
+    "g": {
+     "1": "Brazilia e cea mai întinsă din America de Sud.",
+     "3": "SUA sunt foarte aproape, dar vecina din nord e puțin mai mare.",
+     "2": "Mexicul e mult mai mic decât vecinii din nord."
+    }
    },
    {
     "id": "g5a-7",
@@ -89524,7 +90019,12 @@ window.BANK = {
      "provincie a Canadei, la est"
     ],
     "a": 2,
-    "e": "Nu e independent."
+    "e": "Puerto Rico nu e stat independent: e un teritoriu asociat cu SUA.",
+    "g": {
+     "0": "Folosește dolarul american și nu e independent.",
+     "1": "Olandeze sunt alte insule din Caraibe, ca Aruba.",
+     "3": "Canada e departe. Puerto Rico e în Caraibe."
+    }
    }
   ],
   "unit": "geografie-7-u3"
@@ -89546,7 +90046,11 @@ window.BANK = {
      "regiune străbătută de multe cascade și repezișuri"
     ],
     "a": 0,
-    "e": "Râurile se varsă în lacuri sau se pierd în deșert."
+    "e": "Râurile se varsă în lacuri sau se pierd în deșert.",
+    "g": {
+     "1": "Fără ape curgătoare e regiunea areică. „Endo-” înseamnă înăuntru.",
+     "2": "Cascadele nu contează. „Endo-” înseamnă înăuntru: apa rămâne în interior."
+    }
    },
    {
     "id": "g3a-m2",
@@ -89577,7 +90081,8 @@ window.BANK = {
     "t": "tf",
     "q": "Amazonul este oficial cel mai lung fluviu din lume.",
     "a": false,
-    "e": "Fals: oficial e Nilul; Amazonul e al doilea."
+    "e": "Fals: oficial e Nilul; Amazonul e al doilea.",
+    "g": "Amazonul e primul ca debit și ca bazin. La lungime manualul îl pune pe locul al doilea."
    },
    {
     "id": "g3a-m4",
@@ -89591,7 +90096,11 @@ window.BANK = {
      "estuar, o gură largă de fluviu"
     ],
     "a": 0,
-    "e": "Pororoca face fluviul să pară că curge invers."
+    "e": "Pororoca face fluviul să pară că curge invers.",
+    "g": {
+     "1": "Gheizerul țâșnește din pământ, ca la Yellowstone.",
+     "2": "Estuarul e o gură largă de vărsare, nu un val."
+    }
    },
    {
     "id": "g3a-m5",
@@ -89605,7 +90114,11 @@ window.BANK = {
      "Arctic"
     ],
     "a": 1,
-    "e": "Columbia curge spre Pacific."
+    "e": "Columbia curge spre vest și se varsă în Oceanul Pacific.",
+    "g": {
+     "0": "Spre Atlantic curg fluviile de la est de Munții Stâncoși.",
+     "2": "Spre Oceanul Arctic curge Mackenzie."
+    }
    },
    {
     "id": "g3a-m6",
@@ -89619,7 +90132,11 @@ window.BANK = {
      "Colorado, spre Pacific"
     ],
     "a": 1,
-    "e": "Sfântul Laurențiu."
+    "e": "Fluviul Sfântul Laurențiu pornește din Marile Lacuri și ajunge în Oceanul Atlantic.",
+    "g": {
+     "0": "Mississippi curge spre sud, în Golful Mexic.",
+     "2": "Colorado e în vest, departe de Marile Lacuri."
+    }
    },
    {
     "id": "g3a-m7",
@@ -89628,7 +90145,8 @@ window.BANK = {
     "t": "tf",
     "q": "Marile Lacuri sunt lacuri sărate.",
     "a": false,
-    "e": "Fals: sunt lacuri de apă dulce, glaciare."
+    "e": "Fals: sunt lacuri de apă dulce, glaciare.",
+    "g": "Au fost săpate de ghețari și umplute cu apa lor. Gheața topită e dulce sau sărată?"
    },
    {
     "id": "g3a-1",
@@ -89643,7 +90161,12 @@ window.BANK = {
      "din Anzi"
     ],
     "a": 3,
-    "e": "Din Anzii Peruvieni."
+    "e": "Amazonul izvorăște din Anzii Peruvieni și traversează continentul spre est.",
+    "g": {
+     "0": "Apalașii sunt în estul Americii de Nord.",
+     "1": "Munții Stâncoși sunt în America de Nord.",
+     "2": "Din Podișul Guyanelor vin afluenți. Izvorul e în partea opusă vărsării."
+    }
    },
    {
     "id": "g3a-2",
@@ -89658,7 +90181,12 @@ window.BANK = {
      "Mackenzie"
     ],
     "a": 0,
-    "e": "Amazon, 6 400 km; urmează Mississippi-Missouri cu 5 971 km."
+    "e": "Amazon, 6 400 km; urmează Mississippi-Missouri cu 5 971 km.",
+    "g": {
+     "1": "Mississippi-Missouri e pe locul al doilea, cu 5 971 km.",
+     "2": "Acesta are sub 5 000 km. Primul trece de 6 000 km.",
+     "3": "Acesta are sub 5 000 km. Primul trece de 6 000 km."
+    }
    },
    {
     "id": "g3a-3",
@@ -89667,7 +90195,10 @@ window.BANK = {
     "t": "num",
     "q": "Bazinul unui fluviu se află între 5° lat. N și 20° lat. S. Pe câte grade de latitudine se extinde?",
     "a": 25,
-    "e": "Cele două valori sunt în emisfere diferite, deci le aduni: 5 + 20 = 25."
+    "e": "Cele două valori sunt în emisfere diferite, deci le aduni: 5 + 20 = 25.",
+    "g": {
+     "15": "Ai scăzut. Bazinul e de o parte și de alta a Ecuatorului, deci distanțele se adună."
+    }
    },
    {
     "id": "g3a-4",
@@ -89701,7 +90232,8 @@ window.BANK = {
     "t": "tf",
     "q": "Deșertul Atacama are caracter areic, cu un singur râu permanent.",
     "a": true,
-    "e": "Râul Loa; în rest, scurgere aproape inexistentă."
+    "e": "Râul Loa; în rest, scurgere aproape inexistentă.",
+    "g": "Areic înseamnă aproape fără scurgere. Un singur râu nu schimbă regula."
    },
    {
     "id": "g3a-6",
@@ -89716,7 +90248,12 @@ window.BANK = {
      "carstice și glaciare"
     ],
     "a": 2,
-    "e": "Glaciare (Marile Lacuri) și tectonice (Titicaca)."
+    "e": "Glaciare (Marile Lacuri) și tectonice (Titicaca).",
+    "g": {
+     "0": "Gândește-te la două exemple: Marile Lacuri, săpate de gheață, și Titicaca, din Anzi.",
+     "1": "Gândește-te la două exemple: Marile Lacuri, săpate de gheață, și Titicaca, din Anzi.",
+     "3": "Gândește-te la două exemple: Marile Lacuri, săpate de gheață, și Titicaca, din Anzi."
+    }
    },
    {
     "id": "g3a-7",
@@ -89734,7 +90271,7 @@ window.BANK = {
      "salare",
      "șoturi"
     ],
-    "e": "Șoturile sunt în Africa."
+    "e": "Titicaca e în Anzi, la circa 3 800 m. Lacurile sărate se numesc salare; șoturile sunt în Africa."
    },
    {
     "id": "g3a-8",
@@ -89749,7 +90286,12 @@ window.BANK = {
      "vulcanic, într-un crater"
     ],
     "a": 2,
-    "e": "Barajul Hoover, pe Colorado, a creat lacul."
+    "e": "Barajul Hoover, pe Colorado, a creat lacul.",
+    "g": {
+     "0": "Glaciare sunt Marile Lacuri. Aici cheia e cuvântul „baraj”.",
+     "1": "Tectonic e Titicaca. Aici cheia e cuvântul „baraj”.",
+     "3": "Nu e într-un crater. Cheia e cuvântul „baraj”."
+    }
    }
   ],
   "unit": "geografie-7-u3"
@@ -89771,7 +90313,11 @@ window.BANK = {
      "orașe lineare, de-a lungul unui drum"
     ],
     "a": 0,
-    "e": "Rețeaua geometrică seamănă cu o tablă de șah."
+    "e": "Rețeaua geometrică seamănă cu o tablă de șah.",
+    "g": {
+     "1": "Orașele-satelit sunt lângă un oraș mare. Aici contează desenul străzilor.",
+     "2": "Orașul linear se întinde pe un singur drum. Aici străzile se taie între ele."
+    }
    },
    {
     "id": "g7a-m2",
@@ -89780,7 +90326,8 @@ window.BANK = {
     "t": "tf",
     "q": "Orașele americane sunt în general foarte vechi, create în antichitate.",
     "a": false,
-    "e": "Fals: majoritatea au fost create de coloniști europeni."
+    "e": "Fals: majoritatea au fost create de coloniști europeni.",
+    "g": "Cele antice sunt în Europa și Asia. În America, cele mai multe au apărut după anul 1500."
    },
    {
     "id": "g7a-m3",
@@ -89794,7 +90341,11 @@ window.BANK = {
      "mahala"
     ],
     "a": 0,
-    "e": "Megalopolisul e o structură formată din mai multe metropole."
+    "e": "Megalopolisul e o structură formată din mai multe metropole.",
+    "g": {
+     "1": "Megalopolisul e făcut din mai multe metropole unite.",
+     "2": "Mahalaua e un cartier sărac."
+    }
    },
    {
     "id": "g7a-m4",
@@ -89803,7 +90354,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cele mai multe metropole americane sunt pe litoralul atlantic.",
     "a": true,
-    "e": "Porturile coloniale legate de Europa au crescut primele."
+    "e": "Porturile coloniale legate de Europa au crescut primele.",
+    "g": "Gândește-te pe ce coastă au ajuns primii coloniști veniți din Europa."
    },
    {
     "id": "g7a-m5",
@@ -89817,7 +90369,11 @@ window.BANK = {
      "Chicago și Pittsburgh"
     ],
     "a": 1,
-    "e": "Numele vine din Boston + Washington."
+    "e": "Numele vine din Boston + Washington.",
+    "g": {
+     "0": "Acesta e San-San, pe coasta pacifică.",
+     "2": "Acesta e Chipitts, lângă Marile Lacuri."
+    }
    },
    {
     "id": "g7a-m6",
@@ -89831,7 +90387,11 @@ window.BANK = {
      "barriadas"
     ],
     "a": 1,
-    "e": "Barrios și barriadas se folosesc în Venezuela, Peru, Chile."
+    "e": "Barrios și barriadas se folosesc în Venezuela, Peru, Chile.",
+    "g": {
+     "0": "Acesta e un cuvânt spaniol, din țările vecine. În Brazilia se vorbește portugheza.",
+     "2": "Acesta e un cuvânt spaniol, din țările vecine. În Brazilia se vorbește portugheza."
+    }
    },
    {
     "id": "g7a-1",
@@ -89846,7 +90406,12 @@ window.BANK = {
      "cel mai mare de pe Glob"
     ],
     "a": 3,
-    "e": "83% în America de Nord, 81% în America Centrală și de Sud."
+    "e": "83% în America de Nord, 81% în America Centrală și de Sud.",
+    "g": {
+     "0": "Africa are cel mai mic grad de urbanizare. În America, peste 80% dintre oameni stau la oraș.",
+     "1": "Africa are cel mai mic grad de urbanizare. În America, peste 80% dintre oameni stau la oraș.",
+     "2": "Asia e mult mai puțin urbanizată. În America, peste 80% dintre oameni stau la oraș."
+    }
    },
    {
     "id": "g7a-2",
@@ -89899,7 +90464,8 @@ window.BANK = {
     "t": "tf",
     "q": "Boswash e cel mai vechi megalopolis din lume și se află pe litoralul pacific.",
     "a": false,
-    "e": "Fals: e pe litoralul atlantic al SUA."
+    "e": "Fals: e pe litoralul atlantic al SUA.",
+    "g": "Partea cu vechimea e bună. Verifică pe ce coastă sunt Boston și Washington."
    },
    {
     "id": "g7a-5",
@@ -89914,7 +90480,12 @@ window.BANK = {
      "Boswash, pe coasta atlantică"
     ],
     "a": 0,
-    "e": "În jurul capitalei Argentinei."
+    "e": "În jurul capitalei Argentinei.",
+    "g": {
+     "1": "San-San e în SUA, în California.",
+     "2": "Chipitts e în SUA, lângă Marile Lacuri.",
+     "3": "Boswash e în SUA, pe coasta atlantică."
+    }
    },
    {
     "id": "g7a-6",
@@ -89923,7 +90494,11 @@ window.BANK = {
     "t": "num",
     "q": "Un oraș are 900 000 de locuitori pe 300 km². Care e densitatea medie, în loc./km²?",
     "a": 3000,
-    "e": "900 000 : 300 = 3 000."
+    "e": "900 000 : 300 = 3 000 loc./km².",
+    "g": {
+     "300": "Verifică zerourile: 900 000 : 300. Taie câte două zerouri de la fiecare.",
+     "30000": "Ai un zero în plus. Taie câte două zerouri de la fiecare număr, apoi împarte."
+    }
    },
    {
     "id": "g7a-7",
@@ -89938,7 +90513,12 @@ window.BANK = {
      "ferestrele, mereu lipsă"
     ],
     "a": 2,
-    "e": "De aceea condițiile de viață sunt grele."
+    "e": "Lipsesc electricitatea, canalizarea și apa curentă, de aceea condițiile de viață sunt grele.",
+    "g": {
+     "0": "Casele au așa ceva, chiar dacă sunt improvizate. Lipsesc rețelele: gândește-te ce vine prin țevi și fire.",
+     "1": "Casele au așa ceva, chiar dacă sunt improvizate. Lipsesc rețelele: gândește-te ce vine prin țevi și fire.",
+     "3": "Casele au așa ceva, chiar dacă sunt improvizate. Lipsesc rețelele: gândește-te ce vine prin țevi și fire."
+    }
    },
    {
     "id": "g7a-8",
@@ -89947,7 +90527,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ariile metropolitane apar când localitățile din jurul unei metropole se dezvoltă odată cu ea.",
     "a": true,
-    "e": "Exemplu: aria din jurul Bostonului."
+    "e": "Exemplu: aria din jurul Bostonului.",
+    "g": "Gândește-te la un oraș mare și la localitățile de lângă el: cresc împreună și se leagă."
    }
   ],
   "unit": "geografie-7-u3"
@@ -89969,7 +90550,11 @@ window.BANK = {
      "America Centrală"
     ],
     "a": 2,
-    "e": "America Centrală, cu un istm și numeroase insule, e puntea dintre ele."
+    "e": "America Centrală, cu un istm și numeroase insule, e puntea dintre ele.",
+    "g": {
+     "0": "Bering desparte America de Nord de Asia.",
+     "1": "Drake desparte America de Sud de Antarctica."
+    }
    },
    {
     "id": "g1a-m2",
@@ -89978,7 +90563,8 @@ window.BANK = {
     "t": "tf",
     "q": "Uscatul american se află în întregime în emisfera nordică.",
     "a": false,
-    "e": "Fals: America de Sud e în mare parte în emisfera sudică; uscatul american se întinde în ambele emisfere latitudinale."
+    "e": "Fals: America de Sud e în mare parte în emisfera sudică; uscatul american se întinde în ambele emisfere latitudinale.",
+    "g": "America de Nord e toată la nord de Ecuator. America de Sud e însă tăiată de el."
    },
    {
     "id": "g1a-m3",
@@ -90018,7 +90604,11 @@ window.BANK = {
      "atoli coraligeni din Oceanul Pacific"
     ],
     "a": 0,
-    "e": "Cuba și Hispaniola sunt cele mai mari insule dintre ele."
+    "e": "Cuba și Hispaniola sunt cele mai mari insule dintre ele.",
+    "g": {
+     "1": "Mici și vulcanice sunt mai ales Antilele Mici.",
+     "2": "Antilele sunt în Marea Caraibilor, nu în Pacific."
+    }
    },
    {
     "id": "g1a-m5",
@@ -90027,7 +90617,8 @@ window.BANK = {
     "t": "tf",
     "q": "Țărmurile Americii de Sud sunt mai crestate decât cele ale Americii de Nord.",
     "a": false,
-    "e": "Fals: America de Nord are țărmurile adânc crestate."
+    "e": "Fals: America de Nord are țărmurile adânc crestate.",
+    "g": "Uită-te pe hartă la nordul Canadei: golfuri, insule, peninsule. Compară cu America de Sud."
    },
    {
     "id": "g1a-m6",
@@ -90041,7 +90632,11 @@ window.BANK = {
      "Magellan"
     ],
     "a": 0,
-    "e": "Strâmtoarea Bering; Drake desparte America de Sud de Antarctica."
+    "e": "Strâmtoarea Bering; Drake desparte America de Sud de Antarctica.",
+    "g": {
+     "1": "Drake e în sud, spre Antarctica.",
+     "2": "Magellan e în sudul Americii de Sud, lângă Țara de Foc."
+    }
    },
    {
     "id": "g1a-1",
@@ -90056,7 +90651,12 @@ window.BANK = {
      "al patrulea"
     ],
     "a": 1,
-    "e": "Are 24,2 mil. km², după Asia și Africa."
+    "e": "Are 24,2 mil. km², după Asia și Africa.",
+    "g": {
+     "0": "Pe primul loc e Asia.",
+     "2": "Pe locul al doilea e Africa.",
+     "3": "Pe locul al patrulea e America de Sud."
+    }
    },
    {
     "id": "g1a-2",
@@ -90065,7 +90665,8 @@ window.BANK = {
     "t": "tf",
     "q": "Uscatul american se desfășoară pe lungimea meridianelor, de la Oceanul Arctic până lângă Antarctica.",
     "a": true,
-    "e": "De aceea întâlnești multe zone de climă."
+    "e": "De aceea întâlnești multe zone de climă.",
+    "g": "Uită-te pe hartă: America e lungă de la nord la sud, nu de la est la vest."
    },
    {
     "id": "g1a-3",
@@ -90080,7 +90681,12 @@ window.BANK = {
      "Capul Pariñas"
     ],
     "a": 1,
-    "e": "Capul Froward, la 53°53′ lat. S, în Chile."
+    "e": "Capul Froward, la 53°53′ lat. S, în Chile.",
+    "g": {
+     "0": "Capul Branco e punctul cel mai estic, în Brazilia.",
+     "2": "Capul Gallinas e punctul cel mai nordic.",
+     "3": "Capul Pariñas e punctul cel mai vestic."
+    }
    },
    {
     "id": "g1a-4",
@@ -90089,7 +90695,10 @@ window.BANK = {
     "t": "num",
     "q": "Capul Pariñas e la 81° long. V, iar Capul Branco la 35° long. V (rotunjit). Pe câte grade de longitudine se întinde America de Sud?",
     "a": 46,
-    "e": "Sunt în aceeași emisferă, deci scazi: 81 − 35 = 46 de grade."
+    "e": "Sunt în aceeași emisferă, deci scazi: 81 − 35 = 46 de grade.",
+    "g": {
+     "116": "Ai adunat. Ambele puncte sunt la vest de Greenwich, deci se scade."
+    }
    },
    {
     "id": "g1a-5",
@@ -90122,7 +90731,12 @@ window.BANK = {
      "Americii de Nord"
     ],
     "a": 3,
-    "e": "Aparține Americii de Nord; politic, e teritoriu autonom al Danemarcei."
+    "e": "Aparține Americii de Nord; politic, e teritoriu autonom al Danemarcei.",
+    "g": {
+     "0": "Politic, da: aparține Danemarcei. Întrebarea e despre așezarea pe hartă.",
+     "1": "Uită-te lângă ce uscat se află: Canada e foarte aproape.",
+     "2": "Uită-te lângă ce uscat se află: Canada e foarte aproape."
+    }
    },
    {
     "id": "g1a-7",
@@ -90140,7 +90754,7 @@ window.BANK = {
       "America de Sud și Antarctica"
      ]
     ],
-    "e": "Bering e în nord, Drake în sud."
+    "e": "Bering e în nord, între America și Asia. Drake e în sud, între America și Antarctica."
    },
    {
     "id": "g1a-8",
@@ -90149,7 +90763,8 @@ window.BANK = {
     "t": "tf",
     "q": "Strâmtoarea Drake separă America de Sud de Africa.",
     "a": false,
-    "e": "Fals: o separă de Antarctica."
+    "e": "Fals: Strâmtoarea Drake separă America de Sud de Antarctica.",
+    "g": "Între America de Sud și Africa e tot Oceanul Atlantic. Strâmtoarea Drake e în sud."
    }
   ],
   "unit": "geografie-7-u3"
@@ -90171,7 +90786,11 @@ window.BANK = {
      "Montréal"
     ],
     "a": 1,
-    "e": "Ottawa; Toronto e cel mai mare oraș."
+    "e": "Capitala e Ottawa, iar Toronto e cel mai mare oraș.",
+    "g": {
+     "0": "Acesta e un oraș mai mare, dar nu capitala. Capitala e între zona engleză și cea franceză.",
+     "2": "Acesta e un oraș mai mare, dar nu capitala. Capitala e între zona engleză și cea franceză."
+    }
    },
    {
     "id": "gre-m2",
@@ -90180,7 +90799,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cel mai întins stat american este Canada.",
     "a": true,
-    "e": "Aproape 10 milioane km²."
+    "e": "Canada are aproape 10 milioane km².",
+    "g": "SUA și Canada sunt aproape egale. Verifică cele două suprafețe."
    },
    {
     "id": "gre-m3",
@@ -90194,7 +90814,11 @@ window.BANK = {
      "SUA"
     ],
     "a": 2,
-    "e": "SUA, cu peste 330 de milioane."
+    "e": "SUA au peste 330 de milioane de locuitori.",
+    "g": {
+     "0": "Brazilia e pe locul al doilea.",
+     "1": "Mexicul e pe locul al treilea."
+    }
    },
    {
     "id": "gre-m4",
@@ -90203,7 +90827,8 @@ window.BANK = {
     "t": "tf",
     "q": "Chile e un stat alungit între Anzi și Pacific.",
     "a": true,
-    "e": "Aceasta îi dă forma îngustă."
+    "e": "Anzii și Pacificul îl închid de o parte și de alta, de aceea e lung și îngust.",
+    "g": "Uită-te pe hartă: ce are la est și ce are la vest?"
    },
    {
     "id": "gre-1",
@@ -90218,7 +90843,12 @@ window.BANK = {
      "Aconcagua"
     ],
     "a": 3,
-    "e": "Aconcagua, în Anzi, în Argentina."
+    "e": "Aconcagua, în Anzi, în Argentina.",
+    "g": {
+     "0": "Denali e cel mai înalt din America de Nord.",
+     "1": "Acesta e un vulcan din Ecuador, tot în Anzi, dar mai scund.",
+     "2": "Acesta e un vulcan din Ecuador, tot în Anzi, dar mai scund."
+    }
    },
    {
     "id": "gre-2",
@@ -90244,7 +90874,7 @@ window.BANK = {
       "Caracas"
      ]
     ],
-    "e": "Capitale cerute la test."
+    "e": "Atenție la perechile înșelătoare: capitala Canadei nu e Toronto, iar a SUA nu e New York."
    },
    {
     "id": "gre-3",
@@ -90259,7 +90889,12 @@ window.BANK = {
      "Amazon"
     ],
     "a": 1,
-    "e": "Fluviul Sfântul Laurențiu."
+    "e": "Sfântul Laurențiu pornește din Marile Lacuri și ajunge în Oceanul Atlantic.",
+    "g": {
+     "0": "Mississippi curge spre sud, în Golful Mexic.",
+     "2": "Colorado e în vest, departe de Marile Lacuri.",
+     "3": "Amazonul e în America de Sud."
+    }
    },
    {
     "id": "gre-4",
@@ -90268,7 +90903,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lacul Titicaca e cel mai înalt lac navigabil din lume.",
     "a": true,
-    "e": "Se află la circa 3 800 m, în Anzi."
+    "e": "Se află la circa 3 800 m, în Anzi.",
+    "g": "Marile Lacuri sunt mai mari, dar sunt jos. Aici contează altitudinea."
    },
    {
     "id": "gre-5",
@@ -90286,7 +90922,7 @@ window.BANK = {
      "spaniolă",
      "franceză"
     ],
-    "e": "Portugheza doar în Brazilia."
+    "e": "În Brazilia se vorbește portugheza, iar în Mexic spaniola, limbile foștilor colonizatori."
    },
    {
     "id": "gre-6",
@@ -90301,7 +90937,12 @@ window.BANK = {
      "din megalopolisul brazilian"
     ],
     "a": 2,
-    "e": "Boswash: Boston–Washington."
+    "e": "Boswash se întinde de la Boston la Washington și cuprinde și New York.",
+    "g": {
+     "0": "Chipitts e lângă Marile Lacuri, între Chicago și Pittsburgh.",
+     "1": "San-San e pe coasta pacifică, în California.",
+     "3": "Acesta e în Brazilia. Orașele din întrebare sunt în SUA."
+    }
    },
    {
     "id": "gre-7",
@@ -90310,7 +90951,12 @@ window.BANK = {
     "t": "num",
     "q": "Câte state are America de Sud?",
     "a": 12,
-    "e": "Sunt 12 state."
+    "e": "America de Sud are 12 state independente. Guyana Franceză nu e stat, ci teritoriu al Franței.",
+    "g": {
+     "20": "20 de state are America Centrală.",
+     "3": "3 state are America de Nord.",
+     "13": "Poate ai numărat și Guyana Franceză. Ea nu e stat: aparține Franței."
+    }
    },
    {
     "id": "gre-8",
@@ -90319,7 +90965,8 @@ window.BANK = {
     "t": "tf",
     "q": "Nicaragua e un stat din America Centrală.",
     "a": true,
-    "e": "Se află pe istm."
+    "e": "Nicaragua se află pe istmul care leagă cele două Americi.",
+    "g": "Poate te-ai gândit la America de Sud. Caută Nicaragua pe istm, între Honduras și Costa Rica."
    }
   ],
   "unit": "geografie-7-u3"
@@ -90341,7 +90988,11 @@ window.BANK = {
      "Pangeea de Nord"
     ],
     "a": 0,
-    "e": "America de Sud provine din Gondwana, America de Nord din Laurasia."
+    "e": "America de Sud provine din Gondwana, America de Nord din Laurasia.",
+    "g": {
+     "1": "Din Laurasia, continentul nordic, provine America de Nord.",
+     "2": "Pangeea era uscatul întreg, înainte să se rupă în două."
+    }
    },
    {
     "id": "g2a-m2",
@@ -90350,7 +91001,8 @@ window.BANK = {
     "t": "tf",
     "q": "În estul continentelor americane se află vulcani activi, la fel ca în vest.",
     "a": false,
-    "e": "Fals: vulcanii sunt în vest, unde plăcile se ciocnesc."
+    "e": "Fals: vulcanii sunt în vest, unde plăcile se ciocnesc.",
+    "g": "În est sunt munți vechi și tociți. Vulcanii apar unde o placă alunecă sub alta."
    },
    {
     "id": "g2a-m3",
@@ -90364,7 +91016,11 @@ window.BANK = {
      "în Patagonia, în sudul Americii de Sud"
     ],
     "a": 0,
-    "e": "Groenlanda are o calotă glaciară cu grosimi de peste 3 000 m în unele locuri."
+    "e": "Groenlanda are o calotă glaciară cu grosimi de peste 3 000 m în unele locuri.",
+    "g": {
+     "1": "Aici sunt ghețari doar în munți. O calotă acoperă aproape tot uscatul.",
+     "2": "Aici sunt ghețari doar în munți. O calotă acoperă aproape tot uscatul."
+    }
    },
    {
     "id": "g2a-m4",
@@ -90378,7 +91034,11 @@ window.BANK = {
      "Câmpia La Plata"
     ],
     "a": 1,
-    "e": "Câmpia Amazonului, în America de Sud."
+    "e": "Câmpia Amazonului, din America de Sud, e cea mai mare câmpie de pe Glob.",
+    "g": {
+     "0": "Câmpia Mississippi e cea mai mare din America de Nord.",
+     "2": "Câmpia La Plata e mare, dar mai mică decât vecina din nord, de la Ecuator."
+    }
    },
    {
     "id": "g2a-m5",
@@ -90392,7 +91052,11 @@ window.BANK = {
      "Chimborazo"
     ],
     "a": 1,
-    "e": "Denali (McKinley), 6 190 m, în Munții Alaska."
+    "e": "Denali (McKinley), 6 190 m, în Munții Alaska.",
+    "g": {
+     "0": "Aconcagua e cel mai înalt din America de Sud.",
+     "2": "Chimborazo e un vulcan din Ecuador, în Anzi."
+    }
    },
    {
     "id": "g2a-m6",
@@ -90401,7 +91065,8 @@ window.BANK = {
     "t": "tf",
     "q": "Anzii sunt un lanț muntos tânăr, cu vulcani activi.",
     "a": true,
-    "e": "Fac parte din Cercul de Foc al Pacificului."
+    "e": "Fac parte din Cercul de Foc al Pacificului.",
+    "g": "Un munte tânăr e înalt și ascuțit și încă se ridică. Anzii au și vulcani care fumegă."
    },
    {
     "id": "g2a-1",
@@ -90416,7 +91081,12 @@ window.BANK = {
      "apar munți tineri, vulcani și cutremure"
     ],
     "a": 3,
-    "e": "Acest proces se numește subducție."
+    "e": "Acest proces se numește subducție.",
+    "g": {
+     "0": "Câmpiile sunt în partea opusă, spre Atlantic.",
+     "1": "Calotele țin de frig, nu de plăci.",
+     "2": "Erodarea face munții mai mici, dar aici plăcile îi ridică."
+    }
    },
    {
     "id": "g2a-2",
@@ -90451,7 +91121,8 @@ window.BANK = {
     "t": "tf",
     "q": "Asimetria altitudinală înseamnă că marile înălțimi sunt concentrate pe țărmul Pacificului.",
     "a": true,
-    "e": "Așa sunt Cordilierii și Anzii."
+    "e": "Așa sunt Cordilierii și Anzii.",
+    "g": "Desparte cuvintele: „altitudinală” ține de înălțime, „asimetrie” înseamnă că o parte e altfel decât cealaltă."
    },
    {
     "id": "g2a-4",
@@ -90466,7 +91137,12 @@ window.BANK = {
      "un arc insular format de vulcani din Pacific"
     ],
     "a": 0,
-    "e": "Au sub 2 000 m și n-au vulcani."
+    "e": "Au sub 2 000 m și n-au vulcani.",
+    "g": {
+     "1": "Tineri și cu vulcani sunt munții din vest. Apalașii sunt în est.",
+     "2": "Podișurile dintre cordilieri sunt în vest. Apalașii sunt în est.",
+     "3": "Un arc de insule vulcanice sunt Aleutinele."
+    }
    },
    {
     "id": "g2a-5",
@@ -90481,7 +91157,12 @@ window.BANK = {
      "Preriilor"
     ],
     "a": 2,
-    "e": "Altiplano, în America de Sud."
+    "e": "Altiplano, în America de Sud.",
+    "g": {
+     "0": "Acest podiș e în America de Nord. Numele căutat începe cu „alti-”, de la altitudine.",
+     "1": "Acest podiș e în America de Nord. Numele căutat începe cu „alti-”, de la altitudine.",
+     "3": "Acest podiș e în America de Nord. Numele căutat începe cu „alti-”, de la altitudine."
+    }
    },
    {
     "id": "g2a-6",
@@ -90514,7 +91195,12 @@ window.BANK = {
      "prin cutremure"
     ],
     "a": 2,
-    "e": "Ghețarii au săpat văi pe care apoi marea le-a umplut."
+    "e": "Ghețarii au săpat văi pe care apoi marea le-a umplut.",
+    "g": {
+     "0": "Asta schimbă muntele, dar nu sapă văi adânci în formă de U.",
+     "3": "Asta schimbă muntele, dar nu sapă văi adânci în formă de U.",
+     "1": "Vântul lucrează mai ales în deșert. Labradorul a fost acoperit de altceva."
+    }
    },
    {
     "id": "g2a-8",
@@ -90523,7 +91209,12 @@ window.BANK = {
     "t": "num",
     "q": "Un vulcan are 5 636 m, iar altul 5 426 m. Cu câți metri e mai înalt primul?",
     "a": 210,
-    "e": "5 636 − 5 426 = 210 m."
+    "e": "5 636 − 5 426 = 210 m.",
+    "g": {
+     "11062": "Ai adunat. „Cu cât e mai înalt” cere o diferență.",
+     "110": "Verifică scăderea la sute: 5 636 − 5 426.",
+     "310": "Verifică scăderea la sute: 5 636 − 5 426."
+    }
    }
   ],
   "unit": "geografie-7-u3"
@@ -90545,7 +91236,11 @@ window.BANK = {
      "continentul alb"
     ],
     "a": 1,
-    "e": "Opusă Arcticii."
+    "e": "„Anti-” înseamnă opus: Antarctica e opusă Arcticii, zona din jurul Polului Nord.",
+    "g": {
+     "0": "Pinguinii trăiesc aici, dar numele e mai vechi decât descoperirea lor. Desparte: „anti-” + „arctica”.",
+     "2": "Așa i se mai spune, din cauza gheții. Numele vine însă de la „anti-”."
+    }
    },
    {
     "id": "g5o-m2",
@@ -90554,7 +91249,8 @@ window.BANK = {
     "t": "tf",
     "q": "Expedițiile polare au loc mai ales în decembrie și ianuarie.",
     "a": true,
-    "e": "Atunci e vară în emisfera sudică."
+    "e": "În decembrie și ianuarie e vară în emisfera sudică, deci zilele sunt lungi și e mai puțin frig.",
+    "g": "La noi e iarnă atunci. În emisfera sudică anotimpurile sunt invers."
    },
    {
     "id": "g5o-m3",
@@ -90568,7 +91264,11 @@ window.BANK = {
      "Ernest Shackleton"
     ],
     "a": 0,
-    "e": "Amundsen, în 1911."
+    "e": "Amundsen a ajuns la Polul Sud în 1911, înaintea lui Scott.",
+    "g": {
+     "1": "Scott a ajuns și el, dar la câteva săptămâni după primul.",
+     "2": "Shackleton a condus alte expediții, fără să ajungă la pol."
+    }
    },
    {
     "id": "g5o-m4",
@@ -90582,16 +91282,21 @@ window.BANK = {
      "calota glaciară"
     ],
     "a": 2,
-    "e": "Calota glaciară."
+    "e": "Calota glaciară acoperă aproximativ 98% din continent.",
+    "g": {
+     "0": "Tundra are mușchi și licheni și e în nordul Europei, Asiei și Americii.",
+     "1": "Copacii nu pot crește aici: e prea frig."
+    }
    },
    {
     "id": "g5o-m5",
     "at": "natura",
     "sec": "natura",
     "t": "tf",
-    "q": "Erebus este singurul vulcan activ din Antarctica.",
+    "q": "Erebus este un vulcan activ din Antarctica.",
     "a": true,
-    "e": "3 794 m, în ghețarul de șelf Ross."
+    "e": "Erebus are 3 794 m și e cel mai sudic vulcan activ de pe Terra.",
+    "g": "Pare ciudat un vulcan printre ghețuri, dar căldura lui vine din adâncul Pământului."
    },
    {
     "id": "g5o-m6",
@@ -90605,7 +91310,11 @@ window.BANK = {
      "Tratatul din Trianon, din 1920"
     ],
     "a": 1,
-    "e": "Tratatul Antarctic (1959)."
+    "e": "Tratatul Antarctic, din 1959, păstrează continentul pentru cercetare pașnică.",
+    "g": {
+     "0": "Tratatul de la Roma a creat Comunitatea Economică Europeană.",
+     "2": "Tratatul de la Trianon a stabilit granițele Ungariei."
+    }
    },
    {
     "id": "g5o-m7",
@@ -90614,7 +91323,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Antarctida există populație permanentă.",
     "a": false,
-    "e": "Doar cercetători, temporar."
+    "e": "Fals: aici stau doar cercetători, temporar, în stații.",
+    "g": "Sunt oameni acolo, dar nu rămân toată viața. Cine merge și de ce?"
    },
    {
     "id": "g5o-1",
@@ -90629,7 +91339,12 @@ window.BANK = {
      "Aristotel"
     ],
     "a": 0,
-    "e": "Emil Racoviță, naturalistul expediției „Belgica”; la bord era și Amundsen."
+    "e": "Emil Racoviță, naturalistul expediției „Belgica”; la bord era și Amundsen.",
+    "g": {
+     "1": "Amundsen era și el la bord, dar nu singur.",
+     "2": "Dumont d'Urville a ajuns acolo cu aproape 60 de ani mai devreme.",
+     "3": "Aristotel a trăit în Antichitate și doar și-a imaginat un continent sudic."
+    }
    },
    {
     "id": "g5o-2",
@@ -90651,7 +91366,7 @@ window.BANK = {
       "ajunge la Polul Sud geografic"
      ]
     ],
-    "e": "Fapte din cronologia lecției."
+    "e": "Bellingshausen și Lazarev au înconjurat continentul, d'Urville a debarcat, iar Amundsen a ajuns la pol."
    },
    {
     "id": "g5o-3",
@@ -90666,7 +91381,12 @@ window.BANK = {
      "aisberguri"
     ],
     "a": 3,
-    "e": "Aisberguri."
+    "e": "Se numesc aisberguri: plutesc în ocean, iar cea mai mare parte e sub apă.",
+    "g": {
+     "0": "Gheizerele sunt izvoare fierbinți care țâșnesc.",
+     "1": "Favelas sunt cartiere sărace din Brazilia.",
+     "2": "Wadi-urile sunt văi seci din deșert."
+    }
    },
    {
     "id": "g5o-4",
@@ -90693,7 +91413,12 @@ window.BANK = {
     "t": "num",
     "q": "La o stație, luna cea mai caldă are −10 °C și cea mai rece −45 °C. Care e amplitudinea termică anuală, în °C?",
     "a": 35,
-    "e": "−10 − (−45) = 35."
+    "e": "Scazi minima din maximă: −10 − (−45) = 35 °C.",
+    "g": {
+     "55": "Ai adunat cele două valori. Amplitudinea e distanța dintre ele pe termometru.",
+     "-55": "Ai adunat cele două valori. Amplitudinea e distanța dintre ele pe termometru.",
+     "-35": "Numărul e bun, dar amplitudinea nu poate fi negativă. Scade minima din maximă."
+    }
    },
    {
     "id": "g5o-6",
@@ -90708,7 +91433,12 @@ window.BANK = {
      "arbuști cu flori mici"
     ],
     "a": 1,
-    "e": "Organisme simple."
+    "e": "Rezistă doar organisme simple: alge, mușchi și licheni.",
+    "g": {
+     "0": "Rădăcinile nu au unde crește: solul e înghețat sau sub gheață.",
+     "3": "Rădăcinile nu au unde crește: solul e înghețat sau sub gheață.",
+     "2": "Savana e în zona caldă. Aici rezistă doar plante foarte mici și simple."
+    }
    },
    {
     "id": "g5o-7",
@@ -90717,7 +91447,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Antarctica se desfășoară activități economice intense, de exploatare a subsolului.",
     "a": false,
-    "e": "Tratatul Antarctic le interzice: doar cercetare pașnică."
+    "e": "Fals: Tratatul Antarctic interzice exploatarea. E permisă doar cercetarea pașnică.",
+    "g": "În subsol sunt bogății, dar statele s-au înțeles să nu le atingă."
    },
    {
     "id": "g5o-8",
@@ -90732,7 +91463,12 @@ window.BANK = {
      "mediteraneană, cu veri uscate"
     ],
     "a": 0,
-    "e": "Polară: frig, precipitații de 50–200 mm/an, vânturi puternice."
+    "e": "Polară: frig, precipitații de 50–200 mm/an, vânturi puternice.",
+    "g": {
+     "1": "Aici nu există veri calde: gheața rămâne tot anul.",
+     "3": "Aici nu există veri calde: gheața rămâne tot anul.",
+     "2": "Clima ecuatorială e caldă și ploioasă. Antarctica e la Polul Sud."
+    }
    }
   ],
   "unit": "geografie-7-u4"
@@ -90754,7 +91490,11 @@ window.BANK = {
      "doar ghețari"
     ],
     "a": 2,
-    "e": "În insulele arctice sunt doar ghețari."
+    "e": "În insulele arctice sunt doar ghețari.",
+    "g": {
+     "0": "Tundra e mai la sud, pe continent. În insule e și mai frig.",
+     "1": "Taigaua are nevoie de veri mai blânde și e mult mai la sud."
+    }
    },
    {
     "id": "g5s-m2",
@@ -90763,7 +91503,8 @@ window.BANK = {
     "t": "tf",
     "q": "Taigaua e la sud de tundră și se întinde de la Ural la Marea Ohotsk.",
     "a": true,
-    "e": "E cea mai extinsă pădure din lume."
+    "e": "E cea mai extinsă pădure din lume.",
+    "g": "Mergând de la nord la sud: gheață, tundră, apoi pădurea de conifere."
    },
    {
     "id": "g5s-m3",
@@ -90777,7 +91518,11 @@ window.BANK = {
      "pe vârfurile Himalayei"
     ],
     "a": 0,
-    "e": "Au rădăcinile în aer la reflux."
+    "e": "Au rădăcinile în aer la reflux.",
+    "g": {
+     "1": "Mangrovele au nevoie de căldură.",
+     "2": "Mangrovele cresc cu rădăcinile în apă sărată, deci lângă mare."
+    }
    },
    {
     "id": "g5s-m4",
@@ -90792,7 +91537,12 @@ window.BANK = {
      "cămila bactriană"
     ],
     "a": 1,
-    "e": "Iacul, mamifer erbivor masiv."
+    "e": "Iacul e un erbivor masiv, cu blană groasă, bun pentru frigul de la altitudine.",
+    "g": {
+     "0": "Tigrul bengalez trăiește în jungla caldă din India.",
+     "2": "Ursul panda trăiește în pădurile de bambus.",
+     "3": "Cămila bactriană trăiește în deșertul temperat, cu două cocoașe."
+    }
    },
    {
     "id": "g5s-m5",
@@ -90801,7 +91551,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cămila bactriană trăiește în deșerturile tropicale.",
     "a": false,
-    "e": "Trăiește în deșertul temperat; nu e specifică celor tropicale."
+    "e": "Fals: cămila bactriană trăiește în deșertul temperat, unde iernile sunt reci.",
+    "g": "Cea cu o cocoașă, dromaderul, e la tropice. Bactriana are blană groasă: pentru ce iarnă?"
    },
    {
     "id": "g5s-m6",
@@ -90842,7 +91593,12 @@ window.BANK = {
      "pădure mediteraneană"
     ],
     "a": 1,
-    "e": "Taigaua siberiană."
+    "e": "Taigaua siberiană, pădure de conifere, e cea mai extinsă din lume.",
+    "g": {
+     "0": "Pădurea ecuatorială e în sud-est, unde e cald.",
+     "2": "Savana nu e pădure, ci ierburi cu arbori rari.",
+     "3": "Pădurea mediteraneană e în vest, pe suprafețe mici."
+    }
    },
    {
     "id": "g5s-2",
@@ -90851,7 +91607,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Peninsula Asia Mică se dezvoltă vegetație mediteraneană.",
     "a": true,
-    "e": "Așa și pe țărmul estic al Mării Mediterane."
+    "e": "Așa și pe țărmul estic al Mării Mediterane.",
+    "g": "Uită-te pe hartă ce mare e lângă Asia Mică."
    },
    {
     "id": "g5s-3",
@@ -90884,7 +91641,12 @@ window.BANK = {
      "din culoarea solului"
     ],
     "a": 1,
-    "e": "Clima și relieful (munți înalți, interior arid) schimbă vegetația."
+    "e": "Clima și relieful (munți înalți, interior arid) schimbă vegetația.",
+    "g": {
+     "0": "Oamenii schimbă vegetația, dar contrastele vin din natură.",
+     "2": "Oceanul contează, dar „doar” e prea puțin. Gândește-te la munții înalți.",
+     "3": "Culoarea solului e un efect, nu o cauză."
+    }
    },
    {
     "id": "g5s-5",
@@ -90893,7 +91655,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ursul panda e simbolul Chinei și mănâncă bambus.",
     "a": true,
-    "e": "Trăiește în pădurile de bambus din China."
+    "e": "Trăiește în pădurile de bambus din China.",
+    "g": "Panda pare carnivor, fiindcă e urs. Hrana lui e însă o plantă."
    },
    {
     "id": "g5s-6",
@@ -90934,7 +91697,12 @@ window.BANK = {
      "ierburi de stepă"
     ],
     "a": 0,
-    "e": "Rădăcinile ies din apă la reflux."
+    "e": "Rădăcinile ies din apă la reflux.",
+    "g": {
+     "1": "Coniferele cresc în taiga.",
+     "2": "Lichenii și mușchii cresc în tundră.",
+     "3": "Ierburile cresc în stepă. Mangrovele sunt arbori de pe țărm."
+    }
    },
    {
     "id": "g5s-8",
@@ -90943,7 +91711,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pe munți, vegetația se schimbă și pe verticală.",
     "a": true,
-    "e": "De aceea apar etaje de vegetație."
+    "e": "De aceea apar etaje de vegetație.",
+    "g": "Când urci, se face mai frig. Plantele rămân aceleași?"
    }
   ],
   "unit": "geografie-7-u1"
@@ -90965,7 +91734,11 @@ window.BANK = {
      "Hong Kong"
     ],
     "a": 1,
-    "e": "Beijing."
+    "e": "Capitala e Beijing. Shanghai e cel mai populat oraș.",
+    "g": {
+     "0": "Shanghai e cel mai populat oraș, nu capitala.",
+     "2": "Hong Kong e o regiune cu statut special."
+    }
    },
    {
     "id": "gch-m2",
@@ -90974,7 +91747,8 @@ window.BANK = {
     "t": "tf",
     "q": "Chang Jiang și Huang He izvorăsc din Podișul Tibet.",
     "a": true,
-    "e": "Și curg în întregime prin China."
+    "e": "Ambele izvorăsc din Podișul Tibet și curg în întregime prin China.",
+    "g": "Podișul Tibet are mulți ghețari. Mari fluvii ale Asiei pornesc de acolo."
    },
    {
     "id": "gch-m3",
@@ -90988,7 +91762,11 @@ window.BANK = {
      "iacul"
     ],
     "a": 1,
-    "e": "Ursul panda."
+    "e": "Ursul panda, care trăiește în pădurile de bambus, e simbolul Chinei.",
+    "g": {
+     "0": "Tigrul bengalez e legat de India.",
+     "2": "Iacul trăiește în Podișul Tibet, dar nu e simbolul țării."
+    }
    },
    {
     "id": "gch-m4",
@@ -91002,7 +91780,11 @@ window.BANK = {
      "Chongqing"
     ],
     "a": 0,
-    "e": "Shanghai."
+    "e": "Shanghai e cel mai populat, iar Beijing e capitala.",
+    "g": {
+     "1": "Beijing e capitala, dar alt oraș are mai mulți locuitori.",
+     "2": "Chongqing are o suprafață uriașă, dar manualul pune alt oraș pe primul loc."
+    }
    },
    {
     "id": "gch-m5",
@@ -91011,7 +91793,8 @@ window.BANK = {
     "t": "tf",
     "q": "Populația Chinei va scădea treptat în următorii ani.",
     "a": true,
-    "e": "1,312 mld. în 2050."
+    "e": "În 2050 se estimează 1,312 miliarde de locuitori, mai puțin decât azi.",
+    "g": "A crescut mult timp, dar acum se nasc mai puțini copii."
    },
    {
     "id": "gch-m6",
@@ -91020,7 +91803,8 @@ window.BANK = {
     "t": "tf",
     "q": "Economia Chinei e a doua din lume, după manual.",
     "a": true,
-    "e": "După SUA."
+    "e": "E pe locul doi, după economia SUA.",
+    "g": "Poate te-ai gândit la Japonia, care a fost pe locul acesta înainte."
    },
    {
     "id": "gch-1",
@@ -91035,7 +91819,12 @@ window.BANK = {
      "al patrulea"
     ],
     "a": 1,
-    "e": "După Federația Rusă."
+    "e": "China e pe locul doi, după Federația Rusă.",
+    "g": {
+     "0": "Pe primul loc e Federația Rusă, prin partea ei asiatică.",
+     "2": "Pe locul al treilea e India.",
+     "3": "China e mai mare de atât. Compară pe hartă cu India și Rusia."
+    }
    },
    {
     "id": "gch-2",
@@ -91050,7 +91839,12 @@ window.BANK = {
      "Rub al-Khali"
     ],
     "a": 2,
-    "e": "Taklamakan."
+    "e": "Taklamakan e în Depresiunea Tarim, închisă de munți înalți.",
+    "g": {
+     "0": "Gobi e mai la est, la granița cu Mongolia.",
+     "1": "Thar e la granița dintre India și Pakistan.",
+     "3": "Rub al-Khali e în Peninsula Arabia."
+    }
    },
    {
     "id": "gch-3",
@@ -91059,7 +91853,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cea mai mică altitudine a Chinei e în Depresiunea Turfan (−154 m).",
     "a": true,
-    "e": "Sub nivelul Oceanului Planetar."
+    "e": "Depresiunea Turfan coboară sub nivelul Oceanului Planetar.",
+    "g": "Pare ciudat lângă munți atât de înalți, dar unele depresiuni coboară sub nivelul mării."
    },
    {
     "id": "gch-4",
@@ -91086,7 +91881,11 @@ window.BANK = {
     "t": "num",
     "q": "Populația Chinei: 1 425,7 mil. loc., iar în 2050 va fi 1 312 mil. loc. Cu câte milioane scade (rotunjește la întreg)?",
     "a": 114,
-    "e": "1 425,7 − 1 312 = 113,7 ≈ 114."
+    "e": "1 425,7 − 1 312 = 113,7 ≈ 114.",
+    "g": {
+     "113": "Diferența e 113,7. La rotunjire, 7 zecimi duc numărul în sus.",
+     "2738": "Ai adunat. „Cu cât scade” cere o diferență."
+    }
    },
    {
     "id": "gch-6",
@@ -91112,7 +91911,7 @@ window.BANK = {
       "Palatul Potala"
      ]
     ],
-    "e": "Obiective turistice cunoscute."
+    "e": "Beijing are Orașul Interzis, Xi’an armata de teracotă, Lhasa Palatul Potala, iar Shanghai e poreclit „Parisul Estului”."
    },
    {
     "id": "gch-7",
@@ -91127,7 +91926,12 @@ window.BANK = {
      "turismul de ski"
     ],
     "a": 0,
-    "e": "Sericicultura."
+    "e": "Ocupația se numește sericicultură: din gogoșile viermilor se face mătasea.",
+    "g": {
+     "1": "Aceasta e o activitate modernă. „De milenii” înseamnă de mii de ani: gândește-te la Drumul Mătăsii.",
+     "2": "Aceasta e o activitate modernă. „De milenii” înseamnă de mii de ani: gândește-te la Drumul Mătăsii.",
+     "3": "Aceasta e o activitate modernă. „De milenii” înseamnă de mii de ani: gândește-te la Drumul Mătăsii."
+    }
    },
    {
     "id": "gch-8",
@@ -91136,7 +91940,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ursul panda trăiește în pădurile de bambus din sud-est.",
     "a": true,
-    "e": "Bambusul e hrana lui."
+    "e": "Panda mănâncă aproape numai bambus, deci trăiește acolo unde crește el.",
+    "g": "Unde crește hrana lui? Bambusul are nevoie de căldură și umezeală."
    }
   ],
   "unit": "geografie-7-u1"
@@ -91158,7 +91963,11 @@ window.BANK = {
      "subpolară, cu veri foarte reci"
     ],
     "a": 1,
-    "e": "Precipitații foarte reduse și diferențe mari între zi și noapte."
+    "e": "Precipitații foarte reduse și diferențe mari între zi și noapte.",
+    "g": {
+     "0": "Ecuatorială e Indonezia. În Arabia sunt deșerturi întinse.",
+     "2": "Subpolar e nordul Siberiei. În Arabia sunt deșerturi întinse."
+    }
    },
    {
     "id": "g4s-m2",
@@ -91167,7 +91976,8 @@ window.BANK = {
     "t": "tf",
     "q": "Clima ecuatorială din Indonezia are temperaturi ridicate tot anul.",
     "a": true,
-    "e": "Medii lunare de 25–27 °C și precipitații bogate."
+    "e": "Medii lunare de 25–27 °C și precipitații bogate.",
+    "g": "Ecuatorul trece prin Indonezia, deci nu există iarnă."
    },
    {
     "id": "g4s-m3",
@@ -91181,7 +91991,11 @@ window.BANK = {
      "Pamir e mai aproape de ocean"
     ],
     "a": 1,
-    "e": "Altitudinea face Pamirul mult mai rece."
+    "e": "Altitudinea face Pamirul mult mai rece.",
+    "g": {
+     "0": "Taklamakan e mai cald, dar întreabă-te ce îl face pe Pamir atât de rece.",
+     "2": "Amândouă sunt departe de ocean. Diferă înălțimea."
+    }
    },
    {
     "id": "g4s-m4",
@@ -91190,7 +92004,8 @@ window.BANK = {
     "t": "tf",
     "q": "Vara, musonul bate dinspre ocean spre uscat.",
     "a": true,
-    "e": "De la presiune ridicată (ocean) spre presiune scăzută (uscat)."
+    "e": "De la presiune ridicată (ocean) spre presiune scăzută (uscat).",
+    "g": "Vara uscatul e mai fierbinte decât oceanul. Aerul vine spre locul cu presiune mică."
    },
    {
     "id": "g4s-m5",
@@ -91204,7 +92019,11 @@ window.BANK = {
      "anotimp"
     ],
     "a": 2,
-    "e": "„Anotimp”, de unde „muson”."
+    "e": "„Mausin” înseamnă anotimp, iar de aici vine cuvântul „muson”.",
+    "g": {
+     "0": "Musonul e vânt, dar cuvântul arab înseamnă altceva: vântul se schimbă de două ori pe an.",
+     "1": "Musonul de vară aduce ploi, dar cuvântul arab înseamnă altceva: se schimbă de două ori pe an."
+    }
    },
    {
     "id": "g4s-m6",
@@ -91218,7 +92037,11 @@ window.BANK = {
      "Oceanul Indian și Asia de Sud și de Sud-Est"
     ],
     "a": 2,
-    "e": "Între Oceanul Indian și sudul și sud-estul Asiei."
+    "e": "Între Oceanul Indian și sudul și sud-estul Asiei.",
+    "g": {
+     "0": "Oceanul Arctic e rece. Musonii au nevoie de un ocean cald.",
+     "1": "Marea Mediterană e în vest. Gândește-te la India."
+    }
    },
    {
     "id": "g4s-1",
@@ -91233,7 +92056,12 @@ window.BANK = {
      "ecuatorială"
     ],
     "a": 3,
-    "e": "Ecuatorială: cald și ploios tot anul."
+    "e": "Ecuatorială: cald și ploios tot anul.",
+    "g": {
+     "0": "Tropicală aridă e Peninsula Arabia.",
+     "1": "Mediteraneană e vestul Turciei.",
+     "2": "Temperat-continentală e departe de Ecuator, cu ierni reci."
+    }
    },
    {
     "id": "g4s-2",
@@ -91242,7 +92070,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Asia nu există zonă de climă polară.",
     "a": false,
-    "e": "Fals: în insulele arctice clima e polară."
+    "e": "Fals: în insulele arctice clima e polară.",
+    "g": "Asia ajunge până dincolo de Cercul Polar de Nord."
    },
    {
     "id": "g4s-3",
@@ -91301,7 +92130,12 @@ window.BANK = {
      "nu are presiune"
     ],
     "a": 2,
-    "e": "Uscatul se încălzește, aerul urcă, presiunea scade."
+    "e": "Uscatul se încălzește, aerul urcă, presiunea scade.",
+    "g": {
+     "0": "Ridicată e iarna, când uscatul e rece și aerul coboară.",
+     "1": "Uscatul se încălzește mai repede decât oceanul, deci presiunile diferă.",
+     "3": "Aerul apasă mereu. Când e cald, urcă și apasă mai puțin."
+    }
    },
    {
     "id": "g4s-6",
@@ -91310,7 +92144,8 @@ window.BANK = {
     "t": "tf",
     "q": "Musonul de iarnă bate dinspre ocean spre uscat și aduce ploi.",
     "a": false,
-    "e": "Fals: bate dinspre uscat spre ocean, e uscat, iarna e secetă."
+    "e": "Fals: bate dinspre uscat spre ocean, e uscat, iarna e secetă.",
+    "g": "Ai descris musonul de vară. Iarna sensul se inversează."
    },
    {
     "id": "g4s-7",
@@ -91325,7 +92160,12 @@ window.BANK = {
      "tot timpul anului"
     ],
     "a": 0,
-    "e": "Aprilie – octombrie."
+    "e": "Musonul de vară bate din aprilie până în octombrie și aduce ploi.",
+    "g": {
+     "1": "Atunci bate musonul de iarnă, uscat.",
+     "2": "Ține mai mult: aproape jumătate de an.",
+     "3": "Musonul își schimbă direcția de două ori pe an."
+    }
    },
    {
     "id": "g4s-8",
@@ -91365,7 +92205,11 @@ window.BANK = {
      "plecarea tuturor oamenilor din țară"
     ],
     "a": 0,
-    "e": "Migrare de la sate la orașe."
+    "e": "Exodul rural înseamnă plecarea multor oameni de la sate la orașe.",
+    "g": {
+     "1": "„Exod” înseamnă plecare. De unde pleacă oamenii?",
+     "2": "Oamenii pleacă din sate, dar rămân, de obicei, în țară."
+    }
    },
    {
     "id": "gac-m2",
@@ -91374,7 +92218,8 @@ window.BANK = {
     "t": "tf",
     "q": "În India, circa 15% din populație trăiește în sărăcie.",
     "a": true,
-    "e": "Conform manualului."
+    "e": "Cifra de 15% e din manual. La o populație atât de mare, înseamnă circa 200 de milioane de oameni.",
+    "g": "India are o economie care crește repede, dar nu toți câștigă la fel."
    },
    {
     "id": "gac-m3",
@@ -91388,7 +92233,11 @@ window.BANK = {
      "Arabia Saudită și Iran"
     ],
     "a": 1,
-    "e": "Kashmir e disputat de India și Pakistan."
+    "e": "Kashmir e disputat de India și Pakistan.",
+    "g": {
+     "0": "Kashmir e în Himalaya, la granița altor două state.",
+     "2": "Kashmir e în Himalaya, la granița altor două state."
+    }
    },
    {
     "id": "gac-m4",
@@ -91397,7 +92246,8 @@ window.BANK = {
     "t": "tf",
     "q": "Războiul civil din Siria a început în 2011.",
     "a": true,
-    "e": "Nu în 2001."
+    "e": "A început în 2011 și a făcut ca milioane de oameni să fugă din țară.",
+    "g": "2001 e anul atacurilor din SUA. În Siria războiul a început la zece ani după."
    },
    {
     "id": "gac-m5",
@@ -91411,7 +92261,11 @@ window.BANK = {
      "China"
     ],
     "a": 2,
-    "e": "China, în 2013."
+    "e": "China a lansat proiectul în 2013.",
+    "g": {
+     "0": "Gândește-te de unde pleca vechiul Drum al Mătăsii.",
+     "1": "Gândește-te de unde pleca vechiul Drum al Mătăsii."
+    }
    },
    {
     "id": "gac-m6",
@@ -91420,7 +92274,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ruta maritimă a Noului Drum al Mătăsii trece prin Canalul Suez.",
     "a": true,
-    "e": "Și prin Malacca și Bab el-Mandeb."
+    "e": "Ruta trece și prin Strâmtorile Malacca și Bab el-Mandeb.",
+    "g": "Altfel, navele ar trebui să ocolească toată Africa."
    },
    {
     "id": "gac-1",
@@ -91435,7 +92290,12 @@ window.BANK = {
      "mai multe resurse pentru fiecare"
     ],
     "a": 3,
-    "e": "Celelalte sunt probleme."
+    "e": "Când populația crește, resursele se împart la mai mulți, deci fiecăruia îi revine mai puțin.",
+    "g": {
+     "0": "Aceasta e o problemă reală, care crește odată cu populația. Caută varianta care sună bine.",
+     "1": "Aceasta e o problemă reală, care crește odată cu populația. Caută varianta care sună bine.",
+     "2": "Aceasta e o problemă reală, care crește odată cu populația. Caută varianta care sună bine."
+    }
    },
    {
     "id": "gac-2",
@@ -91444,7 +92304,12 @@ window.BANK = {
     "t": "num",
     "q": "Într-un oraș de 200 000 de locuitori, 15% sunt săraci. Câți?",
     "a": 30000,
-    "e": "200 000 · 15 / 100."
+    "e": "200 000 × 15 : 100 = 30 000 de oameni.",
+    "g": {
+     "3000": "Verifică zerourile: 15% înseamnă 200 000 · 15, apoi împarți la 100.",
+     "300000": "Verifică zerourile: 15% înseamnă 200 000 · 15, apoi împarți la 100.",
+     "13333": "Ai împărțit la 15. Procentul se calculează înmulțind cu 15 și împărțind la 100."
+    }
    },
    {
     "id": "gac-3",
@@ -91462,7 +92327,7 @@ window.BANK = {
      "India",
      "2001"
     ],
-    "e": "Siria, 2011."
+    "e": "Războiul civil din Siria a început în 2011."
    },
    {
     "id": "gac-4",
@@ -91480,7 +92345,7 @@ window.BANK = {
       "Coreea de Nord și de Sud"
      ]
     ],
-    "e": "Cele două disputate."
+    "e": "India și Pakistan își dispută Kashmirul. Peninsula Coreea e împărțită între Nord și Sud."
    },
    {
     "id": "gac-5",
@@ -91489,7 +92354,8 @@ window.BANK = {
     "t": "tf",
     "q": "Afganistanul e o zonă de conflict din Asia.",
     "a": true,
-    "e": "Da."
+    "e": "Țara a trecut prin zeci de ani de războaie.",
+    "g": "Gândește-te la știri: ce s-a întâmplat acolo din 2001 și până azi?"
    },
    {
     "id": "gac-6",
@@ -91504,7 +92370,12 @@ window.BANK = {
      "Sydney și Perth"
     ],
     "a": 0,
-    "e": "Prin Suez, spre Europa."
+    "e": "Ruta trece prin Canalul Suez și ajunge în Marea Mediterană, la Pireu și Veneția.",
+    "g": {
+     "1": "Lagos și Dakar sunt în vestul Africii. Ruta trece prin Canalul Suez.",
+     "2": "New York e peste Atlantic. Ruta duce în Marea Mediterană.",
+     "3": "Sydney e în partea opusă. Ruta duce spre Europa."
+    }
    },
    {
     "id": "gac-7",
@@ -91513,7 +92384,8 @@ window.BANK = {
     "t": "tf",
     "q": "Noul Drum al Mătăsii a fost lansat în secolul XX.",
     "a": false,
-    "e": "În 2013, secolul XXI."
+    "e": "Fals: a fost lansat în 2013, deci în secolul XXI.",
+    "g": "Vechiul drum are mii de ani, dar cel „nou” e din 2013. În ce secol e 2013?"
    },
    {
     "id": "gac-8",
@@ -91528,7 +92400,12 @@ window.BANK = {
      "Seul cu orașul Roma"
     ],
     "a": 2,
-    "e": "Circa 81 000 km."
+    "e": "Calea ferată leagă Shanghai de Rotterdam, un drum de aproape 12 000 km.",
+    "g": {
+     "0": "Tōkyō e pe o insulă. Proiectul e al Chinei.",
+     "1": "Proiectul e al Chinei, deci drumul pornește de acolo.",
+     "3": "Proiectul e al Chinei, deci drumul pornește de acolo."
+    }
    }
   ],
   "unit": "geografie-7-u1"
@@ -91550,16 +92427,21 @@ window.BANK = {
      "Paektu-san"
     ],
     "a": 2,
-    "e": "Paektu-san, 2 744 m."
+    "e": "Paektu-san, la granița cu China, are 2 744 m.",
+    "g": {
+     "0": "Fuji e în Japonia.",
+     "1": "Everest e în Himalaya."
+    }
    },
    {
     "id": "gco-m2",
     "at": "natural",
     "sec": "natural",
     "t": "tf",
-    "q": "Cele mai multe râuri ale peninsulei se varsă în Marea de Est.",
+    "q": "Râul Yalu/Amnok curge la granița cu China.",
     "a": true,
-    "e": "Excepție: Yalu/Amnok, la granița cu China."
+    "e": "Yalu, numit de coreeni Amnok, desparte Coreea de Nord de China.",
+    "g": "Caută pe hartă granița de nord a Coreei: o parte din ea urmează un râu."
    },
    {
     "id": "gco-m3",
@@ -91573,7 +92455,11 @@ window.BANK = {
      "Pusan"
     ],
     "a": 1,
-    "e": "Seul."
+    "e": "Capitala Coreei de Sud e Seul. Phenian e capitala Coreei de Nord.",
+    "g": {
+     "0": "Phenian e capitala Coreei de Nord.",
+     "2": "Pusan e un port mare din sud-est."
+    }
    },
    {
     "id": "gco-m4",
@@ -91582,7 +92468,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cele două state coreene sunt separate de paralela de 38° lat. N.",
     "a": true,
-    "e": "Linia a separat cele două state."
+    "e": "Peninsula a fost împărțită de-a lungul paralelei de 38° lat. N, după Al Doilea Război Mondial.",
+    "g": "Paralela de 38° apare și azi când se vorbește despre granița dintre cele două state."
    },
    {
     "id": "gco-m5",
@@ -91596,7 +92483,11 @@ window.BANK = {
      "Toyota"
     ],
     "a": 1,
-    "e": "Samsung; Hyundai e marcă de autovehicule."
+    "e": "Samsung; Hyundai e marcă de autovehicule.",
+    "g": {
+     "0": "Hyundai e tot din Coreea de Sud, dar face automobile.",
+     "2": "Toyota e o marcă japoneză de automobile."
+    }
    },
    {
     "id": "gco-m6",
@@ -91605,7 +92496,8 @@ window.BANK = {
     "t": "tf",
     "q": "Economia Coreei de Nord e de piață și foarte performantă.",
     "a": false,
-    "e": "E centralizată și neperformantă."
+    "e": "Fals: economia Coreei de Nord e centralizată, condusă de stat, și neperformantă.",
+    "g": "Ai descris Coreea de Sud. În Nord statul decide totul."
    },
    {
     "id": "gco-1",
@@ -91620,7 +92512,12 @@ window.BANK = {
      "mediteraneană"
     ],
     "a": 2,
-    "e": "Cu influențe oceanice pe fațada estică."
+    "e": "Cu influențe oceanice pe fațada estică.",
+    "g": {
+     "0": "Clima ecuatorială e lângă Ecuator, de exemplu în Indonezia.",
+     "1": "Polară e doar în insulele arctice.",
+     "3": "Mediteraneană e în vestul Asiei. Aici iernile sunt reci."
+    }
    },
    {
     "id": "gco-2",
@@ -91638,7 +92535,7 @@ window.BANK = {
      "Neagră",
      "Roșie"
     ],
-    "e": "Marea de Est și Marea Galbenă."
+    "e": "Marea de Est e la est, iar Marea Galbenă e la vest, spre China."
    },
    {
     "id": "gco-3",
@@ -91647,7 +92544,11 @@ window.BANK = {
     "t": "num",
     "q": "Coreea de Nord are 122 762 km², Coreea de Sud 99 720 km². Cu câți km² e mai mare Nordul?",
     "a": 23042,
-    "e": "122 762 − 99 720 = 23 042."
+    "e": "122 762 − 99 720 = 23 042 km².",
+    "g": {
+     "222482": "Ai adunat. „Cu cât e mai mare” cere o diferență.",
+     "23142": "Verifică scăderea cu împrumut: 122 762 − 99 720."
+    }
    },
    {
     "id": "gco-4",
@@ -91665,7 +92566,7 @@ window.BANK = {
       "Coreea de Sud"
      ]
     ],
-    "e": "Cele două capitale."
+    "e": "Phenian e capitala Nordului, iar Seul a Sudului."
    },
    {
     "id": "gco-5",
@@ -91680,7 +92581,12 @@ window.BANK = {
      "numai pe insule mici"
     ],
     "a": 1,
-    "e": "Acolo relieful e mai jos."
+    "e": "În vest și pe țărmuri relieful e mai jos, iar clima e mai blândă.",
+    "g": {
+     "0": "În munți sunt puține terenuri bune pentru case și culturi.",
+     "2": "În munți sunt puține terenuri bune pentru case și culturi.",
+     "3": "Insulele sunt mici. Caută locurile joase de pe continent."
+    }
    },
    {
     "id": "gco-6",
@@ -91689,7 +92595,8 @@ window.BANK = {
     "t": "tf",
     "q": "Coreea de Sud e un mare producător mondial de oțel și de nave.",
     "a": true,
-    "e": "Și de autovehicule și electronice."
+    "e": "Coreea de Sud produce și multe automobile și electronice.",
+    "g": "Pare o țară mică, dar are șantiere navale printre cele mai mari din lume."
    },
    {
     "id": "gco-7",
@@ -91704,7 +92611,12 @@ window.BANK = {
      "Tōkyō"
     ],
     "a": 0,
-    "e": "Pusan; Seul-Inchŏn e aeroportul."
+    "e": "Pusan; Seul-Inchŏn e aeroportul.",
+    "g": {
+     "1": "Phenian e capitala Coreei de Nord.",
+     "2": "Seul e capitala, așezată mai în interior.",
+     "3": "Tōkyō e în Japonia."
+    }
    },
    {
     "id": "gco-8",
@@ -91713,7 +92625,8 @@ window.BANK = {
     "t": "tf",
     "q": "Coreea de Nord e stat democratic cu economie de piață.",
     "a": false,
-    "e": "E stat comunist, cu economie centralizată."
+    "e": "Fals: e stat comunist, cu economie centralizată.",
+    "g": "Cuvântul „democratică” apare în numele oficial al țării, dar numele nu arată cum e condusă."
    }
   ],
   "unit": "geografie-7-u1"
@@ -91735,7 +92648,11 @@ window.BANK = {
      "peste 475 milioane"
     ],
     "a": 0,
-    "e": "Peste 4,75 miliarde."
+    "e": "Asia are peste 4,75 miliarde de locuitori, mai mult de jumătate din populația lumii.",
+    "g": {
+     "1": "Atât ar fi puțin peste populația Chinei. Asia are și India, și Indonezia.",
+     "2": "Verifică unitatea: milioane sau miliarde? Doar India are peste un miliard."
+    }
    },
    {
     "id": "g7s-m2",
@@ -91744,7 +92661,8 @@ window.BANK = {
     "t": "tf",
     "q": "Statele cu mulți imigranți (peste 30%) sunt cele din jurul Golfului Persic.",
     "a": true,
-    "e": "Arabia Saudită, Bahrain, Emiratele Arabe Unite, Kuweit, Oman, Qatar."
+    "e": "Arabia Saudită, Bahrain, Emiratele Arabe Unite, Kuweit, Oman, Qatar.",
+    "g": "Petrolul a adus locuri de muncă, iar localnicii sunt puțini."
    },
    {
     "id": "g7s-m3",
@@ -91766,7 +92684,7 @@ window.BANK = {
       "circa 2 000 de grupuri"
      ]
     ],
-    "e": "Indonezia are circa 1 300."
+    "e": "India are cele mai multe grupuri, circa 2 000. Indonezia are circa 1 300."
    },
    {
     "id": "g7s-m4",
@@ -91780,7 +92698,11 @@ window.BANK = {
      "sino-tibetană"
     ],
     "a": 2,
-    "e": "Sino-tibetană."
+    "e": "Numele familiei te ajută: „sino” înseamnă chinezesc.",
+    "g": {
+     "0": "Altaice sunt turca și mongola.",
+     "1": "Afro-asiatice sunt araba și ebraica."
+    }
    },
    {
     "id": "g7s-m5",
@@ -91789,7 +92711,8 @@ window.BANK = {
     "t": "tf",
     "q": "Budismul a apărut în Asia.",
     "a": true,
-    "e": "Alături de creștinism și islam, marile religii au apărut în Asia."
+    "e": "Alături de creștinism și islam, marile religii au apărut în Asia.",
+    "g": "Buddha a trăit în zona Indiei și a Nepalului de azi."
    },
    {
     "id": "g7s-m6",
@@ -91803,7 +92726,11 @@ window.BANK = {
      "iudaismul"
     ],
     "a": 1,
-    "e": "Șintoismul."
+    "e": "Șintoismul e religia tradițională a japonezilor.",
+    "g": {
+     "0": "Confucianismul vine din China.",
+     "2": "Iudaismul e religia evreilor."
+    }
    },
    {
     "id": "g7s-1",
@@ -91818,7 +92745,12 @@ window.BANK = {
      "numărul mare de librării"
     ],
     "a": 3,
-    "e": "Conflictele, terorismul și catastrofele naturale determină migrații."
+    "e": "Conflictele, terorismul și catastrofele naturale determină migrații.",
+    "g": {
+     "0": "Din cauza aceasta mulți oameni își părăsesc casele. Se cere ce NU provoacă plecarea.",
+     "1": "Din cauza aceasta mulți oameni își părăsesc casele. Se cere ce NU provoacă plecarea.",
+     "2": "Din cauza aceasta mulți oameni își părăsesc casele. Se cere ce NU provoacă plecarea."
+    }
    },
    {
     "id": "g7s-2",
@@ -91827,7 +92759,8 @@ window.BANK = {
     "t": "tf",
     "q": "Trăsăturile exterioare diferite arată că oamenii nu sunt egali.",
     "a": false,
-    "e": "Fals: toți oamenii sunt egali."
+    "e": "Fals: toți oamenii sunt egali.",
+    "g": "Culoarea pielii sau forma ochilor vin din adaptarea la mediu. Nu spun nimic despre valoarea cuiva."
    },
    {
     "id": "g7s-3",
@@ -91871,7 +92804,7 @@ window.BANK = {
       "araba, ebraica"
      ]
     ],
-    "e": "Fiecare familie are limbile ei."
+    "e": "Rusa și hindi sunt înrudite de departe, chineza cu tibetana, turca cu mongola, iar araba cu ebraica."
    },
    {
     "id": "g7s-5",
@@ -91886,7 +92819,12 @@ window.BANK = {
      "ainu din Japonia"
     ],
     "a": 0,
-    "e": "Sentinelezii, ultimul trib preneolitic."
+    "e": "Sentinelezii, ultimul trib preneolitic.",
+    "g": {
+     "1": "Acest popor are milioane de oameni și nu e izolat.",
+     "2": "Acest popor are milioane de oameni și nu e izolat.",
+     "3": "Ainu trăiesc în Hokkaidō și sunt integrați în societatea japoneză."
+    }
    },
    {
     "id": "g7s-6",
@@ -91901,7 +92839,12 @@ window.BANK = {
      "budismul"
     ],
     "a": 1,
-    "e": "Hinduismul."
+    "e": "Hinduismul e religia majoritară, cu 79,8% dintre locuitori.",
+    "g": {
+     "0": "Islamul e a doua religie din India.",
+     "2": "Creștinii sunt puțini în India.",
+     "3": "Budismul a apărut acolo, dar azi are puțini credincioși în India."
+    }
    },
    {
     "id": "g7s-7",
@@ -91910,7 +92853,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ceaiul, busola și mătasea își au originea în China.",
     "a": true,
-    "e": "Tot de aici vine și bonsaiul, perfecționat în Japonia."
+    "e": "Tot de aici vine și bonsaiul, perfecționat în Japonia.",
+    "g": "Ceaiul te duce poate la Anglia, dar acolo a ajuns mult mai târziu."
    },
    {
     "id": "g7s-8",
@@ -91954,7 +92898,11 @@ window.BANK = {
      "agricultura extensivă a nomazilor"
     ],
     "a": 0,
-    "e": "Cea comercială."
+    "e": "Agricultura comercială produce pentru vânzare, iar cea de subzistență pentru hrana familiei.",
+    "g": {
+     "1": "De subzistență înseamnă pentru hrana familiei.",
+     "2": "Nomazii cresc animale pentru propriul trai."
+    }
    },
    {
     "id": "g10s-m2",
@@ -91963,7 +92911,8 @@ window.BANK = {
     "t": "tf",
     "q": "Păstoritul nomad e o formă de agricultură de subzistență.",
     "a": true,
-    "e": "Producții reduse, pentru traiul familiei."
+    "e": "Producțiile sunt reduse și ajung pentru traiul familiei, nu pentru vânzare.",
+    "g": "Nomazii se mută după iarbă și trăiesc din ce produc animalele lor."
    },
    {
     "id": "g10s-m3",
@@ -91977,7 +92926,11 @@ window.BANK = {
      "doar în Japonia"
     ],
     "a": 1,
-    "e": "Arabia Saudită, Iran, Irak, Kuweit, Emiratele Arabe Unite."
+    "e": "Arabia Saudită, Iran, Irak, Kuweit, Emiratele Arabe Unite.",
+    "g": {
+     "0": "Asia Centrală are și ea petrol și gaze, dar altă zonă e mult mai bogată.",
+     "2": "Japonia are puține resurse în subsol."
+    }
    },
    {
     "id": "g10s-m4",
@@ -92008,7 +92961,8 @@ window.BANK = {
     "t": "tf",
     "q": "Trenurile maglev folosesc levitația magnetică.",
     "a": true,
-    "e": "Forțe magnetice ridică și propulsează vehiculul."
+    "e": "Forțele magnetice ridică trenul și îl împing, fără să atingă șina.",
+    "g": "„Mag-lev” vine de la „magnetic” și „levitație”: trenul plutește."
    },
    {
     "id": "g10s-m6",
@@ -92022,7 +92976,11 @@ window.BANK = {
      "Marsilia"
     ],
     "a": 0,
-    "e": "Shanghai, alături de Singapore."
+    "e": "Shanghai e unul dintre cele mai mari porturi ale Asiei, alături de Singapore.",
+    "g": {
+     "1": "Rotterdam e în Olanda.",
+     "2": "Marsilia e în Franța."
+    }
    },
    {
     "id": "g10s-1",
@@ -92037,7 +92995,12 @@ window.BANK = {
      "cultura extensivă, pe terenuri neirigate"
     ],
     "a": 2,
-    "e": "Mecanizare, chimizare, irigații."
+    "e": "Mașinile, îngrășămintele și irigațiile cresc producția destinată vânzării.",
+    "g": {
+     "0": "Aceasta ține de agricultura de subzistență, cu producții mici. Ca să vinzi, ai nevoie de recolte mari.",
+     "1": "Aceasta ține de agricultura de subzistență, cu producții mici. Ca să vinzi, ai nevoie de recolte mari.",
+     "3": "Aceasta ține de agricultura de subzistență, cu producții mici. Ca să vinzi, ai nevoie de recolte mari."
+    }
    },
    {
     "id": "g10s-2",
@@ -92046,7 +93009,8 @@ window.BANK = {
     "t": "tf",
     "q": "Culturile de orez sunt cele mai întinse din lume în estul și sud-estul Asiei.",
     "a": true,
-    "e": "Regiuni musonice."
+    "e": "Orezul are nevoie de multă apă, iar ploile musonice o aduc.",
+    "g": "Orezul crește cu rădăcinile în apă. Unde aduc musonii ploi bogate?"
    },
    {
     "id": "g10s-3",
@@ -92064,7 +93028,7 @@ window.BANK = {
      "nomadă",
      "industrială"
     ],
-    "e": "Comercială vs. subzistență."
+    "e": "Comercială înseamnă pentru vânzare; de subzistență înseamnă pentru traiul familiei."
    },
    {
     "id": "g10s-4",
@@ -92105,7 +93069,12 @@ window.BANK = {
      "Asia de Est și de Sud-Est"
     ],
     "a": 3,
-    "e": "Japonia, China, Coreea de Sud, Indonezia, Thailanda."
+    "e": "Japonia, China, Coreea de Sud, Indonezia, Thailanda.",
+    "g": {
+     "0": "Asia Centrală exportă mai ales materii prime.",
+     "1": "În nord sunt frig și populație rară.",
+     "2": "Asia de Vest e puternică la extracția petrolului, nu la prelucrare."
+    }
    },
    {
     "id": "g10s-6",
@@ -92120,7 +93089,12 @@ window.BANK = {
      "aerian"
     ],
     "a": 1,
-    "e": "Rețeaua rutieră e mai bine repartizată decât cea feroviară."
+    "e": "Rețeaua rutieră e mai bine repartizată decât cea feroviară.",
+    "g": {
+     "0": "Calea ferată are zone dense, dar lipsește din multe state.",
+     "2": "Pe râuri se circulă doar unde sunt fluvii navigabile.",
+     "3": "Avioanele leagă doar orașele mari."
+    }
    },
    {
     "id": "g10s-7",
@@ -92129,7 +93103,8 @@ window.BANK = {
     "t": "tf",
     "q": "Japonia e o mare putere economică, deși nu are resurse naturale importante.",
     "a": true,
-    "e": "Pentru că are industrie tehnologică, nu pentru resurse."
+    "e": "Pentru că are industrie tehnologică, nu pentru resurse.",
+    "g": "Japonia cumpără materii prime și vinde produse scumpe. Priceperea contează mai mult."
    },
    {
     "id": "g10s-8",
@@ -92138,7 +93113,8 @@ window.BANK = {
     "t": "tf",
     "q": "Asia nu are contraste economice mari între state.",
     "a": false,
-    "e": "Fals: de la China și Japonia până la Tadjikistan, Yemen sau Laos."
+    "e": "Fals: de la China și Japonia până la Tadjikistan, Yemen sau Laos.",
+    "g": "Compară Japonia cu Yemen. Trăiesc oamenii la fel?"
    }
   ],
   "unit": "geografie-7-u1"
@@ -92160,7 +93136,11 @@ window.BANK = {
      "57"
     ],
     "a": 1,
-    "e": "47 de state, plus teritorii cu statut special."
+    "e": "47 de state, plus teritorii cu statut special.",
+    "g": {
+     "0": "Diferă o singură cifră. Compară cu Africa: Asia are cu câteva state mai puține decât 54.",
+     "2": "Diferă o singură cifră. Compară cu Africa: Asia are cu câteva state mai puține decât 54."
+    }
    },
    {
     "id": "g6s-m2",
@@ -92169,7 +93149,8 @@ window.BANK = {
     "t": "tf",
     "q": "Majoritatea statelor Asiei sunt monarhii.",
     "a": false,
-    "e": "Fals: majoritatea sunt republici."
+    "e": "Fals: majoritatea sunt republici.",
+    "g": "Monarhiile sunt vestite, dar puține: 13 din 47."
    },
    {
     "id": "g6s-m3",
@@ -92183,7 +93164,11 @@ window.BANK = {
      "Uzbekistan"
     ],
     "a": 1,
-    "e": "Federația Rusă, care are teritoriu și în Europa."
+    "e": "Federația Rusă, care are teritoriu și în Europa.",
+    "g": {
+     "0": "Kazahstanul e pe locul al doilea dintre ele.",
+     "2": "Uzbekistanul e mult mai mic."
+    }
    },
    {
     "id": "g6s-m4",
@@ -92220,7 +93205,12 @@ window.BANK = {
      "Thailanda"
     ],
     "a": 0,
-    "e": "Bhutan."
+    "e": "Bhutan e un mic regat de la poalele Himalayei.",
+    "g": {
+     "1": "Qatar e în Golful Persic.",
+     "2": "Japonia e un arhipelag, departe de Himalaya.",
+     "3": "Thailanda e în Indochina și are ieșire la mare."
+    }
    },
    {
     "id": "g6s-m6",
@@ -92229,7 +93219,8 @@ window.BANK = {
     "t": "tf",
     "q": "Japonia, Thailanda și Malaysia sunt monarhii.",
     "a": true,
-    "e": "Împreună cu Cambodgia și Brunei formează cele cinci din zona pacifică."
+    "e": "Împreună cu Cambodgia și Brunei formează cele cinci din zona pacifică.",
+    "g": "Au parlament și prim-ministru, dar șeful statului e un rege sau un împărat."
    },
    {
     "id": "g6s-1",
@@ -92244,7 +93235,12 @@ window.BANK = {
      "Orientul Arabic"
     ],
     "a": 2,
-    "e": "Extremul Orient (Orientul Îndepărtat)."
+    "e": "Extremul Orient (Orientul Îndepărtat).",
+    "g": {
+     "0": "Orientul Mijlociu e în sud-vestul Asiei.",
+     "1": "„Apropiat” înseamnă aproape de Europa. Estul Asiei e cel mai departe.",
+     "3": "Orientul Arabic e zona popoarelor arabe, în vest."
+    }
    },
    {
     "id": "g6s-2",
@@ -92253,7 +93249,8 @@ window.BANK = {
     "t": "tf",
     "q": "Taiwan e recunoscut ca stat independent atât de China, cât și de majoritatea statelor lumii.",
     "a": false,
-    "e": "Fals: independența nu e recunoscută nici de China, nici de majoritatea statelor."
+    "e": "Fals: independența nu e recunoscută nici de China, nici de majoritatea statelor.",
+    "g": "Taiwan are guvern propriu, dar statutul lui e disputat. Verifică cine îl recunoaște."
    },
    {
     "id": "g6s-3",
@@ -92308,7 +93305,12 @@ window.BANK = {
      "Thailanda"
     ],
     "a": 2,
-    "e": "Turcia are teritoriu și în Asia, și în Europa."
+    "e": "Turcia are teritoriu și în Asia, și în Europa.",
+    "g": {
+     "0": "Acest stat e doar în Asia. Caută-l pe cel tăiat de Bosfor.",
+     "1": "Acest stat e doar în Asia. Caută-l pe cel tăiat de Bosfor.",
+     "3": "Acest stat e doar în Asia. Caută-l pe cel tăiat de Bosfor."
+    }
    },
    {
     "id": "g6s-6",
@@ -92317,7 +93319,10 @@ window.BANK = {
     "t": "num",
     "q": "Asia are 7 monarhii în aria arabă, 5 în zona pacifică și Bhutan. Câte monarhii are în total?",
     "a": 13,
-    "e": "7 + 5 + 1 = 13."
+    "e": "7 + 5 + 1 = 13.",
+    "g": {
+     "12": "Ai uitat Bhutanul, care e și el monarhie."
+    }
    },
    {
     "id": "g6s-7",
@@ -92326,7 +93331,8 @@ window.BANK = {
     "t": "tf",
     "q": "Qatar și Kuweit sunt monarhii din aria arabă.",
     "a": true,
-    "e": "Fac parte din cele șapte monarhii arabe."
+    "e": "Fac parte din cele șapte monarhii arabe.",
+    "g": "Sunt state mici și bogate în petrol, conduse de emiri."
    },
    {
     "id": "g6s-8",
@@ -92341,7 +93347,12 @@ window.BANK = {
      "peninsulă"
     ],
     "a": 1,
-    "e": "Exclavă; Nahicevanul e exclava Azerbaidjanului."
+    "e": "Exclavă; Nahicevanul e exclava Azerbaidjanului.",
+    "g": {
+     "0": "Enclava e înconjurată de alt stat, dar aici contează că aparține unui stat și e în afara lui. „Ex-” înseamnă în afară.",
+     "2": "Arhipelagul e un grup de insule.",
+     "3": "Peninsula e înconjurată de apă din trei părți."
+    }
    }
   ],
   "unit": "geografie-7-u1"
@@ -92363,7 +93374,11 @@ window.BANK = {
      "o regiune acoperită doar de ghețari"
     ],
     "a": 0,
-    "e": "Aproape jumătate din Asia e endoreică."
+    "e": "Aproape jumătate din Asia e endoreică.",
+    "g": {
+     "1": "Asta ar fi o regiune exoreică. „Endo-” înseamnă înăuntru.",
+     "2": "Ghețarii nu contează. „Endo-” înseamnă înăuntru: apa rămâne în interior."
+    }
    },
    {
     "id": "g3s-m2",
@@ -92372,7 +93387,8 @@ window.BANK = {
     "t": "tf",
     "q": "Izvoarele termale și gheizerele sunt frecvente în Peninsula Kamceatka.",
     "a": true,
-    "e": "Apele subterane ies la zi acolo ca izvoare termale și gheizere."
+    "e": "Apele subterane ies la zi acolo ca izvoare termale și gheizere.",
+    "g": "Kamceatka e în Cercul de Foc al Pacificului. Vulcanii încălzesc apa din pământ."
    },
    {
     "id": "g3s-m3",
@@ -92387,7 +93403,12 @@ window.BANK = {
      "Munții Ural"
     ],
     "a": 1,
-    "e": "Din Podișul Tibet; Indus, Gange și Brahmaputra izvorăsc din Himalaya."
+    "e": "Din Podișul Tibet; Indus, Gange și Brahmaputra izvorăsc din Himalaya.",
+    "g": {
+     "0": "Din Himalaya izvorăsc Indus, Gange și Brahmaputra.",
+     "2": "Din Altai pornesc fluvii siberiene.",
+     "3": "Uralii sunt la granița cu Europa."
+    }
    },
    {
     "id": "g3s-m4",
@@ -92423,7 +93444,11 @@ window.BANK = {
      "Baikal"
     ],
     "a": 2,
-    "e": "Baikal, cu 1 642 m."
+    "e": "Baikal, cu 1 642 m.",
+    "g": {
+     "0": "Marea Caspică e cel mai întins lac.",
+     "1": "Marea Moartă are țărmul cel mai coborât și apă foarte sărată."
+    }
    },
    {
     "id": "g3s-m6",
@@ -92432,7 +93457,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lacul Sarez s-a format printr-un baraj natural, după un cutremur.",
     "a": true,
-    "e": "Cutremurul din 1911 a declanșat o alunecare care a blocat râul Murgab."
+    "e": "Cutremurul din 1911 a declanșat o alunecare de teren, care a blocat râul Murgab.",
+    "g": "Poate te-ai gândit la un baraj făcut de om. Aici l-a făcut un munte prăbușit."
    },
    {
     "id": "g3s-1",
@@ -92447,7 +93473,12 @@ window.BANK = {
      "aproximativ 11%"
     ],
     "a": 0,
-    "e": "Aproximativ 31%."
+    "e": "Asia are aproximativ 31% din resursele de apă ale Terrei, aproape o treime.",
+    "g": {
+     "1": "E prea puțin: Asia e cel mai mare continent, cu fluvii uriașe.",
+     "3": "E prea puțin: Asia e cel mai mare continent, cu fluvii uriașe.",
+     "2": "E prea mult: și Amazonul, și Congo au multă apă."
+    }
    },
    {
     "id": "g3s-2",
@@ -92462,7 +93493,12 @@ window.BANK = {
      "Eufrat"
     ],
     "a": 2,
-    "e": "Obi, cu un estuar de 800 km."
+    "e": "Obi se varsă în Oceanul Arctic printr-un estuar de 800 km.",
+    "g": {
+     "0": "Huang He are o deltă, fiindcă aduce mult mâl.",
+     "1": "Mekong are o deltă, în Vietnam.",
+     "3": "Eufratul se unește cu Tigrul înainte de vărsare. Caută un fluviu din Siberia."
+    }
    },
    {
     "id": "g3s-3",
@@ -92471,7 +93507,11 @@ window.BANK = {
     "t": "num",
     "q": "Debitul mediu al fluviului Chang Jiang e 30 146 m³/s. Un alt fluviu are un debit cu 17 257 m³/s mai mic. Care e debitul lui, în m³/s?",
     "a": 12889,
-    "e": "30 146 − 17 257 = 12 889 m³/s."
+    "e": "30 146 − 17 257 = 12 889 m³/s.",
+    "g": {
+     "47403": "Ai adunat. „Cu atât mai mic” cere scădere.",
+     "13889": "Verifică scăderea cu împrumut la mii: 30 146 − 17 257."
+    }
    },
    {
     "id": "g3s-4",
@@ -92530,7 +93570,12 @@ window.BANK = {
      "Van"
     ],
     "a": 1,
-    "e": "Aral, considerat cea mai mare catastrofă ecologică a lumii contemporane."
+    "e": "Aral, considerat cea mai mare catastrofă ecologică a lumii contemporane.",
+    "g": {
+     "0": "Baikal e cel mai adânc și are foarte multă apă.",
+     "2": "Balhaș există încă. Numele deșertului te ajută: „Aral-kum”.",
+     "3": "Van e în Turcia și nu a secat."
+    }
    },
    {
     "id": "g3s-7",
@@ -92539,7 +93584,8 @@ window.BANK = {
     "t": "tf",
     "q": "Marea Caspică e un lac, deși poartă numele de „mare”.",
     "a": true,
-    "e": "E închisă, fără legătură cu Oceanul Planetar."
+    "e": "E închisă, fără legătură cu Oceanul Planetar.",
+    "g": "E uriașă și sărată, de aici numele. Are însă vreo legătură cu oceanul?"
    },
    {
     "id": "g3s-8",
@@ -92548,7 +93594,8 @@ window.BANK = {
     "t": "tf",
     "q": "Asia nu are regiuni cu ape care nu ajung la ocean.",
     "a": false,
-    "e": "Fals: aproape jumătate din teritoriu e endoreic."
+    "e": "Fals: aproape jumătate din teritoriu e endoreic.",
+    "g": "În interiorul Asiei, râurile se varsă în lacuri sau se pierd în deșert."
    }
   ],
   "unit": "geografie-7-u1"
@@ -92570,7 +93617,11 @@ window.BANK = {
      "Fuji"
     ],
     "a": 1,
-    "e": "Kangchenjunga, 8 585 m."
+    "e": "Kangchenjunga are 8 585 m și e în Himalaya.",
+    "g": {
+     "0": "Everest e la granița dintre Nepal și China.",
+     "2": "Fuji e în Japonia."
+    }
    },
    {
     "id": "gin-m2",
@@ -92579,7 +93630,8 @@ window.BANK = {
     "t": "tf",
     "q": "Podișul Deccan e un rest al vechiului continent Gondwana.",
     "a": true,
-    "e": "E încadrat de Ghații de Vest și de Est."
+    "e": "E încadrat de Ghații de Vest și de Est.",
+    "g": "Himalaya e tânără, dar Deccan e o bucată veche, venită din sud."
    },
    {
     "id": "gin-m3",
@@ -92593,7 +93645,11 @@ window.BANK = {
      "14,28 miliarde"
     ],
     "a": 0,
-    "e": "1,428 miliarde, cel mai populat stat."
+    "e": "India are 1,428 miliarde de locuitori și e cel mai populat stat din lume.",
+    "g": {
+     "1": "Virgula contează: 1,428 miliarde înseamnă 1 428 de milioane.",
+     "2": "Atâția oameni nu sunt pe toată planeta."
+    }
    },
    {
     "id": "gin-m4",
@@ -92602,7 +93658,8 @@ window.BANK = {
     "t": "tf",
     "q": "Densitatea populației e foarte mare în Câmpia Gangelui.",
     "a": true,
-    "e": "Peste 1 000 loc./km²."
+    "e": "Densitatea depășește 1 000 loc./km², fiindcă pământul e fertil și apa e multă.",
+    "g": "Câmpia e joasă, cu apă și pământ fertil. Unde se adună oamenii?"
    },
    {
     "id": "gin-m5",
@@ -92616,7 +93673,11 @@ window.BANK = {
      "5"
     ],
     "a": 0,
-    "e": "Locul 1, la lapte, leguminoase și condimente."
+    "e": "Locul 1, la lapte, leguminoase și condimente.",
+    "g": {
+     "1": "E mai sus în clasament. Vaca are un loc special în India.",
+     "2": "E mai sus în clasament. Vaca are un loc special în India."
+    }
    },
    {
     "id": "gin-m6",
@@ -92653,7 +93714,12 @@ window.BANK = {
      "tropical-musonică"
     ],
     "a": 3,
-    "e": "Cu nuanțe de ariditate în interiorul Deccanului."
+    "e": "Cu nuanțe de ariditate în interiorul Deccanului.",
+    "g": {
+     "0": "Ecuatorială e Indonezia. India are un anotimp ploios și unul secetos.",
+     "1": "India e mult mai la sud. Himalaya oprește aerul rece dinspre nord.",
+     "2": "India e mult mai la sud. Himalaya oprește aerul rece dinspre nord."
+    }
    },
    {
     "id": "gin-2",
@@ -92680,7 +93746,11 @@ window.BANK = {
     "t": "num",
     "q": "India se întinde între 37°6′ N și 8°4′ N. Câte grade întregi de latitudine? (rotunjește în jos)",
     "a": 29,
-    "e": "37°6′ − 8°4′ = 29°2′, deci 29 de grade întregi."
+    "e": "37°6′ − 8°4′ = 29°2′, deci 29 de grade întregi.",
+    "g": {
+     "45": "Ai adunat. Ambele valori sunt la nord de Ecuator, deci se scad.",
+     "30": "Diferența e puțin peste numărul întreg căutat, iar cerința e să rotunjești în jos."
+    }
    },
    {
     "id": "gin-4",
@@ -92706,7 +93776,7 @@ window.BANK = {
       "10,8 mil."
      ]
     ],
-    "e": "Datele sunt din manual."
+    "e": "New Delhi e cel mai mare, apoi urmează Mumbai, Kolkata și Hyderabad."
    },
    {
     "id": "gin-5",
@@ -92721,7 +93791,12 @@ window.BANK = {
      "budismul"
     ],
     "a": 1,
-    "e": "Hinduismul."
+    "e": "Hinduismul e religia a 79,8% dintre indieni.",
+    "g": {
+     "0": "Islamul e a doua religie din India.",
+     "2": "Creștinii sunt puțini în India.",
+     "3": "Budismul a apărut acolo, dar azi are puțini credincioși în India."
+    }
    },
    {
     "id": "gin-6",
@@ -92730,7 +93805,8 @@ window.BANK = {
     "t": "tf",
     "q": "Limbile oficiale de comunicare la nivel național sunt hindi și engleza.",
     "a": true,
-    "e": "Există circa 40 de limbi naționale."
+    "e": "Există circa 40 de limbi naționale.",
+    "g": "Engleza a rămas din perioada colonială și îi ajută să se înțeleagă între ei."
    },
    {
     "id": "gin-7",
@@ -92739,7 +93815,8 @@ window.BANK = {
     "t": "tf",
     "q": "India e cel mai mare prelucrător de diamante.",
     "a": true,
-    "e": "Industria bijuteriilor e importantă."
+    "e": "Prelucrarea diamantelor e o parte importantă a industriei de bijuterii.",
+    "g": "Diamantele se scot mai ales din Africa și Rusia. Aici e vorba de șlefuirea lor."
    },
    {
     "id": "gin-8",
@@ -92754,7 +93831,12 @@ window.BANK = {
      "Chennai"
     ],
     "a": 2,
-    "e": "Agra."
+    "e": "Taj Mahal, un mausoleu din marmură albă, se află la Agra.",
+    "g": {
+     "0": "E un oraș mare, dar Taj Mahal e în nord, nu departe de New Delhi.",
+     "1": "E un oraș mare, dar Taj Mahal e în nord, nu departe de New Delhi.",
+     "3": "E un oraș mare, dar Taj Mahal e în nord, nu departe de New Delhi."
+    }
    }
   ],
   "unit": "geografie-7-u1"
@@ -92776,7 +93858,11 @@ window.BANK = {
      "peste zece"
     ],
     "a": 1,
-    "e": "Hokkaidō, Honshū, Shikoku, Kyūshū."
+    "e": "Cele patru insule mari sunt Hokkaidō, Honshū, Shikoku și Kyūshū.",
+    "g": {
+     "0": "Numără din nou: Hokkaidō, Honshū, Shikoku și încă una, în sud.",
+     "2": "În total Japonia are mii de insule, dar mari sunt puține."
+    }
    },
    {
     "id": "gja-m2",
@@ -92785,7 +93871,8 @@ window.BANK = {
     "t": "tf",
     "q": "Fuji e cel mai înalt vârf din Japonia.",
     "a": true,
-    "e": "3 776 m."
+    "e": "Fuji, un vulcan de pe insula Honshū, are 3 776 m.",
+    "g": "E și simbolul Japoniei: un vulcan cu vârful alb."
    },
    {
     "id": "gja-m3",
@@ -92799,7 +93886,11 @@ window.BANK = {
      "Tōkyō"
     ],
     "a": 2,
-    "e": "Tōkyō."
+    "e": "Tōkyō, capitala, e și cel mai mare oraș al lumii, după manual.",
+    "g": {
+     "0": "Osaka e în același megalopolis, dar e mai mică.",
+     "1": "Kyōtō e fosta capitală."
+    }
    },
    {
     "id": "gja-m4",
@@ -92808,7 +93899,8 @@ window.BANK = {
     "t": "tf",
     "q": "Populația Japoniei scade treptat.",
     "a": true,
-    "e": "Spor natural negativ și îmbătrânire."
+    "e": "Se nasc mai puțini oameni decât mor, iar populația îmbătrânește.",
+    "g": "Japonezii trăiesc mult, dar se nasc puțini copii."
    },
    {
     "id": "gja-m5",
@@ -92822,7 +93914,11 @@ window.BANK = {
      "60%"
     ],
     "a": 2,
-    "e": "60%."
+    "e": "Japonia are 60% din roboții industriali ai lumii, după manual.",
+    "g": {
+     "0": "E mai mult: Japonia are peste jumătate dintre ei, după manual.",
+     "1": "E mai mult: Japonia are peste jumătate dintre ei, după manual."
+    }
    },
    {
     "id": "gja-m6",
@@ -92859,7 +93955,12 @@ window.BANK = {
      "din erodarea Podișului Tibet de către ghețari și râuri"
     ],
     "a": 1,
-    "e": "Placa Eurasiatică și cea Pacifică."
+    "e": "Japonia e la contactul dintre Placa Eurasiatică și Placa Pacifică, de aceea are vulcani și cutremure.",
+    "g": {
+     "0": "Așa s-a format Himalaya. Japonia e în est, la Pacific.",
+     "2": "Japonia e departe de aceste locuri. Gândește-te la Cercul de Foc al Pacificului.",
+     "3": "Japonia e departe de aceste locuri. Gândește-te la Cercul de Foc al Pacificului."
+    }
    },
    {
     "id": "gja-2",
@@ -92868,7 +93969,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Japonia sunt frecvente taifunurile.",
     "a": true,
-    "e": "Sunt furtuni tropicale cu efecte distrugătoare."
+    "e": "Taifunurile sunt furtuni tropicale puternice, care pot produce distrugeri mari.",
+    "g": "Taifun e numele dat uraganelor din vestul Pacificului. Unde e Japonia?"
    },
    {
     "id": "gja-3",
@@ -92895,7 +93997,8 @@ window.BANK = {
     "t": "tf",
     "q": "Aproape jumătate din populația Japoniei trăiește în megalopolisul Tokaidō.",
     "a": true,
-    "e": "Tōkyō, Nagoya, Osaka, apoi Kitakyūshū și Fukuoka."
+    "e": "Tōkyō, Nagoya, Osaka, apoi Kitakyūshū și Fukuoka.",
+    "g": "Pare mult, dar orașele de pe coastă aproape s-au unit."
    },
    {
     "id": "gja-5",
@@ -92910,7 +94013,12 @@ window.BANK = {
      "filipinezii din arhipelag"
     ],
     "a": 0,
-    "e": "Yamato; restul sunt coreeni, filipinezi, ainu ș.a."
+    "e": "Yamato; restul sunt coreeni, filipinezi, ainu ș.a.",
+    "g": {
+     "1": "Ainu sunt o minoritate mică, în nord.",
+     "2": "Aceștia sunt imigranți, deci o mică parte din populație.",
+     "3": "Aceștia sunt imigranți, deci o mică parte din populație."
+    }
    },
    {
     "id": "gja-6",
@@ -92919,7 +94027,8 @@ window.BANK = {
     "t": "tf",
     "q": "Japonia e bogată în resurse naturale.",
     "a": false,
-    "e": "Fals: depinde de importuri de alimente și carburanți."
+    "e": "Fals: depinde de importuri de alimente și carburanți.",
+    "g": "E bogată, dar din industrie. Verifică ce cumpără din alte țări."
    },
    {
     "id": "gja-7",
@@ -92934,7 +94043,12 @@ window.BANK = {
      "un oraș port din sudul insulei Kyūshū"
     ],
     "a": 1,
-    "e": "Tunelul Seikan."
+    "e": "Seikan e un tunel pe sub mare, între insulele Honshū și Hokkaidō.",
+    "g": {
+     "0": "Japonia are mulți vulcani, dar Seikan e făcut de oameni.",
+     "2": "Nu e nici lac, nici oraș. Seikan leagă două insule.",
+     "3": "Nu e nici lac, nici oraș. Seikan leagă două insule."
+    }
    },
    {
     "id": "gja-8",
@@ -92956,7 +94070,7 @@ window.BANK = {
       "fosta capitală"
      ]
     ],
-    "e": "Orașe importante ale Japoniei."
+    "e": "Tōkyō e capitala de azi, Kyōtō a fost capitala veche, iar Yokohama e primul port."
    }
   ],
   "unit": "geografie-7-u1"
@@ -92978,7 +94092,11 @@ window.BANK = {
      "Asia de Sud-Est"
     ],
     "a": 1,
-    "e": "Asia de Sud; Asia de Est are 1 662 mil."
+    "e": "Asia de Sud; Asia de Est are 1 662 mil.",
+    "g": {
+     "0": "Asia de Est, cu China, are 1 662 mil. E pe locul al doilea.",
+     "2": "Asia de Sud-Est are mai puțini. Gândește-te unde e India."
+    }
    },
    {
     "id": "g8s-m2",
@@ -92987,7 +94105,8 @@ window.BANK = {
     "t": "tf",
     "q": "Asia de Est și Asia de Sud au împreună peste 75% din populația Asiei.",
     "a": true,
-    "e": "Aproape 77%."
+    "e": "Cele două regiuni au împreună aproape 77% din populația Asiei.",
+    "g": "În aceste două regiuni sunt China și India."
    },
    {
     "id": "g8s-m3",
@@ -93001,7 +94120,11 @@ window.BANK = {
      "341"
     ],
     "a": 1,
-    "e": "21; 341 sunt orașele cu peste un milion."
+    "e": "21; 341 sunt orașele cu peste un milion.",
+    "g": {
+     "0": "15 erau în 2010.",
+     "2": "341 sunt orașele cu peste un milion. Un megaoraș are peste 10 milioane."
+    }
    },
    {
     "id": "g8s-m4",
@@ -93015,7 +94138,11 @@ window.BANK = {
      "Chongqing"
     ],
     "a": 0,
-    "e": "Istanbul."
+    "e": "Istanbul e împărțit de Strâmtoarea Bosfor între Europa și Asia.",
+    "g": {
+     "1": "Acesta e în China. Bosforul e în Turcia.",
+     "2": "Acesta e în China. Bosforul e în Turcia."
+    }
    },
    {
     "id": "g8s-m5",
@@ -93024,7 +94151,8 @@ window.BANK = {
     "t": "tf",
     "q": "Jakarta e cel mai sudic oraș asiatic cu peste 10 milioane de locuitori.",
     "a": true,
-    "e": "Se află în Indonezia, în sud."
+    "e": "Jakarta e în Indonezia, la sud de Ecuator.",
+    "g": "Uită-te pe hartă unde e Ecuatorul. Jakarta e la sud de el."
    },
    {
     "id": "g8s-m6",
@@ -93046,7 +94174,7 @@ window.BANK = {
       "Thailanda"
      ]
     ],
-    "e": "Fiecare are câte unul."
+    "e": "Dhaka e în Bangladesh, Manila în Filipine, iar Bangkok în Thailanda."
    },
    {
     "id": "g8s-1",
@@ -93061,7 +94189,12 @@ window.BANK = {
      "în zonele joase, litorale și pe văile fluviilor"
     ],
     "a": 3,
-    "e": "Acolo sunt condiții bune de viață și agricultură."
+    "e": "Acolo sunt condiții bune de viață și agricultură.",
+    "g": {
+     "0": "Aici e prea frig sau prea sus. Unde se cultivă ușor orezul?",
+     "2": "Aici e prea frig sau prea sus. Unde se cultivă ușor orezul?",
+     "1": "În deșert lipsește apa. Unde se cultivă ușor orezul?"
+    }
    },
    {
     "id": "g8s-2",
@@ -93070,7 +94203,11 @@ window.BANK = {
     "t": "num",
     "q": "Asia de Est are 1 662 mil. loc., iar Asia de Sud 2 017 mil. loc. Câte milioane locuiesc împreună în cele două regiuni?",
     "a": 3679,
-    "e": "1 662 + 2 017 = 3 679 mil."
+    "e": "1 662 + 2 017 = 3 679 mil.",
+    "g": {
+     "355": "Ai scăzut. „Împreună” cere o adunare.",
+     "3579": "Verifică adunarea la sute: 1 662 + 2 017."
+    }
    },
    {
     "id": "g8s-3",
@@ -93103,7 +94240,12 @@ window.BANK = {
      "Dhaka"
     ],
     "a": 2,
-    "e": "Tōkyō, cu 37,5 milioane de locuitori."
+    "e": "Tōkyō, cu 37,5 milioane de locuitori.",
+    "g": {
+     "0": "E printre cele mai mari, dar primul loc e în Japonia.",
+     "1": "E printre cele mai mari, dar primul loc e în Japonia.",
+     "3": "E printre cele mai mari, dar primul loc e în Japonia."
+    }
    },
    {
     "id": "g8s-5",
@@ -93138,7 +94280,8 @@ window.BANK = {
     "t": "tf",
     "q": "În 2010 Asia avea 15 megaorașe, iar în 2023, 21.",
     "a": true,
-    "e": "Creștere de 6."
+    "e": "În 13 ani au apărut încă 6 megaorașe: 21 − 15 = 6.",
+    "g": "Verifică anii: creșterea a fost de 6 megaorașe în 13 ani."
    },
    {
     "id": "g8s-7",
@@ -93153,7 +94296,12 @@ window.BANK = {
      "estuar maritim"
     ],
     "a": 0,
-    "e": "Megalopolis."
+    "e": "„Megalo-” înseamnă mare, iar „polis” înseamnă oraș: mai multe orașe unite.",
+    "g": {
+     "1": "Delta e la vărsarea unui fluviu.",
+     "2": "Exclava e un teritoriu despărțit de țara lui.",
+     "3": "Estuarul e o gură largă de fluviu."
+    }
    },
    {
     "id": "g8s-8",
@@ -93162,7 +94310,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Asia nu există zone cu populație foarte rară.",
     "a": false,
-    "e": "Fals: nordul, interiorul arid și munții înalți sunt puțin populate."
+    "e": "Fals: nordul, interiorul arid și munții înalți sunt puțin populate.",
+    "g": "Gândește-te la Siberia, la Gobi și la Tibet."
    }
   ],
   "unit": "geografie-7-u1"
@@ -93179,7 +94328,8 @@ window.BANK = {
     "t": "tf",
     "q": "Uscatul continental al Asiei se află în emisfera nordică.",
     "a": true,
-    "e": "Adevărat: toată Asia continentală e la nord de Ecuator; doar insulele din Indonezia coboară spre sud."
+    "e": "Adevărat: toată Asia continentală e la nord de Ecuator; doar insulele din Indonezia coboară spre sud.",
+    "g": "Poate te-ai gândit la Indonezia, dar acelea sunt insule. „Continental” înseamnă fără insule."
    },
    {
     "id": "g1s-m2",
@@ -93193,7 +94343,11 @@ window.BANK = {
      "Arhipelagul Indonezian"
     ],
     "a": 2,
-    "e": "Ecuatorul trece prin Indonezia, de pildă prin Sumatra și Borneo."
+    "e": "Ecuatorul trece prin Indonezia, de pildă prin Sumatra și Borneo.",
+    "g": {
+     "0": "Acesta e mai la nord de Ecuator. Coboară pe hartă spre Australia.",
+     "1": "Acesta e mai la nord de Ecuator. Coboară pe hartă spre Australia."
+    }
    },
    {
     "id": "g1s-m3",
@@ -93207,7 +94361,11 @@ window.BANK = {
      "trei"
     ],
     "a": 1,
-    "e": "Cu Europa, Africa, Australia și America de Nord."
+    "e": "Cu Europa, Africa, Australia și America de Nord.",
+    "g": {
+     "0": "Ai uitat ceva: numără și Australia, și America de Nord, peste Strâmtoarea Bering.",
+     "2": "Ai uitat ceva: numără și Australia, și America de Nord, peste Strâmtoarea Bering."
+    }
    },
    {
     "id": "g1s-m4",
@@ -93216,7 +94374,8 @@ window.BANK = {
     "t": "tf",
     "q": "Navigatorii din Asia de Sud ajung în Atlantic pe drumul cel mai scurt prin Marea Roșie și Canalul Suez.",
     "a": true,
-    "e": "Apoi trec prin Marea Mediterană și Strâmtoarea Gibraltar."
+    "e": "Apoi trec prin Marea Mediterană și Strâmtoarea Gibraltar.",
+    "g": "Altă cale ar fi ocolul Africii, mult mai lung."
    },
    {
     "id": "g1s-m5",
@@ -93256,7 +94415,11 @@ window.BANK = {
      "Peninsula Indochina"
     ],
     "a": 1,
-    "e": "Peninsula Arabia, în sud-vestul Asiei."
+    "e": "Peninsula Arabia, în sud-vestul Asiei.",
+    "g": {
+     "0": "India e o peninsulă mare, dar Arabia e mai mare. Compară-le pe hartă.",
+     "2": "Indochina e în sud-est și e mai mică decât cea căutată."
+    }
    },
    {
     "id": "g1s-1",
@@ -93271,7 +94434,12 @@ window.BANK = {
      "aproximativ 50%"
     ],
     "a": 2,
-    "e": "Cam 30%, deci aproape o treime."
+    "e": "Cam 30%, deci aproape o treime.",
+    "g": {
+     "0": "Atât e aproape cât Europa și încă puțin. Asia e cel mai mare continent.",
+     "1": "Cam 20% are Africa.",
+     "3": "Jumătate ar fi prea mult: mai sunt șase continente."
+    }
    },
    {
     "id": "g1s-2",
@@ -93280,7 +94448,8 @@ window.BANK = {
     "t": "tf",
     "q": "Meridianul de 180° traversează extremitatea estică a Asiei.",
     "a": true,
-    "e": "Adevărat: se află în zona Peninsulei Ciukotsk și a Strâmtorii Bering."
+    "e": "Adevărat: se află în zona Peninsulei Ciukotsk și a Strâmtorii Bering.",
+    "g": "Meridianul de 180° e opusul celui de la Greenwich. Uită-te în estul Siberiei."
    },
    {
     "id": "g1s-3",
@@ -93313,7 +94482,12 @@ window.BANK = {
      "în Insula Sumatra"
     ],
     "a": 0,
-    "e": "În Peninsula Malacca, la 1°15′ lat. N."
+    "e": "În Peninsula Malacca, la 1°15′ lat. N.",
+    "g": {
+     "1": "Coboară mai mult spre Ecuator: capul e la doar 1° latitudine nordică.",
+     "2": "Coboară mai mult spre Ecuator: capul e la doar 1° latitudine nordică.",
+     "3": "Sumatra e mai la sud, dar e insulă. Se cere Asia continentală."
+    }
    },
    {
     "id": "g1s-5",
@@ -93322,7 +94496,12 @@ window.BANK = {
     "t": "num",
     "q": "Asia continentală se află între Capul Celiuskin (77°44′ N) și Capul Tanjung Piai (1°15′ N). Câte grade întregi de latitudine sunt între ele (rotunjește în jos)?",
     "a": 76,
-    "e": "Sunt în aceeași emisferă, deci scazi: 77°44′ − 1°15′ = 76°29′, deci 76 de grade întregi."
+    "e": "Sunt în aceeași emisferă, deci scazi: 77°44′ − 1°15′ = 76°29′, deci 76 de grade întregi.",
+    "g": {
+     "78": "Ai adunat. Ambele capuri sunt la nord de Ecuator, deci se scad.",
+     "79": "Ai adunat. Ambele capuri sunt la nord de Ecuator, deci se scad.",
+     "77": "Scade și minutele: 77°44′ − 1°15′, apoi rotunjește în jos."
+    }
    },
    {
     "id": "g1s-6",
@@ -93337,7 +94516,12 @@ window.BANK = {
      "peste 70 000"
     ],
     "a": 0,
-    "e": "Peste 17 000 de insule: cel mai mare arhipelag din lume."
+    "e": "Are peste 17 000 de insule și e cel mai mare arhipelag din lume.",
+    "g": {
+     "1": "Peste 7 000 de insule are Arhipelagul Filipinez.",
+     "2": "Verifică zerourile. Numărul e mai mare decât la Filipine, dar nu de zece ori.",
+     "3": "Verifică zerourile. Numărul e mai mare decât la Filipine, dar nu de zece ori."
+    }
    },
    {
     "id": "g1s-7",
@@ -93372,7 +94556,8 @@ window.BANK = {
     "t": "tf",
     "q": "Peninsulele reprezintă aproape 19% din masa continentală asiatică.",
     "a": true,
-    "e": "Iar insulele cam 6%."
+    "e": "Asia are multe peninsule mari, ca Arabia, India și Indochina. Insulele au cam 6%.",
+    "g": "Uită-te la conturul Asiei: Arabia, India, Indochina, Coreea, Kamceatka."
    }
   ],
   "unit": "geografie-7-u1"
@@ -93394,7 +94579,11 @@ window.BANK = {
      "Mekong, în Indochina"
     ],
     "a": 1,
-    "e": "Chang Jiang."
+    "e": "Chang Jiang curge prin China și e cel mai lung fluviu al Asiei.",
+    "g": {
+     "0": "E un fluviu mare, dar primul loc e în China.",
+     "2": "E un fluviu mare, dar primul loc e în China."
+    }
    },
    {
     "id": "gsr-m2",
@@ -93403,7 +94592,8 @@ window.BANK = {
     "t": "tf",
     "q": "Musonul de vară aduce ploi.",
     "a": true,
-    "e": "Bate dinspre ocean spre uscat."
+    "e": "Vara, vântul bate dinspre ocean spre uscat și aduce aer umed.",
+    "g": "Musonul uscat e cel de iarnă."
    },
    {
     "id": "gsr-m3",
@@ -93417,7 +94607,11 @@ window.BANK = {
      "62"
     ],
     "a": 1,
-    "e": "47 de state."
+    "e": "Asia are 47 de state, după manual.",
+    "g": {
+     "0": "Compară cu Africa, care are 54. Asia are cu câteva mai puține.",
+     "2": "Compară cu Africa, care are 54. Asia are cu câteva mai puține."
+    }
    },
    {
     "id": "gsr-m4",
@@ -93426,7 +94620,8 @@ window.BANK = {
     "t": "tf",
     "q": "Seul e capitala Coreei de Sud.",
     "a": true,
-    "e": "Da."
+    "e": "Seul e capitala Coreei de Sud, iar Phenian a Coreei de Nord.",
+    "g": "Capitala cealaltă, Phenian, e a Nordului."
    },
    {
     "id": "gsr-1",
@@ -93441,7 +94636,12 @@ window.BANK = {
      "Elbrus, vârf din Caucaz"
     ],
     "a": 2,
-    "e": "Everest, în Himalaya."
+    "e": "Everest, din Himalaya, are 8 850 m și e cel mai înalt vârf din lume.",
+    "g": {
+     "0": "Fuji e cel mai înalt din Japonia.",
+     "1": "Ararat e cel mai înalt din Turcia.",
+     "3": "Elbrus e în Caucaz, la granița cu Europa, și are sub 6 000 m."
+    }
    },
    {
     "id": "gsr-2",
@@ -93450,7 +94650,8 @@ window.BANK = {
     "t": "tf",
     "q": "Baikal e cel mai adânc lac al Asiei.",
     "a": true,
-    "e": "Da."
+    "e": "Baikal are 1 642 m și e cel mai adânc lac din lume.",
+    "g": "Marea Caspică e mai întinsă, dar nu mai adâncă."
    },
    {
     "id": "gsr-3",
@@ -93468,7 +94669,7 @@ window.BANK = {
      "alizee",
      "uscat"
     ],
-    "e": "Musoni; din ocean."
+    "e": "Musonii bat vara dinspre ocean și aduc ploi, iar iarna bat dinspre uscat."
    },
    {
     "id": "gsr-4",
@@ -93490,7 +94691,7 @@ window.BANK = {
       "Turcia"
      ]
     ],
-    "e": "Capitalele."
+    "e": "Atenție la Turcia: capitala e Ankara, nu Istanbul."
    },
    {
     "id": "gsr-5",
@@ -93505,7 +94706,12 @@ window.BANK = {
      "Indonezia"
     ],
     "a": 2,
-    "e": "India, 1,428 mld. loc."
+    "e": "India are 1,428 miliarde de locuitori și a depășit China.",
+    "g": {
+     "0": "China a fost pe primul loc până de curând.",
+     "1": "Are mult sub un miliard de locuitori.",
+     "3": "Are mult sub un miliard de locuitori."
+    }
    },
    {
     "id": "gsr-6",
@@ -93514,7 +94720,8 @@ window.BANK = {
     "t": "tf",
     "q": "Coreea de Nord și Coreea de Sud sunt separate de paralela de 38°.",
     "a": true,
-    "e": "Da."
+    "e": "Granița urmează aproximativ paralela de 38° lat. N.",
+    "g": "Paralela de 38° lat. N taie peninsula aproape în două."
    },
    {
     "id": "gsr-7",
@@ -93529,7 +94736,12 @@ window.BANK = {
      "Indonezia"
     ],
     "a": 0,
-    "e": "Turcia."
+    "e": "Turcia are teritoriu în Asia și în Europa, de o parte și de alta a Bosforului.",
+    "g": {
+     "1": "Acest stat e doar în Asia. Bosforul e la Istanbul.",
+     "2": "Acest stat e doar în Asia. Bosforul e la Istanbul.",
+     "3": "Acest stat e doar în Asia. Bosforul e la Istanbul."
+    }
    },
    {
     "id": "gsr-8",
@@ -93538,7 +94750,8 @@ window.BANK = {
     "t": "tf",
     "q": "Noul Drum al Mătăsii a fost lansat de China în 2013.",
     "a": true,
-    "e": "Da."
+    "e": "China a lansat proiectul în 2013, cu o rută pe uscat și una pe mare.",
+    "g": "Poate te-ai gândit la vechiul drum, din Antichitate. Aici e cel nou."
    }
   ],
   "unit": "geografie-7-u1"
@@ -93560,7 +94773,11 @@ window.BANK = {
      "câmpiile, cu peste 50%"
     ],
     "a": 0,
-    "e": "Podișurile, aproape 45%; munții au circa 29%."
+    "e": "Podișurile, aproape 45%; munții au circa 29%.",
+    "g": {
+     "1": "Munții au circa 29%. Sunt spectaculoși, dar nu cei mai întinși.",
+     "2": "Câmpiile sunt mari în Siberia de Vest și în China, dar nu ating jumătate."
+    }
    },
    {
     "id": "g2s-m2",
@@ -93569,7 +94786,8 @@ window.BANK = {
     "t": "tf",
     "q": "Țărmul Mării Moarte se află la −430 m, sub nivelul Oceanului Planetar.",
     "a": true,
-    "e": "E unul dintre cele mai coborâte locuri de pe uscat."
+    "e": "E unul dintre cele mai coborâte locuri de pe uscat.",
+    "g": "Pare imposibil ca un țărm să fie sub nivelul oceanului, dar Marea Moartă e un lac dintr-o groapă adâncă."
    },
    {
     "id": "g2s-m3",
@@ -93583,7 +94801,11 @@ window.BANK = {
      "Pangeea"
     ],
     "a": 1,
-    "e": "Laurasia; Gondwana era în emisfera sudică."
+    "e": "Laurasia; Gondwana era în emisfera sudică.",
+    "g": {
+     "0": "Gondwana era în emisfera sudică. Din ea vin India și Arabia.",
+     "2": "Pangeea era uscatul întreg, înainte de rupere."
+    }
    },
    {
     "id": "g2s-m4",
@@ -93620,7 +94842,12 @@ window.BANK = {
      "Podișul Siberiei Centrale"
     ],
     "a": 1,
-    "e": "Podișul Tibet, cu altitudine medie de peste 4 500 m."
+    "e": "Podișul Tibet, cu altitudine medie de peste 4 500 m.",
+    "g": {
+     "0": "Deccan e în India și e mult mai jos.",
+     "2": "Anatolia e în Turcia și e mult mai jos.",
+     "3": "Podișul Siberiei Centrale e întins, dar jos."
+    }
    },
    {
     "id": "g2s-m6",
@@ -93629,7 +94856,8 @@ window.BANK = {
     "t": "tf",
     "q": "Placa Indiană înaintează și azi spre nord.",
     "a": true,
-    "e": "Cu circa 67 mm/an, de aceea Himalaya continuă să se înalțe."
+    "e": "Cu circa 67 mm/an, de aceea Himalaya continuă să se înalțe.",
+    "g": "Mișcarea e lentă, câțiva centimetri pe an, dar nu s-a oprit."
    },
    {
     "id": "g2s-1",
@@ -93644,7 +94872,12 @@ window.BANK = {
      "altitudini care nu trec de 2 000 m"
     ],
     "a": 3,
-    "e": "Asia are vârfuri de peste 8 000 m, deci altitudinile trec cu mult de 2 000 m."
+    "e": "Asia are vârfuri de peste 8 000 m, deci altitudinile trec cu mult de 2 000 m.",
+    "g": {
+     "0": "Aceasta e adevărată pentru Asia. Se cere ce NU se potrivește: gândește-te la Everest.",
+     "1": "Aceasta e adevărată pentru Asia. Se cere ce NU se potrivește: gândește-te la Everest.",
+     "2": "Aceasta e adevărată pentru Asia. Se cere ce NU se potrivește: gândește-te la Everest."
+    }
    },
    {
     "id": "g2s-2",
@@ -93653,7 +94886,10 @@ window.BANK = {
     "t": "num",
     "q": "Care e diferența de altitudine, în metri, între Everest (8 850 m) și țărmul Mării Moarte (−430 m)?",
     "a": 9280,
-    "e": "8 850 + 430 = 9 280 m, fiindcă unul e peste nivelul mării și celălalt sub el."
+    "e": "8 850 + 430 = 9 280 m, fiindcă unul e peste nivelul mării și celălalt sub el.",
+    "g": {
+     "8420": "Ai scăzut. Un punct e deasupra nivelului mării, celălalt dedesubt, deci distanțele se adună."
+    }
    },
    {
     "id": "g2s-3",
@@ -93686,7 +94922,12 @@ window.BANK = {
      "Pamir"
     ],
     "a": 3,
-    "e": "Din nodul Pamir; celălalt nod mare e Armenia."
+    "e": "Din nodul Pamir; celălalt nod mare e Armenia.",
+    "g": {
+     "0": "Din Armenia pornesc munții din vest.",
+     "1": "Altai sunt munți mai la nord, spre Siberia.",
+     "2": "Baikal e un lac."
+    }
    },
    {
     "id": "g2s-5",
@@ -93727,7 +94968,12 @@ window.BANK = {
      "19"
     ],
     "a": 0,
-    "e": "Nouă; cele de peste 7 000 m sunt 50."
+    "e": "Nouă; cele de peste 7 000 m sunt 50.",
+    "g": {
+     "1": "50 sunt vârfurile de peste 7 000 m.",
+     "2": "Recitește numărul din lecție. Atenție: 50 sunt cele de peste 7 000 m.",
+     "3": "Recitește numărul din lecție. Atenție: 50 sunt cele de peste 7 000 m."
+    }
    },
    {
     "id": "g2s-7",
@@ -93736,7 +94982,8 @@ window.BANK = {
     "t": "tf",
     "q": "Himalaya s-au format prin ciocnirea Plăcii Indiene cu Placa Eurasiatică.",
     "a": true,
-    "e": "Placa Indiană, desprinsă din Gondwana, s-a ciocnit cu cea Eurasiatică."
+    "e": "Placa Indiană, desprinsă din Gondwana, s-a ciocnit cu cea Eurasiatică.",
+    "g": "Placa Indiană a venit din sud. Ce se întâmplă cu scoarța când se izbesc două continente?"
    },
    {
     "id": "g2s-8",
@@ -93745,7 +94992,8 @@ window.BANK = {
     "t": "tf",
     "q": "Indusul, Gangele și Brahmaputra își au izvoarele în Munții Altai.",
     "a": false,
-    "e": "Fals: izvorăsc din Munții Himalaya (în Asia sudică)."
+    "e": "Fals: izvorăsc din Munții Himalaya (în Asia sudică).",
+    "g": "Munții Altai sunt departe, în nord. India e chiar la poalele altor munți."
    }
   ],
   "unit": "geografie-7-u1"
@@ -93767,7 +95015,11 @@ window.BANK = {
      "aproape 100%"
     ],
     "a": 0,
-    "e": "Peste 45%."
+    "e": "Asia are peste 45% din rezervele mondiale de cărbuni.",
+    "g": {
+     "1": "China și India scot foarte mult cărbune, deci procentul e mare.",
+     "2": "Și Europa, America și Australia au cărbune."
+    }
    },
    {
     "id": "g9s-m2",
@@ -93776,7 +95028,8 @@ window.BANK = {
     "t": "tf",
     "q": "Iranul exploatează petrol și gaze atât în Golful Persic, cât și în Marea Caspică.",
     "a": true,
-    "e": "Are țărm la ambele."
+    "e": "Iranul are țărm și la Golful Persic, și la Marea Caspică.",
+    "g": "Uită-te pe hartă la Iran: ce are la nord și ce are la sud?"
    },
    {
     "id": "g9s-m3",
@@ -93790,7 +95043,11 @@ window.BANK = {
      "77%"
     ],
     "a": 1,
-    "e": "27%."
+    "e": "În 2022, resursele regenerabile dădeau 27% din energia Asiei.",
+    "g": {
+     "0": "E mai mult: China construiește multe hidrocentrale, turbine și panouri.",
+     "2": "Ar fi foarte bine, dar Asia folosește încă mult cărbune."
+    }
    },
    {
     "id": "g9s-m4",
@@ -93799,7 +95056,8 @@ window.BANK = {
     "t": "tf",
     "q": "Hidrocentrala Trei Defileuri valorifică fluviul Chang Jiang.",
     "a": true,
-    "e": "E cea mai mare din Asia și din lume."
+    "e": "Hidrocentrala e cea mai mare din Asia și din lume.",
+    "g": "Trei Defileuri e în China. Care e cel mai mare fluviu de acolo?"
    },
    {
     "id": "g9s-m5",
@@ -93813,7 +95071,11 @@ window.BANK = {
      "taigaua siberiană"
     ],
     "a": 2,
-    "e": "Taigaua siberiană."
+    "e": "Taigaua siberiană e o pădure uriașă de conifere, cu mult lemn.",
+    "g": {
+     "0": "Pădurea ecuatorială din Filipine s-a micșorat mult prin tăieri.",
+     "1": "Pădurea mediteraneană ocupă suprafețe mici."
+    }
    },
    {
     "id": "g9s-m6",
@@ -93850,7 +95112,12 @@ window.BANK = {
      "Magellan"
     ],
     "a": 1,
-    "e": "Vasco da Gama."
+    "e": "Vasco da Gama a ajuns în India ocolind Africa.",
+    "g": {
+     "0": "Marco Polo a ajuns în China pe uscat, cu 200 de ani mai devreme.",
+     "2": "Columb căuta India, dar a ajuns în America.",
+     "3": "Expediția lui Magellan a înconjurat Pământul, dar după 1519."
+    }
    },
    {
     "id": "g9s-2",
@@ -93859,7 +95126,8 @@ window.BANK = {
     "t": "tf",
     "q": "Asia are două treimi din rezervele mondiale de petrol și gaze naturale.",
     "a": true,
-    "e": "Și peste 45% din cele de cărbuni."
+    "e": "Zona cea mai bogată e Golful Persic.",
+    "g": "Gândește-te la Golful Persic și la Siberia."
    },
    {
     "id": "g9s-3",
@@ -93885,7 +95153,7 @@ window.BANK = {
       "6"
      ]
     ],
-    "e": "Kazahstanul e pe locul 9."
+    "e": "China produce cei mai mulți cărbuni, apoi urmează India și Indonezia. Rusia e pe locul 6."
    },
    {
     "id": "g9s-4",
@@ -93894,7 +95162,12 @@ window.BANK = {
     "t": "num",
     "q": "O regiune produce 4 000 de unități de energie, iar 27% din ele sunt regenerabile. Câte unități sunt regenerabile?",
     "a": 1080,
-    "e": "4 000 × 0,27 = 1 080."
+    "e": "4 000 × 0,27 = 1 080.",
+    "g": {
+     "108": "Verifică zerourile: 4 000 · 27, apoi împarți la 100.",
+     "10800": "Verifică zerourile: 4 000 · 27, apoi împarți la 100.",
+     "2920": "Ai calculat partea neregenerabilă. Se cer cele 27%."
+    }
    },
    {
     "id": "g9s-5",
@@ -93927,7 +95200,12 @@ window.BANK = {
      "sarea"
     ],
     "a": 0,
-    "e": "Bauxita, minereu neferos."
+    "e": "Bauxita e minereul din care se obține aluminiul.",
+    "g": {
+     "1": "Din caolin se face porțelanul.",
+     "2": "Marmura e piatră pentru construcții.",
+     "3": "Sarea se folosește în alimentație și în chimie."
+    }
    },
    {
     "id": "g9s-7",
@@ -93936,7 +95214,8 @@ window.BANK = {
     "t": "tf",
     "q": "Podișul Tibet are cele mai mari suprafețe arabile din Asia și cele mai mari producții de orez.",
     "a": false,
-    "e": "Fals: terenurile arabile și orezul sunt mai ales în regiunile musonice și temperate."
+    "e": "Fals: terenurile arabile și orezul sunt mai ales în regiunile musonice și temperate.",
+    "g": "Podișul Tibet e la peste 4 500 m: e prea rece pentru orez."
    },
    {
     "id": "g9s-8",
@@ -93945,7 +95224,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mările din jurul Japoniei sunt printre cele mai bogate în pește din lume.",
     "a": true,
-    "e": "Resursele piscicole sunt importante pentru Asia."
+    "e": "Resursele piscicole sunt importante pentru Asia.",
+    "g": "Acolo se întâlnesc un curent cald și unul rece. Gândește-te la bucătăria japoneză."
    }
   ],
   "unit": "geografie-7-u1"
@@ -93967,7 +95247,11 @@ window.BANK = {
      "Izmir"
     ],
     "a": 0,
-    "e": "Ankara."
+    "e": "Capitala e Ankara. Istanbul e cel mai mare oraș.",
+    "g": {
+     "1": "Istanbul e cel mai mare oraș și a fost capitala imperiului.",
+     "2": "Izmir e un port mare la Marea Egee."
+    }
    },
    {
     "id": "gtu-m2",
@@ -93976,7 +95260,8 @@ window.BANK = {
     "t": "tf",
     "q": "Turcia are teritoriu și în Europa, și în Asia.",
     "a": true,
-    "e": "E stat transcontinental."
+    "e": "Turcia e stat transcontinental: o parte mică e în Europa, iar restul în Asia.",
+    "g": "Istanbul e pe ambele maluri ale Bosforului. Ce continente sunt de o parte și de alta?"
    },
    {
     "id": "gtu-m3",
@@ -93990,7 +95275,11 @@ window.BANK = {
      "Nilul și Congo"
     ],
     "a": 1,
-    "e": "Curg apoi spre Golful Persic."
+    "e": "Tigrul și Eufratul izvorăsc din Turcia și curg spre Golful Persic.",
+    "g": {
+     "0": "Dunărea și Rinul izvorăsc în centrul Europei.",
+     "2": "Nilul și Congo sunt în Africa."
+    }
    },
    {
     "id": "gtu-m4",
@@ -93999,7 +95288,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lacul Van e un lac sărat.",
     "a": true,
-    "e": "Are peste 3 000 km²."
+    "e": "Van, cel mai mare lac al Turciei, are peste 3 000 km² și apă sărată.",
+    "g": "Lacul nu are scurgere spre mare. Apa se evaporă, iar sărurile rămân."
    },
    {
     "id": "gtu-m5",
@@ -94013,7 +95303,11 @@ window.BANK = {
      "budismul"
     ],
     "a": 1,
-    "e": "Peste 99% musulmani."
+    "e": "Peste 99% dintre locuitori sunt musulmani.",
+    "g": {
+     "0": "Creștinii au fost mulți în trecut, când orașul se numea Constantinopol.",
+     "2": "Budismul e în estul și sud-estul Asiei."
+    }
    },
    {
     "id": "gtu-m6",
@@ -94022,7 +95316,8 @@ window.BANK = {
     "t": "tf",
     "q": "Istanbul e capitala Turciei.",
     "a": false,
-    "e": "Capitala e Ankara."
+    "e": "Fals: capitala e Ankara, deși Istanbul e mult mai mare.",
+    "g": "E cel mai mare și mai vestit, dar capitala a fost mutată în interior."
    },
    {
     "id": "gtu-1",
@@ -94037,7 +95332,12 @@ window.BANK = {
      "Elbrus"
     ],
     "a": 2,
-    "e": "Ararat, 5 165 m."
+    "e": "Ararat, un vulcan din estul țării, are 5 165 m.",
+    "g": {
+     "0": "Etna e în Italia.",
+     "1": "Fuji e în Japonia.",
+     "3": "Elbrus e în Caucaz, în Rusia."
+    }
    },
    {
     "id": "gtu-2",
@@ -94055,7 +95355,7 @@ window.BANK = {
      "Iberică",
      "Arabă"
     ],
-    "e": "Peninsula Asia Mică (Anatolia)."
+    "e": "Peninsula Asia Mică se mai numește Anatolia."
    },
    {
     "id": "gtu-3",
@@ -94064,7 +95364,11 @@ window.BANK = {
     "t": "num",
     "q": "Ararat are 5 165 m, iar Paektu-san 2 744 m. Cu câți metri e mai înalt Ararat?",
     "a": 2421,
-    "e": "5 165 − 2 744 = 2 421 m."
+    "e": "5 165 − 2 744 = 2 421 m.",
+    "g": {
+     "7909": "Ai adunat. „Cu cât e mai înalt” cere o diferență.",
+     "3421": "Verifică scăderea cu împrumut la mii: 5 165 − 2 744."
+    }
    },
    {
     "id": "gtu-4",
@@ -94086,7 +95390,7 @@ window.BANK = {
       "fluviu"
      ]
     ],
-    "e": "Munți, lac, fluviu."
+    "e": "Pontici sunt munți din nord, Van e un lac, iar Eufratul e un fluviu."
    },
    {
     "id": "gtu-5",
@@ -94101,7 +95405,12 @@ window.BANK = {
      "de deșert cald"
     ],
     "a": 2,
-    "e": "Pin de Alep, mirt, laur."
+    "e": "Cresc pinul de Alep, mirtul și laurul, plante obișnuite cu veri secetoase.",
+    "g": {
+     "0": "Tundra e lângă Cercul Polar.",
+     "1": "Taigaua e în Siberia.",
+     "3": "Coasta nu e deșert: iernile sunt ploioase."
+    }
    },
    {
     "id": "gtu-6",
@@ -94110,7 +95419,8 @@ window.BANK = {
     "t": "tf",
     "q": "Populația urbană din Turcia e de peste 70%.",
     "a": true,
-    "e": "77%."
+    "e": "Populația urbană e de 77%, deci peste trei sferturi.",
+    "g": "Istanbul și Ankara au milioane de locuitori. Verifică procentul."
    },
    {
     "id": "gtu-7",
@@ -94125,7 +95435,12 @@ window.BANK = {
      "Marea Baltică cu Marea Nordului"
     ],
     "a": 0,
-    "e": "Prin Marea Marmara."
+    "e": "Drumul trece prin Marea Marmara, aflată între cele două strâmtori.",
+    "g": {
+     "1": "Între Marea Roșie și Oceanul Indian e Bab el-Mandeb.",
+     "2": "Marea Caspică e închisă, deci nu are strâmtori.",
+     "3": "Acestea sunt în nordul Europei."
+    }
    },
    {
     "id": "gtu-8",
@@ -94134,7 +95449,8 @@ window.BANK = {
     "t": "tf",
     "q": "Turcia e republică prezidențială.",
     "a": true,
-    "e": "Capitala e Ankara."
+    "e": "Președintele conduce și guvernul. Capitala e Ankara.",
+    "g": "A fost imperiu, cu un sultan. Azi are un președinte."
    }
   ],
   "unit": "geografie-7-u1"
@@ -94156,7 +95472,11 @@ window.BANK = {
      "Tropicul Capricornului"
     ],
     "a": 2,
-    "e": "Tropicul Capricornului, în emisfera sudică."
+    "e": "Tropicul Capricornului, în emisfera sudică.",
+    "g": {
+     "0": "Ecuatorul e mai la nord, prin Indonezia.",
+     "1": "Tropicul Racului e în emisfera nordică. Australia e în cea sudică."
+    }
    },
    {
     "id": "g1o-m2",
@@ -94165,7 +95485,8 @@ window.BANK = {
     "t": "tf",
     "q": "Australia este înconjurată în întregime de mări și oceane.",
     "a": true,
-    "e": "Vest și sud: Oceanul Indian; est: Oceanul Pacific."
+    "e": "Vest și sud: Oceanul Indian; est: Oceanul Pacific.",
+    "g": "Spre deosebire de Asia sau Europa, nu are graniță de uscat cu nimeni."
    },
    {
     "id": "g1o-m3",
@@ -94179,7 +95500,11 @@ window.BANK = {
      "Fiji"
     ],
     "a": 0,
-    "e": "Tasmania, în sud."
+    "e": "Tasmania, în sud, s-a desprins din continent.",
+    "g": {
+     "1": "Noua Zeelandă e mai departe, la sud-est, și ține de Oceania.",
+     "2": "Fiji e un arhipelag mic, departe în Pacific."
+    }
    },
    {
     "id": "g1o-m4",
@@ -94193,7 +95518,11 @@ window.BANK = {
      "Gondwana"
     ],
     "a": 2,
-    "e": "Gondwana."
+    "e": "Australia s-a desprins din Gondwana, vechiul continent sudic.",
+    "g": {
+     "0": "Pangeea era uscatul întreg, înainte de rupere.",
+     "1": "Laurasia era în nord. Australia e în sud."
+    }
    },
    {
     "id": "g1o-m5",
@@ -94202,7 +95531,8 @@ window.BANK = {
     "t": "tf",
     "q": "Munții din est lasă aerul umed din Pacific să ajungă în interiorul Australiei.",
     "a": false,
-    "e": "Îl opresc, de aceea interiorul e arid."
+    "e": "Îl opresc, de aceea interiorul e arid.",
+    "g": "Aerul umed urcă pe munte, se răcește și plouă pe coastă. Ce mai trece dincolo?"
    },
    {
     "id": "g1o-m6",
@@ -94216,7 +95546,11 @@ window.BANK = {
      "fiorduri, ca în Norvegia"
     ],
     "a": 0,
-    "e": "Creek-uri; wadi sunt în Sahara."
+    "e": "Creek-uri; wadi sunt în Sahara.",
+    "g": {
+     "1": "Wadi-uri sunt în Sahara. Fenomenul e același, dar numele e altul.",
+     "2": "Fiordurile sunt văi săpate de ghețari și umplute de mare."
+    }
    },
    {
     "id": "g1o-m7",
@@ -94225,7 +95559,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lacul Eyre e un lac sărat, de obicei fără apă.",
     "a": true,
-    "e": "Se umple foarte rar."
+    "e": "Ploile sunt atât de rare, încât lacul se umple foarte rar.",
+    "g": "Pe hartă e albastru, dar în realitate se vede mai mult sare decât apă."
    },
    {
     "id": "g1o-1",
@@ -94240,7 +95575,12 @@ window.BANK = {
      "al treilea ca mărime"
     ],
     "a": 1,
-    "e": "Cel mai mic continent: 7,68 mil. km²."
+    "e": "Cel mai mic continent: 7,68 mil. km².",
+    "g": {
+     "0": "Cel mai întins e Asia.",
+     "2": "Al doilea e Africa.",
+     "3": "Al treilea e America de Nord."
+    }
    },
    {
     "id": "g1o-2",
@@ -94267,7 +95607,10 @@ window.BANK = {
     "t": "num",
     "q": "Un continent are punctul nordic la 10° S și cel sudic la 35° S. Pe câte grade de latitudine se întinde?",
     "a": 25,
-    "e": "35 − 10 = 25 de grade."
+    "e": "35 − 10 = 25 de grade.",
+    "g": {
+     "45": "Ai adunat. Ambele puncte sunt la sud de Ecuator, deci se scad."
+    }
    },
    {
     "id": "g1o-4",
@@ -94282,7 +95625,12 @@ window.BANK = {
      "podiș vechi, câmpii centrale, cordilieră"
     ],
     "a": 3,
-    "e": "Podiș vechi în vest, câmpii în centru, Cordiliera Australiană în est."
+    "e": "Podiș vechi în vest, câmpii în centru, Cordiliera Australiană în est.",
+    "g": {
+     "0": "Ai citit de la est la vest. Munții sunt lângă Pacific.",
+     "1": "Cordiliera e în est, deci vine la urmă.",
+     "2": "Podișul vechi e în vest, deci e primul."
+    }
    },
    {
     "id": "g1o-5",
@@ -94291,7 +95639,8 @@ window.BANK = {
     "t": "tf",
     "q": "Altitudinea maximă din Australia este de peste 5 000 m.",
     "a": false,
-    "e": "Maximum 2 228 m (Kosciuszko)."
+    "e": "Fals: altitudinea maximă e de 2 228 m, în Vârful Kosciuszko.",
+    "g": "Australia e cel mai jos continent, cu munți vechi și tociți."
    },
    {
     "id": "g1o-6",
@@ -94313,7 +95662,7 @@ window.BANK = {
       "în vest și în nord"
      ]
     ],
-    "e": "Cele trei trepte din manual."
+    "e": "Cordiliera e în est, podișul vechi în vest și în nord, iar Câmpia Nullarbor în sud."
    },
    {
     "id": "g1o-7",
@@ -94328,7 +95677,12 @@ window.BANK = {
      "Lacul Eyre"
     ],
     "a": 0,
-    "e": "Darling; Ord e râul barat pentru Lacul Argyle."
+    "e": "Darling; Ord e râul barat pentru Lacul Argyle.",
+    "g": {
+     "1": "Ord e râul barat pentru Lacul Argyle, departe în nord.",
+     "2": "Acesta e un lac. Un afluent e un râu.",
+     "3": "Acesta e un lac. Un afluent e un râu."
+    }
    },
    {
     "id": "g1o-8",
@@ -94337,7 +95691,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lacul Argyle este un lac antropic.",
     "a": true,
-    "e": "E făcut prin bararea râului Ord."
+    "e": "Lacul a fost făcut de oameni, prin bararea râului Ord.",
+    "g": "Antropic înseamnă făcut de om. Există un baraj pe râul Ord."
    }
   ],
   "unit": "geografie-7-u4"
@@ -94359,7 +95714,11 @@ window.BANK = {
      "două state și șase teritorii"
     ],
     "a": 1,
-    "e": "Șase state și două teritorii."
+    "e": "Federația are șase state și două teritorii.",
+    "g": {
+     "0": "Recitește numerele din lecție. Statele sunt mai multe decât teritoriile.",
+     "2": "Recitește numerele din lecție. Statele sunt mai multe decât teritoriile."
+    }
    },
    {
     "id": "g2o-m2",
@@ -94368,7 +95727,8 @@ window.BANK = {
     "t": "tf",
     "q": "Australia este singurul continent ocupat de un singur stat.",
     "a": true,
-    "e": "Uniunea Australiană."
+    "e": "Statul se numește Uniunea Australiană și ocupă tot continentul.",
+    "g": "Europa are zeci de state, dar aici nu există nicio graniță pe uscat."
    },
    {
     "id": "g2o-m3",
@@ -94382,7 +95742,11 @@ window.BANK = {
      "peste 20%"
     ],
     "a": 1,
-    "e": "Doar 3,2%, deși sunt cei mai vechi locuitori."
+    "e": "Doar 3,2%, deși sunt cei mai vechi locuitori.",
+    "g": {
+     "0": "Au fost singurii locuitori, dar colonizarea a schimbat totul. Azi sunt puțini.",
+     "2": "Au fost singurii locuitori, dar colonizarea a schimbat totul. Azi sunt puțini."
+    }
    },
    {
     "id": "g2o-m4",
@@ -94396,7 +95760,11 @@ window.BANK = {
      "Canberra"
     ],
     "a": 2,
-    "e": "Canberra."
+    "e": "Canberra e capitala. Sydney și Melbourne sunt mai mari.",
+    "g": {
+     "0": "Melbourne e cel mai mare ca populație.",
+     "1": "Sydney e cel mai cunoscut, dar nu e capitala."
+    }
    },
    {
     "id": "g2o-m5",
@@ -94410,7 +95778,11 @@ window.BANK = {
      "agricultura"
     ],
     "a": 0,
-    "e": "Serviciile: transporturi, turism, comerț."
+    "e": "Serviciile: transporturi, turism, comerț.",
+    "g": {
+     "1": "Australia vinde lână, dar textilele nu sunt pe primul loc.",
+     "2": "Agricultura e vestită, dar aduce mai puțini bani decât alt sector."
+    }
    },
    {
     "id": "g2o-m6",
@@ -94419,7 +95791,8 @@ window.BANK = {
     "t": "tf",
     "q": "Agricultura australiană se bazează în principal pe creșterea animalelor.",
     "a": true,
-    "e": "Ovine și bovine."
+    "e": "Se cresc mai ales oi și vite, pentru că pășunile sunt întinse.",
+    "g": "Mare parte din teren e prea uscată pentru culturi, dar are iarbă pentru oi."
    },
    {
     "id": "g2o-1",
@@ -94434,7 +95807,12 @@ window.BANK = {
      "Regatul Oceaniei"
     ],
     "a": 2,
-    "e": "Uniunea Australiană."
+    "e": "Numele oficial e Uniunea Australiană, fiindcă e formată din mai multe state.",
+    "g": {
+     "0": "Australia nu e republică: șeful statului e un rege.",
+     "1": "Are state federale, dar numele oficial e altul.",
+     "3": "Regele e șeful statului, dar numele nu e „regat”."
+    }
    },
    {
     "id": "g2o-2",
@@ -94452,7 +95830,7 @@ window.BANK = {
      "federal",
      "unitar"
     ],
-    "e": "Monarhie și stat federal."
+    "e": "Australia e monarhie, cu regele Regatului Unit ca șef al statului, și stat federal."
    },
    {
     "id": "g2o-3",
@@ -94461,7 +95839,11 @@ window.BANK = {
     "t": "num",
     "q": "O țară are 30 de milioane de locuitori pe 6 milioane km². Câți loc./km² are?",
     "a": 5,
-    "e": "30 : 6 = 5."
+    "e": "30 de milioane : 6 milioane km² = 5 loc./km².",
+    "g": {
+     "180": "Ai înmulțit. Densitatea arată câți oameni revin la un km², deci împarți.",
+     "0.2": "Ai împărțit invers. Oamenii se împart la suprafață."
+    }
    },
    {
     "id": "g2o-4",
@@ -94476,7 +95858,12 @@ window.BANK = {
      "aproape 100%"
     ],
     "a": 2,
-    "e": "86,6%."
+    "e": "86,6% dintre australieni trăiesc la oraș, mai ales pe coastă.",
+    "g": {
+     "0": "E invers: puțini trăiesc la sate sau la ferme.",
+     "1": "E mai mult: interiorul e deșertic, iar oamenii s-au strâns în orașe.",
+     "3": "Mai sunt și ferme uriașe de oi și vite, unde trăiesc unii australieni."
+    }
    },
    {
     "id": "g2o-5",
@@ -94498,7 +95885,7 @@ window.BANK = {
       "capitala țării, în interior"
      ]
     ],
-    "e": "Trei orașe din manual."
+    "e": "Sydney e centrul economic, Melbourne e cel mai mare ca populație, iar Canberra e capitala."
    },
    {
     "id": "g2o-6",
@@ -94507,7 +95894,8 @@ window.BANK = {
     "t": "tf",
     "q": "Populația Australiei e răspândită uniform pe tot continentul.",
     "a": false,
-    "e": "Interiorul deșertic e aproape nelocuit; orașele sunt în est și sud-est."
+    "e": "Interiorul deșertic e aproape nelocuit; orașele sunt în est și sud-est.",
+    "g": "Interiorul e deșert. Unde plouă mai mult și sunt porturi?"
    },
    {
     "id": "g2o-7",
@@ -94522,7 +95910,12 @@ window.BANK = {
      "doar terenuri arabile"
     ],
     "a": 2,
-    "e": "Minereuri feroase și neferoase, combustibili fosili."
+    "e": "Minereuri feroase și neferoase, combustibili fosili.",
+    "g": {
+     "0": "Apa dulce e chiar puțină.",
+     "1": "Lemn există, dar bogăția principală e în subsol.",
+     "3": "Mult teren e deșert, deci terenul arabil e puțin."
+    }
    },
    {
     "id": "g2o-8",
@@ -94531,7 +95924,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Australia se cultivă și plante tropicale, și grâu.",
     "a": true,
-    "e": "Clima variază de la nord la sud."
+    "e": "Nordul e cald și umed, bun pentru plante tropicale, iar sudul e temperat, bun pentru grâu.",
+    "g": "Australia e întinsă de la nord la sud: nordul e tropical, sudul temperat."
    }
   ],
   "unit": "geografie-7-u4"
@@ -94553,7 +95947,11 @@ window.BANK = {
      "Antarctida"
     ],
     "a": 0,
-    "e": "Australia: 7,68 milioane km²."
+    "e": "Australia: 7,68 milioane km².",
+    "g": {
+     "1": "Europa e puțin mai mare decât Australia.",
+     "2": "Antarctida e mult mai mare, circa 14 milioane km²."
+    }
    },
    {
     "id": "gro-m2",
@@ -94562,7 +95960,8 @@ window.BANK = {
     "t": "tf",
     "q": "Australia are climă aridă și semiaridă pe peste 40% din suprafață.",
     "a": true,
-    "e": "Interiorul e deșertic."
+    "e": "Clima aridă ocupă mai ales interiorul continentului, care e deșertic.",
+    "g": "Gândește-te la interiorul Australiei, văzut din satelit: e roșu, nu verde."
    },
    {
     "id": "gro-m3",
@@ -94576,7 +95975,11 @@ window.BANK = {
      "Micronezia"
     ],
     "a": 2,
-    "e": "Micronezia."
+    "e": "Micronezia e în nord-vestul Oceaniei și are insule foarte mici.",
+    "g": {
+     "0": "Polinezia e în est.",
+     "1": "Melanezia e mai la sud, lângă Australia."
+    }
    },
    {
     "id": "gro-m4",
@@ -94585,7 +95988,8 @@ window.BANK = {
     "t": "tf",
     "q": "La est de meridianul de 180° e cu o zi mai târziu decât la vest.",
     "a": false,
-    "e": "La vest e mai târziu."
+    "e": "Fals: la est e cu o zi mai devreme. Când la vest e luni, la est e încă duminică.",
+    "g": "Ai inversat sensul. Noua zi începe la vest de linie, de exemplu în Noua Zeelandă."
    },
    {
     "id": "gro-m5",
@@ -94599,7 +96003,11 @@ window.BANK = {
      "Tratatul Polar"
     ],
     "a": 0,
-    "e": "Tratatul Antarctic."
+    "e": "Tratatul Antarctic, din 1959, păstrează continentul pentru cercetare.",
+    "g": {
+     "1": "Numele e mai simplu: vine chiar de la numele continentului.",
+     "2": "Numele e mai simplu: vine chiar de la numele continentului."
+    }
    },
    {
     "id": "gro-m6",
@@ -94608,7 +96016,8 @@ window.BANK = {
     "t": "tf",
     "q": "Racoviță a petrecut o iarnă în Antarctica.",
     "a": true,
-    "e": "În expediția „Belgica”, 1897–1899."
+    "e": "A participat la expediția „Belgica”, din 1897–1899.",
+    "g": "Racoviță era naturalistul expediției „Belgica”, prinsă în gheață."
    },
    {
     "id": "gro-1",
@@ -94623,7 +96032,12 @@ window.BANK = {
      "Canberra"
     ],
     "a": 3,
-    "e": "Canberra."
+    "e": "Capitala e Canberra. Sydney și Melbourne sunt mai mari.",
+    "g": {
+     "0": "Sydney e cel mai cunoscut oraș, nu capitala.",
+     "1": "Melbourne e cel mai mare ca populație.",
+     "2": "Perth e pe coasta de vest, foarte departe de capitală."
+    }
    },
    {
     "id": "gro-2",
@@ -94650,7 +96064,12 @@ window.BANK = {
     "t": "num",
     "q": "Două state au 3 100 000 și 2 400 000 de locuitori. Câți au împreună?",
     "a": 5500000,
-    "e": "3 100 000 + 2 400 000 = 5 500 000."
+    "e": "3 100 000 + 2 400 000 = 5 500 000.",
+    "g": {
+     "700000": "Ai scăzut. „Împreună” cere o adunare.",
+     "550000": "Verifică zerourile: ambele numere sunt de ordinul milioanelor.",
+     "55000000": "Verifică zerourile: ambele numere sunt de ordinul milioanelor."
+    }
    },
    {
     "id": "gro-4",
@@ -94672,7 +96091,7 @@ window.BANK = {
       "Hawaii"
      ]
     ],
-    "e": "Cele trei origini."
+    "e": "Noua Zeelandă s-a desprins din continent, insulele din Polinezia sunt mai ales din corali, iar Hawaii din vulcani."
    },
    {
     "id": "gro-5",
@@ -94687,7 +96106,12 @@ window.BANK = {
      "cangurul"
     ],
     "a": 2,
-    "e": "Kiwi; cangurul e marsupial, nu pasăre."
+    "e": "Kiwi; cangurul e marsupial, nu pasăre.",
+    "g": {
+     "0": "Albatrosul zboară peste toate oceanele sudice.",
+     "1": "Pinguinii trăiesc pe multe țărmuri sudice.",
+     "3": "Cangurul e un mamifer din Australia."
+    }
    },
    {
     "id": "gro-6",
@@ -94696,7 +96120,8 @@ window.BANK = {
     "t": "tf",
     "q": "Antarctida are populație permanentă numeroasă.",
     "a": false,
-    "e": "Nu are populație permanentă."
+    "e": "Fals: în Antarctida stau doar cercetători, temporar.",
+    "g": "Acolo sunt doar stații de cercetare, unde oamenii stau temporar."
    },
    {
     "id": "gro-7",
@@ -94711,7 +96136,12 @@ window.BANK = {
      "savana"
     ],
     "a": 2,
-    "e": "Calota glaciară, 98%."
+    "e": "Calota glaciară acoperă 98% din continent.",
+    "g": {
+     "0": "E foarte uscată, ca un deșert, dar nu are nisip.",
+     "1": "Plantele acestea au nevoie de căldură.",
+     "3": "Plantele acestea au nevoie de căldură."
+    }
    },
    {
     "id": "gro-8",
@@ -94726,7 +96156,12 @@ window.BANK = {
      "septembrie"
     ],
     "a": 2,
-    "e": "Vara emisferei sudice."
+    "e": "În decembrie–ianuarie e vară în emisfera sudică.",
+    "g": {
+     "0": "Atunci e iarnă la Polul Sud, cu noapte continuă.",
+     "1": "Atunci e toamnă sau început de primăvară acolo, deci foarte frig. Caută vara emisferei sudice.",
+     "3": "Atunci e toamnă sau început de primăvară acolo, deci foarte frig. Caută vara emisferei sudice."
+    }
    }
   ],
   "unit": "geografie-7-u4"
@@ -94748,7 +96183,11 @@ window.BANK = {
      "30%"
     ],
     "a": 2,
-    "e": "Doar 30% din peste 600 000."
+    "e": "Au fost cercetate doar 30% dintre cele peste 600 000 de specii.",
+    "g": {
+     "0": "Cercetătorii au încă mult de lucru: cele mai multe specii nu au nici nume.",
+     "1": "Cercetătorii au încă mult de lucru: cele mai multe specii nu au nici nume."
+    }
    },
    {
     "id": "g3o-m2",
@@ -94757,7 +96196,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un organism endemic se găsește natural pe toate continentele.",
     "a": false,
-    "e": "Endemic = numai într-o anumită regiune."
+    "e": "Fals: endemic înseamnă că trăiește natural numai într-o anumită regiune.",
+    "g": "Ai descris o specie răspândită peste tot. „Endemic” e contrariul."
    },
    {
     "id": "g3o-m3",
@@ -94771,7 +96211,11 @@ window.BANK = {
      "prin vecinătatea directă cu Asia"
     ],
     "a": 1,
-    "e": "Izolarea."
+    "e": "Izolate de alte continente, plantele și animalele au evoluat separat.",
+    "g": {
+     "0": "Clima e mai ales caldă și uscată.",
+     "2": "Între Asia și Australia e mare. Gândește-te ce se întâmplă când animalele nu se pot amesteca."
+    }
    },
    {
     "id": "g3o-m4",
@@ -94785,7 +96229,11 @@ window.BANK = {
      "koala, din eucalipți"
     ],
     "a": 0,
-    "e": "Ornitorincul și echidna."
+    "e": "Ornitorincul și echidna sunt mamifere care depun ouă.",
+    "g": {
+     "1": "Acesta e marsupial: naște pui foarte mici, care cresc într-o pungă.",
+     "2": "Acesta e marsupial: naște pui foarte mici, care cresc într-o pungă."
+    }
    },
    {
     "id": "g3o-m5",
@@ -94794,7 +96242,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cangurul e un marsupial.",
     "a": true,
-    "e": "Își crește puiul într-o pungă."
+    "e": "Își crește puiul într-o pungă.",
+    "g": "Marsupiu înseamnă pungă. Unde stă puiul de cangur?"
    },
    {
     "id": "g3o-m6",
@@ -94808,7 +96257,11 @@ window.BANK = {
      "arbori veșnic verzi, endemici"
     ],
     "a": 2,
-    "e": "Peste 800 de specii."
+    "e": "Sunt arbori veșnic verzi, cu peste 800 de specii.",
+    "g": {
+     "0": "Au frunze: koala chiar le mănâncă.",
+     "1": "Își păstrează frunzele tot anul."
+    }
    },
    {
     "id": "g3o-1",
@@ -94823,7 +96276,12 @@ window.BANK = {
      "peste 6 milioane"
     ],
     "a": 2,
-    "e": "Peste 600 000."
+    "e": "Se estimează peste 600 000 de specii, iar cele mai multe sunt încă necercetate.",
+    "g": {
+     "0": "Sunt mult mai multe. Verifică zerourile.",
+     "1": "Sunt mult mai multe. Verifică zerourile.",
+     "3": "E prea mult: atâtea nu au fost descrise nici pe toată planeta."
+    }
    },
    {
     "id": "g3o-2",
@@ -94841,7 +96299,7 @@ window.BANK = {
      "30%",
      "90%"
     ],
-    "e": "Endemice; 30% cercetate."
+    "e": "Endemice înseamnă numai de acolo. Doar 30% dintre specii au fost cercetate."
    },
    {
     "id": "g3o-3",
@@ -94850,7 +96308,11 @@ window.BANK = {
     "t": "num",
     "q": "Dintr-o regiune cu 1 000 de specii, 40% sunt cercetate. Câte nu au fost cercetate?",
     "a": 600,
-    "e": "100% − 40% = 60%; 60% din 1 000 = 600."
+    "e": "100% − 40% = 60%; 60% din 1 000 = 600.",
+    "g": {
+     "400": "400 sunt cele cercetate. Se cer celelalte.",
+     "960": "Ai scăzut 40 direct. Calculează întâi cât înseamnă 40% din 1 000."
+    }
    },
    {
     "id": "g3o-4",
@@ -94865,7 +96327,12 @@ window.BANK = {
      "cangurul"
     ],
     "a": 0,
-    "e": "Echidna depune ouă."
+    "e": "Echidna depune ouă, ca ornitorincul. Marsupialele își cresc puiul într-o pungă.",
+    "g": {
+     "1": "Acesta își crește puiul în pungă, deci e marsupial. Caută-l pe cel care depune ouă.",
+     "2": "Acesta își crește puiul în pungă, deci e marsupial. Caută-l pe cel care depune ouă.",
+     "3": "Acesta își crește puiul în pungă, deci e marsupial. Caută-l pe cel care depune ouă."
+    }
    },
    {
     "id": "g3o-5",
@@ -94887,7 +96354,7 @@ window.BANK = {
       "arbore veșnic verde"
      ]
     ],
-    "e": "Trei exemple din lecție."
+    "e": "Cangurul are pungă, ornitorincul depune ouă, iar eucaliptul e un arbore veșnic verde."
    },
    {
     "id": "g3o-6",
@@ -94896,7 +96363,8 @@ window.BANK = {
     "t": "tf",
     "q": "Koala trăiește în păduri cu eucalipți.",
     "a": true,
-    "e": "Și opossumul trăiește acolo."
+    "e": "Koala se hrănește cu frunze de eucalipt.",
+    "g": "Koala stă aproape toată viața în copacii din care se hrănește."
    },
    {
     "id": "g3o-7",
@@ -94911,7 +96379,12 @@ window.BANK = {
      "Marea Mediterană, din Europa"
     ],
     "a": 0,
-    "e": "Marea Barieră de Corali, lângă țărmul estic."
+    "e": "Marea Barieră de Corali, lângă țărmul estic.",
+    "g": {
+     "1": "Marea Roșie are și ea corali, dar mai puțini.",
+     "2": "Marea Neagră e prea rece pentru recife de corali.",
+     "3": "Mediterana nu are recife mari. Coralii vor apă caldă."
+    }
    },
    {
     "id": "g3o-8",
@@ -94920,7 +96393,8 @@ window.BANK = {
     "t": "tf",
     "q": "Diavolul tasmanian trăiește în Tasmania.",
     "a": true,
-    "e": "Marsupial din Tasmania."
+    "e": "E un marsupial carnivor, care trăiește în Tasmania.",
+    "g": "Numele îți spune insula în care trăiește."
    }
   ],
   "unit": "geografie-7-u4"
@@ -94942,7 +96416,11 @@ window.BANK = {
      "Peru și Bolivia"
     ],
     "a": 0,
-    "e": "Cu toate celelalte are graniță."
+    "e": "Cu toate celelalte are graniță.",
+    "g": {
+     "1": "Cu acestea are graniță. Caută două state despărțite de Brazilia prin alte țări.",
+     "2": "Cu acestea are graniță. Caută două state despărțite de Brazilia prin alte țări."
+    }
    },
    {
     "id": "gbr-m2",
@@ -94951,7 +96429,8 @@ window.BANK = {
     "t": "tf",
     "q": "Câmpia Amazonului e înconjurată de podișuri în Brazilia.",
     "a": true,
-    "e": "Guyanelor, Brazilian, Mato Grosso."
+    "e": "O înconjoară podișurile Guyanelor, Brazilian și Mato Grosso.",
+    "g": "Câmpia e joasă, iar la nord și la sud terenul se ridică."
    },
    {
     "id": "gbr-m3",
@@ -94965,7 +96444,11 @@ window.BANK = {
      "prerie, din America de Nord"
     ],
     "a": 1,
-    "e": "Campos e savana din Mato Grosso."
+    "e": "Caatinga e savana uscată din nord-est, iar campos e savana din Mato Grosso.",
+    "g": {
+     "0": "Pampas e stepa din Argentina.",
+     "2": "Preria e stepa din America de Nord."
+    }
    },
    {
     "id": "gbr-m4",
@@ -94979,7 +96462,11 @@ window.BANK = {
      "Brasília"
     ],
     "a": 1,
-    "e": "Peste 20 de milioane în aglomerație."
+    "e": "Peste 20 de milioane în aglomerație.",
+    "g": {
+     "0": "Rio e cel mai vestit, dar e pe locul al doilea în Brazilia.",
+     "2": "Brasília e capitala, un oraș mai nou și mai mic."
+    }
    },
    {
     "id": "gbr-m5",
@@ -94988,7 +96475,8 @@ window.BANK = {
     "t": "tf",
     "q": "Capitala Braziliei e Rio de Janeiro.",
     "a": false,
-    "e": "E Brasília, din 1960."
+    "e": "Fals: din 1960, capitala e Brasília, construită special în interiorul țării.",
+    "g": "A fost capitală până în 1960. Apoi s-a construit un oraș nou, în interior."
    },
    {
     "id": "gbr-m6",
@@ -94998,11 +96486,15 @@ window.BANK = {
     "q": "La ce produs ocupă Brazilia locul 1 în lume?",
     "o": [
      "soia",
-     "cafea de munte",
+     "ceai",
      "lână"
     ],
     "a": 0,
-    "e": "Soia."
+    "e": "Brazilia e pe primul loc în lume la soia.",
+    "g": {
+     "1": "Ceaiul vine mai ales din China și India.",
+     "2": "Lâna vine mai ales din Australia și Noua Zeelandă."
+    }
    },
    {
     "id": "gbr-1",
@@ -95017,7 +96509,12 @@ window.BANK = {
      "Altiplano"
     ],
     "a": 0,
-    "e": "Câmpia Amazonului, cu selvasul."
+    "e": "Câmpia Amazonului, cu selvasul.",
+    "g": {
+     "1": "Patagonia e în Argentina, în sud.",
+     "2": "Anzii sunt în vest, în afara Braziliei.",
+     "3": "Altiplano e în Bolivia și Peru."
+    }
    },
    {
     "id": "gbr-2",
@@ -95044,7 +96541,11 @@ window.BANK = {
     "t": "num",
     "q": "O țară are 100 de milioane de locuitori pe 5 milioane km². Care e densitatea medie, în loc./km²?",
     "a": 20,
-    "e": "100 : 5 = 20."
+    "e": "100 de milioane : 5 milioane km² = 20 loc./km².",
+    "g": {
+     "500": "Ai înmulțit. Densitatea arată câți oameni revin la un km², deci împarți.",
+     "2": "Verifică împărțirea: milioanele se simplifică și rămâne 100 : 5."
+    }
    },
    {
     "id": "gbr-4",
@@ -95059,7 +96560,12 @@ window.BANK = {
      "franceza, ca în Guyana Franceză"
     ],
     "a": 2,
-    "e": "A fost colonie portugheză."
+    "e": "Brazilia a fost colonie portugheză.",
+    "g": {
+     "0": "Vecinii vorbesc spaniola, dar Brazilia a avut alt colonizator.",
+     "1": "Aceasta se vorbește într-un teritoriu mic, vecin. Cine a colonizat Brazilia?",
+     "3": "Aceasta se vorbește într-un teritoriu mic, vecin. Cine a colonizat Brazilia?"
+    }
    },
    {
     "id": "gbr-5",
@@ -95090,7 +96596,8 @@ window.BANK = {
     "t": "tf",
     "q": "Brazilia are cel mai mare număr de catolici din lume.",
     "a": true,
-    "e": "Majoritatea brazilienilor sunt creștini catolici."
+    "e": "Majoritatea brazilienilor sunt creștini catolici.",
+    "g": "Poate te-ai gândit la Italia, unde e Vaticanul. Brazilia are însă mult mai mulți locuitori."
    },
    {
     "id": "gbr-7",
@@ -95105,7 +96612,12 @@ window.BANK = {
      "salare"
     ],
     "a": 2,
-    "e": "Barrios și barriadas sunt în alte țări."
+    "e": "Barrios și barriadas sunt în alte țări.",
+    "g": {
+     "0": "Acesta e un cuvânt spaniol, din alte țări. În Brazilia se vorbește portugheza.",
+     "1": "Acesta e un cuvânt spaniol, din alte țări. În Brazilia se vorbește portugheza.",
+     "3": "Salarele sunt lacuri sărate din Anzi."
+    }
    },
    {
     "id": "gbr-8",
@@ -95114,7 +96626,8 @@ window.BANK = {
     "t": "tf",
     "q": "Brazilia e cea mai mare putere economică a Americii Latine.",
     "a": true,
-    "e": "Cu enorme resurse naturale."
+    "e": "Are resurse naturale enorme, industrie și multă agricultură.",
+    "g": "Poate te-ai gândit la Mexic, care e pe locul al doilea."
    }
   ],
   "unit": "geografie-7-u3"
@@ -95136,7 +96649,11 @@ window.BANK = {
      "în Peninsula Sinai"
     ],
     "a": 2,
-    "e": "Sfânta Ecaterina (2 637 m) e în Sinai, partea asiatică a Egiptului."
+    "e": "Sfânta Ecaterina (2 637 m) e în Sinai, partea asiatică a Egiptului.",
+    "g": {
+     "0": "Deșertul Libiei are depresiuni, ca Qattara.",
+     "1": "Delta e o câmpie joasă, la nivelul mării."
+    }
    },
    {
     "id": "afe-m2",
@@ -95145,7 +96662,8 @@ window.BANK = {
     "t": "tf",
     "q": "Depresiunea Qattara coboară sub nivelul mării.",
     "a": true,
-    "e": "Ajunge la −133 m, în Deșertul Libiei."
+    "e": "Ajunge la −133 m, în Deșertul Libiei.",
+    "g": "Nu doar țărmul mării poate fi jos. Unele depresiuni din deșert coboară sub el."
    },
    {
     "id": "afe-m3",
@@ -95159,7 +96677,11 @@ window.BANK = {
      "lacul Ciad"
     ],
     "a": 1,
-    "e": "Lacul Nasser e un lac de acumulare."
+    "e": "Lacul Nasser e un lac de acumulare.",
+    "g": {
+     "0": "Lacul Victoria e mult mai la sud și e natural.",
+     "2": "Lacul Ciad e la marginea de sud a Saharei."
+    }
    },
    {
     "id": "afe-m4",
@@ -95168,7 +96690,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cairo este cea mai mare metropolă a Africii.",
     "a": true,
-    "e": "Capitala Egiptului e cel mai mare oraș al continentului."
+    "e": "Capitala Egiptului e cel mai mare oraș al continentului.",
+    "g": "Poate te-ai gândit la Lagos. Manualul pune Cairo pe primul loc."
    },
    {
     "id": "afe-m5",
@@ -95182,7 +96705,11 @@ window.BANK = {
      "bumbac"
     ],
     "a": 2,
-    "e": "Bumbacul, alături de legume, curmale, citrice și orez."
+    "e": "Bumbacul, alături de legume, curmale, citrice și orez.",
+    "g": {
+     "0": "Aceasta crește în zone calde și ploioase. Egiptul are soare și irigații.",
+     "1": "Aceasta crește în zone calde și ploioase. Egiptul are soare și irigații."
+    }
    },
    {
     "id": "afe-1",
@@ -95197,7 +96724,12 @@ window.BANK = {
      "subecuatorială"
     ],
     "a": 0,
-    "e": "Clima mediteraneană e doar pe țărmul de nord."
+    "e": "Clima mediteraneană e doar pe țărmul de nord.",
+    "g": {
+     "1": "Mediteraneană e doar o fâșie îngustă, pe țărmul de nord.",
+     "2": "Aici plouă mult. Egiptul e aproape tot deșert.",
+     "3": "Aici plouă mult. Egiptul e aproape tot deșert."
+    }
    },
    {
     "id": "afe-2",
@@ -95206,7 +96738,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Egipt, Nilul primește mulți afluenți.",
     "a": false,
-    "e": "Fals: Nilul străbate Egiptul fără niciun afluent."
+    "e": "Fals: Nilul străbate Egiptul fără niciun afluent.",
+    "g": "În jur e deșert: de unde ar veni alte râuri?"
    },
    {
     "id": "afe-3",
@@ -95259,7 +96792,11 @@ window.BANK = {
     "t": "num",
     "q": "Ce procent din teritoriul Egiptului ocupă valea și delta Nilului?",
     "a": 4,
-    "e": "Doar 4%, dar aici trăiesc circa 90% din egipteni."
+    "e": "Doar 4%, dar aici trăiesc circa 90% din egipteni.",
+    "g": {
+     "96": "96% e deșertul. Se cere partea locuită, de lângă Nil.",
+     "90": "90% e partea din populație care trăiește acolo. Se cere suprafața."
+    }
    },
    {
     "id": "afe-6",
@@ -95274,7 +96811,12 @@ window.BANK = {
      "tuaregii"
     ],
     "a": 0,
-    "e": "Copții sunt minoritatea creștină; majoritatea egiptenilor sunt musulmani."
+    "e": "Copții sunt minoritatea creștină; majoritatea egiptenilor sunt musulmani.",
+    "g": {
+     "1": "Beduinii sunt arabi nomazi, musulmani.",
+     "2": "Berberii și tuaregii trăiesc mai ales în Sahara și sunt musulmani.",
+     "3": "Berberii și tuaregii trăiesc mai ales în Sahara și sunt musulmani."
+    }
    },
    {
     "id": "afe-7",
@@ -95283,7 +96825,8 @@ window.BANK = {
     "t": "tf",
     "q": "Canalul Suez leagă Marea Mediterană de Marea Roșie.",
     "a": true,
-    "e": "Între Port Said și Suez."
+    "e": "Canalul merge de la Port Said, la Marea Mediterană, până la Suez, la Marea Roșie.",
+    "g": "Poate te-ai gândit la Canalul Panama, dintre Atlantic și Pacific."
    },
    {
     "id": "afe-8",
@@ -95298,7 +96841,12 @@ window.BANK = {
      "Deșertul Namib"
     ],
     "a": 1,
-    "e": "Deșertul Libiei, cu depresiunea Qattara și oaza Siwa."
+    "e": "Deșertul Libiei, cu depresiunea Qattara și oaza Siwa.",
+    "g": {
+     "0": "Deșertul de Est e, cum îi spune numele, la est de Nil.",
+     "2": "Deșertul Nubiei e mai la sud, spre Sudan.",
+     "3": "Namib e în sud-vestul Africii."
+    }
    }
   ],
   "unit": "geografie-7-u2"
@@ -95320,7 +96868,11 @@ window.BANK = {
      "mediul înconjurător"
     ],
     "a": 2,
-    "e": "Mediul înconjurător rezultă din modificarea mediului natural de către om."
+    "e": "Mediul înconjurător rezultă din modificarea mediului natural de către om.",
+    "g": {
+     "0": "Pe fundul oceanelor omul a schimbat puțin.",
+     "1": "Regiunea naturală e o parte din mediul natural, nu cel modificat."
+    }
    },
    {
     "id": "gm1-m2",
@@ -95329,7 +96881,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mediul natural al planetei s-a format în timpurile geologice, în miliarde de ani.",
     "a": true,
-    "e": "Așa îl definește manualul."
+    "e": "A durat miliarde de ani, cu mult înainte de apariția omului.",
+    "g": "Poate te-ai gândit la mediul înconjurător, schimbat de om în puțin timp. Cel natural e mult mai vechi."
    },
    {
     "id": "gm1-m3",
@@ -95343,7 +96896,11 @@ window.BANK = {
      "iepurele"
     ],
     "a": 2,
-    "e": "Iepurele e animal, deci biotic; roca și aerul sunt abiotice."
+    "e": "Iepurele e animal, deci biotic; roca și aerul sunt abiotice.",
+    "g": {
+     "0": "Aceasta nu are viață. „Bio” înseamnă viață.",
+     "1": "Aceasta nu are viață. „Bio” înseamnă viață."
+    }
    },
    {
     "id": "gm1-m4",
@@ -95352,7 +96909,8 @@ window.BANK = {
     "t": "tf",
     "q": "Solul cuprinde atât componente abiotice, cât și biotice.",
     "a": true,
-    "e": "Roca mărunțită e abiotică, organismele din sol sunt biotice."
+    "e": "Roca mărunțită e abiotică, organismele din sol sunt biotice.",
+    "g": "În sol sunt și firișoare de rocă, dar și râme, rădăcini și bacterii."
    },
    {
     "id": "gm1-m5",
@@ -95366,7 +96924,11 @@ window.BANK = {
      "inexistente"
     ],
     "a": 1,
-    "e": "Modificările sunt minore și se păstrează echilibrul."
+    "e": "Modificările sunt minore și se păstrează echilibrul.",
+    "g": {
+     "0": "Totale sunt în mediul antropic. La cel antropizat schimbările sunt mici.",
+     "2": "Fără modificări e mediul natural."
+    }
    },
    {
     "id": "gm1-m6",
@@ -95380,7 +96942,11 @@ window.BANK = {
      "relațiile om–natură"
     ],
     "a": 2,
-    "e": "Relațiile om–natură, pozitive sau negative."
+    "e": "Relațiile om–natură, pozitive sau negative.",
+    "g": {
+     "0": "Aceasta e o relație doar între componente naturale. Gândește-te cine poate schimba totul.",
+     "1": "Aceasta e o relație doar între componente naturale. Gândește-te cine poate schimba totul."
+    }
    },
    {
     "id": "gm1-m7",
@@ -95389,7 +96955,8 @@ window.BANK = {
     "t": "tf",
     "q": "Relația dintre religie și structura etnică a populației e o relație între componente antropice.",
     "a": true,
-    "e": "Ambele sunt create de societatea omenească."
+    "e": "Ambele sunt create de societatea omenească.",
+    "g": "Întreabă-te cine a creat religia și popoarele: natura sau societatea?"
    },
    {
     "id": "gm1-1",
@@ -95404,7 +96971,12 @@ window.BANK = {
      "primare și atmosferice"
     ],
     "a": 1,
-    "e": "Componente naturale și componente antropice."
+    "e": "Componente naturale și componente antropice.",
+    "g": {
+     "0": "Vizibil sau invizibil e altă împărțire. Aici contează cine le-a creat.",
+     "2": "Ai uitat plantele și animalele. Abioticele și bioticele sunt împreună o grupă.",
+     "3": "Contează cine le-a creat: natura sau omul."
+    }
    },
    {
     "id": "gm1-2",
@@ -95453,7 +97025,8 @@ window.BANK = {
     "t": "tf",
     "q": "Educația și religia sunt componente invizibile ale mediului, create de om.",
     "a": true,
-    "e": "Sunt componente antropice invizibile."
+    "e": "Sunt componente antropice invizibile.",
+    "g": "Nu le poți atinge, dar influențează cum ne purtăm cu natura. Cine le-a creat?"
    },
    {
     "id": "gm1-5",
@@ -95468,7 +97041,12 @@ window.BANK = {
      "mediu antropic"
     ],
     "a": 3,
-    "e": "Mediul antropic."
+    "e": "Mediul antropic e complet transformat, ca un oraș cu blocuri și asfalt.",
+    "g": {
+     "0": "Mediul natural e neatins de om.",
+     "1": "În mediul antropizat modificările sunt mici. Aici spațiul e complet transformat.",
+     "2": "Abisal înseamnă din adâncul oceanului."
+    }
    },
    {
     "id": "gm1-6",
@@ -95477,7 +97055,11 @@ window.BANK = {
     "t": "num",
     "q": "Într-o listă sunt 12 componente ale mediului: 5 abiotice, 3 biotice, restul antropice. Câte sunt antropice?",
     "a": 4,
-    "e": "12 − 5 − 3 = 4."
+    "e": "12 − 5 − 3 = 4 componente antropice.",
+    "g": {
+     "8": "Ai adunat abioticele cu bioticele. Se cere ce rămâne din 12.",
+     "7": "Ai scăzut doar abioticele. Mai scade și bioticele."
+    }
    },
    {
     "id": "gm1-7",
@@ -95492,7 +97074,12 @@ window.BANK = {
      "relație între componente biotice"
     ],
     "a": 0,
-    "e": "Temperatura (aerul) acționează asupra rocii: ambele sunt abiotice."
+    "e": "Temperatura (aerul) acționează asupra rocii: ambele sunt abiotice.",
+    "g": {
+     "1": "Nu apare omul: doar temperatura și roca.",
+     "2": "Nu apare omul: doar temperatura și roca.",
+     "3": "Biotic înseamnă viu. Temperatura și roca nu sunt vii."
+    }
    },
    {
     "id": "gm1-8",
@@ -95501,7 +97088,8 @@ window.BANK = {
     "t": "tf",
     "q": "Relația dintre educația ecologică și vegetația de pădure e o relație între componente naturale.",
     "a": false,
-    "e": "Educația e componentă antropică, deci e o relație om–natură."
+    "e": "Educația e componentă antropică, deci e o relație om–natură.",
+    "g": "Pădurea e naturală, dar educația cine o face?"
    }
   ],
   "unit": "geografie-7-u5"
@@ -95523,7 +97111,11 @@ window.BANK = {
      "poluare"
     ],
     "a": 0,
-    "e": "Defrișare (despădurire)."
+    "e": "Defrișarea se mai numește despădurire.",
+    "g": {
+     "1": "Deșertificarea e transformarea terenului în deșert. Poate fi un efect al tăierii pădurii.",
+     "2": "Poluarea înseamnă substanțe dăunătoare. Aici dispar copacii."
+    }
    },
    {
     "id": "gm2-m2",
@@ -95532,7 +97124,8 @@ window.BANK = {
     "t": "tf",
     "q": "Defrișarea accelerează eroziunea solurilor.",
     "a": true,
-    "e": "Fără rădăcini, solul e spălat mai ușor."
+    "e": "Fără rădăcini, solul e spălat mai ușor.",
+    "g": "Rădăcinile țin pământul. Ce se întâmplă la ploaie când ele lipsesc?"
    },
    {
     "id": "gm2-m3",
@@ -95546,7 +97139,11 @@ window.BANK = {
      "eroziunea naturală"
     ],
     "a": 0,
-    "e": "Suprapășunatul, alături de suprapopulare și cultivarea excesivă."
+    "e": "Suprapășunatul, alături de suprapopulare și cultivarea excesivă.",
+    "g": {
+     "1": "Aceasta e o cauză naturală. Antropic înseamnă făcut de om.",
+     "2": "Aceasta e o cauză naturală. Antropic înseamnă făcut de om."
+    }
    },
    {
     "id": "gm2-m4",
@@ -95555,7 +97152,8 @@ window.BANK = {
     "t": "tf",
     "q": "Poluarea poate fi provocată și de fenomene naturale.",
     "a": true,
-    "e": "Definiția include și fenomenele naturale, dar omul e sursa principală."
+    "e": "Definiția include și fenomenele naturale, dar omul e sursa principală.",
+    "g": "Gândește-te la cenușa unui vulcan sau la fumul unui incendiu pornit de fulger."
    },
    {
     "id": "gm2-m5",
@@ -95569,7 +97167,11 @@ window.BANK = {
      "adaptare"
     ],
     "a": 1,
-    "e": "Extincție."
+    "e": "Extincția înseamnă dispariția definitivă a unor specii.",
+    "g": {
+     "0": "Migrația e deplasarea animalelor în alt loc.",
+     "2": "Adaptarea ajută specia să supraviețuiască."
+    }
    },
    {
     "id": "gm2-m6",
@@ -95578,7 +97180,8 @@ window.BANK = {
     "t": "tf",
     "q": "Încălzirea actuală se datorează mai ales intensificării efectului de seră de către activitățile umane.",
     "a": true,
-    "e": "Cauza generală e intensificarea efectului de seră."
+    "e": "Cauza generală e intensificarea efectului de seră.",
+    "g": "Clima s-a schimbat și natural, dar mult mai lent. Ce ardem noi în plus?"
    },
    {
     "id": "gm2-m7",
@@ -95592,7 +97195,11 @@ window.BANK = {
      "metanul"
     ],
     "a": 2,
-    "e": "Metan (CH₄) și amoniac."
+    "e": "Metan (CH₄) și amoniac.",
+    "g": {
+     "0": "Oxigenul îl produc plantele.",
+     "1": "Azotul e deja cea mai mare parte din aer și nu încălzește clima."
+    }
    },
    {
     "id": "gm2-1",
@@ -95607,7 +97214,12 @@ window.BANK = {
      "creșterea oxigenului cedat atmosferei"
     ],
     "a": 2,
-    "e": "Defrișarea accelerează eroziunea și degradarea solurilor."
+    "e": "Defrișarea accelerează eroziunea și degradarea solurilor.",
+    "g": {
+     "0": "Când pădurea dispare, animalele și plantele își pierd locul.",
+     "1": "Pădurea reține apa. Fără ea, riscul de inundații crește.",
+     "3": "Copacii dau oxigen. Fără ei e mai puțin."
+    }
    },
    {
     "id": "gm2-2",
@@ -95616,7 +97228,11 @@ window.BANK = {
     "t": "num",
     "q": "Pădurile Terrei au pierdut 1 300 de mii de km² între 1990 și 2015, adică în 25 de ani. Câte mii de km² s-au pierdut, în medie, pe an?",
     "a": 52,
-    "e": "1 300 : 25 = 52 de mii de km² pe an."
+    "e": "1 300 : 25 = 52 de mii de km² pe an.",
+    "g": {
+     "32500": "Ai înmulțit. „În medie, pe an” cere împărțirea la numărul de ani.",
+     "1275": "Ai scăzut. „În medie, pe an” cere împărțirea la numărul de ani."
+    }
    },
    {
     "id": "gm2-3",
@@ -95631,7 +97247,12 @@ window.BANK = {
      "SUA"
     ],
     "a": 2,
-    "e": "Federația Rusă, cu 20,1%."
+    "e": "Federația Rusă are 20,1% din pădurile lumii, mai ales datorită taigalei.",
+    "g": {
+     "0": "Brazilia are Amazonia, dar e pe locul al doilea.",
+     "1": "Canada e pe locurile următoare. Gândește-te la taiga.",
+     "3": "SUA sunt pe locurile următoare. Gândește-te la taiga."
+    }
    },
    {
     "id": "gm2-4",
@@ -95680,7 +97301,8 @@ window.BANK = {
     "t": "tf",
     "q": "În ultimii 500 de milioane de ani, dispariția în masă a speciilor a fost provocată de intervenția omului.",
     "a": false,
-    "e": "Cele cinci extincții au avut cauze naturale."
+    "e": "Cele cinci extincții au avut cauze naturale.",
+    "g": "Omul a apărut foarte târziu. Extincțiile acestea au fost cu mult înaintea lui."
    },
    {
     "id": "gm2-7",
@@ -95695,7 +97317,12 @@ window.BANK = {
      "dispariția plantelor"
     ],
     "a": 1,
-    "e": "Impactul cu un asteroid."
+    "e": "Manualul spune că un asteroid uriaș a lovit Pământul acum 65 de milioane de ani.",
+    "g": {
+     "0": "Glaciațiunile au venit mult mai târziu.",
+     "2": "Oceanele nu au secat. Gândește-te la ceva venit din spațiu.",
+     "3": "Plantele au suferit și ele, dar ca urmare a aceluiași eveniment."
+    }
    },
    {
     "id": "gm2-8",
@@ -95710,7 +97337,12 @@ window.BANK = {
      "oxigenul și hidrogenul"
     ],
     "a": 2,
-    "e": "CO₂ și metanul sunt cele mai importante."
+    "e": "CO₂ și metanul sunt cele mai importante.",
+    "g": {
+     "0": "Aceste gaze nu rețin căldura Pământului.",
+     "1": "Aceste gaze nu rețin căldura Pământului.",
+     "3": "Oxigenul îl respirăm și nu reține căldura. Gândește-te ce iese din coșuri și din ferme."
+    }
    }
   ],
   "unit": "geografie-7-u5"
@@ -95732,7 +97364,11 @@ window.BANK = {
      "autostrada"
     ],
     "a": 2,
-    "e": "Autostrada e creată de om."
+    "e": "Autostrada e construită de om. Roca și iepurele sunt componente naturale.",
+    "g": {
+     "0": "Aceasta e o componentă naturală. Antropic înseamnă creat de om.",
+     "1": "Aceasta e o componentă naturală. Antropic înseamnă creat de om."
+    }
    },
    {
     "id": "gmr-m2",
@@ -95741,7 +97377,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un oraș cu blocuri și asfalt e un mediu antropic.",
     "a": true,
-    "e": "E un spațiu complet transformat."
+    "e": "Spațiul e complet transformat de om, deci e mediu antropic.",
+    "g": "Antropizat e un loc puțin schimbat, ca un sat cu livezi. Aici totul e construit."
    },
    {
     "id": "gmr-m3",
@@ -95755,7 +97392,11 @@ window.BANK = {
      "suprapășunatul"
     ],
     "a": 1,
-    "e": "Vulcanismul."
+    "e": "Vulcanii erup fără intervenția omului.",
+    "g": {
+     "0": "Aceasta e făcută de om, deci e o cauză antropică.",
+     "2": "Aceasta e făcută de om, deci e o cauză antropică."
+    }
    },
    {
     "id": "gmr-m4",
@@ -95764,7 +97405,8 @@ window.BANK = {
     "t": "tf",
     "q": "Defrișarea reduce biodiversitatea.",
     "a": true,
-    "e": "Dispare habitatul multor specii."
+    "e": "Odată cu pădurea dispare și locul în care trăiesc multe specii.",
+    "g": "Gândește-te câte animale și plante trăiesc într-un copac bătrân."
    },
    {
     "id": "gmr-m5",
@@ -95778,7 +97420,11 @@ window.BANK = {
      "scăderea activității Soarelui"
     ],
     "a": 0,
-    "e": "Intensificarea efectului de seră, din cauza activităților umane."
+    "e": "Intensificarea efectului de seră, din cauza activităților umane.",
+    "g": {
+     "1": "Vulcanii răcesc puțin clima, pentru scurt timp. Nu explică încălzirea.",
+     "2": "Dacă Soarele ar scădea în putere, s-ar răci."
+    }
    },
    {
     "id": "gmr-m6",
@@ -95787,7 +97433,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cele cinci extincții au fost provocate de om.",
     "a": false,
-    "e": "Au avut cauze naturale."
+    "e": "Fals: cele cinci extincții au avut cauze naturale.",
+    "g": "Omul a apărut mult după ele."
    },
    {
     "id": "gmr-1",
@@ -95802,7 +97449,12 @@ window.BANK = {
      "derivate"
     ],
     "a": 2,
-    "e": "Abiotice (primare)."
+    "e": "„A-” înseamnă fără, iar „bio” înseamnă viață: abiotice.",
+    "g": {
+     "0": "Biotice înseamnă cu viață.",
+     "1": "Antropice înseamnă create de om.",
+     "3": "Derivate sunt cele formate din altele. Caută cuvântul pentru „fără viață”."
+    }
    },
    {
     "id": "gmr-2",
@@ -95824,7 +97476,7 @@ window.BANK = {
       "complet transformat"
      ]
     ],
-    "e": "Cele trei tipuri de medii."
+    "e": "Diferența e cât de mult a intervenit omul: deloc, puțin sau complet."
    },
    {
     "id": "gmr-3",
@@ -95833,7 +97485,12 @@ window.BANK = {
     "t": "num",
     "q": "Un stat are 5% din pădurile lumii, care ocupă 40 de milioane km². Câte milioane km² are statul?",
     "a": 2,
-    "e": "40 × 0,05 = 2."
+    "e": "5% din 40 de milioane km² = 40 × 0,05 = 2 milioane km².",
+    "g": {
+     "20": "Verifică zerourile: 5% din 40 înseamnă 40 · 5, apoi împarți la 100.",
+     "0.2": "Verifică zerourile: 5% din 40 înseamnă 40 · 5, apoi împarți la 100.",
+     "8": "Ai împărțit 40 la 5. Procentul se calculează înmulțind cu 5 și împărțind la 100."
+    }
    },
    {
     "id": "gmr-4",
@@ -95851,7 +97508,7 @@ window.BANK = {
      "cosmică",
      "globală"
     ],
-    "e": "Antropică și naturală."
+    "e": "Suprapășunatul e făcut de om, deci e o cauză antropică. Ploile puține sunt o cauză naturală."
    },
    {
     "id": "gmr-5",
@@ -95866,7 +97523,12 @@ window.BANK = {
      "nicio activitate a omului"
     ],
     "a": 1,
-    "e": "Industria, transporturile și urbanizarea."
+    "e": "Industria, transporturile și urbanizarea.",
+    "g": {
+     "0": "Aceasta e o cauză naturală și rară. Gândește-te ce produce poluare zi de zi.",
+     "2": "Aceasta e o cauză naturală și rară. Gândește-te ce produce poluare zi de zi.",
+     "3": "Omul are cel mai mare rol. Gândește-te ce produce poluare zi de zi."
+    }
    },
    {
     "id": "gmr-6",
@@ -95875,7 +97537,8 @@ window.BANK = {
     "t": "tf",
     "q": "Metanul eliberat de agricultura animalelor din ferme mari e un gaz cu efect de seră.",
     "a": true,
-    "e": "Alături de CO₂ și oxizii de azot."
+    "e": "Alături de CO₂ și oxizii de azot.",
+    "g": "Vacile digeră iarba și elimină un gaz. El reține căldura, ca un geam de seră."
    },
    {
     "id": "gmr-7",
@@ -95890,7 +97553,12 @@ window.BANK = {
      "creșterea biodiversității"
     ],
     "a": 2,
-    "e": "Ghețarii se topesc, iar nivelul oceanului crește."
+    "e": "Ghețarii se topesc, iar nivelul oceanului crește.",
+    "g": {
+     "0": "Gheața topită ajunge în ocean, deci nivelul crește.",
+     "1": "Ghețarii sunt rezerva de apă dulce, iar ea se pierde.",
+     "3": "Multe specii nu se pot adapta atât de repede."
+    }
    }
   ],
   "unit": "geografie-7-u5"
@@ -95912,7 +97580,11 @@ window.BANK = {
      "Indian"
     ],
     "a": 1,
-    "e": "Oceanul Pacific."
+    "e": "Insulele sunt răspândite în Oceanul Pacific, de unde vine și numele „Oceania”.",
+    "g": {
+     "0": "Atlanticul e între America și Europa cu Africa.",
+     "2": "Oceanul Indian e la vest de Australia. Oceania e la est."
+    }
    },
    {
     "id": "g4o-m2",
@@ -95921,7 +97593,8 @@ window.BANK = {
     "t": "tf",
     "q": "Oceania are limite exacte, trasate pe hartă.",
     "a": false,
-    "e": "Nu există o delimitare exactă."
+    "e": "Fals: nu există o delimitare exactă a Oceaniei.",
+    "g": "Fiind mii de insule răspândite, autorii o delimitează diferit."
    },
    {
     "id": "g4o-m3",
@@ -95935,7 +97608,11 @@ window.BANK = {
      "Melanezia"
     ],
     "a": 0,
-    "e": "Polinezia."
+    "e": "Polinezia e cea mai extinsă. Numele înseamnă „multe insule”.",
+    "g": {
+     "1": "„Micro-” înseamnă mic: are insule mici.",
+     "2": "Melanezia e lângă Australia și e mai restrânsă."
+    }
    },
    {
     "id": "g4o-m4",
@@ -95949,7 +97626,11 @@ window.BANK = {
      "vulcanică"
     ],
     "a": 2,
-    "e": "Vulcanică."
+    "e": "Hawaii s-au format prin erupții vulcanice de pe fundul oceanului.",
+    "g": {
+     "0": "Coraligene sunt cele mai multe insule din Polinezia, joase și mici.",
+     "1": "Continentală e Noua Zeelandă. Gândește-te la Mauna Loa."
+    }
    },
    {
     "id": "g4o-m5",
@@ -95958,7 +97639,8 @@ window.BANK = {
     "t": "tf",
     "q": "Kiwi e o pasăre endemică din Noua Zeelandă.",
     "a": true,
-    "e": "Endemică, ca tuatara."
+    "e": "Endemică înseamnă că trăiește natural numai acolo, ca și reptila tuatara.",
+    "g": "Kiwi e și un fruct, dar numele lui vine de la această pasăre."
    },
    {
     "id": "g4o-m6",
@@ -95972,7 +97654,11 @@ window.BANK = {
      "Noua Zeelandă"
     ],
     "a": 2,
-    "e": "Noua Zeelandă."
+    "e": "Noua Zeelandă e cea mai dezvoltată economic, cu orașe mari.",
+    "g": {
+     "0": "Fiji trăiește mai ales din turism și e mult mai mică.",
+     "1": "Nauru a vândut fosfați, dar rezervele s-au împuținat."
+    }
    },
    {
     "id": "g4o-m7",
@@ -95986,7 +97672,11 @@ window.BANK = {
      "luni, la fel"
     ],
     "a": 1,
-    "e": "Estul e cu o zi mai devreme."
+    "e": "Estul e cu o zi mai devreme.",
+    "g": {
+     "0": "Ai mers în sensul opus. Trecând linia spre est, dai calendarul înapoi.",
+     "2": "Linia schimbă data: de o parte și de alta e altă zi."
+    }
    },
    {
     "id": "g4o-1",
@@ -96001,7 +97691,12 @@ window.BANK = {
      "peste 1 milion"
     ],
     "a": 2,
-    "e": "Peste 10 000."
+    "e": "Oceania are peste 10 000 de insule, cele mai multe foarte mici.",
+    "g": {
+     "0": "Sunt mult mai multe, dar cele mai multe sunt foarte mici.",
+     "1": "Sunt mult mai multe, dar cele mai multe sunt foarte mici.",
+     "3": "E prea mult. Arhipelagul Indonezian, cel mai mare, are peste 17 000."
+    }
    },
    {
     "id": "g4o-2",
@@ -96019,7 +97714,7 @@ window.BANK = {
      "Australia",
      "Indonezia"
     ],
-    "e": "Melanezia și Polinezia."
+    "e": "Lipsesc Melanezia și Polinezia. Australia e un continent separat, iar Indonezia e în Asia."
    },
    {
     "id": "g4o-3",
@@ -96028,7 +97723,11 @@ window.BANK = {
     "t": "num",
     "q": "Zona Oceaniei are 80 de milioane km², iar o insulă 8 milioane km². De câte ori e zona mai mare?",
     "a": 10,
-    "e": "80 : 8 = 10."
+    "e": "80 : 8 = 10, deci e de zece ori mai mare.",
+    "g": {
+     "72": "Ai scăzut. „De câte ori” cere o împărțire.",
+     "640": "Ai înmulțit. „De câte ori” cere o împărțire."
+    }
    },
    {
     "id": "g4o-4",
@@ -96050,7 +97749,7 @@ window.BANK = {
       "vulcanică"
      ]
     ],
-    "e": "Cele trei origini din manual."
+    "e": "Noua Zeelandă e bucată de continent, insulele din Polinezia sunt mai ales din corali, iar Hawaii din vulcani."
    },
    {
     "id": "g4o-5",
@@ -96065,7 +97764,12 @@ window.BANK = {
      "polară, cu gheață"
     ],
     "a": 1,
-    "e": "Restul insulelor au climă tropicală umedă."
+    "e": "Restul insulelor au climă tropicală umedă.",
+    "g": {
+     "0": "Tropicală umedă e în restul Oceaniei. Noua Zeelandă e mai la sud.",
+     "2": "Aridă e în interiorul Australiei. Noua Zeelandă e înconjurată de ocean.",
+     "3": "Polară e Antarctica. Noua Zeelandă are păduri și pășuni verzi."
+    }
    },
    {
     "id": "g4o-6",
@@ -96074,7 +97778,8 @@ window.BANK = {
     "t": "tf",
     "q": "Populația Oceaniei e majoritar băștinașă, dar în Noua Zeelandă majoritari sunt albii.",
     "a": true,
-    "e": "Aici sunt și cele mai mari orașe."
+    "e": "În Noua Zeelandă s-au așezat mulți europeni, mai ales britanici.",
+    "g": "În Noua Zeelandă trăiesc și maorii, băștinașii, dar sunt mai puțini."
    },
    {
     "id": "g4o-7",
@@ -96089,7 +97794,12 @@ window.BANK = {
      "Tonga și Palau"
     ],
     "a": 2,
-    "e": "Nauru și Tuvalu."
+    "e": "Nauru și Tuvalu sunt printre cele mai mici state din lume.",
+    "g": {
+     "0": "Acestea sunt chiar cele mai mari.",
+     "1": "Sunt mici, dar au mii de km². Altele au doar câțiva zeci.",
+     "3": "Sunt foarte mici, dar altele sunt și mai mici."
+    }
    },
    {
     "id": "g4o-8",
@@ -96098,7 +97808,11 @@ window.BANK = {
     "t": "num",
     "q": "Pe insula X (la vest de 180°) e sâmbătă. Câte zile mai devreme e la est de 180°?",
     "a": 1,
-    "e": "La est e cu o zi mai devreme: vineri."
+    "e": "La est e cu o zi mai devreme: când la vest e sâmbătă, la est e vineri.",
+    "g": {
+     "2": "Linia schimbă data doar cu un pas. Dacă la vest e sâmbătă, la est e vineri.",
+     "0": "Linia de 180° schimbă data. De o parte și de alta nu e aceeași zi."
+    }
    }
   ],
   "unit": "geografie-7-u4"
@@ -96120,7 +97834,11 @@ window.BANK = {
      "Gabon"
     ],
     "a": 0,
-    "e": "Republica Zair."
+    "e": "Până în 1997, statul s-a numit Republica Zair.",
+    "g": {
+     "1": "Zambia e un stat vecin, în sud.",
+     "2": "Gabonul e un alt stat, la ocean."
+    }
    },
    {
     "id": "afc-m2",
@@ -96129,7 +97847,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cel mai înalt vârf al R.D. Congo, Margherita, se află în Munții Ruwenzori.",
     "a": true,
-    "e": "Are 5 109 m."
+    "e": "Margherita are 5 109 m și e în Munții Ruwenzori, la granița de est.",
+    "g": "Kilimanjaro e în Tanzania. În R.D. Congo cel mai înalt e la granița de est."
    },
    {
     "id": "afc-m3",
@@ -96143,7 +97862,11 @@ window.BANK = {
      "Zambezi"
     ],
     "a": 1,
-    "e": "Kasai; Ubangi e tot afluent, dar mai mic."
+    "e": "Kasai; Ubangi e tot afluent, dar mai mic.",
+    "g": {
+     "0": "Ubangi e și el afluent, dar mai mic.",
+     "2": "Zambezi e alt fluviu și se varsă în Oceanul Indian."
+    }
    },
    {
     "id": "afc-m4",
@@ -96152,7 +97875,8 @@ window.BANK = {
     "t": "tf",
     "q": "Limba oficială a R.D. Congo este franceza.",
     "a": true,
-    "e": "E folosită în școli, administrație și relații internaționale."
+    "e": "E folosită în școli, administrație și relații internaționale.",
+    "g": "Țara a fost colonie belgiană, iar în Belgia se vorbește și franceza."
    },
    {
     "id": "afc-m5",
@@ -96166,7 +97890,11 @@ window.BANK = {
      "industria textilă"
     ],
     "a": 0,
-    "e": "Cobalt, cupru, coltan, diamante, aur."
+    "e": "Cobalt, cupru, coltan, diamante, aur.",
+    "g": {
+     "1": "Pentru fabrici e nevoie de energie și de drumuri. Bogăția țării e în subsol.",
+     "2": "Pentru fabrici e nevoie de energie și de drumuri. Bogăția țării e în subsol."
+    }
    },
    {
     "id": "afc-1",
@@ -96181,7 +97909,12 @@ window.BANK = {
      "al cincilea"
     ],
     "a": 1,
-    "e": "E a doua, după Algeria."
+    "e": "E a doua, după Algeria.",
+    "g": {
+     "0": "Pe primul loc e Algeria.",
+     "2": "Pe locul al treilea e Sudan.",
+     "3": "E mai mare de atât: are peste 2 milioane km²."
+    }
    },
    {
     "id": "afc-2",
@@ -96190,7 +97923,8 @@ window.BANK = {
     "t": "tf",
     "q": "Fluviul Congo are cel mai mare debit din Africa.",
     "a": true,
-    "e": "E primul din Africa și al doilea de pe Glob ca debit, după Amazon."
+    "e": "E primul din Africa și al doilea de pe Glob ca debit, după Amazon.",
+    "g": "Nilul e mai lung, dar duce mult mai puțină apă, fiindcă trece prin deșert."
    },
    {
     "id": "afc-3",
@@ -96227,7 +97961,12 @@ window.BANK = {
      "mediteraneană"
     ],
     "a": 2,
-    "e": "Ecuatorul trece prin țară; în sud e subecuatorială, în munți etajată."
+    "e": "Ecuatorul trece prin țară; în sud e subecuatorială, în munți etajată.",
+    "g": {
+     "0": "Subecuatorială e în sud. Centrul e chiar pe Ecuator.",
+     "1": "Tropical-aridă e în Sahara și Kalahari.",
+     "3": "Mediteraneană e la marginile Africii."
+    }
    },
    {
     "id": "afc-5",
@@ -96236,7 +97975,10 @@ window.BANK = {
     "t": "num",
     "q": "Câți congolezi din 100 au acces la electricitate?",
     "a": 17,
-    "e": "Doar 17%: energia nu ajunge, deși fluviul Congo are un potențial uriaș."
+    "e": "Doar 17%: energia nu ajunge, deși fluviul Congo are un potențial uriaș.",
+    "g": {
+     "83": "83 sunt cei fără electricitate. Se cer cei care au."
+    }
    },
    {
     "id": "afc-6",
@@ -96263,7 +98005,8 @@ window.BANK = {
     "t": "tf",
     "q": "Densitatea medie a populației R.D. Congo este foarte mare, peste 200 loc./km² în toată țara.",
     "a": false,
-    "e": "Fals: media e cam 45 loc./km²; peste 200 doar în vest, între Kinshasa și Boma."
+    "e": "Fals: media e cam 45 loc./km²; peste 200 doar în vest, între Kinshasa și Boma.",
+    "g": "Pădurea ecuatorială din centru e aproape goală. Densă e doar o zonă din vest."
    },
    {
     "id": "afc-8",
@@ -96278,7 +98021,12 @@ window.BANK = {
      "e acoperită de deșert"
     ],
     "a": 1,
-    "e": "Conflictele interne țin economia slabă și oamenii în sărăcie."
+    "e": "Conflictele interne țin economia slabă și oamenii în sărăcie.",
+    "g": {
+     "0": "Întrebarea spune chiar că are multe. Ce îi împiedică pe oameni să se bucure de ele?",
+     "2": "Are peste 100 de milioane de locuitori.",
+     "3": "Mare parte e pădure ecuatorială, nu deșert."
+    }
    }
   ],
   "unit": "geografie-7-u2"
@@ -96300,7 +98048,11 @@ window.BANK = {
      "mediteraneană"
     ],
     "a": 0,
-    "e": "Sub 150 mm de ploaie pe an, zile fierbinți și nopți reci."
+    "e": "Sub 150 mm de ploaie pe an, zile fierbinți și nopți reci.",
+    "g": {
+     "1": "Umed e la Ecuator. În Sahara cad sub 150 mm pe an.",
+     "2": "Mediteraneană e pe țărmul de nord al Africii."
+    }
    },
    {
     "id": "af9-m2",
@@ -96309,7 +98061,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cel mai înalt vârf din Sahara, Emi Koussi, se află în Munții Tibesti.",
     "a": true,
-    "e": "Are 3 415 m."
+    "e": "Emi Koussi, un vulcan din Munții Tibesti, are 3 415 m.",
+    "g": "Kilimanjaro e cel mai înalt din Africa, dar nu e în Sahara."
    },
    {
     "id": "af9-m3",
@@ -96323,7 +98076,11 @@ window.BANK = {
      "în oaze"
     ],
     "a": 2,
-    "e": "Doar în oaze apa permite agricultura."
+    "e": "Doar în oaze apa permite agricultura.",
+    "g": {
+     "0": "Dunele se mișcă și nu au apă.",
+     "1": "Hamadele sunt platouri cu pietre, fără apă. Sedentar înseamnă că stai pe loc și cultivi."
+    }
    },
    {
     "id": "af9-m4",
@@ -96332,7 +98089,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sahara are o rețea densă de căi ferate.",
     "a": false,
-    "e": "Fals: distanțele, nisipul și lipsa apei fac drumurile greu de construit."
+    "e": "Fals: distanțele, nisipul și lipsa apei fac drumurile greu de construit.",
+    "g": "Gândește-te ce s-ar întâmpla cu șinele sub dunele purtate de vânt."
    },
    {
     "id": "af9-m5",
@@ -96346,7 +98104,11 @@ window.BANK = {
      "un fluviu"
     ],
     "a": 1,
-    "e": "Face trecerea de la deșert la savană."
+    "e": "Face trecerea de la deșert la savană.",
+    "g": {
+     "0": "Munți vulcanici sunt Tibesti. Sahelul e o fâșie lungă, la marginea deșertului.",
+     "2": "Sahelul nu e o apă, ci o zonă uscată de trecere spre savană."
+    }
    },
    {
     "id": "af9-1",
@@ -96368,7 +98130,7 @@ window.BANK = {
       "Emi Koussi"
      ]
     ],
-    "e": "Recordurile Saharei."
+    "e": "Dra'a e un ued, adică o vale de obicei seacă, El Djerid e un șot (lac sărat), iar Emi Koussi e un vulcan."
    },
    {
     "id": "af9-2",
@@ -96383,7 +98145,12 @@ window.BANK = {
      "boșimanii"
     ],
     "a": 1,
-    "e": "Majoritatea locuitorilor Saharei sunt berberi; tuaregii sunt berberi nomazi."
+    "e": "Majoritatea locuitorilor Saharei sunt berberi; tuaregii sunt berberi nomazi.",
+    "g": {
+     "0": "Popoarele bantu trăiesc la sud de Sahara.",
+     "2": "Pigmeii trăiesc în pădurile din Africa Centrală.",
+     "3": "Boșimanii trăiesc în alt deșert, Kalahari."
+    }
    },
    {
     "id": "af9-3",
@@ -96392,7 +98159,8 @@ window.BANK = {
     "t": "tf",
     "q": "Plantele din Sahara au frunze mari și rădăcini scurte.",
     "a": false,
-    "e": "Fals: au frunze mici, acoperite cu ceară, și rădăcini foarte lungi, ca să ajungă la apă și să piardă puțină."
+    "e": "Fals: au frunze mici, acoperite cu ceară, și rădăcini foarte lungi, ca să ajungă la apă și să piardă puțină.",
+    "g": "O frunză mare pierde multă apă. Ce ar ajuta o plantă din deșert?"
    },
    {
     "id": "af9-4",
@@ -96407,7 +98175,12 @@ window.BANK = {
      "turbă"
     ],
     "a": 0,
-    "e": "Petrol și gaze naturale (Libia, Algeria), uraniu (Niger), fier (Mauritania)."
+    "e": "Petrol și gaze naturale (Libia, Algeria), uraniu (Niger), fier (Mauritania).",
+    "g": {
+     "1": "Pentru asta e nevoie de păduri. În Sahara nu sunt.",
+     "2": "Pentru asta e nevoie de păduri. În Sahara nu sunt.",
+     "3": "Turba se formează în mlaștini, în zone umede."
+    }
    },
    {
     "id": "af9-5",
@@ -96434,7 +98207,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dromaderul e animalul cel mai bine adaptat la viața în deșert și a fost folosit pentru caravane.",
     "a": true,
-    "e": "Poate rezista mult fără apă și merge ușor pe nisip."
+    "e": "Poate rezista mult fără apă și merge ușor pe nisip.",
+    "g": "Cocoașa are grăsime, iar tălpile late nu se afundă în nisip."
    },
    {
     "id": "af9-7",
@@ -96443,7 +98217,12 @@ window.BANK = {
     "t": "num",
     "q": "O regiune din Sahara are 600 000 km² și 300 000 de locuitori. Câți km² revin, în medie, unui singur locuitor?",
     "a": 2,
-    "e": "600 000 : 300 000 = 2 km² pentru fiecare om; densitatea e de doar 0,5 locuitori pe km²."
+    "e": "600 000 : 300 000 = 2 km² pentru fiecare om; densitatea e de doar 0,5 locuitori pe km².",
+    "g": {
+     "0.5": "0,5 e densitatea, adică oameni pe un km². Aici se cere invers: km² pentru un om.",
+     "20": "Verifică zerourile: ambele numere au cinci zerouri, care se simplifică.",
+     "0.2": "Verifică zerourile: ambele numere au cinci zerouri, care se simplifică."
+    }
    }
   ],
   "unit": "geografie-7-u2"
@@ -96465,7 +98244,11 @@ window.BANK = {
      "Mauna Kea"
     ],
     "a": 0,
-    "e": "Denali, 6 190 m, în Munții Alaska."
+    "e": "Denali, 6 190 m, în Munții Alaska.",
+    "g": {
+     "1": "Aconcagua e cel mai înalt din America de Sud.",
+     "2": "Mauna Kea e un vulcan din Hawaii, de peste 4 000 m."
+    }
    },
    {
     "id": "gsu-m2",
@@ -96474,7 +98257,8 @@ window.BANK = {
     "t": "tf",
     "q": "Michigan e singurul dintre Marile Lacuri aflat în întregime în SUA.",
     "a": true,
-    "e": "Celelalte sunt împărțite cu Canada."
+    "e": "Celelalte sunt împărțite cu Canada.",
+    "g": "Cele cinci lacuri sunt pe graniță, dar unul coboară întreg spre sud, lângă Chicago."
    },
    {
     "id": "gsu-m3",
@@ -96488,7 +98272,11 @@ window.BANK = {
      "doar în Alaska, în nord"
     ],
     "a": 0,
-    "e": "Saint Helens în vest; Mauna Loa și Kilauea în Hawaii."
+    "e": "Saint Helens în vest; Mauna Loa și Kilauea în Hawaii.",
+    "g": {
+     "1": "Florida e o câmpie joasă, fără vulcani.",
+     "2": "În Alaska sunt vulcani, dar „doar” e greșit. Gândește-te și la insulele din Pacific."
+    }
    },
    {
     "id": "gsu-m4",
@@ -96497,7 +98285,8 @@ window.BANK = {
     "t": "tf",
     "q": "Populația SUA a crescut mult mai ales datorită imigranților.",
     "a": true,
-    "e": "Inițial din Europa, apoi din Asia, Africa și America Latină."
+    "e": "Inițial din Europa, apoi din Asia, Africa și America Latină.",
+    "g": "SUA sunt numite „țara imigranților”: gândește-te la Statuia Libertății și la vapoarele din Europa."
    },
    {
     "id": "gsu-m5",
@@ -96511,7 +98300,11 @@ window.BANK = {
      "Chicago"
     ],
     "a": 1,
-    "e": "New York, cel mai mare centru financiar al lumii."
+    "e": "New York, cel mai mare centru financiar al lumii.",
+    "g": {
+     "0": "Washington e capitala, dar nu e cel mai mare oraș.",
+     "2": "Chicago e mare, pe malul Lacului Michigan, dar nu e primul."
+    }
    },
    {
     "id": "gsu-m6",
@@ -96525,7 +98318,11 @@ window.BANK = {
      "un parc național din Montana"
     ],
     "a": 1,
-    "e": "În California."
+    "e": "Silicon Valley e în California. Numele vine de la siliciu, folosit la cipuri.",
+    "g": {
+     "0": "„Valley” înseamnă vale, dar aici nu e deșert. „Silicon” vine de la cipuri.",
+     "2": "Parcurile naționale au natură sălbatică. „Silicon” vine de la cipuri."
+    }
    },
    {
     "id": "gsu-1",
@@ -96540,7 +98337,12 @@ window.BANK = {
      "50"
     ],
     "a": 3,
-    "e": "50, cu Alaska și Hawaii."
+    "e": "Sunt 50 de state, cu Alaska și Hawaii, aflate departe de celelalte.",
+    "g": {
+     "1": "48 sunt statele lipite unele de altele. Mai adaugă Alaska și Hawaii.",
+     "2": "Mulți spun așa, poate numărând și Washington D.C. sau Puerto Rico. Ele nu sunt state.",
+     "0": "Sunt mai multe. Numără stelele de pe steag."
+    }
    },
    {
     "id": "gsu-2",
@@ -96549,7 +98351,12 @@ window.BANK = {
     "t": "num",
     "q": "SUA are 340 de milioane de locuitori pe aproximativ 10 milioane km². Care e densitatea aproximativă, în loc./km²?",
     "a": 34,
-    "e": "340 : 10 = 34."
+    "e": "340 de milioane : 10 milioane km² = 34 loc./km².",
+    "g": {
+     "3400": "Ai înmulțit. Densitatea arată câți oameni revin la un km², deci împarți.",
+     "3.4": "Verifică împărțirea: milioanele se simplifică și rămâne 340 : 10.",
+     "340": "Verifică împărțirea: milioanele se simplifică și rămâne 340 : 10."
+    }
    },
    {
     "id": "gsu-3",
@@ -96589,7 +98396,12 @@ window.BANK = {
      "Hawaii Volcanoes"
     ],
     "a": 0,
-    "e": "Yellowstone, din 1872, cu peste 300 de gheizere."
+    "e": "Yellowstone, din 1872, cu peste 300 de gheizere.",
+    "g": {
+     "1": "E și el un parc vestit, dar mai nou. Primul e cel cu sute de gheizere.",
+     "2": "E și el un parc vestit, dar mai nou. Primul e cel cu sute de gheizere.",
+     "3": "E și el un parc vestit, dar mai nou. Primul e cel cu sute de gheizere."
+    }
    },
    {
     "id": "gsu-5",
@@ -96607,7 +98419,7 @@ window.BANK = {
      "Brazilian",
      "Marele Buenos Aires"
     ],
-    "e": "Brazilian e în Brazilia."
+    "e": "Boswash e pe coasta atlantică, iar San-San pe cea pacifică. Megalopolisul Brazilian e în Brazilia."
    },
    {
     "id": "gsu-6",
@@ -96616,7 +98428,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mai mult de 80% din populația SUA trăiește în orașe.",
     "a": true,
-    "e": "Peste 83%."
+    "e": "Peste 83% dintre locuitori trăiesc la oraș.",
+    "g": "Filmele cu ferme te pot încurca. Cei mai mulți americani stau în orașe și suburbii."
    },
    {
     "id": "gsu-7",
@@ -96631,7 +98444,12 @@ window.BANK = {
      "o țară fără industrie proprie"
     ],
     "a": 2,
-    "e": "Cu industrie, servicii și agricultură puternice."
+    "e": "Cu industrie, servicii și agricultură puternice.",
+    "g": {
+     "0": "China e pe locul al doilea. SUA sunt înaintea ei.",
+     "1": "SUA au și agricultură, dar gândește-te la mașini, avioane și computere.",
+     "3": "SUA au și agricultură, dar gândește-te la mașini, avioane și computere."
+    }
    },
    {
     "id": "gsu-8",
@@ -96640,7 +98458,8 @@ window.BANK = {
     "t": "tf",
     "q": "Uraganele și tornadele afectează mai ales vestul SUA.",
     "a": false,
-    "e": "Fals: afectează mai ales estul și sudul."
+    "e": "Fals: afectează mai ales estul și sudul.",
+    "g": "Uraganele vin dinspre Atlantic și Golful Mexic. În ce parte sunt ele?"
    }
   ],
   "unit": "geografie-7-u3"

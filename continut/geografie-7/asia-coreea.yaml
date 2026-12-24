@@ -29,7 +29,7 @@ sectiuni:
     :::cards
     **Relief**: **munți** mai înalți în nord (**Paektu-san / Changbaishan**, 2 744 m, altitudinea maximă din peninsulă), **coline** și **câmpii** de-a lungul litoralului și râurilor mari.
     **Clima**: **temperat continentală** în nord, cu influențe oceanice pe fațada estică; spre sud **subtropicală**, cu un sezon umed (vara) și unul uscat (iarna).
-    **Ape**: râuri numeroase, dar scurte, cele mai multe se varsă în Marea de Est; excepție **Yalu/Amnok**, la granița cu China.
+    **Ape**: râuri numeroase, dar scurte. Munții sunt mai ales în est, așa că râurile mari curg spre vest, în **Marea Galbenă**. Spre Marea de Est ajung doar câteva râuri scurte. **Yalu/Amnok** curge la granița cu China.
     **Vegetație**: bogată; păduri de conifere, de foioase, de amestec și specii tropicale în sud.
     :::
 
@@ -67,8 +67,8 @@ sectiuni:
 
     În ambele state, populația e concentrată pe **țărmuri** și în **văile din vest**, unde relieful e mai jos și clima mai blândă.
 
-    :::sci Ce știe știința azi: anul ocupării
-    Manualul spune că Japonia a ocupat Coreea la sfârșitul secolului al XIX-lea. Istoricii arată că **anexarea** oficială a avut loc în **1910** (secolul XX) și a durat până în **1945**. Marea de Est se mai numește pe hărțile internaționale „Marea Japoniei”, nume contestat de coreeni.
+    :::sci Ce știe știința azi: râurile și anul ocupării
+    Manualul spune că cele mai multe râuri se varsă în Marea de Est. În realitate, cele mai multe curg spre vest, în Marea Galbenă. Manualul mai spune că Japonia a ocupat Coreea la sfârșitul secolului al XIX-lea. Istoricii arată că **anexarea** oficială a avut loc în **1910** (secolul XX) și a durat până în **1945**. Marea de Est se mai numește pe hărțile internaționale „Marea Japoniei”, nume contestat de coreeni.
     :::
 
     [[mini]]
@@ -105,21 +105,22 @@ surse:
 - "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Studii de caz: Coreea de Nord și Coreea de Sud."
 - "[Korea](https://www.britannica.com/place/Korea) (Britannica): peninsula și divizarea ei."
 - "[Korea under Japanese rule](https://en.wikipedia.org/wiki/Korea_under_Japanese_rule) (Wikipedia): ocupația din 1910–1945."
+- "[List of rivers of Korea](https://en.wikipedia.org/wiki/List_of_rivers_of_Korea) (Wikipedia): cele mai multe râuri se varsă în Marea Galbenă."
 - "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
 linkuri_subsol:
 - [asia-turcia.html, "Studiu de caz: Turcia"]
 intrebari:
-- {id: gco-m1, at: natural, sec: natural, t: mcq, q: "Care e cel mai înalt vârf al Peninsulei Coreea?", o: ["Fuji", "Everest", "Paektu-san"], a: 2, e: "Paektu-san, 2 744 m."}
-- {id: gco-m2, at: natural, sec: natural, t: tf, q: "Cele mai multe râuri ale peninsulei se varsă în Marea de Est.", a: true, e: "Excepție: Yalu/Amnok, la granița cu China."}
-- {id: gco-m3, at: state, sec: state, t: mcq, q: "Care e capitala Coreei de Sud?", o: ["Phenian", "Seul", "Pusan"], a: 1, e: "Seul."}
-- {id: gco-m4, at: state, sec: state, t: tf, q: "Cele două state coreene sunt separate de paralela de 38° lat. N.", a: true, e: "Linia a separat cele două state."}
-- {id: gco-m5, at: economie, sec: economie, t: mcq, q: "Ce marcă de electronice e legată de Coreea de Sud?", o: ["Hyundai", "Samsung", "Toyota"], a: 1, e: "Samsung; Hyundai e marcă de autovehicule."}
-- {id: gco-m6, at: economie, sec: economie, t: tf, q: "Economia Coreei de Nord e de piață și foarte performantă.", a: false, e: "E centralizată și neperformantă."}
-- {id: gco-1, at: final, sec: natural, t: mcq, q: "Cum e clima în nordul Peninsulei Coreea?", o: ["ecuatorială", "polară", "temperat continentală", "mediteraneană"], a: 2, e: "Cu influențe oceanice pe fațada estică."}
-- {id: gco-2, at: final, sec: natural, t: fill, q: "Marea de ___ e la est de peninsulă, iar la vest e Marea ___.", a: ["Est", "Galbenă"], o: ["Est", "Galbenă", "Neagră", "Roșie"], e: "Marea de Est și Marea Galbenă."}
-- {id: gco-3, at: final, sec: state, t: num, q: "Coreea de Nord are 122 762 km², Coreea de Sud 99 720 km². Cu câți km² e mai mare Nordul?", a: 23042, e: "122 762 − 99 720 = 23 042."}
-- {id: gco-4, at: final, sec: state, t: match, q: "Potrivește capitala cu statul.", pairs: [["Phenian", "Coreea de Nord"], ["Seul", "Coreea de Sud"]], e: "Cele două capitale."}
-- {id: gco-5, at: final, sec: state, t: mcq, q: "Unde e concentrată populația în ambele state?", o: ["numai în munții din nord", "pe țărmuri și în văile din vest", "doar în centru, pe vârfuri", "numai pe insule mici"], a: 1, e: "Acolo relieful e mai jos."}
-- {id: gco-6, at: final, sec: economie, t: tf, q: "Coreea de Sud e un mare producător mondial de oțel și de nave.", a: true, e: "Și de autovehicule și electronice."}
-- {id: gco-7, at: final, sec: economie, t: mcq, q: "Care din acestea e un port mare al Coreei de Sud?", o: ["Pusan", "Phenian", "Seul", "Tōkyō"], a: 0, e: "Pusan; Seul-Inchŏn e aeroportul."}
-- {id: gco-8, at: final, sec: economie, t: tf, q: "Coreea de Nord e stat democratic cu economie de piață.", a: false, e: "E stat comunist, cu economie centralizată."}
+- {id: gco-m1, at: natural, sec: natural, t: mcq, q: "Care e cel mai înalt vârf al Peninsulei Coreea?", o: ["Fuji", "Everest", "Paektu-san"], a: 2, e: "Paektu-san, la granița cu China, are 2 744 m.", g: {0: "Fuji e în Japonia.", 1: "Everest e în Himalaya."}}
+- {id: gco-m2, at: natural, sec: natural, t: tf, q: "Râul Yalu/Amnok curge la granița cu China.", a: true, e: "Yalu, numit de coreeni Amnok, desparte Coreea de Nord de China.", g: "Caută pe hartă granița de nord a Coreei: o parte din ea urmează un râu."}
+- {id: gco-m3, at: state, sec: state, t: mcq, q: "Care e capitala Coreei de Sud?", o: ["Phenian", "Seul", "Pusan"], a: 1, e: "Capitala Coreei de Sud e Seul. Phenian e capitala Coreei de Nord.", g: {0: "Phenian e capitala Coreei de Nord.", 2: "Pusan e un port mare din sud-est."}}
+- {id: gco-m4, at: state, sec: state, t: tf, q: "Cele două state coreene sunt separate de paralela de 38° lat. N.", a: true, e: "Peninsula a fost împărțită de-a lungul paralelei de 38° lat. N, după Al Doilea Război Mondial.", g: "Paralela de 38° apare și azi când se vorbește despre granița dintre cele două state."}
+- {id: gco-m5, at: economie, sec: economie, t: mcq, q: "Ce marcă de electronice e legată de Coreea de Sud?", o: ["Hyundai", "Samsung", "Toyota"], a: 1, e: "Samsung; Hyundai e marcă de autovehicule.", g: {0: "Hyundai e tot din Coreea de Sud, dar face automobile.", 2: "Toyota e o marcă japoneză de automobile."}}
+- {id: gco-m6, at: economie, sec: economie, t: tf, q: "Economia Coreei de Nord e de piață și foarte performantă.", a: false, e: "Fals: economia Coreei de Nord e centralizată, condusă de stat, și neperformantă.", g: "Ai descris Coreea de Sud. În Nord statul decide totul."}
+- {id: gco-1, at: final, sec: natural, t: mcq, q: "Cum e clima în nordul Peninsulei Coreea?", o: ["ecuatorială", "polară", "temperat continentală", "mediteraneană"], a: 2, e: "Cu influențe oceanice pe fațada estică.", g: {0: "Clima ecuatorială e lângă Ecuator, de exemplu în Indonezia.", 1: "Polară e doar în insulele arctice.", 3: "Mediteraneană e în vestul Asiei. Aici iernile sunt reci."}}
+- {id: gco-2, at: final, sec: natural, t: fill, q: "Marea de ___ e la est de peninsulă, iar la vest e Marea ___.", a: ["Est", "Galbenă"], o: ["Est", "Galbenă", "Neagră", "Roșie"], e: "Marea de Est e la est, iar Marea Galbenă e la vest, spre China."}
+- {id: gco-3, at: final, sec: state, t: num, q: "Coreea de Nord are 122 762 km², Coreea de Sud 99 720 km². Cu câți km² e mai mare Nordul?", a: 23042, e: "122 762 − 99 720 = 23 042 km².", g: {222482: "Ai adunat. „Cu cât e mai mare” cere o diferență.", 23142: "Verifică scăderea cu împrumut: 122 762 − 99 720."}}
+- {id: gco-4, at: final, sec: state, t: match, q: "Potrivește capitala cu statul.", pairs: [["Phenian", "Coreea de Nord"], ["Seul", "Coreea de Sud"]], e: "Phenian e capitala Nordului, iar Seul a Sudului."}
+- {id: gco-5, at: final, sec: state, t: mcq, q: "Unde e concentrată populația în ambele state?", o: ["numai în munții din nord", "pe țărmuri și în văile din vest", "doar în centru, pe vârfuri", "numai pe insule mici"], a: 1, e: "În vest și pe țărmuri relieful e mai jos, iar clima e mai blândă.", g: {0: "În munți sunt puține terenuri bune pentru case și culturi.", 2: "În munți sunt puține terenuri bune pentru case și culturi.", 3: "Insulele sunt mici. Caută locurile joase de pe continent."}}
+- {id: gco-6, at: final, sec: economie, t: tf, q: "Coreea de Sud e un mare producător mondial de oțel și de nave.", a: true, e: "Coreea de Sud produce și multe automobile și electronice.", g: "Pare o țară mică, dar are șantiere navale printre cele mai mari din lume."}
+- {id: gco-7, at: final, sec: economie, t: mcq, q: "Care din acestea e un port mare al Coreei de Sud?", o: ["Pusan", "Phenian", "Seul", "Tōkyō"], a: 0, e: "Pusan; Seul-Inchŏn e aeroportul.", g: {1: "Phenian e capitala Coreei de Nord.", 2: "Seul e capitala, așezată mai în interior.", 3: "Tōkyō e în Japonia."}}
+- {id: gco-8, at: final, sec: economie, t: tf, q: "Coreea de Nord e stat democratic cu economie de piață.", a: false, e: "Fals: e stat comunist, cu economie centralizată.", g: "Cuvântul „democratică” apare în numele oficial al țării, dar numele nu arată cum e condusă."}
