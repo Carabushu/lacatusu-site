@@ -50,9 +50,14 @@ status.textContent = due.length
   ? `Ai ${due.length === 1 ? 'o întrebare' : due.length + ' întrebări'} de repetat azi.`
   : seen ? `Nimic de repetat azi.${upcoming ? ' Următoarea repetare: ' + upcoming.split('-').reverse().join('.') + '.' : ''}` : 'Încă n-ai răspuns la nicio întrebare. Alege o lecție mai jos.';
 // repetarea de azi, cel mult 10 întrebări o dată (întâi cele mai vechi); pagina de start o pornește direct cu ?azi
-const REP = 10, azi = document.getElementById('azi'), art = document.querySelector('article.txt');
+const REP = 10, SCRISE = 3, azi = document.getElementById('azi'), art = document.querySelector('article.txt');
 let dinAzi = false;
-const deAzi = () => Q.shuffle(due.map(x => [s[x.q.id].due, Math.random(), x]).sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]).slice(0, REP).map(x => x[2]));
+// cel mult 3 din 10 cer răspuns scris („Rândul tău”), dacă sunt destule dintre celelalte: scrisul ajută memoria, dar e mai lent
+const deAzi = () => {
+  const ord = due.map(x => [s[x.q.id].due, Math.random(), x]).sort((a, b) => a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : a[1] - b[1]).map(x => x[2]);
+  const w = ord.filter(x => x.q.t === 'scris'), g = ord.filter(x => x.q.t !== 'scris'), nw = Math.min(w.length, Math.max(SCRISE, REP - g.length));
+  return Q.shuffle([...w.slice(0, nw), ...g.slice(0, REP - nw)]);
+};
 const porneste = (items, a) => { dinAzi = a; Q.render(list, items, {score: true, number: true, external: true}); list.scrollIntoView({block: 'start'}); };
 if (due.length) {
   azi.innerHTML = `<button class="btn" type="button">${due.length > REP ? `Repetă ${REP} dintre ele` : 'Repetă acum'}</button>`;
@@ -70,7 +75,8 @@ modes.insertAdjacentHTML('beforeend', UNITATI.map(m => `<details><summary>${esc(
 modes.onclick = e => {
   const b = e.target.closest('button[data-l]'); if (!b) return;
   modes.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
-  const l = b.dataset.l; porneste(Q.shuffle(BANK[l].q.map(q => ({q, lid: l}))).slice(0, 10), false);
+  const l = b.dataset.l; const r = BANK[l].r || [];  // „Rândul tău” din lecție intră mereu, printre celelalte
+  porneste(Q.shuffle([...Q.shuffle(BANK[l].q).slice(0, 10 - r.length), ...r].map(q => ({q, lid: l}))), false);
 };
 if (new URLSearchParams(location.search).has('azi') && due.length) azi.firstChild.click();
 const T = window.TESTE || [];

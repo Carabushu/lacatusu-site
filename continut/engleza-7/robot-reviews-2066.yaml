@@ -40,7 +40,7 @@ sectiuni:
     :::randul Rândul tău: completează
     *You must switch Fly Bed ___ at night.* (stinge)
     raspuns: off
-    indiciu: *Switch … off.*
+    indiciu: Opusul lui *on*.
     rezolvare: ***off***
     :::
 

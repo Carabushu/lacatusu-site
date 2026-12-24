@@ -51,6 +51,7 @@ sectiuni:
     raspuns: country
     indiciu: *Country.*
     rezolvare: ***country***
+    repetare: nu
     :::
 
     [[mini]]

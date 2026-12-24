@@ -227,6 +227,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-alte-tipuri-reproducere",
+    "t": "scris",
+    "q": "<p>La aceeași viteză (o diviziune la 20 de minute), câte bacterii sunt după <strong>1 oră</strong>, pornind de la o singură bacterie?</p>",
+    "a": "8",
+    "tip": "num",
+    "e": "60 : 20 = 3 diviziuni: 1 → 2 → 4 → <strong>8</strong> bacterii.",
+    "titlu": "o oră",
+    "u": "bacterii",
+    "ind": "1 oră = 3 diviziuni; numărul se dublează de fiecare dată.",
+    "sec": "inmugurire"
+   }
+  ],
   "unit": "biologie-7-u6"
  },
  "articulatiile": {
@@ -440,6 +454,19 @@ window.BANK = {
      "0": "Discurile dintre vertebre sunt la coloană. Fontanelele sunt pe capul bebelușului.",
      "2": "Cartilajele din genunchi sunt meniscurile. Fontanelele sunt pe capul bebelușului."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-articulatiile",
+    "t": "scris",
+    "q": "<p>Ce mușchi contractat îndoaie antebrațul la cot (flexia)? Scrie numele lui.</p>",
+    "a": "biceps / bicepsul / mușchiul biceps / bicepsul brahial",
+    "tip": "text",
+    "e": "<strong>Bicepsul</strong> se contractă și trage antebrațul în sus; tricepsul, antagonistul lui, se relaxează.",
+    "titlu": "mușchiul care îndoaie cotul",
+    "ind": "E mușchiul din fața brațului, cel pe care îl „arăți” când îți încordezi brațul.",
+    "sec": "antagonisti"
    }
   ],
   "unit": "biologie-7-u5"
@@ -662,6 +689,19 @@ window.BANK = {
      ]
     ],
     "e": "Barza zboară spre țări calde, lupul coboară din munte, ariciul hibernează, iar ursul doarme și se mai trezește."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-bioritmuri",
+    "t": "scris",
+    "q": "<p>Cum se numește bioritmul cu durata de 24 de ore (alternanța somn–veghe)?</p>",
+    "a": "circadian / bioritm circadian / circadiene",
+    "tip": "text",
+    "e": "<strong>Circadian</strong>: temperatura, pulsul și tensiunea variază în 24 de ore.",
+    "titlu": "ceasul de 24 de ore",
+    "ind": "Începe cu „circa”.",
+    "sec": "adaptari"
    }
   ],
   "unit": "biologie-7-u7"
@@ -940,6 +980,19 @@ window.BANK = {
     "g": "Ai schimbat perechea: reflexele condiționate se învață, deci diferă de la un individ la altul."
    }
   ],
+  "r": [
+   {
+    "id": "rt-encefalul",
+    "t": "scris",
+    "q": "<p>Strănutul e înnăscut, constant și caracteristic speciei. Cum se numește acest tip de reflex?</p>",
+    "a": "necondiționat / reflex necondiționat / necondiționat (înnăscut)",
+    "tip": "text",
+    "e": "<strong>Necondiționat</strong>: înnăscut, cu centrii în măduvă sau trunchi.",
+    "titlu": "strănutul",
+    "ind": "Se moștenește, nu se învață.",
+    "sec": "reflexe"
+   }
+  ],
   "unit": "biologie-7-u2"
  },
  "feedback-termoreglare": {
@@ -1167,6 +1220,30 @@ window.BANK = {
     "e": "„Hiper-” înseamnă peste, „hipo-” înseamnă sub. Insulina scade glicemia, glucagonul o crește."
    }
   ],
+  "r": [
+   {
+    "id": "rt-feedback-termoreglare",
+    "t": "scris",
+    "q": "<p>La naștere, oxitocina crește contracțiile uterine, iar contracțiile cresc oxitocina. Ce fel de feedback e (pozitiv sau negativ)?</p>",
+    "a": "pozitiv / feedback pozitiv",
+    "tip": "text",
+    "e": "<strong>Pozitiv</strong>: efectul crește valoarea parametrului (oxitocina și contracțiile cresc una pe alta).",
+    "titlu": "oxitocina",
+    "ind": "Efectul întărește cauza, nu o oprește.",
+    "sec": "feedback"
+   },
+   {
+    "id": "rt-feedback-termoreglare-2",
+    "t": "scris",
+    "q": "<p>După un desert, glicemia urcă peste 110 mg/dl. Ce hormon pancreatic scade glicemia?</p>",
+    "a": "insulina / insulină",
+    "tip": "text",
+    "e": "<strong>Insulina</strong> scade glicemia; glucagonul o crește.",
+    "titlu": "după desert",
+    "ind": "E hormonul cu efect hipoglicemiant.",
+    "sec": "glicemie"
+   }
+  ],
   "unit": "biologie-7-u7"
  },
  "functiile-de-relatie": {
@@ -1366,6 +1443,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-functiile-de-relatie",
+    "t": "scris",
+    "q": "<p>Rădăcina unei plante crește spre apa din sol. Cum se numește mișcarea?</p>",
+    "a": "hidrotropism / hidrotropism pozitiv",
+    "tip": "text",
+    "e": "Orientată spre apă: <strong>hidrotropism</strong> (pozitiv).",
+    "titlu": "ce mișcare e?",
+    "ind": "Hidro = apă; mișcarea e orientată.",
+    "sec": "tabel"
+   }
+  ],
   "unit": "biologie-7-u1"
  },
  "glandele": {
@@ -1540,6 +1630,19 @@ window.BANK = {
      "3": "Această glandă primește comenzi de la „dirijor”. Caută glanda de la baza encefalului.",
      "1": "Pancreasul reglează glicemia, dar nu comandă alte glande."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-glandele",
+    "t": "scris",
+    "q": "<p>Ce hormon lipsește sau e prea puțin în diabetul zaharat?</p>",
+    "a": "insulina / insulină",
+    "tip": "text",
+    "e": "<strong>Insulina</strong>, produsă de pancreas. Fără ea, glicemia rămâne mare.",
+    "titlu": "hormonul care lipsește",
+    "ind": "E hormonul pancreatic care scade glicemia.",
+    "sec": "teste"
    }
   ],
   "unit": "biologie-7-u4"
@@ -2018,6 +2121,19 @@ window.BANK = {
     "g": "Hipofiza e „dirijorul” glandelor, dar și ea primește comenzi de la creier."
    }
   ],
+  "r": [
+   {
+    "id": "rt-hipofiza",
+    "t": "scris",
+    "q": "<p>Cum se numește boala produsă la <strong>adult</strong> de hipersecreția hormonului de creștere?</p>",
+    "a": "acromegalie / acromegalia",
+    "tip": "text",
+    "e": "<strong>Acromegalia</strong>: la adult cresc în grosime oasele mâinilor, ale picioarelor și ale feței.",
+    "titlu": "hormonul de creștere la adult",
+    "ind": "La adult oasele nu mai cresc în lungime; se îngroașă oasele mâinilor, picioarelor și ale feței.",
+    "sec": "crestere"
+   }
+  ],
   "unit": "biologie-7-u4"
  },
  "igiena-intelectuala": {
@@ -2216,6 +2332,19 @@ window.BANK = {
     "a": true,
     "e": "Împreună cu virusurile, bacteriile și protozoarele.",
     "g": "Biologic înseamnă dat de ființe vii. Viermii intestinali sunt și ei vii."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-igiena-intelectuala",
+    "t": "scris",
+    "q": "<p>O plimbare în aer liber între două ore de învățat e un exemplu de odihnă pasivă sau activă?</p>",
+    "a": "activă / odihnă activă / activa",
+    "tip": "text",
+    "e": "<strong>Activă</strong>: plimbările, excursiile și sportul sunt odihnă activă; somnul e odihnă pasivă.",
+    "titlu": "plimbarea",
+    "ind": "Te miști, nu doar dormi.",
+    "sec": "oboseala"
    }
   ],
   "unit": "biologie-7-u2"
@@ -2418,6 +2547,19 @@ window.BANK = {
     "g": "Ai schimbat perechea: la curbura toracală se numește cifoză."
    }
   ],
+  "r": [
+   {
+    "id": "rt-igiena-locomotor",
+    "t": "scris",
+    "q": "<p>Cum se numește accidentul în care oasele <strong>ies din articulație</strong> și nu se mai pot pune la loc singure?</p>",
+    "a": "luxație / luxația",
+    "tip": "text",
+    "e": "<strong>Luxația</strong>: capetele oaselor ies din articulație. Se pun la loc doar la medic.",
+    "titlu": "oasele ieșite din articulație",
+    "ind": "Nu e entorsa (acolo oasele rămân la locul lor) și nici fractura (osul rupt).",
+    "sec": "reguli"
+   }
+  ],
   "unit": "biologie-7-u5"
  },
  "integrarea": {
@@ -2614,6 +2756,19 @@ window.BANK = {
      "2": "Glandele trimit hormoni. Mișcarea cere ceva care trage de oase.",
      "3": "Sistemul nervos doar comandă. Altcineva execută."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-integrarea",
+    "t": "scris",
+    "q": "<p>Ce parte a sistemului nervos vegetativ pornește reacția „luptă sau fugi”?</p>",
+    "a": "simpatic / sistemul simpatic / sistemul nervos simpatic / simpaticul",
+    "tip": "text",
+    "e": "<strong>Sistemul nervos simpatic</strong>; cel parasimpatic face invers, la odihnă.",
+    "titlu": "cine pornește reacția",
+    "ind": "Are două părți: una pentru efort și pericol, alta pentru odihnă și digestie.",
+    "sec": "frica"
    }
   ],
   "unit": "biologie-7-u5"
@@ -2822,6 +2977,19 @@ window.BANK = {
     "g": "Gândește-te la cum se deplasează: cu ce sare?"
    }
   ],
+  "r": [
+   {
+    "id": "rt-locomotia-vertebrate",
+    "t": "scris",
+    "q": "<p>Ce membre ale liliacului sunt transformate în aripi: cele anterioare sau cele posterioare?</p>",
+    "a": "anterioare / membrele anterioare / cele anterioare",
+    "tip": "text",
+    "e": "Membrele <strong>anterioare</strong>: degetele foarte lungi întind pliul de piele al aripii.",
+    "titlu": "aripile liliacului",
+    "ind": "Gândește-te la mâinile noastre: degetele lungi ale liliacului țin pielea aripii.",
+    "sec": "aerian"
+   }
+  ],
   "unit": "biologie-7-u5"
  },
  "locomotia": {
@@ -2982,6 +3150,20 @@ window.BANK = {
     "a": true,
     "e": "Mandibula e singurul os mobil al craniului.",
     "g": "Pune mâna pe obraz și mestecă: ce os se mișcă?"
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-locomotia",
+    "t": "scris",
+    "q": "<p>Un copil are <strong>40 kg</strong>. Scheletul reprezintă 20% din greutatea corpului. Ce masă are scheletul lui?</p>",
+    "a": "8",
+    "tip": "num",
+    "e": "40 × 20 : 100 = <strong>8 kg</strong>.",
+    "titlu": "scheletul unui copil",
+    "u": "kg",
+    "ind": "20% înseamnă 20 din 100: înmulțești cu 20 și împarți la 100.",
+    "sec": "testul"
    }
   ],
   "unit": "biologie-7-u5"
@@ -3230,6 +3412,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-maduva-spinarii",
+    "t": "scris",
+    "q": "<p>Reflexul rotulian are o singură sinapsă între neuronul senzitiv și cel motor. Ce fel de reflex e el, după numărul de sinapse?</p>",
+    "a": "monosinaptic / reflex monosinaptic",
+    "tip": "text",
+    "e": "<strong>Monosinaptic</strong>: o singură sinapsă, doi neuroni.",
+    "titlu": "câte sinapse?",
+    "ind": "Mono = unul.",
+    "sec": "reflex"
+   }
+  ],
   "unit": "biologie-7-u2"
  },
  "mecanisme-autoreglare": {
@@ -3429,6 +3624,19 @@ window.BANK = {
     "a": true,
     "e": "Cu mai puțină lumină, frunzele nu mai pot prepara destulă hrană, iar planta renunță la ele.",
     "g": "Nu frigul e semnalul principal: toamna zilele se scurtează."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-mecanisme-autoreglare",
+    "t": "scris",
+    "q": "<p>Cum se numește capacitatea organismului sănătos de a-și menține parametrii între o limită minimă și una maximă?</p>",
+    "a": "homeostazie / homeostazia",
+    "tip": "text",
+    "e": "<strong>Homeostazia</strong>.",
+    "titlu": "limitele",
+    "ind": "Începe cu „homeo-”, adică „la fel”.",
+    "sec": "test"
    }
   ],
   "unit": "biologie-7-u7"
@@ -3667,6 +3875,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-miscarile-plantelor",
+    "t": "scris",
+    "q": "<p>Rădăcinile unui copac se întind spre o zonă din sol unde există apă. Cum se numește tropismul?</p>",
+    "a": "hidrotropism / hidrotropism pozitiv",
+    "tip": "text",
+    "e": "<strong>Hidrotropism</strong> (pozitiv: rădăcina merge spre stimul).",
+    "titlu": "rădăcina și apa",
+    "ind": "Prefixul vine de la „hidro” = apă.",
+    "sec": "tropisme"
+   }
+  ],
   "unit": "biologie-7-u1"
  },
  "muschii": {
@@ -3883,6 +4104,19 @@ window.BANK = {
      "2": "Când se contractă, diafragma coboară și face loc aerului. Aerul intră sau iese?",
      "3": "Diafragma se contractă, deci e mușchi, nu os."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-muschii",
+    "t": "scris",
+    "q": "<p>Cum se numește proprietatea mușchiului de a se <strong>scurta</strong> (de a se contracta)?</p>",
+    "a": "contractilitate / contractilitatea",
+    "tip": "text",
+    "e": "<strong>Contractilitatea</strong>: fibra musculară se scurtează și trage de os.",
+    "titlu": "proprietatea mușchiului",
+    "ind": "Numele vine de la „contracție”.",
+    "sec": "proprietati"
    }
   ],
   "unit": "biologie-7-u5"
@@ -4123,6 +4357,19 @@ window.BANK = {
      "0": "Aceasta schimbă cât de tare simți mirosul. Se cere ce NU contează.",
      "1": "Aceasta schimbă cât de tare simți mirosul. Se cere ce NU contează."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-nasul",
+    "t": "scris",
+    "q": "<p>Cum se numește zona din nas în care se află receptorii mirosului?</p>",
+    "a": "mucoasa olfactivă / olfactivă / mucoasa galbenă",
+    "tip": "text",
+    "e": "<strong>Mucoasa olfactivă</strong>, în partea de sus a fosei nazale.",
+    "titlu": "unde sunt receptorii mirosului",
+    "ind": "Are un nume care vine de la „olfacție” (miros).",
+    "sec": "functii"
    }
   ],
   "unit": "biologie-7-u3"
@@ -4387,6 +4634,19 @@ window.BANK = {
     "e": "Două clasificări: structurală (central/periferic) și funcțională (somatic/vegetativ)."
    }
   ],
+  "r": [
+   {
+    "id": "rt-neuronul",
+    "t": "scris",
+    "q": "<p>Un neuron trimite o comandă unui mușchi. Cum se numește neuronul după funcție?</p>",
+    "a": "motor / neuron motor",
+    "tip": "text",
+    "e": "<strong>Neuron motor</strong>: trimite comenzi la mușchi sau la glande.",
+    "titlu": "neuronul și mușchiul",
+    "ind": "Numele vine de la „mișcare”.",
+    "sec": "mielina"
+   }
+  ],
   "unit": "biologie-7-u2"
  },
  "oasele": {
@@ -4630,6 +4890,20 @@ window.BANK = {
      "2": "206 e numărul oaselor din tot corpul.",
      "3": "24 sunt vertebrele cervicale, toracale și lombare la un loc. Mai sunt cele sacrale și coccigiene."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-oasele",
+    "t": "scris",
+    "q": "<p>Ce cantitate de apă conține scheletul unei persoane de <strong>70 kg</strong>? (scheletul = 20% din greutatea corpului; osul = 20% apă)</p>",
+    "a": "2,8",
+    "tip": "num",
+    "e": "Scheletul: 70 × 20 : 100 = 14 kg. Apa: 14 × 20 : 100 = <strong>2,8 kg</strong>.",
+    "titlu": "apa din schelet",
+    "u": "kg",
+    "ind": "Întâi masa scheletului (20% din 70 kg), apoi 20% din ea.",
+    "sec": "scheletul"
    }
   ],
   "unit": "biologie-7-u5"
@@ -4952,6 +5226,19 @@ window.BANK = {
     "g": "Culorile se văd cu conurile, iar ele au pigmenți. Ce se întâmplă dacă unul lipsește?"
    }
   ],
+  "r": [
+   {
+    "id": "rt-ochiul",
+    "t": "scris",
+    "q": "<p>Ioana vede bine tabla, dar literele din carte i se par încețoșate: are hipermetropie. Ce fel de lentile îi trebuie (convergente sau divergente)?</p>",
+    "a": "convergente / lentile convergente / biconvexe / lentile biconvexe",
+    "tip": "text",
+    "e": "Lentile <strong>convergente (biconvexe)</strong>: strâng razele, iar imaginea se mută în față, pe retină.",
+    "titlu": "ochelarii pentru aproape",
+    "ind": "La hipermetropie, imaginea se formează în spatele retinei. Lentila trebuie să strângă razele.",
+    "sec": "functii"
+   }
+  ],
   "unit": "biologie-7-u3"
  },
  "pancreasul": {
@@ -5120,6 +5407,19 @@ window.BANK = {
     "a": false,
     "e": "Diabetul zaharat vine din lipsa insulinei (pancreas), diabetul insipid din lipsa vasopresinei (hipotalamus–hipofiză).",
     "g": "Au în comun setea și urina multă, de aici și numele. Uită-te ce hormon lipsește la fiecare."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pancreasul",
+    "t": "scris",
+    "q": "<p>Ce hormon al pancreasului <strong>crește</strong> glicemia (când n-ai mai mâncat de mult)?</p>",
+    "a": "glucagon / glucagonul",
+    "tip": "text",
+    "e": "<strong>Glucagonul</strong> crește glicemia; insulina o scade.",
+    "titlu": "hormonul care crește glicemia",
+    "ind": "E „perechea” insulinei, cu efect opus.",
+    "sec": "glicemie"
    }
   ],
   "unit": "biologie-7-u4"
@@ -5410,6 +5710,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-pielea",
+    "t": "scris",
+    "q": "<p>Cum se numește stratul de la suprafața pielii, format din celule care se cheratinizează?</p>",
+    "a": "epiderma / epidermă / epiderm",
+    "tip": "text",
+    "e": "<strong>Epiderma</strong>, stratul superficial; sub ea sunt dermul și hipodermul.",
+    "titlu": "stratul de la suprafață",
+    "ind": "Pielea are trei straturi: cel de sus, dermul și hipodermul.",
+    "sec": "anexe"
+   }
+  ],
   "unit": "biologie-7-u3"
  },
  "plante-flori": {
@@ -5631,6 +5944,19 @@ window.BANK = {
     "a": false,
     "e": "Invers: creșterea e cantitativă (mai multe celule), dezvoltarea e calitativă (stadii).",
     "g": "Ai schimbat perechea: creșterea se măsoară, deci ține de cantitate."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-plante-flori",
+    "t": "scris",
+    "q": "<p>Fasolea are semințe cu două cotiledoane. Cum se numește grupa de angiosperme din care face parte?</p>",
+    "a": "dicotiledonate / dicotiledonată",
+    "tip": "text",
+    "e": "<strong>Dicotiledonate</strong> (fasole, cartof); porumbul și laleaua sunt monocotiledonate.",
+    "titlu": "două cotiledoane",
+    "ind": "Di = doi.",
+    "sec": "samanta"
    }
   ],
   "unit": "biologie-7-u6"
@@ -5858,6 +6184,19 @@ window.BANK = {
     "a": true,
     "e": "Placenta îl hrănește pe făt până la naștere. Și omul e mamifer placentar.",
     "g": "Placenta hrănește fătul până e gata. Născuți foarte devreme sunt puii marsupialelor."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-reproducere-vertebrate",
+    "t": "scris",
+    "q": "<p>Cum se numește totalitatea schimbărilor prin care mormolocul devine broască?</p>",
+    "a": "metamorfoză / metamorfoza",
+    "tip": "text",
+    "e": "<strong>Metamorfoza</strong>: dispar branhiile și coada, apar membrele.",
+    "titlu": "schimbarea",
+    "ind": "Cuvântul vine din „meta” = schimbare.",
+    "sec": "amfibieni"
    }
   ],
   "unit": "biologie-7-u6"
@@ -6096,6 +6435,19 @@ window.BANK = {
     "g": "Fără semne nu înseamnă fără microbi. În incubație, agentul e deja în corp."
    }
   ],
+  "r": [
+   {
+    "id": "rt-reproducerea-om",
+    "t": "scris",
+    "q": "<p>Ce vas din cordonul ombilical (artere sau venă) aduce la făt sângele cu oxigen și nutrimente?</p>",
+    "a": "vena / venă / vena ombilicală",
+    "tip": "text",
+    "e": "<strong>Vena ombilicală</strong> (fetală): aduce oxigen, nutrimente și anticorpi; arterele duc CO₂ și reziduuri spre placentă.",
+    "titlu": "vasul care hrănește",
+    "ind": "În cordon sunt două artere și un singur vas de alt fel.",
+    "sec": "conceptie"
+   }
+  ],
   "unit": "biologie-7-u6"
  },
  "reproducerea": {
@@ -6309,6 +6661,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-reproducerea",
+    "t": "scris",
+    "q": "<p>Care metodă contraceptivă are eficiența de 100% și protejează și de I.T.S.?</p>",
+    "a": "abstinența / abstinenta",
+    "tip": "text",
+    "e": "<strong>Abstinența</strong>; prezervativul are 98%.",
+    "titlu": "metoda de 100%",
+    "ind": "E refuzul voluntar al relațiilor sexuale.",
+    "sec": "test"
+   }
+  ],
   "unit": "biologie-7-u6"
  },
  "sistemul-nervos": {
@@ -6509,6 +6874,19 @@ window.BANK = {
     "a": true,
     "e": "Ca niște cabluri electrice: mii de axoni într-o teacă protectoare.",
     "g": "Un nerv nu e o singură celulă: e un mănunchi de prelungiri, într-o teacă."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-sistemul-nervos",
+    "t": "scris",
+    "q": "<p>Care rădăcină a nervului spinal este senzitivă și are ganglion spinal: posterioară sau anterioară?</p>",
+    "a": "posterioară / posterioara / dorsală / dorsala / rădăcina posterioară",
+    "tip": "text",
+    "e": "<strong>Posterioară (dorsală)</strong>: senzitivă, cu ganglion spinal; cea anterioară e motorie.",
+    "titlu": "rădăcina senzitivă",
+    "ind": "Cea dinspre spate.",
+    "sec": "creier"
    }
   ],
   "unit": "biologie-7-u2"
@@ -6732,6 +7110,20 @@ window.BANK = {
     "g": "Laptele matern are și apă, și hrană, și anticorpi, deci la început ajunge singur."
    }
   ],
+  "r": [
+   {
+    "id": "rt-sistemul-reproducator-om",
+    "t": "scris",
+    "q": "<p>Cât e timpul minim (în minute) pentru ca un spermatozoid să parcurgă 15 cm, la viteza maximă de 3 mm/min?</p>",
+    "a": "50",
+    "tip": "num",
+    "e": "150 : 3 = <strong>50</strong> de minute.",
+    "titlu": "15 cm",
+    "u": "min",
+    "ind": "15 cm = 150 mm; împarte la 3.",
+    "sec": "masculin"
+   }
+  ],
   "unit": "biologie-7-u6"
  },
  "suprarenalele": {
@@ -6900,6 +7292,19 @@ window.BANK = {
      "2": "Adrenalina crește tensiunea. Gândește-te ce ard mușchii când fugi.",
      "3": "În pericol corpul consumă energie, nu o depozitează."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-suprarenalele",
+    "t": "scris",
+    "q": "<p>Ce hormon eliberează glandele suprarenale când te sperii?</p>",
+    "a": "adrenalină / adrenalina",
+    "tip": "text",
+    "e": "<strong>Adrenalina</strong>, din medulosuprarenală.",
+    "titlu": "hormonul fricii",
+    "ind": "Numele hormonului vine de la glanda care îl produce (în latină, „ad renes” = lângă rinichi).",
+    "sec": "adrenalina"
    }
   ],
   "unit": "biologie-7-u4"
@@ -7079,6 +7484,19 @@ window.BANK = {
      "2": "În apa și solul din unele zone lipsește o substanță. Pe aceea trebuie s-o adaugi.",
      "3": "Vitamina C previne scorbutul. Tiroida are nevoie de altă substanță."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-tiroida",
+    "t": "scris",
+    "q": "<p>Ce element chimic, adăugat în sarea de bucătărie, îi trebuie tiroidei ca să-și facă hormonii?</p>",
+    "a": "iod / iodul",
+    "tip": "text",
+    "e": "<strong>Iodul</strong>; de aceea se vinde sare iodată.",
+    "titlu": "elementul din sare",
+    "ind": "Lipsa lui din alimentație produce gușa endemică. Pe pachetul de sare scrie „sare iodată”.",
+    "sec": "disfunctii"
    }
   ],
   "unit": "biologie-7-u4"
@@ -7359,6 +7777,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-urechea",
+    "t": "scris",
+    "q": "<p>Cum se numește organul din melc (canalul cohlear) în care se află receptorii auzului?</p>",
+    "a": "organul Corti / Corti / organul lui Corti",
+    "tip": "text",
+    "e": "<strong>Organul Corti</strong>, din canalul cohlear al melcului.",
+    "titlu": "receptorii auzului",
+    "ind": "Poartă numele unui anatomist italian.",
+    "sec": "auzul"
+   }
+  ],
   "unit": "biologie-7-u3"
  },
  "vertebrate": {
@@ -7609,6 +8040,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-vertebrate",
+    "t": "scris",
+    "q": "<p>Cum se numește felul în care liliacul se orientează noaptea, după ecoul sunetelor scoase de el?</p>",
+    "a": "ecolocație / ecolocația / ecolocalizare / ecolocalizarea",
+    "tip": "text",
+    "e": "<strong>Ecolocația</strong>: liliacul scoate ultrasunete și ascultă ecoul lor.",
+    "titlu": "orientarea liliacului",
+    "ind": "Cuvântul are în el „eco”.",
+    "sec": "mamifere"
+   }
+  ],
   "unit": "biologie-7-u3"
  },
  "acizii": {
@@ -7810,6 +8254,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-acizii",
+    "t": "scris",
+    "q": "<p>Ce masă molară are H₂SO₃, în g/mol? (A: H = 1, S = 32, O = 16.)</p>",
+    "a": "82",
+    "tip": "num",
+    "e": "2 + 32 + 48 = <strong>82 g/mol</strong>.",
+    "titlu": "acidul sulfuros",
+    "u": "g/mol",
+    "ind": "M = 2 · 1 + 32 + 3 · 16.",
+    "sec": "calcule"
+   }
+  ],
   "unit": "chimie-7-u5"
  },
  "aerul-apa-solul": {
@@ -7999,6 +8457,21 @@ window.BANK = {
     "q": "Solul conține substanțe solide, lichide și gazoase.",
     "a": true,
     "e": "Minerale, humus; apă; aer."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-aerul-apa-solul",
+    "t": "scris",
+    "q": "<p>Din 400 g de soluție cu c = 5% se evaporă 100 g de apă. Care e noua concentrație (%)?</p>",
+    "a": "6,67",
+    "tip": "num",
+    "e": "md = 5 · 400 / 100 = 20 g; ms = 400 − 100 = 300 g; c = 20 / 300 · 100 ≈ <strong>6,67%</strong>.",
+    "titlu": "evaporare",
+    "u": "%",
+    "tol": 0.01,
+    "ind": "md = 20 g rămâne; noua masă este 300 g.",
+    "sec": "test"
    }
   ],
   "unit": "chimie-7-u2"
@@ -8194,6 +8667,20 @@ window.BANK = {
     "a": false,
     "e": "Corect: sunt sursă artificială (transporturi).",
     "g": "Natural înseamnă fără om, ca un vulcan. Mașinile sunt făcute de oameni."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-aerul",
+    "t": "scris",
+    "q": "<p>Câți litri de oxigen sunt aproximativ în 200 L de aer (21% oxigen)?</p>",
+    "a": "42",
+    "tip": "num",
+    "e": "200 · 21 / 100 = <strong>42 L</strong>.",
+    "titlu": "oxigenul din aer",
+    "u": "L",
+    "ind": "Calculează 21% din 200 L.",
+    "sec": "importanta"
    }
   ],
   "unit": "chimie-7-u2"
@@ -8403,6 +8890,20 @@ window.BANK = {
     "e": "Aliajele sunt amestecuri."
    }
   ],
+  "r": [
+   {
+    "id": "rt-amestecurile",
+    "t": "scris",
+    "q": "<p>O probă de calcar cântărește 200 g și are puritatea 90%. Ce masă de substanță pură conține? (în grame)</p>",
+    "a": "180",
+    "tip": "num",
+    "e": "m(pură) = p · m(impură) / 100 = 90 · 200 / 100 = <strong>180 g</strong>.",
+    "titlu": "calcar",
+    "u": "g",
+    "ind": "p = m(pură) / m(impură) · 100; scoate m(pură).",
+    "sec": "puritate"
+   }
+  ],
   "unit": "chimie-7-u1"
  },
  "apa": {
@@ -8597,6 +9098,20 @@ window.BANK = {
     "q": "Apa menține temperatura constantă a organismului.",
     "a": true,
     "e": "Unul din rolurile apei."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-apa",
+    "t": "scris",
+    "q": "<p>Câți litri de sânge are un adult de 80 kg (sângele e 7% din masa corpului; ρ = 1 g/mL)?</p>",
+    "a": "5,6",
+    "tip": "num",
+    "e": "80 · 7 / 100 = 5,6 kg = 5600 g = 5600 mL = <strong>5,6 L</strong>.",
+    "titlu": "sângele",
+    "u": "L",
+    "ind": "Calculează 7% din 80 kg, apoi transformă kilogramele în litri.",
+    "sec": "organism"
    }
   ],
   "unit": "chimie-7-u2"
@@ -9027,6 +9542,19 @@ window.BANK = {
     "e": "Dar nu se ating în laborator."
    }
   ],
+  "r": [
+   {
+    "id": "rt-bazele",
+    "t": "scris",
+    "q": "<p>O bază M(OH)₂ are masa molară 74 g/mol. Care e masa atomică a metalului? (A: O = 16, H = 1.)</p>",
+    "a": "40",
+    "tip": "num",
+    "e": "74 − 34 = <strong>40</strong>, deci metalul e calciul.",
+    "titlu": "ce metal?",
+    "ind": "Scade din 74 masa a două grupe OH (2 · 17).",
+    "sec": "formula"
+   }
+  ],
   "unit": "chimie-7-u5"
  },
  "calcule": {
@@ -9242,6 +9770,20 @@ window.BANK = {
     "e": "Definiția compoziției procentuale elementale de masă."
    }
   ],
+  "r": [
+   {
+    "id": "rt-calcule",
+    "t": "scris",
+    "q": "<p>Câte grame de <strong>calciu</strong> sunt în <strong>50 g</strong> de carbonat de calciu, CaCO₃? (Ca = 40, C = 12, O = 16)</p>",
+    "a": "20",
+    "tip": "num",
+    "e": "M(CaCO₃) = 40 + 12 + 3 · 16 = 100 g/mol. În 100 g sunt 40 g Ca; în 50 g sunt x = 50 · 40 / 100 = <strong>20 g Ca</strong>.",
+    "titlu": "calciul din calcar",
+    "u": "g",
+    "ind": "Calculează întâi M(CaCO₃). Câte grame de calciu sunt într-un mol? Apoi regula de trei simplă.",
+    "sec": "element"
+   }
+  ],
   "unit": "chimie-7-u4"
  },
  "compusii-ionici": {
@@ -9447,6 +9989,19 @@ window.BANK = {
     "g": "Apa de la robinet conduce, pentru că are săruri. În cea distilată aproape nu sunt ioni."
    }
   ],
+  "r": [
+   {
+    "id": "rt-compusii-ionici",
+    "t": "scris",
+    "q": "<p>Oxidul de sodiu e format din ioni Na⁺ și ioni O²⁻. Scrie formula lui (cifrele le poți scrie normal, de exemplu H2O).</p>",
+    "a": "Na2O",
+    "tip": "text",
+    "e": "Un O²⁻ are sarcina −2, deci îi trebuie doi Na⁺ (+1 +1). Raportul Na⁺ : O²⁻ = 2 : 1, formula <strong>Na₂O</strong>.",
+    "titlu": "oxidul de sodiu",
+    "ind": "Câți ioni Na⁺ (+1) îți trebuie ca să echilibrezi sarcina unui ion O²⁻ (−2)?",
+    "sec": "cristal"
+   }
+  ],
   "unit": "chimie-7-u4"
  },
  "concentratia": {
@@ -9638,6 +10193,32 @@ window.BANK = {
     "g": {
      "0": "Ai răsturnat raportul. Așa ar ieși mereu peste 100%."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-concentratia",
+    "t": "scris",
+    "q": "<p>Dizolvi 15 g de zahăr în 235 g de apă. Care e concentrația procentuală masică (%)?</p>",
+    "a": "6",
+    "tip": "num",
+    "e": "ms = 15 + 235 = 250 g; c = 15 / 250 · 100 = <strong>6%</strong>.",
+    "titlu": "ceai dulce",
+    "u": "%",
+    "ind": "Mai întâi masa soluției: md + m(apă).",
+    "sec": "procent"
+   },
+   {
+    "id": "rt-concentratia-2",
+    "t": "scris",
+    "q": "<p>Peste 100 g de soluție de concentrație 30% se adaugă 200 g de apă. Care e noua concentrație (%)?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "md = 30 g; ms = 100 + 200 = 300 g; c = 30 / 300 · 100 = <strong>10%</strong>.",
+    "titlu": "diluare",
+    "u": "%",
+    "ind": "Dizolvatul rămâne la fel; crește masa soluției.",
+    "sec": "formula"
    }
   ],
   "unit": "chimie-7-u2"
@@ -9842,6 +10423,19 @@ window.BANK = {
     "q": "Pigmentul galben din tablourile lui Van Gogh s-a modificat sub acțiunea luminii.",
     "a": true,
     "e": "O reacție chimică declanșată de lumină."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-fenomenele",
+    "t": "scris",
+    "q": "<p>Aprinderea unui băț de chibrit este un fenomen fizic sau chimic? (Răspunde cu un cuvânt.)</p>",
+    "a": "chimic",
+    "tip": "text",
+    "e": "Lemnul chibritului arde și rezultă cenușă și gaze: substanțe noi. Fenomen <strong>chimic</strong>.",
+    "titlu": "chibritul",
+    "ind": "Se formează substanțe noi (cenușă, fum)?",
+    "sec": "chimice"
    }
   ],
   "unit": "chimie-7-u1"
@@ -10054,6 +10648,19 @@ window.BANK = {
     "e": "De aceea scriem CO₂, nu C₁O₂."
    }
   ],
+  "r": [
+   {
+    "id": "rt-formulele",
+    "t": "scris",
+    "q": "<p>Scrie formula <strong>sulfurii de sodiu</strong>: sodiul are valența I, sulful (cu metalele) are valența II. Cifrele le poți scrie normal, de exemplu H2O.</p>",
+    "a": "Na2S",
+    "tip": "text",
+    "e": "Na<sup>I</sup> S<sup>II</sup> → în cruce Na₂S₁ → <strong>Na₂S</strong>. Verificare: 1 · 2 = 2 · 1.",
+    "titlu": "scrie formula",
+    "ind": "În cruce: valența sulfului devine indicele sodiului, iar valența sodiului devine indicele sulfului. Indicele 1 nu se scrie.",
+    "sec": "valente"
+   }
+  ],
   "unit": "chimie-7-u4"
  },
  "indicatori": {
@@ -10239,6 +10846,19 @@ window.BANK = {
      "1": "5 ar fi acid. Săpunul e alunecos la atingere, ca bazele.",
      "2": "7 ar fi neutru. Săpunul e alunecos la atingere, ca bazele."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-indicatori",
+    "t": "scris",
+    "q": "<p>O soluție face fenolftaleina roz-violet. Cum e soluția: acidă, neutră sau bazică?</p>",
+    "a": "bazică / bazica / bază / baza",
+    "tip": "text",
+    "e": "Roz-violet înseamnă <strong>bazică</strong> (pH peste 7).",
+    "titlu": "o soluție bazică",
+    "ind": "Fenolftaleina e colorată doar în baze.",
+    "sec": "ph"
    }
   ],
   "unit": "chimie-7-u5"
@@ -10450,6 +11070,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-invelisul",
+    "t": "scris",
+    "q": "<p>Fosforul are Z = 15. Câți electroni are pe ultimul strat?</p>",
+    "a": "5",
+    "tip": "num",
+    "e": "15 electroni: K 2, L 8, M 15 − 10 = <strong>5 electroni</strong> pe ultimul strat.",
+    "titlu": "fosforul",
+    "u": "electroni",
+    "ind": "Umple straturile pe rând: K ia cel mult 2 electroni, L cel mult 8, iar restul merg pe M.",
+    "sec": "stabil"
+   }
+  ],
   "unit": "chimie-7-u3"
  },
  "ioni-molecule": {
@@ -10625,6 +11259,19 @@ window.BANK = {
     "a": false,
     "e": "Pentru metale: cifra unităților din numărul grupei. 18 − grupa e regula nemetalelor față de hidrogen.",
     "g": "18 − grupa e regula nemetalelor față de hidrogen. La sodiu ar da 17, dar valența lui e I."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-ioni-molecule",
+    "t": "scris",
+    "q": "<p>Oxidul MO al unui metal divalent conține <strong>40% oxigen</strong>. Ce masă atomică are metalul? (O = 16)</p>",
+    "a": "24",
+    "tip": "num",
+    "e": "40 g O = 40 / 16 = 2,5 mol O, deci și 2,5 mol de metal în 60 g. Masa atomică = 60 / 2,5 = <strong>24</strong>: e magneziul (MgO).",
+    "titlu": "alt metal divalent",
+    "ind": "Lucrează pe 100 g de oxid: câți moli de O sunt în 40 g? Tot atâția moli de metal au restul de 60 g.",
+    "sec": "teste"
    }
   ],
   "unit": "chimie-7-u4"
@@ -10840,6 +11487,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-izotopi",
+    "t": "scris",
+    "q": "<p>Cuprul are doi izotopi: ⁶³Cu, cu abundența <strong>69%</strong>, și ⁶⁵Cu, cu <strong>31%</strong>. Calculează masa atomică a cuprului, cu o zecimală.</p>",
+    "a": "63,6",
+    "tip": "num",
+    "e": "mₐ = 69/100 · 63 + 31/100 · 65 = 43,47 + 20,15 = <strong>63,62 ≈ 63,6</strong>. E între 63 și 65, mai aproape de 63, izotopul cu procentul mai mare.",
+    "titlu": "masa atomică a cuprului",
+    "tol": 0.1,
+    "ind": "Ca la clor: înmulțești fiecare masă cu procentul ei împărțit la 100, apoi aduni.",
+    "sec": "mol"
+   }
+  ],
   "unit": "chimie-7-u3"
  },
  "laboratorul": {
@@ -11046,6 +11707,19 @@ window.BANK = {
     "g": {
      "2": "Observațiile vin în timpul experimentului. Întâi te protejezi."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-laboratorul",
+    "t": "scris",
+    "q": "<p>Cu ce ustensilă de sticlă separi apa de ulei, amestecul fiind format din două lichide care nu se amestecă?</p>",
+    "a": "pâlnie de separare / pâlnia de separare",
+    "tip": "text",
+    "e": "Folosești <strong>pâlnia de separare</strong>: deschizi robinetul și lași să curgă mai întâi lichidul din stratul de jos.",
+    "titlu": "ustensila potrivită",
+    "ind": "Lichidele nemiscibile cu densități diferite se așază în două straturi.",
+    "sec": "reguli"
    }
   ],
   "unit": "chimie-7-u1"
@@ -11265,6 +11939,20 @@ window.BANK = {
     "g": "„Echimolar” înseamnă moli egali. Un mol de fier și unul de carbon cântăresc diferit."
    }
   ],
+  "r": [
+   {
+    "id": "rt-masa-molara",
+    "t": "scris",
+    "q": "<p>Câți moli sunt în <strong>88 g</strong> de dioxid de carbon, CO₂? (C = 12, O = 16)</p>",
+    "a": "2",
+    "tip": "num",
+    "e": "M(CO₂) = 12 + 2 · 16 = 44 g/mol. n = 88 / 44 = <strong>2 mol</strong>.",
+    "titlu": "dioxidul de carbon",
+    "u": "mol",
+    "ind": "Calculează întâi masa molară M(CO₂), apoi n = m / M.",
+    "sec": "calcule"
+   }
+  ],
   "unit": "chimie-7-u4"
  },
  "materia": {
@@ -11467,6 +12155,19 @@ window.BANK = {
     "q": "Sarea de bucătărie e alcătuită din ioni pozitivi și negativi.",
     "a": true,
     "e": "Ioni de sodiu și de clor."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-materia",
+    "t": "scris",
+    "q": "<p>Un geam se face din sticlă. Geamul este un corp. Cum se numește <strong>sticla</strong>, folosită ca să faci geamul: corp, substanță sau material? (Răspunde cu un cuvânt.)</p>",
+    "a": "material",
+    "tip": "text",
+    "e": "Sticla este folosită la fabricarea unui obiect util, deci este un <strong>material</strong>. Geamul e corpul.",
+    "titlu": "ce e „sticla”?",
+    "ind": "Se folosește ca să se obțină un obiect util.",
+    "sec": "materiale"
    }
   ],
   "unit": "chimie-7-u1"
@@ -11673,6 +12374,20 @@ window.BANK = {
     "g": {
      "2": "Fierul cu cupru nu e oțel. Oțelul conține un nemetal, în cantitate mică."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-metale-nemetale",
+    "t": "scris",
+    "q": "<p>Un cadru de bicicletă din duraluminiu cântărește 400 g și are 95% aluminiu. Câte grame de aluminiu conține?</p>",
+    "a": "380",
+    "tip": "num",
+    "e": "95 · 400 / 100 = <strong>380 g</strong>.",
+    "titlu": "duraluminiu",
+    "u": "g",
+    "ind": "Calculează 95% din 400 g.",
+    "sec": "aliaje"
    }
   ],
   "unit": "chimie-7-u5"
@@ -11896,6 +12611,20 @@ window.BANK = {
      "10": "10 electroni are ionul. Atomul avea și cei 2 electroni pierduți.",
      "8": "Ai scăzut 2. Ionul pozitiv a pierdut electroni, deci atomul avea mai mulți."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-metalele",
+    "t": "scris",
+    "q": "<p>Magneziul are Z = 12. Câți electroni are ionul Mg²⁺?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "Atomul Mg are 12 electroni (K 2, L 8, M 2). Cedează cei 2 de pe stratul M: Mg²⁺ are 12 − 2 = <strong>10 electroni</strong>, ca neonul.",
+    "titlu": "ionul de magneziu",
+    "u": "electroni",
+    "ind": "Atomul neutru are tot atâția electroni cât protoni. Sarcina 2+ înseamnă că a cedat 2 electroni.",
+    "sec": "izoelectronic"
    }
   ],
   "unit": "chimie-7-u4"
@@ -12125,6 +12854,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-moleculele",
+    "t": "scris",
+    "q": "<p>Amoniacul e format dintr-un atom de azot (Z = 7) și atomi de hidrogen. Câți atomi de hidrogen are molecula?</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "Azotul: K 2, L 5 → îi lipsesc 3 electroni până la octet. Fiecare H pune în comun unul, deci <strong>3 atomi de H</strong>: NH₃.",
+    "titlu": "amoniacul",
+    "u": "atomi",
+    "ind": "Câți electroni are azotul pe ultimul strat? Câți îi lipsesc până la 8?",
+    "sec": "modele"
+   }
+  ],
   "unit": "chimie-7-u4"
  },
  "nemetalele": {
@@ -12338,6 +13081,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-nemetalele",
+    "t": "scris",
+    "q": "<p>Sulful are Z = 16. Câți electroni acceptă un atom de sulf ca să devină ion?</p>",
+    "a": "2",
+    "tip": "num",
+    "e": "Sulful: K 2, L 8, M 6. Îi lipsesc 8 − 6 = <strong>2 electroni</strong>: S + 2e⁻ → S²⁻.",
+    "titlu": "ionul de sulf",
+    "u": "electroni",
+    "ind": "Repartizează cei 16 electroni pe straturi. Câți îi lipsesc ultimului strat până la 8?",
+    "sec": "probleme"
+   }
+  ],
   "unit": "chimie-7-u4"
  },
  "oxizii": {
@@ -12537,6 +13294,20 @@ window.BANK = {
     "g": {
      "3": "Fier și oxigen sunt elementele, dar aici fierul e deja legat, cu două valențe."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-oxizii",
+    "t": "scris",
+    "q": "<p>Ce masă de oxid de calciu (CaO, M = 56 g/mol) conține 8 g de oxigen? (A: O = 16.)</p>",
+    "a": "28",
+    "tip": "num",
+    "e": "8 g oxigen = jumătate din 16 g, deci jumătate din 56 g de CaO: <strong>28 g</strong>.",
+    "titlu": "oxid de calciu",
+    "u": "g",
+    "ind": "56 g de CaO conțin 16 g de oxigen.",
+    "sec": "mase"
    }
   ],
   "unit": "chimie-7-u5"
@@ -12744,6 +13515,20 @@ window.BANK = {
     "g": "La mâncare da. În laborator, o substanță necunoscută poate fi otravă."
    }
   ],
+  "r": [
+   {
+    "id": "rt-proprietatile",
+    "t": "scris",
+    "q": "<p>O bucată de aluminiu are masa 54 g și volumul 20 cm³. Calculează densitatea (în g/cm³).</p>",
+    "a": "2,7",
+    "tip": "num",
+    "e": "ρ = 54 g / 20 cm³ = <strong>2,7 g/cm³</strong>.",
+    "titlu": "aluminiu",
+    "u": "g/cm³",
+    "ind": "Împarte masa la volum.",
+    "sec": "densitate"
+   }
+  ],
   "unit": "chimie-7-u1"
  },
  "sarurile": {
@@ -12940,6 +13725,20 @@ window.BANK = {
     "g": {
      "1": "Na₂CO₃ e soda de rufe. Cea de copt păstrează un hidrogen."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-sarurile",
+    "t": "scris",
+    "q": "<p>Calculează masa molară a Ca(NO₃)₂, în g/mol. (A: Ca = 40, N = 14, O = 16.)</p>",
+    "a": "164",
+    "tip": "num",
+    "e": "40 + 2 · 62 = <strong>164 g/mol</strong>.",
+    "titlu": "azotatul de calciu",
+    "u": "g/mol",
+    "ind": "Radicalul NO₃ are 62; apare de două ori.",
+    "sec": "formula"
    }
   ],
   "unit": "chimie-7-u5"
@@ -13148,6 +13947,19 @@ window.BANK = {
     "g": "Particulele dizolvate sunt mult mai mici decât porii hârtiei de filtru."
    }
   ],
+  "r": [
+   {
+    "id": "rt-separarea",
+    "t": "scris",
+    "q": "<p>Cum se numește metoda prin care separi alcoolul etilic de apă (două lichide cu temperaturi de fierbere diferite)?</p>",
+    "a": "distilare / distilarea",
+    "tip": "text",
+    "e": "Alcoolul fierbe la 78 °C, apa la 100 °C: la <strong>distilare</strong> alcoolul se vaporizează primul și se condensează în refrigerent.",
+    "titlu": "alcool și apă",
+    "ind": "Se vaporizează lichidul cu temperatura de fierbere mai mică.",
+    "sec": "ordine"
+   }
+  ],
   "unit": "chimie-7-u1"
  },
  "solul": {
@@ -13334,6 +14146,20 @@ window.BANK = {
     "g": {
      "0": "Organice provin din viețuitoare. Acestea se scot din mină, ca rocile."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-solul",
+    "t": "scris",
+    "q": "<p>Ce suprafață de porumb (în m²) ar înlocui oxigenul pierdut prin defrișarea a 80 m² de pădure?</p>",
+    "a": "800",
+    "tip": "num",
+    "e": "10 · 80 = <strong>800 m²</strong>.",
+    "titlu": "defrișare",
+    "u": "m²",
+    "ind": "Pădurea eliberează de 10 ori mai mult oxigen.",
+    "sec": "protejare"
    }
   ],
   "unit": "chimie-7-u2"
@@ -13546,6 +14372,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-solutiile",
+    "t": "scris",
+    "q": "<p>Care e solventul din tinctura de iod?</p>",
+    "a": "alcool etilic / alcoolul etilic / alcool / alcoolul",
+    "tip": "text",
+    "e": "Iodul (solvatul) se dizolvă în <strong>alcool etilic</strong> (solventul).",
+    "titlu": "tinctura de iod",
+    "ind": "Iodul nu se dizolvă în apă.",
+    "sec": "solutii"
+   }
+  ],
   "unit": "chimie-7-u2"
  },
  "substante-chimice": {
@@ -13748,6 +14587,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-substante-chimice",
+    "t": "scris",
+    "q": "<p>Într-un oxid E₂O₃ raportul de mase metal : oxigen e 7 : 3 (O = 16). Care e masa atomică a metalului?</p>",
+    "a": "56",
+    "tip": "num",
+    "e": "2 · A : 48 = 7 : 3 → 2A = 112 → A = <strong>56</strong> (fier, Fe₂O₃).",
+    "titlu": "oxidul unui metal",
+    "ind": "În E₂O₃ sunt 3 atomi de oxigen (48) și 2 atomi de metal.",
+    "sec": "evaluare"
+   }
+  ],
   "unit": "chimie-7-u5"
  },
  "substante-compuse": {
@@ -13946,6 +14798,19 @@ window.BANK = {
     "g": "„Oxid” vine de la oxigen. Hidrogen au acizii și bazele."
    }
   ],
+  "r": [
+   {
+    "id": "rt-substante-compuse",
+    "t": "scris",
+    "q": "<p>Din ce clasă face parte Ca(OH)₂? (Răspunde cu un cuvânt: baze, oxizi, acizi sau săruri, la singular.)</p>",
+    "a": "bază / baza",
+    "tip": "text",
+    "e": "Metal (Ca) + două grupe hidroxid: <strong>bază</strong> (hidroxid de calciu).",
+    "titlu": "ce clasă e Ca(OH)₂?",
+    "ind": "Are un metal și grupa OH.",
+    "sec": "clase"
+   }
+  ],
   "unit": "chimie-7-u5"
  },
  "substante-simple": {
@@ -14136,6 +15001,20 @@ window.BANK = {
     "g": "Grafitul din creion conduce. Diamantul e tot carbon, dar electronii lui sunt toți legați."
    }
   ],
+  "r": [
+   {
+    "id": "rt-substante-simple",
+    "t": "scris",
+    "q": "<p>Un diamant este făcut din 2,4 g de carbon. Câți moli de atomi de carbon conține? (C = 12)</p>",
+    "a": "0,2",
+    "tip": "num",
+    "e": "n = 2,4 g / 12 g/mol = <strong>0,2 mol</strong>.",
+    "titlu": "diamant",
+    "u": "mol",
+    "ind": "n = m / M.",
+    "sec": "alotropie"
+   }
+  ],
   "unit": "chimie-7-u5"
  },
  "substantele-in-natura": {
@@ -14322,6 +15201,20 @@ window.BANK = {
     "q": "Un obiect folosit ca material poate fi alcătuit dintr-un amestec.",
     "a": true,
     "e": "Bronzul e aliaj, deci amestec."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-substantele-in-natura",
+    "t": "scris",
+    "q": "<p>Se topesc 300 g de aliaj cu 90% fier și 100 g de aliaj cu 94% fier. Ce procent de fier are noul aliaj?</p>",
+    "a": "91",
+    "tip": "num",
+    "e": "Fier: 270 + 94 = 364 g; masa totală 400 g; 364 / 400 · 100 = <strong>91%</strong>.",
+    "titlu": "aliaje",
+    "u": "%",
+    "ind": "Adună masele de fier și împarte la masa totală, apoi înmulțește cu 100.",
+    "sec": "test"
    }
   ],
   "unit": "chimie-7-u1"
@@ -14539,6 +15432,19 @@ window.BANK = {
      "0": "5 sunt doar electronii de pe ultimul strat. Mai sunt și cei de pe K și L.",
      "3": "5 e numerotarea veche, V A. În numerotarea 1–18 adaugi 10."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-tabelul",
+    "t": "scris",
+    "q": "<p>Un element e în <strong>perioada 2, grupa 15</strong>. Ce număr atomic Z are?</p>",
+    "a": "7",
+    "tip": "num",
+    "e": "Perioada 2 → 2 straturi (K, L). Grupa 15 → 15 − 10 = 5 electroni pe L. K 2 + L 5 = 7, deci <strong>Z = 7</strong>: azotul.",
+    "titlu": "perioada 2, grupa 15",
+    "ind": "Perioada îți spune câte straturi are, iar grupa (minus 10) câți electroni are pe ultimul strat.",
+    "sec": "legatura"
    }
   ],
   "unit": "chimie-7-u3"
@@ -14774,6 +15680,19 @@ window.BANK = {
     "g": "Sulful are mai multe valențe, dar oxigenul e excepția: una singură."
    }
   ],
+  "r": [
+   {
+    "id": "rt-valenta",
+    "t": "scris",
+    "q": "<p>Clorul (Z = 17) acceptă un electron și devine ion Cl⁻. Ce valență are? (Scrie cifra romană sau numărul.)</p>",
+    "a": "I / 1",
+    "tip": "text",
+    "e": "Cl: K 2, L 8, M 7 → acceptă <strong>1 electron</strong>: Cl + e⁻ → Cl⁻, deci <strong>valența I</strong> (grupa 17: 18 − 17 = 1).",
+    "titlu": "valența clorului",
+    "ind": "Valența e numărul de electroni cedați sau acceptați.",
+    "sec": "nemetale"
+   }
+  ],
   "unit": "chimie-7-u4"
  },
  "a-set-of-rules": {
@@ -14984,6 +15903,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Tidy my room* = a face ordine în cameră."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-a-set-of-rules",
+    "t": "scris",
+    "q": "<p><em>No one ___ ask me about homework.</em> (will / can't)</p>",
+    "a": "will",
+    "tip": "text",
+    "e": "<strong><em>will</em></strong>",
+    "titlu": "completează",
+    "ind": "<em>Nimeni nu va.</em>",
+    "sec": "scrie"
    }
   ],
   "unit": "engleza-7-u10"
@@ -15222,6 +16154,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-about-to-off-to",
+    "t": "scris",
+    "q": "<p><em>We're ___ to France on holiday next month.</em> (off / about)</p>",
+    "a": "off",
+    "tip": "text",
+    "e": "<strong><em>off</em></strong>",
+    "titlu": "completează",
+    "ind": "Plecare la un loc.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u10"
  },
  "adverbs-of-sequence": {
@@ -15432,6 +16377,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Gun."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-adverbs-of-sequence",
+    "t": "scris",
+    "q": "<p><em>___, he fell off.</em> (în sfârșit)</p>",
+    "a": "Finally",
+    "tip": "text",
+    "e": "<strong><em>Finally</em></strong>",
+    "titlu": "completează",
+    "ind": "Ultima etapă.",
+    "sec": "poveste"
    }
   ],
   "unit": "engleza-7-u2"
@@ -15676,6 +16634,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-agreeing",
+    "t": "scris",
+    "q": "<p><em>I checked the forecast.</em> — So ___ I.</p>",
+    "a": "did",
+    "tip": "text",
+    "e": "<strong><em>did</em></strong>",
+    "titlu": "completează",
+    "ind": "<em>checked</em> e la past simple. Ce auxiliar are past simple în întrebări?",
+    "sec": "acord"
+   }
+  ],
   "unit": "engleza-7-u9"
  },
  "all-some-none-of-them": {
@@ -15914,6 +16885,19 @@ window.BANK = {
     "e": "În întrebări se folosește any."
    }
   ],
+  "r": [
+   {
+    "id": "rt-all-some-none-of-them",
+    "t": "scris",
+    "q": "<p><em>We tried a lot of jeans, but ___ of them were the right size for me.</em> (niciunul)</p>",
+    "a": "none",
+    "tip": "text",
+    "e": "<strong><em>none</em></strong> (<em>none of them were the right size</em>).",
+    "titlu": "completează",
+    "ind": "Niciunul = zero din toți. Cuvântul începe cu <em>n-</em>.",
+    "sec": "exercitiu"
+   }
+  ],
   "unit": "engleza-7-u5"
  },
  "always-look-on-the-bright-side": {
@@ -16134,6 +17118,19 @@ window.BANK = {
     "e": "*Illegal* = ilegal."
    }
   ],
+  "r": [
+   {
+    "id": "rt-always-look-on-the-bright-side",
+    "t": "scris",
+    "q": "<p><em>We must finish cleaning the kitchen before our parents ___.</em> (a ajunge; fără will)</p>",
+    "a": "arrive",
+    "tip": "text",
+    "e": "<strong><em>arrive</em></strong>",
+    "titlu": "completează",
+    "ind": "După <em>before</em> prezent simplu.",
+    "sec": "test"
+   }
+  ],
   "unit": "engleza-7-u10"
  },
  "arranging-a-party": {
@@ -16345,6 +17342,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "DJ."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-arranging-a-party",
+    "t": "scris",
+    "q": "<p><em>We need to ___ the guest list.</em> (a face; verb cu <em>up</em>: draw ___)</p>",
+    "a": "draw up",
+    "tip": "text",
+    "e": "<strong><em>draw up</em></strong>",
+    "titlu": "completează",
+    "ind": "Verbul frazal pentru <em>a întocmi o listă</em>.",
+    "sec": "vorbire"
    }
   ],
   "unit": "engleza-7-u9"
@@ -16591,6 +17601,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-articles",
+    "t": "scris",
+    "q": "<p>Completează: <em>I eat ___ apple every day.</em></p>",
+    "a": "an",
+    "tip": "text",
+    "e": "<strong><em>an</em></strong> apple: sunet vocalic /æ/.",
+    "titlu": "a sau an?",
+    "ind": "<em>Apple</em> începe cu un sunet de vocală.",
+    "sec": "exercitiu"
+   }
+  ],
   "unit": "engleza-7-u4"
  },
  "asking-for-repetition": {
@@ -16804,6 +17827,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Roluri."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-asking-for-repetition",
+    "t": "scris",
+    "q": "<p><em>I didn't hear you. — ___? (Poftim?)</em></p>",
+    "a": "Sorry",
+    "tip": "text",
+    "e": "<strong><em>Sorry</em></strong>",
+    "titlu": "completează",
+    "ind": "Primul cuvânt, cu semnul întrebării.",
+    "sec": "dialoguri"
    }
   ],
   "unit": "engleza-7-u1"
@@ -17459,6 +18495,19 @@ window.BANK = {
     "e": "Technology."
    }
   ],
+  "r": [
+   {
+    "id": "rt-better-future",
+    "t": "scris",
+    "q": "<p><em>I think a world without hunger is a ___ future.</em> (pozitiv / negativ)</p>",
+    "a": "positive",
+    "tip": "text",
+    "e": "<strong><em>positive</em></strong>",
+    "titlu": "completează",
+    "ind": "Fără foame e ceva bun.",
+    "sec": "parere"
+   }
+  ],
   "unit": "engleza-7-u9"
  },
  "blog-entry": {
@@ -17685,6 +18734,19 @@ window.BANK = {
     "e": "Proper nouns."
    }
   ],
+  "r": [
+   {
+    "id": "rt-blog-entry",
+    "t": "scris",
+    "q": "<p>Completează: <em>You ___ definitely listen to them.</em> (ar trebui)</p>",
+    "a": "should",
+    "tip": "text",
+    "e": "<strong><em>should</em></strong>: <em>You should definitely listen to them.</em>",
+    "titlu": "sugestie",
+    "ind": "Verbul care dă un sfat.",
+    "sec": "model"
+   }
+  ],
   "unit": "engleza-7-u6"
  },
  "brain-change": {
@@ -17898,6 +18960,19 @@ window.BANK = {
     "e": "Profesor la Case Western Reserve, Cleveland, SUA."
    }
   ],
+  "r": [
+   {
+    "id": "rt-brain-change",
+    "t": "scris",
+    "q": "<p>Cum se numește în engleză „celulă nervoasă”? (două cuvinte)</p>",
+    "a": "nerve cell",
+    "tip": "text",
+    "e": "<strong><em>nerve cell</em></strong>, sau <em>neuron</em>.",
+    "titlu": "ce înseamnă?",
+    "ind": "Prima parte e nerv.",
+    "sec": "vocab"
+   }
+  ],
   "unit": "engleza-7-u4"
  },
  "bright-side-blog": {
@@ -18108,6 +19183,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Corectezi."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-bright-side-blog",
+    "t": "scris",
+    "q": "<p><em>Marco chooses to be in a good ___.</em> (stare de spirit)</p>",
+    "a": "mood",
+    "tip": "text",
+    "e": "<strong><em>mood</em></strong>",
+    "titlu": "completează",
+    "ind": "Rimează cu <em>food</em>.",
+    "sec": "adevarat"
    }
   ],
   "unit": "engleza-7-u10"
@@ -18324,6 +19412,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Environment* = mediu."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-caring-for-people",
+    "t": "scris",
+    "q": "<p><em>She gives her jumper to a friend: she ___ about other people.</em> (cares / care)</p>",
+    "a": "cares",
+    "tip": "text",
+    "e": "<strong><em>cares</em></strong>",
+    "titlu": "completează",
+    "ind": "Ea (persoana a III-a).",
+    "sec": "intrebari"
    }
   ],
   "unit": "engleza-7-u1"
@@ -18553,6 +19654,19 @@ window.BANK = {
     "e": "*I think it's good that…* introduce o părere."
    }
   ],
+  "r": [
+   {
+    "id": "rt-caring-for-the-world",
+    "t": "scris",
+    "q": "<p><em>If we don't recycle, the planet ___ suffer.</em></p>",
+    "a": "will",
+    "tip": "text",
+    "e": "<strong><em>will</em></strong>",
+    "titlu": "completează",
+    "ind": "First conditional: if + prezent, … + verb.",
+    "sec": "parere"
+   }
+  ],
   "unit": "engleza-7-u8"
  },
  "cheering-someone-up": {
@@ -18767,6 +19881,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-cheering-someone-up",
+    "t": "scris",
+    "q": "<p><em>Hang in ___. Your exams will be over soon.</em> (acolo)</p>",
+    "a": "there",
+    "tip": "text",
+    "e": "<strong><em>there</em></strong>",
+    "titlu": "completează",
+    "ind": "Opusul lui <em>here</em>.",
+    "sec": "dialog"
+   }
+  ],
   "unit": "engleza-7-u10"
  },
  "classroom-rules": {
@@ -18974,6 +20101,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*A poster* = un afiș."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-classroom-rules",
+    "t": "scris",
+    "q": "<p><em>Students ___ leave rubbish on their desks.</em> (interzis)</p>",
+    "a": "mustn't",
+    "tip": "text",
+    "e": "<strong><em>mustn't</em></strong>",
+    "titlu": "completează",
+    "ind": "Interzis.",
+    "sec": "parere"
    }
   ],
   "unit": "engleza-7-u1"
@@ -19414,6 +20554,19 @@ window.BANK = {
     "e": "Face."
    }
   ],
+  "r": [
+   {
+    "id": "rt-crazy-things",
+    "t": "scris",
+    "q": "<p><em>If you watch TV all the time, you'll get square ___.</em></p>",
+    "a": "eyes",
+    "tip": "text",
+    "e": "<strong><em>eyes</em></strong>",
+    "titlu": "completează",
+    "ind": "Ce părți ale corpului se tem?",
+    "sec": "mituri"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "day-in-the-life": {
@@ -19635,6 +20788,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Carbohydrates* sunt pâine, paste, orez. Hidrați de carbon."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-day-in-the-life",
+    "t": "scris",
+    "q": "<p>Who has the shorter lunch break, Nina (45 minutes) or Tom (25 minutes)?</p>",
+    "a": "Tom",
+    "tip": "text",
+    "e": "<strong><em>Tom</em></strong>: 25 de minute &lt; 45 de minute.",
+    "titlu": "Who…?",
+    "ind": "Compară 45 și 25 de minute.",
+    "sec": "intrebari"
    }
   ],
   "unit": "engleza-7-u4"
@@ -19870,6 +21036,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-diary-story",
+    "t": "scris",
+    "q": "<p><em>___ the doctor saw my leg, he knew it was broken.</em> (imediat ce)</p>",
+    "a": "as soon as",
+    "tip": "text",
+    "e": "<strong><em>As soon as</em></strong>",
+    "titlu": "cuvântul de legătură",
+    "ind": "Două cuvinte despre rapiditate.",
+    "sec": "model"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "different-perspectives": {
@@ -20092,6 +21271,19 @@ window.BANK = {
     "e": "*Reporter* = reporter."
    }
   ],
+  "r": [
+   {
+    "id": "rt-different-perspectives",
+    "t": "scris",
+    "q": "<p><em>Dear Diary, today was a great day!</em> Alege: diary entry, note sau leaflet (scrie două cuvinte).</p>",
+    "a": "diary entry",
+    "tip": "text",
+    "e": "<strong><em>diary entry</em></strong>",
+    "titlu": "tipul textului",
+    "ind": "<em>Dear Diary</em> începe un…",
+    "sec": "modele"
+   }
+  ],
   "unit": "engleza-7-u8"
  },
  "dry-bath-inventor": {
@@ -20298,6 +21490,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Surse oficiale."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-dry-bath-inventor",
+    "t": "scris",
+    "q": "<p><em>DryBath is a ___ you put on your skin instead of taking a bath.</em> (gel)</p>",
+    "a": "gel",
+    "tip": "text",
+    "e": "<strong><em>gel</em></strong>",
+    "titlu": "completează",
+    "ind": "Un produs moale, ca o cremă.",
+    "sec": "adevarat"
    }
   ],
   "unit": "engleza-7-u1"
@@ -20539,6 +21744,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-energy-verbs",
+    "t": "scris",
+    "q": "<p><em>Don't ___ water. You shouldn't stay in the shower more than four minutes!</em></p>",
+    "a": "waste",
+    "tip": "text",
+    "e": "<strong><em>waste</em></strong>",
+    "titlu": "ce verb?",
+    "ind": "A irosi.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u8"
  },
  "ever-never": {
@@ -20758,6 +21976,19 @@ window.BANK = {
     "g": {
      "1": "În română poți pune „vreodată” oriunde. În engleză stă între subiect și participiu."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-ever-never",
+    "t": "scris",
+    "q": "<p><em>I’ve ___ been to the Olympic Games.</em> (niciodată)</p>",
+    "a": "never",
+    "tip": "text",
+    "e": "<strong><em>never</em></strong>",
+    "titlu": "completează",
+    "ind": "Negație.",
+    "sec": "dialog"
    }
   ],
   "unit": "engleza-7-u3"
@@ -20985,6 +22216,19 @@ window.BANK = {
     "e": "Wonderful = minunat."
    }
   ],
+  "r": [
+   {
+    "id": "rt-exercise-and-health",
+    "t": "scris",
+    "q": "<p><em>You ___ eat fewer sweets and more fruit.</em> (ar trebui)</p>",
+    "a": "should",
+    "tip": "text",
+    "e": "<strong><em>should</em></strong>",
+    "titlu": "completează",
+    "ind": "Cuvântul care dă un sfat.",
+    "sec": "nota"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "exploring-differences": {
@@ -21189,6 +22433,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*A holiday* e o vacanță."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-exploring-differences",
+    "t": "scris",
+    "q": "<p><em>A bicycle has two wheels, ___ a car has four.</em> (în timp ce)</p>",
+    "a": "whereas",
+    "tip": "text",
+    "e": "<strong><em>whereas</em></strong>",
+    "titlu": "completează",
+    "ind": "Contrast.",
+    "sec": "structuri"
    }
   ],
   "unit": "engleza-7-u3"
@@ -21430,6 +22687,19 @@ window.BANK = {
     "e": "*Do a lot of exercise* = a face mult sport."
    }
   ],
+  "r": [
+   {
+    "id": "rt-expressions-with-do",
+    "t": "scris",
+    "q": "<p><em>Did you do ___ in your exam?</em> (bine)</p>",
+    "a": "well",
+    "tip": "text",
+    "e": "<strong><em>well</em></strong>",
+    "titlu": "completează",
+    "ind": "Adverbul pentru <em>bine</em>.",
+    "sec": "intrebari"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "expressions-with-like": {
@@ -21655,6 +22925,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-expressions-with-like",
+    "t": "scris",
+    "q": "<p><em>We should do some exercise. — ___ what? Go for a walk?</em> (De exemplu)</p>",
+    "a": "Like",
+    "tip": "text",
+    "e": "<strong><em>Like</em></strong>",
+    "titlu": "completează",
+    "ind": "E cuvântul care înseamnă și „a plăcea”.",
+    "sec": "dialog"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "feelings-about-sports": {
@@ -21864,6 +23147,19 @@ window.BANK = {
     "e": "Respect."
    }
   ],
+  "r": [
+   {
+    "id": "rt-feelings-about-sports",
+    "t": "scris",
+    "q": "<p><em>I love swimming ___ it's fun.</em> (pentru că)</p>",
+    "a": "because",
+    "tip": "text",
+    "e": "<strong><em>because</em></strong>",
+    "titlu": "completează",
+    "ind": "E răspunsul la întrebarea <em>Why?</em>",
+    "sec": "dialog"
+   }
+  ],
   "unit": "engleza-7-u2"
  },
  "feelings-about-the-future": {
@@ -22071,6 +23367,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Adult."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-feelings-about-the-future",
+    "t": "scris",
+    "q": "<p><em>I'm ___ forward to the holidays.</em> (aștept cu nerăbdare)</p>",
+    "a": "looking",
+    "tip": "text",
+    "e": "<strong><em>looking</em></strong>",
+    "titlu": "completează",
+    "ind": "Verbul „a privi”, cu <em>-ing</em>.",
+    "sec": "situatii"
    }
   ],
   "unit": "engleza-7-u10"
@@ -22288,6 +23597,19 @@ window.BANK = {
     "q": "1 iunie este Ziua Copilului în multe foste țări comuniste, nu doar în România.",
     "a": true,
     "e": "De exemplu și în China, Polonia, Rusia."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-festival-childrens-day",
+    "t": "scris",
+    "q": "<p><em>Children’s Day in Japan is on 5 ___.</em> Scrie luna în engleză.</p>",
+    "a": "May",
+    "tip": "text",
+    "e": "<strong><em>May</em></strong>: <em>5 May</em>.",
+    "titlu": "completează",
+    "ind": "Kodomo no Hi, la începutul lui mai.",
+    "sec": "tari"
    }
   ],
   "unit": "engleza-7-u12"
@@ -22713,6 +24035,19 @@ window.BANK = {
     "e": "Howland este nelocuită; ultimii oameni sunt în zone ca Samoa Americană."
    }
   ],
+  "r": [
+   {
+    "id": "rt-festival-new-year",
+    "t": "scris",
+    "q": "<p><em>In Scotland people swing fireballs to ___ off evil spirits.</em> Scrie cuvântul care lipsește (a ține departe).</p>",
+    "a": "ward",
+    "tip": "text",
+    "e": "<strong><em>ward</em></strong>: <em>to ward off evil spirits</em>.",
+    "titlu": "completează",
+    "ind": "Patru litere, începe cu <em>w-</em>. Expresia se termină cu <em>off</em>.",
+    "sec": "cuvinte"
+   }
+  ],
   "unit": "engleza-7-u12"
  },
  "first-conditional": {
@@ -22969,6 +24304,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-first-conditional",
+    "t": "scris",
+    "q": "<p><em>If we ___ (buy) hamburgers, we won't have enough money.</em> Scrie forma verbului.</p>",
+    "a": "buy",
+    "tip": "text",
+    "e": "<strong><em>buy</em></strong>",
+    "titlu": "forma corectă",
+    "ind": "După <em>if</em>: prezent simplu.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "following-dreams": {
@@ -23203,6 +24551,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Acord + întrebare."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-following-dreams",
+    "t": "scris",
+    "q": "<p>Completează cu verbul <em>enter</em> la forma corectă: <em>How about ___ a competition?</em></p>",
+    "a": "entering",
+    "tip": "text",
+    "e": "<strong><em>entering</em></strong>: <em>How about entering a competition?</em>",
+    "titlu": "How about…",
+    "ind": "După <em>How about</em> vine verbul cu -ing.",
+    "sec": "sfaturi"
    }
   ],
   "unit": "engleza-7-u6"
@@ -23452,6 +24813,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-for-since",
+    "t": "scris",
+    "q": "<p>Completează cu forma corectă a verbului: <em>Mike ___ (live) in Bucharest for three years.</em></p>",
+    "a": "has lived / 's lived",
+    "tip": "text",
+    "e": "<strong><em>Mike has lived in Bucharest for three years.</em></strong> (<em>has</em> + <em>lived</em>; <em>for</em> + durată)",
+    "titlu": "completează",
+    "ind": "Mike = he, deci folosești <em>has</em> + participiul lui <em>live</em>.",
+    "sec": "negativ"
+   }
+  ],
   "unit": "engleza-7-u4"
  },
  "forum-post": {
@@ -23656,6 +25030,19 @@ window.BANK = {
     "q": "Pe forum rămâi politicos, chiar dacă nu ești de acord.",
     "a": true,
     "e": "Da."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-forum-post",
+    "t": "scris",
+    "q": "<p><em>I ___ with you.</em> (a fi de acord)</p>",
+    "a": "agree",
+    "tip": "text",
+    "e": "<strong><em>agree</em></strong>",
+    "titlu": "completează",
+    "ind": "E un verb, fără <em>am</em> înainte. Opusul lui <em>disagree</em>.",
+    "sec": "expresii"
    }
   ],
   "unit": "engleza-7-u9"
@@ -23896,6 +25283,19 @@ window.BANK = {
     "e": "Compasiune."
    }
   ],
+  "r": [
+   {
+    "id": "rt-future-bodies-recap",
+    "t": "scris",
+    "q": "<p><em>We won't go for a walk ___ it stops raining.</em></p>",
+    "a": "unless",
+    "tip": "text",
+    "e": "<strong><em>unless</em></strong>",
+    "titlu": "unless",
+    "ind": "<em>If … not</em>.",
+    "sec": "test"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "future-bodies": {
@@ -24113,6 +25513,19 @@ window.BANK = {
     "q": "Media înălțimii a crescut în multe țări în ultimul secol.",
     "a": true,
     "e": "Hrană și sănătate mai bune."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-future-bodies",
+    "t": "scris",
+    "q": "<p><em>Why won't people have so much hair?</em> Completează: <em>Because we don't need it to keep ___.</em></p>",
+    "a": "warm",
+    "tip": "text",
+    "e": "<strong><em>warm</em></strong>",
+    "titlu": "de ce nu vom avea păr?",
+    "ind": "Părul ne ține… (cald).",
+    "sec": "articol"
    }
   ],
   "unit": "engleza-7-u7"
@@ -24344,6 +25757,19 @@ window.BANK = {
     "g": {
      "2": "„Ce faci acum” e *What are you doing?*. Aici ai *will* și *an hour from now*."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-future-continuous",
+    "t": "scris",
+    "q": "<p><em>Tomorrow at 9 o'clock I'll be ___ a test.</em> (a da, verb cu -ing: <em>writing</em>)</p>",
+    "a": "writing",
+    "tip": "text",
+    "e": "<strong><em>writing</em></strong>",
+    "titlu": "completează",
+    "ind": "<em>Write</em> + -ing.",
+    "sec": "exercitii"
    }
   ],
   "unit": "engleza-7-u10"
@@ -24578,6 +26004,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-future-forms-2",
+    "t": "scris",
+    "q": "<p><em>I'll call you as soon as I ___ home.</em> (get)</p>",
+    "a": "get",
+    "tip": "text",
+    "e": "<strong><em>get</em></strong>",
+    "titlu": "completează",
+    "ind": "După <em>as soon as</em> nu folosim <em>will</em>.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u10"
  },
  "future-forms": {
@@ -24808,6 +26247,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Look! It is going to rain.* Dovadă: is going to."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-future-forms",
+    "t": "scris",
+    "q": "<p><em>Look at those clouds! It ___ rain.</em> (predicție: will sau won't)</p>",
+    "a": "will",
+    "tip": "text",
+    "e": "<strong><em>will</em></strong>",
+    "titlu": "completează",
+    "ind": "Vezi semne că plouă.",
+    "sec": "test"
    }
   ],
   "unit": "engleza-7-u9"
@@ -25254,6 +26706,19 @@ window.BANK = {
     "e": "weeks' time."
    }
   ],
+  "r": [
+   {
+    "id": "rt-future-time-words",
+    "t": "scris",
+    "q": "<p><em>Today is Monday. Wednesday is the day ___ tomorrow.</em> (după)</p>",
+    "a": "after",
+    "tip": "text",
+    "e": "<strong><em>after</em></strong>",
+    "titlu": "completează",
+    "ind": "Poimâine = <em>the day … tomorrow</em>.",
+    "sec": "folosire"
+   }
+  ],
   "unit": "engleza-7-u9"
  },
  "gadget-survey": {
@@ -25473,6 +26938,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-gadget-survey",
+    "t": "scris",
+    "q": "<p><em>20 colegi, 5 aleg tabletă. Câte procente?</em></p>",
+    "a": "25",
+    "tip": "num",
+    "e": "<strong><em>25</em></strong>",
+    "titlu": "calculează",
+    "ind": "5 din 20.",
+    "sec": "grafic"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "gadgets": {
@@ -25683,6 +27161,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Games console* este consolă de jocuri."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-gadgets",
+    "t": "scris",
+    "q": "<p><em>You use a ___ to see in the dark.</em> (lanternă)</p>",
+    "a": "torch",
+    "tip": "text",
+    "e": "<strong><em>torch</em></strong>",
+    "titlu": "completează",
+    "ind": "În engleza britanică.",
+    "sec": "folosire"
    }
   ],
   "unit": "engleza-7-u1"
@@ -25927,6 +27418,19 @@ window.BANK = {
     "e": "Da."
    }
   ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u1",
+    "t": "scris",
+    "q": "<p>Completează negativul: <em>You ___ help me. I can do it myself.</em> (nu e nevoie)</p>",
+    "a": "don’t have to",
+    "tip": "text",
+    "e": "<strong><em>don’t have to</em></strong>: „Nu e nevoie să mă ajuți.”",
+    "titlu": "completează",
+    "ind": "Negativul lui <em>have to</em> se face cu <em>do + not</em>.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "get-it-right-u10": {
@@ -26163,6 +27667,19 @@ window.BANK = {
      "1": "*Do* nu merge cu *be working*. Întrebarea începe cu auxiliarul de viitor.",
      "3": "Doar *will* trece în față. *Be* rămâne lângă *-ing*."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u10",
+    "t": "scris",
+    "q": "<p><em>This time tomorrow I ___ (sit) on a plane.</em> (scrie forma cu will)</p>",
+    "a": "will be sitting",
+    "tip": "text",
+    "e": "<strong><em>will be sitting</em></strong>: <em>This time tomorrow I’ll be sitting on a plane.</em>",
+    "titlu": "completează",
+    "ind": "<em>This time tomorrow</em> + acțiune în desfășurare.",
+    "sec": "exersare"
    }
   ],
   "unit": "engleza-7-u10"
@@ -26416,6 +27933,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u2",
+    "t": "scris",
+    "q": "<p>Completează: <em>We ___ (have) dinner when the doorbell rang.</em></p>",
+    "a": "were having",
+    "tip": "text",
+    "e": "<strong><em>were having</em></strong>",
+    "titlu": "completează",
+    "ind": "Cina era în desfășurare; sonerie = moment scurt. Subiectul <em>we</em> cere <em>were</em>.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u2"
  },
  "get-it-right-u3": {
@@ -26655,6 +28185,19 @@ window.BANK = {
     "q": "Present perfect = experiență până acum.",
     "a": true,
     "e": "Da."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u3",
+    "t": "scris",
+    "q": "<p>Completează: <em>I ___ (meet) a famous singer yesterday.</em></p>",
+    "a": "met",
+    "tip": "text",
+    "e": "<strong><em>met</em></strong>: past simple, cu <em>yesterday</em>.",
+    "titlu": "completează",
+    "ind": "<em>Yesterday</em> e un moment precis. <em>Meet</em> e verb neregulat.",
+    "sec": "exercitii"
    }
   ],
   "unit": "engleza-7-u3"
@@ -26914,6 +28457,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u4",
+    "t": "scris",
+    "q": "<p>Completează: <em>She ___ (learn) English since 2022.</em></p>",
+    "a": "has learned / has learnt",
+    "tip": "text",
+    "e": "<strong><em>has learned</em></strong> sau <strong><em>has learnt</em></strong>: present perfect cu <em>since</em>.",
+    "titlu": "completează",
+    "ind": "Subiectul <em>she</em> cere <em>has</em>; participiul lui <em>learn</em> se scrie în două feluri.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u4"
  },
  "get-it-right-u5": {
@@ -27151,6 +28707,19 @@ window.BANK = {
     "q": "În întrebări folosim de obicei any.",
     "a": true,
     "e": "*Do you have any brothers?* La oferte rămâne *some*: *Would you like some tea?*"
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u5",
+    "t": "scris",
+    "q": "<p>Completează: <em>She didn’t take ___ photos.</em></p>",
+    "a": "any",
+    "tip": "text",
+    "e": "<strong><em>any</em></strong>: negație → <em>any</em>.",
+    "titlu": "any sau some?",
+    "ind": "Propoziția e negativă (<em>didn’t</em>).",
+    "sec": "exercitii"
    }
   ],
   "unit": "engleza-7-u5"
@@ -27394,6 +28963,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u6",
+    "t": "scris",
+    "q": "<p><em>How long ___ (you / wait) for the bus?</em> (scrie forma cu have/has)</p>",
+    "a": "have you been waiting",
+    "tip": "text",
+    "e": "<strong><em>have you been waiting</em></strong>",
+    "titlu": "completează",
+    "ind": "Întrebare cu <em>How long</em>: have + subiect + been + -ing.",
+    "sec": "exersare"
+   }
+  ],
   "unit": "engleza-7-u6"
  },
  "get-it-right-u7": {
@@ -27625,6 +29207,19 @@ window.BANK = {
      "3": "Verbele modale nu lasă *-s*, nici la *he* sau *she*.",
      "1": "*-ing* ar avea nevoie și de *be*."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u7",
+    "t": "scris",
+    "q": "<p><em>Tomorrow at 5 o’clock ___ (I / meet) my friend Mia at the cinema. We have tickets.</em> (scrie forma corectă)</p>",
+    "a": "I am meeting",
+    "tip": "text",
+    "e": "<strong><em>I am meeting</em></strong> (sau <em>I’m meeting</em>): plan stabilit, cu bilete.",
+    "titlu": "completează",
+    "ind": "Avem bilete, deci planul e stabilit: present continuous.",
+    "sec": "exersare"
    }
   ],
   "unit": "engleza-7-u7"
@@ -27862,6 +29457,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u8",
+    "t": "scris",
+    "q": "<p><em>If you like the seaside, you ___ (will / should) go to the south coast.</em> Ce cuvânt alegi?</p>",
+    "a": "should",
+    "tip": "text",
+    "e": "<strong><em>should</em></strong>: sfat pentru cine iubește marea.",
+    "titlu": "alege",
+    "ind": "Aici dai un sfat, nu o predicție.",
+    "sec": "should"
+   }
+  ],
   "unit": "engleza-7-u8"
  },
  "get-it-right-u9": {
@@ -28096,6 +29704,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-get-it-right-u9",
+    "t": "scris",
+    "q": "<p><em>We have always wanted to travel, ___ we?</em> (scrie doar tag-ul fără „we”)</p>",
+    "a": "haven’t",
+    "tip": "text",
+    "e": "<strong><em>haven’t</em></strong>: <em>We have always wanted to travel, haven’t we?</em>",
+    "titlu": "completează tag-ul",
+    "ind": "În propoziție avem <em>have</em> ca auxiliar și e pozitivă.",
+    "sec": "taguri"
+   }
+  ],
   "unit": "engleza-7-u9"
  },
  "getting-help": {
@@ -28320,6 +29941,19 @@ window.BANK = {
     "g": "Oricine poate cere ajutor. În dialog îl cer chiar elevii."
    }
   ],
+  "r": [
+   {
+    "id": "rt-getting-help",
+    "t": "scris",
+    "q": "<p>Completează: <em>What's the ___?</em> (ce s-a întâmplat?)</p>",
+    "a": "matter",
+    "tip": "text",
+    "e": "<strong><em>matter</em></strong>",
+    "titlu": "întrebare",
+    "ind": "<em>What's the …?</em>",
+    "sec": "dialoguri"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "hard-journeys": {
@@ -28525,6 +30159,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Tiny."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-hard-journeys",
+    "t": "scris",
+    "q": "<p><em>very, very small = ___</em></p>",
+    "a": "tiny",
+    "tip": "text",
+    "e": "<strong><em>tiny</em></strong>",
+    "titlu": "completează",
+    "ind": "Începe cu t.",
+    "sec": "cuvinte"
    }
   ],
   "unit": "engleza-7-u3"
@@ -28768,6 +30415,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-have-to",
+    "t": "scris",
+    "q": "<p><em>My sister is ill. She ___ stay in bed.</em> (trebuie să)</p>",
+    "a": "has to",
+    "tip": "text",
+    "e": "<strong><em>has to</em></strong>",
+    "titlu": "completează",
+    "ind": "<em>She</em>: persoana a III-a singular. Cum se schimbă <em>have</em>?",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "hot-topic": {
@@ -29000,6 +30660,19 @@ window.BANK = {
     "e": "Dirty."
    }
   ],
+  "r": [
+   {
+    "id": "rt-hot-topic",
+    "t": "scris",
+    "q": "<p><em>Fishermen get better ___ for rare fish.</em> (prețuri)</p>",
+    "a": "prices",
+    "tip": "text",
+    "e": "<strong><em>prices</em></strong>",
+    "titlu": "completează",
+    "ind": "Cuvântul pentru <em>prețuri</em>.",
+    "sec": "articol"
+   }
+  ],
   "unit": "engleza-7-u8"
  },
  "housework-paragraph": {
@@ -29214,6 +30887,19 @@ window.BANK = {
      "3": "*Have* e neregulat: nu primește doar *-s*.",
      "2": "După *doesn't* verbul e la forma de bază, iar aici propoziția e afirmativă."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-housework-paragraph",
+    "t": "scris",
+    "q": "<p><em>She doesn't have ___ cook.</em> (la)</p>",
+    "a": "to",
+    "tip": "text",
+    "e": "<strong><em>to</em></strong>",
+    "titlu": "completează",
+    "ind": "<em>Doesn't have + ?</em>",
+    "sec": "scrie"
    }
   ],
   "unit": "engleza-7-u1"
@@ -29439,6 +31125,19 @@ window.BANK = {
     "e": "*Do the shopping* = a face cumpărături."
    }
   ],
+  "r": [
+   {
+    "id": "rt-housework",
+    "t": "scris",
+    "q": "<p><em>My brother ___ to do the washing-up on Sundays.</em> (trebuie)</p>",
+    "a": "has",
+    "tip": "text",
+    "e": "<strong><em>has</em></strong>",
+    "titlu": "completează",
+    "ind": "<em>He</em>: persoana a III-a singular. Cum se schimbă <em>have</em>?",
+    "sec": "vorbire"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "incredible-edible": {
@@ -29662,6 +31361,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Roundabout* = sens giratoriu."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-incredible-edible",
+    "t": "scris",
+    "q": "<p><em>They plant vegetables on a ___.</em> (un sens giratoriu)</p>",
+    "a": "roundabout",
+    "tip": "text",
+    "e": "<strong><em>roundabout</em></strong>",
+    "titlu": "unde?",
+    "ind": "Un cuvânt care începe cu <em>r</em> și arată un sens giratoriu.",
+    "sec": "intrebari"
    }
   ],
   "unit": "engleza-7-u8"
@@ -29900,6 +31612,19 @@ window.BANK = {
     "e": "-where = locuri."
    }
   ],
+  "r": [
+   {
+    "id": "rt-indefinite-pronouns",
+    "t": "scris",
+    "q": "<p><em>Ouch! There is ___ in my eye!</em> (un lucru nespecificat, într-o propoziție afirmativă)</p>",
+    "a": "something",
+    "tip": "text",
+    "e": "<strong><em>something</em></strong>: <em>There is something in my eye.</em>",
+    "titlu": "completează",
+    "ind": "Afirmativ, lucru necunoscut: some- + -thing.",
+    "sec": "exercitiu"
+   }
+  ],
   "unit": "engleza-7-u5"
  },
  "inventions-that-changed-the-world": {
@@ -30112,6 +31837,19 @@ window.BANK = {
     "e": "1860s."
    }
   ],
+  "r": [
+   {
+    "id": "rt-inventions-that-changed-the-world",
+    "t": "scris",
+    "q": "<p><em>Something made of wood is ___.</em> (adjectiv)</p>",
+    "a": "wooden",
+    "tip": "text",
+    "e": "<strong><em>wooden</em></strong>",
+    "titlu": "completează",
+    "ind": "Din lemn.",
+    "sec": "cuvinte"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "invitation-childrens-day": {
@@ -30321,6 +32059,19 @@ window.BANK = {
     "e": "Manualul cere 50 de cuvinte."
    }
   ],
+  "r": [
+   {
+    "id": "rt-invitation-childrens-day",
+    "t": "scris",
+    "q": "<p><em>Would you like to ___ to my party?</em> (a veni) Scrie un singur cuvânt.</p>",
+    "a": "come",
+    "tip": "text",
+    "e": "<strong><em>come</em></strong>: <em>Would you like to come to my party?</em>",
+    "titlu": "completează",
+    "ind": "<em>Would you like to + verb.</em>",
+    "sec": "continut"
+   }
+  ],
   "unit": "engleza-7-u12"
  },
  "invitation": {
@@ -30528,6 +32279,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "What to bring."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-invitation",
+    "t": "scris",
+    "q": "<p><em>Please ___ a small snack.</em> (a aduce)</p>",
+    "a": "bring",
+    "tip": "text",
+    "e": "<strong><em>bring</em></strong>",
+    "titlu": "completează",
+    "ind": "A aduce.",
+    "sec": "blog"
    }
   ],
   "unit": "engleza-7-u9"
@@ -30781,6 +32545,19 @@ window.BANK = {
     "g": {
      "1": "În română spui „cinci oi”, cu altă formă. *Sheep* nu se schimbă deloc."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-irregular-plurals",
+    "t": "scris",
+    "q": "<p>Scrie pluralul lui <em>tooth</em>.</p>",
+    "a": "teeth",
+    "tip": "text",
+    "e": "<strong><em>teeth</em></strong> (/tiːθ/): <em>oo → ee</em>.",
+    "titlu": "pluralul",
+    "ind": "La <em>foot → feet</em> vocalele „oo” devin „ee”.",
+    "sec": "exercitiu"
    }
   ],
   "unit": "engleza-7-u4"
@@ -31058,6 +32835,19 @@ window.BANK = {
     "e": "Cost – cost – cost."
    }
   ],
+  "r": [
+   {
+    "id": "rt-irregular-verbs",
+    "t": "scris",
+    "q": "<p><em>She has ___ her keys.</em> (lose) Scrie participiul.</p>",
+    "a": "lost",
+    "tip": "text",
+    "e": "<strong><em>lost</em></strong>: <em>She has lost her keys.</em>",
+    "titlu": "completează",
+    "ind": "Verb neregulat: past simple și participiul au aceeași formă.",
+    "sec": "regula"
+   }
+  ],
   "unit": "engleza-7-u14"
  },
  "it-terms": {
@@ -31292,6 +33082,19 @@ window.BANK = {
     "e": "App = application."
    }
   ],
+  "r": [
+   {
+    "id": "rt-it-terms",
+    "t": "scris",
+    "q": "<p><em>Be careful: if you close the file without saving it first, you will lose all the ___ you have just made.</em> Ce cuvânt lipsește (în română: „modificările”)?</p>",
+    "a": "changes",
+    "tip": "text",
+    "e": "<strong><em>changes</em></strong> (modificările).",
+    "titlu": "completează",
+    "ind": "Cuvântul e și în explicația din manual: „you lose all the ___ you've just made”.",
+    "sec": "exercitiu"
+   }
+  ],
   "unit": "engleza-7-u5"
  },
  "keeping-healthy": {
@@ -31514,6 +33317,19 @@ window.BANK = {
     "e": "Color Run."
    }
   ],
+  "r": [
+   {
+    "id": "rt-keeping-healthy",
+    "t": "scris",
+    "q": "<p><em>Tai chi helps you ___ better.</em> (a te concentra)</p>",
+    "a": "concentrate",
+    "tip": "text",
+    "e": "<strong><em>concentrate</em></strong>",
+    "titlu": "ce înseamnă?",
+    "ind": "Verbul care înseamnă a-ți da toată atenția.",
+    "sec": "tai-chi"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "life-in-the-future": {
@@ -31720,6 +33536,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Innovation* = o idee sau un produs nou."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-life-in-the-future",
+    "t": "scris",
+    "q": "<p><em>Not made from natural ingredients</em> = ___ (adjectiv din text)</p>",
+    "a": "synthetic",
+    "tip": "text",
+    "e": "<strong><em>synthetic</em></strong>",
+    "titlu": "completează",
+    "ind": "Începe cu s.",
+    "sec": "titluri"
    }
   ],
   "unit": "engleza-7-u9"
@@ -31940,6 +33769,19 @@ window.BANK = {
     "e": "Word count."
    }
   ],
+  "r": [
+   {
+    "id": "rt-literature-biography",
+    "t": "scris",
+    "q": "<p><em>Henri Coandă ___ in Bucharest in 1972.</em> (a muri) Scrie forma de past simple.</p>",
+    "a": "died",
+    "tip": "text",
+    "e": "<strong><em>died</em></strong>: <em>He died in Bucharest in 1972.</em>",
+    "titlu": "completează",
+    "ind": "Verb regulat: <em>die</em> + <em>d</em>.",
+    "sec": "coanda"
+   }
+  ],
   "unit": "engleza-7-u13"
  },
  "literature-how-things-are-done": {
@@ -32141,6 +33983,19 @@ window.BANK = {
     "q": "O explicație are doar teorii, fără pași.",
     "a": false,
     "e": "Pași + teorie."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-literature-how-things-are-done",
+    "t": "scris",
+    "q": "<p><em>___, throw the plane gently.</em> (ultimul pas) Scrie cuvântul de secvență.</p>",
+    "a": "Finally",
+    "tip": "text",
+    "e": "<strong><em>Finally</em></strong>: <em>Finally, throw the plane gently.</em>",
+    "titlu": "completează",
+    "ind": "Ultimul pas = în final.",
+    "sec": "scriere"
    }
   ],
   "unit": "engleza-7-u13"
@@ -32354,6 +34209,19 @@ window.BANK = {
     "e": "Structura recomandată."
    }
   ],
+  "r": [
+   {
+    "id": "rt-literature-mystery-article",
+    "t": "scris",
+    "q": "<p><em>I’m not sure, but it ___ be a neighbour.</em> (poate fi) Scrie cuvântul.</p>",
+    "a": "might",
+    "tip": "text",
+    "e": "<strong><em>might</em></strong>: <em>It might be a neighbour.</em>",
+    "titlu": "completează",
+    "ind": "Trei cuvinte arată posibilitatea. Aici e cel din cinci litere, cu <em>-ght</em>.",
+    "sec": "text"
+   }
+  ],
   "unit": "engleza-7-u13"
  },
  "literature-river-expedition": {
@@ -32558,6 +34426,19 @@ window.BANK = {
     "q": "Romanul „The Lost World” a fost scris de Arthur Conan Doyle.",
     "a": true,
     "e": "1912."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-literature-river-expedition",
+    "t": "scris",
+    "q": "<p><em>Rosa listened ___ to the sound.</em> (cu atenție) Scrie cuvântul.</p>",
+    "a": "intently",
+    "tip": "text",
+    "e": "<strong><em>intently</em></strong>: <em>listened intently</em>.",
+    "titlu": "completează",
+    "ind": "E un adverb: începe cu <em>int-</em> și se termină în <em>-ly</em>.",
+    "sec": "cuvinte"
    }
   ],
   "unit": "engleza-7-u13"
@@ -32766,6 +34647,19 @@ window.BANK = {
     "e": "Was walking, came, looked."
    }
   ],
+  "r": [
+   {
+    "id": "rt-literature-the-double",
+    "t": "scris",
+    "q": "<p><em>She hurried away. ___ she say anything?</em> Completează cu un cuvânt (auxiliar la past simple).</p>",
+    "a": "Did",
+    "tip": "text",
+    "e": "<strong><em>Did</em></strong>: <em>Did she say anything? Yes, she said “Sorry!”</em>",
+    "titlu": "completează",
+    "ind": "Verbul <em>say</em> e la forma de bază, deci trecutul stă în auxiliar.",
+    "sec": "intrebari"
+   }
+  ],
   "unit": "engleza-7-u13"
  },
  "literature-the-notebook": {
@@ -32965,6 +34859,19 @@ window.BANK = {
     "q": "O hartă mentală se citește doar de sus în jos.",
     "a": false,
     "e": "Se citește din centru spre exterior."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-literature-the-notebook",
+    "t": "scris",
+    "q": "<p><em>It’s noisy. Please don’t ___ a noise.</em> Scrie verbul.</p>",
+    "a": "make",
+    "tip": "text",
+    "e": "<strong><em>make</em></strong>: <em>Please don’t make a noise.</em>",
+    "titlu": "completează",
+    "ind": "Alege între <em>do</em> și <em>make</em>: care merge cu <em>noise</em>?",
+    "sec": "harta"
    }
   ],
   "unit": "engleza-7-u13"
@@ -33179,6 +35086,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Know."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-look-and-expressions",
+    "t": "scris",
+    "q": "<p><em>She is looking ___ the baby.</em> (are grijă de)</p>",
+    "a": "after",
+    "tip": "text",
+    "e": "<strong><em>after</em></strong>",
+    "titlu": "completează",
+    "ind": "Prepoziția.",
+    "sec": "look"
    }
   ],
   "unit": "engleza-7-u3"
@@ -33415,6 +35335,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Should* spune ce ar fi bine să faci: *You should sleep more.*"
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-making-a-difference",
+    "t": "scris",
+    "q": "<p><em>If it carries on raining, there might be a ___.</em> (inundație)</p>",
+    "a": "flood",
+    "tip": "text",
+    "e": "<strong><em>flood</em></strong>",
+    "titlu": "completează",
+    "ind": "Cinci litere.",
+    "sec": "test"
    }
   ],
   "unit": "engleza-7-u8"
@@ -33663,6 +35596,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-making-music",
+    "t": "scris",
+    "q": "<p><em>If you write good songs, you can ___ a talent show.</em> (a intra)</p>",
+    "a": "enter",
+    "tip": "text",
+    "e": "<strong><em>enter</em></strong>: <em>…you can enter a talent show.</em>",
+    "titlu": "ce verb lipsește?",
+    "ind": "Verbul de la „a intra într-un concurs”.",
+    "sec": "ordine"
+   }
+  ],
   "unit": "engleza-7-u6"
  },
  "making-suggestions": {
@@ -33869,6 +35815,19 @@ window.BANK = {
     "g": {
      "1": "Verbul simplu merge după *Let's*. *How about* cere altă formă."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-making-suggestions",
+    "t": "scris",
+    "q": "<p><em>___ don't we try and help him?</em></p>",
+    "a": "Why",
+    "tip": "text",
+    "e": "<strong><em>Why</em></strong>",
+    "titlu": "completează",
+    "ind": "Întrebare cu „don't we”.",
+    "sec": "raspunsuri"
    }
   ],
   "unit": "engleza-7-u3"
@@ -34122,6 +36081,19 @@ window.BANK = {
     "g": {
      "1": "*Will* ar însemna sigur. *May* înseamnă poate."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-may-might-could",
+    "t": "scris",
+    "q": "<p><em>Be careful, you ___ fall!</em> (e posibil) Scrie un cuvânt: will sau could.</p>",
+    "a": "could",
+    "tip": "text",
+    "e": "<strong><em>could</em></strong>",
+    "titlu": "alege",
+    "ind": "Posibil, nu sigur.",
+    "sec": "exercitii"
    }
   ],
   "unit": "engleza-7-u8"
@@ -34551,6 +36523,19 @@ window.BANK = {
     "e": "Cei trei pași din plan."
    }
   ],
+  "r": [
+   {
+    "id": "rt-mothers-day-interview",
+    "t": "scris",
+    "q": "<p><em>___ would you like to go for a walk?</em> (întrebi despre loc) Scrie cuvântul-întrebare.</p>",
+    "a": "where",
+    "tip": "text",
+    "e": "<strong><em>Where</em></strong>: <em>Where would you like to go for a walk?</em>",
+    "titlu": "completează",
+    "ind": "Întrebi despre un loc.",
+    "sec": "intrebari"
+   }
+  ],
   "unit": "engleza-7-u12"
  },
  "music-and-me": {
@@ -34792,6 +36777,19 @@ window.BANK = {
     "e": "When = când."
    }
   ],
+  "r": [
+   {
+    "id": "rt-music-and-me",
+    "t": "scris",
+    "q": "<p><em>Music makes me ___ better.</em> (a se simți)</p>",
+    "a": "feel",
+    "tip": "text",
+    "e": "<strong><em>feel</em></strong>: <em>Music makes me feel better.</em>",
+    "titlu": "forma corectă",
+    "ind": "După <em>make me</em> verbul vine fără <em>to</em> și fără -ing.",
+    "sec": "muzica-mea"
+   }
+  ],
   "unit": "engleza-7-u6"
  },
  "music-forum": {
@@ -35016,6 +37014,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*There can be only one winner* = poate câștiga doar unul."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-music-forum",
+    "t": "scris",
+    "q": "<p>Completează cu două cuvinte: <em>The X Factor and The Voice are TV ___ ___.</em></p>",
+    "a": "talent shows",
+    "tip": "text",
+    "e": "<strong><em>talent shows</em></strong>.",
+    "titlu": "ce fel de show?",
+    "ind": "Sunt concursuri de talente la televizor.",
+    "sec": "forum"
    }
   ],
   "unit": "engleza-7-u6"
@@ -35243,6 +37254,19 @@ window.BANK = {
     "q": "Naiul e un instrument de suflat.",
     "a": true,
     "e": "Wind instrument."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-music-of-ireland",
+    "t": "scris",
+    "q": "<p>Ce fel de instrument e <em>the bodhrán</em>? Scrie un cuvânt: string, wind sau percussion.</p>",
+    "a": "percussion",
+    "tip": "text",
+    "e": "<strong><em>percussion</em></strong>.",
+    "titlu": "categoria",
+    "ind": "Se lovește cu un băț (<em>tipper</em>).",
+    "sec": "instrumente"
    }
   ],
   "unit": "engleza-7-u6"
@@ -35478,6 +37502,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-must-mustnt",
+    "t": "scris",
+    "q": "<p><em>I'm so thirsty. — Stop! You ___ drink that! It's dirty water.</em></p>",
+    "a": "mustn't",
+    "tip": "text",
+    "e": "<strong><em>mustn't</em></strong>",
+    "titlu": "completează",
+    "ind": "E periculos.",
+    "sec": "test"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "my-life-in-music": {
@@ -35702,6 +37739,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Come out = lansat."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-my-life-in-music",
+    "t": "scris",
+    "q": "<p><em>They've recorded a new CD, and they're going to ___ it next week.</em> (a lansa: release / tour / record)</p>",
+    "a": "release",
+    "tip": "text",
+    "e": "<strong><em>release</em></strong>",
+    "titlu": "cuvântul din listă",
+    "ind": "<em>Tour</em> e turneu, <em>record</em> e a înregistra. Ce rămâne?",
+    "sec": "test"
    }
   ],
   "unit": "engleza-7-u6"
@@ -36118,6 +38168,19 @@ window.BANK = {
     "e": "Solution."
    }
   ],
+  "r": [
+   {
+    "id": "rt-new-perspective",
+    "t": "scris",
+    "q": "<p><em>Tudor decided to ___ the rude boy.</em> (a ignora)</p>",
+    "a": "ignore",
+    "tip": "text",
+    "e": "<strong><em>ignore</em></strong>",
+    "titlu": "completează",
+    "ind": "Seamănă mult cu verbul din română.",
+    "sec": "cine"
+   }
+  ],
   "unit": "engleza-7-u10"
  },
  "new-year-letter": {
@@ -36337,6 +38400,19 @@ window.BANK = {
     "q": "Hotărârile (resolutions) sunt despre trecut.",
     "a": false,
     "e": "Resolutions = planuri de viitor."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-new-year-letter",
+    "t": "scris",
+    "q": "<p><em>My resolution is to ___ more books.</em> (a citi)</p>",
+    "a": "read",
+    "tip": "text",
+    "e": "<strong><em>read</em></strong>: <em>My resolution is to read more books.</em>",
+    "titlu": "completează",
+    "ind": "După <em>to</em> verbul nu se schimbă.",
+    "sec": "fraze"
    }
   ],
   "unit": "engleza-7-u12"
@@ -36568,6 +38644,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Acord."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-news-from-the-future",
+    "t": "scris",
+    "q": "<p><em>Look at the sky! It ___ rain.</em> (be going to; forma <em>is going to</em> = <em>'s going to</em>)</p>",
+    "a": "is going to / 's going to",
+    "tip": "text",
+    "e": "<strong><em>is going to</em></strong>",
+    "titlu": "completează",
+    "ind": "Ai dovadă în fața ochilor.",
+    "sec": "test"
    }
   ],
   "unit": "engleza-7-u9"
@@ -36992,6 +39081,19 @@ window.BANK = {
     "e": "Great, definitely, I'll help you."
    }
   ],
+  "r": [
+   {
+    "id": "rt-offering-encouragement",
+    "t": "scris",
+    "q": "<p><em>Don't ___ up! I'm sure you can do it.</em> (a renunța)</p>",
+    "a": "give",
+    "tip": "text",
+    "e": "<strong><em>give</em></strong>: <em>Don't give up!</em>",
+    "titlu": "completează",
+    "ind": "Verb frazal cu <em>up</em>. Singur, verbul înseamnă „a da”.",
+    "sec": "dialoguri"
+   }
+  ],
   "unit": "engleza-7-u5"
  },
  "olympic-moments": {
@@ -37205,6 +39307,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "1976."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-olympic-moments",
+    "t": "scris",
+    "q": "<p><em>A marathon is ___ kilometres long.</em> (cu zecimale: 42.2)</p>",
+    "a": "42.2",
+    "tip": "num",
+    "e": "<strong><em>42.2</em></strong>",
+    "titlu": "completează",
+    "ind": "Lungimea oficială.",
+    "sec": "cuvinte"
    }
   ],
   "unit": "engleza-7-u2"
@@ -37638,6 +39753,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*I always sleep on my back.*"
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-parts-of-the-body",
+    "t": "scris",
+    "q": "<p><em>I've got a ___.</em> (durere de dinți, un cuvânt)</p>",
+    "a": "toothache",
+    "tip": "text",
+    "e": "<strong><em>toothache</em></strong>",
+    "titlu": "ce cuvânt?",
+    "ind": "tooth + ache.",
+    "sec": "ache"
    }
   ],
   "unit": "engleza-7-u7"
@@ -38086,6 +40214,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-past-continuous-vs-simple",
+    "t": "scris",
+    "q": "<p><em>I ___ (walk) in the park when it started to rain.</em></p>",
+    "a": "was walking",
+    "tip": "text",
+    "e": "<strong><em>was walking</em></strong>",
+    "titlu": "completează",
+    "ind": "Acțiunea lungă.",
+    "sec": "test"
+   }
+  ],
   "unit": "engleza-7-u2"
  },
  "past-continuous": {
@@ -38323,6 +40464,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*The sun was shining* = soarele strălucea."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-past-continuous",
+    "t": "scris",
+    "q": "<p><em>Daniel and Sophie ___ (play) basketball.</em></p>",
+    "a": "were playing",
+    "tip": "text",
+    "e": "<strong><em>were playing</em></strong>",
+    "titlu": "completează",
+    "ind": "Doi oameni → <em>were</em>.",
+    "sec": "exercitii"
    }
   ],
   "unit": "engleza-7-u2"
@@ -38565,6 +40719,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-perfect-continuous",
+    "t": "scris",
+    "q": "<p><em>She has been waiting ___ nine o'clock.</em> Scrie un singur cuvânt.</p>",
+    "a": "since",
+    "tip": "text",
+    "e": "<strong><em>since</em></strong>: <em>She has been waiting since nine o'clock.</em>",
+    "titlu": "for sau since?",
+    "ind": "<em>Nine o'clock</em> e un moment, nu o durată.",
+    "sec": "folosiri"
+   }
+  ],
   "unit": "engleza-7-u6"
  },
  "perfect-simple-vs-continuous": {
@@ -38804,6 +40971,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-perfect-simple-vs-continuous",
+    "t": "scris",
+    "q": "<p><em>Ben ___ (watch) TV all day.</em> Scrie forma corectă la a 3-a persoană (două cuvinte, fără contractare).</p>",
+    "a": "has been watching",
+    "tip": "text",
+    "e": "<strong><em>has been watching</em></strong>",
+    "titlu": "ce timp?",
+    "ind": "<em>All day</em> = durată; Ben = he → <em>has been</em> + -ing.",
+    "sec": "look-out"
+   }
+  ],
   "unit": "engleza-7-u6"
  },
  "personal-goals": {
@@ -39018,6 +41198,19 @@ window.BANK = {
     "e": "*Goals* = scopuri."
    }
   ],
+  "r": [
+   {
+    "id": "rt-personal-goals",
+    "t": "scris",
+    "q": "<p><em>I ___ going to watch TV tonight. I have a test tomorrow.</em> (negativ: <em>nu</em>)</p>",
+    "a": "am not / 'm not / am not going",
+    "tip": "text",
+    "e": "<strong><em>'m not</em></strong>",
+    "titlu": "completează",
+    "ind": "Forma negativă a lui <em>am</em>.",
+    "sec": "cum"
+   }
+  ],
   "unit": "engleza-7-u9"
  },
  "personal-profile": {
@@ -39226,6 +41419,19 @@ window.BANK = {
      "1": "*At* merge cu ora. 1990 e un an.",
      "2": "*On* merge cu o zi: *on 5 May*. Aici e doar anul."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-personal-profile",
+    "t": "scris",
+    "q": "<p><em>We are getting married ___ July.</em></p>",
+    "a": "in",
+    "tip": "text",
+    "e": "<strong><em>in</em></strong>",
+    "titlu": "completează",
+    "ind": "Luna.",
+    "sec": "structura"
    }
   ],
   "unit": "engleza-7-u3"
@@ -39691,6 +41897,19 @@ window.BANK = {
     "e": "*Suddenly* = deodată."
    }
   ],
+  "r": [
+   {
+    "id": "rt-photostory-phrases",
+    "t": "scris",
+    "q": "<p><em>I'm going to the concert on Saturday! I ___ wait!</em> (abia aștept)</p>",
+    "a": "can't",
+    "tip": "text",
+    "e": "<strong><em>can't</em></strong>",
+    "titlu": "expresia",
+    "ind": "Literal: „nu pot să aștept”.",
+    "sec": "expresii"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "phrasal-verbs-out": {
@@ -39939,6 +42158,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-phrasal-verbs-out",
+    "t": "scris",
+    "q": "<p><em>We'll have to ___ the problem out.</em> (a rezolva)</p>",
+    "a": "sort",
+    "tip": "text",
+    "e": "<strong><em>sort</em></strong>: <em>We'll sort the problem out.</em>",
+    "titlu": "verbul lipsă",
+    "ind": "Singur, verbul înseamnă și „a sorta”.",
+    "sec": "reguli"
+   }
+  ],
   "unit": "engleza-7-u6"
  },
  "phrasal-verbs": {
@@ -40170,6 +42402,19 @@ window.BANK = {
      "1": "Poți spune *turn it off*, *give it back*: se desparte, deci e frazal.",
      "2": "Poți spune *turn it off*, *give it back*: se desparte, deci e frazal."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-phrasal-verbs",
+    "t": "scris",
+    "q": "<p>Completează cu un singur cuvânt: <em>Please turn it ___.</em> (a opri)</p>",
+    "a": "off",
+    "tip": "text",
+    "e": "<strong><em>off</em></strong>: <em>Please turn it off.</em>",
+    "titlu": "completează",
+    "ind": "Verbul frazal e <em>turn off</em>, iar pronumele stă între cele două părți.",
+    "sec": "comparatie"
    }
   ],
   "unit": "engleza-7-u5"
@@ -40409,6 +42654,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-phrases-for-fluency",
+    "t": "scris",
+    "q": "<p>A: <em>Shall we go to the cinema?</em> B: <em>No, ___.</em> A: <em>OK.</em> (răspuns politicos de dezacord)</p>",
+    "a": "I don't think so",
+    "tip": "text",
+    "e": "<strong><em>I don't think so</em></strong>: răspuns politicos de refuz.",
+    "titlu": "ce expresie lipsește?",
+    "ind": "Spui „nu cred”, politicos.",
+    "sec": "expresii"
+   }
+  ],
   "unit": "engleza-7-u5"
  },
  "phrases-with-about": {
@@ -40628,6 +42886,19 @@ window.BANK = {
     "g": {
      "1": "„Pe la” e înaintea unei ore. Aici e subiectul cărții."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-phrases-with-about",
+    "t": "scris",
+    "q": "<p><em>Oh, I've ___ about the meeting!</em> (am uitat)</p>",
+    "a": "forgotten",
+    "tip": "text",
+    "e": "<strong><em>forgotten</em></strong>",
+    "titlu": "completează",
+    "ind": "Participiul lui <em>forget</em>.",
+    "sec": "exercitii"
    }
   ],
   "unit": "engleza-7-u9"
@@ -40874,6 +43145,19 @@ window.BANK = {
     "g": "În română crezi „în” ceva. Și engleza folosește același cuvânt, nu *on*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-prepositional-verbs",
+    "t": "scris",
+    "q": "<p><em>My sister is ___ going to Canada.</em> (se gândește la; verbul: think of)</p>",
+    "a": "thinking of",
+    "tip": "text",
+    "e": "<strong><em>thinking of</em></strong>: <em>is thinking of going</em>.",
+    "titlu": "completează",
+    "ind": "Verbul e la prezent continuu: -ing.",
+    "sec": "obiect"
+   }
+  ],
   "unit": "engleza-7-u5"
  },
  "present-perfect-simple": {
@@ -41105,6 +43389,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-present-perfect-simple",
+    "t": "scris",
+    "q": "<p><em>We ___ (see) a snake.</em> (present perfect)</p>",
+    "a": "have seen",
+    "tip": "text",
+    "e": "<strong><em>have seen</em></strong>",
+    "titlu": "completează",
+    "ind": "<em>We</em> cere <em>have</em>, apoi participiul lui <em>see</em> (<em>see – saw – …</em>).",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u3"
  },
  "present-perfect-vs-past-simple": {
@@ -41324,6 +43621,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Un an anume arată când s-a întâmplat, deci cere past simple."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-present-perfect-vs-past-simple",
+    "t": "scris",
+    "q": "<p><em>She ___ never ___ a camel.</em> (ride, present perfect)</p>",
+    "a": "has ridden",
+    "tip": "text",
+    "e": "<strong><em>has ridden</em></strong> (în propoziție: <em>She has never ridden a camel.</em>)",
+    "titlu": "completează",
+    "ind": "Nu „rode”.",
+    "sec": "sortare"
    }
   ],
   "unit": "engleza-7-u3"
@@ -41565,6 +43875,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronunciation-u1",
+    "t": "scris",
+    "q": "<p>În lista <em>boots, cook, room, good, soon, full</em>, câte cuvinte au sunetul <strong>scurt</strong> /ʊ/?</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "Scurte: <strong><em>cook, good, full</em></strong>. Lungi: <em>boots, room, soon</em>. Deci <strong>3</strong>.",
+    "titlu": "numără",
+    "ind": "Sunt scurte <em>cook</em>, <em>good</em> și încă un cuvânt: ce înseamnă <em>full</em>, plin sau o prostie (<em>fool</em>)?",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "pronunciation-u10": {
@@ -41769,6 +44092,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Săgeți."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pronunciation-u10",
+    "t": "scris",
+    "q": "<p><em>Don’t worry, it’ll be all right!</em> Care cuvânt accentuezi mai mult ca să liniștești pe cineva: <em>worry</em> sau <em>right</em>?</p>",
+    "a": "right",
+    "tip": "text",
+    "e": "<strong><em>right</em></strong>: <em>it’ll be all RIGHT!</em> (accentul cade pe ideea de „bine”).",
+    "titlu": "ce cuvânt?",
+    "ind": "Vrei să spui că totul va fi bine.",
+    "sec": "exersare"
    }
   ],
   "unit": "engleza-7-u10"
@@ -41994,6 +44330,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronunciation-u2",
+    "t": "scris",
+    "q": "<p>În propoziția <em>She was shopping for socks.</em>, cum se pronunță <em>was</em>: slab sau puternic?</p>",
+    "a": "slab / slabă",
+    "tip": "text",
+    "e": "<strong><em>Slab</em></strong>, /wəz/: nu e accentuat.",
+    "titlu": "slab sau puternic?",
+    "ind": "Cuvântul e în mijlocul propoziției, înaintea verbului shopping.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u2"
  },
  "pronunciation-u3": {
@@ -42212,6 +44561,19 @@ window.BANK = {
     "e": "Sunt cuvinte de conținut."
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronunciation-u3",
+    "t": "scris",
+    "q": "<p>Câte cuvinte accentuate are propoziția <em>The cat and the dog are in the garden.</em>?</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "Accentuate: <strong><em>cat, dog, garden</em></strong>. Deci <strong>3</strong>.",
+    "titlu": "numără accentele",
+    "ind": "Accentuezi doar substantivele; <em>the, and, are, in</em> sunt slabe.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u3"
  },
  "pronunciation-u5": {
@@ -42427,6 +44789,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Stop /stɒp/."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pronunciation-u5",
+    "t": "scris",
+    "q": "<p>Câte cuvinte cu sunetul /ʌ/ are propoziția <em>Mum, come and have some lunch.</em>?</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "Au /ʌ/: <strong><em>Mum, come, some, lunch</em></strong>. Deci <strong>4</strong>.",
+    "titlu": "numără sunetele /ʌ/",
+    "ind": "Verifică <em>Mum, come, some, lunch</em>; <em>and</em> și <em>have</em> au alt sunet (/æ/).",
+    "sec": "exercitii"
    }
   ],
   "unit": "engleza-7-u5"
@@ -42653,6 +45028,19 @@ window.BANK = {
     "e": "Present perfect continuous."
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronunciation-u6",
+    "t": "scris",
+    "q": "<p><em>Where have you been? I've been looking for you.</em> În câte locuri se aude <strong>forma slabă</strong> a lui <em>been</em>?</p>",
+    "a": "1",
+    "tip": "num",
+    "e": "<strong>1</strong>: doar în <em>I've been looking</em> (slabă). <em>Where have you been?</em> are forma tare.",
+    "titlu": "câte cuvinte?",
+    "ind": "Primul <em>been</em> e la sfârșitul întrebării (tare). Al doilea e înaintea lui <em>looking</em>.",
+    "sec": "exersare"
+   }
+  ],
   "unit": "engleza-7-u6"
  },
  "pronunciation-u7": {
@@ -42873,6 +45261,19 @@ window.BANK = {
     "e": "Hat → at."
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronunciation-u7",
+    "t": "scris",
+    "q": "<p>Dintre <em>hand, hour, happy, honour</em>, în câte cuvinte se pronunță h?</p>",
+    "a": "2",
+    "tip": "num",
+    "e": "<strong>2</strong>: <em>hand</em> și <em>happy</em>.",
+    "titlu": "câte cuvinte?",
+    "ind": "<em>Hour</em> și <em>honour</em> au h mut.",
+    "sec": "exersare"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "pronunciation-u8": {
@@ -43090,6 +45491,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Beautiful."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pronunciation-u8",
+    "t": "scris",
+    "q": "<p><em>Marco picks a ___erry.</em> (b / v / f) Cuvântul e <em>berry</em> (o boabă de fructe de pădure). Ce literă scrii?</p>",
+    "a": "b",
+    "tip": "text",
+    "e": "<strong>b</strong>: <em>berry</em> /ˈberi/.",
+    "titlu": "ce literă lipsește?",
+    "ind": "Pentru /b/ buzele se lipesc.",
+    "sec": "exersare"
    }
   ],
   "unit": "engleza-7-u8"
@@ -43317,6 +45731,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Săgeți."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pronunciation-u9",
+    "t": "scris",
+    "q": "<p><em>Lola looks at the sunny sky: It’s a beautiful day, isn’t it?</em> Ea știe deja că ziua e frumoasă. Vocea la <em>isn’t it</em> urcă sau coboară?</p>",
+    "a": "coboară",
+    "tip": "text",
+    "e": "<strong>coboară</strong> (↘): ea ceri acordul, nu informație.",
+    "titlu": "urcă sau coboară?",
+    "ind": "Ea crede deja asta și vrea doar acordul.",
+    "sec": "exersare"
    }
   ],
   "unit": "engleza-7-u9"
@@ -43557,6 +45984,19 @@ window.BANK = {
      "2": "Verbul e *was*. Tag-ul îl repetă pe el, nu pe *did*.",
      "3": "*Was* e la trecut. Și tag-ul rămâne la trecut."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-question-tags",
+    "t": "scris",
+    "q": "<p><em>They don't live with you, ___ they?</em> (do / does / did)</p>",
+    "a": "do",
+    "tip": "text",
+    "e": "<strong><em>do</em></strong> (they don't live → do they?)",
+    "titlu": "completează",
+    "ind": "Propoziția e negativă, deci tag-ul e pozitiv. Uită-te la auxiliarul din <em>don't</em>.",
+    "sec": "exercitii"
    }
   ],
   "unit": "engleza-7-u9"
@@ -43997,6 +46437,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-river-article",
+    "t": "scris",
+    "q": "<p><em>We need ___ laws to protect our river.</em> (mai stricte)</p>",
+    "a": "stricter",
+    "tip": "text",
+    "e": "<strong><em>stricter</em></strong>",
+    "titlu": "sugestie",
+    "ind": "Comparativ al lui <em>strict</em>.",
+    "sec": "structura"
+   }
+  ],
   "unit": "engleza-7-u8"
  },
  "robot-reviews-2066": {
@@ -44211,6 +46664,19 @@ window.BANK = {
     "g": {
      "1": "„Nu trebuie” e *mustn't* sau *don't have to*. *Must* obligă."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-robot-reviews-2066",
+    "t": "scris",
+    "q": "<p><em>You must switch Fly Bed ___ at night.</em> (stinge)</p>",
+    "a": "off",
+    "tip": "text",
+    "e": "<strong><em>off</em></strong>",
+    "titlu": "completează",
+    "ind": "Opusul lui <em>on</em>.",
+    "sec": "intrebari"
    }
   ],
   "unit": "engleza-7-u1"
@@ -44670,6 +47136,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-school-email",
+    "t": "scris",
+    "q": "<p>„I'm spending more time at school this year.” Ce timp verbal este? (două cuvinte)</p>",
+    "a": "present continuous",
+    "tip": "text",
+    "e": "<strong><em>present continuous</em></strong>: situație temporară, în desfășurare.",
+    "titlu": "ce timp?",
+    "ind": "Are <em>am</em> + verb cu -ing.",
+    "sec": "timpuri"
+   }
+  ],
   "unit": "engleza-7-u4"
  },
  "school-subjects": {
@@ -44903,6 +47382,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-school-subjects",
+    "t": "scris",
+    "q": "<p>Cum se numește pe scurt <em>Physical Education</em> în engleză? (două litere)</p>",
+    "a": "PE",
+    "tip": "text",
+    "e": "<strong>PE</strong> (se citește „pi-i”).",
+    "titlu": "forma scurtă",
+    "ind": "Prima literă de la <em>Physical</em>, a doua de la <em>Education</em>.",
+    "sec": "cat-timp"
+   }
+  ],
   "unit": "engleza-7-u4"
  },
  "sequencing": {
@@ -45109,6 +47601,19 @@ window.BANK = {
     "e": "Secvență."
    }
   ],
+  "r": [
+   {
+    "id": "rt-sequencing",
+    "t": "scris",
+    "q": "<p><em>Etapele zilei: wake up – go to school – have lunch – come ___.</em> (a veni)</p>",
+    "a": "home",
+    "tip": "text",
+    "e": "<strong><em>home</em></strong>",
+    "titlu": "completează",
+    "ind": "Ultima.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u2"
  },
  "short-story": {
@@ -45313,6 +47818,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Solution."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-short-story",
+    "t": "scris",
+    "q": "<p><em>The story ends with: Every cloud has a silver ___.</em> (căptușeală)</p>",
+    "a": "lining",
+    "tip": "text",
+    "e": "<strong><em>lining</em></strong>",
+    "titlu": "completează",
+    "ind": "Partea din interiorul unei haine. Cuvântul vine de la <em>line</em>.",
+    "sec": "plan"
    }
   ],
   "unit": "engleza-7-u10"
@@ -45533,6 +48051,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-should-shouldnt",
+    "t": "scris",
+    "q": "<p><em>My eyes are tired. You ___ read your book any more.</em> (should / shouldn't)</p>",
+    "a": "shouldn't",
+    "tip": "text",
+    "e": "<strong><em>shouldn't</em></strong>",
+    "titlu": "completează",
+    "ind": "Nu e o idee bună să citești mai mult.",
+    "sec": "situatii"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "silver-linings": {
@@ -45738,6 +48269,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Four."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-silver-linings",
+    "t": "scris",
+    "q": "<p><em>Every cloud has a silver ___.</em> (căptușeală)</p>",
+    "a": "lining",
+    "tip": "text",
+    "e": "<strong><em>lining</em></strong>",
+    "titlu": "completează",
+    "ind": "Partea din interiorul unei haine. Cuvântul vine de la <em>line</em>.",
+    "sec": "joc"
    }
   ],
   "unit": "engleza-7-u10"
@@ -45967,6 +48511,19 @@ window.BANK = {
     "g": {
      "3": "„Pentru că” e *because*. *Otherwise* spune ce se întâmplă dacă nu."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-small-changes",
+    "t": "scris",
+    "q": "<p><em>When your phone is fully charged you should ___ the charger.</em> (a deconecta)</p>",
+    "a": "disconnect",
+    "tip": "text",
+    "e": "<strong><em>disconnect</em></strong>",
+    "titlu": "completează",
+    "ind": "Verbul care înseamnă <em>a opri conexiunea</em>.",
+    "sec": "exercitii"
    }
   ],
   "unit": "engleza-7-u8"
@@ -46214,6 +48771,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-so-nor-neither",
+    "t": "scris",
+    "q": "<p><em>I can't swim.</em> — ___ can I. (nici eu)</p>",
+    "a": "Nor / Neither",
+    "tip": "text",
+    "e": "<strong><em>Nor</em></strong> can I. (sau <em>Neither</em>)",
+    "titlu": "completează",
+    "ind": "Propoziție negativă.",
+    "sec": "test"
+   }
+  ],
   "unit": "engleza-7-u9"
  },
  "social-networking": {
@@ -46435,6 +49005,19 @@ window.BANK = {
     "e": "Strasbourg, Mainz."
    }
   ],
+  "r": [
+   {
+    "id": "rt-social-networking",
+    "t": "scris",
+    "q": "<p><em>I phoned, but ___ answered.</em> (nimeni)</p>",
+    "a": "no one / nobody",
+    "tip": "text",
+    "e": "<strong><em>no one</em></strong> (sau <em>nobody</em>): <em>I phoned, but no one answered.</em>",
+    "titlu": "pronumele potrivit",
+    "ind": "Verbul <em>answered</em> e afirmativ, deci pronumele e negativ.",
+    "sec": "test"
+   }
+  ],
   "unit": "engleza-7-u5"
  },
  "sporting-event-article": {
@@ -46636,6 +49219,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Fantastic* e un adjectiv."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-sporting-event-article",
+    "t": "scris",
+    "q": "<p><em>The hall was ___ and everyone was excited.</em> (plin)</p>",
+    "a": "full",
+    "tip": "text",
+    "e": "<strong><em>full</em></strong>",
+    "titlu": "completează",
+    "ind": "Opusul lui <em>empty</em>.",
+    "sec": "structura"
    }
   ],
   "unit": "engleza-7-u2"
@@ -46861,6 +49457,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-sporting-moments",
+    "t": "scris",
+    "q": "<p><em>We were walking when we ___ the bus.</em> (a vedea; past simple)</p>",
+    "a": "saw",
+    "tip": "text",
+    "e": "<strong><em>saw</em></strong>",
+    "titlu": "completează",
+    "ind": "Trecutul lui <em>see</em>.",
+    "sec": "test"
+   }
+  ],
   "unit": "engleza-7-u2"
  },
  "sports-and-verbs": {
@@ -47083,6 +49692,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-sports-and-verbs",
+    "t": "scris",
+    "q": "<p><em>We ___ skiing every winter.</em> (go / play / do)</p>",
+    "a": "go",
+    "tip": "text",
+    "e": "<strong><em>go</em></strong>",
+    "titlu": "completează",
+    "ind": "Sport cu -ing.",
+    "sec": "cuvinte"
+   }
+  ],
   "unit": "engleza-7-u2"
  },
  "sports-fails": {
@@ -47293,6 +49915,19 @@ window.BANK = {
     "e": "Hugged."
    }
   ],
+  "r": [
+   {
+    "id": "rt-sports-fails",
+    "t": "scris",
+    "q": "<p><em>The cyclist ___ control of the bike.</em> (past simple: a pierdut)</p>",
+    "a": "lost",
+    "tip": "text",
+    "e": "<strong><em>lost</em></strong>",
+    "titlu": "completează",
+    "ind": "Trecutul lui <em>lose</em>.",
+    "sec": "intrebari"
+   }
+  ],
   "unit": "engleza-7-u2"
  },
  "strange-laws": {
@@ -47494,6 +50129,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Sturgeon* e un pește (nisetru)."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-strange-laws",
+    "t": "scris",
+    "q": "<p><em>It is against the law = it is ___.</em> (ilegal)</p>",
+    "a": "illegal",
+    "tip": "text",
+    "e": "<strong><em>illegal</em></strong>",
+    "titlu": "completează",
+    "ind": "Opusul lui <em>legal</em>.",
+    "sec": "vocabular"
    }
   ],
   "unit": "engleza-7-u10"
@@ -47740,6 +50388,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-subject-verb",
+    "t": "scris",
+    "q": "<p>Alege forma corectă (<em>contains</em> sau <em>contain</em>): <em>Carrots ___ vitamin C.</em></p>",
+    "a": "contain",
+    "tip": "text",
+    "e": "<strong><em>Carrots contain vitamin C.</em></strong> (plural → fără -s)",
+    "titlu": "alege verbul",
+    "ind": "<em>Carrots</em> este plural, deci verbul nu primește -s.",
+    "sec": "capcane"
+   }
+  ],
   "unit": "engleza-7-u4"
  },
  "surprise-enthusiasm": {
@@ -47968,6 +50629,19 @@ window.BANK = {
     "e": "Întrebare."
    }
   ],
+  "r": [
+   {
+    "id": "rt-surprise-enthusiasm",
+    "t": "scris",
+    "q": "<p><em>What a brilliant ___!</em> (idee)</p>",
+    "a": "idea",
+    "tip": "text",
+    "e": "<strong><em>idea</em></strong>",
+    "titlu": "completează",
+    "ind": "Un cuvânt care începe cu <em>i</em>.",
+    "sec": "dialog"
+   }
+  ],
   "unit": "engleza-7-u8"
  },
  "sympathising": {
@@ -48194,6 +50868,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Compasiune."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-sympathising",
+    "t": "scris",
+    "q": "<p><em>Alex broke his arm. You meet his brother: 'I'm ___ to hear about Alex.'</em></p>",
+    "a": "sorry",
+    "tip": "text",
+    "e": "<strong><em>sorry</em></strong>",
+    "titlu": "completează",
+    "ind": "Cuvântul din <em>I'm … to hear that</em>.",
+    "sec": "situatii"
    }
   ],
   "unit": "engleza-7-u7"
@@ -48617,6 +51304,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-the-easy-life",
+    "t": "scris",
+    "q": "<p><em>You ___ pay. It's free for children under nine.</em> (nu e necesar)</p>",
+    "a": "don't have to",
+    "tip": "text",
+    "e": "<strong><em>don't have to</em></strong>",
+    "titlu": "completează",
+    "ind": "Nu e interzis, nu e necesar.",
+    "sec": "test"
+   }
+  ],
   "unit": "engleza-7-u1"
  },
  "the-environment": {
@@ -48848,6 +51548,19 @@ window.BANK = {
     "e": "Apa din gheața topită ajunge în mare, iar nivelul crește."
    }
   ],
+  "r": [
+   {
+    "id": "rt-the-environment",
+    "t": "scris",
+    "q": "<p><em>If it carries on raining, there might be a ___ tonight.</em> (inundație)</p>",
+    "a": "flood",
+    "tip": "text",
+    "e": "<strong><em>flood</em></strong>",
+    "titlu": "ce cuvânt?",
+    "ind": "Un cuvânt de 5 litere.",
+    "sec": "alte"
+   }
+  ],
   "unit": "engleza-7-u8"
  },
  "the-ways-we-learn": {
@@ -49070,6 +51783,19 @@ window.BANK = {
      "1": "*For* e bun, dar verbul a rămas la prezent.",
      "2": "*Since* cere un moment, iar *lived* singur spune că s-a terminat."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-the-ways-we-learn",
+    "t": "scris",
+    "q": "<p>Scrie pluralul: <em>a child → two ___</em></p>",
+    "a": "children",
+    "tip": "text",
+    "e": "<strong><em>children</em></strong>.",
+    "titlu": "pluralul",
+    "ind": "Plural cu terminația -en.",
+    "sec": "test"
    }
   ],
   "unit": "engleza-7-u4"
@@ -49320,6 +52046,19 @@ window.BANK = {
     "e": "*I'll phone you when I get home.*"
    }
   ],
+  "r": [
+   {
+    "id": "rt-time-clauses",
+    "t": "scris",
+    "q": "<p><em>The party will start as soon as my friend ___ with the music.</em> (a sosi)</p>",
+    "a": "arrives",
+    "tip": "text",
+    "e": "<strong><em>arrives</em></strong>",
+    "titlu": "completează",
+    "ind": "Prezent, a treia persoană (+ -s).",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "tinkering-school": {
@@ -49535,6 +52274,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "They = copiii."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-tinkering-school",
+    "t": "scris",
+    "q": "<p>Textul spune: <em>In 2011, Gever Tulley and a colleague decided to create a ‘real’ school, called Brightworks.</em> În ce an a fost creată școala Brightworks?</p>",
+    "a": "2011",
+    "tip": "num",
+    "e": "<strong>2011</strong>: Gever Tulley și un coleg au creat școala Brightworks în San Francisco.",
+    "titlu": "citește și răspunde",
+    "ind": "Caută anul din propoziția <em>decided to create a ‘real’ school</em>.",
+    "sec": "intrebari"
    }
   ],
   "unit": "engleza-7-u4"
@@ -49756,6 +52508,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-transport-and-travel",
+    "t": "scris",
+    "q": "<p><em>My brother can ___ a motorbike.</em></p>",
+    "a": "ride",
+    "tip": "text",
+    "e": "<strong><em>ride</em></strong>",
+    "titlu": "completează",
+    "ind": "Verbul cu „pe”.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u3"
  },
  "travel-broadens-the-mind": {
@@ -49957,6 +52722,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Understand* = a înțelege."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-travel-broadens-the-mind",
+    "t": "scris",
+    "q": "<p><em>“I’ve met people from many countries.” → learning about other ___</em></p>",
+    "a": "cultures",
+    "tip": "text",
+    "e": "<strong><em>cultures</em></strong>",
+    "titlu": "completează",
+    "ind": "Plural.",
+    "sec": "exercitiu"
    }
   ],
   "unit": "engleza-7-u3"
@@ -50189,6 +52967,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-travellers-tales",
+    "t": "scris",
+    "q": "<p><em>She has ___ a lot of photos on holiday.</em> (take)</p>",
+    "a": "taken",
+    "tip": "text",
+    "e": "<strong><em>taken</em></strong>",
+    "titlu": "completează",
+    "ind": "Participiul lui „take”.",
+    "sec": "test"
+   }
+  ],
   "unit": "engleza-7-u3"
  },
  "treasure-hunt": {
@@ -50395,6 +53186,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Politicos."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-treasure-hunt",
+    "t": "scris",
+    "q": "<p><em>A: Sorry I can't join you. B: ___ mind. Maybe next time.</em></p>",
+    "a": "Never",
+    "tip": "text",
+    "e": "<strong><em>Never</em></strong>",
+    "titlu": "completează",
+    "ind": "Înseamnă „nu-i nimic”. Cuvântul lipsă e opusul lui <em>always</em>.",
+    "sec": "expresii"
    }
   ],
   "unit": "engleza-7-u1"
@@ -50604,6 +53408,19 @@ window.BANK = {
     "g": {
      "1": "A reuși e *succeed*. *Fail* e opusul."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-trying-winning-losing",
+    "t": "scris",
+    "q": "<p><em>I think number 3 is the most ___.</em> (important)</p>",
+    "a": "important",
+    "tip": "text",
+    "e": "<strong><em>important</em></strong>",
+    "titlu": "completează",
+    "ind": "Cuvântul din manual.",
+    "sec": "parere"
    }
   ],
   "unit": "engleza-7-u2"
@@ -50856,6 +53673,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-unless-conditional",
+    "t": "scris",
+    "q": "<p><em>She won't help him ___ he asks her nicely.</em> (decât dacă)</p>",
+    "a": "unless",
+    "tip": "text",
+    "e": "<strong><em>unless</em></strong>",
+    "titlu": "completează",
+    "ind": "Înseamnă <em>if … not</em>.",
+    "sec": "exercitii"
+   }
+  ],
   "unit": "engleza-7-u8"
  },
  "verbs-thinking": {
@@ -51088,6 +53918,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "/ɪˈmædʒɪn/."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-verbs-thinking",
+    "t": "scris",
+    "q": "<p>Completează cu un verb din lecție: <em>To give an answer without having all the facts is to ___.</em></p>",
+    "a": "guess",
+    "tip": "text",
+    "e": "<strong><em>guess</em></strong>: răspuns fără toate faptele.",
+    "titlu": "ce verb?",
+    "ind": "Cuvântul are cinci litere și începe cu g.",
+    "sec": "capcane"
    }
   ],
   "unit": "engleza-7-u4"
@@ -51358,6 +54201,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-web-page-advice",
+    "t": "scris",
+    "q": "<p><em>You should log out.</em> (always)</p>",
+    "a": "You should always log out",
+    "tip": "text",
+    "e": "<strong><em>You should always log out.</em></strong>",
+    "titlu": "pune cuvântul din paranteză la locul lui",
+    "ind": "Adverbul de frecvență merge înaintea verbului principal.",
+    "sec": "adverbe"
+   }
+  ],
   "unit": "engleza-7-u5"
  },
  "weekend-plans": {
@@ -51567,6 +54423,19 @@ window.BANK = {
     "g": {
      "1": "*Nor* pare refuz, dar *I can't wait* înseamnă „abia aștept”. Ben simte la fel."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-weekend-plans",
+    "t": "scris",
+    "q": "<p><em>A: My parents won a holiday for two. B: ___ you!</em> (ce noroc)</p>",
+    "a": "Lucky",
+    "tip": "text",
+    "e": "<strong><em>Lucky</em></strong>",
+    "titlu": "completează",
+    "ind": "Adjectivul de la <em>luck</em>.",
+    "sec": "expresii"
    }
   ],
   "unit": "engleza-7-u9"
@@ -51802,6 +54671,31 @@ window.BANK = {
     "e": "Jumătate de kilogram = 500 g."
    }
   ],
+  "r": [
+   {
+    "id": "rt-welcome-eating-and-drinking",
+    "t": "scris",
+    "q": "<p><em>Can I have ___ water, please?</em> Scrie un singur cuvânt: some sau any.</p>",
+    "a": "some",
+    "tip": "text",
+    "e": "<strong><em>some</em></strong>: <em>Can I have some water, please?</em>",
+    "titlu": "completează",
+    "ind": "E o cerere politicoasă, nu o negație.",
+    "sec": "somany"
+   },
+   {
+    "id": "rt-welcome-eating-and-drinking-2",
+    "t": "scris",
+    "q": "<p>Plătești cu £10 un total de £7.25. Câte lire primești rest? Scrie numărul.</p>",
+    "a": "2,75",
+    "tip": "num",
+    "e": "10 − 7,25 = <strong><em>2,75</em></strong>: <em>£2.75 change</em>.",
+    "titlu": "calculează restul",
+    "u": "lire",
+    "ind": "10,00 − 7,25.",
+    "sec": "magazin"
+   }
+  ],
   "unit": "engleza-7-u11"
  },
  "welcome-experiences": {
@@ -52032,6 +54926,19 @@ window.BANK = {
     "q": "După „did” verbul rămâne la forma de bază.",
     "a": true,
     "e": "Did you go? (nu: did you went)."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-welcome-experiences",
+    "t": "scris",
+    "q": "<p><em>Last week we ___ a new bike.</em> (buy) Scrie forma de trecut.</p>",
+    "a": "bought",
+    "tip": "text",
+    "e": "<strong><em>bought</em></strong>: <em>Last week we bought a new bike.</em>",
+    "titlu": "completează",
+    "ind": "<em>Buy</em> e neregulat: trecutul se termină în <em>-ought</em>.",
+    "sec": "verbe"
    }
   ],
   "unit": "engleza-7-u11"
@@ -52270,6 +55177,19 @@ window.BANK = {
     "e": "Cousin = văr / verișoară, pentru ambele."
    }
   ],
+  "r": [
+   {
+    "id": "rt-welcome-getting-to-know-you",
+    "t": "scris",
+    "q": "<p><em>She ___ to school by bus every day.</em> (go) Scrie un singur cuvânt, forma corectă.</p>",
+    "a": "goes",
+    "tip": "text",
+    "e": "<strong><em>goes</em></strong>: <em>She goes to school by bus every day.</em>",
+    "titlu": "completează",
+    "ind": "<em>Every day</em> arată un obicei, deci present simple. La <em>she</em>, <em>go</em> primește <em>-es</em>.",
+    "sec": "intrebari"
+   }
+  ],
   "unit": "engleza-7-u11"
  },
  "welcome-past-events": {
@@ -52501,6 +55421,19 @@ window.BANK = {
     "q": "„At six o’clock there was a football match.” e la past simple.",
     "a": true,
     "e": "Was = trecutul lui there is."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-welcome-past-events",
+    "t": "scris",
+    "q": "<p><em>Last night we ___ a film.</em> (watch) Scrie forma corectă a verbului.</p>",
+    "a": "watched",
+    "tip": "text",
+    "e": "<strong><em>watched</em></strong>: <em>Last night we watched a film.</em>",
+    "titlu": "completează",
+    "ind": "<em>Watch</em> e regulat: se adaugă <strong>-ed</strong>.",
+    "sec": "timp"
    }
   ],
   "unit": "engleza-7-u11"
@@ -52750,6 +55683,19 @@ window.BANK = {
     "e": "Cousin = văr, verișoară."
    }
   ],
+  "r": [
+   {
+    "id": "rt-welcome",
+    "t": "scris",
+    "q": "<p><em>Did she ___ the film last night?</em> (see) Scrie forma corectă a verbului.</p>",
+    "a": "see",
+    "tip": "text",
+    "e": "<strong><em>see</em></strong>: <em>Did she see the film last night?</em>",
+    "titlu": "completează",
+    "ind": "După <em>did</em>, verbul rămâne la forma de bază.",
+    "sec": "recap"
+   }
+  ],
   "unit": "engleza-7-u11"
  },
  "what-cheers-me-up": {
@@ -52958,6 +55904,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Talking with family* = a vorbi cu familia."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-what-cheers-me-up",
+    "t": "scris",
+    "q": "<p><em>A long ___ alone helps me see things more clearly.</em> (plimbare)</p>",
+    "a": "walk",
+    "tip": "text",
+    "e": "<strong><em>walk</em></strong>",
+    "titlu": "completează",
+    "ind": "Mergi pe jos. Același cuvânt e și verb.",
+    "sec": "explica"
    }
   ],
   "unit": "engleza-7-u10"
@@ -53208,6 +56167,19 @@ window.BANK = {
     "e": "When will you arrive?"
    }
   ],
+  "r": [
+   {
+    "id": "rt-when-and-if",
+    "t": "scris",
+    "q": "<p><em>I'll never finish this homework ___ you help me.</em> (dacă nu)</p>",
+    "a": "unless",
+    "tip": "text",
+    "e": "<strong><em>unless</em></strong>",
+    "titlu": "completează",
+    "ind": "Un cuvânt care înseamnă <em>if … not</em>.",
+    "sec": "unless"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "will-wont": {
@@ -53449,6 +56421,19 @@ window.BANK = {
     "e": "*'ll* e forma scurtă a lui *will*: *They'll come.*"
    }
   ],
+  "r": [
+   {
+    "id": "rt-will-wont",
+    "t": "scris",
+    "q": "<p><em>Will it rain tomorrow?</em> — <em>No, it ___.</em> (scrie forma negativă scurtă)</p>",
+    "a": "won't",
+    "tip": "text",
+    "e": "<strong><em>won't</em></strong>",
+    "titlu": "răspuns scurt",
+    "ind": "<em>Will not</em> se contractă.",
+    "sec": "dialog"
+   }
+  ],
   "unit": "engleza-7-u7"
  },
  "actiune-reactiune": {
@@ -53654,6 +56639,20 @@ window.BANK = {
      "1": "Mașina e mai avariată pentru că are masa mai mică, nu pentru că forța e mai mare.",
      "0": "Camionul e mai greu, dar forțele de contact sunt o pereche acțiune–reacțiune."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-actiune-reactiune",
+    "t": "scris",
+    "q": "<p>O forță de apăsare de <strong>30 N</strong> acționează asupra unui suport. Cât este mărimea normalei?</p>",
+    "a": "30",
+    "tip": "num",
+    "e": "Reacțiunea are aceeași mărime: <strong>30 N</strong>.",
+    "titlu": "reacțiunea",
+    "u": "N",
+    "ind": "Normala este reacțiunea forței de apăsare.",
+    "sec": "exemple"
    }
   ],
   "unit": "fizica-7-u2"
@@ -53867,6 +56866,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-calitatile-sunetului",
+    "t": "scris",
+    "q": "<p>O notă are frecvența <strong>220 Hz</strong>. O notă cu o octavă mai sus are frecvența dublă. Ce frecvență are, în hertzi?</p>",
+    "a": "440",
+    "tip": "num",
+    "e": "220 · 2 = <strong>440 Hz</strong> (este nota La).",
+    "titlu": "o octavă mai sus",
+    "u": "Hz",
+    "ind": "O octavă înseamnă frecvența înmulțită cu 2.",
+    "sec": "calitati"
+   }
+  ],
   "unit": "fizica-7-u6"
  },
  "caracteristicile-sunetului": {
@@ -54076,6 +57089,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-caracteristicile-sunetului",
+    "t": "scris",
+    "q": "<p>După un fulger, tunetul se aude după <strong>4 s</strong>. La ce distanță, în metri, a fost fulgerul? (c = 340 m/s)</p>",
+    "a": "1360",
+    "tip": "num",
+    "e": "d = 340 · 4 = <strong>1 360 m</strong>.",
+    "titlu": "tunetul",
+    "u": "m",
+    "ind": "d = c · t.",
+    "sec": "viteza"
+   }
+  ],
   "unit": "fizica-7-u6"
  },
  "centrul-greutate": {
@@ -54275,6 +57302,20 @@ window.BANK = {
     "g": {
      "3": "Două bucăți cu mase egale nu-ți arată un punct. Ai nevoie de două linii care se taie."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-centrul-greutate",
+    "t": "scris",
+    "q": "<p>O bară ușoară (masa ei se neglijează) are <strong>60 cm</strong>. La capătul A atârnă o bilă de <strong>1 kg</strong>, iar la capătul B una de <strong>2 kg</strong>. La ce distanță de A este centrul de greutate?</p>",
+    "a": "40",
+    "tip": "num",
+    "e": "3 · x = 1 · 0 + 2 · 60 = 120, deci <strong>x = 40 cm</strong> de A (mai aproape de bila mai grea).",
+    "titlu": "două bile pe o bară",
+    "u": "cm",
+    "ind": "Scrie momentele față de A: (m₁ + m₂) · x = m₁ · 0 + m₂ · 60.",
+    "sec": "sistem"
    }
   ],
   "unit": "fizica-7-u4"
@@ -54505,6 +57546,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-compunerea-fortelor",
+    "t": "scris",
+    "q": "<p>Două forțe de <strong>6 N</strong> și <strong>8 N</strong> sunt perpendiculare. Cât este rezultanta?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "R = √(36 + 64) = √100 = <strong>10 N</strong>.",
+    "titlu": "forțe perpendiculare",
+    "u": "N",
+    "ind": "La 90° cos α = 0, deci R = √(F₁² + F₂²).",
+    "sec": "unghi"
+   }
+  ],
   "unit": "fizica-7-u2"
  },
  "concepte-modele-recap": {
@@ -54697,6 +57752,20 @@ window.BANK = {
     "q": "Dilatarea este un fenomen fizic.",
     "a": true,
     "e": "Corpurile își măresc dimensiunile când se încălzesc."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-concepte-modele-recap",
+    "t": "scris",
+    "q": "<p>O rampă de <strong>10 m</strong> face cu orizontala un unghi de <strong>30°</strong>. Câți metri înalt este capătul ei de sus?</p>",
+    "a": "5",
+    "tip": "num",
+    "e": "h = 10 · sin 30° = 10 · 0,5 = <strong>5 m</strong>.",
+    "titlu": "rampa",
+    "u": "m",
+    "ind": "Înălțimea este cateta opusă unghiului; sin 30° = 0,5.",
+    "sec": "test"
    }
   ],
   "unit": "fizica-7-u1"
@@ -54924,6 +57993,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-conservarea-energiei",
+    "t": "scris",
+    "q": "<p>Un copil pornește din repaus din vârful unui tobogan înalt de <strong>5 m</strong> și alunecă fără frecare. Cu ce viteză ajunge jos, în m/s? (g = 10 m/s²)</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "v² = 2 · 10 · 5 = 100, deci v = <strong>10 m/s</strong>.",
+    "titlu": "un coborâș mai scurt",
+    "u": "m/s",
+    "ind": "v² = 2 · g · h.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "fizica-7-u3"
  },
  "conversia-energiei": {
@@ -55115,6 +58198,20 @@ window.BANK = {
     "q": "Cifra de 10 000 kJ pe zi este orientativă și diferă după vârstă, sex și activitate.",
     "a": true,
     "e": "Necesarul de energie nu e același pentru toți."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-conversia-energiei",
+    "t": "scris",
+    "q": "<p>Mănânci <strong>200 g</strong> de cartofi fierți, cu <strong>330 kJ</strong> la 100 g. Câți kJ furnizează?</p>",
+    "a": "660",
+    "tip": "num",
+    "e": "2 · 330 = <strong>660 kJ</strong>.",
+    "titlu": "cartofii",
+    "u": "kJ",
+    "ind": "200 g = 2 · 100 g.",
+    "sec": "alimente"
    }
   ],
   "unit": "fizica-7-u3"
@@ -55315,6 +58412,20 @@ window.BANK = {
     "e": "Se opune mereu forței aplicate, până la Ffs max."
    }
   ],
+  "r": [
+   {
+    "id": "rt-dinamometrul",
+    "t": "scris",
+    "q": "<p>Un corp de <strong>10 kg</strong> are <strong>μs = 0,6</strong> pe o masă orizontală (g = 10 N/kg). Cât este forța de frecare statică maximă?</p>",
+    "a": "60",
+    "tip": "num",
+    "e": "N = 100 N; Ffs max = 0,6 · 100 = <strong>60 N</strong>.",
+    "titlu": "forța care urnește",
+    "u": "N",
+    "ind": "Ffs max = μs · N, cu N = m · g.",
+    "sec": "concluzii"
+   }
+  ],
   "unit": "fizica-7-u2"
  },
  "echilibru-energie": {
@@ -55511,6 +58622,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-echilibru-energie",
+    "t": "scris",
+    "q": "<p>O bilă de <strong>0,2 kg</strong> este ridicată cu <strong>1,5 m</strong> față de fundul castronului (acolo Ep = 0). Ce energie potențială are? (g = 10 N/kg)</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "Ep = 0,2 · 10 · 1,5 = <strong>3 J</strong>.",
+    "titlu": "Ep a unei bile",
+    "u": "J",
+    "ind": "Ep = m · g · h.",
+    "sec": "energie"
+   }
+  ],
   "unit": "fizica-7-u4"
  },
  "echilibrul-corpurilor": {
@@ -55685,6 +58810,20 @@ window.BANK = {
     "g": {
      "3": "Cu centrul de greutate jos, camionul e mai stabil, nu mai ușor de răsturnat."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-echilibrul-corpurilor",
+    "t": "scris",
+    "q": "<p>Cu un scripete mobil ideal (fără frecări) ridici uniform un corp cu greutatea de <strong>500 N</strong>. Cu ce forță tragi?</p>",
+    "a": "250",
+    "tip": "num",
+    "e": "F = G / 2 = 500 / 2 = <strong>250 N</strong>.",
+    "titlu": "scripetele mobil ideal",
+    "u": "N",
+    "ind": "Scripetele mobil ideal împarte greutatea la cele două ramuri ale firului.",
+    "sec": "test"
    }
   ],
   "unit": "fizica-7-u4"
@@ -55889,6 +59028,20 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Delfinii și liliecii."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-ecoul",
+    "t": "scris",
+    "q": "<p>Strigi spre un munte și auzi ecoul după <strong>0,6 s</strong>. La ce distanță, în metri, se află muntele? (c = 340 m/s)</p>",
+    "a": "102",
+    "tip": "num",
+    "e": "Drumul dus-întors: 340 · 0,6 = 204 m. Distanța: 204 / 2 = <strong>102 m</strong>.",
+    "titlu": "ecoul unui munte",
+    "u": "m",
+    "ind": "Sunetul parcurge distanța de două ori (dus și întors).",
+    "sec": "ecou"
    }
   ],
   "unit": "fizica-7-u6"
@@ -56098,6 +59251,32 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-energia-cinetica",
+    "t": "scris",
+    "q": "<p>O bilă de <strong>2 kg</strong> se rostogolește cu <strong>6 m/s</strong>. Ce energie cinetică are, în jouli?</p>",
+    "a": "36",
+    "tip": "num",
+    "e": "Ec = 2 · 6² / 2 = 2 · 36 / 2 = <strong>36 J</strong>.",
+    "titlu": "bila",
+    "u": "J",
+    "ind": "Ec = m · v² / 2, cu v în m/s.",
+    "sec": "formula"
+   },
+   {
+    "id": "rt-energia-cinetica-2",
+    "t": "scris",
+    "q": "<p>O mașină de <strong>1 000 kg</strong> care merge cu <strong>10 m/s</strong> frânează până la oprire pe <strong>25 m</strong>. Cât este forța medie de frânare, în newtoni?</p>",
+    "a": "2000",
+    "tip": "num",
+    "e": "Ec = 1 000 · 100 / 2 = 50 000 J; F = 50 000 / 25 = <strong>2 000 N</strong>.",
+    "titlu": "oprirea",
+    "u": "N",
+    "ind": "Ec inițială = F · d (în modul), deoarece Ec finală e 0.",
+    "sec": "teorema"
+   }
+  ],
   "unit": "fizica-7-u3"
  },
  "energia-mecanica": {
@@ -56300,6 +59479,20 @@ window.BANK = {
     "q": "Energia cinetică și energia potențială se măsoară în aceeași unitate, jouli.",
     "a": true,
     "e": "Amândouă sunt energii, de aceea se pot aduna în E = Ec + Ep."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-energia-mecanica",
+    "t": "scris",
+    "q": "<p>Un corp de <strong>2 kg</strong> se află la <strong>5 m</strong> deasupra solului și se mișcă cu <strong>4 m/s</strong>. Ce energie mecanică are față de sol, în jouli? (g = 10 m/s²)</p>",
+    "a": "116",
+    "tip": "num",
+    "e": "Ep = 2 · 10 · 5 = 100 J; Ec = 2 · 16 / 2 = 16 J; E = <strong>116 J</strong>.",
+    "titlu": "cutia în mișcare",
+    "u": "J",
+    "ind": "Calculează separat Ep și Ec, apoi adună-le.",
+    "sec": "suma"
    }
   ],
   "unit": "fizica-7-u3"
@@ -56511,6 +59704,32 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-energia-potentiala",
+    "t": "scris",
+    "q": "<p>O carte de <strong>3 kg</strong> stă pe un raft aflat la <strong>8 m</strong> deasupra podelei. Ce energie potențială are față de podea, în jouli? (g = 10 m/s²)</p>",
+    "a": "240",
+    "tip": "num",
+    "e": "Ep = 3 · 10 · 8 = <strong>240 J</strong>.",
+    "titlu": "cartea pe raft",
+    "u": "J",
+    "ind": "Ep = m · g · h.",
+    "sec": "gravitationala"
+   },
+   {
+    "id": "rt-energia-potentiala-2",
+    "t": "scris",
+    "q": "<p>Un resort cu <strong>k = 400 N/m</strong> este întins cu <strong>10 cm</strong> (0,1 m). Ce energie potențială elastică are, în jouli?</p>",
+    "a": "2",
+    "tip": "num",
+    "e": "Epe = 400 · 0,01 / 2 = <strong>2 J</strong>.",
+    "titlu": "resort întins",
+    "u": "J",
+    "ind": "Epe = k · Δl² / 2, cu Δl în metri.",
+    "sec": "elastica"
+   }
+  ],
   "unit": "fizica-7-u3"
  },
  "etapele-experimentului": {
@@ -56715,6 +59934,20 @@ window.BANK = {
      ]
     ],
     "e": "Cele trei relații din rezumatul lecției."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-etapele-experimentului",
+    "t": "scris",
+    "q": "<p>Un elev măsoară grosimea unei cărți și obține, în mm: 20,2; 20,0; 19,8; 20,1; 19,9. Care este media măsurătorilor?</p>",
+    "a": "20",
+    "tip": "num",
+    "e": "(20,2 + 20,0 + 19,8 + 20,1 + 19,9) / 5 = 100 / 5 = <strong>20 mm</strong>.",
+    "titlu": "media",
+    "u": "mm",
+    "ind": "Aduni cele cinci valori și împarți la 5.",
+    "sec": "tabel"
    }
   ],
   "unit": "fizica-7-u1"
@@ -56957,6 +60190,44 @@ window.BANK = {
     "e": "9,83 m/s² la poli, 9,78 m/s² la Ecuator."
    }
   ],
+  "r": [
+   {
+    "id": "rt-exemple-forte",
+    "t": "scris",
+    "q": "<p>Cât este greutatea unui corp de <strong>7 kg</strong>? (g = 10 N/kg)</p>",
+    "a": "70",
+    "tip": "num",
+    "e": "G = 7 · 10 = <strong>70 N</strong>.",
+    "titlu": "greutatea",
+    "u": "N",
+    "ind": "G = m · g.",
+    "sec": "greutatea"
+   },
+   {
+    "id": "rt-exemple-forte-2",
+    "t": "scris",
+    "q": "<p>O ladă de <strong>50 kg</strong> alunecă pe o podea orizontală cu <strong>μ = 0,2</strong> (g = 10 N/kg). Cât este forța de frecare?</p>",
+    "a": "100",
+    "tip": "num",
+    "e": "N = 50 · 10 = 500 N; Ff = 0,2 · 500 = <strong>100 N</strong>.",
+    "titlu": "frecarea",
+    "u": "N",
+    "ind": "N = G = m · g; apoi Ff = μ · N.",
+    "sec": "frecarea"
+   },
+   {
+    "id": "rt-exemple-forte-3",
+    "t": "scris",
+    "q": "<p>Un resort cu <strong>k = 200 N/m</strong> se alungește cu <strong>5 cm</strong>. Cât este forța elastică?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "Δℓ = 0,05 m; Fe = 200 · 0,05 = <strong>10 N</strong>.",
+    "titlu": "forța elastică",
+    "u": "N",
+    "ind": "Transformă mai întâi centimetrii în metri.",
+    "sec": "elastica"
+   }
+  ],
   "unit": "fizica-7-u2"
  },
  "forta-interactiune": {
@@ -57169,6 +60440,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-forta-interactiune",
+    "t": "scris",
+    "q": "<p>Forța este <strong>160 N</strong>, iar scara este <strong>1 cm = 20 N</strong>. Cât de lungă (în cm) desenezi săgeata?</p>",
+    "a": "8",
+    "tip": "num",
+    "e": "160 : 20 = <strong>8 cm</strong>.",
+    "titlu": "altă scară",
+    "u": "cm",
+    "ind": "Împarte mărimea forței la câți newtoni înseamnă 1 cm.",
+    "sec": "vector"
+   }
+  ],
   "unit": "fizica-7-u2"
  },
  "forte-multiple": {
@@ -57368,6 +60653,20 @@ window.BANK = {
     "a": false,
     "e": "Dacă rezultanta este zero, nu.",
     "g": "Dacă forțele se anulează, corpul stă pe loc sau merge uniform. Gândește-te la cartea de pe masă."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-forte-multiple",
+    "t": "scris",
+    "q": "<p>Doi copii trag de o ladă în sensuri opuse, cu <strong>80 N</strong> și <strong>50 N</strong>. Cât este rezultanta?</p>",
+    "a": "30",
+    "tip": "num",
+    "e": "R = 80 − 50 = <strong>30 N</strong>, în sensul forței mai mari.",
+    "titlu": "forțe în sensuri opuse",
+    "u": "N",
+    "ind": "Forțele pe aceeași dreaptă, în sensuri opuse, se scad.",
+    "sec": "acceleratie"
    }
   ],
   "unit": "fizica-7-u2"
@@ -57594,6 +60893,20 @@ window.BANK = {
     "g": {
      "0": "Catetele sunt laturile care formează unghiul drept, nu cea din fața lui."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-functii-trigonometrice",
+    "t": "scris",
+    "q": "<p>Într-un triunghi dreptunghic, unghiul ascuțit α măsoară <strong>30°</strong>, iar cateta opusă lui are <strong>7 cm</strong>. Cât măsoară ipotenuza?</p>",
+    "a": "14",
+    "tip": "num",
+    "e": "ipotenuza = cateta opusă / sin 30° = 7 / 0,5 = <strong>14 cm</strong>.",
+    "titlu": "ipotenuza",
+    "u": "cm",
+    "ind": "sin 30° = 0,5. Scoate ipotenuza din formula sinusului.",
+    "sec": "calcul"
    }
   ],
   "unit": "fizica-7-u1"
@@ -57842,6 +61155,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-interactiunea",
+    "t": "scris",
+    "q": "<p>O lampă atârnă de un cablu fixat în tavan. Câte interacțiuni la distanță are lampa?</p>",
+    "a": "1",
+    "tip": "num",
+    "e": "Lampa interacționează prin contact cu cablul, iar la distanță doar cu <strong>Pământul</strong> (câmp gravitațional): <strong>1</strong> interacțiune la distanță.",
+    "titlu": "lampa din tavan",
+    "ind": "Contactul este doar cu cablul. Ce corp o mai atrage fără să o atingă?",
+    "sec": "diagrama"
+   }
+  ],
   "unit": "fizica-7-u2"
  },
  "interactiuni-recap": {
@@ -58020,6 +61346,20 @@ window.BANK = {
     "g": {
      "0": "Reacțiunea greutății acționează asupra Pământului. Normala răspunde la altceva."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-interactiuni-recap",
+    "t": "scris",
+    "q": "<p>O sanie de <strong>20 kg</strong> este trasă cu <strong>100 N</strong> sub <strong>37°</strong> față de orizontală (sin 37° = 0,6; cos 37° = 0,8), cu <strong>μ = 0,5</strong> (g = 10 N/kg). Cât este rezultanta, în N?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "G = 200 N; Tx = 80 N; Ty = 60 N; N = 140 N; Ff = 70 N; R = 80 − 70 = <strong>10 N</strong>.",
+    "titlu": "altă sanie",
+    "u": "N",
+    "ind": "N = G − Ty; Ff = μ · N; R = Tx − Ff.",
+    "sec": "test"
    }
   ],
   "unit": "fizica-7-u2"
@@ -58265,6 +61605,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-legea-arhimede",
+    "t": "scris",
+    "q": "<p>Un corp cu volumul de <strong>0,002 m³</strong> este ținut complet sub apă (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este forța arhimedică?</p>",
+    "a": "20",
+    "tip": "num",
+    "e": "FA = 1 000 · 0,002 · 10 = <strong>20 N</strong>.",
+    "titlu": "sticla scufundată",
+    "u": "N",
+    "ind": "FA = ρ(lichid) · V(scufundat) · g.",
+    "sec": "legea"
+   }
+  ],
   "unit": "fizica-7-u5"
  },
  "legea-pascal": {
@@ -58472,6 +61826,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-legea-pascal",
+    "t": "scris",
+    "q": "<p>O presă are pistonul mic de <strong>5 cm²</strong> și pistonul mare de <strong>500 cm²</strong>. Pe cel mic apeși cu <strong>40 N</strong>. Ce forță apare pe pistonul mare?</p>",
+    "a": "4000",
+    "tip": "num",
+    "e": "S₂ / S₁ = 500 / 5 = 100, deci F₂ = 40 · 100 = <strong>4 000 N</strong>.",
+    "titlu": "presa hidraulică",
+    "u": "N",
+    "ind": "De câte ori e mai mare aria pistonului mare? De atâtea ori e mai mare și forța.",
+    "sec": "presa"
+   }
+  ],
   "unit": "fizica-7-u5"
  },
  "lucru-energie-recap": {
@@ -58660,6 +62028,20 @@ window.BANK = {
      "2": "Ai adunat 2 · 20. Formula este v² = 2 · g · h, apoi vine rădăcina pătrată.",
      "3": "200 este g · h. Formula este v² = 2 · g · h, apoi vine rădăcina pătrată."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-lucru-energie-recap",
+    "t": "scris",
+    "q": "<p>Un corp de <strong>300 g</strong> (0,3 kg), cu energia cinetică de <strong>5 J</strong>, este lansat în jos de la <strong>10 m</strong> înălțime. Ce energie cinetică are la impactul cu solul, în jouli? (g = 10 m/s²)</p>",
+    "a": "35",
+    "tip": "num",
+    "e": "Ep = 0,3 · 10 · 10 = 30 J; la sol Ec = 5 + 30 = <strong>35 J</strong>.",
+    "titlu": "lansarea în jos",
+    "u": "J",
+    "ind": "E inițială = E finală; Ep inițială = m · g · h.",
+    "sec": "test"
    }
   ],
   "unit": "fizica-7-u3"
@@ -58891,6 +62273,32 @@ window.BANK = {
      "0": "Pozitiv e când unghiul e sub 90°. La 120°, forța trage parțial înapoi.",
      "2": "Nul e doar la 90°. La 120°, forța trage parțial înapoi."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-lucrul-mecanic",
+    "t": "scris",
+    "q": "<p>Ridici uniform o cutie, cu o forță verticală de <strong>50 N</strong>, pe <strong>4 m</strong> în sus. Ce lucru mecanic efectuezi, în jouli?</p>",
+    "a": "200",
+    "tip": "num",
+    "e": "L = F · d = 50 · 4 = <strong>200 J</strong>.",
+    "titlu": "cutia ridicată",
+    "u": "J",
+    "ind": "Forța și deplasarea au aceeași direcție și același sens: L = F · d.",
+    "sec": "formula"
+   },
+   {
+    "id": "rt-lucrul-mecanic-2",
+    "t": "scris",
+    "q": "<p>O forță de <strong>100 N</strong> face un unghi de <strong>60°</strong> cu deplasarea și își deplasează punctul de aplicație pe <strong>10 m</strong>. Ce lucru mecanic efectuează, în jouli? (cos 60° = 0,5)</p>",
+    "a": "500",
+    "tip": "num",
+    "e": "L = 100 · 10 · 0,5 = <strong>500 J</strong>.",
+    "titlu": "forța oblică",
+    "u": "J",
+    "ind": "L = F · d · cos α.",
+    "sec": "unghi"
    }
   ],
   "unit": "fizica-7-u3"
@@ -59148,6 +62556,19 @@ window.BANK = {
     "g": "Kilogramul e unitatea scrisă după număr. Aparatul pe care pui corpul este cântarul."
    }
   ],
+  "r": [
+   {
+    "id": "rt-marimi-fenomene",
+    "t": "scris",
+    "q": "<p>Vrei să măsori intensitatea fenomenului de interacțiune dintre un resort și un corp atârnat de el, adică forța. Ce instrument folosești?</p>",
+    "a": "dinamometru / dinamometrul",
+    "tip": "text",
+    "e": "Forța se măsoară cu <strong>dinamometrul</strong>, în newtoni (N).",
+    "titlu": "ce instrument?",
+    "ind": "Unitatea de măsură a forței este newtonul.",
+    "sec": "etape"
+   }
+  ],
   "unit": "fizica-7-u1"
  },
  "marimi-scalare": {
@@ -59346,6 +62767,20 @@ window.BANK = {
      "0": "Greutatea e o forță: e îndreptată mereu în jos, deci e vectorială.",
      "2": "Viteza spune și încotro te miști, deci e vectorială."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-marimi-scalare",
+    "t": "scris",
+    "q": "<p>Pe un cântar așezi trei pachete: 2 kg, 3 kg și 5 kg. Care este masa totală?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "m = 2 + 3 + 5 = <strong>10 kg</strong>.",
+    "titlu": "masa totală",
+    "u": "kg",
+    "ind": "Masele se adună: sunt mărimi scalare.",
+    "sec": "calcule"
    }
   ],
   "unit": "fizica-7-u1"
@@ -59556,6 +62991,20 @@ window.BANK = {
     "a": false,
     "e": "Corect: contează și direcția (de unde bate).",
     "g": "Un vânt de 50 km/h din nord și unul din sud te împing în părți opuse. Contează și direcția."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-marimi-vectoriale",
+    "t": "scris",
+    "q": "<p>Scara este <strong>2 N pentru 1 cm</strong>. Ce lungime are săgeata care reprezintă o forță de <strong>12 N</strong>?</p>",
+    "a": "6",
+    "tip": "num",
+    "e": "12 N / 2 N pe cm = <strong>6 cm</strong>.",
+    "titlu": "altă scară",
+    "u": "cm",
+    "ind": "Împarte forța la valoarea unui centimetru din scară.",
+    "sec": "reprezentare"
    }
   ],
   "unit": "fizica-7-u1"
@@ -59783,6 +63232,20 @@ window.BANK = {
      ]
     ],
     "e": "Noțiunile de bază ale lecției."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-momentul-fortei",
+    "t": "scris",
+    "q": "<p>Strângi un șurub cu o cheie lungă de <strong>0,25 m</strong>, apăsând la capătul ei cu <strong>40 N</strong>, perpendicular pe cheie. Cât este momentul forței?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "M = 40 N · 0,25 m = <strong>10 N · m</strong>.",
+    "titlu": "cheia fixă",
+    "u": "N · m",
+    "ind": "M = F · b, iar brațul e distanța de la șurub la mână, măsurată perpendicular pe forță.",
+    "sec": "moment"
    }
   ],
   "unit": "fizica-7-u4"
@@ -60026,6 +63489,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-parghia",
+    "t": "scris",
+    "q": "<p>O pârghie are brațul rezistenței de <strong>0,5 m</strong> și brațul forței active de <strong>2 m</strong>. Ce forță activă ține în echilibru o rezistență de <strong>800 N</strong>?</p>",
+    "a": "200",
+    "tip": "num",
+    "e": "Fa = R · bR / bF = 800 · 0,5 / 2 = <strong>200 N</strong>.",
+    "titlu": "pârghia cu brațe date",
+    "u": "N",
+    "ind": "Fa · bF = R · bR.",
+    "sec": "legea"
+   }
+  ],
   "unit": "fizica-7-u4"
  },
  "perceptia-sunetelor": {
@@ -60232,6 +63709,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Poluarea sonoră afectează și inima, și starea de spirit."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-perceptia-sunetelor",
+    "t": "scris",
+    "q": "<p>Te îndepărtezi de o sursă sonoră de la <strong>1 m</strong> la <strong>4 m</strong>. De câte ori scade intensitatea sonoră?</p>",
+    "a": "16",
+    "tip": "num",
+    "e": "Raportul distanțelor e 4, iar 4² = <strong>16</strong>: intensitatea scade de 16 ori.",
+    "titlu": "de patru ori mai departe",
+    "ind": "Intensitatea scade cu pătratul raportului distanțelor.",
+    "sec": "protectie"
    }
   ],
   "unit": "fizica-7-u6"
@@ -60461,6 +63951,32 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-plan-inclinat",
+    "t": "scris",
+    "q": "<p>Tragi un cărucior cu o forță de <strong>100 N</strong> care face <strong>60°</strong> cu orizontala (cos 60° = 0,5). Cât este componenta orizontală?</p>",
+    "a": "50",
+    "tip": "num",
+    "e": "Fx = 100 · 0,5 = <strong>50 N</strong>.",
+    "titlu": "componenta orizontală",
+    "u": "N",
+    "ind": "Fx = F · cos α.",
+    "sec": "descompunere"
+   },
+   {
+    "id": "rt-plan-inclinat-2",
+    "t": "scris",
+    "q": "<p>Un corp de <strong>50 kg</strong> coboară pe un plan cu <strong>H / L = 0,6</strong> (deci sin α = 0,6 și cos α = 0,8), cu <strong>μ = 0,2</strong> (g = 10 N/kg). Cât este rezultanta forțelor, în N?</p>",
+    "a": "220",
+    "tip": "num",
+    "e": "G = 500 N; Gt = 300 N; N = 400 N; Ff = 0,2 · 400 = 80 N; R = 300 − 80 = <strong>220 N</strong>.",
+    "titlu": "rezultanta pe plan",
+    "u": "N",
+    "ind": "Gt = G · 0,6; N = Gn = G · 0,8; Ff = μ · N; R = Gt − Ff.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "fizica-7-u2"
  },
  "presiunea-atmosferica": {
@@ -60681,6 +64197,20 @@ window.BANK = {
      "3600": "Ai folosit doar presiunea din cabină. Și aerul de afară apasă, din partea cealaltă.",
      "1500000": "Ai împărțit. Forța este diferența de presiune înmulțită cu aria."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-presiunea-atmosferica",
+    "t": "scris",
+    "q": "<p>Presiunea atmosferică este de aproximativ <strong>100 000 Pa</strong>. Cu ce forță apasă aerul pe o foaie A4 așezată pe masă, cu aria de <strong>0,06 m²</strong>?</p>",
+    "a": "6000",
+    "tip": "num",
+    "e": "F = p · S = 100 000 · 0,06 = <strong>6 000 N</strong>, cât greutatea unui corp de 600 kg. Foaia nu e strivită pentru că aerul apasă la fel și de dedesubt.",
+    "titlu": "aerul de pe o foaie",
+    "u": "N",
+    "ind": "Din p = F / S scoți F = p · S.",
+    "sec": "unitati"
    }
   ],
   "unit": "fizica-7-u5"
@@ -60926,6 +64456,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-presiunea",
+    "t": "scris",
+    "q": "<p>O cutie cu greutatea de <strong>60 N</strong> stă pe raft pe o față cu aria de <strong>0,03 m²</strong>. Ce presiune exercită pe raft?</p>",
+    "a": "2000",
+    "tip": "num",
+    "e": "p = G / S = 60 N / 0,03 m² = <strong>2 000 Pa</strong>.",
+    "titlu": "cutia de pe raft",
+    "u": "Pa",
+    "ind": "Împarte forța de apăsare (greutatea) la arie: p = G / S.",
+    "sec": "presiunea"
+   }
+  ],
   "unit": "fizica-7-u5"
  },
  "principiul-inertiei": {
@@ -61138,6 +64682,20 @@ window.BANK = {
     "g": {
      "0": "Frânele există și acționează, dar mașina tinde să meargă mai departe."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-principiul-inertiei",
+    "t": "scris",
+    "q": "<p>Un puc de hochei alunecă pe gheață practic fără frecare, cu <strong>8 m/s</strong>. După 3 secunde, cu ce viteză se mișcă?</p>",
+    "a": "8",
+    "tip": "num",
+    "e": "Viteza rămâne <strong>constantă</strong>: <strong>8 m/s</strong>.",
+    "titlu": "viteza după ce încetează interacțiunea",
+    "u": "m/s",
+    "ind": "Ce spune principiul inerției despre viteza unui corp care nu interacționează cu alte corpuri?",
+    "sec": "masa"
    }
   ],
   "unit": "fizica-7-u2"
@@ -61440,6 +64998,152 @@ window.BANK = {
     "e": "Fiecare relație leagă mărimea de datele din enunț: masa, densitatea, adâncimea, volumul, viteza și frecvența."
    }
   ],
+  "r": [
+   {
+    "id": "rt-probleme-recapitulative",
+    "t": "scris",
+    "q": "<p>Un corp cântărește <strong>98 N</strong> pe Pământ (g = 9,8 m/s²) și <strong>16 N</strong> pe Lună. Cât este accelerația gravitațională pe Lună, în m/s²?</p>",
+    "a": "1,6",
+    "tip": "num",
+    "e": "m = 98 / 9,8 = 10 kg; g pe Lună = 16 / 10 = <strong>1,6 m/s²</strong>.",
+    "titlu": "pe Lună",
+    "u": "m/s²",
+    "ind": "Mai întâi masa, din greutatea de pe Pământ: m = G / g.",
+    "sec": "forte"
+   },
+   {
+    "id": "rt-probleme-recapitulative-2",
+    "t": "scris",
+    "q": "<p>Un resort are <strong>14 cm</strong> când îl trage o forță de <strong>2 N</strong> și <strong>20 cm</strong> când îl trage o forță de <strong>5 N</strong>. Care e lungimea lui nedeformată, în centimetri?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "k = (5 − 2) / 0,06 = 50 N/m. La 2 N alungirea e 2 / 50 = 0,04 m = 4 cm, deci l₀ = 14 − 4 = <strong>10 cm</strong>.",
+    "titlu": "alt resort",
+    "u": "cm",
+    "ind": "Află întâi k din diferența forțelor și a lungimilor, apoi alungirea la 2 N.",
+    "sec": "forte"
+   },
+   {
+    "id": "rt-probleme-recapitulative-3",
+    "t": "scris",
+    "q": "<p>O piatră de <strong>500 g</strong> cade liber de la <strong>80 m</strong>. Ce energie cinetică are la sol, în jouli? Frecările se neglijează.</p>",
+    "a": "400",
+    "tip": "num",
+    "e": "m = 0,5 kg; Ep = 0,5 · 10 · 80 = 400 J = <strong>Ec la sol</strong>.",
+    "titlu": "piatra de pe stâncă",
+    "u": "J",
+    "ind": "Energia cinetică de jos e egală cu energia potențială de sus.",
+    "sec": "energie"
+   },
+   {
+    "id": "rt-probleme-recapitulative-4",
+    "t": "scris",
+    "q": "<p>Un corp de <strong>400 g</strong> cade liber de la <strong>1,8 m</strong> deasupra unui resort. Cu ce viteză lovește resortul, în m/s?</p>",
+    "a": "6",
+    "tip": "num",
+    "e": "v² = 2 · 10 · 1,8 = 36, deci <strong>v = 6 m/s</strong> (masa nu contează).",
+    "titlu": "obiectul căzut",
+    "u": "m/s",
+    "ind": "v² = 2 · g · h.",
+    "sec": "energie"
+   },
+   {
+    "id": "rt-probleme-recapitulative-5",
+    "t": "scris",
+    "q": "<p>Un motor de <strong>75 W</strong> (putere consumată) ridică uniform un corp de <strong>4 kg</strong> pe un plan cu lungimea <strong>5 m</strong> și înălțimea <strong>3 m</strong>. Randamentul e <strong>80 %</strong>. Cu ce viteză urcă corpul, în m/s?</p>",
+    "a": "2,5",
+    "tip": "num",
+    "e": "Lu = 40 · 3 = 120 J; Lc = 120 / 0,8 = 150 J; F = 150 / 5 = 30 N; <strong>v = 75 / 30 = 2,5 m/s</strong>.",
+    "titlu": "alt plan înclinat",
+    "u": "m/s",
+    "ind": "Lu = G · h, apoi Lc = Lu / η, F = Lc / l și v = P / F.",
+    "sec": "energie"
+   },
+   {
+    "id": "rt-probleme-recapitulative-6",
+    "t": "scris",
+    "q": "<p>Într-o roabă e un sac cu greutatea de <strong>600 N</strong>, la <strong>0,4 m</strong> de roată (axa de rotire). Mânerele sunt la <strong>1,2 m</strong> de roată. Ce forță, în newtoni, ridică roaba? (Greutatea roabei se neglijează.)</p>",
+    "a": "200",
+    "tip": "num",
+    "e": "F = 600 · 0,4 / 1,2 = <strong>200 N</strong>.",
+    "titlu": "roaba",
+    "u": "N",
+    "ind": "F · 1,2 = 600 · 0,4.",
+    "sec": "echilibru"
+   },
+   {
+    "id": "rt-probleme-recapitulative-7",
+    "t": "scris",
+    "q": "<p>Un cilindru cu diametrul de <strong>10 cm</strong> ridică o găleată de <strong>25 kg</strong>. Roata fixată pe cilindru are raza <strong>0,5 m</strong>. Ce forță minimă, în newtoni, ridică găleata?</p>",
+    "a": "25",
+    "tip": "num",
+    "e": "G = 250 N; F · 0,5 = 250 · 0,05, deci F = 12,5 / 0,5 = <strong>25 N</strong>.",
+    "titlu": "alt vinci",
+    "u": "N",
+    "ind": "Raza cilindrului e jumătate din diametru: 5 cm = 0,05 m.",
+    "sec": "echilibru"
+   },
+   {
+    "id": "rt-probleme-recapitulative-8",
+    "t": "scris",
+    "q": "<p>Un cub de lemn (ρ = <strong>600 kg/m³</strong>) apasă pe masă cu <strong>900 Pa</strong>. Cât este latura cubului, în centimetri?</p>",
+    "a": "15",
+    "tip": "num",
+    "e": "l = 900 / (600 · 10) = 900 / 6 000 = 0,15 m = <strong>15 cm</strong>.",
+    "titlu": "cubul de lemn",
+    "u": "cm",
+    "ind": "Folosește l = p / (ρ · g).",
+    "sec": "fluide"
+   },
+   {
+    "id": "rt-probleme-recapitulative-9",
+    "t": "scris",
+    "q": "<p>Într-un vas se toarnă <strong>30 cm</strong> de apă (1 000 kg/m³), iar deasupra <strong>20 cm</strong> de ulei (900 kg/m³). Ce presiune hidrostatică e la fundul vasului, în pascali?</p>",
+    "a": "4800",
+    "tip": "num",
+    "e": "1 000 · 10 · 0,3 = 3 000 Pa; 900 · 10 · 0,2 = 1 800 Pa; total <strong>4 800 Pa</strong>.",
+    "titlu": "alt vas",
+    "u": "Pa",
+    "ind": "Adună presiunile celor două straturi.",
+    "sec": "fluide"
+   },
+   {
+    "id": "rt-probleme-recapitulative-10",
+    "t": "scris",
+    "q": "<p>Un corp arată <strong>10 N</strong> în aer și <strong>6 N</strong> în apă. Care e densitatea lui, în kg/m³? (ρ apă = 1 000 kg/m³)</p>",
+    "a": "2500",
+    "tip": "num",
+    "e": "FA = 4 N; V = 4 / 10 000 = 0,0004 m³; m = 1 kg; ρ = 1 / 0,0004 = <strong>2 500 kg/m³</strong>.",
+    "titlu": "alt corp scufundat",
+    "u": "kg/m³",
+    "ind": "FA = 10 − 6, apoi V = FA / (ρ · g) și ρ corp = m / V.",
+    "sec": "fluide"
+   },
+   {
+    "id": "rt-probleme-recapitulative-11",
+    "t": "scris",
+    "q": "<p>Strigi spre un perete de stâncă și auzi ecoul după <strong>3 s</strong>. Viteza sunetului în aer e <strong>340 m/s</strong>. La ce distanță e stânca, în metri?</p>",
+    "a": "510",
+    "tip": "num",
+    "e": "d = c · t / 2 = 340 · 3 / 2 = <strong>510 m</strong>.",
+    "titlu": "ecoul",
+    "u": "m",
+    "ind": "În 3 s sunetul merge până la stâncă și înapoi: drumul de ducere e jumătate.",
+    "sec": "unde"
+   },
+   {
+    "id": "rt-probleme-recapitulative-12",
+    "t": "scris",
+    "q": "<p>Un sunet cu frecvența de <strong>170 Hz</strong> se propagă în aer cu <strong>340 m/s</strong>. Care e lungimea lui de undă, în metri?</p>",
+    "a": "2",
+    "tip": "num",
+    "e": "λ = 340 / 170 = <strong>2 m</strong>.",
+    "titlu": "nota joasă",
+    "u": "m",
+    "ind": "λ = c / ν.",
+    "sec": "unde"
+   }
+  ],
   "unit": "fizica-7-u7"
  },
  "producerea-sunetelor": {
@@ -61645,6 +65349,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-producerea-sunetelor",
+    "t": "scris",
+    "q": "<p>Corzile vocale ale unei fete vibrează cu frecvența de <strong>210 Hz</strong>. Câte oscilații fac în <strong>3 s</strong>?</p>",
+    "a": "630",
+    "tip": "num",
+    "e": "N = ν · t = 210 · 3 = <strong>630 de oscilații</strong>.",
+    "titlu": "vocea unei fete",
+    "ind": "Înmulțește frecvența cu timpul.",
+    "sec": "voce"
+   }
+  ],
   "unit": "fizica-7-u6"
  },
  "protectia-muncii-laborator": {
@@ -61827,6 +65544,30 @@ window.BANK = {
     "g": {
      "0": "Și un minut e destul ca aparatul să se încingă sau cineva să-l atingă. Pornit, nu se lasă singur."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-protectia-muncii-laborator",
+    "t": "scris",
+    "q": "<p>Ai părul lung și lucrezi cu aparate cu piese care se mișcă. Ce faci cu părul, înainte de experiment? Răspunde într-un cuvânt: îl ...</p>",
+    "a": "legi / leg / leagă",
+    "tip": "text",
+    "e": "Părul lung se <strong>leagă</strong> la spate.",
+    "titlu": "ce faci cu părul",
+    "ind": "Să nu se agațe de aparate.",
+    "sec": "tinuta"
+   },
+   {
+    "id": "rt-protectia-muncii-laborator-2",
+    "t": "scris",
+    "q": "<p>Ai mâinile ude după ce te-ai spălat. Poți să folosești acum un aparat electric? Răspunde cu da sau nu.</p>",
+    "a": "nu",
+    "tip": "text",
+    "e": "<strong>Nu.</strong> Mai întâi ștergi mâinile până sunt <strong>uscate</strong>, apoi folosești aparatul.",
+    "titlu": "mâinile ude",
+    "ind": "Prima regulă la curent electric are legătură cu mâinile.",
+    "sec": "curent"
    }
   ],
   "unit": "fizica-7-u1"
@@ -62052,6 +65793,32 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-puterea-randamentul",
+    "t": "scris",
+    "q": "<p>O mașină merge uniform cu <strong>20 m/s</strong>, iar forța de tracțiune a motorului este <strong>500 N</strong>. Ce putere dezvoltă motorul, în wați?</p>",
+    "a": "10000",
+    "tip": "num",
+    "e": "P = F · v = 500 · 20 = <strong>10 000 W</strong> = 10 kW.",
+    "titlu": "mașina pe șosea",
+    "u": "W",
+    "ind": "P = F · v.",
+    "sec": "fv"
+   },
+   {
+    "id": "rt-puterea-randamentul-2",
+    "t": "scris",
+    "q": "<p>Ridici un sac de <strong>200 kg</strong> la <strong>10 m</strong> printr-un mecanism pentru care lucrul consumat este <strong>25 000 J</strong>. Ce randament are mecanismul, în procente? (g = 10 m/s²)</p>",
+    "a": "80",
+    "tip": "num",
+    "e": "Lu = 200 · 10 · 10 = 20 000 J; η = 20 000 / 25 000 = 0,8 = <strong>80 %</strong>.",
+    "titlu": "randamentul unui scripete",
+    "u": "%",
+    "ind": "Lu = m · g · h, apoi η = Lu / Lc.",
+    "sec": "randament"
+   }
+  ],
   "unit": "fizica-7-u3"
  },
  "regula-poligonului": {
@@ -62241,6 +66008,20 @@ window.BANK = {
     "g": {
      "0": "Câștigă forța care trage mai tare, ca la trasul de frânghie."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-regula-poligonului",
+    "t": "scris",
+    "q": "<p>Forțele de <strong>15 N</strong> (spre dreapta), <strong>9 N</strong> (spre stânga) și <strong>2 N</strong> (spre stânga) acționează pe aceeași dreaptă asupra unui corp. Cât este rezultanta?</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "Spre stânga: 9 + 2 = 11 N. R = 15 − 11 = <strong>4 N</strong>, spre dreapta.",
+    "titlu": "pe aceeași dreaptă",
+    "u": "N",
+    "ind": "Adună separat forțele din fiecare sens, apoi scade.",
+    "sec": "cazuri"
    }
   ],
   "unit": "fizica-7-u2"
@@ -62453,6 +66234,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-scripetele",
+    "t": "scris",
+    "q": "<p>Cu un scripete fix ridici uniform un corp de <strong>900 N</strong>, trăgând cu <strong>1 000 N</strong>. Cât este randamentul, în procente?</p>",
+    "a": "90",
+    "tip": "num",
+    "e": "η = 900 / 1 000 = 0,9 = <strong>90%</strong>.",
+    "titlu": "randamentul unui scripete fix",
+    "u": "%",
+    "ind": "La scripetele fix, η = G / Fa.",
+    "sec": "randament"
+   }
+  ],
   "unit": "fizica-7-u4"
  },
  "statica-fluidelor": {
@@ -62620,6 +66415,20 @@ window.BANK = {
     "g": {
      "0": "Hârtia udă se lipește puțin, dar nu poate ține greutatea apei. O împinge ceva de jos."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-statica-fluidelor",
+    "t": "scris",
+    "q": "<p>Un vas are apă până la <strong>30 cm</strong> (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este presiunea hidrostatică pe fund?</p>",
+    "a": "3000",
+    "tip": "num",
+    "e": "p = 1 000 · 10 · 0,3 = <strong>3 000 Pa</strong>.",
+    "titlu": "presiunea pe fundul vasului",
+    "u": "Pa",
+    "ind": "p = ρ · g · h, cu h în metri.",
+    "sec": "test"
    }
   ],
   "unit": "fizica-7-u5"
@@ -62819,6 +66628,19 @@ window.BANK = {
     "q": "Vibrația este o mișcare periodică de o parte și de alta a poziției de echilibru.",
     "a": true,
     "e": "Aceasta este definiția vibrației."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-sunetul",
+    "t": "scris",
+    "q": "<p>Pe Pământ, o persoană strigă într-o prăpastie și ecoul se aude. Pe Lună strigătul n-ar putea fi auzit, deoarece Luna nu are ... (un singur cuvânt: ce lipsește?)</p>",
+    "a": "atmosferă / atmosfera / aer",
+    "tip": "text",
+    "e": "Luna nu are <strong>atmosferă</strong> (aer), deci nu există un mediu care să propage undele sonore.",
+    "titlu": "pe Lună",
+    "ind": "Sunetul are nevoie de un mediu material care să transmită vibrația.",
+    "sec": "aplicatii"
    }
   ],
   "unit": "fizica-7-u6"
@@ -63074,6 +66896,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-translatie",
+    "t": "scris",
+    "q": "<p>Un resort cu <strong>k = 100 N/m</strong> ține în echilibru un corp de <strong>0,5 kg</strong> (g = 10 N/kg). Cu câți centimetri se alungește?</p>",
+    "a": "5",
+    "tip": "num",
+    "e": "Δℓ = 0,5 · 10 / 100 = 0,05 m = <strong>5 cm</strong>.",
+    "titlu": "alt resort",
+    "u": "cm",
+    "ind": "k · Δℓ = m · g; rezultatul iese în metri, apoi îl transformi în centimetri.",
+    "sec": "doua"
+   }
+  ],
   "unit": "fizica-7-u4"
  },
  "unde-mecanice": {
@@ -63285,6 +67121,20 @@ window.BANK = {
     "g": {
      "1": "Lanterna emite lumină, iar lumina nu e o undă mecanică."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-unde-mecanice",
+    "t": "scris",
+    "q": "<p>Capătul unei corzi oscilează de <strong>50 de ori în 10 s</strong>. Care este frecvența undei, în hertzi?</p>",
+    "a": "5",
+    "tip": "num",
+    "e": "ν = 50 / 10 s = <strong>5 Hz</strong> (iar perioada T = 1 / 5 = 0,2 s).",
+    "titlu": "frecvența",
+    "u": "Hz",
+    "ind": "Frecvența este numărul de oscilații împărțit la timp.",
+    "sec": "marimi"
    }
   ],
   "unit": "fizica-7-u6"
@@ -63499,6 +67349,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-unde-seismice",
+    "t": "scris",
+    "q": "<p>Focarul e la <strong>90 km</strong> adâncime, iar un oraș se află la <strong>120 km</strong> de epicentru. Unda are viteza de <strong>5 km/s</strong>. În cât timp ajunge la oraș, în secunde?</p>",
+    "a": "30",
+    "tip": "num",
+    "e": "d = √(90² + 120²) = √22 500 = 150 km. Apoi t = 150 / 5 = <strong>30 s</strong>.",
+    "titlu": "unda spre un oraș",
+    "u": "s",
+    "ind": "Întâi distanța de la focar la oraș, cu teorema lui Pitagora. Apoi împarți la viteză.",
+    "sec": "calcul"
+   }
+  ],
   "unit": "fizica-7-u6"
  },
  "unde-sunet-recap": {
@@ -63704,6 +67568,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-unde-sunet-recap",
+    "t": "scris",
+    "q": "<p>Un sunet are frecvența de <strong>500 Hz</strong> și se propagă în apă cu <strong>1 500 m/s</strong>. Care este lungimea de undă, în metri?</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "λ = 1 500 / 500 = <strong>3 m</strong>.",
+    "titlu": "lungimea de undă în apă",
+    "u": "m",
+    "ind": "λ = c / ν.",
+    "sec": "test"
+   }
+  ],
   "unit": "fizica-7-u6"
  },
  "valuri": {
@@ -63900,6 +67778,20 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Perturbația produce unde circulare care se propagă spre margine."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-valuri",
+    "t": "scris",
+    "q": "<p>Într-un ocean cu adâncimea de <strong>1 000 m</strong>, cât este viteza unei unde lungi? (g = 10 N/kg)</p>",
+    "a": "100",
+    "tip": "num",
+    "e": "v = √(10 · 1 000) = √10 000 = <strong>100 m/s</strong>.",
+    "titlu": "viteza undei",
+    "u": "m/s",
+    "ind": "v = √(g · d).",
+    "sec": "tsunami"
    }
   ],
   "unit": "fizica-7-u6"
@@ -64119,6 +68011,19 @@ window.BANK = {
     "e": "Sub 80: Tu dois améliorer ton travail."
    }
   ],
+  "r": [
+   {
+    "id": "rt-a-chacun-son-style",
+    "t": "scris",
+    "q": "<p>Pune adjectivul la feminin: <em>Ma cousine est très (créatif) ___.</em></p>",
+    "a": "créative",
+    "tip": "text",
+    "e": "<em>créatif</em> → <strong><em>créative</em></strong> (-if → -ive), pentru că <em>ma cousine</em> e feminin.",
+    "titlu": "femininul adjectivului",
+    "ind": "Adjectivele în -if fac femininul în -ive.",
+    "sec": "test"
+   }
+  ],
   "unit": "franceza-7-u4"
  },
  "a-la-campagne": {
@@ -64316,6 +68221,19 @@ window.BANK = {
     "q": "„Un chemin” e un drum.",
     "a": true,
     "e": "*Un chemin* = un drum, de obicei îngust, de țară."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-a-la-campagne",
+    "t": "scris",
+    "q": "<p>Care e pomul care dă <em>des cerises</em> ? (cu articol)</p>",
+    "a": "un cerisier / cerisier",
+    "tip": "text",
+    "e": "<strong>Un cerisier.</strong>",
+    "titlu": "pomul",
+    "ind": "<em>Cerise</em> + <em>-ier</em>.",
+    "sec": "fleurs"
    }
   ],
   "unit": "franceza-7-u7"
@@ -64724,6 +68642,19 @@ window.BANK = {
     "e": "La exclamație vocea pornește de sus și coboară: *Quelle belle ville !*"
    }
   ],
+  "r": [
+   {
+    "id": "rt-accent-intonation",
+    "t": "scris",
+    "q": "<p>În cuvântul <em>métro</em>, pe ce silabă cade accentul? Scrie silaba.</p>",
+    "a": "tro",
+    "tip": "text",
+    "e": "Pe <strong>tro</strong>: <em>mé-<strong>tro</strong></em>.",
+    "titlu": "ce silabă?",
+    "ind": "Ultima silabă pronunțată.",
+    "sec": "accent"
+   }
+  ],
   "unit": "franceza-7-u8"
  },
  "accro-a-mon-portable": {
@@ -64946,6 +68877,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-accro-a-mon-portable",
+    "t": "scris",
+    "q": "<p>Pune verbul la viitor: <em>Demain, ils (être) ___ au collège.</em></p>",
+    "a": "seront",
+    "tip": "text",
+    "e": "<em>ils <strong>seront</strong></em> (<em>je serai, tu seras, il sera, nous serons, vous serez, ils seront</em>).",
+    "titlu": "viitorul lui être",
+    "ind": "Viitorul lui <em>être</em> pornește de la <em>ser-</em>; la <em>ils</em> terminația e <em>-ont</em>.",
+    "sec": "test"
+   }
+  ],
   "unit": "franceza-7-u5"
  },
  "accro-portable": {
@@ -65158,6 +69102,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-accro-portable",
+    "t": "scris",
+    "q": "<p>Completează cu un cuvânt: <em>Je communique avec mes copains par ___.</em> (mesaje scrise)</p>",
+    "a": "textos / SMS / des textos",
+    "tip": "text",
+    "e": "<em>Je communique avec mes copains par <strong>textos</strong>.</em>",
+    "titlu": "completează",
+    "ind": "Cuvântul e în lista „Les mots du portable”.",
+    "sec": "exprimer"
+   }
+  ],
   "unit": "franceza-7-u5"
  },
  "activites-quotidiennes": {
@@ -65355,6 +69312,19 @@ window.BANK = {
     "q": "Cu „je” și verb pronominal vocalic: „je m'habille”.",
     "a": true,
     "e": "*Me* devine *m'* înaintea unei vocale sau a lui h mut: *je m'habille*."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-activites-quotidiennes",
+    "t": "scris",
+    "q": "<p>Completează: <em>Le soir, je ___ vers 22 h.</em> (mă culc, un verb pronominal, forma cu <em>me</em>: ex. „me …”)</p>",
+    "a": "me couche",
+    "tip": "text",
+    "e": "<em>Je <strong>me couche</strong> vers 22 h.</em>",
+    "titlu": "verbul",
+    "ind": "A se culca = <em>se coucher</em>.",
+    "sec": "pratique"
    }
   ],
   "unit": "franceza-7-u2"
@@ -65578,6 +69548,19 @@ window.BANK = {
     "e": "După *chaque*, substantivul și verbul sunt la singular: *chaque personne est*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-adjectifs-indefinis",
+    "t": "scris",
+    "q": "<p>Reformulează cu <em>chaque</em>: <em>Tous les étés, je vais à la mer.</em> Scrie cele două cuvinte care înlocuiesc <em>Tous les étés</em>.</p>",
+    "a": "Chaque été / chaque été",
+    "tip": "text",
+    "e": "<strong>Chaque été</strong>, je vais à la mer.",
+    "titlu": "tout sau chaque",
+    "ind": "<em>Chaque</em> nu are plural.",
+    "sec": "pratique"
+   }
+  ],
   "unit": "franceza-7-u2"
  },
  "adverbes-quantite": {
@@ -65792,6 +69775,19 @@ window.BANK = {
     "e": "*Plus de légumes* = mai multe legume; *moins de légumes* = mai puține."
    }
   ],
+  "r": [
+   {
+    "id": "rt-adverbes-quantite",
+    "t": "scris",
+    "q": "<p><em>Il y a ___ de fruits sur la table : une pomme seulement.</em> (foarte puțin)</p>",
+    "a": "peu",
+    "tip": "text",
+    "e": "<em>Il y a <strong>peu</strong> de fruits.</em>",
+    "titlu": "adverbul",
+    "ind": "O singură mărime: „aproape nimic”.",
+    "sec": "exercices"
+   }
+  ],
   "unit": "franceza-7-u1"
  },
  "animaux-ferme": {
@@ -65983,6 +69979,19 @@ window.BANK = {
     "q": "Calul trăiește în „écurie”.",
     "a": true,
     "e": "*Une écurie* = un grajd de cai."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-animaux-ferme",
+    "t": "scris",
+    "q": "<p>Cine <em>donne de la laine</em> ? (cu articol: <em>le / la …</em>)</p>",
+    "a": "le mouton / mouton",
+    "tip": "text",
+    "e": "<strong>Le mouton.</strong>",
+    "titlu": "animalul",
+    "ind": "Are blană creață.",
+    "sec": "chat"
    }
   ],
   "unit": "franceza-7-u7"
@@ -66192,6 +70201,19 @@ window.BANK = {
     "g": {
      "0": "*Le pélican* e mare, dar zboară. Cea mai mare pasăre e prea grea ca să zboare."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-animaux-sauvages",
+    "t": "scris",
+    "q": "<p>Care animal are <em>une trompe</em>? Răspunde cu numele lui, fără articol.</p>",
+    "a": "éléphant / elephant",
+    "tip": "text",
+    "e": "<em>L'<strong>éléphant</strong></em> are o trompă (<em>une trompe</em>).",
+    "titlu": "ce animal are o trompă?",
+    "ind": "Cel mai mare animal terestru, cu urechi mari.",
+    "sec": "corps"
    }
   ],
   "unit": "franceza-7-u6"
@@ -66428,6 +70450,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-article-contracte",
+    "t": "scris",
+    "q": "<p>Completează: <em>Elle vient ___ marché.</em></p>",
+    "a": "du",
+    "tip": "text",
+    "e": "<em>Elle vient <strong>du</strong> marché.</em>",
+    "titlu": "ce articol?",
+    "ind": "<em>de + le</em> se contractă.",
+    "sec": "exercices"
+   }
+  ],
   "unit": "franceza-7-u8"
  },
  "article-partitif": {
@@ -66651,6 +70686,19 @@ window.BANK = {
     "g": "*Une* seamănă cu un partitiv, dar aici mărul e unul, întreg: se numără."
    }
   ],
+  "r": [
+   {
+    "id": "rt-article-partitif",
+    "t": "scris",
+    "q": "<p>Completează: <em>Ma sœur mange ___ salade.</em> (afirmativ, <em>salade</em> e feminin)</p>",
+    "a": "de la",
+    "tip": "text",
+    "e": "<em>Ma sœur mange <strong>de la</strong> salade.</em>",
+    "titlu": "partitivul",
+    "ind": "Salade e feminin și nu e numărat.",
+    "sec": "negation"
+   }
+  ],
   "unit": "franceza-7-u1"
  },
  "articles-adjectifs": {
@@ -66870,6 +70918,19 @@ window.BANK = {
     "e": "*Beau → belle*: formă specială, ca *nouveau → nouvelle*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-articles-adjectifs",
+    "t": "scris",
+    "q": "<p><em>un vélo neuf → une voiture ___</em></p>",
+    "a": "neuve",
+    "tip": "text",
+    "e": "<em>une voiture <strong>neuve</strong></em>.",
+    "titlu": "feminin",
+    "ind": "<em>-f</em> devine <em>-ve</em>.",
+    "sec": "adjectifs"
+   }
+  ],
   "unit": "franceza-7-u9"
  },
  "attractions-paris": {
@@ -67060,6 +71121,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Metalul se strânge la frig și se dilată la căldură, deci turnul e mai înalt vara."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-attractions-paris",
+    "t": "scris",
+    "q": "<p>Cine a pictat tavanul sălii de la Opéra Garnier? Un nume.</p>",
+    "a": "Chagall / Marc Chagall",
+    "tip": "text",
+    "e": "<strong>Marc Chagall</strong> (1964).",
+    "titlu": "cine a pictat?",
+    "ind": "Pictor născut în Belarus, celebru pentru culori.",
+    "sec": "fiches"
    }
   ],
   "unit": "franceza-7-u8"
@@ -67686,6 +71760,19 @@ window.BANK = {
     "e": "*Ceebu jën* (thiéboudienne) e pe lista UNESCO din 2021."
    }
   ],
+  "r": [
+   {
+    "id": "rt-bilan-1",
+    "t": "scris",
+    "q": "<p>Scrie în litere numărul 71.</p>",
+    "a": "soixante et onze / soixante-et-onze",
+    "tip": "text",
+    "e": "71 = <strong><em>soixante et onze</em></strong> (la fel ca 61 = <em>soixante et un</em>).",
+    "titlu": "numărul 71",
+    "ind": "60 + 11.",
+    "sec": "grammaire1"
+   }
+  ],
   "unit": "franceza-7-u4"
  },
  "bilan-2": {
@@ -67911,6 +71998,30 @@ window.BANK = {
     "e": "Exemplul arată doar cum se face sondajul. Voi folosiți cifrele clasei voastre."
    }
   ],
+  "r": [
+   {
+    "id": "rt-bilan-2",
+    "t": "scris",
+    "q": "<p>Completează: <em>Ils ont ___ leurs devoirs.</em> (<em>écrire</em> la passé composé)</p>",
+    "a": "écrit",
+    "tip": "text",
+    "e": "<em>Ils ont <strong>écrit</strong> leurs devoirs.</em>",
+    "titlu": "participiul",
+    "ind": "Participiu neregulat.",
+    "sec": "grammaire1"
+   },
+   {
+    "id": "rt-bilan-2-2",
+    "t": "scris",
+    "q": "<p>Din 20 de elevi, 4 aleg satul. Ce procent e? Doar numărul.</p>",
+    "a": "20",
+    "tip": "num",
+    "e": "4 : 20 = 0,2 → <strong>20 %</strong>.",
+    "titlu": "procent",
+    "ind": "4 : 20 = 0,2.",
+    "sec": "investigation"
+   }
+  ],
   "unit": "franceza-7-u8"
  },
  "college-ville": {
@@ -68100,6 +72211,19 @@ window.BANK = {
     "q": "„De petits commerces” înseamnă magazine mici.",
     "a": true,
     "e": "*De petits commerces* = magazine mici, de cartier."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-college-ville",
+    "t": "scris",
+    "q": "<p>Completează: <em>Pour emprunter des livres, je vais à la ___.</em></p>",
+    "a": "bibliothèque",
+    "tip": "text",
+    "e": "<em>Je vais à la <strong>bibliothèque</strong>.</em>",
+    "titlu": "unde?",
+    "ind": "Locul cu cărți împrumutate.",
+    "sec": "ville"
    }
   ],
   "unit": "franceza-7-u9"
@@ -68292,6 +72416,19 @@ window.BANK = {
     "q": "„Le beurre” este un produs lactat.",
     "a": true,
     "e": "*Le beurre* = untul, făcut din smântână."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-commerces-aliments",
+    "t": "scris",
+    "q": "<p>Cumperi <em>des gâteaux</em> pentru o aniversare. La ce magazin mergi? (cu <em>la</em>)</p>",
+    "a": "la pâtisserie / à la pâtisserie / pâtisserie",
+    "tip": "text",
+    "e": "Prăjiturile se cumpără <strong>à la pâtisserie</strong>.",
+    "titlu": "la ce magazin?",
+    "ind": "<em>Gâteau</em> = prăjitură.",
+    "sec": "aliments"
    }
   ],
   "unit": "franceza-7-u1"
@@ -68519,6 +72656,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-comparer-qualites",
+    "t": "scris",
+    "q": "<p>Un tricou costă 20 €, o cămașă costă 20 €. Completează: <em>Le tee-shirt est ___ cher que la chemise.</em></p>",
+    "a": "aussi",
+    "tip": "text",
+    "e": "Prețuri egale → <em><strong>aussi</strong> cher que</em> (la fel de scump ca).",
+    "titlu": "comparativul",
+    "ind": "Prețurile sunt egale: comparativul de egalitate.",
+    "sec": "exprimer"
+   }
+  ],
   "unit": "franceza-7-u4"
  },
  "corps-sante": {
@@ -68717,6 +72867,19 @@ window.BANK = {
     "g": "În română spui „mă doare”. În franceză „ai durere”: *avoir mal*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-corps-sante",
+    "t": "scris",
+    "q": "<p>Completează: <em>J'ai mal ___ dents.</em> (pluralul)</p>",
+    "a": "aux",
+    "tip": "text",
+    "e": "<em>J'ai mal <strong>aux</strong> dents.</em>",
+    "titlu": "ce articol?",
+    "ind": "<em>à + les</em>.",
+    "sec": "maladie"
+   }
+  ],
   "unit": "franceza-7-u9"
  },
  "decrire-evenement": {
@@ -68912,6 +73075,19 @@ window.BANK = {
     "q": "„Un invité” e un oaspete.",
     "a": true,
     "e": "*Un invité, une invitée* = un oaspete, o invitată."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-decrire-evenement",
+    "t": "scris",
+    "q": "<p>Răspunsul: <em>La fête a lieu dans la salle des fêtes.</em> La ce întrebare răspunde? (un cuvânt + „?”, scris fără semn: ex. <em>Quand</em>)</p>",
+    "a": "Où / où",
+    "tip": "text",
+    "e": "<strong>Où ?</strong>",
+    "titlu": "întrebarea",
+    "ind": "Locul.",
+    "sec": "anniversaire"
    }
   ],
   "unit": "franceza-7-u3"
@@ -69112,6 +73288,19 @@ window.BANK = {
     "e": "*Contre* = lipit de: *Le lit est contre le mur.*"
    }
   ],
+  "r": [
+   {
+    "id": "rt-decrire-maison",
+    "t": "scris",
+    "q": "<p>Completează: <em>La cuisine est ___ face du salon.</em> (vizavi)</p>",
+    "a": "en",
+    "tip": "text",
+    "e": "<em>La cuisine est <strong>en</strong> face du salon.</em>",
+    "titlu": "unde?",
+    "ind": "<em>___ face de</em> (vizavi de).",
+    "sec": "place"
+   }
+  ],
   "unit": "franceza-7-u9"
  },
  "decrire-monuments": {
@@ -69303,6 +73492,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Les vitraux* = vitraliile, ferestrele din sticlă colorată."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-decrire-monuments",
+    "t": "scris",
+    "q": "<p>În ce an a început construcția catedralei Notre-Dame de Paris? Doar anul.</p>",
+    "a": "1163",
+    "tip": "num",
+    "e": "<strong>1163</strong>, stil gotic.",
+    "titlu": "în ce an?",
+    "ind": "Secolul al XII-lea.",
+    "sec": "notredame"
    }
   ],
   "unit": "franceza-7-u8"
@@ -69516,6 +73718,19 @@ window.BANK = {
     "g": {
      "2": "*Fond* nu e aici capătul clasei, ci fundalul pe care se vede sau se aude ceva."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-defile-de-mode",
+    "t": "scris",
+    "q": "<p>Completează cu forma corectă a lui <em>blanc</em>: <em>Elle porte une chemise ___.</em></p>",
+    "a": "blanche",
+    "tip": "text",
+    "e": "<em>une chemise <strong>blanche</strong></em> (<em>blanc → blanche</em>).",
+    "titlu": "acordul culorii",
+    "ind": "<em>chemise</em> e feminin; <em>blanc</em> are un feminin neregulat.",
+    "sec": "portfolio"
    }
   ],
   "unit": "franceza-7-u4"
@@ -69757,6 +73972,19 @@ window.BANK = {
      "0": "Compară prețurile: scooterul costă mai puțin.",
      "3": "*Le moins* e superlativul, „cel mai puțin”. Aici compari două lucruri."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-degres-comparaison",
+    "t": "scris",
+    "q": "<p>Completează: <em>Le guépard est l'animal ___ rapide du monde.</em> (cel mai rapid)</p>",
+    "a": "le plus",
+    "tip": "text",
+    "e": "<em>le guépard</em> e masculin → <em><strong>le plus</strong> rapide</em>.",
+    "titlu": "superlativul",
+    "ind": "Superlativul relativ de superioritate: articol + <em>plus</em>.",
+    "sec": "absolu"
    }
   ],
   "unit": "franceza-7-u4"
@@ -70169,6 +74397,19 @@ window.BANK = {
     "g": "*Habille* începe cu h mut, deci *me* se poartă ca înaintea unei vocale."
    }
   ],
+  "r": [
+   {
+    "id": "rt-elision",
+    "t": "scris",
+    "q": "<p>Scrie cu articolul definit (singular): <em>école</em> (feminin).</p>",
+    "a": "l'école",
+    "tip": "text",
+    "e": "<strong><em>l'école</em></strong> (<em>la école</em> nu există).",
+    "titlu": "scrie corect",
+    "ind": "<em>École</em> începe cu o vocală (é), deci articolul se contractă.",
+    "sec": "h"
+   }
+  ],
   "unit": "franceza-7-u6"
  },
  "en-ville": {
@@ -70353,6 +74594,19 @@ window.BANK = {
     "q": "La final, clientul primește o confirmare.",
     "a": true,
     "e": "*Une confirmation* = dovada că rezervarea e făcută."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-en-ville",
+    "t": "scris",
+    "q": "<p>Vrei să cumperi medicamente. Completează: <em>Je vais à la ___.</em></p>",
+    "a": "pharmacie",
+    "tip": "text",
+    "e": "<em>Je vais à la <strong>pharmacie</strong>.</em>",
+    "titlu": "unde mergi?",
+    "ind": "Medicamente → ...",
+    "sec": "hotel"
    }
   ],
   "unit": "franceza-7-u8"
@@ -70551,6 +74805,19 @@ window.BANK = {
     "q": "Notezi numele magazinelor și cantitățile.",
     "a": true,
     "e": "Magazinele și cantitățile sunt informațiile care se cer la întrebări."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-evaluation-1-delf-a2",
+    "t": "scris",
+    "q": "<p>Cineva spune: <em>Je vais acheter du lait et du beurre.</em> La ce tip de magazin merge? (cu <em>la</em>)</p>",
+    "a": "la crémerie / crémerie",
+    "tip": "text",
+    "e": "<strong>la crémerie</strong>.",
+    "titlu": "magazinul",
+    "ind": "Lactate.",
+    "sec": "oral"
    }
   ],
   "unit": "franceza-7-u1"
@@ -71308,6 +75575,19 @@ window.BANK = {
     "e": "Depuis + prezent: Je fais ça depuis un an."
    }
   ],
+  "r": [
+   {
+    "id": "rt-experiences-en-cours",
+    "t": "scris",
+    "q": "<p>Răspunsul este <em>Parce que j'adore les animaux.</em> Care e cuvântul interogativ (un singur cuvânt) cu care începe întrebarea?</p>",
+    "a": "pourquoi",
+    "tip": "text",
+    "e": "Răspunsul cu <em>parce que</em> răspunde la <strong><em>Pourquoi</em></strong> tu fais ça ?",
+    "titlu": "ce întrebare?",
+    "ind": "<em>Parce que</em> introduce un motiv.",
+    "sec": "sentiments"
+   }
+  ],
   "unit": "franceza-7-u6"
  },
  "exprimer-intention": {
@@ -71521,6 +75801,19 @@ window.BANK = {
     "g": "„Mai devreme” e *plus tôt*. *Tard* seamănă cu „târziu”."
    }
   ],
+  "r": [
+   {
+    "id": "rt-exprimer-intention",
+    "t": "scris",
+    "q": "<p>Completează: <em>J'ai envie ___ écouter de la musique.</em></p>",
+    "a": "d'",
+    "tip": "text",
+    "e": "<em>écouter</em> începe cu vocală, deci <em>de</em> devine <strong><em>d'</em></strong>: <em>J'ai envie <strong>d'</strong>écouter…</em>",
+    "titlu": "de sau d'",
+    "ind": "Urmează un verb care începe cu vocală.",
+    "sec": "avenir"
+   }
+  ],
   "unit": "franceza-7-u5"
  },
  "exprimer-quantite": {
@@ -71720,6 +76013,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Une barquette de fraises* = o caserolă de căpșuni."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-exprimer-quantite",
+    "t": "scris",
+    "q": "<p>Completează: <em>Je prends ___ de jambon.</em> (o felie)</p>",
+    "a": "une tranche",
+    "tip": "text",
+    "e": "<em>Je prends <strong>une tranche</strong> de jambon.</em>",
+    "titlu": "cantitatea",
+    "ind": "Pentru un produs tăiat subțire.",
+    "sec": "liste"
    }
   ],
   "unit": "franceza-7-u1"
@@ -71958,6 +76264,19 @@ window.BANK = {
     "e": "Forme speciale, de învățat pe de rost."
    }
   ],
+  "r": [
+   {
+    "id": "rt-feminin-adjectifs",
+    "t": "scris",
+    "q": "<p>Pune la feminin: <em>Ma grand-mère est très (heureux) ___.</em></p>",
+    "a": "heureuse",
+    "tip": "text",
+    "e": "<em>heureux</em> → <strong><em>heureuse</em></strong> (-x → -se).",
+    "titlu": "femininul",
+    "ind": "Adjectivele în -eux fac femininul în -euse.",
+    "sec": "accord"
+   }
+  ],
   "unit": "franceza-7-u4"
  },
  "feminin-noms": {
@@ -72190,6 +76509,19 @@ window.BANK = {
     "g": "În română spui și „e o dansatoare”. În franceză, după *elle est*, meseria stă fără articol."
    }
   ],
+  "r": [
+   {
+    "id": "rt-feminin-noms",
+    "t": "scris",
+    "q": "<p>Scrie femininul: <em>Il est boulanger.</em> → <em>Elle est ___.</em></p>",
+    "a": "boulangère",
+    "tip": "text",
+    "e": "<em>boulanger</em> → <strong><em>boulangère</em></strong> (-er → -ère).",
+    "titlu": "femininul meseriei",
+    "ind": "Meseriile în -er fac femininul în -ère.",
+    "sec": "exercices"
+   }
+  ],
   "unit": "franceza-7-u5"
  },
  "fete-de-noel": {
@@ -72376,6 +76708,19 @@ window.BANK = {
     "q": "„La bûche de Noël” e un tort rulat.",
     "a": true,
     "e": "*La bûche* e un blat cu cremă, rulat ca să semene cu un buștean."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-fete-de-noel",
+    "t": "scris",
+    "q": "<p><em>On la met au sommet du sapin.</em> Cuvântul (cu <em>l'</em>): ?</p>",
+    "a": "l'étoile / étoile / une étoile",
+    "tip": "text",
+    "e": "<strong>L'étoile.</strong>",
+    "titlu": "cuvântul",
+    "ind": "Strălucește în vârful bradului.",
+    "sec": "menu"
    }
   ],
   "unit": "franceza-7-u3"
@@ -72570,6 +76915,19 @@ window.BANK = {
     "q": "„Les confettis” se aruncă la petrecere.",
     "a": true,
     "e": "*Lancer des confettis* = a arunca confetti."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-fetes-famille",
+    "t": "scris",
+    "q": "<p>Completează: <em>Il va ___ les bougies après avoir fait un vœu.</em> (a sufla)</p>",
+    "a": "souffler",
+    "tip": "text",
+    "e": "<em>Il va <strong>souffler</strong> les bougies.</em>",
+    "titlu": "verbul",
+    "ind": "La infinitiv, după <em>va</em>.",
+    "sec": "voeux"
    }
   ],
   "unit": "franceza-7-u3"
@@ -72801,6 +77159,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-futur-simple",
+    "t": "scris",
+    "q": "<p>Completează cu <em>avoir</em> la viitor: <em>Vous ___ un chien.</em></p>",
+    "a": "aurez",
+    "tip": "text",
+    "e": "<em>vous <strong>aurez</strong></em> (<em>j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront</em>).",
+    "titlu": "avoir la viitor",
+    "ind": "Viitorul lui <em>avoir</em> pornește de la <em>aur-</em>; la <em>vous</em> terminația e <em>-ez</em>.",
+    "sec": "projets"
+   }
+  ],
   "unit": "franceza-7-u5"
  },
  "gouts-de-france": {
@@ -72991,6 +77362,19 @@ window.BANK = {
     "q": "La test scrii ce cere manualul, chiar dacă știi că e legendă.",
     "a": true,
     "e": "La test răspunzi după manual; tu știi însă și adevărul."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-gouts-de-france",
+    "t": "scris",
+    "q": "<p>În ce an a intrat baghetă pe lista UNESCO a patrimoniului imaterial?</p>",
+    "a": "2022",
+    "tip": "num",
+    "e": "<strong>2022</strong>.",
+    "titlu": "anul",
+    "ind": "Are legătură cu <em>savoir-faire-ul</em> brutarilor.",
+    "sec": "baguette"
    }
   ],
   "unit": "franceza-7-u1"
@@ -73231,6 +77615,19 @@ window.BANK = {
     "e": "Ne → n' înainte de vocală (aime)."
    }
   ],
+  "r": [
+   {
+    "id": "rt-gouts-preferences",
+    "t": "scris",
+    "q": "<p>Completează cu forma corectă a verbului <em>préférer</em>: <em>Nous ___ le bleu.</em></p>",
+    "a": "préférons",
+    "tip": "text",
+    "e": "La <em>nous</em>, accentul devine é: <em>nous préf<strong>é</strong>rons</em>.",
+    "titlu": "verbul préférer",
+    "ind": "Atenție la accent: la <em>nous</em> și <em>vous</em> se schimbă.",
+    "sec": "article"
+   }
+  ],
   "unit": "franceza-7-u4"
  },
  "grands-magasins": {
@@ -73425,6 +77822,19 @@ window.BANK = {
     "q": "„Lunettes de soleil fumées” sunt un accesoriu tipic stilului Y2K.",
     "a": true,
     "e": "Ochelarii fumurii, moda anilor 2000."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-grands-magasins",
+    "t": "scris",
+    "q": "<p>Stilul <em>Y2K</em> e moda unui an. Care? (scrie anul)</p>",
+    "a": "2000",
+    "tip": "num",
+    "e": "<em>Y2K</em> = anul <strong>2000</strong>: jeans cu talie joasă, top scurt, mini-jupă.",
+    "titlu": "Y2K",
+    "ind": "Citește rândul <em>le style Y2K</em> din tabel.",
+    "sec": "styles"
    }
   ],
   "unit": "franceza-7-u4"
@@ -73640,6 +78050,19 @@ window.BANK = {
     "e": "*Cinéma, Paris, café*: accentul e mereu la sfârșit."
    }
   ],
+  "r": [
+   {
+    "id": "rt-j-adore-les-voyages",
+    "t": "scris",
+    "q": "<p>Completează: <em>Ils vont ___ musée.</em></p>",
+    "a": "au",
+    "tip": "text",
+    "e": "<em>Ils vont <strong>au</strong> musée.</em>",
+    "titlu": "ce formă?",
+    "ind": "<em>à + le</em>.",
+    "sec": "controle"
+   }
+  ],
   "unit": "franceza-7-u8"
  },
  "legumes-fruits": {
@@ -73835,6 +78258,19 @@ window.BANK = {
     "a": true,
     "e": "Excepție cu *-x*: *un chou, des choux*.",
     "g": "Regula generală e *-s*, dar *chou* face parte dintre excepții, ca *bijou*."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-legumes-fruits",
+    "t": "scris",
+    "q": "<p><em>Le chou</em> la plural (cu articolul <em>des</em>):</p>",
+    "a": "des choux",
+    "tip": "text",
+    "e": "<strong>des choux</strong>.",
+    "titlu": "pluralul",
+    "ind": "Cuvintele în <strong>-ou</strong> de aici (chou) fac pluralul în <strong>-x</strong>.",
+    "sec": "fruits"
    }
   ],
   "unit": "franceza-7-u1"
@@ -74049,6 +78485,19 @@ window.BANK = {
     "e": "*Il assortit une cravate à son costume noir.* Cravata merge cu costumul."
    }
   ],
+  "r": [
+   {
+    "id": "rt-les-accessoires",
+    "t": "scris",
+    "q": "<p>Care e intrusul? <em>écharpe – gants – bonnet – sandales</em></p>",
+    "a": "sandales / les sandales",
+    "tip": "text",
+    "e": "<strong><em>sandales</em></strong>: fularul, mănușile și căciula sunt pentru iarnă; sandalele sunt pentru vară.",
+    "titlu": "intrusul",
+    "ind": "Trei dintre ele le porți iarna, pe frig.",
+    "sec": "decrire"
+   }
+  ],
   "unit": "franceza-7-u4"
  },
  "les-vetements": {
@@ -74259,6 +78708,19 @@ window.BANK = {
     "g": {
      "1": "În română spui „jeanși”, dar geaca e *un blouson* sau *une veste en jean*."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-les-vetements",
+    "t": "scris",
+    "q": "<p>Completează: <em>Je vais à la plage : je mets mon ___ de bain.</em></p>",
+    "a": "maillot",
+    "tip": "text",
+    "e": "<em>Je mets mon <strong>maillot</strong> de bain.</em>",
+    "titlu": "la plajă",
+    "ind": "Începe cu <em>mail-</em> și îl porți la înot.",
+    "sec": "occasions"
    }
   ],
   "unit": "franceza-7-u4"
@@ -74475,6 +78937,19 @@ window.BANK = {
     "a": false,
     "e": "*Livres* începe cu o consoană, deci *-s* din *les* rămâne mut.",
     "g": "Legătura cere o vocală după *les*. *Livres* începe cu *l*."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-liaison",
+    "t": "scris",
+    "q": "<p>În <em>mon petit ami</em>, ce sunet se aude între <em>petit</em> și <em>ami</em>? Scrie litera sunetului: <strong>t</strong>, <strong>z</strong> sau <strong>n</strong>.</p>",
+    "a": "t",
+    "tip": "text",
+    "e": "<strong>/t/</strong>: <em>mon peti-t-ami</em>.",
+    "titlu": "ce sunet?",
+    "ind": "Uită-te la ultima literă din <em>petit</em>: singură nu se aude.",
+    "sec": "pratique"
    }
   ],
   "unit": "franceza-7-u7"
@@ -75169,6 +79644,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Un ascenseur* = un lift."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-lire-eiffel",
+    "t": "scris",
+    "q": "<p>Pentru ce expoziție universală a fost construit turnul? Scrie anul.</p>",
+    "a": "1889",
+    "tip": "num",
+    "e": "<strong>1889</strong>.",
+    "titlu": "în ce an?",
+    "ind": "Prima frază a mamei.",
+    "sec": "texte-a"
    }
   ],
   "unit": "franceza-7-u8"
@@ -76113,6 +80601,19 @@ window.BANK = {
     "e": "*Après l'école* = după școală."
    }
   ],
+  "r": [
+   {
+    "id": "rt-ma-journee",
+    "t": "scris",
+    "q": "<p>Completează: <em>Mes parents ___ du café le matin.</em></p>",
+    "a": "boivent",
+    "tip": "text",
+    "e": "<em>Mes parents <strong>boivent</strong> du café.</em>",
+    "titlu": "boire",
+    "ind": "<em>Mes parents</em> = <em>ils</em>.",
+    "sec": "controle"
+   }
+  ],
   "unit": "franceza-7-u2"
  },
  "mes-vacances-a-la-campagne": {
@@ -76325,6 +80826,19 @@ window.BANK = {
     "e": "*Un potager* = grădina de legume; livada e *un verger*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-mes-vacances-a-la-campagne",
+    "t": "scris",
+    "q": "<p>Pune la trecut: <em>Elle écrit une lettre.</em> → <em>Elle a ___ une lettre.</em></p>",
+    "a": "écrit",
+    "tip": "text",
+    "e": "<em>Elle a <strong>écrit</strong> une lettre.</em>",
+    "titlu": "participiul",
+    "ind": "<em>Écrire</em> → participiu neregulat.",
+    "sec": "controle"
+   }
+  ],
   "unit": "franceza-7-u7"
  },
  "meteo": {
@@ -76519,6 +81033,19 @@ window.BANK = {
     "q": "Despre temperaturi spui „elles montent” sau „elles baissent”.",
     "a": true,
     "e": "*Les températures montent* = cresc; *elles baissent* = scad."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-meteo",
+    "t": "scris",
+    "q": "<p>Completează: <em>Il fait ___ en été.</em> (cald)</p>",
+    "a": "chaud",
+    "tip": "text",
+    "e": "<em>Il fait <strong>chaud</strong> en été.</em>",
+    "titlu": "ce vreme?",
+    "ind": "Vara e …",
+    "sec": "bulletin"
    }
   ],
   "unit": "franceza-7-u9"
@@ -76722,6 +81249,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Une branche* = o ramură."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-milieux-naturels",
+    "t": "scris",
+    "q": "<p><em>C'est un grand arbre toujours vert.</em> (toujours vert = mereu verde). Care e arborele, între <em>le chêne, le bouleau, le pin</em>?</p>",
+    "a": "pin / le pin",
+    "tip": "text",
+    "e": "<em>C'est <strong>le pin</strong></em> (rămâne verde tot anul). Stejarul face ghinde, iar mesteacănul are scoarța albă.",
+    "titlu": "ce e?",
+    "ind": "Arborele cu ace care nu-și pierde frunzele iarna.",
+    "sec": "foret"
    }
   ],
   "unit": "franceza-7-u6"
@@ -76944,6 +81484,19 @@ window.BANK = {
     "e": "*Gentil → gentille*: *l* se dublează."
    }
   ],
+  "r": [
+   {
+    "id": "rt-mise-en-route",
+    "t": "scris",
+    "q": "<p>Completează: <em>Je ___ avec toi à l'école.</em> (<em>venir</em>, la <em>je</em>)</p>",
+    "a": "viens",
+    "tip": "text",
+    "e": "<em>Je <strong>viens</strong> avec toi à l'école.</em>",
+    "titlu": "ce formă?",
+    "ind": "<em>Venir</em> la <em>je</em>: ...",
+    "sec": "controle"
+   }
+  ],
   "unit": "franceza-7-u9"
  },
  "moments-journee": {
@@ -77143,6 +81696,19 @@ window.BANK = {
     "q": "Spui „à minuit”.",
     "a": true,
     "e": "*À midi, à minuit*: fără articol."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-moments-journee",
+    "t": "scris",
+    "q": "<p>Completează: <em>Je rentre à la maison ___ les cours, à 14 h 30.</em> (după)</p>",
+    "a": "après",
+    "tip": "text",
+    "e": "<em>Je rentre <strong>après</strong> les cours.</em>",
+    "titlu": "avant, après, vers",
+    "ind": "După = opusul lui <em>avant</em>.",
+    "sec": "pratique"
    }
   ],
   "unit": "franceza-7-u2"
@@ -77359,6 +81925,19 @@ window.BANK = {
     ],
     "a": 1,
     "e": "Le plus original / amusant / utile."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-mon-appli-video",
+    "t": "scris",
+    "q": "<p>Completează: <em>Cette appli permet ___ regarder des films.</em></p>",
+    "a": "de",
+    "tip": "text",
+    "e": "<em>permettre <strong>de</strong></em> + infinitiv: <em>Cette appli permet <strong>de</strong> regarder des films.</em>",
+    "titlu": "servir à sau permettre de",
+    "ind": "<em>permettre</em> cere mereu aceeași prepoziție înaintea infinitivului.",
+    "sec": "etapes"
    }
   ],
   "unit": "franceza-7-u5"
@@ -77582,6 +82161,19 @@ window.BANK = {
     "e": "*Cent* = 100: *cent euros*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-nombres-60-100",
+    "t": "scris",
+    "q": "<p>Scrie cu cifre numărul <em>quatre-vingt-quinze</em>.</p>",
+    "a": "95",
+    "tip": "num",
+    "e": "80 + 15 = <strong>95</strong>.",
+    "titlu": "cifre",
+    "ind": "4×20 = 80; 80 + 15.",
+    "sec": "pratique"
+   }
+  ],
   "unit": "franceza-7-u3"
  },
  "nos-amis-les-animaux": {
@@ -77796,6 +82388,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Le 4 octobre*, ziua Sfântului Francisc din Assisi."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-nos-amis-les-animaux",
+    "t": "scris",
+    "q": "<p>Completează: <em>Elles ___ nager.</em> (a ști)</p>",
+    "a": "savent",
+    "tip": "text",
+    "e": "<em>Elles <strong>savent</strong> nager.</em> (<em>ils / elles savent</em>).",
+    "titlu": "savoir",
+    "ind": "La <em>ils / elles</em> terminația este <em>-ent</em> (nu se aude).",
+    "sec": "test"
    }
   ],
   "unit": "franceza-7-u6"
@@ -78014,6 +82619,19 @@ window.BANK = {
     "q": "Pâinea tradițională franceză: decret 1993.",
     "a": true,
     "e": "Decretul din 1993 spune cum se face *le pain de tradition française*."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-on-fait-les-courses",
+    "t": "scris",
+    "q": "<p>Completează: <em>Nous ___ payer à la caisse.</em></p>",
+    "a": "devons",
+    "tip": "text",
+    "e": "<em>Nous <strong>devons</strong> payer à la caisse.</em>",
+    "titlu": "devoir",
+    "ind": "Cu <em>nous</em>: terminația -ons.",
+    "sec": "controle"
    }
   ],
   "unit": "franceza-7-u1"
@@ -78235,6 +82853,19 @@ window.BANK = {
     "e": "*La bûche* e un blat cu cremă, rulat ca un buștean."
    }
   ],
+  "r": [
+   {
+    "id": "rt-on-va-faire-la-fete",
+    "t": "scris",
+    "q": "<p>Scrie cu cifre: <em>quatre-vingt-treize</em>.</p>",
+    "a": "93",
+    "tip": "num",
+    "e": "<strong>93</strong>.",
+    "titlu": "numărul",
+    "ind": "80 + 13.",
+    "sec": "controle"
+   }
+  ],
   "unit": "franceza-7-u3"
  },
  "ordinateur-internet": {
@@ -78445,6 +83076,19 @@ window.BANK = {
      ]
     ],
     "e": "Il / Elle sert à + infinitiv."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-ordinateur-internet",
+    "t": "scris",
+    "q": "<p>Completează: <em>La clé USB sert à ___ l'information.</em></p>",
+    "a": "stocker",
+    "tip": "text",
+    "e": "<em>La clé USB sert à <strong>stocker</strong> l'information.</em>",
+    "titlu": "à quoi ça sert ?",
+    "ind": "Verbul înseamnă „a păstra datele”.",
+    "sec": "courriel"
    }
   ],
   "unit": "franceza-7-u5"
@@ -78666,6 +83310,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-parler-de-mode",
+    "t": "scris",
+    "q": "<p>Completează cu un cuvânt din <em>ne … jamais</em>: <em>Je ne mets ___ de cravate.</em> (niciodată)</p>",
+    "a": "jamais",
+    "tip": "text",
+    "e": "<em>Je ne mets <strong>jamais</strong> de cravate.</em>",
+    "titlu": "adverbul",
+    "ind": "Perechea lui <em>ne</em> în „niciodată”.",
+    "sec": "exprimer"
+   }
+  ],
   "unit": "franceza-7-u4"
  },
  "parler-passe": {
@@ -78867,6 +83524,19 @@ window.BANK = {
     "q": "„J'ai vu” e la trecut.",
     "a": true,
     "e": "*J'ai vu* = am văzut. E *passé composé*."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-parler-passe",
+    "t": "scris",
+    "q": "<p>Completează: <em>___ , j'ai fini mes devoirs.</em> (la sfârșit, în sfârșit)</p>",
+    "a": "Enfin / enfin",
+    "tip": "text",
+    "e": "<em><strong>Enfin</strong>, j'ai fini mes devoirs.</em>",
+    "titlu": "cuvântul",
+    "ind": "Se folosește la sfârșitul unei povestiri.",
+    "sec": "questions"
    }
   ],
   "unit": "franceza-7-u7"
@@ -79091,6 +83761,19 @@ window.BANK = {
     "e": "*Danser → dansé, visiter → visité, manger → mangé*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-passe-compose-avoir",
+    "t": "scris",
+    "q": "<p>Completează: <em>Nous avons ___ un bon film.</em> (voir)</p>",
+    "a": "vu",
+    "tip": "text",
+    "e": "<em>Nous avons <strong>vu</strong> un bon film.</em>",
+    "titlu": "participiul",
+    "ind": "Participiu neregulat din tabel.",
+    "sec": "irreguliers"
+   }
+  ],
   "unit": "franceza-7-u7"
  },
  "pluriel-noms": {
@@ -79306,6 +83989,19 @@ window.BANK = {
     "a": false,
     "e": "*Un nez → des nez*: cuvintele în *-z* nu se schimbă.",
     "g": "Cuvintele în *-s, -x, -z* au deja o consoană de plural și nu mai primesc nimic."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pluriel-noms",
+    "t": "scris",
+    "q": "<p>Pune la plural: <em>un journal</em> → <em>des ___</em></p>",
+    "a": "journaux",
+    "tip": "text",
+    "e": "<em>journal</em> → <strong><em>journaux</em></strong> (-al → -aux; nu e printre excepții).",
+    "titlu": "pluralul",
+    "ind": "Cuvintele în -al fac de obicei pluralul în -aux.",
+    "sec": "exercices"
    }
   ],
   "unit": "franceza-7-u5"
@@ -79526,6 +84222,19 @@ window.BANK = {
     "e": "Poster = a posta."
    }
   ],
+  "r": [
+   {
+    "id": "rt-portable-textos",
+    "t": "scris",
+    "q": "<p>Ce cuvânt standard ascunde abrevierea <em>pk</em> (<em>pk tu pleures ?</em>)?</p>",
+    "a": "pourquoi",
+    "tip": "text",
+    "e": "<em>pk</em> = <strong><em>pourquoi</em></strong> (de ce): <em>Pourquoi tu pleures ?</em>",
+    "titlu": "decodează SMS-ul",
+    "ind": "E un cuvânt de întrebare: „de ce?”.",
+    "sec": "textos"
+   }
+  ],
   "unit": "franceza-7-u5"
  },
  "portrait-physique": {
@@ -79718,6 +84427,19 @@ window.BANK = {
     "q": "„Grand” are femininul „grande”.",
     "a": true,
     "e": "*Grand → grande*: + *e*."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-portrait-physique",
+    "t": "scris",
+    "q": "<p>Completează: <em>Il a les yeux ___.</em> (vert, la plural)</p>",
+    "a": "verts",
+    "tip": "text",
+    "e": "<em>Il a les yeux <strong>verts</strong>.</em>",
+    "titlu": "acord",
+    "ind": "<em>Yeux</em> e plural.",
+    "sec": "questions"
    }
   ],
   "unit": "franceza-7-u9"
@@ -79939,6 +84661,19 @@ window.BANK = {
     "a": true,
     "e": "*Cet* stă înaintea unui masculin care începe cu vocală sau h mut: *cet arbre, cet hôtel*.",
     "g": "*Cet* se aude ca *cette*, dar e masculin: *cet ami*."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-possessifs-demonstratifs",
+    "t": "scris",
+    "q": "<p>Completează: <em>___ école est grande.</em></p>",
+    "a": "Cette / cette",
+    "tip": "text",
+    "e": "<em><strong>Cette</strong> école est grande.</em>",
+    "titlu": "ce, cet, cette sau ces?",
+    "ind": "<em>École</em> e feminin.",
+    "sec": "demonstratifs"
    }
   ],
   "unit": "franceza-7-u9"
@@ -80165,6 +84900,19 @@ window.BANK = {
     "g": "*Vas* merge cu *tu*. La *ils*, verbul *aller* are altă formă."
    }
   ],
+  "r": [
+   {
+    "id": "rt-present-verbes",
+    "t": "scris",
+    "q": "<p>Completează: <em>Tu ___ les animaux de la ferme.</em> (<em>nourrir</em>, grupa a II-a, la <em>tu</em>)</p>",
+    "a": "nourris",
+    "tip": "text",
+    "e": "<em>Tu <strong>nourris</strong> les animaux.</em>",
+    "titlu": "ce formă?",
+    "ind": "Grupa a II-a la <em>tu</em>: <em>-is</em>.",
+    "sec": "irreguliers"
+   }
+  ],
   "unit": "franceza-7-u9"
  },
  "presenter-famille": {
@@ -80366,6 +85114,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-presenter-famille",
+    "t": "scris",
+    "q": "<p>„La fille de ma tante” este… (un cuvânt, cu <em>ma</em>)</p>",
+    "a": "cousine / ma cousine",
+    "tip": "text",
+    "e": "<strong>Ma cousine.</strong>",
+    "titlu": "care rudă?",
+    "ind": "Fiica mătușii tale.",
+    "sec": "portraits"
+   }
+  ],
   "unit": "franceza-7-u9"
  },
  "projet-carnet": {
@@ -80553,6 +85314,19 @@ window.BANK = {
     "e": "*Un horaire* = un program."
    }
   ],
+  "r": [
+   {
+    "id": "rt-projet-carnet",
+    "t": "scris",
+    "q": "<p>Completează: <em>Nous allons ___ des photos devant la tour.</em> (verbul „a face poze”, la infinitiv)</p>",
+    "a": "prendre / faire",
+    "tip": "text",
+    "e": "<em>Nous allons <strong>prendre</strong> des photos.</em>",
+    "titlu": "ce verb?",
+    "ind": "Verbul din lecția „voyage et tourisme”.",
+    "sec": "modele"
+   }
+  ],
   "unit": "franceza-7-u8"
  },
  "projet-depliant": {
@@ -80728,6 +85502,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Menacé d'extinction* = amenințat cu dispariția."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-projet-depliant",
+    "t": "scris",
+    "q": "<p>Completează: <em>En classe, on crée un ___ publicitaire pour promouvoir le zoo.</em> (pliantul)</p>",
+    "a": "dépliant / depliant",
+    "tip": "text",
+    "e": "<em>un <strong>dépliant</strong> publicitaire</em>.",
+    "titlu": "cum se numește?",
+    "ind": "Cuvântul din titlul lecției.",
+    "sec": "etapes"
    }
   ],
   "unit": "franceza-7-u6"
@@ -80922,6 +85709,19 @@ window.BANK = {
     "e": "*La couverture* = coperta (înseamnă și pătura!)."
    }
   ],
+  "r": [
+   {
+    "id": "rt-projet-livret",
+    "t": "scris",
+    "q": "<p>Completează: <em>On ajoute ___ lait peu à peu.</em> (articol partitiv, masculin)</p>",
+    "a": "du",
+    "tip": "text",
+    "e": "<em>On ajoute <strong>du</strong> lait peu à peu.</em>",
+    "titlu": "ingredientul",
+    "ind": "<em>Lait</em> e masculin.",
+    "sec": "projet"
+   }
+  ],
   "unit": "franceza-7-u3"
  },
  "projet-menu": {
@@ -81113,6 +85913,19 @@ window.BANK = {
     "e": "Comparați listele și vedeți ce feluri apar la mai mulți."
    }
   ],
+  "r": [
+   {
+    "id": "rt-projet-menu",
+    "t": "scris",
+    "q": "<p>Completează: <em>Pour la tarte, on utilise ___ farine.</em> (feminin)</p>",
+    "a": "de la",
+    "tip": "text",
+    "e": "<em>Pour la tarte, on utilise <strong>de la</strong> farine.</em>",
+    "titlu": "partitivul",
+    "ind": "Farine = feminin.",
+    "sec": "top5"
+   }
+  ],
   "unit": "franceza-7-u2"
  },
  "projet-region": {
@@ -81295,6 +86108,19 @@ window.BANK = {
     "g": {
      "1": "*Une* arată genul: *un* ar fi masculin."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-projet-region",
+    "t": "scris",
+    "q": "<p>Completează: <em>La Transylvanie est ___ au centre de la Roumanie.</em> (situată, feminin)</p>",
+    "a": "située",
+    "tip": "text",
+    "e": "<em>La Transylvanie est <strong>située</strong> au centre de la Roumanie.</em>",
+    "titlu": "cuvântul",
+    "ind": "Participiu feminin singular.",
+    "sec": "infos"
    }
   ],
   "unit": "franceza-7-u7"
@@ -81489,6 +86315,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*J'explore Internet* = caut pe internet."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-projet-specialite",
+    "t": "scris",
+    "q": "<p>Completează: <em>Pour la salade, on utilise ___ huile.</em> (ulei, feminin)</p>",
+    "a": "de l'",
+    "tip": "text",
+    "e": "<em>Pour la salade, on utilise <strong>de l'</strong>huile.</em>",
+    "titlu": "partitivul",
+    "ind": "<em>Huile</em> începe cu vocală.",
+    "sec": "modele"
    }
   ],
   "unit": "franceza-7-u1"
@@ -81706,6 +86545,19 @@ window.BANK = {
     "e": "*Les* înlocuiește orice plural, masculin sau feminin: *mes amis, mes amies → les*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronom-cod",
+    "t": "scris",
+    "q": "<p><em>Tu écoutes cette interview ?</em> Răspunde negativ cu un pronume: <em>Non, je ne ___ écoute pas.</em></p>",
+    "a": "l'",
+    "tip": "text",
+    "e": "<em>Non, je ne <strong>l'</strong>écoute pas.</em>",
+    "titlu": "pronumele",
+    "ind": "<em>Interview</em> e feminin, singular; <em>l'</em> înaintea vocalei.",
+    "sec": "pratique"
+   }
+  ],
   "unit": "franceza-7-u3"
  },
  "pronom-neutre": {
@@ -81914,6 +86766,19 @@ window.BANK = {
      "2": "*C'* se pune înaintea unei vocale. *N'* începe cu consoană.",
      "3": "*Ceux* înseamnă „cei” și cere pluralul. Aici e *n'est*."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pronom-neutre",
+    "t": "scris",
+    "q": "<p>Completează: <em>___ qui me plaît, c'est la danse.</em> (un cuvânt)</p>",
+    "a": "Ce / ce",
+    "tip": "text",
+    "e": "<em><strong>Ce</strong> qui me plaît, c'est la danse.</em>",
+    "titlu": "ce, c' sau ça ?",
+    "ind": "Înainte de „qui”.",
+    "sec": "ce"
    }
   ],
   "unit": "franceza-7-u8"
@@ -82139,6 +87004,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronom-quoi",
+    "t": "scris",
+    "q": "<p>Completează: <em>___ quoi écris-tu ? – J'écris avec un crayon.</em> (un singur cuvânt, prepoziția)</p>",
+    "a": "avec",
+    "tip": "text",
+    "e": "<em><strong>Avec</strong> quoi écris-tu ?</em> – prepoziția din răspuns se repetă în întrebare.",
+    "titlu": "prepoziția",
+    "ind": "Uită-te la prima prepoziție din răspuns, după <em>J'écris</em>.",
+    "sec": "prepositions"
+   }
+  ],
   "unit": "franceza-7-u6"
  },
  "pronoms-indefinis": {
@@ -82360,6 +87238,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronoms-indefinis",
+    "t": "scris",
+    "q": "<p>Completează: <em>Tu regardes quelque chose ? – Non, je ne regarde ___.</em></p>",
+    "a": "rien",
+    "tip": "text",
+    "e": "<em>Non, je ne regarde <strong>rien</strong>.</em> (<em>Quelque chose</em> → <em>rien</em>.)",
+    "titlu": "personne sau rien?",
+    "ind": "<em>Quelque chose</em> (un lucru) → negativul este cuvântul pentru „nimic”.",
+    "sec": "exercices"
+   }
+  ],
   "unit": "franceza-7-u6"
  },
  "raconter-journee": {
@@ -82558,6 +87449,19 @@ window.BANK = {
     "e": "*D'abord, puis, ensuite, enfin*: *enfin* e ultimul."
    }
   ],
+  "r": [
+   {
+    "id": "rt-raconter-journee",
+    "t": "scris",
+    "q": "<p>Completează: <em>Théo dîne en famille ___ 19 h 30.</em> (la)</p>",
+    "a": "à",
+    "tip": "text",
+    "e": "<em>Théo dîne en famille <strong>à</strong> 19 h 30.</em>",
+    "titlu": "agenda",
+    "ind": "O oră fixă.",
+    "sec": "ordre"
+   }
+  ],
   "unit": "franceza-7-u2"
  },
  "repas-de-noel": {
@@ -82742,6 +87646,19 @@ window.BANK = {
     "e": "*Une cheminée* = un șemineu."
    }
   ],
+  "r": [
+   {
+    "id": "rt-repas-de-noel",
+    "t": "scris",
+    "q": "<p>Melomakarona sunt prăjituri de Crăciun din ce țară? (în română)</p>",
+    "a": "Grecia",
+    "tip": "text",
+    "e": "<strong>Grecia</strong>.",
+    "titlu": "țara",
+    "ind": "E țara cu Atena.",
+    "sec": "monde"
+   }
+  ],
   "unit": "franceza-7-u3"
  },
  "repas-en-france": {
@@ -82916,6 +87833,19 @@ window.BANK = {
     "q": "Obiceiurile alimentare diferă de la familie la familie.",
     "a": true,
     "e": "Manualul arată o tendință. Fiecare familie are obiceiurile ei."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-repas-en-france",
+    "t": "scris",
+    "q": "<p>În ce categorie intră <em>du chocolat chaud</em> ? (două cuvinte: ex. „une boisson …”)</p>",
+    "a": "une boisson chaude / boisson chaude",
+    "tip": "text",
+    "e": "<strong>une boisson chaude</strong>.",
+    "titlu": "categoria",
+    "ind": "E o băutură și e fierbinte.",
+    "sec": "repas"
    }
   ],
   "unit": "franceza-7-u2"
@@ -83113,6 +88043,19 @@ window.BANK = {
     "e": "*L'entrée* ascunde genul; *une entrée* îl arată: feminin."
    }
   ],
+  "r": [
+   {
+    "id": "rt-repas-journee",
+    "t": "scris",
+    "q": "<p>La ce parte a meniului pui <em>une salade verte</em> ? (un cuvânt, fără articol)</p>",
+    "a": "entrée / l'entrée / une entrée",
+    "tip": "text",
+    "e": "<em>Une salade verte</em> e o <strong>entrée</strong>.",
+    "titlu": "partea meniului",
+    "ind": "Se mănâncă înaintea felului principal.",
+    "sec": "menu"
+   }
+  ],
   "unit": "franceza-7-u2"
  },
  "se-presenter": {
@@ -83303,6 +88246,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "*Le dimanche matin* = duminica dimineața."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-se-presenter",
+    "t": "scris",
+    "q": "<p>Completează: <em>Nous ___ 12 ans.</em> (<em>avoir</em>, la <em>nous</em>)</p>",
+    "a": "avons",
+    "tip": "text",
+    "e": "<em>Nous <strong>avons</strong> 12 ans.</em>",
+    "titlu": "ce verb?",
+    "ind": "<em>Avoir</em>: <em>j'ai, tu as, il a, nous …</em>",
+    "sec": "loisirs"
    }
   ],
   "unit": "franceza-7-u9"
@@ -83503,6 +88459,19 @@ window.BANK = {
     "g": {
      "2": "Lângă e *à côté de*. *Face* înseamnă față: stau față în față."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-sorienter",
+    "t": "scris",
+    "q": "<p>Completează: <em>Vous ___ le boulevard, puis vous tournez à gauche.</em> (a traversa, la forma cu <em>vous</em>)</p>",
+    "a": "traversez",
+    "tip": "text",
+    "e": "<em>Vous <strong>traversez</strong> le boulevard.</em>",
+    "titlu": "ce verb?",
+    "ind": "<em>Traverser</em> e de grupa I: ce terminație are la <em>vous</em>?",
+    "sec": "indiquer"
    }
   ],
   "unit": "franceza-7-u8"
@@ -83915,6 +88884,19 @@ window.BANK = {
     "e": "*Nous buvons, vous buvez*, dar *ils boivent*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-verbe-boire",
+    "t": "scris",
+    "q": "<p>Completează: <em>Nous ___ de l'eau fraîche.</em></p>",
+    "a": "buvons",
+    "tip": "text",
+    "e": "<em>Nous <strong>buvons</strong> de l'eau fraîche.</em>",
+    "titlu": "forma verbului",
+    "ind": "Cu <em>nous</em>, tulpina e <em>buv-</em>.",
+    "sec": "pratique"
+   }
+  ],
   "unit": "franceza-7-u2"
  },
  "verbe-devoir": {
@@ -84136,6 +89118,19 @@ window.BANK = {
     "a": false,
     "e": "*Vous devez*, cu *-ez*. *Devons* merge cu *nous*.",
     "g": "*Nous devons*, dar la *vous* terminația e alta."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-verbe-devoir",
+    "t": "scris",
+    "q": "<p>Completează: <em>Nous ___ acheter du lait.</em></p>",
+    "a": "devons",
+    "tip": "text",
+    "e": "<em>Nous <strong>devons</strong> acheter du lait.</em>",
+    "titlu": "forma verbului",
+    "ind": "<em>Nous</em> → terminația -ons.",
+    "sec": "exercices"
    }
   ],
   "unit": "franceza-7-u1"
@@ -84360,6 +89355,19 @@ window.BANK = {
     "e": "*Dire* = a spune: *dire la vérité*."
    }
   ],
+  "r": [
+   {
+    "id": "rt-verbe-dire",
+    "t": "scris",
+    "q": "<p>Completează: <em>Vous ne ___ jamais non.</em></p>",
+    "a": "dites",
+    "tip": "text",
+    "e": "<em>Vous ne <strong>dites</strong> jamais non.</em>",
+    "titlu": "forma",
+    "ind": "Cu <em>vous</em>: terminația -tes.",
+    "sec": "pratique"
+   }
+  ],
   "unit": "franceza-7-u7"
  },
  "verbe-mettre": {
@@ -84577,6 +89585,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-verbe-mettre",
+    "t": "scris",
+    "q": "<p>Completează cu <em>mettre</em> la prezent: <em>Vous ___ la table.</em></p>",
+    "a": "mettez",
+    "tip": "text",
+    "e": "<em>vous <strong>mettez</strong></em> (<em>je mets, tu mets, il met, nous mettons, vous mettez, ils mettent</em>).",
+    "titlu": "mettre",
+    "ind": "La <em>vous</em>, terminația prezentului e <em>-ez</em>.",
+    "sec": "sens"
+   }
+  ],
   "unit": "franceza-7-u4"
  },
  "verbe-pouvoir": {
@@ -84789,6 +89810,19 @@ window.BANK = {
      "2": "Lipsește subiectul.",
      "3": "*Peut* merge cu *il*. Subiectul e *je*."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-verbe-pouvoir",
+    "t": "scris",
+    "q": "<p>Completează cu <em>pouvoir</em> la prezent: <em>Nous ___ venir demain.</em></p>",
+    "a": "pouvons",
+    "tip": "text",
+    "e": "<em>nous <strong>pouvons</strong></em> (<em>je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent</em>).",
+    "titlu": "pouvoir",
+    "ind": "La <em>nous</em>, terminația e <em>-ons</em>.",
+    "sec": "formes"
    }
   ],
   "unit": "franceza-7-u5"
@@ -85024,6 +90058,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-verbe-savoir",
+    "t": "scris",
+    "q": "<p>Completează: <em>Nous ___ que vous avez besoin d'aide.</em></p>",
+    "a": "savons",
+    "tip": "text",
+    "e": "<em>Nous <strong>savons</strong> que vous avez besoin d'aide.</em> (<em>nous savons</em>).",
+    "titlu": "savoir",
+    "ind": "La <em>nous</em> verbele din prezent au terminația <em>-ons</em>.",
+    "sec": "conjugaison"
+   }
+  ],
   "unit": "franceza-7-u6"
  },
  "verbe-voir": {
@@ -85242,6 +90289,19 @@ window.BANK = {
     "q": "„Vois-tu ?” este o întrebare.",
     "a": true,
     "e": "*Vois-tu ?* = vezi? Verbul e înaintea subiectului."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-verbe-voir",
+    "t": "scris",
+    "q": "<p>Completează: <em>Ils ___ beaucoup de spectacles.</em> (voir)</p>",
+    "a": "voient",
+    "tip": "text",
+    "e": "<em>Ils <strong>voient</strong> beaucoup de spectacles.</em>",
+    "titlu": "ce formă?",
+    "ind": "Pentru <em>ils / elles</em>: terminația <em>-ent</em>.",
+    "sec": "conjugaison"
    }
   ],
   "unit": "franceza-7-u8"
@@ -85466,6 +90526,19 @@ window.BANK = {
     "e": "*Veux-tu venir ?* = vrei să vii? Verbul e înaintea subiectului."
    }
   ],
+  "r": [
+   {
+    "id": "rt-verbe-vouloir",
+    "t": "scris",
+    "q": "<p>Completează: <em>Mes amis ___ chanter à la fête.</em></p>",
+    "a": "veulent",
+    "tip": "text",
+    "e": "<em>Mes amis <strong>veulent</strong> chanter à la fête.</em>",
+    "titlu": "forma",
+    "ind": "<em>Mes amis</em> = <em>ils</em>.",
+    "sec": "pratique"
+   }
+  ],
   "unit": "franceza-7-u3"
  },
  "verbes-pronominaux": {
@@ -85688,6 +90761,19 @@ window.BANK = {
     "e": "*Je me lève, tu te laves*: pronumele e mereu între subiect și verb."
    }
   ],
+  "r": [
+   {
+    "id": "rt-verbes-pronominaux",
+    "t": "scris",
+    "q": "<p>Completează: <em>Tu ___ promènes dans le parc.</em></p>",
+    "a": "te",
+    "tip": "text",
+    "e": "<em>Tu <strong>te</strong> promènes dans le parc.</em>",
+    "titlu": "pronumele",
+    "ind": "<em>Je me, tu …, il se</em>.",
+    "sec": "pratique"
+   }
+  ],
   "unit": "franceza-7-u2"
  },
  "village-prefere": {
@@ -85865,6 +90951,19 @@ window.BANK = {
     "q": "Bergheim are ziduri medievale păstrate.",
     "a": true,
     "e": "*Les remparts* = zidurile vechi de apărare."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-village-prefere",
+    "t": "scris",
+    "q": "<p>Care sat din Alsacia a câștigat în 2022? Un cuvânt.</p>",
+    "a": "Bergheim",
+    "tip": "text",
+    "e": "<strong>Bergheim.</strong>",
+    "titlu": "care sat?",
+    "ind": "Are vii și zid medieval.",
+    "sec": "gagnants"
    }
   ],
   "unit": "franceza-7-u7"
@@ -86451,6 +91550,19 @@ window.BANK = {
     "e": "*Observer* = a privi cu atenție. La *observatoire* privești stelele."
    }
   ],
+  "r": [
+   {
+    "id": "rt-voyage-tourisme",
+    "t": "scris",
+    "q": "<p>Completează: <em>Nous ___ les bagages avant le départ.</em> (a pregăti, la <em>nous</em>)</p>",
+    "a": "préparons",
+    "tip": "text",
+    "e": "<em>Nous <strong>préparons</strong> les bagages.</em>",
+    "titlu": "ce verb?",
+    "ind": "<em>Préparer</em> e de grupa I: ce terminație are la <em>nous</em>?",
+    "sec": "voyage"
+   }
+  ],
   "unit": "franceza-7-u8"
  },
  "youtubeurs": {
@@ -86836,6 +91948,19 @@ window.BANK = {
     "g": "E ziua tuturor animalelor, și a celor sălbatice."
    }
   ],
+  "r": [
+   {
+    "id": "rt-zoo-beauval",
+    "t": "scris",
+    "q": "<p>Cum se numește în franceză persoana care îngrijește animalele la zoo? (un singur cuvânt, fără articol)</p>",
+    "a": "soigneur / soigneuse",
+    "tip": "text",
+    "e": "<em>Un <strong>soigneur</strong></em> (feminin <em>une soigneuse</em>): îngrijitor de animale.",
+    "titlu": "cine ajută?",
+    "ind": "Programul pentru copii se numește „... junior”.",
+    "sec": "beauval"
+   }
+  ],
   "unit": "franceza-7-u6"
  },
  "africa-ape-clima": {
@@ -87084,6 +92209,20 @@ window.BANK = {
     "g": "Gândește-te la cascade și praguri: poate trece un vapor peste ele?"
    }
   ],
+  "r": [
+   {
+    "id": "rt-africa-ape-clima",
+    "t": "scris",
+    "q": "<p>Cu câți metri este mai adânc lacul Tanganyika (1 470 m) decât lacul Malawi (706 m)?</p>",
+    "a": "764",
+    "tip": "num",
+    "e": "1 470 − 706 = <strong>764 m</strong>.",
+    "titlu": "lacuri adânci",
+    "u": "m",
+    "ind": "Scade adâncimea mai mică din cea mai mare.",
+    "sec": "fluvii"
+   }
+  ],
   "unit": "geografie-7-u2"
  },
  "africa-cadrul-natural": {
@@ -87278,6 +92417,19 @@ window.BANK = {
     "a": true,
     "e": "De aici simetria latitudinală a continentului.",
     "g": "Prin Africa trec și tropicele, dar gândește-te ce linie o împarte aproape în două."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-africa-cadrul-natural",
+    "t": "scris",
+    "q": "<p>Cum se numește deșertul din sudul Africii format pe țărmul Atlanticului, din cauza curentului rece al Benguelei?</p>",
+    "a": "Namib / Deșertul Namib",
+    "tip": "text",
+    "e": "<strong>Deșertul Namib</strong>.",
+    "titlu": "un record",
+    "ind": "Nu e Kalahari, care e în interior, într-o depresiune.",
+    "sec": "evaluare"
    }
   ],
   "unit": "geografie-7-u2"
@@ -87491,6 +92643,20 @@ window.BANK = {
     "a": true,
     "e": "E singurul stat cu ieșire la ambele oceane care mărginesc Africa.",
     "g": "Uită-te la hartă: țara ține tot capătul de sud al continentului."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-africa-de-sud",
+    "t": "scris",
+    "q": "<p>Politica de apartheid a început oficial în 1948 și s-a încheiat cu alegerile libere din 1994. Câți ani a durat?</p>",
+    "a": "46",
+    "tip": "num",
+    "e": "1994 − 1948 = <strong>46 de ani</strong>.",
+    "titlu": "cât a durat apartheidul?",
+    "u": "ani",
+    "ind": "Scade anul de început din anul de sfârșit.",
+    "sec": "oameni"
    }
   ],
   "unit": "geografie-7-u2"
@@ -87723,6 +92889,19 @@ window.BANK = {
      "4": "4 erau statele independente în 1945. Azi sunt mult mai multe.",
      "53": "Atâtea erau înainte de 2011. Atunci a apărut Sudanul de Sud."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-africa-harta-politica",
+    "t": "scris",
+    "q": "<p>Care este capitala celui mai nou stat din Africa, independent din 2011?</p>",
+    "a": "Juba",
+    "tip": "text",
+    "e": "<strong>Juba</strong>, capitala Sudanului de Sud.",
+    "titlu": "cel mai nou stat",
+    "ind": "Statul este Sudanul de Sud.",
+    "sec": "independenta"
    }
   ],
   "unit": "geografie-7-u2"
@@ -88134,6 +93313,20 @@ window.BANK = {
     "g": "Medicamentele și vaccinurile au făcut ca mai puțini oameni să moară, iar nașterile au rămas multe."
    }
   ],
+  "r": [
+   {
+    "id": "rt-africa-populatia",
+    "t": "scris",
+    "q": "<p>În 2020, Africa avea 17,35% din populația lumii, iar Europa 9,52%. Cu câte procente era mai mare ponderea Africii?</p>",
+    "a": "7,83",
+    "tip": "num",
+    "e": "17,35 − 9,52 = <strong>7,83</strong> procente.",
+    "titlu": "Africa și Europa",
+    "u": "%",
+    "ind": "Scade cele două procente.",
+    "sec": "crestere"
+   }
+  ],
   "unit": "geografie-7-u2"
  },
  "africa-pozitia": {
@@ -88380,6 +93573,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-africa-pozitia",
+    "t": "scris",
+    "q": "<p>Capul Verde e la 17°32′ long. V, iar Ras Hafun la 51°27′ long. E. Pe câte grade de longitudine se întinde Africa? Scrie rezultatul rotunjit la grade întregi.</p>",
+    "a": "69",
+    "tip": "num",
+    "e": "17°32′ + 51°27′ = 68°59′, adică aproape <strong>69°</strong>.",
+    "titlu": "pe câte grade de longitudine?",
+    "u": "°",
+    "ind": "Punctele sunt de o parte și de alta a meridianului 0, deci aduni. Apoi transformi minutele.",
+    "sec": "extreme"
+   }
+  ],
   "unit": "geografie-7-u2"
  },
  "africa-probleme": {
@@ -88572,6 +93779,20 @@ window.BANK = {
      "2": "În război se distrug drumuri, fântâni și case. Situația se înrăutățește.",
      "3": "În război se distrug drumuri, fântâni și case. Situația se înrăutățește."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-africa-probleme",
+    "t": "scris",
+    "q": "<p>Dacă merge după apă în fiecare zi, 3 ore pe zi, câte ore petrece pe drum într-o săptămână?</p>",
+    "a": "21",
+    "tip": "num",
+    "e": "3 ore × 7 zile = <strong>21 de ore</strong>, aproape o zi întreagă.",
+    "titlu": "într-o săptămână",
+    "u": "ore",
+    "ind": "O săptămână are 7 zile.",
+    "sec": "apa"
    }
   ],
   "unit": "geografie-7-u2"
@@ -88773,6 +93994,19 @@ window.BANK = {
     "a": true,
     "e": "Creștinismul predomină la sud de Sahara; islamul, în nord.",
     "g": "Islamul e majoritar în nord. Sahara e aproape o graniță între religii."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-africa-recapitulare",
+    "t": "scris",
+    "q": "<p>Care este cel mai populat stat al Africii?</p>",
+    "a": "Nigeria",
+    "tip": "text",
+    "e": "<strong>Nigeria</strong>, cu peste 200 de milioane de locuitori.",
+    "titlu": "un record",
+    "ind": "Se află în Africa de Vest, la Golful Guineei; are orașul Lagos.",
+    "sec": "evaluare"
    }
   ],
   "unit": "geografie-7-u2"
@@ -89018,6 +94252,20 @@ window.BANK = {
      "1": "Eurasia e uscatul de azi format din Europa și Asia.",
      "3": "Atlantida e o legendă."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-africa-relieful",
+    "t": "scris",
+    "q": "<p>Măsurătorile de azi dau o viteză de aproximativ 8 mm pe an. Cu câți metri se lărgește riftul în 10 000 de ani?</p>",
+    "a": "80",
+    "tip": "num",
+    "e": "8 mm × 10 000 = 80 000 mm = <strong>80 m</strong>.",
+    "titlu": "cu măsurătorile de azi",
+    "u": "m",
+    "ind": "Înmulțește milimetrii cu numărul de ani, apoi împarte la 1 000 (1 m = 1 000 mm).",
+    "sec": "rift"
    }
   ],
   "unit": "geografie-7-u2"
@@ -89285,6 +94533,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-america-clima",
+    "t": "scris",
+    "q": "<p>O stație la 55° lat. S are 6 °C, iar una la 32° lat. N are 20 °C. Cu câte grade Celsius e mai caldă a doua stație?</p>",
+    "a": "14",
+    "tip": "num",
+    "e": "20 − 6 = <strong>14 °C</strong>.",
+    "titlu": "două stații",
+    "u": "°C",
+    "ind": "Ambele temperaturi sunt pozitive, deci scazi.",
+    "sec": "factori"
+   }
+  ],
   "unit": "geografie-7-u3"
  },
  "america-diversitate": {
@@ -89538,6 +94800,21 @@ window.BANK = {
     "e": "În Haiti, alături de franceză se vorbește creola."
    }
   ],
+  "r": [
+   {
+    "id": "rt-america-diversitate",
+    "t": "scris",
+    "q": "<p>Peru are 34,35 milioane de locuitori pe 1,28 milioane km². Care e densitatea medie, rotunjită la întreg?</p>",
+    "a": "27",
+    "tip": "num",
+    "e": "34,35 : 1,28 ≈ 26,8, adică aproximativ <strong>27 loc./km²</strong>.",
+    "titlu": "Peru",
+    "u": "loc./km²",
+    "tol": 1.0,
+    "ind": "Împarte populația la suprafață, ambele în milioane.",
+    "sec": "populatie"
+   }
+  ],
   "unit": "geografie-7-u3"
  },
  "america-economia": {
@@ -89789,6 +95066,32 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-america-economia",
+    "t": "scris",
+    "q": "<p>Mexic are 50% teren agricol, iar Brazilia 28,6%. Cu câte puncte procentuale are Mexic mai mult?</p>",
+    "a": "21,4",
+    "tip": "num",
+    "e": "50 − 28,6 = <strong>21,4 puncte procentuale</strong>.",
+    "titlu": "două state",
+    "u": "puncte procentuale",
+    "ind": "Scazi procentul mai mic din cel mai mare.",
+    "sec": "agricultura"
+   },
+   {
+    "id": "rt-america-economia-2",
+    "t": "scris",
+    "q": "<p>Brazilia are 29 850 km de căi ferate, iar Mexic 20 825 km. Cu câți km are Brazilia mai mult?</p>",
+    "a": "9025",
+    "tip": "num",
+    "e": "29 850 − 20 825 = <strong>9 025 km</strong>.",
+    "titlu": "căi ferate",
+    "u": "km",
+    "ind": "Scazi cifra mai mică din cea mai mare.",
+    "sec": "transport"
+   }
+  ],
   "unit": "geografie-7-u3"
  },
  "america-harta-politica": {
@@ -90025,6 +95328,20 @@ window.BANK = {
      "1": "Olandeze sunt alte insule din Caraibe, ca Aruba.",
      "3": "Canada e departe. Puerto Rico e în Caraibe."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-america-harta-politica",
+    "t": "scris",
+    "q": "<p>Canada are 9,98 milioane km², iar SUA 9,83 milioane km². Cu câte milioane km² e mai mare Canada?</p>",
+    "a": "0,15",
+    "tip": "num",
+    "e": "9,98 − 9,83 = <strong>0,15 milioane km²</strong>.",
+    "titlu": "Canada și SUA",
+    "u": "mil. km²",
+    "ind": "Scazi suprafața mai mică din cea mai mare.",
+    "sec": "contraste"
    }
   ],
   "unit": "geografie-7-u3"
@@ -90294,6 +95611,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-america-hidrografia",
+    "t": "scris",
+    "q": "<p>Mississippi-Missouri are 5 971 km, iar Mackenzie 4 241 km. Cu câți kilometri e mai lung Mississippi-Missouri?</p>",
+    "a": "1730",
+    "tip": "num",
+    "e": "5 971 − 4 241 = <strong>1 730 km</strong>.",
+    "titlu": "două fluvii",
+    "u": "km",
+    "ind": "Scazi lungimea mai mică din cea mai mare.",
+    "sec": "fluvii"
+   }
+  ],
   "unit": "geografie-7-u3"
  },
  "america-orase": {
@@ -90529,6 +95860,20 @@ window.BANK = {
     "a": true,
     "e": "Exemplu: aria din jurul Bostonului.",
     "g": "Gândește-te la un oraș mare și la localitățile de lângă el: cresc împreună și se leagă."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-america-orase",
+    "t": "scris",
+    "q": "<p>Un oraș are 1 200 000 de locuitori pe 300 km². Care e densitatea medie?</p>",
+    "a": "4000",
+    "tip": "num",
+    "e": "1 200 000 : 300 = <strong>4 000 loc./km²</strong>.",
+    "titlu": "un oraș dens",
+    "u": "loc./km²",
+    "ind": "Împarte populația la suprafață.",
+    "sec": "megalopolis"
    }
   ],
   "unit": "geografie-7-u3"
@@ -90767,6 +96112,20 @@ window.BANK = {
     "g": "Între America de Sud și Africa e tot Oceanul Atlantic. Strâmtoarea Drake e în sud."
    }
   ],
+  "r": [
+   {
+    "id": "rt-america-pozitia",
+    "t": "scris",
+    "q": "<p>Punctul nordic al Americii de Nord e la 72°00′ lat. N, iar cel sudic (Istmul Tehuantepec) la 15°59′ lat. N. Pe câte grade de latitudine se întinde continentul? Scrie rezultatul rotunjit la grade întregi.</p>",
+    "a": "56",
+    "tip": "num",
+    "e": "72°00′ − 15°59′ = 56°01′, adică aproape <strong>56°</strong>.",
+    "titlu": "America de Nord",
+    "u": "°",
+    "ind": "Punctele sunt în aceeași emisferă, deci scazi.",
+    "sec": "extreme"
+   }
+  ],
   "unit": "geografie-7-u3"
  },
  "america-recapitulare": {
@@ -90967,6 +96326,19 @@ window.BANK = {
     "a": true,
     "e": "Nicaragua se află pe istmul care leagă cele două Americi.",
     "g": "Poate te-ai gândit la America de Sud. Caută Nicaragua pe istm, între Honduras și Costa Rica."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-america-recapitulare",
+    "t": "scris",
+    "q": "<p>Care este capitala Argentinei?</p>",
+    "a": "Buenos Aires",
+    "tip": "text",
+    "e": "<strong>Buenos Aires</strong>.",
+    "titlu": "o capitală",
+    "ind": "E un oraș-port mare, la gura fluviului La Plata.",
+    "sec": "evaluare"
    }
   ],
   "unit": "geografie-7-u3"
@@ -91215,6 +96587,20 @@ window.BANK = {
      "110": "Verifică scăderea la sute: 5 636 − 5 426.",
      "310": "Verifică scăderea la sute: 5 636 − 5 426."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-america-relieful",
+    "t": "scris",
+    "q": "<p>Pico de Orizaba are 5 636 m, iar Popocatépetl 5 426 m. Cu câți metri e mai înalt Pico de Orizaba?</p>",
+    "a": "210",
+    "tip": "num",
+    "e": "5 636 − 5 426 = <strong>210 m</strong>.",
+    "titlu": "doi vulcani",
+    "u": "m",
+    "ind": "Scazi altitudinea mai mică din cea mai mare.",
+    "sec": "cordilieri"
    }
   ],
   "unit": "geografie-7-u3"
@@ -91471,6 +96857,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-antarctica",
+    "t": "scris",
+    "q": "<p>La o stație din interior, luna cea mai caldă are −28 °C, iar cea mai rece −60 °C. Care e amplitudinea termică anuală?</p>",
+    "a": "32",
+    "tip": "num",
+    "e": "−28 + 60 = <strong>32 °C</strong>.",
+    "titlu": "în interiorul continentului",
+    "u": "°C",
+    "ind": "Scazi temperatura minimă din cea maximă: −28 − (−60).",
+    "sec": "natura"
+   }
+  ],
   "unit": "geografie-7-u4"
  },
  "asia-biogeografie": {
@@ -91715,6 +97115,19 @@ window.BANK = {
     "g": "Când urci, se face mai frig. Plantele rămân aceleași?"
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-biogeografie",
+    "t": "scris",
+    "q": "<p>Cum se numește formațiunea vegetală din nordul Asiei, dincolo de Cercul Polar de Nord, cu mușchi și licheni, fără arbori?</p>",
+    "a": "tundră / tundra",
+    "tip": "text",
+    "e": "Dincolo de Cercul Polar vegetația se numește <strong>tundră</strong>.",
+    "titlu": "vegetația din nordul Asiei",
+    "ind": "Clima de acolo e subpolară: veri scurte, sub 10 °C.",
+    "sec": "contraste"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-china": {
@@ -91942,6 +97355,21 @@ window.BANK = {
     "a": true,
     "e": "Panda mănâncă aproape numai bambus, deci trăiește acolo unde crește el.",
     "g": "Unde crește hrana lui? Bambusul are nevoie de căldură și umezeală."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-asia-china",
+    "t": "scris",
+    "q": "<p>Populația Chinei e 1 425,7 mil. loc. (2023) și se estimează la 1 312 mil. în 2050. Cu câte milioane de locuitori va scădea?</p>",
+    "a": "113,7",
+    "tip": "num",
+    "e": "1 425,7 − 1 312 = <strong>113,7 mil.</strong>",
+    "titlu": "scăderea populației",
+    "u": "mil. loc.",
+    "tol": 0.05,
+    "ind": "Scazi populația din 2050 din cea de azi.",
+    "sec": "natural"
    }
   ],
   "unit": "geografie-7-u1"
@@ -92186,6 +97614,19 @@ window.BANK = {
     "e": "Periodice: își schimbă direcția sezonier."
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-clima",
+    "t": "scris",
+    "q": "<p>Spre ce se îndreaptă musonul în luna ianuarie: dinspre uscat spre ocean sau dinspre ocean spre uscat? Scrie „uscat” dacă vântul pleacă de pe uscat spre ocean sau „ocean” dacă pleacă de pe ocean spre uscat.</p>",
+    "a": "uscat",
+    "tip": "text",
+    "e": "Vântul bate de la presiune ridicată spre presiune scăzută, deci <strong>dinspre uscat spre ocean</strong>; răspunsul este <strong>uscat</strong>.",
+    "titlu": "direcția musonului în ianuarie",
+    "ind": "Iarna uscatul se răcește, deci presiunea de deasupra lui e ridicată.",
+    "sec": "musoni"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-contemporana": {
@@ -92408,6 +97849,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-contemporana",
+    "t": "scris",
+    "q": "<p>Într-o regiune cu 400 000 de locuitori, 15% trăiesc în sărăcie. Câți locuitori sunt săraci?</p>",
+    "a": "60000",
+    "tip": "num",
+    "e": "400 000 · 15 / 100 = <strong>60 000</strong>.",
+    "titlu": "procentul de săraci",
+    "u": "locuitori",
+    "ind": "Calculezi 15% din 400 000.",
+    "sec": "populatie"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-coreea": {
@@ -92627,6 +98082,21 @@ window.BANK = {
     "a": false,
     "e": "Fals: e stat comunist, cu economie centralizată.",
     "g": "Cuvântul „democratică” apare în numele oficial al țării, dar numele nu arată cum e condusă."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-asia-coreea",
+    "t": "scris",
+    "q": "<p>Coreea de Nord are 26,1 mil. loc., iar Coreea de Sud 51,7 mil. loc. Cu câte milioane de locuitori are mai mulți Sudul?</p>",
+    "a": "25,6",
+    "tip": "num",
+    "e": "51,7 − 26,1 = <strong>25,6 mil.</strong> de locuitori.",
+    "titlu": "diferența de populație",
+    "u": "mil. loc.",
+    "tol": 0.05,
+    "ind": "Scazi populația Nordului din cea a Sudului.",
+    "sec": "natural"
    }
   ],
   "unit": "geografie-7-u1"
@@ -92879,6 +98349,19 @@ window.BANK = {
     "e": "Șintoismul e în Japonia, iudaismul în Israel, confucianismul în China."
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-diversitate",
+    "t": "scris",
+    "q": "<p>În ce familie lingvistică intră limba turcă (ca și mongola)?</p>",
+    "a": "altaică",
+    "tip": "text",
+    "e": "Turca și mongola fac parte din familia <strong>altaică</strong>.",
+    "titlu": "familia limbii turce",
+    "ind": "Exemplele date pentru familia aceasta sunt turca și mongola.",
+    "sec": "etnii"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-economie": {
@@ -93117,6 +98600,19 @@ window.BANK = {
     "g": "Compară Japonia cu Yemen. Trăiesc oamenii la fel?"
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-economie",
+    "t": "scris",
+    "q": "<p>Păstoritul nomad din Mongolia aparține agriculturii comerciale sau de subzistență? Scrie tipul, într-un cuvânt.</p>",
+    "a": "subzistență",
+    "tip": "text",
+    "e": "Păstoritul nomad aparține agriculturii <strong>de subzistență</strong>.",
+    "titlu": "păstoritul nomad",
+    "ind": "Producțiile sunt reduse și folosesc nevoilor familiei.",
+    "sec": "agricultura"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-harta-politica": {
@@ -93353,6 +98849,19 @@ window.BANK = {
      "2": "Arhipelagul e un grup de insule.",
      "3": "Peninsula e înconjurată de apă din trei părți."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-asia-harta-politica",
+    "t": "scris",
+    "q": "<p>Câte monarhii din Asia nu aparțin ariei arabe?</p>",
+    "a": "6",
+    "tip": "num",
+    "e": "5 (zona pacifică) + 1 (Bhutan) = <strong>6</strong>.",
+    "titlu": "monarhiile care nu sunt arabe",
+    "ind": "Adună monarhiile din zona pacifică și Bhutan.",
+    "sec": "monarhii"
    }
   ],
   "unit": "geografie-7-u1"
@@ -93598,6 +99107,20 @@ window.BANK = {
     "g": "În interiorul Asiei, râurile se varsă în lacuri sau se pierd în deșert."
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-hidrografia",
+    "t": "scris",
+    "q": "<p>Obi are un bazin hidrografic de 2 972 497 km². Huang He are un bazin mai mic cu 2 219 951 km². Cât are bazinul lui Huang He? Scrie rezultatul în km².</p>",
+    "a": "752546",
+    "tip": "num",
+    "e": "2 972 497 − 2 219 951 = <strong>752 546 km²</strong>.",
+    "titlu": "bazinul fluviului Huang He",
+    "u": "km²",
+    "ind": "„Mai mic cu” înseamnă scădere.",
+    "sec": "fluvii"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-india": {
@@ -93839,6 +99362,21 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-india",
+    "t": "scris",
+    "q": "<p>Populația Indiei e 1 428,6 mil. loc. (2023), iar în 2050 va fi, după estimări, de 1 600 mil. loc. Cu câte milioane de locuitori va crește?</p>",
+    "a": "171,4",
+    "tip": "num",
+    "e": "1 600 − 1 428,6 = <strong>171,4 mil.</strong> de locuitori.",
+    "titlu": "populația în 2050",
+    "u": "mil. loc.",
+    "tol": 0.05,
+    "ind": "Scazi populația de azi din cea din 2050.",
+    "sec": "natural"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-japonia": {
@@ -94071,6 +99609,20 @@ window.BANK = {
      ]
     ],
     "e": "Tōkyō e capitala de azi, Kyōtō a fost capitala veche, iar Yokohama e primul port."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-asia-japonia",
+    "t": "scris",
+    "q": "<p>Care a fost magnitudinea cutremurului din 11 martie 2011, cel mai puternic din Japonia?</p>",
+    "a": "9,1",
+    "tip": "num",
+    "e": "Magnitudinea a fost <strong>9,1</strong>.",
+    "titlu": "cutremurul din 2011",
+    "tol": 0.05,
+    "ind": "E un număr cu o zecimală, mai mare de 9.",
+    "sec": "natural"
    }
   ],
   "unit": "geografie-7-u1"
@@ -94312,6 +99864,21 @@ window.BANK = {
     "a": false,
     "e": "Fals: nordul, interiorul arid și munții înalți sunt puțin populate.",
     "g": "Gândește-te la Siberia, la Gobi și la Tibet."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-asia-orase",
+    "t": "scris",
+    "q": "<p>Ce pondere din totalul de 4 753 mil. loc. are Asia de Sud-Est (679 mil.)? Scrie rezultatul în procente, rotunjit la o zecimală.</p>",
+    "a": "14,3",
+    "tip": "num",
+    "e": "679 : 4 753 ≈ 0,1429 → <strong>14,3%</strong>.",
+    "titlu": "ponderea Asiei de Sud-Est",
+    "u": "%",
+    "tol": 0.1,
+    "ind": "Împarte 679 la 4 753 și înmulțește cu 100.",
+    "sec": "repartitie"
    }
   ],
   "unit": "geografie-7-u1"
@@ -94560,6 +100127,20 @@ window.BANK = {
     "g": "Uită-te la conturul Asiei: Arabia, India, Indochina, Coreea, Kamceatka."
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-pozitia",
+    "t": "scris",
+    "q": "<p>Cel mai nordic punct (Insula Komsomolets) e la 81°12′ lat. N, iar cel mai sudic (Insula Pamana/Roti) la 11° lat. S. Pe câte grade de latitudine se întinde Asia cu partea insulară? Scrie rezultatul rotunjit la grade întregi.</p>",
+    "a": "92",
+    "tip": "num",
+    "e": "81°12′ + 11° = 92°12′, adică aproape <strong>92°</strong>.",
+    "titlu": "Asia cu insulele",
+    "u": "°",
+    "ind": "Punctele sunt în emisfere diferite, deci aduni.",
+    "sec": "extreme"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-recapitulare": {
@@ -94752,6 +100333,20 @@ window.BANK = {
     "a": true,
     "e": "China a lansat proiectul în 2013, cu o rută pe uscat și una pe mare.",
     "g": "Poate te-ai gândit la vechiul drum, din Antichitate. Aici e cel nou."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-asia-recapitulare",
+    "t": "scris",
+    "q": "<p>Într-o zonă, altitudinea maximă e 5 165 m, iar minimă 0 m. Câți metri are amplitudinea?</p>",
+    "a": "5165",
+    "tip": "num",
+    "e": "5 165 − 0 = <strong>5 165 m</strong>.",
+    "titlu": "amplitudinea",
+    "u": "m",
+    "ind": "Scazi minima din maximă.",
+    "sec": "hartile"
    }
   ],
   "unit": "geografie-7-u1"
@@ -94996,6 +100591,20 @@ window.BANK = {
     "g": "Munții Altai sunt departe, în nord. India e chiar la poalele altor munți."
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-relieful",
+    "t": "scris",
+    "q": "<p>Cât este diferența de altitudine între vârful Everest (8 850 m) și Depresiunea Turfan (−154 m)? Scrie rezultatul în metri.</p>",
+    "a": "9004",
+    "tip": "num",
+    "e": "8 850 + 154 = <strong>9 004 m</strong>.",
+    "titlu": "Everest și Depresiunea Turfan",
+    "u": "m",
+    "ind": "Un punct e peste nivelul mării, celălalt sub el: aduni.",
+    "sec": "caracteristici"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-resurse": {
@@ -95228,6 +100837,19 @@ window.BANK = {
     "g": "Acolo se întâlnesc un curent cald și unul rece. Gândește-te la bucătăria japoneză."
    }
   ],
+  "r": [
+   {
+    "id": "rt-asia-resurse",
+    "t": "scris",
+    "q": "<p>Dacă regiunea produce 2 000 de unități de energie și 27% vin din surse regenerabile, câte unități sunt regenerabile?</p>",
+    "a": "540",
+    "tip": "num",
+    "e": "2 000 × 0,27 = <strong>540</strong>.",
+    "titlu": "2 000 de unități",
+    "ind": "2 000 × 0,27.",
+    "sec": "regenerabile"
+   }
+  ],
   "unit": "geografie-7-u1"
  },
  "asia-turcia": {
@@ -95451,6 +101073,20 @@ window.BANK = {
     "a": true,
     "e": "Președintele conduce și guvernul. Capitala e Ankara.",
     "g": "A fost imperiu, cu un sultan. Azi are un președinte."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-asia-turcia",
+    "t": "scris",
+    "q": "<p>Ararat are 5 165 m, iar Paektu-san (din Coreea) 2 744 m. Cu câți metri e mai înalt Ararat?</p>",
+    "a": "2421",
+    "tip": "num",
+    "e": "5 165 − 2 744 = <strong>2 421 m</strong>.",
+    "titlu": "diferența de altitudine",
+    "u": "m",
+    "ind": "Scazi altitudinea mai mică din cea mai mare.",
+    "sec": "pozitia"
    }
   ],
   "unit": "geografie-7-u1"
@@ -95695,6 +101331,20 @@ window.BANK = {
     "g": "Antropic înseamnă făcut de om. Există un baraj pe râul Ord."
    }
   ],
+  "r": [
+   {
+    "id": "rt-australia-natura",
+    "t": "scris",
+    "q": "<p>O insulă se întinde între 40° S și 43°30′ S. Câte minute de arc are întinderea ei pe latitudine?</p>",
+    "a": "210",
+    "tip": "num",
+    "e": "43°30′ − 40° = 3°30′ = 3 × 60′ + 30′ = <strong>210′</strong>.",
+    "titlu": "întinderea unei insule",
+    "u": "minute",
+    "ind": "Scazi 40° din 43°30′ și transformi gradele în minute (1° = 60′).",
+    "sec": "pozitia"
+   }
+  ],
   "unit": "geografie-7-u4"
  },
  "australia-oamenii": {
@@ -95926,6 +101576,20 @@ window.BANK = {
     "a": true,
     "e": "Nordul e cald și umed, bun pentru plante tropicale, iar sudul e temperat, bun pentru grâu.",
     "g": "Australia e întinsă de la nord la sud: nordul e tropical, sudul temperat."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-australia-oamenii",
+    "t": "scris",
+    "q": "<p>Brisbane are 2,54 milioane de locuitori, iar Perth 2,20 milioane. Câți milioane de locuitori au cele două orașe împreună?</p>",
+    "a": "4,74",
+    "tip": "num",
+    "e": "2,54 + 2,20 = <strong>4,74 milioane</strong>.",
+    "titlu": "două orașe împreună",
+    "u": "milioane",
+    "ind": "Aduni cele două numere.",
+    "sec": "stat"
    }
   ],
   "unit": "geografie-7-u4"
@@ -96164,6 +101828,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-australia-oceania-recapitulare",
+    "t": "scris",
+    "q": "<p>Australia de Sud are 1 844 600 de locuitori, iar Australia de Vest 2 855 600. Câți locuitori au cele două state împreună?</p>",
+    "a": "4700200",
+    "tip": "num",
+    "e": "1 844 600 + 2 855 600 = <strong>4 700 200</strong>.",
+    "titlu": "alte două state",
+    "u": "locuitori",
+    "ind": "Aduni cele două numere.",
+    "sec": "australia"
+   }
+  ],
   "unit": "geografie-7-u4"
  },
  "australia-unicitate": {
@@ -96395,6 +102073,20 @@ window.BANK = {
     "a": true,
     "e": "E un marsupial carnivor, care trăiește în Tasmania.",
     "g": "Numele îți spune insula în care trăiește."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-australia-unicitate",
+    "t": "scris",
+    "q": "<p>Într-o rezervație sunt 250 de specii de plante, iar 56% dintre ele sunt endemice. Câte specii endemice sunt?</p>",
+    "a": "140",
+    "tip": "num",
+    "e": "250 × 0,56 = <strong>140 de specii</strong>.",
+    "titlu": "specii endemice",
+    "u": "specii",
+    "ind": "Calculezi 56% din 250.",
+    "sec": "izolare"
    }
   ],
   "unit": "geografie-7-u4"
@@ -96630,6 +102322,20 @@ window.BANK = {
     "g": "Poate te-ai gândit la Mexic, care e pe locul al doilea."
    }
   ],
+  "r": [
+   {
+    "id": "rt-brazilia",
+    "t": "scris",
+    "q": "<p>Aproximativ 87% dintre brazilieni trăiesc în orașe. Dacă țara are 200 de milioane de locuitori, câte milioane trăiesc în orașe?</p>",
+    "a": "174",
+    "tip": "num",
+    "e": "200 × 0,87 = <strong>174 de milioane</strong>.",
+    "titlu": "populația urbană",
+    "u": "milioane",
+    "ind": "Calculezi 87% din 200 de milioane.",
+    "sec": "natural"
+   }
+  ],
   "unit": "geografie-7-u3"
  },
  "egipt": {
@@ -96847,6 +102553,20 @@ window.BANK = {
      "2": "Deșertul Nubiei e mai la sud, spre Sudan.",
      "3": "Namib e în sud-vestul Africii."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-egipt",
+    "t": "scris",
+    "q": "<p>Depresiunea Qattara coboară la −133 m, iar Muntele Sfânta Ecaterina are 2 637 m. Câți metri sunt între punctul cel mai jos și cel mai înalt dintre ele?</p>",
+    "a": "2 770",
+    "tip": "num",
+    "e": "133 + 2 637 = <strong>2 770 m</strong>.",
+    "titlu": "de la cel mai jos la cel mai înalt",
+    "u": "m",
+    "ind": "De la −133 m urci întâi 133 m până la nivelul mării, apoi încă 2 637 m.",
+    "sec": "economia"
    }
   ],
   "unit": "geografie-7-u2"
@@ -97090,6 +102810,19 @@ window.BANK = {
     "a": false,
     "e": "Educația e componentă antropică, deci e o relație om–natură.",
     "g": "Pădurea e naturală, dar educația cine o face?"
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-mediul-componente",
+    "t": "scris",
+    "q": "<p>Din lista: nisip, pădure, autostradă, aer, lup, școală, iarbă, pod, telefon, câte sunt componente antropice?</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "Antropice sunt autostrada, școala, podul și telefonul, deci <strong>4</strong>.",
+    "titlu": "componentele antropice",
+    "ind": "Caută ce a făcut omul, nu natura.",
+    "sec": "componente"
    }
   ],
   "unit": "geografie-7-u5"
@@ -97345,6 +103078,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-mediul-degradarea",
+    "t": "scris",
+    "q": "<p>Câți milioane de ani au trecut între extincția de acum 375 MA și cea de acum 250 MA?</p>",
+    "a": "125",
+    "tip": "num",
+    "e": "375 − 250 = <strong>125</strong> de milioane de ani.",
+    "titlu": "între alte două extincții",
+    "u": "milioane de ani",
+    "ind": "Scazi 250 din 375.",
+    "sec": "extinctii"
+   }
+  ],
   "unit": "geografie-7-u5"
  },
  "mediul-recapitulare": {
@@ -97559,6 +103306,20 @@ window.BANK = {
      "1": "Ghețarii sunt rezerva de apă dulce, iar ea se pierde.",
      "3": "Multe specii nu se pot adapta atât de repede."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-mediul-recapitulare",
+    "t": "scris",
+    "q": "<p>Un stat are 10% din pădurile lumii, care ocupă 40 de milioane km². Câți milioane km² de pădure are statul?</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "40 × 0,1 = <strong>4</strong> milioane km².",
+    "titlu": "alt stat",
+    "u": "milioane km²",
+    "ind": "Înmulțești 40 cu 0,1.",
+    "sec": "componente"
    }
   ],
   "unit": "geografie-7-u5"
@@ -97815,6 +103576,31 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-oceania",
+    "t": "scris",
+    "q": "<p>O insulă are 400 000 km², iar zona în care se află are 40 de milioane km². De câte ori e zona mai mare decât insula?</p>",
+    "a": "100",
+    "tip": "num",
+    "e": "40 000 000 : 400 000 = <strong>100</strong>.",
+    "titlu": "raportul",
+    "u": "ori",
+    "ind": "Împarți 40 000 000 la 400 000.",
+    "sec": "pozitia"
+   },
+   {
+    "id": "rt-oceania-2",
+    "t": "scris",
+    "q": "<p>Pe insula Y, la est de 180°, e marți. Ce zi e în același moment pe insula X, vecină, la vest de 180°?</p>",
+    "a": "miercuri",
+    "tip": "text",
+    "e": "Marți + 1 zi = <strong>miercuri</strong>.",
+    "titlu": "invers",
+    "ind": "Vestul e cu o zi mai târziu.",
+    "sec": "data"
+   }
+  ],
   "unit": "geografie-7-u4"
  },
  "rd-congo": {
@@ -98029,6 +103815,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-rd-congo",
+    "t": "scris",
+    "q": "<p>Din 100 de congolezi, doar 17 au acces la electricitate. Într-un oraș de 1 000 de oameni cu aceeași proporție, câți oameni <strong>nu</strong> au curent?</p>",
+    "a": "830",
+    "tip": "num",
+    "e": "100 − 17 = 83 din 100 nu au curent; 83 × 10 = <strong>830</strong> de oameni din 1 000.",
+    "titlu": "cine are curent electric?",
+    "u": "oameni",
+    "ind": "Dacă 17 din 100 au curent, câți din 100 nu au? Apoi înmulțește cu 10.",
+    "sec": "economia"
+   }
+  ],
   "unit": "geografie-7-u2"
  },
  "sahara": {
@@ -98223,6 +104023,20 @@ window.BANK = {
      "20": "Verifică zerourile: ambele numere au cinci zerouri, care se simplifică.",
      "0.2": "Verifică zerourile: ambele numere au cinci zerouri, care se simplifică."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-sahara",
+    "t": "scris",
+    "q": "<p>Vârful Emi Koussi are 3 415 m, iar vârful Moldoveanu 2 544 m. Cu câți metri e mai înalt Emi Koussi?</p>",
+    "a": "871",
+    "tip": "num",
+    "e": "3 415 − 2 544 = <strong>871 m</strong>.",
+    "titlu": "cel mai înalt vârf din Sahara",
+    "u": "m",
+    "ind": "Scade înălțimea mai mică din cea mai mare.",
+    "sec": "oameni"
    }
   ],
   "unit": "geografie-7-u2"
@@ -98460,6 +104274,20 @@ window.BANK = {
     "a": false,
     "e": "Fals: afectează mai ales estul și sudul.",
     "g": "Uraganele vin dinspre Atlantic și Golful Mexic. În ce parte sunt ele?"
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-statele-unite",
+    "t": "scris",
+    "q": "<p>Cel mai înalt vârf din SUA, Denali, are 6 190 m. Valea Morții are circa 85 m sub nivelul mării (−85 m). Care e diferența de altitudine dintre ele?</p>",
+    "a": "6275",
+    "tip": "num",
+    "e": "6 190 + 85 = <strong>6 275 m</strong>.",
+    "titlu": "diferența de altitudine",
+    "u": "m",
+    "ind": "Adună altitudinea vârfului cu adâncimea depresiunii (cele două sunt de o parte și de alta a nivelului mării).",
+    "sec": "natural"
    }
   ],
   "unit": "geografie-7-u3"
@@ -98722,6 +104550,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-al-doilea-razboi",
+    "t": "scris",
+    "q": "<p>În ce an a început Al Doilea Război Mondial, cu atacul Germaniei asupra Poloniei?</p>",
+    "a": "1939",
+    "tip": "num",
+    "e": "Pe <strong>1 septembrie 1939</strong> Germania a atacat Polonia; pe 3 septembrie, Marea Britanie și Franța i-au declarat război.",
+    "titlu": "începutul războiului",
+    "ind": "E anul pactului Ribbentrop–Molotov, semnat cu o săptămână înainte.",
+    "sec": "pace"
+   }
+  ],
   "unit": "istorie-7-u3"
  },
  "armament-victime": {
@@ -98917,6 +104758,20 @@ window.BANK = {
     "a": true,
     "e": "Din cei 7,8 milioane de soldați mobilizați, 7 milioane au fost victime.",
     "g": "Poate ai citit coloana cu victimele. Mobilizați sunt toți soldații chemați la arme."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-armament-victime",
+    "t": "scris",
+    "q": "<p>Germania a mobilizat 11 milioane de soldați, iar victimele au fost 7,1 milioane. Câți milioane de soldați mobilizați nu au fost victime?</p>",
+    "a": "3,9",
+    "tip": "num",
+    "e": "11 − 7,1 = <strong>3,9 milioane</strong>.",
+    "titlu": "Germania",
+    "u": "milioane",
+    "ind": "Scazi victimele din cei mobilizați.",
+    "sec": "victime"
    }
   ],
   "unit": "istorie-7-u1"
@@ -99148,6 +105003,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-arme-distrugere",
+    "t": "scris",
+    "q": "<p>În ce an au fost lansate bombele atomice asupra orașelor Hiroshima și Nagasaki?</p>",
+    "a": "1945",
+    "tip": "num",
+    "e": "În <strong>august 1945</strong>: Hiroshima pe 6 august, Nagasaki pe 9 august. Japonia a capitulat pe 2 septembrie.",
+    "titlu": "bomba atomică",
+    "ind": "S-a întâmplat chiar la sfârșitul războiului, în august.",
+    "sec": "atomica"
+   }
+  ],
   "unit": "istorie-7-u3"
  },
  "cinematograful": {
@@ -99353,6 +105221,19 @@ window.BANK = {
      "1": "Nu a hotărât legea, ci publicul și banii.",
      "2": "Nu a hotărât legea, ci publicul și banii."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-cinematograful",
+    "t": "scris",
+    "q": "<p>În ce an au prezentat frații Lumière primul spectacol de cinema cu bilet?</p>",
+    "a": "1895",
+    "tip": "num",
+    "e": "În <strong>1895</strong>, la Paris (28 decembrie).",
+    "titlu": "nașterea cinematografului",
+    "ind": "S-a întâmplat la Paris, la sfârșitul secolului al XIX-lea.",
+    "sec": "propaganda"
    }
   ],
   "unit": "istorie-7-u2"
@@ -99591,6 +105472,19 @@ window.BANK = {
     "g": "Cincinal înseamnă de cinci ani. Uită-te însă când l-a declarat regimul îndeplinit."
    }
   ],
+  "r": [
+   {
+    "id": "rt-comunism-nazism",
+    "t": "scris",
+    "q": "<p>În ce an a fost numit Hitler cancelar al Germaniei?</p>",
+    "a": "1933",
+    "tip": "num",
+    "e": "În <strong>ianuarie 1933</strong>; în 1934 a preluat tot controlul statului.",
+    "titlu": "Hitler cancelar",
+    "ind": "S-a întâmplat în ianuarie, la câteva luni după alegerile din noiembrie 1932.",
+    "sec": "venn"
+   }
+  ],
   "unit": "istorie-7-u2"
  },
  "crize-economice": {
@@ -99793,6 +105687,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-crize-economice",
+    "t": "scris",
+    "q": "<p>În SUA, producția industrială a scăzut de la 100 (în 1929) la 54 (în 1932). Cu câte procente a scăzut?</p>",
+    "a": "46",
+    "tip": "num",
+    "e": "100 − 54 = <strong>46%</strong>: aproape jumătate din producție a dispărut în trei ani.",
+    "titlu": "cât a scăzut producția",
+    "u": "%",
+    "ind": "Pornești de la 100: diferența dintre 100 și 54 e chiar procentul.",
+    "sec": "marea-criza"
+   }
+  ],
   "unit": "istorie-7-u2"
  },
  "democratie-totalitarism": {
@@ -99989,6 +105897,19 @@ window.BANK = {
      "2": "Comuniștii au ajuns la putere după Al Doilea Război Mondial.",
      "3": "Republică înseamnă fără rege. Carol al II-lea era chiar regele."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-democratie-totalitarism",
+    "t": "scris",
+    "q": "<p>În ce an a ajuns Mussolini prim-ministru al Italiei, după Marșul asupra Romei?</p>",
+    "a": "1922",
+    "tip": "num",
+    "e": "În <strong>1922</strong>. Apoi a instaurat treptat dictatura fascistă.",
+    "titlu": "Marșul asupra Romei",
+    "ind": "E primul regim fascist din Europa, la câțiva ani după Primul Război Mondial.",
+    "sec": "comparatie"
    }
   ],
   "unit": "istorie-7-u2"
@@ -100209,6 +106130,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-drepturile-omului",
+    "t": "scris",
+    "q": "<p>La votul din Adunarea Generală a ONU din 10 decembrie 1948, câte state au votat <strong>pentru</strong> Declarația Universală?</p>",
+    "a": "48",
+    "tip": "num",
+    "e": "<strong>48 de voturi pentru</strong>, 0 contra și 8 abțineri.",
+    "titlu": "votul din 1948",
+    "ind": "Nimeni n-a votat contra, iar 8 state s-au abținut.",
+    "sec": "continut"
+   }
+  ],
   "unit": "istorie-7-u4"
  },
  "femeia": {
@@ -100391,6 +106325,19 @@ window.BANK = {
     "a": true,
     "e": "Sursele din manual leagă direct electrocasnicele de timpul liber nou al femeilor.",
     "g": "Gândește-te cât dura spălatul rufelor de mână."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-femeia",
+    "t": "scris",
+    "q": "<p>Care a fost primul stat în care femeile au primit dreptul de vot, în 1893?</p>",
+    "a": "Noua Zeelandă / Noua Zeelanda",
+    "tip": "text",
+    "e": "<strong>Noua Zeelandă</strong>, în 1893. Au urmat Finlanda (1906), Rusia și Marea Britanie (1918).",
+    "titlu": "primul stat",
+    "ind": "E un stat din Oceania, departe de Europa.",
+    "sec": "romania"
    }
   ],
   "unit": "istorie-7-u2"
@@ -100800,6 +106747,19 @@ window.BANK = {
     "g": "Gândește-te când a ajuns internetul la public."
    }
   ],
+  "r": [
+   {
+    "id": "rt-jocurile-video",
+    "t": "scris",
+    "q": "<p>În ce an a apărut în săli Pong, unul dintre primele jocuri video de succes?</p>",
+    "a": "1972",
+    "tip": "num",
+    "e": "În <strong>1972</strong>; au urmat consolele și calculatoarele personale.",
+    "titlu": "Pong",
+    "ind": "La începutul anilor 1970.",
+    "sec": "consecinte"
+   }
+  ],
   "unit": "istorie-7-u4"
  },
  "lumea-contemporana": {
@@ -101008,6 +106968,19 @@ window.BANK = {
     "g": "Desparte cuvântul: „multi-” înseamnă mai multe."
    }
   ],
+  "r": [
+   {
+    "id": "rt-lumea-contemporana",
+    "t": "scris",
+    "q": "<p>În ce an s-a destrămat URSS, iar lumea bipolară a luat sfârșit?</p>",
+    "a": "1991",
+    "tip": "num",
+    "e": "În <strong>1991</strong> (decembrie): URSS s-a destrămat în 15 state.",
+    "titlu": "sfârșitul lumii bipolare",
+    "ind": "La doi ani după căderea Zidului Berlinului (1989).",
+    "sec": "informatie"
+   }
+  ],
   "unit": "istorie-7-u4"
  },
  "marile-aliante": {
@@ -101207,6 +107180,19 @@ window.BANK = {
     "a": true,
     "e": "Tratatul nu a fost ratificat de Parlament.",
     "g": "Pare ciudat, fiindcă România a luptat apoi de partea Antantei. Tratatul însă a existat și a fost ținut secret."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-marile-aliante",
+    "t": "scris",
+    "q": "<p>În ce an s-a încheiat <strong>Antanta Cordială</strong>, între Marea Britanie și Franța?</p>",
+    "a": "1904",
+    "tip": "num",
+    "e": "<strong>1904</strong>.",
+    "titlu": "alianțe",
+    "ind": "Se află între convenția franco-rusă (1892) și acordul anglo-rus (1907).",
+    "sec": "personalitati"
    }
   ],
   "unit": "istorie-7-u1"
@@ -101414,6 +107400,19 @@ window.BANK = {
     "g": {
      "73": "Ai numărat și anul de pornire. Fă doar diferența dintre ani."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-migratiile",
+    "t": "scris",
+    "q": "<p>Politica de imigrație „Australia Albă” a durat până în 1973. În ce an a început?</p>",
+    "a": "1901",
+    "tip": "num",
+    "e": "În <strong>1901</strong>; a durat 72 de ani, până în 1973.",
+    "titlu": "începutul politicii",
+    "ind": "A început odată cu formarea federației australiene, la începutul secolului XX.",
+    "sec": "consecinte"
    }
   ],
   "unit": "istorie-7-u4"
@@ -101638,6 +107637,19 @@ window.BANK = {
     "g": "Poate te-ai gândit la asasinat, dar acela a fost pretextul. Cauzele se adună în ani."
    }
   ],
+  "r": [
+   {
+    "id": "rt-primul-razboi",
+    "t": "scris",
+    "q": "<p>În ce an au intrat Statele Unite în război, de partea Antantei?</p>",
+    "a": "1917",
+    "tip": "num",
+    "e": "În <strong>1917</strong>, la 6 aprilie.",
+    "titlu": "SUA",
+    "ind": "Au intrat după ce Germania a decretat războiul submarin fără restricții.",
+    "sec": "sfarsit"
+   }
+  ],
   "unit": "istorie-7-u1"
  },
  "protestul-tinerilor": {
@@ -101830,6 +107842,19 @@ window.BANK = {
     "a": true,
     "e": "Exemple din lecție: membrii organizației „Avram Iancu” și studenții din 1956.",
     "g": "În Vest protestul era un drept. În comunism, cine critica regimul era considerat dușman."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-protestul-tinerilor",
+    "t": "scris",
+    "q": "<p>În ce an au avut loc marile proteste ale studenților din Franța, numite „Mai ...”?</p>",
+    "a": "1968",
+    "tip": "num",
+    "e": "În <strong>mai 1968</strong>.",
+    "titlu": "Mai ...",
+    "ind": "E sfârșitul anilor 1960, în anul în care au intrat trupele sovietice în Cehoslovacia.",
+    "sec": "est"
    }
   ],
   "unit": "istorie-7-u4"
@@ -102090,6 +108115,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-razboiul-rece",
+    "t": "scris",
+    "q": "<p>În ce an a căzut Zidul Berlinului?</p>",
+    "a": "1989",
+    "tip": "num",
+    "e": "Pe <strong>9 noiembrie 1989</strong>.",
+    "titlu": "Zidul Berlinului",
+    "ind": "În același an cu Revoluția din România.",
+    "sec": "sfarsit"
+   }
+  ],
   "unit": "istorie-7-u4"
  },
  "recapitulare-u1": {
@@ -102292,6 +108330,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-recapitulare-u1",
+    "t": "scris",
+    "q": "<p>Care eveniment e primul în ordine cronologică: <strong>Antanta Cordială (1904)</strong>, <strong>Tripla Alianță (1882)</strong> sau <strong>tratatul de la Versailles (1919)</strong>? (scrie tratatul sau anul)</p>",
+    "a": "1882 / Tripla Alianță",
+    "tip": "text",
+    "e": "<strong>Tripla Alianță, 1882</strong>.",
+    "titlu": "ordinea",
+    "ind": "E cel mai vechi dintre cele trei.",
+    "sec": "testul"
+   }
+  ],
   "unit": "istorie-7-u1"
  },
  "recapitulare-u2": {
@@ -102486,6 +108537,20 @@ window.BANK = {
     "a": false,
     "e": "Fals: Gestapo era poliția secretă a Germaniei naziste; în URSS lagărele formau Gulagul.",
     "g": "Ai schimbat țara: Gestapo a fost creat de Göring."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-recapitulare-u2",
+    "t": "scris",
+    "q": "<p>Câți ani au trecut de la inventarea cinematografului (1895) până la primul film sonor (1927)?</p>",
+    "a": "32",
+    "tip": "num",
+    "e": "1927 − 1895 = <strong>32 de ani</strong>.",
+    "titlu": "câți ani au trecut",
+    "u": "de ani",
+    "ind": "Scazi anul mai vechi din cel mai nou.",
+    "sec": "testul"
    }
   ],
   "unit": "istorie-7-u2"
@@ -102683,6 +108748,19 @@ window.BANK = {
     "a": false,
     "e": "Fals: piloții-sinucigași (kamikaze) erau japonezi; SUA au câștigat prin victoriile navale (Midway) și puterea economică.",
     "g": "Ai schimbat tabăra: kamikaze e un cuvânt japonez."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-recapitulare-u3",
+    "t": "scris",
+    "q": "<p>Ce stat a anexat Germania prin Anschluss, în martie 1938?</p>",
+    "a": "Austria",
+    "tip": "text",
+    "e": "<strong>Austria</strong>, în martie 1938.",
+    "titlu": "Anschluss",
+    "ind": "E statul în care se născuse Hitler.",
+    "sec": "testul"
    }
   ],
   "unit": "istorie-7-u3"
@@ -102883,6 +108961,20 @@ window.BANK = {
      "1969": "1969 e anul primului om pe Lună. Gagarin a zburat mai devreme.",
      "1957": "1957 e anul Tratatului de la Roma, scris deja în șir. Gagarin a zburat după."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-recapitulare-u4",
+    "t": "scris",
+    "q": "<p>Câte state au fondat CECO, în 1951?</p>",
+    "a": "6",
+    "tip": "num",
+    "e": "<strong>6 state</strong>: Franța, RFG, Italia, Belgia, Țările de Jos și Luxemburg.",
+    "titlu": "statele fondatoare",
+    "u": "state",
+    "ind": "Franța, RFG, Italia și Benelux (Belgia, Olanda, Luxemburg).",
+    "sec": "testul"
    }
   ],
   "unit": "istorie-7-u4"
@@ -103101,6 +109193,19 @@ window.BANK = {
      "2": "Armstrong a fost primul om pe Lună, dar era american.",
      "3": "Oberth a fost un pionier al rachetelor, născut la Sibiu. El nu a zburat în spațiu."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-reconstructia",
+    "t": "scris",
+    "q": "<p>În ce an a anunțat secretarul de stat american George Marshall planul de ajutor pentru Europa?</p>",
+    "a": "1947",
+    "tip": "num",
+    "e": "În <strong>iunie 1947</strong>; ajutorul a curs între 1948 și 1952.",
+    "titlu": "Planul Marshall",
+    "ind": "La doi ani după sfârșitul războiului.",
+    "sec": "cotidian"
    }
   ],
   "unit": "istorie-7-u4"
@@ -103343,6 +109448,19 @@ window.BANK = {
     "g": "Fabricile de arme dădeau de lucru șomerilor. Deci s-au înarmat mai mult sau mai puțin?"
    }
   ],
+  "r": [
+   {
+    "id": "rt-relatii-internationale",
+    "t": "scris",
+    "q": "<p>În ce an a fost semnat Pactul Ribbentrop–Molotov, cu protocolul lui secret?</p>",
+    "a": "1939",
+    "tip": "num",
+    "e": "Pe <strong>23 august 1939</strong>.",
+    "titlu": "pactul",
+    "ind": "Cu o săptămână înainte de începutul celui de-Al Doilea Război Mondial.",
+    "sec": "pact"
+   }
+  ],
   "unit": "istorie-7-u3"
  },
  "romania-primul-razboi": {
@@ -103554,6 +109672,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-romania-primul-razboi",
+    "t": "scris",
+    "q": "<p>Cum se numește bătălia din vara lui 1917 în care armata română, condusă de Averescu, a trecut la ofensivă? (un singur cuvânt)</p>",
+    "a": "Mărăști",
+    "tip": "text",
+    "e": "Bătălia de la <strong>Mărăști</strong>.",
+    "titlu": "victoriile",
+    "ind": "Începe cu M și e cea mai la nord dintre cele trei.",
+    "sec": "victorii"
+   }
+  ],
   "unit": "istorie-7-u1"
  },
  "sua": {
@@ -103754,6 +109885,19 @@ window.BANK = {
      "1": "Scopul nu era pedeapsa. Pensiile și ajutoarele costă: de unde vin banii?",
      "3": "Scopul nu era pedeapsa. Pensiile și ajutoarele costă: de unde vin banii?"
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-sua",
+    "t": "scris",
+    "q": "<p>Cum se numea programul de reforme al președintelui Franklin D. Roosevelt?</p>",
+    "a": "New Deal",
+    "tip": "text",
+    "e": "<strong>New Deal</strong>: statul s-a implicat în relansarea economiei și în ajutorarea celor săraci.",
+    "titlu": "programul lui Roosevelt",
+    "ind": "Două cuvinte în engleză: „noua împărțire” (a cărților).",
+    "sec": "newdeal"
    }
   ],
   "unit": "istorie-7-u2"
@@ -103964,6 +110108,19 @@ window.BANK = {
      ]
     ],
     "e": "Atentate împotriva oamenilor politici."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-terorismul",
+    "t": "scris",
+    "q": "<p>În ce an au avut loc atentatele de la 11 septembrie din SUA?</p>",
+    "a": "2001",
+    "tip": "num",
+    "e": "În <strong>2001</strong>.",
+    "titlu": "11 septembrie",
+    "ind": "Au urmat războaiele din Afganistan și Irak.",
+    "sec": "combatere"
    }
   ],
   "unit": "istorie-7-u4"
@@ -104200,6 +110357,19 @@ window.BANK = {
     "g": "Poate te-ai gândit la 28 iunie 1919: aceea e semnarea tratatului cu Germania."
    }
   ],
+  "r": [
+   {
+    "id": "rt-tratatele-de-pace",
+    "t": "scris",
+    "q": "<p>În ce oraș (sau localitate) s-a semnat tratatul de pace cu Germania, în 1919? (un singur cuvânt)</p>",
+    "a": "Versailles",
+    "tip": "text",
+    "e": "La <strong>Versailles</strong>, la 28 iunie 1919.",
+    "titlu": "tratatele",
+    "ind": "E cunoscut pentru palatul cu Sala Oglinzilor.",
+    "sec": "romania-pace"
+   }
+  ],
   "unit": "istorie-7-u1"
  },
  "uniunea-europeana": {
@@ -104425,6 +110595,19 @@ window.BANK = {
      "36": "Ai numărat și anul de pornire. Fă doar diferența dintre ani.",
      "45": "Verifică scăderea cu împrumut: 1992 − 1957."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-uniunea-europeana",
+    "t": "scris",
+    "q": "<p>În ce an a intrat România în Uniunea Europeană?</p>",
+    "a": "2007",
+    "tip": "num",
+    "e": "Pe <strong>1 ianuarie 2007</strong>.",
+    "titlu": "aderarea României",
+    "ind": "Pe 1 ianuarie, împreună cu Bulgaria.",
+    "sec": "extindere"
    }
   ],
   "unit": "istorie-7-u4"
@@ -104674,6 +110857,21 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-viata-cotidiana",
+    "t": "scris",
+    "q": "<p>Italia cheltuia pentru sănătate <strong>261 lei</strong> pe locuitor, iar România <strong>85 lei</strong>. De câte ori mai mult cheltuia Italia? (rotunjit la întreg)</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "261 : 85 ≈ 3,07, deci de aproape <strong>3 ori</strong> mai mult.",
+    "titlu": "de câte ori mai mult",
+    "u": "ori",
+    "tol": 0.1,
+    "ind": "Împarți suma mai mare la cea mai mică.",
+    "sec": "sanatate"
+   }
+  ],
   "unit": "istorie-7-u2"
  },
  "viata-in-razboi": {
@@ -104881,6 +111079,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-viata-in-razboi",
+    "t": "scris",
+    "q": "<p>Din cei 600 000 de muncitori ai concernului, cel puțin <strong>80%</strong> erau străini sau prizonieri. Câți muncitori înseamnă asta?</p>",
+    "a": "480000",
+    "tip": "num",
+    "e": "600 000 × 80 : 100 = <strong>480 000</strong> de muncitori (și până la 540 000, dacă erau 90%).",
+    "titlu": "câți muncitori străini",
+    "u": "de muncitori",
+    "ind": "80% din 600 000 = 600 000 × 80 : 100.",
+    "sec": "ocupatie"
+   }
+  ],
   "unit": "istorie-7-u3"
  },
  "viata-in-transee": {
@@ -105083,6 +111295,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-viata-in-transee",
+    "t": "scris",
+    "q": "<p>În 1918, o pătrime din forța de muncă din Franța erau femei. Din fiecare 100 de lucrători, câte erau femei?</p>",
+    "a": "25",
+    "tip": "num",
+    "e": "100 : 4 = <strong>25</strong> de femei.",
+    "titlu": "femeile în fabrici",
+    "u": "femei",
+    "ind": "O pătrime înseamnă 1 din 4.",
+    "sec": "acasa"
+   }
+  ],
   "unit": "istorie-7-u1"
  },
  "culegerea-informatiilor": {
@@ -105242,6 +111468,20 @@ window.BANK = {
     "e": "10 × 5 = 50 de lei."
    }
   ],
+  "r": [
+   {
+    "id": "rt-culegerea-informatiilor",
+    "t": "scris",
+    "q": "<p>O familie cumpără 2 bilete de adult și 3 bilete de copil. Cât plătește în total, știind că biletul de adult costă 9 lei, iar cel de copil 5 lei?</p>",
+    "a": "33",
+    "tip": "num",
+    "e": "2 × 9 = 18 lei și 3 × 5 = 15 lei. Total: 18 + 15 = <strong>33 de lei</strong>.",
+    "titlu": "o familie în parc",
+    "u": "lei",
+    "ind": "Calculează separat adulții și copiii: 2 × 9 și 3 × 5. Apoi adună.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u6"
  },
  "impartirea-10-100-1000": {
@@ -105393,6 +111633,20 @@ window.BANK = {
     "q": "Pentru 100 de metri de beteală s-a plătit 300 de lei. Câți lei costă un metru?",
     "a": 3,
     "e": "300 : 100 = 3 lei."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-impartirea-10-100-1000",
+    "t": "scris",
+    "q": "<p>1 000 de cleme cântăresc 9 000 g. Câte grame cântărește o clemă?</p>",
+    "a": "9",
+    "tip": "num",
+    "e": "9 000 g : 1 000 = <strong>9 g</strong>. Proba: 9 × 1 000 = 9 000.",
+    "titlu": "clemele",
+    "u": "g",
+    "ind": "1 000 are trei zerouri: șterge trei zerouri din 9 000.",
+    "sec": "aplic"
    }
   ],
   "unit": "matematica-4-u5"
@@ -105560,6 +111814,19 @@ window.BANK = {
     "e": "6 × 4 = 24 și 26 − 24 = 2."
    }
   ],
+  "r": [
+   {
+    "id": "rt-impartirea-cu-rest",
+    "t": "scris",
+    "q": "<p>Împarte 47 la 9. Care este restul?</p>",
+    "a": "2",
+    "tip": "num",
+    "e": "9 × 5 = 45, iar 47 − 45 = <strong>2</strong>. Proba: 9 × 5 + 2 = 47.",
+    "titlu": "47 : 9",
+    "ind": "Caută în tabla lui 9 cel mai mare număr care nu depășește 47.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u5"
  },
  "impartirea-doua-cifre": {
@@ -105711,6 +111978,19 @@ window.BANK = {
     "q": "Într-un depozit s-au ambalat 3 648 de portocale în plase de câte 12. Câte plase s-au obținut?",
     "a": 304,
     "e": "3 648 : 12 = 304."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-impartirea-doua-cifre",
+    "t": "scris",
+    "q": "<p>Calculează 1 080 : 24.</p>",
+    "a": "45",
+    "tip": "num",
+    "e": "108 : 24 = 4, rest 12. Cobor 0: 120 : 24 = 5. Câtul este <strong>45</strong>. Proba: 45 × 24 = 1 080.",
+    "titlu": "1 080 : 24",
+    "ind": "Începe cu 108 : 24. 24 se cuprinde de 4 ori în 108 (4 × 24 = 96).",
+    "sec": "aplic"
    }
   ],
   "unit": "matematica-4-u5"
@@ -105867,6 +112147,19 @@ window.BANK = {
     "e": "98 − 4 × 2 = 90; 90 : 45 = 2."
    }
   ],
+  "r": [
+   {
+    "id": "rt-impartirea-numerelor",
+    "t": "scris",
+    "q": "<p>Elevii au 150 de globulețe. Pun 30 în brad, iar restul le împart egal la 8 copii. Câte globulețe primește fiecare copil?</p>",
+    "a": "15",
+    "tip": "num",
+    "e": "150 − 30 = 120, iar 120 : 8 = <strong>15</strong> globulețe.",
+    "titlu": "globulețele din brad",
+    "ind": "Întâi afli câte globulețe rămân: 150 − 30. Apoi împarți la 8.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u5"
  },
  "impartirea-o-cifra": {
@@ -106020,6 +112313,19 @@ window.BANK = {
     "e": "2 472 : 4 = 618."
    }
   ],
+  "r": [
+   {
+    "id": "rt-impartirea-o-cifra",
+    "t": "scris",
+    "q": "<p>Calculează în scris câtul 3 654 : 6.</p>",
+    "a": "609",
+    "tip": "num",
+    "e": "36 : 6 = 6; cobor 5: 6 nu se cuprinde în 5, scriu 0; cobor 4: 54 : 6 = 9. Câtul este <strong>609</strong>. Proba: 609 × 6 = 3 654.",
+    "titlu": "3 654 : 6",
+    "ind": "Atenție: după 36 : 6 = 6, cifra 5 nu se cuprinde în 6; scrie 0 la cât.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u5"
  },
  "impartirea-sumei": {
@@ -106160,6 +112466,19 @@ window.BANK = {
     "q": "Ilinca a decupat 48 de steluțe roșii, iar Pavel 40 de steluțe galbene. Le așază câte 8 într-o cutie. De câte cutii au nevoie?",
     "a": 11,
     "e": "(48 + 40) : 8 = 88 : 8 = 11."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-impartirea-sumei",
+    "t": "scris",
+    "q": "<p>Calculează (56 + 28) : 7.</p>",
+    "a": "12",
+    "tip": "num",
+    "e": "56 : 7 + 28 : 7 = 8 + 4 = <strong>12</strong>. Sau 84 : 7 = 12.",
+    "titlu": "(56 + 28) : 7",
+    "ind": "Împarte fiecare număr la 7 sau fă întâi suma 56 + 28.",
+    "sec": "aplic"
    }
   ],
   "unit": "matematica-4-u5"
@@ -106321,6 +112640,20 @@ window.BANK = {
     "e": "O pară costă 15 : 3 = 5 lei. 2 pere costă 10 lei, deci 4 mere costă 12 lei și un măr 3 lei."
    }
   ],
+  "r": [
+   {
+    "id": "rt-metoda-comparatiei",
+    "t": "scris",
+    "q": "<p>4 mere și 2 pere costă 22 de lei. 4 mere și 5 pere costă 37 de lei. Cât costă o pară?</p>",
+    "a": "5",
+    "tip": "num",
+    "e": "Cu 5 − 2 = 3 pere mai mult plătești 37 − 22 = 15 lei. O pară costă 15 : 3 = <strong>5 lei</strong>.",
+    "titlu": "mere și pere",
+    "u": "lei",
+    "ind": "Merele sunt la fel în ambele cumpărături. Compară numai ce diferă: perele și banii.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u7"
  },
  "metoda-grafica": {
@@ -106468,6 +112801,19 @@ window.BANK = {
     "q": "La un magazin sunt 72 de unelte. Lopețile sunt de 3 ori mai multe decât grebla. Câte lopeți sunt?",
     "a": 54,
     "e": "72 : 4 = 18 greble; 3 × 18 = 54 de lopeți."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-metoda-grafica",
+    "t": "scris",
+    "q": "<p>Suma a două numere este 50, iar diferența lor este 10. Care este numărul mai mare?</p>",
+    "a": "30",
+    "tip": "num",
+    "e": "50 − 10 = 40, iar 40 : 2 = 20 este numărul mai mic. Numărul mai mare: 20 + 10 = <strong>30</strong>.",
+    "titlu": "două numere",
+    "ind": "Scoate diferența din sumă: 50 − 10 = 40. Apoi împarte la 2.",
+    "sec": "aplic"
    }
   ],
   "unit": "matematica-4-u6"
@@ -106629,6 +112975,19 @@ window.BANK = {
     "e": "20 − 8 = 12, 12 + 3 = 15, 15 − 5 = 10."
    }
   ],
+  "r": [
+   {
+    "id": "rt-metoda-mersului-invers",
+    "t": "scris",
+    "q": "<p>Mă gândesc la un număr. Adun 15, împart la 3, scad 2 și obțin 8. Care este numărul?</p>",
+    "a": "15",
+    "tip": "num",
+    "e": "Înainte de − 2: 8 + 2 = 10. Înainte de : 3: 10 × 3 = 30. Înainte de + 15: 30 − 15 = <strong>15</strong>.",
+    "titlu": "numărul ascuns",
+    "ind": "Pornește de la 8. Desfă scăderea cu 2, apoi împărțirea la 3, apoi adunarea cu 15.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u7"
  },
  "necunoscut-impartire": {
@@ -106780,6 +113139,19 @@ window.BANK = {
     "q": "Emil are 10 portocale, adică de 5 ori mai multe decât Dana. Câte portocale are Dana?",
     "a": 2,
     "e": "5 × x = 10, deci x = 10 : 5 = 2."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-necunoscut-impartire",
+    "t": "scris",
+    "q": "<p>Află numărul d, dacă d : 7 = 15.</p>",
+    "a": "105",
+    "tip": "num",
+    "e": "d = 7 × 15 = <strong>105</strong>. Verificare: 105 : 7 = 15.",
+    "titlu": "d : 7 = 15",
+    "ind": "Deîmpărțitul este egal cu împărțitorul înmulțit cu câtul.",
+    "sec": "aplic"
    }
   ],
   "unit": "matematica-4-u5"
@@ -106943,6 +113315,19 @@ window.BANK = {
     "e": "36 − 12 = 24, iar 24 : 4 = 6."
    }
   ],
+  "r": [
+   {
+    "id": "rt-operatia-de-impartire",
+    "t": "scris",
+    "q": "<p>Află numărul de trei ori mai mare decât câtul numerelor 56 și 7.</p>",
+    "a": "24",
+    "tip": "num",
+    "e": "56 : 7 = 8, iar 8 × 3 = <strong>24</strong>.",
+    "titlu": "triplul câtului",
+    "ind": "Calculează întâi câtul 56 : 7, apoi înmulțește cu 3.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u5"
  },
  "operatii-si-metode-4": {
@@ -107100,6 +113485,19 @@ window.BANK = {
     "q": "3 caiete și 1 creion costă 15 lei. 3 caiete și 3 creioane costă 21 de lei. Cât costă un caiet, în lei?",
     "a": 4,
     "e": "2 creioane costă 6 lei, deci un creion 3 lei. 3 caiete costă 15 − 3 = 12 lei, deci un caiet 4 lei."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-operatii-si-metode-4",
+    "t": "scris",
+    "q": "<p>Mă gândesc la un număr. Îl înmulțesc cu 5, adun 3, împart la 6 și obțin 8. Care este numărul?</p>",
+    "a": "9",
+    "tip": "num",
+    "e": "8 × 6 = 48. Apoi 48 − 3 = 45. Apoi 45 : 5 = <strong>9</strong>.",
+    "titlu": "mers invers",
+    "ind": "Pornește de la 8: desfă împărțirea la 6, apoi adunarea cu 3, apoi înmulțirea cu 5.",
+    "sec": "aplic"
    }
   ],
   "unit": "matematica-4-u7"
@@ -107261,6 +113659,19 @@ window.BANK = {
     "e": "3 × 4 = 12, apoi 20 − 12 − 5 = 3 lei."
    }
   ],
+  "r": [
+   {
+    "id": "rt-ordinea-operatiilor",
+    "t": "scris",
+    "q": "<p>Calculează 40 − 6 × 5 + 12 : 4.</p>",
+    "a": "13",
+    "tip": "num",
+    "e": "6 × 5 = 30 și 12 : 4 = 3. Rămâne 40 − 30 + 3 = 10 + 3 = <strong>13</strong>.",
+    "titlu": "calcul fără paranteze",
+    "ind": "Întâi înmulțirea și împărțirea, apoi scăderea și adunarea, de la stânga la dreapta.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u7"
  },
  "organizarea-datelor-4": {
@@ -107412,6 +113823,19 @@ window.BANK = {
     "q": "Sonia crește 26 de porumbei albi și gri. Albii sunt cu 4 mai mulți decât cei gri. Câți porumbei gri are?",
     "a": 11,
     "e": "(26 − 4) : 2 = 11."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-organizarea-datelor-4",
+    "t": "scris",
+    "q": "<p>Suma a două numere este 58. Împărțind primul număr la al doilea obținem câtul 2 și restul 4. Care este numărul mai mic?</p>",
+    "a": "18",
+    "tip": "num",
+    "e": "58 − 4 = 54; 54 : 3 = <strong>18</strong> este numărul mai mic. Primul este 2 × 18 + 4 = 40. Verific: 40 + 18 = 58.",
+    "titlu": "tot cu rest",
+    "ind": "Scoate restul din sumă: 58 − 4 = 54. Apoi împarte la 3 (2 + 1 segmente).",
+    "sec": "aplic"
    }
   ],
   "unit": "matematica-4-u6"
@@ -107573,6 +113997,19 @@ window.BANK = {
     "e": "30 + 12 = 42 și 42 : 6 = 7 bomboane."
    }
   ],
+  "r": [
+   {
+    "id": "rt-parantezele",
+    "t": "scris",
+    "q": "<p>Calculează [ 40 − ( 9 + 3 ) × 2 ] : 4.</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "9 + 3 = 12, apoi 12 × 2 = 24. În paranteza pătrată: 40 − 24 = 16. La final 16 : 4 = <strong>4</strong>.",
+    "titlu": "paranteze",
+    "ind": "Întâi paranteza rotundă ( 9 + 3 ). Apoi înmulțirea, apoi scăderea în paranteza pătrată.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u7"
  },
  "probleme-patru-operatii": {
@@ -107732,6 +114169,20 @@ window.BANK = {
     "e": "80 × 6 = 480 de lei."
    }
   ],
+  "r": [
+   {
+    "id": "rt-probleme-patru-operatii",
+    "t": "scris",
+    "q": "<p>Tudor economisește câte 40 de lei pe lună, timp de 5 luni. Cumpără o minge de 35 de lei și o pereche de ghete de două ori mai scumpe decât mingea. Cu restul banilor cumpără 5 sticle cu apă la fel. Cât costă o sticlă?</p>",
+    "a": "19",
+    "tip": "num",
+    "e": "40 × 5 = 200; ghete: 35 × 2 = 70; 200 − 35 − 70 = 95; 95 : 5 = <strong>19 lei</strong>.",
+    "titlu": "economiile lui Tudor",
+    "u": "lei",
+    "ind": "Calculează întâi banii economisiți, apoi prețul ghetelor, apoi restul de bani.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u6"
  },
  "reprezentari-grafice": {
@@ -107885,6 +114336,19 @@ window.BANK = {
     "e": "3 × 20 + 10 = 70."
    }
   ],
+  "r": [
+   {
+    "id": "rt-reprezentari-grafice",
+    "t": "scris",
+    "q": "<p>Legenda spune ⭐ = 20 de copii. Vineri sunt 4 stele întregi și o jumătate de stea. Câți copii au venit vineri?</p>",
+    "a": "90",
+    "tip": "num",
+    "e": "4 × 20 = 80, iar jumătatea de stea înseamnă 10. Total: 80 + 10 = <strong>90</strong> de copii.",
+    "titlu": "jumătate de stea",
+    "ind": "Jumătatea unei stele valorează 10.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "matematica-4-u6"
  },
  "tabele-date": {
@@ -108032,6 +114496,19 @@ window.BANK = {
     "q": "Din 40 de elevi, 25 aleg fotbalul, iar restul desenul. Câți aleg desenul?",
     "a": 15,
     "e": "40 − 25 = 15."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-tabele-date",
+    "t": "scris",
+    "q": "<p>Câți elevi din clasa B s-au înscris, în total, la cele trei activități din tabel (Fotbal 8, Desen 5, Șah 7)?</p>",
+    "a": "20",
+    "tip": "num",
+    "e": "8 + 5 + 7 = <strong>20</strong> de elevi.",
+    "titlu": "clasa B",
+    "ind": "Adună numerele din coloana clasei B.",
+    "sec": "aplic"
    }
   ],
   "unit": "matematica-4-u6"
@@ -108280,6 +114757,19 @@ window.BANK = {
     "e": "1,41 + 1,73 = 3,14 și 1,42 + 1,74 = 3,16."
    }
   ],
+  "r": [
+   {
+    "id": "rt-adunarea-scaderea-reale",
+    "t": "scris",
+    "q": "<p>Calculează (√27 + √12) : √3.</p>",
+    "a": "5",
+    "tip": "num",
+    "e": "√27 + √12 = 3√3 + 2√3 = 5√3, iar 5√3 : √3 = <strong>5</strong>.",
+    "titlu": "reducerea termenilor",
+    "ind": "Scoate factorii: √27 = 3√3 și √12 = 2√3.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u1"
  },
  "asemanarea": {
@@ -108504,6 +114994,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-asemanarea",
+    "t": "scris",
+    "q": "<p>În △ABC, D ∈ AB, E ∈ BC, F ∈ AC, cu DF ∥ BC și DE ∥ AC. Dacă 4 · BE = BC, cât este AF / FC?</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "BE = BC / 4, EC = 3 · BC / 4, deci EC / BE = 3 și <strong>AF / FC = 3</strong>.",
+    "titlu": "aceeași configurație",
+    "ind": "AF / FC = AD / DB = EC / BE.",
+    "sec": "testul"
+   }
+  ],
   "unit": "matematica-7-u6"
  },
  "cercul": {
@@ -108725,6 +115228,20 @@ window.BANK = {
      ]
     ],
     "e": "2π · 5 = 10π; π · 25 = 25π; π · 5 = 5π; 25π · 72 : 360 = 5π."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-cercul",
+    "t": "scris",
+    "q": "<p>AB și AC sunt tangente din A la un cerc de centru O, iar ∢BAC = <strong>80°</strong>. Cât are ∢BOC?</p>",
+    "a": "100",
+    "tip": "num",
+    "e": "∢BOC = 360° − 90° − 90° − 80° = <strong>100°</strong>.",
+    "titlu": "tangentele din A",
+    "u": "°",
+    "ind": "În patrulaterul ABOC, unghiurile din B și C sunt drepte (raza e perpendiculară pe tangentă).",
+    "sec": "testul"
    }
   ],
   "unit": "matematica-7-u5"
@@ -108990,6 +115507,20 @@ window.BANK = {
     "e": "Arcul mic = unghiul la centru; arcul mare = 360° minus el; semicercul = 180°; cercul = 360°."
    }
   ],
+  "r": [
+   {
+    "id": "rt-coarde-arce",
+    "t": "scris",
+    "q": "<p>Într-un cerc de centru O, coarda AB are lungimea egală cu raza. Câte grade are unghiul la centru ∢AOB?</p>",
+    "a": "60",
+    "tip": "num",
+    "e": "△AOB are toate laturile egale, deci e echilateral: <strong>∢AOB = 60°</strong>.",
+    "titlu": "coarda cât raza",
+    "u": "°",
+    "ind": "Ce fel de triunghi este AOB, dacă OA, OB și AB sunt egale?",
+    "sec": "teoreme"
+   }
+  ],
   "unit": "matematica-7-u5"
  },
  "criterii-asemanare": {
@@ -109242,6 +115773,55 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-criterii-asemanare",
+    "t": "scris",
+    "q": "<p>△ABC ∼ △DEF, cu ∢A = ∢D = 50° și ∢B = ∢E = 70°. Câte grade are ∢F?</p>",
+    "a": "60",
+    "tip": "num",
+    "e": "∢C = 180° − 50° − 70° = 60°, iar ∢F ≡ ∢C, deci <strong>∢F = 60°</strong>.",
+    "titlu": "U.U.",
+    "u": "°",
+    "ind": "Al treilea unghi vine din suma de 180°. ∢F este congruent cu ∢C.",
+    "sec": "criteriul-uu"
+   },
+   {
+    "id": "rt-criterii-asemanare-2",
+    "t": "scris",
+    "q": "<p>△ABC are laturile 4 cm, 5 cm și 6 cm. △DEF are laturile 12 cm, 15 cm și 18 cm. Care este raportul de asemănare de la △ABC la △DEF, adică DE / AB?</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "12 / 4 = 15 / 5 = 18 / 6 = <strong>3</strong>: △ABC ∼ △DEF (L.L.L.).",
+    "titlu": "L.L.L.",
+    "ind": "Compară cea mai mică latură cu cea mai mică, ș.a.m.d.",
+    "sec": "lul-lll"
+   },
+   {
+    "id": "rt-criterii-asemanare-3",
+    "t": "scris",
+    "q": "<p>△ABC ∼ △DEF cu raportul de asemănare DE / AB = 4. Aria lui △ABC este 5 cm². Câți cm² are aria lui △DEF?</p>",
+    "a": "80",
+    "tip": "num",
+    "e": "k² = 16, deci aria lui △DEF este 5 · 16 = <strong>80 cm²</strong>.",
+    "titlu": "aria",
+    "u": "cm²",
+    "ind": "Aria se înmulțește cu k², nu cu k.",
+    "sec": "inaltimi"
+   },
+   {
+    "id": "rt-criterii-asemanare-4",
+    "t": "scris",
+    "q": "<p>La aceeași oră, un băț vertical de 2 m are umbra de 3 m, iar un copac are umbra de 21 m. Câți metri are înălțimea copacului?</p>",
+    "a": "14",
+    "tip": "num",
+    "e": "2 / 3 = h / 21, deci <strong>h = 2 · 21 : 3 = 14 m</strong>.",
+    "titlu": "umbra",
+    "u": "m",
+    "ind": "Razele Soarelui sunt paralele, deci triunghiurile (obiect, umbră) sunt asemenea.",
+    "sec": "distante"
+   }
+  ],
   "unit": "matematica-7-u6"
  },
  "dependente-functionale": {
@@ -109471,6 +116051,20 @@ window.BANK = {
      "72": "Ai luat patru laturi, ca la pătrat. Triunghiul are trei.",
      "6": "Ai împărțit la 3. Perimetrul adună cele trei laturi."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-dependente-functionale",
+    "t": "scris",
+    "q": "<p>Un autoturism merge cu viteza constantă de 80 km pe oră, deci distanța este y = 80x (x = timpul în ore). Câți kilometri parcurge în 4,5 ore?</p>",
+    "a": "360",
+    "tip": "num",
+    "e": "y = 80 · 4,5 = <strong>360 km</strong>.",
+    "titlu": "o regulă",
+    "u": "km",
+    "ind": "Înlocuiește x cu 4,5 în y = 80x.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u3"
@@ -109706,6 +116300,19 @@ window.BANK = {
     "a": false,
     "e": "Suma ar fi 120%; cercul întreg are 100%.",
     "g": "Adună feliile: 40 + 40 + 40 trece de 100."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-diagrame-frecvente",
+    "t": "scris",
+    "q": "<p>În diagrama circulară a 800 de elevi, 35% au ales fotbalul. Câți elevi sunt?</p>",
+    "a": "280",
+    "tip": "num",
+    "e": "35 : 100 · 800 = 35 · 8 = <strong>280</strong> de elevi.",
+    "titlu": "un procent din diagramă",
+    "ind": "Calculezi 35% din 800.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u3"
@@ -109948,6 +116555,19 @@ window.BANK = {
     "e": "Mijloc: (5, 4). Simetric: x = 16 − 2 = 14, y = 4 − 6 = –2. AB² = 36 + 16 = 52."
    }
   ],
+  "r": [
+   {
+    "id": "rt-distanta-puncte",
+    "t": "scris",
+    "q": "<p>Fie A(1, 2) și B(7, 10). Cât este lungimea segmentului AB?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "AB = √((7 − 1)² + (10 − 2)²) = √(36 + 64) = √100 = <strong>10</strong>.",
+    "titlu": "distanța",
+    "ind": "Diferențele pe axe sunt 6 și 8. Apoi teorema lui Pitagora.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u3"
  },
  "dreptunghiul": {
@@ -110158,6 +116778,20 @@ window.BANK = {
      ]
     ],
     "e": "O e centrul de simetrie, axele sunt mediatoarele laturilor, jumătățile diagonalelor sunt egale, toate unghiurile sunt drepte."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-dreptunghiul",
+    "t": "scris",
+    "q": "<p>În dreptunghiul ABCD, diagonala AC are <strong>14 cm</strong>, iar O este punctul de intersecție al diagonalelor. Cât are OB?</p>",
+    "a": "7",
+    "tip": "num",
+    "e": "BD = AC = 14 cm, iar O e mijlocul lui BD, deci OB = 14 : 2 = <strong>7 cm</strong>.",
+    "titlu": "jumătate de diagonală",
+    "u": "cm",
+    "ind": "Diagonalele dreptunghiului sunt egale și se înjumătățesc.",
+    "sec": "unghiuri"
    }
   ],
   "unit": "matematica-7-u4"
@@ -110394,6 +117028,19 @@ window.BANK = {
      "12.25": "Ai împărțit la 4, ca la perimetru. Aria este latura înmulțită cu ea însăși.",
      "24.5": "Ai împărțit la 2. Latura este numărul care, înmulțit cu el însuși, dă 49."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-ecuatia-x2-a",
+    "t": "scris",
+    "q": "<p>Rezolvă în ℝ ecuația 3x² − 7 = 41. Care este soluția pozitivă?</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "3x² = 48, deci x² = 16 și x = ±4. Soluția pozitivă este <strong>4</strong>.",
+    "titlu": "ecuație care se reduce",
+    "ind": "Aduni 7 și împarți la 3: obții x² = 16.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u1"
@@ -110659,6 +117306,19 @@ window.BANK = {
     "e": "x = 3; x = 5; x = 4; 3x = −6 ⇒ x = −2."
    }
   ],
+  "r": [
+   {
+    "id": "rt-ecuatii-gradul-1",
+    "t": "scris",
+    "q": "<p>Rezolvă în ℝ ecuația 5(x − 1) + 3 = 2x + 10. Care este soluția?</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "5x − 2 = 2x + 10 ⇒ 3x = 12 ⇒ <strong>x = 4</strong>. Verificare: 5 · 3 + 3 = 18 = 2 · 4 + 10.",
+    "titlu": "rezolvă ecuația",
+    "ind": "Desfă paranteza: 5x − 5 + 3 = 2x + 10, apoi separă termenii.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u2"
  },
  "ecuatii-sisteme": {
@@ -110901,6 +117561,19 @@ window.BANK = {
     "e": "x = 2; x = −2; x = 4; x = 5."
    }
   ],
+  "r": [
+   {
+    "id": "rt-ecuatii-sisteme",
+    "t": "scris",
+    "q": "<p>Rezolvă în ℝ ecuația 2x − 3 = 7 − 3x. Care este soluția?</p>",
+    "a": "2",
+    "tip": "num",
+    "e": "2x + 3x = 7 + 3 ⇒ 5x = 10 ⇒ <strong>x = 2</strong>. Verificare: 4 − 3 = 1 și 7 − 6 = 1.",
+    "titlu": "ecuație simplă",
+    "ind": "Treci termenii cu x în stânga și numerele în dreapta.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u2"
  },
  "egalitati": {
@@ -111134,6 +117807,19 @@ window.BANK = {
      "0.1": "Ai înmulțit cu 0,1 la sfârșit. Din 0,1x = 1, x se află prin împărțire.",
      "2.5": "Ai schimbat coeficienții între ei: 0,2 îl înmulțește pe y."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-egalitati",
+    "t": "scris",
+    "q": "<p>Numerele reale x și y verifică 3x + 3y = 30 și x − y = 4. Cât este x?</p>",
+    "a": "7",
+    "tip": "num",
+    "e": "3x + 3y = 30 ⇒ x + y = 10. Adunând cu x − y = 4 obții 2x = 14, deci <strong>x = 7</strong> (și y = 3).",
+    "titlu": "aflăm x",
+    "ind": "Împarte prima egalitate la 3, apoi adună membru cu membru.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u2"
@@ -111395,6 +118081,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-inmultirea-impartirea-reale",
+    "t": "scris",
+    "q": "<p>Calculează (√7 + 3)(√7 − 3).</p>",
+    "a": "-2",
+    "tip": "num",
+    "e": "(√7)² − 3² = 7 − 9 = <strong>−2</strong>.",
+    "titlu": "calcul prescurtat",
+    "ind": "Folosește (a + b)(a − b) = a² − b².",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u1"
  },
  "linia-mijlocie": {
@@ -111595,6 +118294,20 @@ window.BANK = {
      ]
     ],
     "e": "AG = 2/3 · 18 = 12, GD = 18 : 3 = 6; linia mijlocie = 18 : 2 = 9; perimetrul se înjumătățește: 15."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-linia-mijlocie",
+    "t": "scris",
+    "q": "<p>În △ABC, M și N sunt mijloacele laturilor AB și AC, iar BC = <strong>18 cm</strong>. Cât are MN?</p>",
+    "a": "9",
+    "tip": "num",
+    "e": "MN = BC : 2 = 18 : 2 = <strong>9 cm</strong>.",
+    "titlu": "linia mijlocie",
+    "u": "cm",
+    "ind": "Linia mijlocie e jumătate din latura cu care e paralelă.",
+    "sec": "teorema"
    }
   ],
   "unit": "matematica-7-u4"
@@ -111848,6 +118561,19 @@ window.BANK = {
     "e": "Formulele lecției."
    }
   ],
+  "r": [
+   {
+    "id": "rt-lungimea-aria",
+    "t": "scris",
+    "q": "<p>Aria unui disc cu raza de <strong>3 cm</strong> se scrie k · π cm². Cât este k?</p>",
+    "a": "9",
+    "tip": "num",
+    "e": "A = π · 3² = <strong>9π cm²</strong>, deci k = 9.",
+    "titlu": "aria discului",
+    "ind": "Aria discului este π · r².",
+    "sec": "aria"
+   }
+  ],
   "unit": "matematica-7-u5"
  },
  "media-ponderata-geometrica": {
@@ -112080,6 +118806,19 @@ window.BANK = {
     "a": false,
     "e": "Este întotdeauna între cea mai mică și cea mai mare.",
     "g": "Oricât de mare ar fi ponderea, media nu poate trece de nota cea mai mare."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-media-ponderata-geometrica",
+    "t": "scris",
+    "q": "<p>Notele 6 (pondere 1), 8 (pondere 1) și 9 (pondere 2). Care este media ponderată?</p>",
+    "a": "8",
+    "tip": "num",
+    "e": "(1 · 6 + 1 · 8 + 2 · 9) : 4 = (6 + 8 + 18) : 4 = 32 : 4 = <strong>8</strong>.",
+    "titlu": "media ponderată",
+    "ind": "Suma ponderilor este 1 + 1 + 2 = 4.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u1"
@@ -112355,6 +119094,19 @@ window.BANK = {
     "e": "Zecimalele lui −x sunt aceleași ca ale lui x, deci tot infinite neperiodice."
    }
   ],
+  "r": [
+   {
+    "id": "rt-multimea-reale",
+    "t": "scris",
+    "q": "<p>Care este cel mai mic număr întreg mai mare decât −√30?</p>",
+    "a": "-5",
+    "tip": "num",
+    "e": "25 &lt; 30 &lt; 36 ⇒ 5 &lt; √30 &lt; 6 ⇒ −6 &lt; −√30 &lt; −5. Cel mai mic număr întreg mai mare decât −√30 este <strong>−5</strong>.",
+    "titlu": "încadrare",
+    "ind": "Încadrează √30 între două numere naturale consecutive, apoi ia opusele.",
+    "sec": "comparare"
+   }
+  ],
   "unit": "matematica-7-u1"
  },
  "numere-reale": {
@@ -112588,6 +119340,19 @@ window.BANK = {
     "a": false,
     "e": "Orice număr real nenul la puterea 0 este 1, de exemplu 5⁰ = 1.",
     "g": "Urmărește șirul 2² = 4, 2¹ = 2: la fiecare pas se împarte la 2. Ce urmează?"
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-numere-reale",
+    "t": "scris",
+    "q": "<p>Calculează √100 − √(10² − 6²) + 2√0,25.</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "√100 = 10, √64 = 8 și 2 · √0,25 = 2 · 0,5 = 1, deci 10 − 8 + 1 = <strong>3</strong>.",
+    "titlu": "calcul cu rădăcini",
+    "ind": "10² − 6² = 64.",
+    "sec": "testul"
    }
   ],
   "unit": "matematica-7-u1"
@@ -112827,6 +119592,19 @@ window.BANK = {
     "e": "Noțiunile de bază ale unității."
    }
   ],
+  "r": [
+   {
+    "id": "rt-organizarea-datelor",
+    "t": "scris",
+    "q": "<p>Într-o clasă, 7 elevi fac baschet, 10 fotbal, 5 handbal și 3 volei; ceilalți 5 nu fac niciun sport. Câți elevi are clasa?</p>",
+    "a": "30",
+    "tip": "num",
+    "e": "7 + 10 + 5 + 3 + 5 = <strong>30</strong> de elevi.",
+    "titlu": "un tabel de frecvențe",
+    "ind": "Adună toate grupurile, inclusiv elevii fără sport.",
+    "sec": "test"
+   }
+  ],
   "unit": "matematica-7-u3"
  },
  "paralelogramul": {
@@ -113061,6 +119839,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-paralelogramul",
+    "t": "scris",
+    "q": "<p>În paralelogramul ABCD, ∢A = <strong>65°</strong>. Câte grade are ∢B?</p>",
+    "a": "115",
+    "tip": "num",
+    "e": "∢B = 180° − 65° = <strong>115°</strong>.",
+    "titlu": "unghiul alăturat",
+    "u": "°",
+    "ind": "Două unghiuri alăturate ale unui paralelogram sunt suplementare (au suma 180°).",
+    "sec": "unghiuri"
+   }
+  ],
   "unit": "matematica-7-u4"
  },
  "patratul": {
@@ -113272,6 +120064,20 @@ window.BANK = {
      "45": "Nu e diagonală. Compară triunghiurile din colțuri: sunt congruente, deci unghiurile din M se completează.",
      "60": "MNPQ are patru laturi egale, nu trei. Uită-te la unghiurile din M: ce sumă au cele de pe margini?"
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-patratul",
+    "t": "scris",
+    "q": "<p>În pătratul ABCD, câte grade are unghiul dintre diagonala AC și latura AB (∢BAC)?</p>",
+    "a": "45",
+    "tip": "num",
+    "e": "∢BAD = 90°, iar AC îl împarte în două unghiuri egale: ∢BAC = 90° : 2 = <strong>45°</strong>.",
+    "titlu": "diagonala pătratului",
+    "u": "°",
+    "ind": "Diagonala pătratului este și bisectoarea unghiurilor lui.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u4"
@@ -113523,6 +120329,20 @@ window.BANK = {
     "e": "Un patrulater are 4 laturi, 4 unghiuri și 2 diagonale; are 2 perechi de laturi opuse și 2 perechi de unghiuri opuse."
    }
   ],
+  "r": [
+   {
+    "id": "rt-patrulaterul-convex",
+    "t": "scris",
+    "q": "<p>Trei unghiuri ale unui patrulater convex au <strong>80°</strong>, <strong>95°</strong> și <strong>105°</strong>. Câte grade are al patrulea?</p>",
+    "a": "80",
+    "tip": "num",
+    "e": "360° − (80° + 95° + 105°) = 360° − 280° = <strong>80°</strong>.",
+    "titlu": "al patrulea unghi",
+    "u": "°",
+    "ind": "Suma unghiurilor unui patrulater convex este 360°.",
+    "sec": "suma"
+   }
+  ],
   "unit": "matematica-7-u4"
  },
  "patrulaterul": {
@@ -113717,6 +120537,20 @@ window.BANK = {
      ]
     ],
     "e": "Formulele din tabelul de mai sus."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-patrulaterul",
+    "t": "scris",
+    "q": "<p>Un dreptunghi are laturile de <strong>8 cm</strong> și <strong>5 cm</strong>. Ce arie are?</p>",
+    "a": "40",
+    "tip": "num",
+    "e": "A = 8 · 5 = <strong>40 cm²</strong>.",
+    "titlu": "aria dreptunghiului",
+    "u": "cm²",
+    "ind": "Aria dreptunghiului = lungimea · lățimea.",
+    "sec": "testul"
    }
   ],
   "unit": "matematica-7-u4"
@@ -113955,6 +120789,20 @@ window.BANK = {
      ]
     ],
     "e": "Toate vin din aria dreptunghiului, L · l."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-perimetre-arii",
+    "t": "scris",
+    "q": "<p>Un triunghi dreptunghic are catetele de <strong>5 cm</strong> și <strong>12 cm</strong>. Ce arie are?</p>",
+    "a": "30",
+    "tip": "num",
+    "e": "A = 5 · 12 : 2 = <strong>30 cm²</strong>.",
+    "titlu": "triunghiul dreptunghic",
+    "u": "cm²",
+    "ind": "La triunghiul dreptunghic, o catetă e înălțimea corespunzătoare celeilalte.",
+    "sec": "triunghi"
    }
   ],
   "unit": "matematica-7-u4"
@@ -114239,6 +121087,20 @@ window.BANK = {
     "e": "25 + 144 = 169; 64 + 225 = 289; 49 + 576 = 625; 400 + 441 = 841."
    }
   ],
+  "r": [
+   {
+    "id": "rt-pitagora",
+    "t": "scris",
+    "q": "<p>Un triunghi dreptunghic are catetele de <strong>16 cm</strong> și <strong>30 cm</strong>. Cât are ipotenuza?</p>",
+    "a": "34",
+    "tip": "num",
+    "e": "16² + 30² = 256 + 900 = 1156 și √1156 = <strong>34 cm</strong>.",
+    "titlu": "ipotenuza",
+    "u": "cm",
+    "ind": "Calculează 16² + 30² și extrage rădăcina pătrată.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u7"
  },
  "poligoane-regulate": {
@@ -114459,6 +121321,20 @@ window.BANK = {
      ]
     ],
     "e": "(n − 2) · 180° : n, sau 180° − 360° : n: 180 − 18 = 162; 180 − 12 = 168; 180 − 4 = 176; 180 − 60 = 120."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-poligoane-regulate",
+    "t": "scris",
+    "q": "<p>Un hexagon regulat este înscris într-un cerc cu raza de <strong>5 cm</strong>. Ce perimetru are?</p>",
+    "a": "30",
+    "tip": "num",
+    "e": "Latura = 5 cm, deci P = 6 · 5 = <strong>30 cm</strong>.",
+    "titlu": "perimetrul hexagonului",
+    "u": "cm",
+    "ind": "La hexagonul regulat, latura este egală cu raza cercului circumscris.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u5"
@@ -114709,6 +121585,20 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-probleme-ecuatii",
+    "t": "scris",
+    "q": "<p>O carte se scumpește cu 20% și ajunge să coste 60 de lei. Cât costa înainte de scumpire?</p>",
+    "a": "50",
+    "tip": "num",
+    "e": "1,2x = 60 ⇒ x = 60 : 1,2 = <strong>50 lei</strong>. Verificare: 20% din 50 = 10 și 50 + 10 = 60.",
+    "titlu": "scumpirea",
+    "u": "lei",
+    "ind": "Dacă prețul vechi e x, cel nou este x + 20% · x = 1,2x.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u2"
  },
  "produsul-cartezian": {
@@ -114941,6 +121831,19 @@ window.BANK = {
      "3": "Ai înmulțit. Din x · 3 = 15, x se află împărțind.",
      "1": "Ai scăzut. Perechile se numără prin înmulțire, deci te întorci prin împărțire."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-produsul-cartezian",
+    "t": "scris",
+    "q": "<p>Mulțimea A are 7 elemente, iar mulțimea B are 6 elemente. Câte elemente are A × B?</p>",
+    "a": "42",
+    "tip": "num",
+    "e": "card(A × B) = 7 · 6 = <strong>42</strong>.",
+    "titlu": "câte perechi",
+    "ind": "Înmulțești numărul de elemente al lui A cu cel al lui B.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u3"
@@ -115184,6 +122087,20 @@ window.BANK = {
      ]
     ],
     "e": "D este piciorul înălțimii; BC proiectat pe AB: B rămâne B, iar C se proiectează în A (AC ⊥ AB), deci rezultă segmentul AB."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-proiectii-inaltimea",
+    "t": "scris",
+    "q": "<p>Într-un triunghi dreptunghic, proiecțiile catetelor pe ipotenuză au <strong>5 cm</strong> și <strong>20 cm</strong>. Cât are înălțimea corespunzătoare ipotenuzei?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "AD² = 5 · 20 = 100, deci <strong>AD = 10 cm</strong>.",
+    "titlu": "înălțimea din proiecții",
+    "u": "cm",
+    "ind": "Înmulțește proiecțiile și extrage rădăcina pătrată.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u7"
@@ -115437,6 +122354,19 @@ window.BANK = {
     "g": "Exponentul negativ înseamnă invers, nu semn minus: 2⁻¹ = 1/2."
    }
   ],
+  "r": [
+   {
+    "id": "rt-puterea-intreaga",
+    "t": "scris",
+    "q": "<p>Calculează (3√2)² − (√3)⁴ + 2⁻² · 4.</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "18 − 9 + 1/4 · 4 = 18 − 9 + 1 = <strong>10</strong>.",
+    "titlu": "puteri",
+    "ind": "(3√2)² = 9 · 2 și (√3)⁴ = 3² = 9; 2⁻² = 1/4.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u1"
  },
  "radacina-patrata": {
@@ -115678,6 +122608,19 @@ window.BANK = {
     "g": "La înmulțire ar merge, la adunare nu. Încearcă cu a = 9 și b = 16."
    }
   ],
+  "r": [
+   {
+    "id": "rt-radacina-patrata",
+    "t": "scris",
+    "q": "<p>Calculează √0,16 + √1,21 − √0,04.</p>",
+    "a": "1,3",
+    "tip": "num",
+    "e": "√0,16 = 0,4, √1,21 = 1,1 și √0,04 = 0,2, deci 0,4 + 1,1 − 0,2 = <strong>1,3</strong>.",
+    "titlu": "radicali raționali",
+    "ind": "Află fiecare radical separat: 0,4 · 0,4 = 0,16 și așa mai departe.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u1"
  },
  "rationalizarea": {
@@ -115894,6 +122837,19 @@ window.BANK = {
      "8.8": "Ai adunat paranteza. În fața ei e minus.",
      "4": "4 este numitorul raționalizat. Simplifică-l cu 4 de sus și apoi scade."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-rationalizarea",
+    "t": "scris",
+    "q": "<p>Calculează 1/(√5 − 2) − 1/(√5 + 2).</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "1/(√5 − 2) = (√5 + 2)/1 și 1/(√5 + 2) = (√5 − 2)/1, deci diferența este (√5 + 2) − (√5 − 2) = <strong>4</strong>.",
+    "titlu": "două fracții",
+    "ind": "Raționalizează fiecare fracție cu conjugatul ei: √5 + 2, respectiv √5 − 2.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u1"
@@ -116159,6 +123115,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-reguli-radicali",
+    "t": "scris",
+    "q": "<p>Calculează √18 · √32 : √9.</p>",
+    "a": "8",
+    "tip": "num",
+    "e": "√18 · √32 = √576 = 24, iar 24 : √9 = 24 : 3 = <strong>8</strong>.",
+    "titlu": "produs și cât",
+    "ind": "Înmulțește sub un singur radical, apoi împarte la 3.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u1"
  },
  "rezolvarea-triunghiului": {
@@ -116417,6 +123386,20 @@ window.BANK = {
     "e": "Vezi tabelul de formule pentru poligoane regulate."
    }
   ],
+  "r": [
+   {
+    "id": "rt-rezolvarea-triunghiului",
+    "t": "scris",
+    "q": "<p>Un pătrat este înscris într-un cerc cu raza de <strong>6 cm</strong>. Cât este aria pătratului?</p>",
+    "a": "72",
+    "tip": "num",
+    "e": "A = 2 · 6² = 2 · 36 = <strong>72 cm²</strong> (diagonala 12 cm, latura 6√2, aria 72).",
+    "titlu": "pătratul înscris",
+    "u": "cm²",
+    "ind": "Aria unui pătrat înscris într-un cerc de rază R este 2R².",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u7"
  },
  "rombul": {
@@ -116620,6 +123603,20 @@ window.BANK = {
      ]
     ],
     "e": "Orice paralelogram are diagonalele cu același mijloc; dreptunghiul le are și egale, rombul și perpendiculare, pătratul și egale, și perpendiculare."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-rombul",
+    "t": "scris",
+    "q": "<p>Un unghi al unui romb are <strong>70°</strong>. Câte grade are unghiul alăturat lui?</p>",
+    "a": "110",
+    "tip": "num",
+    "e": "180° − 70° = <strong>110°</strong>.",
+    "titlu": "unghiurile rombului",
+    "u": "°",
+    "ind": "Rombul e un paralelogram: unghiurile alăturate sunt suplementare.",
+    "sec": "simetrie"
    }
   ],
   "unit": "matematica-7-u4"
@@ -116853,6 +123850,43 @@ window.BANK = {
      "3": "SQ e paralelă cu AB, dar mult mai scurtă: triunghiul CSQ e mai mic decât CAB.",
      "4.5": "Ai socotit SQ ca două treimi din AB. Numără treimile dinspre C."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-segmente-proportionale",
+    "t": "scris",
+    "q": "<p>AB = 3 m și CD = 60 cm. Cât este AB / CD?</p>",
+    "a": "5",
+    "tip": "num",
+    "e": "AB = 3 m = 300 cm, deci AB / CD = 300 / 60 = <strong>5</strong>.",
+    "titlu": "raportul în unități diferite",
+    "ind": "Transformă ambele lungimi în aceeași unitate, de exemplu în centimetri.",
+    "sec": "raport"
+   },
+   {
+    "id": "rt-segmente-proportionale-2",
+    "t": "scris",
+    "q": "<p>Punctul M se află pe segmentul AB, cu AB = 50 cm și AM / MB = 3 / 7. Câți centimetri are AM?</p>",
+    "a": "15",
+    "tip": "num",
+    "e": "AB = 3k + 7k = 10k = 50, deci k = 5 și <strong>AM = 3 · 5 = 15 cm</strong>.",
+    "titlu": "coeficientul k",
+    "u": "cm",
+    "ind": "Scrie AM = 3k și MB = 7k. Cât este AB în funcție de k?",
+    "sec": "proportionale"
+   },
+   {
+    "id": "rt-segmente-proportionale-3",
+    "t": "scris",
+    "q": "<p>Laturile unui triunghi sunt proporționale cu 2, 3 și 4, iar perimetrul este 45 cm. Câți centimetri are cea mai lungă latură?</p>",
+    "a": "20",
+    "tip": "num",
+    "e": "2k + 3k + 4k = 9k = 45, deci k = 5 și cea mai lungă latură are 4k = <strong>20 cm</strong>.",
+    "titlu": "laturi proporționale",
+    "u": "cm",
+    "ind": "Scrie laturile 2k, 3k și 4k și adună-le.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u6"
@@ -117101,6 +124135,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-sistem-axe",
+    "t": "scris",
+    "q": "<p>Punctul P(3, 2a − 8) se află pe axa Ox. Cât este a?</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "2a − 8 = 0, deci 2a = 8 și <strong>a = 4</strong>.",
+    "titlu": "un punct pe axa Ox",
+    "ind": "Pe Ox ordonata este 0.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u3"
  },
  "sisteme-ecuatii": {
@@ -117340,6 +124387,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-sisteme-ecuatii",
+    "t": "scris",
+    "q": "<p>Rezolvă sistemul x + y = 9 și 2x − y = 6. Cât este y?</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "3x = 15 ⇒ x = 5, apoi 5 + y = 9 ⇒ <strong>y = 4</strong>. Verificare: 10 − 4 = 6.",
+    "titlu": "reducerea",
+    "ind": "Aduni cele două ecuații membru cu membru: y dispare.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u2"
  },
  "tangente": {
@@ -117565,6 +124625,20 @@ window.BANK = {
      ]
     ],
     "e": "Mai mică decât raza: secantă; egală: tangentă; mai mare: exterioară."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-tangente",
+    "t": "scris",
+    "q": "<p>Din punctul M se duc tangentele MA și MB la un cerc. Dacă MA = <strong>5 cm</strong>, cât are MB?</p>",
+    "a": "5",
+    "tip": "num",
+    "e": "Segmentele tangente duse dintr-un punct exterior sunt congruente: <strong>MB = MA = 5 cm</strong>.",
+    "titlu": "tangentele egale",
+    "u": "cm",
+    "ind": "Ce știi despre segmentele tangente duse dintr-un punct exterior?",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u5"
@@ -117819,6 +124893,20 @@ window.BANK = {
     "e": "Teorema catetei (primele două), teorema înălțimii și teorema lui Pitagora."
    }
   ],
+  "r": [
+   {
+    "id": "rt-teorema-catetei",
+    "t": "scris",
+    "q": "<p>Într-un triunghi dreptunghic, ipotenuza are <strong>20 cm</strong>, iar proiecția unei catete pe ea are <strong>5 cm</strong>. Cât are acea catetă?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "AB² = 20 · 5 = 100, deci <strong>AB = 10 cm</strong>.",
+    "titlu": "cateta din ipotenuză și proiecție",
+    "u": "cm",
+    "ind": "Pătratul catetei este ipotenuza înmulțită cu proiecția.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u7"
  },
  "teorema-thales": {
@@ -118065,6 +125153,56 @@ window.BANK = {
     "e": "Thales, reciproca lui Thales, diagonalele trapezului (Thales aplicat în △OCD) și teorema bisectoarei."
    }
   ],
+  "r": [
+   {
+    "id": "rt-teorema-thales",
+    "t": "scris",
+    "q": "<p>În △ABC, DE ∥ BC, D ∈ AB, E ∈ AC. AD = 5 cm, DB = 10 cm și AE = 4 cm. Câți centimetri are AC?</p>",
+    "a": "12",
+    "tip": "num",
+    "e": "5 / 10 = 4 / EC, deci EC = 8 cm și AC = 4 + 8 = <strong>12 cm</strong>.",
+    "titlu": "Thales",
+    "u": "cm",
+    "ind": "Mai întâi EC, din AD / DB = AE / EC. Apoi AC = AE + EC.",
+    "sec": "thales"
+   },
+   {
+    "id": "rt-teorema-thales-2",
+    "t": "scris",
+    "q": "<p>În △ABC, D ∈ AB și E ∈ AC, cu AD = 2 cm, DB = 6 cm și AE = 3 cm. Câți centimetri trebuie să aibă EC ca să fie DE ∥ BC?</p>",
+    "a": "9",
+    "tip": "num",
+    "e": "2 / 6 = 3 / EC, deci EC = 6 · 3 : 2 = <strong>9 cm</strong>.",
+    "titlu": "reciproca",
+    "u": "cm",
+    "ind": "Cere ca AD / DB = AE / EC.",
+    "sec": "reciproca"
+   },
+   {
+    "id": "rt-teorema-thales-3",
+    "t": "scris",
+    "q": "<p>Un segment de 44 cm se împarte în trei părți proporționale cu 2, 3 și 6. Câți centimetri are cea mai mare parte?</p>",
+    "a": "24",
+    "tip": "num",
+    "e": "2k + 3k + 6k = 11k = 44, k = 4. Cea mai mare parte: 6k = <strong>24 cm</strong>.",
+    "titlu": "părți proporționale",
+    "u": "cm",
+    "ind": "Scrie părțile 2k, 3k, 6k și adună-le.",
+    "sec": "aplicatii"
+   },
+   {
+    "id": "rt-teorema-thales-4",
+    "t": "scris",
+    "q": "<p>În △ABC, AD este bisectoarea unghiului A, D ∈ BC. AB = 6 cm, AC = 9 cm și BC = 15 cm. Câți centimetri are DB?</p>",
+    "a": "6",
+    "tip": "num",
+    "e": "5k = 15, k = 3, deci <strong>DB = 2 · 3 = 6 cm</strong>.",
+    "titlu": "bisectoarea",
+    "u": "cm",
+    "ind": "DB / DC = AB / AC = 6 / 9 = 2 / 3. Scrie DB = 2k și DC = 3k.",
+    "sec": "bisectoare"
+   }
+  ],
   "unit": "matematica-7-u6"
  },
  "trapezul": {
@@ -118269,6 +125407,20 @@ window.BANK = {
      ]
     ],
     "e": "(14 + 6) : 2 = 10; (14 − 6) : 2 = 4; 14 + 6 = 20; perimetrul: 14 + 6 + 5 + 5 = 30 cm."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-trapezul",
+    "t": "scris",
+    "q": "<p>Un trapez are bazele de <strong>18 cm</strong> și <strong>10 cm</strong>. Cât are linia mijlocie?</p>",
+    "a": "14",
+    "tip": "num",
+    "e": "EF = (18 + 10) : 2 = 28 : 2 = <strong>14 cm</strong>.",
+    "titlu": "linia mijlocie",
+    "u": "cm",
+    "ind": "Linia mijlocie e semisuma bazelor: (B + b) : 2.",
+    "sec": "probleme"
    }
   ],
   "unit": "matematica-7-u4"
@@ -118560,6 +125712,20 @@ window.BANK = {
     "e": "Valorile se citesc din tabelul unghiurilor 30°, 45°, 60°."
    }
   ],
+  "r": [
+   {
+    "id": "rt-trigonometrie",
+    "t": "scris",
+    "q": "<p>În ΔABC, ∢A = 90°, BC = <strong>20 cm</strong> și sin B = <strong>0,6</strong>. Cât are cateta AC?</p>",
+    "a": "12",
+    "tip": "num",
+    "e": "0,6 = AC : 20, deci AC = 0,6 · 20 = <strong>12 cm</strong>.",
+    "titlu": "cateta din sinus",
+    "u": "cm",
+    "ind": "sin B = cateta opusă : ipotenuza = AC : BC.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u7"
  },
  "triunghiul-dreptunghic": {
@@ -118819,6 +125985,20 @@ window.BANK = {
     "e": "Cele trei teoreme și definiția sinusului din unitate."
    }
   ],
+  "r": [
+   {
+    "id": "rt-triunghiul-dreptunghic",
+    "t": "scris",
+    "q": "<p>Rombul ABCD are diagonalele AC = <strong>18 cm</strong> și BD = <strong>24 cm</strong>. Cât este perimetrul lui?</p>",
+    "a": "60",
+    "tip": "num",
+    "e": "AB² = 9² + 12² = 225, deci AB = 15 cm și P = 4 · 15 = <strong>60 cm</strong>.",
+    "titlu": "rombul",
+    "u": "cm",
+    "ind": "Diagonalele sunt perpendiculare și se înjumătățesc; latura este ipotenuza unui triunghi cu catetele 9 și 12.",
+    "sec": "testul"
+   }
+  ],
   "unit": "matematica-7-u7"
  },
  "triunghiuri-asemenea": {
@@ -119062,6 +126242,32 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-triunghiuri-asemenea",
+    "t": "scris",
+    "q": "<p>△ABC ∼ △DEF, AB = 4 cm, BC = 6 cm și DE = 10 cm. Câți centimetri are EF?</p>",
+    "a": "15",
+    "tip": "num",
+    "e": "DE / AB = 10 / 4 = 5 / 2, deci EF = 5 / 2 · BC = 5 / 2 · 6 = <strong>15 cm</strong>.",
+    "titlu": "laturi omoloage",
+    "u": "cm",
+    "ind": "Raportul DE / AB este raportul de asemănare. EF este omoloaga lui BC.",
+    "sec": "definitie"
+   },
+   {
+    "id": "rt-triunghiuri-asemenea-2",
+    "t": "scris",
+    "q": "<p>În △ABC, D ∈ AB, E ∈ AC și DE ∥ BC. AD = 4 cm, AB = 10 cm și DE = 6 cm. Câți centimetri are BC?</p>",
+    "a": "15",
+    "tip": "num",
+    "e": "4 / 10 = 6 / BC, deci BC = 10 · 6 : 4 = <strong>15 cm</strong>.",
+    "titlu": "teorema fundamentală",
+    "u": "cm",
+    "ind": "△ADE ∼ △ABC, deci AD / AB = DE / BC.",
+    "sec": "fundamentala"
+   }
+  ],
   "unit": "matematica-7-u6"
  },
  "unghi-inscris": {
@@ -119299,6 +126505,20 @@ window.BANK = {
     "e": "∢BOC = arcul; ∢BAC = arcul : 2; semicerc: 90°; D pe arcul mic vede arcul mare: (360° − 80°) : 2 = 140°."
    }
   ],
+  "r": [
+   {
+    "id": "rt-unghi-inscris",
+    "t": "scris",
+    "q": "<p>Un unghi înscris în cerc cuprinde între laturi un arc de <strong>110°</strong>. Câte grade are unghiul?</p>",
+    "a": "55",
+    "tip": "num",
+    "e": "110° : 2 = <strong>55°</strong>.",
+    "titlu": "unghiul înscris",
+    "u": "°",
+    "ind": "Unghiul înscris are jumătate din măsura arcului cuprins între laturi.",
+    "sec": "probleme"
+   }
+  ],
   "unit": "matematica-7-u5"
  },
  "bucegi": {
@@ -119473,6 +126693,19 @@ window.BANK = {
     "e": "Dă o informație reală, precisă."
    }
   ],
+  "r": [
+   {
+    "id": "rt-bucegi",
+    "t": "scris",
+    "q": "<p>Floarea-de-colț se mai numește și ___. Scrie numele.</p>",
+    "a": "albumeală / albumeala",
+    "tip": "text",
+    "e": "Floarea-de-colț se mai numește <strong>albumeală</strong>.",
+    "titlu": "alt nume al florii",
+    "ind": "Cauți în fragmentul despre floră. Numele vine de la culoarea ei albă, pufoasă.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "romana-4-u6"
  },
  "buletinul-meteo": {
@@ -119636,6 +126869,19 @@ window.BANK = {
     ],
     "a": 2,
     "e": "Imaginezi imaginea, mirosul și starea."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-buletinul-meteo",
+    "t": "scris",
+    "q": "<p>Cum se numesc, cu un singur cuvânt, ploaia, ninsoarea, lapovița și grindina?</p>",
+    "a": "precipitații / precipitatiile / precipitațiile",
+    "tip": "text",
+    "e": "<strong>Precipitații</strong>: apa care cade din nori.",
+    "titlu": "un singur cuvânt",
+    "ind": "Apare des în buletinul meteo: „___ sub formă de ploaie”.",
+    "sec": "vremea"
    }
   ],
   "unit": "romana-4-u6"
@@ -119808,6 +127054,19 @@ window.BANK = {
     "e": "Și semnezi cu numele întreg."
    }
   ],
+  "r": [
+   {
+    "id": "rt-cartea-postala",
+    "t": "scris",
+    "q": "<p>Pe spatele cărții poștale, în ce parte scrii destinatarul și adresa lui: în stânga sau în dreapta?</p>",
+    "a": "dreapta / în dreapta / partea dreaptă",
+    "tip": "text",
+    "e": "Destinatarul, adresa și codul poștal se scriu în <strong>dreapta</strong>; timbrul se lipește sus, în dreapta.",
+    "titlu": "unde scrii adresa?",
+    "ind": "În stânga e textul tău.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "romana-4-u6"
  },
  "invatam-cum-sa-invatam": {
@@ -119967,6 +127226,20 @@ window.BANK = {
     "q": "Legenda Mureșului și a Oltului are un autor cunoscut.",
     "a": false,
     "e": "Este o legendă **populară**, anonimă."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-invatam-cum-sa-invatam",
+    "t": "scris",
+    "q": "<p>Câți kilometri are râul Olt? Scrie doar numărul.</p>",
+    "a": "615",
+    "tip": "num",
+    "e": "Oltul are <strong>615 km</strong>.",
+    "titlu": "un număr din text",
+    "u": "km",
+    "ind": "Caută în cartonașul despre Olt.",
+    "sec": "informativ"
    }
   ],
   "unit": "romana-4-u6"
@@ -120141,6 +127414,19 @@ window.BANK = {
     "q": "„Te invit la ziua mea!” este o invitație completă.",
     "a": false,
     "e": "Lipsesc data, ora și locul."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-invitatia",
+    "t": "scris",
+    "q": "<p>Pe ce parte a plicului scrii numele și adresa celui care trimite invitația? Scrie un cuvânt: față sau spate.</p>",
+    "a": "spate / pe spate / spatele / spatele plicului",
+    "tip": "text",
+    "e": "Datele <strong>expeditorului</strong> se scriu pe <strong>spatele</strong> plicului; pe față stau datele destinatarului.",
+    "titlu": "unde scrii expeditorul?",
+    "ind": "Cel care trimite este expeditorul.",
+    "sec": "plicul"
    }
   ],
   "unit": "romana-4-u5"
@@ -120513,6 +127799,19 @@ window.BANK = {
     "e": "Ceilalți copii veneau pe potecă până la casa lui."
    }
   ],
+  "r": [
+   {
+    "id": "rt-micuta-mayrie",
+    "t": "scris",
+    "q": "<p>Scrie cuvântul care lipsește: va sau v-a?</p>",
+    "a": "v-a",
+    "tip": "text",
+    "e": "„Spiridușul <strong>v-a</strong> pregătit o surpriză” = a pregătit <strong>vouă</strong>. Se scrie cu cratimă.",
+    "titlu": "„Spiridușul ___ pregătit o surpriză vouă.”",
+    "ind": "Surpriza e pentru <strong>vouă</strong> și s-a întâmplat deja („a pregătit”).",
+    "sec": "scriu-corect"
+   }
+  ],
   "unit": "romana-4-u5"
  },
  "parola-mosului": {
@@ -120670,6 +127969,19 @@ window.BANK = {
      "rog"
     ],
     "e": "Pe curând! Drum bun!"
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-parola-mosului",
+    "t": "scris",
+    "q": "<p>Zâna a pus o a doua parolă: o formulă de <strong>încheiere</strong> a dialogului. M _ L Ț _ M _ S C. Scrie cuvântul.</p>",
+    "a": "mulțumesc",
+    "tip": "text",
+    "e": "<strong>MULȚUMESC</strong>: o formulă de încheiere a dialogului.",
+    "titlu": "o parolă nouă",
+    "ind": "Îl spui după ce cineva te-a ajutat.",
+    "sec": "parola"
    }
   ],
   "unit": "romana-4-u5"
@@ -120835,6 +128147,19 @@ window.BANK = {
     "q": "„Voi” este pluralul pronumelui „el”.",
     "a": false,
     "e": "„Voi” este pluralul lui **tu**; pluralul lui „el” este **ei**."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-primim-si-daruim",
+    "t": "scris",
+    "q": "<p>Vrei să împrumuți o carte de la un vecin în vârstă. Completează: „Bună ziua! ___ amabil, îmi puteți împrumuta cartea, vă rog?”</p>",
+    "a": "Fiți / fiti",
+    "tip": "text",
+    "e": "„Bună ziua! <strong>Fiți</strong> amabil, îmi puteți împrumuta cartea, vă rog?”",
+    "titlu": "formula de solicitare",
+    "ind": "E primul cuvânt al formulei „___ amabil!”, la forma de politețe.",
+    "sec": "test"
    }
   ],
   "unit": "romana-4-u5"
@@ -121009,6 +128334,19 @@ window.BANK = {
     "q": "Rolurile din grup se împart abia după prezentare.",
     "a": false,
     "e": "Se împart la început, în etapa strategiei de lucru."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-proiectul-documentare",
+    "t": "scris",
+    "q": "<p>Tabelul cu care colegii evaluează proiectul, cu coloanele „în totalitate”, „parțial”, „deloc”, se numește ___ de evaluare.</p>",
+    "a": "grilă / grila",
+    "tip": "text",
+    "e": "Este <strong>grila de evaluare</strong>.",
+    "titlu": "cum se numește tabelul?",
+    "ind": "Începe cu „g”. Îl folosești și la autoevaluare.",
+    "sec": "surse"
    }
   ],
   "unit": "romana-4-u6"
@@ -121197,6 +128535,19 @@ window.BANK = {
     "e": "Voi = mai mulți; el = unul."
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronumele-numarul",
+    "t": "scris",
+    "q": "<p>Scrie pronumele personal care poate ține locul cuvintelor „Bunica și mama”.</p>",
+    "a": "ele",
+    "tip": "text",
+    "e": "<strong>Ele</strong> fac cozonaci. Plural, două persoane de gen feminin → <em>ele</em>.",
+    "titlu": "„Bunica și mama fac cozonaci.”",
+    "ind": "Sunt două persoane (plural) și amândouă sunt de gen feminin.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "romana-4-u5"
  },
  "pronumele-persoana": {
@@ -121375,6 +128726,19 @@ window.BANK = {
     ],
     "a": 3,
     "e": "Cei care vorbesc, mai mulți: persoana I, plural."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pronumele-persoana",
+    "t": "scris",
+    "q": "<p>La ce persoană este pronumele „noi”? Scrie I, a II-a sau a III-a.</p>",
+    "a": "I / intai / persoana I / prima / 1",
+    "tip": "text",
+    "e": "„Noi” sunt <strong>cei care vorbesc</strong>, deci <strong>persoana I</strong>, numărul plural.",
+    "titlu": "„Noi plecăm la munte.”",
+    "ind": "Cine spune „noi”? Cei care vorbesc sau cei despre care se vorbește?",
+    "sec": "scriu"
    }
   ],
   "unit": "romana-4-u5"
@@ -121566,6 +128930,19 @@ window.BANK = {
     "e": "Ții seama cui îi vorbești, de scop și de împrejurare."
    }
   ],
+  "r": [
+   {
+    "id": "rt-schimbul-verbal",
+    "t": "scris",
+    "q": "<p>Completează cu pronumele de politețe pentru persoana cu care vorbești: „Doamnă învățătoare, ___ ne-ați citit o poveste minunată!”</p>",
+    "a": "dumneavoastră",
+    "tip": "text",
+    "e": "„Doamnă învățătoare, <strong>dumneavoastră</strong> ne-ați citit o poveste minunată!”",
+    "titlu": "un pronume de politețe",
+    "ind": "Vorbești chiar cu doamna învățătoare (persoana a II-a), cu respect.",
+    "sec": "aplic"
+   }
+  ],
   "unit": "romana-4-u5"
  },
  "solicitarile": {
@@ -121742,6 +129119,19 @@ window.BANK = {
     "q": "„Mulțumesc!” se potrivește la sfârșitul oricărei solicitări, și cu colegii, și cu adulții.",
     "a": true,
     "e": "Mulțumim după ce primim ce am cerut."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-solicitarile",
+    "t": "scris",
+    "q": "<p>Ce cere vorbitorul? Scrie un cuvânt: informație, repetare, sprijin sau obiect.</p>",
+    "a": "sprijin / sprijinul / ajutor / ajutorul",
+    "tip": "text",
+    "e": "Cere <strong>sprijin</strong> (ajutor). Nu cere un lucru, nici o informație.",
+    "titlu": "„Vă rog, am nevoie de sprijinul vostru!”",
+    "ind": "Vorbitorul spune „am nevoie de…”. De ce are nevoie?",
+    "sec": "scopul"
    }
   ],
   "unit": "romana-4-u5"
@@ -121926,6 +129316,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "DOOM3 e dicționarul care stabilește scrierea și accentuarea. Îl găsești și online."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-accentul",
+    "t": "scris",
+    "q": "<p>Pe ce silabă cade accentul în cuvântul „felinar” (fe-li-nar)?</p>",
+    "a": "ultima / ultima silabă",
+    "tip": "text",
+    "e": "Accentul cade pe <strong>ultima</strong> silabă: fe-li-<strong>NAR</strong>.",
+    "titlu": "poziția accentului",
+    "ind": "Silaba accentuată e „nar”.",
+    "sec": "omografe"
    }
   ],
   "unit": "romana-7-u1"
@@ -122123,6 +129526,19 @@ window.BANK = {
      "2": "„Însuși” e masculin. „Profesoarei” e feminin.",
      "3": "„Înșiși” e masculin plural. „Profesoarei” e feminin singular."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-adjectivul-de-intarire",
+    "t": "scris",
+    "q": "<p>„Directorul <strong>însuși</strong> a venit la spectacol.” Ce funcție sintactică are „însuși”?</p>",
+    "a": "atribut adjectival / atribut",
+    "tip": "text",
+    "e": "<em>însuși</em> determină substantivul „directorul”, deci e <strong>atribut adjectival</strong>.",
+    "titlu": "funcția adjectivului de întărire",
+    "ind": "Adjectivul de întărire determină un substantiv sau un pronume și se acordă cu el.",
+    "sec": "analiza"
    }
   ],
   "unit": "romana-7-u4"
@@ -122323,6 +129739,19 @@ window.BANK = {
     "q": "Repetiția adjectivului („dulce, dulce”) poate exprima superlativul absolut.",
     "a": true,
     "e": "„Dulce, dulce” înseamnă „foarte dulce”."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-adjectivul",
+    "t": "scris",
+    "q": "<p>Ce grad de comparație are „cea mai bună”, ca în „cea mai bună soluție”?</p>",
+    "a": "superlativ relativ / superlativ relativ de superioritate",
+    "tip": "text",
+    "e": "<strong>Superlativ relativ de superioritate</strong>: <em>cea mai</em> + adjectiv.",
+    "titlu": "gradul",
+    "ind": "Are „cea mai” și compară cu un grup.",
+    "sec": "grade"
    }
   ],
   "unit": "romana-7-u3"
@@ -122538,6 +129967,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-adverbul",
+    "t": "scris",
+    "q": "<p>„Actrița vorbește <strong>frumos</strong>.” Ce funcție sintactică are „frumos”?</p>",
+    "a": "circumstanțial de mod / complement circumstanțial de mod",
+    "tip": "text",
+    "e": "Vorbește cum? <strong>frumos</strong>: adverb de mod, <strong>circumstanțial de mod</strong>.",
+    "titlu": "funcția adverbului",
+    "ind": "Pune întrebarea de la verb: vorbește cum?",
+    "sec": "semiadverbe"
+   }
+  ],
   "unit": "romana-7-u5"
  },
  "am-legat": {
@@ -122735,6 +130177,19 @@ window.BANK = {
     "g": "Întreabă-te unde e ironia: în vorbe sau în întâmplare?"
    }
   ],
+  "r": [
+   {
+    "id": "rt-am-legat",
+    "t": "scris",
+    "q": "<p>Cum se numesc versurile care nu au rimă, dar își păstrează ritmul și măsura?</p>",
+    "a": "versuri albe / albe",
+    "tip": "text",
+    "e": "Sunt <strong>versurile albe</strong>. Cele <strong>libere</strong> nu au nici rimă, nici ritm.",
+    "titlu": "versuri albe",
+    "ind": "Au ritm și măsură, dar le lipsește doar rima.",
+    "sec": "ironie"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "aproape-de-ceilalti": {
@@ -122928,6 +130383,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-aproape-de-ceilalti",
+    "t": "scris",
+    "q": "<p>Care este participiul verbului „a găsi”?</p>",
+    "a": "găsit",
+    "tip": "text",
+    "e": "<em>găs-</em> + <strong>-it</strong> = <strong>găsit</strong>.",
+    "titlu": "participiul",
+    "ind": "„A găsi” e din conjugarea a IV‑a, cu sufixul -it.",
+    "sec": "notiuni"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "arta-spectacolului": {
@@ -123100,6 +130568,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Sunt colegi și prieteni; au mici certuri, dar se împacă."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-arta-spectacolului",
+    "t": "scris",
+    "q": "<p>Cine coordonează întreaga echipă a unui spectacol și îi dă viziunea?</p>",
+    "a": "regizorul / regizor / regizoarea",
+    "tip": "text",
+    "e": "<strong>Regizorul</strong>: el decide cum va arăta și cum se va juca spectacolul.",
+    "titlu": "cine conduce spectacolul",
+    "ind": "Actorii, scenograful și tehnicienii lucrează după indicațiile lui.",
+    "sec": "oamenii"
    }
   ],
   "unit": "romana-7-u5"
@@ -123286,6 +130767,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Gellu Naum, poveste în versuri despre pinguinul Apolodor."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-ascultarea-activa",
+    "t": "scris",
+    "q": "<p>— Ieri am fost la meci și am pierdut.\n— Chiar? Cum a fost?</p>\n<p>Ce tehnică de ascultare activă folosește cel care răspunde?</p>",
+    "a": "întrebări de clarificare / întrebare de clarificare / clarificare",
+    "tip": "text",
+    "e": "Cu „Chiar? Cum a fost?” ascultătorul cere detalii: <strong>întrebări de clarificare</strong>.",
+    "titlu": "ce tehnică e?",
+    "ind": "Nu repetă ideea cu alte cuvinte și nu povestește despre el: cere mai multe detalii.",
+    "sec": "tehnici"
    }
   ],
   "unit": "romana-7-u5"
@@ -123475,6 +130969,19 @@ window.BANK = {
     "a": false,
     "e": "Secretara reprezintă școala, deci elevul i se adresează cu respect, formal.",
     "g": "Contează rolul: secretara reprezintă o instituție, deci te adresezi cu respect."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-atitudini-comunicative",
+    "t": "scris",
+    "q": "<p>În „Doamnă director, dumneavoastră ați hotărât?”, ce pronume de politețe apare?</p>",
+    "a": "dumneavoastră",
+    "tip": "text",
+    "e": "<strong>Dumneavoastră</strong> este pronumele de politețe; verbul „ați hotărât” e la persoana a II-a plural, formă reverențioasă.",
+    "titlu": "pronumele de politețe",
+    "ind": "Se adresează unei singure persoane, dar cu forma de plural.",
+    "sec": "respect"
    }
   ],
   "unit": "romana-7-u3"
@@ -123671,6 +131178,19 @@ window.BANK = {
     "g": {
      "2": "Seamănă la scris, dar mărțișorul e legat de o lună, nu de o zi a săptămânii."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-baba-dochia",
+    "t": "scris",
+    "q": "<p>De ce zeu roman al războiului vine numele lunii martie, deci și al mărțișorului?</p>",
+    "a": "Marte",
+    "tip": "text",
+    "e": "<strong>Martie</strong> vine de la zeul <strong>Marte</strong>; mărțișor = martie + sufixul <em>-ișor</em>.",
+    "titlu": "numele lunii",
+    "ind": "Numele lunii vine de la un zeu: citește caseta „Numele”.",
+    "sec": "martisorul"
    }
   ],
   "unit": "romana-7-u4"
@@ -124045,6 +131565,19 @@ window.BANK = {
     "e": "Textul se scrie cu cuvintele tale."
    }
   ],
+  "r": [
+   {
+    "id": "rt-caracterizarea-personajului",
+    "t": "scris",
+    "q": "<p>În ce parte a caracterizării scrii ce îți place sau ce nu îți place la personaj și dacă e memorabil?</p>",
+    "a": "concluzie / concluzia / încheiere / încheierea",
+    "tip": "text",
+    "e": "Părerea ta despre personaj se scrie în <strong>concluzie</strong> (încheiere).",
+    "titlu": "ce paragraf?",
+    "ind": "Este ultimul paragraf.",
+    "sec": "structura"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "categorii-semantice": {
@@ -124244,6 +131777,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-categorii-semantice",
+    "t": "scris",
+    "q": "<p>Care cuvânt se potrivește: „Examenul va avea loc într-o probă ___ (oral / orar)”?</p>",
+    "a": "oral",
+    "tip": "text",
+    "e": "Proba este <strong>orală</strong> (rostită). <em>Orar</em> e programul pe ore.",
+    "titlu": "paronimul potrivit",
+    "ind": "Care cuvânt înseamnă „rostit”?",
+    "sec": "paronime"
+   }
+  ],
   "unit": "romana-7-u1"
  },
  "cererea": {
@@ -124437,6 +131983,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Cererea e un text oficial: te adresezi unei instituții."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-cererea",
+    "t": "scris",
+    "q": "<p>Cu ce cuvânt începe primul paragraf al unei cereri, înainte de numele tău? (Ex.: „____, Ana Popescu, elevă în clasa a VII-a…”)</p>",
+    "a": "Subsemnata / Subsemnatul",
+    "tip": "text",
+    "e": "Primul paragraf începe cu <strong>Subsemnatul</strong> / <strong>Subsemnata</strong>, urmat de virgulă și numele tău.",
+    "titlu": "începutul cererii",
+    "ind": "E un cuvânt care înseamnă „cel care semnează mai jos”.",
+    "sec": "cererea"
    }
   ],
   "unit": "romana-7-u5"
@@ -124638,6 +132197,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Întâmplarea e urmărită prin gândurile și faptele cerșetorului."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-cersetorul-si-regele",
+    "t": "scris",
+    "q": "<p>Titlul „Cerșetorul și regele” pune alături doi oameni aflați la capete opuse ale societății. Ce figură de stil este aceasta?</p>",
+    "a": "antiteză",
+    "tip": "text",
+    "e": "Două substantive cu sensuri opuse formează o <strong>antiteză</strong>.",
+    "titlu": "figura de stil",
+    "ind": "Gândește-te la sensurile opuse: cel mai sărac și cel mai bogat.",
+    "sec": "planul"
    }
   ],
   "unit": "romana-7-u4"
@@ -124844,6 +132416,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-circumstantialul-de-scop",
+    "t": "scris",
+    "q": "<p>„Elevii au strâns haine pentru a ajuta o familie.” (scrisă de noi) Ce funcție are „pentru a ajuta o familie”?</p>",
+    "a": "circumstanțial de scop / scop / circumstanțial final",
+    "tip": "text",
+    "e": "Arată <strong>scopul</strong> strângerii hainelor: <strong>circumstanțial de scop</strong>, exprimat prin infinitiv cu prepoziția <em>pentru</em>.",
+    "titlu": "ce funcție are?",
+    "ind": "Pune întrebarea „cu ce intenție?”.",
+    "sec": "scop"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "combinatii-adjectiv": {
@@ -125038,6 +132623,19 @@ window.BANK = {
     "a": false,
     "e": "Este și adjunct (pentru „fata”), și centru (pentru „de emoții”).",
     "g": "Uită-te în ambele părți: „surprinsă” depinde de „fata”, dar are și ea ceva care depinde de ea."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-combinatii-adjectiv",
+    "t": "scris",
+    "q": "<p>În „Fata mare a plecat.”, ce funcție are adjectivul „mare”?</p>",
+    "a": "atribut adjectival",
+    "tip": "text",
+    "e": "<strong>Atribut adjectival</strong>, pentru că determină substantivul <em>fata</em>.",
+    "titlu": "funcția adjectivului",
+    "ind": "Determină substantivul „fata”, nu stă după un verb copulativ.",
+    "sec": "centru"
    }
   ],
   "unit": "romana-7-u3"
@@ -125249,6 +132847,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-combinatii-pronume",
+    "t": "scris",
+    "q": "<p>„<strong>Cine</strong> a venit la repetiție?” Ce funcție sintactică are „cine”?</p>",
+    "a": "subiect",
+    "tip": "text",
+    "e": "<em>cine</em> e pronume interogativ, N., <strong>subiect</strong> (cine a venit?).",
+    "titlu": "pronumele interogativ",
+    "ind": "Cine face acțiunea „a venit”?",
+    "sec": "analiza"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "combinatii-substantiv": {
@@ -125453,6 +133064,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-combinatii-substantiv",
+    "t": "scris",
+    "q": "<p>În „Îi dau băiatului un sfat.”, ce funcție sintactică are „băiatului”?</p>",
+    "a": "complement indirect / CI",
+    "tip": "text",
+    "e": "„Băiatului” răspunde la <em>cui?</em> și este la <strong>dativ</strong>: <strong>complement indirect</strong>.",
+    "titlu": "funcția",
+    "ind": "Pune întrebarea „cui dau sfatul?”.",
+    "sec": "complemente"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "compunerea": {
@@ -125652,6 +133276,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-compunerea",
+    "t": "scris",
+    "q": "<p>„Pierde-vară” este un cuvânt compus prin…</p>",
+    "a": "subordonare",
+    "tip": "text",
+    "e": "Procedeul este <strong>subordonarea</strong>.",
+    "titlu": "ce procedeu?",
+    "ind": "Un termen depinde de celălalt: pierde ce? vara.",
+    "sec": "abrevieri"
+   }
+  ],
   "unit": "romana-7-u1"
  },
  "conflictul": {
@@ -125833,6 +133470,19 @@ window.BANK = {
     "g": {
      "1": "Nu se ciocnește cu altcineva: „nu cuteza” arată o ezitare în sinea lui."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-conflictul",
+    "t": "scris",
+    "q": "<p>„Doi elevi se ceartă pentru ultimul loc din bancă.” (scris de noi) Ce fel de conflict este?</p>",
+    "a": "exterior / conflict exterior",
+    "tip": "text",
+    "e": "Se ceartă <strong>două personaje</strong>: conflict <strong>exterior</strong>.",
+    "titlu": "ce fel de conflict este?",
+    "ind": "Se ciocnesc două persoane sau un om cu sine însuși?",
+    "sec": "conflict"
    }
   ],
   "unit": "romana-7-u2"
@@ -126037,6 +133687,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-conjunctia",
+    "t": "scris",
+    "q": "<p>„Am învățat toată seara, deci sunt pregătită.” Ce fel de conjuncție este „deci”?</p>",
+    "a": "concluzivă / conjuncție concluzivă",
+    "tip": "text",
+    "e": "<em>Deci</em> arată o concluzie: conjuncție <strong>concluzivă</strong>.",
+    "titlu": "felul conjuncției",
+    "ind": "Propoziția a doua arată concluzia.",
+    "sec": "virgula"
+   }
+  ],
   "unit": "romana-7-u1"
  },
  "contacte-culturale": {
@@ -126211,6 +133874,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Fiecare cultură învață de la altele."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-contacte-culturale",
+    "t": "scris",
+    "q": "<p>Păstrarea conștientă a obiceiurilor, adresată și celor din afara comunității, se numește…</p>",
+    "a": "tradiție",
+    "tip": "text",
+    "e": "Se numește <strong>tradiție</strong>.",
+    "titlu": "un termen",
+    "ind": "Cuvântul vine din latinescul „traditio”.",
+    "sec": "contacte"
    }
   ],
   "unit": "romana-7-u1"
@@ -126424,6 +134100,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-cu-noroc-fara-noroc",
+    "t": "scris",
+    "q": "<p>„Ascultă sfatul <strong>oricui</strong>.” În ce caz este „oricui”?</p>",
+    "a": "genitiv / G / G.",
+    "tip": "text",
+    "e": "Sfatul cui? <strong>oricui</strong>: pronume nehotărât în <strong>genitiv</strong>, atribut pronominal genitival.",
+    "titlu": "cazul pronumelui",
+    "ind": "Pune întrebarea de la substantiv: sfatul cui?",
+    "sec": "evaluarea"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "derivarea": {
@@ -126612,6 +134301,19 @@ window.BANK = {
     "g": {
      "1": "La plural se adaugă altă terminație, gramaticală. Caută forma din dicționar."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-derivarea",
+    "t": "scris",
+    "q": "<p>Care este sufixul lexical din cuvântul „copilaș”? (scrie sufixul, cu cratimă)</p>",
+    "a": "-aș / aș",
+    "tip": "text",
+    "e": "<em>copil</em> + <strong>-aș</strong> → <em>copilaș</em>.",
+    "titlu": "sufixul",
+    "ind": "Cuvântul de bază este „copil”.",
+    "sec": "derivate"
    }
   ],
   "unit": "romana-7-u1"
@@ -126803,6 +134505,19 @@ window.BANK = {
     "e": "Apoi elementele și proprietățile."
    }
   ],
+  "r": [
+   {
+    "id": "rt-descrierea-chipului",
+    "t": "scris",
+    "q": "<p>La ce persoană se face de obicei descrierea obiectivă?</p>",
+    "a": "persoana a III-a / a treia / a III-a",
+    "tip": "text",
+    "e": "Descrierea obiectivă se face la <strong>persoana a III-a</strong>.",
+    "titlu": "persoana",
+    "ind": "Cel care descrie nu vorbește despre sine.",
+    "sec": "chipul"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "descrierea-scrisa": {
@@ -126979,6 +134694,19 @@ window.BANK = {
     "q": "Textul final trebuie să fie scris lizibil și bine așezat în pagină.",
     "a": true,
     "e": "Este un criteriu din grilă."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-descrierea-scrisa",
+    "t": "scris",
+    "q": "<p>Câte cuvinte are cel puțin o descriere, după cerința din manual?</p>",
+    "a": "150",
+    "tip": "num",
+    "e": "<strong>150</strong> de cuvinte, cel puțin (până la aproximativ 300).",
+    "titlu": "lungimea",
+    "ind": "E mai mult de 100 și mai puțin de 200.",
+    "sec": "redactarea"
    }
   ],
   "unit": "romana-7-u3"
@@ -127161,6 +134889,19 @@ window.BANK = {
     "g": {
      "1": "Comparația ar avea „ca”. Aici sunt doar însușiri puse lângă substantiv."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-descrierea-unei-emotii",
+    "t": "scris",
+    "q": "<p>La ce persoană și număr se scrie descrierea unei emoții personale?</p>",
+    "a": "persoana I singular / persoana întâi singular / I singular",
+    "tip": "text",
+    "e": "<strong>Persoana I, singular</strong> (<em>am simțit</em>), la <strong>timpul trecut</strong>.",
+    "titlu": "persoana",
+    "ind": "Povestești despre tine.",
+    "sec": "emotia"
    }
   ],
   "unit": "romana-7-u3"
@@ -127349,6 +135090,19 @@ window.BANK = {
     "a": false,
     "e": "Are scară unitonală și ritm liber.",
     "g": "Ritmul liber lasă cântărețul să lungească notele după cum simte."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-dorul-si-iubirea",
+    "t": "scris",
+    "q": "<p>Cum se numește opera lirică a folclorului românesc în care dorul este cuvânt-cheie?</p>",
+    "a": "doina / doină",
+    "tip": "text",
+    "e": "<strong>Doina</strong>, expresie a unui sentiment individual cu valoare general umană.",
+    "titlu": "termenul",
+    "ind": "A intrat în 2009 în Patrimoniul UNESCO.",
+    "sec": "mituri"
    }
   ],
   "unit": "romana-7-u3"
@@ -127571,6 +135325,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-doua-loturi",
+    "t": "scris",
+    "q": "<p>Cum se numește personajul principal din „Două loturi” de I.L. Caragiale (prenumele)?</p>",
+    "a": "Lefter / Lefter Popescu",
+    "tip": "text",
+    "e": "<strong>Lefter Popescu</strong>, un mic funcționar din Bucureștiul de la 1900.",
+    "titlu": "personajul principal",
+    "ind": "Numele lui de familie e Popescu.",
+    "sec": "intamplarile"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "enciclopedia": {
@@ -127756,6 +135523,19 @@ window.BANK = {
     "e": "Wikipedia a pornit în 2001; varianta în limba română, în 2003."
    }
   ],
+  "r": [
+   {
+    "id": "rt-enciclopedia",
+    "t": "scris",
+    "q": "<p>Într-o enciclopedie online, cum se numesc cuvintele evidențiate cu albastru, care te duc la alte articole?</p>",
+    "a": "hiperlinkuri / hiperlink / hiperlinkul",
+    "tip": "text",
+    "e": "Cuvintele albastre sunt <strong>hiperlinkuri</strong>: te duc la alte articole.",
+    "titlu": "în enciclopedia online",
+    "ind": "Sunt legături între pagini; numele începe cu „hiper”.",
+    "sec": "citarea"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "etapele-scrierii": {
@@ -127937,6 +135717,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Decor, mimică, gesturi, recuzită."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-etapele-scrierii",
+    "t": "scris",
+    "q": "<p>Într-o recenzie, unde se pune recomandarea către public?</p>",
+    "a": "încheiere / în încheiere",
+    "tip": "text",
+    "e": "Recomandarea se pune în <strong>încheiere</strong>.",
+    "titlu": "unde?",
+    "ind": "Este ultima parte.",
+    "sec": "recenzia"
    }
   ],
   "unit": "romana-7-u1"
@@ -128127,6 +135920,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Se încheie cu o concluzie."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-fapte-opinii",
+    "t": "scris",
+    "q": "<p>„Un an are 12 luni.” (scris de noi) Ce exprimă?</p>",
+    "a": "fapt / un fapt",
+    "tip": "text",
+    "e": "Se verifică ușor, deci e un <strong>fapt</strong>.",
+    "titlu": "fapt sau opinie?",
+    "ind": "Se poate verifica în calendar?",
+    "sec": "fapte"
    }
   ],
   "unit": "romana-7-u2"
@@ -128324,6 +136130,19 @@ window.BANK = {
     "e": "Peisajul e calm, ca într-un vis."
    }
   ],
+  "r": [
+   {
+    "id": "rt-figuri-de-stil",
+    "t": "scris",
+    "q": "<p>În „să-mi cadă <strong>lin</strong> pe piept”, ce parte de vorbire exprimă epitetul „lin”?</p>",
+    "a": "adverb",
+    "tip": "text",
+    "e": "<em>Lin</em> determină verbul <em>să cadă</em> și arată felul acțiunii: <strong>epitet exprimat prin adverb</strong>.",
+    "titlu": "epitetul",
+    "ind": "„Lin” spune cum cade, adică determină un verb.",
+    "sec": "in-lacul"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "fraza": {
@@ -128510,6 +136329,19 @@ window.BANK = {
     "g": {
      "1": "Ai numărat poate doar virgula. Caută predicatele, și cel de după „și”."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-fraza",
+    "t": "scris",
+    "q": "<p>„Ana citește, Dan scrie, iar Maria desenează.” Câte propoziții are fraza?</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "Trei predicate = <strong>3 propoziții</strong>.",
+    "titlu": "câte propoziții?",
+    "ind": "Numără predicatele: citește, scrie, desenează.",
+    "sec": "analiza"
    }
   ],
   "unit": "romana-7-u1"
@@ -128714,6 +136546,30 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-gerunziul-supinul",
+    "t": "scris",
+    "q": "<p>Care este gerunziul verbului „a munci”?</p>",
+    "a": "muncind",
+    "tip": "text",
+    "e": "<em>munc-</em> + <strong>-ind</strong> = <strong>muncind</strong>.",
+    "titlu": "gerunziul",
+    "ind": "„A munci” e din conjugarea a IV‑a: sufixul -ind.",
+    "sec": "gerunziul"
+   },
+   {
+    "id": "rt-gerunziul-supinul-2",
+    "t": "scris",
+    "q": "<p>Cum se numește forma verbală „de rezolvat” din „Mai am trei probleme de rezolvat”?</p>",
+    "a": "supin / supinul",
+    "tip": "text",
+    "e": "<strong>De</strong> + participiul <strong>rezolvat</strong> = <strong>supin</strong> (atribut verbal pentru „probleme”).",
+    "titlu": "ce formă e?",
+    "ind": "E alcătuită din prepoziție + participiu.",
+    "sec": "supinul"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "harta-sentimentelor": {
@@ -128908,6 +136764,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-harta-sentimentelor",
+    "t": "scris",
+    "q": "<p>În „păianjenul tăcerii țese pânze”, ce funcție are substantivul „tăcerii”?</p>",
+    "a": "atribut substantival genitival / atribut genitival",
+    "tip": "text",
+    "e": "„Tăcerii” este la <strong>genitiv</strong> și determină <em>păianjenul</em>: <strong>atribut substantival genitival</strong>.",
+    "titlu": "funcția substantivului",
+    "ind": "Determină substantivul „păianjenul” și răspunde la „al cui?”.",
+    "sec": "model"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "iarna-cartarescu": {
@@ -129093,6 +136962,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Bătrânii cer să nu fie despărțiți."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-iarna-cartarescu",
+    "t": "scris",
+    "q": "<p>Cum se numește exprimarea în care aceeași idee e spusă de două ori, de exemplu „a coborî jos”?</p>",
+    "a": "pleonasm",
+    "tip": "text",
+    "e": "„A coborî jos” este un <strong>pleonasm</strong>, pentru că „a coborî” înseamnă deja „spre jos”.",
+    "titlu": "figura",
+    "ind": "E ca „vorbim discuții”.",
+    "sec": "mijloace"
    }
   ],
   "unit": "romana-7-u3"
@@ -129295,6 +137177,30 @@ window.BANK = {
     "a": false,
     "e": "Sunt forme verbale nepersonale.",
     "g": "Încearcă să le conjugi: „eu a citi” nu merge. Nu au persoană."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-infinitiv-participiu",
+    "t": "scris",
+    "q": "<p>„A citi este o plăcere.” (scrisă de noi) Ce funcție are „a citi”?</p>",
+    "a": "subiect",
+    "tip": "text",
+    "e": "„A citi” răspunde la întrebarea „ce este o plăcere?”: este <strong>subiect</strong>.",
+    "titlu": "ce funcție are?",
+    "ind": "Cine este o plăcere? Verbul răspunde la „cine?”.",
+    "sec": "infinitiv"
+   },
+   {
+    "id": "rt-infinitiv-participiu-2",
+    "t": "scris",
+    "q": "<p>Care este participiul verbului „a vorbi”?</p>",
+    "a": "vorbit",
+    "tip": "text",
+    "e": "<em>vorb-</em> + <strong>-it</strong> = <strong>vorbit</strong>.",
+    "titlu": "participiul",
+    "ind": "„A vorbi” e din conjugarea a IV‑a, cu sufixul -it.",
+    "sec": "participiu"
    }
   ],
   "unit": "romana-7-u2"
@@ -129505,6 +137411,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-interjectia",
+    "t": "scris",
+    "q": "<p>În „<strong>Hai</strong> la teatru!” (fără alt verb), ce funcție sintactică are „hai”?</p>",
+    "a": "predicat verbal / predicat",
+    "tip": "text",
+    "e": "<em>Hai</em> înlocuiește un verb („vino”), deci e interjecție predicativă cu funcția de <strong>predicat verbal</strong>.",
+    "titlu": "interjecția predicativă",
+    "ind": "Când nu există alt verb, interjecția ține locul verbului.",
+    "sec": "punctuatia"
+   }
+  ],
   "unit": "romana-7-u5"
  },
  "interviul": {
@@ -129692,6 +137611,19 @@ window.BANK = {
     "e": "Din engl. și fr. interview."
    }
   ],
+  "r": [
+   {
+    "id": "rt-interviul",
+    "t": "scris",
+    "q": "<p>Reporterul întreabă: „Cum vă simțiți când vedeți o piesă de-a dumneavoastră pe scenă?” Ce fel de întrebare este?</p>",
+    "a": "deschisă / întrebare deschisă",
+    "tip": "text",
+    "e": "Nu se răspunde cu „da” sau „nu”, ci cu un punct de vedere: întrebare <strong>deschisă</strong>.",
+    "titlu": "întrebare deschisă sau închisă?",
+    "ind": "Poți răspunde doar cu „da” sau „nu”?",
+    "sec": "etapele"
+   }
+  ],
   "unit": "romana-7-u5"
  },
  "legarea-secventelor": {
@@ -129876,6 +137808,19 @@ window.BANK = {
     "e": "„Ursul fuge” pare că se petrece chiar acum, sub ochii tăi."
    }
   ],
+  "r": [
+   {
+    "id": "rt-legarea-secventelor",
+    "t": "scris",
+    "q": "<p>„Mihai a alergat spre stație. În același timp, autobuzul a pornit din garaj.” Cum se numește procedeul?</p>",
+    "a": "alternanță",
+    "tip": "text",
+    "e": "Două fire narative se desfășoară deodată, legate prin „în același timp”: <strong>alternanță</strong>.",
+    "titlu": "ce procedeu e?",
+    "ind": "Sunt două fire (Mihai și autobuzul) povestite în paralel.",
+    "sec": "alternanta"
+   }
+  ],
   "unit": "romana-7-u1"
  },
  "limba-tarilor-vecine": {
@@ -130056,6 +138001,19 @@ window.BANK = {
     "q": "În țările vecine nu există minorități naționale.",
     "a": false,
     "e": "În fiecare există minorități, cu limba lor maternă recunoscută adesea ca oficială."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-limba-tarilor-vecine",
+    "t": "scris",
+    "q": "<p>Din ce limbă s-a împrumutat „polonic” (după DEX)?</p>",
+    "a": "ucraineană / ucraineana / ucr.",
+    "tip": "text",
+    "e": "DEX: „Din ucr. <em>polonnyk</em>”, adică din <strong>ucraineană</strong>.",
+    "titlu": "din ce limbă vine?",
+    "ind": "Este vecina din nord a României.",
+    "sec": "vecinii"
    }
   ],
   "unit": "romana-7-u2"
@@ -130241,6 +138199,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "„Blagă” e dat în manual ca exemplu de cuvânt din Banat."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-locutiuni-limbaj-popular",
+    "t": "scris",
+    "q": "<p>Ce valoare morfologică are locuțiunea „pe furiș” (sinonimă cu „pe ascuns”)?</p>",
+    "a": "adverb / locuțiune adverbială",
+    "tip": "text",
+    "e": "<em>Pe furiș</em> are valoarea unui <strong>adverb</strong> (locuțiune adverbială).",
+    "titlu": "valoarea morfologică",
+    "ind": "Spune cum se petrece o acțiune.",
+    "sec": "locutiuni"
    }
   ],
   "unit": "romana-7-u1"
@@ -130438,6 +138409,19 @@ window.BANK = {
     "e": "Îi e „îndoită inima”: e emoționată înaintea premierei."
    }
   ],
+  "r": [
+   {
+    "id": "rt-lumea-de-pe-scena",
+    "t": "scris",
+    "q": "<p>„Am luat locul <strong>al doilea</strong>.” Ce fel de numeral este „al doilea”?</p>",
+    "a": "ordinal / numeral ordinal",
+    "tip": "text",
+    "e": "Arată locul într-un șir, deci e numeral <strong>ordinal</strong>.",
+    "titlu": "felul numeralului",
+    "ind": "Arată numărul sau ordinea, locul într-un șir?",
+    "sec": "evaluarea"
+   }
+  ],
   "unit": "romana-7-u5"
  },
  "metafora": {
@@ -130628,6 +138612,19 @@ window.BANK = {
     "g": {
      "1": "Explicită înseamnă că ambii termeni apar în text. Caută dacă lucrul real este numit."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-metafora",
+    "t": "scris",
+    "q": "<p>În „Lună tu, stăpâna mării”, metafora „stăpâna” este explicită sau implicită?</p>",
+    "a": "explicită / explicita",
+    "tip": "text",
+    "e": "Da, luna este numită („Lună tu”), deci metafora este <strong>explicită</strong>.",
+    "titlu": "explicită sau implicită?",
+    "ind": "Se pomenește în vers și termenul la care se referă?",
+    "sec": "felurile"
    }
   ],
   "unit": "romana-7-u3"
@@ -130860,6 +138857,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-modurile-timpurile",
+    "t": "scris",
+    "q": "<p>„Noi cântam în cor.” Ce timp al indicativului are „cântam”?</p>",
+    "a": "imperfect / imperfectul",
+    "tip": "text",
+    "e": "„cântam” are sufixul <strong>-a-</strong> și arată o acțiune trecută care se desfășura: <strong>imperfect</strong>.",
+    "titlu": "ce timp este?",
+    "ind": "Are sufixul „-a-” și arată o acțiune trecută în desfășurare.",
+    "sec": "indicativ"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "narativ-oral": {
@@ -131010,6 +139020,19 @@ window.BANK = {
     "a": false,
     "e": "Fac povestirea expresivă și păstrează interesul ascultătorului.",
     "g": "Încearcă să povestești ceva fără nicio expresie: ascultătorul se plictisește."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-narativ-oral",
+    "t": "scris",
+    "q": "<p>Povestitorul încheie: „Am pierdut meciul, dar am învățat să pierd frumos.” Care parte a povestirii orale este aceasta?</p>",
+    "a": "evaluarea / evaluare",
+    "tip": "text",
+    "e": "Povestitorul spune ce a învățat din întâmplare: <strong>evaluarea</strong>.",
+    "titlu": "ce parte a povestirii e?",
+    "ind": "Răspunde la întrebarea „Ce semnificație are întâmplarea?”",
+    "sec": "criterii"
    }
   ],
   "unit": "romana-7-u4"
@@ -131198,6 +139221,19 @@ window.BANK = {
     "g": {
      "1": "Numără numele: și cel de după „și” face parte din enumerație."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-naratorul-autorul",
+    "t": "scris",
+    "q": "<p>„În geantă are caiete, cărți, pixuri și un penar.” Câți termeni are enumerația?</p>",
+    "a": "4",
+    "tip": "num",
+    "e": "<em>Caiete, cărți, pixuri, penar</em>: <strong>4</strong> termeni.",
+    "titlu": "câți termeni?",
+    "ind": "Numără substantivele despărțite prin virgulă și prin „și”.",
+    "sec": "enumeratia"
    }
   ],
   "unit": "romana-7-u1"
@@ -131394,6 +139430,19 @@ window.BANK = {
     "e": "Nu verifică listele înainte de demisie; abia la bancă le compară."
    }
   ],
+  "r": [
+   {
+    "id": "rt-naratorul-personajele",
+    "t": "scris",
+    "q": "<p>Când naratorul spune direct cum este personajul („era un om zgârcit”), caracterizarea este...</p>",
+    "a": "directă / directa / caracterizare directă",
+    "tip": "text",
+    "e": "Caracterizare <strong>directă</strong>: trăsătura e spusă pe față, de narator, de alt personaj sau de personajul însuși.",
+    "titlu": "felul caracterizării",
+    "ind": "Opusul ei e caracterizarea indirectă, prin fapte, vorbe sau gânduri.",
+    "sec": "caracterizare"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "noi-pagini": {
@@ -131569,6 +139618,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Exagerare comică a evidenței."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-noi-pagini",
+    "t": "scris",
+    "q": "<p>„Mă dam dus din Humulești.” La ce persoană povestește naratorul din fragmentul lui Creangă?</p>",
+    "a": "persoana I / persoana întâi / I",
+    "tip": "text",
+    "e": "„Mă dam dus” e la <strong>persoana I</strong>: naratorul povestește despre el însuși.",
+    "titlu": "persoana naratorului",
+    "ind": "Cuvântul „mă” arată cine vorbește.",
+    "sec": "calatoria"
    }
   ],
   "unit": "romana-7-u1"
@@ -131813,6 +139875,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-numeralul",
+    "t": "scris",
+    "q": "<p>„<strong>Doi</strong> au întârziat la repetiție.” Ce funcție sintactică are „doi”?</p>",
+    "a": "subiect",
+    "tip": "text",
+    "e": "<em>Doi</em> ține locul unui substantiv (doi actori), are valoare pronominală și e <strong>subiect</strong>.",
+    "titlu": "numeralul cu valoare pronominală",
+    "ind": "Cine au întârziat?",
+    "sec": "centru"
+   }
+  ],
   "unit": "romana-7-u5"
  },
  "personajul": {
@@ -131995,6 +140070,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Harnic și grijitor; verde, vesel și harnic."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-personajul",
+    "t": "scris",
+    "q": "<p>„Radu își împarte sandvișul cu un coleg flămând.” (scrisă de noi) Ce fel de caracterizare este: directă sau indirectă?</p>",
+    "a": "indirectă / indirecta / indirect",
+    "tip": "text",
+    "e": "Nu e numită nicio trăsătură; <strong>fapta</strong> lui Radu arată că e generos: caracterizare <strong>indirectă</strong>.",
+    "titlu": "direct sau indirect?",
+    "ind": "Cineva spune „Radu e generos” sau o arată fapta lui?",
+    "sec": "mijloace"
    }
   ],
   "unit": "romana-7-u2"
@@ -132180,6 +140268,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "În DEX găsești sensul, iar în DOOM3, scrierea corectă."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pleonasmul",
+    "t": "scris",
+    "q": "<p>Ce cuvânt păstrezi în locul pleonasmului „telecomandă la distanță”?</p>",
+    "a": "telecomandă",
+    "tip": "text",
+    "e": "<em>Tele-</em> spune „la distanță”, deci păstrezi doar <strong>telecomandă</strong>.",
+    "titlu": "corectează",
+    "ind": "Elementul „tele-” înseamnă deja „departe, la distanță”.",
+    "sec": "corectare"
    }
   ],
   "unit": "romana-7-u1"
@@ -132387,6 +140488,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-posibilitati-combinatorii",
+    "t": "scris",
+    "q": "<p>„Ea a râs de bucurie.” (scrisă de noi) Ce funcție sintactică are „de bucurie”?</p>",
+    "a": "circumstanțial de cauză / cauză / circumstanțial cauzal",
+    "tip": "text",
+    "e": "„De bucurie” arată de ce a râs: <strong>circumstanțial de cauză</strong>.",
+    "titlu": "ce funcție are?",
+    "ind": "Pune întrebarea „de ce a râs?”. A fost ceva dinaintea râsului.",
+    "sec": "cauza"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "prepozitia": {
@@ -132587,6 +140701,19 @@ window.BANK = {
     "g": "Încearcă să o pui la plural sau la feminin. Nu se poate."
    }
   ],
+  "r": [
+   {
+    "id": "rt-prepozitia",
+    "t": "scris",
+    "q": "<p>Ce caz cere prepoziția „datorită”, ca în „datorită ajutorului primit”?</p>",
+    "a": "dativ",
+    "tip": "text",
+    "e": "<strong>Dativ</strong>: <em>datorită, mulțumită, grație</em> cer dativul.",
+    "titlu": "cazul prepoziției",
+    "ind": "Provine din participiul verbului „a datora”; alături de „mulțumită” și „grație”.",
+    "sec": "cazul"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "principii-interactiune": {
@@ -132773,6 +140900,19 @@ window.BANK = {
     "g": {
      "1": "Informația poate fi legată de subiect. Problema e că nu știi dacă e reală."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-principii-interactiune",
+    "t": "scris",
+    "q": "<p>— Ce temă avem la română? — Ieri a plouat toată ziua. Ce regulă a cooperării se încalcă?</p>",
+    "a": "relevanța / relevanță / informația relevantă",
+    "tip": "text",
+    "e": "Răspunsul nu are legătură cu tema: se încalcă regula <strong>relevanței</strong>.",
+    "titlu": "ce regulă se încalcă?",
+    "ind": "Răspunsul are legătură cu întrebarea?",
+    "sec": "cooperare"
    }
   ],
   "unit": "romana-7-u1"
@@ -132984,6 +141124,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronumele-demonstrativ",
+    "t": "scris",
+    "q": "<p>„Cartea <strong>aceasta</strong> e nouă.” „Aceasta” e pronume demonstrativ sau adjectiv pronominal demonstrativ?</p>",
+    "a": "adjectiv / adjectiv pronominal demonstrativ / adjectiv demonstrativ / adjectiv pronominal",
+    "tip": "text",
+    "e": "Însoțește substantivul „cartea” și se acordă cu el: <strong>adjectiv pronominal demonstrativ</strong>, atribut adjectival.",
+    "titlu": "pronume sau adjectiv?",
+    "ind": "Stă singur sau însoțește un substantiv?",
+    "sec": "scriere"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "pronumele-interogativ": {
@@ -133189,6 +141342,19 @@ window.BANK = {
     "g": {
      "1": "„Care” are formele „căruia, căreia”."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pronumele-interogativ",
+    "t": "scris",
+    "q": "<p>„<strong>Cui</strong> i-ai dat biletul?” În ce caz este „cui”?</p>",
+    "a": "dativ / D / D.",
+    "tip": "text",
+    "e": "<em>Cui</em> e pronume interogativ în cazul <strong>dativ</strong>, complement indirect.",
+    "titlu": "cazul pronumelui interogativ",
+    "ind": "Răspunsul ar fi „lui Andrei”, „Mariei”: e cazul complementului indirect.",
+    "sec": "adjectivul"
    }
   ],
   "unit": "romana-7-u4"
@@ -133400,6 +141566,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronumele-negativ",
+    "t": "scris",
+    "q": "<p>„<strong>Nimeni</strong> n-a întârziat.” Ce funcție sintactică are „nimeni”?</p>",
+    "a": "subiect",
+    "tip": "text",
+    "e": "<em>Nimeni</em> e pronume negativ, N., <strong>subiect</strong>.",
+    "titlu": "funcția pronumelui negativ",
+    "ind": "Cine n-a întârziat?",
+    "sec": "adjectivul"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "pronumele-nehotarat": {
@@ -133604,6 +141783,19 @@ window.BANK = {
     "g": {
      "1": "Pronumele stă singur: „Toți câștigă.” Aici are lângă el „lumea”."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pronumele-nehotarat",
+    "t": "scris",
+    "q": "<p>„<strong>Fiecare</strong> a primit un rol.” Aici, „fiecare” e pronume nehotărât sau adjectiv pronominal nehotărât?</p>",
+    "a": "pronume / pronume nehotărât",
+    "tip": "text",
+    "e": "Stă singur, în locul unui substantiv: <strong>pronume nehotărât</strong>, subiect.",
+    "titlu": "pronume sau adjectiv?",
+    "ind": "Însoțește un substantiv sau stă singur, în locul lui?",
+    "sec": "scriere"
    }
   ],
   "unit": "romana-7-u4"
@@ -133822,6 +142014,19 @@ window.BANK = {
     "g": {
      "1": "Pronumele personal ar arăta pe altcineva: „Ei i-au pus.” Aici și-au pus lor înșiși."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-pronumele-personal",
+    "t": "scris",
+    "q": "<p>„Îl aștept <strong>pe el</strong>.” În ce caz este pronumele „el”?</p>",
+    "a": "acuzativ / Ac / Ac.",
+    "tip": "text",
+    "e": "Pe cine aștept? <strong>pe el</strong>: pronume personal în <strong>acuzativ</strong>, complement direct.",
+    "titlu": "cazul pronumelui personal",
+    "ind": "Pe cine aștept? Prepoziția „pe” e un semn al acestui caz.",
+    "sec": "analiza"
    }
   ],
   "unit": "romana-7-u4"
@@ -134051,6 +142256,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronumele-posesiv",
+    "t": "scris",
+    "q": "<p>„Rolul acesta e <strong>al meu</strong>.” „Al meu” e pronume posesiv sau adjectiv pronominal posesiv?</p>",
+    "a": "pronume / pronume posesiv",
+    "tip": "text",
+    "e": "Stă în locul substantivului, cu articolul posesiv „al”: <strong>pronume posesiv</strong> (aici, nume predicativ).",
+    "titlu": "pronume sau adjectiv?",
+    "ind": "Are articol posesiv (al) și stă în locul unui substantiv („rolul meu”)?",
+    "sec": "analiza"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "pronumele-relativ": {
@@ -134269,6 +142487,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-pronumele-relativ",
+    "t": "scris",
+    "q": "<p>„Băiatul <strong>care</strong> cântă e fratele meu.” Ce funcție sintactică are „care” în propoziția lui?</p>",
+    "a": "subiect",
+    "tip": "text",
+    "e": "În „care cântă”, <em>care</em> e pronume relativ, N., <strong>subiect</strong>.",
+    "titlu": "funcția pronumelui relativ",
+    "ind": "Propoziția lui e „care cântă”. Cine cântă?",
+    "sec": "adjectivul"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "rolul-dialogului": {
@@ -134460,6 +142691,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-rolul-dialogului",
+    "t": "scris",
+    "q": "<p>— Hai la fotbal!\n— Nu, eu vreau acasă.</p>\n<p>Ce tip de replică este a doua?</p>",
+    "a": "conflict",
+    "tip": "text",
+    "e": "A doua replică se <strong>opune</strong> primei: replică de tip <strong>conflict</strong>.",
+    "titlu": "tipul replicii",
+    "ind": "A doua replică se opune primei.",
+    "sec": "caracterizare"
+   }
+  ],
   "unit": "romana-7-u5"
  },
  "secvente-textuale": {
@@ -134635,6 +142879,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Grila cere structură narativă, descriere, dialog, explicație, legătura părților, titlu, corectitudine."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-secvente-textuale",
+    "t": "scris",
+    "q": "<p>„Cerul era cenușiu, cu nori grei și joși, ca de plumb.” Ce tip de secvență este?</p>",
+    "a": "descriptivă / secvență descriptivă / descriere",
+    "tip": "text",
+    "e": "Prezintă trăsăturile cerului, cu cuvinte din același câmp lexical: secvență <strong>descriptivă</strong>.",
+    "titlu": "ce secvență e?",
+    "ind": "Fraza arată trăsăturile unui peisaj, nu povestește întâmplări.",
+    "sec": "grila"
    }
   ],
   "unit": "romana-7-u4"
@@ -134824,6 +143081,19 @@ window.BANK = {
     "e": "Din postfața volumului Tinerețea lui Don Quijote."
    }
   ],
+  "r": [
+   {
+    "id": "rt-semnificatii-am-legat",
+    "t": "scris",
+    "q": "<p>Ce astru simbolizează divinul și cunoașterea în poezia „Am legat…”?</p>",
+    "a": "soarele / soare",
+    "tip": "text",
+    "e": "<strong>Soarele</strong> este simbolul divinului și al cunoașterii.",
+    "titlu": "simbol",
+    "ind": "E ultimul căutător, cel care îi spune omului să nu se mai ascundă.",
+    "sec": "masca"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "semnificatii-ferestre": {
@@ -134992,6 +143262,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Încăperile erau la fel și nu găseau ieșirea."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-semnificatii-ferestre",
+    "t": "scris",
+    "q": "<p>În scena 4, ce deschid copiii ca să descopere ferestrele bibliotecii?</p>",
+    "a": "cărțile / cărți / o carte / câte o carte",
+    "tip": "text",
+    "e": "Copiii <strong>deschid cărți</strong>: cărțile devin ferestre spre lume, trecut, viitor și spre ei înșiși.",
+    "titlu": "ce deschid copiii",
+    "ind": "Ferestrele nu erau vizibile până când copiii au făcut ceva cu cărțile.",
+    "sec": "finalul"
    }
   ],
   "unit": "romana-7-u5"
@@ -135180,6 +143463,19 @@ window.BANK = {
     "e": "Cercurile sunt create de natură: codrul, trestiile, lacul."
    }
   ],
+  "r": [
+   {
+    "id": "rt-semnificatii-lacul",
+    "t": "scris",
+    "q": "<p>Cine conduce, în mitologia greacă, luntrea care leagă lumea celor vii de lumea lui Hades?</p>",
+    "a": "Caron / Charon",
+    "tip": "text",
+    "e": "<strong>Caron</strong> (Charon) conduce luntrea care trece sufletele în lumea de dincolo.",
+    "titlu": "mitologie",
+    "ind": "E barcagiul morților, pomenit chiar în lecție.",
+    "sec": "brancusi"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "semnificatii-loturi": {
@@ -135363,6 +143659,19 @@ window.BANK = {
     "e": "Comicul ascunde drama unui om pe care soarta pare să-și bată joc."
    }
   ],
+  "r": [
+   {
+    "id": "rt-semnificatii-loturi",
+    "t": "scris",
+    "q": "<p>Cum se numea, la romani, zeița norocului, înfățișată adesea legată la ochi?</p>",
+    "a": "Fortuna",
+    "tip": "text",
+    "e": "Romanii o numeau <strong>Fortuna</strong>; legată la ochi, împarte norocul fără să privească pe cine.",
+    "titlu": "zeița norocului",
+    "ind": "Roata lui Lefter e „roata” ei.",
+    "sec": "gustul"
+   }
+  ],
   "unit": "romana-7-u4"
  },
  "semnificatiile-nuvelei": {
@@ -135543,6 +143852,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-semnificatiile-nuvelei",
+    "t": "scris",
+    "q": "<p>Un sătean spune despre preot, la început: „Popa e omul dracului!” Ce sentiment arată replica?</p>",
+    "a": "neîncredere / neîncredere și mirare / mirare",
+    "tip": "text",
+    "e": "Replica arată <strong>neîncredere</strong> și mirare; abia la sfârșit, „omul lui Dumnezeu” arată <strong>respect</strong>.",
+    "titlu": "ce arată replica",
+    "ind": "Citește caseta cu cele două replici: prima apare în mijlocul nuvelei, de câte ori preotul face ceva neobișnuit.",
+    "sec": "replici"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "semnificatiile-textului": {
@@ -135720,6 +144042,19 @@ window.BANK = {
     "g": {
      "3": "Didascalia e indicația autorului dintr-o piesă."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-semnificatiile-textului",
+    "t": "scris",
+    "q": "<p>Ideea la care trimite un element al textului, dincolo de sensul lui obișnuit (fluturele = libertatea), se numește…</p>",
+    "a": "semnificație / semnificația",
+    "tip": "text",
+    "e": "Este <strong>semnificația</strong> elementului respectiv; lecția se numește „Semnificațiile textului”.",
+    "titlu": "un termen nou",
+    "ind": "Titlul lecției folosește cuvântul.",
+    "sec": "vis-calatorie"
    }
   ],
   "unit": "romana-7-u1"
@@ -135905,6 +144240,19 @@ window.BANK = {
     "e": "„Toate scopurile sunt pe viață.”"
    }
   ],
+  "r": [
+   {
+    "id": "rt-societatea-sil",
+    "t": "scris",
+    "q": "<p>„Eram foarte atenți la ce urma. Ne‑am hotărât s‑o facem de îndată.” La ce persoană gramaticală e povestirea?</p>",
+    "a": "I / întâi / persoana I / persoana întâi / persoana întâia",
+    "tip": "text",
+    "e": "Verbele <em>eram</em>, <em>ne‑am hotărât</em> arată „noi”: <strong>persoana I (plural)</strong>, specifică naratorului‑personaj.",
+    "titlu": "la ce persoană povestește?",
+    "ind": "Cine vorbește: „eu/noi” sau „el/ei”?",
+    "sec": "textul"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "spatiul-timpul": {
@@ -136087,6 +144435,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Birjele, sergenții, „lotăriile” și francii arată sfârșitul secolului al XIX-lea."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-spatiul-timpul",
+    "t": "scris",
+    "q": "<p>Cum se numește momentul subiectului care prezintă locul, timpul și personajele?</p>",
+    "a": "expozițiunea / expozițiune / expozitiunea",
+    "tip": "text",
+    "e": "<strong>Expozițiunea</strong>: locul, timpul și personajele, înainte de intrigă.",
+    "titlu": "primul moment al subiectului",
+    "ind": "E, de obicei, primul moment; aici apare abia după intrigă.",
+    "sec": "finalul"
    }
   ],
   "unit": "romana-7-u4"
@@ -136276,6 +144637,19 @@ window.BANK = {
     "g": {
      "1": "Buffon a spus că „stilul e omul însuși”."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-stilul",
+    "t": "scris",
+    "q": "<p>Calitatea stilului care cere folosirea doar a mijloacelor lingvistice strict necesare se numește…</p>",
+    "a": "concizie",
+    "tip": "text",
+    "e": "Se numește <strong>concizie</strong>.",
+    "titlu": "calitatea stilului",
+    "ind": "Cuvântul vine din „a concentra”.",
+    "sec": "particulare"
    }
   ],
   "unit": "romana-7-u1"
@@ -136468,6 +144842,19 @@ window.BANK = {
     "g": {
      "1": "Ghilimelele arată un citat. Indicațiile au alt semn."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-structura-dramatic",
+    "t": "scris",
+    "q": "<p>Cum se numesc indicațiile autorului dintr-un text dramatic, scrise de obicei cu italic sau în paranteză?</p>",
+    "a": "didascalii / didascaliile / didascalie / indicații scenice",
+    "tip": "text",
+    "e": "<strong>Didascaliile</strong> (indicațiile scenice): arată gesturile, tonul, decorul, mișcările.",
+    "titlu": "indicațiile autorului",
+    "ind": "Cuvântul vine din greacă, de la „a învăța” (autorul îi învață pe actori ce să facă).",
+    "sec": "didascalii"
    }
   ],
   "unit": "romana-7-u5"
@@ -136675,6 +145062,19 @@ window.BANK = {
     ],
     "a": 0,
     "e": "Episoadele se leagă între ele."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-structura-narativ",
+    "t": "scris",
+    "q": "<p>„Ana găsește caietul în ghiozdanul prietenei ei, iar fetele se împacă.” (scrisă de noi) Ce moment al narațiunii este acesta?</p>",
+    "a": "deznodământ / deznodamant / rezolvare",
+    "tip": "text",
+    "e": "Caietul e găsit și fetele se împacă: problema se <strong>rezolvă</strong>, deci este <strong>deznodământul</strong> (rezolvarea).",
+    "titlu": "ce moment este?",
+    "ind": "Problema se rezolvă și tensiunea scade.",
+    "sec": "momentele"
    }
   ],
   "unit": "romana-7-u2"
@@ -136890,6 +145290,19 @@ window.BANK = {
     "e": "Exemplul din manual: creștet – veșted."
    }
   ],
+  "r": [
+   {
+    "id": "rt-structura-poetica",
+    "t": "scris",
+    "q": "<p>Stabilește tipul de rimă: „A fost odată ca-n povești, / A fost ca niciodată, / Din rude mari împărătești, / O prea frumoasă fată.” (Mihai Eminescu, <em>Luceafărul</em>)</p>",
+    "a": "încrucișată / incrucisata",
+    "tip": "text",
+    "e": "<em>povești – împărătești</em> (versurile 1 și 3) și <em>niciodată – fată</em> (versurile 2 și 4): schema <strong>a b a b</strong>, deci rimă <strong>încrucișată</strong>.",
+    "titlu": "rima dintr-un catren",
+    "ind": "Scrie ultimele cuvinte și notează cu litere ce rimează: povești, niciodată, împărătești, fată.",
+    "sec": "rime"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "substantivul": {
@@ -137099,6 +145512,19 @@ window.BANK = {
     "e": "„Cartea copilului”: a cui carte? A copilului."
    }
   ],
+  "r": [
+   {
+    "id": "rt-substantivul",
+    "t": "scris",
+    "q": "<p>Care este pluralul substantivului compus „prim-ministru”?</p>",
+    "a": "prim-miniștri",
+    "tip": "text",
+    "e": "<strong>prim-miniștri</strong>.",
+    "titlu": "pluralul unui compus",
+    "ind": "Se schimbă ambele părți: prim → prim; ministru → miniștri.",
+    "sec": "numar"
+   }
+  ],
   "unit": "romana-7-u3"
  },
  "textul-dialogat": {
@@ -137266,6 +145692,19 @@ window.BANK = {
     "a": false,
     "e": "E chiar una dintre strategiile recomandate.",
     "g": "Pare riscant, dar când spui că ai emoții, te eliberezi puțin de ele."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-textul-dialogat",
+    "t": "scris",
+    "q": "<p>Doi prieteni vorbesc printr-un apel video. Ce fel de dialog este?</p>",
+    "a": "mediat / dialog mediat",
+    "tip": "text",
+    "e": "Partenerii folosesc o aplicație digitală: dialog <strong>mediat</strong>.",
+    "titlu": "dialog direct sau mediat?",
+    "ind": "Interlocutorii nu sunt față în față.",
+    "sec": "actori"
    }
   ],
   "unit": "romana-7-u5"
@@ -137466,6 +145905,19 @@ window.BANK = {
     "e": "De aici vine titlul piesei."
    }
   ],
+  "r": [
+   {
+    "id": "rt-textul-dramatic",
+    "t": "scris",
+    "q": "<p>În ce an s-a născut Matei Vișniec, autorul piesei?</p>",
+    "a": "1956",
+    "tip": "num",
+    "e": "Matei Vișniec s-a născut în <strong>1956</strong>, la Rădăuți.",
+    "titlu": "autorul",
+    "ind": "Caută în prima secțiune, la „Autorul”.",
+    "sec": "solutia"
+   }
+  ],
   "unit": "romana-7-u5"
  },
  "textul-liric": {
@@ -137657,6 +146109,19 @@ window.BANK = {
     "g": {
      "3": "Eros apare în dialog ca zeu al iubirii. Mitul e scris de un filozof."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-textul-liric",
+    "t": "scris",
+    "q": "<p>Ce persoană și ce număr are verbul din „Să plutim cuprinși de farmec”?</p>",
+    "a": "persoana I plural / persoana întâi plural / I plural",
+    "tip": "text",
+    "e": "<em>Să plutim</em> = „noi să plutim”: <strong>persoana I, plural</strong>. Sugerează ideea de <strong>cuplu</strong>, de întâlnire imaginată.",
+    "titlu": "persoana",
+    "ind": "Cine ar pluti împreună? Tânărul și fata: „noi”.",
+    "sec": "vocea"
    }
   ],
   "unit": "romana-7-u3"
@@ -137865,6 +146330,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-textul-narativ-literar",
+    "t": "scris",
+    "q": "<p>Un text spune întâmplările imaginare ale unui pui de urs, relatate de un narator. Alege numele corect al textului: <em>narativ literar</em> sau <em>narativ nonliterar</em>?</p>",
+    "a": "narativ literar",
+    "tip": "text",
+    "e": "Întâmplările sunt <strong>imaginare</strong>, deci textul este <strong>narativ literar</strong>. Un text narativ nonliterar ar povesti fapte reale, de exemplu un articol de ziar.",
+    "titlu": "tipul textului",
+    "ind": "Întâmplările sunt imaginare sau reale?",
+    "sec": "cum-e-lumea"
+   }
+  ],
   "unit": "romana-7-u1"
  },
  "textul-narativ": {
@@ -138064,6 +146542,19 @@ window.BANK = {
     "g": "Gândește-te la părintele Trandafir: harnic, dar aspru la judecată."
    }
   ],
+  "r": [
+   {
+    "id": "rt-textul-narativ",
+    "t": "scris",
+    "q": "<p>„Casa popii avea pereți albi, ferestre întregi și un acoperiș nou.” (frază scrisă de noi) Ce fel de pasaj este?</p>",
+    "a": "descriere / descrierea",
+    "tip": "text",
+    "e": "Enumeră însușiri ale casei (albi, întregi, nou), fără acțiune: este <strong>descriere</strong>.",
+    "titlu": "narațiune, descriere sau dialog?",
+    "ind": "Spune ce se întâmplă sau cum arată casa?",
+    "sec": "textul-narativ"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "textul-nonliterar": {
@@ -138257,6 +146748,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-textul-nonliterar",
+    "t": "scris",
+    "q": "<p>În același anunț, informația „sâmbătă, ora 10” răspunde la întrebarea esențială…</p>",
+    "a": "Când",
+    "tip": "text",
+    "e": "„Sâmbătă, ora 10” arată <strong>când</strong> are loc atelierul.",
+    "titlu": "ce întrebare?",
+    "ind": "Informația arată momentul.",
+    "sec": "anuntul"
+   }
+  ],
   "unit": "romana-7-u1"
  },
  "textul-oral": {
@@ -138448,6 +146952,19 @@ window.BANK = {
     "a": false,
     "e": "Reformularea spune același conținut, în altă formă.",
     "g": "„Re-formulare”: dai altă formă, dar ideea rămâne."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-textul-oral",
+    "t": "scris",
+    "q": "<p>„Era obosit, <strong>deci</strong> s-a culcat devreme.” Ce exprimă conectorul „deci”?</p>",
+    "a": "concluzia / concluzie / consecința / consecință / cauza și efectul",
+    "tip": "text",
+    "e": "<em>Deci</em> introduce o <strong>concluzie</strong> (urmarea a ceea ce s-a spus înainte).",
+    "titlu": "conectorul „deci”",
+    "ind": "A doua parte vine ca urmare a primei.",
+    "sec": "conectorii"
    }
   ],
   "unit": "romana-7-u4"
@@ -138655,6 +147172,19 @@ window.BANK = {
     }
    }
   ],
+  "r": [
+   {
+    "id": "rt-verbul",
+    "t": "scris",
+    "q": "<p>„Elevii au devenit voluntari.” (scrisă de noi) Ce fel de predicat este „au devenit voluntari”?</p>",
+    "a": "nominal / predicat nominal",
+    "tip": "text",
+    "e": "<strong>A deveni</strong> e mereu copulativ, iar <strong>voluntari</strong> e numele predicativ: <strong>predicat nominal</strong>.",
+    "titlu": "ce fel de predicat?",
+    "ind": "A deveni cere mereu un nume predicativ.",
+    "sec": "copulative"
+   }
+  ],
   "unit": "romana-7-u2"
  },
  "visul-noptii": {
@@ -138844,6 +147374,19 @@ window.BANK = {
      "1": "1600 e anul în care a fost tipărită piesa.",
      "2": "1564 e anul nașterii lui Shakespeare."
     }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-visul-noptii",
+    "t": "scris",
+    "q": "<p>Cine a scris comedia „Visul unei nopți de vară”?</p>",
+    "a": "Shakespeare / William Shakespeare",
+    "tip": "text",
+    "e": "<strong>William Shakespeare</strong> (1564–1616).",
+    "titlu": "autorul piesei",
+    "ind": "Un dramaturg englez, autorul lui „Romeo și Julieta”.",
+    "sec": "comicul"
    }
   ],
   "unit": "romana-7-u5"

@@ -26,11 +26,51 @@ function record(id, ok, devreme) {
   s[id] = r; save(s);
   return days;
 }
+/* Toate întrebările care intră la repetare: cele din lecție (q) și „Rândul tău” (r, tipul „scris”: elevul scrie răspunsul) */
+const toate = L => L.r ? [...L.q, ...L.r] : L.q;
 function due() {
   const s = load(), t = day(), out = [];
   for (const [lid, L] of Object.entries(window.BANK || {}))
-    for (const q of L.q) if (s[q.id] && s[q.id].due <= t) out.push({q, lid});
+    for (const q of toate(L)) if (s[q.id] && s[q.id].due <= t) out.push({q, lid});
   return out;
+}
+
+/* Răspunsul scris („Rândul tău”, aici și în pagina.js). q = {tip: 'num' | 'text', a, tol}; întoarce {bine, aproape: diferă doar literele mari
+   dintr-o formulă, diacritice: forma cu diacritice, dacă lipseau, invalid: nu e număr}. Text: „a / b” = mai multe răspunsuri bune. */
+const norm = s => s.normalize('NFKC').replace(/\s+/g, '');
+// cuvinte: fără majuscule, semne de punctuație și spații în plus; ş/ţ cu sedilă = ș/ț; ’ = '
+const cuvant = s => s.normalize('NFC').toLowerCase().replace(/[ş]/g, 'ș').replace(/[ţ]/g, 'ț').replace(/[’`´]/g, "'")
+  .replace(/[.,;:!?„”"«»()]/g, ' ').replace(/\s+/g, ' ').trim();
+const faraDiacritice = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const eFormula = a => !/\s/.test(a) && (/\d/.test(a) || /\p{Lu}.*\p{Lu}/u.test(a));  // Na2S, NaCl: literele mari contează
+const numar = s => {
+  let t = s.trim().replace(/\s+/g, '').replace('−', '-');
+  if (/^-?\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');  // 5.000 = cinci mii
+  t = t.replace(',', '.');
+  return /^-?\d+(\.\d+)?$/.test(t) ? +t : NaN;
+};
+function scris(q, val) {
+  if (q.tip === 'num') {
+    const v = numar(val);
+    return isNaN(v) ? {invalid: true} : {bine: Math.abs(v - numar(q.a)) <= (q.tol || 1e-9)};
+  }
+  let aproape = false;
+  for (const a of q.a.split(' / ')) {
+    if (eFormula(a)) {
+      if (norm(val) === norm(a)) return {bine: true};
+      if (norm(val).toLowerCase() === norm(a).toLowerCase()) aproape = true;
+    } else {
+      if (cuvant(val) === cuvant(a)) return {bine: true};
+      if (faraDiacritice(cuvant(val)) === faraDiacritice(cuvant(a))) return {bine: true, diacritice: a};
+    }
+  }
+  return {bine: false, aproape};
+}
+/* La repetare, titlul problemei și lecția dau contextul; se ascund dacă ar conține chiar răspunsul */
+function antetScris(q, L) {
+  const sp = s => ' ' + faraDiacritice(cuvant(String(s).replace(/<[^>]+>/g, ''))) + ' ';
+  const spune = s => q.tip === 'text' && q.a.split(' / ').some(a => sp(s).includes(sp(a)));
+  return `✍️ Scrie răspunsul${q.titlu && !spune(q.titlu) ? ': ' + q.titlu : ''}${L && !spune(L.title) ? ` <span class="nx">(lecția „${esc(L.title)}”)</span>` : ''}`;
 }
 
 function html(item, k) {
@@ -45,6 +85,8 @@ function html(item, k) {
     const rights = shuffle(q.pairs.map(p => p[1]));
     body = q.pairs.map(p => `<div class="row"><span>${rt(p[0])}</span><select aria-label="${esc(p[0].replace(/\*/g, ''))}"><option value="">alege…</option>${rights.map(r => `<option>${esc(r)}</option>`).join('')}</select></div>`).join('') + `<button class="btn" data-match>Verifică</button>`;
   }
+  if (q.t === 'scris') return `<div class="q scris" data-k="${k}"><div class="qt"><p class="scr-t">${item.n ? item.n + '. ' : ''}${antetScris(q, (window.BANK || {})[item.lid])}</p>${q.q}</div>
+    <div class="row"><input type="text" inputmode="${q.tip === 'num' ? 'decimal' : 'text'}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău">${q.u ? `<b>${esc(q.u)}</b>` : ''}<button class="btn" data-scris>Verifică</button></div><div class="ex"></div></div>`;
   let text = rt(q.q);
   if (q.t === 'fill') {
     const opts = shuffle(q.o);
@@ -72,7 +114,7 @@ const ro = x => String(x).replace('.', ',').replace(/\B(?=(\d{3})+$)/g, x >= 1e4
 function reia(box, mesaj) {
   box.dataset.reia = '1';
   box.classList.add('reia');
-  box.querySelector('.ex').innerHTML = `<b>Nu încă.</b> ${rt(mesaj)} <span class="nx">Mai încearcă o dată.</span><br><button type="button" class="arata" data-arata>Arată-mi rezolvarea</button>`;
+  box.querySelector('.ex').innerHTML = `<b>Nu încă.</b> ${mesaj} <span class="nx">Mai încearcă o dată.</span><br><button type="button" class="arata" data-arata>Arată-mi rezolvarea</button>`;
   const i = box.querySelector('input');
   i.dataset.vechi = i.value; i.focus({preventScroll: true}); i.select();
 }
@@ -84,6 +126,7 @@ function grade(box, it, b, proba) {
   if (r) { r.prima = r.ok && !box.dataset.reia; r.doua = !!box.dataset.reia; box.classList.remove('reia'); }
   return r;
 }
+const raspScris = q => `Răspunsul corect: ${q.a.split(' / ')[0]}${q.u ? ' ' + q.u : ''}.`;
 function verifica(box, it, b, proba) {
   const q = it.q;
   let ok, note = '', g = '';
@@ -99,11 +142,24 @@ function verifica(box, it, b, proba) {
     ok = v.includes(q.a);
     if (!ok) {
       if (q.g) g = v.map(x => q.g[x]).find(Boolean) || '';
-      if (g && !proba && !box.dataset.reia) { reia(box, g); return null; }
+      if (g && !proba && !box.dataset.reia) { reia(box, rt(g)); return null; }
       note = `Răspunsul corect este ${ro(q.a)}.`;
     }
+  } else if (b.hasAttribute('data-scris')) {
+    const inp = box.querySelector('input'), ex = box.querySelector('.ex');
+    if (!inp.value.trim() || (box.dataset.reia && inp.value === inp.dataset.vechi)) { inp.focus(); return null; }
+    const r = scris(q, inp.value);
+    if (r.invalid || r.aproape) {  // nu e o greșeală: scrie altfel
+      const m = r.invalid ? 'Scrie doar numărul, fără unitate.' : 'Aproape: atenție la literele mari și mici.';
+      let s = ex.querySelector('.scr-n'); if (!s) { ex.insertAdjacentHTML('afterbegin', '<span class="scr-n"></span>'); s = ex.firstChild; }
+      s.textContent = m + ' '; inp.focus(); return null;
+    }
+    ok = r.bine;
+    if (!ok && q.ind && !proba && !box.dataset.reia) { reia(box, q.ind); return null; }  // prima greșeală: indiciul și încă o încercare
+    note = ok ? (r.diacritice ? `Cu diacritice se scrie: ${r.diacritice}.` : '') : raspScris(q);
+    inp.readOnly = true;
   } else if (b.hasAttribute('data-arata')) {
-    ok = false; note = `Răspunsul corect este ${ro(q.a)}.`;
+    ok = false; note = q.t === 'scris' ? raspScris(q) : `Răspunsul corect este ${ro(q.a)}.`;
   } else if (b.hasAttribute('data-fill')) {
     const sel = [...box.querySelectorAll('.qt select')];
     if (sel.some(x => !x.value)) return null;
@@ -123,7 +179,7 @@ function verifica(box, it, b, proba) {
 function explain(box, it, r, href, devreme) {
   const days = record(it.q.id, r.prima, devreme);
   box.classList.add('done');
-  box.querySelector('.ex').innerHTML = `<b style="color:var(${r.ok ? '--good' : '--bad'})">${r.ok ? (r.doua ? 'Corect, din a doua încercare.' : 'Corect.') : 'Nu chiar.'}</b> ${r.g ? `<span class="gres">${rt(r.g)}</span> ` : ''}${esc(r.note)} ${rt(it.q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
+  box.querySelector('.ex').innerHTML = `<b style="color:var(${r.ok ? '--good' : '--bad'})">${r.ok ? (r.doua ? 'Corect, din a doua încercare.' : 'Corect.') : 'Nu chiar.'}</b> ${r.g ? `<span class="gres">${rt(r.g)}</span> ` : ''}${esc(r.note)} ${it.q.t === 'scris' ? it.q.e : rt(it.q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
 }
 
 /* Variantele de la alegere multiplă se amestecă la fiecare afișare, ca răspunsul corect să nu stea mereu pe același loc.
@@ -279,7 +335,7 @@ function mission(el, lid) {
   start();
 }
 
-window.Q = {render, mission, due, load, day, shuffle};
+window.Q = {render, mission, due, load, day, shuffle, toate, scris, record};
 
 /* Pe o pagină de lecție: <body data-lesson="...">, mini-întrebări în .mini[data-at], testul final în #quiz */
 const lid = document.body.dataset.lesson;
