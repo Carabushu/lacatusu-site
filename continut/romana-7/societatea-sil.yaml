@@ -105,15 +105,15 @@ linkuri_subsol:
 - [semnificatiile-nuvelei.html, "Lecția anterioară: Semnificațiile textului"]
 - [limba-tarilor-vecine.html, "Lecția următoare: Despre limba și cultura țărilor vecine"]
 intrebari:
-- {id: "ro2f-m1", at: textul, sec: textul, t: mcq, q: "Cine povestește în fragmentul din Inocenții?", o: ["Ana, una dintre nepoate", "mama‑mare", "vecina cea rea", "un narator care nu apare"], a: 0, e: "Ana povestește la persoana I."}
-- {id: "ro2f-m2", at: textul, sec: textul, t: tf, q: "Naratorul este și personaj implicat în întâmplări.", a: true, e: "Ana face parte din SIL."}
+- {id: "ro2f-m1", at: textul, sec: textul, t: mcq, q: "Cine povestește în fragmentul din Inocenții?", o: ["Ana, una dintre nepoate", "mama‑mare", "vecina cea rea", "un narator care nu apare"], a: 0, e: "Ana povestește la persoana I.", g: {1: "Mama-mare e modelul copiilor. Povestește o nepoată, la persoana I.", 3: "Naratorul spune „noi” și „eu”, deci face parte din întâmplare."}}
+- {id: "ro2f-m2", at: textul, sec: textul, t: tf, q: "Naratorul este și personaj implicat în întâmplări.", a: true, e: "Ana povestește la persoana I și face parte din SIL, deci trăiește întâmplările."}
 - {id: "ro2f-m3", at: sil, sec: sil, t: mcq, q: "Care este una dintre virtuțile SIL?", o: ["curajul", "lenea", "răzbunarea", "zgârcenia"], a: 0, e: "Cumpătare, curaj, prudență, dreptate."}
 - {id: "ro2f-m4", at: sil, sec: sil, t: mcq, q: "SIL înseamnă:", o: ["Societatea (de) Îndreptat Lumea", "Societatea Isteților Lăudăroși", "Societatea Inventatorilor Liberi", "Societatea Înțelepților Lumii"], a: 0, e: "Scopul final este îndreptarea lumii."}
 - {id: "ro2f-m5", at: sfat, sec: sfat, t: tf, q: "Mama‑mare le spune copiilor să înceapă îndreptarea lumii cu ei înșiși.", a: true, e: "„Cu voi trebuie să începeți!”"}
 - {id: "ro2f-1", at: final, sec: sil, t: match, q: "Potrivește: scop sau virtute?", pairs: [["bună învățătură", "scop"], ["prudență", "virtute"], ["îndreptarea lumii", "scop"], ["dreptate", "virtute"]], e: "Scopurile sunt patru; la fel și virtuțile."}
-- {id: "ro2f-2", at: final, sec: textul, t: mcq, q: "Câți membri are SIL în casa copiilor?", o: ["cinci", "doi", "doisprezece", "patru"], a: 0, e: "Mama‑mare și patru nepoți."}
-- {id: "ro2f-3", at: final, sec: textul, t: mcq, q: "Cine este modelul copiilor din SIL?", o: ["mama‑mare", "vecina cea rea", "hingherul", "Miticuț"], a: 0, e: "Ea le transmite valori."}
-- {id: "ro2f-4", at: final, sec: textul, t: tf, q: "Copiii își propun să-i facă rău vecinei cele rele.", a: false, e: "Mama‑mare le arată că nu e demn de un membru SIL să facă rău cuiva."}
+- {id: "ro2f-2", at: final, sec: textul, t: mcq, q: "Câți membri are SIL în casa copiilor?", o: ["cinci", "doi", "doisprezece", "patru"], a: 0, e: "Mama‑mare și patru nepoți.", g: {3: "Patru sunt nepoții. Mai e cineva: mama-mare."}}
+- {id: "ro2f-3", at: final, sec: textul, t: mcq, q: "Cine este modelul copiilor din SIL?", o: ["mama‑mare", "vecina cea rea", "hingherul", "Miticuț"], a: 0, e: "Mama-mare le transmite valorile și le arată, prin ce face, cum se poartă un membru SIL."}
+- {id: "ro2f-4", at: final, sec: textul, t: tf, q: "Copiii își propun să-i facă rău vecinei cele rele.", a: false, e: "Mama‑mare le arată că nu e demn de un membru SIL să facă rău cuiva.", g: "Un membru SIL îndreaptă lumea, nu se răzbună."}
 - {id: "ro2f-5", at: final, sec: textul, t: mcq, q: "Ce nume le dau copiii câinelui?", o: ["Miticuț", "Wolf", "Lupu", "Grivei"], a: 0, e: "Vecina îi spune însă Wolf."}
 - {id: "ro2f-6", at: final, sec: sfat, t: mcq, q: "Ce înseamnă sfatul „Cu voi trebuie să începeți!”?", o: ["schimbarea începe cu propriile fapte", "alții trebuie să se schimbe", "copiii nu pot face nimic", "lumea e prea strâmbă"], a: 0, e: "Fiecare are de lucrat la sine."}
 - {id: "ro2f-7", at: final, sec: sil, t: tf, q: "Scopurile SIL sunt valabile doar pentru copilărie.", a: false, e: "„Toate scopurile sunt pe viață.”"}
