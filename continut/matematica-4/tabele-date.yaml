@@ -1,0 +1,242 @@
+slug: tabele-date
+titlu: Tabele. Organizarea, analiza și interpretarea datelor
+eticheta: Matematică · Unitatea 6 · Lecția 2 din 5
+intrebare: Cum pui în ordine o grămadă de numere?
+intro: Înveți să citești un tabel, să-l completezi și să afli din el sume și diferențe.
+durata: cam 20 de minute
+descriere: 'Tabele pentru clasa a IV-a: rând, coloană și celulă, completarea unui tabel din date, totaluri pe rând și pe coloană, comparări, exerciții rezolvate și laborator.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un tabel cu rânduri și coloane">
+  <rect x="50" y="80" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.9" stroke="#fff" stroke-width="2"/>
+  <rect x="125" y="80" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.9" stroke="#fff" stroke-width="2"/>
+  <rect x="200" y="80" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.9" stroke="#fff" stroke-width="2"/>
+  <rect x="275" y="80" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.9" stroke="#fff" stroke-width="2"/>
+  <rect x="50" y="135" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.9" stroke="#fff" stroke-width="2"/>
+  <rect x="125" y="135" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.3" stroke="#fff" stroke-width="2"/>
+  <rect x="200" y="135" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.3" stroke="#fff" stroke-width="2"/>
+  <rect x="275" y="135" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.3" stroke="#fff" stroke-width="2"/>
+  <rect x="50" y="190" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.9" stroke="#fff" stroke-width="2"/>
+  <rect x="125" y="190" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.3" stroke="#fff" stroke-width="2"/>
+  <rect x="200" y="190" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.3" stroke="#fff" stroke-width="2"/>
+  <rect x="275" y="190" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.3" stroke="#fff" stroke-width="2"/>
+  <rect x="50" y="245" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.9" stroke="#fff" stroke-width="2"/>
+  <rect x="125" y="245" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.3" stroke="#fff" stroke-width="2"/>
+  <rect x="200" y="245" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.3" stroke="#fff" stroke-width="2"/>
+  <rect x="275" y="245" width="69" height="49" rx="8" fill="#fff" fill-opacity="0.3" stroke="#fff" stroke-width="2"/>
+  </svg>
+ghiceste:
+  intrebare: 'Într-un tabel, un rând se citește:'
+  variante: a) vertical, de sus în jos · b) în diagonală · c) orizontal, de la stânga la dreapta
+  raspuns: |
+    **c)** **Rândul** merge orizontal, de la stânga la dreapta. **Coloana** merge vertical, de sus în jos.
+laborator_start: tabel
+sectiuni:
+- id: parti
+  titlu: Rânduri, coloane, celule
+  toc: Părțile
+  md: |
+    Un **tabel** pune datele în ordine, ca să le găsești ușor.
+
+    [[lab tabel]]
+
+    - **Rândul** merge de-a lungul, orizontal.
+    - **Coloana** merge în jos, vertical.
+    - **Celula** este căsuța în care se întâlnesc un rând și o coloană.
+
+    Exemplu: într-un club, elevii se înscriu la activități:
+
+    | Activitatea | Clasa A | Clasa B |
+    |---|---|---|
+    | Fotbal | 6 | 8 |
+    | Desen | 9 | 5 |
+    | Șah | 4 | 7 |
+
+    Celula de la rândul **Desen** și coloana **Clasa B** conține **5**: cinci elevi din clasa B au ales desenul.
+
+    [[mini]]
+- id: completam
+  titlu: Completăm un tabel
+  toc: Completăm
+  md: |
+    Cum faci un tabel din niște informații?
+
+    1. **Alegi** ce vrei să numeri (elevi, zile, bile).
+    2. **Scrii** titlurile rândurilor și ale coloanelor.
+    3. **Numeri** și treci rezultatul în fiecare celulă.
+    4. **Verifici**: suma din tabel trebuie să dea numărul total din enunț.
+
+    Exemplu: o grădină are **5 017 specii** de plante. În sere sunt 2 508, iar restul în spații exterioare: 5 017 − 2 508 = **2 509**. Treci cele două numere în tabel.
+
+    Dacă numeri obiecte dintr-un desen, poți face **liniuțe**: ||||| înseamnă 5. Apoi treci numărul în tabel.
+
+    [[mini]]
+- id: calc
+  titlu: Citim și calculăm
+  toc: Calculăm
+  md: |
+    Din tabel poți afla multe:
+
+    :::cards
+    **Total pe rând** *Aduni numerele de pe același rând: Fotbal → 6 + 8 = 14 elevi.*
+    **Total pe coloană** *Aduni numerele din aceeași coloană: Clasa A → 6 + 9 + 4 = 19 elevi.*
+    **Diferența** *Compari două celule: la Fotbal, clasa B are 8 − 6 = 2 elevi mai mulți.*
+    :::
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: tabelul clubului
+    Folosește tabelul din lecție. Câți elevi sunt în total la Desen?
+    - Găsesc rândul **Desen**.
+    - Citesc numerele de pe rând: 9 (clasa A) și 5 (clasa B).
+    - Adun: 9 + 5 = **14** elevi.
+    :::
+
+    :::randul Rândul tău: clasa B
+    Câți elevi din clasa B s-au înscris, în total, la cele trei activități din tabel (Fotbal 8, Desen 5, Șah 7)?
+    raspuns: 20
+    indiciu: Adună numerele din coloana clasei B.
+    rezolvare: 8 + 5 + 7 = **20** de elevi.
+    :::
+
+    [[mini]]
+pe_scurt:
+- '**Rândul** este orizontal, **coloana** este verticală, iar **celula** e la întâlnirea lor.'
+- Un tabel pune **datele în ordine**, ca să le găsești ușor.
+- '**Total pe rând** = aduni numerele de pe rând; **total pe coloană** = aduni numerele din coloană.'
+- Diferența dintre două celule se află prin **scădere**.
+- 'Verifici: suma din tabel trebuie să dea **numărul total** din enunț.'
+greseli:
+- - Rândul este vertical.
+  - '**Rândul** e orizontal; **coloana** e verticală.'
+- - Totalul clasei se află adunând un rând.
+  - Totalul unei clase se află adunând **coloana** clasei.
+- - 'Citesc greșit celula: iau numărul vecin.'
+  - Găsește **rândul** și **coloana**, apoi celula din întâlnirea lor.
+glosar:
+- - tabel
+  - mod de a așeza datele pe rânduri și pe coloane
+- - rând
+  - șir orizontal de celule dintr-un tabel
+- - coloană
+  - șir vertical de celule dintr-un tabel
+- - celulă
+  - căsuța din întâlnirea unui rând cu o coloană
+- - dată
+  - informație folosită într-un calcul, de exemplu un număr
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, lecția „Tabele. Organizarea, analiza și interpretarea datelor”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - culegerea-informatiilor.html
+  - 'Lecția anterioară: Culegere de informații. Probleme'
+- - reprezentari-grafice.html
+  - 'Lecția următoare: Reprezentări grafice'
+intrebari:
+- id: miv6b-m1
+  at: parti
+  sec: parti
+  t: mcq
+  q: Cum se numește căsuța în care se întâlnesc un rând și o coloană?
+  o:
+  - legendă
+  - scară
+  - titlu
+  - celulă
+  a: 3
+  e: Căsuța se numește celulă.
+- id: miv6b-m2
+  at: parti
+  sec: parti
+  t: num
+  q: Pe rândul Fotbal sunt numerele 6 și 8. Care este totalul rândului?
+  a: 14
+  e: 6 + 8 = 14.
+- id: miv6b-m3
+  at: completam
+  sec: completam
+  t: tf
+  q: Suma numerelor din tabel trebuie să dea numărul total din enunț.
+  a: true
+  e: Așa verifici dacă ai completat bine.
+- id: miv6b-m4
+  at: completam
+  sec: completam
+  t: num
+  q: 'O grădină are 100 de plante: 60 în sere, restul afară. Câte sunt afară?'
+  a: 40
+  e: 100 − 60 = 40.
+- id: miv6b-m5
+  at: calc
+  sec: calc
+  t: num
+  q: 'La Șah: clasa A are 4 elevi, clasa B are 7. Câți elevi sunt în total?'
+  a: 11
+  e: 4 + 7 = 11.
+- id: miv6b-1
+  at: final
+  sec: parti
+  t: mcq
+  q: Care este o coloană într-un tabel?
+  o:
+  - un șir orizontal de celule
+  - o celulă colorată
+  - un șir vertical de celule
+  - titlul tabelului
+  a: 2
+  e: Coloana merge vertical.
+- id: miv6b-2
+  at: final
+  sec: parti
+  t: tf
+  q: Un rând al unui tabel se citește orizontal.
+  a: true
+  e: Rândul merge de la stânga la dreapta.
+- id: miv6b-3
+  at: final
+  sec: calc
+  t: fill
+  q: Totalul pe un rând se află prin ___ numerelor de pe rând; diferența dintre două celule se află prin ___ .
+  a:
+  - adunare
+  - scădere
+  o:
+  - adunare
+  - scădere
+  - împărțire
+  e: Aduni pentru total, scazi pentru diferență.
+- id: miv6b-4
+  at: final
+  sec: calc
+  t: num
+  q: La Fotbal sunt 6 elevi în clasa A și 8 în clasa B. Cu câți mai mulți elevi are clasa B?
+  a: 2
+  e: 8 − 6 = 2 elevi.
+- id: miv6b-5
+  at: final
+  sec: parti
+  t: match
+  q: Potrivește fiecare termen cu explicația lui.
+  pairs:
+  - - rând
+    - șir orizontal
+  - - coloană
+    - șir vertical
+  - - celulă
+    - căsuța din întâlnirea lor
+  e: Rândul e orizontal, coloana verticală, celula e la întâlnirea lor.
+- id: miv6b-6
+  at: final
+  sec: calc
+  t: num
+  q: În tabelul din lecție, câți elevi din clasa A sunt în total la cele trei activități (6, 9, 4)?
+  a: 19
+  e: 6 + 9 + 4 = 19.
+- id: miv6b-7
+  at: final
+  sec: aplic
+  t: num
+  q: Din 40 de elevi, 25 aleg fotbalul, iar restul desenul. Câți aleg desenul?
+  a: 15
+  e: 40 − 25 = 15.

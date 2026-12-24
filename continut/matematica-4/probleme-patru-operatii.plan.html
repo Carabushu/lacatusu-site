@@ -1,0 +1,54 @@
+<style>#lab-m6d .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m6d button,#lab-m6d input[type=text]{min-height:48px;font-size:18px}#lab-m6d .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m6d .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m6d .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m6d .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m6d .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m6d .dot.r{background:#c1121f}
+#lab-m6d .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m6d .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m6d .task{font-size:20px;margin:10px 0}#lab-m6d pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m6d ol{padding-left:22px}#lab-m6d li{margin:6px 0}#lab-m6d input[type=range]{width:100%;min-height:36px}#lab-m6d .num{font-weight:700}
+#lab-m6d table{border-collapse:collapse;width:100%;font-size:17px;margin:8px 0}#lab-m6d th,#lab-m6d td{border:1px solid var(--line);padding:8px 6px;text-align:center}#lab-m6d th{background:var(--soft)}#lab-m6d td.hl,#lab-m6d th.hl{background:#ffd166;color:#10131a}
+#lab-m6d .chart{display:flex;align-items:flex-end;gap:8px;height:190px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:0 6px;margin:10px 0}#lab-m6d .chart button{flex:1;min-height:40px;border:0;background:var(--acc);color:#fff;border-radius:6px 6px 0 0;padding:0;font-size:16px;position:relative}#lab-m6d .chart button.hl{background:#e8a317;color:#10131a}
+#lab-m6d .lbl{display:flex;gap:8px;padding:0 6px 0 9px}#lab-m6d .lbl span{flex:1;text-align:center;font-size:16px}
+#lab-m6d .seg{height:26px;border-radius:5px;margin:5px 0;display:flex;align-items:center;color:#fff;font-size:15px;padding-left:6px;transition:width .4s}#lab-m6d .sg1{background:var(--acc)}#lab-m6d .sg2{background:#e8a317;color:#10131a}
+</style><div class="lab" id="lab-m6d">
+<h3>Laborator: planul de rezolvare</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div id="u4s"></div><div class="ctrl" id="u4b"></div><div class="out" aria-live="polite">Construiește planul pas cu pas.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m6d'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();lab.__cur=cur;tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Răspuns (lei):"];
+
+function GEN(){ if(Math.random()<.5){const n=ri(12,60),x=ri(5,20),y=ri(5,20);return {q:'La o acțiune de curățenie au participat <b>'+n+'</b> de copii. Pentru fiecare copil s-au cumpărat mănuși de <b>'+x+' lei</b> și o sticlă cu apă de <b>'+y+' lei</b>. Câți lei s-au cheltuit în total?',a:[n*x+n*y],h:'Află întâi cât costă mănușile pentru toți, apoi apa pentru toți. Adună.',e:n+' × '+x+' = '+(n*x)+'; '+n+' × '+y+' = '+(n*y)+'; '+(n*x)+' + '+(n*y)+' = '+(n*x+n*y)+' lei.'};}
+ let k=4,m,p,t=2,q,T,R;for(let g=0;g<200;g++){m=ri(5,9)*10;p=5*ri(4,9);T=k*m;R=T-3*p;q=pick([2,4,5]);if(R>0&&R%q===0)break;}
+ if(!(R>0&&R%q===0)){m=60;p=40;T=240;R=120;q=4;}
+ return {q:'Sara economisește câte <b>'+m+' lei</b> pe lună, timp de <b>'+k+' luni</b>. Cumpără o carte de <b>'+p+' lei</b> și un joc de <b>două ori mai scump</b> decât cartea. Cu restul banilor cumpără <b>'+q+'</b> pixuri la fel. Câți lei costă un pix?',a:[R/q],h:'Afli banii economisiți, scazi cartea și jocul, apoi împarți restul la numărul de pixuri.',e:k+' × '+m+' = '+T+'; joc: 2 × '+p+' = '+(2*p)+'; rest: '+T+' − '+p+' − '+(2*p)+' = '+R+'; '+R+' : '+q+' = '+(R/q)+' lei.'};}
+
+
+const PS=[['Ce trebuie să aflu?','Suma cheltuită în total, pentru 12 copii.'],['Din ce aflu suma totală?','Din suma pentru echipament + suma pentru hrană.'],['Câți lei pentru echipament?','12 × 11 = 132 lei.'],['Câți lei pentru hrană?','12 × 14 = 168 lei.'],['Câți lei în total?','132 + 168 = 300 lei.'],['Verific.','(11 + 14) × 12 = 25 × 12 = 300. Se potrivește!']];let pi=0;
+const ps=lab.querySelector('#u4s'), pb=lab.querySelector('#u4b');
+function rp(){ps.innerHTML='<p><b>Problema:</b> La o acțiune au participat 12 copii. Pentru fiecare copil s-au cumpărat echipament de 11 lei și hrană de 14 lei. Ce sumă s-a cheltuit în total?</p><ol>'+PS.slice(0,pi).map(x=>'<li><b>'+x[0]+'</b> '+x[1]+'</li>').join('')+'</ol>';
+ pb.innerHTML=pi<PS.length?'<button type="button" class="n">Pasul următor ▸</button>':'<button type="button" class="r">De la început</button>';
+ pb.querySelector('button').addEventListener('click',()=>{pi=pi<PS.length?pi+1:0;rp();});
+ out.innerHTML=pi===0?'Apasă „Pasul următor” și construiește planul de rezolvare.':(pi===PS.length?'<b>Gata!</b> Răspuns: 300 de lei.':'Pas '+pi+' din '+PS.length+'.');}
+rp();
+
+
+}
+</script>

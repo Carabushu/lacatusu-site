@@ -1,0 +1,633 @@
+unitate: 7
+timp: 30
+nr_teste: 10
+intrebari:
+- id: rmiv7-a01
+  t: mcq
+  lectie: ordinea-operatiilor
+  sec: ordine
+  q: Care operații sunt de ordinul II?
+  o:
+  - adunarea și scăderea
+  - înmulțirea și împărțirea
+  - adunarea și înmulțirea
+  - scăderea și împărțirea
+  a: 1
+  e: 'Ordinul II: × și :.'
+- id: rmiv7-a02
+  t: mcq
+  lectie: ordinea-operatiilor
+  sec: ordine
+  q: Fără paranteze, ce se face întâi?
+  o:
+  - operațiile de ordinul I
+  - operația scrisă ultima
+  - operațiile de ordinul II
+  - adunarea întotdeauna
+  a: 2
+  e: Întâi × și :, apoi + și −.
+- id: rmiv7-a03
+  t: mcq
+  lectie: ordinea-operatiilor
+  sec: calc
+  q: Cum se fac operațiile de același ordin?
+  o:
+  - de la stânga la dreapta
+  - de la dreapta la stânga
+  - în orice ordine
+  - cele cu numere mari primele
+  a: 0
+  e: Se fac în ordinea scrierii.
+- id: rmiv7-a04
+  t: mcq
+  lectie: ordinea-operatiilor
+  sec: calc
+  q: Calculează 8 + 2 × 5.
+  o:
+  - '8'
+  - '1'
+  - '36'
+  - '18'
+  a: 3
+  e: 2 × 5 = 10, apoi 8 + 10 = 18.
+- id: rmiv7-a05
+  t: mcq
+  lectie: ordinea-operatiilor
+  sec: calc
+  q: 'Calculează 24 : 6 × 2.'
+  o:
+  - '10'
+  - '18'
+  - '8'
+  - '108'
+  a: 2
+  e: '24 : 6 = 4, apoi 4 × 2 = 8.'
+- id: rmiv7-a06
+  t: mcq
+  lectie: ordinea-operatiilor
+  sec: calc
+  q: 'Calculează 20 − 3 × 4 + 8 : 2.'
+  o:
+  - '12'
+  - '120'
+  - '13'
+  - '112'
+  a: 0
+  e: 12 și 4 sunt produsul și câtul; 20 − 12 + 4 = 12.
+- id: rmiv7-a07
+  t: mcq
+  lectie: parantezele
+  sec: rotunde
+  q: Ce arată o paranteză rotundă?
+  o:
+  - ce se șterge din calcul
+  - ce se adună la final
+  - ce nu contează
+  - ce se calculează primul
+  a: 3
+  e: Paranteza se rezolvă prima.
+- id: rmiv7-a08
+  t: mcq
+  lectie: parantezele
+  sec: patrate
+  q: Care paranteze se rezolvă întâi când sunt rotunde și pătrate?
+  o:
+  - cele pătrate
+  - cele rotunde
+  - cele din margine
+  - oricare
+  a: 1
+  e: Rotundele sunt în interior.
+- id: rmiv7-a09
+  t: mcq
+  lectie: parantezele
+  sec: rotunde
+  q: Calculează ( 2 + 3 ) × 4.
+  o:
+  - '120'
+  - '20'
+  - '30'
+  - '10'
+  a: 1
+  e: Paranteza dă 5, iar 5 × 4 = 20.
+- id: rmiv7-a10
+  t: mcq
+  lectie: parantezele
+  sec: rotunde
+  q: 'Calculează ( 20 − 8 ) : 3.'
+  o:
+  - '3'
+  - '5'
+  - '4'
+  - '6'
+  a: 2
+  e: '20 − 8 = 12 și 12 : 3 = 4.'
+- id: rmiv7-a11
+  t: mcq
+  lectie: parantezele
+  sec: patrate
+  q: 'Calculează [ 3 × ( 24 + 12 ) + 9 ] : 9.'
+  o:
+  - '13'
+  - '113'
+  - '23'
+  - '26'
+  a: 0
+  e: Rezultatul este 13.
+- id: rmiv7-a12
+  t: mcq
+  lectie: parantezele
+  sec: patrate
+  q: 'Calculează [ 40 − ( 9 + 3 ) × 2 ] : 4.'
+  o:
+  - '6'
+  - '14'
+  - '8'
+  - '4'
+  a: 3
+  e: Rezultatul este 4.
+- id: rmiv7-a13
+  t: mcq
+  lectie: metoda-comparatiei
+  sec: compar
+  q: Ce compari în metoda comparației?
+  o:
+  - două numere oarecare
+  - două figuri geometrice
+  - două cumpărături la aceleași prețuri
+  - două ore
+  a: 2
+  e: Se compară cumpărăturile.
+- id: rmiv7-a14
+  t: mcq
+  lectie: metoda-comparatiei
+  sec: compar
+  q: Cu ce împarți diferența de bani?
+  o:
+  - cu diferența de obiecte
+  - cu suma banilor
+  - cu numărul de zile
+  - cu 2 întotdeauna
+  a: 0
+  e: Așa afli prețul unui obiect.
+- id: rmiv7-a15
+  t: mcq
+  lectie: metoda-comparatiei
+  sec: egalam
+  q: Ce faci dacă niciun obiect nu e la fel de multe ori în cele două cumpărături?
+  o:
+  - aduni cele două rânduri
+  - scazi un obiect
+  - renunți la problemă
+  - înmulțești un rând întreg
+  a: 3
+  e: Aduci un obiect la aceeași cantitate.
+- id: rmiv7-a16
+  t: mcq
+  lectie: metoda-mersului-invers
+  sec: inverse
+  q: Care este inversa înmulțirii?
+  o:
+  - adunarea
+  - împărțirea
+  - scăderea
+  - nu există
+  a: 1
+  e: '× și : se desfac una pe alta.'
+- id: rmiv7-a17
+  t: mcq
+  lectie: metoda-mersului-invers
+  sec: pasi
+  q: De unde pornești la mersul invers?
+  o:
+  - de la primul număr
+  - de la rezultat
+  - de la cel mai mic număr
+  - de la întrebare
+  a: 1
+  e: Pornești de la sfârșit.
+- id: rmiv7-a18
+  t: mcq
+  lectie: metoda-mersului-invers
+  sec: pasi
+  q: a − 3 + 7 = 20. Ce valoare are a?
+  o:
+  - '10'
+  - '30'
+  - '16'
+  - '24'
+  a: 2
+  e: 20 − 7 = 13 și 13 + 3 = 16.
+- id: rmiv7-a19
+  t: mcq
+  lectie: metoda-mersului-invers
+  sec: inverse
+  q: Un număr, adunat cu 9, dă 25. Care este numărul?
+  o:
+  - '16'
+  - '34'
+  - '15'
+  - '9'
+  a: 0
+  e: 25 − 9 = 16.
+- id: rmiv7-a20
+  t: mcq
+  lectie: operatii-si-metode-4
+  sec: reguli
+  q: Care calcul se face întâi în 5 + ( 8 − 2 ) × 3?
+  o:
+  - 5 + 8
+  - 2 × 3
+  - 5 + 2
+  - 8 − 2
+  a: 3
+  e: Paranteza se rezolvă prima.
+- id: rmiv7-a21
+  t: mcq
+  lectie: operatii-si-metode-4
+  sec: exersam
+  q: Ce metodă alegi când cunoști rezultatul și pașii problemei?
+  o:
+  - comparația
+  - tabelul
+  - mersul invers
+  - pictograma
+  a: 2
+  e: Pornești de la rezultat.
+- id: rmiv7-a22
+  t: mcq
+  lectie: operatii-si-metode-4
+  sec: reguli
+  q: 'Calculează 60 − [ 5 × ( 8 − 2 ) + 10 ] : 8.'
+  o:
+  - '55'
+  - '56'
+  - '57'
+  - '155'
+  a: 0
+  e: Rezultatul este 55.
+- id: rmiv7-b01
+  t: tf
+  lectie: ordinea-operatiilor
+  sec: ordine
+  q: Adunarea este o operație de ordinul I.
+  a: true
+  e: 'Ordinul I: + și −.'
+- id: rmiv7-b02
+  t: tf
+  lectie: ordinea-operatiilor
+  sec: ordine
+  q: Fără paranteze, adunarea se face întotdeauna prima.
+  a: false
+  e: Întâi × și :.
+- id: rmiv7-b03
+  t: tf
+  lectie: ordinea-operatiilor
+  sec: calc
+  q: 2 + 3 × 4 = 14.
+  a: true
+  e: 3 × 4 = 12 și 2 + 12 = 14.
+- id: rmiv7-b04
+  t: tf
+  lectie: ordinea-operatiilor
+  sec: calc
+  q: '24 : 6 × 2 = 2.'
+  a: false
+  e: '24 : 6 = 4, apoi 4 × 2 = 8.'
+- id: rmiv7-b05
+  t: tf
+  lectie: ordinea-operatiilor
+  sec: calc
+  q: Operațiile de același ordin se fac de la stânga la dreapta.
+  a: true
+  e: Așa e regula.
+- id: rmiv7-b06
+  t: tf
+  lectie: parantezele
+  sec: rotunde
+  q: ( 2 + 3 ) × 4 = 14.
+  a: false
+  e: Paranteza dă 5, iar 5 × 4 = 20.
+- id: rmiv7-b07
+  t: tf
+  lectie: parantezele
+  sec: rotunde
+  q: Parantezele pot schimba rezultatul unui calcul.
+  a: true
+  e: 2 + 3 × 4 și ( 2 + 3 ) × 4 dau rezultate diferite.
+- id: rmiv7-b08
+  t: tf
+  lectie: parantezele
+  sec: patrate
+  q: Parantezele rotunde se calculează înaintea celor pătrate.
+  a: true
+  e: Rotundele sunt în interior.
+- id: rmiv7-b09
+  t: tf
+  lectie: parantezele
+  sec: patrate
+  q: Parantezele pătrate se folosesc fără paranteze rotunde în interior.
+  a: false
+  e: Se folosesc când în interior sunt paranteze rotunde.
+- id: rmiv7-b10
+  t: tf
+  lectie: metoda-comparatiei
+  sec: compar
+  q: Diferența de bani se împarte la diferența de obiecte.
+  a: true
+  e: Așa se află prețul unui obiect.
+- id: rmiv7-b11
+  t: tf
+  lectie: metoda-comparatiei
+  sec: compar
+  q: Pentru comparație aduni cele două sume.
+  a: false
+  e: Le scazi.
+- id: rmiv7-b12
+  t: tf
+  lectie: metoda-comparatiei
+  sec: egalam
+  q: Poți înmulți un rând întreg al cumpărăturii cu 2.
+  a: true
+  e: Obiectele și banii se dublează.
+- id: rmiv7-b13
+  t: tf
+  lectie: metoda-mersului-invers
+  sec: inverse
+  q: Adunarea se desface prin scădere.
+  a: true
+  e: Sunt operații inverse.
+- id: rmiv7-b14
+  t: tf
+  lectie: metoda-mersului-invers
+  sec: pasi
+  q: Mersul invers pornește de la primul pas al problemei.
+  a: false
+  e: Pornește de la rezultat.
+- id: rmiv7-b15
+  t: tf
+  lectie: operatii-si-metode-4
+  sec: exersam
+  q: Pentru două cumpărături la aceleași prețuri folosești comparația.
+  a: true
+  e: Așa afli prețurile.
+- id: rmiv7-b16
+  t: tf
+  lectie: operatii-si-metode-4
+  sec: reguli
+  q: 12 − 2 × 3 + 4 = 10.
+  a: true
+  e: 2 × 3 = 6 și 12 − 6 + 4 = 10.
+- id: rmiv7-c01
+  t: fill
+  lectie: ordinea-operatiilor
+  sec: ordine
+  q: Înmulțirea este operație de ordinul ___, iar adunarea de ordinul ___.
+  a:
+  - al II-lea
+  - I
+  o:
+  - I
+  - al II-lea
+  - al III-lea
+  e: × este ordinul II, + ordinul I.
+- id: rmiv7-c02
+  t: fill
+  lectie: ordinea-operatiilor
+  sec: calc
+  q: Fără paranteze, faci întâi operațiile de ordinul ___ , apoi pe cele de ordinul ___ .
+  a:
+  - al II-lea
+  - I
+  o:
+  - I
+  - al II-lea
+  - al III-lea
+  e: Întâi ordinul II.
+- id: rmiv7-c03
+  t: fill
+  lectie: parantezele
+  sec: rotunde
+  q: Calculezi întâi parantezele ___, apoi parantezele ___.
+  a:
+  - rotunde
+  - pătrate
+  o:
+  - rotunde
+  - pătrate
+  - mari
+  e: Rotundele întâi.
+- id: rmiv7-c04
+  t: fill
+  lectie: metoda-comparatiei
+  sec: compar
+  q: Diferența de bani se împarte la diferența de ___ , ca să afli ___ unui obiect.
+  a:
+  - obiecte
+  - prețul
+  o:
+  - obiecte
+  - prețul
+  - ziua
+  e: Așa afli prețul.
+- id: rmiv7-c05
+  t: fill
+  lectie: metoda-mersului-invers
+  sec: inverse
+  q: Scăderea se desface prin ___, iar împărțirea prin ___ .
+  a:
+  - adunare
+  - înmulțire
+  o:
+  - adunare
+  - înmulțire
+  - scădere
+  e: Inversele operațiilor.
+- id: rmiv7-c06
+  t: fill
+  lectie: metoda-mersului-invers
+  sec: pasi
+  q: La mersul invers pornești de la ___ și mergi spre ___ .
+  a:
+  - rezultat
+  - început
+  o:
+  - rezultat
+  - început
+  - mijloc
+  e: De la sfârșit spre început.
+- id: rmiv7-c07
+  t: fill
+  lectie: operatii-si-metode-4
+  sec: exersam
+  q: Metoda ___ compară două cumpărături, iar metoda ___ pornește de la rezultat.
+  a:
+  - comparației
+  - mersului invers
+  o:
+  - comparației
+  - mersului invers
+  - grafică
+  e: Fiecare metodă are rolul ei.
+- id: rmiv7-d01
+  t: match
+  lectie: ordinea-operatiilor
+  sec: calc
+  q: Potrivește fiecare calcul cu rezultatul lui.
+  pairs:
+  - - 2 + 3 × 4
+    - '14'
+  - - '20 − 12 : 4'
+    - '17'
+  - - 9 × 2 − 6
+    - '12'
+  - - '18 : 3 + 5'
+    - '11'
+  e: Întâi × și :.
+- id: rmiv7-d02
+  t: match
+  lectie: ordinea-operatiilor
+  sec: ordine
+  q: Potrivește fiecare operație sau semn cu locul ei în calcul.
+  pairs:
+  - - adunarea
+    - ordinul I
+  - - înmulțirea
+    - ordinul II
+  - - paranteza rotundă
+    - se calculează prima
+  e: Așa se grupează operațiile.
+- id: rmiv7-d03
+  t: match
+  lectie: parantezele
+  sec: rotunde
+  q: Potrivește fiecare calcul cu rezultatul lui.
+  pairs:
+  - - ( 2 + 3 ) × 4
+    - '20'
+  - - 2 + 3 × 4
+    - '14'
+  - - '( 20 − 8 ) : 3'
+    - '4'
+  - - '20 − 8 : 2'
+    - '16'
+  e: Parantezele schimbă ordinea.
+- id: rmiv7-d04
+  t: match
+  lectie: parantezele
+  sec: patrate
+  q: Potrivește fiecare calcul cu rezultatul lui.
+  pairs:
+  - - '[ 2 × ( 3 + 4 ) + 1 ] : 5'
+    - '3'
+  - - '[ 3 × ( 24 + 12 ) + 9 ] : 9'
+    - '13'
+  - - '[ 40 − ( 9 + 3 ) × 2 ] : 4'
+    - '4'
+  - - '[ 2 × ( 15 + 5 ) + 8 ] : 6'
+    - '8'
+  e: Întâi rotundele, apoi pătratele.
+- id: rmiv7-d05
+  t: match
+  lectie: metoda-comparatiei
+  sec: compar
+  q: Potrivește fiecare diferență cu prețul unui obiect.
+  pairs:
+  - - 12 lei pentru 3 obiecte
+    - 4 lei
+  - - 18 lei pentru 6 obiecte
+    - 3 lei
+  - - 20 de lei pentru 4 obiecte
+    - 5 lei
+  - - 14 lei pentru 2 obiecte
+    - 7 lei
+  e: 'Diferența de bani : diferența de obiecte.'
+- id: rmiv7-d06
+  t: match
+  lectie: metoda-mersului-invers
+  sec: inverse
+  q: Potrivește fiecare operație cu inversa ei.
+  pairs:
+  - - + 8
+    - − 8
+  - - × 5
+    - ': 5'
+  - - − 3
+    - + 3
+  - - ': 2'
+    - × 2
+  e: Operațiile inverse se desfac între ele.
+- id: rmiv7-d07
+  t: match
+  lectie: operatii-si-metode-4
+  sec: exersam
+  q: Potrivește fiecare situație cu metoda potrivită.
+  pairs:
+  - - două cumpărături la aceleași prețuri
+    - comparația
+  - - rezultatul final și pașii cunoscuți
+    - mersul invers
+  - - calcul cu mai multe semne
+    - ordinea operațiilor
+  - - parte din calcul închisă între semne
+    - parantezele
+  e: Fiecare situație cere altă metodă.
+- id: rmiv7-e01
+  t: num
+  aplicatie: true
+  lectie: ordinea-operatiilor
+  sec: aplic
+  q: Ana cumpără 3 caiete de 4 lei și un pix de 5 lei. Plătește cu 20 de lei. Câți lei primește rest? (20 − 3 × 4 − 5)
+  a: 3
+  u: lei
+  e: 3 × 4 = 12 și 20 − 12 − 5 = 3 lei.
+- id: rmiv7-e02
+  t: num
+  aplicatie: true
+  lectie: parantezele
+  sec: aplic
+  q: 'Mihai are 5 pachete cu 6 bomboane și 4 pachete cu 3 bomboane. Le împarte egal la 6 prieteni. Câte primește fiecare? ( 5 × 6 + 4 × 3 ) : 6'
+  a: 7
+  e: '42 : 6 = 7.'
+- id: rmiv7-e03
+  t: num
+  aplicatie: true
+  lectie: parantezele
+  sec: aplic
+  q: 'O clasă are 24 de copii. Din ei, 6 sunt plecați, iar restul se împart în 3 echipe egale. Fiecare copil primește 2 baloane. Câte baloane în total? ( 24 − 6 ) : 3 × 2 × 3'
+  a: 36
+  e: 18 copii, 6 pe echipă; 6 × 2 = 12 baloane pe echipă, 3 × 12 = 36.
+- id: rmiv7-e04
+  t: num
+  aplicatie: true
+  lectie: metoda-comparatiei
+  sec: aplic
+  q: 4 mere și 2 pere costă 22 de lei. 4 mere și 5 pere costă 37 de lei. Cât costă o pară, în lei?
+  a: 5
+  u: lei
+  e: '37 − 22 = 15 lei pentru 3 pere; 15 : 3 = 5 lei.'
+- id: rmiv7-e05
+  t: num
+  aplicatie: true
+  lectie: metoda-comparatiei
+  sec: egalam
+  q: 2 pixuri și 3 creioane costă 19 lei. 4 pixuri și 1 creion costă 23 de lei. Cât costă un pix, în lei?
+  a: 5
+  u: lei
+  e: 'Înmulțești primul rând cu 2: 4 pixuri și 6 creioane = 38. Diferența: 5 creioane = 15, deci creion 3 lei. 4 pixuri = 23 − 3 = 20, deci pix 5 lei.'
+- id: rmiv7-e06
+  t: num
+  aplicatie: true
+  lectie: metoda-mersului-invers
+  sec: aplic
+  q: În autobuz au urcat 5 călători, au coborât 3 și au urcat 8. Acum sunt 20. Câți erau la început?
+  a: 10
+  e: 20 − 8 = 12, 12 + 3 = 15, 15 − 5 = 10.
+- id: rmiv7-e07
+  t: num
+  aplicatie: true
+  lectie: operatii-si-metode-4
+  sec: aplic
+  q: Un număr înmulțit cu 5, plus 3, împărțit la 6, dă 8. Care e numărul?
+  a: 9
+  e: '8 × 6 = 48, 48 − 3 = 45, 45 : 5 = 9.'

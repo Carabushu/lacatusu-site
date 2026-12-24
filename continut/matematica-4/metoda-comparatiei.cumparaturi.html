@@ -1,0 +1,52 @@
+<style>#lab-m7c .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m7c button,#lab-m7c input[type=text]{min-height:48px;font-size:18px}#lab-m7c .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m7c .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m7c .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m7c .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m7c .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m7c .dot.r{background:#c1121f}
+#lab-m7c .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m7c .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m7c .task{font-size:20px;margin:10px 0}#lab-m7c pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m7c ol{padding-left:22px}#lab-m7c li{margin:6px 0}#lab-m7c input[type=range]{width:100%;min-height:36px}#lab-m7c .num{font-weight:700}
+#lab-m7c table{border-collapse:collapse;width:100%;font-size:17px;margin:8px 0}#lab-m7c th,#lab-m7c td{border:1px solid var(--line);padding:8px 6px;text-align:center}#lab-m7c th{background:var(--soft)}#lab-m7c td.hl,#lab-m7c th.hl{background:#ffd166;color:#10131a}
+#lab-m7c .chart{display:flex;align-items:flex-end;gap:8px;height:190px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:0 6px;margin:10px 0}#lab-m7c .chart button{flex:1;min-height:40px;border:0;background:var(--acc);color:#fff;border-radius:6px 6px 0 0;padding:0;font-size:16px;position:relative}#lab-m7c .chart button.hl{background:#e8a317;color:#10131a}
+#lab-m7c .lbl{display:flex;gap:8px;padding:0 6px 0 9px}#lab-m7c .lbl span{flex:1;text-align:center;font-size:16px}
+#lab-m7c .seg{height:26px;border-radius:5px;margin:5px 0;display:flex;align-items:center;color:#fff;font-size:15px;padding-left:6px;transition:width .4s}#lab-m7c .sg1{background:var(--acc)}#lab-m7c .sg2{background:#e8a317;color:#10131a}
+</style><div class="lab" id="lab-m7c">
+<h3>Laborator: comparăm două cumpărături</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div id="c1"></div><div class="ctrl" id="c2"></div><div class="out" aria-live="polite">Compară două cumpărături și află prețurile.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m7c'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();lab.__cur=cur;tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Primul obiect (lei):", "Al doilea obiect (lei):"];
+
+function GEN(){const x=ri(2,9),y=ri(2,9),a=ri(2,4),b=ri(2,4),c=b+ri(1,3),it=pick([['caiete','pixuri'],['mere','pere'],['sucuri','covrigi']]);
+ const T1=a*x+b*y,T2=a*x+c*y;return {q:'<b>'+a+'</b> '+it[0]+' și <b>'+b+'</b> '+it[1]+' costă <b>'+T1+' lei</b>, iar <b>'+a+'</b> '+it[0]+' și <b>'+c+'</b> '+it[1]+' costă <b>'+T2+' lei</b>. Cât costă un obiect din fiecare fel? ('+it[0]+' / '+it[1]+')',a:[x,y],h:'Compară cele două cumpărături: la fel '+it[0]+', cu '+(c-b)+' '+it[1]+' în plus. Diferența de preț este prețul celor '+(c-b)+' în plus.',e:T2+' − '+T1+' = '+(T2-T1)+' lei costă cele '+(c-b)+' '+it[1]+' în plus. Un obiect: '+(T2-T1)+' : '+(c-b)+' = '+y+' lei ('+it[1]+'). '+it[0]+': ('+T1+' − '+b+' × '+y+') : '+a+' = '+x+' lei.'};}
+
+
+const ST=[['Notez datele pe două linii.','2 sucuri + 3 covrigi = 17 lei<br>2 sucuri + 5 covrigi = 23 lei'],['Compar: la fel de multe sucuri, dar cu 5 − 3 = 2 covrigi în plus.','Diferența: 23 − 17 = 6 lei.'],['Cei 2 covrigi în plus costă 6 lei.','6 lei : 2 = 3 lei costă un covrig.'],['Aflu prețul sucurilor: 3 covrigi costă 3 × 3 = 9 lei.','17 − 9 = 8 lei pentru 2 sucuri.'],['Un suc: 8 : 2 = 4 lei.','Răspuns: <b>suc 4 lei, covrig 3 lei</b>.'],['Verific.','2 × 4 + 3 × 3 = 8 + 9 = 17 ✔ și 2 × 4 + 5 × 3 = 8 + 15 = 23 ✔']];let ci=0;
+const c1=lab.querySelector('#c1'), c2=lab.querySelector('#c2');
+function r(){c1.innerHTML='<ol>'+ST.slice(0,ci).map(x=>'<li><b>'+x[0]+'</b><br>'+x[1]+'</li>').join('')+'</ol>';
+ c2.innerHTML=ci<ST.length?'<button type="button" class="n">Pasul următor ▸</button>':'<button type="button" class="n">De la început</button>';
+ c2.querySelector('button').addEventListener('click',()=>{ci=ci<ST.length?ci+1:0;r();});
+ out.innerHTML=ci===0?'Două cumpărături cu același număr de sucuri. Apasă „Pasul următor”.':ci<ST.length?'Pas '+ci+' din '+ST.length+'.':'<b>Gata!</b>';}
+r();
+
+
+}
+</script>

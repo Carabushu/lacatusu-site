@@ -1,0 +1,234 @@
+slug: reprezentari-grafice
+titlu: 'Reprezentări grafice: construire, extragere și prelucrare de informații'
+eticheta: Matematică · Unitatea 6 · Lecția 3 din 5
+intrebare: Cum arată numerele când le desenezi?
+intro: Înveți să citești un grafic cu bare și o pictogramă, să afli informații din ele și să construiești unul singur.
+durata: cam 20 de minute
+descriere: 'Reprezentări grafice pentru clasa a IV-a: grafic cu bare, pictogramă și legendă, scara pe axă, citirea valorilor, calcule pe baza graficului, construirea unui grafic, laborator și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Cinci bare de înălțimi diferite">
+  <path d="M40 340 H370 M40 340 V60" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <rect x="60" y="280" width="42" height="60" rx="6" fill="#ffd166"/>
+  <rect x="120" y="220" width="42" height="120" rx="6" fill="#fff"/>
+  <rect x="180" y="250" width="42" height="90" rx="6" fill="#ff9f6b"/>
+  <rect x="240" y="180" width="42" height="160" rx="6" fill="#9be3b0"/>
+  <rect x="300" y="210" width="42" height="130" rx="6" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: Într-o pictogramă, un simbol 🍎 înseamnă 2 mere. Câte mere arată trei simboluri întregi și jumătate de simbol?
+  variante: a) 7 mere · b) 3 mere · c) 6 mere
+  raspuns: |
+    **a)** Trei simboluri = 6 mere, iar jumătate de simbol = 1 măr. Total: **7 mere**. Pictograma se citește cu ajutorul legendei.
+laborator_start: bare
+sectiuni:
+- id: citim
+  titlu: Citim un grafic cu bare
+  toc: Graficul
+  md: |
+    Un **grafic cu bare** arată numerele prin bare: cu cât numărul e mai mare, cu atât bara e mai **înaltă** (sau mai lungă).
+
+    [[lab bare]]
+
+    Cum citești un grafic:
+
+    1. Citește **titlul**: despre ce este vorba.
+    2. Uită-te la **scara** de pe axă (0, 20, 40…).
+    3. Găsește bara și citește valoarea din vârful ei.
+
+    Cea mai înaltă bară arată **cea mai mare** valoare, iar cea mai scundă, **cea mai mică**.
+
+    [[mini]]
+- id: picto
+  titlu: Pictograma și legenda
+  toc: Pictograma
+  md: |
+    În loc de bare, poți folosi **desene**. Acesta este o **pictogramă**.
+
+    Ceva trebuie să-ți spună cât valorează un desen: este **legenda**.
+
+    *Exemplu:* legenda spune ⭐ = 20 de copii.
+
+    - Luni: ⭐⭐⭐ → 3 × 20 = **60** de copii.
+    - Marți: ⭐⭐⭐⭐⭐ → 5 × 20 = **100** de copii.
+    - Miercuri: ⭐⭐ și o jumătate de stea → 2 × 20 + 10 = **50** de copii.
+
+    Jumătate de simbol înseamnă **jumătate din valoarea legendei**.
+
+    [[mini]]
+- id: construim
+  titlu: Construim un grafic
+  toc: Construim
+  md: |
+    Ca să desenezi un grafic cu bare, urmezi pașii:
+
+    :::chain
+    **Alege** o scară pe axă (de exemplu din 20 în 20).
+    **Desenează** axele și scrie numele barelor.
+    **Fă** fiecare bară de înălțimea valorii ei.
+    **Scrie** titlul graficului și verifică.
+    :::
+
+    Exemplu: dacă ai 40 de copii în patru grupe, suma bărilor trebuie să dea **40**.
+
+    Un grafic bun e **ordonat**: bare la fel de late, scara aceeași.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: pictograma stelelor
+    Legenda spune: ⭐ = 20 de copii. Marți sunt 5 stele. Câți copii au venit marți?
+    - Citesc legenda: o stea înseamnă 20 de copii.
+    - Număr stelele: 5.
+    - Calculez: 5 × 20 = **100** de copii.
+    :::
+
+    :::randul Rândul tău: jumătate de stea
+    Legenda spune ⭐ = 20 de copii. Vineri sunt 4 stele întregi și o jumătate de stea. Câți copii au venit vineri?
+    raspuns: 90
+    indiciu: Jumătatea unei stele valorează 10.
+    rezolvare: 4 × 20 = 80, iar jumătatea de stea înseamnă 10. Total: 80 + 10 = **90** de copii.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Într-un **grafic cu bare**, bara mai înaltă arată o valoare **mai mare**.
+- Pe **scara** din margine citești valoarea fiecărei bare.
+- '**Pictograma** folosește desene, iar **legenda** spune cât valorează un desen.'
+- Jumătate de simbol = **jumătate din valoarea** simbolului întreg.
+- 'Când construiești un grafic: **scara**, **axele**, **barele**, **titlul**.'
+greseli:
+- - Citesc înălțimea barei fără scară.
+  - Citește mereu valoarea pe **scara** din margine.
+- - Un simbol înseamnă 1.
+  - 'Valoarea o dă **legenda**: ⭐ = 20.'
+- - Bara mai lungă e valoare mai mică.
+  - Bara mai înaltă (sau mai lungă) = valoare **mai mare**.
+glosar:
+- - grafic cu bare
+  - desen în care valorile sunt arătate prin bare
+- - pictogramă
+  - grafic făcut din desene
+- - legendă
+  - explicația care spune cât valorează un desen
+- - scară
+  - numerele de pe axă, de exemplu din 20 în 20
+- - axă
+  - linia pe care sunt scrise scara sau numele barelor
+surse:
+- 'Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 6, lecția „Reprezentări grafice: construire, extragere și prelucrare de informații”. Exemplele și problemele sunt scrise de noi.'
+linkuri_subsol:
+- - tabele-date.html
+  - 'Lecția anterioară: Tabele. Organizarea, analiza și interpretarea datelor'
+- - probleme-patru-operatii.html
+  - 'Lecția următoare: Probleme care se rezolvă prin cele patru operații'
+intrebari:
+- id: miv6c-m1
+  at: citim
+  sec: citim
+  t: mcq
+  q: Ce arată bara cea mai înaltă dintr-un grafic?
+  o:
+  - cea mai mare valoare
+  - cea mai mică valoare
+  - suma tuturor valorilor
+  - scara graficului
+  a: 0
+  e: Înălțimea barei arată valoarea ei.
+- id: miv6c-m2
+  at: citim
+  sec: citim
+  t: num
+  q: Într-un grafic, o bară ajunge la 60, alta la 40. Cu cât este mai înaltă prima?
+  a: 20
+  e: 60 − 40 = 20.
+- id: miv6c-m3
+  at: picto
+  sec: picto
+  t: num
+  q: 'Legenda: ⭐ = 20 de copii. Cât arată 3 stele?'
+  a: 60
+  e: 3 × 20 = 60.
+- id: miv6c-m4
+  at: picto
+  sec: picto
+  t: tf
+  q: Jumătate de simbol arată jumătate din valoarea unui simbol întreg.
+  a: true
+  e: Dacă ⭐ = 20, jumătate de stea = 10.
+- id: miv6c-m5
+  at: construim
+  sec: construim
+  t: tf
+  q: Scara de pe axă trebuie să fie aceeași pentru toate barele.
+  a: true
+  e: Altfel graficul nu se mai poate citi corect.
+- id: miv6c-1
+  at: final
+  sec: picto
+  t: mcq
+  q: Ce este legenda unei pictograme?
+  o:
+  - numele scris deasupra graficului
+  - bara cea mai înaltă din grafic
+  - totalul tuturor valorilor din grafic
+  - ce spune cât valorează un desen
+  a: 3
+  e: Legenda dă valoarea fiecărui desen.
+- id: miv6c-2
+  at: final
+  sec: citim
+  t: tf
+  q: Într-un grafic cu bare, bara mai înaltă arată o valoare mai mare.
+  a: true
+  e: Înălțimea reprezintă valoarea.
+- id: miv6c-3
+  at: final
+  sec: construim
+  t: fill
+  q: La un grafic cu bare alegi mai întâi ___, apoi desenezi ___ și barele.
+  a:
+  - scara
+  - axele
+  o:
+  - scara
+  - axele
+  - legenda
+  e: Scara se alege primul.
+- id: miv6c-4
+  at: final
+  sec: picto
+  t: num
+  q: 'Legenda: un simbol = 10 elevi. Sunt 7 simboluri. Câți elevi sunt?'
+  a: 70
+  e: 7 × 10 = 70.
+- id: miv6c-5
+  at: final
+  sec: picto
+  t: match
+  q: 'Potrivește pictograma cu valoarea (legendă: ⭐ = 20).'
+  pairs:
+  - - ⭐⭐
+    - '40'
+  - - ⭐⭐⭐⭐⭐
+    - '100'
+  - - ⭐ și jumătate
+    - '30'
+  - - jumătate de stea
+    - '10'
+  e: 2 × 20 = 40; 5 × 20 = 100; 20 + 10 = 30; jumătate = 10.
+- id: miv6c-6
+  at: final
+  sec: citim
+  t: num
+  q: Cinci bare arată 40, 80, 60, 20 și 100. Câți sunt în total?
+  a: 300
+  e: 40 + 80 + 60 + 20 + 100 = 300.
+- id: miv6c-7
+  at: final
+  sec: aplic
+  t: num
+  q: 'Legenda: ⭐ = 20 de copii. Joi sunt 3 stele întregi și jumătate de stea. Câți copii au venit?'
+  a: 70
+  e: 3 × 20 + 10 = 70.
