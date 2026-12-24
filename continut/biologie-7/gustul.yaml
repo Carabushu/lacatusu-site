@@ -271,6 +271,7 @@ intrebari:
   at: alcatuire
   sec: alcatuire
   t: mcq
+  g: {2: "Saliva dizolvă substanțele, dar nu le simte. Receptorii sunt celule din mucoasa limbii.", 3: "Nervii doar conduc impulsul. El pornește de la receptori, care sunt pe limbă."}
   q: Unde se află receptorii gustativi?
   o:
   - Direct pe dinți
@@ -283,6 +284,7 @@ intrebari:
   at: papile
   sec: papile
   t: mcq
+  g: {0: "Caliciformele sunt mari și formează un V la baza limbii. „Fung-” vine de la ciupercă.", 2: "„Foliate” vine de la foaie. „Fung-” vine de la ciupercă.", 3: "„Filiforme” înseamnă ca un fir. „Fung-” vine de la ciupercă."}
   q: Care papile au formă de ciupercă?
   o:
   - Caliciforme
@@ -295,6 +297,7 @@ intrebari:
   at: papile
   sec: papile
   t: tf
+  g: "Fungiformele sunt pe vârf și pe margini. Cele mari, în V, sunt la bază."
   q: Papilele caliciforme sunt așezate în formă de V la baza limbii.
   a: true
   e: Caliciformele (circumvalate) formează un V cu deschiderea spre vârful limbii.
@@ -302,6 +305,7 @@ intrebari:
   at: mugure
   sec: mugure
   t: mcq
+  g: {1: "Celulele bazale sunt la fundul mugurelui și le înlocuiesc pe cele uzate. Cilii ies prin partea de sus.", 2: "Nervii pleacă de la baza celulelor. Cilii ies prin partea de sus a mugurelui."}
   q: Prin ce ajung cilii celulelor receptoare la suprafața limbii?
   o:
   - Prin porul gustativ
@@ -313,6 +317,7 @@ intrebari:
   at: drum
   sec: drum
   t: mcq
+  g: {1: "Mecanică e atingerea hranei. Gustul vine de la substanțele dizolvate în salivă.", 3: "Termic e cald sau rece. Gustul vine de la substanțele dizolvate în salivă."}
   q: Ce fel de stimul este cel al gustului?
   o:
   - Luminos
@@ -325,6 +330,7 @@ intrebari:
   at: gusturi
   sec: gusturi
   t: mcq
+  g: {0: "Pe vârful limbii manualul pune dulcele.", 1: "Pe părțile laterale manualul pune alte gusturi. Amarul e mai în spate."}
   q: Pe harta din manual, unde se simte gustul amar?
   o:
   - Pe vârful limbii
@@ -336,6 +342,7 @@ intrebari:
   at: gusturi
   sec: gusturi
   t: tf
+  g: "Încearcă cu o bomboană ținută pe loc: la început e foarte dulce, apoi tot mai puțin."
   q: Dacă ții un aliment nemișcat pe limbă, gustul lui slăbește.
   a: true
   e: Gustul se adaptează rapid; de aceea mișcăm mâncarea prin gură.
@@ -343,6 +350,7 @@ intrebari:
   at: final
   sec: drum
   t: mcq
+  g: {0: "Pe limbă doar pornește impulsul nervos. Senzația apare abia în creier.", 3: "Pe limbă doar pornește impulsul nervos. Senzația apare abia în creier.", 1: "Nervii doar conduc impulsul. Senzația apare la capătul drumului, în creier."}
   q: Unde se formează senzația de gust?
   o:
   - În celulele receptoare gustative
@@ -355,6 +363,7 @@ intrebari:
   at: final
   sec: mugure
   t: tf
+  g: "Dacă cilii ar sta închiși în mugure, substanțele nu ar ajunge la ei."
   q: Celulele receptoare gustative au cili care ies prin porul gustativ.
   a: true
   e: Cilii de la polul apical ies prin porul gustativ și vin în contact cu substanțele dizolvate în salivă.
@@ -377,6 +386,7 @@ intrebari:
   at: final
   sec: papile
   t: tf
+  g: "Filiformele sunt cele mai multe, dar simt doar atingerea, temperatura și durerea."
   q: Papilele filiforme conțin receptori gustativi.
   a: false
   e: Filiformele au receptori tactili, termici și pentru durere, dar nu gustativi.
@@ -384,6 +394,7 @@ intrebari:
   at: final
   sec: drum
   t: mcq
+  g: {0: "Mâncarea prea fierbinte se simte chiar mai slab. Gândește-te ce face saliva.", 2: "Mestecatul ajută, dar o bomboană suptă se simte și ea. Ce se întâmplă cu zahărul în gură?", 3: "Gustul se simte pe mai multe zone ale limbii. Contează ce se întâmplă cu substanța în salivă."}
   q: Ce condiție trebuie să îndeplinească un aliment ca să-i simțim gustul?
   o:
   - Să fie fierbinte
@@ -396,6 +407,7 @@ intrebari:
   at: final
   sec: gusturi
   t: mcq
+  g: {0: "Fierbintele nu face gustul mai puternic. Gustul se simte cel mai bine între 10 și 35 °C.", 2: "Zahărul e același, dar limba nu simte la fel la orice temperatură."}
   q: Ana bea un ceai cu aceeași cantitate de zahăr, o dată la 30 °C și o dată la 75 °C. Când îl simte mai dulce?
   o:
   - La 75 °C
@@ -407,6 +419,7 @@ intrebari:
   at: final
   sec: mugure
   t: mcq
+  g: {0: "Celulele de susținere stau în jurul receptorilor. Ele sunt înlocuite, nu înlocuiesc.", 1: "Celulele receptoare sunt chiar cele care se uzează."}
   q: Care celule se divid permanent și înlocuiesc celulele uzate din mugurele gustativ?
   o:
   - Celulele de susținere
