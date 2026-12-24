@@ -7,7 +7,7 @@ async function answer(q){ // returns false if no way to answer
   const o=await q.$('button.o');
   if(o){await o.click();return true}
   const bn=await q.$('button[data-num]');
-  if(bn){await q.$eval('input',i=>{i.value='1'});await bn.click();return true}
+  if(bn){await q.$eval('input',i=>{i.value='1'});await bn.click();const ar=await q.$('button[data-arata]');if(ar)await ar.click();return true}
   const bm=await q.$('button[data-match],button[data-fill]');
   if(bm){const ss=await q.$$('select');if(!ss.length)return false;for(const s of ss){const v=await s.$$eval('option',o=>o.map(x=>x.value||x.textContent).filter(x=>x&&x!='…'&&x!='alege…'));await s.selectOption(v[0])}await bm.click();return true}
   return false}

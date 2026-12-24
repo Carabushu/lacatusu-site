@@ -549,6 +549,27 @@ def unitati_index(subjects):
 
 CHEI = ('nume', 'clasa', 'clasa_text', 'clasa_css', 'culoare', 'profesor', 'descriere', 'unitati')
 ROMANE = {1: 'I', 2: 'a II-a', 3: 'a III-a', 4: 'a IV-a', 5: 'a V-a', 6: 'a VI-a', 7: 'a VII-a', 8: 'a VIII-a', 9: 'a IX-a', 10: 'a X-a', 11: 'a XI-a', 12: 'a XII-a'}
+def verifica_greseli(q):
+    """Cheia opțională `g` (explicația pe greșeală): mcq {index: mesaj}, tf mesaj, num {rezultat greșit: mesaj}. Mesajul de la num apare înaintea celei de-a doua încercări, deci nu conține răspunsul."""
+    g, e = q.get('g'), f'EROARE: întrebarea {q["id"]}, cheia g: '
+    if g is None: return
+    if q['t'] == 'tf': mesaje = [g]
+    elif q['t'] in ('mcq', 'num'):
+        if not isinstance(g, dict) or not g: sys.exit(e + 'scrie {greșeală: "mesaj"}')
+        mesaje = list(g.values())
+        for k in g:
+            if isinstance(k, bool) or not isinstance(k, (int, float)): sys.exit(e + f'cheia „{k}” trebuie să fie număr (cu punct la zecimale: 62.5)')
+            if k == q['a']: sys.exit(e + f'{k} este răspunsul corect, nu o greșeală')
+            if q['t'] == 'mcq' and k not in range(len(q['o'])): sys.exit(e + f'nu există varianta {k} (se numără de la 0)')
+        if q['t'] == 'num':
+            q['g'] = {(int(k) if k == int(k) else k): v for k, v in g.items()}
+            for m in map(str, mesaje):
+                nr = [float(re.sub(r'\s', '', x).replace(',', '.')) for x in re.findall(r'(?<![\d,])\d{1,3}(?:[ \u00a0]\d{3})+(?:,\d+)?|\d+(?:,\d+)?', m)]
+                if float(q['a']) in nr: sys.exit(e + f'mesajul „{m}” conține răspunsul corect ({q["a"]}); elevul mai are o încercare')
+    else: sys.exit(e + f'nu merge la tipul {q["t"]}')
+    for m in mesaje:
+        if not isinstance(m, str) or not 15 <= len(m) <= 220: sys.exit(e + f'un mesaj are 15–220 de caractere (două propoziții): {m!r}')
+
 def verifica_materie(dname, M):
     """Fișa unei materii noi trebuie să fie completă: altfel build-ul se oprește și spune ce lipsește."""
     f = f'continut/{dname}/materie.yaml'
@@ -741,6 +762,7 @@ def main():
                 assert q.get('t') in ('mcq', 'tf', 'num', 'match', 'fill'), f'{q["id"]}: tip de întrebare necunoscut {q.get("t")}: quiz.js nu l-ar desena și elevul ar rămâne blocat'
                 if q['t'] == 'fill':
                     assert q['q'].count('___') == len(q['a']) >= 1 and all(a in q['o'] for a in q['a']), f'{q["id"]}: completare invalidă (număr de ___, răspunsuri sau variante)'
+                verifica_greseli(q)
                 assert q['id'] not in ids, f'id de întrebare duplicat: {q["id"]}'
                 ids.add(q['id'])
                 assert q.get('at') == 'final' or q['at'] in {s['id'] for s in L['sectiuni']}, f'{q["id"]}: secțiune necunoscută {q["at"]}'
