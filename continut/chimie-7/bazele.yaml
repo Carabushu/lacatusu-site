@@ -95,15 +95,15 @@ linkuri_subsol:
 - [oxizii.html, "Lecția anterioară: Oxizi"]
 - [acizii.html, "Lecția următoare: Acizi"]
 intrebari:
-- {id: "u5e-m1", at: formula, sec: formula, t: mcq, q: "Formula hidroxidului de aluminiu:", o: ["AlOH", "Al(OH)₂", "Al(OH)₃", "Al₃OH"], a: 2, e: "Al (III) → trei grupe OH."}
-- {id: "u5e-m2", at: formula, sec: formula, t: num, q: "Masa molară a NaOH (Na = 23, O = 16, H = 1), în g/mol:", a: 40, e: "23 + 16 + 1 = 40."}
-- {id: "u5e-m3", at: apa, sec: apa, t: tf, q: "Cu(OH)₂ este solubil în apă.", a: false, e: "Corect: e insolubil."}
-- {id: "u5e-m4", at: apa, sec: apa, t: mcq, q: "Soda caustică este:", o: ["NaCl", "NaOH", "HCl", "CaO"], a: 1, e: "Hidroxid de sodiu."}
-- {id: "u5e-1", at: final, sec: formula, t: mcq, q: "Formula generală a bazelor este:", o: ["M(OH)ₙ", "HₙA", "E₂Oₙ", "MₙAₘ"], a: 0, e: "Metal + grupe OH."}
-- {id: "u5e-2", at: final, sec: formula, t: mcq, q: "Fe(OH)₃ se numește:", o: ["hidroxid de fier (II)", "hidroxid de fier (III)", "oxid de fier (III)", "hidrură de fier"], a: 1, e: "Valența fierului e III."}
-- {id: "u5e-3", at: final, sec: formula, t: tf, q: "Numărul grupelor OH dintr-o bază e egal cu valența metalului.", a: true, e: "Regula în cruce."}
-- {id: "u5e-4", at: final, sec: formula, t: num, q: "Masa molară a Ca(OH)₂ (Ca = 40), în g/mol:", a: 74, e: "40 + 2 · 17 = 74."}
+- {id: "u5e-m1", at: formula, sec: formula, t: mcq, q: "Formula hidroxidului de aluminiu:", o: ["AlOH", "Al(OH)₂", "Al(OH)₃", "Al₃OH"], a: 2, e: "Aluminiul are valența III, iar grupa OH are valența I, deci trebuie trei grupe OH.", g: {1: "Aluminiul are valența III, deci îi trebuie încă o grupă OH.", 3: "Ai pus 3 la aluminiu. Valența metalului arată câte grupe OH are."}}
+- {id: "u5e-m2", at: formula, sec: formula, t: num, q: "Masa molară a NaOH (Na = 23, O = 16, H = 1), în g/mol:", a: 40, e: "23 + 16 + 1 = 40.", g: {39: "Ai uitat hidrogenul. NaOH are și un atom de H.", 24: "Ai uitat oxigenul. NaOH are și un atom de O.", 17: "17 este doar grupa OH. Mai adaugă sodiul."}}
+- {id: "u5e-m3", at: apa, sec: apa, t: tf, q: "Cu(OH)₂ este solubil în apă.", a: false, e: "E insolubil: în experiment se depune ca precipitat albastru.", g: "În experiment apare ca un precipitat albastru, care se depune."}
+- {id: "u5e-m4", at: apa, sec: apa, t: mcq, q: "Soda caustică este:", o: ["NaCl", "NaOH", "HCl", "CaO"], a: 1, e: "„Soda caustică” este numele obișnuit al hidroxidului de sodiu.", g: {3: "CaO e varul nestins. Soda caustică e o bază, deci are grupa OH."}}
+- {id: "u5e-1", at: final, sec: formula, t: mcq, q: "Formula generală a bazelor este:", o: ["M(OH)ₙ", "HₙA", "E₂Oₙ", "MₙAₘ"], a: 0, e: "O bază are un metal (M) și una sau mai multe grupe OH, câte arată valența n.", g: {1: "HₙA e formula acizilor. Bazele au metal și grupe OH."}}
+- {id: "u5e-2", at: final, sec: formula, t: mcq, q: "Fe(OH)₃ se numește:", o: ["hidroxid de fier (II)", "hidroxid de fier (III)", "oxid de fier (III)", "hidrură de fier"], a: 1, e: "Sunt trei grupe OH, fiecare cu valența I, deci fierul are valența III.", g: {0: "Numără grupele OH: sunt trei, cât valența fierului.", 2: "Oxizii nu au hidrogen. Grupa OH arată un hidroxid."}}
+- {id: "u5e-3", at: final, sec: formula, t: tf, q: "Numărul grupelor OH dintr-o bază e egal cu valența metalului.", a: true, e: "Grupa OH are valența I, deci un metal cu valența n leagă n grupe OH."}
+- {id: "u5e-4", at: final, sec: formula, t: num, q: "Masa molară a Ca(OH)₂ (Ca = 40), în g/mol:", a: 74, e: "40 + 2 · 17 = 74.", g: {57: "Ai socotit o singură grupă OH. Indicele 2 din afara parantezei le dublează.", 58: "Ai dublat doar hidrogenul. Indicele din afara parantezei e și pentru oxigen.", 73: "Ai dublat doar oxigenul. Indicele din afara parantezei e și pentru hidrogen.", 114: "Ai dublat și calciul. Indicele 2 e doar pentru grupa din paranteză."}}
 - {id: "u5e-5", at: final, sec: apa, t: tf, q: "NaOH arde pielea.", a: true, e: "Se folosesc mănuși și ochelari."}
 - {id: "u5e-6", at: final, sec: apa, t: match, q: "Asociază baza cu utilizarea.", pairs: [["NaOH", "fabricarea săpunului"], ["Ca(OH)₂", "văruit"], ["Mg(OH)₂", "medicament pentru stomac"], ["KOH", "săpunuri lichide"]], e: "Utilizări ale bazelor."}
-- {id: "u5e-7", at: final, sec: apa, t: mcq, q: "Care e foarte solubil în apă?", o: ["Fe(OH)₃", "Cu(OH)₂", "KOH", "Al(OH)₃"], a: 2, e: "Hidroxizii alcalini."}
+- {id: "u5e-7", at: final, sec: apa, t: mcq, q: "Care e foarte solubil în apă?", o: ["Fe(OH)₃", "Cu(OH)₂", "KOH", "Al(OH)₃"], a: 2, e: "Hidroxizii metalelor alcaline, precum KOH și NaOH, se dizolvă foarte bine în apă.", g: {1: "Cu(OH)₂ se depune ca un precipitat albastru."}}
 - {id: "u5e-8", at: final, sec: apa, t: tf, q: "Soluțiile de baze sunt alunecoase la atingere.", a: true, e: "Dar nu se ating în laborator."}

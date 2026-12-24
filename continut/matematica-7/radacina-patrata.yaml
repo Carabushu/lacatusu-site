@@ -152,19 +152,19 @@ surse:
 linkuri_subsol:
 - [multimea-reale.html, "Lecția următoare: Mulțimea numerelor reale"]
 intrebari:
-- {id: "m1a-m1", at: perfect, sec: perfect, t: num, q: "Cât este √144?", a: 12, e: "12² = 144."}
-- {id: "m1a-m2", at: perfect, sec: perfect, t: tf, q: "50 este pătrat perfect.", a: false, e: "7² = 49 și 8² = 64: între ele nu mai e niciun pătrat perfect."}
-- {id: "m1a-m3", at: rational, sec: rational, t: mcq, q: "√(9/49) este:", o: ["3/7", "9/7", "3/49", "81/49"], a: 0, e: "(3/7)² = 9/49."}
-- {id: "m1a-m4", at: rational, sec: rational, t: tf, q: "√((−5)²) = −5.", a: false, e: "√(x²) = |x|, deci √((−5)²) = 5."}
-- {id: "m1a-m5", at: estimare, sec: estimare, t: mcq, q: "√40 se află între:", o: ["5 și 6", "6 și 7", "7 și 8", "20 și 21"], a: 1, e: "36 < 40 < 49."}
-- {id: "m1a-m6", at: estimare, sec: estimare, t: tf, q: "√10 > √11.", a: false, e: "Dacă x < y, atunci √x < √y: √10 < √11."}
-- {id: "m1a-m7", at: probleme, sec: probleme, t: num, q: "Care este cel mai mare număr natural mai mic decât √90?", a: 9, e: "81 < 90 < 100, deci 9 < √90 < 10."}
-- {id: "m1a-m8", at: probleme, sec: probleme, t: num, q: "Un teren pătrat are aria de 225 m². Câți metri are latura?", a: 15, e: "15² = 225."}
-- {id: "m1a-1", at: final, sec: perfect, t: num, q: "Cât este √1024?", a: 32, e: "32² = 1024."}
+- {id: "m1a-m1", at: perfect, sec: perfect, t: num, q: "Cât este √144?", a: 12, e: "12² = 144.", g: {72: "Ai împărțit la 2. Radicalul caută numărul care, înmulțit cu el însuși, dă 144."}}
+- {id: "m1a-m2", at: perfect, sec: perfect, t: tf, q: "50 este pătrat perfect.", a: false, e: "7² = 49 și 8² = 64: între ele nu mai e niciun pătrat perfect.", g: "Se termină în 0, dar un pătrat perfect e un număr natural înmulțit cu el însuși. Încearcă 7 · 7 și 8 · 8."}
+- {id: "m1a-m3", at: rational, sec: rational, t: mcq, q: "√(9/49) este:", o: ["3/7", "9/7", "3/49", "81/49"], a: 0, e: "Scoți radicalul de sus și de jos: √9 = 3 și √49 = 7.", g: {1: "Ai răsturnat fracția. Radicalul se ia pe rând: sus din 9, jos din 49.", 2: "Ai scos radicalul doar de sus. Și numitorul e sub radical."}}
+- {id: "m1a-m4", at: rational, sec: rational, t: tf, q: "√((−5)²) = −5.", a: false, e: "√(x²) = |x|, deci √((−5)²) = 5.", g: "Întâi calculezi (−5)², care e pozitiv. Rădăcina pătrată a unui număr nu e niciodată negativă."}
+- {id: "m1a-m5", at: estimare, sec: estimare, t: mcq, q: "√40 se află între:", o: ["5 și 6", "6 și 7", "7 și 8", "20 și 21"], a: 1, e: "36 < 40 < 49.", g: {3: "Ai împărțit 40 la 2. Caută între ce pătrate perfecte se află 40."}}
+- {id: "m1a-m6", at: estimare, sec: estimare, t: tf, q: "√10 > √11.", a: false, e: "Dacă x < y, atunci √x < √y: √10 < √11.", g: "10 e mai mic decât 11, iar radicalul păstrează ordinea."}
+- {id: "m1a-m7", at: probleme, sec: probleme, t: num, q: "Care este cel mai mare număr natural mai mic decât √90?", a: 9, e: "81 < 90 < 100, deci 9 < √90 < 10.", g: {10: "10² = 100, deci 10 e mai mare decât √90. Mergi un pas mai jos.", 45: "Ai împărțit la 2. Caută pătratul perfect cel mai apropiat, sub 90.", 8: "8² = 64 e sub 90, dar mai încape un număr până la √90."}}
+- {id: "m1a-m8", at: probleme, sec: probleme, t: num, q: "Un teren pătrat are aria de 225 m². Câți metri are latura?", a: 15, e: "15² = 225.", g: {56.25: "Ai împărțit la 4, ca la perimetru. Aria este latura înmulțită cu ea însăși.", 112.5: "Ai împărțit la 2. Latura este numărul care, înmulțit cu el însuși, dă 225."}}
+- {id: "m1a-1", at: final, sec: perfect, t: num, q: "Cât este √1024?", a: 32, e: "32² = 1024.", g: {512: "Ai împărțit la 2. Caută numărul care, înmulțit cu el însuși, dă 1024. Știi că 30² = 900."}}
 - {id: "m1a-2", at: final, sec: perfect, t: tf, q: "(√49)² = 49.", a: true, e: "Ridicarea la pătrat și radicalul sunt operații inverse."}
-- {id: "m1a-3", at: final, sec: rational, t: mcq, q: "Cât este √1,44?", o: ["1,2", "0,12", "12", "1,22"], a: 0, e: "1,2² = 1,44."}
-- {id: "m1a-4", at: final, sec: rational, t: mcq, q: "Care dintre afirmații este adevărată?", o: ["√9 = −3", "√9 = ±3", "√9 = 3", "√9 = 4,5"], a: 2, e: "Rădăcina pătrată este pozitivă."}
-- {id: "m1a-5", at: final, sec: estimare, t: mcq, q: "√75 se află între:", o: ["7 și 8", "8 și 9", "9 și 10", "37 și 38"], a: 1, e: "64 < 75 < 81."}
+- {id: "m1a-3", at: final, sec: rational, t: mcq, q: "Cât este √1,44?", o: ["1,2", "0,12", "12", "1,22"], a: 0, e: "1,2² = 1,44.", g: {1: "Verifică: 0,12 · 0,12 dă 0,0144, mult prea mic.", 2: "12 · 12 = 144. Aici e 1,44, de o sută de ori mai mic."}}
+- {id: "m1a-4", at: final, sec: rational, t: mcq, q: "Care dintre afirmații este adevărată?", o: ["√9 = −3", "√9 = ±3", "√9 = 3", "√9 = 4,5"], a: 2, e: "Rădăcina pătrată este pozitivă.", g: {1: "Ecuația x² = 9 are două soluții, dar semnul √ înseamnă doar numărul pozitiv.", 3: "Ai împărțit la 2. Radicalul caută numărul care, înmulțit cu el însuși, dă 9."}}
+- {id: "m1a-5", at: final, sec: estimare, t: mcq, q: "√75 se află între:", o: ["7 și 8", "8 și 9", "9 și 10", "37 și 38"], a: 1, e: "64 < 75 < 81.", g: {3: "Ai împărțit 75 la 2. Caută între ce pătrate perfecte se află 75."}}
 - {id: "m1a-6", at: final, sec: estimare, t: match, q: "Potrivește radicalul cu încadrarea.", pairs: [["√10", "între 3 și 4"], ["√20", "între 4 și 5"], ["√30", "între 5 și 6"], ["√50", "între 7 și 8"]], e: "9 < 10 < 16; 16 < 20 < 25; 25 < 30 < 36; 49 < 50 < 64."}
-- {id: "m1a-7", at: final, sec: probleme, t: num, q: "Calculează √0,25 + √0,36.", a: 1.1, e: "0,5 + 0,6 = 1,1."}
-- {id: "m1a-8", at: final, sec: rational, t: tf, q: "√(a + b) = √a + √b, pentru orice a, b ≥ 0.", a: false, e: "√(9 + 16) = 5, dar √9 + √16 = 7."}
+- {id: "m1a-7", at: final, sec: probleme, t: num, q: "Calculează √0,25 + √0,36.", a: 1.1, e: "0,5 + 0,6 = 1,1.", g: {0.61: "Ai adunat sub radical. Suma radicalilor nu e radicalul sumei: calculează fiecare radical separat.", 0.78: "Ai adunat sub radical. Suma radicalilor nu e radicalul sumei: calculează fiecare radical separat.", 0.11: "Virgula s-a mutat prea mult: 0,5 · 0,5 = 0,25. Verifică la fel și al doilea radical."}}
+- {id: "m1a-8", at: final, sec: rational, t: tf, q: "√(a + b) = √a + √b, pentru orice a, b ≥ 0.", a: false, e: "√(9 + 16) = 5, dar √9 + √16 = 7.", g: "La înmulțire ar merge, la adunare nu. Încearcă cu a = 9 și b = 16."}

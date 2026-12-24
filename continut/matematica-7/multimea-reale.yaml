@@ -191,21 +191,21 @@ linkuri_subsol:
 - [radacina-patrata.html, "Lecția anterioară: Rădăcina pătrată"]
 - [reguli-radicali.html, "Lecția următoare: Reguli de calcul cu radicali"]
 intrebari:
-- {id: "m1b-m1", at: irationale, sec: irationale, t: tf, q: "√2 este număr rațional.", a: false, e: "2 nu e pătrat perfect, deci √2 este irațional."}
-- {id: "m1b-m2", at: irationale, sec: irationale, t: mcq, q: "Care dintre numere este irațional?", o: ["√25", "√(9/4)", "√7", "0,(7)"], a: 2, e: "7 nu e pătrat perfect; celelalte sunt 5, 3/2 și 7/9."}
-- {id: "m1b-m3", at: reale, sec: reale, t: mcq, q: "Care relație este adevărată?", o: ["ℚ ⊂ ℤ", "ℤ ⊂ ℕ", "ℕ ⊂ ℤ", "ℝ ⊂ ℚ"], a: 2, e: "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ."}
+- {id: "m1b-m1", at: irationale, sec: irationale, t: tf, q: "√2 este număr rațional.", a: false, e: "2 nu e pătrat perfect, deci √2 este irațional.", g: "1,41 e doar o aproximare. Zecimalele lui √2 nu se termină și nu se repetă."}
+- {id: "m1b-m2", at: irationale, sec: irationale, t: mcq, q: "Care dintre numere este irațional?", o: ["√25", "√(9/4)", "√7", "0,(7)"], a: 2, e: "7 nu e pătrat perfect; celelalte sunt 5, 3/2 și 7/9.", g: {3: "0,(7) are zecimale fără sfârșit, dar se repetă: este 7/9, deci rațional.", 1: "Fracția de sub radical e pătrat perfect: rezultatul e 3/2."}}
+- {id: "m1b-m3", at: reale, sec: reale, t: mcq, q: "Care relație este adevărată?", o: ["ℚ ⊂ ℤ", "ℤ ⊂ ℕ", "ℕ ⊂ ℤ", "ℝ ⊂ ℚ"], a: 2, e: "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.", g: {0: "E invers: orice număr întreg e rațional, dar 1/2 e rațional și nu e întreg."}}
 - {id: "m1b-m4", at: reale, sec: reale, t: tf, q: "√36 aparține mulțimii ℕ.", a: true, e: "√36 = 6."}
 - {id: "m1b-m5", at: axa, sec: axa, t: tf, q: "Fiecărui număr real îi corespunde un singur punct pe axa numerelor.", a: true, e: "Așa se definește axa: corespondență unu-la-unu."}
-- {id: "m1b-m6", at: axa, sec: axa, t: mcq, q: "Opusul numărului −√3 este:", o: ["√3", "−√3", "1/√3", "3"], a: 0, e: "Opusul lui −x este x."}
-- {id: "m1b-m7", at: modul, sec: modul, t: num, q: "Cât este |−7|?", a: 7, e: "Modulul unui număr negativ e opusul lui."}
-- {id: "m1b-m8", at: modul, sec: modul, t: mcq, q: "|√5 − 3| este egal cu:", o: ["√5 − 3", "3 − √5", "√5 + 3", "−3 − √5"], a: 1, e: "√5 < 3, deci √5 − 3 < 0; modulul e opusul lui."}
-- {id: "m1b-m9", at: comparare, sec: comparare, t: mcq, q: "Care este adevărată?", o: ["−√3 > −√2", "√7 < 2,5", "√7 > 2,5", "−2 > −1"], a: 2, e: "2,5² = 6,25 < 7."}
-- {id: "m1b-m10", at: comparare, sec: comparare, t: mcq, q: "√20 se află între:", o: ["3 și 4", "4 și 5", "5 și 6", "10 și 11"], a: 1, e: "16 < 20 < 25."}
+- {id: "m1b-m6", at: axa, sec: axa, t: mcq, q: "Opusul numărului −√3 este:", o: ["√3", "−√3", "1/√3", "3"], a: 0, e: "Opusul lui −x este x.", g: {2: "1/√3 ține de invers. Opusul doar schimbă semnul."}}
+- {id: "m1b-m7", at: modul, sec: modul, t: num, q: "Cât este |−7|?", a: 7, e: "Modulul unui număr negativ e opusul lui.", g: {-7: "Modulul este distanța până la zero, iar o distanță nu e negativă."}}
+- {id: "m1b-m8", at: modul, sec: modul, t: mcq, q: "|√5 − 3| este egal cu:", o: ["√5 − 3", "3 − √5", "√5 + 3", "−3 − √5"], a: 1, e: "√5 < 3, deci √5 − 3 < 0; modulul e opusul lui.", g: {0: "√5 e cam 2,24, deci √5 − 3 e negativ. Modulul nu poate fi negativ.", 3: "Modulul nu poate fi negativ. Schimbi semnul diferenței, nu al ambilor termeni spre minus."}}
+- {id: "m1b-m9", at: comparare, sec: comparare, t: mcq, q: "Care este adevărată?", o: ["−√3 > −√2", "√7 < 2,5", "√7 > 2,5", "−2 > −1"], a: 2, e: "2,5² = 6,25 < 7.", g: {0: "La numerele negative, ordinea se întoarce: −1,73 e mai mic decât −1,41."}}
+- {id: "m1b-m10", at: comparare, sec: comparare, t: mcq, q: "√20 se află între:", o: ["3 și 4", "4 și 5", "5 și 6", "10 și 11"], a: 1, e: "16 < 20 < 25.", g: {3: "Ai împărțit 20 la 2. Caută între ce pătrate perfecte se află 20."}}
 - {id: "m1b-1", at: final, sec: irationale, t: tf, q: "Dacă n nu este pătrat perfect, atunci √n este irațional.", a: true, e: "Așa afirmă manualul și așa e."}
-- {id: "m1b-2", at: final, sec: reale, t: mcq, q: "Care dintre numerele următoare este irațional?", o: ["−0,(7)", "−4", "√9", "−√10"], a: 3, e: "10 nu e pătrat perfect; −0,(7) = −7/9, −4 și √9 = 3 sunt raționale."}
+- {id: "m1b-2", at: final, sec: reale, t: mcq, q: "Care dintre numerele următoare este irațional?", o: ["−0,(7)", "−4", "√9", "−√10"], a: 3, e: "10 nu e pătrat perfect; −0,(7) = −7/9, −4 și √9 = 3 sunt raționale.", g: {0: "−0,(7) are zecimale care se repetă: este −7/9, deci rațional."}}
 - {id: "m1b-3", at: final, sec: reale, t: tf, q: "Un număr irațional are scriere zecimală infinită și neperiodică.", a: true, e: "Definiția numerelor iraționale."}
-- {id: "m1b-4", at: final, sec: modul, t: num, q: "Calculează |−3| + |3| + |0|.", a: 6, e: "3 + 3 + 0 = 6."}
-- {id: "m1b-5", at: final, sec: comparare, t: mcq, q: "Ordinea crescătoare a numerelor −√2, 1, −2, √3 este:", o: ["−√2, −2, 1, √3", "−2, −√2, 1, √3", "−2, 1, −√2, √3", "√3, 1, −√2, −2"], a: 1, e: "−2 < −√2 ≈ −1,41 < 1 < √3 ≈ 1,73."}
+- {id: "m1b-4", at: final, sec: modul, t: num, q: "Calculează |−3| + |3| + |0|.", a: 6, e: "3 + 3 + 0 = 6.", g: {0: "Ai adunat −3 cu 3. Modulul lui −3 este pozitiv, deci întâi scoți modulele.", 3: "Lipsește un termen: și |−3|, și |3| dau câte 3."}}
+- {id: "m1b-5", at: final, sec: comparare, t: mcq, q: "Ordinea crescătoare a numerelor −√2, 1, −2, √3 este:", o: ["−√2, −2, 1, √3", "−2, −√2, 1, √3", "−2, 1, −√2, √3", "√3, 1, −√2, −2"], a: 1, e: "−2 < −√2 ≈ −1,41 < 1 < √3 ≈ 1,73.", g: {0: "−√2 e cam −1,41, deci e mai mare decât −2."}}
 - {id: "m1b-6", at: final, sec: comparare, t: match, q: "Încadrează numărul între două întregi consecutive.", pairs: [["√10", "între 3 și 4"], ["−√10", "între −4 și −3"], ["√50", "între 7 și 8"], ["−√50", "între −8 și −7"]], e: "9 < 10 < 16 și 49 < 50 < 64; pentru negative se iau opusele."}
-- {id: "m1b-7", at: final, sec: modul, t: num, q: "Calculează |3 − √10| + |√10 − 4|.", a: 1, e: "3 < √10 < 4: (√10 − 3) + (4 − √10) = 1."}
+- {id: "m1b-7", at: final, sec: modul, t: num, q: "Calculează |3 − √10| + |√10 − 4|.", a: 1, e: "3 < √10 < 4: (√10 − 3) + (4 − √10) = 1.", g: {-1: "Ai schimbat pe dos semnele când ai scos modulele. √10 e între 3 și 4: vezi care paranteză e negativă.", 7: "Ai adunat 3 cu 4. Scoate întâi modulele: în fiecare, din numărul mai mare îl scazi pe cel mai mic."}}
 - {id: "m1b-8", at: final, sec: axa, t: tf, q: "Opusul unui număr irațional este tot irațional.", a: true, e: "Zecimalele lui −x sunt aceleași ca ale lui x, deci tot infinite neperiodice."}

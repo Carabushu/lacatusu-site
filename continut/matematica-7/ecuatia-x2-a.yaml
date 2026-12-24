@@ -145,18 +145,18 @@ linkuri_subsol:
 - [media-ponderata-geometrica.html, "Lecția anterioară: Media ponderată și media geometrică"]
 - [numere-reale.html, "Recapitulare: Mulțimea numerelor reale"]
 intrebari:
-- {id: "m1i-m1", at: ecuatia, sec: ecuatia, t: mcq, q: "Soluțiile ecuației x² = 49 în ℝ:", o: ["7", "−7", "−7 și 7", "49"], a: 2, e: "x = ±7."}
-- {id: "m1i-m2", at: ecuatia, sec: ecuatia, t: tf, q: "Ecuația x² = −9 are soluții reale.", a: false, e: "Un pătrat nu e negativ."}
-- {id: "m1i-m3", at: cazuri, sec: cazuri, t: mcq, q: "Ecuația x² = 0 are:", o: ["nicio soluție", "o soluție", "două soluții", "infinit de multe"], a: 1, e: "Doar x = 0."}
-- {id: "m1i-m4", at: cazuri, sec: cazuri, t: mcq, q: "x² = 12 are soluțiile:", o: ["±6", "±2√3", "±3√2", "±12"], a: 1, e: "√12 = 2√3."}
-- {id: "m1i-m5", at: reducere, sec: reducere, t: num, q: "Rezolvă 5x² = 45. Care e soluția pozitivă?", a: 3, e: "x² = 9, x = ±3."}
+- {id: "m1i-m1", at: ecuatia, sec: ecuatia, t: mcq, q: "Soluțiile ecuației x² = 49 în ℝ:", o: ["7", "−7", "−7 și 7", "49"], a: 2, e: "x = ±7.", g: {0: "7 merge, dar mai e unul: și (−7) · (−7) dă 49."}}
+- {id: "m1i-m2", at: ecuatia, sec: ecuatia, t: tf, q: "Ecuația x² = −9 are soluții reale.", a: false, e: "Un pătrat nu e negativ.", g: "−3 înmulțit cu −3 dă plus 9. Un pătrat nu poate fi negativ."}
+- {id: "m1i-m3", at: cazuri, sec: cazuri, t: mcq, q: "Ecuația x² = 0 are:", o: ["nicio soluție", "o soluție", "două soluții", "infinit de multe"], a: 1, e: "Doar x = 0.", g: {2: "Ar fi două soluții opuse, dar opusul lui 0 este tot 0."}}
+- {id: "m1i-m4", at: cazuri, sec: cazuri, t: mcq, q: "x² = 12 are soluțiile:", o: ["±6", "±2√3", "±3√2", "±12"], a: 1, e: "√12 = 2√3.", g: {0: "Ai împărțit 12 la 2. Caută numărul care, înmulțit cu el însuși, dă 12."}}
+- {id: "m1i-m5", at: reducere, sec: reducere, t: num, q: "Rezolvă 5x² = 45. Care e soluția pozitivă?", a: 3, e: "x² = 9, x = ±3.", g: {9: "9 este x². Mai scoate rădăcina pătrată.", -3: "E și ea soluție, dar întrebarea o cere pe cea pozitivă.", 4.5: "Ai împărțit x² la 2. Rădăcina pătrată este altceva: ce număr, ori el însuși, dă 9?"}}
 - {id: "m1i-m6", at: reducere, sec: reducere, t: tf, q: "Ecuația x² + 3 = 1 nu are soluții reale.", a: true, e: "x² = −2."}
-- {id: "m1i-m7", at: probleme, sec: probleme, t: mcq, q: "Soluțiile ecuației (x − 3)² = 16:", o: ["7 și −1", "7 și 1", "19 și −13", "4"], a: 0, e: "x − 3 = ±4."}
+- {id: "m1i-m7", at: probleme, sec: probleme, t: mcq, q: "Soluțiile ecuației (x − 3)² = 16:", o: ["7 și −1", "7 și 1", "19 și −13", "4"], a: 0, e: "x − 3 = ±4.", g: {1: "A doua soluție vine din x − 3 = −4. Adună 3 cu grijă la semn.", 2: "Ai adunat 3 la ±16. Întâi scoate rădăcina: x − 3 = ±4."}}
 - {id: "m1i-1", at: final, sec: cazuri, t: tf, q: "Dacă a > 0, ecuația x² = a are două soluții opuse.", a: true, e: "√a și −√a."}
-- {id: "m1i-2", at: final, sec: reducere, t: mcq, q: "Mulțimea soluțiilor ecuației 2x² + 15 = 35 este:", o: ["{−√10; √10}", "{√10}", "{−5; 5}", "∅"], a: 0, e: "x² = 10."}
+- {id: "m1i-2", at: final, sec: reducere, t: mcq, q: "Mulțimea soluțiilor ecuației 2x² + 15 = 35 este:", o: ["{−√10; √10}", "{√10}", "{−5; 5}", "∅"], a: 0, e: "x² = 10.", g: {1: "E bună, dar mai e una: și pătratul opusului ei este 10.", 2: "Ai împărțit x² = 10 la 2. Mai trebuie rădăcina pătrată."}}
 - {id: "m1i-3", at: final, sec: ecuatia, t: match, q: "Potrivește ecuația cu numărul de soluții reale.", pairs: [["x² = −1", "nicio soluție"], ["x² = 0", "o soluție"], ["x² = 1", "două soluții"], ["x² = −√3", "nicio soluție"]], e: "Pătratul nu e negativ; doar 0 are o soluție."}
-- {id: "m1i-4", at: final, sec: reducere, t: num, q: "Rezolvă 4x² − 5 = 11. Care e soluția pozitivă?", a: 2, e: "4x² = 16, x² = 4, x = ±2."}
-- {id: "m1i-5", at: final, sec: reducere, t: num, q: "Cât este suma pătratelor soluțiilor ecuației x² = 7?", a: 14, e: "Cele două soluții sunt ±√7, iar 7 + 7 = 14."}
+- {id: "m1i-4", at: final, sec: reducere, t: num, q: "Rezolvă 4x² − 5 = 11. Care e soluția pozitivă?", a: 2, e: "4x² = 16, x² = 4, x = ±2.", g: {4: "4 este x². Mai scoate rădăcina pătrată.", -2: "E și ea soluție, dar întrebarea o cere pe cea pozitivă.", 16: "16 este 4x². Mai împarte la 4, apoi scoate rădăcina pătrată."}}
+- {id: "m1i-5", at: final, sec: reducere, t: num, q: "Cât este suma pătratelor soluțiilor ecuației x² = 7?", a: 14, e: "Cele două soluții sunt ±√7, iar 7 + 7 = 14.", g: {0: "Ai adunat soluțiile: ele sunt opuse. Întrebarea cere întâi pătratele lor, apoi suma.", 7: "7 este pătratul unei singure soluții. Ecuația are două.", 98: "Ai ridicat 7 la pătrat. Soluțiile sunt ±√7, iar pătratul fiecăreia e chiar 7."}}
 - {id: "m1i-6", at: final, sec: cazuri, t: tf, q: "Ecuația x² = 2 are soluțiile ±√2.", a: true, e: "√2 este irațional, dar e soluție."}
-- {id: "m1i-7", at: final, sec: reducere, t: mcq, q: "Câte soluții reale are x² + 4 = 0?", o: ["0", "1", "2", "4"], a: 0, e: "x² = −4."}
-- {id: "m1i-8", at: final, sec: probleme, t: num, q: "Aria unui pătrat este 49 cm². Câți cm are latura?", a: 7, e: "Latura e pozitivă: √49 = 7."}
+- {id: "m1i-7", at: final, sec: reducere, t: mcq, q: "Câte soluții reale are x² + 4 = 0?", o: ["0", "1", "2", "4"], a: 0, e: "x² = −4.", g: {2: "Două soluții ar fi pentru x² = 4. Aici, după ce muți 4, iese x² = −4."}}
+- {id: "m1i-8", at: final, sec: probleme, t: num, q: "Aria unui pătrat este 49 cm². Câți cm are latura?", a: 7, e: "Latura e pozitivă: √49 = 7.", g: {12.25: "Ai împărțit la 4, ca la perimetru. Aria este latura înmulțită cu ea însăși.", 24.5: "Ai împărțit la 2. Latura este numărul care, înmulțit cu el însuși, dă 49."}}

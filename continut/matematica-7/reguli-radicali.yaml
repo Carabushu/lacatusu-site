@@ -149,20 +149,20 @@ linkuri_subsol:
 - [multimea-reale.html, "Lecția anterioară: Mulțimea numerelor reale"]
 - [adunarea-scaderea-reale.html, "Lecția următoare: Adunarea și scăderea numerelor reale"]
 intrebari:
-- {id: "m1c-m1", at: produs, sec: produs, t: num, q: "Cât este √4 · √25?", a: 10, e: "2 · 5 = 10 = √100."}
-- {id: "m1c-m2", at: produs, sec: produs, t: num, q: "Calculează √2 · √18.", a: 6, e: "√36 = 6."}
-- {id: "m1c-m3", at: cat, sec: cat, t: num, q: "Cât este √98 : √2?", a: 7, e: "√(98 : 2) = √49 = 7."}
-- {id: "m1c-m4", at: cat, sec: cat, t: tf, q: "√(25 + 144) = √25 + √144.", a: false, e: "√169 = 13, dar √25 + √144 = 17."}
-- {id: "m1c-m5", at: scoatere, sec: scoatere, t: mcq, q: "√50 este egal cu:", o: ["5√2", "2√5", "25√2", "10√5"], a: 0, e: "50 = 25 · 2."}
-- {id: "m1c-m6", at: scoatere, sec: scoatere, t: mcq, q: "√27 este egal cu:", o: ["9√3", "3√3", "3√9", "27√1"], a: 1, e: "27 = 9 · 3."}
-- {id: "m1c-m7", at: introducere, sec: introducere, t: mcq, q: "4√3 este egal cu:", o: ["√12", "√48", "√19", "√64"], a: 1, e: "4² · 3 = 48."}
+- {id: "m1c-m1", at: produs, sec: produs, t: num, q: "Cât este √4 · √25?", a: 10, e: "2 · 5 = 10 = √100.", g: {100: "100 este produsul de sub radical. Mai scoate rădăcina pătrată.", 7: "Ai adunat radicalii. Între ei e semnul înmulțirii.", 29: "Ai adunat numerele de sub radical. Aici ele se înmulțesc."}}
+- {id: "m1c-m2", at: produs, sec: produs, t: num, q: "Calculează √2 · √18.", a: 6, e: "√36 = 6.", g: {36: "36 este produsul de sub radical. Mai scoate rădăcina pătrată.", 20: "Ai adunat numerele de sub radical. Aici ele se înmulțesc.", 4.47: "Ai adunat numerele de sub radical. Aici ele se înmulțesc."}}
+- {id: "m1c-m3", at: cat, sec: cat, t: num, q: "Cât este √98 : √2?", a: 7, e: "√(98 : 2) = √49 = 7.", g: {49: "49 este câtul de sub radical. Mai scoate rădăcina pătrată.", 96: "Ai scăzut. Între radicali e semnul împărțirii: împarte numerele de sub radical.", 9.8: "Ai scăzut. Între radicali e semnul împărțirii: împarte numerele de sub radical."}}
+- {id: "m1c-m4", at: cat, sec: cat, t: tf, q: "√(25 + 144) = √25 + √144.", a: false, e: "√169 = 13, dar √25 + √144 = 17.", g: "La înmulțire ar merge, la adunare nu. Calculează întâi 25 + 144."}
+- {id: "m1c-m5", at: scoatere, sec: scoatere, t: mcq, q: "√50 este egal cu:", o: ["5√2", "2√5", "25√2", "10√5"], a: 0, e: "50 = 25 · 2.", g: {2: "25 e pătrat perfect: când iese de sub radical, iese ca 5.", 1: "Verifică: 2√5 = √20. Ai schimbat locurile lui 5 și 2."}}
+- {id: "m1c-m6", at: scoatere, sec: scoatere, t: mcq, q: "√27 este egal cu:", o: ["9√3", "3√3", "3√9", "27√1"], a: 1, e: "27 = 9 · 3.", g: {0: "9 e pătrat perfect: când iese de sub radical, iese ca 3."}}
+- {id: "m1c-m7", at: introducere, sec: introducere, t: mcq, q: "4√3 este egal cu:", o: ["√12", "√48", "√19", "√64"], a: 1, e: "4² · 3 = 48.", g: {0: "Când intră sub radical, 4 se ridică la pătrat: devine 16.", 2: "Ai adunat 16 cu 3. Sub radical, numerele se înmulțesc."}}
 - {id: "m1c-m8", at: introducere, sec: introducere, t: tf, q: "3√2 < 2√5.", a: true, e: "3√2 = √18 și 2√5 = √20."}
-- {id: "m1c-m9", at: probleme, sec: probleme, t: num, q: "Cât este √12 · √3?", a: 6, e: "√36 = 6."}
-- {id: "m1c-1", at: final, sec: scoatere, t: mcq, q: "Forma simplificată a lui √300 este:", o: ["3√10", "10√3", "30√10", "100√3"], a: 1, e: "300 = 100 · 3."}
-- {id: "m1c-2", at: final, sec: scoatere, t: num, q: "√((−7)² · 2) = a√2. Cât este a?", a: 7, e: "√((−7)²) = |−7| = 7."}
+- {id: "m1c-m9", at: probleme, sec: probleme, t: num, q: "Cât este √12 · √3?", a: 6, e: "√36 = 6.", g: {36: "36 este produsul de sub radical. Mai scoate rădăcina pătrată.", 15: "Ai adunat numerele de sub radical. Aici ele se înmulțesc.", 3.87: "Ai adunat numerele de sub radical. Aici ele se înmulțesc."}}
+- {id: "m1c-1", at: final, sec: scoatere, t: mcq, q: "Forma simplificată a lui √300 este:", o: ["3√10", "10√3", "30√10", "100√3"], a: 1, e: "300 = 100 · 3.", g: {3: "100 e pătrat perfect: când iese de sub radical, iese ca 10.", 0: "Verifică: 3√10 = √90. Caută cel mai mare pătrat perfect care îl împarte pe 300."}}
+- {id: "m1c-2", at: final, sec: scoatere, t: num, q: "√((−7)² · 2) = a√2. Cât este a?", a: 7, e: "√((−7)²) = |−7| = 7.", g: {-7: "Radicalul unui pătrat e pozitiv: ia modulul numărului din paranteză.", 49: "Ai scos pătratul întreg de sub radical. Din el iese doar rădăcina lui."}}
 - {id: "m1c-3", at: final, sec: introducere, t: match, q: "Introdu factorul sub radical.", pairs: [["2√3", "√12"], ["3√2", "√18"], ["5√2", "√50"], ["10√3", "√300"]], e: "2² · 3 = 12; 3² · 2 = 18; 5² · 2 = 50; 10² · 3 = 300."}
-- {id: "m1c-4", at: final, sec: cat, t: num, q: "Calculează √45 : √5.", a: 3, e: "√(45 : 5) = √9 = 3."}
-- {id: "m1c-5", at: final, sec: probleme, t: num, q: "Calculează √20 · √45 : √4.", a: 15, e: "√900 = 30, iar 30 : 2 = 15."}
+- {id: "m1c-4", at: final, sec: cat, t: num, q: "Calculează √45 : √5.", a: 3, e: "√(45 : 5) = √9 = 3.", g: {9: "9 este câtul de sub radical. Mai scoate rădăcina pătrată.", 40: "Ai scăzut. Între radicali e semnul împărțirii: împarte numerele de sub radical.", 6.32: "Ai scăzut. Între radicali e semnul împărțirii: împarte numerele de sub radical."}}
+- {id: "m1c-5", at: final, sec: probleme, t: num, q: "Calculează √20 · √45 : √4.", a: 15, e: "√900 = 30, iar 30 : 2 = 15.", g: {30: "30 este doar √20 · √45. Mai împarte la √4.", 7.5: "Ai împărțit la 4. Împărțitorul este √4, adică 2.", 225: "225 este rezultatul de sub radical. Mai scoate rădăcina pătrată."}}
 - {id: "m1c-6", at: final, sec: introducere, t: tf, q: "5√2 > 4√3.", a: true, e: "5√2 = √50 și 4√3 = √48; 50 > 48."}
-- {id: "m1c-7", at: final, sec: cat, t: tf, q: "Radicalul sumei a două numere pozitive este egal cu suma radicalilor.", a: false, e: "√(a + b) ≠ √a + √b."}
-- {id: "m1c-8", at: final, sec: produs, t: mcq, q: "Calculând √6 · √24 se obține:", o: ["12", "30", "√30", "144"], a: 0, e: "√144 = 12."}
+- {id: "m1c-7", at: final, sec: cat, t: tf, q: "Radicalul sumei a două numere pozitive este egal cu suma radicalilor.", a: false, e: "De exemplu, √(9 + 16) = √25 = 5, dar √9 + √16 = 3 + 4 = 7.", g: "Încearcă cu 9 și 16: radicalul sumei este 5, iar suma radicalilor este 7."}
+- {id: "m1c-8", at: final, sec: produs, t: mcq, q: "Calculând √6 · √24 se obține:", o: ["12", "30", "√30", "144"], a: 0, e: "√144 = 12.", g: {3: "144 este produsul de sub radical. Mai scoate rădăcina pătrată.", 2: "Ai adunat numerele de sub radical. Aici ele se înmulțesc."}}

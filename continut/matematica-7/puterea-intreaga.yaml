@@ -131,19 +131,19 @@ linkuri_subsol:
 - [inmultirea-impartirea-reale.html, "Lecția anterioară: Înmulțirea și împărțirea numerelor reale"]
 - [rationalizarea.html, "Lecția următoare: Raționalizarea numitorului"]
 intrebari:
-- {id: "m1f-m1", at: natural, sec: natural, t: num, q: "Cât este (√3)⁴?", a: 9, e: "(√3)² = 3, deci (√3)⁴ = 3² = 9."}
-- {id: "m1f-m2", at: natural, sec: natural, t: mcq, q: "(2√5)² =", o: ["20", "10", "4√5", "2√25"], a: 0, e: "4 · 5 = 20."}
-- {id: "m1f-m3", at: negativ, sec: negativ, t: mcq, q: "3⁻² =", o: ["−9", "−6", "1/9", "1/6"], a: 2, e: "3⁻² = 1/3² = 1/9."}
+- {id: "m1f-m1", at: natural, sec: natural, t: num, q: "Cât este (√3)⁴?", a: 9, e: "(√3)² = 3, deci (√3)⁴ = 3² = 9.", g: {12: "Ai înmulțit 3 cu 4. Exponentul 4 înseamnă două perechi (√3)², iar perechile se înmulțesc.", 81: "Ai calculat 3⁴. Baza este √3, iar pătratul ei e 3.", 3: "3 este doar (√3)². Exponentul e 4, deci mai înmulțește o dată."}}
+- {id: "m1f-m2", at: natural, sec: natural, t: mcq, q: "(2√5)² =", o: ["20", "10", "4√5", "2√25"], a: 0, e: "4 · 5 = 20.", g: {1: "Ai uitat să ridici și pe 2 la pătrat."}}
+- {id: "m1f-m3", at: negativ, sec: negativ, t: mcq, q: "3⁻² =", o: ["−9", "−6", "1/9", "1/6"], a: 2, e: "3⁻² = 1/3² = 1/9.", g: {0: "Minusul de la exponent nu face numărul negativ. El înseamnă invers.", 1: "Ai înmulțit 3 cu −2. Exponentul negativ înseamnă inversul puterii 3²."}}
 - {id: "m1f-m4", at: negativ, sec: negativ, t: tf, q: "(√7)⁰ = 1.", a: true, e: "Orice număr nenul la puterea 0 este 1."}
-- {id: "m1f-m5", at: reguli, sec: reguli, t: num, q: "Calculează (√2)³ · (√2)⁵.", a: 16, e: "(√2)⁸ = 2⁴ = 16."}
-- {id: "m1f-m6", at: reguli, sec: reguli, t: mcq, q: "(5²)³ =", o: ["5⁵", "5⁶", "25³ = 5⁸", "5⁹"], a: 1, e: "(xᵐ)ⁿ = xᵐⁿ = 5⁶."}
-- {id: "m1f-m7", at: ordine, sec: ordine, t: num, q: "Calculează 2 + 3 · 2².", a: 14, e: "Întâi puterea: 3 · 4 = 12, apoi 2 + 12."}
-- {id: "m1f-m8", at: probleme, sec: probleme, t: mcq, q: "(2/3)⁻² =", o: ["4/9", "9/4", "−4/9", "−9/4"], a: 1, e: "(2/3)⁻² = (3/2)² = 9/4."}
-- {id: "m1f-1", at: final, sec: negativ, t: mcq, q: "(√2)⁻⁴ =", o: ["1/4", "−4", "4", "−1/4"], a: 0, e: "1/(√2)⁴ = 1/4."}
-- {id: "m1f-2", at: final, sec: reguli, t: tf, q: "2³ · 2⁴ = 2¹².", a: false, e: "Se adună exponenții: 2⁷."}
-- {id: "m1f-3", at: final, sec: natural, t: tf, q: "(−2)⁴ = −2⁴.", a: false, e: "(−2)⁴ = 16, iar −2⁴ = −16."}
-- {id: "m1f-4", at: final, sec: reguli, t: num, q: "Calculează (√5)⁴ : (√5)².", a: 5, e: "(√5)² = 5."}
-- {id: "m1f-5", at: final, sec: ordine, t: num, q: "Calculează 20 − 2 · [3 + (√4)²].", a: 6, e: "(√4)² = 4; 3 + 4 = 7; 2 · 7 = 14; 20 − 14 = 6."}
+- {id: "m1f-m5", at: reguli, sec: reguli, t: num, q: "Calculează (√2)³ · (√2)⁵.", a: 16, e: "(√2)⁸ = 2⁴ = 16.", g: {256: "Ai calculat 2 la puterea 8. Baza este √2: fiecare două radicaluri dau un 2.", 32768: "Ai înmulțit exponenții. La înmulțirea puterilor cu aceeași bază, exponenții se adună.", 181.02: "Ai înmulțit exponenții. La înmulțirea puterilor cu aceeași bază, exponenții se adună.", 8: "8 este exponentul. Mai calculează (√2)⁸: fiecare două radicaluri dau un 2."}}
+- {id: "m1f-m6", at: reguli, sec: reguli, t: mcq, q: "(5²)³ =", o: ["5⁵", "5⁶", "25³ = 5⁸", "5⁹"], a: 1, e: "La puterea unei puteri, exponenții se înmulțesc: 2 · 3 = 6.", g: {0: "Ai adunat exponenții. Așa faci la 5² · 5³; la putere a unei puteri se înmulțesc."}}
+- {id: "m1f-m7", at: ordine, sec: ordine, t: num, q: "Calculează 2 + 3 · 2².", a: 14, e: "Întâi puterea: 3 · 4 = 12, apoi 2 + 12.", g: {20: "Ai adunat întâi. Ordinea este: puterea, înmulțirea, apoi adunarea.", 38: "Ai înmulțit înainte de putere. Doar 2 e ridicat la pătrat.", 8: "Ai uitat puterea: 2² este 4."}}
+- {id: "m1f-m8", at: probleme, sec: probleme, t: mcq, q: "(2/3)⁻² =", o: ["4/9", "9/4", "−4/9", "−9/4"], a: 1, e: "(2/3)⁻² = (3/2)² = 9/4.", g: {2: "Minusul de la exponent nu face numărul negativ. El răstoarnă fracția.", 0: "Ai ridicat la pătrat, dar ai uitat minusul: el răstoarnă fracția."}}
+- {id: "m1f-1", at: final, sec: negativ, t: mcq, q: "(√2)⁻⁴ =", o: ["1/4", "−4", "4", "−1/4"], a: 0, e: "1/(√2)⁴ = 1/4.", g: {1: "Minusul de la exponent nu face numărul negativ. El înseamnă invers.", 2: "Ai uitat minusul exponentului: 4 este (√2)⁴, iar aici se cere inversul lui."}}
+- {id: "m1f-2", at: final, sec: reguli, t: tf, q: "2³ · 2⁴ = 2¹².", a: false, e: "Se adună exponenții: 2⁷.", g: "Ai înmulțit exponenții. Scrie-le desfăcut: trei de 2 și încă patru de 2."}
+- {id: "m1f-3", at: final, sec: natural, t: tf, q: "(−2)⁴ = −2⁴.", a: false, e: "(−2)⁴ = 16, iar −2⁴ = −16.", g: "Paranteza contează: (−2)⁴ înmulțește patru numere negative, deci minusurile se anulează."}
+- {id: "m1f-4", at: final, sec: reguli, t: num, q: "Calculează (√5)⁴ : (√5)².", a: 5, e: "(√5)² = 5.", g: {25: "Ai împărțit doar numerele, nu și puterile. Baza rămâne, iar exponenții se scad.", 2: "2 este exponentul care rămâne. Mai calculează puterea.", 125: "Ai înmulțit. Între puteri e semnul împărțirii."}}
+- {id: "m1f-5", at: final, sec: ordine, t: num, q: "Calculează 20 − 2 · [3 + (√4)²].", a: 6, e: "(√4)² = 4; 3 + 4 = 7; 2 · 7 = 14; 20 − 14 = 6.", g: {126: "Ai scăzut întâi 2 din 20. Înmulțirea se face înaintea scăderii.", -18: "Ai calculat 4² în loc de (√4)². Pătratul unui radical este numărul de sub el.", 10: "Ai folosit √4 = 2, dar mai era pătratul: (√4)²."}}
 - {id: "m1f-6", at: final, sec: negativ, t: match, q: "Calculează puterea.", pairs: [["2⁻²", "1/4"], ["(−2)³", "−8"], ["5⁰", "1"], ["(1/2)⁻³", "8"]], e: "1/2²; (−2)(−2)(−2); orice la 0; (2/1)³."}
-- {id: "m1f-7", at: final, sec: probleme, t: num, q: "Calculează (3√2)² − 2⁻¹ · 4.", a: 16, e: "18 − 2 = 16."}
-- {id: "m1f-8", at: final, sec: negativ, t: tf, q: "Un număr real nenul la o putere negativă este întotdeauna negativ.", a: false, e: "2⁻³ = 1/8 este pozitiv."}
+- {id: "m1f-7", at: final, sec: probleme, t: num, q: "Calculează (3√2)² − 2⁻¹ · 4.", a: 16, e: "18 − 2 = 16.", g: {17.875: "Exponentul −1 e doar al lui 2. Calculează 1/2 și abia apoi înmulțește cu 4.", 26: "Ai socotit 2⁻¹ ca −2. Exponentul negativ înseamnă invers: 1/2.", 4: "Ai uitat să ridici 3 la pătrat: în (3√2)² se ridică și 3, și √2."}}
+- {id: "m1f-8", at: final, sec: negativ, t: tf, q: "Un număr real nenul la o putere negativă este întotdeauna negativ.", a: false, e: "2⁻³ = 1/8 este pozitiv.", g: "Exponentul negativ înseamnă invers, nu semn minus: 2⁻¹ = 1/2."}

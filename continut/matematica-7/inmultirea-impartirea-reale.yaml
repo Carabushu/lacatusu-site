@@ -119,19 +119,19 @@ linkuri_subsol:
 - [adunarea-scaderea-reale.html, "Lecția anterioară: Adunarea și scăderea numerelor reale"]
 - [puterea-intreaga.html, "Lecția următoare: Puterea cu exponent întreg"]
 intrebari:
-- {id: "m1e-m1", at: inmultirea, sec: inmultirea, t: num, q: "Calculează 2√3 · 3√3.", a: 18, e: "2 · 3 · 3 = 18."}
-- {id: "m1e-m2", at: inmultirea, sec: inmultirea, t: mcq, q: "√6 · √3 =", o: ["√9", "3√2", "2√3", "9"], a: 1, e: "√18 = 3√2."}
-- {id: "m1e-m3", at: distributiva, sec: distributiva, t: num, q: "Calculează (√3 + 1)(√3 − 1).", a: 2, e: "3 − 1 = 2."}
-- {id: "m1e-m4", at: distributiva, sec: distributiva, t: mcq, q: "(2 + √3)² =", o: ["4 + 3", "7 + 4√3", "7 + 2√3", "4 + 3√3"], a: 1, e: "4 + 4√3 + 3."}
-- {id: "m1e-m5", at: impartirea, sec: impartirea, t: tf, q: "Inversul lui 5 este −5.", a: false, e: "Inversul lui 5 este 1/5."}
-- {id: "m1e-m6", at: impartirea, sec: impartirea, t: num, q: "12√6 : (4√3) = a√2. Cât este a?", a: 3, e: "(12/4) · √(6/3) = 3√2."}
-- {id: "m1e-m7", at: probleme, sec: probleme, t: mcq, q: "(√5)² =", o: ["5", "2√5", "25", "√10"], a: 0, e: "Pătratul rădăcinii este numărul."}
-- {id: "m1e-m8", at: probleme, sec: probleme, t: tf, q: "(a + b)² = a² + b².", a: false, e: "(a + b)² = a² + 2ab + b²."}
-- {id: "m1e-1", at: final, sec: distributiva, t: num, q: "Calculează (√10 + 2)(√10 − 2).", a: 6, e: "10 − 4 = 6."}
-- {id: "m1e-2", at: final, sec: distributiva, t: mcq, q: "(√2 − 1)² =", o: ["3 − 2√2", "1", "3 + 2√2", "2 − 1"], a: 0, e: "2 − 2√2 + 1 = 3 − 2√2."}
+- {id: "m1e-m1", at: inmultirea, sec: inmultirea, t: num, q: "Calculează 2√3 · 3√3.", a: 18, e: "2 · 3 · 3 = 18.", g: {54: "Ai pus 9 în loc de √3 · √3. Produsul acesta este chiar 3.", 6: "6 este produsul numerelor din față. Mai înmulțește cu √3 · √3.", 15: "Ai adunat numerele din față. Între ele e înmulțire: 2 · 3."}}
+- {id: "m1e-m2", at: inmultirea, sec: inmultirea, t: mcq, q: "√6 · √3 =", o: ["√9", "3√2", "2√3", "9"], a: 1, e: "√18 = 3√2.", g: {0: "Ai adunat numerele de sub radical. La înmulțirea radicalilor, ele se înmulțesc."}}
+- {id: "m1e-m3", at: distributiva, sec: distributiva, t: num, q: "Calculează (√3 + 1)(√3 − 1).", a: 2, e: "3 − 1 = 2.", g: {4: "Ai adunat 1. În (a + b)(a − b), pătratul al doilea se scade.", 8: "Ai folosit 9 pentru pătratul lui √3. Pătratul unui radical este numărul de sub el."}}
+- {id: "m1e-m4", at: distributiva, sec: distributiva, t: mcq, q: "(2 + √3)² =", o: ["4 + 3", "7 + 4√3", "7 + 2√3", "4 + 3√3"], a: 1, e: "4 + 4√3 + 3.", g: {0: "Ai uitat dublul produsului: (a + b)² are și termenul 2ab.", 2: "Dublul produsului este 2 · 2 · √3, nu doar 2 · √3."}}
+- {id: "m1e-m5", at: impartirea, sec: impartirea, t: tf, q: "Inversul lui 5 este −5.", a: false, e: "Inversul lui 5 este 1/5, pentru că 5 · 1/5 = 1. −5 este opusul lui.", g: "−5 este opusul. Inversul e numărul care, înmulțit cu 5, dă 1."}
+- {id: "m1e-m6", at: impartirea, sec: impartirea, t: num, q: "12√6 : (4√3) = a√2. Cât este a?", a: 3, e: "(12/4) · √(6/3) = 3√2.", g: {6: "Ai împărțit bine, dar 2 rămâne sub radical. Întrebarea cere doar numărul din fața lui √2.", 8: "Ai scăzut. Numerele din față se împart: 12 la 4."}}
+- {id: "m1e-m7", at: probleme, sec: probleme, t: mcq, q: "(√5)² =", o: ["5", "2√5", "25", "√10"], a: 0, e: "Pătratul rădăcinii este numărul.", g: {2: "Radicalul și pătratul se anulează. 25 ar fi 5².", 1: "Ai înmulțit cu 2. La pătrat înseamnă √5 · √5."}}
+- {id: "m1e-m8", at: probleme, sec: probleme, t: tf, q: "(a + b)² = a² + b².", a: false, e: "(a + b)² = a² + 2ab + b².", g: "Lipsește dublul produsului. Încearcă cu a = b = 1: 2² nu e egal cu 1 + 1."}
+- {id: "m1e-1", at: final, sec: distributiva, t: num, q: "Calculează (√10 + 2)(√10 − 2).", a: 6, e: "10 − 4 = 6.", g: {8: "Ai scăzut 2. În (a + b)(a − b) se scade pătratul lui, 2².", 14: "Ai adunat. În (a + b)(a − b), pătratul al doilea se scade.", 96: "Ai ridicat și pe 10 la pătrat. Pătratul lui √10 este chiar 10."}}
+- {id: "m1e-2", at: final, sec: distributiva, t: mcq, q: "(√2 − 1)² =", o: ["3 − 2√2", "1", "3 + 2√2", "2 − 1"], a: 0, e: "2 − 2√2 + 1 = 3 − 2√2.", g: {1: "Ai scăzut pătratele. La (a − b)², al doilea pătrat se adună, iar dublul produsului se scade.", 2: "Dublul produsului are minus, pentru că în paranteză e o scădere."}}
 - {id: "m1e-3", at: final, sec: inmultirea, t: match, q: "Calculează produsul.", pairs: [["√2 · √8", "4"], ["√3 · √6", "3√2"], ["2√2 · 3√2", "12"], ["√5 · √5", "5"]], e: "√16; √18; 6 · 2; 5."}
 - {id: "m1e-4", at: final, sec: inmultirea, t: tf, q: "Dacă a · b = 0, atunci a = 0 sau b = 0.", a: true, e: "Proprietatea produsului nul."}
-- {id: "m1e-5", at: final, sec: impartirea, t: mcq, q: "Inversul lui −5 este:", o: ["5", "−1/5", "1/5", "−5"], a: 1, e: "(−5) · (−1/5) = 1."}
-- {id: "m1e-6", at: final, sec: impartirea, t: num, q: "Calculează √48 : √3.", a: 4, e: "√16 = 4."}
-- {id: "m1e-7", at: final, sec: probleme, t: num, q: "Calculează (√7 − 2)(√7 + 2) + 5.", a: 8, e: "7 − 4 + 5 = 8."}
-- {id: "m1e-8", at: final, sec: distributiva, t: mcq, q: "√3 · (√3 + √2) =", o: ["3 + √6", "√3 + √6", "3√5", "3 + √5"], a: 0, e: "√3·√3 + √3·√2 = 3 + √6."}
+- {id: "m1e-5", at: final, sec: impartirea, t: mcq, q: "Inversul lui −5 este:", o: ["5", "−1/5", "1/5", "−5"], a: 1, e: "(−5) · (−1/5) = 1.", g: {0: "5 este opusul lui −5. Inversul e numărul care, înmulțit cu −5, dă 1.", 2: "Verifică semnul: −5 · 1/5 dă −1, nu 1."}}
+- {id: "m1e-6", at: final, sec: impartirea, t: num, q: "Calculează √48 : √3.", a: 4, e: "√16 = 4.", g: {16: "16 este câtul de sub radical. Mai scoate rădăcina pătrată.", 45: "Ai scăzut. Între radicali e semnul împărțirii.", 6.7: "Ai scăzut. Între radicali e semnul împărțirii.", 6.71: "Ai scăzut. Între radicali e semnul împărțirii."}}
+- {id: "m1e-7", at: final, sec: probleme, t: num, q: "Calculează (√7 − 2)(√7 + 2) + 5.", a: 8, e: "7 − 4 + 5 = 8.", g: {10: "Ai scăzut 2. În (a − b)(a + b) se scade pătratul lui, 2².", 3: "Ai calculat produsul. Mai rămâne de adunat 5.", 16: "Ai adunat pătratele. În (a − b)(a + b), al doilea se scade."}}
+- {id: "m1e-8", at: final, sec: distributiva, t: mcq, q: "√3 · (√3 + √2) =", o: ["3 + √6", "√3 + √6", "3√5", "3 + √5"], a: 0, e: "√3·√3 + √3·√2 = 3 + √6.", g: {2: "Ai adunat sub radical în paranteză. Înmulțește √3 cu fiecare termen, separat.", 1: "√3 · √3 nu e √3, ci numărul de sub radical."}}

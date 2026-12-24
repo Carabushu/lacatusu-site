@@ -87,15 +87,15 @@ linkuri_subsol:
 - [indicatori.html, "Lecția anterioară: Indicatori acido-bazici. Scala pH"]
 - [teste-u5.html, "Teste recapitulative: Substanțe chimice"]
 intrebari:
-- {id: "u5z-m1", at: tabel, sec: tabel, t: mcq, q: "Formula generală a bazelor:", o: ["M(OH)ₙ", "HₙA", "E₂Oₙ", "MₙAₘ"], a: 0, e: "Metal + OH."}
-- {id: "u5z-m2", at: tabel, sec: tabel, t: tf, q: "Grafitul conduce curentul electric.", a: true, e: "Excepția nemetalelor."}
-- {id: "u5z-m3", at: evaluare, sec: evaluare, t: num, q: "Câți moli sunt în 9,2 g de Na (Na = 23)? Răspunde în zecimi de mol (0,4 mol = 4).", a: 4, e: "9,2 / 23 = 0,4 mol = 4 zecimi."}
-- {id: "u5z-m4", at: evaluare, sec: evaluare, t: mcq, q: "Fenolftaleina într-o bază:", o: ["roz-violet", "roșie", "albastră", "incoloră"], a: 0, e: "Zmeurie."}
-- {id: "u5z-1", at: final, sec: tabel, t: mcq, q: "NaOH este:", o: ["oxid", "bază", "acid", "sare"], a: 1, e: "Metal + OH."}
-- {id: "u5z-2", at: final, sec: tabel, t: mcq, q: "CaCO₃ este:", o: ["oxid", "bază", "acid", "sare"], a: 3, e: "Carbonat de calciu."}
+- {id: "u5z-m1", at: tabel, sec: tabel, t: mcq, q: "Formula generală a bazelor:", o: ["M(OH)ₙ", "HₙA", "E₂Oₙ", "MₙAₘ"], a: 0, e: "O bază are un metal (M) și grupe OH, câte arată valența metalului.", g: {1: "HₙA e formula acizilor. Bazele au metal și grupe OH."}}
+- {id: "u5z-m2", at: tabel, sec: tabel, t: tf, q: "Grafitul conduce curentul electric.", a: true, e: "E o excepție: nemetalele, de obicei, nu conduc curentul."}
+- {id: "u5z-m3", at: evaluare, sec: evaluare, t: num, q: "Câți moli sunt în 9,2 g de Na (Na = 23)? Răspunde în zecimi de mol (0,4 mol = 4).", a: 4, e: "9,2 / 23 = 0,4 mol = 4 zecimi.", g: {0.4: "Rezultatul e bun în moli. Întrebarea îl cere în zecimi de mol.", 2.5: "Ai împărțit invers. Împarte masa dată la masa unui mol, apoi scrie în zecimi.", 40: "Ai mutat virgula prea mult. O zecime de mol este 0,1 mol."}}
+- {id: "u5z-m4", at: evaluare, sec: evaluare, t: mcq, q: "Fenolftaleina într-o bază:", o: ["roz-violet", "roșie", "albastră", "incoloră"], a: 0, e: "Fenolftaleina se colorează doar în baze, în roz-violet.", g: {3: "Incoloră e în acizi și în apă. În baze se colorează.", 2: "Albastru devine turnesolul. Fenolftaleina are altă culoare."}}
+- {id: "u5z-1", at: final, sec: tabel, t: mcq, q: "NaOH este:", o: ["oxid", "bază", "acid", "sare"], a: 1, e: "Are un metal, Na, și grupa OH, deci e bază.", g: {0: "Oxizii au doar două elemente. Grupa OH arată altă clasă."}}
+- {id: "u5z-2", at: final, sec: tabel, t: mcq, q: "CaCO₃ este:", o: ["oxid", "bază", "acid", "sare"], a: 3, e: "Are un metal, Ca, și radicalul CO₃, deci e sare.", g: {0: "Are oxigen, dar și carbon, și calciu. Metal cu radical acid înseamnă altă clasă."}}
 - {id: "u5z-3", at: final, sec: tabel, t: match, q: "Asociază clasa cu exemplul.", pairs: [["oxid", "CO₂"], ["bază", "Ca(OH)₂"], ["acid", "HNO₃"], ["sare", "NaCl"]], e: "Cele patru clase."}
-- {id: "u5z-4", at: final, sec: tabel, t: tf, q: "Bronzul este o substanță pură.", a: false, e: "Corect: e aliaj, adică amestec."}
-- {id: "u5z-5", at: final, sec: evaluare, t: num, q: "Masa molară a H₂SO₄ (S = 32), în g/mol:", a: 98, e: "2 + 32 + 64 = 98."}
-- {id: "u5z-6", at: final, sec: evaluare, t: mcq, q: "Mg(OH)₂ conține raportul de mase Mg : O :", o: ["3 : 4", "1 : 1", "3 : 2", "24 : 17"], a: 0, e: "24 : 32 = 3 : 4."}
-- {id: "u5z-7", at: final, sec: evaluare, t: tf, q: "O soluție cu pH 3 e bazică.", a: false, e: "Corect: e acidă."}
-- {id: "u5z-8", at: final, sec: evaluare, t: mcq, q: "Formula sulfatului de aluminiu:", o: ["Al₂(SO₄)₃", "AlSO₄", "Al₃(SO₄)₂", "Al₂S₃"], a: 0, e: "Regula în cruce."}
+- {id: "u5z-4", at: final, sec: tabel, t: tf, q: "Bronzul este o substanță pură.", a: false, e: "Corect: e aliaj, adică amestec.", g: "E făcut din cupru și staniu topite împreună, deci e un amestec."}
+- {id: "u5z-5", at: final, sec: evaluare, t: num, q: "Masa molară a H₂SO₄ (S = 32), în g/mol:", a: 98, e: "2 + 32 + 64 = 98.", g: {49: "Ai socotit câte un atom din fiecare. Ține cont de indicii 2 și 4.", 97: "Ai socotit un singur hidrogen. Indicele lui este 2.", 50: "Ai socotit un singur oxigen. Indicele lui este 4."}}
+- {id: "u5z-6", at: final, sec: evaluare, t: mcq, q: "Mg(OH)₂ conține raportul de mase Mg : O :", o: ["3 : 4", "1 : 1", "3 : 2", "24 : 17"], a: 0, e: "24 : 32 = 3 : 4.", g: {1: "Numără atomii de oxigen: sunt doi. Compară 24 cu 2 · 16.", 2: "Ai socotit un singur oxigen. Sunt două grupe OH: 24 : 32."}}
+- {id: "u5z-7", at: final, sec: evaluare, t: tf, q: "O soluție cu pH 3 e bazică.", a: false, e: "Sub 7 soluția e acidă, iar 3 e mult sub 7.", g: "Sub 7 e acid. Cu cât pH-ul e mai mic, cu atât e mai acid."}
+- {id: "u5z-8", at: final, sec: evaluare, t: mcq, q: "Formula sulfatului de aluminiu:", o: ["Al₂(SO₄)₃", "AlSO₄", "Al₃(SO₄)₂", "Al₂S₃"], a: 0, e: "Al are valența III, iar SO₄ are II: în cruce, 2 atomi de Al și 3 radicali.", g: {2: "Ai lăsat fiecăruia valența lui. În cruce înseamnă că o ia pe a celuilalt.", 3: "Al₂S₃ e sulfura. Sulfatul are radicalul SO₄."}}

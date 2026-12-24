@@ -105,16 +105,16 @@ linkuri_subsol:
 - [apa.html, "Lecția anterioară: Apa în natură. Rolul apei în organism"]
 - [concentratia.html, "Lecția următoare: Concentrația soluțiilor"]
 intrebari:
-- {id: "u2d-m1", at: solutii, sec: solutii, t: mcq, q: "În saramură, solvatul este:", o: ["apa", "sarea", "aerul", "iodul"], a: 1, e: "Sarea se dizolvă în apă."}
+- {id: "u2d-m1", at: solutii, sec: solutii, t: mcq, q: "În saramură, solvatul este:", o: ["apa", "sarea", "aerul", "iodul"], a: 1, e: "Sarea se dizolvă în apă.", g: {0: "Apa e solventul: ea dizolvă. Solvatul e cel care se dizolvă."}}
 - {id: "u2d-m2", at: solutii, sec: solutii, t: tf, q: "Dizolvarea este un fenomen fizic.", a: true, e: "Compoziția substanțelor nu se schimbă."}
-- {id: "u2d-m3", at: solutii, sec: solutii, t: mcq, q: "Iodul se dizolvă în:", o: ["apă", "alcool etilic", "aer", "nisip"], a: 1, e: "Tinctura de iod: iod în alcool."}
+- {id: "u2d-m3", at: solutii, sec: solutii, t: mcq, q: "Iodul se dizolvă în:", o: ["apă", "alcool etilic", "aer", "nisip"], a: 1, e: "Tinctura de iod: iod în alcool.", g: {0: "În apă iodul rămâne aproape nedizolvat. Gândește-te la tinctura de la farmacie."}}
 - {id: "u2d-m4", at: factori, sec: factori, t: tf, q: "Zahărul pudră se dizolvă mai repede decât zahărul cubic.", a: true, e: "Mărunțirea grăbește dizolvarea."}
-- {id: "u2d-m5", at: factori, sec: factori, t: mcq, q: "Care NU influențează viteza dizolvării?", o: ["agitarea", "temperatura", "culoarea paharului", "mărunțirea"], a: 2, e: "Cei trei factori sunt mărunțirea, temperatura, agitarea."}
-- {id: "u2d-1", at: final, sec: solutii, t: mcq, q: "Soluția este un amestec:", o: ["eterogen", "omogen", "pur", "organic"], a: 1, e: "Omogen."}
+- {id: "u2d-m5", at: factori, sec: factori, t: mcq, q: "Care NU influențează viteza dizolvării?", o: ["agitarea", "temperatura", "culoarea paharului", "mărunțirea"], a: 2, e: "Cei trei factori sunt mărunțirea, temperatura, agitarea.", g: {3: "Zahărul mărunt se dizolvă mai repede, deci mărunțirea contează."}}
+- {id: "u2d-1", at: final, sec: solutii, t: mcq, q: "Soluția este un amestec:", o: ["eterogen", "omogen", "pur", "organic"], a: 1, e: "Dizolvatul se împarte uniform în solvent, deci soluția arată la fel peste tot.", g: {0: "Eterogen ar fi dacă ai vedea sarea. Într-o soluție, totul arată la fel."}}
 - {id: "u2d-2", at: final, sec: solutii, t: match, q: "Asociază soluția cu solventul.", pairs: [["saramură", "apă"], ["tinctură de iod", "alcool etilic"], ["apă carbogazoasă", "apă (cu CO₂ dizolvat)"]], e: "Solventul e componenta în care se dizolvă celălalt."}
 - {id: "u2d-3", at: final, sec: solutii, t: tf, q: "Serul fiziologic este o soluție de sare în apă distilată.", a: true, e: "Concentrație 0,9%."}
-- {id: "u2d-4", at: final, sec: solutii, t: mcq, q: "Soluția apoasă are solventul:", o: ["alcoolul", "apa", "uleiul", "aerul"], a: 1, e: "Apoasă = apă."}
-- {id: "u2d-5", at: final, sec: factori, t: mcq, q: "În apă caldă zahărul se dizolvă:", o: ["mai greu", "mai repede", "la fel", "deloc"], a: 1, e: "Creșterea temperaturii grăbește dizolvarea solidelor."}
+- {id: "u2d-4", at: final, sec: solutii, t: mcq, q: "Soluția apoasă are solventul:", o: ["alcoolul", "apa", "uleiul", "aerul"], a: 1, e: "„Apoasă” înseamnă că solventul, cel care dizolvă, este apa.", g: {0: "„Apoasă” vine de la apă."}}
+- {id: "u2d-5", at: final, sec: factori, t: mcq, q: "În apă caldă zahărul se dizolvă:", o: ["mai greu", "mai repede", "la fel", "deloc"], a: 1, e: "Creșterea temperaturii grăbește dizolvarea solidelor.", g: {2: "Încearcă la ceai: în cel fierbinte, zahărul dispare mult mai repede."}}
 - {id: "u2d-6", at: final, sec: factori, t: tf, q: "Agitarea mărește viteza de deplasare a particulelor.", a: true, e: "Și desprinderea lor din solid."}
-- {id: "u2d-7", at: final, sec: factori, t: mcq, q: "Apa și iodul formează un amestec:", o: ["omogen", "eterogen", "pur", "gazos"], a: 1, e: "Iodul nu se dizolvă în apă."}
-- {id: "u2d-8", at: final, sec: solutii, t: mcq, q: "Oțetul conține:", o: ["acid acetic și apă", "iod și alcool", "sare și apă", "zahăr și apă"], a: 0, e: "Acidul acetic e dizolvatul."}
+- {id: "u2d-7", at: final, sec: factori, t: mcq, q: "Apa și iodul formează un amestec:", o: ["omogen", "eterogen", "pur", "gazos"], a: 1, e: "Iodul nu se dizolvă în apă.", g: {0: "Omogen ar fi dacă s-ar dizolva. Iodul rămâne vizibil în apă."}}
+- {id: "u2d-8", at: final, sec: solutii, t: mcq, q: "Oțetul conține:", o: ["acid acetic și apă", "iod și alcool", "sare și apă", "zahăr și apă"], a: 0, e: "Acidul acetic e dizolvatul.", g: {1: "Iodul în alcool este tinctura de iod."}}

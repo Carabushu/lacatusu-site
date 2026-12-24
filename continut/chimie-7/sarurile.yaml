@@ -119,15 +119,15 @@ linkuri_subsol:
 - [acizii.html, "Lecția anterioară: Acizi"]
 - [indicatori.html, "Lecția următoare: Indicatori acido-bazici"]
 intrebari:
-- {id: "u5g-m1", at: radicali, sec: radicali, t: mcq, q: "Radicalul acidului H₂SO₄ este:", o: ["SO₄", "HSO₄", "S", "SO₃"], a: 0, e: "Fără hidrogen."}
-- {id: "u5g-m2", at: radicali, sec: radicali, t: num, q: "Valența radicalului fosfat (PO₄) este:", a: 3, e: "H₃PO₄ are trei atomi de H."}
-- {id: "u5g-m3", at: formula, sec: formula, t: mcq, q: "Formula carbonatului de calciu:", o: ["CaCO₃", "Ca₂CO₃", "CaCO", "Ca(CO₃)₂"], a: 0, e: "Ca (II), CO₃ (II)."}
+- {id: "u5g-m1", at: radicali, sec: radicali, t: mcq, q: "Radicalul acidului H₂SO₄ este:", o: ["SO₄", "HSO₄", "S", "SO₃"], a: 0, e: "Radicalul e ce rămâne din acid după ce scoți tot hidrogenul.", g: {1: "HSO₄ păstrează un hidrogen. Radicalul acidului rămâne fără niciunul.", 2: "S e radicalul acidului sulfhidric, H₂S. Aici rămâne și oxigenul."}}
+- {id: "u5g-m2", at: radicali, sec: radicali, t: num, q: "Valența radicalului fosfat (PO₄) este:", a: 3, e: "H₃PO₄ are trei atomi de H.", g: {4: "4 e indicele oxigenului. Valența radicalului o dă numărul atomilor de hidrogen din acid.", 5: "Atâta e valența fosforului. A radicalului o dă numărul atomilor de hidrogen din acid.", 1: "1 ar fi dacă acidul ar avea un singur hidrogen. Numără-i în H₃PO₄."}}
+- {id: "u5g-m3", at: formula, sec: formula, t: mcq, q: "Formula carbonatului de calciu:", o: ["CaCO₃", "Ca₂CO₃", "CaCO", "Ca(CO₃)₂"], a: 0, e: "Ca are valența II, iar CO₃ tot II, deci ajunge câte unul din fiecare.", g: {3: "Valențele sunt egale, II și II, deci ajunge câte unul din fiecare."}}
 - {id: "u5g-m4", at: tipuri, sec: tipuri, t: tf, q: "NaHCO₃ este o sare acidă.", a: true, e: "Păstrează un atom de H."}
 - {id: "u5g-1", at: final, sec: radicali, t: match, q: "Asociază acidul cu numele sării.", pairs: [["HCl", "clorură"], ["H₂SO₄", "sulfat"], ["HNO₃", "azotat"], ["H₂CO₃", "carbonat"]], e: "Terminații: -ură, -at."}
-- {id: "u5g-2", at: final, sec: radicali, t: mcq, q: "Sărurile acidului sulfuros se numesc:", o: ["sulfați", "sulfiți", "sulfuri", "sulfhidrați"], a: 1, e: "Acizi -os → -it."}
-- {id: "u5g-3", at: final, sec: formula, t: mcq, q: "Formula sulfatului de aluminiu:", o: ["Al₂(SO₄)₃", "AlSO₄", "Al₃(SO₄)₂", "Al₂SO₄"], a: 0, e: "Regula în cruce: Al (III), SO₄ (II)."}
-- {id: "u5g-4", at: final, sec: formula, t: num, q: "Masa molară a CaCO₃ (Ca = 40, C = 12, O = 16), în g/mol:", a: 100, e: "40 + 12 + 48 = 100."}
+- {id: "u5g-2", at: final, sec: radicali, t: mcq, q: "Sărurile acidului sulfuros se numesc:", o: ["sulfați", "sulfiți", "sulfuri", "sulfhidrați"], a: 1, e: "La acizii în „-os”, sarea se termină în „-it”: sulfuros, sulfit.", g: {0: "Sulfații vin de la acidul sulfuric: „-ic” devine „-at”.", 2: "Sulfurile vin de la acidul sulfhidric: „-hidric” devine „-ură”."}}
+- {id: "u5g-3", at: final, sec: formula, t: mcq, q: "Formula sulfatului de aluminiu:", o: ["Al₂(SO₄)₃", "AlSO₄", "Al₃(SO₄)₂", "Al₂SO₄"], a: 0, e: "Regula în cruce: Al (III), SO₄ (II).", g: {2: "Ai lăsat fiecăruia valența lui. În cruce înseamnă că o ia pe a celuilalt.", 1: "1 : 1 ar cere valențe egale. Aici sunt III și II."}}
+- {id: "u5g-4", at: final, sec: formula, t: num, q: "Masa molară a CaCO₃ (Ca = 40, C = 12, O = 16), în g/mol:", a: 100, e: "40 + 12 + 48 = 100.", g: {68: "Ai socotit un singur oxigen. Indicele 3 arată că sunt trei.", 92: "Ai înmulțit carbonul cu 3. Indicele 3 e al oxigenului.", 204: "Ai înmulțit toată suma cu 3. Indicele 3 e doar al oxigenului."}}
 - {id: "u5g-5", at: final, sec: formula, t: tf, q: "Ca(NO₃)₂ are doi radicali azotat.", a: true, e: "Indicele 2 în afara parantezei."}
-- {id: "u5g-6", at: final, sec: formula, t: mcq, q: "Salina Turda este o mină de:", o: ["clorură de sodiu", "carbonat de calciu", "sulfat de cupru", "azotat de potasiu"], a: 0, e: "Sare de bucătărie."}
-- {id: "u5g-7", at: final, sec: tipuri, t: tf, q: "NH₄Cl conține metal.", a: false, e: "Corect: conține ionul amoniu."}
-- {id: "u5g-8", at: final, sec: tipuri, t: mcq, q: "Bicarbonatul de sodiu folosit la copt este:", o: ["NaHCO₃", "Na₂CO₃", "NaCl", "NaOH"], a: 0, e: "Hidrogenocarbonat de sodiu."}
+- {id: "u5g-6", at: final, sec: formula, t: mcq, q: "Salina Turda este o mină de:", o: ["clorură de sodiu", "carbonat de calciu", "sulfat de cupru", "azotat de potasiu"], a: 0, e: "Sarea gemă din mină este clorură de sodiu, adică sare de bucătărie."}
+- {id: "u5g-7", at: final, sec: tipuri, t: tf, q: "NH₄Cl conține metal.", a: false, e: "Corect: conține ionul amoniu.", g: "E o excepție: în locul metalului stă ionul amoniu, NH₄⁺, format din nemetale."}
+- {id: "u5g-8", at: final, sec: tipuri, t: mcq, q: "Bicarbonatul de sodiu folosit la copt este:", o: ["NaHCO₃", "Na₂CO₃", "NaCl", "NaOH"], a: 0, e: "E o sare acidă, cu un hidrogen păstrat: hidrogenocarbonat de sodiu.", g: {1: "Na₂CO₃ e soda de rufe. Cea de copt păstrează un hidrogen."}}

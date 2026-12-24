@@ -107,15 +107,15 @@ linkuri_subsol:
 - [metale-nemetale.html, "Lecția anterioară: Metale și nemetale. Aliaje"]
 - [oxizii.html, "Lecția următoare: Oxizi"]
 intrebari:
-- {id: "u5c-m1", at: obtinere, sec: obtinere, t: mcq, q: "Magneziul arde cu flacără:", o: ["roșie", "albă, orbitoare", "albastră", "verde"], a: 1, e: "Observația din experiment."}
+- {id: "u5c-m1", at: obtinere, sec: obtinere, t: mcq, q: "Magneziul arde cu flacără:", o: ["roșie", "albă, orbitoare", "albastră", "verde"], a: 1, e: "Magneziul arde foarte luminos, de aceea nu te uiți direct la flacără.", g: {0: "Roșiatică e flacăra multor lucruri. Magneziul arde atât de tare, încât nu te poți uita la el."}}
 - {id: "u5c-m2", at: obtinere, sec: obtinere, t: tf, q: "Oxidul de magneziu este un solid alb.", a: true, e: "Pulbere albă."}
-- {id: "u5c-m3", at: clase, sec: clase, t: mcq, q: "Formula generală a acizilor este:", o: ["E₂Oₙ", "M(OH)ₙ", "HₙA", "MₙAₘ"], a: 2, e: "Hidrogen + radical acid."}
-- {id: "u5c-m4", at: clase, sec: clase, t: mcq, q: "NaCl este:", o: ["oxid", "bază", "acid", "sare"], a: 3, e: "Metal + radical Cl."}
+- {id: "u5c-m3", at: clase, sec: clase, t: mcq, q: "Formula generală a acizilor este:", o: ["E₂Oₙ", "M(OH)ₙ", "HₙA", "MₙAₘ"], a: 2, e: "Un acid are hidrogen (H) și un radical acid (A).", g: {1: "M(OH)ₙ e o bază: are grupa OH. Acizii încep cu hidrogen.", 3: "MₙAₘ e o sare: are metal. Acizii încep cu hidrogen."}}
+- {id: "u5c-m4", at: clase, sec: clase, t: mcq, q: "NaCl este:", o: ["oxid", "bază", "acid", "sare"], a: 3, e: "Are un metal, Na, și un radical acid, Cl, deci e sare.", g: {2: "Acizii încep cu hidrogen, ca HCl. Aici, în locul lui e un metal."}}
 - {id: "u5c-1", at: final, sec: obtinere, t: tf, q: "Proprietățile unui compus diferă de ale elementelor lui.", a: true, e: "Oxidul de magneziu e alb, spre deosebire de magneziu și oxigen."}
-- {id: "u5c-2", at: final, sec: obtinere, t: mcq, q: "La arderea magneziului are loc:", o: ["doar topire", "reacție cu oxigenul", "dizolvare", "evaporare"], a: 1, e: "Reacție chimică."}
+- {id: "u5c-2", at: final, sec: obtinere, t: mcq, q: "La arderea magneziului are loc:", o: ["doar topire", "reacție cu oxigenul", "dizolvare", "evaporare"], a: 1, e: "Magneziul se combină cu oxigenul din aer și apare oxidul de magneziu, un praf alb.", g: {0: "La topire ar rămâne magneziu. Aici apare o pulbere albă nouă."}}
 - {id: "u5c-3", at: final, sec: clase, t: match, q: "Asociază formula generală cu clasa.", pairs: [["E₂Oₙ", "oxizi"], ["M(OH)ₙ", "baze"], ["HₙA", "acizi"], ["MₙAₘ", "săruri"]], e: "Cele patru clase."}
-- {id: "u5c-4", at: final, sec: clase, t: mcq, q: "Care e acid?", o: ["CuO", "NaOH", "H₂SO₄", "CoCl₂"], a: 2, e: "Hidrogen + radical SO₄."}
-- {id: "u5c-5", at: final, sec: clase, t: mcq, q: "Care e oxid?", o: ["Fe₂O₃", "Ni(OH)₂", "HCl", "PbI₂"], a: 0, e: "Fier + oxigen."}
-- {id: "u5c-6", at: final, sec: clase, t: tf, q: "Bazele conțin grupe hidroxid (OH).", a: true, e: "M(OH)ₙ."}
-- {id: "u5c-7", at: final, sec: clase, t: mcq, q: "PbI₂ este:", o: ["oxid", "bază", "acid", "sare"], a: 3, e: "Plumb + radical I."}
-- {id: "u5c-8", at: final, sec: clase, t: tf, q: "Toți oxizii conțin hidrogen.", a: false, e: "Corect: oxizii conțin oxigen și un alt element."}
+- {id: "u5c-4", at: final, sec: clase, t: mcq, q: "Care e acid?", o: ["CuO", "NaOH", "H₂SO₄", "CoCl₂"], a: 2, e: "Începe cu hidrogen și are radicalul acid SO₄.", g: {1: "NaOH are grupa OH, deci e bază."}}
+- {id: "u5c-5", at: final, sec: clase, t: mcq, q: "Care e oxid?", o: ["Fe₂O₃", "Ni(OH)₂", "HCl", "PbI₂"], a: 0, e: "Are doar două elemente, iar unul e oxigenul.", g: {1: "Ni(OH)₂ are grupa OH, deci e bază. Oxizii au doar oxigen și încă un element."}}
+- {id: "u5c-6", at: final, sec: clase, t: tf, q: "Bazele conțin grupe hidroxid (OH).", a: true, e: "Formula generală este M(OH)ₙ: un metal și grupe OH."}
+- {id: "u5c-7", at: final, sec: clase, t: mcq, q: "PbI₂ este:", o: ["oxid", "bază", "acid", "sare"], a: 3, e: "Are un metal, plumbul, și un radical acid, I.", g: {2: "Acizii încep cu hidrogen. Aici e un metal, plumbul."}}
+- {id: "u5c-8", at: final, sec: clase, t: tf, q: "Toți oxizii conțin hidrogen.", a: false, e: "Corect: oxizii conțin oxigen și un alt element.", g: "„Oxid” vine de la oxigen. Hidrogen au acizii și bazele."}
