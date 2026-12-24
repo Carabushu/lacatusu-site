@@ -1,0 +1,116 @@
+slug: mediul-recapitulare
+titlu: "Recapitulare: elemente de geografia mediului înconjurător"
+eticheta: "Geografie · Unitatea 5 · Recapitulare"
+intrebare: "Poți spune, pentru orice schimbare a mediului, dacă a făcut-o natura sau omul?"
+intro: "Recapitulezi componentele mediului, relațiile dintre ele, degradarea mediului și schimbările globale, ca să fii gata de test."
+durata: cam 20 de minute
+descriere: "Recapitulare geografie clasa a VII-a, Unitatea 5: componentele mediului, degradarea mediului, deșertificare, poluare, extincții, încălzire globală, cu jocuri și întrebări ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un glob cu o pădure pe o parte și un oraș cu fum pe cealaltă">
+  <circle cx="200" cy="200" r="130" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="4"/>
+  <path d="M110 170Q150 130 190 170T250 160" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <g fill="rgba(255,255,255,.7)"><circle cx="140" cy="230" r="14"/><circle cx="170" cy="250" r="16"/><circle cx="130" cy="265" r="12"/></g>
+  <rect x="240" y="220" width="22" height="55" fill="rgba(255,255,255,.7)"/><rect x="270" y="200" width="26" height="75" fill="rgba(255,255,255,.5)"/>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste schimbări ale mediului au cauze doar naturale?"
+  variante: "a) defrișarea unei păduri · b) cele cinci extincții din ultimii 500 de milioane de ani · c) poluarea unui râu cu deșeuri industriale"
+  raspuns: |
+    **b) Cele cinci extincții.** Au avut cauze naturale (asteroizi, vulcani, activitatea Soarelui), cu mult înainte să apară omul. Defrișarea și poluarea industrială sunt cauze antropice.
+sectiuni:
+- id: componente
+  titlu: "Mediul și componentele lui"
+  toc: Componente
+  md: |
+    **Mediul înconjurător** = mediul natural modificat de om. **Componente naturale**: **abiotice** (aer, apă, relief, roci) și **biotice** (plante, animale); **solul** le are pe ambele. **Componente antropice**: create de om, vizibile sau invizibile. Tipuri de medii: **natural**, **antropizat** (modificări minore, echilibru) și **antropic** (complet transformat).
+
+    Relațiile pot fi între componente **naturale**, între componente **antropice** sau **om–natură**, cele mai complexe.
+
+    :::rezolvat Exemplu rezolvat: pondere
+    Un stat are 20% din pădurile lumii. Dacă pădurile lumii ocupă 40 de milioane km², câți milioane km² de pădure are statul?
+    - 20% din 40 înseamnă 40 × 0,2.
+    - 40 × 0,2 = 8.
+    - Rezultat: **8** milioane km².
+    :::
+
+    :::randul Rândul tău: alt stat
+    Un stat are 10% din pădurile lumii, care ocupă 40 de milioane km². Câți milioane km² de pădure are statul?
+    raspuns: 4 | milioane km²
+    indiciu: Înmulțești 40 cu 0,1.
+    rezolvare: 40 × 0,1 = **4** milioane km².
+    :::
+
+    :::sortare Tipul de mediu
+    cutii: natural | antropizat | antropic
+    - interiorul unui deșert întins | 1 | Omul nu a produs modificări.
+    - pădurea virgină | 1 | Fără intervenția omului.
+    - un sat cu grădini, într-un echilibru cu natura | 2 | Modificări minore.
+    - o fermă mică cu pășuni | 2 | Natura și omul în echilibru.
+    - un oraș cu blocuri și asfalt | 3 | Complet transformat.
+    - o platformă industrială | 3 | Natura înlăturată în mare parte.
+    :::
+
+    [[mini]]
+- id: degradare
+  titlu: "Degradarea mediului"
+  toc: Degradarea
+  md: |
+    **Defrișarea** → mai puțin oxigen, biodiversitate redusă, eroziune și **inundații**; pădurea poate deveni resursă **neregenerabilă**. **Deșertificarea**: cauze naturale (precipitații mai puține) și antropice (**suprapășunat**, cultivare excesivă). **Poluarea**: omul e sursa principală (industrie, transporturi, urbanizare).
+
+    :::sortare Cauză naturală sau antropică?
+    cutii: cauză naturală | cauză antropică
+    - activitatea Soarelui | 1 | Cauză cosmică.
+    - impactul unui asteroid | 1 | Cauză cosmică.
+    - vulcanismul | 1 | Cauză terestră.
+    - cutremurele | 1 | Cauză terestră.
+    - urbanizarea | 2 | Rezultat al activității omului.
+    - exploatarea nerațională a resurselor | 2 | Cauză antropică.
+    - emisiile industriale | 2 | Substanțe nocive eliberate de om.
+    - creșterea populației | 2 | Cauză antropică.
+    :::
+
+    [[mini]]
+- id: globale
+  titlu: "Schimbări globale"
+  toc: Globale
+  md: |
+    Cele cinci **extincții** (acum 450–440, 375–360, 250, 200 și 65 **MA**) au avut cauze naturale. Schimbările de mediu pot fi **locale**, **regionale** sau **globale**.
+
+    Cauza generală a încălzirii actuale e **intensificarea efectului de seră**, din cauza gazelor eliberate de **agricultură** (metan, amoniac), **industrii** și **trafic**. Consecințe: topirea ghețarilor, ridicarea nivelului oceanului, mai puțină apă dulce, deșertificare, pierderea biodiversității.
+
+    Teste recapitulative cu notă: vezi linkul de la finalul paginii.
+
+    [[mini]]
+pe_scurt:
+- "**Mediul înconjurător** = mediul natural modificat de om; componente **naturale** (abiotice, biotice) și **antropice**."
+- "Medii **naturale**, **antropizate** și **antropice**, după cât a transformat omul."
+- "**Defrișarea**, **deșertificarea** și **poluarea** degradează mediul; omul e sursa principală."
+- "Cele cinci **extincții** au avut cauze **naturale**."
+- "**Efectul de seră** intensificat produce **încălzire globală**."
+greseli:
+- ["Toate schimbările de mediu sunt provocate de om.", "Există și cauze naturale: Soarele, asteroizii, vulcanii, cutremurele."]
+- ["Un oraș e un mediu antropizat.", "Un oraș cu blocuri și asfalt e un mediu antropic, complet transformat."]
+- ["Defrișarea crește oxigenul din atmosferă.", "Defrișarea reduce oxigenul cedat atmosferei."]
+glosar:
+- [mediu înconjurător, "mediul natural modificat de om"]
+- [componentă abiotică, "componentă naturală fără viață"]
+- [componentă biotică, "componentă naturală cu viață"]
+- [extincție, "dispariția în masă a viețuitoarelor"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a, Unitatea 5, lecțiile 1 și 2 (reformulate)."
+linkuri_subsol:
+- [teste-u5.html, "Teste recapitulative cu notă"]
+intrebari:
+- {id: gmr-m1, at: componente, sec: componente, t: mcq, q: "Care dintre acestea este o componentă antropică?", o: ["roca de la suprafață", "iepurele", "autostrada"], a: 2, e: "Autostrada e creată de om."}
+- {id: gmr-m2, at: componente, sec: componente, t: tf, q: "Un oraș cu blocuri și asfalt e un mediu antropic.", a: true, e: "E un spațiu complet transformat."}
+- {id: gmr-m3, at: degradare, sec: degradare, t: mcq, q: "Care dintre acestea e o cauză naturală a schimbărilor de mediu?", o: ["urbanizarea", "vulcanismul", "suprapășunatul"], a: 1, e: "Vulcanismul."}
+- {id: gmr-m4, at: degradare, sec: degradare, t: tf, q: "Defrișarea reduce biodiversitatea.", a: true, e: "Dispare habitatul multor specii."}
+- {id: gmr-m5, at: globale, sec: globale, t: mcq, q: "Cauza generală a încălzirii globale actuale este:", o: ["intensificarea efectului de seră", "activitatea vulcanică redusă", "scăderea activității Soarelui"], a: 0, e: "Intensificarea efectului de seră, din cauza activităților umane."}
+- {id: gmr-m6, at: globale, sec: globale, t: tf, q: "Cele cinci extincții au fost provocate de om.", a: false, e: "Au avut cauze naturale."}
+- {id: gmr-1, at: final, sec: componente, t: mcq, q: "Cum se numesc componentele naturale fără viață?", o: ["biotice", "antropice", "abiotice", "derivate"], a: 2, e: "Abiotice (primare)."}
+- {id: gmr-2, at: final, sec: componente, t: match, q: "Potrivește tipul de mediu cu descrierea.", pairs: [["mediu natural", "fără modificări aduse de om"], ["mediu antropizat", "modificări minore, în echilibru"], ["mediu antropic", "complet transformat"]], e: "Cele trei tipuri de medii."}
+- {id: gmr-3, at: final, sec: componente, t: num, q: "Un stat are 5% din pădurile lumii, care ocupă 40 de milioane km². Câte milioane km² are statul?", a: 2, e: "40 × 0,05 = 2."}
+- {id: gmr-4, at: final, sec: degradare, t: fill, q: "Suprapășunatul e o cauză ___ a deșertificării, iar scăderea precipitațiilor e o cauză ___.", a: ["antropică", "naturală"], o: ["antropică", "naturală", "cosmică", "globală"], e: "Antropică și naturală."}
+- {id: gmr-5, at: final, sec: degradare, t: mcq, q: "Care activități sunt sursele principale ale degradării mediului?", o: ["fenomenele cosmice", "activitățile industriale, transporturile și urbanizarea", "doar cutremurele", "nicio activitate a omului"], a: 1, e: "Industria, transporturile și urbanizarea."}
+- {id: gmr-6, at: final, sec: globale, t: tf, q: "Metanul eliberat de agricultura animalelor din ferme mari e un gaz cu efect de seră.", a: true, e: "Alături de CO₂ și oxizii de azot."}
+- {id: gmr-7, at: final, sec: globale, t: mcq, q: "Care e o consecință a încălzirii globale?", o: ["scăderea nivelului oceanului", "creșterea resurselor de apă dulce", "topirea ghețarilor", "creșterea biodiversității"], a: 2, e: "Ghețarii se topesc, iar nivelul oceanului crește."}

@@ -1,0 +1,41 @@
+<div class="lab pasi" id="anim-sera">
+<h3>Animație: cum se întărește efectul de seră</h3>
+<svg viewBox="0 0 400 320" role="img" aria-label="Soarele trimite raze spre Pământ, o parte se întorc în spațiu, o parte sunt reținute de atmosferă; mai multe gaze rețin mai multă căldură">
+<circle cx="60" cy="50" r="30" fill="#ffd166" stroke="#e09f00" stroke-width="3"/>
+<rect x="0" y="130" width="400" height="60" fill="#cfe3f5" opacity=".7"/>
+<rect x="0" y="260" width="400" height="60" fill="#6aa84f"/>
+<g id="sera-gaze"></g>
+<g id="sera-sageti"></g>
+<g id="sera-texte"></g>
+</svg>
+<p class="src" style="margin-bottom:0">Schemă simplificată, nu la scară. Banda albastră e atmosfera, punctele mov sunt gazele cu efect de seră, iar partea verde de jos e suprafața Terrei.</p>
+</div>
+<script src="../pasi.js"></script>
+<script>
+{
+const u = Pasi.unelte(document.getElementById('sera-sageti'));
+const t = Pasi.unelte(document.getElementById('sera-texte'));
+const g = Pasi.unelte(document.getElementById('sera-gaze'));
+u.sageata(90, 80, 200, 258, {c: '#e09f00', p: 'raza', w: 5});
+u.sageata(215, 255, 300, 70, {c: '#e76f51', p: 'spatiu', w: 5});
+u.sageata(235, 255, 255, 160, {c: '#c1121f', p: 'retinuta', w: 5});
+u.sageata(300, 255, 330, 160, {c: '#c1121f', p: 'plus', w: 7});
+u.sageata(160, 255, 130, 160, {c: '#c1121f', p: 'plus', w: 7});
+const pct = [[40, 150], [95, 165], [150, 145], [205, 170], [260, 150], [315, 168], [365, 148]];
+pct.forEach(([x, y], i) => g.el('circle', {cx: x, cy: y, r: 7, fill: '#6c4ab6', 'data-p': 'gaz' + (i < 3 ? 'a' : 'b')}));
+t.el('text', {x: 110, y: 40, 'font-size': 17, 'font-weight': 700, fill: 'currentColor', 'data-p': 'tr'}, 'radiația solară');
+t.el('text', {x: 300, y: 108, 'font-size': 17, 'font-weight': 700, fill: '#e76f51', 'data-p': 'ts'}, 'în spațiu');
+t.el('text', {x: 200, y: 118, 'font-size': 17, 'font-weight': 700, fill: '#c1121f', 'data-p': 'tret'}, 'reținută');
+t.el('text', {x: 200, y: 300, 'text-anchor': 'middle', 'font-size': 18, 'font-weight': 700, fill: '#fff', 'data-p': 'tpl'}, 'Terra se încălzește mai mult');
+Pasi.porneste(document.getElementById('anim-sera'), {
+  start: {spatiu: {o: 0}, retinuta: {o: 0}, plus: {o: 0}, gaza: {o: 0}, gazb: {o: 0}, ts: {o: 0}, tret: {o: 0}, tpl: {o: 0}},
+  pasi: [
+    {titlu: 'Soarele încălzește', text: '<b>Radiația solară</b> trece prin atmosferă și încălzește suprafața Terrei.'},
+    {titlu: 'O parte pleacă', text: 'O parte din căldură se întoarce <b>în spațiu</b>.', fa: {spatiu: {o: 1}, ts: {o: 1}}},
+    {titlu: 'Efectul de seră', text: 'Gazele cu efect de seră din atmosferă (vaporii de apă, dioxidul de carbon, metanul) <b>rețin</b> o parte din căldură: așa rămâne planeta caldă.', fa: {gaza: {o: 1}, retinuta: {o: 1}, tret: {o: 1}}},
+    {titlu: 'Mai multe gaze', text: 'Activitățile umane eliberează tot mai mult <b>CO₂, metan</b> și oxizi de azot. Atmosfera reține <b>mai multă</b> căldură: efectul de seră se intensifică.', fa: {gazb: {o: 1}, plus: {o: 1}}},
+    {titlu: 'Încălzire globală', text: 'Rezultatul: temperatura medie a aerului și a oceanelor crește, iar planeta se încălzește mai mult.', fa: {tpl: {o: 1}}}
+  ]
+});
+}
+</script>
