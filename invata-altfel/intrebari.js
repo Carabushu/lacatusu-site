@@ -47920,7 +47920,11 @@ window.BANK = {
      "sens perpendicular"
     ],
     "a": 1,
-    "e": "Aceeași direcție și mărime, sensuri contrare."
+    "e": "Aceeași direcție și mărime, sensuri contrare.",
+    "g": {
+     "0": "Dacă ar avea același sens, n-ar mai fi una răspunsul celeilalte: împingi peretele, el te împinge înapoi.",
+     "2": "Mărimile sunt egale, chiar dacă un corp e mult mai mare decât celălalt."
+    }
    },
    {
     "id": "fvd-m2",
@@ -47938,7 +47942,8 @@ window.BANK = {
     "t": "tf",
     "q": "Acțiunea și reacțiunea acționează asupra aceluiași corp.",
     "a": false,
-    "e": "Acționează asupra corpurilor diferite."
+    "e": "Acționează asupra corpurilor diferite.",
+    "g": "Dacă ar acționa pe același corp, s-ar anula mereu și nimic n-ar mai porni."
    },
    {
     "id": "fvd-m4",
@@ -47953,7 +47958,10 @@ window.BANK = {
      "F₁ = 2F₂"
     ],
     "a": 1,
-    "e": "F₁ = −F₂ (vectori)."
+    "e": "F₁ = −F₂ (vectori).",
+    "g": {
+     "0": "Mărimile sunt egale, dar sensurile sunt opuse. Lipsește semnul care arată asta."
+    }
    },
    {
     "id": "fvd-m5",
@@ -47968,7 +47976,10 @@ window.BANK = {
      "tensiunea"
     ],
     "a": 1,
-    "e": "Normala."
+    "e": "Corpul apasă suprafața, iar suprafața îl împinge înapoi cu normala, egală și de sens opus.",
+    "g": {
+     "0": "Reacțiunea greutății acționează asupra Pământului. Apăsării îi răspunde suprafața de sprijin."
+    }
    },
    {
     "id": "fvd-m6",
@@ -48001,7 +48012,8 @@ window.BANK = {
     "t": "tf",
     "q": "O forță de acțiune poate exista fără reacțiune.",
     "a": false,
-    "e": "Forțele apar întotdeauna în pereche."
+    "e": "Forțele apar întotdeauna în pereche.",
+    "g": "Încearcă să împingi un perete: și el te împinge înapoi, chiar dacă nu se vede."
    },
    {
     "id": "fvd-3",
@@ -48019,7 +48031,12 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 8 kg este atras de Pământ (g = 10 N/kg). Cu ce forță, în N, atrage corpul Pământul?",
     "a": 80,
-    "e": "G = 80 N; reacțiunea are aceeași mărime."
+    "e": "G = 80 N; reacțiunea are aceeași mărime.",
+    "g": {
+     "8": "8 este masa, în kilograme. Forța dintre corp și Pământ se află cu m · g.",
+     "0": "Corpul atrage și el Pământul. Reacțiunea are aceeași mărime ca acțiunea.",
+     "0.8": "Ai împărțit la g. Greutatea este masa înmulțită cu g."
+    }
    },
    {
     "id": "fvd-5",
@@ -48056,7 +48073,10 @@ window.BANK = {
      "masa o atrage"
     ],
     "a": 0,
-    "e": "Ambele forțe acționează asupra cărții."
+    "e": "Ambele forțe acționează asupra cărții.",
+    "g": {
+     "1": "Acțiunea și reacțiunea acționează pe corpuri diferite, deci nu se pot anula."
+    }
    },
    {
     "id": "fvd-7",
@@ -48080,7 +48100,11 @@ window.BANK = {
      "zero"
     ],
     "a": 2,
-    "e": "Acțiune și reacțiune egale."
+    "e": "Acțiune și reacțiune egale.",
+    "g": {
+     "1": "Mașina e mai avariată pentru că are masa mai mică, nu pentru că forța e mai mare.",
+     "0": "Camionul e mai greu, dar forțele de contact sunt o pereche acțiune–reacțiune."
+    }
    }
   ],
   "unit": "fizica-7-u2"
@@ -48103,7 +48127,10 @@ window.BANK = {
      "electric"
     ],
     "a": 2,
-    "e": "Coarde frecate cu arcușul."
+    "e": "Coarde frecate cu arcușul.",
+    "g": {
+     "0": "De percuție sunt instrumentele pe care le lovești. La vioară tragi arcușul pe coarde."
+    }
    },
    {
     "id": "fyq-m2",
@@ -48127,7 +48154,11 @@ window.BANK = {
      "timbru"
     ],
     "a": 0,
-    "e": "Mărimea fizică asociată înălțimii este frecvența."
+    "e": "Mărimea fizică asociată înălțimii este frecvența.",
+    "g": {
+     "2": "Amplitudinea dă tăria: tare sau încet. Înălțimea înseamnă subțire sau gros.",
+     "3": "Timbrul deosebește instrumentele. Înălțimea înseamnă subțire sau gros."
+    }
    },
    {
     "id": "fyq-m4",
@@ -48151,7 +48182,11 @@ window.BANK = {
      "tăria"
     ],
     "a": 0,
-    "e": "Timbrul."
+    "e": "Timbrul: o vioară și un pian pot cânta aceeași notă, la fel de tare, și tot le deosebești.",
+    "g": {
+     "2": "Nota e aceeași, deci și înălțimea. Ceva diferă totuși între vioară și pian.",
+     "3": "Pot cânta la fel de tare și tot le deosebești."
+    }
    },
    {
     "id": "fyq-m6",
@@ -48160,7 +48195,11 @@ window.BANK = {
     "t": "num",
     "q": "Pornești de la o notă cu frecvența de 100 Hz. Care e frecvența, în hertzi, a notei cu o octavă mai sus (frecvență dublă)?",
     "a": 200,
-    "e": "O octavă mai sus: frecvența de 2 ori mai mare: 200 Hz."
+    "e": "O octavă mai sus: frecvența de 2 ori mai mare: 200 Hz.",
+    "g": {
+     "800": "Ai înmulțit cu 8. Octava are opt note, dar frecvența doar se dublează.",
+     "50": "Ai împărțit la 2: așa ajungi cu o octavă mai jos. Mai sus, frecvența crește."
+    }
    },
    {
     "id": "fyq-1",
@@ -48200,7 +48239,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tulnicul e un instrument de percuție.",
     "a": false,
-    "e": "Corect: tulnicul e un instrument de suflat, tradițional."
+    "e": "Corect: tulnicul e un instrument de suflat, tradițional.",
+    "g": "La percuție lovești instrumentul. În tulnic sufli."
    },
    {
     "id": "fyq-4",
@@ -48215,7 +48255,7 @@ window.BANK = {
      "Si (493,9 Hz)"
     ],
     "a": 3,
-    "e": "Si, 493,9 Hz."
+    "e": "Si are 493,9 Hz, cel mai mare număr din listă, deci e nota cea mai înaltă."
    },
    {
     "id": "fyq-5",
@@ -48224,7 +48264,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sunetele ascuțite sunt sunete înalte, cu frecvență mare.",
     "a": true,
-    "e": "Sunetele grave au frecvență mică."
+    "e": "Sunetele grave au frecvență mică.",
+    "g": "„Înalt” nu înseamnă „tare”, ci subțire. Sunetele subțiri au frecvență mare."
    },
    {
     "id": "fyq-6",
@@ -48270,7 +48311,11 @@ window.BANK = {
     "t": "num",
     "q": "O notă are frecvența de 330 Hz. O notă cu o octavă mai sus are frecvența dublă. Care este ea, în hertzi?",
     "a": 660,
-    "e": "330 · 2 = 660 Hz."
+    "e": "330 · 2 = 660 Hz.",
+    "g": {
+     "165": "Ai împărțit la 2: așa ajungi cu o octavă mai jos. Mai sus, frecvența crește.",
+     "2640": "Ai înmulțit cu 8. Octava are opt note, dar frecvența doar se dublează."
+    }
    }
   ],
   "unit": "fizica-7-u6"
@@ -48293,7 +48338,10 @@ window.BANK = {
      "temperatura sursei"
     ],
     "a": 1,
-    "e": "Amplitudine mai mare = sunet mai tare."
+    "e": "Amplitudine mai mare = sunet mai tare.",
+    "g": {
+     "0": "Frecvența dă înălțimea: subțire sau gros. Tare sau încet depinde de altceva."
+    }
    },
    {
     "id": "fyc-m2",
@@ -48311,7 +48359,10 @@ window.BANK = {
     "t": "num",
     "q": "Un fulger cade la 1 020 m. După câte secunde auzi tunetul? (c = 340 m/s)",
     "a": 3,
-    "e": "t = d / c = 1 020 / 340 = 3 s."
+    "e": "t = d / c = 1 020 / 340 = 3 s.",
+    "g": {
+     "346800": "Ai înmulțit. Timpul este distanța împărțită la viteză."
+    }
    },
    {
     "id": "fyc-m4",
@@ -48326,7 +48377,11 @@ window.BANK = {
      "vid"
     ],
     "a": 2,
-    "e": "În oțel: aproximativ 5 960 m/s."
+    "e": "În oțel: aproximativ 5 960 m/s.",
+    "g": {
+     "0": "În aer merge cel mai încet dintre ele. Cu cât particulele sunt mai legate, cu atât trece mai repede.",
+     "3": "Prin vid sunetul nu trece deloc."
+    }
    },
    {
     "id": "fyc-m5",
@@ -48335,7 +48390,11 @@ window.BANK = {
     "t": "num",
     "q": "O undă sonoră are frecvența de 170 Hz în aer (c = 340 m/s). Care este lungimea de undă, în metri?",
     "a": 2,
-    "e": "λ = c / ν = 340 / 170 = 2 m."
+    "e": "λ = c / ν = 340 / 170 = 2 m.",
+    "g": {
+     "0.5": "Ai împărțit invers. Lungimea de undă este viteza împărțită la frecvență.",
+     "57800": "Ai înmulțit. Lungimea de undă este viteza împărțită la frecvență."
+    }
    },
    {
     "id": "fyc-m6",
@@ -48377,7 +48436,11 @@ window.BANK = {
      "300 000 km/s"
     ],
     "a": 1,
-    "e": "Cam 340 m/s."
+    "e": "Cam 340 m/s.",
+    "g": {
+     "3": "Aceasta e viteza luminii. De aceea vezi fulgerul înainte să auzi tunetul.",
+     "0": "34 m/s e cam viteza unei mașini pe autostradă. Sunetul e de zece ori mai rapid."
+    }
    },
    {
     "id": "fyc-3",
@@ -48386,7 +48449,10 @@ window.BANK = {
     "t": "num",
     "q": "Un sunet merge prin apă cu 1 500 m/s. Ce distanță parcurge în 2 s, în metri?",
     "a": 3000,
-    "e": "d = c · t = 1 500 · 2 = 3 000 m."
+    "e": "d = c · t = 1 500 · 2 = 3 000 m.",
+    "g": {
+     "750": "Ai împărțit. În mai mult timp sunetul ajunge mai departe, deci înmulțești."
+    }
    },
    {
     "id": "fyc-4",
@@ -48426,7 +48492,11 @@ window.BANK = {
     "t": "num",
     "q": "Un sunet are frecvența de 500 Hz și se propagă cu 340 m/s. Cât este perioada, în milisecunde?",
     "a": 2,
-    "e": "T = 1 / 500 s = 0,002 s = 2 ms."
+    "e": "T = 1 / 500 s = 0,002 s = 2 ms.",
+    "g": {
+     "0.002": "Rezultatul e bun în secunde. Întrebarea cere milisecunde: înmulțește cu 1 000.",
+     "0.68": "0,68 m este lungimea de undă. Perioada este 1 împărțit la frecvență."
+    }
    },
    {
     "id": "fyc-7",
@@ -48435,7 +48505,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă frecvența unui sunet crește, lungimea de undă din același mediu scade.",
     "a": true,
-    "e": "λ = c / ν."
+    "e": "λ = c / ν: viteza rămâne aceeași, deci la o frecvență mai mare unda e mai scurtă.",
+    "g": "Viteza în același mediu rămâne la fel. Mai multe oscilații pe secundă înseamnă unde mai scurte."
    },
    {
     "id": "fyc-8",
@@ -48450,7 +48521,10 @@ window.BANK = {
      "12"
     ],
     "a": 1,
-    "e": "6 pe minut, apoi un minut pauză; răspunsul: 3 pe minut."
+    "e": "6 pe minut, apoi un minut pauză; răspunsul: 3 pe minut.",
+    "g": {
+     "0": "3 pe minut este răspunsul celui care te-a auzit. Cererea de ajutor e dublă."
+    }
    }
   ],
   "unit": "fizica-7-u6"
@@ -48473,7 +48547,11 @@ window.BANK = {
      "punctul în care corpul e cel mai greu"
     ],
     "a": 1,
-    "e": "Definiția din manual: punctul de aplicație al greutății."
+    "e": "Definiția din manual: punctul de aplicație al greutății.",
+    "g": {
+     "0": "Poate fi și la mijloc, și sus, și chiar în afara corpului, ca la un inel.",
+     "2": "Acolo cade verticala lui la un corp drept, dar centrul de greutate e în corp, mai sus."
+    }
    },
    {
     "id": "fg-m2",
@@ -48488,7 +48566,11 @@ window.BANK = {
      "mediatoarelor"
     ],
     "a": 2,
-    "e": "La intersecția medianelor."
+    "e": "La intersecția medianelor.",
+    "g": {
+     "0": "Bisectoarele dau centrul cercului înscris. Aici contează liniile care împart placa în două arii egale.",
+     "1": "Înălțimile dau ortocentrul, care poate fi și în afara triunghiului."
+    }
    },
    {
     "id": "fg-m3",
@@ -48521,7 +48603,10 @@ window.BANK = {
      "masa este mică"
     ],
     "a": 1,
-    "e": "Dacă verticala iese din suprafața de sprijin, corpul se răstoarnă."
+    "e": "Dacă verticala iese din suprafața de sprijin, corpul se răstoarnă.",
+    "g": {
+     "0": "E invers: cu centrul de greutate sus, corpul se răstoarnă mai ușor."
+    }
    },
    {
     "id": "fg-m6",
@@ -48530,7 +48615,11 @@ window.BANK = {
     "t": "num",
     "q": "Două corpuri de câte 2 kg sunt prinse la capetele unei bare ușoare lungi de 40 cm. La câți cm de un capăt este centrul de greutate al sistemului?",
     "a": 20,
-    "e": "Corpurile sunt egale, deci centrul de greutate e la mijloc: 20 cm."
+    "e": "Corpurile sunt egale, deci centrul de greutate e la mijloc: 20 cm.",
+    "g": {
+     "40": "40 cm este celălalt capăt. Corpurile au mase egale, deci punctul e la distanță egală de ele.",
+     "10": "Ai împărțit la 4. Corpurile au mase egale, deci caută punctul aflat la distanță egală de ele."
+    }
    },
    {
     "id": "fg-1",
@@ -48545,7 +48634,10 @@ window.BANK = {
      "nu atinge corpul"
     ],
     "a": 1,
-    "e": "Abia atunci greutatea nu mai are moment față de punctul de suspensie."
+    "e": "Abia atunci greutatea nu mai are moment față de punctul de suspensie.",
+    "g": {
+     "2": "Contează punctul în care acționează greutatea, nu cel mai de jos punct."
+    }
    },
    {
     "id": "fg-2",
@@ -48554,7 +48646,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un dulap înalt și îngust se răstoarnă mai greu decât o ladă scundă și lată de aceeași masă.",
     "a": false,
-    "e": "Invers: dulapul înalt are centrul de greutate sus și baza mică; verticala lui iese mai repede din suprafața de sprijin."
+    "e": "Invers: dulapul înalt are centrul de greutate sus și baza mică; verticala lui iese mai repede din suprafața de sprijin.",
+    "g": "Gândește-te pe care îl răstorni mai ușor dacă îl împingi de sus: dulapul înalt."
    },
    {
     "id": "fg-3",
@@ -48581,7 +48674,14 @@ window.BANK = {
     "t": "num",
     "q": "Două sfere lipite se ating într-un punct: una de 2 kg cu raza de 10 cm și una de 3 kg cu raza de 20 cm. La câți centimetri de punctul de contact se află centrul de greutate al sistemului?",
     "a": 8,
-    "e": "Centrele sunt la 10 cm și la 20 cm de punctul de contact, în părți opuse. x = (3 · 20 − 2 · 10) / (2 + 3) = 40 / 5 = 8 cm, spre sfera mai grea."
+    "e": "Centrele sunt la 10 cm și la 20 cm de punctul de contact, în părți opuse. x = (3 · 20 − 2 · 10) / (2 + 3) = 40 / 5 = 8 cm, spre sfera mai grea.",
+    "g": {
+     "16": "Ai adunat cele două produse. Centrele sferelor sunt de o parte și de alta a contactului, deci se scad.",
+     "2": "Ai schimbat masele între ele. Fiecare masă se înmulțește cu raza sferei ei.",
+     "18": "18 cm se măsoară de la centrul sferei mici. Întrebarea cere distanța de la punctul de contact.",
+     "12": "12 cm se măsoară de la centrul sferei mari. Întrebarea cere distanța de la punctul de contact.",
+     "5": "Ai luat mijlocul dintre centre. Sferele au mase diferite, deci punctul e mai aproape de cea grea."
+    }
    },
    {
     "id": "fg-6",
@@ -48622,7 +48722,10 @@ window.BANK = {
      "o tai în două bucăți egale"
     ],
     "a": 1,
-    "e": "Firul cu plumb arată verticala, care trece de fiecare dată prin centrul de greutate."
+    "e": "Firul cu plumb arată verticala, care trece de fiecare dată prin centrul de greutate.",
+    "g": {
+     "3": "Două bucăți cu mase egale nu-ți arată un punct. Ai nevoie de două linii care se taie."
+    }
    }
   ],
   "unit": "fizica-7-u4"
@@ -48645,7 +48748,10 @@ window.BANK = {
      "frecarea"
     ],
     "a": 1,
-    "e": "Rezultanta."
+    "e": "A compune înseamnă a găsi forța care le înlocuiește pe amândouă: rezultanta.",
+    "g": {
+     "0": "Diferența se face doar când forțele au sensuri opuse. A compune înseamnă ceva mai general."
+    }
    },
    {
     "id": "fvh-m2",
@@ -48654,7 +48760,8 @@ window.BANK = {
     "t": "tf",
     "q": "Relația R = F₁ + F₂ (vectorială) este o adunare de numere.",
     "a": false,
-    "e": "Este o construcție geometrică."
+    "e": "Este o construcție geometrică.",
+    "g": "Două forțe de 10 N pot da orice între 0 și 20 N, după unghi. De aceea se desenează."
    },
    {
     "id": "fvh-m3",
@@ -48669,7 +48776,11 @@ window.BANK = {
      "înălțimea"
     ],
     "a": 1,
-    "e": "Diagonala din O."
+    "e": "Rezultanta pornește din O, punctul în care se aplică cele două forțe, și e diagonala paralelogramului.",
+    "g": {
+     "0": "Laturile sunt chiar forțele pe care le compui.",
+     "2": "Paralelogramul are două diagonale. Rezultanta e doar cea care pornește de unde pornesc forțele."
+    }
    },
    {
     "id": "fvh-m4",
@@ -48684,7 +48795,11 @@ window.BANK = {
      "compasul"
     ],
     "a": 1,
-    "e": "Lungimea diagonalei, cu rigla, apoi la scară."
+    "e": "Lungimea diagonalei, cu rigla, apoi la scară.",
+    "g": {
+     "0": "Raportorul măsoară unghiuri. Aici ai nevoie de o lungime.",
+     "2": "Dinamometrul măsoară forța reală. Pe desen, rezultanta e un segment."
+    }
    },
    {
     "id": "fvh-m5",
@@ -48699,7 +48814,11 @@ window.BANK = {
      "180°"
     ],
     "a": 0,
-    "e": "Se adună mărimile."
+    "e": "La 0° forțele trag în aceeași parte, deci mărimile lor se adună.",
+    "g": {
+     "3": "La 180° forțele trag în sensuri opuse, deci rezultanta e cea mai mică.",
+     "1": "La 90° rezultanta e o diagonală, mai scurtă decât suma celor două forțe."
+    }
    },
    {
     "id": "fvh-m6",
@@ -48708,7 +48827,11 @@ window.BANK = {
     "t": "num",
     "q": "Forțe de 12 N și 20 N, sensuri opuse, aceeași direcție. Rezultanta (N):",
     "a": 8,
-    "e": "20 − 12 = 8 N."
+    "e": "20 − 12 = 8 N.",
+    "g": {
+     "32": "Ai adunat forțele. Au sensuri opuse, deci se scad.",
+     "-8": "Mărimea unei forțe se scrie fără minus. Sensul se spune în cuvinte: al forței mai mari."
+    }
    },
    {
     "id": "fvh-1",
@@ -48732,7 +48855,12 @@ window.BANK = {
     "t": "num",
     "q": "Forțele de 3 N și 4 N sunt perpendiculare. Rezultanta (N):",
     "a": 5,
-    "e": "√(9 + 16) = 5 N."
+    "e": "√(9 + 16) = 5 N.",
+    "g": {
+     "7": "Le-ai adunat ca și cum ar trage în aceeași direcție. Sunt perpendiculare: folosește Pitagora.",
+     "1": "Le-ai scăzut ca și cum ar avea sensuri opuse. Sunt perpendiculare: folosește Pitagora.",
+     "25": "25 este pătratul rezultantei. Mai ai un pas: rădăcina pătrată."
+    }
    },
    {
     "id": "fvh-3",
@@ -48741,7 +48869,7 @@ window.BANK = {
     "t": "tf",
     "q": "Rezultanta minimă a două forțe se obține la α = 180°.",
     "a": true,
-    "e": "R = |F₁ − F₂|."
+    "e": "La 180° trag una împotriva celeilalte, deci R = |F₁ − F₂|, cea mai mică valoare."
    },
    {
     "id": "fvh-4",
@@ -48750,7 +48878,13 @@ window.BANK = {
     "t": "num",
     "q": "Forțele F₁ = F₂ = 10 N au unghiul de 180° între ele. Rezultanta (N):",
     "a": 0,
-    "e": "Se anulează."
+    "e": "La 180° trag una împotriva celeilalte și sunt egale: 10 − 10 = 0 N.",
+    "g": {
+     "20": "Ai adunat forțele. La 180° trag în sensuri opuse, deci se scad.",
+     "14.1": "Ai folosit Pitagora, care merge la 90°. La 180°, forțele trag în sensuri opuse.",
+     "14.14": "Ai folosit Pitagora, care merge la 90°. La 180°, forțele trag în sensuri opuse.",
+     "14": "Ai folosit Pitagora, care merge la 90°. La 180°, forțele trag în sensuri opuse."
+    }
    },
    {
     "id": "fvh-5",
@@ -48774,7 +48908,11 @@ window.BANK = {
      "60 N"
     ],
     "a": 1,
-    "e": "√(25 + 144) = 13."
+    "e": "Sunt perpendiculare: R = √(5² + 12²) = √169 = 13 N.",
+    "g": {
+     "2": "Le-ai adunat ca și cum ar trage în aceeași direcție. Sunt perpendiculare: folosește Pitagora.",
+     "0": "Le-ai scăzut ca și cum ar avea sensuri opuse. Sunt perpendiculare: folosește Pitagora."
+    }
    },
    {
     "id": "fvh-7",
@@ -48811,7 +48949,11 @@ window.BANK = {
      "devine nulă mereu"
     ],
     "a": 1,
-    "e": "Scade de la F₁ + F₂ la |F₁ − F₂|."
+    "e": "Scade de la F₁ + F₂ la |F₁ − F₂|.",
+    "g": {
+     "0": "La 0° trag împreună, la 180° una împotriva celeilalte. Unde e rezultanta mai mare?",
+     "3": "Se anulează doar dacă sunt egale și unghiul ajunge la 180°."
+    }
    }
   ],
   "unit": "fizica-7-u2"
@@ -48863,7 +49005,14 @@ window.BANK = {
     "t": "num",
     "q": "O rampă de 20 m face cu orizontala 30°. Cât este înălțimea capătului de sus, în m?",
     "a": 10,
-    "e": "h = 20 · sin 30° = 10 m."
+    "e": "h = 20 · sin 30° = 10 m.",
+    "g": {
+     "17.3": "Ai folosit cosinusul, care dă distanța pe orizontală. Înălțimea e cateta opusă, deci folosești sinusul.",
+     "17.32": "Ai folosit cosinusul, care dă distanța pe orizontală. Înălțimea e cateta opusă, deci folosești sinusul.",
+     "17": "Ai folosit cosinusul, care dă distanța pe orizontală. Înălțimea e cateta opusă, deci folosești sinusul.",
+     "40": "Ai împărțit la sin 30°. Înălțimea e mai mică decât lungimea rampei, deci aici înmulțești.",
+     "600": "Ai înmulțit cu unghiul. În calcul intră sinusul lui: sin 30° = 0,5."
+    }
    },
    {
     "id": "fu6-m4",
@@ -48878,7 +49027,10 @@ window.BANK = {
      "scalari"
     ],
     "a": 1,
-    "e": "Vectori opuși."
+    "e": "Aceeași direcție și mărime, sensuri contrare: vectori opuși.",
+    "g": {
+     "0": "Ca să fie egali, ar trebui să aibă și același sens. Aici sensurile sunt contrare."
+    }
    },
    {
     "id": "fu6-m5",
@@ -48902,7 +49054,11 @@ window.BANK = {
      "volumul"
     ],
     "a": 2,
-    "e": "Forța are punct de aplicație, direcție, sens și mărime."
+    "e": "Forța are punct de aplicație, direcție, sens și mărime.",
+    "g": {
+     "0": "Masa nu e îndreptată spre undeva: e scalară. Caută mărimea care are direcție și sens.",
+     "1": "Densitatea are doar valoare și unitate, deci e scalară."
+    }
    },
    {
     "id": "fu6-2",
@@ -48917,7 +49073,10 @@ window.BANK = {
      "termometrul"
     ],
     "a": 1,
-    "e": "Dinamometrul."
+    "e": "Dinamometrul.",
+    "g": {
+     "0": "Cântarul arată masa, în kilograme. Forța se măsoară în newtoni."
+    }
    },
    {
     "id": "fu6-3",
@@ -48941,7 +49100,10 @@ window.BANK = {
      "materialele"
     ],
     "a": 2,
-    "e": "Sursele de erori încheie referatul."
+    "e": "Sursele de erori încheie referatul.",
+    "g": {
+     "1": "Tabelul strânge datele, dar după el mai urmează rezultatul, concluziile și încă o etapă."
+    }
    },
    {
     "id": "fu6-5",
@@ -48950,7 +49112,11 @@ window.BANK = {
     "t": "num",
     "q": "Catetele unui triunghi dreptunghic sunt 6 cm și 8 cm. Cât măsoară ipotenuza, în cm?",
     "a": 10,
-    "e": "6² + 8² = 36 + 64 = 100, deci 10 cm."
+    "e": "6² + 8² = 36 + 64 = 100, deci 10 cm.",
+    "g": {
+     "14": "Ai adunat catetele. Pitagora adună pătratele lor.",
+     "100": "100 este pătratul ipotenuzei. Mai ai un pas: rădăcina pătrată."
+    }
    },
    {
     "id": "fu6-6",
@@ -48959,7 +49125,10 @@ window.BANK = {
     "t": "num",
     "q": "Scara este 5 N pentru 1 cm. Ce lungime are săgeata pentru 45 N, în cm?",
     "a": 9,
-    "e": "45 / 5 = 9 cm."
+    "e": "45 / 5 = 9 cm.",
+    "g": {
+     "225": "Ai înmulțit cu scara. Un centimetru ține locul a 5 N: vezi de câte ori intră 5 N în 45 N."
+    }
    },
    {
     "id": "fu6-7",
@@ -48968,7 +49137,8 @@ window.BANK = {
     "t": "tf",
     "q": "Temperatura de −10 °C este o mărime vectorială.",
     "a": false,
-    "e": "Corect: este scalară."
+    "e": "Corect: este scalară.",
+    "g": "Minusul arată doar că e sub zero. Temperatura nu e îndreptată spre undeva."
    },
    {
     "id": "fu6-8",
@@ -49000,7 +49170,11 @@ window.BANK = {
      "este mereu zero"
     ],
     "a": 2,
-    "e": "E = Ec + Ep = const."
+    "e": "E = Ec + Ep = constant: când una scade, cealaltă crește cu la fel de mult.",
+    "g": {
+     "3": "Se păstrează la aceeași valoare, dar valoarea nu e neapărat zero.",
+     "1": "Ar scădea dacă ar exista frecări. Aici nu sunt."
+    }
    },
    {
     "id": "fwf-m2",
@@ -49009,7 +49183,8 @@ window.BANK = {
     "t": "tf",
     "q": "În căderea liberă, energia cinetică a corpului scade pe măsură ce el cade.",
     "a": false,
-    "e": "Corect: Ec crește (viteza crește), iar Ep scade; suma e constantă."
+    "e": "Corect: Ec crește (viteza crește), iar Ep scade; suma e constantă.",
+    "g": "Când cade, corpul merge tot mai repede. Viteză mai mare înseamnă energie cinetică mai mare."
    },
    {
     "id": "fwf-m3",
@@ -49018,7 +49193,14 @@ window.BANK = {
     "t": "num",
     "q": "Un corp cade liber de la 20 m. Cu ce viteză ajunge la sol, în m/s? (g = 10 m/s²)",
     "a": 20,
-    "e": "v = √(2 · 10 · 20) = √400 = 20 m/s."
+    "e": "v = √(2 · 10 · 20) = √400 = 20 m/s.",
+    "g": {
+     "400": "400 este v². Mai ai un pas: rădăcina pătrată.",
+     "200": "Ai înmulțit doar g cu h. Formula este v² = 2 · g · h, apoi vine rădăcina pătrată.",
+     "14.1": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "14.14": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "14": "Ai uitat de 2 sub radical: v = √(2 · g · h)."
+    }
    },
    {
     "id": "fwf-m4",
@@ -49027,7 +49209,11 @@ window.BANK = {
     "t": "num",
     "q": "O minge e aruncată vertical în sus cu 10 m/s. Până la ce înălțime urcă, în metri? (g = 10 m/s², fără frecare)",
     "a": 5,
-    "e": "h = v₀² / (2g) = 100 / 20 = 5 m."
+    "e": "h = v₀² / (2g) = 100 / 20 = 5 m.",
+    "g": {
+     "10": "Ai uitat de 2: la urcare, h = v₀² / (2 · g).",
+     "1": "Ai împărțit viteza la g: așa afli timpul de urcare, în secunde. Pentru înălțime, viteza e la pătrat."
+    }
    },
    {
     "id": "fwf-m5",
@@ -49042,7 +49228,11 @@ window.BANK = {
      "forma traseului"
     ],
     "a": 1,
-    "e": "v = √(2gh): masa se simplifică; forma traseului nu contează, fără frecare."
+    "e": "v = √(2gh): masa se simplifică; forma traseului nu contează, fără frecare.",
+    "g": {
+     "0": "Masa apare și în Ec, și în Ep, deci se simplifică. Fără aer, o pană și o piatră cad la fel.",
+     "3": "Forma traseului ar conta dacă ar exista frecare. Aici contează doar cât coboară."
+    }
    },
    {
     "id": "fwf-m6",
@@ -49060,7 +49250,14 @@ window.BANK = {
     "t": "num",
     "q": "O sanie pornește din repaus din vârful unei pante de 45 m și alunecă fără frecare. Cu ce viteză ajunge jos, în m/s? (g = 10 m/s²)",
     "a": 30,
-    "e": "v = √(2 · 10 · 45) = 30 m/s."
+    "e": "v = √(2 · 10 · 45) = 30 m/s.",
+    "g": {
+     "900": "900 este v². Mai ai un pas: rădăcina pătrată.",
+     "450": "Ai înmulțit doar g cu h. Formula este v² = 2 · g · h, apoi vine rădăcina pătrată.",
+     "21.2": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "21.21": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "21": "Ai uitat de 2 sub radical: v = √(2 · g · h)."
+    }
    },
    {
     "id": "fwf-2",
@@ -49069,7 +49266,14 @@ window.BANK = {
     "t": "num",
     "q": "Un con cade din vârful unui copac înalt de 80 m. Cu ce viteză ajunge la sol, în m/s, fără frecarea cu aerul? (g = 10 m/s²)",
     "a": 40,
-    "e": "v = √(2 · 10 · 80) = √1 600 = 40 m/s."
+    "e": "v = √(2 · 10 · 80) = √1 600 = 40 m/s.",
+    "g": {
+     "1600": "1 600 este v². Mai ai un pas: rădăcina pătrată.",
+     "800": "Ai înmulțit doar g cu h. Formula este v² = 2 · g · h, apoi vine rădăcina pătrată.",
+     "28.3": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "28.28": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "28": "Ai uitat de 2 sub radical: v = √(2 · g · h)."
+    }
    },
    {
     "id": "fwf-3",
@@ -49078,7 +49282,11 @@ window.BANK = {
     "t": "num",
     "q": "O minge e aruncată vertical în sus cu 20 m/s. La ce înălțime, în metri, energia ei cinetică este egală cu energia potențială? (g = 10 m/s²)",
     "a": 10,
-    "e": "E = m · v₀² / 2. La Ec = Ep, Ep = E / 2: m · g · h = m · v₀² / 4 → h = 400 / 40 = 10 m."
+    "e": "E = m · v₀² / 2. La Ec = Ep, Ep = E / 2: m · g · h = m · v₀² / 4 → h = 400 / 40 = 10 m.",
+    "g": {
+     "20": "Aceasta e înălțimea maximă, unde toată energia e potențială. Aici e doar jumătate din ea.",
+     "40": "Ai împărțit v₀² la g. Întâi află înălțimea maximă, v₀² / (2 · g), apoi gândește-te la jumătate din energie."
+    }
    },
    {
     "id": "fwf-4",
@@ -49093,7 +49301,11 @@ window.BANK = {
      "crește"
     ],
     "a": 1,
-    "e": "Frecarea transformă energia cinetică în energie termică."
+    "e": "Frecarea transformă energia cinetică în energie termică.",
+    "g": {
+     "0": "Energia nu dispare. Pipăie o frână după ce ai coborât: e caldă.",
+     "2": "Mingea rămâne pe orizontală, deci nu câștigă înălțime."
+    }
    },
    {
     "id": "fwf-5",
@@ -49124,7 +49336,8 @@ window.BANK = {
     "t": "tf",
     "q": "Legea conservării energiei mecanice se aplică și în prezența frecărilor, fără nicio modificare.",
     "a": false,
-    "e": "Corect: legea se aplică într-un sistem izolat, fără frecări; cu frecări, energia mecanică scade."
+    "e": "Corect: legea se aplică într-un sistem izolat, fără frecări; cu frecări, energia mecanică scade.",
+    "g": "Frecarea transformă o parte din energia mecanică în căldură, deci suma Ec + Ep scade."
    },
    {
     "id": "fwf-7",
@@ -49133,7 +49346,14 @@ window.BANK = {
     "t": "num",
     "q": "Un trenuleț de 350 kg pornește din repaus de la 125 m și ajunge, fără frecare, la baza unei pante (nivelul zero). Care e viteza lui acolo, în m/s? (g = 10 m/s²)",
     "a": 50,
-    "e": "v = √(2 · 10 · 125) = √2 500 = 50 m/s."
+    "e": "v = √(2 · 10 · 125) = √2 500 = 50 m/s.",
+    "g": {
+     "2500": "2 500 este v². Mai ai un pas: rădăcina pătrată.",
+     "1250": "Ai înmulțit doar g cu h. Formula este v² = 2 · g · h, apoi vine rădăcina pătrată.",
+     "35.4": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "35.36": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "35": "Ai uitat de 2 sub radical: v = √(2 · g · h)."
+    }
    },
    {
     "id": "fwf-8",
@@ -49148,7 +49368,11 @@ window.BANK = {
      "ambele scad"
     ],
     "a": 1,
-    "e": "Suma E rămâne constantă: ce pierde Ec câștigă Ep."
+    "e": "Suma E rămâne constantă: ce pierde Ec câștigă Ep.",
+    "g": {
+     "0": "Asta se întâmplă la coborâre. Când urcă, corpul încetinește și câștigă înălțime.",
+     "2": "Suma lor e constantă, deci nu pot crește amândouă."
+    }
    }
   ],
   "unit": "fizica-7-u3"
@@ -49171,7 +49395,11 @@ window.BANK = {
      "ambele scad"
     ],
     "a": 1,
-    "e": "Pierde energie potențială și capătă viteză."
+    "e": "Pierde energie potențială și capătă viteză.",
+    "g": {
+     "0": "Asta se întâmplă la urcare. La coborâre pierzi înălțime și câștigi viteză.",
+     "2": "Suma lor e constantă, deci nu pot crește amândouă."
+    }
    },
    {
     "id": "fwg-m2",
@@ -49195,7 +49423,11 @@ window.BANK = {
      "Soare"
     ],
     "a": 1,
-    "e": "Energia apei (potențială, apoi cinetică) rotește turbina."
+    "e": "Energia apei (potențială, apoi cinetică) rotește turbina.",
+    "g": {
+     "2": "Curentul electric e ceea ce produce hidrocentrala, nu ceea ce rotește turbina.",
+     "0": "Vântul rotește eolienele. „Hidro” înseamnă apă."
+    }
    },
    {
     "id": "fwg-m4",
@@ -49204,7 +49436,11 @@ window.BANK = {
     "t": "num",
     "q": "Un aliment furnizează 100 kcal. Câți kJ înseamnă, dacă 1 kcal ≈ 4,2 kJ?",
     "a": 420,
-    "e": "100 · 4,2 = 420 kJ."
+    "e": "100 · 4,2 = 420 kJ.",
+    "g": {
+     "23.8": "Ai împărțit. O kilocalorie are mai mulți kilojouli, deci numărul crește: înmulțește.",
+     "23.81": "Ai împărțit. O kilocalorie are mai mulți kilojouli, deci numărul crește: înmulțește."
+    }
    },
    {
     "id": "fwg-m5",
@@ -49222,7 +49458,12 @@ window.BANK = {
     "t": "num",
     "q": "Bananele au 277 kJ la 100 g. Câți kJ furnizează 200 g de banane?",
     "a": 554,
-    "e": "200 g = 2 · 100 g, deci 2 · 277 = 554 kJ."
+    "e": "200 g = 2 · 100 g, deci 2 · 277 = 554 kJ.",
+    "g": {
+     "277": "Atât dau 100 g. Aici sunt 200 g.",
+     "55400": "Ai înmulțit cu gramele. 277 kJ sunt pentru 100 g, nu pentru fiecare gram.",
+     "138.5": "Ai împărțit la 2. Mai multe banane dau mai multă energie."
+    }
    },
    {
     "id": "fwg-2",
@@ -49231,7 +49472,10 @@ window.BANK = {
     "t": "num",
     "q": "Un aliment furnizează 840 kJ. Câte kcal sunt, dacă 1 kcal ≈ 4,2 kJ?",
     "a": 200,
-    "e": "840 / 4,2 = 200 kcal."
+    "e": "840 / 4,2 = 200 kcal.",
+    "g": {
+     "3528": "Ai înmulțit. O kilocalorie are mai mulți kilojouli, deci în kcal numărul scade: împarte."
+    }
    },
    {
     "id": "fwg-3",
@@ -49255,7 +49499,11 @@ window.BANK = {
      "potențială → electrică → cinetică"
     ],
     "a": 1,
-    "e": "Apa de sus (Ep) coboară (Ec), rotește turbina și generatorul dă energie electrică."
+    "e": "Apa de sus (Ep) coboară (Ec), rotește turbina și generatorul dă energie electrică.",
+    "g": {
+     "2": "Curentul electric apare la sfârșit. Gândește-te de unde pornește apa: de sus.",
+     "3": "Între apa de sus și curent mai e un pas: apa coboară și prinde viteză."
+    }
    },
    {
     "id": "fwg-5",
@@ -49286,7 +49534,11 @@ window.BANK = {
     "t": "num",
     "q": "Pâinea are 1 000 kJ la 100 g. Câte grame de pâine furnizează 500 kJ?",
     "a": 50,
-    "e": "500 kJ este jumătate din 1 000 kJ, deci 50 g."
+    "e": "500 kJ este jumătate din 1 000 kJ, deci 50 g.",
+    "g": {
+     "200": "Ai împărțit invers. Vrei mai puțină energie decât dau 100 g, deci și mai puține grame.",
+     "2": "Ai aflat că energia e de 2 ori mai mică. Atunci și cantitatea e de 2 ori mai mică decât 100 g."
+    }
    },
    {
     "id": "fwg-7",
@@ -49301,7 +49553,10 @@ window.BANK = {
      "vântul"
     ],
     "a": 0,
-    "e": "Un motor adaugă energia pierdută prin frecări."
+    "e": "Un motor adaugă energia pierdută prin frecări.",
+    "g": {
+     "2": "Gravitația duce trenul la vale, dar nu aduce înapoi energia pierdută prin frecări."
+    }
    },
    {
     "id": "fwg-8",
@@ -49357,7 +49612,11 @@ window.BANK = {
      "0 N"
     ],
     "a": 1,
-    "e": "Mișcare uniformă: tracțiunea egală cu frecarea."
+    "e": "Mișcare uniformă: tracțiunea egală cu frecarea.",
+    "g": {
+     "0": "Nu se împarte la 2. Mișcarea e uniformă, deci frecarea e egală cu tracțiunea.",
+     "3": "Zero este rezultanta. Frecarea anulează tracțiunea de 3 N."
+    }
    },
    {
     "id": "fvf-m4",
@@ -49366,7 +49625,7 @@ window.BANK = {
     "t": "tf",
     "q": "Cât timp corpul rămâne în repaus, frecarea statică este egală cu tracțiunea.",
     "a": true,
-    "e": "R = 0 pe orizontală."
+    "e": "Corpul nu pornește, deci rezultanta pe orizontală e zero: frecarea anulează tracțiunea."
    },
    {
     "id": "fvf-m5",
@@ -49381,7 +49640,10 @@ window.BANK = {
      "egală cu greutatea"
     ],
     "a": 1,
-    "e": "μ < μs."
+    "e": "De obicei μs e puțin mai mare decât μ: corpul pornește mai greu decât alunecă.",
+    "g": {
+     "0": "Gândește-te la un dulap: greu e să-l pornești, apoi alunecă mai ușor."
+    }
    },
    {
     "id": "fvf-m6",
@@ -49390,7 +49652,10 @@ window.BANK = {
     "t": "num",
     "q": "Un corp are N = 50 N și μs = 0,8. Ffs max, în N, este:",
     "a": 40,
-    "e": "0,8 · 50 = 40 N."
+    "e": "0,8 · 50 = 40 N.",
+    "g": {
+     "62.5": "Ai împărțit. Frecarea statică maximă este μs înmulțit cu N."
+    }
    },
    {
     "id": "fvf-1",
@@ -49399,7 +49664,7 @@ window.BANK = {
     "t": "tf",
     "q": "Frecarea la alunecare crește când crește forța de apăsare.",
     "a": true,
-    "e": "Ff = μ · N."
+    "e": "Ff = μ · N: dacă N se dublează, se dublează și frecarea."
    },
    {
     "id": "fvf-2",
@@ -49414,7 +49679,11 @@ window.BANK = {
      "culoarea corpului"
     ],
     "a": 3,
-    "e": "Culoarea nu contează."
+    "e": "Culoarea nu contează.",
+    "g": {
+     "0": "Pe gheață aluneci mai ușor decât pe asfalt, deci natura suprafețelor contează.",
+     "2": "Frecarea statică maximă e puțin mai mare decât cea la alunecare, deci starea corpului contează."
+    }
    },
    {
     "id": "fvf-3",
@@ -49423,7 +49692,11 @@ window.BANK = {
     "t": "num",
     "q": "Un dinamometru orizontal indică 12 N în timp ce trage uniform un corp. Cât este frecarea, în N?",
     "a": 12,
-    "e": "R = 0."
+    "e": "Mișcarea e uniformă, deci rezultanta e zero: frecarea = tracțiunea = 12 N.",
+    "g": {
+     "0": "Zero este rezultanta, nu frecarea. Corpul merge uniform tocmai pentru că frecarea anulează tracțiunea.",
+     "24": "Ai adunat tracțiunea cu frecarea. Mișcarea e uniformă, deci cele două sunt egale."
+    }
    },
    {
     "id": "fvf-4",
@@ -49432,7 +49705,11 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 5 kg are μ = 0,3 (g = 10 N/kg). Cât este Ff la alunecare, în N?",
     "a": 15,
-    "e": "N = 50; Ff = 15 N."
+    "e": "N = 50; Ff = 15 N.",
+    "g": {
+     "1.5": "Ai înmulțit μ cu masa. Frecarea depinde de apăsare: află întâi N = m · g.",
+     "50": "50 N este apăsarea normală. Mai ai un pas: înmulțește cu μ."
+    }
    },
    {
     "id": "fvf-5",
@@ -49474,7 +49751,10 @@ window.BANK = {
      "rigla"
     ],
     "a": 1,
-    "e": "Dinamometrul."
+    "e": "Dinamometrul.",
+    "g": {
+     "3": "Rigla măsoară lungimi. Pentru forță ai nevoie de un resort gradat în newtoni."
+    }
    },
    {
     "id": "fvf-8",
@@ -49506,7 +49786,11 @@ window.BANK = {
      "permanent"
     ],
     "a": 1,
-    "e": "Exemplu: creionul pus pe vârf."
+    "e": "Exemplu: creionul pus pe vârf.",
+    "g": {
+     "0": "Stabil înseamnă că revine singur, ca o lustră împinsă ușor.",
+     "2": "Indiferent înseamnă că rămâne în noua poziție, ca o bilă pe masă."
+    }
    },
    {
     "id": "fe-m2",
@@ -49530,7 +49814,10 @@ window.BANK = {
      "stabil"
     ],
     "a": 3,
-    "e": "Echilibrul stabil corespunde energiei potențiale minime."
+    "e": "Echilibrul stabil corespunde energiei potențiale minime.",
+    "g": {
+     "2": "Instabil e la energie maximă, ca bila din vârful unei cupole."
+    }
    },
    {
     "id": "fe-m4",
@@ -49554,7 +49841,10 @@ window.BANK = {
      "pentru că scobitoarea e lipicioasă"
     ],
     "a": 1,
-    "e": "Mânerele grele coboară centrul de greutate sub vârful scobitorii."
+    "e": "Mânerele grele coboară centrul de greutate sub vârful scobitorii.",
+    "g": {
+     "0": "Nu greutatea mică le ține, ci locul centrului de greutate: mânerele atârnă în jos."
+    }
    },
    {
     "id": "fe-1",
@@ -49569,7 +49859,10 @@ window.BANK = {
      "maximă"
     ],
     "a": 2,
-    "e": "Poziția cu energie potențială minimă este echilibrul stabil."
+    "e": "Poziția cu energie potențială minimă este echilibrul stabil.",
+    "g": {
+     "3": "Corpurile coboară singure, nu urcă. Jos, energia potențială e mai mică."
+    }
    },
    {
     "id": "fe-2",
@@ -49606,7 +49899,11 @@ window.BANK = {
      "în niciunul"
     ],
     "a": 1,
-    "e": "În echilibrul instabil centrul de greutate e cel mai sus."
+    "e": "În echilibrul instabil centrul de greutate e cel mai sus.",
+    "g": {
+     "0": "Stabil e la energie minimă, ca bila de pe fundul unui castron.",
+     "2": "La echilibrul indiferent energia rămâne aceeași oriunde ai muta corpul."
+    }
    },
    {
     "id": "fe-4",
@@ -49615,7 +49912,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gimnasta care stă în echilibru pe paralele este în echilibru stabil.",
     "a": false,
-    "e": "Este un exemplu de echilibru instabil din manual: orice abatere trebuie corectată de gimnastă, altfel cade."
+    "e": "Este un exemplu de echilibru instabil din manual: orice abatere trebuie corectată de gimnastă, altfel cade.",
+    "g": "Stă, dar trebuie să se corecteze mereu. La echilibrul stabil, corpul revine singur."
    },
    {
     "id": "fe-5",
@@ -49630,7 +49928,10 @@ window.BANK = {
      "oricare"
     ],
     "a": 0,
-    "e": "Jos, energia potențială este minimă."
+    "e": "Jos, energia potențială este minimă.",
+    "g": {
+     "1": "Cu greutatea sus ar sta doar o clipă, apoi ar cădea: e echilibru instabil."
+    }
    },
    {
     "id": "fe-6",
@@ -49654,7 +49955,11 @@ window.BANK = {
      "se ridică"
     ],
     "a": 1,
-    "e": "Echilibru instabil: energia potențială era maximă, iar bila coboară spre energie mai mică."
+    "e": "Echilibru instabil: energia potențială era maximă, iar bila coboară spre energie mai mică.",
+    "g": {
+     "0": "Ar reveni dacă ar fi pe fundul castronului. Pe vârf, orice atingere o duce la vale.",
+     "2": "Ar rămâne dacă ar fi pe o masă dreaptă. Pe vârf, orice atingere o duce la vale."
+    }
    }
   ],
   "unit": "fizica-7-u4"
@@ -49697,7 +50002,12 @@ window.BANK = {
     "t": "num",
     "q": "O ladă de 80 kg este ridicată uniform cu un scripete fix cu randamentul de 80% (g = 10 N/kg). Cu ce forță se trage, în newtoni?",
     "a": 1000,
-    "e": "η = R / Fa → Fa = 800 / 0,8 = 1 000 N."
+    "e": "η = R / Fa → Fa = 800 / 0,8 = 1 000 N.",
+    "g": {
+     "640": "Ai înmulțit cu randamentul. Din cauza frecărilor tragi mai tare decât greutatea, deci împarte.",
+     "100": "Ai folosit masa în loc de greutate. Află întâi G = m · g.",
+     "800": "800 N ar fi fără frecări. Randamentul de 80% cere o forță mai mare."
+    }
    },
    {
     "id": "fx-m3",
@@ -49721,7 +50031,11 @@ window.BANK = {
      "v = 0"
     ],
     "a": 2,
-    "e": "Trebuie îndeplinite ambele condiții."
+    "e": "Trebuie îndeplinite ambele condiții.",
+    "g": {
+     "0": "R = 0 oprește doar translația. Corpul s-ar putea încă roti.",
+     "1": "M = 0 oprește doar rotația. Corpul s-ar putea încă deplasa."
+    }
    },
    {
     "id": "fx-2",
@@ -49736,7 +50050,11 @@ window.BANK = {
      "III, I, II"
     ],
     "a": 1,
-    "e": "Penseta: forța activă la mijloc (III); roaba: rezistența la mijloc (II); foarfeca: sprijinul la mijloc (I)."
+    "e": "Penseta: forța activă la mijloc (III); roaba: rezistența la mijloc (II); foarfeca: sprijinul la mijloc (I).",
+    "g": {
+     "0": "Ai pus genurile în ordine, dar întrebarea le cere pentru obiecte: ce e la mijloc la pensetă?",
+     "2": "La pensetă apeși la mijloc, între capătul unit și obiect: forța activă e la mijloc."
+    }
    },
    {
     "id": "fx-3",
@@ -49745,7 +50063,10 @@ window.BANK = {
     "t": "num",
     "q": "O forță de 40 N acționează perpendicular pe o ușă, la 0,8 m de balamale. Cât este momentul forței, în N · m?",
     "a": 32,
-    "e": "M = F · b = 40 · 0,8 = 32 N · m."
+    "e": "M = F · b = 40 · 0,8 = 32 N · m.",
+    "g": {
+     "50": "Ai împărțit. Momentul este forța înmulțită cu brațul."
+    }
    },
    {
     "id": "fx-4",
@@ -49754,7 +50075,7 @@ window.BANK = {
     "t": "tf",
     "q": "La un scripete mobil ideal, deplasarea forței active este de două ori mai mare decât deplasarea forței rezistente.",
     "a": true,
-    "e": "da = 2 · dr."
+    "e": "Firul are două ramuri care se scurtează: da = 2 · dr, iar forța e jumătate."
    },
    {
     "id": "fx-5",
@@ -49769,7 +50090,11 @@ window.BANK = {
      "în afara corpului"
     ],
     "a": 1,
-    "e": "Când îl deviezi, greutatea îl readuce, iar energia potențială este minimă jos."
+    "e": "Când îl deviezi, greutatea îl readuce, iar energia potențială este minimă jos.",
+    "g": {
+     "0": "Deasupra, o mică atingere îl face să se întoarcă. Așa e echilibrul instabil.",
+     "2": "Chiar în punctul de suspensie, corpul rămâne cum îl lași: echilibru indiferent."
+    }
    },
    {
     "id": "fx-6",
@@ -49778,7 +50103,11 @@ window.BANK = {
     "t": "num",
     "q": "Pe o pârghie de genul I, o piatră de 900 N are brațul de 0,3 m. Ce forță trebuie aplicată la un braț de 1,8 m, în newtoni?",
     "a": 150,
-    "e": "Fa = R · bR / bF = 900 · 0,3 / 1,8 = 150 N."
+    "e": "Fa = R · bR / bF = 900 · 0,3 / 1,8 = 150 N.",
+    "g": {
+     "5400": "Ai inversat brațele. Pe brațul lung ai nevoie de o forță mai mică decât greutatea.",
+     "270": "270 N · m este momentul pietrei. Mai împarte la brațul forței tale."
+    }
    },
    {
     "id": "fx-7",
@@ -49787,7 +50116,8 @@ window.BANK = {
     "t": "tf",
     "q": "Corpurile tind de la sine spre poziția cu energie potențială maximă.",
     "a": false,
-    "e": "Tind spre energia potențială minimă, adică spre echilibrul stabil."
+    "e": "Tind spre energia potențială minimă, adică spre echilibrul stabil.",
+    "g": "O bilă se rostogolește singură la vale, nu la deal. Jos, energia potențială e mai mică."
    },
    {
     "id": "fx-8",
@@ -49802,7 +50132,10 @@ window.BANK = {
      "centrul de greutate e jos"
     ],
     "a": 0,
-    "e": "Atunci momentul greutății nu mai poate fi echilibrat de momentele normalelor."
+    "e": "Atunci momentul greutății nu mai poate fi echilibrat de momentele normalelor.",
+    "g": {
+     "3": "Cu centrul de greutate jos, camionul e mai stabil, nu mai ușor de răsturnat."
+    }
    }
   ],
   "unit": "fizica-7-u4"
@@ -49819,7 +50152,7 @@ window.BANK = {
     "t": "tf",
     "q": "La reflexia undei, unghiul de incidență este egal cu unghiul de reflexie.",
     "a": true,
-    "e": "i = r."
+    "e": "Unda se întoarce sub același unghi sub care a venit: i = r."
    },
    {
     "id": "fye-m2",
@@ -49834,7 +50167,10 @@ window.BANK = {
      "mărirea frecvenței"
     ],
     "a": 0,
-    "e": "Fenomenul apare la suprafața de separare dintre două medii."
+    "e": "Fenomenul apare la suprafața de separare dintre două medii.",
+    "g": {
+     "1": "Trecerea în alt mediu este refracția. La reflexie, unda se întoarce."
+    }
    },
    {
     "id": "fye-m3",
@@ -49849,7 +50185,10 @@ window.BANK = {
      "oricând"
     ],
     "a": 1,
-    "e": "t > 0,1 s."
+    "e": "Urechea separă două sunete doar dacă între ele trec mai mult de 0,1 s.",
+    "g": {
+     "0": "Sub 0,1 s, urechea nu separă cele două sunete: apare reverberația."
+    }
    },
    {
     "id": "fye-m4",
@@ -49858,7 +50197,11 @@ window.BANK = {
     "t": "num",
     "q": "Un ecou se aude după 1 s. La ce distanță e obstacolul, în metri? (c = 340 m/s)",
     "a": 170,
-    "e": "d = c · t / 2 = 340 · 1 / 2 = 170 m."
+    "e": "d = c · t / 2 = 340 · 1 / 2 = 170 m.",
+    "g": {
+     "340": "340 m este drumul dus-întors. Obstacolul e la jumătate.",
+     "680": "Ai înmulțit cu 2. Sunetul merge dus-întors, deci drumul se împarte la 2."
+    }
    },
    {
     "id": "fye-m5",
@@ -49873,7 +50216,10 @@ window.BANK = {
      "dinamometrul"
     ],
     "a": 1,
-    "e": "Sonarul."
+    "e": "Sonarul trimite ultrasunete spre fund și măsoară timpul până la ecou.",
+    "g": {
+     "2": "Barometrul măsoară presiunea atmosferică. Aici se ascultă ecoul ultrasunetelor."
+    }
    },
    {
     "id": "fye-m6",
@@ -49891,7 +50237,8 @@ window.BANK = {
     "t": "tf",
     "q": "Reverberația apare când timpul de întoarcere al sunetului este mai mic de 0,1 s.",
     "a": true,
-    "e": "Sunetul reflectat se amestecă cu cel inițial."
+    "e": "Sunetul reflectat se amestecă cu cel inițial.",
+    "g": "Peste 0,1 s auzi ecoul separat. Sub 0,1 s, sunetele se amestecă: aceasta e reverberația."
    },
    {
     "id": "fye-2",
@@ -49922,7 +50269,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este distanța minimă, în metri, pentru care auzi ecoul în aer? (c = 340 m/s, t = 0,1 s)",
     "a": 17,
-    "e": "d = c · t / 2 = 340 · 0,1 / 2 = 17 m."
+    "e": "d = c · t / 2 = 340 · 0,1 / 2 = 17 m.",
+    "g": {
+     "34": "34 m este drumul dus-întors. Obstacolul e la jumătate.",
+     "3400": "Ai împărțit la timp. Drumul este viteza înmulțită cu timpul.",
+     "1700": "Ai împărțit la timp. Drumul este viteza înmulțită cu timpul."
+    }
    },
    {
     "id": "fye-4",
@@ -49937,7 +50289,10 @@ window.BANK = {
      "viteza crește"
     ],
     "a": 0,
-    "e": "Obstacolul absoarbe o parte din energia undei."
+    "e": "Obstacolul absoarbe o parte din energia undei.",
+    "g": {
+     "2": "Frecvența rămâne aceeași: recunoști cuvintele la fel de bine. Se pierde energie."
+    }
    },
    {
     "id": "fye-5",
@@ -49946,7 +50301,12 @@ window.BANK = {
     "t": "num",
     "q": "Ecoul unui sonar se întoarce după 2 s. Viteza sunetului în apă e 1 500 m/s. Care este adâncimea, în metri?",
     "a": 1500,
-    "e": "Drumul dus-întors: 1 500 · 2 = 3 000 m; adâncimea: 1 500 m."
+    "e": "Drumul dus-întors: 1 500 · 2 = 3 000 m; adâncimea: 1 500 m.",
+    "g": {
+     "3000": "3 000 m este drumul dus-întors. Fundul mării e la jumătate.",
+     "750": "Ai împărțit la timp. Drumul este viteza înmulțită cu timpul.",
+     "375": "Ai împărțit la timp. Drumul este viteza înmulțită cu timpul."
+    }
    },
    {
     "id": "fye-6",
@@ -50002,7 +50362,10 @@ window.BANK = {
      "o masă"
     ],
     "a": 1,
-    "e": "Energia măsoară capacitatea de a efectua lucru mecanic; se exprimă în joule."
+    "e": "Energia măsoară capacitatea de a efectua lucru mecanic; se exprimă în joule.",
+    "g": {
+     "0": "Forța poate transfera energie, dar nu e același lucru: se măsoară în newtoni, nu în jouli."
+    }
    },
    {
     "id": "fwc-m2",
@@ -50011,7 +50374,13 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 4 kg are viteza de 5 m/s. Ce energie cinetică are, în jouli?",
     "a": 50,
-    "e": "Ec = 4 · 25 / 2 = 50 J."
+    "e": "Ec = 4 · 25 / 2 = 50 J.",
+    "g": {
+     "100": "Ai uitat să împarți la 2. Formula este Ec = m · v² / 2.",
+     "10": "Ai uitat să ridici viteza la pătrat. Formula este Ec = m · v² / 2.",
+     "20": "Lipsesc doi pași: viteza la pătrat și împărțirea la 2. Formula este Ec = m · v² / 2.",
+     "200": "Ai ridicat la pătrat și masa. Doar viteza e la pătrat."
+    }
    },
    {
     "id": "fwc-m3",
@@ -50020,7 +50389,11 @@ window.BANK = {
     "t": "num",
     "q": "Viteza unui corp se triplează. De câte ori crește energia lui cinetică?",
     "a": 9,
-    "e": "Ec depinde de v²: 3² = 9."
+    "e": "Ec depinde de v²: 3² = 9.",
+    "g": {
+     "3": "Energia cinetică depinde de viteza la pătrat, deci crește mai mult decât viteza.",
+     "6": "La pătrat înseamnă 3 înmulțit cu 3, nu 3 înmulțit cu 2."
+    }
    },
    {
     "id": "fwc-m4",
@@ -50029,7 +50402,12 @@ window.BANK = {
     "t": "num",
     "q": "Un autobuz merge cu 72 km/h. Cât este viteza în m/s?",
     "a": 20,
-    "e": "72 / 3,6 = 20 m/s."
+    "e": "72 / 3,6 = 20 m/s.",
+    "g": {
+     "259.2": "Ai înmulțit cu 3,6. Din km/h în m/s numărul scade, deci împarte.",
+     "72000": "Ai transformat kilometrii în metri. Mai împarte la cele 3 600 de secunde dintr-o oră.",
+     "1.2": "Ai împărțit la 60. O oră are 3 600 de secunde: împarte viteza la 3,6."
+    }
    },
    {
     "id": "fwc-m5",
@@ -50038,7 +50416,11 @@ window.BANK = {
     "t": "num",
     "q": "Forța rezultantă efectuează 500 J asupra unui corp aflat inițial în repaus. Ce energie cinetică are corpul la final, în jouli?",
     "a": 500,
-    "e": "ΔEc = L total = 500 J; Ec inițială = 0, deci Ec finală = 500 J."
+    "e": "ΔEc = L total = 500 J; Ec inițială = 0, deci Ec finală = 500 J.",
+    "g": {
+     "250": "Ai împărțit la 2, ca în formula lui Ec. Aici lucrul mecanic e chiar energia câștigată.",
+     "0": "Zero este energia de la început. Lucrul mecanic al rezultantei i se adaugă corpului ca energie."
+    }
    },
    {
     "id": "fwc-m6",
@@ -50056,7 +50438,12 @@ window.BANK = {
     "t": "num",
     "q": "O minge de 0,1 kg se mișcă cu 20 m/s. Ce energie cinetică are, în jouli?",
     "a": 20,
-    "e": "Ec = 0,1 · 400 / 2 = 20 J."
+    "e": "Ec = 0,1 · 400 / 2 = 20 J.",
+    "g": {
+     "40": "Ai uitat să împarți la 2. Formula este Ec = m · v² / 2.",
+     "1": "Ai uitat să ridici viteza la pătrat. Formula este Ec = m · v² / 2.",
+     "2": "Lipsesc doi pași: viteza la pătrat și împărțirea la 2. Formula este Ec = m · v² / 2."
+    }
    },
    {
     "id": "fwc-2",
@@ -50065,7 +50452,12 @@ window.BANK = {
     "t": "num",
     "q": "O mașină de 1 500 kg merge cu 20 m/s. Ce energie cinetică are, în jouli?",
     "a": 300000,
-    "e": "Ec = 1 500 · 400 / 2 = 300 000 J."
+    "e": "Ec = 1 500 · 400 / 2 = 300 000 J.",
+    "g": {
+     "600000": "Ai uitat să împarți la 2. Formula este Ec = m · v² / 2.",
+     "15000": "Ai uitat să ridici viteza la pătrat. Formula este Ec = m · v² / 2.",
+     "30000": "Lipsesc doi pași: viteza la pătrat și împărțirea la 2. Formula este Ec = m · v² / 2."
+    }
    },
    {
     "id": "fwc-3",
@@ -50080,7 +50472,10 @@ window.BANK = {
      "rămâne la fel"
     ],
     "a": 1,
-    "e": "Ec ~ v²."
+    "e": "Ec depinde de v²: viteza de 2 ori mai mare dă 2² = 4 ori mai multă energie.",
+    "g": {
+     "0": "Ec depinde de viteza la pătrat, deci crește mai mult decât viteza: 2 · 2."
+    }
    },
    {
     "id": "fwc-4",
@@ -50089,7 +50484,8 @@ window.BANK = {
     "t": "tf",
     "q": "Energia cinetică este o mărime vectorială.",
     "a": false,
-    "e": "Corect: energia cinetică este o mărime scalară; depinde de mărimea vitezei, nu de direcție și sens."
+    "e": "Corect: energia cinetică este o mărime scalară; depinde de mărimea vitezei, nu de direcție și sens.",
+    "g": "Viteza are direcție, dar în Ec intră doar mărimea ei la pătrat. Rămâne un număr cu unitate."
    },
    {
     "id": "fwc-5",
@@ -50098,7 +50494,12 @@ window.BANK = {
     "t": "num",
     "q": "Un autoturism de 900 kg merge cu 10 m/s și frânează până la oprire cu o forță de 3 000 N. Pe ce distanță se oprește, în metri?",
     "a": 15,
-    "e": "Ec = 900 · 100 / 2 = 45 000 J = F · d → d = 45 000 / 3 000 = 15 m."
+    "e": "Ec = 900 · 100 / 2 = 45 000 J = F · d → d = 45 000 / 3 000 = 15 m.",
+    "g": {
+     "30": "Ai uitat împărțirea la 2 din Ec = m · v² / 2.",
+     "1.5": "Ai uitat să ridici viteza la pătrat în Ec = m · v² / 2.",
+     "45000": "45 000 J este energia pe care trebuie s-o consume frâna. Mai împarte la forța de frânare."
+    }
    },
    {
     "id": "fwc-6",
@@ -50138,7 +50539,14 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 8 kg are energia cinetică de 1 600 J. Cât este viteza lui, în m/s?",
     "a": 20,
-    "e": "1 600 = 8 · v² / 2 = 4 · v², deci v² = 400 și v = 20 m/s."
+    "e": "1 600 = 8 · v² / 2 = 4 · v², deci v² = 400 și v = 20 m/s.",
+    "g": {
+     "400": "400 este v². Mai ai un pas: rădăcina pătrată.",
+     "14.1": "Ai uitat de 2 din formulă: din Ec = m · v² / 2 iese v² = 2 · Ec / m.",
+     "14.14": "Ai uitat de 2 din formulă: din Ec = m · v² / 2 iese v² = 2 · Ec / m.",
+     "14": "Ai uitat de 2 din formulă: din Ec = m · v² / 2 iese v² = 2 · Ec / m.",
+     "200": "Ai împărțit energia la masă. Din Ec = m · v² / 2 mai rămân doi pași: ori 2, apoi rădăcina pătrată."
+    }
    }
   ],
   "unit": "fizica-7-u3"
@@ -50161,7 +50569,10 @@ window.BANK = {
      "elastică"
     ],
     "a": 1,
-    "e": "Prin ardere, energia chimică se transformă în energie termică."
+    "e": "Prin ardere, energia chimică se transformă în energie termică.",
+    "g": {
+     "0": "Cinetică are un corp care se mișcă. Combustibilul stă în rezervor și tot are energie."
+    }
    },
    {
     "id": "fwe-m2",
@@ -50170,7 +50581,8 @@ window.BANK = {
     "t": "tf",
     "q": "Energia poate fi creată sau distrusă, la fel ca banii.",
     "a": false,
-    "e": "Corect: energia nu se creează și nu se distruge; doar se transformă sau se transferă."
+    "e": "Corect: energia nu se creează și nu se distruge; doar se transformă sau se transferă.",
+    "g": "Când energia pare că dispare, ea s-a transformat, de exemplu în căldură."
    },
    {
     "id": "fwe-m3",
@@ -50179,7 +50591,11 @@ window.BANK = {
     "t": "num",
     "q": "Ec = 50 J și Ep = 30 J. Cât este energia mecanică, în jouli?",
     "a": 80,
-    "e": "E = Ec + Ep = 80 J."
+    "e": "E = Ec + Ep = 80 J.",
+    "g": {
+     "20": "Ai scăzut. Energia mecanică este suma celor două energii.",
+     "1500": "Ai înmulțit. Energia mecanică este suma celor două energii."
+    }
    },
    {
     "id": "fwe-m4",
@@ -50188,7 +50604,14 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 1 kg se află la 4 m față de sol și are viteza 6 m/s. Ce energie mecanică are, în jouli? (g = 10 m/s²)",
     "a": 58,
-    "e": "Ep = 1 · 10 · 4 = 40 J; Ec = 1 · 36 / 2 = 18 J; E = 58 J."
+    "e": "Ep = 1 · 10 · 4 = 40 J; Ec = 1 · 36 / 2 = 18 J; E = 58 J.",
+    "g": {
+     "76": "La energia cinetică ai uitat să împarți la 2.",
+     "43": "La energia cinetică ai uitat să ridici viteza la pătrat.",
+     "40": "40 J este doar energia potențială. Corpul se și mișcă: adaugă energia cinetică.",
+     "18": "18 J este doar energia cinetică. Corpul e și la înălțime: adaugă energia potențială.",
+     "22": "Ai scăzut. Energia mecanică este suma celor două energii."
+    }
    },
    {
     "id": "fwe-m5",
@@ -50203,7 +50626,10 @@ window.BANK = {
      "infinită"
     ],
     "a": 2,
-    "e": "Ec = 0 și Ep = 0."
+    "e": "Ec = 0 și Ep = 0.",
+    "g": {
+     "0": "Nu se mișcă, deci Ec = 0. E la nivelul zero, deci și Ep = 0."
+    }
    },
    {
     "id": "fwe-1",
@@ -50212,7 +50638,14 @@ window.BANK = {
     "t": "num",
     "q": "O minge de 1 kg se află la 20 m deasupra solului și are viteza de 10 m/s. Ce energie mecanică are, în jouli? (g = 10 m/s²)",
     "a": 250,
-    "e": "Ep = 1 · 10 · 20 = 200 J; Ec = 1 · 100 / 2 = 50 J; E = 250 J."
+    "e": "Ep = 1 · 10 · 20 = 200 J; Ec = 1 · 100 / 2 = 50 J; E = 250 J.",
+    "g": {
+     "300": "La energia cinetică ai uitat să împarți la 2.",
+     "205": "La energia cinetică ai uitat să ridici viteza la pătrat.",
+     "200": "200 J este doar energia potențială. Mingea se și mișcă: adaugă energia cinetică.",
+     "50": "50 J este doar energia cinetică. Mingea e și la înălțime: adaugă energia potențială.",
+     "150": "Ai scăzut. Energia mecanică este suma celor două energii."
+    }
    },
    {
     "id": "fwe-2",
@@ -50221,7 +50654,14 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 2 kg se află la 2 m față de sol și are viteza de 3 m/s. Energia lui mecanică este de câți jouli? (g = 10 m/s²)",
     "a": 49,
-    "e": "Ep = 2 · 10 · 2 = 40 J; Ec = 2 · 9 / 2 = 9 J; E = 49 J."
+    "e": "Ep = 2 · 10 · 2 = 40 J; Ec = 2 · 9 / 2 = 9 J; E = 49 J.",
+    "g": {
+     "58": "La energia cinetică ai uitat să împarți la 2.",
+     "43": "La energia cinetică ai uitat să ridici viteza la pătrat.",
+     "40": "40 J este doar energia potențială. Corpul se și mișcă: adaugă energia cinetică.",
+     "9": "9 J este doar energia cinetică. Corpul e și la înălțime: adaugă energia potențială.",
+     "31": "Ai scăzut. Energia mecanică este suma celor două energii."
+    }
    },
    {
     "id": "fwe-3",
@@ -50236,7 +50676,10 @@ window.BANK = {
      "Ec / Ep"
     ],
     "a": 1,
-    "e": "E = Ec + Ep."
+    "e": "E = Ec + Ep: energia mișcării plus energia poziției.",
+    "g": {
+     "0": "Cele două forme se adună: un corp poate avea și viteză, și înălțime."
+    }
    },
    {
     "id": "fwe-4",
@@ -50276,7 +50719,10 @@ window.BANK = {
     "t": "num",
     "q": "Energia mecanică a unui corp este 250 J, iar energia cinetică este 90 J. Cât este energia potențială, în jouli?",
     "a": 160,
-    "e": "Ep = E − Ec = 250 − 90 = 160 J."
+    "e": "Ep = E − Ec = 250 − 90 = 160 J.",
+    "g": {
+     "340": "Ai adunat. 250 J e deja totalul, deci scade partea cunoscută."
+    }
    },
    {
     "id": "fwe-7",
@@ -50291,7 +50737,11 @@ window.BANK = {
      "energia chimică"
     ],
     "a": 3,
-    "e": "Energia mecanică cuprinde cinetica și cele două forme de potențială."
+    "e": "Energia mecanică cuprinde cinetica și cele două forme de potențială.",
+    "g": {
+     "1": "Un corp ridicat are energie mecanică potențială. Caută energia din combustibili și baterii.",
+     "2": "Un resort întins are energie mecanică potențială. Caută energia din combustibili și baterii."
+    }
    },
    {
     "id": "fwe-8",
@@ -50317,7 +50767,10 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 2 kg se află la 5 m față de sol (nivelul zero). Ce energie potențială gravitațională are, în jouli? (g = 10 m/s²)",
     "a": 100,
-    "e": "Ep = 2 · 10 · 5 = 100 J."
+    "e": "Ep = 2 · 10 · 5 = 100 J.",
+    "g": {
+     "10": "Ai uitat de g. Energia potențială este m · g · h, cu g = 10 m/s²."
+    }
    },
    {
     "id": "fwd-m2",
@@ -50332,7 +50785,11 @@ window.BANK = {
      "Pa"
     ],
     "a": 2,
-    "e": "Energia se măsoară în joule."
+    "e": "Energia se măsoară în joule.",
+    "g": {
+     "0": "Newtonul e pentru forță. Energia înseamnă forță înmulțită cu distanță.",
+     "1": "Wattul e pentru putere, adică energie pe secundă."
+    }
    },
    {
     "id": "fwd-m3",
@@ -50350,7 +50807,13 @@ window.BANK = {
     "t": "num",
     "q": "Un raft e la 3 m deasupra podelei, iar nivelul zero este masa, la 1 m deasupra podelei. O carte de 4 kg e pe raft. Ce Ep are, în jouli? (g = 10 m/s²)",
     "a": 80,
-    "e": "Față de nivelul zero, h = 3 − 1 = 2 m; Ep = 4 · 10 · 2 = 80 J."
+    "e": "Față de nivelul zero, h = 3 − 1 = 2 m; Ep = 4 · 10 · 2 = 80 J.",
+    "g": {
+     "120": "Ai măsurat înălțimea de la podea. Nivelul zero e masa, deci pornește de la ea.",
+     "40": "Ai folosit înălțimea mesei. Contează cât e de la masă până la raft.",
+     "160": "Ai adunat înălțimile. Raftul e deasupra mesei, deci scade: 3 m minus 1 m.",
+     "8": "Ai uitat de g. Energia potențială este m · g · h, cu g = 10 m/s²."
+    }
    },
    {
     "id": "fwd-m5",
@@ -50359,7 +50822,12 @@ window.BANK = {
     "t": "num",
     "q": "Un resort cu k = 200 N/m e comprimat cu 0,1 m. Ce energie elastică are, în jouli?",
     "a": 1,
-    "e": "Epe = 200 · 0,01 / 2 = 1 J."
+    "e": "Epe = 200 · 0,01 / 2 = 1 J.",
+    "g": {
+     "2": "Ai uitat să împarți la 2 în formula energiei elastice.",
+     "10": "Ai uitat să ridici comprimarea la pătrat în formula energiei elastice.",
+     "20": "20 N este forța elastică. Energia elastică este k · Δl² / 2."
+    }
    },
    {
     "id": "fwd-m6",
@@ -50368,7 +50836,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă alungirea unui resort se dublează, energia lui potențială elastică se dublează.",
     "a": false,
-    "e": "Corect: Epe depinde de Δl², deci se împătrește."
+    "e": "Corect: Epe depinde de Δl², deci se împătrește.",
+    "g": "Energia elastică depinde de alungire la pătrat: 2 · 2 = 4, deci nu doar se dublează."
    },
    {
     "id": "fwd-1",
@@ -50377,7 +50846,11 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 0,4 kg are Ep = 40 J față de sol. La ce înălțime se află, în metri? (g = 10 m/s²)",
     "a": 10,
-    "e": "h = Ep / (m · g) = 40 / (0,4 · 10) = 10 m."
+    "e": "h = Ep / (m · g) = 40 / (0,4 · 10) = 10 m.",
+    "g": {
+     "100": "Ai uitat de g. Din Ep = m · g · h, împarți energia la greutate, nu la masă.",
+     "160": "Ai înmulțit. Din Ep = m · g · h, înălțimea se află împărțind energia la greutate."
+    }
    },
    {
     "id": "fwd-2",
@@ -50386,7 +50859,11 @@ window.BANK = {
     "t": "num",
     "q": "Un elev de 60 kg urcă 3 m pe scări. Cu cât crește energia lui potențială, în jouli? (g = 10 m/s²)",
     "a": 1800,
-    "e": "ΔEp = m · g · Δh = 60 · 10 · 3 = 1 800 J."
+    "e": "ΔEp = m · g · Δh = 60 · 10 · 3 = 1 800 J.",
+    "g": {
+     "180": "Ai uitat de g. Energia potențială este m · g · h, cu g = 10 m/s².",
+     "600": "600 N este greutatea. Mai ai un pas: înmulțește cu înălțimea urcată."
+    }
    },
    {
     "id": "fwd-3",
@@ -50395,7 +50872,10 @@ window.BANK = {
     "t": "num",
     "q": "Un resort alungit cu 2 cm are Epe = 40 J. Ce energie are alungit cu 4 cm, în jouli?",
     "a": 160,
-    "e": "Δl dublu → Epe de 4 ori mai mare: 4 · 40 = 160 J."
+    "e": "Δl dublu → Epe de 4 ori mai mare: 4 · 40 = 160 J.",
+    "g": {
+     "80": "Ai dublat energia. Ea depinde de alungirea la pătrat, deci crește mai mult decât alungirea."
+    }
    },
    {
     "id": "fwd-4",
@@ -50404,7 +50884,8 @@ window.BANK = {
     "t": "tf",
     "q": "Energia potențială gravitațională poate fi negativă dacă nivelul zero e ales deasupra corpului.",
     "a": true,
-    "e": "Atunci h − z < 0, deci Ep < 0."
+    "e": "Atunci h − z < 0, deci Ep < 0.",
+    "g": "Poate: dacă nivelul zero e la etaj, un corp de la parter e sub zero."
    },
    {
     "id": "fwd-5",
@@ -50435,7 +50916,13 @@ window.BANK = {
     "t": "num",
     "q": "Un resort cu k = 800 N/m e alungit cu 5 cm. Ce energie potențială elastică are, în jouli?",
     "a": 1,
-    "e": "Δl = 0,05 m; Epe = 800 · 0,0025 / 2 = 1 J."
+    "e": "Δl = 0,05 m; Epe = 800 · 0,0025 / 2 = 1 J.",
+    "g": {
+     "2": "Ai uitat să împarți la 2 în formula energiei elastice.",
+     "20": "Ai uitat să ridici alungirea la pătrat în formula energiei elastice.",
+     "40": "40 N este forța elastică. Energia elastică este k · Δl² / 2.",
+     "10000": "Ai lăsat alungirea în centimetri. Constanta e în N/m, deci 5 cm = 0,05 m."
+    }
    },
    {
     "id": "fwd-7",
@@ -50450,7 +50937,10 @@ window.BANK = {
      "nu se poate ști"
     ],
     "a": 0,
-    "e": "Primul: 1 · 10 · 10 = 100 J. Al doilea: 2 · 10 · 4 = 80 J."
+    "e": "Primul: 1 · 10 · 10 = 100 J. Al doilea: 2 · 10 · 4 = 80 J.",
+    "g": {
+     "1": "Masa e mai mare, dar înălțimea e mult mai mică. Compară produsele m · h."
+    }
    },
    {
     "id": "fwd-8",
@@ -50465,7 +50955,11 @@ window.BANK = {
      "e mereu zero"
     ],
     "a": 1,
-    "e": "Variația este m · g · Δh, aceeași pentru orice nivel zero."
+    "e": "Variația este m · g · Δh, aceeași pentru orice nivel zero.",
+    "g": {
+     "0": "Valorile Ep depind de nivelul zero, dar diferența dintre ele, nu: contează doar cei 4 m coborâți.",
+     "2": "Corpul coboară, deci energia potențială scade: variația e negativă."
+    }
    }
   ],
   "unit": "fizica-7-u3"
@@ -50488,7 +50982,10 @@ window.BANK = {
      "sursele de erori"
     ],
     "a": 1,
-    "e": "Ordinea: temă, materiale, teorie și schiță, mod de lucru, tabel, rezultat, concluzii, surse de erori."
+    "e": "Ordinea: temă, materiale, teorie și schiță, mod de lucru, tabel, rezultat, concluzii, surse de erori.",
+    "g": {
+     "2": "Tabelul se completează cu date măsurate, deci vine după modul de lucru."
+    }
    },
    {
     "id": "fu2-m2",
@@ -50506,7 +51003,11 @@ window.BANK = {
     "t": "num",
     "q": "Un elev măsoară un creion și obține 14,0 cm; 14,2 cm; 13,8 cm. Care este media, în cm?",
     "a": 14,
-    "e": "(14,0 + 14,2 + 13,8) / 3 = 42 / 3 = 14 cm."
+    "e": "(14,0 + 14,2 + 13,8) / 3 = 42 / 3 = 14 cm.",
+    "g": {
+     "42": "42 este suma. Media mai cere un pas: împarte la numărul de măsurători.",
+     "21": "Ai împărțit la 2, dar sunt trei măsurători."
+    }
    },
    {
     "id": "fu2-m4",
@@ -50521,7 +51022,11 @@ window.BANK = {
      "Δx = x / x mediu"
     ],
     "a": 1,
-    "e": "Eroarea este diferența dintre valoare și medie, fără semn."
+    "e": "Eroarea este diferența dintre valoare și medie, fără semn.",
+    "g": {
+     "0": "Ai adunat. Eroarea arată cât de departe e valoarea de medie, deci e o diferență.",
+     "3": "Ai împărțit. Eroarea are aceeași unitate ca mărimea măsurată, deci e o diferență."
+    }
    },
    {
     "id": "fu2-m5",
@@ -50569,7 +51074,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tabelul de date experimentale se completează înaintea modului de lucru.",
     "a": false,
-    "e": "Corect: întâi modul de lucru, apoi tabelul în care notezi datele măsurate."
+    "e": "Corect: întâi modul de lucru, apoi tabelul în care notezi datele măsurate.",
+    "g": "Tabelul primește datele măsurate, iar ele apar abia după ce știi cum lucrezi."
    },
    {
     "id": "fu2-3",
@@ -50578,7 +51084,11 @@ window.BANK = {
     "t": "num",
     "q": "Ai măsurat o durată de patru ori: 10,2 s; 10,4 s; 9,8 s; 9,6 s. Cât este media, în secunde?",
     "a": 10,
-    "e": "(10,2 + 10,4 + 9,8 + 9,6) / 4 = 40 / 4 = 10 s."
+    "e": "(10,2 + 10,4 + 9,8 + 9,6) / 4 = 40 / 4 = 10 s.",
+    "g": {
+     "40": "40 este suma. Media mai cere un pas: împarte la numărul de măsurători.",
+     "20": "Ai împărțit la 2, dar sunt patru măsurători."
+    }
    },
    {
     "id": "fu2-4",
@@ -50593,7 +51103,10 @@ window.BANK = {
      "x = x mediu / Δx mediu"
     ],
     "a": 1,
-    "e": "Se dă media, urmată de eroarea medie."
+    "e": "Se dă media, urmată de eroarea medie.",
+    "g": {
+     "0": "Eroarea nu se înmulțește cu media: arată cu cât poate fi valoarea mai mare sau mai mică."
+    }
    },
    {
     "id": "fu2-5",
@@ -50608,7 +51121,11 @@ window.BANK = {
      "1,2 cm"
     ],
     "a": 1,
-    "e": "(0,1 + 0,1 + 0 + 0,2 + 0,2) / 5 = 0,6 / 5 = 0,12 cm."
+    "e": "(0,1 + 0,1 + 0 + 0,2 + 0,2) / 5 = 0,6 / 5 = 0,12 cm.",
+    "g": {
+     "2": "0,6 este suma erorilor. Media mai cere împărțirea la 5.",
+     "0": "Ai împărțit suma la 10. Sunt 5 măsurători, inclusiv cea cu eroarea 0."
+    }
    },
    {
     "id": "fu2-6",
@@ -50623,7 +51140,10 @@ window.BANK = {
      "nu notezi nimic"
     ],
     "a": 1,
-    "e": "Media mai multor măsurători e mai apropiată de valoarea adevărată."
+    "e": "Media mai multor măsurători e mai apropiată de valoarea adevărată.",
+    "g": {
+     "2": "Cea mai mică valoare poate fi și ea greșită. Media le echilibrează pe toate."
+    }
    },
    {
     "id": "fu2-7",
@@ -50662,7 +51182,11 @@ window.BANK = {
     "t": "num",
     "q": "Greutatea unui corp cu masa de 12 kg (g = 10 N/kg), în N, este:",
     "a": 120,
-    "e": "G = 12 · 10 = 120 N."
+    "e": "G = 12 · 10 = 120 N.",
+    "g": {
+     "1.2": "Ai împărțit la g. Greutatea este masa înmulțită cu g.",
+     "12": "12 este masa, în kilograme. Greutatea, în newtoni, este m · g."
+    }
    },
    {
     "id": "fve-m2",
@@ -50701,7 +51225,10 @@ window.BANK = {
      "tensiunea"
     ],
     "a": 1,
-    "e": "N = −F_apăsare."
+    "e": "Corpul apasă suprafața, iar ea îl împinge înapoi: N = −F_apăsare.",
+    "g": {
+     "0": "Greutatea e atracția Pământului. Apăsării îi răspunde suprafața pe care stă corpul."
+    }
    },
    {
     "id": "fve-m5",
@@ -50716,7 +51243,11 @@ window.BANK = {
      "în jos"
     ],
     "a": 1,
-    "e": "Se opune alunecării."
+    "e": "Frecarea se opune alunecării, deci e îndreptată invers față de viteză.",
+    "g": {
+     "0": "Dacă ar avea sensul vitezei, frecarea ar accelera corpul. Ea îl încetinește.",
+     "2": "Perpendiculară pe suprafață este normala. Frecarea e de-a lungul suprafeței."
+    }
    },
    {
     "id": "fve-m6",
@@ -50725,7 +51256,12 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 20 kg alunecă pe o suprafață orizontală cu μ = 0,25 (g = 10 N/kg). Forța de frecare, în N:",
     "a": 50,
-    "e": "N = 200 N; Ff = 0,25 · 200 = 50 N."
+    "e": "N = 200 N; Ff = 0,25 · 200 = 50 N.",
+    "g": {
+     "5": "Ai înmulțit μ cu masa. Frecarea depinde de apăsare: află întâi N = m · g.",
+     "800": "Ai împărțit la μ. Frecarea e doar o parte din apăsare, deci aici înmulțești.",
+     "200": "200 N este apăsarea normală. Mai ai un pas: înmulțește cu μ."
+    }
    },
    {
     "id": "fve-m7",
@@ -50743,7 +51279,10 @@ window.BANK = {
     "t": "num",
     "q": "Un resort cu k = 100 N/m este alungit cu 0,1 m. Forța elastică, în N:",
     "a": 10,
-    "e": "Fe = 100 · 0,1 = 10 N."
+    "e": "Fe = 100 · 0,1 = 10 N.",
+    "g": {
+     "1000": "Ai împărțit. Forța elastică este k înmulțit cu alungirea."
+    }
    },
    {
     "id": "fve-1",
@@ -50758,7 +51297,11 @@ window.BANK = {
      "kg"
     ],
     "a": 1,
-    "e": "k = Fe / Δℓ, în N/m."
+    "e": "k = Fe / Δℓ, în N/m.",
+    "g": {
+     "0": "N este unitatea forței. Constanta arată câți newtoni trebuie pentru fiecare metru de alungire.",
+     "2": "Ai răsturnat raportul: k este forța împărțită la alungire."
+    }
    },
    {
     "id": "fve-2",
@@ -50782,7 +51325,10 @@ window.BANK = {
      "se măsoară în m"
     ],
     "a": 2,
-    "e": "Este raportul a două forțe: adimensional."
+    "e": "Este raportul a două forțe: adimensional.",
+    "g": {
+     "0": "N e unitatea forței de frecare. Coeficientul e raportul a două forțe, deci newtonii se simplifică."
+    }
    },
    {
     "id": "fve-4",
@@ -50791,7 +51337,12 @@ window.BANK = {
     "t": "num",
     "q": "O piatră de 18 kg alunecă pe gheață cu μ = 0,1 (g = 10 N/kg). Forța de frecare, în N:",
     "a": 18,
-    "e": "N = 180 N; Ff = 18 N."
+    "e": "N = 180 N; Ff = 18 N.",
+    "g": {
+     "1.8": "Ai înmulțit μ cu masa. Frecarea depinde de apăsare: află întâi N = m · g.",
+     "180": "180 N este apăsarea normală. Mai ai un pas: înmulțește cu μ.",
+     "1800": "Ai împărțit la μ. Frecarea e doar o parte din apăsare, deci aici înmulțești."
+    }
    },
    {
     "id": "fve-5",
@@ -50800,7 +51351,12 @@ window.BANK = {
     "t": "num",
     "q": "Un resort are ℓ₀ = 10 cm și k = 50 N/m. Când are 14 cm, forța elastică (în N) este:",
     "a": 2,
-    "e": "Δℓ = 0,04 m; Fe = 2 N."
+    "e": "Δℓ = 0,04 m; Fe = 2 N.",
+    "g": {
+     "200": "Ai lăsat alungirea în centimetri. Constanta e în N/m, deci transformă: 4 cm = 0,04 m.",
+     "7": "Ai folosit toată lungimea resortului. Contează doar cu cât s-a lungit față de 10 cm.",
+     "5": "Ai folosit lungimea inițială. Contează doar cu cât s-a lungit resortul."
+    }
    },
    {
     "id": "fve-6",
@@ -50815,7 +51371,10 @@ window.BANK = {
      "în jos"
     ],
     "a": 1,
-    "e": "Spre interiorul firului."
+    "e": "Spre interiorul firului.",
+    "g": {
+     "0": "Un fir poate doar să tragă de corp, nu să-l împingă. Trage spre el însuși."
+    }
    },
    {
     "id": "fve-7",
@@ -50869,7 +51428,11 @@ window.BANK = {
      "joule"
     ],
     "a": 1,
-    "e": "Newtonul (N)."
+    "e": "Newtonul (N): o greutate de 1 N are cam un corp de 100 g.",
+    "g": {
+     "0": "Kilogramul măsoară masa. Greutatea unui corp de 1 kg e cam 10 unități de forță.",
+     "3": "Joule măsoară lucrul mecanic și energia, nu forța."
+    }
    },
    {
     "id": "fvb-m2",
@@ -50884,7 +51447,10 @@ window.BANK = {
      "rigla"
     ],
     "a": 2,
-    "e": "Dinamometrul."
+    "e": "Dinamometrul.",
+    "g": {
+     "0": "Balanța compară mase. Forța se măsoară cu un instrument care are un resort."
+    }
    },
    {
     "id": "fvb-m3",
@@ -50902,7 +51468,10 @@ window.BANK = {
     "t": "num",
     "q": "O forță de 90 N este reprezentată la scara 1 cm = 30 N. Cât de lungă este săgeata, în cm?",
     "a": 3,
-    "e": "90 : 30 = 3 cm."
+    "e": "90 : 30 = 3 cm.",
+    "g": {
+     "2700": "Ai înmulțit cu scara. Un centimetru ține locul a 30 N: vezi de câte ori intră 30 N în 90 N."
+    }
    },
    {
     "id": "fvb-m5",
@@ -50917,7 +51486,11 @@ window.BANK = {
      "forța cu care împingi o ușă"
     ],
     "a": 2,
-    "e": "Greutatea acționează prin câmp gravitațional."
+    "e": "Greutatea acționează prin câmp gravitațional.",
+    "g": {
+     "0": "Frecarea apare doar între suprafețe care se ating.",
+     "1": "Firul e legat de corp, deci îl atinge: e o forță de contact."
+    }
    },
    {
     "id": "fvb-m6",
@@ -50959,7 +51532,10 @@ window.BANK = {
     "t": "num",
     "q": "Forța de 250 N se desenează la scara 1 cm = 50 N. Câți cm are săgeata?",
     "a": 5,
-    "e": "250 : 50 = 5 cm."
+    "e": "250 : 50 = 5 cm.",
+    "g": {
+     "12500": "Ai înmulțit cu scara. Un centimetru ține locul a 50 N: vezi de câte ori intră 50 N în 250 N."
+    }
    },
    {
     "id": "fvb-4",
@@ -50974,7 +51550,10 @@ window.BANK = {
      "scara"
     ],
     "a": 1,
-    "e": "Sensul."
+    "e": "Mărimea și direcția sunt date ca egale; rămâne sensul, adică încotro e îndreptată săgeata.",
+    "g": {
+     "0": "Mărimea e aceeași, spune enunțul. Diferă încotro trage fiecare."
+    }
    },
    {
     "id": "fvb-5",
@@ -51005,7 +51584,8 @@ window.BANK = {
     "t": "tf",
     "q": "Interacțiunii dintre un copil și geamantanul pe care îl trage îi corespunde o forță de acțiune la distanță.",
     "a": false,
-    "e": "Copilul și geamantanul se ating: forță de contact."
+    "e": "Copilul și geamantanul se ating: forță de contact.",
+    "g": "Se mișcă prin spațiu, dar mâna atinge mânerul tot timpul: e contact."
    },
    {
     "id": "fvb-7",
@@ -51020,7 +51600,11 @@ window.BANK = {
      "N"
     ],
     "a": 1,
-    "e": "Cu F; N este unitatea ei."
+    "e": "Cu F; N este unitatea ei.",
+    "g": {
+     "3": "N este unitatea de măsură, newtonul. Simbolul mărimii e altul.",
+     "0": "Cu m se notează masa. Forța are ca simbol inițiala ei."
+    }
    },
    {
     "id": "fvb-8",
@@ -51029,7 +51613,11 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 300 g are greutatea de aproximativ câți newtoni (g = 10 N/kg)?",
     "a": 3,
-    "e": "m = 0,3 kg; G = 0,3 · 10 = 3 N."
+    "e": "m = 0,3 kg; G = 0,3 · 10 = 3 N.",
+    "g": {
+     "3000": "Ai lăsat masa în grame. Transform-o întâi în kilograme: 300 g = 0,3 kg.",
+     "0.03": "Ai împărțit la g. Greutatea este masa înmulțită cu g."
+    }
    }
   ],
   "unit": "fizica-7-u2"
@@ -51061,7 +51649,10 @@ window.BANK = {
      "inerție"
     ],
     "a": 1,
-    "e": "Sistem de forțe."
+    "e": "Sistem de forțe.",
+    "g": {
+     "0": "Rezultanta e forța care le poate înlocui pe toate. Aici se cere numele grupului de forțe."
+    }
    },
    {
     "id": "fvg-m3",
@@ -51076,7 +51667,11 @@ window.BANK = {
      "e cea mai mică din sistem"
     ],
     "a": 1,
-    "e": "Definiția rezultantei."
+    "e": "Definiția rezultantei.",
+    "g": {
+     "0": "Rezultanta nu anulează forțele, ci le înlocuiește cu una singură.",
+     "2": "Rezultanta poate fi mai mare sau mai mică decât oricare dintre ele. Contează efectul."
+    }
    },
    {
     "id": "fvg-m4",
@@ -51085,7 +51680,10 @@ window.BANK = {
     "t": "num",
     "q": "Două forțe de 30 N și 50 N au același sens și aceeași direcție. Rezultanta (N):",
     "a": 80,
-    "e": "30 + 50 = 80 N."
+    "e": "30 + 50 = 80 N.",
+    "g": {
+     "20": "Ai scăzut forțele. Așa faci când au sensuri opuse; aici trag în același sens."
+    }
    },
    {
     "id": "fvg-m5",
@@ -51103,7 +51701,11 @@ window.BANK = {
     "t": "num",
     "q": "O forță rezultantă de 40 N acționează asupra unui corp de 8 kg. Accelerația (m/s²) este:",
     "a": 5,
-    "e": "a = 40 / 8 = 5 m/s²."
+    "e": "a = 40 / 8 = 5 m/s².",
+    "g": {
+     "320": "Ai înmulțit. Accelerația e mai mică la un corp mai greu, deci împarte forța la masă.",
+     "0.2": "Ai împărțit invers. Accelerația este forța împărțită la masă."
+    }
    },
    {
     "id": "fvg-1",
@@ -51118,7 +51720,11 @@ window.BANK = {
      "sunt perpendiculare"
     ],
     "a": 1,
-    "e": "Același punct de aplicație."
+    "e": "Același punct de aplicație.",
+    "g": {
+     "2": "Pot trage în părți diferite. Concurente înseamnă că pornesc din același loc.",
+     "0": "Mărimile pot fi diferite. Concurente înseamnă că pornesc din același loc."
+    }
    },
    {
     "id": "fvg-2",
@@ -51136,7 +51742,11 @@ window.BANK = {
     "t": "num",
     "q": "Forțele de 12 N și 12 N au sensuri opuse, pe aceeași dreaptă. Rezultanta (N):",
     "a": 0,
-    "e": "Se anulează."
+    "e": "Au aceeași mărime și sensuri opuse: 12 − 12 = 0 N.",
+    "g": {
+     "24": "Ai adunat forțele. Au sensuri opuse, deci se scad.",
+     "12": "Cele două forțe trag la fel de tare, în sensuri opuse. Niciuna nu câștigă."
+    }
    },
    {
     "id": "fvg-4",
@@ -51151,7 +51761,10 @@ window.BANK = {
      "frecării"
     ],
     "a": 1,
-    "e": "Cu ale forței."
+    "e": "a = F / m: accelerația are mereu direcția și sensul rezultantei.",
+    "g": {
+     "0": "O mașină care frânează are accelerația invers față de viteză. Accelerația urmează forța."
+    }
    },
    {
     "id": "fvg-5",
@@ -51191,7 +51804,11 @@ window.BANK = {
     "t": "num",
     "q": "Rezultanta este 60 N, iar masa 12 kg. Accelerația (m/s²):",
     "a": 5,
-    "e": "60 / 12 = 5."
+    "e": "a = F / m = 60 / 12 = 5 m/s².",
+    "g": {
+     "720": "Ai înmulțit. Accelerația e mai mică la un corp mai greu, deci împarte forța la masă.",
+     "0.2": "Ai împărțit invers. Accelerația este forța împărțită la masă."
+    }
    },
    {
     "id": "fvg-8",
@@ -51200,7 +51817,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un corp asupra căruia acționează mai multe forțe se mișcă întotdeauna accelerat.",
     "a": false,
-    "e": "Dacă rezultanta este zero, nu."
+    "e": "Dacă rezultanta este zero, nu.",
+    "g": "Dacă forțele se anulează, corpul stă pe loc sau merge uniform. Gândește-te la cartea de pe masă."
    }
   ],
   "unit": "fizica-7-u2"
@@ -51223,7 +51841,12 @@ window.BANK = {
      "ipotenuză și cateta opusă"
     ],
     "a": 1,
-    "e": "sin α = cateta opusă / ipotenuza."
+    "e": "sin α = cateta opusă / ipotenuza.",
+    "g": {
+     "0": "Ai ales cosinusul: el folosește cateta alăturată unghiului.",
+     "2": "Ai ales tangenta: ea compară cele două catete, fără ipotenuză.",
+     "3": "Ai răsturnat raportul. Sinusul e mereu cel mult 1, deci ipotenuza stă la numitor."
+    }
    },
    {
     "id": "fu3-m2",
@@ -51247,7 +51870,10 @@ window.BANK = {
      "sin α = cos α"
     ],
     "a": 1,
-    "e": "Suma pătratelor sinusului și cosinusului este 1."
+    "e": "Suma pătratelor sinusului și cosinusului este 1.",
+    "g": {
+     "0": "Lipsesc pătratele. La 30°, de exemplu, sin + cos trece de 1."
+    }
    },
    {
     "id": "fu3-m4",
@@ -51256,7 +51882,11 @@ window.BANK = {
     "t": "num",
     "q": "Cât este cos 40° dacă sin 50° ≈ 0,766? Scrie răspunsul înmulțit cu 1000.",
     "a": 766,
-    "e": "cos 40° = sin (90° − 40°) = sin 50° ≈ 0,766."
+    "e": "cos 40° = sin (90° − 40°) = sin 50° ≈ 0,766.",
+    "g": {
+     "0.766": "Valoarea e bună. Întrebarea o cere înmulțită cu 1 000.",
+     "234": "Ai scăzut din 1. Suma 1 e valabilă pentru pătratele lui sin și cos. Aici ajută unghiul: 90° − 40°."
+    }
    },
    {
     "id": "fu3-m5",
@@ -51265,7 +51895,14 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi dreptunghic are un unghi de 30° și ipotenuza de 20 cm. Cât măsoară cateta opusă, în cm?",
     "a": 10,
-    "e": "cateta opusă = 20 · sin 30° = 20 · 0,5 = 10 cm."
+    "e": "cateta opusă = 20 · sin 30° = 20 · 0,5 = 10 cm.",
+    "g": {
+     "40": "Ai împărțit la sin 30°. Cateta e mai scurtă decât ipotenuza, deci aici înmulțești.",
+     "17.3": "Ai folosit cosinusul, care dă cateta alăturată. Cateta opusă se află cu sinusul.",
+     "17.32": "Ai folosit cosinusul, care dă cateta alăturată. Cateta opusă se află cu sinusul.",
+     "17": "Ai folosit cosinusul, care dă cateta alăturată. Cateta opusă se află cu sinusul.",
+     "600": "Ai înmulțit cu unghiul. În calcul intră sinusul lui: sin 30° = 0,5."
+    }
    },
    {
     "id": "fu3-m6",
@@ -51274,7 +51911,11 @@ window.BANK = {
     "t": "num",
     "q": "Un băț de 2 m are umbra de 4 m. Alături, un stâlp are umbra de 30 m, în același moment. Ce înălțime are stâlpul, în m?",
     "a": 15,
-    "e": "tg α = 2 / 4 = 0,5; h = 30 · 0,5 = 15 m."
+    "e": "tg α = 2 / 4 = 0,5; h = 30 · 0,5 = 15 m.",
+    "g": {
+     "60": "Ai inversat raportul. Bățul e mai scurt decât umbra lui, deci și stâlpul e mai scurt decât umbra lui.",
+     "28": "Ai scăzut diferența de la băț. Umbra e mai lungă de același număr de ori, nu cu același număr de metri."
+    }
    },
    {
     "id": "fu3-1",
@@ -51309,7 +51950,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă dublezi toate laturile unui triunghi dreptunghic, sin α se dublează.",
     "a": false,
-    "e": "Corect: sin α rămâne același, pentru că depinde doar de unghi."
+    "e": "Corect: sin α rămâne același, pentru că depinde doar de unghi.",
+    "g": "Se dublează și cateta, și ipotenuza, deci raportul lor nu se schimbă."
    },
    {
     "id": "fu3-3",
@@ -51333,7 +51975,11 @@ window.BANK = {
      "cos 20° = tg 70°"
     ],
     "a": 0,
-    "e": "90° − 20° = 70°."
+    "e": "90° − 20° = 70°.",
+    "g": {
+     "1": "Unghiul se schimbă când treci de la cos la sin: cele două au împreună 90°.",
+     "2": "Ai adunat 90° cu 20°. În formulă e o scădere: 90° − x°."
+    }
    },
    {
     "id": "fu3-5",
@@ -51342,7 +51988,11 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi dreptunghic are catetele de 3 cm și 4 cm. Cât măsoară ipotenuza, în cm?",
     "a": 5,
-    "e": "3² + 4² = 9 + 16 = 25, deci ipotenuza este 5 cm."
+    "e": "3² + 4² = 9 + 16 = 25, deci ipotenuza este 5 cm.",
+    "g": {
+     "7": "Ai adunat catetele. Pitagora adună pătratele lor.",
+     "25": "25 este pătratul ipotenuzei. Mai ai un pas: rădăcina pătrată."
+    }
    },
    {
     "id": "fu3-6",
@@ -51351,7 +52001,13 @@ window.BANK = {
     "t": "num",
     "q": "Într-un triunghi dreptunghic, α = 30°, iar cateta opusă = 5 cm. Cât măsoară ipotenuza, în cm?",
     "a": 10,
-    "e": "ipotenuza = 5 / sin 30° = 5 / 0,5 = 10 cm."
+    "e": "ipotenuza = 5 / sin 30° = 5 / 0,5 = 10 cm.",
+    "g": {
+     "2.5": "Ai înmulțit cu sin 30°. Ipotenuza e latura cea mai lungă, deci aici împarți.",
+     "0.166667": "Ai împărțit la unghi. În calcul intră sinusul lui: sin 30° = 0,5.",
+     "0.17": "Ai împărțit la unghi. În calcul intră sinusul lui: sin 30° = 0,5.",
+     "0.167": "Ai împărțit la unghi. În calcul intră sinusul lui: sin 30° = 0,5."
+    }
    },
    {
     "id": "fu3-7",
@@ -51366,7 +52022,11 @@ window.BANK = {
      "nimic, nu se poate"
     ],
     "a": 1,
-    "e": "cos α = cateta alăturată / ipotenuza, deci cateta alăturată = ipotenuza · cos α."
+    "e": "cos α = cateta alăturată / ipotenuza, deci cateta alăturată = ipotenuza · cos α.",
+    "g": {
+     "0": "Sinusul leagă ipotenuza de cateta opusă. Aici ai nevoie de cea alăturată.",
+     "2": "Tangenta leagă catetele între ele, dar tu cunoști ipotenuza."
+    }
    },
    {
     "id": "fu3-8",
@@ -51381,7 +52041,10 @@ window.BANK = {
      "mediană"
     ],
     "a": 1,
-    "e": "Ipotenuza este latura opusă unghiului drept."
+    "e": "Ipotenuza este latura opusă unghiului drept.",
+    "g": {
+     "0": "Catetele sunt laturile care formează unghiul drept, nu cea din fața lui."
+    }
    }
   ],
   "unit": "fizica-7-u1"
@@ -51413,7 +52076,10 @@ window.BANK = {
      "magnetică"
     ],
     "a": 1,
-    "e": "Piciorul și mingea se ating."
+    "e": "Piciorul și mingea se ating.",
+    "g": {
+     "0": "La distanță ar însemna că nu se ating. Piciorul lovește mingea direct."
+    }
    },
    {
     "id": "fva-m3",
@@ -51428,7 +52094,11 @@ window.BANK = {
      "frecare"
     ],
     "a": 0,
-    "e": "Magnetul interacționează la distanță prin câmpul magnetic."
+    "e": "Magnetul interacționează la distanță prin câmpul magnetic.",
+    "g": {
+     "1": "Câmpul gravitațional ține de masă. Un cui e atras de magnet și în sus, împotriva greutății.",
+     "2": "Magnetul și cuiul sunt la 2 cm unul de altul, deci nu se ating."
+    }
    },
    {
     "id": "fva-m4",
@@ -51474,7 +52144,10 @@ window.BANK = {
      "încălzirea corpului"
     ],
     "a": 1,
-    "e": "Efectele dinamice schimbă viteza sau traiectoria."
+    "e": "Efectele dinamice schimbă viteza sau traiectoria.",
+    "g": {
+     "0": "Deformarea e efectul static. Dinamic înseamnă că se schimbă mișcarea."
+    }
    },
    {
     "id": "fva-m7",
@@ -51489,7 +52162,10 @@ window.BANK = {
      "linie ondulată"
     ],
     "a": 1,
-    "e": "Contactul: linie continuă; la distanță: linie punctată."
+    "e": "Contactul: linie continuă; la distanță: linie punctată.",
+    "g": {
+     "0": "Linia continuă arată un contact. La distanță, corpurile nu se ating, deci linia e întreruptă."
+    }
    },
    {
     "id": "fva-1",
@@ -51504,7 +52180,10 @@ window.BANK = {
      "o deformare"
     ],
     "a": 1,
-    "e": "Definiția din manual."
+    "e": "Definiția din manual.",
+    "g": {
+     "0": "E doar jumătate: și al doilea corp acționează înapoi, asupra primului."
+    }
    },
    {
     "id": "fva-2",
@@ -51513,7 +52192,8 @@ window.BANK = {
     "t": "tf",
     "q": "Interacțiunea dintre Pământ și un corp aflat în aer este o interacțiune prin contact.",
     "a": false,
-    "e": "Este la distanță, prin câmp gravitațional."
+    "e": "Este la distanță, prin câmp gravitațional.",
+    "g": "Aerul atinge corpul, dar Pământul îl atrage și fără să-l atingă."
    },
    {
     "id": "fva-3",
@@ -51528,7 +52208,11 @@ window.BANK = {
      "dinamic și static plastic"
     ],
     "a": 2,
-    "e": "Viteza se schimbă (dinamic); deformarea e elastică, pentru că mingea revine."
+    "e": "Viteza se schimbă (dinamic); deformarea e elastică, pentru că mingea revine.",
+    "g": {
+     "3": "Plastic ar însemna că mingea rămâne turtită. Ea revine la forma ei.",
+     "1": "Viteza se schimbă, e adevărat, dar mingea se și deformează puțin."
+    }
    },
    {
     "id": "fva-4",
@@ -51537,7 +52221,8 @@ window.BANK = {
     "t": "tf",
     "q": "O tablă de metal lovită cu ciocanul, care rămâne cu o adâncitură, s-a deformat elastic.",
     "a": false,
-    "e": "Adâncitura rămâne: deformare plastică."
+    "e": "Adâncitura rămâne: deformare plastică.",
+    "g": "Elastic ar însemna că tabla revine la forma ei. Adâncitura a rămas."
    },
    {
     "id": "fva-5",
@@ -51564,7 +52249,12 @@ window.BANK = {
     "t": "num",
     "q": "Un copil stă pe un scaun și ține o minge în mână. Câte interacțiuni la distanță are mingea?",
     "a": 1,
-    "e": "Numai cu Pământul (gravitațional). Cu mâna și cu aerul are contact."
+    "e": "Numai cu Pământul (gravitațional). Cu mâna și cu aerul are contact.",
+    "g": {
+     "3": "Ai numărat toate interacțiunile. Mâna și aerul ating mingea, deci nu sunt la distanță.",
+     "2": "Mâna și aerul ating mingea. Numără doar corpurile care acționează fără s-o atingă.",
+     "0": "Mai e un corp care o atrage fără s-o atingă. Ce face mingea să cadă când îi dai drumul?"
+    }
    },
    {
     "id": "fva-7",
@@ -51579,7 +52269,10 @@ window.BANK = {
      "4"
     ],
     "a": 1,
-    "e": "Cu masa (contact) și cu Pământul (la distanță), dacă neglijăm aerul."
+    "e": "Cu masa (contact) și cu Pământul (la distanță), dacă neglijăm aerul.",
+    "g": {
+     "0": "Masa o ține, dar mai e un corp care o atrage în jos, fără s-o atingă."
+    }
    },
    {
     "id": "fva-8",
@@ -51594,7 +52287,10 @@ window.BANK = {
      "la distanță"
     ],
     "a": 1,
-    "e": "Revine: deformare elastică."
+    "e": "Revine: deformare elastică.",
+    "g": {
+     "0": "Plastic ar însemna că rămâne turtit. Resortul revine la lungimea lui."
+    }
    }
   ],
   "unit": "fizica-7-u2"
@@ -51637,7 +52333,15 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 100 g pe un plan lung de 5 m și înalt de 3 m. Gt, în N (g = 10 N/kg):",
     "a": 0.6,
-    "e": "G = 1 N; Gt = 1 · 3 / 5 = 0,6 N."
+    "e": "G = 1 N; Gt = 1 · 3 / 5 = 0,6 N.",
+    "g": {
+     "600": "Ai lăsat masa în grame. Transform-o întâi în kilograme: 100 g = 0,1 kg.",
+     "60": "Ai folosit masa, în grame, în loc de greutate. Întâi 100 g = 0,1 kg, apoi G = m · g.",
+     "0.06": "Ai folosit masa în loc de greutate. Află întâi G = m · g.",
+     "1.67": "Ai răsturnat raportul. Gt e mai mică decât greutatea: împarți înălțimea la lungime.",
+     "1.7": "Ai răsturnat raportul. Gt e mai mică decât greutatea: împarți înălțimea la lungime.",
+     "1.66": "Ai răsturnat raportul. Gt e mai mică decât greutatea: împarți înălțimea la lungime."
+    }
    },
    {
     "id": "fvz-m3",
@@ -51661,7 +52365,10 @@ window.BANK = {
      "apar la momente diferite"
     ],
     "a": 1,
-    "e": "F₁ = −F₂, pe corpuri diferite."
+    "e": "F₁ = −F₂, pe corpuri diferite.",
+    "g": {
+     "0": "Dacă ar acționa pe același corp, s-ar anula mereu. Ele acționează pe corpuri diferite."
+    }
    },
    {
     "id": "fvz-2",
@@ -51670,7 +52377,13 @@ window.BANK = {
     "t": "num",
     "q": "O forță de 100 N face 60° cu orizontala (cos 60° = 0,5). Componenta orizontală (N):",
     "a": 50,
-    "e": "Fx = F · cos α."
+    "e": "Fx = F · cos α = 100 · 0,5 = 50 N.",
+    "g": {
+     "200": "Ai împărțit la cosinus. Componenta e mai mică decât forța, deci aici înmulțești.",
+     "87": "Ai folosit sinusul, care dă componenta verticală. Pentru cea orizontală folosește cosinusul.",
+     "86.6": "Ai folosit sinusul, care dă componenta verticală. Pentru cea orizontală folosește cosinusul.",
+     "86": "Ai folosit sinusul, care dă componenta verticală. Pentru cea orizontală folosește cosinusul."
+    }
    },
    {
     "id": "fvz-3",
@@ -51685,7 +52398,11 @@ window.BANK = {
      "48 N"
     ],
     "a": 2,
-    "e": "√(36 + 64) = 10 N."
+    "e": "√(36 + 64) = 10 N.",
+    "g": {
+     "0": "Le-ai adunat ca și cum ar trage în aceeași direcție. Sunt perpendiculare: folosește Pitagora.",
+     "1": "Le-ai scăzut ca și cum ar avea sensuri opuse. Sunt perpendiculare: folosește Pitagora."
+    }
    },
    {
     "id": "fvz-4",
@@ -51694,7 +52411,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un corp asupra căruia rezultanta forțelor este zero poate fi în mișcare.",
     "a": true,
-    "e": "Rectilinie uniformă."
+    "e": "Poate fi în mișcare rectilinie uniformă: viteza rămâne constantă.",
+    "g": "Rezultanta zero înseamnă că viteza nu se schimbă, nu că e zero."
    },
    {
     "id": "fvz-5",
@@ -51709,7 +52427,10 @@ window.BANK = {
      "egală cu greutatea"
     ],
     "a": 1,
-    "e": "μs > μ."
+    "e": "De obicei μs e puțin mai mare decât μ: corpul pornește mai greu decât alunecă.",
+    "g": {
+     "0": "Gândește-te la un dulap: greu e să-l pornești, apoi alunecă mai ușor."
+    }
    },
    {
     "id": "fvz-6",
@@ -51718,7 +52439,11 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 10 kg pe un plan cu sin α = 0,6. Gt (N, g = 10 N/kg):",
     "a": 60,
-    "e": "G = 100 N; Gt = 60 N."
+    "e": "G = 100 N; Gt = 60 N.",
+    "g": {
+     "6": "Ai înmulțit masa cu sinusul. Află întâi greutatea: G = m · g.",
+     "100": "100 N este toată greutatea. Pe lungul planului trage doar o parte: înmulțește cu sin α."
+    }
    },
    {
     "id": "fvz-7",
@@ -51742,7 +52467,10 @@ window.BANK = {
      "tensiunii"
     ],
     "a": 1,
-    "e": "N = −F_apăsare."
+    "e": "Corpul apasă suprafața, iar ea îl împinge înapoi: N = −F_apăsare.",
+    "g": {
+     "0": "Reacțiunea greutății acționează asupra Pământului. Normala răspunde la altceva."
+    }
    }
   ],
   "unit": "fizica-7-u2"
@@ -51759,7 +52487,11 @@ window.BANK = {
     "t": "num",
     "q": "Un corp cântărește în aer 12 N. Scufundat în apă, dinamometrul arată 8 N. Cât este forța arhimedică, în newtoni?",
     "a": 4,
-    "e": "FA = G − Ga = 12 − 8 = 4 N."
+    "e": "FA = G − Ga = 12 − 8 = 4 N.",
+    "g": {
+     "20": "Ai adunat. Apa împinge corpul în sus, deci forța ei e diferența dintre cele două indicații.",
+     "8": "8 N este greutatea aparentă. Forța apei arată cu cât a scăzut indicația."
+    }
    },
    {
     "id": "fb-m2",
@@ -51768,7 +52500,8 @@ window.BANK = {
     "t": "tf",
     "q": "Când un corp e scufundat în apă, greutatea lui scade.",
     "a": false,
-    "e": "Greutatea rămâne aceeași; scade indicația dinamometrului, adică greutatea aparentă."
+    "e": "Greutatea rămâne aceeași; scade indicația dinamometrului, adică greutatea aparentă.",
+    "g": "Corpul pare mai ușor, dar Pământul îl atrage la fel. Apa doar îl împinge în sus."
    },
    {
     "id": "fb-m3",
@@ -51777,7 +52510,10 @@ window.BANK = {
     "t": "num",
     "q": "Un corp cu volumul de 0,002 m³ este scufundat complet în apă (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este forța arhimedică, în newtoni?",
     "a": 20,
-    "e": "FA = ρ · V · g = 1 000 · 0,002 · 10 = 20 N."
+    "e": "FA = ρ · V · g = 1 000 · 0,002 · 10 = 20 N.",
+    "g": {
+     "2": "Ai uitat de g. Formula este FA = ρ · V · g."
+    }
    },
    {
     "id": "fb-m4",
@@ -51792,7 +52528,11 @@ window.BANK = {
      "adâncimea la care se află corpul complet scufundat"
     ],
     "a": 2,
-    "e": "FA = ρf · Vf · g."
+    "e": "FA = ρf · Vf · g: contează densitatea fluidului și cât volum de fluid dă corpul la o parte.",
+    "g": {
+     "0": "Două corpuri cu același volum, unul de fier și unul de lemn, primesc aceeași forță arhimedică.",
+     "3": "Odată scufundat complet, corpul dezlocuiește la fel de mult fluid la orice adâncime."
+    }
    },
    {
     "id": "fb-m5",
@@ -51807,7 +52547,11 @@ window.BANK = {
      "se dizolvă"
     ],
     "a": 2,
-    "e": "FA > G: forța ascensională îl ridică până plutește, parțial scufundat."
+    "e": "FA > G: forța ascensională îl ridică până plutește, parțial scufundat.",
+    "g": {
+     "0": "Se scufundă corpurile mai dense decât apa. Acesta e mai puțin dens.",
+     "1": "Ar rămâne pe loc dacă densitățile ar fi egale."
+    }
    },
    {
     "id": "fb-m6",
@@ -51816,7 +52560,11 @@ window.BANK = {
     "t": "num",
     "q": "Un corp omogen plutește pe apă (1 000 kg/m³) cu jumătate din volum scufundat. Care este densitatea lui, în kg/m³?",
     "a": 500,
-    "e": "f = ρc / ρa → ρc = 0,5 · 1 000 = 500 kg/m³."
+    "e": "f = ρc / ρa → ρc = 0,5 · 1 000 = 500 kg/m³.",
+    "g": {
+     "2000": "Ai împărțit. Corpul plutește, deci e mai puțin dens decât apa.",
+     "0.5": "0,5 este partea scufundată. Înmulțește-o cu densitatea apei."
+    }
    },
    {
     "id": "fb-m7",
@@ -51840,7 +52588,11 @@ window.BANK = {
      "nulă"
     ],
     "a": 2,
-    "e": "Argintul e mai puțin dens, deci coroana are volum mai mare și dezlocuiește mai multă apă."
+    "e": "Argintul e mai puțin dens, deci coroana are volum mai mare și dezlocuiește mai multă apă.",
+    "g": {
+     "1": "Masele sunt egale, dar volumele nu. Forța arhimedică depinde de volum.",
+     "0": "Argintul e mai puțin dens, deci la aceeași masă coroana ocupă mai mult loc."
+    }
    },
    {
     "id": "fb-1",
@@ -51855,7 +52607,11 @@ window.BANK = {
      "volumul corpului"
     ],
     "a": 1,
-    "e": "Enunțul legii: greutatea fluidului dezlocuit."
+    "e": "Enunțul legii: greutatea fluidului dezlocuit.",
+    "g": {
+     "0": "Atunci orice corp ar pluti. Contează fluidul pe care corpul îl dă la o parte.",
+     "2": "Masa se măsoară în kilograme, iar forța în newtoni. Mai lipsește înmulțirea cu g."
+    }
    },
    {
     "id": "fb-2",
@@ -51886,7 +52642,12 @@ window.BANK = {
     "t": "num",
     "q": "Un cub de lemn cu latura de 10 cm este ținut complet sub apă (ρ = 1 000 kg/m³, g = 10 N/kg). Cât este forța arhimedică, în newtoni?",
     "a": 10,
-    "e": "V = 0,001 m³; FA = 1 000 · 0,001 · 10 = 10 N."
+    "e": "V = 0,001 m³; FA = 1 000 · 0,001 · 10 = 10 N.",
+    "g": {
+     "1000": "Ai folosit latura în loc de volum. Volumul cubului este 0,1 m · 0,1 m · 0,1 m.",
+     "1": "Ai uitat de g. Formula este FA = ρ · V · g.",
+     "10000000": "Ai lăsat volumul în cm³. Transformă latura în metri: 0,1 m."
+    }
    },
    {
     "id": "fb-4",
@@ -51895,7 +52656,12 @@ window.BANK = {
     "t": "num",
     "q": "Același cub de lemn (latura 10 cm) are densitatea de 800 kg/m³. Cu ce forță, în newtoni, trebuie apăsat ca să stea complet sub apă? (g = 10 N/kg)",
     "a": 2,
-    "e": "G = 800 · 0,001 · 10 = 8 N; FA = 10 N; F = FA − G = 2 N."
+    "e": "G = 800 · 0,001 · 10 = 8 N; FA = 10 N; F = FA − G = 2 N.",
+    "g": {
+     "18": "Ai adunat. Greutatea cubului te ajută să-l scufunzi, deci se scade din forța arhimedică.",
+     "8": "8 N este greutatea cubului. Compar-o cu forța arhimedică pe care o are sub apă.",
+     "10": "10 N este forța arhimedică. O parte din ea e anulată de greutatea cubului."
+    }
    },
    {
     "id": "fb-5",
@@ -51904,7 +52670,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un balon umflat cu hidrogen urcă în aer pentru că forța arhimedică este mai mică decât greutatea lui.",
     "a": false,
-    "e": "Urcă pentru că forța arhimedică este mai mare decât greutatea totală a balonului și a hidrogenului."
+    "e": "Urcă pentru că forța arhimedică este mai mare decât greutatea totală a balonului și a hidrogenului.",
+    "g": "Dacă ar fi mai mică decât greutatea, balonul ar cădea. Ca să urce, trebuie să fie mai mare."
    },
    {
     "id": "fb-6",
@@ -51919,7 +52686,11 @@ window.BANK = {
      "ulei"
     ],
     "a": 2,
-    "e": "Cu cât lichidul e mai dens, cu atât ajunge un volum scufundat mai mic pentru FA = G."
+    "e": "Cu cât lichidul e mai dens, cu atât ajunge un volum scufundat mai mic pentru FA = G.",
+    "g": {
+     "0": "Alcoolul e puțin dens, deci densimetrul se afundă mult în el.",
+     "1": "Apa e mai densă decât alcoolul, dar sarea o face și mai densă."
+    }
    },
    {
     "id": "fb-7",
@@ -51937,7 +52708,12 @@ window.BANK = {
     "t": "num",
     "q": "O piatră de 3 kg are volumul de 0,001 m³. Cât arată dinamometrul de care atârnă când e scufundată complet în apă, în newtoni? (ρ = 1 000 kg/m³, g = 10 N/kg)",
     "a": 20,
-    "e": "G = 30 N; FA = 1 000 · 0,001 · 10 = 10 N; Ga = 30 − 10 = 20 N."
+    "e": "G = 30 N; FA = 1 000 · 0,001 · 10 = 10 N; Ga = 30 − 10 = 20 N.",
+    "g": {
+     "30": "30 N este greutatea în aer. Sub apă, forța arhimedică o susține parțial.",
+     "10": "10 N este forța arhimedică. Dinamometrul arată ce rămâne din greutate.",
+     "40": "Ai adunat. Apa împinge piatra în sus, deci indicația scade."
+    }
    }
   ],
   "unit": "fizica-7-u5"
@@ -51963,7 +52739,12 @@ window.BANK = {
     "t": "num",
     "q": "Pe fundul unei piscine adânci de 2 m, cu presiunea atmosferică de 100 000 Pa, cât este presiunea totală, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)",
     "a": 120000,
-    "e": "p = p₀ + ρ · g · h = 100 000 + 20 000 = 120 000 Pa."
+    "e": "p = p₀ + ρ · g · h = 100 000 + 20 000 = 120 000 Pa.",
+    "g": {
+     "20000": "20 000 Pa este doar presiunea apei. Deasupra ei apasă și aerul: adaugă presiunea atmosferică.",
+     "80000": "Ai scăzut. Aerul și apa apasă amândouă în jos, deci presiunile se adună.",
+     "102000": "La presiunea apei ai uitat de g: p = ρ · g · h."
+    }
    },
    {
     "id": "fl-m3",
@@ -51972,7 +52753,12 @@ window.BANK = {
     "t": "num",
     "q": "La o presă hidraulică S₁ = 5 cm² și S₂ = 500 cm². Pe pistonul mic apeși cu 40 N. Ce forță, în newtoni, apare la pistonul mare?",
     "a": 4000,
-    "e": "F₂ = F₁ · S₂ / S₁ = 40 · 100 = 4 000 N."
+    "e": "F₂ = F₁ · S₂ / S₁ = 40 · 100 = 4 000 N.",
+    "g": {
+     "0.4": "Ai inversat raportul. Pistonul mare primește o forță mai mare, nu mai mică.",
+     "20000": "Ai înmulțit cu aria mare. Contează de câte ori e mai mare decât cea mică.",
+     "100": "100 este raportul ariilor. Mai înmulțește cu forța de pe pistonul mic."
+    }
    },
    {
     "id": "fl-m4",
@@ -51987,7 +52773,12 @@ window.BANK = {
      "1 250 cm"
     ],
     "a": 2,
-    "e": "S₁ · l₁ = S₂ · l₂ → l₂ = 50 / 25 = 2 cm."
+    "e": "S₁ · l₁ = S₂ · l₂ → l₂ = 50 / 25 = 2 cm.",
+    "g": {
+     "0": "Dacă ar urca la fel, ai câștiga și forță, și drum. Ce câștigi la forță pierzi la drum.",
+     "3": "Ai înmulțit. Lichidul se răspândește pe o arie mai mare, deci pistonul mare urcă mai puțin.",
+     "1": "25 este raportul ariilor. Împarte drumul pistonului mic la el."
+    }
    },
    {
     "id": "fl-m5",
@@ -52026,7 +52817,11 @@ window.BANK = {
      "F₁ = F₂"
     ],
     "a": 1,
-    "e": "Presiunea este aceeași la ambele pistoane."
+    "e": "Presiunea este aceeași la ambele pistoane.",
+    "g": {
+     "0": "Ai înmulțit. Aceeași la ambele pistoane e presiunea, adică forța împărțită la arie.",
+     "3": "Dacă forțele ar fi egale, presa n-ar ajuta la nimic. Egale sunt presiunile."
+    }
    },
    {
     "id": "fl-2",
@@ -52035,7 +52830,11 @@ window.BANK = {
     "t": "num",
     "q": "Un elevator hidraulic ridică o mașină de 1 200 kg (g = 10 N/kg). Pistonul mare are 0,3 m². Ce presiune, în pascali, trebuie să aibă uleiul?",
     "a": 40000,
-    "e": "p = F / S = 12 000 / 0,3 = 40 000 Pa."
+    "e": "p = F / S = 12 000 / 0,3 = 40 000 Pa.",
+    "g": {
+     "4000": "Ai folosit masa în loc de greutate. Află întâi G = m · g.",
+     "3600": "Ai înmulțit. Presiunea este forța împărțită la arie."
+    }
    },
    {
     "id": "fl-3",
@@ -52044,7 +52843,11 @@ window.BANK = {
     "t": "num",
     "q": "Pistoanele unei prese au diametrele de 1 cm și 10 cm. Pe pistonul mic apeși cu 30 N. Ce forță, în newtoni, apare la pistonul mare?",
     "a": 3000,
-    "e": "Raportul diametrelor este 10, deci raportul ariilor este 10² = 100: F₂ = 30 · 100 = 3 000 N."
+    "e": "Raportul diametrelor este 10, deci raportul ariilor este 10² = 100: F₂ = 30 · 100 = 3 000 N.",
+    "g": {
+     "300": "Ai folosit raportul diametrelor. Aria crește cu pătratul diametrului.",
+     "0.3": "Ai inversat raportul. Pistonul mare primește o forță mai mare, nu mai mică."
+    }
    },
    {
     "id": "fl-4",
@@ -52053,7 +52856,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lichidele se comprimă ușor, de aceea transmit presiunea.",
     "a": false,
-    "e": "Invers: lichidele sunt practic incompresibile, și de aceea transmit presiunea integral și imediat."
+    "e": "Invers: lichidele sunt practic incompresibile, și de aceea transmit presiunea integral și imediat.",
+    "g": "Încearcă cu o seringă plină cu apă, astupată: pistonul nu intră. Gazele se comprimă, lichidele nu."
    },
    {
     "id": "fl-5",
@@ -52093,7 +52897,11 @@ window.BANK = {
     "t": "num",
     "q": "Un tub subțire, înalt de 5 m, este plin cu apă și înfipt într-un butoi plin. Cât este presiunea hidrostatică suplimentară transmisă în butoi, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)",
     "a": 50000,
-    "e": "p = ρ · g · h = 1 000 · 10 · 5 = 50 000 Pa."
+    "e": "p = ρ · g · h = 1 000 · 10 · 5 = 50 000 Pa.",
+    "g": {
+     "5000": "Ai uitat de g. Formula este p = ρ · g · h.",
+     "150000": "Ai adăugat și presiunea atmosferică. Întrebarea cere doar cât adaugă coloana de apă."
+    }
    },
    {
     "id": "fl-8",
@@ -52108,7 +52916,11 @@ window.BANK = {
      "să micșorezi forța pe pistonul mic"
     ],
     "a": 1,
-    "e": "F₂ = F₁ · S₂ / S₁: cu cât raportul ariilor e mai mare, cu atât forța e mai mare."
+    "e": "F₂ = F₁ · S₂ / S₁: cu cât raportul ariilor e mai mare, cu atât forța e mai mare.",
+    "g": {
+     "0": "Cu un piston mare mai mic, ai obține o forță mai mică, nu mai mare.",
+     "3": "Întrebarea păstrează aceeași apăsare pe pistonul mic. Rămâne raportul ariilor."
+    }
    }
   ],
   "unit": "fizica-7-u5"
@@ -52131,7 +52943,10 @@ window.BANK = {
      "Ec / Ep"
     ],
     "a": 1,
-    "e": "E = Ec + Ep."
+    "e": "E = Ec + Ep: energia mișcării plus energia poziției.",
+    "g": {
+     "0": "Cele două forme se adună: un corp poate avea și viteză, și înălțime."
+    }
    },
    {
     "id": "fwz-m2",
@@ -52146,7 +52961,10 @@ window.BANK = {
      "pascal"
     ],
     "a": 2,
-    "e": "1 W = 1 J / 1 s."
+    "e": "1 W = 1 J / 1 s.",
+    "g": {
+     "0": "Joule e pentru energie și lucru mecanic. Puterea este energie pe secundă."
+    }
    },
    {
     "id": "fwz-m3",
@@ -52155,7 +52973,12 @@ window.BANK = {
     "t": "num",
     "q": "O forță de 60 N își deplasează punctul de aplicație cu 15 m pe direcția forței, în 30 s. Ce putere medie are, în wați?",
     "a": 30,
-    "e": "L = 60 · 15 = 900 J; P = 900 / 30 = 30 W."
+    "e": "L = 60 · 15 = 900 J; P = 900 / 30 = 30 W.",
+    "g": {
+     "900": "900 J este lucrul mecanic. Puterea mai cere împărțirea la timp.",
+     "27000": "Ai înmulțit cu timpul. Puterea este lucrul făcut într-o secundă, deci împarte.",
+     "2": "Ai împărțit forța la timp. Întâi află lucrul mecanic: forța înmulțită cu deplasarea."
+    }
    },
    {
     "id": "fwz-m4",
@@ -52164,7 +52987,8 @@ window.BANK = {
     "t": "tf",
     "q": "Randamentul mecanic este supraunitar deoarece Lu > Lc.",
     "a": false,
-    "e": "Corect: randamentul este subunitar, Lu ≤ Lc."
+    "e": "Corect: randamentul este subunitar, Lu ≤ Lc.",
+    "g": "E invers: o parte din lucrul consumat se pierde prin frecări, deci Lu ≤ Lc."
    },
    {
     "id": "fwz-m5",
@@ -52194,7 +53018,10 @@ window.BANK = {
      "randamentul"
     ],
     "a": 2,
-    "e": "kWh = putere × timp, adică lucru mecanic."
+    "e": "kWh = putere × timp, adică lucru mecanic.",
+    "g": {
+     "0": "Puterea se măsoară în kW. Ora în plus înseamnă putere înmulțită cu timp."
+    }
    },
    {
     "id": "fwz-2",
@@ -52203,7 +53030,12 @@ window.BANK = {
     "t": "num",
     "q": "Ce energie cinetică are un corp de 6 kg care se mișcă cu 10 m/s, în jouli?",
     "a": 300,
-    "e": "Ec = 6 · 100 / 2 = 300 J."
+    "e": "Ec = 6 · 100 / 2 = 300 J.",
+    "g": {
+     "600": "Ai uitat să împarți la 2. Formula este Ec = m · v² / 2.",
+     "30": "Ai uitat să ridici viteza la pătrat. Formula este Ec = m · v² / 2.",
+     "60": "Lipsesc doi pași: viteza la pătrat și împărțirea la 2. Formula este Ec = m · v² / 2."
+    }
    },
    {
     "id": "fwz-3",
@@ -52212,7 +53044,11 @@ window.BANK = {
     "t": "num",
     "q": "O săgeată e aruncată vertical în sus cu 20 m/s. La ce înălțime Ec = Ep, în metri? (g = 10 m/s²)",
     "a": 10,
-    "e": "h = v₀² / (4g) = 400 / 40 = 10 m."
+    "e": "h = v₀² / (4g) = 400 / 40 = 10 m.",
+    "g": {
+     "20": "Aceasta e înălțimea maximă, unde toată energia e potențială. Aici e doar jumătate din ea.",
+     "40": "Ai împărțit v₀² la g. Întâi află înălțimea maximă, v₀² / (2 · g), apoi gândește-te la jumătate din energie."
+    }
    },
    {
     "id": "fwz-4",
@@ -52221,7 +53057,10 @@ window.BANK = {
     "t": "num",
     "q": "Ridici uniform o găleată de 15 kg pe un turn de 12 m. Ce lucru mecanic efectuezi, în jouli? (g = 10 m/s²)",
     "a": 1800,
-    "e": "L = m · g · h = 15 · 10 · 12 = 1 800 J."
+    "e": "L = m · g · h = 15 · 10 · 12 = 1 800 J.",
+    "g": {
+     "180": "Ai folosit masa în loc de greutate. Forța cu care ridici este m · g, cu g = 10 m/s²."
+    }
    },
    {
     "id": "fwz-5",
@@ -52267,7 +53106,11 @@ window.BANK = {
      "200 m/s"
     ],
     "a": 1,
-    "e": "v = √(2 · 10 · 20) = 20 m/s."
+    "e": "v = √(2 · 10 · 20) = 20 m/s.",
+    "g": {
+     "2": "Ai adunat 2 · 20. Formula este v² = 2 · g · h, apoi vine rădăcina pătrată.",
+     "3": "200 este g · h. Formula este v² = 2 · g · h, apoi vine rădăcina pătrată."
+    }
    }
   ],
   "unit": "fizica-7-u3"
@@ -52284,7 +53127,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un elev care ține un ghiozdan nemișcat în spate efectuează lucru mecanic.",
     "a": false,
-    "e": "Punctul de aplicație al forței nu se deplasează: L = 0."
+    "e": "Punctul de aplicație al forței nu se deplasează: L = 0.",
+    "g": "Obosești, dar în fizică lucrul mecanic cere și deplasare. Ghiozdanul stă pe loc."
    },
    {
     "id": "fwa-m2",
@@ -52293,7 +53137,10 @@ window.BANK = {
     "t": "num",
     "q": "O forță constantă de 50 N, paralelă cu deplasarea, mută un corp pe 4 m. Ce lucru mecanic efectuează, în jouli?",
     "a": 200,
-    "e": "L = F · d = 50 · 4 = 200 J."
+    "e": "L = F · d = 50 · 4 = 200 J.",
+    "g": {
+     "12.5": "Ai împărțit. Lucrul mecanic este forța înmulțită cu deplasarea."
+    }
    },
    {
     "id": "fwa-m3",
@@ -52308,7 +53155,10 @@ window.BANK = {
      "1 N · s"
     ],
     "a": 0,
-    "e": "L = F · d, deci [L] = N · m = J."
+    "e": "L = F · d, deci [L] = N · m = J.",
+    "g": {
+     "1": "Ai împărțit. În L = F · d, forța și deplasarea se înmulțesc, deci și unitățile."
+    }
    },
    {
     "id": "fwa-m4",
@@ -52317,7 +53167,13 @@ window.BANK = {
     "t": "num",
     "q": "O forță de 40 N face un unghi de 60° cu deplasarea de 5 m. Cât este lucrul mecanic, în jouli? (cos 60° = 0,5)",
     "a": 100,
-    "e": "L = 40 · 5 · 0,5 = 100 J."
+    "e": "L = 40 · 5 · 0,5 = 100 J.",
+    "g": {
+     "200": "Ai uitat unghiul. Doar o parte din forță trage pe direcția mișcării: înmulțește și cu cos 60°.",
+     "20": "Ai aflat partea din forță care trage pe direcția mișcării. Mai înmulțește cu deplasarea.",
+     "400": "Ai împărțit la cosinus. Forța trage pieziș, deci lucrul e mai mic: aici înmulțești.",
+     "12000": "Ai înmulțit cu unghiul. În calcul intră cosinusul lui: cos 60° = 0,5."
+    }
    },
    {
     "id": "fwa-m5",
@@ -52332,7 +53188,11 @@ window.BANK = {
      "dublu față de forța motoare"
     ],
     "a": 1,
-    "e": "Frecarea se opune deplasării (α = 180°, cos = −1), deci lucrul ei este rezistent."
+    "e": "Frecarea se opune deplasării (α = 180°, cos = −1), deci lucrul ei este rezistent.",
+    "g": {
+     "0": "Pozitiv e lucrul forței care ajută mișcarea. Frecarea o frânează.",
+     "2": "Nul ar fi dacă forța ar fi perpendiculară pe mișcare. Frecarea e pe aceeași direcție, dar în sens opus."
+    }
    },
    {
     "id": "fwa-m6",
@@ -52341,7 +53201,8 @@ window.BANK = {
     "t": "tf",
     "q": "Când un corp se deplasează pe orizontală, greutatea lui efectuează un lucru mecanic nul.",
     "a": true,
-    "e": "Greutatea e verticală, deplasarea orizontală: α = 90°, cos 90° = 0."
+    "e": "Greutatea e verticală, deplasarea orizontală: α = 90°, cos 90° = 0.",
+    "g": "Greutatea trage în jos, iar corpul merge pe orizontală. Nu ajută și nu frânează mișcarea."
    },
    {
     "id": "fwa-m7",
@@ -52350,7 +53211,11 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 3 kg cade de la 5 m înălțime. Cât este lucrul greutății, în jouli? (g = 10 m/s²)",
     "a": 150,
-    "e": "L = m · g · h = 3 · 10 · 5 = 150 J."
+    "e": "L = m · g · h = 3 · 10 · 5 = 150 J.",
+    "g": {
+     "15": "Ai înmulțit masa cu înălțimea, dar ai uitat de g. Forța care lucrează e greutatea, m · g.",
+     "30": "30 N este greutatea. Mai ai un pas: înmulțește cu înălțimea."
+    }
    },
    {
     "id": "fwa-1",
@@ -52365,7 +53230,11 @@ window.BANK = {
      "lucru egal cu F · d"
     ],
     "a": 2,
-    "e": "cos 90° = 0, deci L = 0."
+    "e": "cos 90° = 0, deci L = 0.",
+    "g": {
+     "3": "F · d e valabil când forța trage pe direcția mișcării. Aici e perpendiculară: cos 90° = 0.",
+     "1": "Rezistent e lucrul unei forțe care frânează. Una perpendiculară nici nu ajută, nici nu frânează."
+    }
    },
    {
     "id": "fwa-2",
@@ -52374,7 +53243,12 @@ window.BANK = {
     "t": "num",
     "q": "O forță de 100 N face 60° cu deplasarea de 20 m. Ce lucru mecanic efectuează, în jouli? (cos 60° = 0,5)",
     "a": 1000,
-    "e": "L = 100 · 20 · 0,5 = 1 000 J."
+    "e": "L = 100 · 20 · 0,5 = 1 000 J.",
+    "g": {
+     "2000": "Ai uitat unghiul. Doar o parte din forță trage pe direcția mișcării: înmulțește și cu cos 60°.",
+     "4000": "Ai împărțit la cosinus. Forța trage pieziș, deci lucrul e mai mic: aici înmulțești.",
+     "120000": "Ai înmulțit cu unghiul. În calcul intră cosinusul lui: cos 60° = 0,5."
+    }
    },
    {
     "id": "fwa-3",
@@ -52383,7 +53257,11 @@ window.BANK = {
     "t": "num",
     "q": "Sub acțiunea unei forțe de 400 N, paralelă cu deplasarea, s-a efectuat un lucru mecanic de 1 600 J. Care a fost deplasarea, în metri?",
     "a": 4,
-    "e": "d = L / F = 1 600 / 400 = 4 m."
+    "e": "d = L / F = 1 600 / 400 = 4 m.",
+    "g": {
+     "640000": "Ai înmulțit. Din L = F · d, deplasarea se află împărțind lucrul mecanic la forță.",
+     "0.25": "Ai împărțit invers. Deplasarea este lucrul mecanic împărțit la forță."
+    }
    },
    {
     "id": "fwa-4",
@@ -52414,7 +53292,13 @@ window.BANK = {
     "t": "num",
     "q": "Un cal trage o trăsură cu o forță orizontală de 400 N, uniform, cu viteza de 0,5 m/s, timp de 1 000 s. Ce lucru mecanic efectuează calul, în jouli?",
     "a": 200000,
-    "e": "d = v · t = 0,5 · 1 000 = 500 m; L = F · d = 400 · 500 = 200 000 J."
+    "e": "d = v · t = 0,5 · 1 000 = 500 m; L = F · d = 400 · 500 = 200 000 J.",
+    "g": {
+     "200": "200 este puterea calului, F · v. Pentru lucrul mecanic mai înmulțește cu timpul.",
+     "400000": "Ai înmulțit forța cu timpul. Lucrul mecanic cere distanța: d = v · t.",
+     "500": "500 m este distanța. Mai ai un pas: înmulțește cu forța.",
+     "800000": "Ai împărțit timpul la viteză. Distanța este viteza înmulțită cu timpul."
+    }
    },
    {
     "id": "fwa-6",
@@ -52423,7 +53307,12 @@ window.BANK = {
     "t": "num",
     "q": "Un tractor trage un buștean cu 2 000 N, sub 60° față de sol, pe 30 m. Ce lucru efectuează forța de tracțiune, în jouli? (cos 60° = 0,5)",
     "a": 30000,
-    "e": "L = 2 000 · 30 · 0,5 = 30 000 J."
+    "e": "L = 2 000 · 30 · 0,5 = 30 000 J.",
+    "g": {
+     "60000": "Ai uitat unghiul. Doar o parte din forță trage pe direcția mișcării: înmulțește și cu cos 60°.",
+     "120000": "Ai împărțit la cosinus. Forța trage pieziș, deci lucrul e mai mic: aici înmulțești.",
+     "3600000": "Ai înmulțit cu unghiul. În calcul intră cosinusul lui: cos 60° = 0,5."
+    }
    },
    {
     "id": "fwa-7",
@@ -52432,7 +53321,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lucrul mecanic este o mărime fizică vectorială.",
     "a": false,
-    "e": "Corect: lucrul mecanic este o mărime scalară (are valoare și semn, nu direcție)."
+    "e": "Corect: lucrul mecanic este o mărime scalară (are valoare și semn, nu direcție).",
+    "g": "Forța și deplasarea sunt vectori, dar lucrul mecanic are doar valoare și semn."
    },
    {
     "id": "fwa-8",
@@ -52447,7 +53337,11 @@ window.BANK = {
      "nu se poate calcula"
     ],
     "a": 1,
-    "e": "cos 120° < 0, deci L < 0: lucru rezistent."
+    "e": "cos 120° < 0, deci L < 0: lucru rezistent.",
+    "g": {
+     "0": "Pozitiv e când unghiul e sub 90°. La 120°, forța trage parțial înapoi.",
+     "2": "Nul e doar la 90°. La 120°, forța trage parțial înapoi."
+    }
    }
   ],
   "unit": "fizica-7-u3"
@@ -52470,7 +53364,11 @@ window.BANK = {
      "litrul"
     ],
     "a": 1,
-    "e": "În SI, masa se măsoară în kilograme (kg)."
+    "e": "În SI, masa se măsoară în kilograme (kg).",
+    "g": {
+     "0": "Gramul se folosește des, dar unitatea aleasă în SI e cea de 1 000 de ori mai mare.",
+     "2": "Newtonul măsoară forța, deci și greutatea. Masa are altă unitate."
+    }
    },
    {
     "id": "fu1-m2",
@@ -52485,7 +53383,10 @@ window.BANK = {
      "cronometrul"
     ],
     "a": 2,
-    "e": "Dinamometrul măsoară forța, în newtoni."
+    "e": "Dinamometrul măsoară forța, în newtoni.",
+    "g": {
+     "0": "Cântarul arată masa, în kilograme. Forța se măsoară în newtoni, cu alt instrument."
+    }
    },
    {
     "id": "fu1-m3",
@@ -52509,7 +53410,11 @@ window.BANK = {
      "electrizarea"
     ],
     "a": 2,
-    "e": "Viteza se măsoară și are unitate de măsură. Celelalte sunt fenomene."
+    "e": "Viteza se măsoară și are unitate de măsură. Celelalte sunt fenomene.",
+    "g": {
+     "0": "Reflexia e ceva ce se întâmplă, deci un fenomen. O mărime se poate măsura și are unitate.",
+     "1": "Încălzirea e un fenomen. Mărimea care o măsoară e temperatura."
+    }
    },
    {
     "id": "fu1-m5",
@@ -52524,7 +53429,10 @@ window.BANK = {
      "enunțarea efectelor"
     ],
     "a": 1,
-    "e": "După explicare, stabilești mărimea fizică care măsoară intensitatea fenomenului."
+    "e": "După explicare, stabilești mărimea fizică care măsoară intensitatea fenomenului.",
+    "g": {
+     "0": "Identificarea doar recunoaște fenomenul. Mărimea care îl măsoară se stabilește mai târziu."
+    }
    },
    {
     "id": "fu1-m6",
@@ -52574,7 +53482,10 @@ window.BANK = {
      "secunda"
     ],
     "a": 1,
-    "e": "Forța se măsoară în newtoni (N)."
+    "e": "Forța se măsoară în newtoni (N).",
+    "g": {
+     "0": "Kilogramul măsoară masa. Forța are altă unitate, cu numele fizicianului care a formulat principiile mecanicii."
+    }
    },
    {
     "id": "fu1-2",
@@ -52624,7 +53535,11 @@ window.BANK = {
      "refracția"
     ],
     "a": 1,
-    "e": "Încălzirea, răcirea, dilatarea și contracția sunt fenomene termice."
+    "e": "Încălzirea, răcirea, dilatarea și contracția sunt fenomene termice.",
+    "g": {
+     "0": "Umbra e un fenomen optic: ține de lumină, nu de căldură.",
+     "2": "Electrizarea e un fenomen electric. Caută unul legat de încălzire sau răcire."
+    }
    },
    {
     "id": "fu1-5",
@@ -52633,7 +53548,8 @@ window.BANK = {
     "t": "tf",
     "q": "Viteza este un fenomen fizic.",
     "a": false,
-    "e": "Viteza este o mărime fizică. Fenomenul este mișcarea."
+    "e": "Viteza este o mărime fizică. Fenomenul este mișcarea.",
+    "g": "Viteza se măsoară și are unitate (m/s), deci e o mărime. Fenomenul pe care îl descrie e mișcarea."
    },
    {
     "id": "fu1-6",
@@ -52648,7 +53564,11 @@ window.BANK = {
      "enumerarea efectelor"
     ],
     "a": 1,
-    "e": "Mai întâi identifici fenomenul, apoi stabilești condițiile în care apare."
+    "e": "Mai întâi identifici fenomenul, apoi stabilești condițiile în care apare.",
+    "g": {
+     "0": "Nu poți explica un fenomen înainte să-l fi recunoscut. Explicarea vine mai târziu.",
+     "2": "Întâi trebuie să știi ce fenomen ai în față, apoi îl măsori."
+    }
    },
    {
     "id": "fu1-7",
@@ -52663,7 +53583,10 @@ window.BANK = {
      "un corp transparent"
     ],
     "a": 0,
-    "e": "Fără sursă, fără corp opac sau fără ecran nu vezi umbra."
+    "e": "Fără sursă, fără corp opac sau fără ecran nu vezi umbra.",
+    "g": {
+     "1": "Lumina singură nu face umbră: trebuie și ceva care s-o oprească și un loc pe care să cadă."
+    }
    },
    {
     "id": "fu1-8",
@@ -52672,7 +53595,8 @@ window.BANK = {
     "t": "tf",
     "q": "Kilogramul este un aparat de măsură.",
     "a": false,
-    "e": "Kilogramul este o unitate de măsură; aparatul este cântarul."
+    "e": "Kilogramul este o unitate de măsură; aparatul este cântarul.",
+    "g": "Kilogramul e unitatea scrisă după număr. Aparatul pe care pui corpul este cântarul."
    }
   ],
   "unit": "fizica-7-u1"
@@ -52695,7 +53619,11 @@ window.BANK = {
      "accelerația"
     ],
     "a": 2,
-    "e": "Masa se descrie complet prin valoare și unitate."
+    "e": "Masa se descrie complet prin valoare și unitate.",
+    "g": {
+     "0": "Forța are și direcție, și sens: contează încotro împingi. O mărime scalară nu are direcție.",
+     "1": "Viteza spune și încotro te miști, deci e vectorială."
+    }
    },
    {
     "id": "fu4-m2",
@@ -52704,7 +53632,8 @@ window.BANK = {
     "t": "tf",
     "q": "Temperatura de −5 °C este o mărime vectorială, pentru că are semn.",
     "a": false,
-    "e": "Corect: temperatura este scalară; semnul minus nu e direcție."
+    "e": "Corect: temperatura este scalară; semnul minus nu e direcție.",
+    "g": "Minusul arată doar că e sub zero. Temperatura nu e îndreptată spre undeva."
    },
    {
     "id": "fu4-m3",
@@ -52719,7 +53648,10 @@ window.BANK = {
      "20 = Δt"
     ],
     "a": 2,
-    "e": "simbol = valoare numerică + unitate de măsură."
+    "e": "simbol = valoare numerică + unitate de măsură.",
+    "g": {
+     "0": "Lipsește unitatea: 20 de ce? Secunde, minute, ore?"
+    }
    },
    {
     "id": "fu4-m4",
@@ -52728,7 +53660,8 @@ window.BANK = {
     "t": "tf",
     "q": "O valoare fără unitate de măsură este o valoare completă a mărimii.",
     "a": false,
-    "e": "Corect: numărul nu spune nimic fără unitate."
+    "e": "Corect: numărul nu spune nimic fără unitate.",
+    "g": "Dacă spui „am mers 5”, nu se știe dacă sunt metri sau kilometri."
    },
    {
     "id": "fu4-m5",
@@ -52737,7 +53670,10 @@ window.BANK = {
     "t": "num",
     "q": "Cântărești pachete de 4 kg, 6 kg și 5 kg. Care este masa totală, în kg?",
     "a": 15,
-    "e": "4 + 6 + 5 = 15 kg."
+    "e": "4 + 6 + 5 = 15 kg.",
+    "g": {
+     "5": "5 este media. Întrebarea cere masa totală."
+    }
    },
    {
     "id": "fu4-m6",
@@ -52746,7 +53682,10 @@ window.BANK = {
     "t": "num",
     "q": "Temperatura crește de la −10 °C la 15 °C. Cu câte grade a crescut?",
     "a": 25,
-    "e": "15 − (−10) = 25 °C."
+    "e": "15 − (−10) = 25 °C.",
+    "g": {
+     "5": "Ai scăzut 10, dar temperatura a pornit de sub zero. Numără întâi gradele până la 0 °C."
+    }
    },
    {
     "id": "fu4-1",
@@ -52787,7 +53726,10 @@ window.BANK = {
      "aparat de măsură"
     ],
     "a": 1,
-    "e": "Definiția mărimilor scalare."
+    "e": "Definiția mărimilor scalare.",
+    "g": {
+     "0": "Direcția și sensul sunt ale mărimilor vectoriale. La cele scalare ajunge mai puțin."
+    }
    },
    {
     "id": "fu4-3",
@@ -52811,7 +53753,10 @@ window.BANK = {
      "80 kg"
     ],
     "a": 1,
-    "e": "80 este valoarea numerică, kg unitatea, m simbolul."
+    "e": "80 este valoarea numerică, kg unitatea, m simbolul.",
+    "g": {
+     "3": "80 kg este toată valoarea mărimii. Valoarea numerică e doar numărul, fără unitate."
+    }
    },
    {
     "id": "fu4-5",
@@ -52820,7 +53765,10 @@ window.BANK = {
     "t": "num",
     "q": "Recordul de căldură al României este 44,5 °C, iar cel de frig −38,5 °C. Care este diferența, în °C?",
     "a": 83,
-    "e": "44,5 + 38,5 = 83 °C."
+    "e": "44,5 + 38,5 = 83 °C.",
+    "g": {
+     "6": "Ai scăzut valorile. Între ele se află și zero: adună distanța fiecăreia până la 0 °C."
+    }
    },
    {
     "id": "fu4-6",
@@ -52844,7 +53792,11 @@ window.BANK = {
      "forța"
     ],
     "a": 1,
-    "e": "Durata (timpul) este scalară. Greutatea, viteza și forța sunt vectoriale."
+    "e": "Durata (timpul) este scalară. Greutatea, viteza și forța sunt vectoriale.",
+    "g": {
+     "0": "Greutatea e o forță: e îndreptată mereu în jos, deci e vectorială.",
+     "2": "Viteza spune și încotro te miști, deci e vectorială."
+    }
    }
   ],
   "unit": "fizica-7-u1"
@@ -52885,7 +53837,10 @@ window.BANK = {
     "t": "num",
     "q": "La scara 5 N pentru 1 cm, ce lungime are săgeata pentru o forță de 30 N, în cm?",
     "a": 6,
-    "e": "30 / 5 = 6 cm."
+    "e": "30 / 5 = 6 cm.",
+    "g": {
+     "150": "Ai înmulțit cu scara. Un centimetru ține locul a 5 N: vezi de câte ori intră 5 N în 30 N."
+    }
    },
    {
     "id": "fu5-m4",
@@ -52900,7 +53855,11 @@ window.BANK = {
      "paraleli și egali"
     ],
     "a": 1,
-    "e": "Aceeași direcție și mărime, sensuri contrare = vectori opuși."
+    "e": "Aceeași direcție și mărime, sensuri contrare = vectori opuși.",
+    "g": {
+     "0": "Ca să fie egali, ar trebui să aibă și același sens. Aici sensurile sunt contrare.",
+     "3": "Au aceeași direcție, dar egali ar fi doar dacă ar avea și același sens."
+    }
    },
    {
     "id": "fu5-m5",
@@ -52909,7 +53868,8 @@ window.BANK = {
     "t": "tf",
     "q": "Densitatea este o mărime vectorială.",
     "a": false,
-    "e": "Corect: densitatea este scalară."
+    "e": "Corect: densitatea este scalară.",
+    "g": "Densitatea nu e îndreptată spre undeva. Se descrie doar prin număr și unitate."
    },
    {
     "id": "fu5-m6",
@@ -52924,7 +53884,10 @@ window.BANK = {
      "lungimea, masa, forța"
     ],
     "a": 1,
-    "e": "Viteza, accelerația și forța."
+    "e": "Viteza, accelerația și forța.",
+    "g": {
+     "3": "Doar forța e vectorială din această listă. Lungimea și masa nu au direcție."
+    }
    },
    {
     "id": "fu5-1",
@@ -52983,7 +53946,8 @@ window.BANK = {
     "t": "tf",
     "q": "Două forțe de 10 N, cu direcții perpendiculare, sunt vectori egali.",
     "a": false,
-    "e": "Corect: au mărimi egale, dar direcții diferite, deci nu sunt egali."
+    "e": "Corect: au mărimi egale, dar direcții diferite, deci nu sunt egali.",
+    "g": "Au aceeași mărime, dar vectorii egali au și aceeași direcție, și același sens."
    },
    {
     "id": "fu5-5",
@@ -52998,7 +53962,10 @@ window.BANK = {
      "doar sensul forței"
     ],
     "a": 1,
-    "e": "F fără săgeată e doar mărimea."
+    "e": "F fără săgeată e doar mărimea.",
+    "g": {
+     "0": "Vectorul întreg se scrie cu săgeată deasupra. Fără ea, rămâne doar o parte din informație."
+    }
    },
    {
     "id": "fu5-6",
@@ -53007,7 +53974,11 @@ window.BANK = {
     "t": "num",
     "q": "Scara este 2 N pentru 1 cm. Câți newtoni reprezintă o săgeată de 9 cm?",
     "a": 18,
-    "e": "9 · 2 = 18 N."
+    "e": "9 · 2 = 18 N.",
+    "g": {
+     "4.5": "Ai împărțit. Fiecare centimetru valorează 2 N, deci 9 cm valorează mai mult de 9 N.",
+     "11": "Ai adunat. Fiecare dintre cei 9 cm valorează 2 N."
+    }
    },
    {
     "id": "fu5-7",
@@ -53022,7 +53993,10 @@ window.BANK = {
      "imposibil de comparat"
     ],
     "a": 0,
-    "e": "72 km/h = 72 / 3,6 = 20 m/s, cu aceeași orientare: vectori egali."
+    "e": "72 km/h = 72 / 3,6 = 20 m/s, cu aceeași orientare: vectori egali.",
+    "g": {
+     "1": "Unitățile diferite nu înseamnă viteze diferite. Transformă: 72 km/h împărțit la 3,6."
+    }
    },
    {
     "id": "fu5-8",
@@ -53031,7 +54005,8 @@ window.BANK = {
     "t": "tf",
     "q": "Viteza vântului se descrie complet doar prin valoarea ei numerică.",
     "a": false,
-    "e": "Corect: contează și direcția (de unde bate)."
+    "e": "Corect: contează și direcția (de unde bate).",
+    "g": "Un vânt de 50 km/h din nord și unul din sud te împing în părți opuse. Contează și direcția."
    }
   ],
   "unit": "fizica-7-u1"
@@ -53054,7 +54029,11 @@ window.BANK = {
      "doar punctul de aplicație de pe dreapta forței"
     ],
     "a": 1,
-    "e": "Experimentul cu discul arată că contează forța și brațul ei. Mutarea punctului de aplicație pe aceeași dreaptă nu schimbă nimic."
+    "e": "Experimentul cu discul arată că contează forța și brațul ei. Mutarea punctului de aplicație pe aceeași dreaptă nu schimbă nimic.",
+    "g": {
+     "0": "Forța contează, dar încearcă să împingi o ușă lângă balamale: contează și distanța.",
+     "3": "Dacă muți punctul pe aceeași dreaptă, brațul rămâne la fel, deci nu se schimbă nimic."
+    }
    },
    {
     "id": "fm-m2",
@@ -53063,7 +54042,10 @@ window.BANK = {
     "t": "num",
     "q": "O forță de 50 N acționează perpendicular la capătul unei chei lungi de 0,4 m. Cât este momentul forței, în N · m?",
     "a": 20,
-    "e": "M = F · b = 50 · 0,4 = 20 N · m."
+    "e": "M = F · b = 50 · 0,4 = 20 N · m.",
+    "g": {
+     "125": "Ai împărțit. Momentul este forța înmulțită cu brațul."
+    }
    },
    {
     "id": "fm-m3",
@@ -53087,7 +54069,11 @@ window.BANK = {
      "spre dreapta"
     ],
     "a": 0,
-    "e": "Momentul rezultant este 6 − 4 = 2 N · m, în sens orar."
+    "e": "Momentul rezultant este 6 − 4 = 2 N · m, în sens orar.",
+    "g": {
+     "2": "Ar sta pe loc dacă momentele ar fi egale. Aici unul e mai mare.",
+     "1": "Compară momentele: câștigă sensul celui mai mare."
+    }
    },
    {
     "id": "fm-m5",
@@ -53096,7 +54082,12 @@ window.BANK = {
     "t": "num",
     "q": "Bara AB (3 m, masă neglijabilă) stă pe suporturi în A și B. O forță de 90 N apasă în C, cu AC = 1 m. Cu ce forță apasă bara pe suportul din B, în newtoni?",
     "a": 30,
-    "e": "Față de A: 90 · 1 = N₂ · 3 → N₂ = 30 N (și N₁ = 60 N)."
+    "e": "Față de A: 90 · 1 = N₂ · 3 → N₂ = 30 N (și N₁ = 60 N).",
+    "g": {
+     "60": "60 N este apăsarea din A. Forța e mai aproape de A, deci B duce mai puțin.",
+     "45": "Ai împărțit forța în două, ca și cum ar fi la mijloc. Ea e mai aproape de A.",
+     "270": "Ai înmulțit cu lungimea barei. Scrie egalitatea momentelor față de A și împarte la 3 m."
+    }
    },
    {
     "id": "fm-m6",
@@ -53105,7 +54096,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un corp care se poate roti este în echilibru dacă R = 0, chiar dacă M ≠ 0.",
     "a": false,
-    "e": "Trebuie îndeplinite ambele condiții: R = 0 și M = 0."
+    "e": "Trebuie îndeplinite ambele condiții: R = 0 și M = 0.",
+    "g": "R = 0 oprește doar translația. Momentul rămas face corpul să se rotească."
    },
    {
     "id": "fm-1",
@@ -53120,7 +54112,11 @@ window.BANK = {
      "viteza"
     ],
     "a": 1,
-    "e": "Momentul forței, M = F · b."
+    "e": "Momentul forței, M = F · b.",
+    "g": {
+     "0": "Brațul e doar distanța. Efectul depinde și de forță, deci de produsul lor.",
+     "2": "Aceeași forță poate roti mult sau deloc. Contează și brațul ei."
+    }
    },
    {
     "id": "fm-2",
@@ -53135,7 +54131,11 @@ window.BANK = {
      "kg · m"
     ],
     "a": 2,
-    "e": "M = F · b: newton înmulțit cu metru."
+    "e": "M = F · b: newton înmulțit cu metru.",
+    "g": {
+     "1": "Ai împărțit. În M = F · b, forța și brațul se înmulțesc.",
+     "0": "N e doar unitatea forței. Momentul o înmulțește cu o distanță."
+    }
    },
    {
     "id": "fm-3",
@@ -53150,7 +54150,10 @@ window.BANK = {
      "se deplasează în sus"
     ],
     "a": 0,
-    "e": "Brațele sunt egale (raza), deci câștigă forța mai mare: momentul ei e mai mare."
+    "e": "Brațele sunt egale (raza), deci câștigă forța mai mare: momentul ei e mai mare.",
+    "g": {
+     "2": "Ar sta pe loc dacă forțele ar fi egale. Brațele sunt egale, dar F₁ e mai mare."
+    }
    },
    {
     "id": "fm-4",
@@ -53165,7 +54168,11 @@ window.BANK = {
      "urcă pe verticală"
     ],
     "a": 2,
-    "e": "R = 0, dar forțele nu sunt pe aceeași dreaptă: momentele lor se adună și corpul se rotește (ca volanul)."
+    "e": "R = 0, dar forțele nu sunt pe aceeași dreaptă: momentele lor se adună și corpul se rotește (ca volanul).",
+    "g": {
+     "0": "Forțele se anulează, dar momentele lor rotesc în același sens. Gândește-te la volan.",
+     "1": "Pentru translație, rezultanta ar trebui să nu fie zero. Aici forțele sunt egale și opuse."
+    }
    },
    {
     "id": "fm-5",
@@ -53174,7 +54181,10 @@ window.BANK = {
     "t": "num",
     "q": "Ce forță trebuie să aplici perpendicular la 0,25 m de axă ca să obții un moment de 30 N · m (în newtoni)?",
     "a": 120,
-    "e": "F = M / b = 30 / 0,25 = 120 N."
+    "e": "F = M / b = 30 / 0,25 = 120 N.",
+    "g": {
+     "7.5": "Ai înmulțit. Din M = F · b, forța se află împărțind momentul la braț."
+    }
    },
    {
     "id": "fm-6",
@@ -53192,7 +54202,12 @@ window.BANK = {
     "t": "num",
     "q": "Pe un balansoar, un copil de 300 N stă la 2 m de punctul de sprijin. La ce distanță, în metri, trebuie să stea de cealaltă parte un adult de 600 N pentru echilibru?",
     "a": 1,
-    "e": "300 · 2 = 600 · x → x = 1 m. Momentele din cele două sensuri trebuie să fie egale."
+    "e": "300 · 2 = 600 · x → x = 1 m. Momentele din cele două sensuri trebuie să fie egale.",
+    "g": {
+     "4": "Ai inversat brațele. Cine e mai greu stă mai aproape de sprijin, nu mai departe.",
+     "2": "La distanțe egale coboară cel mai greu. Adultul cântărește dublu: cum trebuie să fie brațul lui?",
+     "0.5": "Ai aflat raportul greutăților. Mai înmulțește cu distanța copilului, 2 m."
+    }
    },
    {
     "id": "fm-8",
@@ -53482,7 +54497,11 @@ window.BANK = {
      "doar pavilionul"
     ],
     "a": 0,
-    "e": "Aparat de percepție: cohlea."
+    "e": "Aparat de percepție: cohlea.",
+    "g": {
+     "1": "Cohlea e din aparatul de percepție: transformă vibrația în semnal nervos.",
+     "2": "Urechea internă ține de percepție. Transmisia aduce vibrația până la ea."
+    }
    },
    {
     "id": "fyr-m2",
@@ -53506,7 +54525,10 @@ window.BANK = {
      "newtonul"
     ],
     "a": 1,
-    "e": "Decibelul (dB)."
+    "e": "Decibelul (dB).",
+    "g": {
+     "0": "Hertzul măsoară frecvența, adică înălțimea sunetului."
+    }
    },
    {
     "id": "fyr-m4",
@@ -53521,7 +54543,10 @@ window.BANK = {
      "180 dB"
     ],
     "a": 2,
-    "e": "Aproximativ 120 dB."
+    "e": "Aproximativ 120 dB.",
+    "g": {
+     "1": "60 dB are o conversație obișnuită. Durerea apare la sunete mult mai tari."
+    }
    },
    {
     "id": "fyr-m5",
@@ -53530,7 +54555,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă dublezi distanța față de sursa sonoră, intensitatea scade la jumătate.",
     "a": false,
-    "e": "Corect: scade la un sfert (invers proporțională cu pătratul distanței)."
+    "e": "Corect: scade la un sfert (invers proporțională cu pătratul distanței).",
+    "g": "Sunetul se răspândește pe o suprafață care crește cu pătratul distanței: de 2 · 2 ori."
    },
    {
     "id": "fyr-m6",
@@ -53560,7 +54586,10 @@ window.BANK = {
      "iris"
     ],
     "a": 0,
-    "e": "Timpanul separă urechea externă de cea medie."
+    "e": "Timpanul separă urechea externă de cea medie.",
+    "g": {
+     "1": "Cohlea e în urechea internă, deci primește vibrația la urmă."
+    }
    },
    {
     "id": "fyr-2",
@@ -53591,7 +54620,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cohlea face parte din urechea medie.",
     "a": false,
-    "e": "Corect: cohlea face parte din urechea internă."
+    "e": "Corect: cohlea face parte din urechea internă.",
+    "g": "În urechea medie sunt cele trei oscioare. Cohlea e dincolo de ele, mai în adâncime."
    },
    {
     "id": "fyr-4",
@@ -53624,7 +54654,11 @@ window.BANK = {
     "t": "num",
     "q": "Te îndepărtezi de o boxă de la 1 m la 3 m. De câte ori scade intensitatea sonoră?",
     "a": 9,
-    "e": "Distanța crește de 3 ori, intensitatea scade de 3² = 9 ori."
+    "e": "Distanța crește de 3 ori, intensitatea scade de 3² = 9 ori.",
+    "g": {
+     "3": "Distanța crește de 3 ori, dar intensitatea depinde de pătratul distanței.",
+     "6": "La pătrat înseamnă 3 înmulțit cu 3, nu 3 înmulțit cu 2."
+    }
    },
    {
     "id": "fyr-7",
@@ -53671,7 +54705,11 @@ window.BANK = {
      "F / cos α"
     ],
     "a": 1,
-    "e": "Fx = F · cos α."
+    "e": "Componenta orizontală e alăturată unghiului α, deci Fx = F · cos α.",
+    "g": {
+     "0": "Sinusul dă componenta verticală, cea din fața unghiului.",
+     "3": "Dacă împarți la cosinus, iese ceva mai mare decât F. O componentă e mai mică decât forța."
+    }
    },
    {
     "id": "fvj-m2",
@@ -53680,7 +54718,11 @@ window.BANK = {
     "t": "num",
     "q": "F = 200 N, α = 60° (sin 60° ≈ 0,87; cos 60° = 0,5). Fx (N):",
     "a": 100,
-    "e": "200 · 0,5 = 100 N."
+    "e": "200 · 0,5 = 100 N.",
+    "g": {
+     "174": "Ai folosit sinusul, care dă componenta verticală. Pentru cea orizontală folosește cosinusul.",
+     "400": "Ai împărțit la cosinus. Componenta e mai mică decât forța, deci aici înmulțești."
+    }
    },
    {
     "id": "fvj-m3",
@@ -53695,7 +54737,11 @@ window.BANK = {
      "Ff"
     ],
     "a": 1,
-    "e": "Greutatea normală, Gn."
+    "e": "Greutatea normală, Gn.",
+    "g": {
+     "0": "Gt e de-a lungul planului: ea trage corpul la vale, nu îl apasă.",
+     "2": "G e toată greutatea, îndreptată vertical. Pe plan apasă doar o parte din ea."
+    }
    },
    {
     "id": "fvj-m4",
@@ -53704,7 +54750,12 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 10 kg pe un plan cu sin α = 0,5 (g = 10 N/kg). Gt (N):",
     "a": 50,
-    "e": "G = 100 N; Gt = 50 N."
+    "e": "G = 100 N; Gt = 50 N.",
+    "g": {
+     "5": "Ai înmulțit masa cu sinusul. Află întâi greutatea: G = m · g.",
+     "100": "100 N este toată greutatea. Pe lungul planului trage doar o parte: înmulțește cu sin α.",
+     "200": "Ai împărțit la sin α. Componenta e mai mică decât greutatea, deci aici înmulțești."
+    }
    },
    {
     "id": "fvj-m5",
@@ -53713,7 +54764,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pe un plan orizontal (α = 0) greutatea tangențială este zero.",
     "a": true,
-    "e": "sin 0 = 0."
+    "e": "Gt = G · sin α, iar sin 0° = 0: pe orizontală nimic nu trage corpul la vale."
    },
    {
     "id": "fvj-m6",
@@ -53722,7 +54773,10 @@ window.BANK = {
     "t": "num",
     "q": "Gt = 200 N și Ff = 98 N pe plan. Rezultanta (N):",
     "a": 102,
-    "e": "200 − 98 = 102 N."
+    "e": "200 − 98 = 102 N.",
+    "g": {
+     "298": "Ai adunat. Frecarea se opune alunecării, deci se scade din Gt."
+    }
    },
    {
     "id": "fvj-m7",
@@ -53746,7 +54800,10 @@ window.BANK = {
      "Fe"
     ],
     "a": 1,
-    "e": "Greutatea tangențială."
+    "e": "Greutatea tangențială.",
+    "g": {
+     "0": "Gn apasă sania pe pârtie, perpendicular pe ea. N-o poate împinge la vale."
+    }
    },
    {
     "id": "fvj-2",
@@ -53761,7 +54818,10 @@ window.BANK = {
      "G / L"
     ],
     "a": 1,
-    "e": "sin α = H / L."
+    "e": "Gt = G · sin α, iar sin α = H / L (înălțimea împărțită la lungimea planului).",
+    "g": {
+     "0": "Ai răsturnat raportul. Pe un plan foarte lung și jos, sania aluneacă greu, deci L stă la numitor."
+    }
    },
    {
     "id": "fvj-3",
@@ -53779,7 +54839,12 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 40 kg pe un plan cu sin α = 0,6; fără frecare (g = 10 N/kg). Gt (N):",
     "a": 240,
-    "e": "G = 400 N; Gt = 240 N."
+    "e": "G = 400 N; Gt = 240 N.",
+    "g": {
+     "24": "Ai înmulțit masa cu sinusul. Află întâi greutatea: G = m · g.",
+     "400": "400 N este toată greutatea. Pe lungul planului trage doar o parte: înmulțește cu sin α.",
+     "320": "Ai folosit cosinusul, care dă apăsarea pe plan. Gt se află cu sinusul."
+    }
    },
    {
     "id": "fvj-5",
@@ -53788,7 +54853,13 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 40 kg pe un plan cu cos α = 0,8. Cât este normala (N)?",
     "a": 320,
-    "e": "N = Gn = 400 · 0,8 = 320 N."
+    "e": "N = Gn = 400 · 0,8 = 320 N.",
+    "g": {
+     "32": "Ai înmulțit masa cu cosinusul. Află întâi greutatea: G = m · g.",
+     "400": "400 N este toată greutatea. Pe un plan înclinat, normala e mai mică: înmulțește cu cos α.",
+     "240": "Ai folosit sinusul, care dă componenta de pe lungul planului. Normala se află cu cosinusul.",
+     "500": "Ai împărțit la cosinus. Normala e mai mică decât greutatea, deci aici înmulțești."
+    }
    },
    {
     "id": "fvj-6",
@@ -53834,7 +54905,11 @@ window.BANK = {
      "vertical în jos"
     ],
     "a": 1,
-    "e": "Contrar vitezei."
+    "e": "Corpul coboară, deci frecarea, care se opune mișcării, e îndreptată în sus pe plan.",
+    "g": {
+     "0": "Sania alunecă în jos, iar frecarea se opune mișcării.",
+     "2": "Perpendiculară pe plan este normala. Frecarea e de-a lungul planului."
+    }
    }
   ],
   "unit": "fizica-7-u2"
@@ -53851,7 +54926,8 @@ window.BANK = {
     "t": "tf",
     "q": "Nu simțim presiunea atmosferică pentru că aerul apasă din toate direcțiile, iar presiunea din corpul nostru este la fel de mare.",
     "a": true,
-    "e": "Forțele se echilibrează; simți doar schimbările bruște de presiune, în urechi."
+    "e": "Forțele se echilibrează; simți doar schimbările bruște de presiune, în urechi.",
+    "g": "Aerul apasă tare, dar din toate părțile, iar corpul apasă la fel dinăuntru."
    },
    {
     "id": "fa-m2",
@@ -53866,7 +54942,10 @@ window.BANK = {
      "mercur solid"
     ],
     "a": 2,
-    "e": "Spațiul gol se numește cameră barometrică."
+    "e": "Spațiul gol se numește cameră barometrică.",
+    "g": {
+     "0": "Dacă ar fi aer, ar împinge mercurul în jos și coloana ar fi mai scurtă."
+    }
    },
    {
     "id": "fa-m3",
@@ -53881,7 +54960,11 @@ window.BANK = {
      "devine zero"
     ],
     "a": 2,
-    "e": "Presiunea depinde doar de înălțimea pe verticală, care trebuie să echilibreze presiunea aerului."
+    "e": "Presiunea depinde doar de înălțimea pe verticală, care trebuie să echilibreze presiunea aerului.",
+    "g": {
+     "0": "Se lungește coloana de-a lungul tubului, dar înălțimea pe verticală nu se schimbă.",
+     "1": "Presiunea aerului e aceeași, deci și înălțimea pe verticală care o echilibrează."
+    }
    },
    {
     "id": "fa-m4",
@@ -53890,7 +54973,11 @@ window.BANK = {
     "t": "num",
     "q": "Un buletin meteo anunță 1 020 hPa. Câți pascali înseamnă?",
     "a": 102000,
-    "e": "1 hPa = 100 Pa, deci 1 020 · 100 = 102 000 Pa."
+    "e": "1 hPa = 100 Pa, deci 1 020 · 100 = 102 000 Pa.",
+    "g": {
+     "10.2": "Ai împărțit. Un hectopascal are 100 Pa, deci în pascali numărul crește.",
+     "10200": "Ai înmulțit cu 10. Hecto înseamnă de 100 de ori."
+    }
    },
    {
     "id": "fa-m5",
@@ -53899,7 +54986,8 @@ window.BANK = {
     "t": "tf",
     "q": "Presiunea atmosferică crește cu altitudinea.",
     "a": false,
-    "e": "Scade: deasupra ta rămâne tot mai puțin aer."
+    "e": "Scade: deasupra ta rămâne tot mai puțin aer.",
+    "g": "Cu cât urci, cu atât rămâne mai puțin aer deasupra ta, deci apasă mai puțin."
    },
    {
     "id": "fa-m6",
@@ -53914,7 +55002,10 @@ window.BANK = {
      "aerul dinăuntru era comprimat"
     ],
     "a": 1,
-    "e": "Înăuntru era vid, deci nimic nu împingea în sens invers presiunii atmosferice."
+    "e": "Înăuntru era vid, deci nimic nu împingea în sens invers presiunii atmosferice.",
+    "g": {
+     "3": "E invers: aerul dinăuntru fusese scos. De aceea nu mai împingea nimic spre exterior."
+    }
    },
    {
     "id": "fa-1",
@@ -53929,7 +55020,11 @@ window.BANK = {
      "10 m"
     ],
     "a": 1,
-    "e": "760 mm de mercur ≈ 101 325 Pa."
+    "e": "760 mm de mercur ≈ 101 325 Pa.",
+    "g": {
+     "0": "Cifrele sunt bune, unitatea nu: 76 sunt centimetrii.",
+     "3": "10 m e înălțimea unei coloane de apă. Mercurul e mult mai dens."
+    }
    },
    {
     "id": "fa-2",
@@ -53944,7 +55039,10 @@ window.BANK = {
      "p₀ = ρ · V"
     ],
     "a": 1,
-    "e": "Presiunea aerului este egală cu presiunea hidrostatică a coloanei de mercur."
+    "e": "Presiunea aerului este egală cu presiunea hidrostatică a coloanei de mercur.",
+    "g": {
+     "2": "m · g este greutatea, în newtoni. Presiunea coloanei depinde de înălțimea ei."
+    }
    },
    {
     "id": "fa-3",
@@ -53959,7 +55057,10 @@ window.BANK = {
      "densimetrul"
     ],
     "a": 2,
-    "e": "Barometrul; manometrul măsoară presiunea în general (în lichide, în incinte)."
+    "e": "Barometrul; manometrul măsoară presiunea în general (în lichide, în incinte).",
+    "g": {
+     "3": "Densimetrul măsoară densitatea lichidelor. „Baro” vine de la presiune, greutate."
+    }
    },
    {
     "id": "fa-4",
@@ -53968,7 +55069,10 @@ window.BANK = {
     "t": "num",
     "q": "Cât este presiunea unei coloane de mercur (ρ = 13 600 kg/m³) înalte de 0,75 m, cu g = 10 N/kg, în pascali?",
     "a": 102000,
-    "e": "p = 13 600 · 10 · 0,75 = 102 000 Pa."
+    "e": "p = 13 600 · 10 · 0,75 = 102 000 Pa.",
+    "g": {
+     "10200": "Ai uitat de g. Formula este p = ρ · g · h."
+    }
    },
    {
     "id": "fa-5",
@@ -53986,7 +55090,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă folosești un tub mai gros, coloana de mercur din tubul lui Torricelli este mai scurtă.",
     "a": false,
-    "e": "Înălțimea nu depinde de grosimea tubului, ci doar de presiunea atmosferică."
+    "e": "Înălțimea nu depinde de grosimea tubului, ci doar de presiunea atmosferică.",
+    "g": "Un tub mai gros are mai mult mercur, dar și o arie mai mare. Contează doar înălțimea."
    },
    {
     "id": "fa-7",
@@ -54021,7 +55126,12 @@ window.BANK = {
     "t": "num",
     "q": "Presiunea din cabina unui avion este de 90 000 Pa, iar afară de 30 000 Pa. Cu ce forță, în newtoni, este împins spre exterior un hublou cu aria de 0,04 m²?",
     "a": 2400,
-    "e": "F = (90 000 − 30 000) · 0,04 = 60 000 · 0,04 = 2 400 N."
+    "e": "F = (90 000 − 30 000) · 0,04 = 60 000 · 0,04 = 2 400 N.",
+    "g": {
+     "4800": "Ai adunat presiunile. Ele apasă din părți opuse, deci se scad.",
+     "3600": "Ai folosit doar presiunea din cabină. Și aerul de afară apasă, din partea cealaltă.",
+     "1500000": "Ai împărțit. Forța este diferența de presiune înmulțită cu aria."
+    }
    }
   ],
   "unit": "fizica-7-u5"
@@ -54044,7 +55154,11 @@ window.BANK = {
      "p = m · g"
     ],
     "a": 1,
-    "e": "Forța normală împărțită la aria pe care apasă."
+    "e": "Forța normală împărțită la aria pe care apasă.",
+    "g": {
+     "0": "Ai înmulțit. Pe o arie mai mare, apăsarea se împarte, deci presiunea scade.",
+     "2": "Ai răsturnat fracția. O forță mai mare dă o presiune mai mare, deci stă sus."
+    }
    },
    {
     "id": "fh-m2",
@@ -54053,7 +55167,10 @@ window.BANK = {
     "t": "num",
     "q": "O cutie cu greutatea de 600 N stă pe o podea și o atinge pe o arie de 0,2 m². Ce presiune exercită, în pascali?",
     "a": 3000,
-    "e": "p = F / S = 600 / 0,2 = 3 000 Pa."
+    "e": "p = F / S = 600 / 0,2 = 3 000 Pa.",
+    "g": {
+     "120": "Ai înmulțit. Presiunea este forța împărțită la arie."
+    }
    },
    {
     "id": "fh-m3",
@@ -54077,7 +55194,11 @@ window.BANK = {
      "măresc greutatea tractorului"
     ],
     "a": 1,
-    "e": "Aria mare împarte greutatea, deci presiunea scade și tractorul nu se afundă."
+    "e": "Aria mare împarte greutatea, deci presiunea scade și tractorul nu se afundă.",
+    "g": {
+     "0": "O presiune mai mare ar face tractorul să se afunde. Șenilele împart greutatea pe o arie mai mare.",
+     "2": "Greutatea rămâne aceeași. Se schimbă doar aria pe care apasă."
+    }
    },
    {
     "id": "fh-m5",
@@ -54092,7 +55213,10 @@ window.BANK = {
      "gheața"
     ],
     "a": 3,
-    "e": "Gheața e un solid: are formă proprie și nu curge."
+    "e": "Gheața e un solid: are formă proprie și nu curge.",
+    "g": {
+     "1": "Fluide sunt și gazele, nu doar lichidele: amândouă curg."
+    }
    },
    {
     "id": "fh-m6",
@@ -54101,7 +55225,10 @@ window.BANK = {
     "t": "num",
     "q": "Cât este presiunea hidrostatică la 2 m adâncime într-un lac (ρ = 1 000 kg/m³, g = 10 N/kg), în pascali?",
     "a": 20000,
-    "e": "p = ρ · g · h = 1 000 · 10 · 2 = 20 000 Pa."
+    "e": "p = ρ · g · h = 1 000 · 10 · 2 = 20 000 Pa.",
+    "g": {
+     "2000": "Ai uitat de g. Formula este p = ρ · g · h."
+    }
    },
    {
     "id": "fh-m7",
@@ -54119,7 +55246,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă rotești capsula manometrică la aceeași adâncime, denivelarea din tubul manometric se schimbă mult.",
     "a": false,
-    "e": "Presiunea hidrostatică nu depinde de orientarea suprafeței: denivelarea rămâne aceeași."
+    "e": "Presiunea hidrostatică nu depinde de orientarea suprafeței: denivelarea rămâne aceeași.",
+    "g": "Lichidul apasă la fel în toate direcțiile. Contează doar adâncimea și densitatea."
    },
    {
     "id": "fh-1",
@@ -54134,7 +55262,10 @@ window.BANK = {
      "kilogramul"
     ],
     "a": 1,
-    "e": "1 Pa = 1 N/m²."
+    "e": "1 Pa = 1 N/m²: o forță de 1 N împărțită pe o arie de 1 m².",
+    "g": {
+     "0": "Newtonul măsoară forța. Presiunea e forță pe metru pătrat."
+    }
    },
    {
     "id": "fh-2",
@@ -54143,7 +55274,12 @@ window.BANK = {
     "t": "num",
     "q": "Un elefant de 4 000 kg stă pe patru picioare, fiecare cu talpa de 0,1 m². Ce presiune exercită asupra solului, în pascali? (g = 10 N/kg)",
     "a": 100000,
-    "e": "G = 40 000 N; S = 4 · 0,1 = 0,4 m²; p = 40 000 / 0,4 = 100 000 Pa."
+    "e": "G = 40 000 N; S = 4 · 0,1 = 0,4 m²; p = 40 000 / 0,4 = 100 000 Pa.",
+    "g": {
+     "400000": "Ai luat aria unui singur picior. Greutatea stă pe toate patru.",
+     "10000": "Ai folosit masa în loc de greutate. Află întâi G = m · g.",
+     "16000": "Ai înmulțit. Presiunea este forța împărțită la arie."
+    }
    },
    {
     "id": "fh-3",
@@ -54152,7 +55288,12 @@ window.BANK = {
     "t": "num",
     "q": "Într-un vas este petrol (ρ = 800 kg/m³) până la 30 cm. Cât este presiunea hidrostatică pe fundul vasului, în pascali? (g = 10 N/kg)",
     "a": 2400,
-    "e": "p = 800 · 10 · 0,3 = 2 400 Pa."
+    "e": "p = 800 · 10 · 0,3 = 2 400 Pa.",
+    "g": {
+     "240000": "Ai lăsat adâncimea în centimetri. Transform-o în metri: 30 cm = 0,3 m.",
+     "240": "Ai uitat de g. Formula este p = ρ · g · h.",
+     "3000": "Ai folosit densitatea apei. În vas e petrol, cu 800 kg/m³."
+    }
    },
    {
     "id": "fh-4",
@@ -54167,7 +55308,11 @@ window.BANK = {
      "zero"
     ],
     "a": 2,
-    "e": "Presiunea hidrostatică depinde doar de adâncime, densitate și g."
+    "e": "Presiunea hidrostatică depinde doar de adâncime, densitate și g.",
+    "g": {
+     "0": "Nu cantitatea de apă contează, ci adâncimea. Ea e aceeași în toate.",
+     "1": "Forma vasului nu contează. Presiunea depinde de adâncime, iar ea e aceeași."
+    }
    },
    {
     "id": "fh-5",
@@ -54176,7 +55321,11 @@ window.BANK = {
     "t": "num",
     "q": "Două puncte din apă se află la 25 cm unul sub altul. Cât este diferența de presiune dintre ele, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)",
     "a": 2500,
-    "e": "Δp = ρ · g · Δh = 1 000 · 10 · 0,25 = 2 500 Pa."
+    "e": "Δp = ρ · g · Δh = 1 000 · 10 · 0,25 = 2 500 Pa.",
+    "g": {
+     "250000": "Ai lăsat adâncimea în centimetri. Transform-o în metri: 25 cm = 0,25 m.",
+     "250": "Ai uitat de g. Formula este Δp = ρ · g · Δh."
+    }
    },
    {
     "id": "fh-6",
@@ -54222,7 +55371,10 @@ window.BANK = {
      "mercur (13 600 kg/m³)"
     ],
     "a": 3,
-    "e": "La aceeași adâncime, presiunea e proporțională cu densitatea, iar mercurul e cel mai dens."
+    "e": "La aceeași adâncime, presiunea e proporțională cu densitatea, iar mercurul e cel mai dens.",
+    "g": {
+     "1": "Apa e mai densă decât uleiul și alcoolul, dar în listă e un lichid mult mai dens."
+    }
    }
   ],
   "unit": "fizica-7-u5"
@@ -54254,7 +55406,11 @@ window.BANK = {
      "magnetismului"
     ],
     "a": 1,
-    "e": "Moneda își păstrează starea de repaus."
+    "e": "Moneda își păstrează starea de repaus.",
+    "g": {
+     "0": "Frecarea ar trage moneda după carte. Ea rămâne pe loc din alt motiv.",
+     "2": "Greutatea trage moneda în jos, nu o ține pe loc când pleacă cartea."
+    }
    },
    {
     "id": "fvc-m3",
@@ -54269,7 +55425,10 @@ window.BANK = {
      "Pascal"
     ],
     "a": 2,
-    "e": "Newton, în 1687."
+    "e": "Newton, în 1687.",
+    "g": {
+     "1": "Galilei a studiat înainte mișcarea corpurilor, dar principiul din manual poartă alt nume."
+    }
    },
    {
     "id": "fvc-m4",
@@ -54293,7 +55452,10 @@ window.BANK = {
      "forței"
     ],
     "a": 1,
-    "e": "Masa măsoară inerția."
+    "e": "Masa măsoară inerția.",
+    "g": {
+     "0": "Greutatea depinde de masă, dar e o forță. Masa arată cât de greu îi schimbi unui corp starea de mișcare."
+    }
    },
    {
     "id": "fvc-m6",
@@ -54308,7 +55470,10 @@ window.BANK = {
      "cronometrul"
     ],
     "a": 1,
-    "e": "Balanța se echilibrează cu mase marcate."
+    "e": "Balanța se echilibrează cu mase marcate.",
+    "g": {
+     "0": "Dinamometrul măsoară forțe, în newtoni. Masa se măsoară în kilograme."
+    }
    },
    {
     "id": "fvc-1",
@@ -54323,7 +55488,11 @@ window.BANK = {
      "se oprește"
     ],
     "a": 2,
-    "e": "Principiul inerției."
+    "e": "Fără interacțiuni, nimic nu-i schimbă viteza: așa spune principiul inerției.",
+    "g": {
+     "0": "Ar încetini doar dacă l-ar frâna ceva, de exemplu frecarea. Aici nu există interacțiuni.",
+     "3": "Pe Pământ se oprește din cauza frecării. Aici nu există interacțiuni."
+    }
    },
    {
     "id": "fvc-2",
@@ -54356,7 +55525,8 @@ window.BANK = {
     "t": "tf",
     "q": "O mișcare cu viteză constantă pe o dreaptă are nevoie de o forță rezultantă care o menține.",
     "a": false,
-    "e": "Nu: rezultanta este zero."
+    "e": "Nu: rezultanta este zero.",
+    "g": "O rezultantă ar schimba viteza. Ca viteza să rămână la fel, forțele trebuie să se anuleze."
    },
    {
     "id": "fvc-5",
@@ -54387,7 +55557,11 @@ window.BANK = {
     "t": "num",
     "q": "Un corp fără interacțiuni se mișcă cu 6 m/s. Ce viteză are după 10 secunde, în m/s?",
     "a": 6,
-    "e": "Viteza rămâne constantă."
+    "e": "Viteza rămâne constantă.",
+    "g": {
+     "60": "Ai calculat distanța parcursă, v · t. Întrebarea cere viteza.",
+     "0": "Corpul nu se oprește singur: fără interacțiuni, nu îl frânează nimic."
+    }
    },
    {
     "id": "fvc-7",
@@ -54411,7 +55585,10 @@ window.BANK = {
      "nu au greutate"
     ],
     "a": 1,
-    "e": "Își păstrează starea de mișcare."
+    "e": "Își păstrează starea de mișcare.",
+    "g": {
+     "0": "Frânele există și acționează, dar mașina tinde să meargă mai departe."
+    }
    }
   ],
   "unit": "fizica-7-u2"
@@ -54434,7 +55611,11 @@ window.BANK = {
      "Alegi unitatea rezultatului"
     ],
     "a": 1,
-    "e": "Începi cu datele și cu ce se cere; abia apoi alegi relația."
+    "e": "Începi cu datele și cu ce se cere; abia apoi alegi relația.",
+    "g": {
+     "0": "Fără date notate, e ușor să alegi relația greșită sau să uiți o transformare.",
+     "2": "Verificarea vine la sfârșit. La început trebuie să știi ce ai și ce cauți."
+    }
    },
    {
     "id": "fpr-m2",
@@ -54443,7 +55624,8 @@ window.BANK = {
     "t": "tf",
     "q": "Masa de 300 g se introduce în formule ca 300, fără transformare.",
     "a": false,
-    "e": "Corect: 300 g = 0,3 kg, fiindcă formulele se folosesc cu unități SI."
+    "e": "Corect: 300 g = 0,3 kg, fiindcă formulele se folosesc cu unități SI.",
+    "g": "300 ar însemna 300 kg. Formulele cer kilograme, deci împarte la 1 000."
    },
    {
     "id": "fpr-m3",
@@ -54452,7 +55634,11 @@ window.BANK = {
     "t": "num",
     "q": "Un corp are masa de 12 kg. Ce greutate are, în newtoni? (g = 10 m/s²)",
     "a": 120,
-    "e": "G = m · g = 12 · 10 = 120 N."
+    "e": "G = m · g = 12 · 10 = 120 N.",
+    "g": {
+     "1.2": "Ai împărțit la g. Greutatea este masa înmulțită cu g.",
+     "12": "12 este masa, în kilograme. Greutatea, în newtoni, este m · g."
+    }
    },
    {
     "id": "fpr-m4",
@@ -54461,7 +55647,12 @@ window.BANK = {
     "t": "num",
     "q": "Un vas de 600 g conține 2,5 L de apă (2,5 kg). Cu ce forță apasă pe masă, în newtoni? (g = 10 m/s²)",
     "a": 31,
-    "e": "Masa totală 0,6 + 2,5 = 3,1 kg, deci F = 3,1 · 10 = 31 N."
+    "e": "Masa totală 0,6 + 2,5 = 3,1 kg, deci F = 3,1 · 10 = 31 N.",
+    "g": {
+     "25": "Ai luat doar apa. Pe masă apasă și vasul: transformă 600 g în kilograme și adună.",
+     "6025": "Ai adunat grame cu kilograme. Transformă întâi: 600 g = 0,6 kg.",
+     "3.1": "3,1 este masa, în kilograme. Forța, în newtoni, este m · g."
+    }
    },
    {
     "id": "fpr-m5",
@@ -54470,7 +55661,10 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 2 kg se află la 5 m înălțime. Ce energie potențială gravitațională are, în jouli? (g = 10 m/s²)",
     "a": 100,
-    "e": "Ep = m · g · h = 2 · 10 · 5 = 100 J."
+    "e": "Ep = m · g · h = 2 · 10 · 5 = 100 J.",
+    "g": {
+     "10": "Ai uitat de g. Energia potențială este m · g · h, cu g = 10 m/s²."
+    }
    },
    {
     "id": "fpr-m6",
@@ -54479,7 +55673,10 @@ window.BANK = {
     "t": "num",
     "q": "Un motor efectuează 3 000 J în 10 s. Ce putere are, în wați?",
     "a": 300,
-    "e": "P = L / Δt = 3 000 / 10 = 300 W."
+    "e": "P = L / Δt = 3 000 / 10 = 300 W.",
+    "g": {
+     "30000": "Ai înmulțit. Puterea este lucrul făcut într-o secundă, deci împarte la timp."
+    }
    },
    {
     "id": "fpr-m7",
@@ -54488,7 +55685,12 @@ window.BANK = {
     "t": "num",
     "q": "Ridici un corp de 80 kg cu un scripete mobil ideal. Ce forță minimă îți trebuie, în newtoni? (g = 10 m/s²)",
     "a": 400,
-    "e": "G = 800 N; scripetele mobil ideal înjumătățește forța: 400 N."
+    "e": "G = 800 N; scripetele mobil ideal înjumătățește forța: 400 N.",
+    "g": {
+     "800": "Așa ar fi la scripetele fix. Cel mobil împarte greutatea între două ramuri ale firului.",
+     "40": "Ai folosit masa în loc de greutate. Află întâi G = m · g.",
+     "1600": "Ai dublat. Scripetele mobil îți ușurează munca: greutatea stă pe două ramuri ale firului."
+    }
    },
    {
     "id": "fpr-m8",
@@ -54497,7 +55699,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cu cât brațul forței e mai lung față de brațul rezistenței, cu atât forța necesară e mai mică.",
     "a": true,
-    "e": "Din F₁ · b₁ = F₂ · b₂: un braț mai lung la forță înseamnă o forță mai mică."
+    "e": "Din F₁ · b₁ = F₂ · b₂: un braț mai lung la forță înseamnă o forță mai mică.",
+    "g": "Gândește-te la o rangă: cu cât apeși mai departe de sprijin, cu atât e mai ușor."
    },
    {
     "id": "fpr-m9",
@@ -54506,7 +55709,12 @@ window.BANK = {
     "t": "num",
     "q": "Pistonul mic al unei prese hidraulice are 10 cm², cel mare 200 cm². Pe cel mic apeși cu 50 N. Ce forță apare pe cel mare, în newtoni?",
     "a": 1000,
-    "e": "F₂ = F₁ · S₂ / S₁ = 50 · 200 / 10 = 1 000 N."
+    "e": "F₂ = F₁ · S₂ / S₁ = 50 · 200 / 10 = 1 000 N.",
+    "g": {
+     "2.5": "Ai inversat ariile. Pistonul mare primește o forță mai mare, nu mai mică.",
+     "10000": "Ai înmulțit cu aria mare. Contează de câte ori e mai mare decât cea mică.",
+     "20": "20 este raportul ariilor. Mai înmulțește cu forța de pe pistonul mic."
+    }
    },
    {
     "id": "fpr-m10",
@@ -54515,7 +55723,10 @@ window.BANK = {
     "t": "num",
     "q": "O forță de 600 N apasă pe o suprafață de 0,03 m². Ce presiune este, în pascali?",
     "a": 20000,
-    "e": "p = F / S = 600 / 0,03 = 20 000 Pa."
+    "e": "p = F / S = 600 / 0,03 = 20 000 Pa.",
+    "g": {
+     "18": "Ai înmulțit. Presiunea este forța împărțită la arie."
+    }
    },
    {
     "id": "fpr-m11",
@@ -54524,7 +55735,10 @@ window.BANK = {
     "t": "num",
     "q": "Un sunet cu frecvența de 20 Hz se propagă cu 340 m/s. Care e lungimea lui de undă, în metri?",
     "a": 17,
-    "e": "λ = c / ν = 340 / 20 = 17 m."
+    "e": "λ = c / ν = 340 / 20 = 17 m.",
+    "g": {
+     "6800": "Ai înmulțit. Lungimea de undă este viteza împărțită la frecvență."
+    }
    },
    {
     "id": "fpr-m12",
@@ -54533,7 +55747,8 @@ window.BANK = {
     "t": "tf",
     "q": "La ecou, distanța până la obstacol e c · t, unde t e timpul până la auzirea ecoului.",
     "a": false,
-    "e": "Corect: sunetul merge dus-întors, deci d = c · t / 2."
+    "e": "Corect: sunetul merge dus-întors, deci d = c · t / 2.",
+    "g": "c · t este tot drumul, dus-întors. Obstacolul e la jumătate."
    },
    {
     "id": "fpr-1",
@@ -54542,7 +55757,12 @@ window.BANK = {
     "t": "num",
     "q": "Un resort cu k = 100 N/m se alungește cu 5 cm. Ce forță elastică apare, în newtoni?",
     "a": 5,
-    "e": "Δl = 0,05 m; Fe = k · Δl = 100 · 0,05 = 5 N."
+    "e": "Δl = 0,05 m; Fe = k · Δl = 100 · 0,05 = 5 N.",
+    "g": {
+     "500": "Ai lăsat alungirea în centimetri. Constanta e în N/m, deci transformă în metri: 0,05 m.",
+     "2000": "Ai împărțit. Forța elastică este k înmulțit cu alungirea, în metri.",
+     "20": "Ai împărțit. Forța elastică este k înmulțit cu alungirea, în metri."
+    }
    },
    {
     "id": "fpr-2",
@@ -54551,7 +55771,12 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 2 kg are viteza 6 m/s. Ce energie cinetică are, în jouli?",
     "a": 36,
-    "e": "Ec = m · v² / 2 = 2 · 36 / 2 = 36 J."
+    "e": "Ec = m · v² / 2 = 2 · 36 / 2 = 36 J.",
+    "g": {
+     "72": "Ai uitat să împarți la 2. Formula este Ec = m · v² / 2.",
+     "6": "Ai uitat să ridici viteza la pătrat. Formula este Ec = m · v² / 2.",
+     "12": "Lipsesc doi pași: viteza la pătrat și împărțirea la 2. Formula este Ec = m · v² / 2."
+    }
    },
    {
     "id": "fpr-3",
@@ -54560,7 +55785,14 @@ window.BANK = {
     "t": "num",
     "q": "Un corp cade liber de la 20 m, fără frecări. Cu ce viteză ajunge la sol, în m/s? (g = 10 m/s²)",
     "a": 20,
-    "e": "v² = 2 · g · h = 400, deci v = 20 m/s."
+    "e": "v² = 2 · g · h = 400, deci v = 20 m/s.",
+    "g": {
+     "400": "400 este v². Mai ai un pas: rădăcina pătrată.",
+     "200": "Ai înmulțit doar g cu h. Formula este v² = 2 · g · h, apoi vine rădăcina pătrată.",
+     "14.1": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "14.14": "Ai uitat de 2 sub radical: v = √(2 · g · h).",
+     "14": "Ai uitat de 2 sub radical: v = √(2 · g · h)."
+    }
    },
    {
     "id": "fpr-4",
@@ -54569,7 +55801,11 @@ window.BANK = {
     "t": "num",
     "q": "O greutate de 300 N e la 0,5 m de sprijinul unei pârghii. La ce forță, în newtoni, e în echilibru cu un braț de 1,5 m?",
     "a": 100,
-    "e": "F · 1,5 = 300 · 0,5, deci F = 150 / 1,5 = 100 N."
+    "e": "F · 1,5 = 300 · 0,5, deci F = 150 / 1,5 = 100 N.",
+    "g": {
+     "900": "Ai inversat brațele. Pe brațul lung ai nevoie de o forță mai mică decât greutatea.",
+     "150": "150 N · m este momentul greutății. Mai împarte la brațul forței tale."
+    }
    },
    {
     "id": "fpr-5",
@@ -54578,7 +55814,10 @@ window.BANK = {
     "t": "num",
     "q": "Ce presiune hidrostatică e în apă (1 000 kg/m³) la adâncimea de 5 m, în pascali? (g = 10 m/s²)",
     "a": 50000,
-    "e": "p = ρ · g · h = 1 000 · 10 · 5 = 50 000 Pa."
+    "e": "p = ρ · g · h = 1 000 · 10 · 5 = 50 000 Pa.",
+    "g": {
+     "5000": "Ai uitat de g. Formula este p = ρ · g · h."
+    }
    },
    {
     "id": "fpr-6",
@@ -54587,7 +55826,10 @@ window.BANK = {
     "t": "num",
     "q": "Un corp cu volumul de 0,003 m³ e scufundat complet în apă (1 000 kg/m³). Ce forță arhimedică apare, în newtoni? (g = 10 m/s²)",
     "a": 30,
-    "e": "FA = ρ · V · g = 1 000 · 0,003 · 10 = 30 N."
+    "e": "FA = ρ · V · g = 1 000 · 0,003 · 10 = 30 N.",
+    "g": {
+     "3": "Ai uitat de g. Formula este FA = ρ · V · g."
+    }
    },
    {
     "id": "fpr-7",
@@ -54596,7 +55838,12 @@ window.BANK = {
     "t": "num",
     "q": "Un sunet are frecvența de 1 700 Hz, iar viteza lui în aer e 340 m/s. Care e lungimea de undă, în centimetri?",
     "a": 20,
-    "e": "λ = 340 / 1 700 = 0,2 m = 20 cm."
+    "e": "λ = 340 / 1 700 = 0,2 m = 20 cm.",
+    "g": {
+     "0.2": "Rezultatul e bun în metri. Întrebarea cere centimetri: înmulțește cu 100.",
+     "5": "Ai împărțit invers. Lungimea de undă este viteza împărțită la frecvență.",
+     "500": "Ai împărțit invers. Lungimea de undă este viteza împărțită la frecvență."
+    }
    },
    {
     "id": "fpr-8",
@@ -54611,7 +55858,11 @@ window.BANK = {
      "15"
     ],
     "a": 1,
-    "e": "η = 60 / 75 = 0,8 = 80 %."
+    "e": "η = 60 / 75 = 0,8 = 80 %.",
+    "g": {
+     "2": "Ai împărțit invers. Randamentul nu poate trece de 1.",
+     "3": "Ai scăzut: 15 J este lucrul pierdut. Randamentul este un raport."
+    }
    },
    {
     "id": "fpr-9",
@@ -54660,7 +55911,10 @@ window.BANK = {
      "refracția"
     ],
     "a": 1,
-    "e": "Vibrația sursei sonore."
+    "e": "Vibrația sursei sonore.",
+    "g": {
+     "0": "Reflexia produce ecoul, adică întoarcerea unui sunet care există deja."
+    }
    },
    {
     "id": "fyp-m2",
@@ -54669,7 +55923,8 @@ window.BANK = {
     "t": "tf",
     "q": "Undele sonore sunt longitudinale.",
     "a": true,
-    "e": "Oscilațiile mediului au direcția propagării."
+    "e": "Oscilațiile mediului au direcția propagării.",
+    "g": "Pare un val, dar particulele de aer oscilează pe direcția în care merge sunetul."
    },
    {
     "id": "fyp-m3",
@@ -54684,7 +55939,7 @@ window.BANK = {
      "plămân"
     ],
     "a": 1,
-    "e": "Laringele, în gât."
+    "e": "Corzile vocale sunt în laringe, în gât; aerul expirat le face să vibreze."
    },
    {
     "id": "fyp-m4",
@@ -54693,7 +55948,11 @@ window.BANK = {
     "t": "num",
     "q": "Frecvența corzilor vocale ale unui copil este 300 Hz. Câte oscilații fac într-o secundă?",
     "a": 300,
-    "e": "ν = 300 Hz = 300 oscilații pe secundă."
+    "e": "ν = 300 Hz = 300 oscilații pe secundă.",
+    "g": {
+     "5": "Ai împărțit la 60, ca și cum ar fi pe minut. Hertzul numără oscilațiile dintr-o secundă.",
+     "18000": "Ai calculat pentru un minut. Întrebarea cere o secundă."
+    }
    },
    {
     "id": "fyp-m5",
@@ -54763,7 +56022,11 @@ window.BANK = {
      "1 000 Hz"
     ],
     "a": 0,
-    "e": "Femei ~210 Hz, copii ~300 Hz."
+    "e": "Femei ~210 Hz, copii ~300 Hz.",
+    "g": {
+     "1": "Aceasta e frecvența medie la femei. Vocea bărbaților e mai gravă.",
+     "2": "Aceasta e frecvența medie la copii. Vocea bărbaților e mai gravă."
+    }
    },
    {
     "id": "fyp-4",
@@ -54781,7 +56044,11 @@ window.BANK = {
     "t": "num",
     "q": "Corzile vocale vibrează cu 125 Hz. Câte oscilații fac în 4 s?",
     "a": 500,
-    "e": "N = ν · t = 125 · 4 = 500."
+    "e": "N = ν · t = 125 · 4 = 500.",
+    "g": {
+     "31.25": "Ai împărțit. În mai multe secunde sunt mai multe oscilații, deci înmulțești.",
+     "125": "Atâtea sunt într-o secundă. Aici sunt 4 secunde."
+    }
    },
    {
     "id": "fyp-6",
@@ -54796,7 +56063,10 @@ window.BANK = {
      "gripa"
     ],
     "a": 0,
-    "e": "Inflamarea lor schimbă vocea sau o face să dispară."
+    "e": "Inflamarea lor schimbă vocea sau o face să dispară.",
+    "g": {
+     "1": "Otita e la ureche. Corzile vocale sunt în laringe."
+    }
    },
    {
     "id": "fyp-7",
@@ -54820,7 +56090,10 @@ window.BANK = {
      "optică"
     ],
     "a": 1,
-    "e": "Cimatica, în 1967."
+    "e": "Hans Jenny a folosit numele cimatică în 1967.",
+    "g": {
+     "0": "Acustica studiază sunetul în general. Aici e vorba doar de figurile făcute de vibrații."
+    }
    }
   ],
   "unit": "fizica-7-u6"
@@ -54837,7 +56110,8 @@ window.BANK = {
     "t": "tf",
     "q": "Părul lung se lasă desfăcut, dacă lucrezi cu atenție.",
     "a": false,
-    "e": "Corect: părul lung se leagă la spate ca să nu se agațe de aparate."
+    "e": "Corect: părul lung se leagă la spate ca să nu se agațe de aparate.",
+    "g": "Atenția nu ajunge: părul se poate agăța de un aparat sau poate atinge o flacără fără să simți."
    },
    {
     "id": "flb-m2",
@@ -54876,7 +56150,8 @@ window.BANK = {
     "t": "tf",
     "q": "Poți face un experiment care nu e în fișa de lucru, dacă ai o idee bună.",
     "a": false,
-    "e": "Corect: experimentele neautorizate de profesor sunt interzise."
+    "e": "Corect: experimentele neautorizate de profesor sunt interzise.",
+    "g": "Ideea poate fi bună, dar riscurile nu le vezi mereu singur. Întâi i-o arăți profesorului."
    },
    {
     "id": "flb-m5",
@@ -54894,7 +56169,8 @@ window.BANK = {
     "t": "tf",
     "q": "Poți face singur legături la priză, dacă ai atenție.",
     "a": false,
-    "e": "Corect: nu se fac legături la priză fără controlul profesorului."
+    "e": "Corect: nu se fac legături la priză fără controlul profesorului.",
+    "g": "Atenția nu ajunge: la priză, o singură greșeală poate fi gravă. Lucrezi doar sub controlul profesorului."
    },
    {
     "id": "flb-1",
@@ -54998,7 +56274,10 @@ window.BANK = {
      "Doar dacă e aprobat de colegi"
     ],
     "a": 1,
-    "e": "Echipamentele în funcțiune nu se lasă nesupravegheate."
+    "e": "Echipamentele în funcțiune nu se lasă nesupravegheate.",
+    "g": {
+     "0": "Și un minut e destul ca aparatul să se încingă sau cineva să-l atingă. Pornit, nu se lasă singur."
+    }
    }
   ],
   "unit": "fizica-7-u1"
@@ -55021,7 +56300,10 @@ window.BANK = {
      "cât de lungă e deplasarea"
     ],
     "a": 1,
-    "e": "P = L / Δt."
+    "e": "P = L / Δt: cât lucru mecanic se face în fiecare secundă.",
+    "g": {
+     "0": "Lucrul total nu spune cât de repede s-a făcut. Puterea ține cont de timp."
+    }
    },
    {
     "id": "fwb-m2",
@@ -55030,7 +56312,11 @@ window.BANK = {
     "t": "num",
     "q": "Un motor efectuează 6 000 J în 30 s. Ce putere are, în wați?",
     "a": 200,
-    "e": "P = 6 000 / 30 = 200 W."
+    "e": "P = 6 000 / 30 = 200 W.",
+    "g": {
+     "180000": "Ai înmulțit. Puterea este lucrul făcut într-o secundă, deci împarte la timp.",
+     "0.005": "Ai împărțit invers. Puterea este lucrul mecanic împărțit la timp."
+    }
    },
    {
     "id": "fwb-m3",
@@ -55039,7 +56325,8 @@ window.BANK = {
     "t": "tf",
     "q": "Kilowatt-ora este o unitate de putere.",
     "a": false,
-    "e": "Corect: kilowatt-ora măsoară lucru mecanic (energie); 1 kWh = 3,6 MJ."
+    "e": "Corect: kilowatt-ora măsoară lucru mecanic (energie); 1 kWh = 3,6 MJ.",
+    "g": "Kilowattul e unitatea de putere. Înmulțit cu ore, dă lucru mecanic, adică energie."
    },
    {
     "id": "fwb-m4",
@@ -55048,7 +56335,10 @@ window.BANK = {
     "t": "num",
     "q": "O forță constantă de 300 N mișcă uniform un corp cu 4 m/s, pe direcția forței. Ce putere are, în wați?",
     "a": 1200,
-    "e": "P = F · v = 300 · 4 = 1 200 W."
+    "e": "P = F · v = 300 · 4 = 1 200 W.",
+    "g": {
+     "75": "Ai împărțit. Când corpul merge uniform, puterea este forța înmulțită cu viteza."
+    }
    },
    {
     "id": "fwb-m5",
@@ -55057,7 +56347,8 @@ window.BANK = {
     "t": "tf",
     "q": "Randamentul mecanic poate fi mai mare decât 1.",
     "a": false,
-    "e": "Lucrul util nu poate depăși lucrul consumat: η ≤ 1."
+    "e": "Lucrul util nu poate depăși lucrul consumat: η ≤ 1.",
+    "g": "Ar însemna să obții mai mult decât consumi. Frecările fac exact invers."
    },
    {
     "id": "fwb-m6",
@@ -55066,7 +56357,12 @@ window.BANK = {
     "t": "num",
     "q": "Un mecanism are Lu = 360 J și Lc = 450 J. Ce randament are, în procente?",
     "a": 80,
-    "e": "η = 360 / 450 = 0,8 = 80 %."
+    "e": "η = 360 / 450 = 0,8 = 80 %.",
+    "g": {
+     "125": "Ai împărțit invers. Randamentul e lucrul util împărțit la cel consumat, deci nu trece de 100%.",
+     "0.8": "Raportul e bun. Întrebarea cere procente: mai înmulțește cu 100.",
+     "90": "90 J este lucrul pierdut. Randamentul este un raport, nu o diferență."
+    }
    },
    {
     "id": "fwb-m7",
@@ -55075,7 +56371,12 @@ window.BANK = {
     "t": "num",
     "q": "Un aparat de 2 kW funcționează 3 ore. Câte kWh consumă?",
     "a": 6,
-    "e": "E = P · t = 2 · 3 = 6 kWh."
+    "e": "E = P · t = 2 · 3 = 6 kWh.",
+    "g": {
+     "6000": "Ai lucrat în wați. Întrebarea cere kWh, deci lasă puterea în kilowați.",
+     "1.5": "Ai împărțit. Energia consumată este puterea înmulțită cu timpul.",
+     "21600000": "Ai calculat în jouli. Întrebarea cere kWh: kilowați înmulțiți cu ore."
+    }
    },
    {
     "id": "fwb-1",
@@ -55084,7 +56385,12 @@ window.BANK = {
     "t": "num",
     "q": "O macara ridică uniform 400 kg la 15 m în 30 s. Ce putere are, în wați? (g = 10 m/s²)",
     "a": 2000,
-    "e": "L = m · g · h = 400 · 10 · 15 = 60 000 J; P = 60 000 / 30 = 2 000 W."
+    "e": "L = m · g · h = 400 · 10 · 15 = 60 000 J; P = 60 000 / 30 = 2 000 W.",
+    "g": {
+     "200": "Ai folosit masa în loc de greutate. Macaraua învinge m · g, cu g = 10 m/s².",
+     "60000": "60 000 J este lucrul mecanic. Puterea mai cere împărțirea la timp.",
+     "1800000": "Ai înmulțit cu timpul. Puterea este lucrul făcut într-o secundă, deci împarte."
+    }
    },
    {
     "id": "fwb-2",
@@ -55093,7 +56399,13 @@ window.BANK = {
     "t": "num",
     "q": "O mașină merge uniform cu 90 km/h (25 m/s), cu forța de tracțiune de 1 600 N. Ce putere dezvoltă motorul, în kilowați?",
     "a": 40,
-    "e": "P = F · v = 1 600 · 25 = 40 000 W = 40 kW."
+    "e": "P = F · v = 1 600 · 25 = 40 000 W = 40 kW.",
+    "g": {
+     "40000": "Calculul e bun, dar rezultatul e în wați. Întrebarea cere kilowați: împarte la 1 000.",
+     "144": "Ai folosit viteza în km/h. În formulă intră viteza în m/s, dată în paranteză.",
+     "144000": "Ai folosit viteza în km/h. În formulă intră viteza în m/s, dată în paranteză.",
+     "64": "Ai împărțit. Când mașina merge uniform, puterea este forța înmulțită cu viteza."
+    }
    },
    {
     "id": "fwb-3",
@@ -55102,7 +56414,10 @@ window.BANK = {
     "t": "num",
     "q": "Un motor de 2 000 W trebuie să efectueze un lucru mecanic de 30 000 J. În cât timp, în secunde?",
     "a": 15,
-    "e": "Δt = L / P = 30 000 / 2 000 = 15 s."
+    "e": "Δt = L / P = 30 000 / 2 000 = 15 s.",
+    "g": {
+     "60000000": "Ai înmulțit. Din P = L / t, timpul se află împărțind lucrul mecanic la putere."
+    }
    },
    {
     "id": "fwb-4",
@@ -55117,7 +56432,11 @@ window.BANK = {
      "η = Lu − Lc"
     ],
     "a": 1,
-    "e": "Randamentul este raportul dintre ce obții (Lu) și ce consumi (Lc)."
+    "e": "Randamentul este raportul dintre ce obții (Lu) și ce consumi (Lc).",
+    "g": {
+     "0": "Ai răsturnat raportul. Așa ar ieși mai mare decât 1, ceea ce nu se poate.",
+     "3": "Lc − Lu arată cât se pierde. Randamentul este un raport."
+    }
    },
    {
     "id": "fwb-5",
@@ -55157,7 +56476,12 @@ window.BANK = {
     "t": "num",
     "q": "O macara ridică o greutate de 4 000 N la 10 m, iar forța de tracțiune a motorului face lucrul consumat de 50 000 J. Ce randament are, în procente?",
     "a": 80,
-    "e": "Lu = 4 000 · 10 = 40 000 J; η = 40 000 / 50 000 = 0,8 = 80 %."
+    "e": "Lu = 4 000 · 10 = 40 000 J; η = 40 000 / 50 000 = 0,8 = 80 %.",
+    "g": {
+     "125": "Ai împărțit invers. Randamentul e lucrul util împărțit la cel consumat, deci nu trece de 100%.",
+     "0.8": "Raportul e bun. Întrebarea cere procente: mai înmulțește cu 100.",
+     "8": "Ai împărțit greutatea la lucrul consumat. Află întâi lucrul util: greutatea înmulțită cu înălțimea."
+    }
    },
    {
     "id": "fwb-8",
@@ -55172,7 +56496,11 @@ window.BANK = {
      "randament mai mare, obligatoriu"
     ],
     "a": 1,
-    "e": "P = L / Δt: același L, Δt mai mic înseamnă P mai mare."
+    "e": "P = L / Δt: același L, Δt mai mic înseamnă P mai mare.",
+    "g": {
+     "2": "Lucrul e același, dar timpul diferă. Cine termină mai repede lucrează cu putere mai mare.",
+     "0": "E invers: puterea e lucrul împărțit la timp, iar un timp mai mic dă un rezultat mai mare."
+    }
    }
   ],
   "unit": "fizica-7-u3"
@@ -55195,7 +56523,10 @@ window.BANK = {
      "perpendicular"
     ],
     "a": 1,
-    "e": "Originea fiecăreia în vârful precedentei."
+    "e": "Originea fiecăreia în vârful precedentei.",
+    "g": {
+     "0": "Din același punct pornesc la regula paralelogramului. Aici fiecare forță începe unde se termină cealaltă."
+    }
    },
    {
     "id": "fvi-m2",
@@ -55204,7 +56535,7 @@ window.BANK = {
     "t": "tf",
     "q": "Rezultanta unește originea primei forțe cu vârful ultimei.",
     "a": true,
-    "e": "Închide poligonul."
+    "e": "Săgeata rezultantei pornește de unde ai început și ajunge unde ai terminat poligonul."
    },
    {
     "id": "fvi-m3",
@@ -55213,7 +56544,10 @@ window.BANK = {
     "t": "num",
     "q": "Forțele de 3 N și 5 N, același sens și aceeași direcție. Rezultanta (N):",
     "a": 8,
-    "e": "3 + 5 = 8 N."
+    "e": "3 + 5 = 8 N.",
+    "g": {
+     "2": "Ai scăzut forțele. Așa faci când au sensuri contrare; aici au același sens."
+    }
    },
    {
     "id": "fvi-m4",
@@ -55222,7 +56556,11 @@ window.BANK = {
     "t": "num",
     "q": "Forțele de 3 N și 5 N, aceeași direcție, sensuri contrare. Rezultanta (N):",
     "a": 2,
-    "e": "5 − 3 = 2 N."
+    "e": "5 − 3 = 2 N.",
+    "g": {
+     "8": "Ai adunat forțele. Au sensuri contrare, deci se scad.",
+     "-2": "Mărimea unei forțe se scrie fără minus. Sensul se spune în cuvinte: al forței mai mari."
+    }
    },
    {
     "id": "fvi-m5",
@@ -55246,7 +56584,10 @@ window.BANK = {
      "doar greutatea"
     ],
     "a": 1,
-    "e": "Compunerea mai multor vectori."
+    "e": "Compunerea mai multor vectori.",
+    "g": {
+     "0": "Merge și pentru două forțe, dar avantajul ei e că nu se oprește la două."
+    }
    },
    {
     "id": "fvi-2",
@@ -55255,7 +56596,11 @@ window.BANK = {
     "t": "num",
     "q": "8 N spre Est, 20 N spre Vest, pe aceeași dreaptă. Rezultanta (N):",
     "a": 12,
-    "e": "20 − 8 = 12 N, spre Vest."
+    "e": "20 − 8 = 12 N, spre Vest.",
+    "g": {
+     "28": "Ai adunat forțele. Una trage spre Est, cealaltă spre Vest, deci se scad.",
+     "-12": "Mărimea unei forțe se scrie fără minus. Sensul se spune în cuvinte: spre Vest."
+    }
    },
    {
     "id": "fvi-3",
@@ -55270,7 +56615,11 @@ window.BANK = {
      "se rotește mereu"
     ],
     "a": 2,
-    "e": "Își păstrează starea de mișcare."
+    "e": "Își păstrează starea de mișcare.",
+    "g": {
+     "0": "Rezultanta nulă nu oprește corpul: nu-i mai schimbă viteza.",
+     "1": "Accelerația apare doar când rezultanta nu e zero."
+    }
    },
    {
     "id": "fvi-4",
@@ -55310,7 +56659,12 @@ window.BANK = {
     "t": "num",
     "q": "10 N spre Nord, 6 N spre Sud și 4 N spre Sud. Rezultanta (N):",
     "a": 0,
-    "e": "10 − 10 = 0."
+    "e": "Spre Sud trag împreună 6 + 4 = 10 N, cât trage și cealaltă spre Nord: 10 − 10 = 0.",
+    "g": {
+     "20": "Ai adunat toate forțele. Cele spre Sud trag invers față de cea spre Nord.",
+     "8": "Ai adunat forța de 4 N la cele spre Nord. Și ea trage spre Sud.",
+     "4": "Ai uitat o forță: spre Sud mai trage una, de 4 N."
+    }
    },
    {
     "id": "fvi-7",
@@ -55319,7 +56673,7 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă poligonul forțelor se închide singur (ultima forță se termină în originea primei), rezultanta este zero.",
     "a": true,
-    "e": "Echilibru."
+    "e": "Ultima săgeată ajunge de unde a pornit prima, deci nu mai rămâne nimic de unit: R = 0."
    },
    {
     "id": "fvi-8",
@@ -55334,7 +56688,10 @@ window.BANK = {
      "niciunul"
     ],
     "a": 1,
-    "e": "Al forței mai mari."
+    "e": "Câștigă forța mai mare; mărimea rezultantei e diferența lor.",
+    "g": {
+     "0": "Câștigă forța care trage mai tare, ca la trasul de frânghie."
+    }
    }
   ],
   "unit": "fizica-7-u2"
@@ -55366,7 +56723,10 @@ window.BANK = {
      "zero"
     ],
     "a": 1,
-    "e": "Fa = R; scripetele fix doar schimbă direcția forței."
+    "e": "Fa = R; scripetele fix doar schimbă direcția forței.",
+    "g": {
+     "0": "Jumătate e la scripetele mobil. Cel fix doar schimbă direcția forței."
+    }
    },
    {
     "id": "fs-m3",
@@ -55375,7 +56735,11 @@ window.BANK = {
     "t": "num",
     "q": "Ridici un corp cu 3 m folosind un scripete fix. Cu câți metri tragi de fir?",
     "a": 3,
-    "e": "La scripetele fix da = dr."
+    "e": "La scripetele fix da = dr.",
+    "g": {
+     "6": "Ai dublat, ca la scripetele mobil. Cel fix doar schimbă direcția forței.",
+     "1.5": "Ai înjumătățit. Scripetele fix nu schimbă nici forța, nici drumul, doar direcția."
+    }
    },
    {
     "id": "fs-m4",
@@ -55384,7 +56748,11 @@ window.BANK = {
     "t": "num",
     "q": "Cu un scripete mobil ideal ridici uniform un corp de 800 N. Cu ce forță tragi, în newtoni?",
     "a": 400,
-    "e": "Fa = R / 2 = 400 N."
+    "e": "Greutatea stă pe două ramuri ale firului: Fa = R / 2 = 400 N.",
+    "g": {
+     "800": "Așa ar fi la scripetele fix. Cel mobil împarte greutatea între două ramuri ale firului.",
+     "1600": "Ai dublat. Scripetele mobil îți ușurează munca: greutatea stă pe două ramuri ale firului."
+    }
    },
    {
     "id": "fs-m5",
@@ -55393,7 +56761,11 @@ window.BANK = {
     "t": "num",
     "q": "Cu un scripete mobil ridici un corp cu 2 m. Cu câți metri trebuie să tragi de fir?",
     "a": 4,
-    "e": "da = 2 · dr = 4 m."
+    "e": "Trebuie să scurtezi două ramuri ale firului: da = 2 · dr = 4 m.",
+    "g": {
+     "2": "Așa ar fi la scripetele fix. La cel mobil trebuie să scurtezi două ramuri ale firului.",
+     "1": "Ai înjumătățit drumul. La scripetele mobil se înjumătățește forța, iar drumul crește."
+    }
    },
    {
     "id": "fs-m6",
@@ -55411,7 +56783,14 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 900 N este ridicat uniform cu un scripete fix, trăgând cu 1 000 N. Cât este randamentul, în procente?",
     "a": 90,
-    "e": "η = R / Fa = 900 / 1 000 = 0,9 = 90%."
+    "e": "η = R / Fa = 900 / 1 000 = 0,9 = 90%.",
+    "g": {
+     "111": "Ai împărțit invers. Randamentul nu poate trece de 100%.",
+     "111.1": "Ai împărțit invers. Randamentul nu poate trece de 100%.",
+     "111.11": "Ai împărțit invers. Randamentul nu poate trece de 100%.",
+     "0.9": "Raportul e bun. Întrebarea cere procente: mai înmulțește cu 100.",
+     "100": "Ai scăzut. 100 N e forța în plus, din cauza frecărilor. Randamentul este un raport."
+    }
    },
    {
     "id": "fs-1",
@@ -55426,7 +56805,11 @@ window.BANK = {
      "0"
     ],
     "a": 2,
-    "e": "Scripetele ideal nu are frecări: Lu = Lc, deci η = 1."
+    "e": "Scripetele ideal nu are frecări: Lu = Lc, deci η = 1.",
+    "g": {
+     "1": "0,5 e raportul forțelor la scripetele mobil. Randamentul compară lucrurile mecanice.",
+     "0": "Randamentul nu poate fi mai mare decât 1: n-ai cum să obții mai mult decât consumi."
+    }
    },
    {
     "id": "fs-2",
@@ -55435,7 +56818,12 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 1 200 N este ridicat uniform cu un scripete mobil ideal de mai mulți muncitori, care trag fiecare vertical cu 200 N. Câți muncitori sunt necesari?",
     "a": 3,
-    "e": "Forța totală necesară: 1 200 / 2 = 600 N; 600 / 200 = 3 muncitori."
+    "e": "Forța totală necesară: 1 200 / 2 = 600 N; 600 / 200 = 3 muncitori.",
+    "g": {
+     "6": "Atâția ar fi nevoie la un scripete fix. Cel mobil înjumătățește forța.",
+     "12": "Ai dublat greutatea. Scripetele mobil o împarte la 2.",
+     "600": "600 N este forța totală necesară. Mai împarte la forța unui muncitor."
+    }
    },
    {
     "id": "fs-3",
@@ -55444,7 +56832,12 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 1 600 N este ridicat uniform cu un scripete mobil, trăgând cu 1 000 N. Cât este randamentul, în procente?",
     "a": 80,
-    "e": "η = R / (2 · Fa) = 1 600 / 2 000 = 0,8 = 80%."
+    "e": "η = R / (2 · Fa) = 1 600 / 2 000 = 0,8 = 80%.",
+    "g": {
+     "160": "Ai folosit formula de la scripetele fix. La cel mobil, forța trage pe un drum dublu.",
+     "0.8": "Raportul e bun. Întrebarea cere procente: mai înmulțește cu 100.",
+     "62.5": "Ai împărțit invers și ai uitat că la scripetele mobil drumul forței e dublu."
+    }
    },
    {
     "id": "fs-4",
@@ -55459,7 +56852,10 @@ window.BANK = {
      "dublează viteza corpului"
     ],
     "a": 1,
-    "e": "Tragi în jos și corpul urcă; e mai comod și te poți ajuta de greutatea ta."
+    "e": "Tragi în jos și corpul urcă; e mai comod și te poți ajuta de greutatea ta.",
+    "g": {
+     "2": "Greutatea nu se schimbă, și nici forța. Altceva devine mai comod."
+    }
    },
    {
     "id": "fs-5",
@@ -55468,7 +56864,8 @@ window.BANK = {
     "t": "tf",
     "q": "La un scripete mobil ideal, lucrul mecanic al forței active este jumătate din lucrul mecanic util.",
     "a": false,
-    "e": "Fa e jumătate, dar da e dublu: Fa · da = R · dr. Lucrul mecanic este același."
+    "e": "Fa e jumătate, dar da e dublu: Fa · da = R · dr. Lucrul mecanic este același.",
+    "g": "Forța e jumătate, dar tragi de fir pe un drum dublu, deci lucrul mecanic nu scade."
    },
    {
     "id": "fs-6",
@@ -55499,7 +56896,12 @@ window.BANK = {
     "t": "num",
     "q": "Doi muncitori ridică uniform un corp de 60 kg cu un scripete fix ideal, trăgând la fel (g = 10 N/kg). Cu ce forță trage fiecare, în newtoni?",
     "a": 300,
-    "e": "2F = m · g = 600 N → F = 300 N."
+    "e": "2F = m · g = 600 N → F = 300 N.",
+    "g": {
+     "600": "600 N este forța totală. Doi muncitori o împart în mod egal.",
+     "30": "Ai împărțit masa. Află întâi greutatea: G = m · g.",
+     "150": "Ai mai împărțit o dată la 2, ca la scripetele mobil. Cel fix nu micșorează forța."
+    }
    }
   ],
   "unit": "fizica-7-u4"
@@ -55542,7 +56944,12 @@ window.BANK = {
     "t": "num",
     "q": "O forță normală de 10 N apasă pe 1 cm². Cât este presiunea, în pascali?",
     "a": 100000,
-    "e": "1 cm² = 0,0001 m²; p = 10 / 0,0001 = 100 000 Pa = 100 kPa."
+    "e": "1 cm² = 0,0001 m²; p = 10 / 0,0001 = 100 000 Pa = 100 kPa.",
+    "g": {
+     "10": "Ai lăsat aria în cm². Transform-o: 1 cm² = 0,0001 m².",
+     "1000": "Ai transformat ca la lungimi. Un m² are 10 000 cm², deci 1 cm² = 0,0001 m².",
+     "0.001": "Ai înmulțit. Presiunea este forța împărțită la arie."
+    }
    },
    {
     "id": "fz-m3",
@@ -55566,7 +56973,10 @@ window.BANK = {
      "densimetrul"
     ],
     "a": 1,
-    "e": "Barometrul (cu mercur, aneroid sau electronic)."
+    "e": "Barometrul (cu mercur, aneroid sau electronic).",
+    "g": {
+     "0": "Manometrul măsoară presiunea din vase și incinte. Pentru aerul din jur există alt instrument."
+    }
    },
    {
     "id": "fz-2",
@@ -55575,7 +56985,10 @@ window.BANK = {
     "t": "num",
     "q": "Cât este presiunea hidrostatică la 3 m adâncime în apă, în pascali? (ρ = 1 000 kg/m³, g = 10 N/kg)",
     "a": 30000,
-    "e": "p = 1 000 · 10 · 3 = 30 000 Pa."
+    "e": "p = 1 000 · 10 · 3 = 30 000 Pa.",
+    "g": {
+     "3000": "Ai uitat de g. Formula este p = ρ · g · h."
+    }
    },
    {
     "id": "fz-3",
@@ -55584,7 +56997,8 @@ window.BANK = {
     "t": "tf",
     "q": "Presiunea exercitată din exterior asupra unui lichid se transmite mai tare în direcția în care apeși.",
     "a": false,
-    "e": "Conform legii lui Pascal, se transmite la fel în toate direcțiile."
+    "e": "Conform legii lui Pascal, se transmite la fel în toate direcțiile.",
+    "g": "Lichidul nu „ține minte” direcția: înțeapă o pungă cu apă și strânge, țâșnește în toate părțile."
    },
    {
     "id": "fz-4",
@@ -55593,7 +57007,10 @@ window.BANK = {
     "t": "num",
     "q": "La o presă hidraulică, S₂ / S₁ = 50. Pe pistonul mic apeși cu 60 N. Ce forță, în newtoni, apare la pistonul mare?",
     "a": 3000,
-    "e": "F₂ = 60 · 50 = 3 000 N."
+    "e": "F₂ = 60 · 50 = 3 000 N.",
+    "g": {
+     "1.2": "Ai împărțit. Pistonul mare primește o forță mai mare, deci înmulțești cu raportul ariilor."
+    }
    },
    {
     "id": "fz-5",
@@ -55608,7 +57025,11 @@ window.BANK = {
      "urcă"
     ],
     "a": 2,
-    "e": "ρcorp > ρapă, deci FA < G."
+    "e": "ρcorp > ρapă, deci FA < G.",
+    "g": {
+     "0": "Ar pluti dacă ar fi mai puțin dens decât apa. Compară cele două densități.",
+     "1": "Ar pluti în interior dacă densitățile ar fi egale."
+    }
    },
    {
     "id": "fz-6",
@@ -55617,7 +57038,12 @@ window.BANK = {
     "t": "num",
     "q": "Un corp de 5 kg are volumul de 0,002 m³. Cât arată dinamometrul când corpul e scufundat complet în apă, în newtoni? (ρ = 1 000 kg/m³, g = 10 N/kg)",
     "a": 30,
-    "e": "G = 50 N; FA = 20 N; Ga = 30 N."
+    "e": "G = 50 N; FA = 20 N; Ga = 30 N.",
+    "g": {
+     "50": "50 N este greutatea în aer. Sub apă, forța arhimedică o susține parțial.",
+     "20": "20 N este forța arhimedică. Dinamometrul arată ce rămâne din greutate.",
+     "70": "Ai adunat. Apa împinge corpul în sus, deci indicația scade."
+    }
    },
    {
     "id": "fz-7",
@@ -55641,7 +57067,10 @@ window.BANK = {
      "paharul e prea mic"
     ],
     "a": 1,
-    "e": "Presiunea atmosferică (≈ 100 kPa) e mult mai mare decât presiunea hidrostatică a apei din pahar."
+    "e": "Presiunea atmosferică (≈ 100 kPa) e mult mai mare decât presiunea hidrostatică a apei din pahar.",
+    "g": {
+     "0": "Hârtia udă se lipește puțin, dar nu poate ține greutatea apei. O împinge ceva de jos."
+    }
    }
   ],
   "unit": "fizica-7-u5"
@@ -55688,7 +57117,11 @@ window.BANK = {
      "seismice de suprafață"
     ],
     "a": 1,
-    "e": "Compresii și rarefieri pe direcția de propagare."
+    "e": "Compresii și rarefieri pe direcția de propagare.",
+    "g": {
+     "0": "La transversale, particulele oscilează perpendicular. În aer se apropie și se depărtează pe direcția sunetului.",
+     "2": "Electromagnetică e lumina, care trece și prin vid. Sunetul are nevoie de aer."
+    }
    },
    {
     "id": "fyn-m4",
@@ -55697,7 +57130,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sunetul se propagă prin vid.",
     "a": false,
-    "e": "Corect: sunetul nu se propagă prin vid, are nevoie de un mediu elastic."
+    "e": "Corect: sunetul nu se propagă prin vid, are nevoie de un mediu elastic.",
+    "g": "În filme se aud explozii în spațiu, dar în realitate nu: lipsesc particulele care să vibreze."
    },
    {
     "id": "fyn-m5",
@@ -55712,7 +57146,10 @@ window.BANK = {
      "un sunet mai înalt"
     ],
     "a": 1,
-    "e": "Fără aer nu există mediu care să transmită vibrația."
+    "e": "Fără aer nu există mediu care să transmită vibrația.",
+    "g": {
+     "0": "Ceasul vibrează la fel de tare, dar nu mai are aer care să ducă vibrația până la tine."
+    }
    },
    {
     "id": "fyn-m6",
@@ -55721,7 +57158,8 @@ window.BANK = {
     "t": "tf",
     "q": "Exploziile de pe Soare se aud pe Pământ.",
     "a": false,
-    "e": "Corect: între Soare și Pământ e aproape vid, deci nu se aud."
+    "e": "Corect: între Soare și Pământ e aproape vid, deci nu se aud.",
+    "g": "Le vedem, pentru că lumina trece prin vid. Sunetul nu poate."
    },
    {
     "id": "fyn-1",
@@ -55782,7 +57220,11 @@ window.BANK = {
      "stau nemișcate"
     ],
     "a": 1,
-    "e": "Undă longitudinală: oscilația are direcția propagării."
+    "e": "Undă longitudinală: oscilația are direcția propagării.",
+    "g": {
+     "0": "Aerul nu călătorește până la ureche. Fiecare particulă oscilează și o împinge pe următoarea.",
+     "2": "Perpendicular oscilează la undele transversale. Sunetul din aer e longitudinal."
+    }
    },
    {
     "id": "fyn-5",
@@ -55806,7 +57248,10 @@ window.BANK = {
      "e noapte"
     ],
     "a": 0,
-    "e": "Fără atmosferă nu există mediu pentru propagarea sunetului."
+    "e": "Fără atmosferă nu există mediu pentru propagarea sunetului.",
+    "g": {
+     "1": "Gravitația mică te lasă să sari mai sus, dar nu oprește sunetul. Lipsește mediul care să-l ducă."
+    }
    },
    {
     "id": "fyn-7",
@@ -55856,7 +57301,11 @@ window.BANK = {
      "nu acționează nicio forță"
     ],
     "a": 1,
-    "e": "Corpul rigid nu se deformează: distanțele dintre punctele lui nu se schimbă."
+    "e": "Corpul rigid nu se deformează: distanțele dintre punctele lui nu se schimbă.",
+    "g": {
+     "2": "Rigid se referă la formă, nu la mișcare: un corp rigid poate și să accelereze.",
+     "3": "Asupra unui corp rigid pot acționa forțe, dar ele nu îl deformează."
+    }
    },
    {
     "id": "ft-m3",
@@ -55871,7 +57320,11 @@ window.BANK = {
      "F = m"
     ],
     "a": 0,
-    "e": "Rezultanta tuturor forțelor trebuie să fie nulă. Viteza poate fi diferită de zero (mișcare rectilinie uniformă)."
+    "e": "Rezultanta tuturor forțelor trebuie să fie nulă. Viteza poate fi diferită de zero (mișcare rectilinie uniformă).",
+    "g": {
+     "1": "Și un corp care merge uniform e în echilibru, deci viteza poate să nu fie zero.",
+     "2": "Greutatea nu dispare. E anulată de alte forțe, de exemplu de normală."
+    }
    },
    {
     "id": "ft-m4",
@@ -55880,7 +57333,8 @@ window.BANK = {
     "t": "tf",
     "q": "O parașută care coboară cu viteză constantă este în echilibru de translație.",
     "a": true,
-    "e": "Viteza constantă înseamnă R = 0: greutatea este anulată de rezistența aerului."
+    "e": "Viteza constantă înseamnă R = 0: greutatea este anulată de rezistența aerului.",
+    "g": "Coboară, dar cu viteză constantă. Atunci forțele se anulează, deci e în echilibru."
    },
    {
     "id": "ft-m5",
@@ -55895,7 +57349,11 @@ window.BANK = {
      "orice direcție, dacă mărimile sunt egale"
     ],
     "a": 1,
-    "e": "F₁ = −F₂: aceeași dreaptă suport, același modul, sensuri opuse."
+    "e": "F₁ = −F₂: aceeași dreaptă suport, același modul, sensuri opuse.",
+    "g": {
+     "0": "Dacă au același sens, trag împreună și corpul pornește.",
+     "2": "Două forțe perpendiculare nu se pot anula: rămâne o rezultantă pe diagonală."
+    }
    },
    {
     "id": "ft-m6",
@@ -55904,7 +57362,14 @@ window.BANK = {
     "t": "num",
     "q": "Un resort cu k = 100 N/m susține un corp cu masa de 3 kg (g = 10 N/kg). Cu câți centimetri se alungește resortul?",
     "a": 30,
-    "e": "k · Δℓ = m · g → Δℓ = 30 / 100 = 0,3 m = 30 cm."
+    "e": "k · Δℓ = m · g → Δℓ = 30 / 100 = 0,3 m = 30 cm.",
+    "g": {
+     "0.3": "Rezultatul e bun în metri. Întrebarea cere centimetri: înmulțește cu 100.",
+     "3": "Ai folosit masa în loc de greutate. Resortul e tras de G = m · g.",
+     "3.3": "Ai împărțit invers. Alungirea este greutatea împărțită la constanta resortului.",
+     "3.33": "Ai împărțit invers. Alungirea este greutatea împărțită la constanta resortului.",
+     "3.333": "Ai împărțit invers. Alungirea este greutatea împărțită la constanta resortului."
+    }
    },
    {
     "id": "ft-m7",
@@ -55922,7 +57387,12 @@ window.BANK = {
     "t": "num",
     "q": "O ladă de 50 kg este trasă orizontal, uniform, pe o podea cu μ = 0,2 (g = 10 N/kg). Cât este forța de tracțiune, în newtoni?",
     "a": 100,
-    "e": "N = m · g = 500 N; F = F_f = μ · N = 0,2 · 500 = 100 N."
+    "e": "N = m · g = 500 N; F = F_f = μ · N = 0,2 · 500 = 100 N.",
+    "g": {
+     "10": "Ai înmulțit μ cu masa. Frecarea depinde de apăsare: află întâi N = m · g.",
+     "500": "500 N este apăsarea pe podea. Mai ai un pas: înmulțește cu μ.",
+     "2500": "Ai împărțit la μ. Frecarea e doar o parte din apăsare, deci aici înmulțești."
+    }
    },
    {
     "id": "ft-1",
@@ -55937,7 +57407,11 @@ window.BANK = {
      "se mișca pe un cerc"
     ],
     "a": 2,
-    "e": "Echilibrul păstrează starea de mișcare: viteza rămâne constantă."
+    "e": "Echilibrul păstrează starea de mișcare: viteza rămâne constantă.",
+    "g": {
+     "0": "Se oprește doar dacă îl frânează o forță. La echilibru, rezultanta e zero.",
+     "1": "Ar accelera dacă rezultanta n-ar fi zero."
+    }
    },
    {
     "id": "ft-2",
@@ -55952,7 +57426,11 @@ window.BANK = {
      "4 N"
     ],
     "a": 1,
-    "e": "Mișcare uniformă → R = 0 → frecarea este egală cu forța indicată de dinamometru."
+    "e": "Mișcare uniformă → R = 0 → frecarea este egală cu forța indicată de dinamometru.",
+    "g": {
+     "3": "Ai dublat. Mișcarea e uniformă, deci frecarea e egală cu tracțiunea.",
+     "0": "Ai împărțit la 2. Mișcarea e uniformă, deci frecarea e egală cu tracțiunea."
+    }
    },
    {
     "id": "ft-3",
@@ -55967,7 +57445,11 @@ window.BANK = {
      "F₁ = F₂ − F₃"
     ],
     "a": 2,
-    "e": "F₁ + F₂ + F₃ = 0 înseamnă F₁ = −F₂ − F₃ (relație între vectori)."
+    "e": "F₁ + F₂ + F₃ = 0 înseamnă F₁ = −F₂ − F₃ (relație între vectori).",
+    "g": {
+     "0": "Trei vectori egali trag toți în aceeași parte, deci nu se anulează.",
+     "1": "Lipsesc minusurile: F₁ trebuie să tragă împotriva celorlalte două, nu în același sens."
+    }
    },
    {
     "id": "ft-4",
@@ -55985,7 +57467,11 @@ window.BANK = {
     "t": "num",
     "q": "O sanie de 40 kg este trasă orizontal, cu viteză constantă, cu o forță de 40 N (g = 10 N/kg). Cât este coeficientul de frecare înmulțit cu 10?",
     "a": 1,
-    "e": "F = μ · m · g → μ = 40 / 400 = 0,1; înmulțit cu 10 dă 1."
+    "e": "F = μ · m · g → μ = 40 / 400 = 0,1; înmulțit cu 10 dă 1.",
+    "g": {
+     "0.1": "Coeficientul e bun. Întrebarea îl cere înmulțit cu 10.",
+     "10": "Verifică fracția: sus e forța de tracțiune, jos e greutatea saniei, adică m · g."
+    }
    },
    {
     "id": "ft-6",
@@ -56020,7 +57506,8 @@ window.BANK = {
     "t": "tf",
     "q": "Două forțe de câte 5 N, perpendiculare una pe alta, țin un corp în echilibru.",
     "a": false,
-    "e": "Forțele trebuie să aibă aceeași direcție și sensuri contrare. Două forțe perpendiculare au rezultanta diferită de zero."
+    "e": "Forțele trebuie să aibă aceeași direcție și sensuri contrare. Două forțe perpendiculare au rezultanta diferită de zero.",
+    "g": "Mărimile sunt egale, dar ca să se anuleze trebuie să tragă exact în sensuri opuse."
    },
    {
     "id": "ft-8",
@@ -56029,7 +57516,13 @@ window.BANK = {
     "t": "num",
     "q": "Un resort are, nedeformat, 20 cm și k = 400 N/m. Agăți de el un corp de 2 kg (g = 10 N/kg). Ce lungime are resortul la echilibru, în cm?",
     "a": 25,
-    "e": "Δℓ = m · g / k = 20 / 400 = 0,05 m = 5 cm; lungimea: 20 + 5 = 25 cm."
+    "e": "Δℓ = m · g / k = 20 / 400 = 0,05 m = 5 cm; lungimea: 20 + 5 = 25 cm.",
+    "g": {
+     "5": "5 cm este doar alungirea. Adaug-o la lungimea inițială a resortului.",
+     "15": "Ai scăzut alungirea. Corpul trage resortul în jos, deci el se lungește.",
+     "20.05": "Ai adunat metri cu centimetri. Transformă întâi alungirea: 0,05 m = 5 cm.",
+     "20.5": "Ai folosit masa în loc de greutate. Resortul e tras de G = m · g."
+    }
    }
   ],
   "unit": "fizica-7-u4"
@@ -56061,7 +57554,11 @@ window.BANK = {
      "într-un solid"
     ],
     "a": 2,
-    "e": "Au nevoie de un mediu material elastic."
+    "e": "Au nevoie de un mediu material elastic.",
+    "g": {
+     "3": "Prin solide trec chiar mai repede. Gândește-te unde nu există particule care să oscileze.",
+     "0": "Prin aer trece sunetul, care e o undă mecanică. Caută locul fără nicio particulă."
+    }
    },
    {
     "id": "fyu-m3",
@@ -56076,7 +57573,10 @@ window.BANK = {
      "newtonul"
     ],
     "a": 2,
-    "e": "1 Hz = 1 / s: o oscilație pe secundă."
+    "e": "1 Hz = 1 / s: o oscilație pe secundă.",
+    "g": {
+     "1": "Secunda măsoară perioada, adică durata unei oscilații. Frecvența e inversul ei."
+    }
    },
    {
     "id": "fyu-m4",
@@ -56085,7 +57585,10 @@ window.BANK = {
     "t": "num",
     "q": "Perioada unei unde este 0,25 s. Care este frecvența ei, în hertzi?",
     "a": 4,
-    "e": "ν = 1 / T = 1 / 0,25 = 4 Hz."
+    "e": "ν = 1 / T = 1 / 0,25 = 4 Hz.",
+    "g": {
+     "0.25": "0,25 s este perioada. Frecvența este inversul ei: 1 împărțit la T."
+    }
    },
    {
     "id": "fyu-m5",
@@ -56094,7 +57597,8 @@ window.BANK = {
     "t": "tf",
     "q": "La unda longitudinală, particulele oscilează perpendicular pe direcția de propagare.",
     "a": false,
-    "e": "Corect: la unda longitudinală oscilația are aceeași direcție cu propagarea; perpendicular înseamnă transversală."
+    "e": "Corect: la unda longitudinală oscilația are aceeași direcție cu propagarea; perpendicular înseamnă transversală.",
+    "g": "Longitudinal înseamnă „de-a lungul”: particulele oscilează pe direcția pe care merge unda."
    },
    {
     "id": "fyu-m6",
@@ -56109,7 +57613,12 @@ window.BANK = {
      "o frânghie scuturată în sus și în jos"
     ],
     "a": 1,
-    "e": "Sunetul din aer: compresii și rarefieri pe direcția de propagare."
+    "e": "Sunetul din aer: compresii și rarefieri pe direcția de propagare.",
+    "g": {
+     "0": "Coarda se mișcă perpendicular pe lungimea ei, deci unda ei e transversală.",
+     "3": "Frânghia urcă și coboară, iar unda merge în lungul ei: e transversală.",
+     "2": "Undele S sunt transversale. Undele P sunt cele longitudinale."
+    }
    },
    {
     "id": "fyu-1",
@@ -56124,7 +57633,10 @@ window.BANK = {
      "o undă care merge doar prin vid"
     ],
     "a": 1,
-    "e": "Aceasta este definiția din manual."
+    "e": "Aceasta este definiția din manual.",
+    "g": {
+     "2": "Unda duce energie, nu substanță: un dop de pe apă urcă și coboară, dar rămâne pe loc."
+    }
    },
    {
     "id": "fyu-2",
@@ -56142,7 +57654,11 @@ window.BANK = {
     "t": "num",
     "q": "O geamandură urcă și coboară de 30 de ori în 15 s. Care este frecvența undei, în hertzi?",
     "a": 2,
-    "e": "ν = 30 / 15 = 2 Hz (iar T = 0,5 s)."
+    "e": "ν = 30 / 15 = 2 Hz (iar T = 0,5 s).",
+    "g": {
+     "0.5": "Ai împărțit invers: atât durează o oscilație, adică perioada. Frecvența este numărul de oscilații pe secundă.",
+     "450": "Ai înmulțit. Frecvența arată câte oscilații sunt într-o singură secundă, deci împarte."
+    }
    },
    {
     "id": "fyu-4",
@@ -56188,7 +57704,10 @@ window.BANK = {
      "sonoră în vid"
     ],
     "a": 1,
-    "e": "Coarda oscilează perpendicular pe lungimea ei."
+    "e": "Coarda oscilează perpendicular pe lungimea ei.",
+    "g": {
+     "0": "Longitudinal ar însemna că bucățile de coardă se mișcă de-a lungul ei. Ele se mișcă în lateral."
+    }
    },
    {
     "id": "fyu-7",
@@ -56197,7 +57716,8 @@ window.BANK = {
     "t": "tf",
     "q": "Undele transversale se propagă în interiorul lichidelor și al gazelor.",
     "a": false,
-    "e": "Corect: se propagă în solide (în lichide și gaze, în interior, merg doar unde longitudinale)."
+    "e": "Corect: se propagă în solide (în lichide și gaze, în interior, merg doar unde longitudinale).",
+    "g": "În interiorul lichidelor și gazelor, straturile alunecă unul peste altul și nu trag înapoi, deci unda transversală se stinge."
    },
    {
     "id": "fyu-8",
@@ -56212,7 +57732,10 @@ window.BANK = {
      "un magnet"
     ],
     "a": 0,
-    "e": "Mișcarea plăcilor tectonice produce unde seismice."
+    "e": "Mișcarea plăcilor tectonice produce unde seismice.",
+    "g": {
+     "1": "Lanterna emite lumină, iar lumina nu e o undă mecanică."
+    }
    }
   ],
   "unit": "fizica-7-u6"
@@ -56235,7 +57758,10 @@ window.BANK = {
      "magnitudine"
     ],
     "a": 1,
-    "e": "Hipocentrul (focarul); epicentrul e la suprafață, deasupra lui."
+    "e": "Hipocentrul (focarul); epicentrul e la suprafață, deasupra lui.",
+    "g": {
+     "0": "Epicentrul e la suprafață. „Hipo” înseamnă „dedesubt”."
+    }
    },
    {
     "id": "fys-m2",
@@ -56259,7 +57785,11 @@ window.BANK = {
      "undele P"
     ],
     "a": 3,
-    "e": "P = primare, cele mai rapide."
+    "e": "P = primare, cele mai rapide.",
+    "g": {
+     "2": "S vine de la secundare: ajung după primele.",
+     "0": "Undele Love sunt unde de suprafață, cele mai lente."
+    }
    },
    {
     "id": "fys-m4",
@@ -56268,7 +57798,8 @@ window.BANK = {
     "t": "tf",
     "q": "Undele S sunt unde transversale.",
     "a": true,
-    "e": "Undele P sunt longitudinale, undele S transversale."
+    "e": "Undele P sunt longitudinale, undele S transversale.",
+    "g": "Undele longitudinale sunt cele P. Undele S mișcă solul în lateral."
    },
    {
     "id": "fys-m5",
@@ -56299,7 +57830,10 @@ window.BANK = {
     "t": "num",
     "q": "O undă seismică merge 300 km cu viteza de 5 km/s. În cât timp ajunge, în secunde?",
     "a": 60,
-    "e": "t = d / v = 300 / 5 = 60 s."
+    "e": "t = d / v = 300 / 5 = 60 s.",
+    "g": {
+     "1500": "Ai înmulțit. Timpul este distanța împărțită la viteză."
+    }
    },
    {
     "id": "fys-1",
@@ -56314,7 +57848,10 @@ window.BANK = {
      "scara intensității"
     ],
     "a": 1,
-    "e": "Epi = deasupra hipocentrului."
+    "e": "Epi = deasupra hipocentrului.",
+    "g": {
+     "0": "Acela e hipocentrul, în adâncime. „Epi” înseamnă „deasupra”."
+    }
    },
    {
     "id": "fys-2",
@@ -56332,7 +57869,8 @@ window.BANK = {
     "t": "tf",
     "q": "Undele de volum sunt mai lente decât cele de suprafață.",
     "a": false,
-    "e": "Corect: undele de volum (P și S) sunt mai rapide decât cele de suprafață."
+    "e": "Corect: undele de volum (P și S) sunt mai rapide decât cele de suprafață.",
+    "g": "Undele de volum trec prin interiorul Pământului și ajung primele la seismograf."
    },
    {
     "id": "fys-4",
@@ -56369,7 +57907,10 @@ window.BANK = {
      "scara hertzilor"
     ],
     "a": 1,
-    "e": "Mercalli (înlocuită din 1964 de scara MSK)."
+    "e": "Mercalli (înlocuită din 1964 de scara MSK).",
+    "g": {
+     "0": "Scara Richter măsoară energia eliberată, nu efectele dintr-un loc."
+    }
    },
    {
     "id": "fys-6",
@@ -56378,7 +57919,8 @@ window.BANK = {
     "t": "tf",
     "q": "Magnitudinea unui cutremur depinde de locul în care o măsori, ca intensitatea.",
     "a": false,
-    "e": "Corect: magnitudinea caracterizează energia din focar și are o singură valoare; intensitatea depinde de loc."
+    "e": "Corect: magnitudinea caracterizează energia din focar și are o singură valoare; intensitatea depinde de loc.",
+    "g": "Energia din focar e una singură. Ce diferă de la un loc la altul e intensitatea, adică efectele."
    },
    {
     "id": "fys-7",
@@ -56387,7 +57929,12 @@ window.BANK = {
     "t": "num",
     "q": "Focarul e la 60 km adâncime, iar un oraș e la 80 km de epicentru. Care este distanța hipocentru – oraș, în kilometri?",
     "a": 100,
-    "e": "d = √(60² + 80²) = √10 000 = 100 km."
+    "e": "d = √(60² + 80²) = √10 000 = 100 km.",
+    "g": {
+     "140": "Ai adunat distanțele. Adâncimea și suprafața sunt perpendiculare: folosește Pitagora.",
+     "10000": "10 000 este pătratul distanței. Mai ai un pas: rădăcina pătrată.",
+     "20": "Ai scăzut distanțele. Adâncimea și suprafața sunt perpendiculare: folosește Pitagora."
+    }
    },
    {
     "id": "fys-8",
@@ -56396,7 +57943,11 @@ window.BANK = {
     "t": "num",
     "q": "Unda S ajunge după 40 s la un loc aflat la 200 km de hipocentru. Care e viteza ei, în km/s?",
     "a": 5,
-    "e": "v = d / t = 200 / 40 = 5 km/s."
+    "e": "v = d / t = 200 / 40 = 5 km/s.",
+    "g": {
+     "8000": "Ai înmulțit. Viteza este distanța împărțită la timp.",
+     "0.2": "Ai împărțit invers. Viteza este distanța împărțită la timp."
+    }
    }
   ],
   "unit": "fizica-7-u6"
@@ -56428,7 +57979,10 @@ window.BANK = {
      "P"
     ],
     "a": 3,
-    "e": "P = primare."
+    "e": "P = primare.",
+    "g": {
+     "2": "S vine de la secundare: ajung după primele."
+    }
    },
    {
     "id": "fyz-m3",
@@ -56437,7 +57991,11 @@ window.BANK = {
     "t": "num",
     "q": "Un sunet are frecvența de 100 Hz. Care e perioada lui, în milisecunde?",
     "a": 10,
-    "e": "T = 1 / 100 s = 0,01 s = 10 ms."
+    "e": "T = 1 / 100 s = 0,01 s = 10 ms.",
+    "g": {
+     "0.01": "Rezultatul e bun în secunde. Întrebarea cere milisecunde: înmulțește cu 1 000.",
+     "100": "100 Hz este frecvența. Perioada este 1 împărțit la ea, apoi transformi în milisecunde."
+    }
    },
    {
     "id": "fyz-m4",
@@ -56446,7 +58004,11 @@ window.BANK = {
     "t": "num",
     "q": "Un ecou se aude după 2 s. La ce distanță e obstacolul, în metri? (c = 340 m/s)",
     "a": 340,
-    "e": "d = c · t / 2 = 340 · 2 / 2 = 340 m."
+    "e": "d = c · t / 2 = 340 · 2 / 2 = 340 m.",
+    "g": {
+     "680": "680 m este drumul dus-întors. Obstacolul e la jumătate.",
+     "170": "Ai împărțit la 2, dar ai uitat că sunetul a mers 2 secunde."
+    }
    },
    {
     "id": "fyz-m5",
@@ -56461,7 +58023,11 @@ window.BANK = {
      "1 700 m"
     ],
     "a": 1,
-    "e": "d = 340 · 0,1 / 2 = 17 m."
+    "e": "d = 340 · 0,1 / 2 = 17 m.",
+    "g": {
+     "2": "170 m e distanța pentru un ecou auzit după 1 s. Pragul e 0,1 s.",
+     "0": "Cu 1,7 m, sunetul s-ar întoarce după 0,01 s, prea repede ca să-l auzi separat."
+    }
    },
    {
     "id": "fyz-m6",
@@ -56485,7 +58051,11 @@ window.BANK = {
      "unda de pe coardă"
     ],
     "a": 1,
-    "e": "Sunetul din aer are compresii și rarefieri."
+    "e": "Sunetul din aer are compresii și rarefieri.",
+    "g": {
+     "0": "Undele S sunt transversale. Undele P sunt cele longitudinale.",
+     "2": "Frânghia urcă și coboară, iar unda merge în lungul ei: e transversală."
+    }
    },
    {
     "id": "fyz-2",
@@ -56494,7 +58064,8 @@ window.BANK = {
     "t": "tf",
     "q": "Magnitudinea unui cutremur are aceeași valoare indiferent de locul în care o măsori.",
     "a": true,
-    "e": "Intensitatea, în schimb, depinde de loc."
+    "e": "Intensitatea, în schimb, depinde de loc.",
+    "g": "Magnitudinea ține de energia din focar, deci e una singură. De loc depinde intensitatea."
    },
    {
     "id": "fyz-3",
@@ -56503,7 +58074,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sunetul se propagă mai repede în apă decât în aer.",
     "a": true,
-    "e": "Aproximativ 1 500 m/s față de 340 m/s."
+    "e": "Aproximativ 1 500 m/s față de 340 m/s.",
+    "g": "Pare că apa îl frânează, dar particulele ei sunt mai apropiate și transmit vibrația mai repede."
    },
    {
     "id": "fyz-4",
@@ -56512,7 +58084,13 @@ window.BANK = {
     "t": "num",
     "q": "Un sunet de 850 Hz se propagă în aer cu 340 m/s. Cât este lungimea de undă, în centimetri?",
     "a": 40,
-    "e": "λ = 340 / 850 = 0,4 m = 40 cm."
+    "e": "λ = 340 / 850 = 0,4 m = 40 cm.",
+    "g": {
+     "0.4": "Rezultatul e bun în metri. Întrebarea cere centimetri: înmulțește cu 100.",
+     "2.5": "Ai împărțit invers. Lungimea de undă este viteza împărțită la frecvență.",
+     "250": "Ai împărțit invers. Lungimea de undă este viteza împărțită la frecvență.",
+     "289000": "Ai înmulțit. Lungimea de undă este viteza împărțită la frecvență."
+    }
    },
    {
     "id": "fyz-5",
@@ -56521,7 +58099,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă obstacolul e la 5 m, auzi un ecou clar în aer.",
     "a": false,
-    "e": "Corect: la 5 m, t = 2 · 5 / 340 ≈ 0,03 s < 0,1 s: reverberație."
+    "e": "Corect: la 5 m, t = 2 · 5 / 340 ≈ 0,03 s < 0,1 s: reverberație.",
+    "g": "La 5 m, sunetul se întoarce în sub 0,1 s și se amestecă cu cel inițial."
    },
    {
     "id": "fyz-6",
@@ -56552,7 +58131,10 @@ window.BANK = {
     "t": "num",
     "q": "Un sunet merge prin apă cu 1 500 m/s. Ce distanță parcurge în 4 s, în metri?",
     "a": 6000,
-    "e": "d = c · t = 1 500 · 4 = 6 000 m."
+    "e": "d = c · t = 1 500 · 4 = 6 000 m.",
+    "g": {
+     "375": "Ai împărțit. În mai mult timp sunetul ajunge mai departe, deci înmulțești."
+    }
    },
    {
     "id": "fyz-8",
@@ -56567,7 +58149,10 @@ window.BANK = {
      "ploaie"
     ],
     "a": 1,
-    "e": "Atracția gravitațională exercitată de Lună și de Soare."
+    "e": "Atracția gravitațională exercitată de Lună și de Soare.",
+    "g": {
+     "0": "Vântul produce valuri. Mareea revine regulat, de aceea cauza e pe cer."
+    }
    }
   ],
   "unit": "fizica-7-u6"
@@ -56584,7 +58169,8 @@ window.BANK = {
     "t": "tf",
     "q": "Particulele de apă dintr-un val înaintează odată cu valul, de la larg până la mal.",
     "a": false,
-    "e": "Corect: particulele oscilează în jurul poziției lor; doar energia se propagă."
+    "e": "Corect: particulele oscilează în jurul poziției lor; doar energia se propagă.",
+    "g": "Un pescăruș de pe apă urcă și coboară, dar nu ajunge la mal cu valul. Înaintează doar energia."
    },
    {
     "id": "fyv-m2",
@@ -56614,7 +58200,10 @@ window.BANK = {
      "ploaie"
     ],
     "a": 1,
-    "e": "Efecte combinate, în special atracția Lunii și a Soarelui."
+    "e": "Efecte combinate, în special atracția Lunii și a Soarelui.",
+    "g": {
+     "0": "Vântul produce valuri. Mareea revine regulat, de aceea cauza e pe cer."
+    }
    },
    {
     "id": "fyv-m4",
@@ -56647,7 +58236,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un tsunami se propagă doar la suprafața apei, ca un val obișnuit.",
     "a": false,
-    "e": "Corect: tsunamiul se propagă în toată masa apei."
+    "e": "Corect: tsunamiul se propagă în toată masa apei.",
+    "g": "Valul obișnuit mișcă doar apa de la suprafață. Tsunamiul pune în mișcare toată apa, până la fund."
    },
    {
     "id": "fyv-1",
@@ -56671,7 +58261,10 @@ window.BANK = {
      "se transformă în abur"
     ],
     "a": 1,
-    "e": "Valul transportă energie, nu apă."
+    "e": "Valul transportă energie, nu apă.",
+    "g": {
+     "0": "Apa rămâne cam pe loc. Un dop de pe apă urcă și coboară, dar nu ajunge la mal cu valul."
+    }
    },
    {
     "id": "fyv-3",
@@ -56708,7 +58301,10 @@ window.BANK = {
      "oricare dintre acestea"
     ],
     "a": 3,
-    "e": "Manualul enumeră toate aceste cauze."
+    "e": "Manualul enumeră toate aceste cauze.",
+    "g": {
+     "0": "E cauza cea mai frecventă, dar nu singura. Citește și celelalte variante."
+    }
    },
    {
     "id": "fyv-5",
@@ -56726,7 +58322,8 @@ window.BANK = {
     "t": "tf",
     "q": "În larg, un tsunami are amplitudinea de sute de metri.",
     "a": false,
-    "e": "Corect: în larg amplitudinea este mică (sub 1 m); crește aproape de țărm."
+    "e": "Corect: în larg amplitudinea este mică (sub 1 m); crește aproape de țărm.",
+    "g": "În larg, un vapor abia îl simte. Valul se înalță abia când apa devine puțin adâncă."
    },
    {
     "id": "fyv-7",
@@ -56735,7 +58332,10 @@ window.BANK = {
     "t": "num",
     "q": "Într-o mare adâncă de 1 000 m, viteza unei unde de tsunami este v = √(g · d), cu g = 10 N/kg. Cât este v, în m/s?",
     "a": 100,
-    "e": "v = √(10 · 1 000) = √10 000 = 100 m/s (360 km/h)."
+    "e": "v = √(10 · 1 000) = √10 000 = 100 m/s (360 km/h).",
+    "g": {
+     "10000": "10 000 este v². Mai ai un pas: rădăcina pătrată."
+    }
    },
    {
     "id": "fyv-8",
