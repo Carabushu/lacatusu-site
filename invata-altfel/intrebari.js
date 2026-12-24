@@ -104825,6 +104825,221 @@ window.BANK = {
   ],
   "unit": "istorie-6-u2"
  },
+ "calatorii-evul-mediu": {
+  "title": "Călătoriile și percepția spațiului în Evul Mediu",
+  "subject": "Istorie",
+  "url": "istorie-6/calatorii-evul-mediu.html",
+  "q": [
+   {
+    "id": "h61a-m1",
+    "at": "motive",
+    "sec": "motive",
+    "t": "mcq",
+    "q": "Ce fel de motiv are un pelerinaj la un loc sfânt?",
+    "o": [
+     "politic",
+     "economic",
+     "religios"
+    ],
+    "a": 2,
+    "e": "Pelerinajul e o obligație morală religioasă, pentru creștini și pentru musulmani.",
+    "g": {
+     "1": "Motivul economic ține de comerț și de profit, nu de credință."
+    }
+   },
+   {
+    "id": "h61a-m2",
+    "at": "exploratori",
+    "sec": "exploratori",
+    "t": "tf",
+    "q": "Marco Polo și-a povestit călătoria în Cartea Minunilor.",
+    "a": true,
+    "e": "A fost negustorul venețian care a ajuns în China, în 1271."
+   },
+   {
+    "id": "h61a-m3",
+    "at": "instrumente",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Ce instrument arată mereu spre nord?",
+    "o": [
+     "busola",
+     "astrolabul, cu care se măsoară stelele",
+     "portulanul, harta țărmurilor"
+    ],
+    "a": 0,
+    "e": "Acul magnetizat al busolei se orientează spre nord.",
+    "g": {
+     "1": "Astrolabul măsoară înălțimea stelelor, nu arată nordul."
+    }
+   },
+   {
+    "id": "h61a-m4",
+    "at": "mijloace",
+    "sec": "mijloace",
+    "t": "tf",
+    "q": "Negustorii călătoreau pe uscat în caravane ca să se apere împreună.",
+    "a": true,
+    "e": "Drumurile erau periculoase, iar în grup își puteau apăra viața și mărfurile."
+   },
+   {
+    "id": "h61a-1",
+    "at": "final",
+    "sec": "exploratori",
+    "t": "match",
+    "q": "Potrivește călătorul cu drumul lui.",
+    "pairs": [
+     [
+      "vikingii",
+      "Groenlanda și coastele Canadei"
+     ],
+     [
+      "Marco Polo",
+      "China, în slujba lui Kubilai-Han"
+     ],
+     [
+      "Ibn Battuta",
+      "pelerinaj la Mecca, apoi aproape trei decenii de drum"
+     ],
+     [
+      "Ptolemeu",
+      "geograf grec, despre forma sferică a Pământului"
+     ]
+    ],
+    "e": "Fiecare călător e legat de drumul sau de ideea lui."
+   },
+   {
+    "id": "h61a-2",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Ce instrument măsoară înălțimea stelelor deasupra orizontului?",
+    "o": [
+     "portulanul",
+     "astrolabul",
+     "busola",
+     "caravela"
+    ],
+    "a": 1,
+    "e": "Astrolabul măsoară poziția stelelor și înălțimea lor.",
+    "g": {
+     "2": "Busola arată doar nordul, nu măsoară stelele.",
+     "3": "Caravela e o navă, nu un instrument de măsurat."
+    }
+   },
+   {
+    "id": "h61a-3",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "mcq",
+    "q": "Ce foloseau navigatorii medievali ca hartă a țărmurilor?",
+    "o": [
+     "astrolabul",
+     "caravana",
+     "portulanul",
+     "busola"
+    ],
+    "a": 2,
+    "e": "Portulanul e o hartă a țărmurilor, folosită în navigație în secolele XIII–XVI.",
+    "g": {
+     "0": "Astrolabul e un instrument de măsurat, nu o hartă."
+    }
+   },
+   {
+    "id": "h61a-4",
+    "at": "final",
+    "sec": "instrumente",
+    "t": "fill",
+    "q": "Navigația de-a lungul țărmurilor se numește ___, iar în secolul al XV-lea revine ideea lui ___ că Pământul e sferic.",
+    "a": [
+     "cabotaj",
+     "Ptolemeu"
+    ],
+    "o": [
+     "cabotaj",
+     "Ptolemeu",
+     "caravană",
+     "Marco Polo"
+    ],
+    "e": "Cabotaj; Ptolemeu."
+   },
+   {
+    "id": "h61a-5",
+    "at": "final",
+    "sec": "exploratori",
+    "t": "tf",
+    "q": "În jurul anului 1000, vikingii au ajuns pe țărmurile Canadei.",
+    "a": true,
+    "e": "Au explorat coastele Groenlandei și Islandei și au ajuns pe țărmurile Canadei; e prima traversare a Atlanticului cunoscută în istorie."
+   },
+   {
+    "id": "h61a-6",
+    "at": "final",
+    "sec": "mijloace",
+    "t": "num",
+    "q": "Marco Polo a pornit în 1271, iar Columb a ajuns în Bahamas în 1492. Câți ani au trecut?",
+    "a": 221,
+    "e": "1492 − 1271 = 221 de ani.",
+    "g": {
+     "222": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "2763": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h61a-7",
+    "at": "final",
+    "sec": "motive",
+    "t": "mcq",
+    "q": "De ce călătoreau suveranii medievali?",
+    "o": [
+     "ca să facă pelerinaje la Mecca",
+     "ca să-și organizeze și să-și apere teritoriile",
+     "ca să cumpere mirodenii din Orient"
+    ],
+    "a": 1,
+    "e": "Era motivul politic: organizarea și apărarea teritoriilor.",
+    "g": {
+     "2": "Mirodeniile țin de comerț: motivul economic al negustorilor."
+    }
+   },
+   {
+    "id": "h61a-8",
+    "at": "final",
+    "sec": "mijloace",
+    "t": "tf",
+    "q": "Busola a fost folosită mai întâi de europeni, apoi de chinezi.",
+    "a": false,
+    "e": "Fals: chinezii au folosit-o întâi, în deșert; apoi a fost preluată de negustorii arabi și de cei europeni.",
+    "g": "Ordinea e inversă: busola vine din China spre Europa."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-calatorii-evul-mediu",
+    "t": "scris",
+    "q": "<p>Un negustor italian pornește spre Orient ca să cumpere mirodenii și mătase. Ce fel de motiv are: politic, economic sau religios? Scrie un singur cuvânt.</p>",
+    "a": "economic",
+    "tip": "text",
+    "e": "Negustorul urmărește profitul din comerțul cu produse orientale: motiv <strong>economic</strong>.",
+    "titlu": "motivul negustorului",
+    "ind": "Gândește-te la ce urmărește el: bani, credință sau putere?",
+    "sec": "motive"
+   },
+   {
+    "id": "rt-calatorii-evul-mediu-2",
+    "t": "scris",
+    "q": "<p>Marco Polo a pornit spre China în 1271. Cristofor Columb a ajuns în Bahamas în 1492. Câți ani au trecut între cele două evenimente?</p>",
+    "a": "221",
+    "tip": "num",
+    "e": "1492 − 1271 = <strong>221 de ani</strong>.",
+    "titlu": "câți ani între doi călători",
+    "u": "ani",
+    "ind": "Scazi anul mai mic din cel mai mare.",
+    "sec": "mijloace"
+   }
+  ],
+  "unit": "istorie-6-u1"
+ },
  "constituirea-sua": {
   "title": "Constituirea S.U.A.: Declarația de Independență și Constituția",
   "subject": "Istorie",
@@ -105741,6 +105956,208 @@ window.BANK = {
   ],
   "unit": "istorie-6-u2"
  },
+ "lumea-noua": {
+  "title": "Lumea Nouă: cunoaștere, misionarism și exploatare",
+  "subject": "Istorie",
+  "url": "istorie-6/lumea-noua.html",
+  "q": [
+   {
+    "id": "h61c-m1",
+    "at": "civilizatii",
+    "sec": "civilizatii",
+    "t": "mcq",
+    "q": "Care civilizație a construit Machu Picchu?",
+    "o": [
+     "aztecii",
+     "incașii",
+     "mayașii"
+    ],
+    "a": 1,
+    "e": "Machu Picchu e oraș incaș, în Anzi.",
+    "g": {
+     "0": "Aztecii aveau capitala la Tenochtitlan, pe un lac din Mexic."
+    }
+   },
+   {
+    "id": "h61c-m2",
+    "at": "cucerire",
+    "sec": "cucerire",
+    "t": "tf",
+    "q": "Hernán Cortés i-a cucerit pe azteci.",
+    "a": true,
+    "e": "Tenochtitlan a căzut în 1521."
+   },
+   {
+    "id": "h61c-m3",
+    "at": "misionari",
+    "sec": "misionari",
+    "t": "mcq",
+    "q": "Ce construiau misionarii pentru localnici?",
+    "o": [
+     "școli, spitale și biserici",
+     "fabrici și căi ferate",
+     "palate pentru conchistadori"
+    ],
+    "a": 0,
+    "e": "Au construit școli, spitale și biserici și i-au învățat să cultive mai bine pământul.",
+    "g": {
+     "1": "Fabricile și căile ferate apar abia în revoluția industrială."
+    }
+   },
+   {
+    "id": "h61c-m4",
+    "at": "civilizatii",
+    "sec": "civilizatii",
+    "t": "tf",
+    "q": "Amerindienii erau civilizații agrare, cu orașe mari.",
+    "a": true,
+    "e": "Aveau orașe cu temple și palate, terase și canale."
+   },
+   {
+    "id": "h61c-1",
+    "at": "final",
+    "sec": "civilizatii",
+    "t": "match",
+    "q": "Potrivește civilizația cu locul ei.",
+    "pairs": [
+     [
+      "aztecii",
+      "Tenochtitlan, pe un lac"
+     ],
+     [
+      "incașii",
+      "Machu Picchu, în Anzi"
+     ],
+     [
+      "mayașii",
+      "sudul Mexicului și America Centrală"
+     ],
+     [
+      "conchistadorii",
+      "cuceritori spanioli"
+     ]
+    ],
+    "e": "Fiecare civilizație e legată de locul ei."
+   },
+   {
+    "id": "h61c-2",
+    "at": "final",
+    "sec": "cucerire",
+    "t": "mcq",
+    "q": "Cine i-a cucerit pe incași?",
+    "o": [
+     "Hernán Cortés",
+     "Fernando Magellan",
+     "Bartolomeu Diaz",
+     "Francisco Pizarro"
+    ],
+    "a": 3,
+    "e": "Pizarro i-a cucerit pe incași, în 1532–1533; Cortés i-a cucerit pe azteci.",
+    "g": {
+     "0": "Cortés i-a cucerit pe azteci, nu pe incași."
+    }
+   },
+   {
+    "id": "h61c-3",
+    "at": "final",
+    "sec": "cucerire",
+    "t": "mcq",
+    "q": "Unde au fost puși să muncească cei care au scăpat cu viață?",
+    "o": [
+     "la curtea regelui Spaniei, ca servitori",
+     "în școli conduse de misionari, ca elevi",
+     "pe plantații și în minele de aur și argint"
+    ],
+    "a": 2,
+    "e": "Au fost introduși într-un sistem de muncă forțată, alături de sclavii africani.",
+    "g": {
+     "1": "Misionarii au construit școli, dar munca forțată era pe plantații și în mine."
+    }
+   },
+   {
+    "id": "h61c-4",
+    "at": "final",
+    "sec": "misionari",
+    "t": "fill",
+    "q": "Preotul spaniol ___ a apărat drepturile amerindienilor, iar localnicii au fost convertiți la ___.",
+    "a": [
+     "Bartolomé de Las Casas",
+     "catolicism"
+    ],
+    "o": [
+     "Bartolomé de Las Casas",
+     "catolicism",
+     "Hernán Cortés",
+     "islam"
+    ],
+    "e": "Bartolomé de Las Casas; catolicism."
+   },
+   {
+    "id": "h61c-5",
+    "at": "final",
+    "sec": "misionari",
+    "t": "tf",
+    "q": "Un motiv pentru care conchistadorii au ucis atâția oameni a fost dorința de aur.",
+    "a": true,
+    "e": "Așa scrie Las Casas: dorința nepotolită de aur și setea de îmbogățire."
+   },
+   {
+    "id": "h61c-6",
+    "at": "final",
+    "sec": "cucerire",
+    "t": "num",
+    "q": "Tenochtitlan a căzut în 1521, iar cucerirea incașilor s-a încheiat în 1533. Câți ani au trecut?",
+    "a": 12,
+    "e": "1533 − 1521 = 12 ani.",
+    "g": {
+     "13": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3054": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h61c-7",
+    "at": "final",
+    "sec": "misionari",
+    "t": "tf",
+    "q": "Dispariția amerindienilor a avut o singură cauză: epidemiile.",
+    "a": false,
+    "e": "Fals: au contat războaiele, epidemiile și exploatarea.",
+    "g": "Textul lui Las Casas numește trei cauze, nu una."
+   },
+   {
+    "id": "h61c-8",
+    "at": "final",
+    "sec": "civilizatii",
+    "t": "mcq",
+    "q": "La aztecii din Mexic, în ce se măsura valoarea unui schimb?",
+    "o": [
+     "în boabe de cacao",
+     "în bucăți de argint",
+     "în vite și cai"
+    ],
+    "a": 0,
+    "e": "Aztecii raportau produsul la numărul boabelor de cacao.",
+    "g": {
+     "2": "Caii au ajuns în America abia cu spaniolii."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-lumea-noua",
+    "t": "scris",
+    "q": "<p>Cortés i-a cucerit pe azteci în 1521, iar Pizarro a încheiat cucerirea incașilor în 1533. Câți ani au trecut între cele două date?</p>",
+    "a": "12",
+    "tip": "num",
+    "e": "1533 − 1521 = <strong>12 ani</strong>.",
+    "titlu": "anii cuceririi",
+    "u": "ani",
+    "ind": "Scazi anul mai mic din cel mai mare.",
+    "sec": "cucerire"
+   }
+  ],
+  "unit": "istorie-6-u1"
+ },
  "machiavelli": {
   "title": "Studiu de caz: Niccolò Machiavelli",
   "subject": "Istorie",
@@ -105915,6 +106332,212 @@ window.BANK = {
    }
   ],
   "unit": "istorie-6-u2"
+ },
+ "marile-descoperiri": {
+  "title": "Marile descoperiri ale europenilor: drumuri și teritorii; consecințe",
+  "subject": "Istorie",
+  "url": "istorie-6/marile-descoperiri.html",
+  "q": [
+   {
+    "id": "h61b-m1",
+    "at": "cauze",
+    "sec": "cauze",
+    "t": "mcq",
+    "q": "Cine blocase drumurile europenilor spre Orient?",
+    "o": [
+     "vikingii",
+     "otomanii",
+     "romanii"
+    ],
+    "a": 1,
+    "e": "Otomanii au blocat legăturile cu Orientul, iar europenii au căutat drumuri noi.",
+    "g": {
+     "0": "Vikingii au explorat spre vest, în jurul anului 1000."
+    }
+   },
+   {
+    "id": "h61b-m2",
+    "at": "portughezi",
+    "sec": "portughezi",
+    "t": "tf",
+    "q": "Bartolomeu Diaz a trecut de Capul Bunei Speranțe în 1488.",
+    "a": true,
+    "e": "A ajuns la cel mai sudic punct al Africii."
+   },
+   {
+    "id": "h61b-m3",
+    "at": "spanioli",
+    "sec": "spanioli",
+    "t": "mcq",
+    "q": "În ce arhipelag a ajuns Columb în 1492?",
+    "o": [
+     "arhipelagul Bahamas",
+     "arhipelagul Azore",
+     "arhipelagul Canare"
+    ],
+    "a": 0,
+    "e": "În insula San Salvador, din arhipelagul Bahamas.",
+    "g": {
+     "1": "Azorele au fost explorate de portughezi."
+    }
+   },
+   {
+    "id": "h61b-m4",
+    "at": "consecinte",
+    "sec": "consecinte",
+    "t": "tf",
+    "q": "Axa comercială a lumii s-a mutat în Oceanul Atlantic.",
+    "a": true,
+    "e": "Nave comerciale transportau aur, argint, produse exotice și sclavi."
+   },
+   {
+    "id": "h61b-1",
+    "at": "final",
+    "sec": "portughezi",
+    "t": "match",
+    "q": "Potrivește personalitatea cu descoperirea.",
+    "pairs": [
+     [
+      "Bartolomeu Diaz",
+      "Capul Bunei Speranțe"
+     ],
+     [
+      "Pedro Cabral",
+      "Brazilia"
+     ],
+     [
+      "Jacques Cartier",
+      "Canada, fluviul Sfântul Laurențiu"
+     ],
+     [
+      "Francis Drake",
+      "a doua călătorie în jurul lumii"
+     ],
+     [
+      "Cristofor Columb",
+      "insulele Bahamas"
+     ]
+    ],
+    "e": "Fiecare navigator e legat de descoperirea lui."
+   },
+   {
+    "id": "h61b-2",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "mcq",
+    "q": "Ce a stabilit Tratatul de la Tordesillas din 1494?",
+    "o": [
+     "încheierea păcii dintre Anglia și Franța, după un război lung",
+     "împărțirea Atlanticului între Spania și Portugalia",
+     "întărirea monopolului negustorilor genovezi și venețieni",
+     "interzicerea comerțului cu sclavi între colonii"
+    ],
+    "a": 1,
+    "e": "O linie imaginară împărțea Atlanticul: Portugalia în est, Spania în vest.",
+    "g": {
+     "2": "Monopolul genovezilor a fost una dintre cauzele căutării de drumuri noi."
+    }
+   },
+   {
+    "id": "h61b-3",
+    "at": "final",
+    "sec": "consecinte",
+    "t": "mcq",
+    "q": "Care dintre acestea a ajuns în Europa din America?",
+    "o": [
+     "orezul",
+     "grâul",
+     "cartoful",
+     "măslinul"
+    ],
+    "a": 2,
+    "e": "Cartoful, porumbul, roșiile și tutunul au venit din America.",
+    "g": {
+     "1": "Grâul se cultiva în Europa de mult, încă din antichitate."
+    }
+   },
+   {
+    "id": "h61b-4",
+    "at": "final",
+    "sec": "portughezi",
+    "t": "fill",
+    "q": "Vasco da Gama a ajuns în ___, la ___.",
+    "a": [
+     "India",
+     "Calicut"
+    ],
+    "o": [
+     "India",
+     "Calicut",
+     "Brazilia",
+     "Lisabona"
+    ],
+    "e": "India, Calicut."
+   },
+   {
+    "id": "h61b-5",
+    "at": "final",
+    "sec": "spanioli",
+    "t": "tf",
+    "q": "Columb a crezut că a ajuns în India.",
+    "a": true,
+    "e": "De aceea i-a numit „indieni” pe localnici."
+   },
+   {
+    "id": "h61b-6",
+    "at": "final",
+    "sec": "spanioli",
+    "t": "tf",
+    "q": "Magellan a terminat personal prima călătorie în jurul lumii.",
+    "a": false,
+    "e": "Fals: Magellan a murit în 1521, în Filipine; expediția s-a întors în 1522, sub conducerea lui Elcano.",
+    "g": "Magellan a pornit expediția, dar nu s-a mai întors."
+   },
+   {
+    "id": "h61b-7",
+    "at": "final",
+    "sec": "portughezi",
+    "t": "num",
+    "q": "Diaz a trecut de Capul Bunei Speranțe în 1488, iar Vasco da Gama a ajuns la Calicut în 1498. Câți ani au trecut?",
+    "a": 10,
+    "e": "1498 − 1488 = 10 ani, un deceniu.",
+    "g": {
+     "11": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "2986": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h61b-8",
+    "at": "final",
+    "sec": "cauze",
+    "t": "mcq",
+    "q": "Ce căutau europenii în Orient, în Evul Mediu târziu?",
+    "o": [
+     "cai, vite și grâu pentru armată",
+     "cartofi, roșii și tutun din America",
+     "mirodenii și metale prețioase"
+    ],
+    "a": 2,
+    "e": "Piețele cereau mirodenii, metale prețioase și articole de lux.",
+    "g": {
+     "1": "Cartofii și roșiile au venit în Europa abia după descoperirea Americii."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-marile-descoperiri",
+    "t": "scris",
+    "q": "<p>Care navigator portughez a trecut din Oceanul Atlantic în Oceanul Indian și a ajuns la Calicut, în India? Scrie numele.</p>",
+    "a": "Vasco da Gama / da Gama / Gama",
+    "tip": "text",
+    "e": "<strong>Vasco da Gama</strong>, în 1498.",
+    "titlu": "pe urmele lui Vasco da Gama",
+    "ind": "A pornit în 1497 și a ajuns la Calicut în 1498.",
+    "sec": "spanioli"
+   }
+  ],
+  "unit": "istorie-6-u1"
  },
  "montesquieu-rousseau-voltaire": {
   "title": "Studiu de caz: Montesquieu, Rousseau, Voltaire",
@@ -106642,6 +107265,200 @@ window.BANK = {
    }
   ],
   "unit": "istorie-6-u2"
+ },
+ "recapitulare-u1-6": {
+  "title": "Recapitulare: Călători și călătorii – Europa și Lumea Nouă",
+  "subject": "Istorie",
+  "url": "istorie-6/recapitulare-u1-6.html",
+  "q": [
+   {
+    "id": "h61z-m1",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "În ce an a ajuns Columb în Bahamas?",
+    "o": [
+     "1271",
+     "1498",
+     "1492"
+    ],
+    "a": 2,
+    "e": "În 1492.",
+    "g": {
+     "0": "1271 e anul în care a pornit Marco Polo spre China.",
+     "1": "1498 e anul în care Vasco da Gama a ajuns la Calicut."
+    }
+   },
+   {
+    "id": "h61z-m2",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Pizarro a cucerit Imperiul Incaș.",
+    "a": true,
+    "e": "În 1532–1533."
+   },
+   {
+    "id": "h61z-m3",
+    "at": "idei",
+    "sec": "idei",
+    "t": "mcq",
+    "q": "Ce a hotărât Tratatul de la Tordesillas?",
+    "o": [
+     "împărțirea Atlanticului între Spania și Portugalia",
+     "interzicerea comerțului cu sclavi în colonii",
+     "cucerirea Constantinopolului de către otomani"
+    ],
+    "a": 0,
+    "e": "Portugalia primea partea de est, Spania pe cea de vest.",
+    "g": {
+     "2": "Constantinopolul a fost cucerit de otomani, nu prin Tordesillas."
+    }
+   },
+   {
+    "id": "h61z-1",
+    "at": "final",
+    "sec": "axa",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1271",
+      "Marco Polo pornește spre China"
+     ],
+     [
+      "1488",
+      "Diaz, la Capul Bunei Speranțe"
+     ],
+     [
+      "1494",
+      "Tratatul de la Tordesillas"
+     ],
+     [
+      "1521",
+      "cade Tenochtitlan"
+     ]
+    ],
+    "e": "Patru date-cheie ale unității."
+   },
+   {
+    "id": "h61z-2",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește personalitatea cu fapta ei.",
+    "pairs": [
+     [
+      "Vasco da Gama",
+      "a ajuns la Calicut, în India"
+     ],
+     [
+      "Pedro Cabral",
+      "a descoperit Brazilia"
+     ],
+     [
+      "Fernando Magellan",
+      "expediția care a ocolit Pământul"
+     ],
+     [
+      "Francis Drake",
+      "a doua călătorie în jurul lumii"
+     ]
+    ],
+    "e": "Fiecare personalitate e legată de fapta ei."
+   },
+   {
+    "id": "h61z-3",
+    "at": "final",
+    "sec": "idei",
+    "t": "mcq",
+    "q": "Care dintre acestea NU a fost o cauză a marilor descoperiri?",
+    "o": [
+     "cererea de mirodenii din Orient",
+     "monopolul negustorilor arabi și italieni",
+     "blocarea drumurilor de către otomani",
+     "invenția motorului cu abur"
+    ],
+    "a": 3,
+    "e": "Motorul cu abur e din secolul al XVIII-lea, mult după marile descoperiri.",
+    "g": {
+     "0": "Mirodeniile erau una dintre cauzele principale."
+    }
+   },
+   {
+    "id": "h61z-4",
+    "at": "final",
+    "sec": "idei",
+    "t": "fill",
+    "q": "Comerțul s-a mutat în Oceanul ___, iar din America au ajuns în Europa porumbul și ___.",
+    "a": [
+     "Atlantic",
+     "cartoful"
+    ],
+    "o": [
+     "Atlantic",
+     "cartoful",
+     "Pacific",
+     "orezul"
+    ],
+    "e": "Atlantic; cartoful."
+   },
+   {
+    "id": "h61z-5",
+    "at": "final",
+    "sec": "axa",
+    "t": "tf",
+    "q": "Marile descoperiri au început înainte de 1271.",
+    "a": false,
+    "e": "Fals: Marco Polo a pornit în 1271, iar marile descoperiri au început în secolul al XV-lea.",
+    "g": "Gândește-te la secolul în care au trăit Henric Navigatorul, Diaz și Columb."
+   },
+   {
+    "id": "h61z-6",
+    "at": "final",
+    "sec": "axa",
+    "t": "num",
+    "q": "Între ajungerea lui Columb în Bahamas (1492) și începutul expediției lui Magellan (1519), câți ani au trecut?",
+    "a": 27,
+    "e": "1519 − 1492 = 27 de ani.",
+    "g": {
+     "28": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3011": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h61z-7",
+    "at": "final",
+    "sec": "idei",
+    "t": "mcq",
+    "q": "Care e o consecință a marilor descoperiri?",
+    "o": [
+     "apariția coloniilor",
+     "blocarea drumurilor spre Orient",
+     "pelerinajul la Mecca",
+     "folosirea busolei în deșert"
+    ],
+    "a": 0,
+    "e": "Teritoriile descoperite au devenit colonii.",
+    "g": {
+     "1": "Blocarea drumurilor de către otomani a fost o cauză, nu o consecință."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-recapitulare-u1-6",
+    "t": "scris",
+    "q": "<p>În ce secol a descoperit Cabral Brazilia (1500)? Răspunde cu numărul secolului în cifre romane.</p>",
+    "a": "XV / 15 / secolul al XV-lea",
+    "tip": "text",
+    "e": "Anii 1401–1500 formează <strong>secolul al XV-lea</strong>; 1500 e ultimul an al lui.",
+    "titlu": "secolul lui Cabral",
+    "ind": "Anul 1500 încheie secolul, nu începe unul nou.",
+    "sec": "axa"
+   }
+  ],
+  "unit": "istorie-6-u1"
  },
  "recapitulare-u2-6": {
   "title": "Recapitulare: Geneza spiritului modern",
@@ -151406,4 +152223,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 6, unitatea 2: Geneza spiritului modern", "url": "istorie-6/teste-u2.html", "n": 10}, {"title": "Istorie 6, unitatea 3: Spre o nouă societate", "url": "istorie-6/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 6, unitatea 1: Călători și călătorii – Europa și Lumea Nouă", "url": "istorie-6/teste-u1.html", "n": 10}, {"title": "Istorie 6, unitatea 2: Geneza spiritului modern", "url": "istorie-6/teste-u2.html", "n": 10}, {"title": "Istorie 6, unitatea 3: Spre o nouă societate", "url": "istorie-6/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
