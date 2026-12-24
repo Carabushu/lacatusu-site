@@ -87,15 +87,15 @@ linkuri_subsol:
 - ["repas-de-noel.html", "Lecția anterioară: Je m'informe : Le repas de Noël"]
 - ["on-va-faire-la-fete.html", "Lecția următoare: Recapitulare : On va faire la fête !"]
 intrebari:
-- {"id": "f3j-m1", "at": "recette", "sec": "recette", "t": "mcq", "q": "„Mélanger” înseamnă:", "o": ["a amesteca", "a turna", "a coace", "a tăia"], "a": 0, "e": "Mélanger."}
-- {"id": "f3j-m2", "at": "recette", "sec": "recette", "t": "mcq", "q": "Etapele se scriu la:", "o": ["infinitiv", "trecut", "viitor", "condițional"], "a": 0, "e": "Infinitiv."}
-- {"id": "f3j-m3", "at": "projet", "sec": "projet", "t": "mcq", "q": "„250 g ___ farine”", "o": ["de", "du", "des", "la"], "a": 0, "e": "De."}
-- {"id": "f3j-m4", "at": "projet", "sec": "projet", "t": "tf", "q": "Fotografiile trebuie să aibă licență liberă și sursa.", "a": true, "e": "Sursa."}
-- {"id": "f3j-1", "at": "final", "sec": "recette", "t": "mcq", "q": "„Ajouter” înseamnă:", "o": ["a adăuga", "a scoate", "a mânca", "a spăla"], "a": 0, "e": "Ajouter."}
-- {"id": "f3j-2", "at": "final", "sec": "recette", "t": "mcq", "q": "„Une poêle” este:", "o": ["o tigaie", "un cuptor", "o cană", "o farfurie"], "a": 0, "e": "Poêle."}
-- {"id": "f3j-3", "at": "final", "sec": "recette", "t": "mcq", "q": "Prima etapă a crêpe-urilor:", "o": ["mélanger farine et œufs", "servir", "cuire", "reposer"], "a": 0, "e": "Mélanger."}
+- {"id": "f3j-m1", "at": "recette", "sec": "recette", "t": "mcq", "q": "„Mélanger” înseamnă:", "o": ["a amesteca", "a turna", "a coace", "a tăia"], "a": 0, "e": "*Mélanger* = a amesteca.", "g": {1: "A turna e *verser*. *Mélanger* seamănă cu „melanj”, amestec."}}
+- {"id": "f3j-m2", "at": "recette", "sec": "recette", "t": "mcq", "q": "Etapele se scriu la:", "o": ["infinitiv", "trecut", "viitor", "condițional"], "a": 0, "e": "La infinitiv, ca în orice rețetă: *mélanger, ajouter, cuire*."}
+- {"id": "f3j-m3", "at": "projet", "sec": "projet", "t": "mcq", "q": "„250 g ___ farine”", "o": ["de", "du", "des", "la"], "a": 0, "e": "250 g *de farine*. După o cantitate vine doar *de*, fără articol.", "g": {1: "Forma aceasta conține un articol. După o cantitate precisă rămâne doar prepoziția.", 2: "Forma aceasta conține un articol. După o cantitate precisă rămâne doar prepoziția."}}
+- {"id": "f3j-m4", "at": "projet", "sec": "projet", "t": "tf", "q": "Fotografiile trebuie să aibă licență liberă și sursa.", "a": true, "e": "Scrii de unde e poza și folosești doar imagini cu licență liberă."}
+- {"id": "f3j-1", "at": "final", "sec": "recette", "t": "mcq", "q": "„Ajouter” înseamnă:", "o": ["a adăuga", "a scoate", "a mânca", "a spăla"], "a": 0, "e": "*Ajouter* = a adăuga."}
+- {"id": "f3j-2", "at": "final", "sec": "recette", "t": "mcq", "q": "„Une poêle” este:", "o": ["o tigaie", "un cuptor", "o cană", "o farfurie"], "a": 0, "e": "*Une poêle* = o tigaie."}
+- {"id": "f3j-3", "at": "final", "sec": "recette", "t": "mcq", "q": "Prima etapă a crêpe-urilor:", "o": ["mélanger farine et œufs", "servir", "cuire", "reposer"], "a": 0, "e": "Întâi amesteci făina și ouăle; laptele, coptul și servitul vin după."}
 - {"id": "f3j-4", "at": "final", "sec": "recette", "t": "match", "q": "Asociază.", "pairs": [["verser", "a turna"], ["ajouter", "a adăuga"], ["mélanger", "a amesteca"], ["servir", "a servi"]], "e": "Verbe."}
-- {"id": "f3j-5", "at": "final", "sec": "recette", "t": "tf", "q": "Rețeta are două părți: ingrediente și preparare.", "a": true, "e": "Două."}
-- {"id": "f3j-6", "at": "final", "sec": "projet", "t": "mcq", "q": "„On ajoute ___ lait.”", "o": ["du", "de la", "des", "de l'"], "a": 0, "e": "Du."}
-- {"id": "f3j-7", "at": "final", "sec": "projet", "t": "mcq", "q": "„Une pincée de sel” este:", "o": ["un praf de sare", "o lingură de sare", "un kilogram de sare", "un pachet de sare"], "a": 0, "e": "Pincée."}
-- {"id": "f3j-8", "at": "final", "sec": "projet", "t": "tf", "q": "Livretul are și o copertă.", "a": true, "e": "Couverture."}
+- {"id": "f3j-5", "at": "final", "sec": "recette", "t": "tf", "q": "Rețeta are două părți: ingrediente și preparare.", "a": true, "e": "*Les ingrédients* și *la préparation*."}
+- {"id": "f3j-6", "at": "final", "sec": "projet", "t": "mcq", "q": "„On ajoute ___ lait.”", "o": ["du", "de la", "des", "de l'"], "a": 0, "e": "*On ajoute du lait.* Partitivul la masculin: *du*.", "g": {1: "*De la* e pentru feminin. *Le lait* e masculin.", 3: "*De l'* se pune înaintea unei vocale. *Lait* începe cu consoană."}}
+- {"id": "f3j-7", "at": "final", "sec": "projet", "t": "mcq", "q": "„Une pincée de sel” este:", "o": ["un praf de sare", "o lingură de sare", "un kilogram de sare", "un pachet de sare"], "a": 0, "e": "*Une pincée de sel* = un praf de sare."}
+- {"id": "f3j-8", "at": "final", "sec": "projet", "t": "tf", "q": "Livretul are și o copertă.", "a": true, "e": "*La couverture* = coperta (înseamnă și pătura!)."}

@@ -81,15 +81,15 @@ linkuri_subsol:
 - ["verbe-devoir.html", "Lecția anterioară: Le présent du verbe « devoir »"]
 - ["gouts-de-france.html", "Lecția următoare: Je m'informe : Goûts de France"]
 intrebari:
-- {"id": "f1i-m1", "at": "marche", "sec": "marche", "t": "tf", "q": "Inès merge la piață duminică.", "a": false, "e": "Sâmbătă."}
-- {"id": "f1i-m2", "at": "marche", "sec": "marche", "t": "mcq", "q": "Ce cumpără Inès la fromager?", "o": ["du fromage de chèvre", "du pain", "du poisson", "des fraises"], "a": 0, "e": "Fromage de chèvre."}
-- {"id": "f1i-m3", "at": "sans-caisse", "sec": "sans-caisse", "t": "tf", "q": "Magazinul fără casă are casieri.", "a": false, "e": "Pas de caisse."}
-- {"id": "f1i-m4", "at": "sans-caisse", "sec": "sans-caisse", "t": "mcq", "q": "Cum plătește clientul?", "o": ["automat", "în numerar", "prin cec", "nu plătește"], "a": 0, "e": "Automat."}
-- {"id": "f1i-1", "at": "final", "sec": "marche", "t": "mcq", "q": "„Un panier” este:", "o": ["un coș", "o casă", "un raion", "un preț"], "a": 0, "e": "Panier."}
-- {"id": "f1i-2", "at": "final", "sec": "marche", "t": "mcq", "q": "„Tout est très frais” înseamnă:", "o": ["totul e foarte proaspăt", "totul e scump", "totul e vechi", "totul e gratis"], "a": 0, "e": "Frais."}
-- {"id": "f1i-3", "at": "final", "sec": "marche", "t": "tf", "q": "Bunica și Inès cumpără și morcovi.", "a": true, "e": "Des carottes."}
-- {"id": "f1i-4", "at": "final", "sec": "sans-caisse", "t": "mcq", "q": "„Un capteur” este:", "o": ["un senzor", "un casier", "un client", "un produs"], "a": 0, "e": "Capteur."}
-- {"id": "f1i-5", "at": "final", "sec": "sans-caisse", "t": "tf", "q": "Camerele văd ce ia clientul.", "a": true, "e": "Caméras."}
-- {"id": "f1i-6", "at": "final", "sec": "sans-caisse", "t": "mcq", "q": "Avantajul spus în text:", "o": ["câștigi timp", "plătești mai puțin", "găsești mai multe produse", "vorbești cu vânzătorul"], "a": 0, "e": "Gagner du temps."}
-- {"id": "f1i-7", "at": "final", "sec": "sans-caisse", "t": "mcq", "q": "Dezavantajul spus în text:", "o": ["pierzi contactul cu vânzătorii", "e prea ieftin", "e închis", "nu are produse"], "a": 0, "e": "Contact."}
-- {"id": "f1i-8", "at": "final", "sec": "sans-caisse", "t": "tf", "q": "La „vrai ou faux” cauți fraza din text care dă dreptate.", "a": true, "e": "Justifiez."}
+- {"id": "f1i-m1", "at": "marche", "sec": "marche", "t": "tf", "q": "Inès merge la piață duminică.", "a": false, "e": "În text: *Le samedi matin*.", "g": "În text e *samedi*. *Dimanche* e duminica."}
+- {"id": "f1i-m2", "at": "marche", "sec": "marche", "t": "mcq", "q": "Ce cumpără Inès la fromager?", "o": ["du fromage de chèvre", "du pain", "du poisson", "des fraises"], "a": 0, "e": "Bunica cere *du fromage de chèvre* = brânză de capră."}
+- {"id": "f1i-m3", "at": "sans-caisse", "sec": "sans-caisse", "t": "tf", "q": "Magazinul fără casă are casieri.", "a": false, "e": "În text: *il n'y a pas de caisse*.", "g": "Titlul o spune: *sans* înseamnă „fără”."}
+- {"id": "f1i-m4", "at": "sans-caisse", "sec": "sans-caisse", "t": "mcq", "q": "Cum plătește clientul?", "o": ["automat", "în numerar", "prin cec", "nu plătește"], "a": 0, "e": "*Le prix est payé automatiquement.*"}
+- {"id": "f1i-1", "at": "final", "sec": "marche", "t": "mcq", "q": "„Un panier” este:", "o": ["un coș", "o casă", "un raion", "un preț"], "a": 0, "e": "*Un panier* = un coș.", "g": {1: "Casa de marcat e *la caisse*. *Un panier* îl ții în mână."}}
+- {"id": "f1i-2", "at": "final", "sec": "marche", "t": "mcq", "q": "„Tout est très frais” înseamnă:", "o": ["totul e foarte proaspăt", "totul e scump", "totul e vechi", "totul e gratis"], "a": 0, "e": "*Tout est très frais* = totul e foarte proaspăt."}
+- {"id": "f1i-3", "at": "final", "sec": "marche", "t": "tf", "q": "Bunica și Inès cumpără și morcovi.", "a": true, "e": "*Elles achètent des tomates, des carottes et un kilo de pommes.*"}
+- {"id": "f1i-4", "at": "final", "sec": "sans-caisse", "t": "mcq", "q": "„Un capteur” este:", "o": ["un senzor", "un casier", "un client", "un produs"], "a": 0, "e": "*Un capteur* = un senzor."}
+- {"id": "f1i-5", "at": "final", "sec": "sans-caisse", "t": "tf", "q": "Camerele văd ce ia clientul.", "a": true, "e": "*Des caméras et des capteurs voient ce qu'il prend.*"}
+- {"id": "f1i-6", "at": "final", "sec": "sans-caisse", "t": "mcq", "q": "Avantajul spus în text:", "o": ["câștigi timp", "plătești mai puțin", "găsești mai multe produse", "vorbești cu vânzătorul"], "a": 0, "e": "*Les clients aiment gagner du temps.*", "g": {1: "Textul vorbește despre *temps*, nu despre preț."}}
+- {"id": "f1i-7", "at": "final", "sec": "sans-caisse", "t": "mcq", "q": "Dezavantajul spus în text:", "o": ["pierzi contactul cu vânzătorii", "e prea ieftin", "e închis", "nu are produse"], "a": 0, "e": "*On perd le contact avec les vendeurs.*"}
+- {"id": "f1i-8", "at": "final", "sec": "sans-caisse", "t": "tf", "q": "La „vrai ou faux” cauți fraza din text care dă dreptate.", "a": true, "e": "*Justifiez* = justificați: copiezi fraza care arată că ai dreptate."}

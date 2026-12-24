@@ -88,15 +88,15 @@ linkuri_subsol:
 - ["commerces-aliments.html", "Lecția anterioară: Les commerces et les aliments"]
 - ["article-partitif.html", "Lecția următoare: L'article partitif"]
 intrebari:
-- {"id": "f1e-m1", "at": "legumes", "sec": "legumes", "t": "mcq", "q": "„Une carotte” este:", "o": ["un morcov", "un cartof", "o roșie", "o ceapă"], "a": 0, "e": "Morcov."}
-- {"id": "f1e-m2", "at": "legumes", "sec": "legumes", "t": "mcq", "q": "Pluralul lui „le chou”:", "o": ["les choux", "les chous", "les chouses", "les chouts"], "a": 0, "e": "Choux."}
-- {"id": "f1e-m3", "at": "fruits", "sec": "fruits", "t": "mcq", "q": "„Une fraise” este:", "o": ["o căpșună", "o cireașă", "o piersică", "o pară"], "a": 0, "e": "Căpșună."}
-- {"id": "f1e-m4", "at": "fruits", "sec": "fruits", "t": "tf", "q": "„La pomme de terre” este un fruct.", "a": false, "e": "Legumă."}
-- {"id": "f1e-1", "at": "final", "sec": "legumes", "t": "mcq", "q": "Cartoful se numește:", "o": ["la pomme de terre", "la pomme", "la poire", "la tomate"], "a": 0, "e": "Pomme de terre."}
-- {"id": "f1e-2", "at": "final", "sec": "legumes", "t": "mcq", "q": "„Un oignon” este:", "o": ["o ceapă", "o roșie", "un ardei", "un morcov"], "a": 0, "e": "Ceapă."}
-- {"id": "f1e-3", "at": "final", "sec": "legumes", "t": "mcq", "q": "„Le concombre” este:", "o": ["castravetele", "varza", "salata", "ardeiul"], "a": 0, "e": "Castravete."}
+- {"id": "f1e-m1", "at": "legumes", "sec": "legumes", "t": "mcq", "q": "„Une carotte” este:", "o": ["un morcov", "un cartof", "o roșie", "o ceapă"], "a": 0, "e": "*Une carotte* = un morcov.", "g": {3: "Ceapa e *un oignon*. *Une carotte* e portocalie."}}
+- {"id": "f1e-m2", "at": "legumes", "sec": "legumes", "t": "mcq", "q": "Pluralul lui „le chou”:", "o": ["les choux", "les chous", "les chouses", "les chouts"], "a": 0, "e": "*Le chou → les choux*: excepție, cu *-x* în loc de *-s*.", "g": {1: "Ai aplicat regula generală, cu *-s*. *Chou* e o excepție."}}
+- {"id": "f1e-m3", "at": "fruits", "sec": "fruits", "t": "mcq", "q": "„Une fraise” este:", "o": ["o căpșună", "o cireașă", "o piersică", "o pară"], "a": 0, "e": "*Une fraise* = o căpșună.", "g": {1: "Cireașa e *une cerise*. *Une fraise* crește lângă pământ.", 2: "Piersica e *une pêche*. *Une fraise* e mică și roșie."}}
+- {"id": "f1e-m4", "at": "fruits", "sec": "fruits", "t": "tf", "q": "„La pomme de terre” este un fruct.", "a": false, "e": "*La pomme de terre* = cartoful, deci o legumă. Fructul e *la pomme*.", "g": "*La pomme* singur e mărul. *De terre*, „de pământ”, schimbă sensul."}
+- {"id": "f1e-1", "at": "final", "sec": "legumes", "t": "mcq", "q": "Cartoful se numește:", "o": ["la pomme de terre", "la pomme", "la poire", "la tomate"], "a": 0, "e": "*La pomme de terre* = cartoful; *la pomme* = mărul.", "g": {1: "*La pomme* singur e mărul. Cartoful crește în pământ.", 2: "*La poire* e para."}}
+- {"id": "f1e-2", "at": "final", "sec": "legumes", "t": "mcq", "q": "„Un oignon” este:", "o": ["o ceapă", "o roșie", "un ardei", "un morcov"], "a": 0, "e": "*Un oignon* = o ceapă."}
+- {"id": "f1e-3", "at": "final", "sec": "legumes", "t": "mcq", "q": "„Le concombre” este:", "o": ["castravetele", "varza", "salata", "ardeiul"], "a": 0, "e": "*Le concombre* = castravetele."}
 - {"id": "f1e-4", "at": "final", "sec": "fruits", "t": "match", "q": "Asociază.", "pairs": [["la pomme", "măr"], ["la poire", "pară"], ["la cerise", "cireașă"], ["la pêche", "piersică"]], "e": "Fructe."}
-- {"id": "f1e-5", "at": "final", "sec": "fruits", "t": "tf", "q": "Pluralul lui „la banane” este „des bananes”.", "a": true, "e": "-s."}
-- {"id": "f1e-6", "at": "final", "sec": "legumes", "t": "mcq", "q": "Care e masculin?", "o": ["le poivron", "la carotte", "la tomate", "la salade"], "a": 0, "e": "Le poivron."}
-- {"id": "f1e-7", "at": "final", "sec": "fruits", "t": "mcq", "q": "Care e un fruct?", "o": ["l'orange", "l'oignon", "le chou", "la carotte"], "a": 0, "e": "Portocala."}
-- {"id": "f1e-8", "at": "final", "sec": "legumes", "t": "tf", "q": "Pluralul lui „chou” se scrie „choux”.", "a": true, "e": "-x."}
+- {"id": "f1e-5", "at": "final", "sec": "fruits", "t": "tf", "q": "Pluralul lui „la banane” este „des bananes”.", "a": true, "e": "Regula generală: + *s*. *La banane → les bananes, des bananes*."}
+- {"id": "f1e-6", "at": "final", "sec": "legumes", "t": "mcq", "q": "Care e masculin?", "o": ["le poivron", "la carotte", "la tomate", "la salade"], "a": 0, "e": "*Le poivron* = ardeiul, masculin. *La carotte, la tomate, la salade* sunt feminine."}
+- {"id": "f1e-7", "at": "final", "sec": "fruits", "t": "mcq", "q": "Care e un fruct?", "o": ["l'orange", "l'oignon", "le chou", "la carotte"], "a": 0, "e": "*L'orange* = portocala. *Oignon, chou, carotte* sunt legume."}
+- {"id": "f1e-8", "at": "final", "sec": "legumes", "t": "tf", "q": "Pluralul lui „chou” se scrie „choux”.", "a": true, "e": "Excepție cu *-x*: *un chou, des choux*.", "g": "Regula generală e *-s*, dar *chou* face parte dintre excepții, ca *bijou*."}

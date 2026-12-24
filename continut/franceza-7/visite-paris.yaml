@@ -83,15 +83,15 @@ surse:
 linkuri_subsol:
 - ["decrire-monuments.html", "Lecția următoare: Décrire des monuments"]
 intrebari:
-- {"id": "f8a-m1", "at": "metro", "sec": "metro", "t": "mcq", "q": "„Descendre à la station” înseamnă:", "o": ["a coborî la stație", "a urca în tren", "a schimba linia", "a merge pe jos"], "a": 0, "e": "Descendre."}
-- {"id": "f8a-m2", "at": "metro", "sec": "metro", "t": "mcq", "q": "„Le carrefour” este:", "o": ["intersecția", "stația", "podul", "parcul"], "a": 0, "e": "Carrefour."}
-- {"id": "f8a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Cei doi merg la Arcul de Triumf cu linia 1.", "a": true, "e": "Ligne 1."}
-- {"id": "f8a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce vor să bea la sfârșit?", "o": ["un suc", "o cafea", "un ceai", "apă"], "a": 0, "e": "Un jus."}
-- {"id": "f8a-1", "at": "final", "sec": "metro", "t": "mcq", "q": "Cum spui „Luăm metroul”?", "o": ["On prend le métro.", "On prends le métro.", "On prendre le métro.", "On pris le métro."], "a": 0, "e": "On prend."}
-- {"id": "f8a-2", "at": "final", "sec": "metro", "t": "mcq", "q": "„Aller à pied” înseamnă:", "o": ["a merge pe jos", "a merge cu mașina", "a merge cu metroul", "a merge cu avionul"], "a": 0, "e": "À pied."}
+- {"id": "f8a-m1", "at": "metro", "sec": "metro", "t": "mcq", "q": "„Descendre à la station” înseamnă:", "o": ["a coborî la stație", "a urca în tren", "a schimba linia", "a merge pe jos"], "a": 0, "e": "*Descendre à la station* = a coborî la stație.", "g": {1: "A urca e *monter*. *Descendre* e contrariul."}}
+- {"id": "f8a-m2", "at": "metro", "sec": "metro", "t": "mcq", "q": "„Le carrefour” este:", "o": ["intersecția", "stația", "podul", "parcul"], "a": 0, "e": "*Le carrefour* = intersecția."}
+- {"id": "f8a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Cei doi merg la Arcul de Triumf cu linia 1.", "a": true, "e": "În dialog: *nous prenons la ligne 1, direction La Défense*."}
+- {"id": "f8a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce vor să bea la sfârșit?", "o": ["un suc", "o cafea", "un ceai", "apă"], "a": 0, "e": "*On prend un jus sur une terrasse.* = bem un suc la o terasă."}
+- {"id": "f8a-1", "at": "final", "sec": "metro", "t": "mcq", "q": "Cum spui „Luăm metroul”?", "o": ["On prend le métro.", "On prends le métro.", "On prendre le métro.", "On pris le métro."], "a": 0, "e": "*On prend le métro* = Luăm metroul.", "g": {1: "*Prends* merge cu *je* și *tu*. *On* se poartă ca *il*.", 2: "*Prendre* e infinitivul. După *on* ai nevoie de forma conjugată.", 3: "*Pris* e participiul și are nevoie de *avoir*."}}
+- {"id": "f8a-2", "at": "final", "sec": "metro", "t": "mcq", "q": "„Aller à pied” înseamnă:", "o": ["a merge pe jos", "a merge cu mașina", "a merge cu metroul", "a merge cu avionul"], "a": 0, "e": "*Aller à pied* = a merge pe jos."}
 - {"id": "f8a-3", "at": "final", "sec": "metro", "t": "match", "q": "Asociază.", "pairs": [["changer de ligne", "a schimba linia"], ["la direction", "direcția"], ["une station", "o stație"], ["aller à pied", "a merge pe jos"]], "e": "Cuvinte din metrou."}
-- {"id": "f8a-4", "at": "final", "sec": "metro", "t": "tf", "q": "„Direction La Défense” arată capătul liniei.", "a": true, "e": "Direcția."}
-- {"id": "f8a-5", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce vizitează cei doi „d'abord”?", "o": ["l'Opéra", "le Louvre", "la tour Eiffel", "Notre-Dame"], "a": 0, "e": "D'abord."}
-- {"id": "f8a-6", "at": "final", "sec": "dialogue", "t": "tf", "q": "Pentru Opéra, Lina propune metroul.", "a": false, "e": "À pied, c'est près."}
-- {"id": "f8a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Cum ajung la Arc de Triomphe?", "o": ["cu metroul, linia 1", "pe jos", "cu autobuzul", "cu barca"], "a": 0, "e": "Ligne 1."}
-- {"id": "f8a-8", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Pe unde se întorc?", "o": ["pe Champs-Élysées", "prin metrou", "cu taxiul", "pe Sena"], "a": 0, "e": "Champs-Élysées."}
+- {"id": "f8a-4", "at": "final", "sec": "metro", "t": "tf", "q": "„Direction La Défense” arată capătul liniei.", "a": true, "e": "*La direction* e stația de la capătul liniei, spre care merge trenul."}
+- {"id": "f8a-5", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce vizitează cei doi „d'abord”?", "o": ["l'Opéra", "le Louvre", "la tour Eiffel", "Notre-Dame"], "a": 0, "e": "Théo spune: *D'abord l'Opéra.*"}
+- {"id": "f8a-6", "at": "final", "sec": "dialogue", "t": "tf", "q": "Pentru Opéra, Lina propune metroul.", "a": false, "e": "Lina spune: *À pied, c'est près.* Deci merg pe jos.", "g": "*À pied* înseamnă pe jos. Metroul îl iau mai târziu."}
+- {"id": "f8a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Cum ajung la Arc de Triomphe?", "o": ["cu metroul, linia 1", "pe jos", "cu autobuzul", "cu barca"], "a": 0, "e": "*Nous prenons la ligne 1, direction La Défense.*", "g": {1: "Pe jos merg la Operă. La Arc e mai departe."}}
+- {"id": "f8a-8", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Pe unde se întorc?", "o": ["pe Champs-Élysées", "prin metrou", "cu taxiul", "pe Sena"], "a": 0, "e": "*On descend l'avenue des Champs-Élysées.*"}

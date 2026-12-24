@@ -79,15 +79,15 @@ linkuri_subsol:
 - ["se-presenter.html", "Lecția anterioară: Se présenter, parler de soi"]
 - ["decrire-maison.html", "Lecția următoare: Décrire sa maison et sa chambre"]
 intrebari:
-- {"id": "f0b-m1", "at": "membres", "sec": "membres", "t": "mcq", "q": "„La tante” este:", "o": ["mătușa", "sora", "bunica", "verișoara"], "a": 0, "e": "Tante."}
-- {"id": "f0b-m2", "at": "membres", "sec": "membres", "t": "mcq", "q": "„Le cousin” este:", "o": ["vărul", "unchiul", "fratele", "bunicul"], "a": 0, "e": "Cousin."}
-- {"id": "f0b-m3", "at": "portraits", "sec": "portraits", "t": "mcq", "q": "Cum spui „Ea e medic”?", "o": ["Elle est médecin.", "Elle est un médecin.", "Elle a médecin.", "Elle fait médecin."], "a": 0, "e": "Fără articol."}
-- {"id": "f0b-m4", "at": "portraits", "sec": "portraits", "t": "tf", "q": "„Sportif” la feminin e „sportive”.", "a": true, "e": "Sportive."}
-- {"id": "f0b-1", "at": "final", "sec": "membres", "t": "mcq", "q": "„Le grand-père” este:", "o": ["bunicul", "tatăl", "unchiul", "nepotul"], "a": 0, "e": "Grand-père."}
-- {"id": "f0b-2", "at": "final", "sec": "membres", "t": "mcq", "q": "„La nièce” este:", "o": ["nepoata de unchi", "verișoara", "sora", "mătușa"], "a": 0, "e": "Nièce."}
+- {"id": "f0b-m1", "at": "membres", "sec": "membres", "t": "mcq", "q": "„La tante” este:", "o": ["mătușa", "sora", "bunica", "verișoara"], "a": 0, "e": "*La tante* = mătușa.", "g": {3: "Verișoara e *la cousine*. *La tante* e sora mamei sau a tatălui."}}
+- {"id": "f0b-m2", "at": "membres", "sec": "membres", "t": "mcq", "q": "„Le cousin” este:", "o": ["vărul", "unchiul", "fratele", "bunicul"], "a": 0, "e": "*Le cousin* = vărul.", "g": {1: "Unchiul e *l'oncle*. *Cousin* există și în engleză, cu același sens."}}
+- {"id": "f0b-m3", "at": "portraits", "sec": "portraits", "t": "mcq", "q": "Cum spui „Ea e medic”?", "o": ["Elle est médecin.", "Elle est un médecin.", "Elle a médecin.", "Elle fait médecin."], "a": 0, "e": "*Elle est médecin.* După *être*, meseria stă fără articol.", "g": {1: "Poate te-ai gândit la engleză, *She is a doctor*. În franceză meseria stă fără articol, ca în română.", 2: "*A* vine de la *avoir*. Se cere „este”.", 3: "*Fait* înseamnă „face”. Se cere „este”."}}
+- {"id": "f0b-m4", "at": "portraits", "sec": "portraits", "t": "tf", "q": "„Sportif” la feminin e „sportive”.", "a": true, "e": "*Sportif → sportive*: *-f* devine *-ve*."}
+- {"id": "f0b-1", "at": "final", "sec": "membres", "t": "mcq", "q": "„Le grand-père” este:", "o": ["bunicul", "tatăl", "unchiul", "nepotul"], "a": 0, "e": "*Le grand-père* = bunicul."}
+- {"id": "f0b-2", "at": "final", "sec": "membres", "t": "mcq", "q": "„La nièce” este:", "o": ["nepoata de unchi", "verișoara", "sora", "mătușa"], "a": 0, "e": "*La nièce* = nepoata de unchi.", "g": {1: "Verișoara e *la cousine*. *La nièce* e fata fratelui sau a surorii."}}
 - {"id": "f0b-3", "at": "final", "sec": "membres", "t": "match", "q": "Asociază.", "pairs": [["le père", "tatăl"], ["la sœur", "sora"], ["l'oncle", "unchiul"], ["la cousine", "verișoara"]], "e": "Rude."}
-- {"id": "f0b-4", "at": "final", "sec": "membres", "t": "tf", "q": "„Ma père” e corect.", "a": false, "e": "Mon père."}
-- {"id": "f0b-5", "at": "final", "sec": "portraits", "t": "mcq", "q": "„Il est ingénieur” înseamnă:", "o": ["Este inginer.", "Are un inginer.", "Vrea inginer.", "Face un inginer."], "a": 0, "e": "Ingénieur."}
-- {"id": "f0b-6", "at": "final", "sec": "portraits", "t": "mcq", "q": "„Organisé” înseamnă:", "o": ["organizat", "obosit", "trist", "zgomotos"], "a": 0, "e": "Organisé."}
-- {"id": "f0b-7", "at": "final", "sec": "portraits", "t": "tf", "q": "„Les grands-parents” sunt bunicii.", "a": true, "e": "Grands-parents."}
-- {"id": "f0b-8", "at": "final", "sec": "portraits", "t": "mcq", "q": "Femininul lui „infirmier”:", "o": ["infirmière", "infirmiere", "infirmiér", "infirmièra"], "a": 0, "e": "Infirmière."}
+- {"id": "f0b-4", "at": "final", "sec": "membres", "t": "tf", "q": "„Ma père” e corect.", "a": false, "e": "*Père* e masculin: *mon père*. *Ma* merge cu feminin: *ma mère*.", "g": "*Ma* e feminin, iar *père* e masculin."}
+- {"id": "f0b-5", "at": "final", "sec": "portraits", "t": "mcq", "q": "„Il est ingénieur” înseamnă:", "o": ["Este inginer.", "Are un inginer.", "Vrea inginer.", "Face un inginer."], "a": 0, "e": "*Il est ingénieur* = Este inginer."}
+- {"id": "f0b-6", "at": "final", "sec": "portraits", "t": "mcq", "q": "„Organisé” înseamnă:", "o": ["organizat", "obosit", "trist", "zgomotos"], "a": 0, "e": "*Organisé* = organizat."}
+- {"id": "f0b-7", "at": "final", "sec": "portraits", "t": "tf", "q": "„Les grands-parents” sunt bunicii.", "a": true, "e": "*Les grands-parents* = bunicii: *le grand-père et la grand-mère*."}
+- {"id": "f0b-8", "at": "final", "sec": "portraits", "t": "mcq", "q": "Femininul lui „infirmier”:", "o": ["infirmière", "infirmiere", "infirmiér", "infirmièra"], "a": 0, "e": "*Infirmier → infirmière*: *-er* devine *-ère*, cu accent grav.", "g": {1: "Literele sunt bune, dar lipsește accentul.", 2: "Accentul e în partea cealaltă și mai lipsește o literă la sfârșit.", 3: "În română femininul e în „-ă”. În franceză se termină în *-e*."}}

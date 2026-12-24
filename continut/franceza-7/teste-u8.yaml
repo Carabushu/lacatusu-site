@@ -15,7 +15,7 @@ intrebari:
 - {"id": "rfr8-a10", "t": "mcq", "lectie": "en-ville", "sec": "lieux", "q": "Unde cumperi cărți?", "o": ["à la librairie", "à la pharmacie", "à la poste", "au stade"], "a": 0, "e": "Librairie."}
 - {"id": "rfr8-a11", "t": "mcq", "lectie": "en-ville", "sec": "lieux", "q": "„Un gratte-ciel” este:", "o": ["o clădire foarte înaltă", "o piață", "o gară", "un parc"], "a": 0, "e": "Gratte-ciel."}
 - {"id": "rfr8-a12", "t": "mcq", "lectie": "en-ville", "sec": "hotel", "q": "Cum întrebi prețul?", "o": ["Combien ça coûte ?", "Comment ça va ?", "Où est-ce ?", "Qui est-ce ?"], "a": 0, "e": "Combien."}
-- {"id": "rfr8-a13", "t": "mcq", "lectie": "voyage-tourisme", "sec": "voyage", "q": "Cum se spune „a face poze”?", "o": ["prendre des photos", "faire des photos", "mettre des photos", "dire des photos"], "a": 0, "e": "Prendre."}
+- {"id": "rfr8-a13", "t": "mcq", "lectie": "voyage-tourisme", "sec": "voyage", "q": "Cum se spune „a face poze”?", "o": ["prendre des photos", "jouer des photos", "mettre des photos", "dire des photos"], "a": 0, "e": "Prendre."}
 - {"id": "rfr8-a14", "t": "mcq", "lectie": "voyage-tourisme", "sec": "voyage", "q": "„Une croisière” este:", "o": ["o croazieră", "o drumeție", "o ședere", "o escală"], "a": 0, "e": "Croisière."}
 - {"id": "rfr8-a15", "t": "mcq", "lectie": "voyage-tourisme", "sec": "loisirs", "q": "Unde vezi acrobați și clovni?", "o": ["au cirque", "au zoo", "à l'opéra", "au stade"], "a": 0, "e": "Cirque."}
 - {"id": "rfr8-a16", "t": "mcq", "lectie": "article-contracte", "sec": "tableau", "q": "à + le =", "o": ["au", "à le", "du", "aux"], "a": 0, "e": "Au."}
@@ -54,7 +54,7 @@ intrebari:
 - {"id": "rfr8-c03", "t": "fill", "lectie": "verbe-voir", "sec": "conjugaison", "q": "Je ___ la mer, tu ___ des mouettes et ils ___ un bateau.", "a": ["vois", "vois", "voient"], "o": ["vois", "voient", "voit", "voyons"], "e": "Voir."}
 - {"id": "rfr8-c04", "t": "fill", "lectie": "pronom-neutre", "sec": "ce", "q": "___ que j'aime, ___ est la musique.", "a": ["Ce", "c'"], "o": ["Ce", "c'", "ça", "que"], "e": "Ce que … c'est."}
 - {"id": "rfr8-c05", "t": "fill", "lectie": "sorienter", "sec": "indiquer", "q": "Vous ___ tout droit et vous ___ à gauche.", "a": ["continuez", "tournez"], "o": ["continuez", "tournez", "traversez", "prenez"], "e": "Indicații."}
-- {"id": "rfr8-c06", "t": "fill", "lectie": "voyage-tourisme", "sec": "voyage", "q": "Je ___ les bagages et je ___ des photos.", "a": ["prépare", "prends"], "o": ["prépare", "prends", "fais", "emporte"], "e": "Préparer; prendre."}
+- {"id": "rfr8-c06", "t": "fill", "lectie": "voyage-tourisme", "sec": "voyage", "q": "Je ___ les bagages et je ___ des photos.", "a": ["prépare", "prends"], "o": ["prépare", "prends", "visite", "monte"], "e": "Préparer; prendre."}
 - {"id": "rfr8-c07", "t": "fill", "lectie": "decrire-monuments", "sec": "arc", "q": "L'Arc de Triomphe ___ sur la place Charles-de-Gaulle ; il a été ___ en 1836.", "a": ["se trouve", "fini"], "o": ["se trouve", "fini", "bâti", "inspiré"], "e": "Se trouve; fini."}
 - {"id": "rfr8-d01", "t": "match", "lectie": "article-contracte", "sec": "tableau", "q": "Contracția și forma.", "coloane": ["Contracție", "Formă"], "pairs": [["à + le", "au"], ["à + les", "aux"], ["de + le", "du"], ["de + les", "des"]], "e": "Contracții."}
 - {"id": "rfr8-d02", "t": "match", "lectie": "verbe-voir", "sec": "conjugaison", "q": "Pronumele și forma.", "coloane": ["Pronume", "Formă"], "pairs": [["je", "vois"], ["il", "voit"], ["nous", "voyons"], ["ils", "voient"]], "e": "Voir."}

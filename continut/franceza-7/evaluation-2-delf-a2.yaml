@@ -117,15 +117,15 @@ linkuri_subsol:
 - ["bilan-1.html", "Lecția anterioară: Bilan 1"]
 - ["teste-u4.html", "Teste recapitulative cu notă"]
 intrebari:
-- {"id": "f4x-m1", "at": "oral", "sec": "oral", "t": "mcq", "q": "Ce faci întâi la documentul 1?", "o": ["privești imaginile", "scrii eseul", "pleci", "dormi"], "a": 0, "e": "Imaginile."}
-- {"id": "f4x-m2", "at": "oral", "sec": "oral", "t": "tf", "q": "Proba de ascultare are 25 de puncte.", "a": true, "e": "6 + 12 + 7."}
-- {"id": "f4x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„C'est quand, ton anniversaire ?” cere:", "o": ["data", "locul", "cadourile", "invitații"], "a": 0, "e": "Când."}
-- {"id": "f4x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "„La mode, ce n'est pas mon truc” înseamnă:", "o": ["nu mă interesează moda", "adoră moda", "cumpăr haine", "port uniformă"], "a": 0, "e": "Nu e ce îmi place."}
+- {"id": "f4x-m1", "at": "oral", "sec": "oral", "t": "mcq", "q": "Ce faci întâi la documentul 1?", "o": ["privești imaginile", "scrii eseul", "pleci", "dormi"], "a": 0, "e": "Imaginile îți arată despre ce va fi vorba, înainte să asculți."}
+- {"id": "f4x-m2", "at": "oral", "sec": "oral", "t": "tf", "q": "Proba de ascultare are 25 de puncte.", "a": true, "e": "Cele trei documente au 6 + 12 + 7 = 25 de puncte."}
+- {"id": "f4x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„C'est quand, ton anniversaire ?” cere:", "o": ["data", "locul", "cadourile", "invitații"], "a": 0, "e": "*Quand* = când: se cere data. *C'est le 12 mai.*", "g": {1: "Locul se cere cu *Où*. Uită-te la primul cuvânt al întrebării."}}
+- {"id": "f4x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "„La mode, ce n'est pas mon truc” înseamnă:", "o": ["nu mă interesează moda", "ador moda", "cumpăr haine", "port uniformă"], "a": 0, "e": "*La mode, ce n'est pas mon truc* = nu mă interesează moda.", "g": {1: "Nu trece peste *ce n'est pas*: propoziția e negativă."}}
 - {"id": "f4x-1", "at": "final", "sec": "oral", "t": "mcq", "q": "„Décorer le sapin” înseamnă:", "o": ["a împodobi bradul", "a tăia pomul", "a cumpăra un cadou", "a găti"], "a": 0, "e": "Sapin = brad."}
-- {"id": "f4x-2", "at": "final", "sec": "orale", "t": "mcq", "q": "„Où est-ce que tu le fêtes ?” cere:", "o": ["locul", "data", "prețul", "numele"], "a": 0, "e": "Unde."}
+- {"id": "f4x-2", "at": "final", "sec": "orale", "t": "mcq", "q": "„Où est-ce que tu le fêtes ?” cere:", "o": ["locul", "data", "prețul", "numele"], "a": 0, "e": "*Où* = unde: se cere locul. *Chez moi.*", "g": {1: "Data se cere cu *Quand*. *Où* înseamnă „unde”."}}
 - {"id": "f4x-3", "at": "final", "sec": "ecrits", "t": "match", "q": "Cine ar spune?", "pairs": [["Les accessoires donnent du style.", "Inès"], ["Je mets des baskets avec un jean.", "Hugo"], ["Suivre la mode, c'est faire comme les autres.", "Zoé"]], "e": "Forumul."}
-- {"id": "f4x-4", "at": "final", "sec": "ecrits", "t": "tf", "q": "La citit, răspunsul e în text.", "a": true, "e": "Nu ghicești."}
-- {"id": "f4x-5", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cât de lung e mesajul pentru forum?", "o": ["80–90 de cuvinte", "5 cuvinte", "500 de cuvinte", "o pagină întreagă"], "a": 0, "e": "80–90."}
-- {"id": "f4x-6", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cum îți motivezi părerea?", "o": ["parce que…", "pour que…", "sans que…", "avant que…"], "a": 0, "e": "Parce que."}
-- {"id": "f4x-7", "at": "final", "sec": "ecrite", "t": "tf", "q": "Mesajul se încheie, de obicei, cu o întrebare sau cu o formulă de politețe.", "a": true, "e": "Qu'en pensez-vous ?"}
-- {"id": "f4x-8", "at": "final", "sec": "oral", "t": "mcq", "q": "Ce notezi la ascultare?", "o": ["datele, locurile, numerele", "doar titlul", "nimic", "culoarea hainelor"], "a": 0, "e": "Informațiile precise."}
+- {"id": "f4x-4", "at": "final", "sec": "ecrits", "t": "tf", "q": "La citit, răspunsul e în text.", "a": true, "e": "Răspunsul e mereu în text, uneori cu alte cuvinte."}
+- {"id": "f4x-5", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cât de lung e mesajul pentru forum?", "o": ["80–90 de cuvinte", "5 cuvinte", "500 de cuvinte", "o pagină întreagă"], "a": 0, "e": "Manualul cere un text de 80–90 de cuvinte."}
+- {"id": "f4x-6", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cum îți motivezi părerea?", "o": ["parce que…", "pour que…", "sans que…", "avant que…"], "a": 0, "e": "*J'aime cette fête parce que …* *Parce que* introduce motivul."}
+- {"id": "f4x-7", "at": "final", "sec": "ecrite", "t": "tf", "q": "Mesajul se încheie, de obicei, cu o întrebare sau cu o formulă de politețe.", "a": true, "e": "De exemplu *Qu'en pensez-vous ?* = voi ce credeți?"}
+- {"id": "f4x-8", "at": "final", "sec": "oral", "t": "mcq", "q": "Ce notezi la ascultare?", "o": ["datele, locurile, numerele", "doar titlul", "nimic", "culoarea hainelor"], "a": 0, "e": "Notezi informațiile exacte: datele, locurile, numerele."}

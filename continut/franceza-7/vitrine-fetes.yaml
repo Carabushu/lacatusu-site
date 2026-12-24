@@ -79,15 +79,15 @@ surse:
 linkuri_subsol:
 - ["decrire-evenement.html", "Lecția următoare: Décrire un événement"]
 intrebari:
-- {"id": "f3a-m1", "at": "vitrine", "sec": "vitrine", "t": "mcq", "q": "„Un cadeau” este:", "o": ["un cadou", "o vitrină", "un sapin", "o ghirlandă"], "a": 0, "e": "Cadou."}
-- {"id": "f3a-m2", "at": "vitrine", "sec": "vitrine", "t": "mcq", "q": "„Offrir” înseamnă:", "o": ["a dărui", "a primi", "a vinde", "a cumpăra"], "a": 0, "e": "Dărui."}
-- {"id": "f3a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Jade caută un cadou pentru tatăl ei.", "a": true, "e": "Mon père."}
-- {"id": "f3a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce vrea Lucas să ofere vărului?", "o": ["une montre", "un livre", "un bracelet", "un agenda"], "a": 0, "e": "Montre."}
-- {"id": "f3a-1", "at": "final", "sec": "vitrine", "t": "mcq", "q": "„Une vitrine” este:", "o": ["o vitrină", "o ușă", "o masă", "o stradă"], "a": 0, "e": "Vitrină."}
-- {"id": "f3a-2", "at": "final", "sec": "vitrine", "t": "mcq", "q": "„Recevoir” înseamnă:", "o": ["a primi", "a dărui", "a pierde", "a scrie"], "a": 0, "e": "Primi."}
-- {"id": "f3a-3", "at": "final", "sec": "vitrine", "t": "mcq", "q": "Cum spui „Aș vrea să ofer”?", "o": ["Je voudrais offrir", "Je voudrais offre", "Je veux offert", "J'offre vouloir"], "a": 0, "e": "Je voudrais offrir."}
+- {"id": "f3a-m1", "at": "vitrine", "sec": "vitrine", "t": "mcq", "q": "„Un cadeau” este:", "o": ["un cadou", "o vitrină", "un sapin", "o ghirlandă"], "a": 0, "e": "*Un cadeau* = un cadou.", "g": {1: "Vitrina e *une vitrine*. *Un cadeau* seamănă cu „cadou”."}}
+- {"id": "f3a-m2", "at": "vitrine", "sec": "vitrine", "t": "mcq", "q": "„Offrir” înseamnă:", "o": ["a dărui", "a primi", "a vinde", "a cumpăra"], "a": 0, "e": "*Offrir* = a dărui.", "g": {1: "Ai schimbat perechea: *offrir* dă, *recevoir* primește."}}
+- {"id": "f3a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Jade caută un cadou pentru tatăl ei.", "a": true, "e": "În dialog: *Je cherche un cadeau pour mon père.*"}
+- {"id": "f3a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce vrea Lucas să ofere vărului?", "o": ["une montre", "un livre", "un bracelet", "un agenda"], "a": 0, "e": "În dialog: *je voudrais offrir une montre à mon cousin*.", "g": {2: "Brățara o vrea Jade, pentru ea.", 3: "Agenda o vrea Lucas, pentru el.", 1: "Cartea e ideea lui Lucas pentru tatăl lui Jade."}}
+- {"id": "f3a-1", "at": "final", "sec": "vitrine", "t": "mcq", "q": "„Une vitrine” este:", "o": ["o vitrină", "o ușă", "o masă", "o stradă"], "a": 0, "e": "*Une vitrine* = o vitrină."}
+- {"id": "f3a-2", "at": "final", "sec": "vitrine", "t": "mcq", "q": "„Recevoir” înseamnă:", "o": ["a primi", "a dărui", "a pierde", "a scrie"], "a": 0, "e": "*Recevoir* = a primi.", "g": {1: "Ai schimbat perechea: *offrir* dă, *recevoir* primește."}}
+- {"id": "f3a-3", "at": "final", "sec": "vitrine", "t": "mcq", "q": "Cum spui „Aș vrea să ofer”?", "o": ["Je voudrais offrir", "Je voudrais offre", "Je veux offert", "J'offre vouloir"], "a": 0, "e": "*Je voudrais offrir* = Aș vrea să ofer.", "g": {1: "*Offre* e verb conjugat. După *je voudrais* vine infinitivul.", 2: "*Je veux* e „vreau”, iar *offert* e participiul."}}
 - {"id": "f3a-4", "at": "final", "sec": "vitrine", "t": "match", "q": "Asociază.", "pairs": [["une guirlande", "ghirlandă"], ["un cadeau", "cadou"], ["une montre", "ceas de mână"], ["un bracelet", "brățară"]], "e": "Cuvinte."}
-- {"id": "f3a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Lucas vrea să primească un agenda de poche.", "a": true, "e": "Agenda."}
-- {"id": "f3a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce vrea să primească Jade?", "o": ["un bracelet", "o montre", "un agenda", "un livre"], "a": 0, "e": "Bracelet."}
-- {"id": "f3a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Tatăl lui Jade iubește:", "o": ["istoria", "sportul", "muzica", "călătoriile"], "a": 0, "e": "Histoire."}
-- {"id": "f3a-8", "at": "final", "sec": "vitrine", "t": "tf", "q": "„Décorer” înseamnă „a decora”.", "a": true, "e": "Décorer."}
+- {"id": "f3a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Lucas vrea să primească un agenda de poche.", "a": true, "e": "La întrebarea ce ar vrea să primească, Lucas spune: *Un agenda de poche.*"}
+- {"id": "f3a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce vrea să primească Jade?", "o": ["un bracelet", "o montre", "un agenda", "un livre"], "a": 0, "e": "Jade răspunde: *Un bracelet.*", "g": {2: "Agenda o vrea Lucas, pentru el.", 1: "Ceasul e pentru vărul lui Lucas."}}
+- {"id": "f3a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Tatăl lui Jade iubește:", "o": ["istoria", "sportul", "muzica", "călătoriile"], "a": 0, "e": "Jade spune despre tatăl ei: *Il aime l'histoire.*"}
+- {"id": "f3a-8", "at": "final", "sec": "vitrine", "t": "tf", "q": "„Décorer” înseamnă „a decora”.", "a": true, "e": "*Nous décorons le sapin.* = decorăm bradul."}

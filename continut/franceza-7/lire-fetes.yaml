@@ -76,15 +76,15 @@ linkuri_subsol:
 - ["pronom-cod.html", "Lecția anterioară: Le pronom complément d'objet direct"]
 - ["repas-de-noel.html", "Lecția următoare: Je m'informe : Le repas de Noël"]
 intrebari:
-- {"id": "f3h-m1", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Tim împlinește 12 ani.", "a": true, "e": "Douze."}
-- {"id": "f3h-m2", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Când e ziua lui Tim?", "o": ["22 décembre", "25 décembre", "1er janvier", "24 décembre"], "a": 0, "e": "22."}
-- {"id": "f3h-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Unde e piața din text?", "o": ["Strasbourg", "Paris", "Marseille", "Lyon"], "a": 0, "e": "Strasbourg."}
-- {"id": "f3h-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "În piață se vând jucării din lemn.", "a": true, "e": "Jouets en bois."}
-- {"id": "f3h-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Déçu” înseamnă:", "o": ["dezamăgit", "fericit", "speriat", "obosit"], "a": 0, "e": "Déçu."}
-- {"id": "f3h-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce visează Tim?", "o": ["un vélo rouge", "un câine", "o montre", "un livre"], "a": 0, "e": "Vélo."}
-- {"id": "f3h-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce e pe masă seara?", "o": ["un tort cu 12 lumânări", "o bûche", "o dinde", "un agenda"], "a": 0, "e": "Gâteau."}
-- {"id": "f3h-4", "at": "final", "sec": "texte-b", "t": "mcq", "q": "„Un chalet” este:", "o": ["o căsuță de lemn", "un brad", "un cadou", "o sanie"], "a": 0, "e": "Chalet."}
-- {"id": "f3h-5", "at": "final", "sec": "texte-b", "t": "tf", "q": "Piața din text e în Alsacia.", "a": true, "e": "Alsace."}
-- {"id": "f3h-6", "at": "final", "sec": "texte-a", "t": "tf", "q": "Textul spune că Tim a primit bicicleta.", "a": false, "e": "On ne sait pas."}
-- {"id": "f3h-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce se vinde în piață?", "o": ["pain d'épices", "sticle", "mașini", "haine de vară"], "a": 0, "e": "Pain d'épices."}
-- {"id": "f3h-8", "at": "final", "sec": "texte-b", "t": "tf", "q": "Turiștii vin doar în ianuarie.", "a": false, "e": "Chaque décembre."}
+- {"id": "f3h-m1", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Tim împlinește 12 ani.", "a": true, "e": "În text: *Tim fête aujourd'hui ses douze ans.*"}
+- {"id": "f3h-m2", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Când e ziua lui Tim?", "o": ["22 décembre", "25 décembre", "1er janvier", "24 décembre"], "a": 0, "e": "În text: *Son anniversaire est le 22 décembre, trois jours avant Noël.*", "g": {1: "25 e Crăciunul. Ziua lui Tim e *trois jours avant Noël*."}}
+- {"id": "f3h-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Unde e piața din text?", "o": ["Strasbourg", "Paris", "Marseille", "Lyon"], "a": 0, "e": "În text: *la ville de Strasbourg, en Alsace*."}
+- {"id": "f3h-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "În piață se vând jucării din lemn.", "a": true, "e": "*Des jouets en bois* = jucării din lemn."}
+- {"id": "f3h-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Déçu” înseamnă:", "o": ["dezamăgit", "fericit", "speriat", "obosit"], "a": 0, "e": "*Déçu* = dezamăgit.", "g": {1: "Fericit e *content* sau *heureux*. Tim nu primește un cadou separat."}}
+- {"id": "f3h-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce visează Tim?", "o": ["un vélo rouge", "un câine", "une montre", "un livre"], "a": 0, "e": "*Il rêve d'un vélo rouge.* = visează la o bicicletă roșie."}
+- {"id": "f3h-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce e pe masă seara?", "o": ["un tort cu 12 lumânări", "o bûche", "o dinde", "un agenda"], "a": 0, "e": "*Un gâteau avec douze bougies* = un tort cu 12 lumânări."}
+- {"id": "f3h-4", "at": "final", "sec": "texte-b", "t": "mcq", "q": "„Un chalet” este:", "o": ["o căsuță de lemn", "un brad", "un cadou", "o sanie"], "a": 0, "e": "*Un chalet* = o căsuță de lemn."}
+- {"id": "f3h-5", "at": "final", "sec": "texte-b", "t": "tf", "q": "Piața din text e în Alsacia.", "a": true, "e": "Strasbourg e în Alsacia, în estul Franței."}
+- {"id": "f3h-6", "at": "final", "sec": "texte-a", "t": "tf", "q": "Textul spune că Tim a primit bicicleta.", "a": false, "e": "Textul spune doar că visează la ea. La test, răspunsul e *on ne sait pas*.", "g": "Titlul și visul lui te fac să crezi că da. Textul spune doar că visează."}
+- {"id": "f3h-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce se vinde în piață?", "o": ["pain d'épices", "sticle", "mașini", "haine de vară"], "a": 0, "e": "*Du pain d'épices* = turtă dulce."}
+- {"id": "f3h-8", "at": "final", "sec": "texte-b", "t": "tf", "q": "Turiștii vin doar în ianuarie.", "a": false, "e": "Piața e *chaque décembre*, deci turiștii vin iarna, înainte de Crăciun.", "g": "Piața de Crăciun e înainte de Crăciun, *chaque décembre*."}

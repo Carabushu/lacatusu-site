@@ -569,6 +569,8 @@ def verifica_greseli(q):
     else: sys.exit(e + f'nu merge la tipul {q["t"]}')
     for m in mesaje:
         if not isinstance(m, str) or not 15 <= len(m) <= 220: sys.exit(e + f'un mesaj are 15–220 de caractere (două propoziții): {m!r}')
+        # aceleași reguli ca `rt` din quiz.js: italicul începe cu o literă (eventual după - … ' ’)
+        if '*' in re.sub(r"\*[-…'’]?[^\W\d_][^*]*\*", '', re.sub(r'\*\*(.+?)\*\*(?!\*)', '', m)): sys.exit(e + f'ar rămâne steluțe vizibile; pune semnele (=, !, +) între „”: {m!r}')
 
 def verifica_materie(dname, M):
     """Fișa unei materii noi trebuie să fie completă: altfel build-ul se oprește și spune ce lipsește."""

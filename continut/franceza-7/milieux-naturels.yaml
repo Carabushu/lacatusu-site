@@ -109,15 +109,15 @@ linkuri_subsol:
 - ["animaux-sauvages.html", "Lecția anterioară: Les animaux sauvages"]
 - ["pronoms-indefinis.html", "Lecția următoare: Les pronoms indéfinis"]
 intrebari:
-- {"id": "f6d-m1", "at": "milieux", "sec": "milieux", "t": "mcq", "q": "„La banquise” este:", "o": ["gheața mării", "pădurea", "un lac", "un arbore"], "a": 0, "e": "Banchiza."}
-- {"id": "f6d-m2", "at": "milieux", "sec": "milieux", "t": "mcq", "q": "Care mediu e apă sărată?", "o": ["le lac", "la rivière", "l'océan", "la forêt"], "a": 2, "e": "Oceanul."}
-- {"id": "f6d-m3", "at": "foret", "sec": "foret", "t": "mcq", "q": "Arborele care produce ghinde:", "o": ["le pin", "le bouleau", "le chêne", "la fougère"], "a": 2, "e": "Stejarul."}
-- {"id": "f6d-m4", "at": "animaux", "sec": "animaux", "t": "mcq", "q": "Ursul polar trăiește:", "o": ["în savană", "pe banchiză", "în junglă", "în pădure"], "a": 1, "e": "Pe banchiză."}
-- {"id": "f6d-1", "at": "final", "sec": "milieux", "t": "mcq", "q": "„La rivière” înseamnă:", "o": ["râul", "marea", "lacul", "banchiza"], "a": 0, "e": "Râul."}
+- {"id": "f6d-m1", "at": "milieux", "sec": "milieux", "t": "mcq", "q": "„La banquise” este:", "o": ["gheața mării", "pădurea", "un lac", "un arbore"], "a": 0, "e": "*La banquise* = gheața mării."}
+- {"id": "f6d-m2", "at": "milieux", "sec": "milieux", "t": "mcq", "q": "Care mediu e apă sărată?", "o": ["le lac", "la rivière", "l'océan", "la forêt"], "a": 2, "e": "*L'océan* are apă sărată. *Le lac* și *la rivière* au, de obicei, apă dulce.", "g": {0: "Lacurile și râurile au, de obicei, apă dulce.", 1: "Lacurile și râurile au, de obicei, apă dulce."}}
+- {"id": "f6d-m3", "at": "foret", "sec": "foret", "t": "mcq", "q": "Arborele care produce ghinde:", "o": ["le pin", "le bouleau", "le chêne", "la fougère"], "a": 2, "e": "*Le chêne* = stejarul, arborele care face ghinde.", "g": {0: "Pinul face conuri. Ghindele cresc în alt arbore."}}
+- {"id": "f6d-m4", "at": "animaux", "sec": "animaux", "t": "mcq", "q": "Ursul polar trăiește:", "o": ["în savană", "pe banchiză", "în junglă", "în pădure"], "a": 1, "e": "*L'ours polaire vit sur la banquise.*"}
+- {"id": "f6d-1", "at": "final", "sec": "milieux", "t": "mcq", "q": "„La rivière” înseamnă:", "o": ["râul", "marea", "lacul", "banchiza"], "a": 0, "e": "*La rivière* = râul.", "g": {1: "Marea e *la mer*. *La rivière* curge."}}
 - {"id": "f6d-2", "at": "final", "sec": "milieux", "t": "match", "q": "Asociază cuvântul cu tipul.", "pairs": [["la banquise", "gheață"], ["l'océan", "apă sărată"], ["le lac", "apă dulce"], ["la forêt", "copaci"]], "e": "Medii naturale."}
-- {"id": "f6d-3", "at": "final", "sec": "foret", "t": "mcq", "q": "Care e planta (nu arbore)?", "o": ["le chêne", "le pin", "la fougère", "le bouleau"], "a": 2, "e": "Feriga e plantă."}
-- {"id": "f6d-4", "at": "final", "sec": "foret", "t": "tf", "q": "Mesteacănul are scoarța albă.", "a": true, "e": "Le bouleau."}
-- {"id": "f6d-5", "at": "final", "sec": "animaux", "t": "tf", "q": "Crocodilii trăiesc pe banchiză.", "a": false, "e": "Nu: banchiza are gheață."}
-- {"id": "f6d-6", "at": "final", "sec": "animaux", "t": "mcq", "q": "Leul trăiește în:", "o": ["la savane", "la banquise", "l'océan", "la forêt"], "a": 0, "e": "Savana."}
-- {"id": "f6d-7", "at": "final", "sec": "animaux", "t": "mcq", "q": "Care animal trăiește în pădure?", "o": ["le morse", "le dauphin", "le renard", "la baleine"], "a": 2, "e": "Vulpea."}
-- {"id": "f6d-8", "at": "final", "sec": "foret", "t": "mcq", "q": "„Une branche” e:", "o": ["o ramură", "o frunză", "o ciupercă", "o rădăcină"], "a": 0, "e": "Ramura."}
+- {"id": "f6d-3", "at": "final", "sec": "foret", "t": "mcq", "q": "Care e planta (nu arbore)?", "o": ["le chêne", "le pin", "la fougère", "le bouleau"], "a": 2, "e": "*La fougère* = feriga. *Le chêne, le pin, le bouleau* sunt arbori.", "g": {0: "Acesta e un arbore, cu trunchi. Caută planta fără trunchi.", 1: "Acesta e un arbore, cu trunchi. Caută planta fără trunchi.", 3: "Acesta e un arbore, cu trunchi. Caută planta fără trunchi."}}
+- {"id": "f6d-4", "at": "final", "sec": "foret", "t": "tf", "q": "Mesteacănul are scoarța albă.", "a": true, "e": "*Le bouleau a l'écorce blanche.*"}
+- {"id": "f6d-5", "at": "final", "sec": "animaux", "t": "tf", "q": "Crocodilii trăiesc pe banchiză.", "a": false, "e": "Banchiza e gheață. Crocodilii trăiesc în apele calde.", "g": "Gândește-te la temperatură: banchiza e gheață, iar crocodilii au nevoie de căldură."}
+- {"id": "f6d-6", "at": "final", "sec": "animaux", "t": "mcq", "q": "Leul trăiește în:", "o": ["la savane", "la banquise", "l'océan", "la forêt"], "a": 0, "e": "*Le lion vit dans la savane.*"}
+- {"id": "f6d-7", "at": "final", "sec": "animaux", "t": "mcq", "q": "Care animal trăiește în pădure?", "o": ["le morse", "le dauphin", "le renard", "la baleine"], "a": 2, "e": "*Le renard* = vulpea, animal de pădure."}
+- {"id": "f6d-8", "at": "final", "sec": "foret", "t": "mcq", "q": "„Une branche” e:", "o": ["o ramură", "o frunză", "o ciupercă", "o rădăcină"], "a": 0, "e": "*Une branche* = o ramură."}

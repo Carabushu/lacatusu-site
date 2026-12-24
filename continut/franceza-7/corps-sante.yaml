@@ -78,15 +78,15 @@ linkuri_subsol:
 - ["portrait-physique.html", "Lecția anterioară: Je révise : le portrait physique"]
 - ["college-ville.html", "Lecția următoare: Je révise : les lieux du collège et la ville"]
 intrebari:
-- {"id": "f0e-m1", "at": "corps", "sec": "corps", "t": "mcq", "q": "Cu ce simți mirosurile?", "o": ["avec le nez", "avec les yeux", "avec la main", "avec le pied"], "a": 0, "e": "Nez."}
-- {"id": "f0e-m2", "at": "corps", "sec": "corps", "t": "mcq", "q": "„Le dos” este:", "o": ["spatele", "burta", "gâtul", "mâna"], "a": 0, "e": "Dos."}
-- {"id": "f0e-m3", "at": "maladie", "sec": "maladie", "t": "mcq", "q": "„J'ai de la fièvre” înseamnă:", "o": ["am febră", "am foame", "am sete", "am frig"], "a": 0, "e": "Fièvre."}
-- {"id": "f0e-m4", "at": "maladie", "sec": "maladie", "t": "tf", "q": "„J'ai mal aux pieds” e corect.", "a": true, "e": "Aux."}
-- {"id": "f0e-1", "at": "final", "sec": "corps", "t": "mcq", "q": "„Le cou” este:", "o": ["gâtul", "capul", "umărul", "obrazul"], "a": 0, "e": "Cou."}
-- {"id": "f0e-2", "at": "final", "sec": "corps", "t": "mcq", "q": "Cu ce auzi?", "o": ["avec les oreilles", "avec la bouche", "avec le nez", "avec le bras"], "a": 0, "e": "Oreilles."}
+- {"id": "f0e-m1", "at": "corps", "sec": "corps", "t": "mcq", "q": "Cu ce simți mirosurile?", "o": ["avec le nez", "avec les yeux", "avec la main", "avec le pied"], "a": 0, "e": "*Le nez* = nasul: *On sent les odeurs avec le nez.*"}
+- {"id": "f0e-m2", "at": "corps", "sec": "corps", "t": "mcq", "q": "„Le dos” este:", "o": ["spatele", "burta", "gâtul", "mâna"], "a": 0, "e": "*Le dos* = spatele.", "g": {1: "Burta e *le ventre*. *Le dos* e în spate, de unde vine și *sac à dos*."}}
+- {"id": "f0e-m3", "at": "maladie", "sec": "maladie", "t": "mcq", "q": "„J'ai de la fièvre” înseamnă:", "o": ["am febră", "am foame", "am sete", "am frig"], "a": 0, "e": "*J'ai de la fièvre* = am febră.", "g": {3: "„Am frig” e *j'ai froid*. *La fièvre* se măsoară cu termometrul."}}
+- {"id": "f0e-m4", "at": "maladie", "sec": "maladie", "t": "tf", "q": "„J'ai mal aux pieds” e corect.", "a": true, "e": "*Avoir mal à* + *les pieds* → *aux pieds*.", "g": "*Pieds* e plural, iar *à + les* se contractă în *aux*."}
+- {"id": "f0e-1", "at": "final", "sec": "corps", "t": "mcq", "q": "„Le cou” este:", "o": ["gâtul", "capul", "umărul", "obrazul"], "a": 0, "e": "*Le cou* = gâtul.", "g": {3: "Obrazul e *la joue*. *Le cou* leagă capul de corp."}}
+- {"id": "f0e-2", "at": "final", "sec": "corps", "t": "mcq", "q": "Cu ce auzi?", "o": ["avec les oreilles", "avec la bouche", "avec le nez", "avec le bras"], "a": 0, "e": "*Les oreilles* = urechile: *On entend avec les oreilles.*"}
 - {"id": "f0e-3", "at": "final", "sec": "corps", "t": "match", "q": "Asociază.", "pairs": [["la tête", "capul"], ["le bras", "brațul"], ["la jambe", "piciorul"], ["le doigt", "degetul"]], "e": "Corp."}
-- {"id": "f0e-4", "at": "final", "sec": "corps", "t": "tf", "q": "„Le ventre” este spatele.", "a": false, "e": "Burta."}
-- {"id": "f0e-5", "at": "final", "sec": "maladie", "t": "mcq", "q": "Cum spui „Mă doare gâtlejul”?", "o": ["J'ai mal à la gorge.", "J'ai mal au gorge.", "J'ai mal aux gorge.", "Je mal gorge."], "a": 0, "e": "À la."}
-- {"id": "f0e-6", "at": "final", "sec": "maladie", "t": "mcq", "q": "„Enrhumé” înseamnă:", "o": ["răcit", "obosit", "vesel", "flămând"], "a": 0, "e": "Enrhumé."}
-- {"id": "f0e-7", "at": "final", "sec": "maladie", "t": "mcq", "q": "Ce spune medicul?", "o": ["Tirez la langue !", "Fermez la lumière !", "Mangez le livre !", "Chantez fort !"], "a": 0, "e": "Langue."}
-- {"id": "f0e-8", "at": "final", "sec": "maladie", "t": "tf", "q": "Cu „mal” se folosește verbul „avoir”.", "a": true, "e": "J'ai mal."}
+- {"id": "f0e-4", "at": "final", "sec": "corps", "t": "tf", "q": "„Le ventre” este spatele.", "a": false, "e": "*Le ventre* = burta. Spatele e *le dos*.", "g": "Sunt pe părți opuse: *le ventre* e în față."}
+- {"id": "f0e-5", "at": "final", "sec": "maladie", "t": "mcq", "q": "Cum spui „Mă doare gâtlejul”?", "o": ["J'ai mal à la gorge.", "J'ai mal au gorge.", "J'ai mal aux gorge.", "Je mal gorge."], "a": 0, "e": "*La gorge* e feminin, deci *à la gorge*.", "g": {1: "*Au* e pentru masculin. *La gorge* e feminin.", 2: "*Aux* e pentru plural. *La gorge* e la singular.", 3: "Lipsesc verbul *avoir* și prepoziția: expresia e *avoir mal à*."}}
+- {"id": "f0e-6", "at": "final", "sec": "maladie", "t": "mcq", "q": "„Enrhumé” înseamnă:", "o": ["răcit", "obosit", "vesel", "flămând"], "a": 0, "e": "*Enrhumé* = răcit."}
+- {"id": "f0e-7", "at": "final", "sec": "maladie", "t": "mcq", "q": "Ce spune medicul?", "o": ["Tirez la langue !", "Fermez la lumière !", "Mangez le livre !", "Chantez fort !"], "a": 0, "e": "*Tirez la langue !* = scoateți limba!"}
+- {"id": "f0e-8", "at": "final", "sec": "maladie", "t": "tf", "q": "Cu „mal” se folosește verbul „avoir”.", "a": true, "e": "*J'ai mal à la tête* = mă doare capul. Verbul e *avoir*, nu *être*.", "g": "În română spui „mă doare”. În franceză „ai durere”: *avoir mal*."}

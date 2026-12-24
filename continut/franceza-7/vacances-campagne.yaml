@@ -80,15 +80,15 @@ surse:
 linkuri_subsol:
 - ["parler-passe.html", "Lecția următoare: Raconter un événement au passé"]
 intrebari:
-- {"id": "f7a-m1", "at": "alsace", "sec": "alsace", "t": "mcq", "q": "„Le kouglof” e o specialitate din:", "o": ["Alsacia", "Provence", "Bretania", "Normandia"], "a": 0, "e": "Alsace."}
-- {"id": "f7a-m2", "at": "alsace", "sec": "alsace", "t": "mcq", "q": "„Loger” înseamnă:", "o": ["a fi cazat", "a mânca", "a vizita", "a călători"], "a": 0, "e": "Loger."}
-- {"id": "f7a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Inès a petrecut vacanța la Marseille.", "a": true, "e": "Marseille."}
-- {"id": "f7a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce a vizitat Hugo?", "o": ["o fermă", "un muzeu", "un castel", "o grotă"], "a": 0, "e": "Ferme."}
-- {"id": "f7a-1", "at": "final", "sec": "alsace", "t": "mcq", "q": "Cum spui „am vizitat”?", "o": ["j'ai visité", "je visite", "je suis visité", "j'avais visité"], "a": 0, "e": "Avoir + participiu."}
-- {"id": "f7a-2", "at": "final", "sec": "alsace", "t": "mcq", "q": "„Une ferme” este:", "o": ["o fermă", "o cabană", "o vilă", "un oraș"], "a": 0, "e": "Ferme."}
-- {"id": "f7a-3", "at": "final", "sec": "alsace", "t": "mcq", "q": "„La choucroute” este:", "o": ["varză murată cu cărnuri", "un desert", "o supă dulce", "un cozonac"], "a": 0, "e": "Choucroute."}
+- {"id": "f7a-m1", "at": "alsace", "sec": "alsace", "t": "mcq", "q": "„Le kouglof” e o specialitate din:", "o": ["Alsacia", "Provence", "Bretania", "Normandia"], "a": 0, "e": "*Le kouglof* e un cozonac cu stafide și migdale, din Alsacia."}
+- {"id": "f7a-m2", "at": "alsace", "sec": "alsace", "t": "mcq", "q": "„Loger” înseamnă:", "o": ["a fi cazat", "a mânca", "a vizita", "a călători"], "a": 0, "e": "*Loger* = a fi cazat."}
+- {"id": "f7a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Inès a petrecut vacanța la Marseille.", "a": true, "e": "Inès spune: *À Marseille, chez mes grands-parents.*", "g": "În dialog, Alsacia e vacanța lui Hugo. Inès a fost în altă parte."}
+- {"id": "f7a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce a vizitat Hugo?", "o": ["o fermă", "un muzeu", "un castel", "o grotă"], "a": 0, "e": "Hugo spune: *J'ai visité une ferme.*"}
+- {"id": "f7a-1", "at": "final", "sec": "alsace", "t": "mcq", "q": "Cum spui „am vizitat”?", "o": ["j'ai visité", "je visite", "je suis visité", "j'avais visité"], "a": 0, "e": "*J'ai visité* = *avoir* + participiul în *-é*.", "g": {1: "*Je visite* e prezentul. „Am vizitat” cere un auxiliar.", 2: "Auxiliarul lui *visiter* e *avoir*, nu *être*.", 3: "*J'avais visité* înseamnă „vizitasem”."}}
+- {"id": "f7a-2", "at": "final", "sec": "alsace", "t": "mcq", "q": "„Une ferme” este:", "o": ["o fermă", "o cabană", "o vilă", "un oraș"], "a": 0, "e": "*Une ferme* = o fermă."}
+- {"id": "f7a-3", "at": "final", "sec": "alsace", "t": "mcq", "q": "„La choucroute” este:", "o": ["varză murată cu cărnuri", "un desert", "o supă dulce", "un cozonac"], "a": 0, "e": "*La choucroute* = varză murată cu cărnuri."}
 - {"id": "f7a-4", "at": "final", "sec": "alsace", "t": "match", "q": "Asociază.", "pairs": [["visiter", "a vizita"], ["goûter", "a gusta"], ["loger", "a fi cazat"], ["admirer", "a admira"]], "e": "Verbe."}
-- {"id": "f7a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Hugo a logat la hotel.", "a": false, "e": "Chez des amis."}
-- {"id": "f7a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce a făcut Inès zilnic?", "o": ["a înotat", "a vizitat muzee", "a mers pe munte", "a gătit"], "a": 0, "e": "Nagé."}
-- {"id": "f7a-7", "at": "final", "sec": "alsace", "t": "tf", "q": "Kouglof e un cozonac.", "a": true, "e": "Kouglof."}
-- {"id": "f7a-8", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Cum întrebi unde a fost cineva în vacanță?", "o": ["Où as-tu passé tes vacances ?", "Quand es-tu né ?", "Qui es-tu ?", "Combien coûte ?"], "a": 0, "e": "Où."}
+- {"id": "f7a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Hugo a stat la hotel.", "a": false, "e": "Hugo spune: *nous avons logé chez des amis*.", "g": "*Chez* înseamnă „la cineva acasă”. Caută la cine au stat."}
+- {"id": "f7a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce a făcut Inès zilnic?", "o": ["a înotat", "a vizitat muzee", "a mers pe munte", "a gătit"], "a": 0, "e": "Inès spune: *j'ai nagé tous les jours*."}
+- {"id": "f7a-7", "at": "final", "sec": "alsace", "t": "tf", "q": "Kouglof e un cozonac.", "a": true, "e": "*Le kouglof* e un cozonac cu stafide și migdale."}
+- {"id": "f7a-8", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Cum întrebi unde a fost cineva în vacanță?", "o": ["Où as-tu passé tes vacances ?", "Quand es-tu né ?", "Qui es-tu ?", "Combien coûte ?"], "a": 0, "e": "*Où* = unde. *Où as-tu passé tes vacances ?*"}

@@ -84,15 +84,15 @@ surse:
 linkuri_subsol:
 - ["echange-verbal.html", "Lecția următoare: Engager un échange verbal"]
 intrebari:
-- {"id": "f1a-m1", "at": "liste", "sec": "liste", "t": "mcq", "q": "Ce înseamnă „faire les courses”?", "o": ["a face cumpărături", "a alerga", "a găti", "a învăța"], "a": 0, "e": "Les courses = cumpărăturile."}
-- {"id": "f1a-m2", "at": "liste", "sec": "liste", "t": "mcq", "q": "Unde cumperi croissante?", "o": ["à la boulangerie", "à la librairie", "à la poissonnerie", "à la pharmacie"], "a": 0, "e": "Boulangerie."}
-- {"id": "f1a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "În dialog, supermarketul e departe.", "a": false, "e": "N'est pas loin."}
-- {"id": "f1a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce ia Max la raionul de lactate?", "o": ["du fromage et du beurre", "du pain", "des pommes", "des croissants"], "a": 0, "e": "Du fromage et du beurre."}
-- {"id": "f1a-1", "at": "final", "sec": "liste", "t": "mcq", "q": "„Un rayon” este:", "o": ["un raion", "o cursă", "un preț", "o pungă"], "a": 0, "e": "Raion."}
-- {"id": "f1a-2", "at": "final", "sec": "liste", "t": "mcq", "q": "„La caisse” este:", "o": ["casa de marcat", "sacoșa", "lista", "banana"], "a": 0, "e": "Caisse."}
-- {"id": "f1a-3", "at": "final", "sec": "liste", "t": "mcq", "q": "„Du lait” înseamnă:", "o": ["lapte", "pâine", "unt", "brânză"], "a": 0, "e": "Lait."}
+- {"id": "f1a-m1", "at": "liste", "sec": "liste", "t": "mcq", "q": "Ce înseamnă „faire les courses”?", "o": ["a face cumpărături", "a alerga", "a găti", "a învăța"], "a": 0, "e": "Les courses = cumpărăturile.", "g": {1: "*Une course* poate fi o cursă, dar *faire les courses* e altceva."}}
+- {"id": "f1a-m2", "at": "liste", "sec": "liste", "t": "mcq", "q": "Unde cumperi croissante?", "o": ["à la boulangerie", "à la librairie", "à la poissonnerie", "à la pharmacie"], "a": 0, "e": "*À la boulangerie* = la brutărie: pâine și croissante.", "g": {1: "*La librairie* e librăria, cu cărți. Croissantele sunt lângă pâine."}}
+- {"id": "f1a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "În dialog, supermarketul e departe.", "a": false, "e": "În dialog: *le supermarché n'est pas loin*. Deci e aproape.", "g": "Nu trece peste *n'est pas*: *n'est pas loin* înseamnă că nu e departe."}
+- {"id": "f1a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce ia Max la raionul de lactate?", "o": ["du fromage et du beurre", "du pain", "des pommes", "des croissants"], "a": 0, "e": "*Du fromage et du beurre* = brânză și unt, ambele lactate."}
+- {"id": "f1a-1", "at": "final", "sec": "liste", "t": "mcq", "q": "„Un rayon” este:", "o": ["un raion", "o cursă", "un preț", "o pungă"], "a": 0, "e": "*Un rayon* = un raion.", "g": {1: "Cursa e *une course*. *Un rayon* e partea din magazin cu același fel de produse."}}
+- {"id": "f1a-2", "at": "final", "sec": "liste", "t": "mcq", "q": "„La caisse” este:", "o": ["casa de marcat", "sacoșa", "lista", "banana"], "a": 0, "e": "*La caisse* = casa de marcat."}
+- {"id": "f1a-3", "at": "final", "sec": "liste", "t": "mcq", "q": "„Du lait” înseamnă:", "o": ["lapte", "pâine", "unt", "brânză"], "a": 0, "e": "*Du lait* = lapte."}
 - {"id": "f1a-4", "at": "final", "sec": "liste", "t": "match", "q": "Asociază.", "pairs": [["la baguette", "la boulangerie"], ["les pommes", "le rayon fruits"], ["le fromage", "le rayon laitier"]], "e": "Produs și raion."}
-- {"id": "f1a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Max are lista pe portabil.", "a": true, "e": "Sur mon portable."}
-- {"id": "f1a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "„C'est parti !” înseamnă:", "o": ["Să mergem!", "E gata.", "Am plecat deja.", "E scump."], "a": 0, "e": "Să mergem."}
-- {"id": "f1a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce cumpără Lola și Max pentru cină, în afară de lapte?", "o": ["brânză și unt", "pește", "rochie", "cărți"], "a": 0, "e": "Du fromage et du beurre."}
-- {"id": "f1a-8", "at": "final", "sec": "liste", "t": "tf", "q": "„Les courses” (plural) înseamnă cumpărături.", "a": true, "e": "Faire les courses."}
+- {"id": "f1a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Max are lista pe portabil.", "a": true, "e": "Lista e *sur mon portable* = pe telefonul meu."}
+- {"id": "f1a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "„C'est parti !” înseamnă:", "o": ["Să mergem!", "E gata.", "Am plecat deja.", "E scump."], "a": 0, "e": "*C'est parti !* = Să mergem!", "g": {2: "*Partir* înseamnă a pleca, dar *C'est parti !* se spune la început: „Începem!”."}}
+- {"id": "f1a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Ce cumpără Lola și Max pentru cină, în afară de lapte?", "o": ["brânză și unt", "pește", "rochie", "cărți"], "a": 0, "e": "Cumpără *du fromage et du beurre* = brânză și unt."}
+- {"id": "f1a-8", "at": "final", "sec": "liste", "t": "tf", "q": "„Les courses” (plural) înseamnă cumpărături.", "a": true, "e": "*Faire les courses* = a face cumpărături. La singular, *une course* e o cursă.", "g": "*Une course* e o cursă, dar *faire les courses* se referă la magazin."}

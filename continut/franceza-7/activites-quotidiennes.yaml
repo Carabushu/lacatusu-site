@@ -78,15 +78,15 @@ linkuri_subsol:
 - ["repas-journee.html", "Lecția anterioară: Les repas de la journée"]
 - ["verbes-pronominaux.html", "Lecția următoare: Le présent des verbes pronominaux en -er"]
 intrebari:
-- {"id": "f2e-m1", "at": "routine", "sec": "routine", "t": "mcq", "q": "„Se réveiller” înseamnă:", "o": ["a se trezi", "a se culca", "a se spăla", "a pleca"], "a": 0, "e": "Se trezi."}
-- {"id": "f2e-m2", "at": "routine", "sec": "routine", "t": "mcq", "q": "„Je ___ habille.”", "o": ["m'", "me", "te", "se"], "a": 0, "e": "M'habille."}
-- {"id": "f2e-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "Prima activitate a zilei:", "o": ["se réveiller", "se coucher", "dîner", "faire ses devoirs"], "a": 0, "e": "Trezire."}
-- {"id": "f2e-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Je me couche” înseamnă „mă culc”.", "a": true, "e": "Culc."}
-- {"id": "f2e-1", "at": "final", "sec": "routine", "t": "mcq", "q": "„Quitter la maison” înseamnă:", "o": ["a pleca de acasă", "a intra acasă", "a curăța casa", "a cumpăra o casă"], "a": 0, "e": "Quitter."}
-- {"id": "f2e-2", "at": "final", "sec": "routine", "t": "mcq", "q": "„Rentrer” înseamnă:", "o": ["a se întoarce acasă", "a ieși", "a mânca", "a dormi"], "a": 0, "e": "Rentrer."}
-- {"id": "f2e-3", "at": "final", "sec": "routine", "t": "mcq", "q": "Cum spui „fac temele”?", "o": ["je fais mes devoirs", "je me devoirs", "je suis devoirs", "je vais devoirs"], "a": 0, "e": "Faire."}
+- {"id": "f2e-m1", "at": "routine", "sec": "routine", "t": "mcq", "q": "„Se réveiller” înseamnă:", "o": ["a se trezi", "a se culca", "a se spăla", "a pleca"], "a": 0, "e": "*Se réveiller* = a se trezi.", "g": {1: "A se culca e *se coucher*. *Réveil* înseamnă ceas deșteptător."}}
+- {"id": "f2e-m2", "at": "routine", "sec": "routine", "t": "mcq", "q": "„Je ___ habille.”", "o": ["m'", "me", "te", "se"], "a": 0, "e": "*Je m'habille.* *Me* devine *m'* înaintea unei vocale sau a lui h mut.", "g": {1: "*Me* nu poate sta întreg: *habille* începe cu h mut, ca și cum ar începe cu vocală.", 2: "*Te* merge cu *tu*. Aici subiectul e *je*.", 3: "*Se* merge cu *il, elle, ils, elles*. Aici subiectul e *je*."}}
+- {"id": "f2e-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "Prima activitate a zilei:", "o": ["se réveiller", "se coucher", "dîner", "faire ses devoirs"], "a": 0, "e": "*Se réveiller* = a se trezi. Apoi vine *se lever*."}
+- {"id": "f2e-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Je me couche” înseamnă „mă culc”.", "a": true, "e": "*Je me couche à 22 heures.* = mă culc la ora 22."}
+- {"id": "f2e-1", "at": "final", "sec": "routine", "t": "mcq", "q": "„Quitter la maison” înseamnă:", "o": ["a pleca de acasă", "a intra acasă", "a curăța casa", "a cumpăra o casă"], "a": 0, "e": "*Quitter la maison* = a pleca de acasă.", "g": {1: "A intra acasă e *rentrer*. *Quitter* e contrariul."}}
+- {"id": "f2e-2", "at": "final", "sec": "routine", "t": "mcq", "q": "„Rentrer” înseamnă:", "o": ["a se întoarce acasă", "a ieși", "a mânca", "a dormi"], "a": 0, "e": "*Rentrer* = a se întoarce acasă.", "g": {1: "A ieși e *sortir*. *Rentrer* are în el *entrer*, a intra."}}
+- {"id": "f2e-3", "at": "final", "sec": "routine", "t": "mcq", "q": "Cum spui „fac temele”?", "o": ["je fais mes devoirs", "je me devoirs", "je suis devoirs", "je vais devoirs"], "a": 0, "e": "*je fais mes devoirs* = fac temele."}
 - {"id": "f2e-4", "at": "final", "sec": "routine", "t": "match", "q": "Asociază.", "pairs": [["se lever", "a se da jos din pat"], ["se laver", "a se spăla"], ["s'habiller", "a se îmbrăca"], ["se coucher", "a se culca"]], "e": "Rutina."}
-- {"id": "f2e-5", "at": "final", "sec": "routine", "t": "tf", "q": "„Je lève à 7 h” e corect.", "a": false, "e": "Je me lève."}
-- {"id": "f2e-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "„À quelle heure te lèves-tu ?” întreabă:", "o": ["ora trezirii", "ora cinei", "ora plecării la școală", "ora somnului"], "a": 0, "e": "Lever."}
-- {"id": "f2e-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Faire sa toilette” înseamnă:", "o": ["a se spăla și a se pregăti", "a găti", "a cumpăra", "a juca"], "a": 0, "e": "Toilette."}
-- {"id": "f2e-8", "at": "final", "sec": "pratique", "t": "tf", "q": "Cu „je” și verb pronominal vocalic: „je m'habille”.", "a": true, "e": "M'."}
+- {"id": "f2e-5", "at": "final", "sec": "routine", "t": "tf", "q": "„Je lève à 7 h” e corect.", "a": false, "e": "Lipsește pronumele: *Je me lève à 7 h.* *Je lève* cere un obiect: *Je lève la main.*", "g": "În română spui „mă scol”. Și franceza are nevoie de *me*."}
+- {"id": "f2e-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "„À quelle heure te lèves-tu ?” întreabă:", "o": ["ora trezirii", "ora cinei", "ora plecării la școală", "ora somnului"], "a": 0, "e": "*Se lever* = a se scula din pat. Răspuns: *Je me lève à 7 heures.*", "g": {3: "Somnul ține de *se coucher*. *Se lever* e dimineața."}}
+- {"id": "f2e-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Faire sa toilette” înseamnă:", "o": ["a se spăla și a se pregăti", "a găti", "a cumpăra", "a juca"], "a": 0, "e": "*Faire sa toilette* = a se spăla și a se pregăti."}
+- {"id": "f2e-8", "at": "final", "sec": "pratique", "t": "tf", "q": "Cu „je” și verb pronominal vocalic: „je m'habille”.", "a": true, "e": "*Me* devine *m'* înaintea unei vocale sau a lui h mut: *je m'habille*."}

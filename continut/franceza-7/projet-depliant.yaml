@@ -99,15 +99,15 @@ linkuri_subsol:
 - ["zoo-beauval.html", "Lecția anterioară: Je m'informe"]
 - ["evaluation-delf-a2.html", "Lecția următoare: Évaluation 3, antrenament DELF A2"]
 intrebari:
-- {"id": "f6k-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas al proiectului:", "o": ["Chercher des informations", "Afficher le travail", "Coller les photos", "Décider le format"], "a": 0, "e": "Căutarea de informații."}
-- {"id": "f6k-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["Afficher le travail", "Chercher", "Décider", "Coller"], "a": 0, "e": "Afișarea."}
-- {"id": "f6k-m3", "at": "animal", "sec": "animal", "t": "mcq", "q": "„Il se nourrit ___ gazelles.”", "o": ["de", "du", "des", "d'une"], "a": 0, "e": "Se nourrir de + subst."}
-- {"id": "f6k-m4", "at": "internet", "sec": "internet", "t": "tf", "q": "Pentru informații verifici sursa (de ex. IUCN, WWF).", "a": true, "e": "Surse de încredere."}
-- {"id": "f6k-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Un dépliant” este:", "o": ["un pliant", "un animal", "un zoo", "un arbore"], "a": 0, "e": "Pliant."}
-- {"id": "f6k-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ce nu pui într-un pliant despre zoo?", "o": ["les horaires", "les animaux", "les activités", "la déclaration d'impôts"], "a": 3, "e": "Nu are legătură."}
+- {"id": "f6k-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas al proiectului:", "o": ["Chercher des informations", "Afficher le travail", "Coller les photos", "Décider le format"], "a": 0, "e": "*Chercher des informations* = a căuta informații. Lipitul și afișatul vin mai târziu.", "g": {2: "*Coller* e după ce ai ales și scris textele. Întâi afli ceva despre animale."}}
+- {"id": "f6k-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["Afficher le travail", "Chercher", "Décider", "Coller"], "a": 0, "e": "*Afficher le travail* = a afișa lucrarea, când e gata."}
+- {"id": "f6k-m3", "at": "animal", "sec": "animal", "t": "mcq", "q": "„Il se nourrit ___ gazelles.”", "o": ["de", "du", "des", "d'une"], "a": 0, "e": "*Il se nourrit de gazelles.* Se nourrir de + subst.", "g": {1: "Forma aceasta conține un articol. După *se nourrir de*, aici, substantivul stă fără el.", 2: "Forma aceasta conține un articol. După *se nourrir de*, aici, substantivul stă fără el."}}
+- {"id": "f6k-m4", "at": "internet", "sec": "internet", "t": "tf", "q": "Pentru informații verifici sursa (de ex. IUCN, WWF).", "a": true, "e": "IUCN și WWF sunt organizații care se ocupă de animale, deci surse de încredere."}
+- {"id": "f6k-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Un dépliant” este:", "o": ["un pliant", "un animal", "un zoo", "un arbore"], "a": 0, "e": "*Un dépliant* = un pliant."}
+- {"id": "f6k-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ce nu pui într-un pliant despre zoo?", "o": ["les horaires", "les animaux", "les activités", "la déclaration d'impôts"], "a": 3, "e": "*La déclaration d'impôts* = declarația de impozite, fără legătură cu un zoo."}
 - {"id": "f6k-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Coller des photos” înseamnă:", "o": ["a lipi fotografii", "a șterge fotografii", "a arunca fotografii", "a face fotografii"], "a": 0, "e": "Coller = a lipi."}
-- {"id": "f6k-4", "at": "final", "sec": "etapes", "t": "tf", "q": "Afișezi lucrarea în clasă la sfârșit.", "a": true, "e": "Ultimul pas."}
-- {"id": "f6k-5", "at": "final", "sec": "animal", "t": "mcq", "q": "„Il mesure…” se folosește pentru:", "o": ["talie", "culoare", "hrană", "habitat"], "a": 0, "e": "Mărimea."}
-- {"id": "f6k-6", "at": "final", "sec": "animal", "t": "mcq", "q": "Ghepardul trăiește în:", "o": ["la savane", "la banquise", "l'océan", "la forêt"], "a": 0, "e": "Savană (Africa)."}
-- {"id": "f6k-7", "at": "final", "sec": "animal", "t": "tf", "q": "„Un pelage” înseamnă „blana unui animal”.", "a": true, "e": "Pelaj."}
-- {"id": "f6k-8", "at": "final", "sec": "internet", "t": "mcq", "q": "Cum cauți animalele în pericol?", "o": ["animaux menacés d'extinction", "animaux sans nom", "jeux vidéo", "recettes"], "a": 0, "e": "Cuvinte-cheie."}
+- {"id": "f6k-4", "at": "final", "sec": "etapes", "t": "tf", "q": "Afișezi lucrarea în clasă la sfârșit.", "a": true, "e": "*On affiche le travail en classe.*"}
+- {"id": "f6k-5", "at": "final", "sec": "animal", "t": "mcq", "q": "„Il mesure…” se folosește pentru:", "o": ["mărime", "culoare", "hrană", "habitat"], "a": 0, "e": "*Mesurer* = a măsura: *Il mesure deux mètres.*"}
+- {"id": "f6k-6", "at": "final", "sec": "animal", "t": "mcq", "q": "Ghepardul trăiește în:", "o": ["la savane", "la banquise", "l'océan", "la forêt"], "a": 0, "e": "*Le guépard vit dans la savane.*"}
+- {"id": "f6k-7", "at": "final", "sec": "animal", "t": "tf", "q": "„Un pelage” înseamnă „blana unui animal”.", "a": true, "e": "*Le pelage* = blana, părul unui animal."}
+- {"id": "f6k-8", "at": "final", "sec": "internet", "t": "mcq", "q": "Cum cauți animalele în pericol?", "o": ["animaux menacés d'extinction", "animaux sans nom", "jeux vidéo", "recettes"], "a": 0, "e": "*Menacé d'extinction* = amenințat cu dispariția."}

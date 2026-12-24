@@ -87,15 +87,15 @@ linkuri_subsol:
 - ["accent-intonation.html", "Lecția anterioară: Coin phonétique : l'accentuation et l'intonation"]
 - ["attractions-paris.html", "Lecția următoare: Je m'informe : attractions touristiques de Paris"]
 intrebari:
-- {"id": "f8j-m1", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Cine a construit turnul?", "o": ["Gustave Eiffel și echipa lui", "Napoléon", "Charles Garnier", "I. M. Pei"], "a": 0, "e": "Eiffel."}
-- {"id": "f8j-m2", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "În textul A, mama și Clara urcă cu liftul.", "a": true, "e": "Ascenseur."}
-- {"id": "f8j-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Ce înălțime are turnul azi?", "o": ["330 m", "324 m", "300 m", "500 m"], "a": 0, "e": "330."}
-- {"id": "f8j-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "Turnul Eiffel se repictează la aproximativ 7 ani.", "a": true, "e": "7 ani."}
-- {"id": "f8j-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce a salvat turnul de la demontare?", "o": ["radioul", "războiul", "banii", "un incendiu"], "a": 0, "e": "Radio."}
-- {"id": "f8j-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "De unde coboară cele două?", "o": ["de la Trocadéro", "de la Opéra", "de la Concorde", "de la Louvre"], "a": 0, "e": "Trocadéro."}
-- {"id": "f8j-3", "at": "final", "sec": "texte-a", "t": "tf", "q": "La început, mulți oameni îl găseau urât.", "a": true, "e": "Laid."}
-- {"id": "f8j-4", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Clara spune despre priveliște:", "o": ["Quelle vue magnifique !", "Quel bruit !", "Quelle chaleur !", "Quel dommage !"], "a": 0, "e": "Vue."}
-- {"id": "f8j-5", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Câte tone de vopsea sunt necesare?", "o": ["aproximativ 60", "aproximativ 6", "aproximativ 600", "aproximativ 6000"], "a": 0, "e": "60 t."}
-- {"id": "f8j-6", "at": "final", "sec": "texte-b", "t": "tf", "q": "Turnul scânteiază 5 minute la începutul fiecărei ore.", "a": true, "e": "Cinq minutes."}
+- {"id": "f8j-m1", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Cine a construit turnul?", "o": ["Gustave Eiffel și echipa lui", "Napoléon", "Charles Garnier", "I. M. Pei"], "a": 0, "e": "Mama spune: *C'est l'œuvre de l'ingénieur Gustave Eiffel et de son équipe.*"}
+- {"id": "f8j-m2", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "În textul A, mama și Clara urcă cu liftul.", "a": true, "e": "*Elles prennent l'ascenseur.* = iau liftul."}
+- {"id": "f8j-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Ce înălțime are turnul azi?", "o": ["330 m", "324 m", "300 m", "500 m"], "a": 0, "e": "330 m din martie 2022, când s-a montat o antenă nouă.", "g": {1: "324 m e cifra veche, din manual. Din 2022 turnul are o antenă nouă.", 2: "Cam 300 m avea la început, în 1889. De atunci s-au adăugat antene."}}
+- {"id": "f8j-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "Turnul Eiffel se repictează la aproximativ 7 ani.", "a": true, "e": "*Environ tous les sept ans, on la repeint.*"}
+- {"id": "f8j-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce a salvat turnul de la demontare?", "o": ["radioul", "războiul", "banii", "un incendiu"], "a": 0, "e": "*Elle servait à la radio, alors on l'a gardée.*"}
+- {"id": "f8j-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "De unde coboară cele două?", "o": ["de la Trocadéro", "de la Opéra", "de la Concorde", "de la Louvre"], "a": 0, "e": "*Elles descendent près des jardins du Trocadéro.*"}
+- {"id": "f8j-3", "at": "final", "sec": "texte-a", "t": "tf", "q": "La început, mulți oameni îl găseau urât.", "a": true, "e": "*Au début, beaucoup de gens la trouvaient laide.*"}
+- {"id": "f8j-4", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Clara spune despre priveliște:", "o": ["Quelle vue magnifique !", "Quel bruit !", "Quelle chaleur !", "Quel dommage !"], "a": 0, "e": "*Quelle vue magnifique !* = ce priveliște minunată!"}
+- {"id": "f8j-5", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Câte tone de vopsea sunt necesare?", "o": ["aproximativ 60", "aproximativ 6", "aproximativ 600", "aproximativ 6000"], "a": 0, "e": "*Il faut à peu près 60 tonnes de peinture.*", "g": {1: "Turnul e uriaș: 6 tone nu ar ajunge. Caută cifra în textul B."}}
+- {"id": "f8j-6", "at": "final", "sec": "texte-b", "t": "tf", "q": "Turnul scânteiază 5 minute la începutul fiecărei ore.", "a": true, "e": "*Pendant cinq minutes au début de chaque heure*, seara."}
 - {"id": "f8j-7", "at": "final", "sec": "texte-b", "t": "match", "q": "Asociază.", "pairs": [["1889", "construcția"], ["2022", "330 m"], ["7 ani", "repictare"], ["300 milioane", "vizitatori din 1889"]], "e": "Cifre."}
-- {"id": "f8j-8", "at": "final", "sec": "texte-b", "t": "mcq", "q": "„Un ascenseur” este:", "o": ["un lift", "o scară", "o antenă", "un ghid"], "a": 0, "e": "Ascenseur."}
+- {"id": "f8j-8", "at": "final", "sec": "texte-b", "t": "mcq", "q": "„Un ascenseur” este:", "o": ["un lift", "o scară", "o antenă", "un ghid"], "a": 0, "e": "*Un ascenseur* = un lift."}

@@ -78,15 +78,15 @@ linkuri_subsol:
 - ["a-la-cantine.html", "Lecția anterioară: Je repère : À la cantine"]
 - ["raconter-journee.html", "Lecția următoare: Raconter sa journée au présent"]
 intrebari:
-- {"id": "f2b-m1", "at": "moments", "sec": "moments", "t": "mcq", "q": "Dimineața:", "o": ["le matin", "le soir", "la nuit", "midi"], "a": 0, "e": "Matin."}
-- {"id": "f2b-m2", "at": "moments", "sec": "moments", "t": "mcq", "q": "Miezul nopții:", "o": ["minuit", "midi", "le matin", "le soir"], "a": 0, "e": "Minuit."}
-- {"id": "f2b-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Je dîne ___ 19 heures.” (în jur de)", "o": ["vers", "avant", "après", "dans"], "a": 0, "e": "Vers."}
-- {"id": "f2b-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Après” înseamnă „înainte de”.", "a": false, "e": "După."}
-- {"id": "f2b-1", "at": "final", "sec": "moments", "t": "mcq", "q": "Cum spui „la prânz”?", "o": ["à midi", "au midi", "le midi", "dans midi"], "a": 0, "e": "À midi."}
-- {"id": "f2b-2", "at": "final", "sec": "moments", "t": "mcq", "q": "Seara:", "o": ["le soir", "le matin", "midi", "minuit"], "a": 0, "e": "Soir."}
-- {"id": "f2b-3", "at": "final", "sec": "moments", "t": "mcq", "q": "„L'après-midi” este:", "o": ["după-amiaza", "dimineața", "noaptea", "seara"], "a": 0, "e": "Après-midi."}
+- {"id": "f2b-m1", "at": "moments", "sec": "moments", "t": "mcq", "q": "Dimineața:", "o": ["le matin", "le soir", "la nuit", "midi"], "a": 0, "e": "*Le matin* = dimineața."}
+- {"id": "f2b-m2", "at": "moments", "sec": "moments", "t": "mcq", "q": "Miezul nopții:", "o": ["minuit", "midi", "le matin", "le soir"], "a": 0, "e": "*Minuit* = ora 0; *midi* = ora 12.", "g": {1: "*Midi* e la mijlocul zilei. Miezul nopții conține *nuit*."}}
+- {"id": "f2b-m3", "at": "pratique", "sec": "pratique", "t": "mcq", "q": "„Je dîne ___ 19 heures.” (în jur de)", "o": ["vers", "avant", "après", "dans"], "a": 0, "e": "*Je dîne vers 19 heures.* *Vers* = în jur de.", "g": {1: "*Vers* înseamnă „în jur de”, *avant* înseamnă „înainte de”.", 2: "*Après* înseamnă „după”."}}
+- {"id": "f2b-m4", "at": "pratique", "sec": "pratique", "t": "tf", "q": "„Après” înseamnă „înainte de”.", "a": false, "e": "*Après* = după. „Înainte de” e *avant*.", "g": "Ai schimbat perechea: *avant* e înainte."}
+- {"id": "f2b-1", "at": "final", "sec": "moments", "t": "mcq", "q": "Cum spui „la prânz”?", "o": ["à midi", "au midi", "le midi", "dans midi"], "a": 0, "e": "*à midi* = la prânz.", "g": {1: "*Midi* nu primește articol aici: *à* stă singur.", 2: "*Le midi* înseamnă „la prânz, de obicei”. Pentru ora 12 folosești o prepoziție."}}
+- {"id": "f2b-2", "at": "final", "sec": "moments", "t": "mcq", "q": "Seara:", "o": ["le soir", "le matin", "midi", "minuit"], "a": 0, "e": "*Le soir* = seara."}
+- {"id": "f2b-3", "at": "final", "sec": "moments", "t": "mcq", "q": "„L'après-midi” este:", "o": ["după-amiaza", "dimineața", "noaptea", "seara"], "a": 0, "e": "*L'après-midi* = după-amiaza."}
 - {"id": "f2b-4", "at": "final", "sec": "moments", "t": "match", "q": "Asociază.", "pairs": [["le matin", "dimineața"], ["midi", "prânz"], ["le soir", "seara"], ["minuit", "miezul nopții"]], "e": "Momente."}
-- {"id": "f2b-5", "at": "final", "sec": "moments", "t": "tf", "q": "„Ce matin” înseamnă „în fiecare dimineață”.", "a": false, "e": "Azi-dimineață."}
-- {"id": "f2b-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Je me couche ___ minuit.” (înainte)", "o": ["avant", "après", "vers", "dans"], "a": 0, "e": "Avant."}
-- {"id": "f2b-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Après les cours” înseamnă:", "o": ["după ore", "înainte de ore", "în timpul orelor", "fără ore"], "a": 0, "e": "Après."}
-- {"id": "f2b-8", "at": "final", "sec": "pratique", "t": "tf", "q": "Spui „à minuit”.", "a": true, "e": "À minuit."}
+- {"id": "f2b-5", "at": "final", "sec": "moments", "t": "tf", "q": "„Ce matin” înseamnă „în fiecare dimineață”.", "a": false, "e": "*Ce matin* = în dimineața asta. „În fiecare dimineață” e *tous les matins*.", "g": "*Ce* înseamnă „acest”. „În fiecare” ar fi *tous les*."}
+- {"id": "f2b-6", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Je me couche ___ minuit.” (înainte)", "o": ["avant", "après", "vers", "dans"], "a": 0, "e": "*Je me couche avant minuit.* *Avant* = înainte de.", "g": {2: "*Vers* înseamnă „în jur de”, *avant* înseamnă „înainte de”.", 1: "*Après* înseamnă „după”."}}
+- {"id": "f2b-7", "at": "final", "sec": "pratique", "t": "mcq", "q": "„Après les cours” înseamnă:", "o": ["după ore", "înainte de ore", "în timpul orelor", "fără ore"], "a": 0, "e": "*Après les cours* = după ore.", "g": {1: "„Înainte de” e *avant*. *Après* e contrariul."}}
+- {"id": "f2b-8", "at": "final", "sec": "pratique", "t": "tf", "q": "Spui „à minuit”.", "a": true, "e": "*À midi, à minuit*: fără articol."}

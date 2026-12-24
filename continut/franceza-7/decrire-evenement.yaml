@@ -82,15 +82,15 @@ linkuri_subsol:
 - ["vitrine-fetes.html", "Lecția anterioară: Je repère : Dans la vitrine"]
 - ["fetes-famille.html", "Lecția următoare: Les fêtes de famille"]
 intrebari:
-- {"id": "f3b-m1", "at": "questions", "sec": "questions", "t": "mcq", "q": "„Quand ?” cere:", "o": ["data", "locul", "persoana", "motivul"], "a": 0, "e": "Data."}
-- {"id": "f3b-m2", "at": "questions", "sec": "questions", "t": "mcq", "q": "„Où ?” cere:", "o": ["locul", "data", "persoana", "motivul"], "a": 0, "e": "Locul."}
-- {"id": "f3b-m3", "at": "anniversaire", "sec": "anniversaire", "t": "mcq", "q": "Prima acțiune la o aniversare:", "o": ["lista invitaților", "sufli lumânările", "decorezi", "mănânci tort"], "a": 0, "e": "Liste."}
-- {"id": "f3b-m4", "at": "anniversaire", "sec": "anniversaire", "t": "tf", "q": "„Enfin” se folosește la început.", "a": false, "e": "La sfârșit."}
-- {"id": "f3b-1", "at": "final", "sec": "questions", "t": "mcq", "q": "„Pourquoi ?” cere:", "o": ["motivul", "locul", "data", "numărul"], "a": 0, "e": "Motivul."}
-- {"id": "f3b-2", "at": "final", "sec": "questions", "t": "mcq", "q": "„Qui ?” cere:", "o": ["cine participă", "unde", "când", "cum"], "a": 0, "e": "Qui."}
-- {"id": "f3b-3", "at": "final", "sec": "questions", "t": "mcq", "q": "„Comment ?” cere:", "o": ["modul", "data", "locul", "prețul"], "a": 0, "e": "Comment."}
+- {"id": "f3b-m1", "at": "questions", "sec": "questions", "t": "mcq", "q": "„Quand ?” cere:", "o": ["data", "locul", "persoana", "motivul"], "a": 0, "e": "*Quand* = când: *le 5 juin*.", "g": {1: "Locul se cere cu *Où ?*. *Quand* înseamnă „când”."}}
+- {"id": "f3b-m2", "at": "questions", "sec": "questions", "t": "mcq", "q": "„Où ?” cere:", "o": ["locul", "data", "persoana", "motivul"], "a": 0, "e": "*Où* = unde: *à la maison*.", "g": {1: "Data se cere cu *Quand ?*. *Où* înseamnă „unde”."}}
+- {"id": "f3b-m3", "at": "anniversaire", "sec": "anniversaire", "t": "mcq", "q": "Prima acțiune la o aniversare:", "o": ["lista invitaților", "sufli lumânările", "decorezi", "mănânci tort"], "a": 0, "e": "Fără listă nu știi pe cine inviți și câte lucruri cumperi."}
+- {"id": "f3b-m4", "at": "anniversaire", "sec": "anniversaire", "t": "tf", "q": "„Enfin” se folosește la început.", "a": false, "e": "*Enfin* = la sfârșit. La început spui *d'abord*.", "g": "*Enfin* are în el *fin*, sfârșit."}
+- {"id": "f3b-1", "at": "final", "sec": "questions", "t": "mcq", "q": "„Pourquoi ?” cere:", "o": ["motivul", "locul", "data", "numărul"], "a": 0, "e": "*Pourquoi* = de ce. Răspunsul începe cu *parce que*.", "g": {1: "Locul se cere cu *Où ?*. *Pourquoi* așteaptă răspunsul *parce que*."}}
+- {"id": "f3b-2", "at": "final", "sec": "questions", "t": "mcq", "q": "„Qui ?” cere:", "o": ["cine participă", "unde", "când", "cum"], "a": 0, "e": "*Qui* = cine: *la famille et les amis*.", "g": {1: "„Unde” e *Où ?*. *Qui* cere o persoană."}}
+- {"id": "f3b-3", "at": "final", "sec": "questions", "t": "mcq", "q": "„Comment ?” cere:", "o": ["modul", "data", "locul", "prețul"], "a": 0, "e": "*Comment* = cum: *avec un gâteau et de la musique*.", "g": {3: "Prețul se cere cu *Combien ?*. *Comment* înseamnă „cum”."}}
 - {"id": "f3b-4", "at": "final", "sec": "questions", "t": "match", "q": "Asociază.", "pairs": [["Quand ?", "data"], ["Où ?", "locul"], ["Qui ?", "participanții"], ["Pourquoi ?", "motivul"]], "e": "Întrebări."}
-- {"id": "f3b-5", "at": "final", "sec": "questions", "t": "tf", "q": "Data Sărbătorii Mamei diferă de la țară la țară.", "a": true, "e": "Nu e aceeași."}
-- {"id": "f3b-6", "at": "final", "sec": "anniversaire", "t": "mcq", "q": "„Une salle des fêtes” este:", "o": ["o sală de festivități", "o bucătărie", "o clasă", "o curte"], "a": 0, "e": "Salle."}
-- {"id": "f3b-7", "at": "final", "sec": "anniversaire", "t": "mcq", "q": "Ce faci „le jour de la fête”?", "o": ["decorezi casa", "trimiți invitațiile", "faci lista", "nimic"], "a": 0, "e": "Décorer."}
-- {"id": "f3b-8", "at": "final", "sec": "anniversaire", "t": "tf", "q": "„Un invité” e un oaspete.", "a": true, "e": "Invité."}
+- {"id": "f3b-5", "at": "final", "sec": "questions", "t": "tf", "q": "Data Sărbătorii Mamei diferă de la țară la țară.", "a": true, "e": "În Franța e, de obicei, ultima duminică din mai; în România, prima duminică din mai."}
+- {"id": "f3b-6", "at": "final", "sec": "anniversaire", "t": "mcq", "q": "„Une salle des fêtes” este:", "o": ["o sală de festivități", "o bucătărie", "o clasă", "o curte"], "a": 0, "e": "*Une salle des fêtes* = o sală de festivități."}
+- {"id": "f3b-7", "at": "final", "sec": "anniversaire", "t": "mcq", "q": "Ce faci „le jour de la fête”?", "o": ["decorezi casa", "trimiți invitațiile", "faci lista", "nimic"], "a": 0, "e": "*On décore la maison.* Lista și invitațiile se fac înainte."}
+- {"id": "f3b-8", "at": "final", "sec": "anniversaire", "t": "tf", "q": "„Un invité” e un oaspete.", "a": true, "e": "*Un invité, une invitée* = un oaspete, o invitată."}

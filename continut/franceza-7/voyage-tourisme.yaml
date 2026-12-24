@@ -86,9 +86,9 @@ pe_scurt:
 - "Sejur: **un séjour, une croisière, une escale, un circuit, une randonnée**."
 - "Informare: **un guide, un plan, un dépliant, des renseignements**."
 - "Agrement: **un zoo, une patinoire, un cirque, un vélodrome, un parc aquatique**."
-- "**Prendre des photos**, nu *faire*."
+- "**Prendre des photos** = a face poze (se spune și *faire des photos*)."
 greseli:
-- ["faire des photos", "*prendre des photos*"]
+- ["prendre photos", "*prendre **des** photos*"]
 - ["un plan = un plan (idee)", "*un plan* = harta orașului"]
 - ["partir à vacances", "*partir **en** vacances*"]
 glosar:
@@ -104,15 +104,15 @@ linkuri_subsol:
 - ["en-ville.html", "Lecția anterioară: Je découvre les mots : en ville"]
 - ["article-contracte.html", "Lecția următoare: L'article contracté"]
 intrebari:
-- {"id": "f8e-m1", "at": "voyage", "sec": "voyage", "t": "mcq", "q": "„Préparer les bagages” înseamnă:", "o": ["a pregăti bagajele", "a vinde bagaje", "a pierde bagajele", "a mânca"], "a": 0, "e": "Bagages."}
-- {"id": "f8e-m2", "at": "voyage", "sec": "voyage", "t": "mcq", "q": "Cum se spune „a face poze”?", "o": ["prendre des photos", "faire des photos", "mettre des photos", "dire des photos"], "a": 0, "e": "Prendre."}
-- {"id": "f8e-m3", "at": "loisirs", "sec": "loisirs", "t": "mcq", "q": "Unde mergi dacă îți plac animalele?", "o": ["au zoo", "au stade", "à la patinoire", "au cinéma"], "a": 0, "e": "Zoo."}
-- {"id": "f8e-m4", "at": "loisirs", "sec": "loisirs", "t": "tf", "q": "La patinoire patinezi.", "a": true, "e": "Patinoire."}
-- {"id": "f8e-1", "at": "final", "sec": "voyage", "t": "mcq", "q": "„Une croisière” este:", "o": ["o croazieră", "o drumeție", "o ședere", "o escală"], "a": 0, "e": "Croisière."}
-- {"id": "f8e-2", "at": "final", "sec": "voyage", "t": "mcq", "q": "„Un dépliant” este:", "o": ["un pliant cu informații", "un bilet", "o hartă", "un hotel"], "a": 0, "e": "Dépliant."}
+- {"id": "f8e-m1", "at": "voyage", "sec": "voyage", "t": "mcq", "q": "„Préparer les bagages” înseamnă:", "o": ["a pregăti bagajele", "a vinde bagaje", "a pierde bagajele", "a mânca"], "a": 0, "e": "*Préparer les bagages* = a pregăti bagajele."}
+- {"id": "f8e-m2", "at": "voyage", "sec": "voyage", "t": "mcq", "q": "Cum se spune „a face poze”?", "o": ["prendre des photos", "jouer des photos", "mettre des photos", "dire des photos"], "a": 0, "e": "*Prendre des photos* = a face poze. Se spune și *faire des photos*."}
+- {"id": "f8e-m3", "at": "loisirs", "sec": "loisirs", "t": "mcq", "q": "Unde mergi dacă îți plac animalele?", "o": ["au zoo", "au stade", "à la patinoire", "au cinéma"], "a": 0, "e": "*Au zoo* = la grădina zoologică."}
+- {"id": "f8e-m4", "at": "loisirs", "sec": "loisirs", "t": "tf", "q": "La patinoire patinezi.", "a": true, "e": "*La patinoire* = patinoarul: *on y fait du patin à glace*."}
+- {"id": "f8e-1", "at": "final", "sec": "voyage", "t": "mcq", "q": "„Une croisière” este:", "o": ["o croazieră", "o drumeție", "o ședere", "o escală"], "a": 0, "e": "*Une croisière* = o croazieră.", "g": {3: "O escală e *une escale*. *Une croisière* e toată călătoria pe apă."}}
+- {"id": "f8e-2", "at": "final", "sec": "voyage", "t": "mcq", "q": "„Un dépliant” este:", "o": ["un pliant cu informații", "un bilet", "o hartă", "un hotel"], "a": 0, "e": "*Un dépliant* = un pliant cu informații.", "g": {2: "O hartă e *une carte* sau *un plan*. *Plier* înseamnă a plia."}}
 - {"id": "f8e-3", "at": "final", "sec": "voyage", "t": "match", "q": "Asociază.", "pairs": [["un guide", "un ghid"], ["un séjour", "o ședere"], ["une escale", "o escală"], ["une randonnée", "o drumeție"]], "e": "Cuvinte."}
-- {"id": "f8e-4", "at": "final", "sec": "voyage", "t": "tf", "q": "„Partir à vacances” e corect.", "a": false, "e": "Partir en vacances."}
-- {"id": "f8e-5", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Unde vezi acrobați și clovni?", "o": ["au cirque", "au zoo", "à l'opéra", "au stade"], "a": 0, "e": "Cirque."}
-- {"id": "f8e-6", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Unde mergi vara să te bucuri de apă și tobogane?", "o": ["dans un parc aquatique", "dans un observatoire", "dans un jardin botanique", "dans une agence de voyages"], "a": 0, "e": "Parc aquatique."}
-- {"id": "f8e-7", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Unde rezervi un sejur?", "o": ["dans une agence de voyages", "dans un zoo", "dans un vélodrome", "dans un cirque"], "a": 0, "e": "Agence."}
-- {"id": "f8e-8", "at": "final", "sec": "loisirs", "t": "tf", "q": "Un observatoire e un loc pentru a privi stelele.", "a": true, "e": "Observatoire."}
+- {"id": "f8e-4", "at": "final", "sec": "voyage", "t": "tf", "q": "„Partir à vacances” e corect.", "a": false, "e": "Se spune *partir en vacances*, cu *en*.", "g": "În română spui „în vacanță”. Și franceza folosește „în”, nu *à*."}
+- {"id": "f8e-5", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Unde vezi acrobați și clovni?", "o": ["au cirque", "au zoo", "à l'opéra", "au stade"], "a": 0, "e": "*Au cirque* = la circ: *les acrobates et les clowns*."}
+- {"id": "f8e-6", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Unde mergi vara să te bucuri de apă și tobogane?", "o": ["dans un parc aquatique", "dans un observatoire", "dans un jardin botanique", "dans une agence de voyages"], "a": 0, "e": "*Un parc aquatique* = un parc acvatic, cu piscine și tobogane."}
+- {"id": "f8e-7", "at": "final", "sec": "loisirs", "t": "mcq", "q": "Unde rezervi un sejur?", "o": ["dans une agence de voyages", "dans un zoo", "dans un vélodrome", "dans un cirque"], "a": 0, "e": "*Une agence de voyages* = o agenție de turism."}
+- {"id": "f8e-8", "at": "final", "sec": "loisirs", "t": "tf", "q": "Un observatoire e un loc pentru a privi stelele.", "a": true, "e": "*Observer* = a privi cu atenție. La *observatoire* privești stelele."}

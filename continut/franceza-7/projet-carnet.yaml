@@ -56,7 +56,7 @@ sectiuni:
 
     :::randul Rândul tău: ce verb?
     Completează: *Nous allons ___ des photos devant la tour.* (verbul „a face poze”, la infinitiv)
-    raspuns: prendre
+    raspuns: prendre / faire
     indiciu: Verbul din lecția „voyage et tourisme”.
     rezolvare: *Nous allons **prendre** des photos.*
     :::
@@ -69,7 +69,7 @@ pe_scurt:
 - "Informațiile practice (program, preț) se **verifică pe site-ul oficial**."
 - "Lucrăm în **grup de 4–5 elevi**."
 greseli:
-- ["faire des photos", "*prendre des photos*"]
+- ["prendre photos", "*prendre **des** photos*"]
 - ["informații copiate fără verificare", "verifici pe site-ul oficial"]
 - ["verbe conjugate în listă", "în listă: **infinitiv**"]
 glosar:
@@ -85,15 +85,15 @@ linkuri_subsol:
 - ["attractions-paris.html", "Lecția anterioară: Je m'informe : attractions touristiques de Paris"]
 - ["j-adore-les-voyages.html", "Lecția următoare: Recapitulare : J'adore les voyages"]
 intrebari:
-- {"id": "f8l-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Câți elevi are un grup?", "o": ["4–5", "1–2", "10", "toată clasa"], "a": 0, "e": "4–5."}
-- {"id": "f8l-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Ce primește fiecare grup să facă?", "o": ["lista obiectivelor", "o rețetă", "un test", "un desen"], "a": 0, "e": "Liste."}
-- {"id": "f8l-m3", "at": "modele", "sec": "modele", "t": "mcq", "q": "În listă, activitățile se scriu la:", "o": ["infinitiv", "trecut", "viitor", "imperativ"], "a": 0, "e": "Infinitif."}
-- {"id": "f8l-m4", "at": "modele", "sec": "modele", "t": "tf", "q": "Orarul se verifică pe site-ul oficial.", "a": true, "e": "Oficial."}
-- {"id": "f8l-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Carnetul se poate face:", "o": ["pe hârtie sau pe calculator", "doar pe tablă", "doar oral", "doar în engleză"], "a": 0, "e": "Hârtie sau PC."}
-- {"id": "f8l-2", "at": "final", "sec": "etapes", "t": "tf", "q": "Proiectul e individual.", "a": false, "e": "În grup."}
-- {"id": "f8l-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ce adăugați la carnet?", "o": ["informații și poze", "doar poze", "doar nume", "nimic"], "a": 0, "e": "Infos."}
+- {"id": "f8l-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Câți elevi are un grup?", "o": ["4–5", "1–2", "10", "toată clasa"], "a": 0, "e": "Lucrați în grupuri de 4–5 elevi."}
+- {"id": "f8l-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Ce primește fiecare grup să facă?", "o": ["lista obiectivelor", "o rețetă", "un test", "un desen"], "a": 0, "e": "Fiecare grup primește lista obiectivelor de vizitat."}
+- {"id": "f8l-m3", "at": "modele", "sec": "modele", "t": "mcq", "q": "În listă, activitățile se scriu la:", "o": ["infinitiv", "trecut", "viitor", "imperativ"], "a": 0, "e": "La infinitiv, ca în orice program: *visiter le Louvre, monter à la tour Eiffel*."}
+- {"id": "f8l-m4", "at": "modele", "sec": "modele", "t": "tf", "q": "Orarul se verifică pe site-ul oficial.", "a": true, "e": "Orarele se schimbă, iar site-ul oficial are informația la zi."}
+- {"id": "f8l-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Carnetul se poate face:", "o": ["pe hârtie sau pe calculator", "doar pe tablă", "doar oral", "doar în engleză"], "a": 0, "e": "Alegeți voi: *sur papier ou à l'ordinateur*."}
+- {"id": "f8l-2", "at": "final", "sec": "etapes", "t": "tf", "q": "Proiectul e individual.", "a": false, "e": "E un proiect de grup, cu 4–5 elevi.", "g": "Uită-te la primul pas: vă împărțiți în grupuri."}
+- {"id": "f8l-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ce adăugați la carnet?", "o": ["informații și poze", "doar poze", "doar nume", "nimic"], "a": 0, "e": "*Des informations et des photos* = informații și poze."}
 - {"id": "f8l-4", "at": "final", "sec": "modele", "t": "match", "q": "Asociază.", "pairs": [["prendre des photos", "a face poze"], ["se promener", "a se plimba"], ["monter au sommet", "a urca la vârf"], ["faire une croisière", "a face o croazieră"]], "e": "Activități."}
-- {"id": "f8l-5", "at": "final", "sec": "modele", "t": "mcq", "q": "Pe duminică, modelul propune:", "o": ["croazieră pe Sena", "vizită la Luvru", "meci de fotbal", "excursie la mare"], "a": 0, "e": "Croisière."}
-- {"id": "f8l-6", "at": "final", "sec": "modele", "t": "tf", "q": "Orarele și prețurile nu se schimbă niciodată.", "a": false, "e": "Se schimbă."}
-- {"id": "f8l-7", "at": "final", "sec": "modele", "t": "mcq", "q": "Cum spui „a se plimba”?", "o": ["se promener", "promener", "se promène", "se promenait"], "a": 0, "e": "Se promener."}
-- {"id": "f8l-8", "at": "final", "sec": "modele", "t": "mcq", "q": "„Un horaire” este:", "o": ["un program", "un preț", "un bilet", "o hartă"], "a": 0, "e": "Horaire."}
+- {"id": "f8l-5", "at": "final", "sec": "modele", "t": "mcq", "q": "Pe duminică, modelul propune:", "o": ["croazieră pe Sena", "vizită la Luvru", "meci de fotbal", "excursie la mare"], "a": 0, "e": "*Une croisière sur la Seine* = o plimbare cu vaporul pe Sena."}
+- {"id": "f8l-6", "at": "final", "sec": "modele", "t": "tf", "q": "Orarele și prețurile nu se schimbă niciodată.", "a": false, "e": "Se schimbă des. De aceea le verificați pe site-ul oficial.", "g": "Muzeele își schimbă programul după sezon și sărbători."}
+- {"id": "f8l-7", "at": "final", "sec": "modele", "t": "mcq", "q": "Cum spui „a se plimba”?", "o": ["se promener", "promener", "se promène", "se promenait"], "a": 0, "e": "*se promener* = a se plimba.", "g": {1: "Lipsește pronumele: „a se plimba” are și în franceză un *se*.", 2: "*Promène* e conjugat. Infinitivul se termină în *-er*."}}
+- {"id": "f8l-8", "at": "final", "sec": "modele", "t": "mcq", "q": "„Un horaire” este:", "o": ["un program", "un preț", "un bilet", "o hartă"], "a": 0, "e": "*Un horaire* = un program."}

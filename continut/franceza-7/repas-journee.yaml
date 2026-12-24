@@ -78,15 +78,15 @@ linkuri_subsol:
 - ["raconter-journee.html", "Lecția anterioară: Raconter sa journée au présent"]
 - ["activites-quotidiennes.html", "Lecția următoare: Les activités quotidiennes"]
 intrebari:
-- {"id": "f2d-m1", "at": "repas", "sec": "repas", "t": "mcq", "q": "Prânzul:", "o": ["le déjeuner", "le dîner", "le goûter", "le petit déjeuner"], "a": 0, "e": "Déjeuner."}
-- {"id": "f2d-m2", "at": "repas", "sec": "repas", "t": "mcq", "q": "„Le goûter” e la:", "o": ["~16 h", "7 h", "midi", "minuit"], "a": 0, "e": "~16 h."}
-- {"id": "f2d-m3", "at": "menu", "sec": "menu", "t": "mcq", "q": "Desertul se mănâncă:", "o": ["la final", "la început", "în loc de apă", "niciodată"], "a": 0, "e": "Final."}
-- {"id": "f2d-m4", "at": "menu", "sec": "menu", "t": "tf", "q": "„Une entrée” e un fel dulce.", "a": false, "e": "Aperitiv."}
-- {"id": "f2d-1", "at": "final", "sec": "repas", "t": "mcq", "q": "Cina:", "o": ["le dîner", "le déjeuner", "le goûter", "le petit déjeuner"], "a": 0, "e": "Dîner."}
-- {"id": "f2d-2", "at": "final", "sec": "repas", "t": "mcq", "q": "Micul dejun:", "o": ["le petit déjeuner", "le déjeuner", "le dîner", "le goûter"], "a": 0, "e": "Petit déjeuner."}
-- {"id": "f2d-3", "at": "final", "sec": "repas", "t": "mcq", "q": "Verbul „a lua cina”:", "o": ["dîner", "déjeuner", "goûter", "manger"], "a": 0, "e": "Dîner."}
+- {"id": "f2d-m1", "at": "repas", "sec": "repas", "t": "mcq", "q": "Prânzul:", "o": ["le déjeuner", "le dîner", "le goûter", "le petit déjeuner"], "a": 0, "e": "*Le déjeuner* = prânzul; *le petit déjeuner* = micul dejun.", "g": {1: "*Le dîner* e cina. În franceză, prânzul are cuvântul fără *petit*.", 3: "*Le petit déjeuner* e dimineața. Fără *petit*, e mai târziu."}}
+- {"id": "f2d-m2", "at": "repas", "sec": "repas", "t": "mcq", "q": "„Le goûter” e la:", "o": ["~16 h", "7 h", "midi", "minuit"], "a": 0, "e": "*Le goûter* = gustarea de după școală, cam la ora 16."}
+- {"id": "f2d-m3", "at": "menu", "sec": "menu", "t": "mcq", "q": "Desertul se mănâncă:", "o": ["la final", "la început", "în loc de apă", "niciodată"], "a": 0, "e": "Ordinea: *l'entrée, le plat principal, le dessert*."}
+- {"id": "f2d-m4", "at": "menu", "sec": "menu", "t": "tf", "q": "„Une entrée” e un fel dulce.", "a": false, "e": "*Une entrée* e primul fel, de obicei sărat: o salată, o supă.", "g": "*Entrée* deschide masa, iar dulcele o încheie."}
+- {"id": "f2d-1", "at": "final", "sec": "repas", "t": "mcq", "q": "Cina:", "o": ["le dîner", "le déjeuner", "le goûter", "le petit déjeuner"], "a": 0, "e": "*Le dîner* = cina, seara.", "g": {1: "*Le déjeuner* e prânzul. Cina seamănă cu engleza, *dinner*."}}
+- {"id": "f2d-2", "at": "final", "sec": "repas", "t": "mcq", "q": "Micul dejun:", "o": ["le petit déjeuner", "le déjeuner", "le dîner", "le goûter"], "a": 0, "e": "*Le petit déjeuner* = micul dejun, dimineața.", "g": {1: "*Le déjeuner* e prânzul. Micul dejun se traduce aproape cuvânt cu cuvânt."}}
+- {"id": "f2d-3", "at": "final", "sec": "repas", "t": "mcq", "q": "Verbul „a lua cina”:", "o": ["dîner", "déjeuner", "goûter", "manger"], "a": 0, "e": "*Dîner* e și substantiv (cina), și verb (a lua cina).", "g": {1: "*Déjeuner* înseamnă a lua prânzul."}}
 - {"id": "f2d-4", "at": "final", "sec": "menu", "t": "match", "q": "Asociază.", "pairs": [["une salade verte", "entrée"], ["du poulet rôti", "plat principal"], ["une crème brûlée", "dessert"], ["de l'eau", "boisson"]], "e": "Meniu."}
-- {"id": "f2d-5", "at": "final", "sec": "repas", "t": "tf", "q": "Un goûter poate fi un yaourt cu fructe.", "a": true, "e": "Gustare."}
-- {"id": "f2d-6", "at": "final", "sec": "menu", "t": "mcq", "q": "„Une boisson” este:", "o": ["o băutură", "un desert", "un fel principal", "un aperitiv"], "a": 0, "e": "Boisson."}
-- {"id": "f2d-7", "at": "final", "sec": "menu", "t": "mcq", "q": "„Un plat principal” e:", "o": ["felul principal", "desertul", "băutura", "aperitivul"], "a": 0, "e": "Plat."}
-- {"id": "f2d-8", "at": "final", "sec": "menu", "t": "tf", "q": "„Entrée” e feminin: „une entrée”.", "a": true, "e": "Une."}
+- {"id": "f2d-5", "at": "final", "sec": "repas", "t": "tf", "q": "Un goûter poate fi un yaourt cu fructe.", "a": true, "e": "*Le goûter* e o gustare ușoară: un iaurt, un fruct, un biscuit."}
+- {"id": "f2d-6", "at": "final", "sec": "menu", "t": "mcq", "q": "„Une boisson” este:", "o": ["o băutură", "un desert", "un fel principal", "un aperitiv"], "a": 0, "e": "*Une boisson* = o băutură."}
+- {"id": "f2d-7", "at": "final", "sec": "menu", "t": "mcq", "q": "„Un plat principal” e:", "o": ["felul principal", "desertul", "băutura", "aperitivul"], "a": 0, "e": "*Un plat principal* = felul principal."}
+- {"id": "f2d-8", "at": "final", "sec": "menu", "t": "tf", "q": "„Entrée” e feminin: „une entrée”.", "a": true, "e": "*L'entrée* ascunde genul; *une entrée* îl arată: feminin."}

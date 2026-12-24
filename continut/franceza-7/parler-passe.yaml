@@ -81,15 +81,15 @@ linkuri_subsol:
 - ["vacances-campagne.html", "Lecția anterioară: Je repère : Des vacances à la ferme"]
 - ["a-la-campagne.html", "Lecția următoare: À la campagne"]
 intrebari:
-- {"id": "f7b-m1", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Hier” înseamnă:", "o": ["ieri", "mâine", "azi", "alaltăieri"], "a": 0, "e": "Ieri."}
-- {"id": "f7b-m2", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Avant-hier” înseamnă:", "o": ["alaltăieri", "mâine", "ieri", "poimâine"], "a": 0, "e": "Alaltăieri."}
-- {"id": "f7b-m3", "at": "questions", "sec": "questions", "t": "mcq", "q": "„Combien de temps a duré ton séjour ?” cere:", "o": ["durata", "locul", "persoana", "prețul"], "a": 0, "e": "Durata."}
-- {"id": "f7b-m4", "at": "questions", "sec": "questions", "t": "tf", "q": "„Il a fait beau” descrie vremea.", "a": true, "e": "Vremea."}
-- {"id": "f7b-1", "at": "final", "sec": "temps", "t": "mcq", "q": "„L'été dernier” înseamnă:", "o": ["vara trecută", "vara viitoare", "în vară acum", "toată vara"], "a": 0, "e": "Trecută."}
-- {"id": "f7b-2", "at": "final", "sec": "temps", "t": "mcq", "q": "„Il y a deux jours” înseamnă:", "o": ["acum două zile", "peste două zile", "în două zile", "două zile pe an"], "a": 0, "e": "Acum."}
-- {"id": "f7b-3", "at": "final", "sec": "temps", "t": "mcq", "q": "Prima în povestire:", "o": ["d'abord", "enfin", "puis", "après"], "a": 0, "e": "D'abord."}
+- {"id": "f7b-m1", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Hier” înseamnă:", "o": ["ieri", "mâine", "azi", "alaltăieri"], "a": 0, "e": "*Hier* = ieri.", "g": {1: "Mâine e *demain*. *Hier* e în trecut."}}
+- {"id": "f7b-m2", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Avant-hier” înseamnă:", "o": ["alaltăieri", "mâine", "ieri", "poimâine"], "a": 0, "e": "*Avant-hier* = alaltăieri.", "g": {2: "Ieri e *hier*. *Avant* mai merge o zi înapoi.", 3: "Poimâine e *après-demain*. *Hier* e în trecut."}}
+- {"id": "f7b-m3", "at": "questions", "sec": "questions", "t": "mcq", "q": "„Combien de temps a duré ton séjour ?” cere:", "o": ["durata", "locul", "persoana", "prețul"], "a": 0, "e": "*Combien de temps* = cât timp. Răspuns: *Une semaine.*", "g": {1: "Locul se cere cu *Où*. Uită-te la primul cuvânt al întrebării."}}
+- {"id": "f7b-m4", "at": "questions", "sec": "questions", "t": "tf", "q": "„Il a fait beau” descrie vremea.", "a": true, "e": "*Il a fait beau.* = a fost vreme frumoasă."}
+- {"id": "f7b-1", "at": "final", "sec": "temps", "t": "mcq", "q": "„L'été dernier” înseamnă:", "o": ["vara trecută", "vara viitoare", "în vară acum", "toată vara"], "a": 0, "e": "*L'été dernier* = vara trecută.", "g": {1: "Vara viitoare e *l'été prochain*. *Dernier* înseamnă ultimul, cel trecut."}}
+- {"id": "f7b-2", "at": "final", "sec": "temps", "t": "mcq", "q": "„Il y a deux jours” înseamnă:", "o": ["acum două zile", "peste două zile", "în două zile", "două zile pe an"], "a": 0, "e": "*Il y a deux jours* = acum două zile.", "g": {1: "„Peste două zile” e *dans deux jours*. *Il y a* cu o durată merge înapoi în timp."}}
+- {"id": "f7b-3", "at": "final", "sec": "temps", "t": "mcq", "q": "Prima în povestire:", "o": ["d'abord", "enfin", "puis", "après"], "a": 0, "e": "*D'abord* = mai întâi. Urmează *puis*, *après* și *enfin*.", "g": {1: "*Enfin* e la sfârșit: conține *fin*."}}
 - {"id": "f7b-4", "at": "final", "sec": "temps", "t": "match", "q": "Asociază.", "pairs": [["hier", "ieri"], ["avant-hier", "alaltăieri"], ["la semaine passée", "săptămâna trecută"], ["l'été dernier", "vara trecută"]], "e": "Indicatori."}
-- {"id": "f7b-5", "at": "final", "sec": "temps", "t": "tf", "q": "„Enfin” se pune la sfârșitul povestirii.", "a": true, "e": "Sfârșit."}
-- {"id": "f7b-6", "at": "final", "sec": "questions", "t": "mcq", "q": "Cum întrebi cu cine a călătorit?", "o": ["Avec qui as-tu voyagé ?", "Où as-tu voyagé ?", "Quand as-tu voyagé ?", "Comment as-tu voyagé ?"], "a": 0, "e": "Avec qui."}
-- {"id": "f7b-7", "at": "final", "sec": "questions", "t": "mcq", "q": "„Quel temps a-t-il fait ?” cere:", "o": ["vremea", "ora", "prețul", "numele"], "a": 0, "e": "Temps."}
-- {"id": "f7b-8", "at": "final", "sec": "questions", "t": "tf", "q": "„J'ai vu” e la trecut.", "a": true, "e": "Passé composé."}
+- {"id": "f7b-5", "at": "final", "sec": "temps", "t": "tf", "q": "„Enfin” se pune la sfârșitul povestirii.", "a": true, "e": "*Enfin* = la sfârșit, în cele din urmă."}
+- {"id": "f7b-6", "at": "final", "sec": "questions", "t": "mcq", "q": "Cum întrebi cu cine a călătorit?", "o": ["Avec qui as-tu voyagé ?", "Où as-tu voyagé ?", "Quand as-tu voyagé ?", "Comment as-tu voyagé ?"], "a": 0, "e": "*Avec qui* = cu cine. *Avec qui as-tu voyagé ?*"}
+- {"id": "f7b-7", "at": "final", "sec": "questions", "t": "mcq", "q": "„Quel temps a-t-il fait ?” cere:", "o": ["vremea", "ora", "prețul", "numele"], "a": 0, "e": "*Le temps* e aici vremea: *Il a fait beau.*", "g": {1: "Un prieten fals: *le temps* e și timpul, și vremea. *Il fait* arată care dintre ele."}}
+- {"id": "f7b-8", "at": "final", "sec": "questions", "t": "tf", "q": "„J'ai vu” e la trecut.", "a": true, "e": "*J'ai vu* = am văzut. E *passé composé*."}

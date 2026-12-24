@@ -72,15 +72,15 @@ linkuri_subsol:
 - ["verbe-boire.html", "Lecția anterioară: Le présent du verbe « boire »"]
 - ["repas-en-france.html", "Lecția următoare: Je m'informe : Le repas en France"]
 intrebari:
-- {"id": "f2i-m1", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Clara are cursuri între 8 h și 13 h.", "a": true, "e": "8–13."}
-- {"id": "f2i-m2", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Ce sport face Clara?", "o": ["natația", "schiul", "tenisul", "fotbalul"], "a": 0, "e": "Natation."}
-- {"id": "f2i-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "„S'ennuyer” înseamnă:", "o": ["a se plictisi", "a se distra", "a se grăbi", "a se odihni"], "a": 0, "e": "S'ennuyer."}
-- {"id": "f2i-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "Nina își face gesturile anonim.", "a": true, "e": "Personne ne sait."}
-- {"id": "f2i-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Une journée type” este:", "o": ["o zi obișnuită", "o zi liberă", "o sărbătoare", "o excursie"], "a": 0, "e": "Obișnuită."}
-- {"id": "f2i-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Când se antrenează Clara?", "o": ["14 h 30 – 18 h", "6 h", "22 h", "la prânz"], "a": 0, "e": "După-amiază."}
-- {"id": "f2i-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Cine crede în visul ei?", "o": ["familia", "vecinii", "profesorii", "nimeni"], "a": 0, "e": "Ma famille."}
-- {"id": "f2i-4", "at": "final", "sec": "texte-b", "t": "mcq", "q": "„Un voisin” este:", "o": ["un vecin", "un prieten", "un frate", "un profesor"], "a": 0, "e": "Voisin."}
-- {"id": "f2i-5", "at": "final", "sec": "texte-b", "t": "tf", "q": "Nina plantează flori la vecina ei.", "a": true, "e": "Fleurs."}
-- {"id": "f2i-6", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce pune Nina în cutiile poștale?", "o": ["un mesaj drăguț", "bani", "o carte", "un desen"], "a": 0, "e": "Un mot gentil."}
-- {"id": "f2i-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce schimbă gesturile ei?", "o": ["atmosfera din cartier", "clasa", "programul", "vremea"], "a": 0, "e": "Quartier."}
-- {"id": "f2i-8", "at": "final", "sec": "texte-b", "t": "tf", "q": "Părinții Ninei au mult timp liber.", "a": false, "e": "Travaillent beaucoup."}
+- {"id": "f2i-m1", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Clara are cursuri între 8 h și 13 h.", "a": true, "e": "În text: *Elle a cours de 8 h à 13 h.*", "g": "*De 8 h à 13 h* înseamnă de la 8 până la 13."}
+- {"id": "f2i-m2", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Ce sport face Clara?", "o": ["natația", "schiul", "tenisul", "fotbalul"], "a": 0, "e": "În text: *Clara fait de la natation.*"}
+- {"id": "f2i-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "„S'ennuyer” înseamnă:", "o": ["a se plictisi", "a se distra", "a se grăbi", "a se odihni"], "a": 0, "e": "*S'ennuyer* = a se plictisi.", "g": {1: "A se distra e *s'amuser*. *S'ennuyer* e contrariul."}}
+- {"id": "f2i-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "Nina își face gesturile anonim.", "a": true, "e": "*Personne ne sait que c'est elle.* = nimeni nu știe că e ea."}
+- {"id": "f2i-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Une journée type” este:", "o": ["o zi obișnuită", "o zi liberă", "o sărbătoare", "o excursie"], "a": 0, "e": "*Une journée type* = o zi obișnuită."}
+- {"id": "f2i-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Când se antrenează Clara?", "o": ["14 h 30 – 18 h", "6 h", "22 h", "la prânz"], "a": 0, "e": "*Elle s'entraîne à la piscine de 14 h 30 à 18 h.*"}
+- {"id": "f2i-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Cine crede în visul ei?", "o": ["familia", "vecinii", "profesorii", "nimeni"], "a": 0, "e": "*Ma famille croit en mon rêve.* = familia mea crede în visul meu."}
+- {"id": "f2i-4", "at": "final", "sec": "texte-b", "t": "mcq", "q": "„Un voisin” este:", "o": ["un vecin", "un prieten", "un frate", "un profesor"], "a": 0, "e": "*Un voisin* = un vecin."}
+- {"id": "f2i-5", "at": "final", "sec": "texte-b", "t": "tf", "q": "Nina plantează flori la vecina ei.", "a": true, "e": "*Elle plante des fleurs chez sa voisine.*"}
+- {"id": "f2i-6", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce pune Nina în cutiile poștale?", "o": ["un mesaj drăguț", "bani", "o carte", "un desen"], "a": 0, "e": "*Un mot gentil* = un mesaj drăguț, pus în fiecare cutie poștală."}
+- {"id": "f2i-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce schimbă gesturile ei?", "o": ["atmosfera din cartier", "clasa", "programul", "vremea"], "a": 0, "e": "*Ces petits gestes changent l'ambiance du quartier.*"}
+- {"id": "f2i-8", "at": "final", "sec": "texte-b", "t": "tf", "q": "Părinții Ninei au mult timp liber.", "a": false, "e": "În text: *Ses parents travaillent beaucoup.*", "g": "*Ils travaillent beaucoup*: de aceea Nina stă des singură."}
