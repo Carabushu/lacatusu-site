@@ -1,0 +1,159 @@
+slug: statele-moderne
+titlu: "Statele moderne: revoluție și emancipare națională"
+eticheta: "Istorie · Unitatea 4 · Lecția 1 din 5"
+intrebare: "Poate o hartă desenată de câțiva regi să oprească popoarele să-și dorească un stat al lor?"
+intro: "Napoleon a căzut, iar regii învingători s-au adunat la Viena ca să refacă Europa. Dar ideile revoluției nu se mai puteau închide la loc. Vezi ce au hotărât regii, cine li s-a opus și ce state noi au apărut pe hartă."
+durata: cam 25 de minute
+descriere: "Congresul de la Viena, Sfânta Alianță, mișcările de emancipare națională din Europa și America Latină și statele naționale România, Germania și Italia, pentru clasa a VI-a."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O coroană deasupra unei hărți decupate în piese, cu o piesă mutată într-o parte">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M140 90 L150 50 L172 75 L200 40 L228 75 L250 50 L260 90 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M80 130 H200 V200 H80 Z"/>
+  <path d="M200 130 H320 V170 H200 Z"/>
+  <path d="M200 170 H300 V240 H200 Z" transform="translate(30 10)"/>
+  <path d="M80 200 H200 V250 H80 Z"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Pe ce principiu au refăcut regii învingători harta Europei la Viena, în 1815?"
+  variante: "a) pe dorința popoarelor de a-și alege statul · b) pe interesele dinastiilor și pe un raport de forțe între marile puteri · c) pe republica și drepturile omului"
+  raspuns: |
+    **b)** Regii au vrut să restaureze vechea ordine: monarhii legitime și puteri care să se țină una pe alta în frâu. Popoarele nu au fost întrebate, iar tocmai de aceea au început să ceară.
+laborator_start: "nu"
+sectiuni:
+- id: viena
+  titlu: "Congresul de la Viena și Sfânta Alianță"
+  toc: Viena
+  md: |
+    După înfrângerea lui Napoleon, marile puteri învingătoare, **Anglia, Austria, Rusia** și **Prusia**, s-au întâlnit la **Congresul de la Viena** (1814–1815). Au refăcut harta Europei după două idei:
+
+    :::cards
+    **Echilibrul european** nicio putere să nu devină din nou atât de puternică încât să domine continentul.
+    **Legitimitatea dinastică** pe tronuri revin dinastiile care conduseseră înainte de revoluție.
+    :::
+
+    Țările conservatoare voiau **restaurația**, adică întoarcerea la vechile regimuri absolutiste. Frontierele s-au tras după interesele învingătorilor:
+
+    - **Franța** a fost redusă la granițele din 1792.
+    - S-a creat **Confederația Germană**, cu 34 de state și 4 orașe libere (Lübeck, Frankfurt, Bremen și Hamburg).
+    - **Austria** a primit teritorii în Peninsula Italică, iar **Rusia** și **Prusia** au anexat teritorii noi.
+
+    Ca să păstreze noua ordine, învingătorii au format **Sfânta Alianță**. Statele membre se sprijineau între ele și puteau interveni împotriva mișcărilor revoluționare, liberale și naționale.
+
+    Conservatorii aveau doi dușmani. **Liberalii** voiau instituții alese și legi pentru toți. **Patrioții**, inspirați de revoluția franceză, voiau ca fiecare popor să aibă dreptul de a hotărî singur și de a forma o **națiune**.
+
+    :::rezolvat Exemplu rezolvat: cât a ținut „liniștea” impusă la Viena
+    **Cerința:** Congresul de la Viena s-a încheiat în 1815, iar Primăvara popoarelor a fost în 1848. Câți ani au trecut?
+    - Anul mai nou: 1848.
+    - Anul mai vechi: 1815.
+    - Scazi: 1848 − 1815 = 33.
+    - Răspuns: 33 de ani.
+    :::
+
+    :::randul Rândul tău: de la Viena la unificarea Germaniei
+    Primăvara popoarelor a fost în 1848, iar Germania s-a unificat în 1871. Câți ani au trecut între cele două evenimente?
+    raspuns: 23 | ani
+    indiciu: Scazi anul mai vechi din anul mai nou.
+    rezolvare: 1871 − 1848 = **23 de ani**.
+    :::
+
+    :::test
+    **Manualul scrie** că Sfânta Alianță a fost formată de puterile învingătoare. Pentru test, scrie ce cere manualul.
+    ---
+    **Ce știu istoricii azi:** Sfânta Alianță (septembrie 1815) a fost semnată de **Rusia, Austria și Prusia**. Marea Britanie nu a intrat în ea. Cei trei suverani au fost țarul **Alexandru I**, împăratul **Francisc I** și regele **Frederic Wilhelm al III-lea** al Prusiei (în manual, sub poză, e scris greșit „Wilhelm al II-lea”).
+    :::
+
+    :::curios Pentru curioși: Elveția neutră
+    La Viena, în 1815, a fost recunoscută și **neutralitatea Elveției**, adică hotărârea ei de a nu lua parte la războaiele altor state.
+    :::
+- id: emancipare
+  titlu: "Popoarele cer libertate (1815–1848)"
+  toc: Emancipare
+  md: |
+    Sfânta Alianță nu și-a atins scopul. Între 1815 și 1848 au izbucnit mișcări prin care popoarele voiau **emancipare națională**, adică eliberarea de sub dominația străină, și drepturi politice.
+
+    :::cards
+    **Grecia** grecii, conduși de societatea **Eteria**, s-au ridicat împotriva Imperiului Otoman (1821). Manualul leagă independența de **Tratatul de la Adrianopol (1829)**.
+    **Belgia** s-a desprins de **Olanda** și a format un stat separat (1830).
+    **Franța** în 1830 a fost înlăturată dinastia de **Bourbon**.
+    **America Latină** fostele colonii spaniole și portugheze au devenit state: **Argentina** (independență proclamată la 9 iulie 1816), Brazilia, Bolivia, Mexic.
+    :::
+
+    Cel mai important conducător al luptei de eliberare din America Latină a fost **Simón Bolívar**. Numele lui l-a primit statul **Bolivia**.
+
+    :::ordine Pune în ordine mișcările de emancipare
+    intrebare: Care e ordinea corectă, de la cea mai veche la cea mai nouă?
+    - Congresul de la Viena reface harta Europei | Marile puteri refac ordinea veche. | 1815
+    - Argentina își proclamă independența | Față de Spania. | 1816
+    - Grecii se ridică împotriva otomanilor | Începe lupta Eteriei. | 1821
+    - Belgia se desprinde de Olanda | Apare un stat separat. | 1830
+    - Revoluțiile cuprind aproape toată Europa | Primăvara popoarelor. | 1848
+    :::
+
+    :::test
+    **Manualul scrie** că Grecia a devenit independentă prin Tratatul de la Adrianopol din 1829. La test, scrie 1829.
+    ---
+    **Ce știu istoricii azi:** tratatul din 1829 a încheiat războiul dintre ruși și otomani și a deschis drumul spre libertate. Marile puteri au recunoscut independența Greciei în 1830, la Londra.
+    :::
+
+- id: state
+  titlu: "Trei state naționale noi"
+  toc: State noi
+  md: |
+    Mișcările din **1848** au atins punctul culminant: revoluții în aproape toată Europa, numite **Primăvara popoarelor**. Au fost înfrânte, dar ideile lor au rămas. În a doua jumătate a secolului al XIX-lea au apărut pe hartă trei **state naționale**:
+
+    :::cards
+    **România** prin dubla alegere a lui **Alexandru Ioan Cuza**, la 5 și 24 ianuarie **1859**, Moldova s-a unit cu Țara Românească.
+    **Germania** s-a unificat în jurul **Prusiei**, în **1871**, după trei războaie. Rol important: cancelarul **Otto von Bismarck**.
+    **Italia** s-a format în jurul **Regatului Piemontului și Sardiniei**. S-au remarcat regele **Victor Emanuel al II-lea**, primul ministru **Camillo Cavour** și **Giuseppe Garibaldi**. Regatul Italiei a fost proclamat în 1861.
+    :::
+
+    Un **stat național** adună oameni cu aceeași limbă și cultură. Existau însă și **state multinaționale**, formate din mai multe națiuni: **Imperiul Austro-Ungar**, **Imperiul Otoman** și **Imperiul Rus**. Și acolo spiritul național a crescut, iar în cele din urmă a dus la dispariția acestor imperii.
+
+    De aceea secolul al XIX-lea se numește **secolul națiunilor** sau al naționalităților.
+
+    :::curios Pentru curioși: Garibaldi
+    Garibaldi a condus în 1860 expediția voluntarilor „cămășilor roșii”, care a cucerit sudul Italiei și l-a alăturat regatului lui Victor Emanuel al II-lea.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Congresul de la Viena** (1814–1815): marile puteri au refăcut harta după **echilibrul european** și **legitimitatea dinastică**."
+- "**Sfânta Alianță** sprijinea regimurile conservatoare și intervenea împotriva mișcărilor **liberale** și **naționale**."
+- "Între 1815 și 1848: **Grecia**, **Belgia**, **America Latină** (conducător: **Simón Bolívar**); apogeul: **1848**, **Primăvara popoarelor**."
+- "Trei state naționale noi: **România** (1859), **Germania** (1871), **Italia**."
+- "Imperii multinaționale: **Austro-Ungar**, **Otoman**, **Rus**; secolul al XIX-lea = **secolul națiunilor**."
+greseli:
+- ["Congresul de la Viena a recunoscut dreptul popoarelor de a-și alege statul.", "La Viena, marile puteri au tras granițele după interesele lor, nu după dorința popoarelor."]
+- ["Sfânta Alianță a sprijinit mișcările naționale.", "Sfânta Alianță a intervenit împotriva mișcărilor liberale și naționale."]
+- ["Germania s-a unificat în jurul Piemontului.", "Germania s-a unificat în jurul Prusiei; în jurul Piemontului s-a format Italia."]
+glosar:
+- [Congresul de la Viena, "întâlnirea marilor puteri din 1814–1815 care a refăcut harta Europei după Napoleon"]
+- [echilibru european, "principiul ca nicio putere să nu domine singură continentul"]
+- [legitimitate dinastică, "principiul că tronul se întoarce dinastiilor dinaintea revoluției"]
+- [restaurație, "revenirea la vechile regimuri absolutiste"]
+- [Sfânta Alianță, "alianța Rusiei, Austriei și Prusiei împotriva mișcărilor revoluționare"]
+- [emancipare națională, "eliberarea unui popor de sub dominația străină"]
+- [stat multinațional, "stat format din mai multe națiuni"]
+- [statu-quo, "starea de fapt la un moment dat, privind frontierele"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 4, lecția „Statele moderne: revoluție și emancipare națională”."
+- "[Congress of Vienna](https://en.wikipedia.org/wiki/Congress_of_Vienna) (Wikipedia): 1814–1815, principiile Congresului."
+- "[Holy Alliance](https://en.wikipedia.org/wiki/Holy_Alliance) (Wikipedia): semnatarii Sfintei Alianțe."
+- "[German Confederation](https://en.wikipedia.org/wiki/German_Confederation) (Wikipedia): Confederația Germană din 1815."
+- "[Greek War of Independence](https://en.wikipedia.org/wiki/Greek_War_of_Independence) (Wikipedia): Adrianopol 1829, recunoașterea din 1830."
+- "[Unification of Italy](https://en.wikipedia.org/wiki/Italian_unification) (Wikipedia): Regatul Italiei, 1861."
+linkuri_subsol:
+- [primavara-popoarelor.html, "Lecția următoare: Primăvara popoarelor, 1848 în Europa"]
+intrebari:
+- {id: "h64a-m1", at: "viena", sec: "viena", t: "mcq", q: "Ce a urmărit restaurația, după Congresul de la Viena?", o: ["să readucă vechile regimuri absolutiste", "să dea fiecărui popor dreptul la propriul stat", "să introducă republici și constituții în toată Europa"], a: 0, e: "Țările conservatoare voiau revenirea la vechile regimuri.", g: {1: "Dreptul popoarelor la un stat propriu e ideea mișcărilor naționale, pe care Viena a combătut-o."}}
+- {id: "h64a-m2", at: emancipare, sec: emancipare, t: tf, q: "Simón Bolívar a fost cel mai important conducător al luptei de eliberare din America Latină.", a: true, e: "Numele lui îl poartă statul Bolivia."}
+- {id: "h64a-m3", at: "state", sec: "state", t: "mcq", q: "În jurul cărui regat s-a format Italia?", o: ["Regatul Prusiei, cel care a unit Germania", "Regatul Piemontului și Sardiniei", "Imperiul Austriac al Habsburgilor"], a: 1, e: "Victor Emanuel al II-lea, Cavour și Garibaldi au condus unificarea.", g: {0: "Prusia a unificat Germania, nu Italia.", 2: "Austria stăpânea teritorii italiene și se opunea unificării."}}
+- {id: "h64a-1", at: final, sec: viena, t: match, q: "Potrivește ideea cu explicația ei.", pairs: [["echilibrul european", "nicio putere să nu domine singură continentul"], ["legitimitatea dinastică", "tronurile se întorc dinastiilor de dinainte de revoluție"], ["restaurația", "întoarcerea la vechile regimuri absolutiste"], ["statu-quo-ul", "starea de fapt privind frontierele"]], e: "Patru termeni ai Congresului de la Viena."}
+- {id: "h64a-2", at: "final", sec: "viena", t: "mcq", q: "Cu ce scop au format învingătorii Sfânta Alianță?", o: ["să apere mișcările naționale ale popoarelor europene", "să promoveze liberalismul politic în toată Europa", "să intervină împotriva mișcărilor revoluționare și naționale", "să împartă America Latină între puterile membre"], a: 2, e: "Alianța voia să păstreze ordinea stabilită la Viena.", g: {0: "Alianța le combătea, nu le apăra.", 1: "Liberalii erau chiar printre dușmanii ei."}}
+- {id: "h64a-3", at: final, sec: emancipare, t: tf, q: "Belgia s-a desprins de Olanda și a format un stat separat.", a: true, e: "Mișcarea din 1830 a dus la un stat belgian separat."}
+- {id: "h64a-4", at: "final", sec: "emancipare", t: "mcq", q: "Care stat din America Latină are numele unui conducător al luptei de eliberare?", o: ["Argentina", "Brazilia", "Mexic", "Bolivia"], a: 3, e: "Bolivia vine de la Simón Bolívar.", g: {0: "Argentina și-a proclamat independența în 1816, dar numele nu vine de la un conducător."}}
+- {id: "h64a-5", at: final, sec: state, t: fill, q: "Germania s-a unificat în jurul ___, în anul ___, iar Italia în jurul Piemontului și Sardiniei.", a: ["Prusiei", "1871"], o: ["Prusiei", "1871", "Austriei", "1859"], e: "Prusia a condus unificarea Germaniei în 1871; 1859 e anul Unirii Principatelor."}
+- {id: "h64a-6", at: final, sec: state, t: tf, q: "Imperiul Otoman era un stat național, format dintr-un singur popor.", a: false, e: "Fals: Imperiul Otoman era un stat multinațional, ca Austro-Ungaria și Rusia.", g: "Un imperiu cu multe popoare nu e stat național, chiar dacă are un singur conducător."}
+- {id: "h64a-7", at: final, sec: viena, t: num, q: "Congresul de la Viena s-a încheiat în 1815, iar Italia a fost proclamată regat în 1861. Câți ani au trecut între cele două evenimente?", a: 46, e: "1861 − 1815 = 46 de ani.", g: {47: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3676: "Ai adunat anii în loc să scazi."}}

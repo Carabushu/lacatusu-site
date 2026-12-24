@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: Epoca victoriană și La Belle Époque</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="vi"><b>Regina Victoria</b><span class="hj">1837–1901</span></button><button type="button" class="chip" data-k="ma"><b>Marconi</b><span class="hj">telegraf fără fir</span></button><button type="button" class="chip" data-k="be"><b>Bell</b><span class="hj">telefon</span></button><button type="button" class="chip" data-k="ed"><b>Edison</b><span class="hj">bec electric</span></button><button type="button" class="chip" data-k="db"><b>Daimler și Benz</b><span class="hj">automobil</span></button><button type="button" class="chip" data-k="wr"><b>Frații Wright</b><span class="hj">avion</span></button><button type="button" class="chip" data-k="lu"><b>Frații Lumière</b><span class="hj">cinema</span></button><button type="button" class="chip" data-k="pa"><b>Louis Pasteur</b><span class="hj">medicină</span></button><button type="button" class="chip" data-k="rx"><b>Wilhelm Röntgen</b><span class="hj">razele X</span></button><button type="button" class="chip" data-k="ei"><b>Turnul Eiffel</b><span class="hj">1887–1889</span></button><button type="button" class="chip" data-k="bb"><b>La Belle Époque</b><span class="hj">1871–1914</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din 1837–1914.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"vi": ["Regina Victoria", "A domnit 64 de ani; epoca victoriană îi poartă numele."], "ma": ["Marconi", "Inventatorul telegrafului fără fir."], "be": ["Bell", "Inventatorul telefonului."], "ed": ["Edison", "Inventatorul becului electric."], "db": ["Daimler și Benz", "Au contribuit la realizarea automobilului."], "wr": ["Frații Wright", "Inventatorii avionului."], "lu": ["Frații Lumière", "Inventatorii cinematografului; prima proiecție: 28 decembrie 1895."], "pa": ["Louis Pasteur", "Vaccinul antirabic și pasteurizarea."], "rx": ["Wilhelm Röntgen", "Descoperitorul razelor X, folosite la radiografii."], "ei": ["Turnul Eiffel", "Simbol al Parisului, ridicat în 1887–1889."], "bb": ["La Belle Époque", "Epoca frumoasă dinainte de Primul Război Mondial."]}, Q0 = [{"p": "Atinge inventatorul <b>telefonului</b>.", "k": ["be"], "e": "Alexander Graham Bell."}, {"p": "Atinge inventatorii <b>cinematografului</b>.", "k": ["lu"], "e": "Frații Lumière."}, {"p": "Atinge inventatorul <b>becului electric</b>.", "k": ["ed"], "e": "Thomas Edison."}, {"p": "Atinge savantul care a descoperit <b>razele X</b>.", "k": ["rx"], "e": "Wilhelm Röntgen."}, {"p": "Atinge perioada 1871–1914.", "k": ["bb"], "e": "La Belle Époque."}, {"p": "Atinge <b>două</b> invenții legate de transport.", "k": ["db", "wr"], "e": "Automobilul (Daimler și Benz) și avionul (frații Wright)."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

@@ -1,0 +1,133 @@
+slug: recapitulare-u4-6
+titlu: "Recapitulare: Secolul naționalităților"
+eticheta: "Istorie · Unitatea 4 · Recapitulare"
+intrebare: "Ce leagă o hartă refăcută de regi, un steag pe baricadă, o sală cu oglinzi și un bec electric?"
+intro: "Treci repede prin tot secolul al XIX-lea: Viena, revoluțiile din 1848, Unirea Principatelor, Germania lui Bismarck și epoca inventatorilor. La final poți încerca testele cu notă."
+durata: cam 25 de minute
+descriere: "Recapitulare pentru clasa a VI-a, Secolul naționalităților: Congresul de la Viena, 1848, Unirea Principatelor, România modernă, unificarea Germaniei, Epoca victoriană și La Belle Époque."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O axă a timpului cu patru puncte: o coroană, un steag, o sală cu oglinzi și un bec">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30 220 H370"/>
+  <circle cx="80" cy="220" r="8" fill="#fff"/><circle cx="160" cy="220" r="8" fill="#fff"/><circle cx="240" cy="220" r="8" fill="#fff"/><circle cx="320" cy="220" r="8" fill="#fff"/>
+  <path d="M55 190 L60 150 L72 175 L80 145 L88 175 L100 150 L105 190 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M160 190 V130 M160 135 H200 V165 H160"/>
+  <path d="M215 190 V140 H265 V190 M225 150 H255 M225 165 H255"/>
+  <path d="M320 190 V170 M300 170 Q300 130 320 130 Q340 130 340 170 Z"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste evenimente s-a petrecut cel mai târziu?"
+  variante: "a) unificarea Germaniei · b) Unirea Principatelor · c) Primăvara popoarelor"
+  raspuns: |
+    **a) unificarea Germaniei** (1871). Primăvara popoarelor a fost în 1848, iar Unirea Principatelor în 1859.
+laborator_start: "nu"
+sectiuni:
+- id: axa
+  titlu: "Axa timpului"
+  toc: Datele
+  md: |
+    :::cards
+    **1815** Congresul de la Viena; Sfânta Alianță.
+    **1821–1830** Grecia, Belgia: mișcări de emancipare; America Latină.
+    **1848** Primăvara popoarelor.
+    **1856** Congresul de la Paris; **1858** Convenția de la Paris.
+    **1859** Unirea Principatelor (dubla alegere a lui Cuza).
+    **1866** Carol I; prima Constituție.
+    **1871** Unificarea Germaniei.
+    **1877–1878** Independența României; **1881** regat.
+    **1837–1901** domnia reginei Victoria; **1871–1914** La Belle Époque.
+    :::
+
+    :::ordine Pune faptele în ordine cronologică
+    intrebare: Care e ordinea corectă, de la cel mai vechi la cel mai nou?
+    - Congresul de la Viena | Marile puteri refac harta Europei. | 1815
+    - Primăvara popoarelor | Revoluții în aproape toată Europa. | 1848
+    - Dubla alegere a lui Cuza | Unirea Principatelor. | 1859
+    - Proclamarea Imperiului German | Wilhelm I, la Versailles. | 1871
+    - Independența României | Proclamată în războiul ruso-otoman. | 1877
+    :::
+
+    :::rezolvat Exemplu rezolvat: secolul unui eveniment
+    **Cerința:** Marchează secolul în care a avut loc Unirea Principatelor (1859).
+    - Anul 1859 se află între 1801 și 1900.
+    - Anii 1801–1900 formează secolul al XIX-lea.
+    - Răspuns: **secolul al XIX-lea**.
+    :::
+
+    :::randul Rândul tău: de la Unire la Imperiul German
+    Unirea Principatelor a fost în 1859, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut între cele două evenimente?
+    raspuns: 12 | ani
+    indiciu: Scazi anul mai vechi din anul mai nou.
+    rezolvare: 1871 − 1859 = **12 ani**.
+    :::
+- id: state
+  titlu: "România și Germania: asemănări și deosebiri"
+  toc: Comparație
+  md: |
+    Ambele state au apărut prin **emancipare națională** și sunt **state naționale**. Drumurile au fost diferite: România s-a unit prin alegeri și diplomație (Adunări ad-hoc, dubla alegere), Germania prin războaie.
+
+    :::sortare România, Germania sau ambele?
+    cutii: România | Germania | Ambele
+    runda: 12
+    - Adunările ad-hoc | 1 | Au exprimat opinia românilor despre unire (1857).
+    - dubla alegere | 1 | Cuza ales la 5 și 24 ianuarie 1859.
+    - Alexandru Ioan Cuza | 1 | Domnul Unirii.
+    - Convenția de la Paris | 1 | Marile puteri stabilesc organizarea Principatelor (1858).
+    - prin fier și sânge | 2 | Expresia lui Bismarck pentru unificare.
+    - Otto von Bismarck | 2 | „Cancelarul de fier”.
+    - războaie cu Danemarca, Austria și Franța | 2 | Cele trei campanii ale Prusiei.
+    - Wilhelm I | 2 | Rege al Prusiei, proclamat împărat în 1871.
+    - emancipare națională | 3 | Eliberare de dominația străină.
+    - stat național | 3 | Oameni cu aceeași limbă și cultură.
+    - a doua jumătate a secolului al XIX-lea | 3 | Epoca în care apar ambele state.
+    :::
+- id: oameni
+  titlu: "Personalități și invenții"
+  toc: Personalități
+  md: |
+    :::cards
+    **Politică** Bolívar, Cuza, Carol I, Bismarck, Wilhelm I, Victor Emanuel al II-lea, Cavour, Garibaldi, Mazzini.
+    **Revoluția pașoptistă** Bălcescu, Ghica, Kogălniceanu, Șaguna, Avram Iancu.
+    **Invenții** Bell (telefon), Marconi (telegraf fără fir), Edison (bec), Daimler și Benz (automobil), frații Wright (avion), frații Lumière (cinema).
+    **Știință** Pasteur (vaccin antirabic), Röntgen (raze X).
+    :::
+
+    :::test
+    **Cum arată testul:** de obicei ți se cere să **așezi evenimente în ordine cronologică**, să alegi răspunsul corect, să **completezi spații libere**, să **asociezi** personalitatea cu fapta ei și să scrii un **text de 100–150 de cuvinte** cu termeni dați (ex. telefon, cinematograf, iluminat public, Turnul Eiffel, Louis Pasteur).
+    ---
+    **Încearcă:** după recapitulare, fă testele cu notă din această unitate.
+    :::
+pe_scurt:
+- "**1815**, **Congresul de la Viena**: echilibru european și legitimitate; **Sfânta Alianță** împotriva mișcărilor naționale."
+- "**1848**, **Primăvara popoarelor**; în spațiul românesc: **Islaz**, **Iași**, **Blaj**, **Frăția**."
+- "**1859**: **Unirea Principatelor** (dubla alegere a lui **Cuza**); **1866**: **Carol I**; **1877–1878**: **independența**; **1881**: **regat**."
+- "**1871**: **Germania** unificată în jurul **Prusiei** (**Bismarck**, **Versailles**); **Italia** în jurul **Piemontului**."
+- "**Epoca victoriană** (1837–1901) și **La Belle Époque** (1871–1914): invenții (telefon, bec, cinema), **Pasteur**, **Turnul Eiffel**."
+greseli:
+- ["Unirea Principatelor a avut loc în 1848.", "Unirea Principatelor a fost în 1859; 1848 e Primăvara popoarelor."]
+- ["Germania s-a unificat prin alegeri, ca România.", "Germania s-a unificat prin trei războaie; România prin dubla alegere a lui Cuza."]
+- ["Telefonul a fost inventat de frații Lumière.", "Telefonul e invenția lui Bell; frații Lumière au inventat cinematograful."]
+glosar:
+- [secolul națiunilor, "numele secolului al XIX-lea, când popoarele luptă pentru state naționale"]
+- [stat național, "stat care adună oameni cu aceeași limbă și cultură"]
+- [dubla alegere, "alegerea lui Cuza în ambele Principate, în 1859"]
+- [Primăvara popoarelor, "numele revoluțiilor din 1848"]
+- [La Belle Époque, "perioada 1871–1914"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 4, „Recapitulare” și „Evaluare”."
+- "Lecțiile din această unitate (cu sursele lor): Statele moderne, Primăvara popoarelor, Românii și modernitatea, Formarea statelor naționale: Germania, Epoca victoriană. La Belle Époque."
+linkuri_subsol:
+- [epoca-victoriana.html, "Lecția anterioară: Epoca victoriană. La Belle Époque"]
+- [teste-u4.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "h64z-m1", at: "axa", sec: "axa", t: "mcq", q: "În ce an a fost dubla alegere a lui Cuza?", o: ["1859", "1848", "1866"], a: 0, e: "Moldova și Țara Românească s-au unit în 1859.", g: {1: "1848 e anul Primăverii popoarelor.", 2: "1866 e anul sosirii lui Carol I."}}
+- {id: "h64z-m2", at: state, sec: state, t: tf, q: "Germania s-a unificat în jurul Prusiei.", a: true, e: "Prin trei războaie conduse de Bismarck."}
+- {id: "h64z-m3", at: "oameni", sec: "oameni", t: "mcq", q: "Cine a inventat cinematograful?", o: ["frații Wright, constructorii avionului", "frații Lumière", "Thomas Edison, inventatorul becului"], a: 1, e: "Prima proiecție a fost în 1895, la Paris.", g: {0: "Frații Wright au inventat avionul.", 2: "Edison a inventat becul electric."}}
+- {id: "h64z-1", at: final, sec: axa, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1815", "Congresul de la Viena"], ["1848", "Primăvara popoarelor"], ["1859", "Unirea Principatelor"], ["1871", "proclamarea Imperiului German"]], e: "Patru date-cheie ale unității."}
+- {id: "h64z-2", at: final, sec: oameni, t: match, q: "Potrivește personalitatea cu fapta ei.", pairs: [["Otto von Bismarck", "unificarea Germaniei"], ["Simón Bolívar", "eliberarea coloniilor din America Latină"], ["Louis Pasteur", "vaccinul antirabic"], ["Carol I", "primul rege al României"]], e: "Patru personalități ale secolului al XIX-lea."}
+- {id: "h64z-3", at: "final", sec: "state", t: "mcq", q: "Care dintre acestea e specific unificării României, nu și celei a Germaniei?", o: ["războaiele cu Danemarca, Austria și Franța", "dubla alegere a unui domn", "încoronarea la Versailles", "expresia „prin fier și sânge”"], a: 1, e: "Dubla alegere a lui Cuza a unit Moldova cu Țara Românească.", g: {0: "Cele trei războaie țin de Germania.", 3: "Expresia îi aparține lui Bismarck."}}
+- {id: "h64z-4", at: final, sec: axa, t: fill, q: "Secolul al XIX-lea se numește secolul ___, iar în 1848 a fost ___.", a: ["națiunilor", "Primăvara popoarelor"], o: ["națiunilor", "Primăvara popoarelor", "Luminilor", "Revoluția industrială"], e: "Secolul națiunilor; 1848, Primăvara popoarelor."}
+- {id: "h64z-5", at: final, sec: axa, t: tf, q: "România a devenit regat în 1881.", a: true, e: "Carol I a fost primul rege."}
+- {id: "h64z-6", at: final, sec: axa, t: num, q: "Independența României a fost proclamată în 1877, iar La Belle Époque s-a încheiat în 1914. Câți ani au trecut între cele două date?", a: 37, e: "1914 − 1877 = 37 de ani.", g: {38: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3791: "Ai adunat anii în loc să scazi."}}
+- {id: "h64z-7", at: "final", sec: "oameni", t: "mcq", q: "Ce a descoperit Wilhelm Röntgen?", o: ["razele X, folosite la radiografii", "vaccinul antirabic, cu care a salvat oameni", "telefonul, pentru comunicarea la distanță", "becul electric, pentru iluminatul public"], a: 0, e: "Cu razele X se fac radiografii.", g: {1: "Vaccinul antirabic e al lui Pasteur.", 2: "Telefonul e al lui Bell."}}

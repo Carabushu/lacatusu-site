@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: Statele moderne</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="vi"><b>Congresul de la Viena</b><span class="hj">1815</span></button><button type="button" class="chip" data-k="sa"><b>Sfânta Alianță</b><span class="hj">1815</span></button><button type="button" class="chip" data-k="cg"><b>Confederația Germană</b><span class="hj">1815</span></button><button type="button" class="chip" data-k="et"><b>Eteria</b><span class="hj">1821</span></button><button type="button" class="chip" data-k="be"><b>Belgia</b><span class="hj">1830</span></button><button type="button" class="chip" data-k="sb"><b>Simón Bolívar</b><span class="hj">America Latină</span></button><button type="button" class="chip" data-k="pp"><b>Primăvara popoarelor</b><span class="hj">1848</span></button><button type="button" class="chip" data-k="ro"><b>România</b><span class="hj">1859</span></button><button type="button" class="chip" data-k="ge"><b>Germania</b><span class="hj">1871</span></button><button type="button" class="chip" data-k="it"><b>Italia</b><span class="hj">Piemont</span></button><button type="button" class="chip" data-k="au"><b>Imperiul Austro-Ungar</b><span class="hj">multinațional</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din 1815–1871.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"vi": ["Congresul de la Viena", "Marile puteri refac harta după echilibru și legitimitate."], "sa": ["Sfânta Alianță", "Rusia, Austria și Prusia; intervine împotriva mișcărilor revoluționare."], "cg": ["Confederația Germană", "34 de state și 4 orașe libere."], "et": ["Eteria", "Societatea care a condus lupta grecilor pentru independență."], "be": ["Belgia", "S-a desprins de Olanda."], "sb": ["Simón Bolívar", "Cel mai important conducător al eliberării coloniilor spaniole."], "pp": ["Primăvara popoarelor", "Revoluții în aproape toată Europa."], "ro": ["România", "Dubla alegere a lui Cuza."], "ge": ["Germania", "Unificată în jurul Prusiei."], "it": ["Italia", "Formată în jurul Piemontului și Sardiniei."], "au": ["Imperiul Austro-Ungar", "Stat format din mai multe națiuni."]}, Q0 = [{"p": "Atinge <b>alianța</b> care intervenea împotriva mișcărilor revoluționare.", "k": ["sa"], "e": "Sfânta Alianță."}, {"p": "Atinge societatea care a condus lupta grecilor.", "k": ["et"], "e": "Eteria."}, {"p": "Atinge statul care s-a desprins de <b>Olanda</b>.", "k": ["be"], "e": "Belgia."}, {"p": "Atinge anul-simbol al <b>Primăverii popoarelor</b> (evenimentul).", "k": ["pp"], "e": "1848."}, {"p": "Atinge <b>două</b> state naționale apărute prin unificare în jurul unui regat.", "k": ["ge", "it"], "e": "Germania (Prusia) și Italia (Piemont)."}, {"p": "Atinge un exemplu de <b>stat multinațional</b>.", "k": ["au"], "e": "Imperiul Austro-Ungar."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

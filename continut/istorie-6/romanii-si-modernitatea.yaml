@@ -1,0 +1,142 @@
+slug: romanii-si-modernitatea
+titlu: "Românii și modernitatea: de la Unirea din 1859 la regat"
+eticheta: "Istorie · Unitatea 4 · Lecția 3 din 5"
+intrebare: "Cum a ajuns România să aibă un singur domn, apoi un rege venit de departe?"
+intro: "În câteva decenii, două țări mici și dependente s-au unit, și-au făcut legi noi, au primit un prinț străin și au devenit regat. Afli cum au reușit și ce a schimbat fiecare pas în viața oamenilor."
+durata: cam 30 de minute
+descriere: "Unirea Principatelor din 1859, reformele lui Alexandru Ioan Cuza, Carol I, Constituția din 1866, independența și regatul, pentru clasa a VI-a."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Două mici steaguri care se unesc într-unul, cu o coroană deasupra și un pod în depărtare">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 230 V120 M120 125 H170 V160 H120"/>
+  <path d="M230 230 V120 M230 125 H280 V160 H230"/>
+  <path d="M150 90 L158 60 L175 78 L200 50 L225 78 L242 60 L250 90 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M40 255 H360 M70 255 Q120 215 170 255 M230 255 Q280 215 330 255"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "În ce an a proclamat România independența, în timpul unui război împotriva Imperiului Otoman?"
+  variante: "a) 1877 · b) 1866 · c) 1881"
+  raspuns: |
+    **a) 1877.** Independența a fost proclamată în timpul războiului ruso-otoman din 1877–1878 și recunoscută în 1878 prin Tratatul de la Berlin. Anul 1866 e anul sosirii lui Carol I, iar 1881 e anul regatului.
+laborator_start: "nu"
+sectiuni:
+- id: unirea
+  titlu: "Unirea Principatelor (1859)"
+  toc: Unirea
+  md: |
+    Revoluția de la 1848 a arătat Europei dorința de unire a românilor din cele două **Principate**, Moldova și Țara Românească. Liderii revoluției, obligați să fugă în exil, au făcut cunoscute în vestul Europei obiectivele naționale.
+
+    Contextul favorabil a apărut la sfârșitul **Războiului Crimeii** (1853–1856). La **Congresul de pace de la Paris** (1856), protectoratul rusesc asupra Principatelor a fost înlocuit cu **garanția colectivă** a celor 7 mari puteri: Franța, Anglia, Rusia, Imperiul Habsburgic, Prusia, Sardinia și Imperiul Otoman (putere suzerană).
+
+    :::chain
+    **1857** Adunările ad-hoc exprimă dorința românilor
+    **1858** Convenția de la Paris stabilește organizarea Principatelor
+    **1859** dubla alegere a lui Cuza
+    :::
+
+    **Adunările ad-hoc** (1857) trebuiau să exprime părerea românilor despre unire. Ele au cerut **unirea** și conducerea statului de către un **prinț străin**. În **1858**, marile puteri au adoptat **Convenția de la Paris**, cu organizarea viitoare a Principatelor. La **5 și 24 ianuarie 1859**, adunările elective din cele două Principate l-au ales domn pe **Alexandru Ioan Cuza**. Europa a fost pusă în fața **faptului împlinit** și a trebuit să accepte unirea Moldovei cu Țara Românească.
+
+    :::rezolvat Exemplu rezolvat: zilele dintre cele două alegeri
+    **Cerința:** Cuza a fost ales în Moldova la 5 ianuarie 1859 și în Țara Românească la 24 ianuarie 1859. Câte zile au trecut între alegeri?
+    - Ziua mai nouă: 24 ianuarie.
+    - Ziua mai veche: 5 ianuarie.
+    - Scazi: 24 − 5 = 19.
+    - Răspuns: 19 zile.
+    :::
+
+    :::randul Rândul tău: de la Paris la dubla alegere
+    Congresul de la Paris a fost în 1856, iar dubla alegere a lui Cuza în 1859. Câți ani au trecut între cele două evenimente?
+    raspuns: 3 | ani
+    indiciu: Scazi anul mai vechi din anul mai nou.
+    rezolvare: 1859 − 1856 = **3 ani**.
+    :::
+- id: cuza
+  titlu: "Cuza și modernizarea statului"
+  toc: Cuza
+  md: |
+    În ianuarie 1859, **Mihail Kogălniceanu** i-a cerut noului domn: „la legi noi oameni noi”, o domnie de pace și de dreptate, în care **legea să înlocuiască arbitrarul**. Cuza a început reforme care au modernizat statul:
+
+    :::cards
+    **Reforma agrară** **Legea rurală** (1864) a recunoscut țăranilor drepturi depline de proprietate asupra pământului lor și a interzis claca, dijma și alte obligații în muncă față de proprietar.
+    **Reforma învățământului** a creat școli și a extins învățământul.
+    **Coduri de legi** în 1864 au fost adoptate Codul civil și Codul penal, inspirate de legislația franceză (Codul lui Napoleon). Codul penal pedepsea, de exemplu, funcționarii care luau mită.
+    :::
+
+    :::test
+    **Manualul spune** că legea rurală a recunoscut proprietatea clăcașilor. La test, scrie asta.
+    ---
+    **Ce știu istoricii azi:** legea a dat pământ clăcașilor, dar loturile erau mici, iar unii țărani (de exemplu văduvele fără copii) au primit doar loc de casă și grădină. Problema pământului a rămas deschisă, iar țăranii nu aveau pământ suficient.
+    :::
+
+    :::curios Pentru curioși: cine a scris „la legi noi oameni noi”
+    Fraza face parte din discursul rostit de Mihail Kogălniceanu în ianuarie 1859, când a vorbit în numele celor care l-au ales pe Cuza.
+    :::
+- id: carol
+  titlu: "Carol I: prinț străin, independență, regat"
+  toc: Carol I
+  md: |
+    După abdicarea lui Cuza (1866), liderii politici, la sugestia împăratului francez Napoleon al III-lea, au oferit tronul prințului prusac **Carol I**. El a sosit la București la **10 mai 1866** și a depus jurământul solemn. În iulie 1866 a fost adoptată **prima Constituție** românească.
+
+    **Independența** a venit prin războiul ruso-otoman din **1877–1878**, la care a participat și România. Independența și unirea cu **Dobrogea** au fost recunoscute internațional prin **Tratatul de la Berlin** (1878). În **1881**, România a fost proclamată **regat**.
+
+    :::cards
+    **Modernizare** apar primele grupări politice și se formează **Banca Națională**.
+    **Infrastructură** se construiesc căile ferate, iar **Podul de la Cernavodă**, care leagă București–Constanța, a purtat numele lui Carol I.
+    **Politică externă** România devine un factor de stabilitate în zonă; în **1883** se leagă de alianța Puterilor Centrale.
+    :::
+
+    :::ordine Pune în ordine drumul României moderne
+    intrebare: Care e ordinea corectă, de la cel mai vechi eveniment la cel mai nou?
+    - Congresul de la Paris înlocuiește protectoratul rusesc | Garanție colectivă a marilor puteri. | 1856
+    - Dubla alegere a lui Alexandru Ioan Cuza | Unirea Moldovei cu Țara Românească. | 1859
+    - Carol I ajunge la București | Se adoptă prima Constituție. | 1866
+    - România își proclamă independența | Război ruso-otoman. | 1877
+    - România devine regat | Carol I, primul rege. | 1881
+    :::
+
+    :::test
+    **Manualul scrie** că în 1883 România „a aderat la Tripla Alianță”. La test, scrie 1883.
+    ---
+    **Ce știu istoricii azi:** în 1883 România a semnat un tratat de alianță **secret** cu Austro-Ungaria (la care s-au alăturat Germania și Italia). România nu a fost membră deplină a Triplei Alianțe.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Congresul de la Paris** (1856): **garanția colectivă** a marilor puteri; **adunările ad-hoc** (1857) cer **unirea**."
+- "**Convenția de la Paris** (1858); **5 și 24 ianuarie 1859**: **dubla alegere** a lui **Alexandru Ioan Cuza**."
+- "Reforme ale lui Cuza: **reforma agrară** (1864), **reforma învățământului**, **Codul civil**."
+- "**Carol I**, sosit la 10 mai **1866**; prima **Constituție** (1866)."
+- "**1877–1878**: **independența**, **Tratatul de la Berlin**; **1881**: **regat**."
+greseli:
+- ["Cuza a fost ales domn o singură dată, la București.", "Cuza a fost ales de două ori: la 5 ianuarie în Moldova și la 24 ianuarie în Țara Românească."]
+- ["Independența României a fost proclamată în 1866.", "Independența a venit în 1877–1878; în 1866 a sosit Carol I."]
+- ["România a devenit regat în 1859.", "România a devenit regat în 1881; 1859 e anul Unirii."]
+glosar:
+- [Principate, "Moldova și Țara Românească, înainte de unirea din 1859"]
+- [garanție colectivă, "protecția asigurată împreună de marile puteri"]
+- [Adunări ad-hoc, "adunări convocate în 1857 ca să exprime dorințele românilor"]
+- [dubla alegere, "alegerea lui Cuza în ambele Principate, în 1859"]
+- [fapt împlinit, "situație pe care ceilalți trebuie s-o accepte, fiindcă s-a petrecut deja"]
+- [Constituție, "legea fundamentală a unui stat"]
+- [prinț străin, "conducător adus din altă țară, ca Carol I"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 4, „Studiu de caz: Românii și modernitatea”."
+- "[Alexandru Ioan Cuza](https://en.wikipedia.org/wiki/Alexandru_Ioan_Cuza) (Wikipedia): dubla alegere din 1859, reforme, abdicarea din 1866."
+- "[Carol I of Romania](https://en.wikipedia.org/wiki/Carol_I_of_Romania) (Wikipedia): sosirea din 10 mai 1866, regatul din 1881."
+- "[Romanian War of Independence](https://en.wikipedia.org/wiki/Romanian_War_of_Independence) (Wikipedia): 1877–1878, Tratatul de la Berlin."
+- "[Triple Alliance](https://en.wikipedia.org/wiki/Triple_Alliance_(1882)) (Wikipedia): tratatul secret din 1883 cu România."
+linkuri_subsol:
+- [primavara-popoarelor.html, "Lecția anterioară: Primăvara popoarelor"]
+- [unificarea-germaniei.html, "Lecția următoare: Unificarea Germaniei"]
+intrebari:
+- {id: "h64c-m1", at: "unirea", sec: "unirea", t: "mcq", q: "Ce a fost înlocuit prin garanția colectivă a marilor puteri, la Congresul de la Paris din 1856?", o: ["protectoratul rusesc", "dominația habsburgică", "un protectorat al Angliei"], a: 0, e: "Protectoratul rusesc asupra Principatelor a fost înlocuit cu garanția colectivă.", g: {1: "Imperiul Habsburgic era una dintre cele 7 puteri garante, nu protectorul."}}
+- {id: "h64c-m2", at: cuza, sec: cuza, t: tf, q: "Legea rurală din 1864 a interzis claca și dijma.", a: true, e: "Țăranii au primit drepturi de proprietate asupra pământului lor."}
+- {id: "h64c-m3", at: "carol", sec: "carol", t: "mcq", q: "Prin ce tratat a fost recunoscută internațional independența României?", o: ["Tratatul de la Paris, din 1856", "Tratatul de la Berlin, din 1878", "Tratatul de la Viena, din 1815"], a: 1, e: "Berlin, 1878: independența și unirea cu Dobrogea.", g: {0: "Tratatul de la Paris (1856) a pus Principatele sub garanția marilor puteri."}}
+- {id: "h64c-1", at: final, sec: unirea, t: match, q: "Potrivește evenimentul cu anul.", pairs: [["Congresul de la Paris", "1856"], ["Convenția de la Paris", "1858"], ["dubla alegere a lui Cuza", "1859"], ["sosirea lui Carol I", "1866"]], e: "Patru repere pe drumul spre statul modern."}
+- {id: "h64c-2", at: "final", sec: "unirea", t: "mcq", q: "Ce au cerut, în 1857, Adunările ad-hoc?", o: ["independența față de toate marile puteri", "protecția sporită a Imperiului Rus", "unirea Principatelor și un prinț străin"], a: 2, e: "Rezoluțiile cereau unirea și conducerea de către un prinț străin.", g: {0: "Independența a venit abia în 1877–1878."}}
+- {id: "h64c-3", at: final, sec: unirea, t: tf, q: "Cuza a fost ales domn în ambele Principate, la 5 și 24 ianuarie 1859.", a: true, e: "Europa a fost pusă în fața faptului împlinit."}
+- {id: "h64c-4", at: "final", sec: "cuza", t: "mcq", q: "Care dintre acestea a fost o reformă din timpul lui Cuza?", o: ["Banca Națională", "podul de la Cernavodă", "Constituția din 1866", "reforma agrară"], a: 3, e: "Legea rurală din 1864 a fost reforma agrară.", g: {2: "Constituția a fost adoptată în 1866, în timpul lui Carol I."}}
+- {id: "h64c-5", at: final, sec: carol, t: fill, q: "România și-a proclamat independența în ___, iar în ___ a devenit regat.", a: ["1877", "1881"], o: ["1877", "1881", "1866", "1859"], e: "Independența: 1877; regatul: 1881."}
+- {id: "h64c-6", at: final, sec: carol, t: tf, q: "Carol I a sosit la București în anul 1859.", a: false, e: "Fals: Carol I a sosit la 10 mai 1866; în 1859 a fost dubla alegere a lui Cuza.", g: "1859 e anul lui Cuza. Carol vine după abdicarea acestuia, în 1866."}
+- {id: "h64c-7", at: final, sec: carol, t: num, q: "Carol I a ajuns în România în 1866, iar România a devenit regat în 1881. Câți ani au trecut între cele două evenimente?", a: 15, e: "1881 − 1866 = 15 ani.", g: {16: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3747: "Ai adunat anii în loc să scazi."}}

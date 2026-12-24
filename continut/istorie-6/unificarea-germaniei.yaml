@@ -1,0 +1,131 @@
+slug: unificarea-germaniei
+titlu: "Formarea statelor naționale: Germania"
+eticheta: "Istorie · Unitatea 4 · Lecția 4 din 5"
+intrebare: "Cum poți uni zeci de state mici, cu același popor, dar cu regi și granițe diferite?"
+intro: "Prusia era un regat puternic, condus de un cancelar deștept și fără milă. Bismarck a ales calea războiului, trei campanii scurte, urmate de o ceremonie într-un palat care nu era al lui. Afli cum a ieșit o Germanie unită și ce preț a avut."
+durata: cam 25 de minute
+descriere: "Unificarea Germaniei în jurul Prusiei, Otto von Bismarck, cele trei războaie, Sedan, proclamarea Imperiului German la Versailles, pentru clasa a VI-a."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O cască cu vârf, un tun și un steag, deasupra unor piese de hartă care se lipesc">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 140 Q120 90 170 90 Q220 90 220 140 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M170 90 V60 M165 60 H175"/>
+  <path d="M250 150 H330 M250 165 H320 M330 140 V175"/>
+  <path d="M60 230 H170 V270 H60 Z M170 230 H280 V270 H170 Z M280 230 H350 V270 H280 Z"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care a fost ultimul dintre cele trei războaie purtate de Prusia pentru unificarea Germaniei?"
+  variante: "a) cu Danemarca · b) cu Franța · c) cu Austria"
+  raspuns: |
+    **b)** Ultimul război a fost cel franco-prusac din 1870–1871. Războiul cu Danemarca a fost primul (1864), iar cel cu Austria al doilea (1866).
+laborator_start: "nu"
+sectiuni:
+- id: bismarck
+  titlu: "Bismarck și planul lui"
+  toc: Bismarck
+  md: |
+    În **1862**, regele Prusiei **Wilhelm I** l-a numit cancelar pe **Otto von Bismarck**, un diplomat abil, numit „**Cancelarul de fier**”. El a avut inițiativa creării unui stat național german, în jurul Prusiei, care era un **regat**, deci o monarhie. Un **cancelar** era prim-ministru în statele germane.
+
+    Pe 30 septembrie 1862, într-un discurs, Bismarck a spus că Germania nu va fi unită prin discursuri și voturi majoritare, ci printr-o luptă „**prin fier și sânge**”. Voia ca deputații să dea regelui cât mai multă armată și bani pentru ea.
+
+    Din 1834 existau deja **Zollverein**, o uniune vamală a statelor germane. Bismarck a folosit-o ca să lege statele din sud de Prusia.
+
+    :::cards
+    **1864** război cu **Danemarca**: Prusia anexează ducatele **Schleswig** și **Holstein**.
+    **1866** război cu **Austria**: victorie prusacă (bătălia de la **Königgrätz**, 3 iulie 1866); se formează **Confederația Germană de Nord**.
+    **1870–1871** război cu **Franța**: victoria finală.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cât au durat războaiele lui Bismarck
+    **Cerința:** Primul război a fost în 1864, iar ultimul s-a încheiat în 1871. Câți ani separă cele două date?
+    - Anul mai nou: 1871.
+    - Anul mai vechi: 1864.
+    - Scazi: 1871 − 1864 = 7.
+    - Răspuns: 7 ani.
+    :::
+
+    :::randul Rândul tău: de la numirea lui Bismarck la proclamarea imperiului
+    Bismarck a devenit cancelar în 1862, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut?
+    raspuns: 9 | ani
+    indiciu: Scazi anul mai vechi din anul mai nou.
+    rezolvare: 1871 − 1862 = **9 ani**.
+    :::
+- id: razboiul
+  titlu: "Războiul cu Franța"
+  toc: Războiul
+  md: |
+    Victoria asupra Austriei a dat Prusiei conducerea statelor germane din nord. Ca să atragă și statele independente din sud, Bismarck avea nevoie de un război comun împotriva unui dușman. Războiul **franco-prusac** a început în 1870, când împăratul francez **Napoleon al III-lea** a declarat război.
+
+    Franța a pierdut repede. La **Sedan** (1–2 septembrie 1870), armata franceză a capitulat, iar împăratul a fost luat **prizonier**. Pe 4 septembrie, la Paris s-a proclamat republica. Parisul a fost asediat, iar rezistența a eșuat.
+
+    :::ordine Pune în ordine drumul spre unificare
+    intrebare: Care e ordinea corectă, de la cel mai vechi eveniment la cel mai nou?
+    - Bismarck devine cancelar al Prusiei | Planul „fier și sânge”. | 1862
+    - Războiul cu Danemarca | Prusia anexează Schleswig și Holstein. | 1864
+    - Victoria asupra Austriei la Königgrätz | Se formează Confederația Germană de Nord. | 1866
+    - Capitularea Franței la Sedan | Napoleon al III-lea e luat prizonier. | 1870
+    - Proclamarea Imperiului German | Wilhelm I devine împărat. | 1871
+    :::
+
+    :::test
+    **Manualul scrie** că Franța a declarat război la 9 iulie 1870 și că Bismarck a vrut o conducere democratică. Pentru test, folosește manualul.
+    ---
+    **Ce știu istoricii azi:** Franța a declarat război la **19 iulie 1870**. Imperiul German avea un parlament ales (Reichstag), dar puterea reală stătea la împărat și la cancelar. Bismarck era un conservator.
+    :::
+- id: imperiul
+  titlu: "Imperiul German proclamat la Versailles"
+  toc: Imperiul
+  md: |
+    La **18 ianuarie 1871**, în **Sala Oglinzilor** a Palatului de la **Versailles**, regele Prusiei **Wilhelm I** s-a proclamat **împărat al germanilor**. Unitatea germană era un fapt împlinit.
+
+    Locul a fost ales ca să o umilească pe Franța: Versailles era palatul regilor ei, cel mai strălucitor simbol al puterii franceze din trecut.
+
+    **Consecințele războiului franco-prusac:**
+    - Germania s-a unificat în jurul Prusiei, cu Wilhelm I împărat.
+    - Franța a pierdut **Alsacia și Lorena**, provincii bogate în resurse.
+    - Franța a devenit republică, după căderea lui Napoleon al III-lea.
+    - Noul stat german a devenit foarte puternic și industrial, iar în Franța a rămas dorința de revanșă. Conflictul franco-german a dus la tensiuni care au contribuit la izbucnirea celor două războaie mondiale.
+
+    :::curios Pentru curioși: Sala Oglinzilor
+    În aceeași Sală a Oglinzilor, în 1919, Germania înfrântă a semnat Tratatul de la Versailles, la sfârșitul Primului Război Mondial.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Otto von Bismarck**, „Cancelarul de fier”, numit în **1862** de regele **Wilhelm I** al **Prusiei**."
+- "Trei războaie: **Danemarca** (1864), **Austria** (1866), **Franța** (1870–1871)."
+- "**Sedan** (1870): **Napoleon al III-lea** prizonier; **Alsacia și Lorena** anexate."
+- "**18 ianuarie 1871**: Imperiul German, proclamat în **Sala Oglinzilor** de la **Versailles**."
+- "Germania s-a unificat în jurul **Prusiei**; Italia în jurul **Piemontului**."
+greseli:
+- ["Germania s-a unificat în 1848.", "Unificarea Germaniei s-a încheiat în 1871; 1848 e Primăvara popoarelor."]
+- ["Bismarck era regele Prusiei.", "Bismarck era cancelar; regele Prusiei era Wilhelm I."]
+- ["Imperiul German a fost proclamat la Berlin.", "A fost proclamat la Versailles, în Sala Oglinzilor."]
+glosar:
+- [Bismarck, "cancelarul prusac care a realizat unificarea Germaniei"]
+- [cancelar, "prim-ministru în statele germane"]
+- [Zollverein, "uniunea vamală a statelor germane"]
+- [Confederația Germană de Nord, "uniune de state germane din nord, condusă de Prusia, formată după 1866"]
+- [Alsacia și Lorena, "provincii franceze anexate de Germania în 1871"]
+- [Sala Oglinzilor, "sală din palatul de la Versailles, unde a fost proclamat Imperiul German"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 4, „Formarea statelor naționale în secolul al XIX-lea: Germania”."
+- "[Otto von Bismarck](https://en.wikipedia.org/wiki/Otto_von_Bismarck) (Wikipedia): numit în 1862, discursul „fier și sânge”."
+- "[Franco-Prussian War](https://en.wikipedia.org/wiki/Franco-Prussian_War) (Wikipedia): 19 iulie 1870, Sedan, 18 ianuarie 1871."
+- "[Chemins de mémoire](https://www.cheminsdememoire.gouv.fr/en/node/7347) (site oficial francez): 19 iulie 1870, Sedan, proclamarea de la Versailles."
+- "[Unification of Germany](https://en.wikipedia.org/wiki/Unification_of_Germany) (Wikipedia): cele trei războaie, Zollverein."
+linkuri_subsol:
+- [romanii-si-modernitatea.html, "Lecția anterioară: Românii și modernitatea"]
+- [epoca-victoriana.html, "Lecția următoare: Epoca victoriană. La Belle Époque"]
+intrebari:
+- {id: "h64d-m1", at: "bismarck", sec: "bismarck", t: "mcq", q: "Ce funcție avea Otto von Bismarck în Prusia, din 1862?", o: ["regele Prusiei", "cancelar", "comandantul armatei prusace"], a: 1, e: "Wilhelm I era regele; Bismarck, cancelar.", g: {0: "Regele Prusiei era Wilhelm I.", 2: "Bismarck conducea politica, nu armata."}}
+- {id: "h64d-m2", at: razboiul, sec: razboiul, t: tf, q: "La Sedan, împăratul francez Napoleon al III-lea a fost luat prizonier.", a: true, e: "Capitularea de la Sedan a dus la proclamarea republicii la Paris."}
+- {id: "h64d-m3", at: "imperiul", sec: "imperiul", t: "mcq", q: "Unde a fost proclamat Imperiul German, în 1871?", o: ["la Berlin, în palatul regal al Prusiei", "la Frankfurt, în sediul vechiului parlament", "la Versailles, în Sala Oglinzilor"], a: 2, e: "Locul a fost ales ca să o umilească pe Franța.", g: {0: "Berlinul era capitala Prusiei, dar ceremonia a avut loc în Franța.", 1: "Frankfurtul e legat de parlamentul din 1848."}}
+- {id: "h64d-1", at: final, sec: bismarck, t: match, q: "Potrivește războiul cu urmarea lui.", pairs: [["războiul cu Danemarca (1864)", "anexarea ducatelor Schleswig și Holstein"], ["războiul cu Austria (1866)", "Confederația Germană de Nord"], ["războiul cu Franța (1870–1871)", "proclamarea Imperiului German"]], e: "Fiecare război a apropiat Germania de unire."}
+- {id: "h64d-2", at: "final", sec: "bismarck", t: "mcq", q: "Ce expresie a folosit Bismarck pentru a propune unificarea statului, în 1862?", o: ["libertate, egalitate, fraternitate", "prin fier și sânge", "la legi noi, oameni noi", "pace și dreptate pentru toți"], a: 1, e: "Unitatea Germaniei nu se obține prin discursuri, ci prin luptă.", g: {0: "Aceasta e deviza Revoluției franceze.", 2: "Fraza a fost rostită de Kogălniceanu, în 1859."}}
+- {id: "h64d-3", at: final, sec: imperiul, t: tf, q: "Franța a pierdut Alsacia și Lorena în urma războiului franco-prusac.", a: true, e: "Provinciile au fost anexate de noul Imperiu German."}
+- {id: "h64d-4", at: "final", sec: "razboiul", t: "mcq", q: "Ce s-a întâmplat la Paris după capitularea de la Sedan?", o: ["a fost proclamată republica", "Napoleon al III-lea a fost încoronat împărat", "a fost proclamat Imperiul German", "a fost restaurată dinastia de Bourbon"], a: 0, e: "La 4 septembrie 1870 s-a proclamat republica.", g: {2: "Imperiul German a fost proclamat la Versailles, în ianuarie 1871."}}
+- {id: "h64d-5", at: final, sec: imperiul, t: fill, q: "Imperiul German a fost proclamat la ___, în ___ , în anul ___.", a: ["Versailles", "Sala Oglinzilor", "1871"], o: ["Versailles", "Sala Oglinzilor", "1871", "Berlin", "Sala Tronului", "1870"], e: "18 ianuarie 1871, la Versailles."}
+- {id: "h64d-6", at: final, sec: razboiul, t: tf, q: "Franța a declarat război Prusiei la 9 iulie 1870, după cum scrie manualul.", a: false, e: "Fals: Franța a declarat război la 19 iulie 1870; Sedan e din 1–2 septembrie.", g: "Manualul are o greșeală de tipar: data e 19 iulie, nu 9."}
+- {id: "h64d-7", at: final, sec: bismarck, t: num, q: "Războiul cu Austria a fost în 1866, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut între cele două evenimente?", a: 5, e: "1871 − 1866 = 5 ani.", g: {6: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3737: "Ai adunat anii în loc să scazi."}}

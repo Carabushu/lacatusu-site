@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: Primăvara popoarelor</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="pa"><b>Paris</b><span class="hj">Franța</span></button><button type="button" class="chip" data-k="fr"><b>Frankfurt</b><span class="hj">statele germane</span></button><button type="button" class="chip" data-k="vi"><b>Viena</b><span class="hj">Imperiul Habsburgic</span></button><button type="button" class="chip" data-k="di"><b>Divide et impera</b><span class="hj">tactică</span></button><button type="button" class="chip" data-k="mg"><b>Mazzini și Garibaldi</b><span class="hj">Italia</span></button><button type="button" class="chip" data-k="nl"><b>Napoleon al III-lea</b><span class="hj">Franța</span></button><button type="button" class="chip" data-k="is"><b>Islaz</b><span class="hj">Țara Românească</span></button><button type="button" class="chip" data-k="bl"><b>Blaj</b><span class="hj">Transilvania</span></button><button type="button" class="chip" data-k="fa"><b>Frăția</b><span class="hj">societate secretă</span></button><button type="button" class="chip" data-k="bc"><b>Nicolae Bălcescu</b><span class="hj">pașoptist</span></button><button type="button" class="chip" data-k="kg"><b>Mihail Kogălniceanu</b><span class="hj">pașoptist</span></button><button type="button" class="chip" data-k="tr"><b>Eliberarea țăranilor</b><span class="hj">urmare</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din 1848 și urmările lui.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"pa": ["Paris", "Revoluția a înlăturat monarhia și s-a proclamat republica."], "fr": ["Frankfurt", "Parlamentul de aici a oferit coroana regelui Prusiei, care a refuzat."], "vi": ["Viena", "De aici s-a răspândit revoluția spre Praga, Buda, Pesta și Blaj."], "di": ["Divide et impera", "Autoritățile habsburgice au promis drepturi popoarelor ca să câștige timp."], "mg": ["Mazzini și Garibaldi", "Cei doi revoluționari care voiau unificarea Italiei."], "nl": ["Napoleon al III-lea", "Ales președinte după revoluția din 1848."], "is": ["Islaz", "Unul dintre centrele revoluției pașoptiste românești."], "bl": ["Blaj", "Aici s-a ținut o mare adunare populară a românilor."], "fa": ["Frăția", "Societate a tinerilor revoluționari români, după model francez."], "bc": ["Nicolae Bălcescu", "Personalitate a revoluției pașoptiste."], "kg": ["Mihail Kogălniceanu", "Personalitate a revoluției pașoptiste."], "tr": ["Eliberarea țăranilor", "Urmare socială majoră a revoluției în Europa Centrală."]}, Q0 = [{"p": "Atinge orașul unde a izbucnit revoluția din <b>Franța</b>.", "k": ["pa"], "e": "Paris."}, {"p": "Atinge orașul unde se afla parlamentul care a oferit coroana Germaniei unite.", "k": ["fr"], "e": "Frankfurt."}, {"p": "Atinge tactica folosită de autoritățile habsburgice.", "k": ["di"], "e": "Divide et impera."}, {"p": "Atinge societatea secretă a revoluționarilor români.", "k": ["fa"], "e": "Frăția."}, {"p": "Atinge un loc al adunării românilor din <b>Transilvania</b>.", "k": ["bl"], "e": "Blaj."}, {"p": "Atinge <b>urmarea socială</b> a revoluției în Europa Centrală.", "k": ["tr"], "e": "Eliberarea țăranilor."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>
