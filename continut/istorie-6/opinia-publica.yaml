@@ -1,0 +1,130 @@
+slug: opinia-publica
+titlu: "Opinia publică. Viața cotidiană"
+eticheta: "Istorie · Unitatea 3 · Lecția 4 din 9"
+intrebare: "Cum afla o țară ce gândesc oamenii ei, într-o vreme fără televizor și fără internet?"
+intro: "Cunoști locurile unde se născuseră ideile noi: cafenele, saloane, ziare și cărți. Afli cum s-a format opinia publică în secolul al XVIII-lea și de ce regii și Biserica încercau să o controleze."
+durata: cam 25 de minute
+descriere: "Opinia publică în secolul al XVIII-lea pe înțelesul clasei a VI-a: cafenele, saloane de lectură, presa ca a patra putere, cenzura, Robinson Crusoe și Călătoriile lui Gulliver."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O masă cu două cești și un ziar deschis">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M60 230 H340 M100 230 V270 M300 230 V270"/>
+  <path d="M110 200 V165 H150 V200 Q150 215 130 215 Q110 215 110 200 M150 175 Q165 175 165 188 Q165 198 150 198"/>
+  <path d="M215 220 L225 130 H320 L310 220 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M238 155 H300 M236 175 H298 M234 195 H296"/>
+  <path d="M120 150 Q115 135 125 125 M135 150 Q130 130 140 118"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Unde se întâlneau oamenii din toate categoriile sociale ca să citească ziarul, să critice guvernarea și să discute cărțile nou apărute?"
+  variante: "a) în cafenele · b) în fabrici · c) în cazărmi"
+  raspuns: |
+    **a) în cafenele.** În cafenelele marilor orașe europene se citea ziarul, se critica guvernarea și se discutau noile idei. Se spune că aici s-au întâlnit și revoluționarii francezi înainte de asaltul asupra Bastiliei.
+laborator_start: "nu"
+sectiuni:
+- id: opinie
+  titlu: "Ce este opinia publică"
+  toc: Opinia
+  md: |
+    **Opinia publică** este părerea comunității într-o anumită chestiune. Filosoful **David Hume** spunea că, atunci când s-au întemeiat statele, oamenii și-au cedat capacitatea de a folosi forța, dar nu și pe aceea de a **aproba sau dezaproba**. Oamenii țin seama de părerile celor din jur, iar când multe persoane gândesc la fel se creează un **consens**, care formează baza reală a guvernării. Așadar, **opinia contează pentru stat**.
+
+    În secolul al XVIII-lea, ideile Luminilor (scrierile lui Voltaire, Montesquieu, Rousseau, volumele Enciclopediei) au stârnit dorința oamenilor de a se exprima liber, de a cunoaște și a discuta idei. Din ele a apărut o adevărată **efervescență culturală**.
+
+    :::test
+    **Manualul scrie** că Rousseau a pus pentru prima dată pe hârtie conceptul de „opinion publique”, în 1774, cu sensul de obiceiuri ale societății. Pentru test, reține că Rousseau e legat de termen.
+    ---
+    **Ce știu istoricii azi:** cine a folosit prima dată termenul și când rămâne subiect de discuție între istorici. Manualul ți-l dă pe Rousseau, dar nu e nevoie să memorezi un an.
+    :::
+
+    :::rezolvat Exemplu rezolvat: opinia și guvernarea
+    **Cerința:** Pe baza ideii lui Hume, ce legătură există între opinie și guvernare?
+    - Oamenii au o tendință naturală să țină seama de opinii.
+    - Când mai multe persoane au păreri similare, apare un consens.
+    - Răspuns: consensul opiniilor formează baza reală a guvernării.
+    :::
+- id: locuri
+  titlu: "Cafenele, saloane și presă"
+  toc: Locurile
+  md: |
+    Ideile s-au răspândit repede în **cafenele**, **saloane de lectură** și **cluburi politice** din marile orașe europene. Se spune că **Voltaire**, **Rousseau** și **Newton** puteau fi găsiți făcând filosofie în cafenele.
+
+    :::cards
+    **Cafenele** bărbații citeau ziarul, criticau guvernarea și discutau ultimele apariții editoriale. Faimoasa **Café Procope** din Paris a fost frecventată de La Fontaine, Voltaire și enciclopediști.
+    **Saloane** femeile nu intrau în spațiul public al cafenelelor, dar organizau saloane de lectură acasă. Cele din Paris, patronate de doamne ca **Sévigné**, **La Fayette**, **Pompadour**, **Geoffrin** sau **de Staël**, primeau artiști, scriitori, ambasadori și oameni politici.
+    **Presa** gazetele (de ex. *Journal économique*, 1759) au dat o componentă culturală și educativă; rolul lor a crescut atât de mult încât presa a fost numită **a patra putere în stat**.
+    **Literatura** *Robinson Crusoe* de **Daniel Defoe** invită la o aventură spre o viață mai bună; *Călătoriile lui Gulliver* de **Jonathan Swift** critică monarhia absolutistă.
+    :::
+
+    :::sortare Unde se formează opinia publică?
+    cutii: Cafenele | Saloane | Presă | Literatură
+    - bărbați care citesc ziarul și critică guvernarea | 1 | Spațiu public, în orașele europene.
+    - Café Procope | 1 | Cafenea faimoasă din Paris.
+    - întâlniri de lectură organizate de femei acasă | 2 | Sfera domestică a locuinței.
+    - doamna Geoffrin | 2 | Una dintre doamnele care patronau saloane.
+    - Journal économique | 3 | Gazetă tipărită în 1759.
+    - „a patra putere în stat” | 3 | Rolul presei în formarea opiniei.
+    - Robinson Crusoe | 4 | Roman de Daniel Defoe.
+    - Călătoriile lui Gulliver | 4 | Roman de Jonathan Swift, critică monarhia absolutistă.
+    :::
+
+    :::randul Rândul tău: rolul presei
+    Cum a fost supranumită presa scrisă, datorită rolului ei în formarea opiniei publice? Completează: a ___ putere în stat.
+    raspuns: patra / a patra / a patra putere
+    indiciu: Primele trei puteri sunt legislativă, executivă și judecătorească.
+    rezolvare: **A patra putere în stat**.
+    :::
+- id: cenzura
+  titlu: "Cenzura"
+  toc: Cenzura
+  md: |
+    Statul și Biserica au încercat să **cenzureze** opinia publică. **Cenzura** înseamnă oprirea răspândirii informației așa cum a fost gândită și scrisă. Una dintre victimele ei a fost **Voltaire**, care a criticat sistemul politic și religios al vremii, a fost obligat să plece în exil și a stat o vreme în închisoare.
+
+    Declarația drepturilor omului și ale cetățeanului (1789) avea să proclame că exprimarea liberă a gândului și a opiniilor este unul dintre cele mai de preț drepturi ale omului.
+
+    :::curios Pentru curioși: balonul care a mirat Parisul
+    În **1783**, frații **Montgolfier** au decolat într-un balon cu aer cald, legat încă de sol, într-o grădină din Paris. Invențiile științifice stârneau interesul opiniei publice: oamenii voiau să afle și să discute noutățile.
+    :::
+
+    :::test
+    **Manualul scrie** că *Robinson Crusoe* e „primul roman foileton”, publicat din 1719 în ziarul *The Daily Post*. Pentru test, reține ce cere manualul.
+    ---
+    **Ce știu istoricii azi:** *Robinson Crusoe* a apărut în **1719** și e considerat unul dintre primele romane moderne în engleză. Detaliile despre forma publicării (carte sau în episoade, în ce ziar) sunt discutate; nu memora numele ziarului.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Opinia publică** = părerea comunității; după **Hume**, **consensul** opiniilor stă la baza guvernării."
+- "Ideile s-au răspândit în **cafenele**, **saloane de lectură** (patronate de femei) și **cluburi politice**."
+- "**Presa** a fost numită **a patra putere în stat**; literatura (*Robinson Crusoe*, *Călătoriile lui Gulliver*) propunea modele sociale."
+- "**Cenzura** (făcută de stat și Biserică) a lovit în **Voltaire**, obligat la exil."
+greseli:
+- ["Femeile se întâlneau în cafenele, ca bărbații.", "Femeile organizau saloane de lectură în propriile locuințe."]
+- ["Cenzura înseamnă libertatea presei.", "Cenzura înseamnă oprirea răspândirii informației."]
+- ["Presa e a treia putere în stat.", "Presa a fost numită a patra putere în stat."]
+glosar:
+- [opinie publică, "părerea comunității într-o anumită chestiune"]
+- [cenzură, "oprirea răspândirii informației așa cum a fost gândită și scrisă"]
+- [cafenea, "loc public în care oamenii se întâlnesc să bea cafea și să discute"]
+- [salon literar, "întâlnire de lectură și discuții organizată într-o locuință"]
+- [foileton, "fragment dintr-un roman publicat în episoade, într-un ziar"]
+- [complot, "înțelegere secretă a câtorva oameni împotriva unei persoane sau a unui stat"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, lecția „Opinia publică. Viața cotidiană”."
+- "[Public opinion](https://en.wikipedia.org/wiki/Public_opinion) (Wikipedia): originea conceptului."
+- "[Café Procope](https://en.wikipedia.org/wiki/Caf%C3%A9_Procope) (Wikipedia): cafenea din Paris."
+- "[Robinson Crusoe](https://en.wikipedia.org/wiki/Robinson_Crusoe) (Wikipedia): apărut în 1719."
+- "[Montgolfier brothers](https://en.wikipedia.org/wiki/Montgolfier_brothers) (Wikipedia): 1783."
+linkuri_subsol:
+- [montesquieu-rousseau-voltaire.html, "Lecția anterioară: Montesquieu, Rousseau, Voltaire"]
+- [constituirea-sua.html, "Lecția următoare: Constituirea S.U.A."]
+intrebari:
+- {id: "h63d-m1", at: "opinie", sec: "opinie", t: "mcq", q: "Ce este opinia publică?", o: ["legea votată de Parlament și semnată de rege", "o dictatură militară a unui general", "părerea comunității într-o anumită chestiune"], a: 2, e: "Opinia publică e părerea comunității într-o chestiune.", g: {0: "Legea e un act al statului; opinia e părerea oamenilor."}}
+- {id: "h63d-m2", at: locuri, sec: locuri, t: tf, q: "Saloanele de lectură erau organizate de femei, în locuințele lor.", a: true, e: "Femeile au rămas în sfera domestică și au organizat saloane literare."}
+- {id: "h63d-m3", at: "cenzura", sec: "cenzura", t: "mcq", q: "Cine a fost victimă a cenzurii pentru scrierile împotriva statului și Bisericii?", o: ["Voltaire", "Jonathan Swift", "Daniel Defoe"], a: 0, e: "Voltaire a fost forțat să plece în exil și a stat în închisoare.", g: {1: "Swift a criticat monarhia absolutistă, dar manualul îl dă pe Voltaire ca victimă a cenzurii."}}
+- {id: "h63d-1", at: "final", sec: "opinie", t: "mcq", q: "Cine, după manual, a pus prima dată pe hârtie conceptul de „opinion publique”?", o: ["Montesquieu", "Rousseau", "Voltaire", "David Hume"], a: 1, e: "Manualul îl dă pe Rousseau.", g: {3: "Hume a scris despre rolul opiniei pentru stat, dar termenul e legat de Rousseau."}}
+- {id: "h63d-2", at: "final", sec: "locuri", t: "mcq", q: "Voltaire, Rousseau și Newton puteau fi găsiți discutând idei filosofice în:", o: ["foiletoane", "cazărmi", "școli", "cafenele"], a: 3, e: "Cafenelele au fost locuri de întâlnire a oamenilor din toate categoriile sociale.", g: {0: "Foiletoanele sunt fragmente de romane în ziare, nu locuri."}}
+- {id: "h63d-3", at: final, sec: locuri, t: match, q: "Potrivește autorul cu opera.", pairs: [["Daniel Defoe", "Robinson Crusoe"], ["Jonathan Swift", "Călătoriile lui Gulliver"], ["Voltaire", "Candide"], ["Montesquieu", "Scrisori persane"]], e: "Fiecare operă are un autor clar."}
+- {id: "h63d-4", at: final, sec: locuri, t: fill, q: "Presa scrisă a fost numită a ___ putere în stat, iar în saloane se întâlneau femei care patronau ___.", a: ["patra", "saloane de lectură"], o: ["patra", "saloane de lectură", "treia", "cluburi militare"], e: "A patra putere; saloane de lectură."}
+- {id: "h63d-5", at: final, sec: cenzura, t: tf, q: "Cenzura înseamnă răspândirea liberă a informațiilor.", a: false, e: "Fals: cenzura înseamnă oprirea răspândirii informației așa cum a fost scrisă.", g: "E exact contrariul: cenzura oprește informația."}
+- {id: "h63d-6", at: "final", sec: "opinie", t: "mcq", q: "Care e ideea lui David Hume despre opinie?", o: ["consensul opiniilor formează baza reală a guvernării", "opinia nu contează deloc pentru conducerea statului", "doar regele și nobilii au dreptul la o opinie", "opinia e interzisă"], a: 0, e: "Opiniile similare creează un consens, baza reală a guvernării.", g: {1: "Hume spunea tocmai invers: opinia e importantă pentru stat."}}
+- {id: "h63d-7", at: final, sec: locuri, t: num, q: "Journal économique a apărut în 1759. Câți ani au trecut până la balonul Montgolfier, din 1783?", a: 24, e: "1783 − 1759 = 24 de ani.", g: {25: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3542: "Ai adunat anii în loc să scazi."}}

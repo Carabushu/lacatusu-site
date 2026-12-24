@@ -1,0 +1,134 @@
+slug: iluminismul
+titlu: "Iluminismul: rațiune, drepturi, oameni în viața publică"
+eticheta: "Istorie · Unitatea 3 · Lecția 2 din 9"
+intrebare: "Ce se întâmplă când oamenii încep să întrebe „de ce?” despre tot ce li se spune?"
+intro: "Cunoști gânditorii care au pus rațiunea deasupra tradiției și au întrebat: ce drepturi au oamenii, cine conduce și cu ce drept? Afli ideile lui Locke, Voltaire, Montesquieu, Rousseau și ale regilor care au încercat să le aplice."
+durata: cam 25 de minute
+descriere: "Iluminismul pe înțelesul clasei a VI-a: rațiunea, Newton, Locke, Voltaire, Montesquieu, Rousseau, Enciclopedia și monarhii luminați Frederic al II-lea, Iosif al II-lea și Ecaterina a II-a."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O lumânare aprinsă lângă o carte deschisă și un glob">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M90 250 H310"/>
+  <path d="M100 250 V190 H190 V250 M145 190 V250"/>
+  <path d="M230 250 V200 H300 V250"/>
+  <path d="M265 200 V150 M265 150 Q250 120 265 95 Q280 120 265 150" fill="rgba(255,255,255,.25)"/>
+  <circle cx="145" cy="140" r="38" fill="rgba(255,255,255,.12)"/>
+  <path d="M107 140 H183 M145 102 Q165 140 145 178 M145 102 Q125 140 145 178"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Secolul al XVIII-lea este numit „Epoca Luminilor”. Ce idee a răspândit el?"
+  variante: "a) că lumea poate fi explicată rațional · b) că regele guvernează prin voința lui Dumnezeu · c) că tradiția nu trebuie schimbată niciodată"
+  raspuns: |
+    **a) că lumea poate fi explicată rațional.** „Lumina” e rațiunea: iluminiștii credeau că știința, cunoașterea și înțelegerea pot lumina lumea.
+laborator_start: "nu"
+sectiuni:
+- id: ratiune
+  titlu: "Lumina rațiunii"
+  toc: Rațiunea
+  md: |
+    **Iluminismul** este un curent filosofic, politic și literar din finalul secolului al XVII-lea și din tot secolul al XVIII-lea. Numele vine de la încrederea în **rațiune** (capacitatea omului de a gândi și de a cunoaște) și în puterea ei de a „lumina” lumea prin **știință**, cunoaștere și înțelegere.
+
+    Iluminiștii susțineau că, pentru a ajunge cât mai aproape de adevăr, trebuie să **observi și să experimentezi**. Savantul englez **Isaac Newton** a pornit de la cercetările lui Galilei și Kepler și a publicat **Principia**, în care a studiat mișcarea corpurilor. A rezultat ideea unui univers condus de **legi naturale, raționale**.
+
+    Dacă natura are legi, spuneau ei, atunci și **societățile omenești** pot fi organizate după legi bune. Filosoful **Immanuel Kant** a rezumat spiritul epocii: „Îndrăznește să cunoști! Ai curajul de a-ți folosi propria rațiune!”.
+
+    :::test
+    **Notezi:** Iluminismul = încredere în **rațiune**; **Epoca Luminilor** = secolul al XVIII-lea; Newton, **Principia**, legi naturale.
+    ---
+    **Atenție la test:** sunt două idei de reținut: rațiunea poate explica natura, iar rațiunea poate oferi **legi care să guverneze societatea**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cine a scris ce
+    **Cerința:** Un text spune: „Forța gravitației este responsabilă pentru mișcarea Pământului și a celorlalte planete.” Despre ce fel de preocupare a epocii e vorba și al cui e citatul?
+    - Citatul vorbește despre o lege a naturii, deci despre **știință**.
+    - Legea gravitației e legată de numele lui **Newton**.
+    - Răspuns: preocupare științifică; autorul e Isaac Newton.
+    :::
+
+    [[lab carduri]]
+- id: ganditori
+  titlu: "Filosofii Luminilor"
+  toc: Filosofii
+  md: |
+    Iluminiștii s-au întrebat ce drepturi au oamenii, cine are puterea de a decide pentru alții și cum se poate organiza societatea pentru binele tuturor.
+
+    :::cards
+    **John Locke** „părintele liberalismului”: oamenii au **drepturi naturale**: dreptul la viață, la libertate și la proprietatea a ceea ce au produs.
+    **Voltaire** apără **toleranța**, libertatea presei și rațiunea; scrieri: *Dicționar filosofic*, *Candide*.
+    **Montesquieu** în *Spiritul legilor* susține **separarea celor trei puteri**: legislativă, executivă și judecătorească.
+    **Rousseau** propune un **contract social**: conducătorul se angajează să respecte drepturile și libertățile cetățenilor.
+    **Diderot și d’Alembert** au coordonat, între **1751 și 1772**, **Enciclopedia**, un dicționar al științelor, artelor și meseriilor.
+    :::
+
+    :::sortare Ideea cui este?
+    cutii: Locke | Voltaire | Montesquieu | Rousseau
+    - drepturi naturale: viață, libertate, proprietate | 1 | Părintele liberalismului.
+    - toleranța religioasă și libertatea presei | 2 | Idei apărate în scrierile lui Voltaire.
+    - satira împotriva abuzurilor regale în Candide | 2 | Voltaire a satirizat Curtea, justiția și Biserica.
+    - separarea puterilor în stat | 3 | Explicată în Spiritul legilor.
+    - puterea nu trebuie concentrată într-o singură persoană | 3 | Altfel conducerea devine abuzivă.
+    - contractul social | 4 | Acord între cetățeni și conducător.
+    - oamenii se nasc liberi, dar trăiesc în lanțuri | 4 | Idee din opera lui Rousseau.
+    :::
+- id: monarhi
+  titlu: "Monarhi luminați"
+  toc: Monarhii
+  md: |
+    Spiritul Luminilor a influențat chiar și unii **monarhi absoluți**, care au făcut reforme: **Frederic al II-lea** al Prusiei („regele filosof”), **Iosif al II-lea** al Imperiului Habsburgic (1780–1790) și **Ecaterina a II-a** a Rusiei (1762–1796).
+
+    Frederic al II-lea a fost prieten cu Voltaire. Potrivit unui istoric citat în manual, a interzis tortura, a cerut un cod civil bazat pe egalitatea tuturor, a abolit iobăgia pe domeniile lui personale, a introdus libertatea religioasă și a dezvoltat învățământul.
+
+    :::test
+    **Manualul scrie** că Frederic al II-lea a domnit în **1740–1780**. Pentru test, poți nota intervalul din manual.
+    ---
+    **Ce știu istoricii azi:** Frederic al II-lea a domnit până în **1786**, când a murit.
+    :::
+
+    :::curios Pentru curioși: Iluminismul la noi
+    În **Transilvania**, Iluminismul s-a manifestat prin curentul numit **Școala Ardeleană**. În **Moldova** și **Țara Românească**, unii domni fanarioți, ca **Constantin Mavrocordat**, au făcut reforme iluministe: au eliberat țăranii dependenți și au modernizat administrația.
+    :::
+
+    :::randul Rândul tău: lucrarea lui Newton
+    Cum se numește lucrarea în care Newton a studiat mișcarea corpurilor?
+    raspuns: Principia / Philosophiae Naturalis Principia Mathematica
+    indiciu: Titlul începe cu P și e scris în latină.
+    rezolvare: **Principia**.
+    :::
+pe_scurt:
+- "**Iluminismul** (sfârșitul sec. XVII–sec. XVIII) crede în **rațiune**, **știință** și **observație**."
+- "Secolul al XVIII-lea = **Epoca Luminilor**; **Newton** (*Principia*) a arătat că universul are **legi naturale**."
+- "**Locke**: **drepturi naturale** (viață, libertate, proprietate); **Voltaire**: **toleranța** și libertatea presei."
+- "**Montesquieu**: **separarea puterilor** (*Spiritul legilor*); **Rousseau**: **contractul social**."
+- "**Enciclopedia** (Diderot, d’Alembert, 1751–1772); monarhi luminați: **Frederic al II-lea**, **Iosif al II-lea**, **Ecaterina a II-a**."
+greseli:
+- ["Contractul social e ideea lui Montesquieu.", "Contractul social e ideea lui Rousseau."]
+- ["Separarea puterilor a fost explicată de Voltaire.", "Separarea puterilor a fost explicată de Montesquieu, în Spiritul legilor."]
+- ["Epoca Luminilor e secolul al XVII-lea.", "Epoca Luminilor e secolul al XVIII-lea."]
+glosar:
+- [Iluminism, "curent care are încredere în rațiune și în știință"]
+- [rațiune, "capacitatea omului de a gândi și de a cunoaște"]
+- [drept natural, "ideea că oamenii se nasc egali în drepturi"]
+- [contract social, "acord între cetățeni și stat, din care decurg drepturi și obligații"]
+- [toleranță, "respectul față de credința și părerile altora"]
+- [Enciclopedie, "dicționar al științelor, artelor și meseriilor, coordonat de Diderot și d’Alembert"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, lecția „Iluminismul”."
+- "[Age of Enlightenment](https://en.wikipedia.org/wiki/Age_of_Enlightenment) (Wikipedia)."
+- "[Frederick the Great](https://en.wikipedia.org/wiki/Frederick_the_Great) (Wikipedia): domnie 1740–1786."
+- "[Encyclopédie](https://en.wikipedia.org/wiki/Encyclop%C3%A9die) (Wikipedia): Diderot și d’Alembert, 1751–1772."
+- "[Școala Ardeleană](https://ro.wikipedia.org/wiki/%C8%98coala_Ardelean%C4%83) (Wikipedia, română)."
+linkuri_subsol:
+- [revolutia-glorioasa.html, "Lecția anterioară: Revoluția glorioasă"]
+- [montesquieu-rousseau-voltaire.html, "Lecția următoare: Montesquieu, Rousseau, Voltaire"]
+intrebari:
+- {id: "h63b-m1", at: "ratiune", sec: "ratiune", t: "mcq", q: "Ce înseamnă rațiune?", o: ["credința oarbă în tradiție și în obiceiuri", "dreptul regelui de a conduce fără limite", "capacitatea omului de a gândi și de a cunoaște"], a: 2, e: "Rațiunea e capacitatea de a gândi și de a cunoaște prin noțiuni și raționamente.", g: {0: "Iluminiștii cereau tocmai să nu crezi orbește."}}
+- {id: "h63b-m2", at: "ganditori", sec: "ganditori", t: "mcq", q: "Cine a explicat separarea puterilor în stat?", o: ["Montesquieu", "Voltaire, autorul lui Candide", "Diderot, coordonator al Enciclopediei"], a: 0, e: "În Spiritul legilor, Montesquieu a susținut separarea celor trei puteri.", g: {1: "Voltaire a apărat toleranța și libertatea presei.", 2: "Diderot a coordonat Enciclopedia."}}
+- {id: "h63b-m3", at: monarhi, sec: monarhi, t: tf, q: "Frederic al II-lea al Prusiei a fost numit „regele filosof”.", a: true, e: "A fost prieten cu Voltaire și a făcut reforme inspirate de Iluminism."}
+- {id: "h63b-1", at: "final", sec: "ratiune", t: "mcq", q: "Poartă numele de Epoca Luminilor:", o: ["secolul al XVII-lea", "secolul al XVIII-lea", "secolul al XIX-lea, al industrializării", "secolul al XVI-lea"], a: 1, e: "Secolul al XVIII-lea a răspândit ideea că lumea poate fi explicată rațional.", g: {0: "Iluminismul începe la sfârșitul secolului al XVII-lea, dar epoca lui deplină e secolul următor."}}
+- {id: "h63b-2", at: final, sec: ganditori, t: match, q: "Potrivește gânditorul cu ideea.", pairs: [["John Locke", "drepturi naturale"], ["Voltaire", "toleranță și libertatea presei"], ["Montesquieu", "separarea puterilor"], ["Rousseau", "contractul social"]], e: "Fiecare gânditor e legat de ideea lui principală."}
+- {id: "h63b-3", at: "final", sec: "ratiune", t: "mcq", q: "Cine a studiat legile mișcării corpurilor în secolul al XVIII-lea, în lucrarea Principia?", o: ["Galileo Galilei", "Johannes Kepler", "Immanuel Kant", "Isaac Newton"], a: 3, e: "Newton a publicat Principia, pornind de la cercetările lui Galilei și Kepler.", g: {0: "Galilei și Kepler au făcut cercetări mai vechi, de la care a pornit Newton.", 2: "Kant a scris „Îndrăznește să cunoști!”, nu Principia."}}
+- {id: "h63b-4", at: final, sec: ganditori, t: fill, q: "Dreptul la viață este un drept ___; Enciclopedia a fost coordonată de Diderot și ___.", a: ["natural", "d’Alembert"], o: ["natural", "d’Alembert", "cenzitar", "Voltaire"], e: "Drept natural; Diderot și d’Alembert au coordonat Enciclopedia."}
+- {id: "h63b-5", at: final, sec: ganditori, t: tf, q: "Montesquieu a propus un „contract social” între conducător și popor.", a: false, e: "Fals: contractul social e ideea lui Rousseau; Montesquieu a propus separarea puterilor.", g: "Ideea îi aparține lui Rousseau."}
+- {id: "h63b-6", at: "final", sec: "monarhi", t: "mcq", q: "Care dintre aceștia a fost un monarh influențat de ideile Luminilor?", o: ["Ecaterina a II-a", "Ludovic al XIV-lea", "Filip al II-lea", "Carol I Stuart"], a: 0, e: "Ecaterina a II-a a Rusiei (1762–1796) a făcut reforme sub influența Luminilor.", g: {1: "Ludovic al XIV-lea a fost absolutist, dar înainte de Epoca Luminilor.", 3: "Carol I a încercat să conducă fără Parlament."}}
+- {id: "h63b-7", at: final, sec: ganditori, t: num, q: "Enciclopedia a fost coordonată între 1751 și 1772. Câți ani a durat lucrul la ea?", a: 21, e: "1772 − 1751 = 21 de ani.", g: {22: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3523: "Ai adunat anii în loc să scazi."}}

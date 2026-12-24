@@ -1,0 +1,122 @@
+slug: declaratia-drepturilor-omului
+titlu: "Studiu de caz: Declarația drepturilor omului și ale cetățeanului"
+eticheta: "Istorie · Unitatea 3 · Lecția 7 din 9 (studiu de caz)"
+intrebare: "Ce ai scrie în primele rânduri ale regulilor unei țări noi?"
+intro: "Cunoști un document de numai 17 articole, scris în vara lui 1789, care a inspirat democrații din toată lumea. Afli ce drepturi proclama, de unde veneau ideile lui și pe cine uita."
+durata: cam 25 de minute
+descriere: "Declarația drepturilor omului și ale cetățeanului (1789) pe înțelesul clasei a VI-a: articolele principale, ideile lui Locke, Montesquieu și Rousseau, simbolurile și Olympe de Gouges."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un sul de hârtie cu rânduri scrise și o pană de scris">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M90 70 H290 Q310 70 310 90 V230 Q310 250 290 250 H110 Q90 250 90 230 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M120 110 H280 M120 140 H280 M120 170 H260 M120 200 H240"/>
+  <path d="M330 60 Q310 130 250 160 Q290 100 330 60 M250 160 L232 178"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Ce spune primul articol al Declarației drepturilor omului și ale cetățeanului din 1789?"
+  variante: "a) „Oamenii se nasc și rămân liberi și egali în drepturi.” · b) „Regele este șeful Bisericii și al statului.” · c) „Doar nobilii pot ocupa funcții publice.”"
+  raspuns: |
+    **a) „Oamenii se nasc și rămân liberi și egali în drepturi.”** Celelalte două variante descriu Vechiul Regim, pe care revoluția îl respingea.
+laborator_start: "nu"
+sectiuni:
+- id: document
+  titlu: "Un document pentru toți oamenii"
+  toc: Documentul
+  md: |
+    **Declarația drepturilor omului și ale cetățeanului** a fost adoptată în Franța la **26 august 1789** și a devenit **preambulul Constituției din 1791**. E un produs al ideilor iluministe și unul dintre cele mai importante documente din istoria drepturilor omului. Ideile ei au inspirat democrații din toată lumea.
+
+    Are **17 articole** și rezumă ideile unor gânditori ca **John Locke**, **Montesquieu** și **Rousseau**. A fost redactată în comun de **abatele Sieyès** și **marchizul Lafayette**. Pornește de la **drepturile naturale**: întreaga putere vine de la **popor**, iar oamenii se nasc și rămân egali în drepturi. Aceeași idee a stat și la baza mișcării împotriva sclaviei din coloniile franceze.
+
+    „Legea este expresia voinței generale”: trebuie să fie la fel pentru toți, să promoveze egalitatea și să interzică doar acțiunile dăunătoare societății. Declarația prevede și largi libertăți, ca **libertatea religioasă** și **libertatea presei**.
+
+    :::rezolvat Exemplu rezolvat: ce drept apără articolul
+    **Cerința:** Articolul 11 spune: „Comunicarea liberă a gândurilor și opiniilor este unul dintre drepturile cele mai de preț ale omului.” Ce drept apără?
+    - Articolul vorbește despre gânduri și opinii exprimate liber.
+    - Asta înseamnă să poți vorbi și scrie fără să fii cenzurat.
+    - Răspuns: **libertatea de exprimare** (a gândurilor și opiniilor).
+    :::
+- id: articole
+  titlu: "Ce spun articolele"
+  toc: Articolele
+  md: |
+    :::cards
+    **Art. 1** oamenii se nasc și rămân liberi și egali în drepturi.
+    **Art. 2** scopul oricărei asociații politice e păstrarea drepturilor naturale: libertatea, proprietatea, siguranța și rezistența la opresiune.
+    **Art. 3** suveranitatea își are originea în națiune.
+    **Art. 4** libertatea înseamnă să faci tot ce nu face rău altora.
+    **Art. 6** legea e expresia voinței generale și e aceeași pentru toți; toți cetățenii sunt egali în fața ei și pot ocupa funcții publice după capacitățile lor.
+    **Art. 7** nimeni nu poate fi acuzat, arestat sau deținut decât în cazurile prevăzute de lege.
+    **Art. 9** orice om e presupus nevinovat până când e declarat vinovat.
+    **Art. 11** libertatea de a-ți exprima gândurile și opiniile.
+    **Art. 17** proprietatea e un drept inviolabil și sacru.
+    :::
+
+    :::sortare Ce apără articolul?
+    cutii: Egalitate | Libertate | Siguranță în fața legii | Proprietate
+    - toți cetățenii pot ocupa funcții publice, după capacitate | 1 | Articolul 6.
+    - oamenii se nasc egali în drepturi | 1 | Articolul 1.
+    - comunicarea liberă a gândurilor și opiniilor | 2 | Articolul 11.
+    - libertatea e să faci tot ce nu face rău altora | 2 | Articolul 4.
+    - nimeni nu e arestat decât în cazurile prevăzute de lege | 3 | Articolul 7.
+    - orice om e presupus nevinovat până la condamnare | 3 | Articolul 9.
+    - proprietatea nu poate fi luată, decât pentru nevoie publică și cu despăgubire | 4 | Articolul 17.
+    :::
+- id: femei
+  titlu: "Simboluri și cei lăsați pe dinafară"
+  toc: Simboluri
+  md: |
+    Documentul a fost decorat cu simboluri:
+
+    :::cards
+    **Triunghiul luminos** ochiul rațiunii.
+    **Femeia din stânga** Franța, care a devenit monarhie constituțională și a rupt lanțurile monarhiei absolute.
+    **Femeia din dreapta** justiția, care arată razele Luminilor și noile reguli dintre cetățeni: drepturile naturale.
+    **Boneta roșie** simbol al libertății; după manual, vine de la sclavii eliberați din Frigia și a fost purtată de revoluționari din 1789.
+    :::
+
+    Declarația nu a garantat drepturile tuturor: **femeile** au rămas excluse. **Olympe de Gouges**, o precursoare a feminismului, a cerut ca ele să fie recunoscute egale cu bărbații și a redactat în **1791** **Declarația drepturilor femeii și ale cetățeanei**. Ea contesta autoritatea masculină și inegalitatea dintre femei și bărbați.
+
+    :::randul Rândul tău: câte articole
+    Din câte articole e alcătuită Declarația drepturilor omului și ale cetățeanului din 1789?
+    raspuns: 17 | articole
+    indiciu: Numărul e între 15 și 20.
+    rezolvare: **17 articole**.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**26 august 1789**: **Declarația drepturilor omului și ale cetățeanului**, **17 articole**, preambul al Constituției din **1791**."
+- "Ideile vin de la **Locke**, **Montesquieu** și **Rousseau**; redactori: Sieyès și **Lafayette**."
+- "Art. 1: oamenii se nasc **liberi și egali**; puterea vine de la **popor**; legea e expresia **voinței generale**."
+- "Libertăți: **religioasă**, a **presei**, de exprimare; **presupunerea de nevinovăție**; proprietatea e un drept inviolabil."
+- "**Femeile** au rămas excluse; **Olympe de Gouges** a scris în **1791** Declarația drepturilor femeii."
+greseli:
+- ["Declarația a fost adoptată în 1776.", "Declarația franceză e din 1789; din 1776 e Declarația de Independență a SUA."]
+- ["Declarația garanta drepturi și femeilor.", "Femeile au rămas excluse; Olympe de Gouges a cerut să fie incluse."]
+- ["Declarația are 7 articole.", "Declarația are 17 articole."]
+glosar:
+- [Declarația drepturilor omului, "document francez din 26 august 1789, în 17 articole"]
+- [drept natural, "ideea că oamenii se nasc egali în drepturi"]
+- [suveranitate, "puterea supremă într-un stat"]
+- [presupunerea de nevinovăție, "regula că un om e socotit nevinovat până e declarat vinovat"]
+- [feminism, "mișcare pentru drepturi egale ale femeilor"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, studiul de caz „Declarația drepturilor omului și ale cetățeanului”."
+- "[Declaration of the Rights of Man and of the Citizen](https://en.wikipedia.org/wiki/Declaration_of_the_Rights_of_Man_and_of_the_Citizen) (Wikipedia): 26 august 1789, 17 articole."
+- "[Olympe de Gouges](https://en.wikipedia.org/wiki/Olympe_de_Gouges) (Wikipedia): Declarația drepturilor femeii, 1791."
+- "[Phrygian cap](https://en.wikipedia.org/wiki/Phrygian_cap) (Wikipedia): boneta frigiană, simbol al libertății."
+linkuri_subsol:
+- [revolutia-franceza.html, "Lecția anterioară: Revoluția franceză"]
+- [napoleon.html, "Lecția următoare: Napoleon I"]
+intrebari:
+- {id: "h63g-m1", at: "document", sec: "document", t: "mcq", q: "În ce an a fost adoptată Declarația drepturilor omului și ale cetățeanului?", o: ["1776", "1804", "1789"], a: 2, e: "La 26 august 1789.", g: {0: "1776 e anul Declarației de Independență a SUA.", 1: "1804 e anul încoronării lui Napoleon."}}
+- {id: "h63g-m2", at: articole, sec: articole, t: tf, q: "Conform Declarației, orice om e presupus nevinovat până e declarat vinovat.", a: true, e: "Articolul 9."}
+- {id: "h63g-m3", at: "femei", sec: "femei", t: "mcq", q: "Cine a redactat în 1791 Declarația drepturilor femeii?", o: ["Olympe de Gouges", "Maria Antoaneta, regina Franței", "Madame de Staël, gazdă de salon"], a: 0, e: "Olympe de Gouges, precursoare a feminismului.", g: {1: "Maria Antoaneta a fost regina Franței.", 2: "Madame de Staël a patronat un salon literar."}}
+- {id: "h63g-1", at: "final", sec: "document", t: "mcq", q: "Din ce idei provine Declarația drepturilor omului din 1789?", o: ["ale Contrareformei", "ale filosofilor iluminiști", "ale monarhiei absolute", "ale Imperiului Otoman din secolul al XVI-lea"], a: 1, e: "Rezumă ideile lui Locke, Montesquieu și Rousseau.", g: {2: "Absolutismul era chiar ținta revoluției."}}
+- {id: "h63g-2", at: final, sec: document, t: match, q: "Potrivește personalitatea cu rolul ei.", pairs: [["Sieyès și Lafayette", "au redactat Declarația"], ["Olympe de Gouges", "Declarația drepturilor femeii"], ["Locke", "drepturile naturale"], ["Rousseau", "contractul social"]], e: "Fiecare personalitate e legată de rolul ei."}
+- {id: "h63g-3", at: final, sec: document, t: tf, q: "Declarația spune că întreaga putere provine de la popor.", a: true, e: "Suveranitatea își are originea în națiune.", g: "Articolul 3 spune că suveranitatea aparține națiunii."}
+- {id: "h63g-4", at: final, sec: articole, t: fill, q: "Declarația are ___ articole; articolul 11 apără libertatea de ___.", a: ["17", "exprimare"], o: ["17", "exprimare", "7", "mișcare"], e: "17 articole; libertatea de exprimare a gândurilor și opiniilor."}
+- {id: "h63g-5", at: "final", sec: "femei", t: "mcq", q: "Ce reprezintă boneta roșie din decorul Declarației?", o: ["autoritatea regelui", "Biserica", "armata", "libertatea"], a: 3, e: "A fost purtată de revoluționari ca simbol al luptei pentru libertate.", g: {0: "Revoluționarii luptau împotriva puterii regelui."}}
+- {id: "h63g-6", at: final, sec: femei, t: tf, q: "Declarația din 1789 a recunoscut femeilor aceleași drepturi ca bărbaților.", a: false, e: "Fals: femeile au rămas excluse, iar Olympe de Gouges a cerut să fie recunoscute egale.", g: "Tocmai de aceea a scris Olympe de Gouges propria declarație."}
+- {id: "h63g-7", at: final, sec: document, t: num, q: "Declarația drepturilor omului a fost adoptată în 1789, iar Declarația de Independență a SUA în 1776. Câți ani sunt între ele?", a: 13, e: "1789 − 1776 = 13 ani.", g: {14: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3565: "Ai adunat anii în loc să scazi."}}

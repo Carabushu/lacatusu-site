@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: gânditori și idei</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="lo"><b>John Locke</b><span class="hj">drepturi</span></button><button type="button" class="chip" data-k="vo"><b>Voltaire</b><span class="hj">toleranță</span></button><button type="button" class="chip" data-k="mo"><b>Montesquieu</b><span class="hj">puteri</span></button><button type="button" class="chip" data-k="ro"><b>Rousseau</b><span class="hj">contract</span></button><button type="button" class="chip" data-k="di"><b>Diderot și d’Alembert</b><span class="hj">Enciclopedia</span></button><button type="button" class="chip" data-k="ne"><b>Isaac Newton</b><span class="hj">Principia</span></button><button type="button" class="chip" data-k="ka"><b>Immanuel Kant</b><span class="hj">„Îndrăznește să cunoști!”</span></button><button type="button" class="chip" data-k="fr"><b>Frederic al II-lea</b><span class="hj">regele filosof</span></button><button type="button" class="chip" data-k="ec"><b>Ecaterina a II-a</b><span class="hj">Rusia</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din ideile epocii Luminilor.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"lo": ["John Locke", "Părintele liberalismului: drepturi naturale (viață, libertate, proprietate)."], "vo": ["Voltaire", "A apărat toleranța și libertatea presei; Candide, Dicționar filosofic."], "mo": ["Montesquieu", "Spiritul legilor: separarea puterilor în stat."], "ro": ["Rousseau", "Contractul social între conducător și cetățeni."], "di": ["Diderot și d’Alembert", "Au coordonat Enciclopedia, 1751–1772."], "ne": ["Isaac Newton", "A studiat mișcarea corpurilor și a arătat că universul are legi naturale."], "ka": ["Immanuel Kant", "A rezumat spiritul epocii: folosește-ți propria rațiune."], "fr": ["Frederic al II-lea", "Monarh al Prusiei, prieten cu Voltaire; a făcut reforme luminate."], "ec": ["Ecaterina a II-a", "Împărăteasa Rusiei (1762–1796), monarh influențat de Iluminism."]}, Q0 = [{"p": "Atinge gânditorul care a explicat <b>separarea puterilor</b>.", "k": ["mo"], "e": "Montesquieu, în Spiritul legilor."}, {"p": "Atinge cei doi coordonatori ai <b>Enciclopediei</b>.", "k": ["di"], "e": "Diderot și d’Alembert."}, {"p": "Atinge autorul <b>Principiei</b>.", "k": ["ne"], "e": "Isaac Newton."}, {"p": "Atinge gânditorul care a propus <b>contractul social</b>.", "k": ["ro"], "e": "Rousseau."}, {"p": "Atinge monarhul numit <b>„regele filosof”</b>.", "k": ["fr"], "e": "Frederic al II-lea al Prusiei."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

@@ -1,0 +1,141 @@
+slug: revolutia-glorioasa
+titlu: "Revoluția glorioasă"
+eticheta: "Istorie · Unitatea 3 · Lecția 1 din 9"
+intrebare: "Poate un Parlament să schimbe un rege fără ca măcar o persoană să moară?"
+intro: "Cunoști Anglia secolului al XVII-lea: un rege care vrea să conducă singur, un Parlament care nu se lasă, un război, o republică și, la final, o schimbare de domnie fără luptă. Afli cum s-au născut regulile după care sunt conduse țările de azi."
+durata: cam 25 de minute
+descriere: "Revoluția glorioasă pe înțelesul clasei a VI-a: Carol I, războiul civil, Cromwell, Republica, Restaurația, Wilhelm de Orania, Declarația Drepturilor și prima monarhie constituțională din Europa."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O coroană deasupra unei clădiri cu turn și o balanță">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M120 120 L130 70 L160 100 L200 60 L240 100 L270 70 L280 120 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M110 135 H290"/>
+  <path d="M70 250 V190 H180 V250 M105 190 V160 H145 V190 M125 160 V135"/>
+  <path d="M230 250 V190 M200 200 H260 M200 200 L190 225 H210 Z M260 200 L250 225 H270 Z"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Cum se numește forma de guvernământ apărută în Anglia în 1689, în care regele trebuie să guverneze respectând legea?"
+  variante: "a) monarhie absolută · b) republică federală · c) monarhie constituțională"
+  raspuns: |
+    **c) monarhie constituțională.** Regele Wilhelm de Orania a acceptat Declarația Drepturilor, iar Anglia a devenit prima monarhie constituțională din Europa.
+laborator_start: "nu"
+sectiuni:
+- id: drepturi
+  titlu: "Drepturi scrise și un Parlament puternic"
+  toc: Parlamentul
+  md: |
+    Încă din Evul Mediu, englezii au scris ce nu are voie să facă regele. În **Magna Charta Libertatum** (1215) scria că niciun om liber nu poate fi închis fără judecată și că nu se plătește nicio taxă fără acordul reprezentanților. În **Petiția Dreptului** (1628) se spunea la fel: nimeni nu poate fi arestat fără sentință, iar taxele și impozitele se aprobă **numai de Parlament**.
+
+    Instituția la care trimit ambele texte este **Parlamentul**. El votează impozitele și legile, deci regele are nevoie de el. Parlamentul avea două camere:
+
+    :::cards
+    **Camera Lorzilor** reunea nobilii și înalți reprezentanți ai Bisericii.
+    **Camera Comunelor** reunea reprezentanți aleși, dar cei mai mulți oameni nu aveau drept de vot.
+    :::
+
+    La începutul secolului al XVII-lea, **marea majoritate a populației** nu avea drepturi politice. Parlamentul era totuși puternic: fără el, regele nu putea strânge bani din impozite.
+
+    :::rezolvat Exemplu rezolvat: ce au în comun două documente
+    **Cerința:** Menționează o asemănare între Magna Charta (1215) și Petiția Dreptului (1628).
+    - Citești Magna Charta: niciun om liber nu poate fi închis fără judecată legală.
+    - Citești Petiția Dreptului: nimeni nu poate fi arestat fără o sentință judecătorească.
+    - Răspuns: ambele apără libertatea persoanei, adică omul nu e arestat fără judecată.
+    :::
+- id: razboi
+  titlu: "De la război civil la republică"
+  toc: Războiul civil
+  md: |
+    În secolul al XVII-lea, Anglia era condusă de dinastia **Stuart**. Regele **Carol I** (1625–1649) a încercat să introducă **absolutismul**, să impună religia catolică și să conducă fără Parlament. Avea însă nevoie de bani, deci de un Parlament care să voteze impozitele. Parlamentarii au cerut ca drepturile lor istorice să fie respectate și puterea regelui să fie limitată.
+
+    Rezultatul a fost **războiul civil (1642–1649)**: armata regelui s-a luptat cu armata Parlamentului, condusă de **Oliver Cromwell**. Parlamentul a câștigat, de pildă la **Naseby**, regele a fost capturat și **executat**.
+
+    :::cards
+    **1649, Republica** statul nu mai are rege; conducerea e asigurată de reprezentanți aleși.
+    **1653, Protectoratul** o dictatură militară: puterea aparține lui Cromwell, sprijinit de armată, cu titlul de Lord Protector.
+    **1660, Restaurația** moare Cromwell, iar Stuarții revin: pe tron urcă **Carol al II-lea** (1660–1685).
+    :::
+
+    Carol al II-lea a colaborat cu Parlamentul. În **1679** a fost votat **Habeas Corpus Act**, care a reafirmat libertățile individuale. În epoca republicii s-au conturat și două tendințe politice, din care au apărut cele două mari partide: **tory** (susținători ai monarhiei și ai anglicanismului) și **whig** (adversari ai absolutismului).
+
+    :::ordine Pune în ordine etapele revoluției engleze
+    intrebare: Care e ordinea corectă, de la cea mai veche la cea mai nouă?
+    - Începe războiul civil dintre rege și Parlament | Armata regelui contra armatei Parlamentului. | 1642
+    - Regele e executat și e proclamată Republica | Statul rămâne fără rege. | 1649
+    - Cromwell instituie Protectoratul | Dictatură militară. | 1653
+    - Stuarții revin pe tron | Carol al II-lea devine rege. | 1660
+    - Parlamentul îl înlătură pe Iacob al II-lea | Revoluția glorioasă. | 1688
+    :::
+
+    :::rezolvat Exemplu rezolvat: cât a durat războiul civil
+    **Cerința:** Războiul civil a început în 1642 și s-a încheiat în 1649. Câți ani a durat?
+    - Anul de sfârșit: 1649.
+    - Anul de început: 1642.
+    - Scazi: 1649 − 1642 = 7.
+    - Răspuns: 7 ani.
+    :::
+- id: glorioasa
+  titlu: "Revoluția glorioasă și monarhia constituțională"
+  toc: 1688–1689
+  md: |
+    Succesorul lui Carol al II-lea, **Iacob al II-lea Stuart** (1685–1688), a vrut din nou să restabilească religia catolică și să instaureze absolutismul. În **1688**, Parlamentul a decis să-l înlăture și a chemat pe tron pe **Wilhelm de Orania** (1689–1702), conducătorul Olandei și ginerele lui Iacob.
+
+    Schimbarea s-a făcut **fără vărsare de sânge**, de aceea evenimentul se numește **„revoluția glorioasă”**. În **1689**, noul rege a acceptat să respecte **Declarația Drepturilor**, un act cu valoare constituțională. Așa a apărut **prima monarhie constituțională din Europa**: regele este obligat să guverneze respectând legea.
+
+    :::cards
+    **Puterea legislativă** revine Parlamentului: Camera Lorzilor și Camera Comunelor.
+    **Puterea executivă** aparține monarhului și guvernului.
+    **Puterea judecătorească** e exercitată de tribunale și instanțe.
+    :::
+
+    Aceasta e **separarea puterilor în stat**. Membrii Camerei Comunelor erau aleși prin **vot cenzitar**: avea dreptul să voteze doar cine avea avere, deci mulți cetățeni rămâneau în afara treburilor publice. În **1707**, prin uniunea dintre Anglia și Scoția, s-a format **Regatul Unit al Marii Britanii**; în 1801 li s-a alăturat și Irlanda.
+
+    :::curios Pentru curioși: John Locke și contractul social
+    Filosoful **John Locke** a scris în 1690 că oamenii se nasc cu drepturi naturale, adică libertate, egalitate și independență. Conducătorii nu guvernează „de la Dumnezeu”, ci printr-un **contract social**: dacă încalcă drepturile oamenilor, aceștia au motiv să-i răstoarne. Ideile lui au justificat revoluția glorioasă.
+    :::
+
+    :::randul Rândul tău: durata unei domnii
+    Carol al II-lea Stuart a domnit între 1660 și 1685. Câți ani a domnit?
+    raspuns: 25 | ani
+    indiciu: Scazi anul de început din anul de sfârșit.
+    rezolvare: 1685 − 1660 = **25 de ani**.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "Documentele care apără libertățile: **Magna Charta** (1215) și **Petiția Dreptului** (1628); instituția-cheie e **Parlamentul**."
+- "**Carol I Stuart** a vrut să conducă fără Parlament; **războiul civil** (1642–1649) a fost câștigat de **Parlament**, condus de **Cromwell**."
+- "Etapele: **Republica** (1649), **Protectoratul** (1653), **Restaurația** (1660)."
+- "**Revoluția glorioasă** (1688–1689): **Iacob al II-lea** e înlăturat, iar **Wilhelm de Orania** acceptă **Declarația Drepturilor**."
+- "Anglia devine **monarhie constituțională**, cu **separarea puterilor**; Camera Comunelor e aleasă prin **vot cenzitar**."
+greseli:
+- ["Revoluția glorioasă a fost un război sângeros.", "A fost o schimbare de domnie fără vărsare de sânge."]
+- ["Protectoratul a fost condus de Carol al II-lea.", "Protectoratul (1653) a fost dictatura militară a lui Cromwell."]
+- ["Vot cenzitar înseamnă că votează toți cetățenii.", "Vot cenzitar înseamnă că votează doar cei cu avere."]
+glosar:
+- [Parlament, "instituție care votează legile și impozitele"]
+- [protectorat, "formă de conducere introdusă de Cromwell în 1653, cu titlul de Lord Protector"]
+- [război civil, "luptă armată între grupări politice din interiorul aceluiași stat"]
+- [republică, "formă de guvernământ în care conducerea e asigurată de reprezentanți aleși"]
+- [monarhie constituțională, "monarhie în care regele guvernează respectând legea"]
+- [vot cenzitar, "vot rezervat celor care au o anumită avere"]
+- [separarea puterilor, "împărțirea puterii în legislativă, executivă și judecătorească"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, lecția „Revoluția glorioasă”."
+- "[English Civil War](https://en.wikipedia.org/wiki/English_Civil_War) (Wikipedia): 1642–1649, Cromwell, execuția lui Carol I."
+- "[Glorious Revolution](https://en.wikipedia.org/wiki/Glorious_Revolution) (Wikipedia): 1688–1689, Wilhelm de Orania, Declaration of Rights."
+- "[Habeas Corpus Act 1679](https://en.wikipedia.org/wiki/Habeas_Corpus_Act_1679) (Wikipedia)."
+- "[John Locke](https://en.wikipedia.org/wiki/John_Locke) (Wikipedia): drepturi naturale, contract social."
+linkuri_subsol:
+- [iluminismul.html, "Lecția următoare: Iluminismul"]
+intrebari:
+- {id: "h63a-m1", at: "drepturi", sec: "drepturi", t: "mcq", q: "Care instituție aproba impozitele în Anglia, după Petiția Dreptului (1628)?", o: ["Biserica Anglicană", "Armata regală", "Parlamentul"], a: 2, e: "Taxele și impozitele se aprobau numai de Parlament.", g: {0: "Biserica Anglicană era o instituție religioasă, nu aproba impozitele."}}
+- {id: "h63a-m2", at: razboi, sec: razboi, t: tf, q: "Războiul civil englez (1642–1649) a fost câștigat de armata regelui.", a: false, e: "Fals: l-a câștigat armata Parlamentului, condusă de Oliver Cromwell.", g: "Regele a pierdut războiul, a fost capturat și executat."}
+- {id: "h63a-m3", at: "glorioasa", sec: "glorioasa", t: "mcq", q: "Cine a fost adus pe tronul Angliei în 1689?", o: ["Wilhelm de Orania", "Carol al II-lea Stuart", "Oliver Cromwell, Lordul Protector"], a: 0, e: "Wilhelm de Orania, ginerele lui Iacob al II-lea.", g: {1: "Carol al II-lea a domnit între 1660 și 1685.", 2: "Cromwell n-a fost rege; a condus Protectoratul."}}
+- {id: "h63a-1", at: "final", sec: "razboi", t: "mcq", q: "La începutul secolului al XVII-lea, pe tronul Angliei se afla dinastia:", o: ["Orania", "Stuart", "Tudor", "Habsburg"], a: 1, e: "Carol I era din dinastia Stuart; Tudorii (Henric al VIII-lea, Elisabeta I) domniseră înainte.", g: {0: "Orania e dinastia lui Wilhelm, adus pe tron abia în 1689.", 2: "Tudorii domniseră în secolul al XVI-lea."}}
+- {id: "h63a-2", at: final, sec: razboi, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1649", "Republica"], ["1653", "Protectoratul"], ["1660", "Restaurația Stuarților"], ["1688", "Revoluția glorioasă"]], e: "Etapele revoluției engleze, în ordine cronologică."}
+- {id: "h63a-3", at: final, sec: razboi, t: tf, q: "Protectoratul a fost o dictatură militară a lui Oliver Cromwell.", a: true, e: "Din 1653, Cromwell conducea sprijinit de armată."}
+- {id: "h63a-4", at: final, sec: glorioasa, t: fill, q: "Revoluția glorioasă a dus la prima monarhie ___ din Europa, iar membrii Camerei Comunelor erau aleși prin vot ___.", a: ["constituțională", "cenzitar"], o: ["constituțională", "cenzitar", "absolută", "universal"], e: "Monarhie constituțională; vot cenzitar, limitat de avere."}
+- {id: "h63a-5", at: "final", sec: "glorioasa", t: "mcq", q: "Cum se numește actul acceptat de Wilhelm de Orania în 1689?", o: ["Magna Charta", "Petiția Dreptului", "Habeas Corpus Act din 1679", "Declarația Drepturilor"], a: 3, e: "Declarația Drepturilor avea valoare constituțională.", g: {0: "Magna Charta e din 1215.", 1: "Petiția Dreptului e din 1628, din vremea lui Carol I.", 2: "Habeas Corpus Act e din 1679, din vremea lui Carol al II-lea."}}
+- {id: "h63a-6", at: final, sec: glorioasa, t: num, q: "Revoluția glorioasă a avut loc în 1688. Câți ani au trecut de la execuția lui Carol I, în 1649?", a: 39, e: "1688 − 1649 = 39 de ani.", g: {40: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3337: "Ai adunat anii în loc să scazi."}}
+- {id: "h63a-7", at: final, sec: drepturi, t: tf, q: "Parlamentul englez avea două camere: Camera Lorzilor și Camera Comunelor.", a: true, e: "Împreună ele formau puterea legislativă."}

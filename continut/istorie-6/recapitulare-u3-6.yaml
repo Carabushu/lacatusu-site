@@ -1,0 +1,140 @@
+slug: recapitulare-u3-6
+titlu: "Recapitulare: Spre o nouă societate"
+eticheta: "Istorie · Unitatea 3 · Recapitulare"
+intrebare: "Ce leagă un rege judecat, o declarație din Philadelphia, o fortăreață cucerită și o locomotivă?"
+intro: "Treci repede prin toată unitatea: revoluțiile, ideile Luminilor, Napoleon și mașinile care au schimbat lumea. La final poți încerca testele cu notă."
+durata: cam 25 de minute
+descriere: "Recapitulare pentru clasa a VI-a, Spre o nouă societate: revoluția glorioasă, Iluminismul, revoluția americană, revoluția franceză, Napoleon și revoluția industrială, cu date, personalități și jocuri."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O axă a timpului cu patru puncte: o coroană, o torță, un steag și un tren">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30 220 H370"/>
+  <circle cx="80" cy="220" r="8" fill="#fff"/><circle cx="160" cy="220" r="8" fill="#fff"/><circle cx="240" cy="220" r="8" fill="#fff"/><circle cx="320" cy="220" r="8" fill="#fff"/>
+  <path d="M55 190 L60 150 L72 175 L80 145 L88 175 L100 150 L105 190 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M160 190 V140 M160 140 Q145 120 160 100 Q175 120 160 140"/>
+  <path d="M240 190 V130 M240 135 H285 V165 H240"/>
+  <path d="M295 190 H345 V170 H325 V155 H315 V170 H295 Z"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste evenimente s-a petrecut cel mai devreme?"
+  variante: "a) căderea Bastiliei · b) Revoluția glorioasă · c) Declarația de Independență a SUA"
+  raspuns: |
+    **b) Revoluția glorioasă** (1688–1689). Declarația de Independență e din 1776, iar căderea Bastiliei din 1789.
+laborator_start: "nu"
+sectiuni:
+- id: axa
+  titlu: "Axa timpului"
+  toc: Datele
+  md: |
+    :::cards
+    **1642–1649** războiul civil englez.
+    **1688–1689** Revoluția glorioasă; **Declarația Drepturilor**.
+    **1751–1772** Enciclopedia lui Diderot și d’Alembert.
+    **4 iulie 1776** Declarația de Independență a SUA.
+    **1781** Yorktown.
+    **1787** Constituția SUA.
+    **14 iulie 1789** căderea Bastiliei.
+    **26 august 1789** Declarația drepturilor omului și ale cetățeanului.
+    **21 septembrie 1792** Republica în Franța.
+    **1804** Napoleon, împărat.
+    **1815** Waterloo.
+    :::
+
+    :::ordine Pune faptele în ordine cronologică
+    intrebare: Care e ordinea corectă, de la cel mai vechi la cel mai nou?
+    - Se încheie războiul civil englez | Parlamentul câștigă. | 1649
+    - Wilhelm de Orania acceptă Declarația Drepturilor | Prima monarhie constituțională din Europa. | 1689
+    - Congresul adoptă Declarația de Independență | Coloniile se separă de Anglia. | 1776
+    - Parizienii cuceresc Bastilia | Începe revoluția franceză. | 1789
+    - Napoleon e încoronat împărat | Începe Imperiul. | 1804
+    :::
+
+    :::rezolvat Exemplu rezolvat: secolul unui eveniment
+    **Cerința:** Marchează secolul în care a avut loc Revoluția glorioasă.
+    - Revoluția glorioasă a fost în 1688–1689.
+    - Anii 1601–1700 formează secolul al XVII-lea.
+    - Răspuns: **secolul al XVII-lea**.
+    :::
+
+    :::randul Rândul tău: secolul Declarației
+    În ce secol a fost adoptată Declarația de Independență a SUA (1776)? Răspunde cu numărul în cifre romane.
+    raspuns: XVIII / 18 / secolul al XVIII-lea
+    indiciu: Anii 1701–1800 formează un singur secol.
+    rezolvare: **Secolul al XVIII-lea** (anii 1701–1800).
+    :::
+- id: oameni
+  titlu: "Personalități și idei"
+  toc: Personalitățile
+  md: |
+    :::cards
+    **Anglia** Carol I, Cromwell, Iacob al II-lea, Wilhelm de Orania, Locke.
+    **Iluminism** Newton, Voltaire, Montesquieu, Rousseau, Diderot, d’Alembert, Frederic al II-lea.
+    **SUA** Jefferson, Franklin, Washington.
+    **Franța** Ludovic al XVI-lea, Robespierre, Olympe de Gouges, Napoleon.
+    **Revoluția industrială** Watt, Hargreaves, Fulton, Stephenson, Morse, Dickens.
+    :::
+
+    :::sortare Cine în ce țară sau epocă?
+    cutii: Anglia | Franța | SUA
+    runda: 12
+    - Oliver Cromwell | 1 | Conducătorul armatei Parlamentului și al Protectoratului.
+    - Wilhelm de Orania | 1 | Adus pe tron în 1689.
+    - James Watt | 1 | A perfecționat motorul cu abur.
+    - Robespierre | 2 | Conducătorul iacobinilor.
+    - Napoleon Bonaparte | 2 | General, apoi împărat al francezilor.
+    - Olympe de Gouges | 2 | A scris Declarația drepturilor femeii.
+    - Thomas Jefferson | 3 | Autorul Declarației de Independență.
+    - Benjamin Franklin | 3 | A obținut sprijin în Europa.
+    - George Washington | 3 | Primul președinte.
+    :::
+- id: idei
+  titlu: "Regimuri și principii"
+  toc: Principii
+  md: |
+    **Separarea puterilor** (Montesquieu): legislativă, executivă, judecătorească; aplicată în **monarhia constituțională** engleză (1689), în **Constituția SUA** (1787, republică federală) și în **Constituția franceză din 1791**.
+
+    **Contractul social** (Rousseau); **drepturile naturale** (Locke); **opinia publică**, formată în cafenele, saloane și presă.
+
+    **Franța:** Vechiul Regim (trei stări), apoi monarhie constituțională (1791), Republica (1792), Teroarea (iacobinii), Directorat, Consulat, Imperiu (1804–1814).
+
+    :::test
+    **Cum arată testul:** de obicei ți se cere să **plasezi evenimente pe axa timpului**, să alegi răspunsul corect, să **asociezi** personalitatea cu invenția sau ideea, să scrii un text cu termeni dați și o **fișă biografică**.
+    ---
+    **Încearcă:** după recapitulare, fă testele cu notă din această unitate.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Revoluția glorioasă** (1688–1689): **monarhie constituțională**, **Declarația Drepturilor**, regele **Wilhelm de Orania**."
+- "**Iluminismul** (sec. XVIII): **Locke** (drepturi naturale), **Montesquieu** (separarea puterilor), **Rousseau** (contractul social)."
+- "**SUA**: **4 iulie 1776**, **Yorktown** (1781), **Constituția** din 1787, **republică federală**."
+- "**Franța**: **Bastilia** (14 iulie 1789), **Declarația drepturilor omului** (1789), **Republica** (1792), **Teroarea**."
+- "**Napoleon**: **Consulat** (1799), **Imperiu** (1804), **Waterloo** (1815); **Revoluția industrială**: motorul cu abur al lui **James Watt**."
+greseli:
+- ["Revoluția glorioasă a avut loc în secolul al XVIII-lea.", "Revoluția glorioasă a avut loc în 1688–1689, în secolul al XVII-lea."]
+- ["SUA sunt monarhie constituțională.", "SUA sunt republică federală."]
+- ["Napoleon a fost înfrânt la Austerlitz.", "Austerlitz (1805) a fost o victorie; Napoleon a fost înfrânt la Waterloo (1815)."]
+glosar:
+- [monarhie constituțională, "monarhie în care regele guvernează respectând legea"]
+- [republică federală, "stat în care puterea e împărțită între guvernul federal și cele locale"]
+- [Iluminism, "curent care are încredere în rațiune și în știință"]
+- [Vechiul Regim, "absolutismul monarhic și societatea pe stări, dinainte de 1789"]
+- [revoluție industrială, "procesul de înlocuire a muncii manuale cu mașini"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, „Recapitulare” și „Evaluare”."
+- "Lecțiile din această unitate (cu sursele lor): Revoluția glorioasă, Iluminismul, Montesquieu, Rousseau, Voltaire, Opinia publică, Constituirea S.U.A., Revoluția franceză, Declarația drepturilor omului, Napoleon, Revoluția industrială."
+linkuri_subsol:
+- [revolutia-industriala.html, "Lecția anterioară: Revoluția industrială"]
+- [teste-u3.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "h63z-m1", at: "axa", sec: "axa", t: "mcq", q: "În ce an a fost adoptată Declarația de Independență a SUA?", o: ["1689", "1804", "1776"], a: 2, e: "La 4 iulie 1776.", g: {0: "1689 e anul Declarației Drepturilor din Anglia.", 1: "1804 e anul încoronării lui Napoleon."}}
+- {id: "h63z-m2", at: oameni, sec: oameni, t: tf, q: "Robespierre a fost conducătorul iacobinilor.", a: true, e: "A introdus Teroarea."}
+- {id: "h63z-m3", at: "idei", sec: "idei", t: "mcq", q: "Cine a formulat teoria separării puterilor în stat?", o: ["Montesquieu", "Rousseau, autorul Contractului social", "Voltaire, autorul lui Candide"], a: 0, e: "În Spiritul legilor.", g: {1: "Rousseau a propus contractul social."}}
+- {id: "h63z-1", at: final, sec: axa, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1689", "Declarația Drepturilor"], ["1776", "Declarația de Independență a SUA"], ["1789", "căderea Bastiliei"], ["1815", "Waterloo"]], e: "Patru date-cheie ale unității."}
+- {id: "h63z-2", at: final, sec: oameni, t: match, q: "Potrivește personalitatea cu rolul ei.", pairs: [["Wilhelm de Orania", "monarhul adus pe tron în 1689"], ["Thomas Jefferson", "autorul Declarației de Independență"], ["Maximilien Robespierre", "conducătorul iacobinilor"], ["James Watt", "motorul cu abur"]], e: "Fiecare personalitate e legată de rolul ei."}
+- {id: "h63z-3", at: "final", sec: "idei", t: "mcq", q: "Care formă de guvernământ au adoptat SUA prin Constituția din 1787?", o: ["monarhia constituțională", "republica federală", "monarhia absolută", "imperiul"], a: 1, e: "Republică federală, cu separarea puterilor.", g: {0: "Monarhie constituțională a devenit Anglia în 1689."}}
+- {id: "h63z-4", at: final, sec: idei, t: fill, q: "Revoluția industrială a început în ___, iar Napoleon a fost înfrânt definitiv la ___.", a: ["Anglia", "Waterloo"], o: ["Anglia", "Waterloo", "Franța", "Austerlitz"], e: "Anglia; Waterloo."}
+- {id: "h63z-5", at: final, sec: axa, t: tf, q: "Bastilia a căzut în 1789.", a: true, e: "La 14 iulie 1789."}
+- {id: "h63z-6", at: final, sec: axa, t: num, q: "Între Revoluția glorioasă (1688) și căderea Bastiliei (1789), câți ani au trecut?", a: 101, e: "1789 − 1688 = 101 ani.", g: {102: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3477: "Ai adunat anii în loc să scazi."}}
+- {id: "h63z-7", at: "final", sec: "idei", t: "mcq", q: "Care dintre acestea NU face parte din Franța napoleoniană?", o: ["Consulatul, regimul din 1799–1804", "Codul civil", "bacalaureatul", "Declarația Drepturilor din 1689"], a: 3, e: "Declarația Drepturilor din 1689 e engleză; celelalte sunt franceze, napoleoniene.", g: {0: "Consulatul (1799–1804) a fost un regim francez.", 1: "Codul civil e din 1804, din vremea lui Napoleon."}}

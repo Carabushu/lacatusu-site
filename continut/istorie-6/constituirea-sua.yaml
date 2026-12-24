@@ -1,0 +1,138 @@
+slug: constituirea-sua
+titlu: "Constituirea S.U.A.: Declarația de Independență și Constituția"
+eticheta: "Istorie · Unitatea 3 · Lecția 5 din 9"
+intrebare: "Cum se poate naște o țară nouă dintr-o ceartă despre taxe?"
+intro: "Cunoști povestea a treisprezece colonii de peste ocean care s-au săturat să primească legi de la Londra, au pornit un război și au scris o Constituție care încă mai e în vigoare. Afli cine, când și ce a hotărât."
+durata: cam 25 de minute
+descriere: "Constituirea Statelor Unite pe înțelesul clasei a VI-a: cele 13 colonii, Partida de ceai de la Boston, Declarația de Independență din 1776, războiul, Yorktown și Constituția din 1787."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O corabie cu pânze lângă un țărm, cu un steag și o stea">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M50 215 H200 L180 250 H75 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M125 215 V100 M125 108 H180 L125 195 M125 120 L85 195 H125"/>
+  <path d="M30 265 Q90 253 150 265 Q210 277 270 265"/>
+  <path d="M290 250 V120 M290 125 H350 V175 H290"/>
+  <path d="M320 140 L324 150 L334 150 L326 156 L329 166 L320 160 L311 166 L314 156 L306 150 L316 150 Z"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care era sloganul coloniștilor americani, moștenit din tradiția engleză?"
+  variante: "a) „Libertate, egalitate, fraternitate!” · b) „Statul sunt eu!” · c) „Nicio taxă fără reprezentare!”"
+  raspuns: |
+    **c) „Nicio taxă fără reprezentare!”** Coloniștii voiau reprezentanți în Parlamentul de la Londra, care le impunea taxe fără să-i consulte. Primul slogan e al Revoluției franceze, al doilea e atribuit lui Ludovic al XIV-lea.
+laborator_start: "nu"
+sectiuni:
+- id: colonii
+  titlu: "Treisprezece colonii nemulțumite"
+  toc: Coloniile
+  md: |
+    În secolele XVII–XVIII, englezii au întemeiat pe **coasta de est** a Americii de Nord **13 colonii**, parte a Imperiului colonial britanic. În **1620**, pe nava **Mayflower**, coloniștii au semnat un document, **Mayflower Compact**, prin care au stabilit principii de guvernare pentru noua colonie.
+
+    Treptat au apărut nemulțumiri: coloniștii voiau **reprezentanți în Parlamentul de la Londra**, care le impunea legi fără să-i consulte. Legile limitau drepturile lor politice și civile. Prin **Actele de navigație**, mărfurile puteau fi transportate doar cu nave englezești, iar produsele britanice (zahăr, timbre, cărți) erau taxate.
+
+    În **1773**, coloniștii au protestat împotriva obligației de a cumpăra ceai numai de la **Compania Indiilor Orientale**, o măsură prin care Londra aduna o taxă în plus. A urmat **Partida de ceai de la Boston**: oameni deghizați în indieni au aruncat în mare încărcătura a trei nave englezești. Reacția Londrei a unit coloniile, iar în **1774** s-a ținut la **Philadelphia** primul Congres continental, care a redactat o declarație cu drepturile americanilor.
+
+    :::rezolvat Exemplu rezolvat: două revendicări ale coloniștilor
+    **Cerința:** Din declarația Primului Congres Continental (1774) selectează două revendicări ale coloniștilor.
+    - Coloniștii cer să se bucure de drepturile supușilor născuți liberi în Anglia.
+    - Cer ca dreptul de a participa la adunarea legislativă să fie respectat: dacă nu sunt reprezentați la Londra, vor legislația proprie, în adunările coloniilor.
+    - Răspuns: drepturile supușilor liberi și dreptul de reprezentare (să-și facă ei înșiși legile).
+    :::
+
+    [[lab carduri]]
+- id: independenta
+  titlu: "Declarația de Independență și războiul"
+  toc: Războiul
+  md: |
+    În **1775**, la **Lexington**, a avut loc prima confruntare cu britanicii. Armata americană a ajuns sub comanda lui **George Washington**. La **4 iulie 1776**, Congresul de la Philadelphia a adoptat **Declarația de Independență**, redactată în mare parte de avocatul **Thomas Jefferson**, viitor al treilea președinte al SUA. Documentul consacra **separarea coloniilor de metropolă**.
+
+    În **1777**, americanii au câștigat la **Saratoga**. **Benjamin Franklin** a călătorit în Europa și a obținut sprijin militar francez, spaniol și olandez. Succesul de la **Yorktown** (**1781**) a pus capăt războiului și a dus la recunoașterea independenței de către Marea Britanie.
+
+    :::test
+    **Manualul scrie** că la Lexington (1775) americanii s-au bătut „sub comanda lui George Washington”. Pentru test, reține că Washington e comandantul american.
+    ---
+    **Ce știu istoricii azi:** Washington nu era la Lexington (aprilie 1775), unde au luptat miliții locale. Congresul l-a numit comandant al armatei americane în iunie 1775.
+    :::
+
+    :::ordine Pune în ordine evenimentele
+    intrebare: Care e ordinea corectă, de la cel mai vechi la cel mai nou?
+    - Partida de ceai de la Boston | Protest împotriva taxei pe ceai. | 1773
+    - Primul Congres continental la Philadelphia | Coloniile se solidarizează. | 1774
+    - Prima confruntare cu britanicii la Lexington | Începe războiul. | 1775
+    - Congresul adoptă Declarația de Independență | Separarea de metropolă. | 1776
+    - Victoria americană de la Yorktown | Se încheie războiul. | 1781
+    :::
+- id: constitutia
+  titlu: "Constituția din 1787"
+  toc: Constituția
+  md: |
+    În **1787** a fost adoptată **Constituția Statelor Unite ale Americii**, document rămas în vigoare până azi. Statul american e o **republică federală**: puterea e împărțită între conducerea **federală** și conducerea **locală**, fiecare stat având un guvernator și instituții proprii. Constituția se bazează pe **separarea puterilor** și garantează drepturile și libertățile cetățenilor.
+
+    :::cards
+    **Puterea legislativă** Congresul, format din **Senat** și **Camera Reprezentanților**.
+    **Puterea executivă** **Președintele**, ales pe 4 ani; e comandantul suprem al armatei și numește ambasadori și judecători, cu avizul Senatului.
+    **Puterea judecătorească** Curtea Supremă și instanțele.
+    :::
+
+    **George Washington**, comandantul care condusese forțele americane, a devenit **primul președinte**. Independența SUA se sărbătorește pe **4 iulie**.
+
+    :::test
+    **Notezi:** SUA = **republică federală**, Constituția din **1787**, separarea puterilor, primul președinte: **George Washington**.
+    ---
+    **Comparație SUA – Marea Britanie:** ambele au separarea puterilor, dar SUA e republică (cu președinte), iar Marea Britanie e monarhie constituțională (cu rege).
+    :::
+
+    :::rezolvat Exemplu rezolvat: câți ani de la independență la Constituție
+    **Cerința:** Independența a fost proclamată în 1776, iar Constituția a fost adoptată în 1787. Câți ani au trecut?
+    - Anul Constituției: 1787.
+    - Anul Declarației: 1776.
+    - Scazi: 1787 − 1776 = 11.
+    - Răspuns: 11 ani.
+    :::
+
+    :::randul Rândul tău: de la Lexington la Yorktown
+    Prima confruntare cu britanicii a fost în 1775, iar victoria de la Yorktown în 1781. Câți ani au trecut?
+    raspuns: 6 | ani
+    indiciu: Scazi anul de început din anul de sfârșit.
+    rezolvare: 1781 − 1775 = **6 ani**.
+    :::
+
+    :::curios Pentru curioși: Ziua recunoștinței
+    Americanii sărbătoreau încă din 1621 „Sărbătoarea recoltei”, începută de coloniștii de pe Mayflower. În 1789, George Washington a proclamat o Zi Națională a Recunoștinței, în onoarea noii Constituții.
+    :::
+pe_scurt:
+- "**13 colonii** britanice pe coasta de est; sloganul: „**Nicio taxă fără reprezentare!**”."
+- "**1773** Partida de ceai de la **Boston**; **1774** Primul Congres continental la **Philadelphia**."
+- "**4 iulie 1776**: **Declarația de Independență** (redactată de **Thomas Jefferson**); Saratoga (1777), **Yorktown** (1781)."
+- "**1787**: Constituția SUA: **republică federală**, **separarea puterilor**; primul președinte, **George Washington**."
+greseli:
+- ["Partida de ceai a fost o petrecere.", "A fost un protest: coloniștii au aruncat ceaiul în mare."]
+- ["SUA sunt monarhie constituțională.", "SUA sunt republică federală."]
+- ["Independența SUA se sărbătorește pe 14 iulie.", "Independența SUA se sărbătorește pe 4 iulie."]
+glosar:
+- [colonie, "teritoriu condus de un stat din afara lui"]
+- [boicot, "refuzul de a cumpăra sau de a avea relații, ca protest"]
+- [Congres, "reuniune în care delegații dezbat probleme politice majore"]
+- [federal, "uniune în care statele membre cedează o parte din suveranitate guvernului central"]
+- [Declarația de Independență, "documentul din 1776 care a separat coloniile de Marea Britanie"]
+- [Constituție, "legea fundamentală a unui stat"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, lecția „Constituirea S.U.A.”."
+- "[American Revolution](https://en.wikipedia.org/wiki/American_Revolution) (Wikipedia): 1775–1783."
+- "[United States Declaration of Independence](https://en.wikipedia.org/wiki/United_States_Declaration_of_Independence) (Wikipedia): 4 iulie 1776."
+- "[United States Constitution](https://en.wikipedia.org/wiki/United_States_Constitution) (Wikipedia): 1787."
+- "[Mayflower Compact](https://en.wikipedia.org/wiki/Mayflower_Compact) (Wikipedia): 1620."
+linkuri_subsol:
+- [opinia-publica.html, "Lecția anterioară: Opinia publică. Viața cotidiană"]
+- [revolutia-franceza.html, "Lecția următoare: Revoluția franceză"]
+intrebari:
+- {id: "h63e-m1", at: "colonii", sec: "colonii", t: "mcq", q: "Câte colonii britanice au existat pe coasta de est a Americii de Nord?", o: ["7", "50", "13"], a: 2, e: "Au fost 13 colonii.", g: {1: "Cele 50 de state de azi au apărut mai târziu."}}
+- {id: "h63e-m2", at: independenta, sec: independenta, t: tf, q: "Declarația de Independență a fost adoptată la 4 iulie 1776.", a: true, e: "Redactată în mare parte de Thomas Jefferson."}
+- {id: "h63e-m3", at: "constitutia", sec: "constitutia", t: "mcq", q: "Primul președinte al SUA a fost:", o: ["George Washington", "Thomas Jefferson", "Benjamin Franklin"], a: 0, e: "George Washington, comandantul forțelor americane.", g: {1: "Jefferson a fost al treilea președinte.", 2: "Franklin a obținut sprijin în Europa, dar n-a fost președinte."}}
+- {id: "h63e-1", at: "final", sec: "colonii", t: "mcq", q: "Partida de ceai de la Boston (1773) a fost un protest împotriva:", o: ["interzicerii comerțului cu zahăr între colonii și metropolă", "obligației de a cumpăra ceai doar de la Compania Indiilor Orientale", "obligației coloniștilor de a găzdui soldați britanici în case", "interzicerii navigației pe întreaga coastă de est a Americii"], a: 1, e: "Era o măsură prin care Londra aduna o taxă în plus.", g: {0: "Zahărul era taxat prin Actele de navigație, dar protestul din 1773 a fost legat de ceai."}}
+- {id: "h63e-2", at: final, sec: independenta, t: match, q: "Potrivește personalitatea cu rolul ei.", pairs: [["George Washington", "comandant, apoi primul președinte"], ["Thomas Jefferson", "autor al Declarației de Independență"], ["Benjamin Franklin", "a obținut sprijin militar în Europa"]], e: "Fiecare personalitate e legată de rolul ei."}
+- {id: "h63e-3", at: "final", sec: "independenta", t: "mcq", q: "Succesul militar care a dus la recunoașterea independenței americane a fost la:", o: ["Lexington", "Saratoga", "Naseby", "Yorktown"], a: 3, e: "Yorktown, 1781, cu sprijin francez.", g: {0: "La Lexington a fost prima confruntare, în 1775.", 1: "Saratoga (1777) a fost o victorie importantă, dar războiul s-a încheiat la Yorktown.", 2: "Naseby e din războiul civil englez."}}
+- {id: "h63e-4", at: final, sec: constitutia, t: fill, q: "Statul american e o republică ___, iar independența se sărbătorește pe ___ iulie.", a: ["federală", "4"], o: ["federală", "4", "constituțională", "14"], e: "Republică federală; 4 iulie."}
+- {id: "h63e-5", at: final, sec: constitutia, t: tf, q: "Constituția SUA din 1787 stabilește forma de guvernământ de monarhie constituțională.", a: false, e: "Fals: stabilește o republică federală.", g: "Monarhie constituțională e forma Angliei după 1689."}
+- {id: "h63e-6", at: "final", sec: "constitutia", t: "mcq", q: "Din ce două camere e format Congresul SUA?", o: ["Senatul și Camera Reprezentanților", "Camera Lorzilor și Camera Comunelor", "Adunarea Națională și Convenția", "Consiliul regal și Cancelaria"], a: 0, e: "Senatul și Camera Reprezentanților formează puterea legislativă.", g: {1: "Acestea sunt camerele Parlamentului britanic."}}
+- {id: "h63e-7", at: final, sec: independenta, t: num, q: "Partida de ceai a fost în 1773, iar Declarația de Independență în 1776. Câți ani au trecut între ele?", a: 3, e: "1776 − 1773 = 3 ani.", g: {4: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3549: "Ai adunat anii în loc să scazi."}}

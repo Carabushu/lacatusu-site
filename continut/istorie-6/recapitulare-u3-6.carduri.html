@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: recapitulare, Spre o nouă societate</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="dd"><b>Declarația Drepturilor</b><span class="hj">1689</span></button><button type="button" class="chip" data-k="mo"><b>Montesquieu</b><span class="hj">separarea puterilor</span></button><button type="button" class="chip" data-k="ro"><b>Rousseau</b><span class="hj">contract social</span></button><button type="button" class="chip" data-k="ind"><b>Declarația de Independență</b><span class="hj">1776</span></button><button type="button" class="chip" data-k="co"><b>Constituția SUA</b><span class="hj">1787</span></button><button type="button" class="chip" data-k="ba"><b>Bastilia</b><span class="hj">1789</span></button><button type="button" class="chip" data-k="dr"><b>Drepturile omului</b><span class="hj">1789</span></button><button type="button" class="chip" data-k="ja"><b>Robespierre</b><span class="hj">Teroarea</span></button><button type="button" class="chip" data-k="na"><b>Napoleon</b><span class="hj">1804</span></button><button type="button" class="chip" data-k="wt"><b>James Watt</b><span class="hj">abur</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din toată unitatea.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"dd": ["Declarația Drepturilor", "Anglia devine monarhie constituțională."], "mo": ["Montesquieu", "Spiritul legilor."], "ro": ["Rousseau", "Despre contractul social."], "ind": ["Declarația de Independență", "SUA se separă de Marea Britanie."], "co": ["Constituția SUA", "Republică federală."], "ba": ["Bastilia", "Simbolul absolutismului francez."], "dr": ["Drepturile omului", "Declarația în 17 articole."], "ja": ["Robespierre", "Conducătorul iacobinilor."], "na": ["Napoleon", "Împărat al francezilor."], "wt": ["James Watt", "Motorul cu abur, 1769."]}, Q0 = [{"p": "Atinge documentul din <b>1776</b>.", "k": ["ind"], "e": "Declarația de Independență a SUA."}, {"p": "Atinge gânditorul care a explicat <b>separarea puterilor</b>.", "k": ["mo"], "e": "Montesquieu."}, {"p": "Atinge cei doi <b>conducători</b> legați de Franța: Robespierre și Napoleon.", "k": ["ja", "na"], "e": "Robespierre (iacobinii) și Napoleon (Imperiul)."}, {"p": "Atinge ce a adus <b>monarhia constituțională</b> în Anglia în 1689.", "k": ["dd"], "e": "Declarația Drepturilor."}, {"p": "Atinge inventatorul legat de <b>abur</b>.", "k": ["wt"], "e": "James Watt."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

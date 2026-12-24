@@ -1,0 +1,132 @@
+slug: revolutia-industriala
+titlu: "Revoluția industrială: impactul în viața oamenilor"
+eticheta: "Istorie · Unitatea 3 · Lecția 9 din 9"
+intrebare: "Ce se schimbă într-o țară când mașinile încep să muncească în locul oamenilor?"
+intro: "Cunoști epoca în care atelierele au fost înlocuite de fabrici, caii de locomotive, iar scrisorile au început să circule prin fire. Afli ce inventatori au schimbat lumea și cum a arătat viața muncitorilor, mai ales a copiilor."
+durata: cam 25 de minute
+descriere: "Revoluția industrială pe înțelesul clasei a VI-a: manufacturi și fabrici, motorul cu abur, mașina de tors, vaporul, locomotiva, telegraful, capitalismul, sindicatele și munca copiilor."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O fabrică cu coșuri care scot fum și un tren pe șine">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M60 230 V150 L110 120 V150 L160 120 V150 L210 120 V230 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M235 230 V90 H260 V230 M245 80 Q230 60 250 45 Q270 30 262 15"/>
+  <path d="M40 270 H370"/>
+  <path d="M250 255 H340 V235 H300 V215 H280 V235 H250 Z"/>
+  <circle cx="268" cy="262" r="6"/><circle cx="320" cy="262" r="6"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Cine a perfecționat motorul cu aburi în 1769, deschizând drumul revoluției industriale?"
+  variante: "a) George Stephenson · b) James Watt · c) Robert Fulton"
+  raspuns: |
+    **b) James Watt.** Motorul cu abur perfecționat de Watt a adus progrese în industria textilă, în transporturi și în agricultură. Stephenson e asociat cu locomotiva, iar Fulton cu vaporul.
+laborator_start: "nu"
+sectiuni:
+- id: energie
+  titlu: "De la manufactură la fabrică"
+  toc: Manufactura
+  md: |
+    Până în secolul al XVIII-lea, cele mai multe meșteșuguri se făceau în **manufacturi**: ateliere în care bunurile se produceau **manual**, cu **diviziunea muncii** (fiecare muncitor făcea o parte, ca la o trăsură: tâmplari, croitori, vopsitori, lăcătuși).
+
+    Ideea filosofilor Luminilor că natura poate fi observată rațional și matematic a dus la stăpânirea științifică a naturii. La sfârșitul secolului al XVIII-lea, în **Anglia**, a început **revoluția industrială**: înlocuirea în producție a muncii manuale cu **mașinile**. La bază a stat motorul cu abur, perfecționat de **James Watt** în **1769**.
+
+    :::cards
+    **Până la mijlocul sec. XVIII** se folosea energia umană, animală și a apei.
+    **Prima revoluție industrială** energia aburului și mecanizarea.
+    **A doua revoluție industrială** (sec. XIX) noi surse de energie: gaze naturale, petrol și electricitate.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce energie folosea fiecare epocă
+    **Cerința:** Ce sursă de energie caracterizează prima revoluție industrială?
+    - Prima revoluție industrială a început în Anglia, în a doua jumătate a secolului al XVIII-lea.
+    - La baza ei a stat motorul cu abur.
+    - Răspuns: **energia aburului**, odată cu mecanizarea.
+    :::
+- id: inventii
+  titlu: "Mașini noi în toate domeniile"
+  toc: Invențiile
+  md: |
+    :::cards
+    **Industria textilă** **James Hargreaves** a inventat **mașina de tors**, care a mărit producția de bumbac. Au crescut manufacturile, iar Anglia a fost numită „**Atelierul lumii**”. Au apărut și războiul de țesut mecanic.
+    **Transporturi** în **1807**, americanul **Robert Fulton** a construit **vaporul cu aburi**; **George Stephenson** a construit **locomotiva**; căile ferate au acoperit în scurt timp Europa și America de Nord. Prima cale ferată publică, Stockton–Darlington, a fost deschisă în **1825**.
+    **Comunicații** în **1837**, **Samuel Morse** a reușit să trimită prima telegramă; în mai puțin de zece ani, telegraful a fost folosit pe scară largă.
+    **Agricultură** mașini agricole (secerători, batoze), îngrășăminte chimice, tratamente pentru plante și animale; au apărut în Europa culturi din America de Nord: **cartoful** și **tomatele**.
+    :::
+
+    :::sortare Cui aparține?
+    cutii: Industria textilă | Transporturi | Comunicații | Agricultură
+    - mașina de tors | 1 | Inventată de James Hargreaves.
+    - războiul de țesut | 1 | Crește producția de textile.
+    - vaporul cu aburi | 2 | Construit de Robert Fulton, 1807.
+    - locomotiva | 2 | Construită de George Stephenson.
+    - telegraful | 3 | Samuel Morse, 1837.
+    - secerătoarea mecanică | 4 | Mașină agricolă.
+    - îngrășămintele chimice | 4 | Cresc producția agricolă.
+    - tomatele aclimatizate în Europa | 4 | Cultură venită din America de Nord.
+    :::
+
+    :::randul Rândul tău: vaporul
+    Motorul cu abur a fost perfecționat în 1769, iar vaporul cu aburi a apărut în 1807. Câți ani au trecut între cele două?
+    raspuns: 38 | ani
+    indiciu: Scazi anul de început din anul de sfârșit.
+    rezolvare: 1807 − 1769 = **38 de ani**.
+    :::
+- id: societate
+  titlu: "O societate nouă: fabrici, orașe, sindicate"
+  toc: Societatea
+  md: |
+    Manufacturile au fost înlocuite cu **fabrici**, unde muncitorii manevrau mașini. Mașinile aparțineau unor **întreprinzători privați**, care urmăreau profitul: așa a apărut **societatea capitalistă**.
+
+    Numărul muncitorilor industriali a crescut, iar oamenii s-au mutat în **orașele industriale**, unde puteau primi un **salariu**. Ca să-și apere drepturile în fața patronilor, muncitorii s-au unit în **sindicate**, au organizat **greve** și au cerut reglementarea programului de lucru, a salariilor și a concediului.
+
+    Muncitorii erau adesea copii. Un ziar din 1860 descria copii de 9–10 ani, scoși din pat la 2–4 dimineața și puși să lucreze până noaptea târziu. În **1843**, impresionat de sărăcia copiilor din Londra, **Charles Dickens** a scris *A Christmas Carol*.
+
+    :::curios Pentru curioși: primele trenuri
+    Primele trenuri îi speriau pe oameni: țăranii se temeau că locomotiva va da foc câmpurilor și pădurilor sau că laptele vacilor se va strica. Primul accident cu un automobil a fost consemnat în 1771, cu un vehicul construit de inginerul francez Nicolas Cugnot.
+    :::
+
+    :::test
+    **Notezi:** revoluția industrială începe în **Anglia**; **fabrici**, **capitalism**, **sindicate**, **greve**; Watt (**abur**, 1769), Hargreaves (**mașina de tors**), Fulton (**vapor**, 1807), Stephenson (**locomotivă**), Morse (**telegraf**, 1837).
+    ---
+    **Atenție:** pe test se cer perechile inventator–invenție; învață-le împreună cu domeniul fiecăreia.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Revoluția industrială** începe în **Anglia**, la sfârșitul sec. XVIII: **mașinile** înlocuiesc munca manuală; baza: **motorul cu abur** (James Watt, 1769)."
+- "Invenții: **mașina de tors** (Hargreaves), **vaporul** (Fulton, 1807), **locomotiva** (Stephenson), **telegraful** (Morse, 1837)."
+- "**Manufacturile** sunt înlocuite de **fabrici**; apare **societatea capitalistă**."
+- "Muncitorii formează **sindicate** și fac **greve** pentru program, salarii și concediu."
+- "Impact: **orașe industriale**, munca copiilor, **A doua revoluție industrială** (petrol, gaze, electricitate)."
+greseli:
+- ["Locomotiva a fost inventată de Robert Fulton.", "Locomotiva e legată de Stephenson; Fulton a construit vaporul."]
+- ["Mașina de tors a fost inventată de James Watt.", "Mașina de tors a fost inventată de James Hargreaves; Watt a perfecționat motorul cu abur."]
+- ["Revoluția industrială a început în Franța.", "Revoluția industrială a început în Anglia."]
+glosar:
+- [manufactură, "atelier în care bunurile se produceau manual, cu diviziunea muncii"]
+- [revoluție industrială, "procesul de înlocuire a muncii manuale cu mașini"]
+- [capitalism, "sistem în care mașinile și fabricile aparțin unor întreprinzători privați care urmăresc profitul"]
+- [sindicat, "organizație a lucrătorilor care le apără drepturile"]
+- [grevă, "încetarea voluntară și colectivă a lucrului pentru a obține anumite cerințe"]
+- [locomotivă, "mașină cu abur care trage vagoane pe calea ferată"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, lecția „Revoluția industrială. Impactul în viața oamenilor”."
+- "[Industrial Revolution](https://en.wikipedia.org/wiki/Industrial_Revolution) (Wikipedia): începuturile în Marea Britanie, secolul al XVIII-lea."
+- "[James Watt](https://en.wikipedia.org/wiki/James_Watt) (Wikipedia): motorul cu abur, 1769."
+- "[Robert Fulton](https://en.wikipedia.org/wiki/Robert_Fulton) (Wikipedia): vaporul cu aburi, 1807."
+- "[Stockton and Darlington Railway](https://en.wikipedia.org/wiki/Stockton_and_Darlington_Railway) (Wikipedia): 1825."
+- "[A Christmas Carol](https://en.wikipedia.org/wiki/A_Christmas_Carol) (Wikipedia): 1843."
+linkuri_subsol:
+- [napoleon.html, "Lecția anterioară: Napoleon I"]
+- [recapitulare-u3-6.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "h63i-m1", at: "energie", sec: "energie", t: "mcq", q: "Unde a început revoluția industrială?", o: ["în Franța", "în Rusia", "în Anglia"], a: 2, e: "În Anglia, la sfârșitul secolului al XVIII-lea.", g: {0: "În Franța, în aceeași perioadă, era revoluția politică."}}
+- {id: "h63i-m2", at: inventii, sec: inventii, t: tf, q: "Robert Fulton a construit vaporul cu aburi.", a: true, e: "În 1807."}
+- {id: "h63i-m3", at: "societate", sec: "societate", t: "mcq", q: "Cu ce se luptau muncitorii pentru drepturile lor?", o: ["prin sindicate și greve", "prin cenzura impusă de patroni", "prin colonii întemeiate în străinătate"], a: 0, e: "S-au grupat în sindicate și au organizat greve.", g: {1: "Cenzura e oprirea informației, nu un mijloc al muncitorilor."}}
+- {id: "h63i-1", at: final, sec: inventii, t: match, q: "Potrivește personalitatea cu invenția.", pairs: [["James Watt", "motorul cu abur"], ["James Hargreaves", "mașina de tors"], ["Robert Fulton", "vaporul cu aburi"], ["George Stephenson", "locomotiva"]], e: "Fiecare inventator e legat de invenția lui."}
+- {id: "h63i-2", at: "final", sec: "energie", t: "mcq", q: "Ce a înlocuit manufacturile?", o: ["atelierele de familie", "fabricile", "saloanele", "mănăstirile"], a: 1, e: "Fabricile, unde muncitorii manevrau mașini.", g: {0: "Atelierele de familie erau forma veche, înainte de manufacturi."}}
+- {id: "h63i-3", at: final, sec: inventii, t: fill, q: "Telegraful a fost folosit pe scară largă după invenția lui ___, din anul ___.", a: ["Samuel Morse", "1837"], o: ["Samuel Morse", "1837", "James Watt", "1769"], e: "Samuel Morse, 1837."}
+- {id: "h63i-4", at: final, sec: societate, t: tf, q: "Societatea capitalistă a apărut când mașinile au început să aparțină unor întreprinzători privați.", a: true, e: "Ei urmăreau să obțină profit."}
+- {id: "h63i-5", at: "final", sec: "inventii", t: "mcq", q: "De ce a fost numită Anglia „Atelierul lumii”?", o: ["avea cele mai multe mine", "avea cea mai mare armată din Europa, condusă de rege", "construia doar vapoare", "producea cea mai mare parte a textilelor"], a: 3, e: "Mașina de tors a dus la creșterea numărului de manufacturi, iar cea mai mare parte a textilelor se producea aici.", g: {2: "Vaporul e doar una dintre invenții; titlul vine din industria textilă."}}
+- {id: "h63i-6", at: final, sec: societate, t: tf, q: "Sindicatele au apărut ca să apere drepturile muncitorilor în fața patronilor.", a: true, e: "Muncitorii au cerut program, salarii și concediu reglementate."}
+- {id: "h63i-7", at: final, sec: inventii, t: num, q: "Prima cale ferată publică a fost deschisă în 1825, iar telegraful s-a folosit în 1837. Câți ani au trecut?", a: 12, e: "1837 − 1825 = 12 ani.", g: {13: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3662: "Ai adunat anii în loc să scazi."}}

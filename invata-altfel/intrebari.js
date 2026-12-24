@@ -104825,6 +104825,559 @@ window.BANK = {
   ],
   "unit": "istorie-6-u2"
  },
+ "constituirea-sua": {
+  "title": "Constituirea S.U.A.: Declarația de Independență și Constituția",
+  "subject": "Istorie",
+  "url": "istorie-6/constituirea-sua.html",
+  "q": [
+   {
+    "id": "h63e-m1",
+    "at": "colonii",
+    "sec": "colonii",
+    "t": "mcq",
+    "q": "Câte colonii britanice au existat pe coasta de est a Americii de Nord?",
+    "o": [
+     "7",
+     "50",
+     "13"
+    ],
+    "a": 2,
+    "e": "Au fost 13 colonii.",
+    "g": {
+     "1": "Cele 50 de state de azi au apărut mai târziu."
+    }
+   },
+   {
+    "id": "h63e-m2",
+    "at": "independenta",
+    "sec": "independenta",
+    "t": "tf",
+    "q": "Declarația de Independență a fost adoptată la 4 iulie 1776.",
+    "a": true,
+    "e": "Redactată în mare parte de Thomas Jefferson."
+   },
+   {
+    "id": "h63e-m3",
+    "at": "constitutia",
+    "sec": "constitutia",
+    "t": "mcq",
+    "q": "Primul președinte al SUA a fost:",
+    "o": [
+     "George Washington",
+     "Thomas Jefferson",
+     "Benjamin Franklin"
+    ],
+    "a": 0,
+    "e": "George Washington, comandantul forțelor americane.",
+    "g": {
+     "1": "Jefferson a fost al treilea președinte.",
+     "2": "Franklin a obținut sprijin în Europa, dar n-a fost președinte."
+    }
+   },
+   {
+    "id": "h63e-1",
+    "at": "final",
+    "sec": "colonii",
+    "t": "mcq",
+    "q": "Partida de ceai de la Boston (1773) a fost un protest împotriva:",
+    "o": [
+     "interzicerii comerțului cu zahăr între colonii și metropolă",
+     "obligației de a cumpăra ceai doar de la Compania Indiilor Orientale",
+     "obligației coloniștilor de a găzdui soldați britanici în case",
+     "interzicerii navigației pe întreaga coastă de est a Americii"
+    ],
+    "a": 1,
+    "e": "Era o măsură prin care Londra aduna o taxă în plus.",
+    "g": {
+     "0": "Zahărul era taxat prin Actele de navigație, dar protestul din 1773 a fost legat de ceai."
+    }
+   },
+   {
+    "id": "h63e-2",
+    "at": "final",
+    "sec": "independenta",
+    "t": "match",
+    "q": "Potrivește personalitatea cu rolul ei.",
+    "pairs": [
+     [
+      "George Washington",
+      "comandant, apoi primul președinte"
+     ],
+     [
+      "Thomas Jefferson",
+      "autor al Declarației de Independență"
+     ],
+     [
+      "Benjamin Franklin",
+      "a obținut sprijin militar în Europa"
+     ]
+    ],
+    "e": "Fiecare personalitate e legată de rolul ei."
+   },
+   {
+    "id": "h63e-3",
+    "at": "final",
+    "sec": "independenta",
+    "t": "mcq",
+    "q": "Succesul militar care a dus la recunoașterea independenței americane a fost la:",
+    "o": [
+     "Lexington",
+     "Saratoga",
+     "Naseby",
+     "Yorktown"
+    ],
+    "a": 3,
+    "e": "Yorktown, 1781, cu sprijin francez.",
+    "g": {
+     "0": "La Lexington a fost prima confruntare, în 1775.",
+     "1": "Saratoga (1777) a fost o victorie importantă, dar războiul s-a încheiat la Yorktown.",
+     "2": "Naseby e din războiul civil englez."
+    }
+   },
+   {
+    "id": "h63e-4",
+    "at": "final",
+    "sec": "constitutia",
+    "t": "fill",
+    "q": "Statul american e o republică ___, iar independența se sărbătorește pe ___ iulie.",
+    "a": [
+     "federală",
+     "4"
+    ],
+    "o": [
+     "federală",
+     "4",
+     "constituțională",
+     "14"
+    ],
+    "e": "Republică federală; 4 iulie."
+   },
+   {
+    "id": "h63e-5",
+    "at": "final",
+    "sec": "constitutia",
+    "t": "tf",
+    "q": "Constituția SUA din 1787 stabilește forma de guvernământ de monarhie constituțională.",
+    "a": false,
+    "e": "Fals: stabilește o republică federală.",
+    "g": "Monarhie constituțională e forma Angliei după 1689."
+   },
+   {
+    "id": "h63e-6",
+    "at": "final",
+    "sec": "constitutia",
+    "t": "mcq",
+    "q": "Din ce două camere e format Congresul SUA?",
+    "o": [
+     "Senatul și Camera Reprezentanților",
+     "Camera Lorzilor și Camera Comunelor",
+     "Adunarea Națională și Convenția",
+     "Consiliul regal și Cancelaria"
+    ],
+    "a": 0,
+    "e": "Senatul și Camera Reprezentanților formează puterea legislativă.",
+    "g": {
+     "1": "Acestea sunt camerele Parlamentului britanic."
+    }
+   },
+   {
+    "id": "h63e-7",
+    "at": "final",
+    "sec": "independenta",
+    "t": "num",
+    "q": "Partida de ceai a fost în 1773, iar Declarația de Independență în 1776. Câți ani au trecut între ele?",
+    "a": 3,
+    "e": "1776 − 1773 = 3 ani.",
+    "g": {
+     "4": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3549": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-constituirea-sua",
+    "t": "scris",
+    "q": "<p>Prima confruntare cu britanicii a fost în 1775, iar victoria de la Yorktown în 1781. Câți ani au trecut?</p>",
+    "a": "6",
+    "tip": "num",
+    "e": "1781 − 1775 = <strong>6 ani</strong>.",
+    "titlu": "de la Lexington la Yorktown",
+    "u": "ani",
+    "ind": "Scazi anul de început din anul de sfârșit.",
+    "sec": "constitutia"
+   }
+  ],
+  "unit": "istorie-6-u3"
+ },
+ "declaratia-drepturilor-omului": {
+  "title": "Studiu de caz: Declarația drepturilor omului și ale cetățeanului",
+  "subject": "Istorie",
+  "url": "istorie-6/declaratia-drepturilor-omului.html",
+  "q": [
+   {
+    "id": "h63g-m1",
+    "at": "document",
+    "sec": "document",
+    "t": "mcq",
+    "q": "În ce an a fost adoptată Declarația drepturilor omului și ale cetățeanului?",
+    "o": [
+     "1776",
+     "1804",
+     "1789"
+    ],
+    "a": 2,
+    "e": "La 26 august 1789.",
+    "g": {
+     "0": "1776 e anul Declarației de Independență a SUA.",
+     "1": "1804 e anul încoronării lui Napoleon."
+    }
+   },
+   {
+    "id": "h63g-m2",
+    "at": "articole",
+    "sec": "articole",
+    "t": "tf",
+    "q": "Conform Declarației, orice om e presupus nevinovat până e declarat vinovat.",
+    "a": true,
+    "e": "Articolul 9."
+   },
+   {
+    "id": "h63g-m3",
+    "at": "femei",
+    "sec": "femei",
+    "t": "mcq",
+    "q": "Cine a redactat în 1791 Declarația drepturilor femeii?",
+    "o": [
+     "Olympe de Gouges",
+     "Maria Antoaneta, regina Franței",
+     "Madame de Staël, gazdă de salon"
+    ],
+    "a": 0,
+    "e": "Olympe de Gouges, precursoare a feminismului.",
+    "g": {
+     "1": "Maria Antoaneta a fost regina Franței.",
+     "2": "Madame de Staël a patronat un salon literar."
+    }
+   },
+   {
+    "id": "h63g-1",
+    "at": "final",
+    "sec": "document",
+    "t": "mcq",
+    "q": "Din ce idei provine Declarația drepturilor omului din 1789?",
+    "o": [
+     "ale Contrareformei",
+     "ale filosofilor iluminiști",
+     "ale monarhiei absolute",
+     "ale Imperiului Otoman din secolul al XVI-lea"
+    ],
+    "a": 1,
+    "e": "Rezumă ideile lui Locke, Montesquieu și Rousseau.",
+    "g": {
+     "2": "Absolutismul era chiar ținta revoluției."
+    }
+   },
+   {
+    "id": "h63g-2",
+    "at": "final",
+    "sec": "document",
+    "t": "match",
+    "q": "Potrivește personalitatea cu rolul ei.",
+    "pairs": [
+     [
+      "Sieyès și Lafayette",
+      "au redactat Declarația"
+     ],
+     [
+      "Olympe de Gouges",
+      "Declarația drepturilor femeii"
+     ],
+     [
+      "Locke",
+      "drepturile naturale"
+     ],
+     [
+      "Rousseau",
+      "contractul social"
+     ]
+    ],
+    "e": "Fiecare personalitate e legată de rolul ei."
+   },
+   {
+    "id": "h63g-3",
+    "at": "final",
+    "sec": "document",
+    "t": "tf",
+    "q": "Declarația spune că întreaga putere provine de la popor.",
+    "a": true,
+    "e": "Suveranitatea își are originea în națiune.",
+    "g": "Articolul 3 spune că suveranitatea aparține națiunii."
+   },
+   {
+    "id": "h63g-4",
+    "at": "final",
+    "sec": "articole",
+    "t": "fill",
+    "q": "Declarația are ___ articole; articolul 11 apără libertatea de ___.",
+    "a": [
+     "17",
+     "exprimare"
+    ],
+    "o": [
+     "17",
+     "exprimare",
+     "7",
+     "mișcare"
+    ],
+    "e": "17 articole; libertatea de exprimare a gândurilor și opiniilor."
+   },
+   {
+    "id": "h63g-5",
+    "at": "final",
+    "sec": "femei",
+    "t": "mcq",
+    "q": "Ce reprezintă boneta roșie din decorul Declarației?",
+    "o": [
+     "autoritatea regelui",
+     "Biserica",
+     "armata",
+     "libertatea"
+    ],
+    "a": 3,
+    "e": "A fost purtată de revoluționari ca simbol al luptei pentru libertate.",
+    "g": {
+     "0": "Revoluționarii luptau împotriva puterii regelui."
+    }
+   },
+   {
+    "id": "h63g-6",
+    "at": "final",
+    "sec": "femei",
+    "t": "tf",
+    "q": "Declarația din 1789 a recunoscut femeilor aceleași drepturi ca bărbaților.",
+    "a": false,
+    "e": "Fals: femeile au rămas excluse, iar Olympe de Gouges a cerut să fie recunoscute egale.",
+    "g": "Tocmai de aceea a scris Olympe de Gouges propria declarație."
+   },
+   {
+    "id": "h63g-7",
+    "at": "final",
+    "sec": "document",
+    "t": "num",
+    "q": "Declarația drepturilor omului a fost adoptată în 1789, iar Declarația de Independență a SUA în 1776. Câți ani sunt între ele?",
+    "a": 13,
+    "e": "1789 − 1776 = 13 ani.",
+    "g": {
+     "14": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3565": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-declaratia-drepturilor-omului",
+    "t": "scris",
+    "q": "<p>Din câte articole e alcătuită Declarația drepturilor omului și ale cetățeanului din 1789?</p>",
+    "a": "17",
+    "tip": "num",
+    "e": "<strong>17 articole</strong>.",
+    "titlu": "câte articole",
+    "u": "articole",
+    "ind": "Numărul e între 15 și 20.",
+    "sec": "femei"
+   }
+  ],
+  "unit": "istorie-6-u3"
+ },
+ "iluminismul": {
+  "title": "Iluminismul: rațiune, drepturi, oameni în viața publică",
+  "subject": "Istorie",
+  "url": "istorie-6/iluminismul.html",
+  "q": [
+   {
+    "id": "h63b-m1",
+    "at": "ratiune",
+    "sec": "ratiune",
+    "t": "mcq",
+    "q": "Ce înseamnă rațiune?",
+    "o": [
+     "credința oarbă în tradiție și în obiceiuri",
+     "dreptul regelui de a conduce fără limite",
+     "capacitatea omului de a gândi și de a cunoaște"
+    ],
+    "a": 2,
+    "e": "Rațiunea e capacitatea de a gândi și de a cunoaște prin noțiuni și raționamente.",
+    "g": {
+     "0": "Iluminiștii cereau tocmai să nu crezi orbește."
+    }
+   },
+   {
+    "id": "h63b-m2",
+    "at": "ganditori",
+    "sec": "ganditori",
+    "t": "mcq",
+    "q": "Cine a explicat separarea puterilor în stat?",
+    "o": [
+     "Montesquieu",
+     "Voltaire, autorul lui Candide",
+     "Diderot, coordonator al Enciclopediei"
+    ],
+    "a": 0,
+    "e": "În Spiritul legilor, Montesquieu a susținut separarea celor trei puteri.",
+    "g": {
+     "1": "Voltaire a apărat toleranța și libertatea presei.",
+     "2": "Diderot a coordonat Enciclopedia."
+    }
+   },
+   {
+    "id": "h63b-m3",
+    "at": "monarhi",
+    "sec": "monarhi",
+    "t": "tf",
+    "q": "Frederic al II-lea al Prusiei a fost numit „regele filosof”.",
+    "a": true,
+    "e": "A fost prieten cu Voltaire și a făcut reforme inspirate de Iluminism."
+   },
+   {
+    "id": "h63b-1",
+    "at": "final",
+    "sec": "ratiune",
+    "t": "mcq",
+    "q": "Poartă numele de Epoca Luminilor:",
+    "o": [
+     "secolul al XVII-lea",
+     "secolul al XVIII-lea",
+     "secolul al XIX-lea, al industrializării",
+     "secolul al XVI-lea"
+    ],
+    "a": 1,
+    "e": "Secolul al XVIII-lea a răspândit ideea că lumea poate fi explicată rațional.",
+    "g": {
+     "0": "Iluminismul începe la sfârșitul secolului al XVII-lea, dar epoca lui deplină e secolul următor."
+    }
+   },
+   {
+    "id": "h63b-2",
+    "at": "final",
+    "sec": "ganditori",
+    "t": "match",
+    "q": "Potrivește gânditorul cu ideea.",
+    "pairs": [
+     [
+      "John Locke",
+      "drepturi naturale"
+     ],
+     [
+      "Voltaire",
+      "toleranță și libertatea presei"
+     ],
+     [
+      "Montesquieu",
+      "separarea puterilor"
+     ],
+     [
+      "Rousseau",
+      "contractul social"
+     ]
+    ],
+    "e": "Fiecare gânditor e legat de ideea lui principală."
+   },
+   {
+    "id": "h63b-3",
+    "at": "final",
+    "sec": "ratiune",
+    "t": "mcq",
+    "q": "Cine a studiat legile mișcării corpurilor în secolul al XVIII-lea, în lucrarea Principia?",
+    "o": [
+     "Galileo Galilei",
+     "Johannes Kepler",
+     "Immanuel Kant",
+     "Isaac Newton"
+    ],
+    "a": 3,
+    "e": "Newton a publicat Principia, pornind de la cercetările lui Galilei și Kepler.",
+    "g": {
+     "0": "Galilei și Kepler au făcut cercetări mai vechi, de la care a pornit Newton.",
+     "2": "Kant a scris „Îndrăznește să cunoști!”, nu Principia."
+    }
+   },
+   {
+    "id": "h63b-4",
+    "at": "final",
+    "sec": "ganditori",
+    "t": "fill",
+    "q": "Dreptul la viață este un drept ___; Enciclopedia a fost coordonată de Diderot și ___.",
+    "a": [
+     "natural",
+     "d’Alembert"
+    ],
+    "o": [
+     "natural",
+     "d’Alembert",
+     "cenzitar",
+     "Voltaire"
+    ],
+    "e": "Drept natural; Diderot și d’Alembert au coordonat Enciclopedia."
+   },
+   {
+    "id": "h63b-5",
+    "at": "final",
+    "sec": "ganditori",
+    "t": "tf",
+    "q": "Montesquieu a propus un „contract social” între conducător și popor.",
+    "a": false,
+    "e": "Fals: contractul social e ideea lui Rousseau; Montesquieu a propus separarea puterilor.",
+    "g": "Ideea îi aparține lui Rousseau."
+   },
+   {
+    "id": "h63b-6",
+    "at": "final",
+    "sec": "monarhi",
+    "t": "mcq",
+    "q": "Care dintre aceștia a fost un monarh influențat de ideile Luminilor?",
+    "o": [
+     "Ecaterina a II-a",
+     "Ludovic al XIV-lea",
+     "Filip al II-lea",
+     "Carol I Stuart"
+    ],
+    "a": 0,
+    "e": "Ecaterina a II-a a Rusiei (1762–1796) a făcut reforme sub influența Luminilor.",
+    "g": {
+     "1": "Ludovic al XIV-lea a fost absolutist, dar înainte de Epoca Luminilor.",
+     "3": "Carol I a încercat să conducă fără Parlament."
+    }
+   },
+   {
+    "id": "h63b-7",
+    "at": "final",
+    "sec": "ganditori",
+    "t": "num",
+    "q": "Enciclopedia a fost coordonată între 1751 și 1772. Câți ani a durat lucrul la ea?",
+    "a": 21,
+    "e": "1772 − 1751 = 21 de ani.",
+    "g": {
+     "22": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3523": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-iluminismul",
+    "t": "scris",
+    "q": "<p>Cum se numește lucrarea în care Newton a studiat mișcarea corpurilor?</p>",
+    "a": "Principia / Philosophiae Naturalis Principia Mathematica",
+    "tip": "text",
+    "e": "<strong>Principia</strong>.",
+    "titlu": "lucrarea lui Newton",
+    "ind": "Titlul începe cu P și e scris în latină.",
+    "sec": "monarhi"
+   }
+  ],
+  "unit": "istorie-6-u3"
+ },
  "leonardo-michelangelo": {
   "title": "Studiu de caz: Leonardo da Vinci și Michelangelo Buonarroti",
   "subject": "Istorie",
@@ -105363,6 +105916,555 @@ window.BANK = {
   ],
   "unit": "istorie-6-u2"
  },
+ "montesquieu-rousseau-voltaire": {
+  "title": "Studiu de caz: Montesquieu, Rousseau, Voltaire",
+  "subject": "Istorie",
+  "url": "istorie-6/montesquieu-rousseau-voltaire.html",
+  "q": [
+   {
+    "id": "h63c-m1",
+    "at": "montesquieu",
+    "sec": "montesquieu",
+    "t": "mcq",
+    "q": "Care e opera în care Montesquieu a dezvoltat separarea puterilor?",
+    "o": [
+     "Candide, de Voltaire",
+     "Émile, de Rousseau",
+     "Spiritul legilor"
+    ],
+    "a": 2,
+    "e": "În Spiritul legilor a susținut separarea puterilor în stat.",
+    "g": {
+     "0": "Candide e opera lui Voltaire.",
+     "1": "Émile e opera lui Rousseau."
+    }
+   },
+   {
+    "id": "h63c-m2",
+    "at": "rousseau",
+    "sec": "rousseau",
+    "t": "tf",
+    "q": "Rousseau a scris despre un contract social între cetățeni egali.",
+    "a": true,
+    "e": "A schițat o republică democratică bazată pe liberul consimțământ."
+   },
+   {
+    "id": "h63c-m3",
+    "at": "voltaire",
+    "sec": "voltaire",
+    "t": "mcq",
+    "q": "Care e numele real al lui Voltaire?",
+    "o": [
+     "François-Marie Arouet",
+     "Charles de Secondat",
+     "Jean-Jacques Rousseau"
+    ],
+    "a": 0,
+    "e": "Voltaire e numele sub care a scris François-Marie Arouet.",
+    "g": {
+     "1": "Charles de Secondat e Montesquieu."
+    }
+   },
+   {
+    "id": "h63c-1",
+    "at": "final",
+    "sec": "montesquieu",
+    "t": "match",
+    "q": "Potrivește gânditorul cu ideea sau opera lui.",
+    "pairs": [
+     [
+      "Montesquieu",
+      "separarea puterilor"
+     ],
+     [
+      "Rousseau",
+      "contractul social"
+     ],
+     [
+      "Voltaire",
+      "Tratat asupra toleranței"
+     ],
+     [
+      "Diderot și d’Alembert",
+      "Enciclopedia"
+     ]
+    ],
+    "e": "Fiecare gânditor e legat de ideea sau opera lui principală."
+   },
+   {
+    "id": "h63c-2",
+    "at": "final",
+    "sec": "montesquieu",
+    "t": "mcq",
+    "q": "Care sunt cele trei puteri din teoria lui Montesquieu?",
+    "o": [
+     "monarhică, nobiliară, bisericească, urbană",
+     "legislativă, executivă, judecătorească",
+     "economică, militară, politică și religioasă",
+     "locală, regională, națională"
+    ],
+    "a": 1,
+    "e": "Legislativă, executivă, judecătorească: puteri separate, ca să nu se abuzeze de ele.",
+    "g": {
+     "0": "Acestea sunt categorii sociale, nu puteri ale statului."
+    }
+   },
+   {
+    "id": "h63c-3",
+    "at": "final",
+    "sec": "rousseau",
+    "t": "tf",
+    "q": "Rousseau a fost francez, ca Montesquieu și Voltaire.",
+    "a": false,
+    "e": "Fals: Rousseau era elvețian.",
+    "g": "Doar Montesquieu și Voltaire erau francezi."
+   },
+   {
+    "id": "h63c-4",
+    "at": "final",
+    "sec": "voltaire",
+    "t": "fill",
+    "q": "Voltaire a apărat ___ și a satirizat Curtea regală, justiția și ___.",
+    "a": [
+     "toleranța",
+     "Biserica"
+    ],
+    "o": [
+     "toleranța",
+     "Biserica",
+     "absolutismul",
+     "Parlamentul"
+    ],
+    "e": "Voltaire a apărat toleranța și a satirizat instituțiile vremii."
+   },
+   {
+    "id": "h63c-5",
+    "at": "final",
+    "sec": "voltaire",
+    "t": "mcq",
+    "q": "Ce rege a făcut reforme inspirate de Voltaire?",
+    "o": [
+     "Ludovic al XIV-lea al Franței",
+     "Carol I Stuart al Angliei",
+     "Petru cel Mare al Rusiei",
+     "Frederic al II-lea al Prusiei"
+    ],
+    "a": 3,
+    "e": "Frederic al II-lea a fost prieten cu Voltaire.",
+    "g": {
+     "0": "Ludovic al XIV-lea a murit în 1715, înainte ca Voltaire să devină celebru.",
+     "2": "Petru cel Mare a murit în 1725."
+    }
+   },
+   {
+    "id": "h63c-6",
+    "at": "final",
+    "sec": "montesquieu",
+    "t": "num",
+    "q": "Montesquieu s-a născut în 1689 și a murit în 1755. Câți ani au trecut între cele două date?",
+    "a": 66,
+    "e": "1755 − 1689 = 66 de ani.",
+    "g": {
+     "67": "Ai numărat și anul nașterii. Scazi anii, fără +1.",
+     "3444": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h63c-7",
+    "at": "final",
+    "sec": "rousseau",
+    "t": "mcq",
+    "q": "Care dintre lucrările lui Rousseau e considerată un important manual de pedagogie?",
+    "o": [
+     "Émile sau Despre educație",
+     "Despre contractul social",
+     "Scrisori persane, de Montesquieu",
+     "Candide"
+    ],
+    "a": 0,
+    "e": "Émile arată cum educația formează cetățeni liberi și responsabili.",
+    "g": {
+     "1": "Contractul social vorbește despre organizarea statului.",
+     "2": "Scrisori persane e a lui Montesquieu."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-montesquieu-rousseau-voltaire",
+    "t": "scris",
+    "q": "<p>Voltaire s-a născut în 1694 și a murit în 1778. Câți ani au trecut între cele două date?</p>",
+    "a": "84",
+    "tip": "num",
+    "e": "1778 − 1694 = <strong>84 de ani</strong>.",
+    "titlu": "câți ani a trăit",
+    "u": "ani",
+    "ind": "Scazi anul nașterii din anul morții.",
+    "sec": "rousseau"
+   }
+  ],
+  "unit": "istorie-6-u3"
+ },
+ "napoleon": {
+  "title": "Napoleon I și răspândirea ideilor revoluției franceze în Europa",
+  "subject": "Istorie",
+  "url": "istorie-6/napoleon.html",
+  "q": [
+   {
+    "id": "h63h-m1",
+    "at": "ascensiune",
+    "sec": "ascensiune",
+    "t": "mcq",
+    "q": "În ce an a fost Napoleon încoronat împărat al francezilor?",
+    "o": [
+     "1799",
+     "1815",
+     "1804"
+    ],
+    "a": 2,
+    "e": "În 1804 a început Imperiul.",
+    "g": {
+     "0": "1799 e anul loviturii de stat prin care a instituit Consulatul.",
+     "1": "1815 e anul Waterloo."
+    }
+   },
+   {
+    "id": "h63h-m2",
+    "at": "razboaie",
+    "sec": "razboaie",
+    "t": "tf",
+    "q": "La Austerlitz, Napoleon a învins armatele rusă și austriacă.",
+    "a": true,
+    "e": "Victorie din 1805."
+   },
+   {
+    "id": "h63h-m3",
+    "at": "reforme",
+    "sec": "reforme",
+    "t": "mcq",
+    "q": "Ce a înființat Napoleon în domeniul educației?",
+    "o": [
+     "licee și examenul de bacalaureat",
+     "Banca Franței, instituție financiară",
+     "Camerele de Comerț ale marilor orașe franceze"
+    ],
+    "a": 0,
+    "e": "A reorganizat învățământul.",
+    "g": {
+     "1": "Banca Franței e o reformă economică."
+    }
+   },
+   {
+    "id": "h63h-1",
+    "at": "final",
+    "sec": "ascensiune",
+    "t": "match",
+    "q": "Potrivește regimul cu perioada.",
+    "pairs": [
+     [
+      "Directoratul",
+      "1795–1799"
+     ],
+     [
+      "Consulatul",
+      "1799–1804"
+     ],
+     [
+      "Imperiul",
+      "1804–1814"
+     ]
+    ],
+    "e": "Cele trei regimuri conduse sau marcate de Napoleon."
+   },
+   {
+    "id": "h63h-2",
+    "at": "final",
+    "sec": "razboaie",
+    "t": "tf",
+    "q": "Bătălia de la Leipzig e cunoscută ca Bătălia Națiunilor.",
+    "a": true,
+    "e": "Aliații Austria, Prusia, Rusia și Suedia l-au înfrânt pe Napoleon."
+   },
+   {
+    "id": "h63h-3",
+    "at": "final",
+    "sec": "razboaie",
+    "t": "mcq",
+    "q": "Ce a interzis blocada continentală?",
+    "o": [
+     "folosirea Codului civil în teritoriile cucerite",
+     "comerțul statelor europene cu Anglia",
+     "vizitele în Egipt",
+     "tipărirea cărților"
+    ],
+    "a": 1,
+    "e": "Era o măsură împotriva Angliei.",
+    "g": {
+     "0": "Codul civil a fost introdus, nu interzis."
+    }
+   },
+   {
+    "id": "h63h-4",
+    "at": "final",
+    "sec": "razboaie",
+    "t": "fill",
+    "q": "Napoleon a fost înfrânt definitiv la ___, în anul ___.",
+    "a": [
+     "Waterloo",
+     "1815"
+    ],
+    "o": [
+     "Waterloo",
+     "1815",
+     "Austerlitz",
+     "1805"
+    ],
+    "e": "Waterloo, 1815."
+   },
+   {
+    "id": "h63h-5",
+    "at": "final",
+    "sec": "reforme",
+    "t": "mcq",
+    "q": "Care dintre aceste reforme aparține domeniului justiției?",
+    "o": [
+     "Banca Franței",
+     "bacalaureatul",
+     "Camerele de Comerț",
+     "Codul civil"
+    ],
+    "a": 3,
+    "e": "Codul civil (1804) e o reformă a justiției.",
+    "g": {
+     "0": "Banca Franței e o reformă economică.",
+     "1": "Bacalaureatul e o reformă a învățământului."
+    }
+   },
+   {
+    "id": "h63h-6",
+    "at": "final",
+    "sec": "reforme",
+    "t": "tf",
+    "q": "Napoleon a fost încoronat împărat în anul 1801.",
+    "a": false,
+    "e": "Fals: a fost încoronat în 1804.",
+    "g": "1801 e aproape de 1799, dar încoronarea a fost în 1804."
+   },
+   {
+    "id": "h63h-7",
+    "at": "final",
+    "sec": "razboaie",
+    "t": "num",
+    "q": "Napoleon a fost învins la Leipzig în 1813 și definitiv la Waterloo în 1815. Câți ani au trecut între cele două bătălii?",
+    "a": 2,
+    "e": "1815 − 1813 = 2 ani.",
+    "g": {
+     "3": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3628": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-napoleon",
+    "t": "scris",
+    "q": "<p>Napoleon a fost împărat între 1804 și 1814. Câți ani a durat Imperiul?</p>",
+    "a": "10",
+    "tip": "num",
+    "e": "1814 − 1804 = <strong>10 ani</strong>.",
+    "titlu": "cât a durat Imperiul",
+    "u": "ani",
+    "ind": "Scazi anul de început din anul de sfârșit.",
+    "sec": "razboaie"
+   }
+  ],
+  "unit": "istorie-6-u3"
+ },
+ "opinia-publica": {
+  "title": "Opinia publică. Viața cotidiană",
+  "subject": "Istorie",
+  "url": "istorie-6/opinia-publica.html",
+  "q": [
+   {
+    "id": "h63d-m1",
+    "at": "opinie",
+    "sec": "opinie",
+    "t": "mcq",
+    "q": "Ce este opinia publică?",
+    "o": [
+     "legea votată de Parlament și semnată de rege",
+     "o dictatură militară a unui general",
+     "părerea comunității într-o anumită chestiune"
+    ],
+    "a": 2,
+    "e": "Opinia publică e părerea comunității într-o chestiune.",
+    "g": {
+     "0": "Legea e un act al statului; opinia e părerea oamenilor."
+    }
+   },
+   {
+    "id": "h63d-m2",
+    "at": "locuri",
+    "sec": "locuri",
+    "t": "tf",
+    "q": "Saloanele de lectură erau organizate de femei, în locuințele lor.",
+    "a": true,
+    "e": "Femeile au rămas în sfera domestică și au organizat saloane literare."
+   },
+   {
+    "id": "h63d-m3",
+    "at": "cenzura",
+    "sec": "cenzura",
+    "t": "mcq",
+    "q": "Cine a fost victimă a cenzurii pentru scrierile împotriva statului și Bisericii?",
+    "o": [
+     "Voltaire",
+     "Jonathan Swift",
+     "Daniel Defoe"
+    ],
+    "a": 0,
+    "e": "Voltaire a fost forțat să plece în exil și a stat în închisoare.",
+    "g": {
+     "1": "Swift a criticat monarhia absolutistă, dar manualul îl dă pe Voltaire ca victimă a cenzurii."
+    }
+   },
+   {
+    "id": "h63d-1",
+    "at": "final",
+    "sec": "opinie",
+    "t": "mcq",
+    "q": "Cine, după manual, a pus prima dată pe hârtie conceptul de „opinion publique”?",
+    "o": [
+     "Montesquieu",
+     "Rousseau",
+     "Voltaire",
+     "David Hume"
+    ],
+    "a": 1,
+    "e": "Manualul îl dă pe Rousseau.",
+    "g": {
+     "3": "Hume a scris despre rolul opiniei pentru stat, dar termenul e legat de Rousseau."
+    }
+   },
+   {
+    "id": "h63d-2",
+    "at": "final",
+    "sec": "locuri",
+    "t": "mcq",
+    "q": "Voltaire, Rousseau și Newton puteau fi găsiți discutând idei filosofice în:",
+    "o": [
+     "foiletoane",
+     "cazărmi",
+     "școli",
+     "cafenele"
+    ],
+    "a": 3,
+    "e": "Cafenelele au fost locuri de întâlnire a oamenilor din toate categoriile sociale.",
+    "g": {
+     "0": "Foiletoanele sunt fragmente de romane în ziare, nu locuri."
+    }
+   },
+   {
+    "id": "h63d-3",
+    "at": "final",
+    "sec": "locuri",
+    "t": "match",
+    "q": "Potrivește autorul cu opera.",
+    "pairs": [
+     [
+      "Daniel Defoe",
+      "Robinson Crusoe"
+     ],
+     [
+      "Jonathan Swift",
+      "Călătoriile lui Gulliver"
+     ],
+     [
+      "Voltaire",
+      "Candide"
+     ],
+     [
+      "Montesquieu",
+      "Scrisori persane"
+     ]
+    ],
+    "e": "Fiecare operă are un autor clar."
+   },
+   {
+    "id": "h63d-4",
+    "at": "final",
+    "sec": "locuri",
+    "t": "fill",
+    "q": "Presa scrisă a fost numită a ___ putere în stat, iar în saloane se întâlneau femei care patronau ___.",
+    "a": [
+     "patra",
+     "saloane de lectură"
+    ],
+    "o": [
+     "patra",
+     "saloane de lectură",
+     "treia",
+     "cluburi militare"
+    ],
+    "e": "A patra putere; saloane de lectură."
+   },
+   {
+    "id": "h63d-5",
+    "at": "final",
+    "sec": "cenzura",
+    "t": "tf",
+    "q": "Cenzura înseamnă răspândirea liberă a informațiilor.",
+    "a": false,
+    "e": "Fals: cenzura înseamnă oprirea răspândirii informației așa cum a fost scrisă.",
+    "g": "E exact contrariul: cenzura oprește informația."
+   },
+   {
+    "id": "h63d-6",
+    "at": "final",
+    "sec": "opinie",
+    "t": "mcq",
+    "q": "Care e ideea lui David Hume despre opinie?",
+    "o": [
+     "consensul opiniilor formează baza reală a guvernării",
+     "opinia nu contează deloc pentru conducerea statului",
+     "doar regele și nobilii au dreptul la o opinie",
+     "opinia e interzisă"
+    ],
+    "a": 0,
+    "e": "Opiniile similare creează un consens, baza reală a guvernării.",
+    "g": {
+     "1": "Hume spunea tocmai invers: opinia e importantă pentru stat."
+    }
+   },
+   {
+    "id": "h63d-7",
+    "at": "final",
+    "sec": "locuri",
+    "t": "num",
+    "q": "Journal économique a apărut în 1759. Câți ani au trecut până la balonul Montgolfier, din 1783?",
+    "a": 24,
+    "e": "1783 − 1759 = 24 de ani.",
+    "g": {
+     "25": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3542": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-opinia-publica",
+    "t": "scris",
+    "q": "<p>Cum a fost supranumită presa scrisă, datorită rolului ei în formarea opiniei publice? Completează: a ___ putere în stat.</p>",
+    "a": "patra / a patra / a patra putere",
+    "tip": "text",
+    "e": "<strong>A patra putere în stat</strong>.",
+    "titlu": "rolul presei",
+    "ind": "Primele trei puteri sunt legislativă, executivă și judecătorească.",
+    "sec": "locuri"
+   }
+  ],
+  "unit": "istorie-6-u3"
+ },
  "petru-cel-mare": {
   "title": "Studiu de caz: Petru cel Mare",
   "subject": "Istorie",
@@ -105735,6 +106837,200 @@ window.BANK = {
    }
   ],
   "unit": "istorie-6-u2"
+ },
+ "recapitulare-u3-6": {
+  "title": "Recapitulare: Spre o nouă societate",
+  "subject": "Istorie",
+  "url": "istorie-6/recapitulare-u3-6.html",
+  "q": [
+   {
+    "id": "h63z-m1",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "În ce an a fost adoptată Declarația de Independență a SUA?",
+    "o": [
+     "1689",
+     "1804",
+     "1776"
+    ],
+    "a": 2,
+    "e": "La 4 iulie 1776.",
+    "g": {
+     "0": "1689 e anul Declarației Drepturilor din Anglia.",
+     "1": "1804 e anul încoronării lui Napoleon."
+    }
+   },
+   {
+    "id": "h63z-m2",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Robespierre a fost conducătorul iacobinilor.",
+    "a": true,
+    "e": "A introdus Teroarea."
+   },
+   {
+    "id": "h63z-m3",
+    "at": "idei",
+    "sec": "idei",
+    "t": "mcq",
+    "q": "Cine a formulat teoria separării puterilor în stat?",
+    "o": [
+     "Montesquieu",
+     "Rousseau, autorul Contractului social",
+     "Voltaire, autorul lui Candide"
+    ],
+    "a": 0,
+    "e": "În Spiritul legilor.",
+    "g": {
+     "1": "Rousseau a propus contractul social."
+    }
+   },
+   {
+    "id": "h63z-1",
+    "at": "final",
+    "sec": "axa",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1689",
+      "Declarația Drepturilor"
+     ],
+     [
+      "1776",
+      "Declarația de Independență a SUA"
+     ],
+     [
+      "1789",
+      "căderea Bastiliei"
+     ],
+     [
+      "1815",
+      "Waterloo"
+     ]
+    ],
+    "e": "Patru date-cheie ale unității."
+   },
+   {
+    "id": "h63z-2",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește personalitatea cu rolul ei.",
+    "pairs": [
+     [
+      "Wilhelm de Orania",
+      "monarhul adus pe tron în 1689"
+     ],
+     [
+      "Thomas Jefferson",
+      "autorul Declarației de Independență"
+     ],
+     [
+      "Maximilien Robespierre",
+      "conducătorul iacobinilor"
+     ],
+     [
+      "James Watt",
+      "motorul cu abur"
+     ]
+    ],
+    "e": "Fiecare personalitate e legată de rolul ei."
+   },
+   {
+    "id": "h63z-3",
+    "at": "final",
+    "sec": "idei",
+    "t": "mcq",
+    "q": "Care formă de guvernământ au adoptat SUA prin Constituția din 1787?",
+    "o": [
+     "monarhia constituțională",
+     "republica federală",
+     "monarhia absolută",
+     "imperiul"
+    ],
+    "a": 1,
+    "e": "Republică federală, cu separarea puterilor.",
+    "g": {
+     "0": "Monarhie constituțională a devenit Anglia în 1689."
+    }
+   },
+   {
+    "id": "h63z-4",
+    "at": "final",
+    "sec": "idei",
+    "t": "fill",
+    "q": "Revoluția industrială a început în ___, iar Napoleon a fost înfrânt definitiv la ___.",
+    "a": [
+     "Anglia",
+     "Waterloo"
+    ],
+    "o": [
+     "Anglia",
+     "Waterloo",
+     "Franța",
+     "Austerlitz"
+    ],
+    "e": "Anglia; Waterloo."
+   },
+   {
+    "id": "h63z-5",
+    "at": "final",
+    "sec": "axa",
+    "t": "tf",
+    "q": "Bastilia a căzut în 1789.",
+    "a": true,
+    "e": "La 14 iulie 1789."
+   },
+   {
+    "id": "h63z-6",
+    "at": "final",
+    "sec": "axa",
+    "t": "num",
+    "q": "Între Revoluția glorioasă (1688) și căderea Bastiliei (1789), câți ani au trecut?",
+    "a": 101,
+    "e": "1789 − 1688 = 101 ani.",
+    "g": {
+     "102": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3477": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h63z-7",
+    "at": "final",
+    "sec": "idei",
+    "t": "mcq",
+    "q": "Care dintre acestea NU face parte din Franța napoleoniană?",
+    "o": [
+     "Consulatul, regimul din 1799–1804",
+     "Codul civil",
+     "bacalaureatul",
+     "Declarația Drepturilor din 1689"
+    ],
+    "a": 3,
+    "e": "Declarația Drepturilor din 1689 e engleză; celelalte sunt franceze, napoleoniene.",
+    "g": {
+     "0": "Consulatul (1799–1804) a fost un regim francez.",
+     "1": "Codul civil e din 1804, din vremea lui Napoleon."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-recapitulare-u3-6",
+    "t": "scris",
+    "q": "<p>În ce secol a fost adoptată Declarația de Independență a SUA (1776)? Răspunde cu numărul în cifre romane.</p>",
+    "a": "XVIII / 18 / secolul al XVIII-lea",
+    "tip": "text",
+    "e": "<strong>Secolul al XVIII-lea</strong> (anii 1701–1800).",
+    "titlu": "secolul Declarației",
+    "ind": "Anii 1701–1800 formează un singur secol.",
+    "sec": "axa"
+   }
+  ],
+  "unit": "istorie-6-u3"
  },
  "reforma-contrareforma": {
   "title": "Reforma. Contrareforma",
@@ -106128,6 +107424,543 @@ window.BANK = {
    }
   ],
   "unit": "istorie-6-u2"
+ },
+ "revolutia-franceza": {
+  "title": "Revoluția franceză: de la supus la cetățean",
+  "subject": "Istorie",
+  "url": "istorie-6/revolutia-franceza.html",
+  "q": [
+   {
+    "id": "h63f-m1",
+    "at": "regim",
+    "sec": "regim",
+    "t": "mcq",
+    "q": "Care dintre stări plătea taxele în Franța Vechiului Regim?",
+    "o": [
+     "clerul, adică Starea I",
+     "nobilimea, adică Starea a II-a",
+     "Starea a III-a"
+    ],
+    "a": 2,
+    "e": "Starea a III-a: burghezi și țărani, singurii plătitori de taxe.",
+    "g": {
+     "0": "Clerul și nobilimea erau privilegiate.",
+     "1": "Nobilimea era privilegiată."
+    }
+   },
+   {
+    "id": "h63f-m2",
+    "at": "revolutia",
+    "sec": "revolutia",
+    "t": "tf",
+    "q": "Bastilia a fost luată cu asalt la 14 iulie 1789.",
+    "a": true,
+    "e": "Fortăreața devenise un simbol al absolutismului."
+   },
+   {
+    "id": "h63f-m3",
+    "at": "republica",
+    "sec": "republica",
+    "t": "mcq",
+    "q": "Cine a introdus Teroarea?",
+    "o": [
+     "Robespierre, conducătorul iacobinilor",
+     "Ludovic al XVI-lea, regele executat",
+     "girondinii, grupul burghez din Convenția din 1792"
+    ],
+    "a": 0,
+    "e": "Robespierre a introdus un regim al terorii împotriva adversarilor revoluției.",
+    "g": {
+     "2": "Girondinii (1792–1793) l-au executat pe rege; Teroarea a venit cu iacobinii."
+    }
+   },
+   {
+    "id": "h63f-1",
+    "at": "final",
+    "sec": "regim",
+    "t": "tf",
+    "q": "Starea a III-a era singura stare privilegiată.",
+    "a": false,
+    "e": "Fals: privilegiate erau clerul și nobilimea; Starea a III-a avea obligații, nu privilegii.",
+    "g": "E invers: Starea a III-a plătea taxele."
+   },
+   {
+    "id": "h63f-2",
+    "at": "final",
+    "sec": "revolutia",
+    "t": "match",
+    "q": "Potrivește data cu evenimentul.",
+    "pairs": [
+     [
+      "14 iulie 1789",
+      "căderea Bastiliei"
+     ],
+     [
+      "26 august 1789",
+      "Declarația drepturilor omului"
+     ],
+     [
+      "1791",
+      "Constituția: monarhie constituțională"
+     ],
+     [
+      "21 septembrie 1792",
+      "proclamarea Republicii"
+     ]
+    ],
+    "e": "Etapele revoluției, în ordine cronologică."
+   },
+   {
+    "id": "h63f-3",
+    "at": "final",
+    "sec": "revolutia",
+    "t": "mcq",
+    "q": "Care era deviza revoluției franceze?",
+    "o": [
+     "Nicio taxă fără reprezentare",
+     "Liberté, égalité, fraternité",
+     "Statul sunt eu",
+     "Dumnezeu e cu noi"
+    ],
+    "a": 1,
+    "e": "Libertate, egalitate, fraternitate.",
+    "g": {
+     "0": "Acesta e sloganul coloniștilor americani.",
+     "2": "Se atribuie lui Ludovic al XIV-lea."
+    }
+   },
+   {
+    "id": "h63f-4",
+    "at": "final",
+    "sec": "republica",
+    "t": "fill",
+    "q": "Convenția ___ a introdus Teroarea, condusă de ___.",
+    "a": [
+     "iacobină",
+     "Robespierre"
+    ],
+    "o": [
+     "iacobină",
+     "Robespierre",
+     "girondină",
+     "Danton"
+    ],
+    "e": "Iacobinii, conduși de Robespierre."
+   },
+   {
+    "id": "h63f-5",
+    "at": "final",
+    "sec": "republica",
+    "t": "tf",
+    "q": "Un conducător al iacobinilor a fost Maximilien Robespierre.",
+    "a": true,
+    "e": "A condus Convenția iacobină (iunie 1793 – iulie 1794).",
+    "g": "Robespierre a fost chiar liderul iacobinilor."
+   },
+   {
+    "id": "h63f-6",
+    "at": "final",
+    "sec": "revolutia",
+    "t": "mcq",
+    "q": "Prin Constituția din 1791, Franța devine:",
+    "o": [
+     "republică",
+     "monarhie absolută de drept divin",
+     "imperiu",
+     "monarhie constituțională"
+    ],
+    "a": 3,
+    "e": "Constituția a separat puterile, dar regele a rămas.",
+    "g": {
+     "0": "Republica a fost proclamată abia în 1792.",
+     "1": "Constituția a limitat puterea regelui."
+    }
+   },
+   {
+    "id": "h63f-7",
+    "at": "final",
+    "sec": "revolutia",
+    "t": "num",
+    "q": "Bastilia a căzut în 1789, iar Republica a fost proclamată în 1792. Câți ani au trecut între cele două evenimente?",
+    "a": 3,
+    "e": "1792 − 1789 = 3 ani.",
+    "g": {
+     "4": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3581": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-revolutia-franceza",
+    "t": "scris",
+    "q": "<p>Înainte de 1789, Stările Generale nu se mai întruniseră de 175 de ani. În ce an se întruniseră ultima dată?</p>",
+    "a": "1614",
+    "tip": "num",
+    "e": "1789 − 175 = <strong>1614</strong>.",
+    "titlu": "ultima întrunire a Stărilor Generale",
+    "ind": "Scazi 175 din 1789.",
+    "sec": "revolutia"
+   }
+  ],
+  "unit": "istorie-6-u3"
+ },
+ "revolutia-glorioasa": {
+  "title": "Revoluția glorioasă",
+  "subject": "Istorie",
+  "url": "istorie-6/revolutia-glorioasa.html",
+  "q": [
+   {
+    "id": "h63a-m1",
+    "at": "drepturi",
+    "sec": "drepturi",
+    "t": "mcq",
+    "q": "Care instituție aproba impozitele în Anglia, după Petiția Dreptului (1628)?",
+    "o": [
+     "Biserica Anglicană",
+     "Armata regală",
+     "Parlamentul"
+    ],
+    "a": 2,
+    "e": "Taxele și impozitele se aprobau numai de Parlament.",
+    "g": {
+     "0": "Biserica Anglicană era o instituție religioasă, nu aproba impozitele."
+    }
+   },
+   {
+    "id": "h63a-m2",
+    "at": "razboi",
+    "sec": "razboi",
+    "t": "tf",
+    "q": "Războiul civil englez (1642–1649) a fost câștigat de armata regelui.",
+    "a": false,
+    "e": "Fals: l-a câștigat armata Parlamentului, condusă de Oliver Cromwell.",
+    "g": "Regele a pierdut războiul, a fost capturat și executat."
+   },
+   {
+    "id": "h63a-m3",
+    "at": "glorioasa",
+    "sec": "glorioasa",
+    "t": "mcq",
+    "q": "Cine a fost adus pe tronul Angliei în 1689?",
+    "o": [
+     "Wilhelm de Orania",
+     "Carol al II-lea Stuart",
+     "Oliver Cromwell, Lordul Protector"
+    ],
+    "a": 0,
+    "e": "Wilhelm de Orania, ginerele lui Iacob al II-lea.",
+    "g": {
+     "1": "Carol al II-lea a domnit între 1660 și 1685.",
+     "2": "Cromwell n-a fost rege; a condus Protectoratul."
+    }
+   },
+   {
+    "id": "h63a-1",
+    "at": "final",
+    "sec": "razboi",
+    "t": "mcq",
+    "q": "La începutul secolului al XVII-lea, pe tronul Angliei se afla dinastia:",
+    "o": [
+     "Orania",
+     "Stuart",
+     "Tudor",
+     "Habsburg"
+    ],
+    "a": 1,
+    "e": "Carol I era din dinastia Stuart; Tudorii (Henric al VIII-lea, Elisabeta I) domniseră înainte.",
+    "g": {
+     "0": "Orania e dinastia lui Wilhelm, adus pe tron abia în 1689.",
+     "2": "Tudorii domniseră în secolul al XVI-lea."
+    }
+   },
+   {
+    "id": "h63a-2",
+    "at": "final",
+    "sec": "razboi",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1649",
+      "Republica"
+     ],
+     [
+      "1653",
+      "Protectoratul"
+     ],
+     [
+      "1660",
+      "Restaurația Stuarților"
+     ],
+     [
+      "1688",
+      "Revoluția glorioasă"
+     ]
+    ],
+    "e": "Etapele revoluției engleze, în ordine cronologică."
+   },
+   {
+    "id": "h63a-3",
+    "at": "final",
+    "sec": "razboi",
+    "t": "tf",
+    "q": "Protectoratul a fost o dictatură militară a lui Oliver Cromwell.",
+    "a": true,
+    "e": "Din 1653, Cromwell conducea sprijinit de armată."
+   },
+   {
+    "id": "h63a-4",
+    "at": "final",
+    "sec": "glorioasa",
+    "t": "fill",
+    "q": "Revoluția glorioasă a dus la prima monarhie ___ din Europa, iar membrii Camerei Comunelor erau aleși prin vot ___.",
+    "a": [
+     "constituțională",
+     "cenzitar"
+    ],
+    "o": [
+     "constituțională",
+     "cenzitar",
+     "absolută",
+     "universal"
+    ],
+    "e": "Monarhie constituțională; vot cenzitar, limitat de avere."
+   },
+   {
+    "id": "h63a-5",
+    "at": "final",
+    "sec": "glorioasa",
+    "t": "mcq",
+    "q": "Cum se numește actul acceptat de Wilhelm de Orania în 1689?",
+    "o": [
+     "Magna Charta",
+     "Petiția Dreptului",
+     "Habeas Corpus Act din 1679",
+     "Declarația Drepturilor"
+    ],
+    "a": 3,
+    "e": "Declarația Drepturilor avea valoare constituțională.",
+    "g": {
+     "0": "Magna Charta e din 1215.",
+     "1": "Petiția Dreptului e din 1628, din vremea lui Carol I.",
+     "2": "Habeas Corpus Act e din 1679, din vremea lui Carol al II-lea."
+    }
+   },
+   {
+    "id": "h63a-6",
+    "at": "final",
+    "sec": "glorioasa",
+    "t": "num",
+    "q": "Revoluția glorioasă a avut loc în 1688. Câți ani au trecut de la execuția lui Carol I, în 1649?",
+    "a": 39,
+    "e": "1688 − 1649 = 39 de ani.",
+    "g": {
+     "40": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3337": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h63a-7",
+    "at": "final",
+    "sec": "drepturi",
+    "t": "tf",
+    "q": "Parlamentul englez avea două camere: Camera Lorzilor și Camera Comunelor.",
+    "a": true,
+    "e": "Împreună ele formau puterea legislativă."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-revolutia-glorioasa",
+    "t": "scris",
+    "q": "<p>Carol al II-lea Stuart a domnit între 1660 și 1685. Câți ani a domnit?</p>",
+    "a": "25",
+    "tip": "num",
+    "e": "1685 − 1660 = <strong>25 de ani</strong>.",
+    "titlu": "durata unei domnii",
+    "u": "ani",
+    "ind": "Scazi anul de început din anul de sfârșit.",
+    "sec": "glorioasa"
+   }
+  ],
+  "unit": "istorie-6-u3"
+ },
+ "revolutia-industriala": {
+  "title": "Revoluția industrială: impactul în viața oamenilor",
+  "subject": "Istorie",
+  "url": "istorie-6/revolutia-industriala.html",
+  "q": [
+   {
+    "id": "h63i-m1",
+    "at": "energie",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "Unde a început revoluția industrială?",
+    "o": [
+     "în Franța",
+     "în Rusia",
+     "în Anglia"
+    ],
+    "a": 2,
+    "e": "În Anglia, la sfârșitul secolului al XVIII-lea.",
+    "g": {
+     "0": "În Franța, în aceeași perioadă, era revoluția politică."
+    }
+   },
+   {
+    "id": "h63i-m2",
+    "at": "inventii",
+    "sec": "inventii",
+    "t": "tf",
+    "q": "Robert Fulton a construit vaporul cu aburi.",
+    "a": true,
+    "e": "În 1807."
+   },
+   {
+    "id": "h63i-m3",
+    "at": "societate",
+    "sec": "societate",
+    "t": "mcq",
+    "q": "Cu ce se luptau muncitorii pentru drepturile lor?",
+    "o": [
+     "prin sindicate și greve",
+     "prin cenzura impusă de patroni",
+     "prin colonii întemeiate în străinătate"
+    ],
+    "a": 0,
+    "e": "S-au grupat în sindicate și au organizat greve.",
+    "g": {
+     "1": "Cenzura e oprirea informației, nu un mijloc al muncitorilor."
+    }
+   },
+   {
+    "id": "h63i-1",
+    "at": "final",
+    "sec": "inventii",
+    "t": "match",
+    "q": "Potrivește personalitatea cu invenția.",
+    "pairs": [
+     [
+      "James Watt",
+      "motorul cu abur"
+     ],
+     [
+      "James Hargreaves",
+      "mașina de tors"
+     ],
+     [
+      "Robert Fulton",
+      "vaporul cu aburi"
+     ],
+     [
+      "George Stephenson",
+      "locomotiva"
+     ]
+    ],
+    "e": "Fiecare inventator e legat de invenția lui."
+   },
+   {
+    "id": "h63i-2",
+    "at": "final",
+    "sec": "energie",
+    "t": "mcq",
+    "q": "Ce a înlocuit manufacturile?",
+    "o": [
+     "atelierele de familie",
+     "fabricile",
+     "saloanele",
+     "mănăstirile"
+    ],
+    "a": 1,
+    "e": "Fabricile, unde muncitorii manevrau mașini.",
+    "g": {
+     "0": "Atelierele de familie erau forma veche, înainte de manufacturi."
+    }
+   },
+   {
+    "id": "h63i-3",
+    "at": "final",
+    "sec": "inventii",
+    "t": "fill",
+    "q": "Telegraful a fost folosit pe scară largă după invenția lui ___, din anul ___.",
+    "a": [
+     "Samuel Morse",
+     "1837"
+    ],
+    "o": [
+     "Samuel Morse",
+     "1837",
+     "James Watt",
+     "1769"
+    ],
+    "e": "Samuel Morse, 1837."
+   },
+   {
+    "id": "h63i-4",
+    "at": "final",
+    "sec": "societate",
+    "t": "tf",
+    "q": "Societatea capitalistă a apărut când mașinile au început să aparțină unor întreprinzători privați.",
+    "a": true,
+    "e": "Ei urmăreau să obțină profit."
+   },
+   {
+    "id": "h63i-5",
+    "at": "final",
+    "sec": "inventii",
+    "t": "mcq",
+    "q": "De ce a fost numită Anglia „Atelierul lumii”?",
+    "o": [
+     "avea cele mai multe mine",
+     "avea cea mai mare armată din Europa, condusă de rege",
+     "construia doar vapoare",
+     "producea cea mai mare parte a textilelor"
+    ],
+    "a": 3,
+    "e": "Mașina de tors a dus la creșterea numărului de manufacturi, iar cea mai mare parte a textilelor se producea aici.",
+    "g": {
+     "2": "Vaporul e doar una dintre invenții; titlul vine din industria textilă."
+    }
+   },
+   {
+    "id": "h63i-6",
+    "at": "final",
+    "sec": "societate",
+    "t": "tf",
+    "q": "Sindicatele au apărut ca să apere drepturile muncitorilor în fața patronilor.",
+    "a": true,
+    "e": "Muncitorii au cerut program, salarii și concediu reglementate."
+   },
+   {
+    "id": "h63i-7",
+    "at": "final",
+    "sec": "inventii",
+    "t": "num",
+    "q": "Prima cale ferată publică a fost deschisă în 1825, iar telegraful s-a folosit în 1837. Câți ani au trecut?",
+    "a": 12,
+    "e": "1837 − 1825 = 12 ani.",
+    "g": {
+     "13": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3662": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-revolutia-industriala",
+    "t": "scris",
+    "q": "<p>Motorul cu abur a fost perfecționat în 1769, iar vaporul cu aburi a apărut în 1807. Câți ani au trecut între cele două?</p>",
+    "a": "38",
+    "tip": "num",
+    "e": "1807 − 1769 = <strong>38 de ani</strong>.",
+    "titlu": "vaporul",
+    "u": "ani",
+    "ind": "Scazi anul de început din anul de sfârșit.",
+    "sec": "inventii"
+   }
+  ],
+  "unit": "istorie-6-u3"
  },
  "shakespeare": {
   "title": "Studiu de caz: William Shakespeare",
@@ -149573,4 +151406,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 6, unitatea 2: Geneza spiritului modern", "url": "istorie-6/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 6, unitatea 2: Geneza spiritului modern", "url": "istorie-6/teste-u2.html", "n": 10}, {"title": "Istorie 6, unitatea 3: Spre o nouă societate", "url": "istorie-6/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
