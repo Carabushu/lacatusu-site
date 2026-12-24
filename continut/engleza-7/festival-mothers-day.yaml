@@ -71,6 +71,7 @@ sectiuni:
     raspuns: right
     indiciu: Firmele au vândut flori, dulciuri și felicitări.
     rezolvare: ***right***: textul spune că firmele au profitat de ziua mamei.
+    repetare: nu
     :::
 
     :::test

@@ -38,7 +38,7 @@ sectiuni:
     :::randul Rândul tău: completează
     *It’s noisy. Please don’t ___ a noise.* Scrie verbul.
     raspuns: make
-    indiciu: *a noise* se spune cu *make*.
+    indiciu: Alege între *do* și *make*: care merge cu *noise*?
     rezolvare: ***make***: *Please don’t make a noise.*
     :::
 

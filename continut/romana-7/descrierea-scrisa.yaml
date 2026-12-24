@@ -79,7 +79,7 @@ sectiuni:
     :::randul Rândul tău: lungimea
     Câte cuvinte are cel puțin o descriere, după cerința din manual?
     raspuns: 150
-    indiciu: Manualul cere între 150 și 300 de cuvinte.
+    indiciu: E mai mult de 100 și mai puțin de 200.
     rezolvare: **150** de cuvinte, cel puțin (până la aproximativ 300).
     :::
 

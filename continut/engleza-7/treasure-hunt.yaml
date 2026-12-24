@@ -56,7 +56,7 @@ sectiuni:
     :::randul Rândul tău: completează
     *A: Sorry I can't join you. B: ___ mind. Maybe next time.*
     raspuns: Never
-    indiciu: *Never mind.*
+    indiciu: Înseamnă „nu-i nimic”. Cuvântul lipsă e opusul lui *always*.
     rezolvare: ***Never***
     :::
 

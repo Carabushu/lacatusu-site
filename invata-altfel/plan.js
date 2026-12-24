@@ -176,16 +176,18 @@ function schimba(p) {
   scrie(p);
 }
 
+// întrebările lecției, plus „Rândul tău” (răspuns scris)
+const toate = s => { const L = (window.BANK || {})[s]; return L ? [...L.q, ...(L.r || [])] : []; };
 /* Întrebările zilei: întâi cele greșite, apoi cele nevăzute de mult, cel mult 2 pe lecție cât se poate */
 function alege(p, n) {
   const srs = get('la7-srs', {}), azi = zi(), c = [];
-  for (const l of p.l) for (const q of ((window.BANK || {})[l.s] || {q: []}).q) {
+  for (const l of p.l) for (const q of toate(l.s)) {
     const r = srs[q.id];
     if (!r && !(l.ok || l.niv === 2)) continue;
     const rang = !r ? 2 : r.seen === azi ? (r.b === 0 ? 3 : 4) : r.b === 0 ? 0 : 1;
     c.push({q, lid: l.s, rang, v: r ? r.seen : ''});
   }
-  if (c.length < n) for (const l of p.l) for (const q of ((window.BANK || {})[l.s] || {q: []}).q) if (!c.some(x => x.q.id === q.id)) c.push({q, lid: l.s, rang: 5, v: ''});
+  if (c.length < n) for (const l of p.l) for (const q of toate(l.s)) if (!c.some(x => x.q.id === q.id)) c.push({q, lid: l.s, rang: 5, v: ''});
   const ord = amesteca(c).sort((a, b) => a.rang - b.rang || (a.v < b.v ? -1 : a.v > b.v ? 1 : 0));
   const out = [], pe = {};
   for (const max of [2, 99]) for (const x of ord) if (out.length < n && !out.includes(x) && (pe[x.lid] || 0) < max) { out.push(x); pe[x.lid] = (pe[x.lid] || 0) + 1; }

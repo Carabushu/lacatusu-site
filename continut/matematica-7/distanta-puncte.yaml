@@ -93,7 +93,7 @@ sectiuni:
     :::randul Rândul tău: distanța
     Fie A(1, 2) și B(7, 10). Cât este lungimea segmentului AB?
     raspuns: 10
-    indiciu: Diferențele sunt 6 și 8: gândește-te la tripletul 6, 8, 10.
+    indiciu: Diferențele pe axe sunt 6 și 8. Apoi teorema lui Pitagora.
     rezolvare: AB = √((7 − 1)² + (10 − 2)²) = √(36 + 64) = √100 = **10**.
     :::
 

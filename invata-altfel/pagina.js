@@ -14,6 +14,7 @@
       „Rândul tău” (.randul, din :::randul): elevul scrie răspunsul (număr cu virgulă sau text, ex. Na2S = Na₂S;
       la cuvinte nu contează literele mari, punctuația și, cu o notă, diacriticele; mai multe răspunsuri bune: „a / b”)
       și îl verifică pe loc; după o greșeală e îndemnat spre indiciu, după două poate vedea rezolvarea.
+      Primul răspuns programează repetarea (Q.record din quiz.js); problema revine la Exersează.
    Funcționează și cu desenele redesenate de laboratoare (le urmărește cu MutationObserver). */
 {
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -269,57 +270,36 @@ document.querySelectorAll('.rez').forEach(box => {
   tot.addEventListener('click', () => { k = n - 1; arata(k); });
 });
 {
-const norm = s => s.normalize('NFKC').replace(/\s+/g, '');
-// cuvinte: fără majuscule, semne de punctuație și spații în plus; ş/ţ cu sedilă = ș/ț; ’ = '
-const cuvant = s => s.normalize('NFC').toLowerCase().replace(/[ş]/g, 'ș').replace(/[ţ]/g, 'ț').replace(/[’`´]/g, "'")
-  .replace(/[.,;:!?„”"«»()]/g, ' ').replace(/\s+/g, ' ').trim();
-const faraDiacritice = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-const eFormula = a => !/\s/.test(a) && (/\d/.test(a) || /\p{Lu}.*\p{Lu}/u.test(a));  // Na2S, NaCl: literele mari contează
-const numar = s => {
-  let t = s.trim().replace(/\s+/g, '');
-  if (/^-?\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, '');  // 5.000 = cinci mii
-  t = t.replace(',', '.');
-  return /^-?\d+(\.\d+)?$/.test(t) ? +t : NaN;
-};
 document.querySelectorAll('.randul').forEach(box => {
   const inp = box.querySelector('.r-in input'), btn = box.querySelector('.r-in button'), fb = box.querySelector('.r-fb');
   const ind = box.querySelector('.r-ind'), rez = box.querySelector('.r-rez');
   if (!inp || !btn) return;
   box.classList.add('js');
-  const ok = box.dataset.ok, eNum = box.dataset.tip === 'num';
-  let gresite = 0;
+  const q = {a: box.dataset.ok, tip: box.dataset.tip, tol: +box.dataset.tol || 0};
+  let gresite = 0, gata = '';
   const spune = (t, cls) => { fb.textContent = t; fb.className = 'r-fb ' + cls; };
+  // primul răspuns programează repetarea (quiz.js, Q.record), ca la orice întrebare; „repetare: nu” în YAML = fără data-id
+  const tine = bun => {
+    if (!box.dataset.id || gata) return;
+    const z = Q.record(box.dataset.id, bun, true);
+    gata = ` Revine la repetare ${z === 1 ? 'mâine' : 'peste ' + z + ' zile'}.`;
+  };
   const verifica = () => {
     if (box.classList.contains('bine') || !inp.value.trim()) return;
-    let bine = false, aproape = false, diacritice = '';
-    if (eNum) {
-      const v = numar(inp.value), a = numar(ok);
-      if (isNaN(v)) { spune('Scrie doar numărul (cu virgulă, dacă e nevoie), fără unitate.', 'gresit'); return; }
-      bine = Math.abs(v - a) <= (box.dataset.tol ? +box.dataset.tol : 1e-9);
-    } else {
-      // mai multe răspunsuri bune, despărțite de „ / ”
-      for (const a of ok.split(' / ')) {
-        if (eFormula(a)) {
-          if (norm(inp.value) === norm(a)) { bine = true; break; }
-          if (norm(inp.value).toLowerCase() === norm(a).toLowerCase()) aproape = true;
-        } else {
-          if (cuvant(inp.value) === cuvant(a)) { bine = true; break; }
-          if (faraDiacritice(cuvant(inp.value)) === faraDiacritice(cuvant(a))) { bine = true; diacritice = a; break; }
-        }
-      }
-      if (bine) aproape = false;
-    }
-    if (bine) {
+    const r = Q.scris(q, inp.value);
+    if (r.invalid) { spune('Scrie doar numărul (cu virgulă, dacă e nevoie), fără unitate.', 'gresit'); return; }
+    if (r.aproape) { spune('Aproape: atenție la literele mari și mici.', 'gresit'); return; }
+    tine(r.bine);
+    if (r.bine) {
       box.classList.add('bine', 'deschis'); inp.readOnly = true; btn.disabled = true;
-      spune(diacritice ? `Corect! ✓ Cu diacritice se scrie: ${diacritice}.` : 'Corect! ✓ Uite și rezolvarea, ca să verifici drumul.', 'bine');
+      spune((r.diacritice ? `Corect! ✓ Cu diacritice se scrie: ${r.diacritice}.` : 'Corect! ✓ Uite și rezolvarea, ca să verifici drumul.') + gata, 'bine');
       if (rez) rez.open = true;
       if (ind) ind.classList.remove('cheama');
       return;
     }
     gresite++;
-    if (aproape) spune('Aproape: atenție la literele mari și mici.', 'gresit');
-    else if (gresite === 1) spune(ind ? 'Nu încă. Deschide indiciul și mai încearcă.' : 'Nu încă. Mai verifică o dată calculul.', 'gresit');
-    else { box.classList.add('deschis'); spune('Nu încă. Poți încerca din nou sau poți deschide rezolvarea.', 'gresit'); }
+    if (gresite === 1) spune(ind ? 'Nu încă. Deschide indiciul și mai încearcă.' : 'Nu încă. Mai verifică o dată calculul.', 'gresit');
+    else { box.classList.add('deschis'); spune('Nu încă. Poți încerca din nou sau poți deschide rezolvarea.' + gata, 'gresit'); }
     if (ind && gresite === 1) ind.classList.add('cheama');
   };
   btn.addEventListener('click', verifica);

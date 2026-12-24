@@ -45,6 +45,7 @@ sectiuni:
     raspuns: 2,5 | mol        # număr (cu virgulă) sau text (ex. Na2S); după | unitatea, opțional
     indiciu: Ce formulă folosești?
     rezolvare: n = m / M = … = **2,5 mol**
+    # repetare: nu            # doar dacă problema nu se înțelege fără textul lecției (altfel revine la Exersează)
     :::
 
     [[lab nume]]              # include continut/<materie>-<clasa>/<slug>.nume.html

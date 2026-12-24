@@ -21,6 +21,8 @@ Citește continut/<materie>-<clasa>/materie.yaml și continut/<materie>-<clasa>/
   :::randul Titlu     „Rândul tău”: problema, apoi rândurile „raspuns: 2,5 | mol” (număr cu virgulă sau text,
                       ex. „Na2S”; după | unitatea, opțional), opțional „toleranta: 0,1”, „indiciu: …”, „rezolvare: …”
                       Elevul scrie răspunsul și îl verifică pe loc (pagina.js); fără JavaScript rămân indiciul și rezolvarea.
+                      Problema revine apoi la repetare, fără textul lecției lângă ea; dacă nu se înțelege singură
+                      („citește dialogul”, „din tabel”), adaugă rândul „repetare: nu”.
   :::                 închide blocul
   [[mini]]            locul mini-întrebărilor secțiunii (implicit: la finalul secțiunii)
   [[lab nume]]        include continut/<materie>-<clasa>/<slug>.<nume>.html (laborator interactiv)
@@ -248,11 +250,13 @@ def rezolvat_html(title, body, slug):
             '<ol class="rez-pasi">' + ''.join(f'<li>{inline(x)}</li>' for x in pasi) + '</ol>' +
             (f'<div class="rez-final">{md(chr(10).join(final))}</div>' if ''.join(final).strip() else '') + '</div>')
 
+RAND = {}  # slug → {conținutul blocului: întrebarea pentru repetare}; aceeași lecție poate fi randată de două ori (împărțirea în pași)
 def randul_html(title, body, slug):
-    """Blocul :::randul → „Rândul tău”: căsuța de răspuns se verifică în pagina.js."""
+    """Blocul :::randul → „Rândul tău”: căsuța de răspuns se verifică în pagina.js. Problema intră și în BANK[slug].r (tipul „scris”),
+    ca să revină la repetare; id-ul e „rt-<slug>” (al doilea bloc din lecție: „rt-<slug>-2”)."""
     text, cfg = [], {}
     for row in body:
-        m = re.match(r'^\s*(raspuns|toleranta|indiciu|rezolvare):\s*(.*)$', row)
+        m = re.match(r'^\s*(raspuns|toleranta|indiciu|rezolvare|repetare):\s*(.*)$', row)
         if m: cfg[m.group(1)] = m.group(2).strip()
         elif not cfg: text.append(row)
         else: raise AssertionError(f'{slug}: în :::randul, după „raspuns:” vin doar rânduri „cheie: …”: {row}')
@@ -261,7 +265,17 @@ def randul_html(title, body, slug):
     num = re.fullmatch(r'-?\d+(?:[.,]\d+)?', val.replace(' ', ''))
     tol = cfg.get('toleranta', '')
     assert not tol or re.fullmatch(r'\d+(?:[.,]\d+)?', tol), f'{slug}: toleranta trebuie să fie un număr: {tol}'
-    attrs = f' data-ok="{esc(val)}" data-tip="{"num" if num else "text"}"' + (f' data-tol="{esc(tol.replace(",", "."))}"' if tol else '')
+    de = RAND.setdefault(slug, {})
+    q = de.setdefault(title + '\n' + '\n'.join(body), {'id': f'rt-{slug}' + (f'-{len(de) + 1}' if de else ''), 't': 'scris'})
+    q.update({'q': md('\n'.join(text)).strip(), 'a': val, 'tip': 'num' if num else 'text', 'e': inline(cfg.get('rezolvare', ''))})
+    titlu = re.sub(r'^Rândul tău\s*:?\s*', '', title or '')
+    if titlu: q['titlu'] = inline(titlu)
+    if unit: q['u'] = unit
+    if tol: q['tol'] = float(tol.replace(',', '.'))
+    if cfg.get('indiciu'): q['ind'] = inline(cfg['indiciu'])
+    assert cfg.get('repetare', 'nu') == 'nu', f'{slug}: „repetare:” poate fi doar „nu”'
+    if 'repetare' in cfg: q['nu'] = 1
+    attrs = ('' if 'nu' in q else f' data-id="{q["id"]}"') + f' data-ok="{esc(val)}" data-tip="{"num" if num else "text"}"' + (f' data-tol="{esc(tol.replace(",", "."))}"' if tol else '')
     rasp = f'<p><b>Răspuns: {esc(val)}{" " + esc(unit) if unit else ""}</b></p>'
     return (f'<div class="box randul"{attrs}><h3>{inline(title or "Rândul tău")}</h3>{md(chr(10).join(text))}'
             f'<div class="r-in"><input type="text" inputmode="{"decimal" if num else "text"}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Răspunsul tău">'
@@ -796,9 +810,18 @@ def main():
                 nxt = ('index.html', f'Toate lecțiile de {M["nume"].lower()}', 'Ai ajuns la ultima lecție gata' if i >= 0 else 'Înapoi la cuprins')
             out = OUT / mdir.name / f'{slug}.html'
             out.parent.mkdir(parents=True, exist_ok=True)
-            out.write_text(lesson_page(M, L, mdir, link, nxt))
+            page = lesson_page(M, L, mdir, link, nxt)
+            out.write_text(page)
             if slug in bank: sys.exit(f'EROARE: slug-ul „{slug}” există deja în {bank[slug]["url"]}. Slug-urile trebuie să fie unice în toate materiile și clasele: pune clasa la sfârșit, de ex. „{slug}-{M["clasa"]}”.')
             bank[slug] = {'title': L['titlu'], 'subject': M['nume'], 'url': f'{mdir.name}/{slug}.html', 'q': L.get('intrebari', [])}
+            scrise = []
+            for q in RAND.get(slug, {}).values():  # „Rândul tău” revine la repetare; „repetare: nu” îl ține doar în lecție
+                if 'nu' in q: continue
+                assert q['id'] not in ids, f'id de întrebare duplicat: {q["id"]}'
+                ids.add(q['id'])
+                q['sec'] = re.findall(r'<h2 id="([^"]+)"', page[:page.index(f'data-id="{q["id"]}"')])[-1]
+                scrise.append(q)
+            if scrise: bank[slug]['r'] = scrise
             if unit_of.get(slug): bank[slug]['unit'] = f'{mdir.name}-u{unit_of[slug]}'
             print('lecție:', out.relative_to(ROOT))
         (OUT / mdir.name).mkdir(parents=True, exist_ok=True)  # materie nouă, încă fără lecții

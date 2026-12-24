@@ -123,7 +123,7 @@ sectiuni:
     :::randul Rândul tău: unda spre un oraș
     Focarul e la **90 km** adâncime, iar un oraș se află la **120 km** de epicentru. Unda are viteza de **5 km/s**. În cât timp ajunge la oraș, în secunde?
     raspuns: 30 | s
-    indiciu: Mai întâi distanța hipocentru – oraș, cu teorema lui Pitagora (e un triunghi cu laturile 3-4-5, înmulțit cu 30).
+    indiciu: Întâi distanța de la focar la oraș, cu teorema lui Pitagora. Apoi împarți la viteză.
     rezolvare: d = √(90² + 120²) = √22 500 = 150 km. Apoi t = 150 / 5 = **30 s**.
     :::
 

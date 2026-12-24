@@ -81,6 +81,7 @@ ul.err li{background:var(--soft);border-radius:8px;padding:12px 16px}
 ul.err s{color:var(--bad)}ul.err strong{color:var(--good)}
 .q{border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:1em 0}
 .q p.qt{margin:0 0 10px;font-weight:600}
+.q div.qt{margin:0 0 10px}.q div.qt p{margin:0 0 .5em}.q .scr-t{font-size:.92em;font-weight:700;color:var(--acc)}.q .scr-t .nx{font-weight:400}.q .scr-n{font-weight:700}
 .q .opts{display:grid;gap:8px}
 .q button.o,.q .btn{font:inherit;font-size:16px;text-align:left;padding:10px 14px;min-height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 .q button.o:hover{border-color:var(--acc)}
