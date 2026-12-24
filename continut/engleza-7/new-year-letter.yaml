@@ -132,6 +132,7 @@ intrebari:
   at: parti
   sec: parti
   t: mcq
+  g: {1: "Jos vine semnătura. Adresa stă sus, ca să știe unde răspunde."}
   q: Unde se scrie adresa expeditorului într-o scrisoare?
   o:
   - sus, în dreapta
@@ -144,6 +145,7 @@ intrebari:
   at: parti
   sec: parti
   t: mcq
+  g: {1: "*Dear* deschide scrisoarea, *Love* o încheie."}
   q: Care e formula de încheiere?
   o:
   - Love, Marcia
@@ -168,6 +170,7 @@ intrebari:
   at: fraze
   sec: fraze
   t: mcq
+  g: {1: "*Is learning* ar avea *-ing*. După *to* verbul rămâne simplu."}
   q: „My resolution is to learn the violin.” După „to” verbul este la…
   o:
   - forma de bază
@@ -219,6 +222,7 @@ intrebari:
   at: final
   sec: parti
   t: mcq
+  g: {1: "*Dear* deschide scrisoarea, *Love* o încheie."}
   q: Care e salutul de început?
   o:
   - Dear Kate,
@@ -231,6 +235,7 @@ intrebari:
   at: final
   sec: fraze
   t: mcq
+  g: {1: "*Very lot* nu există. Expresia e *a lot*."}
   q: Care propoziție e corectă?
   o:
   - I really miss you a lot.
@@ -243,6 +248,7 @@ intrebari:
   at: final
   sec: fraze
   t: mcq
+  g: {1: "Încet e *slowly*. *Soon* înseamnă curând."}
   q: „Write soon!” înseamnă…
   o:
   - Scrie-mi curând!
@@ -262,7 +268,7 @@ intrebari:
   - o poruncă
   - o refuzare
   a: 0
-  e: Closing wish.
+  e: "*I wish you a magical new year* este o urare. Closing wish."
 - id: ef2-6
   at: final
   sec: plan
@@ -274,6 +280,7 @@ intrebari:
   at: final
   sec: plan
   t: tf
+  g: "O hotărâre de Anul Nou spune ce vei schimba, nu ce ai făcut."
   q: Hotărârile (resolutions) sunt despre trecut.
   a: false
   e: Resolutions = planuri de viitor.

@@ -94,17 +94,17 @@ linkuri_subsol:
 - [expressions-with-do.html, "Lecția anterioară: WordWise: Expressions with do"]
 - [keeping-healthy.html, "Lecția următoare: Culture: Keeping healthy"]
 intrebari:
-- {id: "e7m-m1", at: expresii, sec: expresii, t: mcq, q: "Cea mai politicoasă expresie:", o: ["I'm sorry to hear that.", "Whatever.", "Poor you.", "Wait and see."], a: 0, e: "Politicos."}
-- {id: "e7m-m2", at: expresii, sec: expresii, t: mcq, q: "„That's a shame” înseamnă…", o: ["ce păcat", "ce rușine pentru tine", "ce bine", "nu-mi pasă"], a: 0, e: "Shame aici = păcat."}
+- {id: "e7m-m1", at: expresii, sec: expresii, t: mcq, q: "Cea mai politicoasă expresie:", o: ["I'm sorry to hear that.", "Whatever.", "Poor you.", "Wait and see."], a: 0, e: "Politicos.", g: {2: "*Poor you* e cald, dar între prieteni. Există o variantă mai politicoasă."}}
+- {id: "e7m-m2", at: expresii, sec: expresii, t: mcq, q: "„That's a shame” înseamnă…", o: ["ce păcat", "ce rușine pentru tine", "ce bine", "nu-mi pasă"], a: 0, e: "Shame aici = păcat.", g: {1: "*Shame* singur înseamnă rușine. *That's a shame* e altceva: îți pare rău."}}
 - {id: "e7m-m3", at: situatii, sec: situatii, t: mcq, q: "Cineva spune că e bolnav. Tu spui…", o: ["I'm sorry to hear that.", "I can't wait.", "Whatever.", "Tell you what."], a: 0, e: "Compasiune."}
 - {id: "e7m-m4", at: situatii, sec: situatii, t: mcq, q: "Fratele lui Alex a rupt brațul. Tu spui…", o: ["I'm sorry to hear about Alex.", "Ha ha.", "Good.", "Wait and see."], a: 0, e: "Compasiune."}
 - {id: "e7m-m5", at: test, sec: test, t: mcq, q: "Ce întrebi?", o: ["What's the matter?", "What's the time?", "What's the day?", "What's the news?"], a: 0, e: "Matter."}
 - {id: "e7m-m6", at: test, sec: test, t: mcq, q: "O ofertă de ajutor:", o: ["Can I get you some water?", "Water you?", "I get water.", "You water get."], a: 0, e: "Can I get you…?"}
 - {id: "e7m-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Poor you.", "săracul de tine"], ["That's a shame.", "ce păcat"], ["I'm sorry to hear that.", "îmi pare rău să aud"], ["Poor thing.", "săracul"]], e: "Compasiune."}
-- {id: "e7m-2", at: final, sec: expresii, t: tf, q: "„Whatever” arată compasiune.", a: false, e: "Nu."}
+- {id: "e7m-2", at: final, sec: expresii, t: tf, q: "„Whatever” arată compasiune.", a: false, e: "Nu.", g: "*Whatever* sună ca „nu-mi pasă”. Cel supărat se simte și mai rău."}
 - {id: "e7m-3", at: final, sec: situatii, t: mcq, q: "Prietenul a pierdut ceva important. Tu spui…", o: ["Poor you!", "Congratulations!", "Happy birthday!", "Well done!"], a: 0, e: "Poor you."}
 - {id: "e7m-4", at: final, sec: situatii, t: mcq, q: "„Poor thing” se spune despre…", o: ["altcineva", "tine", "o carte", "un joc"], a: 0, e: "Altcineva."}
-- {id: "e7m-5", at: final, sec: test, t: mcq, q: "„If you rest, you ___ better.”", o: ["'ll feel", "feel will", "felt", "feeling"], a: 0, e: "First conditional."}
+- {id: "e7m-5", at: final, sec: test, t: mcq, q: "„If you rest, you ___ better.”", o: ["'ll feel", "feel will", "felt", "feeling"], a: 0, e: "*If you rest, you'll feel better.* First conditional.", g: {1: "Ai schimbat ordinea. *Will* vine înaintea verbului.", 2: "*Felt* e trecut. *If you rest* privește spre viitor."}}
 - {id: "e7m-6", at: final, sec: test, t: tf, q: "Răspunsul „Thanks. She's doing OK.” e firesc la compasiune.", a: true, e: "Da."}
 - {id: "e7m-7", at: final, sec: expresii, t: mcq, q: "Expresia „I'm sorry to hear that” e urmată de…", o: ["veste proastă", "veste bună", "întrebare", "mulțumire"], a: 0, e: "Veste proastă."}
 - {id: "e7m-8", at: final, sec: situatii, t: mcq, q: "Care replică arată compasiune?", o: ["That's a shame.", "See you!", "Good morning!", "Not at all."], a: 0, e: "Compasiune."}

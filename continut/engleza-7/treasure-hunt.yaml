@@ -99,10 +99,10 @@ linkuri_subsol:
 intrebari:
 - {id: "e1j-m1", at: poveste, sec: poveste, t: mcq, q: "De ce nu vine Ioana la Dan?", o: ["are treburi", "e bolnavă", "a plecat", "nu vrea cadou"], a: 0, e: "Things to do."}
 - {id: "e1j-m2", at: poveste, sec: poveste, t: mcq, q: "Ce găsesc Dan și Ioana?", o: ["o cutie", "o hartă", "un telefon", "un câine"], a: 0, e: "Box."}
-- {id: "e1j-m3", at: expresii, sec: expresii, t: mcq, q: "„No chance” înseamnă…", o: ["nici gând", "da, sigur", "poate", "mai târziu"], a: 0, e: "No chance."}
-- {id: "e1j-m4", at: expresii, sec: expresii, t: mcq, q: "„Never mind” înseamnă…", o: ["nu contează", "mă supăr", "vino", "plec"], a: 0, e: "Never mind."}
-- {id: "e1j-m5", at: expresii, sec: expresii, t: mcq, q: "„Absolutely!” înseamnă…", o: ["absolut!", "niciodată", "poate", "mai târziu"], a: 0, e: "Absolutely."}
-- {id: "e1j-m6", at: expresii, sec: expresii, t: mcq, q: "„… such good fun” înseamnă…", o: ["atât de distractiv", "atât de scump", "atât de mic", "atât de greu"], a: 0, e: "Fun."}
+- {id: "e1j-m3", at: expresii, sec: expresii, t: mcq, q: "„No chance” înseamnă…", o: ["nici gând", "da, sigur", "poate", "mai târziu"], a: 0, e: "*No chance* = nici gând.", g: {1: "*Chance* pare ceva bun, dar *no* îl neagă."}}
+- {id: "e1j-m4", at: expresii, sec: expresii, t: mcq, q: "„Never mind” înseamnă…", o: ["nu contează", "mă supăr", "vino", "plec"], a: 0, e: "*Never mind* = nu contează.", g: {1: "*Mind* poate însemna a te supăra, dar *never* îl neagă."}}
+- {id: "e1j-m5", at: expresii, sec: expresii, t: mcq, q: "„Absolutely!” înseamnă…", o: ["absolut!", "niciodată", "poate", "mai târziu"], a: 0, e: "*Absolutely!* = absolut!"}
+- {id: "e1j-m6", at: expresii, sec: expresii, t: mcq, q: "„… such good fun” înseamnă…", o: ["atât de distractiv", "atât de scump", "atât de mic", "atât de greu"], a: 0, e: "*It was such good fun* = a fost atât de distractiv."}
 - {id: "e1j-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["no chance", "nici gând"], ["never mind", "nu contează"], ["absolutely", "absolut"], ["and stuff", "și alte chestii"]], e: "Expresii."}
 - {id: "e1j-2", at: final, sec: poveste, t: tf, q: "Tom și Sara fac o vânătoare de comori cu GPS.", a: true, e: "Da."}
 - {id: "e1j-3", at: final, sec: test, t: mcq, q: "Ce e geocachingul?", o: ["un joc cu GPS și cutii ascunse", "un sport cu mingea", "o școală", "o mașină"], a: 0, e: "Geocaching."}

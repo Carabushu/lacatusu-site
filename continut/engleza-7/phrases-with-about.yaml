@@ -85,16 +85,16 @@ linkuri_subsol:
 - [weekend-plans.html, "Lecția anterioară: Photostory: Weekend plans"]
 - [agreeing.html, "Lecția următoare: Functions: Checking information and agreeing"]
 intrebari:
-- {id: "e9l-m1", at: expresii, sec: expresii, t: mcq, q: "„about eleven” înseamnă…", o: ["pe la 11", "exact 11", "11 oameni", "despre 11"], a: 0, e: "Aprox."}
-- {id: "e9l-m2", at: expresii, sec: expresii, t: mcq, q: "„Be about to” înseamnă…", o: ["pe cale să", "a vorbi despre", "a uita", "a aduce"], a: 0, e: "About to."}
+- {id: "e9l-m1", at: expresii, sec: expresii, t: mcq, q: "„about eleven” înseamnă…", o: ["pe la 11", "exact 11", "11 oameni", "despre 11"], a: 0, e: "*about eleven* = pe la 11.", g: {1: "Exact e *exactly*. *About* lasă loc de câteva minute.", 3: "„Despre” e în *a book about*. Înainte de o oră, *about* înseamnă altceva."}}
+- {id: "e9l-m2", at: expresii, sec: expresii, t: mcq, q: "„Be about to” înseamnă…", o: ["pe cale să", "a vorbi despre", "a uita", "a aduce"], a: 0, e: "*Be about to* = pe cale să.", g: {1: "A vorbi despre e *talk about*. *Be about to* arată că ceva urmează imediat."}}
 - {id: "e9l-m3", at: expresii, sec: expresii, t: mcq, q: "„Sorry about that.” se spune când…", o: ["ceri scuze", "te bucuri", "pleci", "întrebi"], a: 0, e: "Scuze."}
-- {id: "e9l-m4", at: expresii, sec: expresii, t: mcq, q: "„What about you?” înseamnă…", o: ["Dar tu?", "Cine ești?", "Unde ești?", "Cum te cheamă?"], a: 0, e: "Dar tu?"}
+- {id: "e9l-m4", at: expresii, sec: expresii, t: mcq, q: "„What about you?” înseamnă…", o: ["Dar tu?", "Cine ești?", "Unde ești?", "Cum te cheamă?"], a: 0, e: "*What about you?* = Dar tu?"}
 - {id: "e9l-m5", at: exercitii, sec: exercitii, t: mcq, q: "„You haven't tidied up!” — ___", o: ["Oh, sorry about that.", "About eleven.", "Yes, she is.", "About 1.65 m."], a: 0, e: "Scuze."}
 - {id: "e9l-m6", at: exercitii, sec: exercitii, t: mcq, q: "„How tall is Jack?” — ___", o: ["About 1 metre 65.", "Sorry about that.", "Yes, it's not bad.", "I forgot."], a: 0, e: "Aprox."}
 - {id: "e9l-1", at: final, sec: exercitii, t: match, q: "Potrivește.", pairs: [["How tall is Jack?", "About 1.65 m."], ["You haven't tidied up!", "Sorry about that."], ["Why weren't you at the party?", "I forgot about it."], ["I love this music. What about you?", "Yes, it's not bad."]], e: "Potriviri."}
 - {id: "e9l-2", at: final, sec: exercitii, t: tf, q: "„I've forgotten about the party” = am uitat de petrecere.", a: true, e: "Da."}
-- {id: "e9l-3", at: final, sec: tu, t: mcq, q: "Cum spui „Mă trezesc pe la 7”?", o: ["I get up at about 7.", "I get up about to 7.", "I get about up 7.", "I about get up 7."], a: 0, e: "About 7."}
-- {id: "e9l-4", at: final, sec: tu, t: mcq, q: "„She's about to go to university.”", o: ["pleacă în curând la universitate", "a terminat universitatea", "nu vrea universitatea", "a uitat de universitate"], a: 0, e: "About to."}
-- {id: "e9l-5", at: final, sec: tu, t: tf, q: "„About” poate însemna „aproximativ”.", a: true, e: "Da."}
-- {id: "e9l-6", at: final, sec: expresii, t: mcq, q: "Care e corectă?", o: ["I'm about to leave.", "I'm about leave.", "I'm about leaving to.", "I'm to about leave."], a: 0, e: "About to + verb."}
-- {id: "e9l-7", at: final, sec: tu, t: mcq, q: "„A book about space” — „about” = …", o: ["despre", "pe la", "pe cale să", "de la"], a: 0, e: "Despre."}
+- {id: "e9l-3", at: final, sec: tu, t: mcq, q: "Cum spui „Mă trezesc pe la 7”?", o: ["I get up at about 7.", "I get up about to 7.", "I get about up 7.", "I about get up 7."], a: 0, e: "Înaintea unei ore, *about* înseamnă „cam, pe la”: *at about 7*.", g: {1: "*About to* cere un verb. Aici urmează o oră."}}
+- {id: "e9l-4", at: final, sec: tu, t: mcq, q: "„She's about to go to university.”", o: ["pleacă în curând la universitate", "a terminat universitatea", "nu vrea universitatea", "a uitat de universitate"], a: 0, e: "*Be about to* = pe cale să. Se întâmplă curând.", g: {1: "A terminat ar fi *has finished*. *About to* privește înainte."}}
+- {id: "e9l-5", at: final, sec: tu, t: tf, q: "„About” poate însemna „aproximativ”.", a: true, e: "*About eleven* = pe la 11. *About 20 people* = cam 20 de oameni."}
+- {id: "e9l-6", at: final, sec: expresii, t: mcq, q: "Care e corectă?", o: ["I'm about to leave.", "I'm about leave.", "I'm about leaving to.", "I'm to about leave."], a: 0, e: "*Be about to* + verbul simplu: *I'm about to leave* = sunt pe cale să plec.", g: {1: "Lipsește *to*. Expresia întreagă este *be about to* + verb."}}
+- {id: "e9l-7", at: final, sec: tu, t: mcq, q: "„A book about space” — „about” = …", o: ["despre", "pe la", "pe cale să", "de la"], a: 0, e: "*A book about space* = o carte despre spațiu.", g: {1: "„Pe la” e înaintea unei ore. Aici e subiectul cărții."}}

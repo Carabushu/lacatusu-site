@@ -105,16 +105,16 @@ linkuri_subsol:
 - [school-email.html, "Lecția următoare: An email about your school routine"]
 intrebari:
 - {id: "e4j-m1", at: nina, sec: nina, t: mcq, q: "„Warm-up exercises” sunt…", o: ["exerciții de încălzire", "teme", "pauze", "teste"], a: 0, e: "Warm-up = încălzire."}
-- {id: "e4j-m2", at: nina, sec: nina, t: mcq, q: "„I get home ___ 6.00.”", o: ["in", "at", "on", "for"], a: 1, e: "At + oră."}
+- {id: "e4j-m2", at: nina, sec: nina, t: mcq, q: "„I get home ___ 6.00.”", o: ["in", "at", "on", "for"], a: 1, e: "*I get home at 6.00.* At + oră.", g: {0: "*In* merge cu luni, ani și părți ale zilei. Aici e o oră exactă.", 2: "*On* merge cu zilele: *on Monday*. Aici e o oră exactă."}}
 - {id: "e4j-m3", at: tom, sec: tom, t: tf, q: "Tom mănâncă paste și pui la prânz.", a: true, e: "Hidrații de carbon dau energie."}
-- {id: "e4j-m4", at: tom, sec: tom, t: mcq, q: "„Alarm” înseamnă…", o: ["ceas deșteptător", "masă", "școală", "tren"], a: 0, e: "My alarm rings."}
+- {id: "e4j-m4", at: tom, sec: tom, t: mcq, q: "„Alarm” înseamnă…", o: ["ceas deșteptător", "masă", "școală", "tren"], a: 0, e: "*Alarm* = ceas deșteptător. My alarm rings."}
 - {id: "e4j-m5", at: intrebari, sec: intrebari, t: mcq, q: "Who has Sundays free?", o: ["Nina", "Tom", "both", "nobody"], a: 0, e: "Nina: on Sundays I'm free."}
-- {id: "e4j-m6", at: intrebari, sec: intrebari, t: mcq, q: "„From 9.00 ___ 1.00”", o: ["to", "at", "in", "of"], a: 0, e: "From … to …"}
+- {id: "e4j-m6", at: intrebari, sec: intrebari, t: mcq, q: "„From 9.00 ___ 1.00”", o: ["to", "at", "in", "of"], a: 0, e: "*From 9.00 to 1.00*.", g: {1: "Perechea lui *from* arată unde se termină intervalul: „de la… până la”."}}
 - {id: "e4j-1", at: final, sec: nina, t: match, q: "Potrivește expresia cu sensul.", pairs: [["get up", "a te trezi"], ["go to bed", "a te culca"], ["have breakfast", "a lua micul dejun"], ["do homework", "a-ți face temele"]], e: "Rutina zilnică."}
 - {id: "e4j-2", at: final, sec: tom, t: mcq, q: "La ce oră sună ceasul lui Tom?", o: ["5.45", "6.30", "7.00", "9.30"], a: 0, e: "5.45."}
 - {id: "e4j-3", at: final, sec: tom, t: mcq, q: "Cât durează pauza de prânz a lui Tom?", o: ["25 de minute", "45 de minute", "1 oră", "2 ore"], a: 0, e: "Lunch is only 25 minutes."}
 - {id: "e4j-4", at: final, sec: nina, t: tf, q: "Nina are sâmbătă o singură lecție.", a: true, e: "On Saturdays she only has one lesson."}
 - {id: "e4j-5", at: final, sec: intrebari, t: mcq, q: "Who gets home at 6.00?", o: ["Nina", "Tom", "both", "nobody"], a: 0, e: "Nina."}
-- {id: "e4j-6", at: final, sec: nina, t: mcq, q: "Care e forma corectă?", o: ["I get up at 7.00.", "I am get up at 7.00.", "I getting up at 7.00.", "I gets up at 7.00."], a: 0, e: "Present simple, persoana I."}
+- {id: "e4j-6", at: final, sec: nina, t: mcq, q: "Care e forma corectă?", o: ["I get up at 7.00.", "I am get up at 7.00.", "I getting up at 7.00.", "I gets up at 7.00."], a: 0, e: "Present simple, persoana I.", g: {1: "*Am* și verbul simplu nu merg împreună. O rutină se spune doar cu verbul.", 3: "*-s* apare doar la *he*, *she*, *it*.", 2: "*-ing* are nevoie de *am*, iar o rutină cere present simple."}}
 - {id: "e4j-7", at: final, sec: tom, t: tf, q: "Conform CDC, adolescenții de 13–17 ani au nevoie de 8–10 ore de somn.", a: true, e: "CDC: 8–10 ore."}
-- {id: "e4j-8", at: final, sec: tom, t: mcq, q: "„Carbohydrates” sunt…", o: ["pâine, paste, orez", "legume", "dulciuri doar", "băuturi"], a: 0, e: "Hidrați de carbon."}
+- {id: "e4j-8", at: final, sec: tom, t: mcq, q: "„Carbohydrates” sunt…", o: ["pâine, paste, orez", "legume", "dulciuri doar", "băuturi"], a: 0, e: "*Carbohydrates* sunt pâine, paste, orez. Hidrați de carbon."}

@@ -95,17 +95,17 @@ surse:
 linkuri_subsol:
 - [caring-for-the-world.html, "Lecția următoare: Values: Caring for the world"]
 intrebari:
-- {id: "e8a-m1", at: natura, sec: natura, t: mcq, q: "„An endangered species” înseamnă…", o: ["o specie pe cale de dispariție", "o specie nouă", "o specie periculoasă", "o specie de plante"], a: 0, e: "Endangered."}
-- {id: "e8a-m2", at: natura, sec: natura, t: mcq, q: "„A polluted river” este…", o: ["un râu poluat", "un râu mare", "un râu rapid", "un râu frumos"], a: 0, e: "Polluted."}
+- {id: "e8a-m1", at: natura, sec: natura, t: mcq, q: "„An endangered species” înseamnă…", o: ["o specie pe cale de dispariție", "o specie nouă", "o specie periculoasă", "o specie de plante"], a: 0, e: "*An endangered species* = o specie pe cale de dispariție.", g: {2: "Periculos e *dangerous*. *Endangered* e în pericol, nu periculos.", 1: "Nu e o specie nouă. *Danger* înseamnă pericol: cineva o amenință."}}
+- {id: "e8a-m2", at: natura, sec: natura, t: mcq, q: "„A polluted river” este…", o: ["un râu poluat", "un râu mare", "un râu rapid", "un râu frumos"], a: 0, e: "*A polluted river* este un râu poluat."}
 - {id: "e8a-m3", at: articol, sec: articol, t: mcq, q: "Ce amenință rinocerul negru?", o: ["oamenii care îl vânează pentru corn", "vremea", "boala", "lipsa apei"], a: 0, e: "Horn."}
 - {id: "e8a-m4", at: articol, sec: articol, t: mcq, q: "Peștii sunt în pericol din cauza…", o: ["pescuitului excesiv", "poluării aerului", "vânătorii", "secetei"], a: 0, e: "Overfishing."}
-- {id: "e8a-m5", at: test, sec: test, t: mcq, q: "Câți tigri sunt aproximativ acum, după manual?", o: ["3 000", "100 000", "30 000", "300"], a: 0, e: "About 3,000."}
-- {id: "e8a-m6", at: test, sec: test, t: mcq, q: "„Rising sea levels” înseamnă…", o: ["nivelul mării crește", "nivelul mării scade", "valuri", "pește"], a: 0, e: "Rising."}
+- {id: "e8a-m5", at: test, sec: test, t: mcq, q: "Câți tigri sunt aproximativ acum, după manual?", o: ["3 000", "100 000", "30 000", "300"], a: 0, e: "About 3,000.", g: {1: "100 000 erau acum un secol. Azi au rămas mult mai puțini.", 3: "Ai pierdut un zero. Sunt câteva mii."}}
+- {id: "e8a-m6", at: test, sec: test, t: mcq, q: "„Rising sea levels” înseamnă…", o: ["nivelul mării crește", "nivelul mării scade", "valuri", "pește"], a: 0, e: "*Rising sea levels* = nivelul mării crește.", g: {1: "*Rise* înseamnă a crește. A scădea e *fall*."}}
 - {id: "e8a-1", at: final, sec: natura, t: match, q: "Potrivește.", pairs: [["clean water", "apă curată"], ["a dirty beach", "o plajă murdară"], ["an attractive landscape", "un peisaj atractiv"], ["a beautiful beach", "o plajă frumoasă"]], e: "Natura."}
-- {id: "e8a-2", at: final, sec: articol, t: tf, q: "Temperaturile mării scad, iar nivelul urcă.", a: false, e: "Ambele cresc."}
-- {id: "e8a-3", at: final, sec: articol, t: mcq, q: "„The ice caps are melting” înseamnă…", o: ["calotele glaciare se topesc", "gheața se formează", "gheața se rupe", "gheața dispare mereu"], a: 0, e: "Melt."}
+- {id: "e8a-2", at: final, sec: articol, t: tf, q: "Temperaturile mării scad, iar nivelul urcă.", a: false, e: "Apa se încălzește, iar nivelul mării crește: amândouă urcă.", g: "Prima parte e greșită: apa se încălzește, iar gheața topită ridică nivelul."}
+- {id: "e8a-3", at: final, sec: articol, t: mcq, q: "„The ice caps are melting” înseamnă…", o: ["calotele glaciare se topesc", "gheața se formează", "gheața se rupe", "gheața dispare mereu"], a: 0, e: "*The ice caps are melting* = calotele glaciare se topesc."}
 - {id: "e8a-4", at: final, sec: articol, t: mcq, q: "Ce poate să se întâmple cu Maldivele?", o: ["să ajungă sub mare", "să se usuce", "să crească", "să se mute"], a: 0, e: "Could end up below the sea."}
-- {id: "e8a-5", at: final, sec: test, t: mcq, q: "„If things go on like this” înseamnă…", o: ["dacă lucrurile continuă așa", "dacă lucrurile se opresc", "dacă pleci", "dacă vii"], a: 0, e: "Go on."}
+- {id: "e8a-5", at: final, sec: test, t: mcq, q: "„If things go on like this” înseamnă…", o: ["dacă lucrurile continuă așa", "dacă lucrurile se opresc", "dacă pleci", "dacă vii"], a: 0, e: "*If things go on like this* = dacă lucrurile continuă așa."}
 - {id: "e8a-6", at: final, sec: test, t: tf, q: "Manualul spune că în 40 de ani nu vor mai fi pești în mări dacă se continuă așa.", a: true, e: "Won't be any fish left."}
-- {id: "e8a-7", at: final, sec: natura, t: mcq, q: "„Landscape” înseamnă…", o: ["peisaj", "plajă", "râu", "animal"], a: 0, e: "Landscape."}
+- {id: "e8a-7", at: final, sec: natura, t: mcq, q: "„Landscape” înseamnă…", o: ["peisaj", "plajă", "râu", "animal"], a: 0, e: "*Landscape* = peisaj.", g: {1: "*Land* înseamnă pământ, dar cuvântul întreg e ce vezi în jur."}}
 - {id: "e8a-8", at: final, sec: natura, t: mcq, q: "Cum spui „plajă murdară”?", o: ["a dirty beach", "a clean beach", "a hot beach", "a full beach"], a: 0, e: "Dirty."}

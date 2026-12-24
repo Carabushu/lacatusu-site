@@ -81,16 +81,16 @@ linkuri_subsol:
 - [sporting-event-article.html, "Lecția anterioară: Writing: An article about a sporting event"]
 - [teste-u2.html, "Teste recapitulative cu notă, unitatea 2"]
 intrebari:
-- {id: "e2z-m1", at: tabel, sec: tabel, t: mcq, q: "„She ___ (talk) on the phone when he came.”", o: ["was talking", "talked", "is talking", "talks"], a: 0, e: "Continuu."}
-- {id: "e2z-m2", at: tabel, sec: tabel, t: mcq, q: "„We ___ (see) a bird while we were walking.”", o: ["saw", "were seeing", "see", "seeing"], a: 0, e: "Simplu."}
-- {id: "e2z-m3", at: tabel, sec: tabel, t: mcq, q: "„___ I was cooking, she phoned.”", o: ["While", "Then not", "But", "And"], a: 0, e: "While."}
-- {id: "e2z-m4", at: tabel, sec: tabel, t: mcq, q: "„___ skiing”", o: ["go", "play", "do", "have"], a: 0, e: "Go."}
-- {id: "e2z-m5", at: test, sec: test, t: mcq, q: "Găsește greșeala: „My mum and dad was playing in the sand.”", o: ["was → were", "mum → mom", "in → at", "playing → played"], a: 0, e: "Were."}
-- {id: "e2z-m6", at: test, sec: test, t: mcq, q: "Găsește greșeala: „I played football when I broke my leg.”", o: ["played → was playing", "football → ball", "broke → break", "my → me"], a: 0, e: "Continuu."}
+- {id: "e2z-m1", at: tabel, sec: tabel, t: mcq, q: "„She ___ (talk) on the phone when he came.”", o: ["was talking", "talked", "is talking", "talks"], a: 0, e: "*She was talking on the phone when he came.* Continuu.", g: {1: "*Talked* ar arăta că a terminat. Când a venit el, vorbea încă.", 2: "*Is* e la prezent. *Came* arată trecutul."}}
+- {id: "e2z-m2", at: tabel, sec: tabel, t: mcq, q: "„We ___ (see) a bird while we were walking.”", o: ["saw", "were seeing", "see", "seeing"], a: 0, e: "*We saw a bird while we were walking.*", g: {1: "Pasărea o zărești dintr-odată, iar *see* nu primește de obicei *-ing*."}}
+- {id: "e2z-m3", at: tabel, sec: tabel, t: mcq, q: "„___ I was cooking, she phoned.”", o: ["While", "Then not", "But", "And"], a: 0, e: "*While I was cooking, she phoned.*"}
+- {id: "e2z-m4", at: tabel, sec: tabel, t: mcq, q: "„___ skiing”", o: ["go", "play", "do", "have"], a: 0, e: "Sporturile terminate în *-ing* merg cu *go*: *go skiing, go sailing*.", g: {1: "*Play* e pentru jocuri, mai ales cu mingea. Sporturile cu *-ing* au alt verb.", 2: "*Do* e pentru gimnastică, atletism, judo. Sporturile cu *-ing* au alt verb."}}
+- {id: "e2z-m5", at: test, sec: test, t: mcq, q: "Găsește greșeala: „My mum and dad was playing in the sand.”", o: ["was → were", "mum → mom", "in → at", "playing → played"], a: 0, e: "*My mum and dad* sunt doi, deci *were*.", g: {3: "*Playing* e corect după *be*. Greșeala e la auxiliar."}}
+- {id: "e2z-m6", at: test, sec: test, t: mcq, q: "Găsește greșeala: „I played football when I broke my leg.”", o: ["played → was playing", "football → ball", "broke → break", "my → me"], a: 0, e: "Jocul era în desfășurare când s-a întâmplat accidentul: *I was playing football when I broke my leg.*", g: {2: "*Broke* e corect: s-a întâmplat dintr-odată. Greșeala e la acțiunea de fundal."}}
 - {id: "e2z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["at first", "la început"], ["finally", "în sfârșit"], ["volleyball", "volei"], ["gymnastics", "gimnastică"]], e: "Cuvinte."}
-- {id: "e2z-2", at: final, sec: tabel, t: tf, q: "Past continuous arată o acțiune în desfășurare.", a: true, e: "Da."}
-- {id: "e2z-3", at: final, sec: test, t: mcq, q: "„I love ___. I've got a small boat.” (verb din test)", o: ["sailing", "skiing", "volleyball", "golf"], a: 0, e: "Sailing."}
-- {id: "e2z-4", at: final, sec: test, t: mcq, q: "„What is 7% of 270? I need a ___.”", o: ["calculator", "satnav", "torch", "remote control"], a: 0, e: "Calculator."}
+- {id: "e2z-2", at: final, sec: tabel, t: tf, q: "Past continuous arată o acțiune în desfășurare.", a: true, e: "Arată ce se petrecea: *It was raining when we left.*"}
+- {id: "e2z-3", at: final, sec: test, t: mcq, q: "„I love ___. I've got a small boat.” (verb din test)", o: ["sailing", "skiing", "volleyball", "golf"], a: 0, e: "*I love sailing. I've got a small boat.*"}
+- {id: "e2z-4", at: final, sec: test, t: mcq, q: "„What is 7% of 270? I need a ___.”", o: ["calculator", "satnav", "torch", "remote control"], a: 0, e: "*What is 7% of 270? I need a calculator.*"}
 - {id: "e2z-5", at: final, sec: tabel, t: mcq, q: "„Finally” se folosește…", o: ["la sfârșitul unei povești", "la început", "niciodată", "în loc de when"], a: 0, e: "Final."}
 - {id: "e2z-6", at: final, sec: test, t: tf, q: "La testul cu notă sunt zece teste.", a: true, e: "Da."}
-- {id: "e2z-7", at: final, sec: tabel, t: mcq, q: "Care e corectă?", o: ["We were running when it started to rain.", "We run when it was starting to rain.", "We were run when it started.", "We ran when it was rained."], a: 0, e: "Corectă."}
+- {id: "e2z-7", at: final, sec: tabel, t: mcq, q: "Care e corectă?", o: ["We were running when it started to rain.", "We run when it was starting to rain.", "We were run when it started.", "We ran when it was rained."], a: 0, e: "Acțiunea lungă e cu *-ing*, cea scurtă o întrerupe.", g: {1: "Ai inversat: alergatul era fundalul, ploaia l-a întrerupt.", 2: "După *were* verbul primește *-ing*."}}

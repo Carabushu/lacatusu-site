@@ -92,17 +92,17 @@ linkuri_subsol:
 - [unless-conditional.html, "Lecția anterioară: Grammar: Unless in first conditional"]
 - [before-its-too-late.html, "Lecția următoare: Culture: Stop! Before it's too late"]
 intrebari:
-- {id: "e8j-m1", at: verbe, sec: verbe, t: mcq, q: "„Reuse” înseamnă…", o: ["a refolosi", "a arunca", "a încărca", "a economisi"], a: 0, e: "Reuse."}
-- {id: "e8j-m2", at: verbe, sec: verbe, t: mcq, q: "„Charge” înseamnă…", o: ["a încărca", "a deconecta", "a arunca", "a ști"], a: 0, e: "Charge."}
-- {id: "e8j-m3", at: exercitii, sec: exercitii, t: mcq, q: "„To waste” înseamnă…", o: ["a irosi", "a economisi", "a aduna", "a vinde"], a: 0, e: "Waste."}
+- {id: "e8j-m1", at: verbe, sec: verbe, t: mcq, q: "„Reuse” înseamnă…", o: ["a refolosi", "a arunca", "a încărca", "a economisi"], a: 0, e: "*Reuse* = a refolosi.", g: {1: "A arunca e *throw away*. *Re-* înseamnă din nou."}}
+- {id: "e8j-m2", at: verbe, sec: verbe, t: mcq, q: "„Charge” înseamnă…", o: ["a încărca", "a deconecta", "a arunca", "a ști"], a: 0, e: "*Charge* = a încărca.", g: {3: "A ști e *know*. *Charge* e ce faci cu telefonul seara."}}
+- {id: "e8j-m3", at: exercitii, sec: exercitii, t: mcq, q: "„To waste” înseamnă…", o: ["a irosi", "a economisi", "a aduna", "a vinde"], a: 0, e: "*To waste* = a irosi.", g: {1: "Ai schimbat perechea: *save* și *waste* sunt opuse. Una păstrează, alta risipește."}}
 - {id: "e8j-m4", at: exercitii, sec: exercitii, t: mcq, q: "Definiția „to fill up an empty battery again”:", o: ["to charge", "to waste", "to throw away", "to save"], a: 0, e: "Charge."}
-- {id: "e8j-m5", at: discutie, sec: discutie, t: mcq, q: "Cum spui „Reciclăm hârtia”?", o: ["We recycle paper.", "We recycling paper.", "We recycled paper tomorrow.", "Recycle we paper."], a: 0, e: "Recycle."}
-- {id: "e8j-m6", at: discutie, sec: discutie, t: mcq, q: "„Save energy” înseamnă…", o: ["a economisi energie", "a irosi energie", "a cumpăra energie", "a produce energie"], a: 0, e: "Save."}
+- {id: "e8j-m5", at: discutie, sec: discutie, t: mcq, q: "Cum spui „Reciclăm hârtia”?", o: ["We recycle paper.", "We recycling paper.", "We recycled paper tomorrow.", "Recycle we paper."], a: 0, e: "Obicei, la prezentul simplu: *We recycle paper.*", g: {1: "*-ing* are nevoie de *are*. Un obicei cere prezentul simplu."}}
+- {id: "e8j-m6", at: discutie, sec: discutie, t: mcq, q: "„Save energy” înseamnă…", o: ["a economisi energie", "a irosi energie", "a cumpăra energie", "a produce energie"], a: 0, e: "*Save energy* = a economisi energie.", g: {1: "Ai schimbat perechea: *save* și *waste* sunt opuse. Una păstrează, alta risipește."}}
 - {id: "e8j-1", at: final, sec: verbe, t: match, q: "Potrivește.", pairs: [["reuse", "a refolosi"], ["disconnect", "a deconecta"], ["waste", "a irosi"], ["save", "a economisi"]], e: "Verbe."}
-- {id: "e8j-2", at: final, sec: verbe, t: mcq, q: "„Leave on standby” = …", o: ["a lăsa în așteptare", "a opri", "a arunca", "a cumpăra"], a: 0, e: "Standby."}
-- {id: "e8j-3", at: final, sec: exercitii, t: mcq, q: "„They've recorded a new CD. They ___ it next week.” alege altceva: „Don't ___ water.”", o: ["waste", "charge", "melt", "float"], a: 0, e: "Waste."}
-- {id: "e8j-4", at: final, sec: verbe, t: tf, q: "„Recycle” și „reuse” înseamnă același lucru.", a: false, e: "Nu."}
-- {id: "e8j-5", at: final, sec: exercitii, t: mcq, q: "Definiția „to get rid of something”:", o: ["to throw away", "to reuse", "to charge", "to save"], a: 0, e: "Throw away."}
+- {id: "e8j-2", at: final, sec: verbe, t: mcq, q: "„Leave on standby” = …", o: ["a lăsa în așteptare", "a opri", "a arunca", "a cumpăra"], a: 0, e: "*Leave on standby* = a lăsa în așteptare."}
+- {id: "e8j-3", at: final, sec: exercitii, t: mcq, q: "„Turn off the tap! Don't ___ water.”", o: ["waste", "charge", "melt", "float"], a: 0, e: "*Don't waste water* = nu irosi apa."}
+- {id: "e8j-4", at: final, sec: verbe, t: tf, q: "„Recycle” și „reuse” înseamnă același lucru.", a: false, e: "*Reuse* = folosești din nou punga. *Recycle* = se face din ea un material nou.", g: "Sunt din aceeași familie, dar *reuse* folosește obiectul din nou, iar *recycle* face din el un material nou."}
+- {id: "e8j-5", at: final, sec: exercitii, t: mcq, q: "Definiția „to get rid of something”:", o: ["to throw away", "to reuse", "to charge", "to save"], a: 0, e: "Throw away.", g: {1: "*Reuse* înseamnă să îl folosești din nou. *Get rid of* înseamnă a scăpa de ceva."}}
 - {id: "e8j-6", at: final, sec: discutie, t: mcq, q: "Ce poți economisi?", o: ["energie", "timp, apă, bani și energie", "doar bani", "nimic"], a: 1, e: "Multe lucruri."}
 - {id: "e8j-7", at: final, sec: exercitii, t: tf, q: "„Disconnect” înseamnă a opri conexiunea cu sursa de curent.", a: true, e: "Da."}
-- {id: "e8j-8", at: final, sec: discutie, t: mcq, q: "Completează: „I always ___ my phone at night.”", o: ["charge", "waste", "recycle", "melt"], a: 0, e: "Charge."}
+- {id: "e8j-8", at: final, sec: discutie, t: mcq, q: "Completează: „I always ___ my phone at night.”", o: ["charge", "waste", "recycle", "melt"], a: 0, e: "*I always charge my phone at night.*", g: {1: "*Waste* înseamnă a irosi. Ce faci noaptea cu bateria?"}}

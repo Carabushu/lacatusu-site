@@ -131,17 +131,17 @@ linkuri_subsol:
 - [messages.html, "Lecția anterioară: Reading: Messages"]
 - [phrasal-verbs.html, "Lecția următoare: Phrasal verbs"]
 intrebari:
-- {id: "e5f-m1", at: regula, sec: regula, t: mcq, q: "„I listen ___ music.”", o: ["to", "at", "of", "on"], a: 0, e: "Listen to."}
-- {id: "e5f-m2", at: regula, sec: regula, t: tf, q: "Într-un verb prepozițional, cele două părți se pot despărți.", a: false, e: "Nu se despart."}
-- {id: "e5f-m3", at: regula, sec: regula, t: mcq, q: "„Look after” înseamnă…", o: ["a avea grijă de", "a căuta", "a asculta", "a privi în urmă"], a: 0, e: "Look after = a avea grijă."}
-- {id: "e5f-m4", at: obiect, sec: obiect, t: mcq, q: "„She is thinking of ___ to Canada.”", o: ["going", "go", "went", "goes"], a: 0, e: "După prepoziție: -ing."}
-- {id: "e5f-m5", at: obiect, sec: obiect, t: mcq, q: "„I'm waiting ___ the bus.”", o: ["for", "to", "of", "at"], a: 0, e: "Wait for."}
-- {id: "e5f-m6", at: exercitiu, sec: exercitiu, t: mcq, q: "„I agree ___ you.”", o: ["with", "to", "of", "for"], a: 0, e: "Agree with."}
+- {id: "e5f-m1", at: regula, sec: regula, t: mcq, q: "„I listen ___ music.”", o: ["to", "at", "of", "on"], a: 0, e: "*I listen to music.*", g: {1: "*Look at*, dar *listen* cere altă prepoziție."}}
+- {id: "e5f-m2", at: regula, sec: regula, t: tf, q: "Într-un verb prepozițional, cele două părți se pot despărți.", a: false, e: "Nu se despart.", g: "Se desparte verbul frazal: *turn it off*. *Listen to it* rămâne legat."}
+- {id: "e5f-m3", at: regula, sec: regula, t: mcq, q: "„Look after” înseamnă…", o: ["a avea grijă de", "a căuta", "a asculta", "a privi în urmă"], a: 0, e: "Look after = a avea grijă.", g: {1: "A căuta e *look for*. *After* schimbă sensul."}}
+- {id: "e5f-m4", at: obiect, sec: obiect, t: mcq, q: "„She is thinking of ___ to Canada.”", o: ["going", "go", "went", "goes"], a: 0, e: "*She is thinking of going to Canada.* După prepoziție: -ing.", g: {1: "După prepoziția *of* verbul nu rămâne simplu."}}
+- {id: "e5f-m5", at: obiect, sec: obiect, t: mcq, q: "„I'm waiting ___ the bus.”", o: ["for", "to", "of", "at"], a: 0, e: "*I'm waiting for the bus.* Wait for.", g: {1: "În română „aștept autobuzul” n-are prepoziție. În engleză e una, dar nu *to*."}}
+- {id: "e5f-m6", at: exercitiu, sec: exercitiu, t: mcq, q: "„I agree ___ you.”", o: ["with", "to", "of", "for"], a: 0, e: "*I agree with you.*", g: {1: "În română ești de acord „cu” cineva. Și engleza folosește „cu”."}}
 - {id: "e5f-1", at: final, sec: regula, t: match, q: "Potrivește verbul cu sensul.", pairs: [["believe in", "a crede în"], ["look for", "a căuta"], ["wait for", "a aștepta"], ["talk about", "a vorbi despre"]], e: "Verbe prepoziționale."}
-- {id: "e5f-2", at: final, sec: regula, t: mcq, q: "„Can you explain this word ___ me?”", o: ["to", "for", "with", "of"], a: 0, e: "Explain to."}
-- {id: "e5f-3", at: final, sec: regula, t: mcq, q: "„He reminds me ___ you.”", o: ["of", "for", "to", "by"], a: 0, e: "Remind of."}
+- {id: "e5f-2", at: final, sec: regula, t: mcq, q: "„Can you explain this word ___ me?”", o: ["to", "for", "with", "of"], a: 0, e: "*Can you explain this word to me?* Explain to.", g: {1: "În română „explică-mi” duce la *for me*, dar *explain* cere altă prepoziție."}}
+- {id: "e5f-3", at: final, sec: regula, t: mcq, q: "„He reminds me ___ you.”", o: ["of", "for", "to", "by"], a: 0, e: "*He reminds me of you.* Remind of.", g: {1: "În română „îmi amintește de tine”. *De* e aici altă prepoziție decât *for*."}}
 - {id: "e5f-4", at: final, sec: obiect, t: tf, q: "Prepoziția este urmată de un obiect.", a: true, e: "Regula din manual."}
-- {id: "e5f-5", at: final, sec: obiect, t: mcq, q: "Care propoziție e corectă?", o: ["I don't want to listen to it.", "I don't want to listen it to.", "I don't want listen to it.", "I don't want to listen at it."], a: 0, e: "Listen to + it."}
-- {id: "e5f-6", at: final, sec: exercitiu, t: mcq, q: "„I thanked him ___ the flowers.”", o: ["for", "to", "about", "in"], a: 0, e: "Thank … for."}
-- {id: "e5f-7", at: final, sec: regula, t: mcq, q: "„How can we protect children ___ dangerous material?”", o: ["from", "to", "of", "with"], a: 0, e: "Protect from."}
-- {id: "e5f-8", at: final, sec: exercitiu, t: tf, q: "„I believe on ghosts” este corectă.", a: false, e: "Corect: believe in."}
+- {id: "e5f-5", at: final, sec: obiect, t: mcq, q: "Care propoziție e corectă?", o: ["I don't want to listen to it.", "I don't want to listen it to.", "I don't want listen to it.", "I don't want to listen at it."], a: 0, e: "Listen to + it.", g: {1: "*It* a intrat între verb și prepoziție. La verbele prepoziționale stă la sfârșit.", 3: "*At* merge cu *look*. *Listen* cere altă prepoziție."}}
+- {id: "e5f-6", at: final, sec: exercitiu, t: mcq, q: "„I thanked him ___ the flowers.”", o: ["for", "to", "about", "in"], a: 0, e: "*I thanked him for the flowers.* Thank … for.", g: {1: "În română mulțumești „pentru” flori. Și engleza face la fel."}}
+- {id: "e5f-7", at: final, sec: regula, t: mcq, q: "„How can we protect children ___ dangerous material?”", o: ["from", "to", "of", "with"], a: 0, e: "*How can we protect children from dangerous material?* Protect from.", g: {1: "Protejezi pe cineva „de” ceva. Pentru *de* cu sens de distanță, engleza are alt cuvânt."}}
+- {id: "e5f-8", at: final, sec: exercitiu, t: tf, q: "„I believe on ghosts” este corectă.", a: false, e: "Corect: believe in.", g: "În română crezi „în” ceva. Și engleza folosește același cuvânt, nu *on*."}

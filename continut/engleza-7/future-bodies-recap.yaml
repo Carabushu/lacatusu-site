@@ -96,17 +96,17 @@ linkuri_subsol:
 - [get-it-right-u7.html, "Lecția anterioară: Get it right"]
 - [teste-u7.html, "Teste recapitulative cu notă, unitatea 7"]
 intrebari:
-- {id: "e7z-m1", at: tabel, sec: tabel, t: mcq, q: "Predicțiile folosesc…", o: ["will + verb", "did + verb", "is + verb", "-ing"], a: 0, e: "Will."}
-- {id: "e7z-m2", at: tabel, sec: tabel, t: mcq, q: "Care e first conditional?", o: ["If it rains, we'll stay.", "If it rained, we stayed.", "If it will rain, we stay.", "If rain, stay."], a: 0, e: "If + present, will."}
-- {id: "e7z-m3", at: tabel, sec: tabel, t: mcq, q: "Cum spui „imediat ce”?", o: ["as soon as", "as long as", "as if", "so that"], a: 0, e: "As soon as."}
-- {id: "e7z-m4", at: tabel, sec: tabel, t: tf, q: "După „when” (viitor) folosim prezent.", a: true, e: "Da."}
-- {id: "e7z-m5", at: test, sec: test, t: mcq, q: "„___ you help me, I'll never finish.”", o: ["Unless", "If", "When", "Because"], a: 0, e: "Unless."}
-- {id: "e7z-m6", at: test, sec: test, t: mcq, q: "„I always sleep on my ___.”", o: ["back", "ankle", "stomach ache", "neck ache"], a: 0, e: "Back."}
+- {id: "e7z-m1", at: tabel, sec: tabel, t: mcq, q: "Predicțiile folosesc…", o: ["will + verb", "did + verb", "is + verb", "-ing"], a: 0, e: "Predicția spune ce crezi că va fi: *People will be taller.*"}
+- {id: "e7z-m2", at: tabel, sec: tabel, t: mcq, q: "Care e first conditional?", o: ["If it rains, we'll stay.", "If it rained, we stayed.", "If it will rain, we stay.", "If rain, stay."], a: 0, e: "*If* + prezent, apoi *will* în cealaltă parte: *If it rains, we'll stay.*", g: {2: "Ai pus *will* lângă *if*. Locul lui e în cealaltă parte.", 1: "Aici ambele verbe sunt la trecut. Prima condițională vorbește despre viitor."}}
+- {id: "e7z-m3", at: tabel, sec: tabel, t: mcq, q: "Cum spui „imediat ce”?", o: ["as soon as", "as long as", "as if", "so that"], a: 0, e: "As soon as.", g: {1: "„Cât timp” e *as long as*. *Soon* înseamnă curând."}}
+- {id: "e7z-m4", at: tabel, sec: tabel, t: tf, q: "După „when” (viitor) folosim prezent.", a: true, e: "După *when* despre viitor se pune prezentul: *When I get home, I'll phone you.*", g: "În română e viitor: „când voi ajunge”. În engleză, după *when* se pune prezentul."}
+- {id: "e7z-m5", at: test, sec: test, t: mcq, q: "„___ you help me, I'll never finish.”", o: ["Unless", "If", "When", "Because"], a: 0, e: "*Unless you help me, I'll never finish.*", g: {1: "*If you help me* ar aduce rezultatul bun. Aici urmează *I'll never finish*."}}
+- {id: "e7z-m6", at: test, sec: test, t: mcq, q: "„I always sleep on my ___.”", o: ["back", "ankle", "stomach ache", "neck ache"], a: 0, e: "*I always sleep on my back.*"}
 - {id: "e7z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["Poor you.", "săracul de tine"], ["That's a shame.", "ce păcat"], ["I'm sorry to hear that.", "îmi pare rău să aud"], ["Whatever.", "nu-mi pasă"]], e: "Expresii."}
-- {id: "e7z-2", at: final, sec: tabel, t: mcq, q: "„Do” se folosește cu…", o: ["homework", "a noise", "a face", "a cake"], a: 0, e: "Do homework."}
-- {id: "e7z-3", at: final, sec: test, t: mcq, q: "„It might ___ rain tonight.”", o: ["not", "don't", "won't to", "willn't"], a: 0, e: "Might not."}
-- {id: "e7z-4", at: final, sec: test, t: mcq, q: "Găsește greșeala: „We might to go out tonight.”", o: ["to", "go", "out", "tonight"], a: 0, e: "Might + verb simplu."}
+- {id: "e7z-2", at: final, sec: tabel, t: mcq, q: "„Do” se folosește cu…", o: ["homework", "a noise", "a face", "a cake"], a: 0, e: "*Do* merge cu activități și treburi: *do homework*. *A noise*, *a face*, *a cake* merg cu *make*.", g: {1: "Lucrurile pe care le creezi merg cu *make*. *Do* e pentru activități și treburi.", 3: "Lucrurile pe care le creezi merg cu *make*. *Do* e pentru activități și treburi."}}
+- {id: "e7z-3", at: final, sec: test, t: mcq, q: "„It might ___ rain tonight.”", o: ["not", "don't", "won't to", "willn't"], a: 0, e: "*It might not rain tonight.*", g: {1: "*Might* e verb modal: negația se pune direct după el, fără *do*."}}
+- {id: "e7z-4", at: final, sec: test, t: mcq, q: "Găsește greșeala: „We might to go out tonight.”", o: ["to", "go", "out", "tonight"], a: 0, e: "*Might* e verb modal, deci *to* e în plus: *We might go out tonight.*"}
 - {id: "e7z-5", at: final, sec: tabel, t: mcq, q: "Ce nu notezi într-un mesaj telefonic?", o: ["numărul tău", "cine sună", "pentru cine", "ce vrea"], a: 0, e: "Numărul tău."}
-- {id: "e7z-6", at: final, sec: tabel, t: tf, q: "Past continuous descrie fundalul într-o poveste.", a: true, e: "Da."}
-- {id: "e7z-7", at: final, sec: test, t: mcq, q: "„As soon as I ___ home, I'll phone you.”", o: ["get", "will get", "got", "getting"], a: 0, e: "Prezent."}
+- {id: "e7z-6", at: final, sec: tabel, t: tf, q: "Past continuous descrie fundalul într-o poveste.", a: true, e: "Arată ce se petrecea: *It was raining when we left.*"}
+- {id: "e7z-7", at: final, sec: test, t: mcq, q: "„As soon as I ___ home, I'll phone you.”", o: ["get", "will get", "got", "getting"], a: 0, e: "*As soon as I get home, I'll phone you.*", g: {1: "În română spui „când voi ajunge”. După *as soon as*, engleza folosește prezentul."}}
 - {id: "e7z-8", at: final, sec: test, t: mcq, q: "Cum arăți compasiune?", o: ["I'm sorry to hear that.", "I can't wait.", "Wait and see.", "Whatever."], a: 0, e: "Compasiune."}

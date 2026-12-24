@@ -87,16 +87,16 @@ linkuri_subsol:
 - [look-and-expressions.html, "Lecția anterioară: Photostory and Phrases for fluency"]
 - [hard-journeys.html, "Lecția următoare: Culture: Hard journeys for schoolchildren"]
 intrebari:
-- {id: "e3j-m1", at: propuneri, sec: propuneri, t: mcq, q: "„Let's ask the teacher” înseamnă…", o: ["Hai să-l întrebăm pe profesor", "Nu întreba", "Am întrebat", "Întreabă-mă"], a: 0, e: "Lets."}
-- {id: "e3j-m2", at: propuneri, sec: propuneri, t: mcq, q: "După „How about” pui…", o: ["verb cu -ing", "to + verb", "verb simplu", "participiu"], a: 0, e: "-ing."}
-- {id: "e3j-m3", at: raspunsuri, sec: raspunsuri, t: mcq, q: "„Great idea!” e…", o: ["acord", "refuz", "întrebare", "salut"], a: 0, e: "Acord."}
-- {id: "e3j-m4", at: raspunsuri, sec: raspunsuri, t: mcq, q: "„I'm not so sure” e…", o: ["îndoială", "acord total", "salut", "număr"], a: 0, e: "Îndoială."}
+- {id: "e3j-m1", at: propuneri, sec: propuneri, t: mcq, q: "„Let's ask the teacher” înseamnă…", o: ["Hai să-l întrebăm pe profesor", "Nu întreba", "Am întrebat", "Întreabă-mă"], a: 0, e: "*Let's ask the teacher* = Hai să-l întrebăm pe profesor."}
+- {id: "e3j-m2", at: propuneri, sec: propuneri, t: mcq, q: "După „How about” pui…", o: ["verb cu -ing", "to + verb", "verb simplu", "participiu"], a: 0, e: "*How about* + *-ing*: *How about asking the teacher?*", g: {1: "*To* ar părea firesc, dar după *How about* verbul primește *-ing*.", 2: "Verbul simplu merge după *Let's*. *How about* cere altă formă."}}
+- {id: "e3j-m3", at: raspunsuri, sec: raspunsuri, t: mcq, q: "„Great idea!” e…", o: ["acord", "refuz", "întrebare", "salut"], a: 0, e: "*Great idea!* e acord."}
+- {id: "e3j-m4", at: raspunsuri, sec: raspunsuri, t: mcq, q: "„I'm not so sure” e…", o: ["îndoială", "acord total", "salut", "număr"], a: 0, e: "*I'm not so sure* e îndoială.", g: {1: "Acordul ar fi *Great idea!* *Not so sure* arată îndoială."}}
 - {id: "e3j-m5", at: dialog, sec: dialog, t: mcq, q: "Ce propune A la început?", o: ["să strângă cărți vechi", "să plece", "să joace", "să doarmă"], a: 0, e: "Books."}
 - {id: "e3j-m6", at: dialog, sec: dialog, t: mcq, q: "Ce răspunde B la „We could use the empty classroom”?", o: ["Great idea!", "Nu.", "Nu știu.", "Pleacă."], a: 0, e: "Great."}
 - {id: "e3j-1", at: final, sec: raspunsuri, t: match, q: "Potrivește.", pairs: [["Great idea!", "sunt de acord"], ["I'm not so sure.", "am îndoieli"], ["Let's go!", "propunere"], ["Why don't we?", "propunere"]], e: "Roluri."}
-- {id: "e3j-2", at: final, sec: propuneri, t: tf, q: "„We could” e o propunere.", a: true, e: "Da."}
-- {id: "e3j-3", at: final, sec: propuneri, t: tf, q: "După „Let's” pui „to”.", a: false, e: "Nu."}
+- {id: "e3j-2", at: final, sec: propuneri, t: tf, q: "„We could” e o propunere.", a: true, e: "*We could collect books* = am putea strânge cărți. Propui, nu ordoni."}
+- {id: "e3j-3", at: final, sec: propuneri, t: tf, q: "După „Let's” pui „to”.", a: false, e: "*Let's go!* Verbul vine imediat, fără *to*.", g: "În română spui „hai să”. *Let's* îl conține deja pe „să”, deci urmează verbul simplu."}
 - {id: "e3j-4", at: final, sec: raspunsuri, t: mcq, q: "Cum refuzi politicos?", o: ["I don't think that's a good idea.", "Great!", "Yes!", "OK!"], a: 0, e: "Refuz."}
-- {id: "e3j-5", at: final, sec: dialog, t: mcq, q: "„Why don't we help him?” e…", o: ["o propunere", "un refuz", "un ordin", "o glumă"], a: 0, e: "Propunere."}
-- {id: "e3j-6", at: final, sec: dialog, t: tf, q: "„Not so sure” înseamnă că ești 100% de acord.", a: false, e: "Nu."}
-- {id: "e3j-7", at: final, sec: propuneri, t: mcq, q: "„How about asking?” folosește…", o: ["-ing", "to", "-ed", "nimic"], a: 0, e: "-ing."}
+- {id: "e3j-5", at: final, sec: dialog, t: mcq, q: "„Why don't we help him?” e…", o: ["o propunere", "un refuz", "un ordin", "o glumă"], a: 0, e: "*Why don't we help him?* e o propunere."}
+- {id: "e3j-6", at: final, sec: dialog, t: tf, q: "„Not so sure” înseamnă că ești 100% de acord.", a: false, e: "*I'm not so sure* arată îndoială, spusă politicos.", g: "*Not so sure* înseamnă „nu prea sunt sigur”: ai îndoieli."}
+- {id: "e3j-7", at: final, sec: propuneri, t: mcq, q: "„How about asking?” folosește…", o: ["-ing", "to", "-ed", "nimic"], a: 0, e: "*How about* + *-ing*: *How about asking the teacher?*", g: {1: "Verbul simplu merge după *Let's*. *How about* cere altă formă."}}

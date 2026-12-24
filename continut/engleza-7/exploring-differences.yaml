@@ -91,16 +91,16 @@ linkuri_subsol:
 - [ever-never.html, "Lecția anterioară: Grammar: Present perfect with ever / never"]
 - [taxi-driver.html, "Lecția următoare: Reading: The taxi driver"]
 intrebari:
-- {id: "e3f-m1", at: modele, sec: modele, t: mcq, q: "„Whereas” înseamnă…", o: ["în timp ce", "pentru că", "dacă", "sau"], a: 0, e: "Whereas."}
+- {id: "e3f-m1", at: modele, sec: modele, t: mcq, q: "„Whereas” înseamnă…", o: ["în timp ce", "pentru că", "dacă", "sau"], a: 0, e: "*Whereas* = în timp ce.", g: {1: "„Pentru că” e *because*. *Whereas* pune două lucruri față în față."}}
 - {id: "e3f-m2", at: modele, sec: modele, t: mcq, q: "Care e diferența tren/avion?", o: ["trenul e pe șine, avionul zboară", "nu e nicio diferență", "trenul zboară", "avionul e pe șine"], a: 0, e: "Rails."}
-- {id: "e3f-m3", at: structuri, sec: structuri, t: mcq, q: "„Both” înseamnă…", o: ["amândouă", "niciuna", "una", "multe"], a: 0, e: "Both."}
-- {id: "e3f-m4", at: structuri, sec: structuri, t: mcq, q: "„Different” înseamnă…", o: ["diferit", "la fel", "scurt", "vechi"], a: 0, e: "Different."}
+- {id: "e3f-m3", at: structuri, sec: structuri, t: mcq, q: "„Both” înseamnă…", o: ["amândouă", "niciuna", "una", "multe"], a: 0, e: "*Both* = amândouă.", g: {1: "„Niciuna” e *neither*. *Both* le ia pe amândouă."}}
+- {id: "e3f-m4", at: structuri, sec: structuri, t: mcq, q: "„Different” înseamnă…", o: ["diferit", "la fel", "scurt", "vechi"], a: 0, e: "*Different* = diferit."}
 - {id: "e3f-m5", at: exersare, sec: exersare, t: mcq, q: "O frază de comparație:", o: ["Both are vehicles, but a boat floats.", "Boat plane big.", "Both is on rails.", "The same different."], a: 0, e: "Comparație."}
 - {id: "e3f-m6", at: exersare, sec: exersare, t: mcq, q: "Câte răspunsuri corecte are „what is different?”", o: ["mai multe", "unul", "zero", "două"], a: 0, e: "Mai multe."}
 - {id: "e3f-1", at: final, sec: structuri, t: match, q: "Potrivește.", pairs: [["both", "amândouă"], ["but", "dar"], ["whereas", "în timp ce"], ["different", "diferit"]], e: "Structuri."}
-- {id: "e3f-2", at: final, sec: modele, t: tf, q: "Un tourist și un traveller sunt identici.", a: false, e: "Diferă."}
+- {id: "e3f-2", at: final, sec: modele, t: tf, q: "Un tourist și un traveller sunt identici.", a: false, e: "Diferă.", g: "Un *tourist* stă de obicei puțin. Un *traveller* stă mai mult, deci nu sunt identici."}
 - {id: "e3f-3", at: final, sec: modele, t: tf, q: "Un taxi are un șofer, pe care îl plătești.", a: true, e: "Da."}
-- {id: "e3f-4", at: final, sec: structuri, t: mcq, q: "„A bike has two wheels, ___ a car has four.”", o: ["whereas", "because", "and also", "so"], a: 0, e: "Whereas."}
+- {id: "e3f-4", at: final, sec: structuri, t: mcq, q: "„A bike has two wheels, ___ a car has four.”", o: ["whereas", "because", "and also", "so"], a: 0, e: "*A bike has two wheels, whereas a car has four.*", g: {1: "*Because* ar da un motiv. Aici compari două vehicule."}}
 - {id: "e3f-5", at: final, sec: exersare, t: mcq, q: "Ce faci la comparație oral?", o: ["spui la fel și diferit", "citești o listă", "cânți", "desenezi"], a: 0, e: "Oral."}
 - {id: "e3f-6", at: final, sec: exersare, t: tf, q: "Contează să dai motive.", a: true, e: "Da."}
-- {id: "e3f-7", at: final, sec: modele, t: mcq, q: "„A holiday” e…", o: ["o vacanță", "un tren", "un taxi", "un bilet"], a: 0, e: "Holiday."}
+- {id: "e3f-7", at: final, sec: modele, t: mcq, q: "„A holiday” e…", o: ["o vacanță", "un tren", "un taxi", "un bilet"], a: 0, e: "*A holiday* e o vacanță."}

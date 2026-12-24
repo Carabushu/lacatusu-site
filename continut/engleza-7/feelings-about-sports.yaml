@@ -85,16 +85,16 @@ linkuri_subsol:
 - [sports-and-verbs.html, "Lecția anterioară: Vocabulary: Sports and sports verbs"]
 - [sports-fails.html, "Lecția următoare: Reading: Your favourite sports fails"]
 intrebari:
-- {id: "e2e-m1", at: expresii, sec: expresii, t: mcq, q: "„Boring” înseamnă…", o: ["plictisitor", "distractiv", "periculos", "greu"], a: 0, e: "Boring."}
-- {id: "e2e-m2", at: expresii, sec: expresii, t: mcq, q: "„Exciting” înseamnă…", o: ["palpitant", "plictisitor", "trist", "lent"], a: 0, e: "Exciting."}
+- {id: "e2e-m1", at: expresii, sec: expresii, t: mcq, q: "„Boring” înseamnă…", o: ["plictisitor", "distractiv", "periculos", "greu"], a: 0, e: "*Boring* = plictisitor."}
+- {id: "e2e-m2", at: expresii, sec: expresii, t: mcq, q: "„Exciting” înseamnă…", o: ["palpitant", "plictisitor", "trist", "lent"], a: 0, e: "*Exciting* = palpitant.", g: {1: "*Exciting* e chiar opusul lui *boring*."}}
 - {id: "e2e-m3", at: expresii, sec: expresii, t: mcq, q: "„How do you feel about sports?” cere…", o: ["o părere", "o oră", "un preț", "un loc"], a: 0, e: "Părere."}
-- {id: "e2e-m4", at: expresii, sec: expresii, t: mcq, q: "Cum dai un motiv?", o: ["because", "but", "or", "so"], a: 0, e: "Because."}
-- {id: "e2e-m5", at: dialog, sec: dialog, t: mcq, q: "„I don't like running because it's ___.”", o: ["boring", "exciting", "fun", "great"], a: 0, e: "Boring."}
-- {id: "e2e-m6", at: dialog, sec: dialog, t: mcq, q: "„What about you?” înseamnă…", o: ["dar tu?", "cine ești?", "unde ești?", "cât e ora?"], a: 0, e: "Dar tu?"}
+- {id: "e2e-m4", at: expresii, sec: expresii, t: mcq, q: "Cum dai un motiv?", o: ["because", "but", "or", "so"], a: 0, e: "*Because* introduce motivul: *I like it because it's fun.*", g: {3: "*So* introduce urmarea. Motivul are alt cuvânt."}}
+- {id: "e2e-m5", at: dialog, sec: dialog, t: mcq, q: "„I don't like running because it's ___.”", o: ["boring", "exciting", "fun", "great"], a: 0, e: "*I don't like running because it's boring.*"}
+- {id: "e2e-m6", at: dialog, sec: dialog, t: mcq, q: "„What about you?” înseamnă…", o: ["dar tu?", "cine ești?", "unde ești?", "cât e ora?"], a: 0, e: "*What about you?* = dar tu?"}
 - {id: "e2e-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["fun", "distractiv"], ["dangerous", "periculos"], ["difficult", "greu"], ["boring", "plictisitor"]], e: "Adjective."}
 - {id: "e2e-2", at: final, sec: lista, t: tf, q: "✓ înseamnă un comentariu pozitiv.", a: true, e: "Da."}
 - {id: "e2e-3", at: final, sec: lista, t: mcq, q: "Un sport greu, dar palpitant:", o: ["surfing", "nu face nimic", "e doar ușor", "nu există"], a: 0, e: "Surfing."}
 - {id: "e2e-4", at: final, sec: lista, t: mcq, q: "Cum răspunzi la „How do you feel about swimming?”", o: ["I love it because it's fun.", "It is Tuesday.", "Yes the.", "Two."], a: 0, e: "Răspuns."}
-- {id: "e2e-5", at: final, sec: dialog, t: tf, q: "„I am boring” înseamnă „sunt plictisit”.", a: false, e: "Bored."}
+- {id: "e2e-5", at: final, sec: dialog, t: tf, q: "„I am boring” înseamnă „sunt plictisit”.", a: false, e: "„Sunt plictisit” e *I am bored*. *I am boring* înseamnă „sunt plictisitor”.", g: "*Boring* spune cum ești pentru alții: plictisitor. Cum te simți se termină în *-ed*."}
 - {id: "e2e-6", at: final, sec: expresii, t: mcq, q: "Opusul lui „fun”:", o: ["boring", "exciting", "great", "good"], a: 0, e: "Boring."}
 - {id: "e2e-7", at: final, sec: lista, t: mcq, q: "Nu trebuie să-ți placă un sport ca să…", o: ["îl respecți", "îl joci", "îl iubești", "îl cumperi"], a: 0, e: "Respect."}

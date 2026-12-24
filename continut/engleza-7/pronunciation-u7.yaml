@@ -101,16 +101,16 @@ linkuri_subsol:
 - - get-it-right-u7.html
   - 'Lecția următoare: Get it right: will și present continuous'
 intrebari:
-- {id: e7pr-m1, at: sunetul, sec: sunetul, t: mcq, q: 'În care cuvânt se aude h?', o: [hot, hour, honest, heir], a: 0, e: Hot.}
-- {id: e7pr-m2, at: sunetul, sec: sunetul, t: mcq, q: Pentru /h/ simți…, o: [o suflare, o vibrație în gât, limba la dinți, buzele lipite], a: 0, e: Doar aer.}
+- {id: e7pr-m1, at: sunetul, sec: sunetul, t: mcq, q: 'În care cuvânt se aude h?', o: [hot, hour, honest, heir], a: 0, e: "Aici *h* se aude, ca o suflare. La *hour*, *honest* și *heir* nu se aude.", g: {1: "La *hour* nu se aude *h*: sună ca *our*.", 2: "La *honest* nu se aude *h*: începe direct cu vocala."}}
+- {id: e7pr-m2, at: sunetul, sec: sunetul, t: mcq, q: Pentru /h/ simți…, o: [o suflare, o vibrație în gât, limba la dinți, buzele lipite], a: 0, e: Doar aer., g: {1: "Vibrația apare la /v/ sau /z/. La /h/ iese doar aer."}}
 - {id: e7pr-m3, at: sunetul, sec: sunetul, t: mcq, q: „hat” fără h devine…, o: [at, art, hot, had], a: 0, e: Hat → at.}
-- {id: e7pr-m4, at: exersare, sec: exersare, t: mcq, q: 'Care cuvânt are h mut?', o: [honest, house, help, head], a: 0, e: Honest.}
+- {id: e7pr-m4, at: exersare, sec: exersare, t: mcq, q: 'Care cuvânt are h mut?', o: [honest, house, help, head], a: 0, e: "*Honest* se citește fără *h*, de aceea spui *an honest man*."}
 - {id: e7pr-m5, at: exersare, sec: exersare, t: mcq, q: În „happy” h…, o: [se pronunță, e mut, se aude „k”, dispare], a: 0, e: Se pronunță.}
-- {id: e7pr-m6, at: test, sec: test, t: mcq, q: Cuvintele cu h mut sunt…, o: [puține, majoritatea, toate, niciunul], a: 0, e: 'Puține: hour, honest, honour, heir.'}
+- {id: e7pr-m6, at: test, sec: test, t: mcq, q: Cuvintele cu h mut sunt…, o: [puține, majoritatea, toate, niciunul], a: 0, e: 'Puține: hour, honest, honour, heir.', g: {1: "Majoritatea cuvintelor cu *h* îl pronunță. Cele mute sunt câteva excepții."}}
 - {id: e7pr-1, at: final, sec: sunetul, t: mcq, q: 'Ce simți când spui /h/?', o: [o suflare caldă, o vibrație, o lovitură a limbii, nimic], a: 0, e: Suflare.}
-- {id: e7pr-2, at: final, sec: sunetul, t: tf, q: „Hour” are h pronunțat., a: false, e: H mut.}
-- {id: e7pr-3, at: final, sec: exersare, t: mcq, q: 'Care cuvânt se aude cu h?', o: [hand, hour, honest, honour], a: 0, e: Hand.}
-- {id: e7pr-4, at: final, sec: exersare, t: mcq, q: 'Dintre hotel, hour, house, hat, câte au h mut?', o: ['1', '2', '3', '0'], a: 0, e: Doar hour.}
-- {id: e7pr-5, at: final, sec: test, t: tf, q: Majoritatea cuvintelor cu h îl pronunță., a: true, e: Da.}
+- {id: e7pr-2, at: final, sec: sunetul, t: tf, q: „Hour” are h pronunțat., a: false, e: "*Hour* se citește ca *our*, de aceea spui *an hour*.", g: "*Hour* sună ca *our*. De aceea se spune *an hour*."}
+- {id: e7pr-3, at: final, sec: exersare, t: mcq, q: 'Care cuvânt se aude cu h?', o: [hand, hour, honest, honour], a: 0, e: "Aici *h* se aude, ca o suflare. La *hour*, *honest* și *heir* nu se aude.", g: {1: "La *hour* nu se aude *h*: sună ca *our*.", 2: "La *honest* nu se aude *h*: începe direct cu vocala."}}
+- {id: e7pr-4, at: final, sec: exersare, t: mcq, q: 'Dintre hotel, hour, house, hat, câte au h mut?', o: ['1', '2', '3', '0'], a: 0, e: "Doar la *hour* nu se aude *h*.", g: {1: "La *house*, *hotel* și *hat* se aude *h*. Mai numără o dată."}}
+- {id: e7pr-5, at: final, sec: test, t: tf, q: Majoritatea cuvintelor cu h îl pronunță., a: true, e: "Excepțiile sunt puține: *hour, honest, honour, heir*."}
 - {id: e7pr-6, at: final, sec: sunetul, t: match, q: Potrivește cuvântul cu felul lui h., pairs: [[hot, 'se aude: /hɒt/'], [hour, 'mut: „aur”'], [honest, 'mut: „onist”'], [hand, 'se aude: /hænd/ (fără h: „and”)']], e: Hour și honest au h mut.}
 - {id: e7pr-7, at: final, sec: test, t: mcq, q: 'Ce se întâmplă dacă omiți h din hat?', o: [se schimbă cuvântul, nimic, devine mai lung, devine plural], a: 0, e: Hat → at.}

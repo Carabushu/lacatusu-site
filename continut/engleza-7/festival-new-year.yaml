@@ -148,6 +148,7 @@ intrebari:
   at: istorie
   sec: istorie
   t: mcq
+  g: {1: "Romanii lui Caesar au mutat începutul anului în ianuarie. Martie e mai vechi."}
   q: Cine sărbătorea Anul Nou în martie, la începutul plantatului?
   o:
   - babilonienii
@@ -160,6 +161,7 @@ intrebari:
   at: istorie
   sec: istorie
   t: mcq
+  g: {1: "Martie era începutul vechi al anului. Caesar l-a mutat."}
   q: Calendarul iulian a fixat începutul anului pe…
   o:
   - 1 ianuarie
@@ -174,7 +176,7 @@ intrebari:
   t: mcq
   q: În Spania, la miezul nopții, oamenii mănâncă…
   o:
-  - douăsprezece struguri
+  - douăsprezece boabe de strugure
   - douăsprezece nuci
   - o lămâie
   - un măr
@@ -184,6 +186,7 @@ intrebari:
   at: traditii
   sec: traditii
   t: mcq
+  g: {1: "12 sunt bătăile ceasului din Spania. În Japonia sunt mult mai multe."}
   q: Clopotele templelor din Japonia sună de…
   o:
   - 108 ori
@@ -208,6 +211,7 @@ intrebari:
   at: cuvinte
   sec: cuvinte
   t: mcq
+  g: {1: "Nu sunt bani. *Down* arată că numeri în jos: 10, 9, 8…"}
   q: „To count down” înseamnă…
   o:
   - a număra invers până la zero
@@ -235,6 +239,7 @@ intrebari:
   at: final
   sec: istorie
   t: mcq
+  g: {1: "Așa scrie manualul, dar Caesar a murit în 44 î.Hr. Deci anul e înainte de Hristos.", 2: "1582 e calendarul gregorian, cel de azi. Întrebarea e despre cel iulian."}
   q: Anul în care a început calendarul iulian (propus de Caesar) este…
   o:
   - 46 î.Hr. (în vigoare din 45 î.Hr.)
@@ -271,6 +276,7 @@ intrebari:
   at: final
   sec: cuvinte
   t: mcq
+  g: {1: "*Ancient* seamănă cu „antic”, deci e departe de modern."}
   q: „Ancient” înseamnă…
   o:
   - străvechi
@@ -290,6 +296,7 @@ intrebari:
   at: final
   sec: azi
   t: tf
+  g: "Pe Howland nu locuiește nimeni. E doar una dintre ultimele zone unde se schimbă anul."
   q: Howland Island (la care se referă manualul) este locuită.
   a: false
   e: Howland este nelocuită; ultimii oameni sunt în zone ca Samoa Americană.

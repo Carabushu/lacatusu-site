@@ -210,6 +210,7 @@ intrebari:
   at: final
   sec: harta
   t: mcq
+  g: {1: "*Do* e pentru activități. Timpul „ți-l faci”, cu verbul lui *make a cake*.", 2: "Expresia e *make sense*. Cu *take* se spune *take time*, a dura."}
   q: Care e o colocație cu „make”?
   o:
   - make time
@@ -260,6 +261,7 @@ intrebari:
   at: final
   sec: harta
   t: tf
+  g: "O hartă mentală nu e o listă. Pornește din mijloc și se ramifică."
   q: O hartă mentală se citește doar de sus în jos.
   a: false
   e: Se citește din centru spre exterior.

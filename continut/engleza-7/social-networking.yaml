@@ -105,16 +105,16 @@ linkuri_subsol:
 - [web-page-advice.html, "Lecția anterioară: A web page giving advice"]
 - [teste-u5.html, "Teste recapitulative cu notă, unitatea 5"]
 intrebari:
-- {id: "e5z-m1", at: tabel, sec: tabel, t: mcq, q: "„Everyone” cere verbul la…", o: ["singular", "plural", "doar trecut", "infinitiv cu to"], a: 0, e: "Everyone is here."}
-- {id: "e5z-m2", at: tabel, sec: tabel, t: mcq, q: "„To upload” înseamnă…", o: ["a încărca pe internet", "a descărca", "a șterge", "a instala"], a: 0, e: "Upload = spre internet."}
-- {id: "e5z-m3", at: tabel, sec: tabel, t: tf, q: "Un verb prepozițional se poate despărți: „wait the bus for”.", a: false, e: "Nu se desparte: wait for the bus."}
-- {id: "e5z-m4", at: test, sec: test, t: mcq, q: "Cum corectezi „Please turn off it”?", o: ["Please turn it off.", "Please off turn it.", "Please turn off it please.", "Please turned off it."], a: 0, e: "Pronumele între părți."}
-- {id: "e5z-m5", at: test, sec: test, t: mcq, q: "„I phoned, but ___ answered.”", o: ["no one", "anyone", "everything", "nowhere"], a: 0, e: "Nimeni → no one."}
-- {id: "e5z-1", at: final, sec: tabel, t: mcq, q: "„___ of them were the right size.” (niciunul)", o: ["None", "All", "Any", "Some of them none"], a: 0, e: "None of them."}
-- {id: "e5z-2", at: final, sec: tabel, t: mcq, q: "Cuvântul „just” în „She's just arrived” înseamnă…", o: ["tocmai", "doar", "chiar", "poate"], a: 0, e: "Present perfect + just = tocmai."}
-- {id: "e5z-3", at: final, sec: tabel, t: mcq, q: "„I ___ music every day.”", o: ["listen to", "listen", "hear at", "look for"], a: 0, e: "Listen to."}
+- {id: "e5z-m1", at: tabel, sec: tabel, t: mcq, q: "„Everyone” cere verbul la…", o: ["singular", "plural", "doar trecut", "infinitiv cu to"], a: 0, e: "Everyone is here.", g: {1: "În română „toți sunt”. În engleză *everyone* se poartă ca *he*."}}
+- {id: "e5z-m2", at: tabel, sec: tabel, t: mcq, q: "„To upload” înseamnă…", o: ["a încărca pe internet", "a descărca", "a șterge", "a instala"], a: 0, e: "Upload = spre internet.", g: {1: "A descărca e *download*. *Up* pleacă de la tine spre internet."}}
+- {id: "e5z-m3", at: tabel, sec: tabel, t: tf, q: "Un verb prepozițional se poate despărți: „wait the bus for”.", a: false, e: "Nu se desparte: wait for the bus.", g: "Se desparte *turn it off*. *Wait for* rămâne legat."}
+- {id: "e5z-m4", at: test, sec: test, t: mcq, q: "Cum corectezi „Please turn off it”?", o: ["Please turn it off.", "Please off turn it.", "Please turn off it please.", "Please turned off it."], a: 0, e: "Pronumele stă între verb și particulă: *turn it off*, *sort it out*, *throw it away*.", g: {2: "Pronumele (*it*, *them*) nu poate sta după particulă. Locul lui e între verb și particulă."}}
+- {id: "e5z-m5", at: test, sec: test, t: mcq, q: "„I phoned, but ___ answered.”", o: ["no one", "anyone", "everything", "nowhere"], a: 0, e: "*I phoned, but no one answered.* Nimeni → no one.", g: {1: "*Anyone answered* n-are nicio negație, iar *but* arată că n-a răspuns nimeni."}}
+- {id: "e5z-1", at: final, sec: tabel, t: mcq, q: "„___ of them were the right size.” (niciunul)", o: ["None", "All", "Any", "Some of them none"], a: 0, e: "*None of them were the right size.*", g: {2: "*Any* nu începe o propoziție afirmativă cu sensul „niciunul”."}}
+- {id: "e5z-2", at: final, sec: tabel, t: mcq, q: "Cuvântul „just” în „She's just arrived” înseamnă…", o: ["tocmai", "doar", "chiar", "poate"], a: 0, e: "Present perfect + just = tocmai.", g: {1: "„Doar” ar fi în *just a joke*. Lângă *has* + participiu, *just* arată timpul."}}
+- {id: "e5z-3", at: final, sec: tabel, t: mcq, q: "„I ___ music every day.”", o: ["listen to", "listen", "hear at", "look for"], a: 0, e: "*I listen to music every day.*", g: {1: "*Listen* nu stă singur înaintea muzicii. Îi lipsește prepoziția."}}
 - {id: "e5z-4", at: final, sec: tabel, t: tf, q: "Un anunț (notice) e afișat public.", a: true, e: "Notice."}
 - {id: "e5z-5", at: final, sec: test, t: match, q: "Potrivește cuvântul cu sensul.", pairs: [["password", "parolă"], ["download", "a descărca"], ["scribe", "copist"], ["advice", "sfat"]], e: "Cuvinte din unitate."}
 - {id: "e5z-6", at: final, sec: tabel, t: mcq, q: "Cum încurajezi un prieten?", o: ["Go for it!", "Forget it.", "Don't bother.", "It's too difficult."], a: 0, e: "Încurajare."}
-- {id: "e5z-7", at: final, sec: test, t: mcq, q: "Cuvântul „advise” este…", o: ["un verb", "un substantiv", "o prepoziție", "un adverb"], a: 0, e: "Advise (cu s) = a sfătui."}
+- {id: "e5z-7", at: final, sec: test, t: mcq, q: "Cuvântul „advise” este…", o: ["un verb", "un substantiv", "o prepoziție", "un adverb"], a: 0, e: "Advise (cu s) = a sfătui.", g: {1: "Substantivul e *advice*, cu *c*. Verbul are *s*."}}
 - {id: "e5z-8", at: final, sec: tabel, t: tf, q: "Gutenberg a inventat tiparul în Europa, în jurul anilor 1440–1450.", a: true, e: "Strasbourg, Mainz."}

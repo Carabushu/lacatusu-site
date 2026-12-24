@@ -92,17 +92,17 @@ linkuri_subsol:
 - [different-perspectives.html, "Lecția anterioară: Self-esteem: Different perspectives"]
 - [unless-conditional.html, "Lecția următoare: Grammar: Unless in first conditional"]
 intrebari:
-- {id: "e8h-m1", at: sfaturi, sec: sfaturi, t: mcq, q: "„Standby” înseamnă…", o: ["în așteptare, nu oprit complet", "oprit complet", "stricat", "nou"], a: 0, e: "Standby."}
-- {id: "e8h-m2", at: sfaturi, sec: sfaturi, t: mcq, q: "„Drip” înseamnă…", o: ["a picura", "a curge", "a îngheța", "a arde"], a: 0, e: "Drip."}
-- {id: "e8h-m3", at: exercitii, sec: exercitii, t: mcq, q: "„Disconnect” înseamnă…", o: ["a deconecta", "a conecta", "a încărca", "a arunca"], a: 0, e: "Disconnect."}
+- {id: "e8h-m1", at: sfaturi, sec: sfaturi, t: mcq, q: "„Standby” înseamnă…", o: ["în așteptare, nu oprit complet", "oprit complet", "stricat", "nou"], a: 0, e: "*Standby* = în așteptare, nu oprit complet.", g: {1: "Oprit complet e *switched off*. Beculețul roșu arată că mai consumă."}}
+- {id: "e8h-m2", at: sfaturi, sec: sfaturi, t: mcq, q: "„Drip” înseamnă…", o: ["a picura", "a curge", "a îngheța", "a arde"], a: 0, e: "*Drip* = a picura.", g: {1: "A curge e *run* sau *flow*. *Drip* e picătură cu picătură."}}
+- {id: "e8h-m3", at: exercitii, sec: exercitii, t: mcq, q: "„Disconnect” înseamnă…", o: ["a deconecta", "a conecta", "a încărca", "a arunca"], a: 0, e: "*Disconnect* = a deconecta.", g: {1: "A conecta e *connect*. *Dis-* înseamnă contrariul."}}
 - {id: "e8h-m4", at: exercitii, sec: exercitii, t: mcq, q: "Un aparat pe standby folosește…", o: ["electricitate", "apă", "aer", "nimic"], a: 0, e: "Electricity."}
 - {id: "e8h-m5", at: tu, sec: tu, t: mcq, q: "Pliantul este…", o: ["un informative leaflet", "o poveste", "un SMS", "un jurnal"], a: 0, e: "Leaflet."}
-- {id: "e8h-m6", at: tu, sec: tu, t: mcq, q: "„Charity” înseamnă…", o: ["organizație de caritate", "magazin", "școală", "bancă"], a: 0, e: "Charity."}
+- {id: "e8h-m6", at: tu, sec: tu, t: mcq, q: "„Charity” înseamnă…", o: ["organizație de caritate", "magazin", "școală", "bancă"], a: 0, e: "*Charity* = organizație de caritate."}
 - {id: "e8h-1", at: final, sec: sfaturi, t: match, q: "Potrivește.", pairs: [["standby", "în așteptare"], ["charger", "încărcător"], ["tap", "robinet"], ["bag", "sacoșă"]], e: "Cuvinte."}
 - {id: "e8h-2", at: final, sec: sfaturi, t: tf, q: "Robinetul care picură irosește apă.", a: true, e: "Three or more litres a day."}
 - {id: "e8h-3", at: final, sec: exercitii, t: mcq, q: "Cum economisești apă la spălatul pe dinți?", o: ["oprești apa și folosești un pahar", "lași apa să curgă", "folosești mai multă pastă", "te speli de două ori"], a: 0, e: "Cup."}
 - {id: "e8h-4", at: final, sec: exercitii, t: mcq, q: "De ce sunt sacoșele din plastic o problemă?", o: ["deșeurile din plastic sunt un pericol", "sunt scumpe", "sunt grele", "sunt mari"], a: 0, e: "Plastic waste."}
-- {id: "e8h-5", at: final, sec: tu, t: mcq, q: "„I already…” introduce…", o: ["ce faci deja", "ce vei face", "ce nu poți", "o întrebare"], a: 0, e: "Already."}
+- {id: "e8h-5", at: final, sec: tu, t: mcq, q: "„I already…” introduce…", o: ["ce faci deja", "ce vei face", "ce nu poți", "o întrebare"], a: 0, e: "*I already…* introduce ce faci deja."}
 - {id: "e8h-6", at: final, sec: tu, t: tf, q: "Aparatele oprite complet nu mai consumă curent din priză (la standby da).", a: true, e: "Standby uses electricity."}
-- {id: "e8h-7", at: final, sec: sfaturi, t: mcq, q: "„Reuse” înseamnă…", o: ["a refolosi", "a arunca", "a cumpăra", "a vinde"], a: 0, e: "Reuse."}
-- {id: "e8h-8", at: final, sec: sfaturi, t: mcq, q: "„Otherwise” înseamnă…", o: ["altfel", "mereu", "niciodată", "pentru că"], a: 0, e: "Otherwise."}
+- {id: "e8h-7", at: final, sec: sfaturi, t: mcq, q: "„Reuse” înseamnă…", o: ["a refolosi", "a arunca", "a cumpăra", "a vinde"], a: 0, e: "*Reuse* = a refolosi."}
+- {id: "e8h-8", at: final, sec: sfaturi, t: mcq, q: "„Otherwise” înseamnă…", o: ["altfel", "mereu", "niciodată", "pentru că"], a: 0, e: "*Otherwise* = altfel.", g: {3: "„Pentru că” e *because*. *Otherwise* spune ce se întâmplă dacă nu."}}

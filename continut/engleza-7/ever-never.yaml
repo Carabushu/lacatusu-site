@@ -87,16 +87,16 @@ linkuri_subsol:
 - [transport-and-travel.html, "Lecția anterioară: Vocabulary: Transport and travel verbs"]
 - [exploring-differences.html, "Lecția următoare: Train to exams: Exploring differences"]
 intrebari:
-- {id: "e3e-m1", at: regula, sec: regula, t: mcq, q: "„Ever” înseamnă…", o: ["vreodată", "niciodată", "mereu", "ieri"], a: 0, e: "Ever."}
-- {id: "e3e-m2", at: regula, sec: regula, t: mcq, q: "„Never” înseamnă…", o: ["niciodată", "vreodată", "azi", "des"], a: 0, e: "Never."}
-- {id: "e3e-m3", at: dialog, sec: dialog, t: mcq, q: "„Have you ___ been on television?”", o: ["ever", "never", "yesterday", "often"], a: 0, e: "Ever."}
-- {id: "e3e-m4", at: dialog, sec: dialog, t: mcq, q: "„I've ___ won a prize.” (negativ)", o: ["never", "ever", "yesterday", "still"], a: 0, e: "Never."}
-- {id: "e3e-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„A prize” înseamnă…", o: ["un premiu", "o mașină", "un animal", "o pagină"], a: 0, e: "Prize."}
-- {id: "e3e-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„A snake” înseamnă…", o: ["un șarpe", "o păsăre", "un tren", "o hartă"], a: 0, e: "Snake."}
+- {id: "e3e-m1", at: regula, sec: regula, t: mcq, q: "„Ever” înseamnă…", o: ["vreodată", "niciodată", "mereu", "ieri"], a: 0, e: "*Ever* = vreodată.", g: {1: "Ai schimbat perechea. *Never* începe cu *n*, ca „niciodată”."}}
+- {id: "e3e-m2", at: regula, sec: regula, t: mcq, q: "„Never” înseamnă…", o: ["niciodată", "vreodată", "azi", "des"], a: 0, e: "*Never* = niciodată.", g: {1: "Ai schimbat perechea. *Never* începe cu *n*, ca „niciodată”."}}
+- {id: "e3e-m3", at: dialog, sec: dialog, t: mcq, q: "„Have you ___ been on television?”", o: ["ever", "never", "yesterday", "often"], a: 0, e: "*Have you ever been on television?*", g: {1: "*Never* ar întreba „nu ai fost niciodată?”. Întrebarea obișnuită, „vreodată”, folosește cuvântul fără *n*.", 2: "*Yesterday* cere past simple. Aici ai *have been*."}}
+- {id: "e3e-m4", at: dialog, sec: dialog, t: mcq, q: "„I've ___ won a prize.” (negativ)", o: ["never", "ever", "yesterday", "still"], a: 0, e: "*I've never won a prize.*", g: {1: "*Ever* e „vreodată” și merge în întrebări. Propoziția e negativă."}}
+- {id: "e3e-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„A prize” înseamnă…", o: ["un premiu", "o mașină", "un animal", "o pagină"], a: 0, e: "*A prize* = un premiu."}
+- {id: "e3e-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„A snake” înseamnă…", o: ["un șarpe", "o pasăre", "un tren", "o hartă"], a: 0, e: "*A snake* = un șarpe."}
 - {id: "e3e-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["ever", "vreodată"], ["never", "niciodată"], ["snake", "șarpe"], ["prize", "premiu"]], e: "Cuvinte."}
-- {id: "e3e-2", at: final, sec: regula, t: tf, q: "„Ever” se folosește în întrebări.", a: true, e: "Da."}
-- {id: "e3e-3", at: final, sec: regula, t: tf, q: "După „never” pui „not”.", a: false, e: "Never e deja negativ."}
-- {id: "e3e-4", at: final, sec: dialog, t: mcq, q: "Răspuns scurt corect:", o: ["Yes, I have.", "Yes, I did.", "Yes, I am.", "Yes, I do."], a: 0, e: "Have."}
-- {id: "e3e-5", at: final, sec: dialog, t: mcq, q: "Care e corectă?", o: ["Have you ever been to Spain?", "Do you ever been to Spain?", "Are you ever to Spain?", "You ever have been Spain?"], a: 0, e: "Corectă."}
-- {id: "e3e-6", at: final, sec: dialog, t: tf, q: "„I've never eaten snake” = n-am mâncat niciodată șarpe.", a: true, e: "Da."}
-- {id: "e3e-7", at: final, sec: regula, t: mcq, q: "Poziția lui „ever” în „Have you ___ played tennis?”", o: ["ever, după have", "la final", "la început", "nu se pune"], a: 0, e: "Ever."}
+- {id: "e3e-2", at: final, sec: regula, t: tf, q: "„Ever” se folosește în întrebări.", a: true, e: "*Ever* = vreodată: *Have you ever been to Spain?*"}
+- {id: "e3e-3", at: final, sec: regula, t: tf, q: "După „never” pui „not”.", a: false, e: "*Never* e deja negativ: *I've never eaten snake*, fără *not*.", g: "În română spui „nu am niciodată”, cu două negații. În engleză ajunge una."}
+- {id: "e3e-4", at: final, sec: dialog, t: mcq, q: "Răspuns scurt corect:", o: ["Yes, I have.", "Yes, I did.", "Yes, I am.", "Yes, I do."], a: 0, e: "Răspunsul scurt repetă auxiliarul din întrebare: *Have you…? Yes, I have.*", g: {1: "Întrebarea începe cu *Have*. Răspunsul scurt repetă același auxiliar.", 3: "Întrebarea începe cu *Have*. Răspunsul scurt repetă același auxiliar.", 2: "*Am* vine din întrebări cu *Are you*. Aici întrebarea începe cu *Have*."}}
+- {id: "e3e-5", at: final, sec: dialog, t: mcq, q: "Care e corectă?", o: ["Have you ever been to Spain?", "Do you ever been to Spain?", "Are you ever to Spain?", "You ever have been Spain?"], a: 0, e: "*Have* + subiect + *ever* + participiu: *Have you ever been to Spain?*", g: {1: "*Been* e participiu, iar participiul are nevoie de *have*, nu de *do*."}}
+- {id: "e3e-6", at: final, sec: dialog, t: tf, q: "„I've never eaten snake” = n-am mâncat niciodată șarpe.", a: true, e: "*Never* = niciodată. În engleză ajunge o singură negație."}
+- {id: "e3e-7", at: final, sec: regula, t: mcq, q: "Poziția lui „ever” în „Have you ___ played tennis?”", o: ["ever, după have", "la final", "la început", "nu se pune"], a: 0, e: "*Have you ever played tennis?* *Ever* stă între subiect și participiu.", g: {1: "În română poți pune „vreodată” oriunde. În engleză stă între subiect și participiu."}}

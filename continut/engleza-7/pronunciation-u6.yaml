@@ -99,16 +99,16 @@ linkuri_subsol:
 - - get-it-right-u6.html
   - 'Lecția următoare: Get it right: present perfect continuous'
 intrebari:
-- {id: e6pr-m1, at: regula, sec: regula, t: mcq, q: '„Where have you ___?” La sfârșit, been se aude…', o: [tare /biːn/, slab /bɪn/, ca „ben”, nu se aude], a: 0, e: 'La final: forma tare.'}
-- {id: e6pr-m2, at: regula, sec: regula, t: mcq, q: Forma slabă a lui been rimează cu…, o: [bin, bean, born, band], a: 0, e: /bɪn/ = bin.}
-- {id: e6pr-m3, at: regula, sec: regula, t: mcq, q: În „I’ve been working” been e…, o: [slab, tare, mut, accentuat], a: 0, e: 'Înaintea unui alt cuvânt: slab.'}
-- {id: e6pr-m4, at: exersare, sec: exersare, t: mcq, q: În „She has been learning” been se aude…, o: [/bɪn/, /biːn/, /ben/, /bɔːn/], a: 0, e: Slab.}
+- {id: e6pr-m1, at: regula, sec: regula, t: mcq, q: '„Where have you ___?” La sfârșit, been se aude…', o: [tare /biːn/, slab /bɪn/, ca „ben”, nu se aude], a: 0, e: "La sfârșitul propoziției, *been* se aude tare: /biːn/.", g: {1: "Slab se aude în mijloc, înaintea lui *-ing*. Aici e ultimul cuvânt."}}
+- {id: e6pr-m2, at: regula, sec: regula, t: mcq, q: Forma slabă a lui been rimează cu…, o: [bin, bean, born, band], a: 0, e: /bɪn/ = bin., g: {1: "*Bean* rimează cu forma tare, cea lungă."}}
+- {id: e6pr-m3, at: regula, sec: regula, t: mcq, q: În „I’ve been working” been e…, o: [slab, tare, mut, accentuat], a: 0, e: 'Înaintea unui alt cuvânt: slab.', g: {1: "Tare se aude la final. Aici urmează un verb."}}
+- {id: e6pr-m4, at: exersare, sec: exersare, t: mcq, q: În „She has been learning” been se aude…, o: [/bɪn/, /biːn/, /ben/, /bɔːn/], a: 0, e: Slab., g: {1: "Aceasta e forma tare, de la final. Aici urmează *learning*."}}
 - {id: e6pr-m5, at: exersare, sec: exersare, t: mcq, q: 'Care propoziție are been tare?', o: ['Yes, I have been.', I’ve been reading., He’s been running., We’ve been waiting.], a: 0, e: 'Răspuns scurt, la final.'}
 - {id: e6pr-m6, at: test, sec: test, t: mcq, q: 'Ce înseamnă „bean”?', o: [fasole, coș, bere, bancă], a: 0, e: Bean = fasole.}
-- {id: e6pr-1, at: final, sec: regula, t: mcq, q: '„Where have you been?” Cum se aude been?', o: [tare /biːn/, slab /bɪn/, ca „bone”, nu se aude], a: 0, e: 'La sfârșit, tare.'}
+- {id: e6pr-1, at: final, sec: regula, t: mcq, q: '„Where have you been?” Cum se aude been?', o: [tare /biːn/, slab /bɪn/, ca „bone”, nu se aude], a: 0, e: 'La sfârșit, tare.', g: {1: "Slab se aude în mijloc. Aici e ultimul cuvânt."}}
 - {id: e6pr-2, at: final, sec: regula, t: tf, q: Forma slabă a lui been are vocala scurtă., a: true, e: 'Da: /bɪn/.'}
-- {id: e6pr-3, at: final, sec: exersare, t: mcq, q: În „They’ve been playing” been e…, o: [slab, tare, nepronunțat, accentuat], a: 0, e: 'Înaintea unui verb: slab.'}
-- {id: e6pr-4, at: final, sec: exersare, t: mcq, q: 'Pe care cuvânt îl confunzi ca sunet cu forma slabă?', o: [bin, bean, born, beer], a: 0, e: /bɪn/.}
-- {id: e6pr-5, at: final, sec: test, t: tf, q: Been (participiu) și bin (coș) se scriu la fel., a: false, e: Se scriu diferit.}
+- {id: e6pr-3, at: final, sec: exersare, t: mcq, q: În „They’ve been playing” been e…, o: [slab, tare, nepronunțat, accentuat], a: 0, e: 'Înaintea unui verb: slab.', g: {1: "Tare se aude la final. Aici urmează un verb."}}
+- {id: e6pr-4, at: final, sec: exersare, t: mcq, q: 'Pe care cuvânt îl confunzi ca sunet cu forma slabă?', o: [bin, bean, born, beer], a: 0, e: /bɪn/., g: {1: "*Bean* sună ca forma tare, cea lungă."}}
+- {id: e6pr-5, at: final, sec: test, t: tf, q: Been (participiu) și bin (coș) se scriu la fel., a: false, e: Se scriu diferit., g: "Sună la fel când vorbești repede, dar unul are *ee*, celălalt *i*."}
 - {id: e6pr-6, at: final, sec: regula, t: match, q: Potrivește propoziția cu forma lui been., pairs: [['Where have you been?', 'tare, la final'], [I’ve been waiting., 'slabă, în mijloc'], [bin, coș de gunoi], [bean, fasole]], e: 'Tare la final, slabă în mijloc.'}
 - {id: e6pr-7, at: final, sec: test, t: mcq, q: 'Unde apare forma slabă mai des?', o: [have been + -ing, la final de propoziție, în răspunsuri scurte, nicăieri], a: 0, e: Present perfect continuous.}

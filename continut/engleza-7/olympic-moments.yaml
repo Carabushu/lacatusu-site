@@ -96,15 +96,15 @@ linkuri_subsol:
 - [adverbs-of-sequence.html, "Lecția anterioară: Vocabulary: Adverbs of sequence"]
 - [sporting-event-article.html, "Lecția următoare: Writing: An article about a sporting event"]
 intrebari:
-- {id: "e2j-m1", at: momente, sec: momente, t: mcq, q: "Cine a câștigat desculț?", o: ["Abebe Bikila", "Dorando Pietri", "Bob Beamon", "Vanderlei de Lima"], a: 0, e: "Bikila."}
-- {id: "e2j-m2", at: momente, sec: momente, t: mcq, q: "Cine a fost descalificat în 1908?", o: ["Dorando Pietri", "Abebe Bikila", "Bob Beamon", "de Lima"], a: 0, e: "Pietri."}
-- {id: "e2j-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Barefoot” înseamnă…", o: ["desculț", "cu pantofi", "pe loc", "rapid"], a: 0, e: "Barefoot."}
-- {id: "e2j-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„Spectators” înseamnă…", o: ["spectatori", "arbitri", "sportivi", "antrenori"], a: 0, e: "Spectators."}
+- {id: "e2j-m1", at: momente, sec: momente, t: mcq, q: "Cine a câștigat desculț?", o: ["Abebe Bikila", "Dorando Pietri", "Bob Beamon", "Vanderlei de Lima"], a: 0, e: "Bikila.", g: {1: "Pietri a căzut la 1908 și a fost ajutat. Desculț a alergat câștigătorul din 1960."}}
+- {id: "e2j-m2", at: momente, sec: momente, t: mcq, q: "Cine a fost descalificat în 1908?", o: ["Dorando Pietri", "Abebe Bikila", "Bob Beamon", "de Lima"], a: 0, e: "Pietri.", g: {1: "Bikila a câștigat, desculț, la Roma. Descalificatul a fost ajutat să treacă linia."}}
+- {id: "e2j-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Barefoot” înseamnă…", o: ["desculț", "cu pantofi", "pe loc", "rapid"], a: 0, e: "*Barefoot* = desculț."}
+- {id: "e2j-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„Spectators” înseamnă…", o: ["spectatori", "arbitri", "sportivi", "antrenori"], a: 0, e: "*Spectators* = spectatori."}
 - {id: "e2j-m5", at: azi, sec: azi, t: mcq, q: "Beamon a sărit…", o: ["8,90 m", "6 m", "10 m", "7 m"], a: 0, e: "8.90."}
-- {id: "e2j-m6", at: azi, sec: azi, t: mcq, q: "De Lima a luat…", o: ["bronzul", "aurul", "argintul", "nimic"], a: 0, e: "Bronze."}
+- {id: "e2j-m6", at: azi, sec: azi, t: mcq, q: "De Lima a luat…", o: ["bronzul", "aurul", "argintul", "nimic"], a: 0, e: "Bronze.", g: {1: "Conducea, dar un spectator l-a împins. A mai apucat să urce pe podium."}}
 - {id: "e2j-1", at: final, sec: momente, t: match, q: "Potrivește.", pairs: [["1908", "Londra"], ["1960", "Roma"], ["1968", "Mexico City"], ["2004", "Atena"]], e: "Orașe."}
-- {id: "e2j-2", at: final, sec: momente, t: tf, q: "Bikila a alergat cu pantofi.", a: false, e: "Desculț."}
-- {id: "e2j-3", at: final, sec: cuvinte, t: mcq, q: "„Take place” înseamnă…", o: ["a avea loc", "a lua loc", "a cădea", "a strica"], a: 0, e: "Take place."}
+- {id: "e2j-2", at: final, sec: momente, t: tf, q: "Bikila a alergat cu pantofi.", a: false, e: "Desculț.", g: "Chiar asta l-a făcut celebru: a alergat fără pantofi prin Roma."}
+- {id: "e2j-3", at: final, sec: cuvinte, t: mcq, q: "„Take place” înseamnă…", o: ["a avea loc", "a lua loc", "a cădea", "a strica"], a: 0, e: "*Take place* = a avea loc.", g: {1: "„A lua loc” e *sit down* sau *take a seat*. *Take place* e un prieten fals."}}
 - {id: "e2j-4", at: final, sec: cuvinte, t: mcq, q: "„Marathon” are…", o: ["42,2 km", "10 km", "100 m", "1 km"], a: 0, e: "42.2."}
 - {id: "e2j-5", at: final, sec: azi, t: tf, q: "Cifrele din povești variază în surse.", a: true, e: "Da."}
 - {id: "e2j-6", at: final, sec: momente, t: mcq, q: "De ce era Mexico City special?", o: ["aer rarefiat", "avea mare", "era în deșert", "avea zăpadă"], a: 0, e: "Thin air."}

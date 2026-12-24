@@ -94,15 +94,15 @@ linkuri_subsol:
 - [past-continuous-vs-simple.html, "Lecția următoare: Grammar: Past continuous vs. past simple"]
 intrebari:
 - {id: "e2g-m1", at: liste, sec: liste, t: mcq, q: "Primul moment al zilei:", o: ["morning", "night", "evening", "afternoon"], a: 0, e: "Morning."}
-- {id: "e2g-m2", at: liste, sec: liste, t: mcq, q: "După afternoon vine…", o: ["evening", "morning", "night", "kick-off"], a: 0, e: "Evening."}
+- {id: "e2g-m2", at: liste, sec: liste, t: mcq, q: "După afternoon vine…", o: ["evening", "morning", "night", "kick-off"], a: 0, e: "Evening.", g: {2: "*Night* vine și mai târziu. După-amiaza trece întâi în seară."}}
 - {id: "e2g-m3", at: liste, sec: liste, t: mcq, q: "Primul în meci:", o: ["kick-off", "half-time", "second half", "night"], a: 0, e: "Kick-off."}
 - {id: "e2g-m4", at: liste, sec: liste, t: mcq, q: "Pauza meciului:", o: ["half-time", "kick-off", "morning", "adult"], a: 0, e: "Half-time."}
 - {id: "e2g-m5", at: exercitii, sec: exercitii, t: mcq, q: "Prima etapă de viață:", o: ["baby", "adult", "teenager", "child"], a: 0, e: "Baby."}
 - {id: "e2g-m6", at: exercitii, sec: exercitii, t: mcq, q: "Ultima etapă de viață:", o: ["adult", "baby", "child", "teenager"], a: 0, e: "Adult."}
 - {id: "e2g-1", at: final, sec: liste, t: match, q: "Potrivește.", pairs: [["baby", "sugar"], ["child", "copil"], ["teenager", "adolescent"], ["adult", "adult"]], e: "Vârste."}
-- {id: "e2g-2", at: final, sec: liste, t: tf, q: "Yesterday vine după tomorrow.", a: false, e: "Yesterday e înainte."}
+- {id: "e2g-2", at: final, sec: liste, t: tf, q: "Yesterday vine după tomorrow.", a: false, e: "Yesterday e înainte.", g: "*Yesterday* e ieri, *tomorrow* e mâine."}
 - {id: "e2g-3", at: final, sec: test, t: mcq, q: "Ordinea corectă:", o: ["wake up – go to school – have lunch – come home", "come home – wake up – go to school", "have lunch – wake up – come home", "go to school – come home – wake up"], a: 0, e: "Zi."}
 - {id: "e2g-4", at: final, sec: test, t: mcq, q: "Ordinea corectă:", o: ["yesterday – today – tomorrow – next week", "tomorrow – yesterday – today", "next week – today – yesterday", "today – yesterday – next week"], a: 0, e: "Timp."}
 - {id: "e2g-5", at: final, sec: test, t: tf, q: "First half vine înainte de half-time.", a: true, e: "Da."}
-- {id: "e2g-6", at: final, sec: liste, t: mcq, q: "„Teenager” înseamnă…", o: ["adolescent", "bebeluș", "bătrân", "copil mic"], a: 0, e: "Teenager."}
+- {id: "e2g-6", at: final, sec: liste, t: mcq, q: "„Teenager” înseamnă…", o: ["adolescent", "bebeluș", "bătrân", "copil mic"], a: 0, e: "*Teenager* = adolescent."}
 - {id: "e2g-7", at: final, sec: test, t: mcq, q: "Cuvinte pentru ordine:", o: ["first, then, after, finally", "red, blue, green", "big, small", "up, down"], a: 0, e: "Secvență."}

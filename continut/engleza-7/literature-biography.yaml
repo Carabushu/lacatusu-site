@@ -139,6 +139,7 @@ intrebari:
   at: structura
   sec: structura
   t: mcq
+  g: {2: "Biografia povestește ce s-a întâmplat, nu ce se întâmplă acum."}
   q: Biografia se scrie la…
   o:
   - past simple
@@ -151,6 +152,7 @@ intrebari:
   at: coanda
   sec: coanda
   t: mcq
+  g: {1: "La Paris și-a prezentat avionul. S-a născut în România."}
   q: Henri Coandă s-a născut în…
   o:
   - București
@@ -175,6 +177,7 @@ intrebari:
   at: coanda
   sec: coanda
   t: mcq
+  g: {1: "1886 e anul nașterii. Se cere anul morții.", 2: "1910 e anul avionului de la Paris. Se cere anul morții."}
   q: Coandă a murit în anul…
   o:
   - '1972'
@@ -214,6 +217,7 @@ intrebari:
   at: final
   sec: structura
   t: mcq
+  g: {1: "*After* aici nu e despre timp: „după numele cuiva”."}
   q: „Named after” înseamnă…
   o:
   - numit după
@@ -221,11 +225,12 @@ intrebari:
   - numit de
   - numit cu
   a: 0
-  e: The airport is named after him.
+  e: "*Named after* = numit după. The airport is named after him."
 - id: el6-4
   at: final
   sec: coanda
   t: mcq
+  g: {1: "1886 e anul nașterii."}
   q: Coandă a prezentat un avion la Paris în…
   o:
   - '1910'

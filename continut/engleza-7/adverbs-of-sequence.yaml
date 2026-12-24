@@ -92,16 +92,16 @@ linkuri_subsol:
 - [past-continuous-vs-simple.html, "Lecția anterioară: Grammar: Past continuous vs. past simple"]
 - [olympic-moments.html, "Lecția următoare: Culture: The Olympic Games"]
 intrebari:
-- {id: "e2i-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„At first” înseamnă…", o: ["la început", "în sfârșit", "apoi", "niciodată"], a: 0, e: "At first."}
-- {id: "e2i-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Finally” înseamnă…", o: ["în sfârșit", "la început", "apoi", "niciodată"], a: 0, e: "Finally."}
-- {id: "e2i-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Then” înseamnă…", o: ["apoi", "înainte", "mereu", "ieri"], a: 0, e: "Then."}
-- {id: "e2i-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„An hour later” înseamnă…", o: ["o oră mai târziu", "o oră mai devreme", "în fiecare oră", "peste o oră întreagă"], a: 0, e: "Later."}
+- {id: "e2i-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„At first” înseamnă…", o: ["la început", "în sfârșit", "apoi", "niciodată"], a: 0, e: "*At first* = la început.", g: {1: "„În sfârșit” e *finally*. *First* înseamnă primul."}}
+- {id: "e2i-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Finally” înseamnă…", o: ["în sfârșit", "la început", "apoi", "niciodată"], a: 0, e: "*Finally* = în sfârșit."}
+- {id: "e2i-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„Then” înseamnă…", o: ["apoi", "înainte", "mereu", "ieri"], a: 0, e: "*Then* = apoi."}
+- {id: "e2i-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„An hour later” înseamnă…", o: ["o oră mai târziu", "o oră mai devreme", "în fiecare oră", "peste o oră întreagă"], a: 0, e: "*An hour later* = o oră mai târziu.", g: {3: "„Peste o oră”, pornind de acum, e *in an hour*. *Later* pornește de la un moment din poveste."}}
 - {id: "e2i-m5", at: poveste, sec: poveste, t: mcq, q: "Primul moment în povestea olimpică:", o: ["I was very nervous.", "I woke up.", "I won.", "Photos."], a: 0, e: "Început."}
 - {id: "e2i-m6", at: poveste, sec: poveste, t: mcq, q: "Ultimul moment:", o: ["I woke up.", "Photos.", "Starter.", "Won."], a: 0, e: "Final."}
 - {id: "e2i-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["at first", "la început"], ["then", "apoi"], ["finally", "în sfârșit"], ["after", "după"]], e: "Adverbe."}
-- {id: "e2i-2", at: final, sec: cuvinte, t: tf, q: "Finally e la începutul unei povești.", a: false, e: "La final."}
-- {id: "e2i-3", at: final, sec: test, t: mcq, q: "„At first, he was happy. ___ two seconds he lost control.”", o: ["After", "Before", "Never", "Finally"], a: 0, e: "After."}
-- {id: "e2i-4", at: final, sec: test, t: mcq, q: "„___, he fell off the bike.”", o: ["Finally", "At first", "Never", "Before"], a: 0, e: "Finally."}
+- {id: "e2i-2", at: final, sec: cuvinte, t: tf, q: "Finally e la începutul unei povești.", a: false, e: "La final.", g: "*Finally* seamănă cu „final”: arată ultimul moment. La început spui *At first*."}
+- {id: "e2i-3", at: final, sec: test, t: mcq, q: "„At first, he was happy. ___ two seconds he lost control.”", o: ["After", "Before", "Never", "Finally"], a: 0, e: "*At first, he was happy. After two seconds he lost control.*"}
+- {id: "e2i-4", at: final, sec: test, t: mcq, q: "„___, he fell off the bike.”", o: ["Finally", "At first", "Never", "Before"], a: 0, e: "*Finally, he fell off the bike.*", g: {1: "*At first* deschide povestea. Aici e ce s-a întâmplat până la urmă."}}
 - {id: "e2i-5", at: final, sec: test, t: tf, q: "„In the end” = până la urmă.", a: true, e: "Da."}
 - {id: "e2i-6", at: final, sec: cuvinte, t: mcq, q: "Care exprimă o succesiune?", o: ["then", "and not", "but", "or"], a: 0, e: "Then."}
 - {id: "e2i-7", at: final, sec: poveste, t: mcq, q: "Ce a făcut starterul?", o: ["a tras cu pistolul de start", "a câștigat", "a plecat", "a dormit"], a: 0, e: "Gun."}

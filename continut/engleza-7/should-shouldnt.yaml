@@ -85,16 +85,16 @@ linkuri_subsol:
 - [gadgets.html, "Lecția anterioară: Vocabulary: Gadgets"]
 - [robot-reviews-2066.html, "Lecția următoare: Reading: Robots in 2066"]
 intrebari:
-- {id: "e1e-m1", at: regula, sec: regula, t: mcq, q: "„You ___ start with a little idea.” (sfat)", o: ["should", "shouldn't", "mustn't", "don't"], a: 0, e: "Should."}
-- {id: "e1e-m2", at: regula, sec: regula, t: mcq, q: "„You ___ give up.” (nu e o idee bună)", o: ["shouldn't", "should", "must", "have"], a: 0, e: "Shouldn't."}
-- {id: "e1e-m3", at: regula, sec: regula, t: mcq, q: "După should urmează…", o: ["verb fără to", "verb cu to", "-ing", "trecut"], a: 0, e: "Infinitiv scurt."}
-- {id: "e1e-m4", at: regula, sec: regula, t: mcq, q: "Care e corectă?", o: ["He should go.", "He shoulds go.", "He should goes.", "He should to go."], a: 0, e: "Should go."}
+- {id: "e1e-m1", at: regula, sec: regula, t: mcq, q: "„You ___ start with a little idea.” (sfat)", o: ["should", "shouldn't", "mustn't", "don't"], a: 0, e: "*You should start with a little idea.*", g: {2: "*Mustn't* interzice. Aici e un sfat bun de urmat."}}
+- {id: "e1e-m2", at: regula, sec: regula, t: mcq, q: "„You ___ give up.” (nu e o idee bună)", o: ["shouldn't", "should", "must", "have"], a: 0, e: "*You shouldn't give up.*"}
+- {id: "e1e-m3", at: regula, sec: regula, t: mcq, q: "După should urmează…", o: ["verb fără to", "verb cu to", "-ing", "trecut"], a: 0, e: "Infinitiv scurt.", g: {1: "*To* apare la *have to*. *Should* e verb modal."}}
+- {id: "e1e-m4", at: regula, sec: regula, t: mcq, q: "Care e corectă?", o: ["He should go.", "He shoulds go.", "He should goes.", "He should to go."], a: 0, e: "Should go.", g: {1: "Verbele modale nu primesc *-s*, la nicio persoană.", 2: "*-s* dispare după *should*. Verbul rămâne simplu.", 3: "În română spui „ar trebui să meargă”. După *should* nu se pune *to*."}}
 - {id: "e1e-m5", at: situatii, sec: situatii, t: mcq, q: "„I'm really thirsty.” — ___", o: ["You should drink some water.", "You shouldn't drink.", "You should sleep.", "You should read."], a: 0, e: "Water."}
 - {id: "e1e-m6", at: situatii, sec: situatii, t: mcq, q: "„I'm tired.” — ___", o: ["You should go to bed.", "You should run.", "You shouldn't sleep.", "You should eat cake."], a: 0, e: "Bed."}
 - {id: "e1e-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["should", "e o idee bună"], ["shouldn't", "nu e o idee bună"], ["Should I …?", "întrebare de sfat"], ["should + verb", "fără to"]], e: "Reguli."}
-- {id: "e1e-2", at: final, sec: regula, t: tf, q: "„Should” este un ordin dur.", a: false, e: "E sfat."}
-- {id: "e1e-3", at: final, sec: inventator, t: mcq, q: "Expertul spune: „You ___ start with a little idea.”", o: ["should", "shouldn't", "mustn't", "cannot"], a: 0, e: "Should."}
-- {id: "e1e-4", at: final, sec: inventator, t: mcq, q: "„You shouldn't give up your job at once” înseamnă…", o: ["nu e bine să renunți la job brusc", "trebuie să renunți", "nu ai job", "ai două joburi"], a: 0, e: "Shouldn't."}
+- {id: "e1e-2", at: final, sec: regula, t: tf, q: "„Should” este un ordin dur.", a: false, e: "E sfat.", g: "Ordinul ar fi *must*. *Should* spune ce ar fi bine."}
+- {id: "e1e-3", at: final, sec: inventator, t: mcq, q: "Expertul spune: „You ___ start with a little idea.”", o: ["should", "shouldn't", "mustn't", "cannot"], a: 0, e: "*You should start with a little idea.*"}
+- {id: "e1e-4", at: final, sec: inventator, t: mcq, q: "„You shouldn't give up your job at once” înseamnă…", o: ["nu e bine să renunți la job brusc", "trebuie să renunți", "nu ai job", "ai două joburi"], a: 0, e: "*You shouldn't give up your job at once* = nu e bine să renunți la job brusc."}
 - {id: "e1e-5", at: final, sec: inventator, t: tf, q: "Pentru o durere care nu trece mergi la medic.", a: true, e: "Da."}
 - {id: "e1e-6", at: final, sec: situatii, t: mcq, q: "„I feel sick.” — ___", o: ["You shouldn't eat any more cake.", "You should eat more cake.", "You should run.", "You should shout."], a: 0, e: "Cake."}
-- {id: "e1e-7", at: final, sec: regula, t: mcq, q: "„___ I tell her?” (întrebare)", o: ["Should", "Shoulds", "Do should", "Am"], a: 0, e: "Should I."}
+- {id: "e1e-7", at: final, sec: regula, t: mcq, q: "„___ I tell her?” (întrebare)", o: ["Should", "Shoulds", "Do should", "Am"], a: 0, e: "*Should I tell her?*", g: {1: "Verbele modale nu primesc *-s*, la nicio persoană.", 2: "Verbul modal trece el în față, fără *do*."}}

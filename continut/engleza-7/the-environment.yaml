@@ -88,17 +88,17 @@ linkuri_subsol:
 - [may-might-could.html, "Lecția anterioară: Grammar: may, might, could"]
 - [incredible-edible.html, "Lecția următoare: Listening: Incredible Edible"]
 intrebari:
-- {id: "e8d-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„Melt” înseamnă…", o: ["a se topi", "a îngheța", "a arde", "a curge"], a: 0, e: "Melt."}
-- {id: "e8d-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Waste” înseamnă…", o: ["deșeuri", "apă", "aer", "pământ"], a: 0, e: "Waste."}
-- {id: "e8d-m3", at: alte, sec: alte, t: mcq, q: "„Litter” înseamnă…", o: ["gunoaie pe jos", "un coș", "un râu", "un animal"], a: 0, e: "Litter."}
-- {id: "e8d-m4", at: alte, sec: alte, t: mcq, q: "„Recycling” înseamnă…", o: ["reciclare", "reutilizare", "aruncare", "ardere"], a: 0, e: "Recycling."}
-- {id: "e8d-m5", at: discutie, sec: discutie, t: mcq, q: "Cum spui „Inundațiile sunt frecvente?”", o: ["Are floods common?", "Is floods common?", "Floods common are?", "Do floods common?"], a: 0, e: "Are floods common?"}
-- {id: "e8d-m6", at: discutie, sec: discutie, t: mcq, q: "„What laws are there?” înseamnă…", o: ["Ce legi există?", "Ce legi sunt rele?", "Cine face legi?", "Unde sunt legi?"], a: 0, e: "Laws."}
+- {id: "e8d-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„Melt” înseamnă…", o: ["a se topi", "a îngheța", "a arde", "a curge"], a: 0, e: "*Melt* = a se topi.", g: {1: "A îngheța e *freeze*. *Melt* e invers, la căldură."}}
+- {id: "e8d-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Waste” înseamnă…", o: ["deșeuri", "apă", "aer", "pământ"], a: 0, e: "*Waste* = deșeuri."}
+- {id: "e8d-m3", at: alte, sec: alte, t: mcq, q: "„Litter” înseamnă…", o: ["gunoaie pe jos", "un coș", "un râu", "un animal"], a: 0, e: "*Litter* = gunoaie pe jos.", g: {1: "Coșul e *bin*. *Litter* e ce n-a ajuns în el."}}
+- {id: "e8d-m4", at: alte, sec: alte, t: mcq, q: "„Recycling” înseamnă…", o: ["reciclare", "reutilizare", "aruncare", "ardere"], a: 0, e: "*Recycling* = reciclare.", g: {1: "A folosi din nou e *reuse*. Reciclarea face un material nou."}}
+- {id: "e8d-m5", at: discutie, sec: discutie, t: mcq, q: "Cum spui „Inundațiile sunt frecvente?”", o: ["Are floods common?", "Is floods common?", "Floods common are?", "Do floods common?"], a: 0, e: "*Floods* e plural, iar *common* e adjectiv: *Are floods common?*", g: {1: "*Floods* e plural, iar *is* e pentru singular.", 3: "*Common* e adjectiv, deci cere *be*, nu *do*."}}
+- {id: "e8d-m6", at: discutie, sec: discutie, t: mcq, q: "„What laws are there?” înseamnă…", o: ["Ce legi există?", "Ce legi sunt rele?", "Cine face legi?", "Unde sunt legi?"], a: 0, e: "*What laws are there?* = Ce legi există?"}
 - {id: "e8d-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["extinct", "dispărut"], ["laws", "legi"], ["flood", "inundație"], ["pollution", "poluare"]], e: "Mediu."}
-- {id: "e8d-2", at: final, sec: cuvinte, t: mcq, q: "„___ is a big problem. It's hard to breathe.” (aer)", o: ["Air pollution", "Air flood", "Air melt", "Air law"], a: 0, e: "Pollution."}
-- {id: "e8d-3", at: final, sec: cuvinte, t: tf, q: "„Flood” înseamnă „a se topi”.", a: false, e: "Melt = a se topi; flood = inundație."}
-- {id: "e8d-4", at: final, sec: alte, t: mcq, q: "„Rubbish” este…", o: ["gunoi", "mâncare", "apă", "râu"], a: 0, e: "Rubbish."}
-- {id: "e8d-5", at: final, sec: alte, t: mcq, q: "„Smog” este…", o: ["ceață poluată", "ploaie", "vânt", "zăpadă"], a: 0, e: "Smog."}
-- {id: "e8d-6", at: final, sec: alte, t: tf, q: "„Waste” poate fi și verb.", a: true, e: "Don't waste water."}
-- {id: "e8d-7", at: final, sec: discutie, t: mcq, q: "„Polluted” înseamnă…", o: ["poluat", "pur", "vechi", "mare"], a: 0, e: "Polluted."}
-- {id: "e8d-8", at: final, sec: discutie, t: mcq, q: "Dacă gheața de la poli se topește…", o: ["nivelul mării crește", "nivelul scade", "nu se întâmplă nimic", "temperatura crește"], a: 0, e: "Sea levels rise."}
+- {id: "e8d-2", at: final, sec: cuvinte, t: mcq, q: "„___ is a big problem. It's hard to breathe.” (aer)", o: ["Air pollution", "Air flood", "Air melt", "Air law"], a: 0, e: "*Air pollution is a big problem. It's hard to breathe.*"}
+- {id: "e8d-3", at: final, sec: cuvinte, t: tf, q: "„Flood” înseamnă „a se topi”.", a: false, e: "Melt = a se topi; flood = inundație.", g: "Ambele au legătură cu apa. *Flood* e apa care iese peste maluri."}
+- {id: "e8d-4", at: final, sec: alte, t: mcq, q: "„Rubbish” este…", o: ["gunoi", "mâncare", "apă", "râu"], a: 0, e: "*Rubbish* este gunoi."}
+- {id: "e8d-5", at: final, sec: alte, t: mcq, q: "„Smog” este…", o: ["ceață poluată", "ploaie", "vânt", "zăpadă"], a: 0, e: "*Smog* este ceață poluată."}
+- {id: "e8d-6", at: final, sec: alte, t: tf, q: "„Waste” poate fi și verb.", a: true, e: "Substantiv: *plastic waste* (deșeuri). Verb: *Don't waste water* (nu irosi)."}
+- {id: "e8d-7", at: final, sec: discutie, t: mcq, q: "„Polluted” înseamnă…", o: ["poluat", "pur", "vechi", "mare"], a: 0, e: "*Polluted* = poluat."}
+- {id: "e8d-8", at: final, sec: discutie, t: mcq, q: "Dacă gheața de la poli se topește…", o: ["nivelul mării crește", "nivelul scade", "nu se întâmplă nimic", "temperatura crește"], a: 0, e: "Apa din gheața topită ajunge în mare, iar nivelul crește."}

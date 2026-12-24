@@ -13603,7 +13603,7 @@ window.BANK = {
      "nu întreb"
     ],
     "a": 0,
-    "e": "No one will."
+    "e": "*No one will ask me* = nimeni nu mă va întreba."
    },
    {
     "id": "e10l-m2",
@@ -13618,7 +13618,10 @@ window.BANK = {
      "ieși afară"
     ],
     "a": 0,
-    "e": "Keep out."
+    "e": "*Keep out!* = nu intra.",
+    "g": {
+     "3": "„Ieși afară” e *Get out!*. *Keep out* se scrie pe ușă, pentru cine e deja afară."
+    }
    },
    {
     "id": "e10l-m3",
@@ -13633,7 +13636,10 @@ window.BANK = {
      "vrea"
     ],
     "a": 0,
-    "e": "Can't."
+    "e": "*She can't use my computer* = nu are voie.",
+    "g": {
+     "2": "*Can't* nu arată o obligație. Obligația e *must* sau *have to*."
+    }
    },
    {
     "id": "e10l-m4",
@@ -13743,7 +13749,11 @@ window.BANK = {
      "No ones will ask."
     ],
     "a": 0,
-    "e": "No one will."
+    "e": "*No one* e deja negativ, deci verbul e afirmativ: *No one will ask me.*",
+    "g": {
+     "1": "Două negații: *no one* spune deja „nimeni”. După el, verbul rămâne afirmativ.",
+     "2": "Ai pus verbul înaintea lui *will*. Ordinea este: subiect, *will*, verb."
+    }
    },
    {
     "id": "e10l-5",
@@ -13782,7 +13792,7 @@ window.BANK = {
      "a picta pereții"
     ],
     "a": 0,
-    "e": "Tidy."
+    "e": "*Tidy my room* = a face ordine în cameră."
    }
   ],
   "unit": "engleza-7-u10"
@@ -13805,7 +13815,10 @@ window.BANK = {
      "Spania e departe"
     ],
     "a": 0,
-    "e": "Off to."
+    "e": "*I'm off to Spain* = plec în Spania.",
+    "g": {
+     "1": "„Am fost” ar fi *I've been to Spain*. *Off to* se spune când pornești la drum."
+    }
    },
    {
     "id": "e10d-m2",
@@ -13820,7 +13833,10 @@ window.BANK = {
      "adjectiv"
     ],
     "a": 0,
-    "e": "About to + verb."
+    "e": "*About to* + verb: *about to leave*. *Off to* + loc: *off to school*.",
+    "g": {
+     "1": "*-ing* vine după *on the point of*. După *about to* urmează verbul simplu."
+    }
    },
    {
     "id": "e10d-m3",
@@ -13835,7 +13851,10 @@ window.BANK = {
      "nimic"
     ],
     "a": 0,
-    "e": "-ing."
+    "e": "*Of* e prepoziție, deci verbul primește *-ing*: *on the point of leaving*.",
+    "g": {
+     "1": "*To* vine după *about*. *Of* e prepoziție, iar după prepoziție verbul primește *-ing*."
+    }
    },
    {
     "id": "e10d-m4",
@@ -13850,7 +13869,10 @@ window.BANK = {
      "începe mâine"
     ],
     "a": 0,
-    "e": "Imediat."
+    "e": "*The film is about to start* = va începe imediat.",
+    "g": {
+     "3": "*About to* înseamnă că mai sunt doar câteva clipe, nu o zi."
+    }
    },
    {
     "id": "e10d-m5",
@@ -13865,7 +13887,11 @@ window.BANK = {
      "going the"
     ],
     "a": 0,
-    "e": "About to."
+    "e": "*Careful! You're about to hit your head.*",
+    "g": {
+     "1": "*Off to* cere un loc: *off to school*. Aici urmează un verb, *hit*.",
+     "2": "Expresia e *on the point of* + *-ing*, fără *to*."
+    }
    },
    {
     "id": "e10d-m6",
@@ -13880,7 +13906,10 @@ window.BANK = {
      "point"
     ],
     "a": 0,
-    "e": "Off to."
+    "e": "*They're off to France on holiday.*",
+    "g": {
+     "1": "*About to* cere un verb. Aici urmează un loc, *France*."
+    }
    },
    {
     "id": "e10d-1",
@@ -13915,7 +13944,7 @@ window.BANK = {
     "t": "tf",
     "q": "Toate trei exprimă un viitor foarte apropiat.",
     "a": true,
-    "e": "Da."
+    "e": "Toate înseamnă „pe cale să” sau „gata să pornesc”."
    },
    {
     "id": "e10d-3",
@@ -13930,7 +13959,11 @@ window.BANK = {
      "won"
     ],
     "a": 0,
-    "e": "-ing."
+    "e": "*We're on the point of winning the match.*",
+    "g": {
+     "2": "*To* vine după *about*. *Of* e prepoziție, iar după prepoziție verbul primește *-ing*.",
+     "1": "Ai lăsat verbul simplu. După prepoziția *of*, verbul primește *-ing*."
+    }
    },
    {
     "id": "e10d-4",
@@ -13945,7 +13978,11 @@ window.BANK = {
      "cried"
     ],
     "a": 0,
-    "e": "Verb."
+    "e": "*She is about to cry.*",
+    "g": {
+     "1": "*-ing* vine după *on the point of*. După *about to* urmează verbul simplu.",
+     "2": "Ai pus *-s* ca la prezent. *To* cere verbul simplu."
+    }
    },
    {
     "id": "e10d-5",
@@ -13954,7 +13991,7 @@ window.BANK = {
     "t": "tf",
     "q": "„I'm off to the shop” = plec la magazin.",
     "a": true,
-    "e": "Da."
+    "e": "*I'm off to* + loc: pleci chiar acum."
    },
    {
     "id": "e10d-6",
@@ -13969,7 +14006,10 @@ window.BANK = {
      "I'm to off school."
     ],
     "a": 0,
-    "e": "Off to."
+    "e": "*About to* + verb: *about to leave*. *Off to* + loc: *off to school*.",
+    "g": {
+     "1": "Ai adăugat *go*. *Off to* spune deja că pleci, deci urmează direct locul."
+    }
    },
    {
     "id": "e10d-7",
@@ -13984,7 +14024,11 @@ window.BANK = {
      "laughs"
     ],
     "a": 0,
-    "e": "Verb."
+    "e": "*Looks as if she's about to laugh.*",
+    "g": {
+     "1": "*-ing* vine după *on the point of*. După *about to* urmează verbul simplu.",
+     "3": "Ai pus *-s* ca la prezent. *To* cere verbul simplu."
+    }
    }
   ],
   "unit": "engleza-7-u10"
@@ -14007,7 +14051,10 @@ window.BANK = {
      "niciodată"
     ],
     "a": 0,
-    "e": "At first."
+    "e": "*At first* = la început.",
+    "g": {
+     "1": "„În sfârșit” e *finally*. *First* înseamnă primul."
+    }
    },
    {
     "id": "e2i-m2",
@@ -14022,7 +14069,7 @@ window.BANK = {
      "niciodată"
     ],
     "a": 0,
-    "e": "Finally."
+    "e": "*Finally* = în sfârșit."
    },
    {
     "id": "e2i-m3",
@@ -14037,7 +14084,7 @@ window.BANK = {
      "ieri"
     ],
     "a": 0,
-    "e": "Then."
+    "e": "*Then* = apoi."
    },
    {
     "id": "e2i-m4",
@@ -14052,7 +14099,10 @@ window.BANK = {
      "peste o oră întreagă"
     ],
     "a": 0,
-    "e": "Later."
+    "e": "*An hour later* = o oră mai târziu.",
+    "g": {
+     "3": "„Peste o oră”, pornind de acum, e *in an hour*. *Later* pornește de la un moment din poveste."
+    }
    },
    {
     "id": "e2i-m5",
@@ -14117,7 +14167,8 @@ window.BANK = {
     "t": "tf",
     "q": "Finally e la începutul unei povești.",
     "a": false,
-    "e": "La final."
+    "e": "La final.",
+    "g": "*Finally* seamănă cu „final”: arată ultimul moment. La început spui *At first*."
    },
    {
     "id": "e2i-3",
@@ -14132,7 +14183,7 @@ window.BANK = {
      "Finally"
     ],
     "a": 0,
-    "e": "After."
+    "e": "*At first, he was happy. After two seconds he lost control.*"
    },
    {
     "id": "e2i-4",
@@ -14147,7 +14198,10 @@ window.BANK = {
      "Before"
     ],
     "a": 0,
-    "e": "Finally."
+    "e": "*Finally, he fell off the bike.*",
+    "g": {
+     "1": "*At first* deschide povestea. Aici e ce s-a întâmplat până la urmă."
+    }
    },
    {
     "id": "e2i-5",
@@ -14209,7 +14263,12 @@ window.BANK = {
      "didn't"
     ],
     "a": 0,
-    "e": "Present simple."
+    "e": "*She lives in Brasov, doesn't she?* Present simple.",
+    "g": {
+     "1": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.",
+     "2": "Verbul e *lives*, nu *is*. La present simple, tag-ul se face cu *does*.",
+     "3": "*Didn't* e pentru trecut. *Lives* e la prezent."
+    }
    },
    {
     "id": "e9m-m2",
@@ -14224,7 +14283,11 @@ window.BANK = {
      "was"
     ],
     "a": 0,
-    "e": "Negativ → pozitiv."
+    "e": "*It isn't far, is it?* Negativ → pozitiv.",
+    "g": {
+     "1": "Partea întâi e deja negativă, deci tag-ul trebuie să fie pozitiv.",
+     "2": "Verbul e *isn't*, forma lui *be*. Tag-ul repetă același auxiliar."
+    }
    },
    {
     "id": "e9m-m3",
@@ -14239,7 +14302,7 @@ window.BANK = {
      "dai un ordin"
     ],
     "a": 0,
-    "e": "Verificare."
+    "e": "Se pune la sfârșit, ca „nu-i așa?”: *It's cold, isn't it?*"
    },
    {
     "id": "e9m-m4",
@@ -14254,7 +14317,11 @@ window.BANK = {
      "did"
     ],
     "a": 0,
-    "e": "Have."
+    "e": "*You've done it, haven't you?*",
+    "g": {
+     "1": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.",
+     "2": "*'ve* vine de la *have*. Tag-ul repetă auxiliarul, nu îl schimbă cu *do*."
+    }
    },
    {
     "id": "e9m-m5",
@@ -14269,7 +14336,12 @@ window.BANK = {
      "Nor do I."
     ],
     "a": 0,
-    "e": "So do I."
+    "e": "„Și mie/și eu”: *So* + auxiliar + subiect. *I think* → *So do I.*",
+    "g": {
+     "1": "*Neither* și *nor* merg la propoziții negative. Aici prietenul spune ceva afirmativ.",
+     "3": "*Neither* și *nor* merg la propoziții negative. Aici prietenul spune ceva afirmativ.",
+     "2": "Ordinea se inversează: auxiliarul vine înaintea subiectului."
+    }
    },
    {
     "id": "e9m-m6",
@@ -14284,7 +14356,12 @@ window.BANK = {
      "So haven't I."
     ],
     "a": 0,
-    "e": "Neither have I."
+    "e": "„Nici eu”: *Neither* + auxiliar + subiect, cu același auxiliar ca în propoziție.",
+    "g": {
+     "1": "*So* merge la propoziții afirmative. *Haven't* arată că aici e negativă.",
+     "2": "Ordinea se inversează: auxiliarul vine înaintea subiectului.",
+     "3": "*So* nu merge cu o negație. Pentru „nici eu” e alt cuvânt."
+    }
    },
    {
     "id": "e9m-1",
@@ -14319,7 +14396,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I didn't want to spoil it. — So did I.” e corect.",
     "a": false,
-    "e": "Trebuie Neither did I."
+    "e": "*Didn't* e negativ, deci răspunsul e *Neither did I* sau *Nor did I*.",
+    "g": "*Didn't* face propoziția negativă, deci *so* nu se potrivește. Gândește-te la „nici eu”."
    },
    {
     "id": "e9m-3",
@@ -14334,7 +14412,10 @@ window.BANK = {
      "has"
     ],
     "a": 0,
-    "e": "Is."
+    "e": "*Tonight I'm going to study, and so is my friend.*",
+    "g": {
+     "1": "Verbul e *I'm going to*, deci auxiliarul repetat este *be*, nu *do*."
+    }
    },
    {
     "id": "e9m-4",
@@ -14349,7 +14430,11 @@ window.BANK = {
      "did"
     ],
     "a": 0,
-    "e": "Does."
+    "e": "*I don't like cold, and nor does she.*",
+    "g": {
+     "1": "*Do* merge cu *I*. Aici subiectul e *she*.",
+     "2": "Verbul e *don't like*, deci auxiliarul vine din *do*, nu din *be*."
+    }
    },
    {
     "id": "e9m-5",
@@ -14358,7 +14443,7 @@ window.BANK = {
     "t": "tf",
     "q": "După un question tag poți răspunde Yes/No.",
     "a": true,
-    "e": "Da."
+    "e": "Tag-ul e o întrebare scurtă: *It's cold, isn't it? Yes, it is.*"
    },
    {
     "id": "e9m-6",
@@ -14373,7 +14458,11 @@ window.BANK = {
      "Neither I am."
     ],
     "a": 0,
-    "e": "Be."
+    "e": "*I'm* conține *be*, deci auxiliarul repetat e *am*: *So am I.*",
+    "g": {
+     "1": "Verbul e *I'm*, deci auxiliarul repetat este *be*, nu *do*.",
+     "2": "*Nor* merge la propoziții negative. Aici prietenul spune ceva afirmativ."
+    }
    },
    {
     "id": "e9m-7",
@@ -14388,7 +14477,12 @@ window.BANK = {
      "Neither did I."
     ],
     "a": 0,
-    "e": "Did."
+    "e": "*Went* e la past simple, iar auxiliarul lui este *did*: *So did I.*",
+    "g": {
+     "2": "Ordinea se inversează: auxiliarul vine înaintea subiectului.",
+     "1": "Verbul nu se repetă. La past simple, locul lui îl ia auxiliarul *did*.",
+     "3": "*Neither* e „nici eu”. Propoziția e afirmativă."
+    }
    }
   ],
   "unit": "engleza-7-u9"
@@ -14411,7 +14505,11 @@ window.BANK = {
      "Nobody"
     ],
     "a": 0,
-    "e": "Unele, nu toate → some."
+    "e": "*Some of them were too small.* Unele, nu toate → some.",
+    "g": {
+     "1": "*None* înseamnă niciuna. Aici sunt unele, nu toate.",
+     "2": "*Any* merge în întrebări și negații. Aici propoziția e afirmativă."
+    }
    },
    {
     "id": "e5d-m2",
@@ -14435,7 +14533,11 @@ window.BANK = {
      "I couldn't answer no of them."
     ],
     "a": 0,
-    "e": "Couldn't + any, fără dublă negație."
+    "e": "Couldn't + any, fără dublă negație.",
+    "g": {
+     "1": "*Couldn't* și *none* sunt două negații. În engleză ajunge una.",
+     "3": "*No* stă lipit de substantiv: *no questions*. Înainte de *of them* ai nevoie de alt cuvânt."
+    }
    },
    {
     "id": "e5d-m4",
@@ -14450,7 +14552,10 @@ window.BANK = {
      "Any of them passed."
     ],
     "a": 0,
-    "e": "Toți → all of them."
+    "e": "Toți → all of them.",
+    "g": {
+     "3": "*Any* merge în întrebări și negații. Aici propoziția e afirmativă."
+    }
    },
    {
     "id": "e5d-m5",
@@ -14465,7 +14570,11 @@ window.BANK = {
      "I answered any of them."
     ],
     "a": 0,
-    "e": "Niciuna → none."
+    "e": "Niciuna → none.",
+    "g": {
+     "3": "*Any* merge în întrebări și negații. Aici propoziția e afirmativă.",
+     "2": "*Some* înseamnă că ai răspuns la câteva. Aici nu ai răspuns la niciuna."
+    }
    },
    {
     "id": "e5d-m6",
@@ -14515,7 +14624,10 @@ window.BANK = {
      "Any"
     ],
     "a": 0,
-    "e": "Nimeni → none."
+    "e": "*My friends had a great time. None of them wanted to leave.* Nimeni → none.",
+    "g": {
+     "1": "Contează verbul: *had a great time*. Cine se simte bine nu vrea să plece."
+    }
    },
    {
     "id": "e5d-3",
@@ -14530,7 +14642,11 @@ window.BANK = {
      "none the"
     ],
     "a": 0,
-    "e": "Nu toate: not all."
+    "e": "*I like some of her songs, but not all of them are my favourites.* Nu toate: not all.",
+    "g": {
+     "3": "*None* ar însemna că niciuna nu îți place cel mai mult. Aici sunt doar „nu toate”.",
+     "1": "*Not any* înseamnă niciuna. Aici sunt doar „nu toate”."
+    }
    },
    {
     "id": "e5d-4",
@@ -14545,7 +14661,11 @@ window.BANK = {
      "all"
     ],
     "a": 0,
-    "e": "Couldn't + any."
+    "e": "*All the questions were hard. I couldn't answer any of them.* Couldn't + any.",
+    "g": {
+     "1": "*Couldn't* și *none* sunt două negații. În engleză ajunge una.",
+     "2": "*Some* e pentru propoziții afirmative. *Couldn't* face propoziția negativă."
+    }
    },
    {
     "id": "e5d-5",
@@ -14554,7 +14674,8 @@ window.BANK = {
     "t": "tf",
     "q": "„All of they came.” este corectă.",
     "a": false,
-    "e": "După of: them → all of them."
+    "e": "După of: them → all of them.",
+    "g": "După prepoziția *of* nu merge *they*. Se folosește forma *them*, ca în *with them*."
    },
    {
     "id": "e5d-6",
@@ -14569,7 +14690,10 @@ window.BANK = {
      "Any of them are cheap."
     ],
     "a": 0,
-    "e": "Doar o parte → some."
+    "e": "Doar o parte → some.",
+    "g": {
+     "3": "*Any* merge în întrebări și negații. Aici propoziția e afirmativă."
+    }
    },
    {
     "id": "e5d-7",
@@ -14584,7 +14708,10 @@ window.BANK = {
      "Each"
     ],
     "a": 0,
-    "e": "None of the questions."
+    "e": "*None of the questions*.",
+    "g": {
+     "2": "*Some* înseamnă câteva. *None* seamănă cu *no one*: niciuna."
+    }
    },
    {
     "id": "e5d-8",
@@ -14616,7 +14743,10 @@ window.BANK = {
      "sit"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "*This time tomorrow I will be sitting on a train.* Continuu.",
+    "g": {
+     "1": "*Will sit* spune doar că se va întâmpla. *This time tomorrow* cere o acțiune în plină desfășurare."
+    }
    },
    {
     "id": "e10z-m2",
@@ -14631,7 +14761,10 @@ window.BANK = {
      "arrived"
     ],
     "a": 0,
-    "e": "Prezent."
+    "e": "*Before they arrive, we'll finish.*",
+    "g": {
+     "1": "În română spui „vor ajunge”, dar după *before* engleza folosește prezentul."
+    }
    },
    {
     "id": "e10z-m3",
@@ -14646,7 +14779,10 @@ window.BANK = {
      "Spania e aproape"
     ],
     "a": 0,
-    "e": "Off to."
+    "e": "*I'm off to Spain* = plec în Spania.",
+    "g": {
+     "1": "„Am fost” ar fi *I've been to Spain*. *Off to* se spune când pornești la drum."
+    }
    },
    {
     "id": "e10z-m4",
@@ -14676,7 +14812,7 @@ window.BANK = {
      "somn"
     ],
     "a": 0,
-    "e": "Optimism."
+    "e": "*Looking forward to* exprimă optimism."
    },
    {
     "id": "e10z-m6",
@@ -14691,7 +14827,7 @@ window.BANK = {
      "obosit"
     ],
     "a": 0,
-    "e": "Apprehensive."
+    "e": "*Apprehensive* = neliniștit."
    },
    {
     "id": "e10z-1",
@@ -14726,7 +14862,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pentru dovezi folosim going to.",
     "a": true,
-    "e": "Da."
+    "e": "Vezi dovada acum: norii sunt negri, deci *It's going to rain*."
    },
    {
     "id": "e10z-3",
@@ -14741,7 +14877,11 @@ window.BANK = {
      "I'm about leaving."
     ],
     "a": 0,
-    "e": "About to."
+    "e": "*Be about to* + verbul simplu: *I'm about to leave* = sunt pe cale să plec.",
+    "g": {
+     "1": "Lipsește *to*. Expresia întreagă este *be about to* + verb.",
+     "3": "*-ing* vine după *on the point of*. După *about to* urmează verbul simplu."
+    }
    },
    {
     "id": "e10z-4",
@@ -14756,7 +14896,11 @@ window.BANK = {
      "lane"
     ],
     "a": 0,
-    "e": "Lining."
+    "e": "*Every cloud has a silver lining.*",
+    "g": {
+     "2": "Seamănă cu *light at the end of the tunnel*, dar e alt idiom. Aici e vorba de căptușeala norului.",
+     "1": "Seamănă la scris. *Line* e o linie; idiomul vorbește despre căptușeala norului."
+    }
    },
    {
     "id": "e10z-5",
@@ -14780,7 +14924,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Chewing gum” e interzis în Singapore în orice formă.",
     "a": false,
-    "e": "Doar vânzarea."
+    "e": "Doar vânzarea.",
+    "g": "Legea se referă la vânzare și aducere în țară. Guma medicală, de la farmacie, e permisă."
    },
    {
     "id": "e10z-7",
@@ -14795,7 +14940,7 @@ window.BANK = {
      "scump"
     ],
     "a": 0,
-    "e": "Illegal."
+    "e": "*Illegal* = ilegal."
    }
   ],
   "unit": "engleza-7-u10"
@@ -14878,7 +15023,10 @@ window.BANK = {
      "hire a DJ"
     ],
     "a": 0,
-    "e": "Permisiunea."
+    "e": "Permisiunea.",
+    "g": {
+     "2": "Invitațiile vin după ce știi că ai voie și cine vine."
+    }
    },
    {
     "id": "e9i-m6",
@@ -14934,7 +15082,11 @@ window.BANK = {
      "will you"
     ],
     "a": 0,
-    "e": "Should → shouldn't."
+    "e": "*You should get permission first, shouldn't you?* Should → shouldn't.",
+    "g": {
+     "1": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.",
+     "2": "Verbul modal *should* e auxiliarul. Tag-ul îl repetă pe el, nu pe *do*."
+    }
    },
    {
     "id": "e9i-3",
@@ -14952,7 +15104,8 @@ window.BANK = {
     "t": "tf",
     "q": "Decorezi sala înainte să ai permisiunea.",
     "a": false,
-    "e": "Permisiunea e prima."
+    "e": "Întâi afli dacă ai voie. Decorezi abia la sfârșit.",
+    "g": "Fără permisiune poți decora degeaba. Decoratul vine printre ultimele."
    },
    {
     "id": "e9i-5",
@@ -14967,7 +15120,7 @@ window.BANK = {
      "dansezi"
     ],
     "a": 0,
-    "e": "Organise."
+    "e": "*Organise food and drinks* = organizezi mâncarea și băuturile."
    },
    {
     "id": "e9i-6",
@@ -14982,7 +15135,10 @@ window.BANK = {
      "poster"
     ],
     "a": 0,
-    "e": "Guest."
+    "e": "*Guest* = invitat.",
+    "g": {
+     "1": "Gazda e *host*. *Guest* e cel care vine în vizită."
+    }
    },
    {
     "id": "e9i-7",
@@ -15020,7 +15176,11 @@ window.BANK = {
      "advice"
     ],
     "a": 1,
-    "e": "A banana, two bananas."
+    "e": "O poți număra: *a banana, two bananas*. Zahărul, apa și sfaturile, nu.",
+    "g": {
+     "0": "*Sugar* nu se numără: nu spui *two sugars* despre zahărul din pungă. Caută ceva ce poți număra.",
+     "3": "În română spui „două sfaturi”, dar în engleză *advice* nu se numără."
+    }
    },
    {
     "id": "e4g-m2",
@@ -15029,7 +15189,8 @@ window.BANK = {
     "t": "tf",
     "q": "Substantivele nenumărabile au plural.",
     "a": false,
-    "e": "Nu au plural."
+    "e": "Nu spui *waters* sau *advices*. Spui *some water*, *some advice*.",
+    "g": "„Nenumărabil” înseamnă chiar că nu poți face pluralul: nu există *sugars* sau *advices* în general."
    },
    {
     "id": "e4g-m3",
@@ -15044,7 +15205,10 @@ window.BANK = {
      "–"
     ],
     "a": 1,
-    "e": "Apple începe cu vocală: an."
+    "e": "*I'd like an apple.* Apple începe cu vocală: an.",
+    "g": {
+     "0": "*A* merge înainte de consoană. *Apple* începe cu sunetul unei vocale."
+    }
    },
    {
     "id": "e4g-m4",
@@ -15059,7 +15223,11 @@ window.BANK = {
      "An"
     ],
     "a": 2,
-    "e": "În general: fără articol."
+    "e": "E vorba de ciocolată în general, deci fără articol: *Chocolate isn't good for you.*",
+    "g": {
+     "1": "*The* ar însemna o anumită ciocolată. Aici e ciocolata în general.",
+     "0": "*A* cere un substantiv numărabil. *Chocolate* aici e o substanță, la general."
+    }
    },
    {
     "id": "e4g-m5",
@@ -15074,7 +15242,10 @@ window.BANK = {
      "–"
     ],
     "a": 1,
-    "e": "H mut: an hour."
+    "e": "*H* nu se aude, deci cuvântul începe cu o vocală: *an hour*.",
+    "g": {
+     "0": "Contează sunetul, nu litera. Spune *hour* cu voce tare: se aude *h*?"
+    }
    },
    {
     "id": "e4g-m6",
@@ -15089,7 +15260,10 @@ window.BANK = {
      "–"
     ],
     "a": 2,
-    "e": "Superlativ: the best."
+    "e": "*The best drink for your brain is water.* Superlativ: the best.",
+    "g": {
+     "0": "*Best* e superlativ: există unul singur. Articolul *a* înseamnă „unul oarecare”."
+    }
    },
    {
     "id": "e4g-1",
@@ -15130,7 +15304,7 @@ window.BANK = {
      "E o greșeală."
     ],
     "a": 0,
-    "e": "Se știe care."
+    "e": "*The* arată că se știe care măr: cel pe care îl mănânci."
    },
    {
     "id": "e4g-3",
@@ -15139,7 +15313,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Sugar tastes good.” Verbul „tastes” e la singular.",
     "a": true,
-    "e": "Nenumărabil → singular."
+    "e": "*Sugar* e nenumărabil și se poartă ca *it*: *It tastes good.*",
+    "g": "*Sugar* e nenumărabil, deci verbul se poartă ca la *it*: cu *-s*."
    },
    {
     "id": "e4g-4",
@@ -15154,7 +15329,11 @@ window.BANK = {
      "An"
     ],
     "a": 2,
-    "e": "Plural, în general: fără articol."
+    "e": "Plural, în general: fără articol.",
+    "g": {
+     "1": "În română spui „bananele”, dar la general engleza nu pune articol.",
+     "0": "*A* merge doar la singular. *Bananas* e plural."
+    }
    },
    {
     "id": "e4g-5",
@@ -15169,7 +15348,10 @@ window.BANK = {
      "water glasses two"
     ],
     "a": 0,
-    "e": "A glass of water."
+    "e": "Numeri paharele: *a glass of water, two glasses of water*.",
+    "g": {
+     "1": "Se numără paharele, nu apa. Întâi paharul, apoi *of water*."
+    }
    },
    {
     "id": "e4g-6",
@@ -15193,7 +15375,11 @@ window.BANK = {
      "She gave me a advice."
     ],
     "a": 0,
-    "e": "Advice e nenumărabil: fără a / an și fără plural."
+    "e": "Advice e nenumărabil: fără a / an și fără plural.",
+    "g": {
+     "1": "În română e „un sfat”. În engleză *advice* nu se numără, deci nu primește *an*.",
+     "2": "Ai pus pluralul din română. *Advice* nu are plural."
+    }
    },
    {
     "id": "e4g-8",
@@ -15208,7 +15394,10 @@ window.BANK = {
      "–"
     ],
     "a": 0,
-    "e": "University începe cu sunetul /j/."
+    "e": "*University* începe cu sunetul „iu”, care se poartă ca o consoană: *a university*.",
+    "g": {
+     "1": "Litera *u* e vocală, dar se aude ca „iu”. Contează sunetul, iar acesta e de consoană."
+    }
    }
   ],
   "unit": "engleza-7-u4"
@@ -15246,7 +15435,10 @@ window.BANK = {
      "unde?"
     ],
     "a": 0,
-    "e": "Exemplu."
+    "e": "*Like what?* = de exemplu?",
+    "g": {
+     "1": "„Ce e asta?” e *What's that?*. *Like* cere aici un exemplu."
+    }
    },
    {
     "id": "e1l-m3",
@@ -15261,7 +15453,10 @@ window.BANK = {
      "cât costă?"
     ],
     "a": 0,
-    "e": "Mean."
+    "e": "*What do you mean?* = ce vrei să spui?",
+    "g": {
+     "3": "„Cât costă?” e *How much is it?*. *Mean* înseamnă a vrea să spui."
+    }
    },
    {
     "id": "e1l-m4",
@@ -15291,7 +15486,7 @@ window.BANK = {
      "So."
     ],
     "a": 0,
-    "e": "Like what."
+    "e": "*Like what?*"
    },
    {
     "id": "e1l-m6",
@@ -15356,7 +15551,10 @@ window.BANK = {
      "Goodbye."
     ],
     "a": 0,
-    "e": "Exemplu."
+    "e": "Exemplu.",
+    "g": {
+     "1": "*Sorry?* cere să repete. Aici vrei un exemplu."
+    }
    },
    {
     "id": "e1l-4",
@@ -15371,7 +15569,11 @@ window.BANK = {
      "Never mind."
     ],
     "a": 0,
-    "e": "Repetă."
+    "e": "Repetă.",
+    "g": {
+     "2": "*What do you mean?* cere o explicație, nu o repetare.",
+     "1": "*Like what?* cere un exemplu, nu o repetare."
+    }
    },
    {
     "id": "e1l-5",
@@ -15433,7 +15635,11 @@ window.BANK = {
      "Use your laptop?"
     ],
     "a": 1,
-    "e": "May I… e cel mai formal."
+    "e": "May I… e cel mai formal.",
+    "g": {
+     "0": "*Can* e bun între prieteni. Există o formă mai politicoasă pentru profesori sau necunoscuți.",
+     "2": "E politicos, dar mai lung și mai familiar. Cea mai formală începe cu alt verb modal."
+    }
    },
    {
     "id": "e4d-m2",
@@ -15442,7 +15648,8 @@ window.BANK = {
     "t": "tf",
     "q": "Se spune „Can I to borrow your bike?”.",
     "a": false,
-    "e": "După can: infinitiv fără to."
+    "e": "După can: infinitiv fără to.",
+    "g": "În română spui „pot să împrumut”, dar *can* nu e urmat de *to*."
    },
    {
     "id": "e4d-m3",
@@ -15457,7 +15664,10 @@ window.BANK = {
      "I need it."
     ],
     "a": 0,
-    "e": "Go ahead = poți."
+    "e": "Go ahead = poți.",
+    "g": {
+     "1": "*I'm afraid not* e un refuz politicos: „mă tem că nu”."
+    }
    },
    {
     "id": "e4d-m4",
@@ -15487,7 +15697,11 @@ window.BANK = {
      "nimic"
     ],
     "a": 1,
-    "e": "Yeah, but… = dă voie cu condiție."
+    "e": "Yeah, but… = dă voie cu condiție.",
+    "g": {
+     "0": "AP e cererea (*asking*). Răspunsul spune *Yeah*, cu o condiție.",
+     "2": "RP e refuzul. *Yeah, but…* dă voie, doar că pune o condiție."
+    }
    },
    {
     "id": "e4d-1",
@@ -15528,7 +15742,10 @@ window.BANK = {
      "Are"
     ],
     "a": 0,
-    "e": "Will you let me…?"
+    "e": "*Will you let me use your camera?*",
+    "g": {
+     "1": "După *you* urmează *let*, iar cererea politicoasă e despre viitor. *Do you let me* ar întreba despre un obicei."
+    }
    },
    {
     "id": "e4d-3",
@@ -15537,7 +15754,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I'm afraid I need it myself” este un refuz politicos.",
     "a": true,
-    "e": "Are „I'm afraid” + motiv."
+    "e": "Are „I'm afraid” + motiv.",
+    "g": "*I'm afraid* nu înseamnă aici „mi-e frică”, ci „îmi pare rău, dar”."
    },
    {
     "id": "e4d-4",
@@ -15591,7 +15809,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Yes, you can, but I want it back tomorrow” este un refuz.",
     "a": false,
-    "e": "Este o permisiune cu condiție."
+    "e": "Este o permisiune cu condiție.",
+    "g": "Începutul decide: *Yes, you can*. Restul e doar condiția."
    },
    {
     "id": "e4d-8",
@@ -15606,7 +15825,10 @@ window.BANK = {
      "la trecut"
     ],
     "a": 0,
-    "e": "Will you let me go?"
+    "e": "Will you let me go?",
+    "g": {
+     "1": "În română spui „lasă-mă să merg”, dar după *let me* nu se pune *to*."
+    }
    }
   ],
   "unit": "engleza-7-u4"
@@ -15621,7 +15843,7 @@ window.BANK = {
     "at": "locuri",
     "sec": "locuri",
     "t": "mcq",
-    "q": "Unde sunt Himalaya?",
+    "q": "Unde este Himalaya?",
     "o": [
      "în Asia",
      "în Africa",
@@ -15629,7 +15851,10 @@ window.BANK = {
      "în America"
     ],
     "a": 0,
-    "e": "Asia."
+    "e": "Asia.",
+    "g": {
+     "1": "În Africa e Kilimanjaro. Himalaya trece prin Nepal, India și China."
+    }
    },
    {
     "id": "e8k-m2",
@@ -15659,7 +15884,7 @@ window.BANK = {
      "vechi"
     ],
     "a": 0,
-    "e": "Fragile."
+    "e": "*Fragile* = fragil."
    },
    {
     "id": "e8k-m4",
@@ -15674,7 +15899,7 @@ window.BANK = {
      "dealuri"
     ],
     "a": 0,
-    "e": "Glaciers."
+    "e": "*Glaciers* = ghețari."
    },
    {
     "id": "e8k-m5",
@@ -15689,7 +15914,10 @@ window.BANK = {
      "nimic"
     ],
     "a": 0,
-    "e": "18%."
+    "e": "18%.",
+    "g": {
+     "2": "80% ar fi aproape toată pădurea. A dispărut cam o cincime."
+    }
    },
    {
     "id": "e8k-m6",
@@ -15739,7 +15967,8 @@ window.BANK = {
     "t": "tf",
     "q": "Marea Barieră de Corali e în Brazilia.",
     "a": false,
-    "e": "În Australia."
+    "e": "Se află lângă Australia și are peste 2 000 km.",
+    "g": "Ai văzut-o poate lângă Amazon în lecție. Marea Barieră de Corali e lângă o insulă-continent."
    },
    {
     "id": "e8k-3",
@@ -15808,7 +16037,7 @@ window.BANK = {
      "incendiile"
     ],
     "a": 0,
-    "e": "Deforestation."
+    "e": "*Deforestation* = tăierea pădurilor."
    },
    {
     "id": "e8k-8",
@@ -15846,7 +16075,7 @@ window.BANK = {
      "viitor"
     ],
     "a": 0,
-    "e": "Negative."
+    "e": "*Negative* = negativ, rău."
    },
    {
     "id": "e9b-m2",
@@ -15876,7 +16105,10 @@ window.BANK = {
      "On the other hand"
     ],
     "a": 0,
-    "e": "In my opinion."
+    "e": "In my opinion.",
+    "g": {
+     "3": "*On the other hand* înseamnă „pe de altă parte”. Caută cuvântul care înseamnă părere."
+    }
    },
    {
     "id": "e9b-m4",
@@ -15900,7 +16132,8 @@ window.BANK = {
     "t": "tf",
     "q": "La valori trebuie să dai un singur răspuns corect.",
     "a": false,
-    "e": "Contează motivele."
+    "e": "Contează cum îți explici alegerea, nu ce ai ales.",
+    "g": "La valori nu există răspuns din manual. Contează cum îți explici părerea."
    },
    {
     "id": "e9b-m6",
@@ -15956,7 +16189,10 @@ window.BANK = {
      "Medicii lipsesc."
     ],
     "a": 0,
-    "e": "No one = nimeni."
+    "e": "No one = nimeni.",
+    "g": {
+     "3": "*No one* înseamnă nimeni, iar *sick* înseamnă bolnav. Medicii nu apar."
+    }
    },
    {
     "id": "e9b-3",
@@ -15971,7 +16207,11 @@ window.BANK = {
      "I agreeing."
     ],
     "a": 0,
-    "e": "I agree."
+    "e": "*Agree* e verb, deci nu are nevoie de *am*: *I agree with you.*",
+    "g": {
+     "1": "În română spui „sunt de acord”. În engleză *agree* e verb, deci nu are nevoie de *am*.",
+     "2": "*-s* apare doar la *he*, *she*, *it*."
+    }
    },
    {
     "id": "e9b-4",
@@ -15995,7 +16235,7 @@ window.BANK = {
      "un plan"
     ],
     "a": 0,
-    "e": "Părere."
+    "e": "*I don't think that robots replacing people is a good thing* exprimă o părere negativă."
    },
    {
     "id": "e9b-6",
@@ -16010,7 +16250,7 @@ window.BANK = {
      "if"
     ],
     "a": 0,
-    "e": "Because."
+    "e": "*Because* introduce motivul: *I like it because it's fun.*"
    },
    {
     "id": "e9b-7",
@@ -16072,7 +16312,11 @@ window.BANK = {
      "future"
     ],
     "a": 0,
-    "e": "have been playing."
+    "e": "*Have / has been* + verbul cu *-ing*: *She has been playing.*",
+    "g": {
+     "1": "Prezentul simplu ar fi *They play*. Aici vezi *have been* + *-ing*.",
+     "2": "Trecutul ar fi *They played*. *Have* arată că acțiunea ține până acum."
+    }
    },
    {
     "id": "e6j-m4",
@@ -16087,7 +16331,10 @@ window.BANK = {
      "Out check them."
     ],
     "a": 0,
-    "e": "Should + verb."
+    "e": "Should + verb.",
+    "g": {
+     "1": "După *you* ai pus *are* și încă un verb simplu. Sfatul are nevoie de un verb modal."
+    }
    },
    {
     "id": "e6j-m5",
@@ -16141,7 +16388,8 @@ window.BANK = {
     "t": "tf",
     "q": "Invitația către cititori vine la început.",
     "a": false,
-    "e": "Vine la sfârșit."
+    "e": "Vine la sfârșit.",
+    "g": "Întâi prezinți trupa, apoi inviți cititorii să asculte."
    },
    {
     "id": "e6j-3",
@@ -16156,7 +16404,7 @@ window.BANK = {
      "teamă"
     ],
     "a": 0,
-    "e": "Surprise."
+    "e": "*I can't believe I didn't find them earlier!* exprimă surpriză."
    },
    {
     "id": "e6j-4",
@@ -16171,7 +16419,10 @@ window.BANK = {
      "They are from Cork."
     ],
     "a": 0,
-    "e": "Rezultat: albume."
+    "e": "Rezultat: albume.",
+    "g": {
+     "1": "*Have been playing* arată durata. Caută ce au realizat."
+    }
    },
    {
     "id": "e6j-5",
@@ -16186,7 +16437,11 @@ window.BANK = {
      "been"
     ],
     "a": 0,
-    "e": "They → have been."
+    "e": "*They have been playing together since 2018.* They → have been.",
+    "g": {
+     "1": "*Has* merge cu *he*, *she*, *it*. *They* e plural.",
+     "3": "Lipsește auxiliarul. *Been* nu stă singur."
+    }
    },
    {
     "id": "e6j-6",
@@ -16201,7 +16456,7 @@ window.BANK = {
      "He likes them."
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*Should* spune ce ar fi bine să faci: *You should sleep more.*"
    },
    {
     "id": "e6j-7",
@@ -16259,7 +16514,10 @@ window.BANK = {
      "Nu se schimbă."
     ],
     "a": 1,
-    "e": "The brain is not a computer disk."
+    "e": "The brain is not a computer disk.",
+    "g": {
+     "0": "Textul pomenește hard disk-ul doar ca să spună că nu e așa."
+    }
    },
    {
     "id": "e4e-m2",
@@ -16283,7 +16541,10 @@ window.BANK = {
      "să te concentrezi la sarcini grele"
     ],
     "a": 2,
-    "e": "Zull nu spune nimic despre noapte."
+    "e": "Zull nu spune nimic despre noapte.",
+    "g": {
+     "3": "Concentrarea la sarcini grele e una dintre condiții. Caută ce nu apare în text."
+    }
    },
    {
     "id": "e4e-m4",
@@ -16313,7 +16574,7 @@ window.BANK = {
      "o rețea"
     ],
     "a": 0,
-    "e": "A wild plant in a garden."
+    "e": "*A weed* este o buruiană. A wild plant in a garden."
    },
    {
     "id": "e4e-m6",
@@ -16363,7 +16624,8 @@ window.BANK = {
     "t": "tf",
     "q": "The brain is like a hard disk. (conform textului)",
     "a": false,
-    "e": "Textul spune contrariul."
+    "e": "Textul spune contrariul.",
+    "g": "Textul începe chiar cu contrariul: creierul crește și se schimbă, un disc nu."
    },
    {
     "id": "e4e-3",
@@ -16381,7 +16643,8 @@ window.BANK = {
     "t": "tf",
     "q": "We can’t really make our brain stronger.",
     "a": false,
-    "e": "Zull spune că putem, în trei feluri."
+    "e": "Zull spune că putem, în trei feluri.",
+    "g": "*We can't* contrazice textul: paragraful 3 dă trei feluri de a-l întări."
    },
    {
     "id": "e4e-5",
@@ -16464,7 +16727,10 @@ window.BANK = {
      "e obosit"
     ],
     "a": 0,
-    "e": "Optimist."
+    "e": "*Optimist* = vede partea bună.",
+    "g": {
+     "3": "Obosit e *tired*. Gândește-te la „optimist” din română."
+    }
    },
    {
     "id": "e10a-m2",
@@ -16479,7 +16745,7 @@ window.BANK = {
      "e curajos"
     ],
     "a": 0,
-    "e": "Pessimist."
+    "e": "*Pessimist* = se așteaptă la rău."
    },
    {
     "id": "e10a-m3",
@@ -16524,7 +16790,7 @@ window.BANK = {
      "vreme"
     ],
     "a": 0,
-    "e": "Mood."
+    "e": "*Mood* = stare de spirit."
    },
    {
     "id": "e10a-m6",
@@ -16539,7 +16805,10 @@ window.BANK = {
      "avion"
     ],
     "a": 0,
-    "e": "Attitude."
+    "e": "*Attitude* = atitudine.",
+    "g": {
+     "1": "Seamănă cu „altitudine”, dar e *altitude*. Aici scrie *attitude*."
+    }
    },
    {
     "id": "e10a-1",
@@ -16613,7 +16882,8 @@ window.BANK = {
     "t": "tf",
     "q": "Optimismul înlocuiește ajutorul real.",
     "a": false,
-    "e": "Nu îl înlocuiește."
+    "e": "Nu îl înlocuiește.",
+    "g": "Buna dispoziție ajută, dar autobuzul tot trebuie reparat de cineva."
    },
    {
     "id": "e10a-6",
@@ -16628,7 +16898,10 @@ window.BANK = {
      "I'm happy."
     ],
     "a": 0,
-    "e": "Pesimist."
+    "e": "Pesimist.",
+    "g": {
+     "3": "*I'm happy* spune că te simți bine. Pesimistul se așteaptă la ceva rău."
+    }
    },
    {
     "id": "e10a-7",
@@ -16666,7 +16939,7 @@ window.BANK = {
      "mergi pe jos"
     ],
     "a": 0,
-    "e": "Environment."
+    "e": "*Caring about the environment* = îți pasă de mediu."
    },
    {
     "id": "e1b-m2",
@@ -16681,7 +16954,7 @@ window.BANK = {
      "muncă"
     ],
     "a": 0,
-    "e": "Appearance."
+    "e": "*Appearance* = aspect."
    },
    {
     "id": "e1b-m3",
@@ -16711,7 +16984,7 @@ window.BANK = {
      "a plecat"
     ],
     "a": 0,
-    "e": "Work."
+    "e": "*She cares about her work* = îi pasă de muncă."
    },
    {
     "id": "e1b-m5",
@@ -16726,7 +16999,12 @@ window.BANK = {
      "cared not"
     ],
     "a": 0,
-    "e": "Cares."
+    "e": "*He cares about the environment.*",
+    "g": {
+     "1": "Subiectul e *he*, la present simple. Ce primește verbul la persoana a III-a?",
+     "2": "Subiectul e *he*, la present simple. Ce primește verbul la persoana a III-a?",
+     "3": "Trecutul negativ s-ar face cu *didn't*. Aici e prezent, afirmativ."
+    }
    },
    {
     "id": "e1b-m6",
@@ -16791,7 +17069,11 @@ window.BANK = {
      "No, he not."
     ],
     "a": 0,
-    "e": "Does."
+    "e": "Răspunsul scurt repetă auxiliarul din întrebare: *Does he…? Yes, he does.*",
+    "g": {
+     "1": "*Do* merge cu *I*, *you*, *we*, *they*. Pentru *he* are altă formă.",
+     "2": "Întrebarea începe cu *Does*, nu cu *Is*. Răspunsul scurt repetă același cuvânt."
+    }
    },
    {
     "id": "e1b-4",
@@ -16806,7 +17088,12 @@ window.BANK = {
      "Yes, she has."
     ],
     "a": 0,
-    "e": "Does."
+    "e": "Răspunsul scurt repetă auxiliarul din întrebare: *Does he…? Yes, he does.*",
+    "g": {
+     "2": "Întrebarea începe cu *Does*, nu cu *Is*. Răspunsul scurt repetă același cuvânt.",
+     "1": "În răspunsul scurt nu repeți verbul, ci auxiliarul din întrebare.",
+     "3": "*Has* nu apare în întrebare. Răspunsul scurt repetă auxiliarul ei."
+    }
    },
    {
     "id": "e1b-5",
@@ -16845,7 +17132,7 @@ window.BANK = {
      "mașină"
     ],
     "a": 0,
-    "e": "Environment."
+    "e": "*Environment* = mediu."
    }
   ],
   "unit": "engleza-7-u1"
@@ -16868,7 +17155,7 @@ window.BANK = {
      "profesorii"
     ],
     "a": 0,
-    "e": "Future."
+    "e": "*Future generations* = generațiile viitoare."
    },
    {
     "id": "e8b-m2",
@@ -16883,7 +17170,7 @@ window.BANK = {
      "dovadă"
     ],
     "a": 0,
-    "e": "Responsibility."
+    "e": "*Responsibility* = responsabilitate."
    },
    {
     "id": "e8b-m3",
@@ -16898,7 +17185,7 @@ window.BANK = {
      "vreau"
     ],
     "a": 0,
-    "e": "Agree."
+    "e": "*I agree* = sunt de acord."
    },
    {
     "id": "e8b-m4",
@@ -16913,7 +17200,10 @@ window.BANK = {
      "cu -s"
     ],
     "a": 0,
-    "e": "Should + verb."
+    "e": "*Should* e verb modal: *We should save energy*, fără *to*.",
+    "g": {
+     "1": "*Should* e verb modal, ca *can*. După el nu se pune *to*."
+    }
    },
    {
     "id": "e8b-m5",
@@ -17008,7 +17298,11 @@ window.BANK = {
      "do"
     ],
     "a": 0,
-    "e": "Will."
+    "e": "*If we don't protect them, they will disappear.*",
+    "g": {
+     "1": "*Would* e pentru situații imaginare. *Don't* arată o condiție reală.",
+     "3": "Lipsește ideea de viitor. Rezultatul lui *if* cere un viitor."
+    }
    },
    {
     "id": "e8b-5",
@@ -17023,7 +17317,10 @@ window.BANK = {
      "nu există legi"
     ],
     "a": 0,
-    "e": "Stricter."
+    "e": "*Stricter laws* = legi mai stricte.",
+    "g": {
+     "2": "Noi ar fi *new*. *Strict* seamănă cu „strict” din română, iar *-er* înseamnă mai."
+    }
    },
    {
     "id": "e8b-6",
@@ -17062,7 +17359,7 @@ window.BANK = {
      "un salut"
     ],
     "a": 0,
-    "e": "Părere."
+    "e": "*I think it's good that…* introduce o părere."
    }
   ],
   "unit": "engleza-7-u8"
@@ -17085,7 +17382,7 @@ window.BANK = {
      "Aleargă!"
     ],
     "a": 0,
-    "e": "Cheer up."
+    "e": "*Cheer up!* = Fii mai vesel!"
    },
    {
     "id": "e10i-m2",
@@ -17100,7 +17397,10 @@ window.BANK = {
      "Dormi."
     ],
     "a": 0,
-    "e": "Hang in there."
+    "e": "*Hang in there* = Rezistă.",
+    "g": {
+     "1": "Ai tradus cuvânt cu cuvânt. E un idiom: îl spui cuiva care trece prin ceva greu."
+    }
    },
    {
     "id": "e10i-m3",
@@ -17115,7 +17415,10 @@ window.BANK = {
      "in"
     ],
     "a": 0,
-    "e": "Down."
+    "e": "*Don't let it get you down.*",
+    "g": {
+     "1": "*Up* înveselește: *Cheer up!* Tristețea trage în direcția opusă."
+    }
    },
    {
     "id": "e10i-m4",
@@ -17130,7 +17433,10 @@ window.BANK = {
      "small"
     ],
     "a": 0,
-    "e": "Bright."
+    "e": "*Look on the bright side.*",
+    "g": {
+     "1": "Partea întunecată ar fi un sfat trist. Prietenul are nevoie de contrariu."
+    }
    },
    {
     "id": "e10i-m5",
@@ -17145,7 +17451,7 @@ window.BANK = {
      "the end"
     ],
     "a": 0,
-    "e": "Light."
+    "e": "*There is light at the end of the tunnel.*"
    },
    {
     "id": "e10i-m6",
@@ -17249,7 +17555,7 @@ window.BANK = {
      "lumea e mică"
     ],
     "a": 0,
-    "e": "Idiom."
+    "e": "*It's not the end of the world* = nu e sfârșitul lumii."
    },
    {
     "id": "e10i-7",
@@ -17264,7 +17570,10 @@ window.BANK = {
      "Cheering up you!"
     ],
     "a": 0,
-    "e": "Cheer up."
+    "e": "*Cheer up!* se spune scurt, ca un îndemn.",
+    "g": {
+     "1": "În expresie nu se pune *you*. Se spune scurt, ca un îndemn."
+    }
    }
   ],
   "unit": "engleza-7-u10"
@@ -17287,7 +17596,10 @@ window.BANK = {
      "e un joc"
     ],
     "a": 0,
-    "e": "Have to."
+    "e": "*Students have to study for tests* = e necesar.",
+    "g": {
+     "2": "O idee ar fi cu *should*. *Have to* arată o obligație."
+    }
    },
    {
     "id": "e1i-m2",
@@ -17302,7 +17614,7 @@ window.BANK = {
      "scaun"
     ],
     "a": 0,
-    "e": "Rubbish."
+    "e": "*Rubbish* = gunoi."
    },
    {
     "id": "e1i-m3",
@@ -17317,7 +17629,7 @@ window.BANK = {
      "e vechi"
     ],
     "a": 0,
-    "e": "Not fair."
+    "e": "*It's not fair* = nu e corect."
    },
    {
     "id": "e1i-m4",
@@ -17397,7 +17709,8 @@ window.BANK = {
     "t": "tf",
     "q": "Elevii trebuie să lase gunoi pe bănci.",
     "a": false,
-    "e": "Mustn't."
+    "e": "Mustn't.",
+    "g": "*Rubbish* înseamnă gunoi. Regula spune că e interzis să-l lași pe bănci."
    },
    {
     "id": "e1i-3",
@@ -17412,7 +17725,7 @@ window.BANK = {
      "un nume"
     ],
     "a": 0,
-    "e": "Părere."
+    "e": "*I think it's fair that …* exprimă o părere."
    },
    {
     "id": "e1i-4",
@@ -17451,7 +17764,10 @@ window.BANK = {
      "o glumă"
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*Students should speak English as much as possible* e un sfat.",
+    "g": {
+     "2": "*Should* e mai blând decât *must*: recomandă, nu obligă."
+    }
    },
    {
     "id": "e1i-7",
@@ -17466,7 +17782,7 @@ window.BANK = {
      "un scaun"
     ],
     "a": 0,
-    "e": "Poster."
+    "e": "*A poster* = un afiș."
    }
   ],
   "unit": "engleza-7-u1"
@@ -17513,7 +17829,10 @@ window.BANK = {
      "povestitor"
     ],
     "a": 0,
-    "e": "Scribe = copist."
+    "e": "Scribe = copist.",
+    "g": {
+     "2": "Tipograful tipărește. Scribul scria de mână, cu mult înainte de tipar."
+    }
    },
    {
     "id": "e5j-m4",
@@ -17528,7 +17847,7 @@ window.BANK = {
      "o carte electronică"
     ],
     "a": 0,
-    "e": "Papirus."
+    "e": "*Papyrus* este „hârtie” dintr-o plantă."
    },
    {
     "id": "e5j-m5",
@@ -17543,7 +17862,10 @@ window.BANK = {
      "Diamond Sutra"
     ],
     "a": 0,
-    "e": "Cca 1440–1450."
+    "e": "Cca 1440–1450.",
+    "g": {
+     "3": "*Diamond Sutra* e din 868. Mai e un eveniment, cu vreo șase secole mai târziu."
+    }
    },
    {
     "id": "e5j-m6",
@@ -17558,7 +17880,10 @@ window.BANK = {
      "although"
     ],
     "a": 0,
-    "e": "Because = pentru că."
+    "e": "*I prefer e-books because I can carry many of them.* Because = pentru că.",
+    "g": {
+     "2": "*So* introduce urmarea („așa că”). Aici urmează motivul."
+    }
    },
    {
     "id": "e5j-1",
@@ -17608,7 +17933,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gutenberg a inventat hârtia.",
     "a": false,
-    "e": "Hârtia: China. Gutenberg: tiparul din Europa."
+    "e": "Hârtia: China. Gutenberg: tiparul din Europa.",
+    "g": "Gutenberg a făcut cunoscut tiparul în Europa. Hârtia venise cu mult înainte, din China."
    },
    {
     "id": "e5j-4",
@@ -17694,7 +18020,7 @@ window.BANK = {
      "a tăcea"
     ],
     "a": 0,
-    "e": "Noise."
+    "e": "*Make a noise* = a face zgomot."
    },
    {
     "id": "e7f-m2",
@@ -17733,7 +18059,8 @@ window.BANK = {
     "t": "tf",
     "q": "Morcovii te fac să vezi în întuneric.",
     "a": false,
-    "e": "Mit."
+    "e": "Morcovii au vitamina A, bună pentru ochi, dar nu dau vedere de noapte.",
+    "g": "E o vorbă de părinte. Morcovii au vitamina A, bună pentru ochi, dar nu dau vedere de noapte."
    },
    {
     "id": "e7f-m5",
@@ -17748,7 +18075,10 @@ window.BANK = {
      "went out will"
     ],
     "a": 0,
-    "e": "If + present."
+    "e": "*If you go out, you'll …*. If + present.",
+    "g": {
+     "1": "În română spui „dacă vei ieși”. În engleză, după *if* se pune prezentul, iar *will* stă în cealaltă parte."
+    }
    },
    {
     "id": "e7f-m6",
@@ -17813,7 +18143,10 @@ window.BANK = {
      "present perfect"
     ],
     "a": 0,
-    "e": "If + present."
+    "e": "După *if* se pune prezentul simplu, deși vorbești despre viitor: *If it rains…*",
+    "g": {
+     "1": "În română spui „dacă vei ieși”. În engleză, după *if* se pune prezentul, iar *will* stă în cealaltă parte."
+    }
    },
    {
     "id": "e7f-4",
@@ -17843,7 +18176,11 @@ window.BANK = {
      "caught"
     ],
     "a": 0,
-    "e": "Will catch."
+    "e": "*If you go out with wet hair, you'll catch a cold.* Will catch.",
+    "g": {
+     "1": "Ai schimbat ordinea. *Will* vine înaintea verbului.",
+     "2": "După *will* verbul rămâne simplu, fără *-ing*."
+    }
    },
    {
     "id": "e7f-6",
@@ -17852,7 +18189,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Will” se folosește în partea cu if.",
     "a": false,
-    "e": "If + present; will în rezultat."
+    "e": "If + present; will în rezultat.",
+    "g": "În română spui „dacă vei ieși”. În engleză, după *if* se pune prezentul, iar *will* stă în cealaltă parte."
    },
    {
     "id": "e7f-7",
@@ -17920,7 +18258,11 @@ window.BANK = {
      "for"
     ],
     "a": 1,
-    "e": "At + oră."
+    "e": "*I get home at 6.00.* At + oră.",
+    "g": {
+     "0": "*In* merge cu luni, ani și părți ale zilei. Aici e o oră exactă.",
+     "2": "*On* merge cu zilele: *on Monday*. Aici e o oră exactă."
+    }
    },
    {
     "id": "e4j-m3",
@@ -17944,7 +18286,7 @@ window.BANK = {
      "tren"
     ],
     "a": 0,
-    "e": "My alarm rings."
+    "e": "*Alarm* = ceas deșteptător. My alarm rings."
    },
    {
     "id": "e4j-m5",
@@ -17974,7 +18316,10 @@ window.BANK = {
      "of"
     ],
     "a": 0,
-    "e": "From … to …"
+    "e": "*From 9.00 to 1.00*.",
+    "g": {
+     "1": "Perechea lui *from* arată unde se termină intervalul: „de la… până la”."
+    }
    },
    {
     "id": "e4j-1",
@@ -18069,7 +18414,12 @@ window.BANK = {
      "I gets up at 7.00."
     ],
     "a": 0,
-    "e": "Present simple, persoana I."
+    "e": "Present simple, persoana I.",
+    "g": {
+     "1": "*Am* și verbul simplu nu merg împreună. O rutină se spune doar cu verbul.",
+     "3": "*-s* apare doar la *he*, *she*, *it*.",
+     "2": "*-ing* are nevoie de *am*, iar o rutină cere present simple."
+    }
    },
    {
     "id": "e4j-7",
@@ -18093,7 +18443,7 @@ window.BANK = {
      "băuturi"
     ],
     "a": 0,
-    "e": "Hidrați de carbon."
+    "e": "*Carbohydrates* sunt pâine, paste, orez. Hidrați de carbon."
    }
   ],
   "unit": "engleza-7-u4"
@@ -18131,7 +18481,10 @@ window.BANK = {
      "ordine"
     ],
     "a": 0,
-    "e": "Fundal."
+    "e": "Fundal.",
+    "g": {
+     "1": "Acțiunile terminate, pe rând, sunt la past simple. Fundalul arată ce se petrecea în jur."
+    }
    },
    {
     "id": "e7o-m3",
@@ -18146,7 +18499,7 @@ window.BANK = {
      "poate"
     ],
     "a": 0,
-    "e": "Suddenly."
+    "e": "*Suddenly* = deodată."
    },
    {
     "id": "e7o-m4",
@@ -18161,7 +18514,10 @@ window.BANK = {
      "încet"
     ],
     "a": 0,
-    "e": "Luckily."
+    "e": "*Luckily* = din fericire.",
+    "g": {
+     "1": "Din păcate e *unluckily* sau *unfortunately*. *Lucky* înseamnă norocos."
+    }
    },
    {
     "id": "e7o-m5",
@@ -18226,7 +18582,8 @@ window.BANK = {
     "t": "tf",
     "q": "Past simple descrie fundalul.",
     "a": false,
-    "e": "Past continuous descrie fundalul."
+    "e": "Past continuous descrie fundalul.",
+    "g": "Past simple spune ce s-a întâmplat. Fundalul (ploua, mergeam) cere forma cu *-ing*."
    },
    {
     "id": "e7o-3",
@@ -18241,7 +18598,10 @@ window.BANK = {
      "deși"
     ],
     "a": 0,
-    "e": "As soon as."
+    "e": "*As soon as* = imediat ce.",
+    "g": {
+     "2": "„Cât timp” e *as long as*. *Soon* înseamnă curând."
+    }
    },
    {
     "id": "e7o-4",
@@ -18256,7 +18616,10 @@ window.BANK = {
      "we will run"
     ],
     "a": 0,
-    "e": "Were + -ing."
+    "e": "Were + -ing.",
+    "g": {
+     "1": "*Ran* e trecutul lui *run*, dar simplu. Caută forma cu *-ing*."
+    }
    },
    {
     "id": "e7o-5",
@@ -18310,7 +18673,10 @@ window.BANK = {
      "fără"
     ],
     "a": 0,
-    "e": "While."
+    "e": "*While* = în timp ce.",
+    "g": {
+     "1": "„Înainte” e *before*. *While* leagă două lucruri petrecute în același timp."
+    }
    }
   ],
   "unit": "engleza-7-u7"
@@ -18333,7 +18699,7 @@ window.BANK = {
      "poveste"
     ],
     "a": 0,
-    "e": "Diary."
+    "e": "*Diary entry* = pagină de jurnal."
    },
    {
     "id": "e8g-m2",
@@ -18348,7 +18714,10 @@ window.BANK = {
      "un SMS"
     ],
     "a": 0,
-    "e": "Leaflet."
+    "e": "*Leaflet* este un pliant.",
+    "g": {
+     "1": "Ziarul e *newspaper*. *Leaflet* e o foaie împăturită, cu informații sau reclamă."
+    }
    },
    {
     "id": "e8g-m3",
@@ -18458,7 +18827,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un articol de ziar folosește de obicei persoana I.",
     "a": false,
-    "e": "Persoana a III-a."
+    "e": "Persoana a III-a.",
+    "g": "„Eu” apare în jurnal. Ziarul povestește despre alții: *he*, *she*, *they*."
    },
    {
     "id": "e8g-4",
@@ -18497,7 +18867,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un SMS este de obicei formal.",
     "a": false,
-    "e": "Informal."
+    "e": "Informal.",
+    "g": "Un SMS e scurt și prietenos. Formal e, de pildă, un email către o instituție."
    },
    {
     "id": "e8g-7",
@@ -18512,7 +18883,7 @@ window.BANK = {
      "pliant"
     ],
     "a": 0,
-    "e": "Adventure."
+    "e": "*Adventure story* este poveste de aventură."
    },
    {
     "id": "e8g-8",
@@ -18527,7 +18898,7 @@ window.BANK = {
      "polițist"
     ],
     "a": 0,
-    "e": "Reporter."
+    "e": "*Reporter* = reporter."
    }
   ],
   "unit": "engleza-7-u8"
@@ -18550,7 +18921,7 @@ window.BANK = {
      "a bea"
     ],
     "a": 0,
-    "e": "Invent."
+    "e": "*Invent* = a inventa."
    },
    {
     "id": "e1a-m2",
@@ -18580,7 +18951,10 @@ window.BANK = {
      "Japonia"
     ],
     "a": 0,
-    "e": "South Africa."
+    "e": "South Africa.",
+    "g": {
+     "1": "Povestea e în engleză, dar Ludwick a crescut în Africa de Sud."
+    }
    },
    {
     "id": "e1a-m4",
@@ -18595,7 +18969,7 @@ window.BANK = {
      "vechi"
     ],
     "a": 0,
-    "e": "Shocking."
+    "e": "*Shocking* = șocant."
    },
    {
     "id": "e1a-m5",
@@ -18675,7 +19049,10 @@ window.BANK = {
      "100"
     ],
     "a": 0,
-    "e": "1,9 milioane."
+    "e": "1,9 milioane.",
+    "g": {
+     "1": "8 milioane e cifra din manual și arată altceva: cazuri noi pe an. Întrebarea cere datele OMS."
+    }
    },
    {
     "id": "e1a-4",
@@ -18752,7 +19129,10 @@ window.BANK = {
      "a economisi"
     ],
     "a": 0,
-    "e": "Reuse."
+    "e": "*Reuse* = a refolosi.",
+    "g": {
+     "1": "A arunca e *throw away*. *Re-* înseamnă din nou."
+    }
    },
    {
     "id": "e8j-m2",
@@ -18767,7 +19147,10 @@ window.BANK = {
      "a ști"
     ],
     "a": 0,
-    "e": "Charge."
+    "e": "*Charge* = a încărca.",
+    "g": {
+     "3": "A ști e *know*. *Charge* e ce faci cu telefonul seara."
+    }
    },
    {
     "id": "e8j-m3",
@@ -18782,7 +19165,10 @@ window.BANK = {
      "a vinde"
     ],
     "a": 0,
-    "e": "Waste."
+    "e": "*To waste* = a irosi.",
+    "g": {
+     "1": "Ai schimbat perechea: *save* și *waste* sunt opuse. Una păstrează, alta risipește."
+    }
    },
    {
     "id": "e8j-m4",
@@ -18812,7 +19198,10 @@ window.BANK = {
      "Recycle we paper."
     ],
     "a": 0,
-    "e": "Recycle."
+    "e": "Obicei, la prezentul simplu: *We recycle paper.*",
+    "g": {
+     "1": "*-ing* are nevoie de *are*. Un obicei cere prezentul simplu."
+    }
    },
    {
     "id": "e8j-m6",
@@ -18827,7 +19216,10 @@ window.BANK = {
      "a produce energie"
     ],
     "a": 0,
-    "e": "Save."
+    "e": "*Save energy* = a economisi energie.",
+    "g": {
+     "1": "Ai schimbat perechea: *save* și *waste* sunt opuse. Una păstrează, alta risipește."
+    }
    },
    {
     "id": "e8j-1",
@@ -18868,14 +19260,14 @@ window.BANK = {
      "a cumpăra"
     ],
     "a": 0,
-    "e": "Standby."
+    "e": "*Leave on standby* = a lăsa în așteptare."
    },
    {
     "id": "e8j-3",
     "at": "final",
     "sec": "exercitii",
     "t": "mcq",
-    "q": "„They've recorded a new CD. They ___ it next week.” alege altceva: „Don't ___ water.”",
+    "q": "„Turn off the tap! Don't ___ water.”",
     "o": [
      "waste",
      "charge",
@@ -18883,7 +19275,7 @@ window.BANK = {
      "float"
     ],
     "a": 0,
-    "e": "Waste."
+    "e": "*Don't waste water* = nu irosi apa."
    },
    {
     "id": "e8j-4",
@@ -18892,7 +19284,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Recycle” și „reuse” înseamnă același lucru.",
     "a": false,
-    "e": "Nu."
+    "e": "*Reuse* = folosești din nou punga. *Recycle* = se face din ea un material nou.",
+    "g": "Sunt din aceeași familie, dar *reuse* folosește obiectul din nou, iar *recycle* face din el un material nou."
    },
    {
     "id": "e8j-5",
@@ -18907,7 +19300,10 @@ window.BANK = {
      "to save"
     ],
     "a": 0,
-    "e": "Throw away."
+    "e": "Throw away.",
+    "g": {
+     "1": "*Reuse* înseamnă să îl folosești din nou. *Get rid of* înseamnă a scăpa de ceva."
+    }
    },
    {
     "id": "e8j-6",
@@ -18946,7 +19342,10 @@ window.BANK = {
      "melt"
     ],
     "a": 0,
-    "e": "Charge."
+    "e": "*I always charge my phone at night.*",
+    "g": {
+     "1": "*Waste* înseamnă a irosi. Ce faci noaptea cu bateria?"
+    }
    }
   ],
   "unit": "engleza-7-u8"
@@ -18969,7 +19368,10 @@ window.BANK = {
      "ieri"
     ],
     "a": 0,
-    "e": "Ever."
+    "e": "*Ever* = vreodată.",
+    "g": {
+     "1": "Ai schimbat perechea. *Never* începe cu *n*, ca „niciodată”."
+    }
    },
    {
     "id": "e3e-m2",
@@ -18984,7 +19386,10 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "Never."
+    "e": "*Never* = niciodată.",
+    "g": {
+     "1": "Ai schimbat perechea. *Never* începe cu *n*, ca „niciodată”."
+    }
    },
    {
     "id": "e3e-m3",
@@ -18999,7 +19404,11 @@ window.BANK = {
      "often"
     ],
     "a": 0,
-    "e": "Ever."
+    "e": "*Have you ever been on television?*",
+    "g": {
+     "1": "*Never* ar întreba „nu ai fost niciodată?”. Întrebarea obișnuită, „vreodată”, folosește cuvântul fără *n*.",
+     "2": "*Yesterday* cere past simple. Aici ai *have been*."
+    }
    },
    {
     "id": "e3e-m4",
@@ -19014,7 +19423,10 @@ window.BANK = {
      "still"
     ],
     "a": 0,
-    "e": "Never."
+    "e": "*I've never won a prize.*",
+    "g": {
+     "1": "*Ever* e „vreodată” și merge în întrebări. Propoziția e negativă."
+    }
    },
    {
     "id": "e3e-m5",
@@ -19029,7 +19441,7 @@ window.BANK = {
      "o pagină"
     ],
     "a": 0,
-    "e": "Prize."
+    "e": "*A prize* = un premiu."
    },
    {
     "id": "e3e-m6",
@@ -19039,12 +19451,12 @@ window.BANK = {
     "q": "„A snake” înseamnă…",
     "o": [
      "un șarpe",
-     "o păsăre",
+     "o pasăre",
      "un tren",
      "o hartă"
     ],
     "a": 0,
-    "e": "Snake."
+    "e": "*A snake* = un șarpe."
    },
    {
     "id": "e3e-1",
@@ -19079,7 +19491,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Ever” se folosește în întrebări.",
     "a": true,
-    "e": "Da."
+    "e": "*Ever* = vreodată: *Have you ever been to Spain?*"
    },
    {
     "id": "e3e-3",
@@ -19088,7 +19500,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „never” pui „not”.",
     "a": false,
-    "e": "Never e deja negativ."
+    "e": "*Never* e deja negativ: *I've never eaten snake*, fără *not*.",
+    "g": "În română spui „nu am niciodată”, cu două negații. În engleză ajunge una."
    },
    {
     "id": "e3e-4",
@@ -19103,7 +19516,12 @@ window.BANK = {
      "Yes, I do."
     ],
     "a": 0,
-    "e": "Have."
+    "e": "Răspunsul scurt repetă auxiliarul din întrebare: *Have you…? Yes, I have.*",
+    "g": {
+     "1": "Întrebarea începe cu *Have*. Răspunsul scurt repetă același auxiliar.",
+     "3": "Întrebarea începe cu *Have*. Răspunsul scurt repetă același auxiliar.",
+     "2": "*Am* vine din întrebări cu *Are you*. Aici întrebarea începe cu *Have*."
+    }
    },
    {
     "id": "e3e-5",
@@ -19118,7 +19536,10 @@ window.BANK = {
      "You ever have been Spain?"
     ],
     "a": 0,
-    "e": "Corectă."
+    "e": "*Have* + subiect + *ever* + participiu: *Have you ever been to Spain?*",
+    "g": {
+     "1": "*Been* e participiu, iar participiul are nevoie de *have*, nu de *do*."
+    }
    },
    {
     "id": "e3e-6",
@@ -19127,7 +19548,7 @@ window.BANK = {
     "t": "tf",
     "q": "„I've never eaten snake” = n-am mâncat niciodată șarpe.",
     "a": true,
-    "e": "Da."
+    "e": "*Never* = niciodată. În engleză ajunge o singură negație."
    },
    {
     "id": "e3e-7",
@@ -19142,7 +19563,10 @@ window.BANK = {
      "nu se pune"
     ],
     "a": 0,
-    "e": "Ever."
+    "e": "*Have you ever played tennis?* *Ever* stă între subiect și participiu.",
+    "g": {
+     "1": "În română poți pune „vreodată” oriunde. În engleză stă între subiect și participiu."
+    }
    }
   ],
   "unit": "engleza-7-u3"
@@ -19165,7 +19589,10 @@ window.BANK = {
      "poți să…"
     ],
     "a": 0,
-    "e": "Don't have to = nu e nevoie."
+    "e": "Don't have to = nu e nevoie.",
+    "g": {
+     "1": "„E interzis” e *mustn't*. *Don't have to* înseamnă că poți alege."
+    }
    },
    {
     "id": "e7b-m2",
@@ -19180,7 +19607,10 @@ window.BANK = {
      "cu -s"
     ],
     "a": 0,
-    "e": "Should + verb simplu."
+    "e": "Should + verb simplu.",
+    "g": {
+     "1": "*Should* e verb modal, ca *can*. După el nu se pune *to*."
+    }
    },
    {
     "id": "e7b-m3",
@@ -19219,7 +19649,11 @@ window.BANK = {
      "many"
     ],
     "a": 0,
-    "e": "Less sugar."
+    "e": "Zahărul nu se numără, deci *less sugar*. Dulciurile se numără: *fewer sweets*.",
+    "g": {
+     "1": "*Fewer* merge cu lucruri pe care le numeri: *fewer sweets*. Zahărul nu se numără.",
+     "3": "*Many* e tot pentru lucruri numărabile și înseamnă multe."
+    }
    },
    {
     "id": "e7b-m6",
@@ -19234,7 +19668,10 @@ window.BANK = {
      "We decides"
     ],
     "a": 0,
-    "e": "Trecut."
+    "e": "Trecut.",
+    "g": {
+     "1": "*Decide* e la prezent. „Am hotărât” cere trecutul, cu *-d*."
+    }
    },
    {
     "id": "e7b-1",
@@ -19269,7 +19706,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Mustn't” și „don't have to” înseamnă același lucru.",
     "a": false,
-    "e": "Mustn't = interzis."
+    "e": "Mustn't = interzis.",
+    "g": "Seamănă, dar nu sunt la fel: una interzice, cealaltă spune că nu e nevoie."
    },
    {
     "id": "e7b-3",
@@ -19284,7 +19722,7 @@ window.BANK = {
      "a călători"
     ],
     "a": 0,
-    "e": "Go for a walk."
+    "e": "*Go for a walk* = a face o plimbare."
    },
    {
     "id": "e7b-4",
@@ -19338,7 +19776,7 @@ window.BANK = {
      "mâncare"
     ],
     "a": 0,
-    "e": "Regular."
+    "e": "*Regular exercise* = mișcare regulată."
    },
    {
     "id": "e7b-8",
@@ -19376,7 +19814,10 @@ window.BANK = {
      "sau"
     ],
     "a": 0,
-    "e": "Whereas."
+    "e": "*Whereas* = în timp ce.",
+    "g": {
+     "1": "„Pentru că” e *because*. *Whereas* pune două lucruri față în față."
+    }
    },
    {
     "id": "e3f-m2",
@@ -19406,7 +19847,10 @@ window.BANK = {
      "multe"
     ],
     "a": 0,
-    "e": "Both."
+    "e": "*Both* = amândouă.",
+    "g": {
+     "1": "„Niciuna” e *neither*. *Both* le ia pe amândouă."
+    }
    },
    {
     "id": "e3f-m4",
@@ -19421,7 +19865,7 @@ window.BANK = {
      "vechi"
     ],
     "a": 0,
-    "e": "Different."
+    "e": "*Different* = diferit."
    },
    {
     "id": "e3f-m5",
@@ -19486,7 +19930,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un tourist și un traveller sunt identici.",
     "a": false,
-    "e": "Diferă."
+    "e": "Diferă.",
+    "g": "Un *tourist* stă de obicei puțin. Un *traveller* stă mai mult, deci nu sunt identici."
    },
    {
     "id": "e3f-3",
@@ -19510,7 +19955,10 @@ window.BANK = {
      "so"
     ],
     "a": 0,
-    "e": "Whereas."
+    "e": "*A bike has two wheels, whereas a car has four.*",
+    "g": {
+     "1": "*Because* ar da un motiv. Aici compari două vehicule."
+    }
    },
    {
     "id": "e3f-5",
@@ -19549,7 +19997,7 @@ window.BANK = {
      "un bilet"
     ],
     "a": 0,
-    "e": "Holiday."
+    "e": "*A holiday* e o vacanță."
    }
   ],
   "unit": "engleza-7-u3"
@@ -19572,7 +20020,10 @@ window.BANK = {
      "take"
     ],
     "a": 0,
-    "e": "Do homework."
+    "e": "Do homework.",
+    "g": {
+     "1": "În română „faci” teme, dar engleza are două verbe. *Make* e pentru ce creezi: *make a cake*."
+    }
    },
    {
     "id": "e7l-m2",
@@ -19587,7 +20038,7 @@ window.BANK = {
      "a pleca"
     ],
     "a": 0,
-    "e": "Do well."
+    "e": "*Do well* = a o scoate bine."
    },
    {
     "id": "e7l-m3",
@@ -19602,7 +20053,10 @@ window.BANK = {
      "make"
     ],
     "a": 0,
-    "e": "Who does."
+    "e": "*Who does the cleaning?*",
+    "g": {
+     "1": "*Who* se poartă ca *he*: verbul primește terminația de la persoana a III-a."
+    }
    },
    {
     "id": "e7l-m4",
@@ -19617,7 +20071,7 @@ window.BANK = {
      "well"
     ],
     "a": 0,
-    "e": "Cooking."
+    "e": "*Mum has a rest on Sundays and we all do the cooking.*"
    },
    {
     "id": "e7l-m5",
@@ -19632,7 +20086,10 @@ window.BANK = {
      "play"
     ],
     "a": 0,
-    "e": "Make a noise."
+    "e": "Make a noise.",
+    "g": {
+     "1": "*Do* e pentru activități și treburi. Zgomotul „îl creezi”."
+    }
    },
    {
     "id": "e7l-m6",
@@ -19647,7 +20104,10 @@ window.BANK = {
      "take exercise"
     ],
     "a": 0,
-    "e": "Do exercise."
+    "e": "Do exercise.",
+    "g": {
+     "1": "În română „faci” sport. Aici engleza folosește verbul pentru activități."
+    }
    },
    {
     "id": "e7l-1",
@@ -19682,7 +20142,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Make homework” este corectă.",
     "a": false,
-    "e": "Do homework."
+    "e": "Do homework.",
+    "g": "În română „faci” teme, dar engleza folosește aici *do*. *Make* e pentru ce creezi."
    },
    {
     "id": "e7l-3",
@@ -19697,7 +20158,10 @@ window.BANK = {
      "Is"
     ],
     "a": 0,
-    "e": "Are you doing."
+    "e": "*Are you doing OK with your schoolwork?*",
+    "g": {
+     "1": "Ai văzut *you* și ai pus *do*. Dar verbul e *doing*, cu *-ing*, deci cere *be*."
+    }
    },
    {
     "id": "e7l-4",
@@ -19712,7 +20176,10 @@ window.BANK = {
      "play"
     ],
     "a": 0,
-    "e": "Do your homework."
+    "e": "*Where do you do your homework?*",
+    "g": {
+     "1": "În română „faci” teme, dar engleza are două verbe. *Make* e pentru ce creezi: *make a cake*."
+    }
    },
    {
     "id": "e7l-5",
@@ -19722,12 +20189,12 @@ window.BANK = {
     "q": "„She's doing OK” înseamnă…",
     "o": [
      "o duce bine",
-     "face un prăjitură",
+     "face o prăjitură",
      "pleacă",
      "mănâncă"
     ],
     "a": 0,
-    "e": "OK."
+    "e": "*She's doing OK* = o duce bine."
    },
    {
     "id": "e7l-6",
@@ -19742,7 +20209,10 @@ window.BANK = {
      "a face tema"
     ],
     "a": 0,
-    "e": "Face."
+    "e": "*Make a face* = a face grimase.",
+    "g": {
+     "1": "Curat nu apare. *Face* înseamnă față, deci e ceva ce faci cu ea."
+    }
    },
    {
     "id": "e7l-7",
@@ -19766,7 +20236,7 @@ window.BANK = {
      "a face o grimasă"
     ],
     "a": 0,
-    "e": "Exercise."
+    "e": "*Do a lot of exercise* = a face mult sport."
    }
   ],
   "unit": "engleza-7-u7"
@@ -19789,7 +20259,7 @@ window.BANK = {
      "vorbește"
     ],
     "a": 0,
-    "e": "Looks like."
+    "e": "*Looks like* = arată ca."
    },
    {
     "id": "e1k-m2",
@@ -19804,7 +20274,10 @@ window.BANK = {
      "e pește"
     ],
     "a": 0,
-    "e": "Tastes."
+    "e": "*Tastes like fish* = are gust de pește.",
+    "g": {
+     "1": "A mirosi e *smell*. *Taste* ține de gust."
+    }
    },
    {
     "id": "e1k-m3",
@@ -19819,7 +20292,7 @@ window.BANK = {
      "Jim a plecat"
     ],
     "a": 0,
-    "e": "Sounds."
+    "e": "*Sounds like Jim* = sună ca Jim."
    },
    {
     "id": "e1k-m4",
@@ -19849,7 +20322,11 @@ window.BANK = {
      "is look"
     ],
     "a": 0,
-    "e": "Looks like."
+    "e": "*It looks like a dog.*",
+    "g": {
+     "1": "*Taste* e pentru gust. Animalul îl vezi.",
+     "2": "*Sounds* e pentru ce auzi, iar *like* lipsește."
+    }
    },
    {
     "id": "e1k-m6",
@@ -19864,7 +20341,10 @@ window.BANK = {
      "smells"
     ],
     "a": 0,
-    "e": "Sounds."
+    "e": "*It sounds like Jim.*",
+    "g": {
+     "1": "*Looks like* e pentru ce vezi. *Someone's talking*: îl auzi."
+    }
    },
    {
     "id": "e1k-1",
@@ -19899,7 +20379,8 @@ window.BANK = {
     "t": "tf",
     "q": "„It looks like a dog” înseamnă că e sigur un câine.",
     "a": false,
-    "e": "Doar seamănă."
+    "e": "*Looks like* = seamănă cu. Poate fi și un lup.",
+    "g": "*Looks like* arată doar asemănarea. Poate fi și un lup."
    },
    {
     "id": "e1k-3",
@@ -19914,7 +20395,10 @@ window.BANK = {
      "likes"
     ],
     "a": 0,
-    "e": "Like."
+    "e": "*I'm like you.*",
+    "g": {
+     "1": "*Alike* stă la sfârșit: *We are alike*. Înainte de *you* se folosește altă formă."
+    }
    },
    {
     "id": "e1k-4",
@@ -19929,7 +20413,10 @@ window.BANK = {
      "liking"
     ],
     "a": 0,
-    "e": "Like."
+    "e": "*He's just like his sister.*",
+    "g": {
+     "1": "*As* arată rolul: *He works as a teacher*. Pentru asemănare e alt cuvânt."
+    }
    },
    {
     "id": "e1k-5",
@@ -19938,7 +20425,7 @@ window.BANK = {
     "t": "tf",
     "q": "Like poate fi și prepoziție (ca).",
     "a": true,
-    "e": "Da."
+    "e": "*He's like his dad* = e ca tatăl lui. Ca verb, *like* înseamnă a plăcea."
    },
    {
     "id": "e1k-6",
@@ -19953,7 +20440,10 @@ window.BANK = {
      "smells like"
     ],
     "a": 0,
-    "e": "Sounds like."
+    "e": "*That sounds like a great idea.*",
+    "g": {
+     "1": "*Looks like* e pentru ce vezi. Ideea ai auzit-o."
+    }
    },
    {
     "id": "e1k-7",
@@ -19968,7 +20458,10 @@ window.BANK = {
      "It tasting fish."
     ],
     "a": 0,
-    "e": "Like."
+    "e": "Verbul de simț + *like*: *tastes like fish*, *smells like coffee*.",
+    "g": {
+     "1": "În română „ca” poate fi și *as*, și *like*. Pentru asemănare, engleza alege unul singur."
+    }
    }
   ],
   "unit": "engleza-7-u1"
@@ -19991,7 +20484,7 @@ window.BANK = {
      "greu"
     ],
     "a": 0,
-    "e": "Boring."
+    "e": "*Boring* = plictisitor."
    },
    {
     "id": "e2e-m2",
@@ -20006,7 +20499,10 @@ window.BANK = {
      "lent"
     ],
     "a": 0,
-    "e": "Exciting."
+    "e": "*Exciting* = palpitant.",
+    "g": {
+     "1": "*Exciting* e chiar opusul lui *boring*."
+    }
    },
    {
     "id": "e2e-m3",
@@ -20036,7 +20532,10 @@ window.BANK = {
      "so"
     ],
     "a": 0,
-    "e": "Because."
+    "e": "*Because* introduce motivul: *I like it because it's fun.*",
+    "g": {
+     "3": "*So* introduce urmarea. Motivul are alt cuvânt."
+    }
    },
    {
     "id": "e2e-m5",
@@ -20051,7 +20550,7 @@ window.BANK = {
      "great"
     ],
     "a": 0,
-    "e": "Boring."
+    "e": "*I don't like running because it's boring.*"
    },
    {
     "id": "e2e-m6",
@@ -20066,7 +20565,7 @@ window.BANK = {
      "cât e ora?"
     ],
     "a": 0,
-    "e": "Dar tu?"
+    "e": "*What about you?* = dar tu?"
    },
    {
     "id": "e2e-1",
@@ -20140,7 +20639,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I am boring” înseamnă „sunt plictisit”.",
     "a": false,
-    "e": "Bored."
+    "e": "„Sunt plictisit” e *I am bored*. *I am boring* înseamnă „sunt plictisitor”.",
+    "g": "*Boring* spune cum ești pentru alții: plictisitor. Cum te simți se termină în *-ed*."
    },
    {
     "id": "e2e-6",
@@ -20193,7 +20693,7 @@ window.BANK = {
      "plictiseală"
     ],
     "a": 0,
-    "e": "Optimism."
+    "e": "*Looking forward to* exprimă optimism."
    },
    {
     "id": "e10h-m2",
@@ -20208,7 +20708,10 @@ window.BANK = {
      "mândru"
     ],
     "a": 0,
-    "e": "Apprehensive."
+    "e": "*Apprehensive* = neliniștit.",
+    "g": {
+     "1": "Vesel e *cheerful*. *Apprehensive* apare când te temi puțin de ce urmează."
+    }
    },
    {
     "id": "e10h-m3",
@@ -20223,7 +20726,7 @@ window.BANK = {
      "somn"
     ],
     "a": 0,
-    "e": "Worry."
+    "e": "*A bad feeling about it* exprimă îngrijorare."
    },
    {
     "id": "e10h-m4",
@@ -20238,7 +20741,7 @@ window.BANK = {
      "un test"
     ],
     "a": 0,
-    "e": "Nightmare."
+    "e": "*A nightmare* = un coșmar."
    },
    {
     "id": "e10h-m5",
@@ -20318,7 +20821,11 @@ window.BANK = {
      "I'm forward seeing you."
     ],
     "a": 0,
-    "e": "-ing."
+    "e": "*Look forward to* + *-ing*. Aici *to* e prepoziție.",
+    "g": {
+     "1": "Pare că *to* cere verbul simplu. Aici *to* e prepoziție, deci urmează *-ing*.",
+     "2": "Lipsesc *to* și *-ing*. Expresia întreagă este *look forward to* + *-ing*."
+    }
    },
    {
     "id": "e10h-4",
@@ -20357,7 +20864,7 @@ window.BANK = {
      "vesel"
     ],
     "a": 0,
-    "e": "Worked up."
+    "e": "*Worked up* = agitat."
    },
    {
     "id": "e10h-7",
@@ -20387,6 +20894,9 @@ window.BANK = {
     "at": "lume",
     "sec": "lume",
     "t": "mcq",
+    "g": {
+     "1": "1 iunie e ziua din România. ONU a ales o zi de toamnă."
+    },
     "q": "Ziua Internațională a Copilului (ONU) se sărbătorește pe…",
     "o": [
      "20 noiembrie",
@@ -20402,6 +20912,9 @@ window.BANK = {
     "at": "lume",
     "sec": "lume",
     "t": "mcq",
+    "g": {
+     "1": "20 noiembrie e ziua ONU. În România, ziua cade la început de vară."
+    },
     "q": "În România, Ziua Copilului este…",
     "o": [
      "1 iunie",
@@ -20432,6 +20945,9 @@ window.BANK = {
     "at": "tari",
     "sec": "tari",
     "t": "mcq",
+    "g": {
+     "1": "Gandhi e mai cunoscut, dar ziua e a primului prim-ministru al Indiei."
+    },
     "q": "În India, Ziua Copilului este în ziua de naștere a lui…",
     "o": [
      "Jawaharlal Nehru",
@@ -20571,7 +21087,7 @@ window.BANK = {
      "un joc"
     ],
     "a": 0,
-    "e": "UNICEF este o organizație."
+    "e": "*An organisation* este un grup de oameni cu un scop. UNICEF este o organizație."
    },
    {
     "id": "ef5-7",
@@ -20610,6 +21126,10 @@ window.BANK = {
     "at": "istorie",
     "sec": "istorie",
     "t": "mcq",
+    "g": {
+     "1": "Apostroful după *s* înseamnă mai multe mame. Jarvis voia să te gândești doar la a ta.",
+     "3": "Lipsește apostroful, deci nu se vede a cui e ziua."
+    },
     "q": "Anna Jarvis voia ca ziua să fie scrisă…",
     "o": [
      "Mother’s Day (o singură mamă)",
@@ -20625,6 +21145,9 @@ window.BANK = {
     "at": "romania",
     "sec": "romania",
     "t": "mcq",
+    "g": {
+     "1": "8 martie e Ziua Femeii. Ziua Mamei are, din 2010, altă dată, în mai."
+    },
     "q": "În România, Ziua Mamei se sărbătorește…",
     "o": [
      "prima duminică din mai",
@@ -20640,6 +21163,9 @@ window.BANK = {
     "at": "romania",
     "sec": "romania",
     "t": "mcq",
+    "g": {
+     "1": "Prima duminică din mai e a mamelor. Tații vin imediat după."
+    },
     "q": "Ziua Tatălui în România este…",
     "o": [
      "a doua duminică din mai",
@@ -20670,6 +21196,9 @@ window.BANK = {
     "at": "cuvinte",
     "sec": "cuvinte",
     "t": "mcq",
+    "g": {
+     "1": "A pierde bani e *make a loss*. *Profit* seamănă cu cuvântul din română."
+    },
     "q": "„To make a profit” înseamnă…",
     "o": [
      "a câștiga bani",
@@ -20741,6 +21270,7 @@ window.BANK = {
     "at": "final",
     "sec": "azi",
     "t": "tf",
+    "g": "Ambele sunt duminici din mai, dar nu aceleași: una e prima, cealaltă a doua.",
     "q": "SUA și România sărbătoresc Ziua Mamei exact în aceeași zi a lunii mai.",
     "a": false,
     "e": "SUA: a doua duminică din mai; România: prima."
@@ -20782,6 +21312,9 @@ window.BANK = {
     "at": "istorie",
     "sec": "istorie",
     "t": "mcq",
+    "g": {
+     "1": "Romanii lui Caesar au mutat începutul anului în ianuarie. Martie e mai vechi."
+    },
     "q": "Cine sărbătorea Anul Nou în martie, la începutul plantatului?",
     "o": [
      "babilonienii",
@@ -20797,6 +21330,9 @@ window.BANK = {
     "at": "istorie",
     "sec": "istorie",
     "t": "mcq",
+    "g": {
+     "1": "Martie era începutul vechi al anului. Caesar l-a mutat."
+    },
     "q": "Calendarul iulian a fixat începutul anului pe…",
     "o": [
      "1 ianuarie",
@@ -20814,7 +21350,7 @@ window.BANK = {
     "t": "mcq",
     "q": "În Spania, la miezul nopții, oamenii mănâncă…",
     "o": [
-     "douăsprezece struguri",
+     "douăsprezece boabe de strugure",
      "douăsprezece nuci",
      "o lămâie",
      "un măr"
@@ -20827,6 +21363,9 @@ window.BANK = {
     "at": "traditii",
     "sec": "traditii",
     "t": "mcq",
+    "g": {
+     "1": "12 sunt bătăile ceasului din Spania. În Japonia sunt mult mai multe."
+    },
     "q": "Clopotele templelor din Japonia sună de…",
     "o": [
      "108 ori",
@@ -20857,6 +21396,9 @@ window.BANK = {
     "at": "cuvinte",
     "sec": "cuvinte",
     "t": "mcq",
+    "g": {
+     "1": "Nu sunt bani. *Down* arată că numeri în jos: 10, 9, 8…"
+    },
     "q": "„To count down” înseamnă…",
     "o": [
      "a număra invers până la zero",
@@ -20898,6 +21440,10 @@ window.BANK = {
     "at": "final",
     "sec": "istorie",
     "t": "mcq",
+    "g": {
+     "1": "Așa scrie manualul, dar Caesar a murit în 44 î.Hr. Deci anul e înainte de Hristos.",
+     "2": "1582 e calendarul gregorian, cel de azi. Întrebarea e despre cel iulian."
+    },
     "q": "Anul în care a început calendarul iulian (propus de Caesar) este…",
     "o": [
      "46 î.Hr. (în vigoare din 45 î.Hr.)",
@@ -20943,6 +21489,9 @@ window.BANK = {
     "at": "final",
     "sec": "cuvinte",
     "t": "mcq",
+    "g": {
+     "1": "*Ancient* seamănă cu „antic”, deci e departe de modern."
+    },
     "q": "„Ancient” înseamnă…",
     "o": [
      "străvechi",
@@ -20967,6 +21516,7 @@ window.BANK = {
     "at": "final",
     "sec": "azi",
     "t": "tf",
+    "g": "Pe Howland nu locuiește nimeni. E doar una dintre ultimele zone unde se schimbă anul.",
     "q": "Howland Island (la care se referă manualul) este locuită.",
     "a": false,
     "e": "Howland este nelocuită; ultimii oameni sunt în zone ca Samoa Americană."
@@ -20992,7 +21542,10 @@ window.BANK = {
      "-ing"
     ],
     "a": 0,
-    "e": "If + present."
+    "e": "După *if* se pune prezentul simplu, deși vorbești despre viitor: *If it rains…*",
+    "g": {
+     "1": "În română spui „dacă va ploua”. În engleză, după *if* se pune prezentul, iar *will* stă în cealaltă parte."
+    }
    },
    {
     "id": "e7g-m2",
@@ -21007,7 +21560,10 @@ window.BANK = {
      "-ing"
     ],
     "a": 0,
-    "e": "Will + verb."
+    "e": "Rezultatul e la viitor: *If it rains, we'll stay home.*",
+    "g": {
+     "1": "*If* e în condiție. Întrebarea e despre rezultat."
+    }
    },
    {
     "id": "e7g-m3",
@@ -21022,7 +21578,11 @@ window.BANK = {
      "giving"
     ],
     "a": 0,
-    "e": "Present."
+    "e": "*If Kate gives me some help, I'll finish.*",
+    "g": {
+     "1": "În română spui „dacă va…”. În engleză, după *if* se pune prezentul, nu *will*.",
+     "2": "*Gave* e trecut. *I'll finish* arată că vorbim despre viitor."
+    }
    },
    {
     "id": "e7g-m4",
@@ -21037,7 +21597,11 @@ window.BANK = {
      "aren't"
     ],
     "a": 0,
-    "e": "Won't meet."
+    "e": "*You won't meet anyone if you don't go out.*",
+    "g": {
+     "1": "Fără să ieși, nu cunoști pe nimeni. Propoziția are nevoie de o negație.",
+     "2": "*Don't* e în condiție. Rezultatul e la viitor."
+    }
    },
    {
     "id": "e7g-m5",
@@ -21052,7 +21616,10 @@ window.BANK = {
      "It will rain, if we stay."
     ],
     "a": 0,
-    "e": "If + present."
+    "e": "*Will* se mută din partea cu *if* în cealaltă: *If it rains, we will stay home.*",
+    "g": {
+     "1": "*Rain* are nevoie de *-s*, iar rezultatul de *will*."
+    }
    },
    {
     "id": "e7g-m6",
@@ -21061,7 +21628,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „if” se folosește „will”.",
     "a": false,
-    "e": "Prezent."
+    "e": "*Will* nu stă lângă *if*: *If it rains, we'll stay home.*",
+    "g": "În română spui „dacă va…”. În engleză, după *if* se pune prezentul, nu *will*."
    },
    {
     "id": "e7g-1",
@@ -21102,7 +21670,10 @@ window.BANK = {
      "If you will fall, hurt."
     ],
     "a": 0,
-    "e": "Inversare."
+    "e": "Partea cu *if* poate veni a doua, fără virgulă: *You'll hurt yourself if you fall.*",
+    "g": {
+     "1": "Ai pus *will* lângă *if*. Locul lui e în cealaltă parte."
+    }
    },
    {
     "id": "e7g-3",
@@ -21117,7 +21688,11 @@ window.BANK = {
      "was"
     ],
     "a": 0,
-    "e": "Will be."
+    "e": "*Susan will be angry if she hears about this.*",
+    "g": {
+     "1": "*Is* și *be* sunt același verb. Rezultatul cere viitorul.",
+     "2": "*Be* nu stă singur aici. Lipsește cuvântul care face viitorul."
+    }
    },
    {
     "id": "e7g-4",
@@ -21132,7 +21707,10 @@ window.BANK = {
      "came"
     ],
     "a": 0,
-    "e": "Will come."
+    "e": "*I'll come to your party if my mum says I can.* Will come.",
+    "g": {
+     "1": "Ai schimbat ordinea. *Will* vine înaintea verbului."
+    }
    },
    {
     "id": "e7g-5",
@@ -21147,7 +21725,10 @@ window.BANK = {
      "but"
     ],
     "a": 0,
-    "e": "When = sigur."
+    "e": "When = sigur.",
+    "g": {
+     "1": "*If* înseamnă că poate nu se întâmplă. Pentru ceva sigur e alt cuvânt."
+    }
    },
    {
     "id": "e7g-6",
@@ -21171,7 +21752,12 @@ window.BANK = {
      "If he comed"
     ],
     "a": 0,
-    "e": "Prezent."
+    "e": "În română e viitor, în engleză prezent: *If he comes, I'll be happy.*",
+    "g": {
+     "1": "În română spui „dacă va…”. În engleză, după *if* se pune prezentul, nu *will*.",
+     "2": "*He* cere *-s* la prezent.",
+     "3": "Trecutul lui *come* e *came*, iar aici vorbim despre viitor."
+    }
    },
    {
     "id": "e7g-8",
@@ -21186,7 +21772,10 @@ window.BANK = {
      "will now"
     ],
     "a": 0,
-    "e": "Will not."
+    "e": "*Won't* = will not.",
+    "g": {
+     "1": "„Would not” se scurtează *wouldn't*. *Won't* e neregulat, dar vine din alt cuvânt."
+    }
    }
   ],
   "unit": "engleza-7-u7"
@@ -21239,7 +21828,11 @@ window.BANK = {
      "She should practising."
     ],
     "a": 0,
-    "e": "Should + verb simplu."
+    "e": "După *should* verbul e simplu, fără *to* și fără *-s*.",
+    "g": {
+     "1": "În română spui „ar trebui să exersezi”. După *should* nu se pune *to*.",
+     "2": "Verbele modale nu primesc *-s*, nici la *she*."
+    }
    },
    {
     "id": "e6d-m4",
@@ -21254,7 +21847,11 @@ window.BANK = {
      "enters"
     ],
     "a": 0,
-    "e": "How about + -ing."
+    "e": "*How about entering a competition?* How about + -ing.",
+    "g": {
+     "1": "După *How about* verbul se poartă ca un substantiv: primește *-ing*.",
+     "2": "După *How about* verbul se poartă ca un substantiv: primește *-ing*."
+    }
    },
    {
     "id": "e6d-m5",
@@ -21263,7 +21860,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „Why don't you” verbul primește „to”.",
     "a": false,
-    "e": "Why don't you practise?"
+    "e": "*Why don't you* + verbul simplu: *Why don't you practise?*",
+    "g": "*Why don't you* e urmat direct de verbul simplu, ca orice întrebare cu *don't*."
    },
    {
     "id": "e6d-m6",
@@ -21334,7 +21932,10 @@ window.BANK = {
      "David joins a club."
     ],
     "a": 0,
-    "e": "Should + join."
+    "e": "*Should* + verb dă un sfat: *David should join a football club.*",
+    "g": {
+     "1": "*Shouldn't* îl sfătuiește să nu exerseze. Un viitor fotbalist are nevoie de contrariu."
+    }
    },
    {
     "id": "e6d-4",
@@ -21349,7 +21950,11 @@ window.BANK = {
      "Who"
     ],
     "a": 0,
-    "e": "Why don't you…?"
+    "e": "*Why don't you ask your teacher?*",
+    "g": {
+     "2": "*How* merge cu *about*: *How about asking?* Înainte de *don't you* e alt cuvânt.",
+     "1": "*What don't you ask* ar întreba „ce nu întrebi?”. Aici faci o propunere."
+    }
    },
    {
     "id": "e6d-5",
@@ -21373,7 +21978,10 @@ window.BANK = {
      "Asking him."
     ],
     "a": 0,
-    "e": "Let's + verb."
+    "e": "*Let's* = hai să: include și pe cel care vorbește.",
+    "g": {
+     "1": "*You ask him* îl trimite pe el. Pentru amândoi începi cu „hai să”."
+    }
    },
    {
     "id": "e6d-7",
@@ -21426,7 +22034,11 @@ window.BANK = {
      "do"
     ],
     "a": 1,
-    "e": "She → has + participiu."
+    "e": "*She has lived here for years.* She → has + participiu.",
+    "g": {
+     "0": "*Have* merge cu *I*, *you*, *we*, *they*. *She* cere altă formă.",
+     "2": "*Is lived* nu există. Present perfect se face cu *have* sau *has*."
+    }
    },
    {
     "id": "e4b-m2",
@@ -21441,7 +22053,12 @@ window.BANK = {
      "writen"
     ],
     "a": 2,
-    "e": "write – wrote – written."
+    "e": "*Write – wrote – written*. Participiul e a treia formă.",
+    "g": {
+     "0": "*Wrote* e a doua formă, trecutul. Participiul e a treia.",
+     "1": "*Write* e neregulat, deci nu primește *-ed*.",
+     "3": "Mai lipsește o literă: *t* se dublează."
+    }
    },
    {
     "id": "e4b-m3",
@@ -21456,7 +22073,11 @@ window.BANK = {
      "at"
     ],
     "a": 0,
-    "e": "Five years = durată: for."
+    "e": "*I have known her for five years.* Five years = durată: for.",
+    "g": {
+     "1": "*Since* cere momentul de început. *Five years* e o durată.",
+     "2": "În română spui „de cinci ani”, dar *from* nu arată durata."
+    }
    },
    {
     "id": "e4b-m4",
@@ -21471,7 +22092,11 @@ window.BANK = {
      "in"
     ],
     "a": 1,
-    "e": "2019 = moment de început: since."
+    "e": "*We have lived here since 2019.* 2019 = moment de început: since.",
+    "g": {
+     "0": "*For* cere o durată, ca *five years*. 2019 e un moment.",
+     "3": "*In 2019* ar cere past simple. *Have lived* ține până acum."
+    }
    },
    {
     "id": "e4b-m5",
@@ -21486,7 +22111,11 @@ window.BANK = {
      "I have saw him yesterday."
     ],
     "a": 1,
-    "e": "Moment terminat (yesterday): past simple."
+    "e": "Moment terminat (yesterday): past simple.",
+    "g": {
+     "0": "*Yesterday* e un moment terminat, iar present perfect nu primește astfel de momente.",
+     "3": "*Saw* nu merge după *have*, iar *yesterday* cere alt timp."
+    }
    },
    {
     "id": "e4b-m6",
@@ -21495,7 +22124,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I live here for three years” este corect în engleză.",
     "a": false,
-    "e": "Corect: I have lived here for three years."
+    "e": "Corect: I have lived here for three years.",
+    "g": "În română spui „locuiesc de trei ani”, la prezent. În engleză, ce a început în trecut și continuă cere present perfect."
    },
    {
     "id": "e4b-1",
@@ -21536,7 +22166,11 @@ window.BANK = {
      "don't wrote"
     ],
     "a": 0,
-    "e": "They + haven't + written."
+    "e": "*They haven't written to us for months.* They + haven't + written.",
+    "g": {
+     "1": "*Hasn't* merge cu *he*, *she*, *it*. *They* e plural.",
+     "2": "*Written* e participiu și are nevoie de *have*, nu de *did*."
+    }
    },
    {
     "id": "e4b-3",
@@ -21551,7 +22185,10 @@ window.BANK = {
      "of"
     ],
     "a": 1,
-    "e": "A long time = durată."
+    "e": "*He has lived in this town for a long time.* A long time = durată.",
+    "g": {
+     "0": "*Since* cere momentul de început. *A long time* e o durată."
+    }
    },
    {
     "id": "e4b-4",
@@ -21566,7 +22203,10 @@ window.BANK = {
      "while"
     ],
     "a": 2,
-    "e": "I was ten = moment: since."
+    "e": "*I have had this camera since I was ten.* I was ten = moment: since.",
+    "g": {
+     "0": "*For* cere o durată. *I was ten* arată un moment."
+    }
    },
    {
     "id": "e4b-5",
@@ -21590,7 +22230,12 @@ window.BANK = {
      "I am knowing him since two years."
     ],
     "a": 1,
-    "e": "Present perfect + for."
+    "e": "În română e prezent, în engleză present perfect: *I have known him for two years.*",
+    "g": {
+     "0": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere present perfect.",
+     "3": "*Know* nu se folosește cu *-ing*, iar *two years* e o durată, deci nu merge cu *since*.",
+     "2": "*Knew* înseamnă că nu-l mai cunoști. Prietenia continuă."
+    }
    },
    {
     "id": "e4b-7",
@@ -21599,7 +22244,8 @@ window.BANK = {
     "t": "tf",
     "q": "„She’s lived here for years” = „She has lived here for years”.",
     "a": true,
-    "e": "’s = has după care urmează participiu."
+    "e": "’s = has după care urmează participiu.",
+    "g": "*'s* poate fi și *is*. Aici urmează un participiu, *lived*, deci e *has*."
    },
    {
     "id": "e4b-8",
@@ -21608,7 +22254,11 @@ window.BANK = {
     "t": "num",
     "q": "Locuiești aici din 2019 și acum e 2024. Câți ani completezi în „I have lived here for ___ years”?",
     "a": 5,
-    "e": "2024 − 2019 = 5 ani; din 2019 → since 2019, iar durata = for five years."
+    "e": "2024 − 2019 = 5 ani; din 2019 → since 2019, iar durata = for five years.",
+    "g": {
+     "6": "Ai numărat și primul an întreg. De la 2019 la 2024, scade.",
+     "2019": "2019 e momentul de început și merge cu *since*. *For* cere câți ani au trecut."
+    }
    }
   ],
   "unit": "engleza-7-u4"
@@ -21691,7 +22341,10 @@ window.BANK = {
      "I don't think so."
     ],
     "a": 0,
-    "e": "Acord."
+    "e": "Acord.",
+    "g": {
+     "1": "*No way* e un refuz categoric."
+    }
    },
    {
     "id": "e9o-m6",
@@ -21706,7 +22359,10 @@ window.BANK = {
      "You're right."
     ],
     "a": 0,
-    "e": "Dezacord politicos."
+    "e": "Dezacord politicos.",
+    "g": {
+     "1": "*Absolutely* arată acordul total."
+    }
    },
    {
     "id": "e9o-1",
@@ -21780,7 +22436,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I am agree” este corect.",
     "a": false,
-    "e": "I agree."
+    "e": "*Agree* e verb, deci nu are nevoie de *am*: *I agree with you.*",
+    "g": "În română spui „sunt de acord”. În engleză *agree* e verb, deci nu are nevoie de *am*."
    },
    {
     "id": "e9o-6",
@@ -21795,7 +22452,10 @@ window.BANK = {
      "nu știu"
     ],
     "a": 0,
-    "e": "Acord total."
+    "e": "*I couldn't agree with you more* = sunt total de acord.",
+    "g": {
+     "1": "Ai citit *couldn't agree* ca pe un refuz. *More* schimbă sensul: nu se poate mai mult de atât."
+    }
    },
    {
     "id": "e9o-7",
@@ -21827,7 +22487,7 @@ window.BANK = {
      "-ing"
     ],
     "a": 0,
-    "e": "Will."
+    "e": "Predicția spune ce crezi că va fi: *People will be taller.*"
    },
    {
     "id": "e7z-m2",
@@ -21842,7 +22502,11 @@ window.BANK = {
      "If rain, stay."
     ],
     "a": 0,
-    "e": "If + present, will."
+    "e": "*If* + prezent, apoi *will* în cealaltă parte: *If it rains, we'll stay.*",
+    "g": {
+     "2": "Ai pus *will* lângă *if*. Locul lui e în cealaltă parte.",
+     "1": "Aici ambele verbe sunt la trecut. Prima condițională vorbește despre viitor."
+    }
    },
    {
     "id": "e7z-m3",
@@ -21857,7 +22521,10 @@ window.BANK = {
      "so that"
     ],
     "a": 0,
-    "e": "As soon as."
+    "e": "As soon as.",
+    "g": {
+     "1": "„Cât timp” e *as long as*. *Soon* înseamnă curând."
+    }
    },
    {
     "id": "e7z-m4",
@@ -21866,7 +22533,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „when” (viitor) folosim prezent.",
     "a": true,
-    "e": "Da."
+    "e": "După *when* despre viitor se pune prezentul: *When I get home, I'll phone you.*",
+    "g": "În română e viitor: „când voi ajunge”. În engleză, după *when* se pune prezentul."
    },
    {
     "id": "e7z-m5",
@@ -21881,7 +22549,10 @@ window.BANK = {
      "Because"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*Unless you help me, I'll never finish.*",
+    "g": {
+     "1": "*If you help me* ar aduce rezultatul bun. Aici urmează *I'll never finish*."
+    }
    },
    {
     "id": "e7z-m6",
@@ -21896,7 +22567,7 @@ window.BANK = {
      "neck ache"
     ],
     "a": 0,
-    "e": "Back."
+    "e": "*I always sleep on my back.*"
    },
    {
     "id": "e7z-1",
@@ -21937,7 +22608,11 @@ window.BANK = {
      "a cake"
     ],
     "a": 0,
-    "e": "Do homework."
+    "e": "*Do* merge cu activități și treburi: *do homework*. *A noise*, *a face*, *a cake* merg cu *make*.",
+    "g": {
+     "1": "Lucrurile pe care le creezi merg cu *make*. *Do* e pentru activități și treburi.",
+     "3": "Lucrurile pe care le creezi merg cu *make*. *Do* e pentru activități și treburi."
+    }
    },
    {
     "id": "e7z-3",
@@ -21952,7 +22627,10 @@ window.BANK = {
      "willn't"
     ],
     "a": 0,
-    "e": "Might not."
+    "e": "*It might not rain tonight.*",
+    "g": {
+     "1": "*Might* e verb modal: negația se pune direct după el, fără *do*."
+    }
    },
    {
     "id": "e7z-4",
@@ -21967,7 +22645,7 @@ window.BANK = {
      "tonight"
     ],
     "a": 0,
-    "e": "Might + verb simplu."
+    "e": "*Might* e verb modal, deci *to* e în plus: *We might go out tonight.*"
    },
    {
     "id": "e7z-5",
@@ -21991,7 +22669,7 @@ window.BANK = {
     "t": "tf",
     "q": "Past continuous descrie fundalul într-o poveste.",
     "a": true,
-    "e": "Da."
+    "e": "Arată ce se petrecea: *It was raining when we left.*"
    },
    {
     "id": "e7z-7",
@@ -22006,7 +22684,10 @@ window.BANK = {
      "getting"
     ],
     "a": 0,
-    "e": "Prezent."
+    "e": "*As soon as I get home, I'll phone you.*",
+    "g": {
+     "1": "În română spui „când voi ajunge”. După *as soon as*, engleza folosește prezentul."
+    }
    },
    {
     "id": "e7z-8",
@@ -22059,7 +22740,11 @@ window.BANK = {
      "footes"
     ],
     "a": 0,
-    "e": "Plural neregulat."
+    "e": "Se schimbă vocala: *foot – feet*, ca *tooth – teeth*.",
+    "g": {
+     "1": "*Foot* e neregulat: nu primește *-s*, ci schimbă vocala din mijloc.",
+     "2": "Ai schimbat vocala, dar ai mai pus și *-s*. Ajunge schimbarea vocalei."
+    }
    },
    {
     "id": "e7a-m3",
@@ -22083,7 +22768,8 @@ window.BANK = {
     "t": "tf",
     "q": "Textul spune că mușchii vor deveni mai puternici.",
     "a": false,
-    "e": "Mai slabi: nu facem muncă fizică."
+    "e": "Mai slabi: nu facem muncă fizică.",
+    "g": "Dacă facem mai puțină muncă fizică, mușchii nu au cum să devină mai puternici."
    },
    {
     "id": "e7a-m5",
@@ -22154,7 +22840,10 @@ window.BANK = {
      "gât"
     ],
     "a": 0,
-    "e": "Hair."
+    "e": "Hair.",
+    "g": {
+     "1": "Mâna e *hand*. Seamănă la început, dar se termină altfel."
+    }
    },
    {
     "id": "e7a-3",
@@ -22193,7 +22882,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Our fingers will get longer” e o predicție.",
     "a": true,
-    "e": "Will + verb."
+    "e": "*Will* + verb spune cum credem că va fi."
    },
    {
     "id": "e7a-6",
@@ -22255,7 +22944,11 @@ window.BANK = {
      "am going"
     ],
     "a": 0,
-    "e": "Will be doing."
+    "e": "*Will be* + *-ing*: *I'll be sitting*. Arată o acțiune în desfășurare la un moment din viitor.",
+    "g": {
+     "1": "Lipsește *be*. Forma cu *-ing* are mereu nevoie de el.",
+     "3": "*Am going* e prezentul. Pentru viitor începi cu *will*."
+    }
    },
    {
     "id": "e10f-m2",
@@ -22285,7 +22978,10 @@ window.BANK = {
      "sit"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "*This time tomorrow I will be sitting on a train.* Continuu.",
+    "g": {
+     "1": "*Will sit* spune doar că se va întâmpla. *This time tomorrow* cere o acțiune în plină desfășurare."
+    }
    },
    {
     "id": "e10f-m4",
@@ -22300,7 +22996,12 @@ window.BANK = {
      "isn't"
     ],
     "a": 0,
-    "e": "Won't be."
+    "e": "*Will not* se scurtează *won't*: *She won't be working*.",
+    "g": {
+     "1": "Cuvintele sunt bune, ordinea nu. *Not* vine după *will*, iar scurt devine altceva.",
+     "2": "Urmează *be working*, deci auxiliarul e cel de viitor, nu cel de prezent.",
+     "3": "Urmează *be working*, deci auxiliarul e cel de viitor, nu cel de prezent."
+    }
    },
    {
     "id": "e10f-m5",
@@ -22315,7 +23016,10 @@ window.BANK = {
      "sleeps"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "*Don't call at 10. I'll be sleeping.* Continuu.",
+    "g": {
+     "1": "*'ll sleep* e viitorul simplu. La ora 10 somnul va fi deja în desfășurare."
+    }
    },
    {
     "id": "e10f-m6",
@@ -22330,7 +23034,11 @@ window.BANK = {
      "teaching"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "*She will be teaching in room 3 until midday.* Continuu.",
+    "g": {
+     "1": "După *will* nu se pune *-s*, iar *until midday* cere o acțiune în desfășurare.",
+     "3": "*Teaching* nu stă singur. Are nevoie de *will be*."
+    }
    },
    {
     "id": "e10f-1",
@@ -22365,7 +23073,8 @@ window.BANK = {
     "t": "tf",
     "q": "Future continuous se potrivește cu verbul know.",
     "a": false,
-    "e": "Verb de stare."
+    "e": "Verb de stare.",
+    "g": "*Know* arată o stare, nu o acțiune. Astfel de verbe nu primesc *-ing*."
    },
    {
     "id": "e10f-3",
@@ -22380,7 +23089,10 @@ window.BANK = {
      "are watch"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "*On Saturday afternoon we will be watching football.* Continuu.",
+    "g": {
+     "1": "Lipsește *be*. Forma cu *-ing* are mereu nevoie de el."
+    }
    },
    {
     "id": "e10f-4",
@@ -22395,7 +23107,10 @@ window.BANK = {
      "Salut"
     ],
     "a": 0,
-    "e": "Lucky."
+    "e": "*Lucky you!* = Ce noroc ai!",
+    "g": {
+     "1": "Ce păcat e *That's a shame*. *Lucky* înseamnă norocos."
+    }
    },
    {
     "id": "e10f-5",
@@ -22434,7 +23149,10 @@ window.BANK = {
      "ce ai vrut"
     ],
     "a": 0,
-    "e": "Viitor."
+    "e": "Viitor.",
+    "g": {
+     "2": "„Ce faci acum” e *What are you doing?*. Aici ai *will* și *an hour from now*."
+    }
    }
   ],
   "unit": "engleza-7-u10"
@@ -22457,7 +23175,10 @@ window.BANK = {
      "prezent continuu"
     ],
     "a": 0,
-    "e": "Orare."
+    "e": "Orele din program sunt fixe, de aceea stau la prezentul simplu: *The train leaves at 7.*",
+    "g": {
+     "1": "*Will* e pentru predicții și decizii. Un orar e fix, ca o regulă."
+    }
    },
    {
     "id": "e10c-m2",
@@ -22472,7 +23193,10 @@ window.BANK = {
      "trecut"
     ],
     "a": 0,
-    "e": "Dovezi."
+    "e": "Vezi dovada acum: norii sunt negri, deci *It's going to rain*.",
+    "g": {
+     "1": "*Will* e pentru păreri. Când vezi dovada (norii negri), folosești altă formă."
+    }
    },
    {
     "id": "e10c-m3",
@@ -22487,7 +23211,10 @@ window.BANK = {
      "am getting"
     ],
     "a": 0,
-    "e": "Prezent."
+    "e": "*When I get paid, I'll buy a camera.*",
+    "g": {
+     "1": "În română spui „când voi fi plătit”. După *when*, engleza folosește prezentul."
+    }
    },
    {
     "id": "e10c-m4",
@@ -22502,7 +23229,11 @@ window.BANK = {
      "prezent simplu"
     ],
     "a": 0,
-    "e": "Aranjament."
+    "e": "Ora și persoana sunt deja stabilite: *I'm meeting Ana at five.*",
+    "g": {
+     "2": "*Going to* e pentru intenții. Un aranjament are deja oră și persoană stabilite.",
+     "3": "Prezentul simplu e pentru orare. Un aranjament făcut de tine cere *-ing*."
+    }
    },
    {
     "id": "e10c-m5",
@@ -22517,7 +23248,10 @@ window.BANK = {
      "spilled"
     ],
     "a": 0,
-    "e": "Going to."
+    "e": "*Careful! You are going to spill that glass.*",
+    "g": {
+     "1": "*Will* ar fi o părere. Aici vezi paharul pe margine, deci ai o dovadă."
+    }
    },
    {
     "id": "e10c-m6",
@@ -22532,7 +23266,11 @@ window.BANK = {
      "start"
     ],
     "a": 0,
-    "e": "Orar."
+    "e": "*The film starts in two minutes.*",
+    "g": {
+     "1": "Ora filmului vine din program. Orarele cer prezentul simplu.",
+     "3": "*The film* se poartă ca *it*: verbul primește *-s*."
+    }
    },
    {
     "id": "e10c-1",
@@ -22567,7 +23305,8 @@ window.BANK = {
     "t": "tf",
     "q": "După as soon as se folosește will.",
     "a": false,
-    "e": "Prezent simplu."
+    "e": "După *as soon as* se pune prezentul: *as soon as I get home*, nu *I will get*.",
+    "g": "În română spui „imediat ce voi…”. În engleză, după *as soon as* se pune prezentul."
    },
    {
     "id": "e10c-3",
@@ -22582,7 +23321,10 @@ window.BANK = {
      "is going"
     ],
     "a": 0,
-    "e": "Părere."
+    "e": "*I think it will rain this weekend.*",
+    "g": {
+     "3": "*Is going* are nevoie de *to* înainte de verb. După *I think* merge o formă mai scurtă."
+    }
    },
    {
     "id": "e10c-4",
@@ -22597,7 +23339,7 @@ window.BANK = {
      "seeing"
     ],
     "a": 0,
-    "e": "Aranjament."
+    "e": "*We are seeing friends on Saturday.* Aranjament."
    },
    {
     "id": "e10c-5",
@@ -22612,7 +23354,10 @@ window.BANK = {
      "went"
     ],
     "a": 0,
-    "e": "Before + prezent."
+    "e": "*We'll stop at the market before we go home.* Before + prezent.",
+    "g": {
+     "1": "În română spui „înainte să mergem”. După *before*, engleza nu folosește *will*."
+    }
    },
    {
     "id": "e10c-6",
@@ -22621,7 +23366,7 @@ window.BANK = {
     "t": "tf",
     "q": "Uneori sunt posibile două forme corecte.",
     "a": true,
-    "e": "Da."
+    "e": "De exemplu, *I'm seeing Ana* și *I'm going to see Ana* merg amândouă pentru un plan."
    },
    {
     "id": "e10c-7",
@@ -22636,7 +23381,10 @@ window.BANK = {
      "were"
     ],
     "a": 0,
-    "e": "Fapt."
+    "e": "*Today's lunch break is five minutes shorter.*",
+    "g": {
+     "2": "*Lunch break* e la singular."
+    }
    }
   ],
   "unit": "engleza-7-u10"
@@ -22659,7 +23407,12 @@ window.BANK = {
      "prezent continuu"
     ],
     "a": 0,
-    "e": "Orar: prezent simplu."
+    "e": "Orele din program sunt fixe, de aceea stau la prezentul simplu: *The train leaves at 7.*",
+    "g": {
+     "1": "*Will* e pentru predicții și decizii. Un orar e fix, ca o regulă.",
+     "2": "Planurile tale se spun așa. Un orar e fix și nu depinde de tine.",
+     "3": "Planurile tale se spun așa. Un orar e fix și nu depinde de tine."
+    }
    },
    {
     "id": "e9c-m2",
@@ -22674,7 +23427,10 @@ window.BANK = {
      "will de orar"
     ],
     "a": 0,
-    "e": "Be going to."
+    "e": "Planul arată ce ai de gând: *I'm going to learn Spanish.*",
+    "g": {
+     "1": "Prezentul simplu e pentru orare. Un plan arată ce ai de gând."
+    }
    },
    {
     "id": "e9c-m3",
@@ -22689,7 +23445,10 @@ window.BANK = {
      "be going to"
     ],
     "a": 0,
-    "e": "Predicție: will."
+    "e": "O părere despre viitor se spune cu *will*: *I think it will rain.*",
+    "g": {
+     "3": "*Be going to* arată un plan sau o dovadă. O simplă părere despre viitor cere altceva."
+    }
    },
    {
     "id": "e9c-m4",
@@ -22704,7 +23463,10 @@ window.BANK = {
      "ordin"
     ],
     "a": 0,
-    "e": "Aranjament."
+    "e": "*I'm meeting her on Friday at 5* este aranjament.",
+    "g": {
+     "2": "Orarul e al unui tren sau magazin. Aici te-ai înțeles cu cineva."
+    }
    },
    {
     "id": "e9c-m5",
@@ -22719,7 +23481,10 @@ window.BANK = {
      "A"
     ],
     "a": 0,
-    "e": "F = fixed."
+    "e": "F = fixed.",
+    "g": {
+     "3": "A e aranjamentul între oameni. Autobuzul pleacă la ora din program."
+    }
    },
    {
     "id": "e9c-m6",
@@ -22734,7 +23499,10 @@ window.BANK = {
      "orar"
     ],
     "a": 0,
-    "e": "Will = predicție."
+    "e": "Will = predicție.",
+    "g": {
+     "1": "*Will* și *one day* arată o părere despre viitor, nu un plan de-al tău."
+    }
    },
    {
     "id": "e9c-1",
@@ -22769,7 +23537,8 @@ window.BANK = {
     "t": "tf",
     "q": "Prezentul simplu poate vorbi despre viitor.",
     "a": true,
-    "e": "Pentru orare."
+    "e": "Da, la orare: *The bus leaves at 8.15 tomorrow.*",
+    "g": "*The train leaves at 7 tomorrow* e la prezent, dar vorbește despre mâine."
    },
    {
     "id": "e9c-3",
@@ -22784,7 +23553,11 @@ window.BANK = {
      "Is"
     ],
     "a": 0,
-    "e": "Aranjament: Are you doing."
+    "e": "*Are you doing anything on Friday?* Aranjament: Are you doing.",
+    "g": {
+     "1": "Verbul e *doing*, cu *-ing*, deci cere *be*.",
+     "2": "*Will you doing* nu există. *-ing* cere *be*."
+    }
    },
    {
     "id": "e9c-4",
@@ -22799,7 +23572,11 @@ window.BANK = {
      "close"
     ],
     "a": 0,
-    "e": "Closes."
+    "e": "*The restaurant closes at 9 pm.*",
+    "g": {
+     "3": "*The restaurant* se poartă ca *it*: verbul primește *-s*.",
+     "2": "După *will* verbul rămâne simplu, iar orarul cere prezentul simplu."
+    }
    },
    {
     "id": "e9c-5",
@@ -22814,7 +23591,7 @@ window.BANK = {
      "trecut"
     ],
     "a": 0,
-    "e": "Aranjament."
+    "e": "*They're having a party on Tuesday* este aranjament."
    },
    {
     "id": "e9c-6",
@@ -22823,7 +23600,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I will to go” este corect.",
     "a": false,
-    "e": "După will: verb la infinitiv fără to."
+    "e": "După will: verb la infinitiv fără to.",
+    "g": "În română spui „o să merg”. După *will* nu se pune *to*."
    },
    {
     "id": "e9c-7",
@@ -22838,7 +23616,7 @@ window.BANK = {
      "is"
     ],
     "a": 0,
-    "e": "Dovadă: is going to."
+    "e": "*Look! It is going to rain.* Dovadă: is going to."
    }
   ],
   "unit": "engleza-7-u9"
@@ -22876,7 +23654,10 @@ window.BANK = {
      "suporter"
     ],
     "a": 0,
-    "e": "Referee = arbitru."
+    "e": "Referee = arbitru.",
+    "g": {
+     "1": "Antrenorul e *coach*. *Referee* e cel cu fluierul."
+    }
    },
    {
     "id": "e9a-m3",
@@ -22900,7 +23681,8 @@ window.BANK = {
     "t": "tf",
     "q": "Biletele vor costa mai mult decât un bilet de autobuz.",
     "a": false,
-    "e": "Less than a bus ticket."
+    "e": "Less than a bus ticket.",
+    "g": "*Less than* înseamnă mai puțin decât, deci biletul e mai ieftin."
    },
    {
     "id": "e9a-m5",
@@ -22915,7 +23697,10 @@ window.BANK = {
      "trecut"
     ],
     "a": 0,
-    "e": "Orarul: prezent simplu."
+    "e": "Orarul: prezent simplu.",
+    "g": {
+     "1": "Nu apare *going to*. Verbul e *opens*, din program."
+    }
    },
    {
     "id": "e9a-m6",
@@ -22930,7 +23715,11 @@ window.BANK = {
      "He is staying in Madrid."
     ],
     "a": 0,
-    "e": "Will = predicție."
+    "e": "Will = predicție.",
+    "g": {
+     "1": "Ora meciului vine din program. Predicția are *will*.",
+     "2": "*Going to* arată un plan. Predicția are *will*."
+    }
    },
    {
     "id": "e9a-1",
@@ -22960,7 +23749,10 @@ window.BANK = {
      "tren"
     ],
     "a": 0,
-    "e": "Journey."
+    "e": "*Journey* = călătorie.",
+    "g": {
+     "1": "Biletul e *ticket*. *Journey* e drumul întreg."
+    }
    },
    {
     "id": "e9a-3",
@@ -23025,7 +23817,10 @@ window.BANK = {
      "12"
     ],
     "a": 0,
-    "e": "3 pm."
+    "e": "3 pm.",
+    "g": {
+     "1": "*pm* e după-amiaza, *am* e dimineața. Un meci la 3 noaptea ar fi ciudat."
+    }
    },
    {
     "id": "e9a-7",
@@ -23040,7 +23835,10 @@ window.BANK = {
      "un trecut"
     ],
     "a": 0,
-    "e": "Plan."
+    "e": "*We're going to train even harder* exprimă un plan.",
+    "g": {
+     "2": "Predicția ar fi cu *will*. *Going to* spune ce au de gând."
+    }
    }
   ],
   "unit": "engleza-7-u9"
@@ -23063,7 +23861,10 @@ window.BANK = {
      "azi"
     ],
     "a": 0,
-    "e": "Poimâine."
+    "e": "*The day after tomorrow* = poimâine.",
+    "g": {
+     "2": "Mâine e *tomorrow*. *The day after* mai adaugă o zi."
+    }
    },
    {
     "id": "e9d-m2",
@@ -23078,7 +23879,7 @@ window.BANK = {
      "mereu"
     ],
     "a": 0,
-    "e": "Later today."
+    "e": "*Later today* = mai târziu azi."
    },
    {
     "id": "e9d-m3",
@@ -23093,7 +23894,10 @@ window.BANK = {
      "totdeauna"
     ],
     "a": 0,
-    "e": "Curând."
+    "e": "*Before too long* = în curând.",
+    "g": {
+     "1": "*Before too long* înseamnă „nu peste mult timp”."
+    }
    },
    {
     "id": "e9d-m4",
@@ -23108,7 +23912,10 @@ window.BANK = {
      "patru luni"
     ],
     "a": 0,
-    "e": "From now = de acum."
+    "e": "From now = de acum.",
+    "g": {
+     "1": "„Acum patru ani” e *four years ago*. *From now* merge înainte, spre viitor."
+    }
    },
    {
     "id": "e9d-m5",
@@ -23179,7 +23986,10 @@ window.BANK = {
      "ago"
     ],
     "a": 0,
-    "e": "Predicție."
+    "e": "*I think robots will clean our houses in the near future.* Predicție.",
+    "g": {
+     "3": "*Ago* și *last* privesc spre trecut. *Will* arată viitorul."
+    }
    },
    {
     "id": "e9d-3",
@@ -23188,7 +23998,8 @@ window.BANK = {
     "t": "tf",
     "q": "„The week after next” înseamnă săptămâna viitoare.",
     "a": false,
-    "e": "E peste două săptămâni."
+    "e": "E peste două săptămâni.",
+    "g": "Săptămâna viitoare e *next week*. *After next* mai sare una."
    },
    {
     "id": "e9d-4",
@@ -23203,7 +24014,11 @@ window.BANK = {
      "By day"
     ],
     "a": 0,
-    "e": "In."
+    "e": "*In two weeks' time* = peste două săptămâni.",
+    "g": {
+     "1": "*At* merge cu ore, *on* cu zile. Pentru „peste două săptămâni” e altă prepoziție.",
+     "2": "*At* merge cu ore, *on* cu zile. Pentru „peste două săptămâni” e altă prepoziție."
+    }
    },
    {
     "id": "e9d-5",
@@ -23218,7 +24033,10 @@ window.BANK = {
      "duminică"
     ],
     "a": 0,
-    "e": "Miercuri."
+    "e": "Miercuri.",
+    "g": {
+     "1": "Marți e *tomorrow*. *The day after* mai adaugă o zi."
+    }
    },
    {
     "id": "e9d-6",
@@ -23233,7 +24051,7 @@ window.BANK = {
      "ieri"
     ],
     "a": 0,
-    "e": "Termen lung."
+    "e": "*In the long run* = pe termen lung."
    },
    {
     "id": "e9d-7",
@@ -23265,7 +24083,7 @@ window.BANK = {
      "joc"
     ],
     "a": 0,
-    "e": "Survey."
+    "e": "*Survey* = sondaj."
    },
    {
     "id": "e1o-m2",
@@ -23280,7 +24098,7 @@ window.BANK = {
      "nume"
     ],
     "a": 0,
-    "e": "Gadget."
+    "e": "*Gadget* = aparat."
    },
    {
     "id": "e1o-m3",
@@ -23295,7 +24113,10 @@ window.BANK = {
      "15%"
     ],
     "a": 0,
-    "e": "50%."
+    "e": "5 din 10: 5 : 10 · 100 = 50%.",
+    "g": {
+     "1": "5 e numărul de colegi. Procentul arată câți ar fi din 100."
+    }
    },
    {
     "id": "e1o-m4",
@@ -23310,7 +24131,11 @@ window.BANK = {
      "10%"
     ],
     "a": 0,
-    "e": "25%."
+    "e": "5 din 20: 5 : 20 · 100 = 25%.",
+    "g": {
+     "1": "5 e numărul de colegi. Împarte la 20, apoi înmulțește cu 100.",
+     "2": "50% ar fi jumătate, adică 10 colegi. Aici sunt 5 din 20."
+    }
    },
    {
     "id": "e1o-m5",
@@ -23325,7 +24150,10 @@ window.BANK = {
      "doi au ales"
     ],
     "a": 0,
-    "e": "Most."
+    "e": "*Most students chose…* = cei mai mulți au ales.",
+    "g": {
+     "2": "Toți ar fi *all*. *Most* înseamnă mai mult de jumătate."
+    }
    },
    {
     "id": "e1o-m6",
@@ -23340,7 +24168,7 @@ window.BANK = {
      "mulți"
     ],
     "a": 0,
-    "e": "Nobody."
+    "e": "*Nobody chose* = nimeni nu a ales."
    },
    {
     "id": "e1o-1",
@@ -23375,7 +24203,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un sondaj într-o clasă reprezintă toată țara.",
     "a": false,
-    "e": "Doar clasa."
+    "e": "Arată doar ce cred cei întrebați, adică elevii din clasa ta.",
+    "g": "Clasa ta nu seamănă cu toată țara: aveți aceeași vârstă și același oraș."
    },
    {
     "id": "e1o-3",
@@ -23405,7 +24234,10 @@ window.BANK = {
      "7%"
     ],
     "a": 0,
-    "e": "30%."
+    "e": "3 din 10: 3 : 10 · 100 = 30%.",
+    "g": {
+     "1": "3 e numărul de colegi. Procentul arată câți ar fi din 100."
+    }
    },
    {
     "id": "e1o-5",
@@ -23414,7 +24246,7 @@ window.BANK = {
     "t": "tf",
     "q": "Procentul = parte / total × 100.",
     "a": true,
-    "e": "Da."
+    "e": "De exemplu, 3 din 12: 3 : 12 · 100 = 25%."
    },
    {
     "id": "e1o-6",
@@ -23444,7 +24276,10 @@ window.BANK = {
      "niciunul"
     ],
     "a": 0,
-    "e": "Fewer."
+    "e": "*Fewer* = mai puțini.",
+    "g": {
+     "1": "„Mai mulți” e *more*. *Few* înseamnă puțini."
+    }
    }
   ],
   "unit": "engleza-7-u1"
@@ -23467,7 +24302,10 @@ window.BANK = {
      "lampă de birou"
     ],
     "a": 0,
-    "e": "Torch."
+    "e": "*Torch* = lanternă.",
+    "g": {
+     "1": "Torță e sensul vechi. În casă, în engleza britanică, *torch* are baterii."
+    }
    },
    {
     "id": "e1d-m2",
@@ -23482,7 +24320,10 @@ window.BANK = {
      "tastatură"
     ],
     "a": 0,
-    "e": "Headphones."
+    "e": "*Headphones* = căști.",
+    "g": {
+     "1": "Difuzoarele sunt *speakers*. *Head* înseamnă cap: stau pe el."
+    }
    },
    {
     "id": "e1d-m3",
@@ -23497,7 +24338,7 @@ window.BANK = {
      "calculator"
     ],
     "a": 0,
-    "e": "Remote."
+    "e": "*Remote control* = telecomandă."
    },
    {
     "id": "e1d-m4",
@@ -23512,7 +24353,7 @@ window.BANK = {
      "foarfece"
     ],
     "a": 0,
-    "e": "Hair dryer."
+    "e": "*Hair dryer* = uscător de păr."
    },
    {
     "id": "e1d-m5",
@@ -23577,7 +24418,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Rarely” înseamnă „des”.",
     "a": false,
-    "e": "Rarely = rar."
+    "e": "Rarely = rar.",
+    "g": "Des e *often*. *Rarely* seamănă cu „rar” din română."
    },
    {
     "id": "e1d-3",
@@ -23607,7 +24449,10 @@ window.BANK = {
      "tablet"
     ],
     "a": 0,
-    "e": "Flashlight."
+    "e": "Flashlight.",
+    "g": {
+     "1": "*Lamp* e lampa de pe birou. Americanii au un cuvânt compus cu *light*."
+    }
    },
    {
     "id": "e1d-5",
@@ -23646,7 +24491,7 @@ window.BANK = {
      "aparat foto"
     ],
     "a": 0,
-    "e": "Games console."
+    "e": "*Games console* este consolă de jocuri."
    }
   ],
   "unit": "engleza-7-u1"
@@ -23669,7 +24514,12 @@ window.BANK = {
      "tidies"
     ],
     "a": 0,
-    "e": "Forma de bază."
+    "e": "*She has to tidy her room.* Forma de bază.",
+    "g": {
+     "3": "*-s* apare deja la *has*. După *to* verbul rămâne simplu.",
+     "1": "Trecutul nu merge după *to*. Verbul rămâne la forma de bază.",
+     "2": "După *have to* verbul nu primește *-ing*. Rămâne la forma de bază."
+    }
    },
    {
     "id": "eq1-m2",
@@ -23684,7 +24534,11 @@ window.BANK = {
      "You don’t has to go."
     ],
     "a": 0,
-    "e": "Don’t have to."
+    "e": "Don’t have to.",
+    "g": {
+     "1": "Ai negat direct verbul *have*. *Have to* se neagă cu *do*, ca un verb obișnuit.",
+     "3": "*Doesn't* merge cu *he*, *she*, *it*. Subiectul e *you*."
+    }
    },
    {
     "id": "eq1-m3",
@@ -23699,7 +24553,11 @@ window.BANK = {
      "isn’t have to"
     ],
     "a": 0,
-    "e": "La persoana a III-a: doesn’t."
+    "e": "*He doesn’t have to cook today.* La persoana a III-a: doesn’t.",
+    "g": {
+     "2": "Ai negat direct verbul *have*. *Have to* se neagă cu *do*, ca un verb obișnuit.",
+     "1": "*Don't* merge cu *I*, *you*, *we*, *they*. Aici e persoana a III-a."
+    }
    },
    {
     "id": "eq1-m4",
@@ -23714,7 +24572,11 @@ window.BANK = {
      "Must"
     ],
     "a": 0,
-    "e": "Do + have to."
+    "e": "*Do we have to wear a uniform?* Do + have to.",
+    "g": {
+     "1": "*Have* nu trece în față la *have to*. Întrebarea se face cu *do*.",
+     "3": "*Must* și *have to* spun același lucru. Alege doar unul."
+    }
    },
    {
     "id": "eq1-m5",
@@ -23723,7 +24585,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „have to” putem folosi verbul cu -ing.",
     "a": false,
-    "e": "Doar forma de bază."
+    "e": "Doar forma de bază.",
+    "g": "După *have to* verbul nu primește *-ing*. Rămâne la forma de bază."
    },
    {
     "id": "eq1-m6",
@@ -23732,7 +24595,8 @@ window.BANK = {
     "t": "tf",
     "q": "„haven’t to” e o negație corectă.",
     "a": false,
-    "e": "Corect: don’t have to."
+    "e": "Corect: don’t have to.",
+    "g": "Ai negat direct verbul *have*. *Have to* se neagă cu *do*, ca un verb obișnuit."
    },
    {
     "id": "eq1-1",
@@ -23747,7 +24611,11 @@ window.BANK = {
      "is to"
     ],
     "a": 0,
-    "e": "Has to."
+    "e": "*My dad has to do the cooking.*",
+    "g": {
+     "1": "*Have* merge cu *I*, *you*, *we*, *they*. *My dad* înseamnă *he*.",
+     "2": "Lipsește *to*. *Has* singur înseamnă „are”."
+    }
    },
    {
     "id": "eq1-2",
@@ -23756,7 +24624,8 @@ window.BANK = {
     "t": "tf",
     "q": "„She has to does her homework.” e corectă.",
     "a": false,
-    "e": "Has to do."
+    "e": "Has to do.",
+    "g": "*Has* poartă deja *-s*. După *to* verbul rămâne simplu."
    },
    {
     "id": "eq1-3",
@@ -23797,7 +24666,12 @@ window.BANK = {
      "gets up"
     ],
     "a": 0,
-    "e": "Forma de bază."
+    "e": "*I have to get up early tomorrow.* Forma de bază.",
+    "g": {
+     "3": "După *to* nu se pune *-s*. Verbul rămâne la forma de bază.",
+     "2": "Trecutul nu merge după *to*. Verbul rămâne la forma de bază.",
+     "1": "După *have to* verbul nu primește *-ing*. Rămâne la forma de bază."
+    }
    },
    {
     "id": "eq1-5",
@@ -23812,7 +24686,11 @@ window.BANK = {
      "She don’t have to cook."
     ],
     "a": 0,
-    "e": "Doesn’t have to."
+    "e": "Doesn’t have to.",
+    "g": {
+     "1": "Ai negat direct verbul *have*. *Have to* se neagă cu *do*, ca un verb obișnuit.",
+     "3": "*Don't* merge cu *I*, *you*, *we*, *they*. Aici e persoana a III-a."
+    }
    },
    {
     "id": "eq1-6",
@@ -23842,7 +24720,11 @@ window.BANK = {
      "doesn’t have to"
     ],
     "a": 0,
-    "e": "Don’t have to."
+    "e": "*You don’t have to help me. I can do it.*",
+    "g": {
+     "1": "Ai negat direct verbul *have*. *Have to* se neagă cu *do*, ca un verb obișnuit.",
+     "3": "*Doesn't* merge cu *he*, *she*, *it*. Subiectul e *you*."
+    }
    },
    {
     "id": "eq1-8",
@@ -23874,7 +24756,11 @@ window.BANK = {
      "will -ed"
     ],
     "a": 0,
-    "e": "Will be + -ing."
+    "e": "*Will be* + *-ing*: *I'll be sitting*. Arată o acțiune în desfășurare la un moment din viitor.",
+    "g": {
+     "1": "Lipsește *be*. Forma cu *-ing* are mereu nevoie de el.",
+     "2": "Ordinea e inversă: *will* vine primul."
+    }
    },
    {
     "id": "e10gr-m2",
@@ -23889,7 +24775,11 @@ window.BANK = {
      "sat"
     ],
     "a": 0,
-    "e": "În desfășurare."
+    "e": "*This time next week I’ll be sitting on the beach.* În desfășurare.",
+    "g": {
+     "1": "*I'll sit down* e o acțiune scurtă. *This time next week* cere una în plină desfășurare.",
+     "2": "Lipsește *be* dintre *will* și *-ing*."
+    }
    },
    {
     "id": "e10gr-m3",
@@ -23904,7 +24794,11 @@ window.BANK = {
      "isn’t will"
     ],
     "a": 0,
-    "e": "Won’t be."
+    "e": "*Will not* se scurtează *won't*: *She won't be working*.",
+    "g": {
+     "1": "*Not* vine după *will*, nu înaintea lui.",
+     "2": "*Don't* e pentru prezent. Viitorul are negația lui."
+    }
    },
    {
     "id": "e10gr-m4",
@@ -23919,7 +24813,10 @@ window.BANK = {
      "was"
     ],
     "a": 0,
-    "e": "Will simplu."
+    "e": "*I’ll help you!* Will simplu.",
+    "g": {
+     "1": "*'ll be* cere *-ing*. Aici urmează verbul simplu, *help*."
+    }
    },
    {
     "id": "e10gr-m5",
@@ -23934,7 +24831,10 @@ window.BANK = {
      "am wait"
     ],
     "a": 0,
-    "e": "Așteptarea e în desfășurare."
+    "e": "*When you arrive, I’ll be waiting for you.* Așteptarea e în desfășurare.",
+    "g": {
+     "1": "*Wait* e prezentul. În momentul sosirii, așteptarea va fi deja în desfășurare."
+    }
    },
    {
     "id": "e10gr-m6",
@@ -23949,7 +24849,10 @@ window.BANK = {
      "past simple"
     ],
     "a": 0,
-    "e": "Will simplu."
+    "e": "*Will* singur e pentru predicții și hotărâri pe loc: *I'll help you!*",
+    "g": {
+     "1": "Forma cu *-ing* e doar pentru acțiuni în desfășurare la un moment din viitor."
+    }
    },
    {
     "id": "e10gr-1",
@@ -23964,7 +24867,10 @@ window.BANK = {
      "sat"
     ],
     "a": 0,
-    "e": "În desfășurare."
+    "e": "*This time tomorrow I’ll be sitting on a plane.* În desfășurare.",
+    "g": {
+     "1": "*'ll sit* spune doar că se va întâmpla. *This time tomorrow* cere o acțiune în plină desfășurare."
+    }
    },
    {
     "id": "e10gr-2",
@@ -23973,7 +24879,7 @@ window.BANK = {
     "t": "tf",
     "q": "Future continuous se formează cu will be + -ing.",
     "a": true,
-    "e": "Da."
+    "e": "*Will be* + *-ing*: *I'll be sitting*. Arată o acțiune în desfășurare la un moment din viitor."
    },
    {
     "id": "e10gr-3",
@@ -23988,7 +24894,10 @@ window.BANK = {
      "…I did my exams."
     ],
     "a": 0,
-    "e": "Will be doing."
+    "e": "La momentul acela examenele vor fi în desfășurare: *I'll be doing my exams*.",
+    "g": {
+     "1": "Lipsește *be*. Forma cu *-ing* are mereu nevoie de el."
+    }
    },
    {
     "id": "e10gr-4",
@@ -24003,7 +24912,11 @@ window.BANK = {
      "I’ll be sleeping then."
     ],
     "a": 0,
-    "e": "Decizie pe loc."
+    "e": "Te hotărăști chiar atunci să te uiți în agendă, deci ajunge *will*.",
+    "g": {
+     "2": "La ora aceea acțiunea va fi în desfășurare. Caută hotărârea luată pe loc.",
+     "3": "La ora aceea acțiunea va fi în desfășurare. Caută hotărârea luată pe loc."
+    }
    },
    {
     "id": "e10gr-5",
@@ -24012,7 +24925,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pentru o decizie pe loc folosim future continuous.",
     "a": false,
-    "e": "Will simplu."
+    "e": "*Will* singur e pentru predicții și hotărâri pe loc: *I'll help you!*",
+    "g": "O hotărâre pe loc e scurtă: *I'll help you!* Nu e o acțiune în desfășurare."
    },
    {
     "id": "e10gr-6",
@@ -24053,7 +24967,11 @@ window.BANK = {
      "Will be you working?"
     ],
     "a": 0,
-    "e": "Will + subiect + be + -ing."
+    "e": "Will + subiect + be + -ing.",
+    "g": {
+     "1": "*Do* nu merge cu *be working*. Întrebarea începe cu auxiliarul de viitor.",
+     "3": "Doar *will* trece în față. *Be* rămâne lângă *-ing*."
+    }
    }
   ],
   "unit": "engleza-7-u10"
@@ -24076,7 +24994,11 @@ window.BANK = {
      "am watching"
     ],
     "a": 0,
-    "e": "Fundal: was watching."
+    "e": "*I was watching TV when the lights went out.* Fundal: was watching.",
+    "g": {
+     "1": "*Past simple* ar arăta o acțiune scurtă, terminată. Aici ceva era în desfășurare.",
+     "3": "Forma cu *-ing* e bună, dar auxiliarul e la prezent. Povestea e în trecut."
+    }
    },
    {
     "id": "eq2-m2",
@@ -24091,7 +25013,12 @@ window.BANK = {
      "go"
     ],
     "a": 0,
-    "e": "Moment scurt: went."
+    "e": "*Suddenly, the lights went out.* Moment scurt: went.",
+    "g": {
+     "1": "*Suddenly* arată ceva scurt, dintr-odată. Forma cu *-ing* e pentru acțiuni lungi.",
+     "2": "*Suddenly* arată ceva scurt, dintr-odată. Forma cu *-ing* e pentru acțiuni lungi.",
+     "3": "Ai lăsat prezentul. Povestea e în trecut."
+    }
    },
    {
     "id": "eq2-m3",
@@ -24106,7 +25033,11 @@ window.BANK = {
      "cooking"
     ],
     "a": 0,
-    "e": "Acțiune lungă."
+    "e": "*While he was cooking, the phone rang.* Acțiune lungă.",
+    "g": {
+     "1": "*Past simple* ar arăta o acțiune scurtă, terminată. Aici ceva era în desfășurare.",
+     "3": "*Cooking* nu stă singur. Are nevoie de un auxiliar."
+    }
    },
    {
     "id": "eq2-m4",
@@ -24121,7 +25052,11 @@ window.BANK = {
      "is reading"
     ],
     "a": 0,
-    "e": "Era în desfășurare."
+    "e": "*She was reading a book when I called.* Era în desfășurare.",
+    "g": {
+     "1": "*Past simple* ar arăta o acțiune scurtă, terminată. Aici ceva era în desfășurare.",
+     "3": "Forma cu *-ing* e bună, dar auxiliarul e la prezent. Povestea e în trecut."
+    }
    },
    {
     "id": "eq2-m5",
@@ -24130,7 +25065,8 @@ window.BANK = {
     "t": "tf",
     "q": "Past simple arată mereu o acțiune lungă.",
     "a": false,
-    "e": "De obicei una scurtă."
+    "e": "*Rang*, *opened*, *saw*: acțiuni scurte. Cea lungă e la past continuous.",
+    "g": "Ai schimbat perechea. Acțiunea lungă, de fundal, e la past continuous."
    },
    {
     "id": "eq2-m6",
@@ -24145,7 +25081,11 @@ window.BANK = {
      "They playing when it rained."
     ],
     "a": 0,
-    "e": "Were playing."
+    "e": "*They* cere *were*: *They were playing.*",
+    "g": {
+     "1": "*Was* merge cu *I*, *he*, *she*, *it*. *They* e plural.",
+     "3": "*Playing* nu stă singur. Are nevoie de un auxiliar."
+    }
    },
    {
     "id": "eq2-1",
@@ -24160,7 +25100,11 @@ window.BANK = {
      "was having"
     ],
     "a": 0,
-    "e": "Moment precis: were having."
+    "e": "*At 9 o’clock we were having a party.* Moment precis: were having.",
+    "g": {
+     "1": "*At 9 o'clock* arată un moment precis: petrecerea era deja în toi.",
+     "3": "*Was* merge cu *I*, *he*, *she*, *it*. *We* e plural."
+    }
    },
    {
     "id": "eq2-2",
@@ -24195,7 +25139,8 @@ window.BANK = {
     "t": "tf",
     "q": "„They was playing.” e corectă.",
     "a": false,
-    "e": "They were playing."
+    "e": "*They* cere *were*: *They were playing.*",
+    "g": "*Was* merge cu *I*, *he*, *she*, *it*. *They* e plural."
    },
    {
     "id": "eq2-4",
@@ -24210,7 +25155,10 @@ window.BANK = {
      "am opening"
     ],
     "a": 0,
-    "e": "Eveniment scurt."
+    "e": "*When I opened the door, I saw a cat.* Eveniment scurt.",
+    "g": {
+     "1": "Deschizi ușa într-o clipă. Forma cu *-ing* e pentru acțiuni lungi."
+    }
    },
    {
     "id": "eq2-5",
@@ -24225,7 +25173,10 @@ window.BANK = {
      "dancing"
     ],
     "a": 0,
-    "e": "Moment precis."
+    "e": "*We were dancing at nine o’clock yesterday.* Moment precis.",
+    "g": {
+     "1": "*At 9 o'clock* arată un moment precis: petrecerea era deja în toi."
+    }
    },
    {
     "id": "eq2-6",
@@ -24240,7 +25191,11 @@ window.BANK = {
      "are dancing"
     ],
     "a": 0,
-    "e": "Acțiune lungă."
+    "e": "*While we were dancing, the music stopped.* Acțiune lungă.",
+    "g": {
+     "1": "*Past simple* ar arăta o acțiune scurtă, terminată. Aici ceva era în desfășurare.",
+     "3": "Forma cu *-ing* e bună, dar auxiliarul e la prezent. Povestea e în trecut."
+    }
    },
    {
     "id": "eq2-7",
@@ -24249,7 +25204,7 @@ window.BANK = {
     "t": "tf",
     "q": "Past continuous = acțiune în desfășurare la un moment din trecut.",
     "a": true,
-    "e": "Da."
+    "e": "Arată ce se petrecea: *It was raining when we left.*"
    },
    {
     "id": "eq2-8",
@@ -24264,7 +25219,10 @@ window.BANK = {
      "when"
     ],
     "a": 0,
-    "e": "Gătitul."
+    "e": "Gătitul era în desfășurare când a sunat el.",
+    "g": {
+     "1": "*Called* e întreruperea, scurtă. Fundalul era deja în desfășurare."
+    }
    }
   ],
   "unit": "engleza-7-u2"
@@ -24287,7 +25245,11 @@ window.BANK = {
      "visit"
     ],
     "a": 0,
-    "e": "Fără moment precis."
+    "e": "*I have visited many countries in my life.* Fără moment precis.",
+    "g": {
+     "1": "Nu e spus când. *In my life* ține până azi, deci cere present perfect.",
+     "2": "Aici nu e o acțiune în desfășurare la un moment, ci o experiență de până acum."
+    }
    },
    {
     "id": "eq3-m2",
@@ -24302,7 +25264,10 @@ window.BANK = {
      "was visit"
     ],
     "a": 0,
-    "e": "Ago → past simple."
+    "e": "*I visited Rome two years ago.* Ago → past simple.",
+    "g": {
+     "1": "*Two years ago* e un moment terminat, iar present perfect nu primește astfel de momente."
+    }
    },
    {
     "id": "eq3-m3",
@@ -24317,7 +25282,11 @@ window.BANK = {
      "goes"
     ],
     "a": 0,
-    "e": "Last year → past simple."
+    "e": "*He went to Australia last year.* Last year → past simple.",
+    "g": {
+     "1": "*Last year* s-a încheiat. Un moment terminat cere past simple.",
+     "2": "*Last year* s-a încheiat. Un moment terminat cere past simple."
+    }
    },
    {
     "id": "eq3-m4",
@@ -24332,7 +25301,11 @@ window.BANK = {
      "Are"
     ],
     "a": 0,
-    "e": "Ever → present perfect."
+    "e": "*Have you ever eaten sushi?* Ever → present perfect.",
+    "g": {
+     "1": "*Eaten* e participiu și are nevoie de *have*, nu de *did*.",
+     "2": "*Do* cere verbul simplu. *Eaten* e participiu."
+    }
    },
    {
     "id": "eq3-m5",
@@ -24341,7 +25314,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cu „yesterday” folosim present perfect.",
     "a": false,
-    "e": "Past simple."
+    "e": "Past simple.",
+    "g": "*Yesterday* s-a terminat. Present perfect nu primește momente terminate."
    },
    {
     "id": "eq3-m6",
@@ -24365,7 +25339,10 @@ window.BANK = {
      "were live"
     ],
     "a": 0,
-    "e": "An precis."
+    "e": "*They lived in London in 2015.* An precis.",
+    "g": {
+     "1": "Anul e spus și s-a încheiat. Un moment terminat cere past simple."
+    }
    },
    {
     "id": "eq3-2",
@@ -24400,7 +25377,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I have seen her yesterday.” e corectă.",
     "a": false,
-    "e": "I saw her yesterday."
+    "e": "I saw her yesterday.",
+    "g": "*Yesterday* s-a terminat. Present perfect nu primește momente terminate."
    },
    {
     "id": "eq3-4",
@@ -24415,7 +25393,11 @@ window.BANK = {
      "is / seeing"
     ],
     "a": 0,
-    "e": "Has never seen."
+    "e": "Has never seen.",
+    "g": {
+     "1": "*Never* arată o experiență de până acum, deci cere present perfect.",
+     "2": "*Was seen* înseamnă „a fost văzută”. Present perfect se face cu *have* sau *has*."
+    }
    },
    {
     "id": "eq3-5",
@@ -24430,7 +25412,11 @@ window.BANK = {
      "go"
     ],
     "a": 0,
-    "e": "An precis."
+    "e": "*We went to Paris in 2019.* An precis.",
+    "g": {
+     "1": "Anul e spus și s-a încheiat. Un moment terminat cere past simple.",
+     "2": "Anul e spus și s-a încheiat. Un moment terminat cere past simple."
+    }
    },
    {
     "id": "eq3-6",
@@ -24445,7 +25431,11 @@ window.BANK = {
      "I was meet her last week."
     ],
     "a": 0,
-    "e": "Last week."
+    "e": "Last week.",
+    "g": {
+     "1": "*Last week* s-a încheiat. Present perfect nu primește momente terminate.",
+     "3": "*Was* e în plus. La past simple ajunge verbul la trecut."
+    }
    },
    {
     "id": "eq3-7",
@@ -24460,7 +25450,11 @@ window.BANK = {
      "last"
     ],
     "a": 0,
-    "e": "Ever."
+    "e": "*Have you ever been to Spain?*",
+    "g": {
+     "1": "*Yesterday* cere past simple. *Have* arată alt timp.",
+     "2": "*Ago* vine după o durată, la past simple."
+    }
    },
    {
     "id": "eq3-8",
@@ -24492,7 +25486,12 @@ window.BANK = {
      "knew"
     ],
     "a": 0,
-    "e": "For + present perfect."
+    "e": "*I have known Ana for two years.* For + present perfect.",
+    "g": {
+     "1": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere present perfect.",
+     "2": "*Know* nu primește *-ing*, iar durata cere present perfect.",
+     "3": "Trecutul simplu spune că s-a terminat. Aici situația continuă și azi."
+    }
    },
    {
     "id": "eq4-m2",
@@ -24507,7 +25506,12 @@ window.BANK = {
      "lived"
     ],
     "a": 0,
-    "e": "Since + present perfect."
+    "e": "*She has lived here since March.* Since + present perfect.",
+    "g": {
+     "1": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere present perfect.",
+     "2": "Forma asta arată ce se întâmplă acum. Cu *since* sau *for* ai nevoie de *have* sau *has*.",
+     "3": "Trecutul simplu spune că s-a terminat. Aici situația continuă și azi."
+    }
    },
    {
     "id": "eq4-m3",
@@ -24522,7 +25526,11 @@ window.BANK = {
      "from"
     ],
     "a": 0,
-    "e": "Durată: for."
+    "e": "*I have waited for an hour.* Durată: for.",
+    "g": {
+     "1": "*Since* cere momentul de început. *An hour* e o durată.",
+     "2": "*Ago* vine după durată și cere past simple."
+    }
    },
    {
     "id": "eq4-m4",
@@ -24537,7 +25545,11 @@ window.BANK = {
      "in"
     ],
     "a": 0,
-    "e": "Moment: since."
+    "e": "*She has worked here since 2019.* Moment: since.",
+    "g": {
+     "1": "*For* cere o durată. 2019 e un moment.",
+     "3": "*In 2019* ar cere past simple. *Has worked* ține până acum."
+    }
    },
    {
     "id": "eq4-m5",
@@ -24546,7 +25558,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I know her for three months.” e corectă.",
     "a": false,
-    "e": "I have known her."
+    "e": "Corect: *I have known her for three months.* Prietenia continuă.",
+    "g": "În română spui „o cunosc de trei luni”, la prezent. În engleză, ce a început în trecut și continuă cere present perfect."
    },
    {
     "id": "eq4-m6",
@@ -24561,7 +25574,11 @@ window.BANK = {
      "do"
     ],
     "a": 0,
-    "e": "Present perfect."
+    "e": "*How long have you lived here?* Present perfect.",
+    "g": {
+     "1": "*Lived* poate păcăli. După *did* ar fi *live*, iar întrebarea e despre ceva ce continuă.",
+     "3": "*Do* cere verbul simplu. *Lived* e participiu."
+    }
    },
    {
     "id": "eq4-1",
@@ -24576,7 +25593,11 @@ window.BANK = {
      "be"
     ],
     "a": 0,
-    "e": "Present perfect."
+    "e": "*We have been friends since we were ten.* Present perfect.",
+    "g": {
+     "1": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere present perfect.",
+     "2": "Trecutul simplu spune că s-a terminat. Aici situația continuă și azi."
+    }
    },
    {
     "id": "eq4-2",
@@ -24611,7 +25632,8 @@ window.BANK = {
     "t": "tf",
     "q": "Since se folosește cu o durată.",
     "a": false,
-    "e": "Cu un moment de start."
+    "e": "*Since* + moment: *since Monday*. *For* + durată: *for three days*.",
+    "g": "Ai schimbat perechea. Durata merge cu *for*, iar *since* cere un moment."
    },
    {
     "id": "eq4-4",
@@ -24626,7 +25648,12 @@ window.BANK = {
      "played"
     ],
     "a": 0,
-    "e": "Present perfect."
+    "e": "*He has played the guitar for two years.* Present perfect.",
+    "g": {
+     "1": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere present perfect.",
+     "2": "Forma asta arată ce se întâmplă acum. Cu *since* sau *for* ai nevoie de *have* sau *has*.",
+     "3": "Trecutul simplu spune că s-a terminat. Aici situația continuă și azi."
+    }
    },
    {
     "id": "eq4-5",
@@ -24641,7 +25668,11 @@ window.BANK = {
      "did / learn"
     ],
     "a": 0,
-    "e": "Has learned."
+    "e": "Has learned.",
+    "g": {
+     "1": "Ai întrebat despre un obicei. *How long* cere ce ține din trecut până azi.",
+     "3": "*Did* ar însemna că nu mai învață. *How long* cere aici ce continuă."
+    }
    },
    {
     "id": "eq4-6",
@@ -24656,7 +25687,12 @@ window.BANK = {
      "I lived here since 2020."
     ],
     "a": 0,
-    "e": "Present perfect."
+    "e": "*Since 2020* arată că locuiești și acum acolo: *I have lived here since 2020.*",
+    "g": {
+     "1": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere present perfect.",
+     "2": "Forma asta arată ce se întâmplă acum. Cu *since* sau *for* ai nevoie de *have* sau *has*.",
+     "3": "Trecutul simplu spune că s-a terminat. Aici situația continuă și azi."
+    }
    },
    {
     "id": "eq4-7",
@@ -24665,7 +25701,7 @@ window.BANK = {
     "t": "tf",
     "q": "For arată o durată, since un moment de start.",
     "a": true,
-    "e": "Da."
+    "e": "*For two hours* (cât timp), *since Monday* (de când)."
    },
    {
     "id": "eq4-8",
@@ -24680,7 +25716,11 @@ window.BANK = {
      "be"
     ],
     "a": 0,
-    "e": "Present perfect."
+    "e": "*They have been married for ten years.* Present perfect.",
+    "g": {
+     "1": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere present perfect.",
+     "2": "Trecutul simplu spune că s-a terminat. Aici situația continuă și azi."
+    }
    }
   ],
   "unit": "engleza-7-u4"
@@ -24703,7 +25743,10 @@ window.BANK = {
      "an"
     ],
     "a": 0,
-    "e": "Întrebare."
+    "e": "*Do you have any brothers?* Întrebare.",
+    "g": {
+     "1": "*Some* e pentru propoziții afirmative. Întrebările obișnuite cer alt cuvânt."
+    }
    },
    {
     "id": "eq5-m2",
@@ -24718,7 +25761,11 @@ window.BANK = {
      "an"
     ],
     "a": 0,
-    "e": "Negație."
+    "e": "*I haven’t got any money.*",
+    "g": {
+     "1": "*Some* e pentru propoziții afirmative. Aici e o negație.",
+     "2": "*A* cere ceva ce poți număra. Acest substantiv nu se numără."
+    }
    },
    {
     "id": "eq5-m3",
@@ -24733,7 +25780,11 @@ window.BANK = {
      "an"
     ],
     "a": 0,
-    "e": "Afirmativ."
+    "e": "*There are some apples in the bag.* Afirmativ.",
+    "g": {
+     "1": "*Any* merge în întrebări și negații. Aici propoziția e afirmativă.",
+     "2": "*A* merge cu un singur lucru. *Apples* e plural."
+    }
    },
    {
     "id": "eq5-m4",
@@ -24748,7 +25799,11 @@ window.BANK = {
      "many"
     ],
     "a": 0,
-    "e": "Întrebare."
+    "e": "*Is there any milk in the fridge?* Întrebare.",
+    "g": {
+     "1": "*Some* e pentru propoziții afirmative. Întrebările obișnuite cer alt cuvânt.",
+     "3": "*Many* cere plural. Laptele nu se numără."
+    }
    },
    {
     "id": "eq5-m5",
@@ -24757,7 +25812,8 @@ window.BANK = {
     "t": "tf",
     "q": "În negații folosim some.",
     "a": false,
-    "e": "Folosim any."
+    "e": "În negații se pune *any*: *I haven't got any money.*",
+    "g": "*Some* e pentru propoziții afirmative: *I have some money.* Negația cere alt cuvânt."
    },
    {
     "id": "eq5-m6",
@@ -24766,7 +25822,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I like dogs.” nu are articol.",
     "a": true,
-    "e": "În general, plural."
+    "e": "E vorba de câini în general, la plural, deci fără articol.",
+    "g": "Fără articol pare că lipsește ceva. La general, pluralul stă singur: câinii, toți."
    },
    {
     "id": "eq5-1",
@@ -24781,7 +25838,10 @@ window.BANK = {
      "the"
     ],
     "a": 0,
-    "e": "Negație."
+    "e": "*She didn’t take any notice of it.*",
+    "g": {
+     "1": "*Some* e pentru propoziții afirmative. Aici e o negație."
+    }
    },
    {
     "id": "eq5-2",
@@ -24816,7 +25876,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Do you have questions?” e corectă.",
     "a": false,
-    "e": "Do you have any questions?"
+    "e": "La test scrie *any*: *Do you have any questions?* Fără *any* se aude și așa, dar lecția cere forma cu *any*."
    },
    {
     "id": "eq5-4",
@@ -24831,7 +25891,11 @@ window.BANK = {
      "an"
     ],
     "a": 0,
-    "e": "Negație."
+    "e": "*I don’t have any homework today.*",
+    "g": {
+     "1": "*Some* e pentru propoziții afirmative. Aici e o negație.",
+     "2": "*A* cere ceva ce poți număra. Acest substantiv nu se numără."
+    }
    },
    {
     "id": "eq5-5",
@@ -24846,7 +25910,11 @@ window.BANK = {
      "an"
     ],
     "a": 0,
-    "e": "Afirmativ."
+    "e": "*We need some time to finish.* Afirmativ.",
+    "g": {
+     "1": "*Any* merge în întrebări și negații. Aici propoziția e afirmativă.",
+     "2": "*A* cere ceva ce poți număra. Acest substantiv nu se numără."
+    }
    },
    {
     "id": "eq5-6",
@@ -24856,12 +25924,15 @@ window.BANK = {
     "q": "Care e corectă?",
     "o": [
      "There aren’t any discos.",
-     "There aren’t discos.",
+     "There isn’t any discos.",
      "There aren’t some discos.",
      "There not any discos."
     ],
     "a": 0,
-    "e": "Any."
+    "e": "După *aren't* se pune *any* + plural: *There aren't any discos.*",
+    "g": {
+     "2": "*Some* nu merge după *aren't*."
+    }
    },
    {
     "id": "eq5-7",
@@ -24876,7 +25947,10 @@ window.BANK = {
      "an"
     ],
     "a": 0,
-    "e": "În oferte folosim some."
+    "e": "*Would you like some tea?* În oferte folosim some.",
+    "g": {
+     "1": "E întrebare, dar și ofertă. Când inviți pe cineva, folosești cuvântul de la afirmativ."
+    }
    },
    {
     "id": "eq5-8",
@@ -24885,7 +25959,7 @@ window.BANK = {
     "t": "tf",
     "q": "În întrebări folosim de obicei any.",
     "a": true,
-    "e": "Da."
+    "e": "*Do you have any brothers?* La oferte rămâne *some*: *Would you like some tea?*"
    }
   ],
   "unit": "engleza-7-u5"
@@ -24908,7 +25982,12 @@ window.BANK = {
      "lived"
     ],
     "a": 0,
-    "e": "Since + durează până acum."
+    "e": "*I have been living here since 2020.* Since + durează până acum.",
+    "g": {
+     "1": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere *have been* + *-ing*.",
+     "2": "Forma asta arată doar ce se întâmplă acum. Durata cere *have been* + *-ing*.",
+     "3": "Trecutul simplu spune că s-a terminat. Aici continuă și azi."
+    }
    },
    {
     "id": "e6gr-m2",
@@ -24923,7 +26002,10 @@ window.BANK = {
      "un nume"
     ],
     "a": 0,
-    "e": "For two hours."
+    "e": "*For* + cât timp: *for two hours*, *for a year*.",
+    "g": {
+     "1": "Ai schimbat perechea: *for* cu durata, *since* cu momentul de început."
+    }
    },
    {
     "id": "e6gr-m3",
@@ -24938,7 +26020,10 @@ window.BANK = {
      "un nume"
     ],
     "a": 0,
-    "e": "Since Monday."
+    "e": "*Since* + de când: *since Monday*, *since 2020*.",
+    "g": {
+     "1": "Ai schimbat perechea: *for* cu durata, *since* cu momentul de început."
+    }
    },
    {
     "id": "e6gr-m4",
@@ -24953,7 +26038,11 @@ window.BANK = {
      "are"
     ],
     "a": 0,
-    "e": "She → has."
+    "e": "*She has been working here for a year.* She → has.",
+    "g": {
+     "1": "*Have* merge cu *I*, *you*, *we*, *they*. Aici e persoana a III-a.",
+     "2": "*Is* arată doar prezentul. Cu *for* sau *since* ai nevoie de *has been*."
+    }
    },
    {
     "id": "e6gr-m5",
@@ -24968,7 +26057,11 @@ window.BANK = {
      "How long waiting you?"
     ],
     "a": 0,
-    "e": "Have + been + -ing."
+    "e": "Have + been + -ing.",
+    "g": {
+     "1": "*Do you wait* întreabă despre un obicei. Aici cineva așteaptă de ceva timp.",
+     "2": "Subiectul stă după auxiliar, iar durata cere *have been*."
+    }
    },
    {
     "id": "e6gr-m6",
@@ -24983,7 +26076,10 @@ window.BANK = {
      "past continuous"
     ],
     "a": 0,
-    "e": "I have known him."
+    "e": "*Know* arată o stare, deci fără *-ing*: *I have known him for years.*",
+    "g": {
+     "1": "*Know* arată o stare, deci nu primește *-ing*."
+    }
    },
    {
     "id": "e6gr-1",
@@ -24998,7 +26094,11 @@ window.BANK = {
      "learns"
     ],
     "a": 0,
-    "e": "For + have been + -ing."
+    "e": "*I have been learning English for two years.* For + have been + -ing.",
+    "g": {
+     "1": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere *have been* + *-ing*.",
+     "2": "Forma asta arată doar ce se întâmplă acum. Durata cere *have been* + *-ing*."
+    }
    },
    {
     "id": "e6gr-2",
@@ -25007,7 +26107,7 @@ window.BANK = {
     "t": "tf",
     "q": "Since arată momentul de început.",
     "a": true,
-    "e": "Da."
+    "e": "*For two hours* (cât timp), *since Monday* (de când)."
    },
    {
     "id": "e6gr-3",
@@ -25022,7 +26122,12 @@ window.BANK = {
      "Since Wednesday I went to karate."
     ],
     "a": 0,
-    "e": "Since → have been going."
+    "e": "*Since Wednesday* cere un timp care ține până acum: *I have been going*.",
+    "g": {
+     "1": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere *have been* + *-ing*.",
+     "2": "Forma asta arată doar ce se întâmplă acum. Durata cere *have been* + *-ing*.",
+     "3": "Trecutul simplu spune că s-a terminat. Aici continuă și azi."
+    }
    },
    {
     "id": "e6gr-4",
@@ -25037,7 +26142,11 @@ window.BANK = {
      "is been"
     ],
     "a": 0,
-    "e": "He → has been."
+    "e": "*He has been playing since noon.* He → has been.",
+    "g": {
+     "1": "*Have* merge cu *I*, *you*, *we*, *they*. Aici e persoana a III-a.",
+     "3": "*Is* arată doar prezentul. Cu *for* sau *since* ai nevoie de *has been*."
+    }
    },
    {
     "id": "e6gr-5",
@@ -25046,7 +26155,8 @@ window.BANK = {
     "t": "tf",
     "q": "Propoziția „I live here for three years” e corectă.",
     "a": false,
-    "e": "Corect: I have been living."
+    "e": "Corect: I have been living.",
+    "g": "În română spui „locuiesc de trei ani”, la prezent. În engleză, ce a început în trecut și continuă cere present perfect."
    },
    {
     "id": "e6gr-6",
@@ -25087,7 +26197,10 @@ window.BANK = {
      "nu se pune"
     ],
     "a": 0,
-    "e": "Have you been waiting?"
+    "e": "*Have you been waiting?* Auxiliarul trece în față.",
+    "g": {
+     "1": "În întrebare, auxiliarul trece în față: *Have you…?*"
+    }
    }
   ],
   "unit": "engleza-7-u6"
@@ -25110,7 +26223,11 @@ window.BANK = {
      "are"
     ],
     "a": 0,
-    "e": "Părere → will."
+    "e": "*I think it will be hot tomorrow.* Părere → will.",
+    "g": {
+     "1": "Urmează *be*, forma simplă. Înaintea ei stă un verb modal.",
+     "3": "Urmează *be*, forma simplă. Înaintea ei stă un verb modal."
+    }
    },
    {
     "id": "e7gr-m2",
@@ -25125,7 +26242,10 @@ window.BANK = {
      "nimic"
     ],
     "a": 0,
-    "e": "Aranjament."
+    "e": "Biletul e cumpărat, deci planul e stabilit: *I'm going to a concert on Saturday.*",
+    "g": {
+     "1": "*Will* e pentru predicții și decizii pe loc. Cu biletul în mână, totul e stabilit."
+    }
    },
    {
     "id": "e7gr-m3",
@@ -25155,7 +26275,10 @@ window.BANK = {
      "left"
     ],
     "a": 0,
-    "e": "Plan stabilit."
+    "e": "*We are leaving on Saturday. The taxi is booked.* Plan stabilit.",
+    "g": {
+     "1": "*Will* ar fi o decizie pe loc. Taxiul e deja rezervat."
+    }
    },
    {
     "id": "e7gr-m5",
@@ -25170,7 +26293,10 @@ window.BANK = {
      "is"
     ],
     "a": 0,
-    "e": "Predicție."
+    "e": "*I’m sure you will do well in the test.* Predicție.",
+    "g": {
+     "1": "*Are* cere *-ing*. Aici urmează verbul simplu, *do*."
+    }
    },
    {
     "id": "e7gr-m6",
@@ -25185,7 +26311,10 @@ window.BANK = {
      "had"
     ],
     "a": 0,
-    "e": "I think + will."
+    "e": "*I think* introduce o părere despre viitor: *I think it will rain.*",
+    "g": {
+     "1": "Forma cu *-ing* e pentru planuri stabilite. *I think* introduce o părere."
+    }
    },
    {
     "id": "e7gr-1",
@@ -25200,7 +26329,11 @@ window.BANK = {
      "am not"
     ],
     "a": 0,
-    "e": "Predicție negativă."
+    "e": "*I’m sure it won’t rain tomorrow.* Predicție negativă.",
+    "g": {
+     "1": "*Isn't* cere *-ing*. Aici urmează verbul simplu.",
+     "2": "*Doesn't* e pentru prezent, pentru obiceiuri. *Tomorrow* cere viitorul."
+    }
    },
    {
     "id": "e7gr-2",
@@ -25209,7 +26342,7 @@ window.BANK = {
     "t": "tf",
     "q": "Present continuous poate arăta un plan stabilit.",
     "a": true,
-    "e": "Da."
+    "e": "Biletul e cumpărat, deci planul e stabilit: *I'm going to a concert on Saturday.*"
    },
    {
     "id": "e7gr-3",
@@ -25224,7 +26357,10 @@ window.BANK = {
      "went"
     ],
     "a": 0,
-    "e": "Plan stabilit."
+    "e": "*I’m going to a concert on Saturday.* Plan stabilit.",
+    "g": {
+     "1": "După *will* nu se pune *to*, iar biletul arată un plan deja stabilit."
+    }
    },
    {
     "id": "e7gr-4",
@@ -25239,7 +26375,10 @@ window.BANK = {
      "I’m sure you did well next week."
     ],
     "a": 0,
-    "e": "Predicție → will."
+    "e": "Nu știi sigur, doar prezici: *I'm sure you'll do well.*",
+    "g": {
+     "1": "Forma cu *-ing* arată un plan stabilit. Nota la test e doar o predicție."
+    }
    },
    {
     "id": "e7gr-5",
@@ -25248,7 +26387,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I will go to a party on Saturday” e cea mai bună variantă când invitația e deja primită.",
     "a": false,
-    "e": "Mai bine: I’m going."
+    "e": "Planul e deja stabilit, deci sună mai bine *I'm going to a party on Saturday.*",
+    "g": "Cu invitația primită, planul e stabilit. Atunci se potrivește mai bine forma cu *-ing*."
    },
    {
     "id": "e7gr-6",
@@ -25289,7 +26429,11 @@ window.BANK = {
      "cu -s"
     ],
     "a": 0,
-    "e": "Will + base form."
+    "e": "După *will* verbul rămâne simplu: *She will come*, *it won't rain*.",
+    "g": {
+     "3": "Verbele modale nu lasă *-s*, nici la *he* sau *she*.",
+     "1": "*-ing* ar avea nevoie și de *be*."
+    }
    }
   ],
   "unit": "engleza-7-u7"
@@ -25312,7 +26456,11 @@ window.BANK = {
      "got"
     ],
     "a": 0,
-    "e": "După when: present simple."
+    "e": "*When I get home, I’ll call you.* După when: present simple.",
+    "g": {
+     "1": "În română spui „când voi ajunge”. După *when* sau *as soon as*, engleza folosește prezentul.",
+     "3": "*Got* e trecut. *I'll call* arată viitorul."
+    }
    },
    {
     "id": "e8gr-m2",
@@ -25327,7 +26475,7 @@ window.BANK = {
      "did"
     ],
     "a": 0,
-    "e": "Partea principală: will."
+    "e": "*If it rains, we’ll stay in.* Partea principală: will."
    },
    {
     "id": "e8gr-m3",
@@ -25342,7 +26490,10 @@ window.BANK = {
      "winning"
     ],
     "a": 0,
-    "e": "Predicție: will."
+    "e": "*Who will win the next match?* Predicție: will.",
+    "g": {
+     "1": "*Wins* arată un obicei. Meciul următor încă nu s-a jucat."
+    }
    },
    {
     "id": "e8gr-m4",
@@ -25357,7 +26508,10 @@ window.BANK = {
      "did"
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*Should* spune ce ar fi bine să faci: *You should sleep more.*",
+    "g": {
+     "1": "*Will* spune ce se va întâmpla. Un sfat spune ce ar fi bine."
+    }
    },
    {
     "id": "e8gr-m5",
@@ -25372,7 +26526,11 @@ window.BANK = {
      "aren’t"
     ],
     "a": 0,
-    "e": "Shouldn’t."
+    "e": "*You shouldn’t drink fizzy drinks every day.*",
+    "g": {
+     "1": "*Won't* prezice ceva. Un sfat negativ se face cu alt verb modal.",
+     "2": "*Don't* descrie un obicei. Un sfat negativ cere un verb modal."
+    }
    },
    {
     "id": "e8gr-m6",
@@ -25387,7 +26545,11 @@ window.BANK = {
      "As soon as I arriving, I’ll call."
     ],
     "a": 0,
-    "e": "Arrive + will call."
+    "e": "După *when* și *as soon as* vine prezentul, iar *will* stă în cealaltă parte.",
+    "g": {
+     "1": "În română spui „când voi ajunge”. După *when* sau *as soon as*, engleza folosește prezentul.",
+     "2": "Condiția e bună, dar rezultatul are nevoie de viitor."
+    }
    },
    {
     "id": "e8gr-1",
@@ -25402,7 +26564,11 @@ window.BANK = {
      "When will I get home, I’ll text."
     ],
     "a": 0,
-    "e": "Present simple după when."
+    "e": "După *when* și *as soon as* vine prezentul, iar *will* stă în cealaltă parte.",
+    "g": {
+     "1": "În română spui „când voi ajunge”. După *when* sau *as soon as*, engleza folosește prezentul.",
+     "2": "*Will* a ajuns la sfârșit. Locul lui e înaintea verbului."
+    }
    },
    {
     "id": "e8gr-2",
@@ -25411,7 +26577,8 @@ window.BANK = {
     "t": "tf",
     "q": "După if folosim de obicei will.",
     "a": false,
-    "e": "Present simple după if."
+    "e": "*Will* nu stă lângă *if*: *If it rains, we'll stay home.*",
+    "g": "În română spui „dacă va ploua”. În engleză, după *if* se pune prezentul."
    },
    {
     "id": "e8gr-3",
@@ -25426,7 +26593,11 @@ window.BANK = {
      "do not"
     ],
     "a": 0,
-    "e": "Should not."
+    "e": "*In my opinion, you should not move schools.*",
+    "g": {
+     "1": "*Will not* prezice ceva. *In my opinion* introduce un sfat.",
+     "3": "*Do not* e un ordin sau un obicei. *In my opinion* introduce un sfat."
+    }
    },
    {
     "id": "e8gr-4",
@@ -25441,7 +26612,10 @@ window.BANK = {
      "You sleep."
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*Should* spune ce ar fi bine să faci: *You should sleep more.*",
+    "g": {
+     "1": "*Will* prezice. Sfatul spune ce ar fi bine să faci."
+    }
    },
    {
     "id": "e8gr-5",
@@ -25450,7 +26624,7 @@ window.BANK = {
     "t": "tf",
     "q": "Present simple poate arăta viitorul la orare.",
     "a": true,
-    "e": "The train leaves at 7."
+    "e": "Orele din program sunt fixe, de aceea stau la prezentul simplu: *The train leaves at 7.*"
    },
    {
     "id": "e8gr-6",
@@ -25491,7 +26665,10 @@ window.BANK = {
      "So I saw you."
     ],
     "a": 0,
-    "e": "Promisiune: will."
+    "e": "E o promisiune despre viitor: *So I'll see you on the 15th.*",
+    "g": {
+     "1": "*Am* și verbul simplu nu merg împreună."
+    }
    }
   ],
   "unit": "engleza-7-u8"
@@ -25514,7 +26691,10 @@ window.BANK = {
      "He this week will look at my project."
     ],
     "a": 0,
-    "e": "Timpul la sfârșit."
+    "e": "Verbul și complementul rămân împreună, iar timpul merge la sfârșit: *I'll do it now.*",
+    "g": {
+     "1": "În română poți spune „mă uit azi la proiect”. În engleză, timpul nu rupe verbul de complementul lui."
+    }
    },
    {
     "id": "e9gr-m2",
@@ -25529,7 +26709,10 @@ window.BANK = {
      "nu se scrie"
     ],
     "a": 0,
-    "e": "La sfârșit."
+    "e": "Verbul și complementul rămân împreună, iar timpul merge la sfârșit: *I'll do it now.*",
+    "g": {
+     "1": "Între verb și obiect nu se pune nimic. Caută un loc mai liber."
+    }
    },
    {
     "id": "e9gr-m3",
@@ -25544,7 +26727,7 @@ window.BANK = {
      "straight help"
     ],
     "a": 0,
-    "e": "Straight away."
+    "e": "*I can’t help you straight away.*"
    },
    {
     "id": "e9gr-m4",
@@ -25559,7 +26742,11 @@ window.BANK = {
      "didn’t"
     ],
     "a": 0,
-    "e": "Can → can’t."
+    "e": "*She can swim, can’t she?* Can → can’t.",
+    "g": {
+     "1": "Verbul modal sau *be* se repetă în tag. *Do* apare doar la verbele obișnuite.",
+     "2": "*Can* e auxiliarul. Tag-ul îl repetă pe el, nu pe *be*."
+    }
    },
    {
     "id": "e9gr-m5",
@@ -25574,7 +26761,11 @@ window.BANK = {
      "are"
     ],
     "a": 0,
-    "e": "Negativ → did."
+    "e": "*You didn’t finish work at six, did you?* Negativ → did.",
+    "g": {
+     "1": "Partea întâi e deja negativă, deci tag-ul trebuie să fie pozitiv.",
+     "2": "*Didn't* e la trecut. Și tag-ul rămâne la trecut."
+    }
    },
    {
     "id": "e9gr-m6",
@@ -25589,7 +26780,11 @@ window.BANK = {
      "don’t I?"
     ],
     "a": 0,
-    "e": "Aren’t I."
+    "e": "*I am* are un tag neregulat: *I'm right, aren't I?*",
+    "g": {
+     "1": "*Amn't* pare logic, dar nu se folosește. Engleza împrumută aici o altă formă.",
+     "3": "Verbul e *am*, nu un verb obișnuit, deci *do* nu apare."
+    }
    },
    {
     "id": "e9gr-1",
@@ -25604,7 +26799,10 @@ window.BANK = {
      "I now will to him talk."
     ],
     "a": 0,
-    "e": "Now la sfârșit."
+    "e": "Verbul și complementul rămân împreună, iar timpul merge la sfârșit: *I'll do it now.*",
+    "g": {
+     "1": "În română poți spune „mă uit azi la proiect”. În engleză, timpul nu rupe verbul de complementul lui."
+    }
    },
    {
     "id": "e9gr-2",
@@ -25613,7 +26811,8 @@ window.BANK = {
     "t": "tf",
     "q": "Expresia de timp poate sta între verb și complement.",
     "a": false,
-    "e": "Nu."
+    "e": "Nu spui *I'll do now my homework*, ci *I'll do my homework now*.",
+    "g": "În română poți spune „mă uit azi la proiect”. În engleză, timpul nu rupe verbul de complementul lui."
    },
    {
     "id": "e9gr-3",
@@ -25628,7 +26827,11 @@ window.BANK = {
      "aren’t it"
     ],
     "a": 0,
-    "e": "Is → isn’t it."
+    "e": "*This is a good idea, isn’t it?* Is → isn’t it.",
+    "g": {
+     "1": "Verbul e *is*. Tag-ul îl repetă pe el, nu pe *do*.",
+     "3": "*Aren't* e pentru plural. *This* înseamnă *it*."
+    }
    },
    {
     "id": "e9gr-4",
@@ -25643,7 +26846,10 @@ window.BANK = {
      "didn’t"
     ],
     "a": 0,
-    "e": "Is → isn’t."
+    "e": "*He is working on his project, isn’t he?* Is → isn’t.",
+    "g": {
+     "1": "Verbul modal sau *be* se repetă în tag. *Do* apare doar la verbele obișnuite."
+    }
    },
    {
     "id": "e9gr-5",
@@ -25652,7 +26858,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pentru verbe obișnuite folosim do / does / did în tag.",
     "a": true,
-    "e": "Da."
+    "e": "*You like it, don't you? She sings, doesn't she? They left, didn't they?*"
    },
    {
     "id": "e9gr-6",
@@ -25693,7 +26899,10 @@ window.BANK = {
      "Immediately I will do suggest."
     ],
     "a": 0,
-    "e": "Timp la sfârșit."
+    "e": "Verbul și complementul rămân împreună, iar timpul merge la sfârșit: *I'll do it now.*",
+    "g": {
+     "1": "*Immediately* a rupt verbul de complement. Timpul merge la sfârșit."
+    }
    }
   ],
   "unit": "engleza-7-u9"
@@ -25716,7 +26925,10 @@ window.BANK = {
      "Unde ești?"
     ],
     "a": 0,
-    "e": "Hurt = a durea."
+    "e": "Hurt = a durea.",
+    "g": {
+     "2": "„Ești bine?” e *Are you OK?*. *Hurt* ține de durere."
+    }
    },
    {
     "id": "e7e-m2",
@@ -25731,7 +26943,10 @@ window.BANK = {
      "Unde mergi?"
     ],
     "a": 0,
-    "e": "Ce s-a întâmplat."
+    "e": "*What's the matter?* întreabă ce problemă ai.",
+    "g": {
+     "1": "„Ce oră e?” e *What's the time?*. *Matter* înseamnă problemă."
+    }
    },
    {
     "id": "e7e-m3",
@@ -25761,7 +26976,10 @@ window.BANK = {
      "earache"
     ],
     "a": 0,
-    "e": "Backache."
+    "e": "Backache.",
+    "g": {
+     "1": "*Head* înseamnă cap. Ben are altă problemă, la spate."
+    }
    },
    {
     "id": "e7e-m5",
@@ -25785,7 +27003,7 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă ai mereu aceeași problemă, e important să mergi la doctor.",
     "a": true,
-    "e": "Da."
+    "e": "O durere care se repetă trebuie văzută de medic."
    },
    {
     "id": "e7e-1",
@@ -25857,7 +27075,7 @@ window.BANK = {
     "at": "final",
     "sec": "ajutor",
     "t": "mcq",
-    "q": "Cui spui dacă ai un cap care te doare?",
+    "q": "Cui spui dacă te doare capul?",
     "o": [
      "unui adult",
      "nimănui",
@@ -25895,7 +27113,10 @@ window.BANK = {
      "durere de mână"
     ],
     "a": 0,
-    "e": "Back."
+    "e": "*Backache* = durere de spate.",
+    "g": {
+     "1": "*Head* e cap, *back* e spate. *-ache* înseamnă durere."
+    }
    },
    {
     "id": "e7e-8",
@@ -25904,7 +27125,8 @@ window.BANK = {
     "t": "tf",
     "q": "Doar adulții cer ajutor.",
     "a": false,
-    "e": "Toți cer ajutor."
+    "e": "Oricine are voie să ceară ajutor, oricât de mic sau de mare ar fi.",
+    "g": "Oricine poate cere ajutor. În dialog îl cer chiar elevii."
    }
   ],
   "unit": "engleza-7-u7"
@@ -25957,7 +27179,10 @@ window.BANK = {
      "vecini"
     ],
     "a": 0,
-    "e": "Tracks."
+    "e": "*Tracks* = șine.",
+    "g": {
+     "1": "Aici *tracks* sunt cele de tren, pe care merg copiii din India."
+    }
    },
    {
     "id": "e3k-m4",
@@ -25972,7 +27197,10 @@ window.BANK = {
      "rapid"
     ],
     "a": 0,
-    "e": "Tiny."
+    "e": "*Tiny* = foarte mic.",
+    "g": {
+     "1": "Foarte mare e *huge*. *Tiny* e opusul."
+    }
    },
    {
     "id": "e3k-m5",
@@ -26002,7 +27230,10 @@ window.BANK = {
      "5000 km"
     ],
     "a": 0,
-    "e": "119."
+    "e": "119.",
+    "g": {
+     "1": "15 km e cifra din manual, pentru lățime, și e greșită. Întrebarea cere lungimea."
+    }
    },
    {
     "id": "e3k-1",
@@ -26046,7 +27277,8 @@ window.BANK = {
     "t": "tf",
     "q": "Chetla e în Delhi.",
     "a": false,
-    "e": "Kolkata."
+    "e": "Chetla e un cartier din Kolkata, în estul Indiei.",
+    "g": "Orașele mari din India se confundă ușor. Chetla e în est, în Kolkata."
    },
    {
     "id": "e3k-4",
@@ -26076,7 +27308,7 @@ window.BANK = {
      "niciodată"
     ],
     "a": 0,
-    "e": "On time."
+    "e": "*On time* = la timp."
    },
    {
     "id": "e3k-6",
@@ -26085,7 +27317,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ciliwung are 15 km lățime.",
     "a": false,
-    "e": "Nu."
+    "e": "Râul are 119 km lungime. 15 km lățime e o greșeală din manual.",
+    "g": "15 km ar fi cât un oraș întreg. Râul are 119 km lungime și e mult mai îngust."
    },
    {
     "id": "e3k-7",
@@ -26123,7 +27356,11 @@ window.BANK = {
      "mustn't"
     ],
     "a": 0,
-    "e": "Necesar."
+    "e": "*They have to wash their faces.*",
+    "g": {
+     "3": "*Mustn't* înseamnă interzis. Aici e necesar.",
+     "2": "*Has* merge cu *he*, *she*, *it*. *They* e plural."
+    }
    },
    {
     "id": "e1c-m2",
@@ -26138,7 +27375,11 @@ window.BANK = {
      "not have to"
     ],
     "a": 0,
-    "e": "Doesn't."
+    "e": "*She doesn't have to hurry.*",
+    "g": {
+     "1": "*Don't* merge cu *I*, *you*, *we*, *they*. Aici e persoana a III-a.",
+     "2": "Ai negat direct verbul *have*. *Have to* se neagă cu *do*."
+    }
    },
    {
     "id": "e1c-m3",
@@ -26153,7 +27394,11 @@ window.BANK = {
      "having to"
     ],
     "a": 0,
-    "e": "Has to."
+    "e": "*He, she, it* cer *has to*: *He has to study.*",
+    "g": {
+     "1": "*Have* merge cu *I*, *you*, *we*, *they*. Aici e persoana a III-a.",
+     "2": "*Have* e neregulat: nu primește doar *-s*."
+    }
    },
    {
     "id": "e1c-m4",
@@ -26168,7 +27413,11 @@ window.BANK = {
      "Is"
     ],
     "a": 0,
-    "e": "Do."
+    "e": "*Do I have to help?*",
+    "g": {
+     "1": "*Does* merge cu *he*, *she*, *it*. Subiectul e *I*.",
+     "2": "*Am* cere *-ing* sau un adjectiv. *Have to* face întrebarea cu alt auxiliar."
+    }
    },
    {
     "id": "e1c-m5",
@@ -26180,10 +27429,14 @@ window.BANK = {
      "has to",
      "have to",
      "doesn't have",
-     "must"
+     "having to"
     ],
     "a": 0,
-    "e": "Has to."
+    "e": "*My sister* = *she*, deci *has to*: *She has to stay in bed.*",
+    "g": {
+     "1": "*Have* merge cu *I*, *you*, *we*, *they*. Aici e persoana a III-a.",
+     "2": "Lipsește *to*, iar cine e bolnav are nevoie de odihnă."
+    }
    },
    {
     "id": "e1c-m6",
@@ -26198,7 +27451,10 @@ window.BANK = {
      "don't"
     ],
     "a": 0,
-    "e": "Have to."
+    "e": "*Your room is terrible! You have to tidy it up.*",
+    "g": {
+     "2": "*Has* merge cu *he*, *she*, *it*. Subiectul e *you*."
+    }
    },
    {
     "id": "e1c-1",
@@ -26233,7 +27489,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Don't have to” înseamnă „e interzis”.",
     "a": false,
-    "e": "Nu e necesar."
+    "e": "*You don't have to come* = nu e nevoie să vii, dar poți.",
+    "g": "Interzis e *mustn't*. *Don't have to* te lasă să alegi."
    },
    {
     "id": "e1c-3",
@@ -26248,7 +27505,11 @@ window.BANK = {
      "don't have to"
     ],
     "a": 0,
-    "e": "Nu e nevoie."
+    "e": "*Mario's English is perfect. He doesn't have to study.* Nu e nevoie.",
+    "g": {
+     "3": "*Don't* merge cu *I*, *you*, *we*, *they*. Aici e persoana a III-a.",
+     "1": "Engleza lui e deja perfectă, deci nu e nevoie să învețe."
+    }
    },
    {
     "id": "e1c-4",
@@ -26263,7 +27524,11 @@ window.BANK = {
      "do"
     ],
     "a": 0,
-    "e": "Does."
+    "e": "*Yes, he does.*",
+    "g": {
+     "1": "*Has* pare logic, dar răspunsul scurt repetă auxiliarul cu care începe întrebarea.",
+     "3": "*Do* merge cu *I*, *you*, *we*, *they*. Subiectul e *he*."
+    }
    },
    {
     "id": "e1c-5",
@@ -26272,7 +27537,7 @@ window.BANK = {
     "t": "tf",
     "q": "După have to urmează un verb la infinitiv.",
     "a": true,
-    "e": "Da."
+    "e": "*I have to go, she has to go*: după *to* verbul e simplu."
    },
    {
     "id": "e1c-6",
@@ -26287,7 +27552,10 @@ window.BANK = {
      "doesn't"
     ],
     "a": 0,
-    "e": "Nu e nevoie."
+    "e": "*I can hear you very well. You don't have to shout!* Nu e nevoie.",
+    "g": {
+     "1": "Dacă te aud foarte bine, nu e nevoie să strigi."
+    }
    },
    {
     "id": "e1c-7",
@@ -26302,7 +27570,11 @@ window.BANK = {
      "they aren't"
     ],
     "a": 0,
-    "e": "Don't."
+    "e": "*No, they don't.*",
+    "g": {
+     "1": "*Doesn't* merge cu *he*, *she*, *it*. *They* e plural.",
+     "2": "Întrebarea începe cu *Do*. Răspunsul scurt repetă același auxiliar."
+    }
    }
   ],
   "unit": "engleza-7-u1"
@@ -26325,7 +27597,11 @@ window.BANK = {
      "o specie de plante"
     ],
     "a": 0,
-    "e": "Endangered."
+    "e": "*An endangered species* = o specie pe cale de dispariție.",
+    "g": {
+     "2": "Periculos e *dangerous*. *Endangered* e în pericol, nu periculos.",
+     "1": "Nu e o specie nouă. *Danger* înseamnă pericol: cineva o amenință."
+    }
    },
    {
     "id": "e8a-m2",
@@ -26340,7 +27616,7 @@ window.BANK = {
      "un râu frumos"
     ],
     "a": 0,
-    "e": "Polluted."
+    "e": "*A polluted river* este un râu poluat."
    },
    {
     "id": "e8a-m3",
@@ -26385,7 +27661,11 @@ window.BANK = {
      "300"
     ],
     "a": 0,
-    "e": "About 3,000."
+    "e": "About 3,000.",
+    "g": {
+     "1": "100 000 erau acum un secol. Azi au rămas mult mai puțini.",
+     "3": "Ai pierdut un zero. Sunt câteva mii."
+    }
    },
    {
     "id": "e8a-m6",
@@ -26400,7 +27680,10 @@ window.BANK = {
      "pește"
     ],
     "a": 0,
-    "e": "Rising."
+    "e": "*Rising sea levels* = nivelul mării crește.",
+    "g": {
+     "1": "*Rise* înseamnă a crește. A scădea e *fall*."
+    }
    },
    {
     "id": "e8a-1",
@@ -26435,7 +27718,8 @@ window.BANK = {
     "t": "tf",
     "q": "Temperaturile mării scad, iar nivelul urcă.",
     "a": false,
-    "e": "Ambele cresc."
+    "e": "Apa se încălzește, iar nivelul mării crește: amândouă urcă.",
+    "g": "Prima parte e greșită: apa se încălzește, iar gheața topită ridică nivelul."
    },
    {
     "id": "e8a-3",
@@ -26450,7 +27734,7 @@ window.BANK = {
      "gheața dispare mereu"
     ],
     "a": 0,
-    "e": "Melt."
+    "e": "*The ice caps are melting* = calotele glaciare se topesc."
    },
    {
     "id": "e8a-4",
@@ -26480,7 +27764,7 @@ window.BANK = {
      "dacă vii"
     ],
     "a": 0,
-    "e": "Go on."
+    "e": "*If things go on like this* = dacă lucrurile continuă așa."
    },
    {
     "id": "e8a-6",
@@ -26504,7 +27788,10 @@ window.BANK = {
      "animal"
     ],
     "a": 0,
-    "e": "Landscape."
+    "e": "*Landscape* = peisaj.",
+    "g": {
+     "1": "*Land* înseamnă pământ, dar cuvântul întreg e ce vezi în jur."
+    }
    },
    {
     "id": "e8a-8",
@@ -26542,7 +27829,10 @@ window.BANK = {
      "vrea să strângă"
     ],
     "a": 0,
-    "e": "Has to."
+    "e": "*Maria has to clear the table* = trebuie să strângă masa.",
+    "g": {
+     "1": "„Poate” e *can*. *Has to* arată o obligație."
+    }
    },
    {
     "id": "e1n-m2",
@@ -26557,7 +27847,10 @@ window.BANK = {
      "gătește mult"
     ],
     "a": 0,
-    "e": "Nu e necesar."
+    "e": "*She doesn't have to cook* = nu e necesar să gătească.",
+    "g": {
+     "1": "Interzis e *mustn't*. *Don't have to* te lasă să alegi."
+    }
    },
    {
     "id": "e1n-m3",
@@ -26667,7 +27960,7 @@ window.BANK = {
      "likes"
     ],
     "a": 0,
-    "e": "Has to."
+    "e": "*She has to tidy her room* = trebuie să facă ordine."
    },
    {
     "id": "e1n-4",
@@ -26682,7 +27975,10 @@ window.BANK = {
      "mustn't"
     ],
     "a": 0,
-    "e": "Doesn't."
+    "e": "*She doesn't have to cook* = nu e nevoie să gătească.",
+    "g": {
+     "3": "*Mustn't* înseamnă interzis, nu inutil."
+    }
    },
    {
     "id": "e1n-5",
@@ -26721,7 +28017,12 @@ window.BANK = {
      "haves to"
     ],
     "a": 0,
-    "e": "Has to."
+    "e": "*She has to vacuum her room once a week.*",
+    "g": {
+     "1": "*Have* merge cu *I*, *you*, *we*, *they*. *She* cere altă formă.",
+     "3": "*Have* e neregulat: nu primește doar *-s*.",
+     "2": "După *doesn't* verbul e la forma de bază, iar aici propoziția e afirmativă."
+    }
    }
   ],
   "unit": "engleza-7-u1"
@@ -26744,7 +28045,10 @@ window.BANK = {
      "a pune masa"
     ],
     "a": 0,
-    "e": "Vacuum."
+    "e": "*Vacuum the floor* = a da cu aspiratorul.",
+    "g": {
+     "1": "A mătura e *sweep*. *Vacuum* seamănă cu „vid”: aparatul trage aerul."
+    }
    },
    {
     "id": "e1h-m2",
@@ -26759,7 +28063,7 @@ window.BANK = {
      "a mătura"
     ],
     "a": 0,
-    "e": "Ironing."
+    "e": "*Do the ironing* = a călca."
    },
    {
     "id": "e1h-m3",
@@ -26774,7 +28078,10 @@ window.BANK = {
      "a mânca"
     ],
     "a": 0,
-    "e": "Set."
+    "e": "*Set the table* = a pune masa.",
+    "g": {
+     "1": "Ai schimbat perechea. *Clear* înseamnă a elibera, *set* a așeza."
+    }
    },
    {
     "id": "e1h-m4",
@@ -26789,7 +28096,10 @@ window.BANK = {
      "a muta masa"
     ],
     "a": 0,
-    "e": "Clear."
+    "e": "*Clear the table* = a strânge masa.",
+    "g": {
+     "1": "Ai schimbat perechea. *Clear* înseamnă a elibera, *set* a așeza."
+    }
    },
    {
     "id": "e1h-m5",
@@ -26804,7 +28114,10 @@ window.BANK = {
      "clear the bed"
     ],
     "a": 0,
-    "e": "Make."
+    "e": "Make.",
+    "g": {
+     "1": "În română „faci” patul și „faci” curat. Engleza are două verbe, iar patul îl „creezi” la loc."
+    }
    },
    {
     "id": "e1h-m6",
@@ -26819,7 +28132,10 @@ window.BANK = {
      "tidy the washing-up"
     ],
     "a": 0,
-    "e": "Do."
+    "e": "Do.",
+    "g": {
+     "1": "*Make* e pentru ce creezi. Vasele sunt o treabă, deci merg cu celălalt verb."
+    }
    },
    {
     "id": "e1h-1",
@@ -26869,7 +28185,7 @@ window.BANK = {
      "e rapid"
     ],
     "a": 0,
-    "e": "Not fair."
+    "e": "*It's not fair* = nu e corect."
    },
    {
     "id": "e1h-4",
@@ -26884,7 +28200,10 @@ window.BANK = {
      "Everyone think."
     ],
     "a": 0,
-    "e": "Should."
+    "e": "Should.",
+    "g": {
+     "1": "*Shouldn't* înseamnă că n-ar trebui. Propoziția e afirmativă."
+    }
    },
    {
     "id": "e1h-5",
@@ -26908,7 +28227,10 @@ window.BANK = {
      "a repara mașina"
     ],
     "a": 0,
-    "e": "Load."
+    "e": "*Load the dishwasher* = a încărca mașina de spălat vase.",
+    "g": {
+     "1": "A goli e *unload*. *Load* înseamnă a încărca."
+    }
    },
    {
     "id": "e1h-7",
@@ -26923,7 +28245,7 @@ window.BANK = {
      "a călca"
     ],
     "a": 0,
-    "e": "Shopping."
+    "e": "*Do the shopping* = a face cumpărături."
    }
   ],
   "unit": "engleza-7-u1"
@@ -26946,7 +28268,7 @@ window.BANK = {
      "ceapă"
     ],
     "a": 0,
-    "e": "Radish."
+    "e": "*Radish* este ridiche."
    },
    {
     "id": "e8e-m2",
@@ -26958,7 +28280,7 @@ window.BANK = {
      "în nordul Angliei",
      "în Franța",
      "în SUA",
-     "în Romania"
+     "în România"
     ],
     "a": 0,
     "e": "North of England."
@@ -26991,7 +28313,10 @@ window.BANK = {
      "nimeni"
     ],
     "a": 0,
-    "e": "Everyone."
+    "e": "Everyone.",
+    "g": {
+     "1": "Legumele cresc pe teren public și nu costă nimic. Nu sunt rezervate cuiva."
+    }
    },
    {
     "id": "e8e-m5",
@@ -27006,7 +28331,11 @@ window.BANK = {
      "does"
     ],
     "a": 0,
-    "e": "First conditional."
+    "e": "*If everybody helps, it will work.* First conditional.",
+    "g": {
+     "1": "*Would* e pentru situații imaginare. *Helps* arată o condiție reală.",
+     "3": "*Does* face prezentul. Rezultatul lui *if* e la viitor."
+    }
    },
    {
     "id": "e8e-m6",
@@ -27021,7 +28350,7 @@ window.BANK = {
      "magazin"
     ],
     "a": 0,
-    "e": "Council."
+    "e": "*Council* = primărie."
    },
    {
     "id": "e8e-1",
@@ -27056,7 +28385,8 @@ window.BANK = {
     "t": "tf",
     "q": "Legumele din proiect sunt vândute scump.",
     "a": false,
-    "e": "Gratuite."
+    "e": "Legumele cresc în locuri publice și le poate lua oricine, gratuit.",
+    "g": "Ideea proiectului e să împarți mâncarea, nu să câștigi din ea."
    },
    {
     "id": "e8e-3",
@@ -27071,7 +28401,7 @@ window.BANK = {
      "copaci"
     ],
     "a": 0,
-    "e": "Herbs."
+    "e": "*Herbs* = ierburi aromatice."
    },
    {
     "id": "e8e-4",
@@ -27140,7 +28470,7 @@ window.BANK = {
      "semafor"
     ],
     "a": 0,
-    "e": "Roundabout."
+    "e": "*Roundabout* = sens giratoriu."
    }
   ],
   "unit": "engleza-7-u8"
@@ -27163,7 +28493,10 @@ window.BANK = {
      "oricine, dar nu toți"
     ],
     "a": 0,
-    "e": "Every- = toți / tot."
+    "e": "Every- = toți / tot.",
+    "g": {
+     "1": "„Cineva” e *someone*. *Every-* înseamnă tot, toți."
+    }
    },
    {
     "id": "e5b-m2",
@@ -27178,7 +28511,10 @@ window.BANK = {
      "everywhere"
     ],
     "a": 0,
-    "e": "No- + -where."
+    "e": "No- + -where.",
+    "g": {
+     "2": "*Anywhere* e „oriunde”. „Nicăieri” începe cu *no-*."
+    }
    },
    {
     "id": "e5b-m3",
@@ -27187,7 +28523,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „everyone” verbul se pune la plural.",
     "a": false,
-    "e": "Verbul e la singular: Everyone is here."
+    "e": "Verbul e la singular: Everyone is here.",
+    "g": "În română spui „toți sunt”. În engleză *everyone* se poartă ca *he*: *is*, *likes*."
    },
    {
     "id": "e5b-m4",
@@ -27202,7 +28539,10 @@ window.BANK = {
      "no one are"
     ],
     "a": 0,
-    "e": "Negativ + persoană: anyone."
+    "e": "*I can't see anyone in the room.* Negativ + persoană: anyone.",
+    "g": {
+     "1": "*Some-* e pentru propoziții afirmative. *Can't* face propoziția negativă."
+    }
    },
    {
     "id": "e5b-m5",
@@ -27211,7 +28551,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cu „nothing” propoziția poate avea și „don't” (nothing don't).",
     "a": false,
-    "e": "No- face deja negația."
+    "e": "No- face deja negația.",
+    "g": "În română ai două negații: „nimeni nu știe”. În engleză ajunge una, cea din *no-*."
    },
    {
     "id": "e5b-m6",
@@ -27226,7 +28567,10 @@ window.BANK = {
      "everything"
     ],
     "a": 0,
-    "e": "În oferte se folosește some-."
+    "e": "*Would you like something to drink?* În oferte se folosește some-.",
+    "g": {
+     "1": "E întrebare, dar și ofertă. Când inviți pe cineva, folosești forma de la afirmativ."
+    }
    },
    {
     "id": "e5b-1",
@@ -27267,7 +28611,10 @@ window.BANK = {
      "Anyone"
     ],
     "a": 0,
-    "e": "Nimeni → no one (verb afirmativ)."
+    "e": "*No one likes it when you shout in your messages.* Nimeni → no one (verb afirmativ).",
+    "g": {
+     "3": "*Anyone* e „oricine”. „Nimeni” începe cu *no*."
+    }
    },
    {
     "id": "e5b-3",
@@ -27282,7 +28629,11 @@ window.BANK = {
      "everything"
     ],
     "a": 0,
-    "e": "În întrebări: any-."
+    "e": "*Is there anything in the box?* În întrebări: any-.",
+    "g": {
+     "1": "*Some-* e pentru propoziții afirmative. Întrebările obișnuite cer altă formă.",
+     "2": "*Nothing* înseamnă nimic. Întrebarea e „e ceva în cutie?”."
+    }
    },
    {
     "id": "e5b-4",
@@ -27291,7 +28642,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Nobody doesn't know the answer.” este corectă.",
     "a": false,
-    "e": "Corect: Nobody knows the answer."
+    "e": "Corect: Nobody knows the answer.",
+    "g": "În română ai două negații: „nimeni nu știe”. În engleză ajunge una, cea din *no-*."
    },
    {
     "id": "e5b-5",
@@ -27306,7 +28658,10 @@ window.BANK = {
      "everyone aren't"
     ],
     "a": 0,
-    "e": "Nimeni nu știa → no one knew."
+    "e": "*The teacher asked a question, but no one knew the answer.* Nimeni nu știa → no one knew.",
+    "g": {
+     "1": "*Anyone knew* n-are nicio negație, iar *but* arată că răspunsul a lipsit."
+    }
    },
    {
     "id": "e5b-6",
@@ -27321,7 +28676,10 @@ window.BANK = {
      "nowhere"
     ],
     "a": 0,
-    "e": "Orice → anything."
+    "e": "*Take anything you like.* Orice → anything.",
+    "g": {
+     "1": "*Nothing* înseamnă nimic. *You like* arată că poți lua orice."
+    }
    },
    {
     "id": "e5b-7",
@@ -27336,7 +28694,10 @@ window.BANK = {
      "There don't nothing to do."
     ],
     "a": 0,
-    "e": "Nothing + verb afirmativ."
+    "e": "Nothing + verb afirmativ.",
+    "g": {
+     "1": "*Isn't* și *nothing* sunt două negații. În engleză ajunge una."
+    }
    },
    {
     "id": "e5b-8",
@@ -27368,7 +28729,10 @@ window.BANK = {
      "nimeni"
     ],
     "a": 0,
-    "e": "Drais."
+    "e": "Drais.",
+    "g": {
+     "1": "Michaux e legat de pedale, venite mai târziu. Draisine seamănă cu numele inventatorului."
+    }
    },
    {
     "id": "e1m-m2",
@@ -27383,7 +28747,10 @@ window.BANK = {
      "vele"
     ],
     "a": 0,
-    "e": "No pedals."
+    "e": "No pedals.",
+    "g": {
+     "1": "Pedalele au apărut abia prin 1860. Draisine se împingea cu picioarele."
+    }
    },
    {
     "id": "e1m-m3",
@@ -27398,7 +28765,7 @@ window.BANK = {
      "joc"
     ],
     "a": 0,
-    "e": "Patent."
+    "e": "*Patent* = brevet."
    },
    {
     "id": "e1m-m4",
@@ -27413,7 +28780,10 @@ window.BANK = {
      "din plastic"
     ],
     "a": 0,
-    "e": "Wooden."
+    "e": "*Wooden* = din lemn.",
+    "g": {
+     "1": "*Wood* înseamnă lemn. *-en* arată materialul, ca la *golden*."
+    }
    },
    {
     "id": "e1m-m5",
@@ -27435,7 +28805,7 @@ window.BANK = {
     "at": "azi",
     "sec": "azi",
     "t": "mcq",
-    "q": "Cine a pus primii pedalele e…",
+    "q": "Cine a pus primele pedale e un lucru…",
     "o": [
      "discutat de istorici",
      "sigur Michaux",
@@ -27478,7 +28848,8 @@ window.BANK = {
     "t": "tf",
     "q": "Povestea cu vicontele și Ernest este sigur adevărată.",
     "a": false,
-    "e": "E o legendă."
+    "e": "E o legendă.",
+    "g": "Povestea sună frumos, dar nu are dovezi. Istoricii o socotesc legendă."
    },
    {
     "id": "e1m-3",
@@ -27562,6 +28933,9 @@ window.BANK = {
     "at": "fraze",
     "sec": "fraze",
     "t": "mcq",
+    "g": {
+     "1": "Refuzul ar fi *I'm sorry, I can't*. *Would you like* oferă ceva."
+    },
     "q": "„Would you like to come to my party?” este…",
     "o": [
      "o invitație",
@@ -27570,13 +28944,16 @@ window.BANK = {
      "o scuză"
     ],
     "a": 0,
-    "e": "Invitation."
+    "e": "*Would you like to come to my party?* este o invitație."
    },
    {
     "id": "ef6-m2",
     "at": "fraze",
     "sec": "fraze",
     "t": "mcq",
+    "g": {
+     "1": "*I'd love* arată bucurie. Refuzul ar avea *but I can't*."
+    },
     "q": "„I’d love to come.” înseamnă…",
     "o": [
      "aș veni cu plăcere",
@@ -27585,7 +28962,7 @@ window.BANK = {
      "am venit"
     ],
     "a": 0,
-    "e": "Acceptare."
+    "e": "*I’d love to come* = aș veni cu plăcere."
    },
    {
     "id": "ef6-m3",
@@ -27600,7 +28977,7 @@ window.BANK = {
      "o întrebare"
     ],
     "a": 0,
-    "e": "Refusal."
+    "e": "*I’m sorry, I can’t come* este un refuz politicos."
    },
    {
     "id": "ef6-m4",
@@ -27630,13 +29007,16 @@ window.BANK = {
      "o urare"
     ],
     "a": 0,
-    "e": "Request."
+    "e": "*Make a playlist, please* este o cerere."
    },
    {
     "id": "ef6-m6",
     "at": "continut",
     "sec": "continut",
     "t": "mcq",
+    "g": {
+     "1": "*Don't* interzice. Secretul nu trebuie să ajungă la Dana."
+    },
     "q": "„Don’t tell Dana.” înseamnă…",
     "o": [
      "nu-i spune lui Dana",
@@ -27693,6 +29073,9 @@ window.BANK = {
     "at": "final",
     "sec": "fraze",
     "t": "mcq",
+    "g": {
+     "1": "Porunca ar începe direct cu verbul. *But I can't* arată refuzul."
+    },
     "q": "„I’d love to come, but I can’t.” este…",
     "o": [
      "o refuzare politicoasă",
@@ -27701,7 +29084,7 @@ window.BANK = {
      "o descriere"
     ],
     "a": 0,
-    "e": "Politicos."
+    "e": "*I’d love to come, but I can’t* este o refuzare politicoasă."
    },
    {
     "id": "ef6-4",
@@ -27725,7 +29108,7 @@ window.BANK = {
     "t": "tf",
     "q": "După „Don’t” verbul e la forma de bază.",
     "a": true,
-    "e": "Don’t tell."
+    "e": "*Don't tell Dana. Don't run.* Verbul rămâne simplu."
    },
    {
     "id": "ef6-6",
@@ -27741,6 +29124,7 @@ window.BANK = {
     "at": "final",
     "sec": "continut",
     "t": "tf",
+    "g": "Manualul cere chiar atât: un text scurt, cu ziua, ora și locul.",
     "q": "O invitație de 50 de cuvinte e prea lungă pentru manual.",
     "a": false,
     "e": "Manualul cere 50 de cuvinte."
@@ -27766,7 +29150,7 @@ window.BANK = {
      "adu mâncare"
     ],
     "a": 0,
-    "e": "RSVP."
+    "e": "*RSVP* = te rog să răspunzi."
    },
    {
     "id": "e9j-m2",
@@ -27796,7 +29180,7 @@ window.BANK = {
      "dată"
     ],
     "a": 0,
-    "e": "Place."
+    "e": "*Place* = loc."
    },
    {
     "id": "e9j-m4",
@@ -27811,7 +29195,7 @@ window.BANK = {
      "listă"
     ],
     "a": 0,
-    "e": "Theme."
+    "e": "*Theme* = temă."
    },
    {
     "id": "e9j-m5",
@@ -27826,7 +29210,11 @@ window.BANK = {
      "invites"
     ],
     "a": 0,
-    "e": "Invited."
+    "e": "*You're invited to my party.*",
+    "g": {
+     "1": "*You're* e *you are*. Tu primești invitația, deci ai nevoie de forma cu *-ed*.",
+     "2": "*You're* e *you are*. Tu primești invitația, deci ai nevoie de forma cu *-ed*."
+    }
    },
    {
     "id": "e9j-m6",
@@ -27841,7 +29229,10 @@ window.BANK = {
      "bringing"
     ],
     "a": 0,
-    "e": "Bring."
+    "e": "*Please bring a snack.*",
+    "g": {
+     "1": "După *please* verbul e la forma simplă, ca un îndemn."
+    }
    },
    {
     "id": "e9j-1",
@@ -27930,7 +29321,7 @@ window.BANK = {
      "animalele dansează"
     ],
     "a": 0,
-    "e": "Don't bring."
+    "e": "*Please don't bring pets* = te rog nu aduce animale."
    },
    {
     "id": "e9j-7",
@@ -27968,7 +29359,11 @@ window.BANK = {
      "foot"
     ],
     "a": 1,
-    "e": "foot → feet."
+    "e": "Se schimbă vocala: *foot – feet*, ca *tooth – teeth*.",
+    "g": {
+     "0": "*Foot* e neregulat: nu primește *-s*, ci schimbă vocala din mijloc.",
+     "2": "Ai schimbat vocala, dar ai mai pus și *-s*. Ajunge schimbarea vocalei."
+    }
    },
    {
     "id": "e4h-m2",
@@ -27983,7 +29378,11 @@ window.BANK = {
      "childrens"
     ],
     "a": 2,
-    "e": "Child → children."
+    "e": "Plural neregulat: *one child, two children*.",
+    "g": {
+     "0": "*Child* e neregulat: nu primește *-s*.",
+     "3": "*Children* e deja plural. *-s* e în plus."
+    }
    },
    {
     "id": "e4h-m3",
@@ -27998,7 +29397,10 @@ window.BANK = {
      "tomati"
     ],
     "a": 1,
-    "e": "Consoană + o → -oes (tomatoes)."
+    "e": "Consoană + o → -oes (tomatoes).",
+    "g": {
+     "0": "Consoană + *o*: de obicei mai apare o literă înainte de *-s*."
+    }
    },
    {
     "id": "e4h-m4",
@@ -28007,7 +29409,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Sheep” are același plural ca singularul.",
     "a": true,
-    "e": "One sheep, two sheep."
+    "e": "*One sheep, two sheep.* La fel și *fish*."
    },
    {
     "id": "e4h-m5",
@@ -28022,7 +29424,11 @@ window.BANK = {
      "halvs"
     ],
     "a": 1,
-    "e": "f → v + es."
+    "e": "*F* devine *v* și se adaugă *-es*: *half – halves*, *wolf – wolves*.",
+    "g": {
+     "0": "*F* de la sfârșit se schimbă în altă literă, ca la *wolf*.",
+     "2": "Ai pus *-es*, dar *f* trebuie să devină altă literă."
+    }
    },
    {
     "id": "e4h-m6",
@@ -28031,7 +29437,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pluralul lui „person” este „persons” în exprimarea curentă.",
     "a": false,
-    "e": "Se folosește people."
+    "e": "În vorbire: *one person, two people*.",
+    "g": "*Persons* apare în texte oficiale. Când vorbești, folosești alt cuvânt."
    },
    {
     "id": "e4h-1",
@@ -28098,7 +29505,12 @@ window.BANK = {
      "foot"
     ],
     "a": 0,
-    "e": "Plural: feet."
+    "e": "*My feet hurt.* Plural: feet.",
+    "g": {
+     "1": "*Foot* e neregulat: nu primește *-s*, ci schimbă vocala din mijloc.",
+     "2": "Ai schimbat vocala, dar ai mai pus și *-s*. Ajunge schimbarea vocalei.",
+     "3": "*Foot* e un singur picior. *My feet* ar avea și verbul la plural, *hurt*."
+    }
    },
    {
     "id": "e4h-4",
@@ -28113,7 +29525,10 @@ window.BANK = {
      "criteria"
     ],
     "a": 0,
-    "e": "Criterion → criteria."
+    "e": "Cuvânt grecesc: *one criterion, two criteria*.",
+    "g": {
+     "3": "*Criteria* e chiar pluralul. Se cere singularul."
+    }
    },
    {
     "id": "e4h-5",
@@ -28122,7 +29537,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Woman” și „women” au aceeași pronunție la prima silabă.",
     "a": false,
-    "e": "Woman /ˈwʊmən/, women /ˈwɪmɪn/."
+    "e": "Woman /ˈwʊmən/, women /ˈwɪmɪn/.",
+    "g": "La scris se schimbă doar *a* în *e*, dar se aude altfel prima parte: „wu” și „wi”."
    },
    {
     "id": "e4h-6",
@@ -28137,7 +29553,10 @@ window.BANK = {
      "tomatoes"
     ],
     "a": 2,
-    "e": "Photos (excepție)."
+    "e": "*Photo* și *piano* primesc doar *-s*: *photos*, *pianos*.",
+    "g": {
+     "3": "*Tomatoes* e corect, cu *-es*. *Photo* și *piano* fac excepție."
+    }
    },
    {
     "id": "e4h-7",
@@ -28167,7 +29586,10 @@ window.BANK = {
      "shee"
     ],
     "a": 0,
-    "e": "La fel."
+    "e": "*There are five sheep in the field.*",
+    "g": {
+     "1": "În română spui „cinci oi”, cu altă formă. *Sheep* nu se schimbă deloc."
+    }
    }
   ],
   "unit": "engleza-7-u4"
@@ -28182,6 +29604,9 @@ window.BANK = {
     "at": "regula",
     "sec": "regula",
     "t": "mcq",
+    "g": {
+     "1": "*I saw* e a doua formă. Participiul e a treia și stă după *have*."
+    },
     "q": "„Past participle” se folosește la…",
     "o": [
      "present perfect (have seen)",
@@ -28190,13 +29615,16 @@ window.BANK = {
      "imperativ"
     ],
     "a": 0,
-    "e": "Have + participiu."
+    "e": "A treia formă stă după *have*: *I have seen it.* A doua stă singură: *I saw it.*"
    },
    {
     "id": "eiv-m2",
     "at": "regula",
     "sec": "regula",
     "t": "mcq",
+    "g": {
+     "1": "*Go – went – gone* are trei forme diferite."
+    },
     "q": "Care verb are toate cele trei forme la fel?",
     "o": [
      "cut",
@@ -28212,6 +29640,9 @@ window.BANK = {
     "at": "aaa",
     "sec": "aaa",
     "t": "mcq",
+    "g": {
+     "1": "Verbul e neregulat, deci nu primește *-ed*."
+    },
     "q": "Trecutul lui „put” este…",
     "o": [
      "put",
@@ -28227,6 +29658,9 @@ window.BANK = {
     "at": "aaa",
     "sec": "aaa",
     "t": "mcq",
+    "g": {
+     "1": "*Buy* e neregulat, deci nu primește *-ed*."
+    },
     "q": "Past simple și participiul lui „buy” sunt…",
     "o": [
      "bought, bought",
@@ -28242,6 +29676,10 @@ window.BANK = {
     "at": "abc",
     "sec": "abc",
     "t": "mcq",
+    "g": {
+     "2": "Verbul e neregulat, deci nu primește *-ed*.",
+     "1": "Aceasta e a doua formă, trecutul. Participiul e a treia."
+    },
     "q": "Participiul lui „take” este…",
     "o": [
      "taken",
@@ -28250,13 +29688,17 @@ window.BANK = {
      "takes"
     ],
     "a": 0,
-    "e": "Take – took – taken."
+    "e": "*Take – took – taken*. Participiul e a treia formă."
    },
    {
     "id": "eiv-m6",
     "at": "abc",
     "sec": "abc",
     "t": "mcq",
+    "g": {
+     "1": "Aceasta e a doua formă, trecutul. Participiul e a treia.",
+     "2": "Verbul e neregulat, deci nu primește *-ed*."
+    },
     "q": "Participiul lui „go” este…",
     "o": [
      "gone",
@@ -28265,7 +29707,7 @@ window.BANK = {
      "going"
     ],
     "a": 0,
-    "e": "Go – went – gone."
+    "e": "*Go – went – gone*. Participiul e a treia formă."
    },
    {
     "id": "eiv-1",
@@ -28298,6 +29740,10 @@ window.BANK = {
     "at": "final",
     "sec": "aaa",
     "t": "mcq",
+    "g": {
+     "1": "*Break – broke – broken*: ultimele două diferă.",
+     "2": "La *come – came – come* seamănă prima cu a treia. Se cer a doua și a treia."
+    },
     "q": "Care verb are a doua și a treia formă la fel?",
     "o": [
      "bring",
@@ -28313,6 +29759,9 @@ window.BANK = {
     "at": "final",
     "sec": "abc",
     "t": "mcq",
+    "g": {
+     "2": "La *win – won – won* seamănă a doua cu a treia. Se cer prima și a treia."
+    },
     "q": "Care verb are prima și a treia formă la fel?",
     "o": [
      "run",
@@ -28328,6 +29777,10 @@ window.BANK = {
     "at": "final",
     "sec": "abc",
     "t": "mcq",
+    "g": {
+     "1": "Aceasta e a doua formă, trecutul. Participiul e a treia.",
+     "2": "Verbul e neregulat, deci nu primește *-ed*."
+    },
     "q": "Past participle al lui „write” este…",
     "o": [
      "written",
@@ -28336,13 +29789,16 @@ window.BANK = {
      "writing"
     ],
     "a": 0,
-    "e": "Write – wrote – written."
+    "e": "*Write – wrote – written*. Participiul e a treia formă."
    },
    {
     "id": "eiv-5",
     "at": "final",
     "sec": "abc",
     "t": "mcq",
+    "g": {
+     "1": "*Eaten* e a treia formă și stă după *have*. Past simple e a doua."
+    },
     "q": "Past simple al lui „eat” este…",
     "o": [
      "ate",
@@ -28351,13 +29807,16 @@ window.BANK = {
      "eats"
     ],
     "a": 0,
-    "e": "Eat – ate – eaten."
+    "e": "*Eat – ate – eaten*. Past simple e a doua formă."
    },
    {
     "id": "eiv-6",
     "at": "final",
     "sec": "regula",
     "t": "mcq",
+    "g": {
+     "1": "*Seen* e participiul și are nevoie de *have*. *Yesterday* cere past simple."
+    },
     "q": "Past simple: „I ___ him yesterday.” (see)",
     "o": [
      "saw",
@@ -28366,13 +29825,17 @@ window.BANK = {
      "seeing"
     ],
     "a": 0,
-    "e": "Yesterday → past simple: saw."
+    "e": "*I saw him yesterday.* Yesterday → past simple: saw."
    },
    {
     "id": "eiv-7",
     "at": "final",
     "sec": "regula",
     "t": "mcq",
+    "g": {
+     "1": "*Saw* e past simple. După *have* vine a treia formă.",
+     "3": "*Sawn* vine de la *saw*, a tăia cu ferăstrăul. Verbul aici e *see*."
+    },
     "q": "Present perfect: „I have ___ the film.” (see)",
     "o": [
      "seen",
@@ -28381,13 +29844,14 @@ window.BANK = {
      "sawn"
     ],
     "a": 0,
-    "e": "Have + participiu: seen."
+    "e": "*I have seen the film.* Have + participiu: seen."
    },
    {
     "id": "eiv-8",
     "at": "final",
     "sec": "regula",
     "t": "tf",
+    "g": "Se scrie la fel, dar se aude altfel: la trecut, ca și culoarea *red*.",
     "q": "„Read” se pronunță /red/ la trecut.",
     "a": true,
     "e": "Read /riːd/ – read /red/ – read /red/."
@@ -28397,6 +29861,7 @@ window.BANK = {
     "at": "final",
     "sec": "regula",
     "t": "tf",
+    "g": "*Costed* sau altă formă ar părea logic, dar *cost* nu se schimbă deloc.",
     "q": "„Cost” are forme diferite la past simple și participiu.",
     "a": false,
     "e": "Cost – cost – cost."
@@ -28422,7 +29887,10 @@ window.BANK = {
      "a tipări o poză"
     ],
     "a": 0,
-    "e": "Upload = spre internet."
+    "e": "Upload = spre internet.",
+    "g": {
+     "1": "Ai schimbat perechea. *Up* pleacă de la tine spre internet, *down* vine la tine."
+    }
    },
    {
     "id": "e5c-m2",
@@ -28437,7 +29905,10 @@ window.BANK = {
      "a cumpăra o aplicație"
     ],
     "a": 0,
-    "e": "Download = de pe internet la tine."
+    "e": "Download = de pe internet la tine.",
+    "g": {
+     "1": "Ai schimbat perechea. *Up* pleacă de la tine spre internet, *down* vine la tine."
+    }
    },
    {
     "id": "e5c-m3",
@@ -28461,7 +29932,10 @@ window.BANK = {
      "apare o eroare"
     ],
     "a": 0,
-    "e": "Freezes = îngheață."
+    "e": "Freezes = îngheață.",
+    "g": {
+     "3": "Mesajul de eroare e *error message*. *Freeze* înseamnă a îngheța."
+    }
    },
    {
     "id": "e5c-m5",
@@ -28552,7 +30026,10 @@ window.BANK = {
      "freeze"
     ],
     "a": 0,
-    "e": "Pleacă de la tine spre site."
+    "e": "*I want to upload a photo to my school's website.* Pleacă de la tine spre site.",
+    "g": {
+     "1": "Ai schimbat perechea. *Up* pleacă de la tine spre internet, *down* vine la tine."
+    }
    },
    {
     "id": "e5c-4",
@@ -28567,7 +30044,10 @@ window.BANK = {
      "to freeze a file"
     ],
     "a": 0,
-    "e": "Download."
+    "e": "Download.",
+    "g": {
+     "1": "Ai schimbat perechea. *Up* pleacă de la tine spre internet, *down* vine la tine."
+    }
    },
    {
     "id": "e5c-5",
@@ -28591,7 +30071,10 @@ window.BANK = {
      "the errors message"
     ],
     "a": 0,
-    "e": "Error începe cu vocală: an."
+    "e": "Error începe cu vocală: an.",
+    "g": {
+     "1": "*Error* începe cu o vocală, deci *a* nu se potrivește."
+    }
    },
    {
     "id": "e5c-7",
@@ -28653,7 +30136,10 @@ window.BANK = {
      "a fura"
     ],
     "a": 0,
-    "e": "Raise."
+    "e": "*Raise money* = a strânge bani.",
+    "g": {
+     "1": "A cheltui e *spend*. *Raise* înseamnă a ridica: suma crește."
+    }
    },
    {
     "id": "e7n-m3",
@@ -28698,7 +30184,7 @@ window.BANK = {
      "premiu"
     ],
     "a": 0,
-    "e": "Charity."
+    "e": "*Charity* = organizație de caritate."
    },
    {
     "id": "e7n-m6",
@@ -28713,7 +30199,7 @@ window.BANK = {
      "jos"
     ],
     "a": 0,
-    "e": "Nearby."
+    "e": "*Nearby* = aproape."
    },
    {
     "id": "e7n-1",
@@ -28748,7 +30234,8 @@ window.BANK = {
     "t": "tf",
     "q": "La Color Run începi în culori.",
     "a": false,
-    "e": "În alb."
+    "e": "Începi în tricou alb și termini plin de culori.",
+    "g": "În alb se văd cel mai bine culorile aruncate pe parcurs."
    },
    {
     "id": "e7n-3",
@@ -28802,7 +30289,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ice swimming e recomandat tuturor.",
     "a": false,
-    "e": "Doar celor fit."
+    "e": "Apa foarte rece solicită inima, de aceea e doar pentru oameni sănătoși și antrenați.",
+    "g": "Apa înghețată solicită inima. Textul îi numește doar pe cei antrenați."
    },
    {
     "id": "e7n-7",
@@ -28855,7 +30343,10 @@ window.BANK = {
      "sănătos"
     ],
     "a": 0,
-    "e": "Synthetic."
+    "e": "*Synthetic* = artificial.",
+    "g": {
+     "1": "Natural e opusul. *Synthetic* seamănă cu „sintetic”: făcut de om."
+    }
    },
    {
     "id": "e9n-m2",
@@ -28870,7 +30361,7 @@ window.BANK = {
      "muncă"
     ],
     "a": 0,
-    "e": "Aging."
+    "e": "*Aging* = îmbătrânire."
    },
    {
     "id": "e9n-m3",
@@ -28900,7 +30391,7 @@ window.BANK = {
      "biciclete"
     ],
     "a": 0,
-    "e": "Rockets."
+    "e": "*Rockets* = rachete."
    },
    {
     "id": "e9n-m5",
@@ -28915,7 +30406,10 @@ window.BANK = {
      "a vinde"
     ],
     "a": 0,
-    "e": "Colonise."
+    "e": "*Colonise* = a coloniza.",
+    "g": {
+     "1": "A vizita e *visit*. *Colonise* înseamnă să te stabilești acolo."
+    }
    },
    {
     "id": "e9n-m6",
@@ -29034,7 +30528,7 @@ window.BANK = {
      "o mașină"
     ],
     "a": 0,
-    "e": "Innovation."
+    "e": "*Innovation* = o idee sau un produs nou."
    }
   ],
   "unit": "engleza-7-u9"
@@ -29079,6 +30573,9 @@ window.BANK = {
     "at": "structura",
     "sec": "structura",
     "t": "mcq",
+    "g": {
+     "2": "Biografia povestește ce s-a întâmplat, nu ce se întâmplă acum."
+    },
     "q": "Biografia se scrie la…",
     "o": [
      "past simple",
@@ -29094,6 +30591,9 @@ window.BANK = {
     "at": "coanda",
     "sec": "coanda",
     "t": "mcq",
+    "g": {
+     "1": "La Paris și-a prezentat avionul. S-a născut în România."
+    },
     "q": "Henri Coandă s-a născut în…",
     "o": [
      "București",
@@ -29124,6 +30624,10 @@ window.BANK = {
     "at": "coanda",
     "sec": "coanda",
     "t": "mcq",
+    "g": {
+     "1": "1886 e anul nașterii. Se cere anul morții.",
+     "2": "1910 e anul avionului de la Paris. Se cere anul morții."
+    },
     "q": "Coandă a murit în anul…",
     "o": [
      "1972",
@@ -29180,6 +30684,9 @@ window.BANK = {
     "at": "final",
     "sec": "structura",
     "t": "mcq",
+    "g": {
+     "1": "*After* aici nu e despre timp: „după numele cuiva”."
+    },
     "q": "„Named after” înseamnă…",
     "o": [
      "numit după",
@@ -29188,13 +30695,16 @@ window.BANK = {
      "numit cu"
     ],
     "a": 0,
-    "e": "The airport is named after him."
+    "e": "*Named after* = numit după. The airport is named after him."
    },
    {
     "id": "el6-4",
     "at": "final",
     "sec": "coanda",
     "t": "mcq",
+    "g": {
+     "1": "1886 e anul nașterii."
+    },
     "q": "Coandă a prezentat un avion la Paris în…",
     "o": [
      "1910",
@@ -29266,6 +30776,9 @@ window.BANK = {
     "at": "secv",
     "sec": "secv",
     "t": "mcq",
+    "g": {
+     "3": "*After that* continuă explicația. Pentru ultimul pas e alt cuvânt."
+    },
     "q": "Care cuvânt vine ultimul într-o explicație?",
     "o": [
      "finally",
@@ -29281,6 +30794,9 @@ window.BANK = {
     "at": "secv",
     "sec": "secv",
     "t": "mcq",
+    "g": {
+     "1": "„Înainte” e *before*. *Then* arată ce urmează."
+    },
     "q": "„Then” înseamnă…",
     "o": [
      "apoi",
@@ -29311,6 +30827,9 @@ window.BANK = {
     "at": "avion",
     "sec": "avion",
     "t": "mcq",
+    "g": {
+     "1": "În jos trage greutatea. *Lift* înseamnă a ridica."
+    },
     "q": "„Lift” înseamnă forța care…",
     "o": [
      "împinge avionul în sus",
@@ -29417,6 +30936,7 @@ window.BANK = {
     "at": "final",
     "sec": "avion",
     "t": "tf",
+    "g": "Explicația apare des în cărți, dar e greșită: aerul de deasupra ajunge chiar mai repede.",
     "q": "Explicația că aerul de deasupra aripii „trebuie să ajungă” odată cu cel de dedesubt e greșită.",
     "a": true,
     "e": "Teoria timpului egal de tranzit e greșită."
@@ -29426,6 +30946,7 @@ window.BANK = {
     "at": "final",
     "sec": "secv",
     "t": "tf",
+    "g": "O explicație bună are pași pe care îi poți urma, legați cu *first*, *then*, *finally*.",
     "q": "O explicație are doar teorii, fără pași.",
     "a": false,
     "e": "Pași + teorie."
@@ -29458,6 +30979,9 @@ window.BANK = {
     "at": "expr",
     "sec": "expr",
     "t": "mcq",
+    "g": {
+     "1": "Certitudinea e *I'm sure*. *Maybe* înseamnă poate."
+    },
     "q": "„Maybe” exprimă…",
     "o": [
      "nesiguranță",
@@ -29473,6 +30997,10 @@ window.BANK = {
     "at": "expr",
     "sec": "expr",
     "t": "mcq",
+    "g": {
+     "1": "Aceasta arată siguranță totală. Caută una care lasă loc de îndoială.",
+     "2": "Aceasta arată siguranță totală. Caută una care lasă loc de îndoială."
+    },
     "q": "Care expresie arată siguranță medie?",
     "o": [
      "I think it’s probably …",
@@ -29503,6 +31031,9 @@ window.BANK = {
     "at": "text",
     "sec": "text",
     "t": "mcq",
+    "g": {
+     "1": "Concluzia vine la final. La început cititorul află faptele."
+    },
     "q": "Paragraful 1 spune de obicei…",
     "o": [
      "ce s-a întâmplat",
@@ -29559,6 +31090,10 @@ window.BANK = {
     "at": "final",
     "sec": "expr",
     "t": "mcq",
+    "g": {
+     "1": "*Definitely* și *certainly* arată siguranță totală. Caută cuvântul pentru „poate”.",
+     "3": "*Definitely* și *certainly* arată siguranță totală. Caută cuvântul pentru „poate”."
+    },
     "q": "Care frază exprimă nesiguranță?",
     "o": [
      "It might be a prank.",
@@ -29598,6 +31133,7 @@ window.BANK = {
     "at": "final",
     "sec": "text",
     "t": "tf",
+    "g": "Un mister poate rămâne fără răspuns. Autorul dă explicații și o părere.",
     "q": "Într-un articol despre un mister dai întotdeauna răspunsul exact.",
     "a": false,
     "e": "Misterele pot rămâne nelămurite."
@@ -29659,7 +31195,7 @@ window.BANK = {
      "ghida Rosa",
      "profesorul",
      "fotograful",
-     "cuiva de pe mal"
+     "cineva de pe mal"
     ],
     "a": 0,
     "e": "Rosa."
@@ -29669,6 +31205,9 @@ window.BANK = {
     "at": "poveste",
     "sec": "poveste",
     "t": "mcq",
+    "g": {
+     "1": "Așa cred călătorii la început. Rosa le explică ce se aude de fapt."
+    },
     "q": "Sunetul vine, de fapt, de la…",
     "o": [
      "maimuțe urlătoare",
@@ -29684,6 +31223,9 @@ window.BANK = {
     "at": "cuvinte",
     "sec": "cuvinte",
     "t": "mcq",
+    "g": {
+     "1": "Seara e *dusk* sau *evening*. *Dawn* e începutul zilei."
+    },
     "q": "„Dawn” înseamnă…",
     "o": [
      "zori",
@@ -29707,7 +31249,7 @@ window.BANK = {
      "zgomotos"
     ],
     "a": 0,
-    "e": "Motionless."
+    "e": "*Motionless* = nemișcat."
    },
    {
     "id": "el5-m6",
@@ -29722,7 +31264,7 @@ window.BANK = {
      "un pește"
     ],
     "a": 0,
-    "e": "Anchor."
+    "e": "*An anchor* este o ancoră."
    },
    {
     "id": "el5-1",
@@ -29785,6 +31327,9 @@ window.BANK = {
     "at": "final",
     "sec": "poveste",
     "t": "mcq",
+    "g": {
+     "1": "Rosa spune că strigă în zori. Se aud și spre seară, nu la mijlocul zilei."
+    },
     "q": "Sunetul se aude cel mai tare…",
     "o": [
      "dimineața devreme și seara",
@@ -29809,6 +31354,7 @@ window.BANK = {
     "at": "final",
     "sec": "poveste",
     "t": "tf",
+    "g": "Teama a venit din necunoscut. Rosa arată că nu era niciun pericol.",
     "q": "În povestea noastră, localnicii sunt periculoși.",
     "a": false,
     "e": "Povestea se termină cu o explicație naturală."
@@ -29835,6 +31381,9 @@ window.BANK = {
     "at": "poveste",
     "sec": "poveste",
     "t": "mcq",
+    "g": {
+     "1": "Past simple ar fi *It snowed*. *Was* + *-ing* arată altceva."
+    },
     "q": "„It was snowing” este la…",
     "o": [
      "past continuous",
@@ -29895,6 +31444,9 @@ window.BANK = {
     "at": "cuvinte",
     "sec": "cuvinte",
     "t": "mcq",
+    "g": {
+     "1": "*Ring* înseamnă și inel, dar aici e *key ring*: ține cheile."
+    },
     "q": "„A key ring” este…",
     "o": [
      "un breloc cu chei",
@@ -29910,6 +31462,9 @@ window.BANK = {
     "at": "cuvinte",
     "sec": "cuvinte",
     "t": "mcq",
+    "g": {
+     "1": "Largi e *wide*. *Narrow* e opusul."
+    },
     "q": "„Narrow” descrie străzile care sunt…",
     "o": [
      "înguste",
@@ -29983,7 +31538,7 @@ window.BANK = {
     "t": "mcq",
     "q": "Care e problema din final?",
     "o": [
-     "naratoarea nu mai are breloc-ul",
+     "naratoarea nu mai are brelocul",
      "fata s-a pierdut",
      "ninge prea tare",
      "cartea e grea"
@@ -30005,6 +31560,7 @@ window.BANK = {
     "at": "final",
     "sec": "poveste",
     "t": "tf",
+    "g": "Galben e doar un nasture. Haina are culoarea hainei naratoarei.",
     "q": "Fata purta o haină galbenă.",
     "a": false,
     "e": "Roșie, cu un nasture galben."
@@ -30147,6 +31703,10 @@ window.BANK = {
     "at": "final",
     "sec": "harta",
     "t": "mcq",
+    "g": {
+     "1": "*Do* e pentru activități. Timpul „ți-l faci”, cu verbul lui *make a cake*.",
+     "2": "Expresia e *make sense*. Cu *take* se spune *take time*, a dura."
+    },
     "q": "Care e o colocație cu „make”?",
     "o": [
      "make time",
@@ -30210,6 +31770,7 @@ window.BANK = {
     "at": "final",
     "sec": "harta",
     "t": "tf",
+    "g": "O hartă mentală nu e o listă. Pornește din mijloc și se ramifică.",
     "q": "O hartă mentală se citește doar de sus în jos.",
     "a": false,
     "e": "Se citește din centru spre exterior."
@@ -30265,7 +31826,11 @@ window.BANK = {
      "a investiga"
     ],
     "a": 0,
-    "e": "After."
+    "e": "*Look after* = a avea grijă de.",
+    "g": {
+     "1": "A căuta e *look for*. *After* schimbă sensul.",
+     "3": "A investiga e *look into*. *After* schimbă sensul."
+    }
    },
    {
     "id": "e3i-m4",
@@ -30280,7 +31845,10 @@ window.BANK = {
      "a avea grijă"
     ],
     "a": 0,
-    "e": "Up."
+    "e": "*Look up* = a căuta în dicționar.",
+    "g": {
+     "1": "Poate însemna și asta, dar ca verb frazal se folosește cu dicționarul."
+    }
    },
    {
     "id": "e3i-m5",
@@ -30295,7 +31863,10 @@ window.BANK = {
      "e ieftin"
     ],
     "a": 0,
-    "e": "Not a big deal."
+    "e": "*Not a big deal* = nu e mare lucru.",
+    "g": {
+     "1": "*Big deal* e mare lucru, dar *not* îl neagă."
+    }
    },
    {
     "id": "e3i-m6",
@@ -30310,7 +31881,7 @@ window.BANK = {
      "Scrie!"
     ],
     "a": 0,
-    "e": "Hang on."
+    "e": "*Hang on!* = Stai puțin!"
    },
    {
     "id": "e3i-1",
@@ -30369,7 +31940,11 @@ window.BANK = {
      "into"
     ],
     "a": 0,
-    "e": "At."
+    "e": "*Hey, look at that man!*",
+    "g": {
+     "1": "*Look after* înseamnă a avea grijă. Aici doar privești.",
+     "2": "*Look up* înseamnă a căuta în dicționar. Aici doar privești."
+    }
    },
    {
     "id": "e3i-5",
@@ -30384,7 +31959,11 @@ window.BANK = {
      "at"
     ],
     "a": 0,
-    "e": "Into."
+    "e": "*We need to look into why he is homeless.*",
+    "g": {
+     "1": "*Look for* înseamnă a căuta un obiect. Aici vrei să afli cauza.",
+     "2": "*Look after* înseamnă a avea grijă. Aici vrei să afli cauza."
+    }
    },
    {
     "id": "e3i-6",
@@ -30431,7 +32010,10 @@ window.BANK = {
      "did"
     ],
     "a": 0,
-    "e": "Might."
+    "e": "*Might* înseamnă „s-ar putea”: *It might rain.*",
+    "g": {
+     "1": "*Will* e pentru ceva sigur. Aici lucrul doar se poate întâmpla."
+    }
    },
    {
     "id": "e8z-m2",
@@ -30446,7 +32028,10 @@ window.BANK = {
      "and"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*Unless* = if … not.",
+    "g": {
+     "1": "*If* e doar jumătate. *Unless* are și o negație în el."
+    }
    },
    {
     "id": "e8z-m3",
@@ -30485,7 +32070,10 @@ window.BANK = {
      "Because"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*Unless you switch off the TV, it will use electricity.*",
+    "g": {
+     "1": "*If not* nu stă la început înaintea lui *you*. Există un singur cuvânt pentru „dacă nu”."
+    }
    },
    {
     "id": "e8z-m6",
@@ -30556,7 +32144,11 @@ window.BANK = {
      "don't"
     ],
     "a": 0,
-    "e": "Might."
+    "e": "*I'm not sure. I might not go to school tomorrow.*",
+    "g": {
+     "1": "*Will not* e sigur. *I'm not sure* cere ceva mai nesigur.",
+     "2": "*Won't* conține deja *not* și e sigur."
+    }
    },
    {
     "id": "e8z-4",
@@ -30571,7 +32163,10 @@ window.BANK = {
      "help → helps"
     ],
     "a": 0,
-    "e": "Won't."
+    "e": "*Unless he asks nicely* = dacă nu cere frumos. Atunci nu îl va ajuta: *She won't help him.*",
+    "g": {
+     "1": "Cu *if* s-ar schimba sensul întregii propoziții. Greșeala e în prima parte."
+    }
    },
    {
     "id": "e8z-5",
@@ -30610,7 +32205,10 @@ window.BANK = {
      "nou"
     ],
     "a": 0,
-    "e": "Standby."
+    "e": "*Standby* = în așteptare.",
+    "g": {
+     "1": "Oprit complet e *switched off*. *Standby* consumă încă puțin curent."
+    }
    },
    {
     "id": "e8z-8",
@@ -30625,7 +32223,7 @@ window.BANK = {
      "He is here."
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*Should* spune ce ar fi bine să faci: *You should sleep more.*"
    }
   ],
   "unit": "engleza-7-u8"
@@ -30648,7 +32246,11 @@ window.BANK = {
      "a șterge un single"
     ],
     "a": 0,
-    "e": "Release = a lansa."
+    "e": "Release = a lansa.",
+    "g": {
+     "1": "A înregistra e *record*: cânți în studio. *Release* vine după, când piesa ajunge la public.",
+     "2": "A descărca e *download*. *Release* e ce face trupa, nu ascultătorul."
+    }
    },
    {
     "id": "e6c-m2",
@@ -30663,7 +32265,10 @@ window.BANK = {
      "album"
     ],
     "a": 0,
-    "e": "Gig = concert."
+    "e": "Gig = concert.",
+    "g": {
+     "1": "Cântec e *song*. *Gig* e o seară întreagă, cu public."
+    }
    },
    {
     "id": "e6c-m3",
@@ -30687,7 +32292,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Record” și „release” înseamnă același lucru.",
     "a": false,
-    "e": "Record = înregistrezi; release = lansezi."
+    "e": "Record = înregistrezi; release = lansezi.",
+    "g": "A înregistra e *record*: cânți în studio. *Release* vine după, când piesa ajunge la public."
    },
    {
     "id": "e6c-m5",
@@ -30702,7 +32308,10 @@ window.BANK = {
      "to enter"
     ],
     "a": 0,
-    "e": "Trecut: entered."
+    "e": "*They entered the competition and won a day in a studio.* Trecut: entered.",
+    "g": {
+     "1": "*Won* e la trecut, deci și primul verb trebuie să fie la trecut."
+    }
    },
    {
     "id": "e6c-m6",
@@ -30717,7 +32326,11 @@ window.BANK = {
      "Who write the songs?"
     ],
     "a": 0,
-    "e": "Who writes the songs?"
+    "e": "Who writes the songs?",
+    "g": {
+     "3": "*Who* se poartă ca *he*: verbul primește *-s*.",
+     "2": "*What* întreabă despre lucruri. Cântecele le scrie o persoană."
+    }
    },
    {
     "id": "e6c-1",
@@ -30758,7 +32371,10 @@ window.BANK = {
      "download"
     ],
     "a": 0,
-    "e": "Start a band."
+    "e": "*She puts an advert in the paper to start a band.*",
+    "g": {
+     "1": "*Release* merge cu un single sau un album. O trupă se înființează."
+    }
    },
    {
     "id": "e6c-3",
@@ -30773,7 +32389,10 @@ window.BANK = {
      "goes"
     ],
     "a": 0,
-    "e": "Are going."
+    "e": "*Next month they are going on tour.*",
+    "g": {
+     "1": "După *are* verbul primește *-ing*."
+    }
    },
    {
     "id": "e6c-4",
@@ -30827,7 +32446,11 @@ window.BANK = {
      "downloads"
     ],
     "a": 0,
-    "e": "Present perfect: downloaded."
+    "e": "*Have you downloaded any of their songs?* Present perfect: downloaded.",
+    "g": {
+     "1": "După *have* sau *been* verbul nu rămâne simplu. Uită-te ce cuvânt e chiar înainte.",
+     "2": "*-ing* cere *been*. Aici e doar *have you*."
+    }
    },
    {
     "id": "e6c-8",
@@ -30842,7 +32465,11 @@ window.BANK = {
      "plays"
     ],
     "a": 0,
-    "e": "Present perfect continuous."
+    "e": "*Radio stations have been playing it loads.* Present perfect continuous.",
+    "g": {
+     "1": "După *have* sau *been* verbul nu rămâne simplu. Uită-te ce cuvânt e chiar înainte.",
+     "2": "*Been played* ar însemna „au fost cântate”. Posturile de radio fac acțiunea."
+    }
    }
   ],
   "unit": "engleza-7-u6"
@@ -30865,7 +32492,7 @@ window.BANK = {
      "Întreabă-mă"
     ],
     "a": 0,
-    "e": "Lets."
+    "e": "*Let's ask the teacher* = Hai să-l întrebăm pe profesor."
    },
    {
     "id": "e3j-m2",
@@ -30880,7 +32507,11 @@ window.BANK = {
      "participiu"
     ],
     "a": 0,
-    "e": "-ing."
+    "e": "*How about* + *-ing*: *How about asking the teacher?*",
+    "g": {
+     "1": "*To* ar părea firesc, dar după *How about* verbul primește *-ing*.",
+     "2": "Verbul simplu merge după *Let's*. *How about* cere altă formă."
+    }
    },
    {
     "id": "e3j-m3",
@@ -30895,7 +32526,7 @@ window.BANK = {
      "salut"
     ],
     "a": 0,
-    "e": "Acord."
+    "e": "*Great idea!* e acord."
    },
    {
     "id": "e3j-m4",
@@ -30910,7 +32541,10 @@ window.BANK = {
      "număr"
     ],
     "a": 0,
-    "e": "Îndoială."
+    "e": "*I'm not so sure* e îndoială.",
+    "g": {
+     "1": "Acordul ar fi *Great idea!* *Not so sure* arată îndoială."
+    }
    },
    {
     "id": "e3j-m5",
@@ -30975,7 +32609,7 @@ window.BANK = {
     "t": "tf",
     "q": "„We could” e o propunere.",
     "a": true,
-    "e": "Da."
+    "e": "*We could collect books* = am putea strânge cărți. Propui, nu ordoni."
    },
    {
     "id": "e3j-3",
@@ -30984,7 +32618,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „Let's” pui „to”.",
     "a": false,
-    "e": "Nu."
+    "e": "*Let's go!* Verbul vine imediat, fără *to*.",
+    "g": "În română spui „hai să”. *Let's* îl conține deja pe „să”, deci urmează verbul simplu."
    },
    {
     "id": "e3j-4",
@@ -31014,7 +32649,7 @@ window.BANK = {
      "o glumă"
     ],
     "a": 0,
-    "e": "Propunere."
+    "e": "*Why don't we help him?* e o propunere."
    },
    {
     "id": "e3j-6",
@@ -31023,7 +32658,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Not so sure” înseamnă că ești 100% de acord.",
     "a": false,
-    "e": "Nu."
+    "e": "*I'm not so sure* arată îndoială, spusă politicos.",
+    "g": "*Not so sure* înseamnă „nu prea sunt sigur”: ai îndoieli."
    },
    {
     "id": "e3j-7",
@@ -31038,7 +32674,10 @@ window.BANK = {
      "nimic"
     ],
     "a": 0,
-    "e": "-ing."
+    "e": "*How about* + *-ing*: *How about asking the teacher?*",
+    "g": {
+     "1": "Verbul simplu merge după *Let's*. *How about* cere altă formă."
+    }
    }
   ],
   "unit": "engleza-7-u3"
@@ -31061,7 +32700,11 @@ window.BANK = {
      "could"
     ],
     "a": 0,
-    "e": "Will."
+    "e": "*Will* arată că ești sigur: *I will pick you up at seven.*",
+    "g": {
+     "1": "*Might* și *may* înseamnă poate. Pentru ceva sigur e alt cuvânt.",
+     "2": "*Might* și *may* înseamnă poate. Pentru ceva sigur e alt cuvânt."
+    }
    },
    {
     "id": "e8c-m2",
@@ -31076,7 +32719,10 @@ window.BANK = {
      "don't"
     ],
     "a": 0,
-    "e": "Might."
+    "e": "*Might* înseamnă „s-ar putea”: *It might rain.*",
+    "g": {
+     "1": "*Will* e pentru ceva sigur. Aici lucrul doar se poate întâmpla."
+    }
    },
    {
     "id": "e8c-m3",
@@ -31091,7 +32737,11 @@ window.BANK = {
      "could"
     ],
     "a": 0,
-    "e": "Will."
+    "e": "*Don't worry, I will pick you up at seven.*",
+    "g": {
+     "1": "*Don't worry* arată o promisiune. „Poate” nu l-ar liniști.",
+     "3": "*Don't worry* arată o promisiune. „Poate” nu l-ar liniști."
+    }
    },
    {
     "id": "e8c-m4",
@@ -31106,7 +32756,11 @@ window.BANK = {
      "doesn't"
     ],
     "a": 0,
-    "e": "Posibil."
+    "e": "*She's not feeling well. She might have to stay at home.*",
+    "g": {
+     "1": "E posibil, dar nu sigur. *Will* ar spune că sigur stă acasă.",
+     "3": "*Doesn't have to* înseamnă că nu e nevoie. Dar ea nu se simte bine."
+    }
    },
    {
     "id": "e8c-m5",
@@ -31121,7 +32775,10 @@ window.BANK = {
      "could"
     ],
     "a": 0,
-    "e": "Won't."
+    "e": "*We definitely won't be here.*",
+    "g": {
+     "1": "*Definitely* înseamnă sigur, iar *might* înseamnă poate."
+    }
    },
    {
     "id": "e8c-m6",
@@ -31136,7 +32793,7 @@ window.BANK = {
      "are"
     ],
     "a": 0,
-    "e": "Risc."
+    "e": "*Be careful, you could fall!*"
    },
    {
     "id": "e8c-1",
@@ -31171,7 +32828,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „might” verbul primește „to”.",
     "a": false,
-    "e": "Fără to."
+    "e": "*Might* e verb modal: *It might rain*, nu *might to rain*.",
+    "g": "*Might* e verb modal, ca *can*. După el nu se pune *to*."
    },
    {
     "id": "e8c-3",
@@ -31186,7 +32844,10 @@ window.BANK = {
      "do"
     ],
     "a": 0,
-    "e": "Will live."
+    "e": "*I wonder if people will live on other planets.*",
+    "g": {
+     "1": "Verbele modale nu primesc *-s*, nici la plural."
+    }
    },
    {
     "id": "e8c-4",
@@ -31201,7 +32862,10 @@ window.BANK = {
      "could"
     ],
     "a": 0,
-    "e": "Won't."
+    "e": "*I'm sure he won't like any of the people.*",
+    "g": {
+     "1": "*I'm sure* cere ceva sigur. *Might not* înseamnă poate că nu."
+    }
    },
    {
     "id": "e8c-5",
@@ -31216,7 +32880,11 @@ window.BANK = {
      "to be"
     ],
     "a": 0,
-    "e": "May be."
+    "e": "*It may be cold later so take a jumper.*",
+    "g": {
+     "1": "După verbul modal *may* nu merge *is*. Verbul e la forma de bază.",
+     "3": "*May* e verb modal. După el nu se pune *to*."
+    }
    },
    {
     "id": "e8c-6",
@@ -31225,7 +32893,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Might” și „may” pot avea sensul „poate”.",
     "a": true,
-    "e": "Da."
+    "e": "Amândouă arată că ceva e posibil: *It may rain. It might rain.*"
    },
    {
     "id": "e8c-7",
@@ -31240,7 +32908,11 @@ window.BANK = {
      "don't might"
     ],
     "a": 0,
-    "e": "Might not."
+    "e": "*Not* vine direct după verbul modal: *She might not come.*",
+    "g": {
+     "1": "*Might* e verb modal, ca *can*. După el nu se pune *to*.",
+     "3": "Verbele modale se neagă direct, fără *do*."
+    }
    },
    {
     "id": "e8c-8",
@@ -31255,7 +32927,10 @@ window.BANK = {
      "au dispărut"
     ],
     "a": 0,
-    "e": "May."
+    "e": "*Some animals may be gone forever* = unele animale pot dispărea.",
+    "g": {
+     "1": "*Will* ar însemna sigur. *May* înseamnă poate."
+    }
    }
   ],
   "unit": "engleza-7-u8"
@@ -31278,7 +32953,10 @@ window.BANK = {
      "un text message"
     ],
     "a": 0,
-    "e": "Anunțul e public."
+    "e": "Anunțul e public.",
+    "g": {
+     "1": "Un email merge la o persoană. Anunțul îl vede toată lumea."
+    }
    },
    {
     "id": "e5e-m2",
@@ -31382,7 +33060,8 @@ window.BANK = {
     "t": "tf",
     "q": "Kim a plătit 35 de lire.",
     "a": false,
-    "e": "Kim a cerut 25, Leo a acceptat 25."
+    "e": "Kim a cerut 25, Leo a acceptat 25.",
+    "g": "35 era prețul din anunț. Kim a propus mai puțin, iar Leo a spus OK."
    },
    {
     "id": "e5e-3",
@@ -31412,7 +33091,10 @@ window.BANK = {
      "fără legătură cu anunțul"
     ],
     "a": 0,
-    "e": "Kim a văzut deja anunțul."
+    "e": "Kim a văzut deja anunțul.",
+    "g": {
+     "1": "*Saw your notice* înseamnă că anunțul exista deja."
+    }
    },
    {
     "id": "e5e-5",
@@ -31481,6 +33163,9 @@ window.BANK = {
     "at": "intrebari",
     "sec": "intrebari",
     "t": "mcq",
+    "g": {
+     "1": "În română ordinea nu se schimbă. În engleză, auxiliarul trece înaintea subiectului."
+    },
     "q": "Care e o întrebare corectă?",
     "o": [
      "What would you like for Mother’s Day?",
@@ -31489,13 +33174,16 @@ window.BANK = {
      "What like you would?"
     ],
     "a": 0,
-    "e": "What would you like…?"
+    "e": "*What* + *would* + subiect + verb: *What would you like?*"
    },
    {
     "id": "ef4-m2",
     "at": "intrebari",
     "sec": "intrebari",
     "t": "mcq",
+    "g": {
+     "1": "Ora ar fi cu *When* sau *What time*. *Where* înseamnă unde."
+    },
     "q": "„Where is the party?” întreabă…",
     "o": [
      "locul",
@@ -31511,6 +33199,9 @@ window.BANK = {
     "at": "intrebari",
     "sec": "intrebari",
     "t": "mcq",
+    "g": {
+     "1": "Ora ar fi cu *When*. *Why* înseamnă de ce."
+    },
     "q": "„Why do you like flowers?” cere…",
     "o": [
      "un motiv",
@@ -31597,6 +33288,9 @@ window.BANK = {
     "at": "final",
     "sec": "intrebari",
     "t": "mcq",
+    "g": {
+     "1": "*Where* cere un loc. Pentru persoane e *who*."
+    },
     "q": "Care întrebare cere o persoană?",
     "o": [
      "Who helps you at home?",
@@ -31620,7 +33314,7 @@ window.BANK = {
      "o urare"
     ],
     "a": 0,
-    "e": "Întrebare deschisă."
+    "e": "*What do you like doing with your mum?* este o întrebare pentru interviu. Întrebare deschisă."
    },
    {
     "id": "ef4-4",
@@ -31651,6 +33345,7 @@ window.BANK = {
     "at": "final",
     "sec": "plan",
     "t": "tf",
+    "g": "La interviu e nevoie de doi: unul întreabă, celălalt răspunde.",
     "q": "Într-un interviu răspunzi singur la propriile întrebări.",
     "a": false,
     "e": "Întrebi pe altcineva."
@@ -31685,7 +33380,11 @@ window.BANK = {
      "Do you OK?"
     ],
     "a": 0,
-    "e": "Are you OK?"
+    "e": "*OK* e adjectiv, deci întrebarea se face cu *be*.",
+    "g": {
+     "3": "*OK* e adjectiv, deci cere *be*, nu *do*.",
+     "2": "În întrebare, auxiliarul trece înaintea subiectului."
+    }
    },
    {
     "id": "e6e-m2",
@@ -31700,7 +33399,10 @@ window.BANK = {
      "plictisit"
     ],
     "a": 0,
-    "e": "Worried = îngrijorat."
+    "e": "Worried = îngrijorat.",
+    "g": {
+     "1": "Încântat e *excited*. *Worried* e opusul lui liniștit."
+    }
    },
    {
     "id": "e6e-m3",
@@ -31715,7 +33417,12 @@ window.BANK = {
      "feels"
     ],
     "a": 0,
-    "e": "make me + verb simplu."
+    "e": "*Music makes me feel better.* Make me + verb simplu.",
+    "g": {
+     "1": "În română spui „mă face să mă simt”. După *make me* nu se pune *to*.",
+     "3": "*-s* apare deja la *makes*. Al doilea verb rămâne simplu.",
+     "2": "După *make me* nu merge *-ing*. Verbul rămâne simplu."
+    }
    },
    {
     "id": "e6e-m4",
@@ -31730,7 +33437,10 @@ window.BANK = {
      "instrumentele"
     ],
     "a": 0,
-    "e": "Lyrics = versuri."
+    "e": "Lyrics = versuri.",
+    "g": {
+     "1": "Melodia e *melody* sau *tune*. *Lyrics* sunt cuvintele."
+    }
    },
    {
     "id": "e6e-m5",
@@ -31801,7 +33511,11 @@ window.BANK = {
      "How do you feeling?"
     ],
     "a": 0,
-    "e": "How do you feel?"
+    "e": "*How* + *do* + subiect + verb: *How do you feel?*",
+    "g": {
+     "1": "Lipsește auxiliarul. Întrebarea la prezent se face cu *do*.",
+     "3": "După *do* verbul rămâne simplu, fără *-ing*."
+    }
    },
    {
     "id": "e6e-3",
@@ -31810,7 +33524,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Music makes me to feel better” este corectă.",
     "a": false,
-    "e": "Corect: Music makes me feel better."
+    "e": "Corect: Music makes me feel better.",
+    "g": "În română spui „mă face să mă simt”. După *make me* nu se pune *to*."
    },
    {
     "id": "e6e-4",
@@ -31840,7 +33555,10 @@ window.BANK = {
      "muzician profesionist"
     ],
     "a": 0,
-    "e": "Mad aici = foarte pasionat."
+    "e": "Mad aici = foarte pasionat.",
+    "g": {
+     "1": "*Mad* poate însemna supărat, dar *mad about* ceva înseamnă altceva."
+    }
    },
    {
     "id": "e6e-6",
@@ -31849,7 +33567,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Lyrics” și „melody” înseamnă același lucru.",
     "a": false,
-    "e": "Lyrics = versuri; melody = melodie."
+    "e": "Lyrics = versuri; melody = melodie.",
+    "g": "*Lyrics* se citesc, *melody* se fredonează."
    },
    {
     "id": "e6e-7",
@@ -31917,7 +33636,10 @@ window.BANK = {
      "I stand rap."
     ],
     "a": 0,
-    "e": "I can't stand = nu suport."
+    "e": "I can't stand = nu suport.",
+    "g": {
+     "3": "*Stand* singur înseamnă a sta în picioare. Sensul apare doar cu *can't*."
+    }
    },
    {
     "id": "e6a-m3",
@@ -31926,7 +33648,8 @@ window.BANK = {
     "t": "tf",
     "q": "Se spune „I like the jazz” când vorbești în general despre jazz.",
     "a": false,
-    "e": "Fără articol: I like jazz."
+    "e": "Fără articol: I like jazz.",
+    "g": "În română spui „îmi place jazzul”, cu articol. La general, engleza nu pune *the*."
    },
    {
     "id": "e6a-m4",
@@ -32012,7 +33735,11 @@ window.BANK = {
      "I haven't never jazz."
     ],
     "a": 0,
-    "e": "I've never listened to + gen."
+    "e": "I've never listened to + gen.",
+    "g": {
+     "1": "*I never listen* e un obicei, iar *the* e în plus. Aici e o experiență de până acum.",
+     "3": "*Haven't* și *never* sunt două negații. În engleză ajunge una."
+    }
    },
    {
     "id": "e6a-3",
@@ -32021,7 +33748,8 @@ window.BANK = {
     "t": "tf",
     "q": "Textul spune că un concurs TV garantează faima pe termen lung.",
     "a": false,
-    "e": "There is no guarantee…"
+    "e": "There is no guarantee…",
+    "g": "Textul spune *there is no guarantee*: mulți câștigători sunt uitați repede."
    },
    {
     "id": "e6a-4",
@@ -32051,7 +33779,10 @@ window.BANK = {
      "nu a participat"
     ],
     "a": 0,
-    "e": "They came third."
+    "e": "They came third.",
+    "g": {
+     "1": "Au devenit cei mai cunoscuți, dar n-au câștigat concursul."
+    }
    },
    {
     "id": "e6a-6",
@@ -32075,7 +33806,10 @@ window.BANK = {
      "2010"
     ],
     "a": 0,
-    "e": "Manualul spune 2007; sursele spun 2006. La test scrii ce cere manualul."
+    "e": "Manualul spune 2007; sursele spun 2006. La test scrii ce cere manualul.",
+    "g": {
+     "1": "2007 e anul din manual. Întrebarea cere anul din sursele actuale."
+    }
    },
    {
     "id": "e6a-8",
@@ -32090,7 +33824,7 @@ window.BANK = {
      "sunt doi câștigători"
     ],
     "a": 0,
-    "e": "Only one winner."
+    "e": "*There can be only one winner* = poate câștiga doar unul."
    }
   ],
   "unit": "engleza-7-u6"
@@ -32128,7 +33862,10 @@ window.BANK = {
      "tare"
     ],
     "a": 0,
-    "e": "Pe de rost."
+    "e": "*By heart* = pe de rost.",
+    "g": {
+     "1": "„Cu drag” e *with love*. *By heart* ține de memorie."
+    }
    },
    {
     "id": "e6i-m3",
@@ -32152,7 +33889,10 @@ window.BANK = {
      "the harp"
     ],
     "a": 0,
-    "e": "Tin whistle."
+    "e": "Tin whistle.",
+    "g": {
+     "1": "*Fiddle* e vioara, din lemn, cu corzi. Se cere un fluier."
+    }
    },
    {
     "id": "e6i-m5",
@@ -32167,7 +33907,10 @@ window.BANK = {
      "o chitară"
     ],
     "a": 0,
-    "e": "Frame drum."
+    "e": "Frame drum.",
+    "g": {
+     "2": "Cimpoiul irlandez e *uilleann pipes*. Bodhrán-ul se lovește cu un bețișor."
+    }
    },
    {
     "id": "e6i-m6",
@@ -32182,7 +33925,10 @@ window.BANK = {
      "harpa"
     ],
     "a": 0,
-    "e": "Fluier = wind."
+    "e": "Fluier = wind.",
+    "g": {
+     "1": "Cobza are corzi. La suflat ai nevoie de aer."
+    }
    },
    {
     "id": "e6i-1",
@@ -32238,7 +33984,10 @@ window.BANK = {
      "2000"
     ],
     "a": 0,
-    "e": "La test: 500 AD (manual)."
+    "e": "La test: 500 AD (manual).",
+    "g": {
+     "1": "Istoricii dau o dată mai veche, dar întrebarea cere ce scrie în manual."
+    }
    },
    {
     "id": "e6i-4",
@@ -32247,7 +33996,8 @@ window.BANK = {
     "t": "tf",
     "q": "Uilleann pipes se umflă cu gura.",
     "a": false,
-    "e": "Se umflă cu un burduf, ținut sub braț."
+    "e": "Se umflă cu un burduf, ținut sub braț.",
+    "g": "Așa se umflă cimpoiul scoțian. Cel irlandez se umflă cu un burduf, sub braț."
    },
    {
     "id": "e6i-5",
@@ -32324,7 +34074,10 @@ window.BANK = {
      "have to"
     ],
     "a": 0,
-    "e": "Mustn't."
+    "e": "*You mustn't tell your teachers!*",
+    "g": {
+     "1": "*Don't have to* înseamnă că nu e nevoie. Aici e interzis."
+    }
    },
    {
     "id": "e1g-m2",
@@ -32339,7 +34092,10 @@ window.BANK = {
      "shouldn't"
     ],
     "a": 0,
-    "e": "Must."
+    "e": "*You must switch it off at night.*",
+    "g": {
+     "2": "*Don't have to* înseamnă că nu e nevoie. Aici e o regulă."
+    }
    },
    {
     "id": "e1g-m3",
@@ -32354,7 +34110,10 @@ window.BANK = {
      "can't"
     ],
     "a": 0,
-    "e": "Nu e necesar."
+    "e": "*You don't have to come.* Nu e necesar.",
+    "g": {
+     "1": "*Mustn't* înseamnă interzis. Aici poți alege."
+    }
    },
    {
     "id": "e1g-m4",
@@ -32369,7 +34128,12 @@ window.BANK = {
      "He must to go."
     ],
     "a": 0,
-    "e": "Must go."
+    "e": "Must go.",
+    "g": {
+     "1": "Verbele modale nu primesc *-s*, nici la *he*.",
+     "2": "*-s* dispare după *must*. Verbul rămâne simplu.",
+     "3": "*To* apare la *have to*, nu la *must*."
+    }
    },
    {
     "id": "e1g-m5",
@@ -32384,7 +34148,10 @@ window.BANK = {
      "should"
     ],
     "a": 0,
-    "e": "Mustn't."
+    "e": "Mustn't.",
+    "g": {
+     "2": "*Don't have to* înseamnă că nu e nevoie. Aici e interzis."
+    }
    },
    {
     "id": "e1g-m6",
@@ -32399,7 +34166,10 @@ window.BANK = {
      "can't"
     ],
     "a": 0,
-    "e": "Must."
+    "e": "Must.",
+    "g": {
+     "2": "*Don't have to* înseamnă că nu e nevoie. Aici e o regulă."
+    }
    },
    {
     "id": "e1g-1",
@@ -32434,7 +34204,8 @@ window.BANK = {
     "t": "tf",
     "q": "„You mustn't come” = „You don't have to come”.",
     "a": false,
-    "e": "Sensuri diferite."
+    "e": "Sensuri diferite.",
+    "g": "Prima înseamnă „nu ai voie”, a doua „nu e nevoie”. În română par apropiate."
    },
    {
     "id": "e1g-3",
@@ -32449,7 +34220,10 @@ window.BANK = {
      "can't"
     ],
     "a": 0,
-    "e": "Nu e necesar."
+    "e": "*A: I don't want to go to the park. B: No problem. You don't have to come.* Nu e necesar.",
+    "g": {
+     "1": "*Mustn't* înseamnă interzis. Aici poți alege."
+    }
    },
    {
     "id": "e1g-4",
@@ -32464,7 +34238,10 @@ window.BANK = {
      "should"
     ],
     "a": 0,
-    "e": "Mustn't."
+    "e": "*Stop! You mustn't drink that!*",
+    "g": {
+     "1": "*Don't have to* înseamnă că nu e nevoie. Aici e interzis."
+    }
    },
    {
     "id": "e1g-5",
@@ -32503,7 +34280,11 @@ window.BANK = {
      "don't have"
     ],
     "a": 0,
-    "e": "Must."
+    "e": "*She must go to the dentist.*",
+    "g": {
+     "2": "E foarte necesar, deci propoziția nu e negativă.",
+     "3": "E foarte necesar, deci propoziția nu e negativă."
+    }
    }
   ],
   "unit": "engleza-7-u1"
@@ -32526,7 +34307,7 @@ window.BANK = {
      "future"
     ],
     "a": 0,
-    "e": "have been + -ing."
+    "e": "*Have / has been* + verbul cu *-ing*: *She has been playing.*"
    },
    {
     "id": "e6z-m2",
@@ -32541,7 +34322,10 @@ window.BANK = {
      "future"
     ],
     "a": 0,
-    "e": "Rezultat/număr."
+    "e": "*How many* cere un număr, adică un rezultat: *How many songs have you written?*",
+    "g": {
+     "1": "Forma cu *-ing* arată cât a durat. *How many* cere un număr."
+    }
    },
    {
     "id": "e6z-m3",
@@ -32565,7 +34349,11 @@ window.BANK = {
      "was"
     ],
     "a": 0,
-    "e": "have been playing."
+    "e": "*We have been playing in this band.*",
+    "g": {
+     "1": "După *have* vine participiul lui *be*, nu forma simplă.",
+     "2": "*Being* are deja *-ing*. După *have* vine participiul."
+    }
    },
    {
     "id": "e6z-m5",
@@ -32595,7 +34383,10 @@ window.BANK = {
      "at"
     ],
     "a": 0,
-    "e": "Moment = since."
+    "e": "*I've been waiting since nine o'clock.* Moment = since.",
+    "g": {
+     "1": "*For* cere o durată. *Nine o'clock* e un moment."
+    }
    },
    {
     "id": "e6z-2",
@@ -32610,7 +34401,10 @@ window.BANK = {
      "does"
     ],
     "a": 0,
-    "e": "She has written."
+    "e": "*She has written 200 poems.*",
+    "g": {
+     "1": "*Have* merge cu *I*, *you*, *we*, *they*. *She* cere altă formă."
+    }
    },
    {
     "id": "e6z-3",
@@ -32651,7 +34445,10 @@ window.BANK = {
      "Who"
     ],
     "a": 0,
-    "e": "Why don't we…?"
+    "e": "*Why don't we get him a present?*",
+    "g": {
+     "1": "*How* merge cu *about*. Înainte de *don't we* e alt cuvânt."
+    }
    },
    {
     "id": "e6z-5",
@@ -32666,7 +34463,10 @@ window.BANK = {
      "been → was"
     ],
     "a": 0,
-    "e": "been + studying."
+    "e": "După *been* verbul primește *-ing*: *barking*, *studying*.",
+    "g": {
+     "1": "*For the test* înseamnă „pentru test”, nu o durată. Greșeala e la verb."
+    }
    },
    {
     "id": "e6z-6",
@@ -32690,7 +34490,12 @@ window.BANK = {
      "feels"
     ],
     "a": 0,
-    "e": "Make me + verb simplu."
+    "e": "*Music makes me feel better.* Make me + verb simplu.",
+    "g": {
+     "1": "În română spui „mă face să mă simt”. După *make me* nu se pune *to*.",
+     "3": "*-s* apare deja la *makes*. Al doilea verb rămâne simplu.",
+     "2": "După *make me* nu merge *-ing*. Verbul rămâne simplu."
+    }
    },
    {
     "id": "e6z-8",
@@ -32773,7 +34578,7 @@ window.BANK = {
      "a dormi"
     ],
     "a": 0,
-    "e": "Slip."
+    "e": "*Slip* = a aluneca."
    },
    {
     "id": "e2a-m5",
@@ -32788,7 +34593,10 @@ window.BANK = {
      "Franța și Spania"
     ],
     "a": 0,
-    "e": "Karakoram."
+    "e": "Karakoram.",
+    "g": {
+     "1": "Acolo e Everest. K2 e mai la vest."
+    }
    },
    {
     "id": "e2a-m6",
@@ -32838,7 +34646,8 @@ window.BANK = {
     "t": "tf",
     "q": "Derek Redmond a abandonat fără să mai încerce.",
     "a": false,
-    "e": "A continuat."
+    "e": "A continuat.",
+    "g": "S-a oprit din cauza durerii, dar s-a ridicat și a mers mai departe."
    },
    {
     "id": "e2a-3",
@@ -32853,7 +34662,7 @@ window.BANK = {
      "a striga"
     ],
     "a": 0,
-    "e": "Keep going."
+    "e": "*Keep going* = a continua."
    },
    {
     "id": "e2a-4",
@@ -32868,7 +34677,10 @@ window.BANK = {
      "Anglia"
     ],
     "a": 0,
-    "e": "Manualul greșește."
+    "e": "Manualul greșește.",
+    "g": {
+     "1": "Acolo este de fapt, la granița cu China. Întrebarea cere ce scrie greșit în manual."
+    }
    },
    {
     "id": "e2a-5",
@@ -32960,7 +34772,10 @@ window.BANK = {
      "a căuta"
     ],
     "a": 0,
-    "e": "Make fun of."
+    "e": "*Make fun of* = a-și bate joc de.",
+    "g": {
+     "1": "*Fun* pare ceva vesel, dar *make fun of* pe seama cuiva doare."
+    }
    },
    {
     "id": "e10b-m4",
@@ -32975,7 +34790,7 @@ window.BANK = {
      "lecție"
     ],
     "a": 0,
-    "e": "Solution."
+    "e": "*Solution* = soluție."
    },
    {
     "id": "e10b-m5",
@@ -33000,7 +34815,7 @@ window.BANK = {
     "q": "Ce faci dacă nu există soluție?",
     "o": [
      "nu-ți mai faci griji",
-     "te ceri",
+     "te cerți",
      "plângi mereu",
      "renunți la școală"
     ],
@@ -33094,7 +34909,7 @@ window.BANK = {
      "plecat"
     ],
     "a": 0,
-    "e": "Worried."
+    "e": "*Worried about everything* = îngrijorat de toate."
    },
    {
     "id": "e10b-7",
@@ -33124,6 +34939,9 @@ window.BANK = {
     "at": "parti",
     "sec": "parti",
     "t": "mcq",
+    "g": {
+     "1": "Jos vine semnătura. Adresa stă sus, ca să știe unde răspunde."
+    },
     "q": "Unde se scrie adresa expeditorului într-o scrisoare?",
     "o": [
      "sus, în dreapta",
@@ -33139,6 +34957,9 @@ window.BANK = {
     "at": "parti",
     "sec": "parti",
     "t": "mcq",
+    "g": {
+     "1": "*Dear* deschide scrisoarea, *Love* o încheie."
+    },
     "q": "Care e formula de încheiere?",
     "o": [
      "Love, Marcia",
@@ -33169,6 +34990,9 @@ window.BANK = {
     "at": "fraze",
     "sec": "fraze",
     "t": "mcq",
+    "g": {
+     "1": "*Is learning* ar avea *-ing*. După *to* verbul rămâne simplu."
+    },
     "q": "„My resolution is to learn the violin.” După „to” verbul este la…",
     "o": [
      "forma de bază",
@@ -33240,6 +35064,9 @@ window.BANK = {
     "at": "final",
     "sec": "parti",
     "t": "mcq",
+    "g": {
+     "1": "*Dear* deschide scrisoarea, *Love* o încheie."
+    },
     "q": "Care e salutul de început?",
     "o": [
      "Dear Kate,",
@@ -33255,6 +35082,9 @@ window.BANK = {
     "at": "final",
     "sec": "fraze",
     "t": "mcq",
+    "g": {
+     "1": "*Very lot* nu există. Expresia e *a lot*."
+    },
     "q": "Care propoziție e corectă?",
     "o": [
      "I really miss you a lot.",
@@ -33270,6 +35100,9 @@ window.BANK = {
     "at": "final",
     "sec": "fraze",
     "t": "mcq",
+    "g": {
+     "1": "Încet e *slowly*. *Soon* înseamnă curând."
+    },
     "q": "„Write soon!” înseamnă…",
     "o": [
      "Scrie-mi curând!",
@@ -33293,7 +35126,7 @@ window.BANK = {
      "o refuzare"
     ],
     "a": 0,
-    "e": "Closing wish."
+    "e": "*I wish you a magical new year* este o urare. Closing wish."
    },
    {
     "id": "ef2-6",
@@ -33309,6 +35142,7 @@ window.BANK = {
     "at": "final",
     "sec": "plan",
     "t": "tf",
+    "g": "O hotărâre de Anul Nou spune ce vei schimba, nu ce ai făcut.",
     "q": "Hotărârile (resolutions) sunt despre trecut.",
     "a": false,
     "e": "Resolutions = planuri de viitor."
@@ -33334,7 +35168,10 @@ window.BANK = {
      "going to"
     ],
     "a": 0,
-    "e": "Orar."
+    "e": "Orele din program sunt fixe, de aceea stau la prezentul simplu: *The train leaves at 7.*",
+    "g": {
+     "1": "*Will* e pentru predicții și decizii. Un orar e fix, ca o regulă."
+    }
    },
    {
     "id": "e9z-m2",
@@ -33349,7 +35186,10 @@ window.BANK = {
      "tag"
     ],
     "a": 0,
-    "e": "Will."
+    "e": "O părere despre viitor se spune cu *will*: *I think it will rain.*",
+    "g": {
+     "1": "Prezentul simplu e pentru orare. O predicție e o părere despre viitor."
+    }
    },
    {
     "id": "e9z-m3",
@@ -33364,7 +35204,11 @@ window.BANK = {
      "didn't"
     ],
     "a": 0,
-    "e": "Tag."
+    "e": "*She sings, doesn't she?*",
+    "g": {
+     "1": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.",
+     "2": "Verbul e *sings*, nu *is*. La present simple, tag-ul se face cu *does*."
+    }
    },
    {
     "id": "e9z-m4",
@@ -33379,7 +35223,11 @@ window.BANK = {
      "Neither I can."
     ],
     "a": 0,
-    "e": "Nor."
+    "e": "Nor.",
+    "g": {
+     "1": "*So* merge la propoziții afirmative. *Can't* e o negație.",
+     "3": "Ordinea se inversează: auxiliarul vine înaintea subiectului."
+    }
    },
    {
     "id": "e9z-m5",
@@ -33409,7 +35257,7 @@ window.BANK = {
      "acum"
     ],
     "a": 0,
-    "e": "Curând."
+    "e": "*Before too long* = în curând."
    },
    {
     "id": "e9z-1",
@@ -33450,7 +35298,10 @@ window.BANK = {
      "He meets her on Friday."
     ],
     "a": 0,
-    "e": "Going to."
+    "e": "Going to.",
+    "g": {
+     "1": "Ora filmului e un orar. Planul arată ce ai de gând."
+    }
    },
    {
     "id": "e9z-3",
@@ -33465,7 +35316,10 @@ window.BANK = {
      "poimâine"
     ],
     "a": 0,
-    "e": "Two weeks."
+    "e": "*The week after next* e peste două săptămâni.",
+    "g": {
+     "1": "Săptămâna viitoare e *next week*. *After next* mai sare una."
+    }
    },
    {
     "id": "e9z-4",
@@ -33480,7 +35334,7 @@ window.BANK = {
      "Slavă Domnului"
     ],
     "a": 0,
-    "e": "Lucky."
+    "e": "*Lucky you!* = Ce noroc ai!"
    },
    {
     "id": "e9z-5",
@@ -33495,7 +35349,10 @@ window.BANK = {
      "aproximativ plec"
     ],
     "a": 0,
-    "e": "About to."
+    "e": "*I'm about to go* = sunt pe cale să plec.",
+    "g": {
+     "3": "*About* înseamnă și „aproximativ”, dar *about to* + verb e altceva."
+    }
    },
    {
     "id": "e9z-6",
@@ -33542,7 +35399,10 @@ window.BANK = {
      "l-a dat prietenilor"
     ],
     "a": 0,
-    "e": "Sold."
+    "e": "Sold.",
+    "g": {
+     "1": "*Sold* e trecutul lui *sell*, a vinde. A păstra ar fi *kept*."
+    }
    },
    {
     "id": "e3a-m2",
@@ -33602,7 +35462,7 @@ window.BANK = {
      "pașaport"
     ],
     "a": 0,
-    "e": "Rucksack."
+    "e": "*Rucksack* = rucsac."
    },
    {
     "id": "e3a-m6",
@@ -33617,7 +35477,10 @@ window.BANK = {
      "a mânca"
     ],
     "a": 0,
-    "e": "Move on."
+    "e": "*Move on* = a pleca mai departe.",
+    "g": {
+     "1": "A rămâne e *stay*. *Move* arată mișcare."
+    }
    },
    {
     "id": "e3a-1",
@@ -33661,7 +35524,8 @@ window.BANK = {
     "t": "tf",
     "q": "Nora are părinți bogați.",
     "a": false,
-    "e": "Nu are."
+    "e": "Nu are.",
+    "g": "Muncește pe unde ajunge. Nora spune chiar că nu are părinți bogați."
    },
    {
     "id": "e3a-4",
@@ -33676,7 +35540,10 @@ window.BANK = {
      "imperativ"
     ],
     "a": 0,
-    "e": "Has visited."
+    "e": "*She's visited* e present perfect.",
+    "g": {
+     "1": "Past simple ar fi *She visited*. *'s* aici este *has*."
+    }
    },
    {
     "id": "e3a-5",
@@ -33715,7 +35582,7 @@ window.BANK = {
      "scump"
     ],
     "a": 0,
-    "e": "Necessary."
+    "e": "*Necessary* = necesar."
    }
   ],
   "unit": "engleza-7-u3"
@@ -33753,7 +35620,7 @@ window.BANK = {
      "o scuză"
     ],
     "a": 0,
-    "e": "Oferi ajutor."
+    "e": "*I'll help you if you want* este o ofertă de ajutor. Oferi ajutor."
    },
    {
     "id": "e5i-m3",
@@ -33762,7 +35629,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Forget it!” este o replică de încurajare.",
     "a": false,
-    "e": "E descurajare."
+    "e": "E descurajare.",
+    "g": "*Forget it* înseamnă „las-o baltă”. Îi spune să renunțe."
    },
    {
     "id": "e5i-m4",
@@ -33777,7 +35645,10 @@ window.BANK = {
      "put"
     ],
     "a": 0,
-    "e": "Give up = a renunța."
+    "e": "*Don't give up!* Give up = a renunța.",
+    "g": {
+     "1": "*Take up* înseamnă a te apuca de ceva. Se cere opusul."
+    }
    },
    {
     "id": "e5i-m5",
@@ -33857,7 +35728,10 @@ window.BANK = {
      "You've got to stay home."
     ],
     "a": 0,
-    "e": "Încurajare puternică."
+    "e": "Încurajare puternică.",
+    "g": {
+     "1": "*You've got to* e puternic, dar *give up* îi spune să renunțe."
+    }
    },
    {
     "id": "e5i-4",
@@ -33866,7 +35740,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Let's going.” este corectă.",
     "a": false,
-    "e": "Let's go."
+    "e": "Let's go.",
+    "g": "*Let's* conține deja „să”. După el verbul rămâne simplu, fără *-ing*."
    },
    {
     "id": "e5i-5",
@@ -33881,7 +35756,10 @@ window.BANK = {
      "rar"
     ],
     "a": 0,
-    "e": "Definitely = cu siguranță."
+    "e": "Definitely = cu siguranță.",
+    "g": {
+     "1": "Poate e *maybe*. *Definitely* e mult mai sigur."
+    }
    },
    {
     "id": "e5i-6",
@@ -33943,7 +35821,10 @@ window.BANK = {
      "Vanderlei de Lima"
     ],
     "a": 0,
-    "e": "Bikila."
+    "e": "Bikila.",
+    "g": {
+     "1": "Pietri a căzut la 1908 și a fost ajutat. Desculț a alergat câștigătorul din 1960."
+    }
    },
    {
     "id": "e2j-m2",
@@ -33958,7 +35839,10 @@ window.BANK = {
      "de Lima"
     ],
     "a": 0,
-    "e": "Pietri."
+    "e": "Pietri.",
+    "g": {
+     "1": "Bikila a câștigat, desculț, la Roma. Descalificatul a fost ajutat să treacă linia."
+    }
    },
    {
     "id": "e2j-m3",
@@ -33973,7 +35857,7 @@ window.BANK = {
      "rapid"
     ],
     "a": 0,
-    "e": "Barefoot."
+    "e": "*Barefoot* = desculț."
    },
    {
     "id": "e2j-m4",
@@ -33988,7 +35872,7 @@ window.BANK = {
      "antrenori"
     ],
     "a": 0,
-    "e": "Spectators."
+    "e": "*Spectators* = spectatori."
    },
    {
     "id": "e2j-m5",
@@ -34018,7 +35902,10 @@ window.BANK = {
      "nimic"
     ],
     "a": 0,
-    "e": "Bronze."
+    "e": "Bronze.",
+    "g": {
+     "1": "Conducea, dar un spectator l-a împins. A mai apucat să urce pe podium."
+    }
    },
    {
     "id": "e2j-1",
@@ -34053,7 +35940,8 @@ window.BANK = {
     "t": "tf",
     "q": "Bikila a alergat cu pantofi.",
     "a": false,
-    "e": "Desculț."
+    "e": "Desculț.",
+    "g": "Chiar asta l-a făcut celebru: a alergat fără pantofi prin Roma."
    },
    {
     "id": "e2j-3",
@@ -34068,7 +35956,10 @@ window.BANK = {
      "a strica"
     ],
     "a": 0,
-    "e": "Take place."
+    "e": "*Take place* = a avea loc.",
+    "g": {
+     "1": "„A lua loc” e *sit down* sau *take a seat*. *Take place* e un prieten fals."
+    }
    },
    {
     "id": "e2j-4",
@@ -34154,7 +36045,8 @@ window.BANK = {
     "t": "tf",
     "q": "Poți controla complet cine vede ce ai postat online.",
     "a": false,
-    "e": "Textul spune că nu poți controla complet cine vede profilul, textele și pozele tale."
+    "e": "Textul spune că nu poți controla complet cine vede profilul, textele și pozele tale.",
+    "g": "Poți ascunde profilul, dar un prieten poate copia și trimite mai departe poza."
    },
    {
     "id": "e5a-m3",
@@ -34169,7 +36061,11 @@ window.BANK = {
      "Niciuna"
     ],
     "a": 2,
-    "e": "Rule 3: Protect and respect: parola și adresa rămân private."
+    "e": "Rule 3: Protect and respect: parola și adresa rămân private.",
+    "g": {
+     "1": "*Be polite* e despre cum vorbești. Parola ține de protecție.",
+     "0": "*Share with care* e despre ce postezi. Parola nu se împarte deloc."
+    }
    },
    {
     "id": "e5a-m4",
@@ -34193,7 +36089,10 @@ window.BANK = {
      "Tell an adult about bullying."
     ],
     "a": 0,
-    "e": "Adresa de acasă nu se postează."
+    "e": "Adresa de acasă nu se postează.",
+    "g": {
+     "1": "Aceasta e o regulă bună. *Don't* arată ce să nu faci."
+    }
    },
    {
     "id": "e5a-m6",
@@ -34287,7 +36186,8 @@ window.BANK = {
     "t": "tf",
     "q": "O afirmație marcată B se lasă așa, fără corectare.",
     "a": false,
-    "e": "La B se corectează afirmația."
+    "e": "La B se corectează afirmația.",
+    "g": "La B urmează partea a doua: scrii varianta corectă."
    },
    {
     "id": "e5a-7",
@@ -34340,7 +36240,10 @@ window.BANK = {
      "gleznă"
     ],
     "a": 0,
-    "e": "Elbow."
+    "e": "*Elbow* = cot.",
+    "g": {
+     "2": "Genunchiul e *knee*. *Elbow* e la braț."
+    }
    },
    {
     "id": "e7d-m2",
@@ -34355,7 +36258,7 @@ window.BANK = {
      "genunchi"
     ],
     "a": 0,
-    "e": "Throat."
+    "e": "*Throat* = gât (interior)."
    },
    {
     "id": "e7d-m3",
@@ -34385,7 +36288,12 @@ window.BANK = {
      "Shoulder hurts me."
     ],
     "a": 0,
-    "e": "My … hurts."
+    "e": "My … hurts.",
+    "g": {
+     "1": "*Ache* nu merge cu *my shoulder* fără *-s*, iar uzual se spune cu *hurt*.",
+     "2": "În română „mă doare” începe cu mine. În engleză partea corpului e subiectul.",
+     "3": "Ai tradus „mă”. În engleză nu se pune *me*, ci *my* înaintea părții corpului."
+    }
    },
    {
     "id": "e7d-m5",
@@ -34400,7 +36308,7 @@ window.BANK = {
      "hair"
     ],
     "a": 0,
-    "e": "Sprained his ankle."
+    "e": "*He sprained his ankle.*"
    },
    {
     "id": "e7d-m6",
@@ -34415,7 +36323,7 @@ window.BANK = {
      "elbow"
     ],
     "a": 0,
-    "e": "Stomach ache."
+    "e": "*I've got a stomach ache. I think it was something I ate.*"
    },
    {
     "id": "e7d-1",
@@ -34456,7 +36364,7 @@ window.BANK = {
      "deget"
     ],
     "a": 0,
-    "e": "Back."
+    "e": "*Back* = spate."
    },
    {
     "id": "e7d-3",
@@ -34510,7 +36418,10 @@ window.BANK = {
      "a lovi"
     ],
     "a": 0,
-    "e": "Sprain."
+    "e": "*Sprain* = a scrânti.",
+    "g": {
+     "1": "A tăia e *cut*. *Sprain* se întâmplă când calci strâmb."
+    }
    },
    {
     "id": "e7d-7",
@@ -34519,7 +36430,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Neck” și „throat” sunt același lucru.",
     "a": false,
-    "e": "Neck = exterior; throat = interior."
+    "e": "Neck = exterior; throat = interior.",
+    "g": "Ambele se traduc „gât”. *Neck* se vede din afară, *throat* te doare când răcești."
    },
    {
     "id": "e7d-8",
@@ -34534,7 +36446,7 @@ window.BANK = {
      "throat"
     ],
     "a": 0,
-    "e": "Sleep on my back."
+    "e": "*I always sleep on my back.*"
    }
   ],
   "unit": "engleza-7-u7"
@@ -34557,7 +36469,10 @@ window.BANK = {
      "a opri un DJ"
     ],
     "a": 0,
-    "e": "Hire."
+    "e": "*Hire a DJ* = a angaja un DJ.",
+    "g": {
+     "1": "A lăsa e *leave*. *Hire* înseamnă că plătești pe cineva pentru o seară."
+    }
    },
    {
     "id": "e9f-m2",
@@ -34617,7 +36532,11 @@ window.BANK = {
      "aren't"
     ],
     "a": 0,
-    "e": "Past simple pozitiv: didn't."
+    "e": "*You wanted me to do that, didn't you?* Past simple pozitiv: didn't.",
+    "g": {
+     "1": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.",
+     "2": "*Wanted* e la trecut. Și tag-ul rămâne la trecut."
+    }
    },
    {
     "id": "e9f-m6",
@@ -34632,7 +36551,11 @@ window.BANK = {
      "are"
     ],
     "a": 0,
-    "e": "Negativ → pozitiv."
+    "e": "*You haven't forgotten, have you?* Negativ → pozitiv.",
+    "g": {
+     "1": "Partea întâi e deja negativă, deci tag-ul trebuie să fie pozitiv.",
+     "2": "*Haven't* arată auxiliarul *have*. Tag-ul îl repetă pe el."
+    }
    },
    {
     "id": "e9f-1",
@@ -34712,7 +36635,10 @@ window.BANK = {
      "mereu will"
     ],
     "a": 0,
-    "e": "Pozitiv → negativ."
+    "e": "Părțile sunt opuse: *You like it, don't you?*",
+    "g": {
+     "1": "Cele două părți sunt opuse: una cu plus, cealaltă cu minus."
+    }
    },
    {
     "id": "e9f-6",
@@ -34721,7 +36647,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Tom, you're doing them, aren't you?” e corect.",
     "a": true,
-    "e": "Are → aren't."
+    "e": "*You're* = *you are*: partea întâi e afirmativă, deci tag-ul e *aren't you?*"
    },
    {
     "id": "e9f-7",
@@ -34759,7 +36685,10 @@ window.BANK = {
      "will"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "Continuu.",
+    "g": {
+     "1": "Ai schimbat perechea. Forma cu *-ing* arată fundalul, cea simplă arată ce îl întrerupe."
+    }
    },
    {
     "id": "e2h-m2",
@@ -34774,7 +36703,10 @@ window.BANK = {
      "will"
     ],
     "a": 0,
-    "e": "Simplu."
+    "e": "Simplu.",
+    "g": {
+     "1": "Ai schimbat perechea. Forma cu *-ing* arată fundalul, cea simplă arată ce îl întrerupe."
+    }
    },
    {
     "id": "e2h-m3",
@@ -34789,7 +36721,7 @@ window.BANK = {
      "Because of"
     ],
     "a": 0,
-    "e": "While."
+    "e": "*While I was writing, my phone rang.*"
    },
    {
     "id": "e2h-m4",
@@ -34804,7 +36736,10 @@ window.BANK = {
      "rings"
     ],
     "a": 0,
-    "e": "Rang."
+    "e": "*I was writing when my phone rang.*",
+    "g": {
+     "3": "*Rings* e la prezent. Povestea e în trecut."
+    }
    },
    {
     "id": "e2h-m5",
@@ -34819,7 +36754,10 @@ window.BANK = {
      "întrebare"
     ],
     "a": 0,
-    "e": "Lungă."
+    "e": "*was watching* e acțiune lungă.",
+    "g": {
+     "1": "Ai schimbat perechea. Forma cu *-ing* arată fundalul, cea simplă arată ce îl întrerupe."
+    }
    },
    {
     "id": "e2h-m6",
@@ -34834,7 +36772,10 @@ window.BANK = {
      "negativ"
     ],
     "a": 0,
-    "e": "Scurtă."
+    "e": "*rang* e acțiune scurtă.",
+    "g": {
+     "1": "Ai schimbat perechea. Forma cu *-ing* arată fundalul, cea simplă arată ce îl întrerupe."
+    }
    },
    {
     "id": "e2h-1",
@@ -34884,7 +36825,10 @@ window.BANK = {
      "going"
     ],
     "a": 0,
-    "e": "Went."
+    "e": "*The electricity went off while we were watching.*",
+    "g": {
+     "1": "Curentul se oprește într-o clipă. Forma cu *-ing* e pentru acțiuni lungi."
+    }
    },
    {
     "id": "e2h-4",
@@ -34899,7 +36843,10 @@ window.BANK = {
      "have"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "*Marco was having breakfast when he had a great idea.* Continuu.",
+    "g": {
+     "1": "*Had* ar arăta că micul dejun s-a terminat. El era în mijlocul lui."
+    }
    },
    {
     "id": "e2h-5",
@@ -34923,7 +36870,10 @@ window.BANK = {
      "seeing"
     ],
     "a": 0,
-    "e": "Saw."
+    "e": "*They were walking when they saw a strange bird.*",
+    "g": {
+     "1": "Pasărea o zărești dintr-odată, iar *see* nu primește de obicei *-ing*."
+    }
    },
    {
     "id": "e2h-7",
@@ -34938,7 +36888,11 @@ window.BANK = {
      "I am reading when she called."
     ],
     "a": 0,
-    "e": "Corectă."
+    "e": "Acțiunea lungă e cu *-ing*, cea scurtă o întrerupe.",
+    "g": {
+     "1": "Ai inversat: cititul era fundalul, telefonul l-a întrerupt.",
+     "3": "*Am* e la prezent. *Called* arată trecutul."
+    }
    }
   ],
   "unit": "engleza-7-u2"
@@ -34961,7 +36915,11 @@ window.BANK = {
      "is"
     ],
     "a": 0,
-    "e": "Was."
+    "e": "*I was cooking my lunch.*",
+    "g": {
+     "1": "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular.",
+     "2": "Auxiliarul e la prezent. Past continuous îl pune la trecut."
+    }
    },
    {
     "id": "e2c-m2",
@@ -34976,7 +36934,11 @@ window.BANK = {
      "is"
     ],
     "a": 0,
-    "e": "Were."
+    "e": "*They were playing basketball.*",
+    "g": {
+     "2": "Auxiliarul e la prezent. Past continuous îl pune la trecut.",
+     "1": "*Was* merge cu *I*, *he*, *she*, *it*. Aici e altă persoană."
+    }
    },
    {
     "id": "e2c-m3",
@@ -34991,7 +36953,12 @@ window.BANK = {
      "hasn't"
     ],
     "a": 0,
-    "e": "Wasn't."
+    "e": "*He wasn't running fast.*",
+    "g": {
+     "1": "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular.",
+     "2": "Auxiliarul e la prezent. Past continuous îl pune la trecut.",
+     "3": "*Hasn't* cere participiu. *Running* cere *be*."
+    }
    },
    {
     "id": "e2c-m4",
@@ -35006,7 +36973,11 @@ window.BANK = {
      "Does"
     ],
     "a": 0,
-    "e": "Was."
+    "e": "*She* cere *was*: *Was she working?*",
+    "g": {
+     "1": "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular.",
+     "2": "Auxiliarul e la prezent. Past continuous îl pune la trecut."
+    }
    },
    {
     "id": "e2c-m5",
@@ -35021,7 +36992,10 @@ window.BANK = {
      "talks"
     ],
     "a": 0,
-    "e": "Was talking."
+    "e": "*Lucy was talking on her phone.*",
+    "g": {
+     "1": "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular."
+    }
    },
    {
     "id": "e2c-m6",
@@ -35036,7 +37010,11 @@ window.BANK = {
      "Do"
     ],
     "a": 0,
-    "e": "Were."
+    "e": "*Were you watching TV when I called?*",
+    "g": {
+     "1": "*Was* merge cu *I*, *he*, *she*, *it*. Aici e altă persoană.",
+     "2": "Auxiliarul e la prezent, dar povestea e în trecut."
+    }
    },
    {
     "id": "e2c-1",
@@ -35071,7 +37049,7 @@ window.BANK = {
     "t": "tf",
     "q": "Past continuous arată o acțiune în desfășurare în trecut.",
     "a": true,
-    "e": "Da."
+    "e": "Arată ce se petrecea: *It was raining when we left.*"
    },
    {
     "id": "e2c-3",
@@ -35086,7 +37064,11 @@ window.BANK = {
      "Yes, it is."
     ],
     "a": 0,
-    "e": "Was."
+    "e": "Răspunsul scurt repetă auxiliarul: *Was it…? Yes, it was.*",
+    "g": {
+     "1": "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular.",
+     "2": "Întrebarea începe cu *Was*. Răspunsul scurt repetă același auxiliar."
+    }
    },
    {
     "id": "e2c-4",
@@ -35101,7 +37083,11 @@ window.BANK = {
      "We waiting."
     ],
     "a": 0,
-    "e": "Were."
+    "e": "*We* cere *were*, iar verbul primește *-ing*.",
+    "g": {
+     "1": "*Was* merge cu *I*, *he*, *she*, *it*. Aici e altă persoană.",
+     "3": "*Waiting* nu stă singur. Are nevoie de un auxiliar."
+    }
    },
    {
     "id": "e2c-5",
@@ -35110,7 +37096,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cu verbul know se folosește de obicei past continuous.",
     "a": false,
-    "e": "Verb de stare."
+    "e": "Verb de stare.",
+    "g": "*Know* arată o stare, nu o acțiune. Astfel de verbe nu primesc *-ing*."
    },
    {
     "id": "e2c-6",
@@ -35125,7 +37112,11 @@ window.BANK = {
      "do"
     ],
     "a": 0,
-    "e": "Were."
+    "e": "*What were you doing yesterday at 5?*",
+    "g": {
+     "1": "*Was* merge cu *I*, *he*, *she*, *it*. Aici e altă persoană.",
+     "2": "Auxiliarul e la prezent, dar povestea e în trecut."
+    }
    },
    {
     "id": "e2c-7",
@@ -35140,7 +37131,7 @@ window.BANK = {
      "soarele e rotund"
     ],
     "a": 0,
-    "e": "Shining."
+    "e": "*The sun was shining* = soarele strălucea."
    }
   ],
   "unit": "engleza-7-u2"
@@ -35163,7 +37154,12 @@ window.BANK = {
      "has being playing"
     ],
     "a": 0,
-    "e": "He → has been + -ing."
+    "e": "He → has been + -ing.",
+    "g": {
+     "1": "*Have* merge cu *I*, *you*, *we*, *they*. *He* cere altă formă.",
+     "2": "*Is been* nu există. Present perfect se face cu *have* sau *has*.",
+     "3": "*Being* are *-ing*, dar locul acela e pentru participiul lui *be*."
+    }
    },
    {
     "id": "e6b-m2",
@@ -35172,7 +37168,7 @@ window.BANK = {
     "t": "tf",
     "q": "Verbul după „been” primește -ing.",
     "a": true,
-    "e": "been + playing."
+    "e": "*Have / has been* + verbul cu *-ing*: *She has been playing.*"
    },
    {
     "id": "e6b-m3",
@@ -35217,7 +37213,10 @@ window.BANK = {
      "At"
     ],
     "a": 0,
-    "e": "Two years = durată."
+    "e": "*For two years.* Two years = durată.",
+    "g": {
+     "1": "*Since* cere momentul de început. *Two years* e o durată."
+    }
    },
    {
     "id": "e6b-m6",
@@ -35232,7 +37231,11 @@ window.BANK = {
      "They've being studying since ten."
     ],
     "a": 0,
-    "e": "have been + -ing."
+    "e": "have been + -ing.",
+    "g": {
+     "1": "*Studied* ar avea nevoie doar de *'ve*. După *been*, verbul primește *-ing*.",
+     "3": "*Being* are *-ing*, dar locul acela e pentru participiul lui *be*."
+    }
    },
    {
     "id": "e6b-1",
@@ -35247,7 +37250,11 @@ window.BANK = {
      "have being writing"
     ],
     "a": 0,
-    "e": "Since + moment + I have been writing."
+    "e": "*I have been writing songs since I was a teenager.* Since + moment + I have been writing.",
+    "g": {
+     "1": "*Has* merge cu *he*, *she*, *it*. Subiectul e *I*.",
+     "2": "*Am been* nu există. Present perfect se face cu *have*."
+    }
    },
    {
     "id": "e6b-2",
@@ -35262,7 +37269,11 @@ window.BANK = {
      "aren't been"
     ],
     "a": 0,
-    "e": "We haven't been playing."
+    "e": "*We haven't been playing together very long.*",
+    "g": {
+     "1": "*Hasn't* merge cu *he*, *she*, *it*. *We* e plural.",
+     "3": "*Been* are nevoie de *have*, nu de *be*."
+    }
    },
    {
     "id": "e6b-3",
@@ -35277,7 +37288,11 @@ window.BANK = {
      "don't been"
     ],
     "a": 0,
-    "e": "Dad = he → hasn't."
+    "e": "*My dad hasn't been feeling well for a few days.* Dad = he → hasn't.",
+    "g": {
+     "1": "*Haven't* merge cu *I*, *you*, *we*, *they*. *My dad* înseamnă *he*.",
+     "2": "*Been* are nevoie de *have*, nu de *be*."
+    }
    },
    {
     "id": "e6b-4",
@@ -35292,7 +37307,7 @@ window.BANK = {
      "lied been"
     ],
     "a": 0,
-    "e": "Rezultat acum + durată."
+    "e": "*She's red because she has been lying in the sun all morning.* Rezultat acum + durată."
    },
    {
     "id": "e6b-5",
@@ -35301,7 +37316,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Since” se folosește cu o durată, de exemplu „two hours”.",
     "a": false,
-    "e": "Since + moment (10 am); for + durată."
+    "e": "Since + moment (10 am); for + durată.",
+    "g": "Ai schimbat perechea. Durata merge cu *for*, iar *since* cere un moment."
    },
    {
     "id": "e6b-6",
@@ -35316,7 +37332,10 @@ window.BANK = {
      "worked / for"
     ],
     "a": 0,
-    "e": "Since he got up = moment."
+    "e": "Since he got up = moment.",
+    "g": {
+     "1": "*Have* nu merge cu *he*, iar *for* cere o durată."
+    }
    },
    {
     "id": "e6b-7",
@@ -35331,7 +37350,10 @@ window.BANK = {
      "dog → dogs"
     ],
     "a": 0,
-    "e": "been + barking."
+    "e": "După *been* verbul primește *-ing*: *barking*, *studying*.",
+    "g": {
+     "2": "*Half an hour* e o durată, deci *for* e corect. Greșeala e la verb."
+    }
    },
    {
     "id": "e6b-8",
@@ -35346,7 +37368,10 @@ window.BANK = {
      "over → on"
     ],
     "a": 0,
-    "e": "has been working."
+    "e": "*He's* = *he has*, deci urmează *been*: *He's been working here.*",
+    "g": {
+     "2": "*Ten years* e o durată, deci *for* e corect. Greșeala e la un verb."
+    }
    }
   ],
   "unit": "engleza-7-u6"
@@ -35369,7 +37394,10 @@ window.BANK = {
      "obicei"
     ],
     "a": 0,
-    "e": "Număr de poezii."
+    "e": "Numărul (200) arată ce a realizat, nu cât a durat.",
+    "g": {
+     "1": "Durata ar avea *-ing*. Aici se numără poeziile."
+    }
    },
    {
     "id": "e6g-m2",
@@ -35384,7 +37412,10 @@ window.BANK = {
      "present simple"
     ],
     "a": 0,
-    "e": "Durată."
+    "e": "*How long* cere durata: *How long have you been playing?*",
+    "g": {
+     "3": "Prezentul simplu arată obiceiuri. Durata până acum cere present perfect."
+    }
    },
    {
     "id": "e6g-m3",
@@ -35393,7 +37424,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I have been knowing him for years” este corectă.",
     "a": false,
-    "e": "Know nu se folosește la continuous."
+    "e": "Know nu se folosește la continuous.",
+    "g": "*Know* arată o stare, deci nu primește *-ing*, nici cu *have been*."
    },
    {
     "id": "e6g-m4",
@@ -35408,7 +37440,10 @@ window.BANK = {
      "present simple"
     ],
     "a": 0,
-    "e": "Acum."
+    "e": "*At the moment* + *am* + *-ing*: se petrece chiar acum.",
+    "g": {
+     "1": "Lipsește *have been*. *At the moment* arată doar prezentul."
+    }
    },
    {
     "id": "e6g-m5",
@@ -35423,7 +37458,11 @@ window.BANK = {
      "study"
     ],
     "a": 0,
-    "e": "For two years."
+    "e": "*Michael has been studying music for two years.*",
+    "g": {
+     "1": "Prezentul nu se potrivește cu durata. *For two years* cere *has been*.",
+     "2": "Prezentul nu se potrivește cu durata. *For two years* cere *has been*."
+    }
    },
    {
     "id": "e6g-m6",
@@ -35438,7 +37477,10 @@ window.BANK = {
      "future"
     ],
     "a": 0,
-    "e": "Număr = simple."
+    "e": "Număr = simple.",
+    "g": {
+     "1": "Forma cu *-ing* arată cât a durat. Un număr arată rezultatul."
+    }
    },
    {
     "id": "e6g-1",
@@ -35453,7 +37495,10 @@ window.BANK = {
      "taught been"
     ],
     "a": 0,
-    "e": "Rezultat/număr."
+    "e": "*Mr Bosworth has taught more than 2,000 children.* Rezultat/număr.",
+    "g": {
+     "1": "Forma cu *-ing* arată cât a durat. Aici se numără copiii."
+    }
    },
    {
     "id": "e6g-2",
@@ -35468,7 +37513,11 @@ window.BANK = {
      "taught"
     ],
     "a": 0,
-    "e": "Since + durată."
+    "e": "*He has been teaching since he was 22.* Since + durată.",
+    "g": {
+     "2": "*Since he was 22* cere present perfect. *Is teaching* arată doar prezentul.",
+     "3": "*Taught* spune că s-a terminat. *Since* arată că încă predă."
+    }
    },
    {
     "id": "e6g-3",
@@ -35483,7 +37532,7 @@ window.BANK = {
      "rained"
     ],
     "a": 0,
-    "e": "Acum: it's raining."
+    "e": "*We need an umbrella. It's raining.* Acum: it's raining."
    },
    {
     "id": "e6g-4",
@@ -35498,7 +37547,10 @@ window.BANK = {
      "is rained"
     ],
     "a": 0,
-    "e": "For an hour."
+    "e": "*The ground is wet. It's been raining for an hour.*",
+    "g": {
+     "1": "*'s raining* arată doar prezentul. *For an hour* cere și *been*."
+    }
    },
    {
     "id": "e6g-5",
@@ -35513,7 +37565,7 @@ window.BANK = {
      "have been watched"
     ],
     "a": 0,
-    "e": "Acum."
+    "e": "*I can't talk now. I'm watching a film.*"
    },
    {
     "id": "e6g-6",
@@ -35522,7 +37574,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Michael is at university. He's studying music.” este despre ceva care se întâmplă acum, fără a spune de când.",
     "a": true,
-    "e": "Present continuous."
+    "e": "*He's studying* spune ce face acum. Durata ar fi *He's been studying for two years.*"
    },
    {
     "id": "e6g-7",
@@ -35537,7 +37589,10 @@ window.BANK = {
      "future"
     ],
     "a": 0,
-    "e": "How many → rezultat."
+    "e": "*How many* cere un număr, adică un rezultat: *How many songs have you written?*",
+    "g": {
+     "1": "Forma cu *-ing* merge cu *How long*. *How many* cere un rezultat."
+    }
    },
    {
     "id": "e6g-8",
@@ -35552,7 +37607,10 @@ window.BANK = {
      "been → was"
     ],
     "a": 0,
-    "e": "been + studying."
+    "e": "După *been* verbul primește *-ing*: *barking*, *studying*.",
+    "g": {
+     "1": "*For the test* înseamnă „pentru test”, nu o durată. Greșeala e la verb."
+    }
    }
   ],
   "unit": "engleza-7-u6"
@@ -35575,7 +37633,10 @@ window.BANK = {
      "săptămâna asta"
     ],
     "a": 0,
-    "e": "Lifetime."
+    "e": "*In my lifetime* = în viața mea.",
+    "g": {
+     "1": "Azi e *today*. *Life* înseamnă viață."
+    }
    },
    {
     "id": "e9e-m2",
@@ -35590,7 +37651,7 @@ window.BANK = {
      "azi"
     ],
     "a": 0,
-    "e": "This year."
+    "e": "*This year* = anul acesta."
    },
    {
     "id": "e9e-m3",
@@ -35620,7 +37681,10 @@ window.BANK = {
      "mă voi uita mâine"
     ],
     "a": 0,
-    "e": "Not going to."
+    "e": "*I'm not going to watch TV* = nu am de gând să mă uit la TV.",
+    "g": {
+     "1": "*Not* e ușor de sărit. Propoziția e negativă."
+    }
    },
    {
     "id": "e9e-m5",
@@ -35650,7 +37714,7 @@ window.BANK = {
      "ordin"
     ],
     "a": 0,
-    "e": "Aprobare."
+    "e": "*That sounds good* exprimă aprobare."
    },
    {
     "id": "e9e-1",
@@ -35691,7 +37755,10 @@ window.BANK = {
      "of"
     ],
     "a": 0,
-    "e": "Going to."
+    "e": "*I'm going to study.*",
+    "g": {
+     "1": "În română spui „pentru a”, dar expresia e *going* + altă particulă + verb."
+    }
    },
    {
     "id": "e9e-3",
@@ -35700,7 +37767,7 @@ window.BANK = {
     "t": "tf",
     "q": "„I'm going to start as soon as I get home” e un plan.",
     "a": true,
-    "e": "Plan."
+    "e": "*I'm going to* spune ce ai hotărât să faci."
    },
    {
     "id": "e9e-4",
@@ -35730,7 +37797,10 @@ window.BANK = {
      "I am no going."
     ],
     "a": 0,
-    "e": "Not going to."
+    "e": "*I'm not going to* + verb = nu am de gând să.",
+    "g": {
+     "1": "*Going* cere *be*, nu *do*. Mai lipsește și *to*."
+    }
    },
    {
     "id": "e9e-6",
@@ -35754,7 +37824,7 @@ window.BANK = {
      "teste"
     ],
     "a": 0,
-    "e": "Goals."
+    "e": "*Goals* = scopuri."
    }
   ],
   "unit": "engleza-7-u9"
@@ -35822,7 +37892,10 @@ window.BANK = {
      "ieri"
     ],
     "a": 0,
-    "e": "In."
+    "e": "In.",
+    "g": {
+     "1": "Ora exactă merge cu *at*. *In* merge cu ceva mai lung."
+    }
    },
    {
     "id": "e3l-m5",
@@ -35896,7 +37969,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pui în profil numele complet.",
     "a": false,
-    "e": "Nu."
+    "e": "Nu.",
+    "g": "Un profil îl pot citi și necunoscuții. Ajunge prenumele."
    },
    {
     "id": "e3l-4",
@@ -35911,7 +37985,10 @@ window.BANK = {
      "continuu"
     ],
     "a": 0,
-    "e": "Past simple."
+    "e": "*I worked at a school in Rome* e past simple.",
+    "g": {
+     "1": "Present perfect ar fi *I've worked*. Aici verbul e singur, cu *-ed*."
+    }
    },
    {
     "id": "e3l-5",
@@ -35926,7 +38003,10 @@ window.BANK = {
      "imperativ"
     ],
     "a": 0,
-    "e": "Present perfect."
+    "e": "*I've learned a lot of Spanish* e present perfect.",
+    "g": {
+     "1": "Past simple ar fi *I learned*. *'ve* schimbă timpul."
+    }
    },
    {
     "id": "e3l-6",
@@ -35950,7 +38030,11 @@ window.BANK = {
      "of"
     ],
     "a": 0,
-    "e": "In."
+    "e": "*I was born in 1990.*",
+    "g": {
+     "1": "*At* merge cu ora. 1990 e un an.",
+     "2": "*On* merge cu o zi: *on 5 May*. Aici e doar anul."
+    }
    }
   ],
   "unit": "engleza-7-u3"
@@ -35988,7 +38072,7 @@ window.BANK = {
      "un cod"
     ],
     "a": 0,
-    "e": "Callback."
+    "e": "*Number to call* = numărul la care să fie sunat."
    },
    {
     "id": "e7j-m3",
@@ -36033,7 +38117,10 @@ window.BANK = {
      "Sunați."
     ],
     "a": 0,
-    "e": "Hold on."
+    "e": "*Hold on, please* = Așteptați, vă rog.",
+    "g": {
+     "1": "*Hold* înseamnă a ține. La telefon: „rămâneți pe fir”."
+    }
    },
    {
     "id": "e7j-m6",
@@ -36048,7 +38135,12 @@ window.BANK = {
      "Can I give a message?"
     ],
     "a": 0,
-    "e": "Take a message."
+    "e": "Take a message.",
+    "g": {
+     "1": "În română „iei” un mesaj. Engleza folosește exact același verb.",
+     "2": "În română „iei” un mesaj. Engleza folosește exact același verb.",
+     "3": "*Give a message* e să-l transmiți. Cel care răspunde îl notează."
+    }
    },
    {
     "id": "e7j-1",
@@ -36098,7 +38190,8 @@ window.BANK = {
     "t": "tf",
     "q": "În dialog, Ben a răspuns la telefon.",
     "a": false,
-    "e": "Nu era acasă; tatăl a răspuns."
+    "e": "Nu era acasă; tatăl a răspuns.",
+    "g": "Ben nu era acasă. Tocmai de aceea a fost nevoie de mesaj."
    },
    {
     "id": "e7j-4",
@@ -36113,7 +38206,10 @@ window.BANK = {
      "Câți ani ai?"
     ],
     "a": 0,
-    "e": "Spell."
+    "e": "Spell.",
+    "g": {
+     "1": "„Cum te cheamă?” e *What's your name?*. *Spell* cere literele, pe rând."
+    }
    },
    {
     "id": "e7j-5",
@@ -36128,7 +38224,11 @@ window.BANK = {
      "100"
     ],
     "a": 0,
-    "e": "112."
+    "e": "112.",
+    "g": {
+     "1": "911 e numărul din SUA.",
+     "2": "999 e numărul din Regatul Unit. Se cere cel european."
+    }
    },
    {
     "id": "e7j-6",
@@ -36167,7 +38267,10 @@ window.BANK = {
      "Spune-i tu."
     ],
     "a": 0,
-    "e": "Will tell."
+    "e": "*I'll tell him* = Îi voi spune.",
+    "g": {
+     "1": "„El mi-a spus” e *He told me*. *I'll* arată viitorul și că tu vorbești."
+    }
    }
   ],
   "unit": "engleza-7-u7"
@@ -36220,7 +38323,10 @@ window.BANK = {
      "pot aștepta"
     ],
     "a": 0,
-    "e": "Abia aștept."
+    "e": "*I can't wait* = abia aștept.",
+    "g": {
+     "1": "Așa se traduce cuvânt cu cuvânt. Ca expresie, arată nerăbdare."
+    }
    },
    {
     "id": "e7k-m4",
@@ -36235,7 +38341,10 @@ window.BANK = {
      "bine"
     ],
     "a": 0,
-    "e": "Nu-mi pasă."
+    "e": "*Whatever* = nu-mi pasă.",
+    "g": {
+     "3": "*Whatever* poate fi și „orice”, dar singur, ca răspuns, sună rece."
+    }
    },
    {
     "id": "e7k-m5",
@@ -36265,7 +38374,7 @@ window.BANK = {
      "o supărare"
     ],
     "a": 0,
-    "e": "Propunere."
+    "e": "*Tell you what…* introduce o propunere."
    },
    {
     "id": "e7k-1",
@@ -36315,7 +38424,7 @@ window.BANK = {
      "joc"
     ],
     "a": 0,
-    "e": "Meeting."
+    "e": "*Business meeting* = ședință de afaceri."
    },
    {
     "id": "e7k-4",
@@ -36330,7 +38439,10 @@ window.BANK = {
      "Ask"
     ],
     "a": 0,
-    "e": "Tell you what."
+    "e": "*Tell you what, let's have an ice cream.*",
+    "g": {
+     "1": "În română „îți spun” poate fi *say* sau *tell*. *Say* nu e urmat direct de *you*."
+    }
    },
    {
     "id": "e7k-5",
@@ -36345,7 +38457,7 @@ window.BANK = {
      "o plecare"
     ],
     "a": 0,
-    "e": "Explicație."
+    "e": "*I mean* introduce o explicație."
    },
    {
     "id": "e7k-6",
@@ -36354,7 +38466,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Whatever” e mereu politicos.",
     "a": false,
-    "e": "Poate suna rece."
+    "e": "Poate suna rece.",
+    "g": "Spus singur, sună ca „nu-mi pasă”. Depinde mult de ton."
    },
    {
     "id": "e7k-7",
@@ -36384,7 +38497,7 @@ window.BANK = {
      "poate"
     ],
     "a": 0,
-    "e": "Suddenly."
+    "e": "*Suddenly* = deodată."
    }
   ],
   "unit": "engleza-7-u7"
@@ -36407,7 +38520,10 @@ window.BANK = {
      "a vărsa laptele"
     ],
     "a": 0,
-    "e": "Run out of = a rămâne fără."
+    "e": "Run out of = a rămâne fără.",
+    "g": {
+     "1": "*Run* singur înseamnă a fugi. *Run out of* e altceva."
+    }
    },
    {
     "id": "e6h-m2",
@@ -36422,7 +38538,10 @@ window.BANK = {
      "e foarte slab"
     ],
     "a": 0,
-    "e": "Come out = lansat."
+    "e": "Come out = lansat.",
+    "g": {
+     "1": "O persoană iese pe ușă. Un cântec „iese” altfel."
+    }
    },
    {
     "id": "e6h-m3",
@@ -36437,7 +38556,7 @@ window.BANK = {
      "a lansa"
     ],
     "a": 0,
-    "e": "Find out."
+    "e": "*Find out* = a afla."
    },
    {
     "id": "e6h-m4",
@@ -36452,7 +38571,10 @@ window.BANK = {
      "Sort it of."
     ],
     "a": 0,
-    "e": "Pronume între părți."
+    "e": "Pronumele stă între verb și particulă: *turn it off*, *sort it out*, *throw it away*.",
+    "g": {
+     "1": "Pronumele (*it*, *them*) nu poate sta după particulă. Locul lui e între verb și particulă."
+    }
    },
    {
     "id": "e6h-m5",
@@ -36461,7 +38583,7 @@ window.BANK = {
     "t": "tf",
     "q": "După „run out” vine „of”: „run out of time”.",
     "a": true,
-    "e": "Run out of."
+    "e": "*Run out of* + ce s-a terminat: *We've run out of milk.*"
    },
    {
     "id": "e6h-m6",
@@ -36476,7 +38598,10 @@ window.BANK = {
      "found"
     ],
     "a": 0,
-    "e": "Run out of."
+    "e": "*We've run out of milk.*",
+    "g": {
+     "3": "*Find out* înseamnă a afla. Laptele sau banii se termină."
+    }
    },
    {
     "id": "e6h-1",
@@ -36517,7 +38642,10 @@ window.BANK = {
      "found"
     ],
     "a": 0,
-    "e": "Started out."
+    "e": "*Lots of famous musicians started out playing on the streets of London.*",
+    "g": {
+     "1": "*Come out* e pentru discuri sau cărți. Muzicienii „încep” o carieră."
+    }
    },
    {
     "id": "e6h-3",
@@ -36532,7 +38660,10 @@ window.BANK = {
      "sorted"
     ],
     "a": 0,
-    "e": "Went out."
+    "e": "*His fans went out and bought all the copies.*",
+    "g": {
+     "1": "*Find out* înseamnă a afla. Fanii au ieșit din casă și au cumpărat."
+    }
    },
    {
     "id": "e6h-4",
@@ -36547,7 +38678,10 @@ window.BANK = {
      "come"
     ],
     "a": 0,
-    "e": "Find something out."
+    "e": "*Come on, Luke. I'm sure we'll find something out.*",
+    "g": {
+     "1": "*Go out* înseamnă a ieși. Luke caută un răspuns."
+    }
    },
    {
     "id": "e6h-5",
@@ -36562,7 +38696,10 @@ window.BANK = {
      "find"
     ],
     "a": 0,
-    "e": "Run out of."
+    "e": "*I've run out of money.*",
+    "g": {
+     "3": "*Find out* înseamnă a afla. Laptele sau banii se termină."
+    }
    },
    {
     "id": "e6h-6",
@@ -36571,7 +38708,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Run out money” (fără of) este corect.",
     "a": false,
-    "e": "Run out of money."
+    "e": "*Run out of* + ce s-a terminat: *We've run out of milk.*",
+    "g": "*Run out* singur înseamnă „s-a terminat”. Ce s-a terminat vine după *of*."
    },
    {
     "id": "e6h-7",
@@ -36586,7 +38724,10 @@ window.BANK = {
      "started"
     ],
     "a": 0,
-    "e": "Sorted … out."
+    "e": "*We had some problems with the computer, but we sorted them out yesterday.* Sorted … out.",
+    "g": {
+     "1": "*Found out* înseamnă a afla. Problemele au fost rezolvate."
+    }
    },
    {
     "id": "e6h-8",
@@ -36601,7 +38742,10 @@ window.BANK = {
      "found"
     ],
     "a": 0,
-    "e": "Started out as."
+    "e": "*She's a famous singer now, but she started out as a dancer.*",
+    "g": {
+     "1": "*Sort out* înseamnă a rezolva. Aici e începutul carierei."
+    }
    }
   ],
   "unit": "engleza-7-u6"
@@ -36624,7 +38768,10 @@ window.BANK = {
      "a mânca"
     ],
     "a": 0,
-    "e": "Wake up = a (se) trezi."
+    "e": "Wake up = a (se) trezi.",
+    "g": {
+     "1": "A adormi e *fall asleep*. *Wake up* e dimineața."
+    }
    },
    {
     "id": "e5g-m2",
@@ -36633,7 +38780,7 @@ window.BANK = {
     "t": "tf",
     "q": "Particula unui verb frazal poate schimba sensul verbului.",
     "a": true,
-    "e": "Look ≠ look up."
+    "e": "*Look* = a privi, *look up* = a căuta în dicționar, *look after* = a avea grijă."
    },
    {
     "id": "e5g-m3",
@@ -36648,7 +38795,10 @@ window.BANK = {
      "looked after"
     ],
     "a": 0,
-    "e": "Break down = se strică."
+    "e": "*My computer broke down so I can't do my homework.* Break down = se strică.",
+    "g": {
+     "1": "*Turn off* înseamnă că îl oprești tu. Aici s-a stricat singur."
+    }
    },
    {
     "id": "e5g-m4",
@@ -36663,7 +38813,11 @@ window.BANK = {
      "Turn it of!"
     ],
     "a": 0,
-    "e": "Pronumele între părți."
+    "e": "Pronumele stă între verb și particulă: *turn it off*, *sort it out*, *throw it away*.",
+    "g": {
+     "1": "Pronumele (*it*, *them*) nu poate sta după particulă. Locul lui e între verb și particulă.",
+     "3": "*Of* și *off* diferă printr-o literă. A opri e cu doi *f*."
+    }
    },
    {
     "id": "e5g-m5",
@@ -36672,7 +38826,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Look forward to” se poate despărți: „look it forward to”.",
     "a": false,
-    "e": "Rămâne împreună."
+    "e": "Cele trei părți rămân legate: *look forward to it*.",
+    "g": "Se desparte *turn off*, dar *look forward to* are trei părți legate."
    },
    {
     "id": "e5g-m6",
@@ -36687,7 +38842,10 @@ window.BANK = {
      "oriunde"
     ],
     "a": 0,
-    "e": "Look after my bag."
+    "e": "*Look after my bag*, nu *look my bag after*.",
+    "g": {
+     "2": "Așa e la verbul frazal: *turn it off*. La cel prepozițional nimic nu intră între ele."
+    }
    },
    {
     "id": "e5g-1",
@@ -36728,7 +38886,10 @@ window.BANK = {
      "He away threw it."
     ],
     "a": 0,
-    "e": "Pronumele între părți."
+    "e": "Pronumele stă între verb și particulă: *turn it off*, *sort it out*, *throw it away*.",
+    "g": {
+     "1": "Pronumele (*it*, *them*) nu poate sta după particulă. Locul lui e între verb și particulă."
+    }
    },
    {
     "id": "e5g-3",
@@ -36743,7 +38904,10 @@ window.BANK = {
      "Please turn your off phones."
     ],
     "a": 0,
-    "e": "Turn off + substantiv."
+    "e": "Cu un substantiv merg ambele: *turn off your phones* și *turn your phones off*.",
+    "g": {
+     "1": "Obiectul apare de două ori: *it* și *your phones*. Ajunge unul."
+    }
    },
    {
     "id": "e5g-4",
@@ -36767,7 +38931,7 @@ window.BANK = {
      "couldn't wake up it"
     ],
     "a": 0,
-    "e": "Get on the bus."
+    "e": "*We couldn't get on the bus; it was full.*"
    },
    {
     "id": "e5g-6",
@@ -36782,7 +38946,11 @@ window.BANK = {
      "woken up (trecut simplu)"
     ],
     "a": 0,
-    "e": "Wake – woke – woken."
+    "e": "Wake – woke – woken.",
+    "g": {
+     "1": "*Wake* e neregulat, deci nu primește *-ed*.",
+     "3": "*Woken* e a treia formă și stă după *have*."
+    }
    },
    {
     "id": "e5g-7",
@@ -36806,7 +38974,11 @@ window.BANK = {
      "wake up"
     ],
     "a": 0,
-    "e": "Look after + obiect, mereu după."
+    "e": "Look after + obiect, mereu după.",
+    "g": {
+     "1": "Poți spune *turn it off*, *give it back*: se desparte, deci e frazal.",
+     "2": "Poți spune *turn it off*, *give it back*: se desparte, deci e frazal."
+    }
    }
   ],
   "unit": "engleza-7-u5"
@@ -36853,7 +39025,10 @@ window.BANK = {
      "nu cred"
     ],
     "a": 0,
-    "e": "Introduce o părere sinceră."
+    "e": "*Let's face it* = hai să fim sinceri. Introduce o părere sinceră.",
+    "g": {
+     "1": "Hai să mergem e *Let's go*. *Face it* înseamnă a privi adevărul în față."
+    }
    },
    {
     "id": "e5h-m4",
@@ -36868,7 +39043,10 @@ window.BANK = {
      "Are you sure?"
     ],
     "a": 0,
-    "e": "I don't think so."
+    "e": "I don't think so.",
+    "g": {
+     "1": "*I think so* înseamnă „cred că da”. Lipsește negația."
+    }
    },
    {
     "id": "e5h-m5",
@@ -36883,7 +39061,10 @@ window.BANK = {
      "greu"
     ],
     "a": 0,
-    "e": "Present perfect + just = tocmai."
+    "e": "Present perfect + just = tocmai.",
+    "g": {
+     "1": "„Doar” ar fi în *just a joke*. Lângă *has* + participiu, *just* arată timpul."
+    }
    },
    {
     "id": "e5h-m6",
@@ -36898,7 +39079,10 @@ window.BANK = {
      "poate"
     ],
     "a": 0,
-    "e": "Just a joke = doar o glumă."
+    "e": "Just a joke = doar o glumă.",
+    "g": {
+     "1": "„Tocmai” e lângă *have* + participiu. Aici urmează un substantiv."
+    }
    },
    {
     "id": "e5h-1",
@@ -36939,7 +39123,10 @@ window.BANK = {
      "puțin"
     ],
     "a": 0,
-    "e": "Just = chiar (intensifică)."
+    "e": "Just = chiar (intensifică).",
+    "g": {
+     "1": "„Doar îngrozitoare” nu are sens. Lângă un adjectiv puternic, *just* întărește."
+    }
    },
    {
     "id": "e5h-3",
@@ -36954,7 +39141,10 @@ window.BANK = {
      "peste cinci ani"
     ],
     "a": 0,
-    "e": "Just = doar."
+    "e": "Just = doar.",
+    "g": {
+     "1": "„Tocmai” e lângă *have* + participiu. Lângă un număr, *just* înseamnă altceva."
+    }
    },
    {
     "id": "e5h-4",
@@ -36993,7 +39183,10 @@ window.BANK = {
      "niciodată"
     ],
     "a": 0,
-    "e": "Have just + participiu = tocmai."
+    "e": "Have just + participiu = tocmai.",
+    "g": {
+     "1": "O parte ar fi *just part of*. *Have just seen* arată când."
+    }
    },
    {
     "id": "e5h-7",
@@ -37002,7 +39195,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Let's face it” se folosește în scrisori oficiale.",
     "a": false,
-    "e": "E pentru conversație."
+    "e": "E pentru conversație.",
+    "g": "*Let's face it* e pentru vorbit, între prieteni. Un text oficial cere alt ton."
    },
    {
     "id": "e5h-8",
@@ -37017,7 +39211,11 @@ window.BANK = {
      "She are just arrived."
     ],
     "a": 0,
-    "e": "Has just + participiu."
+    "e": "*Has* + *just* + participiu: *She has just arrived.*",
+    "g": {
+     "1": "După *has* vine participiul, cu *-d*.",
+     "2": "*Just* stă între *has* și participiu."
+    }
    }
   ],
   "unit": "engleza-7-u5"
@@ -37040,7 +39238,11 @@ window.BANK = {
      "despre 11"
     ],
     "a": 0,
-    "e": "Aprox."
+    "e": "*about eleven* = pe la 11.",
+    "g": {
+     "1": "Exact e *exactly*. *About* lasă loc de câteva minute.",
+     "3": "„Despre” e în *a book about*. Înainte de o oră, *about* înseamnă altceva."
+    }
    },
    {
     "id": "e9l-m2",
@@ -37055,7 +39257,10 @@ window.BANK = {
      "a aduce"
     ],
     "a": 0,
-    "e": "About to."
+    "e": "*Be about to* = pe cale să.",
+    "g": {
+     "1": "A vorbi despre e *talk about*. *Be about to* arată că ceva urmează imediat."
+    }
    },
    {
     "id": "e9l-m3",
@@ -37085,7 +39290,7 @@ window.BANK = {
      "Cum te cheamă?"
     ],
     "a": 0,
-    "e": "Dar tu?"
+    "e": "*What about you?* = Dar tu?"
    },
    {
     "id": "e9l-m5",
@@ -37165,7 +39370,10 @@ window.BANK = {
      "I about get up 7."
     ],
     "a": 0,
-    "e": "About 7."
+    "e": "Înaintea unei ore, *about* înseamnă „cam, pe la”: *at about 7*.",
+    "g": {
+     "1": "*About to* cere un verb. Aici urmează o oră."
+    }
    },
    {
     "id": "e9l-4",
@@ -37180,7 +39388,10 @@ window.BANK = {
      "a uitat de universitate"
     ],
     "a": 0,
-    "e": "About to."
+    "e": "*Be about to* = pe cale să. Se întâmplă curând.",
+    "g": {
+     "1": "A terminat ar fi *has finished*. *About to* privește înainte."
+    }
    },
    {
     "id": "e9l-5",
@@ -37189,7 +39400,7 @@ window.BANK = {
     "t": "tf",
     "q": "„About” poate însemna „aproximativ”.",
     "a": true,
-    "e": "Da."
+    "e": "*About eleven* = pe la 11. *About 20 people* = cam 20 de oameni."
    },
    {
     "id": "e9l-6",
@@ -37204,7 +39415,10 @@ window.BANK = {
      "I'm to about leave."
     ],
     "a": 0,
-    "e": "About to + verb."
+    "e": "*Be about to* + verbul simplu: *I'm about to leave* = sunt pe cale să plec.",
+    "g": {
+     "1": "Lipsește *to*. Expresia întreagă este *be about to* + verb."
+    }
    },
    {
     "id": "e9l-7",
@@ -37219,7 +39433,10 @@ window.BANK = {
      "de la"
     ],
     "a": 0,
-    "e": "Despre."
+    "e": "*A book about space* = o carte despre spațiu.",
+    "g": {
+     "1": "„Pe la” e înaintea unei ore. Aici e subiectul cărții."
+    }
    }
   ],
   "unit": "engleza-7-u9"
@@ -37242,7 +39459,10 @@ window.BANK = {
      "on"
     ],
     "a": 0,
-    "e": "Listen to."
+    "e": "*I listen to music.*",
+    "g": {
+     "1": "*Look at*, dar *listen* cere altă prepoziție."
+    }
    },
    {
     "id": "e5f-m2",
@@ -37251,7 +39471,8 @@ window.BANK = {
     "t": "tf",
     "q": "Într-un verb prepozițional, cele două părți se pot despărți.",
     "a": false,
-    "e": "Nu se despart."
+    "e": "Nu se despart.",
+    "g": "Se desparte verbul frazal: *turn it off*. *Listen to it* rămâne legat."
    },
    {
     "id": "e5f-m3",
@@ -37266,7 +39487,10 @@ window.BANK = {
      "a privi în urmă"
     ],
     "a": 0,
-    "e": "Look after = a avea grijă."
+    "e": "Look after = a avea grijă.",
+    "g": {
+     "1": "A căuta e *look for*. *After* schimbă sensul."
+    }
    },
    {
     "id": "e5f-m4",
@@ -37281,7 +39505,10 @@ window.BANK = {
      "goes"
     ],
     "a": 0,
-    "e": "După prepoziție: -ing."
+    "e": "*She is thinking of going to Canada.* După prepoziție: -ing.",
+    "g": {
+     "1": "După prepoziția *of* verbul nu rămâne simplu."
+    }
    },
    {
     "id": "e5f-m5",
@@ -37296,7 +39523,10 @@ window.BANK = {
      "at"
     ],
     "a": 0,
-    "e": "Wait for."
+    "e": "*I'm waiting for the bus.* Wait for.",
+    "g": {
+     "1": "În română „aștept autobuzul” n-are prepoziție. În engleză e una, dar nu *to*."
+    }
    },
    {
     "id": "e5f-m6",
@@ -37311,7 +39541,10 @@ window.BANK = {
      "for"
     ],
     "a": 0,
-    "e": "Agree with."
+    "e": "*I agree with you.*",
+    "g": {
+     "1": "În română ești de acord „cu” cineva. Și engleza folosește „cu”."
+    }
    },
    {
     "id": "e5f-1",
@@ -37352,7 +39585,10 @@ window.BANK = {
      "of"
     ],
     "a": 0,
-    "e": "Explain to."
+    "e": "*Can you explain this word to me?* Explain to.",
+    "g": {
+     "1": "În română „explică-mi” duce la *for me*, dar *explain* cere altă prepoziție."
+    }
    },
    {
     "id": "e5f-3",
@@ -37367,7 +39603,10 @@ window.BANK = {
      "by"
     ],
     "a": 0,
-    "e": "Remind of."
+    "e": "*He reminds me of you.* Remind of.",
+    "g": {
+     "1": "În română „îmi amintește de tine”. *De* e aici altă prepoziție decât *for*."
+    }
    },
    {
     "id": "e5f-4",
@@ -37391,7 +39630,11 @@ window.BANK = {
      "I don't want to listen at it."
     ],
     "a": 0,
-    "e": "Listen to + it."
+    "e": "Listen to + it.",
+    "g": {
+     "1": "*It* a intrat între verb și prepoziție. La verbele prepoziționale stă la sfârșit.",
+     "3": "*At* merge cu *look*. *Listen* cere altă prepoziție."
+    }
    },
    {
     "id": "e5f-6",
@@ -37406,7 +39649,10 @@ window.BANK = {
      "in"
     ],
     "a": 0,
-    "e": "Thank … for."
+    "e": "*I thanked him for the flowers.* Thank … for.",
+    "g": {
+     "1": "În română mulțumești „pentru” flori. Și engleza face la fel."
+    }
    },
    {
     "id": "e5f-7",
@@ -37421,7 +39667,10 @@ window.BANK = {
      "with"
     ],
     "a": 0,
-    "e": "Protect from."
+    "e": "*How can we protect children from dangerous material?* Protect from.",
+    "g": {
+     "1": "Protejezi pe cineva „de” ceva. Pentru *de* cu sens de distanță, engleza are alt cuvânt."
+    }
    },
    {
     "id": "e5f-8",
@@ -37430,7 +39679,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I believe on ghosts” este corectă.",
     "a": false,
-    "e": "Corect: believe in."
+    "e": "Corect: believe in.",
+    "g": "În română crezi „în” ceva. Și engleza folosește același cuvânt, nu *on*."
    }
   ],
   "unit": "engleza-7-u5"
@@ -37453,7 +39703,11 @@ window.BANK = {
      "had + -ing"
     ],
     "a": 0,
-    "e": "Has."
+    "e": "*He, she, it* cer *has*: *He has gone.*",
+    "g": {
+     "1": "*Have* merge cu *I*, *you*, *we*, *they*. *He* cere altă formă.",
+     "2": "*Is* + participiu e altceva („este făcut”). Aici ai nevoie de *have* sau *has*."
+    }
    },
    {
     "id": "e3c-m2",
@@ -37468,7 +39722,10 @@ window.BANK = {
      "o regulă"
     ],
     "a": 0,
-    "e": "Fără dată."
+    "e": "*I've been to Rome*: spui că ai fost, nu când.",
+    "g": {
+     "1": "*Yesterday* cere past simple. Present perfect nu spune când."
+    }
    },
    {
     "id": "e3c-m3",
@@ -37483,7 +39740,11 @@ window.BANK = {
      "going"
     ],
     "a": 0,
-    "e": "Gone."
+    "e": "*Go – went – gone*. Participiul e a treia formă.",
+    "g": {
+     "1": "Aceasta e a doua formă, trecutul. Participiul e a treia.",
+     "2": "Verbul e neregulat, deci nu primește *-ed*."
+    }
    },
    {
     "id": "e3c-m4",
@@ -37498,7 +39759,11 @@ window.BANK = {
      "writing"
     ],
     "a": 0,
-    "e": "Written."
+    "e": "*Write – wrote – written*. Participiul e a treia formă.",
+    "g": {
+     "1": "Aceasta e a doua formă, trecutul. Participiul e a treia.",
+     "2": "Verbul e neregulat, deci nu primește *-ed*."
+    }
    },
    {
     "id": "e3c-m5",
@@ -37513,7 +39778,10 @@ window.BANK = {
      "a murit"
     ],
     "a": 0,
-    "e": "Gone."
+    "e": "*Gone* = a plecat și nu s-a întors. Dacă s-a întors: *She has been to Paris.*",
+    "g": {
+     "1": "S-a întors ar fi *has been to Paris*. *Gone* înseamnă că e plecată."
+    }
    },
    {
     "id": "e3c-m6",
@@ -37528,7 +39796,11 @@ window.BANK = {
      "gone"
     ],
     "a": 0,
-    "e": "Been."
+    "e": "*I have been to Spain twice.*",
+    "g": {
+     "1": "*Was* e past simple. După *have* vine participiul.",
+     "3": "*Gone* ar însemna că ești încă în Spania. *Twice* arată că te-ai întors."
+    }
    },
    {
     "id": "e3c-1",
@@ -37563,7 +39835,7 @@ window.BANK = {
     "t": "tf",
     "q": "„She hasn't seen it” e negativ.",
     "a": true,
-    "e": "Da."
+    "e": "*Hasn't* = *has not*."
    },
    {
     "id": "e3c-3",
@@ -37572,7 +39844,8 @@ window.BANK = {
     "t": "tf",
     "q": "După present perfect pui „yesterday”.",
     "a": false,
-    "e": "Nu."
+    "e": "Cu *yesterday* spui *I saw it*, la past simple.",
+    "g": "*Yesterday* s-a terminat. Present perfect nu primește momente terminate."
    },
    {
     "id": "e3c-4",
@@ -37587,7 +39860,10 @@ window.BANK = {
      "won to"
     ],
     "a": 0,
-    "e": "Have won."
+    "e": "*They have won the cup.*",
+    "g": {
+     "1": "*They* cere *have*, iar verbul trebuie să fie participiu."
+    }
    },
    {
     "id": "e3c-5",
@@ -37602,7 +39878,11 @@ window.BANK = {
      "flying"
     ],
     "a": 0,
-    "e": "Flown."
+    "e": "*Fly – flew – flown*.",
+    "g": {
+     "1": "Aceasta e a doua formă, trecutul. Participiul e a treia.",
+     "2": "Verbul e neregulat, deci nu primește *-ed*."
+    }
    },
    {
     "id": "e3c-6",
@@ -37611,7 +39891,7 @@ window.BANK = {
     "t": "tf",
     "q": "Participiul lui „meet” e „met”.",
     "a": true,
-    "e": "Da."
+    "e": "*Meet – met – met*."
    },
    {
     "id": "e3c-7",
@@ -37626,7 +39906,12 @@ window.BANK = {
      "Yes, she did."
     ],
     "a": 0,
-    "e": "Has."
+    "e": "Răspunsul scurt repetă auxiliarul din întrebare: *Have you…? Yes, I have.*",
+    "g": {
+     "1": "Întrebarea începe cu *Has*. Răspunsul scurt repetă același auxiliar.",
+     "2": "Întrebarea începe cu *Has*. Răspunsul scurt repetă același auxiliar.",
+     "3": "Întrebarea începe cu *Has*. Răspunsul scurt repetă același auxiliar."
+    }
    }
   ],
   "unit": "engleza-7-u3"
@@ -37649,7 +39934,10 @@ window.BANK = {
      "imperativ"
     ],
     "a": 0,
-    "e": "Past simple."
+    "e": "*Last year* s-a încheiat, deci past simple: *I went there last year.*",
+    "g": {
+     "1": "*Last year* s-a încheiat. Present perfect nu primește momente terminate."
+    }
    },
    {
     "id": "e3h-m2",
@@ -37664,7 +39952,10 @@ window.BANK = {
      "gerund"
     ],
     "a": 0,
-    "e": "Perfect."
+    "e": "*Ever* întreabă despre toată viața până acum: *Have you ever tried curry?*",
+    "g": {
+     "1": "*Ever* întreabă despre toată viața, până acum, nu despre un moment."
+    }
    },
    {
     "id": "e3h-m3",
@@ -37679,7 +39970,10 @@ window.BANK = {
      "perfect continuu"
     ],
     "a": 0,
-    "e": "Past."
+    "e": "*Saw* e trecutul lui *see*, iar *yesterday* e un moment terminat.",
+    "g": {
+     "1": "Present perfect ar avea *have*. Aici e doar *saw*."
+    }
    },
    {
     "id": "e3h-m4",
@@ -37694,7 +39988,10 @@ window.BANK = {
      "continuu"
     ],
     "a": 0,
-    "e": "Perfect."
+    "e": "*Has* + participiu. *Twice* spune de câte ori, nu când.",
+    "g": {
+     "1": "Past simple n-ar avea *has*. *Twice* nu spune când."
+    }
    },
    {
     "id": "e3h-m5",
@@ -37709,7 +40006,10 @@ window.BANK = {
      "are seeing"
     ],
     "a": 0,
-    "e": "Saw."
+    "e": "*We saw the Taj Mahal last year.*",
+    "g": {
+     "1": "*Last year* s-a încheiat. Present perfect nu primește momente terminate."
+    }
    },
    {
     "id": "e3h-m6",
@@ -37724,7 +40024,10 @@ window.BANK = {
      "was, try"
     ],
     "a": 0,
-    "e": "Perfect."
+    "e": "*Never* + experiență până acum: *I have never tried curry.*",
+    "g": {
+     "1": "*Never* arată o experiență de până acum, nu un moment terminat."
+    }
    },
    {
     "id": "e3h-1",
@@ -37759,7 +40062,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Two years ago” cere present perfect.",
     "a": false,
-    "e": "Past simple."
+    "e": "*Ago* arată un moment terminat: *I saw it two years ago.*",
+    "g": "*Ago* arată un moment terminat. Present perfect nu spune când."
    },
    {
     "id": "e3h-3",
@@ -37768,7 +40072,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Never” merge cu present perfect.",
     "a": true,
-    "e": "Da."
+    "e": "*I have never seen snow*: experiență până acum."
    },
    {
     "id": "e3h-4",
@@ -37783,7 +40087,10 @@ window.BANK = {
      "been"
     ],
     "a": 0,
-    "e": "Was."
+    "e": "*It was really scary last month.*",
+    "g": {
+     "1": "*Last month* s-a încheiat. Present perfect nu primește momente terminate."
+    }
    },
    {
     "id": "e3h-5",
@@ -37798,7 +40105,10 @@ window.BANK = {
      "do done"
     ],
     "a": 0,
-    "e": "Perfect."
+    "e": "*I have done some crazy things in my life.*",
+    "g": {
+     "1": "*Did* și *done* nu merg împreună. *Done* are nevoie de *have*."
+    }
    },
    {
     "id": "e3h-6",
@@ -37807,7 +40117,7 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă spui când, folosești past simple.",
     "a": true,
-    "e": "Da."
+    "e": "*I went to Rome in 2019.* Momentul e spus, deci past simple."
    },
    {
     "id": "e3h-7",
@@ -37822,7 +40132,7 @@ window.BANK = {
      "regulă"
     ],
     "a": 0,
-    "e": "Precis."
+    "e": "Un an anume arată când s-a întâmplat, deci cere past simple."
    }
   ],
   "unit": "engleza-7-u3"
@@ -37845,7 +40155,10 @@ window.BANK = {
      "/e/"
     ],
     "a": 0,
-    "e": "Moon /muːn/."
+    "e": "*Moon* se citește /muːn/, cu „u” ținut mai mult.",
+    "g": {
+     "1": "Scurt e *book*. La *moon* ții sunetul mai mult."
+    }
    },
    {
     "id": "ep1-m2",
@@ -37860,7 +40173,12 @@ window.BANK = {
      "food"
     ],
     "a": 0,
-    "e": "Book /bʊk/."
+    "e": "Book /bʊk/.",
+    "g": {
+     "1": "Aici „u” e lung. Caută cuvântul în care se aude scurt.",
+     "2": "Aici „u” e lung. Caută cuvântul în care se aude scurt.",
+     "3": "Aici „u” e lung. Caută cuvântul în care se aude scurt."
+    }
    },
    {
     "id": "ep1-m3",
@@ -37875,7 +40193,7 @@ window.BANK = {
      "moon"
     ],
     "a": 3,
-    "e": "Moon are sunetul lung."
+    "e": "*Moon* are sunetul lung /uː/. *Good*, *foot* și *look* îl au scurt."
    },
    {
     "id": "ep1-m4",
@@ -37890,7 +40208,10 @@ window.BANK = {
      "/oʊ/"
     ],
     "a": 0,
-    "e": "Could /kʊd/."
+    "e": "Could /kʊd/.",
+    "g": {
+     "1": "Literele *ou* par lungi. *Could* se spune scurt, ca *good*."
+    }
    },
    {
     "id": "ep1-m5",
@@ -37899,7 +40220,8 @@ window.BANK = {
     "t": "tf",
     "q": "Doar cuvintele cu „oo” pot avea sunetul /uː/.",
     "a": false,
-    "e": "Și blue, true, new au /uː/."
+    "e": "Și blue, true, new au /uː/.",
+    "g": "Sunetul nu ține de litere. Spune *blue* și *moon*: rimează?"
    },
    {
     "id": "ep1-m6",
@@ -37929,7 +40251,10 @@ window.BANK = {
      "/ɪ/"
     ],
     "a": 0,
-    "e": "Good /ɡʊd/."
+    "e": "Good /ɡʊd/.",
+    "g": {
+     "1": "Lung e *food*. *Good* se spune scurt, deși se scrie la fel."
+    }
    },
    {
     "id": "ep1-2",
@@ -37979,7 +40304,12 @@ window.BANK = {
      "good"
     ],
     "a": 0,
-    "e": "Food /fuːd/."
+    "e": "Food /fuːd/.",
+    "g": {
+     "1": "Aici sunetul e scurt, ca în *book*.",
+     "2": "Aici sunetul e scurt, ca în *book*.",
+     "3": "Aici sunetul e scurt, ca în *book*."
+    }
    },
    {
     "id": "ep1-5",
@@ -37988,7 +40318,8 @@ window.BANK = {
     "t": "tf",
     "q": "„could” are sunetul lung /uː/.",
     "a": false,
-    "e": "Could /kʊd/: scurt."
+    "e": "Could /kʊd/: scurt.",
+    "g": "Literele *ou* par lungi. *Could* rimează cu *good*."
    },
    {
     "id": "ep1-6",
@@ -38018,7 +40349,11 @@ window.BANK = {
      "după prima literă"
     ],
     "a": 0,
-    "e": "Ortografia nu hotărăște."
+    "e": "Ortografia nu hotărăște.",
+    "g": {
+     "1": "*Food* e lung, *good* e scurt. Regula „mereu” nu merge.",
+     "2": "*Food* e lung, *good* e scurt. Regula „mereu” nu merge."
+    }
    },
    {
     "id": "ep1-8",
@@ -38033,7 +40368,10 @@ window.BANK = {
      "/skɔːl/"
     ],
     "a": 0,
-    "e": "Lung /uː/."
+    "e": "Sunetul e lung, ca în *moon*.",
+    "g": {
+     "1": "Acesta e sunetul scurt, din *book*. *School* e lung, ca *moon*."
+    }
    }
   ],
   "unit": "engleza-7-u1"
@@ -38071,7 +40409,10 @@ window.BANK = {
      "doar prepozițiile"
     ],
     "a": 0,
-    "e": "Cuvintele-cheie."
+    "e": "Cuvintele-cheie.",
+    "g": {
+     "1": "Dacă apeși pe toate, niciunul nu mai iese în evidență."
+    }
    },
    {
     "id": "e10pr-m3",
@@ -38155,7 +40496,8 @@ window.BANK = {
     "t": "tf",
     "q": "Vocea plată arată interes.",
     "a": false,
-    "e": "Sună plictisit."
+    "e": "Sună plictisit.",
+    "g": "Vocea plată sună ca și cum nu ți-ar păsa, oricât de frumoase sunt cuvintele."
    },
    {
     "id": "e10pr-3",
@@ -38258,7 +40600,10 @@ window.BANK = {
      "/weɪz/"
     ],
     "a": 0,
-    "e": "Slab."
+    "e": "În mijlocul propoziției *was* abia se aude: /wəz/.",
+    "g": {
+     "1": "Puternic se aude la final sau când insiști. Aici urmează *shopping*."
+    }
    },
    {
     "id": "ep2-m2",
@@ -38288,7 +40633,10 @@ window.BANK = {
      "/wɪə/"
     ],
     "a": 0,
-    "e": "La final e accentuat."
+    "e": "La sfârșit, *was* și *were* se aud întregi: *Yes, they were.*",
+    "g": {
+     "1": "Slab e în mijloc, înaintea verbului. Aici e ultimul cuvânt."
+    }
    },
    {
     "id": "ep2-m4",
@@ -38297,7 +40645,8 @@ window.BANK = {
     "t": "tf",
     "q": "Răspunsul scurt „Yes, I was.” are „was” slab.",
     "a": false,
-    "e": "E puternic."
+    "e": "La sfârșit, *was* și *were* se aud întregi: *Yes, they were.*",
+    "g": "Slab e în mijlocul propoziției. La sfârșit, cuvântul se aude întreg."
    },
    {
     "id": "ep2-m5",
@@ -38321,7 +40670,8 @@ window.BANK = {
     "t": "tf",
     "q": "Formele slabe sunt pronunție greșită.",
     "a": false,
-    "e": "Așa vorbesc nativii."
+    "e": "Așa vorbesc nativii.",
+    "g": "Nu e lene, e ritmul limbii. Dacă le apeși pe toate, suni ca un robot."
    },
    {
     "id": "ep2-1",
@@ -38336,7 +40686,10 @@ window.BANK = {
      "/weə/"
     ],
     "a": 0,
-    "e": "Slab: /wə/."
+    "e": "Slab: /wə/.",
+    "g": {
+     "1": "Aceasta e forma puternică, de la final. Cea slabă e mai scurtă."
+    }
    },
    {
     "id": "ep2-2",
@@ -38371,7 +40724,7 @@ window.BANK = {
     "t": "tf",
     "q": "„weren’t” se pronunță /wɜːnt/.",
     "a": true,
-    "e": "Întreg."
+    "e": "*Weren't* nu are formă slabă: se aude mereu întreg."
    },
    {
     "id": "ep2-4",
@@ -38386,7 +40739,10 @@ window.BANK = {
      "lung"
     ],
     "a": 0,
-    "e": "În mijloc: slab."
+    "e": "În mijlocul propoziției *was* abia se aude: /wəz/.",
+    "g": {
+     "1": "Puternic se aude la final. Aici urmează *running*."
+    }
    },
    {
     "id": "ep2-5",
@@ -38395,7 +40751,8 @@ window.BANK = {
     "t": "tf",
     "q": "La final de răspuns scurt, „were” e slab.",
     "a": false,
-    "e": "Puternic /wɜː/."
+    "e": "La sfârșit, *was* și *were* se aud întregi: *Yes, they were.*",
+    "g": "Slab e în mijlocul propoziției. La sfârșit, cuvântul se aude întreg."
    },
    {
     "id": "ep2-6",
@@ -38432,7 +40789,7 @@ window.BANK = {
     "at": "final",
     "sec": "exercitii",
     "t": "mcq",
-    "q": "„Were they doing homework? No, they were.” Al doilea „were” e…",
+    "q": "„Were they doing homework? Yes, they were.” Al doilea „were” e…",
     "o": [
      "puternic",
      "slab",
@@ -38440,7 +40797,10 @@ window.BANK = {
      "întrebare"
     ],
     "a": 0,
-    "e": "La final."
+    "e": "La sfârșit, *was* și *were* se aud întregi: *Yes, they were.*",
+    "g": {
+     "1": "Primul e slab. Al doilea stă la sfârșit."
+    }
    }
   ],
   "unit": "engleza-7-u2"
@@ -38463,7 +40823,7 @@ window.BANK = {
      "to"
     ],
     "a": 0,
-    "e": "Substantivul."
+    "e": "*Bike* are înțeles de sine stătător. *The*, *and*, *to* doar leagă."
    },
    {
     "id": "ep3-m2",
@@ -38472,7 +40832,8 @@ window.BANK = {
     "t": "tf",
     "q": "Articolul „a” se accentuează de obicei.",
     "a": false,
-    "e": "E slab."
+    "e": "*A* e slab: se aude ca /ə/.",
+    "g": "Apeși cuvintele cu înțeles: nume, verbe, adjective. *A* doar le leagă."
    },
    {
     "id": "ep3-m3",
@@ -38487,7 +40848,11 @@ window.BANK = {
      "5"
     ],
     "a": 0,
-    "e": "Mia, likes, red, bag."
+    "e": "Mia, likes, red, bag.",
+    "g": {
+     "3": "Ai numărat și *the*. Articolul e slab.",
+     "2": "Ai uitat unul. Și verbul *likes* se accentuează."
+    }
    },
    {
     "id": "ep3-m4",
@@ -38526,7 +40891,8 @@ window.BANK = {
     "t": "tf",
     "q": "Propoziția cu mai multe cuvinte mici durează mult mai mult.",
     "a": false,
-    "e": "Accentele rămân la intervale egale."
+    "e": "Accentele rămân la intervale egale.",
+    "g": "Cuvintele mici se înghesuie între accente. De aceea durează cam la fel."
    },
    {
     "id": "ep3-1",
@@ -38576,7 +40942,7 @@ window.BANK = {
     "t": "tf",
     "q": "Cuvintele de legătură sunt de obicei slabe.",
     "a": true,
-    "e": "Da."
+    "e": "*And*, *of*, *to*, *the* se spun repede, printre accente."
    },
    {
     "id": "ep3-4",
@@ -38591,7 +40957,10 @@ window.BANK = {
      "5"
     ],
     "a": 0,
-    "e": "friend, likes, loud, music."
+    "e": "friend, likes, loud, music.",
+    "g": {
+     "3": "Ai numărat și *my*. Cuvintele mici sunt slabe."
+    }
    },
    {
     "id": "ep3-5",
@@ -38606,7 +40975,11 @@ window.BANK = {
      "5"
     ],
     "a": 0,
-    "e": "children, play, park."
+    "e": "children, play, park.",
+    "g": {
+     "2": "Ai numărat și cuvinte mici, ca *the* sau *in*.",
+     "3": "Ai numărat și cuvinte mici, ca *the* sau *in*."
+    }
    },
    {
     "id": "ep3-6",
@@ -38668,7 +41041,10 @@ window.BANK = {
      "/ɒ/"
     ],
     "a": 0,
-    "e": "/sʌn/."
+    "e": "/sʌn/.",
+    "g": {
+     "1": "Acesta e din *book*. *Sun* are un sunet apropiat de „a” scurt."
+    }
    },
    {
     "id": "ep5-m2",
@@ -38683,7 +41059,11 @@ window.BANK = {
      "book"
     ],
     "a": 0,
-    "e": "Money /ˈmʌni/."
+    "e": "Money /ˈmʌni/.",
+    "g": {
+     "1": "*Move* e cu „u” lung. Se scrie cu *o*, dar se aude altfel.",
+     "2": "*Hot* are „o” scurt."
+    }
    },
    {
     "id": "ep5-m3",
@@ -38698,7 +41078,10 @@ window.BANK = {
      "/ˈkɒzn/"
     ],
     "a": 0,
-    "e": "Ou scris, /ʌ/ pronunțat."
+    "e": "Ou scris, /ʌ/ pronunțat.",
+    "g": {
+     "1": "Literele *ou* din *house* sună așa. În *cousin* sună altfel."
+    }
    },
    {
     "id": "ep5-m4",
@@ -38731,7 +41114,8 @@ window.BANK = {
     "t": "tf",
     "q": "Litera o se pronunță mereu /ɒ/.",
     "a": false,
-    "e": "Love, money, Monday au /ʌ/."
+    "e": "Love, money, Monday au /ʌ/.",
+    "g": "Spune *hot* și apoi *love*: aceeași literă, două sunete."
    },
    {
     "id": "ep5-1",
@@ -38820,7 +41204,8 @@ window.BANK = {
     "t": "tf",
     "q": "„move” rimează cu „love”.",
     "a": false,
-    "e": "Move are /uː/."
+    "e": "Move are /uː/.",
+    "g": "Se scriu la fel la sfârșit, dar *move* are „u” lung."
    },
    {
     "id": "ep5-7",
@@ -38873,7 +41258,10 @@ window.BANK = {
      "nu se aude"
     ],
     "a": 0,
-    "e": "La final: forma tare."
+    "e": "La sfârșitul propoziției, *been* se aude tare: /biːn/.",
+    "g": {
+     "1": "Slab se aude în mijloc, înaintea lui *-ing*. Aici e ultimul cuvânt."
+    }
    },
    {
     "id": "e6pr-m2",
@@ -38888,7 +41276,10 @@ window.BANK = {
      "band"
     ],
     "a": 0,
-    "e": "/bɪn/ = bin."
+    "e": "/bɪn/ = bin.",
+    "g": {
+     "1": "*Bean* rimează cu forma tare, cea lungă."
+    }
    },
    {
     "id": "e6pr-m3",
@@ -38903,7 +41294,10 @@ window.BANK = {
      "accentuat"
     ],
     "a": 0,
-    "e": "Înaintea unui alt cuvânt: slab."
+    "e": "Înaintea unui alt cuvânt: slab.",
+    "g": {
+     "1": "Tare se aude la final. Aici urmează un verb."
+    }
    },
    {
     "id": "e6pr-m4",
@@ -38918,7 +41312,10 @@ window.BANK = {
      "/bɔːn/"
     ],
     "a": 0,
-    "e": "Slab."
+    "e": "Slab.",
+    "g": {
+     "1": "Aceasta e forma tare, de la final. Aici urmează *learning*."
+    }
    },
    {
     "id": "e6pr-m5",
@@ -38963,7 +41360,10 @@ window.BANK = {
      "nu se aude"
     ],
     "a": 0,
-    "e": "La sfârșit, tare."
+    "e": "La sfârșit, tare.",
+    "g": {
+     "1": "Slab se aude în mijloc. Aici e ultimul cuvânt."
+    }
    },
    {
     "id": "e6pr-2",
@@ -38987,7 +41387,10 @@ window.BANK = {
      "accentuat"
     ],
     "a": 0,
-    "e": "Înaintea unui verb: slab."
+    "e": "Înaintea unui verb: slab.",
+    "g": {
+     "1": "Tare se aude la final. Aici urmează un verb."
+    }
    },
    {
     "id": "e6pr-4",
@@ -39002,7 +41405,10 @@ window.BANK = {
      "beer"
     ],
     "a": 0,
-    "e": "/bɪn/."
+    "e": "/bɪn/.",
+    "g": {
+     "1": "*Bean* sună ca forma tare, cea lungă."
+    }
    },
    {
     "id": "e6pr-5",
@@ -39011,7 +41417,8 @@ window.BANK = {
     "t": "tf",
     "q": "Been (participiu) și bin (coș) se scriu la fel.",
     "a": false,
-    "e": "Se scriu diferit."
+    "e": "Se scriu diferit.",
+    "g": "Sună la fel când vorbești repede, dar unul are *ee*, celălalt *i*."
    },
    {
     "id": "e6pr-6",
@@ -39075,7 +41482,11 @@ window.BANK = {
      "heir"
     ],
     "a": 0,
-    "e": "Hot."
+    "e": "Aici *h* se aude, ca o suflare. La *hour*, *honest* și *heir* nu se aude.",
+    "g": {
+     "1": "La *hour* nu se aude *h*: sună ca *our*.",
+     "2": "La *honest* nu se aude *h*: începe direct cu vocala."
+    }
    },
    {
     "id": "e7pr-m2",
@@ -39090,7 +41501,10 @@ window.BANK = {
      "buzele lipite"
     ],
     "a": 0,
-    "e": "Doar aer."
+    "e": "Doar aer.",
+    "g": {
+     "1": "Vibrația apare la /v/ sau /z/. La /h/ iese doar aer."
+    }
    },
    {
     "id": "e7pr-m3",
@@ -39120,7 +41534,7 @@ window.BANK = {
      "head"
     ],
     "a": 0,
-    "e": "Honest."
+    "e": "*Honest* se citește fără *h*, de aceea spui *an honest man*."
    },
    {
     "id": "e7pr-m5",
@@ -39150,7 +41564,10 @@ window.BANK = {
      "niciunul"
     ],
     "a": 0,
-    "e": "Puține: hour, honest, honour, heir."
+    "e": "Puține: hour, honest, honour, heir.",
+    "g": {
+     "1": "Majoritatea cuvintelor cu *h* îl pronunță. Cele mute sunt câteva excepții."
+    }
    },
    {
     "id": "e7pr-1",
@@ -39174,7 +41591,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Hour” are h pronunțat.",
     "a": false,
-    "e": "H mut."
+    "e": "*Hour* se citește ca *our*, de aceea spui *an hour*.",
+    "g": "*Hour* sună ca *our*. De aceea se spune *an hour*."
    },
    {
     "id": "e7pr-3",
@@ -39189,7 +41607,11 @@ window.BANK = {
      "honour"
     ],
     "a": 0,
-    "e": "Hand."
+    "e": "Aici *h* se aude, ca o suflare. La *hour*, *honest* și *heir* nu se aude.",
+    "g": {
+     "1": "La *hour* nu se aude *h*: sună ca *our*.",
+     "2": "La *honest* nu se aude *h*: începe direct cu vocala."
+    }
    },
    {
     "id": "e7pr-4",
@@ -39204,7 +41626,10 @@ window.BANK = {
      "0"
     ],
     "a": 0,
-    "e": "Doar hour."
+    "e": "Doar la *hour* nu se aude *h*.",
+    "g": {
+     "1": "La *house*, *hotel* și *hat* se aude *h*. Mai numără o dată."
+    }
    },
    {
     "id": "e7pr-5",
@@ -39213,7 +41638,7 @@ window.BANK = {
     "t": "tf",
     "q": "Majoritatea cuvintelor cu h îl pronunță.",
     "a": true,
-    "e": "Da."
+    "e": "Excepțiile sunt puține: *hour, honest, honour, heir*."
    },
    {
     "id": "e7pr-6",
@@ -39277,7 +41702,10 @@ window.BANK = {
      "amândouă la fel"
     ],
     "a": 0,
-    "e": "/v/ vibrează (dar și /b/); /f/ nu."
+    "e": "/v/ vibrează (dar și /b/); /f/ nu.",
+    "g": {
+     "1": "Pune mâna pe gât: la /f/ iese doar aer."
+    }
    },
    {
     "id": "e8pr-m2",
@@ -39292,7 +41720,10 @@ window.BANK = {
      "vibrează"
     ],
     "a": 0,
-    "e": "Se lipesc."
+    "e": "Se lipesc.",
+    "g": {
+     "2": "Dinții ating buza la /f/ și /v/. La /b/ lucrează doar buzele."
+    }
    },
    {
     "id": "e8pr-m3",
@@ -39322,7 +41753,10 @@ window.BANK = {
      "/h/"
     ],
     "a": 0,
-    "e": "Very."
+    "e": "Very.",
+    "g": {
+     "2": "Dacă îl spui cu buzele lipite, iese *berry*, o fructă de pădure."
+    }
    },
    {
     "id": "e8pr-m5",
@@ -39337,7 +41771,12 @@ window.BANK = {
      "wolf"
     ],
     "a": 0,
-    "e": "Love."
+    "e": "Love.",
+    "g": {
+     "1": "La acesta se aude /f/, doar aer. Caută unul la care vibrează gâtul.",
+     "2": "La acesta se aude /f/, doar aer. Caută unul la care vibrează gâtul.",
+     "3": "La acesta se aude /f/, doar aer. Caută unul la care vibrează gâtul."
+    }
    },
    {
     "id": "e8pr-m6",
@@ -39406,7 +41845,10 @@ window.BANK = {
      "/p/"
     ],
     "a": 0,
-    "e": "/əv/."
+    "e": "/əv/.",
+    "g": {
+     "1": "Se scrie cu *f*, dar se aude altfel. /f/ e la *off*."
+    }
    },
    {
     "id": "e8pr-5",
@@ -39479,7 +41921,10 @@ window.BANK = {
      "dispare"
     ],
     "a": 0,
-    "e": "Întrebare reală."
+    "e": "Întrebare reală.",
+    "g": {
+     "1": "Coboară când ești sigur și ceri doar acordul."
+    }
    },
    {
     "id": "e9pr-m2",
@@ -39494,7 +41939,10 @@ window.BANK = {
      "crește mult"
     ],
     "a": 0,
-    "e": "Confirmare."
+    "e": "Confirmare.",
+    "g": {
+     "1": "Urcă atunci când chiar nu știi."
+    }
    },
    {
     "id": "e9pr-m3",
@@ -39524,7 +41972,10 @@ window.BANK = {
      "se oprește"
     ],
     "a": 0,
-    "e": "Sigur → coboară."
+    "e": "Sigur → coboară.",
+    "g": {
+     "1": "Urcă atunci când chiar nu știi. Vremea frumoasă o vedeți amândoi."
+    }
    },
    {
     "id": "e9pr-m5",
@@ -39539,7 +41990,10 @@ window.BANK = {
      "doar la trecut"
     ],
     "a": 0,
-    "e": "Doar vocea."
+    "e": "Doar vocea.",
+    "g": {
+     "1": "Cuvintele rămân aceleași. Se schimbă doar melodia vocii."
+    }
    },
    {
     "id": "e9pr-m6",
@@ -39554,7 +42008,10 @@ window.BANK = {
      "dispare"
     ],
     "a": 0,
-    "e": "Nu știe → urcă."
+    "e": "Nu știe → urcă.",
+    "g": {
+     "1": "Coboară când ești sigur. Aici chiar nu știi răspunsul."
+    }
    },
    {
     "id": "e9pr-1",
@@ -39569,7 +42026,10 @@ window.BANK = {
      "tace"
     ],
     "a": 0,
-    "e": "Urcă."
+    "e": "Urcă.",
+    "g": {
+     "1": "Coboară când ești sigur. Aici chiar nu știi răspunsul."
+    }
    },
    {
     "id": "e9pr-2",
@@ -39593,7 +42053,10 @@ window.BANK = {
      "e la fel"
     ],
     "a": 0,
-    "e": "Nesigur → ↗."
+    "e": "Nesigur → ↗.",
+    "g": {
+     "1": "Coboară când ești sigur. Aici chiar nu știi răspunsul."
+    }
    },
    {
     "id": "e9pr-4",
@@ -39608,7 +42071,10 @@ window.BANK = {
      "tace"
     ],
     "a": 0,
-    "e": "Sigur → ↘."
+    "e": "Sigur → ↘.",
+    "g": {
+     "1": "Urcă atunci când chiar nu știi. Aici ești sigur."
+    }
    },
    {
     "id": "e9pr-5",
@@ -39617,7 +42083,8 @@ window.BANK = {
     "t": "tf",
     "q": "Intonația schimbă forma tag-ului.",
     "a": false,
-    "e": "Tag-ul rămâne la fel."
+    "e": "Tag-ul rămâne la fel.",
+    "g": "Cuvintele rămân aceleași. Se schimbă doar melodia vocii."
    },
    {
     "id": "e9pr-6",
@@ -39681,7 +42148,11 @@ window.BANK = {
      "isn't"
     ],
     "a": 0,
-    "e": "Can → can't."
+    "e": "*He can swim, can't he?* Can → can't.",
+    "g": {
+     "1": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.",
+     "2": "*Can* e auxiliarul. Tag-ul îl repetă pe el, nu pe *do*."
+    }
    },
    {
     "id": "e9g-m2",
@@ -39696,7 +42167,11 @@ window.BANK = {
      "are"
     ],
     "a": 0,
-    "e": "Negativ → pozitiv."
+    "e": "*They didn't phone, did they?* Negativ → pozitiv.",
+    "g": {
+     "1": "Partea întâi e deja negativă, deci tag-ul trebuie să fie pozitiv.",
+     "2": "*Didn't* e la trecut. Și tag-ul rămâne la trecut."
+    }
    },
    {
     "id": "e9g-m3",
@@ -39711,7 +42186,11 @@ window.BANK = {
      "don't I?"
     ],
     "a": 0,
-    "e": "Aren't I."
+    "e": "Aren't I.",
+    "g": {
+     "3": "Verbul e *am*, nu un verb obișnuit, deci *do* nu apare.",
+     "2": "*Isn't* merge cu *he*, *she*, *it*. *I* are aici o formă aparte."
+    }
    },
    {
     "id": "e9g-m4",
@@ -39726,7 +42205,10 @@ window.BANK = {
      "will"
     ],
     "a": 0,
-    "e": "Negativ."
+    "e": "Negativ.",
+    "g": {
+     "1": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ."
+    }
    },
    {
     "id": "e9g-m5",
@@ -39741,7 +42223,12 @@ window.BANK = {
      "didn't she"
     ],
     "a": 0,
-    "e": "Present simple."
+    "e": "*She sings beautifully, doesn't she?* Present simple.",
+    "g": {
+     "1": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.",
+     "2": "Verbul e *sings*, nu *is*. La present simple, tag-ul se face cu *does*.",
+     "3": "*Sings* e la prezent. *Didn't* e pentru trecut."
+    }
    },
    {
     "id": "e9g-m6",
@@ -39756,7 +42243,11 @@ window.BANK = {
      "will"
     ],
     "a": 0,
-    "e": "Negativ → are."
+    "e": "*You aren't going to university, are you?* Negativ → are.",
+    "g": {
+     "1": "Partea întâi e deja negativă, deci tag-ul trebuie să fie pozitiv.",
+     "2": "*Aren't* arată auxiliarul *be*. Tag-ul îl repetă pe el."
+    }
    },
    {
     "id": "e9g-1",
@@ -39806,7 +42297,11 @@ window.BANK = {
      "aren't you"
     ],
     "a": 0,
-    "e": "Have."
+    "e": "*You've met Liam, haven't you?*",
+    "g": {
+     "2": "*'ve* e *have*. Tag-ul repetă auxiliarul, nu îl schimbă cu *do*.",
+     "1": "*'ve* e *have*. Tag-ul repetă auxiliarul, nu îl schimbă cu *do*."
+    }
    },
    {
     "id": "e9g-4",
@@ -39821,7 +42316,12 @@ window.BANK = {
      "is he"
     ],
     "a": 0,
-    "e": "Be."
+    "e": "*He's Jamie's brother, isn't he?*",
+    "g": {
+     "3": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.",
+     "2": "*'s* poate fi *has*, dar aici urmează *brother*: el „este” fratele.",
+     "1": "*'s* este *is*. Tag-ul îl repetă pe el, nu pe *do*."
+    }
    },
    {
     "id": "e9g-5",
@@ -39860,7 +42360,12 @@ window.BANK = {
      "isn't it"
     ],
     "a": 0,
-    "e": "Was."
+    "e": "*That meal was delicious, wasn't it?*",
+    "g": {
+     "1": "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.",
+     "2": "Verbul e *was*. Tag-ul îl repetă pe el, nu pe *did*.",
+     "3": "*Was* e la trecut. Și tag-ul rămâne la trecut."
+    }
    }
   ],
   "unit": "engleza-7-u9"
@@ -39883,7 +42388,10 @@ window.BANK = {
      "un bucătar"
     ],
     "a": 0,
-    "e": "Worrier."
+    "e": "*Worrier* = cineva care se îngrijorează.",
+    "g": {
+     "1": "Un războinic e *warrior*. Seamănă mult, dar *worry* înseamnă a se îngrijora."
+    }
    },
    {
     "id": "e10g-m2",
@@ -39943,7 +42451,7 @@ window.BANK = {
      "nume"
     ],
     "a": 0,
-    "e": "Quote."
+    "e": "*Quote* = citat."
    },
    {
     "id": "e10g-m6",
@@ -39993,7 +42501,8 @@ window.BANK = {
     "t": "tf",
     "q": "Toate citatele sunt atribuite corect.",
     "a": false,
-    "e": "Multe sunt greșit atribuite."
+    "e": "Multe sunt greșit atribuite.",
+    "g": "Pe internet, citatele primesc ușor un autor celebru. Lecția arată chiar astfel de cazuri."
    },
    {
     "id": "e10g-3",
@@ -40047,7 +42556,10 @@ window.BANK = {
      "auz"
     ],
     "a": 0,
-    "e": "Audition."
+    "e": "*Audition* = audiție.",
+    "g": {
+     "1": "Audit e *audit*. La *audition* cânți sau joci în fața unui juriu."
+    }
    },
    {
     "id": "e10g-7",
@@ -40100,7 +42612,7 @@ window.BANK = {
      "fără legi"
     ],
     "a": 0,
-    "e": "Stricter."
+    "e": "*Stricter laws* = legi mai stricte."
    },
    {
     "id": "e8l-m3",
@@ -40130,7 +42642,7 @@ window.BANK = {
      "un salut"
     ],
     "a": 0,
-    "e": "Consequence."
+    "e": "*Unless* arată ce se întâmplă dacă fabricile nu se opresc."
    },
    {
     "id": "e8l-m5",
@@ -40160,7 +42672,7 @@ window.BANK = {
      "glumă"
     ],
     "a": 0,
-    "e": "Hope."
+    "e": "*Let's hope it's not too late* exprimă speranță."
    },
    {
     "id": "e8l-1",
@@ -40210,7 +42722,10 @@ window.BANK = {
      "Newspapers have reported."
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*Should* spune ce ar fi bine să faci: *You should sleep more.*",
+    "g": {
+     "3": "*Have reported* spune ce s-a scris. O sugestie are *should*."
+    }
    },
    {
     "id": "e8l-4",
@@ -40225,7 +42740,10 @@ window.BANK = {
      "Hello."
     ],
     "a": 0,
-    "e": "May."
+    "e": "*May* arată ce s-ar putea întâmpla.",
+    "g": {
+     "1": "*We need laws* e o sugestie. Consecința spune ce se poate întâmpla."
+    }
    },
    {
     "id": "e8l-5",
@@ -40240,7 +42758,10 @@ window.BANK = {
      "niciunul în plus"
     ],
     "a": 0,
-    "e": "Hardly any."
+    "e": "*Hardly any* = aproape deloc.",
+    "g": {
+     "1": "*Hard* pare „tare, mult”, dar *hardly* înseamnă aproape deloc."
+    }
    },
    {
     "id": "e8l-6",
@@ -40264,7 +42785,7 @@ window.BANK = {
      "nou"
     ],
     "a": 0,
-    "e": "Alarming."
+    "e": "*Alarming* = alarmant."
    },
    {
     "id": "e8l-8",
@@ -40279,7 +42800,10 @@ window.BANK = {
      "mereu"
     ],
     "a": 0,
-    "e": "Seems."
+    "e": "*It seems that* = se pare că.",
+    "g": {
+     "1": "Sigur ar fi *it is certain*. *Seem* înseamnă a părea."
+    }
    }
   ],
   "unit": "engleza-7-u8"
@@ -40362,7 +42886,7 @@ window.BANK = {
      "un test"
     ],
     "a": 0,
-    "e": "Review."
+    "e": "*A review* = o recenzie."
    },
    {
     "id": "e1f-m6",
@@ -40377,7 +42901,10 @@ window.BANK = {
      "a cumpăra"
     ],
     "a": 0,
-    "e": "Switch off."
+    "e": "*Switch off* = a opri.",
+    "g": {
+     "1": "A porni e *switch on*. *Off* înseamnă oprit."
+    }
    },
    {
     "id": "e1f-1",
@@ -40412,7 +42939,8 @@ window.BANK = {
     "t": "tf",
     "q": "Home Helper se folosește în zilele ploioase.",
     "a": false,
-    "e": "Mustn't."
+    "e": "Mustn't.",
+    "g": "Recenzia spune *you mustn't* pentru zilele cu ploaie."
    },
    {
     "id": "e1f-3",
@@ -40427,7 +42955,11 @@ window.BANK = {
      "e periculos"
     ],
     "a": 0,
-    "e": "Nu e necesar."
+    "e": "*You don't have to do anything* = nu e necesar.",
+    "g": {
+     "1": "Interzis e *mustn't*. *Don't have to* te lasă să alegi.",
+     "2": "Obligatoriu ar fi *have to*. *Don't* îl neagă."
+    }
    },
    {
     "id": "e1f-4",
@@ -40442,7 +42974,10 @@ window.BANK = {
      "poți spune"
     ],
     "a": 0,
-    "e": "Mustn't."
+    "e": "*You mustn't tell your teachers* = e interzis să spui.",
+    "g": {
+     "2": "„Nu e necesar” e *don't have to*. *Mustn't* interzice."
+    }
    },
    {
     "id": "e1f-5",
@@ -40466,7 +43001,7 @@ window.BANK = {
      "a pleca"
     ],
     "a": 0,
-    "e": "Angry."
+    "e": "*Get angry* = a se supăra."
    },
    {
     "id": "e1f-7",
@@ -40481,7 +43016,10 @@ window.BANK = {
      "nu-l opri"
     ],
     "a": 0,
-    "e": "Must."
+    "e": "*You must switch it off* = trebuie să-l oprești.",
+    "g": {
+     "1": "„Nu trebuie” e *mustn't* sau *don't have to*. *Must* obligă."
+    }
    }
   ],
   "unit": "engleza-7-u1"
@@ -40504,7 +43042,10 @@ window.BANK = {
      "în 2012"
     ],
     "a": 0,
-    "e": "1972."
+    "e": "1972.",
+    "g": {
+     "1": "1977 e anul primului hit. Primul disc e cu câțiva ani mai devreme."
+    }
    },
    {
     "id": "e6f-m2",
@@ -40519,7 +43060,10 @@ window.BANK = {
      "40"
     ],
     "a": 0,
-    "e": "Number 27."
+    "e": "Number 27.",
+    "g": {
+     "1": "9 e locul celuilalt hit, „Bunsen Burner”, din 2002."
+    }
    },
    {
     "id": "e6f-m3",
@@ -40543,7 +43087,10 @@ window.BANK = {
      "nu știu"
     ],
     "a": 0,
-    "e": "C = Doesn't say."
+    "e": "C = Doesn't say.",
+    "g": {
+     "1": "Când textul contrazice, răspunsul e B, *Wrong*."
+    }
    },
    {
     "id": "e6f-m5",
@@ -40558,7 +43105,10 @@ window.BANK = {
      "Maybe"
     ],
     "a": 0,
-    "e": "Nu e în text."
+    "e": "Nu e în text.",
+    "g": {
+     "2": "*Wrong* cere ca textul să spună altceva. Aici nu spune nimic."
+    }
    },
    {
     "id": "e6f-m6",
@@ -40588,7 +43138,10 @@ window.BANK = {
      "1"
     ],
     "a": 0,
-    "e": "Number nine."
+    "e": "Number nine.",
+    "g": {
+     "1": "27 e locul lui „Really Free”, din 1977."
+    }
    },
    {
     "id": "e6f-2",
@@ -40627,7 +43180,10 @@ window.BANK = {
      "Hit"
     ],
     "a": 0,
-    "e": "Contrazice textul."
+    "e": "Contrazice textul.",
+    "g": {
+     "2": "Textul spune un an, deci avem informația. Compară cei doi ani."
+    }
    },
    {
     "id": "e6f-5",
@@ -40636,7 +43192,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă un fapt e adevărat în realitate, dar nu e în text, la acest exercițiu se alege Right.",
     "a": false,
-    "e": "Se alege Doesn't say."
+    "e": "Se alege Doesn't say.",
+    "g": "Contează doar ce scrie în text, nu ce știi tu."
    },
    {
     "id": "e6f-6",
@@ -40677,7 +43234,10 @@ window.BANK = {
      "present simple"
     ],
     "a": 0,
-    "e": "has been playing."
+    "e": "has been playing.",
+    "g": {
+     "1": "Varianta simplă ar fi *has played*. Aici e și *been* + *-ing*."
+    }
    },
    {
     "id": "e6f-8",
@@ -40715,7 +43275,10 @@ window.BANK = {
      "Yours faithfully,"
     ],
     "a": 0,
-    "e": "Informal: Hi there!"
+    "e": "Informal: Hi there!",
+    "g": {
+     "2": "*Dear Sir* e pentru scrisori oficiale. Prietenului îi scrii ca și cum ai vorbi."
+    }
    },
    {
     "id": "e4k-m2",
@@ -40739,7 +43302,10 @@ window.BANK = {
      "present perfect"
     ],
     "a": 0,
-    "e": "Am + spending."
+    "e": "*I'm spending more time at school* este present continuous. Am + spending.",
+    "g": {
+     "1": "Prezentul simplu ar fi *I spend*. Aici e *'m* + *-ing*."
+    }
    },
    {
     "id": "e4k-m4",
@@ -40754,7 +43320,10 @@ window.BANK = {
      "I have come."
     ],
     "a": 0,
-    "e": "Present simple."
+    "e": "*I come home at 5.30* se repetă zilnic, deci prezentul simplu.",
+    "g": {
+     "1": "*I'm coming now* e chiar acum. Rutina se repetă în fiecare zi."
+    }
    },
    {
     "id": "e4k-m5",
@@ -40819,7 +43388,10 @@ window.BANK = {
      "have get"
     ],
     "a": 0,
-    "e": "Present continuous."
+    "e": "*We are getting more homework this year.* Present continuous.",
+    "g": {
+     "1": "Prezentul simplu arată un obicei. *This year* e o situație de acum, temporară."
+    }
    },
    {
     "id": "e4k-3",
@@ -40834,7 +43406,10 @@ window.BANK = {
      "Come I home at 5.30."
     ],
     "a": 0,
-    "e": "Subiect + verb + loc + oră."
+    "e": "Subiect + verb + loc + oră.",
+    "g": {
+     "1": "Prepoziția *at* trebuie să stea lipită de oră."
+    }
    },
    {
     "id": "e4k-4",
@@ -40843,7 +43418,8 @@ window.BANK = {
     "t": "tf",
     "q": "„There's a new kid in my class” folosește present continuous.",
     "a": false,
-    "e": "There's = there is: present simple."
+    "e": "There's = there is: present simple.",
+    "g": "*'s* este *is*, dar nu urmează niciun *-ing*. *There is* e prezent simplu."
    },
    {
     "id": "e4k-5",
@@ -40897,7 +43473,10 @@ window.BANK = {
      "future"
     ],
     "a": 0,
-    "e": "Is working: temporar."
+    "e": "*Is working* + *for a year*: o situație temporară.",
+    "g": {
+     "1": "Prezentul simplu ar fi *works*. Aici e *is* + *-ing*."
+    }
    }
   ],
   "unit": "engleza-7-u4"
@@ -40935,7 +43514,10 @@ window.BANK = {
      "Matematic"
     ],
     "a": 1,
-    "e": "Engleza britanică: Maths."
+    "e": "Engleza britanică: Maths.",
+    "g": {
+     "0": "*Math* e forma americană. Manualul folosește engleza britanică."
+    }
    },
    {
     "id": "e4c-m3",
@@ -40950,7 +43532,10 @@ window.BANK = {
      "for"
     ],
     "a": 1,
-    "e": "Good at + substantiv."
+    "e": "*I'm good at Music.* Good at + substantiv.",
+    "g": {
+     "0": "În română ești bun „la” ceva. Engleza nu folosește aici *in*."
+    }
    },
    {
     "id": "e4c-m4",
@@ -40974,7 +43559,10 @@ window.BANK = {
      "at"
     ],
     "a": 1,
-    "e": "September = moment de început."
+    "e": "*I have studied Spanish since September.* September = moment de început.",
+    "g": {
+     "0": "*For* cere o durată. *September* e un moment."
+    }
    },
    {
     "id": "e4c-m6",
@@ -41045,7 +43633,11 @@ window.BANK = {
      "I not good PE."
     ],
     "a": 0,
-    "e": "I'm not very good at + materie."
+    "e": "I'm not very good at + materie.",
+    "g": {
+     "2": "În română „la educație fizică” duce la *in*, dar *good* cere altă prepoziție.",
+     "1": "*Good* e adjectiv, deci cere *be*, nu *do*."
+    }
    },
    {
     "id": "e4c-4",
@@ -41054,7 +43646,8 @@ window.BANK = {
     "t": "tf",
     "q": "Numele limbilor (English, Spanish) se scriu cu majusculă.",
     "a": true,
-    "e": "Mereu cu majusculă în engleză."
+    "e": "Mereu cu majusculă în engleză.",
+    "g": "În română scrii „engleză” cu literă mică. În engleză, limbile primesc majusculă."
    },
    {
     "id": "e4c-5",
@@ -41069,7 +43662,12 @@ window.BANK = {
      "I've studied it four years."
     ],
     "a": 1,
-    "e": "Present perfect + for + durată."
+    "e": "Present perfect + for + durată.",
+    "g": {
+     "0": "Ai tradus prezentul din română. Ce a început în trecut și continuă cere present perfect.",
+     "2": "*Since* cere momentul de început. *Four years* e o durată.",
+     "3": "Timpul e bun, dar lipsește *for* înainte de durată."
+    }
    },
    {
     "id": "e4c-6",
@@ -41108,7 +43706,10 @@ window.BANK = {
      "or"
     ],
     "a": 0,
-    "e": "Because = pentru că."
+    "e": "*I don't like ICT because it's difficult.* Because = pentru că.",
+    "g": {
+     "2": "*So* introduce urmarea („așa că”). Aici urmează motivul."
+    }
    }
   ],
   "unit": "engleza-7-u4"
@@ -41146,7 +43747,10 @@ window.BANK = {
      "kick-off"
     ],
     "a": 0,
-    "e": "Evening."
+    "e": "Evening.",
+    "g": {
+     "2": "*Night* vine și mai târziu. După-amiaza trece întâi în seară."
+    }
    },
    {
     "id": "e2g-m3",
@@ -41241,7 +43845,8 @@ window.BANK = {
     "t": "tf",
     "q": "Yesterday vine după tomorrow.",
     "a": false,
-    "e": "Yesterday e înainte."
+    "e": "Yesterday e înainte.",
+    "g": "*Yesterday* e ieri, *tomorrow* e mâine."
    },
    {
     "id": "e2g-3",
@@ -41295,7 +43900,7 @@ window.BANK = {
      "copil mic"
     ],
     "a": 0,
-    "e": "Teenager."
+    "e": "*Teenager* = adolescent."
    },
    {
     "id": "e2g-7",
@@ -41482,7 +44087,8 @@ window.BANK = {
     "t": "tf",
     "q": "Poți pune adresa ta completă în poveste.",
     "a": false,
-    "e": "Nu pui date personale."
+    "e": "Nu pui date personale.",
+    "g": "O poveste poate fi citită de oricine. Inventează o stradă."
    },
    {
     "id": "e10m-6",
@@ -41497,7 +44103,10 @@ window.BANK = {
      "breaks"
     ],
     "a": 0,
-    "e": "Break."
+    "e": "Break.",
+    "g": {
+     "1": "*Brake* sună la fel, dar înseamnă frână."
+    }
    },
    {
     "id": "e10m-7",
@@ -41535,7 +44144,10 @@ window.BANK = {
      "don't"
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*You should start with a little idea.*",
+    "g": {
+     "2": "*Mustn't* interzice. Aici e un sfat bun de urmat."
+    }
    },
    {
     "id": "e1e-m2",
@@ -41550,7 +44162,7 @@ window.BANK = {
      "have"
     ],
     "a": 0,
-    "e": "Shouldn't."
+    "e": "*You shouldn't give up.*"
    },
    {
     "id": "e1e-m3",
@@ -41565,7 +44177,10 @@ window.BANK = {
      "trecut"
     ],
     "a": 0,
-    "e": "Infinitiv scurt."
+    "e": "Infinitiv scurt.",
+    "g": {
+     "1": "*To* apare la *have to*. *Should* e verb modal."
+    }
    },
    {
     "id": "e1e-m4",
@@ -41580,7 +44195,12 @@ window.BANK = {
      "He should to go."
     ],
     "a": 0,
-    "e": "Should go."
+    "e": "Should go.",
+    "g": {
+     "1": "Verbele modale nu primesc *-s*, la nicio persoană.",
+     "2": "*-s* dispare după *should*. Verbul rămâne simplu.",
+     "3": "În română spui „ar trebui să meargă”. După *should* nu se pune *to*."
+    }
    },
    {
     "id": "e1e-m5",
@@ -41645,7 +44265,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Should” este un ordin dur.",
     "a": false,
-    "e": "E sfat."
+    "e": "E sfat.",
+    "g": "Ordinul ar fi *must*. *Should* spune ce ar fi bine."
    },
    {
     "id": "e1e-3",
@@ -41660,7 +44281,7 @@ window.BANK = {
      "cannot"
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*You should start with a little idea.*"
    },
    {
     "id": "e1e-4",
@@ -41675,7 +44296,7 @@ window.BANK = {
      "ai două joburi"
     ],
     "a": 0,
-    "e": "Shouldn't."
+    "e": "*You shouldn't give up your job at once* = nu e bine să renunți la job brusc."
    },
    {
     "id": "e1e-5",
@@ -41714,7 +44335,11 @@ window.BANK = {
      "Am"
     ],
     "a": 0,
-    "e": "Should I."
+    "e": "*Should I tell her?*",
+    "g": {
+     "1": "Verbele modale nu primesc *-s*, la nicio persoană.",
+     "2": "Verbul modal trece el în față, fără *do*."
+    }
    }
   ],
   "unit": "engleza-7-u1"
@@ -41737,7 +44362,7 @@ window.BANK = {
      "o piatră"
     ],
     "a": 0,
-    "e": "Idiom."
+    "e": "*Silver lining* e partea bună dintr-o situație proastă."
    },
    {
     "id": "e10e-m2",
@@ -41752,7 +44377,7 @@ window.BANK = {
      "pe stradă"
     ],
     "a": 0,
-    "e": "Bright side."
+    "e": "*On the bright side* = din partea bună."
    },
    {
     "id": "e10e-m3",
@@ -41767,7 +44392,11 @@ window.BANK = {
      "lane"
     ],
     "a": 0,
-    "e": "Lining."
+    "e": "*Every cloud has a silver lining.*",
+    "g": {
+     "2": "Seamănă cu *light at the end of the tunnel*, dar e alt idiom.",
+     "1": "Seamănă la scris. *Line* e o linie; idiomul vorbește despre căptușeala norului."
+    }
    },
    {
     "id": "e10e-m4",
@@ -41782,7 +44411,7 @@ window.BANK = {
      "o lanternă"
     ],
     "a": 0,
-    "e": "Speranță."
+    "e": "*Light at the end of the tunnel* = speranță."
    },
    {
     "id": "e10e-m5",
@@ -41797,7 +44426,7 @@ window.BANK = {
      "ești supărat"
     ],
     "a": 0,
-    "e": "Revise."
+    "e": "Greșelile îți arată exact ce ai de repetat."
    },
    {
     "id": "e10e-m6",
@@ -41847,7 +44476,8 @@ window.BANK = {
     "t": "tf",
     "q": "Idiomul spune că toți norii aduc ploaie.",
     "a": false,
-    "e": "Spune că e ceva bun."
+    "e": "Spune că orice necaz are și o parte bună.",
+    "g": "Idiomul nu e despre ploaie: norul e necazul, marginea argintie e partea bună."
    },
    {
     "id": "e10e-3",
@@ -41901,7 +44531,7 @@ window.BANK = {
      "Taci!"
     ],
     "a": 0,
-    "e": "Bright side."
+    "e": "*Look on the bright side!* = Privește partea bună!"
    },
    {
     "id": "e10e-7",
@@ -41939,7 +44569,10 @@ window.BANK = {
      "nou"
     ],
     "a": 0,
-    "e": "Standby."
+    "e": "*Standby* = în așteptare, nu oprit complet.",
+    "g": {
+     "1": "Oprit complet e *switched off*. Beculețul roșu arată că mai consumă."
+    }
    },
    {
     "id": "e8h-m2",
@@ -41954,7 +44587,10 @@ window.BANK = {
      "a arde"
     ],
     "a": 0,
-    "e": "Drip."
+    "e": "*Drip* = a picura.",
+    "g": {
+     "1": "A curge e *run* sau *flow*. *Drip* e picătură cu picătură."
+    }
    },
    {
     "id": "e8h-m3",
@@ -41969,7 +44605,10 @@ window.BANK = {
      "a arunca"
     ],
     "a": 0,
-    "e": "Disconnect."
+    "e": "*Disconnect* = a deconecta.",
+    "g": {
+     "1": "A conecta e *connect*. *Dis-* înseamnă contrariul."
+    }
    },
    {
     "id": "e8h-m4",
@@ -42014,7 +44653,7 @@ window.BANK = {
      "bancă"
     ],
     "a": 0,
-    "e": "Charity."
+    "e": "*Charity* = organizație de caritate."
    },
    {
     "id": "e8h-1",
@@ -42094,7 +44733,7 @@ window.BANK = {
      "o întrebare"
     ],
     "a": 0,
-    "e": "Already."
+    "e": "*I already…* introduce ce faci deja."
    },
    {
     "id": "e8h-6",
@@ -42118,7 +44757,7 @@ window.BANK = {
      "a vinde"
     ],
     "a": 0,
-    "e": "Reuse."
+    "e": "*Reuse* = a refolosi."
    },
    {
     "id": "e8h-8",
@@ -42133,7 +44772,10 @@ window.BANK = {
      "pentru că"
     ],
     "a": 0,
-    "e": "Otherwise."
+    "e": "*Otherwise* = altfel.",
+    "g": {
+     "3": "„Pentru că” e *because*. *Otherwise* spune ce se întâmplă dacă nu."
+    }
    }
   ],
   "unit": "engleza-7-u8"
@@ -42156,7 +44798,11 @@ window.BANK = {
      "Nor I do."
     ],
     "a": 0,
-    "e": "Pozitiv: So do I."
+    "e": "„Și mie/și eu”: *So* + auxiliar + subiect. *I think* → *So do I.*",
+    "g": {
+     "1": "*Neither* merge la propoziții negative. Aici prietenul spune ceva afirmativ.",
+     "2": "Verbul nu se repetă. Locul lui îl ia auxiliarul *do*."
+    }
    },
    {
     "id": "e9h-m2",
@@ -42171,7 +44817,12 @@ window.BANK = {
      "Nor I didn't."
     ],
     "a": 0,
-    "e": "Neither did I."
+    "e": "„Nici eu”: *Neither* + auxiliar + subiect, cu același auxiliar ca în propoziție.",
+    "g": {
+     "1": "*So* merge la propoziții afirmative. *Didn't* e o negație.",
+     "2": "Ordinea se inversează: auxiliarul vine înaintea subiectului.",
+     "3": "*Nor* și *neither* conțin deja negația. Auxiliarul rămâne afirmativ."
+    }
    },
    {
     "id": "e9h-m3",
@@ -42186,7 +44837,12 @@ window.BANK = {
      "So I can."
     ],
     "a": 0,
-    "e": "So can I."
+    "e": "Auxiliarul din propoziție se repetă: *I can* → *So can I.*",
+    "g": {
+     "3": "Ordinea se inversează: auxiliarul vine înaintea subiectului.",
+     "1": "*Can* e auxiliarul. Răspunsul îl repetă pe el, nu pe *do*.",
+     "2": "*Nor* merge la propoziții negative. Aici prietenul spune ceva afirmativ."
+    }
    },
    {
     "id": "e9h-m4",
@@ -42201,7 +44857,12 @@ window.BANK = {
      "Neither I will."
     ],
     "a": 0,
-    "e": "Nor will I."
+    "e": "*Won't* e negația lui *will*: *I won't* → *Nor will I.*",
+    "g": {
+     "3": "Ordinea se inversează: auxiliarul vine înaintea subiectului.",
+     "2": "*Nor* și *neither* conțin deja negația. Auxiliarul rămâne afirmativ.",
+     "1": "*So* merge la propoziții afirmative. Aici e o negație."
+    }
    },
    {
     "id": "e9h-m5",
@@ -42216,7 +44877,12 @@ window.BANK = {
      "Neither don't I."
     ],
     "a": 0,
-    "e": "Nor do I."
+    "e": "*Don't* e negativ, deci „nici eu”: *Nor do I.*",
+    "g": {
+     "3": "*Nor* și *neither* conțin deja negația. Auxiliarul rămâne afirmativ.",
+     "1": "*So* merge la propoziții afirmative. Aici e o negație.",
+     "2": "*So* nu merge cu o negație. Pentru „nici eu” e alt cuvânt."
+    }
    },
    {
     "id": "e9h-m6",
@@ -42231,7 +44897,12 @@ window.BANK = {
      "Neither I am."
     ],
     "a": 0,
-    "e": "So am I."
+    "e": "*I'm* conține *be*, deci auxiliarul repetat e *am*: *So am I.*",
+    "g": {
+     "3": "Ordinea se inversează: auxiliarul vine înaintea subiectului.",
+     "1": "Verbul e *I'm going*, deci auxiliarul repetat e *be*, nu *do*.",
+     "2": "*Nor* merge la propoziții negative. Aici prietenul spune ceva afirmativ."
+    }
    },
    {
     "id": "e9h-1",
@@ -42266,7 +44937,8 @@ window.BANK = {
     "t": "tf",
     "q": "După neither folosim și not.",
     "a": false,
-    "e": "Neither include negația."
+    "e": "Spui *Neither do I*, nu *Neither don't I*: *neither* e deja negativ.",
+    "g": "*Nor* și *neither* conțin deja negația. Auxiliarul rămâne afirmativ."
    },
    {
     "id": "e9h-3",
@@ -42281,7 +44953,10 @@ window.BANK = {
      "Not"
     ],
     "a": 0,
-    "e": "So."
+    "e": "*So do I.*",
+    "g": {
+     "1": "*Nor* merge la propoziții negative. Aici prietenul spune ceva afirmativ."
+    }
    },
    {
     "id": "e9h-4",
@@ -42296,7 +44971,10 @@ window.BANK = {
      "Too"
     ],
     "a": 0,
-    "e": "Never = negativ."
+    "e": "*Neither do I.* Never = negativ.",
+    "g": {
+     "1": "*Never* nu are *not*, dar tot negativ e: „nu mint niciodată”."
+    }
    },
    {
     "id": "e9h-5",
@@ -42305,7 +44983,7 @@ window.BANK = {
     "t": "tf",
     "q": "Auxiliarul după so/neither se repetă din propoziție.",
     "a": true,
-    "e": "Da."
+    "e": "*I can swim* → *So can I*. *I didn't go* → *Neither did I*."
    },
    {
     "id": "e9h-6",
@@ -42320,7 +44998,10 @@ window.BANK = {
      "Nor me do"
     ],
     "a": 0,
-    "e": "Me neither."
+    "e": "*Me neither* se spune între prieteni. Varianta completă e *Neither do I.*",
+    "g": {
+     "1": "*So* e pentru „și eu”. Se cere „nici eu”."
+    }
    },
    {
     "id": "e9h-7",
@@ -42335,7 +45016,11 @@ window.BANK = {
      "Nor I was."
     ],
     "a": 0,
-    "e": "Was → so was I."
+    "e": "*Was* se repetă: *I was* → *So was I.*",
+    "g": {
+     "1": "Verbul e *was*, deci auxiliarul repetat vine din *be*, nu din *do*.",
+     "2": "*Neither* merge la propoziții negative. Aici prietenul spune ceva afirmativ."
+    }
    }
   ],
   "unit": "engleza-7-u9"
@@ -42358,7 +45043,10 @@ window.BANK = {
      "infinitiv cu to"
     ],
     "a": 0,
-    "e": "Everyone is here."
+    "e": "Everyone is here.",
+    "g": {
+     "1": "În română „toți sunt”. În engleză *everyone* se poartă ca *he*."
+    }
    },
    {
     "id": "e5z-m2",
@@ -42373,7 +45061,10 @@ window.BANK = {
      "a instala"
     ],
     "a": 0,
-    "e": "Upload = spre internet."
+    "e": "Upload = spre internet.",
+    "g": {
+     "1": "A descărca e *download*. *Up* pleacă de la tine spre internet."
+    }
    },
    {
     "id": "e5z-m3",
@@ -42382,7 +45073,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un verb prepozițional se poate despărți: „wait the bus for”.",
     "a": false,
-    "e": "Nu se desparte: wait for the bus."
+    "e": "Nu se desparte: wait for the bus.",
+    "g": "Se desparte *turn it off*. *Wait for* rămâne legat."
    },
    {
     "id": "e5z-m4",
@@ -42397,7 +45089,10 @@ window.BANK = {
      "Please turned off it."
     ],
     "a": 0,
-    "e": "Pronumele între părți."
+    "e": "Pronumele stă între verb și particulă: *turn it off*, *sort it out*, *throw it away*.",
+    "g": {
+     "2": "Pronumele (*it*, *them*) nu poate sta după particulă. Locul lui e între verb și particulă."
+    }
    },
    {
     "id": "e5z-m5",
@@ -42412,7 +45107,10 @@ window.BANK = {
      "nowhere"
     ],
     "a": 0,
-    "e": "Nimeni → no one."
+    "e": "*I phoned, but no one answered.* Nimeni → no one.",
+    "g": {
+     "1": "*Anyone answered* n-are nicio negație, iar *but* arată că n-a răspuns nimeni."
+    }
    },
    {
     "id": "e5z-1",
@@ -42427,7 +45125,10 @@ window.BANK = {
      "Some of them none"
     ],
     "a": 0,
-    "e": "None of them."
+    "e": "*None of them were the right size.*",
+    "g": {
+     "2": "*Any* nu începe o propoziție afirmativă cu sensul „niciunul”."
+    }
    },
    {
     "id": "e5z-2",
@@ -42442,7 +45143,10 @@ window.BANK = {
      "poate"
     ],
     "a": 0,
-    "e": "Present perfect + just = tocmai."
+    "e": "Present perfect + just = tocmai.",
+    "g": {
+     "1": "„Doar” ar fi în *just a joke*. Lângă *has* + participiu, *just* arată timpul."
+    }
    },
    {
     "id": "e5z-3",
@@ -42457,7 +45161,10 @@ window.BANK = {
      "look for"
     ],
     "a": 0,
-    "e": "Listen to."
+    "e": "*I listen to music every day.*",
+    "g": {
+     "1": "*Listen* nu stă singur înaintea muzicii. Îi lipsește prepoziția."
+    }
    },
    {
     "id": "e5z-4",
@@ -42522,7 +45229,10 @@ window.BANK = {
      "un adverb"
     ],
     "a": 0,
-    "e": "Advise (cu s) = a sfătui."
+    "e": "Advise (cu s) = a sfătui.",
+    "g": {
+     "1": "Substantivul e *advice*, cu *c*. Verbul are *s*."
+    }
    },
    {
     "id": "e5z-8",
@@ -42599,7 +45309,7 @@ window.BANK = {
      "plictisit"
     ],
     "a": 0,
-    "e": "Lucky."
+    "e": "*Lucky* = norocos."
    },
    {
     "id": "e2k-m5",
@@ -42679,7 +45389,7 @@ window.BANK = {
      "sala era închisă"
     ],
     "a": 0,
-    "e": "Full."
+    "e": "*The hall was full* = sala era plină."
    },
    {
     "id": "e2k-4",
@@ -42694,7 +45404,7 @@ window.BANK = {
      "trist"
     ],
     "a": 0,
-    "e": "Excited."
+    "e": "*Excited* = entuziasmat."
    },
    {
     "id": "e2k-5",
@@ -42703,7 +45413,8 @@ window.BANK = {
     "t": "tf",
     "q": "În primul paragraf spui ce s-a întâmplat după meci.",
     "a": false,
-    "e": "Introducere."
+    "e": "Introducere.",
+    "g": "După meci vine la sfârșit. Întâi spui unde ai fost și cu cine."
    },
    {
     "id": "e2k-6",
@@ -42718,7 +45429,7 @@ window.BANK = {
      "steag"
     ],
     "a": 0,
-    "e": "Autograph."
+    "e": "*Autograph* = autograf."
    },
    {
     "id": "e2k-7",
@@ -42733,7 +45444,7 @@ window.BANK = {
      "un număr"
     ],
     "a": 0,
-    "e": "Adjectiv."
+    "e": "*Fantastic* e un adjectiv."
    }
   ],
   "unit": "engleza-7-u2"
@@ -42756,7 +45467,11 @@ window.BANK = {
      "talks"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "*She was talking on the phone when he came.* Continuu.",
+    "g": {
+     "1": "*Talked* ar arăta că a terminat. Când a venit el, vorbea încă.",
+     "2": "*Is* e la prezent. *Came* arată trecutul."
+    }
    },
    {
     "id": "e2z-m2",
@@ -42771,7 +45486,10 @@ window.BANK = {
      "seeing"
     ],
     "a": 0,
-    "e": "Simplu."
+    "e": "*We saw a bird while we were walking.*",
+    "g": {
+     "1": "Pasărea o zărești dintr-odată, iar *see* nu primește de obicei *-ing*."
+    }
    },
    {
     "id": "e2z-m3",
@@ -42786,7 +45504,7 @@ window.BANK = {
      "And"
     ],
     "a": 0,
-    "e": "While."
+    "e": "*While I was cooking, she phoned.*"
    },
    {
     "id": "e2z-m4",
@@ -42801,7 +45519,11 @@ window.BANK = {
      "have"
     ],
     "a": 0,
-    "e": "Go."
+    "e": "Sporturile terminate în *-ing* merg cu *go*: *go skiing, go sailing*.",
+    "g": {
+     "1": "*Play* e pentru jocuri, mai ales cu mingea. Sporturile cu *-ing* au alt verb.",
+     "2": "*Do* e pentru gimnastică, atletism, judo. Sporturile cu *-ing* au alt verb."
+    }
    },
    {
     "id": "e2z-m5",
@@ -42816,7 +45538,10 @@ window.BANK = {
      "playing → played"
     ],
     "a": 0,
-    "e": "Were."
+    "e": "*My mum and dad* sunt doi, deci *were*.",
+    "g": {
+     "3": "*Playing* e corect după *be*. Greșeala e la auxiliar."
+    }
    },
    {
     "id": "e2z-m6",
@@ -42831,7 +45556,10 @@ window.BANK = {
      "my → me"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "Jocul era în desfășurare când s-a întâmplat accidentul: *I was playing football when I broke my leg.*",
+    "g": {
+     "2": "*Broke* e corect: s-a întâmplat dintr-odată. Greșeala e la acțiunea de fundal."
+    }
    },
    {
     "id": "e2z-1",
@@ -42866,7 +45594,7 @@ window.BANK = {
     "t": "tf",
     "q": "Past continuous arată o acțiune în desfășurare.",
     "a": true,
-    "e": "Da."
+    "e": "Arată ce se petrecea: *It was raining when we left.*"
    },
    {
     "id": "e2z-3",
@@ -42881,7 +45609,7 @@ window.BANK = {
      "golf"
     ],
     "a": 0,
-    "e": "Sailing."
+    "e": "*I love sailing. I've got a small boat.*"
    },
    {
     "id": "e2z-4",
@@ -42896,7 +45624,7 @@ window.BANK = {
      "remote control"
     ],
     "a": 0,
-    "e": "Calculator."
+    "e": "*What is 7% of 270? I need a calculator.*"
    },
    {
     "id": "e2z-5",
@@ -42935,7 +45663,11 @@ window.BANK = {
      "We ran when it was rained."
     ],
     "a": 0,
-    "e": "Corectă."
+    "e": "Acțiunea lungă e cu *-ing*, cea scurtă o întrerupe.",
+    "g": {
+     "1": "Ai inversat: alergatul era fundalul, ploaia l-a întrerupt.",
+     "2": "După *were* verbul primește *-ing*."
+    }
    }
   ],
   "unit": "engleza-7-u2"
@@ -42958,7 +45690,11 @@ window.BANK = {
      "have"
     ],
     "a": 0,
-    "e": "Play."
+    "e": "Jocurile cu mingea merg cu *play*: *play volleyball, play rugby*.",
+    "g": {
+     "1": "*Go* e pentru sporturi cu *-ing*. Voleiul e un joc cu mingea.",
+     "2": "În română „faci” volei. Jocurile cu mingea au alt verb."
+    }
    },
    {
     "id": "e2d-m2",
@@ -42973,7 +45709,11 @@ window.BANK = {
      "have"
     ],
     "a": 0,
-    "e": "Go."
+    "e": "Sporturile terminate în *-ing* merg cu *go*: *go skiing, go sailing*.",
+    "g": {
+     "1": "*Play* e pentru jocuri, mai ales cu mingea. Sporturile cu *-ing* au alt verb.",
+     "2": "*Do* e pentru gimnastică, atletism, judo. Sporturile cu *-ing* au alt verb."
+    }
    },
    {
     "id": "e2d-m3",
@@ -42988,7 +45728,11 @@ window.BANK = {
      "have"
     ],
     "a": 0,
-    "e": "Do."
+    "e": "Fără minge și fără *-ing*, se pune *do*: *do gymnastics, do athletics*.",
+    "g": {
+     "1": "*Play* e pentru jocuri. La gimnastică nu e minge și nu joci contra cuiva.",
+     "2": "*Go* e pentru sporturi cu *-ing*. *Gymnastics* nu se termină așa."
+    }
    },
    {
     "id": "e2d-m4",
@@ -43003,7 +45747,11 @@ window.BANK = {
      "make"
     ],
     "a": 0,
-    "e": "Play."
+    "e": "Jocurile cu mingea merg cu *play*: *play volleyball, play rugby*.",
+    "g": {
+     "1": "*Go* e pentru sporturi cu *-ing*. Rugbyul e un joc cu mingea.",
+     "2": "În română „faci” rugby. Jocurile cu mingea au alt verb."
+    }
    },
    {
     "id": "e2d-m5",
@@ -43018,7 +45766,7 @@ window.BANK = {
      "schi"
     ],
     "a": 0,
-    "e": "Sailing."
+    "e": "*Sailing* = navigație cu pânze."
    },
    {
     "id": "e2d-m6",
@@ -43033,7 +45781,7 @@ window.BANK = {
      "volei"
     ],
     "a": 0,
-    "e": "Diving."
+    "e": "*Diving* = scufundări."
    },
    {
     "id": "e2d-1",
@@ -43068,7 +45816,7 @@ window.BANK = {
     "t": "tf",
     "q": "Cu sporturile terminate în -ing folosim go.",
     "a": true,
-    "e": "Da."
+    "e": "*Go skiing, go sailing, go swimming.*"
    },
    {
     "id": "e2d-3",
@@ -43107,7 +45855,7 @@ window.BANK = {
     "t": "tf",
     "q": "Judo folosește do.",
     "a": true,
-    "e": "Excepție."
+    "e": "Judo e o activitate, nu un joc cu mingea: *do judo*, ca *do gymnastics*."
    },
    {
     "id": "e2d-6",
@@ -43122,7 +45870,7 @@ window.BANK = {
      "rugby"
     ],
     "a": 0,
-    "e": "Windsurfing."
+    "e": "*Windsurfing* = windsurfing."
    },
    {
     "id": "e2d-7",
@@ -43137,7 +45885,11 @@ window.BANK = {
      "make"
     ],
     "a": 0,
-    "e": "Do."
+    "e": "Fără minge și fără *-ing*, se pune *do*: *do gymnastics, do athletics*.",
+    "g": {
+     "1": "*Play* e pentru jocuri. La atletism alergi și sari, nu joci.",
+     "2": "*Go* e pentru sporturi cu *-ing*. *Athletics* nu se termină așa."
+    }
    }
   ],
   "unit": "engleza-7-u2"
@@ -43220,7 +45972,7 @@ window.BANK = {
      "a ajuta"
     ],
     "a": 0,
-    "e": "Celebrate."
+    "e": "*Celebrate* = a sărbători."
    },
    {
     "id": "e2f-m6",
@@ -43235,7 +45987,7 @@ window.BANK = {
      "a cânta"
     ],
     "a": 0,
-    "e": "Lose control."
+    "e": "*Lose control* = a pierde controlul."
    },
    {
     "id": "e2f-1",
@@ -43270,7 +46022,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pasărea nu a mai zburat.",
     "a": false,
-    "e": "A zburat."
+    "e": "A zburat.",
+    "g": "Pasărea s-a speriat, dar și-a revenit și a plecat în zbor."
    },
    {
     "id": "e2f-3",
@@ -43285,7 +46038,10 @@ window.BANK = {
      "up"
     ],
     "a": 0,
-    "e": "Continuu."
+    "e": "Continuu.",
+    "g": {
+     "1": "*Put* e întreruperea, scurtă. Acțiunea lungă are *-ing*."
+    }
    },
    {
     "id": "e2f-4",
@@ -43300,7 +46056,11 @@ window.BANK = {
      "was winning"
     ],
     "a": 0,
-    "e": "Lost."
+    "e": "Lost.",
+    "g": {
+     "3": "*Was* + *-ing* e past continuous. Caută un singur cuvânt.",
+     "1": "*Was* + *-ing* e past continuous. Caută un singur cuvânt."
+    }
    },
    {
     "id": "e2f-5",
@@ -43324,7 +46084,7 @@ window.BANK = {
      "toți dormeau"
     ],
     "a": 0,
-    "e": "Worried."
+    "e": "*Everyone was worried* = toți erau îngrijorați."
    },
    {
     "id": "e2f-7",
@@ -43362,7 +46122,7 @@ window.BANK = {
      "nou"
     ],
     "a": 0,
-    "e": "Illegal."
+    "e": "*Illegal* = ilegal."
    },
    {
     "id": "e10k-m2",
@@ -43377,7 +46137,10 @@ window.BANK = {
      "schimbul de bani"
     ],
     "a": 0,
-    "e": "Selling gum."
+    "e": "Legea interzice vânzarea. Guma medicală, din farmacii, face excepție.",
+    "g": {
+     "1": "Se vinde altceva de mestecat. Legea privește guma și vânzarea ei."
+    }
    },
    {
     "id": "e10k-m3",
@@ -43392,7 +46155,7 @@ window.BANK = {
      "un joc"
     ],
     "a": 0,
-    "e": "Crime."
+    "e": "*A crime* = o infracțiune."
    },
    {
     "id": "e10k-m4",
@@ -43407,7 +46170,7 @@ window.BANK = {
      "magazin"
     ],
     "a": 0,
-    "e": "Prison."
+    "e": "*Prison* = închisoare."
    },
    {
     "id": "e10k-m5",
@@ -43422,7 +46185,7 @@ window.BANK = {
      "scrise de poliție"
     ],
     "a": 0,
-    "e": "Mituri."
+    "e": "Multe sunt mituri sau legi vechi, care nu se mai aplică."
    },
    {
     "id": "e10k-m6",
@@ -43472,7 +46235,7 @@ window.BANK = {
     "t": "tf",
     "q": "În Singapore e interzisă vânzarea de gumă de mestecat.",
     "a": true,
-    "e": "Da."
+    "e": "Legea interzice vânzarea. Guma medicală, din farmacii, face excepție."
    },
    {
     "id": "e10k-3",
@@ -43487,7 +46250,7 @@ window.BANK = {
      "în afară"
     ],
     "a": 0,
-    "e": "Upside down."
+    "e": "*Upside down* = cu susul în jos."
    },
    {
     "id": "e10k-4",
@@ -43502,7 +46265,10 @@ window.BANK = {
      "a citi legea"
     ],
     "a": 0,
-    "e": "Break the law."
+    "e": "*Break the law* = a încălca legea.",
+    "g": {
+     "1": "A face o lege e *make a law*. *Break* înseamnă a sparge."
+    }
    },
    {
     "id": "e10k-5",
@@ -43511,7 +46277,8 @@ window.BANK = {
     "t": "tf",
     "q": "Toate legile ciudate din liste sunt mereu în vigoare.",
     "a": false,
-    "e": "Multe sunt mituri."
+    "e": "Multe sunt mituri sau legi vechi, care nu se mai aplică.",
+    "g": "Listele de pe internet amestecă legi vechi, mituri și glume."
    },
    {
     "id": "e10k-6",
@@ -43535,7 +46302,7 @@ window.BANK = {
      "o lege"
     ],
     "a": 0,
-    "e": "Sturgeon."
+    "e": "*Sturgeon* e un pește (nisetru)."
    }
   ],
   "unit": "engleza-7-u10"
@@ -43558,7 +46325,10 @@ window.BANK = {
      "eaten"
     ],
     "a": 1,
-    "e": "She → -s."
+    "e": "*She eats a lot of vegetables.* She → -s.",
+    "g": {
+     "0": "*She* cere *-s* la prezentul simplu."
+    }
    },
    {
     "id": "e4i-m2",
@@ -43573,7 +46343,10 @@ window.BANK = {
      "to contain"
     ],
     "a": 1,
-    "e": "Plural → fără -s."
+    "e": "*Carrots contain vitamin C.* Plural → fără -s.",
+    "g": {
+     "0": "*-s* la verb e pentru singular. *Carrots* e plural."
+    }
    },
    {
     "id": "e4i-m3",
@@ -43597,7 +46370,10 @@ window.BANK = {
      "am"
     ],
     "a": 0,
-    "e": "Subiectul e box."
+    "e": "*The box of apples is on the table.* Subiectul e box.",
+    "g": {
+     "1": "Ai făcut acordul cu *apples*. Pe masă e cutia, una singură."
+    }
    },
    {
     "id": "e4i-m5",
@@ -43612,7 +46388,10 @@ window.BANK = {
      "is loving"
     ],
     "a": 1,
-    "e": "Children = plural."
+    "e": "*Children love sweets.* Children = plural.",
+    "g": {
+     "0": "*Children* nu are *-s*, dar e plural."
+    }
    },
    {
     "id": "e4i-m6",
@@ -43621,7 +46400,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Everyone” cere un verb la plural.",
     "a": false,
-    "e": "Everyone = singular: everyone likes."
+    "e": "Everyone = singular: everyone likes.",
+    "g": "În română „toți sunt”. În engleză *everyone* se poartă ca *he*."
    },
    {
     "id": "e4i-1",
@@ -43636,7 +46416,10 @@ window.BANK = {
      "known"
     ],
     "a": 0,
-    "e": "People = plural."
+    "e": "*Some people know how the brain works.* People = plural.",
+    "g": {
+     "1": "*People* nu are *-s*, dar e plural: „oamenii”."
+    }
    },
    {
     "id": "e4i-2",
@@ -43651,7 +46434,10 @@ window.BANK = {
      "to need"
     ],
     "a": 1,
-    "e": "Singular + -s."
+    "e": "*The brain needs healthy food.* Singular + -s.",
+    "g": {
+     "0": "*The brain* se poartă ca *it*: verbul primește *-s*."
+    }
    },
    {
     "id": "e4i-3",
@@ -43666,7 +46452,10 @@ window.BANK = {
      "were"
     ],
     "a": 0,
-    "e": "Nenumărabil: is."
+    "e": "*Yoghurt is good for your bones.* Nenumărabil: is.",
+    "g": {
+     "1": "Iaurtul nu se numără, deci se poartă ca *it*."
+    }
    },
    {
     "id": "e4i-4",
@@ -43681,7 +46470,10 @@ window.BANK = {
      "be"
     ],
     "a": 0,
-    "e": "Maths = singular."
+    "e": "*Maths is my favourite subject.* Maths = singular.",
+    "g": {
+     "1": "*-s* de la sfârșit păcălește. Cuvântul e la singular."
+    }
    },
    {
     "id": "e4i-5",
@@ -43690,7 +46482,8 @@ window.BANK = {
     "t": "tf",
     "q": "„They eats lunch at noon.” este corectă.",
     "a": false,
-    "e": "They eat."
+    "e": "*They* nu primește *-s*: *They eat lunch at noon.*",
+    "g": "*They* e plural, deci verbul nu primește *-s*."
    },
    {
     "id": "e4i-6",
@@ -43731,7 +46524,11 @@ window.BANK = {
      "have"
     ],
     "a": 0,
-    "e": "News = singular."
+    "e": "*The news is good.* News = singular.",
+    "g": {
+     "1": "*-s* de la sfârșit păcălește. Cuvântul e la singular.",
+     "2": "În română „știrile” e plural. *News* se poartă ca *it*."
+    }
    },
    {
     "id": "e4i-8",
@@ -43746,7 +46543,10 @@ window.BANK = {
      "does"
     ],
     "a": 1,
-    "e": "Plural: have."
+    "e": "*Neurons have long branches.* Plural: have.",
+    "g": {
+     "0": "*Has* e pentru singular. *Neurons* e plural."
+    }
    }
   ],
   "unit": "engleza-7-u4"
@@ -43784,7 +46584,10 @@ window.BANK = {
      "teamă"
     ],
     "a": 0,
-    "e": "Surprise."
+    "e": "Surprise.",
+    "g": {
+     "1": "Plictiseala ar fi *Whatever*. *Really?* arată că nu te așteptai."
+    }
    },
    {
     "id": "e8f-m3",
@@ -43844,7 +46647,7 @@ window.BANK = {
      "Ce idee mică!"
     ],
     "a": 0,
-    "e": "Brilliant."
+    "e": "*What a brilliant idea!* = Ce idee genială!"
    },
    {
     "id": "e8f-1",
@@ -43894,7 +46697,11 @@ window.BANK = {
      "These"
     ],
     "a": 0,
-    "e": "That sounds exciting."
+    "e": "*That sounds exciting!*",
+    "g": {
+     "1": "*One* e în plus. Cuvântul arată spre ce tocmai a spus prietenul.",
+     "2": "*Those* e plural, dar verbul e *sounds*, cu *-s*."
+    }
    },
    {
     "id": "e8f-4",
@@ -43924,7 +46731,11 @@ window.BANK = {
      "brilliants"
     ],
     "a": 0,
-    "e": "Brilliant."
+    "e": "*What a brilliant idea!*",
+    "g": {
+     "1": "*-ly* face un adverb. Înaintea unui substantiv stă adjectivul.",
+     "2": "*A* apare deja după *What*."
+    }
    },
    {
     "id": "e8f-6",
@@ -43948,7 +46759,7 @@ window.BANK = {
      "nu știu"
     ],
     "a": 0,
-    "e": "Incredible."
+    "e": "*Incredible!* = incredibil."
    },
    {
     "id": "e8f-8",
@@ -43986,7 +46797,10 @@ window.BANK = {
      "Wait and see."
     ],
     "a": 0,
-    "e": "Politicos."
+    "e": "Politicos.",
+    "g": {
+     "2": "*Poor you* e cald, dar între prieteni. Există o variantă mai politicoasă."
+    }
    },
    {
     "id": "e7m-m2",
@@ -44001,7 +46815,10 @@ window.BANK = {
      "nu-mi pasă"
     ],
     "a": 0,
-    "e": "Shame aici = păcat."
+    "e": "Shame aici = păcat.",
+    "g": {
+     "1": "*Shame* singur înseamnă rușine. *That's a shame* e altceva: îți pare rău."
+    }
    },
    {
     "id": "e7m-m3",
@@ -44096,7 +46913,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Whatever” arată compasiune.",
     "a": false,
-    "e": "Nu."
+    "e": "Nu.",
+    "g": "*Whatever* sună ca „nu-mi pasă”. Cel supărat se simte și mai rău."
    },
    {
     "id": "e7m-3",
@@ -44141,7 +46959,11 @@ window.BANK = {
      "feeling"
     ],
     "a": 0,
-    "e": "First conditional."
+    "e": "*If you rest, you'll feel better.* First conditional.",
+    "g": {
+     "1": "Ai schimbat ordinea. *Will* vine înaintea verbului.",
+     "2": "*Felt* e trecut. *If you rest* privește spre viitor."
+    }
    },
    {
     "id": "e7m-6",
@@ -44263,7 +47085,7 @@ window.BANK = {
      "drum"
     ],
     "a": 0,
-    "e": "Passenger."
+    "e": "*Passenger* = pasager."
    },
    {
     "id": "e3g-m6",
@@ -44278,7 +47100,7 @@ window.BANK = {
      "șină"
     ],
     "a": 0,
-    "e": "Traffic."
+    "e": "*Traffic* = trafic."
    },
    {
     "id": "e3g-1",
@@ -44322,7 +47144,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ioana nu a avut niciodată pasageri celebri.",
     "a": false,
-    "e": "A avut."
+    "e": "A avut.",
+    "g": "Textul povestește chiar despre o cântăreață cunoscută, prinsă în trafic."
    },
    {
     "id": "e3g-4",
@@ -44337,7 +47160,10 @@ window.BANK = {
      "imperativ"
     ],
     "a": 0,
-    "e": "Present perfect."
+    "e": "*Have* + *left* (participiu) + *ever*.",
+    "g": {
+     "1": "Past simple ar începe cu *Did*. Aici e *Have* + participiu."
+    }
    },
    {
     "id": "e3g-5",
@@ -44352,7 +47178,10 @@ window.BANK = {
      "leaving"
     ],
     "a": 0,
-    "e": "Left."
+    "e": "*Leave – left – left*.",
+    "g": {
+     "1": "*Leave* e neregulat, deci nu primește *-d*."
+    }
    },
    {
     "id": "e3g-6",
@@ -44361,7 +47190,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Last year a singer got in” e past simple.",
     "a": true,
-    "e": "Da."
+    "e": "*Last year* e un moment terminat, iar *got* e trecutul lui *get*."
    },
    {
     "id": "e3g-7",
@@ -44376,7 +47205,7 @@ window.BANK = {
      "profesor"
     ],
     "a": 0,
-    "e": "Driver."
+    "e": "*Taxi driver* e șofer de taxi."
    }
   ],
   "unit": "engleza-7-u3"
@@ -44399,7 +47228,10 @@ window.BANK = {
      "has to not"
     ],
     "a": 0,
-    "e": "Doesn't."
+    "e": "*She doesn't have to hurry.*",
+    "g": {
+     "1": "*Mustn't* înseamnă interzis. Aici doar nu e nevoie."
+    }
    },
    {
     "id": "e1z-m2",
@@ -44414,7 +47246,10 @@ window.BANK = {
      "have to"
     ],
     "a": 0,
-    "e": "Mustn't."
+    "e": "*You mustn't swim here: sharks!*",
+    "g": {
+     "1": "*Don't have to* înseamnă că nu e nevoie. Cu rechini, e interzis."
+    }
    },
    {
     "id": "e1z-m3",
@@ -44429,7 +47264,10 @@ window.BANK = {
      "are"
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*You should go to bed.*",
+    "g": {
+     "1": "*Must not* interzice. Aici e un sfat."
+    }
    },
    {
     "id": "e1z-m4",
@@ -44444,7 +47282,7 @@ window.BANK = {
      "Use a docking station."
     ],
     "a": 0,
-    "e": "Torch."
+    "e": "*Here's a torch for you.*"
    },
    {
     "id": "e1z-m5",
@@ -44474,7 +47312,7 @@ window.BANK = {
      "adulții intră gratis"
     ],
     "a": 0,
-    "e": "Free."
+    "e": "*Free to children under nine* = copiii sub nouă ani nu plătesc."
    },
    {
     "id": "e1z-1",
@@ -44509,7 +47347,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Don't have to” înseamnă „interzis”.",
     "a": false,
-    "e": "Nu e necesar."
+    "e": "Nu e necesar.",
+    "g": "Interzis e *mustn't*. *Don't have to* te lasă să alegi."
    },
    {
     "id": "e1z-3",
@@ -44524,7 +47363,7 @@ window.BANK = {
      "unde?"
     ],
     "a": 0,
-    "e": "Exemplu."
+    "e": "*Like what?* = de exemplu?"
    },
    {
     "id": "e1z-4",
@@ -44539,7 +47378,10 @@ window.BANK = {
      "e interzis să suni"
     ],
     "a": 0,
-    "e": "Should."
+    "e": "*You should call for more information* = ar trebui să suni.",
+    "g": {
+     "1": "„Trebuie” e *must* sau *have to*. *Should* e mai blând."
+    }
    },
    {
     "id": "e1z-5",
@@ -44554,7 +47396,7 @@ window.BANK = {
      "a mătura"
     ],
     "a": 0,
-    "e": "Washing-up."
+    "e": "*Do the washing-up* = a spăla vasele."
    },
    {
     "id": "e1z-6",
@@ -44578,7 +47420,10 @@ window.BANK = {
      "haven't to"
     ],
     "a": 0,
-    "e": "Doesn't."
+    "e": "*He doesn't have to study.*",
+    "g": {
+     "1": "*Don't* merge cu *I*, *you*, *we*, *they*. *He* cere altă formă."
+    }
    }
   ],
   "unit": "engleza-7-u1"
@@ -44601,7 +47446,10 @@ window.BANK = {
      "a curge"
     ],
     "a": 0,
-    "e": "Melt."
+    "e": "*Melt* = a se topi.",
+    "g": {
+     "1": "A îngheța e *freeze*. *Melt* e invers, la căldură."
+    }
    },
    {
     "id": "e8d-m2",
@@ -44616,7 +47464,7 @@ window.BANK = {
      "pământ"
     ],
     "a": 0,
-    "e": "Waste."
+    "e": "*Waste* = deșeuri."
    },
    {
     "id": "e8d-m3",
@@ -44631,7 +47479,10 @@ window.BANK = {
      "un animal"
     ],
     "a": 0,
-    "e": "Litter."
+    "e": "*Litter* = gunoaie pe jos.",
+    "g": {
+     "1": "Coșul e *bin*. *Litter* e ce n-a ajuns în el."
+    }
    },
    {
     "id": "e8d-m4",
@@ -44646,7 +47497,10 @@ window.BANK = {
      "ardere"
     ],
     "a": 0,
-    "e": "Recycling."
+    "e": "*Recycling* = reciclare.",
+    "g": {
+     "1": "A folosi din nou e *reuse*. Reciclarea face un material nou."
+    }
    },
    {
     "id": "e8d-m5",
@@ -44661,7 +47515,11 @@ window.BANK = {
      "Do floods common?"
     ],
     "a": 0,
-    "e": "Are floods common?"
+    "e": "*Floods* e plural, iar *common* e adjectiv: *Are floods common?*",
+    "g": {
+     "1": "*Floods* e plural, iar *is* e pentru singular.",
+     "3": "*Common* e adjectiv, deci cere *be*, nu *do*."
+    }
    },
    {
     "id": "e8d-m6",
@@ -44676,7 +47534,7 @@ window.BANK = {
      "Unde sunt legi?"
     ],
     "a": 0,
-    "e": "Laws."
+    "e": "*What laws are there?* = Ce legi există?"
    },
    {
     "id": "e8d-1",
@@ -44717,7 +47575,7 @@ window.BANK = {
      "Air law"
     ],
     "a": 0,
-    "e": "Pollution."
+    "e": "*Air pollution is a big problem. It's hard to breathe.*"
    },
    {
     "id": "e8d-3",
@@ -44726,7 +47584,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Flood” înseamnă „a se topi”.",
     "a": false,
-    "e": "Melt = a se topi; flood = inundație."
+    "e": "Melt = a se topi; flood = inundație.",
+    "g": "Ambele au legătură cu apa. *Flood* e apa care iese peste maluri."
    },
    {
     "id": "e8d-4",
@@ -44741,7 +47600,7 @@ window.BANK = {
      "râu"
     ],
     "a": 0,
-    "e": "Rubbish."
+    "e": "*Rubbish* este gunoi."
    },
    {
     "id": "e8d-5",
@@ -44756,7 +47615,7 @@ window.BANK = {
      "zăpadă"
     ],
     "a": 0,
-    "e": "Smog."
+    "e": "*Smog* este ceață poluată."
    },
    {
     "id": "e8d-6",
@@ -44765,7 +47624,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Waste” poate fi și verb.",
     "a": true,
-    "e": "Don't waste water."
+    "e": "Substantiv: *plastic waste* (deșeuri). Verb: *Don't waste water* (nu irosi)."
    },
    {
     "id": "e8d-7",
@@ -44780,7 +47639,7 @@ window.BANK = {
      "mare"
     ],
     "a": 0,
-    "e": "Polluted."
+    "e": "*Polluted* = poluat."
    },
    {
     "id": "e8d-8",
@@ -44795,7 +47654,7 @@ window.BANK = {
      "temperatura crește"
     ],
     "a": 0,
-    "e": "Sea levels rise."
+    "e": "Apa din gheața topită ajunge în mare, iar nivelul crește."
    }
   ],
   "unit": "engleza-7-u8"
@@ -44818,7 +47677,10 @@ window.BANK = {
      "future"
     ],
     "a": 0,
-    "e": "have / has + participiu."
+    "e": "have / has + participiu.",
+    "g": {
+     "1": "Past simple ar fi doar *lived*. *Have* schimbă timpul."
+    }
    },
    {
     "id": "e4z-m2",
@@ -44833,7 +47695,10 @@ window.BANK = {
      "shives"
     ],
     "a": 0,
-    "e": "Rămâne la fel."
+    "e": "Rămâne la fel.",
+    "g": {
+     "1": "În română spui „oi”, cu altă formă. *Sheep* nu se schimbă deloc."
+    }
    },
    {
     "id": "e4z-m3",
@@ -44842,7 +47707,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Advice” este numărabil în engleză.",
     "a": false,
-    "e": "Este nenumărabil."
+    "e": "Este nenumărabil.",
+    "g": "În română numeri sfaturi. În engleză spui *some advice*, fără plural."
    },
    {
     "id": "e4z-m4",
@@ -44857,7 +47723,10 @@ window.BANK = {
      "She is live…"
     ],
     "a": 0,
-    "e": "She → has."
+    "e": "*She* cere *has*: *She has lived here for years.*",
+    "g": {
+     "2": "*Since* cere un moment, iar *lived* singur spune că s-a terminat."
+    }
    },
    {
     "id": "e4z-m5",
@@ -44887,7 +47756,12 @@ window.BANK = {
      "live"
     ],
     "a": 0,
-    "e": "For ten years + present perfect."
+    "e": "*He has lived in this town for ten years.* For ten years + present perfect.",
+    "g": {
+     "1": "Prezentul nu se potrivește cu durata. *For ten years* cere present perfect.",
+     "2": "Prezentul nu se potrivește cu durata. *For ten years* cere present perfect.",
+     "3": "Prezentul nu se potrivește cu durata. *For ten years* cere present perfect."
+    }
    },
    {
     "id": "e4z-2",
@@ -44902,7 +47776,10 @@ window.BANK = {
      "An"
     ],
     "a": 0,
-    "e": "Fără articol."
+    "e": "Fără articol.",
+    "g": {
+     "1": "În română spui „zahărul”. La general, engleza nu pune *the*."
+    }
    },
    {
     "id": "e4z-3",
@@ -44926,7 +47803,10 @@ window.BANK = {
      "is love"
     ],
     "a": 0,
-    "e": "Plural."
+    "e": "*Children love sweets.*",
+    "g": {
+     "1": "*Children* nu are *-s*, dar e plural."
+    }
    },
    {
     "id": "e4z-5",
@@ -44967,7 +47847,10 @@ window.BANK = {
      "for"
     ],
     "a": 0,
-    "e": "Good at."
+    "e": "*I'm good at Maths.*",
+    "g": {
+     "1": "În română ești bun „la” ceva. Engleza nu folosește aici *in*."
+    }
    },
    {
     "id": "e4z-7",
@@ -44991,7 +47874,11 @@ window.BANK = {
      "I am live here since three years."
     ],
     "a": 0,
-    "e": "Present perfect + for."
+    "e": "Present perfect + for.",
+    "g": {
+     "1": "*For* e bun, dar verbul a rămas la prezent.",
+     "2": "*Since* cere un moment, iar *lived* singur spune că s-a terminat."
+    }
    }
   ],
   "unit": "engleza-7-u4"
@@ -45014,7 +47901,10 @@ window.BANK = {
      "-ing"
     ],
     "a": 0,
-    "e": "Present."
+    "e": "Present.",
+    "g": {
+     "1": "În română spui „când voi…”. După *when* sau *as soon as*, engleza folosește prezentul."
+    }
    },
    {
     "id": "e7h-m2",
@@ -45029,7 +47919,10 @@ window.BANK = {
      "pentru că"
     ],
     "a": 0,
-    "e": "As soon as."
+    "e": "*As soon as* = imediat ce.",
+    "g": {
+     "1": "„Cât timp” e *as long as*. *Soon* înseamnă curând."
+    }
    },
    {
     "id": "e7h-m3",
@@ -45044,7 +47937,11 @@ window.BANK = {
      "getting"
     ],
     "a": 0,
-    "e": "Present."
+    "e": "*When I get home, I'll check my messages.*",
+    "g": {
+     "1": "În română spui „când voi…”. După *when* sau *as soon as*, engleza folosește prezentul.",
+     "2": "Forma aceasta e trecutul. *Will* din cealaltă parte arată viitorul."
+    }
    },
    {
     "id": "e7h-m4",
@@ -45059,7 +47956,11 @@ window.BANK = {
      "stop it"
     ],
     "a": 0,
-    "e": "Present."
+    "e": "*The game will start as soon as the rain stops.*",
+    "g": {
+     "1": "În română spui „când voi…”. După *when* sau *as soon as*, engleza folosește prezentul.",
+     "2": "Forma aceasta e trecutul. *Will* din cealaltă parte arată viitorul."
+    }
    },
    {
     "id": "e7h-m5",
@@ -45074,7 +47975,10 @@ window.BANK = {
      "I will lends it"
     ],
     "a": 0,
-    "e": "Will lend."
+    "e": "Will lend.",
+    "g": {
+     "3": "După *will* verbul rămâne simplu, fără *-s*."
+    }
    },
    {
     "id": "e7h-m6",
@@ -45083,7 +47987,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „when” (propoziție de timp, viitor) folosim „will”.",
     "a": false,
-    "e": "Prezent."
+    "e": "După *when* despre viitor se pune prezentul: *When I get home, I'll phone you.*",
+    "g": "În română spui „când voi…”. După *when* sau *as soon as*, engleza folosește prezentul."
    },
    {
     "id": "e7h-1",
@@ -45139,7 +48044,11 @@ window.BANK = {
      "finishing"
     ],
     "a": 0,
-    "e": "Finish."
+    "e": "*I'll lend you the book as soon as I finish reading it.*",
+    "g": {
+     "1": "În română spui „când voi…”. După *when* sau *as soon as*, engleza folosește prezentul.",
+     "2": "Forma aceasta e trecutul. *Will* din cealaltă parte arată viitorul."
+    }
    },
    {
     "id": "e7h-4",
@@ -45154,7 +48063,11 @@ window.BANK = {
      "ending"
     ],
     "a": 0,
-    "e": "Ends."
+    "e": "*When the game ends, we'll go for a pizza.*",
+    "g": {
+     "1": "În română spui „când voi…”. După *when* sau *as soon as*, engleza folosește prezentul.",
+     "2": "Forma aceasta e trecutul. *Will* din cealaltă parte arată viitorul."
+    }
    },
    {
     "id": "e7h-5",
@@ -45169,7 +48082,11 @@ window.BANK = {
      "When will arrive you?"
     ],
     "a": 0,
-    "e": "Întrebare."
+    "e": "Întrebare.",
+    "g": {
+     "1": "În întrebare, *will* trece imediat după *When*, apoi vine subiectul.",
+     "3": "În întrebare, *will* trece imediat după *When*, apoi vine subiectul."
+    }
    },
    {
     "id": "e7h-6",
@@ -45178,7 +48095,8 @@ window.BANK = {
     "t": "tf",
     "q": "„When will you arrive?” e o propoziție de timp.",
     "a": false,
-    "e": "E o întrebare."
+    "e": "E o întrebare.",
+    "g": "*When* începe și întrebări. Propoziția de timp nu are semn de întrebare și nici *will*."
    },
    {
     "id": "e7h-7",
@@ -45208,7 +48126,7 @@ window.BANK = {
      "but"
     ],
     "a": 0,
-    "e": "When."
+    "e": "*I'll phone you when I get home.*"
    }
   ],
   "unit": "engleza-7-u7"
@@ -45240,7 +48158,8 @@ window.BANK = {
     "t": "tf",
     "q": "La Tinkering School copiii învață construind lucruri împreună.",
     "a": true,
-    "e": "Ideea: învățăm deprinderi pentru viață construind împreună."
+    "e": "Ideea: învățăm deprinderi pentru viață construind împreună.",
+    "g": "*Tinkering* înseamnă a meșteri. Copiii învață lucrând, în echipă."
    },
    {
     "id": "e4a-m3",
@@ -45264,7 +48183,8 @@ window.BANK = {
     "t": "tf",
     "q": "Textul spune că niciun copil nu s-a tăiat vreodată.",
     "a": false,
-    "e": "Unii copii s-au tăiat cu cuțitul; nimeni nu a suferit o rană gravă."
+    "e": "Unii copii s-au tăiat cu cuțitul; nimeni nu a suferit o rană gravă.",
+    "g": "Textul face diferența: tăieturi mici au fost, răni grave nu."
    },
    {
     "id": "e4a-m5",
@@ -45273,7 +48193,10 @@ window.BANK = {
     "t": "num",
     "q": "În ce an a fost creată școala Brightworks?",
     "a": 2011,
-    "e": "În 2011, în San Francisco."
+    "e": "În 2011, în San Francisco.",
+    "g": {
+     "2005": "În 2005 a început școala de vară, Tinkering School. Brightworks a venit mai târziu."
+    }
    },
    {
     "id": "e4a-m6",
@@ -45333,7 +48256,10 @@ window.BANK = {
      "doar profesorii s-au rănit"
     ],
     "a": 0,
-    "e": "Serious injury = rană gravă; ever = vreodată."
+    "e": "Serious injury = rană gravă; ever = vreodată.",
+    "g": {
+     "2": "*Serious* contează: răni mici au fost."
+    }
    },
    {
     "id": "e4a-3",
@@ -45342,7 +48268,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tina Cooper a stat de la început într-o clasă normală, cu profesor.",
     "a": false,
-    "e": "Ea spune că nu a stat niciodată într-o clasă „normală”."
+    "e": "Ea spune că nu a stat niciodată într-o clasă „normală”.",
+    "g": "Ai citit pe repede înainte *classroom*. Tina spune *never*."
    },
    {
     "id": "e4a-4",
@@ -45439,7 +48366,7 @@ window.BANK = {
      "o bicicletă"
     ],
     "a": 0,
-    "e": "Tram."
+    "e": "*A tram* = un tramvai."
    },
    {
     "id": "e3d-m2",
@@ -45454,7 +48381,10 @@ window.BANK = {
      "barcă"
     ],
     "a": 0,
-    "e": "Underground."
+    "e": "*An underground train* = metrou.",
+    "g": {
+     "1": "„De noapte” nu apare. *Under* înseamnă sub, *ground* pământ."
+    }
    },
    {
     "id": "e3d-m3",
@@ -45469,7 +48399,10 @@ window.BANK = {
      "a lua"
     ],
     "a": 0,
-    "e": "Miss."
+    "e": "*Miss the bus* = a pierde autobuzul.",
+    "g": {
+     "1": "A prinde e *catch*. *Miss* e opusul."
+    }
    },
    {
     "id": "e3d-m4",
@@ -45484,7 +48417,10 @@ window.BANK = {
      "catch"
     ],
     "a": 0,
-    "e": "Ride."
+    "e": "Ride.",
+    "g": {
+     "1": "*Drive* e pentru mașini, unde stai înăuntru. Pe motocicletă stai călare."
+    }
    },
    {
     "id": "e3d-m5",
@@ -45499,7 +48435,10 @@ window.BANK = {
      "caught"
     ],
     "a": 0,
-    "e": "Drove."
+    "e": "*We drove to France by car.*",
+    "g": {
+     "1": "*Rode* e pentru bicicletă, cal, motocicletă. *By car* cere alt verb."
+    }
    },
    {
     "id": "e3d-m6",
@@ -45514,7 +48453,11 @@ window.BANK = {
      "missed"
     ],
     "a": 0,
-    "e": "Took."
+    "e": "*The rain was terrible so we took a taxi.*",
+    "g": {
+     "1": "*Rode* e pentru bicicletă sau cal. Un taxi îl „iei”.",
+     "3": "*Missed* înseamnă că l-ai pierdut. Ploaia te-a făcut să ai nevoie de el."
+    }
    },
    {
     "id": "e3d-1",
@@ -45558,7 +48501,8 @@ window.BANK = {
     "t": "tf",
     "q": "Conduci o bicicletă.",
     "a": false,
-    "e": "Ride."
+    "e": "Ride.",
+    "g": "În engleză, *drive* e pentru mașini. Bicicleta are alt verb, ca și calul."
    },
    {
     "id": "e3d-4",
@@ -45573,7 +48517,10 @@ window.BANK = {
      "flies"
     ],
     "a": 0,
-    "e": "Flown."
+    "e": "*I have never flown in a helicopter.*",
+    "g": {
+     "1": "*Flew* e a doua formă. După *have* vine a treia."
+    }
    },
    {
     "id": "e3d-5",
@@ -45588,7 +48535,7 @@ window.BANK = {
      "drive"
     ],
     "a": 0,
-    "e": "Catch."
+    "e": "*I ran fast but I didn't catch the train.*"
    },
    {
     "id": "e3d-6",
@@ -45612,7 +48559,10 @@ window.BANK = {
      "a vinde"
     ],
     "a": 0,
-    "e": "Take."
+    "e": "*Take a taxi* = a lua un taxi.",
+    "g": {
+     "1": "A conduce e *drive*. *Take* înseamnă că ești pasager."
+    }
    }
   ],
   "unit": "engleza-7-u3"
@@ -45635,7 +48585,7 @@ window.BANK = {
      "a sta acasă"
     ],
     "a": 0,
-    "e": "Cultures."
+    "e": "*Learning about other cultures* = a învăța despre alte culturi."
    },
    {
     "id": "e3b-m2",
@@ -45650,7 +48600,7 @@ window.BANK = {
      "a dormi"
     ],
     "a": 0,
-    "e": "Self."
+    "e": "*Self-improvement* = dezvoltare personală."
    },
    {
     "id": "e3b-m3",
@@ -45665,7 +48615,7 @@ window.BANK = {
      "sport"
     ],
     "a": 0,
-    "e": "Self."
+    "e": "*I've learned a new skill* e self-improvement."
    },
    {
     "id": "e3b-m4",
@@ -45695,7 +48645,10 @@ window.BANK = {
      "a rupe"
     ],
     "a": 0,
-    "e": "Broaden."
+    "e": "*Broaden* = a lărgi.",
+    "g": {
+     "1": "A îngusta e *narrow*. *Broad* înseamnă larg."
+    }
    },
    {
     "id": "e3b-m6",
@@ -45710,7 +48663,10 @@ window.BANK = {
      "bilet"
     ],
     "a": 0,
-    "e": "Value."
+    "e": "*Value* = valoare.",
+    "g": {
+     "1": "Prețul e *price*. Aici *value* e ce contează pentru tine."
+    }
    },
    {
     "id": "e3b-1",
@@ -45793,7 +48749,8 @@ window.BANK = {
     "t": "tf",
     "q": "La „valori” există un singur răspuns corect.",
     "a": false,
-    "e": "Opinie."
+    "e": "Contează cum îți explici alegerea, nu ce ai ales.",
+    "g": "La valori contează motivul, nu varianta aleasă."
    },
    {
     "id": "e3b-7",
@@ -45808,7 +48765,7 @@ window.BANK = {
      "a merge"
     ],
     "a": 0,
-    "e": "Understand."
+    "e": "*Understand* = a înțelege."
    }
   ],
   "unit": "engleza-7-u3"
@@ -45831,7 +48788,10 @@ window.BANK = {
      "takes"
     ],
     "a": 0,
-    "e": "Taken."
+    "e": "*She has taken many photos.*",
+    "g": {
+     "1": "*Took* e a doua formă, past simple. Se cere present perfect."
+    }
    },
    {
     "id": "e3z-m2",
@@ -45846,7 +48806,10 @@ window.BANK = {
      "am seeing"
     ],
     "a": 0,
-    "e": "Saw."
+    "e": "*I saw him yesterday.*",
+    "g": {
+     "1": "*Yesterday* s-a terminat. Present perfect nu primește momente terminate."
+    }
    },
    {
     "id": "e3z-m3",
@@ -45861,7 +48824,10 @@ window.BANK = {
      "often"
     ],
     "a": 0,
-    "e": "Ever."
+    "e": "*Have you ever been to Europe?*",
+    "g": {
+     "1": "*Never* ar fi într-o propoziție negativă. Întrebarea cere „vreodată”."
+    }
    },
    {
     "id": "e3z-m4",
@@ -45876,7 +48842,10 @@ window.BANK = {
      "catch"
     ],
     "a": 0,
-    "e": "Ride."
+    "e": "Ride.",
+    "g": {
+     "1": "*Drive* e pentru mașini, unde stai înăuntru. Pe motocicletă stai călare."
+    }
    },
    {
     "id": "e3z-m5",
@@ -45891,7 +48860,10 @@ window.BANK = {
      "broken → break"
     ],
     "a": 0,
-    "e": "Never."
+    "e": "Never.",
+    "g": {
+     "3": "*Broken* e corect după *have*. Greșeala e la alt cuvânt."
+    }
    },
    {
     "id": "e3z-m6",
@@ -45906,7 +48878,10 @@ window.BANK = {
      "she → he"
     ],
     "a": 0,
-    "e": "Taken."
+    "e": "Taken.",
+    "g": {
+     "1": "*Has* e corect pentru *she*. Greșeala e la participiu."
+    }
    },
    {
     "id": "e3z-1",
@@ -45956,7 +48931,10 @@ window.BANK = {
      "drove"
     ],
     "a": 0,
-    "e": "Missed."
+    "e": "*We missed the last train home and slept in the station.*",
+    "g": {
+     "1": "*Caught* înseamnă că l-au prins. Atunci n-ar fi dormit în gară."
+    }
    },
    {
     "id": "e3z-4",
@@ -45971,7 +48949,7 @@ window.BANK = {
      "bicycle"
     ],
     "a": 0,
-    "e": "Helicopter."
+    "e": "*He goes to work by helicopter and lands on the roof.*"
    },
    {
     "id": "e3z-5",
@@ -45986,7 +48964,11 @@ window.BANK = {
      "Could"
     ],
     "a": 0,
-    "e": "Why."
+    "e": "*Why don't we ask the teacher?*",
+    "g": {
+     "2": "*How* merge cu *about*. Înainte de *don't we* e alt cuvânt.",
+     "1": "*Let* începe altă propunere: *Let's ask*. Aici urmează *don't we*."
+    }
    },
    {
     "id": "e3z-6",
@@ -46010,7 +48992,10 @@ window.BANK = {
      "a investiga"
     ],
     "a": 0,
-    "e": "After."
+    "e": "*Look after* = a avea grijă de.",
+    "g": {
+     "1": "A căuta e *look for*. *After* schimbă sensul."
+    }
    }
   ],
   "unit": "engleza-7-u3"
@@ -46063,7 +49048,10 @@ window.BANK = {
      "mai târziu"
     ],
     "a": 0,
-    "e": "No chance."
+    "e": "*No chance* = nici gând.",
+    "g": {
+     "1": "*Chance* pare ceva bun, dar *no* îl neagă."
+    }
    },
    {
     "id": "e1j-m4",
@@ -46078,7 +49066,10 @@ window.BANK = {
      "plec"
     ],
     "a": 0,
-    "e": "Never mind."
+    "e": "*Never mind* = nu contează.",
+    "g": {
+     "1": "*Mind* poate însemna a te supăra, dar *never* îl neagă."
+    }
    },
    {
     "id": "e1j-m5",
@@ -46093,7 +49084,7 @@ window.BANK = {
      "mai târziu"
     ],
     "a": 0,
-    "e": "Absolutely."
+    "e": "*Absolutely!* = absolut!"
    },
    {
     "id": "e1j-m6",
@@ -46108,7 +49099,7 @@ window.BANK = {
      "atât de greu"
     ],
     "a": 0,
-    "e": "Fun."
+    "e": "*It was such good fun* = a fost atât de distractiv."
    },
    {
     "id": "e1j-1",
@@ -46235,7 +49226,10 @@ window.BANK = {
      "a renunța"
     ],
     "a": 0,
-    "e": "Try."
+    "e": "*Try* = a încerca.",
+    "g": {
+     "3": "A renunța e *give up*. *Try* e opusul."
+    }
    },
    {
     "id": "e2b-m2",
@@ -46250,7 +49244,7 @@ window.BANK = {
      "a striga"
     ],
     "a": 0,
-    "e": "Keep going."
+    "e": "*Keep going* = a continua."
    },
    {
     "id": "e2b-m3",
@@ -46360,7 +49354,7 @@ window.BANK = {
      "un nume"
     ],
     "a": 0,
-    "e": "Părere."
+    "e": "*I agree because Derek kept going* e o părere cu motiv."
    },
    {
     "id": "e2b-4",
@@ -46375,7 +49369,7 @@ window.BANK = {
      "culoare"
     ],
     "a": 0,
-    "e": "Important."
+    "e": "*It's important to …* exprimă importanță."
    },
    {
     "id": "e2b-5",
@@ -46384,7 +49378,8 @@ window.BANK = {
     "t": "tf",
     "q": "Orice continuare e bună, chiar dacă te doare foarte tare.",
     "a": false,
-    "e": "Îngrijirea contează."
+    "e": "Să continui e bine, dar nu cu prețul sănătății.",
+    "g": "Curajul nu înseamnă să te rănești. Uneori continui altă dată."
    },
    {
     "id": "e2b-6",
@@ -46399,7 +49394,7 @@ window.BANK = {
      "a pierde"
     ],
     "a": 0,
-    "e": "Finish."
+    "e": "*Finish* = a termina."
    },
    {
     "id": "e2b-7",
@@ -46414,7 +49409,10 @@ window.BANK = {
      "a sări"
     ],
     "a": 0,
-    "e": "Fail."
+    "e": "*Fail* = a eșua.",
+    "g": {
+     "1": "A reuși e *succeed*. *Fail* e opusul."
+    }
    }
   ],
   "unit": "engleza-7-u2"
@@ -46437,7 +49435,10 @@ window.BANK = {
      "but"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*Unless* = if … not.",
+    "g": {
+     "1": "*If* e doar jumătate. *Unless* are și o negație în el."
+    }
    },
    {
     "id": "e8i-m2",
@@ -46452,7 +49453,10 @@ window.BANK = {
      "-ing"
     ],
     "a": 0,
-    "e": "Present."
+    "e": "Ca după *if*, se pune prezentul: *unless it stops raining*.",
+    "g": {
+     "1": "*Will* stă în cealaltă parte. După *unless*, ca după *if*, vine prezentul."
+    }
    },
    {
     "id": "e8i-m3",
@@ -46467,7 +49471,10 @@ window.BANK = {
      "Because"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*Unless you hurry, you'll miss the bus.*",
+    "g": {
+     "1": "*If not* nu stă înaintea lui *you*. Există un singur cuvânt pentru „dacă nu”."
+    }
    },
    {
     "id": "e8i-m4",
@@ -46482,7 +49489,10 @@ window.BANK = {
      "does"
     ],
     "a": 0,
-    "e": "Will."
+    "e": "*Unless we recycle, the environment will suffer.*",
+    "g": {
+     "1": "*Would* e pentru situații imaginare. *Recycle*, la prezent, arată o condiție reală."
+    }
    },
    {
     "id": "e8i-m5",
@@ -46497,7 +49507,7 @@ window.BANK = {
      "unless you studying"
     ],
     "a": 0,
-    "e": "Fără not."
+    "e": "*Unless* conține deja negația („dacă nu”), deci verbul de după el e afirmativ."
    },
    {
     "id": "e8i-m6",
@@ -46506,7 +49516,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Unless” se poate folosi cu „not”.",
     "a": false,
-    "e": "Are deja sens negativ."
+    "e": "*Unless* = *if … not*. Ori unul, ori celălalt: *unless you hurry* sau *if you don't hurry*.",
+    "g": "*Unless* înseamnă „dacă nu”. Cu încă o negație, sensul se întoarce."
    },
    {
     "id": "e8i-1",
@@ -46547,7 +49558,10 @@ window.BANK = {
      "as"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*We won't go unless it stops raining.*",
+    "g": {
+     "1": "*If not* nu stă înaintea lui *it*. Există un singur cuvânt pentru „dacă nu”."
+    }
    },
    {
     "id": "e8i-3",
@@ -46562,7 +49576,10 @@ window.BANK = {
      "than"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*They won't pass the exam unless they study hard.*",
+    "g": {
+     "1": "Cu *if* ar ieși „nu vor trece dacă învață”. Sensul e invers."
+    }
    },
    {
     "id": "e8i-4",
@@ -46577,7 +49594,11 @@ window.BANK = {
      "when not"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*Unless* conține deja negația („dacă nu”), deci verbul de după el e afirmativ.",
+    "g": {
+     "1": "*Unless* conține deja negația. *Don't* e în plus.",
+     "2": "Ai pierdut negația. Sensul s-a întors."
+    }
    },
    {
     "id": "e8i-5",
@@ -46592,7 +49613,10 @@ window.BANK = {
      "helped"
     ],
     "a": 0,
-    "e": "Won't help."
+    "e": "*She won't help him unless he asks nicely.*",
+    "g": {
+     "1": "Citește cu „dacă nu”: „dacă nu cere frumos…”. Îl ajută?"
+    }
    },
    {
     "id": "e8i-6",
@@ -46601,7 +49625,8 @@ window.BANK = {
     "t": "tf",
     "q": "Unless și if se folosesc împreună.",
     "a": false,
-    "e": "Nu."
+    "e": "*Unless* = *if … not*. Ori unul, ori celălalt: *unless you hurry* sau *if you don't hurry*.",
+    "g": "*Unless* înlocuiește *if … not*. Amândouă deodată spun de două ori același lucru."
    },
    {
     "id": "e8i-7",
@@ -46616,7 +49641,10 @@ window.BANK = {
      "be"
     ],
     "a": 0,
-    "e": "Present."
+    "e": "*Unless the weather is bad, we'll go to the beach.*",
+    "g": {
+     "1": "*Will* stă în cealaltă parte. După *unless* vine prezentul."
+    }
    },
    {
     "id": "e8i-8",
@@ -46631,7 +49659,10 @@ window.BANK = {
      "since"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*Won't she miss the train unless she leaves now?*",
+    "g": {
+     "1": "Cu *if* ar ieși că pierde trenul dacă pleacă. Sensul e invers."
+    }
    }
   ],
   "unit": "engleza-7-u8"
@@ -46654,7 +49685,10 @@ window.BANK = {
      "a-și aminti"
     ],
     "a": 0,
-    "e": "Guess = ghicești."
+    "e": "Guess = ghicești.",
+    "g": {
+     "3": "A-și aminti e *remember*. Când ghicești, nu știi sigur."
+    }
    },
    {
     "id": "e4f-m2",
@@ -46669,7 +49703,10 @@ window.BANK = {
      "a se întreba"
     ],
     "a": 0,
-    "e": "Realise = a-ți da seama."
+    "e": "Realise = a-ți da seama.",
+    "g": {
+     "1": "A ghici e *guess*. *Realise* e momentul „Aha!”."
+    }
    },
    {
     "id": "e4f-m3",
@@ -46684,7 +49721,7 @@ window.BANK = {
      "at"
     ],
     "a": 0,
-    "e": "Wonder if…"
+    "e": "*I wonder if it will rain.*"
    },
    {
     "id": "e4f-m4",
@@ -46699,7 +49736,10 @@ window.BANK = {
      "of"
     ],
     "a": 1,
-    "e": "Believe in."
+    "e": "*Do you believe in ghosts?*",
+    "g": {
+     "0": "În română crezi „în” ceva. Și engleza folosește același cuvânt, nu *on*."
+    }
    },
    {
     "id": "e4f-m5",
@@ -46708,7 +49748,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Realise” are același sens cu „a realiza” din română („a duce la îndeplinire”).",
     "a": false,
-    "e": "Realise = a-ți da seama."
+    "e": "Realise = a-ți da seama.",
+    "g": "E un prieten fals. „A realiza un proiect” e *carry out* sau *achieve*."
    },
    {
     "id": "e4f-m6",
@@ -46723,7 +49764,10 @@ window.BANK = {
      "imagine"
     ],
     "a": 0,
-    "e": "Remember = a-ți aminti."
+    "e": "Remember = a-ți aminti.",
+    "g": {
+     "2": "*Guess* înseamnă să ghicească. El trebuie să-și aducă aminte."
+    }
    },
    {
     "id": "e4f-1",
@@ -46764,7 +49808,10 @@ window.BANK = {
      "for"
     ],
     "a": 0,
-    "e": "Concentrate on."
+    "e": "*Concentrate on your homework.*",
+    "g": {
+     "1": "În română te concentrezi „la” ceva. *In* nu se potrivește aici."
+    }
    },
    {
     "id": "e4f-3",
@@ -46788,7 +49835,10 @@ window.BANK = {
      "I wonder when time."
     ],
     "a": 0,
-    "e": "Ordine afirmativă după wonder."
+    "e": "Ordine afirmativă după wonder.",
+    "g": {
+     "1": "Pare întrebare, dar nu e: după *I wonder* ordinea rămâne ca într-o afirmație."
+    }
    },
    {
     "id": "e4f-5",
@@ -46803,7 +49853,10 @@ window.BANK = {
      "imagine"
     ],
     "a": 0,
-    "e": "Suppose = presupun."
+    "e": "*I suppose you are right.* Suppose = presupun.",
+    "g": {
+     "2": "*Wonder* înseamnă că te întrebi. Aici ești destul de sigur."
+    }
    },
    {
     "id": "e4f-6",
@@ -46827,7 +49880,8 @@ window.BANK = {
     "t": "tf",
     "q": "„I believe you” și „I believe in you” înseamnă același lucru.",
     "a": false,
-    "e": "Te cred / am încredere în tine."
+    "e": "Te cred / am încredere în tine.",
+    "g": "*In* schimbă sensul: una e despre ce ai spus, cealaltă despre tine ca om."
    },
    {
     "id": "e4f-8",
@@ -46904,7 +49958,11 @@ window.BANK = {
      "had"
     ],
     "a": 0,
-    "e": "Should + verb."
+    "e": "*You should close the window.* Should + verb.",
+    "g": {
+     "1": "În română spui „ar trebui să închizi”. După *should* nu se pune *to*.",
+     "2": "*Ought* are nevoie de *to*."
+    }
    },
    {
     "id": "e5k-m5",
@@ -46919,7 +49977,7 @@ window.BANK = {
      "the carefully rules"
     ],
     "a": 0,
-    "e": "Adverb de mod: la sfârșit."
+    "e": "*Read the rules carefully.* Adverb de mod: la sfârșit."
    },
    {
     "id": "e5k-m6",
@@ -46969,7 +50027,10 @@ window.BANK = {
      "for"
     ],
     "a": 0,
-    "e": "Ought to."
+    "e": "*You ought to ask an adult.*",
+    "g": {
+     "1": "*Should* merge fără *to*, dar *ought* îl cere."
+    }
    },
    {
     "id": "e5k-3",
@@ -46984,7 +50045,12 @@ window.BANK = {
      "You should log out always."
     ],
     "a": 0,
-    "e": "Înaintea verbului principal."
+    "e": "Înaintea verbului principal.",
+    "g": {
+     "2": "*Always* a rupt expresia *log out*. Locul lui e mai în față.",
+     "1": "*Always* nu începe propoziția. Locul lui e lângă verb.",
+     "3": "Adverbele ca *always* nu stau la sfârșit. Locul lui e lângă verb."
+    }
    },
    {
     "id": "e5k-4",
@@ -46999,7 +50065,11 @@ window.BANK = {
      "Ask them politely to somewhere go else."
     ],
     "a": 0,
-    "e": "Adverbul de mod, la sfârșit."
+    "e": "Adverbul de mod, la sfârșit.",
+    "g": {
+     "2": "*Politely* a intrat între *ask* și *them*. Acolo nu se pune nimic.",
+     "1": "Nu e greșit de tot, dar așa pare că se cere altceva. În lecție, *politely* stă la sfârșit."
+    }
    },
    {
     "id": "e5k-5",
@@ -47008,7 +50078,8 @@ window.BANK = {
     "t": "tf",
     "q": "„You should to log out.” este corectă.",
     "a": false,
-    "e": "Should + verb fără to."
+    "e": "Should + verb fără to.",
+    "g": "În română spui „ar trebui să exersezi”. După *should* nu se pune *to*."
    },
    {
     "id": "e5k-6",
@@ -47053,7 +50124,11 @@ window.BANK = {
      "an advise"
     ],
     "a": 0,
-    "e": "Advice (cu c) e substantivul; advise (cu s) e verbul."
+    "e": "Advice (cu c) e substantivul; advise (cu s) e verbul.",
+    "g": {
+     "1": "Cu *s* e verbul: a sfătui. Substantivul are altă literă.",
+     "2": "În română spui „sfaturi”, dar *advice* nu are plural."
+    }
    },
    {
     "id": "e5k-10",
@@ -47068,7 +50143,10 @@ window.BANK = {
      "advisor"
     ],
     "a": 0,
-    "e": "Advise against = a sfătui să nu faci ceva."
+    "e": "*I'd advise against it, to be honest.* Advise against = a sfătui să nu faci ceva.",
+    "g": {
+     "1": "Cu *c* e substantivul: sfat. După *I'd* e nevoie de verb."
+    }
    },
    {
     "id": "e5k-8",
@@ -47083,7 +50161,10 @@ window.BANK = {
      "comparație"
     ],
     "a": 0,
-    "e": "Had better = ar fi mai bine să."
+    "e": "Had better = ar fi mai bine să.",
+    "g": {
+     "1": "*Had* pare trecut, dar expresia dă un sfat pentru acum."
+    }
    }
   ],
   "unit": "engleza-7-u5"
@@ -47166,7 +50247,10 @@ window.BANK = {
      "Ce părere ai?"
     ],
     "a": 0,
-    "e": "Shame."
+    "e": "*That's a shame* = Ce păcat.",
+    "g": {
+     "1": "Noroc e *Lucky you!*. *Shame* arată părere de rău."
+    }
    },
    {
     "id": "e9k-m6",
@@ -47181,7 +50265,7 @@ window.BANK = {
      "Nu ai noroc"
     ],
     "a": 0,
-    "e": "Lucky."
+    "e": "*Lucky you!* = Ce noroc ai!"
    },
    {
     "id": "e9k-1",
@@ -47231,7 +50315,10 @@ window.BANK = {
      "când ceri ceva"
     ],
     "a": 0,
-    "e": "Ușurare."
+    "e": "Ușurare.",
+    "g": {
+     "1": "*Goodness* sună bine: spui asta când un pericol a trecut."
+    }
    },
    {
     "id": "e9k-4",
@@ -47261,7 +50348,7 @@ window.BANK = {
      "o glumă"
     ],
     "a": 0,
-    "e": "Reformulare."
+    "e": "*In other words,…* introduce o reformulare."
    },
    {
     "id": "e9k-6",
@@ -47285,7 +50372,10 @@ window.BANK = {
      "dorință de plecare"
     ],
     "a": 0,
-    "e": "Acord negativ."
+    "e": "Acord negativ.",
+    "g": {
+     "1": "*Nor* pare refuz, dar *I can't wait* înseamnă „abia aștept”. Ben simte la fel."
+    }
    }
   ],
   "unit": "engleza-7-u9"
@@ -47330,6 +50420,10 @@ window.BANK = {
     "at": "somany",
     "sec": "somany",
     "t": "mcq",
+    "g": {
+     "1": "*Some* e pentru propoziții afirmative. Aici e o negație.",
+     "2": "*Isn't* e pentru singular. *Mushrooms* e plural."
+    },
     "q": "Care propoziție e corectă?",
     "o": [
      "There aren’t any mushrooms.",
@@ -47338,13 +50432,17 @@ window.BANK = {
      "There not any mushrooms."
     ],
     "a": 0,
-    "e": "În negativ: any."
+    "e": "*Mushrooms* e plural și propoziția e negativă: *aren't any*."
    },
    {
     "id": "ewc-m4",
     "at": "somany",
     "sec": "somany",
     "t": "mcq",
+    "g": {
+     "1": "*Any* merge în întrebări și negații. La cereri politicoase e alt cuvânt.",
+     "2": "*A few* cere plural. Cafeaua nu se numără."
+    },
     "q": "„I’d like ___ coffee, please.” (cerere politicoasă)",
     "o": [
      "some",
@@ -47353,7 +50451,7 @@ window.BANK = {
      "many"
     ],
     "a": 0,
-    "e": "La cereri și oferte: some."
+    "e": "*I’d like some coffee, please.* La cereri și oferte: some."
    },
    {
     "id": "ewc-m5",
@@ -47375,6 +50473,9 @@ window.BANK = {
     "at": "magazin",
     "sec": "magazin",
     "t": "mcq",
+    "g": {
+     "1": "Factura e *bill*. *Change* sunt monedele pe care le primești înapoi."
+    },
     "q": "„Here’s your change” înseamnă…",
     "o": [
      "Iată restul",
@@ -47416,6 +50517,9 @@ window.BANK = {
     "at": "final",
     "sec": "somany",
     "t": "mcq",
+    "g": {
+     "1": "*Some* e pentru propoziții afirmative. Întrebările obișnuite cer alt cuvânt."
+    },
     "q": "„Are there ___ tomatoes?”",
     "o": [
      "any",
@@ -47424,13 +50528,17 @@ window.BANK = {
      "an"
     ],
     "a": 0,
-    "e": "Întrebare: any."
+    "e": "*Are there any tomatoes?* Întrebare: any."
    },
    {
     "id": "ewc-3",
     "at": "final",
     "sec": "somany",
     "t": "mcq",
+    "g": {
+     "1": "*Any* merge în întrebări și negații. Aici propoziția e afirmativă.",
+     "2": "*Many* cere plural. Iaurtul nu se numără."
+    },
     "q": "„There’s ___ yoghurt in the fridge.” (afirmativ)",
     "o": [
      "some",
@@ -47439,13 +50547,17 @@ window.BANK = {
      "a few"
     ],
     "a": 0,
-    "e": "Afirmativ: some."
+    "e": "*There’s some yoghurt in the fridge.* Afirmativ: some."
    },
    {
     "id": "ewc-4",
     "at": "final",
     "sec": "somany",
     "t": "mcq",
+    "g": {
+     "1": "*A* cere ceva ce poți număra. Laptele nu se numără.",
+     "3": "*Many* cere plural. Laptele nu se numără."
+    },
     "q": "„Is there ___ milk in the fridge?”",
     "o": [
      "any",
@@ -47454,13 +50566,16 @@ window.BANK = {
      "many"
     ],
     "a": 0,
-    "e": "Întrebare + substantiv nenumărabil: any."
+    "e": "*Is there any milk in the fridge?* Întrebare + substantiv nenumărabil: any."
    },
    {
     "id": "ewc-5",
     "at": "final",
     "sec": "magazin",
     "t": "mcq",
+    "g": {
+     "1": "*Many* e pentru lucruri pe care le numeri. Prețul se întreabă cu alt cuvânt."
+    },
     "q": "Cum întrebi „Cât costă?”",
     "o": [
      "How much is that?",
@@ -47508,6 +50623,9 @@ window.BANK = {
     "at": "verbe",
     "sec": "verbe",
     "t": "mcq",
+    "g": {
+     "1": "*Seen* e a treia formă și stă după *have*. Trecutul e a doua."
+    },
     "q": "Trecutul lui „see” este…",
     "o": [
      "saw",
@@ -47523,6 +50641,9 @@ window.BANK = {
     "at": "verbe",
     "sec": "verbe",
     "t": "mcq",
+    "g": {
+     "1": "Verbul e neregulat, deci nu primește *-ed*."
+    },
     "q": "Trecutul lui „think” este…",
     "o": [
      "thought",
@@ -47538,6 +50659,10 @@ window.BANK = {
     "at": "dialog",
     "sec": "dialog",
     "t": "mcq",
+    "g": {
+     "1": "În răspunsul scurt nu repeți verbul, ci auxiliarul din întrebare.",
+     "2": "*Do* e la prezent. Întrebarea începe cu *Did*."
+    },
     "q": "„Did you say anything to him?” – răspuns scurt afirmativ:",
     "o": [
      "Yes, I did.",
@@ -47624,6 +50749,11 @@ window.BANK = {
     "at": "final",
     "sec": "verbe",
     "t": "mcq",
+    "g": {
+     "1": "Verbul e neregulat, deci nu primește *-ed*.",
+     "2": "*Eaten* e a treia formă și stă după *have*.",
+     "3": "*Yesterday* cere trecutul, iar *eat* e la prezent."
+    },
     "q": "Care trecut e corect?",
     "o": [
      "I ate a pizza.",
@@ -47639,6 +50769,9 @@ window.BANK = {
     "at": "final",
     "sec": "verbe",
     "t": "mcq",
+    "g": {
+     "1": "Așa se citește la prezent. La trecut sună ca o culoare."
+    },
     "q": "„Read” la trecut se scrie la fel, dar se pronunță…",
     "o": [
      "/red/",
@@ -47654,6 +50787,9 @@ window.BANK = {
     "at": "final",
     "sec": "dialog",
     "t": "mcq",
+    "g": {
+     "1": "*Did* arată deja trecutul. Verbul rămâne la forma de bază."
+    },
     "q": "Întrebare corectă la trecut:",
     "o": [
      "Did you meet him?",
@@ -47669,6 +50805,9 @@ window.BANK = {
     "at": "final",
     "sec": "dialog",
     "t": "mcq",
+    "g": {
+     "1": "Trecutul apare de două ori. După *did* sau *didn't*, verbul rămâne simplu."
+    },
     "q": "Negativ corect:",
     "o": [
      "She didn’t see the film.",
@@ -47746,6 +50885,9 @@ window.BANK = {
     "at": "intrebari",
     "sec": "intrebari",
     "t": "mcq",
+    "g": {
+     "1": "Ai schimbat perechea. *Are you doing* e chiar acum, *do you do* e în general."
+    },
     "q": "„What do you do?” întreabă despre…",
     "o": [
      "ce meserie / ocupație ai",
@@ -47761,6 +50903,9 @@ window.BANK = {
     "at": "intrebari",
     "sec": "intrebari",
     "t": "mcq",
+    "g": {
+     "1": "Ai schimbat perechea. *Are you doing* e chiar acum, *do you do* e în general."
+    },
     "q": "„What are you doing?” se referă la…",
     "o": [
      "ce faci chiar acum",
@@ -47832,6 +50977,10 @@ window.BANK = {
     "at": "final",
     "sec": "intrebari",
     "t": "mcq",
+    "g": {
+     "2": "*Like* e verb obișnuit. Întrebarea se face cu *do*, nu cu *be*.",
+     "1": "*Does* merge cu *he*, *she*, *it*. Subiectul e *you*."
+    },
     "q": "„___ you like studying English?” (întrebare cu răspuns Yes/No)",
     "o": [
      "Do",
@@ -47840,13 +50989,17 @@ window.BANK = {
      "Is"
     ],
     "a": 0,
-    "e": "Present simple cu you: Do you…?"
+    "e": "*Do you like studying English?* Present simple cu you: Do you…?"
    },
    {
     "id": "ewa-3",
     "at": "final",
     "sec": "intrebari",
     "t": "mcq",
+    "g": {
+     "1": "Nu urmează niciun verb. „De unde ești” cere *be*.",
+     "3": "*Is* merge cu *he*, *she*, *it*. Subiectul e *you*."
+    },
     "q": "„Where ___ you from?”",
     "o": [
      "are",
@@ -47855,13 +51008,17 @@ window.BANK = {
      "is"
     ],
     "a": 0,
-    "e": "Where are you from? – verbul to be."
+    "e": "*Where are you from?* Întrebarea se face cu verbul *to be*."
    },
    {
     "id": "ewa-4",
     "at": "final",
     "sec": "intrebari",
     "t": "mcq",
+    "g": {
+     "1": "Întrebarea începe cu *Are*, deci răspunsul nu folosește *do*.",
+     "3": "*Amn't* nu se folosește. Se spune *I'm not*."
+    },
     "q": "„Are you 14?” – răspuns scurt corect, dacă ai 13 ani:",
     "o": [
      "No, I’m 13.",
@@ -47900,7 +51057,7 @@ window.BANK = {
      "grandma"
     ],
     "a": 0,
-    "e": "Husband (soț) and wife (soție)."
+    "e": "*Husband* = soț, *wife* = soție."
    },
    {
     "id": "ewa-7",
@@ -47916,6 +51073,7 @@ window.BANK = {
     "at": "final",
     "sec": "familie",
     "t": "tf",
+    "g": "În română ai „văr” și „verișoară”. Engleza are un singur cuvânt.",
     "q": "„Cousin” se folosește doar pentru băieți.",
     "a": false,
     "e": "Cousin = văr / verișoară, pentru ambele."
@@ -47963,6 +51121,10 @@ window.BANK = {
     "at": "prepozitii",
     "sec": "prepozitii",
     "t": "mcq",
+    "g": {
+     "1": "*On* merge cu zilele. Aici e o oră.",
+     "2": "*In* merge cu luni și ani. Aici e o oră."
+    },
     "q": "„We have lessons ___ ten o’clock.”",
     "o": [
      "at",
@@ -47971,13 +51133,17 @@ window.BANK = {
      "of"
     ],
     "a": 0,
-    "e": "At + oră."
+    "e": "*We have lessons at ten o’clock.* At + oră."
    },
    {
     "id": "ewd-m4",
     "at": "prepozitii",
     "sec": "prepozitii",
     "t": "mcq",
+    "g": {
+     "1": "*On* merge cu zilele: *on 5 June*. Aici e doar luna.",
+     "2": "*At* merge cu ora. Aici e o lună."
+    },
     "q": "„My birthday is ___ June.”",
     "o": [
      "in",
@@ -47986,7 +51152,7 @@ window.BANK = {
      "to"
     ],
     "a": 0,
-    "e": "In + lună."
+    "e": "*My birthday is in June.* In + lună."
    },
    {
     "id": "ewd-m5",
@@ -48049,6 +51215,9 @@ window.BANK = {
     "at": "final",
     "sec": "prepozitii",
     "t": "mcq",
+    "g": {
+     "3": "*By* merge cu vehicule: *by bus*. Pentru „pe jos” e altă prepoziție."
+    },
     "q": "„I go to school ___ foot.” (pe jos)",
     "o": [
      "on",
@@ -48057,13 +51226,16 @@ window.BANK = {
      "by"
     ],
     "a": 0,
-    "e": "On foot = pe jos."
+    "e": "*I go to school on foot.* On foot = pe jos."
    },
    {
     "id": "ewd-3",
     "at": "final",
     "sec": "prepozitii",
     "t": "mcq",
+    "g": {
+     "1": "În română poți spune „plin cu oameni”. *Full* cere altă prepoziție."
+    },
     "q": "„The room was full ___ people.”",
     "o": [
      "of",
@@ -48072,13 +51244,17 @@ window.BANK = {
      "in"
     ],
     "a": 0,
-    "e": "Full of."
+    "e": "*The room was full of people.*"
    },
    {
     "id": "ewd-4",
     "at": "final",
     "sec": "prepozitii",
     "t": "mcq",
+    "g": {
+     "1": "*At* merge cu ora. Sâmbătă e o zi.",
+     "2": "*In* merge cu luni și ani. Sâmbătă e o zi."
+    },
     "q": "„See you ___ Saturday!”",
     "o": [
      "on",
@@ -48087,13 +51263,16 @@ window.BANK = {
      "by"
     ],
     "a": 0,
-    "e": "On + zi."
+    "e": "*See you on Saturday!*"
    },
    {
     "id": "ewd-5",
     "at": "final",
     "sec": "prepozitii",
     "t": "mcq",
+    "g": {
+     "1": "*Between* înseamnă între doi. Aici e doar lângă tine."
+    },
     "q": "„She sat ___ me at the restaurant.” (lângă)",
     "o": [
      "next to",
@@ -48102,13 +51281,17 @@ window.BANK = {
      "through"
     ],
     "a": 0,
-    "e": "Next to = lângă."
+    "e": "*She sat next to me at the restaurant.* Next to = lângă."
    },
    {
     "id": "ewd-6",
     "at": "final",
     "sec": "timp",
     "t": "mcq",
+    "g": {
+     "1": "*Did* arată deja trecutul. Verbul rămâne la forma de bază.",
+     "2": "Lipsește auxiliarul. Întrebarea la trecut se face cu *did*."
+    },
     "q": "Care propoziție e corectă?",
     "o": [
      "Where did you go last weekend?",
@@ -48141,6 +51324,9 @@ window.BANK = {
     "at": "recap",
     "sec": "recap",
     "t": "mcq",
+    "g": {
+     "1": "*Do* apare la present simple. *-ing* cere *be*."
+    },
     "q": "Present continuous se formează cu…",
     "o": [
      "be + verb-ing",
@@ -48156,6 +51342,9 @@ window.BANK = {
     "at": "recap",
     "sec": "recap",
     "t": "mcq",
+    "g": {
+     "1": "Verbul e neregulat, deci nu primește *-ed*."
+    },
     "q": "Trecutul lui „run” este…",
     "o": [
      "ran",
@@ -48171,6 +51360,9 @@ window.BANK = {
     "at": "recap",
     "sec": "recap",
     "t": "mcq",
+    "g": {
+     "1": "*Did* arată deja trecutul. Verbul nu-l mai repetă."
+    },
     "q": "După „did” verbul este la…",
     "o": [
      "forma de bază",
@@ -48179,7 +51371,7 @@ window.BANK = {
      "persoana a III-a"
     ],
     "a": 0,
-    "e": "Did you go? (nu went)."
+    "e": "*Did you go?* Trecutul e deja în *did*."
    },
    {
     "id": "ewz-m4",
@@ -48201,6 +51393,9 @@ window.BANK = {
     "at": "recap",
     "sec": "recap",
     "t": "mcq",
+    "g": {
+     "1": "*Some* e pentru propoziții afirmative. Aici e o negație."
+    },
     "q": "„There aren’t ___ olives.”",
     "o": [
      "any",
@@ -48209,13 +51404,17 @@ window.BANK = {
      "an"
     ],
     "a": 0,
-    "e": "Negativ: any."
+    "e": "*There aren’t any olives.* Negativ: any."
    },
    {
     "id": "ewz-m6",
     "at": "recap",
     "sec": "recap",
     "t": "mcq",
+    "g": {
+     "1": "*At* merge cu ora. Luni e o zi.",
+     "2": "*In* merge cu luni și ani. *Monday* e o zi."
+    },
     "q": "„My birthday is ___ Monday.”",
     "o": [
      "on",
@@ -48224,7 +51423,7 @@ window.BANK = {
      "by"
     ],
     "a": 0,
-    "e": "On + zi."
+    "e": "*My birthday is on Monday.*"
    },
    {
     "id": "ewz-1",
@@ -48257,6 +51456,10 @@ window.BANK = {
     "at": "final",
     "sec": "recap",
     "t": "mcq",
+    "g": {
+     "1": "*Seen* e a treia formă și stă după *have*. Trecutul e a doua.",
+     "3": "Trecutul apare de două ori. După *did* sau *didn't*, verbul rămâne simplu."
+    },
     "q": "Care propoziție e corectă?",
     "o": [
      "I saw her last week.",
@@ -48272,6 +51475,9 @@ window.BANK = {
     "at": "final",
     "sec": "recap",
     "t": "mcq",
+    "g": {
+     "1": "*Did* arată deja trecutul. Verbul rămâne la forma de bază."
+    },
     "q": "„Did you ___ him yesterday?”",
     "o": [
      "meet",
@@ -48280,7 +51486,7 @@ window.BANK = {
      "meets"
     ],
     "a": 0,
-    "e": "Did + forma de bază."
+    "e": "*Did you meet him yesterday?* Did + forma de bază."
    },
    {
     "id": "ewz-4",
@@ -48302,6 +51508,9 @@ window.BANK = {
     "at": "final",
     "sec": "recap",
     "t": "mcq",
+    "g": {
+     "1": "*Any* merge în întrebări și negații. La cereri politicoase e alt cuvânt."
+    },
     "q": "„I’d like ___ cheese, please.”",
     "o": [
      "some",
@@ -48310,13 +51519,16 @@ window.BANK = {
      "many"
     ],
     "a": 0,
-    "e": "Cerere: some."
+    "e": "*I’d like some cheese, please.* Cerere: some."
    },
    {
     "id": "ewz-6",
     "at": "final",
     "sec": "recap",
     "t": "mcq",
+    "g": {
+     "1": "*At* merge cu ora sau locul. „Pe jos” are altă prepoziție."
+    },
     "q": "„We go home ___ foot.”",
     "o": [
      "on",
@@ -48325,7 +51537,7 @@ window.BANK = {
      "to"
     ],
     "a": 0,
-    "e": "On foot."
+    "e": "*We go home on foot.*"
    },
    {
     "id": "ewz-7",
@@ -48341,6 +51553,7 @@ window.BANK = {
     "at": "final",
     "sec": "recap",
     "t": "tf",
+    "g": "Unchiul e *uncle*. *Cousin* e copilul lui.",
     "q": "„Cousin” înseamnă „unchi”.",
     "a": false,
     "e": "Cousin = văr, verișoară."
@@ -48366,7 +51579,10 @@ window.BANK = {
      "jos"
     ],
     "a": 0,
-    "e": "Outdoors."
+    "e": "*Outdoors* = afară.",
+    "g": {
+     "1": "Înăuntru e *indoors*. *Out* înseamnă afară."
+    }
    },
    {
     "id": "e10j-m2",
@@ -48381,7 +51597,7 @@ window.BANK = {
      "a mânca"
     ],
     "a": 0,
-    "e": "Chatting."
+    "e": "*Chatting with a friend* = a sta de vorbă cu un prieten."
    },
    {
     "id": "e10j-m3",
@@ -48396,7 +51612,7 @@ window.BANK = {
      "poveste"
     ],
     "a": 0,
-    "e": "Sleep."
+    "e": "*Sleep* = somn."
    },
    {
     "id": "e10j-m4",
@@ -48411,7 +51627,7 @@ window.BANK = {
      "mers"
     ],
     "a": 0,
-    "e": "Shopping."
+    "e": "*Shopping* = cumpărături."
    },
    {
     "id": "e10j-m5",
@@ -48426,7 +51642,11 @@ window.BANK = {
      "forgets"
     ],
     "a": 0,
-    "e": "Forget."
+    "e": "*It helps me forget my problems.*",
+    "g": {
+     "1": "După *help me* nu merge *-ing*. Verbul rămâne simplu.",
+     "3": "*-s* apare deja la *helps*. Al doilea verb rămâne simplu."
+    }
    },
    {
     "id": "e10j-m6",
@@ -48476,7 +51696,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tuturor le prinde bine același lucru.",
     "a": false,
-    "e": "Fiecare e altfel."
+    "e": "Fiecare e altfel.",
+    "g": "Unul aleargă, altul citește. Nu există o rețetă pentru toți."
    },
    {
     "id": "e10j-3",
@@ -48530,7 +51751,7 @@ window.BANK = {
      "mă obosește"
     ],
     "a": 0,
-    "e": "Clearly."
+    "e": "*Help me see things more clearly* = mă ajută să văd mai clar."
    },
    {
     "id": "e10j-7",
@@ -48545,7 +51766,7 @@ window.BANK = {
      "a dormi"
     ],
     "a": 0,
-    "e": "Family."
+    "e": "*Talking with family* = a vorbi cu familia."
    }
   ],
   "unit": "engleza-7-u10"
@@ -48568,7 +51789,10 @@ window.BANK = {
      "but"
     ],
     "a": 0,
-    "e": "When."
+    "e": "*When* arată că se va întâmpla sigur: *When I get home, I'll phone you.*",
+    "g": {
+     "1": "*If* lasă loc de îndoială. Pentru ceva sigur e alt cuvânt."
+    }
    },
    {
     "id": "e7i-m2",
@@ -48583,7 +51807,10 @@ window.BANK = {
      "l-am văzut"
     ],
     "a": 0,
-    "e": "Posibil."
+    "e": "*If* lasă loc de îndoială: poate îl întâlnești, poate nu.",
+    "g": {
+     "1": "„Sigur” ar fi *when I see Martin*. *If* înseamnă că poate nu."
+    }
    },
    {
     "id": "e7i-m3",
@@ -48598,7 +51825,10 @@ window.BANK = {
      "pentru că"
     ],
     "a": 0,
-    "e": "If … not."
+    "e": "*Unless* = dacă nu.",
+    "g": {
+     "1": "*If* e doar jumătate. *Unless* are și o negație în el."
+    }
    },
    {
     "id": "e7i-m4",
@@ -48613,7 +51843,10 @@ window.BANK = {
      "so"
     ],
     "a": 0,
-    "e": "Unless."
+    "e": "*We won't go for a walk unless it stops raining.*",
+    "g": {
+     "1": "Cu *if* ar ieși „nu mergem dacă se oprește ploaia”. Sensul e invers."
+    }
    },
    {
     "id": "e7i-m5",
@@ -48628,7 +51861,10 @@ window.BANK = {
      "do"
     ],
     "a": 0,
-    "e": "Might = poate."
+    "e": "*I might not go to school tomorrow. I'm not sure.* Might = poate.",
+    "g": {
+     "1": "*Will not* e sigur. *I'm not sure* cere ceva mai nesigur."
+    }
    },
    {
     "id": "e7i-m6",
@@ -48643,7 +51879,7 @@ window.BANK = {
      "if don't"
     ],
     "a": 0,
-    "e": "Unless + afirmativ."
+    "e": "*Unless* conține deja negația („dacă nu”), deci verbul de după el e afirmativ."
    },
    {
     "id": "e7i-1",
@@ -48684,7 +51920,10 @@ window.BANK = {
      "But"
     ],
     "a": 0,
-    "e": "When."
+    "e": "*When I get home, I'll phone you.*",
+    "g": {
+     "1": "*If* ar însemna că poate nu ajungi. Aici ajungi sigur."
+    }
    },
    {
     "id": "e7i-3",
@@ -48699,7 +51938,10 @@ window.BANK = {
      "than"
     ],
     "a": 0,
-    "e": "If = posibil."
+    "e": "*I'll be very happy if my team wins.* If = posibil.",
+    "g": {
+     "1": "*When* ar însemna că sigur câștigă. La un meci nu știi."
+    }
    },
    {
     "id": "e7i-4",
@@ -48714,7 +51956,10 @@ window.BANK = {
      "în -ing"
     ],
     "a": 0,
-    "e": "Prezent."
+    "e": "Ca după *if*, se pune prezentul: *unless it stops raining*.",
+    "g": {
+     "1": "*Will* stă în cealaltă parte. După *unless* vine prezentul."
+    }
    },
    {
     "id": "e7i-5",
@@ -48723,7 +51968,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Unless you don't help me” este corectă.",
     "a": false,
-    "e": "Unless are sens negativ."
+    "e": "*Unless* conține deja negația („dacă nu”), deci verbul de după el e afirmativ.",
+    "g": "*Unless* înseamnă „dacă nu”. Cu încă o negație, sensul se întoarce."
    },
    {
     "id": "e7i-6",
@@ -48738,7 +51984,10 @@ window.BANK = {
      "than"
     ],
     "a": 0,
-    "e": "When = sigur, după ce termini."
+    "e": "*You can watch TV when you finish your homework, and not before.* When = sigur, după ce termini.",
+    "g": {
+     "2": "*Unless* ar însemna „dacă nu termini”. Sensul e invers."
+    }
    },
    {
     "id": "e7i-7",
@@ -48753,7 +52002,10 @@ window.BANK = {
      "Than"
     ],
     "a": 0,
-    "e": "Posibil."
+    "e": "*If there's a good film on, I'll go.*",
+    "g": {
+     "1": "*When* ar însemna că sigur e un film bun. Aici doar e posibil."
+    }
    },
    {
     "id": "e7i-8",
@@ -48785,7 +52037,10 @@ window.BANK = {
      "not will"
     ],
     "a": 0,
-    "e": "Will not = won't."
+    "e": "Will not = won't.",
+    "g": {
+     "1": "*Willn't* pare logic, dar forma scurtă e neregulată."
+    }
    },
    {
     "id": "e7c-m2",
@@ -48800,7 +52055,11 @@ window.BANK = {
      "Do"
     ],
     "a": 0,
-    "e": "Will she come?"
+    "e": "*Will she come?*",
+    "g": {
+     "1": "*Does she come* întreabă despre un obicei. Aici e viitorul.",
+     "2": "*Is* cere *-ing*. Aici urmează verbul simplu."
+    }
    },
    {
     "id": "e7c-m3",
@@ -48815,7 +52074,10 @@ window.BANK = {
      "don't"
     ],
     "a": 0,
-    "e": "'ll = will."
+    "e": "*You'll be fine.* 'll = will.",
+    "g": {
+     "1": "*Won't* i-ar spune că nu va fi bine. Tu îl încurajezi."
+    }
    },
    {
     "id": "e7c-m4",
@@ -48824,7 +52086,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „will” verbul primește „to”.",
     "a": false,
-    "e": "Fără to."
+    "e": "*Will* e verb modal: *She will come*, nu *will to come*.",
+    "g": "În română spui „o să merg”. După *will* nu se pune *to*."
    },
    {
     "id": "e7c-m5",
@@ -48839,7 +52102,7 @@ window.BANK = {
      "do"
     ],
     "a": 0,
-    "e": "Sens negativ."
+    "e": "*I'm sure I won't get the answers right.* Sens negativ."
    },
    {
     "id": "e7c-m6",
@@ -48854,7 +52117,11 @@ window.BANK = {
      "heir"
     ],
     "a": 0,
-    "e": "Hair; la hour/honest nu se aude."
+    "e": "Hair; la hour/honest nu se aude.",
+    "g": {
+     "1": "Aici *h* nu se aude: cuvântul începe direct cu vocala.",
+     "2": "Aici *h* nu se aude: cuvântul începe direct cu vocala."
+    }
    },
    {
     "id": "e7c-1",
@@ -48895,7 +52162,10 @@ window.BANK = {
      "Yes, it do."
     ],
     "a": 0,
-    "e": "Yes, it will."
+    "e": "Răspunsul scurt repetă auxiliarul din întrebare: *Will it…? Yes, it will.*",
+    "g": {
+     "1": "Verbele modale nu primesc *-s*, nici la *he* sau *it*."
+    }
    },
    {
     "id": "e7c-3",
@@ -48910,7 +52180,10 @@ window.BANK = {
      "do"
     ],
     "a": 0,
-    "e": "Predicție negativă."
+    "e": "*Our muscles won't be as strong as now.* Predicție negativă.",
+    "g": {
+     "2": "Urmează *be*, forma simplă, deci înainte stă un verb modal."
+    }
    },
    {
     "id": "e7c-4",
@@ -48919,7 +52192,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Will” se schimbă după persoană (he wills).",
     "a": false,
-    "e": "Nu se schimbă."
+    "e": "*Will* are o singură formă: *I will, he will, they will*.",
+    "g": "Verbele modale nu primesc *-s*, nici la *he* sau *it*."
    },
    {
     "id": "e7c-5",
@@ -48934,7 +52208,11 @@ window.BANK = {
      "will gives"
     ],
     "a": 0,
-    "e": "Will + give."
+    "e": "*The teacher will give you the test on Wednesday.* Will + give.",
+    "g": {
+     "1": "În română spui „o să dea”. După *will* și *won't* nu se pune *to*.",
+     "3": "După *will* verbul rămâne simplu, fără *-s*."
+    }
    },
    {
     "id": "e7c-6",
@@ -48949,7 +52227,11 @@ window.BANK = {
      "It willn't rain."
     ],
     "a": 0,
-    "e": "Won't + verb simplu."
+    "e": "*Won't* + verbul simplu: *It won't rain.*",
+    "g": {
+     "3": "*Willn't* pare logic, dar forma scurtă e neregulată.",
+     "1": "În română spui „o să dea”. După *will* și *won't* nu se pune *to*."
+    }
    },
    {
     "id": "e7c-7",
@@ -48964,7 +52246,7 @@ window.BANK = {
      "ordine"
     ],
     "a": 0,
-    "e": "Predicții."
+    "e": "O părere despre viitor se spune cu *will*: *I think it will rain.*"
    },
    {
     "id": "e7c-8",
@@ -48973,7 +52255,7 @@ window.BANK = {
     "t": "tf",
     "q": "„They'll” = „they will”.",
     "a": true,
-    "e": "Contragere."
+    "e": "*'ll* e forma scurtă a lui *will*: *They'll come.*"
    }
   ],
   "unit": "engleza-7-u7"

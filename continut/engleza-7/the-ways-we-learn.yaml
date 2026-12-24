@@ -98,16 +98,16 @@ linkuri_subsol:
 - [school-email.html, "Lecția anterioară: An email about your school routine"]
 - [teste-u4.html, "Teste recapitulative cu notă, unitatea 4"]
 intrebari:
-- {id: "e4z-m1", at: tabel, sec: tabel, t: mcq, q: "Cum se numește forma „have lived”?", o: ["present perfect", "past simple", "present simple", "future"], a: 0, e: "have / has + participiu."}
-- {id: "e4z-m2", at: tabel, sec: tabel, t: mcq, q: "Cuvântul „sheep” la plural:", o: ["sheep", "sheeps", "sheepes", "shives"], a: 0, e: "Rămâne la fel."}
-- {id: "e4z-m3", at: tabel, sec: tabel, t: tf, q: "„Advice” este numărabil în engleză.", a: false, e: "Este nenumărabil."}
-- {id: "e4z-m4", at: test, sec: test, t: mcq, q: "Cum corectezi „She have lived here for years”?", o: ["She has lived here for years.", "She haves lived…", "She lived here since years.", "She is live…"], a: 0, e: "She → has."}
+- {id: "e4z-m1", at: tabel, sec: tabel, t: mcq, q: "Cum se numește forma „have lived”?", o: ["present perfect", "past simple", "present simple", "future"], a: 0, e: "have / has + participiu.", g: {1: "Past simple ar fi doar *lived*. *Have* schimbă timpul."}}
+- {id: "e4z-m2", at: tabel, sec: tabel, t: mcq, q: "Cuvântul „sheep” la plural:", o: ["sheep", "sheeps", "sheepes", "shives"], a: 0, e: "Rămâne la fel.", g: {1: "În română spui „oi”, cu altă formă. *Sheep* nu se schimbă deloc."}}
+- {id: "e4z-m3", at: tabel, sec: tabel, t: tf, q: "„Advice” este numărabil în engleză.", a: false, e: "Este nenumărabil.", g: "În română numeri sfaturi. În engleză spui *some advice*, fără plural."}
+- {id: "e4z-m4", at: test, sec: test, t: mcq, q: "Cum corectezi „She have lived here for years”?", o: ["She has lived here for years.", "She haves lived…", "She lived here since years.", "She is live…"], a: 0, e: "*She* cere *has*: *She has lived here for years.*", g: {2: "*Since* cere un moment, iar *lived* singur spune că s-a terminat."}}
 - {id: "e4z-m5", at: test, sec: test, t: mcq, q: "Cum ceri politicos voie să ieși?", o: ["May I leave, please?", "I leave!", "Leave me.", "Go out."], a: 0, e: "May I… please."}
-- {id: "e4z-1", at: final, sec: tabel, t: mcq, q: "„He ___ in this town for ten years.”", o: ["has lived", "lives", "is living", "live"], a: 0, e: "For ten years + present perfect."}
-- {id: "e4z-2", at: final, sec: tabel, t: mcq, q: "„___ sugar is bad for your teeth.” (în general)", o: ["–", "The", "A", "An"], a: 0, e: "Fără articol."}
+- {id: "e4z-1", at: final, sec: tabel, t: mcq, q: "„He ___ in this town for ten years.”", o: ["has lived", "lives", "is living", "live"], a: 0, e: "*He has lived in this town for ten years.* For ten years + present perfect.", g: {1: "Prezentul nu se potrivește cu durata. *For ten years* cere present perfect.", 2: "Prezentul nu se potrivește cu durata. *For ten years* cere present perfect.", 3: "Prezentul nu se potrivește cu durata. *For ten years* cere present perfect."}}
+- {id: "e4z-2", at: final, sec: tabel, t: mcq, q: "„___ sugar is bad for your teeth.” (în general)", o: ["–", "The", "A", "An"], a: 0, e: "Fără articol.", g: {1: "În română spui „zahărul”. La general, engleza nu pune *the*."}}
 - {id: "e4z-3", at: final, sec: tabel, t: tf, q: "„Mice” este pluralul lui „mouse”.", a: true, e: "Plural neregulat."}
-- {id: "e4z-4", at: final, sec: tabel, t: mcq, q: "„Children ___ sweets.”", o: ["love", "loves", "loving", "is love"], a: 0, e: "Plural."}
+- {id: "e4z-4", at: final, sec: tabel, t: mcq, q: "„Children ___ sweets.”", o: ["love", "loves", "loving", "is love"], a: 0, e: "*Children love sweets.*", g: {1: "*Children* nu are *-s*, dar e plural."}}
 - {id: "e4z-5", at: final, sec: test, t: match, q: "Potrivește cuvântul cu sensul.", pairs: [["guess", "a ghici"], ["wonder", "a se întreba"], ["realise", "a-și da seama"], ["store", "a păstra"]], e: "Verbe și cuvinte din unitate."}
-- {id: "e4z-6", at: final, sec: test, t: mcq, q: "„I'm good ___ Maths.”", o: ["at", "in", "on", "for"], a: 0, e: "Good at."}
+- {id: "e4z-6", at: final, sec: test, t: mcq, q: "„I'm good ___ Maths.”", o: ["at", "in", "on", "for"], a: 0, e: "*I'm good at Maths.*", g: {1: "În română ești bun „la” ceva. Engleza nu folosește aici *in*."}}
 - {id: "e4z-7", at: final, sec: tabel, t: tf, q: "Tinkering School a fost începută de Gever Tulley.", a: true, e: "Computer scientist din California."}
-- {id: "e4z-8", at: final, sec: test, t: mcq, q: "Cum corectezi „I live here since three years”?", o: ["I have lived here for three years.", "I live here for three years.", "I lived here since three years.", "I am live here since three years."], a: 0, e: "Present perfect + for."}
+- {id: "e4z-8", at: final, sec: test, t: mcq, q: "Cum corectezi „I live here since three years”?", o: ["I have lived here for three years.", "I live here for three years.", "I lived here since three years.", "I am live here since three years."], a: 0, e: "Present perfect + for.", g: {1: "*For* e bun, dar verbul a rămas la prezent.", 2: "*Since* cere un moment, iar *lived* singur spune că s-a terminat."}}

@@ -86,16 +86,16 @@ linkuri_subsol:
 - [non-stop-traveller.html, "Lecția anterioară: Reading: The non-stop traveller"]
 - [present-perfect-simple.html, "Lecția următoare: Grammar: Present perfect simple"]
 intrebari:
-- {id: "e3b-m1", at: comentarii, sec: comentarii, t: mcq, q: "„Learning about other cultures” înseamnă…", o: ["a învăța despre alte culturi", "a învăța doar matematică", "a gătit", "a sta acasă"], a: 0, e: "Cultures."}
-- {id: "e3b-m2", at: comentarii, sec: comentarii, t: mcq, q: "„Self-improvement” înseamnă…", o: ["dezvoltare personală", "a pierde", "a călători", "a dormi"], a: 0, e: "Self."}
-- {id: "e3b-m3", at: exercitiu, sec: exercitiu, t: mcq, q: "„I've learned a new skill” e…", o: ["self-improvement", "money", "culture", "sport"], a: 0, e: "Self."}
+- {id: "e3b-m1", at: comentarii, sec: comentarii, t: mcq, q: "„Learning about other cultures” înseamnă…", o: ["a învăța despre alte culturi", "a învăța doar matematică", "a gătit", "a sta acasă"], a: 0, e: "*Learning about other cultures* = a învăța despre alte culturi."}
+- {id: "e3b-m2", at: comentarii, sec: comentarii, t: mcq, q: "„Self-improvement” înseamnă…", o: ["dezvoltare personală", "a pierde", "a călători", "a dormi"], a: 0, e: "*Self-improvement* = dezvoltare personală."}
+- {id: "e3b-m3", at: exercitiu, sec: exercitiu, t: mcq, q: "„I've learned a new skill” e…", o: ["self-improvement", "money", "culture", "sport"], a: 0, e: "*I've learned a new skill* e self-improvement."}
 - {id: "e3b-m4", at: exercitiu, sec: exercitiu, t: mcq, q: "„I've met people from many countries.”", o: ["other cultures", "self-improvement", "money", "mountains"], a: 0, e: "Cultures."}
-- {id: "e3b-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Broaden” înseamnă…", o: ["a lărgi", "a îngusta", "a tăia", "a rupe"], a: 0, e: "Broaden."}
-- {id: "e3b-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Value” înseamnă…", o: ["valoare", "preț", "minge", "bilet"], a: 0, e: "Value."}
+- {id: "e3b-m5", at: cuvinte, sec: cuvinte, t: mcq, q: "„Broaden” înseamnă…", o: ["a lărgi", "a îngusta", "a tăia", "a rupe"], a: 0, e: "*Broaden* = a lărgi.", g: {1: "A îngusta e *narrow*. *Broad* înseamnă larg."}}
+- {id: "e3b-m6", at: cuvinte, sec: cuvinte, t: mcq, q: "„Value” înseamnă…", o: ["valoare", "preț", "minge", "bilet"], a: 0, e: "*Value* = valoare.", g: {1: "Prețul e *price*. Aici *value* e ce contează pentru tine."}}
 - {id: "e3b-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["broaden", "a lărgi"], ["worry", "a-și face griji"], ["understand", "a înțelege"], ["culture", "cultură"]], e: "Cuvinte."}
 - {id: "e3b-2", at: final, sec: comentarii, t: tf, q: "„Not worrying about money” e o valoare din lecție.", a: true, e: "Da."}
 - {id: "e3b-3", at: final, sec: comentarii, t: tf, q: "Călătoria nu te poate ajuta să înțelegi oameni.", a: false, e: "Poate."}
 - {id: "e3b-4", at: final, sec: exercitiu, t: mcq, q: "Cine decide care valoare e mai importantă?", o: ["fiecare elev, cu motive", "profesorul", "nimeni", "calculatorul"], a: 0, e: "Opinie."}
 - {id: "e3b-5", at: final, sec: exercitiu, t: mcq, q: "„Worry” e un…", o: ["verb", "număr", "loc", "animal"], a: 0, e: "Verb."}
-- {id: "e3b-6", at: final, sec: exercitiu, t: tf, q: "La „valori” există un singur răspuns corect.", a: false, e: "Opinie."}
-- {id: "e3b-7", at: final, sec: cuvinte, t: mcq, q: "„Understand” înseamnă…", o: ["a înțelege", "a vedea", "a vinde", "a merge"], a: 0, e: "Understand."}
+- {id: "e3b-6", at: final, sec: exercitiu, t: tf, q: "La „valori” există un singur răspuns corect.", a: false, e: "Contează cum îți explici alegerea, nu ce ai ales.", g: "La valori contează motivul, nu varianta aleasă."}
+- {id: "e3b-7", at: final, sec: cuvinte, t: mcq, q: "„Understand” înseamnă…", o: ["a înțelege", "a vedea", "a vinde", "a merge"], a: 0, e: "*Understand* = a înțelege."}

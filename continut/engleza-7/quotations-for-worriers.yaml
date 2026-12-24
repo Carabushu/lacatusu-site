@@ -96,16 +96,16 @@ linkuri_subsol:
 - [future-continuous.html, "Lecția anterioară: Grammar: Future continuous"]
 - [feelings-about-the-future.html, "Lecția următoare: Vocabulary: Feelings about future events"]
 intrebari:
-- {id: "e10g-m1", at: pagina, sec: pagina, t: mcq, q: "„Worrier” înseamnă…", o: ["cineva care se îngrijorează", "un războinic", "un pilot", "un bucătar"], a: 0, e: "Worrier."}
+- {id: "e10g-m1", at: pagina, sec: pagina, t: mcq, q: "„Worrier” înseamnă…", o: ["cineva care se îngrijorează", "un războinic", "un pilot", "un bucătar"], a: 0, e: "*Worrier* = cineva care se îngrijorează.", g: {1: "Un războinic e *warrior*. Seamănă mult, dar *worry* înseamnă a se îngrijora."}}
 - {id: "e10g-m2", at: pagina, sec: pagina, t: mcq, q: "Ce trimite autorul paginii?", o: ["citate", "bani", "poze", "jocuri"], a: 0, e: "Quotes."}
 - {id: "e10g-m3", at: raspunsuri, sec: raspunsuri, t: mcq, q: "Grija B e despre…", o: ["o audiție de tobe", "o vacanță", "un test", "o boală"], a: 0, e: "Drummer."}
 - {id: "e10g-m4", at: raspunsuri, sec: raspunsuri, t: mcq, q: "Grija A e despre…", o: ["o vacanță în altă țară", "un meci", "o petrecere", "un examen"], a: 0, e: "Trip."}
-- {id: "e10g-m5", at: citate, sec: citate, t: mcq, q: "„Quote” înseamnă…", o: ["citat", "întrebare", "cerere", "nume"], a: 0, e: "Quote."}
+- {id: "e10g-m5", at: citate, sec: citate, t: mcq, q: "„Quote” înseamnă…", o: ["citat", "întrebare", "cerere", "nume"], a: 0, e: "*Quote* = citat."}
 - {id: "e10g-m6", at: citate, sec: citate, t: mcq, q: "Când citezi pe cineva, ce faci?", o: ["verifici sursa", "copiezi fără să te uiți", "schimbi numele", "nu spui nimic"], a: 0, e: "Verifici."}
 - {id: "e10g-1", at: final, sec: pagina, t: match, q: "Potrivește.", pairs: [["worrier", "cel îngrijorat"], ["audition", "audiție"], ["regret", "a regreta"], ["quote", "citat"]], e: "Cuvinte."}
-- {id: "e10g-2", at: final, sec: citate, t: tf, q: "Toate citatele sunt atribuite corect.", a: false, e: "Multe sunt greșit atribuite."}
+- {id: "e10g-2", at: final, sec: citate, t: tf, q: "Toate citatele sunt atribuite corect.", a: false, e: "Multe sunt greșit atribuite.", g: "Pe internet, citatele primesc ușor un autor celebru. Lecția arată chiar astfel de cazuri."}
 - {id: "e10g-3", at: final, sec: raspunsuri, t: mcq, q: "Ce răspuns recomandă să încerci audiția?", o: ["Answer 1", "Answer 2", "Answer 3", "niciunul"], a: 0, e: "Answer 1."}
 - {id: "e10g-4", at: final, sec: raspunsuri, t: mcq, q: "Ce răspuns încurajează călătoria?", o: ["Answer 2", "Answer 1", "Answer 3", "niciunul"], a: 0, e: "Answer 2."}
 - {id: "e10g-5", at: final, sec: pagina, t: tf, q: "Autorul paginii a fost mereu optimist.", a: false, e: "A fost un worrier."}
-- {id: "e10g-6", at: final, sec: pagina, t: mcq, q: "„Audition” înseamnă…", o: ["audiție", "audit", "autobuz", "auz"], a: 0, e: "Audition."}
+- {id: "e10g-6", at: final, sec: pagina, t: mcq, q: "„Audition” înseamnă…", o: ["audiție", "audit", "autobuz", "auz"], a: 0, e: "*Audition* = audiție.", g: {1: "Audit e *audit*. La *audition* cânți sau joci în fața unui juriu."}}
 - {id: "e10g-7", at: final, sec: citate, t: mcq, q: "Dacă grija e mare, ce faci?", o: ["vorbești cu un adult", "nu spui nimănui", "ignori", "renunți"], a: 0, e: "Adult."}

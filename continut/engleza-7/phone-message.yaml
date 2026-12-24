@@ -95,16 +95,16 @@ linkuri_subsol:
 - [photostory-phrases.html, "Lecția următoare: Photostory and Phrases for fluency"]
 intrebari:
 - {id: "e7j-m1", at: ce, sec: ce, t: mcq, q: "Ce NU notezi?", o: ["numărul celui care ia mesajul", "cine sună", "pentru cine e mesajul", "numărul de apel"], a: 0, e: "Numărul tău."}
-- {id: "e7j-m2", at: ce, sec: ce, t: mcq, q: "„Number to call” înseamnă…", o: ["numărul la care să fie sunat", "numărul tău", "numărul casei", "un cod"], a: 0, e: "Callback."}
+- {id: "e7j-m2", at: ce, sec: ce, t: mcq, q: "„Number to call” înseamnă…", o: ["numărul la care să fie sunat", "numărul tău", "numărul casei", "un cod"], a: 0, e: "*Number to call* = numărul la care să fie sunat."}
 - {id: "e7j-m3", at: dialog, sec: dialog, t: mcq, q: "Cine a sunat?", o: ["Zoe", "Ben", "Dad", "Mum"], a: 0, e: "Zoe."}
 - {id: "e7j-m4", at: dialog, sec: dialog, t: mcq, q: "Ce are nevoie Zoe?", o: ["cartea de matematică", "un bilet", "o pizza", "un telefon"], a: 0, e: "Maths book."}
-- {id: "e7j-m5", at: expresii, sec: expresii, t: mcq, q: "„Hold on, please” înseamnă…", o: ["Așteptați, vă rog.", "Mergeți, vă rog.", "Plecați.", "Sunați."], a: 0, e: "Hold on."}
-- {id: "e7j-m6", at: expresii, sec: expresii, t: mcq, q: "Care e corectă?", o: ["Can I take a message?", "Can I make a message?", "Can I do a message?", "Can I give a message?"], a: 0, e: "Take a message."}
+- {id: "e7j-m5", at: expresii, sec: expresii, t: mcq, q: "„Hold on, please” înseamnă…", o: ["Așteptați, vă rog.", "Mergeți, vă rog.", "Plecați.", "Sunați."], a: 0, e: "*Hold on, please* = Așteptați, vă rog.", g: {1: "*Hold* înseamnă a ține. La telefon: „rămâneți pe fir”."}}
+- {id: "e7j-m6", at: expresii, sec: expresii, t: mcq, q: "Care e corectă?", o: ["Can I take a message?", "Can I make a message?", "Can I do a message?", "Can I give a message?"], a: 0, e: "Take a message.", g: {1: "În română „iei” un mesaj. Engleza folosește exact același verb.", 2: "În română „iei” un mesaj. Engleza folosește exact același verb.", 3: "*Give a message* e să-l transmiți. Cel care răspunde îl notează."}}
 - {id: "e7j-1", at: final, sec: ce, t: match, q: "Potrivește.", pairs: [["From", "de la cine"], ["For", "pentru cine"], ["Message", "ce vrea"], ["Number to call", "numărul de sunat"]], e: "Formularul."}
 - {id: "e7j-2", at: final, sec: ce, t: mcq, q: "„Message from” completează…", o: ["numele celui care sună", "numele tău", "data", "locul"], a: 0, e: "Caller."}
-- {id: "e7j-3", at: final, sec: dialog, t: tf, q: "În dialog, Ben a răspuns la telefon.", a: false, e: "Nu era acasă; tatăl a răspuns."}
-- {id: "e7j-4", at: final, sec: expresii, t: mcq, q: "„Can you spell your name?”", o: ["Poți să-ți silabisești numele?", "Cum te cheamă?", "Unde stai?", "Câți ani ai?"], a: 0, e: "Spell."}
-- {id: "e7j-5", at: final, sec: expresii, t: mcq, q: "Numărul unic european de urgență:", o: ["112", "911", "999", "100"], a: 0, e: "112."}
+- {id: "e7j-3", at: final, sec: dialog, t: tf, q: "În dialog, Ben a răspuns la telefon.", a: false, e: "Nu era acasă; tatăl a răspuns.", g: "Ben nu era acasă. Tocmai de aceea a fost nevoie de mesaj."}
+- {id: "e7j-4", at: final, sec: expresii, t: mcq, q: "„Can you spell your name?”", o: ["Poți să-ți silabisești numele?", "Cum te cheamă?", "Unde stai?", "Câți ani ai?"], a: 0, e: "Spell.", g: {1: "„Cum te cheamă?” e *What's your name?*. *Spell* cere literele, pe rând."}}
+- {id: "e7j-5", at: final, sec: expresii, t: mcq, q: "Numărul unic european de urgență:", o: ["112", "911", "999", "100"], a: 0, e: "112.", g: {1: "911 e numărul din SUA.", 2: "999 e numărul din Regatul Unit. Se cere cel european."}}
 - {id: "e7j-6", at: final, sec: expresii, t: tf, q: "Cifrele unui număr se citesc una câte una.", a: true, e: "Da."}
 - {id: "e7j-7", at: final, sec: ce, t: mcq, q: "„Please:” din mesaj indică…", o: ["ce se cere", "cine sună", "data", "numele"], a: 0, e: "Request."}
-- {id: "e7j-8", at: final, sec: dialog, t: mcq, q: "„I'll tell him.” înseamnă…", o: ["Îi voi spune.", "El mi-a spus.", "Nu-i spun.", "Spune-i tu."], a: 0, e: "Will tell."}
+- {id: "e7j-8", at: final, sec: dialog, t: mcq, q: "„I'll tell him.” înseamnă…", o: ["Îi voi spune.", "El mi-a spus.", "Nu-i spun.", "Spune-i tu."], a: 0, e: "*I'll tell him* = Îi voi spune.", g: {1: "„El mi-a spus” e *He told me*. *I'll* arată viitorul și că tu vorbești."}}

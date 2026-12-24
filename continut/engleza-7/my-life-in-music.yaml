@@ -94,16 +94,16 @@ linkuri_subsol:
 - [get-it-right-u6.html, "Lecția anterioară: Get it right"]
 - [teste-u6.html, "Teste recapitulative cu notă, unitatea 6"]
 intrebari:
-- {id: "e6z-m1", at: tabel, sec: tabel, t: mcq, q: "Cum se numește forma „have been playing”?", o: ["present perfect continuous", "past simple", "present simple", "future"], a: 0, e: "have been + -ing."}
-- {id: "e6z-m2", at: tabel, sec: tabel, t: mcq, q: "Cu „How many…?” folosim de obicei…", o: ["present perfect simple", "present perfect continuous", "past continuous", "future"], a: 0, e: "Rezultat/număr."}
+- {id: "e6z-m1", at: tabel, sec: tabel, t: mcq, q: "Cum se numește forma „have been playing”?", o: ["present perfect continuous", "past simple", "present simple", "future"], a: 0, e: "*Have / has been* + verbul cu *-ing*: *She has been playing.*"}
+- {id: "e6z-m2", at: tabel, sec: tabel, t: mcq, q: "Cu „How many…?” folosim de obicei…", o: ["present perfect simple", "present perfect continuous", "past continuous", "future"], a: 0, e: "*How many* cere un număr, adică un rezultat: *How many songs have you written?*", g: {1: "Forma cu *-ing* arată cât a durat. *How many* cere un număr."}}
 - {id: "e6z-m3", at: tabel, sec: tabel, t: tf, q: "„Find out” înseamnă „a afla”.", a: true, e: "Find out."}
-- {id: "e6z-m4", at: test, sec: test, t: mcq, q: "„We have ___ playing in this band.”", o: ["been", "be", "being", "was"], a: 0, e: "have been playing."}
+- {id: "e6z-m4", at: test, sec: test, t: mcq, q: "„We have ___ playing in this band.”", o: ["been", "be", "being", "was"], a: 0, e: "*We have been playing in this band.*", g: {1: "După *have* vine participiul lui *be*, nu forma simplă.", 2: "*Being* are deja *-ing*. După *have* vine participiul."}}
 - {id: "e6z-m5", at: test, sec: test, t: mcq, q: "Care e o propunere?", o: ["How about a T-shirt?", "He likes T-shirts.", "I bought a T-shirt.", "T-shirt is red."], a: 0, e: "How about…?"}
-- {id: "e6z-1", at: final, sec: tabel, t: mcq, q: "„I've been waiting ___ nine o'clock.”", o: ["since", "for", "from", "at"], a: 0, e: "Moment = since."}
-- {id: "e6z-2", at: final, sec: tabel, t: mcq, q: "„She ___ written 200 poems.”", o: ["has", "have", "is", "does"], a: 0, e: "She has written."}
+- {id: "e6z-1", at: final, sec: tabel, t: mcq, q: "„I've been waiting ___ nine o'clock.”", o: ["since", "for", "from", "at"], a: 0, e: "*I've been waiting since nine o'clock.* Moment = since.", g: {1: "*For* cere o durată. *Nine o'clock* e un moment."}}
+- {id: "e6z-2", at: final, sec: tabel, t: mcq, q: "„She ___ written 200 poems.”", o: ["has", "have", "is", "does"], a: 0, e: "*She has written 200 poems.*", g: {1: "*Have* merge cu *I*, *you*, *we*, *they*. *She* cere altă formă."}}
 - {id: "e6z-3", at: final, sec: tabel, t: match, q: "Potrivește verbul cu sensul.", pairs: [["release", "a lansa"], ["record", "a înregistra"], ["run out of", "a rămâne fără"], ["sort out", "a rezolva"]], e: "Verbe din unitate."}
-- {id: "e6z-4", at: final, sec: tabel, t: mcq, q: "„___ don't we get him a present?”", o: ["Why", "How", "What", "Who"], a: 0, e: "Why don't we…?"}
-- {id: "e6z-5", at: final, sec: test, t: mcq, q: "Găsește greșeala: „They've been studied for the test.”", o: ["studied → studying", "for → since", "test → tests", "been → was"], a: 0, e: "been + studying."}
+- {id: "e6z-4", at: final, sec: tabel, t: mcq, q: "„___ don't we get him a present?”", o: ["Why", "How", "What", "Who"], a: 0, e: "*Why don't we get him a present?*", g: {1: "*How* merge cu *about*. Înainte de *don't we* e alt cuvânt."}}
+- {id: "e6z-5", at: final, sec: test, t: mcq, q: "Găsește greșeala: „They've been studied for the test.”", o: ["studied → studying", "for → since", "test → tests", "been → was"], a: 0, e: "După *been* verbul primește *-ing*: *barking*, *studying*.", g: {1: "*For the test* înseamnă „pentru test”, nu o durată. Greșeala e la verb."}}
 - {id: "e6z-6", at: final, sec: test, t: tf, q: "Harpa apare pe monedele irlandeze de euro.", a: true, e: "Harpa celtică."}
-- {id: "e6z-7", at: final, sec: test, t: mcq, q: "„Music makes me ___ better.”", o: ["feel", "to feel", "feeling", "feels"], a: 0, e: "Make me + verb simplu."}
+- {id: "e6z-7", at: final, sec: test, t: mcq, q: "„Music makes me ___ better.”", o: ["feel", "to feel", "feeling", "feels"], a: 0, e: "*Music makes me feel better.* Make me + verb simplu.", g: {1: "În română spui „mă face să mă simt”. După *make me* nu se pune *to*.", 3: "*-s* apare deja la *makes*. Al doilea verb rămâne simplu.", 2: "După *make me* nu merge *-ing*. Verbul rămâne simplu."}}
 - {id: "e6z-8", at: final, sec: test, t: mcq, q: "„The single came out two weeks ago” înseamnă că…", o: ["a fost lansat", "s-a pierdut", "s-a terminat", "a fost șters"], a: 0, e: "Come out = lansat."}

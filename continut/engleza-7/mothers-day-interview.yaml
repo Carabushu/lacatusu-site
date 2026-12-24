@@ -113,6 +113,7 @@ intrebari:
   at: intrebari
   sec: intrebari
   t: mcq
+  g: {1: "În română ordinea nu se schimbă. În engleză, auxiliarul trece înaintea subiectului."}
   q: Care e o întrebare corectă?
   o:
   - What would you like for Mother’s Day?
@@ -120,11 +121,12 @@ intrebari:
   - What would like you?
   - What like you would?
   a: 0
-  e: What would you like…?
+  e: "*What* + *would* + subiect + verb: *What would you like?*"
 - id: ef4-m2
   at: intrebari
   sec: intrebari
   t: mcq
+  g: {1: "Ora ar fi cu *When* sau *What time*. *Where* înseamnă unde."}
   q: „Where is the party?” întreabă…
   o:
   - locul
@@ -137,6 +139,7 @@ intrebari:
   at: intrebari
   sec: intrebari
   t: mcq
+  g: {1: "Ora ar fi cu *When*. *Why* înseamnă de ce."}
   q: „Why do you like flowers?” cere…
   o:
   - un motiv
@@ -200,6 +203,7 @@ intrebari:
   at: final
   sec: intrebari
   t: mcq
+  g: {1: "*Where* cere un loc. Pentru persoane e *who*."}
   q: Care întrebare cere o persoană?
   o:
   - Who helps you at home?
@@ -219,7 +223,7 @@ intrebari:
   - o poruncă
   - o urare
   a: 0
-  e: Întrebare deschisă.
+  e: "*What do you like doing with your mum?* este o întrebare pentru interviu. Întrebare deschisă."
 - id: ef4-4
   at: final
   sec: afis
@@ -243,6 +247,7 @@ intrebari:
   at: final
   sec: plan
   t: tf
+  g: "La interviu e nevoie de doi: unul întreabă, celălalt răspunde."
   q: Într-un interviu răspunzi singur la propriile întrebări.
   a: false
   e: Întrebi pe altcineva.

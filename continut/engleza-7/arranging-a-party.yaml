@@ -100,12 +100,12 @@ intrebari:
 - {id: "e9i-m2", at: verbe, sec: verbe, t: mcq, q: "„Hire” se potrivește cu…", o: ["a DJ", "permission", "a list", "an invitation"], a: 0, e: "Hire a DJ."}
 - {id: "e9i-m3", at: verbe, sec: verbe, t: mcq, q: "„Decorate” se potrivește cu…", o: ["the room", "food", "a list", "permission"], a: 0, e: "Decorate the room."}
 - {id: "e9i-m4", at: verbe, sec: verbe, t: mcq, q: "„Get” se potrivește cu…", o: ["permission", "a DJ", "a room", "a guest list"], a: 0, e: "Get permission."}
-- {id: "e9i-m5", at: ordine, sec: ordine, t: mcq, q: "Primul pas logic:", o: ["get permission", "decorate the room", "send out invitations", "hire a DJ"], a: 0, e: "Permisiunea."}
+- {id: "e9i-m5", at: ordine, sec: ordine, t: mcq, q: "Primul pas logic:", o: ["get permission", "decorate the room", "send out invitations", "hire a DJ"], a: 0, e: "Permisiunea.", g: {2: "Invitațiile vin după ce știi că ai voie și cine vine."}}
 - {id: "e9i-m6", at: ordine, sec: ordine, t: mcq, q: "Decorezi camera…", o: ["în ultima zi", "înainte de permisiune", "după petrecere", "niciodată"], a: 0, e: "La final."}
 - {id: "e9i-1", at: final, sec: verbe, t: match, q: "Potrivește verbul cu substantivul.", pairs: [["draw up", "a guest list"], ["send out", "invitations"], ["hire", "a DJ"], ["get", "permission"]], e: "Verbe."}
-- {id: "e9i-2", at: final, sec: vorbire, t: mcq, q: "„You should get permission first, ___?”", o: ["shouldn't you", "should you", "don't you", "will you"], a: 0, e: "Should → shouldn't."}
+- {id: "e9i-2", at: final, sec: vorbire, t: mcq, q: "„You should get permission first, ___?”", o: ["shouldn't you", "should you", "don't you", "will you"], a: 0, e: "*You should get permission first, shouldn't you?* Should → shouldn't.", g: {1: "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.", 2: "Verbul modal *should* e auxiliarul. Tag-ul îl repetă pe el, nu pe *do*."}}
 - {id: "e9i-3", at: final, sec: verbe, t: tf, q: "„Draw up a guest list” înseamnă a face lista de invitați.", a: true, e: "Da."}
-- {id: "e9i-4", at: final, sec: ordine, t: tf, q: "Decorezi sala înainte să ai permisiunea.", a: false, e: "Permisiunea e prima."}
-- {id: "e9i-5", at: final, sec: vorbire, t: mcq, q: "„Organise food and drinks” înseamnă…", o: ["organizezi mâncarea și băuturile", "arunci mâncarea", "cumperi un poster", "dansezi"], a: 0, e: "Organise."}
-- {id: "e9i-6", at: final, sec: verbe, t: mcq, q: "„Guest” înseamnă…", o: ["invitat", "gazdă", "tort", "poster"], a: 0, e: "Guest."}
+- {id: "e9i-4", at: final, sec: ordine, t: tf, q: "Decorezi sala înainte să ai permisiunea.", a: false, e: "Întâi afli dacă ai voie. Decorezi abia la sfârșit.", g: "Fără permisiune poți decora degeaba. Decoratul vine printre ultimele."}
+- {id: "e9i-5", at: final, sec: vorbire, t: mcq, q: "„Organise food and drinks” înseamnă…", o: ["organizezi mâncarea și băuturile", "arunci mâncarea", "cumperi un poster", "dansezi"], a: 0, e: "*Organise food and drinks* = organizezi mâncarea și băuturile."}
+- {id: "e9i-6", at: final, sec: verbe, t: mcq, q: "„Guest” înseamnă…", o: ["invitat", "gazdă", "tort", "poster"], a: 0, e: "*Guest* = invitat.", g: {1: "Gazda e *host*. *Guest* e cel care vine în vizită."}}
 - {id: "e9i-7", at: final, sec: ordine, t: mcq, q: "Cine se ocupă de muzică?", o: ["DJ-ul", "invitații", "directorul", "arbitrul"], a: 0, e: "DJ."}

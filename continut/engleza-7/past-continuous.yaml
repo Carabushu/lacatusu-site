@@ -88,16 +88,16 @@ linkuri_subsol:
 - [trying-winning-losing.html, "Lecția anterioară: Values: Trying, winning and losing"]
 - [sports-and-verbs.html, "Lecția următoare: Vocabulary: Sports and sports verbs"]
 intrebari:
-- {id: "e2c-m1", at: regula, sec: regula, t: mcq, q: "„I ___ cooking my lunch.”", o: ["was", "were", "am", "is"], a: 0, e: "Was."}
-- {id: "e2c-m2", at: regula, sec: regula, t: mcq, q: "„They ___ playing basketball.”", o: ["were", "was", "are", "is"], a: 0, e: "Were."}
-- {id: "e2c-m3", at: regula, sec: regula, t: mcq, q: "Negativ: „He ___ running fast.”", o: ["wasn't", "weren't", "isn't", "hasn't"], a: 0, e: "Wasn't."}
-- {id: "e2c-m4", at: regula, sec: regula, t: mcq, q: "Întrebare: „___ she working?”", o: ["Was", "Were", "Is", "Does"], a: 0, e: "Was."}
-- {id: "e2c-m5", at: exercitii, sec: exercitii, t: mcq, q: "„Lucy ___ on her phone.” (a vorbi)", o: ["was talking", "were talking", "talked", "talks"], a: 0, e: "Was talking."}
-- {id: "e2c-m6", at: exercitii, sec: exercitii, t: mcq, q: "„___ you watching TV when I called?” — „No, I wasn't.”", o: ["Were", "Was", "Are", "Do"], a: 0, e: "Were."}
+- {id: "e2c-m1", at: regula, sec: regula, t: mcq, q: "„I ___ cooking my lunch.”", o: ["was", "were", "am", "is"], a: 0, e: "*I was cooking my lunch.*", g: {1: "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular.", 2: "Auxiliarul e la prezent. Past continuous îl pune la trecut."}}
+- {id: "e2c-m2", at: regula, sec: regula, t: mcq, q: "„They ___ playing basketball.”", o: ["were", "was", "are", "is"], a: 0, e: "*They were playing basketball.*", g: {2: "Auxiliarul e la prezent. Past continuous îl pune la trecut.", 1: "*Was* merge cu *I*, *he*, *she*, *it*. Aici e altă persoană."}}
+- {id: "e2c-m3", at: regula, sec: regula, t: mcq, q: "Negativ: „He ___ running fast.”", o: ["wasn't", "weren't", "isn't", "hasn't"], a: 0, e: "*He wasn't running fast.*", g: {1: "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular.", 2: "Auxiliarul e la prezent. Past continuous îl pune la trecut.", 3: "*Hasn't* cere participiu. *Running* cere *be*."}}
+- {id: "e2c-m4", at: regula, sec: regula, t: mcq, q: "Întrebare: „___ she working?”", o: ["Was", "Were", "Is", "Does"], a: 0, e: "*She* cere *was*: *Was she working?*", g: {1: "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular.", 2: "Auxiliarul e la prezent. Past continuous îl pune la trecut."}}
+- {id: "e2c-m5", at: exercitii, sec: exercitii, t: mcq, q: "„Lucy ___ on her phone.” (a vorbi)", o: ["was talking", "were talking", "talked", "talks"], a: 0, e: "*Lucy was talking on her phone.*", g: {1: "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular."}}
+- {id: "e2c-m6", at: exercitii, sec: exercitii, t: mcq, q: "„___ you watching TV when I called?” — „No, I wasn't.”", o: ["Were", "Was", "Are", "Do"], a: 0, e: "*Were you watching TV when I called?*", g: {1: "*Was* merge cu *I*, *he*, *she*, *it*. Aici e altă persoană.", 2: "Auxiliarul e la prezent, dar povestea e în trecut."}}
 - {id: "e2c-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["I", "was"], ["they", "were"], ["she", "was"], ["we", "were"]], e: "Subiecte."}
-- {id: "e2c-2", at: final, sec: regula, t: tf, q: "Past continuous arată o acțiune în desfășurare în trecut.", a: true, e: "Da."}
-- {id: "e2c-3", at: final, sec: test, t: mcq, q: "Răspuns scurt: „Was it raining?” (da)", o: ["Yes, it was.", "Yes, it were.", "Yes, it did.", "Yes, it is."], a: 0, e: "Was."}
-- {id: "e2c-4", at: final, sec: test, t: mcq, q: "Care e corectă?", o: ["We were waiting.", "We was waiting.", "We are waited.", "We waiting."], a: 0, e: "Were."}
-- {id: "e2c-5", at: final, sec: test, t: tf, q: "Cu verbul know se folosește de obicei past continuous.", a: false, e: "Verb de stare."}
-- {id: "e2c-6", at: final, sec: exercitii, t: mcq, q: "„What ___ you doing yesterday at 5?”", o: ["were", "was", "are", "do"], a: 0, e: "Were."}
-- {id: "e2c-7", at: final, sec: regula, t: mcq, q: "„The sun was shining” înseamnă…", o: ["soarele strălucea", "soarele a apus", "soarele va străluci", "soarele e rotund"], a: 0, e: "Shining."}
+- {id: "e2c-2", at: final, sec: regula, t: tf, q: "Past continuous arată o acțiune în desfășurare în trecut.", a: true, e: "Arată ce se petrecea: *It was raining when we left.*"}
+- {id: "e2c-3", at: final, sec: test, t: mcq, q: "Răspuns scurt: „Was it raining?” (da)", o: ["Yes, it was.", "Yes, it were.", "Yes, it did.", "Yes, it is."], a: 0, e: "Răspunsul scurt repetă auxiliarul: *Was it…? Yes, it was.*", g: {1: "*Were* merge cu *you*, *we*, *they*. Aici subiectul e la singular.", 2: "Întrebarea începe cu *Was*. Răspunsul scurt repetă același auxiliar."}}
+- {id: "e2c-4", at: final, sec: test, t: mcq, q: "Care e corectă?", o: ["We were waiting.", "We was waiting.", "We are waited.", "We waiting."], a: 0, e: "*We* cere *were*, iar verbul primește *-ing*.", g: {1: "*Was* merge cu *I*, *he*, *she*, *it*. Aici e altă persoană.", 3: "*Waiting* nu stă singur. Are nevoie de un auxiliar."}}
+- {id: "e2c-5", at: final, sec: test, t: tf, q: "Cu verbul know se folosește de obicei past continuous.", a: false, e: "Verb de stare.", g: "*Know* arată o stare, nu o acțiune. Astfel de verbe nu primesc *-ing*."}
+- {id: "e2c-6", at: final, sec: exercitii, t: mcq, q: "„What ___ you doing yesterday at 5?”", o: ["were", "was", "are", "do"], a: 0, e: "*What were you doing yesterday at 5?*", g: {1: "*Was* merge cu *I*, *he*, *she*, *it*. Aici e altă persoană.", 2: "Auxiliarul e la prezent, dar povestea e în trecut."}}
+- {id: "e2c-7", at: final, sec: regula, t: mcq, q: "„The sun was shining” înseamnă…", o: ["soarele strălucea", "soarele a apus", "soarele va străluci", "soarele e rotund"], a: 0, e: "*The sun was shining* = soarele strălucea."}

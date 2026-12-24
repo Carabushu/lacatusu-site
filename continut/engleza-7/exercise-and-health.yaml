@@ -87,17 +87,17 @@ linkuri_subsol:
 - [future-bodies.html, "Lecția anterioară: Reading: Changing bodies"]
 - [will-wont.html, "Lecția următoare: Grammar: will / won't for predictions"]
 intrebari:
-- {id: "e7b-m1", at: pareri, sec: pareri, t: mcq, q: "„You don't have to…” înseamnă…", o: ["nu e obligatoriu să…", "e interzis să…", "trebuie să…", "poți să…"], a: 0, e: "Don't have to = nu e nevoie."}
-- {id: "e7b-m2", at: pareri, sec: pareri, t: mcq, q: "După „should” verbul vine…", o: ["la forma de bază", "cu to", "cu -ing", "cu -s"], a: 0, e: "Should + verb simplu."}
+- {id: "e7b-m1", at: pareri, sec: pareri, t: mcq, q: "„You don't have to…” înseamnă…", o: ["nu e obligatoriu să…", "e interzis să…", "trebuie să…", "poți să…"], a: 0, e: "Don't have to = nu e nevoie.", g: {1: "„E interzis” e *mustn't*. *Don't have to* înseamnă că poți alege."}}
+- {id: "e7b-m2", at: pareri, sec: pareri, t: mcq, q: "După „should” verbul vine…", o: ["la forma de bază", "cu to", "cu -ing", "cu -s"], a: 0, e: "Should + verb simplu.", g: {1: "*Should* e verb modal, ca *can*. După el nu se pune *to*."}}
 - {id: "e7b-m3", at: nota, sec: nota, t: mcq, q: "Care propoziție dă mare importanță sănătății?", o: ["You should do regular exercise.", "It's OK to sit all day.", "Health doesn't matter.", "I never walk."], a: 0, e: "Importanță mare."}
 - {id: "e7b-m4", at: nota, sec: nota, t: tf, q: "„Fewer” se folosește cu substantive numărabile.", a: true, e: "Fewer sweets."}
-- {id: "e7b-m5", at: grup, sec: grup, t: mcq, q: "„___ sugar” (nenumărabil)", o: ["less", "fewer", "few", "many"], a: 0, e: "Less sugar."}
-- {id: "e7b-m6", at: grup, sec: grup, t: mcq, q: "Cum spui „am hotărât”?", o: ["We decided", "We decide to", "We deciding", "We decides"], a: 0, e: "Trecut."}
+- {id: "e7b-m5", at: grup, sec: grup, t: mcq, q: "„___ sugar” (nenumărabil)", o: ["less", "fewer", "few", "many"], a: 0, e: "Zahărul nu se numără, deci *less sugar*. Dulciurile se numără: *fewer sweets*.", g: {1: "*Fewer* merge cu lucruri pe care le numeri: *fewer sweets*. Zahărul nu se numără.", 3: "*Many* e tot pentru lucruri numărabile și înseamnă multe."}}
+- {id: "e7b-m6", at: grup, sec: grup, t: mcq, q: "Cum spui „am hotărât”?", o: ["We decided", "We decide to", "We deciding", "We decides"], a: 0, e: "Trecut.", g: {1: "*Decide* e la prezent. „Am hotărât” cere trecutul, cu *-d*."}}
 - {id: "e7b-1", at: final, sec: pareri, t: match, q: "Potrivește.", pairs: [["It's a good idea to…", "e o idee bună să…"], ["You should…", "ar trebui să…"], ["It's OK to…", "e în regulă să…"], ["You don't have to…", "nu e obligatoriu să…"]], e: "Structuri."}
-- {id: "e7b-2", at: final, sec: pareri, t: tf, q: "„Mustn't” și „don't have to” înseamnă același lucru.", a: false, e: "Mustn't = interzis."}
-- {id: "e7b-3", at: final, sec: nota, t: mcq, q: "„Go for a walk” înseamnă…", o: ["a face o plimbare", "a merge la școală", "a alerga", "a călători"], a: 0, e: "Go for a walk."}
+- {id: "e7b-2", at: final, sec: pareri, t: tf, q: "„Mustn't” și „don't have to” înseamnă același lucru.", a: false, e: "Mustn't = interzis.", g: "Seamănă, dar nu sunt la fel: una interzice, cealaltă spune că nu e nevoie."}
+- {id: "e7b-3", at: final, sec: nota, t: mcq, q: "„Go for a walk” înseamnă…", o: ["a face o plimbare", "a merge la școală", "a alerga", "a călători"], a: 0, e: "*Go for a walk* = a face o plimbare."}
 - {id: "e7b-4", at: final, sec: nota, t: mcq, q: "Ce notă dai: „It's OK to spend all day in front of the TV”?", o: ["1–2", "5", "nu se poate", "10"], a: 0, e: "Ignoră sănătatea."}
 - {id: "e7b-5", at: final, sec: grup, t: mcq, q: "Explici o părere cu…", o: ["because", "but", "or", "so as"], a: 0, e: "Because = deoarece."}
 - {id: "e7b-6", at: final, sec: grup, t: tf, q: "Poți spune „I think… because…” pentru a-ți justifica nota.", a: true, e: "Da."}
-- {id: "e7b-7", at: final, sec: pareri, t: mcq, q: "„Regular exercise” înseamnă…", o: ["mișcare regulată", "mișcare rară", "somn", "mâncare"], a: 0, e: "Regular."}
+- {id: "e7b-7", at: final, sec: pareri, t: mcq, q: "„Regular exercise” înseamnă…", o: ["mișcare regulată", "mișcare rară", "somn", "mâncare"], a: 0, e: "*Regular exercise* = mișcare regulată."}
 - {id: "e7b-8", at: final, sec: pareri, t: mcq, q: "„A wonderful thing to do” = …", o: ["un lucru minunat de făcut", "de neuitat", "de evitat", "cel mai rău"], a: 0, e: "Wonderful = minunat."}

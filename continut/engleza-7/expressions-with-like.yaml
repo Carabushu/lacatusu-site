@@ -84,16 +84,16 @@ linkuri_subsol:
 - [treasure-hunt.html, "Lecția anterioară: Photostory: The treasure hunt"]
 - [asking-for-repetition.html, "Lecția următoare: Functions: Asking for repetition and clarification"]
 intrebari:
-- {id: "e1k-m1", at: expresii, sec: expresii, t: mcq, q: "„Looks like” înseamnă…", o: ["arată ca", "miroase ca", "cântă", "vorbește"], a: 0, e: "Looks like."}
-- {id: "e1k-m2", at: expresii, sec: expresii, t: mcq, q: "„Tastes like fish” înseamnă…", o: ["are gust de pește", "miroase a pește", "arată ca un pește", "e pește"], a: 0, e: "Tastes."}
-- {id: "e1k-m3", at: expresii, sec: expresii, t: mcq, q: "„Sounds like Jim” înseamnă…", o: ["sună ca Jim", "arată ca Jim", "mirosul lui Jim", "Jim a plecat"], a: 0, e: "Sounds."}
+- {id: "e1k-m1", at: expresii, sec: expresii, t: mcq, q: "„Looks like” înseamnă…", o: ["arată ca", "miroase ca", "cântă", "vorbește"], a: 0, e: "*Looks like* = arată ca."}
+- {id: "e1k-m2", at: expresii, sec: expresii, t: mcq, q: "„Tastes like fish” înseamnă…", o: ["are gust de pește", "miroase a pește", "arată ca un pește", "e pește"], a: 0, e: "*Tastes like fish* = are gust de pește.", g: {1: "A mirosi e *smell*. *Taste* ține de gust."}}
+- {id: "e1k-m3", at: expresii, sec: expresii, t: mcq, q: "„Sounds like Jim” înseamnă…", o: ["sună ca Jim", "arată ca Jim", "mirosul lui Jim", "Jim a plecat"], a: 0, e: "*Sounds like Jim* = sună ca Jim."}
 - {id: "e1k-m4", at: expresii, sec: expresii, t: mcq, q: "„Like what?” se folosește când…", o: ["ceri un exemplu", "te superi", "pleci", "te saluți"], a: 0, e: "Exemplu."}
-- {id: "e1k-m5", at: dialog, sec: dialog, t: mcq, q: "„What's that animal?” — „It ___ a dog.”", o: ["looks like", "tastes like", "sounds", "is look"], a: 0, e: "Looks like."}
-- {id: "e1k-m6", at: dialog, sec: dialog, t: mcq, q: "„Someone's talking. Who is it?” — „It ___ Jim.”", o: ["sounds like", "looks like", "tastes like", "smells"], a: 0, e: "Sounds."}
+- {id: "e1k-m5", at: dialog, sec: dialog, t: mcq, q: "„What's that animal?” — „It ___ a dog.”", o: ["looks like", "tastes like", "sounds", "is look"], a: 0, e: "*It looks like a dog.*", g: {1: "*Taste* e pentru gust. Animalul îl vezi.", 2: "*Sounds* e pentru ce auzi, iar *like* lipsește."}}
+- {id: "e1k-m6", at: dialog, sec: dialog, t: mcq, q: "„Someone's talking. Who is it?” — „It ___ Jim.”", o: ["sounds like", "looks like", "tastes like", "smells"], a: 0, e: "*It sounds like Jim.*", g: {1: "*Looks like* e pentru ce vezi. *Someone's talking*: îl auzi."}}
 - {id: "e1k-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["looks like", "aspect"], ["sounds like", "sunet"], ["tastes like", "gust"], ["Like what?", "exemplu"]], e: "Sensuri."}
-- {id: "e1k-2", at: final, sec: expresii, t: tf, q: "„It looks like a dog” înseamnă că e sigur un câine.", a: false, e: "Doar seamănă."}
-- {id: "e1k-3", at: final, sec: test, t: mcq, q: "„I hate tomatoes.” — „I'm ___ you.”", o: ["like", "alike", "liking", "likes"], a: 0, e: "Like."}
-- {id: "e1k-4", at: final, sec: test, t: mcq, q: "„He's a nice guy.” — „He's just ___ his sister.”", o: ["like", "as", "alike", "liking"], a: 0, e: "Like."}
-- {id: "e1k-5", at: final, sec: test, t: tf, q: "Like poate fi și prepoziție (ca).", a: true, e: "Da."}
-- {id: "e1k-6", at: final, sec: dialog, t: mcq, q: "„Let's go to the cinema.” — „That ___ a great idea.”", o: ["sounds like", "looks like", "tastes like", "smells like"], a: 0, e: "Sounds like."}
-- {id: "e1k-7", at: final, sec: expresii, t: mcq, q: "Care e corectă?", o: ["It tastes like fish.", "It tastes as fish.", "It tastes fish like.", "It tasting fish."], a: 0, e: "Like."}
+- {id: "e1k-2", at: final, sec: expresii, t: tf, q: "„It looks like a dog” înseamnă că e sigur un câine.", a: false, e: "*Looks like* = seamănă cu. Poate fi și un lup.", g: "*Looks like* arată doar asemănarea. Poate fi și un lup."}
+- {id: "e1k-3", at: final, sec: test, t: mcq, q: "„I hate tomatoes.” — „I'm ___ you.”", o: ["like", "alike", "liking", "likes"], a: 0, e: "*I'm like you.*", g: {1: "*Alike* stă la sfârșit: *We are alike*. Înainte de *you* se folosește altă formă."}}
+- {id: "e1k-4", at: final, sec: test, t: mcq, q: "„He's a nice guy.” — „He's just ___ his sister.”", o: ["like", "as", "alike", "liking"], a: 0, e: "*He's just like his sister.*", g: {1: "*As* arată rolul: *He works as a teacher*. Pentru asemănare e alt cuvânt."}}
+- {id: "e1k-5", at: final, sec: test, t: tf, q: "Like poate fi și prepoziție (ca).", a: true, e: "*He's like his dad* = e ca tatăl lui. Ca verb, *like* înseamnă a plăcea."}
+- {id: "e1k-6", at: final, sec: dialog, t: mcq, q: "„Let's go to the cinema.” — „That ___ a great idea.”", o: ["sounds like", "looks like", "tastes like", "smells like"], a: 0, e: "*That sounds like a great idea.*", g: {1: "*Looks like* e pentru ce vezi. Ideea ai auzit-o."}}
+- {id: "e1k-7", at: final, sec: expresii, t: mcq, q: "Care e corectă?", o: ["It tastes like fish.", "It tastes as fish.", "It tastes fish like.", "It tasting fish."], a: 0, e: "Verbul de simț + *like*: *tastes like fish*, *smells like coffee*.", g: {1: "În română „ca” poate fi și *as*, și *like*. Pentru asemănare, engleza alege unul singur."}}

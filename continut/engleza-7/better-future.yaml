@@ -96,16 +96,16 @@ linkuri_subsol:
 - [future-news.html, "Lecția anterioară: Reading: News from the future"]
 - [future-forms.html, "Lecția următoare: Grammar: Future forms (1)"]
 intrebari:
-- {id: "e9b-m1", at: stiri, sec: stiri, t: mcq, q: "„Negative” înseamnă…", o: ["negativ, rău", "pozitiv", "neutru", "viitor"], a: 0, e: "Negative."}
+- {id: "e9b-m1", at: stiri, sec: stiri, t: mcq, q: "„Negative” înseamnă…", o: ["negativ, rău", "pozitiv", "neutru", "viitor"], a: 0, e: "*Negative* = negativ, rău."}
 - {id: "e9b-m2", at: stiri, sec: stiri, t: mcq, q: "Care titlu arată un viitor pozitiv?", o: ["A new medicine cures an illness.", "Smog covers the city.", "There is no water.", "Many people have no work."], a: 0, e: "Medicina."}
-- {id: "e9b-m3", at: parere, sec: parere, t: mcq, q: "Cum spui „după părerea mea”?", o: ["In my opinion", "Of course not", "By the way", "On the other hand"], a: 0, e: "In my opinion."}
+- {id: "e9b-m3", at: parere, sec: parere, t: mcq, q: "Cum spui „după părerea mea”?", o: ["In my opinion", "Of course not", "By the way", "On the other hand"], a: 0, e: "In my opinion.", g: {3: "*On the other hand* înseamnă „pe de altă parte”. Caută cuvântul care înseamnă părere."}}
 - {id: "e9b-m4", at: parere, sec: parere, t: mcq, q: "„I think … because …” folosește pe „because” pentru…", o: ["motiv", "timp", "loc", "întrebare"], a: 0, e: "Because = motiv."}
-- {id: "e9b-m5", at: parere, sec: parere, t: tf, q: "La valori trebuie să dai un singur răspuns corect.", a: false, e: "Contează motivele."}
+- {id: "e9b-m5", at: parere, sec: parere, t: tf, q: "La valori trebuie să dai un singur răspuns corect.", a: false, e: "Contează cum îți explici alegerea, nu ce ai ales.", g: "La valori nu există răspuns din manual. Contează cum îți explici părerea."}
 - {id: "e9b-m6", at: viitor, sec: viitor, t: mcq, q: "„World peace” înseamnă…", o: ["pace în lume", "sport", "vreme", "boală"], a: 0, e: "Peace = pace."}
 - {id: "e9b-1", at: final, sec: stiri, t: match, q: "Potrivește.", pairs: [["positive", "pozitiv"], ["negative", "negativ"], ["medicine", "medicină"], ["weather", "vreme"]], e: "Cuvinte."}
-- {id: "e9b-2", at: final, sec: viitor, t: mcq, q: "„No one is sick” înseamnă…", o: ["Nimeni nu e bolnav.", "Toți sunt bolnavi.", "Unul e bolnav.", "Medicii lipsesc."], a: 0, e: "No one = nimeni."}
-- {id: "e9b-3", at: final, sec: parere, t: mcq, q: "Care propoziție e corectă?", o: ["I agree.", "I am agree.", "I agrees.", "I agreeing."], a: 0, e: "I agree."}
+- {id: "e9b-2", at: final, sec: viitor, t: mcq, q: "„No one is sick” înseamnă…", o: ["Nimeni nu e bolnav.", "Toți sunt bolnavi.", "Unul e bolnav.", "Medicii lipsesc."], a: 0, e: "No one = nimeni.", g: {3: "*No one* înseamnă nimeni, iar *sick* înseamnă bolnav. Medicii nu apar."}}
+- {id: "e9b-3", at: final, sec: parere, t: mcq, q: "Care propoziție e corectă?", o: ["I agree.", "I am agree.", "I agrees.", "I agreeing."], a: 0, e: "*Agree* e verb, deci nu are nevoie de *am*: *I agree with you.*", g: {1: "În română spui „sunt de acord”. În engleză *agree* e verb, deci nu are nevoie de *am*.", 2: "*-s* apare doar la *he*, *she*, *it*."}}
 - {id: "e9b-4", at: final, sec: viitor, t: tf, q: "Un viitor cu aer mai curat e o idee pozitivă.", a: true, e: "Da."}
-- {id: "e9b-5", at: final, sec: parere, t: mcq, q: "„I don't think that robots replacing people is a good thing” exprimă…", o: ["o părere negativă", "o întrebare", "un ordin", "un plan"], a: 0, e: "Părere."}
-- {id: "e9b-6", at: final, sec: stiri, t: mcq, q: "Pentru fiecare titlu îți explici părerea cu…", o: ["because", "but", "or", "if"], a: 0, e: "Because."}
+- {id: "e9b-5", at: final, sec: parere, t: mcq, q: "„I don't think that robots replacing people is a good thing” exprimă…", o: ["o părere negativă", "o întrebare", "un ordin", "un plan"], a: 0, e: "*I don't think that robots replacing people is a good thing* exprimă o părere negativă."}
+- {id: "e9b-6", at: final, sec: stiri, t: mcq, q: "Pentru fiecare titlu îți explici părerea cu…", o: ["because", "but", "or", "if"], a: 0, e: "*Because* introduce motivul: *I like it because it's fun.*"}
 - {id: "e9b-7", at: final, sec: viitor, t: mcq, q: "Care e un domeniu din lecție?", o: ["technology", "history", "grammar", "geography"], a: 0, e: "Technology."}

@@ -80,16 +80,16 @@ linkuri_subsol:
 - [get-it-right-u10.html, "Lecția anterioară: Get it right"]
 - [teste-u10.html, "Teste recapitulative cu notă, unitatea 10"]
 intrebari:
-- {id: "e10z-m1", at: tabel, sec: tabel, t: mcq, q: "„This time tomorrow I ___ on a train.”", o: ["will be sitting", "will sit", "sat", "sit"], a: 0, e: "Continuu."}
-- {id: "e10z-m2", at: tabel, sec: tabel, t: mcq, q: "„Before they ___, we'll finish.”", o: ["arrive", "will arrive", "are going arrive", "arrived"], a: 0, e: "Prezent."}
-- {id: "e10z-m3", at: tabel, sec: tabel, t: mcq, q: "„I'm off to Spain.” înseamnă…", o: ["plec în Spania", "am fost în Spania", "nu plec", "Spania e aproape"], a: 0, e: "Off to."}
+- {id: "e10z-m1", at: tabel, sec: tabel, t: mcq, q: "„This time tomorrow I ___ on a train.”", o: ["will be sitting", "will sit", "sat", "sit"], a: 0, e: "*This time tomorrow I will be sitting on a train.* Continuu.", g: {1: "*Will sit* spune doar că se va întâmpla. *This time tomorrow* cere o acțiune în plină desfășurare."}}
+- {id: "e10z-m2", at: tabel, sec: tabel, t: mcq, q: "„Before they ___, we'll finish.”", o: ["arrive", "will arrive", "are going arrive", "arrived"], a: 0, e: "*Before they arrive, we'll finish.*", g: {1: "În română spui „vor ajunge”, dar după *before* engleza folosește prezentul."}}
+- {id: "e10z-m3", at: tabel, sec: tabel, t: mcq, q: "„I'm off to Spain.” înseamnă…", o: ["plec în Spania", "am fost în Spania", "nu plec", "Spania e aproape"], a: 0, e: "*I'm off to Spain* = plec în Spania.", g: {1: "„Am fost” ar fi *I've been to Spain*. *Off to* se spune când pornești la drum."}}
 - {id: "e10z-m4", at: tabel, sec: tabel, t: mcq, q: "Ce spui unui prieten trist?", o: ["Cheer up!", "Go away!", "It's your fault.", "So what?"], a: 0, e: "Cheer up."}
-- {id: "e10z-m5", at: test, sec: test, t: mcq, q: "„Looking forward to” exprimă…", o: ["optimism", "pesimism", "mânie", "somn"], a: 0, e: "Optimism."}
-- {id: "e10z-m6", at: test, sec: test, t: mcq, q: "„Apprehensive” înseamnă…", o: ["neliniștit", "vesel", "liniștit", "obosit"], a: 0, e: "Apprehensive."}
+- {id: "e10z-m5", at: test, sec: test, t: mcq, q: "„Looking forward to” exprimă…", o: ["optimism", "pesimism", "mânie", "somn"], a: 0, e: "*Looking forward to* exprimă optimism."}
+- {id: "e10z-m6", at: test, sec: test, t: mcq, q: "„Apprehensive” înseamnă…", o: ["neliniștit", "vesel", "liniștit", "obosit"], a: 0, e: "*Apprehensive* = neliniștit."}
 - {id: "e10z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["about to", "imediat"], ["off to", "plec la"], ["hang in there", "rezistă"], ["a bad feeling", "sentiment rău"]], e: "Expresii."}
-- {id: "e10z-2", at: final, sec: tabel, t: tf, q: "Pentru dovezi folosim going to.", a: true, e: "Da."}
-- {id: "e10z-3", at: final, sec: test, t: mcq, q: "Care e corectă?", o: ["I'm about to leave.", "I'm about leave.", "I'm leaving about.", "I'm about leaving."], a: 0, e: "About to."}
-- {id: "e10z-4", at: final, sec: test, t: mcq, q: "„Every cloud has a silver ___.”", o: ["lining", "line", "light", "lane"], a: 0, e: "Lining."}
+- {id: "e10z-2", at: final, sec: tabel, t: tf, q: "Pentru dovezi folosim going to.", a: true, e: "Vezi dovada acum: norii sunt negri, deci *It's going to rain*."}
+- {id: "e10z-3", at: final, sec: test, t: mcq, q: "Care e corectă?", o: ["I'm about to leave.", "I'm about leave.", "I'm leaving about.", "I'm about leaving."], a: 0, e: "*Be about to* + verbul simplu: *I'm about to leave* = sunt pe cale să plec.", g: {1: "Lipsește *to*. Expresia întreagă este *be about to* + verb.", 3: "*-ing* vine după *on the point of*. După *about to* urmează verbul simplu."}}
+- {id: "e10z-4", at: final, sec: test, t: mcq, q: "„Every cloud has a silver ___.”", o: ["lining", "line", "light", "lane"], a: 0, e: "*Every cloud has a silver lining.*", g: {2: "Seamănă cu *light at the end of the tunnel*, dar e alt idiom. Aici e vorba de căptușeala norului.", 1: "Seamănă la scris. *Line* e o linie; idiomul vorbește despre căptușeala norului."}}
 - {id: "e10z-5", at: final, sec: tabel, t: mcq, q: "Care e un citat greșit atribuit adesea?", o: ["optimist/Churchill", "2+2=4", "Pământul e rotund", "apa fierbe"], a: 0, e: "Misatribuire."}
-- {id: "e10z-6", at: final, sec: test, t: tf, q: "„Chewing gum” e interzis în Singapore în orice formă.", a: false, e: "Doar vânzarea."}
-- {id: "e10z-7", at: final, sec: tabel, t: mcq, q: "„Illegal” înseamnă…", o: ["ilegal", "legal", "vechi", "scump"], a: 0, e: "Illegal."}
+- {id: "e10z-6", at: final, sec: test, t: tf, q: "„Chewing gum” e interzis în Singapore în orice formă.", a: false, e: "Doar vânzarea.", g: "Legea se referă la vânzare și aducere în țară. Guma medicală, de la farmacie, e permisă."}
+- {id: "e10z-7", at: final, sec: tabel, t: mcq, q: "„Illegal” înseamnă…", o: ["ilegal", "legal", "vechi", "scump"], a: 0, e: "*Illegal* = ilegal."}

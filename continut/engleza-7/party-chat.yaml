@@ -98,16 +98,16 @@ linkuri_subsol:
 - [personal-goals.html, "Lecția anterioară: Self-esteem: Personal goals"]
 - [question-tags.html, "Lecția următoare: Grammar: Question tags (review)"]
 intrebari:
-- {id: "e9f-m1", at: chat, sec: chat, t: mcq, q: "„Hire a DJ” înseamnă…", o: ["a angaja un DJ", "a lăsa un DJ", "a vedea un DJ", "a opri un DJ"], a: 0, e: "Hire."}
+- {id: "e9f-m1", at: chat, sec: chat, t: mcq, q: "„Hire a DJ” înseamnă…", o: ["a angaja un DJ", "a lăsa un DJ", "a vedea un DJ", "a opri un DJ"], a: 0, e: "*Hire a DJ* = a angaja un DJ.", g: {1: "A lăsa e *leave*. *Hire* înseamnă că plătești pe cineva pentru o seară."}}
 - {id: "e9f-m2", at: chat, sec: chat, t: mcq, q: "„Deposit” înseamnă…", o: ["avans", "tort", "poster", "invitație"], a: 0, e: "Deposit = avans."}
 - {id: "e9f-m3", at: cine, sec: cine, t: mcq, q: "Cine a angajat DJ-ul?", o: ["Dan", "Tom", "Maya", "Sara"], a: 0, e: "Dan."}
 - {id: "e9f-m4", at: cine, sec: cine, t: mcq, q: "Cine face afișele?", o: ["Tom", "Dan", "Maya", "Sara"], a: 0, e: "Tom."}
-- {id: "e9f-m5", at: etichete, sec: etichete, t: mcq, q: "„You wanted me to do that, ___ you?”", o: ["didn't", "did", "don't", "aren't"], a: 0, e: "Past simple pozitiv: didn't."}
-- {id: "e9f-m6", at: etichete, sec: etichete, t: mcq, q: "„You haven't forgotten, ___ you?”", o: ["have", "haven't", "did", "are"], a: 0, e: "Negativ → pozitiv."}
+- {id: "e9f-m5", at: etichete, sec: etichete, t: mcq, q: "„You wanted me to do that, ___ you?”", o: ["didn't", "did", "don't", "aren't"], a: 0, e: "*You wanted me to do that, didn't you?* Past simple pozitiv: didn't.", g: {1: "Partea întâi e afirmativă, deci tag-ul trebuie să fie negativ.", 2: "*Wanted* e la trecut. Și tag-ul rămâne la trecut."}}
+- {id: "e9f-m6", at: etichete, sec: etichete, t: mcq, q: "„You haven't forgotten, ___ you?”", o: ["have", "haven't", "did", "are"], a: 0, e: "*You haven't forgotten, have you?* Negativ → pozitiv.", g: {1: "Partea întâi e deja negativă, deci tag-ul trebuie să fie pozitiv.", 2: "*Haven't* arată auxiliarul *have*. Tag-ul îl repetă pe el."}}
 - {id: "e9f-1", at: final, sec: cine, t: tf, q: "Maya se ocupă de mâncare și băuturi.", a: true, e: "Food."}
 - {id: "e9f-2", at: final, sec: chat, t: mcq, q: "Băuturile vin…", o: ["poimâine", "ieri", "acum", "mâine dimineață"], a: 0, e: "The day after tomorrow."}
 - {id: "e9f-3", at: final, sec: chat, t: match, q: "Potrivește.", pairs: [["poster", "afiș"], ["deposit", "avans"], ["hire", "a angaja"], ["decorate", "a decora"]], e: "Cuvinte."}
 - {id: "e9f-4", at: final, sec: cine, t: mcq, q: "Cine coordonează planul?", o: ["Sara", "Dan", "Tom", "Maya"], a: 0, e: "Sara."}
-- {id: "e9f-5", at: final, sec: etichete, t: mcq, q: "Pentru o propoziție pozitivă tag-ul este…", o: ["negativ", "pozitiv", "absent", "mereu will"], a: 0, e: "Pozitiv → negativ."}
-- {id: "e9f-6", at: final, sec: etichete, t: tf, q: "„Tom, you're doing them, aren't you?” e corect.", a: true, e: "Are → aren't."}
+- {id: "e9f-5", at: final, sec: etichete, t: mcq, q: "Pentru o propoziție pozitivă tag-ul este…", o: ["negativ", "pozitiv", "absent", "mereu will"], a: 0, e: "Părțile sunt opuse: *You like it, don't you?*", g: {1: "Cele două părți sunt opuse: una cu plus, cealaltă cu minus."}}
+- {id: "e9f-6", at: final, sec: etichete, t: tf, q: "„Tom, you're doing them, aren't you?” e corect.", a: true, e: "*You're* = *you are*: partea întâi e afirmativă, deci tag-ul e *aren't you?*"}
 - {id: "e9f-7", at: final, sec: cine, t: mcq, q: "Unde e „I've got you down for posters”?", o: ["pe lista lui Sara", "pe masă", "în clasă", "pe poster"], a: 0, e: "Lista."}

@@ -95,16 +95,16 @@ linkuri_subsol:
 - [different-perspectives.html, "Lecția următoare: Self-esteem: Different perspectives"]
 intrebari:
 - {id: "e8f-m1", at: expresii, sec: expresii, t: mcq, q: "„How exciting!” arată…", o: ["entuziasm", "tristețe", "supărare", "plictis"], a: 0, e: "Excitement."}
-- {id: "e8f-m2", at: expresii, sec: expresii, t: mcq, q: "„Oh, really?” arată…", o: ["surpriză", "plictis", "furie", "teamă"], a: 0, e: "Surprise."}
+- {id: "e8f-m2", at: expresii, sec: expresii, t: mcq, q: "„Oh, really?” arată…", o: ["surpriză", "plictis", "furie", "teamă"], a: 0, e: "Surprise.", g: {1: "Plictiseala ar fi *Whatever*. *Really?* arată că nu te așteptai."}}
 - {id: "e8f-m3", at: dialog, sec: dialog, t: mcq, q: "După „I'm going to California.” spui…", o: ["Wow! How exciting!", "Whatever.", "No.", "I know."], a: 0, e: "Entuziasm."}
 - {id: "e8f-m4", at: dialog, sec: dialog, t: mcq, q: "Ce faci după reacție?", o: ["pui o întrebare", "taci", "pleci", "mulțumești"], a: 0, e: "Întrebare."}
 - {id: "e8f-m5", at: practica, sec: practica, t: mcq, q: "Care NU arată entuziasm?", o: ["Whatever.", "Cool!", "Wow!", "How exciting!"], a: 0, e: "Whatever."}
-- {id: "e8f-m6", at: practica, sec: practica, t: mcq, q: "„What a brilliant idea!” = …", o: ["Ce idee genială!", "Ce idee proastă!", "Ce brilliant!", "Ce idee mică!"], a: 0, e: "Brilliant."}
+- {id: "e8f-m6", at: practica, sec: practica, t: mcq, q: "„What a brilliant idea!” = …", o: ["Ce idee genială!", "Ce idee proastă!", "Ce brilliant!", "Ce idee mică!"], a: 0, e: "*What a brilliant idea!* = Ce idee genială!"}
 - {id: "e8f-1", at: final, sec: expresii, t: match, q: "Potrivește.", pairs: [["Wow!", "uau"], ["That's amazing!", "e uimitor"], ["Oh, really?", "a, serios?"], ["Cool!", "grozav"]], e: "Fraze."}
 - {id: "e8f-2", at: final, sec: expresii, t: tf, q: "„That sounds wonderful!” arată entuziasm.", a: true, e: "Da."}
-- {id: "e8f-3", at: final, sec: dialog, t: mcq, q: "„___ sounds exciting!”", o: ["That", "This one", "Those", "These"], a: 0, e: "That sounds exciting."}
+- {id: "e8f-3", at: final, sec: dialog, t: mcq, q: "„___ sounds exciting!”", o: ["That", "This one", "Those", "These"], a: 0, e: "*That sounds exciting!*", g: {1: "*One* e în plus. Cuvântul arată spre ce tocmai a spus prietenul.", 2: "*Those* e plural, dar verbul e *sounds*, cu *-s*."}}
 - {id: "e8f-4", at: final, sec: dialog, t: mcq, q: "Cum continui dialogul după „Wow!”?", o: ["How long are you going to stay?", "I don't care.", "Good night.", "See you."], a: 0, e: "Întrebare."}
-- {id: "e8f-5", at: final, sec: practica, t: mcq, q: "Completează: „What a ___ idea!”", o: ["brilliant", "brilliantly", "a brilliant", "brilliants"], a: 0, e: "Brilliant."}
+- {id: "e8f-5", at: final, sec: practica, t: mcq, q: "Completează: „What a ___ idea!”", o: ["brilliant", "brilliantly", "a brilliant", "brilliants"], a: 0, e: "*What a brilliant idea!*", g: {1: "*-ly* face un adverb. Înaintea unui substantiv stă adjectivul.", 2: "*A* apare deja după *What*."}}
 - {id: "e8f-6", at: final, sec: practica, t: tf, q: "Cu „What a …!” folosim „a” înainte de substantiv singular.", a: true, e: "What a brilliant idea."}
-- {id: "e8f-7", at: final, sec: expresii, t: mcq, q: "„Incredible!” = …", o: ["incredibil", "incredibilă mereu", "nu cred", "nu știu"], a: 0, e: "Incredible."}
+- {id: "e8f-7", at: final, sec: expresii, t: mcq, q: "„Incredible!” = …", o: ["incredibil", "incredibilă mereu", "nu cred", "nu știu"], a: 0, e: "*Incredible!* = incredibil."}
 - {id: "e8f-8", at: final, sec: expresii, t: mcq, q: "„How exciting!” e urmată de…", o: ["o întrebare", "un salut", "o ofertă", "un număr"], a: 0, e: "Întrebare."}

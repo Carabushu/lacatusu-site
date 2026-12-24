@@ -95,16 +95,16 @@ linkuri_subsol:
 - [present-perfect-simple.html, "Lecția anterioară: Grammar: Present perfect simple"]
 - [ever-never.html, "Lecția următoare: Grammar: Present perfect with ever / never"]
 intrebari:
-- {id: "e3d-m1", at: transport, sec: transport, t: mcq, q: "„A tram” înseamnă…", o: ["un tramvai", "un avion", "o barcă", "o bicicletă"], a: 0, e: "Tram."}
-- {id: "e3d-m2", at: transport, sec: transport, t: mcq, q: "„An underground train” înseamnă…", o: ["metrou", "tren de noapte", "avion", "barcă"], a: 0, e: "Underground."}
-- {id: "e3d-m3", at: verbe, sec: verbe, t: mcq, q: "„Miss the bus” înseamnă…", o: ["a pierde autobuzul", "a prinde", "a conduce", "a lua"], a: 0, e: "Miss."}
-- {id: "e3d-m4", at: verbe, sec: verbe, t: mcq, q: "Verb pentru motocicletă:", o: ["ride", "drive", "fly", "catch"], a: 0, e: "Ride."}
-- {id: "e3d-m5", at: exercitii, sec: exercitii, t: mcq, q: "„We ___ to France by car.” (conduce, trecut)", o: ["drove", "rode", "flew", "caught"], a: 0, e: "Drove."}
-- {id: "e3d-m6", at: exercitii, sec: exercitii, t: mcq, q: "„The rain was terrible so we ___ a taxi.”", o: ["took", "rode", "flew", "missed"], a: 0, e: "Took."}
+- {id: "e3d-m1", at: transport, sec: transport, t: mcq, q: "„A tram” înseamnă…", o: ["un tramvai", "un avion", "o barcă", "o bicicletă"], a: 0, e: "*A tram* = un tramvai."}
+- {id: "e3d-m2", at: transport, sec: transport, t: mcq, q: "„An underground train” înseamnă…", o: ["metrou", "tren de noapte", "avion", "barcă"], a: 0, e: "*An underground train* = metrou.", g: {1: "„De noapte” nu apare. *Under* înseamnă sub, *ground* pământ."}}
+- {id: "e3d-m3", at: verbe, sec: verbe, t: mcq, q: "„Miss the bus” înseamnă…", o: ["a pierde autobuzul", "a prinde", "a conduce", "a lua"], a: 0, e: "*Miss the bus* = a pierde autobuzul.", g: {1: "A prinde e *catch*. *Miss* e opusul."}}
+- {id: "e3d-m4", at: verbe, sec: verbe, t: mcq, q: "Verb pentru motocicletă:", o: ["ride", "drive", "fly", "catch"], a: 0, e: "Ride.", g: {1: "*Drive* e pentru mașini, unde stai înăuntru. Pe motocicletă stai călare."}}
+- {id: "e3d-m5", at: exercitii, sec: exercitii, t: mcq, q: "„We ___ to France by car.” (conduce, trecut)", o: ["drove", "rode", "flew", "caught"], a: 0, e: "*We drove to France by car.*", g: {1: "*Rode* e pentru bicicletă, cal, motocicletă. *By car* cere alt verb."}}
+- {id: "e3d-m6", at: exercitii, sec: exercitii, t: mcq, q: "„The rain was terrible so we ___ a taxi.”", o: ["took", "rode", "flew", "missed"], a: 0, e: "*The rain was terrible so we took a taxi.*", g: {1: "*Rode* e pentru bicicletă sau cal. Un taxi îl „iei”.", 3: "*Missed* înseamnă că l-ai pierdut. Ploaia te-a făcut să ai nevoie de el."}}
 - {id: "e3d-1", at: final, sec: transport, t: match, q: "Potrivește.", pairs: [["helicopter", "elicopter"], ["minibus", "microbuz"], ["tram", "tramvai"], ["scooter", "scuter"]], e: "Transport."}
 - {id: "e3d-2", at: final, sec: verbe, t: tf, q: "Zbori într-un elicopter: fly.", a: true, e: "Da."}
-- {id: "e3d-3", at: final, sec: verbe, t: tf, q: "Conduci o bicicletă.", a: false, e: "Ride."}
-- {id: "e3d-4", at: final, sec: exercitii, t: mcq, q: "„I have never ___ in a helicopter.”", o: ["flown", "flew", "fly", "flies"], a: 0, e: "Flown."}
-- {id: "e3d-5", at: final, sec: exercitii, t: mcq, q: "„I ran fast but I didn't ___ the train.”", o: ["catch", "ride", "fly", "drive"], a: 0, e: "Catch."}
+- {id: "e3d-3", at: final, sec: verbe, t: tf, q: "Conduci o bicicletă.", a: false, e: "Ride.", g: "În engleză, *drive* e pentru mașini. Bicicleta are alt verb, ca și calul."}
+- {id: "e3d-4", at: final, sec: exercitii, t: mcq, q: "„I have never ___ in a helicopter.”", o: ["flown", "flew", "fly", "flies"], a: 0, e: "*I have never flown in a helicopter.*", g: {1: "*Flew* e a doua formă. După *have* vine a treia."}}
+- {id: "e3d-5", at: final, sec: exercitii, t: mcq, q: "„I ran fast but I didn't ___ the train.”", o: ["catch", "ride", "fly", "drive"], a: 0, e: "*I ran fast but I didn't catch the train.*"}
 - {id: "e3d-6", at: final, sec: transport, t: tf, q: "O motocicletă se numește „motorbike”.", a: true, e: "Da."}
-- {id: "e3d-7", at: final, sec: verbe, t: mcq, q: "„Take a taxi” înseamnă…", o: ["a lua un taxi", "a conduce un taxi", "a pierde un taxi", "a vinde"], a: 0, e: "Take."}
+- {id: "e3d-7", at: final, sec: verbe, t: mcq, q: "„Take a taxi” înseamnă…", o: ["a lua un taxi", "a conduce un taxi", "a pierde un taxi", "a vinde"], a: 0, e: "*Take a taxi* = a lua un taxi.", g: {1: "A conduce e *drive*. *Take* înseamnă că ești pasager."}}

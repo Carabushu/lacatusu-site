@@ -97,11 +97,11 @@ linkuri_subsol:
 - [agreeing.html, "Lecția anterioară: Functions: Checking information and agreeing"]
 - [forum-post.html, "Lecția următoare: Writing: A forum post"]
 intrebari:
-- {id: "e9n-m1", at: articol, sec: articol, t: mcq, q: "„Synthetic” înseamnă…", o: ["artificial", "natural", "vechi", "sănătos"], a: 0, e: "Synthetic."}
-- {id: "e9n-m2", at: articol, sec: articol, t: mcq, q: "„Aging” înseamnă…", o: ["îmbătrânire", "tinerețe", "mâncare", "muncă"], a: 0, e: "Aging."}
+- {id: "e9n-m1", at: articol, sec: articol, t: mcq, q: "„Synthetic” înseamnă…", o: ["artificial", "natural", "vechi", "sănătos"], a: 0, e: "*Synthetic* = artificial.", g: {1: "Natural e opusul. *Synthetic* seamănă cu „sintetic”: făcut de om."}}
+- {id: "e9n-m2", at: articol, sec: articol, t: mcq, q: "„Aging” înseamnă…", o: ["îmbătrânire", "tinerețe", "mâncare", "muncă"], a: 0, e: "*Aging* = îmbătrânire."}
 - {id: "e9n-m3", at: titluri, sec: titluri, t: mcq, q: "Paragraful despre roboți și locuri de muncă are titlul…", o: ["Working in the future", "Eating habits", "How will we travel?", "School"], a: 0, e: "Muncă."}
-- {id: "e9n-m4", at: titluri, sec: titluri, t: mcq, q: "„Rockets” înseamnă…", o: ["rachete", "roboți", "trenuri", "biciclete"], a: 0, e: "Rockets."}
-- {id: "e9n-m5", at: opinie, sec: opinie, t: mcq, q: "„Colonise” înseamnă…", o: ["a coloniza", "a vizita", "a părăsi", "a vinde"], a: 0, e: "Colonise."}
+- {id: "e9n-m4", at: titluri, sec: titluri, t: mcq, q: "„Rockets” înseamnă…", o: ["rachete", "roboți", "trenuri", "biciclete"], a: 0, e: "*Rockets* = rachete."}
+- {id: "e9n-m5", at: opinie, sec: opinie, t: mcq, q: "„Colonise” înseamnă…", o: ["a coloniza", "a vizita", "a părăsi", "a vinde"], a: 0, e: "*Colonise* = a coloniza.", g: {1: "A vizita e *visit*. *Colonise* înseamnă să te stabilești acolo."}}
 - {id: "e9n-m6", at: opinie, sec: opinie, t: mcq, q: "Articolul este…", o: ["o predicție", "un fapt sigur", "o poveste de aventuri", "un test"], a: 0, e: "Predicție."}
 - {id: "e9n-1", at: final, sec: titluri, t: match, q: "Potrivește.", pairs: [["aging", "îmbătrânire"], ["innovation", "noutate"], ["expand", "a se extinde"], ["synthetic", "artificial"]], e: "Cuvinte."}
 - {id: "e9n-2", at: final, sec: opinie, t: tf, q: "Nimeni nu poate ști sigur cum va fi viața peste 100 de ani.", a: true, e: "Da."}
@@ -109,4 +109,4 @@ intrebari:
 - {id: "e9n-4", at: final, sec: articol, t: mcq, q: "Ce vor face roboții?", o: ["vor face muncile periculoase", "vor învăța în locul copiilor", "vor conduce școlile", "vor mânca"], a: 0, e: "Dangerous jobs."}
 - {id: "e9n-5", at: final, sec: titluri, t: tf, q: "La test toate titlurile se folosesc.", a: false, e: "Două titluri sunt în plus."}
 - {id: "e9n-6", at: final, sec: opinie, t: mcq, q: "Cum îți dai părerea?", o: ["I think … because …", "Yes no maybe", "Never ever", "So do I"], a: 0, e: "I think… because."}
-- {id: "e9n-7", at: final, sec: articol, t: mcq, q: "„Innovation” înseamnă…", o: ["o idee sau un produs nou", "o școală veche", "o planetă", "o mașină"], a: 0, e: "Innovation."}
+- {id: "e9n-7", at: final, sec: articol, t: mcq, q: "„Innovation” înseamnă…", o: ["o idee sau un produs nou", "o școală veche", "o planetă", "o mașină"], a: 0, e: "*Innovation* = o idee sau un produs nou."}

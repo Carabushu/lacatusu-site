@@ -136,16 +136,16 @@ linkuri_subsol:
 - [all-some-none-of-them.html, "Lecția anterioară: all / some / none / any of them"]
 - [prepositional-verbs.html, "Lecția următoare: Prepositional verbs"]
 intrebari:
-- {id: "e5e-m1", at: tipuri, sec: tipuri, t: mcq, q: "Un mesaj afișat public, cu preț și telefon, este…", o: ["un anunț (notice)", "un email", "o notă personală", "un text message"], a: 0, e: "Anunțul e public."}
+- {id: "e5e-m1", at: tipuri, sec: tipuri, t: mcq, q: "Un mesaj afișat public, cu preț și telefon, este…", o: ["un anunț (notice)", "un email", "o notă personală", "un text message"], a: 0, e: "Anunțul e public.", g: {1: "Un email merge la o persoană. Anunțul îl vede toată lumea."}}
 - {id: "e5e-m2", at: tipuri, sec: tipuri, t: tf, q: "Un email are, de obicei, salut și încheiere.", a: true, e: "Hi Leo, … Best wishes."}
 - {id: "e5e-m3", at: povestea, sec: povestea, t: mcq, q: "Cine vinde skateboard-ul?", o: ["Leo", "Kim", "Mama lui Kim", "Un profesor"], a: 0, e: "Notice-ul e al lui Leo."}
 - {id: "e5e-m4", at: povestea, sec: povestea, t: mcq, q: "Mesajul „Hi Leo, saw your notice at school” este…", o: ["un text message", "un anunț", "un email", "o notă"], a: 0, e: "Kim îi scrie pe telefon."}
 - {id: "e5e-m5", at: ordine, sec: ordine, t: mcq, q: "Care mesaj vine ultimul?", o: ["Leo: OK for £25.", "Leo: skateboard for sale.", "Kim: Is it still for sale?", "Kim: I tried a skateboard."], a: 0, e: "Leo acceptă oferta."}
 - {id: "e5e-m6", at: intrebari, sec: intrebari, t: mcq, q: "Scopul emailului lui Kim este…", o: ["să negocieze prețul", "să vândă ceva", "să-l invite la film", "să-i mulțumească"], a: 0, e: "Would you take £25?"}
 - {id: "e5e-1", at: final, sec: tipuri, t: match, q: "Potrivește mesajul cu tipul.", pairs: [["Skateboard, £35, phone Leo.", "notice"], ["Hi Leo, saw your notice…", "text message"], ["Hi Leo, I've thought about it…", "email"], ["Kim, OK for £25. Leo", "note"]], e: "Forma arată tipul."}
-- {id: "e5e-2", at: final, sec: povestea, t: tf, q: "Kim a plătit 35 de lire.", a: false, e: "Kim a cerut 25, Leo a acceptat 25."}
+- {id: "e5e-2", at: final, sec: povestea, t: tf, q: "Kim a plătit 35 de lire.", a: false, e: "Kim a cerut 25, Leo a acceptat 25.", g: "35 era prețul din anunț. Kim a propus mai puțin, iar Leo a spus OK."}
 - {id: "e5e-3", at: final, sec: povestea, t: mcq, q: "Unde se întâlnesc Kim și Leo?", o: ["la skate park", "la școală", "acasă la Leo", "la magazin"], a: 0, e: "Come to the skate park at 4."}
-- {id: "e5e-4", at: final, sec: ordine, t: mcq, q: "„Saw your notice” trebuie să vină…", o: ["după anunț", "înaintea anunțului", "după ultimul mesaj", "fără legătură cu anunțul"], a: 0, e: "Kim a văzut deja anunțul."}
+- {id: "e5e-4", at: final, sec: ordine, t: mcq, q: "„Saw your notice” trebuie să vină…", o: ["după anunț", "înaintea anunțului", "după ultimul mesaj", "fără legătură cu anunțul"], a: 0, e: "Kim a văzut deja anunțul.", g: {1: "*Saw your notice* înseamnă că anunțul exista deja."}}
 - {id: "e5e-5", at: final, sec: intrebari, t: mcq, q: "„Would you take £25?” este o…", o: ["cerere politicoasă de preț mai mic", "refuzul categoric", "o invitație", "o glumă"], a: 0, e: "Negociere politicoasă."}
 - {id: "e5e-6", at: final, sec: intrebari, t: tf, q: "La întrebările A, B, C, cuvintele ca „always” și „never” pot fi capcane.", a: true, e: "Spun mai mult decât textul."}
 - {id: "e5e-7", at: final, sec: intrebari, t: mcq, q: "Self-esteem înseamnă…", o: ["încredere în sine", "un tip de mesaj", "o aplicație", "un cuvânt rar"], a: 0, e: "Stimă de sine."}

@@ -89,16 +89,16 @@ linkuri_subsol:
 - [have-to.html, "Lecția anterioară: Grammar: have to / don't have to"]
 - [should-shouldnt.html, "Lecția următoare: Grammar: should / shouldn't"]
 intrebari:
-- {id: "e1d-m1", at: aparate, sec: aparate, t: mcq, q: "„Torch” înseamnă…", o: ["lanternă", "torță", "telefon", "lampă de birou"], a: 0, e: "Torch."}
-- {id: "e1d-m2", at: aparate, sec: aparate, t: mcq, q: "„Headphones” înseamnă…", o: ["căști", "difuzoare", "ecran", "tastatură"], a: 0, e: "Headphones."}
-- {id: "e1d-m3", at: aparate, sec: aparate, t: mcq, q: "„Remote control” înseamnă…", o: ["telecomandă", "robot", "aparat foto", "calculator"], a: 0, e: "Remote."}
-- {id: "e1d-m4", at: aparate, sec: aparate, t: mcq, q: "„Hair dryer” înseamnă…", o: ["uscător de păr", "pieptene", "periuță", "foarfece"], a: 0, e: "Hair dryer."}
+- {id: "e1d-m1", at: aparate, sec: aparate, t: mcq, q: "„Torch” înseamnă…", o: ["lanternă", "torță", "telefon", "lampă de birou"], a: 0, e: "*Torch* = lanternă.", g: {1: "Torță e sensul vechi. În casă, în engleza britanică, *torch* are baterii."}}
+- {id: "e1d-m2", at: aparate, sec: aparate, t: mcq, q: "„Headphones” înseamnă…", o: ["căști", "difuzoare", "ecran", "tastatură"], a: 0, e: "*Headphones* = căști.", g: {1: "Difuzoarele sunt *speakers*. *Head* înseamnă cap: stau pe el."}}
+- {id: "e1d-m3", at: aparate, sec: aparate, t: mcq, q: "„Remote control” înseamnă…", o: ["telecomandă", "robot", "aparat foto", "calculator"], a: 0, e: "*Remote control* = telecomandă."}
+- {id: "e1d-m4", at: aparate, sec: aparate, t: mcq, q: "„Hair dryer” înseamnă…", o: ["uscător de păr", "pieptene", "periuță", "foarfece"], a: 0, e: "*Hair dryer* = uscător de păr."}
 - {id: "e1d-m5", at: folosire, sec: folosire, t: mcq, q: "Aparatul care îți arată drumul:", o: ["satnav / GPS", "calculator", "MP3 player", "coffee machine"], a: 0, e: "GPS."}
 - {id: "e1d-m6", at: folosire, sec: folosire, t: mcq, q: "Faci cafea cu…", o: ["coffee machine", "torch", "calculator", "docking station"], a: 0, e: "Coffee machine."}
 - {id: "e1d-1", at: final, sec: aparate, t: match, q: "Potrivește.", pairs: [["torch", "lanternă"], ["headphones", "căști"], ["calculator", "calculator de buzunar"], ["games console", "consolă de jocuri"]], e: "Aparate."}
-- {id: "e1d-2", at: final, sec: aparate, t: tf, q: "„Rarely” înseamnă „des”.", a: false, e: "Rarely = rar."}
+- {id: "e1d-2", at: final, sec: aparate, t: tf, q: "„Rarely” înseamnă „des”.", a: false, e: "Rarely = rar.", g: "Des e *often*. *Rarely* seamănă cu „rar” din română."}
 - {id: "e1d-3", at: final, sec: test, t: mcq, q: "„It's very dark. I can't see anything.” — ___", o: ["Here's a torch for you.", "You need headphones.", "Use a calculator.", "Use a hair dryer."], a: 0, e: "Torch."}
-- {id: "e1d-4", at: final, sec: test, t: mcq, q: "În SUA, „torch” se spune…", o: ["flashlight", "lamp", "satnav", "tablet"], a: 0, e: "Flashlight."}
+- {id: "e1d-4", at: final, sec: test, t: mcq, q: "În SUA, „torch” se spune…", o: ["flashlight", "lamp", "satnav", "tablet"], a: 0, e: "Flashlight.", g: {1: "*Lamp* e lampa de pe birou. Americanii au un cuvânt compus cu *light*."}}
 - {id: "e1d-5", at: final, sec: folosire, t: tf, q: "„I use it almost every day” înseamnă foarte des.", a: true, e: "Da."}
 - {id: "e1d-6", at: final, sec: folosire, t: mcq, q: "Asculți muzică cu…", o: ["MP3 player și căști", "calculator", "torch", "coffee machine"], a: 0, e: "MP3."}
-- {id: "e1d-7", at: final, sec: aparate, t: mcq, q: "„Games console” este…", o: ["consolă de jocuri", "calculator", "telecomandă", "aparat foto"], a: 0, e: "Games console."}
+- {id: "e1d-7", at: final, sec: aparate, t: mcq, q: "„Games console” este…", o: ["consolă de jocuri", "calculator", "telecomandă", "aparat foto"], a: 0, e: "*Games console* este consolă de jocuri."}

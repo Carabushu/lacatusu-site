@@ -106,17 +106,17 @@ linkuri_subsol:
 - [exercise-and-health.html, "Lecția anterioară: Values: Exercise and health"]
 - [parts-of-the-body.html, "Lecția următoare: Vocabulary: Parts of the body"]
 intrebari:
-- {id: "e7c-m1", at: forma, sec: forma, t: mcq, q: "Negativul lui „will”:", o: ["won't", "willn't", "don't", "not will"], a: 0, e: "Will not = won't."}
-- {id: "e7c-m2", at: forma, sec: forma, t: mcq, q: "„___ she come?”", o: ["Will", "Does", "Is", "Do"], a: 0, e: "Will she come?"}
-- {id: "e7c-m3", at: dialog, sec: dialog, t: mcq, q: "„You ___ be fine.” (încurajare)", o: ["'ll", "won't", "aren't", "don't"], a: 0, e: "'ll = will."}
-- {id: "e7c-m4", at: dialog, sec: dialog, t: tf, q: "După „will” verbul primește „to”.", a: false, e: "Fără to."}
-- {id: "e7c-m5", at: test, sec: test, t: mcq, q: "„I'm sure I ___ get the answers right.” (nu sunt sigur)", o: ["won't", "will", "am", "do"], a: 0, e: "Sens negativ."}
-- {id: "e7c-m6", at: test, sec: test, t: mcq, q: "Sunetul /h/ se aude în…", o: ["hair", "hour", "honest", "heir"], a: 0, e: "Hair; la hour/honest nu se aude."}
+- {id: "e7c-m1", at: forma, sec: forma, t: mcq, q: "Negativul lui „will”:", o: ["won't", "willn't", "don't", "not will"], a: 0, e: "Will not = won't.", g: {1: "*Willn't* pare logic, dar forma scurtă e neregulată."}}
+- {id: "e7c-m2", at: forma, sec: forma, t: mcq, q: "„___ she come?”", o: ["Will", "Does", "Is", "Do"], a: 0, e: "*Will she come?*", g: {1: "*Does she come* întreabă despre un obicei. Aici e viitorul.", 2: "*Is* cere *-ing*. Aici urmează verbul simplu."}}
+- {id: "e7c-m3", at: dialog, sec: dialog, t: mcq, q: "„You ___ be fine.” (încurajare)", o: ["'ll", "won't", "aren't", "don't"], a: 0, e: "*You'll be fine.* 'll = will.", g: {1: "*Won't* i-ar spune că nu va fi bine. Tu îl încurajezi."}}
+- {id: "e7c-m4", at: dialog, sec: dialog, t: tf, q: "După „will” verbul primește „to”.", a: false, e: "*Will* e verb modal: *She will come*, nu *will to come*.", g: "În română spui „o să merg”. După *will* nu se pune *to*."}
+- {id: "e7c-m5", at: test, sec: test, t: mcq, q: "„I'm sure I ___ get the answers right.” (nu sunt sigur)", o: ["won't", "will", "am", "do"], a: 0, e: "*I'm sure I won't get the answers right.* Sens negativ."}
+- {id: "e7c-m6", at: test, sec: test, t: mcq, q: "Sunetul /h/ se aude în…", o: ["hair", "hour", "honest", "heir"], a: 0, e: "Hair; la hour/honest nu se aude.", g: {1: "Aici *h* nu se aude: cuvântul începe direct cu vocala.", 2: "Aici *h* nu se aude: cuvântul începe direct cu vocala."}}
 - {id: "e7c-1", at: final, sec: forma, t: match, q: "Potrivește.", pairs: [["I'll", "I will"], ["won't", "will not"], ["she'll", "she will"], ["they'll", "they will"]], e: "Contrageri."}
-- {id: "e7c-2", at: final, sec: forma, t: mcq, q: "Răspuns scurt corect:", o: ["Yes, it will.", "Yes, it wills.", "Yes, it is.", "Yes, it do."], a: 0, e: "Yes, it will."}
-- {id: "e7c-3", at: final, sec: dialog, t: mcq, q: "„Our muscles ___ be as strong as now.”", o: ["won't", "will", "are", "do"], a: 0, e: "Predicție negativă."}
-- {id: "e7c-4", at: final, sec: dialog, t: tf, q: "„Will” se schimbă după persoană (he wills).", a: false, e: "Nu se schimbă."}
-- {id: "e7c-5", at: final, sec: test, t: mcq, q: "Completează: „The teacher ___ you the test on Wednesday.”", o: ["will give", "will to give", "gives will", "will gives"], a: 0, e: "Will + give."}
-- {id: "e7c-6", at: final, sec: test, t: mcq, q: "Care e corectă?", o: ["It won't rain.", "It won't to rain.", "It not will rain.", "It willn't rain."], a: 0, e: "Won't + verb simplu."}
-- {id: "e7c-7", at: final, sec: forma, t: mcq, q: "Pentru ce folosim „will”?", o: ["predicții", "obiceiuri", "trecut", "ordine"], a: 0, e: "Predicții."}
-- {id: "e7c-8", at: final, sec: forma, t: tf, q: "„They'll” = „they will”.", a: true, e: "Contragere."}
+- {id: "e7c-2", at: final, sec: forma, t: mcq, q: "Răspuns scurt corect:", o: ["Yes, it will.", "Yes, it wills.", "Yes, it is.", "Yes, it do."], a: 0, e: "Răspunsul scurt repetă auxiliarul din întrebare: *Will it…? Yes, it will.*", g: {1: "Verbele modale nu primesc *-s*, nici la *he* sau *it*."}}
+- {id: "e7c-3", at: final, sec: dialog, t: mcq, q: "„Our muscles ___ be as strong as now.”", o: ["won't", "will", "are", "do"], a: 0, e: "*Our muscles won't be as strong as now.* Predicție negativă.", g: {2: "Urmează *be*, forma simplă, deci înainte stă un verb modal."}}
+- {id: "e7c-4", at: final, sec: dialog, t: tf, q: "„Will” se schimbă după persoană (he wills).", a: false, e: "*Will* are o singură formă: *I will, he will, they will*.", g: "Verbele modale nu primesc *-s*, nici la *he* sau *it*."}
+- {id: "e7c-5", at: final, sec: test, t: mcq, q: "Completează: „The teacher ___ you the test on Wednesday.”", o: ["will give", "will to give", "gives will", "will gives"], a: 0, e: "*The teacher will give you the test on Wednesday.* Will + give.", g: {1: "În română spui „o să dea”. După *will* și *won't* nu se pune *to*.", 3: "După *will* verbul rămâne simplu, fără *-s*."}}
+- {id: "e7c-6", at: final, sec: test, t: mcq, q: "Care e corectă?", o: ["It won't rain.", "It won't to rain.", "It not will rain.", "It willn't rain."], a: 0, e: "*Won't* + verbul simplu: *It won't rain.*", g: {3: "*Willn't* pare logic, dar forma scurtă e neregulată.", 1: "În română spui „o să dea”. După *will* și *won't* nu se pune *to*."}}
+- {id: "e7c-7", at: final, sec: forma, t: mcq, q: "Pentru ce folosim „will”?", o: ["predicții", "obiceiuri", "trecut", "ordine"], a: 0, e: "O părere despre viitor se spune cu *will*: *I think it will rain.*"}
+- {id: "e7c-8", at: final, sec: forma, t: tf, q: "„They'll” = „they will”.", a: true, e: "*'ll* e forma scurtă a lui *will*: *They'll come.*"}

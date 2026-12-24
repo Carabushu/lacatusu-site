@@ -101,13 +101,13 @@ intrebari:
 - {id: "e2k-m1", at: model, sec: model, t: mcq, q: "Cine a câștigat finala?", o: ["echipa roșie", "echipa albastră", "nimeni", "arbitrul"], a: 0, e: "Red."}
 - {id: "e2k-m2", at: model, sec: model, t: mcq, q: "Cu cine a mers autorul la meci?", o: ["cu vărul lui", "singur", "cu profesorul", "cu antrenorul"], a: 0, e: "Cousin."}
 - {id: "e2k-m3", at: structura, sec: structura, t: mcq, q: "Paragraful 3 descrie…", o: ["ce s-a întâmplat după", "introducerea", "detaliile meciului", "numele jucătorilor"], a: 0, e: "După."}
-- {id: "e2k-m4", at: structura, sec: structura, t: mcq, q: "„Lucky” înseamnă…", o: ["norocos", "trist", "obosit", "plictisit"], a: 0, e: "Lucky."}
+- {id: "e2k-m4", at: structura, sec: structura, t: mcq, q: "„Lucky” înseamnă…", o: ["norocos", "trist", "obosit", "plictisit"], a: 0, e: "*Lucky* = norocos."}
 - {id: "e2k-m5", at: scrie, sec: scrie, t: mcq, q: "Câte cuvinte are articolul?", o: ["80–100", "5", "1000", "2"], a: 0, e: "80–100."}
 - {id: "e2k-m6", at: scrie, sec: scrie, t: mcq, q: "Ce NU pui în articol?", o: ["date personale", "adjective", "titlu", "paragrafe"], a: 0, e: "Date personale."}
 - {id: "e2k-1", at: final, sec: structura, t: match, q: "Potrivește.", pairs: [["paragraph 1", "introducere"], ["paragraph 2", "detaliile meciului"], ["paragraph 3", "după eveniment"], ["adjective", "cuvânt care descrie"]], e: "Structura."}
 - {id: "e2k-2", at: final, sec: structura, t: tf, q: "Articolul are trei paragrafe.", a: true, e: "Da."}
-- {id: "e2k-3", at: final, sec: model, t: mcq, q: "„The hall was full” înseamnă…", o: ["sala era plină", "sala era goală", "sala era mică", "sala era închisă"], a: 0, e: "Full."}
-- {id: "e2k-4", at: final, sec: model, t: mcq, q: "„Excited” înseamnă…", o: ["entuziasmat", "plictisit", "obosit", "trist"], a: 0, e: "Excited."}
-- {id: "e2k-5", at: final, sec: scrie, t: tf, q: "În primul paragraf spui ce s-a întâmplat după meci.", a: false, e: "Introducere."}
-- {id: "e2k-6", at: final, sec: scrie, t: mcq, q: "„Autograph” înseamnă…", o: ["autograf", "fotografie", "bilet", "steag"], a: 0, e: "Autograph."}
-- {id: "e2k-7", at: final, sec: structura, t: mcq, q: "„Fantastic” e…", o: ["un adjectiv", "un verb", "o prepoziție", "un număr"], a: 0, e: "Adjectiv."}
+- {id: "e2k-3", at: final, sec: model, t: mcq, q: "„The hall was full” înseamnă…", o: ["sala era plină", "sala era goală", "sala era mică", "sala era închisă"], a: 0, e: "*The hall was full* = sala era plină."}
+- {id: "e2k-4", at: final, sec: model, t: mcq, q: "„Excited” înseamnă…", o: ["entuziasmat", "plictisit", "obosit", "trist"], a: 0, e: "*Excited* = entuziasmat."}
+- {id: "e2k-5", at: final, sec: scrie, t: tf, q: "În primul paragraf spui ce s-a întâmplat după meci.", a: false, e: "Introducere.", g: "După meci vine la sfârșit. Întâi spui unde ai fost și cu cine."}
+- {id: "e2k-6", at: final, sec: scrie, t: mcq, q: "„Autograph” înseamnă…", o: ["autograf", "fotografie", "bilet", "steag"], a: 0, e: "*Autograph* = autograf."}
+- {id: "e2k-7", at: final, sec: structura, t: mcq, q: "„Fantastic” e…", o: ["un adjectiv", "un verb", "o prepoziție", "un număr"], a: 0, e: "*Fantastic* e un adjectiv."}

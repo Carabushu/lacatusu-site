@@ -95,16 +95,16 @@ linkuri_subsol:
 - [about-to-off-to.html, "Lecția anterioară: Vocabulary: about to, off to, on the point of"]
 - [future-continuous.html, "Lecția următoare: Grammar: Future continuous"]
 intrebari:
-- {id: "e10e-m1", at: idiom, sec: idiom, t: mcq, q: "„Silver lining” e…", o: ["partea bună dintr-o situație proastă", "un nor", "un obiect", "o piatră"], a: 0, e: "Idiom."}
-- {id: "e10e-m2", at: idiom, sec: idiom, t: mcq, q: "„On the bright side” înseamnă…", o: ["din partea bună", "în partea cealaltă", "pe întuneric", "pe stradă"], a: 0, e: "Bright side."}
-- {id: "e10e-m3", at: idiom, sec: idiom, t: mcq, q: "Completează: „Every cloud has a silver ___.”", o: ["lining", "line", "light", "lane"], a: 0, e: "Lining."}
-- {id: "e10e-m4", at: idiom, sec: idiom, t: mcq, q: "„Light at the end of the tunnel” = …", o: ["speranță", "un tren", "o mașină", "o lanternă"], a: 0, e: "Speranță."}
-- {id: "e10e-m5", at: joc, sec: joc, t: mcq, q: "Care e partea bună a unui test nereușit?", o: ["știi ce să repeți", "nu ai nimic de făcut", "nu mai înveți", "ești supărat"], a: 0, e: "Revise."}
+- {id: "e10e-m1", at: idiom, sec: idiom, t: mcq, q: "„Silver lining” e…", o: ["partea bună dintr-o situație proastă", "un nor", "un obiect", "o piatră"], a: 0, e: "*Silver lining* e partea bună dintr-o situație proastă."}
+- {id: "e10e-m2", at: idiom, sec: idiom, t: mcq, q: "„On the bright side” înseamnă…", o: ["din partea bună", "în partea cealaltă", "pe întuneric", "pe stradă"], a: 0, e: "*On the bright side* = din partea bună."}
+- {id: "e10e-m3", at: idiom, sec: idiom, t: mcq, q: "Completează: „Every cloud has a silver ___.”", o: ["lining", "line", "light", "lane"], a: 0, e: "*Every cloud has a silver lining.*", g: {2: "Seamănă cu *light at the end of the tunnel*, dar e alt idiom.", 1: "Seamănă la scris. *Line* e o linie; idiomul vorbește despre căptușeala norului."}}
+- {id: "e10e-m4", at: idiom, sec: idiom, t: mcq, q: "„Light at the end of the tunnel” = …", o: ["speranță", "un tren", "o mașină", "o lanternă"], a: 0, e: "*Light at the end of the tunnel* = speranță."}
+- {id: "e10e-m5", at: joc, sec: joc, t: mcq, q: "Care e partea bună a unui test nereușit?", o: ["știi ce să repeți", "nu ai nimic de făcut", "nu mai înveți", "ești supărat"], a: 0, e: "Greșelile îți arată exact ce ai de repetat."}
 - {id: "e10e-m6", at: joc, sec: joc, t: mcq, q: "Ce e „situație proastă”?", o: ["I failed a test.", "I read three books.", "Now I know what to study.", "She will surprise me."], a: 0, e: "Failed."}
 - {id: "e10e-1", at: final, sec: idiom, t: match, q: "Potrivește.", pairs: [["bright side", "partea bună"], ["cloud", "nor"], ["tunnel", "tunel"], ["lining", "căptușeală"]], e: "Cuvinte."}
-- {id: "e10e-2", at: final, sec: idiom, t: tf, q: "Idiomul spune că toți norii aduc ploaie.", a: false, e: "Spune că e ceva bun."}
+- {id: "e10e-2", at: final, sec: idiom, t: tf, q: "Idiomul spune că toți norii aduc ploaie.", a: false, e: "Spune că orice necaz are și o parte bună.", g: "Idiomul nu e despre ploaie: norul e necazul, marginea argintie e partea bună."}
 - {id: "e10e-3", at: final, sec: reguli, t: mcq, q: "Cum primești un punct la joc?", o: ["folosești corect will be doing", "spui orice", "taci", "ești primul"], a: 0, e: "Will be doing."}
 - {id: "e10e-4", at: final, sec: reguli, t: mcq, q: "Cinci puncte primește…", o: ["cel mai original răspuns", "cel mai rapid", "cel mai lung", "cel mai tăcut"], a: 0, e: "Original."}
 - {id: "e10e-5", at: final, sec: joc, t: tf, q: "În joc cauți partea bună.", a: true, e: "Da."}
-- {id: "e10e-6", at: final, sec: idiom, t: mcq, q: "„Look on the bright side!” = …", o: ["Privește partea bună!", "Privește în jos!", "Pleacă!", "Taci!"], a: 0, e: "Bright side."}
+- {id: "e10e-6", at: final, sec: idiom, t: mcq, q: "„Look on the bright side!” = …", o: ["Privește partea bună!", "Privește în jos!", "Pleacă!", "Taci!"], a: 0, e: "*Look on the bright side!* = Privește partea bună!"}
 - {id: "e10e-7", at: final, sec: reguli, t: mcq, q: "Câți jucători sunt în grup?", o: ["patru", "doi", "zece", "unul"], a: 0, e: "Four."}

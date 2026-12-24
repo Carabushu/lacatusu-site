@@ -148,6 +148,7 @@ intrebari:
   at: verbe
   sec: verbe
   t: mcq
+  g: {1: "*Seen* e a treia formă și stă după *have*. Trecutul e a doua."}
   q: Trecutul lui „see” este…
   o:
   - saw
@@ -160,6 +161,7 @@ intrebari:
   at: verbe
   sec: verbe
   t: mcq
+  g: {1: "Verbul e neregulat, deci nu primește *-ed*."}
   q: Trecutul lui „think” este…
   o:
   - thought
@@ -172,6 +174,7 @@ intrebari:
   at: dialog
   sec: dialog
   t: mcq
+  g: {1: "În răspunsul scurt nu repeți verbul, ci auxiliarul din întrebare.", 2: "*Do* e la prezent. Întrebarea începe cu *Did*."}
   q: '„Did you say anything to him?” – răspuns scurt afirmativ:'
   o:
   - Yes, I did.
@@ -235,6 +238,7 @@ intrebari:
   at: final
   sec: verbe
   t: mcq
+  g: {1: "Verbul e neregulat, deci nu primește *-ed*.", 2: "*Eaten* e a treia formă și stă după *have*.", 3: "*Yesterday* cere trecutul, iar *eat* e la prezent."}
   q: Care trecut e corect?
   o:
   - I ate a pizza.
@@ -247,6 +251,7 @@ intrebari:
   at: final
   sec: verbe
   t: mcq
+  g: {1: "Așa se citește la prezent. La trecut sună ca o culoare."}
   q: „Read” la trecut se scrie la fel, dar se pronunță…
   o:
   - /red/
@@ -259,6 +264,7 @@ intrebari:
   at: final
   sec: dialog
   t: mcq
+  g: {1: "*Did* arată deja trecutul. Verbul rămâne la forma de bază."}
   q: 'Întrebare corectă la trecut:'
   o:
   - Did you meet him?
@@ -271,6 +277,7 @@ intrebari:
   at: final
   sec: dialog
   t: mcq
+  g: {1: "Trecutul apare de două ori. După *did* sau *didn't*, verbul rămâne simplu."}
   q: 'Negativ corect:'
   o:
   - She didn’t see the film.

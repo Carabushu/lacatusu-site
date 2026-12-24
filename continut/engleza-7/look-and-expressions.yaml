@@ -92,14 +92,14 @@ linkuri_subsol:
 intrebari:
 - {id: "e3i-m1", at: poveste, sec: poveste, t: mcq, q: "De ce vorbesc prietenii?", o: ["au văzut un om fără adăpost", "au pierdut un tren", "au câștigat", "au făcut o temă"], a: 0, e: "Man."}
 - {id: "e3i-m2", at: poveste, sec: poveste, t: mcq, q: "Ce propune Mara?", o: ["să ceară ajutorul unui club caritabil", "să plece", "să uite", "să fugă"], a: 0, e: "Charity."}
-- {id: "e3i-m3", at: look, sec: look, t: mcq, q: "„Look after” înseamnă…", o: ["a avea grijă de", "a căuta", "a privi", "a investiga"], a: 0, e: "After."}
-- {id: "e3i-m4", at: look, sec: look, t: mcq, q: "„Look up” = ", o: ["a căuta în dicționar", "a privi în sus doar", "a pleca", "a avea grijă"], a: 0, e: "Up."}
-- {id: "e3i-m5", at: expresii, sec: expresii, t: mcq, q: "„Not a big deal” înseamnă…", o: ["nu e mare lucru", "e foarte important", "e periculos", "e ieftin"], a: 0, e: "Not a big deal."}
-- {id: "e3i-m6", at: expresii, sec: expresii, t: mcq, q: "„Hang on!” înseamnă…", o: ["Stai puțin!", "Pleacă!", "Fugi!", "Scrie!"], a: 0, e: "Hang on."}
+- {id: "e3i-m3", at: look, sec: look, t: mcq, q: "„Look after” înseamnă…", o: ["a avea grijă de", "a căuta", "a privi", "a investiga"], a: 0, e: "*Look after* = a avea grijă de.", g: {1: "A căuta e *look for*. *After* schimbă sensul.", 3: "A investiga e *look into*. *After* schimbă sensul."}}
+- {id: "e3i-m4", at: look, sec: look, t: mcq, q: "„Look up” = ", o: ["a căuta în dicționar", "a privi în sus doar", "a pleca", "a avea grijă"], a: 0, e: "*Look up* = a căuta în dicționar.", g: {1: "Poate însemna și asta, dar ca verb frazal se folosește cu dicționarul."}}
+- {id: "e3i-m5", at: expresii, sec: expresii, t: mcq, q: "„Not a big deal” înseamnă…", o: ["nu e mare lucru", "e foarte important", "e periculos", "e ieftin"], a: 0, e: "*Not a big deal* = nu e mare lucru.", g: {1: "*Big deal* e mare lucru, dar *not* îl neagă."}}
+- {id: "e3i-m6", at: expresii, sec: expresii, t: mcq, q: "„Hang on!” înseamnă…", o: ["Stai puțin!", "Pleacă!", "Fugi!", "Scrie!"], a: 0, e: "*Hang on!* = Stai puțin!"}
 - {id: "e3i-1", at: final, sec: look, t: match, q: "Potrivește.", pairs: [["look at", "a privi"], ["look for", "a căuta"], ["look after", "a avea grijă de"], ["look into", "a investiga"]], e: "Look."}
 - {id: "e3i-2", at: final, sec: look, t: tf, q: "„Look for” = a căuta.", a: true, e: "Da."}
 - {id: "e3i-3", at: final, sec: expresii, t: tf, q: "„To be honest” înseamnă „sincer să fiu”.", a: true, e: "Da."}
-- {id: "e3i-4", at: final, sec: look, t: mcq, q: "„Hey, look ___ that man!”", o: ["at", "after", "up", "into"], a: 0, e: "At."}
-- {id: "e3i-5", at: final, sec: look, t: mcq, q: "„We need to look ___ why he is homeless.”", o: ["into", "for", "after", "at"], a: 0, e: "Into."}
+- {id: "e3i-4", at: final, sec: look, t: mcq, q: "„Hey, look ___ that man!”", o: ["at", "after", "up", "into"], a: 0, e: "*Hey, look at that man!*", g: {1: "*Look after* înseamnă a avea grijă. Aici doar privești.", 2: "*Look up* înseamnă a căuta în dicționar. Aici doar privești."}}
+- {id: "e3i-5", at: final, sec: look, t: mcq, q: "„We need to look ___ why he is homeless.”", o: ["into", "for", "after", "at"], a: 0, e: "*We need to look into why he is homeless.*", g: {1: "*Look for* înseamnă a căuta un obiect. Aici vrei să afli cauza.", 2: "*Look after* înseamnă a avea grijă. Aici vrei să afli cauza."}}
 - {id: "e3i-6", at: final, sec: poveste, t: tf, q: "Dan e foarte îngrijorat la început.", a: false, e: "Nu prea."}
 - {id: "e3i-7", at: final, sec: expresii, t: mcq, q: "„I know what you mean.”", o: ["Știu ce vrei să spui.", "Nu știu.", "Pleacă.", "Sunt trist."], a: 0, e: "Know."}

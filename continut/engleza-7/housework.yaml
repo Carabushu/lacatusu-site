@@ -90,16 +90,16 @@ linkuri_subsol:
 - [must-mustnt.html, "Lecția anterioară: Grammar: must, mustn't, don't have to"]
 - [classroom-rules.html, "Lecția următoare: Self-esteem: Classroom rules"]
 intrebari:
-- {id: "e1h-m1", at: treburi, sec: treburi, t: mcq, q: "„Vacuum the floor” înseamnă…", o: ["a da cu aspiratorul", "a mătura cu mătura", "a spăla geamul", "a pune masa"], a: 0, e: "Vacuum."}
-- {id: "e1h-m2", at: treburi, sec: treburi, t: mcq, q: "„Do the ironing” înseamnă…", o: ["a călca", "a gătit", "a spăla", "a mătura"], a: 0, e: "Ironing."}
-- {id: "e1h-m3", at: treburi, sec: treburi, t: mcq, q: "„Set the table” înseamnă…", o: ["a pune masa", "a strânge masa", "a vinde masa", "a mânca"], a: 0, e: "Set."}
-- {id: "e1h-m4", at: treburi, sec: treburi, t: mcq, q: "„Clear the table” înseamnă…", o: ["a strânge masa", "a pune masa", "a picta masa", "a muta masa"], a: 0, e: "Clear."}
-- {id: "e1h-m5", at: vorbire, sec: vorbire, t: mcq, q: "Cu patul spunem…", o: ["make the bed", "do the bed", "set the bed", "clear the bed"], a: 0, e: "Make."}
-- {id: "e1h-m6", at: vorbire, sec: vorbire, t: mcq, q: "Cu vasele spunem…", o: ["do the washing-up", "make the washing-up", "set the washing-up", "tidy the washing-up"], a: 0, e: "Do."}
+- {id: "e1h-m1", at: treburi, sec: treburi, t: mcq, q: "„Vacuum the floor” înseamnă…", o: ["a da cu aspiratorul", "a mătura cu mătura", "a spăla geamul", "a pune masa"], a: 0, e: "*Vacuum the floor* = a da cu aspiratorul.", g: {1: "A mătura e *sweep*. *Vacuum* seamănă cu „vid”: aparatul trage aerul."}}
+- {id: "e1h-m2", at: treburi, sec: treburi, t: mcq, q: "„Do the ironing” înseamnă…", o: ["a călca", "a gătit", "a spăla", "a mătura"], a: 0, e: "*Do the ironing* = a călca."}
+- {id: "e1h-m3", at: treburi, sec: treburi, t: mcq, q: "„Set the table” înseamnă…", o: ["a pune masa", "a strânge masa", "a vinde masa", "a mânca"], a: 0, e: "*Set the table* = a pune masa.", g: {1: "Ai schimbat perechea. *Clear* înseamnă a elibera, *set* a așeza."}}
+- {id: "e1h-m4", at: treburi, sec: treburi, t: mcq, q: "„Clear the table” înseamnă…", o: ["a strânge masa", "a pune masa", "a picta masa", "a muta masa"], a: 0, e: "*Clear the table* = a strânge masa.", g: {1: "Ai schimbat perechea. *Clear* înseamnă a elibera, *set* a așeza."}}
+- {id: "e1h-m5", at: vorbire, sec: vorbire, t: mcq, q: "Cu patul spunem…", o: ["make the bed", "do the bed", "set the bed", "clear the bed"], a: 0, e: "Make.", g: {1: "În română „faci” patul și „faci” curat. Engleza are două verbe, iar patul îl „creezi” la loc."}}
+- {id: "e1h-m6", at: vorbire, sec: vorbire, t: mcq, q: "Cu vasele spunem…", o: ["do the washing-up", "make the washing-up", "set the washing-up", "tidy the washing-up"], a: 0, e: "Do.", g: {1: "*Make* e pentru ce creezi. Vasele sunt o treabă, deci merg cu celălalt verb."}}
 - {id: "e1h-1", at: final, sec: treburi, t: match, q: "Potrivește.", pairs: [["tidy up", "a face ordine"], ["do the cooking", "a găti"], ["do the washing", "a spăla rufe"], ["make the beds", "a face paturile"]], e: "Treburi."}
 - {id: "e1h-2", at: final, sec: vorbire, t: tf, q: "„I don't have to” înseamnă „nu e necesar să”.", a: true, e: "Da."}
-- {id: "e1h-3", at: final, sec: opinii, t: mcq, q: "„It's not fair” înseamnă…", o: ["nu e corect", "e frumos", "e simplu", "e rapid"], a: 0, e: "Not fair."}
-- {id: "e1h-4", at: final, sec: opinii, t: mcq, q: "Cum spui „Cred că toți ar trebui să facă la fel”?", o: ["I think everyone should do the same.", "I think everyone shouldn't do.", "I does think.", "Everyone think."], a: 0, e: "Should."}
+- {id: "e1h-3", at: final, sec: opinii, t: mcq, q: "„It's not fair” înseamnă…", o: ["nu e corect", "e frumos", "e simplu", "e rapid"], a: 0, e: "*It's not fair* = nu e corect."}
+- {id: "e1h-4", at: final, sec: opinii, t: mcq, q: "Cum spui „Cred că toți ar trebui să facă la fel”?", o: ["I think everyone should do the same.", "I think everyone shouldn't do.", "I does think.", "Everyone think."], a: 0, e: "Should.", g: {1: "*Shouldn't* înseamnă că n-ar trebui. Propoziția e afirmativă."}}
 - {id: "e1h-5", at: final, sec: opinii, t: tf, q: "Munca din casă e doar a unei persoane.", a: false, e: "E a tuturor."}
-- {id: "e1h-6", at: final, sec: treburi, t: mcq, q: "„Load the dishwasher” înseamnă…", o: ["a încărca mașina de spălat vase", "a goli mașina", "a spăla mașina", "a repara mașina"], a: 0, e: "Load."}
-- {id: "e1h-7", at: final, sec: vorbire, t: mcq, q: "„Do the shopping” înseamnă…", o: ["a face cumpărături", "a găti", "a spăla", "a călca"], a: 0, e: "Shopping."}
+- {id: "e1h-6", at: final, sec: treburi, t: mcq, q: "„Load the dishwasher” înseamnă…", o: ["a încărca mașina de spălat vase", "a goli mașina", "a spăla mașina", "a repara mașina"], a: 0, e: "*Load the dishwasher* = a încărca mașina de spălat vase.", g: {1: "A goli e *unload*. *Load* înseamnă a încărca."}}
+- {id: "e1h-7", at: final, sec: vorbire, t: mcq, q: "„Do the shopping” înseamnă…", o: ["a face cumpărături", "a găti", "a spăla", "a călca"], a: 0, e: "*Do the shopping* = a face cumpărături."}

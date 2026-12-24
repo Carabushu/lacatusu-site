@@ -86,17 +86,17 @@ linkuri_subsol:
 - [hot-topic.html, "Lecția anterioară: Reading: Hot topic, the environment"]
 - [may-might-could.html, "Lecția următoare: Grammar: may, might, could"]
 intrebari:
-- {id: "e8b-m1", at: valori, sec: valori, t: mcq, q: "„Future generations” înseamnă…", o: ["generațiile viitoare", "prietenii noștri", "părinții noștri", "profesorii"], a: 0, e: "Future."}
-- {id: "e8b-m2", at: valori, sec: valori, t: mcq, q: "„Responsibility” înseamnă…", o: ["responsabilitate", "dreptate", "distracție", "dovadă"], a: 0, e: "Responsibility."}
-- {id: "e8b-m3", at: parere, sec: parere, t: mcq, q: "„I agree” înseamnă…", o: ["sunt de acord", "nu sunt de acord", "nu știu", "vreau"], a: 0, e: "Agree."}
-- {id: "e8b-m4", at: parere, sec: parere, t: mcq, q: "După „should” verbul vine…", o: ["la forma de bază", "cu to", "cu -ing", "cu -s"], a: 0, e: "Should + verb."}
+- {id: "e8b-m1", at: valori, sec: valori, t: mcq, q: "„Future generations” înseamnă…", o: ["generațiile viitoare", "prietenii noștri", "părinții noștri", "profesorii"], a: 0, e: "*Future generations* = generațiile viitoare."}
+- {id: "e8b-m2", at: valori, sec: valori, t: mcq, q: "„Responsibility” înseamnă…", o: ["responsabilitate", "dreptate", "distracție", "dovadă"], a: 0, e: "*Responsibility* = responsabilitate."}
+- {id: "e8b-m3", at: parere, sec: parere, t: mcq, q: "„I agree” înseamnă…", o: ["sunt de acord", "nu sunt de acord", "nu știu", "vreau"], a: 0, e: "*I agree* = sunt de acord."}
+- {id: "e8b-m4", at: parere, sec: parere, t: mcq, q: "După „should” verbul vine…", o: ["la forma de bază", "cu to", "cu -ing", "cu -s"], a: 0, e: "*Should* e verb modal: *We should save energy*, fără *to*.", g: {1: "*Should* e verb modal, ca *can*. După el nu se pune *to*."}}
 - {id: "e8b-m5", at: actiuni, sec: actiuni, t: mcq, q: "Cine ar trebui să facă legi mai stricte?", o: ["politicienii", "copiii", "animalele", "vecinii"], a: 0, e: "Politicians."}
 - {id: "e8b-m6", at: actiuni, sec: actiuni, t: tf, q: "„Everybody should save energy” e un sfat.", a: true, e: "Should."}
 - {id: "e8b-1", at: final, sec: valori, t: match, q: "Potrivește.", pairs: [["responsibility", "responsabilitate"], ["behaviour", "comportament"], ["future generations", "generații viitoare"], ["right", "drept"]], e: "Valori."}
 - {id: "e8b-2", at: final, sec: valori, t: mcq, q: "Valoarea „Our behaviour can make a difference” înseamnă că…", o: ["ce facem contează", "nu contează", "doar guvernele contează", "nimic nu se schimbă"], a: 0, e: "Make a difference."}
 - {id: "e8b-3", at: final, sec: parere, t: mcq, q: "„Do you agree?” cere…", o: ["acordul tău", "permisiunea", "banii", "timpul"], a: 0, e: "Agree."}
-- {id: "e8b-4", at: final, sec: parere, t: mcq, q: "Completează: „If we don't protect them, they ___ disappear.”", o: ["will", "would", "are", "do"], a: 0, e: "Will."}
-- {id: "e8b-5", at: final, sec: actiuni, t: mcq, q: "„Stricter laws” înseamnă…", o: ["legi mai stricte", "legi vechi", "legi noi", "nu există legi"], a: 0, e: "Stricter."}
+- {id: "e8b-4", at: final, sec: parere, t: mcq, q: "Completează: „If we don't protect them, they ___ disappear.”", o: ["will", "would", "are", "do"], a: 0, e: "*If we don't protect them, they will disappear.*", g: {1: "*Would* e pentru situații imaginare. *Don't* arată o condiție reală.", 3: "Lipsește ideea de viitor. Rezultatul lui *if* cere un viitor."}}
+- {id: "e8b-5", at: final, sec: actiuni, t: mcq, q: "„Stricter laws” înseamnă…", o: ["legi mai stricte", "legi vechi", "legi noi", "nu există legi"], a: 0, e: "*Stricter laws* = legi mai stricte.", g: {2: "Noi ar fi *new*. *Strict* seamănă cu „strict” din română, iar *-er* înseamnă mai."}}
 - {id: "e8b-6", at: final, sec: actiuni, t: tf, q: "„Politicians should do something” înseamnă „politicienii ar trebui să facă ceva”.", a: true, e: "Should."}
 - {id: "e8b-7", at: final, sec: valori, t: mcq, q: "Care valoare e legată de mediu?", o: ["We must change our behaviour towards our planet.", "People have a right to vote.", "All people can drive.", "Sport is good."], a: 0, e: "Planet."}
-- {id: "e8b-8", at: final, sec: parere, t: mcq, q: "„I think it's good that…” introduce…", o: ["o părere", "o întrebare", "o ordine", "un salut"], a: 0, e: "Părere."}
+- {id: "e8b-8", at: final, sec: parere, t: mcq, q: "„I think it's good that…” introduce…", o: ["o părere", "o întrebare", "o ordine", "un salut"], a: 0, e: "*I think it's good that…* introduce o părere."}

@@ -90,16 +90,16 @@ linkuri_subsol:
 - [quotations-for-worriers.html, "Lecția anterioară: Reading: Quotations for worriers"]
 - [cheering-someone-up.html, "Lecția următoare: Functions: Cheering someone up"]
 intrebari:
-- {id: "e10h-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„Looking forward to” exprimă…", o: ["optimism", "pesimism", "mânie", "plictiseală"], a: 0, e: "Optimism."}
-- {id: "e10h-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Apprehensive” înseamnă…", o: ["neliniștit", "vesel", "obosit", "mândru"], a: 0, e: "Apprehensive."}
-- {id: "e10h-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„A bad feeling about it” exprimă…", o: ["îngrijorare", "optimism", "bucurie", "somn"], a: 0, e: "Worry."}
-- {id: "e10h-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„A nightmare” înseamnă…", o: ["un coșmar", "un vis plăcut", "o plajă", "un test"], a: 0, e: "Nightmare."}
+- {id: "e10h-m1", at: cuvinte, sec: cuvinte, t: mcq, q: "„Looking forward to” exprimă…", o: ["optimism", "pesimism", "mânie", "plictiseală"], a: 0, e: "*Looking forward to* exprimă optimism."}
+- {id: "e10h-m2", at: cuvinte, sec: cuvinte, t: mcq, q: "„Apprehensive” înseamnă…", o: ["neliniștit", "vesel", "obosit", "mândru"], a: 0, e: "*Apprehensive* = neliniștit.", g: {1: "Vesel e *cheerful*. *Apprehensive* apare când te temi puțin de ce urmează."}}
+- {id: "e10h-m3", at: cuvinte, sec: cuvinte, t: mcq, q: "„A bad feeling about it” exprimă…", o: ["îngrijorare", "optimism", "bucurie", "somn"], a: 0, e: "*A bad feeling about it* exprimă îngrijorare."}
+- {id: "e10h-m4", at: cuvinte, sec: cuvinte, t: mcq, q: "„A nightmare” înseamnă…", o: ["un coșmar", "un vis plăcut", "o plajă", "un test"], a: 0, e: "*A nightmare* = un coșmar."}
 - {id: "e10h-m5", at: situatii, sec: situatii, t: mcq, q: "„I haven't done any revision.” e despre…", o: ["un examen", "o vacanță", "o petrecere", "un meci"], a: 0, e: "Exam."}
 - {id: "e10h-m6", at: situatii, sec: situatii, t: mcq, q: "„I'm excited but a bit unsure about our chances.” e despre…", o: ["un meci important", "o fotografie", "un film", "o masă"], a: 0, e: "Match."}
 - {id: "e10h-1", at: final, sec: cuvinte, t: match, q: "Potrivește.", pairs: [["looking forward to", "aștept cu nerăbdare"], ["worried", "îngrijorat"], ["apprehensive", "neliniștit"], ["positive", "pozitiv"]], e: "Cuvinte."}
 - {id: "e10h-2", at: final, sec: cuvinte, t: tf, q: "„I'm sure I'm going to fail” exprimă pesimism.", a: true, e: "Da."}
-- {id: "e10h-3", at: final, sec: tu, t: mcq, q: "Cum spui „aștept cu nerăbdare să te văd”?", o: ["I'm looking forward to seeing you.", "I'm looking forward to see you.", "I look forward see you.", "I'm forward seeing you."], a: 0, e: "-ing."}
+- {id: "e10h-3", at: final, sec: tu, t: mcq, q: "Cum spui „aștept cu nerăbdare să te văd”?", o: ["I'm looking forward to seeing you.", "I'm looking forward to see you.", "I look forward see you.", "I'm forward seeing you."], a: 0, e: "*Look forward to* + *-ing*. Aici *to* e prepoziție.", g: {1: "Pare că *to* cere verbul simplu. Aici *to* e prepoziție, deci urmează *-ing*.", 2: "Lipsesc *to* și *-ing*. Expresia întreagă este *look forward to* + *-ing*."}}
 - {id: "e10h-4", at: final, sec: tu, t: mcq, q: "O mică emoție înainte de test este…", o: ["normală", "periculoasă mereu", "interzisă", "rară"], a: 0, e: "Normală."}
 - {id: "e10h-5", at: final, sec: situatii, t: tf, q: "„A really good feeling about this” e optimism.", a: true, e: "Da."}
-- {id: "e10h-6", at: final, sec: cuvinte, t: mcq, q: "„Worked up” înseamnă…", o: ["agitat", "liniștit", "somnoros", "vesel"], a: 0, e: "Worked up."}
+- {id: "e10h-6", at: final, sec: cuvinte, t: mcq, q: "„Worked up” înseamnă…", o: ["agitat", "liniștit", "somnoros", "vesel"], a: 0, e: "*Worked up* = agitat."}
 - {id: "e10h-7", at: final, sec: tu, t: mcq, q: "Dacă teama e foarte mare, ce faci?", o: ["vorbești cu un adult", "taci", "te ascunzi", "renunți"], a: 0, e: "Adult."}

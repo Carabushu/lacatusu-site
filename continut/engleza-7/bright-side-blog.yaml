@@ -89,16 +89,16 @@ surse:
 linkuri_subsol:
 - [new-perspective.html, "Lecția următoare: Values: A different perspective"]
 intrebari:
-- {id: "e10a-m1", at: blog, sec: blog, t: mcq, q: "„Optimist” înseamnă…", o: ["vede partea bună", "se plânge", "e supărat", "e obosit"], a: 0, e: "Optimist."}
-- {id: "e10a-m2", at: blog, sec: blog, t: mcq, q: "„Pessimist” înseamnă…", o: ["se așteaptă la rău", "e fericit", "e liniștit", "e curajos"], a: 0, e: "Pessimist."}
+- {id: "e10a-m1", at: blog, sec: blog, t: mcq, q: "„Optimist” înseamnă…", o: ["vede partea bună", "se plânge", "e supărat", "e obosit"], a: 0, e: "*Optimist* = vede partea bună.", g: {3: "Obosit e *tired*. Gândește-te la „optimist” din română."}}
+- {id: "e10a-m2", at: blog, sec: blog, t: mcq, q: "„Pessimist” înseamnă…", o: ["se așteaptă la rău", "e fericit", "e liniștit", "e curajos"], a: 0, e: "*Pessimist* = se așteaptă la rău."}
 - {id: "e10a-m3", at: adevarat, sec: adevarat, t: mcq, q: "Ce s-a întâmplat cu autobuzul?", o: ["s-a stricat", "a fost vândut", "a ajuns devreme", "a dispărut"], a: 0, e: "Broke down."}
 - {id: "e10a-m4", at: adevarat, sec: adevarat, t: mcq, q: "Ce a propus Marco?", o: ["să cânte", "să plece", "să se certe", "să doarmă"], a: 0, e: "Sing."}
-- {id: "e10a-m5", at: atitudine, sec: atitudine, t: mcq, q: "„Mood” înseamnă…", o: ["stare de spirit", "mâncare", "plan", "vreme"], a: 0, e: "Mood."}
-- {id: "e10a-m6", at: atitudine, sec: atitudine, t: mcq, q: "„Attitude” înseamnă…", o: ["atitudine", "altitudine", "autobuz", "avion"], a: 0, e: "Attitude."}
+- {id: "e10a-m5", at: atitudine, sec: atitudine, t: mcq, q: "„Mood” înseamnă…", o: ["stare de spirit", "mâncare", "plan", "vreme"], a: 0, e: "*Mood* = stare de spirit."}
+- {id: "e10a-m6", at: atitudine, sec: atitudine, t: mcq, q: "„Attitude” înseamnă…", o: ["atitudine", "altitudine", "autobuz", "avion"], a: 0, e: "*Attitude* = atitudine.", g: {1: "Seamănă cu „altitudine”, dar e *altitude*. Aici scrie *attitude*."}}
 - {id: "e10a-1", at: final, sec: blog, t: match, q: "Potrivește.", pairs: [["optimist", "optimist"], ["pessimist", "pesimist"], ["attitude", "atitudine"], ["mood", "stare de spirit"]], e: "Cuvinte."}
 - {id: "e10a-2", at: final, sec: adevarat, t: tf, q: "Pasagerii s-au supărat.", a: false, e: "S-au amuzat."}
 - {id: "e10a-3", at: final, sec: adevarat, t: mcq, q: "Cât a durat până a venit un autobuz nou?", o: ["treizeci de minute", "trei ore", "zece secunde", "o zi"], a: 0, e: "Thirty minutes."}
 - {id: "e10a-4", at: final, sec: atitudine, t: mcq, q: "Cum alege Marco să fie?", o: ["bine dispus", "supărat", "grăbit", "singur"], a: 0, e: "Good mood."}
-- {id: "e10a-5", at: final, sec: atitudine, t: tf, q: "Optimismul înlocuiește ajutorul real.", a: false, e: "Nu îl înlocuiește."}
-- {id: "e10a-6", at: final, sec: blog, t: mcq, q: "Care e fraza unui pesimist?", o: ["It's going to rain!", "Let's sing!", "What a great day!", "I'm happy."], a: 0, e: "Pesimist."}
+- {id: "e10a-5", at: final, sec: atitudine, t: tf, q: "Optimismul înlocuiește ajutorul real.", a: false, e: "Nu îl înlocuiește.", g: "Buna dispoziție ajută, dar autobuzul tot trebuie reparat de cineva."}
+- {id: "e10a-6", at: final, sec: blog, t: mcq, q: "Care e fraza unui pesimist?", o: ["It's going to rain!", "Let's sing!", "What a great day!", "I'm happy."], a: 0, e: "Pesimist.", g: {3: "*I'm happy* spune că te simți bine. Pesimistul se așteaptă la ceva rău."}}
 - {id: "e10a-7", at: final, sec: atitudine, t: mcq, q: "Pentru T/F ce faci cu propoziția falsă?", o: ["o corectezi", "o ignori", "o ștergi", "o copiezi"], a: 0, e: "Corectezi."}

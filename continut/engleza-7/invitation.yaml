@@ -93,16 +93,16 @@ linkuri_subsol:
 - [arranging-a-party.html, "Lecția anterioară: Vocabulary: Arranging a party"]
 - [weekend-plans.html, "Lecția următoare: Photostory: Weekend plans"]
 intrebari:
-- {id: "e9j-m1", at: structura, sec: structura, t: mcq, q: "„RSVP” înseamnă…", o: ["te rog să răspunzi", "vino la timp", "nu veni", "adu mâncare"], a: 0, e: "RSVP."}
+- {id: "e9j-m1", at: structura, sec: structura, t: mcq, q: "„RSVP” înseamnă…", o: ["te rog să răspunzi", "vino la timp", "nu veni", "adu mâncare"], a: 0, e: "*RSVP* = te rog să răspunzi."}
 - {id: "e9j-m2", at: structura, sec: structura, t: mcq, q: "Ce spune data?", o: ["când e petrecerea", "cine vine", "ce mâncăm", "cine plătește"], a: 0, e: "Data = când."}
-- {id: "e9j-m3", at: structura, sec: structura, t: mcq, q: "„Place” înseamnă…", o: ["loc", "oră", "temă", "dată"], a: 0, e: "Place."}
-- {id: "e9j-m4", at: structura, sec: structura, t: mcq, q: "„Theme” înseamnă…", o: ["temă", "oră", "loc", "listă"], a: 0, e: "Theme."}
-- {id: "e9j-m5", at: blog, sec: blog, t: mcq, q: "„You're ___ to my party.”", o: ["invited", "invite", "inviting", "invites"], a: 0, e: "Invited."}
-- {id: "e9j-m6", at: blog, sec: blog, t: mcq, q: "„Please ___ a snack.”", o: ["bring", "brings", "brought", "bringing"], a: 0, e: "Bring."}
+- {id: "e9j-m3", at: structura, sec: structura, t: mcq, q: "„Place” înseamnă…", o: ["loc", "oră", "temă", "dată"], a: 0, e: "*Place* = loc."}
+- {id: "e9j-m4", at: structura, sec: structura, t: mcq, q: "„Theme” înseamnă…", o: ["temă", "oră", "loc", "listă"], a: 0, e: "*Theme* = temă."}
+- {id: "e9j-m5", at: blog, sec: blog, t: mcq, q: "„You're ___ to my party.”", o: ["invited", "invite", "inviting", "invites"], a: 0, e: "*You're invited to my party.*", g: {1: "*You're* e *you are*. Tu primești invitația, deci ai nevoie de forma cu *-ed*.", 2: "*You're* e *you are*. Tu primești invitația, deci ai nevoie de forma cu *-ed*."}}
+- {id: "e9j-m6", at: blog, sec: blog, t: mcq, q: "„Please ___ a snack.”", o: ["bring", "brings", "brought", "bringing"], a: 0, e: "*Please bring a snack.*", g: {1: "După *please* verbul e la forma simplă, ca un îndemn."}}
 - {id: "e9j-1", at: final, sec: structura, t: match, q: "Potrivește.", pairs: [["theme", "temă"], ["place", "loc"], ["date", "dată"], ["RSVP", "te rog să răspunzi"]], e: "Cuvinte."}
 - {id: "e9j-2", at: final, sec: structura, t: tf, q: "Invitația trebuie să spună data, ora și locul.", a: true, e: "Da."}
 - {id: "e9j-3", at: final, sec: test, t: mcq, q: "Ce nu pui pe un blog public?", o: ["date personale", "o poză cu desene", "titlul", "o propoziție"], a: 0, e: "Fără date personale."}
 - {id: "e9j-4", at: final, sec: test, t: mcq, q: "Cum închei invitația?", o: ["RSVP", "Goodbye forever", "See you yesterday", "Stop"], a: 0, e: "RSVP."}
 - {id: "e9j-5", at: final, sec: blog, t: tf, q: "Nota de pe blog povestește cum a fost petrecerea.", a: true, e: "Da."}
-- {id: "e9j-6", at: final, sec: blog, t: mcq, q: "„Please don't bring pets” înseamnă…", o: ["te rog nu aduce animale", "adu animale", "animalele plătesc", "animalele dansează"], a: 0, e: "Don't bring."}
+- {id: "e9j-6", at: final, sec: blog, t: mcq, q: "„Please don't bring pets” înseamnă…", o: ["te rog nu aduce animale", "adu animale", "animalele plătesc", "animalele dansează"], a: 0, e: "*Please don't bring pets* = te rog nu aduce animale."}
 - {id: "e9j-7", at: final, sec: structura, t: mcq, q: "Care e un detaliu util pentru invitați?", o: ["ce să aducă", "culoarea ochilor", "vârsta profesorului", "prețul casei"], a: 0, e: "What to bring."}

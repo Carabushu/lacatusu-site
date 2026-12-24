@@ -17,7 +17,7 @@ intrebari:
 - {"id": "ren7-a12", "t": "mcq", "lectie": "parts-of-the-body", "sec": "ache", "q": "„Earache” este durere de…", "o": ["ureche", "ochi", "mână", "picior"], "a": 0, "e": "Ear."}
 - {"id": "ren7-a13", "t": "mcq", "lectie": "getting-help", "sec": "dialoguri", "q": "„I'll take you to the doctor.”", "o": ["Te duc la doctor.", "Te văd la doctor.", "Te sun la doctor.", "Mergi singur."], "a": 0, "e": "Take you."}
 - {"id": "ren7-a14", "t": "mcq", "lectie": "getting-help", "sec": "dialoguri", "q": "Cine spune „Does it hurt a lot?”", "o": ["profesorul", "Ben", "mama lui Dan", "doctorul"], "a": 0, "e": "Teacher."}
-- {"id": "ren7-a15", "t": "mcq", "lectie": "getting-help", "sec": "ajutor", "q": "Cui spui dacă ai un cap care te doare?", "o": ["unui adult", "nimănui", "unui străin", "unui animal"], "a": 0, "e": "Un adult."}
+- {"id": "ren7-a15", "t": "mcq", "lectie": "getting-help", "sec": "ajutor", "q": "Cui spui dacă te doare capul?", "o": ["unui adult", "nimănui", "unui străin", "unui animal"], "a": 0, "e": "Un adult."}
 - {"id": "ren7-a16", "t": "mcq", "lectie": "crazy-things", "sec": "chat", "q": "Cine a vorbit despre zgomot?", "o": ["Maya", "Zara", "Alex", "Mike"], "a": 0, "e": "Maya."}
 - {"id": "ren7-a17", "t": "mcq", "lectie": "crazy-things", "sec": "mituri", "q": "După „if” în aceste propoziții folosim…", "o": ["present simple", "will", "past", "present perfect"], "a": 0, "e": "If + present."}
 - {"id": "ren7-a18", "t": "mcq", "lectie": "crazy-things", "sec": "mituri", "q": "Ce adevăr spune „Ce se știe azi”?", "o": ["TV nu strică ochii", "TV face ochii pătrați", "TV dă vedere de noapte", "TV vindecă"], "a": 0, "e": "TV nu strică ochii."}

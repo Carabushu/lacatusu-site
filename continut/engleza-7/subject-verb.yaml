@@ -103,17 +103,17 @@ linkuri_subsol:
 - [irregular-plurals.html, "Lecția anterioară: Irregular plurals"]
 - [day-in-the-life.html, "Lecția următoare: A day in the life of…"]
 intrebari:
-- {id: "e4i-m1", at: regula, sec: regula, t: mcq, q: "„She ___ a lot of vegetables.”", o: ["eat", "eats", "eating", "eaten"], a: 1, e: "She → -s."}
-- {id: "e4i-m2", at: regula, sec: regula, t: mcq, q: "„Carrots ___ vitamin C.”", o: ["contains", "contain", "containing", "to contain"], a: 1, e: "Plural → fără -s."}
+- {id: "e4i-m1", at: regula, sec: regula, t: mcq, q: "„She ___ a lot of vegetables.”", o: ["eat", "eats", "eating", "eaten"], a: 1, e: "*She eats a lot of vegetables.* She → -s.", g: {0: "*She* cere *-s* la prezentul simplu."}}
+- {id: "e4i-m2", at: regula, sec: regula, t: mcq, q: "„Carrots ___ vitamin C.”", o: ["contains", "contain", "containing", "to contain"], a: 1, e: "*Carrots contain vitamin C.* Plural → fără -s.", g: {0: "*-s* la verb e pentru singular. *Carrots* e plural."}}
 - {id: "e4i-m3", at: regula, sec: regula, t: tf, q: "„Sugar tastes good.” — nenumărabilul cere verb la singular.", a: true, e: "Sugar = singular."}
-- {id: "e4i-m4", at: capcane, sec: capcane, t: mcq, q: "„The box of apples ___ on the table.”", o: ["is", "are", "be", "am"], a: 0, e: "Subiectul e box."}
-- {id: "e4i-m5", at: capcane, sec: capcane, t: mcq, q: "„Children ___ sweets.”", o: ["loves", "love", "loving", "is loving"], a: 1, e: "Children = plural."}
-- {id: "e4i-m6", at: capcane, sec: capcane, t: tf, q: "„Everyone” cere un verb la plural.", a: false, e: "Everyone = singular: everyone likes."}
-- {id: "e4i-1", at: final, sec: regula, t: mcq, q: "„Some people ___ how the brain works.”", o: ["know", "knows", "knowing", "known"], a: 0, e: "People = plural."}
-- {id: "e4i-2", at: final, sec: regula, t: mcq, q: "„The brain ___ healthy food.”", o: ["need", "needs", "needing", "to need"], a: 1, e: "Singular + -s."}
-- {id: "e4i-3", at: final, sec: regula, t: mcq, q: "„Yoghurt ___ good for your bones.”", o: ["is", "are", "am", "were"], a: 0, e: "Nenumărabil: is."}
-- {id: "e4i-4", at: final, sec: capcane, t: mcq, q: "„Maths ___ my favourite subject.”", o: ["is", "are", "am", "be"], a: 0, e: "Maths = singular."}
-- {id: "e4i-5", at: final, sec: regula, t: tf, q: "„They eats lunch at noon.” este corectă.", a: false, e: "They eat."}
+- {id: "e4i-m4", at: capcane, sec: capcane, t: mcq, q: "„The box of apples ___ on the table.”", o: ["is", "are", "be", "am"], a: 0, e: "*The box of apples is on the table.* Subiectul e box.", g: {1: "Ai făcut acordul cu *apples*. Pe masă e cutia, una singură."}}
+- {id: "e4i-m5", at: capcane, sec: capcane, t: mcq, q: "„Children ___ sweets.”", o: ["loves", "love", "loving", "is loving"], a: 1, e: "*Children love sweets.* Children = plural.", g: {0: "*Children* nu are *-s*, dar e plural."}}
+- {id: "e4i-m6", at: capcane, sec: capcane, t: tf, q: "„Everyone” cere un verb la plural.", a: false, e: "Everyone = singular: everyone likes.", g: "În română „toți sunt”. În engleză *everyone* se poartă ca *he*."}
+- {id: "e4i-1", at: final, sec: regula, t: mcq, q: "„Some people ___ how the brain works.”", o: ["know", "knows", "knowing", "known"], a: 0, e: "*Some people know how the brain works.* People = plural.", g: {1: "*People* nu are *-s*, dar e plural: „oamenii”."}}
+- {id: "e4i-2", at: final, sec: regula, t: mcq, q: "„The brain ___ healthy food.”", o: ["need", "needs", "needing", "to need"], a: 1, e: "*The brain needs healthy food.* Singular + -s.", g: {0: "*The brain* se poartă ca *it*: verbul primește *-s*."}}
+- {id: "e4i-3", at: final, sec: regula, t: mcq, q: "„Yoghurt ___ good for your bones.”", o: ["is", "are", "am", "were"], a: 0, e: "*Yoghurt is good for your bones.* Nenumărabil: is.", g: {1: "Iaurtul nu se numără, deci se poartă ca *it*."}}
+- {id: "e4i-4", at: final, sec: capcane, t: mcq, q: "„Maths ___ my favourite subject.”", o: ["is", "are", "am", "be"], a: 0, e: "*Maths is my favourite subject.* Maths = singular.", g: {1: "*-s* de la sfârșit păcălește. Cuvântul e la singular."}}
+- {id: "e4i-5", at: final, sec: regula, t: tf, q: "„They eats lunch at noon.” este corectă.", a: false, e: "*They* nu primește *-s*: *They eat lunch at noon.*", g: "*They* e plural, deci verbul nu primește *-s*."}
 - {id: "e4i-6", at: final, sec: capcane, t: match, q: "Potrivește subiectul cu verbul.", pairs: [["Sugar", "tastes"], ["Carrots", "contain"], ["Nobody", "knows"], ["The mice", "run"]], e: "Singular -s / plural fără -s."}
-- {id: "e4i-7", at: final, sec: capcane, t: mcq, q: "„The news ___ good.”", o: ["is", "are", "were", "have"], a: 0, e: "News = singular."}
-- {id: "e4i-8", at: final, sec: regula, t: mcq, q: "„Neurons ___ long branches.”", o: ["has", "have", "is", "does"], a: 1, e: "Plural: have."}
+- {id: "e4i-7", at: final, sec: capcane, t: mcq, q: "„The news ___ good.”", o: ["is", "are", "were", "have"], a: 0, e: "*The news is good.* News = singular.", g: {1: "*-s* de la sfârșit păcălește. Cuvântul e la singular.", 2: "În română „știrile” e plural. *News* se poartă ca *it*."}}
+- {id: "e4i-8", at: final, sec: regula, t: mcq, q: "„Neurons ___ long branches.”", o: ["has", "have", "is", "does"], a: 1, e: "*Neurons have long branches.* Plural: have.", g: {0: "*Has* e pentru singular. *Neurons* e plural."}}

@@ -97,17 +97,17 @@ linkuri_subsol:
 - [energy-verbs.html, "Lecția anterioară: Vocabulary: Verbs to talk about energy"]
 - [river-article.html, "Lecția următoare: Writing: An article for the school magazine"]
 intrebari:
-- {id: "e8k-m1", at: locuri, sec: locuri, t: mcq, q: "Unde sunt Himalaya?", o: ["în Asia", "în Africa", "în Europa", "în America"], a: 0, e: "Asia."}
+- {id: "e8k-m1", at: locuri, sec: locuri, t: mcq, q: "Unde este Himalaya?", o: ["în Asia", "în Africa", "în Europa", "în America"], a: 0, e: "Asia.", g: {1: "În Africa e Kilimanjaro. Himalaya trece prin Nepal, India și China."}}
 - {id: "e8k-m2", at: locuri, sec: locuri, t: mcq, q: "Care e cea mai mare pădure tropicală?", o: ["Amazonul", "Himalaya", "Galapagos", "Sahara"], a: 0, e: "Amazon."}
-- {id: "e8k-m3", at: vocabular, sec: vocabular, t: mcq, q: "„Fragile” înseamnă…", o: ["fragil", "puternic", "mare", "vechi"], a: 0, e: "Fragile."}
-- {id: "e8k-m4", at: vocabular, sec: vocabular, t: mcq, q: "„Glaciers” înseamnă…", o: ["ghețari", "pășuni", "păduri", "dealuri"], a: 0, e: "Glaciers."}
-- {id: "e8k-m5", at: test, sec: test, t: mcq, q: "Cât a pierdut Amazonul din 1950?", o: ["peste 18%", "peste 1%", "peste 80%", "nimic"], a: 0, e: "18%."}
+- {id: "e8k-m3", at: vocabular, sec: vocabular, t: mcq, q: "„Fragile” înseamnă…", o: ["fragil", "puternic", "mare", "vechi"], a: 0, e: "*Fragile* = fragil."}
+- {id: "e8k-m4", at: vocabular, sec: vocabular, t: mcq, q: "„Glaciers” înseamnă…", o: ["ghețari", "pășuni", "păduri", "dealuri"], a: 0, e: "*Glaciers* = ghețari."}
+- {id: "e8k-m5", at: test, sec: test, t: mcq, q: "Cât a pierdut Amazonul din 1950?", o: ["peste 18%", "peste 1%", "peste 80%", "nimic"], a: 0, e: "18%.", g: {2: "80% ar fi aproape toată pădurea. A dispărut cam o cincime."}}
 - {id: "e8k-m6", at: test, sec: test, t: mcq, q: "Cine a studiat animalele în Galapagos?", o: ["Charles Darwin", "Marie Curie", "Newton", "Edison"], a: 0, e: "Darwin."}
 - {id: "e8k-1", at: final, sec: vocabular, t: match, q: "Potrivește.", pairs: [["tribes", "triburi"], ["threat", "amenințare"], ["fear", "a se teme"], ["peaks", "vârfuri"]], e: "Cuvinte."}
-- {id: "e8k-2", at: final, sec: locuri, t: tf, q: "Marea Barieră de Corali e în Brazilia.", a: false, e: "În Australia."}
+- {id: "e8k-2", at: final, sec: locuri, t: tf, q: "Marea Barieră de Corali e în Brazilia.", a: false, e: "Se află lângă Australia și are peste 2 000 km.", g: "Ai văzut-o poate lângă Amazon în lecție. Marea Barieră de Corali e lângă o insulă-continent."}
 - {id: "e8k-3", at: final, sec: locuri, t: mcq, q: "Care animal e din Galapagos?", o: ["broasca țestoasă uriașă", "tigrul", "jaguarul", "leopardul zăpezilor"], a: 0, e: "Giant tortoise."}
 - {id: "e8k-4", at: final, sec: locuri, t: mcq, q: "Ce amenință Himalaya?", o: ["global warming", "cutremurele", "lipsa de apă", "vânătorii"], a: 0, e: "Warming."}
 - {id: "e8k-5", at: final, sec: test, t: mcq, q: "Marea Barieră de Corali e lungă de peste…", o: ["2 000 km", "20 km", "200 km", "200 000 km"], a: 0, e: "Over 2,000 km."}
 - {id: "e8k-6", at: final, sec: test, t: tf, q: "Amazonul adăpostește 10% din fauna lumii.", a: true, e: "10% of the world's wildlife."}
-- {id: "e8k-7", at: final, sec: vocabular, t: mcq, q: "„Deforestation” înseamnă…", o: ["tăierea pădurilor", "plantarea copacilor", "ploaia", "incendiile"], a: 0, e: "Deforestation."}
+- {id: "e8k-7", at: final, sec: vocabular, t: mcq, q: "„Deforestation” înseamnă…", o: ["tăierea pădurilor", "plantarea copacilor", "ploaia", "incendiile"], a: 0, e: "*Deforestation* = tăierea pădurilor."}
 - {id: "e8k-8", at: final, sec: locuri, t: mcq, q: "Galapagos sunt la aproximativ… de Ecuador.", o: ["1 000 km", "10 km", "100 km", "10 000 km"], a: 0, e: "1,000 km."}

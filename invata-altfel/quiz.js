@@ -5,7 +5,7 @@
 const KEY = 'la7-srs', STEPS = [1, 2, 7, 21, 60];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Markdown scurt în întrebări: **îngroșat**, *italic*
-const rt = s => esc(s).replace(/\*\*(.+?)\*\*(?!\*)/g, '<b>$1</b>').replace(/\*(\p{L}[^*]*)\*/gu, '<em>$1</em>');
+const rt = s => esc(s).replace(/\*\*(.+?)\*\*(?!\*)/g, '<b>$1</b>').replace(/\*((?:[-…'’]|&#39;)?\p{L}[^*]*)\*/gu, '<em>$1</em>');
 const shuffle = a => a.map(v => [Math.random(), v]).sort((x, y) => x[0] - y[0]).map(v => v[1]);
 const pad = n => String(n).padStart(2, '0');
 const day = (d = new Date()) => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());

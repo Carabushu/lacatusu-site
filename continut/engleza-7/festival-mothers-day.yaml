@@ -136,6 +136,7 @@ intrebari:
   at: istorie
   sec: istorie
   t: mcq
+  g: {1: "Apostroful după *s* înseamnă mai multe mame. Jarvis voia să te gândești doar la a ta.", 3: "Lipsește apostroful, deci nu se vede a cui e ziua."}
   q: Anna Jarvis voia ca ziua să fie scrisă…
   o:
   - Mother’s Day (o singură mamă)
@@ -148,6 +149,7 @@ intrebari:
   at: romania
   sec: romania
   t: mcq
+  g: {1: "8 martie e Ziua Femeii. Ziua Mamei are, din 2010, altă dată, în mai."}
   q: În România, Ziua Mamei se sărbătorește…
   o:
   - prima duminică din mai
@@ -160,6 +162,7 @@ intrebari:
   at: romania
   sec: romania
   t: mcq
+  g: {1: "Prima duminică din mai e a mamelor. Tații vin imediat după."}
   q: Ziua Tatălui în România este…
   o:
   - a doua duminică din mai
@@ -184,6 +187,7 @@ intrebari:
   at: cuvinte
   sec: cuvinte
   t: mcq
+  g: {1: "A pierde bani e *make a loss*. *Profit* seamănă cu cuvântul din română."}
   q: „To make a profit” înseamnă…
   o:
   - a câștiga bani
@@ -235,6 +239,7 @@ intrebari:
   at: final
   sec: azi
   t: tf
+  g: "Ambele sunt duminici din mai, dar nu aceleași: una e prima, cealaltă a doua."
   q: SUA și România sărbătoresc Ziua Mamei exact în aceeași zi a lunii mai.
   a: false
   e: 'SUA: a doua duminică din mai; România: prima.'

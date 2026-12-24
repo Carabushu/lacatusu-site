@@ -100,17 +100,17 @@ linkuri_subsol:
 - [caring-for-the-world.html, "Lecția anterioară: Values: Caring for the world"]
 - [the-environment.html, "Lecția următoare: Vocabulary: The environment"]
 intrebari:
-- {id: "e8c-m1", at: regula, sec: regula, t: mcq, q: "Pentru ceva SIGUR folosim…", o: ["will", "might", "may", "could"], a: 0, e: "Will."}
-- {id: "e8c-m2", at: regula, sec: regula, t: mcq, q: "Pentru ceva posibil folosim…", o: ["might", "will", "won't", "don't"], a: 0, e: "Might."}
-- {id: "e8c-m3", at: exercitii, sec: exercitii, t: mcq, q: "„Don't worry, I ___ pick you up at seven.” (sigur)", o: ["will", "might", "may not", "could"], a: 0, e: "Will."}
-- {id: "e8c-m4", at: exercitii, sec: exercitii, t: mcq, q: "„She's not feeling well. She ___ have to stay at home.”", o: ["might", "will", "won't", "doesn't"], a: 0, e: "Posibil."}
-- {id: "e8c-m5", at: test, sec: test, t: mcq, q: "„We definitely ___ be here.” (nu vom fi)", o: ["won't", "might", "may", "could"], a: 0, e: "Won't."}
-- {id: "e8c-m6", at: test, sec: test, t: mcq, q: "„Be careful, you ___ fall!”", o: ["could", "won't", "don't", "are"], a: 0, e: "Risc."}
+- {id: "e8c-m1", at: regula, sec: regula, t: mcq, q: "Pentru ceva SIGUR folosim…", o: ["will", "might", "may", "could"], a: 0, e: "*Will* arată că ești sigur: *I will pick you up at seven.*", g: {1: "*Might* și *may* înseamnă poate. Pentru ceva sigur e alt cuvânt.", 2: "*Might* și *may* înseamnă poate. Pentru ceva sigur e alt cuvânt."}}
+- {id: "e8c-m2", at: regula, sec: regula, t: mcq, q: "Pentru ceva posibil folosim…", o: ["might", "will", "won't", "don't"], a: 0, e: "*Might* înseamnă „s-ar putea”: *It might rain.*", g: {1: "*Will* e pentru ceva sigur. Aici lucrul doar se poate întâmpla."}}
+- {id: "e8c-m3", at: exercitii, sec: exercitii, t: mcq, q: "„Don't worry, I ___ pick you up at seven.” (sigur)", o: ["will", "might", "may not", "could"], a: 0, e: "*Don't worry, I will pick you up at seven.*", g: {1: "*Don't worry* arată o promisiune. „Poate” nu l-ar liniști.", 3: "*Don't worry* arată o promisiune. „Poate” nu l-ar liniști."}}
+- {id: "e8c-m4", at: exercitii, sec: exercitii, t: mcq, q: "„She's not feeling well. She ___ have to stay at home.”", o: ["might", "will", "won't", "doesn't"], a: 0, e: "*She's not feeling well. She might have to stay at home.*", g: {1: "E posibil, dar nu sigur. *Will* ar spune că sigur stă acasă.", 3: "*Doesn't have to* înseamnă că nu e nevoie. Dar ea nu se simte bine."}}
+- {id: "e8c-m5", at: test, sec: test, t: mcq, q: "„We definitely ___ be here.” (nu vom fi)", o: ["won't", "might", "may", "could"], a: 0, e: "*We definitely won't be here.*", g: {1: "*Definitely* înseamnă sigur, iar *might* înseamnă poate."}}
+- {id: "e8c-m6", at: test, sec: test, t: mcq, q: "„Be careful, you ___ fall!”", o: ["could", "won't", "don't", "are"], a: 0, e: "*Be careful, you could fall!*"}
 - {id: "e8c-1", at: final, sec: regula, t: match, q: "Potrivește.", pairs: [["will", "sigur"], ["might", "posibil"], ["won't", "sigur că nu"], ["may not", "poate nu"]], e: "Grade."}
-- {id: "e8c-2", at: final, sec: regula, t: tf, q: "După „might” verbul primește „to”.", a: false, e: "Fără to."}
-- {id: "e8c-3", at: final, sec: exercitii, t: mcq, q: "„I wonder if people ___ live on other planets.”", o: ["will", "mights", "are", "do"], a: 0, e: "Will live."}
-- {id: "e8c-4", at: final, sec: exercitii, t: mcq, q: "„I'm sure he ___ like any of the people.” (negativ sigur)", o: ["won't", "might not", "may", "could"], a: 0, e: "Won't."}
-- {id: "e8c-5", at: final, sec: test, t: mcq, q: "„It may ___ cold later so take a jumper.”", o: ["be", "is", "being", "to be"], a: 0, e: "May be."}
-- {id: "e8c-6", at: final, sec: test, t: tf, q: "„Might” și „may” pot avea sensul „poate”.", a: true, e: "Da."}
-- {id: "e8c-7", at: final, sec: regula, t: mcq, q: "Negativul lui „might”:", o: ["might not", "mightn't to", "not might", "don't might"], a: 0, e: "Might not."}
-- {id: "e8c-8", at: final, sec: regula, t: mcq, q: "„Some animals may be gone forever.” înseamnă…", o: ["unele animale pot dispărea", "toate vor dispărea", "niciunul nu dispare", "au dispărut"], a: 0, e: "May."}
+- {id: "e8c-2", at: final, sec: regula, t: tf, q: "După „might” verbul primește „to”.", a: false, e: "*Might* e verb modal: *It might rain*, nu *might to rain*.", g: "*Might* e verb modal, ca *can*. După el nu se pune *to*."}
+- {id: "e8c-3", at: final, sec: exercitii, t: mcq, q: "„I wonder if people ___ live on other planets.”", o: ["will", "mights", "are", "do"], a: 0, e: "*I wonder if people will live on other planets.*", g: {1: "Verbele modale nu primesc *-s*, nici la plural."}}
+- {id: "e8c-4", at: final, sec: exercitii, t: mcq, q: "„I'm sure he ___ like any of the people.” (negativ sigur)", o: ["won't", "might not", "may", "could"], a: 0, e: "*I'm sure he won't like any of the people.*", g: {1: "*I'm sure* cere ceva sigur. *Might not* înseamnă poate că nu."}}
+- {id: "e8c-5", at: final, sec: test, t: mcq, q: "„It may ___ cold later so take a jumper.”", o: ["be", "is", "being", "to be"], a: 0, e: "*It may be cold later so take a jumper.*", g: {1: "După verbul modal *may* nu merge *is*. Verbul e la forma de bază.", 3: "*May* e verb modal. După el nu se pune *to*."}}
+- {id: "e8c-6", at: final, sec: test, t: tf, q: "„Might” și „may” pot avea sensul „poate”.", a: true, e: "Amândouă arată că ceva e posibil: *It may rain. It might rain.*"}
+- {id: "e8c-7", at: final, sec: regula, t: mcq, q: "Negativul lui „might”:", o: ["might not", "mightn't to", "not might", "don't might"], a: 0, e: "*Not* vine direct după verbul modal: *She might not come.*", g: {1: "*Might* e verb modal, ca *can*. După el nu se pune *to*.", 3: "Verbele modale se neagă direct, fără *do*."}}
+- {id: "e8c-8", at: final, sec: regula, t: mcq, q: "„Some animals may be gone forever.” înseamnă…", o: ["unele animale pot dispărea", "toate vor dispărea", "niciunul nu dispare", "au dispărut"], a: 0, e: "*Some animals may be gone forever* = unele animale pot dispărea.", g: {1: "*Will* ar însemna sigur. *May* înseamnă poate."}}

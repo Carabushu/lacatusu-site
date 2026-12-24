@@ -81,16 +81,16 @@ linkuri_subsol:
 - [personal-profile.html, "Lecția anterioară: Writing: A personal profile"]
 - [teste-u3.html, "Teste recapitulative cu notă, unitatea 3"]
 intrebari:
-- {id: "e3z-m1", at: tabel, sec: tabel, t: mcq, q: "„She ___ (take) many photos.” (present perfect)", o: ["has taken", "took", "is taking", "takes"], a: 0, e: "Taken."}
-- {id: "e3z-m2", at: tabel, sec: tabel, t: mcq, q: "„I ___ (see) him yesterday.”", o: ["saw", "have seen", "see", "am seeing"], a: 0, e: "Saw."}
-- {id: "e3z-m3", at: tabel, sec: tabel, t: mcq, q: "„Have you ___ been to Europe?”", o: ["ever", "never", "yesterday", "often"], a: 0, e: "Ever."}
-- {id: "e3z-m4", at: tabel, sec: tabel, t: mcq, q: "Verb pentru motocicletă:", o: ["ride", "drive", "fly", "catch"], a: 0, e: "Ride."}
-- {id: "e3z-m5", at: test, sec: test, t: mcq, q: "Găsește greșeala: „I have ever broken an arm.”", o: ["ever → never", "arm → arms", "have → has", "broken → break"], a: 0, e: "Never."}
-- {id: "e3z-m6", at: test, sec: test, t: mcq, q: "Găsește greșeala: „She has took photos.”", o: ["took → taken", "has → have", "photos → photo", "she → he"], a: 0, e: "Taken."}
+- {id: "e3z-m1", at: tabel, sec: tabel, t: mcq, q: "„She ___ (take) many photos.” (present perfect)", o: ["has taken", "took", "is taking", "takes"], a: 0, e: "*She has taken many photos.*", g: {1: "*Took* e a doua formă, past simple. Se cere present perfect."}}
+- {id: "e3z-m2", at: tabel, sec: tabel, t: mcq, q: "„I ___ (see) him yesterday.”", o: ["saw", "have seen", "see", "am seeing"], a: 0, e: "*I saw him yesterday.*", g: {1: "*Yesterday* s-a terminat. Present perfect nu primește momente terminate."}}
+- {id: "e3z-m3", at: tabel, sec: tabel, t: mcq, q: "„Have you ___ been to Europe?”", o: ["ever", "never", "yesterday", "often"], a: 0, e: "*Have you ever been to Europe?*", g: {1: "*Never* ar fi într-o propoziție negativă. Întrebarea cere „vreodată”."}}
+- {id: "e3z-m4", at: tabel, sec: tabel, t: mcq, q: "Verb pentru motocicletă:", o: ["ride", "drive", "fly", "catch"], a: 0, e: "Ride.", g: {1: "*Drive* e pentru mașini, unde stai înăuntru. Pe motocicletă stai călare."}}
+- {id: "e3z-m5", at: test, sec: test, t: mcq, q: "Găsește greșeala: „I have ever broken an arm.”", o: ["ever → never", "arm → arms", "have → has", "broken → break"], a: 0, e: "Never.", g: {3: "*Broken* e corect după *have*. Greșeala e la alt cuvânt."}}
+- {id: "e3z-m6", at: test, sec: test, t: mcq, q: "Găsește greșeala: „She has took photos.”", o: ["took → taken", "has → have", "photos → photo", "she → he"], a: 0, e: "Taken.", g: {1: "*Has* e corect pentru *she*. Greșeala e la participiu."}}
 - {id: "e3z-1", at: final, sec: tabel, t: match, q: "Potrivește.", pairs: [["catch", "a prinde"], ["miss", "a pierde"], ["drive", "a conduce"], ["fly", "a zbura"]], e: "Verbe."}
 - {id: "e3z-2", at: final, sec: tabel, t: tf, q: "Present perfect arată o experiență fără moment.", a: true, e: "Da."}
-- {id: "e3z-3", at: final, sec: test, t: mcq, q: "„We ___ the last train home and slept in the station.”", o: ["missed", "caught", "rode", "drove"], a: 0, e: "Missed."}
-- {id: "e3z-4", at: final, sec: test, t: mcq, q: "„He goes to work by ___ and lands on the roof.”", o: ["helicopter", "scooter", "tram", "bicycle"], a: 0, e: "Helicopter."}
-- {id: "e3z-5", at: final, sec: tabel, t: mcq, q: "„___ don't we ask the teacher?”", o: ["Why", "Let", "How", "Could"], a: 0, e: "Why."}
+- {id: "e3z-3", at: final, sec: test, t: mcq, q: "„We ___ the last train home and slept in the station.”", o: ["missed", "caught", "rode", "drove"], a: 0, e: "*We missed the last train home and slept in the station.*", g: {1: "*Caught* înseamnă că l-au prins. Atunci n-ar fi dormit în gară."}}
+- {id: "e3z-4", at: final, sec: test, t: mcq, q: "„He goes to work by ___ and lands on the roof.”", o: ["helicopter", "scooter", "tram", "bicycle"], a: 0, e: "*He goes to work by helicopter and lands on the roof.*"}
+- {id: "e3z-5", at: final, sec: tabel, t: mcq, q: "„___ don't we ask the teacher?”", o: ["Why", "Let", "How", "Could"], a: 0, e: "*Why don't we ask the teacher?*", g: {2: "*How* merge cu *about*. Înainte de *don't we* e alt cuvânt.", 1: "*Let* începe altă propunere: *Let's ask*. Aici urmează *don't we*."}}
 - {id: "e3z-6", at: final, sec: test, t: tf, q: "La testul cu notă sunt zece teste.", a: true, e: "Da."}
-- {id: "e3z-7", at: final, sec: tabel, t: mcq, q: "„Look after” înseamnă…", o: ["a avea grijă de", "a căuta", "a privi", "a investiga"], a: 0, e: "After."}
+- {id: "e3z-7", at: final, sec: tabel, t: mcq, q: "„Look after” înseamnă…", o: ["a avea grijă de", "a căuta", "a privi", "a investiga"], a: 0, e: "*Look after* = a avea grijă de.", g: {1: "A căuta e *look for*. *After* schimbă sensul."}}

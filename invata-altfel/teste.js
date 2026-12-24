@@ -7,7 +7,7 @@ const D = window.TESTE_UNITATE, KEY = 'la7-teste', OFICIU = 1;
 const grid = document.getElementById('tgrid'), box = document.getElementById('teste');
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Markdown scurt în întrebări: **îngroșat**, *italic*
-const rt = s => esc(s).replace(/\*\*(.+?)\*\*(?!\*)/g, '<b>$1</b>').replace(/\*(\p{L}[^*]*)\*/gu, '<em>$1</em>');
+const rt = s => esc(s).replace(/\*\*(.+?)\*\*(?!\*)/g, '<b>$1</b>').replace(/\*((?:[-…'’]|&#39;)?\p{L}[^*]*)\*/gu, '<em>$1</em>');
 const r2 = x => Math.round(x * 100 + 1e-9) / 100;
 const fmt = x => String(r2(x)).replace('.', ',');
 const grade = total => Math.max(1, Math.min(10, Math.floor(r2(total) + 0.5)));

@@ -95,16 +95,16 @@ linkuri_subsol:
 - [pronunciation-u8.html, "Lecția următoare: Pronunciation"]
 intrebari:
 - {id: "e8l-m1", at: model, sec: model, t: mcq, q: "Articolul prezintă…", o: ["un râu poluat", "un oraș", "un meci", "o petrecere"], a: 0, e: "River."}
-- {id: "e8l-m2", at: model, sec: model, t: mcq, q: "„Stricter laws” înseamnă…", o: ["legi mai stricte", "legi vechi", "legi noi", "fără legi"], a: 0, e: "Stricter."}
+- {id: "e8l-m2", at: model, sec: model, t: mcq, q: "„Stricter laws” înseamnă…", o: ["legi mai stricte", "legi vechi", "legi noi", "fără legi"], a: 0, e: "*Stricter laws* = legi mai stricte."}
 - {id: "e8l-m3", at: structura, sec: structura, t: mcq, q: "Care paragraf spune speranța?", o: ["ultimul", "primul", "al doilea", "niciunul"], a: 0, e: "Last."}
-- {id: "e8l-m4", at: structura, sec: structura, t: mcq, q: "„Unless factories stop polluting” indică…", o: ["o consecință posibilă", "o glumă", "o întrebare", "un salut"], a: 0, e: "Consequence."}
+- {id: "e8l-m4", at: structura, sec: structura, t: mcq, q: "„Unless factories stop polluting” indică…", o: ["o consecință posibilă", "o glumă", "o întrebare", "un salut"], a: 0, e: "*Unless* arată ce se întâmplă dacă fabricile nu se opresc."}
 - {id: "e8l-m5", at: plan, sec: plan, t: mcq, q: "Prima etapă a planului:", o: ["alegi problema", "scrii concluzia", "ștergi textul", "citești"], a: 0, e: "Alegi."}
-- {id: "e8l-m6", at: plan, sec: plan, t: mcq, q: "„Let's hope it's not too late.” exprimă…", o: ["speranță", "furie", "plictis", "glumă"], a: 0, e: "Hope."}
+- {id: "e8l-m6", at: plan, sec: plan, t: mcq, q: "„Let's hope it's not too late.” exprimă…", o: ["speranță", "furie", "plictis", "glumă"], a: 0, e: "*Let's hope it's not too late* exprimă speranță."}
 - {id: "e8l-1", at: final, sec: model, t: match, q: "Potrivește.", pairs: [["litter", "gunoaie"], ["polluted", "poluat"], ["alarming", "alarmant"], ["situation", "situație"]], e: "Cuvinte."}
 - {id: "e8l-2", at: final, sec: model, t: tf, q: "În model, sugestia este să se facă legi mai stricte.", a: true, e: "Da."}
-- {id: "e8l-3", at: final, sec: structura, t: mcq, q: "Care e sugestie?", o: ["We should clean the banks.", "The river was beautiful.", "There are hardly any fish.", "Newspapers have reported."], a: 0, e: "Should."}
-- {id: "e8l-4", at: final, sec: structura, t: mcq, q: "Care e consecință?", o: ["All the fish may be dead.", "We need laws.", "Let's hope.", "Hello."], a: 0, e: "May."}
-- {id: "e8l-5", at: final, sec: plan, t: mcq, q: "„Hardly any” înseamnă…", o: ["aproape deloc", "mulți", "toți", "niciunul în plus"], a: 0, e: "Hardly any."}
+- {id: "e8l-3", at: final, sec: structura, t: mcq, q: "Care e sugestie?", o: ["We should clean the banks.", "The river was beautiful.", "There are hardly any fish.", "Newspapers have reported."], a: 0, e: "*Should* spune ce ar fi bine să faci: *You should sleep more.*", g: {3: "*Have reported* spune ce s-a scris. O sugestie are *should*."}}
+- {id: "e8l-4", at: final, sec: structura, t: mcq, q: "Care e consecință?", o: ["All the fish may be dead.", "We need laws.", "Let's hope.", "Hello."], a: 0, e: "*May* arată ce s-ar putea întâmpla.", g: {1: "*We need laws* e o sugestie. Consecința spune ce se poate întâmpla."}}
+- {id: "e8l-5", at: final, sec: plan, t: mcq, q: "„Hardly any” înseamnă…", o: ["aproape deloc", "mulți", "toți", "niciunul în plus"], a: 0, e: "*Hardly any* = aproape deloc.", g: {1: "*Hard* pare „tare, mult”, dar *hardly* înseamnă aproape deloc."}}
 - {id: "e8l-6", at: final, sec: plan, t: tf, q: "Verifici timpurile la final.", a: true, e: "Da."}
-- {id: "e8l-7", at: final, sec: model, t: mcq, q: "„Alarming” înseamnă…", o: ["alarmant", "plăcut", "vechi", "nou"], a: 0, e: "Alarming."}
-- {id: "e8l-8", at: final, sec: model, t: mcq, q: "„It seems that” înseamnă…", o: ["se pare că", "sigur că", "niciodată", "mereu"], a: 0, e: "Seems."}
+- {id: "e8l-7", at: final, sec: model, t: mcq, q: "„Alarming” înseamnă…", o: ["alarmant", "plăcut", "vechi", "nou"], a: 0, e: "*Alarming* = alarmant."}
+- {id: "e8l-8", at: final, sec: model, t: mcq, q: "„It seems that” înseamnă…", o: ["se pare că", "sigur că", "niciodată", "mereu"], a: 0, e: "*It seems that* = se pare că.", g: {1: "Sigur ar fi *it is certain*. *Seem* înseamnă a părea."}}

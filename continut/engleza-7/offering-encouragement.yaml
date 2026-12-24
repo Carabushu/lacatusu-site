@@ -113,16 +113,16 @@ linkuri_subsol:
 - [communication-history.html, "Lecția următoare: Culture, Communication through history"]
 intrebari:
 - {id: "e5i-m1", at: expresii, sec: expresii, t: mcq, q: "Care replică e de încurajare?", o: ["Go for it!", "Forget it.", "Don't bother.", "You'll never manage it."], a: 0, e: "Go for it! = încearcă!"}
-- {id: "e5i-m2", at: expresii, sec: expresii, t: mcq, q: "„I'll help you if you want.” este…", o: ["o ofertă de ajutor", "un refuz", "o întrebare", "o scuză"], a: 0, e: "Oferi ajutor."}
-- {id: "e5i-m3", at: expresii, sec: expresii, t: tf, q: "„Forget it!” este o replică de încurajare.", a: false, e: "E descurajare."}
-- {id: "e5i-m4", at: dialoguri, sec: dialoguri, t: mcq, q: "„Don't ___ up!” (a renunța)", o: ["give", "take", "look", "put"], a: 0, e: "Give up = a renunța."}
+- {id: "e5i-m2", at: expresii, sec: expresii, t: mcq, q: "„I'll help you if you want.” este…", o: ["o ofertă de ajutor", "un refuz", "o întrebare", "o scuză"], a: 0, e: "*I'll help you if you want* este o ofertă de ajutor. Oferi ajutor."}
+- {id: "e5i-m3", at: expresii, sec: expresii, t: tf, q: "„Forget it!” este o replică de încurajare.", a: false, e: "E descurajare.", g: "*Forget it* înseamnă „las-o baltă”. Îi spune să renunțe."}
+- {id: "e5i-m4", at: dialoguri, sec: dialoguri, t: mcq, q: "„Don't ___ up!” (a renunța)", o: ["give", "take", "look", "put"], a: 0, e: "*Don't give up!* Give up = a renunța.", g: {1: "*Take up* înseamnă a te apuca de ceva. Se cere opusul."}}
 - {id: "e5i-m5", at: dialoguri, sec: dialoguri, t: tf, q: "După „should” verbul e la forma de bază: „You should do it”.", a: true, e: "Should + verb fără to."}
 - {id: "e5i-m6", at: dialoguri, sec: dialoguri, t: mcq, q: "„Let's go and speak to some people.” înseamnă…", o: ["propui un prim pas, împreună", "refuzi", "te plângi", "ceri scuze"], a: 0, e: "Let's = propunere."}
 - {id: "e5i-1", at: final, sec: expresii, t: match, q: "Potrivește replica cu rolul ei.", pairs: [["That's a great idea!", "încurajare"], ["I'll help you if you want.", "ofertă de ajutor"], ["Don't bother.", "descurajare"], ["Let's go and speak to someone.", "propunere"]], e: "Cine ce face."}
 - {id: "e5i-2", at: final, sec: expresii, t: mcq, q: "Prietenul tău e nervos înainte de un test. Ce spui?", o: ["I'm sure you'll do well.", "Forget it.", "It's too hard.", "Don't try."], a: 0, e: "Încurajare."}
-- {id: "e5i-3", at: final, sec: dialoguri, t: mcq, q: "Cum încurajezi puternic?", o: ["You've got to make this happen.", "You've got to give up.", "You've got to forget it.", "You've got to stay home."], a: 0, e: "Încurajare puternică."}
-- {id: "e5i-4", at: final, sec: dialoguri, t: tf, q: "„Let's going.” este corectă.", a: false, e: "Let's go."}
-- {id: "e5i-5", at: final, sec: expresii, t: mcq, q: "„Definitely” înseamnă…", o: ["cu siguranță", "poate", "niciodată", "rar"], a: 0, e: "Definitely = cu siguranță."}
+- {id: "e5i-3", at: final, sec: dialoguri, t: mcq, q: "Cum încurajezi puternic?", o: ["You've got to make this happen.", "You've got to give up.", "You've got to forget it.", "You've got to stay home."], a: 0, e: "Încurajare puternică.", g: {1: "*You've got to* e puternic, dar *give up* îi spune să renunțe."}}
+- {id: "e5i-4", at: final, sec: dialoguri, t: tf, q: "„Let's going.” este corectă.", a: false, e: "Let's go.", g: "*Let's* conține deja „să”. După el verbul rămâne simplu, fără *-ing*."}
+- {id: "e5i-5", at: final, sec: expresii, t: mcq, q: "„Definitely” înseamnă…", o: ["cu siguranță", "poate", "niciodată", "rar"], a: 0, e: "Definitely = cu siguranță.", g: {1: "Poate e *maybe*. *Definitely* e mult mai sigur."}}
 - {id: "e5i-6", at: final, sec: expresii, t: mcq, q: "Care e o replică de descurajare?", o: ["You'll never manage it.", "Go for it!", "Don't give up!", "It's worth a try."], a: 0, e: "Descurajare."}
 - {id: "e5i-7", at: final, sec: dialoguri, t: mcq, q: "Cum ceri politicos unui coleg să încerce?", o: ["It's worth a try.", "Forget it.", "Nobody cares.", "You can't."], a: 0, e: "Încurajare."}
 - {id: "e5i-8", at: final, sec: expresii, t: tf, q: "Încurajarea se face de obicei cu un ton pozitiv.", a: true, e: "Great, definitely, I'll help you."}
