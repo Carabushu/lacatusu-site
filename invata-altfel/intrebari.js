@@ -107001,6 +107001,186 @@ window.BANK = {
   ],
   "unit": "istorie-6-u4"
  },
+ "recapitulare-finala-6": {
+  "title": "Recapitulare finală: de la Renaștere la Belle Époque",
+  "subject": "Istorie",
+  "url": "istorie-6/recapitulare-finala-6.html",
+  "q": [
+   {
+    "id": "h65z-m1",
+    "at": "secole",
+    "sec": "secole",
+    "t": "mcq",
+    "q": "Ce curent al secolului al XVIII-lea se bazează pe rațiune și știință?",
+    "o": [
+     "Iluminismul",
+     "barocul, cu forme curbe și decor bogat",
+     "absolutismul, cu puterea regelui nelimitată"
+    ],
+    "a": 0,
+    "e": "Epoca Luminilor.",
+    "g": {
+     "1": "Barocul e un curent artistic din sec. XVI–XVII.",
+     "2": "Absolutismul e un regim politic, nu un curent al ideilor."
+    }
+   },
+   {
+    "id": "h65z-m2",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Niccolò Machiavelli a scris Principele.",
+    "a": true,
+    "e": "Opera lui cea mai importantă."
+   },
+   {
+    "id": "h65z-m3",
+    "at": "idei",
+    "sec": "idei",
+    "t": "mcq",
+    "q": "Unde a apărut umanismul?",
+    "o": [
+     "în Anglia",
+     "în Italia",
+     "în Franța"
+    ],
+    "a": 1,
+    "e": "La Renaștere, în orașe italiene ca Florența.",
+    "g": {
+     "0": "În Anglia au trăit Shakespeare și Thomas Morus, dar umanismul a pornit din Italia."
+    }
+   },
+   {
+    "id": "h65z-1",
+    "at": "final",
+    "sec": "secole",
+    "t": "match",
+    "q": "Potrivește secolul cu faptul-cheie.",
+    "pairs": [
+     [
+      "secolul al XV-lea",
+      "marile descoperiri geografice"
+     ],
+     [
+      "secolul al XVI-lea",
+      "Reforma religioasă"
+     ],
+     [
+      "secolul al XVIII-lea",
+      "Iluminismul"
+     ],
+     [
+      "secolul al XIX-lea",
+      "statele naționale"
+     ]
+    ],
+    "e": "Fapte care definesc fiecare secol."
+   },
+   {
+    "id": "h65z-2",
+    "at": "final",
+    "sec": "secole",
+    "t": "mcq",
+    "q": "Ce stat a fost format prin trei războaie conduse de Prusia?",
+    "o": [
+     "Italia",
+     "România",
+     "Germania",
+     "Belgia"
+    ],
+    "a": 2,
+    "e": "Danemarca, Austria și Franța au fost învinse.",
+    "g": {
+     "0": "Italia s-a format în jurul Piemontului.",
+     "1": "România s-a unit prin dubla alegere a lui Cuza."
+    }
+   },
+   {
+    "id": "h65z-3",
+    "at": "final",
+    "sec": "idei",
+    "t": "tf",
+    "q": "Barocul a fost un curent artistic apărut în secolul al XV-lea.",
+    "a": false,
+    "e": "Fals: barocul e din sfârșitul sec. XVI și din sec. XVII.",
+    "g": "Sec. XV e Renașterea timpurie; barocul vine după ea."
+   },
+   {
+    "id": "h65z-4",
+    "at": "final",
+    "sec": "oameni",
+    "t": "fill",
+    "q": "Reforma a început cu ___ în anul ___.",
+    "a": [
+     "Luther",
+     "1517"
+    ],
+    "o": [
+     "Luther",
+     "1517",
+     "Calvin",
+     "1534"
+    ],
+    "e": "Cele 95 de teze, în 1517."
+   },
+   {
+    "id": "h65z-5",
+    "at": "final",
+    "sec": "idei",
+    "t": "tf",
+    "q": "James Watt a perfecționat motorul cu abur.",
+    "a": true,
+    "e": "Motorul cu abur a fost baza primei revoluții industriale."
+   },
+   {
+    "id": "h65z-6",
+    "at": "final",
+    "sec": "secole",
+    "t": "num",
+    "q": "Declarația de Independență a SUA e din 1776, iar Revoluția franceză din 1789. Câți ani au trecut între ele?",
+    "a": 13,
+    "e": "1789 − 1776 = 13 ani.",
+    "g": {
+     "14": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3565": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h65z-7",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Cine a formulat ideea separării puterilor în stat?",
+    "o": [
+     "Jean-Jacques Rousseau, filozof elvețian",
+     "Montesquieu",
+     "Voltaire, autorul lui Candide",
+     "Niccolò Machiavelli, florentin"
+    ],
+    "a": 1,
+    "e": "În Spiritul legilor.",
+    "g": {
+     "0": "Rousseau a scris despre contractul social.",
+     "3": "Machiavelli a scris Principele."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-recapitulare-finala-6",
+    "t": "scris",
+    "q": "<p>Napoleon s-a încoronat împărat în 1804, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut între cele două evenimente?</p>",
+    "a": "67",
+    "tip": "num",
+    "e": "1871 − 1804 = <strong>67 de ani</strong>.",
+    "titlu": "de la Napoleon la Germania",
+    "u": "ani",
+    "ind": "Scazi anul mai vechi din anul mai nou.",
+    "sec": "secole"
+   }
+  ],
+  "unit": "istorie-6-u5"
+ },
  "recapitulare-u2-6": {
   "title": "Recapitulare: Geneza spiritului modern",
   "subject": "Istorie",
@@ -152495,4 +152675,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 6, unitatea 2: Geneza spiritului modern", "url": "istorie-6/teste-u2.html", "n": 10}, {"title": "Istorie 6, unitatea 3: Spre o nouă societate", "url": "istorie-6/teste-u3.html", "n": 10}, {"title": "Istorie 6, unitatea 4: Secolul naționalităților", "url": "istorie-6/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 6, unitatea 2: Geneza spiritului modern", "url": "istorie-6/teste-u2.html", "n": 10}, {"title": "Istorie 6, unitatea 3: Spre o nouă societate", "url": "istorie-6/teste-u3.html", "n": 10}, {"title": "Istorie 6, unitatea 4: Secolul naționalităților", "url": "istorie-6/teste-u4.html", "n": 10}, {"title": "Istorie 6, unitatea 5: Recapitulare finală și evaluare finală", "url": "istorie-6/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
