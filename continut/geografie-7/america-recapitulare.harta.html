@@ -1,0 +1,40 @@
+<div class="lab" id="lab-am-rec">
+<h3>Laborator: recapitulează pe harta Americii</h3>
+<p style="margin:0 0 6px">În „Explorează” atinge orice stat: afli capitala și zona. În „Provocare pe hartă” găsești singur state și capitale, ca la subiectele cu harta din test.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată, contururi aproximative (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, pe_zone, fisa } from '../america.js';
+const BASE = colorat('b', 'dep');
+const cu = (cul, ids) => { const o = { ...BASE }; ids.forEach(i => o[i] = cul); return o; };
+const NOTE = {
+  sua: 'Studiu de caz: a doua țară ca suprafață din America, cea mai populată.', brazilia: 'Studiu de caz: cea mai întinsă și cea mai populată țară din America de Sud.',
+  canada: 'Cel mai întins stat american.', chile: 'Stat alungit, între Anzi și Pacific.', bolivia: 'Fără ieșire la mare.', paraguay: 'Fără ieșire la mare.',
+};
+harta(document.getElementById('lab-am-rec'), {
+  date: '../harti/america-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta politică a Americii',
+  culori: { b: ['#d9c58b', 'stat'], n: ['#c1121f', 'America de Nord'], c: ['#e08a1e', 'America Centrală (istm)'], i: ['#2aa5c4', 'America Centrală (insule)'], s: ['#2e8b57', 'America de Sud'], caz: ['#b4530a', 'studiile de caz'], dep: ['#bbb', 'teritoriu dependent', '#efe6c8'] },
+  cadre: [
+    { an: 'Zonele', era: 'azi', c: pe_zone({ N: 'n', C: 'c', I: 'i', S: 's' }, 'dep'), text: 'Cele patru zone ale Americii. Atinge un stat ca să-ți amintești capitala.' },
+    { an: 'Studiile de caz', era: 'azi', c: cu('caz', ['sua', 'brazilia']), text: 'Cele două state studiate: <b>SUA</b> (Washington) și <b>Brazilia</b> (Brasília).' },
+  ],
+  start: 'Atinge un stat.',
+  info: (id) => fisa(id, NOTE[id]),
+  provocari: [
+    { cadru: 1, q: 'Atinge statul cu capitala Washington.', ok: ['sua'] },
+    { cadru: 1, q: 'Atinge statul cu capitala Brasília.', ok: ['brazilia'] },
+    { cadru: 0, q: 'Atinge statul cu capitala Ottawa.', ok: ['canada'] },
+    { cadru: 0, q: 'Atinge statul cu capitala Buenos Aires.', ok: ['argentina'] },
+    { cadru: 0, q: 'Atinge statul cu capitala Caracas.', ok: ['venezuela'] },
+    { cadru: 0, q: 'Atinge statul cu capitala Lima.', ok: ['peru'] },
+    { cadru: 0, q: 'Atinge statul cu capitala Havana.', ok: ['cuba'] },
+    { cadru: 0, q: 'Atinge statul alungit între Anzi și Pacific.', ok: ['chile'] },
+    { cadru: 0, q: 'Atinge un stat sud-american fără ieșire la mare.', ok: ['bolivia', 'paraguay'], e: 'Bolivia și Paraguay.' },
+    { cadru: 0, q: 'Atinge un stat din America Centrală de pe istm.', ok: ['guatemala', 'belize', 'honduras', 'el-salvador', 'nicaragua', 'costa-rica', 'panama'], e: 'Cele șapte state de pe istm.' },
+  ],
+});
+</script>

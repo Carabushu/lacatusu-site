@@ -1,0 +1,36 @@
+<div class="lab" id="lab-am-eco">
+<h3>Laborator: economia și drumurile Americii</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi nivelurile de dezvoltare, drumurile mari și locurile turistice. Atinge o țară ca să afli cum se numește.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Traseul Panamericanei e aproximativ.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, fisa } from '../america.js';
+const BASE = colorat('b', 'dep');
+const cu = (o) => { const c = { ...BASE }; for (const k in o) o[k].forEach(i => c[i] = k); return c; };
+const PAN = [[-147.7, 64.8], [-113.5, 53.5], [-105, 39.7], [-99.1, 19.4], [-90.5, 14.6], [-84.1, 9.9], [-79.5, 9]];
+const PAN2 = [[-74.1, 4.7], [-78.5, -0.2], [-77, -12], [-70.7, -33.4], [-72.9, -41.5], [-68.3, -54.8]];
+harta(document.getElementById('lab-am-eco'), {
+  date: '../harti/america-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta economiei Americii',
+  culori: { b: ['#d9c58b', 'alte state'], d1: ['#0b4f8a', 'foarte dezvoltate'], d2: ['#e08a1e', 'în curs de dezvoltare'], d3: ['#c1121f', 'slab dezvoltate'], dep: ['#bbb', 'teritoriu dependent', '#efe6c8'] },
+  cadre: [
+    { an: 'Nivelul de dezvoltare', era: 'azi', c: cu({ d1: ['sua', 'canada'], d2: ['brazilia', 'mexic', 'argentina', 'chile'], d3: ['haiti', 'bolivia'] }),
+      text: '<b>Foarte dezvoltate</b>: SUA și Canada. <b>În curs de dezvoltare</b>: Brazilia, Mexic, Argentina, Chile. <b>Slab dezvoltate</b>: de exemplu Haiti și Bolivia (după manual).' },
+    { an: 'Drumuri și canal', era: 'azi', c: BASE, linii: [[PAN, '#c1121f'], [[[-79.5, 9], [-74.1, 4.7]], '#c1121f', '4 8'], [PAN2, '#c1121f']], puncte: [[-79.6, 9.1, 'Canalul Panama'], [-76.5, 8, 'Darién'], [-147.7, 64.8, 'Fairbanks'], [-68.3, -54.8, 'Ushuaia']],
+      text: '<b>Panamericana</b> (aprox.): din Alaska până în Țara de Foc; linia punctată arată zona <b>Darién</b>, unde drumul e întrerupt. <b>Canalul Panama</b> leagă Atlanticul de Pacific.' },
+    { an: 'Locuri turistice', era: 'azi', c: BASE, puncte: [[-79.07, 43.08, 'Niagara'], [-112.1, 36.1, 'Marele Canion'], [-72.5, -13.16, 'Machu Picchu'], [-43.2, -22.9, 'Rio'], [-73.3, -50.5, 'Perito Moreno'], [-90.5, 17.2, 'piramide mayașe']],
+      text: 'Obiective celebre: <b>Niagara</b>, <b>Marele Canion</b>, <b>Machu Picchu</b> (Peru), <b>Carnavalul de la Rio</b> (Brazilia), ghețarul <b>Perito Moreno</b> (Argentina), piramide mayașe și aztece în Mexic și Guatemala.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 0, q: 'Atinge un stat american foarte dezvoltat economic.', ok: ['sua', 'canada'], e: 'SUA și Canada.' },
+    { cadru: 0, q: 'Atinge un stat american slab dezvoltat.', ok: ['haiti', 'bolivia'], e: 'De exemplu Haiti și Bolivia.' },
+    { cadru: 1, q: 'Atinge statul în care se află Canalul Panama.', ok: ['panama'], e: 'Canalul traversează Istmul Panama, în statul Panama.' },
+    { cadru: 2, q: 'Atinge țara în care se află Machu Picchu.', ok: ['peru'], e: 'Peru.' },
+    { cadru: 2, q: 'Atinge țara cu Carnavalul de la Rio.', ok: ['brazilia'], e: 'Brazilia.' },
+  ],
+});
+</script>

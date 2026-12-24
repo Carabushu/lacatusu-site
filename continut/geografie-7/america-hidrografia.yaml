@@ -1,0 +1,173 @@
+slug: america-hidrografia
+titlu: "Hidrografia Americii. Fluvii și lacuri"
+eticheta: "Geografie · Unitatea 3 · Lecția 3"
+intrebare: "Cum se poate întâmpla ca, pentru câteva ore, un fluviu uriaș să curgă „înapoi”, spre izvoare?"
+intro: "Afli cum sunt apele Americii: regiunile fără ieșire la ocean, canioanele și cascadele, marile fluvii și marile lacuri."
+durata: cam 30 de minute
+descriere: "Hidrografia Americii – geografie clasa a VII-a: Amazon, Mississippi-Missouri, Paraná, Marile Lacuri, Titicaca, cascade (Angel, Niagara), canioane și gheizere; fluvii și lacuri pe hartă."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un fluviu care se varsă în ocean, cu săgeți în ambele direcții">
+  <path d="M40 40C120 90 90 150 170 200C230 235 200 290 240 350L330 350L330 285C290 240 330 200 240 145C160 100 190 60 120 20Z" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110 215L260 270" stroke="#ffd166" stroke-width="6" fill="none"/><path d="M110 215L130 214M110 215L123 232" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <path d="M345 320L250 290" stroke="#fff" stroke-width="6" fill="none"/><path d="M250 290L268 286M250 290L262 305" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+  <text x="250" y="50" fill="#fff" font-size="24" font-weight="700">fluviu</text>
+  <text x="285" y="385" fill="#fff" font-size="24" font-weight="700">ocean</text>
+  </svg>
+ghiceste:
+  intrebare: "Care fluviu din lume are cel mai mare debit și cel mai mare bazin hidrografic?"
+  variante: "a) Amazonul · b) Mississippi-Missouri · c) Nilul"
+  raspuns: |
+    **a) Amazonul.** La vărsare poate depăși 300 000 m³/s, iar bazinul lui trece de 7 milioane km². Nilul e socotit (oficial) cel mai lung fluviu, dar Amazonul e „regele” după debit și bazin.
+laborator_start: harta
+sectiuni:
+- id: caracteristici
+  titlu: "Trăsăturile generale ale apelor"
+  toc: Caracteristici
+  md: |
+    [[lab harta]]
+
+    Continentele americane au o **rețea hidrografică deasă**, dar **neuniform repartizată**, cu două feluri de regiuni speciale:
+
+    :::cards
+    **Regiuni endoreice** râurile nu ajung la ocean, ci se varsă în lacuri sau se pierd. Exemple: **Podișul Marelui Bazin** (America de Nord) și **Altiplano** (America de Sud).
+    **Regiuni areice** nu au scurgere permanentă de apă. Exemplu: **Deșertul Atacama** (un singur râu permanent, Loa).
+    :::
+
+    Relieful și clima au creat forme spectaculoase:
+
+    - **Canioane** (văi înguste și adânci): **Marele Canion** (Grand Canyon), săpat de fluviul **Colorado**, are peste 400 km.
+    - **Cascade**: **Angel** (Venezuela, aproape 1 000 m, cea mai înaltă de pe Glob) și **Niagara** (între lacurile Erie și Ontario, cu trei căderi).
+    - **Gheizere** și izvoare termale, din apele subterane: în **Parcul Național Yellowstone** sunt peste 300 (cel mai cunoscut: Old Faithful).
+    - **Ghețari de calotă** în Groenlanda și în Arhipelagul Arctic Canadian.
+
+    [[mini]]
+- id: fluvii
+  titlu: "Marile fluvii: Amazonul"
+  toc: Amazonul
+  md: |
+    **Amazonul** este cel mai lung fluviu american (6 400 km). La nivel mondial e considerat al doilea după **Nil**, dar măsurarea exactă depinde de ce socotești izvor, de aceea Nilul rămâne oficial primul. Amazonul e supranumit „Uriașul Terrei”:
+
+    :::cards
+    **Cel mai mare debit** la vărsare poate depăși 300 000 m³/s, de peste 1,5 ori suma debitelor tuturor fluviilor africane.
+    **Cel mai mare bazin** peste 7 milioane km², cam 40% din America de Sud.
+    **Foarte mulți afluenți** izvorăște din **Anzi** și primește mii de afluenți (manualul dă cam 15 000); **Madeira** și **Purus** au peste 3 000 km.
+    :::
+
+    **De ce are un debit uriaș?** Primește apa din regiuni ecuatoriale cu ploi multe, de la mulți afluenți mari.
+
+    La gura de vărsare, fluviul se întâlnește cu **mareele puternice** ale Atlanticului. În timpul fluxului, apele oceanului urcă pe fluviu sute de kilometri, iar valul poate trece de 4 m. Fenomenul se numește **pororoca**: pentru scurt timp, apa pare să curgă invers. Amazonul e **navigabil** pe aproximativ 3 700 km din aval.
+
+    Alte fluvii mari, în ordinea lungimii din manual: **Mississippi-Missouri** (5 971 km, bazin de peste 3 mil. km², 31 de state americane și două provincii canadiene), **Paraná** (4 880 km), **Mackenzie** (4 241 km), **Yukon** (3 185 km), **São Francisco** (3 180 km), **Sfântul Laurențiu** (3 058 km), **Rio Grande** (3 057 km), **Colorado**, **Orinoco**, **Columbia**.
+
+    :::rezolvat Exemplu rezolvat: pe câte grade de latitudine se extinde bazinul Amazonului?
+    Bazinul se află între 5° lat. N și 20° lat. S.
+    - Cele două valori sunt în **emisfere diferite**, deci le **aduni**.
+    - 5° + 20° = **25°**.
+    :::
+
+    :::randul Rândul tău: două fluvii
+    Mississippi-Missouri are 5 971 km, iar Mackenzie 4 241 km. Cu câți kilometri e mai lung Mississippi-Missouri?
+    raspuns: 1730 | km
+    indiciu: Scazi lungimea mai mică din cea mai mare.
+    rezolvare: 5 971 − 4 241 = **1 730 km**.
+    :::
+
+    [[mini]]
+- id: scurgere
+  titlu: "Încotro curg fluviile"
+  toc: Scurgerea
+  md: |
+    Fluviile urmăresc **relieful**: curg spre oceanele care încadrează continentele. Marile cursuri din **America de Nord** se dispun în general în lungul **meridianelor** (Mississippi, Mackenzie). În **America de Sud**, Amazonul și Orinoco curg în lungul **paralelelor**, spre Atlantic.
+
+    În America de Nord, sectorul montan e străbătut de râuri **mai lungi**. În America de Sud, **Anzii sunt aproape de Pacific**, deci râurile de pe versantul vestic sunt **scurte**, iar apele cele mai multe merg spre Atlantic.
+
+    Fluviile sunt **navigabile** și folosite pentru **irigații**, **hidroenergie** (de exemplu hidrocentrala **Itaipú**, pe **Paraná**, la granița Braziliei cu Paraguayul), pescuit și agrement.
+
+    :::sortare În ce ocean sau mare se varsă fluviul?
+    cutii: Atlantic (cu Golful Mexic) | Pacific | Arctic
+    - Amazon | 1 | Se varsă în Atlantic, la ecuator.
+    - Mississippi | 1 | Se varsă în Golful Mexic, parte din Atlantic.
+    - Paraná | 1 | Ajunge în estuarul La Plata, în Atlantic.
+    - Orinoco | 1 | Se varsă în Atlantic, în Venezuela.
+    - Sfântul Laurențiu | 1 | Leagă Marile Lacuri de Oceanul Atlantic.
+    - Columbia | 2 | Curge spre Pacific, între SUA și Canada.
+    - Colorado | 2 | Se varsă în Golful California, la Pacific.
+    - Yukon | 2 | Din Canada prin Alaska, spre Marea Bering (Pacific).
+    - Mackenzie | 3 | Cel mai lung fluviu canadian, spre Oceanul Arctic.
+    :::
+
+    :::sci Ce știe știința azi: Itaipú
+    Manualul spune că Itaipú e prima hidrocentrală din lume după energia produsă. Așa a fost în 2016, când a făcut un record. În ultimii ani, **Three Gorges** din China produce mai multă energie, iar Itaipú e pe locul doi. La test: citește ce cere manualul, dar ține minte și cifrele noi.
+    :::
+
+    [[mini]]
+- id: lacuri
+  titlu: "Marile lacuri"
+  toc: Lacurile
+  md: |
+    În America de Nord e cel mai mare complex lacustru de apă dulce de pe Glob, **Marile Lacuri** (aproape 250 000 km²): **Superior**, **Michigan**, **Huron**, **Erie** și **Ontario**. Sunt **lacuri glaciare**, rămase la marginea vechii calote de gheață. Lacul **Superior** e cel mai întins lac de apă dulce de pe uscat. Prin **fluviul Sfântul Laurențiu** sunt legate de **Oceanul Atlantic**.
+
+    Alte lacuri:
+    - **sărate**, în regiuni cu climă aridă, des sezoniere: **Marele Lac Sărat** (SUA); în America de Sud, **salare** (de exemplu **Salar de Uyuni**, în Altiplano). În Africa, lacurile sărate sezoniere se numesc **șoturi**.
+    - **Titicaca**: cel mai mare lac de altitudine din America de Sud și lacul **navigabil** aflat la cea mai mare înălțime.
+
+    După **modul de formare** al cuvetei, lacurile naturale ale Americii sunt mai ales **glaciare** și **tectonice**. Printre lacurile **antropice** sunt multe lacuri de acumulare, de exemplu **Lacul Mead**, în spatele barajului **Hoover** de pe Colorado.
+
+    :::sortare Cum s-a format lacul?
+    cutii: Glaciar | Tectonic | Vulcanic | Carstic | Antropic
+    - Lacul Superior | 1 | Una din cuvetele săpate de calota de gheață.
+    - Lacul Urșilor | 1 | Cel mai întins lac glaciar din nordul Americii de Nord.
+    - Titicaca | 2 | Lac de altitudine, într-o depresiune a scoarței.
+    - Lacul Crater | 3 | Formă în craterul unui vulcan; apă foarte pură.
+    - Lacul Marion | 4 | Format în roci calcaroase, în Florida.
+    - Lacul Mead | 5 | Lac de acumulare, în spatele barajului Hoover.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Rețeaua de ape e **deasă** și **neuniformă**; există regiuni **endoreice** (Marele Bazin, Altiplano) și **areice** (Atacama)."
+- "Forme spectaculoase: **Marele Canion** (Colorado), cascadele **Angel** și **Niagara**, **gheizerele** din Yellowstone."
+- "**Amazonul** (6 400 km): cel mai mare **debit** și **bazin** de pe Glob; la vărsare apare **pororoca**."
+- "Fluviile curg spre oceanele care încadrează continentul: **Atlantic** (Amazon, Mississippi), **Pacific** (Columbia, Colorado), **Arctic** (Mackenzie)."
+- "**Marile Lacuri** sunt glaciare și legate de Atlantic prin **Sfântul Laurențiu**; **Titicaca** e lacul navigabil cel mai înalt."
+- "Lacurile naturale sunt mai ales **glaciare** și **tectonice**; **Lacul Mead** e antropic."
+greseli:
+- ["Amazonul e oficial cel mai lung fluviu din lume.", "Oficial e Nilul; Amazonul e al doilea, dar are cel mai mare debit și bazin."]
+- ["Toate fluviile americane se varsă în Atlantic.", "Unele se varsă în Pacific (Columbia, Colorado) sau în Arctic (Mackenzie)."]
+- ["Marile Lacuri sunt lacuri sărate.", "Sunt lacuri de apă dulce, de origine glaciară."]
+- ["Pororoca înseamnă că Amazonul își schimbă izvoarele.", "E valul mareic care urcă pe fluviu, nu o schimbare a izvoarelor."]
+glosar:
+- [regiune endoreică, "regiune ale cărei râuri nu ajung la ocean"]
+- [regiune areică, "regiune fără scurgere permanentă de apă"]
+- [debit, "cantitatea de apă care trece printr-un punct al râului într-o secundă"]
+- [bazin hidrografic, "suprafața de pe care un fluviu își adună apele"]
+- [pororoca, "valul mareic care urcă pe Amazon, făcând fluviul să curgă pentru scurt timp invers"]
+- [gheizer, "izvor care aruncă periodic apă fierbinte și abur"]
+- [canion, "vale foarte îngustă și adâncă, cu versanți abrupți"]
+- [lac antropic, "lac făcut de om, de exemplu lac de acumulare"]
+- [salar, "lac sărat sezonier din America de Sud, care lasă cruste de sare"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Lecția 3."
+- "[Angel Falls](https://en.wikipedia.org/wiki/Angel_Falls) (Wikipedia): 979 m, cea mai înaltă cascadă."
+- "[Amazon River](https://www.britannica.com/place/Amazon-River) (Britannica): lungimea, bazinul, debitul, pororoca."
+- "[Itaipu Dam](https://en.wikipedia.org/wiki/Itaipu_Dam) (Wikipedia): producție și capacitate față de Three Gorges."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [america-relieful.html, "Lecția anterioară: Relieful Americii"]
+- [america-clima.html, "Lecția următoare: Clima și zonele biogeografice"]
+intrebari:
+- {"id": "g3a-m1", "at": "caracteristici", "sec": "caracteristici", "t": "mcq", "q": "Ce înseamnă regiune endoreică?", "o": ["regiune ale cărei râuri nu ajung la ocean", "regiune fără apă de suprafață și fără ploi", "regiune străbătută de multe cascade și repezișuri"], "a": 0, "e": "Râurile se varsă în lacuri sau se pierd în deșert."}
+- {id: "g3a-m2", at: caracteristici, sec: caracteristici, t: match, q: "Potrivește forma de relief a apei cu exemplul.", pairs: [["cea mai înaltă cascadă", "Angel"], ["canion săpat de Colorado", "Marele Canion"], ["gheizere", "Yellowstone"]], e: "Angel e în Venezuela, Marele Canion în SUA."}
+- {id: "g3a-m3", at: fluvii, sec: fluvii, t: tf, q: "Amazonul este oficial cel mai lung fluviu din lume.", a: false, e: "Fals: oficial e Nilul; Amazonul e al doilea."}
+- {"id": "g3a-m4", "at": "fluvii", "sec": "fluvii", "t": "mcq", "q": "Cum se numește valul mareic care urcă pe Amazon?", "o": ["pororoca", "gheizer, un jet de apă fierbinte", "estuar, o gură largă de fluviu"], "a": 0, "e": "Pororoca face fluviul să pară că curge invers."}
+- {"id": "g3a-m5", "at": "scurgere", "sec": "scurgere", "t": "mcq", "q": "În ce ocean se varsă Columbia?", "o": ["Atlantic", "Pacific", "Arctic"], "a": 1, "e": "Columbia curge spre Pacific."}
+- {"id": "g3a-m6", "at": "lacuri", "sec": "lacuri", "t": "mcq", "q": "Prin ce fluviu sunt legate Marile Lacuri de Oceanul Atlantic?", "o": ["Mississippi, spre Golful Mexic", "Sfântul Laurențiu", "Colorado, spre Pacific"], "a": 1, "e": "Sfântul Laurențiu."}
+- {id: "g3a-m7", at: lacuri, sec: lacuri, t: tf, q: "Marile Lacuri sunt lacuri sărate.", a: false, e: "Fals: sunt lacuri de apă dulce, glaciare."}
+- {"id": "g3a-1", "at": "final", "sec": "fluvii", "t": "mcq", "q": "Din ce lanț muntos izvorăște Amazonul?", "o": ["din Munții Apalași", "din Munții Stâncoși", "din Podișul Guyanelor", "din Anzi"], "a": 3, "e": "Din Anzii Peruvieni."}
+- {"id": "g3a-2", "at": "final", "sec": "fluvii", "t": "mcq", "q": "Care e primul fluviu american ca lungime, după manual?", "o": ["Amazon", "Mississippi-Missouri", "Paraná", "Mackenzie"], "a": 0, "e": "Amazon, 6 400 km; urmează Mississippi-Missouri cu 5 971 km."}
+- {id: "g3a-3", at: final, sec: fluvii, t: num, q: "Bazinul unui fluviu se află între 5° lat. N și 20° lat. S. Pe câte grade de latitudine se extinde?", a: 25, e: "Cele două valori sunt în emisfere diferite, deci le aduni: 5 + 20 = 25."}
+- {id: "g3a-4", at: final, sec: scurgere, t: match, q: "Potrivește fluviul cu oceanul spre care curge.", pairs: [["Amazon", "Atlantic"], ["Colorado", "Pacific"], ["Mackenzie", "Arctic"]], extra: ["Indian"], e: "Oceanul Indian nu are legătură cu fluviile americane."}
+- {id: "g3a-5", at: final, sec: caracteristici, t: tf, q: "Deșertul Atacama are caracter areic, cu un singur râu permanent.", a: true, e: "Râul Loa; în rest, scurgere aproape inexistentă."}
+- {"id": "g3a-6", "at": "final", "sec": "lacuri", "t": "mcq", "q": "După modul de formare, majoritatea lacurilor naturale americane sunt:", "o": ["carstice și vulcanice", "vulcanice și antropice", "glaciare și tectonice", "carstice și glaciare"], "a": 2, "e": "Glaciare (Marile Lacuri) și tectonice (Titicaca)."}
+- {id: "g3a-7", at: final, sec: lacuri, t: fill, q: "Lacul navigabil aflat la cea mai mare altitudine este ___, iar lacurile sărate sud-americane se numesc ___.", a: ["Titicaca", "salare"], o: ["Titicaca", "Superior", "salare", "șoturi"], e: "Șoturile sunt în Africa."}
+- {"id": "g3a-8", "at": "final", "sec": "lacuri", "t": "mcq", "q": "Ce fel de lac este Lacul Mead, din spatele barajului Hoover?", "o": ["glaciar, format de gheață", "tectonic, într-o falie", "antropic (de acumulare)", "vulcanic, într-un crater"], "a": 2, "e": "Barajul Hoover, pe Colorado, a creat lacul."}

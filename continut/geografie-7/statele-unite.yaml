@@ -1,0 +1,141 @@
+slug: statele-unite
+titlu: "Studiu de caz: Statele Unite ale Americii"
+eticheta: "Geografie · Unitatea 3 · Studiu de caz"
+intrebare: "Cum poate un singur stat să aibă zăpadă veșnică, deșert, vulcani activi și mlaștini subtropicale?"
+intro: "Descoperi fișa de identitate a SUA: poziția, relieful, clima și apele, oamenii, orașele și economia, cu hărți pe care le atingi."
+durata: cam 30 de minute
+descriere: "Statele Unite ale Americii – studiu de caz, geografie clasa a VII-a: relief, climă, ape, parcuri naționale, populație, orașe (New York, Los Angeles, Chicago), economie."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Conturul simplificat al unui stat mare, cu patru simboluri: munte, cactus, vulcan și val de apă">
+  <path d="M40 120L120 100L200 110L300 100L360 130L350 190L320 250L250 290L190 270L120 290L60 250L35 180Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M70 190L100 140L130 190Z" fill="#fff"/>
+  <path d="M160 230V190M160 215H145V195M160 205H175V190" stroke="#fff" stroke-width="8" stroke-linecap="round" fill="none"/>
+  <path d="M215 200L240 150L265 200Z" fill="#ffd166"/>
+  <path d="M290 215C300 200 310 230 320 215C330 200 340 230 350 215" stroke="#fff" stroke-width="6" fill="none"/>
+  <text x="40" y="350" fill="#fff" font-size="22" font-weight="700">un stat, patru peisaje</text>
+  </svg>
+ghiceste:
+  intrebare: "Care e cel mai vechi parc național din lume, aflat în SUA?"
+  variante: "a) Yosemite · b) Yellowstone · c) Everglades"
+  raspuns: |
+    **b) Yellowstone.** E considerat cel mai vechi parc național din lume (1872), cu peste 300 de gheizere, printre care Old Faithful. Yosemite și Everglades sunt și ele parcuri naționale celebre ale SUA.
+laborator_start: harta
+sectiuni:
+- id: natural
+  titlu: "Fișa de identitate și cadrul natural"
+  toc: Cadrul natural
+  md: |
+    [[lab harta]]
+
+    :::cards
+    **Suprafață**: 9 833 517 km² (al treilea stat din lume)
+    **Populație**: circa 340 milioane (2023, după manual)
+    **Capitala**: Washington
+    **Guvernare**: republică prezidențială
+    **Moneda**: dolarul american
+    :::
+
+    **SUA** e format din **50 de state federale**: partea continentală (în centrul Americii de Nord), **Alaska** (în nord-vest) și **Arhipelagul Hawaii** din Oceanul Pacific. Granițele sunt în mare parte **naturale** (oceane, Marile Lacuri, râul Rio Grande) sau trasate după paralele, deci pe cale ușor de urmărit pe hartă.
+
+    **Relieful**: la vest, două lanțuri muntoase tinere (**Cordilieri**); la est, munți vechi (**Apalași**); între ele, podișuri și **Marile Câmpii**, apoi **Câmpia Mississippi**. **Alaska** are cel mai înalt vârf, **Denali** (6 190 m); în **Valea Morții** se află o depresiune la circa 85 m sub nivelul mării; **Hawaii** are vulcani activi (**Mauna Loa**, **Kilauea**), **Mauna Kea** (4 205 m). Vulcanism și cutremure în vest (de exemplu **Saint Helens**).
+
+    **Clima**: în cea mai mare parte **temperată**, cu diferențe după relief și distanța față de ocean; **tropicală** în sud și în Hawaii; **subpolară** în Alaska; **aridă** în spatele munților din vest (Marele Bazin, Columbia) și deșerturile **Sonora** și **Mojave**. Uraganele și tornadele lovesc mai ales estul și sudul.
+
+    **Apele**: sistemul **Mississippi–Missouri**, **Colorado**, **Columbia**, **Marile Lacuri** (Michigan e singurul aflat în întregime în SUA), ghețari, gheizere (Yellowstone).
+
+    **Vegetația și parcurile**: prerie și păduri de foioase (Apalași), păduri de conifere (Sierra Nevada), tundră în Alaska, vegetație subtropicală în Florida, cactuși în Sonora. SUA are cea mai importantă rețea de **arii protejate** din lume: **Yellowstone** (cel mai vechi parc din lume), **Yosemite**, **Everglades**.
+
+    :::sci Ce știe știința azi: câte parcuri naționale
+    Manualul numără 59 de parcuri naționale. Azi sunt **63** (ultimul, New River Gorge din Virginia de Vest, a fost declarat în 2020). La test folosește cifra din manual.
+    :::
+
+    :::rezolvat Exemplu rezolvat: densitatea medie în SUA
+    SUA are aproximativ 340 de milioane de locuitori pe 9,83 milioane km². Care e densitatea medie, rotunjită la întreg?
+    - Densitatea = populația : suprafața.
+    - 340 : 9,83 ≈ 34,6.
+    - Rotunjit: **35 loc./km²**. E mică, fiindcă mari întinderi sunt muntoase, deșertice sau reci (Alaska).
+    :::
+
+    :::randul Rândul tău: diferența de altitudine
+    Cel mai înalt vârf din SUA, Denali, are 6 190 m. Valea Morții are circa 85 m sub nivelul mării (−85 m). Care e diferența de altitudine dintre ele?
+    raspuns: 6275 | m
+    indiciu: Adună altitudinea vârfului cu adâncimea depresiunii (cele două sunt de o parte și de alta a nivelului mării).
+    rezolvare: 6 190 + 85 = **6 275 m**.
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Populația și orașele"
+  toc: Populația
+  md: |
+    SUA are cea mai numeroasă populație din America. Explozia demografică din ultimii 200 de ani se datorează mai ales **imigranților**: la început din Europa, după 1950 din Asia, Africa și America Latină. Țara e una dintre cele mai diverse din lume ca etnii, limbi (peste 350), religii și culturi; trăiesc aici sute de grupuri indigene, mai ales amerindieni și inuiți.
+
+    **Peste 83%** din populație trăiește în orașe; sunt **46 de metropole** cu peste 1 milion de locuitori. SUA are cele mai multe **megalopolisuri** din America: **Boswash**, **San-San** și (parțial) **Chipitts**.
+
+    :::sortare Ce oraș american e descris?
+    cutii: Washington | New York | Chicago | Los Angeles
+    - capitala construită exclusiv pe Potomac, centrul guvernului | 1 | Washington: capitala SUA, pe râul Potomac, aproape de Atlantic.
+    - sediul ONU și Statuia Libertății | 2 | New York, cel mai mare centru financiar al lumii.
+    - primul zgârie-nori pe structură de oțel | 3 | Chicago, pe Lacul Michigan, parte din Chipitts.
+    - Hollywood și Disneyland | 4 | Los Angeles, pe litoralul pacific, în San-San.
+    - cea mai populată metropolă a țării | 2 | New York: peste 20 de milioane în aria metropolitană.
+    - a doua metropolă ca populație | 4 | Los Angeles, 12,5 milioane.
+    :::
+
+    :::ro În România: produse americane
+    Multe companii americane au produse sau servicii în România: Coca-Cola, McDonald's, Microsoft, IBM, Ford, Hilton. Poți căuta ce oferă fiecare: băuturi, restaurante, programe pe computer, mașini, hoteluri.
+    :::
+
+    [[mini]]
+- id: economie
+  titlu: "Economia"
+  toc: Economia
+  md: |
+    SUA e **cea mai mare putere economică a lumii**. Are resurse naturale bogate și variate, o **industrie modernă și diversificată** (aeronautică, tehnologia informației, telecomunicații), o **agricultură puternic mecanizată**, cu randamente mari, și **servicii** foarte dezvoltate (transporturi, comerț, turism).
+
+    Regiunea californiană **Silicon Valley** are cea mai mare concentrare de companii de electronice și computere din lume: „leagănul economiei digitale și al internetului”. SUA are rețeaua de drumuri și de căi ferate cea mai lungă din lume și e prima ca venituri din turism.
+
+    [[mini]]
+pe_scurt:
+- "SUA: **9,8 mil. km²** (al treilea stat), **republică prezidențială**, capitala **Washington**, **50 de state** federale, cu Alaska și Hawaii."
+- "Relief: **Cordilieri** la vest, **Apalași** la est, **Marile Câmpii** și **Câmpia Mississippi** la mijloc; vulcani în vest și în Hawaii."
+- "Climă: **temperată** (mare parte), **tropicală** în sud și Hawaii, **subpolară** în Alaska, **aridă** în vest."
+- "Ape: **Mississippi–Missouri**, **Marile Lacuri** (Michigan e doar al SUA), **Yellowstone**."
+- "Populație: **diversă**, formată mai ales prin **imigrare**; peste **83%** urbană; megalopolisuri **Boswash**, **San-San**."
+- "Economie: cea mai mare **putere economică**, cu **Silicon Valley**."
+greseli:
+- ["Michigan e un lac comun SUA–Canada.", "Michigan e singurul dintre Marile Lacuri aflat în întregime în SUA."]
+- ["Cel mai înalt vârf al SUA e în Munții Stâncoși.", "E Denali, în Munții Alaska."]
+- ["SUA e un stat mic, cu densitate mare.", "Are densitate medie mică (circa 35 loc./km²), fiindcă e foarte mare."]
+- ["Washington e cel mai mare oraș american.", "Capitala e Washington; cel mai populat oraș e New York."]
+glosar:
+- [imigrant, "persoană care se mută într-o țară străină ca să trăiască acolo"]
+- [stat federal, "stat care face parte din SUA și are propriile legi, sub o constituție comună"]
+- [parc național, "zonă protejată de stat pentru natură, flora și fauna ei"]
+- [Silicon Valley, "regiune din California cu cea mai mare concentrare de firme de electronice și computere"]
+- [uragan, "furtună tropicală foarte puternică, cu vânt violent"]
+- [tornadă, "vârtej de aer foarte puternic, în formă de pâlnie"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Studiu de caz: Statele Unite ale Americii."
+- "[National parks of the United States](https://en.wikipedia.org/wiki/List_of_national_parks_of_the_United_States) (Wikipedia): 63 de parcuri naționale."
+- "[Yellowstone National Park](https://www.nps.gov/yell/index.htm) (National Park Service): primul parc național, 1872."
+- "[Silicon Valley](https://en.wikipedia.org/wiki/Silicon_Valley) (Wikipedia): concentrarea firmelor de tehnologie."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [america-economia.html, "Lecția anterioară: Diferențieri economice"]
+- [brazilia.html, "Următorul studiu de caz: Brazilia"]
+intrebari:
+- {"id": "gsu-m1", "at": "natural", "sec": "natural", "t": "mcq", "q": "Cum se numește cel mai înalt vârf al SUA?", "o": ["Denali", "Aconcagua", "Mauna Kea"], "a": 0, "e": "Denali, 6 190 m, în Munții Alaska."}
+- {id: "gsu-m2", at: natural, sec: natural, t: tf, q: "Michigan e singurul dintre Marile Lacuri aflat în întregime în SUA.", a: true, e: "Celelalte sunt împărțite cu Canada."}
+- {"id": "gsu-m3", "at": "natural", "sec": "natural", "t": "mcq", "q": "Unde sunt vulcanii activi ai SUA?", "o": ["în vest și în Hawaii", "doar în Florida, în sud-est", "doar în Alaska, în nord"], "a": 0, "e": "Saint Helens în vest; Mauna Loa și Kilauea în Hawaii."}
+- {id: "gsu-m4", at: oameni, sec: oameni, t: tf, q: "Populația SUA a crescut mult mai ales datorită imigranților.", a: true, e: "Inițial din Europa, apoi din Asia, Africa și America Latină."}
+- {"id": "gsu-m5", "at": "oameni", "sec": "oameni", "t": "mcq", "q": "Care e cea mai populată metropolă a SUA?", "o": ["Washington", "New York", "Chicago"], "a": 1, "e": "New York, cel mai mare centru financiar al lumii."}
+- {"id": "gsu-m6", "at": "economie", "sec": "economie", "t": "mcq", "q": "Ce e Silicon Valley?", "o": ["un deșert din Arizona", "o regiune cu multe firme de computere și electronice", "un parc național din Montana"], "a": 1, "e": "În California."}
+- {"id": "gsu-1", "at": "final", "sec": "natural", "t": "mcq", "q": "Câte state federale are SUA?", "o": ["35", "48", "52", "50"], "a": 3, "e": "50, cu Alaska și Hawaii."}
+- {id: "gsu-2", at: final, sec: natural, t: num, q: "SUA are 340 de milioane de locuitori pe aproximativ 10 milioane km². Care e densitatea aproximativă, în loc./km²?", a: 34, e: "340 : 10 = 34."}
+- {id: "gsu-3", at: final, sec: natural, t: match, q: "Potrivește tipul de climă cu zona din SUA.", pairs: [["subpolară", "Alaska"], ["tropicală", "sudul și Hawaii"], ["aridă", "deșerturile Sonora și Mojave"]], extra: ["ecuatorială"], e: "Clima ecuatorială nu există în SUA."}
+- {"id": "gsu-4", "at": "final", "sec": "natural", "t": "mcq", "q": "Care e cel mai vechi parc național din lume?", "o": ["Yellowstone", "Everglades", "Yosemite", "Hawaii Volcanoes"], "a": 0, "e": "Yellowstone, din 1872, cu peste 300 de gheizere."}
+- {id: "gsu-5", at: final, sec: oameni, t: fill, q: "SUA are cele mai multe megalopolisuri din America, printre care ___ și ___.", a: ["Boswash", "San-San"], o: ["Boswash", "San-San", "Brazilian", "Marele Buenos Aires"], e: "Brazilian e în Brazilia."}
+- {id: "gsu-6", at: final, sec: oameni, t: tf, q: "Mai mult de 80% din populația SUA trăiește în orașe.", a: true, e: "Peste 83%."}
+- {"id": "gsu-7", "at": "final", "sec": "economie", "t": "mcq", "q": "Ce loc ocupă SUA în economia mondială?", "o": ["a cincea putere, după China", "o putere agricolă mică, fără industrie", "cea mai mare putere economică", "o țară fără industrie proprie"], "a": 2, "e": "Cu industrie, servicii și agricultură puternice."}
+- {id: "gsu-8", at: final, sec: natural, t: tf, q: "Uraganele și tornadele afectează mai ales vestul SUA.", a: false, e: "Fals: afectează mai ales estul și sudul."}

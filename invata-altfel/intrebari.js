@@ -78837,6 +78837,2049 @@ window.BANK = {
   ],
   "unit": "geografie-7-u2"
  },
+ "america-clima": {
+  "title": "Diferențieri climatice și biogeografice în America",
+  "subject": "Geografie",
+  "url": "geografie-7/america-clima.html",
+  "q": [
+   {
+    "id": "g4a-m1",
+    "at": "factori",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "Ce factor face ca în Atacama să fie deșert, deși e lângă ocean?",
+    "o": [
+     "un curent oceanic rece",
+     "o pădure foarte deasă pe coastă",
+     "o calotă glaciară foarte întinsă"
+    ],
+    "a": 0,
+    "e": "Curentul rece (plus munții din est) reduce ploile."
+   },
+   {
+    "id": "g4a-m2",
+    "at": "factori",
+    "sec": "factori",
+    "t": "tf",
+    "q": "Lanțurile muntoase din vestul Americii de Nord opresc aerul umed venit din Pacific.",
+    "a": true,
+    "e": "Interiorul continentului primește mai puțină umezeală."
+   },
+   {
+    "id": "g4a-m3",
+    "at": "etaje",
+    "sec": "etaje",
+    "t": "mcq",
+    "q": "Cum se numește etajul cu temperaturi de 25–28 °C la poalele Anzilor?",
+    "o": [
+     "tierra caliente",
+     "tierra helada, la peste 4 700 m",
+     "tierra fría, între 2 000 și 3 000 m"
+    ],
+    "a": 0,
+    "e": "Tierra caliente, cu ploi bogate."
+   },
+   {
+    "id": "g4a-m4",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "America de Sud e în mare parte în zona caldă.",
+    "a": true,
+    "e": "Are clima ecuatorială, tropicală și subecuatorială pe cele mai mari suprafețe."
+   },
+   {
+    "id": "g4a-m5",
+    "at": "biogeografie",
+    "sec": "biogeografie",
+    "t": "mcq",
+    "q": "Cum se numește stepa din America de Nord?",
+    "o": [
+     "pampas",
+     "prerie",
+     "selvas"
+    ],
+    "a": 1,
+    "e": "Pampas e stepa sud-americană."
+   },
+   {
+    "id": "g4a-m6",
+    "at": "biogeografie",
+    "sec": "biogeografie",
+    "t": "match",
+    "q": "Potrivește tipul de savană cu zona.",
+    "pairs": [
+     [
+      "llanos",
+      "Câmpia Orinoco"
+     ],
+     [
+      "campos",
+      "Podișul Brazilian"
+     ],
+     [
+      "caatinga",
+      "nord-estul Braziliei"
+     ]
+    ],
+    "e": "Sunt trei aspecte ale savanei sud-americane."
+   },
+   {
+    "id": "g4a-m7",
+    "at": "fauna",
+    "sec": "fauna",
+    "t": "mcq",
+    "q": "Care arhipelag l-a inspirat pe Darwin?",
+    "o": [
+     "Antilele, din Marea Caraibilor",
+     "Galápagos",
+     "Aleutine, din nordul Pacificului"
+    ],
+    "a": 1,
+    "e": "Galápagos, în Pacific, pe Ecuator."
+   },
+   {
+    "id": "g4a-1",
+    "at": "final",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "De ce pătrunde iarna aerul rece până spre Golful Mexic?",
+    "o": [
+     "pentru că munții merg pe direcția est–vest",
+     "pentru că munții din vest au înălțimi mici",
+     "pentru că lipsesc curenții oceanici",
+     "pentru că munții merg pe direcția nord–sud"
+    ],
+    "a": 3,
+    "e": "Nu există lanțuri est–vest care să-l oprească."
+   },
+   {
+    "id": "g4a-2",
+    "at": "final",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "De ce e clima din Labrador mai rece decât pe coasta Europei, la aceeași latitudine?",
+    "o": [
+     "din cauza unui curent oceanic rece",
+     "pentru că e mai aproape de Ecuator",
+     "din cauza deșerturilor",
+     "pentru că are mai mulți vulcani"
+    ],
+    "a": 0,
+    "e": "Curentul rece al Labradorului, în contrast cu apele calde ale Atlanticului de Nord."
+   },
+   {
+    "id": "g4a-3",
+    "at": "final",
+    "sec": "etaje",
+    "t": "match",
+    "q": "Potrivește etajul climatic cu descrierea.",
+    "pairs": [
+     [
+      "tierra caliente",
+      "25–28 °C, peste 2 000 mm ploaie"
+     ],
+     [
+      "tierra fría",
+      "10–15 °C în medie"
+     ],
+     [
+      "zăpezi permanente",
+      "gheață pe mari întinderi"
+     ]
+    ],
+    "e": "Etajele se succed cu altitudinea."
+   },
+   {
+    "id": "g4a-4",
+    "at": "final",
+    "sec": "etaje",
+    "t": "num",
+    "q": "Temperatura scade cu aproximativ 6 °C la fiecare 1 000 m. Cu câte grade e mai rece la 3 000 m decât la nivelul mării?",
+    "a": 18,
+    "e": "3 × 6 = 18 °C."
+   },
+   {
+    "id": "g4a-5",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Deșertul Atacama e un deșert aflat în vestul Anzilor, lângă Pacific.",
+    "a": true,
+    "e": "E considerat cel mai arid deșert din lume."
+   },
+   {
+    "id": "g4a-6",
+    "at": "final",
+    "sec": "biogeografie",
+    "t": "fill",
+    "q": "Pădurea ecuatorială din Amazonia se numește ___, iar tufișurile din California se numesc ___.",
+    "a": [
+     "selvas",
+     "chaparral"
+    ],
+    "o": [
+     "selvas",
+     "pampas",
+     "chaparral",
+     "matorral"
+    ],
+    "e": "Matorral e tufișul din Chile central."
+   },
+   {
+    "id": "g4a-7",
+    "at": "final",
+    "sec": "biogeografie",
+    "t": "mcq",
+    "q": "Unde apare pădurea de foioase americană?",
+    "o": [
+     "în nordul extrem al Groenlandei",
+     "în Câmpia Amazonului, la ecuator",
+     "pe versanții Munților Apalași",
+     "în deșertul Sonora, din vest"
+    ],
+    "a": 2,
+    "e": "Pe versanții Apalașilor și în regiunile din jur."
+   },
+   {
+    "id": "g4a-8",
+    "at": "final",
+    "sec": "fauna",
+    "t": "mcq",
+    "q": "Ce observații a făcut Darwin în Galápagos?",
+    "o": [
+     "dovezi că insulele sunt toate vulcanice",
+     "măsurători zilnice ale temperaturii apei",
+     "diferențe între animale de la o insulă la alta",
+     "hărți detaliate ale țărmurilor"
+    ],
+    "a": 2,
+    "e": "Țestoase, iguane și păsări diferite pe fiecare insulă."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
+ "america-diversitate": {
+  "title": "Diversitatea umană a Americii",
+  "subject": "Geografie",
+  "url": "geografie-7/america-diversitate.html",
+  "q": [
+   {
+    "id": "g6a-m1",
+    "at": "populatie",
+    "sec": "populatie",
+    "t": "mcq",
+    "q": "Unde sunt cele mai mari concentrări de populație ale Americii?",
+    "o": [
+     "pe coasta atlantică",
+     "în Alaska, în nordul extrem",
+     "în Altiplano, la mare altitudine"
+    ],
+    "a": 0,
+    "e": "Pe coasta atlantică, în regiunea Marilor Lacuri, în sud-estul Braziliei și la La Plata."
+   },
+   {
+    "id": "g6a-m2",
+    "at": "populatie",
+    "sec": "populatie",
+    "t": "tf",
+    "q": "SUA are o populație de aproape 9 ori mai numeroasă decât Canada.",
+    "a": true,
+    "e": "340 de milioane față de 39 de milioane."
+   },
+   {
+    "id": "g6a-m3",
+    "at": "nativi",
+    "sec": "nativi",
+    "t": "mcq",
+    "q": "Unde trăiesc inuiții?",
+    "o": [
+     "în nordul extrem al Americii",
+     "în Amazonia, în pădurea ecuatorială",
+     "în Patagonia, în sudul îndepărtat"
+    ],
+    "a": 0,
+    "e": "Alaska, Arhipelagul Arctic Canadian, Groenlanda."
+   },
+   {
+    "id": "g6a-m4",
+    "at": "imigranti",
+    "sec": "imigranti",
+    "t": "mcq",
+    "q": "Cum se numesc oamenii născuți din părinți albi și amerindieni?",
+    "o": [
+     "mulatri",
+     "metiși",
+     "zambos"
+    ],
+    "a": 1,
+    "e": "Mulatrii sunt albi și negri; zambos, negri și amerindieni."
+   },
+   {
+    "id": "g6a-m5",
+    "at": "arii",
+    "sec": "arii",
+    "t": "tf",
+    "q": "Canada face parte din America Latină.",
+    "a": false,
+    "e": "Fals: face parte din America Anglo-Saxonă."
+   },
+   {
+    "id": "g6a-m6",
+    "at": "arii",
+    "sec": "arii",
+    "t": "mcq",
+    "q": "Ce limbă oficială are Brazilia?",
+    "o": [
+     "spaniola, ca în Mexic",
+     "portugheza",
+     "engleza, ca în SUA"
+    ],
+    "a": 1,
+    "e": "Portugheza; Brazilia e singurul stat american cu această limbă."
+   },
+   {
+    "id": "g6a-1",
+    "at": "final",
+    "sec": "populatie",
+    "t": "mcq",
+    "q": "De ce e densitatea medie a populației americane relativ mică?",
+    "o": [
+     "pentru că în America nu există orașe mari, ci doar sate izolate",
+     "pentru că populația scade în toate statele, an de an",
+     "pentru că nu a existat niciodată imigrație",
+     "pentru că suprafețe mari sunt greu locuibile"
+    ],
+    "a": 3,
+    "e": "Mari spații sunt reci, aride, ecuatoriale sau muntoase."
+   },
+   {
+    "id": "g6a-2",
+    "at": "final",
+    "sec": "populatie",
+    "t": "num",
+    "q": "Un stat are 100 de milioane de locuitori pe 4 milioane km². Care e densitatea medie, în loc./km²?",
+    "a": 25,
+    "e": "100 : 4 = 25."
+   },
+   {
+    "id": "g6a-3",
+    "at": "final",
+    "sec": "populatie",
+    "t": "match",
+    "q": "Potrivește statul cu populația aproximativă.",
+    "pairs": [
+     [
+      "SUA",
+      "340 milioane"
+     ],
+     [
+      "Brazilia",
+      "216 milioane"
+     ],
+     [
+      "Mexic",
+      "128 milioane"
+     ],
+     [
+      "Canada",
+      "39 milioane"
+     ]
+    ],
+    "e": "Cifre din 2023, după manual."
+   },
+   {
+    "id": "g6a-4",
+    "at": "final",
+    "sec": "nativi",
+    "t": "mcq",
+    "q": "În care state trăiesc cele mai mari populații de indieni?",
+    "o": [
+     "Bolivia, Guatemala, Mexic și Peru",
+     "Canada și SUA, în nordul continentului",
+     "Argentina și Uruguay, în sudul continentului",
+     "Cuba și Jamaica, în Marile Antile"
+    ],
+    "a": 0,
+    "e": "În aceste state populația indigenă e mare."
+   },
+   {
+    "id": "g6a-5",
+    "at": "final",
+    "sec": "imigranti",
+    "t": "fill",
+    "q": "Africanii au fost aduși în America ca ___, iar oamenii cu părinți negri și amerindieni se numesc ___.",
+    "a": [
+     "sclavi",
+     "zambos"
+    ],
+    "o": [
+     "sclavi",
+     "mulatri",
+     "zambos",
+     "coloniști"
+    ],
+    "e": "Zambos: negri și amerindieni."
+   },
+   {
+    "id": "g6a-6",
+    "at": "final",
+    "sec": "arii",
+    "t": "mcq",
+    "q": "Care e cunoscut ca America Latină?",
+    "o": [
+     "doar America Centrală, de pe istm",
+     "Canada și SUA, din nord",
+     "Mexic, America Centrală și America de Sud",
+     "doar America de Sud, fără Mexic"
+    ],
+    "a": 2,
+    "e": "Spațiul cu limbi și cultură spaniolă și portugheză."
+   },
+   {
+    "id": "g6a-7",
+    "at": "final",
+    "sec": "arii",
+    "t": "tf",
+    "q": "În America Latină predomină religia catolică.",
+    "a": true,
+    "e": "Brazilia are cel mai mare număr de catolici din lume."
+   },
+   {
+    "id": "g6a-8",
+    "at": "final",
+    "sec": "arii",
+    "t": "match",
+    "q": "Potrivește statul cu limba oficială principală.",
+    "pairs": [
+     [
+      "Brazilia",
+      "portugheza"
+     ],
+     [
+      "Argentina",
+      "spaniola"
+     ],
+     [
+      "SUA",
+      "engleza"
+     ],
+     [
+      "Haiti",
+      "franceza"
+     ]
+    ],
+    "e": "În Haiti, alături de franceză se vorbește creola."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
+ "america-economia": {
+  "title": "Diferențieri economice regionale în America",
+  "subject": "Geografie",
+  "url": "geografie-7/america-economia.html",
+  "q": [
+   {
+    "id": "g8a-m1",
+    "at": "dezvoltare",
+    "sec": "dezvoltare",
+    "t": "mcq",
+    "q": "Care state americane sunt foarte dezvoltate economic?",
+    "o": [
+     "SUA și Canada",
+     "Haiti și Bolivia",
+     "Peru și Paraguay"
+    ],
+    "a": 0,
+    "e": "După manual: SUA și Canada."
+   },
+   {
+    "id": "g8a-m2",
+    "at": "dezvoltare",
+    "sec": "dezvoltare",
+    "t": "tf",
+    "q": "Brazilia este un stat slab dezvoltat.",
+    "a": false,
+    "e": "Fals: e în curs de dezvoltare, cu industrializare rapidă."
+   },
+   {
+    "id": "g8a-m3",
+    "at": "agricultura",
+    "sec": "agricultura",
+    "t": "mcq",
+    "q": "Unde e agricultura modernă și intensivă?",
+    "o": [
+     "în SUA și Canada",
+     "în Bolivia, la altitudine",
+     "în Haiti, în Caraibe"
+    ],
+    "a": 0,
+    "e": "Mecanizare mare, puțini angajați în agricultură."
+   },
+   {
+    "id": "g8a-m4",
+    "at": "transport",
+    "sec": "transport",
+    "t": "mcq",
+    "q": "Care e cea mai lungă cale rutieră din lume?",
+    "o": [
+     "Transamazoniana",
+     "Panamericana",
+     "Autostrada Atlanta"
+    ],
+    "a": 1,
+    "e": "Panamericana, din Alaska în Țara de Foc."
+   },
+   {
+    "id": "g8a-m5",
+    "at": "transport",
+    "sec": "transport",
+    "t": "tf",
+    "q": "Canalul Panama leagă Oceanul Atlantic de Pacific.",
+    "a": true,
+    "e": "Inaugurat în 1914."
+   },
+   {
+    "id": "g8a-m6",
+    "at": "turism",
+    "sec": "turism",
+    "t": "mcq",
+    "q": "Care stat are cele mai mari venituri din turism din America?",
+    "o": [
+     "Mexic",
+     "SUA",
+     "Canada"
+    ],
+    "a": 1,
+    "e": "SUA e primul ca venituri."
+   },
+   {
+    "id": "g8a-1",
+    "at": "final",
+    "sec": "dezvoltare",
+    "t": "mcq",
+    "q": "Ce factori explică diferențele economice dintre statele americane?",
+    "o": [
+     "doar clima fiecărui stat",
+     "doar mărimea statelor",
+     "doar numărul de lacuri",
+     "factori naturali, istorici, sociali și politici"
+    ],
+    "a": 3,
+    "e": "Combinație de factori."
+   },
+   {
+    "id": "g8a-2",
+    "at": "final",
+    "sec": "dezvoltare",
+    "t": "match",
+    "q": "Potrivește statul cu nivelul de dezvoltare.",
+    "pairs": [
+     [
+      "SUA",
+      "foarte dezvoltat"
+     ],
+     [
+      "Mexic",
+      "în curs de dezvoltare"
+     ],
+     [
+      "Haiti",
+      "slab dezvoltat"
+     ]
+    ],
+    "extra": [
+     "nedezvoltat"
+    ],
+    "e": "După manual."
+   },
+   {
+    "id": "g8a-3",
+    "at": "final",
+    "sec": "agricultura",
+    "t": "num",
+    "q": "Un stat are 44% teren agricol, iar altul 6%. Cu câte puncte procentuale are primul mai mult?",
+    "a": 38,
+    "e": "44 − 6 = 38."
+   },
+   {
+    "id": "g8a-4",
+    "at": "final",
+    "sec": "transport",
+    "t": "mcq",
+    "q": "Unde e întreruptă Panamericana?",
+    "o": [
+     "în Darién, între Panama și Columbia",
+     "în Alaska, la nord",
+     "în Țara de Foc, la sud",
+     "în Mexic, la graniță"
+    ],
+    "a": 0,
+    "e": "Zonă de păduri tropicale și mlaștini."
+   },
+   {
+    "id": "g8a-5",
+    "at": "final",
+    "sec": "transport",
+    "t": "fill",
+    "q": "Canalul ___ a fost inaugurat în anul ___.",
+    "a": [
+     "Panama",
+     "1914"
+    ],
+    "o": [
+     "Panama",
+     "Suez",
+     "1869",
+     "1914"
+    ],
+    "e": "Suez e în Africa, 1869."
+   },
+   {
+    "id": "g8a-6",
+    "at": "final",
+    "sec": "transport",
+    "t": "tf",
+    "q": "SUA are cea mai lungă rețea rutieră și feroviară din lume.",
+    "a": true,
+    "e": "Locul 1 la ambele."
+   },
+   {
+    "id": "g8a-7",
+    "at": "final",
+    "sec": "turism",
+    "t": "match",
+    "q": "Potrivește obiectivul turistic cu țara.",
+    "pairs": [
+     [
+      "Machu Picchu",
+      "Peru"
+     ],
+     [
+      "Perito Moreno",
+      "Argentina"
+     ],
+     [
+      "Carnavalul de la Rio",
+      "Brazilia"
+     ],
+     [
+      "Niagara",
+      "SUA și Canada"
+     ]
+    ],
+    "e": "Obiective din manual."
+   },
+   {
+    "id": "g8a-8",
+    "at": "final",
+    "sec": "turism",
+    "t": "mcq",
+    "q": "Care state au venituri mari din turism?",
+    "o": [
+     "Bolivia și Haiti, state sărace",
+     "Paraguay și Surinam, fără turism",
+     "SUA, Mexic și Canada",
+     "Doar Brazilia, în exclusivitate"
+    ],
+    "a": 2,
+    "e": "Fluxurile mari de turiști sunt în câteva state."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
+ "america-harta-politica": {
+  "title": "Harta politică a Americii. Contraste între state",
+  "subject": "Geografie",
+  "url": "geografie-7/america-harta-politica.html",
+  "q": [
+   {
+    "id": "g5a-m1",
+    "at": "istoric",
+    "sec": "istoric",
+    "t": "mcq",
+    "q": "Care civilizație precolumbiană a trăit în America de Sud?",
+    "o": [
+     "incașii",
+     "mayașii",
+     "aztecii"
+    ],
+    "a": 0,
+    "e": "Incașii; mayașii și aztecii au trăit în Mexic și America Centrală."
+   },
+   {
+    "id": "g5a-m2",
+    "at": "istoric",
+    "sec": "istoric",
+    "t": "tf",
+    "q": "Alaska a fost cumpărată de SUA de la Rusia în 1867.",
+    "a": true,
+    "e": "Prețul a fost de 7,2 milioane de dolari."
+   },
+   {
+    "id": "g5a-m3",
+    "at": "state",
+    "sec": "state",
+    "t": "mcq",
+    "q": "Câte state are America Centrală?",
+    "o": [
+     "20",
+     "3",
+     "12"
+    ],
+    "a": 0,
+    "e": "7 continentale și 13 insulare."
+   },
+   {
+    "id": "g5a-m4",
+    "at": "state",
+    "sec": "state",
+    "t": "tf",
+    "q": "SUA sunt 50 de state independente.",
+    "a": false,
+    "e": "Fals: e un singur stat, cu 50 de state federale."
+   },
+   {
+    "id": "g5a-m5",
+    "at": "contraste",
+    "sec": "contraste",
+    "t": "mcq",
+    "q": "Care sunt singurele state americane fără ieșire la mare?",
+    "o": [
+     "Chile și Peru, pe coasta Pacificului",
+     "Bolivia și Paraguay",
+     "Uruguay și Guyana, la Atlantic"
+    ],
+    "a": 1,
+    "e": "Bolivia și Paraguay."
+   },
+   {
+    "id": "g5a-m6",
+    "at": "guvernare",
+    "sec": "guvernare",
+    "t": "tf",
+    "q": "Canada este o monarhie constituțională.",
+    "a": true,
+    "e": "Șeful statului e regele Regatului Unit, reprezentat de un guvernator general."
+   },
+   {
+    "id": "g5a-1",
+    "at": "final",
+    "sec": "istoric",
+    "t": "mcq",
+    "q": "Care puteri europene au colonizat mai ales America Latină?",
+    "o": [
+     "Marea Britanie și Franța",
+     "Spania și Portugalia",
+     "Olanda și Danemarca",
+     "Rusia și Germania"
+    ],
+    "a": 1,
+    "e": "Spania și Portugalia au colonizat America Centrală și de Sud; britanicii și francezii au colonizat mai ales nordul."
+   },
+   {
+    "id": "g5a-2",
+    "at": "final",
+    "sec": "istoric",
+    "t": "num",
+    "q": "Un teritoriu de 1 500 000 km² a fost vândut cu 7 500 000 de dolari. Cât a costat un km²?",
+    "a": 5,
+    "e": "7 500 000 : 1 500 000 = 5 dolari pe km²."
+   },
+   {
+    "id": "g5a-3",
+    "at": "final",
+    "sec": "state",
+    "t": "mcq",
+    "q": "În ce regiune se află Cuba?",
+    "o": [
+     "America de Nord, continentală",
+     "America de Sud, pe coasta Pacificului",
+     "Antarctica, la Polul Sud",
+     "America Centrală"
+    ],
+    "a": 3,
+    "e": "E o insulă mare din Antilele Mari."
+   },
+   {
+    "id": "g5a-4",
+    "at": "final",
+    "sec": "state",
+    "t": "tf",
+    "q": "Groenlanda este cel mai mare teritoriu autonom din lume.",
+    "a": true,
+    "e": "Aparține Danemarcei."
+   },
+   {
+    "id": "g5a-5",
+    "at": "final",
+    "sec": "contraste",
+    "t": "match",
+    "q": "Potrivește statul cu particularitatea lui.",
+    "pairs": [
+     [
+      "Chile",
+      "teritoriu foarte alungit nord–sud"
+     ],
+     [
+      "Bolivia",
+      "are două capitale"
+     ],
+     [
+      "Saint Kitts și Nevis",
+      "cel mai mic stat american"
+     ],
+     [
+      "Canada",
+      "ieșire la trei oceane"
+     ]
+    ],
+    "e": "Particularități din manual."
+   },
+   {
+    "id": "g5a-6",
+    "at": "final",
+    "sec": "contraste",
+    "t": "mcq",
+    "q": "Care e cel mai întins stat american?",
+    "o": [
+     "Canada",
+     "Brazilia",
+     "Mexic",
+     "SUA"
+    ],
+    "a": 0,
+    "e": "Canada, cu aproape 10 milioane km²."
+   },
+   {
+    "id": "g5a-7",
+    "at": "final",
+    "sec": "contraste",
+    "t": "fill",
+    "q": "Capitala administrativă a Boliviei e ___, iar cea constituțională e ___.",
+    "a": [
+     "La Paz",
+     "Sucre"
+    ],
+    "o": [
+     "La Paz",
+     "Lima",
+     "Sucre",
+     "Quito"
+    ],
+    "e": "La Paz e cea mai înaltă capitală din lume."
+   },
+   {
+    "id": "g5a-8",
+    "at": "final",
+    "sec": "guvernare",
+    "t": "mcq",
+    "q": "Ce este Puerto Rico?",
+    "o": [
+     "stat independent, cu moneda proprie",
+     "colonie olandeză, în Caraibe",
+     "teritoriu cu statut special, asociat cu SUA",
+     "provincie a Canadei, la est"
+    ],
+    "a": 2,
+    "e": "Nu e independent."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
+ "america-hidrografia": {
+  "title": "Hidrografia Americii. Fluvii și lacuri",
+  "subject": "Geografie",
+  "url": "geografie-7/america-hidrografia.html",
+  "q": [
+   {
+    "id": "g3a-m1",
+    "at": "caracteristici",
+    "sec": "caracteristici",
+    "t": "mcq",
+    "q": "Ce înseamnă regiune endoreică?",
+    "o": [
+     "regiune ale cărei râuri nu ajung la ocean",
+     "regiune fără apă de suprafață și fără ploi",
+     "regiune străbătută de multe cascade și repezișuri"
+    ],
+    "a": 0,
+    "e": "Râurile se varsă în lacuri sau se pierd în deșert."
+   },
+   {
+    "id": "g3a-m2",
+    "at": "caracteristici",
+    "sec": "caracteristici",
+    "t": "match",
+    "q": "Potrivește forma de relief a apei cu exemplul.",
+    "pairs": [
+     [
+      "cea mai înaltă cascadă",
+      "Angel"
+     ],
+     [
+      "canion săpat de Colorado",
+      "Marele Canion"
+     ],
+     [
+      "gheizere",
+      "Yellowstone"
+     ]
+    ],
+    "e": "Angel e în Venezuela, Marele Canion în SUA."
+   },
+   {
+    "id": "g3a-m3",
+    "at": "fluvii",
+    "sec": "fluvii",
+    "t": "tf",
+    "q": "Amazonul este oficial cel mai lung fluviu din lume.",
+    "a": false,
+    "e": "Fals: oficial e Nilul; Amazonul e al doilea."
+   },
+   {
+    "id": "g3a-m4",
+    "at": "fluvii",
+    "sec": "fluvii",
+    "t": "mcq",
+    "q": "Cum se numește valul mareic care urcă pe Amazon?",
+    "o": [
+     "pororoca",
+     "gheizer, un jet de apă fierbinte",
+     "estuar, o gură largă de fluviu"
+    ],
+    "a": 0,
+    "e": "Pororoca face fluviul să pară că curge invers."
+   },
+   {
+    "id": "g3a-m5",
+    "at": "scurgere",
+    "sec": "scurgere",
+    "t": "mcq",
+    "q": "În ce ocean se varsă Columbia?",
+    "o": [
+     "Atlantic",
+     "Pacific",
+     "Arctic"
+    ],
+    "a": 1,
+    "e": "Columbia curge spre Pacific."
+   },
+   {
+    "id": "g3a-m6",
+    "at": "lacuri",
+    "sec": "lacuri",
+    "t": "mcq",
+    "q": "Prin ce fluviu sunt legate Marile Lacuri de Oceanul Atlantic?",
+    "o": [
+     "Mississippi, spre Golful Mexic",
+     "Sfântul Laurențiu",
+     "Colorado, spre Pacific"
+    ],
+    "a": 1,
+    "e": "Sfântul Laurențiu."
+   },
+   {
+    "id": "g3a-m7",
+    "at": "lacuri",
+    "sec": "lacuri",
+    "t": "tf",
+    "q": "Marile Lacuri sunt lacuri sărate.",
+    "a": false,
+    "e": "Fals: sunt lacuri de apă dulce, glaciare."
+   },
+   {
+    "id": "g3a-1",
+    "at": "final",
+    "sec": "fluvii",
+    "t": "mcq",
+    "q": "Din ce lanț muntos izvorăște Amazonul?",
+    "o": [
+     "din Munții Apalași",
+     "din Munții Stâncoși",
+     "din Podișul Guyanelor",
+     "din Anzi"
+    ],
+    "a": 3,
+    "e": "Din Anzii Peruvieni."
+   },
+   {
+    "id": "g3a-2",
+    "at": "final",
+    "sec": "fluvii",
+    "t": "mcq",
+    "q": "Care e primul fluviu american ca lungime, după manual?",
+    "o": [
+     "Amazon",
+     "Mississippi-Missouri",
+     "Paraná",
+     "Mackenzie"
+    ],
+    "a": 0,
+    "e": "Amazon, 6 400 km; urmează Mississippi-Missouri cu 5 971 km."
+   },
+   {
+    "id": "g3a-3",
+    "at": "final",
+    "sec": "fluvii",
+    "t": "num",
+    "q": "Bazinul unui fluviu se află între 5° lat. N și 20° lat. S. Pe câte grade de latitudine se extinde?",
+    "a": 25,
+    "e": "Cele două valori sunt în emisfere diferite, deci le aduni: 5 + 20 = 25."
+   },
+   {
+    "id": "g3a-4",
+    "at": "final",
+    "sec": "scurgere",
+    "t": "match",
+    "q": "Potrivește fluviul cu oceanul spre care curge.",
+    "pairs": [
+     [
+      "Amazon",
+      "Atlantic"
+     ],
+     [
+      "Colorado",
+      "Pacific"
+     ],
+     [
+      "Mackenzie",
+      "Arctic"
+     ]
+    ],
+    "extra": [
+     "Indian"
+    ],
+    "e": "Oceanul Indian nu are legătură cu fluviile americane."
+   },
+   {
+    "id": "g3a-5",
+    "at": "final",
+    "sec": "caracteristici",
+    "t": "tf",
+    "q": "Deșertul Atacama are caracter areic, cu un singur râu permanent.",
+    "a": true,
+    "e": "Râul Loa; în rest, scurgere aproape inexistentă."
+   },
+   {
+    "id": "g3a-6",
+    "at": "final",
+    "sec": "lacuri",
+    "t": "mcq",
+    "q": "După modul de formare, majoritatea lacurilor naturale americane sunt:",
+    "o": [
+     "carstice și vulcanice",
+     "vulcanice și antropice",
+     "glaciare și tectonice",
+     "carstice și glaciare"
+    ],
+    "a": 2,
+    "e": "Glaciare (Marile Lacuri) și tectonice (Titicaca)."
+   },
+   {
+    "id": "g3a-7",
+    "at": "final",
+    "sec": "lacuri",
+    "t": "fill",
+    "q": "Lacul navigabil aflat la cea mai mare altitudine este ___, iar lacurile sărate sud-americane se numesc ___.",
+    "a": [
+     "Titicaca",
+     "salare"
+    ],
+    "o": [
+     "Titicaca",
+     "Superior",
+     "salare",
+     "șoturi"
+    ],
+    "e": "Șoturile sunt în Africa."
+   },
+   {
+    "id": "g3a-8",
+    "at": "final",
+    "sec": "lacuri",
+    "t": "mcq",
+    "q": "Ce fel de lac este Lacul Mead, din spatele barajului Hoover?",
+    "o": [
+     "glaciar, format de gheață",
+     "tectonic, într-o falie",
+     "antropic (de acumulare)",
+     "vulcanic, într-un crater"
+    ],
+    "a": 2,
+    "e": "Barajul Hoover, pe Colorado, a creat lacul."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
+ "america-orase": {
+  "title": "Forme de aglomerare urbană în America",
+  "subject": "Geografie",
+  "url": "geografie-7/america-orase.html",
+  "q": [
+   {
+    "id": "g7a-m1",
+    "at": "fizionomie",
+    "sec": "fizionomie",
+    "t": "mcq",
+    "q": "Cum sunt numite orașele cu străzi care se taie în unghiuri drepte?",
+    "o": [
+     "orașe tablă de șah",
+     "orașe-satelit, lângă orașele mari",
+     "orașe lineare, de-a lungul unui drum"
+    ],
+    "a": 0,
+    "e": "Rețeaua geometrică seamănă cu o tablă de șah."
+   },
+   {
+    "id": "g7a-m2",
+    "at": "fizionomie",
+    "sec": "fizionomie",
+    "t": "tf",
+    "q": "Orașele americane sunt în general foarte vechi, create în antichitate.",
+    "a": false,
+    "e": "Fals: majoritatea au fost create de coloniști europeni."
+   },
+   {
+    "id": "g7a-m3",
+    "at": "urbanizare",
+    "sec": "urbanizare",
+    "t": "mcq",
+    "q": "Cum se numește un oraș cu peste 1 milion de locuitori?",
+    "o": [
+     "metropolă",
+     "megalopolis",
+     "mahala"
+    ],
+    "a": 0,
+    "e": "Megalopolisul e o structură formată din mai multe metropole."
+   },
+   {
+    "id": "g7a-m4",
+    "at": "urbanizare",
+    "sec": "urbanizare",
+    "t": "tf",
+    "q": "Cele mai multe metropole americane sunt pe litoralul atlantic.",
+    "a": true,
+    "e": "Porturile coloniale legate de Europa au crescut primele."
+   },
+   {
+    "id": "g7a-m5",
+    "at": "megalopolis",
+    "sec": "megalopolis",
+    "t": "mcq",
+    "q": "Între ce orașe se desfășoară Boswash?",
+    "o": [
+     "San Francisco și San Diego",
+     "Boston și Washington",
+     "Chicago și Pittsburgh"
+    ],
+    "a": 1,
+    "e": "Numele vine din Boston + Washington."
+   },
+   {
+    "id": "g7a-m6",
+    "at": "favelas",
+    "sec": "favelas",
+    "t": "mcq",
+    "q": "Cum se numesc mahalalele din Brazilia?",
+    "o": [
+     "barrios",
+     "favelas",
+     "barriadas"
+    ],
+    "a": 1,
+    "e": "Barrios și barriadas se folosesc în Venezuela, Peru, Chile."
+   },
+   {
+    "id": "g7a-1",
+    "at": "final",
+    "sec": "urbanizare",
+    "t": "mcq",
+    "q": "Care e gradul de urbanizare al Americii față de restul lumii?",
+    "o": [
+     "cel mai mic de pe Glob",
+     "egal cu al Africii, deci foarte mic",
+     "egal cu al Asiei, la mijloc",
+     "cel mai mare de pe Glob"
+    ],
+    "a": 3,
+    "e": "83% în America de Nord, 81% în America Centrală și de Sud."
+   },
+   {
+    "id": "g7a-2",
+    "at": "final",
+    "sec": "urbanizare",
+    "t": "fill",
+    "q": "Cel mai mare oraș din America de Sud, cu peste 20 de milioane, este ___, iar capitala Argentinei e ___.",
+    "a": [
+     "São Paulo",
+     "Buenos Aires"
+    ],
+    "o": [
+     "São Paulo",
+     "Rio de Janeiro",
+     "Buenos Aires",
+     "Lima"
+    ],
+    "e": "Locuitorii Buenos Aires-ului se numesc porteños."
+   },
+   {
+    "id": "g7a-3",
+    "at": "final",
+    "sec": "megalopolis",
+    "t": "match",
+    "q": "Potrivește orașul cu megalopolisul.",
+    "pairs": [
+     [
+      "New York",
+      "Boswash"
+     ],
+     [
+      "Chicago",
+      "Chipitts"
+     ],
+     [
+      "Los Angeles",
+      "San-San"
+     ],
+     [
+      "Rio de Janeiro",
+      "Brazilian"
+     ]
+    ],
+    "e": "Cele patru megalopolisuri din manual."
+   },
+   {
+    "id": "g7a-4",
+    "at": "final",
+    "sec": "megalopolis",
+    "t": "tf",
+    "q": "Boswash e cel mai vechi megalopolis din lume și se află pe litoralul pacific.",
+    "a": false,
+    "e": "Fals: e pe litoralul atlantic al SUA."
+   },
+   {
+    "id": "g7a-5",
+    "at": "final",
+    "sec": "megalopolis",
+    "t": "mcq",
+    "q": "Cum se numește megalopolisul în curs de formare din Argentina?",
+    "o": [
+     "Marele Buenos Aires",
+     "San-San, pe coasta pacifică",
+     "Chipitts, în jurul Marilor Lacuri",
+     "Boswash, pe coasta atlantică"
+    ],
+    "a": 0,
+    "e": "În jurul capitalei Argentinei."
+   },
+   {
+    "id": "g7a-6",
+    "at": "final",
+    "sec": "megalopolis",
+    "t": "num",
+    "q": "Un oraș are 900 000 de locuitori pe 300 km². Care e densitatea medie, în loc./km²?",
+    "a": 3000,
+    "e": "900 000 : 300 = 3 000."
+   },
+   {
+    "id": "g7a-7",
+    "at": "final",
+    "sec": "favelas",
+    "t": "mcq",
+    "q": "Ce lipsește adesea locuințelor din favelas?",
+    "o": [
+     "acoperișul, mereu din tablă",
+     "ușile, mereu lipsă",
+     "electricitatea, canalizarea și apa curentă",
+     "ferestrele, mereu lipsă"
+    ],
+    "a": 2,
+    "e": "De aceea condițiile de viață sunt grele."
+   },
+   {
+    "id": "g7a-8",
+    "at": "final",
+    "sec": "urbanizare",
+    "t": "tf",
+    "q": "Ariile metropolitane apar când localitățile din jurul unei metropole se dezvoltă odată cu ea.",
+    "a": true,
+    "e": "Exemplu: aria din jurul Bostonului."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
+ "america-pozitia": {
+  "title": "America de Nord și America de Sud: poziția geografică",
+  "subject": "Geografie",
+  "url": "geografie-7/america-pozitia.html",
+  "q": [
+   {
+    "id": "g1a-m1",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "mcq",
+    "q": "Ce leagă America de Nord de America de Sud?",
+    "o": [
+     "Strâmtoarea Bering",
+     "Strâmtoarea Drake",
+     "America Centrală"
+    ],
+    "a": 2,
+    "e": "America Centrală, cu un istm și numeroase insule, e puntea dintre ele."
+   },
+   {
+    "id": "g1a-m2",
+    "at": "emisfere",
+    "sec": "emisfere",
+    "t": "tf",
+    "q": "Uscatul american se află în întregime în emisfera nordică.",
+    "a": false,
+    "e": "Fals: America de Sud e în mare parte în emisfera sudică; uscatul american se întinde în ambele emisfere latitudinale."
+   },
+   {
+    "id": "g1a-m3",
+    "at": "extreme",
+    "sec": "extreme",
+    "t": "match",
+    "q": "Potrivește capul cu punctul extrem al Americii de Sud.",
+    "pairs": [
+     [
+      "Capul Gallinas",
+      "nord"
+     ],
+     [
+      "Capul Froward",
+      "sud"
+     ],
+     [
+      "Capul Pariñas",
+      "vest"
+     ],
+     [
+      "Capul Branco",
+      "est"
+     ]
+    ],
+    "e": "Gallinas e în Columbia, Froward în Chile, Pariñas în Peru, Branco în Brazilia."
+   },
+   {
+    "id": "g1a-m4",
+    "at": "istm",
+    "sec": "istm",
+    "t": "mcq",
+    "q": "Din ce sunt formate Antilele Mari?",
+    "o": [
+     "insule mari, mai ales continentale",
+     "insule vulcanice foarte mici, grupate în arhipelaguri",
+     "atoli coraligeni din Oceanul Pacific"
+    ],
+    "a": 0,
+    "e": "Cuba și Hispaniola sunt cele mai mari insule dintre ele."
+   },
+   {
+    "id": "g1a-m5",
+    "at": "tarmuri",
+    "sec": "tarmuri",
+    "t": "tf",
+    "q": "Țărmurile Americii de Sud sunt mai crestate decât cele ale Americii de Nord.",
+    "a": false,
+    "e": "Fals: America de Nord are țărmurile adânc crestate."
+   },
+   {
+    "id": "g1a-m6",
+    "at": "tarmuri",
+    "sec": "tarmuri",
+    "t": "mcq",
+    "q": "Care strâmtoare desparte America de Nord de Asia?",
+    "o": [
+     "Bering",
+     "Drake",
+     "Magellan"
+    ],
+    "a": 0,
+    "e": "Strâmtoarea Bering; Drake desparte America de Sud de Antarctica."
+   },
+   {
+    "id": "g1a-1",
+    "at": "final",
+    "sec": "emisfere",
+    "t": "mcq",
+    "q": "Ce loc ocupă America de Nord între continente, după suprafață?",
+    "o": [
+     "primul",
+     "al treilea",
+     "al doilea",
+     "al patrulea"
+    ],
+    "a": 1,
+    "e": "Are 24,2 mil. km², după Asia și Africa."
+   },
+   {
+    "id": "g1a-2",
+    "at": "final",
+    "sec": "emisfere",
+    "t": "tf",
+    "q": "Uscatul american se desfășoară pe lungimea meridianelor, de la Oceanul Arctic până lângă Antarctica.",
+    "a": true,
+    "e": "De aceea întâlnești multe zone de climă."
+   },
+   {
+    "id": "g1a-3",
+    "at": "final",
+    "sec": "extreme",
+    "t": "mcq",
+    "q": "Cum se numește punctul extrem sudic al Americii de Sud, după manual?",
+    "o": [
+     "Capul Branco",
+     "Capul Froward",
+     "Capul Gallinas",
+     "Capul Pariñas"
+    ],
+    "a": 1,
+    "e": "Capul Froward, la 53°53′ lat. S, în Chile."
+   },
+   {
+    "id": "g1a-4",
+    "at": "final",
+    "sec": "extreme",
+    "t": "num",
+    "q": "Capul Pariñas e la 81° long. V, iar Capul Branco la 35° long. V (rotunjit). Pe câte grade de longitudine se întinde America de Sud?",
+    "a": 46,
+    "e": "Sunt în aceeași emisferă, deci scazi: 81 − 35 = 46 de grade."
+   },
+   {
+    "id": "g1a-5",
+    "at": "final",
+    "sec": "istm",
+    "t": "fill",
+    "q": "Istmul dintre Tehuantepec și Panama are peste ___ km, iar Marea Caraibilor formează împreună cu Golful Mexic ___ Americană.",
+    "a": [
+     "2 500",
+     "Mediterana"
+    ],
+    "o": [
+     "2 500",
+     "1 000",
+     "Mediterana",
+     "Marea"
+    ],
+    "e": "Istmul are peste 2 500 km; Golful Mexic și Marea Caraibilor formează Mediterana Americană."
+   },
+   {
+    "id": "g1a-6",
+    "at": "final",
+    "sec": "tarmuri",
+    "t": "mcq",
+    "q": "Cărui continent aparține Groenlanda, ca poziție geografică?",
+    "o": [
+     "Europei, pentru că aparține Danemarcei",
+     "Asiei",
+     "Americii de Sud",
+     "Americii de Nord"
+    ],
+    "a": 3,
+    "e": "Aparține Americii de Nord; politic, e teritoriu autonom al Danemarcei."
+   },
+   {
+    "id": "g1a-7",
+    "at": "final",
+    "sec": "tarmuri",
+    "t": "match",
+    "q": "Potrivește strâmtoarea cu uscaturile pe care le desparte.",
+    "pairs": [
+     [
+      "Strâmtoarea Bering",
+      "America de Nord și Asia"
+     ],
+     [
+      "Strâmtoarea Drake",
+      "America de Sud și Antarctica"
+     ]
+    ],
+    "e": "Bering e în nord, Drake în sud."
+   },
+   {
+    "id": "g1a-8",
+    "at": "final",
+    "sec": "tarmuri",
+    "t": "tf",
+    "q": "Strâmtoarea Drake separă America de Sud de Africa.",
+    "a": false,
+    "e": "Fals: o separă de Antarctica."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
+ "america-recapitulare": {
+  "title": "Recapitulare: America de Nord și America de Sud",
+  "subject": "Geografie",
+  "url": "geografie-7/america-recapitulare.html",
+  "q": [
+   {
+    "id": "gre-m1",
+    "at": "harta",
+    "sec": "harta",
+    "t": "mcq",
+    "q": "Care e capitala Canadei?",
+    "o": [
+     "Toronto",
+     "Ottawa",
+     "Montréal"
+    ],
+    "a": 1,
+    "e": "Ottawa; Toronto e cel mai mare oraș."
+   },
+   {
+    "id": "gre-m2",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Cel mai întins stat american este Canada.",
+    "a": true,
+    "e": "Aproape 10 milioane km²."
+   },
+   {
+    "id": "gre-m3",
+    "at": "notiuni",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care este cel mai populat stat al Americii?",
+    "o": [
+     "Brazilia",
+     "Mexic",
+     "SUA"
+    ],
+    "a": 2,
+    "e": "SUA, cu peste 330 de milioane."
+   },
+   {
+    "id": "gre-m4",
+    "at": "evaluare",
+    "sec": "evaluare",
+    "t": "tf",
+    "q": "Chile e un stat alungit între Anzi și Pacific.",
+    "a": true,
+    "e": "Aceasta îi dă forma îngustă."
+   },
+   {
+    "id": "gre-1",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Care e cel mai înalt vârf al Americii de Sud?",
+    "o": [
+     "Denali",
+     "Chimborazo",
+     "Cotopaxi",
+     "Aconcagua"
+    ],
+    "a": 3,
+    "e": "Aconcagua, în Anzi, în Argentina."
+   },
+   {
+    "id": "gre-2",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "match",
+    "q": "Potrivește statul cu capitala lui.",
+    "pairs": [
+     [
+      "Argentina",
+      "Buenos Aires"
+     ],
+     [
+      "Canada",
+      "Ottawa"
+     ],
+     [
+      "SUA",
+      "Washington"
+     ],
+     [
+      "Venezuela",
+      "Caracas"
+     ]
+    ],
+    "e": "Capitale cerute la test."
+   },
+   {
+    "id": "gre-3",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Ce fluviu leagă Marile Lacuri de Oceanul Atlantic?",
+    "o": [
+     "Mississippi",
+     "Sfântul Laurențiu",
+     "Colorado",
+     "Amazon"
+    ],
+    "a": 1,
+    "e": "Fluviul Sfântul Laurențiu."
+   },
+   {
+    "id": "gre-4",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Lacul Titicaca e cel mai înalt lac navigabil din lume.",
+    "a": true,
+    "e": "Se află la circa 3 800 m, în Anzi."
+   },
+   {
+    "id": "gre-5",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "fill",
+    "q": "Brazilia a fost colonie ___, iar în Mexic se vorbește limba ___.",
+    "a": [
+     "portugheză",
+     "spaniolă"
+    ],
+    "o": [
+     "portugheză",
+     "engleză",
+     "spaniolă",
+     "franceză"
+    ],
+    "e": "Portugheza doar în Brazilia."
+   },
+   {
+    "id": "gre-6",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "mcq",
+    "q": "Din ce fac parte New York și Washington?",
+    "o": [
+     "din Chipitts",
+     "din Sansan",
+     "din Boswash",
+     "din megalopolisul brazilian"
+    ],
+    "a": 2,
+    "e": "Boswash: Boston–Washington."
+   },
+   {
+    "id": "gre-7",
+    "at": "final",
+    "sec": "evaluare",
+    "t": "num",
+    "q": "Câte state are America de Sud?",
+    "a": 12,
+    "e": "Sunt 12 state."
+   },
+   {
+    "id": "gre-8",
+    "at": "final",
+    "sec": "notiuni",
+    "t": "tf",
+    "q": "Nicaragua e un stat din America Centrală.",
+    "a": true,
+    "e": "Se află pe istm."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
+ "america-relieful": {
+  "title": "Relieful Americii. Sistemul muntos cordiliero-andin",
+  "subject": "Geografie",
+  "url": "geografie-7/america-relieful.html",
+  "q": [
+   {
+    "id": "g2a-m1",
+    "at": "formare",
+    "sec": "formare",
+    "t": "mcq",
+    "q": "Din ce continent vechi provine America de Sud?",
+    "o": [
+     "Gondwana",
+     "Laurasia",
+     "Pangeea de Nord"
+    ],
+    "a": 0,
+    "e": "America de Sud provine din Gondwana, America de Nord din Laurasia."
+   },
+   {
+    "id": "g2a-m2",
+    "at": "formare",
+    "sec": "formare",
+    "t": "tf",
+    "q": "În estul continentelor americane se află vulcani activi, la fel ca în vest.",
+    "a": false,
+    "e": "Fals: vulcanii sunt în vest, unde plăcile se ciocnesc."
+   },
+   {
+    "id": "g2a-m3",
+    "at": "gheata",
+    "sec": "gheata",
+    "t": "mcq",
+    "q": "Unde acoperă calota glaciară peste 75% din suprafață?",
+    "o": [
+     "în Groenlanda, pe cea mai mare insulă",
+     "în Alaska, în vestul extrem al Americii de Nord",
+     "în Patagonia, în sudul Americii de Sud"
+    ],
+    "a": 0,
+    "e": "Groenlanda are o calotă glaciară cu grosimi de peste 3 000 m în unele locuri."
+   },
+   {
+    "id": "g2a-m4",
+    "at": "trepte",
+    "sec": "trepte",
+    "t": "mcq",
+    "q": "Care este cea mai mare câmpie de pe Glob?",
+    "o": [
+     "Câmpia Mississippi",
+     "Câmpia Amazonului",
+     "Câmpia La Plata"
+    ],
+    "a": 1,
+    "e": "Câmpia Amazonului, în America de Sud."
+   },
+   {
+    "id": "g2a-m5",
+    "at": "cordilieri",
+    "sec": "cordilieri",
+    "t": "mcq",
+    "q": "Cum se numește vârful cel mai înalt din America de Nord?",
+    "o": [
+     "Aconcagua",
+     "Denali",
+     "Chimborazo"
+    ],
+    "a": 1,
+    "e": "Denali (McKinley), 6 190 m, în Munții Alaska."
+   },
+   {
+    "id": "g2a-m6",
+    "at": "cordilieri",
+    "sec": "cordilieri",
+    "t": "tf",
+    "q": "Anzii sunt un lanț muntos tânăr, cu vulcani activi.",
+    "a": true,
+    "e": "Fac parte din Cercul de Foc al Pacificului."
+   },
+   {
+    "id": "g2a-1",
+    "at": "final",
+    "sec": "formare",
+    "t": "mcq",
+    "q": "Ce se întâmplă în vestul Americii, unde plăcile oceanice alunecă sub plăcile continentale?",
+    "o": [
+     "apar câmpii aluvionare întinse, la nivelul mării",
+     "se formează ghețari de calotă, ca la poli",
+     "dispar munții, erodați de vânturile oceanului",
+     "apar munți tineri, vulcani și cutremure"
+    ],
+    "a": 3,
+    "e": "Acest proces se numește subducție."
+   },
+   {
+    "id": "g2a-2",
+    "at": "final",
+    "sec": "trepte",
+    "t": "match",
+    "q": "Potrivește unitatea de relief cu continentul.",
+    "pairs": [
+     [
+      "Câmpia Amazonului",
+      "America de Sud"
+     ],
+     [
+      "Podișul Columbia",
+      "America de Nord"
+     ],
+     [
+      "Podișul Patagoniei",
+      "America de Sud"
+     ],
+     [
+      "Munții Apalași",
+      "America de Nord"
+     ]
+    ],
+    "e": "Exact cerința din manual: de recunoscut continentul fiecărei unități."
+   },
+   {
+    "id": "g2a-3",
+    "at": "final",
+    "sec": "trepte",
+    "t": "tf",
+    "q": "Asimetria altitudinală înseamnă că marile înălțimi sunt concentrate pe țărmul Pacificului.",
+    "a": true,
+    "e": "Așa sunt Cordilierii și Anzii."
+   },
+   {
+    "id": "g2a-4",
+    "at": "final",
+    "sec": "trepte",
+    "t": "mcq",
+    "q": "Ce sunt Munții Apalași?",
+    "o": [
+     "munți vechi și erodați din estul Americii de Nord",
+     "munți tineri și înalți, cu multe vulcani activi",
+     "un podiș vulcanic din interiorul cordilierilor",
+     "un arc insular format de vulcani din Pacific"
+    ],
+    "a": 0,
+    "e": "Au sub 2 000 m și n-au vulcani."
+   },
+   {
+    "id": "g2a-5",
+    "at": "final",
+    "sec": "cordilieri",
+    "t": "mcq",
+    "q": "Cum se numește podișul înalt dintre lanțurile Anzilor, la peste 3 000 m?",
+    "o": [
+     "Colorado",
+     "Labrador",
+     "Altiplano",
+     "Preriilor"
+    ],
+    "a": 2,
+    "e": "Altiplano, în America de Sud."
+   },
+   {
+    "id": "g2a-6",
+    "at": "final",
+    "sec": "cordilieri",
+    "t": "fill",
+    "q": "Cel mai înalt vârf al uscatului american, ___, se află în ___.",
+    "a": [
+     "Aconcagua",
+     "Anzi"
+    ],
+    "o": [
+     "Aconcagua",
+     "Denali",
+     "Anzi",
+     "Munții Stâncoși"
+    ],
+    "e": "Aconcagua are cam 6 960 m; Denali e cel mai înalt din America de Nord."
+   },
+   {
+    "id": "g2a-7",
+    "at": "final",
+    "sec": "gheata",
+    "t": "mcq",
+    "q": "Cum s-au format fiordurile din Labrador?",
+    "o": [
+     "prin vulcanism",
+     "prin erodarea de către vânt",
+     "prin acțiunea ghețarilor",
+     "prin cutremure"
+    ],
+    "a": 2,
+    "e": "Ghețarii au săpat văi pe care apoi marea le-a umplut."
+   },
+   {
+    "id": "g2a-8",
+    "at": "final",
+    "sec": "cordilieri",
+    "t": "num",
+    "q": "Un vulcan are 5 636 m, iar altul 5 426 m. Cu câți metri e mai înalt primul?",
+    "a": 210,
+    "e": "5 636 − 5 426 = 210 m."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
+ "brazilia": {
+  "title": "Studiu de caz: Brazilia",
+  "subject": "Geografie",
+  "url": "geografie-7/brazilia.html",
+  "q": [
+   {
+    "id": "gbr-m1",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Cu ce state sud-americane NU se învecinează Brazilia?",
+    "o": [
+     "Chile și Ecuador",
+     "Argentina și Uruguay",
+     "Peru și Bolivia"
+    ],
+    "a": 0,
+    "e": "Cu toate celelalte are graniță."
+   },
+   {
+    "id": "gbr-m2",
+    "at": "natural",
+    "sec": "natural",
+    "t": "tf",
+    "q": "Câmpia Amazonului e înconjurată de podișuri în Brazilia.",
+    "a": true,
+    "e": "Guyanelor, Brazilian, Mato Grosso."
+   },
+   {
+    "id": "gbr-m3",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Cum se numește savana uscată din nord-estul Braziliei?",
+    "o": [
+     "pampas, din Argentina",
+     "caatinga",
+     "prerie, din America de Nord"
+    ],
+    "a": 1,
+    "e": "Campos e savana din Mato Grosso."
+   },
+   {
+    "id": "gbr-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care e cel mai mare oraș din America de Sud?",
+    "o": [
+     "Rio de Janeiro",
+     "São Paulo",
+     "Brasília"
+    ],
+    "a": 1,
+    "e": "Peste 20 de milioane în aglomerație."
+   },
+   {
+    "id": "gbr-m5",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Capitala Braziliei e Rio de Janeiro.",
+    "a": false,
+    "e": "E Brasília, din 1960."
+   },
+   {
+    "id": "gbr-m6",
+    "at": "economie",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "La ce produs ocupă Brazilia locul 1 în lume?",
+    "o": [
+     "soia",
+     "cafea de munte",
+     "lână"
+    ],
+    "a": 0,
+    "e": "Soia."
+   },
+   {
+    "id": "gbr-1",
+    "at": "final",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Ce formă de relief ocupă o mare parte din nordul Braziliei?",
+    "o": [
+     "Câmpia Amazonului",
+     "Podișul Patagoniei",
+     "Munții Anzi",
+     "Altiplano"
+    ],
+    "a": 0,
+    "e": "Câmpia Amazonului, cu selvasul."
+   },
+   {
+    "id": "gbr-2",
+    "at": "final",
+    "sec": "natural",
+    "t": "fill",
+    "q": "Brazilia e traversată de Ecuator și de Tropicul ___; în Amazonia clima e ___.",
+    "a": [
+     "Capricornului",
+     "ecuatorială"
+    ],
+    "o": [
+     "Capricornului",
+     "Racului",
+     "ecuatorială",
+     "temperată"
+    ],
+    "e": "Climă caldă în cea mai mare parte."
+   },
+   {
+    "id": "gbr-3",
+    "at": "final",
+    "sec": "natural",
+    "t": "num",
+    "q": "O țară are 100 de milioane de locuitori pe 5 milioane km². Care e densitatea medie, în loc./km²?",
+    "a": 20,
+    "e": "100 : 5 = 20."
+   },
+   {
+    "id": "gbr-4",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Ce limbă oficială are Brazilia?",
+    "o": [
+     "spaniola, ca în restul Americii de Sud",
+     "engleza, ca în Guyana",
+     "portugheza",
+     "franceza, ca în Guyana Franceză"
+    ],
+    "a": 2,
+    "e": "A fost colonie portugheză."
+   },
+   {
+    "id": "gbr-5",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește orașul cu descrierea.",
+    "pairs": [
+     [
+      "São Paulo",
+      "cel mai mare oraș, piață a cafelei"
+     ],
+     [
+      "Rio de Janeiro",
+      "Carnaval și Corcovado"
+     ],
+     [
+      "Brasília",
+      "capitala, oraș nou"
+     ]
+    ],
+    "e": "Cele trei orașe mari din manual."
+   },
+   {
+    "id": "gbr-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Brazilia are cel mai mare număr de catolici din lume.",
+    "a": true,
+    "e": "Majoritatea brazilienilor sunt creștini catolici."
+   },
+   {
+    "id": "gbr-7",
+    "at": "final",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Cum se numesc mahalalele din Brazilia?",
+    "o": [
+     "barrios",
+     "barriadas",
+     "favelas",
+     "salare"
+    ],
+    "a": 2,
+    "e": "Barrios și barriadas sunt în alte țări."
+   },
+   {
+    "id": "gbr-8",
+    "at": "final",
+    "sec": "economie",
+    "t": "tf",
+    "q": "Brazilia e cea mai mare putere economică a Americii Latine.",
+    "a": true,
+    "e": "Cu enorme resurse naturale."
+   }
+  ],
+  "unit": "geografie-7-u3"
+ },
  "egipt": {
   "title": "Studiu de caz: Egipt",
   "subject": "Geografie",
@@ -79365,6 +81408,203 @@ window.BANK = {
    }
   ],
   "unit": "geografie-7-u2"
+ },
+ "statele-unite": {
+  "title": "Studiu de caz: Statele Unite ale Americii",
+  "subject": "Geografie",
+  "url": "geografie-7/statele-unite.html",
+  "q": [
+   {
+    "id": "gsu-m1",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Cum se numește cel mai înalt vârf al SUA?",
+    "o": [
+     "Denali",
+     "Aconcagua",
+     "Mauna Kea"
+    ],
+    "a": 0,
+    "e": "Denali, 6 190 m, în Munții Alaska."
+   },
+   {
+    "id": "gsu-m2",
+    "at": "natural",
+    "sec": "natural",
+    "t": "tf",
+    "q": "Michigan e singurul dintre Marile Lacuri aflat în întregime în SUA.",
+    "a": true,
+    "e": "Celelalte sunt împărțite cu Canada."
+   },
+   {
+    "id": "gsu-m3",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Unde sunt vulcanii activi ai SUA?",
+    "o": [
+     "în vest și în Hawaii",
+     "doar în Florida, în sud-est",
+     "doar în Alaska, în nord"
+    ],
+    "a": 0,
+    "e": "Saint Helens în vest; Mauna Loa și Kilauea în Hawaii."
+   },
+   {
+    "id": "gsu-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Populația SUA a crescut mult mai ales datorită imigranților.",
+    "a": true,
+    "e": "Inițial din Europa, apoi din Asia, Africa și America Latină."
+   },
+   {
+    "id": "gsu-m5",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care e cea mai populată metropolă a SUA?",
+    "o": [
+     "Washington",
+     "New York",
+     "Chicago"
+    ],
+    "a": 1,
+    "e": "New York, cel mai mare centru financiar al lumii."
+   },
+   {
+    "id": "gsu-m6",
+    "at": "economie",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Ce e Silicon Valley?",
+    "o": [
+     "un deșert din Arizona",
+     "o regiune cu multe firme de computere și electronice",
+     "un parc național din Montana"
+    ],
+    "a": 1,
+    "e": "În California."
+   },
+   {
+    "id": "gsu-1",
+    "at": "final",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Câte state federale are SUA?",
+    "o": [
+     "35",
+     "48",
+     "52",
+     "50"
+    ],
+    "a": 3,
+    "e": "50, cu Alaska și Hawaii."
+   },
+   {
+    "id": "gsu-2",
+    "at": "final",
+    "sec": "natural",
+    "t": "num",
+    "q": "SUA are 340 de milioane de locuitori pe aproximativ 10 milioane km². Care e densitatea aproximativă, în loc./km²?",
+    "a": 34,
+    "e": "340 : 10 = 34."
+   },
+   {
+    "id": "gsu-3",
+    "at": "final",
+    "sec": "natural",
+    "t": "match",
+    "q": "Potrivește tipul de climă cu zona din SUA.",
+    "pairs": [
+     [
+      "subpolară",
+      "Alaska"
+     ],
+     [
+      "tropicală",
+      "sudul și Hawaii"
+     ],
+     [
+      "aridă",
+      "deșerturile Sonora și Mojave"
+     ]
+    ],
+    "extra": [
+     "ecuatorială"
+    ],
+    "e": "Clima ecuatorială nu există în SUA."
+   },
+   {
+    "id": "gsu-4",
+    "at": "final",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Care e cel mai vechi parc național din lume?",
+    "o": [
+     "Yellowstone",
+     "Everglades",
+     "Yosemite",
+     "Hawaii Volcanoes"
+    ],
+    "a": 0,
+    "e": "Yellowstone, din 1872, cu peste 300 de gheizere."
+   },
+   {
+    "id": "gsu-5",
+    "at": "final",
+    "sec": "oameni",
+    "t": "fill",
+    "q": "SUA are cele mai multe megalopolisuri din America, printre care ___ și ___.",
+    "a": [
+     "Boswash",
+     "San-San"
+    ],
+    "o": [
+     "Boswash",
+     "San-San",
+     "Brazilian",
+     "Marele Buenos Aires"
+    ],
+    "e": "Brazilian e în Brazilia."
+   },
+   {
+    "id": "gsu-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Mai mult de 80% din populația SUA trăiește în orașe.",
+    "a": true,
+    "e": "Peste 83%."
+   },
+   {
+    "id": "gsu-7",
+    "at": "final",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Ce loc ocupă SUA în economia mondială?",
+    "o": [
+     "a cincea putere, după China",
+     "o putere agricolă mică, fără industrie",
+     "cea mai mare putere economică",
+     "o țară fără industrie proprie"
+    ],
+    "a": 2,
+    "e": "Cu industrie, servicii și agricultură puternice."
+   },
+   {
+    "id": "gsu-8",
+    "at": "final",
+    "sec": "natural",
+    "t": "tf",
+    "q": "Uraganele și tornadele afectează mai ales vestul SUA.",
+    "a": false,
+    "e": "Fals: afectează mai ales estul și sudul."
+   }
+  ],
+  "unit": "geografie-7-u3"
  },
  "al-doilea-razboi": {
   "title": "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace",
@@ -112876,4 +115116,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

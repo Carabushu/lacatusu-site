@@ -1,0 +1,46 @@
+<div class="lab" id="lab-sua">
+<h3>Laborator: Statele Unite pe hartă</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi granițele, relieful, apele și orașele. Atinge o regiune ca să afli ce este. (Harta arată partea continentală; Alaska și Hawaii nu încap pe ea.)</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Contururile regiunilor sunt aproximative.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  tara: '<b>SUA (partea continentală)</b>: capitala Washington.',
+  canada: '<b>Canada</b>, vecinul de la nord.', mexic: '<b>Mexic</b>, vecinul de la sud.', bahamas: '<b>Bahamas</b>, arhipelag la sud-est de Florida.',
+  'muntii-apalasi': '<b>Munții Apalași</b>: munți vechi, în est.', 'muntii-stancosi': '<b>Munții Stâncoși</b>: lanțul interior al Cordilierilor.',
+  'sierra-nevada': '<b>Sierra Nevada</b>: lanț exterior, în California, cu păduri de conifere.', 'muntii-cascadelor': '<b>Munții Cascadelor</b>: lanț exterior, cu vulcani ca Saint Helens.',
+  preriile: '<b>Marile Câmpii (preriile)</b>, în centrul țării.', 'campia-mississippi': '<b>Câmpia Mississippi</b>: câmpie aluvionară.',
+  'podisul-colorado': '<b>Podișul Colorado</b>, cu Marele Canion.', 'podisul-marelui-bazin': '<b>Podișul Marelui Bazin</b>: regiune aridă, endoreică.',
+  'desertul-sonora': '<b>Deșertul Sonora</b>: deșert tropical, cu cactuși uriași.',
+  superior: '<b>Lacul Superior</b> (comun cu Canada).', michigan: '<b>Lacul Michigan</b>: singurul dintre Marile Lacuri aflat doar în SUA.', huron: '<b>Lacul Huron</b> (comun cu Canada).', erie: '<b>Lacul Erie</b> (comun cu Canada).', ontario: '<b>Lacul Ontario</b> (comun cu Canada).',
+  mississippi: '<b>Fluviul Mississippi</b>, se varsă în Golful Mexic.', missouri: '<b>Râul Missouri</b>, afluentul principal al Mississippi.', colorado: '<b>Fluviul Colorado</b>, a săpat Marele Canion.', columbia: '<b>Fluviul Columbia</b>, spre Pacific.',
+};
+const MT = ['muntii-apalasi', 'muntii-stancosi', 'sierra-nevada', 'muntii-cascadelor'];
+const PD = ['podisul-colorado', 'podisul-marelui-bazin'];
+const CP = ['preriile', 'campia-mississippi'];
+const AP = ['superior', 'michigan', 'huron', 'erie', 'ontario', 'mississippi', 'missouri', 'colorado', 'columbia'];
+const base = { tara: 'u', canada: 'v', mexic: 'v', bahamas: 'v', 'desertul-sonora': 'u' };
+const k = (cul, ids) => { const o = { ...base }; ids.forEach(i => o[i] = cul); return o; };
+harta(document.getElementById('lab-sua'), {
+  date: '../harti/sua.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Statelor Unite',
+  culori: { u: ['#e3d6a5', 'SUA'], v: ['#cfd3d6', 'state vecine'], mt: ['#7b4a22', 'munți'], pod: ['#c99a52', 'podișuri'], cam: ['#7fb069', 'câmpii'], ap: ['#1f6fb5', 'ape'], des: ['#f0c84a', 'deșert'] },
+  cadre: [
+    { an: 'Poziția și vecinii', era: 'azi', c: k('u', []), puncte: [[-77, 38.9, 'Washington'], [-122.4, 37.8, 'San Francisco']], text: 'SUA are la nord <b>Canada</b> și la sud <b>Mexic</b>; la est <b>Atlanticul</b>, la vest <b>Pacificul</b>. Granițele sunt în mare parte naturale: oceane, Marile Lacuri, râul Rio Grande.' },
+    { an: 'Relieful', era: 'azi', c: { ...k('u', []), ...Object.fromEntries(MT.map(i => [i, 'mt'])), ...Object.fromEntries(PD.map(i => [i, 'pod'])), ...Object.fromEntries(CP.map(i => [i, 'cam'])), 'desertul-sonora': 'des' }, text: '<b>Munți</b> tineri în vest (Stâncoși, Sierra Nevada, Cascadelor) și vechi în est (Apalași). <b>Podișuri</b> între munți (Colorado, Marele Bazin), <b>Marile Câmpii</b> și <b>Câmpia Mississippi</b> la mijloc, <b>Deșertul Sonora</b> în sud-vest.' },
+    { an: 'Apele', era: 'azi', c: k('ap', AP), puncte: [[-110.6, 44.4, 'Yellowstone'], [-112.1, 36.1, 'Marele Canion']], text: '<b>Mississippi</b> și <b>Missouri</b> formează un mare sistem fluvial. <b>Marile Lacuri</b> sunt la granița cu Canada. <b>Colorado</b> a săpat Marele Canion; la <b>Yellowstone</b> sunt gheizere.' },
+    { an: 'Marile orașe', era: 'azi', c: k('u', []), puncte: [[-74, 40.7, 'New York'], [-118.2, 34.05, 'Los Angeles'], [-87.6, 41.9, 'Chicago'], [-77, 38.9, 'Washington'], [-122.4, 37.8, 'San Francisco']], text: '<b>New York</b> (cea mai populată), <b>Los Angeles</b>, <b>Chicago</b>; capitala e <b>Washington</b>. <b>Silicon Valley</b> e lângă San Francisco.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 1, q: 'Atinge munții vechi din estul SUA.', ok: ['muntii-apalasi'], e: 'Munții Apalași.' },
+    { cadru: 1, q: 'Atinge podișul cu Marele Canion.', ok: ['podisul-colorado'], e: 'Podișul Colorado.' },
+    { cadru: 2, q: 'Atinge Lacul Michigan, singurul din Marile Lacuri aflat doar în SUA.', ok: ['michigan'], e: 'Michigan.' },
+    { cadru: 2, q: 'Atinge fluviul care se varsă în Golful Mexic.', ok: ['mississippi'], e: 'Mississippi.' },
+    { cadru: 0, q: 'Atinge vecinul sudic al SUA.', ok: ['mexic'], e: 'Mexic.' },
+  ],
+});
+</script>

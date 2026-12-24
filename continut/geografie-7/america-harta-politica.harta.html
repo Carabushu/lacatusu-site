@@ -1,0 +1,34 @@
+<div class="lab" id="lab-am-pol">
+<h3>Laborator: harta politică a Americii</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi regiunile, statele fără ieșire la mare, giganții și teritoriile dependente. Atinge o țară ca să afli cum se numește și care e capitala ei.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Insulele foarte mici sunt desenate mai mari, ca să le poți atinge.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, pe_zone, fisa } from '../america.js';
+const BASE = colorat('b', 'dep');
+const cu = (cul, ids) => { const o = { ...BASE }; ids.forEach(i => o[i] = cul); return o; };
+harta(document.getElementById('lab-am-pol'), {
+  date: '../harti/america-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta politică a Americii',
+  culori: { b: ['#d9c58b', 'stat'], n: ['#c1121f', 'America de Nord'], c: ['#e08a1e', 'America Centrală (istm)'], i: ['#2aa5c4', 'America Centrală (insule)'], s: ['#2e8b57', 'America de Sud'], x: ['#7b4a22', 'fără ieșire la mare'], g: ['#6a3d9a', 'foarte mare'], dep: ['#bbb', 'teritoriu dependent', '#efe6c8'] },
+  cadre: [
+    { an: 'Harta politică', era: 'azi', c: pe_zone({ N: 'n', C: 'c', I: 'i', S: 's' }, 'dep'), text: 'Azi sunt <b>35 de state</b>: <b>3</b> în America de Nord (roșu), <b>12</b> în America de Sud (verde) și <b>20</b> în America Centrală (portocaliu pe istm, albastru pe insule).' },
+    { an: 'Fără ieșire la mare', era: 'azi', c: cu('x', ['bolivia', 'paraguay']), text: 'Singurele state americane <b>fără ieșire la mare</b>: <b>Bolivia</b> și <b>Paraguay</b>, ambele în America de Sud.' },
+    { an: 'Statele foarte mari', era: 'azi', c: cu('g', ['canada', 'sua', 'brazilia']), text: 'Cele mai întinse state: <b>Canada</b> (aproape 10 mil. km²), <b>SUA</b> (9,8) și <b>Brazilia</b> (8,5). Alte state mari: Argentina și Mexic.' },
+    { an: 'Forma statelor', era: 'azi', c: cu('s', ['chile']), text: '<b>Chile</b> e singurul stat american cu teritoriul foarte <b>alungit</b> pe direcția nord–sud, între Anzi și Pacific.' },
+    { an: 'Teritorii dependente', era: 'azi', c: { ...BASE, groenlanda: 'g', 'puerto-rico': 'g', falkland: 'g' }, text: '<b>Groenlanda</b> (Danemarca), <b>Puerto Rico</b> (asociat cu SUA) și <b>Insulele Falkland</b> (Marea Britanie) nu sunt state independente.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 0, q: 'Atinge cel mai întins stat american.', ok: ['canada'], e: 'Canada, aproape 10 milioane km².' },
+    { cadru: 0, q: 'Atinge cel mai întins stat din America de Sud.', ok: ['brazilia'], e: 'Brazilia.' },
+    { cadru: 1, q: 'Atinge un stat sud-american fără ieșire la mare.', ok: ['bolivia', 'paraguay'], e: 'Bolivia și Paraguay.' },
+    { cadru: 3, q: 'Atinge statul alungit pe direcția nord–sud.', ok: ['chile'], e: 'Chile.' },
+    { cadru: 4, q: 'Atinge cel mai mare teritoriu autonom din lume.', ok: ['groenlanda'], e: 'Groenlanda, autonomă în cadrul Danemarcei.' },
+    { cadru: 0, q: 'Atinge statul cu capitala Ottawa.', ok: ['canada'], e: 'Ottawa e capitala Canadei.' },
+  ],
+});
+</script>

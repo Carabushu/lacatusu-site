@@ -1,0 +1,149 @@
+slug: america-harta-politica
+titlu: "Harta politică a Americii. Contraste între state"
+eticheta: "Geografie · Unitatea 3 · Lecția 5"
+intrebare: "Care a fost „cea mai ciudată afacere din istorie”, în care un imperiu a vândut un teritoriu uriaș, pe care nu-l mai voia?"
+intro: "Afli cum s-a schimbat harta politică a Americii, câte state există azi, ce teritorii nu sunt state și cum se deosebesc statele ca poziție, formă și mărime."
+durata: cam 25 de minute
+descriere: "Harta politică a Americii – geografie clasa a VII-a: civilizații precolumbiene, colonii, Alaska 1867, cele 35 de state, teritorii dependente și contraste între state (poziție, formă, mărime)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O etichetă de preț cu semn de întrebare, lângă un teritoriu mare cu o stea">
+  <path d="M40 90L180 70L230 120L200 230L140 250L90 200L55 150Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M120 140L128 162L152 162L133 176L140 198L120 184L100 198L107 176L88 162L112 162Z" fill="#ffd166"/>
+  <path d="M250 200L350 200L376 250L350 300L250 300Z" fill="#ffd166" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="268" cy="250" r="9" fill="#4a5a12"/>
+  <text x="298" y="262" fill="#4a5a12" font-size="40" font-weight="700">?</text>
+  <text x="60" y="330" fill="#fff" font-size="22" font-weight="700">vândut, dar la ce preț?</text>
+  </svg>
+ghiceste:
+  intrebare: "Câte state independente se află pe uscatul american, cu tot cu America Centrală și insulele ei?"
+  variante: "a) 35 · b) 50 · c) 195"
+  raspuns: |
+    **a) 35.** Sunt 3 în America de Nord, 12 în America de Sud și 20 în America Centrală. Cifra 50 e numărul de „state” din interiorul unui singur stat, SUA, iar 195 e totalul statelor lumii.
+laborator_start: harta
+sectiuni:
+- id: istoric
+  titlu: "Cum s-a făcut harta politică"
+  toc: Istoric
+  md: |
+    [[lab harta]]
+
+    Primele **structuri statale** de pe continentele americane au apărut încă din antichitate. **Civilizațiile precolumbiene** cele mai cunoscute: **mayașii** (sudul Mexicului și America Centrală), **aztecii** (Mexic) și **incașii** (America de Sud). Aztecii, de exemplu, aveau un **calendar** foarte precis, cu 365 de zile, după care știau când să semene și să recolteze.
+
+    Apoi au venit **puterile coloniale europene**: **Spania** și **Portugalia** (America Latină), **Marea Britanie** și **Franța** (America de Nord), plus **Olanda**. Multe state actuale au fost colonii. Independența s-a obținut în etape, iar în **Antile** unele procese s-au încheiat abia pe la **mijlocul secolului XX**. Imperiile au vrut aici resurse și rute comerciale, deși America e foarte departe de Europa.
+
+    :::curios Pentru curioși: Alaska, „cea mai ciudată afacere”
+    Exploratorul **Vitus Bering** a descoperit în **1725** strâmtoarea dintre Asia și America, iar în **1741** a ajuns în Alaska, care a intrat în stăpânirea **Rusiei**. Ulterior, rușii au constatat clima aspră și distanțele prea mari. În **1867**, Alaska a fost vândută **SUA** cu **7,2 milioane de dolari**, adică aproximativ **5 dolari pe km²**. Mai târziu s-au descoperit petrol, gaze, cărbuni, metale prețioase și lemn.
+    :::
+
+    [[mini]]
+- id: state
+  titlu: "Câte state sunt azi"
+  toc: Statele
+  md: |
+    Astăzi harta politică are **35 de state**: **3** în America de Nord (**Canada**, **SUA**, **Mexic**), **12** în America de Sud și **20** în America Centrală (7 pe istm: Guatemala, Belize, Honduras, El Salvador, Nicaragua, Costa Rica, Panama; 13 insulare). La acestea se adaugă **24 de teritorii dependente și autonome**, în afară de Guyana Franceză toate insule. **Groenlanda** (teritoriu autonom al Danemarcei) e cel mai mare teritoriu autonom din lume.
+
+    Atenție: **SUA** e un singur stat, format prin unirea liberă a **50 de state** federale (printre ele și Alaska).
+
+    :::sortare În ce parte a Americii se află statul?
+    cutii: America de Nord | America Centrală (istm) | America Centrală (insule) | America de Sud
+    - Canada | 1 | Cel mai întins stat din America de Nord.
+    - Mexic | 1 | Politic, în America de Nord.
+    - Guatemala | 2 | Stat de pe istm.
+    - Costa Rica | 2 | Stat de pe istm.
+    - Panama | 2 | Statul de la capătul sudic al istmului.
+    - Cuba | 3 | Cea mai mare insulă din Antilele Mari.
+    - Jamaica | 3 | Insulă în Marea Caraibilor.
+    - Bahamas | 3 | Arhipelag la nord de Cuba.
+    - Brazilia | 4 | Cel mai întins stat sud-american.
+    - Chile | 4 | Stat foarte alungit.
+    - Uruguay | 4 | Stat la estuarul La Plata.
+    - Surinam | 4 | Fost teritoriu olandez, independent.
+    :::
+
+    [[mini]]
+- id: contraste
+  titlu: "Contrastele dintre state"
+  toc: Contraste
+  md: |
+    Statele americane se deosebesc ca **poziție**, **formă** și **mărime**:
+
+    :::cards
+    **Poziție**: **Canada** și **SUA** au ieșire la trei oceane (Pacific, Atlantic, Arctic). **Bolivia** și **Paraguay** sunt singurele state americane **fără ieșire la mare**. **Chile**, **Peru**, **Ecuador**, **Columbia**, **Venezuela**, **Bolivia**, **Argentina** sunt **andine**.
+    **Formă**: **Chile** are un teritoriu foarte **alungit** pe direcția nord–sud.
+    **Mărime**: foarte mari sunt **Canada** (aproape 10 mil. km², al doilea stat din lume), **SUA** (9,8), **Brazilia** (8,5); mari: **Argentina**, **Mexic**. Cel mai mic stat american: **Saint Kitts și Nevis** (261 km²).
+    :::
+
+    Mai multe particularități: **Guyana** (fost teritoriu britanic) și **Surinam** (fost olandez) sunt independente; **Guyana Franceză** e încă teritoriu francez. **Puerto Rico** nu e independent, ci are statut special de asociere cu SUA. **Bolivia** are **două capitale**: **La Paz** (administrativă, cea mai înaltă capitală din lume, la 3 640 m) și **Sucre** (constituțională).
+
+    :::rezolvat Exemplu rezolvat: cât a costat un km² din Alaska?
+    Alaska a fost cumpărată în 1867 cu 7,2 milioane de dolari. Teritoriul avea aproximativ 1,5 milioane km². Care a fost prețul mediu pe km²?
+    - Preț mediu = preț total : suprafață.
+    - 7 200 000 : 1 500 000 = **4,8 dolari** pe km², adică aproape 5.
+    :::
+
+    :::randul Rândul tău: Canada și SUA
+    Canada are 9,98 milioane km², iar SUA 9,83 milioane km². Cu câte milioane km² e mai mare Canada?
+    raspuns: 0,15 | mil. km²
+    indiciu: Scazi suprafața mai mică din cea mai mare.
+    rezolvare: 9,98 − 9,83 = **0,15 milioane km²**.
+    :::
+
+    [[mini]]
+- id: guvernare
+  titlu: "Forme de guvernământ"
+  toc: Guvernarea
+  md: |
+    Cele mai multe state americane sunt **republici**. Unele sunt **monarhii constituționale**: au ca șef de stat același rege ca Regatul Unit (reprezentat de un guvernator general). Manualul numără 11 astfel de state. Azi sunt **9**: Canada, Jamaica, Bahamas, Belize, Antigua și Barbuda, Grenada, Saint Kitts și Nevis, Saint Lucia și Saint Vincent și Grenadine.
+
+    :::sci Ce știe știința azi: câte monarhii sunt
+    **Barbados** a devenit republică la 30 noiembrie 2021, deci a ieșit din lista monarhiilor. Manualul spune 11. La test scrii cifra din manual, dar ține minte că lista s-a schimbat.
+    :::
+
+    :::ro În România: România și America de Sud
+    Capitala Boliviei, La Paz, e la 3 640 m. Cel mai înalt oraș din România, **Predeal**, e la cam 1 030 m, deci de aproape patru ori mai jos.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Primele state: **mayași**, **azteci** (Mexic) și **incași** (America de Sud); apoi **colonii** europene (Spania, Portugalia, Marea Britanie, Franța, Olanda)."
+- "**Alaska** a fost vândută de Rusia SUA în **1867**, cu 7,2 mil. dolari."
+- "Azi: **35 de state** (3 în America de Nord, 12 în America de Sud, 20 în America Centrală) și **24 de teritorii dependente**."
+- "Contraste: **fără ieșire la mare** (Bolivia, Paraguay), **alungit** (Chile), **foarte mari** (Canada, SUA, Brazilia)."
+- "Cel mai mic stat: **Saint Kitts și Nevis**; **Bolivia** are două capitale, **La Paz** și **Sucre**."
+- "Cele mai multe state sunt **republici**; unele sunt **monarhii** (Canada, Jamaica...)."
+greseli:
+- ["SUA are 50 de state independente.", "SUA e un singur stat, format din 50 de state federale."]
+- ["Groenlanda e un stat independent.", "E teritoriu autonom al Danemarcei."]
+- ["Capitala Boliviei e doar La Paz.", "Bolivia are două capitale: La Paz (administrativă) și Sucre (constituțională)."]
+- ["Mexicul e în America Centrală.", "Politic, Mexicul e în America de Nord."]
+glosar:
+- [colonie, "teritoriu stăpânit de un stat european îndepărtat"]
+- [teritoriu dependent, "teritoriu care nu e stat independent, ci depinde de un alt stat"]
+- [stat andin, "stat străbătut de Munții Anzi"]
+- [monarhie constituțională, "stat cu un rege sau o regină, dar cu puterile limitate de constituție"]
+- [republică, "stat în care șeful statului e ales, nu moștenește funcția"]
+- [stat fără ieșire la mare, "stat care nu are țărm la mare sau ocean"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Lecția 5."
+- "[Alaska Purchase](https://en.wikipedia.org/wiki/Alaska_Purchase) (Wikipedia): 1867, 7,2 milioane de dolari."
+- "[Commonwealth realm](https://en.wikipedia.org/wiki/Commonwealth_realm) (Wikipedia): monarhiile din Commonwealth; Barbados a devenit republică în 2021."
+- "[Aztec calendar](https://en.wikipedia.org/wiki/Aztec_calendar) (Wikipedia): calendarul de 365 de zile."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [america-clima.html, "Lecția anterioară: Clima și biogeografia"]
+- [america-diversitate.html, "Lecția următoare: Diversitatea umană"]
+intrebari:
+- {"id": "g5a-m1", "at": "istoric", "sec": "istoric", "t": "mcq", "q": "Care civilizație precolumbiană a trăit în America de Sud?", "o": ["incașii", "mayașii", "aztecii"], "a": 0, "e": "Incașii; mayașii și aztecii au trăit în Mexic și America Centrală."}
+- {id: "g5a-m2", at: istoric, sec: istoric, t: tf, q: "Alaska a fost cumpărată de SUA de la Rusia în 1867.", a: true, e: "Prețul a fost de 7,2 milioane de dolari."}
+- {"id": "g5a-m3", "at": "state", "sec": "state", "t": "mcq", "q": "Câte state are America Centrală?", "o": ["20", "3", "12"], "a": 0, "e": "7 continentale și 13 insulare."}
+- {id: "g5a-m4", at: state, sec: state, t: tf, q: "SUA sunt 50 de state independente.", a: false, e: "Fals: e un singur stat, cu 50 de state federale."}
+- {"id": "g5a-m5", "at": "contraste", "sec": "contraste", "t": "mcq", "q": "Care sunt singurele state americane fără ieșire la mare?", "o": ["Chile și Peru, pe coasta Pacificului", "Bolivia și Paraguay", "Uruguay și Guyana, la Atlantic"], "a": 1, "e": "Bolivia și Paraguay."}
+- {id: "g5a-m6", at: guvernare, sec: guvernare, t: tf, q: "Canada este o monarhie constituțională.", a: true, e: "Șeful statului e regele Regatului Unit, reprezentat de un guvernator general."}
+- {"id": "g5a-1", "at": "final", "sec": "istoric", "t": "mcq", "q": "Care puteri europene au colonizat mai ales America Latină?", "o": ["Marea Britanie și Franța", "Spania și Portugalia", "Olanda și Danemarca", "Rusia și Germania"], "a": 1, "e": "Spania și Portugalia au colonizat America Centrală și de Sud; britanicii și francezii au colonizat mai ales nordul."}
+- {id: "g5a-2", at: final, sec: istoric, t: num, q: "Un teritoriu de 1 500 000 km² a fost vândut cu 7 500 000 de dolari. Cât a costat un km²?", a: 5, e: "7 500 000 : 1 500 000 = 5 dolari pe km²."}
+- {"id": "g5a-3", "at": "final", "sec": "state", "t": "mcq", "q": "În ce regiune se află Cuba?", "o": ["America de Nord, continentală", "America de Sud, pe coasta Pacificului", "Antarctica, la Polul Sud", "America Centrală"], "a": 3, "e": "E o insulă mare din Antilele Mari."}
+- {id: "g5a-4", at: final, sec: state, t: tf, q: "Groenlanda este cel mai mare teritoriu autonom din lume.", a: true, e: "Aparține Danemarcei."}
+- {id: "g5a-5", at: final, sec: contraste, t: match, q: "Potrivește statul cu particularitatea lui.", pairs: [["Chile", "teritoriu foarte alungit nord–sud"], ["Bolivia", "are două capitale"], ["Saint Kitts și Nevis", "cel mai mic stat american"], ["Canada", "ieșire la trei oceane"]], e: "Particularități din manual."}
+- {"id": "g5a-6", "at": "final", "sec": "contraste", "t": "mcq", "q": "Care e cel mai întins stat american?", "o": ["Canada", "Brazilia", "Mexic", "SUA"], "a": 0, "e": "Canada, cu aproape 10 milioane km²."}
+- {id: "g5a-7", at: final, sec: contraste, t: fill, q: "Capitala administrativă a Boliviei e ___, iar cea constituțională e ___.", a: ["La Paz", "Sucre"], o: ["La Paz", "Lima", "Sucre", "Quito"], e: "La Paz e cea mai înaltă capitală din lume."}
+- {"id": "g5a-8", "at": "final", "sec": "guvernare", "t": "mcq", "q": "Ce este Puerto Rico?", "o": ["stat independent, cu moneda proprie", "colonie olandeză, în Caraibe", "teritoriu cu statut special, asociat cu SUA", "provincie a Canadei, la est"], "a": 2, "e": "Nu e independent."}

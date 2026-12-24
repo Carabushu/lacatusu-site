@@ -1,0 +1,39 @@
+<div class="lab" id="lab-am-div">
+<h3>Laborator: oamenii Americii pe hartă</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi cele două arii culturale, limbile oficiale, cele mai populate state și locurile populațiilor native. Atinge o țară ca să afli cum se numește.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Limbile arată doar limba oficială principală.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { colorat, fisa } from '../america.js';
+const BASE = colorat('b', 'dep');
+const cu = (o) => { const c = { ...BASE }; for (const k in o) o[k].forEach(i => c[i] = k); return c; };
+const ES = ['mexic', 'guatemala', 'honduras', 'el-salvador', 'nicaragua', 'costa-rica', 'panama', 'cuba', 'republica-dominicana', 'columbia', 'venezuela', 'ecuador', 'peru', 'bolivia', 'paraguay', 'chile', 'argentina', 'uruguay'];
+const EN = ['canada', 'sua', 'belize', 'jamaica', 'bahamas', 'antigua-si-barbuda', 'barbados', 'dominica', 'grenada', 'saint-kitts-si-nevis', 'saint-lucia', 'saint-vincent-si-grenadine', 'trinidad-si-tobago', 'guyana'];
+harta(document.getElementById('lab-am-div'), {
+  date: '../harti/america-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta oamenilor Americii',
+  culori: { b: ['#d9c58b', 'alt stat'], an: ['#0b4f8a', 'America Anglo-Saxonă'], lat: ['#c1121f', 'America Latină'], es: ['#c1121f', 'spaniolă'], en: ['#0b4f8a', 'engleză'], pt: ['#2e8b57', 'portugheză'], fr: ['#6a3d9a', 'franceză'], nl: ['#e08a1e', 'olandeză'], g: ['#7b4a22', 'peste 30 mil. locuitori'], dep: ['#bbb', 'teritoriu dependent', '#efe6c8'] },
+  cadre: [
+    { an: 'Două arii culturale', era: 'azi', c: cu({ an: ['canada', 'sua'], lat: [...ES, 'brazilia', 'haiti'] }),
+      text: '<b>America Anglo-Saxonă</b> (albastru): Canada și SUA. <b>America Latină</b> (roșu): Mexic, America Centrală și America de Sud, cu limbi și cultură spaniolă și portugheză. Statele mici din Caraibe, Guyana și Surinam au istorii și limbi diferite și nu sunt colorate.' },
+    { an: 'Limbile oficiale', era: 'azi', c: cu({ es: ES, en: EN, pt: ['brazilia'], fr: ['haiti'], nl: ['surinam'] }),
+      text: '<b>Spaniola</b> e limba oficială în cele mai multe state. <b>Engleza</b> în SUA, Canada și multe state insulare. <b>Portugheza</b> doar în <b>Brazilia</b>, <b>franceza</b> în Haiti, <b>olandeza</b> în Surinam.' },
+    { an: 'Cele mai populate state', era: 'azi', c: cu({ g: ['sua', 'brazilia', 'mexic', 'columbia', 'argentina', 'canada', 'peru'] }),
+      text: 'Statele cu peste 30 de milioane de locuitori: <b>SUA</b>, <b>Brazilia</b>, <b>Mexic</b>, <b>Columbia</b>, <b>Argentina</b>, <b>Canada</b>, <b>Peru</b>.' },
+    { an: 'Populațiile native', era: 'azi', c: BASE, puncte: [[-152, 66, 'Inuiți (Alaska)'], [-51, 64.2, 'Inuiți (Groenlanda)'], [-110, 36.5, 'Navajo'], [-100, 45, 'Dakota'], [-72, -13.5, 'Quechua (Peru)'], [-65, -5, 'Triburi din Amazonia']],
+      text: '<b>Inuiții</b> trăiesc în nordul extrem. <b>Amerindienii</b> (Navajo, Dakota…) în SUA și Canada; în Anzi trăiesc <b>quechua</b>, iar în Amazonia sunt zeci de triburi.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 1, q: 'Atinge singurul stat american cu limba oficială portugheza.', ok: ['brazilia'], e: 'Brazilia.' },
+    { cadru: 1, q: 'Atinge statul american cu limba oficială olandeza.', ok: ['surinam'], e: 'Surinam.' },
+    { cadru: 2, q: 'Atinge cel mai populat stat american.', ok: ['sua'], e: 'SUA, aproape 340 de milioane.' },
+    { cadru: 2, q: 'Atinge cel mai populat stat din America de Sud.', ok: ['brazilia'], e: 'Brazilia, 216 milioane.' },
+    { cadru: 0, q: 'Atinge un stat din America Anglo-Saxonă.', ok: ['canada', 'sua'], e: 'Canada și SUA.' },
+    { cadru: 0, q: 'Atinge un stat sud-american din America Latină.', ok: ['brazilia', 'argentina', 'chile', 'peru', 'columbia', 'venezuela', 'ecuador', 'bolivia', 'paraguay', 'uruguay'], e: 'Aceste state sud-americane sunt în America Latină.' },
+  ],
+});
+</script>

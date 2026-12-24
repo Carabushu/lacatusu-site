@@ -1,0 +1,41 @@
+<div class="lab" id="lab-brazilia">
+<h3>Laborator: Brazilia pe hartă</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi vecinii, relieful, apele și orașele. Atinge o regiune ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Contururile regiunilor sunt aproximative.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  tara: '<b>Brazilia</b>: capitala Brasília.', 'campia-amazonului': '<b>Câmpia Amazonului</b>, cu pădurea ecuatorială (selvas).',
+  'podisul-guyanelor': '<b>Podișul Guyanelor</b>, la nord, cu cel mai înalt vârf al țării.', 'podisul-brazilian': '<b>Podișul Brazilian</b>, la sud și est.',
+  'mato-grosso': '<b>Podișul Mato Grosso</b>, cu savană de tip campos.', caatinga: '<b>Caatinga</b>: savană uscată în nord-est.', pantanal: '<b>Pantanal</b>: mare zonă umedă, în sud-vest.',
+  'serra-do-mar': '<b>Serra do Mar</b>: lanț muntos pe litoral, în sud-est.',
+  amazon: '<b>Amazonul</b>: cel mai mare fluviu al lumii ca debit.', 'sao-francisco': '<b>São Francisco</b>, fluviu din est.', parana: '<b>Paraná</b>, fluviu din sud, cu hidrocentrala Itaipú.', tocantins: '<b>Tocantins</b>, râu mare spre Amazon.', madeira: '<b>Madeira</b>, afluent al Amazonului, peste 3 000 km.',
+};
+const RE = ['campia-amazonului', 'podisul-guyanelor', 'podisul-brazilian', 'mato-grosso', 'caatinga', 'pantanal', 'serra-do-mar'];
+const AP = ['amazon', 'sao-francisco', 'parana', 'tocantins', 'madeira'];
+const VEC = ['columbia', 'venezuela', 'guyana', 'surinam', 'peru', 'bolivia', 'paraguay', 'chile', 'argentina', 'uruguay'];
+const base = { tara: 'u' }; VEC.forEach(i => base[i] = 'v');
+const k = (cul, ids) => { const o = { ...base }; ids.forEach(i => o[i] = cul); return o; };
+harta(document.getElementById('lab-brazilia'), {
+  date: '../harti/brazilia.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Braziliei',
+  culori: { u: ['#e3d6a5', 'Brazilia'], v: ['#cfd3d6', 'state vecine'], cam: ['#7fb069', 'câmpie'], pod: ['#c99a52', 'podișuri'], mt: ['#7b4a22', 'munți'], sav: ['#e2b84a', 'savană'], ap: ['#1f6fb5', 'ape'] },
+  cadre: [
+    { an: 'Poziția', era: 'azi', c: k('u', []), puncte: [[-47.9, -15.8, 'Brasília'], [-46.6, -23.55, 'São Paulo'], [-43.2, -22.9, 'Rio']], text: 'Brazilia are granițe cu toate statele sud-americane, <b>mai puțin Chile și Ecuador</b>, și o largă deschidere la <b>Atlantic</b>.' },
+    { an: 'Relieful', era: 'azi', c: { ...k('u', []), 'campia-amazonului': 'cam', 'podisul-guyanelor': 'pod', 'podisul-brazilian': 'pod', 'mato-grosso': 'pod', 'serra-do-mar': 'mt', caatinga: 'sav', pantanal: 'cam' }, text: '<b>Câmpia Amazonului</b> (verde) e înconjurată de podișuri: <b>Guyanelor</b> (nord), <b>Brazilian</b> (sud), <b>Mato Grosso</b>. Spre est: <b>Serra do Mar</b>. În nord-est: <b>caatinga</b> (savană uscată).' },
+    { an: 'Apele', era: 'azi', c: k('ap', AP), text: '<b>Amazonul</b> cu afluenții <b>Madeira</b> și <b>Tocantins</b>, <b>São Francisco</b> în est și <b>Paraná</b> în sud: multe sunt navigabile și cu mare potențial hidroenergetic.' },
+    { an: 'Orașele', era: 'azi', c: k('u', []), puncte: [[-47.9, -15.8, 'Brasília'], [-46.6, -23.55, 'São Paulo'], [-43.2, -22.9, 'Rio'], [-43.9, -19.9, 'Belo Horizonte']], text: '<b>São Paulo</b> (cel mai mare oraș din America de Sud), <b>Rio de Janeiro</b> și <b>Belo Horizonte</b> formează megalopolisul brazilian; capitala <b>Brasília</b> e un oraș nou, din interior.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 1, q: 'Atinge cea mai mare câmpie a Braziliei.', ok: ['campia-amazonului'], e: 'Câmpia Amazonului.' },
+    { cadru: 1, q: 'Atinge podișul din nordul Braziliei, lângă Venezuela și Guyana.', ok: ['podisul-guyanelor'], e: 'Podișul Guyanelor.' },
+    { cadru: 2, q: 'Atinge cel mai mare fluviu al Braziliei.', ok: ['amazon'], e: 'Amazonul.' },
+    { cadru: 0, q: 'Atinge un vecin al Braziliei din sud.', ok: ['argentina', 'uruguay', 'paraguay'], e: 'Argentina, Uruguay sau Paraguay.' },
+    { cadru: 0, q: 'Atinge un stat sud-american care NU se învecinează cu Brazilia.', ok: ['chile'], e: 'Chile (nici Ecuador, care nu apare pe harta mărită).' },
+  ],
+});
+</script>

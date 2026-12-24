@@ -1,0 +1,42 @@
+<div class="lab" id="lab-am-hid">
+<h3>Laborator: apele Americii pe hartă</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi fluviile, oceanele spre care curg, lacurile și locurile faimoase. Atinge un fluviu sau un lac ca să afli cum se numește.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Cursurile de apă sunt îngroșate, ca să le poți atinge.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const AT = ['amazon', 'mississippi', 'missouri', 'parana', 'orinoco', 'sao-francisco', 'sf-laurentiu', 'rio-grande'];
+const PA = ['columbia', 'colorado', 'yukon'];
+const AR = ['mackenzie'];
+const LC = ['superior', 'michigan', 'huron', 'erie', 'ontario', 'titicaca', 'ursilor', 'sclavilor', 'marele-lac-sarat'];
+const RESTUL = ['uscat', 'muntii-stancosi', 'muntii-alaska', 'muntii-coastei', 'muntii-cascadelor', 'sierra-nevada', 'sierra-madre-vest', 'sierra-madre-est', 'muntii-apalasi', 'anzii', 'podisul-colorado', 'podisul-columbia', 'podisul-marelui-bazin', 'podisul-mexican', 'podisul-labrador', 'altiplano', 'podisul-guyanelor', 'podisul-brazilian', 'podisul-patagoniei', 'preriile', 'campia-mississippi', 'campia-amazonului', 'campia-orinoco', 'campia-la-plata', 'campia-chaco', 'desertul-atacama', 'desertul-sonora'];
+const NM = { amazon: 'Amazon (6 400 km, cel mai mare debit)', mississippi: 'Mississippi (cu Missouri, 5 971 km)', missouri: 'Missouri (afluent al Mississippi)', parana: 'Paraná (4 880 km)', orinoco: 'Orinoco', 'sao-francisco': 'São Francisco', 'sf-laurentiu': 'Sfântul Laurențiu (leagă Marile Lacuri de Atlantic)', 'rio-grande': 'Rio Grande', columbia: 'Columbia', colorado: 'Colorado (a săpat Marele Canion)', yukon: 'Yukon', mackenzie: 'Mackenzie (se varsă în Oceanul Arctic)', titicaca: 'Titicaca (lac tectonic, navigabil, la mare altitudine)', ursilor: 'Lacul Urșilor (glaciar)', sclavilor: 'Lacul Sclavilor (glaciar)', 'marele-lac-sarat': 'Marele Lac Sărat (sărat)' };
+const base = {};
+RESTUL.forEach(i => base[i] = 'u');
+const k = (o) => ({ ...base, ...o });
+const m = (ids, c) => Object.fromEntries(ids.map(i => [i, c]));
+harta(document.getElementById('lab-am-hid'), {
+  date: '../harti/america-fizica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta apelor Americii',
+  culori: { u: ['#ece3c4', 'uscat'], f: ['#1f6fb5', 'fluviu'], at: ['#1f6fb5', 'spre Atlantic'], pa: ['#c1121f', 'spre Pacific'], ar: ['#6a3d9a', 'spre Oceanul Arctic'], lac: ['#2aa5c4', 'lacuri'] },
+  cadre: [
+    { an: 'Marile fluvii', era: 'azi', c: k({ ...m([...AT, ...PA, ...AR], 'f') }), text: 'Cele mai mari fluvii: <b>Amazon</b>, <b>Mississippi-Missouri</b>, <b>Paraná</b>, <b>Mackenzie</b>, <b>Yukon</b>, <b>São Francisco</b>, <b>Sfântul Laurențiu</b>, <b>Rio Grande</b>, <b>Colorado</b>, <b>Orinoco</b>, <b>Columbia</b>.' },
+    { an: 'Spre ce ocean curg', era: 'azi', c: k({ ...m(AT, 'at'), ...m(PA, 'pa'), ...m(AR, 'ar') }), text: 'Multe fluvii se varsă în <b>Atlantic</b> (albastru), mai puține în <b>Pacific</b> (roșu: Columbia, Colorado, Yukon), iar <b>Mackenzie</b> în <b>Oceanul Arctic</b> (violet). Râurile din vestul Americii de Sud sunt scurte, fiindcă Anzii sunt aproape de țărm.' },
+    { an: 'Lacurile', era: 'azi', c: k({ ...m(LC, 'lac') }), puncte: [[-96, 49, 'Marile Lacuri']], text: '<b>Marile Lacuri</b> (Superior, Michigan, Huron, Erie, Ontario) sunt glaciare. <b>Titicaca</b> e în Altiplano. <b>Urșilor</b> și <b>Sclavilor</b> sunt lacuri glaciare din nordul Canadei.' },
+    { an: 'Minuni ale apelor', era: 'azi', c: k({ ...m(['colorado', 'amazon', 'sf-laurentiu', 'parana'], 'f') }),
+      puncte: [[-62.54, 5.97, 'Cascada Angel'], [-79.07, 43.08, 'Cascada Niagara'], [-112.1, 36.1, 'Marele Canion'], [-110.6, 44.4, 'Yellowstone'], [-54.59, -25.41, 'Itaipú'], [-114.74, 36.02, 'Hoover']],
+      text: '<b>Angel</b> (Venezuela, cea mai înaltă cascadă), <b>Niagara</b> (între lacurile Erie și Ontario), <b>Marele Canion</b> (săpat de Colorado), gheizerele din <b>Yellowstone</b>, hidrocentrala <b>Itaipú</b> (pe Paraná) și barajul <b>Hoover</b> (Lacul Mead).' },
+  ],
+  info: (id, i, nm) => NM[id] ? `<b>${NM[id]}</b>` : (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 0, q: 'Atinge cel mai lung fluviu american.', ok: ['amazon'], e: 'Amazonul, 6 400 km.' },
+    { cadru: 1, q: 'Atinge fluviul care se varsă în Oceanul Arctic.', ok: ['mackenzie'], e: 'Mackenzie, în nordul Canadei.' },
+    { cadru: 1, q: 'Atinge un fluviu care se varsă în Pacific.', ok: ['columbia', 'colorado', 'yukon'], e: 'Columbia, Colorado sau Yukon.' },
+    { cadru: 2, q: 'Atinge lacul navigabil aflat la cea mai mare altitudine.', ok: ['titicaca'], e: 'Titicaca, la granița Peru–Bolivia.' },
+    { cadru: 2, q: 'Atinge fluviul care leagă Marile Lacuri de Atlantic.', ok: ['sf-laurentiu'], e: 'Sfântul Laurențiu.' },
+    { cadru: 3, q: 'Atinge fluviul care a săpat Marele Canion.', ok: ['colorado'], e: 'Colorado.' },
+  ],
+});
+</script>

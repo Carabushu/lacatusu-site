@@ -1,0 +1,140 @@
+slug: america-diversitate
+titlu: "Diversitatea umană a Americii"
+eticheta: "Geografie · Unitatea 3 · Lecția 6"
+intrebare: "Ce limbă ai auzi într-o piață din Lima, din Toronto și din Port-au-Prince?"
+intro: "Afli câți oameni trăiesc în America și unde, cine erau locuitorii de dinainte de Columb, cum au venit ceilalți și cum se împarte America în arii culturale."
+durata: cam 25 de minute
+descriere: "Diversitatea umană a Americii – geografie clasa a VII-a: populație și densitate, amerindieni și inuiți, africani și imigranți, etnii, limbi, religii, America Anglo-Saxonă și America Latină."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei baloane de vorbire cu semne de întrebare, deasupra a trei nume de orașe">
+  <g fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round">
+  <path d="M30 50H170V130H90L60 160V130H30Z"/><path d="M230 120H370V200H300L270 230V200H230Z"/><path d="M30 215H170V295H90L60 325V295H30Z"/></g>
+  <g fill="#ffd166" font-size="44" font-weight="700" text-anchor="middle"><text x="100" y="105">?</text><text x="300" y="175">?</text><text x="100" y="270">?</text></g>
+  <g fill="#fff" font-size="20" font-weight="700"><text x="200" y="45">Lima</text><text x="250" y="260">Toronto</text><text x="40" y="365">Port-au-Prince</text></g>
+  </svg>
+ghiceste:
+  intrebare: "Ce parte din populația Terrei trăiește pe cele două continente americane?"
+  variante: "a) cam 5% · b) cam 25% · c) cam 13%"
+  raspuns: |
+    **c) Cam 13%.** În 2023, americanii reprezentau circa 13% din populația lumii, deși uscatul american e peste 28% din uscatul Terrei. Deci America e **puțin populată** față de întinderea ei.
+laborator_start: harta
+sectiuni:
+- id: populatie
+  titlu: "Câți oameni și unde"
+  toc: Populația
+  md: |
+    [[lab harta]]
+
+    Pe cele două continente trăiesc (2023, după manual) cam **507 milioane** de oameni în America de Nord (cu America Centrală, de unde circa 92 de milioane) și cam **440 de milioane** în America de Sud. America de Nord e mai întinsă cu peste 6 milioane km², dar populația ei e doar cu 67,5 milioane mai mare: **densitatea medie** e mică, de circa **21 loc./km²** în America de Nord, **25** în America de Sud și circa **46** în America Centrală.
+
+    Statele cu peste 30 de milioane de locuitori: **SUA** (aproape 340 mil.), **Brazilia** (216), **Mexic** (128), **Columbia** (52), **Argentina** (46), **Canada** (39), **Peru** (34). SUA are o populație de aproape **9 ori** mai numeroasă decât Canada, deși Canada e chiar puțin mai întinsă: clima rece și relieful limitează locuirea în Canada.
+
+    **Cele mai mari concentrări de oameni** sunt pe coasta **atlantică**: la sud de estuarul Sfântului Laurențiu, în regiunea Marilor Lacuri, în sud-estul Braziliei și în jurul estuarului **La Plata**. **Bilanțul natural** e mic în state dezvoltate (SUA, Canada) și mare în Mexic, America Centrală și America de Sud.
+
+    :::rezolvat Exemplu rezolvat: densitatea medie a Canadei
+    Canada are 38,78 milioane de locuitori pe 9,98 milioane km². Care e densitatea medie, rotunjită la întreg?
+    - Densitatea = populația : suprafața.
+    - 38,78 : 9,98 ≈ 3,9.
+    - Rotunjit: **4 loc./km²**.
+    :::
+
+    :::randul Rândul tău: Peru
+    Peru are 34,35 milioane de locuitori pe 1,28 milioane km². Care e densitatea medie, rotunjită la întreg?
+    raspuns: 27 | loc./km²
+    toleranta: 1
+    indiciu: Împarte populația la suprafață, ambele în milioane.
+    rezolvare: 34,35 : 1,28 ≈ 26,8, adică aproximativ **27 loc./km²**.
+    :::
+
+    [[mini]]
+- id: nativi
+  titlu: "Primii locuitori"
+  toc: Nativii
+  md: |
+    America a fost populată treptat, de la nord spre sud, prin mai multe **valuri de migrație**, începând de acum aproximativ **40 000 de ani**. În 1492, când a ajuns Columb, trăiau aici triburi cu civilizații diferite (estimările variază mult; manualul dă peste 50 de milioane de oameni).
+
+    :::cards
+    **Inuiții**: în Alaska, în Arhipelagul Arctic Canadian și în sud-vestul Groenlandei; au înfruntat condiții foarte grele timp de peste șapte milenii. Termenul „eschimoși” e considerat jignitor în Canada și Groenlanda.
+    **Amerindienii** (indienii, „nativii americani”): în Canada și SUA, peste 500 de grupuri recunoscute (Navajo, Dakota, Cherokee, Sioux, Apași). În Mexic, America Centrală și America de Sud sunt mult mai numeroși: în Amazonia sunt zeci de triburi, iar cele mai mari populații indiene sunt în **Bolivia**, **Guatemala**, **Mexic** și **Peru**.
+    :::
+
+    Multe limbi și obiceiuri indigene au **dispărut** sau sunt pe cale de dispariție (boli aduse de europeni, pierderea pământului, defrișări, asimilare). În **Peru**, **Paraguay** și **Bolivia**, unele limbi native sunt **limbi oficiale**.
+
+    [[mini]]
+- id: imigranti
+  titlu: "Africanii, imigranții și amestecul"
+  toc: Amestecul
+  md: |
+    Populația s-a diversificat odată cu **africanii** aduși de coloniști ca **sclavi** și cu **imigranții** europeni, iar spre sfârșitul secolului XIX și asiatici (chinezi, indieni, filipinezi, japonezi). Din amestecuri au apărut:
+
+    :::cards
+    **albi** · **negri** (afro-americani) · **indigeni** · **asiatici**
+    **metiși** (albi și amerindieni) · **mulatri** (albi și negri) · **zambos** (negri și amerindieni) · **cholos** (metiși și amerindieni)
+    :::
+
+    :::sci Ce știe știința azi: când au ajuns africanii
+    Manualul leagă aducerea africanilor de secolul al XVIII-lea. De fapt, primii africani înrobiți au fost aduși în Americi încă din **secolul al XVI-lea**, iar comerțul cu sclavi a atins apogeul în secolele XVII–XVIII. La test scrii ce cere manualul, dar ține minte data reală.
+    :::
+
+    Rezultatul e o mare diversitate **etnică**, **lingvistică**, **religioasă** și **culturală**: în America nu s-a creat o barieră rasială, iar amestecul a dus la toleranță și la bogăție culturală.
+
+    [[mini]]
+- id: arii
+  titlu: "Două arii culturale"
+  toc: Arii culturale
+  md: |
+    Blocul american se împarte în două **arii culturale**:
+
+    :::cards
+    **America Anglo-Saxonă**: **Canada** și **SUA**. Au adoptat limba, religia și cultura coloniștilor **britanici** și **francezi**; indigenii care au supraviețuit nu și-au impus valorile în cultura dominantă; există o importantă cultură neagră venită din Africa.
+    **America Latină**: **Mexic**, **America Centrală** și **America de Sud**. Au adoptat limba, religia și cultura coloniștilor **spanioli** și **portughezi**; statele sunt foarte **eterogene etnic**, iar moștenirea indigenă se vede în gastronomie, limbi, tradiții și folclor.
+    :::
+
+    **Limbi oficiale**: spaniola (cele mai multe state), **engleza** (SUA, Canada, multe insule), **portugheza** (doar **Brazilia**), franceza (în Haiti, parte din Canada) și olandeza (în Surinam). **Religii**: în America Latină predomină **catolicii** (Brazilia are cel mai mare număr de catolici din lume); în SUA predomină protestanții, iar în Canada sunt atât protestanți, cât și catolici. Religiile tribale sunt ale populațiilor indigene, nu ale imigranților europeni.
+
+    [[mini]]
+pe_scurt:
+- "America are circa **13%** din populația lumii; **densitatea medie** e mică (21 loc./km² în nord, 25 în sud); cele mai mari concentrări sunt pe coasta **atlantică**."
+- "Cele mai populate state: **SUA**, **Brazilia**, **Mexic**; SUA are de ~9 ori mai mulți locuitori decât **Canada**."
+- "Populația nativă: **inuiții** (nordul extrem) și **amerindienii**; multe limbi native dispar."
+- "Au urmat **africanii** (sclavi) și **imigranți** europeni și asiatici; apar **metiși**, **mulatri**, **zambos**."
+- "**America Anglo-Saxonă**: Canada și SUA; **America Latină**: Mexic, America Centrală și de Sud."
+- "Limba oficială: **spaniola** (cele mai multe), **portugheza** (Brazilia), **engleza**; în Latină predomină **catolicii**."
+greseli:
+- ["Inuiții trăiesc în Amazonia.", "Inuiții trăiesc în nordul extrem: Alaska, nordul Canadei, Groenlanda."]
+- ["Canada are mai mulți locuitori decât SUA, fiind mai mare.", "SUA are o populație de aproape 9 ori mai numeroasă; Canada are climă rece."]
+- ["În Brazilia se vorbește spaniola.", "În Brazilia limba oficială e portugheza."]
+- ["Mexicul face parte din America Anglo-Saxonă.", "Mexicul face parte din America Latină."]
+glosar:
+- [densitatea populației, "numărul mediu de locuitori pe un kilometru pătrat"]
+- [amerindieni, "populația indigenă a Americii, în afara inuiților (indieni, nativi americani)"]
+- [inuiți, "populația nativă din nordul extrem al Americii"]
+- [metiș, "persoană născută din părinți albi și amerindieni"]
+- [mulatru, "persoană născută din părinți albi și negri"]
+- [America Latină, "Mexic, America Centrală și America de Sud: state cu limbă spaniolă sau portugheză"]
+- [America Anglo-Saxonă, "Canada și SUA: state cu limbă engleză (și franceză în Canada)"]
+- [bilanț natural, "diferența dintre numărul nașterilor și al decesurilor"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Lecția 6."
+- "[Atlantic slave trade](https://www.britannica.com/topic/transatlantic-slave-trade) (Britannica): primii africani înrobiți în Americi, secolul XVI."
+- "[Indigenous peoples of the Americas](https://en.wikipedia.org/wiki/Indigenous_peoples_of_the_Americas) (Wikipedia): inuiți, amerindieni, limbi."
+- "[Latin America](https://en.wikipedia.org/wiki/Latin_America) (Wikipedia): definiția, limbile, religia."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [america-harta-politica.html, "Lecția anterioară: Harta politică"]
+- [america-orase.html, "Lecția următoare: Aglomerările urbane"]
+intrebari:
+- {"id": "g6a-m1", "at": "populatie", "sec": "populatie", "t": "mcq", "q": "Unde sunt cele mai mari concentrări de populație ale Americii?", "o": ["pe coasta atlantică", "în Alaska, în nordul extrem", "în Altiplano, la mare altitudine"], "a": 0, "e": "Pe coasta atlantică, în regiunea Marilor Lacuri, în sud-estul Braziliei și la La Plata."}
+- {id: "g6a-m2", at: populatie, sec: populatie, t: tf, q: "SUA are o populație de aproape 9 ori mai numeroasă decât Canada.", a: true, e: "340 de milioane față de 39 de milioane."}
+- {"id": "g6a-m3", "at": "nativi", "sec": "nativi", "t": "mcq", "q": "Unde trăiesc inuiții?", "o": ["în nordul extrem al Americii", "în Amazonia, în pădurea ecuatorială", "în Patagonia, în sudul îndepărtat"], "a": 0, "e": "Alaska, Arhipelagul Arctic Canadian, Groenlanda."}
+- {"id": "g6a-m4", "at": "imigranti", "sec": "imigranti", "t": "mcq", "q": "Cum se numesc oamenii născuți din părinți albi și amerindieni?", "o": ["mulatri", "metiși", "zambos"], "a": 1, "e": "Mulatrii sunt albi și negri; zambos, negri și amerindieni."}
+- {id: "g6a-m5", at: arii, sec: arii, t: tf, q: "Canada face parte din America Latină.", a: false, e: "Fals: face parte din America Anglo-Saxonă."}
+- {"id": "g6a-m6", "at": "arii", "sec": "arii", "t": "mcq", "q": "Ce limbă oficială are Brazilia?", "o": ["spaniola, ca în Mexic", "portugheza", "engleza, ca în SUA"], "a": 1, "e": "Portugheza; Brazilia e singurul stat american cu această limbă."}
+- {"id": "g6a-1", "at": "final", "sec": "populatie", "t": "mcq", "q": "De ce e densitatea medie a populației americane relativ mică?", "o": ["pentru că în America nu există orașe mari, ci doar sate izolate", "pentru că populația scade în toate statele, an de an", "pentru că nu a existat niciodată imigrație", "pentru că suprafețe mari sunt greu locuibile"], "a": 3, "e": "Mari spații sunt reci, aride, ecuatoriale sau muntoase."}
+- {id: "g6a-2", at: final, sec: populatie, t: num, q: "Un stat are 100 de milioane de locuitori pe 4 milioane km². Care e densitatea medie, în loc./km²?", a: 25, e: "100 : 4 = 25."}
+- {id: "g6a-3", at: final, sec: populatie, t: match, q: "Potrivește statul cu populația aproximativă.", pairs: [["SUA", "340 milioane"], ["Brazilia", "216 milioane"], ["Mexic", "128 milioane"], ["Canada", "39 milioane"]], e: "Cifre din 2023, după manual."}
+- {"id": "g6a-4", "at": "final", "sec": "nativi", "t": "mcq", "q": "În care state trăiesc cele mai mari populații de indieni?", "o": ["Bolivia, Guatemala, Mexic și Peru", "Canada și SUA, în nordul continentului", "Argentina și Uruguay, în sudul continentului", "Cuba și Jamaica, în Marile Antile"], "a": 0, "e": "În aceste state populația indigenă e mare."}
+- {id: "g6a-5", at: final, sec: imigranti, t: fill, q: "Africanii au fost aduși în America ca ___, iar oamenii cu părinți negri și amerindieni se numesc ___.", a: ["sclavi", "zambos"], o: ["sclavi", "mulatri", "zambos", "coloniști"], e: "Zambos: negri și amerindieni."}
+- {"id": "g6a-6", "at": "final", "sec": "arii", "t": "mcq", "q": "Care e cunoscut ca America Latină?", "o": ["doar America Centrală, de pe istm", "Canada și SUA, din nord", "Mexic, America Centrală și America de Sud", "doar America de Sud, fără Mexic"], "a": 2, "e": "Spațiul cu limbi și cultură spaniolă și portugheză."}
+- {id: "g6a-7", at: final, sec: arii, t: tf, q: "În America Latină predomină religia catolică.", a: true, e: "Brazilia are cel mai mare număr de catolici din lume."}
+- {id: "g6a-8", at: final, sec: arii, t: match, q: "Potrivește statul cu limba oficială principală.", pairs: [["Brazilia", "portugheza"], ["Argentina", "spaniola"], ["SUA", "engleza"], ["Haiti", "franceza"]], e: "În Haiti, alături de franceză se vorbește creola."}

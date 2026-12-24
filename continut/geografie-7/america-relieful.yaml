@@ -1,0 +1,171 @@
+slug: america-relieful
+titlu: "Relieful Americii. Sistemul muntos cordiliero-andin"
+eticheta: "Geografie · Unitatea 3 · Lecția 2"
+intrebare: "Cum a ajuns America să aibă cel mai lung lanț muntos de pe Glob, cu vulcani care încă erup?"
+intro: "Afli cum s-a format relieful american, ce trepte majore are, cum a modelat gheața peisajul și cum arată Cordilierii nord-americani și Anzii."
+durata: cam 30 de minute
+descriere: "Relieful Americii – geografie clasa a VII-a: plăci tectonice, vulcani, ghețari, munți, podișuri, câmpii și sistemul muntos cordiliero-andin (Cordilieri, Anzi, Aconcagua, Denali)."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Siluetă de munți cu vârfuri acoperite de zăpadă și un vulcan">
+  <path d="M0 330L60 210L95 250L150 130L205 260L250 180L300 270L340 220L400 330Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M150 130L132 165L150 158L165 172Z M60 210L48 232L62 226L75 238Z M250 180L236 208L252 202L266 214Z" fill="#fff"/>
+  <path d="M230 345L270 300L300 345Z" fill="#ffd166" stroke="#fff" stroke-width="3"/>
+  <text x="30" y="60" fill="#fff" font-size="22" font-weight="700">Munți tineri</text>
+  <text x="30" y="92" fill="#fff" font-size="22" font-weight="700">care încă se mișcă</text>
+  </svg>
+ghiceste:
+  intrebare: "În ce parte a continentelor americane se află cei mai înalți munți?"
+  variante: "a) în est, lângă Oceanul Atlantic · b) în centru, departe de ocean · c) în vest, lângă Oceanul Pacific"
+  raspuns: |
+    **c) În vest, lângă Oceanul Pacific.** Acolo, plăcile tectonice se ciocnesc, iar scoarța se încrețește în munți înalți. În est (Apalașii, de exemplu) munții sunt mult mai vechi și mai joși. Vei vedea de ce în pasul următor.
+laborator_start: harta
+sectiuni:
+- id: formare
+  titlu: "Cum s-a format relieful"
+  toc: Formarea
+  md: |
+    [[lab harta]]
+
+    Ca toate uscaturile, America s-a format din **fragmente ale unor continente vechi**: **Laurasia** (de aici vine America de Nord) și **Gondwana** (America de Sud). În jurul unor nuclee foarte vechi, numite **scuturi** (de exemplu **Scutul Canadian** în nord, **Podișul Guyanelor** și **Podișul Brazilian** în America de Sud), s-au adăugat treptat noi uscaturi, prin **cutare**, **înălțare**, **vulcanism** și **sedimentare**.
+
+    Uscatul american se sprijină pe două plăci tectonice: **Nord-Americană** și **Sud-Americană**. În vest, ele vin în contact cu plăci oceanice (Pacific, Cocos, Nazca) printr-o **subducție**: placa oceanică, mai grea, alunecă sub cea continentală. Efectele:
+
+    :::cards
+    **Lanțuri muntoase tinere**, de încrețire, de-a lungul întregului țărm vestic.
+    **Arcuri insulare**, de exemplu **Insulele Aleutine**.
+    **Vulcanism și cutremure** frecvente, în vest.
+    :::
+
+    În **est** nu sunt vulcani: acolo plăcile nu se ciocnesc, deci nu apar nici munți tineri, nici vulcani.
+
+    [[mini]]
+- id: gheata
+  titlu: "Gheața și celelalte forțe"
+  toc: Gheața
+  md: |
+    Relieful actual e rezultatul unor **agenți interni** (mișcările scoarței, vulcanii) și **externi** (apa, vântul, gheața). Acum aproximativ **două milioane de ani**, clima s-a răcit puternic și uscaturile americane s-au acoperit cu **ghețari de calotă** și **ghețari montani**. În America de Nord, gheața a coborât, pe alocuri, sub paralela de 40° latitudine nordică.
+
+    Mai există gheață și azi:
+
+    :::cards
+    **Groenlanda**: calota glaciară acoperă peste **75%** din insulă, cu grosimea medie de 1 500–1 600 m (în unele locuri peste 3 000 m).
+    **Munții înalți** (Alaska și alții, din ambele continente) au **ghețari montani**, cu circuri și văi glaciare.
+    :::
+
+    Exemple de forme de relief și cine le-a făcut: **fiordurile** din Labrador (gheața), **peșteri** lungi ca Mamut din SUA (apa din roci calcaroase), deșerturi ca **Sonora** (vântul și lipsa apei).
+
+    [[mini]]
+- id: trepte
+  titlu: "Unitățile majore de relief"
+  toc: Trepte de relief
+  md: |
+    Cele două continente au aceleași trepte de relief, dispuse **în fâșii pe direcția nord–sud**:
+
+    :::cards
+    **Munții** în vest, cele mai înalte lanțuri (Cordilierii și Anzii). În est, în America de Nord, **Munții Apalași**: vechi, erodați, cu altitudini sub 2 000 m.
+    **Podișurile** în America de Nord: **Colorado**, **Columbia**, **Marele Bazin**, **Mexican** (între munți), **Preriilor** și **Labrador** (în centru și est). În America de Sud: **Guyanelor**, **Brazilian**, **Patagoniei**.
+    **Câmpiile** cele mai întinse în America de Sud: **Amazonului** (cea mai mare de pe Glob), **Orinoco**, **La Plata**; în America de Nord **Mississippi** și **Hudson**.
+    :::
+
+    Trăsăturile generale ale reliefului american:
+    - **complexitate** și **varietate** de forme;
+    - treptele majore sunt aproape proporționale ca extindere și așezate **în lungul meridianelor**;
+    - **asimetria altitudinală**: marile înălțimi sunt concentrate pe țărmul Pacificului;
+    - **activitate seismică și vulcanică** intensă în vest.
+
+    :::sortare Ce tip de relief e?
+    cutii: Munte | Podiș | Câmpie
+    - Munții Anzi | 1 | Cel mai lung lanț muntos, în vestul Americii de Sud.
+    - Munții Stâncoși | 1 | Lanț interior al Cordilierilor nord-americani.
+    - Munții Apalași | 1 | Munți vechi, erodați, în estul Americii de Nord.
+    - Podișul Colorado | 2 | Podiș în interiorul munților din vestul SUA.
+    - Podișul Brazilian | 2 | Podiș vechi în estul Americii de Sud.
+    - Podișul Patagoniei | 2 | Podiș în sudul Americii de Sud.
+    - Podișul Columbia | 2 | Podiș între lanțurile nord-americane.
+    - Câmpia Amazonului | 3 | Cea mai mare câmpie de pe Glob.
+    - Câmpia Mississippi | 3 | Câmpie aluvionară în America de Nord.
+    - Câmpia La Plata | 3 | Câmpie în sud-estul Americii de Sud.
+    :::
+
+    [[mini]]
+- id: cordilieri
+  titlu: "Cordilierii și Anzii"
+  toc: Cordilieri și Anzi
+  md: |
+    Sistemul muntos din vestul uscatului american merge **fără întrerupere de la Alaska până în Țara de Foc**: munți **tineri**, de încrețire, cu **vulcani activi** din **Cercul de Foc al Pacificului**. Manualul îl numește cel mai lung sistem muntos al Terrei (peste 20 000 km). E format din **Cordilierii nord-americani** și **Anzii**, „sudați” prin Cordilierii Americii Centrale.
+
+    :::cards
+    **Cordilierii nord-americani**: **două lanțuri paralele**, cu podișuri și bazine între ele (1 500–2 000 m). Lanțul interior: **Munții Stâncoși** (spre sud, **Sierra Madre de Est**). Lanțul exterior: **Munții Alaska** (vârful **Denali**, 6 190 m), **Munții Coastei**, **Cascadelor**, **Sierra Nevada**, **Sierra Madre de Vest**.
+    **Anzii**: aproape **7 000 km**, cel mai lung lanț muntos din lume. Sunt mai unitari și mai înalți: **Aconcagua** (6 962 m după manual) e cea mai mare altitudine de pe uscatul american. Platourile interioare sunt înalte (peste 3 000 m): **Altiplano**.
+    :::
+
+    Vulcani de știut: **Popocatépetl** (5 426 m, Mexic), **Pico de Orizaba** (5 636 m, cel mai înalt vulcan din America de Nord), **Cotopaxi** și **Chimborazo** (Ecuador), **Pelée** (Martinica).
+
+    :::rezolvat Exemplu rezolvat: cu cât e mai înalt Aconcagua decât Denali?
+    Folosește valorile din manual: Aconcagua 6 962 m, Denali 6 190 m.
+    - Căutăm **diferența** dintre cele două altitudini.
+    - Scădem altitudinea mai mică din cea mai mare: 6 962 − 6 190.
+    - Rezultat: **772 m**.
+    :::
+
+    :::randul Rândul tău: doi vulcani
+    Pico de Orizaba are 5 636 m, iar Popocatépetl 5 426 m. Cu câți metri e mai înalt Pico de Orizaba?
+    raspuns: 210 | m
+    indiciu: Scazi altitudinea mai mică din cea mai mare.
+    rezolvare: 5 636 − 5 426 = **210 m**.
+    :::
+
+    :::sci Ce știe știința azi: cât de înalt e Aconcagua
+    Manualul dă 6 962 m. Măsurătorile GPS mai noi dau aproximativ **6 961 m**. Diferența de un metru vine din metoda de măsurare. La test folosește valoarea din manual.
+    :::
+
+    :::curios Pentru curioși: cel mai „departe” de centrul Pământului
+    **Chimborazo** (6 263 m) nu e cel mai înalt munte după altitudinea față de mare, dar vârful lui e **punctul cel mai îndepărtat de centrul Pământului**. Planeta e puțin bombată la Ecuator, iar Chimborazo e aproape chiar pe Ecuator.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Relieful american s-a format din **scuturi** vechi (Laurasia, Gondwana), apoi prin **cutare**, **vulcanism** și **sedimentare**."
+- "În vest, plăcile americane intră în **subducție** cu plăci oceanice: apar **munți tineri**, **vulcani** și **cutremure**."
+- "Gheața a modelat relieful; azi există **calote** (Groenlanda) și **ghețari montani**."
+- "Treptele: **munți** (vest), **podișuri**, **câmpii**; trăsături: **complexitate**, **varietate**, **asimetrie altitudinală**."
+- "**Cordilierii** (Denali, 6 190 m) și **Anzii** (Aconcagua) formează cel mai lung sistem muntos, cu vulcani activi."
+- "**Câmpia Amazonului** e cea mai mare câmpie de pe Glob."
+greseli:
+- ["Cei mai înalți munți americani sunt Apalașii.", "Apalașii sunt vechi și erodați; cei mai înalți munți sunt în vest (Cordilieri, Anzi)."]
+- ["Vulcanii americani sunt în est, lângă Atlantic.", "Sunt în vest, unde plăcile se ciocnesc (Cercul de Foc al Pacificului)."]
+- ["Aconcagua e în America de Nord.", "Aconcagua e în Anzi, în America de Sud."]
+- ["Denali e cea mai mare altitudine a uscatului american.", "Denali (6 190 m) e cel mai înalt din America de Nord; cel mai înalt din uscatul american e Aconcagua."]
+glosar:
+- [scut, "nucleu foarte vechi al unui continent, de unde au crescut uscaturile"]
+- [subducție, "alunecarea unei plăci oceanice sub o placă continentală"]
+- [asimetrie altitudinală, "concentrarea marilor înălțimi pe o singură parte a continentului"]
+- [calotă glaciară, "strat uriaș de gheață care acoperă o mare întindere de uscat"]
+- [fiord, "golf lung și îngust, săpat de un ghețar și invadat de mare"]
+- [Cordilierii nord-americani, "lanțurile muntoase din vestul Americii de Nord"]
+- [Anzii, "lanțul muntos din vestul Americii de Sud"]
+- [Altiplano, "podiș înalt, la peste 3 000 m, între lanțurile Anzilor"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 3, Lecția 2."
+- "[Aconcagua](https://en.wikipedia.org/wiki/Aconcagua) (Wikipedia): 6 961 m, cel mai înalt vârf din emisfera sudică și vestică."
+- "[Chimborazo](https://en.wikipedia.org/wiki/Chimborazo) (Wikipedia): punctul cel mai îndepărtat de centrul Pământului."
+- "[Denali](https://en.wikipedia.org/wiki/Denali) (Wikipedia): 6 190 m, cel mai înalt vârf din America de Nord."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [america-pozitia.html, "Lecția anterioară: Poziția geografică"]
+- [america-hidrografia.html, "Lecția următoare: Hidrografia Americii"]
+intrebari:
+- {"id": "g2a-m1", "at": "formare", "sec": "formare", "t": "mcq", "q": "Din ce continent vechi provine America de Sud?", "o": ["Gondwana", "Laurasia", "Pangeea de Nord"], "a": 0, "e": "America de Sud provine din Gondwana, America de Nord din Laurasia."}
+- {id: "g2a-m2", at: formare, sec: formare, t: tf, q: "În estul continentelor americane se află vulcani activi, la fel ca în vest.", a: false, e: "Fals: vulcanii sunt în vest, unde plăcile se ciocnesc."}
+- {"id": "g2a-m3", "at": "gheata", "sec": "gheata", "t": "mcq", "q": "Unde acoperă calota glaciară peste 75% din suprafață?", "o": ["în Groenlanda, pe cea mai mare insulă", "în Alaska, în vestul extrem al Americii de Nord", "în Patagonia, în sudul Americii de Sud"], "a": 0, "e": "Groenlanda are o calotă glaciară cu grosimi de peste 3 000 m în unele locuri."}
+- {"id": "g2a-m4", "at": "trepte", "sec": "trepte", "t": "mcq", "q": "Care este cea mai mare câmpie de pe Glob?", "o": ["Câmpia Mississippi", "Câmpia Amazonului", "Câmpia La Plata"], "a": 1, "e": "Câmpia Amazonului, în America de Sud."}
+- {"id": "g2a-m5", "at": "cordilieri", "sec": "cordilieri", "t": "mcq", "q": "Cum se numește vârful cel mai înalt din America de Nord?", "o": ["Aconcagua", "Denali", "Chimborazo"], "a": 1, "e": "Denali (McKinley), 6 190 m, în Munții Alaska."}
+- {id: "g2a-m6", at: cordilieri, sec: cordilieri, t: tf, q: "Anzii sunt un lanț muntos tânăr, cu vulcani activi.", a: true, e: "Fac parte din Cercul de Foc al Pacificului."}
+- {"id": "g2a-1", "at": "final", "sec": "formare", "t": "mcq", "q": "Ce se întâmplă în vestul Americii, unde plăcile oceanice alunecă sub plăcile continentale?", "o": ["apar câmpii aluvionare întinse, la nivelul mării", "se formează ghețari de calotă, ca la poli", "dispar munții, erodați de vânturile oceanului", "apar munți tineri, vulcani și cutremure"], "a": 3, "e": "Acest proces se numește subducție."}
+- {id: "g2a-2", at: final, sec: trepte, t: match, q: "Potrivește unitatea de relief cu continentul.", pairs: [["Câmpia Amazonului", "America de Sud"], ["Podișul Columbia", "America de Nord"], ["Podișul Patagoniei", "America de Sud"], ["Munții Apalași", "America de Nord"]], e: "Exact cerința din manual: de recunoscut continentul fiecărei unități."}
+- {id: "g2a-3", at: final, sec: trepte, t: tf, q: "Asimetria altitudinală înseamnă că marile înălțimi sunt concentrate pe țărmul Pacificului.", a: true, e: "Așa sunt Cordilierii și Anzii."}
+- {"id": "g2a-4", "at": "final", "sec": "trepte", "t": "mcq", "q": "Ce sunt Munții Apalași?", "o": ["munți vechi și erodați din estul Americii de Nord", "munți tineri și înalți, cu multe vulcani activi", "un podiș vulcanic din interiorul cordilierilor", "un arc insular format de vulcani din Pacific"], "a": 0, "e": "Au sub 2 000 m și n-au vulcani."}
+- {"id": "g2a-5", "at": "final", "sec": "cordilieri", "t": "mcq", "q": "Cum se numește podișul înalt dintre lanțurile Anzilor, la peste 3 000 m?", "o": ["Colorado", "Labrador", "Altiplano", "Preriilor"], "a": 2, "e": "Altiplano, în America de Sud."}
+- {id: "g2a-6", at: final, sec: cordilieri, t: fill, q: "Cel mai înalt vârf al uscatului american, ___, se află în ___.", a: ["Aconcagua", "Anzi"], o: ["Aconcagua", "Denali", "Anzi", "Munții Stâncoși"], e: "Aconcagua are cam 6 960 m; Denali e cel mai înalt din America de Nord."}
+- {"id": "g2a-7", "at": "final", "sec": "gheata", "t": "mcq", "q": "Cum s-au format fiordurile din Labrador?", "o": ["prin vulcanism", "prin erodarea de către vânt", "prin acțiunea ghețarilor", "prin cutremure"], "a": 2, "e": "Ghețarii au săpat văi pe care apoi marea le-a umplut."}
+- {id: "g2a-8", at: final, sec: cordilieri, t: num, q: "Un vulcan are 5 636 m, iar altul 5 426 m. Cu câți metri e mai înalt primul?", a: 210, e: "5 636 − 5 426 = 210 m."}
