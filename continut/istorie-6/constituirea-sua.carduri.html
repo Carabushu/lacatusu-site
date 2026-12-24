@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: nașterea Statelor Unite</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="mf"><b>Mayflower Compact</b><span class="hj">1620</span></button><button type="button" class="chip" data-k="13"><b>Cele 13 colonii</b><span class="hj">coasta de est</span></button><button type="button" class="chip" data-k="pc"><b>Partida de ceai</b><span class="hj">Boston, 1773</span></button><button type="button" class="chip" data-k="cc"><b>Congresul continental</b><span class="hj">Philadelphia, 1774</span></button><button type="button" class="chip" data-k="lx"><b>Lexington</b><span class="hj">1775</span></button><button type="button" class="chip" data-k="di"><b>Declarația de Independență</b><span class="hj">4 iulie 1776</span></button><button type="button" class="chip" data-k="sa"><b>Saratoga</b><span class="hj">1777</span></button><button type="button" class="chip" data-k="yo"><b>Yorktown</b><span class="hj">1781</span></button><button type="button" class="chip" data-k="co"><b>Constituția</b><span class="hj">1787</span></button><button type="button" class="chip" data-k="wa"><b>George Washington</b><span class="hj">primul președinte</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din istoria SUA, 1620–1789.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"mf": ["Mayflower Compact", "Document semnat pe nava Mayflower, cu principii de guvernare."], "13": ["Cele 13 colonii", "Colonii britanice din America de Nord."], "pc": ["Partida de ceai", "Oameni deghizați în indieni au aruncat în mare încărcătura a trei nave."], "cc": ["Congresul continental", "Primul congres al coloniilor; a cerut respectarea drepturilor."], "lx": ["Lexington", "Prima confruntare cu britanicii."], "di": ["Declarația de Independență", "Redactată în mare parte de Thomas Jefferson."], "sa": ["Saratoga", "Victorie americană."], "yo": ["Yorktown", "Succes militar care a dus la recunoașterea independenței."], "co": ["Constituția", "Republică federală, cu separarea puterilor."], "wa": ["George Washington", "Comandantul american, apoi primul președinte al SUA."]}, Q0 = [{"p": "Atinge documentul redactat în mare parte de <b>Jefferson</b>.", "k": ["di"], "e": "Declarația de Independență."}, {"p": "Atinge protestul în care s-a aruncat în mare <b>ceai</b>.", "k": ["pc"], "e": "Partida de ceai de la Boston, 1773."}, {"p": "Atinge succesul care a dus la <b>recunoașterea independenței</b>.", "k": ["yo"], "e": "Yorktown, 1781."}, {"p": "Atinge documentul din <b>1787</b>.", "k": ["co"], "e": "Constituția SUA."}, {"p": "Atinge primul <b>președinte</b>.", "k": ["wa"], "e": "George Washington."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

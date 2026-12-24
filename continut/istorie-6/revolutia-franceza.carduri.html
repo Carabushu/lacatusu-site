@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: Revoluția franceză</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="sg"><b>Stările Generale</b><span class="hj">mai 1789</span></button><button type="button" class="chip" data-k="s3"><b>Starea a III-a</b><span class="hj">98%</span></button><button type="button" class="chip" data-k="bas"><b>Bastilia</b><span class="hj">14 iulie 1789</span></button><button type="button" class="chip" data-k="dec"><b>Declarația drepturilor</b><span class="hj">26 august 1789</span></button><button type="button" class="chip" data-k="con"><b>Constituția</b><span class="hj">1791</span></button><button type="button" class="chip" data-k="rep"><b>Republica</b><span class="hj">21 sept. 1792</span></button><button type="button" class="chip" data-k="gi"><b>Girondinii</b><span class="hj">1792–1793</span></button><button type="button" class="chip" data-k="ja"><b>Iacobinii</b><span class="hj">1793–1794</span></button><button type="button" class="chip" data-k="te"><b>Teroarea</b><span class="hj">ghilotină</span></button><button type="button" class="chip" data-k="th"><b>Thermidorienii</b><span class="hj">1794–1795</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din evenimentele anilor 1789–1795.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"sg": ["Stările Generale", "Adunare convocată de rege, după 175 de ani, ca să ceară taxe de la nobili."], "s3": ["Starea a III-a", "Burghezi, țărani și restul; plătea taxele și nu avea privilegii."], "bas": ["Bastilia", "Fortăreață-închisoare, simbol al absolutismului; luată cu asalt de parizieni."], "dec": ["Declarația drepturilor", "Documentul în 17 articole despre drepturile omului și ale cetățeanului."], "con": ["Constituția", "Franța devine monarhie constituțională."], "rep": ["Republica", "Monarhia e abolită."], "gi": ["Girondinii", "Burghezi; l-au arestat și executat pe rege."], "ja": ["Iacobinii", "Conduși de Robespierre; au introdus Teroarea și au abolit sclavia."], "te": ["Teroarea", "Regim al terorii, împotriva adversarilor revoluției."], "th": ["Thermidorienii", "Regimul noilor îmbogățiți, care a restabilit ordinea."]}, Q0 = [{"p": "Atinge simbolul absolutismului <b>cucerit de parizieni</b>.", "k": ["bas"], "e": "Bastilia, 14 iulie 1789."}, {"p": "Atinge grupul condus de <b>Robespierre</b>.", "k": ["ja"], "e": "Iacobinii."}, {"p": "Atinge adunarea convocată de rege în <b>mai 1789</b>.", "k": ["sg"], "e": "Stările Generale."}, {"p": "Atinge cei care l-au <b>executat pe rege</b>.", "k": ["gi"], "e": "Girondinii."}, {"p": "Atinge anul în care Franța devine <b>monarhie constituțională</b>.", "k": ["con"], "e": "1791."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

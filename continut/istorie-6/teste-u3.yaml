@@ -1,0 +1,764 @@
+unitate: 3
+timp: 30
+nr_teste: 10
+intrebari:
+- id: rh63-a01
+  t: mcq
+  lectie: revolutia-glorioasa
+  sec: drepturi
+  q: Ce instituție aproba impozitele în Anglia, potrivit Petiției Dreptului (1628)?
+  o:
+  - Biserica Anglicană
+  - Armata regală
+  - Consiliul orașului
+  - Parlamentul
+  a: 3
+  e: Taxele și impozitele se aprobau numai de Parlament.
+- id: rh63-a02
+  t: mcq
+  lectie: revolutia-glorioasa
+  sec: razboi
+  q: Ce dinastie conducea Anglia la începutul secolului al XVII-lea?
+  o:
+  - Stuart
+  - Tudor
+  - Orania
+  - Habsburg
+  a: 0
+  e: Carol I era din dinastia Stuart.
+- id: rh63-a03
+  t: mcq
+  lectie: revolutia-glorioasa
+  sec: razboi
+  q: Cine a condus armata Parlamentului în războiul civil englez?
+  o:
+  - Carol I Stuart
+  - Wilhelm de Orania
+  - Oliver Cromwell
+  - Iacob al II-lea
+  a: 2
+  e: Oliver Cromwell a condus armata Parlamentului.
+- id: rh63-a04
+  t: mcq
+  lectie: revolutia-glorioasa
+  sec: razboi
+  q: Ce a fost Protectoratul din 1653?
+  o:
+  - o republică condusă de un parlament ales
+  - o dictatură militară a lui Cromwell
+  - o monarhie condusă de Carol al II-lea
+  - o alianță cu Olanda
+  a: 1
+  e: Cromwell conducea sprijinit de armată, cu titlul de Lord Protector.
+- id: rh63-a05
+  t: mcq
+  lectie: revolutia-glorioasa
+  sec: glorioasa
+  q: Cum se numește forma de guvernământ apărută în Anglia în 1689?
+  o:
+  - monarhie absolută
+  - republică federală
+  - dictatură militară
+  - monarhie constituțională
+  a: 3
+  e: Regele guverna respectând legea.
+- id: rh63-a06
+  t: mcq
+  lectie: revolutia-glorioasa
+  sec: glorioasa
+  q: Pe cine a adus Parlamentul pe tron în locul lui Iacob al II-lea?
+  o:
+  - Wilhelm de Orania
+  - Carol al II-lea
+  - Oliver Cromwell
+  - Henric al VIII-lea
+  a: 0
+  e: Wilhelm era conducătorul Olandei și ginerele lui Iacob.
+- id: rh63-a07
+  t: mcq
+  lectie: iluminismul
+  sec: ratiune
+  q: Ce a studiat Isaac Newton în Principia?
+  o:
+  - drepturile naturale
+  - separarea puterilor
+  - mișcarea corpurilor
+  - contractul social
+  a: 2
+  e: A formulat ideea unui univers bazat pe legi naturale.
+- id: rh63-a08
+  t: mcq
+  lectie: iluminismul
+  sec: ganditori
+  q: Cine a explicat separarea puterilor în Spiritul legilor?
+  o:
+  - Voltaire
+  - Montesquieu
+  - Rousseau
+  - Locke
+  a: 1
+  e: Montesquieu a susținut separarea celor trei puteri.
+- id: rh63-a09
+  t: mcq
+  lectie: iluminismul
+  sec: ganditori
+  q: Cine e considerat „părintele liberalismului”?
+  o:
+  - Voltaire
+  - Diderot
+  - Frederic al II-lea
+  - John Locke
+  a: 3
+  e: Locke a vorbit despre drepturile naturale.
+- id: rh63-a10
+  t: mcq
+  lectie: iluminismul
+  sec: monarhi
+  q: Care dintre ei a fost un monarh influențat de Iluminism?
+  o:
+  - Frederic al II-lea al Prusiei
+  - Ludovic al XIV-lea al Franței
+  - Filip al II-lea al Spaniei
+  - Soliman Magnificul
+  a: 0
+  e: Frederic al II-lea a fost numit „regele filosof”.
+- id: rh63-a11
+  t: mcq
+  lectie: montesquieu-rousseau-voltaire
+  sec: rousseau
+  q: Care e opera lui Rousseau despre educație?
+  o:
+  - Candide
+  - Spiritul legilor
+  - Émile
+  - Scrisori persane
+  a: 2
+  e: Émile sau Despre educație e un manual de pedagogie.
+- id: rh63-a12
+  t: mcq
+  lectie: montesquieu-rousseau-voltaire
+  sec: voltaire
+  q: Care e numele real al lui Voltaire?
+  o:
+  - Charles de Secondat
+  - François-Marie Arouet
+  - Jean-Jacques Rousseau
+  - Denis Diderot
+  a: 1
+  e: Voltaire e un nume ales.
+- id: rh63-a13
+  t: mcq
+  lectie: opinia-publica
+  sec: locuri
+  q: Unde organizau femeile întâlnirile de lectură din secolul al XVIII-lea?
+  o:
+  - în cafenele
+  - în cluburi politice
+  - în cazărmi
+  - în saloane, acasă
+  a: 3
+  e: Femeile au rămas în sfera domestică a locuințelor.
+- id: rh63-a14
+  t: mcq
+  lectie: opinia-publica
+  sec: locuri
+  q: Cum a fost numită presa scrisă?
+  o:
+  - a patra putere în stat
+  - prima putere în stat
+  - a doua putere în stat
+  - puterea regelui
+  a: 0
+  e: Presa a avut un rol important în formarea opiniei publice.
+- id: rh63-a15
+  t: mcq
+  lectie: constituirea-sua
+  sec: colonii
+  q: Care era sloganul coloniștilor americani?
+  o:
+  - Libertate, egalitate, fraternitate
+  - Statul sunt eu
+  - Nicio taxă fără reprezentare
+  - Totul pentru națiune
+  a: 2
+  e: Voiau reprezentanți în Parlamentul de la Londra.
+- id: rh63-a16
+  t: mcq
+  lectie: constituirea-sua
+  sec: independenta
+  q: Ce succes militar a dus la recunoașterea independenței SUA?
+  o:
+  - Lexington
+  - Yorktown
+  - Waterloo
+  - Valmy
+  a: 1
+  e: Yorktown, 1781, cu sprijin francez.
+- id: rh63-a17
+  t: mcq
+  lectie: constituirea-sua
+  sec: constitutia
+  q: Ce formă de guvernământ au stabilit SUA prin Constituția din 1787?
+  o:
+  - monarhie constituțională
+  - monarhie absolută
+  - protectorat
+  - republică federală
+  a: 3
+  e: Puterea e împărțită între guvernul federal și cele locale.
+- id: rh63-a18
+  t: mcq
+  lectie: revolutia-franceza
+  sec: regim
+  q: Care stare plătea taxele în Franța Vechiului Regim?
+  o:
+  - Starea a III-a
+  - clerul
+  - nobilimea
+  - regele
+  a: 0
+  e: Starea a III-a era singura plătitoare de taxe.
+- id: rh63-a19
+  t: mcq
+  lectie: revolutia-franceza
+  sec: revolutia
+  q: Ce monument a fost luat cu asalt la 14 iulie 1789?
+  o:
+  - Versailles
+  - Notre-Dame
+  - Bastilia
+  - Luvru
+  a: 2
+  e: Bastilia era un simbol al absolutismului.
+- id: rh63-a20
+  t: mcq
+  lectie: revolutia-franceza
+  sec: republica
+  q: Cine a condus iacobinii și a introdus Teroarea?
+  o:
+  - Ludovic al XVI-lea
+  - Maximilien Robespierre
+  - Napoleon Bonaparte
+  - Lafayette
+  a: 1
+  e: Robespierre a condus Convenția iacobină.
+- id: rh63-a21
+  t: mcq
+  lectie: declaratia-drepturilor-omului
+  sec: document
+  q: Câte articole are Declarația drepturilor omului din 1789?
+  o:
+  - '7'
+  - '27'
+  - '70'
+  - '17'
+  a: 3
+  e: Este o sinteză în 17 articole.
+- id: rh63-a22
+  t: mcq
+  lectie: declaratia-drepturilor-omului
+  sec: femei
+  q: Cine a redactat în 1791 o Declarație a drepturilor femeii?
+  o:
+  - Olympe de Gouges
+  - Maria Antoaneta
+  - Madame Pompadour
+  - Madame de Staël
+  a: 0
+  e: Olympe de Gouges a cerut egalitatea femeilor.
+- id: rh63-a23
+  t: mcq
+  lectie: napoleon
+  sec: ascensiune
+  q: În ce an a fost Napoleon încoronat împărat?
+  o:
+  - '1799'
+  - '1815'
+  - '1804'
+  - '1789'
+  a: 2
+  e: În 1804 a început Imperiul.
+- id: rh63-a24
+  t: mcq
+  lectie: napoleon
+  sec: razboaie
+  q: Ce bătălie e numită Bătălia Națiunilor?
+  o:
+  - Austerlitz
+  - Leipzig
+  - Waterloo
+  - Trafalgar
+  a: 1
+  e: Leipzig, 1813.
+- id: rh63-a25
+  t: mcq
+  lectie: napoleon
+  sec: reforme
+  q: Ce a înființat Napoleon în domeniul economiei?
+  o:
+  - bacalaureatul
+  - Codul civil
+  - Parlamentul
+  - Banca Franței
+  a: 3
+  e: A înființat și Camerele de Comerț.
+- id: rh63-a26
+  t: mcq
+  lectie: revolutia-industriala
+  sec: energie
+  q: Cine a perfecționat motorul cu abur în 1769?
+  o:
+  - James Watt
+  - Robert Fulton
+  - George Stephenson
+  - Samuel Morse
+  a: 0
+  e: Motorul cu abur a stat la baza revoluției industriale.
+- id: rh63-a27
+  t: mcq
+  lectie: revolutia-industriala
+  sec: inventii
+  q: Cine a construit în 1807 vaporul cu aburi?
+  o:
+  - James Hargreaves
+  - James Watt
+  - Robert Fulton
+  - Samuel Morse
+  a: 2
+  e: Fulton era mecanic american.
+- id: rh63-b01
+  t: tf
+  lectie: revolutia-glorioasa
+  sec: drepturi
+  q: Magna Charta a fost scrisă în secolul al XIII-lea.
+  a: true
+  e: A fost semnată în 1215.
+- id: rh63-b02
+  t: tf
+  lectie: revolutia-glorioasa
+  sec: razboi
+  q: Războiul civil englez a fost câștigat de armata regelui.
+  a: false
+  e: 'Fals: l-a câștigat armata Parlamentului.'
+- id: rh63-b03
+  t: tf
+  lectie: revolutia-glorioasa
+  sec: razboi
+  q: Republica a fost proclamată în Anglia în 1649.
+  a: true
+  e: După execuția lui Carol I.
+- id: rh63-b04
+  t: tf
+  lectie: revolutia-glorioasa
+  sec: glorioasa
+  q: Revoluția glorioasă a fost un război sângeros.
+  a: false
+  e: 'Fals: a fost o schimbare de domnie fără vărsare de sânge.'
+- id: rh63-b05
+  t: tf
+  lectie: iluminismul
+  sec: ratiune
+  q: Iluminiștii aveau încredere în rațiune.
+  a: true
+  e: Voiau să „lumineze” lumea prin știință și cunoaștere.
+- id: rh63-b06
+  t: tf
+  lectie: iluminismul
+  sec: ganditori
+  q: Ideea contractului social îi aparține lui Montesquieu.
+  a: false
+  e: 'Fals: îi aparține lui Rousseau.'
+- id: rh63-b07
+  t: tf
+  lectie: montesquieu-rousseau-voltaire
+  sec: montesquieu
+  q: Spiritul legilor a fost scris de Montesquieu.
+  a: true
+  e: Acolo explică separarea puterilor.
+- id: rh63-b08
+  t: tf
+  lectie: montesquieu-rousseau-voltaire
+  sec: rousseau
+  q: Rousseau era de naționalitate franceză.
+  a: false
+  e: 'Fals: Rousseau era elvețian.'
+- id: rh63-b09
+  t: tf
+  lectie: opinia-publica
+  sec: opinie
+  q: Opinia publică e părerea comunității într-o anumită chestiune.
+  a: true
+  e: Așa e definită în manual.
+- id: rh63-b10
+  t: tf
+  lectie: opinia-publica
+  sec: cenzura
+  q: Cenzura înseamnă răspândirea liberă a informațiilor.
+  a: false
+  e: 'Fals: cenzura oprește răspândirea informației.'
+- id: rh63-b11
+  t: tf
+  lectie: constituirea-sua
+  sec: colonii
+  q: Partida de ceai de la Boston a avut loc în 1773.
+  a: true
+  e: A fost un protest împotriva măsurilor britanice privind ceaiul.
+- id: rh63-b12
+  t: tf
+  lectie: constituirea-sua
+  sec: independenta
+  q: Declarația de Independență a SUA a fost adoptată la 14 iulie.
+  a: false
+  e: 'Fals: la 4 iulie 1776.'
+- id: rh63-b13
+  t: tf
+  lectie: constituirea-sua
+  sec: constitutia
+  q: George Washington a fost primul președinte al SUA.
+  a: true
+  e: A fost comandantul forțelor americane.
+- id: rh63-b14
+  t: tf
+  lectie: revolutia-franceza
+  sec: regim
+  q: Starea a III-a reprezenta aproximativ 98% din populația Franței.
+  a: true
+  e: Dar votul ei conta cât al celorlalte stări.
+- id: rh63-b15
+  t: tf
+  lectie: revolutia-franceza
+  sec: republica
+  q: Girondinii au introdus Teroarea.
+  a: false
+  e: 'Fals: Teroarea a fost introdusă de iacobini.'
+- id: rh63-b16
+  t: tf
+  lectie: declaratia-drepturilor-omului
+  sec: document
+  q: Declarația drepturilor omului a fost adoptată la 26 august 1789.
+  a: true
+  e: A devenit preambulul Constituției din 1791.
+- id: rh63-b17
+  t: tf
+  lectie: declaratia-drepturilor-omului
+  sec: femei
+  q: Declarația din 1789 a recunoscut femeilor aceleași drepturi ca bărbaților.
+  a: false
+  e: 'Fals: femeile au rămas excluse.'
+- id: rh63-b18
+  t: tf
+  lectie: napoleon
+  sec: ascensiune
+  q: Napoleon a instituit Consulatul în 1799.
+  a: true
+  e: Prin lovitură de stat.
+- id: rh63-b19
+  t: tf
+  lectie: napoleon
+  sec: razboaie
+  q: La Austerlitz, Napoleon a fost învins.
+  a: false
+  e: 'Fals: a învins armatele rusă și austriacă.'
+- id: rh63-b20
+  t: tf
+  lectie: napoleon
+  sec: reforme
+  q: Napoleon a introdus examenul de bacalaureat.
+  a: true
+  e: A reorganizat învățământul și a înființat licee.
+- id: rh63-b21
+  t: tf
+  lectie: revolutia-industriala
+  sec: energie
+  q: Revoluția industrială a început în Anglia.
+  a: true
+  e: La sfârșitul secolului al XVIII-lea.
+- id: rh63-b22
+  t: tf
+  lectie: revolutia-industriala
+  sec: inventii
+  q: Locomotiva e legată de numele lui Robert Fulton.
+  a: false
+  e: 'Fals: Fulton a construit vaporul; locomotiva e legată de Stephenson.'
+- id: rh63-b23
+  t: tf
+  lectie: revolutia-industriala
+  sec: societate
+  q: Muncitorii s-au grupat în sindicate ca să-și apere drepturile.
+  a: true
+  e: Au organizat și greve.
+- id: rh63-c01
+  t: fill
+  lectie: revolutia-glorioasa
+  sec: glorioasa
+  q: Anglia a devenit prima monarhie ___ din Europa, iar Camera Comunelor era aleasă prin vot ___.
+  o:
+  - constituțională
+  - cenzitar
+  - absolută
+  - universal
+  a:
+  - constituțională
+  - cenzitar
+  e: Monarhie constituțională; vot cenzitar.
+- id: rh63-c02
+  t: fill
+  lectie: iluminismul
+  sec: ganditori
+  q: Separarea puterilor a fost explicată de ___, iar Enciclopedia a fost coordonată de Diderot și ___.
+  o:
+  - Montesquieu
+  - d’Alembert
+  - Voltaire
+  - Rousseau
+  a:
+  - Montesquieu
+  - d’Alembert
+  e: Montesquieu; d’Alembert.
+- id: rh63-c03
+  t: fill
+  lectie: montesquieu-rousseau-voltaire
+  sec: voltaire
+  q: Voltaire a scris ___, iar Rousseau a scris Despre ___ social.
+  o:
+  - Candide
+  - contractul
+  - Émile
+  - legile
+  a:
+  - Candide
+  - contractul
+  e: Candide; contractul social.
+- id: rh63-c04
+  t: fill
+  lectie: opinia-publica
+  sec: locuri
+  q: Presa scrisă a fost numită a ___ putere în stat; romanul ___ Crusoe e al lui Defoe.
+  o:
+  - patra
+  - Robinson
+  - treia
+  - Gulliver
+  a:
+  - patra
+  - Robinson
+  e: A patra putere; Robinson Crusoe.
+- id: rh63-c05
+  t: fill
+  lectie: constituirea-sua
+  sec: independenta
+  q: Declarația de Independență a fost redactată în mare parte de ___, iar războiul s-a încheiat la ___.
+  o:
+  - Thomas Jefferson
+  - Yorktown
+  - George Washington
+  - Saratoga
+  a:
+  - Thomas Jefferson
+  - Yorktown
+  e: Jefferson; Yorktown.
+- id: rh63-c06
+  t: fill
+  lectie: revolutia-franceza
+  sec: revolutia
+  q: Deviza revoluției franceze era „Liberté, ___, fraternité”, iar Republica a fost proclamată în ___.
+  o:
+  - égalité
+  - '1792'
+  - autorité
+  - '1789'
+  a:
+  - égalité
+  - '1792'
+  e: Égalité; 1792.
+- id: rh63-c07
+  t: fill
+  lectie: napoleon
+  sec: razboaie
+  q: Napoleon a fost înfrânt definitiv la ___, în anul ___.
+  o:
+  - Waterloo
+  - '1815'
+  - Leipzig
+  - '1813'
+  a:
+  - Waterloo
+  - '1815'
+  e: Waterloo; 1815.
+- id: rh63-d01
+  t: match
+  lectie: revolutia-glorioasa
+  sec: razboi
+  q: Potrivește anul cu evenimentul.
+  pairs:
+  - - '1642'
+    - începutul războiului civil
+  - - '1649'
+    - Republica
+  - - '1660'
+    - Restaurația
+  - - '1688'
+    - Revoluția glorioasă
+  e: Etapele revoluției engleze.
+- id: rh63-d02
+  t: match
+  lectie: iluminismul
+  sec: ganditori
+  q: Potrivește gânditorul cu ideea.
+  pairs:
+  - - Locke
+    - drepturi naturale
+  - - Voltaire
+    - toleranță
+  - - Montesquieu
+    - separarea puterilor
+  - - Rousseau
+    - contract social
+  e: Ideea fiecărui gânditor.
+- id: rh63-d03
+  t: match
+  lectie: opinia-publica
+  sec: locuri
+  q: Potrivește opera cu autorul.
+  pairs:
+  - - Robinson Crusoe
+    - Daniel Defoe
+  - - Călătoriile lui Gulliver
+    - Jonathan Swift
+  - - Candide
+    - Voltaire
+  - - Spiritul legilor
+    - Montesquieu
+  e: Fiecare operă are un autor.
+- id: rh63-d04
+  t: match
+  lectie: constituirea-sua
+  sec: independenta
+  q: Potrivește personalitatea cu rolul ei.
+  pairs:
+  - - George Washington
+    - primul președinte
+  - - Thomas Jefferson
+    - autorul Declarației de Independență
+  - - Benjamin Franklin
+    - a obținut sprijin în Europa
+  e: Rolul fiecărei personalități.
+- id: rh63-d05
+  t: match
+  lectie: revolutia-franceza
+  sec: revolutia
+  q: Potrivește data cu evenimentul.
+  pairs:
+  - - 14 iulie 1789
+    - căderea Bastiliei
+  - - 26 august 1789
+    - Declarația drepturilor omului
+  - - '1791'
+    - monarhie constituțională
+  - - 21 septembrie 1792
+    - Republica
+  e: Cronologia revoluției.
+- id: rh63-d06
+  t: match
+  lectie: napoleon
+  sec: razboaie
+  q: Potrivește bătălia cu anul.
+  pairs:
+  - - Austerlitz
+    - '1805'
+  - - Trafalgar
+    - bătălie navală, 1805
+  - - Leipzig
+    - '1813'
+  - - Waterloo
+    - '1815'
+  e: Bătăliile epocii napoleoniene.
+- id: rh63-d07
+  t: match
+  lectie: revolutia-industriala
+  sec: inventii
+  q: Potrivește inventatorul cu invenția.
+  pairs:
+  - - James Watt
+    - motorul cu abur
+  - - James Hargreaves
+    - mașina de tors
+  - - Robert Fulton
+    - vaporul cu aburi
+  - - George Stephenson
+    - locomotiva
+  e: Fiecare inventator are invenția lui.
+- id: rh63-e01
+  t: num
+  aplicatie: true
+  lectie: revolutia-glorioasa
+  sec: razboi
+  q: Războiul civil englez a început în 1642 și s-a încheiat în 1649. Câți ani a durat?
+  a: 7
+  e: 1649 − 1642 = 7 ani.
+- id: rh63-e02
+  t: num
+  aplicatie: true
+  lectie: iluminismul
+  sec: ganditori
+  q: Enciclopedia a apărut între 1751 și 1772. Câți ani a durat lucrul la ea?
+  a: 21
+  e: 1772 − 1751 = 21 de ani.
+- id: rh63-e03
+  t: num
+  aplicatie: true
+  lectie: constituirea-sua
+  sec: independenta
+  q: Declarația de Independență e din 1776, iar Yorktown din 1781. Câți ani au trecut?
+  a: 5
+  e: 1781 − 1776 = 5 ani.
+- id: rh63-e04
+  t: num
+  aplicatie: true
+  lectie: revolutia-franceza
+  sec: revolutia
+  q: Stările Generale nu se întruniseră de 175 de ani, în 1789. În ce an s-au întrunit ultima dată?
+  a: 1614
+  e: 1789 − 175 = 1614.
+- id: rh63-e05
+  t: mcq
+  aplicatie: true
+  lectie: napoleon
+  sec: ascensiune
+  q: 'Despre un regim se spune: „1804–1814, în fruntea statului e un împărat al francezilor”. Ce regim e?'
+  o:
+  - Consulatul
+  - Directoratul
+  - Imperiul
+  - Republica girondină
+  a: 2
+  e: Imperiul napoleonian a durat între 1804 și 1814.
+- id: rh63-e06
+  t: fill
+  aplicatie: true
+  lectie: revolutia-industriala
+  sec: societate
+  q: Mașinile aparțin unor întreprinzători privați, deci societatea e ___, iar muncitorii și-au apărat drepturile prin ___.
+  o:
+  - capitalistă
+  - sindicate
+  - feudală
+  - colonii
+  a:
+  - capitalistă
+  - sindicate
+  e: Societate capitalistă; sindicate.
+- id: rh63-e07
+  t: match
+  aplicatie: true
+  lectie: declaratia-drepturilor-omului
+  sec: articole
+  q: Asociază articolul cu dreptul apărat.
+  pairs:
+  - - Art. 1
+    - egalitate în drepturi
+  - - Art. 9
+    - presupunerea de nevinovăție
+  - - Art. 11
+    - libertatea de exprimare
+  e: Articolele din Declarația din 1789.

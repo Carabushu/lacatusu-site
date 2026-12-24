@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: Anglia secolului al XVII-lea</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="mc"><b>Magna Charta</b><span class="hj">1215</span></button><button type="button" class="chip" data-k="pd"><b>Petiția Dreptului</b><span class="hj">1628</span></button><button type="button" class="chip" data-k="c1"><b>Carol I Stuart</b><span class="hj">1625–1649</span></button><button type="button" class="chip" data-k="cr"><b>Oliver Cromwell</b><span class="hj">Protector</span></button><button type="button" class="chip" data-k="rep"><b>Republica</b><span class="hj">1649</span></button><button type="button" class="chip" data-k="res"><b>Restaurația</b><span class="hj">1660</span></button><button type="button" class="chip" data-k="hc"><b>Habeas Corpus Act</b><span class="hj">1679</span></button><button type="button" class="chip" data-k="wo"><b>Wilhelm de Orania</b><span class="hj">1689</span></button><button type="button" class="chip" data-k="dd"><b>Declarația Drepturilor</b><span class="hj">1689</span></button><button type="button" class="chip" data-k="uk"><b>Regatul Unit</b><span class="hj">1707</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din istoria Angliei, 1215–1707.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"mc": ["Magna Charta", "Document medieval: niciun om liber nu e închis fără judecată și nu se plătesc taxe fără acord."], "pd": ["Petiția Dreptului", "Taxele se aprobă numai de Parlament; nimeni nu e arestat fără sentință."], "c1": ["Carol I Stuart", "Rege care a vrut absolutism și a condus fără Parlament; a fost executat."], "cr": ["Oliver Cromwell", "Conducătorul armatei Parlamentului; din 1653, Lord Protector."], "rep": ["Republica", "Stat fără rege, condus de reprezentanți aleși."], "res": ["Restaurația", "Stuarții revin: Carol al II-lea devine rege."], "hc": ["Habeas Corpus Act", "Lege care reafirmă libertățile individuale."], "wo": ["Wilhelm de Orania", "Conducătorul Olandei, adus pe tron în locul lui Iacob al II-lea."], "dd": ["Declarația Drepturilor", "Act cu valoare constituțională acceptat de Wilhelm."], "uk": ["Regatul Unit", "Uniunea dintre Anglia și Scoția."]}, Q0 = [{"p": "Atinge <b>documentul</b> acceptat de Wilhelm de Orania în 1689.", "k": ["dd"], "e": "Declarația Drepturilor."}, {"p": "Atinge cele două documente <b>medievale sau din prima jumătate a secolului al XVII-lea</b> care apără libertățile.", "k": ["mc", "pd"], "e": "Magna Charta și Petiția Dreptului."}, {"p": "Atinge conducătorul armatei <b>Parlamentului</b>.", "k": ["cr"], "e": "Oliver Cromwell."}, {"p": "Atinge regele <b>executat</b> după războiul civil.", "k": ["c1"], "e": "Carol I Stuart."}, {"p": "Atinge perioada în care <b>Stuarții revin</b> pe tron.", "k": ["res"], "e": "Restaurația, 1660."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

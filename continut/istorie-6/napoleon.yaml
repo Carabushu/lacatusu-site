@@ -1,0 +1,137 @@
+slug: napoleon
+titlu: "Napoleon I și răspândirea ideilor revoluției franceze în Europa"
+eticheta: "Istorie · Unitatea 3 · Lecția 8 din 9"
+intrebare: "Poate un război să răspândească nu doar cuceriri, ci și legi și idei?"
+intro: "Cunoști un general corsican care a ajuns împărat și a purtat armatele franceze de la Lisabona până la Moscova. Afli cum a cucerit, ce a schimbat în Franța și în Europa și cum a căzut."
+durata: cam 25 de minute
+descriere: "Napoleon I pe înțelesul clasei a VI-a: Directoratul, Consulatul, Imperiul, Austerlitz, blocada continentală, campania din Rusia, Leipzig, Waterloo, Codul civil și reformele lui."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O pălărie cu două colțuri deasupra unui steag și a unei hărți cu o săgeată">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M110 120 Q200 40 290 120 Q200 100 110 120 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M80 250 V160 M80 165 H140 V215 H80"/>
+  <path d="M180 250 H340 V170 H180 Z"/>
+  <path d="M200 230 Q240 190 280 215 L320 195 M305 188 L320 195 L308 206"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "La ce bătălie din 1815 a fost Napoleon înfrânt definitiv, de o alianță condusă de Anglia?"
+  variante: "a) Austerlitz · b) Leipzig · c) Waterloo"
+  raspuns: |
+    **c) Waterloo.** Austerlitz (1805) a fost o victorie a lui Napoleon, iar Leipzig (1813), „Bătălia Națiunilor”, a fost o înfrângere, dar abia la Waterloo a fost învins definitiv.
+laborator_start: "nu"
+sectiuni:
+- id: ascensiune
+  titlu: "De la general la împărat"
+  toc: Ascensiunea
+  md: |
+    După anii agitați ai revoluției, în **1795** Franța și-a schimbat forma de guvernământ: **Directoratul**, în care puterea executivă era la cinci directori. Atunci s-a remarcat generalul **Napoleon Bonaparte** (1769–1821), un corsican entuziasmat de revoluție, bun administrator și soldat. A obținut succese militare răsunătoare: a ocupat malul stâng al Rinului, nordul Italiei, Flandra, Belgia, Egiptul.
+
+    Prestigiul lui a crescut, la fel și ambițiile politice. În **1799**, printr-o **lovitură de stat**, a instituit **Consulatul**, iar în **1804** s-a încoronat **împărat al francezilor**.
+
+    :::cards
+    **Directoratul** 1795–1799
+    **Consulatul** 1799–1804
+    **Imperiul** 1804–1814
+    :::
+
+    Napoleon a vrut să facă din Europa continentală o Europă „franceză”. În Europa, ani la rând s-au purtat războaie aproape neîntrerupte, între armatele franceze și monarhiile europene.
+
+    :::rezolvat Exemplu rezolvat: cât a durat Consulatul
+    **Cerința:** Consulatul a început în 1799, iar Napoleon s-a încoronat împărat în 1804. Câți ani a durat Consulatul?
+    - Anul de sfârșit: 1804.
+    - Anul de început: 1799.
+    - Scazi: 1804 − 1799 = 5.
+    - Răspuns: 5 ani.
+    :::
+- id: razboaie
+  titlu: "Războaiele și căderea lui Napoleon"
+  toc: Războaiele
+  md: |
+    Împotriva Franței s-au format mai multe **coaliții**, cu Anglia, Austria și Rusia. Napoleon a fost greu de oprit.
+
+    :::cards
+    **1805, Austerlitz** a învins armatele aliate ale rușilor și austriecilor (bătălie terestră). În același an, la **Trafalgar**, flota britanică a învins flotele franceză și spaniolă (bătălie navală).
+    **1806, blocada continentală** a învins prusacii la Jena și Auerstadt și a interzis statelor europene să facă comerț cu Anglia.
+    **1812, campania din Rusia** până în 1812 Franța controla cea mai mare parte a Europei; campania din Rusia s-a încheiat cu eșec.
+    **1813, Leipzig** „Bătălia Națiunilor”: Napoleon a fost înfrânt de o alianță a Austriei, Prusiei, Rusiei și Suediei.
+    **1815, Waterloo** înfrângerea definitivă, de către o alianță condusă de Anglia.
+    :::
+
+    :::ordine Pune în ordine bătăliile
+    intrebare: Care e ordinea corectă, de la cea mai veche la cea mai nouă?
+    - Austerlitz | Napoleon învinge Rusia și Austria. | 1805
+    - Napoleon impune blocada continentală | Interzice comerțul cu Anglia. | 1806
+    - Campania din Rusia | Începutul înfrângerilor. | 1812
+    - Bătălia Națiunilor de la Leipzig | Înfrângere în fața unei mari alianțe. | 1813
+    - Bătălia de la Waterloo | Înfrângerea definitivă. | 1815
+    :::
+
+    :::randul Rândul tău: cât a durat Imperiul
+    Napoleon a fost împărat între 1804 și 1814. Câți ani a durat Imperiul?
+    raspuns: 10 | ani
+    indiciu: Scazi anul de început din anul de sfârșit.
+    rezolvare: 1814 − 1804 = **10 ani**.
+    :::
+- id: reforme
+  titlu: "Reformele și moștenirea"
+  toc: Reformele
+  md: |
+    Ca prim consul și apoi ca împărat, Napoleon a modernizat statul francez:
+
+    :::cards
+    **Economie** a înființat **Banca Franței** și **Camerele de Comerț**.
+    **Justiție** **Codul civil** (1804), „Codul lui Napoleon”: a păstrat principii revoluționare (libertatea individului, libertatea de conștiință, dreptul la muncă, desființarea privilegiilor feudale, proprietatea), dar a restabilit și autoritatea tatălui asupra familiei.
+    **Educație** a reorganizat învățământul, a înființat **licee** și **examenul de bacalaureat**.
+    :::
+
+    Teritoriile cucerite au fost organizate după modelul administrativ francez: privilegiile feudale au fost desființate și s-a introdus Codul civil. Chiar și după căderea Imperiului, valorile lui au servit ca model pentru modernizarea societăților. Ideile iluministe răspândite de Napoleon au trezit **națiunile europene** împotriva marilor imperii.
+
+    :::test
+    **Manualul scrie** că Codul civil din 1804 a reintrodus sclavia în colonii. Pentru test, scrie ce cere manualul.
+    ---
+    **Ce știu istoricii azi:** sclavia a fost restabilită în coloniile franceze printr-o lege separată, din 1802. Codul civil din 1804 nu se referă la ea.
+    :::
+
+    :::curios Pentru curioși: Egiptul și Piatra de la Rosetta
+    Campania lui Napoleon în **Egipt** (1798–1802) a fost și o expediție științifică, cu arhitecți, astronomi, botaniști, ingineri, pictori și medici. A fost descoperită **Piatra de la Rosetta**, iar Napoleon e legat de începuturile **egiptologiei**.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Napoleon Bonaparte** (1769–1821), corsican: **Directorat** (1795–1799), **Consulat** (1799–1804), **Imperiu** (1804–1814)."
+- "Victorii: **Austerlitz** (1805); înfrângeri: **Leipzig** (1813, „Bătălia Națiunilor”) și **Waterloo** (1815)."
+- "**Blocada continentală** (1806): interzicea statelor europene comerțul cu **Anglia**."
+- "Reforme: **Banca Franței**, **Codul civil** (1804), **licee** și **bacalaureat**."
+- "Napoleon a răspândit în Europa **ideile revoluției**, iar națiunile s-au trezit împotriva imperiilor."
+greseli:
+- ["La Austerlitz Napoleon a fost înfrânt.", "La Austerlitz (1805) Napoleon a învins armatele rusă și austriacă."]
+- ["Napoleon a fost încoronat împărat în 1801.", "Napoleon a fost încoronat împărat în 1804."]
+- ["Codul civil din 1804 a introdus bacalaureatul.", "Bacalaureatul vine din reforma învățământului; Codul civil e o reformă a justiției."]
+glosar:
+- [Directorat, "regim francez (1795–1799), cu puterea executivă la cinci directori"]
+- [Consulat, "regim francez (1799–1804), condus de Napoleon ca prim consul"]
+- [Codul civil, "culegere unitară de legi care reglementează relațiile dintre oameni și dintre oameni și stat"]
+- [stat satelit, "stat oficial independent, dar dominat de un stat mai puternic"]
+- [blocadă continentală, "interdicția impusă de Napoleon de a face comerț cu Anglia"]
+- [națiune, "comunitate umană cu teritoriu, istorie și cultură comune"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, lecția „Napoleon I și răspândirea ideilor revoluției franceze în Europa”."
+- "[Napoleon](https://en.wikipedia.org/wiki/Napoleon) (Wikipedia): 1769–1821."
+- "[Napoleonic Code](https://en.wikipedia.org/wiki/Napoleonic_Code) (Wikipedia): Codul civil din 1804."
+- "[Law of 20 May 1802](https://en.wikipedia.org/wiki/Law_of_20_May_1802) (Wikipedia): sclavia restabilită în colonii."
+- "[Battle of Waterloo](https://en.wikipedia.org/wiki/Battle_of_Waterloo) (Wikipedia): 1815."
+linkuri_subsol:
+- [declaratia-drepturilor-omului.html, "Lecția anterioară: Declarația drepturilor omului și ale cetățeanului"]
+- [revolutia-industriala.html, "Lecția următoare: Revoluția industrială"]
+intrebari:
+- {id: "h63h-m1", at: "ascensiune", sec: "ascensiune", t: "mcq", q: "În ce an a fost Napoleon încoronat împărat al francezilor?", o: ["1799", "1815", "1804"], a: 2, e: "În 1804 a început Imperiul.", g: {0: "1799 e anul loviturii de stat prin care a instituit Consulatul.", 1: "1815 e anul Waterloo."}}
+- {id: "h63h-m2", at: razboaie, sec: razboaie, t: tf, q: "La Austerlitz, Napoleon a învins armatele rusă și austriacă.", a: true, e: "Victorie din 1805."}
+- {id: "h63h-m3", at: "reforme", sec: "reforme", t: "mcq", q: "Ce a înființat Napoleon în domeniul educației?", o: ["licee și examenul de bacalaureat", "Banca Franței, instituție financiară", "Camerele de Comerț ale marilor orașe franceze"], a: 0, e: "A reorganizat învățământul.", g: {1: "Banca Franței e o reformă economică."}}
+- {id: "h63h-1", at: final, sec: ascensiune, t: match, q: "Potrivește regimul cu perioada.", pairs: [["Directoratul", "1795–1799"], ["Consulatul", "1799–1804"], ["Imperiul", "1804–1814"]], e: "Cele trei regimuri conduse sau marcate de Napoleon."}
+- {id: "h63h-2", at: final, sec: razboaie, t: tf, q: "Bătălia de la Leipzig e cunoscută ca Bătălia Națiunilor.", a: true, e: "Aliații Austria, Prusia, Rusia și Suedia l-au înfrânt pe Napoleon."}
+- {id: "h63h-3", at: "final", sec: "razboaie", t: "mcq", q: "Ce a interzis blocada continentală?", o: ["folosirea Codului civil în teritoriile cucerite", "comerțul statelor europene cu Anglia", "vizitele în Egipt", "tipărirea cărților"], a: 1, e: "Era o măsură împotriva Angliei.", g: {0: "Codul civil a fost introdus, nu interzis."}}
+- {id: "h63h-4", at: final, sec: razboaie, t: fill, q: "Napoleon a fost înfrânt definitiv la ___, în anul ___.", a: ["Waterloo", "1815"], o: ["Waterloo", "1815", "Austerlitz", "1805"], e: "Waterloo, 1815."}
+- {id: "h63h-5", at: "final", sec: "reforme", t: "mcq", q: "Care dintre aceste reforme aparține domeniului justiției?", o: ["Banca Franței", "bacalaureatul", "Camerele de Comerț", "Codul civil"], a: 3, e: "Codul civil (1804) e o reformă a justiției.", g: {0: "Banca Franței e o reformă economică.", 1: "Bacalaureatul e o reformă a învățământului."}}
+- {id: "h63h-6", at: final, sec: reforme, t: tf, q: "Napoleon a fost încoronat împărat în anul 1801.", a: false, e: "Fals: a fost încoronat în 1804.", g: "1801 e aproape de 1799, dar încoronarea a fost în 1804."}
+- {id: "h63h-7", at: final, sec: razboaie, t: num, q: "Napoleon a fost învins la Leipzig în 1813 și definitiv la Waterloo în 1815. Câți ani au trecut între cele două bătălii?", a: 2, e: "1815 − 1813 = 2 ani.", g: {3: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3628: "Ai adunat anii în loc să scazi."}}

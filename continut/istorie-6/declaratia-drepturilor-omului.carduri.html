@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: Declarația din 1789</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="a1"><b>Articolul 1</b><span class="hj">egalitate</span></button><button type="button" class="chip" data-k="a3"><b>Articolul 3</b><span class="hj">suveranitate</span></button><button type="button" class="chip" data-k="a4"><b>Articolul 4</b><span class="hj">libertate</span></button><button type="button" class="chip" data-k="a9"><b>Articolul 9</b><span class="hj">nevinovăție</span></button><button type="button" class="chip" data-k="a11"><b>Articolul 11</b><span class="hj">exprimare</span></button><button type="button" class="chip" data-k="a17"><b>Articolul 17</b><span class="hj">proprietate</span></button><button type="button" class="chip" data-k="tr"><b>Triunghiul luminos</b><span class="hj">simbol</span></button><button type="button" class="chip" data-k="bo"><b>Boneta roșie</b><span class="hj">simbol</span></button><button type="button" class="chip" data-k="og"><b>Olympe de Gouges</b><span class="hj">1791</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din conținutul Declarației și al decorului ei.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"a1": ["Articolul 1", "Oamenii se nasc și rămân liberi și egali în drepturi."], "a3": ["Articolul 3", "Suveranitatea își are originea în națiune."], "a4": ["Articolul 4", "Libertatea e să faci tot ce nu face rău altora."], "a9": ["Articolul 9", "Orice om e presupus nevinovat până e declarat vinovat."], "a11": ["Articolul 11", "Comunicarea liberă a gândurilor și opiniilor."], "a17": ["Articolul 17", "Proprietatea e un drept inviolabil și sacru."], "tr": ["Triunghiul luminos", "Ochiul rațiunii."], "bo": ["Boneta roșie", "Simbol al libertății, purtat de revoluționari din 1789."], "og": ["Olympe de Gouges", "A cerut egalitatea femeilor și a scris Declarația drepturilor femeii."]}, Q0 = [{"p": "Atinge articolul despre <b>presupunerea de nevinovăție</b>.", "k": ["a9"], "e": "Articolul 9."}, {"p": "Atinge articolul despre <b>libertatea de exprimare</b>.", "k": ["a11"], "e": "Articolul 11."}, {"p": "Atinge articolul care spune că oamenii se nasc <b>liberi și egali</b>.", "k": ["a1"], "e": "Articolul 1."}, {"p": "Atinge <b>simbolul</b> care înseamnă ochiul rațiunii.", "k": ["tr"], "e": "Triunghiul luminos."}, {"p": "Atinge femeia care a cerut <b>drepturi pentru femei</b>.", "k": ["og"], "e": "Olympe de Gouges."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

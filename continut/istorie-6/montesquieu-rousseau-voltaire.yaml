@@ -1,0 +1,127 @@
+slug: montesquieu-rousseau-voltaire
+titlu: "Studiu de caz: Montesquieu, Rousseau, Voltaire"
+eticheta: "Istorie · Unitatea 3 · Lecția 3 din 9 (studiu de caz)"
+intrebare: "Ce faci când nu poți spune public ce crezi, dar poți scrie o poveste sau un roman?"
+intro: "Cunoști trei scriitori care au schimbat felul în care gândim despre putere, libertate și educație. Fiecare avea o altă meserie și o altă țară, iar cărțile lor au inspirat constituții și revoluții."
+durata: cam 25 de minute
+descriere: "Montesquieu, Rousseau și Voltaire pe înțelesul clasei a VI-a: viața, operele (Spiritul legilor, Contractul social, Candide) și ideile lor despre separarea puterilor, contractul social și toleranță."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Trei cărți una lângă alta, cu o pană de scris deasupra">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M70 250 V150 H130 V250 Z M150 250 V120 H210 V250 Z M230 250 V160 H290 V250 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M85 180 H115 M165 150 H195 M245 190 H275"/>
+  <path d="M320 70 Q300 120 250 110 Q290 90 320 70 M250 110 L225 125"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre cei trei gânditori era de naționalitate elvețiană?"
+  variante: "a) Montesquieu · b) Rousseau · c) Voltaire"
+  raspuns: |
+    **b) Rousseau.** Jean-Jacques Rousseau (1712–1778) era elvețian; Montesquieu și Voltaire erau francezi.
+laborator_start: "nu"
+sectiuni:
+- id: montesquieu
+  titlu: "Montesquieu și separarea puterilor"
+  toc: Montesquieu
+  md: |
+    **Charles de Secondat, baron de Montesquieu** (1689–1755) a fost francez, avocat, filosof și scriitor. Opere: ***Scrisori persane*** și ***Spiritul legilor***. Inspirat de sistemul parlamentar englez, a criticat în *Scrisori persane* instituțiile franceze, apoi a scris *Spiritul legilor*.
+
+    În *Spiritul legilor* a dezvoltat teoria **separației puterilor în stat**, principiu liberal care stă la baza regimurilor democratice moderne. El spunea că în fiecare stat există trei puteri: **legislativă**, **executivă** și **judecătorească**. Dacă aceeași persoană le reunește pe prima și pe a doua, nu există libertate. Nu există libertate nici dacă puterea judecătorească nu e separată de celelalte două.
+
+    :::test
+    **Notezi:** Montesquieu (1689–1755), francez; *Spiritul legilor*; **separarea puterilor**: legislativă, executivă, judecătorească.
+    ---
+    **Idee de reținut:** puterea trebuie „temperată” de altă putere, ca să nu se abuzeze de ea.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce spune sursa
+    **Cerința:** Montesquieu scrie: „Atunci când aceeași persoană reunește atât puterea legislativă cât și puterea executivă nu există libertate.” Ce principiu apără?
+    - Sursa vorbește despre trei feluri de putere.
+    - Ea cere ca puterile să nu fie în aceleași mâini.
+    - Răspuns: **separarea puterilor în stat**.
+    :::
+- id: rousseau
+  titlu: "Rousseau și contractul social"
+  toc: Rousseau
+  md: |
+    **Jean-Jacques Rousseau** (1712–1778) a fost elvețian, filosof, scriitor și compozitor. Opere: ***Émile sau Despre educație*** și ***Despre contractul social***.
+
+    El credea că oamenii se nasc **liberi și egali**, dar peste tot trăiesc „în lanțuri”, înrobiți de conducători. În *Despre contractul social* a schițat o **republică democratică**, bazată pe **liberul consimțământ** al cetățenilor egali în drepturi. Potrivit lui, orice lege trebuie să corespundă **voinței generale**, adică voinței poporului.
+
+    *Émile* e considerat unul dintre cele mai importante manuale de **pedagogie**: Rousseau argumentează că educația formează cetățeni liberi și responsabili. Spunea că plantele se transformă prin cultură, iar oamenii prin educație.
+
+    :::curios Pentru curioși: plante și oameni
+    Rousseau compara educația cu grădinăritul: un copil nu poate folosi forța sau înălțimea înainte să învețe cum să le folosească. Părerile lui despre educație au stârnit și dezbateri: unii le susțin, alții le critică.
+    :::
+
+    :::randul Rândul tău: câți ani a trăit
+    Voltaire s-a născut în 1694 și a murit în 1778. Câți ani au trecut între cele două date?
+    raspuns: 84 | ani
+    indiciu: Scazi anul nașterii din anul morții.
+    rezolvare: 1778 − 1694 = **84 de ani**.
+    :::
+- id: voltaire
+  titlu: "Voltaire și toleranța"
+  toc: Voltaire
+  md: |
+    **Voltaire** (1694–1778) e numele ales de **François-Marie Arouet**, francez, filosof, dramaturg și istoric. Opere: ***Candide*** și ***Tratat asupra toleranței***.
+
+    A satirizat aproape toate instituțiile statului: **Curtea regală**, **justiția**, **Biserica**. A scris despre problemele epocii: intoleranța, abuzurile regale, nedreptățile fiscale. A schimbat mentalitatea contemporanilor și a răspândit ideea de **libertate**. Pentru ideile lui a trebuit să plece în exil și a stat o vreme în închisoare. L-a inspirat pe regele **Frederic al II-lea** al Prusiei să facă reforme.
+
+    În *Tratat asupra toleranței* (1763) scria că drepturile oamenilor se întemeiază pe dreptul natural și pe regula: poartă-te cu ceilalți așa cum ai vrea să se poarte ei cu tine. De aceea, ideea de a impune cuiva religia ta e absurdă.
+
+    :::test
+    **Citatul din manual:** „Nu sunt de acord cu părerile Dumneavoastră, dar mi-aș da și viața ca să le puteți exprima liber” e atribuit lui Voltaire. Pentru test, scrie ce cere manualul.
+    ---
+    **Ce știu istoricii azi:** fraza nu apare în scrierile lui Voltaire. A fost formulată în 1906 de scriitoarea Evelyn Beatrice Hall, ca rezumat al atitudinii lui.
+    :::
+
+    :::sortare Cine e autorul?
+    cutii: Montesquieu | Rousseau | Voltaire
+    - Spiritul legilor | 1 | Dezvoltă separarea puterilor.
+    - Scrisori persane | 1 | Critică instituțiile franceze.
+    - Despre contractul social | 2 | Republică bazată pe consimțământul cetățenilor.
+    - Émile sau Despre educație | 2 | Manual de pedagogie.
+    - Candide | 3 | Satiră a instituțiilor vremii.
+    - Tratat asupra toleranței | 3 | Apără toleranța religioasă.
+    - separarea celor trei puteri | 1 | Principiu liberal la baza democrațiilor moderne.
+    - voința generală a poporului | 2 | Orice lege trebuie să-i corespundă.
+    - Dicționar filosofic | 3 | Scriere care a răspândit ideile de egalitate și libertate.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Montesquieu** (1689–1755), francez: *Spiritul legilor* și **separarea puterilor** (legislativă, executivă, judecătorească)."
+- "**Rousseau** (1712–1778), elvețian: *Despre contractul social* și *Émile* (**pedagogie**)."
+- "**Voltaire** (1694–1778), pe numele real **Arouet**: *Candide*, *Tratat asupra toleranței*."
+- "Toți trei au criticat **abuzurile puterii** și au răspândit ideea de **libertate**."
+greseli:
+- ["Rousseau a scris Spiritul legilor.", "Spiritul legilor e opera lui Montesquieu."]
+- ["Voltaire era elvețian.", "Voltaire era francez; elvețian era Rousseau."]
+- ["Voltaire a scris Despre contractul social.", "Contractul social e opera lui Rousseau."]
+glosar:
+- [satiră, "scriere care ridiculizează defectele oamenilor sau ale instituțiilor"]
+- [pedagogie, "știința educației"]
+- [toleranță, "respectul față de credințele și părerile altora"]
+- [voință generală, "voința poporului, după Rousseau"]
+- [separarea puterilor, "împărțirea puterii în trei: legislativă, executivă, judecătorească"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, studiul de caz „Montesquieu, Jean-Jacques Rousseau, Voltaire”."
+- "[Montesquieu](https://en.wikipedia.org/wiki/Montesquieu) (Wikipedia): 1689–1755, Spiritul legilor."
+- "[Jean-Jacques Rousseau](https://en.wikipedia.org/wiki/Jean-Jacques_Rousseau) (Wikipedia): 1712–1778, elvețian."
+- "[Voltaire](https://en.wikipedia.org/wiki/Voltaire) (Wikipedia): 1694–1778, Candide, Tratat asupra toleranței."
+- "[Evelyn Beatrice Hall](https://en.wikipedia.org/wiki/Evelyn_Beatrice_Hall) (Wikipedia): originea citatului atribuit lui Voltaire, 1906."
+linkuri_subsol:
+- [iluminismul.html, "Lecția anterioară: Iluminismul"]
+- [opinia-publica.html, "Lecția următoare: Opinia publică. Viața cotidiană"]
+intrebari:
+- {id: "h63c-m1", at: "montesquieu", sec: "montesquieu", t: "mcq", q: "Care e opera în care Montesquieu a dezvoltat separarea puterilor?", o: ["Candide, de Voltaire", "Émile, de Rousseau", "Spiritul legilor"], a: 2, e: "În Spiritul legilor a susținut separarea puterilor în stat.", g: {0: "Candide e opera lui Voltaire.", 1: "Émile e opera lui Rousseau."}}
+- {id: "h63c-m2", at: rousseau, sec: rousseau, t: tf, q: "Rousseau a scris despre un contract social între cetățeni egali.", a: true, e: "A schițat o republică democratică bazată pe liberul consimțământ."}
+- {id: "h63c-m3", at: "voltaire", sec: "voltaire", t: "mcq", q: "Care e numele real al lui Voltaire?", o: ["François-Marie Arouet", "Charles de Secondat", "Jean-Jacques Rousseau"], a: 0, e: "Voltaire e numele sub care a scris François-Marie Arouet.", g: {1: "Charles de Secondat e Montesquieu."}}
+- {id: "h63c-1", at: final, sec: montesquieu, t: match, q: "Potrivește gânditorul cu ideea sau opera lui.", pairs: [["Montesquieu", "separarea puterilor"], ["Rousseau", "contractul social"], ["Voltaire", "Tratat asupra toleranței"], ["Diderot și d’Alembert", "Enciclopedia"]], e: "Fiecare gânditor e legat de ideea sau opera lui principală."}
+- {id: "h63c-2", at: "final", sec: "montesquieu", t: "mcq", q: "Care sunt cele trei puteri din teoria lui Montesquieu?", o: ["monarhică, nobiliară, bisericească, urbană", "legislativă, executivă, judecătorească", "economică, militară, politică și religioasă", "locală, regională, națională"], a: 1, e: "Legislativă, executivă, judecătorească: puteri separate, ca să nu se abuzeze de ele.", g: {0: "Acestea sunt categorii sociale, nu puteri ale statului."}}
+- {id: "h63c-3", at: final, sec: rousseau, t: tf, q: "Rousseau a fost francez, ca Montesquieu și Voltaire.", a: false, e: "Fals: Rousseau era elvețian.", g: "Doar Montesquieu și Voltaire erau francezi."}
+- {id: "h63c-4", at: final, sec: voltaire, t: fill, q: "Voltaire a apărat ___ și a satirizat Curtea regală, justiția și ___.", a: ["toleranța", "Biserica"], o: ["toleranța", "Biserica", "absolutismul", "Parlamentul"], e: "Voltaire a apărat toleranța și a satirizat instituțiile vremii."}
+- {id: "h63c-5", at: "final", sec: "voltaire", t: "mcq", q: "Ce rege a făcut reforme inspirate de Voltaire?", o: ["Ludovic al XIV-lea al Franței", "Carol I Stuart al Angliei", "Petru cel Mare al Rusiei", "Frederic al II-lea al Prusiei"], a: 3, e: "Frederic al II-lea a fost prieten cu Voltaire.", g: {0: "Ludovic al XIV-lea a murit în 1715, înainte ca Voltaire să devină celebru.", 2: "Petru cel Mare a murit în 1725."}}
+- {id: "h63c-6", at: final, sec: montesquieu, t: num, q: "Montesquieu s-a născut în 1689 și a murit în 1755. Câți ani au trecut între cele două date?", a: 66, e: "1755 − 1689 = 66 de ani.", g: {67: "Ai numărat și anul nașterii. Scazi anii, fără +1.", 3444: "Ai adunat anii în loc să scazi."}}
+- {id: "h63c-7", at: "final", sec: "rousseau", t: "mcq", q: "Care dintre lucrările lui Rousseau e considerată un important manual de pedagogie?", o: ["Émile sau Despre educație", "Despre contractul social", "Scrisori persane, de Montesquieu", "Candide"], a: 0, e: "Émile arată cum educația formează cetățeni liberi și responsabili.", g: {1: "Contractul social vorbește despre organizarea statului.", 2: "Scrisori persane e a lui Montesquieu."}}

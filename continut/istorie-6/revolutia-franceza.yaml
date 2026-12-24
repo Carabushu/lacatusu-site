@@ -1,0 +1,140 @@
+slug: revolutia-franceza
+titlu: "Revoluția franceză: de la supus la cetățean"
+eticheta: "Istorie · Unitatea 3 · Lecția 6 din 9"
+intrebare: "Ce se întâmplă când 98 din 100 de oameni plătesc taxele, dar contează cât doi?"
+intro: "Cunoști Franța anului 1789: un rege fără bani, nobili și clerici scutiți de taxe, oameni flămânzi și idei noi. Afli cum a căzut Vechiul Regim, ce a proclamat revoluția și cum a ajuns Teroarea să înghită chiar și revoluționari."
+durata: cam 25 de minute
+descriere: "Revoluția franceză pe înțelesul clasei a VI-a: Vechiul Regim, cele trei stări, Stările Generale, Bastilia, Declarația drepturilor, Constituția din 1791, Republica, girondinii, iacobinii și Teroarea."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un turn de fortăreață cu ziduri crenelate și un steag">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M110 250 V110 H130 V90 H150 V110 H170 V90 H190 V110 H210 V90 H230 V110 H250 V250 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M170 250 V200 Q180 185 190 200 V250"/>
+  <path d="M260 250 V130 M260 135 H320 L305 155 L320 175 H260" />
+  <path d="M60 250 H340"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care eveniment din 14 iulie 1789 a devenit simbolul revoluției, iar data lui e azi Ziua Națională a Franței?"
+  variante: "a) proclamarea Republicii · b) asaltul parizienilor asupra Bastiliei · c) executarea lui Ludovic al XVI-lea"
+  raspuns: |
+    **b) asaltul parizienilor asupra Bastiliei.** Bastilia era o fortăreață transformată în închisoare, simbol al absolutismului francez. Republica a fost proclamată în 1792, iar regele a fost executat în 1793.
+laborator_start: "nu"
+sectiuni:
+- id: regim
+  titlu: "Vechiul Regim"
+  toc: Vechiul Regim
+  md: |
+    La sfârșitul secolului al XVIII-lea, Franța trecea printr-o **criză economică și politică**. Războaiele goliseră vistieria, prețurile urcau, iar mâncarea era puțină. Se răspândeau ideile Iluminismului, iar oamenii priveau cu încredere spre revoluția americană.
+
+    **Vechiul Regim** era absolutismul monarhic „de drept divin”, cu societatea împărțită pe **stări**, moștenite din Evul Mediu:
+
+    :::cards
+    **Starea I, clerul** privilegiată: deținea funcții și nu plătea taxele ca ceilalți.
+    **Starea a II-a, nobilimea** privilegiată: controla funcțiile administrative, politice și militare.
+    **Starea a III-a** burghezii, țăranii și restul populației: aproximativ **98%** din oameni, **singurii plătitori de taxe**, fără influență.
+    :::
+
+    Primele două stări, privilegiate, trăiau din munca celor din Starea a III-a. Un personaj al scriitorului Beaumarchais îi spune unui senior că rangul, averea și titlul le-a primit doar prin naștere, nu prin merit.
+
+    :::rezolvat Exemplu rezolvat: o cauză și o consecință
+    **Cerința:** Identifică o cauză și o consecință a abuzurilor Vechiului Regim.
+    - Cauza: privilegiile nobililor și clerului, în timp ce Starea a III-a plătea taxele.
+    - Consecința: nemulțumirea oamenilor, care a dus la revoluție.
+    - Răspuns: cauza e inegalitatea (privilegii), iar consecința e revoluția din 1789.
+    :::
+- id: revolutia
+  titlu: "1789: de la Stările Generale la Bastilia"
+  toc: 1789
+  md: |
+    În **mai 1789**, regele **Ludovic al XVI-lea** (1774–1793) a convocat **Adunarea Stărilor Generale**, care nu se mai întrunise de **175 de ani**, ca să ceară taxe de la nobili și să scoată țara din criză. Starea a III-a a cerut înlăturarea absolutismului, reforme fiscale și juridice, legi aprobate de adunări reprezentative, desființarea privilegiilor și acces liber la funcții. Votul ei conta cât al celorlalte două stări, deși reprezenta 98% din populație.
+
+    Regele a refuzat, iar deputații Stării a III-a s-au organizat în **Adunarea Națională Constituantă**. Când regele a încercat, cu ajutorul armatei, să o dizolve, parizienii au luat cu asalt **Bastilia**, la **14 iulie 1789**.
+
+    :::cards
+    **4 august 1789** sunt desființate privilegiile feudale.
+    **26 august 1789** este adoptată **Declarația drepturilor omului și ale cetățeanului**; deviza: **Liberté, égalité, fraternité!**
+    **1791** se adoptă o Constituție bazată pe separarea puterilor: Franța devine **monarhie constituțională**.
+    **21 septembrie 1792** monarhia e abolită și se proclamă **Republica**.
+    :::
+
+    Nobilii și regele n-au acceptat schimbările, iar Franța a intrat în război cu **Austria și Prusia**, care voiau să oprească revoluția. Voluntarii francezi au câștigat la **Valmy**.
+
+    :::ordine Pune în ordine evenimentele
+    intrebare: Care e ordinea corectă, de la cel mai vechi la cel mai nou?
+    - Se întrunesc Stările Generale | Regele cere taxe de la nobili. | mai 1789
+    - Parizienii iau cu asalt Bastilia | Simbolul absolutismului cade. | 14 iulie 1789
+    - Se adoptă Declarația drepturilor omului și ale cetățeanului | 17 articole despre drepturi. | 26 august 1789
+    - Franța devine monarhie constituțională | Constituția separă puterile. | 1791
+    - Se proclamă Republica | Monarhia e abolită. | 1792
+    :::
+
+    :::randul Rândul tău: ultima întrunire a Stărilor Generale
+    Înainte de 1789, Stările Generale nu se mai întruniseră de 175 de ani. În ce an se întruniseră ultima dată?
+    raspuns: 1614
+    indiciu: Scazi 175 din 1789.
+    rezolvare: 1789 − 175 = **1614**.
+    :::
+- id: republica
+  titlu: "Republica și Teroarea"
+  toc: Teroarea
+  md: |
+    În timpul republicii, Franța a fost condusă de mai multe **convenții**:
+
+    :::cards
+    **Girondinii** (sept. 1792 – iunie 1793): burghezi care l-au arestat și executat pe rege și au oprit revoltele regaliste.
+    **Iacobinii** (iunie 1793 – iulie 1794): conduși de **Maximilien Robespierre** și **Antoine de Saint-Just**; au făcut o constituție, au reorganizat armata, administrația și justiția și au **abolit sclavia** în coloniile franceze (1794).
+    **Thermidorienii** (iulie 1794 – octombrie 1795): regimul noilor îmbogățiți; au restabilit ordinea.
+    :::
+
+    Robespierre a introdus **Teroarea**: un regim în care mii de oameni socotiți dușmani ai revoluției au fost judecați și **ghilotinați**. Manualul vorbește despre aproximativ 20 000 de victime. Pe ghilotină au murit și revoluționari, printre care Danton, Saint-Just și chiar Robespierre.
+
+    :::test
+    **Notezi:** **iacobini**: Robespierre, Teroarea, abolirea sclaviei; **girondini**: burghezi, executarea regelui; **thermidorieni**: ordinea după Teroare.
+    ---
+    **Atenție:** manualul îl numește pe Jean-Paul Marat printre conducătorii iacobinilor, dar Marat a fost ucis în iulie 1793. De aceea, pentru test reține-i pe Robespierre și Saint-Just.
+    :::
+
+    :::curios Pentru curioși: personaje și simboluri
+    Maria Antoaneta, soția lui Ludovic al XVI-lea, a fost poreclită „Madame Deficit”, pentru cheltuielile ei. Robespierre era numit „Incoruptibilul”, pentru viața lui austeră. Pe 14 iulie, ziua căderii Bastiliei, Franța își sărbătorește azi ziua națională.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Vechiul Regim**: absolutism și **trei stări**; **Starea a III-a** = ~98% din oameni, **singura plătitoare de taxe**."
+- "**Mai 1789**: **Stările Generale**; **14 iulie 1789**: căderea **Bastiliei**; **26 august 1789**: **Declarația drepturilor omului**."
+- "**1791**: **Constituție**, monarhie constituțională; **21 septembrie 1792**: **Republica**."
+- "**Girondinii** (executarea regelui) și **iacobinii** (**Robespierre**, **Teroarea**, abolirea sclaviei)."
+- "Deviza revoluției: „**Liberté, égalité, fraternité!**” și **Republica** din **1792**."
+greseli:
+- ["Starea a III-a era privilegiată.", "Privilegiate erau clerul și nobilimea; Starea a III-a plătea taxele."]
+- ["Girondinii au introdus Teroarea.", "Teroarea a fost introdusă de iacobini, sub Robespierre."]
+- ["Bastilia a căzut în 1792.", "Bastilia a căzut la 14 iulie 1789."]
+glosar:
+- [Vechiul Regim, "absolutismul monarhic „de drept divin” și societatea pe stări"]
+- [Starea a III-a, "burghezii, țăranii și restul populației, fără privilegii"]
+- [ghilotină, "mecanism de execuție rapidă folosit în timpul revoluției"]
+- [lovitură de stat, "preluarea puterii cu forța de către un grup"]
+- [teroare, "violență și represiune sistematice, folosite ca să impună o putere"]
+- [Bastilia, "fortăreață-închisoare din Paris, simbol al absolutismului"]
+- [iacobin, "membru al grupării conduse de Robespierre"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 3, lecția „Revoluția franceză. De la supus la cetățean”."
+- "[French Revolution](https://en.wikipedia.org/wiki/French_Revolution) (Wikipedia): 1789–1799."
+- "[Storming of the Bastille](https://en.wikipedia.org/wiki/Storming_of_the_Bastille) (Wikipedia): 14 iulie 1789."
+- "[Reign of Terror](https://en.wikipedia.org/wiki/Reign_of_Terror) (Wikipedia): Teroarea."
+- "[Jean-Paul Marat](https://en.wikipedia.org/wiki/Jean-Paul_Marat) (Wikipedia): ucis în iulie 1793."
+linkuri_subsol:
+- [constituirea-sua.html, "Lecția anterioară: Constituirea S.U.A."]
+- [declaratia-drepturilor-omului.html, "Lecția următoare: Declarația drepturilor omului și ale cetățeanului"]
+intrebari:
+- {id: "h63f-m1", at: "regim", sec: "regim", t: "mcq", q: "Care dintre stări plătea taxele în Franța Vechiului Regim?", o: ["clerul, adică Starea I", "nobilimea, adică Starea a II-a", "Starea a III-a"], a: 2, e: "Starea a III-a: burghezi și țărani, singurii plătitori de taxe.", g: {0: "Clerul și nobilimea erau privilegiate.", 1: "Nobilimea era privilegiată."}}
+- {id: "h63f-m2", at: revolutia, sec: revolutia, t: tf, q: "Bastilia a fost luată cu asalt la 14 iulie 1789.", a: true, e: "Fortăreața devenise un simbol al absolutismului."}
+- {id: "h63f-m3", at: "republica", sec: "republica", t: "mcq", q: "Cine a introdus Teroarea?", o: ["Robespierre, conducătorul iacobinilor", "Ludovic al XVI-lea, regele executat", "girondinii, grupul burghez din Convenția din 1792"], a: 0, e: "Robespierre a introdus un regim al terorii împotriva adversarilor revoluției.", g: {2: "Girondinii (1792–1793) l-au executat pe rege; Teroarea a venit cu iacobinii."}}
+- {id: "h63f-1", at: final, sec: regim, t: tf, q: "Starea a III-a era singura stare privilegiată.", a: false, e: "Fals: privilegiate erau clerul și nobilimea; Starea a III-a avea obligații, nu privilegii.", g: "E invers: Starea a III-a plătea taxele."}
+- {id: "h63f-2", at: final, sec: revolutia, t: match, q: "Potrivește data cu evenimentul.", pairs: [["14 iulie 1789", "căderea Bastiliei"], ["26 august 1789", "Declarația drepturilor omului"], ["1791", "Constituția: monarhie constituțională"], ["21 septembrie 1792", "proclamarea Republicii"]], e: "Etapele revoluției, în ordine cronologică."}
+- {id: "h63f-3", at: "final", sec: "revolutia", t: "mcq", q: "Care era deviza revoluției franceze?", o: ["Nicio taxă fără reprezentare", "Liberté, égalité, fraternité", "Statul sunt eu", "Dumnezeu e cu noi"], a: 1, e: "Libertate, egalitate, fraternitate.", g: {0: "Acesta e sloganul coloniștilor americani.", 2: "Se atribuie lui Ludovic al XIV-lea."}}
+- {id: "h63f-4", at: final, sec: republica, t: fill, q: "Convenția ___ a introdus Teroarea, condusă de ___.", a: ["iacobină", "Robespierre"], o: ["iacobină", "Robespierre", "girondină", "Danton"], e: "Iacobinii, conduși de Robespierre."}
+- {id: "h63f-5", at: final, sec: republica, t: tf, q: "Un conducător al iacobinilor a fost Maximilien Robespierre.", a: true, e: "A condus Convenția iacobină (iunie 1793 – iulie 1794).", g: "Robespierre a fost chiar liderul iacobinilor."}
+- {id: "h63f-6", at: "final", sec: "revolutia", t: "mcq", q: "Prin Constituția din 1791, Franța devine:", o: ["republică", "monarhie absolută de drept divin", "imperiu", "monarhie constituțională"], a: 3, e: "Constituția a separat puterile, dar regele a rămas.", g: {0: "Republica a fost proclamată abia în 1792.", 1: "Constituția a limitat puterea regelui."}}
+- {id: "h63f-7", at: final, sec: revolutia, t: num, q: "Bastilia a căzut în 1789, iar Republica a fost proclamată în 1792. Câți ani au trecut între cele două evenimente?", a: 3, e: "1792 − 1789 = 3 ani.", g: {4: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3581: "Ai adunat anii în loc să scazi."}}
