@@ -1,0 +1,767 @@
+unitate: 1
+timp: 30
+nr_teste: 10
+intrebari:
+- id: rh61-a01
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: motive
+  q: Care dintre acestea a fost un motiv religios de călătorie în Evul Mediu?
+  o:
+  - apărarea granițelor unui regat
+  - cumpărarea de mirodenii din Orient
+  - căutarea de mărfuri de lux
+  - pelerinajul la Mecca
+  a: 3
+  e: Pelerinajul și acțiunile misionare erau o obligație morală religioasă; celelalte motive sunt politice sau economice.
+- id: rh61-a02
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: exploratori
+  q: Cum se numește lucrarea în care Marco Polo și-a povestit călătoria?
+  o:
+  - Drumurile Mătăsii
+  - Jurnalul de bord
+  - Cartea Minunilor
+  - Cartea Orientului
+  a: 2
+  e: Marco Polo și-a povestit drumul spre China în Cartea Minunilor.
+- id: rh61-a03
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: exploratori
+  q: Din ce țară era Ibn Battuta?
+  o:
+  - Egipt
+  - Maroc
+  - Persia
+  - Portugalia
+  a: 1
+  e: Ibn Battuta era un credincios musulman din Maroc, care a pornit în pelerinaj la Mecca.
+- id: rh61-a04
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: exploratori
+  q: Ce teritorii au explorat vikingii în jurul anului 1000?
+  o:
+  - Islanda, Groenlanda și țărmurile Canadei
+  - Africa de Vest, Azorele și Canarele
+  - India, Persia și Deșertul Gobi
+  - Brazilia, Țara Focului și strâmtoarea Magellan
+  a: 0
+  e: Vikingii au explorat coastele Islandei și Groenlandei și au ajuns pe țărmurile Canadei.
+- id: rh61-a05
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: Ce instrument măsoară poziția stelelor deasupra orizontului?
+  o:
+  - busola
+  - portulanul
+  - caravela
+  - astrolabul
+  a: 3
+  e: Astrolabul măsoară poziția stelelor și înălțimea lor deasupra orizontului.
+- id: rh61-a06
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: Cine a folosit primii busola?
+  o:
+  - romanii
+  - vikingii
+  - chinezii
+  - portughezii
+  a: 2
+  e: Chinezii au folosit-o în deșert; apoi a fost preluată de negustorii arabi și de cei europeni.
+- id: rh61-a07
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: Ce înseamnă cabotaj?
+  o:
+  - traversarea oceanului fără escală
+  - navigația de-a lungul țărmurilor
+  - comerțul cu mirodenii pe uscat
+  - o hartă a stelelor
+  a: 1
+  e: Cabotaj = navigație de-a lungul țărmurilor, pentru care se foloseau portulanele.
+- id: rh61-a08
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: mijloace
+  q: Care era nava marilor descoperiri geografice?
+  o:
+  - caravela
+  - trirema antică
+  - jonca chinezească
+  - galera venețiană
+  a: 0
+  e: Caravela, cu pânze mobile și ușor de manevrat, era nava marilor descoperiri.
+- id: rh61-a09
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: mijloace
+  q: De ce călătoreau negustorii în caravane?
+  o:
+  - ca să plătească mai puține taxe la vamă
+  - ca să ajungă mai repede decât singuri
+  - ca să le ceară conducătorul lor
+  - ca să-și poată apăra viața și mărfurile
+  a: 3
+  e: Drumurile erau periculoase, iar în grup se puteau apăra.
+- id: rh61-a10
+  t: mcq
+  lectie: marile-descoperiri
+  sec: cauze
+  q: Cine avea monopolul comerțului cu mărfuri orientale?
+  o:
+  - negustorii vikingi și englezi
+  - navigatorii portughezi și spanioli
+  - negustorii arabi și italieni
+  - marinarii chinezi și japonezi
+  a: 2
+  e: Monopolul era în mâinile negustorilor arabi și italieni (genovezi și venețieni).
+- id: rh61-a11
+  t: mcq
+  lectie: marile-descoperiri
+  sec: cauze
+  q: Ce i-a făcut pe europeni să caute drumuri noi spre Orient?
+  o:
+  - descoperirea Americii de către Columb
+  - blocarea legăturilor de către otomani
+  - lipsa busolei la bordul corăbiilor
+  - căderea Imperiului Roman de Apus
+  a: 1
+  e: Otomanii au blocat legăturile cu Orientul; descoperirea Americii a urmat, nu a precedat.
+- id: rh61-a12
+  t: mcq
+  lectie: marile-descoperiri
+  sec: portughezi
+  q: Cine a trecut de Capul Bunei Speranțe, în 1488?
+  o:
+  - Bartolomeu Diaz
+  - Pedro Cabral
+  - Vasco da Gama
+  - Fernando Magellan
+  a: 0
+  e: Diaz a ajuns la cel mai sudic punct al Africii; Vasco da Gama a mers mai departe, până în India.
+- id: rh61-a13
+  t: mcq
+  lectie: marile-descoperiri
+  sec: portughezi
+  q: Ce a descoperit Pedro Cabral în 1500?
+  o:
+  - Canada
+  - insulele Bahamas
+  - Capul Bunei Speranțe
+  - Brazilia
+  a: 3
+  e: Plecat spre India, Cabral a navigat spre vest și a descoperit Brazilia.
+- id: rh61-a14
+  t: mcq
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Ce a crezut Cristofor Columb despre locul unde a ajuns în 1492?
+  o:
+  - că a descoperit un continent nou
+  - că a ajuns în Africa
+  - că a ajuns în India
+  - că a ajuns pe o insulă nelocuită
+  a: 2
+  e: Columb era convins că a ajuns în India; de aceea i-a numit pe localnici „indieni”.
+- id: rh61-a15
+  t: mcq
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Cine și-a dat seama că teritoriul descoperit de Columb e o lume nouă?
+  o:
+  - Francisco Pizarro
+  - Amerigo Vespucci
+  - Bartolomeu Diaz
+  - Jacques Cartier
+  a: 1
+  e: Amerigo Vespucci; de la numele lui vine America.
+- id: rh61-a16
+  t: mcq
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Ce oceane leagă strâmtoarea descoperită de Magellan?
+  o:
+  - Atlantic și Pacific
+  - Atlantic și Oceanul Indian
+  - Pacific și Oceanul Indian
+  - Atlantic și Oceanul Arctic
+  a: 0
+  e: Strâmtoarea Magellan permite trecerea din Atlantic în Pacific.
+- id: rh61-a17
+  t: mcq
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Ce a descoperit francezul Jacques Cartier?
+  o:
+  - strâmtoarea dintre Atlantic și Pacific
+  - Capul Bunei Speranțe din Africa
+  - insula San Salvador din Bahamas
+  - fluviul Sfântul Laurențiu
+  a: 3
+  e: Cartier a făcut trei călătorii în Canada și a descoperit fluviul Sfântul Laurențiu.
+- id: rh61-a18
+  t: mcq
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: Cine a primit partea de est a Atlanticului, prin Tratatul de la Tordesillas?
+  o:
+  - Imperiul Otoman
+  - Regatul Angliei
+  - Portugalia
+  - Republica Genova
+  a: 2
+  e: Portughezii au primit partea de est, spaniolii pe cea de vest.
+- id: rh61-a19
+  t: mcq
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: Ce pasăre a ajuns în Europa din America?
+  o:
+  - păunul
+  - curcanul
+  - gâsca
+  - vulturul
+  a: 1
+  e: Din America au ajuns plante noi (porumb, cartof, tomate, tutun) și curcanul.
+- id: rh61-a20
+  t: mcq
+  lectie: lumea-noua
+  sec: civilizatii
+  q: Unde era construit orașul aztec Tenochtitlan?
+  o:
+  - pe o insulă dintr-un lac
+  - în vârful unui munte din Anzi
+  - pe țărmul Mării Mediterane
+  - într-o vale din Alpi
+  a: 0
+  e: Tenochtitlan era pe o insulă dintr-un lac, în Mexic; Machu Picchu e cel din vârf de munte.
+- id: rh61-a21
+  t: mcq
+  lectie: lumea-noua
+  sec: cucerire
+  q: Care conchistador i-a cucerit pe azteci?
+  o:
+  - Francisco Pizarro
+  - Cristofor Columb
+  - Bartolomeu Diaz
+  - Hernán Cortés
+  a: 3
+  e: Cortés i-a cucerit pe azteci, iar Pizarro pe incași.
+- id: rh61-a22
+  t: mcq
+  lectie: lumea-noua
+  sec: misionari
+  q: Ce făceau misionarii în Lumea Nouă?
+  o:
+  - îi obligau pe localnici să muncească în minele de argint
+  - adunau aur și argint pentru regele Spaniei, în porturi
+  - îi convertau pe localnici și construiau școli
+  - își întemeiau propriile imperii în Anzi
+  a: 2
+  e: Misionarii i-au convertit pe localnici la catolicism și au construit școli, spitale, biserici.
+- id: rh61-a23
+  t: mcq
+  lectie: lumea-noua
+  sec: misionari
+  q: Cine a apărat drepturile amerindienilor?
+  o:
+  - Hernán Cortés, cuceritorul aztecilor
+  - Bartolomé de Las Casas
+  - Francisco Pizarro, cuceritorul incașilor
+  - Amerigo Vespucci, navigatorul
+  a: 1
+  e: Las Casas, preot spaniol, a apărat drepturile amerindienilor.
+- id: rh61-a24
+  t: mcq
+  lectie: recapitulare-u1-6
+  sec: axa
+  q: Care dintre aceste evenimente e cel mai recent?
+  o:
+  - cucerirea incașilor de către Pizarro
+  - pornirea lui Marco Polo spre Orient
+  - semnarea Tratatului de la Tordesillas
+  - ajungerea lui Columb în insulele Bahamas
+  a: 0
+  e: Pizarro i-a cucerit pe incași în 1532–1533; celelalte sunt din 1271, 1494 și 1492.
+- id: rh61-b01
+  t: tf
+  lectie: calatorii-evul-mediu
+  sec: motive
+  q: Fenicienii, grecii și romanii au făcut călătorii încă din antichitate.
+  a: true
+  e: Fenicienii au explorat Mediterana, grecii au întemeiat colonii, romanii au cucerit Europa Occidentală.
+- id: rh61-b02
+  t: tf
+  lectie: calatorii-evul-mediu
+  sec: exploratori
+  q: Ibn Battuta a pornit spre China ca să facă negoț cu mirodenii.
+  a: false
+  e: 'Fals: a pornit în pelerinaj la Mecca și a ajuns să călătorească aproape trei decenii.'
+- id: rh61-b03
+  t: tf
+  lectie: calatorii-evul-mediu
+  sec: exploratori
+  q: Marco Polo a intrat în slujba lui Kubilai-Han.
+  a: true
+  e: A ajuns în China în slujba conducătorului ei, Kubilai-Han.
+- id: rh61-b04
+  t: tf
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: Chinezii foloseau astrolabul ca să se orienteze în deșert.
+  a: false
+  e: 'Fals: în deșert chinezii foloseau busola; astrolabul e de origine greacă.'
+- id: rh61-b05
+  t: tf
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: Portulanul era o hartă a țărmurilor, folosită în navigație.
+  a: true
+  e: Portulanele se foloseau în secolele XIII–XVI.
+- id: rh61-b06
+  t: tf
+  lectie: calatorii-evul-mediu
+  sec: mijloace
+  q: Caravela avea pânze fixe, care nu se puteau mișca.
+  a: false
+  e: 'Fals: avea catarge cu pânze mobile, care foloseau forța vântului.'
+- id: rh61-b07
+  t: tf
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: În secolul al XV-lea revine în atenție ideea că Pământul e sferic.
+  a: true
+  e: Ideea lui Ptolemeu a revenit prin învățați ca Toscanelli.
+- id: rh61-b08
+  t: tf
+  lectie: marile-descoperiri
+  sec: portughezi
+  q: Cabral a descoperit Brazilia navigând spre est.
+  a: false
+  e: 'Fals: plecat spre India, a navigat spre vest și a descoperit Brazilia, în 1500.'
+- id: rh61-b09
+  t: tf
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: Tratatul de la Tordesillas a fost semnat în 1494.
+  a: true
+  e: El a împărțit Atlanticul între Spania și Portugalia.
+- id: rh61-b10
+  t: tf
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Columb a ajuns în Bahamas în 1498.
+  a: false
+  e: 'Fals: Columb a ajuns în Bahamas în 1492; 1498 e anul în care Vasco da Gama a ajuns la Calicut.'
+- id: rh61-b11
+  t: tf
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Vespucci și-a dat seama că teritoriul descoperit de Columb e o lume nouă.
+  a: true
+  e: De la numele lui vine America.
+- id: rh61-b12
+  t: tf
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Francis Drake a făcut prima călătorie în jurul lumii.
+  a: false
+  e: 'Fals: Drake a făcut a doua; prima a fost expediția lui Magellan.'
+- id: rh61-b13
+  t: tf
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Jacques Cartier a organizat trei voiaje în Canada.
+  a: true
+  e: A descoperit fluviul Sfântul Laurențiu.
+- id: rh61-b14
+  t: tf
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: După marile descoperiri, comerțul s-a mutat în Marea Mediterană.
+  a: false
+  e: 'Fals: axa comercială s-a mutat în Oceanul Atlantic.'
+- id: rh61-b15
+  t: tf
+  lectie: lumea-noua
+  sec: cucerire
+  q: Hernán Cortés a cucerit capitala azteacă în 1521.
+  a: true
+  e: Tenochtitlan a căzut în 1521.
+- id: rh61-b16
+  t: tf
+  lectie: lumea-noua
+  sec: civilizatii
+  q: Machu Picchu era un oraș aztec.
+  a: false
+  e: 'Fals: Machu Picchu e un oraș incaș, ridicat pe un vârf de munte din Anzi.'
+- id: rh61-b17
+  t: tf
+  lectie: lumea-noua
+  sec: civilizatii
+  q: Mayașii trăiau în sudul Mexicului și în America Centrală.
+  a: true
+  e: Mayașii, aztecii și incașii erau cele trei mari civilizații amerindiene.
+- id: rh61-b18
+  t: tf
+  lectie: lumea-noua
+  sec: civilizatii
+  q: Amerindienii nu aveau nici orașe, nici legi.
+  a: false
+  e: 'Fals: aveau orașe cu temple și palate, state organizate și legi.'
+- id: rh61-b19
+  t: tf
+  lectie: lumea-noua
+  sec: misionari
+  q: Misionarii au construit școli, spitale și biserici.
+  a: true
+  e: Biserica s-a implicat în îmbunătățirea condițiilor de viață.
+- id: rh61-b20
+  t: tf
+  lectie: lumea-noua
+  sec: misionari
+  q: Una dintre cauzele dispariției amerindienilor au fost epidemiile.
+  a: true
+  e: Au contat războaiele, epidemiile și exploatarea.
+- id: rh61-c01
+  t: fill
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: Instrumentul care arată spre nord se numește ___, iar harta țărmurilor se numește ___.
+  a:
+  - busola
+  - portulanul
+  o:
+  - busola
+  - portulanul
+  - astrolabul
+  - caravela
+  e: Busola; portulanul.
+- id: rh61-c02
+  t: fill
+  lectie: calatorii-evul-mediu
+  sec: exploratori
+  q: Negustorul venețian ___ a ajuns în China, în slujba lui ___.
+  a:
+  - Marco Polo
+  - Kubilai-Han
+  o:
+  - Marco Polo
+  - Kubilai-Han
+  - Ibn Battuta
+  - Henric Navigatorul
+  e: Marco Polo; Kubilai-Han.
+- id: rh61-c03
+  t: fill
+  lectie: marile-descoperiri
+  sec: cauze
+  q: Monopolul comerțului cu mărfuri orientale îl aveau negustorii ___ și ___.
+  a:
+  - arabi
+  - italieni
+  o:
+  - arabi
+  - italieni
+  - vikingi
+  - spanioli
+  e: Arabi; italieni.
+- id: rh61-c04
+  t: fill
+  lectie: marile-descoperiri
+  sec: portughezi
+  q: În 1498, ___ a ajuns la ___, în India.
+  a:
+  - Vasco da Gama
+  - Calicut
+  o:
+  - Vasco da Gama
+  - Calicut
+  - Bartolomeu Diaz
+  - Lisabona
+  e: Vasco da Gama; Calicut.
+- id: rh61-c05
+  t: fill
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Expediția lui ___ a ocolit Pământul și a trecut din Atlantic în Oceanul ___.
+  a:
+  - Magellan
+  - Pacific
+  o:
+  - Magellan
+  - Pacific
+  - Columb
+  - Indian
+  e: Magellan; Pacific.
+- id: rh61-c06
+  t: fill
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: Din America au ajuns în Europa ___ și ___.
+  a:
+  - cartoful
+  - tutunul
+  o:
+  - cartoful
+  - tutunul
+  - grâul
+  - orezul
+  e: Cartoful; tutunul.
+- id: rh61-c07
+  t: fill
+  lectie: lumea-noua
+  sec: cucerire
+  q: Aztecii au fost cuceriți de ___, iar incașii de ___.
+  a:
+  - Cortés
+  - Pizarro
+  o:
+  - Cortés
+  - Pizarro
+  - Columb
+  - Cabral
+  e: Cortés; Pizarro.
+- id: rh61-c08
+  t: fill
+  lectie: lumea-noua
+  sec: misionari
+  q: Dispariția amerindienilor a avut cauze precum ___ și ___.
+  a:
+  - epidemiile
+  - exploatarea
+  o:
+  - epidemiile
+  - exploatarea
+  - misiunile
+  - plantele noi
+  e: Epidemiile; exploatarea.
+- id: rh61-d01
+  t: match
+  lectie: calatorii-evul-mediu
+  sec: exploratori
+  q: Asociază călătorul cu fapta lui.
+  pairs:
+  - - vikingii
+    - Groenlanda și țărmurile Canadei
+  - - Marco Polo
+    - Cartea Minunilor
+  - - Ibn Battuta
+    - pelerinaj la Mecca
+  extra:
+  - Capul Bunei Speranțe
+  e: Fiecare călător e legat de drumul lui; Capul Bunei Speranțe e al lui Diaz.
+- id: rh61-d02
+  t: match
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: Asociază termenul cu înțelesul lui.
+  pairs:
+  - - busola
+    - arată nordul
+  - - astrolabul
+    - măsoară înălțimea stelelor
+  - - portulanul
+    - hartă a țărmurilor
+  - - caravana
+    - grup de oameni și animale de povară
+  extra:
+  - hartă a stelelor
+  e: Fiecare termen are înțelesul lui; o „hartă a stelelor” nu e niciunul dintre ei.
+- id: rh61-d03
+  t: match
+  lectie: marile-descoperiri
+  sec: portughezi
+  q: Asociază navigatorul cu descoperirea.
+  pairs:
+  - - Bartolomeu Diaz
+    - Capul Bunei Speranțe
+  - - Vasco da Gama
+    - Calicut
+  - - Pedro Cabral
+    - Brazilia
+  extra:
+  - Canada
+  e: Canada a fost explorată de Cartier.
+- id: rh61-d04
+  t: match
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Asociază personalitatea cu fapta.
+  pairs:
+  - - Cristofor Columb
+    - insulele Bahamas
+  - - Fernando Magellan
+    - strâmtoarea dintre Atlantic și Pacific
+  - - Amerigo Vespucci
+    - numele continentului America
+  - - Jacques Cartier
+    - fluviul Sfântul Laurențiu
+  extra:
+  - Calicut, în India
+  e: Calicut e orașul la care a ajuns Vasco da Gama.
+- id: rh61-d05
+  t: match
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: Asociază termenul cu înțelesul lui.
+  pairs:
+  - - Tordesillas
+    - tratat din 1494 care a împărțit Atlanticul
+  - - colonie
+    - teritoriu dependent de țara-mamă
+  - - Atlantic
+    - noua axă comercială
+  extra:
+  - monopol arab
+  e: Monopolul arab era una dintre cauzele descoperirilor, nu o consecință.
+- id: rh61-d06
+  t: match
+  lectie: lumea-noua
+  sec: civilizatii
+  q: Asociază civilizația cu locul ei.
+  pairs:
+  - - aztecii
+    - Tenochtitlan
+  - - incașii
+    - Machu Picchu
+  - - mayașii
+    - sudul Mexicului și America Centrală
+  extra:
+  - Cartea Minunilor
+  e: Cartea Minunilor e a lui Marco Polo.
+- id: rh61-d07
+  t: match
+  lectie: lumea-noua
+  sec: cucerire
+  q: Asociază personalitatea cu rolul ei.
+  pairs:
+  - - Hernán Cortés
+    - i-a cucerit pe azteci
+  - - Francisco Pizarro
+    - i-a cucerit pe incași
+  - - Bartolomé de Las Casas
+    - a apărat drepturile amerindienilor
+  - - misionarii
+    - au construit școli, spitale și biserici
+  extra:
+  - au descoperit Brazilia
+  e: Brazilia a fost descoperită de Cabral.
+- id: rh61-d08
+  t: match
+  lectie: recapitulare-u1-6
+  sec: axa
+  q: Asociază anul cu evenimentul.
+  pairs:
+  - - '1271'
+    - Marco Polo pornește spre China
+  - - '1488'
+    - Diaz, la Capul Bunei Speranțe
+  - - '1494'
+    - Tratatul de la Tordesillas
+  - - '1521'
+    - cade Tenochtitlan
+  extra:
+  - '1850'
+  e: 1850 nu apare în această unitate.
+- id: rh61-e01
+  t: num
+  aplicatie: true
+  lectie: marile-descoperiri
+  sec: portughezi
+  q: Vasco da Gama a ajuns la Calicut în 1498, iar Cabral a descoperit Brazilia în 1500. Câți ani au trecut între cele două evenimente?
+  a: 2
+  e: 1500 − 1498 = 2 ani.
+- id: rh61-e02
+  t: num
+  aplicatie: true
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: Diaz a trecut de Capul Bunei Speranțe în 1488, iar Tratatul de la Tordesillas e din 1494. Câți ani au trecut între ele?
+  a: 6
+  e: 1494 − 1488 = 6 ani.
+- id: rh61-e03
+  t: num
+  aplicatie: true
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: Expediția lui Magellan a pornit în 1519 și s-a întors în 1522. Câți ani a durat?
+  a: 3
+  e: 1522 − 1519 = 3 ani.
+- id: rh61-e04
+  t: num
+  aplicatie: true
+  lectie: lumea-noua
+  sec: cucerire
+  q: Tenochtitlan a căzut în 1521, iar cucerirea incașilor s-a încheiat în 1533. Câți ani au trecut?
+  a: 12
+  e: 1533 − 1521 = 12 ani.
+- id: rh61-e05
+  t: num
+  aplicatie: true
+  lectie: calatorii-evul-mediu
+  sec: exploratori
+  q: Vikingii au ajuns în Canada în jurul anului 1000, iar Marco Polo a pornit spre China în 1271. Câți ani au trecut?
+  a: 271
+  e: 1271 − 1000 = 271 de ani.
+- id: rh61-e06
+  t: mcq
+  aplicatie: true
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: 'Un text spune: „În 1492 a ajuns în insulele Bahamas, convins că se află în Indii.” Despre cine e vorba?'
+  o:
+  - Vasco da Gama
+  - Cristofor Columb
+  - Pedro Cabral
+  - Fernando Magellan
+  a: 1
+  e: Cristofor Columb, în slujba Spaniei; de aceea i-a numit „indieni” pe localnici.
+- id: rh61-e07
+  t: fill
+  aplicatie: true
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: Un căpitan vrea să afle înălțimea unei stele deasupra orizontului și folosește ___; dacă navighează lângă țărm, face ___.
+  o:
+  - astrolabul
+  - cabotaj
+  - busola
+  - caravană
+  a:
+  - astrolabul
+  - cabotaj
+  e: Astrolabul; cabotaj.
+- id: rh61-e08
+  t: match
+  aplicatie: true
+  lectie: calatorii-evul-mediu
+  sec: motive
+  q: Asociază situația cu motivul călătoriei.
+  pairs:
+  - - un rege își apără granițele
+    - politic
+  - - un negustor caută mirodenii
+    - economic
+  - - un pelerin merge la Mecca
+    - religios
+  e: 'Politic: teritoriul; economic: comerțul; religios: credința.'
+- id: rh61-e09
+  t: mcq
+  aplicatie: true
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: 'Un text spune: „Teritoriile de la est de linia din Atlantic aparțin Portugaliei.” Ce document e acesta?'
+  o:
+  - Cartea Minunilor, a lui Marco Polo
+  - Tratatul de la Tordesillas
+  - portulanul unei regiuni
+  - Declarația Drepturilor din 1689
+  a: 1
+  e: Tratatul de la Tordesillas, din 1494.
