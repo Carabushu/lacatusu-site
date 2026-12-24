@@ -515,7 +515,7 @@ def subject_page(M, lessons, tests=None, mdir_name=''):
     rows, tests, lucru = '', tests or {}, []
     for n, u in sorted(enumerate(M['unitati'], 1), key=lambda x: not x[1].get('sus')):  # `sus: true` = unitate afișată prima (ex. Welcome)
         ls = [lessons[s] for s in u.get('lectii', []) if s in lessons]
-        if not ls:
+        if not ls and n not in tests:  # o unitate doar cu teste (ex. „Test final”) apare cu linkul spre teste
             lucru.append(n); continue
         items = ''.join(f'<li data-slug="{L["slug"]}"><a href="{L["slug"]}.html"><b>{esc(L["titlu"])}</b></a><br><span style="color:var(--mute)">{inline(L["intrebare"])}</span></li>' for L in ls)
         if n in tests:
