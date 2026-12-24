@@ -1,0 +1,72 @@
+# Testele recapitulative, Geografie VII, Unitatea 6: Test final, tot anul. Prefix rg6-.
+unitate: 6
+timp: 30
+nr_teste: 10
+intrebari:
+- {"id": "rg6-a01", "t": "mcq", "lectie": "asia-pozitia", "sec": "vecini", "q": "Ce strâmtoare separă Asia de America de Nord?", "o": ["Strâmtoarea Bering", "Strâmtoarea Ormuz", "Strâmtoarea Malacca", "Strâmtoarea Drake"], "a": 0, "e": "Bering."}
+- {"id": "rg6-a02", "t": "mcq", "lectie": "asia-relieful", "sec": "unitati", "q": "Care e cel mai înalt podiș de pe Glob, în Asia?", "o": ["Podișul Deccan", "Podișul Tibet", "Podișul Anatoliei", "Podișul de Loess"], "a": 1, "e": "Tibetul."}
+- {"id": "rg6-a03", "t": "mcq", "lectie": "asia-relieful", "sec": "himalaya", "q": "Care e cel mai înalt vârf din lume, în Himalaya?", "o": ["Kilimanjaro", "Aconcagua", "Everest", "Fuji"], "a": 2, "e": "Everest."}
+- {"id": "rg6-a04", "t": "mcq", "lectie": "asia-hidrografia", "sec": "lacuri", "q": "Care e cel mai adânc lac din lume, aflat în Asia?", "o": ["Victoria", "Titicaca", "Superior", "Baikal"], "a": 3, "e": "Baikal."}
+- {"id": "rg6-a05", "t": "mcq", "lectie": "asia-clima", "sec": "musoni", "q": "Ce vânturi periodice aduc ploi vara în sudul Asiei?", "o": ["alizeele", "musonii", "vânturile de vest", "brizele de munte"], "a": 1, "e": "Musonii de vară."}
+- {"id": "rg6-a06", "t": "mcq", "lectie": "asia-orase", "sec": "orase", "q": "Care e cea mai mare arie metropolitană din Asia?", "o": ["Cairo", "Lagos", "Tōkyō", "Brasília"], "a": 2, "e": "Tōkyō."}
+- {"id": "rg6-a07", "t": "mcq", "lectie": "africa-relieful", "sec": "desert", "q": "Care e cel mai întins deșert cald de pe Glob?", "o": ["Gobi", "Kalahari", "Atacama", "Sahara"], "a": 3, "e": "Sahara, în nordul Africii."}
+- {"id": "rg6-a08", "t": "mcq", "lectie": "africa-ape-clima", "sec": "fluvii", "q": "Care e cel mai lung fluviu al Africii?", "o": ["Nilul", "Congo", "Niger", "Zambezi"], "a": 0, "e": "Nilul."}
+- {"id": "rg6-a09", "t": "mcq", "lectie": "africa-relieful", "sec": "munti", "q": "Care e cel mai înalt vârf al Africii?", "o": ["Kilimanjaro", "Everest", "Aconcagua", "Mont Blanc"], "a": 0, "e": "Kilimanjaro."}
+- {"id": "rg6-a10", "t": "mcq", "lectie": "egipt", "sec": "nilul", "q": "Ce fluviu face viața posibilă în Egipt?", "o": ["Congo", "Nilul", "Niger", "Zambezi"], "a": 1, "e": "Nilul."}
+- {"id": "rg6-a11", "t": "mcq", "lectie": "america-relieful", "sec": "cordilieri", "q": "Care e cel mai lung lanț muntos de pe uscat, în America de Sud?", "o": ["Alpii", "Himalaya", "Anzii", "Munții Stâncoși"], "a": 2, "e": "Anzii."}
+- {"id": "rg6-a12", "t": "mcq", "lectie": "america-hidrografia", "sec": "fluvii", "q": "Care fluviu din America de Sud are cel mai mare debit din lume?", "o": ["Nil", "Gange", "Mississippi", "Amazon"], "a": 3, "e": "Amazonul."}
+- {"id": "rg6-a13", "t": "mcq", "lectie": "america-hidrografia", "sec": "lacuri", "q": "Care lac din America de Nord face parte din Marile Lacuri?", "o": ["Lacul Titicaca", "Lacul Superior", "Lacul Baikal", "Lacul Victoria"], "a": 1, "e": "Lacul Superior."}
+- {"id": "rg6-a14", "t": "mcq", "lectie": "america-pozitia", "sec": "istm", "q": "Ce două oceane leagă Canalul Panama?", "o": ["Indianul cu Pacificul", "Arcticul cu Atlanticul", "Atlanticul cu Pacificul", "Indianul cu Atlanticul"], "a": 2, "e": "Atlantic și Pacific."}
+- {"id": "rg6-a15", "t": "mcq", "lectie": "brazilia", "sec": "natural", "q": "Care e capitala Braziliei?", "o": ["Rio de Janeiro", "São Paulo", "Buenos Aires", "Brasília"], "a": 3, "e": "Brasília."}
+- {"id": "rg6-a16", "t": "mcq", "lectie": "statele-unite", "sec": "natural", "q": "Care e capitala Statelor Unite?", "o": ["Washington, D.C.", "New York", "Los Angeles", "Chicago"], "a": 0, "e": "Washington, D.C."}
+- {"id": "rg6-a17", "t": "mcq", "lectie": "australia-natura", "sec": "pozitia", "q": "Care e cel mai mic continent?", "o": ["Australia", "Europa", "Antarctica", "America de Sud"], "a": 0, "e": "Australia."}
+- {"id": "rg6-a18", "t": "mcq", "lectie": "australia-unicitate", "sec": "animale", "q": "Ce grup de animale e tipic pentru Australia?", "o": ["felinele mari", "marsupialele", "elefanții", "urșii polari"], "a": 1, "e": "Cangurul, koala."}
+- {"id": "rg6-a19", "t": "mcq", "lectie": "oceania", "sec": "insule", "q": "Câte mari grupuri de insule are Oceania?", "o": ["unul singur", "două grupuri", "trei grupuri", "șapte grupuri"], "a": 2, "e": "Melanezia, Micronezia, Polinezia."}
+- {"id": "rg6-a20", "t": "mcq", "lectie": "antarctica", "sec": "clima", "q": "Care e cel mai rece continent?", "o": ["Asia", "Africa", "Australia", "Antarctica"], "a": 3, "e": "Antarctica."}
+- {"id": "rg6-a21", "t": "mcq", "lectie": "sahara", "sec": "sahel", "q": "Cum se numește fâșia semiaridă de la marginea sudică a Saharei?", "o": ["Gobi", "Sahel", "Pampa", "Taiga"], "a": 1, "e": "Sahel."}
+- {"id": "rg6-a22", "t": "mcq", "lectie": "mediul-degradarea", "sec": "incalzire", "q": "Ce gaz contribuie mult la efectul de seră?", "o": ["azotul pur", "heliul", "dioxidul de carbon", "argonul"], "a": 2, "e": "CO₂."}
+- {"id": "rg6-a23", "t": "mcq", "lectie": "mediul-componente", "sec": "tipuri", "q": "Cum se numește mediul rezultat din transformarea de către om?", "o": ["mediu natural", "mediu abisal", "mediu polar", "mediu antropic"], "a": 3, "e": "Antropic."}
+- {"id": "rg6-a24", "t": "mcq", "lectie": "asia-india", "sec": "natural", "q": "Care e capitala Indiei?", "o": ["New Delhi", "Mumbai", "Calcutta", "Chennai"], "a": 0, "e": "New Delhi."}
+- {"id": "rg6-a25", "t": "mcq", "lectie": "asia-coreea", "sec": "state", "q": "Care e capitala Coreei de Sud?", "o": ["Seul", "Phenian", "Pusan", "Tōkyō"], "a": 0, "e": "Seul."}
+- {"id": "rg6-b01", "t": "tf", "lectie": "asia-pozitia", "sec": "pozitie", "q": "Asia e cel mai mare continent.", "a": true, "e": "Da."}
+- {"id": "rg6-b02", "t": "tf", "lectie": "asia-clima", "sec": "musoni", "q": "Musonul de vară bate dinspre ocean spre uscat.", "a": true, "e": "Aduce ploi."}
+- {"id": "rg6-b03", "t": "tf", "lectie": "asia-hidrografia", "sec": "lacuri", "q": "Marea Caspică e cel mai mare lac din Asia.", "a": true, "e": "Da."}
+- {"id": "rg6-b04", "t": "tf", "lectie": "asia-harta-politica", "sec": "state", "q": "Asia are mai multe state decât Africa.", "a": false, "e": "Africa are mai multe state decât Asia (54 față de 47)."}
+- {"id": "rg6-b05", "t": "tf", "lectie": "africa-relieful", "sec": "desert", "q": "Sahara se află în sudul Africii.", "a": false, "e": "Se află în nord."}
+- {"id": "rg6-b06", "t": "tf", "lectie": "africa-ape-clima", "sec": "fluvii", "q": "Nilul curge spre Marea Mediterană.", "a": true, "e": "Da."}
+- {"id": "rg6-b07", "t": "tf", "lectie": "africa-populatia", "sec": "crestere", "q": "Africa are populație tânără și în creștere rapidă.", "a": true, "e": "Da."}
+- {"id": "rg6-b08", "t": "tf", "lectie": "america-pozitia", "sec": "istm", "q": "America de Nord și America de Sud sunt legate printr-un istm.", "a": true, "e": "Istmul Panama."}
+- {"id": "rg6-b09", "t": "tf", "lectie": "america-relieful", "sec": "cordilieri", "q": "Anzii se află în America de Sud.", "a": true, "e": "Da."}
+- {"id": "rg6-b10", "t": "tf", "lectie": "america-orase", "sec": "megalopolis", "q": "Boswash e un megalopolis din America de Nord.", "a": true, "e": "Da."}
+- {"id": "rg6-b11", "t": "tf", "lectie": "australia-natura", "sec": "pozitia", "q": "Australia se află numai în emisfera nordică.", "a": false, "e": "E în emisfera sudică."}
+- {"id": "rg6-b12", "t": "tf", "lectie": "australia-unicitate", "sec": "izolare", "q": "Marsupialele sunt tipice pentru Australia.", "a": true, "e": "Da."}
+- {"id": "rg6-b13", "t": "tf", "lectie": "antarctica", "sec": "descoperire", "q": "Antarctica are populație permanentă numeroasă.", "a": false, "e": "Doar cercetători, temporar."}
+- {"id": "rg6-b14", "t": "tf", "lectie": "oceania", "sec": "insule", "q": "Hawaii face parte din Polinezia.", "a": true, "e": "Da."}
+- {"id": "rg6-b15", "t": "tf", "lectie": "mediul-degradarea", "sec": "poluarea", "q": "Poluarea poate afecta aerul, apa și solul.", "a": true, "e": "Da."}
+- {"id": "rg6-b16", "t": "tf", "lectie": "mediul-componente", "sec": "componente", "q": "Aerul e o componentă naturală abiotică.", "a": true, "e": "Da."}
+- {"id": "rg6-b17", "t": "tf", "lectie": "asia-orase", "sec": "orase", "q": "Tōkyō e capitala Chinei.", "a": false, "e": "Capitala Japoniei."}
+- {"id": "rg6-b18", "t": "tf", "lectie": "egipt", "sec": "oameni", "q": "Cairo e capitala Egiptului.", "a": true, "e": "Da."}
+- {"id": "rg6-c01", "t": "fill", "lectie": "asia-pozitia", "sec": "vecini", "q": "Strâmtoarea ___ desparte Asia de ___ de Nord.", "a": ["Bering", "America"], "o": ["Bering", "America", "Africa", "Europa"], "e": "Bering; America."}
+- {"id": "rg6-c02", "t": "fill", "lectie": "asia-relieful", "sec": "himalaya", "q": "Everest se află în munții ___, pe continentul ___.", "a": ["Himalaya", "Asia"], "o": ["Himalaya", "Asia", "Anzi", "Africa"], "e": "Himalaya, Asia."}
+- {"id": "rg6-c03", "t": "fill", "lectie": "africa-relieful", "sec": "desert", "q": "Cel mai întins deșert cald, ___, e în nordul ___.", "a": ["Sahara", "Africii"], "o": ["Sahara", "Africii", "Gobi", "Asiei"], "e": "Sahara, Africa."}
+- {"id": "rg6-c04", "t": "fill", "lectie": "america-hidrografia", "sec": "fluvii", "q": "Fluviul ___ curge prin America de ___.", "a": ["Amazon", "Sud"], "o": ["Amazon", "Sud", "Nil", "Nord"], "e": "Amazon, Sud."}
+- {"id": "rg6-c05", "t": "fill", "lectie": "australia-unicitate", "sec": "animale", "q": "Cangurul face parte din grupul ___ și trăiește în ___.", "a": ["marsupialelor", "Australia"], "o": ["marsupialelor", "Australia", "felinelor", "Africa"], "e": "Marsupiale, Australia."}
+- {"id": "rg6-c06", "t": "fill", "lectie": "antarctica", "sec": "clima", "q": "___ este cel mai ___ continent.", "a": ["Antarctica", "rece"], "o": ["Antarctica", "rece", "Asia", "cald"], "e": "Antarctica, rece."}
+- {"id": "rg6-c07", "t": "fill", "lectie": "egipt", "sec": "oameni", "q": "Capitala Egiptului este ___, așezat pe fluviul ___.", "a": ["Cairo", "Nil"], "o": ["Cairo", "Nil", "Alexandria", "Congo"], "e": "Cairo, pe Nil."}
+- {"id": "rg6-c08", "t": "fill", "lectie": "mediul-degradarea", "sec": "incalzire", "q": "Un gaz cu efect de seră e ___, iar efectul duce la încălzirea ___ globale.", "a": ["CO₂", "climatică"], "o": ["CO₂", "climatică", "azot", "politică"], "e": "CO₂."}
+- {"id": "rg6-d01", "t": "match", "lectie": "asia-pozitia", "sec": "extreme", "q": "Potrivește strâmtoarea cu zona.", "pairs": [["Bering", "Asia – America de Nord"], ["Gibraltar", "Europa – Africa"], ["Magellan", "America de Sud"]], "e": "Strâmtori."}
+- {"id": "rg6-d02", "t": "match", "lectie": "africa-ape-clima", "sec": "fluvii", "q": "Potrivește fluviul cu continentul.", "pairs": [["Nil", "Africa"], ["Amazon", "America de Sud"], ["Chang Jiang", "Asia"]], "e": "Fluvii."}
+- {"id": "rg6-d03", "t": "match", "lectie": "america-relieful", "sec": "cordilieri", "q": "Potrivește lanțul cu continentul.", "pairs": [["Anzi", "America de Sud"], ["Munții Stâncoși", "America de Nord"], ["Himalaya", "Asia"]], "e": "Munți."}
+- {"id": "rg6-d04", "t": "match", "lectie": "oceania", "sec": "insule", "q": "Potrivește insula cu grupul.", "pairs": [["Hawaii", "Polinezia"], ["Noua Guinee", "Melanezia"], ["Guam", "Micronezia"]], "e": "Grupuri."}
+- {"id": "rg6-d05", "t": "match", "lectie": "asia-orase", "sec": "orase", "q": "Potrivește orașul cu statul.", "pairs": [["Tōkyō", "Japonia"], ["New York", "Statele Unite"], ["Cairo", "Egipt"]], "e": "Orașe."}
+- {"id": "rg6-d06", "t": "match", "lectie": "mediul-componente", "sec": "componente", "q": "Potrivește exemplul cu tipul de componentă.", "pairs": [["aerul", "abiotică"], ["lupul", "biotică"], ["autostrada", "antropică"]], "e": "Tipuri."}
+- {"id": "rg6-d07", "t": "match", "lectie": "australia-natura", "sec": "pozitia", "q": "Potrivește continentul cu emisfera principală.", "pairs": [["Australia", "sudică"], ["Europa", "nordică"], ["Antarctica", "polară sudică"]], "e": "Emisfere."}
+- {"id": "rg6-d08", "t": "match", "lectie": "sahara", "sec": "natura", "q": "Potrivește zona cu clima.", "pairs": [["Sahara", "tropical aridă"], ["Siberia", "temperat continentală aspră"], ["Amazonia", "ecuatorială"]], "e": "Climă."}
+- {"id": "rg6-e01", "t": "num", "aplicatie": true, "lectie": "asia-relieful", "sec": "caracteristici", "q": "Everest are 8 850 m (valoarea din manual), iar Aconcagua 6 960 m. Cu câți metri e mai înalt Everest?", "a": 1890, "u": "m", "e": "8 850 − 6 960 = 1 890."}
+- {"id": "rg6-e02", "t": "num", "aplicatie": true, "lectie": "africa-populatia", "sec": "crestere", "q": "O țară are 20 mil. loc. și o creștere de 3% pe an. Cu câte mii crește populația într-un an?", "a": 600, "u": "mii", "e": "20 000 000 · 3% = 600 000 = 600 mii."}
+- {"id": "rg6-e03", "t": "num", "aplicatie": true, "lectie": "australia-natura", "sec": "pozitia", "q": "Australia are 7,7 mil. km², iar Europa 10 mil. km². Cu câte milioane km² e mai mică Australia?", "a": 2.3, "u": "mil. km²", "e": "10 − 7,7 = 2,3.", "tol": 0.05}
+- {"id": "rg6-e04", "t": "num", "aplicatie": true, "lectie": "asia-orase", "sec": "orase", "q": "În 2010 erau 15 megaorașe în Asia, iar în 2023 erau 21. Cu câte au crescut?", "a": 6, "u": "megaorașe", "e": "21 − 15 = 6."}
+- {"id": "rg6-e05", "t": "mcq", "aplicatie": true, "lectie": "america-pozitia", "sec": "extreme", "q": "Un avion zboară de la Panama spre sud și ajunge pe un continent. Care?", "o": ["America de Sud", "America de Nord", "Africa", "Europa"], "a": 0, "e": "Spre sud de Panama e America de Sud."}
+- {"id": "rg6-e06", "t": "mcq", "aplicatie": true, "lectie": "mediul-degradarea", "sec": "incalzire", "q": "Ce măsură ajută cel mai direct la reducerea încălzirii globale?", "o": ["reducerea emisiilor de CO₂", "tăierea pădurilor tropicale", "arderea mai multor cărbuni", "mai multe fabrici fără filtre"], "a": 0, "e": "Mai puțin CO₂."}
+- {"id": "rg6-e07", "t": "fill", "aplicatie": true, "lectie": "asia-pozitia", "sec": "pozitie", "q": "Asia se află în emisfera ___, iar Australia în emisfera ___.", "a": ["nordică", "sudică"], "o": ["nordică", "sudică", "estică", "vestică"], "e": "Nord, sud."}
+- {"id": "rg6-e08", "t": "match", "aplicatie": true, "lectie": "africa-relieful", "sec": "munti", "q": "Potrivește vârful cu continentul.", "pairs": [["Kilimanjaro", "Africa"], ["Aconcagua", "America de Sud"], ["Everest", "Asia"]], "e": "Vârfuri."}

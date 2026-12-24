@@ -18,3 +18,6 @@ unitati:
     lectii: [australia-natura, australia-oamenii, australia-unicitate, oceania, antarctica, australia-oceania-recapitulare]
   - titlu: Elemente de geografia mediului înconjurător
     lectii: [mediul-componente, mediul-degradarea, mediul-recapitulare]
+  - titlu: Test final, recapitulare pe tot anul
+    eticheta: Test final
+    lectii: []
