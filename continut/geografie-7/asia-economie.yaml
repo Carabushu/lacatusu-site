@@ -1,0 +1,137 @@
+slug: asia-economie
+titlu: "Activitățile economice și contrastele economice din Asia"
+eticheta: "Geografie · Unitatea 1 · Lecția 10"
+intrebare: "De ce unele țări asiatice sunt printre cele mai bogate din lume, iar altele printre cele mai sărace?"
+intro: "Afli cum arată agricultura, industria, transporturile și comerțul în Asia și de ce regiunile continentului sunt atât de diferite din punct de vedere economic."
+durata: cam 30 de minute
+descriere: "Activitățile economice din Asia – geografie clasa a VII-a: agricultură comercială și de subzistență, industrie, transporturi, comerț, contraste economice (China, Japonia, India)."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O fabrică cu coș, un tractor și o navă într-o balanță">
+  <rect x="40" y="130" width="90" height="80" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <rect x="55" y="80" width="18" height="50" fill="rgba(255,255,255,.4)" stroke="#fff" stroke-width="3"/>
+  <circle cx="230" cy="190" r="22" fill="none" stroke="#fff" stroke-width="5"/><circle cx="300" cy="200" r="14" fill="none" stroke="#fff" stroke-width="5"/>
+  <path d="M215 180L225 140L275 140L285 190L310 190" fill="none" stroke="#fff" stroke-width="5"/>
+  <path d="M30 250L370 250" stroke="#fff" stroke-width="3"/>
+  <path d="M120 270L280 270L260 290L140 290Z" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  </svg>
+ghiceste:
+  intrebare: "Care stat asiatic, aproape lipsit de resurse naturale și dependent de importuri de alimente și carburanți, e totuși o mare putere economică?"
+  variante: "a) Mongolia · b) Japonia · c) Arabia Saudită"
+  raspuns: |
+    **b) Japonia.** E aproape lipsită de resurse naturale, dar are industrie de înalt nivel tehnologic (deține 60% din roboții industriali ai lumii), agricultură intensivă și transporturi performante; după manual, a treia putere economică a lumii.
+laborator_start: nu
+sectiuni:
+- id: agricultura
+  titlu: "Agricultura"
+  toc: Agricultura
+  md: |
+    Agricultura e principalul domeniu economic în cele mai multe state. Se disting **două orientări**:
+
+    :::cards
+    **Agricultura comercială**: procedee moderne, **mecanizare**, **chimizare**, **irigații**; caracter **intensiv**, producții ridicate, **destinate vânzării**. E specifică statelor dezvoltate.
+    **Agricultura de subzistență**: bazată pe **munca directă a oamenilor**, caracter **extensiv**, culturi (în general) **neirigate**, **păstorit nomad**, producții reduse, pentru **hrana familiei**.
+    :::
+
+    Pe harta agricolă a Asiei se disting **areale** specifice: **plantații** (cafea, cacao, cauciuc, bumbac) în sud și sud-est, **cultura orezului** în est și sud-est (cele mai întinse din lume, în clime musonice), **cereale** (grâu) cu creșterea animalelor, **culturi mediteraneene** (citrice, măslini, viță-de-vie), **creșterea extensivă a animalelor** și **păstoritul nomad**, **cultura extensivă a cerealelor** și, pe spații întinse din nord, centru și sud-vest, **terenuri neproductive** (ghețari, deșerturi).
+
+    :::sortare Comercială sau de subzistență?
+    nota: Gândește-te la tehnică și la scopul producției.
+    cutii: Agricultură comercială | Agricultură de subzistență
+    - Recoltare mecanizată a grâului în China | 1 | Mecanizare, producții mari, pentru vânzare.
+    - Irigații, îngrășăminte și utilaje moderne | 1 | Chimizare și irigații cresc producțiile.
+    - Producții destinate vânzării | 1 | Scopul e comercializarea.
+    - Cultivarea tradițională a orezului, cu muncă manuală (Laos) | 2 | Muncă directă a oamenilor.
+    - Păstorit nomad (Mongolia) | 2 | Producții reduse, pentru traiul familiei.
+    - Culturi neirigate, pentru hrana locuitorilor | 2 | Caracter extensiv.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce tip de agricultură e recoltarea mecanizată a grâului?
+    Fotografia din manual arată o combină care recoltează grâu în China.
+    - Se folosesc utilaje (**mecanizare**) și producțiile sunt mari.
+    - Produsul se vinde, nu e doar pentru familie.
+    - Deci e **agricultură comercială**.
+    :::
+
+    :::randul Rândul tău: păstoritul nomad
+    Păstoritul nomad din Mongolia aparține agriculturii comerciale sau de subzistență? Scrie tipul, într-un cuvânt.
+    raspuns: subzistență
+    indiciu: Producțiile sunt reduse și folosesc nevoilor familiei.
+    rezolvare: Păstoritul nomad aparține agriculturii **de subzistență**.
+    :::
+
+    [[mini]]
+- id: industria
+  titlu: "Industria"
+  toc: Industria
+  md: |
+    Resursele bogate și nevoile mari de consum au dezvoltat **industria**. Ramurile prelucrătoare sunt mai dezvoltate în **Asia de Est și de Sud-Est** (Japonia, China, Coreea de Sud, Indonezia, Thailanda), iar cele **extractive** în **Regiunea Golfului Persic** (Arabia Saudită, Iran, Irak, Kuweit, Emiratele Arabe Unite).
+
+    :::cards
+    **Metalurgică (oțel)**: China, Japonia, India, Coreea de Sud.
+    **Autovehicule și tractoare**: China, Japonia, Coreea de Sud, India.
+    **Navală**: Coreea de Sud, China, Japonia.
+    **Electronică**: China, Coreea de Sud, Japonia.
+    **Îmbrăcăminte și încălțăminte**: China, India, Bangladesh, Pakistan, Vietnam.
+    **Extractivă** (petrol, gaze, cărbuni): statele din Golful Persic, Rusia, China, India, Indonezia.
+    :::
+
+    [[mini]]
+- id: servicii
+  titlu: "Transporturi, comerț și contraste"
+  toc: Servicii
+  md: |
+    Asia are **toate sistemele de transport**, dar dezvoltate inegal:
+
+    :::cards
+    **Căi ferate**: foarte dense în statele mari, aproape lipsă în Asia Centrală; **trenuri de mare viteză** (Japonia, China, Coreea de Sud) și **maglev**, care folosesc levitația magnetică.
+    **Rutier**: rețea mai bine repartizată decât cea feroviară, dens în Japonia, China, Coreea de Sud, India. **China** are cea mai mare rețea de autostrăzi.
+    **Maritim și aerian**: porturi mari (**Singapore**, **Shanghai**); trei din primele 10 aeroporturi ale lumii sunt în Asia (**Dubai**, **Istanbul**, **New Delhi**, 2022).
+    **Comerț și turism**: importurile aduc ce lipsește, exporturile aduc venituri; turismul cultural e foarte important.
+    :::
+
+    **Contraste economice**: unele state sunt puternic dezvoltate (**China** pe locul 2, **Japonia** pe locul 3, după manual; apoi India, Coreea de Sud, Indonezia, Arabia Saudită), dar cele mai multe sunt în curs de dezvoltare sau slab dezvoltate (**Tadjikistan**, **Yemen**, **Mongolia**, **Laos**, **Timorul de Est**). Diferențele vin din factori **naturali**, **istorici**, **politici** și din **resursele umane**.
+
+    :::sci Ce știe știința azi: locul Japoniei în lume
+    Manualul spune că Japonia e a treia putere economică. În clasamentele FMI din 2023–2024 după PIB nominal, **Germania** a depășit Japonia, care a coborât pe locul 4. La test scrii ce spune manualul. Tot în manual, rețeaua de autostrăzi a Chinei e dată greșit „170 mil. km”: este de peste **170 000 km**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Agricultura comercială**: mecanizare, chimizare, irigații, producții ridicate, pentru vânzare. **De subzistență**: muncă directă, extensivă, pentru hrana familiei."
+- "**Orezul** se cultivă în est și sud-est; păstoritul nomad și terenurile neproductive apar în interior și nord."
+- "Industria prelucrătoare e dezvoltată în **Asia de Est și de Sud-Est**; cea **extractivă**, în zona **Golfului Persic**."
+- "**Japonia**, **China** și **Coreea de Sud** sunt lideri în **navale**, **autovehicule**, **electronică**, **oțel**; trenuri de mare viteză și **maglev**."
+- "Asia are **mari contraste economice**: state puternic dezvoltate (China, Japonia) și state slab dezvoltate (Tadjikistan, Yemen, Laos)."
+greseli:
+- ["Agricultura de subzistență folosește multe utilaje și irigații.", "Asta e agricultura comercială; cea de subzistență se bazează pe munca directă."]
+- ["Japonia are resurse naturale bogate și de aceea e o putere economică.", "Japonia e aproape lipsită de resurse; reușita ei vine din tehnologie."]
+- ["Căile ferate sunt dense în toată Asia.", "Sunt aproape inexistente în Asia Centrală."]
+- ["Toate statele Asiei au aceeași dezvoltare economică.", "Asia are mari contraste regionale."]
+glosar:
+- [agricultură comercială, "agricultură modernă, cu producții mari, făcută pentru vânzare"]
+- [agricultură de subzistență, "agricultură făcută pentru hrana familiei, cu muncă directă"]
+- [păstorit nomad, "creșterea animalelor mutându-le de la un loc la altul"]
+- [maglev, "tren care levitează magnetic deasupra șinei"]
+- [industrie extractivă, "ramură care scoate resursele din sol sau subsol"]
+- [contraste economice, "diferențe mari de dezvoltare între state sau regiuni"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Lecția 10."
+- "[List of countries by GDP (nominal)](https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)) (Wikipedia, după FMI)."
+- "[Expressways of China](https://en.wikipedia.org/wiki/Expressways_of_China) (Wikipedia): lungimea rețelei de autostrăzi."
+linkuri_subsol:
+- [asia-india.html, "Studiu de caz: India"]
+intrebari:
+- {id: g10s-m1, at: agricultura, sec: agricultura, t: mcq, q: "Care agricultură are producții destinate vânzării?", o: ["agricultura comercială", "agricultura de subzistență", "agricultura extensivă a nomazilor"], a: 0, e: "Cea comercială."}
+- {id: g10s-m2, at: agricultura, sec: agricultura, t: tf, q: "Păstoritul nomad e o formă de agricultură de subzistență.", a: true, e: "Producții reduse, pentru traiul familiei."}
+- {id: g10s-m3, at: industria, sec: industria, t: mcq, q: "Unde sunt mai dezvoltate ramurile extractive?", o: ["în Asia Centrală, fără petrol", "în zona Golfului Persic", "doar în Japonia"], a: 1, e: "Arabia Saudită, Iran, Irak, Kuweit, Emiratele Arabe Unite."}
+- {id: g10s-m4, at: industria, sec: industria, t: match, q: "Potrivește industria cu un stat lider.", pairs: [["navală", "Coreea de Sud"], ["îmbrăcăminte", "Bangladesh"], ["autovehicule", "Japonia"]], e: "Mai multe state sunt lideri în aceeași ramură."}
+- {id: g10s-m5, at: servicii, sec: servicii, t: tf, q: "Trenurile maglev folosesc levitația magnetică.", a: true, e: "Forțe magnetice ridică și propulsează vehiculul."}
+- {id: g10s-m6, at: servicii, sec: servicii, t: mcq, q: "Care dintre aceste orașe e un important port asiatic, citat în manual?", o: ["Shanghai", "Rotterdam", "Marsilia"], a: 0, e: "Shanghai, alături de Singapore."}
+- {id: g10s-1, at: final, sec: agricultura, t: mcq, q: "Care dintre acestea ține de agricultura comercială?", o: ["munca directă, cu producții mici și neirigate", "păstoritul nomad, cu animale mutate sezonier", "mecanizarea, chimizarea și irigațiile", "cultura extensivă, pe terenuri neirigate"], a: 2, e: "Mecanizare, chimizare, irigații."}
+- {id: g10s-2, at: final, sec: agricultura, t: tf, q: "Culturile de orez sunt cele mai întinse din lume în estul și sud-estul Asiei.", a: true, e: "Regiuni musonice."}
+- {id: g10s-3, at: final, sec: agricultura, t: fill, q: "Agricultura ___ este intensivă și pentru vânzare, iar cea de ___ este extensivă.", a: ["comercială", "subzistență"], o: ["comercială", "subzistență", "nomadă", "industrială"], e: "Comercială vs. subzistență."}
+- {id: g10s-4, at: final, sec: industria, t: match, q: "Potrivește ramura industrială cu produsul.", pairs: [["navală", "nave"], ["electronică", "aparatură electronică"], ["metalurgică", "oțel"], ["textilă", "îmbrăcăminte"]], e: "Fiecare ramură produce bunuri diferite."}
+- {id: g10s-5, at: final, sec: industria, t: mcq, q: "În ce regiune sunt mai dezvoltate industriile prelucrătoare?", o: ["Asia Centrală, în zonele aride", "Asia de Nord, lângă Cercul Polar", "Asia de Vest, în zona petrolului", "Asia de Est și de Sud-Est"], a: 3, e: "Japonia, China, Coreea de Sud, Indonezia, Thailanda."}
+- {id: g10s-6, at: final, sec: servicii, t: mcq, q: "Care tip de căi de comunicație e dezvoltat și răspândit mai uniform decât celelalte?", o: ["feroviar", "rutier", "fluvial", "aerian"], a: 1, e: "Rețeaua rutieră e mai bine repartizată decât cea feroviară."}
+- {id: g10s-7, at: final, sec: servicii, t: tf, q: "Japonia e o mare putere economică, deși nu are resurse naturale importante.", a: true, e: "Pentru că are industrie tehnologică, nu pentru resurse."}
+- {id: g10s-8, at: final, sec: servicii, t: tf, q: "Asia nu are contraste economice mari între state.", a: false, e: "Fals: de la China și Japonia până la Tadjikistan, Yemen sau Laos."}

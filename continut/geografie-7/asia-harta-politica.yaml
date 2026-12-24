@@ -1,0 +1,121 @@
+slug: asia-harta-politica
+titlu: "Harta politică a Asiei"
+eticheta: "Geografie · Unitatea 1 · Lecția 6"
+intrebare: "De ce harta politică a Asiei trebuie redesenată, uneori, într-o singură viață de om?"
+intro: "Afli câte state are Asia, cum se grupează în regiuni, care sunt transcontinentale, cum au apărut noi state și care sunt monarhiile."
+durata: cam 30 de minute
+descriere: "Harta politică a Asiei – geografie clasa a VII-a: 47 de state, regiuni, foste colonii, fostul bloc sovietic, state transcontinentale, monarhii și Taiwan."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un continent împărțit în multe țări colorate diferit">
+  <path d="M30 60L150 40L260 55L370 80L360 160L280 200L200 180L150 230L90 190L40 130Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"/>
+  <path d="M150 40L170 120L90 130" fill="none" stroke="#fff" stroke-width="3"/>
+  <path d="M170 120L260 55M170 120L200 180M260 120L280 200M260 120L360 160" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="60" y="270" fill="#fff" font-size="22" font-weight="700">frontiere politice</text>
+  </svg>
+ghiceste:
+  intrebare: "Care este cel mai nou stat al Asiei, a cărui independență a fost recunoscută în 2002?"
+  variante: "a) Bangladesh · b) Kazahstan · c) Timorul de Est"
+  raspuns: |
+    **c) Timorul de Est.** Se află în sud-estul Asiei; Bangladesh a devenit independent mult mai devreme, iar Kazahstanul s-a desprins din URSS în 1991.
+laborator_start: harta
+sectiuni:
+- id: state
+  titlu: "Câte state, câte regiuni"
+  toc: State și regiuni
+  md: |
+    [[lab harta]]
+
+    Asia are astăzi **47 de state**, plus teritorii în situații politice speciale (de exemplu **Taiwan**, provincie chineză autoproclamată stat, a cărei independență nu e recunoscută nici de China, nici de majoritatea statelor lumii). Statele diferă ca **întindere**, **număr de locuitori** și **nivel de dezvoltare**. Deși în Asia monarhia a apărut acum peste **5 000 de ani**, azi majoritatea statelor sunt **republici**.
+
+    După poziție, statele se grupează în **șase regiuni**: Asia de **Nord**, **Centrală**, de **Est**, de **Sud-Est**, de **Sud** și de **Vest și Sud-Vest**. Vechea denumire europeană împarte Asia în **Orientul Apropiat** (partea asiatică de la Marea Mediterană), **Orientul Mijlociu** (Peninsula Arabia și zona din estul Golfului Persic) și **Orientul Îndepărtat** (**Extremul Orient**, estul și sud-estul).
+
+    :::curios Cea mai veche capitală din lume
+    Asia a fost leagănul primelor civilizații (**mesopotamiană**, **indiană**, **chineză**) și al primelor orașe-stat (Ur, Uruk, Kiș). Aici e și **Damascul**, considerat cea mai veche capitală din lume. Au existat imperii vaste (mongol, otoman, țarist) și colonii ale puterilor maritime europene.
+    :::
+
+    [[mini]]
+- id: schimbari
+  titlu: "Cum s-a schimbat harta"
+  toc: Schimbările
+  md: |
+    În perioada contemporană, harta politică a Asiei s-a schimbat mult:
+
+    :::cards
+    **Independențe după destrămarea imperiilor coloniale**: **India**, **Pakistan**, **Bangladesh**, **Vietnam** și altele. **Indonezia** a fost colonie olandeză („Indiile de Est Olandeze”).
+    **Destrămarea URSS**: nouă state asiatice provin din fostul bloc sovietic (Armenia, Azerbaidjan, Georgia, **Federația Rusă**, Kazahstan, Kârgâzstan, Tadjikistan, Turkmenistan, Uzbekistan). Cel mai întins este **Federația Rusă**, care are teritoriu și în Europa.
+    **Cel mai nou stat**: **Timorul de Est**, din sud-estul Asiei (independență recunoscută în **2002**).
+    :::
+
+    La vest, limitele fizico-geografice nu coincid cu cele politice. Sunt **state transcontinentale** (Asia și Europa): **Federația Rusă**, **Kazahstan**, **Azerbaidjan**, **Georgia** și **Turcia**; Armenia are legături cu Europa. **Sinai** e o peninsulă asiatică, dar aparține politic statului african **Egipt**, iar **Cipru**, aproape de țărmul asiatic, e considerat european prin apartenența la Uniunea Europeană. Capitala Federației Ruse, **Moscova**, e în Europa, de aceea nu apare marcată pe harta politică a Asiei.
+
+    :::curios Exclavele
+    Unele state au **exclave**, teritorii aflate în afara frontierelor lor. De exemplu **Azerbaidjan** are exclava **Nahicevan**, despărțită de restul țării de Armenia.
+    :::
+
+    [[mini]]
+- id: monarhii
+  titlu: "Monarhiile Asiei"
+  toc: Monarhii
+  md: |
+    Majoritatea statelor sunt republici, dar unele păstrează **monarhia**:
+
+    - în **aria arabă** (7): Arabia Saudită, Bahrain, Iordania, Kuweit, Oman, Qatar, Emiratele Arabe Unite;
+    - în **zona pacifică** (5): Cambodgia, Thailanda, Malaysia, Brunei, Japonia;
+    - **Bhutan**, oarecum izolat, la poalele Munților Himalaya.
+
+    :::rezolvat Exemplu rezolvat: câte monarhii are Asia în total?
+    Aduni monarhiile din cele trei grupe.
+    - Aria arabă: **7** state.
+    - Zona pacifică: **5** state.
+    - Bhutan: **1** stat.
+    - Total: 7 + 5 + 1 = **13 monarhii**.
+    :::
+
+    :::randul Rândul tău: monarhiile care nu sunt arabe
+    Câte monarhii din Asia nu aparțin ariei arabe?
+    raspuns: 6
+    indiciu: Adună monarhiile din zona pacifică și Bhutan.
+    rezolvare: 5 (zona pacifică) + 1 (Bhutan) = **6**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Asia are **47 de state** și teritorii cu statut special (de exemplu **Taiwan**); majoritatea statelor sunt **republici**."
+- "Statele se grupează în **șase regiuni**: Nord, Centrală, Est, Sud-Est, Sud, Vest și Sud-Vest."
+- "**Transcontinentale**: **Federația Rusă**, **Kazahstan**, **Azerbaidjan**, **Georgia**, **Turcia**."
+- "**Federația Rusă** e cel mai întins stat provenit din URSS; **Timorul de Est** e cel mai nou stat al Asiei (independență recunoscută în 2002)."
+- "Asia are **13 monarhii**: 7 în aria arabă, 5 în zona pacifică și Bhutan."
+greseli:
+- ["Moscova apare pe harta politică a Asiei.", "Moscova e în Europa, de aceea capitala Federației Ruse nu apare pe harta Asiei."]
+- ["Cipru e un stat din Asia, deoarece e aproape de țărm.", "E considerat european, prin apartenența la UE."]
+- ["Taiwan e recunoscut ca stat independent de toate statele lumii.", "Independența lui nu e recunoscută nici de China, nici de majoritatea statelor."]
+- ["Asia are doar monarhii.", "Majoritatea statelor sunt republici; sunt 13 monarhii."]
+glosar:
+- [stat transcontinental, "stat al cărui teritoriu e pe două continente"]
+- [exclavă, "teritoriu al unui stat aflat în afara frontierelor sale"]
+- [Orientul Apropiat, "partea asiatică de la Marea Mediterană"]
+- [Extremul Orient, "estul și sud-estul Asiei (Orientul Îndepărtat)"]
+- [monarhie, "stat condus de un rege, emir, sultan sau împărat"]
+- [fost bloc sovietic, "statele care au făcut parte din URSS"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Lecția 6."
+- "[List of sovereign states and dependencies in Asia](https://en.wikipedia.org/wiki/List_of_sovereign_states_and_dependent_territories_in_Asia) (Wikipedia)."
+- "[Nakhchivan](https://en.wikipedia.org/wiki/Nakhchivan_Autonomous_Republic) (Wikipedia): exclava Azerbaidjanului."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-diversitate.html, "Lecția următoare: Diversitatea umană"]
+intrebari:
+- {id: g6s-m1, at: state, sec: state, t: mcq, q: "Câte state are Asia, după manual?", o: ["37", "47", "57"], a: 1, e: "47 de state, plus teritorii cu statut special."}
+- {id: g6s-m2, at: state, sec: state, t: tf, q: "Majoritatea statelor Asiei sunt monarhii.", a: false, e: "Fals: majoritatea sunt republici."}
+- {id: g6s-m3, at: schimbari, sec: schimbari, t: mcq, q: "Care e cel mai întins stat provenit din URSS?", o: ["Kazahstan", "Federația Rusă", "Uzbekistan"], a: 1, e: "Federația Rusă, care are teritoriu și în Europa."}
+- {id: g6s-m4, at: schimbari, sec: schimbari, t: match, q: "Potrivește statul cu situația lui.", pairs: [["Timorul de Est", "cel mai nou stat asiatic"], ["Turcia", "transcontinental"], ["Indonezia", "fostă colonie olandeză"]], e: "Timorul de Est a fost recunoscut independent în 2002."}
+- {id: g6s-m5, at: monarhii, sec: monarhii, t: mcq, q: "Ce stat monarhie e izolat, la poalele Himalayei?", o: ["Bhutan", "Qatar", "Japonia", "Thailanda"], a: 0, e: "Bhutan."}
+- {id: g6s-m6, at: monarhii, sec: monarhii, t: tf, q: "Japonia, Thailanda și Malaysia sunt monarhii.", a: true, e: "Împreună cu Cambodgia și Brunei formează cele cinci din zona pacifică."}
+- {id: g6s-1, at: final, sec: state, t: mcq, q: "Cum se numește vechea denumire pentru estul și sud-estul Asiei?", o: ["Orientul Mijlociu", "Orientul Apropiat", "Extremul Orient", "Orientul Arabic"], a: 2, e: "Extremul Orient (Orientul Îndepărtat)."}
+- {id: g6s-2, at: final, sec: state, t: tf, q: "Taiwan e recunoscut ca stat independent atât de China, cât și de majoritatea statelor lumii.", a: false, e: "Fals: independența nu e recunoscută nici de China, nici de majoritatea statelor."}
+- {id: g6s-3, at: final, sec: schimbari, t: fill, q: "Statul care are Moscova drept capitală se numește ___, iar în sud-est cel mai nou stat e ___ de Est.", a: ["Federația Rusă", "Timorul"], o: ["Federația Rusă", "Timorul", "Kazahstanul", "Bangladesh"], e: "Moscova e capitala Federației Rusă; Timorul de Est e cel mai nou stat."}
+- {id: g6s-4, at: final, sec: schimbari, t: match, q: "Potrivește exemplul cu situația lui.", pairs: [["Sinai", "peninsulă asiatică, politic egipteană"], ["Cipru", "în UE, considerat european"], ["Nahicevan", "exclavă a Azerbaidjanului"]], e: "Limitele fizice nu coincid mereu cu cele politice."}
+- {id: g6s-5, at: final, sec: schimbari, t: mcq, q: "Care dintre aceste state e transcontinental?", o: ["Japonia", "India", "Turcia", "Thailanda"], a: 2, e: "Turcia are teritoriu și în Asia, și în Europa."}
+- {id: g6s-6, at: final, sec: monarhii, t: num, q: "Asia are 7 monarhii în aria arabă, 5 în zona pacifică și Bhutan. Câte monarhii are în total?", a: 13, e: "7 + 5 + 1 = 13."}
+- {id: g6s-7, at: final, sec: monarhii, t: tf, q: "Qatar și Kuweit sunt monarhii din aria arabă.", a: true, e: "Fac parte din cele șapte monarhii arabe."}
+- {id: g6s-8, at: final, sec: state, t: mcq, q: "Cum se numește teritoriul unui stat aflat în afara frontierelor lui?", o: ["enclavă", "exclavă", "arhipelag", "peninsulă"], a: 1, e: "Exclavă; Nahicevanul e exclava Azerbaidjanului."}

@@ -9,7 +9,7 @@ descriere: Continentele lumii (Asia, Africa, cele două Americi, Australia, Ocea
 manual: /mnt/project-files/Geografie_7
 unitati:
   - titlu: Asia. Caracterizare geografică
-    lectii: []
+    lectii: [asia-pozitia, asia-relieful, asia-hidrografia, asia-clima, asia-biogeografie, asia-harta-politica, asia-diversitate, asia-orase, asia-resurse, asia-economie, asia-india, asia-china, asia-japonia, asia-coreea, asia-turcia, asia-contemporana, asia-recapitulare]
   - titlu: Africa. Caracterizare geografică
     lectii: [africa-pozitia, africa-relieful, africa-ape-clima, africa-cadrul-natural, africa-harta-politica, africa-populatia, africa-orasele, africa-probleme, sahara, egipt, rd-congo, africa-de-sud, africa-recapitulare]
   - titlu: America de Nord și America de Sud. Caracterizare geografică

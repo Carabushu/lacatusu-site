@@ -1,0 +1,120 @@
+slug: asia-china
+titlu: "Studiu de caz: China"
+eticheta: "Geografie · Unitatea 1 · Studii de caz"
+intrebare: "Cum pot sta în același stat un deșert fierbinte și ghețari veșnici?"
+intro: "Cunoști China: unde e, cum se schimbă relieful de la vest la est, ce fluvii are, câți oameni trăiesc acolo și de ce e o putere economică."
+durata: cam 30 de minute
+descriere: "China, studiu de caz – geografie clasa a VII-a: relief, climă, fluvii (Chang Jiang, Huang He), populație, orașe (Beijing, Shanghai), economie."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O țară cu munți înalți în vest și o câmpie în est, cu un fluviu care curge spre mare">
+  <path d="M30 70L370 70L360 220L200 270L50 230Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M40 130L70 80L100 130L130 75L160 130Z" fill="rgba(255,255,255,.45)" stroke="#fff" stroke-width="2"/>
+  <path d="M110 190C180 150 220 200 330 140" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <text x="50" y="200" fill="#fff" font-size="18" font-weight="700">vest înalt</text>
+  <text x="260" y="105" fill="#fff" font-size="18" font-weight="700">est jos</text>
+  </svg>
+ghiceste:
+  intrebare: "Pe ce loc se află China, după suprafață, între statele lumii?"
+  variante: "a) pe locul 2 · b) pe locul 1 · c) pe locul 4"
+  raspuns: |
+    **c) Pe locul 4.** Are 9 596 961 km². În Asia e pe locul 2, după Federația Rusă.
+laborator_start: nu
+sectiuni:
+- id: natural
+  titlu: "Cadrul natural"
+  toc: Cadrul natural
+  md: |
+    [[lab harta]]
+
+    **China** (9 596 961 km²) se află în **Asia de Est**, cu o largă deschidere la mările Oceanului Pacific. E al doilea stat asiatic după **Federația Rusă** și al patrulea din lume. Capitala: **Beijing** (21,7 mil. loc.); republică populară; moneda **yuan**. Are și insule mari: **Hainan** și **Taiwan**.
+
+    :::cards
+    **Relief**: **vestul** are lanțuri înalte (**Himalaya**, **Karakorum**, **Kunlun**, **Tian Shan**) care închid depresiuni aride (**Tarim** cu **Taklamakan**, **Junggar**) și **Podișul Tibet**; **estul** e mai jos (**Hinganul Mare**, **Podișul de Loess**, **Depresiunea Sichuan**, **Câmpia Manciuriei**, **Câmpia Yangtze**, **Marea Câmpie Chineză**). Cel mai jos punct: **Depresiunea Turfan** (−154 m).
+    **Clima**: mari diferențe între litoral și vest. **Subtropicală cu ploi de vară** în Marea Câmpie Chineză, **tropical-musonică** spre sud-est, **temperată cu nuanțe excesive** în vest (de aici deșerturi).
+    **Ape**: **Chang Jiang** (Yangtze) și **Huang He** izvorăsc din Podișul Tibet și curg în întregime prin China; mai sunt **Amur**, **Mekong**, **Indus**, **Brahmaputra**. Lacuri dulci (**Poyang**, **Dongting**) și sărate (**Qinghai**, **Namco**); ghețari montani. Circa **35%** din întindere e endoreică.
+    **Plante și animale**: păduri temperate (vest, nord-est), păduri tropicale și subtropicale (sud-est, cu **bambus**), vegetație de deșert; peste **400** de specii de mamifere: **ursul panda** (simbolul), **iacul**, **tigrul de Ussuri**.
+    :::
+
+    De ce există atât ghețari, cât și deșerturi? Vestul are munți foarte înalți (ghețari), iar depresiunile dintre ei sunt închise de lanțuri montane, deci aride (deșerturi).
+
+    :::rezolvat Exemplu rezolvat: densitatea populației Chinei
+    Populația Chinei: 1 425,7 mil. loc.; suprafața: 9 596 961 km². Care e densitatea medie?
+    - Densitatea = populație : suprafață.
+    - 1 425 700 000 : 9 596 961 ≈ **148,5 loc./km²**.
+    :::
+
+    :::randul Rândul tău: scăderea populației
+    Populația Chinei e 1 425,7 mil. loc. (2023) și se estimează la 1 312 mil. în 2050. Cu câte milioane de locuitori va scădea?
+    raspuns: 113,7 | mil. loc.
+    toleranta: 0,05
+    indiciu: Scazi populația din 2050 din cea de azi.
+    rezolvare: 1 425,7 − 1 312 = **113,7 mil.**
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Populația și orașele"
+  toc: Populația
+  md: |
+    China are **1,425 mld.** locuitori (locul 2 în Asia și în lume), iar populația va **scădea** treptat (1,312 mld. în 2050). Densitatea e foarte mare în estul țării, de-a lungul cursurilor inferioare ale **Chang Jiang** și **Huang He** (peste 1 000 loc./km²); **65%** din populație e urbană. Societatea e un mozaic etnic, lingvistic și religios.
+
+    Creșterea populației din ultimii 50 de ani a mărit numărul de orașe: în 2023, circa **150** de orașe milionare, dintre care **șase** cu peste 10 milioane. Orașele de pe fațada pacifică formează arii de tip **megalopolis**. **Beijing** e centrul politic, economic și financiar (**Orașul Interzis**, vechea reședință imperială), iar **Shanghai** („Parisul Estului”) e cel mai populat oraș și cel mai mare centru industrial, comercial și portuar. Printre obiectivele turistice: **Marele Zid**, **Xi’an** (Armata de teracotă), **Lhasa** (Palatul Potala), **Hong Kong**.
+
+    [[mini]]
+- id: economie
+  titlu: "Economia"
+  toc: Economia
+  md: |
+    După un lung proces de modernizare, economia Chinei a ajuns una dintre cele mai puternice din lume (locul 2, după SUA):
+
+    :::cards
+    **Resurse**: printre marii producători mondiali de cărbuni, petrol, gaze, minereu de fier, aur.
+    **Agricultură**: rețea vastă de irigații; mari producători de cereale, bumbac, cartofi; porcine, ovine, iaci; **viermi de mătase**, o ocupație de milenii.
+    **Industrie**: fontă, oțel, mașini, nave, autovehicule, electronice, produse chimice, ciment, textile.
+    **Transporturi și comerț**: moderne și diversificate; printre primele destinații turistice ale lumii.
+    :::
+
+    :::curios Statutul Taiwanului
+    Taiwan e o insulă mare din apropierea Chinei. China o consideră provincie proprie, dar insula se autoguvernează și se proclamă stat; independența ei nu e recunoscută de China și nici de majoritatea statelor lumii. La test folosești ce scrie manualul.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**China** (9 596 961 km²): **Asia de Est**, capitala **Beijing**; al doilea stat asiatic și al patrulea din lume."
+- "**Vest înalt** (Himalaya, Tibet, Kunlun, Tian Shan, deșerturi) și **est jos** (Loess, Marea Câmpie Chineză)."
+- "**Chang Jiang** și **Huang He** izvorăsc din **Tibet** și curg în întregime prin China."
+- "**1,425 mld.** locuitori, **65%** urbană; șase **megaorașe**; **Shanghai** e cel mai populat oraș."
+- "A doua economie a lumii, cu industrie diversificată; **ursul panda** e simbolul."
+greseli:
+- ["Chang Jiang și Huang He se varsă în Marea Mediterană.", "Se varsă în mările Pacificului."]
+- ["Cea mai mare parte a populației Chinei e în vest.", "E concentrată în estul țării, pe câmpii."]
+- ["Beijing e cel mai populat oraș.", "Cel mai populat oraș e Shanghai; Beijing e capitala."]
+- ["Taiwan e o insulă recunoscută de toată lumea ca stat.", "Independența Taiwanului nu e recunoscută nici de China, nici de majoritatea statelor lumii."]
+glosar:
+- [loess, "rocă prăfoasă, gălbuie, ușor modelată de apă"]
+- [Orașul Interzis, "vechea reședință imperială din Beijing"]
+- [megalopolis, "arie urbană întinsă, formată din mai multe orașe unite"]
+- [viermi de mătase, "larve crescute pentru mătase"]
+- [Taiwan, "insulă cu statut special, de lângă China"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Studii de caz: China."
+- "[China](https://www.britannica.com/place/China) (Britannica)."
+- "[Giant panda](https://www.britannica.com/animal/giant-panda) (Britannica)."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-japonia.html, "Studiu de caz: Japonia"]
+intrebari:
+- {id: gch-m1, at: natural, sec: natural, t: mcq, q: "Care e capitala Chinei?", o: ["Shanghai", "Beijing", "Hong Kong"], a: 1, e: "Beijing."}
+- {id: gch-m2, at: natural, sec: natural, t: tf, q: "Chang Jiang și Huang He izvorăsc din Podișul Tibet.", a: true, e: "Și curg în întregime prin China."}
+- {id: gch-m3, at: natural, sec: natural, t: mcq, q: "Ce animal e simbolul Chinei?", o: ["tigrul bengalez", "ursul panda", "iacul"], a: 1, e: "Ursul panda."}
+- {id: gch-m4, at: oameni, sec: oameni, t: mcq, q: "Care e cel mai populat oraș al Chinei?", o: ["Shanghai", "Beijing", "Chongqing"], a: 0, e: "Shanghai."}
+- {id: gch-m5, at: oameni, sec: oameni, t: tf, q: "Populația Chinei va scădea treptat în următorii ani.", a: true, e: "1,312 mld. în 2050."}
+- {id: gch-m6, at: economie, sec: economie, t: tf, q: "Economia Chinei e a doua din lume, după manual.", a: true, e: "După SUA."}
+- {id: gch-1, at: final, sec: natural, t: mcq, q: "Ce loc ocupă China între statele asiatice după suprafață?", o: ["primul", "al doilea", "al treilea", "al patrulea"], a: 1, e: "După Federația Rusă."}
+- {id: gch-2, at: final, sec: natural, t: mcq, q: "Cum se numește deșertul din Depresiunea Tarim?", o: ["Gobi", "Thar", "Taklamakan", "Rub al-Khali"], a: 2, e: "Taklamakan."}
+- {id: gch-3, at: final, sec: natural, t: tf, q: "Cea mai mică altitudine a Chinei e în Depresiunea Turfan (−154 m).", a: true, e: "Sub nivelul Oceanului Planetar."}
+- {id: gch-4, at: final, sec: natural, t: fill, q: "Fluviul ___ e numit „Fluviul Galben”, iar fluviul ___ e cel mai lung din Asia.", a: ["Huang He", "Chang Jiang"], o: ["Huang He", "Chang Jiang", "Mekong", "Amur"], e: "Huang He poartă loess galben; Chang Jiang e cel mai lung."}
+- {id: gch-5, at: final, sec: oameni, t: num, q: "Populația Chinei: 1 425,7 mil. loc., iar în 2050 va fi 1 312 mil. loc. Cu câte milioane scade (rotunjește la întreg)?", a: 114, e: "1 425,7 − 1 312 = 113,7 ≈ 114."}
+- {id: gch-6, at: final, sec: oameni, t: match, q: "Potrivește orașul cu ce îl face cunoscut.", pairs: [["Beijing", "Orașul Interzis"], ["Shanghai", "Parisul Estului"], ["Xi’an", "Armata de teracotă"], ["Lhasa", "Palatul Potala"]], e: "Obiective turistice cunoscute."}
+- {id: gch-7, at: final, sec: economie, t: mcq, q: "Ce ocupație practică China de milenii?", o: ["creșterea viermilor de mătase", "pescuitul oceanic cu nave moderne", "extracția petrolului offshore", "turismul de ski"], a: 0, e: "Sericicultura."}
+- {id: gch-8, at: final, sec: economie, t: tf, q: "Ursul panda trăiește în pădurile de bambus din sud-est.", a: true, e: "Bambusul e hrana lui."}

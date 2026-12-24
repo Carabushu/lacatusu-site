@@ -1,0 +1,37 @@
+<div class="lab" id="lab-as-kr">
+<h3>Laborator: harta Peninsulei Coreea</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi peninsula, paralela care desparte cele două state, marile orașe și cel mai înalt vârf. Atinge un stat ca să afli capitala lui.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; poziția orașelor e aproximativă (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  'coreea-de-nord': '<b>Coreea de Nord</b> (R.P.D. Coreeană): capitala Phenian; 26,1 mil. loc.; stat comunist.',
+  'coreea-de-sud': '<b>Coreea de Sud</b> (Republica Coreea): capitala Seul; 51,7 mil. loc.; stat capitalist, democratic.',
+  china: '<b>China</b>: la nord de peninsulă; râul Yalu/Amnok face granița.',
+  'federatia-rusa': '<b>Federația Rusă</b>, în nord-est.',
+  japonia: '<b>Japonia</b>, peste mare, la est.',
+  paektu: '<b>Paektu-san / Changbaishan</b> (2 744 m): altitudinea maximă din peninsulă.',
+};
+harta(document.getElementById('lab-as-kr'), {
+  date: '../harti/coreea.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Peninsulei Coreea',
+  culori: { n: ['#d1495b', 'Coreea de Nord'], s: ['#0b7a6b', 'Coreea de Sud'], ci: ['#e8dcae', 'state vecine'] },
+  cadre: [
+    { an: 'Peninsula', era: 'azi', c: { 'coreea-de-nord': 'n', 'coreea-de-sud': 's', china: 'ci', japonia: 'ci', 'federatia-rusa': 'ci' }, etichete: [[125.2, 41.7, 'CHINA'], [127, 35, 'Marea Galbenă (V)'], [130.3, 39.5, 'Marea de Est']],
+      text: 'Cele două state ocupă <b>Peninsula Coreea</b>, mărginită de <b>Marea de Est</b> (cum o numesc coreenii) în est și de <b>Marea Galbenă</b> în vest. Râul <b>Yalu/Amnok</b> face granița cu China.' },
+    { an: 'Paralela de 38°', era: 'azi', c: { 'coreea-de-nord': 'n', 'coreea-de-sud': 's', china: 'ci', japonia: 'ci', 'federatia-rusa': 'ci' }, linii: [[[[123.5, 38], [131.5, 38]], '#222', '10 8']],
+      text: 'După al Doilea Război Mondial, din interesele marilor puteri au luat naștere două state, <b>separate de paralela de 38° lat. N</b>: <b>Coreea de Nord</b> (comunist) și <b>Coreea de Sud</b> (capitalist, democratic).' },
+    { an: 'Orașe și munți', era: 'azi', c: { 'coreea-de-nord': 'n', 'coreea-de-sud': 's', china: 'ci', japonia: 'ci', 'federatia-rusa': 'ci' }, puncte: [[125.75, 39.02, 'Phenian'], [126.98, 37.57, 'Seul'], [129.08, 35.18, 'Pusan'], [128.08, 41.99, 'Paektu-san']],
+      text: 'Capitalele: <b>Phenian</b> (3,2 mil. loc.) în nord și <b>Seul</b> (9,8 mil.) în sud. <b>Pusan</b> e unul dintre cele mai mari porturi din lume. <b>Paektu-san</b> (2 744 m) e cel mai înalt vârf al peninsulei.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 1, q: 'Atinge statul din sudul peninsulei, capitalist și democratic.', ok: ['coreea-de-sud'], e: 'Coreea de Sud, cu capitala Seul.' },
+    { cadru: 1, q: 'Atinge statul comunist din nordul peninsulei.', ok: ['coreea-de-nord'], e: 'Coreea de Nord, cu capitala Phenian.' },
+    { cadru: 0, q: 'Atinge statul cu care Coreea de Nord are o graniță pe râul Yalu.', ok: ['china'], e: 'China.' },
+  ],
+});
+</script>

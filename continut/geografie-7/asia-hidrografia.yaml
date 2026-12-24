@@ -1,0 +1,134 @@
+slug: asia-hidrografia
+titlu: "Hidrografia Asiei: fluvii și lacuri"
+eticheta: "Geografie · Unitatea 1 · Lecția 3"
+intrebare: "Ce se întâmplă când un fluviu siberian se dezgheață mai întâi la izvoare, în timp ce spre vărsare gheața încă ține?"
+intro: "Afli ce tipuri de ape există în Asia, încotro curg marile fluvii, ce înseamnă o regiune endoreică și ce fel de lacuri are continentul."
+durata: cam 30 de minute
+descriere: "Hidrografia Asiei – geografie clasa a VII-a: fluvii (Obi, Chang Jiang, Huang He, Gange), regiuni endoreice, lacuri (Baikal, Marea Caspică, Marea Moartă) și secarea Lacului Aral."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un fluviu care curge de la munți spre mare, cu gheață în partea de jos">
+  <path d="M30 40L110 20L170 90L120 110Z" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <path d="M120 90C150 140 80 170 130 215C170 250 230 220 290 245" fill="none" stroke="#ffd166" stroke-width="12" stroke-linecap="round"/>
+  <rect x="270" y="225" width="110" height="50" fill="rgba(255,255,255,.28)" stroke="#fff" stroke-width="3"/>
+  <text x="40" y="150" fill="#fff" font-size="20" font-weight="700">izvor</text>
+  <text x="280" y="258" fill="#fff" font-size="20" font-weight="700">gheață</text>
+  </svg>
+ghiceste:
+  intrebare: "Unul dintre fluviile siberiene formează la vărsare cel mai lung estuar din lume, de 800 km. Care?"
+  variante: "a) Chang Jiang · b) Obi · c) Gange"
+  raspuns: |
+    **b) Obi.** Obi colectează majoritatea râurilor din Câmpia Siberiei de Vest și își formează la vărsare un estuar de 800 km; bazinul lui, de peste 2,9 milioane km², e cel mai întins dintre fluviile asiatice.
+laborator_start: harta
+sectiuni:
+- id: ape
+  titlu: "Tipurile de ape și regiunile endoreice"
+  toc: Ape
+  md: |
+    [[lab harta]]
+
+    Asia deține cam **31%** din resursele de apă ale Terrei. Hidrografia ei e **variată** și **complexă**, pentru că continentul e foarte întins, are lanțuri montane înalte și toate zonele de climă. Găsești aici:
+
+    :::cards
+    **Fluvii** cu debite enorme și **lacuri** de toate felurile.
+    **Mlaștini** întinse, în **Câmpia Siberiei de Vest**.
+    **Ghețari de calotă** în arhipelagurile arctice și **ghețari montani**.
+    **Ape subterane** bogate, care ies uneori la zi ca **izvoare termale** și **gheizere** (frecvente în **Peninsula Kamceatka**).
+    :::
+
+    Pe aproape **jumătate** din teritoriul Asiei sunt regiuni **fără ape curgătoare** sau în care apele se pierd în nisipurile deșerturilor ori se varsă în lacuri, fără legătură cu oceanul. Se numesc **regiuni endoreice** (de pildă Câmpia Turanului, cu Amu-Daria și Sîr-Daria). Fluviile asiatice nu ating lungimile cele mai mari din lume, pentru că relieful le împarte în bazine mai scurte, multe închise.
+
+    [[mini]]
+- id: fluvii
+  titlu: "Marile fluvii"
+  toc: Fluvii
+  md: |
+    Fluviile se grupează după oceanul spre care curg:
+
+    :::cards
+    **Spre Arctic**: fluviile **siberiene** (**Obi**, **Enisei**, **Lena**), cu bazine foarte extinse. Iarna îngheață, iar primăvara dezghețul începe de la izvoare spre vărsare, deci apa nu poate ieși și **inundă** spații întinse.
+    **Spre Pacific**: **Chang Jiang**, **Huang He** și **Mekong** izvorăsc din **Podișul Tibet**; **Huang He** poartă mult **loess** și se varsă în Marea Galbenă.
+    **Spre Indian**: **Indus**, **Gange** și **Brahmaputra** izvorăsc din **Himalaya**; Gangele și Brahmaputra formează o **deltă comună** de circa 100 000 km², cea mai mare din lume. Sub influența musonilor, aceste fluvii produc **inundații de vară**.
+    **Spre Golful Persic**: **Tigru** și **Eufrat** străbat **Câmpia Mesopotamiei**, leagănul civilizației sumeriene.
+    :::
+
+    Fluviile mari sunt folosite pentru **apă potabilă**, **navigație**, **irigații**, **hidroenergie**, **pescuit** și **agrement**.
+
+    :::rezolvat Exemplu rezolvat: debitul mediu al fluviului Obi
+    Chang Jiang are un debit mediu de 30 146 m³/s. Debitul mediu al fluviului Obi e cu 17 257 m³/s mai mic. Cât este?
+    - „Mai mic cu” înseamnă că **scazi**.
+    - 30 146 − 17 257 = **12 889 m³/s**.
+    :::
+
+    :::randul Rândul tău: bazinul fluviului Huang He
+    Obi are un bazin hidrografic de 2 972 497 km². Huang He are un bazin mai mic cu 2 219 951 km². Cât are bazinul lui Huang He? Scrie rezultatul în km².
+    raspuns: 752546 | km²
+    indiciu: „Mai mic cu” înseamnă scădere.
+    rezolvare: 2 972 497 − 2 219 951 = **752 546 km²**.
+    :::
+
+    [[mini]]
+- id: lacuri
+  titlu: "Lacurile Asiei"
+  toc: Lacuri
+  md: |
+    Lacurile sunt **numeroase** și au dimensiuni foarte diferite; majoritatea au apă dulce, dar există și lacuri **sărate** (Marea Moartă). Au și **recorduri**: **Marea Caspică** e cel mai mare lac din lume ca suprafață (371 000 km²), **Baikal** e cel mai adânc (1 642 m), iar **Marea Moartă** are oglinda apei cea mai coborâtă (−430 m).
+
+    Cum s-au format:
+
+    :::cards
+    **Tectonice**: din foste bazine marine (**Marea Caspică**, **Aral**) sau în regiuni de rift (**Baikal**, **Balhaș**, **Marea Moartă**).
+    **Vulcanice**: în **Japonia** (Tazawa, Akan), **Indonezia** (**Toba**, Kelud) și în **Kamceatka** (Kurilsk).
+    **Glaciare**: la altitudini mari, de pildă în **Himalaya** sau în Podișul Tibet (peste 5 000 m).
+    **De baraj natural**: **Sarez** (Tadjikistan), apărut după cutremurul din 1911, când o alunecare a blocat râul Murgab.
+    **Carstice**: în Podișul Anatoliei (de exemplu **Obruk**).
+    **Antropice** (lacuri de acumulare): în spatele barajelor, de exemplu **Bukhtarma** pe Irtîș.
+    :::
+
+    **Marea Caspică** și **Marea Moartă** poartă numele de „mare”, dar sunt **lacuri**: sunt închise, fără legătură cu Oceanul Planetar.
+
+    :::curios Lacul care a dispărut
+    **Aral** a fost, cu peste șase decenii în urmă, al patrulea lac din lume ca întindere. Azi o mare parte din el e un deșert, **Aralkum**. Apa fluviilor care îl alimentau a fost folosită pentru irigații, și suprafața lui s-a redus: considerată cea mai mare catastrofă ecologică a lumii contemporane.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Asia deține cam **31%** din resursele de apă ale Terrei; are **fluvii**, **lacuri**, **mlaștini**, **ghețari** și **izvoare termale**."
+- "Pe aproape **jumătate** din Asia sunt **regiuni endoreice**, fără legătură cu oceanul (de exemplu Câmpia Turanului)."
+- "Fluviile siberiene (**Obi**, **Enisei**, **Lena**) curg spre **Arctic**; **Chang Jiang**, **Huang He**, **Mekong** spre **Pacific**; **Indus**, **Gange**, **Brahmaputra** spre **Indian**."
+- "**Chang Jiang** e cel mai lung fluviu al Asiei; **Gange** și **Brahmaputra** formează cea mai mare deltă din lume."
+- "**Marea Caspică** e cel mai mare lac, **Baikal** cel mai adânc; lacurile pot fi **tectonice**, **vulcanice**, **glaciare**, **carstice**, **de baraj** sau **antropice**."
+greseli:
+- ["Marea Caspică și Marea Moartă sunt mări, nu lacuri.", "Sunt lacuri: nu au legătură cu Oceanul Planetar."]
+- ["Fluviile asiatice se varsă toate în ocean.", "Aproape jumătate din Asia e endoreică: apele se pierd în nisipuri sau se varsă în lacuri."]
+- ["Gangele și Indusul izvorăsc din Podișul Tibet.", "Indusul, Gangele și Brahmaputra izvorăsc din Himalaya; din Tibet izvorăsc Huang He, Chang Jiang și Mekong."]
+- ["Cel mai adânc lac din Asia e Marea Caspică.", "Cel mai adânc lac din lume e Baikal (1 642 m); Caspica e cel mai mare ca suprafață."]
+glosar:
+- [regiune endoreică, "regiune în care apele nu ajung la ocean: se pierd în nisipuri sau se varsă în lacuri"]
+- [estuar, "vărsare a unui fluviu în mare sub forma unei guri largi, pălnie"]
+- [deltă, "vărsare a unui fluviu cu mai multe brațe, într-o câmpie joasă"]
+- [loess, "rocă sedimentară prăfoasă, gălbuie, ușor de modelat de apă"]
+- [debit, "cantitatea de apă care trece printr-un punct al fluviului într-o secundă"]
+- [lac antropic, "lac făcut de om, de exemplu în spatele unui baraj"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Lecția 3."
+- "[Ob River](https://www.britannica.com/place/Ob-River) (Britannica): bazin și estuar."
+- "[Aral Sea](https://www.britannica.com/place/Aral-Sea) (Britannica): secarea lacului."
+- "[Lake Baikal](https://www.britannica.com/place/Lake-Baikal) (Britannica): adâncimea de 1 642 m."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-clima.html, "Lecția următoare: Clima Asiei"]
+intrebari:
+- {id: g3s-m1, at: ape, sec: ape, t: mcq, q: "Ce este o regiune endoreică?", o: ["o regiune în care apele se pierd sau se varsă în lacuri, fără să ajungă la ocean", "o regiune cu ape care se varsă toate în ocean", "o regiune acoperită doar de ghețari"], a: 0, e: "Aproape jumătate din Asia e endoreică."}
+- {id: g3s-m2, at: ape, sec: ape, t: tf, q: "Izvoarele termale și gheizerele sunt frecvente în Peninsula Kamceatka.", a: true, e: "Apele subterane ies la zi acolo ca izvoare termale și gheizere."}
+- {id: g3s-m3, at: fluvii, sec: fluvii, t: mcq, q: "Din ce unitate de relief izvorăsc Chang Jiang, Huang He și Mekong?", o: ["Himalaya", "Podișul Tibet", "Munții Altai", "Munții Ural"], a: 1, e: "Din Podișul Tibet; Indus, Gange și Brahmaputra izvorăsc din Himalaya."}
+- {id: g3s-m4, at: fluvii, sec: fluvii, t: match, q: "Potrivește fluviul cu oceanul spre care curge.", pairs: [["Lena", "Arctic"], ["Huang He", "Pacific"], ["Indus", "Indian"]], e: "Lena curge spre Arctic, Huang He spre Pacific, Indusul spre Indian."}
+- {id: g3s-m5, at: lacuri, sec: lacuri, t: mcq, q: "Care este cel mai adânc lac din lume?", o: ["Marea Caspică", "Marea Moartă", "Baikal"], a: 2, e: "Baikal, cu 1 642 m."}
+- {id: g3s-m6, at: lacuri, sec: lacuri, t: tf, q: "Lacul Sarez s-a format printr-un baraj natural, după un cutremur.", a: true, e: "Cutremurul din 1911 a declanșat o alunecare care a blocat râul Murgab."}
+- {id: g3s-1, at: final, sec: ape, t: mcq, q: "Ce parte din resursele de apă ale Terrei are Asia?", o: ["aproximativ 31%", "aproximativ 3%", "aproximativ 61%", "aproximativ 11%"], a: 0, e: "Aproximativ 31%."}
+- {id: g3s-2, at: final, sec: fluvii, t: mcq, q: "Care fluviu asiatic are cel mai lung estuar din lume?", o: ["Huang He", "Mekong", "Obi", "Eufrat"], a: 2, e: "Obi, cu un estuar de 800 km."}
+- {id: g3s-3, at: final, sec: fluvii, t: num, q: "Debitul mediu al fluviului Chang Jiang e 30 146 m³/s. Un alt fluviu are un debit cu 17 257 m³/s mai mic. Care e debitul lui, în m³/s?", a: 12889, e: "30 146 − 17 257 = 12 889 m³/s."}
+- {id: g3s-4, at: final, sec: fluvii, t: fill, q: "Gangele și Brahmaputra formează o ___ comună, cea mai mare din lume, iar în Câmpia Mesopotamiei curg ___ și Eufratul.", a: ["deltă", "Tigrul"], o: ["deltă", "Tigrul", "Obi", "estuar"], e: "Delta Gange–Brahmaputra e cea mai mare din lume; Tigrul și Eufratul străbat Mesopotamia."}
+- {id: g3s-5, at: final, sec: lacuri, t: match, q: "Potrivește lacul cu felul în care s-a format.", pairs: [["Toba", "vulcanic"], ["Sarez", "baraj natural"], ["Obruk", "carstic"], ["Bukhtarma", "antropic"]], e: "Toba e în craterul unui vulcan, Sarez e blocat de o alunecare, Obruk e în rocă dizolvată, Bukhtarma e în spatele unui baraj."}
+- {id: g3s-6, at: final, sec: lacuri, t: mcq, q: "Care lac asiatic a secat în cea mai mare parte, lăsând Deșertul Aralkum?", o: ["Baikal", "Aral", "Balhaș", "Van"], a: 1, e: "Aral, considerat cea mai mare catastrofă ecologică a lumii contemporane."}
+- {id: g3s-7, at: final, sec: lacuri, t: tf, q: "Marea Caspică e un lac, deși poartă numele de „mare”.", a: true, e: "E închisă, fără legătură cu Oceanul Planetar."}
+- {id: g3s-8, at: final, sec: ape, t: tf, q: "Asia nu are regiuni cu ape care nu ajung la ocean.", a: false, e: "Fals: aproape jumătate din teritoriu e endoreic."}

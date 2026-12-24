@@ -17,7 +17,7 @@ Formatul JSON: {w, h, pr:[lon0, lat0, k, cos], p:{id: "d"}, n:{id: nume}, b:{era
 Proiecția (aceeași în harta.js): x = (lon - lon0) * cos * k, y = (lat0 - lat) * k.
 """
 import json, math, os, sys, urllib.request
-from shapely.geometry import shape, box, Polygon, MultiPolygon, LineString, MultiLineString
+from shapely.geometry import shape, box, Polygon, MultiPolygon, LineString, MultiLineString, Point
 from shapely.ops import unary_union, linemerge
 
 CACHE = '/tmp/harti-surse'
@@ -763,11 +763,173 @@ def harta_antarctica():
     H.scrie()
 
 
+# ---------------------------------------------------------------- Asia (Unitatea 1)
+# a3: (nume, capitala, regiune: N nord, C centrală, E est, SE sud-est, S sud, V vest și sud-vest)
+ASIA = {
+    'RUS': ('Federația Rusă', 'Moscova', 'N'),
+    'KAZ': ('Kazahstan', 'Astana', 'C'), 'UZB': ('Uzbekistan', 'Tașkent', 'C'), 'TKM': ('Turkmenistan', 'Așgabat', 'C'),
+    'KGZ': ('Kârgâzstan', 'Biškek', 'C'), 'TJK': ('Tadjikistan', 'Dușanbe', 'C'),
+    'CHN': ('China', 'Beijing', 'E'), 'MNG': ('Mongolia', 'Ulan Bator', 'E'), 'JPN': ('Japonia', 'Tōkyō', 'E'),
+    'PRK': ('Coreea de Nord', 'Phenian', 'E'), 'KOR': ('Coreea de Sud', 'Seul', 'E'),
+    'VNM': ('Vietnam', 'Hanoi', 'SE'), 'LAO': ('Laos', 'Vientiane', 'SE'), 'KHM': ('Cambodgia', 'Phnom Penh', 'SE'),
+    'THA': ('Thailanda', 'Bangkok', 'SE'), 'MMR': ('Myanmar', 'Naypyidaw', 'SE'), 'MYS': ('Malaysia', 'Kuala Lumpur', 'SE'),
+    'SGP': ('Singapore', 'Singapore', 'SE'), 'BRN': ('Brunei', 'Bandar Seri Begawan', 'SE'), 'IDN': ('Indonezia', 'Jakarta', 'SE'),
+    'PHL': ('Filipine', 'Manila', 'SE'), 'TLS': ('Timorul de Est', 'Dili', 'SE'),
+    'IND': ('India', 'New Delhi', 'S'), 'PAK': ('Pakistan', 'Islamabad', 'S'), 'BGD': ('Bangladesh', 'Dhaka', 'S'),
+    'NPL': ('Nepal', 'Kathmandu', 'S'), 'BTN': ('Bhutan', 'Thimphu', 'S'), 'LKA': ('Sri Lanka', 'Sri Jayawardenepura Kotte', 'S'),
+    'MDV': ('Maldive', 'Malé', 'S'), 'AFG': ('Afghanistan', 'Kabul', 'S'), 'IRN': ('Iran', 'Teheran', 'S'),
+    'TUR': ('Turcia', 'Ankara', 'V'), 'GEO': ('Georgia', 'Tbilisi', 'V'), 'ARM': ('Armenia', 'Erevan', 'V'),
+    'AZE': ('Azerbaidjan', 'Baku', 'V'), 'SYR': ('Siria', 'Damasc', 'V'), 'LBN': ('Liban', 'Beirut', 'V'),
+    'ISR': ('Israel', 'Ierusalim (după declarația Israelului)', 'V'), 'JOR': ('Iordania', 'Amman', 'V'), 'IRQ': ('Irak', 'Bagdad', 'V'),
+    'SAU': ('Arabia Saudită', 'Riad', 'V'), 'KWT': ('Kuweit', 'Kuwait City', 'V'), 'BHR': ('Bahrain', 'Manama', 'V'),
+    'QAT': ('Qatar', 'Doha', 'V'), 'ARE': ('Emiratele Arabe Unite', 'Abu Dhabi', 'V'), 'OMN': ('Oman', 'Muscat', 'V'),
+    'YEM': ('Yemen', 'Sanaa', 'V'),
+}
+ASIA_TERIT = {'TWN': ('taiwan', 'Taiwan (provincie chineză autoproclamată stat)'), 'PSX': ('palestina', 'Teritoriile palestiniene (statut special)')}
+LON_AS, LAT_AS = (26, 165), (-11.5, 79)
+INSULE_MICI_AS = ('SGP', 'MDV', 'BHR', 'BRN', 'QAT')
+
+
+def id_as(a3):
+    return id_af(ASIA[a3][0])
+
+
+def stat_as(a3):
+    if a3 == 'RUS':  # doar partea asiatică, la est de Munții Ural (circa 59° E)
+        return ne('RUS').intersection(box(59, 36, 200, 84))
+    geo = ne(a3)
+    if a3 in INSULE_MICI_AS:
+        geo = unary_union([geo, geo.convex_hull.buffer(0.55)])
+    return geo
+
+
+def uscat_as():
+    return unary_union([stat_as(a3) for a3 in ASIA] + [ne(a) for a in ASIA_TERIT])
+
+
+def context_as(H):
+    eu = ('ROU', 'BGR', 'GRC', 'UKR', 'MDA', 'BLR', 'POL', 'SRB', 'MKD', 'ALB', 'HUN', 'SVK', 'CYP', 'CYN', 'LTU', 'LVA', 'EST', 'FIN', 'NOR', 'SWE')
+    af = ('EGY', 'LBY', 'SDN', 'SDS', 'ETH', 'ERI', 'DJI', 'SOM', 'KEN')
+    H.piesa('europa', 'Europa (nu face parte din Asia)', unary_union([ne(*eu), ne('RUS').intersection(box(26, 36, 59, 84))]))
+    H.piesa('africa', 'Africa (nu face parte din Asia)', ne(*af))
+    H.piesa('australia', 'Australia (nu face parte din Asia)', ne('AUS', 'PNG'))
+
+
+def harta_asia_politica():
+    H = Harta('asia-politica', LON_AS, LAT_AS, 35, w=640, tol=0.06)
+    context_as(H)
+    for a3 in ASIA:
+        H.piesa(id_as(a3), ASIA[a3][0], stat_as(a3))
+    for a3, (i, n) in ASIA_TERIT.items():
+        H.piesa(i, n, ne(a3))
+    H.era('azi', [[i] for i in H.p if i not in ('europa', 'africa', 'australia')])
+    H.scrie()
+
+
+def harta_asia_fizica():
+    H = Harta('asia-fizica', LON_AS, LAT_AS, 35, w=640, tol=0.06)
+    context_as(H)
+    H.piesa('uscat', 'Asia', uscat_as())
+    reg = [('himalaya', 'Munții Himalaya', 'HIMALAYAS'), ('tibet', 'Podișul Tibet', 'PLATEAU OF TIBET'), ('pamir', 'Podișul Pamir', 'PAMIRS'),
+           ('karakorum', 'Munții Karakorum', 'KARAKORAM RA.'), ('hindukush', 'Munții Hindukush', 'HINDU KUSH'),
+           ('tian-shan', 'Munții Tian Shan', 'TIAN SHAN'), ('altai', 'Munții Altai', 'ALTAY MOUNTAINS'), ('kunlun', 'Munții Kunlun', 'KUNLUN MOUNTAINS'),
+           ('ural', 'Munții Ural', 'URAL MOUNTAINS'), ('caucaz', 'Munții Caucaz', 'CAUCASUS MTS.'), ('zagros', 'Munții Zagros', 'ZAGROS MOUNTAINS'),
+           ('deccan', 'Podișul Deccan', 'DECCAN PLATEAU'), ('siberia-centrala', 'Podișul Siberiei Centrale', 'CENTRAL SIBERIAN PLATEAU'),
+           ('anatolia', 'Podișul Anatoliei', 'ANATOLIA'), ('arabia', 'Peninsula Arabia (podiș)', 'ARABIAN PENINSULA'),
+           ('siberia-vest', 'Câmpia Siberiei de Vest', 'WESTERN SIBERIAN PLAIN'), ('gange', 'Câmpia Gangelui', 'GANGES PLAIN'),
+           ('campia-chineza', 'Marea Câmpie Chineză', 'NORTH CHINA PLAIN'), ('turan', 'Câmpia Turanului', 'TURAN LOWLAND'),
+           ('mesopotamia', 'Câmpia Mesopotamiei', 'Mesopotamia'), ('gobi', 'Deșertul Gobi', 'GOBI DESERT'),
+           ('taklamakan', 'Deșertul Taklamakan', 'TAKLIMAKAN DESERT'), ('thar', 'Deșertul Thar', 'THAR DESERT'),
+           ('rub-al-khali', 'Deșertul Rub al-Khali', "RUB’ AL KHALI")]
+    for i, nume, n in reg:
+        H.piesa(i, nume, regiune(n))
+    for i, nume, n in [('baikal', 'Lacul Baikal', 'Lake Baikal'), ('balhas', 'Lacul Balhaș', 'Lake Balkhash'), ('marea-moarta', 'Marea Moartă', 'Dead Sea'),
+                       ('aral', 'Lacul Aral (secat în mare parte)', 'South Aral Sea'), ('qinghai', 'Lacul Qinghai', 'Qinghai Hu'),
+                       ('van', 'Lacul Van', 'Lake Van'), ('issyk-kul', 'Lacul Issyk-Kul', 'Issyk-Kul'), ('toba', 'Lacul Toba', 'Danau Toba'),
+                       ('tonle-sap', 'Lacul Tonlé Sap', 'Tonlé Sap')]:
+        H.piesa(i, nume, lac(n).buffer(0.25))
+    asia = uscat_as().buffer(0.3)
+    for i, nume, ns in [('ob', 'Fluviul Obi', ('Ob', 'Ertis', 'Irtysh', 'Ertix')), ('enisei', 'Fluviul Enisei', ('Yenisey', 'Verkhniy Yenisey', 'Malyy Yenisey')),
+                        ('lena', 'Fluviul Lena', ('Lena',)), ('amur', 'Fluviul Amur', ('Amur', 'Heilong Jiang')),
+                        ('huang-he', 'Fluviul Huang He', ('Huang',)), ('chang-jiang', 'Fluviul Chang Jiang', ('Chang Jiang', 'Yangtze', 'Jinsha', 'Tongtian')),
+                        ('mekong', 'Fluviul Mekong', ('Mekong', 'Lancang')), ('gange', 'Fluviul Gange', ('Ganges',)),
+                        ('brahmaputra', 'Fluviul Brahmaputra', ('Brahmaputra', 'Yarlung', 'Dihang')), ('indus', 'Fluviul Indus', ('Indus',)),
+                        ('tigru', 'Fluviul Tigru', ('Tigris', 'Dicle')), ('eufrat', 'Fluviul Eufrat', ('Euphrates', 'Firat', 'Al Furat')),
+                        ('amu-daria', 'Fluviul Amu-Daria', ('Amu  Darya',)), ('sir-daria', 'Fluviul Sîr-Daria', ('Syr Darya',))]:
+        H.piesa(i + '-r', nume, rau(*ns, gros=0.3).intersection(asia))
+    H.era('azi', [])
+    H.scrie()
+
+
+def harta_tara_as(nume, a3, lon, lat, extra=None, vecini=True):
+    H = Harta(nume, lon, lat, (lat[0] + lat[1]) / 2, w=600, tol=0.03)
+    H.piesa('tara', ASIA[a3][0], stat_as(a3))
+    zona = box(lon[0], lat[0], lon[1], lat[1])
+    if vecini:
+        for b3 in ASIA:
+            if b3 != a3 and stat_as(b3).intersects(zona):
+                H.piesa(id_as(b3), ASIA[b3][0], stat_as(b3))
+        for a, (i, n) in ASIA_TERIT.items():
+            if ne(a).intersects(zona): H.piesa(i, n, ne(a))
+    for i, n, geo in (extra(stat_as(a3)) if extra else []):
+        H.piesa(i, n, geo)
+    H.era('azi', [[i] for i in H.p])
+    H.scrie()
+
+
+def _reg(i, n, r):
+    return (i, n, regiune(r))
+
+
+def _riu(i, n, *r, gros=0.12):
+    return (i, n, rau(*r, gros=gros))
+
+
+def harta_india():
+    harta_tara_as('india', 'IND', (66, 99), (5, 38.5), lambda t: [
+        _reg('himalaya', 'Munții Himalaya', 'HIMALAYAS'), _reg('deccan', 'Podișul Deccan', 'DECCAN PLATEAU'), _reg('thar', 'Deșertul Thar', 'THAR DESERT'),
+        _reg('gange-c', 'Câmpia Gangelui', 'GANGES PLAIN'), _reg('ghati-v', 'Ghații de Vest', 'WESTERN GHATS'), _reg('ghati-e', 'Ghații de Est', 'EASTERN GHATS'),
+        _riu('gange', 'Fluviul Gange', 'Ganges'), _riu('brahmaputra', 'Fluviul Brahmaputra', 'Brahmaputra', 'Dihang'), _riu('indus', 'Fluviul Indus', 'Indus'),
+        _riu('godavari', 'Râul Godavari', 'Godävari')])
+
+
+def harta_china():
+    harta_tara_as('china', 'CHN', (72, 136), (17, 54.5), lambda t: [
+        _reg('himalaya', 'Munții Himalaya', 'HIMALAYAS'), _reg('tibet', 'Podișul Tibet', 'PLATEAU OF TIBET'), _reg('tian-shan', 'Munții Tian Shan', 'TIAN SHAN'),
+        _reg('kunlun', 'Munții Kunlun', 'KUNLUN MOUNTAINS'), _reg('taklamakan', 'Deșertul Taklamakan', 'TAKLIMAKAN DESERT'), _reg('gobi', 'Deșertul Gobi', 'GOBI DESERT'),
+        _reg('loess', 'Podișul de Loess', 'Loess Plateau'), _reg('campia-chineza', 'Marea Câmpie Chineză', 'NORTH CHINA PLAIN'),
+        _reg('manciuria', 'Câmpia Manciuriei', 'MANCHURIAN PLAIN'), _reg('sichuan', 'Depresiunea Sichuan', 'SICHUAN BASIN'),
+        _riu('huang-he', 'Fluviul Huang He', 'Huang'), _riu('chang-jiang', 'Fluviul Chang Jiang', 'Chang Jiang', 'Yangtze', 'Jinsha', 'Tongtian', gros=0.15)])
+
+
+def harta_japonia():
+    harta_tara_as('japonia', 'JPN', (122, 148), (24, 46), lambda t: [], vecini=True)
+
+
+def harta_coreea():
+    H = Harta('coreea', (123.5, 131.5), (33, 43.2), 38, w=600, tol=0.02)
+    for a3 in ('PRK', 'KOR', 'CHN', 'RUS', 'JPN'):
+        H.piesa({'PRK': 'coreea-de-nord', 'KOR': 'coreea-de-sud', 'CHN': 'china', 'RUS': 'federatia-rusa', 'JPN': 'japonia'}[a3], ASIA[a3][0], stat_as(a3))
+    H.piesa('paektu', 'Vârful Paektu-san (2 744 m)', Point(128.08, 41.99).buffer(0.12))
+    H.era('azi', [[i] for i in H.p])
+    H.scrie()
+
+
+def harta_turcia():
+    harta_tara_as('turcia', 'TUR', (25, 46), (35, 43), lambda t: [
+        _reg('anatolia', 'Podișul Anatoliei', 'ANATOLIA'), _reg('pontici', 'Munții Pontici', 'PONTIC MOUNTAINS'),
+        ('van', 'Lacul Van', lac('Lake Van').buffer(0.1)), ('tuz', 'Lacul Tuz', lac('Lake Tuz').buffer(0.1)),
+        ('ararat', 'Vulcanul Ararat (5 165 m)', Point(44.3, 39.7).buffer(0.2)),
+        _riu('tigru', 'Fluviul Tigru', 'Tigris', 'Dicle'), _riu('eufrat', 'Fluviul Eufrat', 'Euphrates', 'Firat')])
+
+
 if __name__ == '__main__':
     toate = {'1933': harta_1933_1939, 'regimuri': harta_regimuri, 'razboi': harta_razboi, 'rece': harta_razboiul_rece,
              'ue': harta_ue, 'africa': lambda: (harta_africa_politica(), harta_africa_fizica()),
              'egipt': harta_egipt, 'congo': harta_congo, 'sud': harta_africa_de_sud,
              'america': lambda: (harta_america_politica(), harta_america_fizica()), 'sua': harta_sua, 'brazilia': harta_brazilia,
-             'australia': lambda: (harta_australia(), harta_australia_state()), 'oceania': harta_oceania, 'antarctica': harta_antarctica}
+             'australia': lambda: (harta_australia(), harta_australia_state()), 'oceania': harta_oceania, 'antarctica': harta_antarctica,
+             'asia': lambda: (harta_asia_politica(), harta_asia_fizica()), 'india': harta_india, 'china': harta_china,
+             'japonia': harta_japonia, 'coreea': harta_coreea, 'turcia': harta_turcia}
     for k in (sys.argv[1:] or toate):
         toate[k]()

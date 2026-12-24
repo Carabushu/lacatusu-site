@@ -1,0 +1,67 @@
+<div class="lab" id="lab-as-hid">
+<h3>Laborator: harta apelor Asiei</h3>
+<p style="margin:0 0 6px">Mută cursorul și urmărește fluviile după oceanul spre care curg, apoi lacurile. Atinge un fluviu sau un lac ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; fluviile sunt îngroșate ca să se poată atinge, iar Marea Caspică e figurată ca mare (gol între țări) (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  'ob-r': '<b>Obi</b> (cu Irtîșul): fluviu siberian, curge spre Oceanul Arctic; are cel mai întins bazin dintre fluviile asiatice.',
+  'enisei-r': '<b>Enisei</b>: fluviu siberian, curge spre Oceanul Arctic.',
+  'lena-r': '<b>Lena</b>: fluviu siberian, curge spre Oceanul Arctic.',
+  'amur-r': '<b>Amur</b>: fluviu din estul Asiei, curge spre Pacific.',
+  'huang-he-r': '<b>Huang He</b> („Fluviul Galben”): izvorăște din Podișul Tibet, traversează Podișul de Loess și se varsă în Marea Galbenă.',
+  'chang-jiang-r': '<b>Chang Jiang</b> (Yangtze, „Fluviul cel Mare”): cel mai lung fluviu al Asiei; izvorăște din Podișul Tibet.',
+  'mekong-r': '<b>Mekong</b>: izvorăște din Podișul Tibet, formează o deltă în Peninsula Indochina.',
+  'gange-r': '<b>Gange</b>: izvorăște din Himalaya, „fluviul sfânt” al Indiei; cu Brahmaputra formează cea mai mare deltă din lume.',
+  'brahmaputra-r': '<b>Brahmaputra</b>: izvorăște din Himalaya; cu Gangele formează la vărsare o deltă comună.',
+  'indus-r': '<b>Indus</b>: izvorăște din Himalaya și se varsă în Marea Arabiei.',
+  'tigru-r': '<b>Tigru</b>: traversează Câmpia Mesopotamiei, cu Eufratul.',
+  'eufrat-r': '<b>Eufrat</b>: traversează Câmpia Mesopotamiei, cu Tigrul.',
+  'amu-daria-r': '<b>Amu-Daria</b>: curge în Câmpia Turanului și nu ajunge la ocean (regiune endoreică).',
+  'sir-daria-r': '<b>Sîr-Daria</b>: curge în Câmpia Turanului și nu ajunge la ocean (regiune endoreică).',
+  baikal: '<b>Lacul Baikal</b>: cel mai adânc lac din lume (1 642 m), tectonic, cu apă dulce.',
+  balhas: '<b>Lacul Balhaș</b>: lac tectonic din Asia Centrală.',
+  'marea-moarta': '<b>Marea Moartă</b>: lac tectonic sărat, cu cea mai coborâtă oglindă a apei (−430 m).',
+  aral: '<b>Lacul Aral</b>: a fost al patrulea lac ca mărime de pe Glob; azi a secat în mare parte (Deșertul Aralkum).',
+  qinghai: '<b>Lacul Qinghai</b>: lac sărat din vestul Chinei.',
+  van: '<b>Lacul Van</b>: cel mai mare lac din Turcia, cu apă sărată.',
+  'issyk-kul': '<b>Lacul Issyk-Kul</b>: lac de munte din Kârgâzstan.',
+  toba: '<b>Lacul Toba</b>: lac vulcanic din Indonezia, adânc de 529 m.',
+  'tonle-sap': '<b>Tonlé Sap</b>: lac din Cambodgia, legat de Mekong.',
+  uscat: 'Uscatul asiatic.',
+};
+const RAURI = ['ob-r', 'enisei-r', 'lena-r', 'amur-r', 'huang-he-r', 'chang-jiang-r', 'mekong-r', 'gange-r', 'brahmaputra-r', 'indus-r', 'tigru-r', 'eufrat-r', 'amu-daria-r', 'sir-daria-r'];
+const LACURI = ['baikal', 'balhas', 'marea-moarta', 'aral', 'qinghai', 'van', 'issyk-kul', 'toba', 'tonle-sap'];
+const base = { uscat: 'u' };
+const k = (o) => ({ ...base, ...o });
+const ca = (ids, cul) => Object.fromEntries(ids.map(i => [i, cul]));
+harta(document.getElementById('lab-as-hid'), {
+  date: '../harti/asia-fizica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta apelor Asiei',
+  culori: { u: ['#e8dcae', 'uscat'], ar: ['#1d4f91', 'spre Oceanul Arctic'], pa: ['#0b7a6b', 'spre Oceanul Pacific'], ind: ['#b4530a', 'spre Oceanul Indian'], end: ['#7a3a8a', 'regiune endoreică (fără ieșire la ocean)'], lac: ['#1f78b4', 'lacuri'] },
+  cadre: [
+    { an: 'Fluvii spre Arctic', era: 'azi', c: k(ca(['ob-r', 'enisei-r', 'lena-r'], 'ar')), puncte: [[75, 66, 'Obi'], [87, 66, 'Enisei'], [125, 70, 'Lena']],
+      text: 'Fluviile siberiene (<b>Obi</b>, <b>Enisei</b>, <b>Lena</b>) au bazine mari, lungimi mari și curg spre <b>nord</b>, în Oceanul Arctic. Iarna îngheață.' },
+    { an: 'Fluvii spre Pacific', era: 'azi', c: k(ca(['amur-r', 'huang-he-r', 'chang-jiang-r', 'mekong-r'], 'pa')), puncte: [[137, 52, 'Amur'], [110, 36, 'Huang He'], [112, 30, 'Chang Jiang'], [105, 14, 'Mekong']],
+      text: '<b>Huang He</b>, <b>Chang Jiang</b> și <b>Mekong</b> izvorăsc din Podișul Tibet și se varsă în mările Pacificului; <b>Amur</b> curge prin nord-estul continentului.' },
+    { an: 'Fluvii spre Indian', era: 'azi', c: k(ca(['indus-r', 'gange-r', 'brahmaputra-r', 'tigru-r', 'eufrat-r'], 'ind')), puncte: [[72, 29, 'Indus'], [82, 26, 'Gange'], [92, 27, 'Brahmaputra'], [44, 34, 'Tigru'], [41, 35.5, 'Eufrat']],
+      text: '<b>Indus</b>, <b>Gange</b> și <b>Brahmaputra</b> izvorăsc din Himalaya; Gangele și Brahmaputra formează la vărsare cea mai mare deltă din lume. <b>Tigru</b> și <b>Eufrat</b> străbat Mesopotamia și ajung în Golful Persic.' },
+    { an: 'Regiuni endoreice', era: 'azi', c: k(ca(['amu-daria-r', 'sir-daria-r', 'aral', 'balhas'], 'end')), etichete: [[52, 44.5, 'M. Caspică']],
+      text: 'Cam <b>jumătate</b> din Asia nu are ape curgătoare sau acestea nu ajung la ocean: <b>Amu-Daria</b> și <b>Sîr-Daria</b> se pierd în nisipuri sau în lacuri (Aral, Balhaș). Aceste regiuni se numesc <b>endoreice</b>.' },
+    { an: 'Lacurile', era: 'azi', c: k(ca(LACURI, 'lac')), etichete: [[52, 44.5, 'M. Caspică']],
+      text: 'Lacurile sunt variate: <b>Baikal</b> (cel mai adânc), <b>Marea Caspică</b> (cea mai mare ca suprafață), <b>Marea Moartă</b> (sărată), <b>Balhaș</b>, <b>Aral</b> (secat), <b>Toba</b> (vulcanic).' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 0, q: 'Atinge fluviul siberian din vest, care curge spre Oceanul Arctic.', ok: ['ob-r'], e: 'Obi, cel mai vestic dintre fluviile siberiene.' },
+    { cadru: 1, q: 'Atinge fluviul cunoscut și ca „Fluviul Galben”.', ok: ['huang-he-r'], e: 'Huang He, numit așa pentru loessul galben pe care îl transportă.' },
+    { cadru: 1, q: 'Atinge cel mai lung fluviu al Asiei.', ok: ['chang-jiang-r'], e: 'Chang Jiang (Yangtze).' },
+    { cadru: 2, q: 'Atinge fluviul care izvorăște din Himalaya și se varsă în Marea Arabiei.', ok: ['indus-r'], e: 'Indusul.' },
+    { cadru: 3, q: 'Atinge fluviul care curge prin Câmpia Turanului și se pierde în apropierea Lacului Aral.', ok: ['amu-daria-r', 'sir-daria-r'], e: 'Amu-Daria sau Sîr-Daria: ambele sunt într-o regiune endoreică.' },
+    { cadru: 4, q: 'Atinge cel mai adânc lac din lume.', ok: ['baikal'], e: 'Lacul Baikal, cu 1 642 m adâncime.' },
+  ],
+});
+</script>

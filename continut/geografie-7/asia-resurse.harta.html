@@ -1,0 +1,38 @@
+<div class="lab" id="lab-as-res">
+<h3>Laborator: resursele naturale ale Asiei</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi unde sunt petrolul și gazele, cărbunii, energia regenerabilă și alte resurse. Atinge o țară ca să afli capitala ei.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă schematică: statele colorate sunt cele pomenite în manual pentru resursa respectivă, iar punctele arată zone aproximative (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { doar, fisa } from '../asia.js';
+harta(document.getElementById('lab-as-res'), {
+  date: '../harti/asia-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta resurselor naturale ale Asiei',
+  culori: { p: ['#7a3a8a', 'petrol și gaze naturale'], c: ['#4a4a4a', 'cărbuni'], r: ['#2e8b57', 'energie regenerabilă'], m: ['#b4530a', 'minereuri și păduri'] },
+  cadre: [
+    { an: 'Petrol și gaze', era: 'azi', c: doar(['arabia-saudita', 'iran', 'irak', 'kuweit', 'emiratele-arabe-unite', 'qatar', 'federatia-rusa', 'china', 'indonezia', 'kazahstan', 'turkmenistan', 'azerbaidjan'], 'p'),
+      puncte: [[51, 27, 'Golful Persic'], [72, 62, 'Siberia de Vest'], [51, 44, 'Platforma Caspică']],
+      text: 'Asia are <b>două treimi</b> din rezervele mondiale de petrol și gaze. Cele mai multe exploatări: <b>Golful Persic</b>, <b>Siberia</b>, <b>China</b>, <b>Indonezia</b> și platforma continentală a <b>Mării Caspice</b>.' },
+    { an: 'Cărbuni', era: 'azi', c: doar(['china', 'india', 'indonezia', 'federatia-rusa', 'kazahstan'], 'c'),
+      puncte: [[125, 44, 'bazinul din nord-est (China)'], [85, 23, 'bazinul din India']],
+      text: 'Asia are peste <b>45%</b> din rezervele mondiale de cărbuni. Locul în lume la producție: <b>China</b> (1), <b>India</b> (2), <b>Indonezia</b> (3), <b>Rusia</b> (6), <b>Kazahstan</b> (9).' },
+    { an: 'Energie regenerabilă', era: 'azi', c: doar(['china', 'india', 'japonia', 'indonezia', 'filipine'], 'r'),
+      puncte: [[111, 31, 'hidrocentrala Trei Defileuri'], [158, 52, 'geotermală Kamceatka']],
+      text: 'Surse regenerabile: <b>hidroenergia</b> (Asia dă peste o treime din producția mondială; <b>Trei Defileuri</b>, pe Chang Jiang, e cea mai mare din lume), <b>energia geotermală</b> (Indonezia, Filipine, Japonia, Kamceatka) și altele. Ponderea resurselor regenerabile în producția de energie a Asiei: <b>27%</b> (2022).' },
+    { an: 'Alte resurse', era: 'azi', c: doar(['china', 'india', 'federatia-rusa', 'iran', 'kazahstan', 'uzbekistan', 'japonia'], 'm'),
+      text: '<b>Minereu de fier</b> (China, India, Rusia, Iran), <b>minereuri neferoase</b> (cupru, plumb, zinc, bauxită, nichel, aur), <b>sare</b>; <b>taigaua siberiană</b> (cea mai mare rezervă de lemn de pe Glob); <b>soluri fertile</b> (orez în est și sud-est); <b>stepe</b> pentru pășunat; mările din jurul <b>Japoniei</b>, bogate în pește.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 0, q: 'Atinge statul care exploatează petrol și gaze atât în Golful Persic, cât și în platforma Mării Caspice.', ok: ['iran'], e: 'Iranul are țărm la ambele ape.' },
+    { cadru: 0, q: 'Atinge statul din Peninsula Arabia cunoscut ca mare exportator mondial de țiței.', ok: ['arabia-saudita'], e: 'Arabia Saudită.' },
+    { cadru: 1, q: 'Atinge primul producător mondial de cărbuni.', ok: ['china'], e: 'China, locul 1.' },
+    { cadru: 1, q: 'Atinge al doilea producător de cărbuni, din Asia de Sud.', ok: ['india'], e: 'India, locul 2.' },
+    { cadru: 2, q: 'Atinge statul în care e hidrocentrala Trei Defileuri.', ok: ['china'], e: 'China, pe fluviul Chang Jiang.' },
+    { cadru: 3, q: 'Atinge statul cu cea mai mare parte a taigalei siberiene.', ok: ['federatia-rusa'], e: 'Federația Rusă.' },
+  ],
+});
+</script>

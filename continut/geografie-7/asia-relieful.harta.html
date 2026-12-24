@@ -1,0 +1,69 @@
+<div class="lab" id="lab-as-rel">
+<h3>Laborator: harta reliefului Asiei</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi pe rând munții, podișurile, câmpiile și deșerturile. Atinge o regiune colorată ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; contururile regiunilor sunt aproximative (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  himalaya: '<b>Munții Himalaya</b>: cei mai înalți din lume, la nord de Câmpia Indo-Gangetică; aici e Chomolungma/Everest.',
+  karakorum: '<b>Munții Karakorum</b>: lanț tânăr, cu vârfuri de peste 7 000 m, care pornește din nodul Pamir.',
+  hindukush: '<b>Munții Hindukush</b>: lanț care pornește din nodul Pamir.',
+  'tian-shan': '<b>Munții Tian Shan</b>: lanț montan din Asia Centrală.',
+  altai: '<b>Munții Altai</b>: munți din partea centrală, mai vechi decât Himalaya.',
+  kunlun: '<b>Munții Kunlun</b>: lanț care pornește din nodul Pamir, la nordul Podișului Tibet.',
+  ural: '<b>Munții Ural</b>: lanț vechi, la vest; limita dintre Europa și Asia.',
+  caucaz: '<b>Munții Caucaz</b>: lanț tânăr din sistemul alpino-himalayan, între Marea Neagră și Marea Caspică.',
+  zagros: '<b>Munții Zagros</b>: lanț tânăr din sistemul alpino-himalayan, în Iran.',
+  pamir: '<b>Podișul Pamir</b>: cel mai impunător nod orografic; din el se desprind marile lanțuri montane.',
+  tibet: '<b>Podișul Tibet</b>: cel mai înalt podiș al Terrei (peste 4 500 m în medie), „Acoperișul Lumii”.',
+  deccan: '<b>Podișul Deccan</b>: rest al vechiului continent Gondwana, în Peninsula India.',
+  'siberia-centrala': '<b>Podișul Siberiei Centrale</b>: unitate veche, pe un străvechi scut.',
+  anatolia: '<b>Podișul Anatoliei</b>: podiș interior, înconjurat de munți.',
+  arabia: '<b>Podișul Arabiei</b>: unitate veche, pe un străvechi scut.',
+  'siberia-vest': '<b>Câmpia Siberiei de Vest</b>: foarte extinsă și mlăștinoasă.',
+  gange: '<b>Câmpia Gangelui</b>: câmpie de acumulare fluvială, parte din Câmpia Indo-Gangetică.',
+  'campia-chineza': '<b>Marea Câmpie Chineză</b>: câmpie de acumulare, mare regiune agricolă.',
+  turan: '<b>Câmpia Turanului</b>: la est de Marea Caspică, cu peisaj deșertic.',
+  mesopotamia: '<b>Câmpia Mesopotamiei</b>: între Tigru și Eufrat, leagănul primei civilizații.',
+  gobi: '<b>Deșertul Gobi</b>: deșert temperat din Asia Centrală.',
+  taklamakan: '<b>Deșertul Taklamakan</b>: în Depresiunea Tarim, închisă între munți înalți, de aceea aridă.',
+  thar: '<b>Deșertul Thar</b>: deșert tropical, în vestul Indiei.',
+  'rub-al-khali': '<b>Deșertul Rub al-Khali</b> („Patrulaterul Gol”): deșert nisipos în sudul Peninsulei Arabia.',
+  uscat: 'Restul uscatului asiatic.',
+};
+const MT = ['himalaya', 'karakorum', 'hindukush', 'tian-shan', 'altai', 'kunlun', 'ural', 'caucaz', 'zagros'];
+const PD = ['pamir', 'tibet', 'deccan', 'siberia-centrala', 'anatolia', 'arabia'];
+const CP = ['siberia-vest', 'gange', 'campia-chineza', 'turan', 'mesopotamia'];
+const DS = ['gobi', 'taklamakan', 'thar', 'rub-al-khali'];
+const base = { uscat: 'u' };
+[...MT, ...PD, ...CP, ...DS].forEach(i => base[i] = 'u');
+const k = (cul, ids) => { const o = { ...base }; ids.forEach(i => o[i] = cul); return o; };
+harta(document.getElementById('lab-as-rel'), {
+  date: '../harti/asia-fizica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta reliefului Asiei',
+  culori: { u: ['#e8dcae', 'restul uscatului'], mt: ['#7b4a22', 'munți'], pod: ['#c99a52', 'podișuri'], cam: ['#7fb069', 'câmpii'], des: ['#f0c84a', 'deșerturi'] },
+  cadre: [
+    { an: 'Munții', era: 'azi', c: k('mt', MT), puncte: [[86.93, 27.99, 'Everest']],
+      text: 'Cei mai înalți munți sunt în <b>centru</b>: <b>Himalaya</b>, <b>Karakorum</b>, <b>Hindukush</b>, <b>Kunlun</b>, <b>Tian Shan</b>. Mai la vest sunt <b>Caucazul</b> și <b>Zagros</b>, iar <b>Uralul</b> și <b>Altaiul</b> sunt mai vechi.' },
+    { an: 'Podișurile', era: 'azi', c: k('pod', PD),
+      text: 'Podișurile ocupă aproape <b>45%</b> din Asia. <b>Pamir</b> e nodul din care pleacă lanțurile montane, <b>Tibet</b> e cel mai înalt podiș de pe Glob, iar <b>Deccan</b>, <b>Arabia</b> și <b>Siberia Centrală</b> sunt unități vechi, pe margini.' },
+    { an: 'Câmpiile', era: 'azi', c: k('cam', CP),
+      text: '<b>Câmpiile</b> sunt joase (sub 200 m) și la periferie: <b>Siberia de Vest</b> (foarte extinsă), <b>Turanul</b>, <b>Mesopotamia</b>, <b>Gangele</b> și <b>Marea Câmpie Chineză</b>. Sunt mari regiuni agricole și de concentrare umană.' },
+    { an: 'Deșerturi și vulcani', era: 'azi', c: k('des', DS), puncte: [[138.73, 35.36, 'Fuji'], [44.3, 39.7, 'Ararat (stins)']],
+      etichete: [[112, -4, 'Indonezia'], [122, 11, 'Filipine'], [160, 56, 'Kamceatka']],
+      text: 'Deșerturile sunt în interiorul uscat al continentului. <b>Vulcanii</b> sunt concentrați pe latura pacifică: <b>Indonezia</b>, <b>Filipine</b>, <b>Japonia</b> (Fuji) și <b>Kamceatka–Kurile</b>. Vulcanul <b>Ararat</b>, din interior, e stins.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 0, q: 'Atinge cel mai înalt lanț montan al Asiei și al Terrei.', ok: ['himalaya'], e: 'Munții Himalaya, cu Chomolungma/Everest.' },
+    { cadru: 0, q: 'Atinge lanțul vechi care marchează limita vestică dintre Asia și Europa.', ok: ['ural'], e: 'Munții Ural.' },
+    { cadru: 1, q: 'Atinge cel mai înalt podiș de pe Glob.', ok: ['tibet'], e: 'Podișul Tibet, cu altitudine medie de peste 4 500 m.' },
+    { cadru: 1, q: 'Atinge nodul orografic din care se desprind Karakorumul, Hindukushul și Kunlunul.', ok: ['pamir'], e: 'Podișul Pamir.' },
+    { cadru: 2, q: 'Atinge câmpia foarte întinsă și mlăștinoasă din nordul Asiei.', ok: ['siberia-vest'], e: 'Câmpia Siberiei de Vest.' },
+    { cadru: 3, q: 'Atinge deșertul din Depresiunea Tarim.', ok: ['taklamakan'], e: 'Deșertul Taklamakan.' },
+  ],
+});
+</script>

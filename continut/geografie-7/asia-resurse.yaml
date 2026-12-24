@@ -1,0 +1,123 @@
+slug: asia-resurse
+titlu: "Resursele naturale ale Asiei"
+eticheta: "Geografie · Unitatea 1 · Lecția 9"
+intrebare: "Ce căuta Europa în Asia, pe un drum de mii de kilometri, cu cămile și corăbii?"
+intro: "Afli ce resurse are Asia: combustibili, energie regenerabilă, minereuri, păduri, soluri și ape, și cum le folosesc oamenii."
+durata: cam 25 de minute
+descriere: "Resursele naturale ale Asiei – geografie clasa a VII-a: petrol, gaze, cărbuni, energie regenerabilă, minereuri, păduri, soluri, Drumul Mătăsii."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O cămilă purtând baloturi, pe un drum care duce spre o corabie">
+  <path d="M20 250C120 200 220 260 380 220" fill="none" stroke="#ffd166" stroke-width="8" stroke-dasharray="14 10"/>
+  <ellipse cx="130" cy="150" rx="55" ry="35" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <rect x="100" y="115" width="30" height="25" fill="#fff"/><rect x="135" y="115" width="30" height="25" fill="#fff"/>
+  <path d="M175 140L205 100L220 105L195 150" fill="none" stroke="#fff" stroke-width="5"/>
+  <rect x="100" y="185" width="8" height="55" fill="#fff"/><rect x="150" y="185" width="8" height="55" fill="#fff"/>
+  <path d="M260 230L360 230L340 270L280 270Z" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <line x1="310" y1="230" x2="310" y2="170" stroke="#fff" stroke-width="4"/><path d="M310 175L350 215L310 215Z" fill="#fff"/>
+  </svg>
+ghiceste:
+  intrebare: "Ce parte din rezervele mondiale de petrol și gaze naturale se află în Asia?"
+  variante: "a) o zecime · b) două treimi · c) o treime"
+  raspuns: |
+    **b) Două treimi.** Asia are și peste 45% din rezervele mondiale de cărbuni, deci e cel mai bogat continent în combustibili fosili.
+laborator_start: harta
+sectiuni:
+- id: combustibili
+  titlu: "Combustibilii fosili"
+  toc: Combustibili
+  md: |
+    [[lab harta]]
+
+    Până la sfârșitul Evului Mediu, comerțul dintre Europa și Extremul Orient se făcea pe uscat, pe **Drumul Mătăsii**. Din Asia veneau **mătăsuri**, **mirodenii**, pietre prețioase, aur, **hârtie** și **bani de hârtie**, **praf de pușcă**, **busola** și **porțelanul** (inventate de chinezi): dovada resurselor bogate ale continentului. În 1497–1499 **Vasco da Gama** a deschis prima rută maritimă Europa–India.
+
+    **Combustibilii fosili** sunt resursele clasice pentru energie (în termocentrale):
+
+    :::cards
+    **Petrol și gaze naturale**: **două treimi** din rezervele mondiale. Exploatări în **Golful Persic**, **Siberia**, **China**, **Arhipelagul Indonezian** și platforma continentală a **Mării Caspice**. **Iranul** exploatează și în Golful Persic, și în Marea Caspică.
+    **Cărbuni**: **peste 45%** din rezerve; mari bazine în **nord-estul Chinei** și în **India**. Locul în lume la producție (2023): **China** 1, **India** 2, **Indonezia** 3, **Rusia** 6, **Kazahstan** 9.
+    :::
+
+    [[mini]]
+- id: regenerabile
+  titlu: "Energia regenerabilă"
+  toc: Regenerabile
+  md: |
+    Tot mai multe state asiatice investesc în **energia regenerabilă**, din resurse care se refac: apă, vânt, soare, căldura Pământului. În **2022**, ponderea resurselor regenerabile în producția de energie a Asiei a ajuns la **27%**. Sunt alternative la combustibilii fosili și poluează mai puțin.
+
+    :::cards
+    **Hidroenergie**: Asia asigură peste **o treime** din producția mondială; hidrocentrala **Trei Defileuri**, pe **Chang Jiang**, e cea mai mare din Asia și din lume.
+    **Geotermală**: mari resurse în zonele vulcanice (**Indonezia**, **Filipine**, **Japonia**, **Kamceatka**), unde căldura Pământului e aproape de suprafață.
+    :::
+
+    :::rezolvat Exemplu rezolvat: câtă energie e regenerabilă?
+    Într-un an, o regiune produce 1 000 de unități de energie, iar 27% vin din surse regenerabile. Câte unități sunt?
+    - 27% înseamnă 27 : 100 = 0,27.
+    - Înmulțești: 1 000 × 0,27 = **270 de unități**.
+    :::
+
+    :::randul Rândul tău: 2 000 de unități
+    Dacă regiunea produce 2 000 de unități de energie și 27% vin din surse regenerabile, câte unități sunt regenerabile?
+    raspuns: 540
+    indiciu: 2 000 × 0,27.
+    rezolvare: 2 000 × 0,27 = **540**.
+    :::
+
+    [[mini]]
+- id: altele
+  titlu: "Alte resurse"
+  toc: Alte resurse
+  md: |
+    :::cards
+    **Minereuri feroase**: **fier** în China, India, Rusia, Iran; folosit în industria metalurgică.
+    **Minereuri neferoase**: cupru, plumb, zinc, **bauxită** (din care se obține aluminiul), nichel, aur; și **sare**.
+    **Păduri**: **taigaua siberiană** e cea mai importantă rezervă de masă lemnoasă de pe Glob; pădurile ecuatoriale sunt tot importante.
+    **Soluri și pajiști**: terenurile arabile din regiunile musonice și temperate sunt o bogăție de bază (**orezul** din est și sud-est); **stepele** (Kazahstan, Mongolia) se folosesc pentru pășunat.
+    **Ape**: resurse **piscicole**; mările din jurul **Japoniei** sunt printre cele mai bogate în pește din lume.
+    **Roci de construcție**: **bazalt** (Deccan), **caolin** (China), **marmură** (India, China).
+    :::
+
+    :::sci Ce știe știința azi: de ce nu e totul regenerabil
+    Combustibilii fosili poluează și produc gaze cu efect de seră, de aceea statele investesc în regenerabile. Dar și acestea au limite: soarele și vântul nu sunt constante, iar hidrocentralele schimbă râurile. Manualul spune doar că sunt „alternative”; la test scrii că regenerabilele se refac și poluează mai puțin.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Asia e cel mai bogat continent în **combustibili fosili**: **două treimi** din rezervele de petrol și gaze, **peste 45%** din cele de cărbuni."
+- "Zone de **petrol și gaze**: **Golful Persic**, **Siberia**, **China**, **Indonezia**, **Marea Caspică**."
+- "Producători de **cărbuni**: **China** (1), **India** (2), **Indonezia** (3), Rusia (6), Kazahstan (9)."
+- "**Energia regenerabilă**: 27% din producția Asiei (2022); **Trei Defileuri** (hidro), **geotermală** în zone vulcanice."
+- "Alte resurse: **minereuri** de fier și neferoase, **taigaua** (lemn), **soluri** și **pajiști**, **pește**."
+greseli:
+- ["Asia are puțin petrol, mai mult are Africa.", "Asia are două treimi din rezervele mondiale de petrol și gaze."]
+- ["Hidroenergia e un combustibil fosil.", "E o sursă regenerabilă; combustibilii fosili sunt petrolul, gazele, cărbunii."]
+- ["Cea mai importantă rezervă de lemn din lume e în pădurile ecuatoriale.", "E taigaua siberiană."]
+- ["Resursele regenerabile reprezintă majoritatea producției de energie a Asiei.", "Reprezintă 27% (2022)."]
+glosar:
+- [combustibil fosil, "petrol, gaze naturale și cărbuni, formați în milioane de ani"]
+- [resursă regenerabilă, "resursă care se refac, cum sunt apa, vântul, soarele"]
+- [energie geotermală, "energie din căldura din interiorul Pământului"]
+- [hidroenergie, "energie obținută din căderea apei"]
+- [minereu feros, "minereu din care se obține fier"]
+- [minereu neferos, "minereu din care se obțin metale fără fier, ca cuprul"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Lecția 9."
+- "[Silk Road](https://www.britannica.com/topic/Silk-Road-ancient-trade-route) (Britannica): drumul comercial."
+- "[Three Gorges Dam](https://www.britannica.com/topic/Three-Gorges-Dam) (Britannica): hidrocentrala de pe Chang Jiang."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-economie.html, "Lecția următoare: Activitățile economice"]
+intrebari:
+- {id: g9s-m1, at: combustibili, sec: combustibili, t: mcq, q: "Ce parte din rezervele mondiale de cărbuni se află în Asia?", o: ["peste 45%", "sub 5%", "aproape 100%"], a: 0, e: "Peste 45%."}
+- {id: g9s-m2, at: combustibili, sec: combustibili, t: tf, q: "Iranul exploatează petrol și gaze atât în Golful Persic, cât și în Marea Caspică.", a: true, e: "Are țărm la ambele."}
+- {id: g9s-m3, at: regenerabile, sec: regenerabile, t: mcq, q: "Cât a ajuns, în 2022, ponderea resurselor regenerabile în producția de energie a Asiei?", o: ["5%", "27%", "77%"], a: 1, e: "27%."}
+- {id: g9s-m4, at: regenerabile, sec: regenerabile, t: tf, q: "Hidrocentrala Trei Defileuri valorifică fluviul Chang Jiang.", a: true, e: "E cea mai mare din Asia și din lume."}
+- {id: g9s-m5, at: altele, sec: altele, t: mcq, q: "Care e cea mai importantă rezervă de masă lemnoasă de pe Glob?", o: ["pădurea ecuatorială din Filipine", "pădurea mediteraneană din Turcia", "taigaua siberiană"], a: 2, e: "Taigaua siberiană."}
+- {id: g9s-m6, at: altele, sec: altele, t: match, q: "Potrivește resursa cu utilizarea ei.", pairs: [["bauxită", "se obține aluminiul"], ["stepa", "pășunat"], ["taiga", "lemn"]], e: "Fiecare resursă are o utilizare."}
+- {id: g9s-1, at: final, sec: combustibili, t: mcq, q: "Cine a deschis prima rută maritimă între Europa și India (1497–1499)?", o: ["Marco Polo", "Vasco da Gama", "Cristofor Columb", "Magellan"], a: 1, e: "Vasco da Gama."}
+- {id: g9s-2, at: final, sec: combustibili, t: tf, q: "Asia are două treimi din rezervele mondiale de petrol și gaze naturale.", a: true, e: "Și peste 45% din cele de cărbuni."}
+- {id: g9s-3, at: final, sec: combustibili, t: match, q: "Potrivește statul cu locul la producția de cărbuni.", pairs: [["China", "1"], ["India", "2"], ["Indonezia", "3"], ["Rusia", "6"]], e: "Kazahstanul e pe locul 9."}
+- {id: g9s-4, at: final, sec: regenerabile, t: num, q: "O regiune produce 4 000 de unități de energie, iar 27% din ele sunt regenerabile. Câte unități sunt regenerabile?", a: 1080, e: "4 000 × 0,27 = 1 080."}
+- {id: g9s-5, at: final, sec: regenerabile, t: fill, q: "Energia ___ folosește căldura Pământului, iar ___ e cea mai mare hidrocentrală din lume.", a: ["geotermală", "Trei Defileuri"], o: ["geotermală", "Trei Defileuri", "solară", "Kamensk"], e: "Geotermală în zone vulcanice; Trei Defileuri pe Chang Jiang."}
+- {id: g9s-6, at: final, sec: altele, t: mcq, q: "Care e resursa din care se obține aluminiul?", o: ["bauxita", "caolinul", "marmura", "sarea"], a: 0, e: "Bauxita, minereu neferos."}
+- {id: g9s-7, at: final, sec: altele, t: tf, q: "Podișul Tibet are cele mai mari suprafețe arabile din Asia și cele mai mari producții de orez.", a: false, e: "Fals: terenurile arabile și orezul sunt mai ales în regiunile musonice și temperate."}
+- {id: g9s-8, at: final, sec: altele, t: tf, q: "Mările din jurul Japoniei sunt printre cele mai bogate în pește din lume.", a: true, e: "Resursele piscicole sunt importante pentru Asia."}

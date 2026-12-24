@@ -1,0 +1,97 @@
+slug: asia-contemporana
+titlu: "Asia în lumea contemporană"
+eticheta: "Geografie · Unitatea 1 · Studii de caz"
+intrebare: "Ce probleme are cel mai populat continent și ce drumuri noi se deschid?"
+intro: "Vezi ce provocări are Asia azi: populația numeroasă și sărăcia, zonele de conflict și Noul Drum al Mătăsii."
+durata: cam 20 de minute
+descriere: "Asia în lumea contemporană – geografie clasa a VII-a: creșterea populației, sărăcia, conflicte (Afganistan, Siria, Kashmir), Noul Drum al Mătăsii."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O linie curbă care leagă două puncte printr-un drum lung">
+  <circle cx="60" cy="180" r="14" fill="#ffd166"/>
+  <circle cx="340" cy="120" r="14" fill="#ffd166"/>
+  <path d="M74 180C150 60 250 220 326 120" stroke="#fff" stroke-width="5" fill="none" stroke-dasharray="12 8"/>
+  </svg>
+ghiceste:
+  intrebare: "În ce an a fost lansat Noul Drum al Mătăsii?"
+  variante: "a) 1913 · b) 2013 · c) 1813"
+  raspuns: |
+    **b) 2013.** Proiectul, lansat de China, a fost numit „Noul Drum al Mătăsii”.
+laborator_start: nu
+sectiuni:
+- id: populatie
+  titlu: "Populația și sărăcia"
+  toc: Populația
+  md: |
+    [[lab harta]]
+
+    Creșterea numerică a populației Asiei a adus **sărăcie**, **șomaj**, **analfabetism** și **exod rural** (migrarea de la sate la orașe). În **India**, circa **15%** din populație trăiește în sărăcie.
+
+    :::rezolvat Exemplu rezolvat: procentul de săraci
+    Într-un oraș cu 200 000 de locuitori, 15% trăiesc în sărăcie. Câți sunt?
+    - 15% din 200 000.
+    - 200 000 · 15 / 100 = **30 000**.
+    :::
+
+    :::randul Rândul tău: procentul de săraci
+    Într-o regiune cu 400 000 de locuitori, 15% trăiesc în sărăcie. Câți locuitori sunt săraci?
+    raspuns: 60000 | locuitori
+    indiciu: Calculezi 15% din 400 000.
+    rezolvare: 400 000 · 15 / 100 = **60 000**.
+    :::
+
+    [[mini]]
+- id: conflicte
+  titlu: "Conflictele"
+  toc: Conflictele
+  md: |
+    Asia are mai multe zone de conflict: **Afganistan**, **Siria**, conflictele **israeliano-arabe**, **Kashmir** (India – Pakistan) și tensiunea dintre **Coreea de Nord** și **Coreea de Sud**.
+
+    :::sci Ce știe știința azi: anul războiului din Siria
+    Manualul dă anul 2001 pentru începutul războiului civil din **Siria**. În realitate, războiul a început în **2011**.
+    :::
+
+    [[mini]]
+- id: matase
+  titlu: "Noul Drum al Mătăsii"
+  toc: Noul Drum al Mătăsii
+  md: |
+    În **2013**, China a lansat **Noul Drum al Mătăsii**, un proiect economic cu peste **150 de țări**. Include o cale ferată **Shanghai – Rotterdam** de circa **81 000 km**, prin **89** de țări, și o rută maritimă prin **Strâmtoarea Malacca**, **Bab el-Mandeb** și **Canalul Suez** până la **Pireu** și **Veneția**.
+
+    :::sci Ce știe știința azi: ce secol?
+    Manualul numește proiectul „cel mai mare proiect economic al secolului XX”. Dar a fost lansat în 2013, deci e din **secolul XXI**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Creșterea populației a adus **sărăcie**, **șomaj**, **analfabetism** și **exod rural**."
+- "Zone de conflict: **Afganistan**, **Siria**, **Kashmir**, conflictele **israeliano-arabe**, cele **două Corei**."
+- "**Noul Drum al Mătăsii** a fost lansat de **China** în **2013**."
+- "Ruta maritimă trece prin **Malacca**, **Bab el-Mandeb** și **Suez**, până la **Pireu** și **Veneția**."
+greseli:
+- ["Războiul civil din Siria a început în 2001.", "A început în 2011."]
+- ["Noul Drum al Mătăsii a fost lansat de India.", "L-a lansat China, în 2013."]
+glosar:
+- [exod rural, "plecarea oamenilor de la sate spre orașe"]
+- [analfabetism, "lipsa capacității de a citi și a scrie"]
+- [Noul Drum al Mătăsii, "proiect economic lansat de China în 2013, cu căi ferate și maritime"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Asia în lumea contemporană."
+- "[Syrian civil war](https://www.britannica.com/event/Syrian-Civil-War) (Britannica): începutul în 2011."
+- "[Belt and Road Initiative](https://www.britannica.com/topic/Belt-and-Road-Initiative) (Britannica): lansat în 2013."
+linkuri_subsol:
+- [asia-recapitulare.html, "Recapitulare: Asia"]
+intrebari:
+- {id: gac-m1, at: populatie, sec: populatie, t: mcq, q: "Ce numim exod rural?", o: ["plecarea spre orașe", "creșterea numărului satelor mici", "plecarea tuturor oamenilor din țară"], a: 0, e: "Migrare de la sate la orașe."}
+- {id: gac-m2, at: populatie, sec: populatie, t: tf, q: "În India, circa 15% din populație trăiește în sărăcie.", a: true, e: "Conform manualului."}
+- {id: gac-m3, at: conflicte, sec: conflicte, t: mcq, q: "Între ce state e disputa pentru Kashmir?", o: ["China și Japonia", "India și Pakistan", "Arabia Saudită și Iran"], a: 1, e: "Kashmir e disputat de India și Pakistan."}
+- {id: gac-m4, at: conflicte, sec: conflicte, t: tf, q: "Războiul civil din Siria a început în 2011.", a: true, e: "Nu în 2001."}
+- {id: gac-m5, at: matase, sec: matase, t: mcq, q: "Cine a lansat Noul Drum al Mătăsii?", o: ["Japonia", "India", "China"], a: 2, e: "China, în 2013."}
+- {id: gac-m6, at: matase, sec: matase, t: tf, q: "Ruta maritimă a Noului Drum al Mătăsii trece prin Canalul Suez.", a: true, e: "Și prin Malacca și Bab el-Mandeb."}
+- {id: gac-1, at: final, sec: populatie, t: mcq, q: "Care dintre acestea NU e o problemă legată de creșterea populației?", o: ["sărăcia din orașele foarte mari", "șomajul în rândul tinerilor", "exodul rural spre orașe", "mai multe resurse pentru fiecare"], a: 3, e: "Celelalte sunt probleme."}
+- {id: gac-2, at: final, sec: populatie, t: num, q: "Într-un oraș de 200 000 de locuitori, 15% sunt săraci. Câți?", a: 30000, e: "200 000 · 15 / 100."}
+- {id: gac-3, at: final, sec: conflicte, t: fill, q: "Războiul civil din ___ a început în ___.", a: ["Siria", "2011"], o: ["Siria", "2011", "India", "2001"], e: "Siria, 2011."}
+- {id: gac-4, at: final, sec: conflicte, t: match, q: "Potrivește zona de conflict cu statele implicate.", pairs: [["Kashmir", "India și Pakistan"], ["Peninsula Coreea", "Coreea de Nord și de Sud"]], e: "Cele două disputate."}
+- {id: gac-5, at: final, sec: conflicte, t: tf, q: "Afganistanul e o zonă de conflict din Asia.", a: true, e: "Da."}
+- {id: gac-6, at: final, sec: matase, t: mcq, q: "Până unde duce ruta maritimă a Noului Drum al Mătăsii?", o: ["Pireu și Veneția", "Lagos și Dakar", "New York și Boston", "Sydney și Perth"], a: 0, e: "Prin Suez, spre Europa."}
+- {id: gac-7, at: final, sec: matase, t: tf, q: "Noul Drum al Mătăsii a fost lansat în secolul XX.", a: false, e: "În 2013, secolul XXI."}
+- {id: gac-8, at: final, sec: matase, t: mcq, q: "Între ce orașe merge calea ferată a Noului Drum al Mătăsii?", o: ["Tōkyō cu orașul Paris", "Delhi cu orașul Londra", "Shanghai și Rotterdam", "Seul cu orașul Roma"], a: 2, e: "Circa 81 000 km."}
