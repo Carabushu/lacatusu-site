@@ -1,0 +1,127 @@
+slug: petru-cel-mare
+titlu: "Studiu de caz: Petru cel Mare"
+eticheta: "Istorie · Unitatea 2 · Lecția 11 din 11 (studiu de caz)"
+intrebare: "De ce ar lucra un țar, deghizat, ca dulgher într-un șantier naval străin?"
+intro: "Cunoști un țar care a plecat să învețe meserii în Vest și s-a întors să schimbe o țară întreagă: flotă, școli, un oraș nou și haine noi. Afli ce a făcut din Rusia și ce nu i-a reușit."
+durata: cam 25 de minute
+descriere: "Petru cel Mare pe înțelesul clasei a VI-a: Marea Ambasadă, flota rusă, Sankt Petersburg, reformele, taxa pe barbă, războiul cu Suedia, Dimitrie Cantemir și tratatul de la Luțk."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O corabie cu pânze lângă un țărm cu un oraș și un turn cu ac">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M60 210 H220 L200 245 H85 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M140 210 V90 M140 100 H200 L140 190 M140 100 L90 190 H140"/>
+  <path d="M30 262 Q90 250 150 262 Q210 274 270 262"/>
+  <path d="M290 250 V160 H340 V250 M315 160 V110 M308 120 H322 M360 250 V190 H385 V250"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Petru cel Mare voia ca nobilii să se îmbrace „ca în Vest”. Ce taxă neobișnuită a introdus pentru cei care nu se supuneau?"
+  variante: "a) o taxă pe barbă · b) o taxă pe pălărie · c) o taxă pe ferestre"
+  raspuns: |
+    **a) o taxă pe barbă.** Nobilii trebuiau să renunțe la caftane și bărbi; cine voia să-și păstreze barba plătea. Era un semn că țarul schimba nu doar legile, ci și mentalitățile.
+laborator_start: "nu"
+sectiuni:
+- id: modernizare
+  titlu: "Un țar care vrea o Rusie modernă"
+  toc: Reformele
+  md: |
+    **Petru I** (1672–1725), numit **Petru cel Mare**, a fost un conducător dinamic și ambițios. A vrut să transforme Rusia într-o **mare putere europeană**, un stat **centralizat**, cu funcționari instruiți.
+
+    Reforme:
+
+    :::cards
+    **Învățământ** a introdus învățământul obligatoriu pentru copiii nobililor și funcționarilor, care învățau matematică și geometrie; unii au fost trimiși să studieze în Vest.
+    **Biserica** a desființat funcția de patriarh și a încredințat conducerea ortodoxiei unui sinod controlat de el.
+    **Administrație** funcționarii se numeau după merite; un „tabel al rangurilor” cu **14 trepte**, pe care îi urcai prin studii și examene.
+    **Mentalități** nobilii au renunțat la caftane și bărbi și s-au îmbrăcat ca în Occident; cine se împotrivea plătea **taxa pe barbă**.
+    :::
+
+    Petru a deschis misiuni diplomatice în marile capitale și a chemat specialiști străini. A preluat modele economice din Occident: **prima flotă rusă**, mine, fabrici de mătase.
+
+    :::test
+    **Notezi:** Petru I cel Mare (1672–1725), țar al Rusiei: **modernizare**, **flotă**, **Sankt Petersburg**, învățământ obligatoriu, **taxa pe barbă**.
+    ---
+    **Detaliu:** „Tabelul rangurilor” (1722) avea 14 trepte; ele erau urcate după merite, nu doar după naștere.
+    :::
+- id: vest
+  titlu: "Călătoria în Vest și flota rusă"
+  toc: Vestul
+  md: |
+    În **1697**, la 24 de ani, Petru a pornit **deghizat** printr-o parte a Europei, ca să vadă cum își conduc țările statele dezvoltate. A lucrat patru luni la un șantier naval din **Olanda**. În **Anglia** s-a angajat ca simplu dulgher la Docurile Regale din Greenwich, ca să învețe meșteșugul constructorilor de nave.
+
+    Acasă, a pornit un program uriaș de construcții navale, cu ingineri britanici. Flota s-a transformat dintr-o mână de vase învechite într-o flotă cu **sute de nave**. Asta i-a adus **dominația în Marea Baltică**, după un război istovitor cu Suedia. Rusia a devenit dintr-o țară fără ieșire la mare un imperiu deschis spre lume.
+
+    Pe plan extern a luptat și cu **Imperiul Otoman**. În **1711** s-a aliat cu **Dimitrie Cantemir**, domnul Moldovei, prin **Tratatul de la Luțk**.
+
+    :::test
+    **Atenție:** manualul spune că Petru și-a impus controlul asupra **Mării Negre**. Pentru test, scrie ce cere manualul, dar să știi realitatea.
+    ---
+    **Ce știu istoricii azi:** Petru a cucerit Azovul (1696), dar l-a pierdut în 1711, după campania de la Prut, încheiată cu un tratat cu otomanii. Rusia nu a ajuns cu adevărat la Marea Neagră în timpul lui. Cantemir a pierdut și el Moldova și s-a refugiat în Rusia.
+    :::
+
+    :::ordine Pune în ordine evenimentele din viața lui Petru
+    intrebare: Care e ordinea corectă, de la cel mai vechi la cel mai nou?
+    - Petru pornește deghizat spre țările din Vest | Vrea să învețe meserii și tehnică. | 1697
+    - Petru întemeiază Sankt Petersburg | Un oraș nou la Marea Baltică. | 1703
+    - Petru și Cantemir încheie tratatul de la Luțk | Alianță împotriva otomanilor. | 1711
+    - Petru desființează funcția de patriarh | Biserica ortodoxă e condusă de un sinod. | 1721
+    :::
+
+    :::rezolvat Exemplu rezolvat: două țări din Vest
+    **Cerința:** Identifică, în sursa despre călătoria lui Petru, două țări occidentale în care a ajuns.
+    - Citești: a lucrat patru luni la un șantier naval din **Olanda**.
+    - Mai citești: în **Anglia** s-a angajat ca dulgher la Docurile Regale din Greenwich.
+    - Răspuns: Olanda și Anglia.
+    :::
+- id: petersburg
+  titlu: "Sankt Petersburg"
+  toc: Petersburg
+  md: |
+    În **1703** Petru a întemeiat noua capitală, **Sankt Petersburg**, la Marea Baltică, pe malul râului **Neva**. Numele vine de la **Apostolul Petru**, nu de la țar. Palatele și grădinile au fost proiectate de arhitecți italieni și francezi.
+
+    Poetul **Pușkin** l-a numit „a nordului minunăție” și a scris că orașul s-a ridicat din întuneric de păduri și din smârcuri reci, în fața Moscovei celei bătrâne.
+
+    :::randul Rândul tău: capitala
+    Cum se numește orașul întemeiat de Petru cel Mare în 1703, pe malul Nevei, ca nouă capitală?
+    raspuns: Sankt Petersburg / Sankt-Petersburg / Petersburg
+    indiciu: Numele lui vine de la un apostol.
+    rezolvare: **Sankt Petersburg**, pe malul Nevei, la Marea Baltică.
+    :::
+
+    [[lab petru]]
+pe_scurt:
+- "**Petru I cel Mare** (1672–1725), țar al **Rusiei**: a vrut o țară **modernă**, **centralizată**, ca în Vest."
+- "A călătorit în **Olanda** și **Anglia** (1697), a învățat construcția de nave și a creat **prima flotă rusă**."
+- "Reforme: **învățământ obligatoriu**, **sinod** în loc de patriarh, funcții după **merite**, **taxa pe barbă**."
+- "**Sankt Petersburg** (1703), pe **Neva**, la Marea Baltică; 1711: **Tratatul de la Luțk** cu **Dimitrie Cantemir**."
+- "Rusia devine o **mare putere**, cu ieșire la **Marea Baltică**."
+greseli:
+- ["Sankt Petersburg poartă numele lui Petru cel Mare.", "Orașul e numit după Apostolul Petru, nu după țar."]
+- ["Petru cel Mare a fost rege al Franței.", "Petru cel Mare a fost țar al Rusiei."]
+- ["Cantemir a fost domn al Țării Românești.", "Dimitrie Cantemir a fost domnul Moldovei."]
+glosar:
+- [țar, "titlul conducătorului Rusiei"]
+- [flotă, "totalitatea navelor unei țări"]
+- [sinod, "adunare a conducătorilor Bisericii; la Petru, controlată de țar"]
+- [taxa pe barbă, "taxă plătită de cei care nu voiau să-și radă barba, pe vremea lui Petru cel Mare"]
+- [Sankt Petersburg, "capitala întemeiată de Petru I în 1703, pe malul Nevei"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, studiul de caz „Petru cel Mare”."
+- "[Peter the Great](https://en.wikipedia.org/wiki/Peter_the_Great) (Wikipedia): 1672–1725, Marea Ambasadă, Sankt Petersburg, reforme."
+- "[Table of Ranks](https://en.wikipedia.org/wiki/Table_of_Ranks) (Wikipedia): 1722, 14 trepte."
+- "[Treaty of the Pruth](https://en.wikipedia.org/wiki/Treaty_of_the_Pruth) (Wikipedia): Azovul pierdut în 1711."
+- "[Dimitrie Cantemir](https://en.wikipedia.org/wiki/Dimitrie_Cantemir) (Wikipedia): domn al Moldovei, tratatul de la Luțk."
+linkuri_subsol:
+- [ludovic-versailles.html, "Lecția anterioară: Ludovic al XIV-lea. Palatul de la Versailles"]
+- [recapitulare-u2-6.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "h6k-m1", at: modernizare, sec: modernizare, t: mcq, q: "Petru cel Mare a fost conducătorul:", o: ["Spaniei", "Angliei", "Rusiei"], a: 2, e: "A fost țarul Rusiei.", g: {0: "Spania a fost condusă de Filip al II-lea.", 1: "Anglia, de Elisabeta I."}}
+- {id: "h6k-m2", at: vest, sec: vest, t: tf, q: "Petru a lucrat într-un șantier naval din Olanda.", a: true, e: "A lucrat patru luni acolo, deghizat, ca să învețe construcția de nave."}
+- {id: "h6k-m3", at: petersburg, sec: petersburg, t: mcq, q: "În ce an a întemeiat Petru Sankt Petersburg?", o: ["1603", "1703", "1803"], a: 1, e: "1703, la Marea Baltică.", g: {0: "1603 e prea devreme.", 2: "1803 e prea târziu: orașul era deja vechi."}}
+- {id: "h6k-1", at: final, sec: modernizare, t: mcq, q: "Care dintre aceste măsuri aparține lui Petru cel Mare?", o: ["taxa pe barbă", "mutarea capitalei la Roma", "interzicerea oricărei școli", "izolarea Rusiei de Vest"], a: 0, e: "Taxa pe barbă a fost un semn al schimbării mentalităților.", g: {3: "Petru voia dimpotrivă deschiderea spre Vest."}}
+- {id: "h6k-2", at: final, sec: modernizare, t: match, q: "Potrivește domeniul cu reforma lui Petru.", pairs: [["Învățământ", "obligatoriu pentru copiii nobililor"], ["Biserică", "sinod controlat de țar"], ["Administrație", "tabel cu 14 trepte, după merite"], ["Mentalități", "taxa pe barbă"]], e: "Fiecare domeniu a avut o reformă clară."}
+- {id: "h6k-3", at: final, sec: vest, t: fill, q: "În 1711, Petru a încheiat cu domnul Moldovei, ___, tratatul de la ___.", a: ["Dimitrie Cantemir", "Luțk"], o: ["Dimitrie Cantemir", "Luțk", "Mihai Viteazul", "Mohács"], e: "Tratatul de la Luțk, între Petru și Dimitrie Cantemir."}
+- {id: "h6k-4", at: final, sec: petersburg, t: tf, q: "Sankt Petersburg a fost numit după țarul Petru I.", a: false, e: "Fals: numele vine de la Apostolul Petru.", g: "Numele pare al țarului, dar e al sfântului."}
+- {id: "h6k-5", at: final, sec: vest, t: mcq, q: "Ce a adus flota rusă lui Petru?", o: ["stăpânire în Oceanul Pacific", "cucerirea Americii", "dominație în Marea Baltică", "pierderea ieșirii la mare"], a: 2, e: "După războiul cu Suedia, Rusia a câștigat acces larg la Baltica.", g: {3: "Rusia câștiga ieșire la mare, nu o pierdea."}}
+- {id: "h6k-6", at: final, sec: modernizare, t: num, q: "Petru I s-a născut în 1672 și a murit în 1725. Câți ani au trecut între cele două date?", a: 53, e: "1725 − 1672 = 53 de ani.", g: {54: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3397: "Ai adunat anii în loc să scazi."}}
+- {id: "h6k-7", at: final, sec: modernizare, t: tf, q: "Petru a desființat funcția de patriarh și a încredințat conducerea Bisericii unui sinod.", a: true, e: "Sinodul era controlat în bună parte de țar."}

@@ -1,0 +1,124 @@
+slug: bruno-galilei
+titlu: "Studiu de caz: Giordano Bruno și Galileo Galilei"
+eticheta: "Istorie · Unitatea 2 · Lecția 4 din 11 (studiu de caz)"
+intrebare: "Ce se întâmplă când descoperi ceva ce nimeni nu vrea să audă?"
+intro: "Afli cum au început doi italieni să privească cerul altfel, ce au descoperit și de ce ideile lor au intrat în conflict cu Biserica. Vezi cum se naște gândirea științifică."
+durata: cam 25 de minute
+descriere: "Giordano Bruno și Galileo Galilei pe înțelesul clasei a VI-a: teoria heliocentrică a lui Copernic, universul infinit, telescopul, Mesagerul înstelat și conflictul cu Biserica."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un telescop îndreptat spre o planetă cu inel și spre stele">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M80 230 L260 110 L280 140 L100 260 Z" fill="rgba(255,255,255,.18)"/>
+  <path d="M130 250 L100 290 M200 215 L220 290"/>
+  <circle cx="320" cy="70" r="22" fill="rgba(255,255,255,.2)"/>
+  <ellipse cx="320" cy="70" rx="42" ry="10"/>
+  <circle cx="60" cy="60" r="3" fill="#fff"/><circle cx="150" cy="40" r="3" fill="#fff"/><circle cx="220" cy="80" r="3" fill="#fff"/><circle cx="370" cy="170" r="3" fill="#fff"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "În 1609–1610, Galileo Galilei a privit Luna printr-un telescop. Ce a văzut?"
+  variante: "a) o sferă perfect netedă · b) orașe luminate · c) munți și văi, ca pe Pământ"
+  raspuns: |
+    **c) munți și văi.** Luna nu e o sferă perfectă, cum credeau mulți pe atunci, ci un corp cu relief. Descoperirea l-a ajutat pe Galilei să spună că și cerul se poate cerceta cu ochii și cu mintea, nu doar din cărți vechi.
+laborator_start: "nu"
+sectiuni:
+- id: copernic
+  titlu: "Copernic: Soarele în centru"
+  toc: Heliocentrism
+  md: |
+    Renașterea științifică pornește de la ideea lui **Nicolaus Copernic**: în centru se află **Soarele**, iar Pământul se mișcă în jurul lui. Teoria se numește **heliocentrică** („helios” înseamnă soare).
+
+    Oamenii Bisericii nu au primit-o bine. Au trebuit ani de observații și argumente până când s-a impus. Doi italieni au devenit „ambasadorii” ei: **Giordano Bruno** și **Galileo Galilei**.
+
+    :::test
+    **Notezi:** teoria **heliocentrică**: Soarele în centru. Autor: **Copernic**. Susținători: **Bruno** și **Galilei**.
+    ---
+    **Ce știu istoricii azi:** nici Soarele nu e centrul Universului: e o stea obișnuită, într-o galaxie cu sute de miliarde de stele. Dar Pământul chiar se învârte în jurul Soarelui.
+    :::
+- id: bruno
+  titlu: "Giordano Bruno"
+  toc: Bruno
+  md: |
+    **Giordano Bruno** (1548–1600) a fost filosof și teolog italian. A susținut că **Universul este infinit** și că există **multe alte lumi**. Nu și-a bazat ideile pe observații sau experimente proprii, dar a devenit un simbol al **gândirii libere**.
+
+    A scris „Despre cauză, început și unitate”, „Despre infinitatea universului și a lumilor” și „Cina din miercurea cenușii”. A ținut prelegeri în Elveția, Franța și Anglia.
+
+    Ideile lui au intrat în conflict cu doctrina Bisericii Catolice. Inchiziția l-a arestat, l-a judecat și l-a condamnat la moarte prin ardere pe rug, în anul **1600**, la Roma. Judecătorii nu i-au reproșat doar astronomia, ci și alte idei religioase.
+
+    **Consecințe pozitive:** idei noi despre Univers, simbol al libertății de gândire. **Consecințe negative:** condamnare, moarte, frică pentru alți gânditori.
+- id: galilei
+  titlu: "Galileo Galilei și telescopul"
+  toc: Galilei
+  md: |
+    **Galileo Galilei** (1564–1642) a fost profesor de fizică și de inginerie militară la Padova. A explicat natura prin **experimente** și **explicații raționale**. Spunea că „natura este scrisă în limbaj matematic”.
+
+    În 1609 a perfecționat **telescopul**, născocit de curând în Olanda, care mărea de circa 20 de ori. Cu el a privit cerul și a văzut:
+
+    :::cards
+    **Luna** nu e perfect netedă: are munți și văi.
+    **Venus** are faze, ca Luna.
+    **Jupiter** are patru luni care se învârt în jurul lui.
+    **Calea Lactee** e formată din foarte multe stele.
+    :::
+
+    Aceste descoperiri, publicate în **„Mesagerul înstelat”** (1610), au sfărâmat imaginea veche a cerului și au sprijinit teoria lui Copernic.
+
+    Galilei a scris și în **limba italiană**, nu doar în latină, ca mai mulți oameni să-l înțeleagă. A ajuns în conflict cu Biserica, pentru că susținea că Universul trebuie cercetat prin rațiune și demonstrație.
+
+    :::rezolvat Exemplu rezolvat: descoperirile cu telescopul
+    **Cerința:** Menționează trei descoperiri făcute de Galilei cu telescopul.
+    - Cauți în text ce a văzut pe **Lună**: munți și văi.
+    - Apoi **Venus**: are faze, ca Luna.
+    - În final **Jupiter**: patru luni care îl înconjoară (un fel de „Sistem Solar în miniatură”).
+    :::
+
+    :::randul Rândul tău: astronomul
+    Cum se numește astronomul polonez care a spus că Soarele, nu Pământul, e în centrul Universului?
+    raspuns: Copernic / Nicolaus Copernic
+    indiciu: Teoria lui se numește heliocentrică.
+    rezolvare: **Nicolaus Copernic**. Galilei i-a fost adept și a găsit dovezi cu telescopul.
+    :::
+
+    :::test
+    **Ce se cere la test:** Galilei: **telescop**, **teoria heliocentrică**, „**Mesagerul înstelat**”, primul care scrie științific în italiană.
+    ---
+    **Ce știu istoricii azi:** telescopul a fost inventat în 1608 în Olanda; Galilei l-a perfecționat. Povestea cu turnul din Pisa e probabil o legendă. În 1633 Inchiziția l-a condamnat pe Galilei și a trăit ultimii ani în arest la domiciliu.
+    :::
+
+    [[lab sistem]]
+pe_scurt:
+- "**Teoria heliocentrică** a lui **Copernic**: Soarele e în centru; ambasadori: **Bruno** și **Galilei**."
+- "**Giordano Bruno** (1548–1600) a spus că Universul e **infinit**; a fost condamnat de **Inchiziție** și ars pe rug în 1600."
+- "**Galileo Galilei** (1564–1642): profesor la **Padova**, a perfecționat **telescopul**."
+- "Cu telescopul: **munți pe Lună**, **fazele lui Venus**, **lunile lui Jupiter**; „**Mesagerul înstelat**”."
+- "Galilei a scris în **limba italiană**, a susținut experimentul și rațiunea și a intrat în conflict cu Biserica."
+greseli:
+- ["Galilei a inventat telescopul.", "Telescopul a apărut în Olanda; Galilei l-a perfecționat și l-a folosit la cer."]
+- ["Giordano Bruno a folosit telescopul.", "Bruno a susținut Universul infinit, fără observații proprii; telescopul e al lui Galilei."]
+- ["Teoria heliocentrică spune că Pământul e în centru.", "Heliocentric: Soarele în centru."]
+- ["Copernic a fost pedepsit de Inchiziție.", "Cei pedepsiți au fost Bruno (rug, 1600) și Galilei (condamnat, 1633)."]
+glosar:
+- [teorie heliocentrică, "ideea că Soarele e în centru, iar Pământul se mișcă în jurul lui"]
+- [Inchiziție, "tribunalul Bisericii Catolice care judeca ideile socotite greșite"]
+- [telescop, "instrument cu lentile care face obiectele depărtate să pară mai apropiate"]
+- [infinit, "fără sfârșit și fără margini"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, studiul de caz „Giordano Bruno și Galileo Galilei”."
+- "[Giordano Bruno](https://en.wikipedia.org/wiki/Giordano_Bruno) (Wikipedia): 1548–1600, universul infinit, condamnare și execuție în 1600."
+- "[Galileo Galilei](https://en.wikipedia.org/wiki/Galileo_Galilei) (Wikipedia): 1564–1642, telescopul, Sidereus Nuncius, procesul din 1633."
+- "[Telescope](https://en.wikipedia.org/wiki/Telescope) (Wikipedia): invenția din 1608 în Olanda; Galilei îl perfecționează în 1609."
+- "[Nicolaus Copernicus](https://en.wikipedia.org/wiki/Nicolaus_Copernicus) (Wikipedia): teoria heliocentrică."
+linkuri_subsol:
+- [machiavelli.html, "Lecția anterioară: Niccolò Machiavelli"]
+- [shakespeare.html, "Lecția următoare: William Shakespeare"]
+intrebari:
+- {id: "h6d-m1", at: copernic, sec: copernic, t: mcq, q: "Teoria heliocentrică spune că în centrul sistemului se află:", o: ["Soarele", "Pământul", "Luna"], a: 0, e: "Heliocentric = cu Soarele în centru. Geocentric ar fi cu Pământul în centru.", g: {1: "Pământul în centru ar fi teoria geocentrică, cea veche."}}
+- {id: "h6d-m2", at: bruno, sec: bruno, t: tf, q: "Giordano Bruno a susținut că Universul este infinit.", a: true, e: "Spunea că există nenumărate lumi, într-un Univers fără margini."}
+- {id: "h6d-m3", at: galilei, sec: galilei, t: mcq, q: "Cu ce instrument a observat Galilei cerul?", o: ["cu astrolabul", "cu telescopul", "cu ceasul solar"], a: 1, e: "A perfecționat telescopul și a observat Luna, Venus și Jupiter.", g: {0: "Astrolabul măsura poziția astrelor, dar nu mărea imaginea.", 2: "Ceasul solar arată ora, nu mărește stelele."}}
+- {id: "h6d-1", at: final, sec: copernic, t: mcq, q: "Cine a formulat teoria heliocentrică?", o: ["Nicolaus Copernic", "Giordano Bruno", "William Harvey", "Evangelista Torricelli"], a: 0, e: "Copernic a spus că Soarele e în centru. Bruno și Galilei au susținut ideea; Harvey și Torricelli sunt din alte domenii.", g: {1: "Bruno a susținut-o, dar nu a formulat-o."}}
+- {id: "h6d-2", at: final, sec: bruno, t: tf, q: "Giordano Bruno a fost condamnat la moarte prin ardere pe rug.", a: true, e: "Inchiziția l-a condamnat; execuția a avut loc în anul 1600, la Roma."}
+- {id: "h6d-3", at: final, sec: galilei, t: match, q: "Potrivește personalitatea cu ideea sau realizarea.", pairs: [["Nicolaus Copernic", "Soarele e în centru"], ["Giordano Bruno", "Universul este infinit"], ["Galileo Galilei", "a observat cerul cu telescopul"], ["Inchiziția", "tribunal religios care i-a judecat pe Bruno și Galilei"]], e: "Fiecare personalitate e legată de o idee din lecție."}
+- {id: "h6d-4", at: final, sec: galilei, t: mcq, q: "Care dintre aceste descoperiri NU îi aparține lui Galilei?", o: ["lunile lui Jupiter", "munții de pe Lună", "fazele planetei Venus", "circulația sângelui"], a: 3, e: "Circulația sângelui a studiat-o William Harvey. Celelalte sunt descoperiri făcute cu telescopul.", g: {0: "Lunile lui Jupiter sunt descoperirea lui Galilei; se cere ce NU e a lui."}}
+- {id: "h6d-5", at: final, sec: bruno, t: num, q: "Giordano Bruno s-a născut în 1548 și a murit în 1600. Câți ani au trecut între cele două date?", a: 52, e: "1600 − 1548 = 52 de ani.", g: {53: "Ai numărat și anul de început. Scazi anii, fără +1.", 3148: "Ai adunat anii în loc să scazi."}}
+- {id: "h6d-6", at: final, sec: galilei, t: fill, q: "Galilei a publicat descoperirile în cartea „___ înstelat”, iar teoria cu Soarele în centru se numește ___.", a: ["Mesagerul", "heliocentrică"], o: ["Mesagerul", "Principele", "heliocentrică", "geocentrică"], e: "„Mesagerul înstelat” (1610) și teoria heliocentrică."}
+- {id: "h6d-7", at: final, sec: galilei, t: tf, q: "Galilei a scris și în limba italiană, nu doar în latină.", a: true, e: "A fost un exemplu timpuriu de lucrare științifică în limba națională."}

@@ -1,0 +1,109 @@
+slug: soliman
+titlu: "Studiu de caz: Soliman Magnificul"
+eticheta: "Istorie · Unitatea 2 · Lecția 9 din 11 (studiu de caz)"
+intrebare: "Cum arăta cel mai puternic imperiu al lumii acum 500 de ani?"
+intro: "Cunoști un sultan care a condus un imperiu din Europa până în Asia și Africa, a câștigat războaie și a lăsat legi, poeme și moschei. Afli ce înseamnă un monarh absolut în lumea otomană."
+durata: cam 20 de minute
+descriere: "Soliman Magnificul pe înțelesul clasei a VI-a: apogeul Imperiului Otoman, Belgrad, Mohács, Rodos, legile lui Soliman, arhitectul Sinan, moscheea Süleymaniye."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O moschee cu un dom mare, doi minarete și o semilună">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M100 250 V180 Q100 110 200 110 Q300 110 300 180 V250 Z" fill="rgba(255,255,255,.14)"/>
+  <path d="M60 250 V90 L72 60 L84 90 V250 M316 250 V90 L328 60 L340 90 V250"/>
+  <path d="M200 110 V80"/>
+  <path d="M215 55 A20 20 0 1 1 195 55 A15 15 0 1 0 215 55"/>
+  <path d="M170 250 V200 Q200 170 230 200 V250"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Pentru supușii lui, sultanul Soliman era și „Kanuni”. Ce înseamnă asta?"
+  variante: "a) Cuceritorul · b) Legiuitorul · c) Cel Mare"
+  raspuns: |
+    **b) Legiuitorul.** A fost primul conducător otoman care a pus la punct un cod de drept civil și l-a legat de dreptul religios. Europenii i-au spus Magnificul.
+laborator_start: "nu"
+sectiuni:
+- id: apogeu
+  titlu: "Apogeul Imperiului Otoman"
+  toc: Apogeul
+  md: |
+    **Soliman Magnificul** a domnit între 1520 și 1566 (manualul dă 1521). Sub el, **Imperiul Otoman** a atins **maxima întindere**: stăpânea teritorii în **Europa**, **Asia** și **nordul Africii**.
+
+    Armata lui era eficientă. Soliman a cucerit **Belgradul** (1521), insula **Rodos** (1522) și, după **bătălia de la Mohács** din 29 august 1526, cea mai mare parte a **Ungariei**. Transilvania a rămas un principat vasal sultanului. Flota otomană a ajuns în vestul Mediteranei cu ajutorul corsarilor din nordul Africii.
+
+    Soliman se numea pe sine „sultanul sultanilor, suveranul suveranilor”, adică se vedea ca monarh **absolut**.
+
+    :::test
+    **Notezi:** Soliman Magnificul: **apogeul** Imperiului Otoman; **Mohács (1526)**; stăpânea Europa, Asia și nordul Africii.
+    ---
+    **Detaliu:** Mohács a durat circa două ore, iar regele Ungariei, Ludovic al II-lea, a murit în luptă. Viena a rezistat însă în 1529.
+    :::
+
+    :::ordine Pune în ordine evenimentele domniei
+    intrebare: Care e ordinea corectă, de la cel mai vechi la cel mai nou?
+    - Otomanii cuceresc Belgradul | Poarta spre Europa Centrală. | 1521
+    - Soliman cucerește insula Rodos | Cavalerii Sfântului Ioan pierd insula. | 1522
+    - Otomanii câștigă bătălia de la Mohács | Ungaria e învinsă în circa două ore. | 1526
+    - Se termină moscheea Süleymaniye din Istanbul | Proiect al arhitectului Sinan. | 1557
+    :::
+- id: intern
+  titlu: "Legi, cultură și clădiri"
+  toc: Legile
+  md: |
+    În interior, Soliman a modernizat **instituțiile** și **legile**. De aceea turcii i-au spus **Kanuni**, adică **Legiuitorul**. Codul lui de legi proteja viața, proprietatea și drepturile civile ale supușilor.
+
+    Cultura a înflorit, cu influențe arabe, persane și europene. Soliman însuși scria **poezii** și a întemeiat asociații culturale. Cu ajutorul arhitectului **Mimar Sinan** a ridicat moschei, palate, poduri și clădiri administrative care au înfrumusețat **Istanbulul**.
+
+    Cea mai mare lucrare a fost moscheea **Süleymaniye**, un complex cu moschee, școli, spital, cantină și băi publice. În secolul al XVI-lea, ea a dominat orașul vechi.
+
+    :::rezolvat Exemplu rezolvat: consecințele domniei
+    **Cerința:** Completează: consecință în politica externă, internă, juridică, culturală.
+    - **Externă:** cucerirea Belgradului, a Rodosului și a Ungariei centrale; teritorii în trei continente.
+    - **Internă:** modernizarea instituțiilor și dezvoltare economică.
+    - **Juridică:** noul cod de legi, care proteja viața, proprietatea și drepturile civile (Kanuni, „Legiuitorul”).
+    - **Culturală:** poezie, asociații culturale, moschei și palate (Sinan).
+    :::
+
+    :::randul Rândul tău: arhitectul
+    Cum îl chema pe arhitectul care a construit moscheile lui Soliman, între care Süleymaniye? Scrie numele de familie sau „Mimar Sinan”.
+    raspuns: Sinan / Mimar Sinan
+    indiciu: Lui i se spunea Mimar, adică „arhitect”.
+    rezolvare: **Mimar Sinan**. A proiectat și moscheea Haseki Hürrem, pentru soția sultanului, Roxelana.
+    :::
+
+    [[lab otoman]]
+pe_scurt:
+- "**Soliman Magnificul** (1520–1566): **apogeul** Imperiului Otoman, cu teritorii în **Europa**, **Asia** și **nordul Africii**."
+- "Cuceriri: **Belgrad** (1521), **Rodos** (1522), **Mohács** (1526, învingerea Ungariei)."
+- "Intern: a modernizat **instituțiile**; **Kanuni** = **Legiuitorul**, cod de legi care proteja viața și proprietatea."
+- "Cultură: poezii, **Mimar Sinan** (arhitect), moscheea **Süleymaniye** din Istanbul."
+- "Se numea „sultanul sultanilor”: monarh **absolut**."
+greseli:
+- ["Soliman a condus Imperiul Bizantin.", "Soliman a condus Imperiul Otoman."]
+- ["Bătălia de la Mohács s-a dat în 1453.", "Mohács e din 1526; 1453 e anul căderii Constantinopolului."]
+- ["Kanuni înseamnă „Cuceritorul”.", "Kanuni înseamnă „Legiuitorul”."]
+glosar:
+- [sultan, "conducătorul Imperiului Otoman"]
+- [Kanuni, "„Legiuitorul”: numele dat lui Soliman de turci"]
+- [Imperiul Otoman, "imperiu turc întins în Europa, Asia și nordul Africii"]
+- [corsar, "pirat care atacă navele dușmanului, cu aprobarea unui conducător"]
+- [moschee, "locul de rugăciune al musulmanilor"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, studiul de caz „Soliman Magnificul”."
+- "[Suleiman the Magnificent](https://en.wikipedia.org/wiki/Suleiman_the_Magnificent) (Wikipedia): 1520–1566, Belgrad 1521, Rodos 1522, Mohács 1526."
+- "[Battle of Mohács](https://en.wikipedia.org/wiki/Battle_of_Moh%C3%A1cs) (Wikipedia): 29 august 1526."
+- "[Mimar Sinan](https://en.wikipedia.org/wiki/Mimar_Sinan) (Wikipedia): arhitectul lui Soliman."
+- "[Süleymaniye Mosque](https://en.wikipedia.org/wiki/S%C3%BCleymaniye_Mosque) (Wikipedia): complex ridicat între 1550 și 1557."
+linkuri_subsol:
+- [absolutismul.html, "Lecția anterioară: Absolutismul"]
+- [ludovic-versailles.html, "Lecția următoare: Ludovic al XIV-lea. Palatul de la Versailles"]
+intrebari:
+- {id: "h6i-m1", at: apogeu, sec: apogeu, t: mcq, q: "Soliman Magnificul a condus:", o: ["Imperiul Otoman", "Regatul Franței", "Imperiul Rus"], a: 0, e: "A fost sultanul Imperiului Otoman, la apogeul lui."}
+- {id: "h6i-m2", at: apogeu, sec: apogeu, t: tf, q: "La Mohács (1526) otomanii au învins armata Ungariei.", a: true, e: "Lupta a durat circa două ore, iar Ungaria centrală a ajuns sub otomani."}
+- {id: "h6i-m3", at: intern, sec: intern, t: mcq, q: "Ce înseamnă „Kanuni”, numele dat lui Soliman de turci?", o: ["Magnificul", "Legiuitorul", "Constructorul"], a: 1, e: "Legiuitorul: a pus la punct un cod de legi.", g: {0: "Magnificul e numele dat de europeni.", 2: "Soliman nu e numit așa, deși a construit mult."}}
+- {id: "h6i-1", at: final, sec: apogeu, t: mcq, q: "Pe ce continente avea teritorii Imperiul Otoman sub Soliman?", o: ["doar în Europa, în jurul Dunării", "Europa, Asia și nordul Africii", "America de Sud și Australia", "doar în Asia Mică, în Anatolia"], a: 1, e: "Europa, Asia și nordul Africii.", g: {0: "Imperiul se întindea și în alte continente.", 2: "America și Australia nu aveau legături cu otomanii."}}
+- {id: "h6i-2", at: final, sec: apogeu, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1521", "cucerirea Belgradului"], ["1522", "cucerirea insulei Rodos"], ["1526", "bătălia de la Mohács"]], e: "Cele trei cuceriri mari ale lui Soliman din prima parte a domniei."}
+- {id: "h6i-3", at: final, sec: intern, t: tf, q: "Mimar Sinan a fost arhitectul lui Soliman.", a: true, e: "A proiectat moschei, palate și clădiri la Istanbul."}
+- {id: "h6i-4", at: final, sec: intern, t: fill, q: "Moscheea lui Soliman din Istanbul se numește ___ și a fost proiectată de arhitectul ___.", a: ["Süleymaniye", "Sinan"], o: ["Süleymaniye", "Sinan", "Mohács", "Brunelleschi"], e: "Süleymaniye, de Mimar Sinan."}
+- {id: "h6i-5", at: final, sec: apogeu, t: num, q: "Soliman a domnit din 1520 până în 1566. Câți ani a domnit?", a: 46, e: "1566 − 1520 = 46 de ani.", g: {47: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3086: "Ai adunat anii în loc să scazi."}}
+- {id: "h6i-6", at: final, sec: intern, t: mcq, q: "Care dintre acestea nu a făcut Soliman în politica internă?", o: ["a stabilit un cod de legi", "a încurajat cultura", "a distrus toate moscheile", "a modernizat instituțiile"], a: 2, e: "A construit moschei, nu le-a distrus. Celelalte sunt realizări ale lui.", g: {0: "Codul de legi e realizarea lui cea mai cunoscută. Se cere ce NU a făcut."}}
+- {id: "h6i-7", at: final, sec: apogeu, t: tf, q: "Soliman se considera un monarh absolut, „sultanul sultanilor”.", a: true, e: "Titlul arată că se vedea stăpân peste toate."}

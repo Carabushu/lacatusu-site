@@ -1,0 +1,152 @@
+slug: reforma-contrareforma
+titlu: "Reforma. Contrareforma"
+eticheta: "Istorie · Unitatea 2 · Lecția 6 din 11"
+intrebare: "Cum s-a rupt în două o Biserică veche de peste o mie de ani?"
+intro: "Afli cum au ajuns oamenii să nu mai fie de acord cu Biserica Catolică, cine au fost reformatorii și cum a răspuns Biserica. Vezi ce s-a schimbat pentru credincioși, pentru cărți și pentru școli."
+durata: cam 25 de minute
+descriere: "Reforma și Contrareforma pe înțelesul clasei a VI-a: indulgențele, Martin Luther, Jean Calvin, Henric al VIII-lea, hughenoții, Conciliul de la Trento, iezuiții și Inchiziția."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O biserică despărțită în două de o crăpătură, cu un foi de hârtie lipit pe ușă">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M90 250 V130 L200 60 L310 130 V250 Z" fill="rgba(255,255,255,.14)"/>
+  <path d="M200 60 L190 110 L210 150 L192 200 L208 250" stroke-width="5"/>
+  <path d="M120 250 V190 Q140 165 160 190 V250"/>
+  <path d="M240 250 V190 Q260 165 280 190 V250"/>
+  <rect x="124" y="205" width="28" height="36" fill="#fff"/>
+  <path d="M200 60 V30 M190 40 H210"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "În 1517, călugărul Martin Luther a protestat public împotriva unui lucru făcut de Biserică. Care?"
+  variante: "a) interzicerea tipăririi cărților · b) vânzarea de scrisori de iertare, pe bani · c) construirea de școli"
+  raspuns: |
+    **b) vânzarea de scrisori de iertare, pe bani.** Se numeau indulgențe, iar banii mergeau, între altele, la construcția Bazilicii Sfântul Petru. Luther a socotit că iertarea păcatelor nu se cumpără.
+laborator_start: "nu"
+sectiuni:
+- id: cauze
+  titlu: "De ce a apărut Reforma"
+  toc: Cauze
+  md: |
+    În Evul Mediu, societatea avea trei stări: **clerul** (cei care se roagă), **cavalerii** (cei care se luptă) și **cei care muncesc**. Biserica Catolică avea proprietăți, bani și prestigiu. Până în secolul al XVI-lea ea și-a păstrat unitatea, chiar dacă fusese zdruncinată de mișcări „eretice”.
+
+    Mulți credincioși au început să se supere pe **viața luxoasă** a papilor și a preoților. Bogăția Bisericii venea din taxe mari, din vânzarea de funcții bisericești și din vânzarea de **indulgențe**.
+
+    Papa **Leon al X-lea** a hotărât să plătească construcția **Bazilicii Sfântul Petru** din Roma prin vânzarea de indulgențe. Atunci a intervenit **Martin Luther**, călugăr și profesor universitar din Germania. În **1517** a publicat „**Cele 95 de teze**” împotriva indulgențelor; tradiția spune că le-a afișat pe ușa catedralei din Wittenberg. În ele scrie că cei care vând indulgențe greșesc: cine crede că poate cumpăra iertarea e într-o înșelare.
+
+    **Reforma** a fost o mișcare socială, politică și religioasă din secolul al XVI-lea, îndreptată împotriva Bisericii Catolice. Rezultatul: apariția bisericilor **reformate** sau **protestante**.
+
+    :::test
+    **Notezi:** indulgență = document de iertare (parțială sau totală) a păcatelor, în schimbul banilor. Reforma: secolul al XVI-lea; Luther, **1517**, „Cele 95 de teze”.
+    ---
+    **Detaliu:** istoricii nu sunt siguri că Luther le-a bătut în cuie pe ușa bisericii; sigur le-a trimis în 1517 arhiepiscopului. Textul a fost tipărit și s-a răspândit repede.
+    :::
+- id: reformatori
+  titlu: "Luther și Calvin"
+  toc: Reformatorii
+  md: |
+    Doi reformatori mari:
+
+    :::cards
+    **Martin Luther** mântuirea prin credință; liturghia în limba vorbită de popor; preoții se pot căsători; a desființat cultul icoanelor.
+    **Jean Calvin** predestinarea (Dumnezeu hotărăște dinainte destinul omului); preoții sunt aleși de credincioși; a interzis jocurile de noroc, alcoolul, muzica, dansul și hainele luxoase.
+    :::
+
+    Slujbele se țineau acum în limba oamenilor, așa că **Biblia a fost tradusă** în mai multe limbi. Noile biserici au întemeiat **școli**, **universități** și **tipografii**.
+
+    :::rezolvat Exemplu rezolvat: cauze ale Reformei
+    **Cerința:** Numește două cauze ale Reformei.
+    - Citești ce nemulțumea pe credincioși: **luxul** papilor și al preoților.
+    - Mai citești: **vânzarea indulgențelor**, ca să se plătească Bazilica Sfântul Petru.
+    - Alte nemulțumiri: taxele mari și vânzarea funcțiilor bisericești.
+    :::
+
+    :::randul Rândul tău: anul tezelor
+    În ce an și-a publicat Martin Luther „Cele 95 de teze”?
+    raspuns: 1517
+    indiciu: A fost la începutul secolului al XVI-lea, la zece ani după 1507.
+    rezolvare: **1517**. Atunci a început Reforma.
+    :::
+- id: raspandire
+  titlu: "Reforma în Europa"
+  toc: Răspândire
+  md: |
+    Învățăturile Reformei au trecut repede granițele.
+
+    În **Anglia**, regele **Henric al VIII-lea** a refuzat să mai recunoască autoritatea papei. În **1534**, prin **Actul de supremație**, s-a declarat șeful Bisericii Anglicane.
+
+    În **Franța**, adepții lui Calvin se numeau **hughenoți**. Ei se opuneau regelui și catolicilor, ceea ce a dus la un război religios. În **Noaptea Sfântului Bartolomeu** (23–24 august 1572) au fost masacrați mii de hughenoți, mai întâi la Paris.
+
+    :::test
+    **Notezi:** Henric al VIII-lea, **Actul de supremație (1534)**, Biserica Anglicană. Hughenoții = calviniștii din Franța; **Noaptea Sfântului Bartolomeu** (1572).
+    ---
+    **Detaliu:** manualul spune că „Franța a trecut la calvinism”. De fapt, Franța a rămas în majoritate catolică; hughenoții erau o minoritate.
+    :::
+
+    :::ordine Pune evenimentele în ordine cronologică
+    intrebare: Care e ordinea corectă, de la cel mai vechi la cel mai nou?
+    - Martin Luther își publică tezele împotriva indulgențelor | Începutul Reformei. | 1517
+    - Henric al VIII-lea se declară șeful Bisericii Anglicane | Actul de supremație rupe Anglia de papa. | 1534
+    - Începe Conciliul de la Trento | Biserica Catolică se reorganizează. | 1545
+    - Masacrul hughenoților la Paris | Violență între catolici și calviniști. | 1572
+    :::
+- id: contrareforma
+  titlu: "Contrareforma"
+  toc: Contrareforma
+  md: |
+    Biserica Catolică a înțeles că trebuie să se reformeze, ca să oprească protestantismul. Preoții trebuiau mai bine pregătiți, ca să fie un model pentru credincioși. Mișcarea aceasta se numește **Contrareforma**.
+
+    Preoții catolici s-au adunat la **Conciliul de la Trento** (1545–1563). Au hotărât: redefinirea **dogmei** catolice, **școli pentru preoți** și noi ordine călugărești, între care **Ordinul Iezuiților**. Au creat **Indexul cărților interzise** și au folosit **Tribunalul Inchiziției** împotriva învățăturilor „eretice”.
+
+    Iezuiții au întemeiat și școli. În 1581 au deschis un colegiu la **Cluj**, unde au venit profesori din Italia, Germania și Polonia.
+
+    :::sortare Reformă sau Contrareformă?
+    cutii: Reforma | Contrareforma
+    - Cele 95 de teze | 1 | Luther le-a publicat în 1517, împotriva indulgențelor.
+    - Actul de supremație | 1 | Henric al VIII-lea a rupt Anglia de papa.
+    - Biblia în limba poporului | 1 | Slujbele în limbile locale au dus la traduceri ale Bibliei.
+    - Predestinarea | 1 | Idee a lui Calvin.
+    - Conciliul de la Trento | 2 | Întrunirea clericilor catolici din 1545–1563.
+    - Ordinul Iezuiților | 2 | Nou ordin călugăresc, cu școli.
+    - Indexul cărților interzise | 2 | Lista cărților pe care catolicii nu aveau voie să le citească.
+    - Tribunalul Inchiziției | 2 | Tribunal religios împotriva învățăturilor „eretice”.
+    :::
+pe_scurt:
+- "**Reforma** (sec. XVI): mișcare împotriva Bisericii Catolice; **Luther**, **1517**, „Cele 95 de teze” împotriva **indulgențelor**."
+- "**Luther**: mântuirea prin credință, liturghia în limba poporului; **Calvin**: **predestinarea**, preoți aleși de credincioși."
+- "**Henric al VIII-lea**: **Actul de supremație** (1534), **Biserica Anglicană**; **hughenoții** în Franța, **Noaptea Sfântului Bartolomeu** (1572)."
+- "**Contrareforma**: reacția Bisericii Catolice; **Conciliul de la Trento** (1545–1563), **iezuiții**, **Indexul**, **Inchiziția**."
+- "Biserici noi = **protestante** sau **reformate**; au înființat **școli**, universități și tipografii."
+greseli:
+- ["Reforma a început în 1617.", "Reforma a început în 1517, cu Cele 95 de teze."]
+- ["Luther era papă.", "Luther era călugăr și profesor; papa era Leon al X-lea."]
+- ["Contrareforma a fost o mișcare protestantă.", "Contrareforma a fost o reacție a Bisericii Catolice."]
+- ["Hughenoții erau catolici francezi.", "Hughenoții erau calviniștii din Franța."]
+glosar:
+- [indulgență, "document de iertare a păcatelor, vândut în schimbul banilor"]
+- [Reformă, "mișcare religioasă din secolul al XVI-lea, împotriva Bisericii Catolice"]
+- [Contrareformă, "măsurile Bisericii Catolice împotriva protestantismului"]
+- [hughenot, "calvinist francez"]
+- [Inchiziție, "tribunal religios care îi judeca pe cei ce încălcau învățăturile catolice"]
+- [Index, "lista cărților interzise de Biserica Catolică"]
+- [predestinare, "ideea că Dumnezeu hotărăște dinainte destinul omului"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, lecția „Reforma. Contrareforma”."
+- "[Reformation](https://en.wikipedia.org/wiki/Reformation) (Wikipedia): cauze, Luther, Calvin, Henric al VIII-lea."
+- "[Ninety-five Theses](https://en.wikipedia.org/wiki/Ninety-five_Theses) (Wikipedia): 1517; discuția despre ușa bisericii."
+- "[Counter-Reformation](https://en.wikipedia.org/wiki/Counter-Reformation) (Wikipedia): Conciliul de la Trento, iezuiții, Indexul."
+- "[Massacre of Saint Bartholomew's Day](https://en.wikipedia.org/wiki/St._Bartholomew%27s_Day_massacre) (Wikipedia): 23–24 august 1572."
+linkuri_subsol:
+- [shakespeare.html, "Lecția anterioară: William Shakespeare"]
+- [barocul.html, "Lecția următoare: Barocul"]
+intrebari:
+- {id: "h6f-m1", at: cauze, sec: cauze, t: mcq, q: "Ce este o indulgență?", o: ["un document de iertare a păcatelor, vândut pe bani", "un impozit pe pământ plătit regelui", "o rugăciune cântată la slujbă"], a: 0, e: "Indulgența era vândută de Biserică, iar Luther s-a ridicat împotriva ei.", g: {1: "Impozitele sunt altceva; indulgența era o scrisoare de iertare."}}
+- {id: "h6f-m2", at: reformatori, sec: reformatori, t: tf, q: "Jean Calvin a susținut predestinarea.", a: true, e: "După Calvin, Dumnezeu hotărăște dinainte destinul omului."}
+- {id: "h6f-m3", at: raspandire, sec: raspandire, t: mcq, q: "Cum se numeau calviniștii din Franța?", o: ["anglicani", "iezuiți", "hughenoți"], a: 2, e: "Hughenoții erau calviniști. Anglicanii sunt în Anglia, iezuiții în Biserica Catolică.", g: {0: "Anglicanii sunt din Biserica Angliei, creată de Henric al VIII-lea.", 1: "Iezuiții sunt un ordin catolic."}}
+- {id: "h6f-m4", at: contrareforma, sec: contrareforma, t: mcq, q: "Unde s-au întrunit clericii catolici între 1545 și 1563?", o: ["la Wittenberg", "la Trento", "la Versailles"], a: 1, e: "Conciliul de la Trento a redefinit dogma catolică.", g: {0: "Wittenberg e orașul lui Luther."}}
+- {id: "h6f-1", at: final, sec: cauze, t: mcq, q: "Care dintre aceste motive NU a dus la Reformă?", o: ["luxul papilor și al preoților", "vânzarea indulgențelor", "taxele mari plătite Bisericii", "inventarea telescopului"], a: 3, e: "Telescopul nu are legătură cu Reforma. Celelalte au supărat credincioșii.", g: {0: "Luxul a supărat credincioșii; se cere ce NU a dus la Reformă."}}
+- {id: "h6f-2", at: final, sec: cauze, t: fill, q: "În 1517, Martin ___ a publicat „Cele ___ de teze” împotriva indulgențelor.", a: ["Luther", "95"], o: ["Luther", "Calvin", "95", "100"], e: "Martin Luther, 95 de teze."}
+- {id: "h6f-3", at: final, sec: reformatori, t: match, q: "Potrivește personalitatea sau evenimentul cu descrierea.", pairs: [["Martin Luther", "mântuirea prin credință"], ["Jean Calvin", "predestinarea divină"], ["Henric al VIII-lea", "Actul de supremație, 1534"], ["Conciliul de la Trento", "reorganizarea Bisericii Catolice"]], e: "Fiecare e legat de Reformă sau de Contrareformă."}
+- {id: "h6f-4", at: final, sec: raspandire, t: tf, q: "Noaptea Sfântului Bartolomeu a avut loc în 1572.", a: true, e: "În 23–24 august 1572, mii de hughenoți au fost masacrați."}
+- {id: "h6f-5", at: final, sec: contrareforma, t: tf, q: "Indexul cărților interzise a fost creat de reformatorii protestanți.", a: false, e: "Fals: l-a creat Biserica Catolică, în Contrareformă.", g: "Indexul nu e al reformatorilor; e un instrument al Bisericii Catolice."}
+- {id: "h6f-6", at: final, sec: contrareforma, t: num, q: "Cele 95 de teze au apărut în 1517, iar Conciliul de la Trento a început în 1545. Câți ani sunt între ele?", a: 28, e: "1545 − 1517 = 28 de ani.", g: {29: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3062: "Ai adunat anii în loc să scazi."}}
+- {id: "h6f-7", at: final, sec: contrareforma, t: mcq, q: "Care dintre aceste ordine călugărești a apărut în Contrareformă?", o: ["Ordinul Iezuiților", "Ordinul Luteran al Reformei", "Ordinul Calvinist din Geneva", "Ordinul Anglican din Anglia"], a: 0, e: "Iezuiții au înființat școli și colegii, inclusiv la Cluj, în 1581.", g: {1: "Luteranii nu sunt un ordin călugăresc.", 2: "Calviniștii sunt o biserică protestantă, nu un ordin catolic."}}

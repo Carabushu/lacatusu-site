@@ -1,0 +1,121 @@
+slug: ludovic-versailles
+titlu: "Studiu de caz: Ludovic al XIV-lea. Palatul de la Versailles"
+eticheta: "Istorie · Unitatea 2 · Lecția 10 din 11 (studiu de caz)"
+intrebare: "Cum arăta viața într-un palat unde trăiau mii de oameni, toți în jurul unui rege?"
+intro: "Cunoști Regele Soare și palatul în care și-a adunat nobilii. Afli cum își întărea puterea, ce a reușit și ce preț au plătit oamenii obișnuiți."
+durata: cam 25 de minute
+descriere: "Ludovic al XIV-lea și Palatul de la Versailles pe înțelesul clasei a VI-a: Regele Soare, Mazarin, Colbert, Louisiana, ceremonialul curții, hughenoții și prețul absolutismului."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un palat lung cu multe ferestre și un soare cu raze deasupra">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="200" cy="65" r="26" fill="rgba(255,255,255,.2)"/>
+  <path d="M200 20 V8 M200 122 V110 M155 65 H143 M257 65 H245 M168 33 L160 25 M232 33 L240 25 M168 97 L160 105 M232 97 L240 105"/>
+  <path d="M40 250 V170 H360 V250 Z" fill="rgba(255,255,255,.12)"/>
+  <path d="M40 170 L70 145 H330 L360 170"/>
+  <path d="M80 200 V230 M120 200 V230 M160 200 V230 M240 200 V230 M280 200 V230 M320 200 V230"/>
+  <path d="M185 250 V210 Q200 195 215 210 V250"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "De ce i-a adus Ludovic al XIV-lea pe nobili să trăiască în palatul de la Versailles?"
+  variante: "a) ca să-i trimită pe front, la războaie, mai ușor · b) ca să-i învețe artele, muzica și pictura · c) ca să-i țină aproape de el și să le slăbească puterea din provincii"
+  raspuns: |
+    **c) ca să-i țină aproape de el și să le slăbească puterea din provincii.** Nobilii care se luptau pentru un loc lângă rege nu mai aveau timp să se răscoale acasă, la castelele lor.
+laborator_start: "nu"
+sectiuni:
+- id: regele
+  titlu: "Regele Soare"
+  toc: Regele Soare
+  md: |
+    **Ludovic al XIV-lea** a fost rege al Franței între **1643** și **1715**. Din tinerețe s-a arătat un politician talentat și energic. Îi spunea lumea **„Regele Soare”**, pentru reformele lui, dar și pentru că emblema lui era **un soare** ale cărui raze ating Pământul.
+
+    A fost sprijinit de cardinalul **Mazarin**. A crezut că puterea lui e **de drept divin** și că trebuie să-i limiteze pe nobili. Din **1661**, după moartea lui Mazarin, a condus singur, cu ajutorul unui consiliu de secretari de stat. Un text al vremii îl arată spunându-le miniștrilor că „a venit vremea să guverneze el însuși” și că nu pot semna nimic fără ordinul lui.
+
+    Ministrul **Colbert** a dezvoltat economia: au apărut companii comerciale, ateliere care făceau produse de lux și șantiere navale. Franța și-a extins stăpânirea în afara Europei, mai ales în America de Nord și în Africa. Statul american **Louisiana** a primit numele după Ludovic, în **1682**. Pentru comerțul cu coloniile s-a înființat **Compania Indiilor Orientale**.
+
+    :::test
+    **Notezi:** Ludovic al XIV-lea (1643–1715), **Regele Soare**; educat de **Mazarin**; economia: **Colbert**; Louisiana (1682).
+    ---
+    **Detaliu:** Ludovic a avut doar 4 ani când a devenit rege, iar Franța a fost condusă la început de mama lui și de Mazarin.
+    :::
+- id: versailles
+  titlu: "Palatul de la Versailles"
+  toc: Versailles
+  md: |
+    **Ludovic** a construit **Palatul de la Versailles** și a adus acolo **Curtea regală**, adică marea nobilime a Franței. Palatul a fost **simbolul monarhiei absolute**: lux și ceremonial la un nivel nemaivăzut.
+
+    Ceremonialul avea reguli: cine stă lângă rege, cine îi ține cămașa dimineața, cine intră primul. Nobilii care voiau favoruri trebuiau să stea mereu aproape. Așa au fost ținuți departe de centrele lor de putere din provincii. Un istoric povestește că regele ar fi spus „Eu sunt Versailles”, așa cum se spune „Statul sunt eu”.
+
+    :::rezolvat Exemplu rezolvat: două trăsături ale absolutismului
+    **Cerința:** Identifică, în textul regelui către miniștri, două trăsături ale absolutismului monarhic.
+    - Citești: „Nu puneți sigiliul pe niciun ordin fără aprobarea mea”: **controlul regelui asupra deciziilor**.
+    - Citești: „Nu semnați nimic fără ordinul meu” și „raportul mie personal”: **toată puterea e la rege**.
+    - Trăsături: **putere concentrată** și **ascultarea miniștrilor**.
+    :::
+
+    :::randul Rândul tău: ministrul
+    Cum îl chema pe ministrul care a dezvoltat economia Franței sub Ludovic al XIV-lea?
+    raspuns: Colbert / Jean-Baptiste Colbert
+    indiciu: Numele lui începe cu „C” și sună ca în „colbertism”.
+    rezolvare: **Colbert**. A creat companii comerciale, ateliere și șantiere navale.
+    :::
+
+    [[lab versailles]]
+- id: pret
+  titlu: "Prețul puterii"
+  toc: Prețul
+  md: |
+    Puterea absolută a costat. Întreținerea **Curții regale** și **războaiele de cucerire** au golit visteria. Populația a fost apăsată cu impozite.
+
+    Ludovic se vedea ca **monarh catolic** și voia ca toți supușii să aibă religia lui. I-a persecutat pe **hughenoții** protestanți (în 1685 a anulat Edictul de la Nantes, care le dăduse drepturi). O mare parte dintre ei au plecat din Franța, iar plecarea lor a slăbit economia țării.
+
+    :::test
+    **Notezi:** prețul absolutismului: **războaie**, costul **Curții**, **persecutarea hughenoților** și plecarea lor din țară.
+    ---
+    **Detaliu:** persecuția a început în 1685, prin revocarea Edictului de la Nantes (dat de Henric al IV-lea în 1598). Zeci de mii de hughenoți au plecat din Franța.
+    :::
+
+    :::sortare Realizare sau cost?
+    cutii: Realizări | Costuri pentru țară
+    - Companii comerciale și ateliere de lux | 1 | Colbert a dezvoltat economia.
+    - Șantiere navale | 1 | Flota ajuta comerțul și războiul.
+    - Colonizarea Louisianei | 1 | Franța și-a extins stăpânirea în America de Nord.
+    - Războaiele de cucerire | 2 | Au golit visteria și au apăsat pe supuși.
+    - Cheltuielile Curții de la Versailles | 2 | Întreținerea nobililor costa enorm.
+    - Persecutarea hughenoților | 2 | Mulți au plecat, iar economia a pierdut.
+    :::
+pe_scurt:
+- "**Ludovic al XIV-lea** (1643–1715), **Regele Soare**; emblema: soarele; educat de **Mazarin**; din **1661** a condus singur."
+- "Franța: **Colbert** a dezvoltat economia (**companii comerciale**, ateliere de lux, șantiere navale); **Louisiana** (1682)."
+- "**Versailles**: simbolul monarhiei absolute; **Curtea regală** (nobilii) trăia aici, ținută departe de puterea din provincii."
+- "Prețul: **războaie**, costul **Curții**, **persecutarea hughenoților**."
+- "Un monarh absolut: „**Statul sunt eu!**”; puterea de drept **divin**."
+greseli:
+- ["Ludovic al XIV-lea a domnit în secolul al XVIII-lea.", "A domnit între 1643 și 1715, mai ales în secolul al XVII-lea."]
+- ["Palatul Versailles e în Anglia.", "Versailles e lângă Paris, în Franța."]
+- ["Hughenoții au fost sprijiniți de Ludovic.", "Ludovic i-a persecutat pe hughenoți."]
+glosar:
+- [Regele Soare, "supranumele lui Ludovic al XIV-lea"]
+- [Curte regală, "nobilimea care locuia lângă rege, la palat"]
+- [Versailles, "palatul regelui Franței, lângă Paris, simbol al absolutismului"]
+- [Louisiana, "stat american botezat după Ludovic al XIV-lea"]
+- [hughenot, "calvinist francez"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, studiul de caz „Ludovic al XIV-lea. Palatul de la Versailles”."
+- "[Louis XIV](https://en.wikipedia.org/wiki/Louis_XIV) (Wikipedia): 1643–1715, domnia personală din 1661, Colbert, Louisiana, Versailles."
+- "[Palace of Versailles](https://en.wikipedia.org/wiki/Palace_of_Versailles) (Wikipedia): curtea mutată acolo în 1682."
+- "[Edict of Fontainebleau](https://en.wikipedia.org/wiki/Edict_of_Fontainebleau) (Wikipedia): revocarea Edictului de la Nantes, 1685."
+linkuri_subsol:
+- [soliman.html, "Lecția anterioară: Soliman Magnificul"]
+- [petru-cel-mare.html, "Lecția următoare: Petru cel Mare"]
+intrebari:
+- {id: "h6j-m1", at: regele, sec: regele, t: mcq, q: "Cum a fost supranumit Ludovic al XIV-lea?", o: ["Regele Leu al Franței", "Regele Lună de la Versailles", "Regele Soare"], a: 2, e: "Regele Soare: emblema lui era un soare.", g: {0: "Leul e un simbol din lecția despre Machiavelli, nu al lui Ludovic."}}
+- {id: "h6j-m2", at: versailles, sec: versailles, t: tf, q: "Palatul de la Versailles a fost simbolul monarhiei absolute franceze.", a: true, e: "Luxul și ceremonialul de acolo arătau puterea regelui."}
+- {id: "h6j-m3", at: pret, sec: pret, t: mcq, q: "Ce s-a întâmplat cu hughenoții în timpul lui Ludovic al XIV-lea?", o: ["au primit funcții importante la curte, lângă rege", "au fost persecutați, iar mulți au plecat din Franța", "au devenit majoritari în toată țara, după un război"], a: 1, e: "Plecarea lor a avut un impact economic negativ.", g: {2: "Hughenoții erau o minoritate, nu majoritari."}}
+- {id: "h6j-1", at: final, sec: regele, t: mcq, q: "De cine a fost educat Ludovic al XIV-lea și sprijinit la început?", o: ["de Machiavelli, gânditorul florentin", "de Colbert, ministrul economiei", "de cardinalul Mazarin", "de Galilei, astronomul italian"], a: 2, e: "Cardinalul Mazarin. Colbert i-a fost ministru al economiei mai târziu.", g: {1: "Colbert a venit mai târziu, ca ministru al economiei."}}
+- {id: "h6j-2", at: final, sec: regele, t: match, q: "Potrivește elementul cu explicația.", pairs: [["Colbert", "a dezvoltat economia Franței"], ["Mazarin", "cardinalul care l-a educat pe rege"], ["Louisiana", "stat american botezat după rege"], ["Versailles", "palatul Curții regale"]], e: "Fiecare element e legat de domnia lui Ludovic."}
+- {id: "h6j-3", at: final, sec: versailles, t: tf, q: "Ludovic a adus nobilii la Versailles ca să-i țină departe de rege.", a: false, e: "Fals: i-a adus ca să-i țină lângă el și departe de puterea din provincii.", g: "Nobilii trebuiau să fie aproape de rege, nu departe."}
+- {id: "h6j-4", at: final, sec: pret, t: mcq, q: "Care a fost un cost al puterii lui Ludovic al XIV-lea?", o: ["dispariția tuturor impozitelor din țară, după reforme", "încetarea oricărui comerț cu coloniile din America", "o pace de 50 de ani între toate statele europene", "războaiele de cucerire și cheltuielile Curții"], a: 3, e: "Războaiele și Curtea au golit visteria; populația a fost apăsată.", g: {0: "Dimpotrivă: impozitele erau mari."}}
+- {id: "h6j-5", at: final, sec: regele, t: num, q: "Ludovic al XIV-lea a domnit din 1643 până în 1715, iar din 1661 a condus singur. Câți ani a condus singur?", a: 54, e: "1715 − 1661 = 54 de ani.", g: {72: "Ai calculat toată domnia. Se cere doar perioada de după 1661.", 55: "Ai numărat și anul de pornire. Scazi anii, fără +1."}}
+- {id: "h6j-6", at: final, sec: pret, t: fill, q: "Ludovic i-a persecutat pe ___, calviniștii francezi, iar mulți dintre ei au ___ din Franța.", a: ["hughenoți", "plecat"], o: ["hughenoți", "plecat", "iezuiți", "rămas"], e: "Hughenoții au plecat din Franța, ceea ce a slăbit economia."}
+- {id: "h6j-7", at: final, sec: versailles, t: mcq, q: "Cine alcătuia Curtea regală de la Versailles?", o: ["țăranii din satele regatului", "marea nobilime franceză", "negustorii străini din porturi", "doar preoții de la catedrale"], a: 1, e: "Marea nobilime locuia lângă rege, într-un ceremonial strict.", g: {0: "Țăranii plăteau impozite, dar nu trăiau la palat."}}

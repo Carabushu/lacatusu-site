@@ -1,0 +1,32 @@
+<style>#lab-opere .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-opere .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-opere .chip span{font-size:14px;color:var(--mute)}#lab-opere.joc .hj{visibility:hidden}#lab-opere .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-opere .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-opere">
+<h3>Laborator: a cui e opera?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe cu opere de Leonardo și Michelangelo"><button type="button" class="chip" data-k="mona"><b>Mona Lisa</b><span class="hj">Leonardo</span></button><button type="button" class="chip" data-k="cina"><b>Cina cea de Taină</b><span class="hj">Leonardo</span></button><button type="button" class="chip" data-k="vit"><b>Omul Vitruvian</b><span class="hj">Leonardo</span></button><button type="button" class="chip" data-k="zbor"><b>Aparate de zbor</b><span class="hj">Leonardo</span></button><button type="button" class="chip" data-k="david"><b>David</b><span class="hj">Michelangelo</span></button><button type="button" class="chip" data-k="pieta"><b>Pietà</b><span class="hj">Michelangelo</span></button><button type="button" class="chip" data-k="moise"><b>Moise</b><span class="hj">Michelangelo</span></button><button type="button" class="chip" data-k="adam"><b>Crearea lui Adam</b><span class="hj">Michelangelo</span></button><button type="button" class="chip" data-k="cupola"><b>Cupola Sfântul Petru</b><span class="hj">Michelangelo</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Doar câteva dintre operele celor doi artiști.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-opere'), out = lab.querySelector('.out'), INFO = {"mona": ["Mona Lisa", "Pictură de Leonardo da Vinci, păstrată la Luvru, Paris."], "cina": ["Cina cea de Taină", "Pictură de Leonardo, cu subiect religios."], "vit": ["Omul Vitruvian", "Desen de Leonardo cu proporțiile perfecte ale corpului uman."], "zbor": ["Aparate de zbor", "Schițe ale lui Leonardo, pornite din studiul zborului păsărilor."], "david": ["David", "Statuie de marmură de Michelangelo."], "pieta": ["Pietà", "Sculptură de Michelangelo."], "moise": ["Moise", "Statuie de Michelangelo."], "adam": ["Crearea lui Adam", "Parte din fresca de pe tavanul Capelei Sixtine, pictată de Michelangelo."], "cupola": ["Cupola Bazilicii Sfântul Petru", "Proiectată de Michelangelo ca arhitect, la Roma."]}, Q0 = [{"p": "Atinge <b>cele două picturi</b> ale lui Leonardo pe care le-ai învățat (una la Luvru, una religioasă).", "k": ["mona", "cina"], "e": "Mona Lisa (Luvru) și Cina cea de Taină (subiect religios)."}, {"p": "Atinge <b>cele trei sculpturi</b> ale lui Michelangelo.", "k": ["david", "pieta", "moise"], "e": "David, Pietà și Moise sunt sculpturi de Michelangelo."}, {"p": "Atinge <b>desenul</b> cu proporțiile corpului uman.", "k": ["vit"], "e": "Omul Vitruvian, de Leonardo."}, {"p": "Atinge <b>pictura</b> de pe tavanul Capelei Sixtine.", "k": ["adam"], "e": "Crearea lui Adam e pictată de Michelangelo pe tavanul Capelei Sixtine."}, {"p": "Atinge opera lui Michelangelo ca <b>arhitect</b>.", "k": ["cupola"], "e": "A proiectat cupola Bazilicii Sfântul Petru."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

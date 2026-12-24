@@ -1,0 +1,160 @@
+slug: renasterea
+titlu: "Renașterea: geneza spiritului modern, umanismul"
+eticheta: "Istorie · Unitatea 2 · Lecția 1 din 11"
+intrebare: "Cum „renaște” o lume care părea adormită de o mie de ani?"
+intro: "Afli cum au început oamenii să privească lumea cu alți ochi: în pictură, în cărți, în știință. Vezi ce redescoperă ei de la greci și de la romani și cine îi ajută."
+durata: cam 25 de minute
+descriere: "Renașterea și umanismul pe înțelesul clasei a VI-a: Florența, familia Medici, mecenatul, Brunelleschi, Petrarca, Gutenberg, Copernic și știința nouă."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Domul unei catedrale cu un arc de coloane, în stil renascentist, sub soare">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="330" cy="60" r="26" fill="rgba(255,255,255,.18)"/>
+  <path d="M110 250 V150 Q110 70 200 70 Q290 70 290 150 V250"/>
+  <path d="M200 70 V40 M192 48 H208"/>
+  <path d="M60 250 H340"/>
+  <path d="M140 250 V160 M170 250 V160 M230 250 V160 M260 250 V160"/>
+  <path d="M130 160 H270"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Renașterea a pornit dintr-un oraș italian bogat, plin de negustori și bancheri care plăteau artiști. Care oraș?"
+  variante: "a) Roma · b) Veneția · c) Florența"
+  raspuns: |
+    **c) Florența.** Oamenii de acolo se simțeau ca într-o „nouă Atenă”, iar bancherii, în frunte cu familia Medici, plăteau artiști ca să le împodobească palatele și bisericile. Mai jos afli cum a ajuns Florența leagănul unei epoci noi.
+laborator_start: "nu"
+sectiuni:
+- id: florenta
+  titlu: "Florența, leagănul Renașterii"
+  toc: Florența
+  md: |
+    În secolele XIV–XVI, orașele din Italia (**Florența**, Veneția, Pisa, Roma) erau bogate. Prin comerț și bănci, negustorii și bancherii strângeau averi mari și voiau să arate că sunt oameni cu gust.
+
+    Au început să plătească pictori, sculptori și arhitecți. Această protecție acordată artelor, literaturii și științelor de către oameni bogați se numește **mecenat**. Numele vine de la **Mecena**, un om bogat din Roma antică, prieten cu învățații din vremea împăratului Augustus.
+
+    **Familia Medici** din Florența a cheltuit sume uriașe ca să-și slăvească orașul și numele. Datorită ei, Florența a rămas până la sfârșitul secolului al XV-lea principalul centru al artei renascentiste.
+
+    Perioada aceasta de mari schimbări culturale se numește **Renaștere**, pentru că oamenii redescopereau civilizația **Greciei antice** și a **Romei**. Un scriitor al vremii spunea că parcă tot timpul scurs de la Antichitate fusese „un somn lung”, iar acum lumea se trezea.
+
+    :::test
+    **Ce notezi pentru test:** Renașterea a apărut în **Florența** (Italia), în secolele XIV–XVI. Mecenat = protecția dată artiștilor și învățaților; exemplu: familia **Medici**.
+    ---
+    **Detaliu:** istoricii spun că Renașterea a ținut de la mijlocul secolului al XIV-lea până în secolul al XVI-lea, dar nu s-a încheiat la aceeași dată peste tot în Europa.
+    :::
+
+    [[lab artisti]]
+- id: antichitate
+  titlu: "Redescoperirea Antichității"
+  toc: Antichitatea
+  md: |
+    Anticii erau admirați, pentru că după o mie de ani multe dintre realizările lor nu fuseseră întrecute. Arhitecții au început să folosească din nou **coloane**, **arcade rotunde** și **domuri**.
+
+    **Filippo Brunelleschi** (1377–1446) a proiectat **domul catedralei din Florența**, o cupolă uriașă. A folosit formele clasice, dar le-a dat o frumusețe nouă, prin descoperirea **perspectivei**.
+
+    Alți artiști mari ai vremii:
+
+    :::cards
+    **Donatello** sculptor, autorul statuii Sf. Gheorghe.
+    **Sandro Botticelli** pictor, autorul Nașterii zeiței Venus.
+    **Leonardo da Vinci** pictor, autorul Cinei celei de Taină și al Mona Lisei.
+    **Michelangelo** sculptor, autorul lui David, și pictor al tavanului Capelei Sixtine.
+    **Rafael** pictor, autorul Școlii din Atena.
+    :::
+
+    Cu operele lor, artiștii dădeau un sens nou valorilor Antichității și lăudau omul. Despre Leonardo și Michelangelo afli mai mult în lecția următoare.
+
+    :::curios Pentru curioși: ce înseamnă perspectiva
+    Perspectiva e felul de a desena pe o foaie plană, astfel încât scena să pară adâncă: lucrurile mai îndepărtate sunt mai mici și mai apropiate între ele. Un tablou cu perspectivă pare o fereastră spre o lume reală.
+    :::
+- id: umanism
+  titlu: "Umanismul: omul în centru"
+  toc: Umanismul
+  md: |
+    Renașterea a schimbat valorile oamenilor și a pus bazele **umanismului**, un curent care redescoperă **omul** și puterea lui de a crea. Se prețuiesc libertatea de gândire, curiozitatea și discuțiile despre lume și natură. Educația și cultura îl ajută pe om să urce în societate și să ducă o viață demnă.
+
+    Literatura a înflorit:
+
+    :::cards
+    **Francesco Petrarca** a lăudat istoria Romei în „Despre bărbați iluștri”.
+    **Erasmus din Rotterdam** a scris „Elogiul Nebuniei”.
+    **Thomas Morus** a scris „Utopia”, despre o societate unde toți ar fi fericiți.
+    **Dante, Boccaccio, Cervantes** autori ai „Divinei Comedii”, ai „Decameronului” și ai „Don Quijote”.
+    :::
+
+    Un text celebru al epocii (Pico della Mirandola) îl pune pe om să spună că el își alege singur drumul, ca „propriu-ți sculptor”. Iată trăsăturile omului renascentist: curios, învățat, liber să gândească, mândru de ce poate face.
+
+    :::test
+    **Notează:** umanismul apare în **Florența** și pune în centru **omul**. Nu confunda umanismul cu Renașterea: Renașterea e epoca, umanismul e ideea.
+    ---
+    **Detaliu:** Dante a trăit înaintea Renașterii propriu-zise (circa 1265–1321); istoricii îl consideră un precursor. Manualul îl listează totuși printre capodopere ale literaturii renascentiste.
+    :::
+- id: stiinta
+  titlu: "Știința nouă și tiparul"
+  toc: Știința
+  md: |
+    Oamenii Renașterii **observau**, **experimentau** și aduceau **argumente**. Așa au înflorit științele:
+
+    :::cards
+    **Nicolaus Copernic** a spus că Soarele, nu Pământul, e în centru.
+    **Johannes Kepler** și **Galileo Galilei** au cercetat Universul și corpurile cerești.
+    **William Harvey** a studiat circulația sângelui.
+    **Evangelista Torricelli** a inventat barometrul cu mercur, cu care se măsoară presiunea atmosferică.
+    :::
+
+    Ideile s-au răspândit repede datorită **tiparului cu litere mobile**, inventat de germanul **Johannes Gutenberg**. Se tipăreau mii de cărți, iar oamenii au început să scrie și în limbile lor, nu doar în latină.
+
+    :::rezolvat Exemplu rezolvat: tabelul cu personalități
+    **Cerința:** Completează: domeniul „medicină”, personalitatea ...; domeniul „astronomie”, personalitatea ... .
+    - Cauți în lecție cine a studiat circulația sângelui: **William Harvey**.
+    - La astronomie, cauți cine a pus Soarele în centru: **Nicolaus Copernic** (sau Galilei, Kepler, Bruno).
+    - Notezi și rezultatul: Harvey, circulația sângelui; Copernic, Soarele în centrul Universului.
+    :::
+
+    :::randul Rândul tău: inventatorul tiparului
+    Cum îl cheamă pe germanul care a inventat tiparul cu litere mobile? Scrie numele de familie.
+    raspuns: Gutenberg
+    indiciu: Prima carte tipărită în Europa a fost Biblia lui ...
+    rezolvare: **Gutenberg**. Tiparul a ajutat ideile Renașterii să circule repede.
+    :::
+
+    :::curios Pentru curioși: Renașterea în România
+    Umanismul românesc a lăsat cronici și letopisețe, scrise de Grigore Ureche, Miron Costin și Nicolaus Olahus, importante pentru istoria noastră.
+    :::
+pe_scurt:
+- "**Renașterea** (secolele XIV–XVI) a apărut în **Florența**; familia **Medici** a fost mecena pentru artiști."
+- "**Mecenat** = protecția dată artelor și științelor de oameni bogați; numele vine de la **Mecena**."
+- "Renașterea redescoperă **Antichitatea** greacă și romană: **Brunelleschi** a proiectat domul din Florența și a folosit **perspectiva**."
+- "**Umanismul** pune **omul** în centru: libertate de gândire, curiozitate, educație (Petrarca, Erasmus, Morus)."
+- "Știința: **Copernic**, **Galilei**, **Kepler**, **Harvey**, **Torricelli**; tiparul lui **Gutenberg** răspândește ideile."
+greseli:
+- ["Renașterea a început la Paris.", "Renașterea a apărut în Florența, în Italia."]
+- ["Umanismul pune Biserica în centrul vieții.", "Umanismul pune omul și puterea lui de a crea în centru."]
+- ["Mecenat înseamnă să pictezi pe comandă.", "Mecenatul e protecția financiară dată artiștilor de oameni bogați."]
+- ["Tiparul a fost inventat de Copernic.", "Tiparul cu litere mobile e al lui Gutenberg; Copernic a fost astronom."]
+glosar:
+- [Renaștere, "epoca marilor schimbări culturale (secolele XIV–XVI), cu redescoperirea Antichității"]
+- [umanism, "curent care pune în centru omul, educația și libertatea de gândire"]
+- [mecenat, "protecția acordată artelor și științelor de oameni bogați"]
+- [perspectivă, "desenarea unei scene plane astfel încât să pară adâncă"]
+- [dom, "acoperiș în formă de cupolă al unei clădiri mari, sau catedrala unui oraș"]
+- [tipar, "tehnica de a imprima cărți cu litere mobile"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, lecția „Renașterea: geneza spiritului modern, umanismul”."
+- "[Renaissance](https://en.wikipedia.org/wiki/Renaissance) (Wikipedia): Florența, perioada, legătura cu Antichitatea."
+- "[House of Medici](https://en.wikipedia.org/wiki/House_of_Medici) (Wikipedia): familia Medici și mecenatul."
+- "[Filippo Brunelleschi](https://en.wikipedia.org/wiki/Filippo_Brunelleschi) (Wikipedia): 1377–1446, domul din Florența, perspectiva."
+- "[Printing press](https://en.wikipedia.org/wiki/Printing_press) (Wikipedia): Gutenberg, tiparul cu litere mobile, cca 1450."
+- "[Evangelista Torricelli](https://en.wikipedia.org/wiki/Evangelista_Torricelli) (Wikipedia): barometrul cu mercur."
+linkuri_subsol:
+- [leonardo-michelangelo.html, "Lecția următoare: Leonardo da Vinci și Michelangelo"]
+intrebari:
+- {id: "h6a-m1", at: florenta, sec: florenta, t: tf, q: "Renașterea a apărut în orașul italian Florența.", a: true, e: "Florența, cu bancheri bogați ca familia Medici, a fost principalul centru al artei renascentiste."}
+- {id: "h6a-m2", at: antichitate, sec: antichitate, t: mcq, q: "Cine a proiectat domul catedralei din Florența?", o: ["Donatello, autorul statuii Sf. Gheorghe", "Filippo Brunelleschi", "Rafael, pictorul Școlii din Atena"], a: 1, e: "Brunelleschi a folosit formele clasice și perspectiva. Donatello a fost sculptor, iar Rafael pictor.", g: {0: "Donatello a sculptat statui, nu a proiectat domul.", 2: "Rafael a pictat „Școala din Atena”."}}
+- {id: "h6a-m3", at: umanism, sec: umanism, t: mcq, q: "Umanismul pune în centrul preocupărilor:", o: ["Biserica și ierarhia ei medievală", "regele și puterea lui asupra nobililor", "omul și puterea lui de a crea"], a: 2, e: "Umanismul redescoperă omul și potențialul lui creator, prin educație și cultură."}
+- {id: "h6a-m4", at: stiinta, sec: stiinta, t: mcq, q: "Cine a inventat tiparul cu litere mobile?", o: ["Johannes Gutenberg", "Nicolaus Copernic", "William Harvey", "Evangelista Torricelli"], a: 0, e: "Gutenberg, în Germania. Copernic a fost astronom, Harvey medic, Torricelli fizician.", g: {1: "Copernic a studiat cerul, nu a inventat tiparul."}}
+- {id: "h6a-1", at: final, sec: florenta, t: tf, q: "Familia Medici din Florența a fost mecena pentru artiști.", a: true, e: "A cheltuit sume mari ca să-și slăvească orașul și numele, comandând opere artiștilor."}
+- {id: "h6a-2", at: final, sec: florenta, t: mcq, q: "Termenul „Renaștere” vine din faptul că oamenii:", o: ["au renunțat la citit și scris pentru meserii", "au găsit un continent nou peste ocean", "au redescoperit valorile Greciei și Romei antice", "au schimbat religia întregului stat"], a: 2, e: "Ei redescopereau civilizațiile Greciei și Romei și se simțeau „renăscuți” în contact cu operele lor.", g: {1: "Continentul nou ține de marile descoperiri geografice, dintr-o altă lecție.", 3: "Schimbarea religiei vine cu Reforma, mai târziu în unitate."}}
+- {id: "h6a-3", at: final, sec: stiinta, t: match, q: "Potrivește personalitatea cu ce a făcut.", pairs: [["William Harvey", "a studiat circulația sângelui"], ["Evangelista Torricelli", "a inventat barometrul cu mercur"], ["Nicolaus Copernic", "a așezat Soarele în centru"], ["Francesco Petrarca", "a scris „Despre bărbați iluștri”"]], e: "Harvey: medicină; Torricelli: presiunea atmosferică; Copernic: astronomie; Petrarca: literatură umanistă."}
+- {id: "h6a-4", at: final, sec: florenta, t: fill, q: "Renașterea a apărut în ___, iar protecția dată artiștilor de oamenii bogați se numește ___.", a: ["Florența", "mecenat"], o: ["Florența", "Paris", "mecenat", "perspectivă"], e: "Florența, în Italia; mecenat, după Mecena, protectorul învățaților din Roma antică."}
+- {id: "h6a-5", at: final, sec: umanism, t: tf, q: "Umanismul a apărut în Franța.", a: false, e: "Fals: umanismul a apărut în Florența, Italia, odată cu Renașterea.", g: "Franța a avut mai târziu mari umaniști, dar începutul e în Italia."}
+- {id: "h6a-6", at: final, sec: stiinta, t: mcq, q: "Barometrul cu mercur, cu care se măsoară presiunea atmosferică, a fost inventat de:", o: ["Evangelista Torricelli", "Galileo Galilei, cu telescopul său", "Filippo Brunelleschi, arhitectul"], a: 0, e: "Torricelli a inventat barometrul cu mercur. Galilei a folosit telescopul, iar Brunelleschi a fost arhitect.", g: {1: "Galilei e cunoscut pentru telescop și mișcarea corpurilor.", 2: "Brunelleschi a fost arhitect (domul din Florența)."}}
+- {id: "h6a-7", at: final, sec: umanism, t: mcq, q: "Care dintre aceste opere e scrisă de Thomas Morus?", o: ["Utopia", "Elogiul Nebuniei", "Decameronul", "Divina Comedie"], a: 0, e: "„Utopia” descrie un stat ideal. „Elogiul Nebuniei” e a lui Erasmus, „Decameronul” al lui Boccaccio, „Divina Comedie” a lui Dante.", g: {1: "„Elogiul Nebuniei” e a lui Erasmus din Rotterdam."}}

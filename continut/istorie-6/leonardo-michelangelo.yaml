@@ -1,0 +1,128 @@
+slug: leonardo-michelangelo
+titlu: "Studiu de caz: Leonardo da Vinci și Michelangelo Buonarroti"
+eticheta: "Istorie · Unitatea 2 · Lecția 2 din 11 (studiu de caz)"
+intrebare: "Ce ai fi învățat într-un atelier de artă acum 500 de ani?"
+intro: "Cunoști doi artiști din Italia Renașterii, amândoi pictori și sculptori, și vezi de ce unul dintre ei desena și aparate de zburat. Afli cum își arată operele ideile umanismului."
+durata: cam 25 de minute
+descriere: "Leonardo da Vinci și Michelangelo pe înțelesul clasei a VI-a: Mona Lisa, Cina cea de Taină, Omul Vitruvian, David, Pietà, Capela Sixtină și ideile umanismului."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O șevalet cu un tablou, o paletă de culori și un daltă lângă un bloc de piatră">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="70" y="50" width="130" height="150" rx="6" fill="rgba(255,255,255,.16)"/>
+  <path d="M95 250 L120 200 M175 250 L150 200 M135 200 V250"/>
+  <circle cx="135" cy="110" r="22"/>
+  <path d="M100 175 Q135 135 170 175"/>
+  <path d="M255 230 L300 160 L345 215 L320 255 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M250 150 L290 190 M240 160 L260 140"/>
+  <ellipse cx="290" cy="75" rx="40" ry="28"/>
+  <circle cx="270" cy="68" r="5" fill="#fff"/><circle cx="292" cy="58" r="5" fill="#fff"/><circle cx="312" cy="72" r="5" fill="#fff"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste opere a fost pictată de Leonardo da Vinci?"
+  variante: "a) Mona Lisa · b) David · c) Crearea lui Adam"
+  raspuns: |
+    **a) Mona Lisa.** „David” e o statuie de marmură, iar „Crearea lui Adam” e o frescă pe tavanul Capelei Sixtine; ambele sunt ale lui Michelangelo. Mai jos vezi cum se completează cei doi mari artiști.
+laborator_start: "nu"
+sectiuni:
+- id: leonardo
+  titlu: "Leonardo da Vinci"
+  toc: Leonardo
+  md: |
+    **Leonardo da Vinci** (1452–1519) a fost pictor, sculptor, arhitect, inginer, anatomist și botanist. S-a născut în Toscana și a învățat meserie în atelierul din Florența al lui **Andrea del Verrocchio**, unde a deprins **perspectiva** și lucrul cu culorile.
+
+    Operele lui cele mai cunoscute: **Mona Lisa**, păstrată azi la **Luvru** (Paris), și **Cina cea de Taină**, o pictură cu subiect religios. Un istoric al artei spune că Mona Lisa pare vie și că, privind-o, i-am înțelege gândurile.
+
+    Leonardo era convins că **știința** poate ridica arta. De aceea studia tot ce vedea: valurile și curenții de apă, zborul păsărilor și al insectelor. Din aceste studii a desenat planuri pentru **aparate zburătoare**, adică a prevăzut zborul omului.
+
+    Regi și comandanți, precum **Cesare Borgia** și **Francisc I al Franței**, i-au cerut serviciile și i-au recunoscut geniul.
+
+    :::test
+    **Notezi:** Leonardo (1452–1519): **Mona Lisa** (Luvru), **Cina cea de Taină** (subiect religios), studii de anatomie și zbor.
+    ---
+    **Detaliu:** Mona Lisa a fost adusă în Franța de însuși Leonardo, care și-a încheiat viața la invitația lui Francisc I. Planurile lui de zbor au rămas pe hârtie.
+    :::
+- id: omul
+  titlu: "Trăsăturile umanismului la Leonardo"
+  toc: Umanismul
+  md: |
+    Arta lui Leonardo arată ideile umanismului:
+
+    :::cards
+    **Omul în centru** Mona Lisa și Cina cea de Taină arată oameni cu sentimente și gânduri.
+    **Curiozitate** studiază natura, valurile, păsările și corpul omului.
+    **Știința în slujba artei** cunoaște anatomia ca să picteze mai bine.
+    **Proporție** „Omul Vitruvian” arată proporțiile perfecte ale corpului uman.
+    :::
+
+    Studiul **anatomiei** (alcătuirea corpului) l-a ajutat să picteze trupuri și mișcări credibile. Un artist care știe unde sunt mușchii desenează un braț care chiar pare să ridice o greutate.
+
+    :::rezolvat Exemplu rezolvat: trăsături umaniste
+    **Cerința:** Numește două trăsături ale umanismului în opera lui Leonardo da Vinci.
+    - Alegi opera: de exemplu „Omul Vitruvian”.
+    - Trăsătura 1: **omul în centrul atenției** (corpul uman, cu proporții perfecte).
+    - Trăsătura 2: **curiozitatea științifică** (a studiat anatomia).
+    :::
+
+    :::randul Rândul tău: muzeul
+    În ce muzeu din Paris este păstrată pictura Mona Lisa?
+    raspuns: Luvru / Louvre / Muzeul Luvru
+    indiciu: Este unul dintre cele mai mari muzee din lume, cu o piramidă de sticlă în curte.
+    rezolvare: **Luvru**. Mona Lisa e acolo încă din secolul al XIX-lea.
+    :::
+
+    [[lab opere]]
+- id: michelangelo
+  titlu: "Michelangelo Buonarroti"
+  toc: Michelangelo
+  md: |
+    **Michelangelo** (1475–1564) a fost socotit încă din timpul vieții cel mai mare artist al lumii. A fost **sculptor**, **pictor**, **arhitect** și **poet**.
+
+    Povestea spune că la 14–15 ani sculptase în marmură capul unui faun bătrân. Lorenzo de Medici, **Magnificul**, l-a văzut, a glumit că un bătrân n-are toți dinții, iar băiatul a scos pe loc un dinte din sculptură. Impresionat, Lorenzo l-a luat să locuiască în **palatul Medici**, printre învățați precum **Pico della Mirandola**.
+
+    Operele lui:
+
+    :::cards
+    **Sculptor** statuile „David”, „Moise” și „Pietà”.
+    **Pictor** tavanul **Capelei Sixtine** (inclusiv „Crearea lui Adam”), cel mai important ansamblu de picturi al Renașterii.
+    **Arhitect** cupola **Bazilicii Sfântul Petru** din Roma, Piața Capitoliului, Biblioteca Laurentină din Florența.
+    :::
+
+    :::curios Pentru curioși: poezia lui Michelangelo
+    Michelangelo a scris și poezii de dragoste, în care se întreabă „Ce este aceasta, iubire?”. A fost, ca mulți oameni ai Renașterii, un om cu mai multe talente.
+    :::
+pe_scurt:
+- "**Leonardo da Vinci** (1452–1519): pictor, inginer, anatomist; **Mona Lisa** (Luvru), **Cina cea de Taină**, **Omul Vitruvian**."
+- "A învățat în atelierul lui **Verrocchio**; a pus **știința** în slujba artei și a studiat **zborul** păsărilor."
+- "**Michelangelo** (1475–1564): sculptor, pictor, arhitect, poet; **David**, **Moise**, **Pietà**."
+- "Pictura lui: tavanul **Capelei Sixtine** (Crearea lui Adam); arhitectura: cupola **Bazilicii Sfântul Petru**."
+- "Tânărul Michelangelo a locuit în palatul lui **Lorenzo de Medici**, unde a întâlnit umaniști precum **Pico della Mirandola**."
+greseli:
+- ["Mona Lisa a fost pictată de Michelangelo.", "Mona Lisa e a lui Leonardo; Michelangelo a pictat Capela Sixtină."]
+- ["David e o pictură de Leonardo.", "David e o statuie de marmură făcută de Michelangelo."]
+- ["Leonardo da Vinci a fost doar pictor.", "Leonardo a fost și inginer, anatomist, botanist, sculptor, arhitect."]
+- ["Cina cea de Taină are subiect mitologic.", "Cina cea de Taină are subiect religios."]
+glosar:
+- [anatomie, "știința despre alcătuirea corpului omului și a animalelor"]
+- [frescă, "pictură făcută pe un perete sau pe un tavan"]
+- [Omul Vitruvian, "desen de Leonardo cu proporțiile perfecte ale corpului uman"]
+- [ucenic, "tânăr care învață o meserie într-un atelier, la un meșter"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, studiul de caz „Leonardo da Vinci și Michelangelo Buonarroti”."
+- "[Leonardo da Vinci](https://en.wikipedia.org/wiki/Leonardo_da_Vinci) (Wikipedia): 1452–1519, Verrocchio, Mona Lisa, studii de anatomie și zbor."
+- "[Michelangelo](https://en.wikipedia.org/wiki/Michelangelo) (Wikipedia): 1475–1564, David, Pietà, Capela Sixtină, cupola Sfântul Petru."
+- "[Mona Lisa](https://en.wikipedia.org/wiki/Mona_Lisa) (Wikipedia): pictura păstrată la Luvru."
+linkuri_subsol:
+- [renasterea.html, "Lecția anterioară: Renașterea"]
+- [machiavelli.html, "Lecția următoare: Niccolò Machiavelli"]
+intrebari:
+- {id: "h6b-m1", at: leonardo, sec: leonardo, t: mcq, q: "Unde este păstrată azi pictura Mona Lisa?", o: ["la Luvru, în Paris", "la Vatican, în Roma", "în Capela Sixtină"], a: 0, e: "Mona Lisa se află la Luvru. Capela Sixtină și Vaticanul sunt legate de Michelangelo și de papi.", g: {2: "Tavanul Capelei Sixtine e al lui Michelangelo."}}
+- {id: "h6b-m2", at: omul, sec: omul, t: tf, q: "Leonardo da Vinci a studiat anatomia, ca să picteze mai bine.", a: true, e: "Știința în slujba artei: cunoscând corpul, desena trupuri și mișcări credibile."}
+- {id: "h6b-m3", at: michelangelo, sec: michelangelo, t: mcq, q: "Care dintre aceste opere e o statuie de Michelangelo?", o: ["Cina cea de Taină", "Mona Lisa", "David", "Școala din Atena"], a: 2, e: "„David” e statuie de marmură. Celelalte trei sunt picturi: Leonardo (primele două) și Rafael.", g: {0: "E o pictură de Leonardo.", 3: "„Școala din Atena” e o pictură de Rafael."}}
+- {id: "h6b-1", at: final, sec: leonardo, t: mcq, q: "În atelierul cărui meșter din Florența a învățat Leonardo da Vinci?", o: ["Andrea del Verrocchio", "Filippo Brunelleschi", "Lorenzo de Medici"], a: 0, e: "Verrocchio era pictor și sculptor; acolo a învățat Leonardo perspectiva și lucrul cu culorile.", g: {1: "Brunelleschi a fost arhitect, mort înainte de nașterea lui Leonardo.", 2: "Lorenzo de Medici a fost mecena, nu meșter de atelier."}}
+- {id: "h6b-2", at: final, sec: leonardo, t: tf, q: "„Cina cea de Taină” este o pictură cu subiect religios.", a: true, e: "Reprezintă o scenă biblică, din Noul Testament."}
+- {id: "h6b-3", at: final, sec: michelangelo, t: match, q: "Potrivește personajul cu informația.", pairs: [["Leonardo da Vinci", "a pictat Cina cea de Taină"], ["Michelangelo", "a pictat tavanul Capelei Sixtine"], ["Andrea del Verrocchio", "avea atelierul unde a învățat Leonardo"], ["Lorenzo de Medici", "l-a primit pe Michelangelo în palatul său"]], e: "Fiecare om e legat de un moment al vieții celor doi artiști."}
+- {id: "h6b-4", at: final, sec: omul, t: mcq, q: "Care trăsătură a umanismului se vede cel mai bine în studiile lui Leonardo despre zborul păsărilor?", o: ["supunerea față de tradiție", "curiozitatea și observarea naturii", "interesul doar pentru arta religioasă", "refuzul oricărei cunoașteri noi"], a: 1, e: "Observarea naturii și curiozitatea intelectuală sunt trăsături ale umanismului.", g: {0: "Umaniștii cereau gândire liberă, nu doar supunere față de tradiție."}}
+- {id: "h6b-5", at: final, sec: leonardo, t: num, q: "Leonardo s-a născut în 1452, iar Michelangelo în 1475. Câți ani sunt între nașterile lor?", a: 23, e: "1475 − 1452 = 23 de ani.", g: {24: "Ai numărat și anul de pornire. Scazi anii, fără să adaugi 1.", 27: "Ai adunat în loc să scazi. Aici cauți diferența dintre cei doi ani."}}
+- {id: "h6b-6", at: final, sec: michelangelo, t: fill, q: "Michelangelo a pictat tavanul ___ și a proiectat cupola Bazilicii ___ din Roma.", a: ["Capelei Sixtine", "Sfântul Petru"], o: ["Capelei Sixtine", "Sfântul Petru", "Luvru", "Sfânta Sofia"], e: "Capela Sixtină (Vatican) și Bazilica Sfântul Petru."}
+- {id: "h6b-7", at: final, sec: michelangelo, t: tf, q: "Michelangelo a fost doar sculptor, nu a pictat și nu a proiectat clădiri.", a: false, e: "Fals: a fost sculptor, pictor, arhitect și poet.", g: "Gândește-te la Capela Sixtină și la cupola Bazilicii Sfântul Petru."}
