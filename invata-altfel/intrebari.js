@@ -105405,6 +105405,184 @@ window.BANK = {
   ],
   "unit": "istorie-6-u3"
  },
+ "epoca-victoriana": {
+  "title": "Epoca victoriană. La Belle Époque",
+  "subject": "Istorie",
+  "url": "istorie-6/epoca-victoriana.html",
+  "q": [
+   {
+    "id": "h64e-m1",
+    "at": "victoria",
+    "sec": "victoria",
+    "t": "mcq",
+    "q": "Între ce ani a domnit regina Victoria?",
+    "o": [
+     "1837–1901",
+     "1815–1848",
+     "1871–1914"
+    ],
+    "a": 0,
+    "e": "Epoca victoriană a durat 64 de ani.",
+    "g": {
+     "2": "1871–1914 e perioada La Belle Époque."
+    }
+   },
+   {
+    "id": "h64e-m2",
+    "at": "inventii",
+    "sec": "inventii",
+    "t": "tf",
+    "q": "Telefonul a fost inventat de Alexander Graham Bell.",
+    "a": true,
+    "e": "Invenție a celei de-a doua revoluții industriale."
+   },
+   {
+    "id": "h64e-m3",
+    "at": "belle",
+    "sec": "belle",
+    "t": "mcq",
+    "q": "Ce descoperire îi aparține lui Louis Pasteur?",
+    "o": [
+     "vaccinul antirabic",
+     "razele X",
+     "telegraful fără fir"
+    ],
+    "a": 0,
+    "e": "A realizat și pasteurizarea alimentelor.",
+    "g": {
+     "1": "Razele X au fost descoperite de Röntgen.",
+     "2": "Telegraful fără fir e invenția lui Marconi."
+    }
+   },
+   {
+    "id": "h64e-1",
+    "at": "final",
+    "sec": "inventii",
+    "t": "match",
+    "q": "Potrivește personalitatea cu invenția ei.",
+    "pairs": [
+     [
+      "Alexander Graham Bell",
+      "telefonul"
+     ],
+     [
+      "Guglielmo Marconi",
+      "telegraful fără fir"
+     ],
+     [
+      "Thomas Edison",
+      "becul electric"
+     ],
+     [
+      "frații Lumière",
+      "cinematograful"
+     ]
+    ],
+    "e": "Invenții ale celei de-a doua revoluții industriale."
+   },
+   {
+    "id": "h64e-2",
+    "at": "final",
+    "sec": "inventii",
+    "t": "mcq",
+    "q": "Care erau noile surse de energie ale celei de-a doua revoluții industriale?",
+    "o": [
+     "cărbunele și forța aburului, ca la prima revoluție",
+     "petrolul, gazele naturale și electricitatea",
+     "forța apei și a vântului, din vechile mori",
+     "lemnul și turba, folosite la încălzire"
+    ],
+    "a": 1,
+    "e": "Cărbunele și aburul țin de prima revoluție industrială.",
+    "g": {
+     "0": "Cărbunele și aburul au fost sursele primei revoluții industriale."
+    }
+   },
+   {
+    "id": "h64e-3",
+    "at": "final",
+    "sec": "belle",
+    "t": "tf",
+    "q": "La Belle Époque e perioada cuprinsă între 1871 și 1914.",
+    "a": true,
+    "e": "Se încheie la începutul Primului Război Mondial."
+   },
+   {
+    "id": "h64e-4",
+    "at": "final",
+    "sec": "belle",
+    "t": "mcq",
+    "q": "Care dintre acestea este un simbol al Parisului, construit între 1887 și 1889?",
+    "o": [
+     "Palatul de la Versailles",
+     "Podul de la Cernavodă",
+     "Opera Garnier",
+     "Turnul Eiffel"
+    ],
+    "a": 3,
+    "e": "Turnul Eiffel, ridicat la sfârșitul secolului al XIX-lea.",
+    "g": {
+     "0": "Versailles e palatul regilor Franței, mult mai vechi."
+    }
+   },
+   {
+    "id": "h64e-5",
+    "at": "final",
+    "sec": "victoria",
+    "t": "fill",
+    "q": "Epoca ___ coincide cu domnia reginei ___, între 1837 și 1901.",
+    "a": [
+     "victoriană",
+     "Victoria"
+    ],
+    "o": [
+     "victoriană",
+     "Victoria",
+     "napoleoniană",
+     "Elisabeta"
+    ],
+    "e": "Epoca victoriană: 1837–1901."
+   },
+   {
+    "id": "h64e-6",
+    "at": "final",
+    "sec": "inventii",
+    "t": "tf",
+    "q": "Cinematograful a fost inventat de frații Wright.",
+    "a": false,
+    "e": "Fals: cinematograful e invenția fraților Lumière; frații Wright au inventat avionul.",
+    "g": "Wright sunt legați de zbor. Cinematograful vine de la Lumière."
+   },
+   {
+    "id": "h64e-7",
+    "at": "final",
+    "sec": "belle",
+    "t": "num",
+    "q": "Premiile Nobel se acordă din 1901. Câți ani au trecut între începutul La Belle Époque (1871) și primele premii Nobel?",
+    "a": 30,
+    "e": "1901 − 1871 = 30 de ani.",
+    "g": {
+     "31": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3772": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-epoca-victoriana",
+    "t": "scris",
+    "q": "<p>La Belle Époque a durat din 1871 până la începutul Primului Război Mondial, în 1914. Câți ani a durat?</p>",
+    "a": "43",
+    "tip": "num",
+    "e": "1914 − 1871 = <strong>43 de ani</strong>.",
+    "titlu": "durata La Belle Époque",
+    "u": "ani",
+    "ind": "Scazi anul mai vechi din anul mai nou.",
+    "sec": "victoria"
+   }
+  ],
+  "unit": "istorie-6-u4"
+ },
  "iluminismul": {
   "title": "Iluminismul: rațiune, drepturi, oameni în viața publică",
   "subject": "Istorie",
@@ -107266,6 +107444,366 @@ window.BANK = {
   ],
   "unit": "istorie-6-u2"
  },
+ "primavara-popoarelor": {
+  "title": "Primăvara popoarelor: revoluțiile de la 1848",
+  "subject": "Istorie",
+  "url": "istorie-6/primavara-popoarelor.html",
+  "q": [
+   {
+    "id": "h64b-m1",
+    "at": "europa",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "Cum se numește, în istorie, anul 1848, cu revoluțiile din aproape toată Europa?",
+    "o": [
+     "Secolul Luminilor, epoca ideilor",
+     "Primăvara popoarelor, o serie de revoluții naționale",
+     "Revoluția industrială, cu mașinile noi"
+    ],
+    "a": 1,
+    "e": "Numele vine de la izbucnirea aproape simultană a revoluțiilor.",
+    "g": {
+     "0": "Secolul Luminilor e al XVIII-lea, cu Iluminismul.",
+     "2": "Revoluția industrială a schimbat producția, nu a fost o mișcare de stradă."
+    }
+   },
+   {
+    "id": "h64b-m2",
+    "at": "romani",
+    "sec": "romani",
+    "t": "tf",
+    "q": "Frăția a fost o societate secretă organizată după model francez.",
+    "a": true,
+    "e": "Tinerii revoluționari au copiat modelul societăților secrete franceze."
+   },
+   {
+    "id": "h64b-m3",
+    "at": "urmari",
+    "sec": "urmari",
+    "t": "mcq",
+    "q": "Care a fost o urmare socială a revoluțiilor de la 1848 în Europa Centrală?",
+    "o": [
+     "introducerea sclaviei",
+     "refacerea vechilor privilegii feudale",
+     "eliberarea țăranilor"
+    ],
+    "a": 2,
+    "e": "Țăranii au fost eliberați din obligațiile față de proprietari.",
+    "g": {
+     "1": "Privilegiile feudale au dispărut treptat, nu s-au refăcut."
+    }
+   },
+   {
+    "id": "h64b-1",
+    "at": "final",
+    "sec": "europa",
+    "t": "match",
+    "q": "Potrivește mișcarea din 1848 cu locul unde s-a petrecut.",
+    "pairs": [
+     [
+      "revoluția din Franța",
+      "Paris"
+     ],
+     [
+      "parlamentul care a oferit coroana",
+      "Frankfurt"
+     ],
+     [
+      "revoluția din Imperiul Habsburgic",
+      "Viena"
+     ],
+     [
+      "adunarea românilor din Transilvania",
+      "Blaj"
+     ]
+    ],
+    "e": "Centrele revoluțiilor din 1848, din Franța până în Transilvania."
+   },
+   {
+    "id": "h64b-2",
+    "at": "final",
+    "sec": "europa",
+    "t": "mcq",
+    "q": "Ce tactică au folosit autoritățile habsburgice ca să câștige timp?",
+    "o": [
+     "pactul cu revoluționarii, prin dizolvarea imperiului",
+     "retragerea trupelor din toate provinciile",
+     "divide et impera, cu promisiuni de drepturi"
+    ],
+    "a": 2,
+    "e": "Au promis drepturi popoarelor imperiului, apoi trupele austriece și rusești au înfrânt revoluția.",
+    "g": {
+     "0": "Imperiul nu s-a dizolvat; revoluția a fost înfrântă cu armata."
+    }
+   },
+   {
+    "id": "h64b-3",
+    "at": "final",
+    "sec": "europa",
+    "t": "tf",
+    "q": "În Franța, în 1848, a fost înlăturată monarhia și s-a proclamat republica.",
+    "a": true,
+    "e": "Napoleon al III-lea a fost ales președinte."
+   },
+   {
+    "id": "h64b-4",
+    "at": "final",
+    "sec": "romani",
+    "t": "mcq",
+    "q": "Care dintre aceste orașe a fost un centru al revoluției pașoptiste românești?",
+    "o": [
+     "Varșovia, capitala poloneză",
+     "Islaz, în Țara Românească",
+     "Roma, în statele italiene",
+     "Berlin, capitala Prusiei"
+    ],
+    "a": 1,
+    "e": "Islaz, Iași, București, Blaj și Cernăuți au fost centre revoluționare.",
+    "g": {
+     "2": "Roma ține de revoluția italiană, nu de cea românească.",
+     "3": "Berlin a fost centru al revoluției din statele germane."
+    }
+   },
+   {
+    "id": "h64b-5",
+    "at": "final",
+    "sec": "romani",
+    "t": "fill",
+    "q": "Revoluționarii români studiaseră la ___ și la ___, iar în Țara Românească și Moldova cereau ___.",
+    "a": [
+     "Paris",
+     "Viena",
+     "unirea"
+    ],
+    "o": [
+     "Paris",
+     "Viena",
+     "unirea",
+     "Londra",
+     "războiul"
+    ],
+    "e": "Tinerii cu studii la Paris și Viena cereau unirea românilor."
+   },
+   {
+    "id": "h64b-6",
+    "at": "final",
+    "sec": "europa",
+    "t": "tf",
+    "q": "Regele Prusiei a primit cu bucurie coroana oferită de Parlamentul de la Frankfurt.",
+    "a": false,
+    "e": "Fals: regele Prusiei a refuzat coroana oferită de parlamentul de la Frankfurt.",
+    "g": "Coroana venea de la un parlament ales, nu de la ceilalți suverani, iar regele nu a vrut-o."
+   },
+   {
+    "id": "h64b-7",
+    "at": "final",
+    "sec": "urmari",
+    "t": "num",
+    "q": "Primăvara popoarelor a fost în 1848, iar Unirea Principatelor în 1859. Câți ani au trecut între cele două evenimente?",
+    "a": 11,
+    "e": "1859 − 1848 = 11 ani.",
+    "g": {
+     "12": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3707": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-primavara-popoarelor",
+    "t": "scris",
+    "q": "<p>Belgia s-a desprins de Olanda în 1830, iar Primăvara popoarelor a fost în 1848. Câți ani au trecut între cele două evenimente?</p>",
+    "a": "18",
+    "tip": "num",
+    "e": "1848 − 1830 = <strong>18 ani</strong>.",
+    "titlu": "de la Belgia la Primăvara popoarelor",
+    "u": "ani",
+    "ind": "Scazi anul mai vechi din anul mai nou.",
+    "sec": "europa"
+   }
+  ],
+  "unit": "istorie-6-u4"
+ },
+ "recapitulare-finala-6": {
+  "title": "Recapitulare finală: de la Renaștere la Belle Époque",
+  "subject": "Istorie",
+  "url": "istorie-6/recapitulare-finala-6.html",
+  "q": [
+   {
+    "id": "h65z-m1",
+    "at": "secole",
+    "sec": "secole",
+    "t": "mcq",
+    "q": "Ce curent al secolului al XVIII-lea se bazează pe rațiune și știință?",
+    "o": [
+     "Iluminismul",
+     "barocul, cu forme curbe și decor bogat",
+     "absolutismul, cu puterea regelui nelimitată"
+    ],
+    "a": 0,
+    "e": "Epoca Luminilor.",
+    "g": {
+     "1": "Barocul e un curent artistic din sec. XVI–XVII.",
+     "2": "Absolutismul e un regim politic, nu un curent al ideilor."
+    }
+   },
+   {
+    "id": "h65z-m2",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Niccolò Machiavelli a scris Principele.",
+    "a": true,
+    "e": "Opera lui cea mai importantă."
+   },
+   {
+    "id": "h65z-m3",
+    "at": "idei",
+    "sec": "idei",
+    "t": "mcq",
+    "q": "Unde a apărut umanismul?",
+    "o": [
+     "în Anglia",
+     "în Italia",
+     "în Franța"
+    ],
+    "a": 1,
+    "e": "La Renaștere, în orașe italiene ca Florența.",
+    "g": {
+     "0": "În Anglia au trăit Shakespeare și Thomas Morus, dar umanismul a pornit din Italia."
+    }
+   },
+   {
+    "id": "h65z-1",
+    "at": "final",
+    "sec": "secole",
+    "t": "match",
+    "q": "Potrivește secolul cu faptul-cheie.",
+    "pairs": [
+     [
+      "secolul al XV-lea",
+      "marile descoperiri geografice"
+     ],
+     [
+      "secolul al XVI-lea",
+      "Reforma religioasă"
+     ],
+     [
+      "secolul al XVIII-lea",
+      "Iluminismul"
+     ],
+     [
+      "secolul al XIX-lea",
+      "statele naționale"
+     ]
+    ],
+    "e": "Fapte care definesc fiecare secol."
+   },
+   {
+    "id": "h65z-2",
+    "at": "final",
+    "sec": "secole",
+    "t": "mcq",
+    "q": "Ce stat a fost format prin trei războaie conduse de Prusia?",
+    "o": [
+     "Italia",
+     "România",
+     "Germania",
+     "Belgia"
+    ],
+    "a": 2,
+    "e": "Danemarca, Austria și Franța au fost învinse.",
+    "g": {
+     "0": "Italia s-a format în jurul Piemontului.",
+     "1": "România s-a unit prin dubla alegere a lui Cuza."
+    }
+   },
+   {
+    "id": "h65z-3",
+    "at": "final",
+    "sec": "idei",
+    "t": "tf",
+    "q": "Barocul a fost un curent artistic apărut în secolul al XV-lea.",
+    "a": false,
+    "e": "Fals: barocul e din sfârșitul sec. XVI și din sec. XVII.",
+    "g": "Sec. XV e Renașterea timpurie; barocul vine după ea."
+   },
+   {
+    "id": "h65z-4",
+    "at": "final",
+    "sec": "oameni",
+    "t": "fill",
+    "q": "Reforma a început cu ___ în anul ___.",
+    "a": [
+     "Luther",
+     "1517"
+    ],
+    "o": [
+     "Luther",
+     "1517",
+     "Calvin",
+     "1534"
+    ],
+    "e": "Cele 95 de teze, în 1517."
+   },
+   {
+    "id": "h65z-5",
+    "at": "final",
+    "sec": "idei",
+    "t": "tf",
+    "q": "James Watt a perfecționat motorul cu abur.",
+    "a": true,
+    "e": "Motorul cu abur a fost baza primei revoluții industriale."
+   },
+   {
+    "id": "h65z-6",
+    "at": "final",
+    "sec": "secole",
+    "t": "num",
+    "q": "Declarația de Independență a SUA e din 1776, iar Revoluția franceză din 1789. Câți ani au trecut între ele?",
+    "a": 13,
+    "e": "1789 − 1776 = 13 ani.",
+    "g": {
+     "14": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3565": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h65z-7",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Cine a formulat ideea separării puterilor în stat?",
+    "o": [
+     "Jean-Jacques Rousseau, filozof elvețian",
+     "Montesquieu",
+     "Voltaire, autorul lui Candide",
+     "Niccolò Machiavelli, florentin"
+    ],
+    "a": 1,
+    "e": "În Spiritul legilor.",
+    "g": {
+     "0": "Rousseau a scris despre contractul social.",
+     "3": "Machiavelli a scris Principele."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-recapitulare-finala-6",
+    "t": "scris",
+    "q": "<p>Napoleon s-a încoronat împărat în 1804, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut între cele două evenimente?</p>",
+    "a": "67",
+    "tip": "num",
+    "e": "1871 − 1804 = <strong>67 de ani</strong>.",
+    "titlu": "de la Napoleon la Germania",
+    "u": "ani",
+    "ind": "Scazi anul mai vechi din anul mai nou.",
+    "sec": "secole"
+   }
+  ],
+  "unit": "istorie-6-u5"
+ },
  "recapitulare-u1-6": {
   "title": "Recapitulare: Călători și călătorii – Europa și Lumea Nouă",
   "subject": "Istorie",
@@ -107848,6 +108386,203 @@ window.BANK = {
    }
   ],
   "unit": "istorie-6-u3"
+ },
+ "recapitulare-u4-6": {
+  "title": "Recapitulare: Secolul naționalităților",
+  "subject": "Istorie",
+  "url": "istorie-6/recapitulare-u4-6.html",
+  "q": [
+   {
+    "id": "h64z-m1",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "În ce an a fost dubla alegere a lui Cuza?",
+    "o": [
+     "1859",
+     "1848",
+     "1866"
+    ],
+    "a": 0,
+    "e": "Moldova și Țara Românească s-au unit în 1859.",
+    "g": {
+     "1": "1848 e anul Primăverii popoarelor.",
+     "2": "1866 e anul sosirii lui Carol I."
+    }
+   },
+   {
+    "id": "h64z-m2",
+    "at": "state",
+    "sec": "state",
+    "t": "tf",
+    "q": "Germania s-a unificat în jurul Prusiei.",
+    "a": true,
+    "e": "Prin trei războaie conduse de Bismarck."
+   },
+   {
+    "id": "h64z-m3",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Cine a inventat cinematograful?",
+    "o": [
+     "frații Wright, constructorii avionului",
+     "frații Lumière",
+     "Thomas Edison, inventatorul becului"
+    ],
+    "a": 1,
+    "e": "Prima proiecție a fost în 1895, la Paris.",
+    "g": {
+     "0": "Frații Wright au inventat avionul.",
+     "2": "Edison a inventat becul electric."
+    }
+   },
+   {
+    "id": "h64z-1",
+    "at": "final",
+    "sec": "axa",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1815",
+      "Congresul de la Viena"
+     ],
+     [
+      "1848",
+      "Primăvara popoarelor"
+     ],
+     [
+      "1859",
+      "Unirea Principatelor"
+     ],
+     [
+      "1871",
+      "proclamarea Imperiului German"
+     ]
+    ],
+    "e": "Patru date-cheie ale unității."
+   },
+   {
+    "id": "h64z-2",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește personalitatea cu fapta ei.",
+    "pairs": [
+     [
+      "Otto von Bismarck",
+      "unificarea Germaniei"
+     ],
+     [
+      "Simón Bolívar",
+      "eliberarea coloniilor din America Latină"
+     ],
+     [
+      "Louis Pasteur",
+      "vaccinul antirabic"
+     ],
+     [
+      "Carol I",
+      "primul rege al României"
+     ]
+    ],
+    "e": "Patru personalități ale secolului al XIX-lea."
+   },
+   {
+    "id": "h64z-3",
+    "at": "final",
+    "sec": "state",
+    "t": "mcq",
+    "q": "Care dintre acestea e specific unificării României, nu și celei a Germaniei?",
+    "o": [
+     "războaiele cu Danemarca, Austria și Franța",
+     "dubla alegere a unui domn",
+     "încoronarea la Versailles",
+     "expresia „prin fier și sânge”"
+    ],
+    "a": 1,
+    "e": "Dubla alegere a lui Cuza a unit Moldova cu Țara Românească.",
+    "g": {
+     "0": "Cele trei războaie țin de Germania.",
+     "3": "Expresia îi aparține lui Bismarck."
+    }
+   },
+   {
+    "id": "h64z-4",
+    "at": "final",
+    "sec": "axa",
+    "t": "fill",
+    "q": "Secolul al XIX-lea se numește secolul ___, iar în 1848 a fost ___.",
+    "a": [
+     "națiunilor",
+     "Primăvara popoarelor"
+    ],
+    "o": [
+     "națiunilor",
+     "Primăvara popoarelor",
+     "Luminilor",
+     "Revoluția industrială"
+    ],
+    "e": "Secolul națiunilor; 1848, Primăvara popoarelor."
+   },
+   {
+    "id": "h64z-5",
+    "at": "final",
+    "sec": "axa",
+    "t": "tf",
+    "q": "România a devenit regat în 1881.",
+    "a": true,
+    "e": "Carol I a fost primul rege."
+   },
+   {
+    "id": "h64z-6",
+    "at": "final",
+    "sec": "axa",
+    "t": "num",
+    "q": "Independența României a fost proclamată în 1877, iar La Belle Époque s-a încheiat în 1914. Câți ani au trecut între cele două date?",
+    "a": 37,
+    "e": "1914 − 1877 = 37 de ani.",
+    "g": {
+     "38": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3791": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h64z-7",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Ce a descoperit Wilhelm Röntgen?",
+    "o": [
+     "razele X, folosite la radiografii",
+     "vaccinul antirabic, cu care a salvat oameni",
+     "telefonul, pentru comunicarea la distanță",
+     "becul electric, pentru iluminatul public"
+    ],
+    "a": 0,
+    "e": "Cu razele X se fac radiografii.",
+    "g": {
+     "1": "Vaccinul antirabic e al lui Pasteur.",
+     "2": "Telefonul e al lui Bell."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-recapitulare-u4-6",
+    "t": "scris",
+    "q": "<p>Unirea Principatelor a fost în 1859, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut între cele două evenimente?</p>",
+    "a": "12",
+    "tip": "num",
+    "e": "1871 − 1859 = <strong>12 ani</strong>.",
+    "titlu": "de la Unire la Imperiul German",
+    "u": "ani",
+    "ind": "Scazi anul mai vechi din anul mai nou.",
+    "sec": "axa"
+   }
+  ],
+  "unit": "istorie-6-u4"
  },
  "reforma-contrareforma": {
   "title": "Reforma. Contrareforma",
@@ -108779,6 +109514,182 @@ window.BANK = {
   ],
   "unit": "istorie-6-u3"
  },
+ "romanii-si-modernitatea": {
+  "title": "Românii și modernitatea: de la Unirea din 1859 la regat",
+  "subject": "Istorie",
+  "url": "istorie-6/romanii-si-modernitatea.html",
+  "q": [
+   {
+    "id": "h64c-m1",
+    "at": "unirea",
+    "sec": "unirea",
+    "t": "mcq",
+    "q": "Ce a fost înlocuit prin garanția colectivă a marilor puteri, la Congresul de la Paris din 1856?",
+    "o": [
+     "protectoratul rusesc",
+     "dominația habsburgică",
+     "un protectorat al Angliei"
+    ],
+    "a": 0,
+    "e": "Protectoratul rusesc asupra Principatelor a fost înlocuit cu garanția colectivă.",
+    "g": {
+     "1": "Imperiul Habsburgic era una dintre cele 7 puteri garante, nu protectorul."
+    }
+   },
+   {
+    "id": "h64c-m2",
+    "at": "cuza",
+    "sec": "cuza",
+    "t": "tf",
+    "q": "Legea rurală din 1864 a interzis claca și dijma.",
+    "a": true,
+    "e": "Țăranii au primit drepturi de proprietate asupra pământului lor."
+   },
+   {
+    "id": "h64c-m3",
+    "at": "carol",
+    "sec": "carol",
+    "t": "mcq",
+    "q": "Prin ce tratat a fost recunoscută internațional independența României?",
+    "o": [
+     "Tratatul de la Paris, din 1856",
+     "Tratatul de la Berlin, din 1878",
+     "Tratatul de la Viena, din 1815"
+    ],
+    "a": 1,
+    "e": "Berlin, 1878: independența și unirea cu Dobrogea.",
+    "g": {
+     "0": "Tratatul de la Paris (1856) a pus Principatele sub garanția marilor puteri."
+    }
+   },
+   {
+    "id": "h64c-1",
+    "at": "final",
+    "sec": "unirea",
+    "t": "match",
+    "q": "Potrivește evenimentul cu anul.",
+    "pairs": [
+     [
+      "Congresul de la Paris",
+      "1856"
+     ],
+     [
+      "Convenția de la Paris",
+      "1858"
+     ],
+     [
+      "dubla alegere a lui Cuza",
+      "1859"
+     ],
+     [
+      "sosirea lui Carol I",
+      "1866"
+     ]
+    ],
+    "e": "Patru repere pe drumul spre statul modern."
+   },
+   {
+    "id": "h64c-2",
+    "at": "final",
+    "sec": "unirea",
+    "t": "mcq",
+    "q": "Ce au cerut, în 1857, Adunările ad-hoc?",
+    "o": [
+     "independența față de toate marile puteri",
+     "protecția sporită a Imperiului Rus",
+     "unirea Principatelor și un prinț străin"
+    ],
+    "a": 2,
+    "e": "Rezoluțiile cereau unirea și conducerea de către un prinț străin.",
+    "g": {
+     "0": "Independența a venit abia în 1877–1878."
+    }
+   },
+   {
+    "id": "h64c-3",
+    "at": "final",
+    "sec": "unirea",
+    "t": "tf",
+    "q": "Cuza a fost ales domn în ambele Principate, la 5 și 24 ianuarie 1859.",
+    "a": true,
+    "e": "Europa a fost pusă în fața faptului împlinit."
+   },
+   {
+    "id": "h64c-4",
+    "at": "final",
+    "sec": "cuza",
+    "t": "mcq",
+    "q": "Care dintre acestea a fost o reformă din timpul lui Cuza?",
+    "o": [
+     "Banca Națională",
+     "podul de la Cernavodă",
+     "Constituția din 1866",
+     "reforma agrară"
+    ],
+    "a": 3,
+    "e": "Legea rurală din 1864 a fost reforma agrară.",
+    "g": {
+     "2": "Constituția a fost adoptată în 1866, în timpul lui Carol I."
+    }
+   },
+   {
+    "id": "h64c-5",
+    "at": "final",
+    "sec": "carol",
+    "t": "fill",
+    "q": "România și-a proclamat independența în ___, iar în ___ a devenit regat.",
+    "a": [
+     "1877",
+     "1881"
+    ],
+    "o": [
+     "1877",
+     "1881",
+     "1866",
+     "1859"
+    ],
+    "e": "Independența: 1877; regatul: 1881."
+   },
+   {
+    "id": "h64c-6",
+    "at": "final",
+    "sec": "carol",
+    "t": "tf",
+    "q": "Carol I a sosit la București în anul 1859.",
+    "a": false,
+    "e": "Fals: Carol I a sosit la 10 mai 1866; în 1859 a fost dubla alegere a lui Cuza.",
+    "g": "1859 e anul lui Cuza. Carol vine după abdicarea acestuia, în 1866."
+   },
+   {
+    "id": "h64c-7",
+    "at": "final",
+    "sec": "carol",
+    "t": "num",
+    "q": "Carol I a ajuns în România în 1866, iar România a devenit regat în 1881. Câți ani au trecut între cele două evenimente?",
+    "a": 15,
+    "e": "1881 − 1866 = 15 ani.",
+    "g": {
+     "16": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3747": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-romanii-si-modernitatea",
+    "t": "scris",
+    "q": "<p>Congresul de la Paris a fost în 1856, iar dubla alegere a lui Cuza în 1859. Câți ani au trecut între cele două evenimente?</p>",
+    "a": "3",
+    "tip": "num",
+    "e": "1859 − 1856 = <strong>3 ani</strong>.",
+    "titlu": "de la Paris la dubla alegere",
+    "u": "ani",
+    "ind": "Scazi anul mai vechi din anul mai nou.",
+    "sec": "unirea"
+   }
+  ],
+  "unit": "istorie-6-u4"
+ },
  "shakespeare": {
   "title": "Studiu de caz: William Shakespeare",
   "subject": "Istorie",
@@ -109122,6 +110033,364 @@ window.BANK = {
    }
   ],
   "unit": "istorie-6-u2"
+ },
+ "statele-moderne": {
+  "title": "Statele moderne: revoluție și emancipare națională",
+  "subject": "Istorie",
+  "url": "istorie-6/statele-moderne.html",
+  "q": [
+   {
+    "id": "h64a-m1",
+    "at": "viena",
+    "sec": "viena",
+    "t": "mcq",
+    "q": "Ce a urmărit restaurația, după Congresul de la Viena?",
+    "o": [
+     "să readucă vechile regimuri absolutiste",
+     "să dea fiecărui popor dreptul la propriul stat",
+     "să introducă republici și constituții în toată Europa"
+    ],
+    "a": 0,
+    "e": "Țările conservatoare voiau revenirea la vechile regimuri.",
+    "g": {
+     "1": "Dreptul popoarelor la un stat propriu e ideea mișcărilor naționale, pe care Viena a combătut-o."
+    }
+   },
+   {
+    "id": "h64a-m2",
+    "at": "emancipare",
+    "sec": "emancipare",
+    "t": "tf",
+    "q": "Simón Bolívar a fost cel mai important conducător al luptei de eliberare din America Latină.",
+    "a": true,
+    "e": "Numele lui îl poartă statul Bolivia."
+   },
+   {
+    "id": "h64a-m3",
+    "at": "state",
+    "sec": "state",
+    "t": "mcq",
+    "q": "În jurul cărui regat s-a format Italia?",
+    "o": [
+     "Regatul Prusiei, cel care a unit Germania",
+     "Regatul Piemontului și Sardiniei",
+     "Imperiul Austriac al Habsburgilor"
+    ],
+    "a": 1,
+    "e": "Victor Emanuel al II-lea, Cavour și Garibaldi au condus unificarea.",
+    "g": {
+     "0": "Prusia a unificat Germania, nu Italia.",
+     "2": "Austria stăpânea teritorii italiene și se opunea unificării."
+    }
+   },
+   {
+    "id": "h64a-1",
+    "at": "final",
+    "sec": "viena",
+    "t": "match",
+    "q": "Potrivește ideea cu explicația ei.",
+    "pairs": [
+     [
+      "echilibrul european",
+      "nicio putere să nu domine singură continentul"
+     ],
+     [
+      "legitimitatea dinastică",
+      "tronurile se întorc dinastiilor de dinainte de revoluție"
+     ],
+     [
+      "restaurația",
+      "întoarcerea la vechile regimuri absolutiste"
+     ],
+     [
+      "statu-quo-ul",
+      "starea de fapt privind frontierele"
+     ]
+    ],
+    "e": "Patru termeni ai Congresului de la Viena."
+   },
+   {
+    "id": "h64a-2",
+    "at": "final",
+    "sec": "viena",
+    "t": "mcq",
+    "q": "Cu ce scop au format învingătorii Sfânta Alianță?",
+    "o": [
+     "să apere mișcările naționale ale popoarelor europene",
+     "să promoveze liberalismul politic în toată Europa",
+     "să intervină împotriva mișcărilor revoluționare și naționale",
+     "să împartă America Latină între puterile membre"
+    ],
+    "a": 2,
+    "e": "Alianța voia să păstreze ordinea stabilită la Viena.",
+    "g": {
+     "0": "Alianța le combătea, nu le apăra.",
+     "1": "Liberalii erau chiar printre dușmanii ei."
+    }
+   },
+   {
+    "id": "h64a-3",
+    "at": "final",
+    "sec": "emancipare",
+    "t": "tf",
+    "q": "Belgia s-a desprins de Olanda și a format un stat separat.",
+    "a": true,
+    "e": "Mișcarea din 1830 a dus la un stat belgian separat."
+   },
+   {
+    "id": "h64a-4",
+    "at": "final",
+    "sec": "emancipare",
+    "t": "mcq",
+    "q": "Care stat din America Latină are numele unui conducător al luptei de eliberare?",
+    "o": [
+     "Argentina",
+     "Brazilia",
+     "Mexic",
+     "Bolivia"
+    ],
+    "a": 3,
+    "e": "Bolivia vine de la Simón Bolívar.",
+    "g": {
+     "0": "Argentina și-a proclamat independența în 1816, dar numele nu vine de la un conducător."
+    }
+   },
+   {
+    "id": "h64a-5",
+    "at": "final",
+    "sec": "state",
+    "t": "fill",
+    "q": "Germania s-a unificat în jurul ___, în anul ___, iar Italia în jurul Piemontului și Sardiniei.",
+    "a": [
+     "Prusiei",
+     "1871"
+    ],
+    "o": [
+     "Prusiei",
+     "1871",
+     "Austriei",
+     "1859"
+    ],
+    "e": "Prusia a condus unificarea Germaniei în 1871; 1859 e anul Unirii Principatelor."
+   },
+   {
+    "id": "h64a-6",
+    "at": "final",
+    "sec": "state",
+    "t": "tf",
+    "q": "Imperiul Otoman era un stat național, format dintr-un singur popor.",
+    "a": false,
+    "e": "Fals: Imperiul Otoman era un stat multinațional, ca Austro-Ungaria și Rusia.",
+    "g": "Un imperiu cu multe popoare nu e stat național, chiar dacă are un singur conducător."
+   },
+   {
+    "id": "h64a-7",
+    "at": "final",
+    "sec": "viena",
+    "t": "num",
+    "q": "Congresul de la Viena s-a încheiat în 1815, iar Italia a fost proclamată regat în 1861. Câți ani au trecut între cele două evenimente?",
+    "a": 46,
+    "e": "1861 − 1815 = 46 de ani.",
+    "g": {
+     "47": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3676": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-statele-moderne",
+    "t": "scris",
+    "q": "<p>Primăvara popoarelor a fost în 1848, iar Germania s-a unificat în 1871. Câți ani au trecut între cele două evenimente?</p>",
+    "a": "23",
+    "tip": "num",
+    "e": "1871 − 1848 = <strong>23 de ani</strong>.",
+    "titlu": "de la Viena la unificarea Germaniei",
+    "u": "ani",
+    "ind": "Scazi anul mai vechi din anul mai nou.",
+    "sec": "viena"
+   }
+  ],
+  "unit": "istorie-6-u4"
+ },
+ "unificarea-germaniei": {
+  "title": "Formarea statelor naționale: Germania",
+  "subject": "Istorie",
+  "url": "istorie-6/unificarea-germaniei.html",
+  "q": [
+   {
+    "id": "h64d-m1",
+    "at": "bismarck",
+    "sec": "bismarck",
+    "t": "mcq",
+    "q": "Ce funcție avea Otto von Bismarck în Prusia, din 1862?",
+    "o": [
+     "regele Prusiei",
+     "cancelar",
+     "comandantul armatei prusace"
+    ],
+    "a": 1,
+    "e": "Wilhelm I era regele; Bismarck, cancelar.",
+    "g": {
+     "0": "Regele Prusiei era Wilhelm I.",
+     "2": "Bismarck conducea politica, nu armata."
+    }
+   },
+   {
+    "id": "h64d-m2",
+    "at": "razboiul",
+    "sec": "razboiul",
+    "t": "tf",
+    "q": "La Sedan, împăratul francez Napoleon al III-lea a fost luat prizonier.",
+    "a": true,
+    "e": "Capitularea de la Sedan a dus la proclamarea republicii la Paris."
+   },
+   {
+    "id": "h64d-m3",
+    "at": "imperiul",
+    "sec": "imperiul",
+    "t": "mcq",
+    "q": "Unde a fost proclamat Imperiul German, în 1871?",
+    "o": [
+     "la Berlin, în palatul regal al Prusiei",
+     "la Frankfurt, în sediul vechiului parlament",
+     "la Versailles, în Sala Oglinzilor"
+    ],
+    "a": 2,
+    "e": "Locul a fost ales ca să o umilească pe Franța.",
+    "g": {
+     "0": "Berlinul era capitala Prusiei, dar ceremonia a avut loc în Franța.",
+     "1": "Frankfurtul e legat de parlamentul din 1848."
+    }
+   },
+   {
+    "id": "h64d-1",
+    "at": "final",
+    "sec": "bismarck",
+    "t": "match",
+    "q": "Potrivește războiul cu urmarea lui.",
+    "pairs": [
+     [
+      "războiul cu Danemarca (1864)",
+      "anexarea ducatelor Schleswig și Holstein"
+     ],
+     [
+      "războiul cu Austria (1866)",
+      "Confederația Germană de Nord"
+     ],
+     [
+      "războiul cu Franța (1870–1871)",
+      "proclamarea Imperiului German"
+     ]
+    ],
+    "e": "Fiecare război a apropiat Germania de unire."
+   },
+   {
+    "id": "h64d-2",
+    "at": "final",
+    "sec": "bismarck",
+    "t": "mcq",
+    "q": "Ce expresie a folosit Bismarck pentru a propune unificarea statului, în 1862?",
+    "o": [
+     "libertate, egalitate, fraternitate",
+     "prin fier și sânge",
+     "la legi noi, oameni noi",
+     "pace și dreptate pentru toți"
+    ],
+    "a": 1,
+    "e": "Unitatea Germaniei nu se obține prin discursuri, ci prin luptă.",
+    "g": {
+     "0": "Aceasta e deviza Revoluției franceze.",
+     "2": "Fraza a fost rostită de Kogălniceanu, în 1859."
+    }
+   },
+   {
+    "id": "h64d-3",
+    "at": "final",
+    "sec": "imperiul",
+    "t": "tf",
+    "q": "Franța a pierdut Alsacia și Lorena în urma războiului franco-prusac.",
+    "a": true,
+    "e": "Provinciile au fost anexate de noul Imperiu German."
+   },
+   {
+    "id": "h64d-4",
+    "at": "final",
+    "sec": "razboiul",
+    "t": "mcq",
+    "q": "Ce s-a întâmplat la Paris după capitularea de la Sedan?",
+    "o": [
+     "a fost proclamată republica",
+     "Napoleon al III-lea a fost încoronat împărat",
+     "a fost proclamat Imperiul German",
+     "a fost restaurată dinastia de Bourbon"
+    ],
+    "a": 0,
+    "e": "La 4 septembrie 1870 s-a proclamat republica.",
+    "g": {
+     "2": "Imperiul German a fost proclamat la Versailles, în ianuarie 1871."
+    }
+   },
+   {
+    "id": "h64d-5",
+    "at": "final",
+    "sec": "imperiul",
+    "t": "fill",
+    "q": "Imperiul German a fost proclamat la ___, în ___ , în anul ___.",
+    "a": [
+     "Versailles",
+     "Sala Oglinzilor",
+     "1871"
+    ],
+    "o": [
+     "Versailles",
+     "Sala Oglinzilor",
+     "1871",
+     "Berlin",
+     "Sala Tronului",
+     "1870"
+    ],
+    "e": "18 ianuarie 1871, la Versailles."
+   },
+   {
+    "id": "h64d-6",
+    "at": "final",
+    "sec": "razboiul",
+    "t": "tf",
+    "q": "Franța a declarat război Prusiei la 9 iulie 1870, după cum scrie manualul.",
+    "a": false,
+    "e": "Fals: Franța a declarat război la 19 iulie 1870; Sedan e din 1–2 septembrie.",
+    "g": "Manualul are o greșeală de tipar: data e 19 iulie, nu 9."
+   },
+   {
+    "id": "h64d-7",
+    "at": "final",
+    "sec": "bismarck",
+    "t": "num",
+    "q": "Războiul cu Austria a fost în 1866, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut între cele două evenimente?",
+    "a": 5,
+    "e": "1871 − 1866 = 5 ani.",
+    "g": {
+     "6": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3737": "Ai adunat anii în loc să scazi."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-unificarea-germaniei",
+    "t": "scris",
+    "q": "<p>Bismarck a devenit cancelar în 1862, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut?</p>",
+    "a": "9",
+    "tip": "num",
+    "e": "1871 − 1862 = <strong>9 ani</strong>.",
+    "titlu": "de la numirea lui Bismarck la proclamarea imperiului",
+    "u": "ani",
+    "ind": "Scazi anul mai vechi din anul mai nou.",
+    "sec": "bismarck"
+   }
+  ],
+  "unit": "istorie-6-u4"
  },
  "al-doilea-razboi": {
   "title": "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace",
@@ -152223,4 +153492,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 6, unitatea 1: Călători și călătorii – Europa și Lumea Nouă", "url": "istorie-6/teste-u1.html", "n": 10}, {"title": "Istorie 6, unitatea 2: Geneza spiritului modern", "url": "istorie-6/teste-u2.html", "n": 10}, {"title": "Istorie 6, unitatea 3: Spre o nouă societate", "url": "istorie-6/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 6, unitatea 1: Călători și călătorii – Europa și Lumea Nouă", "url": "istorie-6/teste-u1.html", "n": 10}, {"title": "Istorie 6, unitatea 2: Geneza spiritului modern", "url": "istorie-6/teste-u2.html", "n": 10}, {"title": "Istorie 6, unitatea 3: Spre o nouă societate", "url": "istorie-6/teste-u3.html", "n": 10}, {"title": "Istorie 6, unitatea 4: Secolul naționalităților", "url": "istorie-6/teste-u4.html", "n": 10}, {"title": "Istorie 6, unitatea 5: Recapitulare finală și evaluare finală", "url": "istorie-6/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

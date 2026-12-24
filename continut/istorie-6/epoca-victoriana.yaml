@@ -1,0 +1,132 @@
+slug: epoca-victoriana
+titlu: "Epoca victoriană. La Belle Époque"
+eticheta: "Istorie · Unitatea 4 · Lecția 5 din 5"
+intrebare: "Cum ar fi arătat o zi din viața ta în anul 1900?"
+intro: "Strada se luminează seara, la telefon vorbește cineva dintr-un alt oraș, iar primele mașini fac zgomot printre trăsuri. Epoca de dinaintea Primului Război Mondial a schimbat felul în care trăiau oamenii. Afli cine au fost inventatorii, ce se purta și de ce epoca a rămas „frumoasă”."
+durata: cam 30 de minute
+descriere: "Epoca victoriană (1837–1901) și La Belle Époque (1871–1914): a doua revoluție industrială, invenții, Turnul Eiffel, Pasteur, Marconi, Edison, frații Lumière și viața de zi cu zi, pentru clasa a VI-a."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un bec aprins, un telefon și vârful unui turn din fier, deasupra unei străzi cu felinare">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M90 120 Q90 70 125 70 Q160 70 160 120 Q160 140 145 150 V170 H105 V150 Q90 140 90 120 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M215 150 Q225 120 255 125 Q285 120 295 150"/>
+  <path d="M310 250 L335 90 L360 250 M318 200 H352 M324 160 H346"/>
+  <path d="M40 255 H370 M60 255 V215 M60 215 H72 M190 255 V215 M190 215 H202"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Ce invenție a fost arătată publicului plătitor, la Paris, pe 28 decembrie 1895, pe o pânză întinsă într-un subsol?"
+  variante: "a) telefonul · b) becul electric · c) cinematograful"
+  raspuns: |
+    **c) cinematograful.** Frații Lumière au proiectat primul film pentru public pe o pânză întinsă în subsolul unui local, iar spectatorii au rămas încremeniți pe scaune. Telefonul (Bell) e din 1876, iar becul (Edison) din anii 1870.
+laborator_start: "nu"
+sectiuni:
+- id: victoria
+  titlu: "Epoca victoriană"
+  toc: Victoria
+  md: |
+    În secolul al XIX-lea, **Marea Britanie** a fost cea mai mare putere economică a lumii, datorită resurselor umane și materiale și **revoluției industriale**. Fabricile ei au făcut din ea „**atelierul lumii**”.
+
+    **Epoca victoriană** coincide cu domnia **reginei Victoria** (**1837–1901**). A fost o perioadă de progres economic, social și cultural, iar modelul britanic de organizare a fost exportat în toată lumea. Mentalitățile și moda s-au schimbat:
+
+    :::cards
+    **Moda feminină** crinoline, corsete (purtate ca să îngusteze talia, uneori cu leșinuri), cizme cu toc, evantaie.
+    **Moda masculină** costum, redingotă, jiletcă în culori sobre, joben înalt, ceas de buzunar, mănuși de piele, monoclu.
+    **Literatura** romanul gotic: *Dracula* de Bram Stoker, apoi Charles Dickens, surorile Brontë, Oscar Wilde.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cât a domnit regina Victoria
+    **Cerința:** Regina Victoria a domnit din 1837 până în 1901. Câți ani a durat domnia ei?
+    - Anul de sfârșit: 1901.
+    - Anul de început: 1837.
+    - Scazi: 1901 − 1837 = 64.
+    - Răspuns: 64 de ani.
+    :::
+
+    :::randul Rândul tău: durata La Belle Époque
+    La Belle Époque a durat din 1871 până la începutul Primului Război Mondial, în 1914. Câți ani a durat?
+    raspuns: 43 | ani
+    indiciu: Scazi anul mai vechi din anul mai nou.
+    rezolvare: 1914 − 1871 = **43 de ani**.
+    :::
+
+    :::ro
+    **Regina Victoria și România:** Regina **Maria** a României (soția regelui Ferdinand) era **nepoata reginei Victoria**: tatăl ei, Alfred, era fiul reginei. Casa Regală a României e legată astfel de familia regală britanică.
+    :::
+- id: inventii
+  titlu: "A doua revoluție industrială"
+  toc: Invenții
+  md: |
+    **A doua revoluție industrială** a avut loc în a doua jumătate a secolului al XIX-lea, odată cu folosirea unor noi surse de energie: **petrolul, gazele naturale** și **electricitatea**. Invențiile au schimbat viața de zi cu zi:
+
+    :::cards
+    **Telegraful fără fir** Guglielmo **Marconi**.
+    **Telefonul** Alexander Graham **Bell**.
+    **Becul electric** Thomas **Edison**.
+    **Automobilul** **Daimler** și **Benz**.
+    **Avionul** frații **Wright**.
+    **Cinematograful** frații **Lumière**.
+    :::
+
+    Prima proiecție de cinema a fost pe **28 decembrie 1895**, la Paris, într-un salon din subsolul unui local numit Grand Café. Pe pânza întinsă s-a văzut o piață din Lyon, iar spectatorii au văzut atelajele și trecătorii mișcându-se. Primul film arăta ieșirea muncitorilor din uzina lor din Monplaisir.
+
+    :::test
+    **Manualul scrie** că motorul cu reacție a fost invenția lui Henri Coandă și că Tesla a descoperit curentul alternativ, iar Edison pe cel continuu. Pentru test, scrie ce cere manualul.
+    ---
+    **Ce știu istoricii azi:** Henri Coandă a construit în 1910 un avion cu elice în care un motor cu piston antrenează o turbină. Dacă a fost un „avion cu reacție” e discutat de istorici. Iar în „războiul curenților” au fost implicați și alții (de exemplu George Westinghouse, care a sprijinit curentul alternativ al lui Tesla).
+    :::
+
+    [[lab carduri]]
+- id: belle
+  titlu: "La Belle Époque (1871–1914)"
+  toc: Belle Époque
+  md: |
+    Timpul dintre **1871** și începutul Primului Război Mondial (**1914**) pare celor care l-au trăit o „**epocă frumoasă**”, **La Belle Époque**, mai ales în comparație cu războiul care a urmat. Europa a fost ultima dată principala forță economică și politică a lumii.
+
+    :::cards
+    **Medicină** **Louis Pasteur**: vaccinul antirabic și pasteurizarea; **Wilhelm Röntgen**: razele X (radiografii). Speranța de viață crește.
+    **Orașe** parcuri, iluminat public, confort. **Turnul Eiffel** din Paris, ridicat în 1887–1889.
+    **Paris** „Orașul luminilor”: artiști din toată lumea vin aici, în Montmartre, în Cartierul Latin, la Operă.
+    :::
+
+    :::curios Pentru curioși: Nobel și dinamita
+    **Alfred Nobel**, inventatorul dinamitei, a lăsat prin testament o sumă mare de bani pentru premii acordate artiștilor și savanților. **Premiile Nobel** se acordă din 1901.
+    :::
+pe_scurt:
+- "**Regina Victoria** a domnit între **1837** și **1901**; Marea Britanie era **atelierul lumii**."
+- "**A doua revoluție industrială**: **petrolul**, **gazele naturale**, **electricitatea**."
+- "**Marconi** (telegraful fără fir), **Bell** (telefonul), **Edison** (becul), **Daimler** și **Benz** (automobilul), **frații Lumière** (cinematograful, 1895)."
+- "**Pasteur**: vaccinul antirabic, pasteurizarea; **Röntgen**: razele X; **Turnul Eiffel** (1887–1889)."
+- "**La Belle Époque**: timpul dintre **1871** și **1914**."
+greseli:
+- ["Telefonul a fost inventat de Edison.", "Telefonul e invenția lui Bell; Edison a inventat becul electric."]
+- ["La Belle Époque a început în 1837.", "La Belle Époque e perioada 1871–1914; 1837 e începutul domniei reginei Victoria."]
+- ["Cinematograful a fost inventat de frații Wright.", "Cinematograful e invenția fraților Lumière; frații Wright au inventat avionul."]
+glosar:
+- [epoca victoriană, "perioada domniei reginei Victoria (1837–1901)"]
+- [La Belle Époque, "perioada 1871–1914, „epoca frumoasă” dinainte de Primul Război Mondial"]
+- [a doua revoluție industrială, "etapa din a doua jumătate a secolului al XIX-lea, cu petrol, gaze și electricitate"]
+- [redingotă, "sacou lung, purtat la ceremonii"]
+- [jiletcă, "vestă"]
+- [crinolină, "fustă largă, ținută cu cercuri, purtată de doamnele din înalta societate"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 4, lecția „Epoca victoriană. La Belle Époque”."
+- "[Victorian era](https://en.wikipedia.org/wiki/Victorian_era) (Wikipedia): 1837–1901."
+- "[Belle Époque](https://en.wikipedia.org/wiki/Belle_%C3%89poque) (Wikipedia): 1871–1914."
+- "[Lumière brothers](https://en.wikipedia.org/wiki/Lumi%C3%A8re_brothers) (Wikipedia): 28 decembrie 1895, Grand Café."
+- "[Marie of Edinburgh](https://en.wikipedia.org/wiki/Marie_of_Romania) (Wikipedia): Maria a României, nepoata reginei Victoria."
+- "[Henri Coandă](https://en.wikipedia.org/wiki/Henri_Coand%C4%83) (Wikipedia): avionul din 1910 și discuția despre „reacție”."
+linkuri_subsol:
+- [unificarea-germaniei.html, "Lecția anterioară: Unificarea Germaniei"]
+- [recapitulare-u4-6.html, "Recapitulare: Secolul naționalităților"]
+intrebari:
+- {id: "h64e-m1", at: "victoria", sec: "victoria", t: "mcq", q: "Între ce ani a domnit regina Victoria?", o: ["1837–1901", "1815–1848", "1871–1914"], a: 0, e: "Epoca victoriană a durat 64 de ani.", g: {2: "1871–1914 e perioada La Belle Époque."}}
+- {id: "h64e-m2", at: inventii, sec: inventii, t: tf, q: "Telefonul a fost inventat de Alexander Graham Bell.", a: true, e: "Invenție a celei de-a doua revoluții industriale."}
+- {id: "h64e-m3", at: "belle", sec: "belle", t: "mcq", q: "Ce descoperire îi aparține lui Louis Pasteur?", o: ["vaccinul antirabic", "razele X", "telegraful fără fir"], a: 0, e: "A realizat și pasteurizarea alimentelor.", g: {1: "Razele X au fost descoperite de Röntgen.", 2: "Telegraful fără fir e invenția lui Marconi."}}
+- {id: "h64e-1", at: final, sec: inventii, t: match, q: "Potrivește personalitatea cu invenția ei.", pairs: [["Alexander Graham Bell", "telefonul"], ["Guglielmo Marconi", "telegraful fără fir"], ["Thomas Edison", "becul electric"], ["frații Lumière", "cinematograful"]], e: "Invenții ale celei de-a doua revoluții industriale."}
+- {id: "h64e-2", at: "final", sec: "inventii", t: "mcq", q: "Care erau noile surse de energie ale celei de-a doua revoluții industriale?", o: ["cărbunele și forța aburului, ca la prima revoluție", "petrolul, gazele naturale și electricitatea", "forța apei și a vântului, din vechile mori", "lemnul și turba, folosite la încălzire"], a: 1, e: "Cărbunele și aburul țin de prima revoluție industrială.", g: {0: "Cărbunele și aburul au fost sursele primei revoluții industriale."}}
+- {id: "h64e-3", at: final, sec: belle, t: tf, q: "La Belle Époque e perioada cuprinsă între 1871 și 1914.", a: true, e: "Se încheie la începutul Primului Război Mondial."}
+- {id: "h64e-4", at: "final", sec: "belle", t: "mcq", q: "Care dintre acestea este un simbol al Parisului, construit între 1887 și 1889?", o: ["Palatul de la Versailles", "Podul de la Cernavodă", "Opera Garnier", "Turnul Eiffel"], a: 3, e: "Turnul Eiffel, ridicat la sfârșitul secolului al XIX-lea.", g: {0: "Versailles e palatul regilor Franței, mult mai vechi."}}
+- {id: "h64e-5", at: final, sec: victoria, t: fill, q: "Epoca ___ coincide cu domnia reginei ___, între 1837 și 1901.", a: ["victoriană", "Victoria"], o: ["victoriană", "Victoria", "napoleoniană", "Elisabeta"], e: "Epoca victoriană: 1837–1901."}
+- {id: "h64e-6", at: final, sec: inventii, t: tf, q: "Cinematograful a fost inventat de frații Wright.", a: false, e: "Fals: cinematograful e invenția fraților Lumière; frații Wright au inventat avionul.", g: "Wright sunt legați de zbor. Cinematograful vine de la Lumière."}
+- {id: "h64e-7", at: final, sec: belle, t: num, q: "Premiile Nobel se acordă din 1901. Câți ani au trecut între începutul La Belle Époque (1871) și primele premii Nobel?", a: 30, e: "1901 − 1871 = 30 de ani.", g: {31: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3772: "Ai adunat anii în loc să scazi."}}

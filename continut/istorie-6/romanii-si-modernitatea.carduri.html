@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: Românii și modernitatea</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="cp"><b>Congresul de la Paris</b><span class="hj">1856</span></button><button type="button" class="chip" data-k="ad"><b>Adunările ad-hoc</b><span class="hj">1857</span></button><button type="button" class="chip" data-k="cv"><b>Convenția de la Paris</b><span class="hj">1858</span></button><button type="button" class="chip" data-k="du"><b>Dubla alegere</b><span class="hj">1859</span></button><button type="button" class="chip" data-k="lr"><b>Legea rurală</b><span class="hj">1864</span></button><button type="button" class="chip" data-k="cc"><b>Codul civil</b><span class="hj">1864</span></button><button type="button" class="chip" data-k="c1"><b>Carol I</b><span class="hj">1866</span></button><button type="button" class="chip" data-k="co"><b>Constituția</b><span class="hj">1866</span></button><button type="button" class="chip" data-k="in"><b>Independența</b><span class="hj">1877</span></button><button type="button" class="chip" data-k="tb"><b>Tratatul de la Berlin</b><span class="hj">1878</span></button><button type="button" class="chip" data-k="re"><b>Regatul</b><span class="hj">1881</span></button><button type="button" class="chip" data-k="pc"><b>Podul de la Cernavodă</b><span class="hj">Carol I</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din 1856–1895.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"cp": ["Congresul de la Paris", "Protectoratul rusesc înlocuit cu garanția colectivă a marilor puteri."], "ad": ["Adunările ad-hoc", "Au cerut unirea și un prinț străin."], "cv": ["Convenția de la Paris", "Organizarea viitoare a Principatelor."], "du": ["Dubla alegere", "Cuza ales în ambele Principate, la 5 și 24 ianuarie."], "lr": ["Legea rurală", "Țăranii devin proprietari; claca e interzisă."], "cc": ["Codul civil", "Cod de legi inspirat de legislația franceză."], "c1": ["Carol I", "Prinț prusac, sosit la București la 10 mai."], "co": ["Constituția", "Prima constituție românească."], "in": ["Independența", "Proclamată în războiul ruso-otoman."], "tb": ["Tratatul de la Berlin", "Recunoaște independența și unirea cu Dobrogea."], "re": ["Regatul", "România e proclamată regat."], "pc": ["Podul de la Cernavodă", "Leagă București de Constanța."]}, Q0 = [{"p": "Atinge evenimentul din <b>1859</b>.", "k": ["du"], "e": "Dubla alegere a lui Cuza."}, {"p": "Atinge reforma prin care țăranii au devenit proprietari.", "k": ["lr"], "e": "Legea rurală, 1864."}, {"p": "Atinge prințul care a sosit în 1866.", "k": ["c1"], "e": "Carol I."}, {"p": "Atinge tratatul care a recunoscut independența.", "k": ["tb"], "e": "Tratatul de la Berlin, 1878."}, {"p": "Atinge anul în care România a devenit <b>regat</b>.", "k": ["re"], "e": "1881."}, {"p": "Atinge <b>două</b> evenimente petrecute în 1864.", "k": ["lr", "cc"], "e": "Legea rurală și Codul civil."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

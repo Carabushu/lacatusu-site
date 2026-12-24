@@ -1,0 +1,130 @@
+slug: primavara-popoarelor
+titlu: "Primăvara popoarelor: revoluțiile de la 1848"
+eticheta: "Istorie · Unitatea 4 · Lecția 2 din 5"
+intrebare: "De ce au izbucnit în câteva luni revoluții în aproape toată Europa?"
+intro: "În 1848, vestea unei revoluții la Paris a mers mai repede decât trenurile. Orașe întregi s-au ridicat, iar tineri din Iași, Blaj și București au cerut aceleași lucruri ca parizienii. Afli ce voiau, cine a învins și ce a rămas după ei."
+durata: cam 25 de minute
+descriere: "Primăvara popoarelor, revoluțiile din 1848 în Franța, statele italiene și germane, Imperiul Habsburgic și Țările Române, cu liderii pașoptiști, pentru clasa a VI-a."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un steag pe o baricadă de lemn, cu trei orașe în depărtare">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M60 250 L90 190 H310 L340 250 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M200 190 V80 M200 85 H270 L255 110 L270 135 H200"/>
+  <path d="M40 150 V120 H70 V150 M330 150 V110 H365 V150 M150 150 V130 H180 V150"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Ce a făcut regele Prusiei când Parlamentul de la Frankfurt i-a oferit coroana unei Germanii unite?"
+  variante: "a) a primit-o cu bucurie · b) a trimis armata împotriva parlamentului · c) a refuzat-o"
+  raspuns: |
+    **c)** Regele a refuzat coroana oferită de un parlament ales. Nu voia o coroană primită de la popor, ci una dată de alți suverani. Germania s-a unit mai târziu, dar prin altă cale.
+laborator_start: "nu"
+sectiuni:
+- id: europa
+  titlu: "Revoluțiile din Europa"
+  toc: Europa
+  md: |
+    Anul **1848** a adus mișcări revoluționare în aproape toate țările europene. Cauzele au fost generale (dorința de libertate și drepturi politice) și specifice fiecărei țări, de aceea revoluțiile au avut evoluții diferite. În amintirea lor, anul 1848 se numește **Primăvara popoarelor**.
+
+    :::cards
+    **Franța** revoluția a izbucnit la **Paris** și a înlăturat monarhia. S-a proclamat republica, iar **Napoleon al III-lea** a fost ales președinte.
+    **Statele italiene** revoluționarii, în frunte cu **Garibaldi** și **Mazzini**, voiau unificarea Italiei. La începutul lui 1849, trupele austriece au înfrânt revoluțiile din toate statele italiene.
+    **Statele germane** centre la **Frankfurt** și **Berlin**, cu adunări reprezentative. Parlamentul de la Frankfurt a oferit coroana Germaniei unite regelui Prusiei, care a refuzat.
+    **Imperiul Habsburgic** revoluția a pornit de la **Viena** și s-a extins la **Praga**, **Buda**, **Pesta** și **Blaj**. Autoritățile au promis drepturi și au folosit tactica „**divide et impera**”, apoi trupele austriece, ajutate de cele rusești, au înfrânt revoluția în fiecare provincie.
+    :::
+
+    :::rezolvat Exemplu rezolvat: de la Bastilia la Primăvara popoarelor
+    **Cerința:** Bastilia a căzut în 1789, iar revoluțiile din Europa au izbucnit în 1848. Câți ani au trecut?
+    - Anul mai nou: 1848.
+    - Anul mai vechi: 1789.
+    - Scazi: 1848 − 1789 = 59.
+    - Răspuns: 59 de ani.
+    :::
+
+    :::randul Rândul tău: de la Belgia la Primăvara popoarelor
+    Belgia s-a desprins de Olanda în 1830, iar Primăvara popoarelor a fost în 1848. Câți ani au trecut între cele două evenimente?
+    raspuns: 18 | ani
+    indiciu: Scazi anul mai vechi din anul mai nou.
+    rezolvare: 1848 − 1830 = **18 ani**.
+    :::
+
+    :::test
+    **Manualul scrie** că revoluționarii din statele italiene erau conduși de Garibaldi și Mazzini. Pentru test, scrie ce cere manualul.
+    ---
+    **Ce știu istoricii azi:** cei doi au fost figurile mișcării italiene (Mazzini, gânditorul republican, și Garibaldi, comandantul voluntarilor). În manual, tabloul „Libertatea conducând poporul” de Delacroix stă lângă 1848, dar pictura înfățișează Revoluția din **iulie 1830** din Franța.
+    :::
+- id: romani
+  titlu: "Revoluția pașoptistă în spațiul românesc"
+  toc: Pașoptiștii
+  md: |
+    „Primăvara popoarelor” a adus mișcări revoluționare și în **spațiul românesc**. Centrele principale au fost **Iași, Islaz, București, Blaj** și **Cernăuți**. În adunări populare s-au cerut reforme sociale, politice și naționale, scrise în **petiții** de tineri intelectuali, fii de boieri, care studiaseră la **Paris** și **Viena**.
+
+    Unii dintre ei erau membri ai societății secrete **Frăția**, organizată după model francez. Printre personalitățile pașoptiste sunt **Nicolae Bălcescu, Ion Ghica, Mihail Kogălniceanu, Andrei Șaguna** și **Avram Iancu**. Ei și-au propus idealuri **politice, naționale și sociale**. În Țara Românească și în Moldova, revoluționarii cereau **unirea românilor**.
+
+    Revoluțiile au fost înfrânte, iar liderii au fugit în exil. Acolo au făcut cunoscută în Europa cauza românilor.
+
+    :::cards
+    **Islaz** (Țara Românească) loc în care s-a citit programul revoluției.
+    **Iași** (Moldova) centrul mișcării din Moldova, unde s-au redactat petiții.
+    **Blaj** (Transilvania) loc al marii adunări a românilor de aici.
+    **Frăția** societate secretă a tinerilor revoluționari, după model francez.
+    :::
+
+    :::test
+    **Manualul scrie** că toate aceste personalități au fost lideri ai societății Frăția. Pentru test, folosește ce cere manualul.
+    ---
+    **Ce știu istoricii azi:** Frăția a fost societatea secretă a revoluționarilor din Țara Românească (Bălcescu, Ghica, frații Golești ș.a.). **Andrei Șaguna** (mitropolitul ortodox) și **Avram Iancu** au fost lideri ai românilor din **Transilvania**.
+    :::
+- id: urmari
+  titlu: "Ce a rămas după 1848"
+  toc: Urmările
+  md: |
+    O **revoluție** e o schimbare rapidă și puternică a puterii într-un stat, cerută de mase de oameni, cu mișcări de stradă, steaguri și simboluri naționale. Revoluțiile din 1848 par înfrânte, dar au avut urmări:
+
+    - În Europa Centrală, **țăranii au fost eliberați** din obligațiile față de proprietarii de pământ, o urmare socială majoră.
+    - Ideile naționale au rămas vii. Revoluția a pregătit **Risorgimento** (mișcarea italiană, 1859–1861), **Imperiul German** din 1871 și mișcările naționale ale croaților, sârbilor, românilor și cehilor.
+    - În spațiul românesc, revoluționarii și-au continuat lupta pentru **Unirea Principatelor**.
+
+    Un **simbol național** (steag, imn sau culori) face văzută ideea de națiune. La 1848, steagurile tricolore au apărut la baricade și la adunări.
+
+    :::curios Pentru curioși: steagul roșu respins
+    La Paris, pe 25 februarie 1848, poetul și politicianul **Alphonse de Lamartine** a respins în fața Primăriei steagul roșu cerut de o parte a mulțimii. Steagul tricolor a rămas simbolul Franței.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**1848**, **Primăvara popoarelor**: revoluții în aproape toată Europa."
+- "**Franța**: **Paris**, **republica**, **Napoleon al III-lea** președinte; **statele germane**: coroana oferită regelui **Prusiei** a fost refuzată."
+- "**Imperiul Habsburgic**: **Viena**, **Praga**, **Buda**, **Pesta**, **Blaj**; înfrânt de austrieci și ruși."
+- "**Spațiul românesc**: **Iași**, **Islaz**, **București**, **Blaj**; societatea secretă **Frăția**; cerea **unirea**."
+- "Urmări: **eliberarea țăranilor** în Europa Centrală și pregătirea statelor naționale."
+greseli:
+- ["Revoluția de la 1848 din Franța a început la Viena.", "În Franța revoluția a izbucnit la Paris; la Viena a pornit revoluția din Imperiul Habsburgic."]
+- ["Regele Prusiei a primit coroana oferită de Parlamentul de la Frankfurt.", "Regele Prusiei a refuzat coroana oferită de Parlamentul de la Frankfurt."]
+- ["Revoluțiile din 1848 au învins peste tot.", "Revoluțiile au fost înfrânte pe moment, dar ideile lor au rămas."]
+glosar:
+- [Primăvara popoarelor, "numele dat revoluțiilor din 1848 din Europa"]
+- [revoluție, "schimbare rapidă și puternică a puterii într-un stat, cerută de mase de oameni"]
+- [divide et impera, "„împarte și stăpânește”: tactica de a-i dezbina pe cei pe care vrei să-i conduci"]
+- [pașoptist, "participant la revoluția din 1848 (anul 48)"]
+- [Frăția, "societate secretă a tinerilor revoluționari români, organizată după model francez"]
+- [simbol național, "steag, imn sau culori care reprezintă o națiune"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 4, „Studiu de caz: 1848 în Europa”."
+- "[Revolutions of 1848](https://en.wikipedia.org/wiki/Revolutions_of_1848) (Wikipedia): Franța, Italia, statele germane, Imperiul Habsburgic; refuzul regelui Prusiei."
+- "[Wallachian Revolution of 1848](https://en.wikipedia.org/wiki/Wallachian_Revolution_of_1848) (Wikipedia): Islaz, Frăția, Bălcescu."
+- "[Liberty Leading the People](https://en.wikipedia.org/wiki/Liberty_Leading_the_People) (Wikipedia): pictura lui Delacroix înfățișează revoluția din iulie 1830."
+linkuri_subsol:
+- [statele-moderne.html, "Lecția anterioară: Statele moderne"]
+- [romanii-si-modernitatea.html, "Lecția următoare: Românii și modernitatea"]
+intrebari:
+- {id: "h64b-m1", at: "europa", sec: "europa", t: "mcq", q: "Cum se numește, în istorie, anul 1848, cu revoluțiile din aproape toată Europa?", o: ["Secolul Luminilor, epoca ideilor", "Primăvara popoarelor, o serie de revoluții naționale", "Revoluția industrială, cu mașinile noi"], a: 1, e: "Numele vine de la izbucnirea aproape simultană a revoluțiilor.", g: {0: "Secolul Luminilor e al XVIII-lea, cu Iluminismul.", 2: "Revoluția industrială a schimbat producția, nu a fost o mișcare de stradă."}}
+- {id: "h64b-m2", at: romani, sec: romani, t: tf, q: "Frăția a fost o societate secretă organizată după model francez.", a: true, e: "Tinerii revoluționari au copiat modelul societăților secrete franceze."}
+- {id: "h64b-m3", at: "urmari", sec: "urmari", t: "mcq", q: "Care a fost o urmare socială a revoluțiilor de la 1848 în Europa Centrală?", o: ["introducerea sclaviei", "refacerea vechilor privilegii feudale", "eliberarea țăranilor"], a: 2, e: "Țăranii au fost eliberați din obligațiile față de proprietari.", g: {1: "Privilegiile feudale au dispărut treptat, nu s-au refăcut."}}
+- {id: "h64b-1", at: final, sec: europa, t: match, q: "Potrivește mișcarea din 1848 cu locul unde s-a petrecut.", pairs: [["revoluția din Franța", "Paris"], ["parlamentul care a oferit coroana", "Frankfurt"], ["revoluția din Imperiul Habsburgic", "Viena"], ["adunarea românilor din Transilvania", "Blaj"]], e: "Centrele revoluțiilor din 1848, din Franța până în Transilvania."}
+- {id: "h64b-2", at: "final", sec: "europa", t: "mcq", q: "Ce tactică au folosit autoritățile habsburgice ca să câștige timp?", o: ["pactul cu revoluționarii, prin dizolvarea imperiului", "retragerea trupelor din toate provinciile", "divide et impera, cu promisiuni de drepturi"], a: 2, e: "Au promis drepturi popoarelor imperiului, apoi trupele austriece și rusești au înfrânt revoluția.", g: {0: "Imperiul nu s-a dizolvat; revoluția a fost înfrântă cu armata."}}
+- {id: "h64b-3", at: final, sec: europa, t: tf, q: "În Franța, în 1848, a fost înlăturată monarhia și s-a proclamat republica.", a: true, e: "Napoleon al III-lea a fost ales președinte."}
+- {id: "h64b-4", at: "final", sec: "romani", t: "mcq", q: "Care dintre aceste orașe a fost un centru al revoluției pașoptiste românești?", o: ["Varșovia, capitala poloneză", "Islaz, în Țara Românească", "Roma, în statele italiene", "Berlin, capitala Prusiei"], a: 1, e: "Islaz, Iași, București, Blaj și Cernăuți au fost centre revoluționare.", g: {2: "Roma ține de revoluția italiană, nu de cea românească.", 3: "Berlin a fost centru al revoluției din statele germane."}}
+- {id: "h64b-5", at: final, sec: romani, t: fill, q: "Revoluționarii români studiaseră la ___ și la ___, iar în Țara Românească și Moldova cereau ___.", a: ["Paris", "Viena", "unirea"], o: ["Paris", "Viena", "unirea", "Londra", "războiul"], e: "Tinerii cu studii la Paris și Viena cereau unirea românilor."}
+- {id: "h64b-6", at: final, sec: europa, t: tf, q: "Regele Prusiei a primit cu bucurie coroana oferită de Parlamentul de la Frankfurt.", a: false, e: "Fals: regele Prusiei a refuzat coroana oferită de parlamentul de la Frankfurt.", g: "Coroana venea de la un parlament ales, nu de la ceilalți suverani, iar regele nu a vrut-o."}
+- {id: "h64b-7", at: final, sec: urmari, t: num, q: "Primăvara popoarelor a fost în 1848, iar Unirea Principatelor în 1859. Câți ani au trecut între cele două evenimente?", a: 11, e: "1859 − 1848 = 11 ani.", g: {12: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3707: "Ai adunat anii în loc să scazi."}}

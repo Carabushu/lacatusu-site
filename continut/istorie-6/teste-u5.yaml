@@ -1,0 +1,442 @@
+# Testele recapitulative, Istorie VI, Unitatea 5: Recapitulare finală, tot anul. Prefix rh65-.
+unitate: 5
+timp: 30
+nr_teste: 10
+intrebari:
+- id: rh65-a01
+  t: mcq
+  lectie: marile-descoperiri
+  sec: portughezi
+  q: Cine a ajuns pe mare în India, în 1498?
+  o: [Cristofor Columb, Ferdinand Magellan, Hernán Cortés, Vasco da Gama]
+  a: 3
+  e: Una dintre marile descoperiri geografice.
+- id: rh65-a02
+  t: mcq
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: Între ce state a stabilit Tratatul de la Tordesillas sferele de influență?
+  o: [Spania și Anglia, Anglia și Olanda, Spania și Portugalia, Franța și Portugalia]
+  a: 2
+  e: Cele două mari puteri maritime ale vremii.
+- id: rh65-a03
+  t: mcq
+  lectie: marile-descoperiri
+  sec: spanioli
+  q: În ce an a ajuns Cristofor Columb în Bahamas?
+  o: ['1488', '1492', '1498', '1519']
+  a: 1
+  e: Prima sa expediție spre vest.
+- id: rh65-a04
+  t: mcq
+  lectie: lumea-noua
+  sec: cucerire
+  q: Cine i-a cucerit pe azteci, în 1521?
+  o: [Francisco Pizarro, Hernán Cortés, Vasco da Gama, Ferdinand Magellan]
+  a: 1
+  e: Pizarro i-a cucerit pe incași.
+- id: rh65-a05
+  t: mcq
+  lectie: calatorii-evul-mediu
+  sec: instrumente
+  q: Ce instrument de orientare arată direcția nordului?
+  o: [busola, astrolabul, portulanul, caravela]
+  a: 0
+  e: Astrolabul măsoară înălțimea stelelor.
+- id: rh65-a06
+  t: mcq
+  lectie: renasterea
+  sec: florenta
+  q: Ce familie a fost mecena pentru artiștii din Florența?
+  o: [Habsburg, Borgia, Stuart, Medici]
+  a: 3
+  e: Mecenat = protecția dată artelor.
+- id: rh65-a07
+  t: mcq
+  lectie: renasterea
+  sec: umanism
+  q: Ce pune umanismul în centrul atenției?
+  o: [regele, Biserica, omul, hotarele statului]
+  a: 2
+  e: Umanismul a apărut în Italia, la Renaștere.
+- id: rh65-a08
+  t: mcq
+  lectie: leonardo-michelangelo
+  sec: michelangelo
+  q: Ce a pictat Michelangelo pe tavanul Capelei Sixtine?
+  o: [Cina cea de Taină, Mona Lisa, 'scene din Biblie, precum Crearea lui Adam', Omul Vitruvian]
+  a: 2
+  e: Cina cea de Taină și Mona Lisa sunt ale lui Leonardo.
+- id: rh65-a09
+  t: mcq
+  lectie: machiavelli
+  sec: principele
+  q: Care e cea mai importantă operă a lui Machiavelli?
+  o: [Utopia, Principele, Candide, Spiritul legilor]
+  a: 1
+  e: Un fel de „oglindă pentru prinți”.
+- id: rh65-a10
+  t: mcq
+  lectie: bruno-galilei
+  sec: galilei
+  q: Ce instrument a perfecționat Galileo Galilei?
+  o: [telescopul, tiparul, busola, motorul cu abur]
+  a: 0
+  e: A văzut munți pe Lună și lunile lui Jupiter.
+- id: rh65-a11
+  t: mcq
+  lectie: shakespeare
+  sec: opera
+  q: Ce teatru e legat de Shakespeare?
+  o: [Operă, Scala, Teatrul Național, Globe]
+  a: 3
+  e: Globe, din Londra.
+- id: rh65-a12
+  t: mcq
+  lectie: reforma-contrareforma
+  sec: cauze
+  q: Ce au criticat cele 95 de teze ale lui Luther?
+  o: [tipărirea cărților, construirea catedralelor, călătoriile pe mare, vânzarea indulgențelor]
+  a: 3
+  e: Începutul Reformei, în 1517.
+- id: rh65-a13
+  t: mcq
+  lectie: reforma-contrareforma
+  sec: contrareforma
+  q: Cum se numește conciliul prin care Biserica Catolică a reacționat la Reformă?
+  o: [Congresul de la Viena, Conciliul de la Florența, Conciliul de la Trento, Sinodul de la Moscova]
+  a: 2
+  e: Trento, 1545–1563.
+- id: rh65-a14
+  t: mcq
+  lectie: barocul
+  sec: stil
+  q: Care dintre acestea este un pictor baroc?
+  o: [Leonardo da Vinci, Rembrandt, Michelangelo, Brunelleschi]
+  a: 1
+  e: 'Barocul: contrast de lumină și umbră.'
+- id: rh65-a15
+  t: mcq
+  lectie: absolutismul
+  sec: regele
+  q: Cine este autorul formulei „Statul sunt eu!”?
+  o: [Ludovic al XIV-lea, Napoleon Bonaparte, Petru cel Mare, Elisabeta I]
+  a: 0
+  e: Regele Soare, la Versailles.
+- id: rh65-a16
+  t: mcq
+  lectie: soliman
+  sec: apogeu
+  q: Ce bătălie din 1526 a câștigat Soliman Magnificul împotriva Ungariei?
+  o: [Mohács, Waterloo, Austerlitz, Yorktown]
+  a: 0
+  e: Mohács, 1526.
+- id: rh65-a17
+  t: mcq
+  lectie: petru-cel-mare
+  sec: petersburg
+  q: Ce oraș a întemeiat Petru I cel Mare, în 1703, pe Neva?
+  o: [Moscova, Kiev, Varșovia, Sankt Petersburg]
+  a: 3
+  e: A oferit Rusiei ieșire la Marea Baltică.
+- id: rh65-a18
+  t: mcq
+  lectie: revolutia-glorioasa
+  sec: glorioasa
+  q: Ce formă de guvernământ a apărut în Anglia după 1689?
+  o: [monarhia absolută, republica federală, monarhia constituțională, dictatura militară]
+  a: 2
+  e: Regele guvernează respectând legea.
+- id: rh65-a19
+  t: mcq
+  lectie: iluminismul
+  sec: ganditori
+  q: Cine a scris Despre contractul social?
+  o: [Montesquieu, Jean-Jacques Rousseau, Voltaire, John Locke]
+  a: 1
+  e: 'Montesquieu: separarea puterilor; Voltaire: toleranța.'
+- id: rh65-a20
+  t: mcq
+  lectie: constituirea-sua
+  sec: independenta
+  q: Cine a redactat Declarația de Independență a SUA?
+  o: [George Washington, Thomas Jefferson, Benjamin Franklin, John Locke]
+  a: 1
+  e: Adoptată la 4 iulie 1776.
+- id: rh65-a21
+  t: mcq
+  lectie: revolutia-franceza
+  sec: revolutia
+  q: Ce eveniment a început Revoluția franceză, la 14 iulie 1789?
+  o: [căderea Bastiliei, executarea regelui, încoronarea lui Napoleon, proclamarea republicii]
+  a: 0
+  e: Bastilia, închisoarea regală.
+- id: rh65-a22
+  t: mcq
+  lectie: declaratia-drepturilor-omului
+  sec: femei
+  q: Cine a scris, în 1791, Declarația drepturilor femeii?
+  o: [Maria Antoaneta, Marie Curie, regina Victoria, Olympe de Gouges]
+  a: 3
+  e: Femeile fuseseră excluse din Declarația din 1789.
+- id: rh65-a23
+  t: mcq
+  lectie: napoleon
+  sec: razboaie
+  q: Unde a fost înfrânt definitiv Napoleon, în 1815?
+  o: [la Austerlitz, la Leipzig, la Waterloo, la Trafalgar]
+  a: 2
+  e: Waterloo, de o alianță condusă de Anglia.
+- id: rh65-a24
+  t: mcq
+  lectie: revolutia-industriala
+  sec: energie
+  q: Ce a stat la baza primei revoluții industriale?
+  o: [electricitatea, petrolul, motorul cu abur, motorul cu reacție]
+  a: 2
+  e: James Watt l-a perfecționat.
+- id: rh65-a25
+  t: mcq
+  lectie: opinia-publica
+  sec: locuri
+  q: Unde se formau ideile și opinia publică în secolul al XVIII-lea?
+  o: [numai în palatele regale, în cafenele și saloane de lectură, numai în mănăstiri, în fabricile de oțel]
+  a: 1
+  e: Presa a fost numită a patra putere în stat.
+- id: rh65-a26
+  t: mcq
+  lectie: statele-moderne
+  sec: viena
+  q: Ce principiu a stat la baza hărții trasate la Viena în 1815?
+  o: [echilibrul european, dreptul popoarelor la un stat propriu, separarea puterilor, egalitatea în fața legii]
+  a: 0
+  e: Alături de legitimitatea dinastică.
+- id: rh65-a27
+  t: mcq
+  lectie: primavara-popoarelor
+  sec: europa
+  q: Ce a făcut regele Prusiei cu coroana oferită de Parlamentul de la Frankfurt?
+  o: [a primit-o, a vândut-o, a oferit-o Austriei, a refuzat-o]
+  a: 3
+  e: Germania s-a unit mai târziu, prin războaie.
+- id: rh65-a28
+  t: mcq
+  lectie: romanii-si-modernitatea
+  sec: unirea
+  q: În ce an a fost dubla alegere a lui Cuza?
+  o: ['1848', '1866', '1877', '1859']
+  a: 3
+  e: La 5 și 24 ianuarie.
+- id: rh65-a29
+  t: mcq
+  lectie: unificarea-germaniei
+  sec: imperiul
+  q: Unde a fost proclamat Imperiul German, în 1871?
+  o: [la Berlin, la Viena, la Versailles, 'la Paris, în Primărie']
+  a: 2
+  e: Sala Oglinzilor.
+- id: rh65-a30
+  t: mcq
+  lectie: epoca-victoriana
+  sec: belle
+  q: Care e perioada La Belle Époque?
+  o: [1789–1815, 1871–1914, 1837–1901, 1848–1871]
+  a: 1
+  e: Încheiată de Primul Război Mondial.
+- {id: rh65-b01, t: tf, lectie: marile-descoperiri, sec: portughezi, q: Vasco da Gama a ajuns în India în anul 1498., a: true, e: Una dintre marile descoperiri geografice.}
+- {id: rh65-b02, t: tf, lectie: recapitulare-finala-6, sec: idei, q: Umanismul a apărut prima dată în Anglia., a: false, e: 'Fals: umanismul a apărut în Italia, la Renaștere.'}
+- {id: rh65-b03, t: tf, lectie: recapitulare-finala-6, sec: idei, q: Cea mai importantă operă a lui Machiavelli este Utopia., a: false, e: 'Fals: Machiavelli a scris Principele; Utopia e a lui Thomas Morus.'}
+- {id: rh65-b04, t: tf, lectie: marile-descoperiri, sec: spanioli, q: Ferdinand Magellan a condus prima călătorie în jurul lumii., a: true, e: Expediția a durat între 1519 și 1522.}
+- {id: rh65-b05, t: tf, lectie: lumea-noua, sec: civilizatii, q: 'Aztecii, mayașii și incașii erau civilizații agrare cu orașe mari.', a: true, e: Tenochtitlan și Machu Picchu.}
+- {id: rh65-b06, t: tf, lectie: bruno-galilei, sec: galilei, q: Galileo Galilei a fost judecat de Biserică pentru teoriile sale., a: true, e: Conflictul lui cu Biserica a fost legat de ideile despre cosmos.}
+- {id: rh65-b07, t: tf, lectie: barocul, sec: stil, q: Barocul a fost un curent artistic apărut sub influența Contrareformei în secolul al XV-lea., a: false, e: 'Fals: barocul e din sfârșitul sec. XVI și din sec. XVII.'}
+- {id: rh65-b08, t: tf, lectie: soliman, sec: intern, q: Soliman Magnificul a colaborat cu arhitectul Mimar Sinan pentru moscheea Süleymaniye., a: true, e: Moscheea e la Istanbul.}
+- {id: rh65-b09, t: tf, lectie: ludovic-versailles, sec: versailles, q: Ludovic al XVI-lea a stabilit sediul curții regale la Versailles., a: false, e: 'Fals: curtea a fost mutată la Versailles de Ludovic al XIV-lea.'}
+- {id: rh65-b10, t: tf, lectie: revolutia-industriala, sec: inventii, q: James Watt a perfecționat motorul cu abur., a: true, e: 'Abur: baza primei revoluții industriale.'}
+- {id: rh65-b11, t: tf, lectie: iluminismul, sec: ganditori, q: Jean-Jacques Rousseau a fost un reprezentant al Iluminismului., a: true, e: Autorul Contractului social.}
+- {id: rh65-b12, t: tf, lectie: reforma-contrareforma, sec: reformatori, q: 'Reforma a început în 1517, cu cele 95 de teze ale lui Luther.', a: true, e: Împotriva indulgențelor.}
+- {id: rh65-b13, t: tf, lectie: revolutia-glorioasa, sec: glorioasa, q: Revoluția glorioasă a avut loc în secolul al XVIII-lea., a: false, e: 'Fals: a fost în 1688–1689, în secolul al XVII-lea.'}
+- {id: rh65-b14, t: tf, lectie: constituirea-sua, sec: constitutia, q: 'SUA sunt o republică federală, conform Constituției din 1787.', a: true, e: Cu separarea puterilor.}
+- {id: rh65-b15, t: tf, lectie: revolutia-franceza, sec: revolutia, q: Republica a fost proclamată în Franța în 1792., a: true, e: La 21 septembrie 1792.}
+- {id: rh65-b16, t: tf, lectie: napoleon, sec: ascensiune, q: Napoleon a fost încoronat împărat în 1801., a: false, e: 'Fals: a fost încoronat în 1804; în 1799 a început Consulatul.'}
+- {id: rh65-b17, t: tf, lectie: statele-moderne, sec: viena, q: Sfânta Alianță a intervenit împotriva mișcărilor naționale și liberale., a: true, e: Voia să păstreze ordinea de la Viena.}
+- {id: rh65-b18, t: tf, lectie: primavara-popoarelor, sec: urmari, q: Primăvara popoarelor se referă la revoluțiile din 1848., a: true, e: Revoluții în aproape toată Europa.}
+- {id: rh65-b19, t: tf, lectie: unificarea-germaniei, sec: bismarck, q: Germania s-a unificat în jurul Piemontului., a: false, e: 'Fals: Germania s-a unificat în jurul Prusiei, Italia în jurul Piemontului.'}
+- {id: rh65-b20, t: tf, lectie: romanii-si-modernitatea, sec: carol, q: România a devenit regat în 1881., a: true, e: Carol I a fost primul rege.}
+- {id: rh65-b21, t: tf, lectie: epoca-victoriana, sec: belle, q: La Belle Époque este perioada cuprinsă între 1871 și 1914., a: true, e: Se încheie la începutul Primului Război Mondial.}
+- id: rh65-c01
+  t: fill
+  lectie: marile-descoperiri
+  sec: consecinte
+  q: Vasco da Gama a ajuns în India în anul ___, iar prin Tratatul de la Tordesillas, Spania și ___ și-au împărțit sferele de influență.
+  a: ['1498', Portugalia]
+  o: ['1498', Portugalia, '1519', Anglia]
+  e: Marile descoperiri geografice.
+- id: rh65-c02
+  t: fill
+  lectie: renasterea
+  sec: umanism
+  q: Renașterea a apărut în orașul ___, unde familia ___ a fost mecena.
+  a: [Florența, Medici]
+  o: [Florența, Medici, Roma, Borgia]
+  e: Florența, Medici.
+- id: rh65-c03
+  t: fill
+  lectie: reforma-contrareforma
+  sec: reformatori
+  q: Martin ___ a tradus Biblia în limba poporului, iar Biserica Catolică a reacționat prin Conciliul de la ___.
+  a: [Luther, Trento]
+  o: [Luther, Trento, Calvin, Viena]
+  e: Reformă și Contrareformă.
+- id: rh65-c04
+  t: fill
+  lectie: absolutismul
+  sec: regele
+  q: 'În monarhia ___, regele deține toată puterea; Ludovic al XIV-lea a spus: „Statul sunt ___!”.'
+  a: [absolută, eu]
+  o: [absolută, eu, constituțională, tu]
+  e: Regele Soare.
+- id: rh65-c05
+  t: fill
+  lectie: iluminismul
+  sec: ganditori
+  q: Montesquieu a formulat teoria separării ___ în stat, iar Enciclopedia a fost scrisă în ___.
+  a: [puterilor, Franța]
+  o: [puterilor, Franța, averilor, Anglia]
+  e: Diderot și d’Alembert.
+- id: rh65-c06
+  t: fill
+  lectie: revolutia-franceza
+  sec: revolutia
+  q: Bastilia a căzut la 14 iulie ___, iar Declarația drepturilor omului a fost adoptată în ___.
+  a: ['1789', '1789']
+  o: ['1789', '1792', '1815']
+  e: Anul 1789.
+- id: rh65-c07
+  t: fill
+  lectie: napoleon
+  sec: razboaie
+  q: Napoleon a învins la ___ în 1805 și a fost înfrânt definitiv la ___ în 1815.
+  a: [Austerlitz, Waterloo]
+  o: [Austerlitz, Waterloo, Leipzig, Trafalgar]
+  e: Două bătălii-cheie.
+- id: rh65-c08
+  t: fill
+  lectie: romanii-si-modernitatea
+  sec: unirea
+  q: Unirea Principatelor a avut loc în ___, prin dubla alegere a lui ___.
+  a: ['1859', Cuza]
+  o: ['1859', Cuza, '1866', Carol I]
+  e: Moldova și Țara Românească.
+- id: rh65-d01
+  t: match
+  lectie: marile-descoperiri
+  sec: portughezi
+  q: Potrivește exploratorul cu faptul lui.
+  pairs:
+  - [Bartolomeu Diaz, 'Capul Bunei Speranțe, 1488']
+  - [Vasco da Gama, 'Calicut, 1498']
+  - [Cristofor Columb, 'Bahamas, 1492']
+  - [Pedro Cabral, 'Brazilia, 1500']
+  e: Expediții ale marilor descoperiri.
+- id: rh65-d02
+  t: match
+  lectie: renasterea
+  sec: florenta
+  q: Potrivește personalitatea cu domeniul sau opera ei.
+  pairs:
+  - [Leonardo da Vinci, Mona Lisa]
+  - [Michelangelo, tavanul Capelei Sixtine]
+  - [Niccolò Machiavelli, Principele]
+  - [William Shakespeare, Hamlet]
+  e: Personalități ale Renașterii.
+- id: rh65-d03
+  t: match
+  lectie: reforma-contrareforma
+  sec: reformatori
+  q: Potrivește termenul cu explicația.
+  pairs:
+  - [indulgențe, iertarea păcatelor în schimbul banilor]
+  - [predestinare, ideea lui Calvin despre soarta omului]
+  - [iezuiți, ordin al Contrareformei]
+  - [Inchiziție, tribunal al Bisericii Catolice]
+  e: Termeni ai Reformei și Contrareformei.
+- id: rh65-d04
+  t: match
+  lectie: absolutismul
+  sec: monarhi
+  q: Potrivește monarhul cu țara lui.
+  pairs:
+  - [Ludovic al XIV-lea, Franța]
+  - [Petru I cel Mare, Rusia]
+  - [Soliman Magnificul, Imperiul Otoman]
+  - [Elisabeta I, Anglia]
+  e: Monarhi ai epocii absolutismului.
+- id: rh65-d05
+  t: match
+  lectie: iluminismul
+  sec: ganditori
+  q: Potrivește gânditorul cu ideea lui.
+  pairs:
+  - [John Locke, drepturi naturale]
+  - [Montesquieu, separarea puterilor]
+  - [Rousseau, contractul social]
+  - [Voltaire, toleranța]
+  e: Gânditori ai Iluminismului.
+- id: rh65-d06
+  t: match
+  lectie: napoleon
+  sec: razboaie
+  q: Potrivește evenimentul cu anul.
+  pairs:
+  - [Austerlitz, '1805']
+  - [blocada continentală, '1806']
+  - [Leipzig, '1813']
+  - [Waterloo, '1815']
+  e: Etapele războaielor lui Napoleon.
+- id: rh65-d07
+  t: match
+  lectie: revolutia-franceza
+  sec: revolutia
+  q: Potrivește evenimentul cu anul.
+  pairs:
+  - [căderea Bastiliei, '1789']
+  - [Declarația de Independență a SUA, '1776']
+  - [Republica în Franța, '1792']
+  - [Revoluția glorioasă, '1688']
+  e: Date ale revoluțiilor.
+- id: rh65-d08
+  t: match
+  lectie: statele-moderne
+  sec: state
+  q: Potrivește anul cu evenimentul.
+  pairs:
+  - ['1815', Congresul de la Viena]
+  - ['1848', Primăvara popoarelor]
+  - ['1859', Unirea Principatelor]
+  - ['1871', unificarea Germaniei]
+  e: Date-cheie din secolul al XIX-lea.
+- {id: rh65-e01, t: num, aplicatie: true, lectie: marile-descoperiri, sec: portughezi, q: 'Diaz a ajuns la Capul Bunei Speranțe în 1488, iar Vasco da Gama în India în 1498. Câți ani au trecut între cele două expediții?', a: 10, e: 1498 − 1488 = 10 ani.}
+- {id: rh65-e02, t: num, aplicatie: true, lectie: recapitulare-finala-6, sec: secole, q: 'Luther a făcut publice cele 95 de teze în 1517, iar Declarația drepturilor omului e din 1789. Câți ani au trecut între cele două evenimente?', a: 272, e: 1789 − 1517 = 272 de ani.}
+- {id: rh65-e03, t: num, aplicatie: true, lectie: revolutia-franceza, sec: revolutia, q: 'Bastilia a căzut în 1789, iar Republica a fost proclamată în 1792. Câți ani au trecut între cele două evenimente?', a: 3, e: 1792 − 1789 = 3 ani.}
+- {id: rh65-e04, t: num, aplicatie: true, lectie: napoleon, sec: ascensiune, q: 'Napoleon a fost încoronat împărat în 1804, iar Imperiul a durat până în 1814. Câți ani a durat Imperiul?', a: 10, e: 1814 − 1804 = 10 ani.}
+- {id: rh65-e05, t: num, aplicatie: true, lectie: revolutia-glorioasa, sec: glorioasa, q: 'Revoluția glorioasă a fost în 1688, iar Declarația de Independență a SUA în 1776. Câți ani au trecut între ele?', a: 88, e: 1776 − 1688 = 88 de ani.}
+- {id: rh65-e06, t: num, aplicatie: true, lectie: unificarea-germaniei, sec: bismarck, q: 'Bismarck a devenit cancelar în 1862, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut între cele două evenimente?', a: 9, e: 1871 − 1862 = 9 ani.}
+- id: rh65-e07
+  t: mcq
+  aplicatie: true
+  lectie: absolutismul
+  sec: regele
+  q: Un monarh decide singur impozitele, bate monedă, numește funcționarii și declară război. Ce regim conduce?
+  o: [o monarhie absolută, o monarhie constituțională, o republică federală, o democrație directă]
+  a: 0
+  e: Regele deține toată puterea.
+- id: rh65-e08
+  t: fill
+  aplicatie: true
+  lectie: statele-moderne
+  sec: state
+  q: România s-a format prin dubla alegere a lui ___, Germania în jurul ___, iar Italia în jurul Piemontului.
+  a: [Cuza, Prusiei]
+  o: [Cuza, Prusiei, Carol I, Austriei]
+  e: Trei state naționale ale secolului al XIX-lea.

@@ -1,0 +1,137 @@
+slug: recapitulare-finala-6
+titlu: "Recapitulare finală: de la Renaștere la Belle Époque"
+eticheta: "Istorie · Recapitulare finală"
+intrebare: "Dacă ai purta un an de istorie într-un rucsac, ce ai lua din fiecare secol?"
+intro: "Aici strângi tot anul într-un singur loc: secolele, oamenii care au schimbat lumea, regimurile și ideile. La final poți încerca cele 10 teste cu notă pe tot anul."
+durata: cam 30 de minute
+descriere: "Recapitulare finală pentru istorie, clasa a VI-a: faptele-cheie ale secolelor XV–XIX, personalitățile, regimurile și ideile anului, cu jocuri și teste pe tot anul."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Cinci cercuri legate pe o linie, deasupra unui rucsac deschis">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M40 110 H360"/>
+  <circle cx="70" cy="110" r="14" fill="rgba(255,255,255,.2)"/><circle cx="140" cy="110" r="14" fill="rgba(255,255,255,.2)"/><circle cx="210" cy="110" r="14" fill="rgba(255,255,255,.2)"/><circle cx="280" cy="110" r="14" fill="rgba(255,255,255,.2)"/><circle cx="350" cy="110" r="14" fill="rgba(255,255,255,.2)"/>
+  <path d="M140 270 V185 Q140 160 170 160 H230 Q260 160 260 185 V270 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M170 200 H230 V235 H170 Z M170 160 Q200 140 230 160"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste evenimente s-a petrecut primul?"
+  variante: "a) Declarația drepturilor omului și ale cetățeanului · b) Reforma lui Luther (cele 95 de teze) · c) Congresul de la Viena"
+  raspuns: |
+    **b)** Cele 95 de teze au fost în 1517. Declarația drepturilor omului e din 1789, iar Congresul de la Viena din 1814–1815.
+laborator_start: "nu"
+sectiuni:
+- id: secole
+  titlu: "Un fapt pentru fiecare secol"
+  toc: Secolele
+  md: |
+    :::cards
+    **Secolul al XV-lea** **marile descoperiri geografice**: Vasco da Gama ajunge în India (1498); prin Tratatul de la Tordesillas, Spania și Portugalia își împart sferele de influență. Europenii descoperă populații amerindiene: mayașii, aztecii, incașii.
+    **Secolul al XVI-lea** **Reforma religioasă** (Luther, 1517; Calvin) și **Contrareforma**; **Renașterea** (Leonardo, Michelangelo), **Machiavelli**, **Soliman Magnificul**.
+    **Secolul al XVII-lea** **absolutismul monarhic** și **barocul**; **Ludovic al XIV-lea** la Versailles; **Revoluția glorioasă** din Anglia (1688–1689).
+    **Secolul al XVIII-lea** **Iluminismul**, **revoluția americană** (1776), **revoluția franceză** (1789), **prima revoluție industrială** (aburul).
+    **Secolul al XIX-lea** **Napoleon**, **statele naționale** (România, Germania, Italia) și **La Belle Époque**.
+    :::
+
+    :::ordine Pune în ordine secolele
+    intrebare: Care e ordinea corectă, de la cel mai vechi fapt la cel mai nou?
+    - Vasco da Gama ajunge în India | Marile descoperiri geografice. | sec. XV
+    - Luther face publice cele 95 de teze | Începe Reforma. | sec. XVI
+    - Ludovic al XIV-lea conduce Franța | Absolutism monarhic. | sec. XVII
+    - Se publică Enciclopedia lui Diderot | Iluminism. | sec. XVIII
+    - Se formează statul german | Stat național. | sec. XIX
+    :::
+
+    :::rezolvat Exemplu rezolvat: de la teze la Declarație
+    **Cerința:** Luther a făcut publice cele 95 de teze în 1517, iar Declarația drepturilor omului și ale cetățeanului e din 1789. Câți ani au trecut?
+    - Anul mai nou: 1789.
+    - Anul mai vechi: 1517.
+    - Scazi: 1789 − 1517 = 272.
+    - Răspuns: 272 de ani.
+    :::
+
+    :::randul Rândul tău: de la Napoleon la Germania
+    Napoleon s-a încoronat împărat în 1804, iar Imperiul German a fost proclamat în 1871. Câți ani au trecut între cele două evenimente?
+    raspuns: 67 | ani
+    indiciu: Scazi anul mai vechi din anul mai nou.
+    rezolvare: 1871 − 1804 = **67 de ani**.
+    :::
+- id: oameni
+  titlu: "Cine ce a făcut"
+  toc: Personalități
+  md: |
+    :::sortare Artă și știință, conducători sau idei?
+    cutii: Artă și știință | Conducători | Idei și religie
+    runda: 12
+    - Leonardo da Vinci | 1 | Mona Lisa, Omul Vitruvian.
+    - Michelangelo | 1 | Plafonul Capelei Sixtine.
+    - Galileo Galilei | 1 | A perfecționat telescopul.
+    - William Shakespeare | 1 | Dramaturg englez, Romeo și Julieta.
+    - Ludovic al XIV-lea | 2 | Regele Soare, Versailles.
+    - Petru I cel Mare | 2 | Țar, a fondat Sankt Petersburg.
+    - Soliman Magnificul | 2 | Sultan, apogeul Imperiului Otoman.
+    - Napoleon Bonaparte | 2 | Împărat al francezilor.
+    - Otto von Bismarck | 2 | Cancelarul care a unit Germania.
+    - Martin Luther | 3 | A început Reforma, în 1517.
+    - Jean Calvin | 3 | Reformator, teoria predestinării.
+    - Niccolò Machiavelli | 3 | A scris Principele.
+    - Montesquieu | 3 | Separarea puterilor.
+    - Jean-Jacques Rousseau | 3 | Contractul social.
+    :::
+- id: idei
+  titlu: "Idei, regimuri și greșeli de evitat"
+  toc: Idei
+  md: |
+    **Regimuri:** monarhie absolută (Ludovic al XIV-lea), monarhie constituțională (Anglia, 1689), republică federală (SUA, 1787), imperiu (Napoleon, 1804; Germania, 1871), stat național (România, Germania, Italia).
+
+    **Idei:** umanism, Reformă, absolutism, Iluminism (rațiune, drepturi naturale, separarea puterilor), națiune.
+
+    :::test
+    **Cum arată evaluarea finală:** alegi varianta corectă, **asociezi** evenimentul cu anul, completezi o schemă cu **cauze și consecințe**, spui adevărat/fals și **corectezi** enunțurile false, **ordonezi cronologic** evenimente și scrii un text de 100–150 de cuvinte cu termeni dați.
+    ---
+    **Atenție la capcane:** umanismul a apărut în **Italia**, nu în Anglia; cea mai importantă operă a lui Machiavelli e **Principele**; barocul e din sec. **XVI–XVII**; **Ludovic al XIV-lea** a așezat curtea la Versailles; **James Watt** a perfecționat motorul cu abur.
+    :::
+
+    :::ordine Pune în ordine revoluțiile
+    intrebare: Care e ordinea corectă, de la cea mai veche la cea mai nouă?
+    - Revoluția glorioasă | Monarhie constituțională în Anglia. | 1688
+    - Independența SUA | Declarația din 4 iulie. | 1776
+    - Revoluția franceză | Căderea Bastiliei. | 1789
+    - Primăvara popoarelor | Revoluții în Europa. | 1848
+    :::
+pe_scurt:
+- "**Marile descoperiri** (sec. XV), **Reforma** (sec. XVI), **absolutismul** (sec. XVII), **Iluminismul** (sec. XVIII), **statele naționale** (sec. XIX)."
+- "**Renașterea**: **Leonardo**, **Michelangelo**, **Machiavelli**, **Galilei**; **barocul** și **absolutismul**: **Ludovic al XIV-lea**."
+- "**Reforma** (**Luther**, 1517) și **Contrareforma**; **Iluminismul**: **Montesquieu**, **Rousseau**, **Voltaire**."
+- "**Revoluțiile**: glorioasă (**1688–1689**), americană (**1776**), franceză (**1789**), **Napoleon** (**Waterloo**, 1815)."
+- "**1848**; **1859** Unirea Principatelor; **1871** Germania; **La Belle Époque** (**1871–1914**)."
+greseli:
+- ["Umanismul a apărut în Anglia.", "Umanismul a apărut în Italia, la Renaștere."]
+- ["Cea mai importantă operă a lui Machiavelli este Utopia.", "Machiavelli a scris Principele; Utopia e a lui Thomas Morus."]
+- ["Ludovic al XVI-lea a așezat curtea regală la Versailles.", "Ludovic al XIV-lea a făcut din Versailles reședința curții."]
+glosar:
+- [umanism, "curent care pune omul în centru"]
+- [Reforma, "mișcarea religioasă din sec. XVI împotriva Bisericii Catolice"]
+- [absolutism, "regim în care regele deține toată puterea"]
+- [Iluminism, "curent al secolului al XVIII-lea, bazat pe rațiune"]
+- [monarhie constituțională, "monarhie în care regele guvernează respectând legea"]
+- [stat național, "stat al unui popor cu aceeași limbă și cultură"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), „Recapitulare finală” și „Evaluarea finală”."
+- "Lecțiile anului (cu sursele lor): Unitățile 2, 3 și 4."
+- "[Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_of_Tordesillas) (Wikipedia): 1494, Spania și Portugalia."
+- "[Vasco da Gama](https://en.wikipedia.org/wiki/Vasco_da_Gama) (Wikipedia): ajunge în India în 1498."
+linkuri_subsol:
+- [recapitulare-u4-6.html, "Recapitulare: Secolul naționalităților"]
+- [teste-u5.html, "Testele recapitulative pe tot anul"]
+intrebari:
+- {id: "h65z-m1", at: "secole", sec: "secole", t: "mcq", q: "Ce curent al secolului al XVIII-lea se bazează pe rațiune și știință?", o: ["Iluminismul", "barocul, cu forme curbe și decor bogat", "absolutismul, cu puterea regelui nelimitată"], a: 0, e: "Epoca Luminilor.", g: {1: "Barocul e un curent artistic din sec. XVI–XVII.", 2: "Absolutismul e un regim politic, nu un curent al ideilor."}}
+- {id: "h65z-m2", at: oameni, sec: oameni, t: tf, q: "Niccolò Machiavelli a scris Principele.", a: true, e: "Opera lui cea mai importantă."}
+- {id: "h65z-m3", at: "idei", sec: "idei", t: "mcq", q: "Unde a apărut umanismul?", o: ["în Anglia", "în Italia", "în Franța"], a: 1, e: "La Renaștere, în orașe italiene ca Florența.", g: {0: "În Anglia au trăit Shakespeare și Thomas Morus, dar umanismul a pornit din Italia."}}
+- {id: "h65z-1", at: final, sec: secole, t: match, q: "Potrivește secolul cu faptul-cheie.", pairs: [["secolul al XV-lea", "marile descoperiri geografice"], ["secolul al XVI-lea", "Reforma religioasă"], ["secolul al XVIII-lea", "Iluminismul"], ["secolul al XIX-lea", "statele naționale"]], e: "Fapte care definesc fiecare secol."}
+- {id: "h65z-2", at: "final", sec: "secole", t: "mcq", q: "Ce stat a fost format prin trei războaie conduse de Prusia?", o: ["Italia", "România", "Germania", "Belgia"], a: 2, e: "Danemarca, Austria și Franța au fost învinse.", g: {0: "Italia s-a format în jurul Piemontului.", 1: "România s-a unit prin dubla alegere a lui Cuza."}}
+- {id: "h65z-3", at: final, sec: idei, t: tf, q: "Barocul a fost un curent artistic apărut în secolul al XV-lea.", a: false, e: "Fals: barocul e din sfârșitul sec. XVI și din sec. XVII.", g: "Sec. XV e Renașterea timpurie; barocul vine după ea."}
+- {id: "h65z-4", at: final, sec: oameni, t: fill, q: "Reforma a început cu ___ în anul ___.", a: ["Luther", "1517"], o: ["Luther", "1517", "Calvin", "1534"], e: "Cele 95 de teze, în 1517."}
+- {id: "h65z-5", at: final, sec: idei, t: tf, q: "James Watt a perfecționat motorul cu abur.", a: true, e: "Motorul cu abur a fost baza primei revoluții industriale."}
+- {id: "h65z-6", at: final, sec: secole, t: num, q: "Declarația de Independență a SUA e din 1776, iar Revoluția franceză din 1789. Câți ani au trecut între ele?", a: 13, e: "1789 − 1776 = 13 ani.", g: {14: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3565: "Ai adunat anii în loc să scazi."}}
+- {id: "h65z-7", at: "final", sec: "oameni", t: "mcq", q: "Cine a formulat ideea separării puterilor în stat?", o: ["Jean-Jacques Rousseau, filozof elvețian", "Montesquieu", "Voltaire, autorul lui Candide", "Niccolò Machiavelli, florentin"], a: 1, e: "În Spiritul legilor.", g: {0: "Rousseau a scris despre contractul social.", 3: "Machiavelli a scris Principele."}}
