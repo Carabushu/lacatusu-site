@@ -115,15 +115,15 @@ linkuri_subsol:
 - [descrierea-unei-emotii.html, "Lecția anterioară: Comentarea unor pasaje. Descrierea unei emoții"]
 - [teste-u3.html, "Testele recapitulative ale unității III"]
 intrebari:
-- {id: "ro3z-m1", at: tabel, sec: tabel, t: mcq, q: "Care este un tip de rimă?", o: ["îmbrățișată", "trohaică", "colectivă", "cromatică"], a: 0, e: "Rima: împerecheată, încrucișată, îmbrățișată, monorimă."}
-- {id: "ro3z-m2", at: tabel, sec: tabel, t: tf, q: "Emoția este mai de durată decât sentimentul.", a: false, e: "Sentimentul e de lungă durată."}
+- {id: "ro3z-m1", at: tabel, sec: tabel, t: mcq, q: "Care este un tip de rimă?", o: ["îmbrățișată", "trohaică", "colectivă", "cromatică"], a: 0, e: "Rima: împerecheată, încrucișată, îmbrățișată, monorimă.", g: {1: "Trohaic e un ritm, nu o rimă.", 3: "Cromatic e un epitet, nu o rimă."}}
+- {id: "ro3z-m2", at: tabel, sec: tabel, t: tf, q: "Emoția este mai de durată decât sentimentul.", a: false, e: "Sentimentul e de lungă durată.", g: "Ai schimbat perechea: emoția vine și trece repede."}
 - {id: "ro3z-m3", at: model, sec: model, t: mcq, q: "Câte puncte are partea A a evaluării din manual?", o: ["60", "30", "10", "90"], a: 0, e: "A=60, B=30, 10 din oficiu."}
 - {id: "ro3z-m4", at: model, sec: model, t: tf, q: "Compunerea cu un prieten descris trebuie să aibă cel puțin 150 de cuvinte.", a: true, e: "Cu patru epitete și o comparație."}
-- {id: "ro3z-m5", at: model, sec: model, t: mcq, q: "Rima unui catren cu schema a b a b este:", o: ["încrucișată", "împerecheată", "îmbrățișată", "monorimă"], a: 0, e: "Versurile 1–3 și 2–4."}
+- {id: "ro3z-m5", at: model, sec: model, t: mcq, q: "Rima unui catren cu schema a b a b este:", o: ["încrucișată", "împerecheată", "îmbrățișată", "monorimă"], a: 0, e: "Versul 1 rimează cu 3, iar 2 cu 4: rimele se încrucișează.", g: {1: "Împerecheată e a a b b: versurile vecine rimează.", 2: "Îmbrățișată e a b b a: primul cu ultimul."}}
 - {id: "ro3z-1", at: final, sec: tabel, t: match, q: "Potrivește noțiunea cu domeniul.", pairs: [["semirimă", "poezie"], ["superlativ relativ", "adjectiv"], ["datorită", "prepoziție"]], e: "Noțiuni din cele trei capitole."}
-- {id: "ro3z-2", at: final, sec: tabel, t: mcq, q: "„Jale” este un substantiv:", o: ["defectiv de plural", "defectiv de singular", "colectiv", "propriu"], a: 0, e: "Are numai singular (singularia tantum)."}
+- {id: "ro3z-2", at: final, sec: tabel, t: mcq, q: "„Jale” este un substantiv:", o: ["defectiv de plural", "defectiv de singular", "colectiv", "propriu"], a: 0, e: "Are numai singular (singularia tantum).", g: {1: "Defectiv de singular înseamnă că îi lipsește singularul. „Jale” are doar singular.", 2: "Colectiv ar arăta o mulțime: „stol”. „Jale” e un sentiment."}}
 - {id: "ro3z-3", at: final, sec: tabel, t: tf, q: "„Lacul codrilor albastru” conține un epitet cromatic.", a: true, e: "„Albastru” arată culoarea."}
-- {id: "ro3z-4", at: final, sec: model, t: mcq, q: "Ce funcție are substantivul „băiatului” în „Îi dau băiatului un sfat”?", o: ["complement indirect", "subiect", "atribut", "circumstanțial"], a: 0, e: "La dativ."}
-- {id: "ro3z-5", at: final, sec: tabel, t: mcq, q: "„Datorită” cere cazul:", o: ["dativ", "genitiv", "acuzativ", "nominativ"], a: 0, e: "Datorită, mulțumită, grație."}
-- {id: "ro3z-6", at: final, sec: model, t: tf, q: "Un comentariu de text se scrie într-un limbaj sobru, fără exclamații.", a: true, e: "Cerință din manual."}
-- {id: "ro3z-7", at: final, sec: tabel, t: mcq, q: "Versurile fără rimă și fără ritm sunt:", o: ["libere", "albe", "împerecheate", "monorimate"], a: 0, e: "Cele albe au ritm și măsură."}
+- {id: "ro3z-4", at: final, sec: model, t: mcq, q: "Ce funcție are substantivul „băiatului” în „Îi dau băiatului un sfat”?", o: ["complement indirect", "subiect", "atribut", "circumstanțial"], a: 0, e: "Cui îi dau? Băiatului: dativ, complement indirect.", g: {2: "Atribut ar fi în „sfatul băiatului”. Aici întrebarea e „cui îi dau?”."}}
+- {id: "ro3z-5", at: final, sec: tabel, t: mcq, q: "„Datorită” cere cazul:", o: ["dativ", "genitiv", "acuzativ", "nominativ"], a: 0, e: "Datorită, mulțumită, grație.", g: {1: "Genitivul și dativul arată des la fel. Întrebarea e „datorită cui?”, nu „a cui?”.", 2: "Acuzativul ar fi „datorită pe mine”, ceea ce nu se spune. Întreabă „datorită cui?”."}}
+- {id: "ro3z-6", at: final, sec: model, t: tf, q: "Un comentariu de text se scrie într-un limbaj sobru, fără exclamații.", a: true, e: "Scrii clar și sobru, fără „Ce frumos!”."}
+- {id: "ro3z-7", at: final, sec: tabel, t: mcq, q: "Versurile fără rimă și fără ritm sunt:", o: ["libere", "albe", "împerecheate", "monorimate"], a: 0, e: "Cele albe au ritm și măsură.", g: {1: "Versurile albe nu au rimă, dar păstrează ritmul. Aici lipsesc amândouă."}}

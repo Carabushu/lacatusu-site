@@ -117716,7 +117716,7 @@ window.BANK = {
      "nu se notează"
     ],
     "a": 0,
-    "e": "Așa e convenția."
+    "e": "În DOOM3, vocala accentuată este subliniată."
    },
    {
     "id": "ro1p-m2",
@@ -117725,7 +117725,8 @@ window.BANK = {
     "t": "tf",
     "q": "Accentul în limba română este liber.",
     "a": true,
-    "e": "Poate cădea pe silabe diferite."
+    "e": "Poate cădea pe silabe diferite.",
+    "g": "În franceză accentul e fix, la sfârșit. În română se mută: „masă”, „caiet”."
    },
    {
     "id": "ro1p-m3",
@@ -117740,7 +117741,11 @@ window.BANK = {
      "a patra"
     ],
     "a": 0,
-    "e": "Fe-li-NAR."
+    "e": "Fe-li-NAR: accentul e pe ultima silabă.",
+    "g": {
+     "1": "Spune cuvântul rar și ascultă ce silabă se aude mai tare. Nu e cea aleasă de tine.",
+     "2": "Spune cuvântul rar și ascultă ce silabă se aude mai tare. Nu e cea aleasă de tine."
+    }
    },
    {
     "id": "ro1p-m4",
@@ -117755,7 +117760,11 @@ window.BANK = {
      "cuvinte pronunțate la fel"
     ],
     "a": 0,
-    "e": "Accentul deosebește sensul."
+    "e": "Accentul deosebește sensul.",
+    "g": {
+     "3": "Pronunțate la fel sunt omofonele. „-graf” ține de scris.",
+     "1": "Sens opus au antonimele. „-graf” ține de scris."
+    }
    },
    {
     "id": "ro1p-m5",
@@ -117779,7 +117788,7 @@ window.BANK = {
      "un semn de punctuație"
     ],
     "a": 0,
-    "e": "Definiția din manual."
+    "e": "O silabă se aude mai tare decât celelalte: MA-să, ca-IET."
    },
    {
     "id": "ro1p-2",
@@ -117788,7 +117797,8 @@ window.BANK = {
     "t": "tf",
     "q": "Accentul se notează cu semn special în orice text.",
     "a": false,
-    "e": "Doar în lucrările de specialitate."
+    "e": "Doar în lucrările de specialitate.",
+    "g": "În textele obișnuite nu îl scriem deloc. De aceea ne ajută DOOM3 când ezităm."
    },
    {
     "id": "ro1p-3",
@@ -117825,7 +117835,10 @@ window.BANK = {
      "un tip de silabă"
     ],
     "a": 0,
-    "e": "De exemplu, la aerodinamic."
+    "e": "De exemplu, la aerodinamic.",
+    "g": {
+     "1": "Nu e o greșeală: apare firesc la cuvintele lungi, pe lângă accentul principal."
+    }
    },
    {
     "id": "ro1p-5",
@@ -117849,7 +117862,7 @@ window.BANK = {
     "t": "tf",
     "q": "Accentul poate schimba sensul unui cuvânt.",
     "a": true,
-    "e": "La omografe."
+    "e": "„VE-se-lă” (bucuroasă) și „ve-SE-lă” (farfurii) se scriu la fel."
    },
    {
     "id": "ro1p-7",
@@ -117864,7 +117877,7 @@ window.BANK = {
      "într-un orar"
     ],
     "a": 0,
-    "e": "DOOM3, inclusiv online."
+    "e": "DOOM3 e dicționarul care stabilește scrierea și accentuarea. Îl găsești și online."
    }
   ],
   "unit": "romana-7-u1"
@@ -117881,7 +117894,8 @@ window.BANK = {
     "t": "tf",
     "q": "În limba română contemporană se folosește doar adjectivul pronominal de întărire, nu și pronumele.",
     "a": true,
-    "e": "Pronumele de întărire a dispărut."
+    "e": "Pronumele de întărire a dispărut.",
+    "g": "Formele „însuși, însăși” mai există, dar stau mereu lângă un substantiv sau un pronume. Deci sunt adjective."
    },
    {
     "id": "ro4q-m2",
@@ -117896,7 +117910,10 @@ window.BANK = {
      "totuși"
     ],
     "a": 0,
-    "e": "„chiar el” în loc de „el însuși”."
+    "e": "„chiar el” în loc de „el însuși”.",
+    "g": {
+     "1": "„Foarte” arată un grad mare. Încearcă în „… el a venit”."
+    }
    },
    {
     "id": "ro4q-m3",
@@ -117911,7 +117928,12 @@ window.BANK = {
      "însuși"
     ],
     "a": 0,
-    "e": "Feminin plural, persoana a III-a: înseși (sau însele)."
+    "e": "Feminin plural, persoana a III-a: înseși (sau însele).",
+    "g": {
+     "1": "„Înșiși” e masculin plural. Aici subiectul e feminin.",
+     "2": "„Însăși” e feminin singular. „Elevele” e la plural.",
+     "3": "„Însuși” e masculin singular. Aici ai nevoie de feminin plural."
+    }
    },
    {
     "id": "ro4q-m4",
@@ -117926,7 +117948,11 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Ca orice adjectiv pronominal, determină un substantiv sau un pronume."
+    "e": "Ca orice adjectiv pronominal, determină un substantiv sau un pronume.",
+    "g": {
+     "1": "Subiectul e substantivul sau pronumele pe care îl însoțește. Adjectivul doar îl determină.",
+     "3": "Numele predicativ are nevoie de un verb copulativ. Adjectivul pronominal stă lângă un substantiv."
+    }
    },
    {
     "id": "ro4q-1",
@@ -117963,7 +117989,12 @@ window.BANK = {
      "înseși"
     ],
     "a": 0,
-    "e": "Persoana I, feminin, singular: însămi."
+    "e": "Persoana I, feminin, singular: însămi.",
+    "g": {
+     "1": "„Însumi” e masculin. Vorbește o fată.",
+     "2": "„Însăși” e pentru „ea”. Aici fata spune „eu”.",
+     "3": "„Înseși” e pentru „ele”. Aici fata spune „eu”."
+    }
    },
    {
     "id": "ro4q-3",
@@ -117972,7 +118003,8 @@ window.BANK = {
     "t": "tf",
     "q": "Adjectivul de întărire se acordă doar în gen și număr, nu și în caz.",
     "a": false,
-    "e": "Se acordă în gen, număr și caz (și în persoană)."
+    "e": "Se acordă în gen, număr și caz (și în persoană).",
+    "g": "Compară „profesoara însăși” cu „profesoarei înseși”: s-a schimbat cazul și s-a schimbat și forma."
    },
    {
     "id": "ro4q-4",
@@ -117987,7 +118019,12 @@ window.BANK = {
      "Ele însuși au cerut asta."
     ],
     "a": 0,
-    "e": "Feminin plural: înseși."
+    "e": "„Ele” e feminin plural: „înseși” (sau „însele”).",
+    "g": {
+     "1": "„Înșiși” e masculin plural. Aici subiectul e feminin.",
+     "3": "„Însuși” e masculin singular. Aici ai nevoie de feminin plural.",
+     "2": "„Însăși” e feminin singular. „Ele” e la plural."
+    }
    },
    {
     "id": "ro4q-5",
@@ -118002,7 +118039,12 @@ window.BANK = {
      "nu are persoană"
     ],
     "a": 0,
-    "e": "Însuți se acordă cu „tu”: persoana a II-a, masculin, singular."
+    "e": "Însuți se acordă cu „tu”: persoana a II-a, masculin, singular.",
+    "g": {
+     "1": "Uită-te la pronumele pe care îl însoțește: „tu”.",
+     "2": "Uită-te la pronumele pe care îl însoțește: „tu”.",
+     "3": "Adjectivul de întărire e singurul care se acordă și în persoană: însumi, însuți, însuși."
+    }
    },
    {
     "id": "ro4q-6",
@@ -118011,7 +118053,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ea însuși a câștigat” este o formă corectă.",
     "a": false,
-    "e": "Corect: „Ea însăși a câștigat.”"
+    "e": "Corect: „Ea însăși a câștigat.”",
+    "g": "„Însuși” e masculin. Verifică genul lui „ea”."
    },
    {
     "id": "ro4q-7",
@@ -118026,7 +118069,12 @@ window.BANK = {
      "înșiși"
     ],
     "a": 0,
-    "e": "La D.-G. feminin singular, persoana a III-a: înseși."
+    "e": "La D.-G. feminin singular, persoana a III-a: înseși.",
+    "g": {
+     "1": "„Însăși” e nominativ-acuzativ: „profesoara însăși”. Aici e „cui?”, deci dativ.",
+     "2": "„Însuși” e masculin. „Profesoarei” e feminin.",
+     "3": "„Înșiși” e masculin plural. „Profesoarei” e feminin singular."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -118049,7 +118097,11 @@ window.BANK = {
      "1"
     ],
     "a": 0,
-    "e": "Grijuliu, grijulie, grijulii."
+    "e": "Grijuliu, grijulie, grijulii.",
+    "g": {
+     "1": "Patru forme au adjective ca „bun, bună, buni, bune”. Aici pluralul e același la ambele genuri.",
+     "2": "Două forme are, de exemplu, „mare, mari”. Aici femininul singular diferă de masculin."
+    }
    },
    {
     "id": "ro3o-m2",
@@ -118073,7 +118125,11 @@ window.BANK = {
      "pozitiv"
     ],
     "a": 0,
-    "e": "Se formează cu „mai puțin”."
+    "e": "Se formează cu „mai puțin”.",
+    "g": {
+     "1": "Superioritatea se face cu „mai”. „Mai puțin” arată contrariul.",
+     "2": "Superlativul relativ are „cel”: „cel mai puțin bun”."
+    }
    },
    {
     "id": "ro3o-m4",
@@ -118088,7 +118144,11 @@ window.BANK = {
      "pozitiv"
     ],
     "a": 0,
-    "e": "Cu adverbul „foarte”."
+    "e": "„Foarte” + adjectiv = superlativ absolut: nu compară cu nimic.",
+    "g": {
+     "1": "Superlativul relativ compară cu toți ceilalți: „cea mai frumoasă”. „Foarte” nu compară.",
+     "2": "Comparativul are „mai” și un al doilea termen. „Foarte” nu compară."
+    }
    },
    {
     "id": "ro3o-m5",
@@ -118134,7 +118194,12 @@ window.BANK = {
      "superlativ relativ"
     ],
     "a": 0,
-    "e": "Adverb din substantiv: sănătos tun, singur cuc."
+    "e": "Adverb din substantiv: sănătos tun, singur cuc.",
+    "g": {
+     "1": "Nu se compară cu nimeni: „foc” înseamnă aici „foarte”.",
+     "3": "Nu se compară cu nimeni: „foc” înseamnă aici „foarte”.",
+     "2": "Pozitivul ar fi doar „frumoasă”. „Foc” îi ridică gradul la maximum."
+    }
    },
    {
     "id": "ro3o-3",
@@ -118149,7 +118214,10 @@ window.BANK = {
      "substantiv"
     ],
     "a": 0,
-    "e": "Fumegând → fumegândă."
+    "e": "„Fumegând” e gerunziu; acordat cu „lumânare”, devine „fumegândă”.",
+    "g": {
+     "1": "Participiul ar fi „fumegat”. Uită-te la terminația „-ând(ă)”."
+    }
    },
    {
     "id": "ro3o-4",
@@ -118158,7 +118226,8 @@ window.BANK = {
     "t": "tf",
     "q": "Adjectivul „unic” are grade de comparație.",
     "a": false,
-    "e": "Însușirea este negradabilă."
+    "e": "Însușirea este negradabilă.",
+    "g": "„Mai unic” nu are sens: ce e unic există o singură dată."
    },
    {
     "id": "ro3o-5",
@@ -118173,7 +118242,12 @@ window.BANK = {
      "grijuliu"
     ],
     "a": 0,
-    "e": "Nu își schimbă forma."
+    "e": "„Bordo” are aceeași formă peste tot: o rochie bordo, niște pantofi bordo.",
+    "g": {
+     "1": "„Bun” se schimbă: bun, bună, buni, bune.",
+     "2": "„Limpede” se schimbă la plural: limpezi.",
+     "3": "„Grijuliu” se schimbă: grijulie, grijulii."
+    }
    },
    {
     "id": "ro3o-6",
@@ -118188,7 +118262,10 @@ window.BANK = {
      "o rimă"
     ],
     "a": 0,
-    "e": "Bunul tată."
+    "e": "„Tatăl bun” → „bunul tată”: articolul „-l” trece la adjectiv.",
+    "g": {
+     "1": "Compară „tatăl bun” cu „bunul tată”: ce s-a mutat de la substantiv?"
+    }
    },
    {
     "id": "ro3o-7",
@@ -118197,7 +118274,7 @@ window.BANK = {
     "t": "tf",
     "q": "Repetiția adjectivului („dulce, dulce”) poate exprima superlativul absolut.",
     "a": true,
-    "e": "Mijloc expresiv."
+    "e": "„Dulce, dulce” înseamnă „foarte dulce”."
    }
   ],
   "unit": "romana-7-u3"
@@ -118220,7 +118297,11 @@ window.BANK = {
      "interjecție"
     ],
     "a": 0,
-    "e": "Sinonim cu „zilnic”."
+    "e": "Grupul întreg înseamnă „zilnic” și răspunde la „când?”.",
+    "g": {
+     "1": "„Zi” singur e substantiv. Aici grupul întreg înseamnă „zilnic”.",
+     "2": "Întrebarea e „când ne întâlnim?”, nu „unde?”."
+    }
    },
    {
     "id": "ro5k-m2",
@@ -118229,7 +118310,8 @@ window.BANK = {
     "t": "tf",
     "q": "Adverbul „acasă” are grade de comparație.",
     "a": false,
-    "e": "Acasă, aici, afară, mereu nu au grade de comparație."
+    "e": "Acasă, aici, afară, mereu nu au grade de comparație.",
+    "g": "Încearcă: „mai acasă”, „foarte acasă”. Nu se poate."
    },
    {
     "id": "ro5k-m3",
@@ -118244,7 +118326,10 @@ window.BANK = {
      "subiect"
     ],
     "a": 0,
-    "e": "Determină substantivul „emoțiile”."
+    "e": "Determină substantivul „emoțiile”.",
+    "g": {
+     "1": "Arată un timp, dar uită-te ce determină: „emoțiile”, un substantiv, nu verbul."
+    }
    },
    {
     "id": "ro5k-m4",
@@ -118259,7 +118344,12 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Cum au fost primiți? regește."
+    "e": "Cum au fost primiți? regește.",
+    "g": {
+     "1": "Întrebarea e „cum au fost primiți?”, nu „unde?”.",
+     "2": "Atributul determină un substantiv. „Regește” stă lângă verb.",
+     "3": "„Au fost primiți” e un singur predicat verbal, la pasiv. „Fost” nu e aici copulativ."
+    }
    },
    {
     "id": "ro5k-m5",
@@ -118274,7 +118364,12 @@ window.BANK = {
      "Ana a venit decât."
     ],
     "a": 0,
-    "e": "Decât apare în enunțuri negative."
+    "e": "Decât apare în enunțuri negative.",
+    "g": {
+     "1": "„Decât” cere o negație în enunț. Fără „nu” se folosește „doar”.",
+     "2": "„Decât” cere o negație în enunț. Fără „nu” se folosește „doar”.",
+     "3": "„Decât” stă înaintea cuvântului la care se referă și cere negație."
+    }
    },
    {
     "id": "ro5k-1",
@@ -118320,7 +118415,11 @@ window.BANK = {
      "Am citit piesa mai."
     ],
     "a": 0,
-    "e": "Între auxiliar și participiu."
+    "e": "Între auxiliar și participiu.",
+    "g": {
+     "1": "„Mai” se strecoară între cele două părți ale verbului compus: „am” și „citit”.",
+     "2": "„Mai” se strecoară între cele două părți ale verbului compus: „am” și „citit”."
+    }
    },
    {
     "id": "ro5k-4",
@@ -118335,7 +118434,12 @@ window.BANK = {
      "superlativ relativ"
     ],
     "a": 0,
-    "e": "Foarte + adverb = superlativ absolut."
+    "e": "Foarte + adverb = superlativ absolut.",
+    "g": {
+     "1": "Pozitivul ar fi doar „ușor”. Uită-te la „foarte”.",
+     "2": "Comparativul ar avea „mai”. Aici e „foarte”.",
+     "3": "Superlativul relativ ar avea „cel mai”. „Foarte” nu compară."
+    }
    },
    {
     "id": "ro5k-5",
@@ -118344,7 +118448,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Prietenește” este un adverb format prin derivare.",
     "a": true,
-    "e": "Prieten + sufixul -ește."
+    "e": "„Prieten” + „-ește” = „prietenește”."
    },
    {
     "id": "ro5k-6",
@@ -118359,7 +118463,11 @@ window.BANK = {
      "subiect"
     ],
     "a": 0,
-    "e": "Determină substantivul „scena”."
+    "e": "Determină substantivul „scena”.",
+    "g": {
+     "1": "Arată un loc, dar determină substantivul „scena”: care scenă? cea de aici.",
+     "2": "Complementul prepozițional e cerut de un verb. „De aici” stă lângă un substantiv."
+    }
    },
    {
     "id": "ro5k-7",
@@ -118374,7 +118482,12 @@ window.BANK = {
      "sus"
     ],
     "a": 0,
-    "e": "Astă + seară: compus."
+    "e": "„Astă” + „seară”: două cuvinte unite într-unul.",
+    "g": {
+     "1": "Acesta e un adverb simplu, dintr-o singură bucată. Caută unul format din două cuvinte.",
+     "2": "Acesta e un adverb simplu, dintr-o singură bucată. Caută unul format din două cuvinte.",
+     "3": "Acesta e un adverb simplu, dintr-o singură bucată. Caută unul format din două cuvinte."
+    }
    }
   ],
   "unit": "romana-7-u5"
@@ -118397,7 +118510,12 @@ window.BANK = {
      "Răceala"
     ],
     "a": 0,
-    "e": "Volumul Poeme a primit Premiul Uniunii Scriitorilor."
+    "e": "Volumul Poeme a primit Premiul Uniunii Scriitorilor.",
+    "g": {
+     "1": "„Singur printre poeți” e volumul lui de debut, din 1964.",
+     "2": "Aceasta e o piesă de teatru a lui Sorescu. Se cere un volum de poezii.",
+     "3": "Aceasta e o piesă de teatru a lui Sorescu. Se cere un volum de poezii."
+    }
    },
    {
     "id": "ro3e-m2",
@@ -118421,7 +118539,10 @@ window.BANK = {
      "monorimate"
     ],
     "a": 0,
-    "e": "Cele albe păstrează ritmul și măsura."
+    "e": "Cele albe păstrează ritmul și măsura.",
+    "g": {
+     "1": "Versurile albe nu au rimă, dar păstrează ritmul. Aici lipsesc amândouă."
+    }
    },
    {
     "id": "ro3e-m4",
@@ -118436,7 +118557,11 @@ window.BANK = {
      "cvintet"
     ],
     "a": 0,
-    "e": "Distih = 2, terțină = 3, catren = 4, cvintet = 5."
+    "e": "Distih = 2, terțină = 3, catren = 4, cvintet = 5.",
+    "g": {
+     "1": "Distihul are două versuri. „Terț” înseamnă al treilea.",
+     "2": "Catrenul are patru versuri. „Terț” înseamnă al treilea."
+    }
    },
    {
     "id": "ro3e-m5",
@@ -118451,7 +118576,10 @@ window.BANK = {
      "o enumerație"
     ],
     "a": 0,
-    "e": "Enunț folosit cu sens contrar celui literal."
+    "e": "Enunț folosit cu sens contrar celui literal.",
+    "g": {
+     "1": "Ironia situațională e în întâmplare. Aici e în ceea ce spune cineva."
+    }
    },
    {
     "id": "ro3e-1",
@@ -118497,7 +118625,10 @@ window.BANK = {
      "o rimă"
     ],
     "a": 0,
-    "e": "Este opusul a ceea ce te aștepți la un joc de ascunselea."
+    "e": "Este opusul a ceea ce te aștepți la un joc de ascunselea.",
+    "g": {
+     "1": "Nimeni nu spune ceva cu sens contrar. Întâmplarea însăși iese invers decât te aștepți."
+    }
    },
    {
     "id": "ro3e-4",
@@ -118512,7 +118643,11 @@ window.BANK = {
      "a ghici"
     ],
     "a": 0,
-    "e": "În plan figurat, a înșela."
+    "e": "În plan figurat, a înșela.",
+    "g": {
+     "1": "Aceasta ar fi o citire la propriu. Locuțiunea are sens figurat.",
+     "2": "Aceasta ar fi o citire la propriu. Locuțiunea are sens figurat."
+    }
    },
    {
     "id": "ro3e-5",
@@ -118527,7 +118662,10 @@ window.BANK = {
      "de-a v-ați ascuns"
     ],
     "a": 0,
-    "e": "Denumirea apare la Creangă."
+    "e": "Denumirea apare la Creangă.",
+    "g": {
+     "1": "„De-a baba-oarba” e alt joc: acolo cel legat la ochi îi prinde pe ceilalți."
+    }
    },
    {
     "id": "ro3e-6",
@@ -118545,7 +118683,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ironia situațională înseamnă același lucru cu ironia verbală.",
     "a": false,
-    "e": "Cea situațională e o opoziție între așteptare și ce se întâmplă; cea verbală e un enunț cu sens contrar."
+    "e": "Cea situațională e o opoziție între așteptare și ce se întâmplă; cea verbală e un enunț cu sens contrar.",
+    "g": "Întreabă-te unde e ironia: în vorbe sau în întâmplare?"
    }
   ],
   "unit": "romana-7-u3"
@@ -118568,7 +118707,11 @@ window.BANK = {
      "elementul declanșator"
     ],
     "a": 0,
-    "e": "De la el povestea se îndreaptă spre rezolvare."
+    "e": "De la el povestea se îndreaptă spre rezolvare.",
+    "g": {
+     "3": "Elementul declanșator pornește povestea. Tensiunea maximă vine mai târziu.",
+     "2": "La deznodământ tensiunea se rezolvă. Maximul e chiar înainte."
+    }
    },
    {
     "id": "ro2z-m2",
@@ -118583,7 +118726,11 @@ window.BANK = {
      "indicativ"
     ],
     "a": 0,
-    "e": "A avea + infinitiv."
+    "e": "„Aș” + infinitiv = condițional-optativ.",
+    "g": {
+     "1": "Conjunctivul are „să”: „să plec”.",
+     "3": "Indicativul arată ceva sigur: „plec”. „Aș” arată o dorință sau o condiție."
+    }
    },
    {
     "id": "ro2z-m3",
@@ -118592,7 +118739,7 @@ window.BANK = {
     "t": "tf",
     "q": "Gerunziul, supinul, infinitivul și participiul sunt forme verbale nepersonale.",
     "a": true,
-    "e": "Nu au persoană și număr."
+    "e": "Nu arată persoana: „a citi”, „citind”, „citit”, „de citit” sunt la fel pentru oricine."
    },
    {
     "id": "ro2z-m4",
@@ -118601,7 +118748,7 @@ window.BANK = {
     "t": "tf",
     "q": "Posterul proiectului trebuie să evite stereotipurile.",
     "a": true,
-    "e": "Fiecare om e diferit."
+    "e": "Un stereotip pune pe toți la un loc, dar fiecare om e diferit."
    },
    {
     "id": "ro2z-m5",
@@ -118616,7 +118763,7 @@ window.BANK = {
      "60"
     ],
     "a": 0,
-    "e": "60 + 30 + 10 = 100."
+    "e": "A = 60, B = 30, plus 10 din oficiu = 100."
    },
    {
     "id": "ro2z-1",
@@ -118657,7 +118804,12 @@ window.BANK = {
      "a scrie"
     ],
     "a": 0,
-    "e": "A deveni cere mereu un nume predicativ."
+    "e": "A deveni cere mereu un nume predicativ.",
+    "g": {
+     "1": "Verbul acesta arată o acțiune și formează singur predicatul. Cel copulativ cere un nume predicativ.",
+     "2": "Verbul acesta arată o acțiune și formează singur predicatul. Cel copulativ cere un nume predicativ.",
+     "3": "Verbul acesta arată o acțiune și formează singur predicatul. Cel copulativ cere un nume predicativ."
+    }
    },
    {
     "id": "ro2z-3",
@@ -118681,7 +118833,7 @@ window.BANK = {
      "două zile"
     ],
     "a": 0,
-    "e": "Săptămâna I, II și III."
+    "e": "Proiectul are pași pentru săptămâna I, a II-a și a III-a."
    },
    {
     "id": "ro2z-5",
@@ -118720,7 +118872,12 @@ window.BANK = {
      "de vorbit"
     ],
     "a": 0,
-    "e": "Conjugarea a IV‑a: -it."
+    "e": "„A vorbi” e de conjugarea a IV-a, deci participiul are „-it”: „vorbit”.",
+    "g": {
+     "1": "„-at” e pentru conjugarea I: „cântat”. „A vorbi” se termină în „-i”.",
+     "2": "„Vorbind” e gerunziul.",
+     "3": "„De vorbit” e supinul: are prepoziție."
+    }
    }
   ],
   "unit": "romana-7-u2"
@@ -118758,7 +118915,11 @@ window.BANK = {
      "dramaturgul"
     ],
     "a": 0,
-    "e": "Regizorul conduce montarea piesei."
+    "e": "Regizorul conduce montarea piesei.",
+    "g": {
+     "3": "Dramaturgul scrie piesa. Altcineva o pune în scenă.",
+     "1": "Scenograful se ocupă de decor. Actorii sunt conduși de altcineva."
+    }
    },
    {
     "id": "ro5c-m3",
@@ -118819,7 +118980,10 @@ window.BANK = {
      "nu îl caracterizează"
     ],
     "a": 0,
-    "e": "Lista personajelor e o caracterizare directă."
+    "e": "Lista personajelor e o caracterizare directă.",
+    "g": {
+     "1": "Nu deduci nimic din gesturi: autorul scrie vârsta direct, în lista personajelor."
+    }
    },
    {
     "id": "ro5c-3",
@@ -118828,7 +118992,8 @@ window.BANK = {
     "t": "tf",
     "q": "Din faptul că Radu își cere scuze deducem singuri o trăsătură: e caracterizare indirectă.",
     "a": true,
-    "e": "Trăsătura reiese din comportament."
+    "e": "Trăsătura reiese din comportament.",
+    "g": "Autorul nu scrie „Radu e politicos”. Tu ajungi la concluzie din ce face."
    },
    {
     "id": "ro5c-4",
@@ -118843,7 +119008,10 @@ window.BANK = {
      "din slavă"
     ],
     "a": 0,
-    "e": "Greacă → latină → franceză → română."
+    "e": "Greacă → latină → franceză → română.",
+    "g": {
+     "1": "La origine e grecesc, dar în română nu a venit direct. A trecut prin mai multe limbi."
+    }
    },
    {
     "id": "ro5c-5",
@@ -118867,7 +119035,8 @@ window.BANK = {
     "t": "tf",
     "q": "Personajele dramatice comunică doar prin narator.",
     "a": false,
-    "e": "Comunică prin dialog și monolog; nu există narator."
+    "e": "Comunică prin dialog și monolog; nu există narator.",
+    "g": "Naratorul există în textele epice. Pe scenă personajele vorbesc singure."
    },
    {
     "id": "ro5c-7",
@@ -118905,7 +119074,12 @@ window.BANK = {
      "oferirea unui feedback"
     ],
     "a": 0,
-    "e": "Răspunsul se construiește după ce partenerul a terminat."
+    "e": "Răspunsul se construiește după ce partenerul a terminat.",
+    "g": {
+     "1": "Acesta e un comportament bun. Citește din nou: se cere cel care NU face parte.",
+     "2": "Acesta e un comportament bun. Citește din nou: se cere cel care NU face parte.",
+     "3": "Acesta e un comportament bun. Citește din nou: se cere cel care NU face parte."
+    }
    },
    {
     "id": "ro5i-m2",
@@ -118929,7 +119103,10 @@ window.BANK = {
      "întrebare de clarificare"
     ],
     "a": 0,
-    "e": "Ascultătorul povestește ceva asemănător."
+    "e": "Ascultătorul povestește ceva asemănător.",
+    "g": {
+     "1": "Reformularea spune cu alte cuvinte ce a zis celălalt. Aici ascultătorul povestește ceva al lui."
+    }
    },
    {
     "id": "ro5i-m4",
@@ -118944,7 +119121,10 @@ window.BANK = {
      "rezumare"
     ],
     "a": 0,
-    "e": "Semnale verbale de încurajare."
+    "e": "Semnale verbale de încurajare.",
+    "g": {
+     "1": "Reformularea reia ideea celuilalt. „Da” și „aha” doar arată că asculți."
+    }
    },
    {
     "id": "ro5i-m5",
@@ -119014,7 +119194,11 @@ window.BANK = {
      "monolog"
     ],
     "a": 0,
-    "e": "Rezumi ce ai înțeles."
+    "e": "Spui cu cuvintele tale ce ai înțeles și verifici dacă e corect.",
+    "g": {
+     "1": "Nu îl oprești din vorbit: verifici dacă ai înțeles bine.",
+     "2": "Susținerea nonverbală e prin gesturi. Aici sunt cuvinte."
+    }
    },
    {
     "id": "ro5i-5",
@@ -119085,7 +119269,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dialogul informal are afectivitate redusă.",
     "a": false,
-    "e": "Afectivitatea e exprimată; redusă e la dialogul formal."
+    "e": "Afectivitatea e exprimată; redusă e la dialogul formal.",
+    "g": "Compară cum vorbești cu un prieten și cum vorbești cu directorul. Unde îți arăți mai mult emoțiile?"
    },
    {
     "id": "ro3j-m3",
@@ -119100,7 +119285,12 @@ window.BANK = {
      "ei"
     ],
     "a": 0,
-    "e": "Și dumneata."
+    "e": "„Dumneavoastră” și „dumneata” arată respect față de cel cu care vorbești.",
+    "g": {
+     "1": "Acesta e un pronume personal, fără nuanță de respect.",
+     "2": "Acesta e un pronume personal, fără nuanță de respect.",
+     "3": "Acesta e un pronume personal, fără nuanță de respect."
+    }
    },
    {
     "id": "ro3j-m4",
@@ -119130,7 +119320,10 @@ window.BANK = {
      "grafice"
     ],
     "a": 0,
-    "e": "Țin de felul rostirii."
+    "e": "Țin de felul în care rostești: ton, pauze, volum, ritm.",
+    "g": {
+     "1": "Nonverbal înseamnă fără voce: gesturi, mimică. Tonul se aude."
+    }
    },
    {
     "id": "ro3j-1",
@@ -119176,7 +119369,12 @@ window.BANK = {
      "Hai, repede!"
     ],
     "a": 0,
-    "e": "Persoana a II-a plural față de o singură persoană."
+    "e": "Persoana a II-a plural față de o singură persoană.",
+    "g": {
+     "1": "Imperativul dă un ordin. Caută forma care întreabă și folosește persoana a II-a plural.",
+     "2": "Imperativul dă un ordin. Caută forma care întreabă și folosește persoana a II-a plural.",
+     "3": "Imperativul dă un ordin. Caută forma care întreabă și folosește persoana a II-a plural."
+    }
    },
    {
     "id": "ro3j-4",
@@ -119191,7 +119389,10 @@ window.BANK = {
      "muzical"
     ],
     "a": 0,
-    "e": "Alte mijloace verbale: inversiune, pauză, repetiție, interjecții."
+    "e": "Alte mijloace verbale: inversiune, pauză, repetiție, interjecții.",
+    "g": {
+     "2": "Nonverbal înseamnă gesturi și mimică. Silabisirea se face cu vorbe."
+    }
    },
    {
     "id": "ro3j-5",
@@ -119224,7 +119425,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un dialog între un elev și secretara școlii este de obicei informal.",
     "a": false,
-    "e": "Este formal, cu respect."
+    "e": "Secretara reprezintă școala, deci elevul i se adresează cu respect, formal.",
+    "g": "Contează rolul: secretara reprezintă o instituție, deci te adresezi cu respect."
    }
   ],
   "unit": "romana-7-u3"
@@ -119308,7 +119510,12 @@ window.BANK = {
      "1 Martie"
     ],
     "a": 0,
-    "e": "Paștele (și Floriile) se schimbă de la an la an."
+    "e": "Paștele (și Floriile) se schimbă de la an la an.",
+    "g": {
+     "1": "Aceasta are mereu aceeași zi. Caută sărbătoarea care cade în fiecare an la altă dată.",
+     "2": "Aceasta are mereu aceeași zi. Caută sărbătoarea care cade în fiecare an la altă dată.",
+     "3": "Aceasta are mereu aceeași zi. Caută sărbătoarea care cade în fiecare an la altă dată."
+    }
    },
    {
     "id": "ro4g-1",
@@ -119323,7 +119530,10 @@ window.BANK = {
      "o eroină de război"
     ],
     "a": 0,
-    "e": "Moartea Dochiei marchează trecerea de la iarnă la primăvară."
+    "e": "Moartea Dochiei marchează trecerea de la iarnă la primăvară.",
+    "g": {
+     "1": "Primăvara vine după ea. Dochia e bătrână: ce se încheie odată cu ea?"
+    }
    },
    {
     "id": "ro4g-2",
@@ -119378,7 +119588,8 @@ window.BANK = {
     "t": "tf",
     "q": "Făpturile mitologiei românești provin doar din credințe creștine.",
     "a": false,
-    "e": "Provin dintr-un amestec de credințe păgâne și creștine."
+    "e": "Provin dintr-un amestec de credințe păgâne și creștine.",
+    "g": "Dochia, ursitoarele, Zburătorul sunt mai vechi decât creștinismul. Cele două s-au amestecat."
    },
    {
     "id": "ro4g-6",
@@ -119408,7 +119619,10 @@ window.BANK = {
      "de la „mărgea”"
     ],
     "a": 0,
-    "e": "Martie + sufixul diminutival -ișor; martie vine de la zeul roman Marte."
+    "e": "Martie + sufixul diminutival -ișor; martie vine de la zeul roman Marte.",
+    "g": {
+     "2": "Seamănă la scris, dar mărțișorul e legat de o lună, nu de o zi a săptămânii."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -119431,7 +119645,12 @@ window.BANK = {
      "refrenul"
     ],
     "a": 0,
-    "e": "Narator, personaje, acțiune, timp, spațiu."
+    "e": "Narator, personaje, acțiune, timp, spațiu.",
+    "g": {
+     "1": "Didascaliile sunt în textul dramatic.",
+     "2": "Acesta ține de poezie. Aici se cere un element al unei povestiri.",
+     "3": "Acesta ține de poezie. Aici se cere un element al unei povestiri."
+    }
    },
    {
     "id": "ro1z-m2",
@@ -119440,7 +119659,7 @@ window.BANK = {
     "t": "tf",
     "q": "Alternanța înseamnă două fire narative povestite în paralel.",
     "a": true,
-    "e": "Lecția 2."
+    "e": "Naratorul întrerupe un fir ca să-l continue pe celălalt."
    },
    {
     "id": "ro1z-m3",
@@ -119455,7 +119674,11 @@ window.BANK = {
      "originalitatea"
     ],
     "a": 0,
-    "e": "Lecția 18."
+    "e": "Naturalețea = exprimare firească, fără cuvinte căutate.",
+    "g": {
+     "1": "Concizia înseamnă să scrii scurt. „Firesc” e altceva.",
+     "2": "Armonia înseamnă că textul sună frumos. „Firesc” e altceva."
+    }
    },
    {
     "id": "ro1z-m4",
@@ -119470,7 +119693,7 @@ window.BANK = {
      "100"
     ],
     "a": 0,
-    "e": "60 + 30 + 10 din oficiu."
+    "e": "A = 60 de puncte, B = 30, plus 10 din oficiu."
    },
    {
     "id": "ro1z-m5",
@@ -119494,7 +119717,10 @@ window.BANK = {
      "doar verbe"
     ],
     "a": 0,
-    "e": "Enunț complex."
+    "e": "Fraza e un enunț complex: numeri predicatele și afli câte propoziții are.",
+    "g": {
+     "1": "O singură propoziție e un enunț simplu. Fraza are mai multe predicate."
+    }
    },
    {
     "id": "ro1z-2",
@@ -119525,7 +119751,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pleonasmul „dar însă” e lexico-gramatical.",
     "a": true,
-    "e": "Lecția 13."
+    "e": "„Dar” și „însă” sunt două conjuncții cu același sens, deci una e în plus."
    },
    {
     "id": "ro1z-4",
@@ -119540,7 +119766,12 @@ window.BANK = {
      "sinonime"
     ],
     "a": 0,
-    "e": "Lecția 14."
+    "e": "Aproape la fel ca formă, dar cu sensuri diferite: „temporal” = despre timp, „temporar” = pentru o vreme.",
+    "g": {
+     "1": "Antonimele au sens opus. Aici sensurile sunt doar diferite.",
+     "2": "Omonimele au formă identică. Aici diferă o literă.",
+     "3": "Sinonimele au același sens. „Temporar” nu înseamnă „temporal”."
+    }
    },
    {
     "id": "ro1z-5",
@@ -119564,7 +119795,7 @@ window.BANK = {
     "t": "tf",
     "q": "Recenzia cere informații despre autor.",
     "a": true,
-    "e": "Lecția 17 și evaluarea."
+    "e": "În introducerea recenziei spui cine e autorul și când a apărut cartea."
    },
    {
     "id": "ro1z-7",
@@ -119579,7 +119810,7 @@ window.BANK = {
      "nu are valoare"
     ],
     "a": 0,
-    "e": "Pe furiș = adverb."
+    "e": "„Pe furiș” = „tiptil”, un adverb, deci e o locuțiune adverbială."
    }
   ],
   "unit": "romana-7-u1"
@@ -119626,7 +119857,10 @@ window.BANK = {
      "recitirea inițială"
     ],
     "a": 0,
-    "e": "Planul vine înainte de ciornă."
+    "e": "Planul vine înainte de ciornă.",
+    "g": {
+     "1": "Planul se face înainte de ciornă. După ea, o corectezi."
+    }
    },
    {
     "id": "ro2o-m4",
@@ -119650,7 +119884,7 @@ window.BANK = {
      "o frază"
     ],
     "a": 0,
-    "e": "Textul de la subiectul B."
+    "e": "La subiectul B, compunerea are cel puțin 200 de cuvinte."
    },
    {
     "id": "ro2o-1",
@@ -119665,7 +119899,12 @@ window.BANK = {
      "concluzia"
     ],
     "a": 0,
-    "e": "Caracterizarea nu povestește toată acțiunea."
+    "e": "Caracterizarea nu povestește toată acțiunea.",
+    "g": {
+     "1": "Acesta face parte din caracterizare. Se cere ce NU trebuie pus.",
+     "2": "Acesta face parte din caracterizare. Se cere ce NU trebuie pus.",
+     "3": "Acesta face parte din caracterizare. Se cere ce NU trebuie pus."
+    }
    },
    {
     "id": "ro2o-2",
@@ -119689,7 +119928,12 @@ window.BANK = {
      "părerea unui alt personaj"
     ],
     "a": 0,
-    "e": "Faptele sugerează trăsăturile."
+    "e": "Faptele sugerează trăsăturile.",
+    "g": {
+     "1": "Aici trăsătura e spusă de cineva cu vorbe, deci e caracterizare directă. Caută ce trebuie dedus.",
+     "2": "Aici trăsătura e spusă de cineva cu vorbe, deci e caracterizare directă. Caută ce trebuie dedus.",
+     "3": "Aici trăsătura e spusă de cineva cu vorbe, deci e caracterizare directă. Caută ce trebuie dedus."
+    }
    },
    {
     "id": "ro2o-4",
@@ -119704,7 +119948,7 @@ window.BANK = {
      "concluzia"
     ],
     "a": 0,
-    "e": "Te ajută cu exemplele."
+    "e": "Exercițiile rezolvate îți dau trăsături și exemple gata de folosit."
    },
    {
     "id": "ro2o-5",
@@ -119773,7 +120017,12 @@ window.BANK = {
      "oral – orar"
     ],
     "a": 0,
-    "e": "Sens opus."
+    "e": "„Înalt” și „scund” au sensuri opuse.",
+    "g": {
+     "1": "Acestea au sens apropiat: sunt sinonime.",
+     "2": "Acestea au aceeași formă și sensuri diferite: sunt omonime.",
+     "3": "„Oral – orar” diferă printr-o literă: sunt paronime, nu cuvinte opuse."
+    }
    },
    {
     "id": "ro1n-m2",
@@ -119797,7 +120046,10 @@ window.BANK = {
      "de dicționar"
     ],
     "a": 0,
-    "e": "Expresiv, nu literal."
+    "e": "Nu a stat pe umerii nimănui: s-a folosit de munca altora.",
+    "g": {
+     "1": "La propriu, ar sta chiar pe umerii cuiva. Aici s-a folosit de munca lor."
+    }
    },
    {
     "id": "ro1n-m4",
@@ -119812,7 +120064,11 @@ window.BANK = {
      "program pe ore"
     ],
     "a": 0,
-    "e": "Temporal ≠ temporar."
+    "e": "„Temporar” = pentru o vreme. „Temporal” = care ține de timp.",
+    "g": {
+     "1": "„Care se referă la timp” e „temporal”. O literă schimbă sensul.",
+     "3": "Ai schimbat perechea: „orar” ține de ore, „temporar” ține de o perioadă."
+    }
    },
    {
     "id": "ro1n-m5",
@@ -119836,7 +120092,10 @@ window.BANK = {
      "sinonime"
     ],
     "a": 0,
-    "e": "Omofone = pronunțate la fel."
+    "e": "Omofone = pronunțate la fel.",
+    "g": {
+     "1": "Omofonele se aud la fel: „-fon” ține de sunet. Aici e vorba de scris."
+    }
    },
    {
     "id": "ro1n-2",
@@ -119851,7 +120110,11 @@ window.BANK = {
      "antonim"
     ],
     "a": 0,
-    "e": "Sensurile se leagă."
+    "e": "„Ochi” (de om, de geam, de plasă): sensurile sunt legate între ele.",
+    "g": {
+     "1": "La omonime, sensurile nu au legătură între ele. Aici sunt legate.",
+     "2": "Paronimele sunt două cuvinte diferite. Aici e unul singur."
+    }
    },
    {
     "id": "ro1n-3",
@@ -119860,7 +120123,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Bucuros” și „fericit” sunt, în general, sinonime.",
     "a": true,
-    "e": "Au sens apropiat."
+    "e": "Au sens apropiat, dar „fericit” e mai puternic."
    },
    {
     "id": "ro1n-4",
@@ -119897,7 +120160,11 @@ window.BANK = {
      "de la oraș"
     ],
     "a": 0,
-    "e": "Oral ≠ orar."
+    "e": "„Orar” ține de ore. „Oral” ține de vorbit.",
+    "g": {
+     "2": "Ai schimbat perechea: „orar” ține de ore, „temporar” ține de o perioadă.",
+     "1": "„Rostit” e „oral”. O literă schimbă sensul."
+    }
    },
    {
     "id": "ro1n-6",
@@ -119906,7 +120173,7 @@ window.BANK = {
     "t": "tf",
     "q": "Confuzia paronimică înseamnă a folosi un cuvânt în locul paronimului lui.",
     "a": true,
-    "e": "Definiția din manual."
+    "e": "De exemplu, „orar” în loc de „oral”."
    },
    {
     "id": "ro1n-7",
@@ -119921,7 +120188,12 @@ window.BANK = {
      "vorbă – cuvânt"
     ],
     "a": 0,
-    "e": "Aproape identice, cu sensuri diferite."
+    "e": "Aproape identice, cu sensuri diferite.",
+    "g": {
+     "3": "Acestea au sens apropiat: sunt sinonime.",
+     "1": "Acestea au aceeași formă și sensuri diferite: sunt omonime.",
+     "2": "Acestea au sens opus: sunt antonime."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -119944,7 +120216,11 @@ window.BANK = {
      "informativ"
     ],
     "a": 0,
-    "e": "Arată cum să acționezi."
+    "e": "Textul procedural îți spune ce să faci, pas cu pas: o rețetă, niște instrucțiuni.",
+    "g": {
+     "1": "Textul descriptiv arată cum e ceva. Imperativul spune ce să faci.",
+     "2": "Textul persuasiv vrea să te convingă. Aici ți se dau pași."
+    }
    },
    {
     "id": "ro5m-m2",
@@ -119968,7 +120244,11 @@ window.BANK = {
      "în primul paragraf"
     ],
     "a": 0,
-    "e": "„Domnului Director al Școlii…” jos, în stânga."
+    "e": "„Domnului Director al Școlii…” jos, în stânga.",
+    "g": {
+     "1": "Sus, centrat, stă formula de adresare. Destinatarul complet se trece la sfârșit.",
+     "2": "Jos, în dreapta, stă semnătura."
+    }
    },
    {
     "id": "ro5m-m4",
@@ -119983,7 +120263,10 @@ window.BANK = {
      "adresarea"
     ],
     "a": 0,
-    "e": "„Menționez că… îmi este necesar(ă) pentru…”"
+    "e": "„Menționez că… îmi este necesar(ă) pentru…”",
+    "g": {
+     "1": "Numele e în primul paragraf, după „Subsemnatul”. Al doilea spune de ce ceri."
+    }
    },
    {
     "id": "ro5m-m5",
@@ -119992,7 +120275,7 @@ window.BANK = {
     "t": "tf",
     "q": "Data și semnătura se scriu pe același rând, data în stânga și semnătura în dreapta.",
     "a": true,
-    "e": "Așa cere forma cererii."
+    "e": "Data stă în stânga, semnătura în dreapta, pe același rând."
    },
    {
     "id": "ro5m-1",
@@ -120038,7 +120321,11 @@ window.BANK = {
      "Vă scriu pentru că…"
     ],
     "a": 0,
-    "e": "Urmează numele, statutul și scopul."
+    "e": "Urmează numele, statutul și scopul.",
+    "g": {
+     "1": "Formula aceasta e potrivită într-un mesaj. Cererea are o formulă fixă de început.",
+     "2": "Formula aceasta e potrivită într-un mesaj. Cererea are o formulă fixă de început."
+    }
    },
    {
     "id": "ro5m-4",
@@ -120053,7 +120340,10 @@ window.BANK = {
      "o întrebare la test"
     ],
     "a": 0,
-    "e": "E un mijloc persuasiv."
+    "e": "„Cine nu vrea să fie fericit?” Nu aștepți răspuns, vrei să convingi.",
+    "g": {
+     "1": "La întrebarea închisă răspunzi cu da sau nu. La cea retorică nu răspunde nimeni."
+    }
    },
    {
     "id": "ro5m-5",
@@ -120068,7 +120358,12 @@ window.BANK = {
      "Subsemnata: Ana Pop, elevă"
     ],
     "a": 0,
-    "e": "Numele se izolează prin virgule."
+    "e": "Numele se izolează prin virgule.",
+    "g": {
+     "1": "Numele explică cine e „subsemnata”, deci se desparte de restul.",
+     "2": "Prima virgulă e bună, dar numele se închide și el cu virgulă.",
+     "3": "Două puncte anunță o listă sau o replică. Aici e nevoie de virgule."
+    }
    },
    {
     "id": "ro5m-6",
@@ -120077,7 +120372,8 @@ window.BANK = {
     "t": "tf",
     "q": "Textul descriptiv folosește mai ales verbe la imperativ.",
     "a": false,
-    "e": "Folosește mai ales substantive și adjective."
+    "e": "Folosește mai ales substantive și adjective.",
+    "g": "Imperativul e la textul procedural. Ca să descrii, ai nevoie de lucruri și de însușiri."
    },
    {
     "id": "ro5m-7",
@@ -120092,7 +120388,7 @@ window.BANK = {
      "unui personaj"
     ],
     "a": 0,
-    "e": "E un text oficial."
+    "e": "Cererea e un text oficial: te adresezi unei instituții."
    }
   ],
   "unit": "romana-7-u5"
@@ -120115,7 +120411,11 @@ window.BANK = {
      "o monedă"
     ],
     "a": 0,
-    "e": "Dă doar un bob; seara găsește în traistă un bob de aur."
+    "e": "Dă doar un bob; seara găsește în traistă un bob de aur.",
+    "g": {
+     "2": "Aurul îl găsește el, la sfârșit. Ce avea în traistă ca să dea?",
+     "1": "Dacă ar fi dat tot, nu ar mai fi plâns la sfârșit."
+    }
    },
    {
     "id": "ro4f-m2",
@@ -120139,7 +120439,10 @@ window.BANK = {
      "regele"
     ],
     "a": 0,
-    "e": "Știe și gândurile cerșetorului: e narator omniscient, la persoana a III-a."
+    "e": "Știe și gândurile cerșetorului: e narator omniscient, la persoana a III-a.",
+    "g": {
+     "1": "Cerșetorul ar povesti la persoana I: „am văzut”. Aici se spune „el”."
+    }
    },
    {
     "id": "ro4f-m4",
@@ -120193,7 +120496,10 @@ window.BANK = {
      "repetiție"
     ],
     "a": 0,
-    "e": "Pune alături cel mai sărac și cel mai bogat om."
+    "e": "Pune alături cel mai sărac și cel mai bogat om.",
+    "g": {
+     "1": "Comparația are „ca”. Titlul pune față în față doi oameni opuși."
+    }
    },
    {
     "id": "ro4f-2",
@@ -120208,7 +120514,10 @@ window.BANK = {
      "o interjecție"
     ],
     "a": 0,
-    "e": "„de aur” arată o însușire deosebită a caleștii: epitet."
+    "e": "„de aur” arată o însușire deosebită a caleștii: epitet.",
+    "g": {
+     "1": "O enumerație înșiră mai mulți termeni. Aici e o singură însușire."
+    }
    },
    {
     "id": "ro4f-3",
@@ -120217,7 +120526,8 @@ window.BANK = {
     "t": "tf",
     "q": "Povestea a fost scrisă de I.L. Caragiale.",
     "a": false,
-    "e": "E o poveste populară indiană, repovestită de Jean-Claude Carrière."
+    "e": "E o poveste populară indiană, repovestită de Jean-Claude Carrière.",
+    "g": "Caragiale a scris „Două loturi”. Aceasta e poveste populară, repovestită de altcineva."
    },
    {
     "id": "ro4f-4",
@@ -120226,7 +120536,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ca și Lefter Popescu, cerșetorul își pierde norocul doar din cauza hazardului.",
     "a": false,
-    "e": "Cerșetorul pierde prin propria alegere (dă un singur bob); Lefter, prin hazard."
+    "e": "Cerșetorul pierde prin propria alegere (dă un singur bob); Lefter, prin hazard.",
+    "g": "Compară ce depinde de fiecare: cerșetorul a ales singur cât să dea."
    },
    {
     "id": "ro4f-5",
@@ -120301,7 +120612,10 @@ window.BANK = {
      "unde?"
     ],
     "a": 0,
-    "e": "Și: cu ce scop?"
+    "e": "Se mai întreabă și „cu ce scop?”.",
+    "g": {
+     "1": "„Din ce cauză?” arată ce a provocat acțiunea. Scopul arată ce urmărești."
+    }
    },
    {
     "id": "ro2n-m2",
@@ -120316,7 +120630,11 @@ window.BANK = {
      "adverb"
     ],
     "a": 0,
-    "e": "La + participiu: supin."
+    "e": "„La” + participiul „cules” = supin.",
+    "g": {
+     "2": "Participiul singur e „cules”. Aici are și prepoziția „la”.",
+     "1": "Gerunziul ar fi „culegând”."
+    }
    },
    {
     "id": "ro2n-m3",
@@ -120340,7 +120658,12 @@ window.BANK = {
      "A râs de glumă."
     ],
     "a": 0,
-    "e": "„Să cumpere pâine” = scopul plecării."
+    "e": "„Să cumpere pâine” = scopul plecării.",
+    "g": {
+     "1": "Aici se arată cauza: ceva s-a întâmplat înainte și a provocat reacția. Caută ce urmărea cineva.",
+     "2": "Aici se arată cauza: ceva s-a întâmplat înainte și a provocat reacția. Caută ce urmărea cineva.",
+     "3": "Aici se arată cauza: ceva s-a întâmplat înainte și a provocat reacția. Caută ce urmărea cineva."
+    }
    },
    {
     "id": "ro2n-m5",
@@ -120349,7 +120672,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cauza arată ce a provocat acțiunea.",
     "a": true,
-    "e": "Scopul arată ce urmărești."
+    "e": "Scopul arată ce urmărești.",
+    "g": "Cauza e înaintea acțiunii, scopul e după ea."
    },
    {
     "id": "ro2n-1",
@@ -120395,7 +120719,8 @@ window.BANK = {
     "t": "tf",
     "q": "Circumstanțialul de scop este un subordonat obligatoriu.",
     "a": false,
-    "e": "Este facultativ."
+    "e": "Poate lipsi: „A plecat să cumpere pâine” → „A plecat.”",
+    "g": "Încearcă să-l scoți: propoziția rămâne corectă."
    },
    {
     "id": "ro2n-4",
@@ -120428,7 +120753,10 @@ window.BANK = {
      "timpul"
     ],
     "a": 0,
-    "e": "Vorba a provocat supărarea."
+    "e": "Vorba a provocat supărarea.",
+    "g": {
+     "1": "„Pentru” și „de” nu decid singure. Întreabă-te: ce a provocat supărarea sau ce urmărea?"
+    }
    },
    {
     "id": "ro2n-6",
@@ -120443,7 +120771,10 @@ window.BANK = {
      "modul"
     ],
     "a": 0,
-    "e": "Ce urmărea prin telefon."
+    "e": "Cu ce scop l-a sunat? Pentru a-i spune o vorbă.",
+    "g": {
+     "1": "Cauza ar fi ceva petrecut înainte. Aici e ce voia să facă prin telefon."
+    }
    },
    {
     "id": "ro2n-7",
@@ -120458,7 +120789,11 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "Infinitiv cu prepoziție, în ce scop lucrează."
+    "e": "Infinitiv cu prepoziție, în ce scop lucrează.",
+    "g": {
+     "1": "Complementul direct răspunde la „ce?”. Aici întrebarea e „în ce scop lucrează?”.",
+     "3": "Atributul determină un substantiv. „Pentru a ajuta” stă lângă verb."
+    }
    }
   ],
   "unit": "romana-7-u2"
@@ -120481,7 +120816,11 @@ window.BANK = {
      "subiect"
     ],
     "a": 0,
-    "e": "Determină substantivul „nota”."
+    "e": "Determină substantivul „nota”.",
+    "g": {
+     "1": "Numele predicativ ar fi în „Nota este mare”. Aici adjectivul stă lângă substantiv.",
+     "3": "Subiectul e „nota”: cine m-a bucurat? „Mare” spune doar cum e ea."
+    }
    },
    {
     "id": "ro3p-m2",
@@ -120490,7 +120829,7 @@ window.BANK = {
     "t": "tf",
     "q": "Numele predicativ se află după un verb copulativ.",
     "a": true,
-    "e": "A fi, a părea, a deveni…"
+    "e": "„Ea este veselă”: „este” e copulativ, „veselă” e nume predicativ. La fel după a părea, a deveni."
    },
    {
     "id": "ro3p-m3",
@@ -120505,7 +120844,10 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Adjectivul „plin” e centru."
+    "e": "Adjectivul „plin” e centru.",
+    "g": {
+     "2": "Atributul determină un substantiv. „De griji” e cerut de adjectivul „plin”."
+    }
    },
    {
     "id": "ro3p-m4",
@@ -120529,7 +120871,11 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "La dativ, determină adjectivul."
+    "e": "La dativ, determină adjectivul.",
+    "g": {
+     "1": "Complementul direct răspunde la „pe cine? ce?”. Aici întrebarea e „cui?”.",
+     "3": "Atributul determină un substantiv. „Colegilor” e cerut de adjectivul „recunoscătoare”."
+    }
    },
    {
     "id": "ro3p-1",
@@ -120566,7 +120912,10 @@ window.BANK = {
      "verb la infinitiv"
     ],
     "a": 0,
-    "e": "Gerunziu acordat."
+    "e": "„Tremurând” e gerunziu; acordat cu „vocea”, devine adjectiv: „tremurândă”.",
+    "g": {
+     "1": "Participiul ar fi „tremurat”. Uită-te la terminația „-ând(ă)”."
+    }
    },
    {
     "id": "ro3p-3",
@@ -120581,7 +120930,10 @@ window.BANK = {
      "cauză"
     ],
     "a": 0,
-    "e": "Răspunde la „pentru ce?”."
+    "e": "În ce scop este atentă? Pentru a înțelege lecția.",
+    "g": {
+     "3": "Cauza e înaintea acțiunii. Înțelegerea lecției e ce urmărește."
+    }
    },
    {
     "id": "ro3p-4",
@@ -120590,7 +120942,7 @@ window.BANK = {
     "t": "tf",
     "q": "Atributul adjectival poate determina un pronume.",
     "a": true,
-    "e": "Dumnealui mai îndrăzneț."
+    "e": "De exemplu, în „dumnealui mai îndrăzneț”, adjectivul determină pronumele „dumnealui”."
    },
    {
     "id": "ro3p-5",
@@ -120605,7 +120957,11 @@ window.BANK = {
      "loc"
     ],
     "a": 0,
-    "e": "De ce este slabă? Din cauza nemâncării."
+    "e": "De ce este slabă? Din cauza nemâncării.",
+    "g": {
+     "1": "Întreabă-te de ce este slabă, nu în ce scop sau cum.",
+     "2": "Întreabă-te de ce este slabă, nu în ce scop sau cum."
+    }
    },
    {
     "id": "ro3p-6",
@@ -120620,7 +120976,10 @@ window.BANK = {
      "de rimă"
     ],
     "a": 0,
-    "e": "Depinde de subiect și de verbul copulativ."
+    "e": "Depinde de subiect și de verbul copulativ.",
+    "g": {
+     "1": "Relația binară leagă doi termeni. Numele predicativ depinde de doi: subiectul și verbul."
+    }
    },
    {
     "id": "ro3p-7",
@@ -120629,7 +120988,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „fata surprinsă de emoții”, „surprinsă” este doar adjunct, nu și centru.",
     "a": false,
-    "e": "Este și adjunct (pentru „fata”), și centru (pentru „de emoții”)."
+    "e": "Este și adjunct (pentru „fata”), și centru (pentru „de emoții”).",
+    "g": "Uită-te în ambele părți: „surprinsă” depinde de „fata”, dar are și ea ceva care depinde de ea."
    }
   ],
   "unit": "romana-7-u3"
@@ -120652,7 +121012,10 @@ window.BANK = {
      "subiect"
     ],
     "a": 0,
-    "e": "Pronumele „ceva” e centrul grupului; „frumos” îl determină."
+    "e": "Pronumele „ceva” e centrul grupului; „frumos” îl determină.",
+    "g": {
+     "1": "Nu există verb copulativ. „Frumos” stă lângă pronumele „ceva”."
+    }
    },
    {
     "id": "ro4r-m2",
@@ -120676,7 +121039,11 @@ window.BANK = {
      "atribut adjectival"
     ],
     "a": 0,
-    "e": "Casa cui? acestora: genitiv."
+    "e": "Casa cui? acestora: genitiv.",
+    "g": {
+     "1": "„Acestora” poate fi și dativ, dar aici întrebarea e „a cui casă?”, nu „cui?”.",
+     "3": "„Acestora” ține locul posesorului și nu se acordă cu „casa”."
+    }
    },
    {
     "id": "ro4r-m4",
@@ -120691,7 +121058,11 @@ window.BANK = {
      "complement direct"
     ],
     "a": 0,
-    "e": "După verbul copulativ „este”: nume predicativ (relație ternară)."
+    "e": "După verbul copulativ „este”: nume predicativ (relație ternară).",
+    "g": {
+     "1": "Subiectul e „caietul”. Uită-te ce urmează după „este”.",
+     "2": "Atribut ar fi în „caietul meu”. Aici stă după verbul copulativ."
+    }
    },
    {
     "id": "ro4r-m5",
@@ -120706,7 +121077,10 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "Cine sunt? ăștia (subiect); „cine” e nume predicativ."
+    "e": "Cine sunt? ăștia (subiect); „cine” e nume predicativ.",
+    "g": {
+     "1": "Numele predicativ e „cine”. Întreabă: cine sunt?"
+    }
    },
    {
     "id": "ro4r-1",
@@ -120737,7 +121111,8 @@ window.BANK = {
     "t": "tf",
     "q": "Subiectul se află în relație de interdependență cu predicatul.",
     "a": true,
-    "e": "Așa îl descrie manualul; numele predicativ e în relație ternară."
+    "e": "Așa îl descrie manualul; numele predicativ e în relație ternară.",
+    "g": "Nici subiectul, nici predicatul nu e „șef”: fiecare îl cere pe celălalt."
    },
    {
     "id": "ro4r-3",
@@ -120752,7 +121127,12 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Determină un substantiv și se acordă cu el."
+    "e": "Determină un substantiv și se acordă cu el.",
+    "g": {
+     "3": "Numele predicativ are nevoie de un verb copulativ. Adjectivul pronominal stă lângă un substantiv.",
+     "1": "Subiect ar putea fi pronumele, care stă singur. Adjectivul pronominal însoțește un substantiv.",
+     "2": "Complement ar putea fi pronumele, care stă singur. Adjectivul pronominal însoțește un substantiv."
+    }
    },
    {
     "id": "ro4r-4",
@@ -120767,7 +121147,11 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Determină pronumele „acesta”, deci e atribut (adverbial)."
+    "e": "Determină pronumele „acesta”, deci e atribut (adverbial).",
+    "g": {
+     "1": "Arată un loc, dar determină pronumele „acesta”, nu un verb.",
+     "2": "Complementul prepozițional e cerut de un verb. Aici nu e niciunul."
+    }
    },
    {
     "id": "ro4r-5",
@@ -120782,7 +121166,10 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "Pronume reflexiv cu prepoziție, cerut de verb: complement prepozițional."
+    "e": "Pronume reflexiv cu prepoziție, cerut de verb: complement prepozițional.",
+    "g": {
+     "1": "Complementul direct e „îl”: pe cine ia? „Cu sine” are altă întrebare."
+    }
    },
    {
     "id": "ro4r-6",
@@ -120791,7 +121178,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „vina nimănui”, „nimănui” este complement indirect.",
     "a": false,
-    "e": "Determină substantivul „vina”: atribut pronominal genitival."
+    "e": "Determină substantivul „vina”: atribut pronominal genitival.",
+    "g": "„Nimănui” poate fi și dativ, dar aici întrebarea e „a cui vină?”."
    },
    {
     "id": "ro4r-7",
@@ -120806,7 +121194,11 @@ window.BANK = {
      "pronume nehotărât"
     ],
     "a": 0,
-    "e": "Leagă propoziția „care nu mai este” de „Sunt un popor”."
+    "e": "Leagă propoziția „care nu mai este” de „Sunt un popor”.",
+    "g": {
+     "1": "Semnul întrebării te poate păcăli. „Care” nu întreabă nimic: leagă două propoziții.",
+     "2": "Adjectivul ar însoți un substantiv. „Care” stă singur înaintea verbului."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -120829,7 +121221,11 @@ window.BANK = {
      "din rimă"
     ],
     "a": 0,
-    "e": "La persoana I sau a II-a: „Merg la școală”."
+    "e": "La persoana I sau a II-a: „Merg la școală”.",
+    "g": {
+     "1": "Substantivul lipsește, deci nici articol, nici prepoziție nu are. Uită-te la verb.",
+     "2": "Substantivul lipsește, deci nici articol, nici prepoziție nu are. Uită-te la verb."
+    }
    },
    {
     "id": "ro3n-m2",
@@ -120838,7 +121234,8 @@ window.BANK = {
     "t": "tf",
     "q": "Subiectul stă la cazul nominativ.",
     "a": true,
-    "e": "Verbul impune nominativul."
+    "e": "Verbul impune nominativul.",
+    "g": "Nominativul e cazul subiectului: cine? ce?"
    },
    {
     "id": "ro3n-m3",
@@ -120853,7 +121250,11 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Determină substantivul „carte”; genitiv."
+    "e": "Determină substantivul „carte”; genitiv.",
+    "g": {
+     "1": "Complementul direct e cerut de un verb. Aici nu e niciun verb, doar „cartea”.",
+     "3": "Numele predicativ ar cere un verb copulativ. Aici întrebarea e „a cui carte?”."
+    }
    },
    {
     "id": "ro3n-m4",
@@ -120868,7 +121269,10 @@ window.BANK = {
      "circumstanțial de loc"
     ],
     "a": 0,
-    "e": "Dativ."
+    "e": "Cui îi dau? Băiatului: dativ, complement indirect.",
+    "g": {
+     "1": "Complementul direct e „un sfat”: ce îi dau? „Băiatului” răspunde la „cui?”."
+    }
    },
    {
     "id": "ro3n-m5",
@@ -120883,7 +121287,10 @@ window.BANK = {
      "cauză"
     ],
     "a": 0,
-    "e": "Răspunde la „pentru ce?”."
+    "e": "În ce scop mergem? La cumpărături. Cumpărăturile nu sunt un loc.",
+    "g": {
+     "1": "Pare un loc, dar cumpărăturile sunt o activitate. Întreabă-te cu ce scop mergi."
+    }
    },
    {
     "id": "ro3n-1",
@@ -120920,7 +121327,11 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "După verbul copulativ „este”, cu prepoziție."
+    "e": "După verbul copulativ „este”, cu prepoziție.",
+    "g": {
+     "1": "Subiectul e „penarul”. „Din plastic” spune cum este el, după „este”.",
+     "3": "Atribut ar fi în „penarul din plastic”. Aici stă după verbul copulativ."
+    }
    },
    {
     "id": "ro3n-3",
@@ -120944,7 +121355,10 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Genitiv cu prepoziție."
+    "e": "Determină substantivul „lupta”, prin prepoziția „contra”.",
+    "g": {
+     "2": "Complementul indirect e cerut de un verb. Aici determină substantivul „lupta”."
+    }
    },
    {
     "id": "ro3n-5",
@@ -120953,7 +121367,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Mă gândesc la vacanță”: „la vacanță” este complement prepozițional.",
     "a": true,
-    "e": "Acuzativ cu prepoziție, după verbul „a se gândi”."
+    "e": "Acuzativ cu prepoziție, după verbul „a se gândi”.",
+    "g": "Pare un loc, dar întrebarea e „la ce te gândești?”, nu „unde?”."
    },
    {
     "id": "ro3n-6",
@@ -120968,7 +121383,7 @@ window.BANK = {
      "cauza"
     ],
     "a": 0,
-    "e": "Răspunde la „cum?”."
+    "e": "Cum scrie? Fără grabă."
    },
    {
     "id": "ro3n-7",
@@ -120983,7 +121398,11 @@ window.BANK = {
      "exprimat simplu"
     ],
     "a": 0,
-    "e": "Reiese din propoziția anterioară, la persoana a III-a."
+    "e": "Reiese din propoziția anterioară, la persoana a III-a.",
+    "g": {
+     "1": "Inclus e doar la persoana I și a II-a: „am ținut”. Aici e persoana a III-a.",
+     "3": "Subiectul nu apare în a doua propoziție. Îl afli din prima."
+    }
    }
   ],
   "unit": "romana-7-u3"
@@ -121006,7 +121425,11 @@ window.BANK = {
      "derivare"
     ],
     "a": 0,
-    "e": "Termenii nu depind unul de altul."
+    "e": "Termenii nu depind unul de altul.",
+    "g": {
+     "1": "La subordonare un termen îl lămurește pe celălalt. Aici animalul e și câine, și lup.",
+     "3": "Derivarea folosește prefixe și sufixe. Aici sunt două cuvinte întregi."
+    }
    },
    {
     "id": "ro1l-m2",
@@ -121030,7 +121453,12 @@ window.BANK = {
      "viață"
     ],
     "a": 0,
-    "e": "Departe, la distanță."
+    "e": "„Telefon” = voce la distanță; „televizor” = vezi la distanță.",
+    "g": {
+     "1": "Apă e „hidro-”. Gândește-te la „telescop” și „televizor”.",
+     "2": "Pământ e „geo-”. Gândește-te la „telescop” și „televizor”.",
+     "3": "Viață e „bio-”. Gândește-te la „telescop” și „televizor”."
+    }
    },
    {
     "id": "ro1l-m4",
@@ -121045,7 +121473,10 @@ window.BANK = {
      "cu majuscule și puncte"
     ],
     "a": 0,
-    "e": "ONU, nu O.N.U."
+    "e": "Se scrie „ONU”, „UE”, fără puncte între litere.",
+    "g": {
+     "1": "Se scria des „O.N.U.”, și încă e acceptat, dar altă variantă e preferată."
+    }
    },
    {
     "id": "ro1l-m5",
@@ -121054,7 +121485,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Dr.” este un cuvânt compus prin abreviere.",
     "a": false,
-    "e": "Este o simplă prescurtare."
+    "e": "Este o simplă prescurtare.",
+    "g": "„Dr.” se citește tot „doctor”. Un compus ca „ONU” se citește ca un cuvânt nou."
    },
    {
     "id": "ro1l-1",
@@ -121069,7 +121501,12 @@ window.BANK = {
      "Cluj-Napoca"
     ],
     "a": 0,
-    "e": "Un termen depinde de celălalt."
+    "e": "Un termen depinde de celălalt.",
+    "g": {
+     "1": "Aici termenii stau alături, fără ca unul să depindă de celălalt. Caută unul în care un cuvânt îl lămurește pe altul.",
+     "2": "Aici termenii stau alături, fără ca unul să depindă de celălalt. Caută unul în care un cuvânt îl lămurește pe altul.",
+     "3": "Aici termenii stau alături, fără ca unul să depindă de celălalt. Caută unul în care un cuvânt îl lămurește pe altul."
+    }
    },
    {
     "id": "ro1l-2",
@@ -121084,7 +121521,7 @@ window.BANK = {
      "fals"
     ],
     "a": 0,
-    "e": "Bio = referitor la viață."
+    "e": "„Biologie” = știința vieții; „biografie” = povestea unei vieți."
    },
    {
     "id": "ro1l-3",
@@ -121093,7 +121530,8 @@ window.BANK = {
     "t": "tf",
     "q": "Prezența cratimei hotărăște tipul compunerii.",
     "a": false,
-    "e": "Nu e un criteriu."
+    "e": "„Câine-lup” (alăturare) și „pierde-vară” (subordonare) au amândouă cratimă. Contează dacă un termen depinde de celălalt.",
+    "g": "Compară „câine-lup” cu „pierde-vară”: amândouă au cratimă, dar sunt compuse diferit."
    },
    {
     "id": "ro1l-4",
@@ -121130,7 +121568,10 @@ window.BANK = {
      "o literă"
     ],
     "a": 0,
-    "e": "Fragmente de cuvinte."
+    "e": "„Petr(ol)” + „rom(ânesc)” → „Petrom”.",
+    "g": {
+     "1": "Din inițiale ar ieși două litere. Aici au rămas bucăți mai mari din cuvinte."
+    }
    },
    {
     "id": "ro1l-6",
@@ -121139,7 +121580,8 @@ window.BANK = {
     "t": "tf",
     "q": "Familia lexicală include și cuvintele compuse.",
     "a": true,
-    "e": "Alături de derivate și de cuvinte trecute în altă clasă."
+    "e": "Alături de derivate și de cuvinte trecute în altă clasă.",
+    "g": "Familia lexicală nu are doar derivate: intră și compusele de la același cuvânt de bază."
    },
    {
     "id": "ro1l-7",
@@ -121154,7 +121596,12 @@ window.BANK = {
      "ca să"
     ],
     "a": 0,
-    "e": "Art. e doar prescurtare."
+    "e": "„Art.” e doar o prescurtare: îl citești tot „articol”.",
+    "g": {
+     "1": "Acesta e format din două cuvinte, deci e compus. Caută doar o prescurtare.",
+     "2": "Acesta e format din două cuvinte, deci e compus. Caută doar o prescurtare.",
+     "3": "Acesta e format din două cuvinte, deci e compus. Caută doar o prescurtare."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -121177,7 +121624,10 @@ window.BANK = {
      "simbolic"
     ],
     "a": 0,
-    "e": "Se ciocnesc preotul și un grup de oameni."
+    "e": "Se ciocnesc preotul și un grup de oameni.",
+    "g": {
+     "1": "Conflictul interior e în sufletul unui singur personaj. Aici sunt două tabere."
+    }
    },
    {
     "id": "ro2d-m2",
@@ -121186,7 +121636,8 @@ window.BANK = {
     "t": "tf",
     "q": "Disperarea preotului din biserică ilustrează un conflict interior.",
     "a": true,
-    "e": "Zbuciumul e în sufletul lui."
+    "e": "Zbuciumul e în sufletul lui.",
+    "g": "Nu se ceartă cu nimeni: lupta e cu propriile gânduri."
    },
    {
     "id": "ro2d-m3",
@@ -121201,7 +121652,10 @@ window.BANK = {
      "mici"
     ],
     "a": 0,
-    "e": "Are profunzime, evoluează."
+    "e": "Are profunzime, evoluează.",
+    "g": {
+     "1": "Bidimensional înseamnă plat. Așa e personajul simplu."
+    }
    },
    {
     "id": "ro2d-m4",
@@ -121210,7 +121664,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un personaj simplu își schimbă trăsăturile pe parcurs.",
     "a": false,
-    "e": "Personajul simplu rămâne egal cu sine."
+    "e": "Personajul simplu rămâne egal cu sine.",
+    "g": "Ai schimbat perechea: cel care se schimbă e personajul complex."
    },
    {
     "id": "ro2d-m5",
@@ -121219,7 +121674,8 @@ window.BANK = {
     "t": "tf",
     "q": "Zodia unui om îi arată sigur trăsăturile, conform științei.",
     "a": false,
-    "e": "Nu există dovezi științifice pentru astrologie."
+    "e": "Nu există dovezi științifice pentru astrologie.",
+    "g": "Zodiile sunt o credință veche. Trăsăturile se văd din fapte."
    },
    {
     "id": "ro2d-1",
@@ -121325,7 +121781,10 @@ window.BANK = {
      "nu arată conflict"
     ],
     "a": 0,
-    "e": "Părintele ezită, între dorință și teamă."
+    "e": "Părintele ezită, între dorință și teamă.",
+    "g": {
+     "1": "Nu se ciocnește cu altcineva: „nu cuteza” arată o ezitare în sinea lui."
+    }
    }
   ],
   "unit": "romana-7-u2"
@@ -121348,7 +121807,11 @@ window.BANK = {
      "copulativă"
     ],
     "a": 0,
-    "e": "Exprimă alternativa."
+    "e": "„Sau” arată că alegi între două variante: „Vii sau pleci?”",
+    "g": {
+     "1": "Adversativele opun: „dar”, „iar”, „ci”. „Sau” te pune să alegi.",
+     "3": "Copulativele adună: „și”, „nici”. „Sau” te pune să alegi."
+    }
    },
    {
     "id": "ro1j-m2",
@@ -121357,7 +121820,7 @@ window.BANK = {
     "t": "tf",
     "q": "Conjuncția este o parte de vorbire neflexibilă.",
     "a": true,
-    "e": "Nu își schimbă forma."
+    "e": "Conjuncția are mereu aceeași formă: „și”, „dar”, „sau”."
    },
    {
     "id": "ro1j-m3",
@@ -121372,7 +121835,12 @@ window.BANK = {
      "deci"
     ],
     "a": 0,
-    "e": "Și exprimă asocierea."
+    "e": "„Și” pune lucrurile împreună: „Citesc și scriu.”",
+    "g": {
+     "1": "„Dar” opune, deci e adversativă.",
+     "2": "„Sau” te pune să alegi, deci e disjunctivă.",
+     "3": "„Deci” trage o concluzie, deci e concluzivă."
+    }
    },
    {
     "id": "ro1j-m4",
@@ -121387,7 +121855,11 @@ window.BANK = {
      "între prepoziție și substantiv"
     ],
     "a": 0,
-    "e": "Înainte de adversative."
+    "e": "„Vreau, dar nu pot.” Înaintea conjuncțiilor adversative se pune virgulă.",
+    "g": {
+     "2": "Subiectul și predicatul nu se despart niciodată prin virgulă.",
+     "1": "În interiorul propoziției, „deci” nu se desparte: „Am început deci lecția.”"
+    }
    },
    {
     "id": "ro1j-m5",
@@ -121396,7 +121868,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Însă” în mijlocul propoziției se izolează prin virgule.",
     "a": false,
-    "e": "Nu se izolează."
+    "e": "„Voia însă să plece.” În interiorul propoziției, „însă” nu se desparte prin virgule.",
+    "g": "„Însă” cere virgulă doar când leagă două propoziții și stă la începutul celei de-a doua."
    },
    {
     "id": "ro1j-1",
@@ -121411,7 +121884,11 @@ window.BANK = {
      "concluzivă"
     ],
     "a": 0,
-    "e": "Exprimă opoziția."
+    "e": "„Ci” opune: „Nu citesc, ci scriu.”",
+    "g": {
+     "1": "Copulativele adună. „Ci” corectează: nu asta, ci cealaltă.",
+     "2": "Disjunctivele te pun să alegi. „Ci” corectează: nu asta, ci cealaltă."
+    }
    },
    {
     "id": "ro1j-2",
@@ -121457,7 +121934,12 @@ window.BANK = {
      "dar"
     ],
     "a": 0,
-    "e": "Fiindcă leagă propoziții diferite ca fel."
+    "e": "Fiindcă leagă propoziții diferite ca fel.",
+    "g": {
+     "1": "Aceasta leagă propoziții de același fel, deci e coordonatoare. Caută una care introduce o cauză.",
+     "2": "Aceasta leagă propoziții de același fel, deci e coordonatoare. Caută una care introduce o cauză.",
+     "3": "Aceasta leagă propoziții de același fel, deci e coordonatoare. Caută una care introduce o cauză."
+    }
    },
    {
     "id": "ro1j-5",
@@ -121472,7 +121954,12 @@ window.BANK = {
      "Sau vii sau pleci,"
     ],
     "a": 0,
-    "e": "Al doilea termen din pereche e precedat de virgulă."
+    "e": "Al doilea termen din pereche e precedat de virgulă.",
+    "g": {
+     "1": "Caută al doilea „sau”: virgula stă chiar înaintea lui.",
+     "2": "Caută al doilea „sau”: virgula stă chiar înaintea lui.",
+     "3": "Caută al doilea „sau”: virgula stă chiar înaintea lui."
+    }
    },
    {
     "id": "ro1j-6",
@@ -121496,7 +121983,10 @@ window.BANK = {
      "disjunctivă"
     ],
     "a": 0,
-    "e": "Arată concluzia; nu se desparte prin virgulă aici."
+    "e": "Arată concluzia; nu se desparte prin virgulă aici.",
+    "g": {
+     "2": "Adversativele opun: „dar”, „însă”. „Deci” arată ce rezultă."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -121519,7 +122009,10 @@ window.BANK = {
      "doar sportive"
     ],
     "a": 0,
-    "e": "Manualul le împarte în religioase și laice."
+    "e": "Manualul le împarte în religioase și laice.",
+    "g": {
+     "1": "Nu toate țin de credință. Gândește-te și la obiceiurile de la muncă sau de la sărbătorile satului."
+    }
    },
    {
     "id": "ro1g-m2",
@@ -121528,7 +122021,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tradiția presupune păstrarea conștientă a obiceiurilor.",
     "a": true,
-    "e": "Obiceiul poate funcționa firesc; tradiția e conștientă."
+    "e": "Obiceiul poate funcționa firesc; tradiția e conștientă.",
+    "g": "Obiceiul îl poți face fără să te gândești. Tradiția e păstrată dinadins."
    },
    {
     "id": "ro1g-m3",
@@ -121558,7 +122052,7 @@ window.BANK = {
      "închiderea granițelor"
     ],
     "a": 0,
-    "e": "Preluare sau îmbogățire."
+    "e": "Vecinii împrumută obiceiuri unii de la alții sau și le îmbogățesc."
    },
    {
     "id": "ro1g-m5",
@@ -121567,7 +122061,7 @@ window.BANK = {
     "t": "tf",
     "q": "Sibiu a fost capitală europeană a culturii în 2007.",
     "a": true,
-    "e": "Timișoara, în 2023."
+    "e": "Sibiu în 2007; Timișoara în 2023."
    },
    {
     "id": "ro1g-1",
@@ -121582,7 +122076,7 @@ window.BANK = {
      "plecare"
     ],
     "a": 0,
-    "e": "De aici vine „tradiție”."
+    "e": "„Traditio” = transmitere: obiceiul trece de la o generație la alta."
    },
    {
     "id": "ro1g-2",
@@ -121591,7 +122085,8 @@ window.BANK = {
     "t": "tf",
     "q": "Originea obiceiurilor se poate stabili exact.",
     "a": false,
-    "e": "Manualul spune că originea e imposibil de localizat în timp."
+    "e": "Manualul spune că originea e imposibil de localizat în timp.",
+    "g": "Obiceiurile s-au transmis din vorbă în vorbă. Nimeni nu a notat când au început."
    },
    {
     "id": "ro1g-3",
@@ -121628,7 +122123,7 @@ window.BANK = {
      "berberii"
     ],
     "a": 0,
-    "e": "Sașii."
+    "e": "Sașii, comunitate germană așezată în Transilvania din Evul Mediu."
    },
    {
     "id": "ro1g-5",
@@ -121652,7 +122147,7 @@ window.BANK = {
      "Suceava"
     ],
     "a": 0,
-    "e": "Timișoara."
+    "e": "Timișoara în 2023; Sibiu fusese în 2007."
    },
    {
     "id": "ro1g-7",
@@ -121690,7 +122185,10 @@ window.BANK = {
      "deznodământul"
     ],
     "a": 0,
-    "e": "Începe cu căutarea biletelor; expozițiunea vine după."
+    "e": "Începe cu căutarea biletelor; expozițiunea vine după.",
+    "g": {
+     "1": "De obicei expozițiunea e prima, dar Caragiale schimbă ordinea. Textul începe direct cu biletele căutate."
+    }
    },
    {
     "id": "ro4z-m2",
@@ -121736,7 +122234,12 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Determină un substantiv și se acordă cu el."
+    "e": "Determină un substantiv și se acordă cu el.",
+    "g": {
+     "3": "Numele predicativ are nevoie de un verb copulativ. Adjectivul pronominal stă lângă un substantiv.",
+     "1": "Subiect ar putea fi pronumele, care stă singur. Adjectivul pronominal însoțește un substantiv.",
+     "2": "Complement ar putea fi pronumele, care stă singur. Adjectivul pronominal însoțește un substantiv."
+    }
    },
    {
     "id": "ro4z-m5",
@@ -121751,7 +122254,10 @@ window.BANK = {
      "complement direct"
     ],
     "a": 0,
-    "e": "Părerea cui? oricui: genitiv."
+    "e": "Părerea cui? oricui: genitiv.",
+    "g": {
+     "1": "„Oricui” poate fi și dativ, dar aici întrebarea e „a cui părere?”."
+    }
    },
    {
     "id": "ro4z-1",
@@ -121766,7 +122272,10 @@ window.BANK = {
      "adjectiv relativ, pronume nehotărât"
     ],
     "a": 0,
-    "e": "„Fiecare” însoțește „număr”; „nimeni” stă singur, subiect."
+    "e": "„Fiecare” însoțește „număr”; „nimeni” stă singur, subiect.",
+    "g": {
+     "1": "Ai inversat: „fiecare” are lângă el substantivul „număr”, iar „nimeni” stă singur."
+    }
    },
    {
     "id": "ro4z-2",
@@ -121812,7 +122321,11 @@ window.BANK = {
      "adjectiv demonstrativ"
     ],
     "a": 0,
-    "e": "Forma literară: aceștia. Stă singur, deci e pronume."
+    "e": "Forma literară: aceștia. Stă singur, deci e pronume.",
+    "g": {
+     "1": "Pronumele personal ar fi „ei”. „Ăștia” arată cu degetul: aproape sau departe.",
+     "3": "Adjectivul ar însoți un substantiv: „oamenii ăștia”. Aici stă singur."
+    }
    },
    {
     "id": "ro4z-5",
@@ -121827,7 +122340,11 @@ window.BANK = {
      "confirmarea"
     ],
     "a": 0,
-    "e": "Ceva se întâmplă în ciuda unui obstacol."
+    "e": "Ceva se întâmplă în ciuda unui obstacol.",
+    "g": {
+     "1": "Cauza e „pentru că”. „Totuși” arată că ceva se întâmplă în ciuda unei piedici.",
+     "2": "Concluzia e „deci”. „Totuși” arată că ceva se întâmplă în ciuda unei piedici."
+    }
    },
    {
     "id": "ro4z-6",
@@ -121851,7 +122368,12 @@ window.BANK = {
      "înseși"
     ],
     "a": 0,
-    "e": "Feminin singular, persoana a III-a, N.: însăși."
+    "e": "Feminin singular, persoana a III-a, N.: însăși.",
+    "g": {
+     "1": "„Însuși” e masculin. „Directoarea” e feminin.",
+     "2": "„Înșiși” e masculin plural. „Directoarea” e feminin singular.",
+     "3": "„Înseși” e pentru plural sau pentru dativ: „directoarei înseși”. Aici e nominativ singular."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -121874,7 +122396,10 @@ window.BANK = {
      "nicăieri"
     ],
     "a": 0,
-    "e": "Prefixul se adaugă înainte."
+    "e": "Prefixul se adaugă înainte.",
+    "g": {
+     "1": "Înaintea rădăcinii stă prefixul: „pre-” înseamnă înainte."
+    }
    },
    {
     "id": "ro1k-m2",
@@ -121883,7 +122408,8 @@ window.BANK = {
     "t": "tf",
     "q": "Prefixul „ex-” se scrie cu cratimă.",
     "a": true,
-    "e": "Singura excepție."
+    "e": "„Ex-ministru”, „ex-campion”. Celelalte prefixe se lipesc de cuvânt.",
+    "g": "Celelalte prefixe se lipesc: „străvechi”, „neatent”. „Ex-” face excepție."
    },
    {
     "id": "ro1k-m3",
@@ -121913,7 +122439,10 @@ window.BANK = {
      "neologism"
     ],
     "a": 0,
-    "e": "În- + lemn + -i."
+    "e": "„În-” + „lemn” + „-i”: prefixul și sufixul se adaugă deodată. „A lemni” nu există.",
+    "g": {
+     "1": "Compusele au două cuvinte. Aici e unul singur, „lemn”, cu ceva în față și ceva la sfârșit."
+    }
    },
    {
     "id": "ro1k-m5",
@@ -121937,7 +122466,7 @@ window.BANK = {
      "-ve"
     ],
     "a": 0,
-    "e": "Stră- + vechi."
+    "e": "„Stră-” + „vechi” = foarte vechi. La fel: „străbun”."
    },
    {
     "id": "ro1k-2",
@@ -121952,7 +122481,11 @@ window.BANK = {
      "-os"
     ],
     "a": 0,
-    "e": "Inim + -os."
+    "e": "„Inimă” → „inim-” + „-os”.",
+    "g": {
+     "2": "„Inimos” e cuvântul întreg, cu sufix cu tot. Scoate-l pe „-os”.",
+     "3": "„-os” e sufixul. Rădăcina e ce rămâne."
+    }
    },
    {
     "id": "ro1k-3",
@@ -121961,7 +122494,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sufixele gramaticale formează cuvinte noi.",
     "a": false,
-    "e": "Formează forme diferite ale aceluiași cuvânt."
+    "e": "Formează forme diferite ale aceluiași cuvânt.",
+    "g": "„Copil” și „copiii” sunt același cuvânt, în forme diferite. Cuvinte noi fac sufixele lexicale."
    },
    {
     "id": "ro1k-4",
@@ -121998,7 +122532,11 @@ window.BANK = {
      "prin abreviere"
     ],
     "a": 0,
-    "e": "Parasintetic."
+    "e": "„În-” + „verz” (verde) + „-i”: derivat parasintetic.",
+    "g": {
+     "1": "Încearcă să scoți doar una dintre ele: „a verzi” și „înverz” nu există. S-au adăugat amândouă deodată.",
+     "2": "Încearcă să scoți doar una dintre ele: „a verzi” și „înverz” nu există. S-au adăugat amândouă deodată."
+    }
    },
    {
     "id": "ro1k-6",
@@ -122022,7 +122560,10 @@ window.BANK = {
      "imperativ"
     ],
     "a": 0,
-    "e": "Copilașul → copilaș."
+    "e": "„Copilașul” → „copilaș”: fără articol rămâne sufixul „-aș”.",
+    "g": {
+     "1": "La plural se adaugă altă terminație, gramaticală. Caută forma din dicționar."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -122045,7 +122586,10 @@ window.BANK = {
      "vocativ"
     ],
     "a": 0,
-    "e": "Fără impresii personale."
+    "e": "„Are ochii căprui”: spui ce se vede, fără impresii.",
+    "g": {
+     "1": "Persoana I aduce impresiile tale, deci descrierea devine subiectivă."
+    }
    },
    {
     "id": "ro3k-m2",
@@ -122069,7 +122613,10 @@ window.BANK = {
      "inversiune"
     ],
     "a": 0,
-    "e": "Pletele sunt asemănate cu un râu."
+    "e": "Pletele sunt asemănate cu un râu.",
+    "g": {
+     "2": "Comparația ar avea „ca”: „curg ca un râu”. Aici „ca” lipsește."
+    }
    },
    {
     "id": "ro3k-m4",
@@ -122084,7 +122631,7 @@ window.BANK = {
      "furie"
     ],
     "a": 0,
-    "e": "Este expresia bucuriei."
+    "e": "Când te bucuri, colțurile gurii și obrajii se ridică."
    },
    {
     "id": "ro3k-m5",
@@ -122093,7 +122640,7 @@ window.BANK = {
     "t": "tf",
     "q": "Mitul lui Pygmalion e legat de un sculptor care se îndrăgostește de propria statuie.",
     "a": true,
-    "e": "Statuia e Galateea."
+    "e": "Pygmalion s-a îndrăgostit de statuia lui, Galateea."
    },
    {
     "id": "ro3k-1",
@@ -122130,7 +122677,12 @@ window.BANK = {
      "Fața ei e o poveste frumoasă."
     ],
     "a": 0,
-    "e": "Informații reale, fără figuri de stil."
+    "e": "Informații reale, fără figuri de stil.",
+    "g": {
+     "1": "Aceasta are o figură de stil sau o impresie. Caută propoziția pe care o poate verifica oricine.",
+     "2": "Aceasta are o figură de stil sau o impresie. Caută propoziția pe care o poate verifica oricine.",
+     "3": "Aceasta are o figură de stil sau o impresie. Caută propoziția pe care o poate verifica oricine."
+    }
    },
    {
     "id": "ro3k-3",
@@ -122139,7 +122691,7 @@ window.BANK = {
     "t": "tf",
     "q": "Epitetele din „Păru-i galben… ochii ei albaștri” sunt cromatice.",
     "a": true,
-    "e": "Arată culori."
+    "e": "„Galben” și „albaștri” arată culori, deci sunt epitete cromatice."
    },
    {
     "id": "ro3k-4",
@@ -122154,7 +122706,10 @@ window.BANK = {
      "niciodată"
     ],
     "a": 0,
-    "e": "După elemente și proprietăți."
+    "e": "După elemente și proprietăți.",
+    "g": {
+     "1": "Întâi îi arăți cititorului detaliile. Impresia le adună."
+    }
    },
    {
     "id": "ro3k-5",
@@ -122169,7 +122724,11 @@ window.BANK = {
      "„Fața ei lucesc în lună”"
     ],
     "a": 0,
-    "e": "Basmele nu stau, de fapt, în ochi."
+    "e": "Basmele nu stau, de fapt, în ochi.",
+    "g": {
+     "1": "Aici doar i se spune culoarea: e un epitet. La metaforă, un lucru ia locul altuia.",
+     "2": "Aici doar i se spune culoarea: e un epitet. La metaforă, un lucru ia locul altuia."
+    }
    },
    {
     "id": "ro3k-6",
@@ -122240,7 +122799,10 @@ window.BANK = {
      "1000"
     ],
     "a": 0,
-    "e": "Cel puțin 150, până la aproximativ 300."
+    "e": "Cel puțin 150, până la aproximativ 300.",
+    "g": {
+     "1": "Atât ar avea un paragraf scurt. Descrierea are introducere, cuprins și încheiere."
+    }
    },
    {
     "id": "ro3q-m4",
@@ -122255,7 +122817,7 @@ window.BANK = {
      "o poezie"
     ],
     "a": 0,
-    "e": "Apoi transcrii."
+    "e": "Verifici ciorna cu grila, corectezi, apoi transcrii."
    },
    {
     "id": "ro3q-m5",
@@ -122316,7 +122878,10 @@ window.BANK = {
      "inversiune"
     ],
     "a": 0,
-    "e": "Cuvântul „ca” leagă termenii."
+    "e": "Cuvântul „ca” leagă termenii.",
+    "g": {
+     "1": "Enumerația înșiră mai mulți termeni. Caută cuvântul „ca”."
+    }
    },
    {
     "id": "ro3q-4",
@@ -122325,7 +122890,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ciorna este varianta finală, transcrisă.",
     "a": false,
-    "e": "E prima formă; urmează verificarea și transcrierea."
+    "e": "E prima formă; urmează verificarea și transcrierea.",
+    "g": "Pe ciornă mai corectezi. Varianta finală vine după verificare."
    },
    {
     "id": "ro3q-5",
@@ -122355,7 +122921,7 @@ window.BANK = {
      "titlul"
     ],
     "a": 0,
-    "e": "Apoi planul și ciorna."
+    "e": "Întâi observi și notezi detaliile, apoi faci planul și ciorna."
    },
    {
     "id": "ro3q-7",
@@ -122387,7 +122953,7 @@ window.BANK = {
      "să-l traduci"
     ],
     "a": 0,
-    "e": "Apoi ideile și figurile."
+    "e": "Întâi înțelegi ce fel de text este, apoi cauți ideile și figurile de stil."
    },
    {
     "id": "ro3r-m2",
@@ -122396,7 +122962,8 @@ window.BANK = {
     "t": "tf",
     "q": "Comentariul poate folosi multe exclamații și exprimări metaforice.",
     "a": false,
-    "e": "Limbajul trebuie sobru și concis."
+    "e": "Limbajul trebuie sobru și concis.",
+    "g": "Exclamațiile arată emoția ta. Comentariul explică textul, liniștit și clar."
    },
    {
     "id": "ro3r-m3",
@@ -122411,7 +122978,7 @@ window.BANK = {
      "persoana I, plural, viitor"
     ],
     "a": 0,
-    "e": "Povestești ce ai trăit."
+    "e": "Povestești ce ai simțit tu, într-un moment care a trecut: „Eram…”, „Am simțit…”."
    },
    {
     "id": "ro3r-m4",
@@ -122426,7 +122993,10 @@ window.BANK = {
      "doar cu impresii"
     ],
     "a": 0,
-    "e": "Așa cere manualul."
+    "e": "Manualul cere să începi cu impresia generală și apoi să adaugi detaliile.",
+    "g": {
+     "1": "Ai inversat ordinea. La emoție începi cu starea generală."
+    }
    },
    {
     "id": "ro3r-m5",
@@ -122472,7 +123042,7 @@ window.BANK = {
      "plictiseala"
     ],
     "a": 0,
-    "e": "Cu uimire și neastâmpăr."
+    "e": "Poezia e plină de uimire și de neastâmpăr: bucuria de a trăi."
    },
    {
     "id": "ro3r-3",
@@ -122481,7 +123051,7 @@ window.BANK = {
     "t": "tf",
     "q": "Verbele la conjunctiv din „Dorința” arată dorințe.",
     "a": true,
-    "e": "Să ies, să întreb."
+    "e": "„Să ies”, „să întreb”: conjunctivul arată ce și-ar dori, nu ce s-a întâmplat."
    },
    {
     "id": "ro3r-4",
@@ -122496,7 +123066,7 @@ window.BANK = {
      "o definiție"
     ],
     "a": 0,
-    "e": "Când și cum te simțeai."
+    "e": "Cititorul trebuie să știe de la început când se petrece și cum te simțeai."
    },
    {
     "id": "ro3r-5",
@@ -122511,7 +123081,10 @@ window.BANK = {
      "în paranteză, rezumat"
     ],
     "a": 0,
-    "e": "Reproduci exact."
+    "e": "Copiezi exact cuvintele autorului și le pui între ghilimele.",
+    "g": {
+     "2": "Dacă schimbi cuvintele, nu mai e citat, ci o reformulare."
+    }
    },
    {
     "id": "ro3r-6",
@@ -122520,7 +123093,8 @@ window.BANK = {
     "t": "tf",
     "q": "Descrierea unei emoții trebuie să aibă 5–10 rânduri.",
     "a": false,
-    "e": "Compunerea are 150–300 de cuvinte; 5–10 rânduri e comentariul grupei."
+    "e": "Compunerea are 150–300 de cuvinte; 5–10 rânduri e comentariul grupei.",
+    "g": "Ai luat numărul de la comentariul grupei. Compunerea e mult mai lungă."
    },
    {
     "id": "ro3r-7",
@@ -122535,7 +123109,10 @@ window.BANK = {
      "rime"
     ],
     "a": 0,
-    "e": "Însușiri ale dimineții."
+    "e": "Ambele arată însușiri deosebite ale dimineții, deci sunt epitete.",
+    "g": {
+     "1": "Comparația ar avea „ca”. Aici sunt doar însușiri puse lângă substantiv."
+    }
    }
   ],
   "unit": "romana-7-u3"
@@ -122558,7 +123135,11 @@ window.BANK = {
      "dolor"
     ],
     "a": 0,
-    "e": "Dolus = durere."
+    "e": "„Dor” vine din latina populară, din „dolus” = durere.",
+    "g": {
+     "3": "„Dolor” înseamnă și el durere în latină, dar „dor” vine de la o formă înrudită, din latina populară.",
+     "1": "„Dormire” a dat „a dormi”. Seamănă doar la început."
+    }
    },
    {
     "id": "ro3i-m2",
@@ -122567,7 +123148,7 @@ window.BANK = {
     "t": "tf",
     "q": "Doina a fost inclusă de UNESCO în patrimoniul imaterial în 2009.",
     "a": true,
-    "e": "Pe lista reprezentativă."
+    "e": "Doina e pe lista reprezentativă a patrimoniului imaterial din 2009."
    },
    {
     "id": "ro3i-m3",
@@ -122582,7 +123163,10 @@ window.BANK = {
      "Ion Creangă"
     ],
     "a": 0,
-    "e": "Heliade Rădulescu i-a făcut balada."
+    "e": "Heliade Rădulescu i-a făcut balada.",
+    "g": {
+     "1": "Heliade Rădulescu a scris balada „Zburătorul”. Prima mențiune e mai veche, din secolul al XVIII-lea."
+    }
    },
    {
     "id": "ro3i-m4",
@@ -122597,7 +123181,11 @@ window.BANK = {
      "1 martie"
     ],
     "a": 0,
-    "e": "14 februarie e Ziua îndrăgostiților."
+    "e": "14 februarie e Ziua îndrăgostiților.",
+    "g": {
+     "1": "14 februarie e Ziua îndrăgostiților, venită din Occident.",
+     "3": "1 martie e ziua mărțișorului."
+    }
    },
    {
     "id": "ro3i-m5",
@@ -122643,7 +123231,12 @@ window.BANK = {
      "ascunselea"
     ],
     "a": 0,
-    "e": "Se joacă la prânz."
+    "e": "La prânz, fetele fug, iar băieții le prind: „zburătoritul”.",
+    "g": {
+     "1": "Acesta e un joc de copii. Numele căutat vine de la „Zburător”.",
+     "2": "Acesta e un joc de copii. Numele căutat vine de la „Zburător”.",
+     "3": "Acesta e un joc de copii. Numele căutat vine de la „Zburător”."
+    }
    },
    {
     "id": "ro3i-3",
@@ -122697,7 +123290,7 @@ window.BANK = {
      "Hades"
     ],
     "a": 0,
-    "e": "Eros e zeul iubirii."
+    "e": "Eros e zeul grec al iubirii."
    },
    {
     "id": "ro3i-7",
@@ -122706,7 +123299,8 @@ window.BANK = {
     "t": "tf",
     "q": "Doina are ritm strict și mereu aceeași scară melodică.",
     "a": false,
-    "e": "Are scară unitonală și ritm liber."
+    "e": "Are scară unitonală și ritm liber.",
+    "g": "Ritmul liber lasă cântărețul să lungească notele după cum simte."
    }
   ],
   "unit": "romana-7-u3"
@@ -122729,7 +123323,10 @@ window.BANK = {
      "un scriitor de basme populare"
     ],
     "a": 0,
-    "e": "Comediile lui (O scrisoare pierdută, O noapte furtunoasă) sunt cele mai cunoscute; a scris și proză, ca Două loturi."
+    "e": "Comediile lui (O scrisoare pierdută, O noapte furtunoasă) sunt cele mai cunoscute; a scris și proză, ca Două loturi.",
+    "g": {
+     "3": "Basmele populare sunt legate de Ispirescu. Caragiale e cunoscut mai ales pentru teatru."
+    }
    },
    {
     "id": "ro4a-m2",
@@ -122744,7 +123341,11 @@ window.BANK = {
      "la căpitanul Pandele"
     ],
     "a": 2,
-    "e": "Biletele cad dintr-un vraf de hârtii din sertarul biroului său de la minister."
+    "e": "Biletele cad dintr-un vraf de hârtii din sertarul biroului său de la minister.",
+    "g": {
+     "0": "Acolo le caută la început. Jacheta fusese deja dată chivuței.",
+     "1": "De la ea nu obține nimic: biletele nu erau în jachetă."
+    }
    },
    {
     "id": "ro4a-m3",
@@ -122753,7 +123354,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lefter nu încasează banii pentru că numerele câștigaseră fiecare la cealaltă loterie.",
     "a": true,
-    "e": "Bancherul îi explică: „Dumneata ai la una tocmai numărul care a câștigat la cealaltă și... viceversa”."
+    "e": "Bancherul îi explică: „Dumneata ai la una tocmai numărul care a câștigat la cealaltă și... viceversa”.",
+    "g": "Pare o glumă, dar chiar asta înseamnă „viceversa”: numerele erau bune, însă la loteria cealaltă."
    },
    {
     "id": "ro4a-m4",
@@ -122768,7 +123370,10 @@ window.BANK = {
      "nu există narator"
     ],
     "a": 2,
-    "e": "Naratorul povestește despre Lefter („D. Lefter sare să deschidă...”), deci la persoana a III-a."
+    "e": "Naratorul povestește despre Lefter („D. Lefter sare să deschidă...”), deci la persoana a III-a.",
+    "g": {
+     "0": "La persoana I ar spune „am găsit biletele”. Aici se vorbește despre Lefter: „el”."
+    }
    },
    {
     "id": "ro4a-m5",
@@ -122805,7 +123410,12 @@ window.BANK = {
      "relatarea exactă a unor fapte reale, cu sursă"
     ],
     "a": 3,
-    "e": "Relatarea faptelor reale, cu surse, e specifică textelor nonliterare (știre, articol)."
+    "e": "Relatarea faptelor reale, cu surse, e specifică textelor nonliterare (știre, articol).",
+    "g": {
+     "0": "Aceasta e o trăsătură a textului literar. Citește din nou: se cere cea care NU este.",
+     "1": "Aceasta e o trăsătură a textului literar. Citește din nou: se cere cea care NU este.",
+     "2": "Aceasta e o trăsătură a textului literar. Citește din nou: se cere cea care NU este."
+    }
    },
    {
     "id": "ro4a-2",
@@ -122829,7 +123439,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lefter cumpărase biletele cu banii lui, fără să promită nimic nimănui.",
     "a": false,
-    "e": "Le cumpărase cu bani împrumutați de la căpitanul Pandele, căruia îi promisese zece la sută din câștig."
+    "e": "Le cumpărase cu bani împrumutați de la căpitanul Pandele, căruia îi promisese zece la sută din câștig.",
+    "g": "Gândește-te de ce îl caută căpitanul Pandele: și el avea parte din câștig."
    },
    {
     "id": "ro4a-4",
@@ -122905,7 +123516,11 @@ window.BANK = {
      "să văd voi"
     ],
     "a": 0,
-    "e": "Forma literară: vreau să văd."
+    "e": "Forma literară: vreau să văd.",
+    "g": {
+     "1": "„Voi vedea” e viitorul: ce va fi. „Voi să văz” arată o dorință.",
+     "2": "„Vroi” și „văz” sunt tot forme neliterare."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -122952,7 +123567,11 @@ window.BANK = {
      "un dicționar"
     ],
     "a": 0,
-    "e": "Enciclopedia generală (universală) cuprinde toate domeniile; cea tematică, unul singur."
+    "e": "Enciclopedia generală (universală) cuprinde toate domeniile; cea tematică, unul singur.",
+    "g": {
+     "1": "Generală înseamnă din toate domeniile. Aici e unul singur.",
+     "3": "Dicționarul explică sensul cuvintelor. Enciclopedia dă informații despre lucruri."
+    }
    },
    {
     "id": "ro4e-m4",
@@ -122967,7 +123586,10 @@ window.BANK = {
      "liric"
     ],
     "a": 0,
-    "e": "Folosește mai multe moduri de expresie: lingvistic și vizual."
+    "e": "Folosește mai multe moduri de expresie: lingvistic și vizual.",
+    "g": {
+     "1": "„Mono-” înseamnă unul singur. Aici sunt și cuvinte, și imagini."
+    }
    },
    {
     "id": "ro4e-m5",
@@ -123013,7 +123635,10 @@ window.BANK = {
      "nonliterar, doar cu imagini"
     ],
     "a": 0,
-    "e": "Informează (nonliterar), e scris în paragrafe (continuu), are imagini (multimodal)."
+    "e": "Informează (nonliterar), e scris în paragrafe (continuu), are imagini (multimodal).",
+    "g": {
+     "1": "Articolul informează despre un lucru real, deci e nonliterar."
+    }
    },
    {
     "id": "ro4e-3",
@@ -123046,7 +123671,8 @@ window.BANK = {
     "t": "tf",
     "q": "Exportul de porțelan chinezesc a început în epoca Ming.",
     "a": false,
-    "e": "A început sub dinastia Tang (618–907); obiecte au fost găsite în Irak, Egipt și Africa de Est."
+    "e": "A început sub dinastia Tang (618–907); obiecte au fost găsite în Irak, Egipt și Africa de Est.",
+    "g": "Ming e dinastia porțelanului trimis în Europa. Exportul în Asia și Africa a început mult mai devreme."
    },
    {
     "id": "ro4e-6",
@@ -123061,7 +123687,10 @@ window.BANK = {
      "un roman"
     ],
     "a": 0,
-    "e": "Tratează un singur subiect: China."
+    "e": "Tratează un singur subiect: China.",
+    "g": {
+     "1": "Generală înseamnă din toate domeniile. Aici e unul singur."
+    }
    },
    {
     "id": "ro4e-7",
@@ -123108,7 +123737,7 @@ window.BANK = {
     "t": "tf",
     "q": "Ortografia și punctuația se verifică la editare.",
     "a": true,
-    "e": "Etapa a patra."
+    "e": "Editarea e etapa a patra: corectezi greșelile de scriere și de punctuație."
    },
    {
     "id": "ro1q-m3",
@@ -123123,7 +123752,10 @@ window.BANK = {
      "pregătirea"
     ],
     "a": 0,
-    "e": "Etapa a cincea."
+    "e": "Publicarea e ultima etapă: textul ajunge la cititori sau la ascultători.",
+    "g": {
+     "2": "La revizuire schimbi conținutul. Aici textul e gata și ajunge la public."
+    }
    },
    {
     "id": "ro1q-m4",
@@ -123162,7 +123794,10 @@ window.BANK = {
      "recenzie"
     ],
     "a": 0,
-    "e": "Etapa a doua."
+    "e": "Ciorna vine după pregătire. Pe ea o revizuiești apoi.",
+    "g": {
+     "3": "Recenzia e un tip de text, nu o etapă a scrierii."
+    }
    },
    {
     "id": "ro1q-2",
@@ -123171,7 +123806,7 @@ window.BANK = {
     "t": "tf",
     "q": "La revizuire poți înlocui unele cuvinte cu sinonime.",
     "a": true,
-    "e": "Pentru varietate."
+    "e": "Sinonimele te ajută să nu repeți același cuvânt."
    },
    {
     "id": "ro1q-3",
@@ -123208,7 +123843,10 @@ window.BANK = {
      "în dedicație"
     ],
     "a": 0,
-    "e": "Cuprinsul conține rezumatul și aprecierile."
+    "e": "Cuprinsul conține rezumatul și aprecierile.",
+    "g": {
+     "1": "În încheiere stau concluzia și recomandarea."
+    }
    },
    {
     "id": "ro1q-5",
@@ -123223,7 +123861,10 @@ window.BANK = {
      "doar autorul"
     ],
     "a": 0,
-    "e": "Impresia generală și recomandarea."
+    "e": "Impresia generală și recomandarea.",
+    "g": {
+     "1": "Rezumatul stă în cuprins. La final spui dacă recomanzi cartea."
+    }
    },
    {
     "id": "ro1q-6",
@@ -123232,7 +123873,7 @@ window.BANK = {
     "t": "tf",
     "q": "În introducere se pun informații despre autor și despre apariția cărții.",
     "a": true,
-    "e": "Autorul, editura, anul."
+    "e": "Spui cine a scris cartea, la ce editură și în ce an a apărut."
    },
    {
     "id": "ro1q-7",
@@ -123270,7 +123911,12 @@ window.BANK = {
      "E cea mai bună carte."
     ],
     "a": 0,
-    "e": "Se poate măsura cu termometrul."
+    "e": "Se poate măsura cu termometrul.",
+    "g": {
+     "1": "Altcineva poate fi de altă părere, deci e o opinie. Caută ce se poate măsura.",
+     "2": "Altcineva poate fi de altă părere, deci e o opinie. Caută ce se poate măsura.",
+     "3": "Altcineva poate fi de altă părere, deci e o opinie. Caută ce se poate măsura."
+    }
    },
    {
     "id": "ro2h-m2",
@@ -123279,7 +123925,8 @@ window.BANK = {
     "t": "tf",
     "q": "Opinia poate fi dovedită ca un fapt.",
     "a": false,
-    "e": "Opinia e o părere personală."
+    "e": "Opinia e o părere personală.",
+    "g": "„E frumos” nu se măsoară. O opinie se susține cu argumente, dar nu se dovedește."
    },
    {
     "id": "ro2h-m3",
@@ -123294,7 +123941,12 @@ window.BANK = {
      "raport"
     ],
     "a": 0,
-    "e": "Celelalte sunt legate de fapte."
+    "e": "Celelalte sunt legate de fapte.",
+    "g": {
+     "1": "Acesta ține de fapte: se notează ceva ce s-a întâmplat. Caută verbul care arată o părere.",
+     "2": "Acesta ține de fapte: se notează ceva ce s-a întâmplat. Caută verbul care arată o părere.",
+     "3": "Acesta ține de fapte: se notează ceva ce s-a întâmplat. Caută verbul care arată o părere."
+    }
    },
    {
     "id": "ro2h-m4",
@@ -123309,7 +123961,7 @@ window.BANK = {
      "Unde?"
     ],
     "a": 0,
-    "e": "De ce? Pentru că…"
+    "e": "„De ce a întârziat? Pentru că a pierdut autobuzul.” Se cere o cauză."
    },
    {
     "id": "ro2h-m5",
@@ -123364,7 +124016,12 @@ window.BANK = {
      "mâine"
     ],
     "a": 0,
-    "e": "„Niciodată” și „întotdeauna” exprimă judecăți generale."
+    "e": "„Niciodată” și „întotdeauna” exprimă judecăți generale.",
+    "g": {
+     "1": "Acesta arată un timp sau un loc, care se poate verifica. Caută unul care exagerează.",
+     "2": "Acesta arată un timp sau un loc, care se poate verifica. Caută unul care exagerează.",
+     "3": "Acesta arată un timp sau un loc, care se poate verifica. Caută unul care exagerează."
+    }
    },
    {
     "id": "ro2h-4",
@@ -123379,7 +124036,10 @@ window.BANK = {
      "explicația"
     ],
     "a": 0,
-    "e": "Mai întâi spui despre ce e vorba."
+    "e": "Mai întâi spui despre ce e vorba.",
+    "g": {
+     "1": "Concluzia e la final. Întâi spui despre ce vorbești."
+    }
    },
    {
     "id": "ro2h-5",
@@ -123403,7 +124063,7 @@ window.BANK = {
      "să dovedească un fapt"
     ],
     "a": 0,
-    "e": "Opiniile vor să convingă."
+    "e": "Cine spune „e cea mai bună carte” vrea să te facă să crezi la fel."
    },
    {
     "id": "ro2h-7",
@@ -123441,7 +124101,10 @@ window.BANK = {
      "o personificare"
     ],
     "a": 0,
-    "e": "Galbeni arată culoarea nuferilor."
+    "e": "Galbeni arată culoarea nuferilor.",
+    "g": {
+     "1": "„Galbeni” se acordă cu „nuferi”, deci nu e adverb."
+    }
    },
    {
     "id": "ro3c-m2",
@@ -123465,7 +124128,10 @@ window.BANK = {
      "inversiune"
     ],
     "a": 0,
-    "e": "Lacul face un gest omenesc."
+    "e": "Lacul face un gest omenesc.",
+    "g": {
+     "2": "Comparația ar avea „ca”. Aici lacul face ce face un om."
+    }
    },
    {
     "id": "ro3c-m4",
@@ -123495,7 +124161,11 @@ window.BANK = {
      "personificare"
     ],
     "a": 0,
-    "e": "Cuvântul „ca” leagă cei doi termeni."
+    "e": "Cuvântul „ca” leagă cei doi termeni.",
+    "g": {
+     "3": "Personificarea dă însușiri omenești. Uită-te la „ca”.",
+     "2": "Epitetul e o însușire pusă lângă substantiv. Uită-te la „ca”."
+    }
    },
    {
     "id": "ro3c-1",
@@ -123532,7 +124202,12 @@ window.BANK = {
      "sau"
     ],
     "a": 0,
-    "e": "Ca, cât, precum, asemenea, aidoma, întocmai."
+    "e": "Ca, cât, precum, asemenea, aidoma, întocmai.",
+    "g": {
+     "1": "Aceasta e o conjuncție care leagă cuvinte sau propoziții. Caută una care înseamnă „la fel ca”.",
+     "2": "Aceasta e o conjuncție care leagă cuvinte sau propoziții. Caută una care înseamnă „la fel ca”.",
+     "3": "Aceasta e o conjuncție care leagă cuvinte sau propoziții. Caută una care înseamnă „la fel ca”."
+    }
    },
    {
     "id": "ro3c-3",
@@ -123556,7 +124231,7 @@ window.BANK = {
      "zgomot de unelte"
     ],
     "a": 0,
-    "e": "Sunetul curge ca apa."
+    "e": "„L” se rostește lin, continuu, și sună ca apa care se mișcă ușor."
    },
    {
     "id": "ro3c-5",
@@ -123580,7 +124255,10 @@ window.BANK = {
      "o personificare"
     ],
     "a": 0,
-    "e": "Șir de substantive de același fel."
+    "e": "Șir de substantive de același fel.",
+    "g": {
+     "1": "Comparația ar avea „ca”. Aici sunt mai mulți termeni înșirați."
+    }
    },
    {
     "id": "ro3c-7",
@@ -123618,7 +124296,10 @@ window.BANK = {
      "patru"
     ],
     "a": 0,
-    "e": "Două predicate: cântă, dansează."
+    "e": "Două predicate: cântă, dansează.",
+    "g": {
+     "1": "Virgula desparte două propoziții: fiecare are predicatul ei."
+    }
    },
    {
     "id": "ro1i-m2",
@@ -123627,7 +124308,7 @@ window.BANK = {
     "t": "tf",
     "q": "Conectorii sunt: ci, dar, deci, și, iar, ori, sau.",
     "a": true,
-    "e": "Cu ei se face joncțiunea."
+    "e": "Ei leagă propozițiile coordonate prin joncțiune: „Citesc, dar nu scriu.”"
    },
    {
     "id": "ro1i-m3",
@@ -123642,7 +124323,11 @@ window.BANK = {
      "analiză"
     ],
     "a": 0,
-    "e": "Prin alăturare."
+    "e": "„Ea cântă, el dansează.” Propozițiile stau alături, fără cuvânt de legătură.",
+    "g": {
+     "1": "Joncțiunea se face tocmai cu un conector. Aici lipsește.",
+     "2": "Subordonarea leagă o propoziție de alta de care depinde. Aici sunt egale."
+    }
    },
    {
     "id": "ro1i-m4",
@@ -123657,7 +124342,10 @@ window.BANK = {
      "pe virgule"
     ],
     "a": 0,
-    "e": "Câte predicate, atâtea propoziții."
+    "e": "Câte predicate, atâtea propoziții.",
+    "g": {
+     "3": "O virgulă poate despărți și o enumerație. Predicatele nu te păcălesc."
+    }
    },
    {
     "id": "ro1i-m5",
@@ -123681,7 +124369,7 @@ window.BANK = {
      "un paragraf"
     ],
     "a": 0,
-    "e": "Fraza = enunț complex."
+    "e": "Fraza e un enunț complex: două sau mai multe propoziții, deci două sau mai multe predicate."
    },
    {
     "id": "ro1i-2",
@@ -123690,7 +124378,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Tigrul e fioros, dar Pi nu se sperie” folosește joncțiune.",
     "a": true,
-    "e": "Conectorul este „dar”."
+    "e": "„Dar” este conectorul care leagă cele două propoziții."
    },
    {
     "id": "ro1i-3",
@@ -123736,7 +124424,8 @@ window.BANK = {
     "t": "tf",
     "q": "Propozițiile secundare au sens de sine stătător.",
     "a": false,
-    "e": "Cele cu sens de sine stătător sunt principale."
+    "e": "Cele cu sens de sine stătător sunt principale.",
+    "g": "Ai schimbat perechea: secundarele depind de altă propoziție."
    },
    {
     "id": "ro1i-6",
@@ -123751,7 +124440,10 @@ window.BANK = {
      "din versuri"
     ],
     "a": 0,
-    "e": "Marchează o pauză mai mare decât virgula."
+    "e": "Marchează o pauză mai mare decât virgula.",
+    "g": {
+     "1": "Dacă una ar depinde de cealaltă, nu s-ar pune o pauză atât de mare între ele."
+    }
    },
    {
     "id": "ro1i-7",
@@ -123766,7 +124458,10 @@ window.BANK = {
      "una"
     ],
     "a": 0,
-    "e": "Trei predicate."
+    "e": "Trei predicate: „aleargă”, „fuge”, „se trezește”.",
+    "g": {
+     "1": "Ai numărat poate doar virgula. Caută predicatele, și cel de după „și”."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -123789,7 +124484,12 @@ window.BANK = {
      "de fugit"
     ],
     "a": 0,
-    "e": "Conjugarea a IV‑a: -ind."
+    "e": "„A fugi” e de conjugarea a IV-a, deci sufixul e „-ind”: „fugind”.",
+    "g": {
+     "1": "„-ând” e la verbe ca „a merge”. „A fugi” se termină în „-i”.",
+     "2": "„Fugit” e participiul.",
+     "3": "„De fugit” e supinul: are prepoziție."
+    }
    },
    {
     "id": "ro2l-m2",
@@ -123798,7 +124498,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Trecând prin parc, a văzut‑o pe Maria” conține un gerunziu cu funcție de circumstanțial de timp.",
     "a": true,
-    "e": "Arată când a văzut‑o."
+    "e": "Când a văzut-o? Trecând prin parc."
    },
    {
     "id": "ro2l-m3",
@@ -123813,7 +124513,10 @@ window.BANK = {
      "auzind‑ne"
     ],
     "a": 0,
-    "e": "Prefixul ne‑."
+    "e": "Gerunziul se neagă cu prefixul „ne-”, lipit: „neauzind”.",
+    "g": {
+     "1": "La gerunziu, negația nu stă separat, ca la „nu aud”. Se lipește."
+    }
    },
    {
     "id": "ro2l-m4",
@@ -123828,7 +124531,11 @@ window.BANK = {
      "să + infinitiv"
     ],
     "a": 0,
-    "e": "De terminat, la făcut, pentru auzit."
+    "e": "De terminat, la făcut, pentru auzit.",
+    "g": {
+     "1": "Infinitivul cu prepoziție e „pentru a face”. Supinul are participiul: „de făcut”.",
+     "2": "Auxiliar + participiu dă perfectul compus: „am făcut”."
+    }
    },
    {
     "id": "ro2l-m5",
@@ -123837,7 +124544,8 @@ window.BANK = {
     "t": "tf",
     "q": "„De neînțeles” este forma negativă a supinului.",
     "a": true,
-    "e": "Se neagă cu ne‑ la participiu."
+    "e": "Se neagă cu ne‑ la participiu.",
+    "g": "Compară: „de înțeles” → „de neînțeles”. „Ne-” se lipește de participiu."
    },
    {
     "id": "ro2l-1",
@@ -123878,7 +124586,10 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Arată cum cântă."
+    "e": "Cum cântă? Atingând clapele.",
+    "g": {
+     "2": "Atributul determină un substantiv. „Atingând” stă lângă verbul „cântă”."
+    }
    },
    {
     "id": "ro2l-3",
@@ -123893,7 +124604,10 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Răspunde la „ce am terminat?”."
+    "e": "Răspunde la „ce am terminat?”.",
+    "g": {
+     "2": "Atributul determină un substantiv. „De scris” e cerut de verbul „am terminat”."
+    }
    },
    {
     "id": "ro2l-4",
@@ -123902,7 +124616,7 @@ window.BANK = {
     "t": "tf",
     "q": "Supinul poate fi subiect: „De spus e ușor”.",
     "a": true,
-    "e": "Da, de spus este subiect."
+    "e": "Ce e ușor? De spus. Supinul răspunde la întrebarea subiectului."
    },
    {
     "id": "ro2l-5",
@@ -123920,7 +124634,7 @@ window.BANK = {
      "-at",
      "-it"
     ],
-    "e": "Mergând, muncind."
+    "e": "„Mergând”, „cântând” au „-ând”; „muncind”, „fugind” au „-ind”."
    },
    {
     "id": "ro2l-6",
@@ -123944,7 +124658,12 @@ window.BANK = {
      "pentru"
     ],
     "a": 0,
-    "e": "De, din, după, la, pentru etc."
+    "e": "De, din, după, la, pentru etc.",
+    "g": {
+     "1": "Aceasta merge: „de scris”, „la cules”, „pentru citit”. Caută prepoziția care nu merge.",
+     "2": "Aceasta merge: „de scris”, „la cules”, „pentru citit”. Caută prepoziția care nu merge.",
+     "3": "Aceasta merge: „de scris”, „la cules”, „pentru citit”. Caută prepoziția care nu merge."
+    }
    }
   ],
   "unit": "romana-7-u2"
@@ -123967,7 +124686,11 @@ window.BANK = {
      "cromatică"
     ],
     "a": 0,
-    "e": "Rima: împerecheată, încrucișată, îmbrățișată, monorimă."
+    "e": "Rima: împerecheată, încrucișată, îmbrățișată, monorimă.",
+    "g": {
+     "1": "Trohaic e un ritm, nu o rimă.",
+     "3": "Cromatic e un epitet, nu o rimă."
+    }
    },
    {
     "id": "ro3z-m2",
@@ -123976,7 +124699,8 @@ window.BANK = {
     "t": "tf",
     "q": "Emoția este mai de durată decât sentimentul.",
     "a": false,
-    "e": "Sentimentul e de lungă durată."
+    "e": "Sentimentul e de lungă durată.",
+    "g": "Ai schimbat perechea: emoția vine și trece repede."
    },
    {
     "id": "ro3z-m3",
@@ -124015,7 +124739,11 @@ window.BANK = {
      "monorimă"
     ],
     "a": 0,
-    "e": "Versurile 1–3 și 2–4."
+    "e": "Versul 1 rimează cu 3, iar 2 cu 4: rimele se încrucișează.",
+    "g": {
+     "1": "Împerecheată e a a b b: versurile vecine rimează.",
+     "2": "Îmbrățișată e a b b a: primul cu ultimul."
+    }
    },
    {
     "id": "ro3z-1",
@@ -124052,7 +124780,11 @@ window.BANK = {
      "propriu"
     ],
     "a": 0,
-    "e": "Are numai singular (singularia tantum)."
+    "e": "Are numai singular (singularia tantum).",
+    "g": {
+     "1": "Defectiv de singular înseamnă că îi lipsește singularul. „Jale” are doar singular.",
+     "2": "Colectiv ar arăta o mulțime: „stol”. „Jale” e un sentiment."
+    }
    },
    {
     "id": "ro3z-3",
@@ -124076,7 +124808,10 @@ window.BANK = {
      "circumstanțial"
     ],
     "a": 0,
-    "e": "La dativ."
+    "e": "Cui îi dau? Băiatului: dativ, complement indirect.",
+    "g": {
+     "2": "Atribut ar fi în „sfatul băiatului”. Aici întrebarea e „cui îi dau?”."
+    }
    },
    {
     "id": "ro3z-5",
@@ -124091,7 +124826,11 @@ window.BANK = {
      "nominativ"
     ],
     "a": 0,
-    "e": "Datorită, mulțumită, grație."
+    "e": "Datorită, mulțumită, grație.",
+    "g": {
+     "1": "Genitivul și dativul arată des la fel. Întrebarea e „datorită cui?”, nu „a cui?”.",
+     "2": "Acuzativul ar fi „datorită pe mine”, ceea ce nu se spune. Întreabă „datorită cui?”."
+    }
    },
    {
     "id": "ro3z-6",
@@ -124100,7 +124839,7 @@ window.BANK = {
     "t": "tf",
     "q": "Un comentariu de text se scrie într-un limbaj sobru, fără exclamații.",
     "a": true,
-    "e": "Cerință din manual."
+    "e": "Scrii clar și sobru, fără „Ce frumos!”."
    },
    {
     "id": "ro3z-7",
@@ -124115,7 +124854,10 @@ window.BANK = {
      "monorimate"
     ],
     "a": 0,
-    "e": "Cele albe au ritm și măsură."
+    "e": "Cele albe au ritm și măsură.",
+    "g": {
+     "1": "Versurile albe nu au rimă, dar păstrează ritmul. Aici lipsesc amândouă."
+    }
    }
   ],
   "unit": "romana-7-u3"
@@ -124138,7 +124880,11 @@ window.BANK = {
      "Cântecele inocenței"
     ],
     "a": 0,
-    "e": "Volumul Dublu CD a apărut în 1998."
+    "e": "Volumul Dublu CD a apărut în 1998.",
+    "g": {
+     "1": "„Poeme” e volumul lui Sorescu, din lecția trecută.",
+     "2": "„Faruri, vitrine, fotografii…” e volumul lui de debut, din 1980."
+    }
    },
    {
     "id": "ro3h-m2",
@@ -124147,7 +124893,7 @@ window.BANK = {
     "t": "tf",
     "q": "Poezia se petrece într-o bucătărie, iarna, la lumina aragazului.",
     "a": true,
-    "e": "Un spațiu cotidian."
+    "e": "Bucătăria, aragazul, geamurile înghețate: un loc obișnuit, de fiecare zi."
    },
    {
     "id": "ro3h-m3",
@@ -124162,7 +124908,10 @@ window.BANK = {
      "vocativ"
     ],
     "a": 0,
-    "e": "Verbul și substantivul au același sens."
+    "e": "Verbul și substantivul au același sens.",
+    "g": {
+     "1": "Epitetul adaugă o însușire. Aici se repetă același sens."
+    }
    },
    {
     "id": "ro3h-m4",
@@ -124192,7 +124941,7 @@ window.BANK = {
      "două flori"
     ],
     "a": 0,
-    "e": "El stejar, ea tei."
+    "e": "Filemon devine stejar, iar Baucis, tei, ca să nu fie despărțiți."
    },
    {
     "id": "ro3h-1",
@@ -124277,7 +125026,10 @@ window.BANK = {
      "persoana a III-a plural"
     ],
     "a": 0,
-    "e": "Cuplul vorbește la „noi”."
+    "e": "„(Noi) stăm, vorbim, privim”: vorbesc cei doi împreună.",
+    "g": {
+     "1": "Persoana I singular ar fi „stau, vorbesc, privesc”."
+    }
    },
    {
     "id": "ro3h-7",
@@ -124315,7 +125067,11 @@ window.BANK = {
      "a văzi"
     ],
     "a": 0,
-    "e": "A vedea (conjugarea a II‑a) este forma din dicționar."
+    "e": "A vedea (conjugarea a II‑a) este forma din dicționar.",
+    "g": {
+     "1": "„Văzut” e participiul. Infinitivul e forma din dicționar, cu „a”.",
+     "2": "„Văzând” e gerunziul. Infinitivul e forma din dicționar, cu „a”."
+    }
    },
    {
     "id": "ro2k-m2",
@@ -124330,7 +125086,11 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "Răspunde la „ce este minunat?”."
+    "e": "Răspunde la „ce este minunat?”.",
+    "g": {
+     "1": "Predicatul e „este minunat”. Întreabă: ce este minunat?",
+     "2": "Numele predicativ e „minunat”. Întreabă: ce este minunat?"
+    }
    },
    {
     "id": "ro2k-m3",
@@ -124339,7 +125099,8 @@ window.BANK = {
     "t": "tf",
     "q": "Infinitivul are mereu prepoziția „a” în față.",
     "a": false,
-    "e": "Poate lipsi: Pot rezolva."
+    "e": "După „a putea”, „a” lipsește: „Pot rezolva.”",
+    "g": "Uită-te după „pot”: „pot citi”. E tot infinitiv, dar fără „a”."
    },
    {
     "id": "ro2k-m4",
@@ -124354,7 +125115,12 @@ window.BANK = {
      "mersut"
     ],
     "a": 0,
-    "e": "Sufixul -s, conjugarea a III‑a."
+    "e": "Sufixul -s, conjugarea a III‑a.",
+    "g": {
+     "1": "Sufixul nu e cel potrivit: „a merge” e de conjugarea a III-a și are un participiu în „-s”.",
+     "2": "Sufixul nu e cel potrivit: „a merge” e de conjugarea a III-a și are un participiu în „-s”.",
+     "3": "Sufixul nu e cel potrivit: „a merge” e de conjugarea a III-a și are un participiu în „-s”."
+    }
    },
    {
     "id": "ro2k-m5",
@@ -124404,7 +125170,10 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Determină substantivul „teama”."
+    "e": "Determină substantivul „teama”.",
+    "g": {
+     "2": "Complementul direct e cerut de un verb. „A vorbi” determină substantivul „teama”."
+    }
    },
    {
     "id": "ro2k-3",
@@ -124419,7 +125188,10 @@ window.BANK = {
      "-s"
     ],
     "a": 0,
-    "e": "Citit, vorbit."
+    "e": "„Citi” → „citit”, „vorbi” → „vorbit”.",
+    "g": {
+     "1": "„-at” e la conjugarea I: „cântat”."
+    }
    },
    {
     "id": "ro2k-4",
@@ -124437,7 +125209,7 @@ window.BANK = {
      "cântit",
      "-it"
     ],
-    "e": "Conjugarea I: -at."
+    "e": "„A cânta” e de conjugarea I, deci participiul are „-at”: „cântat”."
    },
    {
     "id": "ro2k-5",
@@ -124446,7 +125218,7 @@ window.BANK = {
     "t": "tf",
     "q": "Participiul intră în compunerea perfectului compus.",
     "a": true,
-    "e": "Am + participiu."
+    "e": "„Am citit” = auxiliarul „am” + participiul „citit”."
    },
    {
     "id": "ro2k-6",
@@ -124461,7 +125233,10 @@ window.BANK = {
      "recitit"
     ],
     "a": 0,
-    "e": "Prefixul ne-."
+    "e": "Prefixul „ne-” se lipește: „o carte necitită”.",
+    "g": {
+     "1": "La adjectiv, negația se lipește, ca la „nevăzut”."
+    }
    },
    {
     "id": "ro2k-7",
@@ -124470,7 +125245,8 @@ window.BANK = {
     "t": "tf",
     "q": "Infinitivul și participiul sunt moduri personale.",
     "a": false,
-    "e": "Sunt forme verbale nepersonale."
+    "e": "Sunt forme verbale nepersonale.",
+    "g": "Încearcă să le conjugi: „eu a citi” nu merge. Nu au persoană."
    }
   ],
   "unit": "romana-7-u2"
@@ -124493,7 +125269,12 @@ window.BANK = {
      "uau"
     ],
     "a": 0,
-    "e": "Imită strănutul; celelalte exprimă stări sufletești."
+    "e": "Imită strănutul; celelalte exprimă stări sufletești.",
+    "g": {
+     "1": "Aceasta arată ce simți. Onomatopeea imită un sunet.",
+     "2": "Aceasta arată ce simți. Onomatopeea imită un sunet.",
+     "3": "Aceasta arată ce simți. Onomatopeea imită un sunet."
+    }
    },
    {
     "id": "ro5l-m2",
@@ -124517,7 +125298,12 @@ window.BANK = {
      "pleosc"
     ],
     "a": 0,
-    "e": "Alo atrage atenția interlocutorului."
+    "e": "Alo atrage atenția interlocutorului.",
+    "g": {
+     "1": "Aceasta e o onomatopee: imită un sunet. Caută una cu care chemi pe cineva.",
+     "3": "Aceasta e o onomatopee: imită un sunet. Caută una cu care chemi pe cineva.",
+     "2": "„Au” arată durere. Caută una cu care chemi pe cineva."
+    }
    },
    {
     "id": "ro5l-m4",
@@ -124532,7 +125318,11 @@ window.BANK = {
      "nu are funcție"
     ],
     "a": 0,
-    "e": "Ține locul unui verb: interjecție predicativă."
+    "e": "Ține locul unui verb: interjecție predicativă.",
+    "g": {
+     "3": "Interjecțiile obișnuite nu au funcție, dar „iată” ține locul unui verb: „priviți!”.",
+     "1": "Subiectul arată cine face acțiunea. „Iată” înseamnă „uitați-vă la”."
+    }
    },
    {
     "id": "ro5l-m5",
@@ -124547,7 +125337,12 @@ window.BANK = {
      "Ei asta e o veste, bună!"
     ],
     "a": 0,
-    "e": "Interjecția se desparte prin virgulă."
+    "e": "Interjecția se desparte prin virgulă.",
+    "g": {
+     "1": "Virgula desparte interjecția de restul enunțului, deci stă imediat după ea.",
+     "2": "Virgula desparte interjecția de restul enunțului, deci stă imediat după ea.",
+     "3": "Virgula desparte interjecția de restul enunțului, deci stă imediat după ea."
+    }
    },
    {
     "id": "ro5l-1",
@@ -124593,7 +125388,10 @@ window.BANK = {
      "adverb"
     ],
     "a": 0,
-    "e": "Grup unitar care exprimă o reacție."
+    "e": "Grup unitar care exprimă o reacție.",
+    "g": {
+     "1": "Sunt trei cuvinte care merg împreună, deci e o locuțiune."
+    }
    },
    {
     "id": "ro5l-4",
@@ -124608,7 +125406,7 @@ window.BANK = {
      "a hamui"
     ],
     "a": 0,
-    "e": "Derivare: ham → a hămăi."
+    "e": "„Ham” + sufix → „a hămăi”, așa cum „miau” → „a mieuna”."
    },
    {
     "id": "ro5l-5",
@@ -124617,7 +125415,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „Măi Radu, unde ai fost?”, virgula se pune după interjecție.",
     "a": false,
-    "e": "Se pune după tot grupul interjecție + vocativ."
+    "e": "Se pune după tot grupul interjecție + vocativ.",
+    "g": "„Măi Radu” e un singur grup de adresare. Virgula vine după tot grupul."
    },
    {
     "id": "ro5l-6",
@@ -124632,7 +125431,10 @@ window.BANK = {
      "de adresare"
     ],
     "a": 0,
-    "e": "Aceeași bucată repetată."
+    "e": "Aceeași bucată, „cioc”, se repetă. O interjecție compusă are bucăți diferite: „tic-tac”.",
+    "g": {
+     "1": "Compusă are bucăți diferite: „tic-tac”. Aici bucata e aceeași."
+    }
    },
    {
     "id": "ro5l-7",
@@ -124647,7 +125449,12 @@ window.BANK = {
      "Ei, ce-i?"
     ],
     "a": 0,
-    "e": "Hai = mergi; nu există alt verb."
+    "e": "Hai = mergi; nu există alt verb.",
+    "g": {
+     "1": "Aici enunțul are deja sens fără interjecție. Caută una care ține locul verbului.",
+     "2": "Aici enunțul are deja sens fără interjecție. Caută una care ține locul verbului.",
+     "3": "Aici enunțul are deja sens fără interjecție. Caută una care ține locul verbului."
+    }
    }
   ],
   "unit": "romana-7-u5"
@@ -124670,7 +125477,10 @@ window.BANK = {
      "Peter Brook"
     ],
     "a": 0,
-    "e": "Miruna este reporterul; Vișniec, intervievatul."
+    "e": "Miruna este reporterul; Vișniec, intervievatul.",
+    "g": {
+     "1": "Vișniec răspunde: el e intervievatul."
+    }
    },
    {
     "id": "ro5f-m2",
@@ -124679,7 +125489,8 @@ window.BANK = {
     "t": "tf",
     "q": "Matei Vișniec le recomandă copiilor să stea cât mai mult în fața ecranelor.",
     "a": false,
-    "e": "Dimpotrivă: cât mai puține ecrane, viață trăită direct."
+    "e": "Dimpotrivă: cât mai puține ecrane, viață trăită direct.",
+    "g": "El le recomandă să trăiască direct, nu prin ecran."
    },
    {
     "id": "ro5f-m3",
@@ -124709,7 +125520,12 @@ window.BANK = {
      "Locuiți la Paris?"
     ],
     "a": 0,
-    "e": "La „cum” nu se poate răspunde cu da/nu."
+    "e": "La „cum” nu se poate răspunde cu da/nu.",
+    "g": {
+     "1": "La aceasta se poate răspunde doar cu „da” sau „nu”. Caută una care cere o poveste.",
+     "2": "La aceasta se poate răspunde doar cu „da” sau „nu”. Caută una care cere o poveste.",
+     "3": "La aceasta se poate răspunde doar cu „da” sau „nu”. Caută una care cere o poveste."
+    }
    },
    {
     "id": "ro5f-m5",
@@ -124794,7 +125610,8 @@ window.BANK = {
     "t": "tf",
     "q": "În interviu se recomandă mai ales întrebările închise.",
     "a": false,
-    "e": "Se recomandă întrebările deschise."
+    "e": "Se recomandă întrebările deschise.",
+    "g": "La o întrebare închisă primești doar „da” sau „nu”. Interviul are nevoie de răspunsuri lungi."
    },
    {
     "id": "ro5f-6",
@@ -124847,7 +125664,10 @@ window.BANK = {
      "fiindcă, deoarece"
     ],
     "a": 0,
-    "e": "Ele arată succesiunea."
+    "e": "Ele arată că o întâmplare vine după alta.",
+    "g": {
+     "1": "Acestea arată două întâmplări petrecute deodată, deci alternanța."
+    }
    },
    {
     "id": "ro1b-m2",
@@ -124871,7 +125691,10 @@ window.BANK = {
      "dialogului"
     ],
     "a": 0,
-    "e": "Arată două fire în paralel."
+    "e": "Arată două fire în paralel.",
+    "g": {
+     "1": "Înlănțuirea spune „apoi”. „În același timp” arată două fire."
+    }
    },
    {
     "id": "ro1b-m4",
@@ -124880,7 +125703,8 @@ window.BANK = {
     "t": "tf",
     "q": "În alternanță, naratorul povestește un singur fir narativ.",
     "a": false,
-    "e": "Alternanța are două fire, povestite pe rând."
+    "e": "Alternanța are două fire, povestite pe rând.",
+    "g": "Un singur fir e la înlănțuire. „Alternanță” înseamnă că alternezi între două."
    },
    {
     "id": "ro1b-m5",
@@ -124910,7 +125734,10 @@ window.BANK = {
      "textul are doar un personaj"
     ],
     "a": 0,
-    "e": "Înlănțuire = succesiune."
+    "e": "Secvențele vin una după alta, în ordinea în care se petrec.",
+    "g": {
+     "1": "Două fire sunt la alternanță. Înlănțuirea e ca un lanț, za după za."
+    }
    },
    {
     "id": "ro1b-2",
@@ -124956,7 +125783,7 @@ window.BANK = {
      "repetă primul paragraf"
     ],
     "a": 0,
-    "e": "Împletește firele."
+    "e": "Lasă un fir deoparte și îl continuă pe celălalt, apoi se întoarce."
    },
    {
     "id": "ro1b-5",
@@ -124980,7 +125807,10 @@ window.BANK = {
      "descriere"
     ],
     "a": 0,
-    "e": "Formulă de alternanță."
+    "e": "„Pe când se întâmplau acestea” te mută la alt fir, petrecut în același timp.",
+    "g": {
+     "1": "„Pe când” arată că două lucruri se petrec deodată, nu unul după altul."
+    }
    },
    {
     "id": "ro1b-7",
@@ -124995,7 +125825,7 @@ window.BANK = {
      "nu există narator"
     ],
     "a": 0,
-    "e": "Efectul prezentului."
+    "e": "„Ursul fuge” pare că se petrece chiar acum, sub ochii tăi."
    }
   ],
   "unit": "romana-7-u1"
@@ -125018,7 +125848,11 @@ window.BANK = {
      "șase"
     ],
     "a": 0,
-    "e": "Ucraina, Moldova, Bulgaria, Serbia, Ungaria."
+    "e": "Ucraina, Moldova, Bulgaria, Serbia, Ungaria.",
+    "g": {
+     "2": "Numără din nou: Ucraina, Republica Moldova, Bulgaria, Serbia și încă una, la vest.",
+     "3": "Marea Neagră e un vecin, dar nu e o țară."
+    }
    },
    {
     "id": "ro2g-m2",
@@ -125033,7 +125867,7 @@ window.BANK = {
      "turcă"
     ],
     "a": 0,
-    "e": "Din sârbă (perina)."
+    "e": "Vine din sârbescul „perina”."
    },
    {
     "id": "ro2g-m3",
@@ -125057,7 +125891,12 @@ window.BANK = {
      "sărbătorile"
     ],
     "a": 0,
-    "e": "Valorile se descoperă greu, sub „apă”."
+    "e": "Valorile se descoperă greu, sub „apă”.",
+    "g": {
+     "1": "Acesta se vede imediat, deci e la suprafață. Caută ce descoperi abia în timp.",
+     "2": "Acesta se vede imediat, deci e la suprafață. Caută ce descoperi abia în timp.",
+     "3": "Acesta se vede imediat, deci e la suprafață. Caută ce descoperi abia în timp."
+    }
    },
    {
     "id": "ro2g-m5",
@@ -125130,7 +125969,11 @@ window.BANK = {
      "22 martie 2023"
     ],
     "a": 0,
-    "e": "Promulgarea a fost pe 22 martie 2023; manualul dă 13 martie."
+    "e": "Promulgarea a fost pe 22 martie 2023; manualul dă 13 martie.",
+    "g": {
+     "3": "Pe 22 martie a fost promulgată de președintă. Votul din Parlament a fost cu câteva zile înainte.",
+     "1": "13 martie e data din manual. Sursele oficiale dau altă zi."
+    }
    },
    {
     "id": "ro2g-5",
@@ -125145,7 +125988,7 @@ window.BANK = {
      "axa timpului"
     ],
     "a": 0,
-    "e": "Suprafață și adâncime."
+    "e": "Ca la un aisberg, partea mai mare a culturii nu se vede de la început."
    },
    {
     "id": "ro2g-6",
@@ -125154,7 +125997,8 @@ window.BANK = {
     "t": "tf",
     "q": "Stilul de comunicare și manierele sunt cultură de suprafață.",
     "a": false,
-    "e": "Sunt cultură de adâncime."
+    "e": "Nu se văd imediat, ca mâncarea sau steagul. Sunt cultură de adâncime.",
+    "g": "Manierele par vizibile, dar regulile din spatele lor le înțelegi abia cu timpul."
    },
    {
     "id": "ro2g-7",
@@ -125186,7 +126030,10 @@ window.BANK = {
      "abreviere"
     ],
     "a": 0,
-    "e": "Sens unitar, termeni care își pierd sensul."
+    "e": "Sens unitar, termeni care își pierd sensul.",
+    "g": {
+     "1": "Nimeni nu se linge la propriu. Grupul întreg are alt sens."
+    }
    },
    {
     "id": "ro1o-m2",
@@ -125195,7 +126042,7 @@ window.BANK = {
     "t": "tf",
     "q": "Locuțiunea are valoarea morfologică a cuvântului cu care e sinonimă.",
     "a": true,
-    "e": "Pe furiș = adverb."
+    "e": "„Pe furiș” = „tiptil”, adverb, deci e o locuțiune adverbială."
    },
    {
     "id": "ro1o-m3",
@@ -125210,7 +126057,10 @@ window.BANK = {
      "abreviere"
     ],
     "a": 0,
-    "e": "Exemplul din manual."
+    "e": "Se spune des așa pentru petrol, dar cuvintele nu s-au legat încă definitiv.",
+    "g": {
+     "2": "Pleonasmul repetă același sens. Aici petrolul e numit altfel."
+    }
    },
    {
     "id": "ro1o-m4",
@@ -125225,7 +126075,7 @@ window.BANK = {
      "lingvisticii"
     ],
     "a": 0,
-    "e": "Biologie."
+    "e": "Citoplasma e o parte a celulei, deci cuvântul ține de biologie."
    },
    {
     "id": "ro1o-m5",
@@ -125234,7 +126084,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Laibăr” este un cuvânt regional din Ardeal.",
     "a": true,
-    "e": "Înseamnă „vestă”."
+    "e": "În Ardeal, „laibăr” înseamnă vestă."
    },
    {
     "id": "ro1o-1",
@@ -125249,7 +126099,10 @@ window.BANK = {
      "un termen științific"
     ],
     "a": 0,
-    "e": "Fiecare cuvânt își păstrează funcția."
+    "e": "Fiecare cuvânt își păstrează funcția.",
+    "g": {
+     "1": "Sensul unitar e al locuțiunii. „Liberă” înseamnă că fiecare cuvânt e pe cont propriu."
+    }
    },
    {
     "id": "ro1o-2",
@@ -125264,7 +126117,11 @@ window.BANK = {
      "conjuncțională"
     ],
     "a": 0,
-    "e": "Sinonimă cu un adverb."
+    "e": "„Pe neașteptate” = „brusc”, adverb.",
+    "g": {
+     "1": "Locuțiunea verbală ar ține locul unui verb. „Pe neașteptate” înseamnă „brusc”.",
+     "2": "Pare prepozițională, pentru că începe cu „pe”. Contează cu ce o înlocuiești: „brusc”."
+    }
    },
    {
     "id": "ro1o-3",
@@ -125273,7 +126130,8 @@ window.BANK = {
     "t": "tf",
     "q": "Termenii unei locuțiuni își păstrează sensul inițial.",
     "a": false,
-    "e": "Își pierd sensul și formează un tot."
+    "e": "Își pierd sensul și formează un tot.",
+    "g": "„A o lua la fugă” nu înseamnă că „iei” ceva. Cuvintele și-au pierdut sensul."
    },
    {
     "id": "ro1o-4",
@@ -125310,7 +126168,7 @@ window.BANK = {
      "pleonasm"
     ],
     "a": 0,
-    "e": "Variație regională."
+    "e": "Cuvântul e același, „cinci”, dar rostit altfel, ca în unele regiuni."
    },
    {
     "id": "ro1o-6",
@@ -125319,7 +126177,7 @@ window.BANK = {
     "t": "tf",
     "q": "Limbajul popular poate include și limbaj urban nonstandard.",
     "a": true,
-    "e": "În sens larg."
+    "e": "În sens larg, cuprinde și felul de a vorbi din oraș, dacă nu e literar."
    },
    {
     "id": "ro1o-7",
@@ -125334,7 +126192,7 @@ window.BANK = {
      "Olteniei"
     ],
     "a": 0,
-    "e": "Exemplul din manual."
+    "e": "„Blagă” e dat în manual ca exemplu de cuvânt din Banat."
    }
   ],
   "unit": "romana-7-u1"
@@ -125394,7 +126252,11 @@ window.BANK = {
      "circumstanțial de timp"
     ],
     "a": 0,
-    "e": "Determină substantivul „ani”, prin de."
+    "e": "Determină substantivul „ani”, prin de.",
+    "g": {
+     "1": "Subiectul e „eu”. „Treizeci” spune câți ani.",
+     "3": "Circumstanțial e tot grupul, „de treizeci de ani”. Se cere doar numeralul."
+    }
    },
    {
     "id": "ro5z-m4",
@@ -125409,7 +126271,11 @@ window.BANK = {
      "superlativ relativ"
     ],
     "a": 0,
-    "e": "Mai + adverb."
+    "e": "„Mai” + adverb = comparativ de superioritate. Pozitivul ar fi doar „repede”.",
+    "g": {
+     "1": "Pozitivul ar fi doar „repede”. Uită-te la „mai”.",
+     "3": "Superlativul relativ ar avea „cel mai”. Aici e doar „mai”."
+    }
    },
    {
     "id": "ro5z-m5",
@@ -125442,7 +126308,7 @@ window.BANK = {
     "t": "tf",
     "q": "„(Pauză.)” este o indicație scenică ce marchează un moment de tăcere.",
     "a": true,
-    "e": "Didascalie internă."
+    "e": "E o didascalie internă: apare în interiorul dialogului și îi spune actorului ce să facă."
    },
    {
     "id": "ro5z-3",
@@ -125457,7 +126323,10 @@ window.BANK = {
      "patru"
     ],
     "a": 0,
-    "e": "Ei, bravo, hai; „hai” nu e predicativ aici."
+    "e": "Ei, bravo, hai; „hai” nu e predicativ aici.",
+    "g": {
+     "2": "Poate ai sărit una. Verifică „ei”, „bravo” și cuvântul de la începutul ultimei propoziții."
+    }
    },
    {
     "id": "ro5z-4",
@@ -125472,7 +126341,10 @@ window.BANK = {
      "un substantiv fără prepoziție"
     ],
     "a": 0,
-    "e": "Înseamnă „înainte”, unde? → locuțiune adverbială de loc."
+    "e": "Înseamnă „înainte”, unde? → locuțiune adverbială de loc.",
+    "g": {
+     "2": "Locuțiunea prepozițională ar cere un substantiv după ea: „în fața casei”. Aici stă singură."
+    }
    },
    {
     "id": "ro5z-5",
@@ -125487,7 +126359,11 @@ window.BANK = {
      "subiect"
     ],
     "a": 0,
-    "e": "Adverb de timp, compus."
+    "e": "Când nu e un spectacol obișnuit? Diseară.",
+    "g": {
+     "1": "Întrebarea e „când?”, nu „unde?”.",
+     "2": "Atributul determină un substantiv. „Diseară” arată când se petrece totul."
+    }
    },
    {
     "id": "ro5z-6",
@@ -125534,7 +126410,10 @@ window.BANK = {
      "rimă"
     ],
     "a": 0,
-    "e": "Se obține dintr-o comparație."
+    "e": "Se obține dintr-o comparație.",
+    "g": {
+     "2": "Repetiția reia un cuvânt. Metafora pune un cuvânt în locul altuia."
+    }
    },
    {
     "id": "ro3f-m2",
@@ -125558,7 +126437,10 @@ window.BANK = {
      "o enumerație"
     ],
     "a": 0,
-    "e": "Termenul „lună” apare în vers."
+    "e": "Termenul „lună” apare în vers.",
+    "g": {
+     "1": "Explicită înseamnă că ambii termeni apar în text. Caută dacă lucrul real este numit."
+    }
    },
    {
     "id": "ro3f-m4",
@@ -125573,7 +126455,10 @@ window.BANK = {
      "soare"
     ],
     "a": 0,
-    "e": "Metaforă implicită: zăpada nu e numită."
+    "e": "Metaforă implicită: zăpada nu e numită.",
+    "g": {
+     "1": "Aceasta ar fi citirea la propriu. Gândește-te ce acoperă țara iarna."
+    }
    },
    {
     "id": "ro3f-m5",
@@ -125619,7 +126504,11 @@ window.BANK = {
      "ca un hohot"
     ],
     "a": 0,
-    "e": "Comparantul preia locul primului termen."
+    "e": "Comparantul preia locul primului termen.",
+    "g": {
+     "1": "Ai inversat termenii: hohotul ia locul foșnetului.",
+     "2": "A rămas „ca”, deci e tot comparație."
+    }
    },
    {
     "id": "ro3f-3",
@@ -125643,7 +126532,11 @@ window.BANK = {
      "Potop, cuvinte, revărsare."
     ],
     "a": 0,
-    "e": "Scoți „ca” și primul termen."
+    "e": "Scoți „ca” și primul termen.",
+    "g": {
+     "1": "A rămas „ca”, deci e tot comparație.",
+     "2": "A rămas „ca”, deci e tot comparație."
+    }
    },
    {
     "id": "ro3f-5",
@@ -125667,7 +126560,8 @@ window.BANK = {
     "t": "tf",
     "q": "O metaforă nu se poate combina cu epitetul.",
     "a": false,
-    "e": "Se poate: „hohot de frunze”."
+    "e": "Se poate: „hohot de frunze”.",
+    "g": "„Un râu de lacrimi amare”: metafora și epitetul stau împreună."
    },
    {
     "id": "ro3f-7",
@@ -125682,7 +126576,10 @@ window.BANK = {
      "o comparație"
     ],
     "a": 0,
-    "e": "Zăpada nu e pomenită."
+    "e": "Zalea argintie e zăpada, dar cuvântul „zăpadă” nu apare în vers. De aceea e implicită.",
+    "g": {
+     "1": "Explicită înseamnă că ambii termeni apar în text. Caută dacă lucrul real este numit."
+    }
    }
   ],
   "unit": "romana-7-u3"
@@ -125705,7 +126602,11 @@ window.BANK = {
      "condițional‑optativul"
     ],
     "a": 0,
-    "e": "Imperativul: ordin, îndemn, rugăminte."
+    "e": "Imperativul: ordin, îndemn, rugăminte.",
+    "g": {
+     "1": "Indicativul arată o acțiune sigură: „citești”. Ordinul e „Citește!”.",
+     "2": "Conjunctivul are „să” și arată o posibilitate. Ordinul direct e „Citește!”."
+    }
    },
    {
     "id": "ro2j-m2",
@@ -125714,7 +126615,8 @@ window.BANK = {
     "t": "tf",
     "q": "Condițional‑optativul arată o acțiune sigură, reală.",
     "a": false,
-    "e": "Arată o acțiune posibilă sau dorită, care depinde de o condiție."
+    "e": "Arată o acțiune posibilă sau dorită, care depinde de o condiție.",
+    "g": "Acțiunea sigură e la indicativ. „Aș veni” depinde de ceva."
    },
    {
     "id": "ro2j-m3",
@@ -125729,7 +126631,11 @@ window.BANK = {
      "perfect simplu"
     ],
     "a": 0,
-    "e": "A avea + participiu."
+    "e": "„Am” (a avea) + participiul „cântat” = perfect compus.",
+    "g": {
+     "1": "Imperfectul e „cântam”, într-un singur cuvânt.",
+     "3": "Perfectul simplu e „cântai”, într-un singur cuvânt."
+    }
    },
    {
     "id": "ro2j-m4",
@@ -125744,7 +126650,10 @@ window.BANK = {
      "viitor standard"
     ],
     "a": 0,
-    "e": "Ex.: cântasem."
+    "e": "„Plecasem când ai sunat”: plecarea a fost prima. E mai-mult-ca-perfectul.",
+    "g": {
+     "2": "Imperfectul arată o acțiune care dura: „cântam”. Aici acțiunea era deja încheiată."
+    }
    },
    {
     "id": "ro2j-m5",
@@ -125753,7 +126662,7 @@ window.BANK = {
     "t": "tf",
     "q": "Imperativul are forme doar pentru persoana a II‑a.",
     "a": true,
-    "e": "Singular și plural."
+    "e": "„Citește!” (tu), „Citiți!” (voi): dai un ordin doar cuiva cu care vorbești."
    },
    {
     "id": "ro2j-m6",
@@ -125768,7 +126677,11 @@ window.BANK = {
      "prepoziția „de”"
     ],
     "a": 0,
-    "e": "Să vin, să faci…"
+    "e": "„Să vin”, „să faci”: „să” arată conjunctivul.",
+    "g": {
+     "1": "„Aș” e la condițional-optativ: „aș veni”.",
+     "2": "„-ând” e la gerunziu: „venind”."
+    }
    },
    {
     "id": "ro2j-1",
@@ -125809,7 +126722,11 @@ window.BANK = {
      "conjunctiv perfect"
     ],
     "a": 0,
-    "e": "A vrea + a fi + participiu."
+    "e": "A vrea + a fi + participiu.",
+    "g": {
+     "1": "Viitorul standard e „voi veni”. Aici apare și „fi” + participiu.",
+     "3": "Conjunctivul perfect are „să”: „să fi venit”."
+    }
    },
    {
     "id": "ro2j-3",
@@ -125818,7 +126735,7 @@ window.BANK = {
     "t": "tf",
     "q": "Perfectul simplu se folosește azi doar regional, în vorbire.",
     "a": true,
-    "e": "Oltenia, Banat, Crișana."
+    "e": "Se aude în vorbire în Oltenia, în Banat și în Crișana: „mâncai”."
    },
    {
     "id": "ro2j-4",
@@ -125833,7 +126750,10 @@ window.BANK = {
      "nu + gerunziu"
     ],
     "a": 0,
-    "e": "Nu veni!"
+    "e": "„Vino!” → „Nu veni!”: după „nu” apare infinitivul, fără „a”.",
+    "g": {
+     "1": "„Nu vino” nu e corect. După „nu”, forma se schimbă."
+    }
    },
    {
     "id": "ro2j-5",
@@ -125848,7 +126768,11 @@ window.BANK = {
      "viitor anterior"
     ],
     "a": 0,
-    "e": "Să + a fi + participiu."
+    "e": "„Să” + „fi” + participiu = conjunctiv perfect.",
+    "g": {
+     "1": "Conjunctivul prezent e „să vin”. „Fi” + participiu arată trecutul.",
+     "2": "Condiționalul perfect are „aș”: „aș fi venit”."
+    }
    },
    {
     "id": "ro2j-6",
@@ -125866,7 +126790,7 @@ window.BANK = {
      "conjunctiv",
      "perfect"
     ],
-    "e": "A avea + infinitiv."
+    "e": "„Aș” + infinitiv = condițional-optativ prezent. Perfectul ar fi „aș fi venit”."
    },
    {
     "id": "ro2j-7",
@@ -125881,7 +126805,11 @@ window.BANK = {
      "condițional‑optativul"
     ],
     "a": 0,
-    "e": "Prezent, trecut, viitor."
+    "e": "Doar indicativul are prezent, mai multe timpuri trecute și viitor.",
+    "g": {
+     "2": "Conjunctivul are doar prezent și perfect.",
+     "3": "Condiționalul are doar prezent și perfect."
+    }
    }
   ],
   "unit": "romana-7-u2"
@@ -125904,7 +126832,10 @@ window.BANK = {
      "Ce semnificație are?"
     ],
     "a": 0,
-    "e": "Cine, unde, când țin de împrejurări; semnificația ține de evaluare."
+    "e": "Cine, unde, când țin de împrejurări; semnificația ține de evaluare.",
+    "g": {
+     "3": "Semnificația ține de evaluare: ce ai învățat. Deznodământul spune cum s-a încheiat."
+    }
    },
    {
     "id": "ro4h-m2",
@@ -125965,7 +126896,10 @@ window.BANK = {
      "titlul"
     ],
     "a": 0,
-    "e": "Arată ce a învățat povestitorul: sensul întâmplării."
+    "e": "Arată ce a învățat povestitorul: sensul întâmplării.",
+    "g": {
+     "2": "Desfășurarea spune ce s-a întâmplat. Aici povestitorul spune ce a învățat."
+    }
    },
    {
     "id": "ro4h-3",
@@ -125983,7 +126917,8 @@ window.BANK = {
     "t": "tf",
     "q": "O povestire orală poate fi spusă și la persoana a III-a.",
     "a": true,
-    "e": "Când povestești ce i s-a întâmplat altcuiva."
+    "e": "Când povestești ce i s-a întâmplat altcuiva.",
+    "g": "Poți povesti și ce a pățit un prieten: „el a căzut”."
    },
    {
     "id": "ro4h-5",
@@ -125998,7 +126933,10 @@ window.BANK = {
      "o formulă de încheiere"
     ],
     "a": 0,
-    "e": "Spune când (ieri, după ore), cine (eu și Mihai), unde (în parc)."
+    "e": "Spune când (ieri, după ore), cine (eu și Mihai), unde (în parc).",
+    "g": {
+     "1": "Deznodământul e la final. Aici aflăm când, unde și cu cine."
+    }
    },
    {
     "id": "ro4h-6",
@@ -126022,7 +126960,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mimica, gesturile și tonul vocii nu contează într-o povestire orală.",
     "a": false,
-    "e": "Fac povestirea expresivă și păstrează interesul ascultătorului."
+    "e": "Fac povestirea expresivă și păstrează interesul ascultătorului.",
+    "g": "Încearcă să povestești ceva fără nicio expresie: ascultătorul se plictisește."
    }
   ],
   "unit": "romana-7-u4"
@@ -126045,7 +126984,10 @@ window.BANK = {
      "nicio persoană"
     ],
     "a": 0,
-    "e": "Naratorul personaj povestește la persoana I."
+    "e": "Naratorul personaj povestește la persoana I.",
+    "g": {
+     "1": "La persoana a III-a povestește cineva din afară. Cine participă spune „eu”."
+    }
    },
    {
     "id": "ro1c-m2",
@@ -126054,7 +126996,8 @@ window.BANK = {
     "t": "tf",
     "q": "Autorul și naratorul sunt același lucru.",
     "a": false,
-    "e": "Autorul e real; naratorul e imaginat."
+    "e": "Autorul e real; naratorul e imaginat.",
+    "g": "Autorul e un om real, cu nume pe copertă. Naratorul e vocea inventată care povestește."
    },
    {
     "id": "ro1c-m3",
@@ -126069,14 +127012,14 @@ window.BANK = {
      "figurant izolat"
     ],
     "a": 0,
-    "e": "Personaj colectiv."
+    "e": "Personaj colectiv: satul, clasa, mulțimea acționează ca unul singur."
    },
    {
     "id": "ro1c-m4",
     "at": "enumeratia",
     "sec": "enumeratia",
     "t": "mcq",
-    "q": "Ce semn despărțe termenii unei enumerații?",
+    "q": "Ce semn desparte termenii unei enumerații?",
     "o": [
      "virgula",
      "semnul întrebării",
@@ -126084,7 +127027,7 @@ window.BANK = {
      "ghilimelele"
     ],
     "a": 0,
-    "e": "Virgula."
+    "e": "„Mere, pere, prune”: termenii se despart prin virgulă."
    },
    {
     "id": "ro1c-m5",
@@ -126108,7 +127051,10 @@ window.BANK = {
      "imperativ"
     ],
     "a": 0,
-    "e": "Privește din afară."
+    "e": "Naratorul anonim privește din afară: „el a plecat”, „ea a văzut”.",
+    "g": {
+     "1": "Dacă ar spune „eu”, n-ar mai fi anonim."
+    }
    },
    {
     "id": "ro1c-2",
@@ -126154,7 +127100,10 @@ window.BANK = {
      "autor"
     ],
     "a": 0,
-    "e": "Naratorul poate fi martor."
+    "e": "Naratorul poate fi martor.",
+    "g": {
+     "1": "Figurantul doar apare. Cel căutat vede și povestește."
+    }
    },
    {
     "id": "ro1c-5",
@@ -126169,7 +127118,11 @@ window.BANK = {
      "cum ploua!"
     ],
     "a": 0,
-    "e": "Termeni de același fel, despărțiți prin virgulă."
+    "e": "Termeni de același fel, despărțiți prin virgulă.",
+    "g": {
+     "2": "Aceasta e o comparație: are „ca”.",
+     "1": "Aceasta e o metaforă: muntele arată cât de multe sunt."
+    }
    },
    {
     "id": "ro1c-6",
@@ -126193,7 +127146,10 @@ window.BANK = {
      "o personificare"
     ],
     "a": 0,
-    "e": "Patru substantive proprii."
+    "e": "Patru substantive proprii.",
+    "g": {
+     "1": "Numără numele: și cel de după „și” face parte din enumerație."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -126210,7 +127166,8 @@ window.BANK = {
     "t": "tf",
     "q": "Autorul real al unui text narativ literar comunică direct cu cititorii, fără narator.",
     "a": false,
-    "e": "Autorul construiește un emițător fictiv, naratorul, prin vocea căruia aflăm întâmplările."
+    "e": "Autorul construiește un emițător fictiv, naratorul, prin vocea căruia aflăm întâmplările.",
+    "g": "Ce crede autorul nu știm sigur. Textul îl auzim prin vocea naratorului."
    },
    {
     "id": "ro4c-m2",
@@ -126225,7 +127182,10 @@ window.BANK = {
      "o autocaracterizare"
     ],
     "a": 0,
-    "e": "Naratorul vorbește cu cititorul fictiv ca să-i capteze atenția."
+    "e": "Naratorul vorbește cu cititorul fictiv ca să-i capteze atenția.",
+    "g": {
+     "1": "Lefter nu vorbește despre „cititor”. Cine i se poate adresa?"
+    }
    },
    {
     "id": "ro4c-m3",
@@ -126262,7 +127222,11 @@ window.BANK = {
      "caracterizare directă de alt personaj"
     ],
     "a": 0,
-    "e": "Lefter vorbește despre sine: se consideră fără noroc."
+    "e": "Lefter vorbește despre sine: se consideră fără noroc.",
+    "g": {
+     "1": "Uită-te la „eu”: Lefter vorbește despre el însuși.",
+     "3": "Uită-te la „eu”: Lefter vorbește despre el însuși."
+    }
    },
    {
     "id": "ro4c-m5",
@@ -126271,7 +127235,8 @@ window.BANK = {
     "t": "tf",
     "q": "Faptul că Lefter sparge farfuriile îl caracterizează indirect, prin fapte.",
     "a": true,
-    "e": "Din faptă deduci trăsătura: impulsivitatea."
+    "e": "Din faptă deduci trăsătura: impulsivitatea.",
+    "g": "Naratorul nu scrie „era impulsiv”. Îl vezi spărgând și deduci."
    },
    {
     "id": "ro4c-1",
@@ -126286,7 +127251,10 @@ window.BANK = {
      "răbdător"
     ],
     "a": 0,
-    "e": "Eleutheros = liber; numele e ironic pentru un funcționar legat de slujbă."
+    "e": "Eleutheros = liber; numele e ironic pentru un funcționar legat de slujbă.",
+    "g": {
+     "1": "Ar fi o glumă bună, dar numele vine din grecescul „eleutheros”."
+    }
    },
    {
     "id": "ro4c-2",
@@ -126301,7 +127269,10 @@ window.BANK = {
      "un ziarist care relatează o știre"
     ],
     "a": 0,
-    "e": "Naratorul nu e personaj; povestește despre Lefter și își spune părerea."
+    "e": "Naratorul nu e personaj; povestește despre Lefter și își spune părerea.",
+    "g": {
+     "1": "Lefter ar povesti la persoana I. Aici vocea râde uneori de el."
+    }
    },
    {
     "id": "ro4c-3",
@@ -126356,7 +127327,8 @@ window.BANK = {
     "t": "tf",
     "q": "Comisarul Turtureanu este personajul principal al textului.",
     "a": false,
-    "e": "Personajul principal este Lefter Popescu; comisarul e personaj secundar."
+    "e": "Personajul principal este Lefter Popescu; comisarul e personaj secundar.",
+    "g": "Întreabă-te pe cine urmărim de la început până la sfârșit."
    },
    {
     "id": "ro4c-7",
@@ -126394,7 +127366,11 @@ window.BANK = {
      "autorul, din afara textului"
     ],
     "a": 0,
-    "e": "Naratorul e personaj implicat."
+    "e": "Naratorul e personaj implicat.",
+    "g": {
+     "1": "Se spune „eu”, deci povestește cineva din întâmplare.",
+     "3": "Autorul e Creangă, scriitorul. Vocea din text e a copilului."
+    }
    },
    {
     "id": "ro1f-m2",
@@ -126403,7 +127379,7 @@ window.BANK = {
     "t": "tf",
     "q": "Fragmentul îl arată pe Nică plecând la școala de la Socola.",
     "a": true,
-    "e": "Toamna lui 1855."
+    "e": "În toamna lui 1855, Nică pleacă din Humulești la școala de la Socola, lângă Iași."
    },
    {
     "id": "ro1f-m3",
@@ -126418,7 +127394,7 @@ window.BANK = {
      "Kiseleff"
     ],
     "a": 0,
-    "e": "Moș Luca este harabagiul."
+    "e": "Moș Luca este harabagiul, omul care duce oameni și mărfuri cu căruța."
    },
    {
     "id": "ro1f-m4",
@@ -126466,7 +127442,8 @@ window.BANK = {
     "t": "tf",
     "q": "Creangă folosește doar cuvinte literare, fără cuvinte populare.",
     "a": false,
-    "e": "Textul are limbaj popular, explicat în note."
+    "e": "Textul are limbaj popular, explicat în note.",
+    "g": "Creangă scrie cum se vorbea la Humulești. De aceea există notele."
    },
    {
     "id": "ro1f-3",
@@ -126512,7 +127489,8 @@ window.BANK = {
     "t": "tf",
     "q": "O călătorie aduce numai bucurie.",
     "a": false,
-    "e": "Poate aduce și teamă, melancolie, dor."
+    "e": "Poate aduce și teamă, melancolie, dor.",
+    "g": "Gândește-te la Nică: pleacă, dar îi e greu."
    },
    {
     "id": "ro1f-6",
@@ -126565,7 +127543,11 @@ window.BANK = {
      "o sută"
     ],
     "a": 0,
-    "e": "Și unu/una, și compusele cu ele."
+    "e": "Și unu/una, și compusele cu ele.",
+    "g": {
+     "1": "Încearcă: spui la fel și cu „băieți”, și cu „fete”. Deci nu are forme de gen.",
+     "2": "Încearcă: spui la fel și cu „băieți”, și cu „fete”. Deci nu are forme de gen."
+    }
    },
    {
     "id": "ro5j-m2",
@@ -126574,7 +127556,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Unsprezece” este un numeral cardinal compus.",
     "a": true,
-    "e": "Unu + spre + zece."
+    "e": "„Un” + „spre” + „zece” = „unsprezece”."
    },
    {
     "id": "ro5j-m3",
@@ -126589,7 +127571,10 @@ window.BANK = {
      "adverbială"
     ],
     "a": 0,
-    "e": "Denumește numeric un obiect."
+    "e": "Denumește numeric un obiect.",
+    "g": {
+     "1": "Adjectivală ar fi în „36 de tramvaie”, unde numără. Aici „36” e numele tramvaiului."
+    }
    },
    {
     "id": "ro5j-m4",
@@ -126604,7 +127589,11 @@ window.BANK = {
      "verbală"
     ],
     "a": 0,
-    "e": "Înlocuiește un substantiv (a treia actriță)."
+    "e": "Înlocuiește un substantiv (a treia actriță).",
+    "g": {
+     "1": "Adjectivală ar fi în „a treia actriță”. Aici substantivul lipsește.",
+     "2": "Substantivală e când numește ceva: „tramvaiul 36”. Aici ține locul unui substantiv."
+    }
    },
    {
     "id": "ro5j-m5",
@@ -126619,7 +127608,10 @@ window.BANK = {
      "atribut adjectival"
     ],
     "a": 0,
-    "e": "Cui le dăruiesc? celor trei: dativ."
+    "e": "Cui le dăruiesc? celor trei: dativ.",
+    "g": {
+     "1": "Complementul direct e „cărți”: ce le dăruiesc? „Celor trei” răspunde la „cui?”."
+    }
    },
    {
     "id": "ro5j-m6",
@@ -126634,7 +127626,10 @@ window.BANK = {
      "circumstanțial de loc"
     ],
     "a": 0,
-    "e": "Numeral substantival după un substantiv: atribut în nominativ."
+    "e": "Numeral substantival după un substantiv: atribut în nominativ.",
+    "g": {
+     "3": "Circumstanțialul e tot grupul, „la ora 14”, și e de timp. Se cere doar numeralul."
+    }
    },
    {
     "id": "ro5j-1",
@@ -126671,7 +127666,10 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Determină substantivul „ochi” (prin de); subiectul e „ochi”."
+    "e": "Determină substantivul „ochi” (prin de); subiectul e „ochi”.",
+    "g": {
+     "1": "Subiectul e „ochi”: cine ne privea? „Douăzeci” spune câți."
+    }
    },
    {
     "id": "ro5j-3",
@@ -126695,7 +127693,10 @@ window.BANK = {
      "complement indirect"
     ],
     "a": 0,
-    "e": "Mă ascund de cine? de doi: complement prepozițional."
+    "e": "Mă ascund de cine? de doi: complement prepozițional.",
+    "g": {
+     "3": "Complementul indirect e în dativ, fără prepoziție: „le spun celor doi”. Aici e „de cine?”."
+    }
    },
    {
     "id": "ro5j-5",
@@ -126710,7 +127711,12 @@ window.BANK = {
      "a doia scenă"
     ],
     "a": 0,
-    "e": "Feminin: a doua."
+    "e": "La feminin, „a doua”: „a doua scenă”. La masculin, „al doilea”: „al doilea act”.",
+    "g": {
+     "1": "„Scenă” e feminin, deci și articolul, și numeralul au formă de feminin.",
+     "2": "„Scenă” e feminin, deci și articolul, și numeralul au formă de feminin.",
+     "3": "„Scenă” e feminin, deci și articolul, și numeralul au formă de feminin."
+    }
    },
    {
     "id": "ro5j-6",
@@ -126725,7 +127731,10 @@ window.BANK = {
      "complement direct"
     ],
     "a": 0,
-    "e": "Rolurile cui? celor doi: genitiv."
+    "e": "Rolurile cui? celor doi: genitiv.",
+    "g": {
+     "1": "„Celor doi” poate fi și dativ, dar aici întrebarea e „ale cui roluri?”."
+    }
    },
    {
     "id": "ro5j-7",
@@ -126734,7 +127743,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „Am trei teste”, numeralul „trei” are valoare pronominală.",
     "a": false,
-    "e": "Are valoare adjectivală: determină substantivul „teste”; atribut adjectival."
+    "e": "Are valoare adjectivală: determină substantivul „teste”; atribut adjectival.",
+    "g": "Pronominală ar fi în „Am trei”, fără substantiv."
    },
    {
     "id": "ro5j-8",
@@ -126749,7 +127759,10 @@ window.BANK = {
      "circumstanțial de loc"
     ],
     "a": 0,
-    "e": "Pe cine am întâlnit? pe al doilea."
+    "e": "Pe cine am întâlnit? pe al doilea.",
+    "g": {
+     "1": "Complementul indirect răspunde la „cui?”. Aici întrebarea e „pe cine?”."
+    }
    }
   ],
   "unit": "romana-7-u5"
@@ -126772,7 +127785,12 @@ window.BANK = {
      "felul în care vorbește"
     ],
     "a": 0,
-    "e": "Direct = trăsătura e numită; indirect = rezultă din fapte, nume, vorbe."
+    "e": "Direct = trăsătura e numită; indirect = rezultă din fapte, nume, vorbe.",
+    "g": {
+     "1": "De aici trebuie să deduci singur trăsătura, deci e caracterizare indirectă.",
+     "2": "De aici trebuie să deduci singur trăsătura, deci e caracterizare indirectă.",
+     "3": "De aici trebuie să deduci singur trăsătura, deci e caracterizare indirectă."
+    }
    },
    {
     "id": "ro2c-m2",
@@ -126781,7 +127799,8 @@ window.BANK = {
     "t": "tf",
     "q": "Caracterizarea prin fapte este directă.",
     "a": false,
-    "e": "Faptele sugerează trăsături: caracterizare indirectă."
+    "e": "Faptele sugerează trăsături: caracterizare indirectă.",
+    "g": "Nimeni nu spune trăsătura cu vorbe. O deduci tu din ce face."
    },
    {
     "id": "ro2c-m3",
@@ -126811,7 +127830,10 @@ window.BANK = {
      "personificarea"
     ],
     "a": 0,
-    "e": "Se reia același enunț, ca să sublinieze neîncrederea sătenilor."
+    "e": "Se reia același enunț, ca să sublinieze neîncrederea sătenilor.",
+    "g": {
+     "1": "Comparația ar avea „ca”. Aici aceeași replică apare de mai multe ori."
+    }
    },
    {
     "id": "ro2c-m5",
@@ -126857,7 +127879,11 @@ window.BANK = {
      "cititorul deduce trăsătura"
     ],
     "a": 0,
-    "e": "Personajul vorbește despre sine."
+    "e": "Personajul vorbește despre sine.",
+    "g": {
+     "1": "„Auto-” înseamnă „singur”. Cine vorbește despre el însuși?",
+     "2": "„Auto-” înseamnă „singur”. Cine vorbește despre el însuși?"
+    }
    },
    {
     "id": "ro2c-3",
@@ -126952,7 +127978,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Dar însă” este un pleonasm lexico-gramatical.",
     "a": true,
-    "e": "Ambele sunt conjuncții adversative."
+    "e": "Ambele sunt conjuncții adversative.",
+    "g": "Cele două înseamnă același lucru, deci unul e în plus."
    },
    {
     "id": "ro1m-m3",
@@ -126967,7 +127994,12 @@ window.BANK = {
      "a repeta iar"
     ],
     "a": 0,
-    "e": "Întărește ideea."
+    "e": "Repetă sensul cu un scop: întărește ideea.",
+    "g": {
+     "1": "Aici al doilea cuvânt nu adaugă nimic: sensul lui e deja în primul.",
+     "3": "Aici al doilea cuvânt nu adaugă nimic: sensul lui e deja în primul.",
+     "2": "Orice iluzie amăgește, deci al doilea cuvânt nu adaugă nimic."
+    }
    },
    {
     "id": "ro1m-m4",
@@ -126982,7 +128014,11 @@ window.BANK = {
      "nu e nevoie"
     ],
     "a": 0,
-    "e": "A repeta = a face din nou."
+    "e": "A repeta = a face din nou.",
+    "g": {
+     "1": "Așa ai pune sensul „iar” de trei ori. Trebuie să scoți, nu să adaugi.",
+     "2": "Așa ai pune sensul „iar” de trei ori. Trebuie să scoți, nu să adaugi."
+    }
    },
    {
     "id": "ro1m-m5",
@@ -127006,7 +128042,10 @@ window.BANK = {
      "enumerație"
     ],
     "a": 0,
-    "e": "Insecticid = „care ucide insecte”."
+    "e": "Insecticid = „care ucide insecte”.",
+    "g": {
+     "1": "Gramatical ar fi la forme, ca „și-a spus opinia sa”. Aici se repetă sensul a două cuvinte."
+    }
    },
    {
     "id": "ro1m-2",
@@ -127067,7 +128106,7 @@ window.BANK = {
      "iluzie amăgită"
     ],
     "a": 0,
-    "e": "Iluzia amăgește deja."
+    "e": "O iluzie amăgește prin definiție, deci „amăgitoare” e în plus."
    },
    {
     "id": "ro1m-6",
@@ -127076,7 +128115,8 @@ window.BANK = {
     "t": "tf",
     "q": "Orice pleonasm e acceptabil.",
     "a": false,
-    "e": "Doar cele care întăresc o idee."
+    "e": "Doar cele care întăresc o idee.",
+    "g": "„Cât vezi cu ochii” e acceptat pentru că întărește. „A urca sus” nu adaugă nimic."
    },
    {
     "id": "ro1m-7",
@@ -127091,7 +128131,7 @@ window.BANK = {
      "nicăieri"
     ],
     "a": 0,
-    "e": "DEX sau DOOM3."
+    "e": "În DEX găsești sensul, iar în DOOM3, scrierea corectă."
    }
   ],
   "unit": "romana-7-u1"
@@ -127114,7 +128154,11 @@ window.BANK = {
      "locuțiune"
     ],
     "a": 0,
-    "e": "Verb copulativ + nume predicativ."
+    "e": "Verb copulativ + nume predicativ.",
+    "g": {
+     "1": "Auxiliarul ajută la formarea timpurilor: „am citit”. Aici verbul leagă subiectul de o însușire.",
+     "2": "Verbul predicativ formează singur predicatul verbal."
+    }
    },
    {
     "id": "ro2m-m2",
@@ -127129,7 +128173,11 @@ window.BANK = {
      "subiect"
     ],
     "a": 0,
-    "e": "Apelează la cineva: prepoziția e obligatorie."
+    "e": "Apelează la cineva: prepoziția e obligatorie.",
+    "g": {
+     "2": "„La” te duce la un loc, dar voluntarii sunt oameni. Întrebarea e „la cine a apelat?”.",
+     "1": "Complementul direct nu are prepoziția „la”: „a chemat voluntari”."
+    }
    },
    {
     "id": "ro2m-m3",
@@ -127144,7 +128192,7 @@ window.BANK = {
      "când?"
     ],
     "a": 0,
-    "e": "Și: din ce pricină?"
+    "e": "Se mai întreabă și „din ce pricină?”."
    },
    {
     "id": "ro2m-m4",
@@ -127153,7 +128201,8 @@ window.BANK = {
     "t": "tf",
     "q": "Circumstanțialul de cauză este un subordonat facultativ.",
     "a": true,
-    "e": "Poate fi scos fără să strice sensul."
+    "e": "Poate fi scos fără să strice sensul.",
+    "g": "Încearcă să-l scoți: „A alunecat.” Propoziția rămâne corectă."
    },
    {
     "id": "ro2m-m5",
@@ -127168,7 +128217,10 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "Gerunziu care arată cauza; se desparte prin virgulă."
+    "e": "Gerunziu care arată cauza; se desparte prin virgulă.",
+    "g": {
+     "3": "Atributul determină un substantiv. Aici se arată de ce a alunecat."
+    }
    },
    {
     "id": "ro2m-1",
@@ -127214,7 +128266,12 @@ window.BANK = {
      "acasă în „a plecat acasă”"
     ],
     "a": 0,
-    "e": "Complementul în dativ."
+    "e": "Cui li s-a adresat? Sătenilor: dativ, deci complement indirect.",
+    "g": {
+     "1": "„Un film” răspunde la „ce?”, deci e complement direct.",
+     "2": "„La voluntari” are prepoziție, deci e complement prepozițional.",
+     "3": "„Acasă” răspunde la „unde?”, deci e circumstanțial de loc."
+    }
    },
    {
     "id": "ro2m-4",
@@ -127229,7 +128286,12 @@ window.BANK = {
      "pentru"
     ],
     "a": 0,
-    "e": "De, din, pentru, după."
+    "e": "Cauza se introduce cu de, din, pentru, după: „a plâns de bucurie”.",
+    "g": {
+     "1": "Aceasta poate arăta cauza: „de frig”, „din grabă”, „pentru o vorbă”. Caută una care nu poate.",
+     "2": "Aceasta poate arăta cauza: „de frig”, „din grabă”, „pentru o vorbă”. Caută una care nu poate.",
+     "3": "Aceasta poate arăta cauza: „de frig”, „din grabă”, „pentru o vorbă”. Caută una care nu poate."
+    }
    },
    {
     "id": "ro2m-5",
@@ -127256,7 +128318,7 @@ window.BANK = {
      "scop",
      "obligatoriu"
     ],
-    "e": "Poate lipsi."
+    "e": "Poate lipsi: „A alunecat din grabă” → „A alunecat.”"
    },
    {
     "id": "ro2m-7",
@@ -127271,7 +128333,10 @@ window.BANK = {
      "subiect"
     ],
     "a": 0,
-    "e": "Din ce cauză s‑au înfuriat?"
+    "e": "Din ce cauză s‑au înfuriat?",
+    "g": {
+     "1": "„Pentru” și „de” nu decid singure. Întreabă-te: ce a provocat supărarea sau ce urmărea?"
+    }
    }
   ],
   "unit": "romana-7-u2"
@@ -127294,7 +128359,10 @@ window.BANK = {
      "interjecție"
     ],
     "a": 0,
-    "e": "Are mai mulți termeni."
+    "e": "„De” + „pe” + „lângă”: mai multe prepoziții folosite ca una singură.",
+    "g": {
+     "1": "Simplă ar fi doar „de” sau „pe”. Numără câte sunt aici."
+    }
    },
    {
     "id": "ro3m-m2",
@@ -127318,7 +128386,11 @@ window.BANK = {
      "vocativ"
     ],
     "a": 0,
-    "e": "Datorită, mulțumită, grație."
+    "e": "Datorită, mulțumită, grație.",
+    "g": {
+     "1": "Încearcă: „grație profesorului”. Întrebarea e „grație cui?”.",
+     "2": "Genitivul și dativul arată la fel aici. Întrebarea e „grație cui?”, nu „a cui?”."
+    }
    },
    {
     "id": "ro3m-m4",
@@ -127333,7 +128405,10 @@ window.BANK = {
      "Am aflat de știri despre accident."
     ],
     "a": 0,
-    "e": "Se aude la radio sau la televizor."
+    "e": "Se aude la radio sau la televizor.",
+    "g": {
+     "1": "„Pe știri” se aude des, dar nu stai pe ele. Întrebarea e „la ce emisiune?”."
+    }
    },
    {
     "id": "ro3m-m5",
@@ -127342,7 +128417,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Conform” este prepoziție.",
     "a": false,
-    "e": "Este adverb."
+    "e": "După manual, „conform” este adverb, deși cere dativul: „conform legii”.",
+    "g": "Se poartă ca „datorită”, pentru că cere dativul. Manualul îl trece totuși la altă parte de vorbire."
    },
    {
     "id": "ro3m-1",
@@ -127379,7 +128455,10 @@ window.BANK = {
      "adverb"
     ],
     "a": 0,
-    "e": "Nu arată un loc."
+    "e": "„Pe” doar leagă verbul de complementul direct. Pe cine aștept? Pe Alex.",
+    "g": {
+     "1": "Nu e vorba de un loc: nu aștept „pe” ceva. Întrebarea e „pe cine?”."
+    }
    },
    {
     "id": "ro3m-3",
@@ -127403,7 +128482,12 @@ window.BANK = {
      "A venit ca și invitat."
     ],
     "a": 0,
-    "e": "La comparativul de egalitate."
+    "e": "La comparativul de egalitate.",
+    "g": {
+     "1": "Aici nu compari nimic, ci arăți calitatea cuiva. Se spune „ca” sau „în calitate de”.",
+     "2": "Aici nu compari nimic, ci arăți calitatea cuiva. Se spune „ca” sau „în calitate de”.",
+     "3": "Aici nu compari nimic, ci arăți calitatea cuiva. Se spune „ca” sau „în calitate de”."
+    }
    },
    {
     "id": "ro3m-5",
@@ -127418,7 +128502,12 @@ window.BANK = {
      "de-a lungul"
     ],
     "a": 0,
-    "e": "Grupurile cu adverb care are funcție proprie nu sunt locuțiuni."
+    "e": "Grupurile cu adverb care are funcție proprie nu sunt locuțiuni.",
+    "g": {
+     "1": "Aceasta e o locuțiune: grupul întreg se poartă ca o prepoziție. Caută cealaltă variantă.",
+     "2": "Aceasta e o locuțiune: grupul întreg se poartă ca o prepoziție. Caută cealaltă variantă.",
+     "3": "Aceasta e o locuțiune: grupul întreg se poartă ca o prepoziție. Caută cealaltă variantă."
+    }
    },
    {
     "id": "ro3m-6",
@@ -127433,7 +128522,11 @@ window.BANK = {
      "nominativ"
     ],
     "a": 0,
-    "e": "„Magazinului” este genitiv."
+    "e": "„Magazinului” este genitiv.",
+    "g": {
+     "2": "Forma e aceeași, dar întrebarea e „în fața a ce?”, ca la „a cui?”.",
+     "1": "Acuzativul e după „în”: „în magazin”. Aici terminația „-ului” arată alt caz."
+    }
    },
    {
     "id": "ro3m-7",
@@ -127442,7 +128535,8 @@ window.BANK = {
     "t": "tf",
     "q": "Prepoziția este parte de vorbire flexibilă.",
     "a": false,
-    "e": "Este neflexibilă: nu își schimbă forma."
+    "e": "Este neflexibilă: nu își schimbă forma.",
+    "g": "Încearcă să o pui la plural sau la feminin. Nu se poate."
    }
   ],
   "unit": "romana-7-u3"
@@ -127474,7 +128568,7 @@ window.BANK = {
     "t": "tf",
     "q": "Informația oferită într-un dialog trebuie să fie adevărată.",
     "a": true,
-    "e": "Una dintre reguli."
+    "e": "E una dintre cele patru reguli ale cooperării: spui doar ce știi că e adevărat."
    },
    {
     "id": "ro1h-m3",
@@ -127489,7 +128583,11 @@ window.BANK = {
      "clarității"
     ],
     "a": 0,
-    "e": "Nu e relevant."
+    "e": "Răspunsul trebuie să aibă legătură cu ce s-a întrebat, adică să fie relevant.",
+    "g": {
+     "1": "Răspunsul poate fi adevărat și totuși pe lângă întrebare.",
+     "3": "Răspunsul poate fi clar și totuși pe lângă întrebare."
+    }
    },
    {
     "id": "ro1h-m4",
@@ -127504,7 +128602,10 @@ window.BANK = {
      "pleonasm"
     ],
     "a": 0,
-    "e": "Optimism față de interlocutor."
+    "e": "Optimism față de interlocutor.",
+    "g": {
+     "1": "Politețea negativă cere scuze sau regretă. Aici îl încurajezi."
+    }
    },
    {
     "id": "ro1h-m5",
@@ -127513,7 +128614,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Aș veni, dar, din păcate…” folosește politețea negativă.",
     "a": true,
-    "e": "Scuze și regret."
+    "e": "Vorbitorul refuză cu regret, ca să nu-l supere pe celălalt."
    },
    {
     "id": "ro1h-1",
@@ -127528,7 +128629,10 @@ window.BANK = {
      "nicio informație"
     ],
     "a": 0,
-    "e": "Cât e necesar."
+    "e": "Spui atât cât are nevoie celălalt, fără să ascunzi și fără să lungești.",
+    "g": {
+     "1": "Prea multe detalii îl obosesc pe celălalt. „Suficient” are și o limită de sus."
+    }
    },
    {
     "id": "ro1h-2",
@@ -127537,7 +128641,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un răspuns ambiguu respectă regula clarității.",
     "a": false,
-    "e": "Intervențiile trebuie să fie clare, fără ambiguități."
+    "e": "Intervențiile trebuie să fie clare, fără ambiguități.",
+    "g": "Ambiguu înseamnă că se poate înțelege în două feluri."
    },
    {
     "id": "ro1h-3",
@@ -127574,7 +128679,10 @@ window.BANK = {
      "ambele identic"
     ],
     "a": 0,
-    "e": "Scuzele țin de politețea negativă."
+    "e": "Scuzele țin de politețea negativă.",
+    "g": {
+     "1": "Cea pozitivă apropie: laudă, încurajează. Scuzele păstrează distanța."
+    }
    },
    {
     "id": "ro1h-5",
@@ -127590,7 +128698,7 @@ window.BANK = {
     "at": "final",
     "sec": "politete",
     "t": "mcq",
-    "q": "Ce depinde alegerea formei de politețe?",
+    "q": "De ce depinde alegerea formei de politețe?",
     "o": [
      "situația de comunicare",
      "culoarea textului",
@@ -127598,7 +128706,7 @@ window.BANK = {
      "anotimpul"
     ],
     "a": 0,
-    "e": "Cu cine vorbești și unde."
+    "e": "Contează cu cine vorbești, unde și de ce."
    },
    {
     "id": "ro1h-7",
@@ -127613,7 +128721,10 @@ window.BANK = {
      "titlului"
     ],
     "a": 0,
-    "e": "Informația trebuie să fie adevărată."
+    "e": "Informația trebuie să fie adevărată.",
+    "g": {
+     "1": "Informația poate fi legată de subiect. Problema e că nu știi dacă e reală."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -127636,7 +128747,11 @@ window.BANK = {
      "diferențiere"
     ],
     "a": 0,
-    "e": "Arată că e vorba de un obiect identic cu altul."
+    "e": "Arată că e vorba de un obiect identic cu altul.",
+    "g": {
+     "1": "Apropierea e „acesta”. „Același” spune că nu e altul.",
+     "3": "Diferențierea e „celălalt”. „Același” spune chiar contrariul."
+    }
    },
    {
     "id": "ro4l-m2",
@@ -127660,7 +128775,10 @@ window.BANK = {
      "pronume relativ"
     ],
     "a": 0,
-    "e": "Însoțește substantivul „fata” și se acordă cu el: adjectiv, atribut adjectival."
+    "e": "Însoțește substantivul „fata” și se acordă cu el: adjectiv, atribut adjectival.",
+    "g": {
+     "1": "Pronumele stă singur: „Aceea a câștigat.” Aici e lângă „fata”."
+    }
    },
    {
     "id": "ro4l-m4",
@@ -127675,7 +128793,12 @@ window.BANK = {
      "aceea carte"
     ],
     "a": 0,
-    "e": "Înainte de substantiv, fără -a final: această carte; după: cartea aceasta."
+    "e": "Înainte de substantiv, fără -a final: această carte; după: cartea aceasta.",
+    "g": {
+     "1": "„Aceasta”, cu „-a”, stă după substantiv: „cartea aceasta”.",
+     "2": "„Acest” e masculin. „Carte” e feminin.",
+     "3": "„Aceea”, cu „-a”, stă după substantiv și arată depărtarea."
+    }
    },
    {
     "id": "ro4l-m5",
@@ -127690,7 +128813,12 @@ window.BANK = {
      "aceeaș fată"
     ],
     "a": 0,
-    "e": "Feminin singular: aceeași; „aceiași” e masculin plural."
+    "e": "Feminin singular: aceeași; „aceiași” e masculin plural.",
+    "g": {
+     "1": "„Aceiași” e masculin plural: „aceiași băieți”.",
+     "2": "Scrie întâi „aceea”, apoi adaugă „-și” și ascultă câte vocale sunt.",
+     "3": "Scrie întâi „aceea”, apoi adaugă „-și” și ascultă câte vocale sunt."
+    }
    },
    {
     "id": "ro4l-1",
@@ -127721,7 +128849,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pronumele demonstrativ are categoria gramaticală a persoanei.",
     "a": false,
-    "e": "Manualul: pronumele demonstrativ este lipsit de categoria persoanei."
+    "e": "Manualul: pronumele demonstrativ este lipsit de categoria persoanei.",
+    "g": "Te poți gândi la „acesta” ca la persoana a III-a, dar nu are forme pentru „eu” și „tu”."
    },
    {
     "id": "ro4l-3",
@@ -127736,7 +128865,10 @@ window.BANK = {
      "pronume personal"
     ],
     "a": 0,
-    "e": "Ține locul unui substantiv și e urmat de o propoziție: pronume demonstrativ semiindependent."
+    "e": "Ține locul unui substantiv și e urmat de o propoziție: pronume demonstrativ semiindependent.",
+    "g": {
+     "1": "Articolul ar sta lângă un adjectiv: „cel mare”. Aici ține locul unei persoane."
+    }
    },
    {
     "id": "ro4l-4",
@@ -127760,7 +128892,10 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Cine e mai veche? cealaltă: pronume demonstrativ de diferențiere, subiect."
+    "e": "Cine e mai veche? cealaltă: pronume demonstrativ de diferențiere, subiect.",
+    "g": {
+     "1": "Atribut ar fi în „cealaltă ie”. Aici stă singur: cine e mai veche?"
+    }
    },
    {
     "id": "ro4l-6",
@@ -127775,7 +128910,10 @@ window.BANK = {
      "aici"
     ],
     "a": 0,
-    "e": "În limba literară, „asta” se folosește cu valoare neutră când nu se referă la persoane."
+    "e": "În limba literară, „asta” se folosește cu valoare neutră când nu se referă la persoane.",
+    "g": {
+     "1": "Nu e vorba de o persoană. Ce nu mi-ai spus?"
+    }
    },
    {
     "id": "ro4l-7",
@@ -127790,7 +128928,12 @@ window.BANK = {
      "acel"
     ],
     "a": 0,
-    "e": "Masculin plural, după substantiv: aceia."
+    "e": "Masculin plural, după substantiv: aceia.",
+    "g": {
+     "1": "„Aceea” e feminin singular. „Băieții” e masculin plural.",
+     "2": "Forma aceasta stă înaintea substantivului și e la singular. Aici e după el, la plural.",
+     "3": "Forma aceasta stă înaintea substantivului și e la singular. Aici e după el, la plural."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -127807,7 +128950,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pronumele interogativ apare numai în enunțuri interogative.",
     "a": true,
-    "e": "Ține locul răspunsului la o întrebare; se încheie cu semnul întrebării."
+    "e": "Ține locul răspunsului la o întrebare; se încheie cu semnul întrebării.",
+    "g": "„Știu cine a venit.” Aici „cine” nu mai întreabă, deci e alt fel de pronume."
    },
    {
     "id": "ro4n-m2",
@@ -127822,7 +128966,10 @@ window.BANK = {
      "nu are funcție"
     ],
     "a": 0,
-    "e": "Formulezi răspunsul și analizezi cuvântul care înlocuiește pronumele."
+    "e": "Formulezi răspunsul și analizezi cuvântul care înlocuiește pronumele.",
+    "g": {
+     "1": "În „Pe cine ai văzut?” nu e subiect. Gândește-te la cuvântul din răspuns."
+    }
    },
    {
     "id": "ro4n-m3",
@@ -127837,7 +128984,11 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "Răspuns: „Am remarcat-o pe Ana” → complement direct."
+    "e": "Răspuns: „Am remarcat-o pe Ana” → complement direct.",
+    "g": {
+     "1": "Subiectul e „tu”. Răspunde: „Am remarcat-o pe Ana.”",
+     "2": "Complementul indirect răspunde la „cui?”. Aici e „pe cine?”."
+    }
    },
    {
     "id": "ro4n-m4",
@@ -127852,7 +129003,10 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Răspuns: „Costumul Mariei” → atribut genitival."
+    "e": "Răspuns: „Costumul Mariei” → atribut genitival.",
+    "g": {
+     "1": "Subiectul e „costum”: ce ți-a plăcut? „Al cui” spune al cui e el."
+    }
    },
    {
     "id": "ro4n-m5",
@@ -127867,7 +129021,11 @@ window.BANK = {
      "conjuncție"
     ],
     "a": 0,
-    "e": "Însoțește substantivul „bilet”: atribut adjectival."
+    "e": "Însoțește substantivul „bilet”: atribut adjectival.",
+    "g": {
+     "1": "Pronumele stă singur: „Care e al tău?” Aici are lângă el „bilet”.",
+     "2": "Pronumele relativ leagă propoziții. Aici e o singură propoziție, o întrebare."
+    }
    },
    {
     "id": "ro4n-1",
@@ -127904,7 +129062,12 @@ window.BANK = {
      "câți"
     ],
     "a": 0,
-    "e": "„Nimeni” e pronume negativ."
+    "e": "„Nimeni” e pronume negativ.",
+    "g": {
+     "1": "Cu acesta poți pune o întrebare. Caută-l pe cel cu care nu poți.",
+     "2": "Cu acesta poți pune o întrebare. Caută-l pe cel cu care nu poți.",
+     "3": "Cu acesta poți pune o întrebare. Caută-l pe cel cu care nu poți."
+    }
    },
    {
     "id": "ro4n-3",
@@ -127919,7 +129082,10 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "Răspuns: „spre poartă” → circumstanțial de loc."
+    "e": "Răspuns: „spre poartă” → circumstanțial de loc.",
+    "g": {
+     "1": "Complementul direct n-are prepoziția „spre”. Răspunde: „spre poartă”."
+    }
    },
    {
     "id": "ro4n-4",
@@ -127937,7 +129103,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „Știu cine a venit.”, „cine” este pronume interogativ.",
     "a": false,
-    "e": "Enunțul nu e interogativ: „cine” leagă propozițiile, e pronume relativ."
+    "e": "Enunțul nu e interogativ: „cine” leagă propozițiile, e pronume relativ.",
+    "g": "Cuvântul „cine” te duce la întrebare, dar enunțul se termină cu punct."
    },
    {
     "id": "ro4n-6",
@@ -127952,7 +129119,10 @@ window.BANK = {
      "complement indirect"
     ],
     "a": 0,
-    "e": "Stă pe lângă verbul copulativ „au fost”: nume predicativ (subiectul e „invitații”)."
+    "e": "Stă pe lângă verbul copulativ „au fost”: nume predicativ (subiectul e „invitații”).",
+    "g": {
+     "1": "Verbul e la plural, „au fost”, ca „invitații”. Deci subiectul e altul."
+    }
    },
    {
     "id": "ro4n-7",
@@ -127967,7 +129137,10 @@ window.BANK = {
      "acuzativ a lui „cât”"
     ],
     "a": 0,
-    "e": "Cine → G.-D. cui."
+    "e": "Nominativ: „cine”; genitiv-dativ: „(al) cui”.",
+    "g": {
+     "1": "„Care” are formele „căruia, căreia”."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -127990,7 +129163,12 @@ window.BANK = {
      "niciunul"
     ],
     "a": 0,
-    "e": "„Cineva” e pronume nehotărât."
+    "e": "„Cineva” e pronume nehotărât.",
+    "g": {
+     "1": "Acesta e negativ: începe cu „ni-”. Caută-l pe cel care înseamnă „o persoană oarecare”.",
+     "2": "Acesta e negativ: începe cu „ni-”. Caută-l pe cel care înseamnă „o persoană oarecare”.",
+     "3": "Acesta e negativ: începe cu „ni-”. Caută-l pe cel care înseamnă „o persoană oarecare”."
+    }
    },
    {
     "id": "ro4p-m2",
@@ -128005,7 +129183,10 @@ window.BANK = {
      "ați venit"
     ],
     "a": 0,
-    "e": "Nimeni subiect cere verbul la singular."
+    "e": "Nimeni subiect cere verbul la singular.",
+    "g": {
+     "1": "„Dintre ei” te duce la plural, dar subiectul e „nimeni”, la singular."
+    }
    },
    {
     "id": "ro4p-m3",
@@ -128020,7 +129201,11 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "D.: cui nu i-am spus? nimănui."
+    "e": "D.: cui nu i-am spus? nimănui.",
+    "g": {
+     "2": "Complementul direct e „secretul”: ce nu am spus? „Nimănui” răspunde la „cui?”.",
+     "3": "Atributul determină un substantiv. „Nimănui” e cerut de verbul „am spus”."
+    }
    },
    {
     "id": "ro4p-m4",
@@ -128032,10 +129217,14 @@ window.BANK = {
      "nicio problemă",
      "nici o problemă",
      "nici-o problemă",
-     "niciö problemă"
+     "ni-cio problemă"
     ],
     "a": 0,
-    "e": "Adjectivul negativ se scrie într-un cuvânt: nicio."
+    "e": "Adjectivul negativ se scrie într-un cuvânt: nicio.",
+    "g": {
+     "1": "Așa se scria înainte de 2005. Azi se scrie altfel.",
+     "2": "Cratima nu se folosește aici."
+    }
    },
    {
     "id": "ro4p-m5",
@@ -128090,7 +129279,10 @@ window.BANK = {
      "Ac., complement direct"
     ],
     "a": 0,
-    "e": "Caietul cui? niciunuia: genitiv."
+    "e": "Caietul cui? niciunuia: genitiv.",
+    "g": {
+     "1": "„Niciunuia” poate fi și dativ, dar aici întrebarea e „al cui caiet?”."
+    }
    },
    {
     "id": "ro4p-4",
@@ -128099,7 +129291,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Nici un” în două cuvinte este scrierea recomandată azi pentru adjectivul negativ.",
     "a": false,
-    "e": "Din 2005 (DOOM2) se scrie „niciun”, într-un cuvânt."
+    "e": "Din 2005 (DOOM2) se scrie „niciun”, într-un cuvânt.",
+    "g": "În cărțile mai vechi vei găsi „nici un”. Regula s-a schimbat în 2005."
    },
    {
     "id": "ro4p-5",
@@ -128114,7 +129307,10 @@ window.BANK = {
      "atribut adjectival"
     ],
     "a": 0,
-    "e": "Stă după verbul copulativ „este”: nume predicativ."
+    "e": "Stă după verbul copulativ „este”: nume predicativ.",
+    "g": {
+     "1": "Subiectul e „medicul”. Uită-te ce urmează după „este”."
+    }
    },
    {
     "id": "ro4p-6",
@@ -128129,7 +129325,12 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Ca toate adjectivele pronominale, determină un substantiv."
+    "e": "Ca toate adjectivele pronominale, determină un substantiv.",
+    "g": {
+     "1": "Subiect ar putea fi pronumele, care stă singur. Adjectivul pronominal însoțește un substantiv.",
+     "2": "Complement ar putea fi pronumele, care stă singur. Adjectivul pronominal însoțește un substantiv.",
+     "3": "Numele predicativ stă după un verb copulativ. Adjectivul pronominal însoțește un substantiv."
+    }
    },
    {
     "id": "ro4p-7",
@@ -128144,7 +129345,11 @@ window.BANK = {
      "adverb"
     ],
     "a": 0,
-    "e": "Ce nu înseamnă? nimic: Ac., complement direct."
+    "e": "Ce nu înseamnă? nimic: Ac., complement direct.",
+    "g": {
+     "1": "Adjectivul ar însoți un substantiv. „Nimic” stă singur.",
+     "2": "Negația „nu” arată că pronumele e negativ. Întreabă: ce nu înseamnă?"
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -128167,7 +129372,12 @@ window.BANK = {
      "tot"
     ],
     "a": 0,
-    "e": "Cineva = cine + va; unul, mult, tot sunt simple."
+    "e": "Cineva = cine + va; unul, mult, tot sunt simple.",
+    "g": {
+     "1": "Acesta e simplu, dintr-o singură bucată. Caută unul format din două.",
+     "2": "Acesta e simplu, dintr-o singură bucată. Caută unul format din două.",
+     "3": "Acesta e simplu, dintr-o singură bucată. Caută unul format din două."
+    }
    },
    {
     "id": "ro4m-m2",
@@ -128191,7 +129401,10 @@ window.BANK = {
      "nume predicativ"
     ],
     "a": 0,
-    "e": "Ce am găsit? ceva: Ac., complement direct."
+    "e": "Ce am găsit? ceva: Ac., complement direct.",
+    "g": {
+     "1": "Subiectul e „eu”, inclus în verb. Întreabă: ce am găsit?"
+    }
    },
    {
     "id": "ro4m-m4",
@@ -128206,7 +129419,10 @@ window.BANK = {
      "adverb"
     ],
     "a": 0,
-    "e": "Însoțește „bilet” și se acordă cu el: adjectiv, atribut adjectival."
+    "e": "Însoțește „bilet” și se acordă cu el: adjectiv, atribut adjectival.",
+    "g": {
+     "1": "Pronumele stă singur: „Oricine poate câștiga.” Aici are lângă el „bilet”."
+    }
    },
    {
     "id": "ro4m-m5",
@@ -128221,7 +129437,12 @@ window.BANK = {
      "vrun câștig"
     ],
     "a": 0,
-    "e": "Compusele nehotărâte se scriu într-un cuvânt."
+    "e": "Compusele nehotărâte se scriu într-un cuvânt.",
+    "g": {
+     "1": "Compusele cu „vre-” se scriu legat, ca „vreodată”.",
+     "2": "Compusele cu „vre-” se scriu legat, ca „vreodată”.",
+     "3": "Lipsește o vocală: „vreun” are și „e”."
+    }
    },
    {
     "id": "ro4m-1",
@@ -128236,7 +129457,10 @@ window.BANK = {
      "știți"
     ],
     "a": 0,
-    "e": "Fiecare subiect cere verbul la singular."
+    "e": "Fiecare subiect cere verbul la singular.",
+    "g": {
+     "1": "„Fiecare” te duce cu gândul la toți, dar îi ia pe rând, câte unul."
+    }
    },
    {
     "id": "ro4m-2",
@@ -128273,7 +129497,10 @@ window.BANK = {
      "vocativ"
     ],
     "a": 0,
-    "e": "Cui i-a plăcut? amândurora: dativ, complement indirect."
+    "e": "Cui i-a plăcut? amândurora: dativ, complement indirect.",
+    "g": {
+     "1": "Nominativul ar fi „amândouă”. Întrebarea e „cui i-a plăcut?”."
+    }
    },
    {
     "id": "ro4m-4",
@@ -128291,7 +129518,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Orcare” este o formă corectă.",
     "a": false,
-    "e": "Corect: „oricare”, cu i „șoptit” scris și pronunțat."
+    "e": "Corect: „oricare”, cu i „șoptit” scris și pronunțat.",
+    "g": "Desparte cuvântul: „ori” + „care”."
    },
    {
     "id": "ro4m-6",
@@ -128306,7 +129534,10 @@ window.BANK = {
      "circumstanțial"
     ],
     "a": 0,
-    "e": "Cine a bătut? cineva: N., subiect."
+    "e": "Cine a bătut? cineva: N., subiect.",
+    "g": {
+     "1": "Complementul direct ar fi „pe cineva”. Întreabă: cine a bătut?"
+    }
    },
    {
     "id": "ro4m-7",
@@ -128321,7 +129552,10 @@ window.BANK = {
      "pronume demonstrativ"
     ],
     "a": 0,
-    "e": "Se acordă cu „lumea” (feminin, singular, N.): atribut adjectival."
+    "e": "Se acordă cu „lumea” (feminin, singular, N.): atribut adjectival.",
+    "g": {
+     "1": "Pronumele stă singur: „Toți câștigă.” Aici are lângă el „lumea”."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -128344,7 +129578,10 @@ window.BANK = {
      "la niciuna"
     ],
     "a": 0,
-    "e": "El, ea, ei, ele: genul apare doar la persoana a III-a."
+    "e": "El, ea, ei, ele: genul apare doar la persoana a III-a.",
+    "g": {
+     "1": "Încearcă: „eu” spune și un băiat, și o fată. Unde se schimbă forma?"
+    }
    },
    {
     "id": "ro4j-m2",
@@ -128368,7 +129605,12 @@ window.BANK = {
      "majestatea Sa"
     ],
     "a": 0,
-    "e": "Locuțiunile de politețe se scriu cu majusculă la ambii termeni."
+    "e": "Locuțiunile de politețe se scriu cu majusculă la ambii termeni.",
+    "g": {
+     "1": "Ambii termeni ai locuțiunii de politețe se scriu cu literă mare.",
+     "2": "Ambii termeni ai locuțiunii de politețe se scriu cu literă mare.",
+     "3": "Ambii termeni ai locuțiunii de politețe se scriu cu literă mare."
+    }
    },
    {
     "id": "ro4j-m4",
@@ -128383,7 +129625,10 @@ window.BANK = {
      "nu are persoană"
     ],
     "a": 0,
-    "e": "Dumneaei = ea, cu respect: persoana a III-a, singular, feminin."
+    "e": "Dumneaei = ea, cu respect: persoana a III-a, singular, feminin.",
+    "g": {
+     "1": "A II-a ar fi „dumneata” sau „dumneavoastră”: cu cine vorbești. Aici vorbești despre ea."
+    }
    },
    {
     "id": "ro4j-m5",
@@ -128398,7 +129643,12 @@ window.BANK = {
      "Te văd mâine."
     ],
     "a": 0,
-    "e": "(tu) te pregătești: pronume și verb la persoana a II-a singular."
+    "e": "(tu) te pregătești: pronume și verb la persoana a II-a singular.",
+    "g": {
+     "1": "Aici altcineva face acțiunea, deci „te” e pronume personal. La reflexiv, tu ești și cel care face.",
+     "2": "Aici altcineva face acțiunea, deci „te” e pronume personal. La reflexiv, tu ești și cel care face.",
+     "3": "Aici altcineva face acțiunea, deci „te” e pronume personal. La reflexiv, tu ești și cel care face."
+    }
    },
    {
     "id": "ro4j-m6",
@@ -128444,7 +129694,11 @@ window.BANK = {
      "el, ea"
     ],
     "a": 0,
-    "e": "Ac.: (pe) sine, se, s-; D.: sie, sieși, își, și-."
+    "e": "Ac.: (pe) sine, se, s-; D.: sie, sieși, își, și-.",
+    "g": {
+     "1": "Acestea sunt de dativ: „își cumpără”. Acuzativul răspunde la „pe cine?”.",
+     "3": "Acestea sunt pronume personale."
+    }
    },
    {
     "id": "ro4j-3",
@@ -128468,7 +129722,12 @@ window.BANK = {
      "Mi-ia plăcut cursul."
     ],
     "a": 0,
-    "e": "Pronumele neaccentuat „mi” se leagă cu cratimă de auxiliarul „a”."
+    "e": "Pronumele neaccentuat „mi” se leagă cu cratimă de auxiliarul „a”.",
+    "g": {
+     "1": "Sunt două cuvinte rostite împreună: „îmi” și „a”. Se leagă cu un semn.",
+     "2": "Sunt două cuvinte rostite împreună: „îmi” și „a”. Se leagă cu un semn.",
+     "3": "Auxiliarul e „a”, nu „ia”."
+    }
    },
    {
     "id": "ro4j-5",
@@ -128483,7 +129742,10 @@ window.BANK = {
      "este atribut"
     ],
     "a": 0,
-    "e": "În astfel de expresii pronumele are valoare neutră și nu are funcție sintactică."
+    "e": "În astfel de expresii pronumele are valoare neutră și nu are funcție sintactică.",
+    "g": {
+     "1": "Pare complement direct, dar întreabă: ce a nimerit? „O” nu ține locul niciunui lucru."
+    }
    },
    {
     "id": "ro4j-6",
@@ -128492,7 +129754,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pronumele de politețe are forme și pentru persoana I.",
     "a": false,
-    "e": "Are forme doar pentru persoanele a II-a și a III-a."
+    "e": "Are forme doar pentru persoanele a II-a și a III-a.",
+    "g": "Nu te poți adresa ție însuți cu respect. Politețea e pentru ceilalți."
    },
    {
     "id": "ro4j-7",
@@ -128507,7 +129770,10 @@ window.BANK = {
      "pronume reflexiv, N."
     ],
     "a": 0,
-    "e": "Formă proprie reflexivă de dativ (își, și-), aceeași persoană ca verbul."
+    "e": "Formă proprie reflexivă de dativ (își, și-), aceeași persoană ca verbul.",
+    "g": {
+     "1": "Pronumele personal ar arăta pe altcineva: „Ei i-au pus.” Aici și-au pus lor înșiși."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -128530,7 +129796,11 @@ window.BANK = {
      "numărul posesorilor"
     ],
     "a": 0,
-    "e": "Articolul posesiv se schimbă după obiectul posedat (al meu, a mea, ai mei, ale mele)."
+    "e": "Articolul posesiv se schimbă după obiectul posedat (al meu, a mea, ai mei, ale mele).",
+    "g": {
+     "1": "Persoana posesorului o arată „meu”. Compară „al meu” cu „a mea”.",
+     "3": "Numărul posesorilor îl arată „meu” sau „nostru”. Compară „al meu” cu „ai mei”."
+    }
    },
    {
     "id": "ro4k-m2",
@@ -128539,7 +129809,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pronumele posesiv are forme speciale pentru persoana a III-a plural (posesorii „ei”).",
     "a": false,
-    "e": "Nu are; folosim genitivul pronumelui personal: al lor, a lor."
+    "e": "Nu are; folosim genitivul pronumelui personal: al lor, a lor.",
+    "g": "„Lor” pare posesiv, dar e genitivul lui „ei”."
    },
    {
     "id": "ro4k-m3",
@@ -128554,7 +129825,11 @@ window.BANK = {
      "atribut adjectival"
     ],
     "a": 0,
-    "e": "Stă după verbul copulativ „este”: nume predicativ."
+    "e": "Stă după verbul copulativ „este”: nume predicativ.",
+    "g": {
+     "1": "Subiectul e „cana”. Uită-te ce urmează după „este”.",
+     "3": "Atribut ar fi în „cana ta”. Aici stă după verbul copulativ."
+    }
    },
    {
     "id": "ro4k-m4",
@@ -128569,7 +129844,10 @@ window.BANK = {
      "Ac., complement direct"
     ],
     "a": 0,
-    "e": "Cui am dat? alor tăi: dativ, complement indirect."
+    "e": "Cui am dat? alor tăi: dativ, complement indirect.",
+    "g": {
+     "1": "„Alor tăi” poate fi și genitiv, dar aici întrebarea e „cui am dat?”."
+    }
    },
    {
     "id": "ro4k-m5",
@@ -128584,7 +129862,10 @@ window.BANK = {
      "pronume reflexiv"
     ],
     "a": 0,
-    "e": "Se acordă cu „telefonul”: adjectiv pronominal posesiv, atribut adjectival."
+    "e": "Se acordă cu „telefonul”: adjectiv pronominal posesiv, atribut adjectival.",
+    "g": {
+     "1": "Pronumele stă singur: „Al său a sunat.” Aici are lângă el „telefonul”."
+    }
    },
    {
     "id": "ro4k-m6",
@@ -128599,7 +129880,12 @@ window.BANK = {
      "a-i voștri"
     ],
     "a": 0,
-    "e": "Pluralul masculin: voștri, cu un singur i."
+    "e": "Pluralul masculin: voștri, cu un singur i.",
+    "g": {
+     "1": "„Voștri” nu are articol, deci ajunge un singur „i” la sfârșit.",
+     "2": "„Voștri” nu are articol, deci ajunge un singur „i” la sfârșit.",
+     "3": "Cratima nu are ce lega: „ai” e un singur cuvânt."
+    }
    },
    {
     "id": "ro4k-1",
@@ -128636,7 +129922,10 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "Cine sunt la atelier? ai mei: subiect, N."
+    "e": "Cine sunt la atelier? ai mei: subiect, N.",
+    "g": {
+     "1": "Nu există verb copulativ: „sunt” înseamnă aici „se află”. Întreabă: cine?"
+    }
    },
    {
     "id": "ro4k-3",
@@ -128669,7 +129958,10 @@ window.BANK = {
      "circumstanțial de loc"
     ],
     "a": 0,
-    "e": "Pensulele cui? alor voștri: genitiv, atribut pronominal genitival."
+    "e": "Pensulele cui? alor voștri: genitiv, atribut pronominal genitival.",
+    "g": {
+     "1": "„Alor voștri” poate fi și dativ, dar aici întrebarea e „ale cui pensule?”."
+    }
    },
    {
     "id": "ro4k-6",
@@ -128684,7 +129976,11 @@ window.BANK = {
      "mai mulți posesori, mai multe obiecte masculine"
     ],
     "a": 0,
-    "e": "„noastră” = posesorii noi; „a” = un obiect, feminin."
+    "e": "„noastră” = posesorii noi; „a” = un obiect, feminin.",
+    "g": {
+     "1": "„Mea” ar arăta un singur posesor. „Noastră” vine de la „noi”.",
+     "3": "„Ai noștri” ar arăta mai multe obiecte masculine. „A” arată unul, feminin."
+    }
    },
    {
     "id": "ro4k-7",
@@ -128699,7 +129995,12 @@ window.BANK = {
      "Enunțul e corect."
     ],
     "a": 0,
-    "e": "mea (nu mia), i-a (cu cratimă), voștri (un singur i)."
+    "e": "mea (nu mia), i-a (cu cratimă), voștri (un singur i).",
+    "g": {
+     "1": "„Mia” a rămas, iar „ia” fără cratimă înseamnă „apucă”.",
+     "2": "„Mea” e corect acum, dar verifică „ia” și numărul de „i” de la sfârșit.",
+     "3": "Citește cuvânt cu cuvânt: „mia” înseamnă 1000."
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -128722,7 +130023,10 @@ window.BANK = {
      "să arate apropierea"
     ],
     "a": 0,
-    "e": "De aceea apare în fraze, nu în propoziții simple."
+    "e": "De aceea apare în fraze, nu în propoziții simple.",
+    "g": {
+     "1": "Întrebarea o pune pronumele interogativ. Cel relativ „pune în relație”."
+    }
    },
    {
     "id": "ro4o-m2",
@@ -128737,7 +130041,12 @@ window.BANK = {
      "Pe cine aștepți?"
     ],
     "a": 0,
-    "e": "Leagă „cine a câștigat” de „Știu”."
+    "e": "Leagă „cine a câștigat” de „Știu”.",
+    "g": {
+     "1": "Aici e o întrebare, deci „cine” e interogativ. Caută enunțul fără semnul întrebării.",
+     "2": "Aici e o întrebare, deci „cine” e interogativ. Caută enunțul fără semnul întrebării.",
+     "3": "Aici e o întrebare, deci „cine” e interogativ. Caută enunțul fără semnul întrebării."
+    }
    },
    {
     "id": "ro4o-m3",
@@ -128752,7 +130061,11 @@ window.BANK = {
      "atribut"
     ],
     "a": 0,
-    "e": "D.: îi povestesc cui? căreia."
+    "e": "D.: îi povestesc cui? căreia.",
+    "g": {
+     "1": "Subiectul lui „povestesc” e „eu”. Întreabă: cui îi povestesc?",
+     "2": "Complementul direct ar fi „pe care”. Aici întrebarea e „cui?”."
+    }
    },
    {
     "id": "ro4o-m4",
@@ -128767,7 +130080,12 @@ window.BANK = {
      "a căror"
     ],
     "a": 0,
-    "e": "„cărui” se acordă cu „expertul” (masc. sg.); „a” cu „părere” (fem. sg.)."
+    "e": "„cărui” se acordă cu „expertul” (masc. sg.); „a” cu „părere” (fem. sg.).",
+    "g": {
+     "1": "„Cărei” ar merge cu un feminin: „experta a cărei părere”. „Expertul” e masculin.",
+     "2": "„Al” se acordă cu ce e posedat. „Părere” e feminin.",
+     "3": "„Căror” e plural: „experții a căror părere”. Aici e un singur expert."
+    }
    },
    {
     "id": "ro4o-m5",
@@ -128782,7 +130100,11 @@ window.BANK = {
      "pronume nehotărât"
     ],
     "a": 0,
-    "e": "Stă înaintea substantivului nearticulat „carte”: adjectiv relativ, atribut adjectival."
+    "e": "Stă înaintea substantivului nearticulat „carte”: adjectiv relativ, atribut adjectival.",
+    "g": {
+     "2": "Pronumele ar sta singur: „Nu știu ce să aleg.” Aici are lângă el „carte”.",
+     "1": "Enunțul se termină cu punct, deci „ce” nu întreabă, ci leagă."
+    }
    },
    {
     "id": "ro4o-1",
@@ -128791,7 +130113,8 @@ window.BANK = {
     "t": "tf",
     "q": "Când „care” are funcția de complement direct, primește obligatoriu prepoziția „pe”.",
     "a": true,
-    "e": "Femeia pe care am văzut-o (nu „care am văzut-o”)."
+    "e": "Femeia pe care am văzut-o (nu „care am văzut-o”).",
+    "g": "Se aude des „cartea care am citit-o”, dar complementul direct are nevoie de „pe”."
    },
    {
     "id": "ro4o-2",
@@ -128828,7 +130151,12 @@ window.BANK = {
      "fiecare"
     ],
     "a": 0,
-    "e": "„Cel ce” se analizează separat (demonstrativ + relativ); „orice”, „fiecare” sunt nehotărâte."
+    "e": "„Cel ce” se analizează separat (demonstrativ + relativ); „orice”, „fiecare” sunt nehotărâte.",
+    "g": {
+     "1": "Pare un singur pronume, dar se analizează separat: „cel” + „ce”.",
+     "2": "Acesta e pronume nehotărât.",
+     "3": "Acesta e pronume nehotărât."
+    }
    },
    {
     "id": "ro4o-4",
@@ -128837,7 +130165,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „Sunt un popor care nu mai este?!”, „care” este pronume interogativ, pentru că enunțul are semnul întrebării.",
     "a": false,
-    "e": "„Care” leagă propoziția „care nu mai este” de „Sunt un popor”: e relativ, subiect."
+    "e": "„Care” leagă propoziția „care nu mai este” de „Sunt un popor”: e relativ, subiect.",
+    "g": "Semnul întrebării te poate păcăli. „Care” nu întreabă nimic: leagă două propoziții."
    },
    {
     "id": "ro4o-5",
@@ -128852,7 +130181,11 @@ window.BANK = {
      "complement indirect"
     ],
     "a": 0,
-    "e": "Sensul cui? al cărei (al întâmplării): genitiv."
+    "e": "Sensul cui? al cărei (al întâmplării): genitiv.",
+    "g": {
+     "3": "„Al cărei” arată al cui e sensul. Întrebarea e „al cui?”, nu „cui?”.",
+     "1": "Complementul direct e „sens”: ce nu înțeleg? „Al cărei” îl determină."
+    }
    },
    {
     "id": "ro4o-6",
@@ -128882,7 +130215,10 @@ window.BANK = {
      "subiect"
     ],
     "a": 0,
-    "e": "A procedat cum? în care (în acel fel): mod."
+    "e": "A procedat cum? în care (în acel fel): mod.",
+    "g": {
+     "1": "„În” te duce la un loc, dar un fel de a face nu e un loc. Întreabă: cum a procedat?"
+    }
    }
   ],
   "unit": "romana-7-u4"
@@ -128905,7 +130241,10 @@ window.BANK = {
      "scrisoarea"
     ],
     "a": 0,
-    "e": "Textul dramatic e construit din replici."
+    "e": "Textul dramatic e construit din replici.",
+    "g": {
+     "1": "Narațiunea e la textul epic. În teatru nu există narator."
+    }
    },
    {
     "id": "ro5d-m2",
@@ -128914,7 +130253,8 @@ window.BANK = {
     "t": "tf",
     "q": "Monologul este o varietate a dialogului.",
     "a": true,
-    "e": "Așa îl definește manualul."
+    "e": "Așa îl definește manualul.",
+    "g": "Pare contrariul dialogului, dar și monologul se adresează cuiva: publicului sau propriei persoane."
    },
    {
     "id": "ro5d-m3",
@@ -128944,7 +130284,10 @@ window.BANK = {
      "completare"
     ],
     "a": 0,
-    "e": "A doua replică se opune propunerii."
+    "e": "A doua replică se opune propunerii.",
+    "g": {
+     "1": "„Nu, nu” nu confirmă nimic."
+    }
    },
    {
     "id": "ro5d-m5",
@@ -129005,7 +130348,10 @@ window.BANK = {
      "regizor – actor"
     ],
     "a": 0,
-    "e": "Replica e adresată publicului."
+    "e": "Replica e adresată publicului.",
+    "g": {
+     "1": "Uită-te la paranteză: „către spectatori”."
+    }
    },
    {
     "id": "ro5d-4",
@@ -129029,7 +130375,8 @@ window.BANK = {
     "t": "tf",
     "q": "Monologul presupune obligatoriu absența altor personaje de pe scenă.",
     "a": false,
-    "e": "Poate fi rostit și în prezența unui personaj care nu răspunde."
+    "e": "Poate fi rostit și în prezența unui personaj care nu răspunde.",
+    "g": "Un personaj poate vorbi singur chiar dacă altul e pe scenă și tace."
    },
    {
     "id": "ro5d-6",
@@ -129059,7 +130406,10 @@ window.BANK = {
      "tablou"
     ],
     "a": 0,
-    "e": "Orice schimb de replici e un act de limbaj."
+    "e": "Orice schimb de replici e un act de limbaj.",
+    "g": {
+     "1": "Didascalia e indicația autorului. Aici e vorba despre efectul unei replici."
+    }
    }
   ],
   "unit": "romana-7-u5"
@@ -129082,7 +130432,10 @@ window.BANK = {
      "narativă"
     ],
     "a": 0,
-    "e": "Replică cu linie de dialog și verb de declarație („strigă”)."
+    "e": "Replică cu linie de dialog și verb de declarație („strigă”).",
+    "g": {
+     "3": "Narativă ar fi „Lefter își căută jacheta”. Aici auzi chiar vorbele lui."
+    }
    },
    {
     "id": "ro4s-m2",
@@ -129121,7 +130474,10 @@ window.BANK = {
      "narativă"
     ],
     "a": 0,
-    "e": "Explică o cauză („pentru că”): răspunde la „De ce?”."
+    "e": "Explică o cauză („pentru că”): răspunde la „De ce?”.",
+    "g": {
+     "3": "Nu se povestește o întâmplare: se spune de ce animalele au devenit mai mici."
+    }
    },
    {
     "id": "ro4s-1",
@@ -129182,7 +130538,10 @@ window.BANK = {
      "explicativă"
     ],
     "a": 0,
-    "e": "Prezintă detaliile unui loc."
+    "e": "Prezintă detaliile unui loc.",
+    "g": {
+     "1": "Nu se întâmplă nimic: vezi doar cum arată odaia."
+    }
    },
    {
     "id": "ro4s-5",
@@ -129191,7 +130550,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un text literar nu poate conține secvențe explicative.",
     "a": false,
-    "e": "Secvențele se combină în orice fel, în texte literare și nonliterare."
+    "e": "Secvențele se combină în orice fel, în texte literare și nonliterare.",
+    "g": "Naratorul poate explica și el ceva: de ce, cum. Secvențele se amestecă."
    },
    {
     "id": "ro4s-6",
@@ -129206,7 +130566,12 @@ window.BANK = {
      "a construi"
     ],
     "a": 0,
-    "e": "Introduce vorbele cuiva: a spune, a întreba, a șopti, a zice."
+    "e": "Introduce vorbele cuiva: a spune, a întreba, a șopti, a zice.",
+    "g": {
+     "1": "Încearcă după o replică: „— Vin! … el.” Verbul acesta nu merge.",
+     "2": "Încearcă după o replică: „— Vin! … el.” Verbul acesta nu merge.",
+     "3": "Încearcă după o replică: „— Vin! … el.” Verbul acesta nu merge."
+    }
    },
    {
     "id": "ro4s-7",
@@ -129259,7 +130624,7 @@ window.BANK = {
      "vulturul"
     ],
     "a": 0,
-    "e": "Phoenix, pasăre mitică."
+    "e": "Phoenix arde și renaște din propria cenușă."
    },
    {
     "id": "ro3g-m3",
@@ -129274,7 +130639,10 @@ window.BANK = {
      "o rimă"
     ],
     "a": 0,
-    "e": "Ascunde trăirea adevărată."
+    "e": "Ascunde trăirea adevărată.",
+    "g": {
+     "1": "Dacă ar fi sinceră, tristețea n-ar fi „legată” cu un zâmbet."
+    }
    },
    {
     "id": "ro3g-m4",
@@ -129298,7 +130666,10 @@ window.BANK = {
      "un ordin"
     ],
     "a": 0,
-    "e": "Omul recunoaște că nu a reușit."
+    "e": "Omul recunoaște că nu a reușit.",
+    "g": {
+     "1": "„Am încercat” se spune când nu ai reușit. Altfel ar fi „am izbutit”."
+    }
    },
    {
     "id": "ro3g-1",
@@ -129353,7 +130724,8 @@ window.BANK = {
     "t": "tf",
     "q": "Jocul din poezie este numai amuzant, fără nimic grav.",
     "a": false,
-    "e": "Este și amuzant, și grav."
+    "e": "Pare un joc de copii, dar vorbește despre viață și despre moarte.",
+    "g": "Gândește-te de ce s-ar ascunde un om de tristețe și de soare."
    },
    {
     "id": "ro3g-5",
@@ -129368,7 +130740,10 @@ window.BANK = {
      "inversiune"
     ],
     "a": 0,
-    "e": "Soarele vorbește, ca o ființă."
+    "e": "Soarele vorbește, ca o ființă.",
+    "g": {
+     "2": "Comparația ar avea „ca”. Aici soarele vorbește."
+    }
    },
    {
     "id": "ro3g-6",
@@ -129436,7 +130811,10 @@ window.BANK = {
      "se oprește ploaia"
     ],
     "a": 0,
-    "e": "Se schimbă felul în care copiii privesc cărțile."
+    "e": "Se schimbă felul în care copiii privesc cărțile.",
+    "g": {
+     "1": "Nu apar ferestre adevărate. Se schimbă ceva la copii."
+    }
    },
    {
     "id": "ro5e-m3",
@@ -129460,7 +130838,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cântecul de la final este obligatoriu în orice spectacol.",
     "a": false,
-    "e": "Autorul îl notează ca opțional."
+    "e": "Autorul îl notează ca opțional.",
+    "g": "Autorul scrie „opțional”: regizorul alege."
    },
    {
     "id": "ro5e-1",
@@ -129521,7 +130900,11 @@ window.BANK = {
      "exclamativ"
     ],
     "a": 0,
-    "e": "Afirmă o intenție: vrem să vă dăruim."
+    "e": "Afirmă o intenție: vrem să vă dăruim.",
+    "g": {
+     "3": "Exclamativ ar avea „!”. Titlul doar spune ce vor să facă.",
+     "2": "Imperativ ar fi un ordin: „Dăruiți!”. Aici „vrem” anunță o intenție."
+    }
    },
    {
     "id": "ro5e-5",
@@ -129607,7 +130990,10 @@ window.BANK = {
      "Apolo"
     ],
     "a": 0,
-    "e": "Luntrea lui Caron leagă lumea vie de lumea morților."
+    "e": "Luntrea lui Caron leagă lumea vie de lumea morților.",
+    "g": {
+     "1": "Zeus e stăpânul cerului. Luntrașul din lumea lui Hades e altul."
+    }
    },
    {
     "id": "ro3d-m4",
@@ -129683,7 +131069,10 @@ window.BANK = {
      "nufărului"
     ],
     "a": 0,
-    "e": "Luna nu are lumină proprie."
+    "e": "Luna nu are lumină proprie.",
+    "g": {
+     "2": "Stelele sunt prea departe. Luna strălucește datorită celei mai apropiate dintre ele."
+    }
    },
    {
     "id": "ro3d-4",
@@ -129707,7 +131096,10 @@ window.BANK = {
      "1889"
     ],
     "a": 0,
-    "e": "La 27 octombrie 1938."
+    "e": "A fost inaugurat pe 27 octombrie 1938.",
+    "g": {
+     "1": "1876 e anul în care a apărut poezia „Lacul”."
+    }
    },
    {
     "id": "ro3d-6",
@@ -129760,7 +131152,12 @@ window.BANK = {
      "soția lui"
     ],
     "a": 0,
-    "e": "Conflictele cu oamenii sunt trecătoare; soarta capricioasă e cea care îl învinge."
+    "e": "Conflictele cu oamenii sunt trecătoare; soarta capricioasă e cea care îl învinge.",
+    "g": {
+     "1": "Conflictul cu acest personaj trece repede. Cine îi schimbă, de fapt, viața?",
+     "2": "Conflictul cu acest personaj trece repede. Cine îi schimbă, de fapt, viața?",
+     "3": "Conflictul cu acest personaj trece repede. Cine îi schimbă, de fapt, viața?"
+    }
    },
    {
     "id": "ro4d-m2",
@@ -129784,7 +131181,10 @@ window.BANK = {
      "timpul petrecut la muncă"
     ],
     "a": 0,
-    "e": "Roata se învârte: cine e sus ajunge jos și invers."
+    "e": "Roata se învârte: cine e sus ajunge jos și invers.",
+    "g": {
+     "1": "Bogăția e doar o parte a roții. Ea se învârte: ce se întâmplă cu cine e sus?"
+    }
    },
    {
     "id": "ro4d-m4",
@@ -129815,7 +131215,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Două loturi” este doar comic, fără nimic trist în final.",
     "a": false,
-    "e": "Finalul lasă un gust amar: Lefter pierde și câștigul, și slujba."
+    "e": "Finalul lasă un gust amar: Lefter pierde și câștigul, și slujba.",
+    "g": "Râzi pe parcurs, dar la sfârșit gândește-te ce a pierdut Lefter."
    },
    {
     "id": "ro4d-1",
@@ -129854,7 +131255,10 @@ window.BANK = {
      "descriere de natură"
     ],
     "a": 0,
-    "e": "Contrastul dintre o ceartă casnică și un proces face scena comică."
+    "e": "Contrastul dintre o ceartă casnică și un proces face scena comică.",
+    "g": {
+     "1": "Diminuarea ar face lucrul să pară mai mic. Aici o ceartă din casă e prezentată ca un proces."
+    }
    },
    {
     "id": "ro4d-4",
@@ -129908,7 +131312,7 @@ window.BANK = {
      "Țâca îi dă biletele înapoi"
     ],
     "a": 0,
-    "e": "Comicul ascunde drama unui om pe care soarta pare să-l bată joc."
+    "e": "Comicul ascunde drama unui om pe care soarta pare să-și bată joc."
    }
   ],
   "unit": "romana-7-u4"
@@ -129931,7 +131335,10 @@ window.BANK = {
      "ironie"
     ],
     "a": 0,
-    "e": "Satul s-a schimbat și îl apreciază."
+    "e": "Satul s-a schimbat și îl apreciază.",
+    "g": {
+     "3": "Ironic ar fi dacă ar crede contrariul. Aici sătenii s-au schimbat cu adevărat."
+    }
    },
    {
     "id": "ro2e-m2",
@@ -129940,7 +131347,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Popa e omul dracului!” apare la începutul nuvelei, înainte de orice faptă a preotului.",
     "a": false,
-    "e": "Apare după ce preotul începe să lucreze: casa, straturile, câmpul."
+    "e": "Apare după ce preotul începe să lucreze: casa, straturile, câmpul.",
+    "g": "Oamenii îl judecă după ce începe să facă altfel decât ei."
    },
    {
     "id": "ro2e-m3",
@@ -129949,7 +131357,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pentru nuvelă există un singur motto corect.",
     "a": false,
-    "e": "Alegi și argumentezi."
+    "e": "Poți alege mai multe, dacă arăți cu exemple din text de ce se potrivesc."
    },
    {
     "id": "ro2e-m4",
@@ -129994,7 +131402,10 @@ window.BANK = {
      "o pedeapsă"
     ],
     "a": 0,
-    "e": "De la neîncredere la respect."
+    "e": "De la neîncredere la respect.",
+    "g": {
+     "1": "Preotul rămâne harnic. Cine își schimbă vorba despre el?"
+    }
    },
    {
     "id": "ro2e-2",
@@ -130042,7 +131453,7 @@ window.BANK = {
     "t": "tf",
     "q": "Un motto trebuie să fie justificat cu exemple din text.",
     "a": true,
-    "e": "Altfel e doar o părere."
+    "e": "Exemplele arată legătura dintre motto și nuvelă. Fără ele, rămâne doar o părere."
    },
    {
     "id": "ro2e-6",
@@ -130078,7 +131489,10 @@ window.BANK = {
      "Munca nu are rost"
     ],
     "a": 0,
-    "e": "De aceea metoda lui s-a schimbat în capitolul II."
+    "e": "De aceea metoda lui s-a schimbat în capitolul II.",
+    "g": {
+     "1": "Sfaturile au fost prima lui metodă și nu au mers."
+    }
    }
   ],
   "unit": "romana-7-u2"
@@ -130125,7 +131539,7 @@ window.BANK = {
      "curățenia"
     ],
     "a": 0,
-    "e": "Ele opresc ieșirea."
+    "e": "Gratiile opresc ieșirea, deci pot sugera orice limită."
    },
    {
     "id": "ro1d-m4",
@@ -130140,7 +131554,7 @@ window.BANK = {
      "nu are casă"
     ],
     "a": 0,
-    "e": "Dorința de explorare."
+    "e": "Mara e curioasă: vrea să vadă și alte locuri."
    },
    {
     "id": "ro1d-m5",
@@ -130149,7 +131563,7 @@ window.BANK = {
     "t": "tf",
     "q": "O interpretare trebuie susținută cu exemple din text.",
     "a": true,
-    "e": "Altfel e doar o părere."
+    "e": "Exemplele din text arată că interpretarea nu e doar o părere."
    },
    {
     "id": "ro1d-1",
@@ -130164,7 +131578,11 @@ window.BANK = {
      "nu poate fi citit"
     ],
     "a": 0,
-    "e": "Lipsa semnului lasă alegerea cititorului."
+    "e": "Lipsa semnului lasă alegerea cititorului.",
+    "g": {
+     "1": "Fără semn de punctuație, nimeni nu te obligă la o singură citire.",
+     "2": "Fără semn de punctuație, nimeni nu te obligă la o singură citire."
+    }
    },
    {
     "id": "ro1d-2",
@@ -130219,7 +131637,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pentru o interpretare nu e nevoie de exemple din text.",
     "a": false,
-    "e": "Exemplele susțin interpretarea."
+    "e": "Exemplele susțin interpretarea.",
+    "g": "Poți interpreta liber, dar trebuie să arăți în text de unde ai pornit."
    },
    {
     "id": "ro1d-6",
@@ -130249,7 +131668,10 @@ window.BANK = {
      "didascalie"
     ],
     "a": 0,
-    "e": "Semnificația."
+    "e": "Semnificația e ideea spre care trimite un element: gratiile → limita.",
+    "g": {
+     "3": "Didascalia e indicația autorului dintr-o piesă."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -130272,7 +131694,11 @@ window.BANK = {
      "un narator care nu apare"
     ],
     "a": 0,
-    "e": "Ana povestește la persoana I."
+    "e": "Ana povestește la persoana I.",
+    "g": {
+     "1": "Mama-mare e modelul copiilor. Povestește o nepoată, la persoana I.",
+     "3": "Naratorul spune „noi” și „eu”, deci face parte din întâmplare."
+    }
    },
    {
     "id": "ro2f-m2",
@@ -130281,7 +131707,7 @@ window.BANK = {
     "t": "tf",
     "q": "Naratorul este și personaj implicat în întâmplări.",
     "a": true,
-    "e": "Ana face parte din SIL."
+    "e": "Ana povestește la persoana I și face parte din SIL, deci trăiește întâmplările."
    },
    {
     "id": "ro2f-m3",
@@ -130361,7 +131787,10 @@ window.BANK = {
      "patru"
     ],
     "a": 0,
-    "e": "Mama‑mare și patru nepoți."
+    "e": "Mama‑mare și patru nepoți.",
+    "g": {
+     "3": "Patru sunt nepoții. Mai e cineva: mama-mare."
+    }
    },
    {
     "id": "ro2f-3",
@@ -130376,7 +131805,7 @@ window.BANK = {
      "Miticuț"
     ],
     "a": 0,
-    "e": "Ea le transmite valori."
+    "e": "Mama-mare le transmite valorile și le arată, prin ce face, cum se poartă un membru SIL."
    },
    {
     "id": "ro2f-4",
@@ -130385,7 +131814,8 @@ window.BANK = {
     "t": "tf",
     "q": "Copiii își propun să-i facă rău vecinei cele rele.",
     "a": false,
-    "e": "Mama‑mare le arată că nu e demn de un membru SIL să facă rău cuiva."
+    "e": "Mama‑mare le arată că nu e demn de un membru SIL să facă rău cuiva.",
+    "g": "Un membru SIL îndreaptă lumea, nu se răzbună."
    },
    {
     "id": "ro2f-5",
@@ -130447,7 +131877,10 @@ window.BANK = {
      "Ploiești"
     ],
     "a": 0,
-    "e": "Constanța apare doar în numele uneia dintre loterii; acțiunea se petrece în București."
+    "e": "Constanța apare doar în numele uneia dintre loterii; acțiunea se petrece în București.",
+    "g": {
+     "1": "„Constanța” e în numele unei loterii. Lefter locuiește în altă parte."
+    }
    },
    {
     "id": "ro4b-m2",
@@ -130471,7 +131904,10 @@ window.BANK = {
      "de dialog"
     ],
     "a": 0,
-    "e": "Arată momentul în care se petrece întâmplarea: este indice temporal."
+    "e": "Arată momentul în care se petrece întâmplarea: este indice temporal.",
+    "g": {
+     "1": "Spațial ar arăta un loc. „Pe-nserate” arată când."
+    }
    },
    {
     "id": "ro4b-m4",
@@ -130486,7 +131922,10 @@ window.BANK = {
      "deznodământul"
     ],
     "a": 1,
-    "e": "Începe cu căutarea biletelor (intriga); expozițiunea e povestită după."
+    "e": "Începe cu căutarea biletelor (intriga); expozițiunea e povestită după.",
+    "g": {
+     "0": "De obicei expozițiunea e prima, dar Caragiale schimbă ordinea. Textul începe direct cu biletele căutate."
+    }
    },
    {
     "id": "ro4b-m5",
@@ -130565,7 +132004,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „Două loturi”, toate întâmplările sunt povestite exact în ordinea în care s-au petrecut.",
     "a": false,
-    "e": "Textul începe cu intriga; cumpărarea biletelor (expozițiunea) e povestită după."
+    "e": "Textul începe cu intriga; cumpărarea biletelor (expozițiunea) e povestită după.",
+    "g": "Biletele sunt căutate la început, dar cumpărarea lor e povestită mai târziu."
    },
    {
     "id": "ro4b-6",
@@ -130580,7 +132020,10 @@ window.BANK = {
      "o scrisoare de la Mitică"
     ],
     "a": 0,
-    "e": "Naratorul îl atribuie „autorilor care se respectă”, apoi spune că nu știe ce s-a întâmplat."
+    "e": "Naratorul îl atribuie „autorilor care se respectă”, apoi spune că nu știe ce s-a întâmplat.",
+    "g": {
+     "1": "Naratorul o scrie așa cum ar face „alții”, apoi spune că nu știe."
+    }
    },
    {
     "id": "ro4b-7",
@@ -130618,7 +132061,12 @@ window.BANK = {
      "varietatea"
     ],
     "a": 0,
-    "e": "Claritate, corectitudine, precizie, proprietate, puritate."
+    "e": "Claritate, corectitudine, precizie, proprietate, puritate.",
+    "g": {
+     "1": "Aceasta e o calitate particulară, care diferă de la autor la autor. Caută una necesară în orice text.",
+     "2": "Aceasta e o calitate particulară, care diferă de la autor la autor. Caută una necesară în orice text.",
+     "3": "Aceasta e o calitate particulară, care diferă de la autor la autor. Caută una necesară în orice text."
+    }
    },
    {
     "id": "ro1r-m2",
@@ -130627,7 +132075,7 @@ window.BANK = {
     "t": "tf",
     "q": "Corectitudinea înseamnă respectarea normei limbii literare.",
     "a": true,
-    "e": "Definiția din manual."
+    "e": "Un text corect respectă regulile de gramatică, de scriere și de punctuație."
    },
    {
     "id": "ro1r-m3",
@@ -130642,7 +132090,10 @@ window.BANK = {
      "Creangă"
     ],
     "a": 0,
-    "e": "Idee celebră."
+    "e": "Buffon, scriitor și om de știință francez, voia să spună că felul în care scrii te arată pe tine.",
+    "g": {
+     "1": "Arghezi a vorbit despre „relief, culoare și însuflețire”. Fraza aceasta e mai veche, din Franța."
+    }
    },
    {
     "id": "ro1r-m4",
@@ -130657,7 +132108,10 @@ window.BANK = {
      "originalitatea"
     ],
     "a": 0,
-    "e": "Naturalețea."
+    "e": "Naturalețea cere să scrii firesc, fără cuvinte căutate.",
+    "g": {
+     "1": "Concizia înseamnă scurt. Textul firesc poate fi și lung."
+    }
    },
    {
     "id": "ro1r-m5",
@@ -130681,7 +132135,7 @@ window.BANK = {
      "cuvânt"
     ],
     "a": 0,
-    "e": "Și „mod de a scrie”."
+    "e": "„Stylos” era condeiul de scris; apoi cuvântul a ajuns să însemne felul de a scrie."
    },
    {
     "id": "ro1r-2",
@@ -130690,7 +132144,7 @@ window.BANK = {
     "t": "tf",
     "q": "Puritatea cere evitarea abuzului de cuvinte regionale sau învechite.",
     "a": true,
-    "e": "Calitate generală."
+    "e": "Puritatea cere cuvinte din limba literară, fără prea multe regionalisme sau arhaisme."
    },
    {
     "id": "ro1r-3",
@@ -130742,7 +132196,10 @@ window.BANK = {
      "nume proprii"
     ],
     "a": 0,
-    "e": "Evită repetiția."
+    "e": "Un vocabular bogat te ajută să nu repeți același cuvânt.",
+    "g": {
+     "1": "Scurtă e concizia. „Varietate” vine de la „variat”."
+    }
    },
    {
     "id": "ro1r-6",
@@ -130751,7 +132208,8 @@ window.BANK = {
     "t": "tf",
     "q": "Naturalețea înseamnă exprimare căutată, sofisticată.",
     "a": false,
-    "e": "E exprimare firească, necăutată."
+    "e": "E exprimare firească, necăutată.",
+    "g": "„Naturalețe” vine de la „natural”. Căutat e contrariul."
    },
    {
     "id": "ro1r-7",
@@ -130766,7 +132224,10 @@ window.BANK = {
      "Mihail Sebastian"
     ],
     "a": 0,
-    "e": "Citat din manual."
+    "e": "Tudor Arghezi, într-un citat din manual.",
+    "g": {
+     "1": "Buffon a spus că „stilul e omul însuși”."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -130789,7 +132250,10 @@ window.BANK = {
      "nimic"
     ],
     "a": 0,
-    "e": "Actele sunt separate prin pauză; spectatorii pot ieși din sală."
+    "e": "Actele sunt separate prin pauză; spectatorii pot ieși din sală.",
+    "g": {
+     "1": "Intrarea unui personaj schimbă, de obicei, scena. Actul e o parte mai mare."
+    }
    },
    {
     "id": "ro5b-m2",
@@ -130798,7 +132262,8 @@ window.BANK = {
     "t": "tf",
     "q": "În piesa lui Vișniec, scenele se schimbă pentru că intră sau ies personaje.",
     "a": false,
-    "e": "Cei trei sunt mereu pe scenă; scenele se schimbă după locul și momentul acțiunii."
+    "e": "Cei trei sunt mereu pe scenă; scenele se schimbă după locul și momentul acțiunii.",
+    "g": "De obicei e așa, dar aici cei trei nu ies niciodată."
    },
    {
     "id": "ro5b-m3",
@@ -130813,7 +132278,10 @@ window.BANK = {
      "tablou"
     ],
     "a": 0,
-    "e": "Replicile formează textul dialogat."
+    "e": "Replicile formează textul dialogat.",
+    "g": {
+     "1": "Didascalia e a autorului. Ce spune personajul are alt nume."
+    }
    },
    {
     "id": "ro5b-m4",
@@ -130822,7 +132290,8 @@ window.BANK = {
     "t": "tf",
     "q": "Indicațiile autorului sunt partea nonliterară a textului dramatic.",
     "a": true,
-    "e": "Textul dialogat e partea literară; didascaliile sunt nonliterare."
+    "e": "Textul dialogat e partea literară; didascaliile sunt nonliterare.",
+    "g": "Personajele nu rostesc didascaliile: ele sunt instrucțiuni."
    },
    {
     "id": "ro5b-m5",
@@ -130837,7 +132306,12 @@ window.BANK = {
      "„(strigând)”"
     ],
     "a": 0,
-    "e": "Externe: titlul, lista personajelor, spațiul, timpul, decorul."
+    "e": "Externe: titlul, lista personajelor, spațiul, timpul, decorul.",
+    "g": {
+     "1": "Aceasta apare în interiorul textului dialogat, deci e internă.",
+     "2": "Aceasta apare în interiorul textului dialogat, deci e internă.",
+     "3": "Aceasta apare în interiorul textului dialogat, deci e internă."
+    }
    },
    {
     "id": "ro5b-1",
@@ -130868,7 +132342,8 @@ window.BANK = {
     "t": "tf",
     "q": "Didascaliile apar doar înaintea textului dialogat.",
     "a": false,
-    "e": "Apar și în interiorul lui, de regulă între paranteze."
+    "e": "Apar și în interiorul lui, de regulă între paranteze.",
+    "g": "„(strigând)” apare chiar lângă replică."
    },
    {
     "id": "ro5b-3",
@@ -130883,7 +132358,11 @@ window.BANK = {
      "titlu"
     ],
     "a": 0,
-    "e": "Manualul îl trece la indicațiile interne."
+    "e": "Manualul îl trece la indicațiile interne.",
+    "g": {
+     "1": "Externe sunt cele dinaintea dialogului. Numele apare la fiecare replică.",
+     "2": "Actorul nu rostește numele personajului. Deci nu e parte din replică."
+    }
    },
    {
     "id": "ro5b-4",
@@ -130937,7 +132416,10 @@ window.BANK = {
      "cu linie de dialog"
     ],
     "a": 0,
-    "e": "Parantezele rotunde și italicele le deosebesc de replici."
+    "e": "Parantezele rotunde și italicele le deosebesc de replici.",
+    "g": {
+     "1": "Ghilimelele arată un citat. Indicațiile au alt semn."
+    }
    }
   ],
   "unit": "romana-7-u5"
@@ -130960,7 +132442,12 @@ window.BANK = {
      "schița"
     ],
     "a": 0,
-    "e": "Balada e în versuri; celelalte sunt în proză."
+    "e": "Balada e în versuri; celelalte sunt în proză.",
+    "g": {
+     "1": "Aceasta e în proză. Caută specia cu versuri.",
+     "2": "Aceasta e în proză. Caută specia cu versuri.",
+     "3": "Aceasta e în proză. Caută specia cu versuri."
+    }
    },
    {
     "id": "ro2b-m2",
@@ -130984,7 +132471,10 @@ window.BANK = {
      "situația finală"
     ],
     "a": 0,
-    "e": "De la el povestea se îndreaptă spre rezolvare."
+    "e": "De la el povestea se îndreaptă spre rezolvare.",
+    "g": {
+     "2": "La deznodământ tensiunea se rezolvă. Maximul e chiar înainte."
+    }
    },
    {
     "id": "ro2b-m4",
@@ -130999,7 +132489,10 @@ window.BANK = {
      "încheiere"
     ],
     "a": 0,
-    "e": "Intriga pune povestea în mișcare."
+    "e": "Intriga pune povestea în mișcare.",
+    "g": {
+     "1": "Expozițiunea prezintă locul și personajele. Declanșatorul vine după ea."
+    }
    },
    {
     "id": "ro2b-m5",
@@ -131023,7 +132516,10 @@ window.BANK = {
      "un deznodământ"
     ],
     "a": 0,
-    "e": "Oprește acțiunea ca să arate cadrul, personajele sau atmosfera."
+    "e": "Oprește acțiunea ca să arate cadrul, personajele sau atmosfera.",
+    "g": {
+     "1": "Replica aparține dialogului. La descriere acțiunea stă pe loc."
+    }
    },
    {
     "id": "ro2b-1",
@@ -131060,7 +132556,11 @@ window.BANK = {
      "punct culminant"
     ],
     "a": 0,
-    "e": "Se mai numește rezolvare."
+    "e": "Deznodământul (rezolvarea) vine după punctul culminant: aflăm cum se termină.",
+    "g": {
+     "1": "Intriga creează problema. Aici ea se rezolvă.",
+     "3": "La punctul culminant tensiunea e maximă, dar încă nu s-a rezolvat nimic."
+    }
    },
    {
     "id": "ro2b-3",
@@ -131099,7 +132599,10 @@ window.BANK = {
      "cu finalul"
     ],
     "a": 0,
-    "e": "Primele rânduri sunt despre dascălul Pintilie și fiul lui."
+    "e": "Primele rânduri sunt despre dascălul Pintilie și fiul lui.",
+    "g": {
+     "1": "Așa încep multe nuvele. Aici satul e descris mai târziu."
+    }
    },
    {
     "id": "ro2b-6",
@@ -131146,7 +132649,11 @@ window.BANK = {
      "1866"
     ],
     "a": 0,
-    "e": "Pe 1 septembrie 1876."
+    "e": "Pe 1 septembrie 1876, în revista Convorbiri literare.",
+    "g": {
+     "2": "1889 e anul morții lui Eminescu.",
+     "3": "1866 e anul debutului lui Eminescu."
+    }
    },
    {
     "id": "ro3a-m2",
@@ -131170,7 +132677,12 @@ window.BANK = {
      "cvintet"
     ],
     "a": 0,
-    "e": "Catren = strofă de patru versuri."
+    "e": "Catren = strofă de patru versuri.",
+    "g": {
+     "2": "Terțina are trei versuri. Caută cuvântul pentru patru.",
+     "1": "Distihul are două versuri. Caută cuvântul pentru patru.",
+     "3": "Cvintetul are cinci versuri. Caută cuvântul pentru patru."
+    }
    },
    {
     "id": "ro3a-m4",
@@ -131185,7 +132697,10 @@ window.BANK = {
      "variabilă"
     ],
     "a": 0,
-    "e": "Scurtă este între 5 și 8 silabe."
+    "e": "Scurtă este între 5 și 8 silabe.",
+    "g": {
+     "1": "Medie înseamnă 9–11 silabe. 7–8 e mai puțin."
+    }
    },
    {
     "id": "ro3a-m5",
@@ -131200,7 +132715,11 @@ window.BANK = {
      "monorime"
     ],
     "a": 0,
-    "e": "Primul vers rimează cu al patrulea, al doilea cu al treilea."
+    "e": "Primul vers rimează cu al patrulea, al doilea cu al treilea.",
+    "g": {
+     "1": "Încrucișată e a b a b. Aici primul rimează cu ultimul.",
+     "2": "Împerecheată e a a b b. Aici primul rimează cu ultimul."
+    }
    },
    {
     "id": "ro3a-1",
@@ -131224,7 +132743,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „Lacul”, versurile 1 și 3 dintr-o strofă rimează.",
     "a": false,
-    "e": "Rimează doar versurile 2 și 4 (semirimă a b c b)."
+    "e": "Rimează doar versurile 2 și 4 (semirimă a b c b).",
+    "g": "Verifică ultimele cuvinte din versurile 1 și 3: nu se potrivesc."
    },
    {
     "id": "ro3a-3",
@@ -131270,7 +132790,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ritmul este numărul de silabe dintr-un vers.",
     "a": false,
-    "e": "Numărul de silabe este măsura; ritmul e succesiunea silabelor accentuate și neaccentuate."
+    "e": "Numărul de silabe este măsura; ritmul e succesiunea silabelor accentuate și neaccentuate.",
+    "g": "Ai schimbat perechea: silabele numărate dau măsura."
    },
    {
     "id": "ro3a-6",
@@ -131285,7 +132806,11 @@ window.BANK = {
      "monorimă"
     ],
     "a": 0,
-    "e": "lună – sună (1 cu 4), lin – arin (2 cu 3): a b b a."
+    "e": "lună – sună (1 cu 4), lin – arin (2 cu 3): a b b a.",
+    "g": {
+     "1": "Notează cu litere sfârșitul fiecărui vers: lună, lin, arin, sună.",
+     "2": "Notează cu litere sfârșitul fiecărui vers: lună, lin, arin, sună."
+    }
    },
    {
     "id": "ro3a-7",
@@ -131300,7 +132825,12 @@ window.BANK = {
      "semirimă"
     ],
     "a": 0,
-    "e": "pe-atunci – lunci, subsuori – ori: a a b b."
+    "e": "pe-atunci – lunci, subsuori – ori: a a b b.",
+    "g": {
+     "1": "Notează cu litere sfârșitul fiecărui vers: atunci, lunci, subsuori, ori.",
+     "2": "Notează cu litere sfârșitul fiecărui vers: atunci, lunci, subsuori, ori.",
+     "3": "Notează cu litere sfârșitul fiecărui vers: atunci, lunci, subsuori, ori."
+    }
    },
    {
     "id": "ro3a-8",
@@ -131332,7 +132862,12 @@ window.BANK = {
      "Brașov"
     ],
     "a": 0,
-    "e": "La singular are înțeles de plural."
+    "e": "La singular are înțeles de plural.",
+    "g": {
+     "1": "Acesta nu arată o mulțime. Caută cuvântul care la singular înseamnă mai mulți.",
+     "2": "Acesta nu arată o mulțime. Caută cuvântul care la singular înseamnă mai mulți.",
+     "3": "Acesta nu arată o mulțime. Caută cuvântul care la singular înseamnă mai mulți."
+    }
    },
    {
     "id": "ro3l-m2",
@@ -131347,7 +132882,11 @@ window.BANK = {
      "lupeasă"
     ],
     "a": 0,
-    "e": "Cu sufixul moțional -oaică."
+    "e": "Cu sufixul moțional -oaică.",
+    "g": {
+     "1": "Se potrivește ca idee, dar limba folosește alt sufix, ca la „ursoaică”.",
+     "2": "Se potrivește ca idee, dar limba folosește alt sufix, ca la „ursoaică”."
+    }
    },
    {
     "id": "ro3l-m3",
@@ -131362,7 +132901,11 @@ window.BANK = {
      "propriu"
     ],
     "a": 0,
-    "e": "Are numai plural."
+    "e": "Spui „zorii”, „în zori”, dar nu există „un zor” cu acest sens.",
+    "g": {
+     "1": "Defectiv de plural înseamnă că îi lipsește pluralul. „Zori” are doar plural.",
+     "2": "Masiv ar fi o materie: „lapte”, „aur”."
+    }
    },
    {
     "id": "ro3l-m4",
@@ -131371,7 +132914,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Lapte” este un substantiv masiv.",
     "a": true,
-    "e": "Denumește o materie."
+    "e": "Denumește o materie, pe care nu o numeri: „niște lapte”."
    },
    {
     "id": "ro3l-m5",
@@ -131386,7 +132929,12 @@ window.BANK = {
      "nominativ"
     ],
     "a": 0,
-    "e": "E doar o chemare."
+    "e": "„Ano, vino!” Vocativul doar cheamă pe cineva, nu depinde de verb.",
+    "g": {
+     "1": "Dativul are funcție: complement indirect.",
+     "2": "Genitivul are funcție: atribut.",
+     "3": "Nominativul are funcție: subiect."
+    }
    },
    {
     "id": "ro3l-1",
@@ -131423,7 +132971,12 @@ window.BANK = {
      "român"
     ],
     "a": 0,
-    "e": "Părinte, rector, vultur etc."
+    "e": "Părinte, rector, vultur etc.",
+    "g": {
+     "1": "Femininul e „doctoriță”.",
+     "2": "Femininul e „elevă”.",
+     "3": "Femininul e „româncă”."
+    }
    },
    {
     "id": "ro3l-3",
@@ -131432,7 +132985,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Pace” este un substantiv numărabil.",
     "a": false,
-    "e": "Este nonnumărabil, singularia tantum."
+    "e": "Este nonnumărabil, singularia tantum.",
+    "g": "Încearcă să numeri: „două păci”, „trei păci”. Nu se spune."
    },
    {
     "id": "ro3l-4",
@@ -131447,7 +133001,10 @@ window.BANK = {
      "adjectiv"
     ],
     "a": 0,
-    "e": "Sinonim cu „regret”."
+    "e": "Grupul întreg înseamnă „regret”, un substantiv.",
+    "g": {
+     "1": "Locuțiunea verbală e „a-i părea rău”. Aici grupul înseamnă „regret”."
+    }
    },
    {
     "id": "ro3l-5",
@@ -131462,7 +133019,7 @@ window.BANK = {
      "masiv"
     ],
     "a": 0,
-    "e": "Mulțime de stejari."
+    "e": "„Stejăriș” = o mulțime de stejari."
    },
    {
     "id": "ro3l-6",
@@ -131477,7 +133034,12 @@ window.BANK = {
      "floarea-de-colț"
     ],
     "a": 0,
-    "e": "Se schimbă primul element."
+    "e": "Se schimbă primul element.",
+    "g": {
+     "1": "S-a schimbat al doilea element, dar pluralul e al florii, nu al colțului.",
+     "2": "Ai pus la plural ambele elemente. Colțul rămâne unul.",
+     "3": "Aceasta e forma articulată, la singular."
+    }
    },
    {
     "id": "ro3l-7",
@@ -131486,7 +133048,7 @@ window.BANK = {
     "t": "tf",
     "q": "Genitivul poate fi atribut genitival.",
     "a": true,
-    "e": "Ex.: cartea copilului."
+    "e": "„Cartea copilului”: a cui carte? A copilului."
    }
   ],
   "unit": "romana-7-u3"
@@ -131509,7 +133071,10 @@ window.BANK = {
      "interviul"
     ],
     "a": 0,
-    "e": "Așa spune manualul."
+    "e": "Conversația e dialogul de fiecare zi, între două sau mai multe persoane.",
+    "g": {
+     "1": "La monolog vorbește o singură persoană."
+    }
    },
    {
     "id": "ro5h-m2",
@@ -131518,7 +133083,8 @@ window.BANK = {
     "t": "tf",
     "q": "O discuție pe o aplicație de mesagerie este un dialog mediat.",
     "a": true,
-    "e": "Folosește un mijloc tehnic între parteneri."
+    "e": "Folosește un mijloc tehnic între parteneri.",
+    "g": "„Mediat” înseamnă că între voi e un mijloc: telefonul, aplicația."
    },
    {
     "id": "ro5h-m3",
@@ -131533,7 +133099,12 @@ window.BANK = {
      "să privești câteva persoane cunoscute"
     ],
     "a": 0,
-    "e": "Se recomandă un ritm firesc."
+    "e": "Se recomandă un ritm firesc.",
+    "g": {
+     "1": "Aceasta e o strategie bună. Se cere cea care NU ajută.",
+     "2": "Aceasta e o strategie bună. Se cere cea care NU ajută.",
+     "3": "Aceasta e o strategie bună. Se cere cea care NU ajută."
+    }
    },
    {
     "id": "ro5h-m4",
@@ -131557,7 +133128,7 @@ window.BANK = {
     "t": "tf",
     "q": "Un dialog presupune cel puțin două replici succesive, legate logic.",
     "a": true,
-    "e": "Altfel nu e dialog."
+    "e": "Una întreabă sau spune, cealaltă îi răspunde."
    },
    {
     "id": "ro5h-2",
@@ -131618,7 +133189,10 @@ window.BANK = {
      "titlu"
     ],
     "a": 0,
-    "e": "La fel ca în textul dramatic."
+    "e": "La fel ca în textul dramatic.",
+    "g": {
+     "1": "Didascalia e indicația autorului dintr-o piesă."
+    }
    },
    {
     "id": "ro5h-6",
@@ -131642,7 +133216,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mărturisirea emoțiilor în fața publicului face tracul mai mare.",
     "a": false,
-    "e": "E chiar una dintre strategiile recomandate."
+    "e": "E chiar una dintre strategiile recomandate.",
+    "g": "Pare riscant, dar când spui că ai emoții, te eliberezi puțin de ele."
    }
   ],
   "unit": "romana-7-u5"
@@ -131665,7 +133240,11 @@ window.BANK = {
      "actor"
     ],
     "a": 0,
-    "e": "Dramaturgul scrie piesa; regizorul o pune în scenă."
+    "e": "Dramaturgul scrie piesa; regizorul o pune în scenă.",
+    "g": {
+     "2": "Regizorul pune piesa în scenă. Altcineva a scris-o.",
+     "1": "Naratorul e vocea dintr-un text epic, nu un om care scrie piese."
+    }
    },
    {
     "id": "ro5a-m2",
@@ -131689,7 +133268,10 @@ window.BANK = {
      "niciunul"
     ],
     "a": 0,
-    "e": "Radu le spune spectatorilor că Doinița scrie poezii, iar ea se supără."
+    "e": "Radu le spune spectatorilor că Doinița scrie poezii, iar ea se supără.",
+    "g": {
+     "2": "Radu doar le spune spectatorilor secretul. Poeziile sunt ale altcuiva."
+    }
    },
    {
     "id": "ro5a-m4",
@@ -131743,7 +133325,10 @@ window.BANK = {
      "patru"
     ],
     "a": 0,
-    "e": "E o piesă într-un act, cu patru scene."
+    "e": "E o piesă într-un act, cu patru scene.",
+    "g": {
+     "3": "Patru sunt scenele. Actul e o parte mai mare."
+    }
    },
    {
     "id": "ro5a-2",
@@ -131774,7 +133359,8 @@ window.BANK = {
     "t": "tf",
     "q": "Copiii povestesc spectatorilor o întâmplare petrecută cu o zi înainte.",
     "a": false,
-    "e": "Întâmplarea s-a petrecut vinerea trecută, după ore."
+    "e": "Întâmplarea s-a petrecut vinerea trecută, după ore.",
+    "g": "Ziua e spusă în replici: „vinerea trecută”."
    },
    {
     "id": "ro5a-4",
@@ -131813,7 +133399,8 @@ window.BANK = {
     "t": "tf",
     "q": "Personajele doar trăiesc întâmplarea, fără să vorbească publicului.",
     "a": false,
-    "e": "Se adresează des spectatorilor și rejoacă momentele."
+    "e": "Se adresează des spectatorilor și rejoacă momentele.",
+    "g": "Uită-te la didascalii: „(către spectatori)”."
    },
    {
     "id": "ro5a-7",
@@ -131851,7 +133438,10 @@ window.BANK = {
      "ritm"
     ],
     "a": 0,
-    "e": "Lirismul caracterizează textul liric."
+    "e": "Lirismul caracterizează textul liric.",
+    "g": {
+     "1": "Epic e textul care povestește. Sentimentele țin de altceva."
+    }
    },
    {
     "id": "ro3b-m2",
@@ -131860,7 +133450,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sentimentul este de scurtă durată, spre deosebire de emoție.",
     "a": false,
-    "e": "Sentimentul e de lungă durată și conștientizat; emoția e puternică, dar scurtă."
+    "e": "Sentimentul e de lungă durată și conștientizat; emoția e puternică, dar scurtă.",
+    "g": "Ai schimbat perechea: emoția vine și trece repede."
    },
    {
     "id": "ro3b-m3",
@@ -131875,7 +133466,10 @@ window.BANK = {
      "întrebări"
     ],
     "a": 0,
-    "e": "Tânărul visează la întâlnire."
+    "e": "Tânărul visează la întâlnire.",
+    "g": {
+     "1": "Fapte sigure ar fi la indicativ: „sărim, plutim”. „Să” arată ce și-ar dori."
+    }
    },
    {
     "id": "ro3b-m4",
@@ -131890,7 +133484,11 @@ window.BANK = {
      "a cititorului"
     ],
     "a": 0,
-    "e": "Este un „eu” imaginar."
+    "e": "Vocea e un „eu” imaginat de poet, nu poetul din viața reală.",
+    "g": {
+     "1": "Poetul creează o voce. Ea poate fi foarte diferită de el.",
+     "2": "Naratorul povestește, în textele epice."
+    }
    },
    {
     "id": "ro3b-m5",
@@ -131951,7 +133549,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Sunt pipa unui scriitor” poate fi rostit de autorul real.",
     "a": false,
-    "e": "Nimeni nu e o pipă: vocea este ficțională."
+    "e": "Nimeni nu e o pipă: vocea este ficțională.",
+    "g": "Cine poate spune „sunt o pipă”? Doar o voce inventată."
    },
    {
     "id": "ro3b-4",
@@ -131975,7 +133574,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „Lacul”, iubita este descrisă amănunțit, cu portret.",
     "a": false,
-    "e": "Nu are portret: este o proiecție imaginară a dorinței tânărului."
+    "e": "Nu are portret: este o proiecție imaginară a dorinței tânărului.",
+    "g": "Caută detalii despre chipul ei: nu vei găsi. O vedem doar prin dorința lui."
    },
    {
     "id": "ro3b-6",
@@ -132005,7 +133605,10 @@ window.BANK = {
      "Eros"
     ],
     "a": 0,
-    "e": "În *Banchetul*, mitul androginului."
+    "e": "În *Banchetul*, mitul androginului.",
+    "g": {
+     "3": "Eros apare în dialog ca zeu al iubirii. Mitul e scris de un filozof."
+    }
    }
   ],
   "unit": "romana-7-u3"
@@ -132028,7 +133631,11 @@ window.BANK = {
      "instrucțiuni pentru o activitate"
     ],
     "a": 0,
-    "e": "Textul narativ literar spune întâmplări imaginare."
+    "e": "Textul narativ literar spune întâmplări imaginare.",
+    "g": {
+     "1": "Faptele reale sunt în textele nonliterare. Aici întâmplările sunt inventate.",
+     "2": "Sentimentele poetului țin de textul liric."
+    }
    },
    {
     "id": "ro1a-m2",
@@ -132052,7 +133659,10 @@ window.BANK = {
      "titlu"
     ],
     "a": 0,
-    "e": "Povestirea se împarte în secvențe."
+    "e": "Povestirea se împarte în secvențe.",
+    "g": {
+     "1": "Strofa e o parte dintr-o poezie."
+    }
    },
    {
     "id": "ro1a-m4",
@@ -132061,7 +133671,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mara este puiul de urs din povestire.",
     "a": false,
-    "e": "Puiul de urs este Bianca; Mara este fata care îl salvează."
+    "e": "Puiul de urs este Bianca; Mara este fata care îl salvează.",
+    "g": "Ai schimbat numele: Mara e fata."
    },
    {
     "id": "ro1a-m5",
@@ -132091,7 +133702,12 @@ window.BANK = {
      "refrenul"
     ],
     "a": 0,
-    "e": "Rima și strofa țin de poezie."
+    "e": "Rima și strofa țin de poezie.",
+    "g": {
+     "1": "Acesta ține de poezie. Aici se cere un element al unei povestiri.",
+     "2": "Acesta ține de poezie. Aici se cere un element al unei povestiri.",
+     "3": "Acesta ține de poezie. Aici se cere un element al unei povestiri."
+    }
    },
    {
     "id": "ro1a-2",
@@ -132100,7 +133716,8 @@ window.BANK = {
     "t": "tf",
     "q": "Textul narativ literar relatează întâmplări reale, verificabile.",
     "a": false,
-    "e": "Întâmplările lui sunt imaginare."
+    "e": "Întâmplările lui sunt imaginare.",
+    "g": "Pot părea adevărate, dar sunt imaginate de autor."
    },
    {
     "id": "ro1a-3",
@@ -132115,7 +133732,10 @@ window.BANK = {
      "sunt scrise alfabetic"
     ],
     "a": 0,
-    "e": "Întâmplările se înlănțuie logic."
+    "e": "Întâmplările se înlănțuie logic.",
+    "g": {
+     "2": "Dacă ordinea nu ar conta, nu ai înțelege de ce se întâmplă lucrurile."
+    }
    },
    {
     "id": "ro1a-4",
@@ -132191,7 +133811,10 @@ window.BANK = {
      "text dramatic"
     ],
     "a": 0,
-    "e": "Nonliterar = despre realitate."
+    "e": "Nonliterar = despre realitate.",
+    "g": {
+     "1": "Literar înseamnă imaginat. Aici faptele sunt reale."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -132223,7 +133846,12 @@ window.BANK = {
      "„Popa porni la colindă.”"
     ],
     "a": 0,
-    "e": "Arată cum arată drumul; celelalte spun ce face cineva sau redau vorbe."
+    "e": "Arată cum arată drumul; celelalte spun ce face cineva sau redau vorbe.",
+    "g": {
+     "1": "Aici cineva face ceva, deci e narațiune. Descrierea arată cum este un lucru.",
+     "3": "Aici cineva face ceva, deci e narațiune. Descrierea arată cum este un lucru.",
+     "2": "Aici cineva vorbește, deci e dialog. Descrierea arată cum este un lucru."
+    }
    },
    {
     "id": "ro2a-m3",
@@ -132232,7 +133860,8 @@ window.BANK = {
     "t": "tf",
     "q": "Naratorul și autorul sunt întotdeauna același lucru.",
     "a": false,
-    "e": "Autorul scrie opera, iar naratorul este vocea care povestește în text."
+    "e": "Autorul scrie opera, iar naratorul este vocea care povestește în text.",
+    "g": "Autorul e un om real, cu nume pe copertă. Naratorul e vocea inventată care povestește."
    },
    {
     "id": "ro2a-m4",
@@ -132247,7 +133876,11 @@ window.BANK = {
      "dascălul Pintilie"
     ],
     "a": 0,
-    "e": "Replica finală: „Ține‑l, Doamne, la mulți ani, că este omul lui Dumnezeu!”"
+    "e": "Replica finală: „Ține‑l, Doamne, la mulți ani, că este omul lui Dumnezeu!”",
+    "g": {
+     "1": "Așa îi spuneau înainte. Uită-te la replica finală.",
+     "2": "Porecla e de la jumătatea poveștii. La sfârșit vorbesc cu respect."
+    }
    },
    {
     "id": "ro2a-m5",
@@ -132262,7 +133895,10 @@ window.BANK = {
      "cooperarea"
     ],
     "a": 0,
-    "e": "Perseverența: muncește mai departe, chiar dacă sfaturile nu au funcționat."
+    "e": "Perseverența: muncește mai departe, chiar dacă sfaturile nu au funcționat.",
+    "g": {
+     "1": "Altruismul înseamnă să te gândești la alții. Aici contează că nu se dă bătut."
+    }
    },
    {
     "id": "ro2a-1",
@@ -132277,7 +133913,11 @@ window.BANK = {
      "1848"
     ],
     "a": 0,
-    "e": "Scrisă în 1873, citită la Junimea în 1874, publicată în 1875."
+    "e": "Scrisă în 1873, citită la Junimea în 1874, publicată în 1875.",
+    "g": {
+     "1": "În 1873 a fost scrisă. Revista a publicat-o mai târziu.",
+     "2": "1881 e anul volumului „Novele din popor”."
+    }
    },
    {
     "id": "ro2a-2",
@@ -132323,7 +133963,8 @@ window.BANK = {
     "t": "tf",
     "q": "Popa Tanda este o operă lirică, în versuri.",
     "a": false,
-    "e": "Este o nuvelă, adică operă epică în proză."
+    "e": "Este o nuvelă, adică operă epică în proză.",
+    "g": "Liric e textul care exprimă sentimente. Aici se povestește o întâmplare, în proză."
    },
    {
     "id": "ro2a-5",
@@ -132371,7 +134012,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un personaj bun nu poate avea defecte.",
     "a": false,
-    "e": "Părintele e și aspru, și batjocoritor; personajele pot fi complexe."
+    "e": "Părintele e și aspru, și batjocoritor; personajele pot fi complexe.",
+    "g": "Gândește-te la părintele Trandafir: harnic, dar aspru la judecată."
    }
   ],
   "unit": "romana-7-u2"
@@ -132394,7 +134036,12 @@ window.BANK = {
      "piesa de teatru"
     ],
     "a": 0,
-    "e": "Articolul de ziar vorbește despre realitate."
+    "e": "Articolul de ziar vorbește despre realitate.",
+    "g": {
+     "1": "Acesta e literar: autorul imaginează. Caută textul despre realitate.",
+     "2": "Acesta e literar: autorul imaginează. Caută textul despre realitate.",
+     "3": "Acesta e literar: autorul imaginează. Caută textul despre realitate."
+    }
    },
    {
     "id": "ro1e-m2",
@@ -132418,7 +134065,12 @@ window.BANK = {
      "scheme"
     ],
     "a": 0,
-    "e": "Continuu = doar enunțuri și paragrafe."
+    "e": "Continuu = doar enunțuri și paragrafe.",
+    "g": {
+     "1": "Aceasta e o formă de text discontinuu. „Continuu” curge rând după rând.",
+     "2": "Aceasta e o formă de text discontinuu. „Continuu” curge rând după rând.",
+     "3": "Aceasta e o formă de text discontinuu. „Continuu” curge rând după rând."
+    }
    },
    {
     "id": "ro1e-m4",
@@ -132433,7 +134085,10 @@ window.BANK = {
      "Ce?"
     ],
     "a": 0,
-    "e": "Unde? = locul."
+    "e": "„Unde?” cere locul: „în sala de sport”.",
+    "g": {
+     "1": "„Când?” cere timpul."
+    }
    },
    {
     "id": "ro1e-m5",
@@ -132488,7 +134143,8 @@ window.BANK = {
     "t": "tf",
     "q": "Anunțul este un text discontinuu.",
     "a": true,
-    "e": "Se află în lista din manual."
+    "e": "Se află în lista din manual.",
+    "g": "Anunțul are bucăți separate: titlu, dată, loc, contact."
    },
    {
     "id": "ro1e-4",
@@ -132503,7 +134159,12 @@ window.BANK = {
      "Când?"
     ],
     "a": 0,
-    "e": "Manualul indică Ce, Cum, Unde, Când."
+    "e": "Manualul indică Ce, Cum, Unde, Când.",
+    "g": {
+     "1": "Aceasta e pe lista din manual: Ce, Cum, Unde, Când. Caută-o pe cea care lipsește.",
+     "2": "Aceasta e pe lista din manual: Ce, Cum, Unde, Când. Caută-o pe cea care lipsește.",
+     "3": "Aceasta e pe lista din manual: Ce, Cum, Unde, Când. Caută-o pe cea care lipsește."
+    }
    },
    {
     "id": "ro1e-5",
@@ -132542,7 +134203,10 @@ window.BANK = {
      "Ce?"
     ],
     "a": 0,
-    "e": "Arată modalitatea."
+    "e": "Arată cum te înscrii: la telefon.",
+    "g": {
+     "2": "„La telefon” nu e un loc. Arată modul în care te înscrii."
+    }
    }
   ],
   "unit": "romana-7-u1"
@@ -132565,7 +134229,10 @@ window.BANK = {
      "repetarea structurii"
     ],
     "a": 0,
-    "e": "„a traversa” devine „traversarea”."
+    "e": "„a traversa” devine „traversarea”.",
+    "g": {
+     "1": "Sinonime ar fi două cuvinte diferite cu același sens. Aici e același cuvânt, ca altă parte de vorbire."
+    }
    },
    {
     "id": "ro4i-m2",
@@ -132574,7 +134241,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Echipa a câștigat medalia” → „Medalia a fost câștigată de echipă” este o reformulare prin schimbarea formei verbului.",
     "a": true,
-    "e": "Conținutul e același; verbul trece de la forma activă la cea pasivă."
+    "e": "Conținutul e același; verbul trece de la forma activă la cea pasivă.",
+    "g": "Echipa e tot cea care câștigă. S-a schimbat doar forma verbului."
    },
    {
     "id": "ro4i-m3",
@@ -132589,7 +134257,10 @@ window.BANK = {
      "dezacordul"
     ],
     "a": 0,
-    "e": "Din faptul că ai citit tot rezultă că poți recomanda: concluzie."
+    "e": "Din faptul că ai citit tot rezultă că poți recomanda: concluzie.",
+    "g": {
+     "1": "Concesia arată ceva neașteptat: „deși”. Aici a doua parte rezultă din prima."
+    }
    },
    {
     "id": "ro4i-m4",
@@ -132604,7 +134275,10 @@ window.BANK = {
      "confirmarea"
     ],
     "a": 0,
-    "e": "Vorbitorul își corectează și precizează afirmația."
+    "e": "Vorbitorul își corectează și precizează afirmația.",
+    "g": {
+     "3": "A confirma înseamnă a spune că e așa. Aici vorbitorul își corectează spusa."
+    }
    },
    {
     "id": "ro4i-m5",
@@ -132650,7 +134324,12 @@ window.BANK = {
      "așadar"
     ],
     "a": 0,
-    "e": "„Dimpotrivă” (și „însă”) arată că vorbitorul nu e de acord."
+    "e": "„Dimpotrivă” (și „însă”) arată că vorbitorul nu e de acord.",
+    "g": {
+     "1": "„În plus” adaugă ceva de același fel.",
+     "2": "„Într-adevăr” confirmă.",
+     "3": "„Așadar” trage o concluzie."
+    }
    },
    {
     "id": "ro4i-3",
@@ -132689,7 +134368,10 @@ window.BANK = {
      "nimic"
     ],
     "a": 0,
-    "e": "„bogat” (adjectiv) → „bogăția” (substantiv)."
+    "e": "„bogat” (adjectiv) → „bogăția” (substantiv).",
+    "g": {
+     "1": "„Bogat” nu e verb: arată cum e patrimoniul."
+    }
    },
    {
     "id": "ro4i-6",
@@ -132704,7 +134386,10 @@ window.BANK = {
      "cauza"
     ],
     "a": 0,
-    "e": "Trece de la vorbitor la sora lui: altă temă."
+    "e": "Trece de la vorbitor la sora lui: altă temă.",
+    "g": {
+     "2": "Concluzia ar fi „deci”. Aici se trece de la mine la sora mea."
+    }
    },
    {
     "id": "ro4i-7",
@@ -132713,7 +134398,8 @@ window.BANK = {
     "t": "tf",
     "q": "Reformularea înseamnă să spui altceva decât ai spus înainte.",
     "a": false,
-    "e": "Reformularea spune același conținut, în altă formă."
+    "e": "Reformularea spune același conținut, în altă formă.",
+    "g": "„Re-formulare”: dai altă formă, dar ideea rămâne."
    }
   ],
   "unit": "romana-7-u4"
@@ -132736,7 +134422,11 @@ window.BANK = {
      "ambele"
     ],
     "a": 0,
-    "e": "„Am” ajută la formarea perfectului compus."
+    "e": "„Am” ajută la formarea perfectului compus.",
+    "g": {
+     "1": "„Citit” arată acțiunea. Auxiliarul doar ajută la formarea timpului.",
+     "3": "Doar unul ajută. Celălalt poartă sensul: ce ai făcut?"
+    }
    },
    {
     "id": "ro2i-m2",
@@ -132745,7 +134435,8 @@ window.BANK = {
     "t": "tf",
     "q": "Verbul copulativ formează singur predicatul.",
     "a": false,
-    "e": "Cere nume predicativ."
+    "e": "Verbul copulativ are nevoie de un nume predicativ: „Ana este” nu spune nimic fără „elevă”.",
+    "g": "Încearcă: „Ana este.” Lipsește ceva: cum este?"
    },
    {
     "id": "ro2i-m3",
@@ -132760,7 +134451,12 @@ window.BANK = {
      "a scrie"
     ],
     "a": 0,
-    "e": "A deveni cere mereu nume predicativ."
+    "e": "A deveni cere mereu nume predicativ.",
+    "g": {
+     "1": "Verbul acesta arată o acțiune și formează singur predicatul. Cel copulativ cere un nume predicativ.",
+     "2": "Verbul acesta arată o acțiune și formează singur predicatul. Cel copulativ cere un nume predicativ.",
+     "3": "Verbul acesta arată o acțiune și formează singur predicatul. Cel copulativ cere un nume predicativ."
+    }
    },
    {
     "id": "ro2i-m4",
@@ -132775,7 +134471,11 @@ window.BANK = {
      "locuțiune"
     ],
     "a": 0,
-    "e": "A ieși = a deveni."
+    "e": "„Au ieșit ingineri” = au devenit ingineri. Cu acest sens, „a ieși” e copulativ.",
+    "g": {
+     "1": "Auxiliarul de aici e doar „au”. Verbul întreg înseamnă „au devenit”.",
+     "2": "Predicativ ar fi în „au ieșit din casă”. Aici înseamnă „au devenit”."
+    }
    },
    {
     "id": "ro2i-m5",
@@ -132790,7 +134490,7 @@ window.BANK = {
      "a pierde"
     ],
     "a": 0,
-    "e": "Locuțiune verbală."
+    "e": "„A lua parte” e o locuțiune verbală: grupul întreg înseamnă „a participa”."
    },
    {
     "id": "ro2i-1",
@@ -132827,7 +134527,10 @@ window.BANK = {
      "a deveni"
     ],
     "a": 0,
-    "e": "A vrea + infinitiv."
+    "e": "„Voi” din „voi lucra” vine de la a vrea; urmează infinitivul.",
+    "g": {
+     "1": "„A avea” ajută la perfectul compus: „am lucrat”."
+    }
    },
    {
     "id": "ro2i-3",
@@ -132836,7 +134539,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ea face supă” are verb copulativ.",
     "a": false,
-    "e": "„A face” e predicativ aici."
+    "e": "„A face” e predicativ aici.",
+    "g": "„A face” e copulativ doar când înseamnă „a deveni”: „s-a făcut mare”. Aici pregătește supa."
    },
    {
     "id": "ro2i-4",
@@ -132851,7 +134555,10 @@ window.BANK = {
      "locuțiune"
     ],
     "a": 0,
-    "e": "Păreau (copulativ) + veseli (nume predicativ)."
+    "e": "Păreau (copulativ) + veseli (nume predicativ).",
+    "g": {
+     "1": "„Păreau” singur nu spune nimic: cum păreau? Deci are nevoie de un nume predicativ."
+    }
    },
    {
     "id": "ro2i-5",
@@ -132878,7 +134585,8 @@ window.BANK = {
     "t": "tf",
     "q": "Locuțiunea verbală poate fi determinată de atribute.",
     "a": false,
-    "e": "Nu poate; substantivele din ea sunt nearticulate."
+    "e": "Nu poate; substantivele din ea sunt nearticulate.",
+    "g": "În „a-și bate joc” nu poți spune „joc frumos”. Cuvintele s-au legat și nu mai primesc atribute."
    },
    {
     "id": "ro2i-7",
@@ -132893,7 +134601,10 @@ window.BANK = {
      "substantiv"
     ],
     "a": 0,
-    "e": "Grup unitar, sinonim cu a ironiza."
+    "e": "Grup unitar, sinonim cu a ironiza.",
+    "g": {
+     "1": "Auxiliarul ajută la formarea timpurilor. Aici grupul întreg înseamnă „a ironiza”."
+    }
    }
   ],
   "unit": "romana-7-u2"
@@ -132925,7 +134636,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Visul unei nopți de vară” este o tragedie.",
     "a": false,
-    "e": "E o comedie în cinci acte."
+    "e": "E o comedie în cinci acte.",
+    "g": "În scenă apare povestea tristă a lui Pyram, dar jucată caraghios. Piesa se termină cu nunți."
    },
    {
     "id": "ro5g-m3",
@@ -132940,7 +134652,10 @@ window.BANK = {
      "Blându"
     ],
     "a": 0,
-    "e": "Strigă actorii, împarte rolurile, dă indicații."
+    "e": "Strigă actorii, împarte rolurile, dă indicații.",
+    "g": {
+     "1": "Jurubiță ar vrea toate rolurile, dar altcineva le împarte."
+    }
    },
    {
     "id": "ro5g-m4",
@@ -132955,7 +134670,10 @@ window.BANK = {
      "tatăl lui Pyram"
     ],
     "a": 0,
-    "e": "Și cere rolul scris, deși doar răcnește."
+    "e": "Și cere rolul scris, deși doar răcnește.",
+    "g": {
+     "1": "Pyram e rolul lui Jurubiță. Blându trebuie doar să răcnească."
+    }
    },
    {
     "id": "ro5g-m5",
@@ -133031,7 +134749,10 @@ window.BANK = {
      "1700"
     ],
     "a": 0,
-    "e": "Prima ediție: 1600."
+    "e": "Prima ediție tipărită e din 1600.",
+    "g": {
+     "2": "1660 e anul primei actrițe profesioniste la Londra."
+    }
    },
    {
     "id": "ro5g-5",
@@ -133070,7 +134791,11 @@ window.BANK = {
      "1800"
     ],
     "a": 0,
-    "e": "Prima actriță profesionistă a apărut la Londra pe 8 decembrie 1660."
+    "e": "Prima actriță profesionistă a apărut la Londra pe 8 decembrie 1660.",
+    "g": {
+     "1": "1600 e anul în care a fost tipărită piesa.",
+     "2": "1564 e anul nașterii lui Shakespeare."
+    }
    }
   ],
   "unit": "romana-7-u5"
