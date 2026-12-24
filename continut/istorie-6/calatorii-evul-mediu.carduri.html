@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: călători și instrumente</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="vi"><b>Vikingii</b><span class="hj">~1000</span></button><button type="button" class="chip" data-k="mp"><b>Marco Polo</b><span class="hj">1271</span></button><button type="button" class="chip" data-k="ib"><b>Ibn Battuta</b><span class="hj">Maroc</span></button><button type="button" class="chip" data-k="bu"><b>Busola</b><span class="hj">nord</span></button><button type="button" class="chip" data-k="as"><b>Astrolabul</b><span class="hj">stele</span></button><button type="button" class="chip" data-k="po"><b>Portulanul</b><span class="hj">hartă</span></button><button type="button" class="chip" data-k="pt"><b>Ptolemeu</b><span class="hj">sferic</span></button><button type="button" class="chip" data-k="ca"><b>Caravana</b><span class="hj">uscat</span></button><button type="button" class="chip" data-k="cv"><b>Caravela</b><span class="hj">mare</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din lecție.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"vi": ["Vikingii", "Navigatori nordici; în jurul anului 1000 au explorat Islanda și Groenlanda și au ajuns pe țărmurile Canadei."], "mp": ["Marco Polo", "Negustor venețian; a ajuns în China în slujba lui Kubilai-Han și a scris Cartea Minunilor."], "ib": ["Ibn Battuta", "Musulman din Maroc; a pornit în pelerinaj la Mecca și a călătorit aproape trei decenii."], "bu": ["Busola", "Metal magnetizat, suspendat liber, care arată spre nord. Folosită întâi de chinezi."], "as": ["Astrolabul", "Instrument de origine greacă; măsoară poziția stelelor și înălțimea lor deasupra orizontului."], "po": ["Portulanul", "Hartă a țărmurilor, folosită la navigație în secolele XIII–XVI."], "pt": ["Ptolemeu", "Geograf grec; în sec. XV revine ideea lui că Pământul e sferic."], "ca": ["Caravana", "Grup de oameni și animale de povară (de obicei cămile) care călătoresc împreună pe uscat."], "cv": ["Caravela", "Navă mică, cu pânze mobile, a marilor descoperiri; ușor de manevrat."]}, Q0 = [{"p": "Atinge instrumentul care <b>arată nordul</b>.", "k": ["bu"], "e": "Busola."}, {"p": "Atinge instrumentul care măsoară <b>înălțimea stelelor</b>.", "k": ["as"], "e": "Astrolabul."}, {"p": "Atinge <b>harta țărmurilor</b> folosită la navigație.", "k": ["po"], "e": "Portulanul."}, {"p": "Atinge călătorul care a scris <b>Cartea Minunilor</b>.", "k": ["mp"], "e": "Marco Polo."}, {"p": "Atinge <b>nava</b> marilor descoperiri.", "k": ["cv"], "e": "Caravela."}, {"p": "Atinge geograful grec care spunea că <b>Pământul e sferic</b>.", "k": ["pt"], "e": "Ptolemeu."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

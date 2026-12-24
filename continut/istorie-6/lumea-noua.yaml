@@ -1,0 +1,131 @@
+slug: lumea-noua
+titlu: "Lumea Nouă: cunoaștere, misionarism și exploatare"
+eticheta: "Istorie · Unitatea 1 · Lecția 3 din 3 (studiu de caz)"
+intrebare: "Cum arăta „Lumea Nouă” pentru cei care trăiau deja acolo, când au sosit corăbiile spaniolilor?"
+intro: "Cunoști orașele și civilizațiile amerindienilor, cucerirea lor de către conchistadori și rolul misionarilor. Citești două texte din epocă care văd aceeași cucerire în feluri diferite."
+durata: cam 25 de minute
+descriere: "Lumea Nouă pe înțelesul clasei a VI-a: aztecii, mayașii și incașii, Tenochtitlan și Machu Picchu, Cortés și Pizarro, munca forțată, misionarii și Bartolomé de Las Casas."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O piramidă în trepte cu un templu în vârf, sub un soare mare">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="300" cy="75" r="34" fill="rgba(255,255,255,.18)"/>
+  <path d="M300 25 V10 M300 125 V140 M250 75 H235 M350 75 H365"/>
+  <path d="M50 255 H330 V225 H300 V195 H270 V165 H240 V135 H150 V165 H120 V195 H90 V225 H50 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M170 135 V105 H220 V135"/>
+  <path d="M195 255 V135"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Cine a cucerit Imperiul Aztec, în numele coroanei spaniole?"
+  variante: "a) Hernán Cortés · b) Francisco Pizarro · c) Cristofor Columb"
+  raspuns: |
+    **a) Hernán Cortés.** A cucerit Imperiul Aztec și capitala lui, Tenochtitlan, în 1521. Pizarro i-a cucerit pe incași, iar Columb ajunsese în Caraibe cu aproape treizeci de ani înainte.
+laborator_start: "nu"
+sectiuni:
+- id: civilizatii
+  titlu: "Aztecii, mayașii, incașii"
+  toc: Civilizațiile
+  md: |
+    După descoperirea Americii de către Columb, **coroana spaniolă** explorează și exploatează teritoriile locuite de **amerindieni**: **aztecii**, **mayașii** și **incașii**. Erau civilizații **agrare**, dar au construit și orașe impresionante, cu **temple** și **palate**; în zona montană aveau **terase** pentru agricultură și **canale** care duceau apa la mare înălțime.
+
+    :::cards
+    **Aztecii** în centrul Mexicului de azi; capitala, **Tenochtitlan**, era construită pe o insulă dintr-un lac, cu canale și temple. Azi, locul ei e în Ciudad de México.
+    **Mayașii** în sudul Mexicului, în Guatemala, Belize și Honduras.
+    **Incașii** în Anzi, în Peru și în țările vecine; orașul **Machu Picchu**, ridicat pe un vârf de munte, are terase și canale.
+    :::
+
+    :::sortare Cui aparține?
+    cutii: Aztecii | Mayașii | Incașii
+    - Tenochtitlan | 1 | Capitala aztecă, pe o insulă dintr-un lac.
+    - cacao folosită ca monedă | 1 | Valoarea unui schimb se măsura în boabe de cacao.
+    - Yucatán și Guatemala | 2 | Ținuturile mayașilor, din sudul Mexicului și din America Centrală.
+    - Machu Picchu | 3 | Oraș pe un vârf din Anzi.
+    - terase agricole în munți | 3 | Incașii cultivau pe terase, cu canale de apă.
+    - cucerit de Pizarro | 3 | Francisco Pizarro i-a cucerit pe incași.
+    :::
+
+    :::rezolvat Exemplu rezolvat: unde trăiau?
+    **Cerința:** Machu Picchu e un oraș ridicat pe un vârf de munte. Cărei civilizații îi aparținea?
+    - Orașele de munte, cu terase și canale de apă, erau ale incașilor.
+    - Aztecii trăiau în centrul Mexicului, pe lacuri; mayașii în sudul Mexicului și în America Centrală.
+    - Răspuns: **incașilor**.
+    :::
+- id: cucerire
+  titlu: "Cucerirea: conchistadorii"
+  toc: Cucerirea
+  md: |
+    **Hernán Cortés** i-a cucerit pe **azteci** (Tenochtitlan a căzut în **1521**), iar **Francisco Pizarro** pe **incași** (în anii **1532–1533**). Cuceritorii spanioli se numesc **conchistadori**. Cucerirea a însemnat masacre. Cei care au scăpat au fost introduși într-un sistem de **muncă forțată**, alături de **sclavii** aduși din Africa, și exploatați pe **plantații** sau în **minele** de aur și de argint.
+
+    Pe continent, primii cai au sosit în jurul anului **1519**, odată cu spaniolii. Calul a schimbat felul de viață al unor popoare: distanțele mari se parcurgeau mai ușor, iar triburile ajungeau în contact pentru comerț și război.
+
+    :::rezolvat Exemplu rezolvat: ani între două cuceriri
+    **Cerința:** Câți ani au trecut între căderea Tenochtitlanului (1521) și începutul cuceririi incașilor (1532)?
+    - Scazi anul mai mic din cel mai mare.
+    - 1532 − 1521 = 11.
+    - Răspuns: **11 ani**.
+    :::
+
+    :::randul Rândul tău: anii cuceririi
+    Cortés i-a cucerit pe azteci în 1521, iar Pizarro a încheiat cucerirea incașilor în 1533. Câți ani au trecut între cele două date?
+    raspuns: 12 | ani
+    indiciu: Scazi anul mai mic din cel mai mare.
+    rezolvare: 1533 − 1521 = **12 ani**.
+    :::
+- id: misionari
+  titlu: "Misionarii și Las Casas"
+  toc: Misionarii
+  md: |
+    Majoritatea localnicilor au fost convertiți la **catolicism**. **Biserica** s-a implicat în îmbunătățirea condițiilor lor de viață: **călugării** și **preoții misionari** i-au învățat cum să cultive mai bine pământul și au construit **școli**, **spitale** și **biserici**.
+
+    **Bartolomé de Las Casas** (1484–1566), un preot spaniol, a apărat drepturile amerindienilor. El scria că spaniolii au distrus regate întregi: în 40 de ani, au murit milioane de oameni din cauza **războaielor**, a **epidemiilor** și a **exploatării**, iar motivul cuceritorilor a fost **dorința de aur** și **setea de îmbogățire**.
+
+    :::curios Ce știu istoricii azi: de ce au murit atât de mulți
+    Cifra lui Las Casas (12 milioane) e discutată de istorici. Sigur e că populația amerindienilor a scăzut dramatic, iar cea mai mare parte a pierderilor a venit din **boli aduse din Europa**, ca variola și pojarul, la care localnicii nu aveau imunitate. Războaiele și munca forțată au făcut lucrurile și mai grave.
+    :::
+
+    :::test
+    **Notezi:** cauzele dispariției amerindienilor: **războaie**, **epidemii**, **exploatare**; motivul cuceritorilor: **aurul**; civilizațiile precolumbiene aveau state organizate, legi, orașe și meșteri iscusiți.
+    ---
+    **Ce știu istoricii azi:** manualul pune două texte față în față: Las Casas acuză cuceritorii, iar alt text apără civilizațiile amerindiene și arată că aveau **legi**, **religie** și **meșteșuguri** (arhitectură, pictură, țesut). Ca istoric, citești fiecare sursă întrebând: cine a scris-o și de ce?
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Aztecii**, **mayașii** și **incașii** erau civilizații **agrare**, cu orașe mari: **Tenochtitlan** (aztecii) și **Machu Picchu** (incașii)."
+- "**Hernán Cortés** i-a cucerit pe **azteci** (1521), **Francisco Pizarro** pe **incași** (1532–1533): **conchistadori**."
+- "Cei cuceriți au fost supuși la **muncă forțată**, alături de **sclavii** africani, pe plantații și în mine."
+- "Localnicii au fost convertiți la **catolicism**; **misionarii** au construit școli, spitale, biserici."
+- "**Bartolomé de Las Casas** a apărat amerindienii; dispariția lor: **războaie**, **epidemii**, **exploatare**."
+greseli:
+- ["Aztecii au fost cuceriți de Pizarro.", "Aztecii au fost cuceriți de Cortés; Pizarro i-a cucerit pe incași."]
+- ["Machu Picchu e un oraș aztec.", "Machu Picchu e un oraș incaș, în Anzi."]
+- ["Misionarii au venit doar ca să construiască spitale.", "Misionarii au răspândit catolicismul și au construit școli, spitale, biserici."]
+glosar:
+- [amerindieni, "populațiile băștinașe din America, dinainte de sosirea europenilor"]
+- [conchistador, "cuceritor spaniol al Americii"]
+- [misionar, "persoană trimisă să răspândească religia în alte țări"]
+- [muncă forțată, "muncă impusă oamenilor fără voia lor, în condiții grele"]
+- [Tenochtitlan, "capitala aztecă, construită pe o insulă dintr-un lac"]
+- [Machu Picchu, "oraș incaș ridicat pe un vârf de munte"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 1, studiul de caz „Lumea Nouă: cunoaștere, misionarism și exploatare”."
+- "[Aztec Empire](https://en.wikipedia.org/wiki/Aztec_Empire) (Wikipedia): Tenochtitlan, căderea din 1521."
+- "[Spanish conquest of the Inca Empire](https://en.wikipedia.org/wiki/Spanish_conquest_of_the_Inca_Empire) (Wikipedia): 1532–1533."
+- "[Bartolomé de las Casas](https://en.wikipedia.org/wiki/Bartolom%C3%A9_de_las_Casas) (Wikipedia): 1484–1566."
+- "[Population history of Indigenous peoples of the Americas](https://en.wikipedia.org/wiki/Population_history_of_Indigenous_peoples_of_the_Americas) (Wikipedia): rolul bolilor în scăderea populației."
+linkuri_subsol:
+- [marile-descoperiri.html, "Lecția anterioară: Marile descoperiri"]
+- [recapitulare-u1-6.html, "Lecția următoare: Recapitulare"]
+intrebari:
+- {id: "h61c-m1", at: "civilizatii", sec: "civilizatii", t: "mcq", q: "Care civilizație a construit Machu Picchu?", o: ["aztecii", "incașii", "mayașii"], a: 1, e: "Machu Picchu e oraș incaș, în Anzi.", g: {0: "Aztecii aveau capitala la Tenochtitlan, pe un lac din Mexic."}}
+- {id: "h61c-m2", at: cucerire, sec: cucerire, t: tf, q: "Hernán Cortés i-a cucerit pe azteci.", a: true, e: "Tenochtitlan a căzut în 1521."}
+- {id: "h61c-m3", at: "misionari", sec: "misionari", t: "mcq", q: "Ce construiau misionarii pentru localnici?", o: ["școli, spitale și biserici", "fabrici și căi ferate", "palate pentru conchistadori"], a: 0, e: "Au construit școli, spitale și biserici și i-au învățat să cultive mai bine pământul.", g: {1: "Fabricile și căile ferate apar abia în revoluția industrială."}}
+- {id: "h61c-m4", at: civilizatii, sec: civilizatii, t: tf, q: "Amerindienii erau civilizații agrare, cu orașe mari.", a: true, e: "Aveau orașe cu temple și palate, terase și canale."}
+- {id: "h61c-1", at: final, sec: civilizatii, t: match, q: "Potrivește civilizația cu locul ei.", pairs: [["aztecii", "Tenochtitlan, pe un lac"], ["incașii", "Machu Picchu, în Anzi"], ["mayașii", "sudul Mexicului și America Centrală"], ["conchistadorii", "cuceritori spanioli"]], e: "Fiecare civilizație e legată de locul ei."}
+- {id: "h61c-2", at: "final", sec: "cucerire", t: "mcq", q: "Cine i-a cucerit pe incași?", o: ["Hernán Cortés", "Fernando Magellan", "Bartolomeu Diaz", "Francisco Pizarro"], a: 3, e: "Pizarro i-a cucerit pe incași, în 1532–1533; Cortés i-a cucerit pe azteci.", g: {0: "Cortés i-a cucerit pe azteci, nu pe incași."}}
+- {id: "h61c-3", at: "final", sec: "cucerire", t: "mcq", q: "Unde au fost puși să muncească cei care au scăpat cu viață?", o: ["la curtea regelui Spaniei, ca servitori", "în școli conduse de misionari, ca elevi", "pe plantații și în minele de aur și argint"], a: 2, e: "Au fost introduși într-un sistem de muncă forțată, alături de sclavii africani.", g: {1: "Misionarii au construit școli, dar munca forțată era pe plantații și în mine."}}
+- {id: "h61c-4", at: final, sec: misionari, t: fill, q: "Preotul spaniol ___ a apărat drepturile amerindienilor, iar localnicii au fost convertiți la ___.", a: ["Bartolomé de Las Casas", "catolicism"], o: ["Bartolomé de Las Casas", "catolicism", "Hernán Cortés", "islam"], e: "Bartolomé de Las Casas; catolicism."}
+- {id: "h61c-5", at: final, sec: misionari, t: tf, q: "Un motiv pentru care conchistadorii au ucis atâția oameni a fost dorința de aur.", a: true, e: "Așa scrie Las Casas: dorința nepotolită de aur și setea de îmbogățire."}
+- {id: "h61c-6", at: final, sec: cucerire, t: num, q: "Tenochtitlan a căzut în 1521, iar cucerirea incașilor s-a încheiat în 1533. Câți ani au trecut?", a: 12, e: "1533 − 1521 = 12 ani.", g: {13: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3054: "Ai adunat anii în loc să scazi."}}
+- {id: "h61c-7", at: final, sec: misionari, t: tf, q: "Dispariția amerindienilor a avut o singură cauză: epidemiile.", a: false, e: "Fals: au contat războaiele, epidemiile și exploatarea.", g: "Textul lui Las Casas numește trei cauze, nu una."}
+- {id: "h61c-8", at: "final", sec: "civilizatii", t: "mcq", q: "La aztecii din Mexic, în ce se măsura valoarea unui schimb?", o: ["în boabe de cacao", "în bucăți de argint", "în vite și cai"], a: 0, e: "Aztecii raportau produsul la numărul boabelor de cacao.", g: {2: "Caii au ajuns în America abia cu spaniolii."}}

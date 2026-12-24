@@ -1,0 +1,134 @@
+slug: recapitulare-u1-6
+titlu: "Recapitulare: Călători și călătorii – Europa și Lumea Nouă"
+eticheta: "Istorie · Unitatea 1 · Recapitulare"
+intrebare: "Ce leagă o busolă, o caravelă, o piramidă și un tratat care a împărțit un ocean?"
+intro: "Treci repede prin toată unitatea: călătorii medievali, marile descoperiri și întâlnirea cu Lumea Nouă. La final poți încerca testele cu notă."
+durata: cam 20 de minute
+descriere: "Recapitulare pentru clasa a VI-a, Călători și călătorii: călătorii medievale, instrumentele de navigație, marile descoperiri geografice, Tordesillas, amerindienii și conchistadorii, cu date, personalități și jocuri."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O axă a timpului cu patru puncte: o busolă, o corabie, o piramidă în trepte și un tratat">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30 220 H370"/>
+  <circle cx="80" cy="220" r="8" fill="#fff"/><circle cx="160" cy="220" r="8" fill="#fff"/><circle cx="240" cy="220" r="8" fill="#fff"/><circle cx="320" cy="220" r="8" fill="#fff"/>
+  <circle cx="80" cy="155" r="28" fill="rgba(255,255,255,.14)"/><path d="M80 135 L88 155 L80 175 L72 155 Z" fill="rgba(255,255,255,.3)"/>
+  <path d="M130 185 H190 L178 200 H142 Z"/><path d="M160 185 V140 M160 145 Q185 160 160 180 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M215 190 H265 V175 H255 V160 H245 V145 H235 V160 H225 V175 H215 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M297 135 H343 V185 H297 Z" fill="rgba(255,255,255,.14)"/><path d="M305 150 H335 M305 162 H335 M305 174 H325"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste evenimente s-a petrecut cel mai devreme?"
+  variante: "a) Columb ajunge în Bahamas · b) Marco Polo pornește spre China · c) Magellan pornește în jurul lumii"
+  raspuns: |
+    **b) Marco Polo pornește spre China** (1271). Columb a ajuns în Bahamas în 1492, iar expediția lui Magellan a pornit în 1519.
+laborator_start: "nu"
+sectiuni:
+- id: axa
+  titlu: "Axa timpului"
+  toc: Datele
+  md: |
+    :::cards
+    **~1000** vikingii ajung pe țărmurile Canadei.
+    **1271** Marco Polo pornește spre China.
+    **1488** Diaz, la Capul Bunei Speranțe.
+    **1492** Columb ajunge în Bahamas.
+    **1494** Tratatul de la Tordesillas.
+    **1498** Vasco da Gama, la Calicut.
+    **1500** Cabral descoperă Brazilia.
+    **1519–1522** expediția lui Magellan ocolește Pământul.
+    **1521** Cortés cucerește Tenochtitlanul.
+    **1532–1533** Pizarro cucerește Imperiul Incaș.
+    :::
+
+    :::ordine Pune faptele în ordine cronologică
+    intrebare: Care e ordinea corectă, de la cel mai vechi la cel mai nou?
+    - Marco Polo pornește spre China | Negustor venețian, în slujba lui Kubilai-Han. | 1271
+    - Cristofor Columb ajunge în Bahamas | Crede că a ajuns în India. | 1492
+    - Spania și Portugalia împart Atlanticul | Linia de la Tordesillas. | 1494
+    - Cortés cucerește capitala azteacă | Cade Tenochtitlan. | 1521
+    - Pizarro încheie cucerirea incașilor | Peru intră sub stăpânire spaniolă. | 1533
+    :::
+
+    :::rezolvat Exemplu rezolvat: secolul unui eveniment
+    **Cerința:** Scrie secolul în care a ajuns Columb în Bahamas (1492).
+    - Anii 1401–1500 formează secolul al XV-lea.
+    - 1492 se află între aceștia.
+    - Răspuns: **secolul al XV-lea**.
+    :::
+
+    :::randul Rândul tău: secolul lui Cabral
+    În ce secol a descoperit Cabral Brazilia (1500)? Răspunde cu numărul secolului în cifre romane.
+    raspuns: XV / 15 / secolul al XV-lea
+    indiciu: Anul 1500 încheie secolul, nu începe unul nou.
+    rezolvare: Anii 1401–1500 formează **secolul al XV-lea**; 1500 e ultimul an al lui.
+    :::
+- id: oameni
+  titlu: "Personalități"
+  toc: Personalitățile
+  md: |
+    :::cards
+    **Călători medievali** vikingii, Marco Polo, Ibn Battuta.
+    **Portughezi** Henric Navigatorul, Diaz, Vasco da Gama, Cabral.
+    **Spanioli** Columb, Magellan, Cortés, Pizarro.
+    **Alții** Cabot și Drake (Anglia), Cartier (Franța), Vespucci, Las Casas.
+    :::
+
+    :::sortare Cine a făcut ce?
+    cutii: A ajuns în India | A descoperit continente sau teritorii noi | A cucerit un imperiu
+    runda: 10
+    - Vasco da Gama | 1 | A ajuns la Calicut, în 1498.
+    - Marco Polo | 1 | Prin cale terestră, a ajuns în China, la Kubilai-Han.
+    - Cristofor Columb | 2 | A ajuns în Bahamas, în 1492.
+    - Pedro Cabral | 2 | A descoperit Brazilia, în 1500.
+    - Jacques Cartier | 2 | A explorat Canada și fluviul Sfântul Laurențiu.
+    - Hernán Cortés | 3 | A cucerit Imperiul Aztec.
+    - Francisco Pizarro | 3 | A cucerit Imperiul Incaș.
+    :::
+- id: idei
+  titlu: "Cauze, consecințe, noțiuni"
+  toc: Noțiunile
+  md: |
+    **Cauze:** nevoia de mirodenii, de metale prețioase și de mărfuri de lux din Orient; monopolul arab și italian; blocarea drumurilor de către otomani. **Mijloace:** busola, astrolabul, portulanul, caravela.
+
+    **Consecințe:** colonii, Tratatul de la Tordesillas (1494), mutarea comerțului în Atlantic, aur, argint, sclavi, plante noi (porumb, cartof, tomate, tutun), convertirea localnicilor, munca forțată, scăderea populației amerindiene.
+
+    :::test
+    **Cum arată testul:** de obicei ți se cere să **citești o hartă** a expedițiilor, să alegi răspunsul corect, să **ordonezi cronologic** trei evenimente, să **asociezi** navigatorul cu descoperirea, să scrii **două cauze și două consecințe** și un text de 100–150 de cuvinte cu termeni dați (introducere, cuprins, încheiere).
+    ---
+    **Încearcă:** după recapitulare, fă testele cu notă din această unitate.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "**Călători medievali**: **vikingii** (~1000), **Marco Polo** (1271), **Ibn Battuta**; instrumente: **busola**, **astrolabul**, **portulanul**."
+- "**Cauze** ale descoperirilor: **mirodenii**, metale prețioase, **monopol** arab și italian, **otomanii** blochează drumurile."
+- "**Portughezii**: **Diaz** (1488), **Vasco da Gama** (1498, India), **Cabral** (1500, Brazilia); **spaniolii**: **Columb** (1492), **Magellan** (1519–1522)."
+- "**Tordesillas** (1494) împarte Atlanticul; consecințe: **colonii**, comerț pe **Atlantic**, **sclavi**, plante noi."
+- "**Cortés** i-a cucerit pe **azteci** (1521), **Pizarro** pe **incași**; amerindienii au fost supuși la **muncă forțată**."
+greseli:
+- ["Columb a ajuns în India, la Calicut.", "Columb a ajuns în Bahamas; la Calicut a ajuns Vasco da Gama."]
+- ["Pizarro i-a cucerit pe azteci.", "Cortés i-a cucerit pe azteci; Pizarro, pe incași."]
+- ["Marile descoperiri au început în secolul al XIII-lea, cu Columb.", "Columb a ajuns în Bahamas în 1492, în secolul al XV-lea; Marco Polo a pornit în 1271."]
+glosar:
+- [colonie, "teritoriu cucerit, dependent politic și economic de țara-mamă"]
+- [conchistador, "cuceritor spaniol al Americii"]
+- [amerindieni, "populațiile băștinașe din America, dinainte de sosirea europenilor"]
+- [monopol, "dreptul de a vinde sau de a cumpăra singur o marfă"]
+- [Tratatul de la Tordesillas, "tratat din 1494 care a împărțit Atlanticul între Spania și Portugalia"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 1, „Recapitulare” și „Evaluare”."
+- "Lecțiile din această unitate (cu sursele lor): Călătoriile în Evul Mediu, Marile descoperiri, Lumea Nouă."
+linkuri_subsol:
+- [lumea-noua.html, "Lecția anterioară: Lumea Nouă"]
+- [teste-u1.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "h61z-m1", at: "axa", sec: "axa", t: "mcq", q: "În ce an a ajuns Columb în Bahamas?", o: ["1271", "1498", "1492"], a: 2, e: "În 1492.", g: {0: "1271 e anul în care a pornit Marco Polo spre China.", 1: "1498 e anul în care Vasco da Gama a ajuns la Calicut."}}
+- {id: "h61z-m2", at: oameni, sec: oameni, t: tf, q: "Pizarro a cucerit Imperiul Incaș.", a: true, e: "În 1532–1533."}
+- {id: "h61z-m3", at: "idei", sec: "idei", t: "mcq", q: "Ce a hotărât Tratatul de la Tordesillas?", o: ["împărțirea Atlanticului între Spania și Portugalia", "interzicerea comerțului cu sclavi în colonii", "cucerirea Constantinopolului de către otomani"], a: 0, e: "Portugalia primea partea de est, Spania pe cea de vest.", g: {2: "Constantinopolul a fost cucerit de otomani, nu prin Tordesillas."}}
+- {id: "h61z-1", at: final, sec: axa, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1271", "Marco Polo pornește spre China"], ["1488", "Diaz, la Capul Bunei Speranțe"], ["1494", "Tratatul de la Tordesillas"], ["1521", "cade Tenochtitlan"]], e: "Patru date-cheie ale unității."}
+- {id: "h61z-2", at: final, sec: oameni, t: match, q: "Potrivește personalitatea cu fapta ei.", pairs: [["Vasco da Gama", "a ajuns la Calicut, în India"], ["Pedro Cabral", "a descoperit Brazilia"], ["Fernando Magellan", "expediția care a ocolit Pământul"], ["Francis Drake", "a doua călătorie în jurul lumii"]], e: "Fiecare personalitate e legată de fapta ei."}
+- {id: "h61z-3", at: "final", sec: "idei", t: "mcq", q: "Care dintre acestea NU a fost o cauză a marilor descoperiri?", o: ["cererea de mirodenii din Orient", "monopolul negustorilor arabi și italieni", "blocarea drumurilor de către otomani", "invenția motorului cu abur"], a: 3, e: "Motorul cu abur e din secolul al XVIII-lea, mult după marile descoperiri.", g: {0: "Mirodeniile erau una dintre cauzele principale."}}
+- {id: "h61z-4", at: final, sec: idei, t: fill, q: "Comerțul s-a mutat în Oceanul ___, iar din America au ajuns în Europa porumbul și ___.", a: ["Atlantic", "cartoful"], o: ["Atlantic", "cartoful", "Pacific", "orezul"], e: "Atlantic; cartoful."}
+- {id: "h61z-5", at: final, sec: axa, t: tf, q: "Marile descoperiri au început înainte de 1271.", a: false, e: "Fals: Marco Polo a pornit în 1271, iar marile descoperiri au început în secolul al XV-lea.", g: "Gândește-te la secolul în care au trăit Henric Navigatorul, Diaz și Columb."}
+- {id: "h61z-6", at: final, sec: axa, t: num, q: "Între ajungerea lui Columb în Bahamas (1492) și începutul expediției lui Magellan (1519), câți ani au trecut?", a: 27, e: "1519 − 1492 = 27 de ani.", g: {28: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 3011: "Ai adunat anii în loc să scazi."}}
+- {id: "h61z-7", at: "final", sec: "idei", t: "mcq", q: "Care e o consecință a marilor descoperiri?", o: ["apariția coloniilor", "blocarea drumurilor spre Orient", "pelerinajul la Mecca", "folosirea busolei în deșert"], a: 0, e: "Teritoriile descoperite au devenit colonii.", g: {1: "Blocarea drumurilor de către otomani a fost o cauză, nu o consecință."}}

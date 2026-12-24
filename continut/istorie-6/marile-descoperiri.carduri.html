@@ -1,0 +1,32 @@
+<style>#lab-carduri .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carduri .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carduri .chip span{font-size:14px;color:var(--mute)}#lab-carduri.joc .hj{visibility:hidden}#lab-carduri .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carduri .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carduri">
+<h3>Laborator: navigatori și descoperiri</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe"><button type="button" class="chip" data-k="hn"><b>Henric Navigatorul</b><span class="hj">caravele</span></button><button type="button" class="chip" data-k="di"><b>Diaz</b><span class="hj">1488</span></button><button type="button" class="chip" data-k="vg"><b>Vasco da Gama</b><span class="hj">Calicut</span></button><button type="button" class="chip" data-k="cb"><b>Cabral</b><span class="hj">Brazilia</span></button><button type="button" class="chip" data-k="co"><b>Columb</b><span class="hj">1492</span></button><button type="button" class="chip" data-k="ve"><b>Vespucci</b><span class="hj">America</span></button><button type="button" class="chip" data-k="ma"><b>Magellan</b><span class="hj">strâmtoare</span></button><button type="button" class="chip" data-k="ct"><b>Cartier</b><span class="hj">Canada</span></button><button type="button" class="chip" data-k="dr"><b>Drake</b><span class="hj">a 2-a ocolire</span></button><button type="button" class="chip" data-k="to"><b>Tordesillas</b><span class="hj">1494</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din lecție.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carduri'), out = lab.querySelector('.out'), INFO = {"hn": ["Henric Navigatorul", "Prinț portughez; a sprijinit expedițiile pe coasta Africii și caravelele."], "di": ["Diaz", "În 1488 a trecut de Capul Bunei Speranțe, cel mai sudic punct al Africii."], "vg": ["Vasco da Gama", "În 1498 a trecut din Atlantic în Oceanul Indian și a ajuns la Calicut, în India."], "cb": ["Cabral", "În 1500, plecat spre India, a navigat spre vest și a descoperit Brazilia."], "co": ["Columb", "În 1492, în slujba Spaniei, a ajuns în Bahamas; credea că e în India."], "ve": ["Vespucci", "A înțeles că e o lume nouă, care a primit numele lui: America."], "ma": ["Magellan", "Expediția lui (1519–1522) a făcut prima călătorie în jurul lumii; strâmtoarea îi poartă numele."], "ct": ["Cartier", "Francez; trei călătorii în Canada și descoperirea fluviului Sfântul Laurențiu."], "dr": ["Drake", "Englez; a făcut a doua călătorie în jurul lumii."], "to": ["Tordesillas", "Tratat din 1494: Atlanticul împărțit între Portugalia (est) și Spania (vest)."]}, Q0 = [{"p": "Atinge navigatorul care a trecut de <b>Capul Bunei Speranțe</b>.", "k": ["di"], "e": "Bartolomeu Diaz, în 1488."}, {"p": "Atinge navigatorul care a ajuns la <b>Calicut</b>.", "k": ["vg"], "e": "Vasco da Gama."}, {"p": "Atinge cel care a descoperit <b>Brazilia</b>.", "k": ["cb"], "e": "Pedro Cabral."}, {"p": "Atinge navigatorul care a ajuns în <b>Bahamas</b>, în 1492.", "k": ["co"], "e": "Cristofor Columb."}, {"p": "Atinge numele din care vine <b>America</b>.", "k": ["ve"], "e": "Amerigo Vespucci."}, {"p": "Atinge tratatul care a <b>împărțit Atlanticul</b>.", "k": ["to"], "e": "Tordesillas, 1494."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

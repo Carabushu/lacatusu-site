@@ -1,0 +1,176 @@
+slug: calatorii-evul-mediu
+titlu: "Călătoriile și percepția spațiului în Evul Mediu"
+eticheta: "Istorie · Unitatea 1 · Lecția 1 din 3"
+intrebare: "Cum își găseau drumul pe mare oamenii care nu aveau nici hărți pe telefon, nici GPS?"
+intro: "Afli de ce porneau oamenii la drum în Evul Mediu, cine au fost marii călători ai epocii și ce instrumente și corăbii îi ajutau să nu se rătăcească."
+durata: cam 25 de minute
+descriere: "Călătoriile în Evul Mediu pe înțelesul clasei a VI-a: motive politice, economice și religioase, vikingii, Marco Polo, Ibn Battuta, busola, astrolabul, portulanul și caravela."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O corabie cu pânze pe valuri, deasupra ei o busolă">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="300" cy="75" r="42" fill="rgba(255,255,255,.14)"/>
+  <path d="M300 40 L312 75 L300 110 L288 75 Z" fill="rgba(255,255,255,.3)"/>
+  <path d="M60 220 H300 L270 255 H95 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M180 220 V70"/>
+  <path d="M180 80 Q240 120 180 190 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M175 95 Q130 130 175 185 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M30 275 Q60 262 90 275 T150 275 T210 275 T270 275 T330 275 T390 275"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Cine a scris Cartea Minunilor, după ce a ajuns în China?"
+  variante: "a) Ibn Battuta · b) Marco Polo · c) Henric Navigatorul"
+  raspuns: |
+    **b) Marco Polo.** Negustorul venețian a pornit spre China în 1271 și a povestit drumul în Cartea Minunilor. Ibn Battuta a călătorit și el până în China, dar era din Maroc, iar Henric Navigatorul a trimis alții pe mare, fără să plece el.
+laborator_start: "nu"
+sectiuni:
+- id: motive
+  titlu: "De ce porneau oamenii la drum"
+  toc: Motivele
+  md: |
+    Oamenii au călătorit dintotdeauna, pe apă și pe uscat, în căutare de pământuri fertile și pentru comerț. Curând, curiozitatea și dorința de cunoaștere i-au împins dincolo de linia orizontului. **Fenicienii** au explorat Mediterana, **grecii** au întemeiat colonii până la Marea Neagră, **romanii** au cucerit Europa Occidentală și Dacia, iar **chinezii** au ajuns de la Câmpia Chinei de Est până în Asia Centrală, India și Indochina.
+
+    În **Evul Mediu**, călătoria era o necesitate din trei motive:
+
+    :::cards
+    **Politic** suveranii călătoresc ca să-și organizeze și să-și apere teritoriile.
+    **Economic** Europa are nevoie de relații comerciale cu Orientul Îndepărtat, ale cărui produse sunt tot mai căutate.
+    **Religios** pelerinajul și acțiunile misionare sunt o obligație morală, atât pentru creștini, cât și pentru musulmani.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce fel de motiv?
+    **Cerința:** Un credincios din Maroc pornește spre Mecca. Ce fel de motiv are?
+    - Mecca e un loc sfânt pentru musulmani.
+    - Drumul spre un loc sfânt, făcut din credință, se numește **pelerinaj**.
+    - Răspuns: motivul este **religios**.
+    :::
+
+    :::randul Rândul tău: motivul negustorului
+    Un negustor italian pornește spre Orient ca să cumpere mirodenii și mătase. Ce fel de motiv are: politic, economic sau religios? Scrie un singur cuvânt.
+    raspuns: economic
+    indiciu: Gândește-te la ce urmărește el: bani, credință sau putere?
+    rezolvare: Negustorul urmărește profitul din comerțul cu produse orientale: motiv **economic**.
+    :::
+
+    :::sortare Ce fel de motiv?
+    cutii: Politic | Economic | Religios
+    - un rege își inspectează granițele | 1 | Suveranii călătoresc ca să-și apere teritoriile.
+    - un negustor caută piper și mătase | 2 | Produsele Orientului erau tot mai căutate.
+    - un pelerin pornește spre Mecca | 3 | Pelerinajul e o obligație religioasă.
+    - un călugăr merge să-i convertească pe localnici | 3 | Misionarii răspândesc credința.
+    - un conducător își organizează noul teritoriu | 1 | Organizarea teritoriului e un motiv politic.
+    - genovezii vând blănuri aduse din Răsărit | 2 | Comerțul cu mărfuri din Răsărit îmbogățea orașele italiene.
+    :::
+- id: exploratori
+  titlu: "Marii călători ai Evului Mediu"
+  toc: Călătorii
+  md: |
+    Până târziu, cunoștințele geografice ale oamenilor s-au limitat la **Europa**, **Nordul Africii** și **Asia**. Unii au mers mai departe:
+
+    :::cards
+    **Vikingii** navigatori nordici; în jurul anului **1000** au explorat coastele **Islandei** și **Groenlandei** și au ajuns pe țărmurile **Canadei**. Prima traversare a Atlanticului cunoscută în istorie.
+    **Marco Polo** negustor venețian; pleacă în **1271** spre **China**, trecând prin India, Persia, Afganistan și Deșertul Gobi. Intră în slujba lui **Kubilai-Han**; își povestește drumul în **Cartea Minunilor**.
+    **Ibn Battuta** musulman din **Maroc**; în prima jumătate a secolului al XIV-lea pornește în pelerinaj la **Mecca** și ajunge să călătorească aproape trei decenii, din China până în Peninsula Iberică. A fost omul care a călătorit cel mai mult în vremea lui.
+    :::
+
+    Povestea lui Marco Polo a fost pentru europeni un șoc și o provocare. Au aflat că modul lor de viață nu era singurul și că în Orient existau comori care ajungeau la ei doar scump, prin negustorii arabi. Așa începe, de fapt, epoca descoperirilor geografice a Europei, mereu cu același țel: o cale pe mare spre Orientul Îndepărtat.
+
+    :::curios Pentru curioși: vikingii în Canada
+    Arheologii au găsit la L’Anse aux Meadows, în Newfoundland (Canada), urmele unei așezări vikinge de acum aproape o mie de ani. Lemnul tăiat cu unelte de metal a fost datat cu precizie în anul **1021**. Așezarea n-a ținut mult: vikingii au plecat și au lăsat în urmă doar clădirile.
+    :::
+
+    :::test
+    **Notezi:** vikingii (~**1000**, Groenlanda și Canada); **Marco Polo** (**1271**, China, Cartea Minunilor); **Ibn Battuta** (Maroc, Mecca, aproape 30 de ani de drumuri).
+    ---
+    **Ce știu istoricii azi:** vikingii au ajuns în Canada cu aproape 500 de ani înainte de Columb, dar legăturile lor n-au schimbat lumea. Europenii au aflat despre China abia din povestirile lui Marco Polo.
+    :::
+- id: instrumente
+  titlu: "Cum se orientau: busola, astrolabul, portulanul"
+  toc: Instrumentele
+  md: |
+    Ca să nu se rătăcească, oamenii aveau nevoie de cunoștințe geografice și de instrumente cu care să se orienteze în timp și în spațiu:
+
+    :::cards
+    **Busola** o bucată de metal magnetizat care, suspendată liber, arată mereu spre **nord**. Chinezii o foloseau în deșert; a fost preluată de negustorii arabi și apoi de cei europeni.
+    **Astrolabul** instrument de origine **greacă**, folosit și de arabi; măsoară poziția stelelor și **înălțimea** lor deasupra orizontului.
+    **Portulanul** **hartă a țărmurilor**, folosită la navigație în secolele XIII–XVI, cu informații despre porturi și regiuni.
+    :::
+
+    Pe lângă instrumente, contau ideile. În secolul al XV-lea, concepția geografului grec **Ptolemeu** despre forma **sferică** a Pământului revine în atenție prin învățați ca **Paolo Toscanelli**. Dorința de cunoaștere și interesele comerciale i-au făcut pe regii puternici ai Europei să finanțeze explorările. Navigatorii mergeau la început prin **cabotaj**, adică de-a lungul țărmurilor, fiindcă acolo aveau portulanele.
+
+    :::rezolvat Exemplu rezolvat: alege instrumentul
+    **Cerința:** Un căpitan vrea să afle înălțimea unei stele deasupra orizontului. Ce instrument folosește?
+    - Busola arată doar nordul, nu măsoară stelele.
+    - Portulanul e o hartă a țărmurilor.
+    - Astrolabul măsoară poziția stelelor și înălțimea lor deasupra orizontului.
+    - Răspuns: **astrolabul**.
+    :::
+
+    :::test
+    **Notezi:** busola (nord), astrolabul (stele, înălțime), portulanul (hartă a țărmurilor); **cabotaj** = navigație de-a lungul țărmului; Ptolemeu: Pământul e **sferic**.
+    ---
+    **Ce știu istoricii azi:** învățații știau că Pământul e rotund încă din Grecia antică, de pildă de la Aristotel. Ptolemeu a contat mai ales prin cartea lui de geografie, tradusă în latină în anul 1406, de unde harta lumii a revenit în Europa.
+    :::
+- id: mijloace
+  titlu: "Cu ce călătoreau"
+  toc: Mijloacele
+  md: |
+    Pe **uscat** se mergea cu căruțe trase de animale de povară sau cu **caravane**: grupuri de oameni și de animale (de obicei cămile), care străbăteau împreună un teritoriu. Călătoreau în grup ca să-și apere viața și mărfurile.
+
+    Pe **mare**, în secolele XV–XVI apare **caravela**, nava marilor descoperiri. Avea catarge cu **pânze mobile**, care foloseau forța vântului, era mică și ușor de manevrat, bună pentru drumuri lungi.
+
+    :::rezolvat Exemplu rezolvat: de ce în grup?
+    **Cerința:** De ce călătoreau negustorii pe uscat în caravane, nu singuri?
+    - Drumurile erau lungi și periculoase.
+    - În grup se puteau apăra mai bine de tâlhari.
+    - Răspuns: ca să-și poată apăra **viața** și **mărfurile**.
+    :::
+
+    :::randul Rândul tău: câți ani între doi călători
+    Marco Polo a pornit spre China în 1271. Cristofor Columb a ajuns în Bahamas în 1492. Câți ani au trecut între cele două evenimente?
+    raspuns: 221 | ani
+    indiciu: Scazi anul mai mic din cel mai mare.
+    rezolvare: 1492 − 1271 = **221 de ani**.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "Motivele călătoriilor medievale: **politic**, **economic**, **religios** (**pelerinaj**, misiuni)."
+- "Marii călători: **vikingii** (~1000, Groenlanda și Canada), **Marco Polo** (1271, China, **Cartea Minunilor**), **Ibn Battuta** (Maroc, **Mecca**)."
+- "Instrumente de orientare: **busola** (nord), **astrolabul** (înălțimea stelelor), **portulanul** (hartă a țărmurilor)."
+- "În secolul al XV-lea revine ideea lui **Ptolemeu**: Pământul e **sferic**; navigatorii mergeau întâi prin **cabotaj**."
+- "Pe uscat: **caravane**; pe mare: **caravela**, cu pânze mobile, nava marilor descoperiri."
+greseli:
+- ["Busola a fost inventată de europeni.", "Chinezii au folosit întâi busola; ea a trecut apoi la arabi și la europeni."]
+- ["Marco Polo a scris Cartea Minunilor despre drumul lui în Africa.", "Marco Polo a descris drumul în China și în Orient."]
+- ["Astrolabul arată nordul.", "Nordul îl arată busola; astrolabul măsoară poziția stelelor."]
+glosar:
+- [pelerinaj, "călătorie făcută din credință la un loc sfânt"]
+- [misionar, "persoană trimisă să răspândească o religie în alte țări"]
+- [busolă, "instrument cu ac magnetizat care arată nordul"]
+- [astrolab, "instrument care măsoară poziția și înălțimea stelelor"]
+- [portulan, "hartă a țărmurilor, folosită în navigație"]
+- [cabotaj, "navigație de-a lungul țărmurilor"]
+- [caravană, "grup de oameni și animale de povară care călătoresc împreună"]
+- [caravelă, "navă mică, cu pânze mobile, a marilor descoperiri"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 1, lecția „Călătoriile și percepția spațiului în Evul Mediu”."
+- "[Marco Polo](https://en.wikipedia.org/wiki/Marco_Polo) (Wikipedia): călătoria din 1271."
+- "[Ibn Battuta](https://en.wikipedia.org/wiki/Ibn_Battuta) (Wikipedia): pelerinajul la Mecca și călătoriile de aproape trei decenii."
+- "[L’Anse aux Meadows](https://en.wikipedia.org/wiki/L%27Anse_aux_Meadows) (Wikipedia): așezarea vikingă din Newfoundland, datată în 1021."
+- "[Geography (Ptolemy)](https://en.wikipedia.org/wiki/Geography_(Ptolemy)) (Wikipedia): traducerea în latină din 1406."
+linkuri_subsol:
+- [marile-descoperiri.html, "Lecția următoare: Marile descoperiri geografice"]
+intrebari:
+- {id: "h61a-m1", at: "motive", sec: "motive", t: "mcq", q: "Ce fel de motiv are un pelerinaj la un loc sfânt?", o: ["politic", "economic", "religios"], a: 2, e: "Pelerinajul e o obligație morală religioasă, pentru creștini și pentru musulmani.", g: {1: "Motivul economic ține de comerț și de profit, nu de credință."}}
+- {id: "h61a-m2", at: exploratori, sec: exploratori, t: tf, q: "Marco Polo și-a povestit călătoria în Cartea Minunilor.", a: true, e: "A fost negustorul venețian care a ajuns în China, în 1271."}
+- {id: "h61a-m3", at: "instrumente", sec: "instrumente", t: "mcq", q: "Ce instrument arată mereu spre nord?", o: ["busola", "astrolabul, cu care se măsoară stelele", "portulanul, harta țărmurilor"], a: 0, e: "Acul magnetizat al busolei se orientează spre nord.", g: {1: "Astrolabul măsoară înălțimea stelelor, nu arată nordul."}}
+- {id: "h61a-m4", at: mijloace, sec: mijloace, t: tf, q: "Negustorii călătoreau pe uscat în caravane ca să se apere împreună.", a: true, e: "Drumurile erau periculoase, iar în grup își puteau apăra viața și mărfurile."}
+- {id: "h61a-1", at: final, sec: exploratori, t: match, q: "Potrivește călătorul cu drumul lui.", pairs: [["vikingii", "Groenlanda și coastele Canadei"], ["Marco Polo", "China, în slujba lui Kubilai-Han"], ["Ibn Battuta", "pelerinaj la Mecca, apoi aproape trei decenii de drum"], ["Ptolemeu", "geograf grec, despre forma sferică a Pământului"]], e: "Fiecare călător e legat de drumul sau de ideea lui."}
+- {id: "h61a-2", at: "final", sec: "instrumente", t: "mcq", q: "Ce instrument măsoară înălțimea stelelor deasupra orizontului?", o: ["portulanul", "astrolabul", "busola", "caravela"], a: 1, e: "Astrolabul măsoară poziția stelelor și înălțimea lor.", g: {2: "Busola arată doar nordul, nu măsoară stelele.", 3: "Caravela e o navă, nu un instrument de măsurat."}}
+- {id: "h61a-3", at: "final", sec: "instrumente", t: "mcq", q: "Ce foloseau navigatorii medievali ca hartă a țărmurilor?", o: ["astrolabul", "caravana", "portulanul", "busola"], a: 2, e: "Portulanul e o hartă a țărmurilor, folosită în navigație în secolele XIII–XVI.", g: {0: "Astrolabul e un instrument de măsurat, nu o hartă."}}
+- {id: "h61a-4", at: final, sec: instrumente, t: fill, q: "Navigația de-a lungul țărmurilor se numește ___, iar în secolul al XV-lea revine ideea lui ___ că Pământul e sferic.", a: ["cabotaj", "Ptolemeu"], o: ["cabotaj", "Ptolemeu", "caravană", "Marco Polo"], e: "Cabotaj; Ptolemeu."}
+- {id: "h61a-5", at: final, sec: exploratori, t: tf, q: "În jurul anului 1000, vikingii au ajuns pe țărmurile Canadei.", a: true, e: "Au explorat coastele Groenlandei și Islandei și au ajuns pe țărmurile Canadei; e prima traversare a Atlanticului cunoscută în istorie."}
+- {id: "h61a-6", at: final, sec: mijloace, t: num, q: "Marco Polo a pornit în 1271, iar Columb a ajuns în Bahamas în 1492. Câți ani au trecut?", a: 221, e: "1492 − 1271 = 221 de ani.", g: {222: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 2763: "Ai adunat anii în loc să scazi."}}
+- {id: "h61a-7", at: "final", sec: "motive", t: "mcq", q: "De ce călătoreau suveranii medievali?", o: ["ca să facă pelerinaje la Mecca", "ca să-și organizeze și să-și apere teritoriile", "ca să cumpere mirodenii din Orient"], a: 1, e: "Era motivul politic: organizarea și apărarea teritoriilor.", g: {2: "Mirodeniile țin de comerț: motivul economic al negustorilor."}}
+- {id: "h61a-8", at: final, sec: mijloace, t: tf, q: "Busola a fost folosită mai întâi de europeni, apoi de chinezi.", a: false, e: "Fals: chinezii au folosit-o întâi, în deșert; apoi a fost preluată de negustorii arabi și de cei europeni.", g: "Ordinea e inversă: busola vine din China spre Europa."}

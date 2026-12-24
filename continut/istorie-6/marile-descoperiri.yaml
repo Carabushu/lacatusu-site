@@ -1,0 +1,180 @@
+slug: marile-descoperiri
+titlu: "Marile descoperiri ale europenilor: drumuri și teritorii; consecințe"
+eticheta: "Istorie · Unitatea 1 · Lecția 2 din 3"
+intrebare: "De ce au început europenii să caute drumuri noi spre Orient, când aveau deja unele?"
+intro: "Urmărești expedițiile portughezilor, spaniolilor, englezilor și francezilor, afli ce au descoperit și cum s-a schimbat lumea după ce Atlanticul a devenit drumul principal al comerțului."
+durata: cam 30 de minute
+descriere: "Marile descoperiri geografice pe înțelesul clasei a VI-a: cauze, Henric Navigatorul, Diaz, Vasco da Gama, Columb, Magellan, Cabot, Cartier, Drake, Tratatul de la Tordesillas și consecințele."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un glob cu o linie punctată care leagă două continente și o caravelă pe valuri">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="130" cy="120" r="85" fill="rgba(255,255,255,.12)"/>
+  <path d="M130 35 V205 M45 120 H215"/>
+  <path d="M60 80 Q130 130 200 85 M70 165 Q130 120 195 160"/>
+  <path d="M70 70 Q150 20 255 105" stroke-dasharray="10 9"/>
+  <path d="M215 255 H345 L322 285 H238 Z" fill="rgba(255,255,255,.16)"/>
+  <path d="M280 255 V190"/>
+  <path d="M280 195 Q325 220 280 250 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M275 205 Q245 225 275 250 Z" fill="rgba(255,255,255,.2)"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Cine a condus prima expediție europeană care a ajuns în India ocolind Africa?"
+  variante: "a) Cristofor Columb · b) Bartolomeu Diaz · c) Vasco da Gama"
+  raspuns: |
+    **c) Vasco da Gama.** A trecut din Oceanul Atlantic în Oceanul Indian și a ajuns la Calicut, în India, în 1498. Diaz a ajuns doar până la capătul Africii, iar Columb a navigat în sens opus, spre vest.
+laborator_start: "nu"
+sectiuni:
+- id: cauze
+  titlu: "De ce porneau pe oceane"
+  toc: Cauzele
+  md: |
+    În a doua jumătate a secolului al XIV-lea, vestul și sudul Europei cunosc o perioadă de dezvoltare: se înmulțesc **manufacturile** (ateliere în care produsele se fac manual), comerțul și activitățile bancare. Piețele cer tot mai multe produse orientale: **metale prețioase**, **mirodenii** și articole de lux.
+
+    **Monopolul** comerțului cu aceste mărfuri aparținea negustorilor **arabi** și **italieni** (genovezi și venețieni). Orașe ca **Genova** se îmbogățeau din mărfurile venite din Răsărit: blănuri, piper, ghimbir, mătase, perle. Apoi **otomanii** au blocat legăturile europenilor cu Orientul. Răspunsul a fost căutarea unor **drumuri comerciale noi** și, la capătul lor, a unor lumi noi.
+
+    :::cards
+    **Cauze** cererea de mărfuri orientale, monopolul arab și italian, blocarea drumurilor de către otomani.
+    **Mijloace** caravela, busola, astrolabul, portulanele, învățații care recunoșteau forma sferică a Pământului.
+    **Cine plătea** statele puternice ale Europei finanțau expedițiile.
+    :::
+
+    :::test
+    **Notezi:** cauza principală: **blocarea drumurilor** spre Orient de către **otomani** și dorința de **mirodenii**, metale prețioase, mărfuri de lux.
+    ---
+    **Ce știu istoricii azi:** otomanii au cucerit Constantinopolul în **1453**, deci în secolul al XV-lea, nu în al XIV-lea. Tot în al XV-lea a trăit **Henric Navigatorul** (1394–1460), iar expedițiile lui pe coasta Africii sunt din această perioadă.
+    :::
+
+    :::rezolvat Exemplu rezolvat: cauză sau consecință?
+    **Cerința:** „Otomanii blochează drumurile spre Orient.” Cauză sau consecință a marilor descoperiri?
+    - Blocarea drumurilor a venit **înainte** de expediții.
+    - Ea i-a făcut pe europeni să caute drumuri noi.
+    - Răspuns: **cauză**.
+    :::
+- id: portughezi
+  titlu: "Portughezii: ocolesc Africa"
+  toc: Portughezii
+  md: |
+    Primii pornesc **portughezii**. Prințul **Henric Navigatorul** a înființat o școală de navigație și a sprijinit proiectarea **caravelelor**, cu care au fost explorate țărmurile de vest ale Africii, numite „Țara Aurului și a Sclavilor”. Portughezii au ajuns la arhipelagul **Azore**.
+
+    :::cards
+    **1488** **Bartolomeu Diaz** trece de **Capul Bunei Speranțe**, cel mai sudic punct al Africii.
+    **1497–1498** **Vasco da Gama** trece din Atlantic în **Oceanul Indian** și ajunge la **Calicut**, în **India**.
+    **1500** **Pedro Alvares Cabral**, plecat spre India, navighează spre vest și descoperă **Brazilia**.
+    :::
+
+    :::curios Ce știu istoricii azi: „școala” de la Sagres
+    Manualul spune că Henric Navigatorul a înființat o școală de navigație la Sagres. Mulți istorici cred azi că „școala” e mai degrabă o legendă, născută mai târziu. Sigur e altceva: Henric a plătit și a organizat expedițiile pe coasta Africii, iar caravela s-a perfecționat în Portugalia, treptat.
+    :::
+
+    :::ordine Pune expedițiile în ordine cronologică
+    intrebare: Care e ordinea corectă, de la cea mai veche la cea mai nouă?
+    - Bartolomeu Diaz trece de Capul Bunei Speranțe | Ajunge la capătul de sud al Africii. | 1488
+    - Columb ajunge în insulele Bahamas | Plecat spre vest, crede că a ajuns în India. | 1492
+    - Vasco da Gama ajunge la Calicut | Ocolește Africa și intră în Oceanul Indian. | 1498
+    - Cabral descoperă Brazilia | Pornit spre India, e împins spre vest. | 1500
+    - Expediția lui Magellan pornește în jurul lumii | Va trece într-un ocean nou. | 1519
+    :::
+- id: spanioli
+  titlu: "Spaniolii și ceilalți: drumul spre vest"
+  toc: Spaniolii
+  md: |
+    În **1492**, **Cristofor Columb**, în slujba coroanei spaniole, navighează spre sud-vest și ajunge în insula **San Salvador**, din arhipelagul **Bahamas**. Era convins că a ajuns în India, de aceea i-a numit pe localnici „indieni”. Mai târziu, **Amerigo Vespucci** și-a dat seama că e o **lume nouă**, care a primit numele lui: **America**.
+
+    **Fernando Magellan** a pornit în 1519 cu o expediție care a făcut **prima călătorie în jurul lumii**, dovedind că Pământul e sferic. În sudul Americii a descoperit o **strâmtoare** care îi poartă numele și leagă Oceanul Atlantic de Oceanul Pacific. Magellan însuși a murit în 1521, în Filipine; expediția s-a întors în 1522, condusă de Juan Sebastián Elcano.
+
+    Și alții au pornit:
+
+    :::cards
+    **John Cabot** (Anglia) explorează țărmul de nord-est al Americii de Nord.
+    **Jacques Cartier** (Franța) face trei călătorii în Canada și descoperă fluviul **Sfântul Laurențiu**.
+    **Francis Drake** (Anglia) a făcut a doua călătorie în jurul lumii.
+    :::
+
+    :::sortare În slujba cărei țări?
+    cutii: Portugalia | Spania | Anglia | Franța
+    - Bartolomeu Diaz | 1 | A ajuns la Capul Bunei Speranțe.
+    - Vasco da Gama | 1 | A ajuns în India, la Calicut.
+    - Pedro Cabral | 1 | A descoperit Brazilia.
+    - Cristofor Columb | 2 | A ajuns în Bahamas, în 1492.
+    - Fernando Magellan | 2 | A condus expediția care a ocolit Pământul.
+    - John Cabot | 3 | A explorat nord-estul Americii de Nord.
+    - Francis Drake | 3 | A făcut a doua călătorie în jurul lumii.
+    - Jacques Cartier | 4 | A descoperit fluviul Sfântul Laurențiu.
+    :::
+
+    :::randul Rândul tău: pe urmele lui Vasco da Gama
+    Care navigator portughez a trecut din Oceanul Atlantic în Oceanul Indian și a ajuns la Calicut, în India? Scrie numele.
+    raspuns: Vasco da Gama / da Gama / Gama
+    indiciu: A pornit în 1497 și a ajuns la Calicut în 1498.
+    rezolvare: **Vasco da Gama**, în 1498.
+    :::
+- id: consecinte
+  titlu: "Ce s-a schimbat: colonii, Tordesillas, schimburi"
+  toc: Consecințele
+  md: |
+    Teritoriile descoperite au devenit **colonii**, dependente politic și economic de țara-mamă. Rivalitatea dintre **Spania** și **Portugalia** a dus la **Tratatul de la Tordesillas** (**1494**): o linie imaginară împărțea Oceanul Atlantic, iar portughezii primeau partea de est, spaniolii partea de vest. Brazilia, descoperită de Cabral, a căzut în partea portughezilor.
+
+    După cucerirea Lumii Noi, europenii au exploatat **resursele umane și materiale**. Localnicii au fost convertiți la **catolicism** și siliți să adopte stilul de viață al cuceritorilor. În Europa au ajuns plante noi: **porumbul**, **cartoful**, **roșiile**, **tutunul**, și o pasăre: **curcanul**. **Axa comercială a lumii s-a mutat** în Oceanul Atlantic, plin de nave care duceau aur, argint, produse exotice și **sclavi**.
+
+    :::cards
+    **Politic** apar colonii; Tordesillas împarte lumea între Spania și Portugalia.
+    **Economic** comerțul se mută pe Atlantic; aur, argint, produse exotice.
+    **Social** localnicii sunt exploatați; apare comerțul cu sclavi; se răspândește catolicismul.
+    **Alimentar** porumb, cartof, roșii, tutun și curcan ajung în Europa.
+    :::
+
+    :::test
+    **Notezi:** **Tordesillas** (1494): Portugalia în est, Spania în vest; consecințe: **colonii**, comerț pe **Atlantic**, aur, argint, **sclavi**, plante noi.
+    ---
+    **Ce știu istoricii azi:** schimbul a mers în ambele sensuri. Europenii au adus în America cai, vite și boli ca variola, iar pentru localnici bolile au fost devastatoare. Lecția următoare vorbește despre asta.
+    :::
+
+    :::rezolvat Exemplu rezolvat: de partea cui e Brazilia
+    **Cerința:** Brazilia a fost descoperită de portughezul Cabral în 1500. Cui a aparținut, după Tordesillas?
+    - Tratatul din 1494 dădea Portugaliei partea de est a liniei din Atlantic.
+    - Brazilia se află în est, față de linie.
+    - Răspuns: **Portugaliei**.
+    :::
+
+    [[lab carduri]]
+pe_scurt:
+- "Cauze: **mirodenii** și mărfuri de lux din Orient; **monopolul** arab și italian; **otomanii** blochează drumurile."
+- "**Portughezii**: Henric Navigatorul, **Diaz** (1488, Capul Bunei Speranțe), **Vasco da Gama** (1498, **Calicut**), **Cabral** (1500, **Brazilia**)."
+- "**Spaniolii**: **Columb** (1492, **Bahamas**), **Magellan** (1519–1522, prima călătorie în jurul lumii); **America** poartă numele lui **Vespucci**."
+- "Alte expediții: **Cabot** (Anglia), **Cartier** (Franța, **Canada**), **Drake** (a doua călătorie în jurul lumii)."
+- "Consecințe: **colonii**, **Tordesillas** (1494), comerț pe **Atlantic**, **sclavi**, plante noi (porumb, cartof, tutun)."
+greseli:
+- ["Columb a ajuns în India, la Calicut.", "Columb a ajuns în Bahamas, în America; Calicut e orașul la care a ajuns Vasco da Gama."]
+- ["Magellan a terminat personal călătoria în jurul lumii.", "Magellan a murit în 1521, în Filipine; expediția s-a întors în 1522, sub conducerea lui Elcano."]
+- ["Brazilia a fost descoperită de Columb.", "Brazilia a fost descoperită de Cabral, în 1500."]
+glosar:
+- [colonie, "teritoriu cucerit, dependent politic și economic de țara-mamă"]
+- [mirodenie, "produs din Orient (piper, ghimbir), folosit în mâncare, doctorii și cosmetice"]
+- [monopol, "dreptul de a vinde sau de a cumpăra singur o marfă"]
+- [manufactură, "atelier în care produsele se fac manual"]
+- [Tratatul de la Tordesillas, "tratat din 1494 care a împărțit Atlanticul între Spania și Portugalia"]
+- [conchistador, "cuceritor spaniol al Americii"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 1, lecția „Marile descoperiri ale europenilor: drumuri și teritorii; consecințe asupra vieții oamenilor”."
+- "[Age of Discovery](https://en.wikipedia.org/wiki/Age_of_Discovery) (Wikipedia): expedițiile și datele lor."
+- "[Treaty of Tordesillas](https://en.wikipedia.org/wiki/Treaty_of_Tordesillas) (Wikipedia): 1494."
+- "[Ferdinand Magellan](https://en.wikipedia.org/wiki/Ferdinand_Magellan) (Wikipedia): moartea din 1521 și întoarcerea din 1522."
+- "[Fall of Constantinople](https://en.wikipedia.org/wiki/Fall_of_Constantinople) (Wikipedia): 1453."
+- "[Henry the Navigator](https://en.wikipedia.org/wiki/Prince_Henry_the_Navigator) (Wikipedia): 1394–1460 și discuția despre „școala” de la Sagres."
+linkuri_subsol:
+- [calatorii-evul-mediu.html, "Lecția anterioară: Călătoriile în Evul Mediu"]
+- [lumea-noua.html, "Lecția următoare: Lumea Nouă"]
+intrebari:
+- {id: "h61b-m1", at: "cauze", sec: "cauze", t: "mcq", q: "Cine blocase drumurile europenilor spre Orient?", o: ["vikingii", "otomanii", "romanii"], a: 1, e: "Otomanii au blocat legăturile cu Orientul, iar europenii au căutat drumuri noi.", g: {0: "Vikingii au explorat spre vest, în jurul anului 1000."}}
+- {id: "h61b-m2", at: portughezi, sec: portughezi, t: tf, q: "Bartolomeu Diaz a trecut de Capul Bunei Speranțe în 1488.", a: true, e: "A ajuns la cel mai sudic punct al Africii."}
+- {id: "h61b-m3", at: "spanioli", sec: "spanioli", t: "mcq", q: "În ce arhipelag a ajuns Columb în 1492?", o: ["arhipelagul Bahamas", "arhipelagul Azore", "arhipelagul Canare"], a: 0, e: "În insula San Salvador, din arhipelagul Bahamas.", g: {1: "Azorele au fost explorate de portughezi."}}
+- {id: "h61b-m4", at: consecinte, sec: consecinte, t: tf, q: "Axa comercială a lumii s-a mutat în Oceanul Atlantic.", a: true, e: "Nave comerciale transportau aur, argint, produse exotice și sclavi."}
+- {id: "h61b-1", at: final, sec: portughezi, t: match, q: "Potrivește personalitatea cu descoperirea.", pairs: [["Bartolomeu Diaz", "Capul Bunei Speranțe"], ["Pedro Cabral", "Brazilia"], ["Jacques Cartier", "Canada, fluviul Sfântul Laurențiu"], ["Francis Drake", "a doua călătorie în jurul lumii"], ["Cristofor Columb", "insulele Bahamas"]], e: "Fiecare navigator e legat de descoperirea lui."}
+- {id: "h61b-2", at: "final", sec: "consecinte", t: "mcq", q: "Ce a stabilit Tratatul de la Tordesillas din 1494?", o: ["încheierea păcii dintre Anglia și Franța, după un război lung", "împărțirea Atlanticului între Spania și Portugalia", "întărirea monopolului negustorilor genovezi și venețieni", "interzicerea comerțului cu sclavi între colonii"], a: 1, e: "O linie imaginară împărțea Atlanticul: Portugalia în est, Spania în vest.", g: {2: "Monopolul genovezilor a fost una dintre cauzele căutării de drumuri noi."}}
+- {id: "h61b-3", at: "final", sec: "consecinte", t: "mcq", q: "Care dintre acestea a ajuns în Europa din America?", o: ["orezul", "grâul", "cartoful", "măslinul"], a: 2, e: "Cartoful, porumbul, roșiile și tutunul au venit din America.", g: {1: "Grâul se cultiva în Europa de mult, încă din antichitate."}}
+- {id: "h61b-4", at: final, sec: portughezi, t: fill, q: "Vasco da Gama a ajuns în ___, la ___.", a: ["India", "Calicut"], o: ["India", "Calicut", "Brazilia", "Lisabona"], e: "India, Calicut."}
+- {id: "h61b-5", at: final, sec: spanioli, t: tf, q: "Columb a crezut că a ajuns în India.", a: true, e: "De aceea i-a numit „indieni” pe localnici."}
+- {id: "h61b-6", at: final, sec: spanioli, t: tf, q: "Magellan a terminat personal prima călătorie în jurul lumii.", a: false, e: "Fals: Magellan a murit în 1521, în Filipine; expediția s-a întors în 1522, sub conducerea lui Elcano.", g: "Magellan a pornit expediția, dar nu s-a mai întors."}
+- {id: "h61b-7", at: final, sec: portughezi, t: num, q: "Diaz a trecut de Capul Bunei Speranțe în 1488, iar Vasco da Gama a ajuns la Calicut în 1498. Câți ani au trecut?", a: 10, e: "1498 − 1488 = 10 ani, un deceniu.", g: {11: "Ai numărat și anul de pornire. Scazi anii, fără +1.", 2986: "Ai adunat anii în loc să scazi."}}
+- {id: "h61b-8", at: "final", sec: "cauze", t: "mcq", q: "Ce căutau europenii în Orient, în Evul Mediu târziu?", o: ["cai, vite și grâu pentru armată", "cartofi, roșii și tutun din America", "mirodenii și metale prețioase"], a: 2, e: "Piețele cereau mirodenii, metale prețioase și articole de lux.", g: {1: "Cartofii și roșiile au venit în Europa abia după descoperirea Americii."}}
