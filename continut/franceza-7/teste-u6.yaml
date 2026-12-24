@@ -19,7 +19,7 @@ intrebari:
 - {"id": "rfr6-a14", "t": "mcq", "lectie": "pronoms-indefinis", "sec": "formes", "q": "Negativul lui „quelqu'un”:", "o": ["personne", "rien", "jamais", "pas"], "a": 0, "e": "Personne."}
 - {"id": "rfr6-a15", "t": "mcq", "lectie": "pronoms-indefinis", "sec": "formes", "q": "Care e corectă?", "o": ["Je ne vois rien.", "Je vois ne rien.", "Je ne vois pas rien.", "Je rien vois."], "a": 0, "e": "Ne … rien."}
 - {"id": "rfr6-a16", "t": "mcq", "lectie": "pronoms-indefinis", "sec": "formes", "q": "„Quelque chose ___ bon.”", "o": ["de", "du", "des", "le"], "a": 0, "e": "Quelque chose de bon."}
-- {"id": "rfr6-a17", "t": "mcq", "lectie": "pronom-quoi", "sec": "prepositions", "q": "„À ___ penses-tu ?”", "o": ["quoi", "que", "qui", "quel"], "a": 0, "e": "À quoi."}
+- {"id": "rfr6-a17", "t": "mcq", "lectie": "pronom-quoi", "sec": "prepositions", "q": "„À ___ penses-tu ?” (la ce lucru)", "o": ["quoi", "que", "qui", "quel"], "a": 0, "e": "À quoi."}
 - {"id": "rfr6-a18", "t": "mcq", "lectie": "pronom-quoi", "sec": "trois", "q": "Varianta familiară pentru „Que veux-tu ?”", "o": ["Tu veux quoi ?", "Quoi veux-tu ?", "Veux quoi tu ?", "Que tu veux ?"], "a": 0, "e": "Tu veux quoi ?"}
 - {"id": "rfr6-a19", "t": "mcq", "lectie": "pronom-quoi", "sec": "prepositions", "q": "„___ quoi écris-tu ?” (cu ce)", "o": ["Avec", "De", "Sur", "Par"], "a": 0, "e": "Avec quoi."}
 - {"id": "rfr6-a20", "t": "mcq", "lectie": "verbe-savoir", "sec": "conjugaison", "q": "„Il ___ nager.”", "o": ["sait", "sais", "savons", "savent"], "a": 0, "e": "Il sait."}

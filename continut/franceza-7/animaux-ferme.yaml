@@ -80,15 +80,15 @@ linkuri_subsol:
 - ["a-la-campagne.html", "Lecția anterioară: À la campagne"]
 - ["passe-compose-avoir.html", "Lecția următoare: Le passé composé avec l'auxiliaire avoir"]
 intrebari:
-- {"id": "f7d-m1", "at": "animaux", "sec": "animaux", "t": "mcq", "q": "Cine dă lână?", "o": ["le mouton", "la vache", "la poule", "le coq"], "a": 0, "e": "Mouton."}
-- {"id": "f7d-m2", "at": "animaux", "sec": "animaux", "t": "mcq", "q": "Cine face cocorico?", "o": ["le coq", "la poule", "le canard", "le cochon"], "a": 0, "e": "Coq."}
-- {"id": "f7d-m3", "at": "chat", "sec": "chat", "t": "mcq", "q": "„Les moustaches” sunt:", "o": ["mustățile", "ghearele", "urechile", "ochii"], "a": 0, "e": "Moustaches."}
-- {"id": "f7d-m4", "at": "chat", "sec": "chat", "t": "tf", "q": "Pisica are „griffes”.", "a": true, "e": "Ghearele."}
-- {"id": "f7d-1", "at": "final", "sec": "animaux", "t": "mcq", "q": "„Le chien aboie” înseamnă:", "o": ["câinele latră", "câinele miaună", "câinele cântă", "câinele mănâncă"], "a": 0, "e": "Aboie."}
-- {"id": "f7d-2", "at": "final", "sec": "animaux", "t": "mcq", "q": "Cine dă ouă?", "o": ["la poule", "la vache", "le mouton", "le cheval"], "a": 0, "e": "Poule."}
-- {"id": "f7d-3", "at": "final", "sec": "animaux", "t": "mcq", "q": "Cine dă lapte?", "o": ["la vache", "le canard", "le coq", "le cochon"], "a": 0, "e": "Vache."}
+- {"id": "f7d-m1", "at": "animaux", "sec": "animaux", "t": "mcq", "q": "Cine dă lână?", "o": ["le mouton", "la vache", "la poule", "le coq"], "a": 0, "e": "*Le mouton donne de la laine.* = oaia dă lână."}
+- {"id": "f7d-m2", "at": "animaux", "sec": "animaux", "t": "mcq", "q": "Cine face cocorico?", "o": ["le coq", "la poule", "le canard", "le cochon"], "a": 0, "e": "*Le coq* = cocoșul: *cocorico !*", "g": {1: "Găina e *la poule*, cocoșul e *le coq*."}}
+- {"id": "f7d-m3", "at": "chat", "sec": "chat", "t": "mcq", "q": "„Les moustaches” sunt:", "o": ["mustățile", "ghearele", "urechile", "ochii"], "a": 0, "e": "*Les moustaches* = mustățile."}
+- {"id": "f7d-m4", "at": "chat", "sec": "chat", "t": "tf", "q": "Pisica are „griffes”.", "a": true, "e": "*Les griffes* = ghearele."}
+- {"id": "f7d-1", "at": "final", "sec": "animaux", "t": "mcq", "q": "„Le chien aboie” înseamnă:", "o": ["câinele latră", "câinele miaună", "câinele cântă", "câinele mănâncă"], "a": 0, "e": "*Le chien aboie* = câinele latră.", "g": {1: "Pisica miaună: *le chat miaule*. *Aboyer* e pentru câine."}}
+- {"id": "f7d-2", "at": "final", "sec": "animaux", "t": "mcq", "q": "Cine dă ouă?", "o": ["la poule", "la vache", "le mouton", "le cheval"], "a": 0, "e": "*La poule pond des œufs.* = găina face ouă."}
+- {"id": "f7d-3", "at": "final", "sec": "animaux", "t": "mcq", "q": "Cine dă lapte?", "o": ["la vache", "le canard", "le coq", "le cochon"], "a": 0, "e": "*La vache donne du lait.* = vaca dă lapte."}
 - {"id": "f7d-4", "at": "final", "sec": "animaux", "t": "match", "q": "Asociază.", "pairs": [["le chat", "miaule"], ["le chien", "aboie"], ["le cochon", "grogne"], ["le coq", "chante"]], "e": "Sunete."}
-- {"id": "f7d-5", "at": "final", "sec": "animaux", "t": "tf", "q": "Rața dă lapte.", "a": false, "e": "Nu."}
-- {"id": "f7d-6", "at": "final", "sec": "chat", "t": "mcq", "q": "„La queue” este:", "o": ["coada", "laba", "urechea", "botul"], "a": 0, "e": "Queue."}
-- {"id": "f7d-7", "at": "final", "sec": "chat", "t": "mcq", "q": "„Le museau” este:", "o": ["botul", "coada", "ochiul", "blana"], "a": 0, "e": "Museau."}
-- {"id": "f7d-8", "at": "final", "sec": "animaux", "t": "tf", "q": "Calul trăiește în „écurie”.", "a": true, "e": "Écurie."}
+- {"id": "f7d-5", "at": "final", "sec": "animaux", "t": "tf", "q": "Rața dă lapte.", "a": false, "e": "*Le canard* = rața; laptele vine de la *la vache*."}
+- {"id": "f7d-6", "at": "final", "sec": "chat", "t": "mcq", "q": "„La queue” este:", "o": ["coada", "laba", "urechea", "botul"], "a": 0, "e": "*La queue* = coada.", "g": {1: "Laba e *la patte*. *La queue* e la celălalt capăt al animalului."}}
+- {"id": "f7d-7", "at": "final", "sec": "chat", "t": "mcq", "q": "„Le museau” este:", "o": ["botul", "coada", "ochiul", "blana"], "a": 0, "e": "*Le museau* = botul.", "g": {1: "Coada e *la queue*. *Le museau* e pe față."}}
+- {"id": "f7d-8", "at": "final", "sec": "animaux", "t": "tf", "q": "Calul trăiește în „écurie”.", "a": true, "e": "*Une écurie* = un grajd de cai."}

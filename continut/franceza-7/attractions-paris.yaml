@@ -102,15 +102,15 @@ linkuri_subsol:
 - ["lire-eiffel.html", "Lecția anterioară: Je lis et je comprends : la tour Eiffel"]
 - ["projet-carnet.html", "Lecția următoare: Projet de classe : un carnet de voyage"]
 intrebari:
-- {"id": "f8k-m1", "at": "fiches", "sec": "fiches", "t": "mcq", "q": "Cine a pictat tavanul Operei Garnier?", "o": ["Marc Chagall", "Claude Monet", "Pablo Picasso", "Vincent van Gogh"], "a": 0, "e": "Chagall."}
-- {"id": "f8k-m2", "at": "fiches", "sec": "fiches", "t": "mcq", "q": "Sacré-Cœur se află pe dealul:", "o": ["Montmartre", "Louvre", "Orsay", "Eiffel"], "a": 0, "e": "Montmartre."}
-- {"id": "f8k-m3", "at": "video", "sec": "video", "t": "mcq", "q": "Câte piramide are Luvrul?", "o": ["cinci", "una", "două", "zece"], "a": 0, "e": "Cinci."}
-- {"id": "f8k-m4", "at": "video", "sec": "video", "t": "tf", "q": "Musée d'Orsay a fost o gară.", "a": true, "e": "Ancienne gare."}
-- {"id": "f8k-1", "at": "final", "sec": "fiches", "t": "mcq", "q": "Intrarea principală a Luvrului e:", "o": ["o piramidă de sticlă", "un arc", "un turn", "o scară"], "a": 0, "e": "Pyramide."}
-- {"id": "f8k-2", "at": "final", "sec": "fiches", "t": "tf", "q": "Luvrul a fost palat regal.", "a": true, "e": "Palais."}
-- {"id": "f8k-3", "at": "final", "sec": "fiches", "t": "mcq", "q": "Ce se joacă la Opéra Garnier?", "o": ["balet și operă", "meciuri", "filme", "circ"], "a": 0, "e": "Ballets."}
+- {"id": "f8k-m1", "at": "fiches", "sec": "fiches", "t": "mcq", "q": "Cine a pictat tavanul Operei Garnier?", "o": ["Marc Chagall", "Claude Monet", "Pablo Picasso", "Vincent van Gogh"], "a": 0, "e": "Marc Chagall a pictat tavanul; clădirea e a arhitectului Charles Garnier."}
+- {"id": "f8k-m2", "at": "fiches", "sec": "fiches", "t": "mcq", "q": "Sacré-Cœur se află pe dealul:", "o": ["Montmartre", "Louvre", "Orsay", "Eiffel"], "a": 0, "e": "*Le Sacré-Cœur* e pe dealul Montmartre, de unde se vede tot Parisul."}
+- {"id": "f8k-m3", "at": "video", "sec": "video", "t": "mcq", "q": "Câte piramide are Luvrul?", "o": ["cinci", "una", "două", "zece"], "a": 0, "e": "Sunt cinci: piramida mare de la intrare, trei mici în jurul ei și una răsturnată.", "g": {1: "Una se vede cel mai bine, cea mare. Mai sunt și altele, mai mici."}}
+- {"id": "f8k-m4", "at": "video", "sec": "video", "t": "tf", "q": "Musée d'Orsay a fost o gară.", "a": true, "e": "*Une ancienne gare* = o fostă gară, transformată în muzeu."}
+- {"id": "f8k-1", "at": "final", "sec": "fiches", "t": "mcq", "q": "Intrarea principală a Luvrului e:", "o": ["o piramidă de sticlă", "un arc", "un turn", "o scară"], "a": 0, "e": "*La pyramide de verre* = piramida de sticlă."}
+- {"id": "f8k-2", "at": "final", "sec": "fiches", "t": "tf", "q": "Luvrul a fost palat regal.", "a": true, "e": "*Le Louvre* a fost palatul regilor înainte să devină muzeu."}
+- {"id": "f8k-3", "at": "final", "sec": "fiches", "t": "mcq", "q": "Ce se joacă la Opéra Garnier?", "o": ["balet și operă", "meciuri", "filme", "circ"], "a": 0, "e": "*Des ballets et des opéras* = spectacole de balet și de operă."}
 - {"id": "f8k-4", "at": "final", "sec": "fiches", "t": "match", "q": "Asociază.", "pairs": [["Le Louvre", "piramidă de sticlă"], ["Opéra Garnier", "plafon de Chagall"], ["Sacré-Cœur", "Montmartre"], ["Musée d'Orsay", "fostă gară"]], "e": "Monumente."}
-- {"id": "f8k-5", "at": "final", "sec": "fiches", "t": "mcq", "q": "Arhitectul piramidei:", "o": ["I. M. Pei", "Charles Garnier", "Gustave Eiffel", "Chalgrin"], "a": 0, "e": "Pei."}
-- {"id": "f8k-6", "at": "final", "sec": "fiches", "t": "mcq", "q": "Sacré-Cœur a fost sfințit în:", "o": ["1919", "1875", "1989", "1889"], "a": 0, "e": "1919."}
-- {"id": "f8k-7", "at": "final", "sec": "video", "t": "tf", "q": "Arcul de Triumf s-a construit în aproape 30 de ani.", "a": true, "e": "1806–1836."}
-- {"id": "f8k-8", "at": "final", "sec": "video", "t": "mcq", "q": "De ce e turnul Eiffel mai scund iarna?", "o": ["metalul se contractă la frig", "e acoperit de zăpadă", "e demontat", "e mai mult vopsit"], "a": 0, "e": "Contractare."}
+- {"id": "f8k-5", "at": "final", "sec": "fiches", "t": "mcq", "q": "Arhitectul piramidei:", "o": ["I. M. Pei", "Charles Garnier", "Gustave Eiffel", "Chalgrin"], "a": 0, "e": "I. M. Pei a proiectat piramida; Charles Garnier e arhitectul operei.", "g": {1: "Charles Garnier a construit opera. Piramida e mult mai nouă.", 2: "Gustave Eiffel a construit turnul. Piramida e mult mai nouă."}}
+- {"id": "f8k-6", "at": "final", "sec": "fiches", "t": "mcq", "q": "Sacré-Cœur a fost sfințit în:", "o": ["1919", "1875", "1989", "1889"], "a": 0, "e": "Basilica a fost sfințită în 1919; construcția începuse în 1875.", "g": {1: "În 1875 a început construcția. Sfințirea a venit mult mai târziu.", 3: "1889 e anul turnului Eiffel."}}
+- {"id": "f8k-7", "at": "final", "sec": "video", "t": "tf", "q": "Arcul de Triumf s-a construit în aproape 30 de ani.", "a": true, "e": "Din 1806 până în 1836 sunt 30 de ani."}
+- {"id": "f8k-8", "at": "final", "sec": "video", "t": "mcq", "q": "De ce e turnul Eiffel mai scund iarna?", "o": ["metalul se contractă la frig", "e acoperit de zăpadă", "e demontat", "e mai mult vopsit"], "a": 0, "e": "Metalul se strânge la frig și se dilată la căldură, deci turnul e mai înalt vara."}

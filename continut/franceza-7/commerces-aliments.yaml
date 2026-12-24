@@ -84,15 +84,15 @@ linkuri_subsol:
 - ["exprimer-quantite.html", "Lecția anterioară: Exprimer la quantité"]
 - ["legumes-fruits.html", "Lecția următoare: Les légumes et les fruits"]
 intrebari:
-- {"id": "f1d-m1", "at": "commerces", "sec": "commerces", "t": "mcq", "q": "Unde cumperi pâine?", "o": ["à la boulangerie", "à la boucherie", "à la poissonnerie", "à la crémerie"], "a": 0, "e": "Boulangerie."}
-- {"id": "f1d-m2", "at": "commerces", "sec": "commerces", "t": "mcq", "q": "Cine vinde carne?", "o": ["le boucher", "le boulanger", "le pâtissier", "le poissonnier"], "a": 0, "e": "Boucher."}
-- {"id": "f1d-m3", "at": "aliments", "sec": "aliments", "t": "mcq", "q": "„Du fromage” se cumpără la:", "o": ["la crémerie", "la boulangerie", "la poissonnerie", "la boucherie"], "a": 0, "e": "Crémerie."}
-- {"id": "f1d-m4", "at": "aliments", "sec": "aliments", "t": "tf", "q": "Peștele se cumpără de la poissonnerie.", "a": true, "e": "Poisson."}
-- {"id": "f1d-1", "at": "final", "sec": "commerces", "t": "mcq", "q": "O cofetărie se numește:", "o": ["une pâtisserie", "une épicerie", "une crémerie", "une boucherie"], "a": 0, "e": "Pâtisserie."}
-- {"id": "f1d-2", "at": "final", "sec": "commerces", "t": "mcq", "q": "„Du jambon” se cumpără la:", "o": ["la charcuterie", "la crémerie", "la poissonnerie", "la boulangerie"], "a": 0, "e": "Charcuterie."}
-- {"id": "f1d-3", "at": "final", "sec": "commerces", "t": "mcq", "q": "Orezul și uleiul se cumpără de la:", "o": ["l'épicerie", "la boucherie", "la poissonnerie", "la pâtisserie"], "a": 0, "e": "Épicerie."}
+- {"id": "f1d-m1", "at": "commerces", "sec": "commerces", "t": "mcq", "q": "Unde cumperi pâine?", "o": ["à la boulangerie", "à la boucherie", "à la poissonnerie", "à la crémerie"], "a": 0, "e": "*Le pain* se cumpără *à la boulangerie* = la brutărie."}
+- {"id": "f1d-m2", "at": "commerces", "sec": "commerces", "t": "mcq", "q": "Cine vinde carne?", "o": ["le boucher", "le boulanger", "le pâtissier", "le poissonnier"], "a": 0, "e": "*Le boucher* = măcelarul; magazinul e *la boucherie*.", "g": {1: "*Le boulanger* vinde pâine. Seamănă, dar carnea e la altcineva.", 3: "*Le poissonnier* vinde pește."}}
+- {"id": "f1d-m3", "at": "aliments", "sec": "aliments", "t": "mcq", "q": "„Du fromage” se cumpără la:", "o": ["la crémerie", "la boulangerie", "la poissonnerie", "la boucherie"], "a": 0, "e": "*La crémerie* vinde lactate: *du lait, du fromage, du beurre*."}
+- {"id": "f1d-m4", "at": "aliments", "sec": "aliments", "t": "tf", "q": "Peștele se cumpără de la poissonnerie.", "a": true, "e": "*Le poisson* → *la poissonnerie*."}
+- {"id": "f1d-1", "at": "final", "sec": "commerces", "t": "mcq", "q": "O cofetărie se numește:", "o": ["une pâtisserie", "une épicerie", "une crémerie", "une boucherie"], "a": 0, "e": "*Une pâtisserie* = o cofetărie: *des gâteaux, des tartes*.", "g": {1: "*Une épicerie* e o băcănie. La cofetărie cumperi *des pâtisseries*."}}
+- {"id": "f1d-2", "at": "final", "sec": "commerces", "t": "mcq", "q": "„Du jambon” se cumpără la:", "o": ["la charcuterie", "la crémerie", "la poissonnerie", "la boulangerie"], "a": 0, "e": "*La charcuterie* vinde mezeluri: *du jambon, du saucisson*."}
+- {"id": "f1d-3", "at": "final", "sec": "commerces", "t": "mcq", "q": "Orezul și uleiul se cumpără de la:", "o": ["l'épicerie", "la boucherie", "la poissonnerie", "la pâtisserie"], "a": 0, "e": "*L'épicerie* = băcănia: *du riz, de l'huile, du sucre*."}
 - {"id": "f1d-4", "at": "final", "sec": "commerces", "t": "match", "q": "Asociază.", "pairs": [["le pain", "la boulangerie"], ["la viande", "la boucherie"], ["le poisson", "la poissonnerie"], ["le lait", "la crémerie"]], "e": "Magazin și produs."}
-- {"id": "f1d-5", "at": "final", "sec": "commerces", "t": "tf", "q": "„Le boulanger” vinde pește.", "a": false, "e": "Boulanger = brutar."}
-- {"id": "f1d-6", "at": "final", "sec": "aliments", "t": "mcq", "q": "Care e un produs lactat?", "o": ["le yaourt", "le bœuf", "le saumon", "le pain"], "a": 0, "e": "Yaourt."}
-- {"id": "f1d-7", "at": "final", "sec": "aliments", "t": "mcq", "q": "„Le poulet” este:", "o": ["carne de pui", "pește", "brânză", "pâine"], "a": 0, "e": "Poulet = pui."}
-- {"id": "f1d-8", "at": "final", "sec": "aliments", "t": "tf", "q": "„Le beurre” este un produs lactat.", "a": true, "e": "Unt."}
+- {"id": "f1d-5", "at": "final", "sec": "commerces", "t": "tf", "q": "„Le boulanger” vinde pește.", "a": false, "e": "Boulanger = brutar.", "g": "Peștele e la *le poissonnier*. *Le boulanger* face *la baguette*."}
+- {"id": "f1d-6", "at": "final", "sec": "aliments", "t": "mcq", "q": "Care e un produs lactat?", "o": ["le yaourt", "le bœuf", "le saumon", "le pain"], "a": 0, "e": "*Le yaourt* e făcut din lapte."}
+- {"id": "f1d-7", "at": "final", "sec": "aliments", "t": "mcq", "q": "„Le poulet” este:", "o": ["carne de pui", "pește", "brânză", "pâine"], "a": 0, "e": "Poulet = pui.", "g": {1: "Peștele e *le poisson*. *La poule* e găina."}}
+- {"id": "f1d-8", "at": "final", "sec": "aliments", "t": "tf", "q": "„Le beurre” este un produs lactat.", "a": true, "e": "*Le beurre* = untul, făcut din smântână."}

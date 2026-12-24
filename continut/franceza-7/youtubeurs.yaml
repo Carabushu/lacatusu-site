@@ -112,16 +112,16 @@ linkuri_subsol:
 - [lire-le-numerique.html, "Lecția anterioară: Je lis et je comprends"]
 - [mon-appli-video.html, "Lecția următoare: Projet : mon appli préférée"]
 intrebari:
-- {id: "f5j-m1", at: etude, sec: etude, t: mcq, q: "Cât la sută dintre adolescenți preferă videoclipurile ca să se informeze?", o: ["22%", "48%", "84%", "100%"], a: 2, e: "84% (CSA, 2022)."}
-- {id: "f5j-m2", at: etude, sec: etude, t: mcq, q: "Youtuberul preferat de cei mai mulți (22%):", o: ["Michou", "Cyprien", "Squeezie", "Tibo InShape"], a: 2, e: "Squeezie, 22%."}
+- {id: "f5j-m1", at: etude, sec: etude, t: mcq, q: "Cât la sută dintre adolescenți preferă videoclipurile ca să se informeze?", o: ["22%", "48%", "84%", "100%"], a: 2, e: "84%, după studiul CSA din 2022."}
+- {id: "f5j-m2", at: etude, sec: etude, t: mcq, q: "Youtuberul preferat de cei mai mulți (22%):", o: ["Michou", "Cyprien", "Squeezie", "Tibo InShape"], a: 2, e: "Squeezie, ales de 22%."}
 - {id: "f5j-m3", at: portraits, sec: portraits, t: mcq, q: "„Il se passionne pour le dessin.”", o: ["Squeezie", "Michou", "Cyprien", "niciunul"], a: 2, e: "Cyprien a publicat benzi desenate."}
-- {id: "f5j-m4", at: portraits, sec: portraits, t: tf, q: "Michou este mezinul unei familii cu 10 copii.", a: true, e: "Le cadet d'une fratrie de dix enfants."}
+- {id: "f5j-m4", at: portraits, sec: portraits, t: tf, q: "Michou este mezinul unei familii cu 10 copii.", a: true, e: "Le cadet d'une fratrie de dix enfants.", g: "*Le cadet* e cel mai mic. Cel mai mare e *l'aîné*."}
 - {id: "f5j-m5", at: risques, sec: risques, t: mcq, q: "De la ce vârstă cere YouTube să ai cont?", o: ["10 ani", "13 ani", "16 ani", "18 ani"], a: 1, e: "13 ani; în Franța, cu acordul părinților până la 15."}
 - {id: "f5j-1", at: final, sec: portraits, t: match, q: "Youtuberul și numele real.", pairs: [["Squeezie", "Lucas Hauchard"], ["Michou", "Miguel Mattioli"], ["Cyprien", "Cyprien Iov"]], e: "Pseudonimele și numele reale."}
-- {id: "f5j-2", at: final, sec: portraits, t: mcq, q: "„Il publie sa première vidéo à 14 ans.”", o: ["Squeezie", "Michou", "Cyprien", "toți trei"], a: 1, e: "Michou; Squeezie a început la 15."}
-- {id: "f5j-3", at: final, sec: portraits, t: mcq, q: "„Il aime la culture japonaise.”", o: ["Squeezie", "Michou", "Cyprien", "niciunul"], a: 0, e: "Squeezie."}
-- {id: "f5j-4", at: final, sec: etude, t: mcq, q: "„Un abonné” înseamnă:", o: ["un abonament", "un abonat", "o reclamă", "un canal"], a: 1, e: "Persoana care urmărește canalul."}
-- {id: "f5j-5", at: final, sec: risques, t: tf, q: "YouTube verifică toate videoclipurile înainte de publicare.", a: false, e: "Tout est ouvert: le publică fără să le verifice înainte."}
-- {id: "f5j-6", at: final, sec: portraits, t: tf, q: "Din mai 2024, Tibo InShape are cei mai mulți abonați dintre youtuberii francezi.", a: true, e: "L-a depășit pe Squeezie."}
-- {id: "f5j-7", at: final, sec: risques, t: mcq, q: "„On ne voit pas le temps passer” înseamnă:", o: ["nu vezi ceasul", "nu-ți dai seama cât timp trece", "nu ai timp", "timpul stă pe loc"], a: 1, e: "Două minute devin două ore."}
-- {id: "f5j-8", at: final, sec: etude, t: mcq, q: "„Les sondés” sunt:", o: ["cei care au făcut sondajul", "cei întrebați în sondaj", "youtuberii", "părinții"], a: 1, e: "Persoanele întrebate."}
+- {id: "f5j-2", at: final, sec: portraits, t: mcq, q: "„Il publie sa première vidéo à 14 ans.”", o: ["Squeezie", "Michou", "Cyprien", "toți trei"], a: 1, e: "Michou; Squeezie a început la 15.", g: {0: "Squeezie a început la 15 ani."}}
+- {id: "f5j-3", at: final, sec: portraits, t: mcq, q: "„Il aime la culture japonaise.”", o: ["Squeezie", "Michou", "Cyprien", "niciunul"], a: 0, e: "Squeezie e cel pasionat de cultura japoneză."}
+- {id: "f5j-4", at: final, sec: etude, t: mcq, q: "„Un abonné” înseamnă:", o: ["un abonament", "un abonat", "o reclamă", "un canal"], a: 1, e: "Persoana care urmărește canalul.", g: {0: "Abonamentul e *un abonnement*. *Un abonné* e o persoană."}}
+- {id: "f5j-5", at: final, sec: risques, t: tf, q: "YouTube verifică toate videoclipurile înainte de publicare.", a: false, e: "Tout est ouvert: le publică fără să le verifice înainte.", g: "Sunt prea multe clipuri ca să fie verificate înainte. De aceea ai grijă ce urmărești."}
+- {id: "f5j-6", at: final, sec: portraits, t: tf, q: "Din mai 2024, Tibo InShape are cei mai mulți abonați dintre youtuberii francezi.", a: true, e: "În mai 2024 l-a depășit pe Squeezie."}
+- {id: "f5j-7", at: final, sec: risques, t: mcq, q: "„On ne voit pas le temps passer” înseamnă:", o: ["nu vezi ceasul", "nu-ți dai seama cât timp trece", "nu ai timp", "timpul stă pe loc"], a: 1, e: "*On ne voit pas le temps passer* = nu-ți dai seama cât timp trece.", g: {0: "Ai tradus cuvânt cu cuvânt. *Voir le temps passer* e o expresie despre cum trece timpul."}}
+- {id: "f5j-8", at: final, sec: etude, t: mcq, q: "„Les sondés” sunt:", o: ["cei care au făcut sondajul", "cei întrebați în sondaj", "youtuberii", "părinții"], a: 1, e: "*Les sondés* = cei întrebați în sondaj.", g: {0: "Cei care fac sondajul pun întrebările. *Les sondés* răspund."}}

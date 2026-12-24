@@ -81,15 +81,15 @@ linkuri_subsol:
 - ["lire-routines.html", "Lecția anterioară: Je lis et je comprends : des journées bien remplies"]
 - ["projet-menu.html", "Lecția următoare: Projet de groupe : un menu français"]
 intrebari:
-- {"id": "f2j-m1", "at": "petit-dejeuner", "sec": "petit-dejeuner", "t": "mcq", "q": "O „tartine” este:", "o": ["o felie de pâine cu unt sau dulceață", "un croissant", "o supă", "un fruct"], "a": 0, "e": "Tartină."}
-- {"id": "f2j-m2", "at": "petit-dejeuner", "sec": "petit-dejeuner", "t": "mcq", "q": "Viennoiseriile se mănâncă, de obicei:", "o": ["la weekend", "zilnic", "noaptea", "la cină"], "a": 0, "e": "Weekend."}
-- {"id": "f2j-m3", "at": "repas", "sec": "repas", "t": "mcq", "q": "„Du café” e:", "o": ["o băutură caldă", "un lactat", "un fruct", "un dulce"], "a": 0, "e": "Boisson chaude."}
-- {"id": "f2j-m4", "at": "repas", "sec": "repas", "t": "tf", "q": "Micul dejun are cinci categorii de aliment.", "a": true, "e": "Cinq."}
-- {"id": "f2j-1", "at": "final", "sec": "petit-dejeuner", "t": "mcq", "q": "„Un produit laitier” este:", "o": ["du yaourt", "du pain", "du miel", "du café"], "a": 0, "e": "Yaourt."}
-- {"id": "f2j-2", "at": "final", "sec": "petit-dejeuner", "t": "mcq", "q": "Produs din cereale:", "o": ["du pain", "du lait", "de la confiture", "du jus"], "a": 0, "e": "Pain."}
-- {"id": "f2j-3", "at": "final", "sec": "petit-dejeuner", "t": "mcq", "q": "Produs dulce:", "o": ["de la confiture", "du pain", "du lait", "du café"], "a": 0, "e": "Confiture."}
+- {"id": "f2j-m1", "at": "petit-dejeuner", "sec": "petit-dejeuner", "t": "mcq", "q": "O „tartine” este:", "o": ["o felie de pâine cu unt sau dulceață", "un croissant", "o supă", "un fruct"], "a": 0, "e": "*Une tartine* = o felie de pâine cu unt, gem sau miere."}
+- {"id": "f2j-m2", "at": "petit-dejeuner", "sec": "petit-dejeuner", "t": "mcq", "q": "Viennoiseriile se mănâncă, de obicei:", "o": ["la weekend", "zilnic", "noaptea", "la cină"], "a": 0, "e": "După manual, *les viennoiseries* se mănâncă mai ales *le week-end*."}
+- {"id": "f2j-m3", "at": "repas", "sec": "repas", "t": "mcq", "q": "„Du café” e:", "o": ["o băutură caldă", "un lactat", "un fruct", "un dulce"], "a": 0, "e": "*Du café* = o băutură caldă."}
+- {"id": "f2j-m4", "at": "repas", "sec": "repas", "t": "tf", "q": "Micul dejun are cinci categorii de alimente.", "a": true, "e": "Sunt cinci: băutură caldă, produs din cereale, lactat, fruct (sau suc) și ceva dulce."}
+- {"id": "f2j-1", "at": "final", "sec": "petit-dejeuner", "t": "mcq", "q": "„Un produit laitier” este:", "o": ["du yaourt", "du pain", "du miel", "du café"], "a": 0, "e": "*Un produit laitier* = un produs din lapte: *du yaourt, du fromage*."}
+- {"id": "f2j-2", "at": "final", "sec": "petit-dejeuner", "t": "mcq", "q": "Produs din cereale:", "o": ["du pain", "du lait", "de la confiture", "du jus"], "a": 0, "e": "*Le pain* e făcut din făină, deci din cereale."}
+- {"id": "f2j-3", "at": "final", "sec": "petit-dejeuner", "t": "mcq", "q": "Produs dulce:", "o": ["de la confiture", "du pain", "du lait", "du café"], "a": 0, "e": "*La confiture* = gemul, un produs dulce."}
 - {"id": "f2j-4", "at": "final", "sec": "petit-dejeuner", "t": "match", "q": "Asociază.", "pairs": [["du thé", "boisson chaude"], ["du fromage blanc", "produit laitier"], ["des céréales", "produit céréalier"], ["du miel", "produit sucré"]], "e": "Categorii."}
-- {"id": "f2j-5", "at": "final", "sec": "petit-dejeuner", "t": "tf", "q": "Francezii înmoaie uneori tartina în cafea.", "a": true, "e": "Trempent."}
-- {"id": "f2j-6", "at": "final", "sec": "repas", "t": "tf", "q": "Viennoiseriile se mănâncă în fiecare zi (după manual).", "a": false, "e": "Weekend."}
-- {"id": "f2j-7", "at": "final", "sec": "repas", "t": "mcq", "q": "Care e „emblema” micului dejun francez (manual)?", "o": ["croissants, jus d'orange, café", "supă, cartofi", "pizza, cola", "paste, vin"], "a": 0, "e": "Emblematice."}
-- {"id": "f2j-8", "at": "final", "sec": "repas", "t": "tf", "q": "Obiceiurile alimentare diferă de la familie la familie.", "a": true, "e": "Tendință."}
+- {"id": "f2j-5", "at": "final", "sec": "petit-dejeuner", "t": "tf", "q": "Francezii înmoaie uneori tartina în cafea.", "a": true, "e": "*Ils trempent la tartine dans le café.* *Tremper* = a înmuia."}
+- {"id": "f2j-6", "at": "final", "sec": "repas", "t": "tf", "q": "Viennoiseriile se mănâncă în fiecare zi (după manual).", "a": false, "e": "După manual, *les viennoiseries* se mănâncă mai ales *le week-end*.", "g": "Croissantele sunt pentru zilele libere. În timpul săptămânii se mănâncă mai des tartine."}
+- {"id": "f2j-7", "at": "final", "sec": "repas", "t": "mcq", "q": "Care e „emblema” micului dejun francez (manual)?", "o": ["croissants, jus d'orange, café", "supă, cartofi", "pizza, cola", "paste, vin"], "a": 0, "e": "În manual, micul dejun tipic are croissante, suc de portocale și cafea."}
+- {"id": "f2j-8", "at": "final", "sec": "repas", "t": "tf", "q": "Obiceiurile alimentare diferă de la familie la familie.", "a": true, "e": "Manualul arată o tendință. Fiecare familie are obiceiurile ei."}

@@ -82,15 +82,15 @@ linkuri_subsol:
 - ["gouts-de-france.html", "Lecția anterioară: Je m'informe : Goûts de France"]
 - ["evaluation-1-delf-a2.html", "Lecția următoare: Évaluation 1 : entraînement au DELF A2"]
 intrebari:
-- {"id": "f1k-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas:", "o": ["alegeți specialitatea", "prezentați", "ilustrați", "scrieți textul"], "a": 0, "e": "Alegerea."}
-- {"id": "f1k-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "„Les ingrédients” sunt:", "o": ["ingredientele", "rețetele", "magazinele", "prețurile"], "a": 0, "e": "Ingrediente."}
-- {"id": "f1k-m3", "at": "modele", "sec": "modele", "t": "mcq", "q": "„___ farine” (fem.)", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la."}
-- {"id": "f1k-m4", "at": "modele", "sec": "modele", "t": "tf", "q": "Imaginile folosite trebuie să aibă o licență liberă.", "a": true, "e": "Cu sursa."}
-- {"id": "f1k-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["prezentați", "alegeți", "căutați", "ilustrați"], "a": 0, "e": "Présenter."}
-- {"id": "f1k-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ce intră în prezentare?", "o": ["nume, origine, ingrediente, preparare", "doar prețul", "doar numele", "doar o poză"], "a": 0, "e": "Complet."}
-- {"id": "f1k-3", "at": "final", "sec": "modele", "t": "mcq", "q": "„___ œufs” (plural)", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "Des."}
+- {"id": "f1k-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas:", "o": ["alegeți specialitatea", "prezentați", "ilustrați", "scrieți textul"], "a": 0, "e": "Întâi alegeți specialitatea, apoi căutați informații despre ea."}
+- {"id": "f1k-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "„Les ingrédients” sunt:", "o": ["ingredientele", "rețetele", "magazinele", "prețurile"], "a": 0, "e": "*Les ingrédients* = ingredientele."}
+- {"id": "f1k-m3", "at": "modele", "sec": "modele", "t": "mcq", "q": "„___ farine” (fem.)", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "*de la farine*. Partitivul la feminin: *de la*.", "g": {1: "*Du* e pentru masculin. Aici substantivul e feminin.", 2: "*De l'* se pune înaintea unei vocale. *Farine* începe cu consoană.", 3: "*Des* e pentru plural. Făina nu se numără."}}
+- {"id": "f1k-m4", "at": "modele", "sec": "modele", "t": "tf", "q": "Imaginile folosite trebuie să aibă o licență liberă.", "a": true, "e": "Alegeți imagini cu licență liberă și scrieți de unde sunt."}
+- {"id": "f1k-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["prezentați", "alegeți", "căutați", "ilustrați"], "a": 0, "e": "La sfârșit prezentați specialitatea în fața clasei."}
+- {"id": "f1k-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ce intră în prezentare?", "o": ["nume, origine, ingrediente, preparare", "doar prețul", "doar numele", "doar o poză"], "a": 0, "e": "Spuneți cum se numește, de unde vine, ce conține și cum se face."}
+- {"id": "f1k-3", "at": "final", "sec": "modele", "t": "mcq", "q": "„___ œufs” (plural)", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "*des œufs*. La plural: *des*.", "g": {1: "Forma aleasă e la singular, iar *œufs* e la plural.", 2: "Forma aleasă e la singular, iar *œufs* e la plural.", 3: "Forma aleasă e la singular, iar *œufs* e la plural."}}
 - {"id": "f1k-4", "at": "final", "sec": "modele", "t": "match", "q": "Asociază.", "pairs": [["la farine", "de la farine"], ["le lait", "du lait"], ["l'huile", "de l'huile"], ["les œufs", "des œufs"]], "e": "Partitiv."}
-- {"id": "f1k-5", "at": "final", "sec": "modele", "t": "tf", "q": "„Les choux farcis” sunt sarmale (varză umplută).", "a": true, "e": "Choux farcis."}
-- {"id": "f1k-6", "at": "final", "sec": "modele", "t": "mcq", "q": "„Beaucoup de fromage” înseamnă:", "o": ["multă brânză", "puțină brânză", "nicio brânză", "prea puțină brânză"], "a": 0, "e": "Beaucoup."}
-- {"id": "f1k-7", "at": "final", "sec": "etapes", "t": "tf", "q": "Textul are 5–6 propoziții.", "a": true, "e": "Scurt."}
-- {"id": "f1k-8", "at": "final", "sec": "etapes", "t": "mcq", "q": "De unde cauți informații?", "o": ["Internet (J'explore Internet)", "nicăieri", "doar din memorie", "de la vecin"], "a": 0, "e": "Internet."}
+- {"id": "f1k-5", "at": "final", "sec": "modele", "t": "tf", "q": "„Les choux farcis” sunt sarmale (varză umplută).", "a": true, "e": "*Les choux farcis* = varza umplută, adică sarmalele."}
+- {"id": "f1k-6", "at": "final", "sec": "modele", "t": "mcq", "q": "„Beaucoup de fromage” înseamnă:", "o": ["multă brânză", "puțină brânză", "nicio brânză", "prea puțină brânză"], "a": 0, "e": "*Beaucoup de fromage* = multă brânză.", "g": {1: "Puțină e *peu de*. *Beaucoup* e contrariul."}}
+- {"id": "f1k-7", "at": "final", "sec": "etapes", "t": "tf", "q": "Textul are 5–6 propoziții.", "a": true, "e": "Un text scurt: 5–6 propoziții."}
+- {"id": "f1k-8", "at": "final", "sec": "etapes", "t": "mcq", "q": "De unde cauți informații?", "o": ["Internet (J'explore Internet)", "nicăieri", "doar din memorie", "de la vecin"], "a": 0, "e": "*J'explore Internet* = caut pe internet."}

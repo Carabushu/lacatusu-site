@@ -89,15 +89,15 @@ linkuri_subsol:
 - ["fetes-famille.html", "Lecția anterioară: Les fêtes de famille"]
 - ["nombres-60-100.html", "Lecția următoare: Les nombres de 60 à 100"]
 intrebari:
-- {"id": "f3d-m1", "at": "vocabulaire", "sec": "vocabulaire", "t": "mcq", "q": "„Le traîneau” este:", "o": ["sania", "bradul", "steaua", "ieslea"], "a": 0, "e": "Sanie."}
-- {"id": "f3d-m2", "at": "vocabulaire", "sec": "vocabulaire", "t": "mcq", "q": "„Les rennes” sunt:", "o": ["renii", "spiridușii", "cadourile", "ghirlandele"], "a": 0, "e": "Rennes."}
-- {"id": "f3d-m3", "at": "menu", "sec": "menu", "t": "mcq", "q": "Desertul de Crăciun:", "o": ["la bûche de Noël", "la dinde", "le foie gras", "le champagne"], "a": 0, "e": "Bûche."}
-- {"id": "f3d-m4", "at": "menu", "sec": "menu", "t": "tf", "q": "Fromages vine după desert.", "a": false, "e": "Înainte."}
-- {"id": "f3d-1", "at": "final", "sec": "vocabulaire", "t": "mcq", "q": "„Le sapin” este:", "o": ["bradul", "sania", "spiridușul", "steaua"], "a": 0, "e": "Sapin."}
-- {"id": "f3d-2", "at": "final", "sec": "vocabulaire", "t": "mcq", "q": "Ce se pune în vârful bradului?", "o": ["l'étoile", "la crèche", "le renne", "le ruban"], "a": 0, "e": "Étoile."}
-- {"id": "f3d-3", "at": "final", "sec": "vocabulaire", "t": "mcq", "q": "„Le réveillon” este:", "o": ["masa festivă din noaptea de Crăciun", "o sanie", "un cadou", "un brad"], "a": 0, "e": "Réveillon."}
+- {"id": "f3d-m1", "at": "vocabulaire", "sec": "vocabulaire", "t": "mcq", "q": "„Le traîneau” este:", "o": ["sania", "bradul", "steaua", "ieslea"], "a": 0, "e": "*Le traîneau* = sania."}
+- {"id": "f3d-m2", "at": "vocabulaire", "sec": "vocabulaire", "t": "mcq", "q": "„Les rennes” sunt:", "o": ["renii", "spiridușii", "cadourile", "ghirlandele"], "a": 0, "e": "*Les rennes* = renii."}
+- {"id": "f3d-m3", "at": "menu", "sec": "menu", "t": "mcq", "q": "Desertul de Crăciun:", "o": ["la bûche de Noël", "la dinde", "le foie gras", "le champagne"], "a": 0, "e": "*La bûche de Noël* = tortul rulat, în formă de buștean.", "g": {2: "*Le foie gras* se servește la început. Desertul e dulce."}}
+- {"id": "f3d-m4", "at": "menu", "sec": "menu", "t": "tf", "q": "Brânzeturile (les fromages) vin după desert.", "a": false, "e": "Brânzeturile se servesc înainte de desert, după felul principal.", "g": "În România se mănâncă rar brânză la sfârșit. În Franța ea vine chiar înaintea dulcelui."}
+- {"id": "f3d-1", "at": "final", "sec": "vocabulaire", "t": "mcq", "q": "„Le sapin” este:", "o": ["bradul", "sania", "spiridușul", "steaua"], "a": 0, "e": "*Le sapin* = bradul."}
+- {"id": "f3d-2", "at": "final", "sec": "vocabulaire", "t": "mcq", "q": "Ce se pune în vârful bradului?", "o": ["l'étoile", "la crèche", "le renne", "le ruban"], "a": 0, "e": "*L'étoile* = steaua; se pune în vârful bradului."}
+- {"id": "f3d-3", "at": "final", "sec": "vocabulaire", "t": "mcq", "q": "„Le réveillon” este:", "o": ["masa festivă din noaptea de Crăciun", "o sanie", "un cadou", "un brad"], "a": 0, "e": "*Le réveillon* = masa festivă din noaptea de Crăciun."}
 - {"id": "f3d-4", "at": "final", "sec": "vocabulaire", "t": "match", "q": "Asociază.", "pairs": [["les lutins", "aiută la jucării"], ["les rennes", "trag sania"], ["la crèche", "nașterea lui Isus"], ["l'étoile", "vârful bradului"]], "e": "Crăciun."}
-- {"id": "f3d-5", "at": "final", "sec": "vocabulaire", "t": "tf", "q": "Calendarul Adventului are surprize în fiecare zi.", "a": true, "e": "Une par jour."}
-- {"id": "f3d-6", "at": "final", "sec": "menu", "t": "mcq", "q": "Felul principal tradițional (în lecție):", "o": ["la dinde farcie aux marrons", "le saumon fumé", "la bûche", "le champagne"], "a": 0, "e": "Dinde."}
-- {"id": "f3d-7", "at": "final", "sec": "menu", "t": "mcq", "q": "Aperitivul e însoțit de:", "o": ["champagne", "lapte", "suc de mere", "ceai"], "a": 0, "e": "Champagne."}
-- {"id": "f3d-8", "at": "final", "sec": "menu", "t": "tf", "q": "„La bûche de Noël” e un tort rulat.", "a": true, "e": "Rulat."}
+- {"id": "f3d-5", "at": "final", "sec": "vocabulaire", "t": "tf", "q": "Calendarul Adventului are surprize în fiecare zi.", "a": true, "e": "*Une surprise par jour*: câte una în fiecare zi, până la Crăciun."}
+- {"id": "f3d-6", "at": "final", "sec": "menu", "t": "mcq", "q": "Felul principal tradițional (în lecție):", "o": ["la dinde farcie aux marrons", "le saumon fumé", "la bûche", "le champagne"], "a": 0, "e": "*La dinde farcie aux marrons* = curcanul umplut cu castane, felul principal.", "g": {2: "*La bûche* e desertul. Felul principal e o friptură."}}
+- {"id": "f3d-7", "at": "final", "sec": "menu", "t": "mcq", "q": "Aperitivul e însoțit de:", "o": ["champagne", "lapte", "suc de mere", "ceai"], "a": 0, "e": "La aperitivul de Crăciun se bea, tradițional, șampanie: *du champagne*."}
+- {"id": "f3d-8", "at": "final", "sec": "menu", "t": "tf", "q": "„La bûche de Noël” e un tort rulat.", "a": true, "e": "*La bûche* e un blat cu cremă, rulat ca să semene cu un buștean."}

@@ -97,15 +97,15 @@ linkuri_subsol:
 - ["sorienter.html", "Lecția anterioară: S'orienter dans l'espace"]
 - ["voyage-tourisme.html", "Lecția următoare: Je découvre les mots : voyage et tourisme"]
 intrebari:
-- {"id": "f8d-m1", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "Unde vezi tablouri și sculpturi?", "o": ["au musée", "au stade", "à la piscine", "à la gare"], "a": 0, "e": "Musée."}
-- {"id": "f8d-m2", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "„Un stade” este:", "o": ["un stadion", "un muzeu", "un hotel", "o gară"], "a": 0, "e": "Stade."}
-- {"id": "f8d-m3", "at": "hotel", "sec": "hotel", "t": "mcq", "q": "„Réserver une chambre” înseamnă:", "o": ["a rezerva o cameră", "a vizita un muzeu", "a cumpăra un bilet", "a lua un tren"], "a": 0, "e": "Réserver."}
-- {"id": "f8d-m4", "at": "hotel", "sec": "hotel", "t": "tf", "q": "„Petit-déjeuner inclus” înseamnă micul dejun inclus.", "a": true, "e": "Inclus."}
-- {"id": "f8d-1", "at": "final", "sec": "lieux", "t": "mcq", "q": "Unde cumperi medicamente?", "o": ["à la pharmacie", "à la librairie", "à la poste", "au stade"], "a": 0, "e": "Pharmacie."}
-- {"id": "f8d-2", "at": "final", "sec": "lieux", "t": "mcq", "q": "Unde cumperi timbre?", "o": ["à la poste", "à la gare", "au musée", "au stade"], "a": 0, "e": "Poste."}
-- {"id": "f8d-3", "at": "final", "sec": "lieux", "t": "mcq", "q": "Unde iei trenul?", "o": ["à la gare", "à la poste", "à la piscine", "à l'école"], "a": 0, "e": "Gare."}
+- {"id": "f8d-m1", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "Unde vezi tablouri și sculpturi?", "o": ["au musée", "au stade", "à la piscine", "à la gare"], "a": 0, "e": "*Au musée* = la muzeu: *des tableaux et des sculptures*."}
+- {"id": "f8d-m2", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "„Un stade” este:", "o": ["un stadion", "un muzeu", "un hotel", "o gară"], "a": 0, "e": "*Un stade* = un stadion."}
+- {"id": "f8d-m3", "at": "hotel", "sec": "hotel", "t": "mcq", "q": "„Réserver une chambre” înseamnă:", "o": ["a rezerva o cameră", "a vizita un muzeu", "a cumpăra un bilet", "a lua un tren"], "a": 0, "e": "*Réserver une chambre* = a rezerva o cameră."}
+- {"id": "f8d-m4", "at": "hotel", "sec": "hotel", "t": "tf", "q": "„Petit-déjeuner inclus” înseamnă micul dejun inclus.", "a": true, "e": "*Inclus* = inclus în preț."}
+- {"id": "f8d-1", "at": "final", "sec": "lieux", "t": "mcq", "q": "Unde cumperi medicamente?", "o": ["à la pharmacie", "à la librairie", "à la poste", "au stade"], "a": 0, "e": "*À la pharmacie* = la farmacie."}
+- {"id": "f8d-2", "at": "final", "sec": "lieux", "t": "mcq", "q": "Unde cumperi timbre?", "o": ["à la poste", "à la gare", "au musée", "au stade"], "a": 0, "e": "*À la poste* = la poștă: *des timbres*."}
+- {"id": "f8d-3", "at": "final", "sec": "lieux", "t": "mcq", "q": "Unde iei trenul?", "o": ["à la gare", "à la poste", "à la piscine", "à l'école"], "a": 0, "e": "*À la gare* = la gară."}
 - {"id": "f8d-4", "at": "final", "sec": "lieux", "t": "match", "q": "Asociază locul cu ce faci acolo.", "pairs": [["la piscine", "înoți"], ["la librairie", "cumperi cărți"], ["la pharmacie", "cumperi medicamente"], ["la poste", "cumperi timbre"]], "e": "Locuri."}
-- {"id": "f8d-5", "at": "final", "sec": "lieux", "t": "tf", "q": "„Un gratte-ciel” e o clădire foarte joasă.", "a": false, "e": "Foarte înaltă."}
-- {"id": "f8d-6", "at": "final", "sec": "hotel", "t": "mcq", "q": "Cum întrebi prețul?", "o": ["Combien ça coûte ?", "Comment ça va ?", "Où est-ce ?", "Qui est-ce ?"], "a": 0, "e": "Combien."}
-- {"id": "f8d-7", "at": "final", "sec": "hotel", "t": "mcq", "q": "„Elle a vue sur le jardin” înseamnă:", "o": ["Are vedere spre grădină.", "E în grădină.", "E departe de grădină.", "Nu are vedere."], "a": 0, "e": "Vue sur."}
-- {"id": "f8d-8", "at": "final", "sec": "hotel", "t": "tf", "q": "La final, clientul primește o confirmare.", "a": true, "e": "Confirmation."}
+- {"id": "f8d-5", "at": "final", "sec": "lieux", "t": "tf", "q": "„Un gratte-ciel” e o clădire foarte joasă.", "a": false, "e": "*Gratter le ciel* = a zgâria cerul: *un gratte-ciel* e un zgârie-nori.", "g": "*Gratter* înseamnă a zgâria. Ca să „zgârie cerul”, clădirea trebuie să fie…?"}
+- {"id": "f8d-6", "at": "final", "sec": "hotel", "t": "mcq", "q": "Cum întrebi prețul?", "o": ["Combien ça coûte ?", "Comment ça va ?", "Où est-ce ?", "Qui est-ce ?"], "a": 0, "e": "*Combien ça coûte ?* = cât costă?", "g": {1: "*Comment* înseamnă „cum”. Prețul se cere cu „cât”.", 2: "*Où* înseamnă „unde”. Prețul se cere cu „cât”."}}
+- {"id": "f8d-7", "at": "final", "sec": "hotel", "t": "mcq", "q": "„Elle a vue sur le jardin” înseamnă:", "o": ["Are vedere spre grădină.", "E în grădină.", "E departe de grădină.", "Nu are vedere."], "a": 0, "e": "*Elle a vue sur le jardin* = Are vedere spre grădină."}
+- {"id": "f8d-8", "at": "final", "sec": "hotel", "t": "tf", "q": "La final, clientul primește o confirmare.", "a": true, "e": "*Une confirmation* = dovada că rezervarea e făcută."}

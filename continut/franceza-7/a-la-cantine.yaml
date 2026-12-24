@@ -81,15 +81,15 @@ linkuri_subsol:
 - ["evaluation-1-delf-a2.html", "Evaluare: Évaluation 1"]
 - ["moments-journee.html", "Lecția următoare: Situer dans le temps : les moments de la journée"]
 intrebari:
-- {"id": "f2a-m1", "at": "menu", "sec": "menu", "t": "mcq", "q": "„Le dessert” este:", "o": ["desertul", "aperitivul", "felul principal", "băutura"], "a": 0, "e": "Dessert."}
-- {"id": "f2a-m2", "at": "menu", "sec": "menu", "t": "mcq", "q": "„Se dépêcher” înseamnă:", "o": ["a se grăbi", "a se odihni", "a mânca", "a pleca"], "a": 0, "e": "Se grăbi."}
-- {"id": "f2a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Tom are antrenament la ora 13.", "a": true, "e": "À treize heures."}
-- {"id": "f2a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce preferă Léa?", "o": ["le poulet rôti", "le poisson", "les pâtes", "la soupe"], "a": 0, "e": "Poulet rôti."}
-- {"id": "f2a-1", "at": "final", "sec": "menu", "t": "mcq", "q": "„Une entrée” este:", "o": ["un aperitiv", "un desert", "o băutură", "un cuțit"], "a": 0, "e": "Entrée."}
-- {"id": "f2a-2", "at": "final", "sec": "menu", "t": "mcq", "q": "„La cantine” este:", "o": ["cantina școlii", "biblioteca", "curtea", "sala de sport"], "a": 0, "e": "Cantine."}
-- {"id": "f2a-3", "at": "final", "sec": "menu", "t": "mcq", "q": "„Il est midi et quart” înseamnă:", "o": ["e prânzul și un sfert", "e miezul nopții", "e ora 12 fix", "e 11 fără un sfert"], "a": 0, "e": "12:15."}
+- {"id": "f2a-m1", "at": "menu", "sec": "menu", "t": "mcq", "q": "„Le dessert” este:", "o": ["desertul", "aperitivul", "felul principal", "băutura"], "a": 0, "e": "*Le dessert* = desertul.", "g": {1: "Aperitivul se servește la început: *l'entrée*. *Le dessert* e la sfârșit."}}
+- {"id": "f2a-m2", "at": "menu", "sec": "menu", "t": "mcq", "q": "„Se dépêcher” înseamnă:", "o": ["a se grăbi", "a se odihni", "a mânca", "a pleca"], "a": 0, "e": "*Se dépêcher* = a se grăbi."}
+- {"id": "f2a-m3", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "Tom are antrenament la ora 13.", "a": true, "e": "În dialog: *j'ai entraînement à treize heures*."}
+- {"id": "f2a-m4", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Ce preferă Léa?", "o": ["le poulet rôti", "le poisson", "les pâtes", "la soupe"], "a": 0, "e": "În dialog: *je préfère le poulet rôti* = prefer puiul fript."}
+- {"id": "f2a-1", "at": "final", "sec": "menu", "t": "mcq", "q": "„Une entrée” este:", "o": ["un aperitiv", "un desert", "o băutură", "un cuțit"], "a": 0, "e": "*Une entrée* = un aperitiv.", "g": {1: "Desertul vine la sfârșit. *Entrer* înseamnă a intra: *l'entrée* deschide masa."}}
+- {"id": "f2a-2", "at": "final", "sec": "menu", "t": "mcq", "q": "„La cantine” este:", "o": ["cantina școlii", "biblioteca", "curtea", "sala de sport"], "a": 0, "e": "*La cantine* = cantina școlii."}
+- {"id": "f2a-3", "at": "final", "sec": "menu", "t": "mcq", "q": "„Il est midi et quart” înseamnă:", "o": ["e prânzul și un sfert", "e miezul nopții", "e ora 12 fix", "e 11 fără un sfert"], "a": 0, "e": "*Il est midi et quart* = e prânzul și un sfert.", "g": {1: "Miezul nopții e *minuit*. *Midi* e la mijlocul zilei.", 2: "*Et quart* adaugă un sfert de oră. Ora fixă ar fi doar *midi*.", 3: "„Fără un sfert” e *moins le quart*. Aici e *et quart*."}}
 - {"id": "f2a-4", "at": "final", "sec": "menu", "t": "match", "q": "Asociază.", "pairs": [["le dessert", "un yaourt aux cerises"], ["le plat principal", "du poulet rôti"], ["l'entrée", "une salade verte"], ["la boisson", "de l'eau"]], "e": "Meniul."}
-- {"id": "f2a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Tom bea apă.", "a": false, "e": "Jus d'orange."}
-- {"id": "f2a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Unde merg seara?", "o": ["la ziua lui Mina", "la cinema", "la școală", "la bunici"], "a": 0, "e": "Anniversaire."}
-- {"id": "f2a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Cum spui „Eu prefer…”?", "o": ["Je préfère", "Je préfères", "Je préférons", "Je préféré"], "a": 0, "e": "Je préfère."}
-- {"id": "f2a-8", "at": "final", "sec": "menu", "t": "tf", "q": "„Un yaourt” e un produs lactat.", "a": true, "e": "Lactat."}
+- {"id": "f2a-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Tom bea apă.", "a": false, "e": "Tom bea *du jus d'orange*. Léa bea apă.", "g": "Apa o alege Léa: *Moi, de l'eau*. Tom răspunde după ea."}
+- {"id": "f2a-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Unde merg seara?", "o": ["la ziua lui Mina", "la cinema", "la școală", "la bunici"], "a": 0, "e": "*On va chez Mina pour son anniversaire.*"}
+- {"id": "f2a-7", "at": "final", "sec": "dialogue", "t": "mcq", "q": "Cum spui „Eu prefer…”?", "o": ["Je préfère", "Je préfères", "Je préférons", "Je préféré"], "a": 0, "e": "*Je préfère*: primul *é*, al doilea *è*, fără *-s* la *je*.", "g": {1: "*-s* se pune la *tu*, nu la *je*.", 2: "*-ons* merge cu *nous*. Aici subiectul e *je*.", 3: "Uită-te la ultimul *e*: la verbele în *-er*, *je* nu are accent pe terminație."}}
+- {"id": "f2a-8", "at": "final", "sec": "menu", "t": "tf", "q": "„Un yaourt” e un produs lactat.", "a": true, "e": "*Un yaourt* = un iaurt, făcut din lapte."}

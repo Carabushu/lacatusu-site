@@ -113,15 +113,15 @@ linkuri_subsol:
 - ["bilan-2.html", "Lecția anterioară: Bilan 2"]
 - ["teste-u8.html", "Teste recapitulative cu notă"]
 intrebari:
-- {"id": "f8x-m1", "at": "oral", "sec": "oral", "t": "mcq", "q": "La documentul 1, ce faci întâi?", "o": ["citești întrebările", "scrii eseul", "pleci", "dormi"], "a": 0, "e": "Întrebările."}
-- {"id": "f8x-m2", "at": "oral", "sec": "oral", "t": "tf", "q": "Proba de ascultare are 25 de puncte.", "a": true, "e": "12 + 9 + 4."}
-- {"id": "f8x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„Comment te déplaces-tu ?” cere:", "o": ["mijlocul de transport", "prețul", "ora", "numele"], "a": 0, "e": "Cum te deplasezi."}
-- {"id": "f8x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "Fête de la Nature durează:", "o": ["cinci zile", "o zi", "o lună", "un an"], "a": 0, "e": "Cinci."}
-- {"id": "f8x-1", "at": "final", "sec": "oral", "t": "mcq", "q": "„À pied” înseamnă:", "o": ["pe jos", "cu metroul", "cu mașina", "cu avionul"], "a": 0, "e": "À pied."}
-- {"id": "f8x-2", "at": "final", "sec": "oral", "t": "mcq", "q": "Reclama la fermă: vizite:", "o": ["miercurea și sâmbăta", "în fiecare zi", "doar duminica", "niciodată"], "a": 0, "e": "Mercredis et samedis."}
-- {"id": "f8x-3", "at": "final", "sec": "orale", "t": "mcq", "q": "„Qu'est-ce que tu aimes faire le soir ?” cere:", "o": ["ce faci seara", "unde locuiești", "cât costă", "cine ești"], "a": 0, "e": "Seara."}
-- {"id": "f8x-4", "at": "final", "sec": "ecrits", "t": "tf", "q": "Fête de la Nature există în Franța din 2007.", "a": true, "e": "2007."}
-- {"id": "f8x-5", "at": "final", "sec": "ecrits", "t": "mcq", "q": "Condițiile pentru o activitate:", "o": ["în natură, gratuită, deschisă tuturor", "doar pentru adulți", "cu plată", "în interior"], "a": 0, "e": "Trei condiții."}
-- {"id": "f8x-6", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cât de lung e textul cerut?", "o": ["80–90 de cuvinte", "5 cuvinte", "500 de cuvinte", "o pagină"], "a": 0, "e": "80–90."}
-- {"id": "f8x-7", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cum ordonezi acțiunile într-o descriere?", "o": ["d'abord, ensuite, enfin", "hier, demain, jamais", "oui, non, peut-être", "parce que, car, donc"], "a": 0, "e": "D'abord."}
-- {"id": "f8x-8", "at": "final", "sec": "ecrite", "t": "tf", "q": "O descriere de activitate trebuie să spună când și unde.", "a": true, "e": "Informații practice."}
+- {"id": "f8x-m1", "at": "oral", "sec": "oral", "t": "mcq", "q": "La documentul 1, ce faci întâi?", "o": ["citești întrebările", "scrii eseul", "pleci", "dormi"], "a": 0, "e": "Citești întâi întrebările, ca să știi ce cauți."}
+- {"id": "f8x-m2", "at": "oral", "sec": "oral", "t": "tf", "q": "Proba de ascultare are 25 de puncte.", "a": true, "e": "Cele trei documente au 12 + 9 + 4 = 25 de puncte."}
+- {"id": "f8x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„Comment te déplaces-tu ?” cere:", "o": ["mijlocul de transport", "prețul", "ora", "numele"], "a": 0, "e": "*Se déplacer* = a se deplasa. Răspuns: *À pied, en bus, à vélo.*", "g": {2: "Ora se cere cu *À quelle heure*. *Se déplacer* înseamnă a se deplasa."}}
+- {"id": "f8x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "Fête de la Nature durează:", "o": ["cinci zile", "o zi", "o lună", "un an"], "a": 0, "e": "Sărbătoarea Naturii ține cinci zile."}
+- {"id": "f8x-1", "at": "final", "sec": "oral", "t": "mcq", "q": "„À pied” înseamnă:", "o": ["pe jos", "cu metroul", "cu mașina", "cu avionul"], "a": 0, "e": "*À pied* = pe jos."}
+- {"id": "f8x-2", "at": "final", "sec": "oral", "t": "mcq", "q": "Reclama la fermă: vizite:", "o": ["miercurea și sâmbăta", "în fiecare zi", "doar duminica", "niciodată"], "a": 0, "e": "*Les mercredis et les samedis* = miercurea și sâmbăta."}
+- {"id": "f8x-3", "at": "final", "sec": "orale", "t": "mcq", "q": "„Qu'est-ce que tu aimes faire le soir ?” cere:", "o": ["ce faci seara", "unde locuiești", "cât costă", "cine ești"], "a": 0, "e": "*Le soir* = seara. Se cere ce îți place să faci atunci."}
+- {"id": "f8x-4", "at": "final", "sec": "ecrits", "t": "tf", "q": "Fête de la Nature există în Franța din 2007.", "a": true, "e": "Prima ediție a fost în 2007."}
+- {"id": "f8x-5", "at": "final", "sec": "ecrits", "t": "mcq", "q": "Condițiile pentru o activitate:", "o": ["în natură, gratuită, deschisă tuturor", "doar pentru adulți", "cu plată", "în interior"], "a": 0, "e": "Trei condiții: în natură, gratuit, deschis tuturor."}
+- {"id": "f8x-6", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cât de lung e textul cerut?", "o": ["80–90 de cuvinte", "5 cuvinte", "500 de cuvinte", "o pagină"], "a": 0, "e": "Manualul cere 80–90 de cuvinte."}
+- {"id": "f8x-7", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Cum ordonezi acțiunile într-o descriere?", "o": ["d'abord, ensuite, enfin", "hier, demain, jamais", "oui, non, peut-être", "parce que, car, donc"], "a": 0, "e": "*D'abord* = mai întâi, *ensuite* = apoi, *enfin* = la sfârșit."}
+- {"id": "f8x-8", "at": "final", "sec": "ecrite", "t": "tf", "q": "O descriere de activitate trebuie să spună când și unde.", "a": true, "e": "Fără zi, oră și loc, cititorul nu poate veni la activitate."}

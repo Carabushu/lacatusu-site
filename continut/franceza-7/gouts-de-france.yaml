@@ -87,15 +87,15 @@ linkuri_subsol:
 - ["lire-courses.html", "Lecția anterioară: Je lis et je comprends : les courses"]
 - ["projet-specialite.html", "Lecția următoare: Projet de groupe : une spécialité"]
 intrebari:
-- {"id": "f1j-m1", "at": "croissant", "sec": "croissant", "t": "mcq", "q": "Povestea croissantului din 1683 este:", "o": ["o legendă", "un fapt sigur", "o lege", "o rețetă"], "a": 0, "e": "Legendă."}
-- {"id": "f1j-m2", "at": "croissant", "sec": "croissant", "t": "mcq", "q": "Croissantul cu foi apare în:", "o": ["începutul secolului XX", "1683", "1500", "1999"], "a": 0, "e": "~1905–1915."}
-- {"id": "f1j-m3", "at": "baguette", "sec": "baguette", "t": "mcq", "q": "Baghetă intră pe lista UNESCO în:", "o": ["2022", "1993", "1683", "2010"], "a": 0, "e": "2022."}
-- {"id": "f1j-m4", "at": "baguette", "sec": "baguette", "t": "tf", "q": "Camembertul e din Normandia.", "a": true, "e": "Normandia."}
-- {"id": "f1j-1", "at": "final", "sec": "croissant", "t": "mcq", "q": "Cine a deschis la Paris o boulangerie viennoise?", "o": ["August Zang", "Marie Harel", "Napoleon", "Louis XIV"], "a": 0, "e": "Zang."}
-- {"id": "f1j-2", "at": "final", "sec": "baguette", "t": "mcq", "q": "Decretul despre pâinea tradițională e din:", "o": ["1993", "1793", "2022", "1683"], "a": 0, "e": "1993."}
-- {"id": "f1j-3", "at": "final", "sec": "baguette", "t": "mcq", "q": "Camembertul are AOP din:", "o": ["1992", "1993", "2022", "1683"], "a": 0, "e": "1992."}
-- {"id": "f1j-4", "at": "final", "sec": "baguette", "t": "tf", "q": "Marie Harel e legată de camembert.", "a": true, "e": "Brânzăreasa."}
+- {"id": "f1j-m1", "at": "croissant", "sec": "croissant", "t": "mcq", "q": "Povestea croissantului din 1683 este:", "o": ["o legendă", "un fapt sigur", "o lege", "o rețetă"], "a": 0, "e": "Se povestește des, dar nu există documente din 1683 care să o dovedească.", "g": {1: "Se spune des, dar nu există documente din acel an care să o dovedească."}}
+- {"id": "f1j-m2", "at": "croissant", "sec": "croissant", "t": "mcq", "q": "Croissantul cu foi apare în:", "o": ["începutul secolului XX", "1683", "1500", "1999"], "a": 0, "e": "Rețeta cu aluat foietat apare la începutul secolului XX, cam între 1905 și 1915.", "g": {1: "1683 e anul din legendă. Rețeta cu foi e mult mai nouă."}}
+- {"id": "f1j-m3", "at": "baguette", "sec": "baguette", "t": "mcq", "q": "Bagheta a intrat pe lista UNESCO în:", "o": ["2022", "1993", "1683", "2010"], "a": 0, "e": "Bagheta a intrat pe lista UNESCO în 2022.", "g": {1: "1993 e anul decretului despre pâinea tradițională."}}
+- {"id": "f1j-m4", "at": "baguette", "sec": "baguette", "t": "tf", "q": "Camembertul e din Normandia.", "a": true, "e": "*Le camembert* vine din Normandia, din satul cu același nume."}
+- {"id": "f1j-1", "at": "final", "sec": "croissant", "t": "mcq", "q": "Cine a deschis la Paris o boulangerie viennoise?", "o": ["August Zang", "Marie Harel", "Napoleon", "Louis XIV"], "a": 0, "e": "August Zang a deschis-o la Paris, în 1838–1839."}
+- {"id": "f1j-2", "at": "final", "sec": "baguette", "t": "mcq", "q": "Decretul despre pâinea tradițională e din:", "o": ["1993", "1793", "2022", "1683"], "a": 0, "e": "Decretul din 1993 spune cum se face *le pain de tradition française*.", "g": {2: "2022 e anul în care bagheta a intrat pe lista UNESCO."}}
+- {"id": "f1j-3", "at": "final", "sec": "baguette", "t": "mcq", "q": "Camembertul are AOP din:", "o": ["1992", "1993", "2022", "1683"], "a": 0, "e": "Camembertul are AOC din 1983 și AOP din 1992.", "g": {1: "1993 e anul decretului despre pâinea tradițională.", 2: "2022 e anul în care bagheta a intrat pe lista UNESCO."}}
+- {"id": "f1j-4", "at": "final", "sec": "baguette", "t": "tf", "q": "Marie Harel e legată de camembert.", "a": true, "e": "Se spune că brânzăreasa Marie Harel a început să-l facă în jurul lui 1791."}
 - {"id": "f1j-5", "at": "final", "sec": "baguette", "t": "match", "q": "Asociază.", "pairs": [["baghetă", "UNESCO 2022"], ["camembert", "AOP 1992"], ["masa franceză", "UNESCO 2010"], ["August Zang", "1838–1839"]], "e": "Date."}
-- {"id": "f1j-6", "at": "final", "sec": "croissant", "t": "tf", "q": "Marie-Antoinette a adus croissantul din Viena (fapt dovedit).", "a": false, "e": "Legendă."}
-- {"id": "f1j-7", "at": "final", "sec": "croissant", "t": "mcq", "q": "„Le beurre” este:", "o": ["untul", "laptele", "pâinea", "zahărul"], "a": 0, "e": "Beurre."}
-- {"id": "f1j-8", "at": "final", "sec": "baguette", "t": "tf", "q": "La test scrii ce cere manualul, chiar dacă știi că e legendă.", "a": true, "e": "Strategie."}
+- {"id": "f1j-6", "at": "final", "sec": "croissant", "t": "tf", "q": "Marie-Antoinette a adus croissantul din Viena (fapt dovedit).", "a": false, "e": "Și asta e o legendă: nu există dovezi din epocă.", "g": "Povestea sună frumos, dar cere dovezi, iar ele lipsesc."}
+- {"id": "f1j-7", "at": "final", "sec": "croissant", "t": "mcq", "q": "„Le beurre” este:", "o": ["untul", "laptele", "pâinea", "zahărul"], "a": 0, "e": "*Le beurre* = untul."}
+- {"id": "f1j-8", "at": "final", "sec": "baguette", "t": "tf", "q": "La test scrii ce cere manualul, chiar dacă știi că e legendă.", "a": true, "e": "La test răspunzi după manual; tu știi însă și adevărul."}

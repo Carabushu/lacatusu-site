@@ -85,14 +85,14 @@ linkuri_subsol:
 - ["ma-journee.html", "Lecția următoare: Recapitulare : Ma journée"]
 intrebari:
 - {"id": "f2k-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Câte părți are meniul din model?", "o": ["patru", "două", "șapte", "una"], "a": 0, "e": "Entrée, plat, dessert, boisson."}
-- {"id": "f2k-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas:", "o": ["discutați felurile", "prezentați", "votați", "ilustrați"], "a": 0, "e": "Discuter."}
-- {"id": "f2k-m3", "at": "top5", "sec": "top5", "t": "mcq", "q": "„___ farine” (fem.)", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "De la."}
-- {"id": "f2k-m4", "at": "top5", "sec": "top5", "t": "tf", "q": "Felurile din top 5 au ingrediente.", "a": true, "e": "Ingrédients."}
-- {"id": "f2k-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["prezentați și votați", "alegeți", "grupați", "ilustrați"], "a": 0, "e": "Voter."}
-- {"id": "f2k-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Voter” înseamnă:", "o": ["a vota", "a gusta", "a găti", "a cumpăra"], "a": 0, "e": "Voter."}
-- {"id": "f2k-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Savoureux” înseamnă:", "o": ["gustos", "scump", "vechi", "rece"], "a": 0, "e": "Savoureux."}
+- {"id": "f2k-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas:", "o": ["discutați felurile", "prezentați", "votați", "ilustrați"], "a": 0, "e": "Întâi discutați ce feluri vă plac, apoi alegeți, ilustrați și prezentați."}
+- {"id": "f2k-m3", "at": "top5", "sec": "top5", "t": "mcq", "q": "„___ farine” (fem.)", "o": ["de la", "du", "de l'", "des"], "a": 0, "e": "*de la farine*. Partitivul la feminin: *de la*.", "g": {1: "*Du* e pentru masculin. Aici substantivul e feminin.", 2: "*De l'* se pune înaintea unei vocale. *Farine* începe cu consoană.", 3: "*Des* e pentru plural. Făina nu se numără."}}
+- {"id": "f2k-m4", "at": "top5", "sec": "top5", "t": "tf", "q": "Felurile din top 5 au ingrediente.", "a": true, "e": "La fiecare fel scrieți *les ingrédients*, cu articolul partitiv: *du riz, de la viande*."}
+- {"id": "f2k-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["prezentați și votați", "alegeți", "grupați", "ilustrați"], "a": 0, "e": "La sfârșit prezentați meniul, iar clasa votează."}
+- {"id": "f2k-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Voter” înseamnă:", "o": ["a vota", "a gusta", "a găti", "a cumpăra"], "a": 0, "e": "*Voter* = a vota."}
+- {"id": "f2k-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Savoureux” înseamnă:", "o": ["gustos", "scump", "vechi", "rece"], "a": 0, "e": "*Savoureux* = gustos."}
 - {"id": "f2k-4", "at": "final", "sec": "etapes", "t": "match", "q": "Asociază.", "pairs": [["soupe à l'oignon", "entrée"], ["poulet rôti", "plat principal"], ["tarte aux pommes", "dessert"], ["jus de pomme", "boisson"]], "e": "Meniu."}
-- {"id": "f2k-5", "at": "final", "sec": "etapes", "t": "tf", "q": "Imaginile trebuie să aibă licență liberă.", "a": true, "e": "Cu sursa."}
-- {"id": "f2k-6", "at": "final", "sec": "top5", "t": "mcq", "q": "„___ œufs” (plural)", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "Des."}
-- {"id": "f2k-7", "at": "final", "sec": "top5", "t": "mcq", "q": "„Les sarmales” în franceză:", "o": ["les choux farcis", "les crêpes", "les pâtes", "les frites"], "a": 0, "e": "Choux farcis."}
-- {"id": "f2k-8", "at": "final", "sec": "top5", "t": "tf", "q": "Compari top 5-ul tău cu al colegilor.", "a": true, "e": "Comparați."}
+- {"id": "f2k-5", "at": "final", "sec": "etapes", "t": "tf", "q": "Imaginile trebuie să aibă licență liberă.", "a": true, "e": "Alegeți imagini cu licență liberă și scrieți de unde sunt."}
+- {"id": "f2k-6", "at": "final", "sec": "top5", "t": "mcq", "q": "„___ œufs” (plural)", "o": ["des", "du", "de la", "de l'"], "a": 0, "e": "*des œufs*. La plural: *des*.", "g": {1: "Forma aleasă e la singular, iar *œufs* e la plural.", 2: "Forma aleasă e la singular, iar *œufs* e la plural.", 3: "Forma aleasă e la singular, iar *œufs* e la plural."}}
+- {"id": "f2k-7", "at": "final", "sec": "top5", "t": "mcq", "q": "„Les sarmales” în franceză:", "o": ["les choux farcis", "les crêpes", "les pâtes", "les frites"], "a": 0, "e": "*Les choux farcis* = varza umplută, adică sarmalele."}
+- {"id": "f2k-8", "at": "final", "sec": "top5", "t": "tf", "q": "Compari top 5-ul tău cu al colegilor.", "a": true, "e": "Comparați listele și vedeți ce feluri apar la mai mulți."}

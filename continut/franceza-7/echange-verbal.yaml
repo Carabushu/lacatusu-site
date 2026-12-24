@@ -84,15 +84,15 @@ linkuri_subsol:
 - ["au-supermarche.html", "Lecția anterioară: Je repère : Au supermarché"]
 - ["exprimer-quantite.html", "Lecția următoare: Exprimer la quantité"]
 intrebari:
-- {"id": "f1b-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Cum începi o conversație la magazin?", "o": ["Bonjour", "Au revoir", "Merci", "De rien"], "a": 0, "e": "Bonjour."}
-- {"id": "f1b-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "„Et avec ceci ?” înseamnă:", "o": ["Și cu asta?", "Cu cine?", "Când?", "Unde?"], "a": 0, "e": "Et avec ceci."}
-- {"id": "f1b-m3", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Cum ceri politicos o baghetă?", "o": ["Je voudrais une baguette, s'il vous plaît.", "Donne baguette.", "Je baguette.", "Baguette ici."], "a": 0, "e": "Je voudrais."}
-- {"id": "f1b-m4", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "După „Merci” se poate răspunde „De rien”.", "a": true, "e": "Cu plăcere."}
-- {"id": "f1b-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Cum închei?", "o": ["Au revoir.", "Bonjour.", "Vous désirez ?", "Et avec ceci ?"], "a": 0, "e": "Au revoir."}
-- {"id": "f1b-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Ce sera tout ?” înseamnă:", "o": ["Asta e tot?", "Ce preț?", "Cine e?", "Ce oră e?"], "a": 0, "e": "Ce sera tout."}
-- {"id": "f1b-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "Cum răspunzi la „Merci” ?", "o": ["De rien.", "Bonjour.", "Je voudrais.", "Ça fait."], "a": 0, "e": "De rien."}
+- {"id": "f1b-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Cum începi o conversație la magazin?", "o": ["Bonjour", "Au revoir", "Merci", "De rien"], "a": 0, "e": "*Bonjour, madame.* Salutul vine primul."}
+- {"id": "f1b-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "„Et avec ceci ?” înseamnă:", "o": ["Și cu asta?", "Cu cine?", "Când?", "Unde?"], "a": 0, "e": "*Et avec ceci ?* = Și cu asta?"}
+- {"id": "f1b-m3", "at": "dialogue", "sec": "dialogue", "t": "mcq", "q": "Cum ceri politicos o baghetă?", "o": ["Je voudrais une baguette, s'il vous plaît.", "Donne baguette.", "Je baguette.", "Baguette ici."], "a": 0, "e": "*Je voudrais …, s'il vous plaît.* = aș dori …, vă rog."}
+- {"id": "f1b-m4", "at": "dialogue", "sec": "dialogue", "t": "tf", "q": "După „Merci” se poate răspunde „De rien”.", "a": true, "e": "*De rien* = cu plăcere, pentru puțin."}
+- {"id": "f1b-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Cum închei?", "o": ["Au revoir.", "Bonjour.", "Vous désirez ?", "Et avec ceci ?"], "a": 0, "e": "*Au revoir !* = la revedere. *Bonjour* e la început."}
+- {"id": "f1b-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "„Ce sera tout ?” înseamnă:", "o": ["Asta e tot?", "Ce preț?", "Cine e?", "Ce oră e?"], "a": 0, "e": "*Ce sera tout ?* = Asta e tot?"}
+- {"id": "f1b-3", "at": "final", "sec": "etapes", "t": "mcq", "q": "Cum răspunzi la „Merci” ?", "o": ["De rien.", "Bonjour.", "Je voudrais.", "Ça fait."], "a": 0, "e": "*Merci ! — De rien.* = Mulțumesc! — Cu plăcere.", "g": {1: "*Bonjour* e un salut. La „mulțumesc” răspunzi „cu plăcere”."}}
 - {"id": "f1b-4", "at": "final", "sec": "etapes", "t": "match", "q": "Asociază.", "pairs": [["Bonjour", "început"], ["Je voudrais…", "cerere"], ["Je vous dois combien ?", "preț"], ["Au revoir", "încheiere"]], "e": "Etape."}
-- {"id": "f1b-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Vânzătorul întreabă „Vous désirez ?” la început.", "a": true, "e": "Ce doriți."}
-- {"id": "f1b-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "„Ça fait 8 €” înseamnă:", "o": ["Face 8 €.", "Am 8 €.", "Costă 18 €.", "Sunt 80 €."], "a": 0, "e": "Ça fait."}
-- {"id": "f1b-7", "at": "final", "sec": "etapes", "t": "mcq", "q": "Care e mai politicos?", "o": ["Je voudrais…", "Je veux…", "Donne-moi…", "Moi, …"], "a": 0, "e": "Je voudrais."}
-- {"id": "f1b-8", "at": "final", "sec": "etapes", "t": "tf", "q": "„Je vous dois combien ?” se spune când ceri prețul.", "a": true, "e": "Plata."}
+- {"id": "f1b-5", "at": "final", "sec": "dialogue", "t": "tf", "q": "Vânzătorul întreabă „Vous désirez ?” la început.", "a": true, "e": "*Vous désirez ?* = ce doriți? Așa începe vânzătorul."}
+- {"id": "f1b-6", "at": "final", "sec": "dialogue", "t": "mcq", "q": "„Ça fait 8 €” înseamnă:", "o": ["Face 8 €.", "Am 8 €.", "Costă 18 €.", "Sunt 80 €."], "a": 0, "e": "*Ça fait 8 €* = Face 8 €."}
+- {"id": "f1b-7", "at": "final", "sec": "etapes", "t": "mcq", "q": "Care e mai politicos?", "o": ["Je voudrais…", "Je veux…", "Donne-moi…", "Moi, …"], "a": 0, "e": "*Je voudrais* = aș dori. *Je veux* = vreau, și sună repezit.", "g": {1: "*Je veux* e corect, dar sună ca un ordin. Există o formă mai blândă.", 2: "*Donne-moi* e un ordin, și încă la *tu*."}}
+- {"id": "f1b-8", "at": "final", "sec": "etapes", "t": "tf", "q": "„Je vous dois combien ?” se spune când ceri prețul.", "a": true, "e": "*Je vous dois combien ?* = cât vă datorez?"}

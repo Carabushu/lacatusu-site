@@ -85,15 +85,15 @@ linkuri_subsol:
 - ["decrire-evenement.html", "Lecția anterioară: Décrire un événement"]
 - ["fete-de-noel.html", "Lecția următoare: La fête de Noël"]
 intrebari:
-- {"id": "f3c-m1", "at": "objets", "sec": "objets", "t": "mcq", "q": "„Une bougie” este:", "o": ["o lumânare", "un balon", "un tort", "un cadou"], "a": 0, "e": "Bougie."}
-- {"id": "f3c-m2", "at": "objets", "sec": "objets", "t": "mcq", "q": "„Gonfler” se folosește cu:", "o": ["les ballons", "les bougies", "les cadeaux", "les amis"], "a": 0, "e": "Ballons."}
-- {"id": "f3c-m3", "at": "voeux", "sec": "voeux", "t": "mcq", "q": "1 ianuarie:", "o": ["Bonne année !", "Joyeux Noël !", "Bon appétit !", "Bonne nuit !"], "a": 0, "e": "Bonne année."}
-- {"id": "f3c-m4", "at": "voeux", "sec": "voeux", "t": "tf", "q": "Sufli lumânările.", "a": true, "e": "Souffler les bougies."}
-- {"id": "f3c-1", "at": "final", "sec": "objets", "t": "mcq", "q": "„Un ballon” este:", "o": ["un balon", "un tort", "un cadou", "o lumânare"], "a": 0, "e": "Ballon."}
-- {"id": "f3c-2", "at": "final", "sec": "objets", "t": "mcq", "q": "„Le ruban” este:", "o": ["panglica", "lumânarea", "tortul", "balonul"], "a": 0, "e": "Ruban."}
-- {"id": "f3c-3", "at": "final", "sec": "objets", "t": "mcq", "q": "„Inviter” înseamnă:", "o": ["a invita", "a oferi", "a sufla", "a decora"], "a": 0, "e": "Inviter."}
+- {"id": "f3c-m1", "at": "objets", "sec": "objets", "t": "mcq", "q": "„Une bougie” este:", "o": ["o lumânare", "un balon", "un tort", "un cadou"], "a": 0, "e": "*Une bougie* = o lumânare."}
+- {"id": "f3c-m2", "at": "objets", "sec": "objets", "t": "mcq", "q": "„Gonfler” se folosește cu:", "o": ["les ballons", "les bougies", "les cadeaux", "les amis"], "a": 0, "e": "*Gonfler les ballons* = a umfla baloanele. Lumânările se suflă: *souffler*.", "g": {1: "Lumânările se suflă: *souffler les bougies*. *Gonfler* înseamnă a umfla."}}
+- {"id": "f3c-m3", "at": "voeux", "sec": "voeux", "t": "mcq", "q": "1 ianuarie:", "o": ["Bonne année !", "Joyeux Noël !", "Bon appétit !", "Bonne nuit !"], "a": 0, "e": "*Bonne année !* = la mulți ani, de Anul Nou.", "g": {1: "*Joyeux Noël* e pe 25 decembrie. 1 ianuarie începe anul."}}
+- {"id": "f3c-m4", "at": "voeux", "sec": "voeux", "t": "tf", "q": "Sufli lumânările.", "a": true, "e": "*Souffler les bougies* = a sufla în lumânări."}
+- {"id": "f3c-1", "at": "final", "sec": "objets", "t": "mcq", "q": "„Un ballon” este:", "o": ["un balon", "un tort", "un cadou", "o lumânare"], "a": 0, "e": "*Un ballon* = un balon.", "g": {1: "Tortul e *un gâteau*. *Un ballon* seamănă cu cuvântul din română."}}
+- {"id": "f3c-2", "at": "final", "sec": "objets", "t": "mcq", "q": "„Le ruban” este:", "o": ["panglica", "lumânarea", "tortul", "balonul"], "a": 0, "e": "*Le ruban* = panglica."}
+- {"id": "f3c-3", "at": "final", "sec": "objets", "t": "mcq", "q": "„Inviter” înseamnă:", "o": ["a invita", "a oferi", "a sufla", "a decora"], "a": 0, "e": "*Inviter* = a invita.", "g": {1: "A oferi e *offrir*. *Inviter* seamănă cu cuvântul din română."}}
 - {"id": "f3c-4", "at": "final", "sec": "voeux", "t": "match", "q": "Asociază.", "pairs": [["25 décembre", "Joyeux Noël !"], ["1er janvier", "Bonne année !"], ["anniversaire", "Joyeux anniversaire !"], ["fête des mères", "Bonne fête, maman !"]], "e": "Urări."}
-- {"id": "f3c-5", "at": "final", "sec": "voeux", "t": "tf", "q": "„Joyeux année” e corect.", "a": false, "e": "Bonne année."}
-- {"id": "f3c-6", "at": "final", "sec": "voeux", "t": "mcq", "q": "Ce nu e în invitație?", "o": ["numărul de pantofi", "data", "ora", "locul"], "a": 0, "e": "Nu."}
-- {"id": "f3c-7", "at": "final", "sec": "objets", "t": "mcq", "q": "„Souhaiter” înseamnă:", "o": ["a ura", "a bea", "a aștepta", "a pleca"], "a": 0, "e": "Souhaiter."}
-- {"id": "f3c-8", "at": "final", "sec": "objets", "t": "tf", "q": "„Les confettis” se aruncă la petrecere.", "a": true, "e": "Lancer."}
+- {"id": "f3c-5", "at": "final", "sec": "voeux", "t": "tf", "q": "„Joyeux année” e corect.", "a": false, "e": "*Année* e feminin, deci *bonne année*. *Joyeux* merge cu *Noël*, masculin.", "g": "*Joyeux* e masculin, iar *année* e feminin."}
+- {"id": "f3c-6", "at": "final", "sec": "voeux", "t": "mcq", "q": "Ce nu e în invitație?", "o": ["numărul de pantofi", "data", "ora", "locul"], "a": 0, "e": "O invitație spune ce, când, la ce oră și unde."}
+- {"id": "f3c-7", "at": "final", "sec": "objets", "t": "mcq", "q": "„Souhaiter” înseamnă:", "o": ["a ura", "a bea", "a aștepta", "a pleca"], "a": 0, "e": "*Souhaiter* = a ura."}
+- {"id": "f3c-8", "at": "final", "sec": "objets", "t": "tf", "q": "„Les confettis” se aruncă la petrecere.", "a": true, "e": "*Lancer des confettis* = a arunca confetti."}

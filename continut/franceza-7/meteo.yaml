@@ -75,15 +75,15 @@ linkuri_subsol:
 - ["college-ville.html", "Lecția anterioară: Je révise : les lieux du collège et la ville"]
 - ["articles-adjectifs.html", "Lecția următoare: Je révise : les articles et l'adjectif qualificatif"]
 intrebari:
-- {"id": "f0g-m1", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Il pleut” înseamnă:", "o": ["plouă", "ninge", "bate vântul", "e cald"], "a": 0, "e": "Il pleut."}
-- {"id": "f0g-m2", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Il fait froid” înseamnă:", "o": ["e frig", "e cald", "e frumos", "e ceață"], "a": 0, "e": "Froid."}
-- {"id": "f0g-m3", "at": "bulletin", "sec": "bulletin", "t": "mcq", "q": "„L'ouest” este:", "o": ["vestul", "estul", "nordul", "sudul"], "a": 0, "e": "Ouest."}
-- {"id": "f0g-m4", "at": "bulletin", "sec": "bulletin", "t": "tf", "q": "„Les températures baissent” înseamnă că scade temperatura.", "a": true, "e": "Baissent."}
-- {"id": "f0g-1", "at": "final", "sec": "temps", "t": "mcq", "q": "Cum spui „Ninge”?", "o": ["Il neige.", "Il fait neige.", "Il y a neiger.", "Il neigent."], "a": 0, "e": "Il neige."}
-- {"id": "f0g-2", "at": "final", "sec": "temps", "t": "mcq", "q": "„Il y a des nuages” înseamnă:", "o": ["sunt nori", "plouă", "ninge", "e soare"], "a": 0, "e": "Nuages."}
+- {"id": "f0g-m1", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Il pleut” înseamnă:", "o": ["plouă", "ninge", "bate vântul", "e cald"], "a": 0, "e": "*Il pleut* = plouă.", "g": {1: "Ninge e *il neige*. *La pluie* înseamnă ploaia."}}
+- {"id": "f0g-m2", "at": "temps", "sec": "temps", "t": "mcq", "q": "„Il fait froid” înseamnă:", "o": ["e frig", "e cald", "e frumos", "e ceață"], "a": 0, "e": "*Il fait froid* = e frig.", "g": {1: "E cald e *il fait chaud*. *Froid* e contrariul."}}
+- {"id": "f0g-m3", "at": "bulletin", "sec": "bulletin", "t": "mcq", "q": "„L'ouest” este:", "o": ["vestul", "estul", "nordul", "sudul"], "a": 0, "e": "*L'ouest* = vestul.", "g": {1: "Estul e *l'est*. *L'ouest* e unde apune soarele."}}
+- {"id": "f0g-m4", "at": "bulletin", "sec": "bulletin", "t": "tf", "q": "„Les températures baissent” înseamnă că scade temperatura.", "a": true, "e": "*Baisser* = a scădea; *monter* = a crește."}
+- {"id": "f0g-1", "at": "final", "sec": "temps", "t": "mcq", "q": "Cum spui „Ninge”?", "o": ["Il neige.", "Il fait neige.", "Il y a neiger.", "Il neigent."], "a": 0, "e": "*Il neige.* *Neiger* e verb: nu are nevoie de *faire*.", "g": {1: "În română „ninge” e un singur verb. Și în franceză, fără *faire*.", 2: "*Il y a* cere un substantiv: *il y a de la neige*.", 3: "*-ent* merge cu *ils*. Subiectul e *il*."}}
+- {"id": "f0g-2", "at": "final", "sec": "temps", "t": "mcq", "q": "„Il y a des nuages” înseamnă:", "o": ["sunt nori", "plouă", "ninge", "e soare"], "a": 0, "e": "*Il y a des nuages* = sunt nori."}
 - {"id": "f0g-3", "at": "final", "sec": "temps", "t": "match", "q": "Asociază.", "pairs": [["le nord", "nordul"], ["le sud", "sudul"], ["l'est", "estul"], ["l'ouest", "vestul"]], "e": "Puncte cardinale."}
-- {"id": "f0g-4", "at": "final", "sec": "temps", "t": "tf", "q": "„Il fait pleut” e corect.", "a": false, "e": "Il pleut."}
-- {"id": "f0g-5", "at": "final", "sec": "temps", "t": "mcq", "q": "„Le brouillard” este:", "o": ["ceața", "furtuna", "vântul", "gheața"], "a": 0, "e": "Brouillard."}
-- {"id": "f0g-6", "at": "final", "sec": "bulletin", "t": "mcq", "q": "Care frază e despre vânt?", "o": ["Le vent souffle fort.", "Il fait beau.", "Il gèle.", "Il neige."], "a": 0, "e": "Souffle."}
-- {"id": "f0g-7", "at": "final", "sec": "bulletin", "t": "mcq", "q": "„Un orage” este:", "o": ["o furtună", "un nor", "o ceață", "o ploaie fină"], "a": 0, "e": "Orage."}
-- {"id": "f0g-8", "at": "final", "sec": "bulletin", "t": "tf", "q": "Temperaturile pot monta sau baissent.", "a": true, "e": "Monter / baisser."}
+- {"id": "f0g-4", "at": "final", "sec": "temps", "t": "tf", "q": "„Il fait pleut” e corect.", "a": false, "e": "*Il pleut.* *Il fait* merge cu *beau, froid, chaud*.", "g": "*Fait* e în plus: *pleut* e deja verbul."}
+- {"id": "f0g-5", "at": "final", "sec": "temps", "t": "mcq", "q": "„Le brouillard” este:", "o": ["ceața", "furtuna", "vântul", "gheața"], "a": 0, "e": "*Le brouillard* = ceața."}
+- {"id": "f0g-6", "at": "final", "sec": "bulletin", "t": "mcq", "q": "Care frază e despre vânt?", "o": ["Le vent souffle fort.", "Il fait beau.", "Il gèle.", "Il neige."], "a": 0, "e": "*Le vent souffle fort.* = vântul bate tare."}
+- {"id": "f0g-7", "at": "final", "sec": "bulletin", "t": "mcq", "q": "„Un orage” este:", "o": ["o furtună", "un nor", "o ceață", "o ploaie fină"], "a": 0, "e": "*Un orage* = o furtună."}
+- {"id": "f0g-8", "at": "final", "sec": "bulletin", "t": "tf", "q": "Despre temperaturi spui „elles montent” sau „elles baissent”.", "a": true, "e": "*Les températures montent* = cresc; *elles baissent* = scad."}

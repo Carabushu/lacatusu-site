@@ -80,15 +80,15 @@ linkuri_subsol:
 - ["village-prefere.html", "Lecția anterioară: Je m'informe : Le village préféré des Français"]
 - ["mes-vacances-a-la-campagne.html", "Lecția următoare: Recapitulare : Mes vacances à la campagne"]
 intrebari:
-- {"id": "f7j-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas:", "o": ["grupuri de șase", "prezentare", "imagini", "vot"], "a": 0, "e": "Grupuri."}
-- {"id": "f7j-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "„Un diaporama” este:", "o": ["o prezentare cu diapozitive", "un tablou", "o hartă", "un dicționar"], "a": 0, "e": "Diaporama."}
-- {"id": "f7j-m3", "at": "infos", "sec": "infos", "t": "mcq", "q": "„La superficie” este:", "o": ["suprafața", "locuitorii", "tradiția", "orașul"], "a": 0, "e": "Superficie."}
-- {"id": "f7j-m4", "at": "infos", "sec": "infos", "t": "tf", "q": "Franța are 13 regiuni metropolitane.", "a": true, "e": "13."}
-- {"id": "f7j-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["prezentarea orală", "alegerea", "imaginile", "documentarea"], "a": 0, "e": "Orală."}
-- {"id": "f7j-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "Câți elevi într-un grup?", "o": ["șase", "doi", "zece", "unul"], "a": 0, "e": "Șase."}
-- {"id": "f7j-3", "at": "final", "sec": "infos", "t": "mcq", "q": "„Les habitants” sunt:", "o": ["locuitorii", "tradițiile", "castelele", "drumurile"], "a": 0, "e": "Habitants."}
+- {"id": "f7j-m1", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "Primul pas:", "o": ["grupuri de șase", "prezentare", "imagini", "vot"], "a": 0, "e": "Întâi vă împărțiți în grupuri de câte șase."}
+- {"id": "f7j-m2", "at": "etapes", "sec": "etapes", "t": "mcq", "q": "„Un diaporama” este:", "o": ["o prezentare cu diapozitive", "un tablou", "o hartă", "un dicționar"], "a": 0, "e": "*Un diaporama* = o prezentare cu diapozitive."}
+- {"id": "f7j-m3", "at": "infos", "sec": "infos", "t": "mcq", "q": "„La superficie” este:", "o": ["suprafața", "locuitorii", "tradiția", "orașul"], "a": 0, "e": "*La superficie* = suprafața."}
+- {"id": "f7j-m4", "at": "infos", "sec": "infos", "t": "tf", "q": "Franța are 13 regiuni metropolitane.", "a": true, "e": "13 regiuni în Europa; mai sunt și cele de peste mări."}
+- {"id": "f7j-1", "at": "final", "sec": "etapes", "t": "mcq", "q": "Ultimul pas:", "o": ["prezentarea orală", "alegerea", "imaginile", "documentarea"], "a": 0, "e": "La sfârșit prezentați oral regiunea în fața clasei."}
+- {"id": "f7j-2", "at": "final", "sec": "etapes", "t": "mcq", "q": "Câți elevi într-un grup?", "o": ["șase", "doi", "zece", "unul"], "a": 0, "e": "Proiectul se face în grupuri de șase elevi."}
+- {"id": "f7j-3", "at": "final", "sec": "infos", "t": "mcq", "q": "„Les habitants” sunt:", "o": ["locuitorii", "tradițiile", "castelele", "drumurile"], "a": 0, "e": "*Les habitants* = locuitorii."}
 - {"id": "f7j-4", "at": "final", "sec": "infos", "t": "match", "q": "Asociază.", "pairs": [["la superficie", "suprafața"], ["les habitants", "locuitorii"], ["une tradition", "o tradiție"], ["une ville", "un oraș"]], "e": "Informații."}
-- {"id": "f7j-5", "at": "final", "sec": "infos", "t": "tf", "q": "Imaginile au nevoie de sursă și licență liberă.", "a": true, "e": "Sursa."}
-- {"id": "f7j-6", "at": "final", "sec": "infos", "t": "mcq", "q": "„Où est-elle située ?” cere:", "o": ["locul", "data", "motivul", "prețul"], "a": 0, "e": "Locul."}
-- {"id": "f7j-7", "at": "final", "sec": "etapes", "t": "tf", "q": "Prezentarea se termină cu întrebările colegilor.", "a": true, "e": "Répondre."}
-- {"id": "f7j-8", "at": "final", "sec": "infos", "t": "mcq", "q": "„Une région” e de genul:", "o": ["feminin", "masculin", "neutru", "plural"], "a": 0, "e": "La région."}
+- {"id": "f7j-5", "at": "final", "sec": "infos", "t": "tf", "q": "Imaginile au nevoie de sursă și licență liberă.", "a": true, "e": "Alegeți imagini cu licență liberă și scrieți de unde sunt."}
+- {"id": "f7j-6", "at": "final", "sec": "infos", "t": "mcq", "q": "„Où est-elle située ?” cere:", "o": ["locul", "data", "motivul", "prețul"], "a": 0, "e": "*Où* = unde: *Elle est située dans l'est de la France.*"}
+- {"id": "f7j-7", "at": "final", "sec": "etapes", "t": "tf", "q": "Prezentarea se termină cu întrebările colegilor.", "a": true, "e": "La final răspundeți la întrebările colegilor."}
+- {"id": "f7j-8", "at": "final", "sec": "infos", "t": "mcq", "q": "„Une région” e de genul:", "o": ["feminin", "masculin", "neutru", "plural"], "a": 0, "e": "*Une région, la région*: feminin.", "g": {1: "*Une* arată genul: *un* ar fi masculin."}}

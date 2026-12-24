@@ -81,15 +81,15 @@ linkuri_subsol:
 - ["corps-sante.html", "Lecția anterioară: Je révise : le corps humain et la santé"]
 - ["meteo.html", "Lecția următoare: Je révise : la météo"]
 intrebari:
-- {"id": "f0f-m1", "at": "college", "sec": "college", "t": "mcq", "q": "Unde iei prânzul la școală?", "o": ["à la cantine", "au gymnase", "au laboratoire", "à la bibliothèque"], "a": 0, "e": "Cantine."}
-- {"id": "f0f-m2", "at": "college", "sec": "college", "t": "mcq", "q": "Unde faci sport?", "o": ["au gymnase", "à la cantine", "à la bibliothèque", "en classe"], "a": 0, "e": "Gymnase."}
-- {"id": "f0f-m3", "at": "ville", "sec": "ville", "t": "mcq", "q": "„Un quartier” este:", "o": ["un cartier", "o stradă", "un parc", "o piață"], "a": 0, "e": "Quartier."}
-- {"id": "f0f-m4", "at": "ville", "sec": "ville", "t": "tf", "q": "„Des espaces verts” înseamnă spații verzi.", "a": true, "e": "Espaces verts."}
-- {"id": "f0f-1", "at": "final", "sec": "college", "t": "mcq", "q": "Unde faci experimente?", "o": ["au laboratoire", "à la cantine", "au gymnase", "dans la cour"], "a": 0, "e": "Laboratoire."}
-- {"id": "f0f-2", "at": "final", "sec": "college", "t": "mcq", "q": "„La cour” este:", "o": ["curtea", "scara", "poarta", "clasa"], "a": 0, "e": "Cour."}
+- {"id": "f0f-m1", "at": "college", "sec": "college", "t": "mcq", "q": "Unde iei prânzul la școală?", "o": ["à la cantine", "au gymnase", "au laboratoire", "à la bibliothèque"], "a": 0, "e": "*On déjeune à la cantine.*", "g": {3: "*La bibliothèque* e pentru cărți. Prânzul se ia în altă parte."}}
+- {"id": "f0f-m2", "at": "college", "sec": "college", "t": "mcq", "q": "Unde faci sport?", "o": ["au gymnase", "à la cantine", "à la bibliothèque", "en classe"], "a": 0, "e": "*Le gymnase* = sala de sport. E un prieten fals: gimnaziul e *le collège*."}
+- {"id": "f0f-m3", "at": "ville", "sec": "ville", "t": "mcq", "q": "„Un quartier” este:", "o": ["un cartier", "o stradă", "un parc", "o piață"], "a": 0, "e": "*Un quartier* = un cartier."}
+- {"id": "f0f-m4", "at": "ville", "sec": "ville", "t": "tf", "q": "„Des espaces verts” înseamnă spații verzi.", "a": true, "e": "*Des espaces verts* = parcuri și grădini."}
+- {"id": "f0f-1", "at": "final", "sec": "college", "t": "mcq", "q": "Unde faci experimente?", "o": ["au laboratoire", "à la cantine", "au gymnase", "dans la cour"], "a": 0, "e": "*Au laboratoire* = în laborator.", "g": {2: "*Le gymnase* e sala de sport, nu gimnaziul."}}
+- {"id": "f0f-2", "at": "final", "sec": "college", "t": "mcq", "q": "„La cour” este:", "o": ["curtea", "scara", "poarta", "clasa"], "a": 0, "e": "*La cour* = curtea."}
 - {"id": "f0f-3", "at": "final", "sec": "college", "t": "match", "q": "Asociază.", "pairs": [["la cantine", "iei prânzul"], ["le gymnase", "faci sport"], ["la bibliothèque", "împrumuți cărți"], ["le laboratoire", "faci experimente"]], "e": "Locuri."}
-- {"id": "f0f-4", "at": "final", "sec": "college", "t": "tf", "q": "„À la laboratoire” e corect.", "a": false, "e": "Au laboratoire."}
-- {"id": "f0f-5", "at": "final", "sec": "ville", "t": "mcq", "q": "„Un commissariat de police” este:", "o": ["o secție de poliție", "o farmacie", "o școală", "un hotel"], "a": 0, "e": "Commissariat."}
-- {"id": "f0f-6", "at": "final", "sec": "ville", "t": "mcq", "q": "„Un centre commercial” este:", "o": ["un mall", "un parc", "un muzeu", "o gară"], "a": 0, "e": "Centre commercial."}
-- {"id": "f0f-7", "at": "final", "sec": "ville", "t": "mcq", "q": "„Des bâtiments anciens” sunt:", "o": ["clădiri vechi", "clădiri noi", "străzi lungi", "pieți mari"], "a": 0, "e": "Anciens."}
-- {"id": "f0f-8", "at": "final", "sec": "ville", "t": "tf", "q": "„De petits commerces” înseamnă magazine mici.", "a": true, "e": "Petits commerces."}
+- {"id": "f0f-4", "at": "final", "sec": "college", "t": "tf", "q": "„À la laboratoire” e corect.", "a": false, "e": "*Laboratoire* e masculin, deci *au laboratoire*.", "g": "În română „laboratorul” e neutru. În franceză e masculin, iar *à + le* se contractă."}
+- {"id": "f0f-5", "at": "final", "sec": "ville", "t": "mcq", "q": "„Un commissariat de police” este:", "o": ["o secție de poliție", "o farmacie", "o școală", "un hotel"], "a": 0, "e": "*Un commissariat de police* = o secție de poliție."}
+- {"id": "f0f-6", "at": "final", "sec": "ville", "t": "mcq", "q": "„Un centre commercial” este:", "o": ["un mall", "un parc", "un muzeu", "o gară"], "a": 0, "e": "*Un centre commercial* = un mall."}
+- {"id": "f0f-7", "at": "final", "sec": "ville", "t": "mcq", "q": "„Des bâtiments anciens” sunt:", "o": ["clădiri vechi", "clădiri noi", "străzi lungi", "pieți mari"], "a": 0, "e": "*Des bâtiments anciens* = clădiri vechi.", "g": {1: "Noi ar fi *nouveaux* sau *modernes*. *Ancien* seamănă cu „antic”."}}
+- {"id": "f0f-8", "at": "final", "sec": "ville", "t": "tf", "q": "„De petits commerces” înseamnă magazine mici.", "a": true, "e": "*De petits commerces* = magazine mici, de cartier."}

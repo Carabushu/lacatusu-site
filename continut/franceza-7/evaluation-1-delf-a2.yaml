@@ -101,15 +101,15 @@ linkuri_subsol:
 - ["projet-specialite.html", "Lecția anterioară: Projet de groupe"]
 - ["on-fait-les-courses.html", "Lecția următoare: Recapitulare"]
 intrebari:
-- {"id": "f1x-m1", "at": "oral", "sec": "oral", "t": "tf", "q": "Documentele se aud de două ori.", "a": true, "e": "De două ori."}
-- {"id": "f1x-m2", "at": "oral", "sec": "oral", "t": "mcq", "q": "„Je vais à la boucherie” înseamnă:", "o": ["merg la măcelărie", "merg la brutărie", "merg acasă", "merg la școală"], "a": 0, "e": "Boucherie."}
-- {"id": "f1x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„Le matin” înseamnă:", "o": ["dimineața", "seara", "la prânz", "noaptea"], "a": 0, "e": "Matin."}
-- {"id": "f1x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "„Nous devons faire notre lit” înseamnă:", "o": ["trebuie să ne facem patul", "ne place patul", "cumpărăm un pat", "dormim mult"], "a": 0, "e": "Devons."}
-- {"id": "f1x-1", "at": "final", "sec": "oral", "t": "mcq", "q": "Ce faci înainte de ascultare?", "o": ["citești întrebările", "scrii eseul", "pleci", "dormi"], "a": 0, "e": "Întrebările."}
-- {"id": "f1x-2", "at": "final", "sec": "orale", "t": "mcq", "q": "Care propoziție e corectă?", "o": ["Je ne mange pas de poisson.", "Je ne mange pas du poisson.", "Je mange pas de poisson.", "Je ne pas mange poisson."], "a": 0, "e": "Pas de."}
-- {"id": "f1x-3", "at": "final", "sec": "ecrits", "t": "mcq", "q": "„Une colonie de vacances” este:", "o": ["o tabără de vară", "un hotel", "un magazin", "o școală"], "a": 0, "e": "Tabără."}
-- {"id": "f1x-4", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Câte cuvinte are e-mailul?", "o": ["80–90", "8", "800", "1"], "a": 0, "e": "80–90."}
-- {"id": "f1x-5", "at": "final", "sec": "orale", "t": "tf", "q": "Poți descrie un cuvânt pe care nu-l știi.", "a": true, "e": "C'est un fruit rouge."}
-- {"id": "f1x-6", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Timpul verbelor din e-mail:", "o": ["prezent", "trecut", "condițional", "viitor"], "a": 0, "e": "Prezent."}
+- {"id": "f1x-m1", "at": "oral", "sec": "oral", "t": "tf", "q": "Documentele se aud de două ori.", "a": true, "e": "Le auzi de două ori: prima dată înțelegi ideea, a doua oară completezi."}
+- {"id": "f1x-m2", "at": "oral", "sec": "oral", "t": "mcq", "q": "„Je vais à la boucherie” înseamnă:", "o": ["merg la măcelărie", "merg la brutărie", "merg acasă", "merg la școală"], "a": 0, "e": "*Je vais à la boucherie* = merg la măcelărie.", "g": {1: "Brutăria e *la boulangerie*. *Le boucher* vinde carne."}}
+- {"id": "f1x-m3", "at": "orale", "sec": "orale", "t": "mcq", "q": "„Le matin” înseamnă:", "o": ["dimineața", "seara", "la prânz", "noaptea"], "a": 0, "e": "*Le matin* = dimineața.", "g": {1: "Seara e *le soir*. *Le matin* seamănă cu „matinal”."}}
+- {"id": "f1x-m4", "at": "ecrits", "sec": "ecrits", "t": "mcq", "q": "„Nous devons faire notre lit” înseamnă:", "o": ["trebuie să ne facem patul", "ne place patul", "cumpărăm un pat", "dormim mult"], "a": 0, "e": "*Nous devons faire notre lit* = trebuie să ne facem patul.", "g": {1: "Nu apare *aimer*. *Devons* vine de la *devoir*, a trebui."}}
+- {"id": "f1x-1", "at": "final", "sec": "oral", "t": "mcq", "q": "Ce faci înainte de ascultare?", "o": ["citești întrebările", "scrii eseul", "pleci", "dormi"], "a": 0, "e": "Citești întâi întrebările, ca să știi ce cauți când asculți."}
+- {"id": "f1x-2", "at": "final", "sec": "orale", "t": "mcq", "q": "Care propoziție e corectă?", "o": ["Je ne mange pas de poisson.", "Je ne mange pas du poisson.", "Je mange pas de poisson.", "Je ne pas mange poisson."], "a": 0, "e": "*Je ne mange pas de poisson.* După *pas*, *du* devine *de*.", "g": {1: "Negația e bună, dar *du* a rămas ca la afirmativ.", 2: "Lipsește prima parte a negației, *ne*.", 3: "*Pas* stă după verb, nu înaintea lui, iar *de* lipsește."}}
+- {"id": "f1x-3", "at": "final", "sec": "ecrits", "t": "mcq", "q": "„Une colonie de vacances” este:", "o": ["o tabără de vară", "un hotel", "un magazin", "o școală"], "a": 0, "e": "*Une colonie de vacances* = o tabără de vară."}
+- {"id": "f1x-4", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Câte cuvinte are e-mailul?", "o": ["80–90", "8", "800", "1"], "a": 0, "e": "Manualul cere un text de 80–90 de cuvinte."}
+- {"id": "f1x-5", "at": "final", "sec": "orale", "t": "tf", "q": "Poți descrie un cuvânt pe care nu-l știi.", "a": true, "e": "De exemplu, pentru căpșună: *C'est un petit fruit rouge.*"}
+- {"id": "f1x-6", "at": "final", "sec": "ecrite", "t": "mcq", "q": "Timpul verbelor din e-mail:", "o": ["prezent", "trecut", "condițional", "viitor"], "a": 0, "e": "Povestești obiceiuri, deci folosești prezentul: *je me lève, je mange*.", "g": {1: "Se povestesc obiceiuri, lucruri care se repetă, nu o întâmplare din trecut."}}
 - {"id": "f1x-7", "at": "final", "sec": "orale", "t": "match", "q": "Asociază.", "pairs": [["le matin", "dimineața"], ["à midi", "la prânz"], ["le soir", "seara"], ["la nuit", "noaptea"]], "e": "Momente."}
-- {"id": "f1x-8", "at": "final", "sec": "oral", "t": "tf", "q": "Notezi numele magazinelor și cantitățile.", "a": true, "e": "Informații."}
+- {"id": "f1x-8", "at": "final", "sec": "oral", "t": "tf", "q": "Notezi numele magazinelor și cantitățile.", "a": true, "e": "Magazinele și cantitățile sunt informațiile care se cer la întrebări."}

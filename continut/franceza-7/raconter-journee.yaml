@@ -97,15 +97,15 @@ linkuri_subsol:
 - ["moments-journee.html", "Lecția anterioară: Situer dans le temps : les moments de la journée"]
 - ["repas-journee.html", "Lecția următoare: Les repas de la journée"]
 intrebari:
-- {"id": "f2c-m1", "at": "connecteurs", "sec": "connecteurs", "t": "mcq", "q": "„D'abord” înseamnă:", "o": ["mai întâi", "apoi", "în sfârșit", "niciodată"], "a": 0, "e": "Mai întâi."}
-- {"id": "f2c-m2", "at": "connecteurs", "sec": "connecteurs", "t": "mcq", "q": "„Enfin” înseamnă:", "o": ["în sfârșit", "mai întâi", "apoi", "poate"], "a": 0, "e": "Enfin."}
-- {"id": "f2c-m3", "at": "ordre", "sec": "ordre", "t": "mcq", "q": "„Entre 8 h ___ 13 h.”", "o": ["et", "à", "de", "vers"], "a": 0, "e": "Et."}
-- {"id": "f2c-m4", "at": "ordre", "sec": "ordre", "t": "tf", "q": "Povestim ziua la prezent.", "a": true, "e": "Prezent."}
-- {"id": "f2c-1", "at": "final", "sec": "connecteurs", "t": "mcq", "q": "„Puis” înseamnă:", "o": ["apoi", "înainte", "niciodată", "mereu"], "a": 0, "e": "Puis."}
-- {"id": "f2c-2", "at": "final", "sec": "connecteurs", "t": "mcq", "q": "Cum spui „la ora 17”?", "o": ["à 17 h", "au 17 h", "dans 17 h", "vers de 17 h"], "a": 0, "e": "À 17 h."}
-- {"id": "f2c-3", "at": "final", "sec": "connecteurs", "t": "mcq", "q": "„Vers 8 heures” înseamnă:", "o": ["în jur de ora 8", "exact la ora 8", "după ora 8", "înainte de ora 8"], "a": 0, "e": "Vers."}
+- {"id": "f2c-m1", "at": "connecteurs", "sec": "connecteurs", "t": "mcq", "q": "„D'abord” înseamnă:", "o": ["mai întâi", "apoi", "în sfârșit", "niciodată"], "a": 0, "e": "*D'abord* = mai întâi.", "g": {1: "Apoi e *puis* sau *ensuite*. *D'abord* e primul pas."}}
+- {"id": "f2c-m2", "at": "connecteurs", "sec": "connecteurs", "t": "mcq", "q": "„Enfin” înseamnă:", "o": ["în sfârșit", "mai întâi", "apoi", "poate"], "a": 0, "e": "*Enfin* = în sfârșit.", "g": {1: "„Mai întâi” e *d'abord*. *Enfin* conține *fin*, sfârșit."}}
+- {"id": "f2c-m3", "at": "ordre", "sec": "ordre", "t": "mcq", "q": "„Entre 8 h ___ 13 h.”", "o": ["et", "à", "de", "vers"], "a": 0, "e": "*Entre 8 h et 13 h.* *Entre … et …* = între … și ….", "g": {1: "*À* merge cu *de*: *de 8 h à 13 h*. *Entre* are altă pereche, ca „între… și…”."}}
+- {"id": "f2c-m4", "at": "ordre", "sec": "ordre", "t": "tf", "q": "Povestim ziua la prezent.", "a": true, "e": "Povestim obiceiuri, deci folosim prezentul: *je me lève, je mange*."}
+- {"id": "f2c-1", "at": "final", "sec": "connecteurs", "t": "mcq", "q": "„Puis” înseamnă:", "o": ["apoi", "înainte", "niciodată", "mereu"], "a": 0, "e": "*Puis* = apoi."}
+- {"id": "f2c-2", "at": "final", "sec": "connecteurs", "t": "mcq", "q": "Cum spui „la ora 17”?", "o": ["à 17 h", "au 17 h", "dans 17 h", "vers de 17 h"], "a": 0, "e": "*à 17 h* = la ora 17.", "g": {1: "*Au* conține un articol. Ora stă fără articol.", 2: "*Dans 17 heures* înseamnă „peste 17 ore”."}}
+- {"id": "f2c-3", "at": "final", "sec": "connecteurs", "t": "mcq", "q": "„Vers 8 heures” înseamnă:", "o": ["în jur de ora 8", "exact la ora 8", "după ora 8", "înainte de ora 8"], "a": 0, "e": "*Vers 8 heures* = în jur de ora 8.", "g": {1: "„Exact la ora 8” e *à 8 heures*. *Vers* lasă câteva minute în plus sau în minus."}}
 - {"id": "f2c-4", "at": "final", "sec": "connecteurs", "t": "match", "q": "Asociază.", "pairs": [["d'abord", "mai întâi"], ["ensuite", "apoi"], ["enfin", "în sfârșit"], ["après", "după"]], "e": "Legături."}
-- {"id": "f2c-5", "at": "final", "sec": "ordre", "t": "tf", "q": "„Il se lève” se scrie „il se lèves”.", "a": false, "e": "Se lève."}
-- {"id": "f2c-6", "at": "final", "sec": "ordre", "t": "mcq", "q": "Ce se întâmplă primul în agenda lui Théo?", "o": ["se lever", "se coucher", "dîner", "déjeuner"], "a": 0, "e": "7 h 15."}
-- {"id": "f2c-7", "at": "final", "sec": "ordre", "t": "mcq", "q": "Cine are antrenament la 17 h?", "o": ["Théo", "Léa", "Tom", "Mina"], "a": 0, "e": "Théo."}
-- {"id": "f2c-8", "at": "final", "sec": "connecteurs", "t": "tf", "q": "„Enfin” se folosește la sfârșitul poveștii.", "a": true, "e": "Sfârșit."}
+- {"id": "f2c-5", "at": "final", "sec": "ordre", "t": "tf", "q": "„Il se lève” se scrie „il se lèves”.", "a": false, "e": "*Il se lève*: la *il* nu se pune *-s*. *-s* e la *tu te lèves*.", "g": "*-s* e la *tu te lèves*. Se aude la fel, dar la *il* nu se scrie."}
+- {"id": "f2c-6", "at": "final", "sec": "ordre", "t": "mcq", "q": "Ce se întâmplă primul în agenda lui Théo?", "o": ["se lever", "se coucher", "dîner", "déjeuner"], "a": 0, "e": "*Se lever*, la 7 h 15."}
+- {"id": "f2c-7", "at": "final", "sec": "ordre", "t": "mcq", "q": "Cine are antrenament la 17 h?", "o": ["Théo", "Léa", "Tom", "Mina"], "a": 0, "e": "În agenda lui Théo, la 17 h, scrie *entraînement de football*."}
+- {"id": "f2c-8", "at": "final", "sec": "connecteurs", "t": "tf", "q": "„Enfin” se folosește la sfârșitul poveștii.", "a": true, "e": "*D'abord, puis, ensuite, enfin*: *enfin* e ultimul."}

@@ -77,15 +77,15 @@ linkuri_subsol:
 - ["decrire-maison.html", "Lecția anterioară: Décrire sa maison et sa chambre"]
 - ["corps-sante.html", "Lecția următoare: Je révise : le corps humain et la santé"]
 intrebari:
-- {"id": "f0d-m1", "at": "cheveux", "sec": "cheveux", "t": "mcq", "q": "„Roux” înseamnă:", "o": ["roșcat", "blond", "brun", "alb"], "a": 0, "e": "Roux."}
-- {"id": "f0d-m2", "at": "cheveux", "sec": "cheveux", "t": "mcq", "q": "„Les yeux verts” înseamnă:", "o": ["ochii verzi", "părul verde", "pielea verde", "hainele verzi"], "a": 0, "e": "Yeux verts."}
-- {"id": "f0d-m3", "at": "questions", "sec": "questions", "t": "mcq", "q": "„De taille moyenne” înseamnă:", "o": ["de înălțime medie", "foarte înalt", "foarte mic", "slab"], "a": 0, "e": "Taille moyenne."}
-- {"id": "f0d-m4", "at": "questions", "sec": "questions", "t": "tf", "q": "„Marron” rămâne neschimbat la plural.", "a": true, "e": "Invariabil."}
-- {"id": "f0d-1", "at": "final", "sec": "cheveux", "t": "mcq", "q": "„Lisse” înseamnă:", "o": ["drept (despre păr)", "creț", "lung", "scurt"], "a": 0, "e": "Lisse."}
-- {"id": "f0d-2", "at": "final", "sec": "cheveux", "t": "mcq", "q": "„Bouclé” înseamnă:", "o": ["creț", "drept", "scurt", "roșcat"], "a": 0, "e": "Bouclé."}
+- {"id": "f0d-m1", "at": "cheveux", "sec": "cheveux", "t": "mcq", "q": "„Roux” înseamnă:", "o": ["roșcat", "blond", "brun", "alb"], "a": 0, "e": "*Roux* = roșcat."}
+- {"id": "f0d-m2", "at": "cheveux", "sec": "cheveux", "t": "mcq", "q": "„Les yeux verts” înseamnă:", "o": ["ochii verzi", "părul verde", "pielea verde", "hainele verzi"], "a": 0, "e": "*Les yeux verts* = ochii verzi."}
+- {"id": "f0d-m3", "at": "questions", "sec": "questions", "t": "mcq", "q": "„De taille moyenne” înseamnă:", "o": ["de înălțime medie", "foarte înalt", "foarte mic", "slab"], "a": 0, "e": "*De taille moyenne* = de înălțime medie."}
+- {"id": "f0d-m4", "at": "questions", "sec": "questions", "t": "tf", "q": "„Marron” rămâne neschimbat la plural.", "a": true, "e": "*Des yeux marron*: vine de la numele unui fruct (castana), deci nu se acordă.", "g": "Pluralul te duce la *marrons*, dar culoarea vine de la numele unui fruct."}
+- {"id": "f0d-1", "at": "final", "sec": "cheveux", "t": "mcq", "q": "„Lisse” înseamnă:", "o": ["drept (despre păr)", "creț", "lung", "scurt"], "a": 0, "e": "*Lisse* = drept (despre păr).", "g": {1: "Creț e *bouclé* sau *frisé*. *Lisse* e contrariul."}}
+- {"id": "f0d-2", "at": "final", "sec": "cheveux", "t": "mcq", "q": "„Bouclé” înseamnă:", "o": ["creț", "drept", "scurt", "roșcat"], "a": 0, "e": "*Bouclé* = creț.", "g": {1: "Drept e *lisse*. *Une boucle* e o buclă."}}
 - {"id": "f0d-3", "at": "final", "sec": "cheveux", "t": "match", "q": "Asociază.", "pairs": [["blond", "blond"], ["brun", "brun"], ["roux", "roșcat"], ["noir", "negru"]], "e": "Culori."}
-- {"id": "f0d-4", "at": "final", "sec": "cheveux", "t": "tf", "q": "„Elle est les yeux bleus” e corect.", "a": false, "e": "A les yeux."}
-- {"id": "f0d-5", "at": "final", "sec": "questions", "t": "mcq", "q": "„Comment sont tes cheveux ?” cere:", "o": ["descrierea părului", "prețul", "vârsta", "numele"], "a": 0, "e": "Cheveux."}
-- {"id": "f0d-6", "at": "final", "sec": "questions", "t": "mcq", "q": "„Elle est petite ?” — „Non, elle est…”", "o": ["de taille moyenne", "petit", "rousse blonde", "verte"], "a": 0, "e": "Taille."}
-- {"id": "f0d-7", "at": "final", "sec": "questions", "t": "mcq", "q": "Cum spui „ochi albaștri”?", "o": ["des yeux bleus", "des yeux bleue", "des yeux de bleu", "des œils bleus"], "a": 0, "e": "Yeux bleus."}
-- {"id": "f0d-8", "at": "final", "sec": "questions", "t": "tf", "q": "„Grand” are femininul „grande”.", "a": true, "e": "Grande."}
+- {"id": "f0d-4", "at": "final", "sec": "cheveux", "t": "tf", "q": "„Elle est les yeux bleus” e corect.", "a": false, "e": "*Elle a les yeux bleus.* Trăsăturile le „ai”: *avoir*.", "g": "În română spui „are ochi albaștri”. Și franceza folosește „a avea”."}
+- {"id": "f0d-5", "at": "final", "sec": "questions", "t": "mcq", "q": "„Comment sont tes cheveux ?” cere:", "o": ["descrierea părului", "prețul", "vârsta", "numele"], "a": 0, "e": "*Les cheveux* = părul. Răspuns: *Ils sont longs et bouclés.*"}
+- {"id": "f0d-6", "at": "final", "sec": "questions", "t": "mcq", "q": "„Elle est petite ?” — „Non, elle est…”", "o": ["de taille moyenne", "petit", "rousse blonde", "verte"], "a": 0, "e": "*De taille moyenne* = de înălțime medie: nici mică, nici înaltă."}
+- {"id": "f0d-7", "at": "final", "sec": "questions", "t": "mcq", "q": "Cum spui „ochi albaștri”?", "o": ["des yeux bleus", "des yeux bleue", "des yeux de bleu", "des œils bleus"], "a": 0, "e": "*Des yeux bleus*. Un ochi = *un œil*, doi ochi = *des yeux*.", "g": {1: "*Bleue* e feminin singular. *Yeux* e masculin plural.", 3: "*Un œil* are un plural cu totul diferit, neregulat.", 2: "În română spui „ochi albaștri”, fără „de”. În franceză la fel."}}
+- {"id": "f0d-8", "at": "final", "sec": "questions", "t": "tf", "q": "„Grand” are femininul „grande”.", "a": true, "e": "*Grand → grande*: + *e*."}

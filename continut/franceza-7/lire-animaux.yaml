@@ -102,15 +102,15 @@ linkuri_subsol:
 - ["elision.html", "Lecția anterioară: Coin phonétique : l'élision"]
 - ["zoo-beauval.html", "Lecția următoare: Je m'informe : le zoo de Beauval"]
 intrebari:
-- {"id": "f6i-m1", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "„S'enfuir” înseamnă:", "o": ["a fugi", "a se apropia", "a privi", "a mânca"], "a": 0, "e": "S'enfuir = a fugi."}
-- {"id": "f6i-m2", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Fetița își petrece tot mai mult timp în pădure.", "a": true, "e": "Fascinată de vulpe."}
-- {"id": "f6i-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Cine amenință animalele după text?", "o": ["l'homme", "les plantes", "le soleil", "la pluie"], "a": 0, "e": "Omul."}
-- {"id": "f6i-m4", "at": "questions", "sec": "questions", "t": "mcq", "q": "Ce soluție propun cercetătorii?", "o": ["Informer le public et donner de l'argent", "Fermer les zoos", "Chasser plus", "Rien"], "a": 0, "e": "Informare și donații."}
-- {"id": "f6i-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Le Renard et l'Enfant” este:", "o": ["un film", "o carte", "un joc", "o emisiune"], "a": 0, "e": "Film (2007)."}
-- {"id": "f6i-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Cine a regizat filmul?", "o": ["Luc Jacquet", "Luc Besson", "Walt Disney", "Michel Ocelot"], "a": 0, "e": "Luc Jacquet."}
-- {"id": "f6i-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„S'apprivoiser” înseamnă:", "o": ["a se îmblânzi", "a se speria", "a se ascunde", "a mânca"], "a": 0, "e": "A deveni mai puțin sălbatic."}
-- {"id": "f6i-4", "at": "final", "sec": "texte-a", "t": "tf", "q": "Prima întâlnire cu vulpea are loc vara.", "a": false, "e": "Toamna."}
+- {"id": "f6i-m1", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "„S'enfuir” înseamnă:", "o": ["a fugi", "a se apropia", "a privi", "a mânca"], "a": 0, "e": "S'enfuir = a fugi.", "g": {1: "A se apropia e *s'approcher*. *Fuir* înseamnă a fugi."}}
+- {"id": "f6i-m2", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Fetița își petrece tot mai mult timp în pădure.", "a": true, "e": "E fascinată de vulpe și vrea să o revadă."}
+- {"id": "f6i-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Cine amenință animalele după text?", "o": ["l'homme", "les plantes", "le soleil", "la pluie"], "a": 0, "e": "*L'homme* înseamnă aici omul, oamenii în general."}
+- {"id": "f6i-m4", "at": "questions", "sec": "questions", "t": "mcq", "q": "Ce soluție propun cercetătorii?", "o": ["Informer le public et donner de l'argent", "Fermer les zoos", "Chasser plus", "Rien"], "a": 0, "e": "Informarea publicului și donațiile pentru proiecte."}
+- {"id": "f6i-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Le Renard et l'Enfant” este:", "o": ["un film", "o carte", "un joc", "o emisiune"], "a": 0, "e": "*Le Renard et l'Enfant* e un film din 2007."}
+- {"id": "f6i-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Cine a regizat filmul?", "o": ["Luc Jacquet", "Luc Besson", "Walt Disney", "Michel Ocelot"], "a": 0, "e": "Luc Jacquet a regizat filmul, în 2007."}
+- {"id": "f6i-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„S'apprivoiser” înseamnă:", "o": ["a se îmblânzi", "a se speria", "a se ascunde", "a mânca"], "a": 0, "e": "*S'apprivoiser* = a se îmblânzi."}
+- {"id": "f6i-4", "at": "final", "sec": "texte-a", "t": "tf", "q": "Prima întâlnire cu vulpea are loc vara.", "a": false, "e": "Prima întâlnire are loc *en automne* = toamna.", "g": "*L'automne* seamănă cu „toamna”. Vara e *l'été*."}
 - {"id": "f6i-5", "at": "final", "sec": "texte-b", "t": "match", "q": "Asociază cauza cu traducerea.", "pairs": [["la déforestation", "defrișarea"], ["le braconnage", "braconajul"], ["la pollution", "poluarea"]], "e": "Cauze."}
-- {"id": "f6i-6", "at": "final", "sec": "texte-b", "t": "tf", "q": "Leul e clasificat „în pericol” (EN) de IUCN.", "a": false, "e": "Leul: vulnerabil (VU); tigrul: în pericol (EN)."}
-- {"id": "f6i-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Care e un animal din lista de text B?", "o": ["le tigre", "le dauphin", "l'écureuil", "le hérisson"], "a": 0, "e": "Tigrul."}
+- {"id": "f6i-6", "at": "final", "sec": "texte-b", "t": "tf", "q": "Leul e clasificat „în pericol” (EN) de IUCN.", "a": false, "e": "Leul: vulnerabil (VU); tigrul: în pericol (EN).", "g": "Tigrul e „în pericol” (EN). Leul e cu o treaptă mai jos, „vulnerabil” (VU)."}
+- {"id": "f6i-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Care e un animal din lista de text B?", "o": ["le tigre", "le dauphin", "l'écureuil", "le hérisson"], "a": 0, "e": "*Le tigre* = tigrul, animal amenințat."}
 - {"id": "f6i-8", "at": "final", "sec": "questions", "t": "mcq", "q": "Cu ce expresie îți dai opinia?", "o": ["Je pense que…", "Je mange que…", "Je lis que…", "Je vois que de…"], "a": 0, "e": "Je pense que… = cred că…"}

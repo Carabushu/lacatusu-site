@@ -96,15 +96,15 @@ linkuri_subsol:
 - ["lire-animaux.html", "Lecția anterioară: Je lis et je comprends"]
 - ["projet-depliant.html", "Lecția următoare: Projet de classe"]
 intrebari:
-- {"id": "f6j-m1", "at": "beauval", "sec": "beauval", "t": "mcq", "q": "Beauval se află în regiunea:", "o": ["Centre-Val de Loire", "Alsace", "Corse", "Bretagne"], "a": 0, "e": "Centre-Val de Loire."}
-- {"id": "f6j-m2", "at": "beauval", "sec": "beauval", "t": "mcq", "q": "„Soigneur junior” e un program pentru:", "o": ["copii de 10–17 ani", "adulți", "doar pentru bebeluși", "vânători"], "a": 0, "e": "10 la 17 ani."}
-- {"id": "f6j-m3", "at": "journee", "sec": "journee", "t": "mcq", "q": "Ziua Mondială a Animalelor e pe:", "o": ["4 octombrie", "1 iunie", "24 decembrie", "8 martie"], "a": 0, "e": "4 octombrie."}
-- {"id": "f6j-m4", "at": "journee", "sec": "journee", "t": "mcq", "q": "Cine a inițiat ziua?", "o": ["Heinrich Zimmermann", "Louis Pasteur", "Napoléon", "Cyprien"], "a": 0, "e": "Un activist german."}
-- {"id": "f6j-1", "at": "final", "sec": "beauval", "t": "mcq", "q": "Câte hectare are Beauval?", "o": ["40", "4", "400", "4000"], "a": 0, "e": "Circa 40 ha."}
+- {"id": "f6j-m1", "at": "beauval", "sec": "beauval", "t": "mcq", "q": "Beauval se află în regiunea:", "o": ["Centre-Val de Loire", "Alsace", "Corse", "Bretagne"], "a": 0, "e": "Beauval e în centrul Franței, în Centre-Val de Loire."}
+- {"id": "f6j-m2", "at": "beauval", "sec": "beauval", "t": "mcq", "q": "„Soigneur junior” e un program pentru:", "o": ["copii de 10–17 ani", "adulți", "doar pentru bebeluși", "vânători"], "a": 0, "e": "Programul e pentru copii de la 10 la 17 ani."}
+- {"id": "f6j-m3", "at": "journee", "sec": "journee", "t": "mcq", "q": "Ziua Mondială a Animalelor e pe:", "o": ["4 octombrie", "1 iunie", "24 decembrie", "8 martie"], "a": 0, "e": "*Le 4 octobre*, ziua Sfântului Francisc din Assisi."}
+- {"id": "f6j-m4", "at": "journee", "sec": "journee", "t": "mcq", "q": "Cine a inițiat ziua?", "o": ["Heinrich Zimmermann", "Louis Pasteur", "Napoléon", "Cyprien"], "a": 0, "e": "Heinrich Zimmermann, un activist german, a organizat-o prima dată."}
+- {"id": "f6j-1", "at": "final", "sec": "beauval", "t": "mcq", "q": "Câte hectare are Beauval?", "o": ["40", "4", "400", "4000"], "a": 0, "e": "Are cam 40 de hectare.", "g": {1: "Ai pierdut un zero: 4 hectare ar fi prea puțin pentru mii de animale.", 2: "Ai un zero în plus. Caută cifra în lecție."}}
 - {"id": "f6j-2", "at": "final", "sec": "beauval", "t": "tf", "q": "În manual, Beauval are 10.000 de animale din 600 de specii.", "a": true, "e": "Manualul dă aceste cifre (azi mai multe)."}
-- {"id": "f6j-3", "at": "final", "sec": "beauval", "t": "tf", "q": "În „animations pédagogiques”, copiii participă la hrănirea animalelor.", "a": true, "e": "Nourrissage."}
-- {"id": "f6j-4", "at": "final", "sec": "beauval", "t": "mcq", "q": "„Un soigneur” e:", "o": ["un îngrijitor", "un vizitator", "un medic de oameni", "un bilet"], "a": 0, "e": "Îngrijitor de animale."}
-- {"id": "f6j-5", "at": "final", "sec": "journee", "t": "mcq", "q": "De ce 4 octombrie?", "o": ["Ziua Sf. Francisc din Assisi", "Ziua școlii", "Anul Nou", "Ziua veveriței"], "a": 0, "e": "Patronul animalelor."}
-- {"id": "f6j-6", "at": "final", "sec": "journee", "t": "tf", "q": "Ziua a fost adoptată la Florența, în 1931.", "a": true, "e": "Congres internațional."}
+- {"id": "f6j-3", "at": "final", "sec": "beauval", "t": "tf", "q": "În „animations pédagogiques”, copiii participă la hrănirea animalelor.", "a": true, "e": "*Le nourrissage* = hrănirea animalelor."}
+- {"id": "f6j-4", "at": "final", "sec": "beauval", "t": "mcq", "q": "„Un soigneur” e:", "o": ["un îngrijitor", "un vizitator", "un medic de oameni", "un bilet"], "a": 0, "e": "*Un soigneur* = un îngrijitor.", "g": {2: "Medicul de animale e *le vétérinaire*. *Soigner* înseamnă și a îngriji."}}
+- {"id": "f6j-5", "at": "final", "sec": "journee", "t": "mcq", "q": "De ce 4 octombrie?", "o": ["Ziua Sf. Francisc din Assisi", "Ziua școlii", "Anul Nou", "Ziua veveriței"], "a": 0, "e": "Sfântul Francisc din Assisi e socotit patronul animalelor."}
+- {"id": "f6j-6", "at": "final", "sec": "journee", "t": "tf", "q": "Ziua a fost adoptată la Florența, în 1931.", "a": true, "e": "A fost hotărâtă la un congres internațional ținut la Florența, în 1931."}
 - {"id": "f6j-7", "at": "final", "sec": "journee", "t": "match", "q": "Asociază.", "pairs": [["Zimmermann", "activist german"], ["Florența", "congres, 1931"], ["Sf. Francisc", "patronul animalelor"]], "e": "Istoria zilei."}
-- {"id": "f6j-8", "at": "final", "sec": "journee", "t": "tf", "q": "Ziua se sărbătorește doar cu animale de companie.", "a": false, "e": "Toate speciile: domestice și sălbatice."}
+- {"id": "f6j-8", "at": "final", "sec": "journee", "t": "tf", "q": "Ziua se sărbătorește doar cu animale de companie.", "a": false, "e": "Toate speciile: domestice și sălbatice.", "g": "E ziua tuturor animalelor, și a celor sălbatice."}

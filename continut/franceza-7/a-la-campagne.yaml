@@ -85,15 +85,15 @@ linkuri_subsol:
 - ["parler-passe.html", "Lecția anterioară: Raconter un événement au passé"]
 - ["animaux-ferme.html", "Lecția următoare: Les animaux de la ferme"]
 intrebari:
-- {"id": "f7c-m1", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "„Un potager” este:", "o": ["o grădină de legume", "o livadă", "un câmp", "un sat"], "a": 0, "e": "Potager."}
-- {"id": "f7c-m2", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "„Un verger” este:", "o": ["o livadă", "o fermă", "un drum", "un câmp"], "a": 0, "e": "Verger."}
-- {"id": "f7c-m3", "at": "fleurs", "sec": "fleurs", "t": "mcq", "q": "Pomul care dă mere:", "o": ["un pommier", "un poirier", "un cerisier", "un prunier"], "a": 0, "e": "Pommier."}
-- {"id": "f7c-m4", "at": "fleurs", "sec": "fleurs", "t": "tf", "q": "Tournesolul se întoarce după soare.", "a": true, "e": "Tourne."}
-- {"id": "f7c-1", "at": "final", "sec": "lieux", "t": "mcq", "q": "„Un champ” este:", "o": ["un câmp", "o casă", "un drum", "un oraș"], "a": 0, "e": "Champ."}
-- {"id": "f7c-2", "at": "final", "sec": "lieux", "t": "mcq", "q": "Ce faci la țară?", "o": ["cueillir des fruits", "aller à l'opéra", "prendre le métro", "faire du shopping"], "a": 0, "e": "Cueillir."}
-- {"id": "f7c-3", "at": "final", "sec": "lieux", "t": "mcq", "q": "Ce faci la oraș?", "o": ["aller à l'opéra", "élever des animaux", "faire du jardinage", "cueillir des fruits"], "a": 0, "e": "Opéra."}
+- {"id": "f7c-m1", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "„Un potager” este:", "o": ["o grădină de legume", "o livadă", "un câmp", "un sat"], "a": 0, "e": "*Un potager* = o grădină de legume.", "g": {1: "Livada are pomi: *un verger*. În *potager* cresc legume pentru *le potage*, supa."}}
+- {"id": "f7c-m2", "at": "lieux", "sec": "lieux", "t": "mcq", "q": "„Un verger” este:", "o": ["o livadă", "o fermă", "un drum", "un câmp"], "a": 0, "e": "*Un verger* = o livadă.", "g": {3: "Câmpul e *un champ*. În *un verger* cresc pomi."}}
+- {"id": "f7c-m3", "at": "fleurs", "sec": "fleurs", "t": "mcq", "q": "Pomul care dă mere:", "o": ["un pommier", "un poirier", "un cerisier", "un prunier"], "a": 0, "e": "*Une pomme* → *un pommier*: numele pomului se termină în *-ier*.", "g": {1: "*Un poirier* face *des poires*, pere. Gândește-te cum se spune „măr”.", 2: "*Un cerisier* face *des cerises*, cireșe. Gândește-te cum se spune „măr”.", 3: "*Un prunier* face *des prunes*, prune. Gândește-te cum se spune „măr”."}}
+- {"id": "f7c-m4", "at": "fleurs", "sec": "fleurs", "t": "tf", "q": "Tournesolul se întoarce după soare.", "a": true, "e": "Numele o spune: *tourne-sol* = se întoarce după soare."}
+- {"id": "f7c-1", "at": "final", "sec": "lieux", "t": "mcq", "q": "„Un champ” este:", "o": ["un câmp", "o casă", "un drum", "un oraș"], "a": 0, "e": "*Un champ* = un câmp.", "g": {2: "Drumul e *un chemin*. Seamănă la început, dar *champ* e un teren."}}
+- {"id": "f7c-2", "at": "final", "sec": "lieux", "t": "mcq", "q": "Ce faci la țară?", "o": ["cueillir des fruits", "aller à l'opéra", "prendre le métro", "faire du shopping"], "a": 0, "e": "*Cueillir des fruits* = a culege fructe."}
+- {"id": "f7c-3", "at": "final", "sec": "lieux", "t": "mcq", "q": "Ce faci la oraș?", "o": ["aller à l'opéra", "élever des animaux", "faire du jardinage", "cueillir des fruits"], "a": 0, "e": "*Aller à l'opéra* = a merge la operă. Celelalte se fac la țară."}
 - {"id": "f7c-4", "at": "final", "sec": "fleurs", "t": "match", "q": "Asociază fructul și pomul.", "pairs": [["une poire", "un poirier"], ["une cerise", "un cerisier"], ["une prune", "un prunier"], ["une fraise", "un fraisier"]], "e": "-ier."}
-- {"id": "f7c-5", "at": "final", "sec": "fleurs", "t": "tf", "q": "Perce-neige crește sub zăpadă.", "a": true, "e": "Perce-neige."}
-- {"id": "f7c-6", "at": "final", "sec": "fleurs", "t": "mcq", "q": "Floare cu petale albe:", "o": ["une marguerite", "un iris", "un coquelicot", "un tournesol"], "a": 0, "e": "Marguerite."}
-- {"id": "f7c-7", "at": "final", "sec": "fleurs", "t": "mcq", "q": "Floare care crește în câmp:", "o": ["un coquelicot", "un iris", "un perce-neige", "une tulipe"], "a": 0, "e": "Coquelicot."}
-- {"id": "f7c-8", "at": "final", "sec": "lieux", "t": "tf", "q": "„Un chemin” e un drum.", "a": true, "e": "Chemin."}
+- {"id": "f7c-5", "at": "final", "sec": "fleurs", "t": "tf", "q": "Perce-neige crește sub zăpadă.", "a": true, "e": "*Perce-neige* = ghiocelul, floarea care „străpunge zăpada”."}
+- {"id": "f7c-6", "at": "final", "sec": "fleurs", "t": "mcq", "q": "Floare cu petale albe:", "o": ["une marguerite", "un iris", "un coquelicot", "un tournesol"], "a": 0, "e": "*Une marguerite* = margareta, cu petale albe și mijloc galben.", "g": {2: "*Un coquelicot* e macul, roșu. Aici petalele sunt albe.", 3: "*Un tournesol* are petale galbene. Aici sunt albe."}}
+- {"id": "f7c-7", "at": "final", "sec": "fleurs", "t": "mcq", "q": "Floare care crește în câmp:", "o": ["un coquelicot", "un iris", "un perce-neige", "une tulipe"], "a": 0, "e": "*Un coquelicot* = macul roșu de câmp."}
+- {"id": "f7c-8", "at": "final", "sec": "lieux", "t": "tf", "q": "„Un chemin” e un drum.", "a": true, "e": "*Un chemin* = un drum, de obicei îngust, de țară."}

@@ -82,15 +82,15 @@ linkuri_subsol:
 - ["liaison.html", "Lecția anterioară: Coin phonétique : la liaison"]
 - ["village-prefere.html", "Lecția următoare: Je m'informe : Le village préféré des Français"]
 intrebari:
-- {"id": "f7h-m1", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Mama e alergică la părul de pisică.", "a": true, "e": "Chat."}
-- {"id": "f7h-m2", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Ce animal e „peut-être” acceptat?", "o": ["un poisson", "un chien", "un chat", "un cheval"], "a": 0, "e": "Poisson."}
-- {"id": "f7h-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Câte zile e vizita?", "o": ["o săptămână", "o zi", "două ore", "o lună"], "a": 0, "e": "Semaine."}
-- {"id": "f7h-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "Ferma e deschisă publicului sâmbăta.", "a": true, "e": "Samedi."}
-- {"id": "f7h-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Un vétérinaire” este:", "o": ["un medic veterinar", "un fermier", "un profesor", "un vânzător"], "a": 0, "e": "Vétérinaire."}
-- {"id": "f7h-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Allergique” înseamnă:", "o": ["alergic", "fericit", "obosit", "supărat"], "a": 0, "e": "Alergic."}
-- {"id": "f7h-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce propune sora lui Tom?", "o": ["un chat", "un cheval", "un lapin", "un canard"], "a": 0, "e": "Chat."}
-- {"id": "f7h-4", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce fac elevii la fermă?", "o": ["pun întrebări și ajută", "dorm", "se joacă pe calculator", "vând produse"], "a": 0, "e": "Questions."}
-- {"id": "f7h-5", "at": "final", "sec": "texte-b", "t": "tf", "q": "Elevii vizitează o fermă pedagogică.", "a": true, "e": "Pédagogique."}
-- {"id": "f7h-6", "at": "final", "sec": "texte-b", "t": "tf", "q": "Textul spune că elevii dorm la fermă.", "a": false, "e": "On ne sait pas."}
-- {"id": "f7h-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ferma e deschisă între:", "o": ["14 h și 17 h", "8 h și 12 h", "20 h și 22 h", "toată ziua"], "a": 0, "e": "14–17."}
-- {"id": "f7h-8", "at": "final", "sec": "texte-a", "t": "tf", "q": "Tom vrea să devină vétérinaire.", "a": true, "e": "Vétérinaire."}
+- {"id": "f7h-m1", "at": "texte-a", "sec": "texte-a", "t": "tf", "q": "Mama e alergică la părul de pisică.", "a": true, "e": "În text: *je suis allergique aux poils de chat*.", "g": "Caută *poils de chat* în text."}
+- {"id": "f7h-m2", "at": "texte-a", "sec": "texte-a", "t": "mcq", "q": "Ce animal e „peut-être” acceptat?", "o": ["un poisson", "un chien", "un chat", "un cheval"], "a": 0, "e": "Mama spune: *Peut-être un poisson.*", "g": {1: "Mama refuză câinele: *Un chien salit la maison*, și încă o dată la sfârșit.", 2: "Pisica e imposibilă: mama e alergică."}}
+- {"id": "f7h-m3", "at": "texte-b", "sec": "texte-b", "t": "mcq", "q": "Câte zile e vizita?", "o": ["o săptămână", "o zi", "două ore", "o lună"], "a": 0, "e": "În text: *Pendant une semaine* = timp de o săptămână."}
+- {"id": "f7h-m4", "at": "texte-b", "sec": "texte-b", "t": "tf", "q": "Ferma e deschisă publicului sâmbăta.", "a": true, "e": "Ferma primește publicul *le mercredi, le samedi et le dimanche*."}
+- {"id": "f7h-1", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Un vétérinaire” este:", "o": ["un medic veterinar", "un fermier", "un profesor", "un vânzător"], "a": 0, "e": "*Un vétérinaire* = un medic veterinar."}
+- {"id": "f7h-2", "at": "final", "sec": "texte-a", "t": "mcq", "q": "„Allergique” înseamnă:", "o": ["alergic", "fericit", "obosit", "supărat"], "a": 0, "e": "*Allergique* = alergic."}
+- {"id": "f7h-3", "at": "final", "sec": "texte-a", "t": "mcq", "q": "Ce propune sora lui Tom?", "o": ["un chat", "un cheval", "un lapin", "un canard"], "a": 0, "e": "Lou întreabă: *Alors un chat ?*"}
+- {"id": "f7h-4", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ce fac elevii la fermă?", "o": ["pun întrebări și ajută", "dorm", "se joacă pe calculator", "vând produse"], "a": 0, "e": "*Ils posent beaucoup de questions et aident à nourrir les animaux.*"}
+- {"id": "f7h-5", "at": "final", "sec": "texte-b", "t": "tf", "q": "Elevii vizitează o fermă pedagogică.", "a": true, "e": "*Une ferme pédagogique* = o fermă unde elevii vin să învețe."}
+- {"id": "f7h-6", "at": "final", "sec": "texte-b", "t": "tf", "q": "Textul spune că elevii dorm la fermă.", "a": false, "e": "Textul nu spune unde dorm. La test, răspunsul e *on ne sait pas*.", "g": "Pare firesc, pentru că stau o săptămână. Dar textul nu spune unde dorm."}
+- {"id": "f7h-7", "at": "final", "sec": "texte-b", "t": "mcq", "q": "Ferma e deschisă între:", "o": ["14 h și 17 h", "8 h și 12 h", "20 h și 22 h", "toată ziua"], "a": 0, "e": "În text: *de 14 h à 17 h*."}
+- {"id": "f7h-8", "at": "final", "sec": "texte-a", "t": "tf", "q": "Tom vrea să devină vétérinaire.", "a": true, "e": "*Plus tard, il veut devenir vétérinaire.*"}

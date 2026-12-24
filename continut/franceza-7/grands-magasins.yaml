@@ -118,15 +118,15 @@ linkuri_subsol:
 - [defile-de-mode.html, "Lecția următoare: Projet : le défilé de mode"]
 intrebari:
 - {id: "f4j-m1", at: galeries, sec: galeries, t: mcq, q: "Pe ce bulevard se află Galeries Lafayette?", o: ["boulevard Saint-Germain", "boulevard Haussmann", "avenue des Champs-Élysées", "rue de Rivoli"], a: 1, e: "Boulevard Haussmann, lângă Operă."}
-- {id: "f4j-m2", at: galeries, sec: galeries, t: tf, q: "Cupola Galeriilor Lafayette a fost inaugurată în 1912.", a: true, e: "Înaltă de 43 m."}
-- {id: "f4j-m3", at: printemps, sec: printemps, t: mcq, q: "Pentru ce e celebru Printemps?", o: ["parcarea subterană", "vitrinele animate de Crăciun", "cinematograful", "terenul de sport"], a: 1, e: "Les vitrines animées."}
+- {id: "f4j-m2", at: galeries, sec: galeries, t: tf, q: "Cupola Galeriilor Lafayette a fost inaugurată în 1912.", a: true, e: "Cupola e din 1912 și are 43 m înălțime."}
+- {id: "f4j-m3", at: printemps, sec: printemps, t: mcq, q: "Pentru ce e celebru Printemps?", o: ["parcarea subterană", "vitrinele animate de Crăciun", "cinematograful", "terenul de sport"], a: 1, e: "*Les vitrines animées de Noël* = vitrinele cu personaje care se mișcă."}
 - {id: "f4j-m4", at: styles, sec: styles, t: mcq, q: "Ce stil e inspirat de moda anilor 2000?", o: ["bohème chic", "Y2K", "preppy", "urbain"], a: 1, e: "Y2K = Year 2000."}
-- {id: "f4j-m5", at: createurs, sec: createurs, t: mcq, q: "Cine a creat „la petite robe noire”?", o: ["Christian Dior", "Coco Chanel", "Yves Saint Laurent", "Théophile Bader"], a: 1, e: "Coco Chanel, 1926."}
+- {id: "f4j-m5", at: createurs, sec: createurs, t: mcq, q: "Cine a creat „la petite robe noire”?", o: ["Christian Dior", "Coco Chanel", "Yves Saint Laurent", "Théophile Bader"], a: 1, e: "Coco Chanel, în 1926.", g: {0: "Christian Dior a devenit celebru mai târziu, în 1947."}}
 - {id: "f4j-1", at: final, sec: printemps, t: tf, q: "Ambele magazine au fost fondate în secolul al XIX-lea.", a: true, e: "Printemps 1865, Galeries Lafayette 1893."}
 - {id: "f4j-2", at: final, sec: printemps, t: tf, q: "Ambele magazine sunt monumente istorice.", a: true, e: "Caracteristică comună din exercițiul manualului."}
 - {id: "f4j-3", at: final, sec: styles, t: match, q: "Asociază piesa cu stilul.", pairs: [["jupe à carreaux", "le style écolier"], ["sweat extralarge", "le style urbain"], ["robe longue", "le bohème chic"]], e: "Piese tipice fiecărui stil."}
 - {id: "f4j-4", at: final, sec: styles, t: mcq, q: "„Un T-shirt uni, un jean et des baskets” descrie stilul:", o: ["décontracté", "Y2K", "bohème chic", "preppy"], a: 0, e: "Simplu și comod: décontracté."}
-- {id: "f4j-5", at: final, sec: styles, t: mcq, q: "„Une cravate à rayures” ține de stilul:", o: ["urbain", "écolier / preppy", "bohème chic", "Y2K"], a: 1, e: "Ca la uniforma școlară."}
+- {id: "f4j-5", at: final, sec: styles, t: mcq, q: "„Une cravate à rayures” ține de stilul:", o: ["urbain", "écolier / preppy", "bohème chic", "Y2K"], a: 1, e: "Cravata cu dungi amintește de uniforma școlară."}
 - {id: "f4j-6", at: final, sec: createurs, t: match, q: "Potrivește creatorul cu piesa.", pairs: [["Christian Dior", "le New Look (1947)"], ["Yves Saint Laurent", "le smoking pour femmes (1966)"], ["Coco Chanel", "la petite robe noire (1926)"]], e: "Trei momente din istoria modei."}
 - {id: "f4j-7", at: final, sec: galeries, t: mcq, q: "Ce se vinde la Galeries Lafayette?", o: ["doar mobilă", "modă, accesorii, produse de frumusețe", "doar cărți", "mașini"], a: 1, e: "Mode et accessoires, produits de beauté…"}
 - {id: "f4j-8", at: final, sec: styles, t: tf, q: "„Lunettes de soleil fumées” sunt un accesoriu tipic stilului Y2K.", a: true, e: "Ochelarii fumurii, moda anilor 2000."}

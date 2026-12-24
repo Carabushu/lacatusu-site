@@ -78,15 +78,15 @@ linkuri_subsol:
 - ["presenter-famille.html", "Lecția anterioară: Présenter sa famille"]
 - ["portrait-physique.html", "Lecția următoare: Je révise : le portrait physique"]
 intrebari:
-- {"id": "f0c-m1", "at": "pieces", "sec": "pieces", "t": "mcq", "q": "„Le salon” este:", "o": ["sufrageria", "bucătăria", "baia", "holul"], "a": 0, "e": "Salon."}
-- {"id": "f0c-m2", "at": "pieces", "sec": "pieces", "t": "mcq", "q": "Unde dormi?", "o": ["dans la chambre", "dans la cuisine", "dans l'entrée", "dans la salle de bains"], "a": 0, "e": "Chambre."}
-- {"id": "f0c-m3", "at": "place", "sec": "place", "t": "mcq", "q": "„À côté de” înseamnă:", "o": ["lângă", "vizavi de", "în spatele", "deasupra"], "a": 0, "e": "À côté."}
-- {"id": "f0c-m4", "at": "place", "sec": "place", "t": "tf", "q": "„En face de” înseamnă „vizavi de”.", "a": true, "e": "En face."}
-- {"id": "f0c-1", "at": "final", "sec": "pieces", "t": "mcq", "q": "Unde gătești?", "o": ["dans la cuisine", "dans le salon", "dans la chambre", "dans l'entrée"], "a": 0, "e": "Cuisine."}
-- {"id": "f0c-2", "at": "final", "sec": "pieces", "t": "mcq", "q": "„Une étagère” este:", "o": ["un raft", "un pat", "un dulap", "un scaun"], "a": 0, "e": "Étagère."}
+- {"id": "f0c-m1", "at": "pieces", "sec": "pieces", "t": "mcq", "q": "„Le salon” este:", "o": ["sufrageria", "bucătăria", "baia", "holul"], "a": 0, "e": "*Le salon* = sufrageria.", "g": {3: "Seamănă cu „salon” de spital sau cu un hol. *Le salon* e camera unde stă familia."}}
+- {"id": "f0c-m2", "at": "pieces", "sec": "pieces", "t": "mcq", "q": "Unde dormi?", "o": ["dans la chambre", "dans la cuisine", "dans l'entrée", "dans la salle de bains"], "a": 0, "e": "*La chambre* = dormitorul. Camera, în general, e *la pièce*."}
+- {"id": "f0c-m3", "at": "place", "sec": "place", "t": "mcq", "q": "„À côté de” înseamnă:", "o": ["lângă", "vizavi de", "în spatele", "deasupra"], "a": 0, "e": "*À côté de* = lângă.", "g": {1: "Vizavi de e *en face de*. *Le côté* înseamnă partea, latura.", 2: "În spatele e *derrière*. *Le côté* înseamnă partea, latura."}}
+- {"id": "f0c-m4", "at": "place", "sec": "place", "t": "tf", "q": "„En face de” înseamnă „vizavi de”.", "a": true, "e": "*La banque est en face de l'école.* = banca e vizavi de școală."}
+- {"id": "f0c-1", "at": "final", "sec": "pieces", "t": "mcq", "q": "Unde gătești?", "o": ["dans la cuisine", "dans le salon", "dans la chambre", "dans l'entrée"], "a": 0, "e": "*La cuisine* = bucătăria."}
+- {"id": "f0c-2", "at": "final", "sec": "pieces", "t": "mcq", "q": "„Une étagère” este:", "o": ["un raft", "un pat", "un dulap", "un scaun"], "a": 0, "e": "*Une étagère* = un raft."}
 - {"id": "f0c-3", "at": "final", "sec": "pieces", "t": "match", "q": "Asociază.", "pairs": [["le lit", "patul"], ["l'armoire", "dulapul"], ["le bureau", "biroul"], ["la chaise", "scaunul"]], "e": "Mobile."}
-- {"id": "f0c-4", "at": "final", "sec": "pieces", "t": "tf", "q": "„Une lit” e corect.", "a": false, "e": "Un lit."}
-- {"id": "f0c-5", "at": "final", "sec": "place", "t": "mcq", "q": "„Devant” înseamnă:", "o": ["în fața", "în spatele", "lângă", "sub"], "a": 0, "e": "Devant."}
-- {"id": "f0c-6", "at": "final", "sec": "place", "t": "mcq", "q": "„À gauche de” înseamnă:", "o": ["în stânga", "în dreapta", "vizavi", "lângă"], "a": 0, "e": "Gauche."}
-- {"id": "f0c-7", "at": "final", "sec": "place", "t": "mcq", "q": "„Derrière la porte” înseamnă:", "o": ["în spatele ușii", "în fața ușii", "lângă ușă", "deasupra ușii"], "a": 0, "e": "Derrière."}
-- {"id": "f0c-8", "at": "final", "sec": "place", "t": "tf", "q": "„Contre le mur” înseamnă lipit de perete.", "a": true, "e": "Contre."}
+- {"id": "f0c-4", "at": "final", "sec": "pieces", "t": "tf", "q": "„Une lit” e corect.", "a": false, "e": "*Un lit*: în română „patul” e neutru, în franceză e masculin.", "g": "*Une* e feminin, iar *lit* e masculin: *le lit*."}
+- {"id": "f0c-5", "at": "final", "sec": "place", "t": "mcq", "q": "„Devant” înseamnă:", "o": ["în fața", "în spatele", "lângă", "sub"], "a": 0, "e": "*Devant* = în fața.", "g": {1: "Ai schimbat perechea: *devant* e în față, *derrière* e în spate."}}
+- {"id": "f0c-6", "at": "final", "sec": "place", "t": "mcq", "q": "„À gauche de” înseamnă:", "o": ["în stânga", "în dreapta", "vizavi", "lângă"], "a": 0, "e": "*À gauche de* = în stânga.", "g": {1: "Dreapta e *droite*. *Gauche* e partea cealaltă."}}
+- {"id": "f0c-7", "at": "final", "sec": "place", "t": "mcq", "q": "„Derrière la porte” înseamnă:", "o": ["în spatele ușii", "în fața ușii", "lângă ușă", "deasupra ușii"], "a": 0, "e": "*Derrière la porte* = în spatele ușii.", "g": {1: "Ai schimbat perechea: *devant* e în față, *derrière* e în spate."}}
+- {"id": "f0c-8", "at": "final", "sec": "place", "t": "tf", "q": "„Contre le mur” înseamnă lipit de perete.", "a": true, "e": "*Contre* = lipit de: *Le lit est contre le mur.*"}

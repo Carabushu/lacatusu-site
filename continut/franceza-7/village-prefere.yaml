@@ -81,15 +81,15 @@ linkuri_subsol:
 - ["lire-campagne.html", "Lecția anterioară: Je lis et je comprends : animaux et campagne"]
 - ["projet-region.html", "Lecția următoare: Projet de groupe : une région en diaporama"]
 intrebari:
-- {"id": "f7i-m1", "at": "emission", "sec": "emission", "t": "mcq", "q": "Cine votează?", "o": ["publicul", "prezentatorul", "ministrul", "profesorii"], "a": 0, "e": "Public."}
-- {"id": "f7i-m2", "at": "emission", "sec": "emission", "t": "mcq", "q": "Pe ce canal e difuzată emisiunea?", "o": ["France 3", "TF1", "Arte", "M6"], "a": 0, "e": "France 3."}
-- {"id": "f7i-m3", "at": "gagnants", "sec": "gagnants", "t": "mcq", "q": "Câștigătorul din 2022:", "o": ["Bergheim", "Esquelbecq", "Gordes", "Colmar"], "a": 0, "e": "Bergheim."}
-- {"id": "f7i-m4", "at": "gagnants", "sec": "gagnants", "t": "tf", "q": "Esquelbecq e în Hauts-de-France.", "a": true, "e": "Hauts-de-France."}
-- {"id": "f7i-1", "at": "final", "sec": "emission", "t": "mcq", "q": "„Voter” înseamnă:", "o": ["a vota", "a vedea", "a vinde", "a vizita"], "a": 0, "e": "Voter."}
-- {"id": "f7i-2", "at": "final", "sec": "emission", "t": "mcq", "q": "Cine prezintă emisiunea?", "o": ["Stéphane Bern", "un ministru", "un actor oarecare", "nimeni"], "a": 0, "e": "Bern."}
-- {"id": "f7i-3", "at": "final", "sec": "gagnants", "t": "mcq", "q": "„Maisons à colombages”:", "o": ["case cu cadre de lemn", "castele", "colibe", "blocuri"], "a": 0, "e": "Colombages."}
+- {"id": "f7i-m1", "at": "emission", "sec": "emission", "t": "mcq", "q": "Cine votează?", "o": ["publicul", "prezentatorul", "ministrul", "profesorii"], "a": 0, "e": "*Le public vote.* Prezentatorul doar anunță rezultatul.", "g": {1: "Prezentatorul doar anunță rezultatul."}}
+- {"id": "f7i-m2", "at": "emission", "sec": "emission", "t": "mcq", "q": "Pe ce canal e difuzată emisiunea?", "o": ["France 3", "TF1", "Arte", "M6"], "a": 0, "e": "Emisiunea e pe canalul France 3."}
+- {"id": "f7i-m3", "at": "gagnants", "sec": "gagnants", "t": "mcq", "q": "Câștigătorul din 2022:", "o": ["Bergheim", "Esquelbecq", "Gordes", "Colmar"], "a": 0, "e": "În 2022 a câștigat Bergheim, un sat din Alsacia."}
+- {"id": "f7i-m4", "at": "gagnants", "sec": "gagnants", "t": "tf", "q": "Esquelbecq e în Hauts-de-France.", "a": true, "e": "Esquelbecq e în nordul Franței, în regiunea Hauts-de-France."}
+- {"id": "f7i-1", "at": "final", "sec": "emission", "t": "mcq", "q": "„Voter” înseamnă:", "o": ["a vota", "a vedea", "a vinde", "a vizita"], "a": 0, "e": "*Voter* = a vota."}
+- {"id": "f7i-2", "at": "final", "sec": "emission", "t": "mcq", "q": "Cine prezintă emisiunea?", "o": ["Stéphane Bern", "un ministru", "un actor oarecare", "nimeni"], "a": 0, "e": "Stéphane Bern prezintă emisiunea."}
+- {"id": "f7i-3", "at": "final", "sec": "gagnants", "t": "mcq", "q": "„Maisons à colombages”:", "o": ["case cu cadre de lemn", "castele", "colibe", "blocuri"], "a": 0, "e": "*Maisons à colombages* = case cu cadre de lemn."}
 - {"id": "f7i-4", "at": "final", "sec": "gagnants", "t": "match", "q": "Asociază.", "pairs": [["Bergheim", "2022"], ["Esquelbecq", "2023"], ["Bergheim", "Alsacia"], ["Esquelbecq", "Hauts-de-France"]], "e": "Câștigători."}
-- {"id": "f7i-5", "at": "final", "sec": "emission", "t": "tf", "q": "Fiecare regiune propune un sat.", "a": true, "e": "Un village."}
-- {"id": "f7i-6", "at": "final", "sec": "emission", "t": "tf", "q": "Stéphane Bern decide câștigătorul.", "a": false, "e": "Publicul."}
-- {"id": "f7i-7", "at": "final", "sec": "gagnants", "t": "mcq", "q": "Esquelbecq are în centru:", "o": ["Grand'Place", "un port", "un deșert", "un aeroport"], "a": 0, "e": "Grand'Place."}
-- {"id": "f7i-8", "at": "final", "sec": "gagnants", "t": "tf", "q": "Bergheim are ziduri medievale păstrate.", "a": true, "e": "Remparts."}
+- {"id": "f7i-5", "at": "final", "sec": "emission", "t": "tf", "q": "Fiecare regiune propune un sat.", "a": true, "e": "*Chaque région propose un village.*"}
+- {"id": "f7i-6", "at": "final", "sec": "emission", "t": "tf", "q": "Stéphane Bern decide câștigătorul.", "a": false, "e": "Bern doar prezintă. Câștigătorul îl alege publicul, prin vot.", "g": "El prezintă emisiunea. Uită-te cine votează."}
+- {"id": "f7i-7", "at": "final", "sec": "gagnants", "t": "mcq", "q": "Esquelbecq are în centru:", "o": ["Grand'Place", "un port", "un deșert", "un aeroport"], "a": 0, "e": "*La Grand'Place* = piața mare din centru."}
+- {"id": "f7i-8", "at": "final", "sec": "gagnants", "t": "tf", "q": "Bergheim are ziduri medievale păstrate.", "a": true, "e": "*Les remparts* = zidurile vechi de apărare."}

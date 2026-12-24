@@ -98,15 +98,15 @@ linkuri_subsol:
 - ["visite-paris.html", "Lecția anterioară: Je repère : Une sortie à Paris"]
 - ["sorienter.html", "Lecția următoare: S'orienter dans l'espace"]
 intrebari:
-- {"id": "f8b-m1", "at": "arc", "sec": "arc", "t": "mcq", "q": "„Il a été bâti” înseamnă:", "o": ["a fost construit", "a fost vizitat", "a fost pictat", "a fost vândut"], "a": 0, "e": "Bâti."}
-- {"id": "f8b-m2", "at": "arc", "sec": "arc", "t": "mcq", "q": "„Sous l'arc” înseamnă:", "o": ["sub arc", "pe arc", "lângă arc", "în fața arcului"], "a": 0, "e": "Sous."}
-- {"id": "f8b-m3", "at": "notredame", "sec": "notredame", "t": "mcq", "q": "Stilul catedralei Notre-Dame:", "o": ["gotic", "roman", "baroc", "modern"], "a": 0, "e": "Gotique."}
-- {"id": "f8b-m4", "at": "notredame", "sec": "notredame", "t": "tf", "q": "Notre-Dame a început să fie construită în 1163.", "a": true, "e": "1163."}
-- {"id": "f8b-1", "at": "final", "sec": "arc", "t": "mcq", "q": "Cine a hotărât construirea Arcului de Triumf?", "o": ["Napoléon", "Louis XIV", "Gustave Eiffel", "Charles Garnier"], "a": 0, "e": "Napoléon, 1806."}
-- {"id": "f8b-2", "at": "final", "sec": "arc", "t": "mcq", "q": "După ce victorie?", "o": ["Austerlitz", "Waterloo", "Verdun", "Marengo"], "a": 0, "e": "Austerlitz, 1805."}
-- {"id": "f8b-3", "at": "final", "sec": "arc", "t": "tf", "q": "Arcul a fost terminat în 1836.", "a": true, "e": "1836."}
-- {"id": "f8b-4", "at": "final", "sec": "arc", "t": "mcq", "q": "Ce se află sub Arcul de Triumf?", "o": ["mormântul Soldatului Necunoscut", "o stație de metrou", "un muzeu de artă", "o fântână"], "a": 0, "e": "Soldat inconnu."}
+- {"id": "f8b-m1", "at": "arc", "sec": "arc", "t": "mcq", "q": "„Il a été bâti” înseamnă:", "o": ["a fost construit", "a fost vizitat", "a fost pictat", "a fost vândut"], "a": 0, "e": "*Il a été bâti* = a fost construit."}
+- {"id": "f8b-m2", "at": "arc", "sec": "arc", "t": "mcq", "q": "„Sous l'arc” înseamnă:", "o": ["sub arc", "pe arc", "lângă arc", "în fața arcului"], "a": 0, "e": "*Sous l'arc* = sub arc.", "g": {1: "Pe arc ar fi *sur l'arc*. O literă schimbă tot: *sous* e dedesubt."}}
+- {"id": "f8b-m3", "at": "notredame", "sec": "notredame", "t": "mcq", "q": "Stilul catedralei Notre-Dame:", "o": ["gotic", "roman", "baroc", "modern"], "a": 0, "e": "*Une cathédrale gothique*: bolți înalte și vitralii mari."}
+- {"id": "f8b-m4", "at": "notredame", "sec": "notredame", "t": "tf", "q": "Notre-Dame a început să fie construită în 1163.", "a": true, "e": "Lucrările au început în 1163."}
+- {"id": "f8b-1", "at": "final", "sec": "arc", "t": "mcq", "q": "Cine a hotărât construirea Arcului de Triumf?", "o": ["Napoléon", "Louis XIV", "Gustave Eiffel", "Charles Garnier"], "a": 0, "e": "Napoléon a hotărât construirea arcului în 1806.", "g": {1: "Louis XIV a trăit cu mai mult de un secol înainte. Arcul celebrează victoriile altcuiva."}}
+- {"id": "f8b-2", "at": "final", "sec": "arc", "t": "mcq", "q": "După ce victorie?", "o": ["Austerlitz", "Waterloo", "Verdun", "Marengo"], "a": 0, "e": "Victoria de la Austerlitz, din 1805.", "g": {1: "Waterloo a fost înfrângerea lui Napoléon. Arcul celebrează o victorie."}}
+- {"id": "f8b-3", "at": "final", "sec": "arc", "t": "tf", "q": "Arcul a fost terminat în 1836.", "a": true, "e": "Început în 1806, terminat în 1836."}
+- {"id": "f8b-4", "at": "final", "sec": "arc", "t": "mcq", "q": "Ce se află sub Arcul de Triumf?", "o": ["mormântul Soldatului Necunoscut", "o stație de metrou", "un muzeu de artă", "o fântână"], "a": 0, "e": "*La tombe du Soldat inconnu* = mormântul Soldatului Necunoscut."}
 - {"id": "f8b-5", "at": "final", "sec": "arc", "t": "match", "q": "Asociază.", "pairs": [["se trouver", "a se afla"], ["bâti", "construit"], ["fini", "terminat"], ["à l'intérieur", "înăuntru"]], "e": "Vocabular."}
-- {"id": "f8b-6", "at": "final", "sec": "notredame", "t": "mcq", "q": "Cât măsoară turnurile (aproximativ)?", "o": ["69 m", "20 m", "324 m", "500 m"], "a": 0, "e": "69 m."}
-- {"id": "f8b-7", "at": "final", "sec": "notredame", "t": "tf", "q": "Notre-Dame a fost redeschisă în decembrie 2024.", "a": true, "e": "7 decembrie 2024."}
-- {"id": "f8b-8", "at": "final", "sec": "notredame", "t": "mcq", "q": "Ce arată manualul că e celebră în Notre-Dame?", "o": ["vitraliile", "metroul", "grădina", "acoperișul de sticlă"], "a": 0, "e": "Vitraux."}
+- {"id": "f8b-6", "at": "final", "sec": "notredame", "t": "mcq", "q": "Cât măsoară turnurile (aproximativ)?", "o": ["69 m", "20 m", "324 m", "500 m"], "a": 0, "e": "Turnurile au cam 69 m.", "g": {2: "324 m e înălțimea veche a turnului Eiffel. Turnurile catedralei sunt mult mai scunde."}}
+- {"id": "f8b-7", "at": "final", "sec": "notredame", "t": "tf", "q": "Notre-Dame a fost redeschisă în decembrie 2024.", "a": true, "e": "S-a redeschis pe 7 decembrie 2024, după incendiul din 2019."}
+- {"id": "f8b-8", "at": "final", "sec": "notredame", "t": "mcq", "q": "Ce arată manualul că e celebră în Notre-Dame?", "o": ["vitraliile", "metroul", "grădina", "acoperișul de sticlă"], "a": 0, "e": "*Les vitraux* = vitraliile, ferestrele din sticlă colorată."}

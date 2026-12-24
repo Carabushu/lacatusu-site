@@ -62731,7 +62731,12 @@ window.BANK = {
      "Ce gâteau est très meilleur."
     ],
     "a": 1,
-    "e": "Bon → meilleur."
+    "e": "*Bon → meilleur*, nu *plus bon*: *Ce gâteau est meilleur.*",
+    "g": {
+     "0": "În română spui „mai bun”. În franceză, *plus* și *bon* nu merg împreună: comparativul are alt cuvânt.",
+     "2": "În română spui „mai bun”. În franceză, *plus* și *bon* nu merg împreună: comparativul are alt cuvânt.",
+     "3": "*Très* nu stă lângă un comparativ. Forma aceasta înseamnă deja „mai bun”."
+    }
    },
    {
     "id": "f4z-m2",
@@ -62768,7 +62773,12 @@ window.BANK = {
      "jardiner le"
     ],
     "a": 1,
-    "e": "Jardiner → le jardinage."
+    "e": "Jardiner → le jardinage.",
+    "g": {
+     "0": "*Le jardin* e locul, grădina. Aici e nevoie de numele activității.",
+     "2": "*La jardinière* e grădinărița. Aici e nevoie de numele activității.",
+     "3": "*Jardiner* e verb, deci nu poate primi articol."
+    }
    },
    {
     "id": "f4z-m4",
@@ -62783,7 +62793,12 @@ window.BANK = {
      "compréhensif"
     ],
     "a": 1,
-    "e": "-f → -ve."
+    "e": "*Marie est très compréhensive.* *-f* devine *-ve*.",
+    "g": {
+     "0": "Ai adăugat *-e*, dar *-f* a rămas. La feminin, *-f* se schimbă în altă literă.",
+     "2": "Ai pus *v*, dar ai lăsat și *f*. O literă o înlocuiește pe cealaltă.",
+     "3": "Aceasta e forma de masculin. *Marie* e feminin."
+    }
    },
    {
     "id": "f4z-1",
@@ -62798,7 +62813,7 @@ window.BANK = {
      "maillot … ballerines"
     ],
     "a": 0,
-    "e": "Pe frig: pulover și mănuși."
+    "e": "*Quand il fait froid, je mets un pull et des gants.* Pe frig: pulover și mănuși."
    },
    {
     "id": "f4z-2",
@@ -62813,7 +62828,7 @@ window.BANK = {
      "chaussettes"
     ],
     "a": 0,
-    "e": "Cerceii sunt bijuterii."
+    "e": "*Elle adore les bijoux : elle porte toujours des boucles d'oreilles.* Cerceii sunt bijuterii."
    },
    {
     "id": "f4z-3",
@@ -62828,7 +62843,12 @@ window.BANK = {
      "très plus"
     ],
     "a": 1,
-    "e": "Superlativ relativ: la plus précieuse."
+    "e": "*Le diamant est la pierre la plus précieuse.* Superlativ relativ: la plus précieuse.",
+    "g": {
+     "0": "Aici e comparativul, „mai prețioasă”. Pentru „cea mai” îți trebuie și articolul.",
+     "2": "*La pierre* e feminin, deci articolul din superlativ e tot feminin.",
+     "3": "*Très* înseamnă „foarte”. Aici piatra e comparată cu toate celelalte."
+    }
    },
    {
     "id": "f4z-4",
@@ -62843,7 +62863,11 @@ window.BANK = {
      "la plus … de"
     ],
     "a": 1,
-    "e": "Belgia e mult mai mică decât Franța."
+    "e": "*La Belgique est moins grande que la France.* *Moins … que* = mai puțin … decât.",
+    "g": {
+     "0": "Ai inversat țările. Franța e mult mai mare decât Belgia.",
+     "3": "*La plus* compară cu toate. Aici sunt doar două țări, legate cu *que*."
+    }
    },
    {
     "id": "f4z-5",
@@ -62858,7 +62882,11 @@ window.BANK = {
      "très … que"
     ],
     "a": 1,
-    "e": "Un kilogram e tot un kilogram: aussi lourd qu'un kilo."
+    "e": "Un kilogram e tot un kilogram: aussi lourd qu'un kilo.",
+    "g": {
+     "0": "Pare că zahărul și portocalele cântăresc diferit, dar citește cantitatea: e aceeași.",
+     "2": "Citește cantitatea: *un kilo* și *un kilo*. E aceeași."
+    }
    },
    {
     "id": "f4z-6",
@@ -62873,7 +62901,12 @@ window.BANK = {
      "met"
     ],
     "a": 1,
-    "e": "Vous mettez."
+    "e": "*Vous faites une randonnée, vous mettez vos chaussures de marche.* Mettre: *je mets, tu mets, il met, nous mettons, vous mettez, ils mettent*.",
+    "g": {
+     "0": "*Mettons* merge cu *nous*. Aici subiectul e *vous*.",
+     "2": "*Mettent* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*Met* merge cu *il*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f4z-7",
@@ -62882,7 +62915,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Je n'aime pas les robes” este corect.",
     "a": true,
-    "e": "După aimer rămâne articolul hotărât."
+    "e": "După aimer rămâne articolul hotărât.",
+    "g": "Verbele *aimer, adorer, détester* cer articolul hotărât și la negativ. Nu devine *de*."
    },
    {
     "id": "f4z-8",
@@ -62914,7 +62948,10 @@ window.BANK = {
      "un sat"
     ],
     "a": 0,
-    "e": "Potager."
+    "e": "*Un potager* = o grădină de legume.",
+    "g": {
+     "1": "Livada are pomi: *un verger*. În *potager* cresc legume pentru *le potage*, supa."
+    }
    },
    {
     "id": "f7c-m2",
@@ -62929,7 +62966,10 @@ window.BANK = {
      "un câmp"
     ],
     "a": 0,
-    "e": "Verger."
+    "e": "*Un verger* = o livadă.",
+    "g": {
+     "3": "Câmpul e *un champ*. În *un verger* cresc pomi."
+    }
    },
    {
     "id": "f7c-m3",
@@ -62944,7 +62984,12 @@ window.BANK = {
      "un prunier"
     ],
     "a": 0,
-    "e": "Pommier."
+    "e": "*Une pomme* → *un pommier*: numele pomului se termină în *-ier*.",
+    "g": {
+     "1": "*Un poirier* face *des poires*, pere. Gândește-te cum se spune „măr”.",
+     "2": "*Un cerisier* face *des cerises*, cireșe. Gândește-te cum se spune „măr”.",
+     "3": "*Un prunier* face *des prunes*, prune. Gândește-te cum se spune „măr”."
+    }
    },
    {
     "id": "f7c-m4",
@@ -62953,7 +62998,7 @@ window.BANK = {
     "t": "tf",
     "q": "Tournesolul se întoarce după soare.",
     "a": true,
-    "e": "Tourne."
+    "e": "Numele o spune: *tourne-sol* = se întoarce după soare."
    },
    {
     "id": "f7c-1",
@@ -62968,7 +63013,10 @@ window.BANK = {
      "un oraș"
     ],
     "a": 0,
-    "e": "Champ."
+    "e": "*Un champ* = un câmp.",
+    "g": {
+     "2": "Drumul e *un chemin*. Seamănă la început, dar *champ* e un teren."
+    }
    },
    {
     "id": "f7c-2",
@@ -62983,7 +63031,7 @@ window.BANK = {
      "faire du shopping"
     ],
     "a": 0,
-    "e": "Cueillir."
+    "e": "*Cueillir des fruits* = a culege fructe."
    },
    {
     "id": "f7c-3",
@@ -62998,7 +63046,7 @@ window.BANK = {
      "cueillir des fruits"
     ],
     "a": 0,
-    "e": "Opéra."
+    "e": "*Aller à l'opéra* = a merge la operă. Celelalte se fac la țară."
    },
    {
     "id": "f7c-4",
@@ -63033,7 +63081,7 @@ window.BANK = {
     "t": "tf",
     "q": "Perce-neige crește sub zăpadă.",
     "a": true,
-    "e": "Perce-neige."
+    "e": "*Perce-neige* = ghiocelul, floarea care „străpunge zăpada”."
    },
    {
     "id": "f7c-6",
@@ -63048,7 +63096,11 @@ window.BANK = {
      "un tournesol"
     ],
     "a": 0,
-    "e": "Marguerite."
+    "e": "*Une marguerite* = margareta, cu petale albe și mijloc galben.",
+    "g": {
+     "2": "*Un coquelicot* e macul, roșu. Aici petalele sunt albe.",
+     "3": "*Un tournesol* are petale galbene. Aici sunt albe."
+    }
    },
    {
     "id": "f7c-7",
@@ -63063,7 +63115,7 @@ window.BANK = {
      "une tulipe"
     ],
     "a": 0,
-    "e": "Coquelicot."
+    "e": "*Un coquelicot* = macul roșu de câmp."
    },
    {
     "id": "f7c-8",
@@ -63072,7 +63124,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Un chemin” e un drum.",
     "a": true,
-    "e": "Chemin."
+    "e": "*Un chemin* = un drum, de obicei îngust, de țară."
    }
   ],
   "unit": "franceza-7-u7"
@@ -63095,7 +63147,10 @@ window.BANK = {
      "băutura"
     ],
     "a": 0,
-    "e": "Dessert."
+    "e": "*Le dessert* = desertul.",
+    "g": {
+     "1": "Aperitivul se servește la început: *l'entrée*. *Le dessert* e la sfârșit."
+    }
    },
    {
     "id": "f2a-m2",
@@ -63110,7 +63165,7 @@ window.BANK = {
      "a pleca"
     ],
     "a": 0,
-    "e": "Se grăbi."
+    "e": "*Se dépêcher* = a se grăbi."
    },
    {
     "id": "f2a-m3",
@@ -63119,7 +63174,7 @@ window.BANK = {
     "t": "tf",
     "q": "Tom are antrenament la ora 13.",
     "a": true,
-    "e": "À treize heures."
+    "e": "În dialog: *j'ai entraînement à treize heures*."
    },
    {
     "id": "f2a-m4",
@@ -63134,7 +63189,7 @@ window.BANK = {
      "la soupe"
     ],
     "a": 0,
-    "e": "Poulet rôti."
+    "e": "În dialog: *je préfère le poulet rôti* = prefer puiul fript."
    },
    {
     "id": "f2a-1",
@@ -63149,7 +63204,10 @@ window.BANK = {
      "un cuțit"
     ],
     "a": 0,
-    "e": "Entrée."
+    "e": "*Une entrée* = un aperitiv.",
+    "g": {
+     "1": "Desertul vine la sfârșit. *Entrer* înseamnă a intra: *l'entrée* deschide masa."
+    }
    },
    {
     "id": "f2a-2",
@@ -63164,7 +63222,7 @@ window.BANK = {
      "sala de sport"
     ],
     "a": 0,
-    "e": "Cantine."
+    "e": "*La cantine* = cantina școlii."
    },
    {
     "id": "f2a-3",
@@ -63179,7 +63237,12 @@ window.BANK = {
      "e 11 fără un sfert"
     ],
     "a": 0,
-    "e": "12:15."
+    "e": "*Il est midi et quart* = e prânzul și un sfert.",
+    "g": {
+     "1": "Miezul nopții e *minuit*. *Midi* e la mijlocul zilei.",
+     "2": "*Et quart* adaugă un sfert de oră. Ora fixă ar fi doar *midi*.",
+     "3": "„Fără un sfert” e *moins le quart*. Aici e *et quart*."
+    }
    },
    {
     "id": "f2a-4",
@@ -63214,7 +63277,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tom bea apă.",
     "a": false,
-    "e": "Jus d'orange."
+    "e": "Tom bea *du jus d'orange*. Léa bea apă.",
+    "g": "Apa o alege Léa: *Moi, de l'eau*. Tom răspunde după ea."
    },
    {
     "id": "f2a-6",
@@ -63229,7 +63293,7 @@ window.BANK = {
      "la bunici"
     ],
     "a": 0,
-    "e": "Anniversaire."
+    "e": "*On va chez Mina pour son anniversaire.*"
    },
    {
     "id": "f2a-7",
@@ -63244,7 +63308,12 @@ window.BANK = {
      "Je préféré"
     ],
     "a": 0,
-    "e": "Je préfère."
+    "e": "*Je préfère*: primul *é*, al doilea *è*, fără *-s* la *je*.",
+    "g": {
+     "1": "*-s* se pune la *tu*, nu la *je*.",
+     "2": "*-ons* merge cu *nous*. Aici subiectul e *je*.",
+     "3": "Uită-te la ultimul *e*: la verbele în *-er*, *je* nu are accent pe terminație."
+    }
    },
    {
     "id": "f2a-8",
@@ -63253,7 +63322,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Un yaourt” e un produs lactat.",
     "a": true,
-    "e": "Lactat."
+    "e": "*Un yaourt* = un iaurt, făcut din lapte."
    }
   ],
   "unit": "franceza-7-u2"
@@ -63276,7 +63345,11 @@ window.BANK = {
      "oricare"
     ],
     "a": 0,
-    "e": "Ultima."
+    "e": "Accentul e mereu pe ultima silabă care se aude: *cinéma, Paris, café*.",
+    "g": {
+     "1": "Poate te-ai gândit la engleză, unde multe cuvinte au accentul la început. Franceza îl pune mereu în același loc, altul.",
+     "3": "În română accentul se mută de la un cuvânt la altul. În franceză are loc fix."
+    }
    },
    {
     "id": "f8i-m2",
@@ -63291,7 +63364,10 @@ window.BANK = {
      "niciuna"
     ],
     "a": 0,
-    "e": "Tro."
+    "e": "*Mé-tro*: ultima silabă e *tro*.",
+    "g": {
+     "1": "În română spui „metrou” și poți ezita. În franceză, uită-te doar la ultima silabă care se aude."
+    }
    },
    {
     "id": "f8i-m3",
@@ -63306,7 +63382,10 @@ window.BANK = {
      "șoptită"
     ],
     "a": 0,
-    "e": "Urcă."
+    "e": "La întrebare vocea urcă la sfârșit: *Tu viens ?* ↗",
+    "g": {
+     "1": "Vocea coboară la un enunț obișnuit. La o întrebare face invers."
+    }
    },
    {
     "id": "f8i-m4",
@@ -63315,7 +63394,7 @@ window.BANK = {
     "t": "tf",
     "q": "Enunțul coboară la sfârșit.",
     "a": true,
-    "e": "Coboară."
+    "e": "La un enunț obișnuit vocea coboară la sfârșit: *Tu viens.* ↘"
    },
    {
     "id": "f8i-1",
@@ -63330,7 +63409,10 @@ window.BANK = {
      "niciuna"
     ],
     "a": 0,
-    "e": "Ris."
+    "e": "*Pa-ris*: accentul e pe ultima silabă, *ris*.",
+    "g": {
+     "1": "Accentul nu cade pe prima silabă. Caută ultima silabă care se aude."
+    }
    },
    {
     "id": "f8i-2",
@@ -63345,7 +63427,11 @@ window.BANK = {
      "toate"
     ],
     "a": 0,
-    "e": "Ma."
+    "e": "*Ci-né-ma*: accentul e pe ultima silabă, *ma*.",
+    "g": {
+     "1": "Accentul nu cade pe prima silabă. Caută ultima silabă care se aude.",
+     "2": "Accentul nu cade pe silaba din mijloc. Caută ultima silabă care se aude."
+    }
    },
    {
     "id": "f8i-3",
@@ -63354,7 +63440,8 @@ window.BANK = {
     "t": "tf",
     "q": "În „la ville” accentul cade pe „vil”.",
     "a": true,
-    "e": "-e mut nu se numără."
+    "e": "*E* final din *ville* nu se aude, deci ultima silabă auzită e *vil*.",
+    "g": "Spune *ville* cu voce tare: *e* de la sfârșit nu se aude, deci nu se numără ca silabă."
    },
    {
     "id": "f8i-4",
@@ -63369,7 +63456,10 @@ window.BANK = {
      "niciuna"
     ],
     "a": 0,
-    "e": "Fé."
+    "e": "*Ca-fé*: accentul e pe ultima silabă, *fé*.",
+    "g": {
+     "1": "Accentul nu cade pe prima silabă. Caută ultima silabă care se aude."
+    }
    },
    {
     "id": "f8i-5",
@@ -63384,7 +63474,10 @@ window.BANK = {
      "negativă"
     ],
     "a": 0,
-    "e": "Exclamativă."
+    "e": "*Quelle … !* exprimă admirația, deci propoziția e exclamativă.",
+    "g": {
+     "1": "*Quelle* poate începe și o întrebare, dar semnul de la sfârșit e „!”."
+    }
    },
    {
     "id": "f8i-6",
@@ -63399,7 +63492,10 @@ window.BANK = {
      "dispare"
     ],
     "a": 0,
-    "e": "Urcă."
+    "e": "E o întrebare fără cuvânt interogativ. Doar vocea care urcă o arată.",
+    "g": {
+     "1": "Dacă vocea coboară, propoziția devine un enunț: „Mergi la Paris.”"
+    }
    },
    {
     "id": "f8i-7",
@@ -63434,7 +63530,7 @@ window.BANK = {
     "t": "tf",
     "q": "La o exclamație vocea pornește sus.",
     "a": true,
-    "e": "Sus."
+    "e": "La exclamație vocea pornește de sus și coboară: *Quelle belle ville !*"
    }
   ],
   "unit": "franceza-7-u8"
@@ -63457,7 +63553,12 @@ window.BANK = {
      "J'ai l'intention à apprendre."
     ],
     "a": 1,
-    "e": "De → d' înainte de vocală."
+    "e": "De → d' înainte de vocală.",
+    "g": {
+     "0": "*De* nu poate sta întreg înaintea lui *a*. Se scurtează cu apostrof.",
+     "2": "Lipsesc articolul și prepoziția: expresia e *avoir l'intention de*.",
+     "3": "Prepoziția nu e *à*. *Intention* se leagă de verb cu *de*."
+    }
    },
    {
     "id": "f5z-m2",
@@ -63494,7 +63595,12 @@ window.BANK = {
      "bras"
     ],
     "a": 2,
-    "e": "Livres e plural cu +s; celelalte rămân la fel la plural."
+    "e": "Livres e plural cu +s; celelalte rămân la fel la plural.",
+    "g": {
+     "0": "Cuvântul acesta are *-z* sau *-x* și la singular, deci nu arată plural. Caută unul cu *-s* adăugat.",
+     "1": "Cuvântul acesta are *-z* sau *-x* și la singular, deci nu arată plural. Caută unul cu *-s* adăugat.",
+     "3": "*Bras* are *-s* și la singular: *un bras*. Caută cuvântul care la singular nu are *-s*."
+    }
    },
    {
     "id": "f5z-m4",
@@ -63509,7 +63615,11 @@ window.BANK = {
      "magicienine"
     ],
     "a": 0,
-    "e": "-en → -enne."
+    "e": "*Un magicien → une magicienne*: *-en* devine *-enne*.",
+    "g": {
+     "1": "Lipsește o literă: *n* se dublează la feminin.",
+     "2": "*-ière* vine de la *-ier*. *Magicien* se termină în *-en*."
+    }
    },
    {
     "id": "f5z-1",
@@ -63524,7 +63634,7 @@ window.BANK = {
      "on tape les lettres."
     ],
     "a": 0,
-    "e": "Derulezi paginile."
+    "e": "*Faire défiler les pages* = a derula paginile, cu mouse-ul."
    },
    {
     "id": "f5z-2",
@@ -63539,7 +63649,12 @@ window.BANK = {
      "drapeals"
     ],
     "a": 1,
-    "e": "-eau → -eaux."
+    "e": "*Le drapeau → les drapeaux*: *-eau* devine *-eaux*.",
+    "g": {
+     "0": "Ai aplicat regula generală, cu *-s*. Cuvintele în *-eau* primesc altă literă.",
+     "3": "*-als* ține de cuvinte ca *bal*. *Drapeau* se termină în *-eau*.",
+     "2": "Aceasta e forma de singular. Pluralul mai primește o literă."
+    }
    },
    {
     "id": "f5z-3",
@@ -63554,7 +63669,12 @@ window.BANK = {
      "Nous serez drôles."
     ],
     "a": 0,
-    "e": "Être → nous serons."
+    "e": "Être → nous serons.",
+    "g": {
+     "1": "Un singur *r*: viitorul lui *être* pornește de la *ser-*.",
+     "2": "*Nous aurons* e viitorul lui *avoir*. Aici verbul e *être*.",
+     "3": "*-ez* merge cu *vous*. Subiectul e *nous*."
+    }
    },
    {
     "id": "f5z-4",
@@ -63569,7 +63689,11 @@ window.BANK = {
      "vendère"
     ],
     "a": 1,
-    "e": "-eur → -euse."
+    "e": "*Un vendeur → une vendeuse*: *-eur* devine *-euse*.",
+    "g": {
+     "0": "*-rice* apare la multe nume în *-teur*, ca *acteur*. *Vendeur* are *-deur* și vine din *vendre*.",
+     "2": "Ai adăugat doar *-e*. La numele făcute dintr-un verb, *-eur* se schimbă mai mult."
+    }
    },
    {
     "id": "f5z-5",
@@ -63584,7 +63708,12 @@ window.BANK = {
      "Pouvons"
     ],
     "a": 0,
-    "e": "Vous pouvez."
+    "e": "*Pouvez-vous venir à huit heures ?* Pouvoir: *je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent*.",
+    "g": {
+     "1": "*Eu* din *peux* nu rămâne la *vous*. Tulpina se schimbă, ca la *nous*.",
+     "2": "*Peut* merge cu *il*. Aici subiectul e *vous*.",
+     "3": "*Pouvons* merge cu *nous*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f5z-6",
@@ -63593,7 +63722,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Le bal” → „les baux”.",
     "a": false,
-    "e": "Excepție: les bals."
+    "e": "Excepție: *le bal → les bals*. La fel, *le carnaval, le festival*.",
+    "g": "Regula *-al → -aux* are excepții: *bal, carnaval, festival* primesc doar *-s*."
    },
    {
     "id": "f5z-7",
@@ -63602,7 +63732,7 @@ window.BANK = {
     "t": "tf",
     "q": "Între 80 și 89 de puncte, testul din manual spune „Assez bien !”.",
     "a": true,
-    "e": "Destul de bine."
+    "e": "*Assez bien* = destul de bine."
    },
    {
     "id": "f5z-8",
@@ -63617,7 +63747,12 @@ window.BANK = {
      "devenir un"
     ],
     "a": 0,
-    "e": "Devenir + meserie, fără articol."
+    "e": "*Je voudrais devenir informaticien.* Devenir + meserie, fără articol.",
+    "g": {
+     "1": "*Devenir* nu cere *de*. Meseria vine direct după el.",
+     "2": "În română poți spune „un informatician”. În franceză, după *devenir*, meseria nu are articol.",
+     "3": "În română poți spune „un informatician”. În franceză, după *devenir*, meseria nu are articol."
+    }
    }
   ],
   "unit": "franceza-7-u5"
@@ -63649,7 +63784,8 @@ window.BANK = {
     "t": "tf",
     "q": "Inès spune că nu folosește niciodată rețelele sociale.",
     "a": false,
-    "e": "Le adoră, dar are grijă la timpul pe ecran."
+    "e": "Le adoră, dar are grijă la timpul pe ecran.",
+    "g": "În dialog nu apare *jamais*. Le adoră, dar are grijă cât timp stă pe ele."
    },
    {
     "id": "f5a-m3",
@@ -63686,7 +63822,10 @@ window.BANK = {
      "un apel video"
     ],
     "a": 1,
-    "e": "Un texto = un SMS."
+    "e": "Un texto = un SMS.",
+    "g": {
+     "2": "Seamănă cu „text”, dar *un texto* se trimite de pe telefon."
+    }
    },
    {
     "id": "f5a-m5",
@@ -63701,7 +63840,11 @@ window.BANK = {
      "Nu am timp de ecran."
     ],
     "a": 1,
-    "e": "Faire attention = a avea grijă."
+    "e": "Faire attention = a avea grijă.",
+    "g": {
+     "0": "*Le temps* poate fi timpul, nu ceasul. *Faire attention* înseamnă a avea grijă.",
+     "3": "„Nu am timp” ar fi *je n'ai pas le temps*. Aici e *je fais attention*."
+    }
    },
    {
     "id": "f5a-1",
@@ -63716,7 +63859,10 @@ window.BANK = {
      "televizorul"
     ],
     "a": 1,
-    "e": "Le portable = le téléphone portable."
+    "e": "Le portable = le téléphone portable.",
+    "g": {
+     "0": "Laptopul e *un ordinateur portable*. Singur, *le portable* e altceva."
+    }
    },
    {
     "id": "f5a-2",
@@ -63755,7 +63901,12 @@ window.BANK = {
      "la caméra photo"
     ],
     "a": 1,
-    "e": "L'appareil photo."
+    "e": "*l'appareil photo* = aparatul foto.",
+    "g": {
+     "0": "*La photo* e fotografia, nu aparatul.",
+     "2": "*Le photographe* e un prieten fals: e omul care face poze.",
+     "3": "*La caméra* filmează. Pentru poze se folosește alt cuvânt."
+    }
    },
    {
     "id": "f5a-5",
@@ -63785,7 +63936,7 @@ window.BANK = {
      "de"
     ],
     "a": 0,
-    "e": "Par textos = prin mesaje."
+    "e": "*Je communique avec mes copains par textos.* Par textos = prin mesaje."
    },
    {
     "id": "f5a-7",
@@ -63809,7 +63960,11 @@ window.BANK = {
      "Je joue un à jeu."
     ],
     "a": 1,
-    "e": "Jouer à un jeu."
+    "e": "*Jouer à* + joc sau sport: *jouer à un jeu, jouer au football*.",
+    "g": {
+     "0": "În română spui „mă joc pe telefon”, dar jocul însuși cere altă prepoziție decât *sur*.",
+     "2": "*Jouer de* e pentru instrumente: *jouer du piano*."
+    }
    }
   ],
   "unit": "franceza-7-u5"
@@ -63832,7 +63987,10 @@ window.BANK = {
      "a pleca"
     ],
     "a": 0,
-    "e": "Se trezi."
+    "e": "*Se réveiller* = a se trezi.",
+    "g": {
+     "1": "A se culca e *se coucher*. *Réveil* înseamnă ceas deșteptător."
+    }
    },
    {
     "id": "f2e-m2",
@@ -63847,7 +64005,12 @@ window.BANK = {
      "se"
     ],
     "a": 0,
-    "e": "M'habille."
+    "e": "*Je m'habille.* *Me* devine *m'* înaintea unei vocale sau a lui h mut.",
+    "g": {
+     "1": "*Me* nu poate sta întreg: *habille* începe cu h mut, ca și cum ar începe cu vocală.",
+     "2": "*Te* merge cu *tu*. Aici subiectul e *je*.",
+     "3": "*Se* merge cu *il, elle, ils, elles*. Aici subiectul e *je*."
+    }
    },
    {
     "id": "f2e-m3",
@@ -63862,7 +64025,7 @@ window.BANK = {
      "faire ses devoirs"
     ],
     "a": 0,
-    "e": "Trezire."
+    "e": "*Se réveiller* = a se trezi. Apoi vine *se lever*."
    },
    {
     "id": "f2e-m4",
@@ -63871,7 +64034,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Je me couche” înseamnă „mă culc”.",
     "a": true,
-    "e": "Culc."
+    "e": "*Je me couche à 22 heures.* = mă culc la ora 22."
    },
    {
     "id": "f2e-1",
@@ -63886,7 +64049,10 @@ window.BANK = {
      "a cumpăra o casă"
     ],
     "a": 0,
-    "e": "Quitter."
+    "e": "*Quitter la maison* = a pleca de acasă.",
+    "g": {
+     "1": "A intra acasă e *rentrer*. *Quitter* e contrariul."
+    }
    },
    {
     "id": "f2e-2",
@@ -63901,7 +64067,10 @@ window.BANK = {
      "a dormi"
     ],
     "a": 0,
-    "e": "Rentrer."
+    "e": "*Rentrer* = a se întoarce acasă.",
+    "g": {
+     "1": "A ieși e *sortir*. *Rentrer* are în el *entrer*, a intra."
+    }
    },
    {
     "id": "f2e-3",
@@ -63916,7 +64085,7 @@ window.BANK = {
      "je vais devoirs"
     ],
     "a": 0,
-    "e": "Faire."
+    "e": "*je fais mes devoirs* = fac temele."
    },
    {
     "id": "f2e-4",
@@ -63951,7 +64120,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Je lève à 7 h” e corect.",
     "a": false,
-    "e": "Je me lève."
+    "e": "Lipsește pronumele: *Je me lève à 7 h.* *Je lève* cere un obiect: *Je lève la main.*",
+    "g": "În română spui „mă scol”. Și franceza are nevoie de *me*."
    },
    {
     "id": "f2e-6",
@@ -63966,7 +64136,10 @@ window.BANK = {
      "ora somnului"
     ],
     "a": 0,
-    "e": "Lever."
+    "e": "*Se lever* = a se scula din pat. Răspuns: *Je me lève à 7 heures.*",
+    "g": {
+     "3": "Somnul ține de *se coucher*. *Se lever* e dimineața."
+    }
    },
    {
     "id": "f2e-7",
@@ -63981,7 +64154,7 @@ window.BANK = {
      "a juca"
     ],
     "a": 0,
-    "e": "Toilette."
+    "e": "*Faire sa toilette* = a se spăla și a se pregăti."
    },
    {
     "id": "f2e-8",
@@ -63990,7 +64163,7 @@ window.BANK = {
     "t": "tf",
     "q": "Cu „je” și verb pronominal vocalic: „je m'habille”.",
     "a": true,
-    "e": "M'."
+    "e": "*Me* devine *m'* înaintea unei vocale sau a lui h mut: *je m'habille*."
    }
   ],
   "unit": "franceza-7-u2"
@@ -64013,7 +64186,12 @@ window.BANK = {
      "toutes"
     ],
     "a": 0,
-    "e": "Toute."
+    "e": "*toute la classe*. Feminin singular: *toute*.",
+    "g": {
+     "1": "*Tout* e masculin. *La classe* e feminin.",
+     "2": "*Tous* e masculin plural. *La classe* e feminin singular.",
+     "3": "*Toutes* e plural. *La classe* e una singură."
+    }
    },
    {
     "id": "f2g-m2",
@@ -64028,7 +64206,12 @@ window.BANK = {
      "toutes"
     ],
     "a": 0,
-    "e": "Tous."
+    "e": "*tous les jours*. Masculin plural: *tous*.",
+    "g": {
+     "1": "*Tout* e singular. *Les jours* e plural.",
+     "2": "*Toute* e feminin singular. *Les jours* e masculin plural.",
+     "3": "*Toutes* e feminin. *Le jour* e masculin."
+    }
    },
    {
     "id": "f2g-m3",
@@ -64043,7 +64226,12 @@ window.BANK = {
      "tous le jour"
     ],
     "a": 0,
-    "e": "Tous les jours."
+    "e": "*Chaque jour* = *tous les jours*: fiecare zi, toate zilele.",
+    "g": {
+     "1": "*Tout le jour* înseamnă toată ziua. „Fiecare zi” cere pluralul.",
+     "2": "*Jours* e masculin, iar *toutes* e feminin.",
+     "3": "*Tous* e plural, dar *le jour* e singular."
+    }
    },
    {
     "id": "f2g-m4",
@@ -64052,7 +64240,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Chaque” se acordă la plural.",
     "a": false,
-    "e": "Nu."
+    "e": "*Chaque* are o singură formă și stă numai la singular: *chaque élève*.",
+    "g": "„Fiecare” ia lucrurile pe rând, câte unul. De aceea nu are plural."
    },
    {
     "id": "f2g-1",
@@ -64067,7 +64256,12 @@ window.BANK = {
      "tout"
     ],
     "a": 0,
-    "e": "Toutes."
+    "e": "*toutes les semaines*. Feminin plural: *toutes*.",
+    "g": {
+     "1": "*Tous* e masculin. *La semaine* e feminin.",
+     "2": "*Les semaines* e plural, iar forma aleasă e la singular.",
+     "3": "*Les semaines* e plural, iar forma aleasă e la singular."
+    }
    },
    {
     "id": "f2g-2",
@@ -64082,7 +64276,12 @@ window.BANK = {
      "Toutes"
     ],
     "a": 0,
-    "e": "Tout le monde."
+    "e": "*Tout le monde s'amuse.* *Tout le monde* = toată lumea; verbul e la singular.",
+    "g": {
+     "1": "„Toți” te duce la plural, dar *le monde* e la singular.",
+     "2": "*Le monde* e masculin, iar forma aleasă e feminină.",
+     "3": "*Le monde* e masculin, iar forma aleasă e feminină."
+    }
    },
    {
     "id": "f2g-3",
@@ -64097,7 +64296,12 @@ window.BANK = {
      "toutes"
     ],
     "a": 0,
-    "e": "Tous."
+    "e": "*tous mes amis*. Masculin plural: *tous*.",
+    "g": {
+     "1": "*Tout* e singular. *Mes amis* e plural.",
+     "2": "*Mes amis* e masculin, iar forma aleasă e feminină.",
+     "3": "*Mes amis* e masculin, iar forma aleasă e feminină."
+    }
    },
    {
     "id": "f2g-4",
@@ -64132,7 +64336,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Tout les jours” e corect.",
     "a": false,
-    "e": "Tous les jours."
+    "e": "*Les jours* e masculin plural, deci *tous les jours*.",
+    "g": "*Tout* e singular, iar *les jours* e plural. Se aude la fel, dar se scrie altfel."
    },
    {
     "id": "f2g-6",
@@ -64147,7 +64352,10 @@ window.BANK = {
      "tous semaine"
     ],
     "a": 0,
-    "e": "Chaque semaine."
+    "e": "*Toutes les semaines* = *chaque semaine*, la singular.",
+    "g": {
+     "1": "După *chaque* nu se pune *-s*: „fiecare” e la singular."
+    }
    },
    {
     "id": "f2g-7",
@@ -64162,7 +64370,12 @@ window.BANK = {
      "toutes"
     ],
     "a": 0,
-    "e": "Toute."
+    "e": "*Il travaille toute la journée.* Feminin singular: *toute*.",
+    "g": {
+     "1": "*Tout* e masculin. *La journée* e feminin.",
+     "2": "*La journée* e la singular, iar forma aleasă e la plural.",
+     "3": "*La journée* e la singular, iar forma aleasă e la plural."
+    }
    },
    {
     "id": "f2g-8",
@@ -64171,7 +64384,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Chaque personne est unique” folosește singular.",
     "a": true,
-    "e": "Singular."
+    "e": "După *chaque*, substantivul și verbul sunt la singular: *chaque personne est*."
    }
   ],
   "unit": "franceza-7-u2"
@@ -64194,7 +64407,11 @@ window.BANK = {
      "plus"
     ],
     "a": 0,
-    "e": "Trop."
+    "e": "*Trop* = prea mult: *J'ai trop mangé.*",
+    "g": {
+     "3": "*Plus* înseamnă „mai mult”. „Prea” e altceva.",
+     "2": "*Assez* înseamnă „destul”. „Prea mult” trece de limită."
+    }
    },
    {
     "id": "f1g-m2",
@@ -64209,7 +64426,12 @@ window.BANK = {
      "le"
     ],
     "a": 0,
-    "e": "De."
+    "e": "*Beaucoup de fruits.* După *beaucoup* vine doar *de*.",
+    "g": {
+     "1": "În română spui „multe fructe”. După o cantitate, franceza pune doar *de*, fără articol.",
+     "2": "În română spui „multe fructe”. După o cantitate, franceza pune doar *de*, fără articol.",
+     "3": "*Le* e articol. După *beaucoup* e nevoie de o prepoziție."
+    }
    },
    {
     "id": "f1g-m3",
@@ -64224,7 +64446,11 @@ window.BANK = {
      "trop de"
     ],
     "a": 0,
-    "e": "Fără de."
+    "e": "*Il mange beaucoup.* Lângă un verb nu se pune *de*.",
+    "g": {
+     "1": "*De* se pune numai dacă urmează un substantiv. Aici propoziția se termină după verb.",
+     "3": "*De* cere un substantiv după el, iar *trop* înseamnă „prea mult”."
+    }
    },
    {
     "id": "f1g-m4",
@@ -64233,7 +64459,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Peu de” înseamnă „mult”.",
     "a": false,
-    "e": "Puțin."
+    "e": "*Peu de* = puțin. Mult e *beaucoup de*.",
+    "g": "*Peu* și *beaucoup* sunt opuse. Un indiciu: *un peu* = un pic."
    },
    {
     "id": "f1g-1",
@@ -64248,7 +64475,11 @@ window.BANK = {
      "mult timp"
     ],
     "a": 0,
-    "e": "Assez."
+    "e": "*Assez de temps* = destul timp.",
+    "g": {
+     "1": "„Prea mult” e *trop de*. *Assez* înseamnă cât trebuie.",
+     "3": "„Mult” e *beaucoup de*. *Assez* înseamnă cât trebuie."
+    }
    },
    {
     "id": "f1g-2",
@@ -64263,7 +64494,12 @@ window.BANK = {
      "Trop de"
     ],
     "a": 0,
-    "e": "Beaucoup d'."
+    "e": "*Beaucoup d'eau.* *Beaucoup de* = mult, multe.",
+    "g": {
+     "2": "Aici *de* apare de două ori: e deja scris în *d'eau*.",
+     "3": "Aici *de* apare de două ori: e deja scris în *d'eau*.",
+     "1": "*Peu* înseamnă puțin. Se cere „foarte mult”."
+    }
    },
    {
     "id": "f1g-3",
@@ -64278,7 +64514,11 @@ window.BANK = {
      "destul zahăr"
     ],
     "a": 0,
-    "e": "Moins."
+    "e": "*Moins de sucre* = mai puțin zahăr.",
+    "g": {
+     "1": "„Mai mult” e *plus de*. *Moins* e semnul minus.",
+     "2": "„Prea mult” e *trop de*. *Moins* e semnul minus."
+    }
    },
    {
     "id": "f1g-4",
@@ -64313,7 +64553,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „beaucoup” vine „des” (beaucoup des pommes).",
     "a": false,
-    "e": "De."
+    "e": "După o cantitate vine doar *de*: *beaucoup de pommes*.",
+    "g": "„Multe mere” pare plural, deci *des*. Dar după *beaucoup* articolul dispare."
    },
    {
     "id": "f1g-6",
@@ -64328,7 +64569,12 @@ window.BANK = {
      "beaucoup de"
     ],
     "a": 0,
-    "e": "Fără de."
+    "e": "*Tu dors trop.* Lângă un verb nu se pune *de*.",
+    "g": {
+     "1": "*De* cere un substantiv. Aici cantitatea stă lângă verb.",
+     "3": "*De* cere un substantiv. Aici cantitatea stă lângă verb.",
+     "2": "Ordinea e alta, iar *de* nu are loc: nu urmează un substantiv."
+    }
    },
    {
     "id": "f1g-7",
@@ -64343,7 +64589,7 @@ window.BANK = {
      "prea multă sare"
     ],
     "a": 0,
-    "e": "Un peu."
+    "e": "*Un peu de sel* = un pic de sare."
    },
    {
     "id": "f1g-8",
@@ -64352,7 +64598,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Plus de légumes” înseamnă mai multe legume.",
     "a": true,
-    "e": "Plus."
+    "e": "*Plus de légumes* = mai multe legume; *moins de légumes* = mai puține."
    }
   ],
   "unit": "franceza-7-u1"
@@ -64375,7 +64621,7 @@ window.BANK = {
      "le coq"
     ],
     "a": 0,
-    "e": "Mouton."
+    "e": "*Le mouton donne de la laine.* = oaia dă lână."
    },
    {
     "id": "f7d-m2",
@@ -64390,7 +64636,10 @@ window.BANK = {
      "le cochon"
     ],
     "a": 0,
-    "e": "Coq."
+    "e": "*Le coq* = cocoșul: *cocorico !*",
+    "g": {
+     "1": "Găina e *la poule*, cocoșul e *le coq*."
+    }
    },
    {
     "id": "f7d-m3",
@@ -64405,7 +64654,7 @@ window.BANK = {
      "ochii"
     ],
     "a": 0,
-    "e": "Moustaches."
+    "e": "*Les moustaches* = mustățile."
    },
    {
     "id": "f7d-m4",
@@ -64414,7 +64663,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pisica are „griffes”.",
     "a": true,
-    "e": "Ghearele."
+    "e": "*Les griffes* = ghearele."
    },
    {
     "id": "f7d-1",
@@ -64429,7 +64678,10 @@ window.BANK = {
      "câinele mănâncă"
     ],
     "a": 0,
-    "e": "Aboie."
+    "e": "*Le chien aboie* = câinele latră.",
+    "g": {
+     "1": "Pisica miaună: *le chat miaule*. *Aboyer* e pentru câine."
+    }
    },
    {
     "id": "f7d-2",
@@ -64444,7 +64696,7 @@ window.BANK = {
      "le cheval"
     ],
     "a": 0,
-    "e": "Poule."
+    "e": "*La poule pond des œufs.* = găina face ouă."
    },
    {
     "id": "f7d-3",
@@ -64459,7 +64711,7 @@ window.BANK = {
      "le cochon"
     ],
     "a": 0,
-    "e": "Vache."
+    "e": "*La vache donne du lait.* = vaca dă lapte."
    },
    {
     "id": "f7d-4",
@@ -64494,7 +64746,7 @@ window.BANK = {
     "t": "tf",
     "q": "Rața dă lapte.",
     "a": false,
-    "e": "Nu."
+    "e": "*Le canard* = rața; laptele vine de la *la vache*."
    },
    {
     "id": "f7d-6",
@@ -64509,7 +64761,10 @@ window.BANK = {
      "botul"
     ],
     "a": 0,
-    "e": "Queue."
+    "e": "*La queue* = coada.",
+    "g": {
+     "1": "Laba e *la patte*. *La queue* e la celălalt capăt al animalului."
+    }
    },
    {
     "id": "f7d-7",
@@ -64524,7 +64779,10 @@ window.BANK = {
      "blana"
     ],
     "a": 0,
-    "e": "Museau."
+    "e": "*Le museau* = botul.",
+    "g": {
+     "1": "Coada e *la queue*. *Le museau* e pe față."
+    }
    },
    {
     "id": "f7d-8",
@@ -64533,7 +64791,7 @@ window.BANK = {
     "t": "tf",
     "q": "Calul trăiește în „écurie”.",
     "a": true,
-    "e": "Écurie."
+    "e": "*Une écurie* = un grajd de cai."
    }
   ],
   "unit": "franceza-7-u7"
@@ -64556,7 +64814,12 @@ window.BANK = {
      "l'girafe"
     ],
     "a": 1,
-    "e": "La girafe (feminin)."
+    "e": "*La girafe* e feminin, ca în română.",
+    "g": {
+     "0": "În română „girafa” e feminin, și în franceză la fel. *Le* e masculin.",
+     "2": "*Un* e masculin. Genul e același ca în română.",
+     "3": "*L'* merge doar înaintea unei vocale. *Girafe* începe cu consoană."
+    }
    },
    {
     "id": "f6c-m2",
@@ -64571,7 +64834,11 @@ window.BANK = {
      "ursul"
     ],
     "a": 0,
-    "e": "Le loup = lupul."
+    "e": "Le loup = lupul.",
+    "g": {
+     "1": "Leul e *le lion*. Seamănă la început, dar *loup* e altul.",
+     "3": "Ursul e *l'ours*. *Le loup* apare în „Scufița Roșie”."
+    }
    },
    {
     "id": "f6c-m3",
@@ -64586,7 +64853,7 @@ window.BANK = {
      "le renard"
     ],
     "a": 0,
-    "e": "Țestoasa."
+    "e": "*La carapace* e casa tare a țestoasei, *la tortue*."
    },
    {
     "id": "f6c-m4",
@@ -64601,7 +64868,7 @@ window.BANK = {
      "le loup"
     ],
     "a": 1,
-    "e": "La girafe."
+    "e": "*La girafe est l'animal le plus haut.*"
    },
    {
     "id": "f6c-1",
@@ -64616,7 +64883,10 @@ window.BANK = {
      "veverița"
     ],
     "a": 0,
-    "e": "Le singe = maimuța."
+    "e": "Le singe = maimuța.",
+    "g": {
+     "1": "Șarpele e *le serpent*. Ambele încep cu *s*."
+    }
    },
    {
     "id": "f6c-2",
@@ -64631,7 +64901,7 @@ window.BANK = {
      "le serpent"
     ],
     "a": 1,
-    "e": "La baleine."
+    "e": "*La baleine* = balena, feminin. *Le zèbre, le dauphin, le serpent* sunt masculine."
    },
    {
     "id": "f6c-3",
@@ -64646,7 +64916,10 @@ window.BANK = {
      "une trompe"
     ],
     "a": 0,
-    "e": "Les nageoires."
+    "e": "*Des nageoires* = înotătoare; *nager* = a înota.",
+    "g": {
+     "1": "*Des plumes* sunt pene, pentru păsări. Delfinul și balena înoată."
+    }
    },
    {
     "id": "f6c-4",
@@ -64681,7 +64954,8 @@ window.BANK = {
     "t": "tf",
     "q": "Delfinul este un pește.",
     "a": false,
-    "e": "Este un mamifer marin."
+    "e": "Delfinul e un mamifer marin: respiră cu plămâni.",
+    "g": "Trăiește în apă, dar respiră cu plămâni și își alăptează puii."
    },
    {
     "id": "f6c-6",
@@ -64696,7 +64970,10 @@ window.BANK = {
      "le phoque"
     ],
     "a": 1,
-    "e": "La baleine."
+    "e": "*L'animal marin le plus gros* = la baleine.",
+    "g": {
+     "0": "*Le dauphin* are câțiva metri. *Gros* cere aici cel mai mare animal din mare."
+    }
    },
    {
     "id": "f6c-7",
@@ -64705,7 +64982,7 @@ window.BANK = {
     "t": "tf",
     "q": "Ghepardul este cel mai rapid animal terestru.",
     "a": true,
-    "e": "Le guépard."
+    "e": "*Le guépard est l'animal terrestre le plus rapide.*"
    },
    {
     "id": "f6c-8",
@@ -64720,7 +64997,10 @@ window.BANK = {
      "le serpent"
     ],
     "a": 1,
-    "e": "Struțul: l'autruche."
+    "e": "*L'oiseau le plus gros* = l'autruche.",
+    "g": {
+     "0": "*Le pélican* e mare, dar zboară. Cea mai mare pasăre e prea grea ca să zboare."
+    }
    }
   ],
   "unit": "franceza-7-u6"
@@ -64743,7 +65023,12 @@ window.BANK = {
      "aux"
     ],
     "a": 0,
-    "e": "Au."
+    "e": "*À + le* devine *au*: *Je vais au cinéma.*",
+    "g": {
+     "1": "*À* și *le* nu rămân unul lângă altul. Se unesc într-un singur cuvânt.",
+     "2": "*Du* vine de la *de + le*. Aici prepoziția e *à*.",
+     "3": "*Aux* vine de la *à + les*. Aici articolul e la singular."
+    }
    },
    {
     "id": "f8f-m2",
@@ -64758,7 +65043,12 @@ window.BANK = {
      "aux"
     ],
     "a": 0,
-    "e": "Des."
+    "e": "*De + les* devine *des*: *Il vient des magasins.*",
+    "g": {
+     "1": "*Du* vine de la *de + le*. Aici articolul e *les*.",
+     "2": "*De la* rămâne pentru feminin singular. Aici articolul e *les*.",
+     "3": "*Aux* vine de la *à + les*. Aici prepoziția e *de*."
+    }
    },
    {
     "id": "f8f-m3",
@@ -64773,7 +65063,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "Du."
+    "e": "*Il vient du marché.* *Venir de + le → du*.",
+    "g": {
+     "1": "*De* și *le* se unesc într-un singur cuvânt.",
+     "2": "*Au* arată unde mergi. *Venir* spune de unde vii, deci cere *de*.",
+     "3": "*Des* e pentru plural. *Le marché* e la singular."
+    }
    },
    {
     "id": "f8f-m4",
@@ -64782,7 +65077,8 @@ window.BANK = {
     "t": "tf",
     "q": "„À la bibliothèque” este corect.",
     "a": true,
-    "e": "La nu se contractă."
+    "e": "*À la* și *à l'* nu se contractă. Se contractă doar *à le* și *à les*.",
+    "g": "Se contractă doar *à le* și *à les*. La feminin, *à la* rămâne."
    },
    {
     "id": "f8f-1",
@@ -64797,7 +65093,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "Au."
+    "e": "*Je vais au restaurant.* *Aller à + le → au*.",
+    "g": {
+     "1": "*À* și *le* se unesc într-un singur cuvânt.",
+     "2": "*Du* arată de unde vii. *Aller* cere prepoziția *à*.",
+     "3": "*Des* vine de la *de + les*. *Aller* cere prepoziția *à*."
+    }
    },
    {
     "id": "f8f-2",
@@ -64812,7 +65113,12 @@ window.BANK = {
      "du"
     ],
     "a": 0,
-    "e": "Aux."
+    "e": "*Il va aux urgences.* *À + les → aux*.",
+    "g": {
+     "1": "*Au* e pentru singular. *Les urgences* e plural.",
+     "2": "*À la* e pentru singular. *Les urgences* e plural.",
+     "3": "*Du* arată de unde vii. *Aller* cere prepoziția *à*."
+    }
    },
    {
     "id": "f8f-3",
@@ -64827,7 +65133,12 @@ window.BANK = {
      "du"
     ],
     "a": 0,
-    "e": "À la."
+    "e": "*Elle va à la piscine.* *Piscine* e feminin: *à la* nu se contractă.",
+    "g": {
+     "3": "*Du* arată de unde vii. *Aller* cere prepoziția *à*.",
+     "1": "*Au* e pentru masculin. *La piscine* e feminin.",
+     "2": "*Aux* e pentru plural. *La piscine* e la singular."
+    }
    },
    {
     "id": "f8f-4",
@@ -64842,7 +65153,12 @@ window.BANK = {
      "de l'"
     ],
     "a": 0,
-    "e": "À l'."
+    "e": "*Nous allons à l'école.* Înaintea unei vocale: *à l'*.",
+    "g": {
+     "1": "*Au* e pentru un masculin care începe cu consoană. *École* începe cu vocală.",
+     "2": "*Aux* e pentru plural. Aici e o singură școală.",
+     "3": "*De l'* arată de unde vii. *Aller* cere prepoziția *à*."
+    }
    },
    {
     "id": "f8f-5",
@@ -64877,7 +65193,8 @@ window.BANK = {
     "t": "tf",
     "q": "„De le marché” e forma corectă.",
     "a": false,
-    "e": "Du marché."
+    "e": "*De + le* devine *du*: *du marché*.",
+    "g": "*De* și *le* nu rămân unul lângă altul. Se unesc într-un singur cuvânt."
    },
    {
     "id": "f8f-7",
@@ -64892,7 +65209,12 @@ window.BANK = {
      "jouer de piano"
     ],
     "a": 0,
-    "e": "Instrument: de."
+    "e": "*Jouer de* + instrument: *de + le piano → du piano*.",
+    "g": {
+     "1": "*Au* e pentru sporturi: *jouer au football*. Un instrument cere altă prepoziție.",
+     "2": "În română spui „a cânta la pian”, cu o prepoziție. Și în franceză e nevoie de una.",
+     "3": "Prepoziția e bună, dar articolul lipsește. *De + le* se unesc."
+    }
    },
    {
     "id": "f8f-8",
@@ -64907,7 +65229,12 @@ window.BANK = {
      "jouer le football"
     ],
     "a": 0,
-    "e": "Sport: à."
+    "e": "*Jouer à* + sport: *à + le football → au football*.",
+    "g": {
+     "1": "*Du* e pentru instrumente: *jouer du piano*. Un sport cere altă prepoziție.",
+     "2": "Lipsește articolul, iar *de* e pentru instrumente.",
+     "3": "În română „joci fotbal”, fără prepoziție. În franceză e nevoie de una."
+    }
    }
   ],
   "unit": "franceza-7-u8"
@@ -64930,7 +65257,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "Du."
+    "e": "*du lait*. Partitivul la masculin: *du*.",
+    "g": {
+     "1": "*De la* e pentru feminin. Substantivul de aici e masculin.",
+     "2": "*De l'* se pune înaintea unei vocale. *Lait* începe cu consoană.",
+     "3": "*Des* e pentru plural. Aici e o cantitate nenumărată, la singular."
+    }
    },
    {
     "id": "f1f-m2",
@@ -64945,7 +65277,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "De l'."
+    "e": "*de l'eau*. Înaintea unei vocale, *de l'* e și pentru masculin, și pentru feminin.",
+    "g": {
+     "1": "*Du* e pentru masculin cu consoană. *Eau* începe cu vocală și e feminin.",
+     "2": "*Eau* e feminin, dar începe cu vocală, deci *la* se scurtează.",
+     "3": "*Des* e pentru plural. *Eau* e la singular."
+    }
    },
    {
     "id": "f1f-m3",
@@ -64960,7 +65297,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "De."
+    "e": "*Je ne mange pas de viande.* După *ne … pas*, partitivul devine *de*.",
+    "g": {
+     "1": "*De la viande* e bun la afirmativ. După *ne … pas*, partitivul se scurtează.",
+     "2": "*Du* e pentru masculin afirmativ. Aici propoziția e negativă.",
+     "3": "*Des* e pentru plural afirmativ. Aici propoziția e negativă."
+    }
    },
    {
     "id": "f1f-m4",
@@ -64969,7 +65311,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „ne … pas” partitivul rămâne „du”.",
     "a": false,
-    "e": "De."
+    "e": "*Je mange du pain → Je ne mange pas de pain.*",
+    "g": "*Du* e la afirmativ: *je mange du pain*. Negația îl schimbă."
    },
    {
     "id": "f1f-1",
@@ -64984,7 +65327,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "De la."
+    "e": "*de la soupe*. Partitivul la feminin: *de la*.",
+    "g": {
+     "1": "*Du* e pentru masculin. *La soupe* e feminin.",
+     "2": "*De l'* se pune înaintea unei vocale. *Soupe* începe cu consoană.",
+     "3": "*Des* e pentru plural. *La soupe* e la singular."
+    }
    },
    {
     "id": "f1f-2",
@@ -64999,7 +65347,12 @@ window.BANK = {
      "de l'"
     ],
     "a": 0,
-    "e": "Des."
+    "e": "*des pâtes*. La plural: *des*.",
+    "g": {
+     "1": "Forma aleasă e la singular, iar *pâtes* e la plural.",
+     "2": "Forma aleasă e la singular, iar *pâtes* e la plural.",
+     "3": "Forma aleasă e la singular, iar *pâtes* e la plural."
+    }
    },
    {
     "id": "f1f-3",
@@ -65014,7 +65367,12 @@ window.BANK = {
      "l'"
     ],
     "a": 0,
-    "e": "Du."
+    "e": "*Elle boit du jus.* Partitivul la masculin: *du*.",
+    "g": {
+     "1": "*De la* e pentru feminin. Substantivul de aici e masculin.",
+     "2": "*Des* e pentru plural. Aici e o cantitate nenumărată, la singular.",
+     "3": "*L'* e articol hotărât. Aici bea doar o cantitate de suc."
+    }
    },
    {
     "id": "f1f-4",
@@ -65049,7 +65407,7 @@ window.BANK = {
     "t": "tf",
     "q": "Partitivul se folosește pentru lucruri nenumărate.",
     "a": true,
-    "e": "Nenumărate."
+    "e": "*Du lait, de la farine*: o cantitate pe care nu o numeri."
    },
    {
     "id": "f1f-6",
@@ -65064,7 +65422,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "D'."
+    "e": "*Il n'y a pas d'eau.* După *ne … pas* vine *de*, scurtat înaintea vocalei.",
+    "g": {
+     "1": "Forma aceasta e pentru afirmativ. După *ne … pas* rămâne doar *de*, scurtat înaintea vocalei.",
+     "2": "Forma aceasta e pentru afirmativ. După *ne … pas* rămâne doar *de*, scurtat înaintea vocalei.",
+     "3": "*Des* e pentru plural afirmativ. Aici e o negație, iar *eau* începe cu vocală."
+    }
    },
    {
     "id": "f1f-7",
@@ -65079,7 +65442,12 @@ window.BANK = {
      "Je ne prends du pas sucre."
     ],
     "a": 0,
-    "e": "Pas de."
+    "e": "*Je ne prends pas de sucre.* După *pas*, *du* devine *de*.",
+    "g": {
+     "1": "Negația e bine făcută, dar *du* a rămas ca la afirmativ.",
+     "2": "Lipsește *ne*, iar *du* a rămas ca la afirmativ.",
+     "3": "*Pas* stă imediat după verb, iar *du* nu rămâne după negație."
+    }
    },
    {
     "id": "f1f-8",
@@ -65088,7 +65456,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Je mange une pomme” are articol partitiv.",
     "a": false,
-    "e": "Nehotărât."
+    "e": "*Une* e articol nehotărât: mărul se numără. Partitiv ar fi *de la compote*.",
+    "g": "*Une* seamănă cu un partitiv, dar aici mărul e unul, întreg: se numără."
    }
   ],
   "unit": "franceza-7-u1"
@@ -65111,7 +65480,12 @@ window.BANK = {
      "les"
     ],
     "a": 0,
-    "e": "Un lit."
+    "e": "*un lit*. *Lit* e masculin.",
+    "g": {
+     "1": "*Une* e feminin. În franceză *lit* e masculin: *le lit*.",
+     "2": "*Des* e plural. Aici e un singur pat.",
+     "3": "*Les* e pentru lucruri cunoscute, la plural. Aici e ceva nou."
+    }
    },
    {
     "id": "f0h-m2",
@@ -65126,7 +65500,12 @@ window.BANK = {
      "Les"
     ],
     "a": 0,
-    "e": "L'."
+    "e": "*L'étagère*. Înaintea unei vocale: *l'*.",
+    "g": {
+     "1": "*Étagère* e feminin, iar *le* nu stă înaintea unei vocale.",
+     "2": "Genul e bun, dar înaintea unei vocale *la* se scurtează.",
+     "3": "*Les* e plural. Aici e un singur raft."
+    }
    },
    {
     "id": "f0h-m3",
@@ -65141,7 +65520,11 @@ window.BANK = {
      "grandée"
     ],
     "a": 0,
-    "e": "Grande."
+    "e": "*Grand → grande*: regula generală, + *e*.",
+    "g": {
+     "1": "Aceasta e forma de masculin. Îi lipsește o literă.",
+     "3": "La feminin se adaugă doar *-e*, fără accent."
+    }
    },
    {
     "id": "f0h-m4",
@@ -65150,7 +65533,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Timide” are aceeași formă la feminin.",
     "a": true,
-    "e": "Timide."
+    "e": "*Timide* se termină deja în *-e*, deci nu se schimbă.",
+    "g": "Pentru că se termină deja în *-e*, nu mai are ce să primească."
    },
    {
     "id": "f0h-1",
@@ -65165,7 +65549,12 @@ window.BANK = {
      "L'"
     ],
     "a": 0,
-    "e": "Les."
+    "e": "*Les armoires*. Ceva cunoscut, la plural: *les*.",
+    "g": {
+     "1": "Ai schimbat perechea: *des* e pentru ceva nou, *les* pentru ceva cunoscut.",
+     "2": "Forma aleasă e la singular, iar *armoires* e la plural.",
+     "3": "Forma aleasă e la singular, iar *armoires* e la plural."
+    }
    },
    {
     "id": "f0h-2",
@@ -65180,7 +65569,12 @@ window.BANK = {
      "une"
     ],
     "a": 0,
-    "e": "Des."
+    "e": "*des livres*. Ceva nou, la plural: *des*.",
+    "g": {
+     "1": "Ai schimbat perechea: *des* e pentru ceva nou, *les* pentru ceva cunoscut.",
+     "2": "Forma aleasă e la singular, iar *livres* e la plural.",
+     "3": "Forma aleasă e la singular, iar *livres* e la plural."
+    }
    },
    {
     "id": "f0h-3",
@@ -65215,7 +65609,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Le étagère” e corect.",
     "a": false,
-    "e": "L'étagère."
+    "e": "*Étagère* începe cu vocală, deci *l'étagère*.",
+    "g": "*Le* nu stă înaintea unei vocale, iar *étagère* e feminin."
    },
    {
     "id": "f0h-5",
@@ -65230,7 +65625,11 @@ window.BANK = {
      "gentilee"
     ],
     "a": 0,
-    "e": "Gentille."
+    "e": "*Gentil → gentille*: *l* se dublează.",
+    "g": {
+     "1": "Ai adăugat *-e*, dar consoana dinainte trebuie să se dubleze.",
+     "2": "Aceasta e forma de masculin."
+    }
    },
    {
     "id": "f0h-6",
@@ -65245,7 +65644,11 @@ window.BANK = {
      "italieinne"
     ],
     "a": 0,
-    "e": "Italienne."
+    "e": "*Italien → italienne*: *n* se dublează.",
+    "g": {
+     "1": "Ai adăugat *-e*, dar *n* trebuie să se dubleze.",
+     "2": "Aceasta e forma de masculin."
+    }
    },
    {
     "id": "f0h-7",
@@ -65260,7 +65663,11 @@ window.BANK = {
      "neuvée"
     ],
     "a": 0,
-    "e": "Neuve."
+    "e": "*Neuf → neuve*: *-f* devine *-ve*.",
+    "g": {
+     "1": "*F* a rămas. La feminin se schimbă în altă literă, ca la *sportif*.",
+     "2": "Aceasta e forma de masculin."
+    }
    },
    {
     "id": "f0h-8",
@@ -65269,7 +65676,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Beau” devine „belle” la feminin.",
     "a": true,
-    "e": "Belle."
+    "e": "*Beau → belle*: formă specială, ca *nouveau → nouvelle*."
    }
   ],
   "unit": "franceza-7-u9"
@@ -65292,7 +65699,7 @@ window.BANK = {
      "Vincent van Gogh"
     ],
     "a": 0,
-    "e": "Chagall."
+    "e": "Marc Chagall a pictat tavanul; clădirea e a arhitectului Charles Garnier."
    },
    {
     "id": "f8k-m2",
@@ -65307,7 +65714,7 @@ window.BANK = {
      "Eiffel"
     ],
     "a": 0,
-    "e": "Montmartre."
+    "e": "*Le Sacré-Cœur* e pe dealul Montmartre, de unde se vede tot Parisul."
    },
    {
     "id": "f8k-m3",
@@ -65322,7 +65729,10 @@ window.BANK = {
      "zece"
     ],
     "a": 0,
-    "e": "Cinci."
+    "e": "Sunt cinci: piramida mare de la intrare, trei mici în jurul ei și una răsturnată.",
+    "g": {
+     "1": "Una se vede cel mai bine, cea mare. Mai sunt și altele, mai mici."
+    }
    },
    {
     "id": "f8k-m4",
@@ -65331,7 +65741,7 @@ window.BANK = {
     "t": "tf",
     "q": "Musée d'Orsay a fost o gară.",
     "a": true,
-    "e": "Ancienne gare."
+    "e": "*Une ancienne gare* = o fostă gară, transformată în muzeu."
    },
    {
     "id": "f8k-1",
@@ -65346,7 +65756,7 @@ window.BANK = {
      "o scară"
     ],
     "a": 0,
-    "e": "Pyramide."
+    "e": "*La pyramide de verre* = piramida de sticlă."
    },
    {
     "id": "f8k-2",
@@ -65355,7 +65765,7 @@ window.BANK = {
     "t": "tf",
     "q": "Luvrul a fost palat regal.",
     "a": true,
-    "e": "Palais."
+    "e": "*Le Louvre* a fost palatul regilor înainte să devină muzeu."
    },
    {
     "id": "f8k-3",
@@ -65370,7 +65780,7 @@ window.BANK = {
      "circ"
     ],
     "a": 0,
-    "e": "Ballets."
+    "e": "*Des ballets et des opéras* = spectacole de balet și de operă."
    },
    {
     "id": "f8k-4",
@@ -65411,7 +65821,11 @@ window.BANK = {
      "Chalgrin"
     ],
     "a": 0,
-    "e": "Pei."
+    "e": "I. M. Pei a proiectat piramida; Charles Garnier e arhitectul operei.",
+    "g": {
+     "1": "Charles Garnier a construit opera. Piramida e mult mai nouă.",
+     "2": "Gustave Eiffel a construit turnul. Piramida e mult mai nouă."
+    }
    },
    {
     "id": "f8k-6",
@@ -65426,7 +65840,11 @@ window.BANK = {
      "1889"
     ],
     "a": 0,
-    "e": "1919."
+    "e": "Basilica a fost sfințită în 1919; construcția începuse în 1875.",
+    "g": {
+     "1": "În 1875 a început construcția. Sfințirea a venit mult mai târziu.",
+     "3": "1889 e anul turnului Eiffel."
+    }
    },
    {
     "id": "f8k-7",
@@ -65435,7 +65853,7 @@ window.BANK = {
     "t": "tf",
     "q": "Arcul de Triumf s-a construit în aproape 30 de ani.",
     "a": true,
-    "e": "1806–1836."
+    "e": "Din 1806 până în 1836 sunt 30 de ani."
    },
    {
     "id": "f8k-8",
@@ -65450,7 +65868,7 @@ window.BANK = {
      "e mai mult vopsit"
     ],
     "a": 0,
-    "e": "Contractare."
+    "e": "Metalul se strânge la frig și se dilată la căldură, deci turnul e mai înalt vara."
    }
   ],
   "unit": "franceza-7-u8"
@@ -65473,7 +65891,10 @@ window.BANK = {
      "a învăța"
     ],
     "a": 0,
-    "e": "Les courses = cumpărăturile."
+    "e": "Les courses = cumpărăturile.",
+    "g": {
+     "1": "*Une course* poate fi o cursă, dar *faire les courses* e altceva."
+    }
    },
    {
     "id": "f1a-m2",
@@ -65488,7 +65909,10 @@ window.BANK = {
      "à la pharmacie"
     ],
     "a": 0,
-    "e": "Boulangerie."
+    "e": "*À la boulangerie* = la brutărie: pâine și croissante.",
+    "g": {
+     "1": "*La librairie* e librăria, cu cărți. Croissantele sunt lângă pâine."
+    }
    },
    {
     "id": "f1a-m3",
@@ -65497,7 +65921,8 @@ window.BANK = {
     "t": "tf",
     "q": "În dialog, supermarketul e departe.",
     "a": false,
-    "e": "N'est pas loin."
+    "e": "În dialog: *le supermarché n'est pas loin*. Deci e aproape.",
+    "g": "Nu trece peste *n'est pas*: *n'est pas loin* înseamnă că nu e departe."
    },
    {
     "id": "f1a-m4",
@@ -65512,7 +65937,7 @@ window.BANK = {
      "des croissants"
     ],
     "a": 0,
-    "e": "Du fromage et du beurre."
+    "e": "*Du fromage et du beurre* = brânză și unt, ambele lactate."
    },
    {
     "id": "f1a-1",
@@ -65527,7 +65952,10 @@ window.BANK = {
      "o pungă"
     ],
     "a": 0,
-    "e": "Raion."
+    "e": "*Un rayon* = un raion.",
+    "g": {
+     "1": "Cursa e *une course*. *Un rayon* e partea din magazin cu același fel de produse."
+    }
    },
    {
     "id": "f1a-2",
@@ -65542,7 +65970,7 @@ window.BANK = {
      "banana"
     ],
     "a": 0,
-    "e": "Caisse."
+    "e": "*La caisse* = casa de marcat."
    },
    {
     "id": "f1a-3",
@@ -65557,7 +65985,7 @@ window.BANK = {
      "brânză"
     ],
     "a": 0,
-    "e": "Lait."
+    "e": "*Du lait* = lapte."
    },
    {
     "id": "f1a-4",
@@ -65588,7 +66016,7 @@ window.BANK = {
     "t": "tf",
     "q": "Max are lista pe portabil.",
     "a": true,
-    "e": "Sur mon portable."
+    "e": "Lista e *sur mon portable* = pe telefonul meu."
    },
    {
     "id": "f1a-6",
@@ -65603,7 +66031,10 @@ window.BANK = {
      "E scump."
     ],
     "a": 0,
-    "e": "Să mergem."
+    "e": "*C'est parti !* = Să mergem!",
+    "g": {
+     "2": "*Partir* înseamnă a pleca, dar *C'est parti !* se spune la început: „Începem!”."
+    }
    },
    {
     "id": "f1a-7",
@@ -65618,7 +66049,7 @@ window.BANK = {
      "cărți"
     ],
     "a": 0,
-    "e": "Du fromage et du beurre."
+    "e": "Cumpără *du fromage et du beurre* = brânză și unt."
    },
    {
     "id": "f1a-8",
@@ -65627,7 +66058,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Les courses” (plural) înseamnă cumpărături.",
     "a": true,
-    "e": "Faire les courses."
+    "e": "*Faire les courses* = a face cumpărături. La singular, *une course* e o cursă.",
+    "g": "*Une course* e o cursă, dar *faire les courses* se referă la magazin."
    }
   ],
   "unit": "franceza-7-u1"
@@ -65650,7 +66082,12 @@ window.BANK = {
      "pour"
     ],
     "a": 1,
-    "e": "De devine d' înainte de vocală: d'aller."
+    "e": "De devine d' înainte de vocală: d'aller.",
+    "g": {
+     "0": "Expresia cere *de*, dar *aller* începe cu vocală. *De* se scurtează.",
+     "2": "În română spui „să mergem”. În franceză, *Ça te dirait* se leagă de verb cu *de*.",
+     "3": "În română spui „să mergem”. În franceză, *Ça te dirait* se leagă de verb cu *de*."
+    }
    },
    {
     "id": "f6a-m2",
@@ -65665,7 +66102,11 @@ window.BANK = {
      "Pas du tout."
     ],
     "a": 1,
-    "e": "Avec plaisir = cu plăcere."
+    "e": "Avec plaisir = cu plăcere.",
+    "g": {
+     "0": "*Désolé, je ne peux pas* e un refuz politicos.",
+     "3": "*Pas du tout* înseamnă „deloc”."
+    }
    },
    {
     "id": "f6a-m3",
@@ -65674,7 +66115,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tom merge la zoo o dată pe săptămână.",
     "a": false,
-    "e": "Merge cam o dată pe lună (une fois par mois)."
+    "e": "Merge cam o dată pe lună (une fois par mois).",
+    "g": "*Mois* înseamnă lună, nu săptămână. Săptămâna e *la semaine*."
    },
    {
     "id": "f6a-m4",
@@ -65689,7 +66131,11 @@ window.BANK = {
      "un tortu"
     ],
     "a": 1,
-    "e": "Tortue e feminin: une tortue."
+    "e": "Tortue e feminin: une tortue.",
+    "g": {
+     "0": "În română „broască țestoasă” e feminin. În franceză la fel, iar *un* e masculin.",
+     "2": "Articolul e bun, dar cuvântul se termină în *-e*."
+    }
    },
    {
     "id": "f6a-1",
@@ -65704,7 +66150,11 @@ window.BANK = {
      "Unde e zoo?"
     ],
     "a": 1,
-    "e": "Ça te dirait de… = ți-ar plăcea să…?"
+    "e": "Ça te dirait de… = ți-ar plăcea să…?",
+    "g": {
+     "0": "*Dirait* arată o propunere, nu un plan sigur, iar propoziția e o întrebare.",
+     "2": "„Ai fost” ar fi *tu as été* sau *tu es allé*. Aici e o propunere."
+    }
    },
    {
     "id": "f6a-2",
@@ -65719,7 +66169,12 @@ window.BANK = {
      "Demain à !"
     ],
     "a": 0,
-    "e": "À demain !"
+    "e": "*À demain !* = Pe mâine!",
+    "g": {
+     "1": "*Hier* înseamnă ieri.",
+     "2": "La fel ca la *à midi*: *à* stă primul și fără articol.",
+     "3": "La fel ca la *à midi*: *à* stă primul și fără articol."
+    }
    },
    {
     "id": "f6a-3",
@@ -65734,7 +66189,10 @@ window.BANK = {
      "un medic de oameni"
     ],
     "a": 1,
-    "e": "Soigneur = îngrijitor."
+    "e": "Soigneur = îngrijitor.",
+    "g": {
+     "3": "*Soigner* înseamnă și a trata, dar la zoo se ocupă de animale."
+    }
    },
    {
     "id": "f6a-4",
@@ -65743,7 +66201,8 @@ window.BANK = {
     "t": "tf",
     "q": "Felinele sunt animale cu care Tom nu se întâlnește la zoo.",
     "a": false,
-    "e": "Îi plac felinele: lions, guépards, tigres."
+    "e": "Îi plac felinele: lions, guépards, tigres.",
+    "g": "Tigrii, leii și gheparzii sunt feline. Uită-te ce îi place lui Tom."
    },
    {
     "id": "f6a-5",
@@ -65758,7 +66217,7 @@ window.BANK = {
      "une tortue"
     ],
     "a": 2,
-    "e": "Un hamster, numit Pépito."
+    "e": "Inès are un hamster pe care îl cheamă Pépito."
    },
    {
     "id": "f6a-6",
@@ -65773,7 +66232,12 @@ window.BANK = {
      "fois deux par an"
     ],
     "a": 0,
-    "e": "Deux fois par an."
+    "e": "*Deux fois par an*: *par* arată cât de des. La fel, *une fois par jour*.",
+    "g": {
+     "1": "Ordinea contează: întâi de câte ori, apoi *par*, apoi perioada.",
+     "3": "Ordinea contează: întâi de câte ori, apoi *par*, apoi perioada.",
+     "2": "În română spui „pe an”. Franceza nu folosește *en*, ci *par*."
+    }
    },
    {
     "id": "f6a-7",
@@ -65808,7 +66272,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Je suis un chat” înseamnă „Am o pisică”.",
     "a": false,
-    "e": "Am = J'ai; „je suis un chat” = „sunt o pisică”."
+    "e": "Am = J'ai; „je suis un chat” = „sunt o pisică”.",
+    "g": "*Suis* înseamnă „sunt”. Ca să spui „am”, ai nevoie de alt verb."
    }
   ],
   "unit": "franceza-7-u6"
@@ -65831,7 +66296,11 @@ window.BANK = {
      "à la boucherie"
     ],
     "a": 0,
-    "e": "Poissonnerie."
+    "e": "*Le poisson* → *la poissonnerie* = pescăria.",
+    "g": {
+     "1": "*La librairie* e librăria. Caută magazinul care conține cuvântul *poisson*.",
+     "3": "*La boucherie* vinde carne. Caută magazinul care conține cuvântul *poisson*."
+    }
    },
    {
     "id": "f4y-m2",
@@ -65846,7 +66315,7 @@ window.BANK = {
      "pot"
     ],
     "a": 0,
-    "e": "Une bouteille de lait."
+    "e": "*Une bouteille de lait.* *Une bouteille de* = o sticlă de."
    },
    {
     "id": "f4y-m3",
@@ -65861,7 +66330,12 @@ window.BANK = {
      "Il les ouvre."
     ],
     "a": 0,
-    "e": "L'ouvre."
+    "e": "*Il l'ouvre.* *Le* devine *l'* înaintea vocalei.",
+    "g": {
+     "1": "*Ouvre* începe cu vocală, deci *le* nu poate rămâne întreg.",
+     "2": "Pronumele nu stă după verb, ci înaintea lui.",
+     "3": "*Les* e plural. *Son cadeau* e unul singur."
+    }
    },
    {
     "id": "f4y-m4",
@@ -65876,7 +66350,12 @@ window.BANK = {
      "toutes"
     ],
     "a": 0,
-    "e": "Tous les jours."
+    "e": "*tous les jours*. Masculin plural: *tous*.",
+    "g": {
+     "1": "*Tout* e singular. *Les jours* e plural.",
+     "2": "Forma aleasă e feminină. *Le jour* e masculin.",
+     "3": "Forma aleasă e feminină. *Le jour* e masculin."
+    }
    },
    {
     "id": "f4y-1",
@@ -65891,7 +66370,12 @@ window.BANK = {
      "soixante-vingt"
     ],
     "a": 0,
-    "e": "Quatre-vingts."
+    "e": "*Quatre-vingts* = 4 × 20, cu *-s*.",
+    "g": {
+     "1": "Așa se spune în unele părți din Elveția. În Franța, 80 se socotește ca 4 × 20.",
+     "2": "E o formă regională, aproape ieșită din uz. În Franța, 80 se socotește ca 4 × 20.",
+     "3": "Ideea e că 60 + 20 fac 80, dar franceza socotește de patru ori douăzeci."
+    }
    },
    {
     "id": "f4y-2",
@@ -65906,7 +66390,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "De l'eau."
+    "e": "*Il y a de l'eau.* Înaintea unei vocale, *de l'* e și pentru masculin, și pentru feminin.",
+    "g": {
+     "1": "*Du* e pentru masculin cu consoană. *Eau* începe cu vocală și e feminin.",
+     "2": "*Eau* e feminin, dar începe cu vocală, deci *la* se scurtează.",
+     "3": "*Des* e pentru plural. *Eau* e la singular."
+    }
    },
    {
     "id": "f4y-3",
@@ -65921,7 +66410,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "Pas de viande."
+    "e": "*Je ne mange pas de viande.* După *ne … pas*, partitivul devine *de*.",
+    "g": {
+     "2": "*De la viande* e bun la afirmativ. După *ne … pas*, partitivul se scurtează.",
+     "1": "*Du* e pentru masculin afirmativ. Aici propoziția e negativă.",
+     "3": "*Des* e pentru plural afirmativ. Aici propoziția e negativă."
+    }
    },
    {
     "id": "f4y-4",
@@ -65936,7 +66430,11 @@ window.BANK = {
      "sérieuze"
     ],
     "a": 0,
-    "e": "Sérieuse."
+    "e": "*Sérieux → sérieuse*: *-x* devine *-se*.",
+    "g": {
+     "1": "Ai adăugat *-e*, dar *-x* a rămas. La feminin, *-x* se schimbă în altă literă.",
+     "2": "Ai pus *s*, dar ai lăsat și *x*. O literă o înlocuiește pe cealaltă."
+    }
    },
    {
     "id": "f4y-5",
@@ -65951,7 +66449,12 @@ window.BANK = {
      "nous réveille"
     ],
     "a": 0,
-    "e": "Elle se réveille."
+    "e": "*Elle se réveille à 7 heures.* *Il, elle, ils, elles → se*.",
+    "g": {
+     "1": "*Te* merge cu *tu*. Aici subiectul e *elle*.",
+     "2": "*Me* merge cu *je*. Aici subiectul e *elle*.",
+     "3": "*Nous* merge cu *nous*. Aici subiectul e *elle*."
+    }
    },
    {
     "id": "f4y-6",
@@ -65966,7 +66469,12 @@ window.BANK = {
      "plus … de"
     ],
     "a": 0,
-    "e": "Plus … que."
+    "e": "*L'avion est plus rapide que le train.* Plus … que.",
+    "g": {
+     "1": "*Le plus* e superlativul, „cel mai”. Aici compari doar două lucruri.",
+     "3": "Al doilea termen al comparației se leagă cu *que*, nu cu *de*.",
+     "2": "*Aussi* arată egalitate, iar al doilea termen se leagă cu *que*."
+    }
    },
    {
     "id": "f4y-7",
@@ -65975,7 +66483,7 @@ window.BANK = {
     "t": "tf",
     "q": "Thiéboudienne e felul național al Senegalului.",
     "a": true,
-    "e": "Orez, pește, legume."
+    "e": "E un fel cu orez, pește și legume."
    },
    {
     "id": "f4y-8",
@@ -65984,7 +66492,7 @@ window.BANK = {
     "t": "tf",
     "q": "Ceebu jën a fost inclus de UNESCO în 2021 în Lista reprezentativă a patrimoniului imaterial.",
     "a": true,
-    "e": "Decizia 16.COM 8.b.36."
+    "e": "*Ceebu jën* (thiéboudienne) e pe lista UNESCO din 2021."
    }
   ],
   "unit": "franceza-7-u4"
@@ -66007,7 +66515,10 @@ window.BANK = {
      "un carrefour"
     ],
     "a": 0,
-    "e": "Rond-point."
+    "e": "*un rond-point* = sens giratoriu.",
+    "g": {
+     "3": "*Un carrefour* e o intersecție obișnuită. Sensul giratoriu e rotund."
+    }
    },
    {
     "id": "f8y-m2",
@@ -66022,7 +66533,12 @@ window.BANK = {
      "océan"
     ],
     "a": 0,
-    "e": "Rivière curge."
+    "e": "*La rivière* e apă care curge; lacul, marea și oceanul sunt întinderi de apă.",
+    "g": {
+     "1": "Și acesta e o întindere de apă. Caută apa care curge.",
+     "2": "Și acesta e o întindere de apă. Caută apa care curge.",
+     "3": "Și acesta e o întindere de apă. Caută apa care curge."
+    }
    },
    {
     "id": "f8y-m3",
@@ -66037,7 +66553,12 @@ window.BANK = {
      "voit"
     ],
     "a": 0,
-    "e": "Voyez."
+    "e": "*Vous voyez tout.* Voir: *je vois, tu vois, il voit, nous voyons, vous voyez, ils voient*.",
+    "g": {
+     "1": "*Vois* merge cu *je* și *tu*. Aici subiectul e *vous*.",
+     "2": "*Voient* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*Voit* merge cu *il*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f8y-m4",
@@ -66052,7 +66573,12 @@ window.BANK = {
      "serai"
     ],
     "a": 0,
-    "e": "Serons."
+    "e": "*Nous serons attentifs.* Être, viitor: *je serai, tu seras, il sera, nous serons, vous serez, ils seront*.",
+    "g": {
+     "1": "*Sommes* e prezentul. Se cere viitorul.",
+     "2": "*Étions* e trecutul. Se cere viitorul.",
+     "3": "*Serai* merge cu *je*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f8y-1",
@@ -66067,7 +66593,10 @@ window.BANK = {
      "pe pod"
     ],
     "a": 0,
-    "e": "Bout."
+    "e": "*Au bout de la rue* = la capătul străzii.",
+    "g": {
+     "1": "Începutul e *le début*. *Le bout* e capătul."
+    }
    },
    {
     "id": "f8y-2",
@@ -66082,7 +66611,7 @@ window.BANK = {
      "mouton"
     ],
     "a": 0,
-    "e": "Sălbatic."
+    "e": "*Le dauphin* e un animal sălbatic, marin; celelalte trăiesc lângă om."
    },
    {
     "id": "f8y-3",
@@ -66097,7 +66626,12 @@ window.BANK = {
      "peux"
     ],
     "a": 0,
-    "e": "Peuvent."
+    "e": "*Ils peuvent se reposer.* Pouvoir: *je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent*.",
+    "g": {
+     "1": "*Peut* merge cu *il*. Aici subiectul e *ils*.",
+     "2": "*Pouvons* merge cu *nous*. Aici subiectul e *ils*.",
+     "3": "*Peux* merge cu *je* și *tu*. Aici subiectul e *ils*."
+    }
    },
    {
     "id": "f8y-4",
@@ -66112,7 +66646,12 @@ window.BANK = {
      "écrire"
     ],
     "a": 0,
-    "e": "Écrit."
+    "e": "*Écrire → écrit*: *j'ai écrit*. Participiu neregulat.",
+    "g": {
+     "1": "*Écrire* nu e verb în *-er*, deci participiul nu se termină în *-é*.",
+     "2": "Lipsește consoana finală. Nu se aude, dar se scrie.",
+     "3": "Acesta e infinitivul, a scrie."
+    }
    },
    {
     "id": "f8y-5",
@@ -66127,7 +66666,11 @@ window.BANK = {
      "chanteresse"
     ],
     "a": 0,
-    "e": "Chanteuse."
+    "e": "*Chanteur → chanteuse*: *-eur* devine *-euse*, pentru că există verbul *chanter*.",
+    "g": {
+     "1": "Ai adăugat doar *-e*. Terminația *-eur* se schimbă mai mult.",
+     "2": "*-teur → -trice* merge la *acteur*. Aici *t* ține de verbul *chanter*, deci regula e alta."
+    }
    },
    {
     "id": "f8y-6",
@@ -66142,7 +66685,11 @@ window.BANK = {
      "des journeaux"
     ],
     "a": 0,
-    "e": "Journaux."
+    "e": "*Un journal → des journaux*: *-al* devine *-aux*.",
+    "g": {
+     "1": "Ai aplicat regula generală, cu *-s*. Cuvintele în *-al* fac altfel.",
+     "3": "*-eaux* vine de la cuvinte în *-eau*. *Journal* se termină în *-al*."
+    }
    },
    {
     "id": "f8y-7",
@@ -66157,7 +66704,11 @@ window.BANK = {
      "110 %"
     ],
     "a": 0,
-    "e": "0,55."
+    "e": "11 : 20 = 0,55, adică 55 %.",
+    "g": {
+     "1": "11 e numărul de elevi. Procentul arată câți ar fi din 100.",
+     "3": "Ai împărțit invers. 11 e partea, 20 e totul, deci e puțin peste jumătate."
+    }
    },
    {
     "id": "f8y-8",
@@ -66166,7 +66717,7 @@ window.BANK = {
     "t": "tf",
     "q": "Cifrele din exemplul de sondaj sunt inventate.",
     "a": true,
-    "e": "Pentru exercițiu."
+    "e": "Exemplul arată doar cum se face sondajul. Voi folosiți cifrele clasei voastre."
    }
   ],
   "unit": "franceza-7-u8"
@@ -66189,7 +66740,10 @@ window.BANK = {
      "à la bibliothèque"
     ],
     "a": 0,
-    "e": "Cantine."
+    "e": "*On déjeune à la cantine.*",
+    "g": {
+     "3": "*La bibliothèque* e pentru cărți. Prânzul se ia în altă parte."
+    }
    },
    {
     "id": "f0f-m2",
@@ -66204,7 +66758,7 @@ window.BANK = {
      "en classe"
     ],
     "a": 0,
-    "e": "Gymnase."
+    "e": "*Le gymnase* = sala de sport. E un prieten fals: gimnaziul e *le collège*."
    },
    {
     "id": "f0f-m3",
@@ -66219,7 +66773,7 @@ window.BANK = {
      "o piață"
     ],
     "a": 0,
-    "e": "Quartier."
+    "e": "*Un quartier* = un cartier."
    },
    {
     "id": "f0f-m4",
@@ -66228,7 +66782,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Des espaces verts” înseamnă spații verzi.",
     "a": true,
-    "e": "Espaces verts."
+    "e": "*Des espaces verts* = parcuri și grădini."
    },
    {
     "id": "f0f-1",
@@ -66243,7 +66797,10 @@ window.BANK = {
      "dans la cour"
     ],
     "a": 0,
-    "e": "Laboratoire."
+    "e": "*Au laboratoire* = în laborator.",
+    "g": {
+     "2": "*Le gymnase* e sala de sport, nu gimnaziul."
+    }
    },
    {
     "id": "f0f-2",
@@ -66258,7 +66815,7 @@ window.BANK = {
      "clasa"
     ],
     "a": 0,
-    "e": "Cour."
+    "e": "*La cour* = curtea."
    },
    {
     "id": "f0f-3",
@@ -66293,7 +66850,8 @@ window.BANK = {
     "t": "tf",
     "q": "„À la laboratoire” e corect.",
     "a": false,
-    "e": "Au laboratoire."
+    "e": "*Laboratoire* e masculin, deci *au laboratoire*.",
+    "g": "În română „laboratorul” e neutru. În franceză e masculin, iar *à + le* se contractă."
    },
    {
     "id": "f0f-5",
@@ -66308,7 +66866,7 @@ window.BANK = {
      "un hotel"
     ],
     "a": 0,
-    "e": "Commissariat."
+    "e": "*Un commissariat de police* = o secție de poliție."
    },
    {
     "id": "f0f-6",
@@ -66323,7 +66881,7 @@ window.BANK = {
      "o gară"
     ],
     "a": 0,
-    "e": "Centre commercial."
+    "e": "*Un centre commercial* = un mall."
    },
    {
     "id": "f0f-7",
@@ -66338,7 +66896,10 @@ window.BANK = {
      "pieți mari"
     ],
     "a": 0,
-    "e": "Anciens."
+    "e": "*Des bâtiments anciens* = clădiri vechi.",
+    "g": {
+     "1": "Noi ar fi *nouveaux* sau *modernes*. *Ancien* seamănă cu „antic”."
+    }
    },
    {
     "id": "f0f-8",
@@ -66347,7 +66908,7 @@ window.BANK = {
     "t": "tf",
     "q": "„De petits commerces” înseamnă magazine mici.",
     "a": true,
-    "e": "Petits commerces."
+    "e": "*De petits commerces* = magazine mici, de cartier."
    }
   ],
   "unit": "franceza-7-u9"
@@ -66370,7 +66931,7 @@ window.BANK = {
      "à la crémerie"
     ],
     "a": 0,
-    "e": "Boulangerie."
+    "e": "*Le pain* se cumpără *à la boulangerie* = la brutărie."
    },
    {
     "id": "f1d-m2",
@@ -66385,7 +66946,11 @@ window.BANK = {
      "le poissonnier"
     ],
     "a": 0,
-    "e": "Boucher."
+    "e": "*Le boucher* = măcelarul; magazinul e *la boucherie*.",
+    "g": {
+     "1": "*Le boulanger* vinde pâine. Seamănă, dar carnea e la altcineva.",
+     "3": "*Le poissonnier* vinde pește."
+    }
    },
    {
     "id": "f1d-m3",
@@ -66400,7 +66965,7 @@ window.BANK = {
      "la boucherie"
     ],
     "a": 0,
-    "e": "Crémerie."
+    "e": "*La crémerie* vinde lactate: *du lait, du fromage, du beurre*."
    },
    {
     "id": "f1d-m4",
@@ -66409,7 +66974,7 @@ window.BANK = {
     "t": "tf",
     "q": "Peștele se cumpără de la poissonnerie.",
     "a": true,
-    "e": "Poisson."
+    "e": "*Le poisson* → *la poissonnerie*."
    },
    {
     "id": "f1d-1",
@@ -66424,7 +66989,10 @@ window.BANK = {
      "une boucherie"
     ],
     "a": 0,
-    "e": "Pâtisserie."
+    "e": "*Une pâtisserie* = o cofetărie: *des gâteaux, des tartes*.",
+    "g": {
+     "1": "*Une épicerie* e o băcănie. La cofetărie cumperi *des pâtisseries*."
+    }
    },
    {
     "id": "f1d-2",
@@ -66439,7 +67007,7 @@ window.BANK = {
      "la boulangerie"
     ],
     "a": 0,
-    "e": "Charcuterie."
+    "e": "*La charcuterie* vinde mezeluri: *du jambon, du saucisson*."
    },
    {
     "id": "f1d-3",
@@ -66454,7 +67022,7 @@ window.BANK = {
      "la pâtisserie"
     ],
     "a": 0,
-    "e": "Épicerie."
+    "e": "*L'épicerie* = băcănia: *du riz, de l'huile, du sucre*."
    },
    {
     "id": "f1d-4",
@@ -66489,7 +67057,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Le boulanger” vinde pește.",
     "a": false,
-    "e": "Boulanger = brutar."
+    "e": "Boulanger = brutar.",
+    "g": "Peștele e la *le poissonnier*. *Le boulanger* face *la baguette*."
    },
    {
     "id": "f1d-6",
@@ -66504,7 +67073,7 @@ window.BANK = {
      "le pain"
     ],
     "a": 0,
-    "e": "Yaourt."
+    "e": "*Le yaourt* e făcut din lapte."
    },
    {
     "id": "f1d-7",
@@ -66519,7 +67088,10 @@ window.BANK = {
      "pâine"
     ],
     "a": 0,
-    "e": "Poulet = pui."
+    "e": "Poulet = pui.",
+    "g": {
+     "1": "Peștele e *le poisson*. *La poule* e găina."
+    }
    },
    {
     "id": "f1d-8",
@@ -66528,7 +67100,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Le beurre” este un produs lactat.",
     "a": true,
-    "e": "Unt."
+    "e": "*Le beurre* = untul, făcut din smântână."
    }
   ],
   "unit": "franceza-7-u1"
@@ -66551,7 +67123,12 @@ window.BANK = {
      "très"
     ],
     "a": 1,
-    "e": "Egalitate: aussi … que."
+    "e": "*Ce pantalon est aussi cher que ce pull*. Egalitate: aussi … que.",
+    "g": {
+     "0": "Uită-te la semnul din paranteză: „=” înseamnă același preț.",
+     "2": "Uită-te la semnul din paranteză: „=” înseamnă același preț.",
+     "3": "*Très* înseamnă „foarte” și nu compară. Aici urmează *que*."
+    }
    },
    {
     "id": "f4c-m2",
@@ -66566,7 +67143,12 @@ window.BANK = {
      "La jupe est courte plus que la robe."
     ],
     "a": 1,
-    "e": "Plus + adj. acordat (courte) + que."
+    "e": "Plus + adj. acordat (courte) + que.",
+    "g": {
+     "0": "Comparația e bună, dar adjectivul a rămas la masculin. *La jupe* e feminin.",
+     "2": "În română spui „ca”, dar comparația de superioritate se leagă altfel decât cu *comme*.",
+     "3": "Ordinea nu e bună: *plus* stă înaintea adjectivului."
+    }
    },
    {
     "id": "f4c-m3",
@@ -66581,7 +67163,12 @@ window.BANK = {
      "plus bon"
     ],
     "a": 2,
-    "e": "La pizza: feminin → meilleure."
+    "e": "*Cette pizza est meilleure que l'autre.* La pizza: feminin → meilleure.",
+    "g": {
+     "0": "*Plus* și *bon* nu merg împreună. „Mai bun” are un cuvânt al lui.",
+     "3": "*Plus* și *bon* nu merg împreună. „Mai bun” are un cuvânt al lui.",
+     "1": "Cuvântul e bun, dar e la masculin. *La pizza* e feminin."
+    }
    },
    {
     "id": "f4c-m4",
@@ -66596,7 +67183,11 @@ window.BANK = {
      "meilleure"
     ],
     "a": 2,
-    "e": "65 > 42: plus chère."
+    "e": "*La robe est plus chère que le jean.* 65 € e mai mult decât 42 €.",
+    "g": {
+     "0": "Compară prețurile: 65 € e mai mult decât 42 €.",
+     "3": "*Meilleure* înseamnă „mai bună”. Aici compari prețul."
+    }
    },
    {
     "id": "f4c-1",
@@ -66605,7 +67196,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Moins … que” înseamnă „mai puțin … decât”.",
     "a": true,
-    "e": "Comparativul de inferioritate."
+    "e": "Comparativul de inferioritate.",
+    "g": "*Moins* e semnul minus, deci arată mai puțin."
    },
    {
     "id": "f4c-2",
@@ -66620,7 +67212,12 @@ window.BANK = {
      "de un"
     ],
     "a": 1,
-    "e": "Que → qu' înainte de vocală."
+    "e": "*Le pull est aussi chaud qu'un anorak.* Que → qu' înainte de vocală.",
+    "g": {
+     "0": "*Que* nu rămâne întreg înaintea unei vocale. Se scurtează.",
+     "2": "În română spui „la fel de cald ca”. În franceză, egalitatea se leagă tot cu *que*.",
+     "3": "*De* apare la superlativ: *le plus chaud de*. Aici e egalitate."
+    }
    },
    {
     "id": "f4c-3",
@@ -66629,7 +67226,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Plus bon” este o formă corectă.",
     "a": false,
-    "e": "Se spune meilleur (mai bun)."
+    "e": "Se spune meilleur (mai bun).",
+    "g": "„Mai bun” te duce la *plus bon*, dar *bon* are un comparativ special."
    },
    {
     "id": "f4c-4",
@@ -66666,7 +67264,11 @@ window.BANK = {
      "confort"
     ],
     "a": 1,
-    "e": "Les baskets: plural → confortables."
+    "e": "*Les baskets sont plus confortables que les souliers.* Les baskets: plural → confortables.",
+    "g": {
+     "0": "Adjectivul a rămas la singular. *Les baskets* e plural.",
+     "2": "*-ment* face un adverb. Aici descrii un substantiv."
+    }
    },
    {
     "id": "f4c-6",
@@ -66681,7 +67283,11 @@ window.BANK = {
      "La veste est meilleure que le manteau."
     ],
     "a": 1,
-    "e": "Același preț: aussi … que."
+    "e": "Același preț: aussi … que.",
+    "g": {
+     "0": "Compară prețurile: sunt egale.",
+     "2": "Compară prețurile: sunt egale."
+    }
    },
    {
     "id": "f4c-7",
@@ -66696,7 +67302,12 @@ window.BANK = {
      "aussi"
     ],
     "a": 0,
-    "e": "La inferioritate bon e regulat: moins bon que."
+    "e": "La inferioritate bon e regulat: moins bon que.",
+    "g": {
+     "1": "Se cere „mai puțin bun”, nu „mai bun”.",
+     "2": "Se cere „mai puțin bun”, nu „mai bun”.",
+     "3": "*Aussi* arată egalitate. Se cere „mai puțin bun”."
+    }
    },
    {
     "id": "f4c-8",
@@ -66711,7 +67322,10 @@ window.BANK = {
      "Am găsit…"
     ],
     "a": 1,
-    "e": "Trouver que = a considera, a crede."
+    "e": "Trouver que = a considera, a crede.",
+    "g": {
+     "0": "Seamănă cu „a găsi”, dar *je trouve que* introduce o părere."
+    }
    }
   ],
   "unit": "franceza-7-u4"
@@ -66734,7 +67348,7 @@ window.BANK = {
      "avec le pied"
     ],
     "a": 0,
-    "e": "Nez."
+    "e": "*Le nez* = nasul: *On sent les odeurs avec le nez.*"
    },
    {
     "id": "f0e-m2",
@@ -66749,7 +67363,10 @@ window.BANK = {
      "mâna"
     ],
     "a": 0,
-    "e": "Dos."
+    "e": "*Le dos* = spatele.",
+    "g": {
+     "1": "Burta e *le ventre*. *Le dos* e în spate, de unde vine și *sac à dos*."
+    }
    },
    {
     "id": "f0e-m3",
@@ -66764,7 +67381,10 @@ window.BANK = {
      "am frig"
     ],
     "a": 0,
-    "e": "Fièvre."
+    "e": "*J'ai de la fièvre* = am febră.",
+    "g": {
+     "3": "„Am frig” e *j'ai froid*. *La fièvre* se măsoară cu termometrul."
+    }
    },
    {
     "id": "f0e-m4",
@@ -66773,7 +67393,8 @@ window.BANK = {
     "t": "tf",
     "q": "„J'ai mal aux pieds” e corect.",
     "a": true,
-    "e": "Aux."
+    "e": "*Avoir mal à* + *les pieds* → *aux pieds*.",
+    "g": "*Pieds* e plural, iar *à + les* se contractă în *aux*."
    },
    {
     "id": "f0e-1",
@@ -66788,7 +67409,10 @@ window.BANK = {
      "obrazul"
     ],
     "a": 0,
-    "e": "Cou."
+    "e": "*Le cou* = gâtul.",
+    "g": {
+     "3": "Obrazul e *la joue*. *Le cou* leagă capul de corp."
+    }
    },
    {
     "id": "f0e-2",
@@ -66803,7 +67427,7 @@ window.BANK = {
      "avec le bras"
     ],
     "a": 0,
-    "e": "Oreilles."
+    "e": "*Les oreilles* = urechile: *On entend avec les oreilles.*"
    },
    {
     "id": "f0e-3",
@@ -66838,7 +67462,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Le ventre” este spatele.",
     "a": false,
-    "e": "Burta."
+    "e": "*Le ventre* = burta. Spatele e *le dos*.",
+    "g": "Sunt pe părți opuse: *le ventre* e în față."
    },
    {
     "id": "f0e-5",
@@ -66853,7 +67478,12 @@ window.BANK = {
      "Je mal gorge."
     ],
     "a": 0,
-    "e": "À la."
+    "e": "*La gorge* e feminin, deci *à la gorge*.",
+    "g": {
+     "1": "*Au* e pentru masculin. *La gorge* e feminin.",
+     "2": "*Aux* e pentru plural. *La gorge* e la singular.",
+     "3": "Lipsesc verbul *avoir* și prepoziția: expresia e *avoir mal à*."
+    }
    },
    {
     "id": "f0e-6",
@@ -66868,7 +67498,7 @@ window.BANK = {
      "flămând"
     ],
     "a": 0,
-    "e": "Enrhumé."
+    "e": "*Enrhumé* = răcit."
    },
    {
     "id": "f0e-7",
@@ -66883,7 +67513,7 @@ window.BANK = {
      "Chantez fort !"
     ],
     "a": 0,
-    "e": "Langue."
+    "e": "*Tirez la langue !* = scoateți limba!"
    },
    {
     "id": "f0e-8",
@@ -66892,7 +67522,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cu „mal” se folosește verbul „avoir”.",
     "a": true,
-    "e": "J'ai mal."
+    "e": "*J'ai mal à la tête* = mă doare capul. Verbul e *avoir*, nu *être*.",
+    "g": "În română spui „mă doare”. În franceză „ai durere”: *avoir mal*."
    }
   ],
   "unit": "franceza-7-u9"
@@ -66915,7 +67546,10 @@ window.BANK = {
      "motivul"
     ],
     "a": 0,
-    "e": "Data."
+    "e": "*Quand* = când: *le 5 juin*.",
+    "g": {
+     "1": "Locul se cere cu *Où ?*. *Quand* înseamnă „când”."
+    }
    },
    {
     "id": "f3b-m2",
@@ -66930,7 +67564,10 @@ window.BANK = {
      "motivul"
     ],
     "a": 0,
-    "e": "Locul."
+    "e": "*Où* = unde: *à la maison*.",
+    "g": {
+     "1": "Data se cere cu *Quand ?*. *Où* înseamnă „unde”."
+    }
    },
    {
     "id": "f3b-m3",
@@ -66945,7 +67582,7 @@ window.BANK = {
      "mănânci tort"
     ],
     "a": 0,
-    "e": "Liste."
+    "e": "Fără listă nu știi pe cine inviți și câte lucruri cumperi."
    },
    {
     "id": "f3b-m4",
@@ -66954,7 +67591,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Enfin” se folosește la început.",
     "a": false,
-    "e": "La sfârșit."
+    "e": "*Enfin* = la sfârșit. La început spui *d'abord*.",
+    "g": "*Enfin* are în el *fin*, sfârșit."
    },
    {
     "id": "f3b-1",
@@ -66969,7 +67607,10 @@ window.BANK = {
      "numărul"
     ],
     "a": 0,
-    "e": "Motivul."
+    "e": "*Pourquoi* = de ce. Răspunsul începe cu *parce que*.",
+    "g": {
+     "1": "Locul se cere cu *Où ?*. *Pourquoi* așteaptă răspunsul *parce que*."
+    }
    },
    {
     "id": "f3b-2",
@@ -66984,7 +67625,10 @@ window.BANK = {
      "cum"
     ],
     "a": 0,
-    "e": "Qui."
+    "e": "*Qui* = cine: *la famille et les amis*.",
+    "g": {
+     "1": "„Unde” e *Où ?*. *Qui* cere o persoană."
+    }
    },
    {
     "id": "f3b-3",
@@ -66999,7 +67643,10 @@ window.BANK = {
      "prețul"
     ],
     "a": 0,
-    "e": "Comment."
+    "e": "*Comment* = cum: *avec un gâteau et de la musique*.",
+    "g": {
+     "3": "Prețul se cere cu *Combien ?*. *Comment* înseamnă „cum”."
+    }
    },
    {
     "id": "f3b-4",
@@ -67034,7 +67681,7 @@ window.BANK = {
     "t": "tf",
     "q": "Data Sărbătorii Mamei diferă de la țară la țară.",
     "a": true,
-    "e": "Nu e aceeași."
+    "e": "În Franța e, de obicei, ultima duminică din mai; în România, prima duminică din mai."
    },
    {
     "id": "f3b-6",
@@ -67049,7 +67696,7 @@ window.BANK = {
      "o curte"
     ],
     "a": 0,
-    "e": "Salle."
+    "e": "*Une salle des fêtes* = o sală de festivități."
    },
    {
     "id": "f3b-7",
@@ -67064,7 +67711,7 @@ window.BANK = {
      "nimic"
     ],
     "a": 0,
-    "e": "Décorer."
+    "e": "*On décore la maison.* Lista și invitațiile se fac înainte."
    },
    {
     "id": "f3b-8",
@@ -67073,7 +67720,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Un invité” e un oaspete.",
     "a": true,
-    "e": "Invité."
+    "e": "*Un invité, une invitée* = un oaspete, o invitată."
    }
   ],
   "unit": "franceza-7-u3"
@@ -67096,7 +67743,10 @@ window.BANK = {
      "holul"
     ],
     "a": 0,
-    "e": "Salon."
+    "e": "*Le salon* = sufrageria.",
+    "g": {
+     "3": "Seamănă cu „salon” de spital sau cu un hol. *Le salon* e camera unde stă familia."
+    }
    },
    {
     "id": "f0c-m2",
@@ -67111,7 +67761,7 @@ window.BANK = {
      "dans la salle de bains"
     ],
     "a": 0,
-    "e": "Chambre."
+    "e": "*La chambre* = dormitorul. Camera, în general, e *la pièce*."
    },
    {
     "id": "f0c-m3",
@@ -67126,7 +67776,11 @@ window.BANK = {
      "deasupra"
     ],
     "a": 0,
-    "e": "À côté."
+    "e": "*À côté de* = lângă.",
+    "g": {
+     "1": "Vizavi de e *en face de*. *Le côté* înseamnă partea, latura.",
+     "2": "În spatele e *derrière*. *Le côté* înseamnă partea, latura."
+    }
    },
    {
     "id": "f0c-m4",
@@ -67135,7 +67789,7 @@ window.BANK = {
     "t": "tf",
     "q": "„En face de” înseamnă „vizavi de”.",
     "a": true,
-    "e": "En face."
+    "e": "*La banque est en face de l'école.* = banca e vizavi de școală."
    },
    {
     "id": "f0c-1",
@@ -67150,7 +67804,7 @@ window.BANK = {
      "dans l'entrée"
     ],
     "a": 0,
-    "e": "Cuisine."
+    "e": "*La cuisine* = bucătăria."
    },
    {
     "id": "f0c-2",
@@ -67165,7 +67819,7 @@ window.BANK = {
      "un scaun"
     ],
     "a": 0,
-    "e": "Étagère."
+    "e": "*Une étagère* = un raft."
    },
    {
     "id": "f0c-3",
@@ -67200,7 +67854,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Une lit” e corect.",
     "a": false,
-    "e": "Un lit."
+    "e": "*Un lit*: în română „patul” e neutru, în franceză e masculin.",
+    "g": "*Une* e feminin, iar *lit* e masculin: *le lit*."
    },
    {
     "id": "f0c-5",
@@ -67215,7 +67870,10 @@ window.BANK = {
      "sub"
     ],
     "a": 0,
-    "e": "Devant."
+    "e": "*Devant* = în fața.",
+    "g": {
+     "1": "Ai schimbat perechea: *devant* e în față, *derrière* e în spate."
+    }
    },
    {
     "id": "f0c-6",
@@ -67230,7 +67888,10 @@ window.BANK = {
      "lângă"
     ],
     "a": 0,
-    "e": "Gauche."
+    "e": "*À gauche de* = în stânga.",
+    "g": {
+     "1": "Dreapta e *droite*. *Gauche* e partea cealaltă."
+    }
    },
    {
     "id": "f0c-7",
@@ -67245,7 +67906,10 @@ window.BANK = {
      "deasupra ușii"
     ],
     "a": 0,
-    "e": "Derrière."
+    "e": "*Derrière la porte* = în spatele ușii.",
+    "g": {
+     "1": "Ai schimbat perechea: *devant* e în față, *derrière* e în spate."
+    }
    },
    {
     "id": "f0c-8",
@@ -67254,7 +67918,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Contre le mur” înseamnă lipit de perete.",
     "a": true,
-    "e": "Contre."
+    "e": "*Contre* = lipit de: *Le lit est contre le mur.*"
    }
   ],
   "unit": "franceza-7-u9"
@@ -67277,7 +67941,7 @@ window.BANK = {
      "a fost vândut"
     ],
     "a": 0,
-    "e": "Bâti."
+    "e": "*Il a été bâti* = a fost construit."
    },
    {
     "id": "f8b-m2",
@@ -67292,7 +67956,10 @@ window.BANK = {
      "în fața arcului"
     ],
     "a": 0,
-    "e": "Sous."
+    "e": "*Sous l'arc* = sub arc.",
+    "g": {
+     "1": "Pe arc ar fi *sur l'arc*. O literă schimbă tot: *sous* e dedesubt."
+    }
    },
    {
     "id": "f8b-m3",
@@ -67307,7 +67974,7 @@ window.BANK = {
      "modern"
     ],
     "a": 0,
-    "e": "Gotique."
+    "e": "*Une cathédrale gothique*: bolți înalte și vitralii mari."
    },
    {
     "id": "f8b-m4",
@@ -67316,7 +67983,7 @@ window.BANK = {
     "t": "tf",
     "q": "Notre-Dame a început să fie construită în 1163.",
     "a": true,
-    "e": "1163."
+    "e": "Lucrările au început în 1163."
    },
    {
     "id": "f8b-1",
@@ -67331,7 +67998,10 @@ window.BANK = {
      "Charles Garnier"
     ],
     "a": 0,
-    "e": "Napoléon, 1806."
+    "e": "Napoléon a hotărât construirea arcului în 1806.",
+    "g": {
+     "1": "Louis XIV a trăit cu mai mult de un secol înainte. Arcul celebrează victoriile altcuiva."
+    }
    },
    {
     "id": "f8b-2",
@@ -67346,7 +68016,10 @@ window.BANK = {
      "Marengo"
     ],
     "a": 0,
-    "e": "Austerlitz, 1805."
+    "e": "Victoria de la Austerlitz, din 1805.",
+    "g": {
+     "1": "Waterloo a fost înfrângerea lui Napoléon. Arcul celebrează o victorie."
+    }
    },
    {
     "id": "f8b-3",
@@ -67355,7 +68028,7 @@ window.BANK = {
     "t": "tf",
     "q": "Arcul a fost terminat în 1836.",
     "a": true,
-    "e": "1836."
+    "e": "Început în 1806, terminat în 1836."
    },
    {
     "id": "f8b-4",
@@ -67370,7 +68043,7 @@ window.BANK = {
      "o fântână"
     ],
     "a": 0,
-    "e": "Soldat inconnu."
+    "e": "*La tombe du Soldat inconnu* = mormântul Soldatului Necunoscut."
    },
    {
     "id": "f8b-5",
@@ -67411,7 +68084,10 @@ window.BANK = {
      "500 m"
     ],
     "a": 0,
-    "e": "69 m."
+    "e": "Turnurile au cam 69 m.",
+    "g": {
+     "2": "324 m e înălțimea veche a turnului Eiffel. Turnurile catedralei sunt mult mai scunde."
+    }
    },
    {
     "id": "f8b-7",
@@ -67420,7 +68096,7 @@ window.BANK = {
     "t": "tf",
     "q": "Notre-Dame a fost redeschisă în decembrie 2024.",
     "a": true,
-    "e": "7 decembrie 2024."
+    "e": "S-a redeschis pe 7 decembrie 2024, după incendiul din 2019."
    },
    {
     "id": "f8b-8",
@@ -67435,7 +68111,7 @@ window.BANK = {
      "acoperișul de sticlă"
     ],
     "a": 0,
-    "e": "Vitraux."
+    "e": "*Les vitraux* = vitraliile, ferestrele din sticlă colorată."
    }
   ],
   "unit": "franceza-7-u8"
@@ -67473,7 +68149,12 @@ window.BANK = {
      "un veste noire"
     ],
     "a": 1,
-    "e": "Culoarea după substantiv, acordată."
+    "e": "Culoarea după substantiv, acordată.",
+    "g": {
+     "0": "În română poți spune și „neagra vestă”. În franceză, culoarea stă mereu după substantiv.",
+     "2": "Locul e bun, dar *noir* a rămas la masculin. *Une veste* e feminin.",
+     "3": "*Un* e masculin, iar *veste* e feminin, cum arată și *noire*."
+    }
    },
    {
     "id": "f4k-m3",
@@ -67488,7 +68169,12 @@ window.BANK = {
      "confortable"
     ],
     "a": 2,
-    "e": "Un petit sac."
+    "e": "*Petit* stă înainte: *un petit sac*. Culorile și *élégant, confortable* stau după.",
+    "g": {
+     "0": "Culorile stau după substantiv: *un sac bleu*.",
+     "1": "Majoritatea adjectivelor stau după substantiv. Caută unul scurt și foarte des folosit.",
+     "3": "Majoritatea adjectivelor stau după substantiv. Caută unul scurt și foarte des folosit."
+    }
    },
    {
     "id": "f4k-m4",
@@ -67503,7 +68189,12 @@ window.BANK = {
      "elle"
     ],
     "a": 1,
-    "e": "Les ballerines: feminin plural → elles."
+    "e": "*Comme chaussures, je mets des ballerines, parce qu'elles sont confortables.* Les ballerines: feminin plural → elles.",
+    "g": {
+     "0": "*Ils* e masculin. *Une ballerine* e feminin.",
+     "2": "Forma aleasă e la singular, iar verbul e *sont*.",
+     "3": "Forma aleasă e la singular, iar verbul e *sont*."
+    }
    },
    {
     "id": "f4k-1",
@@ -67518,7 +68209,12 @@ window.BANK = {
      "noire"
     ],
     "a": 2,
-    "e": "Bottes: feminin plural."
+    "e": "*Des bottes noires*. Bottes: feminin plural.",
+    "g": {
+     "0": "Aceasta e forma de masculin singular. *Des bottes* e feminin plural.",
+     "1": "Pluralul e pus, dar genul nu. *Une botte* e feminin.",
+     "3": "Genul e bun, dar lipsește pluralul."
+    }
    },
    {
     "id": "f4k-2",
@@ -67533,7 +68229,10 @@ window.BANK = {
      "orangeuses"
     ],
     "a": 1,
-    "e": "Orange nu se schimbă."
+    "e": "*Des sandales orange*. Orange nu se schimbă.",
+    "g": {
+     "0": "Ai făcut acordul la plural. *Orange* vine de la un fruct, iar astfel de culori nu se acordă."
+    }
    },
    {
     "id": "f4k-3",
@@ -67548,7 +68247,7 @@ window.BANK = {
      "il fait froid."
     ],
     "a": 0,
-    "e": "Formula pentru accesorii."
+    "e": "*Pour compléter mon look* anunță accesoriile: *une montre et un bracelet*."
    },
    {
     "id": "f4k-4",
@@ -67557,7 +68256,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Une jolie robe” are adjectivul pus corect înainte.",
     "a": true,
-    "e": "Joli stă înainte."
+    "e": "*Joli*, ca *petit, grand, beau*, stă înaintea substantivului."
    },
    {
     "id": "f4k-5",
@@ -67603,7 +68302,11 @@ window.BANK = {
      "grand-gros"
     ],
     "a": 0,
-    "e": "Sac: masculin, gros înainte."
+    "e": "*Un gros sac à bandoulière*. Sac: masculin, gros înainte.",
+    "g": {
+     "1": "*Grosse* e feminin. *Un sac* e masculin.",
+     "2": "*Gras* înseamnă gras, unsuros. Mărimea se spune altfel."
+    }
    },
    {
     "id": "f4k-8",
@@ -67618,7 +68321,10 @@ window.BANK = {
      "un instrument"
     ],
     "a": 0,
-    "e": "Muzica ce se aude în timpul paradei."
+    "e": "Muzica ce se aude în timpul paradei.",
+    "g": {
+     "2": "*Fond* nu e aici capătul clasei, ci fundalul pe care se vede sau se aude ceva."
+    }
    }
   ],
   "unit": "franceza-7-u4"
@@ -67641,7 +68347,12 @@ window.BANK = {
      "très plus"
     ],
     "a": 1,
-    "e": "Superlativ relativ: la plus … de (robe = feminin)."
+    "e": "Superlativ relativ: la plus … de (robe = feminin).",
+    "g": {
+     "0": "Acesta e comparativul, „mai frumoasă”. *De toutes* cere „cea mai”.",
+     "2": "*La robe* e feminin, deci și articolul din superlativ e feminin.",
+     "3": "*Très* înseamnă „foarte” și nu compară cu celelalte."
+    }
    },
    {
     "id": "f4h-m2",
@@ -67678,7 +68389,12 @@ window.BANK = {
      "la plus chaude"
     ],
     "a": 0,
-    "e": "La saison: feminin → la moins chaude."
+    "e": "*L'hiver est la saison la moins chaude de l'année.* La saison: feminin → la moins chaude.",
+    "g": {
+     "1": "*La saison* e feminin. Articolul și adjectivul sunt la masculin.",
+     "2": "Lipsește articolul: superlativul e „cel mai puțin”.",
+     "3": "Semnul „−” arată mai puțin. *Plus* e contrariul."
+    }
    },
    {
     "id": "f4h-m4",
@@ -67693,7 +68409,12 @@ window.BANK = {
      "très bon"
     ],
     "a": 1,
-    "e": "Bon → le meilleur."
+    "e": "*C'est le meilleur film de l'année.* Bon → le meilleur.",
+    "g": {
+     "0": "*Plus* și *bon* nu merg împreună nici la superlativ.",
+     "2": "*Un film* e masculin. Forma aleasă e feminină.",
+     "3": "*Très bon* înseamnă „foarte bun”. Se cere „cel mai bun”."
+    }
    },
    {
     "id": "f4h-m5",
@@ -67708,7 +68429,10 @@ window.BANK = {
      "très fort"
     ],
     "a": 0,
-    "e": "Glacial = foarte rece."
+    "e": "Glacial = foarte rece.",
+    "g": {
+     "3": "Puternic e *fort*. *Glacial* vine de la *la glace*, gheața."
+    }
    },
    {
     "id": "f4h-1",
@@ -67723,7 +68447,12 @@ window.BANK = {
      "très visité"
     ],
     "a": 1,
-    "e": "Le musée … le plus visité."
+    "e": "*Le Louvre est le musée le plus visité du monde.* Le musée … le plus visité.",
+    "g": {
+     "0": "Lipsește articolul: „cel mai vizitat” e superlativ.",
+     "2": "*Le musée* e masculin, deci articolul și adjectivul sunt masculine.",
+     "3": "*Très* înseamnă „foarte”. *Du monde* arată că e comparat cu toate."
+    }
    },
    {
     "id": "f4h-2",
@@ -67738,7 +68467,12 @@ window.BANK = {
      "le moins gros"
     ],
     "a": 0,
-    "e": "L'animal e masculin: le plus gros."
+    "e": "*La baleine bleue est l'animal le plus gros de la planète.* L'animal e masculin: le plus gros.",
+    "g": {
+     "1": "Te-a păcălit *la baleine*. Superlativul se acordă cu *l'animal*.",
+     "2": "Lipsește articolul: „cel mai mare” e superlativ.",
+     "3": "Semnul „+” arată *plus*, nu *moins*."
+    }
    },
    {
     "id": "f4h-3",
@@ -67753,7 +68487,10 @@ window.BANK = {
      "très peuplé"
     ],
     "a": 1,
-    "e": "Immense = foarte mare."
+    "e": "Immense = foarte mare.",
+    "g": {
+     "3": "Populat ar fi *peuplé*. *Immense* seamănă cu „imens”."
+    }
    },
    {
     "id": "f4h-4",
@@ -67777,7 +68514,11 @@ window.BANK = {
      "le plus"
     ],
     "a": 2,
-    "e": "4 805 < 5 895: moins haut."
+    "e": "*Le mont Blanc est moins haut que le Kilimandjaro.* 4 805 m e mai puțin decât 5 895 m.",
+    "g": {
+     "0": "Compară cifrele: 4 805 e mai mic decât 5 895.",
+     "3": "*Le plus* e superlativul, „cel mai”. Aici compari doi munți."
+    }
    },
    {
     "id": "f4h-6",
@@ -67792,7 +68533,11 @@ window.BANK = {
      "très"
     ],
     "a": 2,
-    "e": "900 > 320: plus rapide."
+    "e": "*L'avion est plus rapide que le TGV.* 900 km/h e mai mult decât 320 km/h.",
+    "g": {
+     "0": "Compară vitezele: avionul merge mai repede.",
+     "3": "*Très* nu merge cu *que*. Aici compari două vehicule."
+    }
    },
    {
     "id": "f4h-7",
@@ -67801,7 +68546,7 @@ window.BANK = {
     "t": "tf",
     "q": "„L'Océanie est le plus petit des six continents” e un superlativ relativ.",
     "a": true,
-    "e": "Le plus + adjectiv + de."
+    "e": "*Le plus* + adjectiv + *de* = superlativ relativ: cel mai mic dintre toate."
    },
    {
     "id": "f4h-8",
@@ -67816,7 +68561,11 @@ window.BANK = {
      "le moins"
     ],
     "a": 1,
-    "e": "1 000 < 4 000: moins cher."
+    "e": "*Le scooter est moins cher que la moto.* 1 000 € e mai puțin decât 4 000 €.",
+    "g": {
+     "0": "Compară prețurile: scooterul costă mai puțin.",
+     "3": "*Le moins* e superlativul, „cel mai puțin”. Aici compari două lucruri."
+    }
    }
   ],
   "unit": "franceza-7-u4"
@@ -67839,7 +68588,7 @@ window.BANK = {
      "De rien"
     ],
     "a": 0,
-    "e": "Bonjour."
+    "e": "*Bonjour, madame.* Salutul vine primul."
    },
    {
     "id": "f1b-m2",
@@ -67854,7 +68603,7 @@ window.BANK = {
      "Unde?"
     ],
     "a": 0,
-    "e": "Et avec ceci."
+    "e": "*Et avec ceci ?* = Și cu asta?"
    },
    {
     "id": "f1b-m3",
@@ -67869,7 +68618,7 @@ window.BANK = {
      "Baguette ici."
     ],
     "a": 0,
-    "e": "Je voudrais."
+    "e": "*Je voudrais …, s'il vous plaît.* = aș dori …, vă rog."
    },
    {
     "id": "f1b-m4",
@@ -67878,7 +68627,7 @@ window.BANK = {
     "t": "tf",
     "q": "După „Merci” se poate răspunde „De rien”.",
     "a": true,
-    "e": "Cu plăcere."
+    "e": "*De rien* = cu plăcere, pentru puțin."
    },
    {
     "id": "f1b-1",
@@ -67893,7 +68642,7 @@ window.BANK = {
      "Et avec ceci ?"
     ],
     "a": 0,
-    "e": "Au revoir."
+    "e": "*Au revoir !* = la revedere. *Bonjour* e la început."
    },
    {
     "id": "f1b-2",
@@ -67908,7 +68657,7 @@ window.BANK = {
      "Ce oră e?"
     ],
     "a": 0,
-    "e": "Ce sera tout."
+    "e": "*Ce sera tout ?* = Asta e tot?"
    },
    {
     "id": "f1b-3",
@@ -67923,7 +68672,10 @@ window.BANK = {
      "Ça fait."
     ],
     "a": 0,
-    "e": "De rien."
+    "e": "*Merci ! — De rien.* = Mulțumesc! — Cu plăcere.",
+    "g": {
+     "1": "*Bonjour* e un salut. La „mulțumesc” răspunzi „cu plăcere”."
+    }
    },
    {
     "id": "f1b-4",
@@ -67958,7 +68710,7 @@ window.BANK = {
     "t": "tf",
     "q": "Vânzătorul întreabă „Vous désirez ?” la început.",
     "a": true,
-    "e": "Ce doriți."
+    "e": "*Vous désirez ?* = ce doriți? Așa începe vânzătorul."
    },
    {
     "id": "f1b-6",
@@ -67973,7 +68725,7 @@ window.BANK = {
      "Sunt 80 €."
     ],
     "a": 0,
-    "e": "Ça fait."
+    "e": "*Ça fait 8 €* = Face 8 €."
    },
    {
     "id": "f1b-7",
@@ -67988,7 +68740,11 @@ window.BANK = {
      "Moi, …"
     ],
     "a": 0,
-    "e": "Je voudrais."
+    "e": "*Je voudrais* = aș dori. *Je veux* = vreau, și sună repezit.",
+    "g": {
+     "1": "*Je veux* e corect, dar sună ca un ordin. Există o formă mai blândă.",
+     "2": "*Donne-moi* e un ordin, și încă la *tu*."
+    }
    },
    {
     "id": "f1b-8",
@@ -67997,7 +68753,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Je vous dois combien ?” se spune când ceri prețul.",
     "a": true,
-    "e": "Plata."
+    "e": "*Je vous dois combien ?* = cât vă datorez?"
    }
   ],
   "unit": "franceza-7-u1"
@@ -68020,7 +68776,12 @@ window.BANK = {
      "les"
     ],
     "a": 2,
-    "e": "L'histoire."
+    "e": "*l'histoire*. H mut: articolul se scurtează.",
+    "g": {
+     "0": "*Histoire* începe cu h mut, ca și cum ar începe cu vocală. Articolul se scurtează.",
+     "1": "*Histoire* începe cu h mut, ca și cum ar începe cu vocală. Articolul se scurtează.",
+     "3": "*Les* e plural. *Histoire* e la singular."
+    }
    },
    {
     "id": "f6h-m2",
@@ -68035,7 +68796,11 @@ window.BANK = {
      "de"
     ],
     "a": 1,
-    "e": "Je n'habite pas."
+    "e": "*Je n'habite pas ici.* *Ne* devine *n'* înaintea lui h mut.",
+    "g": {
+     "0": "*Habite* începe cu h mut. *Ne* nu poate rămâne întreg.",
+     "2": "*Pas* e deja în propoziție, după verb. Lipsește prima parte a negației."
+    }
    },
    {
     "id": "f6h-m3",
@@ -68050,7 +68815,12 @@ window.BANK = {
      "le héros"
     ],
     "a": 2,
-    "e": "L'horloge."
+    "e": "*L'horloge*: apostroful arată h mut. La h aspirat articolul rămâne întreg.",
+    "g": {
+     "0": "Articolul a rămas întreg, deci *h* e aspirat. Caută cuvântul cu apostrof.",
+     "1": "Articolul a rămas întreg, deci *h* e aspirat. Caută cuvântul cu apostrof.",
+     "3": "Articolul a rămas întreg, deci *h* e aspirat. Caută cuvântul cu apostrof."
+    }
    },
    {
     "id": "f6h-m4",
@@ -68065,7 +68835,12 @@ window.BANK = {
      "le hamster"
     ],
     "a": 3,
-    "e": "Le hamster."
+    "e": "*Le hamster*: articolul rămâne întreg, deci *h* e aspirat.",
+    "g": {
+     "0": "Apostroful arată că *h* e mut. Caută cuvântul cu articolul întreg.",
+     "1": "Apostroful arată că *h* e mut. Caută cuvântul cu articolul întreg.",
+     "2": "Apostroful arată că *h* e mut. Caută cuvântul cu articolul întreg."
+    }
    },
    {
     "id": "f6h-1",
@@ -68080,7 +68855,12 @@ window.BANK = {
      "des"
     ],
     "a": 1,
-    "e": "D'Hadrien."
+    "e": "*Le sac d'Hadrien.* *De* devine *d'* înaintea lui h mut.",
+    "g": {
+     "0": "*Hadrien* începe cu h mut. *De* nu poate rămâne întreg.",
+     "2": "*Du* și *des* conțin un articol. Înaintea unui nume de persoană nu se pune articol.",
+     "3": "*Du* și *des* conțin un articol. Înaintea unui nume de persoană nu se pune articol."
+    }
    },
    {
     "id": "f6h-2",
@@ -68095,7 +68875,12 @@ window.BANK = {
      "se"
     ],
     "a": 1,
-    "e": "Tu t'habilles."
+    "e": "*Tu t'habilles ?* *Te* devine *t'* înaintea lui h mut.",
+    "g": {
+     "0": "Pronumele e bun, dar *habilles* începe cu h mut, deci se scurtează.",
+     "2": "*Me* merge cu *je*. Aici subiectul e *tu*.",
+     "3": "*Se* merge cu *il, elle, ils, elles*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f6h-3",
@@ -68110,7 +68895,12 @@ window.BANK = {
      "les hôtel"
     ],
     "a": 2,
-    "e": "L'hôtel."
+    "e": "*Hôtel* are h mut, deci *le* devine *l'*: *l'hôtel*.",
+    "g": {
+     "0": "*Hôtel* are h mut, iar în franceză e și masculin.",
+     "1": "Genul e bun, dar *hôtel* are h mut, deci articolul se scurtează.",
+     "3": "*Les* e plural, dar *hôtel* e la singular."
+    }
    },
    {
     "id": "f6h-4",
@@ -68125,7 +68915,12 @@ window.BANK = {
      "lhérisson"
     ],
     "a": 1,
-    "e": "Le hérisson."
+    "e": "*Hérisson* are h aspirat, deci articolul rămâne întreg: *le hérisson*.",
+    "g": {
+     "0": "*Hérisson* are h aspirat: articolul nu se scurtează.",
+     "2": "*La* e feminin. *Hérisson* e masculin.",
+     "3": "Lipsește apostroful, iar aici nici nu ar trebui să fie unul."
+    }
    },
    {
     "id": "f6h-5",
@@ -68134,7 +68929,8 @@ window.BANK = {
     "t": "tf",
     "q": "„La harpe” se scrie „l'harpe”.",
     "a": false,
-    "e": "Harpe: h aspirat, deci la harpe."
+    "e": "Harpe: h aspirat, deci la harpe.",
+    "g": "Pare ca la *l'homme*, dar *h* din *harpe* e aspirat și oprește apostroful."
    },
    {
     "id": "f6h-6",
@@ -68178,7 +68974,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Je m'habille” e corect.",
     "a": true,
-    "e": "Me → m' înaintea lui h mut."
+    "e": "Me → m' înaintea lui h mut.",
+    "g": "*Habille* începe cu h mut, deci *me* se poartă ca înaintea unei vocale."
    }
   ],
   "unit": "franceza-7-u6"
@@ -68201,7 +68998,7 @@ window.BANK = {
      "à la gare"
     ],
     "a": 0,
-    "e": "Musée."
+    "e": "*Au musée* = la muzeu: *des tableaux et des sculptures*."
    },
    {
     "id": "f8d-m2",
@@ -68216,7 +69013,7 @@ window.BANK = {
      "o gară"
     ],
     "a": 0,
-    "e": "Stade."
+    "e": "*Un stade* = un stadion."
    },
    {
     "id": "f8d-m3",
@@ -68231,7 +69028,7 @@ window.BANK = {
      "a lua un tren"
     ],
     "a": 0,
-    "e": "Réserver."
+    "e": "*Réserver une chambre* = a rezerva o cameră."
    },
    {
     "id": "f8d-m4",
@@ -68240,7 +69037,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Petit-déjeuner inclus” înseamnă micul dejun inclus.",
     "a": true,
-    "e": "Inclus."
+    "e": "*Inclus* = inclus în preț."
    },
    {
     "id": "f8d-1",
@@ -68255,7 +69052,7 @@ window.BANK = {
      "au stade"
     ],
     "a": 0,
-    "e": "Pharmacie."
+    "e": "*À la pharmacie* = la farmacie."
    },
    {
     "id": "f8d-2",
@@ -68270,7 +69067,7 @@ window.BANK = {
      "au stade"
     ],
     "a": 0,
-    "e": "Poste."
+    "e": "*À la poste* = la poștă: *des timbres*."
    },
    {
     "id": "f8d-3",
@@ -68285,7 +69082,7 @@ window.BANK = {
      "à l'école"
     ],
     "a": 0,
-    "e": "Gare."
+    "e": "*À la gare* = la gară."
    },
    {
     "id": "f8d-4",
@@ -68320,7 +69117,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Un gratte-ciel” e o clădire foarte joasă.",
     "a": false,
-    "e": "Foarte înaltă."
+    "e": "*Gratter le ciel* = a zgâria cerul: *un gratte-ciel* e un zgârie-nori.",
+    "g": "*Gratter* înseamnă a zgâria. Ca să „zgârie cerul”, clădirea trebuie să fie…?"
    },
    {
     "id": "f8d-6",
@@ -68335,7 +69133,11 @@ window.BANK = {
      "Qui est-ce ?"
     ],
     "a": 0,
-    "e": "Combien."
+    "e": "*Combien ça coûte ?* = cât costă?",
+    "g": {
+     "1": "*Comment* înseamnă „cum”. Prețul se cere cu „cât”.",
+     "2": "*Où* înseamnă „unde”. Prețul se cere cu „cât”."
+    }
    },
    {
     "id": "f8d-7",
@@ -68350,7 +69152,7 @@ window.BANK = {
      "Nu are vedere."
     ],
     "a": 0,
-    "e": "Vue sur."
+    "e": "*Elle a vue sur le jardin* = Are vedere spre grădină."
    },
    {
     "id": "f8d-8",
@@ -68359,7 +69161,7 @@ window.BANK = {
     "t": "tf",
     "q": "La final, clientul primește o confirmare.",
     "a": true,
-    "e": "Confirmation."
+    "e": "*Une confirmation* = dovada că rezervarea e făcută."
    }
   ],
   "unit": "franceza-7-u8"
@@ -68376,7 +69178,7 @@ window.BANK = {
     "t": "tf",
     "q": "Documentele se aud de două ori.",
     "a": true,
-    "e": "De două ori."
+    "e": "Le auzi de două ori: prima dată înțelegi ideea, a doua oară completezi."
    },
    {
     "id": "f1x-m2",
@@ -68391,7 +69193,10 @@ window.BANK = {
      "merg la școală"
     ],
     "a": 0,
-    "e": "Boucherie."
+    "e": "*Je vais à la boucherie* = merg la măcelărie.",
+    "g": {
+     "1": "Brutăria e *la boulangerie*. *Le boucher* vinde carne."
+    }
    },
    {
     "id": "f1x-m3",
@@ -68406,7 +69211,10 @@ window.BANK = {
      "noaptea"
     ],
     "a": 0,
-    "e": "Matin."
+    "e": "*Le matin* = dimineața.",
+    "g": {
+     "1": "Seara e *le soir*. *Le matin* seamănă cu „matinal”."
+    }
    },
    {
     "id": "f1x-m4",
@@ -68421,7 +69229,10 @@ window.BANK = {
      "dormim mult"
     ],
     "a": 0,
-    "e": "Devons."
+    "e": "*Nous devons faire notre lit* = trebuie să ne facem patul.",
+    "g": {
+     "1": "Nu apare *aimer*. *Devons* vine de la *devoir*, a trebui."
+    }
    },
    {
     "id": "f1x-1",
@@ -68436,7 +69247,7 @@ window.BANK = {
      "dormi"
     ],
     "a": 0,
-    "e": "Întrebările."
+    "e": "Citești întâi întrebările, ca să știi ce cauți când asculți."
    },
    {
     "id": "f1x-2",
@@ -68451,7 +69262,12 @@ window.BANK = {
      "Je ne pas mange poisson."
     ],
     "a": 0,
-    "e": "Pas de."
+    "e": "*Je ne mange pas de poisson.* După *pas*, *du* devine *de*.",
+    "g": {
+     "1": "Negația e bună, dar *du* a rămas ca la afirmativ.",
+     "2": "Lipsește prima parte a negației, *ne*.",
+     "3": "*Pas* stă după verb, nu înaintea lui, iar *de* lipsește."
+    }
    },
    {
     "id": "f1x-3",
@@ -68466,7 +69282,7 @@ window.BANK = {
      "o școală"
     ],
     "a": 0,
-    "e": "Tabără."
+    "e": "*Une colonie de vacances* = o tabără de vară."
    },
    {
     "id": "f1x-4",
@@ -68481,7 +69297,7 @@ window.BANK = {
      "1"
     ],
     "a": 0,
-    "e": "80–90."
+    "e": "Manualul cere un text de 80–90 de cuvinte."
    },
    {
     "id": "f1x-5",
@@ -68490,7 +69306,7 @@ window.BANK = {
     "t": "tf",
     "q": "Poți descrie un cuvânt pe care nu-l știi.",
     "a": true,
-    "e": "C'est un fruit rouge."
+    "e": "De exemplu, pentru căpșună: *C'est un petit fruit rouge.*"
    },
    {
     "id": "f1x-6",
@@ -68505,7 +69321,10 @@ window.BANK = {
      "viitor"
     ],
     "a": 0,
-    "e": "Prezent."
+    "e": "Povestești obiceiuri, deci folosești prezentul: *je me lève, je mange*.",
+    "g": {
+     "1": "Se povestesc obiceiuri, lucruri care se repetă, nu o întâmplare din trecut."
+    }
    },
    {
     "id": "f1x-7",
@@ -68540,7 +69359,7 @@ window.BANK = {
     "t": "tf",
     "q": "Notezi numele magazinelor și cantitățile.",
     "a": true,
-    "e": "Informații."
+    "e": "Magazinele și cantitățile sunt informațiile care se cer la întrebări."
    }
   ],
   "unit": "franceza-7-u1"
@@ -68563,7 +69382,7 @@ window.BANK = {
      "dormi"
     ],
     "a": 0,
-    "e": "Imaginile."
+    "e": "Imaginile îți arată despre ce va fi vorba, înainte să asculți."
    },
    {
     "id": "f4x-m2",
@@ -68572,7 +69391,7 @@ window.BANK = {
     "t": "tf",
     "q": "Proba de ascultare are 25 de puncte.",
     "a": true,
-    "e": "6 + 12 + 7."
+    "e": "Cele trei documente au 6 + 12 + 7 = 25 de puncte."
    },
    {
     "id": "f4x-m3",
@@ -68587,7 +69406,10 @@ window.BANK = {
      "invitații"
     ],
     "a": 0,
-    "e": "Când."
+    "e": "*Quand* = când: se cere data. *C'est le 12 mai.*",
+    "g": {
+     "1": "Locul se cere cu *Où*. Uită-te la primul cuvânt al întrebării."
+    }
    },
    {
     "id": "f4x-m4",
@@ -68597,12 +69419,15 @@ window.BANK = {
     "q": "„La mode, ce n'est pas mon truc” înseamnă:",
     "o": [
      "nu mă interesează moda",
-     "adoră moda",
+     "ador moda",
      "cumpăr haine",
      "port uniformă"
     ],
     "a": 0,
-    "e": "Nu e ce îmi place."
+    "e": "*La mode, ce n'est pas mon truc* = nu mă interesează moda.",
+    "g": {
+     "1": "Nu trece peste *ce n'est pas*: propoziția e negativă."
+    }
    },
    {
     "id": "f4x-1",
@@ -68632,7 +69457,10 @@ window.BANK = {
      "numele"
     ],
     "a": 0,
-    "e": "Unde."
+    "e": "*Où* = unde: se cere locul. *Chez moi.*",
+    "g": {
+     "1": "Data se cere cu *Quand*. *Où* înseamnă „unde”."
+    }
    },
    {
     "id": "f4x-3",
@@ -68663,7 +69491,7 @@ window.BANK = {
     "t": "tf",
     "q": "La citit, răspunsul e în text.",
     "a": true,
-    "e": "Nu ghicești."
+    "e": "Răspunsul e mereu în text, uneori cu alte cuvinte."
    },
    {
     "id": "f4x-5",
@@ -68678,7 +69506,7 @@ window.BANK = {
      "o pagină întreagă"
     ],
     "a": 0,
-    "e": "80–90."
+    "e": "Manualul cere un text de 80–90 de cuvinte."
    },
    {
     "id": "f4x-6",
@@ -68693,7 +69521,7 @@ window.BANK = {
      "avant que…"
     ],
     "a": 0,
-    "e": "Parce que."
+    "e": "*J'aime cette fête parce que …* *Parce que* introduce motivul."
    },
    {
     "id": "f4x-7",
@@ -68702,7 +69530,7 @@ window.BANK = {
     "t": "tf",
     "q": "Mesajul se încheie, de obicei, cu o întrebare sau cu o formulă de politețe.",
     "a": true,
-    "e": "Qu'en pensez-vous ?"
+    "e": "De exemplu *Qu'en pensez-vous ?* = voi ce credeți?"
    },
    {
     "id": "f4x-8",
@@ -68717,7 +69545,7 @@ window.BANK = {
      "culoarea hainelor"
     ],
     "a": 0,
-    "e": "Informațiile precise."
+    "e": "Notezi informațiile exacte: datele, locurile, numerele."
    }
   ],
   "unit": "franceza-7-u4"
@@ -68740,7 +69568,7 @@ window.BANK = {
      "dormi"
     ],
     "a": 0,
-    "e": "Întrebările."
+    "e": "Citești întâi întrebările, ca să știi ce cauți."
    },
    {
     "id": "f8x-m2",
@@ -68749,7 +69577,7 @@ window.BANK = {
     "t": "tf",
     "q": "Proba de ascultare are 25 de puncte.",
     "a": true,
-    "e": "12 + 9 + 4."
+    "e": "Cele trei documente au 12 + 9 + 4 = 25 de puncte."
    },
    {
     "id": "f8x-m3",
@@ -68764,7 +69592,10 @@ window.BANK = {
      "numele"
     ],
     "a": 0,
-    "e": "Cum te deplasezi."
+    "e": "*Se déplacer* = a se deplasa. Răspuns: *À pied, en bus, à vélo.*",
+    "g": {
+     "2": "Ora se cere cu *À quelle heure*. *Se déplacer* înseamnă a se deplasa."
+    }
    },
    {
     "id": "f8x-m4",
@@ -68779,7 +69610,7 @@ window.BANK = {
      "un an"
     ],
     "a": 0,
-    "e": "Cinci."
+    "e": "Sărbătoarea Naturii ține cinci zile."
    },
    {
     "id": "f8x-1",
@@ -68794,7 +69625,7 @@ window.BANK = {
      "cu avionul"
     ],
     "a": 0,
-    "e": "À pied."
+    "e": "*À pied* = pe jos."
    },
    {
     "id": "f8x-2",
@@ -68809,7 +69640,7 @@ window.BANK = {
      "niciodată"
     ],
     "a": 0,
-    "e": "Mercredis et samedis."
+    "e": "*Les mercredis et les samedis* = miercurea și sâmbăta."
    },
    {
     "id": "f8x-3",
@@ -68824,7 +69655,7 @@ window.BANK = {
      "cine ești"
     ],
     "a": 0,
-    "e": "Seara."
+    "e": "*Le soir* = seara. Se cere ce îți place să faci atunci."
    },
    {
     "id": "f8x-4",
@@ -68833,7 +69664,7 @@ window.BANK = {
     "t": "tf",
     "q": "Fête de la Nature există în Franța din 2007.",
     "a": true,
-    "e": "2007."
+    "e": "Prima ediție a fost în 2007."
    },
    {
     "id": "f8x-5",
@@ -68848,7 +69679,7 @@ window.BANK = {
      "în interior"
     ],
     "a": 0,
-    "e": "Trei condiții."
+    "e": "Trei condiții: în natură, gratuit, deschis tuturor."
    },
    {
     "id": "f8x-6",
@@ -68863,7 +69694,7 @@ window.BANK = {
      "o pagină"
     ],
     "a": 0,
-    "e": "80–90."
+    "e": "Manualul cere 80–90 de cuvinte."
    },
    {
     "id": "f8x-7",
@@ -68878,7 +69709,7 @@ window.BANK = {
      "parce que, car, donc"
     ],
     "a": 0,
-    "e": "D'abord."
+    "e": "*D'abord* = mai întâi, *ensuite* = apoi, *enfin* = la sfârșit."
    },
    {
     "id": "f8x-8",
@@ -68887,7 +69718,7 @@ window.BANK = {
     "t": "tf",
     "q": "O descriere de activitate trebuie să spună când și unde.",
     "a": true,
-    "e": "Informații practice."
+    "e": "Fără zi, oră și loc, cititorul nu poate veni la activitate."
    }
   ],
   "unit": "franceza-7-u8"
@@ -68910,7 +69741,7 @@ window.BANK = {
      "5"
     ],
     "a": 0,
-    "e": "25."
+    "e": "*Production écrite* = proba de scris: 25 de puncte, ca fiecare dintre cele patru probe."
    },
    {
     "id": "f6x-m2",
@@ -68925,7 +69756,7 @@ window.BANK = {
      "pleci"
     ],
     "a": 0,
-    "e": "Întâi întrebările."
+    "e": "Citești întâi întrebările, ca să știi ce informație cauți când asculți."
    },
    {
     "id": "f6x-m3",
@@ -68940,7 +69771,7 @@ window.BANK = {
      "a cumpăra animale"
     ],
     "a": 0,
-    "e": "Observer."
+    "e": "*Observer les animaux* = a observa animalele."
    },
    {
     "id": "f6x-m4",
@@ -68955,7 +69786,7 @@ window.BANK = {
      "în manual de istorie"
     ],
     "a": 0,
-    "e": "În text."
+    "e": "Răspunsul e în text. Nu răspunzi din ce știi tu despre subiect."
    },
    {
     "id": "f6x-1",
@@ -68970,7 +69801,7 @@ window.BANK = {
      "10"
     ],
     "a": 0,
-    "e": "Patru."
+    "e": "Sunt patru probe: ascultat, citit, scris și vorbit."
    },
    {
     "id": "f6x-2",
@@ -69011,7 +69842,11 @@ window.BANK = {
      "2:15 dimineața"
     ],
     "a": 0,
-    "e": "Et quart = +15 min."
+    "e": "Et quart = +15 min.",
+    "g": {
+     "1": "14:45 ar fi *trois heures moins le quart*. *Et quart* adaugă un sfert.",
+     "2": "14:30 e *deux heures et demie*. *Quart* înseamnă sfert."
+    }
    },
    {
     "id": "f6x-4",
@@ -69020,7 +69855,7 @@ window.BANK = {
     "t": "tf",
     "q": "La ascultare notezi numerele, zilele și locurile.",
     "a": true,
-    "e": "Indicii importante."
+    "e": "Numerele, zilele și locurile sunt informațiile care se cer cel mai des."
    },
    {
     "id": "f6x-5",
@@ -69035,7 +69870,7 @@ window.BANK = {
      "citești tot manualul"
     ],
     "a": 0,
-    "e": "Plan."
+    "e": "Un plan scurt te ajută să nu uiți nimic și să vorbești în ordine."
    },
    {
     "id": "f6x-6",
@@ -69050,7 +69885,7 @@ window.BANK = {
      "nu răspunzi"
     ],
     "a": 0,
-    "e": "Cuvinte din întrebare."
+    "e": "Subliniezi cuvintele din întrebare, apoi le cauți (sau un sinonim al lor) în text."
    },
    {
     "id": "f6x-7",
@@ -69059,7 +69894,7 @@ window.BANK = {
     "t": "tf",
     "q": "Un e-mail DELF A2 are 80–90 de cuvinte.",
     "a": true,
-    "e": "Cerința din manual."
+    "e": "Așa cere proba: 80–90 de cuvinte. Numără-le la sfârșit."
    },
    {
     "id": "f6x-8",
@@ -69074,7 +69909,10 @@ window.BANK = {
      "Bonsoir le monde"
     ],
     "a": 0,
-    "e": "À bientôt !"
+    "e": "*À bientôt !* = pe curând. Se potrivește unui prieten; *Cordialement* e pentru scrisori oficiale.",
+    "g": {
+     "1": "*Cordialement* e pentru scrisori oficiale. Prietenului îi scrii mai cald."
+    }
    }
   ],
   "unit": "franceza-7-u6"
@@ -69097,7 +69935,11 @@ window.BANK = {
      "Dans"
     ],
     "a": 1,
-    "e": "Depuis quand = de când."
+    "e": "*Depuis quand tu fais ça ?* Depuis quand = de când.",
+    "g": {
+     "0": "În română spui „pentru cât timp”. „De când” are alt cuvânt.",
+     "3": "*Dans* arată viitorul: peste cât timp. Aici activitatea a început deja."
+    }
    },
    {
     "id": "f6b-m2",
@@ -69112,7 +69954,10 @@ window.BANK = {
      "Combien ?"
     ],
     "a": 1,
-    "e": "Parce que = motiv."
+    "e": "Parce que = motiv.",
+    "g": {
+     "0": "*Qui ?* cere o persoană. *Parce que* dă un motiv."
+    }
    },
    {
     "id": "f6b-m3",
@@ -69127,7 +69972,12 @@ window.BANK = {
      "Je n'aime pas."
     ],
     "a": 1,
-    "e": "Ça me fait plaisir."
+    "e": "*Ça me fait plaisir !* = îmi face plăcere. *Sans intérêt* = neinteresant.",
+    "g": {
+     "0": "Expresia are o negație: spune că nu îi aduce plăcere.",
+     "2": "Expresia are o negație: spune că nu îi aduce plăcere.",
+     "3": "Expresia are o negație: spune că nu îi aduce plăcere."
+    }
    },
    {
     "id": "f6b-m4",
@@ -69136,7 +69986,8 @@ window.BANK = {
     "t": "tf",
     "q": "Adopția simbolică înseamnă să iei animalul acasă.",
     "a": false,
-    "e": "Sprijini animalul prin donații, el rămâne în natură."
+    "e": "Sprijini animalul prin donații, el rămâne în natură.",
+    "g": "Cuvântul „adopție” păcălește. Citește „simbolică”: animalul rămâne în natură."
    },
    {
     "id": "f6b-1",
@@ -69166,7 +70017,11 @@ window.BANK = {
      "par"
     ],
     "a": 0,
-    "e": "Depuis un an."
+    "e": "*Depuis un an.* *Depuis* + durată = de atâta timp.",
+    "g": {
+     "1": "În română spui „de un an”. Și în franceză pui un număr, nu articolul hotărât.",
+     "2": "*De* e în plus: *depuis* înseamnă deja „de”."
+    }
    },
    {
     "id": "f6b-3",
@@ -69203,7 +70058,11 @@ window.BANK = {
      "Moi utile."
     ],
     "a": 0,
-    "e": "Se sentir: je me sens."
+    "e": "*Je me sens utile* = Mă simt util.",
+    "g": {
+     "1": "Lipsește pronumele: „mă simt” are și în franceză un *me*.",
+     "2": "*Suis* și *sentir* sunt două verbe. Ajunge unul singur, conjugat."
+    }
    },
    {
     "id": "f6b-5",
@@ -69212,7 +70071,8 @@ window.BANK = {
     "t": "tf",
     "q": "„C'est sans intérêt” exprimă o experiență plăcută.",
     "a": false,
-    "e": "Sans intérêt = fără interes, neplăcută."
+    "e": "Sans intérêt = fără interes, neplăcută.",
+    "g": "*Sans* înseamnă „fără”. O experiență fără interes nu place."
    },
    {
     "id": "f6b-6",
@@ -69242,7 +70102,10 @@ window.BANK = {
      "poluarea"
     ],
     "a": 0,
-    "e": "Braconajul."
+    "e": "*Le braconnage* = braconajul.",
+    "g": {
+     "3": "Poluarea e *la pollution*. *Le braconnage* seamănă cu cuvântul din română."
+    }
    },
    {
     "id": "f6b-8",
@@ -69274,7 +70137,11 @@ window.BANK = {
      "intentionné"
     ],
     "a": 0,
-    "e": "Avoir l'intention de."
+    "e": "*J'ai l'intention de voir un film.* Avoir l'intention de.",
+    "g": {
+     "1": "Lipsește articolul: expresia e „a avea intenția”.",
+     "2": "*L'* și *-s* nu merg împreună: e un singular."
+    }
    },
    {
     "id": "f5b-m2",
@@ -69289,7 +70156,12 @@ window.BANK = {
      "Je veux à jouer."
     ],
     "a": 1,
-    "e": "Vouloir + infinitiv direct."
+    "e": "Vouloir + infinitiv direct.",
+    "g": {
+     "0": "În română spui „vreau să joc”, cu „să”. În franceză nu se pune nimic între cele două verbe.",
+     "2": "În română spui „vreau să joc”, cu „să”. În franceză nu se pune nimic între cele două verbe.",
+     "3": "*À* e în plus. După *vouloir* urmează direct infinitivul."
+    }
    },
    {
     "id": "f5b-m3",
@@ -69298,7 +70170,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ils ont besoin d'une carte” exprimă o intenție.",
     "a": false,
-    "e": "Avoir besoin de = a avea nevoie."
+    "e": "Avoir besoin de = a avea nevoie.",
+    "g": "*Besoin* înseamnă nevoie. O intenție spune ce vrei să faci."
    },
    {
     "id": "f5b-m4",
@@ -69313,7 +70186,12 @@ window.BANK = {
      "de pilote"
     ],
     "a": 1,
-    "e": "Devenir + meserie fără articol."
+    "e": "*J'aime les avions. Je veux devenir pilote.* Devenir + meserie fără articol.",
+    "g": {
+     "0": "După *devenir*, meseria nu are articol, ca în română: „să devin pilot”.",
+     "2": "După *devenir*, meseria nu are articol, ca în română: „să devin pilot”.",
+     "3": "*Devenir* nu cere *de*. Meseria vine direct."
+    }
    },
    {
     "id": "f5b-1",
@@ -69323,12 +70201,16 @@ window.BANK = {
     "q": "„J'ai soif. J'ai ___ de prendre un jus d'orange.”",
     "o": [
      "envie",
-     "besoin",
+     "besoins",
      "l'envie",
      "intention"
     ],
     "a": 0,
-    "e": "Avoir envie de = a avea chef să."
+    "e": "*J'ai soif. J'ai envie de prendre un jus d'orange.* Avoir envie de = a avea chef să.",
+    "g": {
+     "2": "Expresia nu are articol: *avoir … de*, ca „a avea chef”.",
+     "3": "*Intention* cere articol, *l'intention*. Și cine are sete are mai degrabă poftă."
+    }
    },
    {
     "id": "f5b-2",
@@ -69343,7 +70225,12 @@ window.BANK = {
      "voudrait"
     ],
     "a": 0,
-    "e": "Envisager de; celelalte nu cer de."
+    "e": "*Il envisage de faire le tour du monde.* Envisager de; celelalte nu cer de.",
+    "g": {
+     "1": "Verbul acesta e urmat direct de infinitiv. Aici urmează *de*.",
+     "2": "Verbul acesta e urmat direct de infinitiv. Aici urmează *de*.",
+     "3": "Verbul acesta e urmat direct de infinitiv. Aici urmează *de*."
+    }
    },
    {
     "id": "f5b-3",
@@ -69352,7 +70239,8 @@ window.BANK = {
     "t": "tf",
     "q": "„J'espère visiter les châteaux de la Loire” este corect.",
     "a": true,
-    "e": "Espérer + infinitiv, fără de."
+    "e": "Espérer + infinitiv, fără de.",
+    "g": "Pare că lipsește *de*, dar *espérer*, ca *vouloir*, cere direct infinitivul."
    },
    {
     "id": "f5b-4",
@@ -69404,7 +70292,12 @@ window.BANK = {
      "Elle a l'intention de partir."
     ],
     "a": 1,
-    "e": "Souhaiter ceva cuiva e o urare."
+    "e": "Souhaiter ceva cuiva e o urare.",
+    "g": {
+     "0": "Aici cineva vrea să facă ceva, deci e o intenție. Caută urarea.",
+     "2": "Aici cineva vrea să facă ceva, deci e o intenție. Caută urarea.",
+     "3": "Aici cineva vrea să facă ceva, deci e o intenție. Caută urarea."
+    }
    },
    {
     "id": "f5b-7",
@@ -69419,7 +70312,12 @@ window.BANK = {
      "–"
     ],
     "a": 1,
-    "e": "De → d' înainte de vocală."
+    "e": "*J'ai l'intention d'étudier le japonais.* De → d' înainte de vocală.",
+    "g": {
+     "0": "Prepoziția e bună, dar *étudier* începe cu vocală.",
+     "2": "*L'intention* se leagă de verb cu o anumită prepoziție. Gândește-te la „intenția de a…”.",
+     "3": "*L'intention* se leagă de verb cu o anumită prepoziție. Gândește-te la „intenția de a…”."
+    }
    },
    {
     "id": "f5b-8",
@@ -69428,7 +70326,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Plus tard” înseamnă „mai devreme”.",
     "a": false,
-    "e": "Plus tard = mai târziu."
+    "e": "Plus tard = mai târziu.",
+    "g": "„Mai devreme” e *plus tôt*. *Tard* seamănă cu „târziu”."
    }
   ],
   "unit": "franceza-7-u5"
@@ -69451,7 +70350,11 @@ window.BANK = {
      "le"
     ],
     "a": 0,
-    "e": "Un litre de lait."
+    "e": "*Un litre de lait.* După o cantitate vine doar *de*, fără articol.",
+    "g": {
+     "1": "*Du* e partitiv. După o cantitate precisă, articolul dispare.",
+     "2": "*Des* conține un articol. După o cantitate precisă rămâne doar prepoziția."
+    }
    },
    {
     "id": "f1c-m2",
@@ -69466,7 +70369,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "D'eau."
+    "e": "*Un verre d'eau.* După o cantitate vine *de*, scurtat înaintea vocalei.",
+    "g": {
+     "1": "Prepoziția e bună, dar *eau* începe cu vocală, deci se scurtează.",
+     "2": "Forma aceasta conține un articol. După o cantitate rămâne doar prepoziția.",
+     "3": "Forma aceasta conține un articol. După o cantitate rămâne doar prepoziția."
+    }
    },
    {
     "id": "f1c-m3",
@@ -69481,7 +70389,7 @@ window.BANK = {
      "un litre de jambon"
     ],
     "a": 0,
-    "e": "Tranche."
+    "e": "*Une tranche de jambon* = o felie de șuncă."
    },
    {
     "id": "f1c-m4",
@@ -69490,7 +70398,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „un kilo” se folosește „du”.",
     "a": false,
-    "e": "De."
+    "e": "După o cantitate vine *de*: *un kilo de pommes*.",
+    "g": "*Du* e fără cantitate precisă: *du sucre*. După *un kilo* rămâne doar prepoziția."
    },
    {
     "id": "f1c-1",
@@ -69505,7 +70414,7 @@ window.BANK = {
      "un litre de confiture"
     ],
     "a": 0,
-    "e": "Pot."
+    "e": "*Un pot de confiture* = un borcan de dulceață."
    },
    {
     "id": "f1c-2",
@@ -69520,7 +70429,7 @@ window.BANK = {
      "un pot de thon"
     ],
     "a": 0,
-    "e": "Boîte."
+    "e": "*Une boîte de thon* = o cutie (conservă) de ton."
    },
    {
     "id": "f1c-3",
@@ -69535,7 +70444,7 @@ window.BANK = {
      "une bouteille de biscuits"
     ],
     "a": 0,
-    "e": "Paquet."
+    "e": "*Un paquet de biscuits* = un pachet de biscuiți."
    },
    {
     "id": "f1c-4",
@@ -69550,7 +70459,10 @@ window.BANK = {
      "une boîte de café"
     ],
     "a": 0,
-    "e": "Tasse."
+    "e": "*Une tasse de café* = o ceașcă de cafea.",
+    "g": {
+     "2": "*Un verre* e un pahar. Cafeaua se bea dintr-o ceașcă."
+    }
    },
    {
     "id": "f1c-5",
@@ -69585,7 +70497,8 @@ window.BANK = {
     "t": "tf",
     "q": "„5 pommes” are „de” între număr și produs.",
     "a": false,
-    "e": "Fără de."
+    "e": "După un număr nu se pune *de*: *cinq pommes*, dar *un kilo de pommes*.",
+    "g": "Numărul stă direct lângă substantiv, ca în română: „cinci mere”."
    },
    {
     "id": "f1c-7",
@@ -69600,7 +70513,7 @@ window.BANK = {
      "un litre de fleurs"
     ],
     "a": 0,
-    "e": "Bouquet."
+    "e": "*Un bouquet de fleurs* = un buchet de flori."
    },
    {
     "id": "f1c-8",
@@ -69615,7 +70528,7 @@ window.BANK = {
      "o ceașcă de ceai"
     ],
     "a": 0,
-    "e": "Barquette."
+    "e": "*Une barquette de fraises* = o caserolă de căpșuni."
    }
   ],
   "unit": "franceza-7-u1"
@@ -69638,7 +70551,12 @@ window.BANK = {
      "courtes"
     ],
     "a": 1,
-    "e": "Regula generală: + e."
+    "e": "*Court → courte*: regula generală, + *e*.",
+    "g": {
+     "0": "Aceasta e forma de masculin. *Une jupe* e feminin.",
+     "2": "*T* nu se dublează aici. Ajunge o literă în plus.",
+     "3": "*-s* arată plural. Aici e o singură fustă."
+    }
    },
    {
     "id": "f4g-m2",
@@ -69647,7 +70565,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Large” are aceeași formă la masculin și la feminin.",
     "a": true,
-    "e": "Se termină deja în -e."
+    "e": "*Large* se termină deja în *-e*: *un pantalon large, une jupe large*.",
+    "g": "*Large* se termină deja în *-e*, deci nu mai primește nimic."
    },
    {
     "id": "f4g-m3",
@@ -69684,7 +70603,10 @@ window.BANK = {
      "bonnée"
     ],
     "a": 1,
-    "e": "Consoana n se dublează: bonne."
+    "e": "Consoana n se dublează: bonne.",
+    "g": {
+     "0": "Ai adăugat *-e*, dar *n* trebuie să se dubleze."
+    }
    },
    {
     "id": "f4g-m5",
@@ -69698,7 +70620,11 @@ window.BANK = {
      "amère"
     ],
     "a": 0,
-    "e": "Forma de feminin e sucrée."
+    "e": "Forma de feminin e sucrée.",
+    "g": {
+     "1": "Forma aceasta e la feminin, ca *une boisson*. Caută adjectivul rămas la masculin.",
+     "2": "Forma aceasta e la feminin, ca *une boisson*. Caută adjectivul rămas la masculin."
+    }
    },
    {
     "id": "f4g-1",
@@ -69713,7 +70639,12 @@ window.BANK = {
      "gentilles"
     ],
     "a": 1,
-    "e": "-il → -ille."
+    "e": "*Ma copine Sandrine est une fille gentille.* *L* se dublează.",
+    "g": {
+     "0": "Ai adăugat *-e*, dar consoana dinainte trebuie să se dubleze.",
+     "2": "Aceasta e forma de masculin.",
+     "3": "*-s* arată plural. *Une fille* e una singură."
+    }
    },
    {
     "id": "f4g-2",
@@ -69728,7 +70659,12 @@ window.BANK = {
      "généreux"
     ],
     "a": 1,
-    "e": "-x → -se."
+    "e": "*Marie est très généreuse.* -x → -se.",
+    "g": {
+     "0": "Ai adăugat *-e*, dar *-x* a rămas. La feminin, *-x* se schimbă în altă literă.",
+     "2": "Un singur *s* ajunge. Între două vocale el se aude „z”.",
+     "3": "Aceasta e forma de masculin."
+    }
    },
    {
     "id": "f4g-3",
@@ -69743,7 +70679,12 @@ window.BANK = {
      "beau"
     ],
     "a": 1,
-    "e": "Beau → belle (formă specială)."
+    "e": "*Cette robe est belle, mais elle est très chère.* Beau → belle (formă specială).",
+    "g": {
+     "0": "*Beau* nu primește doar *-e*. Are o formă specială de feminin.",
+     "2": "Forma e aproape bună, dar *l* se dublează.",
+     "3": "Aceasta e forma de masculin. *Une robe* e feminin."
+    }
    },
    {
     "id": "f4g-4",
@@ -69758,7 +70699,12 @@ window.BANK = {
      "grosses"
     ],
     "a": 1,
-    "e": "Gros → grosse."
+    "e": "*Luc porte une grosse écharpe en laine.* Gros → grosse.",
+    "g": {
+     "0": "Ai adăugat *-e*, dar *s* trebuie să se dubleze.",
+     "2": "Aceasta e forma de masculin. *Écharpe* e feminin.",
+     "3": "*-s* arată plural. Aici e un singur fular."
+    }
    },
    {
     "id": "f4g-5",
@@ -69767,7 +70713,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Compréhensif” face femininul „compréhensive”.",
     "a": true,
-    "e": "-f → -ve."
+    "e": "*Compréhensif → compréhensive*: *-f* devine *-ve*."
    },
    {
     "id": "f4g-6",
@@ -69782,7 +70728,12 @@ window.BANK = {
      "étranger"
     ],
     "a": 0,
-    "e": "-er → -ère, cu accent grav."
+    "e": "-er → -ère, cu accent grav.",
+    "g": {
+     "1": "Literele sunt bune, dar lipsește accentul.",
+     "2": "*R* nu se dublează. Ajunge accentul.",
+     "3": "Aceasta e forma de masculin."
+    }
    },
    {
     "id": "f4g-7",
@@ -69836,7 +70787,12 @@ window.BANK = {
      "une avocat"
     ],
     "a": 1,
-    "e": "Regula generală: + e."
+    "e": "*Un avocat → une avocate*: regula generală, + *e*.",
+    "g": {
+     "0": "*T* nu se dublează aici. Ajunge o literă în plus.",
+     "2": "*-rice* vine de la *-teur*. *Avocat* se termină în *-at*.",
+     "3": "*Une* e feminin, dar substantivul a rămas la masculin."
+    }
    },
    {
     "id": "f5e-m2",
@@ -69845,7 +70801,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Un journaliste” are femininul „une journaliste”.",
     "a": true,
-    "e": "Se termină deja în -e."
+    "e": "*Journaliste* se termină deja în *-e*, deci se schimbă doar articolul."
    },
    {
     "id": "f5e-m3",
@@ -69860,7 +70816,12 @@ window.BANK = {
      "gardière"
     ],
     "a": 1,
-    "e": "-en → -enne."
+    "e": "*Un gardien → une gardienne*: *-en* devine *-enne*.",
+    "g": {
+     "0": "Ai adăugat *-e*, dar *n* trebuie să se dubleze.",
+     "2": "*-euse* vine de la *-eur*. *Gardien* se termină în *-en*.",
+     "3": "*-ière* vine de la *-ier*. *Gardien* se termină în *-en*."
+    }
    },
    {
     "id": "f5e-m4",
@@ -69875,7 +70836,12 @@ window.BANK = {
      "actresse"
     ],
     "a": 1,
-    "e": "-teur → -trice."
+    "e": "*Un acteur → une actrice*: *-teur* devine *-trice*.",
+    "g": {
+     "0": "*-euse* e pentru numele făcute dintr-un verb, ca *chanteur*. Nu există un verb „acter” de la care să vină *acteur*.",
+     "3": "Seamănă cu engleza, *actress*. Franceza are altă terminație.",
+     "2": "Ai adăugat doar *-e*. Terminația *-teur* se schimbă mai mult."
+    }
    },
    {
     "id": "f5e-m5",
@@ -69890,7 +70856,12 @@ window.BANK = {
      "cuisinier"
     ],
     "a": 0,
-    "e": "-ier → -ière."
+    "e": "*Cuisinier → cuisinière*: *-ier* devine *-ière*.",
+    "g": {
+     "1": "*R* nu se dublează. Se schimbă accentul de pe *e*.",
+     "2": "*-euse* vine de la *-eur*. *Cuisinier* se termină în *-ier*.",
+     "3": "Aceasta e forma de masculin. Subiectul e *elle*."
+    }
    },
    {
     "id": "f5e-1",
@@ -69905,7 +70876,11 @@ window.BANK = {
      "chantière"
     ],
     "a": 1,
-    "e": "Excepție: chanteuse (există chanter)."
+    "e": "Excepție: chanteuse (există chanter).",
+    "g": {
+     "0": "*-teur → -trice* merge la *acteur*. Aici *t* ține de verbul *chanter*, deci regula e alta.",
+     "2": "Ai adăugat doar *-e*. Terminația *-eur* se schimbă mai mult."
+    }
    },
    {
     "id": "f5e-2",
@@ -69920,7 +70895,11 @@ window.BANK = {
      "veuffe"
     ],
     "a": 1,
-    "e": "-f → -ve."
+    "e": "*Un veuf → une veuve*: *-f* devine *-ve*.",
+    "g": {
+     "0": "*F* a rămas. La feminin se schimbă în altă literă.",
+     "3": "*F* nu se dublează, ci se schimbă în altă literă."
+    }
    },
    {
     "id": "f5e-3",
@@ -69957,7 +70936,11 @@ window.BANK = {
      "rédactif"
     ],
     "a": 0,
-    "e": "-trice → -teur."
+    "e": "*Une rédactrice → un rédacteur*: *-trice* vine de la *-teur*.",
+    "g": {
+     "1": "*-euse* e tot feminin. *Christian* e băiat.",
+     "3": "*-if* face *-ive* la feminin. Aici pornești de la *-trice*."
+    }
    },
    {
     "id": "f5e-5",
@@ -69972,7 +70955,10 @@ window.BANK = {
      "Italiense"
     ],
     "a": 1,
-    "e": "N dublat."
+    "e": "*Italien → Italienne*: *n* se dublează.",
+    "g": {
+     "0": "Ai adăugat *-e*, dar *n* trebuie să se dubleze."
+    }
    },
    {
     "id": "f5e-6",
@@ -69981,7 +70967,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Un employé” → „une employée”.",
     "a": true,
-    "e": "Regula generală: + e."
+    "e": "*Un employé → une employée*: regula generală, + *e*."
    },
    {
     "id": "f5e-7",
@@ -69996,7 +70982,11 @@ window.BANK = {
      "directière"
     ],
     "a": 1,
-    "e": "-teur → -trice."
+    "e": "*Un directeur → une directrice*: *-teur* devine *-trice*.",
+    "g": {
+     "0": "*-euse* e pentru nume ca *chanteur, vendeur*. Uită-te la *-teur* și la *acteur*.",
+     "2": "Ai adăugat doar *-e*. Terminația *-teur* se schimbă mai mult."
+    }
    },
    {
     "id": "f5e-8",
@@ -70005,7 +70995,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Elle est une danseuse” este forma corectă pentru meserie.",
     "a": false,
-    "e": "Fără articol: Elle est danseuse."
+    "e": "Fără articol: Elle est danseuse.",
+    "g": "În română spui și „e o dansatoare”. În franceză, după *elle est*, meseria stă fără articol."
    }
   ],
   "unit": "franceza-7-u5"
@@ -70028,7 +71019,7 @@ window.BANK = {
      "ieslea"
     ],
     "a": 0,
-    "e": "Sanie."
+    "e": "*Le traîneau* = sania."
    },
    {
     "id": "f3d-m2",
@@ -70043,7 +71034,7 @@ window.BANK = {
      "ghirlandele"
     ],
     "a": 0,
-    "e": "Rennes."
+    "e": "*Les rennes* = renii."
    },
    {
     "id": "f3d-m3",
@@ -70058,16 +71049,20 @@ window.BANK = {
      "le champagne"
     ],
     "a": 0,
-    "e": "Bûche."
+    "e": "*La bûche de Noël* = tortul rulat, în formă de buștean.",
+    "g": {
+     "2": "*Le foie gras* se servește la început. Desertul e dulce."
+    }
    },
    {
     "id": "f3d-m4",
     "at": "menu",
     "sec": "menu",
     "t": "tf",
-    "q": "Fromages vine după desert.",
+    "q": "Brânzeturile (les fromages) vin după desert.",
     "a": false,
-    "e": "Înainte."
+    "e": "Brânzeturile se servesc înainte de desert, după felul principal.",
+    "g": "În România se mănâncă rar brânză la sfârșit. În Franța ea vine chiar înaintea dulcelui."
    },
    {
     "id": "f3d-1",
@@ -70082,7 +71077,7 @@ window.BANK = {
      "steaua"
     ],
     "a": 0,
-    "e": "Sapin."
+    "e": "*Le sapin* = bradul."
    },
    {
     "id": "f3d-2",
@@ -70097,7 +71092,7 @@ window.BANK = {
      "le ruban"
     ],
     "a": 0,
-    "e": "Étoile."
+    "e": "*L'étoile* = steaua; se pune în vârful bradului."
    },
    {
     "id": "f3d-3",
@@ -70112,7 +71107,7 @@ window.BANK = {
      "un brad"
     ],
     "a": 0,
-    "e": "Réveillon."
+    "e": "*Le réveillon* = masa festivă din noaptea de Crăciun."
    },
    {
     "id": "f3d-4",
@@ -70147,7 +71142,7 @@ window.BANK = {
     "t": "tf",
     "q": "Calendarul Adventului are surprize în fiecare zi.",
     "a": true,
-    "e": "Une par jour."
+    "e": "*Une surprise par jour*: câte una în fiecare zi, până la Crăciun."
    },
    {
     "id": "f3d-6",
@@ -70162,7 +71157,10 @@ window.BANK = {
      "le champagne"
     ],
     "a": 0,
-    "e": "Dinde."
+    "e": "*La dinde farcie aux marrons* = curcanul umplut cu castane, felul principal.",
+    "g": {
+     "2": "*La bûche* e desertul. Felul principal e o friptură."
+    }
    },
    {
     "id": "f3d-7",
@@ -70177,7 +71175,7 @@ window.BANK = {
      "ceai"
     ],
     "a": 0,
-    "e": "Champagne."
+    "e": "La aperitivul de Crăciun se bea, tradițional, șampanie: *du champagne*."
    },
    {
     "id": "f3d-8",
@@ -70186,7 +71184,7 @@ window.BANK = {
     "t": "tf",
     "q": "„La bûche de Noël” e un tort rulat.",
     "a": true,
-    "e": "Rulat."
+    "e": "*La bûche* e un blat cu cremă, rulat ca să semene cu un buștean."
    }
   ],
   "unit": "franceza-7-u3"
@@ -70209,7 +71207,7 @@ window.BANK = {
      "un cadou"
     ],
     "a": 0,
-    "e": "Bougie."
+    "e": "*Une bougie* = o lumânare."
    },
    {
     "id": "f3c-m2",
@@ -70224,7 +71222,10 @@ window.BANK = {
      "les amis"
     ],
     "a": 0,
-    "e": "Ballons."
+    "e": "*Gonfler les ballons* = a umfla baloanele. Lumânările se suflă: *souffler*.",
+    "g": {
+     "1": "Lumânările se suflă: *souffler les bougies*. *Gonfler* înseamnă a umfla."
+    }
    },
    {
     "id": "f3c-m3",
@@ -70239,7 +71240,10 @@ window.BANK = {
      "Bonne nuit !"
     ],
     "a": 0,
-    "e": "Bonne année."
+    "e": "*Bonne année !* = la mulți ani, de Anul Nou.",
+    "g": {
+     "1": "*Joyeux Noël* e pe 25 decembrie. 1 ianuarie începe anul."
+    }
    },
    {
     "id": "f3c-m4",
@@ -70248,7 +71252,7 @@ window.BANK = {
     "t": "tf",
     "q": "Sufli lumânările.",
     "a": true,
-    "e": "Souffler les bougies."
+    "e": "*Souffler les bougies* = a sufla în lumânări."
    },
    {
     "id": "f3c-1",
@@ -70263,7 +71267,10 @@ window.BANK = {
      "o lumânare"
     ],
     "a": 0,
-    "e": "Ballon."
+    "e": "*Un ballon* = un balon.",
+    "g": {
+     "1": "Tortul e *un gâteau*. *Un ballon* seamănă cu cuvântul din română."
+    }
    },
    {
     "id": "f3c-2",
@@ -70278,7 +71285,7 @@ window.BANK = {
      "balonul"
     ],
     "a": 0,
-    "e": "Ruban."
+    "e": "*Le ruban* = panglica."
    },
    {
     "id": "f3c-3",
@@ -70293,7 +71300,10 @@ window.BANK = {
      "a decora"
     ],
     "a": 0,
-    "e": "Inviter."
+    "e": "*Inviter* = a invita.",
+    "g": {
+     "1": "A oferi e *offrir*. *Inviter* seamănă cu cuvântul din română."
+    }
    },
    {
     "id": "f3c-4",
@@ -70328,7 +71338,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Joyeux année” e corect.",
     "a": false,
-    "e": "Bonne année."
+    "e": "*Année* e feminin, deci *bonne année*. *Joyeux* merge cu *Noël*, masculin.",
+    "g": "*Joyeux* e masculin, iar *année* e feminin."
    },
    {
     "id": "f3c-6",
@@ -70343,7 +71354,7 @@ window.BANK = {
      "locul"
     ],
     "a": 0,
-    "e": "Nu."
+    "e": "O invitație spune ce, când, la ce oră și unde."
    },
    {
     "id": "f3c-7",
@@ -70358,7 +71369,7 @@ window.BANK = {
      "a pleca"
     ],
     "a": 0,
-    "e": "Souhaiter."
+    "e": "*Souhaiter* = a ura."
    },
    {
     "id": "f3c-8",
@@ -70367,7 +71378,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Les confettis” se aruncă la petrecere.",
     "a": true,
-    "e": "Lancer."
+    "e": "*Lancer des confettis* = a arunca confetti."
    }
   ],
   "unit": "franceza-7-u3"
@@ -70390,7 +71401,12 @@ window.BANK = {
      "aurez"
     ],
     "a": 1,
-    "e": "Tu auras."
+    "e": "*Tu auras bientôt 14 ans.* Avoir, viitor: *j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront*.",
+    "g": {
+     "0": "*Aurai* merge cu *j'*. Aici subiectul e *tu*.",
+     "2": "*Aura* merge cu *il*. Aici subiectul e *tu*.",
+     "3": "*Aurez* merge cu *vous*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f5g-m2",
@@ -70405,7 +71421,12 @@ window.BANK = {
      "sui-"
     ],
     "a": 2,
-    "e": "Je serai, tu seras…"
+    "e": "Rădăcina e *ser-*: *je serai, tu seras, il sera*.",
+    "g": {
+     "0": "Ai pornit de la infinitiv, ca la verbele obișnuite. *Être* are o rădăcină neregulată.",
+     "1": "Ai pornit de la infinitiv, ca la verbele obișnuite. *Être* are o rădăcină neregulată.",
+     "3": "*Suis* e prezentul. Viitorul are altă rădăcină."
+    }
    },
    {
     "id": "f5g-m3",
@@ -70420,7 +71441,12 @@ window.BANK = {
      "Est-ce il sera champion ?"
     ],
     "a": 1,
-    "e": "-t- între două vocale."
+    "e": "*Sera-t-il champion ?* *-t-* desparte cele două vocale, ca să se pronunțe ușor.",
+    "g": {
+     "0": "Inversiunea e bună, dar cele două vocale se lovesc. Lipsește o literă între cratime.",
+     "2": "Subiectul apare de două ori: *Il* și *-il*.",
+     "3": "După *Est-ce* lipsește *que*, scurtat înaintea lui *il*."
+    }
    },
    {
     "id": "f5g-m4",
@@ -70435,7 +71461,12 @@ window.BANK = {
      "serai … aurai"
     ],
     "a": 0,
-    "e": "Être de două ori."
+    "e": "*Quand je serai grand, je serai pilote.* Être de două ori.",
+    "g": {
+     "1": "*Aurai* vine de la *avoir*. „Când voi fi mare” cere *être*.",
+     "2": "*Suis* e prezentul. În franceză, după *quand* cu sens de viitor se pune tot viitorul.",
+     "3": "Și în partea a doua e „voi fi”, deci *être*, nu *avoir*."
+    }
    },
    {
     "id": "f5g-1",
@@ -70450,7 +71481,12 @@ window.BANK = {
      "seront"
     ],
     "a": 1,
-    "e": "Elle sera."
+    "e": "*Elle sera médecin.* Être, viitor: *je serai, tu seras, il sera, nous serons, vous serez, ils seront*.",
+    "g": {
+     "0": "*Serai* merge cu *je*. Aici subiectul e *elle*.",
+     "2": "*Seras* merge cu *tu*. Aici subiectul e *elle*.",
+     "3": "*Seront* merge cu *ils*. Aici subiectul e *elle*."
+    }
    },
    {
     "id": "f5g-2",
@@ -70465,7 +71501,12 @@ window.BANK = {
      "aurai"
     ],
     "a": 0,
-    "e": "Vous aurez."
+    "e": "*Vous aurez une belle journée.* Avoir, viitor: *j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront*.",
+    "g": {
+     "1": "*Aurons* merge cu *nous*. Aici subiectul e *vous*.",
+     "2": "*Auront* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*Aurai* merge cu *j'*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f5g-3",
@@ -70480,7 +71521,12 @@ window.BANK = {
      "sera"
     ],
     "a": 1,
-    "e": "Ils seront."
+    "e": "*Ils seront au zoo.* Être, viitor: *je serai, tu seras, il sera, nous serons, vous serez, ils seront*.",
+    "g": {
+     "0": "*Serons* merge cu *nous*. Aici subiectul e *ils*.",
+     "2": "*Serez* merge cu *vous*. Aici subiectul e *ils*.",
+     "3": "*Sera* merge cu *il*. Aici subiectul e *ils*."
+    }
    },
    {
     "id": "f5g-4",
@@ -70511,7 +71557,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Tu n'auras pas cette voiture” este forma negativă corectă.",
     "a": true,
-    "e": "N' înainte de vocală, pas după verb."
+    "e": "N' înainte de vocală, pas după verb.",
+    "g": "*Ne* stă înaintea verbului și *pas* după el, ca la prezent."
    },
    {
     "id": "f5g-6",
@@ -70526,7 +71573,12 @@ window.BANK = {
      "J'aura un nouvel ordinateur."
     ],
     "a": 0,
-    "e": "J'aurai (fără s)."
+    "e": "*J'ai → j'aurai*, fără *-s*. *J'aurais* înseamnă „aș avea”.",
+    "g": {
+     "1": "*-ais* e condiționalul, „aș avea”. Viitorul la *je* nu are *-s*.",
+     "2": "*Serai* vine de la *être*. În propoziție e *j'ai*, deci *avoir*.",
+     "3": "*Aura* merge cu *il* sau *elle*. Subiectul e *je*."
+    }
    },
    {
     "id": "f5g-7",
@@ -70550,7 +71602,12 @@ window.BANK = {
      "aurons"
     ],
     "a": 1,
-    "e": "Ochii îi ai: avoir → elle aura."
+    "e": "*Ma sœur aura les yeux de sa mère.* Avoir, viitor: *j'aurai, tu auras, il aura, nous aurons, vous aurez, ils auront*.",
+    "g": {
+     "0": "*Sera* vine de la *être*. În română și în franceză, ochii îi „ai”.",
+     "2": "*Serai* vine de la *être* și merge cu *je*. Ochii îi „ai”.",
+     "3": "*Aurons* merge cu *nous*. *Ma sœur* înseamnă *elle*."
+    }
    }
   ],
   "unit": "franceza-7-u5"
@@ -70573,7 +71630,10 @@ window.BANK = {
      "o rețetă"
     ],
     "a": 0,
-    "e": "Legendă."
+    "e": "Se povestește des, dar nu există documente din 1683 care să o dovedească.",
+    "g": {
+     "1": "Se spune des, dar nu există documente din acel an care să o dovedească."
+    }
    },
    {
     "id": "f1j-m2",
@@ -70588,14 +71648,17 @@ window.BANK = {
      "1999"
     ],
     "a": 0,
-    "e": "~1905–1915."
+    "e": "Rețeta cu aluat foietat apare la începutul secolului XX, cam între 1905 și 1915.",
+    "g": {
+     "1": "1683 e anul din legendă. Rețeta cu foi e mult mai nouă."
+    }
    },
    {
     "id": "f1j-m3",
     "at": "baguette",
     "sec": "baguette",
     "t": "mcq",
-    "q": "Baghetă intră pe lista UNESCO în:",
+    "q": "Bagheta a intrat pe lista UNESCO în:",
     "o": [
      "2022",
      "1993",
@@ -70603,7 +71666,10 @@ window.BANK = {
      "2010"
     ],
     "a": 0,
-    "e": "2022."
+    "e": "Bagheta a intrat pe lista UNESCO în 2022.",
+    "g": {
+     "1": "1993 e anul decretului despre pâinea tradițională."
+    }
    },
    {
     "id": "f1j-m4",
@@ -70612,7 +71678,7 @@ window.BANK = {
     "t": "tf",
     "q": "Camembertul e din Normandia.",
     "a": true,
-    "e": "Normandia."
+    "e": "*Le camembert* vine din Normandia, din satul cu același nume."
    },
    {
     "id": "f1j-1",
@@ -70627,7 +71693,7 @@ window.BANK = {
      "Louis XIV"
     ],
     "a": 0,
-    "e": "Zang."
+    "e": "August Zang a deschis-o la Paris, în 1838–1839."
    },
    {
     "id": "f1j-2",
@@ -70642,7 +71708,10 @@ window.BANK = {
      "1683"
     ],
     "a": 0,
-    "e": "1993."
+    "e": "Decretul din 1993 spune cum se face *le pain de tradition française*.",
+    "g": {
+     "2": "2022 e anul în care bagheta a intrat pe lista UNESCO."
+    }
    },
    {
     "id": "f1j-3",
@@ -70657,7 +71726,11 @@ window.BANK = {
      "1683"
     ],
     "a": 0,
-    "e": "1992."
+    "e": "Camembertul are AOC din 1983 și AOP din 1992.",
+    "g": {
+     "1": "1993 e anul decretului despre pâinea tradițională.",
+     "2": "2022 e anul în care bagheta a intrat pe lista UNESCO."
+    }
    },
    {
     "id": "f1j-4",
@@ -70666,7 +71739,7 @@ window.BANK = {
     "t": "tf",
     "q": "Marie Harel e legată de camembert.",
     "a": true,
-    "e": "Brânzăreasa."
+    "e": "Se spune că brânzăreasa Marie Harel a început să-l facă în jurul lui 1791."
    },
    {
     "id": "f1j-5",
@@ -70701,7 +71774,8 @@ window.BANK = {
     "t": "tf",
     "q": "Marie-Antoinette a adus croissantul din Viena (fapt dovedit).",
     "a": false,
-    "e": "Legendă."
+    "e": "Și asta e o legendă: nu există dovezi din epocă.",
+    "g": "Povestea sună frumos, dar cere dovezi, iar ele lipsesc."
    },
    {
     "id": "f1j-7",
@@ -70716,7 +71790,7 @@ window.BANK = {
      "zahărul"
     ],
     "a": 0,
-    "e": "Beurre."
+    "e": "*Le beurre* = untul."
    },
    {
     "id": "f1j-8",
@@ -70725,7 +71799,7 @@ window.BANK = {
     "t": "tf",
     "q": "La test scrii ce cere manualul, chiar dacă știi că e legendă.",
     "a": true,
-    "e": "Strategie."
+    "e": "La test răspunzi după manual; tu știi însă și adevărul."
    }
   ],
   "unit": "franceza-7-u1"
@@ -70748,7 +71822,11 @@ window.BANK = {
      "Je n'aime pas beaucoup"
     ],
     "a": 1,
-    "e": "J'adore e treapta cea mai de sus."
+    "e": "J'adore e treapta cea mai de sus.",
+    "g": {
+     "2": "*J'aime beaucoup* e puternic, dar există un verb și mai puternic.",
+     "0": "*Bien* slăbește aici verbul: *j'aime bien* înseamnă doar „îmi place”."
+    }
    },
    {
     "id": "f4b-m2",
@@ -70763,7 +71841,12 @@ window.BANK = {
      "J'aime pas tout"
     ],
     "a": 1,
-    "e": "Ne … pas du tout = deloc."
+    "e": "Ne … pas du tout = deloc.",
+    "g": {
+     "0": "*Pas beaucoup* înseamnă „nu prea mult”. Se cere „deloc”.",
+     "2": "Cuvintele sunt bune, ordinea nu: *du tout* vine după *pas*.",
+     "3": "Lipsesc *ne* și o parte din expresie."
+    }
    },
    {
     "id": "f4b-m3",
@@ -70778,7 +71861,12 @@ window.BANK = {
      "préfère"
     ],
     "a": 1,
-    "e": "Tu préfères, cu è."
+    "e": "*Tu préfères le bleu ou le vert ?* Préférer: *je préfère, tu préfères, il préfère, nous préférons, vous préférez, ils préfèrent*.",
+    "g": {
+     "0": "*-ez* merge cu *vous*. Aici subiectul e *tu*.",
+     "2": "Terminația e bună, dar al doilea *e* are nevoie de accent.",
+     "3": "*Préfère* se aude la fel, dar se scrie așa cu *je* și *il*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f4b-m4",
@@ -70793,7 +71881,12 @@ window.BANK = {
      "Je n'aime pas bottes."
     ],
     "a": 1,
-    "e": "După aimer, articolul hotărât rămâne la negativ."
+    "e": "După aimer, articolul hotărât rămâne la negativ.",
+    "g": {
+     "0": "După negație, *de* înlocuiește *un, une, des, du*. Dar *aimer* cere *le, la, les*, care rămân.",
+     "2": "*Des* e nehotărât. *Aimer* vorbește despre toate cizmele, în general.",
+     "3": "Lipsește articolul. În română îl vezi la sfârșit: „cizmele”."
+    }
    },
    {
     "id": "f4b-m5",
@@ -70824,7 +71917,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Je déteste les cravates” înseamnă că îți plac mult cravatele.",
     "a": false,
-    "e": "Je déteste = nu suport."
+    "e": "Je déteste = nu suport.",
+    "g": "*Détester* seamănă cu „a detesta”: e contrariul lui *aimer*."
    },
    {
     "id": "f4b-2",
@@ -70839,7 +71933,12 @@ window.BANK = {
      "J'adore de danser."
     ],
     "a": 0,
-    "e": "Danser → la danse."
+    "e": "Danser → la danse.",
+    "g": {
+     "1": "Acesta e omul, nu activitatea.",
+     "2": "*Danse* fără articol nu poate sta aici. După *j'adore*, substantivul cere articol.",
+     "3": "*Adorer* și *aimer* nu cer *de* înaintea infinitivului."
+    }
    },
    {
     "id": "f4b-3",
@@ -70854,7 +71953,11 @@ window.BANK = {
      "… le dessinateur."
     ],
     "a": 0,
-    "e": "Dessiner → le dessin."
+    "e": "Dessiner → le dessin.",
+    "g": {
+     "3": "Acesta e omul, nu activitatea.",
+     "2": "După *aimer*, articolul hotărât rămâne și la negativ."
+    }
    },
    {
     "id": "f4b-4",
@@ -70869,7 +71972,12 @@ window.BANK = {
      "préférer"
     ],
     "a": 1,
-    "e": "La couleur e feminin: préférée."
+    "e": "*Ma couleur préférée, c'est le vert.* La couleur e feminin: préférée.",
+    "g": {
+     "0": "Aceasta e forma de masculin. *La couleur* e feminin, ca „culoarea” în română.",
+     "2": "*Préfère* e verb. Aici ai nevoie de un adjectiv.",
+     "3": "*Préférer* e infinitivul. Aici ai nevoie de un adjectiv."
+    }
    },
    {
     "id": "f4b-5",
@@ -70915,7 +72023,12 @@ window.BANK = {
      "J'aime à lecture."
     ],
     "a": 1,
-    "e": "Aimer + infinitiv fără articol."
+    "e": "Aimer + infinitiv fără articol.",
+    "g": {
+     "2": "*Adorer* și *aimer* nu cer *de* înaintea infinitivului.",
+     "0": "*Lire* e verb, deci nu primește articol.",
+     "3": "*À* e în plus, iar un substantiv ar cere articolul hotărât."
+    }
    },
    {
     "id": "f4b-8",
@@ -70956,7 +72069,7 @@ window.BANK = {
     "t": "tf",
     "q": "Cupola Galeriilor Lafayette a fost inaugurată în 1912.",
     "a": true,
-    "e": "Înaltă de 43 m."
+    "e": "Cupola e din 1912 și are 43 m înălțime."
    },
    {
     "id": "f4j-m3",
@@ -70971,7 +72084,7 @@ window.BANK = {
      "terenul de sport"
     ],
     "a": 1,
-    "e": "Les vitrines animées."
+    "e": "*Les vitrines animées de Noël* = vitrinele cu personaje care se mișcă."
    },
    {
     "id": "f4j-m4",
@@ -71001,7 +72114,10 @@ window.BANK = {
      "Théophile Bader"
     ],
     "a": 1,
-    "e": "Coco Chanel, 1926."
+    "e": "Coco Chanel, în 1926.",
+    "g": {
+     "0": "Christian Dior a devenit celebru mai târziu, în 1947."
+    }
    },
    {
     "id": "f4j-1",
@@ -71071,7 +72187,7 @@ window.BANK = {
      "Y2K"
     ],
     "a": 1,
-    "e": "Ca la uniforma școlară."
+    "e": "Cravata cu dungi amintește de uniforma școlară."
    },
    {
     "id": "f4j-6",
@@ -71140,7 +72256,12 @@ window.BANK = {
      "à la"
     ],
     "a": 0,
-    "e": "Au."
+    "e": "*À + le* devine *au*: *Je vais au marché.*",
+    "g": {
+     "3": "*À* și *le* nu rămân unul lângă altul. Se unesc într-un singur cuvânt.",
+     "1": "*Du* vine de la *de + le*. Aici prepoziția e *à*.",
+     "2": "*Aux* vine de la *à + les*. Aici articolul e la singular."
+    }
    },
    {
     "id": "f8z-m2",
@@ -71155,7 +72276,12 @@ window.BANK = {
      "vois"
     ],
     "a": 0,
-    "e": "Voyons."
+    "e": "*Nous voyons un écureuil.* Voir: *je vois, tu vois, il voit, nous voyons, vous voyez, ils voient*.",
+    "g": {
+     "1": "*Voient* merge cu *ils*. Aici subiectul e *nous*.",
+     "2": "*Voit* merge cu *il*. Aici subiectul e *nous*.",
+     "3": "*Vois* merge cu *je* și *tu*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f8z-m3",
@@ -71170,7 +72296,11 @@ window.BANK = {
      "Que"
     ],
     "a": 0,
-    "e": "Ce que."
+    "e": "*Ce que j'aime, c'est la musique.* *Ce que* = ceea ce, urmat de subiect: *ce que j'aime*.",
+    "g": {
+     "1": "*Ça* nu stă înaintea lui *que*. Există o formă mai scurtă.",
+     "3": "*Que* singur nu poate începe propoziția. Lipsește „ceea”."
+    }
    },
    {
     "id": "f8z-m4",
@@ -71179,7 +72309,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Elle va aux toilettes” este corect.",
     "a": true,
-    "e": "Aux."
+    "e": "*À + les toilettes* → *aux toilettes*."
    },
    {
     "id": "f8z-1",
@@ -71194,7 +72324,12 @@ window.BANK = {
      "du"
     ],
     "a": 0,
-    "e": "À la."
+    "e": "*Je vais à la piscine.* *Piscine* e feminin: *à la* nu se contractă.",
+    "g": {
+     "3": "*Du* arată de unde vii. *Aller* cere prepoziția *à*.",
+     "1": "*Au* e pentru masculin. *La piscine* e feminin.",
+     "2": "*Aux* e pentru plural. *La piscine* e la singular."
+    }
    },
    {
     "id": "f8z-2",
@@ -71209,7 +72344,7 @@ window.BANK = {
      "au musée"
     ],
     "a": 0,
-    "e": "Pharmacie."
+    "e": "*À la pharmacie* = la farmacie."
    },
    {
     "id": "f8z-3",
@@ -71224,7 +72359,10 @@ window.BANK = {
      "Gare où ?"
     ],
     "a": 0,
-    "e": "Excusez-moi."
+    "e": "*Excusez-moi* + *où est … ?* = scuzați-mă, unde este…?",
+    "g": {
+     "1": "Aceasta înseamnă „eu sunt gara”. Ai nevoie de „unde”."
+    }
    },
    {
     "id": "f8z-4",
@@ -71259,7 +72397,7 @@ window.BANK = {
     "t": "tf",
     "q": "Arcul de Triumf a fost terminat în 1836.",
     "a": true,
-    "e": "1836."
+    "e": "Început în 1806, terminat în 1836."
    },
    {
     "id": "f8z-6",
@@ -71274,7 +72412,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "Du."
+    "e": "*Il vient du marché.* *Venir de + le → du*.",
+    "g": {
+     "1": "*De* și *le* se unesc într-un singur cuvânt.",
+     "2": "*Au* arată unde mergi. *Venir* spune de unde vii, deci cere *de*.",
+     "3": "*Des* e pentru plural. *Le marché* e la singular."
+    }
    },
    {
     "id": "f8z-7",
@@ -71289,7 +72432,12 @@ window.BANK = {
      "voyons"
     ],
     "a": 0,
-    "e": "Voient."
+    "e": "*Elles voient beaucoup de spectacles.* Voir: *je vois, tu vois, il voit, nous voyons, vous voyez, ils voient*.",
+    "g": {
+     "1": "*Voit* merge cu *il*. Aici subiectul e *elles*.",
+     "2": "*Vois* merge cu *je* și *tu*. Aici subiectul e *elles*.",
+     "3": "*Voyons* merge cu *nous*. Aici subiectul e *elles*."
+    }
    },
    {
     "id": "f8z-8",
@@ -71298,7 +72446,7 @@ window.BANK = {
     "t": "tf",
     "q": "Accentul în franceză cade pe ultima silabă pronunțată.",
     "a": true,
-    "e": "Ultima."
+    "e": "*Cinéma, Paris, café*: accentul e mereu la sfârșit."
    }
   ],
   "unit": "franceza-7-u8"
@@ -71321,7 +72469,10 @@ window.BANK = {
      "o ceapă"
     ],
     "a": 0,
-    "e": "Morcov."
+    "e": "*Une carotte* = un morcov.",
+    "g": {
+     "3": "Ceapa e *un oignon*. *Une carotte* e portocalie."
+    }
    },
    {
     "id": "f1e-m2",
@@ -71336,7 +72487,10 @@ window.BANK = {
      "les chouts"
     ],
     "a": 0,
-    "e": "Choux."
+    "e": "*Le chou → les choux*: excepție, cu *-x* în loc de *-s*.",
+    "g": {
+     "1": "Ai aplicat regula generală, cu *-s*. *Chou* e o excepție."
+    }
    },
    {
     "id": "f1e-m3",
@@ -71351,7 +72505,11 @@ window.BANK = {
      "o pară"
     ],
     "a": 0,
-    "e": "Căpșună."
+    "e": "*Une fraise* = o căpșună.",
+    "g": {
+     "1": "Cireașa e *une cerise*. *Une fraise* crește lângă pământ.",
+     "2": "Piersica e *une pêche*. *Une fraise* e mică și roșie."
+    }
    },
    {
     "id": "f1e-m4",
@@ -71360,7 +72518,8 @@ window.BANK = {
     "t": "tf",
     "q": "„La pomme de terre” este un fruct.",
     "a": false,
-    "e": "Legumă."
+    "e": "*La pomme de terre* = cartoful, deci o legumă. Fructul e *la pomme*.",
+    "g": "*La pomme* singur e mărul. *De terre*, „de pământ”, schimbă sensul."
    },
    {
     "id": "f1e-1",
@@ -71375,7 +72534,11 @@ window.BANK = {
      "la tomate"
     ],
     "a": 0,
-    "e": "Pomme de terre."
+    "e": "*La pomme de terre* = cartoful; *la pomme* = mărul.",
+    "g": {
+     "1": "*La pomme* singur e mărul. Cartoful crește în pământ.",
+     "2": "*La poire* e para."
+    }
    },
    {
     "id": "f1e-2",
@@ -71390,7 +72553,7 @@ window.BANK = {
      "un morcov"
     ],
     "a": 0,
-    "e": "Ceapă."
+    "e": "*Un oignon* = o ceapă."
    },
    {
     "id": "f1e-3",
@@ -71405,7 +72568,7 @@ window.BANK = {
      "ardeiul"
     ],
     "a": 0,
-    "e": "Castravete."
+    "e": "*Le concombre* = castravetele."
    },
    {
     "id": "f1e-4",
@@ -71440,7 +72603,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pluralul lui „la banane” este „des bananes”.",
     "a": true,
-    "e": "-s."
+    "e": "Regula generală: + *s*. *La banane → les bananes, des bananes*."
    },
    {
     "id": "f1e-6",
@@ -71455,7 +72618,7 @@ window.BANK = {
      "la salade"
     ],
     "a": 0,
-    "e": "Le poivron."
+    "e": "*Le poivron* = ardeiul, masculin. *La carotte, la tomate, la salade* sunt feminine."
    },
    {
     "id": "f1e-7",
@@ -71470,7 +72633,7 @@ window.BANK = {
      "la carotte"
     ],
     "a": 0,
-    "e": "Portocala."
+    "e": "*L'orange* = portocala. *Oignon, chou, carotte* sunt legume."
    },
    {
     "id": "f1e-8",
@@ -71479,7 +72642,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pluralul lui „chou” se scrie „choux”.",
     "a": true,
-    "e": "-x."
+    "e": "Excepție cu *-x*: *un chou, des choux*.",
+    "g": "Regula generală e *-s*, dar *chou* face parte dintre excepții, ca *bijou*."
    }
   ],
   "unit": "franceza-7-u1"
@@ -71524,7 +72688,12 @@ window.BANK = {
      "la broche"
     ],
     "a": 2,
-    "e": "La ceinture = cureaua."
+    "e": "La ceinture = cureaua.",
+    "g": {
+     "0": "Aceasta e o bijuterie. Caută accesoriul care ține pantalonii.",
+     "1": "Aceasta e o bijuterie. Caută accesoriul care ține pantalonii.",
+     "3": "Aceasta e o bijuterie. Caută accesoriul care ține pantalonii."
+    }
    },
    {
     "id": "f4e-m3",
@@ -71539,7 +72708,10 @@ window.BANK = {
      "sa cravate"
     ],
     "a": 1,
-    "e": "Une montre = ceas de mână."
+    "e": "*Il regarde sa montre pour savoir l'heure.* Une montre = ceas de mână.",
+    "g": {
+     "0": "*Une bague* e un inel. Ca să afli ora, te uiți la altceva."
+    }
    },
    {
     "id": "f4e-m4",
@@ -71569,7 +72741,10 @@ window.BANK = {
      "des gants"
     ],
     "a": 1,
-    "e": "Cureaua, în jurul taliei."
+    "e": "*Elle porte une ceinture autour de la taille.* Cureaua, în jurul taliei.",
+    "g": {
+     "2": "*Un collier* se poartă la gât. *La taille* e talia."
+    }
    },
    {
     "id": "f4e-2",
@@ -71584,7 +72759,7 @@ window.BANK = {
      "son maillot"
     ],
     "a": 0,
-    "e": "Mănușile, pe frig."
+    "e": "*Comme il fait très froid, elle met ses gants.* Mănușile, pe frig."
    },
    {
     "id": "f4e-3",
@@ -71593,7 +72768,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Les baskets” sunt încălțăminte.",
     "a": true,
-    "e": "Adidași: chaussures."
+    "e": "*Les baskets* = adidașii, deci *des chaussures*."
    },
    {
     "id": "f4e-4",
@@ -71608,7 +72783,12 @@ window.BANK = {
      "des bijeaux"
     ],
     "a": 1,
-    "e": "Bijou → bijoux, cu x."
+    "e": "Bijou → bijoux, cu x.",
+    "g": {
+     "0": "Ai aplicat regula generală, cu *-s*. *Bijou* e o excepție, ca *chou*.",
+     "2": "Aceasta e forma de singular. Pluralul mai primește o literă.",
+     "3": "*-eaux* vine de la cuvinte în *-eau*. *Bijou* se termină în *-ou*."
+    }
    },
    {
     "id": "f4e-5",
@@ -71645,7 +72825,12 @@ window.BANK = {
      "chaussettes"
     ],
     "a": 0,
-    "e": "Mănușile se pun pe mâini; restul pe picioare."
+    "e": "Mănușile se pun pe mâini; restul pe picioare.",
+    "g": {
+     "1": "Acestea se poartă pe picioare, ca alte două. Caută ce se pune pe mâini.",
+     "2": "Acestea se poartă pe picioare, ca alte două. Caută ce se pune pe mâini.",
+     "3": "Acestea se poartă pe picioare, ca alte două. Caută ce se pune pe mâini."
+    }
    },
    {
     "id": "f4e-7",
@@ -71654,7 +72839,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Une montre” este un ceas de perete.",
     "a": false,
-    "e": "Ceas de mână; cel de perete e une horloge."
+    "e": "Ceas de mână; cel de perete e une horloge.",
+    "g": "Ceasul de perete e *une horloge*. *Montrer* înseamnă a arăta."
    },
    {
     "id": "f4e-8",
@@ -71669,7 +72855,7 @@ window.BANK = {
      "un bonnet"
     ],
     "a": 1,
-    "e": "Cravata merge cu costumul."
+    "e": "*Il assortit une cravate à son costume noir.* Cravata merge cu costumul."
    }
   ],
   "unit": "franceza-7-u4"
@@ -71692,7 +72878,12 @@ window.BANK = {
      "un veste"
     ],
     "a": 2,
-    "e": "Une jupe; corect și: une robe, un pantalon, une veste."
+    "e": "Une jupe; corect și: une robe, un pantalon, une veste.",
+    "g": {
+     "0": "*Un* e masculin, iar *robe* e feminin, ca „rochie” în română.",
+     "1": "În română și în franceză, pantalonul e masculin. *Une* e feminin.",
+     "3": "*Un* e masculin, iar *veste* e feminin."
+    }
    },
    {
     "id": "f4d-m2",
@@ -71729,7 +72920,11 @@ window.BANK = {
      "plisată"
     ],
     "a": 2,
-    "e": "À rayures = cu dungi."
+    "e": "À rayures = cu dungi.",
+    "g": {
+     "1": "În carouri e *à carreaux*. *Les rayures* sunt linii.",
+     "0": "Cu flori e *à fleurs*. *Les rayures* sunt linii."
+    }
    },
    {
     "id": "f4d-m4",
@@ -71744,7 +72939,12 @@ window.BANK = {
      "un pull à col roulé"
     ],
     "a": 1,
-    "e": "Maieul e pentru zile calde."
+    "e": "Maieul e pentru zile calde.",
+    "g": {
+     "0": "*Il fait chaud* înseamnă că e cald. Haina aleasă e pentru frig.",
+     "2": "*Il fait chaud* înseamnă că e cald. Haina aleasă e pentru frig.",
+     "3": "*Il fait chaud* înseamnă că e cald. Haina aleasă e pentru frig."
+    }
    },
    {
     "id": "f4d-1",
@@ -71753,7 +72953,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Le costume est un vêtement d'homme.”",
     "a": true,
-    "e": "Costumul e bărbătesc; taiorul e pentru femei."
+    "e": "Costumul e bărbătesc; taiorul e pentru femei.",
+    "g": "Un prieten fals: în română și femeile poartă costum. În franceză, al lor e *le tailleur*."
    },
    {
     "id": "f4d-2",
@@ -71762,7 +72963,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Le débardeur a des manches longues.”",
     "a": false,
-    "e": "Maieul nu are mâneci."
+    "e": "*Le débardeur* = maieul: *sans manches*, fără mâneci.",
+    "g": "Maieul lasă umerii goi, deci uită-te la *manches*, mâneci."
    },
    {
     "id": "f4d-3",
@@ -71771,7 +72973,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Le jogging est un survêtement.”",
     "a": true,
-    "e": "Ambele înseamnă trening."
+    "e": "*Le jogging* și *le survêtement* înseamnă amândouă trening."
    },
    {
     "id": "f4d-4",
@@ -71786,7 +72988,11 @@ window.BANK = {
      "papuci"
     ],
     "a": 0,
-    "e": "Talon = toc; haut = înalt."
+    "e": "Talon = toc; haut = înalt.",
+    "g": {
+     "1": "*Talon* înseamnă toc, nu lipsa lui. „Fără toc” ar avea *sans* sau *plats*.",
+     "2": "Cizmele sunt *des bottes*. *Haut* se referă aici la toc."
+    }
    },
    {
     "id": "f4d-5",
@@ -71801,7 +73007,12 @@ window.BANK = {
      "un robe blanc"
     ],
     "a": 1,
-    "e": "Culoarea după substantiv, acordată: blanche."
+    "e": "Culoarea după substantiv, acordată: blanche.",
+    "g": {
+     "0": "*Blanc* a rămas la masculin. *Une robe* e feminin.",
+     "2": "Acordul e bun, dar culoarea stă după substantiv.",
+     "3": "*Un* e masculin, iar *robe* e feminin."
+    }
    },
    {
     "id": "f4d-6",
@@ -71853,7 +73064,10 @@ window.BANK = {
      "o salopetă"
     ],
     "a": 0,
-    "e": "În franceză e singular: un jean."
+    "e": "În franceză e singular: un jean.",
+    "g": {
+     "1": "În română spui „jeanși”, dar geaca e *un blouson* sau *une veste en jean*."
+    }
    }
   ],
   "unit": "franceza-7-u4"
@@ -71876,7 +73090,11 @@ window.BANK = {
      "nu există"
     ],
     "a": 0,
-    "e": "/z/."
+    "e": "*Les arbres*: *-s* de la sfârșit se leagă de vocală și se aude /z/.",
+    "g": {
+     "3": "Consoana finală e mută când cuvântul e singur. Aici urmează un sunet de vocală, deci se aude.",
+     "1": "/t/ apare la cuvinte în *-t* sau *-d*. Uită-te la ultima literă din primul cuvânt."
+    }
    },
    {
     "id": "f7g-m2",
@@ -71891,7 +73109,10 @@ window.BANK = {
      "/r/"
     ],
     "a": 0,
-    "e": "/n/."
+    "e": "*Un bon ami*: *-n* se leagă de vocală și se aude /n/.",
+    "g": {
+     "1": "/z/ apare la cuvinte în *-s, -x, -z*. *Bon* se termină în *-n*."
+    }
    },
    {
     "id": "f7g-m3",
@@ -71906,7 +73127,11 @@ window.BANK = {
      "/s/"
     ],
     "a": 0,
-    "e": "/t/."
+    "e": "*Mon petit ami*: *-t* se leagă de vocală și se aude /t/.",
+    "g": {
+     "1": "/z/ apare la cuvinte în *-s, -x, -z*. Uită-te la ultima literă a adjectivului.",
+     "3": "/s/ nu apare în legătură. Uită-te la ultima literă din *petit*."
+    }
    },
    {
     "id": "f7g-m4",
@@ -71915,7 +73140,8 @@ window.BANK = {
     "t": "tf",
     "q": "Se face legătura înaintea unui h aspirat.",
     "a": false,
-    "e": "Nu."
+    "e": "H aspirat oprește legătura: *les | hérissons*.",
+    "g": "H aspirat se poartă ca o consoană: oprește legătura."
    },
    {
     "id": "f7g-1",
@@ -71930,7 +73156,11 @@ window.BANK = {
      "nu există"
     ],
     "a": 0,
-    "e": "/z/."
+    "e": "*Deux enfants*: *-x* se aude /z/ în legătură.",
+    "g": {
+     "3": "Consoana finală e mută când cuvântul e singur. Aici urmează un sunet de vocală, deci se aude.",
+     "1": "/t/ apare la cuvinte în *-t* sau *-d*. Uită-te la ultima literă din primul cuvânt."
+    }
    },
    {
     "id": "f7g-2",
@@ -71945,7 +73175,11 @@ window.BANK = {
      "/s/"
     ],
     "a": 0,
-    "e": "/t/."
+    "e": "*Un grand homme*: *-d* se aude /t/ în legătură.",
+    "g": {
+     "1": "/z/ apare la cuvinte în *-s, -x, -z*. Uită-te la ultima literă a adjectivului.",
+     "2": "/n/ apare la cuvinte în *-n*. *Grand* se termină în *-d*, care în legătură se aude altfel."
+    }
    },
    {
     "id": "f7g-3",
@@ -71960,7 +73194,11 @@ window.BANK = {
      "nu există"
     ],
     "a": 0,
-    "e": "/z/."
+    "e": "*Ils habitent*: *h* e mut, deci *-s* se leagă de *a* și se aude /z/.",
+    "g": {
+     "3": "Consoana finală e mută când cuvântul e singur. Aici urmează un sunet de vocală, deci se aude.",
+     "1": "/t/ apare la cuvinte în *-t* sau *-d*. Uită-te la ultima literă din primul cuvânt."
+    }
    },
    {
     "id": "f7g-4",
@@ -71995,7 +73233,7 @@ window.BANK = {
     "t": "tf",
     "q": "Legătura apare între consoană finală și vocală.",
     "a": true,
-    "e": "Vocală."
+    "e": "Consoana finală, de obicei mută, se aude doar dacă urmează o vocală sau h mut."
    },
    {
     "id": "f7g-6",
@@ -72010,7 +73248,12 @@ window.BANK = {
      "un bon ami"
     ],
     "a": 0,
-    "e": "H aspirat."
+    "e": "H aspirat oprește legătura: *les | hérissons*.",
+    "g": {
+     "1": "Aici urmează o vocală, deci legătura se face. Caută un h aspirat.",
+     "3": "Aici urmează o vocală, deci legătura se face. Caută un h aspirat.",
+     "2": "*Habitent* are h mut, deci legătura se face. Caută un h aspirat."
+    }
    },
    {
     "id": "f7g-7",
@@ -72025,7 +73268,12 @@ window.BANK = {
      "les chiens"
     ],
     "a": 0,
-    "e": "Vocală."
+    "e": "*Les abricots*: urmează vocala *a*. Celelalte cuvinte încep cu o consoană.",
+    "g": {
+     "1": "Al doilea cuvânt începe cu o consoană, deci nu e legătură.",
+     "2": "Al doilea cuvânt începe cu o consoană, deci nu e legătură.",
+     "3": "Al doilea cuvânt începe cu o consoană, deci nu e legătură."
+    }
    },
    {
     "id": "f7g-8",
@@ -72034,7 +73282,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Les livres” are legătură cu /z/.",
     "a": false,
-    "e": "Consoană."
+    "e": "*Livres* începe cu o consoană, deci *-s* din *les* rămâne mut.",
+    "g": "Legătura cere o vocală după *les*. *Livres* începe cu *l*."
    }
   ],
   "unit": "franceza-7-u7"
@@ -72057,7 +73306,10 @@ window.BANK = {
      "a mânca"
     ],
     "a": 0,
-    "e": "S'enfuir = a fugi."
+    "e": "S'enfuir = a fugi.",
+    "g": {
+     "1": "A se apropia e *s'approcher*. *Fuir* înseamnă a fugi."
+    }
    },
    {
     "id": "f6i-m2",
@@ -72066,7 +73318,7 @@ window.BANK = {
     "t": "tf",
     "q": "Fetița își petrece tot mai mult timp în pădure.",
     "a": true,
-    "e": "Fascinată de vulpe."
+    "e": "E fascinată de vulpe și vrea să o revadă."
    },
    {
     "id": "f6i-m3",
@@ -72081,7 +73333,7 @@ window.BANK = {
      "la pluie"
     ],
     "a": 0,
-    "e": "Omul."
+    "e": "*L'homme* înseamnă aici omul, oamenii în general."
    },
    {
     "id": "f6i-m4",
@@ -72096,7 +73348,7 @@ window.BANK = {
      "Rien"
     ],
     "a": 0,
-    "e": "Informare și donații."
+    "e": "Informarea publicului și donațiile pentru proiecte."
    },
    {
     "id": "f6i-1",
@@ -72111,7 +73363,7 @@ window.BANK = {
      "o emisiune"
     ],
     "a": 0,
-    "e": "Film (2007)."
+    "e": "*Le Renard et l'Enfant* e un film din 2007."
    },
    {
     "id": "f6i-2",
@@ -72126,7 +73378,7 @@ window.BANK = {
      "Michel Ocelot"
     ],
     "a": 0,
-    "e": "Luc Jacquet."
+    "e": "Luc Jacquet a regizat filmul, în 2007."
    },
    {
     "id": "f6i-3",
@@ -72141,7 +73393,7 @@ window.BANK = {
      "a mânca"
     ],
     "a": 0,
-    "e": "A deveni mai puțin sălbatic."
+    "e": "*S'apprivoiser* = a se îmblânzi."
    },
    {
     "id": "f6i-4",
@@ -72150,7 +73402,8 @@ window.BANK = {
     "t": "tf",
     "q": "Prima întâlnire cu vulpea are loc vara.",
     "a": false,
-    "e": "Toamna."
+    "e": "Prima întâlnire are loc *en automne* = toamna.",
+    "g": "*L'automne* seamănă cu „toamna”. Vara e *l'été*."
    },
    {
     "id": "f6i-5",
@@ -72181,7 +73434,8 @@ window.BANK = {
     "t": "tf",
     "q": "Leul e clasificat „în pericol” (EN) de IUCN.",
     "a": false,
-    "e": "Leul: vulnerabil (VU); tigrul: în pericol (EN)."
+    "e": "Leul: vulnerabil (VU); tigrul: în pericol (EN).",
+    "g": "Tigrul e „în pericol” (EN). Leul e cu o treaptă mai jos, „vulnerabil” (VU)."
    },
    {
     "id": "f6i-7",
@@ -72196,7 +73450,7 @@ window.BANK = {
      "le hérisson"
     ],
     "a": 0,
-    "e": "Tigrul."
+    "e": "*Le tigre* = tigrul, animal amenințat."
    },
    {
     "id": "f6i-8",
@@ -72228,7 +73482,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mama e alergică la părul de pisică.",
     "a": true,
-    "e": "Chat."
+    "e": "În text: *je suis allergique aux poils de chat*.",
+    "g": "Caută *poils de chat* în text."
    },
    {
     "id": "f7h-m2",
@@ -72243,7 +73498,11 @@ window.BANK = {
      "un cheval"
     ],
     "a": 0,
-    "e": "Poisson."
+    "e": "Mama spune: *Peut-être un poisson.*",
+    "g": {
+     "1": "Mama refuză câinele: *Un chien salit la maison*, și încă o dată la sfârșit.",
+     "2": "Pisica e imposibilă: mama e alergică."
+    }
    },
    {
     "id": "f7h-m3",
@@ -72258,7 +73517,7 @@ window.BANK = {
      "o lună"
     ],
     "a": 0,
-    "e": "Semaine."
+    "e": "În text: *Pendant une semaine* = timp de o săptămână."
    },
    {
     "id": "f7h-m4",
@@ -72267,7 +73526,7 @@ window.BANK = {
     "t": "tf",
     "q": "Ferma e deschisă publicului sâmbăta.",
     "a": true,
-    "e": "Samedi."
+    "e": "Ferma primește publicul *le mercredi, le samedi et le dimanche*."
    },
    {
     "id": "f7h-1",
@@ -72282,7 +73541,7 @@ window.BANK = {
      "un vânzător"
     ],
     "a": 0,
-    "e": "Vétérinaire."
+    "e": "*Un vétérinaire* = un medic veterinar."
    },
    {
     "id": "f7h-2",
@@ -72297,7 +73556,7 @@ window.BANK = {
      "supărat"
     ],
     "a": 0,
-    "e": "Alergic."
+    "e": "*Allergique* = alergic."
    },
    {
     "id": "f7h-3",
@@ -72312,7 +73571,7 @@ window.BANK = {
      "un canard"
     ],
     "a": 0,
-    "e": "Chat."
+    "e": "Lou întreabă: *Alors un chat ?*"
    },
    {
     "id": "f7h-4",
@@ -72327,7 +73586,7 @@ window.BANK = {
      "vând produse"
     ],
     "a": 0,
-    "e": "Questions."
+    "e": "*Ils posent beaucoup de questions et aident à nourrir les animaux.*"
    },
    {
     "id": "f7h-5",
@@ -72336,7 +73595,7 @@ window.BANK = {
     "t": "tf",
     "q": "Elevii vizitează o fermă pedagogică.",
     "a": true,
-    "e": "Pédagogique."
+    "e": "*Une ferme pédagogique* = o fermă unde elevii vin să învețe."
    },
    {
     "id": "f7h-6",
@@ -72345,7 +73604,8 @@ window.BANK = {
     "t": "tf",
     "q": "Textul spune că elevii dorm la fermă.",
     "a": false,
-    "e": "On ne sait pas."
+    "e": "Textul nu spune unde dorm. La test, răspunsul e *on ne sait pas*.",
+    "g": "Pare firesc, pentru că stau o săptămână. Dar textul nu spune unde dorm."
    },
    {
     "id": "f7h-7",
@@ -72360,7 +73620,7 @@ window.BANK = {
      "toată ziua"
     ],
     "a": 0,
-    "e": "14–17."
+    "e": "În text: *de 14 h à 17 h*."
    },
    {
     "id": "f7h-8",
@@ -72369,7 +73629,7 @@ window.BANK = {
     "t": "tf",
     "q": "Tom vrea să devină vétérinaire.",
     "a": true,
-    "e": "Vétérinaire."
+    "e": "*Plus tard, il veut devenir vétérinaire.*"
    }
   ],
   "unit": "franceza-7-u7"
@@ -72386,7 +73646,8 @@ window.BANK = {
     "t": "tf",
     "q": "Inès merge la piață duminică.",
     "a": false,
-    "e": "Sâmbătă."
+    "e": "În text: *Le samedi matin*.",
+    "g": "În text e *samedi*. *Dimanche* e duminica."
    },
    {
     "id": "f1i-m2",
@@ -72401,7 +73662,7 @@ window.BANK = {
      "des fraises"
     ],
     "a": 0,
-    "e": "Fromage de chèvre."
+    "e": "Bunica cere *du fromage de chèvre* = brânză de capră."
    },
    {
     "id": "f1i-m3",
@@ -72410,7 +73671,8 @@ window.BANK = {
     "t": "tf",
     "q": "Magazinul fără casă are casieri.",
     "a": false,
-    "e": "Pas de caisse."
+    "e": "În text: *il n'y a pas de caisse*.",
+    "g": "Titlul o spune: *sans* înseamnă „fără”."
    },
    {
     "id": "f1i-m4",
@@ -72425,7 +73687,7 @@ window.BANK = {
      "nu plătește"
     ],
     "a": 0,
-    "e": "Automat."
+    "e": "*Le prix est payé automatiquement.*"
    },
    {
     "id": "f1i-1",
@@ -72440,7 +73702,10 @@ window.BANK = {
      "un preț"
     ],
     "a": 0,
-    "e": "Panier."
+    "e": "*Un panier* = un coș.",
+    "g": {
+     "1": "Casa de marcat e *la caisse*. *Un panier* îl ții în mână."
+    }
    },
    {
     "id": "f1i-2",
@@ -72455,7 +73720,7 @@ window.BANK = {
      "totul e gratis"
     ],
     "a": 0,
-    "e": "Frais."
+    "e": "*Tout est très frais* = totul e foarte proaspăt."
    },
    {
     "id": "f1i-3",
@@ -72464,7 +73729,7 @@ window.BANK = {
     "t": "tf",
     "q": "Bunica și Inès cumpără și morcovi.",
     "a": true,
-    "e": "Des carottes."
+    "e": "*Elles achètent des tomates, des carottes et un kilo de pommes.*"
    },
    {
     "id": "f1i-4",
@@ -72479,7 +73744,7 @@ window.BANK = {
      "un produs"
     ],
     "a": 0,
-    "e": "Capteur."
+    "e": "*Un capteur* = un senzor."
    },
    {
     "id": "f1i-5",
@@ -72488,7 +73753,7 @@ window.BANK = {
     "t": "tf",
     "q": "Camerele văd ce ia clientul.",
     "a": true,
-    "e": "Caméras."
+    "e": "*Des caméras et des capteurs voient ce qu'il prend.*"
    },
    {
     "id": "f1i-6",
@@ -72503,7 +73768,10 @@ window.BANK = {
      "vorbești cu vânzătorul"
     ],
     "a": 0,
-    "e": "Gagner du temps."
+    "e": "*Les clients aiment gagner du temps.*",
+    "g": {
+     "1": "Textul vorbește despre *temps*, nu despre preț."
+    }
    },
    {
     "id": "f1i-7",
@@ -72518,7 +73786,7 @@ window.BANK = {
      "nu are produse"
     ],
     "a": 0,
-    "e": "Contact."
+    "e": "*On perd le contact avec les vendeurs.*"
    },
    {
     "id": "f1i-8",
@@ -72527,7 +73795,7 @@ window.BANK = {
     "t": "tf",
     "q": "La „vrai ou faux” cauți fraza din text care dă dreptate.",
     "a": true,
-    "e": "Justifiez."
+    "e": "*Justifiez* = justificați: copiezi fraza care arată că ai dreptate."
    }
   ],
   "unit": "franceza-7-u1"
@@ -72550,7 +73818,7 @@ window.BANK = {
      "I. M. Pei"
     ],
     "a": 0,
-    "e": "Eiffel."
+    "e": "Mama spune: *C'est l'œuvre de l'ingénieur Gustave Eiffel et de son équipe.*"
    },
    {
     "id": "f8j-m2",
@@ -72559,7 +73827,7 @@ window.BANK = {
     "t": "tf",
     "q": "În textul A, mama și Clara urcă cu liftul.",
     "a": true,
-    "e": "Ascenseur."
+    "e": "*Elles prennent l'ascenseur.* = iau liftul."
    },
    {
     "id": "f8j-m3",
@@ -72574,7 +73842,11 @@ window.BANK = {
      "500 m"
     ],
     "a": 0,
-    "e": "330."
+    "e": "330 m din martie 2022, când s-a montat o antenă nouă.",
+    "g": {
+     "1": "324 m e cifra veche, din manual. Din 2022 turnul are o antenă nouă.",
+     "2": "Cam 300 m avea la început, în 1889. De atunci s-au adăugat antene."
+    }
    },
    {
     "id": "f8j-m4",
@@ -72583,7 +73855,7 @@ window.BANK = {
     "t": "tf",
     "q": "Turnul Eiffel se repictează la aproximativ 7 ani.",
     "a": true,
-    "e": "7 ani."
+    "e": "*Environ tous les sept ans, on la repeint.*"
    },
    {
     "id": "f8j-1",
@@ -72598,7 +73870,7 @@ window.BANK = {
      "un incendiu"
     ],
     "a": 0,
-    "e": "Radio."
+    "e": "*Elle servait à la radio, alors on l'a gardée.*"
    },
    {
     "id": "f8j-2",
@@ -72613,7 +73885,7 @@ window.BANK = {
      "de la Louvre"
     ],
     "a": 0,
-    "e": "Trocadéro."
+    "e": "*Elles descendent près des jardins du Trocadéro.*"
    },
    {
     "id": "f8j-3",
@@ -72622,7 +73894,7 @@ window.BANK = {
     "t": "tf",
     "q": "La început, mulți oameni îl găseau urât.",
     "a": true,
-    "e": "Laid."
+    "e": "*Au début, beaucoup de gens la trouvaient laide.*"
    },
    {
     "id": "f8j-4",
@@ -72637,7 +73909,7 @@ window.BANK = {
      "Quel dommage !"
     ],
     "a": 0,
-    "e": "Vue."
+    "e": "*Quelle vue magnifique !* = ce priveliște minunată!"
    },
    {
     "id": "f8j-5",
@@ -72652,7 +73924,10 @@ window.BANK = {
      "aproximativ 6000"
     ],
     "a": 0,
-    "e": "60 t."
+    "e": "*Il faut à peu près 60 tonnes de peinture.*",
+    "g": {
+     "1": "Turnul e uriaș: 6 tone nu ar ajunge. Caută cifra în textul B."
+    }
    },
    {
     "id": "f8j-6",
@@ -72661,7 +73936,7 @@ window.BANK = {
     "t": "tf",
     "q": "Turnul scânteiază 5 minute la începutul fiecărei ore.",
     "a": true,
-    "e": "Cinq minutes."
+    "e": "*Pendant cinq minutes au début de chaque heure*, seara."
    },
    {
     "id": "f8j-7",
@@ -72702,7 +73977,7 @@ window.BANK = {
      "un ghid"
     ],
     "a": 0,
-    "e": "Ascenseur."
+    "e": "*Un ascenseur* = un lift."
    }
   ],
   "unit": "franceza-7-u8"
@@ -72719,7 +73994,7 @@ window.BANK = {
     "t": "tf",
     "q": "Tim împlinește 12 ani.",
     "a": true,
-    "e": "Douze."
+    "e": "În text: *Tim fête aujourd'hui ses douze ans.*"
    },
    {
     "id": "f3h-m2",
@@ -72734,7 +74009,10 @@ window.BANK = {
      "24 décembre"
     ],
     "a": 0,
-    "e": "22."
+    "e": "În text: *Son anniversaire est le 22 décembre, trois jours avant Noël.*",
+    "g": {
+     "1": "25 e Crăciunul. Ziua lui Tim e *trois jours avant Noël*."
+    }
    },
    {
     "id": "f3h-m3",
@@ -72749,7 +74027,7 @@ window.BANK = {
      "Lyon"
     ],
     "a": 0,
-    "e": "Strasbourg."
+    "e": "În text: *la ville de Strasbourg, en Alsace*."
    },
    {
     "id": "f3h-m4",
@@ -72758,7 +74036,7 @@ window.BANK = {
     "t": "tf",
     "q": "În piață se vând jucării din lemn.",
     "a": true,
-    "e": "Jouets en bois."
+    "e": "*Des jouets en bois* = jucării din lemn."
    },
    {
     "id": "f3h-1",
@@ -72773,7 +74051,10 @@ window.BANK = {
      "obosit"
     ],
     "a": 0,
-    "e": "Déçu."
+    "e": "*Déçu* = dezamăgit.",
+    "g": {
+     "1": "Fericit e *content* sau *heureux*. Tim nu primește un cadou separat."
+    }
    },
    {
     "id": "f3h-2",
@@ -72784,11 +74065,11 @@ window.BANK = {
     "o": [
      "un vélo rouge",
      "un câine",
-     "o montre",
+     "une montre",
      "un livre"
     ],
     "a": 0,
-    "e": "Vélo."
+    "e": "*Il rêve d'un vélo rouge.* = visează la o bicicletă roșie."
    },
    {
     "id": "f3h-3",
@@ -72803,7 +74084,7 @@ window.BANK = {
      "un agenda"
     ],
     "a": 0,
-    "e": "Gâteau."
+    "e": "*Un gâteau avec douze bougies* = un tort cu 12 lumânări."
    },
    {
     "id": "f3h-4",
@@ -72818,7 +74099,7 @@ window.BANK = {
      "o sanie"
     ],
     "a": 0,
-    "e": "Chalet."
+    "e": "*Un chalet* = o căsuță de lemn."
    },
    {
     "id": "f3h-5",
@@ -72827,7 +74108,7 @@ window.BANK = {
     "t": "tf",
     "q": "Piața din text e în Alsacia.",
     "a": true,
-    "e": "Alsace."
+    "e": "Strasbourg e în Alsacia, în estul Franței."
    },
    {
     "id": "f3h-6",
@@ -72836,7 +74117,8 @@ window.BANK = {
     "t": "tf",
     "q": "Textul spune că Tim a primit bicicleta.",
     "a": false,
-    "e": "On ne sait pas."
+    "e": "Textul spune doar că visează la ea. La test, răspunsul e *on ne sait pas*.",
+    "g": "Titlul și visul lui te fac să crezi că da. Textul spune doar că visează."
    },
    {
     "id": "f3h-7",
@@ -72851,7 +74133,7 @@ window.BANK = {
      "haine de vară"
     ],
     "a": 0,
-    "e": "Pain d'épices."
+    "e": "*Du pain d'épices* = turtă dulce."
    },
    {
     "id": "f3h-8",
@@ -72860,7 +74142,8 @@ window.BANK = {
     "t": "tf",
     "q": "Turiștii vin doar în ianuarie.",
     "a": false,
-    "e": "Chaque décembre."
+    "e": "Piața e *chaque décembre*, deci turiștii vin iarna, înainte de Crăciun.",
+    "g": "Piața de Crăciun e înainte de Crăciun, *chaque décembre*."
    }
   ],
   "unit": "franceza-7-u3"
@@ -72882,7 +74165,11 @@ window.BANK = {
      "On ne sait pas"
     ],
     "a": 2,
-    "e": "On ne sait pas = nu se știe din text."
+    "e": "On ne sait pas = nu se știe din text.",
+    "g": {
+     "1": "*Faux* cere ca textul să spună altceva. Aici nu spune nimic.",
+     "0": "*Vrai* cere ca textul să o spună. Aici nu spune nimic."
+    }
    },
    {
     "id": "f4i-m2",
@@ -72891,7 +74178,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tatăl Marei cumpără trei sacouri.",
     "a": false,
-    "e": "Le probează (essaie), dar nu cumpără nimic."
+    "e": "Le probează (essaie), dar nu cumpără nimic.",
+    "g": "*Essayer* înseamnă a proba, nu a cumpăra."
    },
    {
     "id": "f4i-m3",
@@ -72921,7 +74209,11 @@ window.BANK = {
      "E corect."
     ],
     "a": 1,
-    "e": "Expresie pentru indiferență."
+    "e": "*Ça m'est égal* = Mi-e indiferent.",
+    "g": {
+     "0": "*Égal* te duce la „egal”, dar expresia arată nepăsare: „tot una mi-e”.",
+     "2": "*Égal* te duce la „egal”, dar expresia arată nepăsare: „tot una mi-e”."
+    }
    },
    {
     "id": "f4i-1",
@@ -72936,7 +74228,7 @@ window.BANK = {
      "zece"
     ],
     "a": 2,
-    "e": "Il a sept étages."
+    "e": "În text: *Il a sept étages.*"
    },
    {
     "id": "f4i-2",
@@ -72950,7 +74242,11 @@ window.BANK = {
      "On ne sait pas"
     ],
     "a": 1,
-    "e": "Faux: cumpără un tricou și o șapcă; textul spune ce cumpără."
+    "e": "Faux: cumpără un tricou și o șapcă; textul spune ce cumpără.",
+    "g": {
+     "0": "Citește ce cumpără Mara: un tricou și o șapcă. Sandalele nu apar.",
+     "2": "Textul spune exact ce cumpără, deci avem informația."
+    }
    },
    {
     "id": "f4i-3",
@@ -72964,7 +74260,11 @@ window.BANK = {
      "On ne sait pas"
     ],
     "a": 2,
-    "e": "Textul spune doar că găsește prețurile prea mari."
+    "e": "Textul spune doar că găsește prețurile prea mari.",
+    "g": {
+     "0": "Textul spune doar că prețurile i se par mari. Nu spune dacă îi place sau nu.",
+     "1": "Textul spune doar că prețurile i se par mari. Nu spune dacă îi place sau nu."
+    }
    },
    {
     "id": "f4i-4",
@@ -72995,7 +74295,8 @@ window.BANK = {
     "t": "tf",
     "q": "Inès adoră hainele foarte largi.",
     "a": false,
-    "e": "Je n'aime pas les vêtements trop larges."
+    "e": "Je n'aime pas les vêtements trop larges.",
+    "g": "*Trop* înseamnă „prea”, iar propoziția începe cu *Je n'aime pas*."
    },
    {
     "id": "f4i-6",
@@ -73010,7 +74311,10 @@ window.BANK = {
      "foarte scumpe"
     ],
     "a": 1,
-    "e": "D'occasion = folosite, second-hand."
+    "e": "D'occasion = folosite, second-hand.",
+    "g": {
+     "0": "Un prieten fals: *d'occasion* nu înseamnă „de ocazie”, ci folosit deja."
+    }
    },
    {
     "id": "f4i-7",
@@ -73025,7 +74329,11 @@ window.BANK = {
      "Cumpără din nou."
     ],
     "a": 1,
-    "e": "Ne … rien = nimic."
+    "e": "Ne … rien = nimic.",
+    "g": {
+     "0": "*Rien* e o negație. „Totul” ar fi *tout*.",
+     "2": "„Puțin” ar fi *peu*. *Rien* înseamnă nimic."
+    }
    },
    {
     "id": "f4i-8",
@@ -73034,7 +74342,8 @@ window.BANK = {
     "t": "tf",
     "q": "La „Qui…?”, răspunsul poate fi „les deux”.",
     "a": true,
-    "e": "Când ambii vorbitori spun același lucru."
+    "e": "Când ambii vorbitori spun același lucru.",
+    "g": "*Les deux* înseamnă amândoi. Se folosește când ambii spun același lucru."
    }
   ],
   "unit": "franceza-7-u4"
@@ -73057,7 +74366,11 @@ window.BANK = {
      "nu se spune"
     ],
     "a": 1,
-    "e": "Environ trente euros."
+    "e": "*Environ trente euros* = cam 30 de euro.",
+    "g": {
+     "0": "Ai un zero în plus. *Trente* înseamnă 30.",
+     "2": "Ai pierdut un zero. *Trente* înseamnă 30, *trois* înseamnă 3."
+    }
    },
    {
     "id": "f5i-m2",
@@ -73066,7 +74379,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gabriel ține planurile secrete.",
     "a": false,
-    "e": "Proiectul e open source: le partajează pe paxo.fr."
+    "e": "Proiectul e open source: le partajează pe paxo.fr.",
+    "g": "*Open source* înseamnă chiar contrariul: oricine poate vedea planurile."
    },
    {
     "id": "f5i-m3",
@@ -73075,7 +74389,8 @@ window.BANK = {
     "t": "tf",
     "q": "„C'est un téléphone de dernière génération.”",
     "a": false,
-    "e": "Ce n'est pas un smartphone moderne."
+    "e": "Ce n'est pas un smartphone moderne.",
+    "g": "Uită-te la jocuri: Snake și 2048. Textul spune *ce n'est pas un smartphone moderne*."
    },
    {
     "id": "f5i-m4",
@@ -73090,7 +74405,7 @@ window.BANK = {
      "Pour bien dormir, coupe ton téléphone !"
     ],
     "a": 1,
-    "e": "Sfatul 2."
+    "e": "Un pseudonim și un avatar te protejează pe rețele: e sfatul 2."
    },
    {
     "id": "f5i-m5",
@@ -73120,7 +74435,7 @@ window.BANK = {
      "Niciunul"
     ],
     "a": 1,
-    "e": "Snake et 2048."
+    "e": "Textul le numește: *Snake et 2048*."
    },
    {
     "id": "f5i-2",
@@ -73135,7 +74450,7 @@ window.BANK = {
      "ca să-l vândă scump"
     ],
     "a": 1,
-    "e": "Préserver la planète."
+    "e": "*Préserver la planète*: mai puține piese înseamnă mai puține deșeuri."
    },
    {
     "id": "f5i-3",
@@ -73144,7 +74459,7 @@ window.BANK = {
     "t": "tf",
     "q": "Paxo Phone are ecran tactil.",
     "a": true,
-    "e": "Un écran tactile."
+    "e": "*Un écran tactile* = un ecran pe care îl atingi."
    },
    {
     "id": "f5i-4",
@@ -73190,7 +74505,8 @@ window.BANK = {
     "t": "tf",
     "q": "Textul spune că legea nu pedepsește comportamentele rele de pe internet.",
     "a": false,
-    "e": "La loi punit aussi les mauvais comportements en ligne."
+    "e": "La loi punit aussi les mauvais comportements en ligne.",
+    "g": "*Punit* înseamnă „pedepsește”. Legea e valabilă și online."
    },
    {
     "id": "f5i-7",
@@ -73199,7 +74515,7 @@ window.BANK = {
     "t": "tf",
     "q": "La vrai/faux, dacă o singură cifră diferă de text, afirmația e falsă.",
     "a": true,
-    "e": "Compară exact."
+    "e": "Compară exact cifra din afirmație cu cea din text."
    },
    {
     "id": "f5i-8",
@@ -73214,7 +74530,10 @@ window.BANK = {
      "telefonul tău e scump"
     ],
     "a": 0,
-    "e": "Le sommeil = somnul."
+    "e": "Le sommeil = somnul.",
+    "g": {
+     "1": "Visul e *le rêve*. *Le sommeil* e odihna de noapte."
+    }
    }
   ],
   "unit": "franceza-7-u5"
@@ -73231,7 +74550,8 @@ window.BANK = {
     "t": "tf",
     "q": "Clara are cursuri între 8 h și 13 h.",
     "a": true,
-    "e": "8–13."
+    "e": "În text: *Elle a cours de 8 h à 13 h.*",
+    "g": "*De 8 h à 13 h* înseamnă de la 8 până la 13."
    },
    {
     "id": "f2i-m2",
@@ -73246,7 +74566,7 @@ window.BANK = {
      "fotbalul"
     ],
     "a": 0,
-    "e": "Natation."
+    "e": "În text: *Clara fait de la natation.*"
    },
    {
     "id": "f2i-m3",
@@ -73261,7 +74581,10 @@ window.BANK = {
      "a se odihni"
     ],
     "a": 0,
-    "e": "S'ennuyer."
+    "e": "*S'ennuyer* = a se plictisi.",
+    "g": {
+     "1": "A se distra e *s'amuser*. *S'ennuyer* e contrariul."
+    }
    },
    {
     "id": "f2i-m4",
@@ -73270,7 +74593,7 @@ window.BANK = {
     "t": "tf",
     "q": "Nina își face gesturile anonim.",
     "a": true,
-    "e": "Personne ne sait."
+    "e": "*Personne ne sait que c'est elle.* = nimeni nu știe că e ea."
    },
    {
     "id": "f2i-1",
@@ -73285,7 +74608,7 @@ window.BANK = {
      "o excursie"
     ],
     "a": 0,
-    "e": "Obișnuită."
+    "e": "*Une journée type* = o zi obișnuită."
    },
    {
     "id": "f2i-2",
@@ -73300,7 +74623,7 @@ window.BANK = {
      "la prânz"
     ],
     "a": 0,
-    "e": "După-amiază."
+    "e": "*Elle s'entraîne à la piscine de 14 h 30 à 18 h.*"
    },
    {
     "id": "f2i-3",
@@ -73315,7 +74638,7 @@ window.BANK = {
      "nimeni"
     ],
     "a": 0,
-    "e": "Ma famille."
+    "e": "*Ma famille croit en mon rêve.* = familia mea crede în visul meu."
    },
    {
     "id": "f2i-4",
@@ -73330,7 +74653,7 @@ window.BANK = {
      "un profesor"
     ],
     "a": 0,
-    "e": "Voisin."
+    "e": "*Un voisin* = un vecin."
    },
    {
     "id": "f2i-5",
@@ -73339,7 +74662,7 @@ window.BANK = {
     "t": "tf",
     "q": "Nina plantează flori la vecina ei.",
     "a": true,
-    "e": "Fleurs."
+    "e": "*Elle plante des fleurs chez sa voisine.*"
    },
    {
     "id": "f2i-6",
@@ -73354,7 +74677,7 @@ window.BANK = {
      "un desen"
     ],
     "a": 0,
-    "e": "Un mot gentil."
+    "e": "*Un mot gentil* = un mesaj drăguț, pus în fiecare cutie poștală."
    },
    {
     "id": "f2i-7",
@@ -73369,7 +74692,7 @@ window.BANK = {
      "vremea"
     ],
     "a": 0,
-    "e": "Quartier."
+    "e": "*Ces petits gestes changent l'ambiance du quartier.*"
    },
    {
     "id": "f2i-8",
@@ -73378,7 +74701,8 @@ window.BANK = {
     "t": "tf",
     "q": "Părinții Ninei au mult timp liber.",
     "a": false,
-    "e": "Travaillent beaucoup."
+    "e": "În text: *Ses parents travaillent beaucoup.*",
+    "g": "*Ils travaillent beaucoup*: de aceea Nina stă des singură."
    }
   ],
   "unit": "franceza-7-u2"
@@ -73401,7 +74725,12 @@ window.BANK = {
      "couchons"
     ],
     "a": 0,
-    "e": "Couche."
+    "e": "*Je me couche à 22 h.* Se coucher: *je me couche, tu te couches, il se couche*.",
+    "g": {
+     "1": "*Coucher* e infinitivul. După *je me* ai nevoie de forma conjugată.",
+     "2": "*Couches* se aude la fel, dar se scrie așa cu *tu*. Aici subiectul e *je*.",
+     "3": "*Couchons* merge cu *nous*. Aici subiectul e *je*."
+    }
    },
    {
     "id": "f2z-m2",
@@ -73416,7 +74745,11 @@ window.BANK = {
      "le petit déjeuner"
     ],
     "a": 0,
-    "e": "Goûter."
+    "e": "*Le goûter* = gustarea de după-amiază, cam la ora 16.",
+    "g": {
+     "1": "*Le dîner* e cina. Gustarea e mai devreme, după școală.",
+     "2": "*Le déjeuner* e prânzul. Gustarea e mai târziu, după școală."
+    }
    },
    {
     "id": "f2z-m3",
@@ -73431,7 +74764,12 @@ window.BANK = {
      "boit"
     ],
     "a": 0,
-    "e": "Buvons."
+    "e": "*Nous buvons de l'eau.* Boire: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*.",
+    "g": {
+     "1": "Tulpina *boi-* rămâne la *je, tu, il, ils*. La *nous* vocala se schimbă.",
+     "2": "*Bois* merge cu *je* și *tu*. Aici subiectul e *nous*.",
+     "3": "*Boit* merge cu *il*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f2z-m4",
@@ -73440,7 +74778,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Chaque” se scrie „chaques” la plural.",
     "a": false,
-    "e": "Nu."
+    "e": "*Chaque* nu are plural: *chaque jour, chaque semaine*.",
+    "g": "„Fiecare” ia lucrurile pe rând, câte unul. De aceea nu are plural."
    },
    {
     "id": "f2z-1",
@@ -73455,7 +74794,11 @@ window.BANK = {
      "nous levons"
     ],
     "a": 0,
-    "e": "Ne me lève pas."
+    "e": "*Je ne me lève pas tôt.* *Ne* + pronume + verb + *pas*.",
+    "g": {
+     "1": "Pronumele stă înaintea verbului, nu după el.",
+     "2": "*Se* merge cu *il, elle, ils, elles*. Aici subiectul e *je*."
+    }
    },
    {
     "id": "f2z-2",
@@ -73470,7 +74813,12 @@ window.BANK = {
      "toutes"
     ],
     "a": 0,
-    "e": "Toute."
+    "e": "*toute la journée*. Feminin singular: *toute*.",
+    "g": {
+     "1": "*Tout* e masculin. *La journée* e feminin.",
+     "2": "*La journée* e la singular, iar forma aleasă e la plural.",
+     "3": "*La journée* e la singular, iar forma aleasă e la plural."
+    }
    },
    {
     "id": "f2z-3",
@@ -73485,7 +74833,12 @@ window.BANK = {
      "bois"
     ],
     "a": 0,
-    "e": "Boivent."
+    "e": "*Ils boivent du jus.* Boire: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*.",
+    "g": {
+     "1": "*Boit* merge cu *il*. Aici subiectul e *ils*.",
+     "2": "*Buvez* merge cu *vous*. Aici subiectul e *ils*.",
+     "3": "*Bois* merge cu *je* și *tu*. Aici subiectul e *ils*."
+    }
    },
    {
     "id": "f2z-4",
@@ -73520,7 +74873,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pronumele reflexiv stă înaintea verbului.",
     "a": true,
-    "e": "Înainte."
+    "e": "*Je me lève, tu te laves*: pronumele e mereu între subiect și verb."
    },
    {
     "id": "f2z-6",
@@ -73535,7 +74888,10 @@ window.BANK = {
      "Je fais ma toilette."
     ],
     "a": 0,
-    "e": "Lever."
+    "e": "*Se lever* = a se da jos din pat; *sortir du lit* spune același lucru.",
+    "g": {
+     "1": "*Se coucher* înseamnă a se culca. *Sortir du lit* e dimineața."
+    }
    },
    {
     "id": "f2z-7",
@@ -73550,7 +74906,11 @@ window.BANK = {
      "toute été"
     ],
     "a": 0,
-    "e": "Chaque été."
+    "e": "*Tous les étés* = *chaque été*, la singular.",
+    "g": {
+     "1": "După *chaque* nu se pune *-s*: „fiecare” e la singular.",
+     "3": "*Un été* e masculin, iar *toute* e feminin."
+    }
    },
    {
     "id": "f2z-8",
@@ -73559,7 +74919,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Après” înseamnă „după”.",
     "a": true,
-    "e": "Après."
+    "e": "*Après l'école* = după școală."
    }
   ],
   "unit": "franceza-7-u2"
@@ -73582,7 +74942,12 @@ window.BANK = {
      "ont"
     ],
     "a": 0,
-    "e": "Ai."
+    "e": "*J'ai visité.* Avoir: *j'ai, tu as, il a, nous avons, vous avez, ils ont*.",
+    "g": {
+     "1": "*As* merge cu *tu*. Aici subiectul e *j'*.",
+     "2": "*A* merge cu *il*. Aici subiectul e *j'*.",
+     "3": "*Ont* merge cu *ils*. Aici subiectul e *j'*."
+    }
    },
    {
     "id": "f7z-m2",
@@ -73597,7 +74962,12 @@ window.BANK = {
      "boit"
     ],
     "a": 0,
-    "e": "Bu."
+    "e": "*Boire → bu*: *j'ai bu*. Participiu neregulat.",
+    "g": {
+     "1": "Forma aceasta pornește de la prezent. Participiul e scurt și neregulat.",
+     "3": "Forma aceasta pornește de la prezent. Participiul e scurt și neregulat.",
+     "2": "Acesta e infinitivul, a bea."
+    }
    },
    {
     "id": "f7z-m3",
@@ -73612,7 +74982,12 @@ window.BANK = {
      "disent"
     ],
     "a": 0,
-    "e": "Dites."
+    "e": "*Vous dites la vérité.* Dire: *je dis, tu dis, il dit, nous disons, vous dites, ils disent*.",
+    "g": {
+     "1": "Ai pus *-ez*, ca la verbele obișnuite. *Dire* e una dintre cele trei excepții la *vous*.",
+     "2": "*Disons* merge cu *nous*. Aici subiectul e *vous*.",
+     "3": "*Disent* merge cu *ils*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f7z-m4",
@@ -73621,7 +74996,7 @@ window.BANK = {
     "t": "tf",
     "q": "Participiul lui „voir” e „vu”.",
     "a": true,
-    "e": "Vu."
+    "e": "*Voir → vu*: *J'ai vu un film.*"
    },
    {
     "id": "f7z-1",
@@ -73636,7 +75011,11 @@ window.BANK = {
      "vois"
     ],
     "a": 0,
-    "e": "Vu."
+    "e": "*Nous avons vu un film.* *Avoir* + participiul *vu*.",
+    "g": {
+     "3": "*Vois* e prezentul. După *avoir* vine participiul.",
+     "2": "*Voir* nu e verb în *-er*, deci participiul nu se termină în *-é*."
+    }
    },
    {
     "id": "f7z-2",
@@ -73651,7 +75030,10 @@ window.BANK = {
      "un prunier"
     ],
     "a": 0,
-    "e": "Cerisier."
+    "e": "*Une cerise* → *un cerisier*: numele pomului se termină în *-ier*.",
+    "g": {
+     "1": "*Un pommier* face mere. Cireașa e *une cerise*."
+    }
    },
    {
     "id": "f7z-3",
@@ -73666,7 +75048,7 @@ window.BANK = {
      "le coq"
     ],
     "a": 0,
-    "e": "Vache."
+    "e": "*La vache donne du lait.* = vaca dă lapte."
    },
    {
     "id": "f7z-4",
@@ -73701,7 +75083,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Les arbres” are legătură cu /z/.",
     "a": true,
-    "e": "/z/."
+    "e": "*Les arbres*: *-s* se leagă de vocala următoare și se aude /z/."
    },
    {
     "id": "f7z-6",
@@ -73716,7 +75098,11 @@ window.BANK = {
      "avais voir"
     ],
     "a": 0,
-    "e": "Passé composé."
+    "e": "*Hier, j'ai vu un bon film.* Passé composé.",
+    "g": {
+     "1": "*Vois* e prezentul. *Hier* înseamnă ieri.",
+     "2": "Auxiliarul lui *voir* e *avoir*, nu *être*."
+    }
    },
    {
     "id": "f7z-7",
@@ -73731,7 +75117,12 @@ window.BANK = {
      "Je ai ne pas dansé."
     ],
     "a": 0,
-    "e": "N'ai pas."
+    "e": "*Je n'ai pas dansé.* *Ne … pas* încadrează auxiliarul, nu participiul.",
+    "g": {
+     "1": "În română „nu” stă înaintea lui „am dansat”. În franceză, *pas* vine după auxiliar.",
+     "2": "*Pas* stă imediat după auxiliar, nu după participiu.",
+     "3": "*Ne* stă înaintea auxiliarului și se scurtează înaintea vocalei."
+    }
    },
    {
     "id": "f7z-8",
@@ -73740,7 +75131,7 @@ window.BANK = {
     "t": "tf",
     "q": "Un „potager” e o grădină de legume.",
     "a": true,
-    "e": "Potager."
+    "e": "*Un potager* = grădina de legume; livada e *un verger*."
    }
   ],
   "unit": "franceza-7-u7"
@@ -73763,7 +75154,10 @@ window.BANK = {
      "e cald"
     ],
     "a": 0,
-    "e": "Il pleut."
+    "e": "*Il pleut* = plouă.",
+    "g": {
+     "1": "Ninge e *il neige*. *La pluie* înseamnă ploaia."
+    }
    },
    {
     "id": "f0g-m2",
@@ -73778,7 +75172,10 @@ window.BANK = {
      "e ceață"
     ],
     "a": 0,
-    "e": "Froid."
+    "e": "*Il fait froid* = e frig.",
+    "g": {
+     "1": "E cald e *il fait chaud*. *Froid* e contrariul."
+    }
    },
    {
     "id": "f0g-m3",
@@ -73793,7 +75190,10 @@ window.BANK = {
      "sudul"
     ],
     "a": 0,
-    "e": "Ouest."
+    "e": "*L'ouest* = vestul.",
+    "g": {
+     "1": "Estul e *l'est*. *L'ouest* e unde apune soarele."
+    }
    },
    {
     "id": "f0g-m4",
@@ -73802,7 +75202,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Les températures baissent” înseamnă că scade temperatura.",
     "a": true,
-    "e": "Baissent."
+    "e": "*Baisser* = a scădea; *monter* = a crește."
    },
    {
     "id": "f0g-1",
@@ -73817,7 +75217,12 @@ window.BANK = {
      "Il neigent."
     ],
     "a": 0,
-    "e": "Il neige."
+    "e": "*Il neige.* *Neiger* e verb: nu are nevoie de *faire*.",
+    "g": {
+     "1": "În română „ninge” e un singur verb. Și în franceză, fără *faire*.",
+     "2": "*Il y a* cere un substantiv: *il y a de la neige*.",
+     "3": "*-ent* merge cu *ils*. Subiectul e *il*."
+    }
    },
    {
     "id": "f0g-2",
@@ -73832,7 +75237,7 @@ window.BANK = {
      "e soare"
     ],
     "a": 0,
-    "e": "Nuages."
+    "e": "*Il y a des nuages* = sunt nori."
    },
    {
     "id": "f0g-3",
@@ -73867,7 +75272,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Il fait pleut” e corect.",
     "a": false,
-    "e": "Il pleut."
+    "e": "*Il pleut.* *Il fait* merge cu *beau, froid, chaud*.",
+    "g": "*Fait* e în plus: *pleut* e deja verbul."
    },
    {
     "id": "f0g-5",
@@ -73882,7 +75288,7 @@ window.BANK = {
      "gheața"
     ],
     "a": 0,
-    "e": "Brouillard."
+    "e": "*Le brouillard* = ceața."
    },
    {
     "id": "f0g-6",
@@ -73897,7 +75303,7 @@ window.BANK = {
      "Il neige."
     ],
     "a": 0,
-    "e": "Souffle."
+    "e": "*Le vent souffle fort.* = vântul bate tare."
    },
    {
     "id": "f0g-7",
@@ -73912,16 +75318,16 @@ window.BANK = {
      "o ploaie fină"
     ],
     "a": 0,
-    "e": "Orage."
+    "e": "*Un orage* = o furtună."
    },
    {
     "id": "f0g-8",
     "at": "final",
     "sec": "bulletin",
     "t": "tf",
-    "q": "Temperaturile pot monta sau baissent.",
+    "q": "Despre temperaturi spui „elles montent” sau „elles baissent”.",
     "a": true,
-    "e": "Monter / baisser."
+    "e": "*Les températures montent* = cresc; *elles baissent* = scad."
    }
   ],
   "unit": "franceza-7-u9"
@@ -73944,7 +75350,7 @@ window.BANK = {
      "un arbore"
     ],
     "a": 0,
-    "e": "Banchiza."
+    "e": "*La banquise* = gheața mării."
    },
    {
     "id": "f6d-m2",
@@ -73959,7 +75365,11 @@ window.BANK = {
      "la forêt"
     ],
     "a": 2,
-    "e": "Oceanul."
+    "e": "*L'océan* are apă sărată. *Le lac* și *la rivière* au, de obicei, apă dulce.",
+    "g": {
+     "0": "Lacurile și râurile au, de obicei, apă dulce.",
+     "1": "Lacurile și râurile au, de obicei, apă dulce."
+    }
    },
    {
     "id": "f6d-m3",
@@ -73974,7 +75384,10 @@ window.BANK = {
      "la fougère"
     ],
     "a": 2,
-    "e": "Stejarul."
+    "e": "*Le chêne* = stejarul, arborele care face ghinde.",
+    "g": {
+     "0": "Pinul face conuri. Ghindele cresc în alt arbore."
+    }
    },
    {
     "id": "f6d-m4",
@@ -73989,7 +75402,7 @@ window.BANK = {
      "în pădure"
     ],
     "a": 1,
-    "e": "Pe banchiză."
+    "e": "*L'ours polaire vit sur la banquise.*"
    },
    {
     "id": "f6d-1",
@@ -74004,7 +75417,10 @@ window.BANK = {
      "banchiza"
     ],
     "a": 0,
-    "e": "Râul."
+    "e": "*La rivière* = râul.",
+    "g": {
+     "1": "Marea e *la mer*. *La rivière* curge."
+    }
    },
    {
     "id": "f6d-2",
@@ -74045,7 +75461,12 @@ window.BANK = {
      "le bouleau"
     ],
     "a": 2,
-    "e": "Feriga e plantă."
+    "e": "*La fougère* = feriga. *Le chêne, le pin, le bouleau* sunt arbori.",
+    "g": {
+     "0": "Acesta e un arbore, cu trunchi. Caută planta fără trunchi.",
+     "1": "Acesta e un arbore, cu trunchi. Caută planta fără trunchi.",
+     "3": "Acesta e un arbore, cu trunchi. Caută planta fără trunchi."
+    }
    },
    {
     "id": "f6d-4",
@@ -74054,7 +75475,7 @@ window.BANK = {
     "t": "tf",
     "q": "Mesteacănul are scoarța albă.",
     "a": true,
-    "e": "Le bouleau."
+    "e": "*Le bouleau a l'écorce blanche.*"
    },
    {
     "id": "f6d-5",
@@ -74063,7 +75484,8 @@ window.BANK = {
     "t": "tf",
     "q": "Crocodilii trăiesc pe banchiză.",
     "a": false,
-    "e": "Nu: banchiza are gheață."
+    "e": "Banchiza e gheață. Crocodilii trăiesc în apele calde.",
+    "g": "Gândește-te la temperatură: banchiza e gheață, iar crocodilii au nevoie de căldură."
    },
    {
     "id": "f6d-6",
@@ -74078,7 +75500,7 @@ window.BANK = {
      "la forêt"
     ],
     "a": 0,
-    "e": "Savana."
+    "e": "*Le lion vit dans la savane.*"
    },
    {
     "id": "f6d-7",
@@ -74093,7 +75515,7 @@ window.BANK = {
      "la baleine"
     ],
     "a": 2,
-    "e": "Vulpea."
+    "e": "*Le renard* = vulpea, animal de pădure."
    },
    {
     "id": "f6d-8",
@@ -74108,7 +75530,7 @@ window.BANK = {
      "o rădăcină"
     ],
     "a": 0,
-    "e": "Ramura."
+    "e": "*Une branche* = o ramură."
    }
   ],
   "unit": "franceza-7-u6"
@@ -74131,7 +75553,12 @@ window.BANK = {
      "Ces"
     ],
     "a": 0,
-    "e": "Cet."
+    "e": "*Cet arbre*. Masculin care începe cu vocală: *cet*.",
+    "g": {
+     "1": "Genul e bun, dar *arbre* începe cu vocală. Masculinul are atunci o formă specială.",
+     "2": "Se aude la fel, dar e forma de feminin. *Arbre* e masculin.",
+     "3": "*Ces* e plural. Aici e un singur copac."
+    }
    },
    {
     "id": "f0z-m2",
@@ -74146,7 +75573,12 @@ window.BANK = {
      "vais"
     ],
     "a": 0,
-    "e": "Allons."
+    "e": "*Nous allons à la plage.* Aller: *je vais, tu vas, il va, nous allons, vous allez, ils vont*.",
+    "g": {
+     "1": "*Allez* merge cu *vous*. Aici subiectul e *nous*.",
+     "2": "*Vont* merge cu *ils*. Aici subiectul e *nous*.",
+     "3": "*Vais* merge cu *je*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f0z-m3",
@@ -74161,7 +75593,12 @@ window.BANK = {
      "choisissent"
     ],
     "a": 0,
-    "e": "Choisit."
+    "e": "*Elle choisit un croissant.* Choisir: *je choisis, tu choisis, il choisit, nous choisissons, vous choisissez, ils choisissent*.",
+    "g": {
+     "1": "*Choisis* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *elle*.",
+     "2": "*Choisissons* merge cu *nous*. Aici subiectul e *elle*.",
+     "3": "*Choisissent* merge cu *ils*. Aici subiectul e *elle*."
+    }
    },
    {
     "id": "f0z-m4",
@@ -74170,7 +75607,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Je viens” e forma corectă la „je”.",
     "a": true,
-    "e": "Viens."
+    "e": "*Je viens, tu viens, il vient*."
    },
    {
     "id": "f0z-1",
@@ -74185,7 +75622,11 @@ window.BANK = {
      "Je vais 13 ans."
     ],
     "a": 0,
-    "e": "Avoir."
+    "e": "*J'ai 13 ans.* În franceză, ca în română, vârsta o „ai”: *avoir*.",
+    "g": {
+     "1": "Poate te-ai gândit la engleză, *I am 13*. În franceză vârsta o „ai”, ca în română.",
+     "2": "*Faire* nu se folosește la vârstă. Gândește-te la română: „am 13 ani”."
+    }
    },
    {
     "id": "f0z-2",
@@ -74200,7 +75641,12 @@ window.BANK = {
      "à l'"
     ],
     "a": 0,
-    "e": "Aux."
+    "e": "*J'ai mal aux dents.* *À + les dents → aux dents*.",
+    "g": {
+     "1": "*Au* e pentru singular. *Les dents* e plural.",
+     "2": "*À la* e pentru singular. *Les dents* e plural.",
+     "3": "*À l'* e pentru singular, înaintea unei vocale. *Les dents* e plural."
+    }
    },
    {
     "id": "f0z-3",
@@ -74215,7 +75661,11 @@ window.BANK = {
      "neigent"
     ],
     "a": 0,
-    "e": "Il neige."
+    "e": "*Il neige*. Un singur verb, fără *faire*.",
+    "g": {
+     "1": "„Ninge” e un singur verb, fără *faire*.",
+     "3": "*-ent* merge cu *ils*. Subiectul e *il*."
+    }
    },
    {
     "id": "f0z-4",
@@ -74250,7 +75700,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ma amie” e corect.",
     "a": false,
-    "e": "Mon amie."
+    "e": "*Amie* începe cu vocală, deci *mon amie*, deși e feminin.",
+    "g": "„Mea” te duce la *ma*, dar *ma* nu poate sta înaintea unei vocale."
    },
    {
     "id": "f0z-6",
@@ -74265,7 +75716,12 @@ window.BANK = {
      "font"
     ],
     "a": 0,
-    "e": "Faites."
+    "e": "*Vous faites du sport.* Faire: *je fais, tu fais, il fait, nous faisons, vous faites, ils font*.",
+    "g": {
+     "1": "Ai pus *-ez*, ca la verbele obișnuite. *Faire* e una dintre cele trei excepții la *vous*.",
+     "2": "*Faisons* merge cu *nous*. Aici subiectul e *vous*.",
+     "3": "*Font* merge cu *ils*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f0z-7",
@@ -74280,7 +75736,12 @@ window.BANK = {
      "a"
     ],
     "a": 0,
-    "e": "Ont."
+    "e": "*Tes amis ont un beau jardin.* Avoir: *j'ai, tu as, il a, nous avons, vous avez, ils ont*.",
+    "g": {
+     "1": "*Sont* vine de la *être*, „sunt”. Aici e „au”.",
+     "2": "*Vont* vine de la *aller*, „merg”. Aici e „au”.",
+     "3": "*A* merge cu *il*. *Tes amis* înseamnă *ils*."
+    }
    },
    {
     "id": "f0z-8",
@@ -74289,7 +75750,7 @@ window.BANK = {
     "t": "tf",
     "q": "Femininul lui „gentil” e „gentille”.",
     "a": true,
-    "e": "Gentille."
+    "e": "*Gentil → gentille*: *l* se dublează."
    }
   ],
   "unit": "franceza-7-u9"
@@ -74312,7 +75773,7 @@ window.BANK = {
      "midi"
     ],
     "a": 0,
-    "e": "Matin."
+    "e": "*Le matin* = dimineața."
    },
    {
     "id": "f2b-m2",
@@ -74327,7 +75788,10 @@ window.BANK = {
      "le soir"
     ],
     "a": 0,
-    "e": "Minuit."
+    "e": "*Minuit* = ora 0; *midi* = ora 12.",
+    "g": {
+     "1": "*Midi* e la mijlocul zilei. Miezul nopții conține *nuit*."
+    }
    },
    {
     "id": "f2b-m3",
@@ -74342,7 +75806,11 @@ window.BANK = {
      "dans"
     ],
     "a": 0,
-    "e": "Vers."
+    "e": "*Je dîne vers 19 heures.* *Vers* = în jur de.",
+    "g": {
+     "1": "*Vers* înseamnă „în jur de”, *avant* înseamnă „înainte de”.",
+     "2": "*Après* înseamnă „după”."
+    }
    },
    {
     "id": "f2b-m4",
@@ -74351,7 +75819,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Après” înseamnă „înainte de”.",
     "a": false,
-    "e": "După."
+    "e": "*Après* = după. „Înainte de” e *avant*.",
+    "g": "Ai schimbat perechea: *avant* e înainte."
    },
    {
     "id": "f2b-1",
@@ -74366,7 +75835,11 @@ window.BANK = {
      "dans midi"
     ],
     "a": 0,
-    "e": "À midi."
+    "e": "*à midi* = la prânz.",
+    "g": {
+     "1": "*Midi* nu primește articol aici: *à* stă singur.",
+     "2": "*Le midi* înseamnă „la prânz, de obicei”. Pentru ora 12 folosești o prepoziție."
+    }
    },
    {
     "id": "f2b-2",
@@ -74381,7 +75854,7 @@ window.BANK = {
      "minuit"
     ],
     "a": 0,
-    "e": "Soir."
+    "e": "*Le soir* = seara."
    },
    {
     "id": "f2b-3",
@@ -74396,7 +75869,7 @@ window.BANK = {
      "seara"
     ],
     "a": 0,
-    "e": "Après-midi."
+    "e": "*L'après-midi* = după-amiaza."
    },
    {
     "id": "f2b-4",
@@ -74431,7 +75904,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ce matin” înseamnă „în fiecare dimineață”.",
     "a": false,
-    "e": "Azi-dimineață."
+    "e": "*Ce matin* = în dimineața asta. „În fiecare dimineață” e *tous les matins*.",
+    "g": "*Ce* înseamnă „acest”. „În fiecare” ar fi *tous les*."
    },
    {
     "id": "f2b-6",
@@ -74446,7 +75920,11 @@ window.BANK = {
      "dans"
     ],
     "a": 0,
-    "e": "Avant."
+    "e": "*Je me couche avant minuit.* *Avant* = înainte de.",
+    "g": {
+     "2": "*Vers* înseamnă „în jur de”, *avant* înseamnă „înainte de”.",
+     "1": "*Après* înseamnă „după”."
+    }
    },
    {
     "id": "f2b-7",
@@ -74461,7 +75939,10 @@ window.BANK = {
      "fără ore"
     ],
     "a": 0,
-    "e": "Après."
+    "e": "*Après les cours* = după ore.",
+    "g": {
+     "1": "„Înainte de” e *avant*. *Après* e contrariul."
+    }
    },
    {
     "id": "f2b-8",
@@ -74470,7 +75951,7 @@ window.BANK = {
     "t": "tf",
     "q": "Spui „à minuit”.",
     "a": true,
-    "e": "À minuit."
+    "e": "*À midi, à minuit*: fără articol."
    }
   ],
   "unit": "franceza-7-u2"
@@ -74493,7 +75974,12 @@ window.BANK = {
      "aime"
     ],
     "a": 0,
-    "e": "Servir à + infinitiv."
+    "e": "*Elle sert à trouver le sens des mots.* Servir à + infinitiv.",
+    "g": {
+     "1": "*Permettre* cere *de*: *elle permet de trouver*. Aici urmează *à*.",
+     "2": "*Il faut* nu are niciodată subiectul *elle*.",
+     "3": "*Aimer* e urmat direct de verb, iar o aplicație nu „iubește”."
+    }
    },
    {
     "id": "f5k-m2",
@@ -74508,7 +75994,11 @@ window.BANK = {
      "pe hârtie"
     ],
     "a": 1,
-    "e": "Offline."
+    "e": "*Hors ligne* = fără internet.",
+    "g": {
+     "0": "Online e *en ligne*. *Hors* înseamnă „în afara”.",
+     "2": "„Ora” e *l'heure*. *La ligne* e linia, conexiunea."
+    }
    },
    {
     "id": "f5k-m3",
@@ -74517,7 +76007,8 @@ window.BANK = {
     "t": "tf",
     "q": "Clipul din proiect trebuie să dureze cel puțin 10 minute.",
     "a": false,
-    "e": "Une à deux minutes, c'est suffisant."
+    "e": "Une à deux minutes, c'est suffisant.",
+    "g": "*Une à deux minutes, c'est suffisant.* Un clip scurt se urmărește până la capăt."
    },
    {
     "id": "f5k-m4",
@@ -74532,7 +76023,12 @@ window.BANK = {
      "créé"
     ],
     "a": 1,
-    "e": "Il faut + infinitiv direct."
+    "e": "*Pour l'utiliser, il faut créer un compte.* Il faut + infinitiv direct.",
+    "g": {
+     "0": "În română spui „trebuie să creezi”, cu „să”. După *il faut* nu se pune nimic.",
+     "2": "În română spui „trebuie să creezi”, cu „să”. După *il faut* nu se pune nimic.",
+     "3": "*Créé* e participiul. După *il faut* vine infinitivul."
+    }
    },
    {
     "id": "f5k-m5",
@@ -74547,7 +76043,7 @@ window.BANK = {
      "Paris"
     ],
     "a": 1,
-    "e": "La București."
+    "e": "UiPath a pornit în 2005, la București."
    },
    {
     "id": "f5k-1",
@@ -74562,7 +76058,12 @@ window.BANK = {
      "pour"
     ],
     "a": 1,
-    "e": "Permettre de, d' înainte de vocală."
+    "e": "*Elle permet d'écouter de la musique.* Permettre de, d' înainte de vocală.",
+    "g": {
+     "0": "*À* merge cu *servir*. *Permettre* cere altă prepoziție.",
+     "2": "Prepoziția e bună, dar *écouter* începe cu vocală.",
+     "3": "În română spui „permite să asculți”. *Permettre* nu se leagă cu *pour*."
+    }
    },
    {
     "id": "f5k-2",
@@ -74577,7 +76078,7 @@ window.BANK = {
      "Ce qui j'aime…"
     ],
     "a": 0,
-    "e": "Ce que j'aime, c'est que…"
+    "e": "*Ce que j'aime, c'est que …* = ce îmi place e că …"
    },
    {
     "id": "f5k-3",
@@ -74638,7 +76139,10 @@ window.BANK = {
      "a descărca"
     ],
     "a": 1,
-    "e": "S'inscrire sur un site."
+    "e": "*S'inscrire* = a se înscrie.",
+    "g": {
+     "0": "A scrie e *écrire*. *S'inscrire* seamănă cu „a se înscrie”."
+    }
    },
    {
     "id": "f5k-7",
@@ -74647,7 +76151,8 @@ window.BANK = {
     "t": "tf",
     "q": "E o idee bună să spui în clip adresa și numărul tău de telefon.",
     "a": false,
-    "e": "Datele personale nu se arată."
+    "e": "Datele personale nu se arată.",
+    "g": "Clipul poate ajunge la oricine. Adresa și numărul de telefon rămân private."
    },
    {
     "id": "f5k-8",
@@ -74685,7 +76190,12 @@ window.BANK = {
      "soixante et un"
     ],
     "a": 0,
-    "e": "60+10."
+    "e": "*Soixante-dix* = 60 + 10.",
+    "g": {
+     "1": "Așa se spune în Belgia și în Elveția. În Franța, 70 se socotește ca 60 + 10.",
+     "3": "*Soixante et un* e 61. Lipsesc nouă.",
+     "2": "*Quatre-vingts* e 4 × 20, adică 80."
+    }
    },
    {
     "id": "f3e-m2",
@@ -74700,7 +76210,12 @@ window.BANK = {
      "soixante-dix"
     ],
     "a": 0,
-    "e": "4×20."
+    "e": "*Quatre-vingts* = 4 × 20, cu *-s* la sfârșit.",
+    "g": {
+     "1": "Așa se spune în unele părți din Elveția. În Franța, 80 se socotește ca 4 × 20.",
+     "2": "E o formă regională, aproape ieșită din uz. În Franța, 80 se socotește ca 4 × 20.",
+     "3": "*Soixante-dix* e 60 + 10. Mai lipsesc zece."
+    }
    },
    {
     "id": "f3e-m3",
@@ -74715,7 +76230,11 @@ window.BANK = {
      "95"
     ],
     "a": 0,
-    "e": "60+15."
+    "e": "*Soixante-quinze* = 75.",
+    "g": {
+     "1": "65 e *soixante-cinq*. *Quinze* înseamnă 15, deci aduni mai mult.",
+     "2": "85 e *quatre-vingt-cinq*. *Soixante* înseamnă 60."
+    }
    },
    {
     "id": "f3e-m4",
@@ -74724,7 +76243,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Quatre-vingt-trois” se scrie fără -s la „vingt”.",
     "a": true,
-    "e": "Fără s."
+    "e": "*Vingt* are *-s* doar la 80 fix: *quatre-vingts*, dar *quatre-vingt-trois*.",
+    "g": "La 80 fix există un *-s*: *quatre-vingts*. Când mai urmează un număr, el dispare."
    },
    {
     "id": "f3e-1",
@@ -74739,7 +76259,11 @@ window.BANK = {
      "cent"
     ],
     "a": 0,
-    "e": "4×20+10."
+    "e": "*Quatre-vingt-dix* = 4 × 20 + 10.",
+    "g": {
+     "1": "*Soixante-dix* e 70. Pornește de la 80 și adună 10.",
+     "2": "Așa se spune în Belgia și în Elveția. În Franța, 90 se socotește ca 80 + 10."
+    }
    },
    {
     "id": "f3e-2",
@@ -74754,7 +76278,12 @@ window.BANK = {
      "soixante et dix"
     ],
     "a": 0,
-    "e": "Et onze."
+    "e": "*Soixante et onze* = 60 și 11.",
+    "g": {
+     "1": "Lipsește *et*. Apare la 21, 31, 41, 51, 61 și 71.",
+     "2": "*Septante* se spune în Belgia și în Elveția. În Franța, 71 e 60 + 11.",
+     "3": "*Soixante et dix* ar fi 70, iar acolo *et* nu apare."
+    }
    },
    {
     "id": "f3e-3",
@@ -74769,7 +76298,12 @@ window.BANK = {
      "huitante et un"
     ],
     "a": 0,
-    "e": "Fără et."
+    "e": "*Quatre-vingt-un*: fără *et* și fără *-s* la *vingt*.",
+    "g": {
+     "1": "*Et* apare la 21, 31 … 71, dar nu și la 81.",
+     "2": "*Vingt* are *-s* doar la 80 fix. Dacă mai urmează un număr, *-s* dispare.",
+     "3": "*Huitante* se spune în unele părți din Elveția, nu în Franța."
+    }
    },
    {
     "id": "f3e-4",
@@ -74804,7 +76338,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Franța se spune „huitante” pentru 80.",
     "a": false,
-    "e": "Quatre-vingts."
+    "e": "În Franța se spune *quatre-vingts*. *Huitante* se aude în unele părți din Elveția.",
+    "g": "*Huitante* există, dar în Elveția. În Franța, 80 e de patru ori douăzeci."
    },
    {
     "id": "f3e-6",
@@ -74819,7 +76354,12 @@ window.BANK = {
      "cent moins un"
     ],
     "a": 0,
-    "e": "99."
+    "e": "*Quatre-vingt-dix-neuf* = 80 + 19.",
+    "g": {
+     "1": "*Soixante-dix-neuf* e 60 + 19, adică 79.",
+     "2": "*Quatre-vingt-neuf* e 80 + 9, adică 89.",
+     "3": "Socoteala e bună, dar numărul nu se spune așa."
+    }
    },
    {
     "id": "f3e-7",
@@ -74834,7 +76374,12 @@ window.BANK = {
      "97"
     ],
     "a": 0,
-    "e": "60+17."
+    "e": "*Soixante-dix-sept* = 77.",
+    "g": {
+     "1": "67 e *soixante-sept*. Aici mai este și *dix*.",
+     "2": "87 e *quatre-vingt-sept*. Aici începe cu 60.",
+     "3": "97 e *quatre-vingt-dix-sept*. Aici începe cu 60."
+    }
    },
    {
     "id": "f3e-8",
@@ -74843,7 +76388,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Cent” înseamnă 100.",
     "a": true,
-    "e": "Cent."
+    "e": "*Cent* = 100: *cent euros*."
    }
   ],
   "unit": "franceza-7-u3"
@@ -74866,7 +76411,12 @@ window.BANK = {
      "Non, je ne vois pas."
     ],
     "a": 0,
-    "e": "Quelqu'un → personne."
+    "e": "Quelqu'un → personne.",
+    "g": {
+     "1": "*Rien* înseamnă „nimic”, pentru lucruri. *Quelqu'un* e o persoană.",
+     "2": "*Rien* înseamnă „nimic”, pentru lucruri. *Quelqu'un* e o persoană.",
+     "3": "Aceasta spune doar „nu văd”. Întrebarea cere „pe nimeni”."
+    }
    },
    {
     "id": "f6z-m2",
@@ -74903,14 +76453,19 @@ window.BANK = {
      "le bouleau"
     ],
     "a": 2,
-    "e": "Lacul nu e arbore."
+    "e": "*Le lac* = lacul. *Le chêne, le pin, le bouleau* sunt arbori.",
+    "g": {
+     "0": "Acesta e un arbore, ca alte două cuvinte. Caută apa.",
+     "1": "Acesta e un arbore, ca alte două cuvinte. Caută apa.",
+     "3": "Acesta e un arbore, ca alte două cuvinte. Caută apa."
+    }
    },
    {
     "id": "f6z-m4",
     "at": "test",
     "sec": "test",
     "t": "mcq",
-    "q": "Întrebarea la „Je compte sur mes amis.”",
+    "q": "Întrebarea la „Je compte sur mon dictionnaire.”",
     "o": [
      "Sur quoi comptes-tu ?",
      "À quoi comptes-tu ?",
@@ -74918,7 +76473,12 @@ window.BANK = {
      "Avec quoi comptes-tu ?"
     ],
     "a": 0,
-    "e": "Compter sur."
+    "e": "*Compter sur* quelque chose → *Sur quoi comptes-tu ?*",
+    "g": {
+     "1": "Prepoziția din întrebare e aceeași ca în propoziție. Uită-te după *compte*.",
+     "2": "Prepoziția din întrebare e aceeași ca în propoziție. Uită-te după *compte*.",
+     "3": "Prepoziția din întrebare e aceeași ca în propoziție. Uită-te după *compte*."
+    }
    },
    {
     "id": "f6z-1",
@@ -74933,7 +76493,12 @@ window.BANK = {
      "Les"
     ],
     "a": 0,
-    "e": "L'horloge."
+    "e": "*L'horloge*. H mut: articolul se scurtează.",
+    "g": {
+     "1": "*Horloge* e feminin și începe cu h mut.",
+     "2": "Genul e bun, dar *h* e mut, deci articolul se scurtează.",
+     "3": "*Les* e plural. *Horloge* e la singular."
+    }
    },
    {
     "id": "f6z-2",
@@ -74948,7 +76513,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "Rien d'intéressant."
+    "e": "*Je ne trouve rien d'intéressant.*",
+    "g": {
+     "1": "Prepoziția e bună, dar *intéressant* începe cu vocală.",
+     "2": "Forma aceasta conține un articol. După *rien* urmează doar prepoziția.",
+     "3": "Forma aceasta conține un articol. După *rien* urmează doar prepoziția."
+    }
    },
    {
     "id": "f6z-3",
@@ -74963,7 +76533,12 @@ window.BANK = {
      "sait"
     ],
     "a": 0,
-    "e": "Nous savons."
+    "e": "*Nous savons que vous avez besoin d'aide.* Savoir: *je sais, tu sais, il sait, nous savons, vous savez, ils savent*.",
+    "g": {
+     "1": "*Savez* merge cu *vous*. Aici subiectul e *nous*.",
+     "2": "*Savent* merge cu *ils*. Aici subiectul e *nous*.",
+     "3": "*Sait* merge cu *il*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f6z-4",
@@ -74978,7 +76553,10 @@ window.BANK = {
      "persoana"
     ],
     "a": 0,
-    "e": "De când."
+    "e": "*Depuis quand* = de când. Răspuns: *Depuis un an.*",
+    "g": {
+     "2": "Motivul se cere cu *Pourquoi*. *Quand* înseamnă „când”."
+    }
    },
    {
     "id": "f6z-5",
@@ -74993,7 +76571,7 @@ window.BANK = {
      "le loup"
     ],
     "a": 0,
-    "e": "La girafe."
+    "e": "*La girafe est l'animal le plus haut.*"
    },
    {
     "id": "f6z-6",
@@ -75002,7 +76580,7 @@ window.BANK = {
     "t": "tf",
     "q": "Între 80 și 89 de puncte, manualul spune „Assez bien !”.",
     "a": true,
-    "e": "Destul de bine."
+    "e": "*Assez bien* = destul de bine."
    },
    {
     "id": "f6z-7",
@@ -75011,7 +76589,7 @@ window.BANK = {
     "t": "tf",
     "q": "Jonathan e cel mai bătrân animal acvatic.",
     "a": false,
-    "e": "Animal terestru."
+    "e": "Jonathan e o țestoasă de uscat, deci un animal terestru."
    },
    {
     "id": "f6z-8",
@@ -75026,7 +76604,7 @@ window.BANK = {
      "31 decembrie"
     ],
     "a": 0,
-    "e": "4 octombrie."
+    "e": "*Le 4 octobre*, ziua Sfântului Francisc din Assisi."
    }
   ],
   "unit": "franceza-7-u6"
@@ -75049,7 +76627,11 @@ window.BANK = {
      "la"
     ],
     "a": 0,
-    "e": "De."
+    "e": "*Une tranche de jambon.* După o cantitate vine doar *de*, fără articol.",
+    "g": {
+     "1": "*Du* e partitiv. După o cantitate precisă, articolul dispare.",
+     "2": "*Des* conține un articol. După o cantitate precisă rămâne doar prepoziția."
+    }
    },
    {
     "id": "f1z-m2",
@@ -75064,7 +76646,10 @@ window.BANK = {
      "la poissonnerie"
     ],
     "a": 0,
-    "e": "Boulangerie."
+    "e": "*La boulangerie* = brutăria: *du pain, des croissants*.",
+    "g": {
+     "1": "*La boucherie* vinde carne. Începe la fel, dar e alt magazin."
+    }
    },
    {
     "id": "f1z-m3",
@@ -75079,7 +76664,12 @@ window.BANK = {
      "doit"
     ],
     "a": 0,
-    "e": "Devez."
+    "e": "*Vous devez payer.* Devoir: *je dois, tu dois, il doit, nous devons, vous devez, ils doivent*.",
+    "g": {
+     "1": "*Devons* merge cu *nous*. Aici subiectul e *vous*.",
+     "2": "*Doivent* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*Doit* merge cu *il*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f1z-m4",
@@ -75088,7 +76678,8 @@ window.BANK = {
     "t": "tf",
     "q": "După negație, partitivul devine „de”.",
     "a": true,
-    "e": "De."
+    "e": "*Je mange du pain → Je ne mange pas de pain.*",
+    "g": "Compară: *je mange du pain*, *je ne mange pas de pain*."
    },
    {
     "id": "f1z-1",
@@ -75103,7 +76694,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "De."
+    "e": "*Je ne mange pas de viande.* După *ne … pas*, partitivul devine *de*.",
+    "g": {
+     "1": "*De la viande* e bun la afirmativ. După *ne … pas*, partitivul se scurtează.",
+     "2": "*Du* e pentru masculin afirmativ. Aici propoziția e negativă.",
+     "3": "*Des* e pentru plural afirmativ. Aici propoziția e negativă."
+    }
    },
    {
     "id": "f1z-2",
@@ -75118,7 +76714,11 @@ window.BANK = {
      "peu de"
     ],
     "a": 0,
-    "e": "Trop."
+    "e": "*Il mange trop.* Lângă un verb nu se pune *de*.",
+    "g": {
+     "1": "*De* cere un substantiv după el. Aici propoziția se termină.",
+     "3": "*De* cere un substantiv după el. Aici propoziția se termină."
+    }
    },
    {
     "id": "f1z-3",
@@ -75133,7 +76733,12 @@ window.BANK = {
      "doivent"
     ],
     "a": 0,
-    "e": "Doit."
+    "e": "*Elle doit acheter du lait.* Devoir: *je dois, tu dois, il doit, nous devons, vous devez, ils doivent*.",
+    "g": {
+     "1": "*Dois* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *elle*.",
+     "2": "*Devons* merge cu *nous*. Aici subiectul e *elle*.",
+     "3": "*Doivent* merge cu *ils*. Aici subiectul e *elle*."
+    }
    },
    {
     "id": "f1z-4",
@@ -75168,7 +76773,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Pomme de terre” înseamnă măr.",
     "a": false,
-    "e": "Cartof."
+    "e": "*La pomme de terre* = cartoful („mărul de pământ”). Mărul e *la pomme*.",
+    "g": "*La pomme* singur e mărul. *De terre*, „de pământ”, schimbă sensul."
    },
    {
     "id": "f1z-6",
@@ -75183,7 +76789,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "De l'."
+    "e": "*de l'eau*. Înaintea unei vocale, *de l'* e și pentru masculin, și pentru feminin.",
+    "g": {
+     "1": "*Du* e pentru masculin cu consoană. *Eau* începe cu vocală și e feminin.",
+     "2": "*Eau* e feminin, dar începe cu vocală, deci *la* se scurtează.",
+     "3": "*Des* e pentru plural. *Eau* e la singular."
+    }
    },
    {
     "id": "f1z-7",
@@ -75198,7 +76809,11 @@ window.BANK = {
      "Ce sera tout ?"
     ],
     "a": 0,
-    "e": "Je vous dois."
+    "e": "*Je vous dois combien ?* = cât vă datorez?",
+    "g": {
+     "1": "*Vous désirez ?* spune vânzătorul: „ce doriți?”.",
+     "3": "*Ce sera tout ?* spune vânzătorul: „asta e tot?”."
+    }
    },
    {
     "id": "f1z-8",
@@ -75207,7 +76822,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pâinea tradițională franceză: decret 1993.",
     "a": true,
-    "e": "1993."
+    "e": "Decretul din 1993 spune cum se face *le pain de tradition française*."
    }
   ],
   "unit": "franceza-7-u1"
@@ -75230,7 +76845,12 @@ window.BANK = {
      "lui"
     ],
     "a": 0,
-    "e": "Les."
+    "e": "*Je les invite.* *Les* = pe ei, pe ele.",
+    "g": {
+     "1": "Pronumele ales e la singular. Se cere „pe ei”.",
+     "2": "Pronumele ales e la singular. Se cere „pe ei”.",
+     "3": "*Lui* înseamnă „lui, ei”. *Inviter* cere „pe cine?”."
+    }
    },
    {
     "id": "f3z-m2",
@@ -75245,7 +76865,11 @@ window.BANK = {
      "huitante"
     ],
     "a": 0,
-    "e": "4×20."
+    "e": "*Quatre-vingts* = 4 × 20.",
+    "g": {
+     "3": "Așa se spune în unele părți din Elveția. În Franța, 80 se socotește ca 4 × 20.",
+     "1": "*Soixante-dix* e 70."
+    }
    },
    {
     "id": "f3z-m3",
@@ -75260,7 +76884,12 @@ window.BANK = {
      "voulons"
     ],
     "a": 0,
-    "e": "Veulent."
+    "e": "*Ils veulent chanter.* Vouloir: *je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent*.",
+    "g": {
+     "1": "Tulpina *voul-* rămâne la *nous* și *vous*. La *ils* revine vocala de la *je veux*.",
+     "2": "*Veut* merge cu *il*. Aici subiectul e *ils*.",
+     "3": "*Voulons* merge cu *nous*. Aici subiectul e *ils*."
+    }
    },
    {
     "id": "f3z-m4",
@@ -75269,7 +76898,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pronumele COD stă înaintea verbului.",
     "a": true,
-    "e": "Înainte."
+    "e": "*Je le regarde, je la vois, je les invite.*",
+    "g": "În română spui „îl văd”, cu pronumele în față. Franceza face la fel."
    },
    {
     "id": "f3z-1",
@@ -75284,7 +76914,10 @@ window.BANK = {
      "le sapin"
     ],
     "a": 0,
-    "e": "Réveillon."
+    "e": "*Le réveillon* = masa festivă din noaptea de Crăciun sau de Anul Nou.",
+    "g": {
+     "1": "*Le goûter* e gustarea de după-amiază."
+    }
    },
    {
     "id": "f3z-2",
@@ -75299,7 +76932,11 @@ window.BANK = {
      "l'"
     ],
     "a": 0,
-    "e": "La."
+    "e": "*Je ne la regarde pas.* *La* = o, pe ea; stă între *ne* și verb.",
+    "g": {
+     "1": "*Le* e masculin. Se cere „o”, feminin.",
+     "3": "*L'* se pune doar înaintea unei vocale. *Regarde* începe cu consoană."
+    }
    },
    {
     "id": "f3z-3",
@@ -75314,7 +76951,12 @@ window.BANK = {
      "quatre-vingt-onze"
     ],
     "a": 0,
-    "e": "Et onze."
+    "e": "*Soixante et onze* = 60 și 11.",
+    "g": {
+     "1": "Lipsește *et*. Apare la 21, 31, 41, 51, 61 și 71.",
+     "2": "*Septante* se spune în Belgia și în Elveția. În Franța, 71 e 60 + 11.",
+     "3": "*Quatre-vingt-onze* e 80 + 11, adică 91."
+    }
    },
    {
     "id": "f3z-4",
@@ -75349,7 +76991,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Quatre-vingt-dix” înseamnă 90.",
     "a": true,
-    "e": "4×20+10."
+    "e": "*Quatre-vingt-dix* = 4 × 20 + 10.",
+    "g": "Desparte numărul în bucăți: *quatre-vingt* = 80, apoi ce urmează se adună."
    },
    {
     "id": "f3z-6",
@@ -75364,7 +77007,12 @@ window.BANK = {
      "veut"
     ],
     "a": 0,
-    "e": "Voulez."
+    "e": "*Vous voulez venir ?* Vouloir: *je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent*.",
+    "g": {
+     "1": "*Voulons* merge cu *nous*. Aici subiectul e *vous*.",
+     "2": "*Veulent* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*Veut* merge cu *il*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f3z-7",
@@ -75379,7 +77027,12 @@ window.BANK = {
      "Regarde-lui !"
     ],
     "a": 0,
-    "e": "-le."
+    "e": "*Regarde-le !* La imperativul afirmativ, pronumele stă după verb, cu cratimă.",
+    "g": {
+     "1": "*Le regarde* ar fi din *il le regarde*. La un ordin afirmativ, pronumele trece după verb.",
+     "2": "Locul e bun, dar între verb și pronume lipsește un semn.",
+     "3": "*Lui* înseamnă „lui, ei”. *Regarder* cere „pe cine, ce?”."
+    }
    },
    {
     "id": "f3z-8",
@@ -75388,7 +77041,7 @@ window.BANK = {
     "t": "tf",
     "q": "Bûche de Noël e un tort rulat.",
     "a": true,
-    "e": "Rulat."
+    "e": "*La bûche* e un blat cu cremă, rulat ca un buștean."
    }
   ],
   "unit": "franceza-7-u3"
@@ -75411,7 +77064,12 @@ window.BANK = {
      "un souris"
     ],
     "a": 1,
-    "e": "La souris, feminin."
+    "e": "*La souris* e feminin: șoarecele și mouse-ul.",
+    "g": {
+     "0": "„Mouse-ul” te duce la masculin. *Souris* înseamnă și șoarece și e feminin.",
+     "3": "„Mouse-ul” te duce la masculin. *Souris* înseamnă și șoarece și e feminin.",
+     "2": "*Les* e plural. *Souris* are *-s* și la singular."
+    }
    },
    {
     "id": "f5c-m2",
@@ -75448,7 +77106,10 @@ window.BANK = {
      "la manette"
     ],
     "a": 1,
-    "e": "La webcam sert à réaliser un appel vidéo."
+    "e": "La webcam sert à réaliser un appel vidéo.",
+    "g": {
+     "2": "*L'imprimante* tipărește. Pentru un apel video trebuie să fii văzut."
+    }
    },
    {
     "id": "f5c-m4",
@@ -75463,7 +77124,12 @@ window.BANK = {
      "Il écrit l'adresse."
     ],
     "a": 1,
-    "e": "Întâi pornești computerul."
+    "e": "Întâi pornești computerul.",
+    "g": {
+     "0": "Pasul acesta e mai târziu. Nu poți face nimic cu un computer oprit.",
+     "2": "Pasul acesta e mai târziu. Nu poți face nimic cu un computer oprit.",
+     "3": "Pasul acesta e mai târziu. Nu poți face nimic cu un computer oprit."
+    }
    },
    {
     "id": "f5c-1",
@@ -75478,7 +77144,10 @@ window.BANK = {
      "appeler"
     ],
     "a": 1,
-    "e": "Stocker = a păstra, a stoca."
+    "e": "*On utilise la clé USB pour stocker des données.* Stocker = a păstra, a stoca.",
+    "g": {
+     "0": "*Imprimer* înseamnă a tipări, cu imprimanta."
+    }
    },
    {
     "id": "f5c-2",
@@ -75517,7 +77186,10 @@ window.BANK = {
      "adresa"
     ],
     "a": 0,
-    "e": "Mot de passe = parolă."
+    "e": "Mot de passe = parolă.",
+    "g": {
+     "2": "„Mesajul” e *le message*. *De passe* arată că te lasă să treci."
+    }
    },
    {
     "id": "f5c-5",
@@ -75532,7 +77204,7 @@ window.BANK = {
      "« Éteindre »"
     ],
     "a": 0,
-    "e": "Envoyer = a trimite."
+    "e": "*Il clique sur le bouton « Envoyer ».* Envoyer = a trimite."
    },
    {
     "id": "f5c-6",
@@ -75556,7 +77228,10 @@ window.BANK = {
      "browserul"
     ],
     "a": 1,
-    "e": "Destinatarul primește mesajul."
+    "e": "*Le destinataire* = cel care primește.",
+    "g": {
+     "0": "Cel care trimite e *l'expéditeur*. Mesajul ajunge la destinație la celălalt."
+    }
    },
    {
     "id": "f5c-8",
@@ -75595,7 +77270,8 @@ window.BANK = {
     "t": "tf",
     "q": "Hugo spune că îl interesează foarte mult moda.",
     "a": false,
-    "e": "„Pas vraiment”: nu prea; el poartă ce e comod."
+    "e": "„Pas vraiment”: nu prea; el poartă ce e comod.",
+    "g": "*Pas vraiment* înseamnă „nu prea”."
    },
    {
     "id": "f4a-m2",
@@ -75662,7 +77338,12 @@ window.BANK = {
      "d'habitude"
     ],
     "a": 2,
-    "e": "Parfois = uneori."
+    "e": "Parfois = uneori.",
+    "g": {
+     "0": "*Toujours* înseamnă „întotdeauna”.",
+     "1": "*Jamais* înseamnă „niciodată”.",
+     "3": "*D'habitude* înseamnă „de obicei”."
+    }
    },
    {
     "id": "f4a-1",
@@ -75677,7 +77358,10 @@ window.BANK = {
      "a-ți schimba hainele"
     ],
     "a": 1,
-    "e": "À l'aise = comod, bine."
+    "e": "À l'aise = comod, bine.",
+    "g": {
+     "0": "A fi la modă e *être à la mode*. *L'aise* ține de cât de bine te simți."
+    }
    },
    {
     "id": "f4a-2",
@@ -75701,7 +77385,12 @@ window.BANK = {
      "des"
     ],
     "a": 1,
-    "e": "După negație, articolul nehotărât devine de."
+    "e": "După negație, articolul nehotărât devine de.",
+    "g": {
+     "0": "Articolul acesta e bun la afirmativ. După negație se schimbă, ca la *pas*.",
+     "3": "Articolul acesta e bun la afirmativ. După negație se schimbă, ca la *pas*.",
+     "2": "*La* rămâne după *aimer*. După *mettre* la negativ, articolul nehotărât se schimbă."
+    }
    },
    {
     "id": "f4a-4",
@@ -75747,7 +77436,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Franța, „le collège” este liceul.",
     "a": false,
-    "e": "Le collège = gimnaziul; liceul = le lycée."
+    "e": "Le collège = gimnaziul; liceul = le lycée.",
+    "g": "Un prieten fals: *le collège* nu e nici colegiul, nici liceul, ci școala ta de acum."
    },
    {
     "id": "f4a-7",
@@ -75777,7 +77467,12 @@ window.BANK = {
      "Mes tenues préférés"
     ],
     "a": 0,
-    "e": "Tenue e feminin: ma tenue préférée (adjectivul după substantiv)."
+    "e": "Tenue e feminin: ma tenue préférée (adjectivul după substantiv).",
+    "g": {
+     "1": "*Tenue* e feminin, ca „ținută” în română. Forma aleasă e masculină.",
+     "2": "Acordul e bun, dar *préférée* stă după substantiv.",
+     "3": "Aici e plural. Se cere o singură ținută."
+    }
    }
   ],
   "unit": "franceza-7-u4"
@@ -75800,7 +77495,10 @@ window.BANK = {
      "alaltăieri"
     ],
     "a": 0,
-    "e": "Ieri."
+    "e": "*Hier* = ieri.",
+    "g": {
+     "1": "Mâine e *demain*. *Hier* e în trecut."
+    }
    },
    {
     "id": "f7b-m2",
@@ -75815,7 +77513,11 @@ window.BANK = {
      "poimâine"
     ],
     "a": 0,
-    "e": "Alaltăieri."
+    "e": "*Avant-hier* = alaltăieri.",
+    "g": {
+     "2": "Ieri e *hier*. *Avant* mai merge o zi înapoi.",
+     "3": "Poimâine e *après-demain*. *Hier* e în trecut."
+    }
    },
    {
     "id": "f7b-m3",
@@ -75830,7 +77532,10 @@ window.BANK = {
      "prețul"
     ],
     "a": 0,
-    "e": "Durata."
+    "e": "*Combien de temps* = cât timp. Răspuns: *Une semaine.*",
+    "g": {
+     "1": "Locul se cere cu *Où*. Uită-te la primul cuvânt al întrebării."
+    }
    },
    {
     "id": "f7b-m4",
@@ -75839,7 +77544,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Il a fait beau” descrie vremea.",
     "a": true,
-    "e": "Vremea."
+    "e": "*Il a fait beau.* = a fost vreme frumoasă."
    },
    {
     "id": "f7b-1",
@@ -75854,7 +77559,10 @@ window.BANK = {
      "toată vara"
     ],
     "a": 0,
-    "e": "Trecută."
+    "e": "*L'été dernier* = vara trecută.",
+    "g": {
+     "1": "Vara viitoare e *l'été prochain*. *Dernier* înseamnă ultimul, cel trecut."
+    }
    },
    {
     "id": "f7b-2",
@@ -75869,7 +77577,10 @@ window.BANK = {
      "două zile pe an"
     ],
     "a": 0,
-    "e": "Acum."
+    "e": "*Il y a deux jours* = acum două zile.",
+    "g": {
+     "1": "„Peste două zile” e *dans deux jours*. *Il y a* cu o durată merge înapoi în timp."
+    }
    },
    {
     "id": "f7b-3",
@@ -75884,7 +77595,10 @@ window.BANK = {
      "après"
     ],
     "a": 0,
-    "e": "D'abord."
+    "e": "*D'abord* = mai întâi. Urmează *puis*, *après* și *enfin*.",
+    "g": {
+     "1": "*Enfin* e la sfârșit: conține *fin*."
+    }
    },
    {
     "id": "f7b-4",
@@ -75919,7 +77633,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Enfin” se pune la sfârșitul povestirii.",
     "a": true,
-    "e": "Sfârșit."
+    "e": "*Enfin* = la sfârșit, în cele din urmă."
    },
    {
     "id": "f7b-6",
@@ -75934,7 +77648,7 @@ window.BANK = {
      "Comment as-tu voyagé ?"
     ],
     "a": 0,
-    "e": "Avec qui."
+    "e": "*Avec qui* = cu cine. *Avec qui as-tu voyagé ?*"
    },
    {
     "id": "f7b-7",
@@ -75949,7 +77663,10 @@ window.BANK = {
      "numele"
     ],
     "a": 0,
-    "e": "Temps."
+    "e": "*Le temps* e aici vremea: *Il a fait beau.*",
+    "g": {
+     "1": "Un prieten fals: *le temps* e și timpul, și vremea. *Il fait* arată care dintre ele."
+    }
    },
    {
     "id": "f7b-8",
@@ -75958,7 +77675,7 @@ window.BANK = {
     "t": "tf",
     "q": "„J'ai vu” e la trecut.",
     "a": true,
-    "e": "Passé composé."
+    "e": "*J'ai vu* = am văzut. E *passé composé*."
    }
   ],
   "unit": "franceza-7-u7"
@@ -75981,7 +77698,12 @@ window.BANK = {
      "ont"
     ],
     "a": 0,
-    "e": "Ai."
+    "e": "*J'ai dansé.* Avoir: *j'ai, tu as, il a, nous avons, vous avez, ils ont*.",
+    "g": {
+     "1": "*As* merge cu *tu*. Aici subiectul e *j'*.",
+     "2": "*A* merge cu *il*. Aici subiectul e *j'*.",
+     "3": "*Ont* merge cu *ils*. Aici subiectul e *j'*."
+    }
    },
    {
     "id": "f7e-m2",
@@ -75996,7 +77718,12 @@ window.BANK = {
      "finis"
     ],
     "a": 0,
-    "e": "Fini."
+    "e": "*Finir → fini*: *j'ai fini*. Verbele în *-ir*: participiul în *-i*.",
+    "g": {
+     "1": "*Finit* e prezentul: *il finit*. Participiul nu are *-t*.",
+     "2": "*-é* e pentru verbele în *-er*. *Finir* e în *-ir*.",
+     "3": "*Finis* e prezentul: *je finis*. Participiul nu are *-s*."
+    }
    },
    {
     "id": "f7e-m3",
@@ -76011,7 +77738,12 @@ window.BANK = {
      "faisé"
     ],
     "a": 0,
-    "e": "Fait."
+    "e": "*Faire → fait*: *j'ai fait*. Participiu neregulat.",
+    "g": {
+     "1": "*Fais* e prezentul: *je fais*. Participiul are altă literă la sfârșit.",
+     "3": "*-é* e pentru verbele în *-er*. Acesta e un verb neregulat.",
+     "2": "Acesta e infinitivul, forma din dicționar."
+    }
    },
    {
     "id": "f7e-m4",
@@ -76020,7 +77752,7 @@ window.BANK = {
     "t": "tf",
     "q": "Participiul lui „voir” e „vu”.",
     "a": true,
-    "e": "Vu."
+    "e": "*Voir → vu*: *Nous avons vu un film.*"
    },
    {
     "id": "f7e-1",
@@ -76035,7 +77767,12 @@ window.BANK = {
      "ai"
     ],
     "a": 0,
-    "e": "Avons."
+    "e": "*Nous avons voyagé.* Avoir: *j'ai, tu as, il a, nous avons, vous avez, ils ont*.",
+    "g": {
+     "1": "*Avez* merge cu *vous*. Aici subiectul e *nous*.",
+     "2": "*Ont* merge cu *ils*. Aici subiectul e *nous*.",
+     "3": "*Ai* merge cu *j'*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f7e-2",
@@ -76050,7 +77787,12 @@ window.BANK = {
      "as"
     ],
     "a": 0,
-    "e": "Avez."
+    "e": "*Vous avez fini.* Avoir: *j'ai, tu as, il a, nous avons, vous avez, ils ont*.",
+    "g": {
+     "1": "*Avons* merge cu *nous*. Aici subiectul e *vous*.",
+     "2": "*Ont* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*As* merge cu *tu*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f7e-3",
@@ -76065,7 +77807,12 @@ window.BANK = {
      "choisis"
     ],
     "a": 0,
-    "e": "Choisi."
+    "e": "*Choisir → choisi*: *j'ai choisi*. Verbele în *-ir*: participiul în *-i*.",
+    "g": {
+     "1": "*-é* e pentru verbele în *-er*. *Choisir* e în *-ir*.",
+     "2": "Aceasta e o formă de prezent. Participiul verbelor în *-ir* se termină chiar în *-i*.",
+     "3": "Aceasta e o formă de prezent. Participiul verbelor în *-ir* se termină chiar în *-i*."
+    }
    },
    {
     "id": "f7e-4",
@@ -76100,7 +77847,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Il a été” e la passé composé.",
     "a": true,
-    "e": "Été."
+    "e": "*Il a été*: auxiliarul *avoir* + *été*, participiul lui *être*.",
+    "g": "*Été* înseamnă și „vară”, dar după *a* e participiul lui *être*."
    },
    {
     "id": "f7e-6",
@@ -76115,7 +77863,12 @@ window.BANK = {
      "Je ai pas dansé."
     ],
     "a": 0,
-    "e": "N'ai pas."
+    "e": "*Je n'ai pas dansé.* *Ne … pas* încadrează auxiliarul, nu participiul.",
+    "g": {
+     "1": "În română „nu” stă înaintea lui „am dansat”. În franceză, *pas* vine după auxiliar.",
+     "2": "*Pas* stă imediat după auxiliar, nu după participiu.",
+     "3": "Lipsește prima parte a negației, iar *je* nu rămâne întreg înaintea lui *ai*."
+    }
    },
    {
     "id": "f7e-7",
@@ -76130,7 +77883,12 @@ window.BANK = {
      "mettre"
     ],
     "a": 0,
-    "e": "Mis."
+    "e": "*Mettre → mis*: *j'ai mis*. Participiu neregulat.",
+    "g": {
+     "3": "Acesta e infinitivul, forma din dicționar.",
+     "1": "*Mit* nu e participiul: are altă literă la sfârșit. Gândește-te la femininul „mise”.",
+     "2": "*-u* apare la *voir → vu*. *Mettre* face altfel."
+    }
    },
    {
     "id": "f7e-8",
@@ -76139,7 +77897,7 @@ window.BANK = {
     "t": "tf",
     "q": "Participiul verbelor în -er se termină în -é.",
     "a": true,
-    "e": "-é."
+    "e": "*Danser → dansé, visiter → visité, manger → mangé*."
    }
   ],
   "unit": "franceza-7-u7"
@@ -76156,7 +77914,8 @@ window.BANK = {
     "t": "tf",
     "q": "-s-ul de plural din „des amis” se pronunță.",
     "a": false,
-    "e": "Nu se aude; pluralul se aude în articol."
+    "e": "Nu se aude; pluralul se aude în articol.",
+    "g": "În română pluralul se aude: „prieteni”. În franceză îl auzi doar în articol: *des*."
    },
    {
     "id": "f5f-m2",
@@ -76171,7 +77930,11 @@ window.BANK = {
      "chapeau"
     ],
     "a": 1,
-    "e": "-eau → -eaux."
+    "e": "*Un chapeau → des chapeaux*: *-eau* devine *-eaux*.",
+    "g": {
+     "0": "Ai aplicat regula generală, cu *-s*. Cuvintele în *-eau* primesc altă literă.",
+     "3": "Aceasta e forma de singular. Pluralul mai primește o literă."
+    }
    },
    {
     "id": "f5f-m3",
@@ -76186,7 +77949,12 @@ window.BANK = {
      "carnaval"
     ],
     "a": 1,
-    "e": "Excepție: -als."
+    "e": "*Un carnaval → des carnavals*: excepție de la *-al → -aux*.",
+    "g": {
+     "0": "Ai aplicat regula *-al → -aux*. *Carnaval* e o excepție, ca *bal*.",
+     "2": "Nu se adaugă *-es*. Excepțiile primesc doar o literă.",
+     "3": "Aceasta e forma de singular."
+    }
    },
    {
     "id": "f5f-m4",
@@ -76201,7 +77969,12 @@ window.BANK = {
      "carnaval"
     ],
     "a": 3,
-    "e": "Carnavals; celelalte fac -aux."
+    "e": "Carnavals; celelalte fac -aux.",
+    "g": {
+     "0": "Acesta urmează regula *-al → -aux*. Caută excepția.",
+     "1": "Acesta urmează regula *-al → -aux*. Caută excepția.",
+     "2": "Acesta urmează regula *-al → -aux*. Caută excepția."
+    }
    },
    {
     "id": "f5f-1",
@@ -76216,7 +77989,11 @@ window.BANK = {
      "hôpitaus"
     ],
     "a": 1,
-    "e": "-al → -aux."
+    "e": "*Un hôpital → des hôpitaux*: *-al* devine *-aux*.",
+    "g": {
+     "0": "Ai aplicat regula generală, cu *-s*. Cuvintele în *-al* fac altfel.",
+     "3": "Terminația se scrie cu altă literă la sfârșit, deși nu se aude."
+    }
    },
    {
     "id": "f5f-2",
@@ -76231,7 +78008,11 @@ window.BANK = {
      "voiaux"
     ],
     "a": 1,
-    "e": "-x rămâne la fel."
+    "e": "*La voix → les voix*: cuvintele în *-x* nu se schimbă.",
+    "g": {
+     "0": "*Voix* se termină deja în *-x*, deci nu mai primește nimic.",
+     "2": "Poate te-ai gândit la engleză, *voices*. Franceza nu adaugă *-es*."
+    }
    },
    {
     "id": "f5f-3",
@@ -76268,7 +78049,12 @@ window.BANK = {
      "corbeau … oiseau"
     ],
     "a": 1,
-    "e": "-eau → -eaux, de două ori."
+    "e": "*Les corbeaux sont des oiseaux.* *-eau* devine *-eaux*, de două ori.",
+    "g": {
+     "0": "Cuvintele în *-eau* nu primesc *-s*, niciunul dintre ele.",
+     "2": "Cuvintele în *-eau* nu primesc *-s*, niciunul dintre ele.",
+     "3": "Aici e forma de singular. *Les* și *des* cer pluralul."
+    }
    },
    {
     "id": "f5f-5",
@@ -76283,7 +78069,12 @@ window.BANK = {
      "château"
     ],
     "a": 1,
-    "e": "Photo → photos; celelalte -eaux."
+    "e": "Photo → photos; celelalte -eaux.",
+    "g": {
+     "0": "Acesta se termină în *-eau* și face *-eaux*. Caută cuvântul cu alt plural.",
+     "2": "Acesta se termină în *-eau* și face *-eaux*. Caută cuvântul cu alt plural.",
+     "3": "Acesta se termină în *-eau* și face *-eaux*. Caută cuvântul cu alt plural."
+    }
    },
    {
     "id": "f5f-6",
@@ -76292,7 +78083,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Un festival” → „des festivals”.",
     "a": true,
-    "e": "Excepție de la -al → -aux."
+    "e": "Excepție de la -al → -aux.",
+    "g": "Regula *-al → -aux* are câteva excepții: *bal, carnaval, festival*."
    },
    {
     "id": "f5f-7",
@@ -76307,7 +78099,12 @@ window.BANK = {
      "poissonx"
     ],
     "a": 0,
-    "e": "Regula generală: + s."
+    "e": "Regula generală: + *s*. *Le poisson → les poissons*.",
+    "g": {
+     "1": "*-aux* vine de la *-al*. *Poisson* se termină în *-on*.",
+     "2": "Aceasta e forma de singular. *Les* cere pluralul.",
+     "3": "*-x* e pentru cuvinte ca *bijou* sau *chapeau*. Aici merge regula generală."
+    }
    },
    {
     "id": "f5f-8",
@@ -76316,7 +78113,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Un nez” → „des nezs”.",
     "a": false,
-    "e": "-z rămâne: des nez."
+    "e": "*Un nez → des nez*: cuvintele în *-z* nu se schimbă.",
+    "g": "Cuvintele în *-s, -x, -z* au deja o consoană de plural și nu mai primesc nimic."
    }
   ],
   "unit": "franceza-7-u5"
@@ -76339,7 +78137,11 @@ window.BANK = {
      "rappeler"
     ],
     "a": 1,
-    "e": "Recharger = a încărca."
+    "e": "*Il n'a plus de batterie. Il doit recharger son portable.* Recharger = a încărca.",
+    "g": {
+     "0": "*Éteindre* înseamnă a stinge. Fără baterie, telefonul e deja stins.",
+     "2": "*Composer* e pentru un număr de telefon."
+    }
    },
    {
     "id": "f5d-m2",
@@ -76348,7 +78150,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pentru a răspunde la telefon apeși „la touche rouge”.",
     "a": false,
-    "e": "Tasta verde răspunde, cea roșie închide."
+    "e": "Tasta verde răspunde, cea roșie închide.",
+    "g": "Gândește-te la semafor: verde e „da”, roșu e „stop”."
    },
    {
     "id": "f5d-m3",
@@ -76363,7 +78166,7 @@ window.BANK = {
      "un profil"
     ],
     "a": 1,
-    "e": "Un spam."
+    "e": "*Un spam* = un mesaj publicitar pe care nu l-ai cerut."
    },
    {
     "id": "f5d-m4",
@@ -76378,7 +78181,10 @@ window.BANK = {
      "un internaute"
     ],
     "a": 0,
-    "e": "Un navigateur = browserul."
+    "e": "Un navigateur = browserul.",
+    "g": {
+     "3": "*Un internaute* e omul care navighează. Aici se cere programul."
+    }
    },
    {
     "id": "f5d-m5",
@@ -76415,7 +78221,10 @@ window.BANK = {
      "une batterie"
     ],
     "a": 0,
-    "e": "Îi trimiți un mesaj."
+    "e": "*Mon ami ne répond pas, je lui envoie un SMS.* Îi trimiți un mesaj.",
+    "g": {
+     "1": "*Un appel* e un apel, dar prietenul nu răspunde."
+    }
    },
    {
     "id": "f5d-2",
@@ -76430,7 +78239,10 @@ window.BANK = {
      "un appel"
     ],
     "a": 1,
-    "e": "Un texto."
+    "e": "*Un SMS est appelé aussi un texto.* *Un texto* = un SMS, un mesaj.",
+    "g": {
+     "0": "*Un texte* e un text în general. SMS-ul are un cuvânt cu altă terminație."
+    }
    },
    {
     "id": "f5d-3",
@@ -76445,7 +78257,10 @@ window.BANK = {
      "un correspondant"
     ],
     "a": 2,
-    "e": "Un internaute."
+    "e": "*Un internaute* = o persoană care folosește internetul.",
+    "g": {
+     "1": "*Un navigateur* e programul, browserul. Aici se cere omul."
+    }
    },
    {
     "id": "f5d-4",
@@ -76460,7 +78275,10 @@ window.BANK = {
      "communiquer"
     ],
     "a": 1,
-    "e": "Télécharger = a descărca."
+    "e": "*Pour enregistrer une pièce jointe dans son ordinateur, il faut la télécharger.* Télécharger = a descărca.",
+    "g": {
+     "0": "*Poster* înseamnă a publica. Aici fișierul ajunge în calculatorul tău."
+    }
    },
    {
     "id": "f5d-5",
@@ -76475,7 +78293,10 @@ window.BANK = {
      "un spam"
     ],
     "a": 2,
-    "e": "Un virus (informatique)."
+    "e": "*Un virus* = un program care strică sau atacă un calculator.",
+    "g": {
+     "3": "*Un spam* e un mesaj nedorit. Aici programul atacă."
+    }
    },
    {
     "id": "f5d-6",
@@ -76490,7 +78311,10 @@ window.BANK = {
      "Tu ouvres ?"
     ],
     "a": 0,
-    "e": "Unde ești?"
+    "e": "Citește literele cu voce tare: *T ou* sună ca *t'es où* = unde ești?",
+    "g": {
+     "2": "*Où* înseamnă „unde”: ești undeva, deci verbul e *être*."
+    }
    },
    {
     "id": "f5d-7",
@@ -76531,7 +78355,7 @@ window.BANK = {
      "alb"
     ],
     "a": 0,
-    "e": "Roux."
+    "e": "*Roux* = roșcat."
    },
    {
     "id": "f0d-m2",
@@ -76546,7 +78370,7 @@ window.BANK = {
      "hainele verzi"
     ],
     "a": 0,
-    "e": "Yeux verts."
+    "e": "*Les yeux verts* = ochii verzi."
    },
    {
     "id": "f0d-m3",
@@ -76561,7 +78385,7 @@ window.BANK = {
      "slab"
     ],
     "a": 0,
-    "e": "Taille moyenne."
+    "e": "*De taille moyenne* = de înălțime medie."
    },
    {
     "id": "f0d-m4",
@@ -76570,7 +78394,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Marron” rămâne neschimbat la plural.",
     "a": true,
-    "e": "Invariabil."
+    "e": "*Des yeux marron*: vine de la numele unui fruct (castana), deci nu se acordă.",
+    "g": "Pluralul te duce la *marrons*, dar culoarea vine de la numele unui fruct."
    },
    {
     "id": "f0d-1",
@@ -76585,7 +78410,10 @@ window.BANK = {
      "scurt"
     ],
     "a": 0,
-    "e": "Lisse."
+    "e": "*Lisse* = drept (despre păr).",
+    "g": {
+     "1": "Creț e *bouclé* sau *frisé*. *Lisse* e contrariul."
+    }
    },
    {
     "id": "f0d-2",
@@ -76600,7 +78428,10 @@ window.BANK = {
      "roșcat"
     ],
     "a": 0,
-    "e": "Bouclé."
+    "e": "*Bouclé* = creț.",
+    "g": {
+     "1": "Drept e *lisse*. *Une boucle* e o buclă."
+    }
    },
    {
     "id": "f0d-3",
@@ -76635,7 +78466,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Elle est les yeux bleus” e corect.",
     "a": false,
-    "e": "A les yeux."
+    "e": "*Elle a les yeux bleus.* Trăsăturile le „ai”: *avoir*.",
+    "g": "În română spui „are ochi albaștri”. Și franceza folosește „a avea”."
    },
    {
     "id": "f0d-5",
@@ -76650,7 +78482,7 @@ window.BANK = {
      "numele"
     ],
     "a": 0,
-    "e": "Cheveux."
+    "e": "*Les cheveux* = părul. Răspuns: *Ils sont longs et bouclés.*"
    },
    {
     "id": "f0d-6",
@@ -76665,7 +78497,7 @@ window.BANK = {
      "verte"
     ],
     "a": 0,
-    "e": "Taille."
+    "e": "*De taille moyenne* = de înălțime medie: nici mică, nici înaltă."
    },
    {
     "id": "f0d-7",
@@ -76680,7 +78512,12 @@ window.BANK = {
      "des œils bleus"
     ],
     "a": 0,
-    "e": "Yeux bleus."
+    "e": "*Des yeux bleus*. Un ochi = *un œil*, doi ochi = *des yeux*.",
+    "g": {
+     "1": "*Bleue* e feminin singular. *Yeux* e masculin plural.",
+     "3": "*Un œil* are un plural cu totul diferit, neregulat.",
+     "2": "În română spui „ochi albaștri”, fără „de”. În franceză la fel."
+    }
    },
    {
     "id": "f0d-8",
@@ -76689,7 +78526,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Grand” are femininul „grande”.",
     "a": true,
-    "e": "Grande."
+    "e": "*Grand → grande*: + *e*."
    }
   ],
   "unit": "franceza-7-u9"
@@ -76712,7 +78549,12 @@ window.BANK = {
      "Ta"
     ],
     "a": 0,
-    "e": "Mon."
+    "e": "*Mon nouveau vélo*. *Vélo* e masculin singular.",
+    "g": {
+     "1": "*Ma* e feminin. *Un vélo* e masculin.",
+     "2": "*Mes* e plural. Aici e o singură bicicletă.",
+     "3": "*Ta* înseamnă „a ta”. Se cere „al meu”."
+    }
    },
    {
     "id": "f0i-m2",
@@ -76727,7 +78569,11 @@ window.BANK = {
      "Leurs"
     ],
     "a": 0,
-    "e": "Vos."
+    "e": "*Vos parents*. „Ai voștri”: *votre* la singular, *vos* la plural.",
+    "g": {
+     "1": "*Votre* e pentru unul singur. *Parents* e plural.",
+     "3": "*Leurs* înseamnă „ai lor”. Se cere „ai voștri”."
+    }
    },
    {
     "id": "f0i-m3",
@@ -76742,7 +78588,12 @@ window.BANK = {
      "Ces"
     ],
     "a": 0,
-    "e": "Cet."
+    "e": "*Cet arbre*. Masculin care începe cu vocală: *cet*.",
+    "g": {
+     "1": "Genul e bun, dar *arbre* începe cu vocală. Masculinul are atunci o formă specială.",
+     "2": "Se aude la fel, dar e forma de feminin. *Arbre* e masculin.",
+     "3": "*Ces* e plural. Aici e un singur copac."
+    }
    },
    {
     "id": "f0i-m4",
@@ -76751,7 +78602,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Ces” se folosește la plural.",
     "a": true,
-    "e": "Ces."
+    "e": "*Ces* e pentru plural, la masculin și la feminin: *ces livres, ces tables*."
    },
    {
     "id": "f0i-1",
@@ -76766,7 +78617,12 @@ window.BANK = {
      "te"
     ],
     "a": 0,
-    "e": "Ton amie."
+    "e": "*Tu me présentes ton amie ?* *Amie* începe cu vocală, deci *ton*, nu *ta*.",
+    "g": {
+     "1": "*Amie* e feminin, dar începe cu vocală. *Ta* nu poate sta acolo.",
+     "2": "*Tes* e plural. *Amie* e una singură.",
+     "3": "*Te* e pronume, „te”. Aici ai nevoie de „ta”."
+    }
    },
    {
     "id": "f0i-2",
@@ -76781,7 +78637,11 @@ window.BANK = {
      "leurs copains"
     ],
     "a": 0,
-    "e": "Leurs."
+    "e": "*Ils invitent leurs copains.* Mai mulți posesori și mai multe lucruri: *leurs*.",
+    "g": {
+     "1": "În română „lor” nu se schimbă. În franceză, la plural primește o literă.",
+     "2": "*Ses* înseamnă „ai lui” sau „ai ei”. Aici sunt mai mulți: *ils*."
+    }
    },
    {
     "id": "f0i-3",
@@ -76816,7 +78676,8 @@ window.BANK = {
     "t": "tf",
     "q": "Se spune „ma amie”.",
     "a": false,
-    "e": "Mon amie."
+    "e": "*Amie* începe cu vocală, deci *ma* devine *mon*: *mon amie*, deși e feminin.",
+    "g": "„Mea” te duce la *ma*, dar *ma* nu poate sta înaintea unei vocale."
    },
    {
     "id": "f0i-5",
@@ -76831,7 +78692,12 @@ window.BANK = {
      "Ces"
     ],
     "a": 0,
-    "e": "Cette."
+    "e": "*Cette maison*. *Maison* e feminin: *cette*.",
+    "g": {
+     "1": "*Ce* e masculin. *Une maison* e feminin.",
+     "2": "*Cet* e pentru masculin înaintea unei vocale. *Une maison* e feminin.",
+     "3": "*Ces* e plural. Aici e la singular."
+    }
    },
    {
     "id": "f0i-6",
@@ -76846,7 +78712,12 @@ window.BANK = {
      "Ces"
     ],
     "a": 0,
-    "e": "Ce."
+    "e": "*Ce collège*. Masculin cu consoană: *ce*.",
+    "g": {
+     "3": "*Ces* e plural. Aici e la singular.",
+     "1": "*Cet* se pune înaintea unei vocale. *Collège* începe cu consoană.",
+     "2": "*Cette* e feminin. *Un collège* e masculin."
+    }
    },
    {
     "id": "f0i-7",
@@ -76861,7 +78732,12 @@ window.BANK = {
      "Cette"
     ],
     "a": 0,
-    "e": "Ces."
+    "e": "*Ces voisins*. La plural e mereu *ces*.",
+    "g": {
+     "1": "Forma aleasă e la singular, iar *voisins* e la plural.",
+     "2": "Forma aleasă e la singular, iar *voisins* e la plural.",
+     "3": "Forma aleasă e la singular, iar *voisins* e la plural."
+    }
    },
    {
     "id": "f0i-8",
@@ -76870,7 +78746,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Cet” se folosește înaintea unei vocale (la masculin).",
     "a": true,
-    "e": "Cet."
+    "e": "*Cet* stă înaintea unui masculin care începe cu vocală sau h mut: *cet arbre, cet hôtel*.",
+    "g": "*Cet* se aude ca *cette*, dar e masculin: *cet ami*."
    }
   ],
   "unit": "franceza-7-u9"
@@ -76893,7 +78770,12 @@ window.BANK = {
      "écoutez"
     ],
     "a": 0,
-    "e": "Écoutes."
+    "e": "*Tu écoutes la radio.* Écouter: *j'écoute, tu écoutes, il écoute, nous écoutons, vous écoutez, ils écoutent*.",
+    "g": {
+     "1": "*Écoute* se aude la fel, dar se scrie așa cu *je* și *il*. Aici subiectul e *tu*.",
+     "2": "*Écoutons* merge cu *nous*. Aici subiectul e *tu*.",
+     "3": "*Écoutez* merge cu *vous*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f0j-m2",
@@ -76908,7 +78790,12 @@ window.BANK = {
      "choisissons"
     ],
     "a": 0,
-    "e": "Choisis."
+    "e": "*Je choisis un croissant.* Choisir: *je choisis, tu choisis, il choisit, nous choisissons, vous choisissez, ils choisissent*.",
+    "g": {
+     "1": "Lipsește o literă la sfârșit. *Choisi* e participiul.",
+     "2": "*Choisit* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *je*.",
+     "3": "*Choisissons* merge cu *nous*. Aici subiectul e *je*."
+    }
    },
    {
     "id": "f0j-m3",
@@ -76923,7 +78810,12 @@ window.BANK = {
      "vais"
     ],
     "a": 0,
-    "e": "Allons."
+    "e": "*Nous allons à la mer.* Aller: *je vais, tu vas, il va, nous allons, vous allez, ils vont*.",
+    "g": {
+     "1": "*Allez* merge cu *vous*. Aici subiectul e *nous*.",
+     "2": "*Vont* merge cu *ils*. Aici subiectul e *nous*.",
+     "3": "*Vais* merge cu *je*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f0j-m4",
@@ -76932,7 +78824,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Vous faites” e forma corectă.",
     "a": true,
-    "e": "Faites."
+    "e": "Formă neregulată: *vous faites*, ca *vous dites* și *vous êtes*.",
+    "g": "Pare că lipsește *-ez*, dar *vous faites*, *vous dites* și *vous êtes* sunt excepții."
    },
    {
     "id": "f0j-1",
@@ -76947,7 +78840,12 @@ window.BANK = {
      "mangent"
     ],
     "a": 0,
-    "e": "Mangeons."
+    "e": "*Nous mangeons du pain.* Manger: *je mange, tu manges, il mange, nous mangeons, vous mangez, ils mangent*.",
+    "g": {
+     "1": "Fără *e*, litera *g* s-ar citi „g” din „gol”. Mai trebuie o literă înainte de *-ons*.",
+     "2": "*Mangez* merge cu *vous*. Aici subiectul e *nous*.",
+     "3": "*Mangent* merge cu *ils*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f0j-2",
@@ -76962,7 +78860,12 @@ window.BANK = {
      "rougissent"
     ],
     "a": 0,
-    "e": "Rougit."
+    "e": "*Elle rougit quand elle parle.* Rougir: *je rougis, tu rougis, il rougit, nous rougissons, vous rougissez, ils rougissent*.",
+    "g": {
+     "1": "*Rougis* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *elle*.",
+     "2": "*Rougissons* merge cu *nous*. Aici subiectul e *elle*.",
+     "3": "*Rougissent* merge cu *ils*. Aici subiectul e *elle*."
+    }
    },
    {
     "id": "f0j-3",
@@ -76997,7 +78900,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ils applaudissent” e grupa a II-a.",
     "a": true,
-    "e": "Applaudir."
+    "e": "*Applaudir*, ca *finir*: *-iss-* apare la plural, *ils applaudissent*.",
+    "g": "Nu te lua după *-issent*: tocmai el arată grupa a doua, ca la *finir*."
    },
    {
     "id": "f0j-5",
@@ -77012,7 +78916,12 @@ window.BANK = {
      "as"
     ],
     "a": 0,
-    "e": "Ont."
+    "e": "*Elles ont treize ans.* Avoir: *j'ai, tu as, il a, nous avons, vous avez, ils ont*.",
+    "g": {
+     "1": "*A* merge cu *il*. Aici subiectul e *elles*.",
+     "2": "*Avons* merge cu *nous*. Aici subiectul e *elles*.",
+     "3": "*As* merge cu *tu*. Aici subiectul e *elles*."
+    }
    },
    {
     "id": "f0j-6",
@@ -77027,7 +78936,12 @@ window.BANK = {
      "faites"
     ],
     "a": 0,
-    "e": "Fait."
+    "e": "*Il fait très beau.* Faire: *je fais, tu fais, il fait, nous faisons, vous faites, ils font*.",
+    "g": {
+     "1": "*Fais* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *il*.",
+     "2": "*Font* merge cu *ils*. Aici subiectul e *il*.",
+     "3": "*Faites* merge cu *vous*. Aici subiectul e *il*."
+    }
    },
    {
     "id": "f0j-7",
@@ -77042,7 +78956,12 @@ window.BANK = {
      "sommes"
     ],
     "a": 0,
-    "e": "Sont."
+    "e": "*Ils sont italiens.* Être: *je suis, tu es, il est, nous sommes, vous êtes, ils sont*.",
+    "g": {
+     "1": "*Est* merge cu *il*. Aici subiectul e *ils*.",
+     "2": "*Êtes* merge cu *vous*. Aici subiectul e *ils*.",
+     "3": "*Sommes* merge cu *nous*. Aici subiectul e *ils*."
+    }
    },
    {
     "id": "f0j-8",
@@ -77051,7 +78970,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ils vas” e corect.",
     "a": false,
-    "e": "Ils vont."
+    "e": "*Ils vont.* *Vas* merge cu *tu*.",
+    "g": "*Vas* merge cu *tu*. La *ils*, verbul *aller* are altă formă."
    }
   ],
   "unit": "franceza-7-u9"
@@ -77074,7 +78994,10 @@ window.BANK = {
      "verișoara"
     ],
     "a": 0,
-    "e": "Tante."
+    "e": "*La tante* = mătușa.",
+    "g": {
+     "3": "Verișoara e *la cousine*. *La tante* e sora mamei sau a tatălui."
+    }
    },
    {
     "id": "f0b-m2",
@@ -77089,7 +79012,10 @@ window.BANK = {
      "bunicul"
     ],
     "a": 0,
-    "e": "Cousin."
+    "e": "*Le cousin* = vărul.",
+    "g": {
+     "1": "Unchiul e *l'oncle*. *Cousin* există și în engleză, cu același sens."
+    }
    },
    {
     "id": "f0b-m3",
@@ -77104,7 +79030,12 @@ window.BANK = {
      "Elle fait médecin."
     ],
     "a": 0,
-    "e": "Fără articol."
+    "e": "*Elle est médecin.* După *être*, meseria stă fără articol.",
+    "g": {
+     "1": "Poate te-ai gândit la engleză, *She is a doctor*. În franceză meseria stă fără articol, ca în română.",
+     "2": "*A* vine de la *avoir*. Se cere „este”.",
+     "3": "*Fait* înseamnă „face”. Se cere „este”."
+    }
    },
    {
     "id": "f0b-m4",
@@ -77113,7 +79044,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Sportif” la feminin e „sportive”.",
     "a": true,
-    "e": "Sportive."
+    "e": "*Sportif → sportive*: *-f* devine *-ve*."
    },
    {
     "id": "f0b-1",
@@ -77128,7 +79059,7 @@ window.BANK = {
      "nepotul"
     ],
     "a": 0,
-    "e": "Grand-père."
+    "e": "*Le grand-père* = bunicul."
    },
    {
     "id": "f0b-2",
@@ -77143,7 +79074,10 @@ window.BANK = {
      "mătușa"
     ],
     "a": 0,
-    "e": "Nièce."
+    "e": "*La nièce* = nepoata de unchi.",
+    "g": {
+     "1": "Verișoara e *la cousine*. *La nièce* e fata fratelui sau a surorii."
+    }
    },
    {
     "id": "f0b-3",
@@ -77178,7 +79112,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ma père” e corect.",
     "a": false,
-    "e": "Mon père."
+    "e": "*Père* e masculin: *mon père*. *Ma* merge cu feminin: *ma mère*.",
+    "g": "*Ma* e feminin, iar *père* e masculin."
    },
    {
     "id": "f0b-5",
@@ -77193,7 +79128,7 @@ window.BANK = {
      "Face un inginer."
     ],
     "a": 0,
-    "e": "Ingénieur."
+    "e": "*Il est ingénieur* = Este inginer."
    },
    {
     "id": "f0b-6",
@@ -77208,7 +79143,7 @@ window.BANK = {
      "zgomotos"
     ],
     "a": 0,
-    "e": "Organisé."
+    "e": "*Organisé* = organizat."
    },
    {
     "id": "f0b-7",
@@ -77217,7 +79152,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Les grands-parents” sunt bunicii.",
     "a": true,
-    "e": "Grands-parents."
+    "e": "*Les grands-parents* = bunicii: *le grand-père et la grand-mère*."
    },
    {
     "id": "f0b-8",
@@ -77232,7 +79167,12 @@ window.BANK = {
      "infirmièra"
     ],
     "a": 0,
-    "e": "Infirmière."
+    "e": "*Infirmier → infirmière*: *-er* devine *-ère*, cu accent grav.",
+    "g": {
+     "1": "Literele sunt bune, dar lipsește accentul.",
+     "2": "Accentul e în partea cealaltă și mai lipsește o literă la sfârșit.",
+     "3": "În română femininul e în „-ă”. În franceză se termină în *-e*."
+    }
    }
   ],
   "unit": "franceza-7-u9"
@@ -77255,7 +79195,7 @@ window.BANK = {
      "toată clasa"
     ],
     "a": 0,
-    "e": "4–5."
+    "e": "Lucrați în grupuri de 4–5 elevi."
    },
    {
     "id": "f8l-m2",
@@ -77270,7 +79210,7 @@ window.BANK = {
      "un desen"
     ],
     "a": 0,
-    "e": "Liste."
+    "e": "Fiecare grup primește lista obiectivelor de vizitat."
    },
    {
     "id": "f8l-m3",
@@ -77285,7 +79225,7 @@ window.BANK = {
      "imperativ"
     ],
     "a": 0,
-    "e": "Infinitif."
+    "e": "La infinitiv, ca în orice program: *visiter le Louvre, monter à la tour Eiffel*."
    },
    {
     "id": "f8l-m4",
@@ -77294,7 +79234,7 @@ window.BANK = {
     "t": "tf",
     "q": "Orarul se verifică pe site-ul oficial.",
     "a": true,
-    "e": "Oficial."
+    "e": "Orarele se schimbă, iar site-ul oficial are informația la zi."
    },
    {
     "id": "f8l-1",
@@ -77309,7 +79249,7 @@ window.BANK = {
      "doar în engleză"
     ],
     "a": 0,
-    "e": "Hârtie sau PC."
+    "e": "Alegeți voi: *sur papier ou à l'ordinateur*."
    },
    {
     "id": "f8l-2",
@@ -77318,7 +79258,8 @@ window.BANK = {
     "t": "tf",
     "q": "Proiectul e individual.",
     "a": false,
-    "e": "În grup."
+    "e": "E un proiect de grup, cu 4–5 elevi.",
+    "g": "Uită-te la primul pas: vă împărțiți în grupuri."
    },
    {
     "id": "f8l-3",
@@ -77333,7 +79274,7 @@ window.BANK = {
      "nimic"
     ],
     "a": 0,
-    "e": "Infos."
+    "e": "*Des informations et des photos* = informații și poze."
    },
    {
     "id": "f8l-4",
@@ -77374,7 +79315,7 @@ window.BANK = {
      "excursie la mare"
     ],
     "a": 0,
-    "e": "Croisière."
+    "e": "*Une croisière sur la Seine* = o plimbare cu vaporul pe Sena."
    },
    {
     "id": "f8l-6",
@@ -77383,7 +79324,8 @@ window.BANK = {
     "t": "tf",
     "q": "Orarele și prețurile nu se schimbă niciodată.",
     "a": false,
-    "e": "Se schimbă."
+    "e": "Se schimbă des. De aceea le verificați pe site-ul oficial.",
+    "g": "Muzeele își schimbă programul după sezon și sărbători."
    },
    {
     "id": "f8l-7",
@@ -77398,7 +79340,11 @@ window.BANK = {
      "se promenait"
     ],
     "a": 0,
-    "e": "Se promener."
+    "e": "*se promener* = a se plimba.",
+    "g": {
+     "1": "Lipsește pronumele: „a se plimba” are și în franceză un *se*.",
+     "2": "*Promène* e conjugat. Infinitivul se termină în *-er*."
+    }
    },
    {
     "id": "f8l-8",
@@ -77413,7 +79359,7 @@ window.BANK = {
      "o hartă"
     ],
     "a": 0,
-    "e": "Horaire."
+    "e": "*Un horaire* = un program."
    }
   ],
   "unit": "franceza-7-u8"
@@ -77436,7 +79382,10 @@ window.BANK = {
      "Décider le format"
     ],
     "a": 0,
-    "e": "Căutarea de informații."
+    "e": "*Chercher des informations* = a căuta informații. Lipitul și afișatul vin mai târziu.",
+    "g": {
+     "2": "*Coller* e după ce ai ales și scris textele. Întâi afli ceva despre animale."
+    }
    },
    {
     "id": "f6k-m2",
@@ -77451,7 +79400,7 @@ window.BANK = {
      "Coller"
     ],
     "a": 0,
-    "e": "Afișarea."
+    "e": "*Afficher le travail* = a afișa lucrarea, când e gata."
    },
    {
     "id": "f6k-m3",
@@ -77466,7 +79415,11 @@ window.BANK = {
      "d'une"
     ],
     "a": 0,
-    "e": "Se nourrir de + subst."
+    "e": "*Il se nourrit de gazelles.* Se nourrir de + subst.",
+    "g": {
+     "1": "Forma aceasta conține un articol. După *se nourrir de*, aici, substantivul stă fără el.",
+     "2": "Forma aceasta conține un articol. După *se nourrir de*, aici, substantivul stă fără el."
+    }
    },
    {
     "id": "f6k-m4",
@@ -77475,7 +79428,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pentru informații verifici sursa (de ex. IUCN, WWF).",
     "a": true,
-    "e": "Surse de încredere."
+    "e": "IUCN și WWF sunt organizații care se ocupă de animale, deci surse de încredere."
    },
    {
     "id": "f6k-1",
@@ -77490,7 +79443,7 @@ window.BANK = {
      "un arbore"
     ],
     "a": 0,
-    "e": "Pliant."
+    "e": "*Un dépliant* = un pliant."
    },
    {
     "id": "f6k-2",
@@ -77505,7 +79458,7 @@ window.BANK = {
      "la déclaration d'impôts"
     ],
     "a": 3,
-    "e": "Nu are legătură."
+    "e": "*La déclaration d'impôts* = declarația de impozite, fără legătură cu un zoo."
    },
    {
     "id": "f6k-3",
@@ -77529,7 +79482,7 @@ window.BANK = {
     "t": "tf",
     "q": "Afișezi lucrarea în clasă la sfârșit.",
     "a": true,
-    "e": "Ultimul pas."
+    "e": "*On affiche le travail en classe.*"
    },
    {
     "id": "f6k-5",
@@ -77538,13 +79491,13 @@ window.BANK = {
     "t": "mcq",
     "q": "„Il mesure…” se folosește pentru:",
     "o": [
-     "talie",
+     "mărime",
      "culoare",
      "hrană",
      "habitat"
     ],
     "a": 0,
-    "e": "Mărimea."
+    "e": "*Mesurer* = a măsura: *Il mesure deux mètres.*"
    },
    {
     "id": "f6k-6",
@@ -77559,7 +79512,7 @@ window.BANK = {
      "la forêt"
     ],
     "a": 0,
-    "e": "Savană (Africa)."
+    "e": "*Le guépard vit dans la savane.*"
    },
    {
     "id": "f6k-7",
@@ -77568,7 +79521,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Un pelage” înseamnă „blana unui animal”.",
     "a": true,
-    "e": "Pelaj."
+    "e": "*Le pelage* = blana, părul unui animal."
    },
    {
     "id": "f6k-8",
@@ -77583,7 +79536,7 @@ window.BANK = {
      "recettes"
     ],
     "a": 0,
-    "e": "Cuvinte-cheie."
+    "e": "*Menacé d'extinction* = amenințat cu dispariția."
    }
   ],
   "unit": "franceza-7-u6"
@@ -77606,7 +79559,10 @@ window.BANK = {
      "a tăia"
     ],
     "a": 0,
-    "e": "Mélanger."
+    "e": "*Mélanger* = a amesteca.",
+    "g": {
+     "1": "A turna e *verser*. *Mélanger* seamănă cu „melanj”, amestec."
+    }
    },
    {
     "id": "f3j-m2",
@@ -77621,7 +79577,7 @@ window.BANK = {
      "condițional"
     ],
     "a": 0,
-    "e": "Infinitiv."
+    "e": "La infinitiv, ca în orice rețetă: *mélanger, ajouter, cuire*."
    },
    {
     "id": "f3j-m3",
@@ -77636,7 +79592,11 @@ window.BANK = {
      "la"
     ],
     "a": 0,
-    "e": "De."
+    "e": "250 g *de farine*. După o cantitate vine doar *de*, fără articol.",
+    "g": {
+     "1": "Forma aceasta conține un articol. După o cantitate precisă rămâne doar prepoziția.",
+     "2": "Forma aceasta conține un articol. După o cantitate precisă rămâne doar prepoziția."
+    }
    },
    {
     "id": "f3j-m4",
@@ -77645,7 +79605,7 @@ window.BANK = {
     "t": "tf",
     "q": "Fotografiile trebuie să aibă licență liberă și sursa.",
     "a": true,
-    "e": "Sursa."
+    "e": "Scrii de unde e poza și folosești doar imagini cu licență liberă."
    },
    {
     "id": "f3j-1",
@@ -77660,7 +79620,7 @@ window.BANK = {
      "a spăla"
     ],
     "a": 0,
-    "e": "Ajouter."
+    "e": "*Ajouter* = a adăuga."
    },
    {
     "id": "f3j-2",
@@ -77675,7 +79635,7 @@ window.BANK = {
      "o farfurie"
     ],
     "a": 0,
-    "e": "Poêle."
+    "e": "*Une poêle* = o tigaie."
    },
    {
     "id": "f3j-3",
@@ -77690,7 +79650,7 @@ window.BANK = {
      "reposer"
     ],
     "a": 0,
-    "e": "Mélanger."
+    "e": "Întâi amesteci făina și ouăle; laptele, coptul și servitul vin după."
    },
    {
     "id": "f3j-4",
@@ -77725,7 +79685,7 @@ window.BANK = {
     "t": "tf",
     "q": "Rețeta are două părți: ingrediente și preparare.",
     "a": true,
-    "e": "Două."
+    "e": "*Les ingrédients* și *la préparation*."
    },
    {
     "id": "f3j-6",
@@ -77740,7 +79700,11 @@ window.BANK = {
      "de l'"
     ],
     "a": 0,
-    "e": "Du."
+    "e": "*On ajoute du lait.* Partitivul la masculin: *du*.",
+    "g": {
+     "1": "*De la* e pentru feminin. *Le lait* e masculin.",
+     "3": "*De l'* se pune înaintea unei vocale. *Lait* începe cu consoană."
+    }
    },
    {
     "id": "f3j-7",
@@ -77755,7 +79719,7 @@ window.BANK = {
      "un pachet de sare"
     ],
     "a": 0,
-    "e": "Pincée."
+    "e": "*Une pincée de sel* = un praf de sare."
    },
    {
     "id": "f3j-8",
@@ -77764,7 +79728,7 @@ window.BANK = {
     "t": "tf",
     "q": "Livretul are și o copertă.",
     "a": true,
-    "e": "Couverture."
+    "e": "*La couverture* = coperta (înseamnă și pătura!)."
    }
   ],
   "unit": "franceza-7-u3"
@@ -77802,7 +79766,7 @@ window.BANK = {
      "ilustrați"
     ],
     "a": 0,
-    "e": "Discuter."
+    "e": "Întâi discutați ce feluri vă plac, apoi alegeți, ilustrați și prezentați."
    },
    {
     "id": "f2k-m3",
@@ -77817,7 +79781,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "De la."
+    "e": "*de la farine*. Partitivul la feminin: *de la*.",
+    "g": {
+     "1": "*Du* e pentru masculin. Aici substantivul e feminin.",
+     "2": "*De l'* se pune înaintea unei vocale. *Farine* începe cu consoană.",
+     "3": "*Des* e pentru plural. Făina nu se numără."
+    }
    },
    {
     "id": "f2k-m4",
@@ -77826,7 +79795,7 @@ window.BANK = {
     "t": "tf",
     "q": "Felurile din top 5 au ingrediente.",
     "a": true,
-    "e": "Ingrédients."
+    "e": "La fiecare fel scrieți *les ingrédients*, cu articolul partitiv: *du riz, de la viande*."
    },
    {
     "id": "f2k-1",
@@ -77841,7 +79810,7 @@ window.BANK = {
      "ilustrați"
     ],
     "a": 0,
-    "e": "Voter."
+    "e": "La sfârșit prezentați meniul, iar clasa votează."
    },
    {
     "id": "f2k-2",
@@ -77856,7 +79825,7 @@ window.BANK = {
      "a cumpăra"
     ],
     "a": 0,
-    "e": "Voter."
+    "e": "*Voter* = a vota."
    },
    {
     "id": "f2k-3",
@@ -77871,7 +79840,7 @@ window.BANK = {
      "rece"
     ],
     "a": 0,
-    "e": "Savoureux."
+    "e": "*Savoureux* = gustos."
    },
    {
     "id": "f2k-4",
@@ -77906,7 +79875,7 @@ window.BANK = {
     "t": "tf",
     "q": "Imaginile trebuie să aibă licență liberă.",
     "a": true,
-    "e": "Cu sursa."
+    "e": "Alegeți imagini cu licență liberă și scrieți de unde sunt."
    },
    {
     "id": "f2k-6",
@@ -77921,7 +79890,12 @@ window.BANK = {
      "de l'"
     ],
     "a": 0,
-    "e": "Des."
+    "e": "*des œufs*. La plural: *des*.",
+    "g": {
+     "1": "Forma aleasă e la singular, iar *œufs* e la plural.",
+     "2": "Forma aleasă e la singular, iar *œufs* e la plural.",
+     "3": "Forma aleasă e la singular, iar *œufs* e la plural."
+    }
    },
    {
     "id": "f2k-7",
@@ -77936,7 +79910,7 @@ window.BANK = {
      "les frites"
     ],
     "a": 0,
-    "e": "Choux farcis."
+    "e": "*Les choux farcis* = varza umplută, adică sarmalele."
    },
    {
     "id": "f2k-8",
@@ -77945,7 +79919,7 @@ window.BANK = {
     "t": "tf",
     "q": "Compari top 5-ul tău cu al colegilor.",
     "a": true,
-    "e": "Comparați."
+    "e": "Comparați listele și vedeți ce feluri apar la mai mulți."
    }
   ],
   "unit": "franceza-7-u2"
@@ -77968,7 +79942,7 @@ window.BANK = {
      "vot"
     ],
     "a": 0,
-    "e": "Grupuri."
+    "e": "Întâi vă împărțiți în grupuri de câte șase."
    },
    {
     "id": "f7j-m2",
@@ -77983,7 +79957,7 @@ window.BANK = {
      "un dicționar"
     ],
     "a": 0,
-    "e": "Diaporama."
+    "e": "*Un diaporama* = o prezentare cu diapozitive."
    },
    {
     "id": "f7j-m3",
@@ -77998,7 +79972,7 @@ window.BANK = {
      "orașul"
     ],
     "a": 0,
-    "e": "Superficie."
+    "e": "*La superficie* = suprafața."
    },
    {
     "id": "f7j-m4",
@@ -78007,7 +79981,7 @@ window.BANK = {
     "t": "tf",
     "q": "Franța are 13 regiuni metropolitane.",
     "a": true,
-    "e": "13."
+    "e": "13 regiuni în Europa; mai sunt și cele de peste mări."
    },
    {
     "id": "f7j-1",
@@ -78022,7 +79996,7 @@ window.BANK = {
      "documentarea"
     ],
     "a": 0,
-    "e": "Orală."
+    "e": "La sfârșit prezentați oral regiunea în fața clasei."
    },
    {
     "id": "f7j-2",
@@ -78037,7 +80011,7 @@ window.BANK = {
      "unul"
     ],
     "a": 0,
-    "e": "Șase."
+    "e": "Proiectul se face în grupuri de șase elevi."
    },
    {
     "id": "f7j-3",
@@ -78052,7 +80026,7 @@ window.BANK = {
      "drumurile"
     ],
     "a": 0,
-    "e": "Habitants."
+    "e": "*Les habitants* = locuitorii."
    },
    {
     "id": "f7j-4",
@@ -78087,7 +80061,7 @@ window.BANK = {
     "t": "tf",
     "q": "Imaginile au nevoie de sursă și licență liberă.",
     "a": true,
-    "e": "Sursa."
+    "e": "Alegeți imagini cu licență liberă și scrieți de unde sunt."
    },
    {
     "id": "f7j-6",
@@ -78102,7 +80076,7 @@ window.BANK = {
      "prețul"
     ],
     "a": 0,
-    "e": "Locul."
+    "e": "*Où* = unde: *Elle est située dans l'est de la France.*"
    },
    {
     "id": "f7j-7",
@@ -78111,7 +80085,7 @@ window.BANK = {
     "t": "tf",
     "q": "Prezentarea se termină cu întrebările colegilor.",
     "a": true,
-    "e": "Répondre."
+    "e": "La final răspundeți la întrebările colegilor."
    },
    {
     "id": "f7j-8",
@@ -78126,7 +80100,10 @@ window.BANK = {
      "plural"
     ],
     "a": 0,
-    "e": "La région."
+    "e": "*Une région, la région*: feminin.",
+    "g": {
+     "1": "*Une* arată genul: *un* ar fi masculin."
+    }
    }
   ],
   "unit": "franceza-7-u7"
@@ -78149,7 +80126,7 @@ window.BANK = {
      "scrieți textul"
     ],
     "a": 0,
-    "e": "Alegerea."
+    "e": "Întâi alegeți specialitatea, apoi căutați informații despre ea."
    },
    {
     "id": "f1k-m2",
@@ -78164,7 +80141,7 @@ window.BANK = {
      "prețurile"
     ],
     "a": 0,
-    "e": "Ingrediente."
+    "e": "*Les ingrédients* = ingredientele."
    },
    {
     "id": "f1k-m3",
@@ -78179,7 +80156,12 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "De la."
+    "e": "*de la farine*. Partitivul la feminin: *de la*.",
+    "g": {
+     "1": "*Du* e pentru masculin. Aici substantivul e feminin.",
+     "2": "*De l'* se pune înaintea unei vocale. *Farine* începe cu consoană.",
+     "3": "*Des* e pentru plural. Făina nu se numără."
+    }
    },
    {
     "id": "f1k-m4",
@@ -78188,7 +80170,7 @@ window.BANK = {
     "t": "tf",
     "q": "Imaginile folosite trebuie să aibă o licență liberă.",
     "a": true,
-    "e": "Cu sursa."
+    "e": "Alegeți imagini cu licență liberă și scrieți de unde sunt."
    },
    {
     "id": "f1k-1",
@@ -78203,7 +80185,7 @@ window.BANK = {
      "ilustrați"
     ],
     "a": 0,
-    "e": "Présenter."
+    "e": "La sfârșit prezentați specialitatea în fața clasei."
    },
    {
     "id": "f1k-2",
@@ -78218,7 +80200,7 @@ window.BANK = {
      "doar o poză"
     ],
     "a": 0,
-    "e": "Complet."
+    "e": "Spuneți cum se numește, de unde vine, ce conține și cum se face."
    },
    {
     "id": "f1k-3",
@@ -78233,7 +80215,12 @@ window.BANK = {
      "de l'"
     ],
     "a": 0,
-    "e": "Des."
+    "e": "*des œufs*. La plural: *des*.",
+    "g": {
+     "1": "Forma aleasă e la singular, iar *œufs* e la plural.",
+     "2": "Forma aleasă e la singular, iar *œufs* e la plural.",
+     "3": "Forma aleasă e la singular, iar *œufs* e la plural."
+    }
    },
    {
     "id": "f1k-4",
@@ -78268,7 +80255,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Les choux farcis” sunt sarmale (varză umplută).",
     "a": true,
-    "e": "Choux farcis."
+    "e": "*Les choux farcis* = varza umplută, adică sarmalele."
    },
    {
     "id": "f1k-6",
@@ -78283,7 +80270,10 @@ window.BANK = {
      "prea puțină brânză"
     ],
     "a": 0,
-    "e": "Beaucoup."
+    "e": "*Beaucoup de fromage* = multă brânză.",
+    "g": {
+     "1": "Puțină e *peu de*. *Beaucoup* e contrariul."
+    }
    },
    {
     "id": "f1k-7",
@@ -78292,7 +80282,7 @@ window.BANK = {
     "t": "tf",
     "q": "Textul are 5–6 propoziții.",
     "a": true,
-    "e": "Scurt."
+    "e": "Un text scurt: 5–6 propoziții."
    },
    {
     "id": "f1k-8",
@@ -78307,7 +80297,7 @@ window.BANK = {
      "de la vecin"
     ],
     "a": 0,
-    "e": "Internet."
+    "e": "*J'explore Internet* = caut pe internet."
    }
   ],
   "unit": "franceza-7-u1"
@@ -78330,7 +80320,12 @@ window.BANK = {
      "lui"
     ],
     "a": 0,
-    "e": "Les."
+    "e": "*J'invite mes amis → Je les invite.* *Mes amis* e la plural, deci *les*.",
+    "g": {
+     "1": "*Le* e singular. *Mes amis* e plural.",
+     "2": "*La* e feminin singular. *Mes amis* e plural.",
+     "3": "*Lui* înseamnă „lui, ei”. *Inviter* cere „pe cine?”."
+    }
    },
    {
     "id": "f3g-m2",
@@ -78345,7 +80340,12 @@ window.BANK = {
      "l'"
     ],
     "a": 0,
-    "e": "La."
+    "e": "*Je salue la voisine → Je la salue.* *La voisine* e feminin singular, deci *la*.",
+    "g": {
+     "1": "*Le* e masculin. *La voisine* e feminin.",
+     "2": "*Les* e plural. *La voisine* e una singură.",
+     "3": "*L'* se pune doar înaintea unei vocale. *Salue* începe cu consoană."
+    }
    },
    {
     "id": "f3g-m3",
@@ -78360,7 +80360,12 @@ window.BANK = {
      "l'"
     ],
     "a": 0,
-    "e": "Le."
+    "e": "*Tu lis le livre → Tu le lis.* *Le livre* e masculin singular, deci *le*.",
+    "g": {
+     "1": "*La* e feminin. *Le livre* e masculin.",
+     "2": "*Les* e plural. *Le livre* e unul singur.",
+     "3": "*L'* se pune doar înaintea unei vocale. *Lis* începe cu consoană."
+    }
    },
    {
     "id": "f3g-m4",
@@ -78369,7 +80374,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pronumele COD stă după verb (la indicativ).",
     "a": false,
-    "e": "Înainte."
+    "e": "La indicativ, pronumele stă înaintea verbului: *Je le regarde.* Doar la imperativul afirmativ trece după: *Regarde-le !*",
+    "g": "Dacă te-ai gândit la *Regarde-le !*, acela e imperativul. La indicativ e ca în română: „îl văd”."
    },
    {
     "id": "f3g-1",
@@ -78384,7 +80390,11 @@ window.BANK = {
      "nous"
     ],
     "a": 0,
-    "e": "Vous."
+    "e": "*Vous* e persoana a doua plural: *Je vous invite* = vă invit.",
+    "g": {
+     "1": "*Te* e pentru un singur „tu”. Se cere pluralul.",
+     "3": "*Nous* e persoana întâi, „pe noi”."
+    }
    },
    {
     "id": "f3g-2",
@@ -78399,7 +80409,7 @@ window.BANK = {
      "s'"
     ],
     "a": 0,
-    "e": "T'."
+    "e": "*Te* pierde vocala: *Je t'invite* = te invit."
    },
    {
     "id": "f3g-3",
@@ -78414,7 +80424,11 @@ window.BANK = {
      "te"
     ],
     "a": 0,
-    "e": "Nous."
+    "e": "*Il nous attend.* *Nous* = pe noi, înaintea verbului.",
+    "g": {
+     "1": "*Vous* înseamnă „pe voi”. Se cere „pe noi”.",
+     "2": "*Les* înseamnă „pe ei”. Se cere „pe noi”."
+    }
    },
    {
     "id": "f3g-4",
@@ -78449,7 +80463,7 @@ window.BANK = {
     "t": "tf",
     "q": "Negația: „Je ne la regarde pas.”",
     "a": true,
-    "e": "Corect."
+    "e": "*Ne* și *pas* încadrează pronumele și verbul: *Je ne la regarde pas.*"
    },
    {
     "id": "f3g-6",
@@ -78464,7 +80478,12 @@ window.BANK = {
      "Ne regarde pas-le !"
     ],
     "a": 0,
-    "e": "Ne le … pas."
+    "e": "*Ne le regarde pas !* La imperativul negativ, pronumele revine înaintea verbului.",
+    "g": {
+     "1": "*Ne* nu se leagă de verb, iar la negativ pronumele revine în față.",
+     "2": "După verb stă pronumele la ordinul afirmativ. La negativ revine în față.",
+     "3": "După verb stă pronumele la ordinul afirmativ. La negativ revine în față."
+    }
    },
    {
     "id": "f3g-7",
@@ -78479,7 +80498,12 @@ window.BANK = {
      "Regardele !"
     ],
     "a": 0,
-    "e": "Cratimă."
+    "e": "*Regarde-le !* La imperativul afirmativ, pronumele stă după verb, cu cratimă.",
+    "g": {
+     "1": "*Le regarde* ar fi din *il le regarde*. La un ordin afirmativ, pronumele trece după verb.",
+     "2": "Locul e bun, dar între verb și pronume lipsește un semn.",
+     "3": "Verbul și pronumele nu se lipesc direct. Se leagă cu un semn."
+    }
    },
    {
     "id": "f3g-8",
@@ -78488,7 +80512,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Les” poate înlocui un substantiv masculin plural.",
     "a": true,
-    "e": "Les."
+    "e": "*Les* înlocuiește orice plural, masculin sau feminin: *mes amis, mes amies → les*."
    }
   ],
   "unit": "franceza-7-u3"
@@ -78511,7 +80535,11 @@ window.BANK = {
      "Que"
     ],
     "a": 0,
-    "e": "C'est."
+    "e": "*C'est facile.* Înaintea lui *est*, *ça* devine *c'*.",
+    "g": {
+     "1": "*Ça* nu stă înaintea lui *est*. Se folosește forma scurtă, cu apostrof.",
+     "2": "*Ce qui* cere două verbe: *Ce qui me plaît, c'est…*. Aici e unul singur."
+    }
    },
    {
     "id": "f8g-m2",
@@ -78526,7 +80554,7 @@ window.BANK = {
      "adjectiv"
     ],
     "a": 0,
-    "e": "Plural."
+    "e": "*C'est* + singular, *ce sont* + plural: *C'est mon ami. Ce sont mes amis.*"
    },
    {
     "id": "f8g-m3",
@@ -78541,7 +80569,10 @@ window.BANK = {
      "Ajunge!"
     ],
     "a": 0,
-    "e": "Comme ci."
+    "e": "*Comme ci, comme ça* = așa și așa, nici bine, nici rău.",
+    "g": {
+     "1": "„Ce mai faci?” e *Comment ça va ?*. *Comme ci, comme ça* e un răspuns."
+    }
    },
    {
     "id": "f8g-m4",
@@ -78550,7 +80581,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Ça y est !” înseamnă „Gata!”.",
     "a": true,
-    "e": "Ça y est."
+    "e": "*Ça y est !* se spune când ai terminat ceva sau când s-a întâmplat, în sfârșit."
    },
    {
     "id": "f8g-1",
@@ -78565,7 +80596,12 @@ window.BANK = {
      "Que"
     ],
     "a": 0,
-    "e": "Ce que."
+    "e": "*Ce que j'aime, c'est la musique.* *Ce que* = ceea ce, urmat de subiect: *ce que j'aime*.",
+    "g": {
+     "3": "*Que* singur nu poate începe propoziția. Lipsește „ceea”.",
+     "1": "*Ça* nu stă înaintea lui *que*. Există o formă mai scurtă.",
+     "2": "*C'* se pune înaintea unei vocale, ca în *c'est*. Aici urmează *que*."
+    }
    },
    {
     "id": "f8g-2",
@@ -78580,7 +80616,11 @@ window.BANK = {
      "ceci est"
     ],
     "a": 0,
-    "e": "Adore ça."
+    "e": "*Les jeux vidéo, il adore ça.* După verb se folosește *ça*.",
+    "g": {
+     "1": "Forma aceasta nu poate sta singură după verb. E nevoie de cea lungă.",
+     "2": "Forma aceasta nu poate sta singură după verb. E nevoie de cea lungă."
+    }
    },
    {
     "id": "f8g-3",
@@ -78595,7 +80635,11 @@ window.BANK = {
      "Ce"
     ],
     "a": 0,
-    "e": "Ce qui."
+    "e": "*Ce qui me plaît, ce sont les voyages.* *Ce qui* e chiar subiectul: ceea ce îmi place.",
+    "g": {
+     "1": "*Ça* nu stă înaintea lui *qui*. Există o formă mai scurtă.",
+     "3": "Lipsește legătura cu verbul: *me plaît* are nevoie de un subiect, „ceea ce”."
+    }
    },
    {
     "id": "f8g-4",
@@ -78630,7 +80674,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ça est difficile” e corect.",
     "a": false,
-    "e": "C'est."
+    "e": "Înaintea lui *est* se folosește *c'*: *C'est difficile.*",
+    "g": "*Ça* nu stă înaintea lui *est*. Se folosește forma scurtă, cu apostrof."
    },
    {
     "id": "f8g-6",
@@ -78645,7 +80690,10 @@ window.BANK = {
      "Ai bilete?"
     ],
     "a": 0,
-    "e": "Ça te dit."
+    "e": "*Ça te dit d'aller au cinéma ?* = Te tentează să mergi la cinema?",
+    "g": {
+     "1": "*Ça te dit* e o invitație: întreabă dacă ai chef."
+    }
    },
    {
     "id": "f8g-7",
@@ -78654,7 +80702,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ce sont mes copains” este corect.",
     "a": true,
-    "e": "Plural."
+    "e": "*Mes copains* e la plural, deci *ce sont*, nu *c'est*.",
+    "g": "*C'est* e pentru singular. *Mes copains* sunt mai mulți."
    },
    {
     "id": "f8g-8",
@@ -78664,12 +80713,16 @@ window.BANK = {
     "q": "„___ n'est pas grave.”",
     "o": [
      "Ce",
-     "Ça",
+     "Que",
      "C'",
      "Ceux"
     ],
     "a": 0,
-    "e": "Ce n'est pas."
+    "e": "*Ce n'est pas grave.* Înaintea lui *n'* se folosește *ce*, întreg.",
+    "g": {
+     "2": "*C'* se pune înaintea unei vocale. *N'* începe cu consoană.",
+     "3": "*Ceux* înseamnă „cei” și cere pluralul. Aici e *n'est*."
+    }
    }
   ],
   "unit": "franceza-7-u8"
@@ -78692,7 +80745,11 @@ window.BANK = {
      "En"
     ],
     "a": 0,
-    "e": "Avoir besoin de."
+    "e": "*De quoi as-tu besoin ?* *Avoir besoin de*: prepoziția trece la început.",
+    "g": {
+     "1": "Expresia e *avoir besoin de*. Prepoziția lui *besoin* vine în față.",
+     "2": "*Sur* merge cu *compter*. *Avoir besoin* cere altă prepoziție."
+    }
    },
    {
     "id": "f6f-m2",
@@ -78707,7 +80764,11 @@ window.BANK = {
      "De"
     ],
     "a": 0,
-    "e": "Avec quoi."
+    "e": "*Avec quoi écris-tu ?* = cu ce scrii? Răspuns: *Avec un stylo.*",
+    "g": {
+     "1": "*Sur quoi* ar întreba pe ce scrii. Se cere „cu ce”.",
+     "3": "*De* nu înseamnă „cu”. Se cere instrumentul."
+    }
    },
    {
     "id": "f6f-m3",
@@ -78722,7 +80783,11 @@ window.BANK = {
      "Qu'est-ce fais-tu ?"
     ],
     "a": 0,
-    "e": "Tu fais quoi ?"
+    "e": "*Tu fais quoi ?* În limba familiară, *quoi* stă la sfârșit, după verb.",
+    "g": {
+     "1": "*Quoi* nu stă la început fără prepoziție. În limba familiară merge la sfârșit.",
+     "3": "Lipsește o parte din *Qu'est-ce que*."
+    }
    },
    {
     "id": "f6f-m4",
@@ -78737,14 +80802,18 @@ window.BANK = {
      "totul"
     ],
     "a": 0,
-    "e": "Rien de spécial."
+    "e": "*Rien de spécial* = nimic special.",
+    "g": {
+     "1": "Ceva special e *quelque chose de spécial*. *Rien* înseamnă nimic.",
+     "2": "Nimeni e *personne*. *Rien* e pentru lucruri."
+    }
    },
    {
     "id": "f6f-1",
     "at": "final",
     "sec": "prepositions",
     "t": "mcq",
-    "q": "„À ___ penses-tu ?”",
+    "q": "„À ___ penses-tu ?” (la ce lucru)",
     "o": [
      "quoi",
      "que",
@@ -78752,7 +80821,12 @@ window.BANK = {
      "quel"
     ],
     "a": 0,
-    "e": "À quoi."
+    "e": "*À quoi penses-tu ?* *Penser à* quelque chose. După o prepoziție, *que* devine *quoi*.",
+    "g": {
+     "1": "*Que* nu stă după o prepoziție. După ea își schimbă forma.",
+     "2": "*Qui* întreabă despre o persoană. Aici e vorba de un lucru.",
+     "3": "*Quel* cere un substantiv după el: *quel livre*."
+    }
    },
    {
     "id": "f6f-2",
@@ -78767,7 +80841,11 @@ window.BANK = {
      "quand"
     ],
     "a": 0,
-    "e": "Sur quoi."
+    "e": "*Sur quoi comptes-tu ?* *Compter sur* quelque chose. După o prepoziție, *que* devine *quoi*.",
+    "g": {
+     "1": "*Que* nu stă după o prepoziție. După ea își schimbă forma.",
+     "2": "*Quel* cere un substantiv după el: *quel livre*."
+    }
    },
    {
     "id": "f6f-3",
@@ -78782,7 +80860,11 @@ window.BANK = {
      "Fais quoi ?"
     ],
     "a": 0,
-    "e": "Qu'est-ce que."
+    "e": "*Qu'est-ce que tu fais ?* e forma standard; *Tu fais quoi ?* e cea familiară.",
+    "g": {
+     "1": "Aceasta e varianta familiară: *quoi* e la sfârșit.",
+     "2": "*Quoi* nu stă la început fără prepoziție."
+    }
    },
    {
     "id": "f6f-4",
@@ -78822,7 +80904,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Quoi tu fais ?” e corect.",
     "a": false,
-    "e": "Corect: Tu fais quoi ?"
+    "e": "*Quoi* nu începe singur întrebarea. Corect: *Tu fais quoi ?* sau *Qu'est-ce que tu fais ?*",
+    "g": "În română spui „ce faci?”, cu „ce” în față. În franceză *quoi* singur nu începe întrebarea."
    },
    {
     "id": "f6f-7",
@@ -78837,7 +80920,12 @@ window.BANK = {
      "Quoi t'intéresses ?"
     ],
     "a": 0,
-    "e": "S'intéresser à."
+    "e": "*S'intéresser à* quelque chose → *À quoi t'intéresses-tu ?*",
+    "g": {
+     "1": "Prepoziția din întrebare e cea din propoziție. Uită-te după *m'intéresse*.",
+     "2": "Prepoziția din întrebare e cea din propoziție. Uită-te după *m'intéresse*.",
+     "3": "Lipsește prepoziția. Uită-te ce urmează după *m'intéresse*."
+    }
    },
    {
     "id": "f6f-8",
@@ -78852,7 +80940,12 @@ window.BANK = {
      "Sur quoi parlez-vous ?"
     ],
     "a": 0,
-    "e": "Parler de."
+    "e": "*Parler de* quelque chose → *De quoi parlez-vous ?*",
+    "g": {
+     "1": "Prepoziția din întrebare e cea din propoziție. Uită-te după *parlons*.",
+     "2": "Prepoziția din întrebare e cea din propoziție. Uită-te după *parlons*.",
+     "3": "Prepoziția din întrebare e cea din propoziție. Uită-te după *parlons*."
+    }
    }
   ],
   "unit": "franceza-7-u6"
@@ -78875,7 +80968,11 @@ window.BANK = {
      "jamais"
     ],
     "a": 1,
-    "e": "Quelqu'un → personne."
+    "e": "Quelqu'un → personne.",
+    "g": {
+     "0": "*Rien* e pentru lucruri. *Quelqu'un* e o persoană.",
+     "3": "*Jamais* înseamnă „niciodată” și ține de timp."
+    }
    },
    {
     "id": "f6e-m2",
@@ -78890,7 +80987,11 @@ window.BANK = {
      "pas"
     ],
     "a": 0,
-    "e": "Quelque chose → rien."
+    "e": "Quelque chose → rien.",
+    "g": {
+     "1": "*Personne* e pentru oameni. *Quelque chose* e un lucru.",
+     "2": "*Jamais* înseamnă „niciodată” și ține de timp."
+    }
    },
    {
     "id": "f6e-m3",
@@ -78905,7 +81006,12 @@ window.BANK = {
      "Je pas vois personne."
     ],
     "a": 1,
-    "e": "Ne + verb + personne."
+    "e": "*Je ne vois personne.* *Personne* ține locul lui *pas*.",
+    "g": {
+     "0": "În română spui „nu văd pe nimeni”, cu două negații. Și în franceză sunt două: lipsește *ne*.",
+     "2": "*Pas* e în plus: *personne* îi ține locul.",
+     "3": "*Pas* nu stă înaintea verbului, iar aici nici nu e nevoie de el."
+    }
    },
    {
     "id": "f6e-m4",
@@ -78920,7 +81026,11 @@ window.BANK = {
      "de"
     ],
     "a": 0,
-    "e": "Rien ne me plaît."
+    "e": "*Rien ne me plaît.* *Rien* poate fi subiect, dar *ne* rămâne.",
+    "g": {
+     "1": "*N'* se pune înaintea unei vocale. *Me* începe cu consoană.",
+     "2": "*Pas* e în plus: *rien* e deja o negație. Lipsește cealaltă parte."
+    }
    },
    {
     "id": "f6e-1",
@@ -78935,7 +81045,11 @@ window.BANK = {
      "des"
     ],
     "a": 0,
-    "e": "Quelque chose de bon."
+    "e": "*Quelque chose de bon.* *Quelque chose* + *de* + adjectiv.",
+    "g": {
+     "1": "Forma aceasta conține un articol. După *quelque chose* urmează doar prepoziția.",
+     "3": "Forma aceasta conține un articol. După *quelque chose* urmează doar prepoziția."
+    }
    },
    {
     "id": "f6e-2",
@@ -78950,7 +81064,12 @@ window.BANK = {
      "des"
     ],
     "a": 1,
-    "e": "D' înainte de vocală."
+    "e": "*Il ne trouve rien d'intéressant.* D' înainte de vocală.",
+    "g": {
+     "0": "Prepoziția e bună, dar *intéressant* începe cu vocală.",
+     "2": "Forma aceasta conține un articol. După *rien* urmează doar prepoziția.",
+     "3": "Forma aceasta conține un articol. După *rien* urmează doar prepoziția."
+    }
    },
    {
     "id": "f6e-3",
@@ -78965,7 +81084,11 @@ window.BANK = {
      "quelqu'un"
     ],
     "a": 0,
-    "e": "Ne … rien (nimic)."
+    "e": "*Je ne veux rien acheter.* Ne … rien (nimic).",
+    "g": {
+     "1": "*Personne* înseamnă „pe nimeni”. De cumpărat cumperi lucruri.",
+     "3": "*Quelqu'un* înseamnă „cineva”. Propoziția e negativă."
+    }
    },
    {
     "id": "f6e-4",
@@ -78996,7 +81119,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Personne n'a téléphoné” înseamnă „Nimeni n-a telefonat”.",
     "a": true,
-    "e": "Personne ne … = nimeni."
+    "e": "Personne ne … = nimeni.",
+    "g": "*Une personne* e o persoană, dar cu *ne* și fără articol sensul se întoarce."
    },
    {
     "id": "f6e-6",
@@ -79005,7 +81129,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Léa est une personne calme”: aici „personne” este un pronume negativ.",
     "a": false,
-    "e": "Aici e un substantiv: o persoană."
+    "e": "Aici e un substantiv: o persoană.",
+    "g": "Uită-te la articol: *une personne* e un substantiv. Pronumele negativ nu are articol."
    },
    {
     "id": "f6e-7",
@@ -79020,7 +81145,10 @@ window.BANK = {
      "jamais"
     ],
     "a": 0,
-    "e": "Rien."
+    "e": "*Non, je n'entends rien.* *Quelque chose → ne … rien*.",
+    "g": {
+     "1": "*Personne* e pentru oameni. *Quelque chose* e un lucru."
+    }
    },
    {
     "id": "f6e-8",
@@ -79035,7 +81163,10 @@ window.BANK = {
      "ne"
     ],
     "a": 0,
-    "e": "Personne."
+    "e": "*Non, personne n'a besoin d'aide.* *Quelqu'un → personne ne*.",
+    "g": {
+     "1": "*Rien* e pentru lucruri. *Quelqu'un* e o persoană."
+    }
    }
   ],
   "unit": "franceza-7-u6"
@@ -79058,7 +81189,10 @@ window.BANK = {
      "niciodată"
     ],
     "a": 0,
-    "e": "Mai întâi."
+    "e": "*D'abord* = mai întâi.",
+    "g": {
+     "1": "Apoi e *puis* sau *ensuite*. *D'abord* e primul pas."
+    }
    },
    {
     "id": "f2c-m2",
@@ -79073,7 +81207,10 @@ window.BANK = {
      "poate"
     ],
     "a": 0,
-    "e": "Enfin."
+    "e": "*Enfin* = în sfârșit.",
+    "g": {
+     "1": "„Mai întâi” e *d'abord*. *Enfin* conține *fin*, sfârșit."
+    }
    },
    {
     "id": "f2c-m3",
@@ -79088,7 +81225,10 @@ window.BANK = {
      "vers"
     ],
     "a": 0,
-    "e": "Et."
+    "e": "*Entre 8 h et 13 h.* *Entre … et …* = între … și ….",
+    "g": {
+     "1": "*À* merge cu *de*: *de 8 h à 13 h*. *Entre* are altă pereche, ca „între… și…”."
+    }
    },
    {
     "id": "f2c-m4",
@@ -79097,7 +81237,7 @@ window.BANK = {
     "t": "tf",
     "q": "Povestim ziua la prezent.",
     "a": true,
-    "e": "Prezent."
+    "e": "Povestim obiceiuri, deci folosim prezentul: *je me lève, je mange*."
    },
    {
     "id": "f2c-1",
@@ -79112,7 +81252,7 @@ window.BANK = {
      "mereu"
     ],
     "a": 0,
-    "e": "Puis."
+    "e": "*Puis* = apoi."
    },
    {
     "id": "f2c-2",
@@ -79127,7 +81267,11 @@ window.BANK = {
      "vers de 17 h"
     ],
     "a": 0,
-    "e": "À 17 h."
+    "e": "*à 17 h* = la ora 17.",
+    "g": {
+     "1": "*Au* conține un articol. Ora stă fără articol.",
+     "2": "*Dans 17 heures* înseamnă „peste 17 ore”."
+    }
    },
    {
     "id": "f2c-3",
@@ -79142,7 +81286,10 @@ window.BANK = {
      "înainte de ora 8"
     ],
     "a": 0,
-    "e": "Vers."
+    "e": "*Vers 8 heures* = în jur de ora 8.",
+    "g": {
+     "1": "„Exact la ora 8” e *à 8 heures*. *Vers* lasă câteva minute în plus sau în minus."
+    }
    },
    {
     "id": "f2c-4",
@@ -79177,7 +81324,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Il se lève” se scrie „il se lèves”.",
     "a": false,
-    "e": "Se lève."
+    "e": "*Il se lève*: la *il* nu se pune *-s*. *-s* e la *tu te lèves*.",
+    "g": "*-s* e la *tu te lèves*. Se aude la fel, dar la *il* nu se scrie."
    },
    {
     "id": "f2c-6",
@@ -79192,7 +81340,7 @@ window.BANK = {
      "déjeuner"
     ],
     "a": 0,
-    "e": "7 h 15."
+    "e": "*Se lever*, la 7 h 15."
    },
    {
     "id": "f2c-7",
@@ -79207,7 +81355,7 @@ window.BANK = {
      "Mina"
     ],
     "a": 0,
-    "e": "Théo."
+    "e": "În agenda lui Théo, la 17 h, scrie *entraînement de football*."
    },
    {
     "id": "f2c-8",
@@ -79216,7 +81364,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Enfin” se folosește la sfârșitul poveștii.",
     "a": true,
-    "e": "Sfârșit."
+    "e": "*D'abord, puis, ensuite, enfin*: *enfin* e ultimul."
    }
   ],
   "unit": "franceza-7-u2"
@@ -79239,7 +81387,10 @@ window.BANK = {
      "o sanie"
     ],
     "a": 0,
-    "e": "Buștean."
+    "e": "*Une bûche* = un buștean pentru foc. Tortul a primit numele de la el.",
+    "g": {
+     "1": "Tortul poartă numele acesta pentru forma lui. Întrebarea cere sensul de la origine."
+    }
    },
    {
     "id": "f3i-m2",
@@ -79254,7 +81405,7 @@ window.BANK = {
      "cerc"
     ],
     "a": 0,
-    "e": "Buștean."
+    "e": "*La bûche* înseamnă buștean, iar tortul îi imită forma."
    },
    {
     "id": "f3i-m3",
@@ -79269,7 +81420,7 @@ window.BANK = {
      "Spania"
     ],
     "a": 0,
-    "e": "Italia."
+    "e": "*Le panettone* e un cozonac din Italia, de la Milano."
    },
    {
     "id": "f3i-m4",
@@ -79278,7 +81429,7 @@ window.BANK = {
     "t": "tf",
     "q": "Melomakarona sunt din Grecia.",
     "a": true,
-    "e": "Grecia."
+    "e": "*Melomakarona* = fursecuri grecești cu miere și nuci."
    },
    {
     "id": "f3i-1",
@@ -79293,7 +81444,7 @@ window.BANK = {
      "un pahar"
     ],
     "a": 0,
-    "e": "Four."
+    "e": "*Un four* = un cuptor."
    },
    {
     "id": "f3i-2",
@@ -79308,7 +81459,7 @@ window.BANK = {
      "a mânca"
     ],
     "a": 0,
-    "e": "Rouler."
+    "e": "*Rouler* = a rula."
    },
    {
     "id": "f3i-3",
@@ -79323,7 +81474,7 @@ window.BANK = {
      "cu mâna"
     ],
     "a": 0,
-    "e": "Fourchette."
+    "e": "*Avec une fourchette*: dungile ei seamănă cu scoarța copacului."
    },
    {
     "id": "f3i-4",
@@ -79358,7 +81509,7 @@ window.BANK = {
     "t": "tf",
     "q": "Tortul bûche e făcut doar din legume.",
     "a": false,
-    "e": "Ouă, zahăr, ciocolată."
+    "e": "Are ouă, zahăr, făină și ciocolată."
    },
    {
     "id": "f3i-6",
@@ -79373,7 +81524,7 @@ window.BANK = {
      "servești"
     ],
     "a": 0,
-    "e": "Séparer."
+    "e": "*Séparer les blancs des jaunes*. Coptul, rulatul și decorul vin după."
    },
    {
     "id": "f3i-7",
@@ -79382,7 +81533,7 @@ window.BANK = {
     "t": "tf",
     "q": "Tradiția bușteanului vine dintr-o obișnuință din noaptea de Crăciun.",
     "a": true,
-    "e": "Șemineu."
+    "e": "Un buștean mare ardea în șemineu în noaptea de Crăciun."
    },
    {
     "id": "f3i-8",
@@ -79397,7 +81548,7 @@ window.BANK = {
      "o scară"
     ],
     "a": 0,
-    "e": "Cheminée."
+    "e": "*Une cheminée* = un șemineu."
    }
   ],
   "unit": "franceza-7-u3"
@@ -79420,7 +81571,7 @@ window.BANK = {
      "un fruct"
     ],
     "a": 0,
-    "e": "Tartină."
+    "e": "*Une tartine* = o felie de pâine cu unt, gem sau miere."
    },
    {
     "id": "f2j-m2",
@@ -79435,7 +81586,7 @@ window.BANK = {
      "la cină"
     ],
     "a": 0,
-    "e": "Weekend."
+    "e": "După manual, *les viennoiseries* se mănâncă mai ales *le week-end*."
    },
    {
     "id": "f2j-m3",
@@ -79450,16 +81601,16 @@ window.BANK = {
      "un dulce"
     ],
     "a": 0,
-    "e": "Boisson chaude."
+    "e": "*Du café* = o băutură caldă."
    },
    {
     "id": "f2j-m4",
     "at": "repas",
     "sec": "repas",
     "t": "tf",
-    "q": "Micul dejun are cinci categorii de aliment.",
+    "q": "Micul dejun are cinci categorii de alimente.",
     "a": true,
-    "e": "Cinq."
+    "e": "Sunt cinci: băutură caldă, produs din cereale, lactat, fruct (sau suc) și ceva dulce."
    },
    {
     "id": "f2j-1",
@@ -79474,7 +81625,7 @@ window.BANK = {
      "du café"
     ],
     "a": 0,
-    "e": "Yaourt."
+    "e": "*Un produit laitier* = un produs din lapte: *du yaourt, du fromage*."
    },
    {
     "id": "f2j-2",
@@ -79489,7 +81640,7 @@ window.BANK = {
      "du jus"
     ],
     "a": 0,
-    "e": "Pain."
+    "e": "*Le pain* e făcut din făină, deci din cereale."
    },
    {
     "id": "f2j-3",
@@ -79504,7 +81655,7 @@ window.BANK = {
      "du café"
     ],
     "a": 0,
-    "e": "Confiture."
+    "e": "*La confiture* = gemul, un produs dulce."
    },
    {
     "id": "f2j-4",
@@ -79539,7 +81690,7 @@ window.BANK = {
     "t": "tf",
     "q": "Francezii înmoaie uneori tartina în cafea.",
     "a": true,
-    "e": "Trempent."
+    "e": "*Ils trempent la tartine dans le café.* *Tremper* = a înmuia."
    },
    {
     "id": "f2j-6",
@@ -79548,7 +81699,8 @@ window.BANK = {
     "t": "tf",
     "q": "Viennoiseriile se mănâncă în fiecare zi (după manual).",
     "a": false,
-    "e": "Weekend."
+    "e": "După manual, *les viennoiseries* se mănâncă mai ales *le week-end*.",
+    "g": "Croissantele sunt pentru zilele libere. În timpul săptămânii se mănâncă mai des tartine."
    },
    {
     "id": "f2j-7",
@@ -79563,7 +81715,7 @@ window.BANK = {
      "paste, vin"
     ],
     "a": 0,
-    "e": "Emblematice."
+    "e": "În manual, micul dejun tipic are croissante, suc de portocale și cafea."
    },
    {
     "id": "f2j-8",
@@ -79572,7 +81724,7 @@ window.BANK = {
     "t": "tf",
     "q": "Obiceiurile alimentare diferă de la familie la familie.",
     "a": true,
-    "e": "Tendință."
+    "e": "Manualul arată o tendință. Fiecare familie are obiceiurile ei."
    }
   ],
   "unit": "franceza-7-u2"
@@ -79595,7 +81747,11 @@ window.BANK = {
      "le petit déjeuner"
     ],
     "a": 0,
-    "e": "Déjeuner."
+    "e": "*Le déjeuner* = prânzul; *le petit déjeuner* = micul dejun.",
+    "g": {
+     "1": "*Le dîner* e cina. În franceză, prânzul are cuvântul fără *petit*.",
+     "3": "*Le petit déjeuner* e dimineața. Fără *petit*, e mai târziu."
+    }
    },
    {
     "id": "f2d-m2",
@@ -79610,7 +81766,7 @@ window.BANK = {
      "minuit"
     ],
     "a": 0,
-    "e": "~16 h."
+    "e": "*Le goûter* = gustarea de după școală, cam la ora 16."
    },
    {
     "id": "f2d-m3",
@@ -79625,7 +81781,7 @@ window.BANK = {
      "niciodată"
     ],
     "a": 0,
-    "e": "Final."
+    "e": "Ordinea: *l'entrée, le plat principal, le dessert*."
    },
    {
     "id": "f2d-m4",
@@ -79634,7 +81790,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Une entrée” e un fel dulce.",
     "a": false,
-    "e": "Aperitiv."
+    "e": "*Une entrée* e primul fel, de obicei sărat: o salată, o supă.",
+    "g": "*Entrée* deschide masa, iar dulcele o încheie."
    },
    {
     "id": "f2d-1",
@@ -79649,7 +81806,10 @@ window.BANK = {
      "le petit déjeuner"
     ],
     "a": 0,
-    "e": "Dîner."
+    "e": "*Le dîner* = cina, seara.",
+    "g": {
+     "1": "*Le déjeuner* e prânzul. Cina seamănă cu engleza, *dinner*."
+    }
    },
    {
     "id": "f2d-2",
@@ -79664,7 +81824,10 @@ window.BANK = {
      "le goûter"
     ],
     "a": 0,
-    "e": "Petit déjeuner."
+    "e": "*Le petit déjeuner* = micul dejun, dimineața.",
+    "g": {
+     "1": "*Le déjeuner* e prânzul. Micul dejun se traduce aproape cuvânt cu cuvânt."
+    }
    },
    {
     "id": "f2d-3",
@@ -79679,7 +81842,10 @@ window.BANK = {
      "manger"
     ],
     "a": 0,
-    "e": "Dîner."
+    "e": "*Dîner* e și substantiv (cina), și verb (a lua cina).",
+    "g": {
+     "1": "*Déjeuner* înseamnă a lua prânzul."
+    }
    },
    {
     "id": "f2d-4",
@@ -79714,7 +81880,7 @@ window.BANK = {
     "t": "tf",
     "q": "Un goûter poate fi un yaourt cu fructe.",
     "a": true,
-    "e": "Gustare."
+    "e": "*Le goûter* e o gustare ușoară: un iaurt, un fruct, un biscuit."
    },
    {
     "id": "f2d-6",
@@ -79729,7 +81895,7 @@ window.BANK = {
      "un aperitiv"
     ],
     "a": 0,
-    "e": "Boisson."
+    "e": "*Une boisson* = o băutură."
    },
    {
     "id": "f2d-7",
@@ -79744,7 +81910,7 @@ window.BANK = {
      "aperitivul"
     ],
     "a": 0,
-    "e": "Plat."
+    "e": "*Un plat principal* = felul principal."
    },
    {
     "id": "f2d-8",
@@ -79753,7 +81919,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Entrée” e feminin: „une entrée”.",
     "a": true,
-    "e": "Une."
+    "e": "*L'entrée* ascunde genul; *une entrée* îl arată: feminin."
    }
   ],
   "unit": "franceza-7-u2"
@@ -79776,7 +81942,11 @@ window.BANK = {
      "Je fais Noé."
     ],
     "a": 0,
-    "e": "Je m'appelle."
+    "e": "*Je m'appelle Noé* = Mă numesc Noé.",
+    "g": {
+     "1": "*Ans* înseamnă ani. Aici spui numele.",
+     "2": "*J'ai* înseamnă „am”. Numele se spune altfel."
+    }
    },
    {
     "id": "f0a-m2",
@@ -79791,7 +81961,7 @@ window.BANK = {
      "Am 13 frați."
     ],
     "a": 0,
-    "e": "Avoir."
+    "e": "*J'ai 13 ans* = Am 13 ani."
    },
    {
     "id": "f0a-m3",
@@ -79806,7 +81976,7 @@ window.BANK = {
      "cumpăr plicuri"
     ],
     "a": 0,
-    "e": "Collectionner."
+    "e": "*Je collectionne les timbres* = colecționez timbre."
    },
    {
     "id": "f0a-m4",
@@ -79815,7 +81985,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pe un formular se cere „adresse électronique”.",
     "a": true,
-    "e": "E-mail."
+    "e": "*Adresse électronique* = adresa de e-mail."
    },
    {
     "id": "f0a-1",
@@ -79830,7 +82000,10 @@ window.BANK = {
      "Je vais roumain."
     ],
     "a": 0,
-    "e": "Je suis."
+    "e": "*Je suis roumain* = Sunt român.",
+    "g": {
+     "1": "*J'ai* înseamnă „am”. Se cere „sunt”."
+    }
    },
    {
     "id": "f0a-2",
@@ -79845,7 +82018,7 @@ window.BANK = {
      "plecat"
     ],
     "a": 0,
-    "e": "Né."
+    "e": "*Né(e)* = născut(ă)."
    },
    {
     "id": "f0a-3",
@@ -79880,7 +82053,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Je parle français” înseamnă „vorbesc franceza”.",
     "a": true,
-    "e": "Parler."
+    "e": "*Parler français* = a vorbi franceza, fără articol."
    },
    {
     "id": "f0a-5",
@@ -79895,7 +82068,10 @@ window.BANK = {
      "nu am schiuri"
     ],
     "a": 0,
-    "e": "Négation."
+    "e": "*Je n'aime pas le ski* = nu-mi place schiul.",
+    "g": {
+     "1": "Nu trece peste *n'… pas*: propoziția e negativă."
+    }
    },
    {
     "id": "f0a-6",
@@ -79910,7 +82086,7 @@ window.BANK = {
      "loisirs préférés"
     ],
     "a": 0,
-    "e": "Nu se cere."
+    "e": "La formular se cer *nom, âge, loisirs*. Culoarea ochilor nu apare."
    },
    {
     "id": "f0a-7",
@@ -79919,7 +82095,8 @@ window.BANK = {
     "t": "tf",
     "q": "La exercițiu scrii date personale adevărate.",
     "a": false,
-    "e": "Inventezi."
+    "e": "Inventezi un nume și o adresă, ca să nu dai date personale.",
+    "g": "Un formular de exercițiu poate ajunge la oricine. Datele tale rămân private."
    },
    {
     "id": "f0a-8",
@@ -79934,7 +82111,7 @@ window.BANK = {
      "în fiecare zi"
     ],
     "a": 0,
-    "e": "Dimanche matin."
+    "e": "*Le dimanche matin* = duminica dimineața."
    }
   ],
   "unit": "franceza-7-u9"
@@ -79957,7 +82134,7 @@ window.BANK = {
      "Am fost la poștă."
     ],
     "a": 0,
-    "e": "Je cherche."
+    "e": "*Je cherche la poste* = Caut poșta."
    },
    {
     "id": "f8c-m2",
@@ -79972,7 +82149,11 @@ window.BANK = {
      "Tiens…"
     ],
     "a": 0,
-    "e": "Excusez-moi."
+    "e": "*Excusez-moi* = scuzați-mă, cu *vous*, pentru un necunoscut.",
+    "g": {
+     "1": "Așa vorbești cu un prieten, la *tu*. Un necunoscut cere *vous*.",
+     "2": "Așa vorbești cu un prieten, la *tu*. Un necunoscut cere *vous*."
+    }
    },
    {
     "id": "f8c-m3",
@@ -79987,7 +82168,10 @@ window.BANK = {
      "înapoi"
     ],
     "a": 0,
-    "e": "Tout droit."
+    "e": "*Tout droit* = drept înainte.",
+    "g": {
+     "2": "La dreapta e *à droite*, cu *e*. *Tout droit* n-are *à* și e altceva."
+    }
    },
    {
     "id": "f8c-m4",
@@ -79996,7 +82180,8 @@ window.BANK = {
     "t": "tf",
     "q": "„À gauche” înseamnă la dreapta.",
     "a": false,
-    "e": "La stânga."
+    "e": "*À gauche* = la stânga. *À droite* = la dreapta.",
+    "g": "Dreapta e *droite*. *Gauche* e partea cealaltă."
    },
    {
     "id": "f8c-1",
@@ -80011,7 +82196,7 @@ window.BANK = {
      "Combien la gare ?"
     ],
     "a": 0,
-    "e": "Où est."
+    "e": "*Où est la gare, s'il vous plaît ?* = unde e gara, vă rog?"
    },
    {
     "id": "f8c-2",
@@ -80020,7 +82205,7 @@ window.BANK = {
     "t": "tf",
     "q": "„C'est loin ?” întreabă dacă e departe.",
     "a": true,
-    "e": "Loin."
+    "e": "*Loin* = departe. Contrariul: *près*."
    },
    {
     "id": "f8c-3",
@@ -80035,7 +82220,7 @@ window.BANK = {
      "numele"
     ],
     "a": 0,
-    "e": "Drumul."
+    "e": "*Pour aller à … ?* = cum ajung la…?"
    },
    {
     "id": "f8c-4",
@@ -80050,7 +82235,12 @@ window.BANK = {
      "traversent"
     ],
     "a": 0,
-    "e": "Vous traversez."
+    "e": "*Vous traversez le boulevard.* Traverser: *je traverse, tu traverses, il traverse, nous traversons, vous traversez, ils traversent*.",
+    "g": {
+     "1": "*Traverse* merge cu *je* și *il*. Aici subiectul e *vous*.",
+     "2": "*Traversons* merge cu *nous*. Aici subiectul e *vous*.",
+     "3": "*Traversent* merge cu *ils*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f8c-5",
@@ -80065,7 +82255,10 @@ window.BANK = {
      "dedesubt"
     ],
     "a": 0,
-    "e": "À côté de."
+    "e": "*À côté de* = lângă.",
+    "g": {
+     "1": "Vizavi de e *en face de*. *Le côté* înseamnă partea, latura."
+    }
    },
    {
     "id": "f8c-6",
@@ -80100,7 +82293,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Vous tournez à droite” înseamnă „faceți la dreapta”.",
     "a": true,
-    "e": "Tourner."
+    "e": "*Tourner à droite* = a face la dreapta."
    },
    {
     "id": "f8c-8",
@@ -80115,7 +82308,10 @@ window.BANK = {
      "sub"
     ],
     "a": 0,
-    "e": "En face."
+    "e": "*En face de* = vizavi de.",
+    "g": {
+     "2": "Lângă e *à côté de*. *Face* înseamnă față: stau față în față."
+    }
    }
   ],
   "unit": "franceza-7-u8"
@@ -80138,7 +82334,7 @@ window.BANK = {
      "Normandia"
     ],
     "a": 0,
-    "e": "Alsace."
+    "e": "*Le kouglof* e un cozonac cu stafide și migdale, din Alsacia."
    },
    {
     "id": "f7a-m2",
@@ -80153,7 +82349,7 @@ window.BANK = {
      "a călători"
     ],
     "a": 0,
-    "e": "Loger."
+    "e": "*Loger* = a fi cazat."
    },
    {
     "id": "f7a-m3",
@@ -80162,7 +82358,8 @@ window.BANK = {
     "t": "tf",
     "q": "Inès a petrecut vacanța la Marseille.",
     "a": true,
-    "e": "Marseille."
+    "e": "Inès spune: *À Marseille, chez mes grands-parents.*",
+    "g": "În dialog, Alsacia e vacanța lui Hugo. Inès a fost în altă parte."
    },
    {
     "id": "f7a-m4",
@@ -80177,7 +82374,7 @@ window.BANK = {
      "o grotă"
     ],
     "a": 0,
-    "e": "Ferme."
+    "e": "Hugo spune: *J'ai visité une ferme.*"
    },
    {
     "id": "f7a-1",
@@ -80192,7 +82389,12 @@ window.BANK = {
      "j'avais visité"
     ],
     "a": 0,
-    "e": "Avoir + participiu."
+    "e": "*J'ai visité* = *avoir* + participiul în *-é*.",
+    "g": {
+     "1": "*Je visite* e prezentul. „Am vizitat” cere un auxiliar.",
+     "2": "Auxiliarul lui *visiter* e *avoir*, nu *être*.",
+     "3": "*J'avais visité* înseamnă „vizitasem”."
+    }
    },
    {
     "id": "f7a-2",
@@ -80207,7 +82409,7 @@ window.BANK = {
      "un oraș"
     ],
     "a": 0,
-    "e": "Ferme."
+    "e": "*Une ferme* = o fermă."
    },
    {
     "id": "f7a-3",
@@ -80222,7 +82424,7 @@ window.BANK = {
      "un cozonac"
     ],
     "a": 0,
-    "e": "Choucroute."
+    "e": "*La choucroute* = varză murată cu cărnuri."
    },
    {
     "id": "f7a-4",
@@ -80255,9 +82457,10 @@ window.BANK = {
     "at": "final",
     "sec": "dialogue",
     "t": "tf",
-    "q": "Hugo a logat la hotel.",
+    "q": "Hugo a stat la hotel.",
     "a": false,
-    "e": "Chez des amis."
+    "e": "Hugo spune: *nous avons logé chez des amis*.",
+    "g": "*Chez* înseamnă „la cineva acasă”. Caută la cine au stat."
    },
    {
     "id": "f7a-6",
@@ -80272,7 +82475,7 @@ window.BANK = {
      "a gătit"
     ],
     "a": 0,
-    "e": "Nagé."
+    "e": "Inès spune: *j'ai nagé tous les jours*."
    },
    {
     "id": "f7a-7",
@@ -80281,7 +82484,7 @@ window.BANK = {
     "t": "tf",
     "q": "Kouglof e un cozonac.",
     "a": true,
-    "e": "Kouglof."
+    "e": "*Le kouglof* e un cozonac cu stafide și migdale."
    },
    {
     "id": "f7a-8",
@@ -80296,7 +82499,7 @@ window.BANK = {
      "Combien coûte ?"
     ],
     "a": 0,
-    "e": "Où."
+    "e": "*Où* = unde. *Où as-tu passé tes vacances ?*"
    }
   ],
   "unit": "franceza-7-u7"
@@ -80319,7 +82522,12 @@ window.BANK = {
      "buvons"
     ],
     "a": 0,
-    "e": "Boit."
+    "e": "*Il boit du lait.* Boire: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*.",
+    "g": {
+     "1": "*Bois* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *il*.",
+     "2": "*Boivent* merge cu *ils*. Aici subiectul e *il*.",
+     "3": "*Buvons* merge cu *nous*. Aici subiectul e *il*."
+    }
    },
    {
     "id": "f2h-m2",
@@ -80334,7 +82542,12 @@ window.BANK = {
      "boit"
     ],
     "a": 0,
-    "e": "Buvons."
+    "e": "*Nous buvons de l'eau.* Boire: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*.",
+    "g": {
+     "1": "Tulpina *boi-* rămâne la *je, tu, il, ils*. La *nous* vocala se schimbă.",
+     "2": "*Bois* merge cu *je* și *tu*. Aici subiectul e *nous*.",
+     "3": "*Boit* merge cu *il*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f2h-m3",
@@ -80349,16 +82562,21 @@ window.BANK = {
      "bois"
     ],
     "a": 0,
-    "e": "Boivent."
+    "e": "*Ils boivent du jus.* Boire: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*.",
+    "g": {
+     "1": "Tulpina *buv-* rămâne la *nous* și *vous*. La *ils* revine cea de la *je bois*.",
+     "2": "*Boit* merge cu *il*. Aici subiectul e *ils*.",
+     "3": "*Bois* merge cu *je* și *tu*. Aici subiectul e *ils*."
+    }
    },
    {
     "id": "f2h-m4",
     "at": "pratique",
     "sec": "pratique",
     "t": "tf",
-    "q": "„Je ne bois pas de café.”",
+    "q": "„Je ne bois pas de café.” e corect.",
     "a": true,
-    "e": "Pas de."
+    "e": "După *pas*, *du café* devine *de café*."
    },
    {
     "id": "f2h-1",
@@ -80373,7 +82591,12 @@ window.BANK = {
      "boivent"
     ],
     "a": 0,
-    "e": "Bois."
+    "e": "*Tu bois du thé.* Boire: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*.",
+    "g": {
+     "1": "*Boit* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *tu*.",
+     "2": "*Buvez* merge cu *vous*. Aici subiectul e *tu*.",
+     "3": "*Boivent* merge cu *ils*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f2h-2",
@@ -80388,7 +82611,12 @@ window.BANK = {
      "boivent"
     ],
     "a": 0,
-    "e": "Buvez."
+    "e": "*Vous buvez de la limonade.* Boire: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*.",
+    "g": {
+     "1": "Tulpina *boi-* e la *je, tu, il, ils*. La *vous* vocala se schimbă.",
+     "2": "*Bois* merge cu *je* și *tu*. Aici subiectul e *vous*.",
+     "3": "*Boivent* merge cu *ils*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f2h-3",
@@ -80403,7 +82631,12 @@ window.BANK = {
      "boivent"
     ],
     "a": 0,
-    "e": "Boit."
+    "e": "*Elle boit de l'eau.* Boire: *je bois, tu bois, il boit, nous buvons, vous buvez, ils boivent*.",
+    "g": {
+     "1": "*Bois* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *elle*.",
+     "2": "*Buvons* merge cu *nous*. Aici subiectul e *elle*.",
+     "3": "*Boivent* merge cu *ils*. Aici subiectul e *elle*."
+    }
    },
    {
     "id": "f2h-4",
@@ -80438,7 +82671,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ils buvent” e forma corectă.",
     "a": false,
-    "e": "Boivent."
+    "e": "*Ils boivent.* Tulpina *buv-* apare doar la *nous* și *vous*.",
+    "g": "*Buv-* te duce de la *nous buvons* la *ils*, dar aici tulpina se schimbă la loc."
    },
    {
     "id": "f2h-6",
@@ -80453,7 +82687,12 @@ window.BANK = {
      "Je pas bois de lait."
     ],
     "a": 0,
-    "e": "Pas de."
+    "e": "*Je ne bois pas de lait.* După *pas*, *du* devine *de*.",
+    "g": {
+     "1": "Negația e bună, dar *du* a rămas ca la afirmativ.",
+     "2": "*Ne* stă înaintea verbului, iar *pas* imediat după el.",
+     "3": "*Ne* stă înaintea verbului, iar *pas* imediat după el."
+    }
    },
    {
     "id": "f2h-7",
@@ -80468,7 +82707,12 @@ window.BANK = {
      "Bois du thé tu ?"
     ],
     "a": 0,
-    "e": "Inversiune."
+    "e": "*Bois-tu du thé ?* Verbul trece în față, apoi subiectul, cu cratimă.",
+    "g": {
+     "1": "Subiectul apare de două ori: *Tu* și *-tu*.",
+     "2": "*Boit* merge cu *il*, iar între verb și *tu* lipsește cratima.",
+     "3": "*Tu* stă imediat după verb, cu cratimă."
+    }
    },
    {
     "id": "f2h-8",
@@ -80477,7 +82721,7 @@ window.BANK = {
     "t": "tf",
     "q": "La „nous” și „vous” tulpina e buv-.",
     "a": true,
-    "e": "Buv-."
+    "e": "*Nous buvons, vous buvez*, dar *ils boivent*."
    }
   ],
   "unit": "franceza-7-u2"
@@ -80500,7 +82744,12 @@ window.BANK = {
      "doivent"
     ],
     "a": 0,
-    "e": "Doit."
+    "e": "*Il doit payer.* Devoir: *je dois, tu dois, il doit, nous devons, vous devez, ils doivent*.",
+    "g": {
+     "1": "*Dois* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *il*.",
+     "2": "*Devons* merge cu *nous*. Aici subiectul e *il*.",
+     "3": "*Doivent* merge cu *ils*. Aici subiectul e *il*."
+    }
    },
    {
     "id": "f1h-m2",
@@ -80515,7 +82764,12 @@ window.BANK = {
      "doit"
     ],
     "a": 0,
-    "e": "Devez."
+    "e": "*Vous devez attendre.* Devoir: *je dois, tu dois, il doit, nous devons, vous devez, ils doivent*.",
+    "g": {
+     "1": "*Devons* merge cu *nous*. Aici subiectul e *vous*.",
+     "2": "*Doivent* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*Doit* merge cu *il*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f1h-m3",
@@ -80530,7 +82784,12 @@ window.BANK = {
      "devons"
     ],
     "a": 0,
-    "e": "Doivent."
+    "e": "*Ils doivent partir.* Devoir: *je dois, tu dois, il doit, nous devons, vous devez, ils doivent*.",
+    "g": {
+     "1": "*Doit* merge cu *il*. Aici subiectul e *ils*.",
+     "2": "*Devez* merge cu *vous*. Aici subiectul e *ils*.",
+     "3": "*Devons* merge cu *nous*. Aici subiectul e *ils*."
+    }
    },
    {
     "id": "f1h-m4",
@@ -80539,7 +82798,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „devoir” verbul rămâne la infinitiv.",
     "a": true,
-    "e": "Infinitiv."
+    "e": "*Je dois partir.* = trebuie să plec. Nu se pune nimic între verbe.",
+    "g": "În română spui „vreau să plec”, „trebuie să plec”. În franceză al doilea verb rămâne la infinitiv."
    },
    {
     "id": "f1h-1",
@@ -80554,7 +82814,12 @@ window.BANK = {
      "devez"
     ],
     "a": 0,
-    "e": "Dois."
+    "e": "*Je dois faire les courses.* Devoir: *je dois, tu dois, il doit, nous devons, vous devez, ils doivent*.",
+    "g": {
+     "1": "*Doit* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *je*.",
+     "2": "*Devons* merge cu *nous*. Aici subiectul e *je*.",
+     "3": "*Devez* merge cu *vous*. Aici subiectul e *je*."
+    }
    },
    {
     "id": "f1h-2",
@@ -80569,7 +82834,12 @@ window.BANK = {
      "devez"
     ],
     "a": 0,
-    "e": "Dois."
+    "e": "*Tu dois choisir.* Devoir: *je dois, tu dois, il doit, nous devons, vous devez, ils doivent*.",
+    "g": {
+     "1": "*Doit* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *tu*.",
+     "2": "*Doivent* merge cu *ils*. Aici subiectul e *tu*.",
+     "3": "*Devez* merge cu *vous*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f1h-3",
@@ -80584,7 +82854,12 @@ window.BANK = {
      "doit"
     ],
     "a": 0,
-    "e": "Devons."
+    "e": "*Nous devons acheter du lait.* Devoir: *je dois, tu dois, il doit, nous devons, vous devez, ils doivent*.",
+    "g": {
+     "1": "*Devez* merge cu *vous*. Aici subiectul e *nous*.",
+     "2": "*Doivent* merge cu *ils*. Aici subiectul e *nous*.",
+     "3": "*Doit* merge cu *il*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f1h-4",
@@ -80619,7 +82894,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Je vous dois 8 €” înseamnă „vă datorez 8 €”.",
     "a": true,
-    "e": "Datorie."
+    "e": "*Devoir* + o sumă = a datora."
    },
    {
     "id": "f1h-6",
@@ -80634,7 +82909,12 @@ window.BANK = {
      "devez"
     ],
     "a": 0,
-    "e": "Doit."
+    "e": "*Elle doit être au supermarché.* Devoir: *je dois, tu dois, il doit, nous devons, vous devez, ils doivent*.",
+    "g": {
+     "1": "*Dois* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *elle*.",
+     "2": "*Devons* merge cu *nous*. Aici subiectul e *elle*.",
+     "3": "*Devez* merge cu *vous*. Aici subiectul e *elle*."
+    }
    },
    {
     "id": "f1h-7",
@@ -80649,7 +82929,12 @@ window.BANK = {
      "Il doivent acheter du pain."
     ],
     "a": 0,
-    "e": "Infinitiv."
+    "e": "*Il doit acheter du pain.* *Il doit*, apoi infinitivul *acheter*.",
+    "g": {
+     "1": "Se aude la fel, dar *acheté* e participiul. După *devoir* vine infinitivul.",
+     "2": "*Dois* merge cu *je* și *tu*. Subiectul e *il*.",
+     "3": "*Doivent* merge cu *ils*. Subiectul e *il*."
+    }
    },
    {
     "id": "f1h-8",
@@ -80658,7 +82943,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Vous devons” e o formă corectă.",
     "a": false,
-    "e": "Vous devez."
+    "e": "*Vous devez*, cu *-ez*. *Devons* merge cu *nous*.",
+    "g": "*Nous devons*, dar la *vous* terminația e alta."
    }
   ],
   "unit": "franceza-7-u1"
@@ -80681,7 +82967,12 @@ window.BANK = {
      "disent"
     ],
     "a": 0,
-    "e": "Dites."
+    "e": "*Vous dites la vérité.* Dire: *je dis, tu dis, il dit, nous disons, vous dites, ils disent*.",
+    "g": {
+     "1": "Ai pus *-ez*, ca la verbele obișnuite. *Dire* e una dintre cele trei excepții la *vous*.",
+     "2": "*Disons* merge cu *nous*. Aici subiectul e *vous*.",
+     "3": "*Disent* merge cu *ils*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f7f-m2",
@@ -80696,7 +82987,12 @@ window.BANK = {
      "dites"
     ],
     "a": 0,
-    "e": "Dit."
+    "e": "*Il dit bonjour.* Dire: *je dis, tu dis, il dit, nous disons, vous dites, ils disent*.",
+    "g": {
+     "1": "*Dis* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *il*.",
+     "2": "*Disent* merge cu *ils*. Aici subiectul e *il*.",
+     "3": "*Dites* merge cu *vous*. Aici subiectul e *il*."
+    }
    },
    {
     "id": "f7f-m3",
@@ -80711,7 +83007,12 @@ window.BANK = {
      "dis"
     ],
     "a": 0,
-    "e": "Disons."
+    "e": "*Nous disons non.* Dire: *je dis, tu dis, il dit, nous disons, vous dites, ils disent*.",
+    "g": {
+     "1": "*Dites* merge cu *vous*. Aici subiectul e *nous*.",
+     "2": "*Disent* merge cu *ils*. Aici subiectul e *nous*.",
+     "3": "*Dis* merge cu *je* și *tu*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f7f-m4",
@@ -80720,7 +83021,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Ils disent” e forma corectă.",
     "a": true,
-    "e": "Disent."
+    "e": "*Ils disent* = ei spun. Tulpina *dis-* apare la *nous* și *ils*."
    },
    {
     "id": "f7f-1",
@@ -80735,14 +83036,19 @@ window.BANK = {
      "dites"
     ],
     "a": 0,
-    "e": "Dis."
+    "e": "*Je dis oui.* Dire: *je dis, tu dis, il dit, nous disons, vous dites, ils disent*.",
+    "g": {
+     "1": "*Dit* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *je*.",
+     "2": "*Disent* merge cu *ils*. Aici subiectul e *je*.",
+     "3": "*Dites* merge cu *vous*. Aici subiectul e *je*."
+    }
    },
    {
     "id": "f7f-2",
     "at": "final",
     "sec": "conjugaison",
     "t": "mcq",
-    "q": "„Tu ___ rien.”",
+    "q": "„Tu ne ___ rien.”",
     "o": [
      "dis",
      "dit",
@@ -80750,7 +83056,12 @@ window.BANK = {
      "disent"
     ],
     "a": 0,
-    "e": "Dis."
+    "e": "*Tu ne dis rien.* Dire: *je dis, tu dis, il dit, nous disons, vous dites, ils disent*.",
+    "g": {
+     "1": "*Dit* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *tu*.",
+     "2": "*Disons* merge cu *nous*. Aici subiectul e *tu*.",
+     "3": "*Disent* merge cu *ils*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f7f-3",
@@ -80765,7 +83076,12 @@ window.BANK = {
      "dis"
     ],
     "a": 0,
-    "e": "Disent."
+    "e": "*Elles disent non.* Dire: *je dis, tu dis, il dit, nous disons, vous dites, ils disent*.",
+    "g": {
+     "1": "*Dites* merge cu *vous*. Aici subiectul e *elles*.",
+     "2": "*Dit* merge cu *il*. Aici subiectul e *elles*.",
+     "3": "*Dis* merge cu *je* și *tu*. Aici subiectul e *elles*."
+    }
    },
    {
     "id": "f7f-4",
@@ -80800,7 +83116,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Vous disez” e corect.",
     "a": false,
-    "e": "Dites."
+    "e": "Forma e neregulată: *vous dites*, ca *vous faites* și *vous êtes*.",
+    "g": "Pare logic, cu *-ez*, dar *dire* e o excepție, ca *faire* și *être*."
    },
    {
     "id": "f7f-6",
@@ -80815,7 +83132,12 @@ window.BANK = {
      "dité"
     ],
     "a": 0,
-    "e": "Dit."
+    "e": "*Dire → dit*: *j'ai dit*. Participiu neregulat.",
+    "g": {
+     "3": "*-é* e pentru verbele în *-er*. Acesta e un verb neregulat.",
+     "2": "Acesta e infinitivul, forma din dicționar.",
+     "1": "*Dis* e prezentul: *je dis*. Participiul are altă literă la sfârșit."
+    }
    },
    {
     "id": "f7f-7",
@@ -80830,7 +83152,12 @@ window.BANK = {
      "Je dis pas ne ça."
     ],
     "a": 0,
-    "e": "Ne dis pas."
+    "e": "*Je ne dis pas ça.* *Ne* înaintea verbului, *pas* după el.",
+    "g": {
+     "1": "*Ne* stă înaintea verbului, iar *pas* imediat după el.",
+     "3": "*Ne* stă înaintea verbului, iar *pas* imediat după el.",
+     "2": "*Pas* a ajuns înaintea verbului. Locul lui e după."
+    }
    },
    {
     "id": "f7f-8",
@@ -80839,7 +83166,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Dire” înseamnă „a spune”.",
     "a": true,
-    "e": "Dire."
+    "e": "*Dire* = a spune: *dire la vérité*."
    }
   ],
   "unit": "franceza-7-u7"
@@ -80862,7 +83189,12 @@ window.BANK = {
      "mettent"
     ],
     "a": 1,
-    "e": "Nous mettons, cu doi t."
+    "e": "*Nous mettons nos gants.* Mettre: *je mets, tu mets, il met, nous mettons, vous mettez, ils mettent*.",
+    "g": {
+     "2": "Lipsește o literă: *mettre* are doi *t* la plural.",
+     "0": "*Mettez* merge cu *vous*. Aici subiectul e *nous*.",
+     "3": "*Mettent* merge cu *ils*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f4f-m2",
@@ -80871,7 +83203,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Je mets” și „il met” se pronunță la fel.",
     "a": true,
-    "e": "Consoanele finale t și s nu se aud: [mɛ]."
+    "e": "Consoanele finale t și s nu se aud: [mɛ].",
+    "g": "Se scriu diferit, dar *-s* și *-t* de la sfârșit nu se aud."
    },
    {
     "id": "f4f-m3",
@@ -80886,7 +83219,12 @@ window.BANK = {
      "Je ne pas mets de sel."
     ],
     "a": 1,
-    "e": "Ne … pas, iar du devine de."
+    "e": "Ne … pas, iar du devine de.",
+    "g": {
+     "0": "Negația e bună, dar *du* a rămas ca la afirmativ.",
+     "2": "*Ne* stă înaintea verbului, iar *pas* imediat după el.",
+     "3": "*Ne* stă înaintea verbului, iar *pas* imediat după el."
+    }
    },
    {
     "id": "f4f-m4",
@@ -80901,7 +83239,11 @@ window.BANK = {
      "Avem două ore libere."
     ],
     "a": 1,
-    "e": "Mettre + durată = a-ți lua timp."
+    "e": "Mettre + durată = a-ți lua timp.",
+    "g": {
+     "0": "Ai tradus cuvânt cu cuvânt. *Mettre* cu o durată arată cât ține ceva.",
+     "2": "Ora plecării ar fi *à deux heures*. Aici e o durată."
+    }
    },
    {
     "id": "f4f-1",
@@ -80938,7 +83280,12 @@ window.BANK = {
      "mettez"
     ],
     "a": 1,
-    "e": "Je mets."
+    "e": "*Je vais à la piscine, je mets mon maillot de bain.* Mettre: *je mets, tu mets, il met, nous mettons, vous mettez, ils mettent*.",
+    "g": {
+     "0": "*Met* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *je*.",
+     "2": "*Mettons* merge cu *nous*. Aici subiectul e *je*.",
+     "3": "*Mettez* merge cu *vous*. Aici subiectul e *je*."
+    }
    },
    {
     "id": "f4f-3",
@@ -80953,7 +83300,12 @@ window.BANK = {
      "mets"
     ],
     "a": 1,
-    "e": "Nous mettons."
+    "e": "*En hiver, nous mettons des vêtements chauds.* Mettre: *je mets, tu mets, il met, nous mettons, vous mettez, ils mettent*.",
+    "g": {
+     "0": "*Mettent* merge cu *ils*. Aici subiectul e *nous*.",
+     "2": "*Mettez* merge cu *vous*. Aici subiectul e *nous*.",
+     "3": "*Mets* merge cu *je* și *tu*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f4f-4",
@@ -80968,7 +83320,12 @@ window.BANK = {
      "mettons"
     ],
     "a": 1,
-    "e": "On = il: on met."
+    "e": "*En TGV, on met deux heures.* Mettre: *je mets, tu mets, il met, nous mettons, vous mettez, ils mettent*.",
+    "g": {
+     "0": "*Mets* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *on*.",
+     "2": "*Mettent* merge cu *ils*. Aici subiectul e *on*.",
+     "3": "*Mettons* merge cu *nous*. Aici subiectul e *on*."
+    }
    },
    {
     "id": "f4f-5",
@@ -80983,7 +83340,12 @@ window.BANK = {
      "Tu mettes ton manteau."
     ],
     "a": 0,
-    "e": "Tu mets."
+    "e": "*Enfiler* = a trage pe tine, a pune: *Tu mets ton manteau.*",
+    "g": {
+     "1": "*Met* merge cu *il*. Subiectul e *tu*.",
+     "2": "*Mettez* merge cu *vous*. Subiectul e *tu*.",
+     "3": "*-es* e pentru verbele în *-er*. *Mettre* face altfel la singular."
+    }
    },
    {
     "id": "f4f-6",
@@ -81016,7 +83378,12 @@ window.BANK = {
      "mettez"
     ],
     "a": 1,
-    "e": "Les enfants = ils → mettent."
+    "e": "*Les enfants mettent trop de temps pour écrire leurs devoirs.* Mettre: *je mets, tu mets, il met, nous mettons, vous mettez, ils mettent*.",
+    "g": {
+     "0": "*Mettons* merge cu *nous*. *Les enfants* înseamnă *ils*.",
+     "2": "*Met* merge cu *il*. *Les enfants* înseamnă *ils*.",
+     "3": "*Mettez* merge cu *vous*. *Les enfants* înseamnă *ils*."
+    }
    }
   ],
   "unit": "franceza-7-u4"
@@ -81039,7 +83406,12 @@ window.BANK = {
      "peuvent"
     ],
     "a": 1,
-    "e": "Nous pouvons."
+    "e": "*Nous pouvons faire ce voyage en été.* Pouvoir: *je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent*.",
+    "g": {
+     "0": "*Eu* din *peux* nu rămâne la *nous*. Vocala se schimbă.",
+     "2": "*Pouvez* merge cu *vous*. Aici subiectul e *nous*.",
+     "3": "*Peuvent* merge cu *ils*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f5h-m2",
@@ -81048,7 +83420,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Je peux”, „tu peux” și „il peut” se pronunță la fel.",
     "a": true,
-    "e": "[pø]: x și t nu se aud."
+    "e": "*Peux* și *peut* se aud [pø]: *-x* și *-t* sunt mute.",
+    "g": "Se scriu diferit, dar *-x* și *-t* de la sfârșit nu se aud."
    },
    {
     "id": "f5h-m3",
@@ -81063,7 +83436,12 @@ window.BANK = {
      "peut ne pas"
     ],
     "a": 0,
-    "e": "Il → peut, între ne și pas."
+    "e": "*Il a peur de l'avion : il ne peut pas devenir pilote.* Il → peut, între ne și pas.",
+    "g": {
+     "1": "*Peux* merge cu *je* și *tu*. Subiectul e *il*.",
+     "2": "*Pouvez* merge cu *vous*. Subiectul e *il*.",
+     "3": "*Ne* stă înaintea verbului, nu după el."
+    }
    },
    {
     "id": "f5h-m4",
@@ -81115,7 +83493,12 @@ window.BANK = {
      "peut-vous"
     ],
     "a": 0,
-    "e": "Pouvez-vous."
+    "e": "*À quelle heure pouvez-vous venir ?* La inversiune, *vous* trece după verb, cu cratimă.",
+    "g": {
+     "1": "*Eu* din *peux* nu rămâne la *vous*. Tulpina se schimbă, ca la *nous*.",
+     "2": "*Pouvons* merge cu *nous*. Aici e *vous*.",
+     "3": "*Peut* merge cu *il*. Aici e *vous*."
+    }
    },
    {
     "id": "f5h-3",
@@ -81130,7 +83513,12 @@ window.BANK = {
      "peuvent ne"
     ],
     "a": 0,
-    "e": "Ils ne peuvent plus."
+    "e": "*Ils sont en retard, ils ne peuvent plus attendre.* *Ne … plus* = nu mai.",
+    "g": {
+     "1": "Tulpina *pouv-* rămâne la *nous* și *vous*. La *ils* revine vocala de la *je peux*.",
+     "2": "*Peut* merge cu *il*. Subiectul e la plural.",
+     "3": "*Ne* stă înaintea verbului, nu după el."
+    }
    },
    {
     "id": "f5h-4",
@@ -81145,7 +83533,12 @@ window.BANK = {
      "ne pouvez"
     ],
     "a": 0,
-    "e": "Nous ne pouvons rien."
+    "e": "*Nous ne pouvons rien faire.* *Ne … rien* = nimic.",
+    "g": {
+     "2": "*Ne* stă înaintea verbului, nu după el.",
+     "1": "*Eu* din *peux* nu rămâne la *nous*. Vocala se schimbă.",
+     "3": "*Pouvez* merge cu *vous*. Subiectul e *nous*."
+    }
    },
    {
     "id": "f5h-5",
@@ -81160,7 +83553,12 @@ window.BANK = {
      "peuvent"
     ],
     "a": 1,
-    "e": "Tu peux."
+    "e": "*Tu peux me dire la vérité.* Pouvoir: *je peux, tu peux, il peut, nous pouvons, vous pouvez, ils peuvent*.",
+    "g": {
+     "0": "*Peut* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *tu*.",
+     "2": "*Pouvez* merge cu *vous*. Aici subiectul e *tu*.",
+     "3": "*Peuvent* merge cu *ils*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f5h-6",
@@ -81169,7 +83567,7 @@ window.BANK = {
     "t": "tf",
     "q": "În „monsieur”, grupul „on” se citește [ə].",
     "a": true,
-    "e": "[məsjø]."
+    "e": "*Monsieur* se citește [məsjø], altfel decât se scrie."
    },
    {
     "id": "f5h-7",
@@ -81178,7 +83576,8 @@ window.BANK = {
     "t": "tf",
     "q": "După pouvoir vine verbul la infinitiv, fără „de”.",
     "a": true,
-    "e": "Je peux venir."
+    "e": "*Je peux venir.* = pot să vin. Între verbe nu se pune nimic.",
+    "g": "În română spui „pot să vin”, cu „să”. În franceză nu se pune nimic între verbe."
    },
    {
     "id": "f5h-8",
@@ -81193,7 +83592,12 @@ window.BANK = {
      "Je peut entrer ?"
     ],
     "a": 0,
-    "e": "Puis-je = pot să…? (formal)."
+    "e": "Puis-je = pot să…? (formal).",
+    "g": {
+     "1": "*Je* rămâne întreg doar înaintea unei consoane, iar propoziția nu cere voie.",
+     "2": "Lipsește subiectul.",
+     "3": "*Peut* merge cu *il*. Subiectul e *je*."
+    }
    }
   ],
   "unit": "franceza-7-u5"
@@ -81216,7 +83620,12 @@ window.BANK = {
      "savent"
     ],
     "a": 1,
-    "e": "Il sait."
+    "e": "*Il sait nager.* Savoir: *je sais, tu sais, il sait, nous savons, vous savez, ils savent*.",
+    "g": {
+     "0": "*Sais* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *il*.",
+     "2": "*Savons* merge cu *nous*. Aici subiectul e *il*.",
+     "3": "*Savent* merge cu *ils*. Aici subiectul e *il*."
+    }
    },
    {
     "id": "f6g-m2",
@@ -81231,7 +83640,12 @@ window.BANK = {
      "sait"
     ],
     "a": 0,
-    "e": "Nous savons."
+    "e": "*Nous savons la leçon.* Savoir: *je sais, tu sais, il sait, nous savons, vous savez, ils savent*.",
+    "g": {
+     "1": "*Savez* merge cu *vous*. Aici subiectul e *nous*.",
+     "2": "*Savent* merge cu *ils*. Aici subiectul e *nous*.",
+     "3": "*Sait* merge cu *il*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f6g-m3",
@@ -81246,7 +83660,12 @@ window.BANK = {
      "sais"
     ],
     "a": 0,
-    "e": "Ils savent."
+    "e": "*Ils savent conduire.* Savoir: *je sais, tu sais, il sait, nous savons, vous savez, ils savent*.",
+    "g": {
+     "1": "*Savons* merge cu *nous*. Aici subiectul e *ils*.",
+     "2": "*Sait* merge cu *il*. Aici subiectul e *ils*.",
+     "3": "*Sais* merge cu *je* și *tu*. Aici subiectul e *ils*."
+    }
    },
    {
     "id": "f6g-m4",
@@ -81261,7 +83680,12 @@ window.BANK = {
      "Tu pas sais nager."
     ],
     "a": 0,
-    "e": "Ne sais pas."
+    "e": "*Tu ne sais pas nager.* *Ne … pas* încadrează verbul conjugat.",
+    "g": {
+     "1": "*Ne* stă înaintea verbului conjugat, iar *pas* imediat după el.",
+     "3": "*Ne* stă înaintea verbului conjugat, iar *pas* imediat după el.",
+     "2": "*Pas* stă după verbul conjugat, nu după infinitiv."
+    }
    },
    {
     "id": "f6g-1",
@@ -81276,7 +83700,12 @@ window.BANK = {
      "sait"
     ],
     "a": 0,
-    "e": "Vous savez."
+    "e": "*Vous savez parler espagnol ?* Savoir: *je sais, tu sais, il sait, nous savons, vous savez, ils savent*.",
+    "g": {
+     "1": "*Savons* merge cu *nous*. Aici subiectul e *vous*.",
+     "2": "*Savent* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*Sait* merge cu *il*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f6g-2",
@@ -81291,7 +83720,12 @@ window.BANK = {
      "savez"
     ],
     "a": 0,
-    "e": "Je sais."
+    "e": "*Je sais jouer aux échecs.* Savoir: *je sais, tu sais, il sait, nous savons, vous savez, ils savent*.",
+    "g": {
+     "1": "*Sait* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *je*.",
+     "2": "*Savent* merge cu *ils*. Aici subiectul e *je*.",
+     "3": "*Savez* merge cu *vous*. Aici subiectul e *je*."
+    }
    },
    {
     "id": "f6g-3",
@@ -81300,7 +83734,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Elle sais son métier” este corect.",
     "a": false,
-    "e": "Elle sait."
+    "e": "*Elle sait son métier.* La *elle*, forma se termină în *-t*.",
+    "g": "*Sais* se aude ca *sait*, dar se scrie cu *je* și *tu*."
    },
    {
     "id": "f6g-4",
@@ -81341,7 +83776,12 @@ window.BANK = {
      "savez"
     ],
     "a": 0,
-    "e": "Il ne sait pas."
+    "e": "*Il est petit, il ne sait pas encore lire.* Savoir: *je sais, tu sais, il sait, nous savons, vous savez, ils savent*.",
+    "g": {
+     "1": "*Sais* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *il*.",
+     "2": "*Savent* merge cu *ils*. Aici subiectul e *il*.",
+     "3": "*Savez* merge cu *vous*. Aici subiectul e *il*."
+    }
    },
    {
     "id": "f6g-6",
@@ -81356,7 +83796,12 @@ window.BANK = {
      "Je sait nager."
     ],
     "a": 0,
-    "e": "Je sais nager."
+    "e": "*Je sais nager* = știu să înot. *Je peux nager* = pot să înot (acum, aici).",
+    "g": {
+     "1": "*Je peux* înseamnă „pot”, am voie sau am ocazia. Aici e ceva ce ai învățat.",
+     "2": "*Je suis* înseamnă „sunt”.",
+     "3": "*Sait* merge cu *il*. Subiectul e *je*."
+    }
    },
    {
     "id": "f6g-7",
@@ -81365,7 +83810,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Savoir” înseamnă a ști că ai învățat ceva; „pouvoir” înseamnă a putea.",
     "a": true,
-    "e": "Savoir ≠ pouvoir."
+    "e": "*Je sais nager*, pentru că am învățat. *Je ne peux pas nager*, pentru că piscina e închisă."
    },
    {
     "id": "f6g-8",
@@ -81380,7 +83825,12 @@ window.BANK = {
      "Savent"
     ],
     "a": 0,
-    "e": "Sais-tu nager ?"
+    "e": "*Sais-tu nager ?* Savoir: *je sais, tu sais, il sait, nous savons, vous savez, ils savent*.",
+    "g": {
+     "1": "*Sait* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *tu*.",
+     "2": "*Savons* merge cu *nous*. Aici subiectul e *tu*.",
+     "3": "*Savent* merge cu *ils*. Aici subiectul e *tu*."
+    }
    }
   ],
   "unit": "franceza-7-u6"
@@ -81403,7 +83853,12 @@ window.BANK = {
      "voient"
     ],
     "a": 0,
-    "e": "Vois."
+    "e": "*Tu vois bien.* Voir: *je vois, tu vois, il voit, nous voyons, vous voyez, ils voient*.",
+    "g": {
+     "1": "*Voit* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *tu*.",
+     "2": "*Voyons* merge cu *nous*. Aici subiectul e *tu*.",
+     "3": "*Voient* merge cu *ils*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f8h-m2",
@@ -81418,7 +83873,12 @@ window.BANK = {
      "voient"
     ],
     "a": 0,
-    "e": "Voit."
+    "e": "*Il voit un film.* Voir: *je vois, tu vois, il voit, nous voyons, vous voyez, ils voient*.",
+    "g": {
+     "1": "*Vois* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *il*.",
+     "2": "*Voyons* merge cu *nous*. Aici subiectul e *il*.",
+     "3": "*Voient* merge cu *ils*. Aici subiectul e *il*."
+    }
    },
    {
     "id": "f8h-m3",
@@ -81433,7 +83893,11 @@ window.BANK = {
      "vois"
     ],
     "a": 0,
-    "e": "Vu."
+    "e": "*Voir → vu*: *J'ai vu la mer.*",
+    "g": {
+     "3": "*Vois* e prezentul. După *avoir* vine participiul.",
+     "2": "*Voir* nu e verb în *-er*, deci participiul nu se termină în *-é*."
+    }
    },
    {
     "id": "f8h-m4",
@@ -81442,7 +83906,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Je vois !” poate însemna „Înțeleg!”.",
     "a": true,
-    "e": "Da."
+    "e": "*Je vois !* = văd, dar și înțeleg, ca în română „Văd ce vrei să spui”."
    },
    {
     "id": "f8h-1",
@@ -81457,7 +83921,12 @@ window.BANK = {
      "vois"
     ],
     "a": 0,
-    "e": "Voyons."
+    "e": "*Nous voyons un écureuil.* Voir: *je vois, tu vois, il voit, nous voyons, vous voyez, ils voient*.",
+    "g": {
+     "1": "*Voient* merge cu *ils*. Aici subiectul e *nous*.",
+     "2": "*Voit* merge cu *il*. Aici subiectul e *nous*.",
+     "3": "*Vois* merge cu *je* și *tu*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f8h-2",
@@ -81472,7 +83941,12 @@ window.BANK = {
      "voit"
     ],
     "a": 0,
-    "e": "Voyez."
+    "e": "*Vous voyez la mer ?* Voir: *je vois, tu vois, il voit, nous voyons, vous voyez, ils voient*.",
+    "g": {
+     "1": "*Vois* merge cu *je* și *tu*. Aici subiectul e *vous*.",
+     "2": "*Voient* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*Voit* merge cu *il*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f8h-3",
@@ -81487,7 +83961,12 @@ window.BANK = {
      "voyons"
     ],
     "a": 0,
-    "e": "Voient."
+    "e": "*Elles voient des animaux.* Voir: *je vois, tu vois, il voit, nous voyons, vous voyez, ils voient*.",
+    "g": {
+     "1": "*Y* apare doar la *nous* și *vous*. La *ils* se scrie altă literă.",
+     "2": "*Voit* merge cu *il*. Aici subiectul e *elles*.",
+     "3": "*Voyons* merge cu *nous*. Aici subiectul e *elles*."
+    }
    },
    {
     "id": "f8h-4",
@@ -81522,7 +84001,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ils voyent” e forma corectă.",
     "a": false,
-    "e": "Voient."
+    "e": "*Ils voient*, cu *i*. *Y* apare doar la *nous voyons, vous voyez*.",
+    "g": "*Y* din *nous voyons* te poate păcăli. La *ils* se scrie *i*, ca la *je vois*."
    },
    {
     "id": "f8h-6",
@@ -81537,7 +84017,11 @@ window.BANK = {
      "ne … plus pas"
     ],
     "a": 0,
-    "e": "Ne … pas."
+    "e": "*Je ne vois pas bien.*",
+    "g": {
+     "1": "Ordinea e inversă: *ne* vine primul.",
+     "2": "*Non* e răspunsul la o întrebare. Verbul se neagă cu altă pereche."
+    }
    },
    {
     "id": "f8h-7",
@@ -81552,7 +84036,12 @@ window.BANK = {
      "voir"
     ],
     "a": 0,
-    "e": "Avoir + vu."
+    "e": "*Nous avons vu le Louvre.* *Avoir* + participiul *vu*.",
+    "g": {
+     "2": "*Vois* e prezentul. După *avoir* vine participiul.",
+     "1": "*Voit* e prezentul. După *avoir* vine participiul.",
+     "3": "*Voir* e infinitivul. După *avoir* vine participiul."
+    }
    },
    {
     "id": "f8h-8",
@@ -81561,7 +84050,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Vois-tu ?” este o întrebare.",
     "a": true,
-    "e": "Inversiune."
+    "e": "*Vois-tu ?* = vezi? Verbul e înaintea subiectului."
    }
   ],
   "unit": "franceza-7-u8"
@@ -81584,7 +84073,12 @@ window.BANK = {
      "veulent"
     ],
     "a": 0,
-    "e": "Veut."
+    "e": "*Il veut aller au cinéma.* Vouloir: *je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent*.",
+    "g": {
+     "1": "*Veux* se aude la fel, dar se scrie așa cu *je* și *tu*. Aici subiectul e *il*.",
+     "2": "*Voulons* merge cu *nous*. Aici subiectul e *il*.",
+     "3": "*Veulent* merge cu *ils*. Aici subiectul e *il*."
+    }
    },
    {
     "id": "f3f-m2",
@@ -81599,7 +84093,12 @@ window.BANK = {
      "veut"
     ],
     "a": 0,
-    "e": "Voulons."
+    "e": "*Nous voulons faire du ski.* Vouloir: *je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent*.",
+    "g": {
+     "1": "*Voulez* merge cu *vous*. Aici subiectul e *nous*.",
+     "2": "*Veulent* merge cu *ils*. Aici subiectul e *nous*.",
+     "3": "*Veut* merge cu *il*. Aici subiectul e *nous*."
+    }
    },
    {
     "id": "f3f-m3",
@@ -81614,7 +84113,12 @@ window.BANK = {
      "voulez"
     ],
     "a": 0,
-    "e": "Veulent."
+    "e": "*Ils veulent chanter.* Vouloir: *je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent*.",
+    "g": {
+     "1": "Tulpina *voul-* rămâne la *nous* și *vous*. La *ils* revine vocala de la *je veux*.",
+     "2": "*Veut* merge cu *il*. Aici subiectul e *ils*.",
+     "3": "*Voulez* merge cu *vous*. Aici subiectul e *ils*."
+    }
    },
    {
     "id": "f3f-m4",
@@ -81623,7 +84127,8 @@ window.BANK = {
     "t": "tf",
     "q": "După „vouloir” verbul e la infinitiv.",
     "a": true,
-    "e": "Infinitiv."
+    "e": "*Je veux partir.* = vreau să plec. Al doilea verb e la infinitiv.",
+    "g": "În română spui „vreau să plec”, „trebuie să plec”. În franceză al doilea verb rămâne la infinitiv."
    },
    {
     "id": "f3f-1",
@@ -81638,7 +84143,12 @@ window.BANK = {
      "veulent"
     ],
     "a": 0,
-    "e": "Veux."
+    "e": "*Je veux ranger.* Vouloir: *je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent*.",
+    "g": {
+     "1": "*Veut* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *je*.",
+     "2": "*Voulez* merge cu *vous*. Aici subiectul e *je*.",
+     "3": "*Veulent* merge cu *ils*. Aici subiectul e *je*."
+    }
    },
    {
     "id": "f3f-2",
@@ -81653,7 +84163,12 @@ window.BANK = {
      "veut"
     ],
     "a": 0,
-    "e": "Voulez."
+    "e": "*Vous voulez déjeuner ici ?* Vouloir: *je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent*.",
+    "g": {
+     "1": "*Voulons* merge cu *nous*. Aici subiectul e *vous*.",
+     "2": "*Veulent* merge cu *ils*. Aici subiectul e *vous*.",
+     "3": "*Veut* merge cu *il*. Aici subiectul e *vous*."
+    }
    },
    {
     "id": "f3f-3",
@@ -81668,7 +84183,12 @@ window.BANK = {
      "veulent"
     ],
     "a": 0,
-    "e": "Veux."
+    "e": "*Tu veux venir ?* Vouloir: *je veux, tu veux, il veut, nous voulons, vous voulez, ils veulent*.",
+    "g": {
+     "1": "*Veut* se aude la fel, dar se scrie așa cu *il*. Aici subiectul e *tu*.",
+     "2": "*Voulez* merge cu *vous*. Aici subiectul e *tu*.",
+     "3": "*Veulent* merge cu *ils*. Aici subiectul e *tu*."
+    }
    },
    {
     "id": "f3f-4",
@@ -81703,7 +84223,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Ils voulent” e forma corectă.",
     "a": false,
-    "e": "Veulent."
+    "e": "*Ils veulent.* Tulpina *voul-* apare doar la *nous* și *vous*.",
+    "g": "*Voul-* e la *nous* și *vous*. La *ils* revine vocala de la *je veux*."
    },
    {
     "id": "f3f-6",
@@ -81718,7 +84239,12 @@ window.BANK = {
      "Tu veux pas ne venir."
     ],
     "a": 0,
-    "e": "Ne … pas."
+    "e": "*Tu ne veux pas venir.* *Ne … pas* încadrează verbul conjugat.",
+    "g": {
+     "1": "*Ne* stă înaintea verbului conjugat, iar *pas* imediat după el.",
+     "3": "*Ne* stă înaintea verbului conjugat, iar *pas* imediat după el.",
+     "2": "*Pas* a ajuns înaintea verbului. Locul lui e după."
+    }
    },
    {
     "id": "f3f-7",
@@ -81733,7 +84259,11 @@ window.BANK = {
      "am vrut"
     ],
     "a": 0,
-    "e": "Politicos."
+    "e": "*Je voudrais* = aș vrea. E mai politicos decât *je veux* = vreau.",
+    "g": {
+     "1": "*Je veux* e „vreau”. Forma aceasta e mai blândă.",
+     "2": "„Voi vrea” e viitorul, *je voudrai*, fără *-s*."
+    }
    },
    {
     "id": "f3f-8",
@@ -81742,7 +84272,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Veux-tu venir ?” e o întrebare.",
     "a": true,
-    "e": "Inversiune."
+    "e": "*Veux-tu venir ?* = vrei să vii? Verbul e înaintea subiectului."
    }
   ],
   "unit": "franceza-7-u3"
@@ -81765,7 +84295,12 @@ window.BANK = {
      "vous"
     ],
     "a": 0,
-    "e": "Nous nous."
+    "e": "*Nous nous préparons.* *Nous → nous*.",
+    "g": {
+     "1": "*Se* merge cu *il, elle, ils, elles*. Uită-te la subiect.",
+     "2": "*Me* merge cu *je*. Uită-te la subiect.",
+     "3": "*Vous* merge cu *vous*. Uită-te la subiect."
+    }
    },
    {
     "id": "f2f-m2",
@@ -81780,7 +84315,12 @@ window.BANK = {
      "vous"
     ],
     "a": 0,
-    "e": "Se."
+    "e": "*Il se lève.* *Il, elle, ils, elles → se*.",
+    "g": {
+     "1": "*Me* merge cu *je*. Uită-te la subiect.",
+     "3": "*Vous* merge cu *vous*. Uită-te la subiect.",
+     "2": "*Te* merge cu *tu*. Uită-te la subiect."
+    }
    },
    {
     "id": "f2f-m3",
@@ -81795,7 +84335,12 @@ window.BANK = {
      "nous"
     ],
     "a": 0,
-    "e": "Te."
+    "e": "*Tu te promènes.* *Tu → te*.",
+    "g": {
+     "1": "*Me* merge cu *je*. Uită-te la subiect.",
+     "2": "*Se* merge cu *il, elle, ils, elles*. Subiectul e *tu*.",
+     "3": "*Nous* merge cu *nous*. Uită-te la subiect."
+    }
    },
    {
     "id": "f2f-m4",
@@ -81804,7 +84349,7 @@ window.BANK = {
     "t": "tf",
     "q": "Negația: „Je ne me prépare pas.”",
     "a": true,
-    "e": "Corect."
+    "e": "*Je ne me prépare pas.* *Ne* stă înaintea pronumelui, *pas* după verb."
    },
    {
     "id": "f2f-1",
@@ -81819,7 +84364,12 @@ window.BANK = {
      "se"
     ],
     "a": 0,
-    "e": "M'."
+    "e": "*Je m'amuse.* *Me* devine *m'* înaintea unei vocale sau a lui h mut.",
+    "g": {
+     "2": "*Te* merge cu *tu*. Uită-te la subiect.",
+     "1": "Pronumele e bun, dar *amuse* începe cu vocală, deci se scurtează.",
+     "3": "*Se* merge cu *il, elle, ils, elles*. Subiectul e *je*."
+    }
    },
    {
     "id": "f2f-2",
@@ -81834,7 +84384,12 @@ window.BANK = {
      "vous"
     ],
     "a": 0,
-    "e": "Se."
+    "e": "*Ils se dépêchent.* *Il, elle, ils, elles → se*.",
+    "g": {
+     "1": "*Me* merge cu *je*. Uită-te la subiect.",
+     "3": "*Vous* merge cu *vous*. Uită-te la subiect.",
+     "2": "*Te* merge cu *tu*. Uită-te la subiect."
+    }
    },
    {
     "id": "f2f-3",
@@ -81849,7 +84404,12 @@ window.BANK = {
      "te"
     ],
     "a": 0,
-    "e": "Vous vous."
+    "e": "*Vous vous reposez.* *Vous → vous*.",
+    "g": {
+     "2": "*Se* merge cu *il, elle, ils, elles*. Uită-te la subiect.",
+     "3": "*Te* merge cu *tu*. Uită-te la subiect.",
+     "1": "*Nous* merge cu *nous*. Uită-te la subiect."
+    }
    },
    {
     "id": "f2f-4",
@@ -81884,7 +84444,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Nous se couchons” e corect.",
     "a": false,
-    "e": "Nous nous."
+    "e": "Pronumele se schimbă după persoană: *nous nous couchons*, *ils se couchent*.",
+    "g": "„Se” din română te poate păcăli. La *nous*, și pronumele reflexiv e *nous*."
    },
    {
     "id": "f2f-6",
@@ -81899,7 +84460,12 @@ window.BANK = {
      "Je me lève ne pas."
     ],
     "a": 0,
-    "e": "Ne me … pas."
+    "e": "*Je ne me lève pas.* Ordinea: *ne* + pronume + verb + *pas*.",
+    "g": {
+     "1": "*Ne* stă înaintea pronumelui, nu între el și verb.",
+     "2": "Pronumele a ajuns după verb. Locul lui e înainte.",
+     "3": "*Ne* stă în fața pronumelui, iar *pas* imediat după verb."
+    }
    },
    {
     "id": "f2f-7",
@@ -81914,7 +84480,12 @@ window.BANK = {
      "Prépares te tu ?"
     ],
     "a": 0,
-    "e": "Inversiune."
+    "e": "*Te prépares-tu ?* Pronumele *te* rămâne în față, *tu* trece după verb, cu cratimă.",
+    "g": {
+     "1": "*Te* stă înaintea verbului, nu după el. Doar subiectul trece în spate.",
+     "2": "Aici *tu* e înaintea verbului. La inversiune trece după el, cu cratimă.",
+     "3": "*Te* stă înaintea verbului, iar *tu* se leagă cu cratimă."
+    }
    },
    {
     "id": "f2f-8",
@@ -81923,7 +84494,7 @@ window.BANK = {
     "t": "tf",
     "q": "Pronumele reflexiv stă înaintea verbului.",
     "a": true,
-    "e": "Înainte."
+    "e": "*Je me lève, tu te laves*: pronumele e mereu între subiect și verb."
    }
   ],
   "unit": "franceza-7-u2"
@@ -81946,7 +84517,10 @@ window.BANK = {
      "profesorii"
     ],
     "a": 0,
-    "e": "Public."
+    "e": "*Le public vote.* Prezentatorul doar anunță rezultatul.",
+    "g": {
+     "1": "Prezentatorul doar anunță rezultatul."
+    }
    },
    {
     "id": "f7i-m2",
@@ -81961,7 +84535,7 @@ window.BANK = {
      "M6"
     ],
     "a": 0,
-    "e": "France 3."
+    "e": "Emisiunea e pe canalul France 3."
    },
    {
     "id": "f7i-m3",
@@ -81976,7 +84550,7 @@ window.BANK = {
      "Colmar"
     ],
     "a": 0,
-    "e": "Bergheim."
+    "e": "În 2022 a câștigat Bergheim, un sat din Alsacia."
    },
    {
     "id": "f7i-m4",
@@ -81985,7 +84559,7 @@ window.BANK = {
     "t": "tf",
     "q": "Esquelbecq e în Hauts-de-France.",
     "a": true,
-    "e": "Hauts-de-France."
+    "e": "Esquelbecq e în nordul Franței, în regiunea Hauts-de-France."
    },
    {
     "id": "f7i-1",
@@ -82000,7 +84574,7 @@ window.BANK = {
      "a vizita"
     ],
     "a": 0,
-    "e": "Voter."
+    "e": "*Voter* = a vota."
    },
    {
     "id": "f7i-2",
@@ -82015,7 +84589,7 @@ window.BANK = {
      "nimeni"
     ],
     "a": 0,
-    "e": "Bern."
+    "e": "Stéphane Bern prezintă emisiunea."
    },
    {
     "id": "f7i-3",
@@ -82030,7 +84604,7 @@ window.BANK = {
      "blocuri"
     ],
     "a": 0,
-    "e": "Colombages."
+    "e": "*Maisons à colombages* = case cu cadre de lemn."
    },
    {
     "id": "f7i-4",
@@ -82065,7 +84639,7 @@ window.BANK = {
     "t": "tf",
     "q": "Fiecare regiune propune un sat.",
     "a": true,
-    "e": "Un village."
+    "e": "*Chaque région propose un village.*"
    },
    {
     "id": "f7i-6",
@@ -82074,7 +84648,8 @@ window.BANK = {
     "t": "tf",
     "q": "Stéphane Bern decide câștigătorul.",
     "a": false,
-    "e": "Publicul."
+    "e": "Bern doar prezintă. Câștigătorul îl alege publicul, prin vot.",
+    "g": "El prezintă emisiunea. Uită-te cine votează."
    },
    {
     "id": "f7i-7",
@@ -82089,7 +84664,7 @@ window.BANK = {
      "un aeroport"
     ],
     "a": 0,
-    "e": "Grand'Place."
+    "e": "*La Grand'Place* = piața mare din centru."
    },
    {
     "id": "f7i-8",
@@ -82098,7 +84673,7 @@ window.BANK = {
     "t": "tf",
     "q": "Bergheim are ziduri medievale păstrate.",
     "a": true,
-    "e": "Remparts."
+    "e": "*Les remparts* = zidurile vechi de apărare."
    }
   ],
   "unit": "franceza-7-u7"
@@ -82121,7 +84696,10 @@ window.BANK = {
      "a merge pe jos"
     ],
     "a": 0,
-    "e": "Descendre."
+    "e": "*Descendre à la station* = a coborî la stație.",
+    "g": {
+     "1": "A urca e *monter*. *Descendre* e contrariul."
+    }
    },
    {
     "id": "f8a-m2",
@@ -82136,7 +84714,7 @@ window.BANK = {
      "parcul"
     ],
     "a": 0,
-    "e": "Carrefour."
+    "e": "*Le carrefour* = intersecția."
    },
    {
     "id": "f8a-m3",
@@ -82145,7 +84723,7 @@ window.BANK = {
     "t": "tf",
     "q": "Cei doi merg la Arcul de Triumf cu linia 1.",
     "a": true,
-    "e": "Ligne 1."
+    "e": "În dialog: *nous prenons la ligne 1, direction La Défense*."
    },
    {
     "id": "f8a-m4",
@@ -82160,7 +84738,7 @@ window.BANK = {
      "apă"
     ],
     "a": 0,
-    "e": "Un jus."
+    "e": "*On prend un jus sur une terrasse.* = bem un suc la o terasă."
    },
    {
     "id": "f8a-1",
@@ -82175,7 +84753,12 @@ window.BANK = {
      "On pris le métro."
     ],
     "a": 0,
-    "e": "On prend."
+    "e": "*On prend le métro* = Luăm metroul.",
+    "g": {
+     "1": "*Prends* merge cu *je* și *tu*. *On* se poartă ca *il*.",
+     "2": "*Prendre* e infinitivul. După *on* ai nevoie de forma conjugată.",
+     "3": "*Pris* e participiul și are nevoie de *avoir*."
+    }
    },
    {
     "id": "f8a-2",
@@ -82190,7 +84773,7 @@ window.BANK = {
      "a merge cu avionul"
     ],
     "a": 0,
-    "e": "À pied."
+    "e": "*Aller à pied* = a merge pe jos."
    },
    {
     "id": "f8a-3",
@@ -82225,7 +84808,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Direction La Défense” arată capătul liniei.",
     "a": true,
-    "e": "Direcția."
+    "e": "*La direction* e stația de la capătul liniei, spre care merge trenul."
    },
    {
     "id": "f8a-5",
@@ -82240,7 +84823,7 @@ window.BANK = {
      "Notre-Dame"
     ],
     "a": 0,
-    "e": "D'abord."
+    "e": "Théo spune: *D'abord l'Opéra.*"
    },
    {
     "id": "f8a-6",
@@ -82249,7 +84832,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pentru Opéra, Lina propune metroul.",
     "a": false,
-    "e": "À pied, c'est près."
+    "e": "Lina spune: *À pied, c'est près.* Deci merg pe jos.",
+    "g": "*À pied* înseamnă pe jos. Metroul îl iau mai târziu."
    },
    {
     "id": "f8a-7",
@@ -82264,7 +84848,10 @@ window.BANK = {
      "cu barca"
     ],
     "a": 0,
-    "e": "Ligne 1."
+    "e": "*Nous prenons la ligne 1, direction La Défense.*",
+    "g": {
+     "1": "Pe jos merg la Operă. La Arc e mai departe."
+    }
    },
    {
     "id": "f8a-8",
@@ -82279,7 +84866,7 @@ window.BANK = {
      "pe Sena"
     ],
     "a": 0,
-    "e": "Champs-Élysées."
+    "e": "*On descend l'avenue des Champs-Élysées.*"
    }
   ],
   "unit": "franceza-7-u8"
@@ -82302,7 +84889,10 @@ window.BANK = {
      "o ghirlandă"
     ],
     "a": 0,
-    "e": "Cadou."
+    "e": "*Un cadeau* = un cadou.",
+    "g": {
+     "1": "Vitrina e *une vitrine*. *Un cadeau* seamănă cu „cadou”."
+    }
    },
    {
     "id": "f3a-m2",
@@ -82317,7 +84907,10 @@ window.BANK = {
      "a cumpăra"
     ],
     "a": 0,
-    "e": "Dărui."
+    "e": "*Offrir* = a dărui.",
+    "g": {
+     "1": "Ai schimbat perechea: *offrir* dă, *recevoir* primește."
+    }
    },
    {
     "id": "f3a-m3",
@@ -82326,7 +84919,7 @@ window.BANK = {
     "t": "tf",
     "q": "Jade caută un cadou pentru tatăl ei.",
     "a": true,
-    "e": "Mon père."
+    "e": "În dialog: *Je cherche un cadeau pour mon père.*"
    },
    {
     "id": "f3a-m4",
@@ -82341,7 +84934,12 @@ window.BANK = {
      "un agenda"
     ],
     "a": 0,
-    "e": "Montre."
+    "e": "În dialog: *je voudrais offrir une montre à mon cousin*.",
+    "g": {
+     "2": "Brățara o vrea Jade, pentru ea.",
+     "3": "Agenda o vrea Lucas, pentru el.",
+     "1": "Cartea e ideea lui Lucas pentru tatăl lui Jade."
+    }
    },
    {
     "id": "f3a-1",
@@ -82356,7 +84954,7 @@ window.BANK = {
      "o stradă"
     ],
     "a": 0,
-    "e": "Vitrină."
+    "e": "*Une vitrine* = o vitrină."
    },
    {
     "id": "f3a-2",
@@ -82371,7 +84969,10 @@ window.BANK = {
      "a scrie"
     ],
     "a": 0,
-    "e": "Primi."
+    "e": "*Recevoir* = a primi.",
+    "g": {
+     "1": "Ai schimbat perechea: *offrir* dă, *recevoir* primește."
+    }
    },
    {
     "id": "f3a-3",
@@ -82386,7 +84987,11 @@ window.BANK = {
      "J'offre vouloir"
     ],
     "a": 0,
-    "e": "Je voudrais offrir."
+    "e": "*Je voudrais offrir* = Aș vrea să ofer.",
+    "g": {
+     "1": "*Offre* e verb conjugat. După *je voudrais* vine infinitivul.",
+     "2": "*Je veux* e „vreau”, iar *offert* e participiul."
+    }
    },
    {
     "id": "f3a-4",
@@ -82421,7 +85026,7 @@ window.BANK = {
     "t": "tf",
     "q": "Lucas vrea să primească un agenda de poche.",
     "a": true,
-    "e": "Agenda."
+    "e": "La întrebarea ce ar vrea să primească, Lucas spune: *Un agenda de poche.*"
    },
    {
     "id": "f3a-6",
@@ -82436,7 +85041,11 @@ window.BANK = {
      "un livre"
     ],
     "a": 0,
-    "e": "Bracelet."
+    "e": "Jade răspunde: *Un bracelet.*",
+    "g": {
+     "2": "Agenda o vrea Lucas, pentru el.",
+     "1": "Ceasul e pentru vărul lui Lucas."
+    }
    },
    {
     "id": "f3a-7",
@@ -82451,7 +85060,7 @@ window.BANK = {
      "călătoriile"
     ],
     "a": 0,
-    "e": "Histoire."
+    "e": "Jade spune despre tatăl ei: *Il aime l'histoire.*"
    },
    {
     "id": "f3a-8",
@@ -82460,7 +85069,7 @@ window.BANK = {
     "t": "tf",
     "q": "„Décorer” înseamnă „a decora”.",
     "a": true,
-    "e": "Décorer."
+    "e": "*Nous décorons le sapin.* = decorăm bradul."
    }
   ],
   "unit": "franceza-7-u3"
@@ -82483,7 +85092,7 @@ window.BANK = {
      "a mânca"
     ],
     "a": 0,
-    "e": "Bagages."
+    "e": "*Préparer les bagages* = a pregăti bagajele."
    },
    {
     "id": "f8e-m2",
@@ -82493,12 +85102,12 @@ window.BANK = {
     "q": "Cum se spune „a face poze”?",
     "o": [
      "prendre des photos",
-     "faire des photos",
+     "jouer des photos",
      "mettre des photos",
      "dire des photos"
     ],
     "a": 0,
-    "e": "Prendre."
+    "e": "*Prendre des photos* = a face poze. Se spune și *faire des photos*."
    },
    {
     "id": "f8e-m3",
@@ -82513,7 +85122,7 @@ window.BANK = {
      "au cinéma"
     ],
     "a": 0,
-    "e": "Zoo."
+    "e": "*Au zoo* = la grădina zoologică."
    },
    {
     "id": "f8e-m4",
@@ -82522,7 +85131,7 @@ window.BANK = {
     "t": "tf",
     "q": "La patinoire patinezi.",
     "a": true,
-    "e": "Patinoire."
+    "e": "*La patinoire* = patinoarul: *on y fait du patin à glace*."
    },
    {
     "id": "f8e-1",
@@ -82537,7 +85146,10 @@ window.BANK = {
      "o escală"
     ],
     "a": 0,
-    "e": "Croisière."
+    "e": "*Une croisière* = o croazieră.",
+    "g": {
+     "3": "O escală e *une escale*. *Une croisière* e toată călătoria pe apă."
+    }
    },
    {
     "id": "f8e-2",
@@ -82552,7 +85164,10 @@ window.BANK = {
      "un hotel"
     ],
     "a": 0,
-    "e": "Dépliant."
+    "e": "*Un dépliant* = un pliant cu informații.",
+    "g": {
+     "2": "O hartă e *une carte* sau *un plan*. *Plier* înseamnă a plia."
+    }
    },
    {
     "id": "f8e-3",
@@ -82587,7 +85202,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Partir à vacances” e corect.",
     "a": false,
-    "e": "Partir en vacances."
+    "e": "Se spune *partir en vacances*, cu *en*.",
+    "g": "În română spui „în vacanță”. Și franceza folosește „în”, nu *à*."
    },
    {
     "id": "f8e-5",
@@ -82602,7 +85218,7 @@ window.BANK = {
      "au stade"
     ],
     "a": 0,
-    "e": "Cirque."
+    "e": "*Au cirque* = la circ: *les acrobates et les clowns*."
    },
    {
     "id": "f8e-6",
@@ -82617,7 +85233,7 @@ window.BANK = {
      "dans une agence de voyages"
     ],
     "a": 0,
-    "e": "Parc aquatique."
+    "e": "*Un parc aquatique* = un parc acvatic, cu piscine și tobogane."
    },
    {
     "id": "f8e-7",
@@ -82632,7 +85248,7 @@ window.BANK = {
      "dans un cirque"
     ],
     "a": 0,
-    "e": "Agence."
+    "e": "*Une agence de voyages* = o agenție de turism."
    },
    {
     "id": "f8e-8",
@@ -82641,7 +85257,7 @@ window.BANK = {
     "t": "tf",
     "q": "Un observatoire e un loc pentru a privi stelele.",
     "a": true,
-    "e": "Observatoire."
+    "e": "*Observer* = a privi cu atenție. La *observatoire* privești stelele."
    }
   ],
   "unit": "franceza-7-u8"
@@ -82664,7 +85280,7 @@ window.BANK = {
      "100%"
     ],
     "a": 2,
-    "e": "84% (CSA, 2022)."
+    "e": "84%, după studiul CSA din 2022."
    },
    {
     "id": "f5j-m2",
@@ -82679,7 +85295,7 @@ window.BANK = {
      "Tibo InShape"
     ],
     "a": 2,
-    "e": "Squeezie, 22%."
+    "e": "Squeezie, ales de 22%."
    },
    {
     "id": "f5j-m3",
@@ -82703,7 +85319,8 @@ window.BANK = {
     "t": "tf",
     "q": "Michou este mezinul unei familii cu 10 copii.",
     "a": true,
-    "e": "Le cadet d'une fratrie de dix enfants."
+    "e": "Le cadet d'une fratrie de dix enfants.",
+    "g": "*Le cadet* e cel mai mic. Cel mai mare e *l'aîné*."
    },
    {
     "id": "f5j-m5",
@@ -82755,7 +85372,10 @@ window.BANK = {
      "toți trei"
     ],
     "a": 1,
-    "e": "Michou; Squeezie a început la 15."
+    "e": "Michou; Squeezie a început la 15.",
+    "g": {
+     "0": "Squeezie a început la 15 ani."
+    }
    },
    {
     "id": "f5j-3",
@@ -82770,7 +85390,7 @@ window.BANK = {
      "niciunul"
     ],
     "a": 0,
-    "e": "Squeezie."
+    "e": "Squeezie e cel pasionat de cultura japoneză."
    },
    {
     "id": "f5j-4",
@@ -82785,7 +85405,10 @@ window.BANK = {
      "un canal"
     ],
     "a": 1,
-    "e": "Persoana care urmărește canalul."
+    "e": "Persoana care urmărește canalul.",
+    "g": {
+     "0": "Abonamentul e *un abonnement*. *Un abonné* e o persoană."
+    }
    },
    {
     "id": "f5j-5",
@@ -82794,7 +85417,8 @@ window.BANK = {
     "t": "tf",
     "q": "YouTube verifică toate videoclipurile înainte de publicare.",
     "a": false,
-    "e": "Tout est ouvert: le publică fără să le verifice înainte."
+    "e": "Tout est ouvert: le publică fără să le verifice înainte.",
+    "g": "Sunt prea multe clipuri ca să fie verificate înainte. De aceea ai grijă ce urmărești."
    },
    {
     "id": "f5j-6",
@@ -82803,7 +85427,7 @@ window.BANK = {
     "t": "tf",
     "q": "Din mai 2024, Tibo InShape are cei mai mulți abonați dintre youtuberii francezi.",
     "a": true,
-    "e": "L-a depășit pe Squeezie."
+    "e": "În mai 2024 l-a depășit pe Squeezie."
    },
    {
     "id": "f5j-7",
@@ -82818,7 +85442,10 @@ window.BANK = {
      "timpul stă pe loc"
     ],
     "a": 1,
-    "e": "Două minute devin două ore."
+    "e": "*On ne voit pas le temps passer* = nu-ți dai seama cât timp trece.",
+    "g": {
+     "0": "Ai tradus cuvânt cu cuvânt. *Voir le temps passer* e o expresie despre cum trece timpul."
+    }
    },
    {
     "id": "f5j-8",
@@ -82833,7 +85460,10 @@ window.BANK = {
      "părinții"
     ],
     "a": 1,
-    "e": "Persoanele întrebate."
+    "e": "*Les sondés* = cei întrebați în sondaj.",
+    "g": {
+     "0": "Cei care fac sondajul pun întrebările. *Les sondés* răspund."
+    }
    }
   ],
   "unit": "franceza-7-u5"
@@ -82856,7 +85486,7 @@ window.BANK = {
      "Bretagne"
     ],
     "a": 0,
-    "e": "Centre-Val de Loire."
+    "e": "Beauval e în centrul Franței, în Centre-Val de Loire."
    },
    {
     "id": "f6j-m2",
@@ -82871,7 +85501,7 @@ window.BANK = {
      "vânători"
     ],
     "a": 0,
-    "e": "10 la 17 ani."
+    "e": "Programul e pentru copii de la 10 la 17 ani."
    },
    {
     "id": "f6j-m3",
@@ -82886,7 +85516,7 @@ window.BANK = {
      "8 martie"
     ],
     "a": 0,
-    "e": "4 octombrie."
+    "e": "*Le 4 octobre*, ziua Sfântului Francisc din Assisi."
    },
    {
     "id": "f6j-m4",
@@ -82901,7 +85531,7 @@ window.BANK = {
      "Cyprien"
     ],
     "a": 0,
-    "e": "Un activist german."
+    "e": "Heinrich Zimmermann, un activist german, a organizat-o prima dată."
    },
    {
     "id": "f6j-1",
@@ -82916,7 +85546,11 @@ window.BANK = {
      "4000"
     ],
     "a": 0,
-    "e": "Circa 40 ha."
+    "e": "Are cam 40 de hectare.",
+    "g": {
+     "1": "Ai pierdut un zero: 4 hectare ar fi prea puțin pentru mii de animale.",
+     "2": "Ai un zero în plus. Caută cifra în lecție."
+    }
    },
    {
     "id": "f6j-2",
@@ -82934,7 +85568,7 @@ window.BANK = {
     "t": "tf",
     "q": "În „animations pédagogiques”, copiii participă la hrănirea animalelor.",
     "a": true,
-    "e": "Nourrissage."
+    "e": "*Le nourrissage* = hrănirea animalelor."
    },
    {
     "id": "f6j-4",
@@ -82949,7 +85583,10 @@ window.BANK = {
      "un bilet"
     ],
     "a": 0,
-    "e": "Îngrijitor de animale."
+    "e": "*Un soigneur* = un îngrijitor.",
+    "g": {
+     "2": "Medicul de animale e *le vétérinaire*. *Soigner* înseamnă și a îngriji."
+    }
    },
    {
     "id": "f6j-5",
@@ -82964,7 +85601,7 @@ window.BANK = {
      "Ziua veveriței"
     ],
     "a": 0,
-    "e": "Patronul animalelor."
+    "e": "Sfântul Francisc din Assisi e socotit patronul animalelor."
    },
    {
     "id": "f6j-6",
@@ -82973,7 +85610,7 @@ window.BANK = {
     "t": "tf",
     "q": "Ziua a fost adoptată la Florența, în 1931.",
     "a": true,
-    "e": "Congres internațional."
+    "e": "A fost hotărâtă la un congres internațional ținut la Florența, în 1931."
    },
    {
     "id": "f6j-7",
@@ -83004,7 +85641,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ziua se sărbătorește doar cu animale de companie.",
     "a": false,
-    "e": "Toate speciile: domestice și sălbatice."
+    "e": "Toate speciile: domestice și sălbatice.",
+    "g": "E ziua tuturor animalelor, și a celor sălbatice."
    }
   ],
   "unit": "franceza-7-u6"
