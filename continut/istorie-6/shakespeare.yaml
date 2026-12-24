@@ -1,0 +1,128 @@
+slug: shakespeare
+titlu: "Studiu de caz: William Shakespeare"
+eticheta: "Istorie · Unitatea 2 · Lecția 5 din 11 (studiu de caz)"
+intrebare: "De ce se joacă și azi, pe toate continentele, piese scrise acum 400 de ani?"
+intro: "Cunoști cel mai important scriitor englez, actor și autor de piese, și teatrul în care publicul se înghesuia să-l vadă. Afli ce teme alegea și ce cuvinte i-au rămas în limbă."
+durata: cam 20 de minute
+descriere: "William Shakespeare pe înțelesul clasei a VI-a: viața, teatrul Globe, comedii, tragedii și piese istorice, sonete, citate, umanismul în Anglia Elisabetei I."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O scenă de teatru rotundă cu o cortină, o mască de teatru și o pană de scris">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M60 250 H340 M80 250 V120 Q200 60 320 120 V250" fill="rgba(255,255,255,.12)"/>
+  <path d="M130 250 V150 M270 250 V150 M130 150 Q200 120 270 150"/>
+  <circle cx="200" cy="100" r="28"/><path d="M188 94 V98 M212 94 V98 M188 112 Q200 124 212 112"/>
+  <path d="M320 40 Q350 60 345 110 L330 80 Z" fill="rgba(255,255,255,.2)"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Shakespeare a scris și 154 de sonete. Câte versuri are un sonet?"
+  variante: "a) 14 · b) 12 · c) 20"
+  raspuns: |
+    **a) 14.** Sonetul e o poezie cu formă fixă, de 14 versuri. Shakespeare a scris în ele despre iubire, frumusețe, trecerea timpului și moarte.
+laborator_start: "nu"
+sectiuni:
+- id: viata
+  titlu: "Actor, dramaturg, om al Renașterii"
+  toc: Viața
+  md: |
+    **William Shakespeare** (1564–1616) este cel mai important scriitor și poet englez. A început ca **actor** și **dramaturg** (autor de piese de teatru), iar când a avut succes a devenit și acționar la compania de teatru **Chamberlain's Men**.
+
+    Piesele lui adunau mulțimi la teatrul **Globe**, din Londra. Le vedea și **Curtea regală**: le-au urmărit atât regina **Elisabeta I**, cât și succesorul ei, regele **Iacob I**.
+
+    Shakespeare a fost un **umanist**: a scris despre oameni din toate păturile sociale, cu slăbiciunile și vanitățile lor, dar și cu bunătatea și iubirea lor. Lumea de pe scena lui e ca lumea reală. Mai mult, a îmbogățit **limba engleză** cu multe cuvinte noi și expresii pe care oamenii le folosesc și azi.
+
+    :::test
+    **Notezi:** Shakespeare (1564–1616), Anglia; actor și dramaturg; teatrul **Globe**; regina **Elisabeta I** și regele **Iacob I**.
+    ---
+    **Detaliu:** în unele surse apare „Chamberlain's Man”; denumirea corectă a companiei e **Chamberlain's Men** (devenită după 1603 „King's Men”).
+    :::
+- id: opera
+  titlu: "Comedii, tragedii, piese istorice"
+  toc: Opera
+  md: |
+    Opera lui Shakespeare are trei mari categorii:
+
+    :::cards
+    **Comedii** „Visul unei nopți de vară”, „Cum vă place”.
+    **Tragedii** „Romeo și Julieta”, „Hamlet”, „Macbeth”, „Othello”, „Regele Lear”.
+    **Piese istorice** „Richard al III-lea”, „Henric al IV-lea”.
+    :::
+
+    Temele sunt eterne: **iubirea** din „Romeo și Julieta”, **puterea** și tirania din „Richard al III-lea”, trădarea și bătrânețea din „Regele Lear”. Întrebarea de fond e mereu aceeași: ce face dintr-un om, om?
+
+    Shakespeare a fost influențat de **Italia**: a așezat acolo cel puțin 11 piese, printre care „Romeo și Julieta” și „Neguțătorul din Veneția”. De asemenea, sonetul vine din Italia.
+
+    :::test
+    **Atenție la manual:** manualul trece „Regele Lear” și „Othello” printre piesele istorice. De fapt sunt **tragedii**. La test, urmează formularea din manual dacă ți se cere de acolo, dar să știi cum le clasează istoricii literaturii.
+    ---
+    **Ce știu istoricii azi:** „Regele Lear” și „Othello” sunt tragedii. Piesele istorice (Richard al III-lea, Henric al IV-lea) se ocupă de regii Angliei.
+    :::
+
+    :::sortare Pune piesa în categoria ei
+    cutii: Comedii | Tragedii | Piese istorice
+    - Visul unei nopți de vară | 1 | Comedie, cu zâne, iubiri încurcate și un final vesel.
+    - Cum vă place | 1 | Comedie, în care apare celebra frază despre lume ca scenă.
+    - Romeo și Julieta | 2 | Tragedie: iubirea a doi tineri din familii dușmane se sfârșește cu moartea lor.
+    - Hamlet | 2 | Tragedie: un prinț care caută adevărul despre moartea tatălui său.
+    - Macbeth | 2 | Tragedie despre dorința de putere.
+    - Regele Lear | 2 | Tragedie despre un rege bătrân și fiicele lui.
+    - Richard al III-lea | 3 | Piesă istorică, despre un rege al Angliei și natura tiraniei.
+    - Henric al IV-lea | 3 | Piesă istorică, despre „poverile regalității”.
+    :::
+- id: sonete
+  titlu: "Sonete și cuvinte rămase în limbă"
+  toc: Sonete
+  md: |
+    Shakespeare a scris **154 de sonete**, poezii cu formă fixă, de **14 versuri**. Ele vorbesc despre **iubire**, **frumusețe**, **trecerea timpului** și **moarte**. Un sonet spune, de pildă, că nici măcar frumusețea mitică a Elenei nu se compară cu a persoanei iubite.
+
+    Din piesele lui au rămas expresii celebre. Cea mai cunoscută spune că **lumea este o scenă**, iar bărbații și femeile sunt actori cu multe intrări și multe ieșiri; un om joacă în viața lui mai multe roluri.
+
+    :::rezolvat Exemplu rezolvat: teme din operă
+    **Cerința:** Transcrie două teme abordate de Shakespeare în operele lui.
+    - Cauți temele: **iubirea** („Romeo și Julieta”), **puterea** („Richard al III-lea”).
+    - Mai găsești: **trecerea timpului** și **frumusețea** în sonete.
+    - Alegi două dintre ele și le scrii: **iubirea** și **puterea**.
+    :::
+
+    :::randul Rândul tău: teatrul
+    Cum se numea teatrul din Londra în care se jucau piesele lui Shakespeare?
+    raspuns: Globe / teatrul Globe / Globe Theatre
+    indiciu: Numele lui înseamnă „glob” și amintește de întreaga lume.
+    rezolvare: **Globe**. Azi există o copie modernă a lui, la Londra.
+    :::
+pe_scurt:
+- "**William Shakespeare** (1564–1616), Anglia: **actor** și **dramaturg**, teatrul **Globe**."
+- "A avut public la **Curtea regală**: regina **Elisabeta I** și regele **Iacob I**."
+- "Operă: **comedii**, **tragedii** (Romeo și Julieta, Hamlet, Macbeth), **piese istorice** (Richard al III-lea)."
+- "**154 de sonete**, fiecare cu **14 versuri**; teme: iubire, frumusețe, trecerea timpului, moarte."
+- "E un **umanist**: despre om, cu slăbiciuni și bunătate; a îmbogățit **limba engleză**."
+greseli:
+- ["Shakespeare a fost scriitor francez.", "Shakespeare a fost englez; viața și opera lui sunt legate de Londra."]
+- ["Un sonet are 12 versuri.", "Sonetul are 14 versuri; Shakespeare a scris 154."]
+- ["Teatrul lui Shakespeare era „Teatrul Național”.", "Teatrul lui se numea Globe."]
+- ["Regele Lear e o piesă istorică.", "Regele Lear e o tragedie (manualul îl trece greșit printre cele istorice)."]
+glosar:
+- [dramaturg, "autor de piese de teatru"]
+- [sonet, "poezie cu formă fixă, de 14 versuri"]
+- [tragedie, "piesă cu final nefericit, despre pasiuni și destin"]
+- [comedie, "piesă cu situații vesele și final fericit"]
+- [Globe, "teatrul londonez în care se jucau piesele lui Shakespeare"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, studiul de caz „William Shakespeare”."
+- "[William Shakespeare](https://en.wikipedia.org/wiki/William_Shakespeare) (Wikipedia): 1564–1616, acționar la Chamberlain's Men, Globe, 154 de sonete, categoriile pieselor."
+- "[Shakespeare's plays](https://en.wikipedia.org/wiki/Shakespearean_tragedy) (Wikipedia): Othello și Regele Lear sunt tragedii."
+- "[Globe Theatre](https://en.wikipedia.org/wiki/Globe_Theatre) (Wikipedia): teatrul din Londra al companiei lui Shakespeare."
+linkuri_subsol:
+- [bruno-galilei.html, "Lecția anterioară: Giordano Bruno și Galileo Galilei"]
+- [reforma-contrareforma.html, "Lecția următoare: Reforma. Contrareforma"]
+intrebari:
+- {id: "h6e-m1", at: viata, sec: viata, t: mcq, q: "În ce țară a trăit William Shakespeare?", o: ["în Anglia", "în Franța", "în Italia"], a: 0, e: "Shakespeare a fost englez; a lucrat la Londra.", g: {2: "Italia l-a inspirat (a așezat acolo 11 piese), dar a trăit în Anglia."}}
+- {id: "h6e-m2", at: opera, sec: opera, t: tf, q: "„Romeo și Julieta” este o tragedie.", a: true, e: "Iubirea celor doi tineri se sfârșește cu moartea lor."}
+- {id: "h6e-m3", at: sonete, sec: sonete, t: mcq, q: "Câte versuri are un sonet?", o: ["8", "14", "20", "154"], a: 1, e: "14 versuri. Shakespeare a scris 154 de sonete.", g: {3: "154 e numărul sonetelor lui Shakespeare, nu al versurilor dintr-unul."}}
+- {id: "h6e-1", at: final, sec: viata, t: mcq, q: "În ce teatru londonez erau jucate piesele lui Shakespeare?", o: ["Globe", "Scala", "Operă", "Colosseum"], a: 0, e: "Teatrul Globe din Londra a fost casa pieselor lui.", g: {1: "Scala e din Milano.", 3: "Colosseumul e din Roma antică."}}
+- {id: "h6e-2", at: final, sec: viata, t: tf, q: "Piesele lui Shakespeare au fost urmărite și de regina Elisabeta I.", a: true, e: "Ea și succesorul ei, regele Iacob I, i-au văzut piesele la Curtea regală."}
+- {id: "h6e-3", at: final, sec: opera, t: match, q: "Potrivește piesa cu tipul ei.", pairs: [["Visul unei nopți de vară", "comedie"], ["Hamlet", "tragedie"], ["Richard al III-lea", "piesă istorică"]], e: "Comedie, tragedie, piesă istorică: cele trei categorii."}
+- {id: "h6e-4", at: final, sec: opera, t: mcq, q: "Care temă apare în „Romeo și Julieta”?", o: ["descoperirea Americii", "iubirea dintre doi tineri", "războiul de 100 de ani"], a: 1, e: "Iubirea dintre doi tineri din familii dușmane e tema centrală.", g: {0: "Descoperirea Americii e o temă de istorie, nu a piesei.", 2: "Războiul de 100 de ani e alt subiect, istoric."}}
+- {id: "h6e-5", at: final, sec: sonete, t: num, q: "Shakespeare a scris 154 de sonete, fiecare cu 14 versuri. Câte versuri sunt în total în cele 154 de sonete?", a: 2156, e: "154 × 14 = 2 156 de versuri.", g: {168: "Ai adunat 154 + 14. Aici înmulțești: 14 versuri în fiecare dintre cele 154 de sonete.", 140: "Ai împărțit. Pentru total se înmulțește numărul de sonete cu versurile dintr-unul."}}
+- {id: "h6e-6", at: final, sec: sonete, t: fill, q: "Shakespeare a scris ___ de sonete, poezii cu formă fixă de ___ versuri.", a: ["154", "14"], o: ["154", "14", "12", "200"], e: "154 de sonete a câte 14 versuri."}
+- {id: "h6e-7", at: final, sec: viata, t: tf, q: "Shakespeare a ignorat Italia, nu a așezat acolo nicio piesă.", a: false, e: "Fals: a așezat în Italia cel puțin 11 piese, printre care „Romeo și Julieta” și „Neguțătorul din Veneția”.", g: "Gândește-te unde se petrece „Romeo și Julieta”."}

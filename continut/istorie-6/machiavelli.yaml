@@ -1,0 +1,112 @@
+slug: machiavelli
+titlu: "Studiu de caz: Niccolò Machiavelli"
+eticheta: "Istorie · Unitatea 2 · Lecția 3 din 11 (studiu de caz)"
+intrebare: "Poate un conducător să fie și blând, și cu adevărat temut?"
+intro: "Cunoști un diplomat din Florența care a scris, acum peste 500 de ani, o carte de sfaturi pentru conducători. Afli ce spunea despre putere și de ce numele lui a ajuns un adjectiv."
+durata: cam 20 de minute
+descriere: "Niccolò Machiavelli pe înțelesul clasei a VI-a: Principele, Italia fărâmițată, vulpea și leul, machiavelism, Cesare Borgia și Florența."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O coroană deasupra unei cărți deschise, între un cap de leu și un cap de vulpe">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M150 90 L165 55 L185 85 L200 45 L215 85 L235 55 L250 90 Z" fill="rgba(255,255,255,.2)"/>
+  <path d="M110 250 L200 225 L290 250 V140 L200 115 L110 140 Z" fill="rgba(255,255,255,.12)"/>
+  <path d="M200 115 V225"/>
+  <path d="M130 175 H185 M130 200 H185 M215 175 H270 M215 200 H270"/>
+  <circle cx="60" cy="200" r="30"/><path d="M40 175 L48 195 M80 175 L72 195 M52 205 H68"/>
+  <path d="M320 235 L335 170 L350 205 L365 170 L378 235 Z"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Machiavelli sfătuia conducătorul să împrumute firea a două animale. Care?"
+  variante: "a) lupul și mielul · b) leul și vulpea · c) vulturul și șarpele"
+  raspuns: |
+    **b) leul și vulpea.** Vulpea știe să recunoască cursele, iar leul îi sperie pe lupi. Mai jos afli de ce a scris asta și ce legătură are cu Italia fărâmițată din vremea lui.
+laborator_start: "nu"
+sectiuni:
+- id: gandit
+  titlu: "Un gânditor politic din Florența"
+  toc: Machiavelli
+  md: |
+    **Niccolò Machiavelli** (1469–1527) a fost **gânditor politic**, istoric și autor de comedii. Mulți ani a fost secretar al **Consiliului celor Zece**, o instituție a **Republicii Florentine** care ducea negocierile diplomatice și supraveghea operațiunile militare.
+
+    În postul acesta a întâlnit principi, oameni politici și căpetenii de **mercenari** (soldați plătiți ca să lupte). Le-a studiat faptele și a căutat legăturile dintre cauze și consecințe. Așa au apărut lucrările lui: **Principele**, **Discursurile**, **Arta războiului** și **Istoriile florentine**.
+
+    Italia vremii era împărțită în multe state mici, deseori în luptă. Machiavelli vedea că Franța și Germania erau mai puternice, deoarece erau mai unite. De aceea credea că Italia ar trebui unită într-o **monarhie puternică**, condusă de un singur principe. Ca model de acțiune, îl vedea pe **Cesare Borgia**, un conducător care își extindea stăpânirea în Italia centrală.
+
+    :::test
+    **Notezi:** Machiavelli (1469–1527), florentin, secretar al **Consiliului celor Zece**; lucrări: **Principele**, Discursurile, Arta războiului, Istoriile florentine.
+    ---
+    **Detaliu:** Principele a fost scris în 1513, dar tipărit abia în 1532, după moartea autorului. Dedicația e pentru un Medici (Lorenzo di Piero), nu pentru Lorenzo Magnificul.
+    :::
+
+    [[lab carti]]
+- id: principele
+  titlu: "„Principele”: vulpea și leul"
+  toc: Principele
+  md: |
+    **Principele** (1513) făcea parte dintr-un gen de cărți numite „**oglinzi pentru prinți**”, scrise pentru tinerii care urmau să moștenească un regat. A fost numit „Biblia vieții politice moderne”.
+
+    Machiavelli scrie că există două feluri de luptă: una bazată pe **legi**, cealaltă pe **forță**. Principele trebuie să aibă **firea vulpii** (ca să recunoască cursele) și **firea leului** (ca să sperie lupii).
+
+    Un principe bun, spune el, iubește virtuțile și îi cinstește pe cei talentați. Îi ajută pe cetățeni să-și lucreze în liniște pământul, meseria sau negoțul, fără frica dărilor, ca să se îmbogățească orașul.
+
+    :::rezolvat Exemplu rezolvat: calitățile principelui
+    **Cerința:** Alcătuiește o listă cu trei calități ale principelui, pe baza textelor lui Machiavelli.
+    - Citești: trebuie să fie și **vulpe** (recunoaște cursele), și **leu** (sperie lupii).
+    - Mai citești: **iubește virtuțile** și îi cinstește pe cei talentați.
+    - Alte calități: **sprijină cetățenii** să muncească în liniște, fără frica dărilor.
+    :::
+
+    :::randul Rândul tău: animalul
+    După Machiavelli, ce animal trebuie să imite principele ca să recunoască cursele?
+    raspuns: vulpea / vulpe / vulpii
+    indiciu: Animalul acesta e considerat în povești isteț și viclean.
+    rezolvare: **Vulpea** recunoaște cursele; **leul** îi sperie pe lupi.
+    :::
+- id: machiavelic
+  titlu: "Machiavelismul"
+  toc: Machiavelismul
+  md: |
+    Cuvântul **machiavelic** descrie o teorie politică după care, pentru a atinge un scop, se pot folosi orice mijloace. În „Discursuri” scrie că, atunci când e vorba de salvarea patriei, nu trebuie să te mai gândești la ce e drept sau nedrept, milos sau crud, ci doar la ce o poate salva.
+
+    Mulți l-au criticat, pentru că ideea ocolește morala. Alții spun că el descria cum se poartă oamenii de putere, nu cum ar trebui. Tu poți argumenta pro sau contra: asta se cere adesea la test.
+
+    :::test
+    **Ce se cere la test:** definiția **machiavelismului** (scopul scuză mijloacele) și citatul din „Discursuri”.
+    ---
+    **Ce știu istoricii azi:** unii istorici cred că „Principele” e o carte de sfaturi realiste, alții că e o satiră. Nu există un răspuns unic.
+    :::
+pe_scurt:
+- "**Niccolò Machiavelli** (1469–1527), florentin, secretar al **Consiliului celor Zece** din Republica Florentină."
+- "Lucrări: **Principele**, **Discursurile**, **Arta războiului**, **Istoriile florentine**."
+- "„Principele” (1513) e o „**oglindă pentru prinți**”: conducătorul trebuie să fie **vulpe** și **leu**."
+- "Machiavelli voia **Italia unită** într-o monarhie puternică; model: **Cesare Borgia**."
+- "**Machiavelic** = care folosește orice mijloace pentru un scop."
+greseli:
+- ["Machiavelli era rege al Florenței.", "Machiavelli a fost secretar al Consiliului celor Zece, nu rege."]
+- ["Principele a fost scris în secolul al XVIII-lea.", "Principele e din 1513, epoca Renașterii."]
+- ["Machiavelli cerea ca principele să respecte mereu morala.", "El spunea că scopul (salvarea statului) poate justifica orice mijloc."]
+glosar:
+- [mercenar, "soldat recrutat să lupte în schimbul unei plăți"]
+- [machiavelic, "care folosește orice mijloace, chiar lipsite de morală, ca să-și atingă scopul"]
+- [oglindă pentru prinți, "carte de sfaturi scrisă pentru tinerii care vor conduce un stat"]
+- [Consiliul celor Zece, "instituția din Florența care ducea negocierile diplomatice și supraveghea armata"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, studiul de caz „Niccolò Machiavelli”."
+- "[Niccolò Machiavelli](https://en.wikipedia.org/wiki/Niccol%C3%B2_Machiavelli) (Wikipedia): 1469–1527, funcția, lucrările."
+- "[The Prince](https://en.wikipedia.org/wiki/The_Prince) (Wikipedia): scrisă în 1513, publicată în 1532, dedicația către un Medici."
+- "[Cesare Borgia](https://en.wikipedia.org/wiki/Cesare_Borgia) (Wikipedia): modelul de conducător din „Principele”."
+linkuri_subsol:
+- [leonardo-michelangelo.html, "Lecția anterioară: Leonardo da Vinci și Michelangelo"]
+- [bruno-galilei.html, "Lecția următoare: Giordano Bruno și Galileo Galilei"]
+intrebari:
+- {id: "h6c-m1", at: gandit, sec: gandit, t: mcq, q: "Ce funcție a avut Machiavelli în Republica Florentină?", o: ["secretar al Consiliului celor Zece", "papă și conducător al Bisericii", "conducătorul întregii armate a Republicii Florentine", "pictor al curții din Florența"], a: 0, e: "A fost secretar al Consiliului celor Zece, instituție care ducea negocierile diplomatice."}
+- {id: "h6c-m2", at: principele, sec: principele, t: tf, q: "În „Principele”, conducătorul trebuie să aibă firea vulpii și firea leului.", a: true, e: "Vulpea recunoaște cursele, leul îi sperie pe lupi."}
+- {id: "h6c-m3", at: machiavelic, sec: machiavelic, t: mcq, q: "Ce înseamnă un comportament „machiavelic”?", o: ["foarte generos cu ceilalți oameni", "care folosește orice mijloace pentru scop", "foarte credincios față de învățăturile Bisericii"], a: 1, e: "Teoria politică a lui Machiavelli spune că scopul scuză mijloacele.", g: {0: "Machiavelic nu înseamnă generos; vine de la ideea scopului care scuză mijloacele."}}
+- {id: "h6c-1", at: final, sec: gandit, t: mcq, q: "Ce lucrări a scris Niccolò Machiavelli?", o: ["Utopia și Elogiul Nebuniei", "Principele și Discursurile", "Hamlet și Macbeth", "Divina Comedie"], a: 1, e: "Principele, Discursurile, Arta războiului, Istoriile florentine. Utopia e de Thomas Morus, Elogiul Nebuniei de Erasmus.", g: {0: "Acestea sunt ale lui Morus și Erasmus.", 3: "Divina Comedie e a lui Dante."}}
+- {id: "h6c-2", at: final, sec: principele, t: match, q: "Potrivește lucrarea cu descrierea.", pairs: [["Principele", "sfaturi pentru un conducător"], ["Istoriile florentine", "istoria orașului Florența"], ["Arta războiului", "cum se poartă luptele"], ["Discursurile", "analize despre cum se conduc statele"]], e: "Cele patru lucrări ale lui Machiavelli."}
+- {id: "h6c-3", at: final, sec: gandit, t: fill, q: "Machiavelli a fost secretar al Consiliului celor ___ din Republica ___.", a: ["Zece", "Florentină"], o: ["Zece", "Florentină", "Treizeci", "Veneției"], e: "Consiliul celor Zece din Republica Florentină."}
+- {id: "h6c-4", at: final, sec: machiavelic, t: tf, q: "Machiavelli susținea că într-o situație grea trebuie respectată doar dreptatea, fără alte considerente.", a: false, e: "Fals: în „Discursuri” spune că, pentru salvarea patriei, nu contează ce e drept sau nedrept.", g: "Textul spune opusul: contează doar ce poate salva statul."}
+- {id: "h6c-5", at: final, sec: gandit, t: mcq, q: "Ce voia Machiavelli pentru statele italiene fărâmițate?", o: ["să rămână împărțite în state mici, ca înainte", "să fie conduse împreună de papă și de cardinali", "să fie unite într-o monarhie puternică"], a: 2, e: "Văzând că Franța și Germania erau mai unite, voia o monarhie puternică în Italia.", g: {0: "El critica tocmai fărâmițarea.", 1: "Machiavelli vedea soluția într-un principe, nu într-un papă."}}
+- {id: "h6c-6", at: final, sec: principele, t: num, q: "„Principele” a fost scris în 1513. Machiavelli s-a născut în 1469. Câți ani avea el în 1513?", a: 44, e: "1513 − 1469 = 44 de ani.", g: {45: "Ai adăugat 1 fără motiv. Scazi anul nașterii din anul scrierii.", 3982: "Ai adunat anii. Pentru vârstă scazi."}}
+- {id: "h6c-7", at: final, sec: gandit, t: tf, q: "Machiavelli îl vedea pe Cesare Borgia ca pe un model de acțiune politică.", a: true, e: "Borgia își extindea stăpânirea în Italia centrală, iar Machiavelli îl studia."}

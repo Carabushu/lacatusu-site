@@ -1,0 +1,19 @@
+nume: Istorie
+clasa: 6
+ordine: 3
+clasa_text: a VI-a
+clasa_css: ist
+culoare: "#7a4410"
+profesor: istorie
+azi: Ce știu istoricii azi
+descriere: De la marile călătorii la secolul naționalităților, cu oamenii, ideile și faptele care au făcut lumea modernă.
+manual: /mnt/project-files/Istorie_6
+unitati:
+  - titlu: Călători și călătorii – Europa și Lumea Nouă
+    lectii: []
+  - titlu: Geneza spiritului modern
+    lectii: [renasterea, leonardo-michelangelo, machiavelli, bruno-galilei, shakespeare, reforma-contrareforma, barocul, absolutismul, soliman, ludovic-versailles, petru-cel-mare, recapitulare-u2-6]
+  - titlu: Spre o nouă societate
+    lectii: []
+  - titlu: Secolul naționalităților
+    lectii: []

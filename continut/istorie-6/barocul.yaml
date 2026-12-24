@@ -1,0 +1,127 @@
+slug: barocul
+titlu: "Studiu de caz: Barocul"
+eticheta: "Istorie · Unitatea 2 · Lecția 7 din 11 (studiu de caz)"
+intrebare: "Cum construiești o biserică în care oamenii intră și rămân cu gura căscată?"
+intro: "Cunoști un stil artistic plin de mișcare, lumină și decor, de la biserici la muzică și teatru. Afli cine l-a folosit, de ce și cum se recunoaște."
+durata: cam 20 de minute
+descriere: "Barocul pe înțelesul clasei a VI-a: arhitectura, pictura, muzica și literatura barocă, Contrareforma, Il Gesù, Rubens, Rembrandt, Bach, Vivaldi, Molière și La Fontaine."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O fațadă de biserică cu volute curbe, un dom și o scară ondulată">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M90 250 V150 Q90 110 130 110 H270 Q310 110 310 150 V250" fill="rgba(255,255,255,.14)"/>
+  <path d="M130 110 Q200 30 270 110"/>
+  <path d="M200 50 V30"/>
+  <path d="M110 150 Q90 120 70 150 Q90 180 110 150 M290 150 Q310 120 330 150 Q310 180 290 150"/>
+  <path d="M160 250 V180 Q200 150 240 180 V250"/>
+  <path d="M60 250 Q130 270 200 250 Q270 230 340 250"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste trăsături ține de arta barocă?"
+  variante: "a) clădiri simple, fără decor · b) pereți drepți, goi și austeri · c) forme curbe, mișcare, contraste de lumină și umbră"
+  raspuns: |
+    **c) forme curbe, mișcare, contraste de lumină și umbră.** Barocul vrea să uimească: bisericile sunt pline de decor, culoare și spații vaste. Mai jos afli de ce Biserica Catolică a folosit atât de mult acest stil.
+laborator_start: "nu"
+sectiuni:
+- id: stil
+  titlu: "Ce este barocul"
+  toc: Barocul
+  md: |
+    **Barocul** este un curent artistic din secolele XVI–XVII (după unele surse, până în secolul al XVIII-lea), răspândit mai ales în **Italia** și în **Țările de Jos**.
+
+    **Contrareforma** a folosit arta barocă pentru a arăta **puterea Bisericii Catolice**. Bisericile erau făcute să uimească și să-i îndemne pe oameni să contemple lucrurile cerești. Se recunosc după:
+
+    :::cards
+    **Forme curbe** linii ondulate, volute, domuri.
+    **Mișcare** statui și picturi care par să se miște.
+    **Contraste** lumină și umbră puternice, culoare.
+    **Decor bogat** exuberanță decorativă și spații vaste, pentru mulțimi de credincioși.
+    :::
+
+    :::test
+    **Notezi:** baroc = secolul al XVI-lea (sfârșit) – secolul al XVII-lea; Italia și Țările de Jos; trăsături: **forme curbe**, **mișcare**, **contraste de lumină**, **decor**.
+    ---
+    **Detaliu:** istoricii artei întind barocul până în secolul al XVIII-lea (Bach a murit în 1750).
+    :::
+- id: arte
+  titlu: "Arhitectura, pictura, muzica"
+  toc: Artele
+  md: |
+    **Arhitectura.** Primul edificiu religios baroc este considerat **Biserica Il Gesù** din Roma, în formă de cruce. Mai sunt **Domul Invalizilor** din Paris, **Piața Bazilicii Sfântul Petru** din Roma și, la oraș, **Fontana di Trevi**. Palatele regilor, după modelul **Versailles**, au dat orașelor un nou chip.
+
+    **Pictura și sculptura.** Trebuiau să prindă privirea și să trezească emoții, atât pentru cei învățați, cât și pentru cei care nu știau să citească. Pictori baroci apreciați: **Caravaggio**, **Rubens** și **Rembrandt**.
+
+    **Muzica.** Concertele și opera se bazau pe multe instrumente. Compozitori: **Johann Sebastian Bach** și **Antonio Vivaldi** (autorul „Celor patru anotimpuri”, care a început ca preot catolic).
+- id: literatura
+  titlu: "Literatura și teatrul"
+  toc: Literatura
+  md: |
+    Scrierile baroce **satirizează** (își bat joc de) defectele societății.
+
+    :::cards
+    **Molière** comedii despre moravuri, de pildă „Burghezul gentilom”, despre un om îmbogățit care vrea să pară nobil.
+    **La Fontaine** fabule precum „Greierele și furnica”, „Corbul și vulpea”, „Lupul și mielul”, în care critică regele și curtenii în vremea absolutismului.
+    :::
+
+    :::rezolvat Exemplu rezolvat: trăsăturile barocului
+    **Cerința:** Prezintă două caracteristici ale barocului.
+    - Cauți în lecție ce se vede la o clădire barocă: **forme curbe**.
+    - Mai cauți: **contraste de lumină și umbră** și **decor bogat**.
+    - Scrii: forme curbe și contraste de lumină și umbră.
+    :::
+
+    :::randul Rândul tău: fabulistul
+    Cum îl cheamă pe scriitorul francez baroc care a scris fabula „Corbul și vulpea”? Scrie numele de familie.
+    raspuns: La Fontaine / Fontaine
+    indiciu: Numele începe cu „La”.
+    rezolvare: **La Fontaine**. Fabulele lui critică obiceiurile curții în vremea absolutismului.
+    :::
+
+    :::sortare Cine în ce domeniu?
+    cutii: Arhitectură | Pictură | Muzică | Literatură
+    - Biserica Il Gesù | 1 | Biserică romană în stil baroc.
+    - Fontana di Trevi | 1 | Fântână monumentală din Roma.
+    - Domul Invalizilor | 1 | Dom baroc din Paris.
+    - Caravaggio | 2 | Pictor baroc, cu contraste puternice de lumină.
+    - Rubens | 2 | Pictor baroc.
+    - Rembrandt | 2 | Pictor baroc din Țările de Jos.
+    - Bach | 3 | Compozitor baroc.
+    - Vivaldi | 3 | Compozitor, autorul „Celor patru anotimpuri”.
+    - Molière | 4 | Autor de comedii.
+    - La Fontaine | 4 | Autor de fabule.
+    :::
+pe_scurt:
+- "**Barocul**: curent artistic (sfârșitul sec. XVI – sec. XVII), mai ales în **Italia** și **Țările de Jos**."
+- "Trăsături: **forme curbe**, **mișcare**, **contraste de lumină și umbră**, **decor** bogat."
+- "A fost folosit de **Contrareformă** ca să arate puterea Bisericii; primul edificiu baroc: **Il Gesù** din Roma."
+- "Pictori: **Caravaggio**, **Rubens**, **Rembrandt**; muzică: **Bach**, **Vivaldi**."
+- "Literatură satirică: **Molière** (comedii) și **La Fontaine** (fabule)."
+greseli:
+- ["Barocul e un stil simplu, fără decor.", "Barocul are decor bogat, forme curbe și contraste de lumină."]
+- ["Vivaldi a scris comedii.", "Vivaldi a fost compozitor; comediile sunt ale lui Molière."]
+- ["Barocul a apărut în Anglia.", "Barocul s-a manifestat mai ales în Italia și Țările de Jos."]
+glosar:
+- [baroc, "stil artistic cu forme curbe, mișcare, contraste de lumină și decor bogat"]
+- [satiră, "scriere care își bate joc de defectele oamenilor sau ale societății"]
+- [fabulă, "poveste scurtă cu animale, din care se trage o învățătură"]
+- [Contrareformă, "reacția Bisericii Catolice la Reformă"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, studiul de caz „Barocul”."
+- "[Baroque](https://en.wikipedia.org/wiki/Baroque) (Wikipedia): perioada, trăsături, legătura cu Contrareforma."
+- "[Il Gesù](https://en.wikipedia.org/wiki/Il_Ges%C3%B9) (Wikipedia): biserica iezuiților din Roma."
+- "[Antonio Vivaldi](https://en.wikipedia.org/wiki/Antonio_Vivaldi) (Wikipedia): preot și compozitor, „Cele patru anotimpuri”."
+- "[Jean de La Fontaine](https://en.wikipedia.org/wiki/Jean_de_La_Fontaine) (Wikipedia): fabule."
+linkuri_subsol:
+- [reforma-contrareforma.html, "Lecția anterioară: Reforma. Contrareforma"]
+- [absolutismul.html, "Lecția următoare: Absolutismul"]
+intrebari:
+- {id: "h6g-m1", at: stil, sec: stil, t: mcq, q: "Cine a folosit mult arta barocă, ca să arate puterea ei?", o: ["Biserica Catolică, în Contrareformă", "reformatorii protestanți, în bisericile lor", "negustorii florentini, în palatele lor"], a: 0, e: "Contrareforma a folosit arta barocă pentru a impresiona credincioșii.", g: {1: "Protestanții făceau biserici mai simple, fără statui.", 2: "Negustorii florentini sunt legați de Renaștere."}}
+- {id: "h6g-m2", at: arte, sec: arte, t: tf, q: "Rembrandt și Rubens sunt pictori baroci.", a: true, e: "Împreună cu Caravaggio, sunt printre cei mai apreciați pictori baroci."}
+- {id: "h6g-m3", at: literatura, sec: literatura, t: mcq, q: "Cine a scris comedia „Burghezul gentilom”?", o: ["La Fontaine", "Vivaldi", "Molière"], a: 2, e: "Molière. La Fontaine a scris fabule, iar Vivaldi muzică.", g: {0: "La Fontaine a scris fabule.", 1: "Vivaldi a fost compozitor."}}
+- {id: "h6g-1", at: final, sec: stil, t: mcq, q: "Care e o trăsătură a barocului?", o: ["linii drepte și absența completă a culorii", "lipsa oricărui decor în interior", "pereți goi, fără picturi", "forme curbe și contraste de lumină și umbră"], a: 3, e: "Barocul uimește prin curbe, mișcare, culoare și decor.", g: {0: "Barocul e plin de culoare, nu lipsit de ea."}}
+- {id: "h6g-2", at: final, sec: arte, t: mcq, q: "Primul edificiu religios în stil baroc, la Roma, este considerat:", o: ["Domul Invalizilor", "Il Gesù", "Fontana di Trevi"], a: 1, e: "Biserica Il Gesù. Domul Invalizilor e la Paris, iar Fontana di Trevi e o fântână.", g: {0: "Domul Invalizilor e la Paris.", 2: "Fontana di Trevi e o fântână, nu o biserică."}}
+- {id: "h6g-3", at: final, sec: arte, t: match, q: "Potrivește personalitatea cu domeniul.", pairs: [["Rembrandt", "pictor"], ["Johann Sebastian Bach", "compozitor"], ["Molière", "autor de comedii"], ["La Fontaine", "autor de fabule"]], e: "Fiecare a ilustrat barocul în alt domeniu."}
+- {id: "h6g-4", at: final, sec: literatura, t: tf, q: "Fabulele lui La Fontaine au criticat obiceiurile din timpul absolutismului.", a: true, e: "Prin povești cu animale, a criticat regele și curtenii."}
+- {id: "h6g-5", at: final, sec: stil, t: fill, q: "Barocul s-a manifestat mai ales în ___ și în Țările de ___.", a: ["Italia", "Jos"], o: ["Italia", "Jos", "Anglia", "Sus"], e: "Italia și Țările de Jos."}
+- {id: "h6g-6", at: final, sec: arte, t: tf, q: "Antonio Vivaldi, autorul „Celor patru anotimpuri”, a început ca preot catolic.", a: true, e: "A devenit apoi un important compozitor și avea propria orchestră."}
+- {id: "h6g-7", at: final, sec: literatura, t: mcq, q: "„Greierele și furnica” e o:", o: ["tragedie de Shakespeare", "frescă de Michelangelo", "fabulă de La Fontaine", "comedie de Molière"], a: 2, e: "O fabulă a lui La Fontaine, cu animale și învățătură.", g: {3: "Molière a scris comedii, nu fabule."}}

@@ -1,0 +1,129 @@
+slug: absolutismul
+titlu: "Absolutismul"
+eticheta: "Istorie · Unitatea 2 · Lecția 8 din 11"
+intrebare: "Poate un singur om să hotărască tot ce se întâmplă într-o țară?"
+intro: "Afli cum au ajuns regii să dețină toată puterea, cine îi ajuta să conducă și cât i-a costat pe oameni. Vezi cum arăta puterea unui rege între secolele XVI și XVII."
+durata: cam 25 de minute
+descriere: "Absolutismul pe înțelesul clasei a VI-a: monarhia absolută, Statul sunt eu, Consiliul regal, Adunarea stărilor, Elisabeta I, Filip al II-lea, Ludovic al XIV-lea, Petru cel Mare, Armada."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un tron cu o coroană, un sceptru și o hartă a regatului">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M130 250 V120 Q200 70 270 120 V250" fill="rgba(255,255,255,.14)"/>
+  <path d="M110 250 H290 M150 250 V210 H250 V250"/>
+  <path d="M165 100 L175 70 L190 95 L200 65 L210 95 L225 70 L235 100 Z" fill="rgba(255,255,255,.22)"/>
+  <path d="M310 90 V230"/><circle cx="310" cy="80" r="12"/>
+  <path d="M40 90 L100 100 L90 160 L50 150 Z" fill="rgba(255,255,255,.14)"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "Cui i se atribuie fraza „Statul sunt eu!”, care arată esența monarhiei absolute?"
+  variante: "a) lui Ludovic al XIV-lea, regele Franței · b) lui Petru cel Mare, țarul Rusiei · c) reginei Elisabeta I a Angliei"
+  raspuns: |
+    **a) Ludovic al XIV-lea.** Fraza i se atribuie (istoricii nu sunt siguri că a rostit-o) și arată că el își vedea puterea fără limite: regele și statul erau unul și același lucru.
+laborator_start: "nu"
+sectiuni:
+- id: regele
+  titlu: "De la monarhia feudală la monarhia absolută"
+  toc: Regele
+  md: |
+    **Monarhia feudală** se sprijinea pe doi piloni: **monarhul** și **feudalii** (vasalii lui). Regele ținea împreună statul, iar nobilii trăgeau în părți. Apogeul ei a fost între secolele XI și XIII.
+
+    În secolele XV–XVI, **centralizarea statală** se încheiase: regii stăpâneau un teritoriu clar, cu putere mare. Monarhiile au devenit **ereditare** (tronul trece în familie), apoi **absolutiste**: regele avea întreaga putere. În relația rege–nobil nu mai exista vasalitate, ci relația **suveran–supuși**.
+
+    Filosoful englez **Thomas Hobbes** scria în „Leviatanul” că pacea se păstrează doar dacă puterea e încredințată unui singur om sau unei adunări, ca să-i apere pe oameni de dușmani și de răul făcut între ei.
+
+    Atribuțiile monarhului absolut: **declara război**, **stabilea impozitele**, **bătea monedă**, **numea funcționarii** statului.
+
+    :::test
+    **Notezi:** monarhia absolută: regele deține **toată puterea**; relația **suveran–supuși**; devizele: „**Statul sunt eu!**”.
+    ---
+    **Detaliu:** regii susțineau că puterea lor vine de la Dumnezeu (**drept divin**). În realitate, puterea lor avea limite practice: banii, nobilii, armata.
+    :::
+- id: institutii
+  titlu: "Cine îl ajuta pe rege să conducă"
+  toc: Instituții
+  md: |
+    Regii nu puteau conduce singuri, așa că au colaborat cu cei privilegiați (**clerul, nobilimea, orășenii bogați**). Așa au apărut instituțiile statului:
+
+    :::cards
+    **Consiliul regal** instituție **consultativă**: colaboratorii apropiați ai monarhului.
+    **Adunarea stărilor** instituție **legislativă**: Stări Generale în Franța, Parlament în Anglia, Cortesuri în Peninsula Iberică.
+    **Cancelaria regală** emitea documentele oficiale.
+    :::
+
+    Monarhia absolută se sprijinea pe un **aparat de stat** format din nobilime și folosea **puterea economică a burgheziei**. Regii au făcut reforme care au adus prosperitate.
+
+    :::rezolvat Exemplu rezolvat: atribuțiile monarhului
+    **Cerința:** Menționează două atribuții ale monarhului absolut.
+    - Cauți în lecție ce putea face regele: **declara război**.
+    - Cauți și în plan economic: **stabilea impozitele**.
+    - Mai putea: bate monedă și numi funcționarii statului.
+    :::
+
+    :::randul Rândul tău: instituția
+    Cum se numea instituția cu caracter consultativ, formată din colaboratorii apropiați ai monarhului? (două cuvinte)
+    raspuns: Consiliul regal / consiliu regal
+    indiciu: Ea sfătuia regele, dar nu făcea legi.
+    rezolvare: **Consiliul regal**. Adunarea stărilor avea caracter legislativ.
+    :::
+- id: monarhi
+  titlu: "Monarhi absoluți și prețul puterii"
+  toc: Monarhii
+  md: |
+    Monarhii absolutiști reprezentativi:
+
+    :::cards
+    **Elisabeta I** (1558–1603), Anglia.
+    **Filip al II-lea** (1556–1598), Spania.
+    **Ludovic al XIV-lea** (1643–1715), Franța.
+    **Petru I cel Mare** (1672–1725), Rusia.
+    :::
+
+    Puterea se măsura și în teritorii, așa că regii au purtat **multe războaie**. Acestea au golit visteria și au apăsat pe supuși cu **taxe și impozite**. În 1588, regele Spaniei **Filip al II-lea** a trimis spre Anglia o flotă uriașă, **Armada**. Englezii au atacat-o cu nave incendiare, a venit și o furtună, iar Spania a pierdut supremația pe mare.
+
+    Monarhii absoluți își legitimau puterea ca fiind **de esență divină**.
+
+    :::test
+    **Atenție:** în Anglia, regii împărțeau puterea cu **Parlamentul**; Elisabeta I e dată de manual ca monarh absolut, dar istoricii spun că puterea ei avea limite. Cel mai clar absolutism: **Ludovic al XIV-lea** în Franța.
+    ---
+    **Ce știu istoricii azi:** Armada Invincibilă (1588) a pierdut zeci de nave, multe în furtuni pe drumul de întoarcere. Spania a rămas totuși o putere mare, chiar dacă înfrângerea a fost grea.
+    :::
+
+    [[lab absolutism]]
+pe_scurt:
+- "**Monarhia absolută**: regele deține **toată puterea**; relația **suveran–supuși**; „**Statul sunt eu!**” (Ludovic al XIV-lea)."
+- "Atribuții: **declară război**, **stabilește impozitele**, **bate monedă**, **numește funcționarii**."
+- "Instituții: **Consiliul regal** (consultativ), **Adunarea stărilor** (legislativă: Stări Generale, Parlament, Cortesuri), **Cancelaria regală**."
+- "Monarhi: **Elisabeta I**, **Filip al II-lea**, **Ludovic al XIV-lea**, **Petru I cel Mare**."
+- "Prețul: **războaie**, visterie secătuită, **taxe** mari; **Armada** spaniolă, învinsă de englezi în **1588**."
+greseli:
+- ["Consiliul regal avea caracter legislativ.", "Consiliul regal era consultativ; legislativă era Adunarea stărilor."]
+- ["Adunarea stărilor se numea Parlament peste tot.", "Parlament în Anglia, Stări Generale în Franța, Cortesuri în Peninsula Iberică."]
+- ["Armada spaniolă a învins Anglia în 1588.", "Armada a fost învinsă de englezi în 1588."]
+glosar:
+- [absolutism, "sistem politic în care toată puterea aparține monarhului"]
+- [monarhie ereditară, "monarhie în care tronul trece de la părinte la copil"]
+- [Consiliul regal, "instituție consultativă, formată din colaboratorii apropiați ai monarhului"]
+- [Adunarea stărilor, "instituție legislativă a reprezentanților stărilor privilegiate"]
+- [Armada, "flota trimisă de Filip al II-lea contra Angliei, în 1588"]
+- [drept divin, "ideea că puterea regelui vine de la Dumnezeu"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, lecția „Absolutismul”."
+- "[Absolute monarchy](https://en.wikipedia.org/wiki/Absolute_monarchy) (Wikipedia): trăsături, exemple."
+- "[Spanish Armada](https://en.wikipedia.org/wiki/Spanish_Armada) (Wikipedia): 1588, înfrângerea."
+- "[L'état, c'est moi](https://en.wikipedia.org/wiki/L%27%C3%A9tat,_c%27est_moi) (Wikipedia): fraza atribuită lui Ludovic al XIV-lea."
+- "[Leviathan (Hobbes book)](https://en.wikipedia.org/wiki/Leviathan_(Hobbes_book)) (Wikipedia): ideea puterii concentrate."
+linkuri_subsol:
+- [barocul.html, "Lecția anterioară: Barocul"]
+- [soliman.html, "Lecția următoare: Soliman Magnificul"]
+intrebari:
+- {id: "h6h-m1", at: regele, sec: regele, t: mcq, q: "Într-o monarhie absolută, puterea se află la:", o: ["mai mulți nobili", "monarh", "adunarea poporului"], a: 1, e: "Regele deține toată puterea.", g: {0: "La nobili era puterea în monarhia feudală, nu în cea absolută.", 2: "Adunarea poporului e specifică altor regimuri."}}
+- {id: "h6h-m2", at: institutii, sec: institutii, t: tf, q: "Consiliul regal era o instituție cu caracter consultativ.", a: true, e: "Reunea colaboratorii apropiați ai monarhului, care îl sfătuiau."}
+- {id: "h6h-m3", at: monarhi, sec: monarhi, t: mcq, q: "În ce an a fost învinsă Armada spaniolă?", o: ["1488", "1588", "1688"], a: 1, e: "În 1588, flota lui Filip al II-lea a fost învinsă de englezi.", g: {0: "1488 e prea devreme; Armada e de la sfârșitul sec. XVI.", 2: "1688 e anul Revoluției glorioase din Anglia."}}
+- {id: "h6h-1", at: final, sec: regele, t: mcq, q: "Cine a spus (după tradiție) „Statul sunt eu!”?", o: ["Elisabeta I", "Filip al II-lea", "Ludovic al XIV-lea", "Petru I"], a: 2, e: "Fraza i se atribuie lui Ludovic al XIV-lea al Franței.", g: {0: "Elisabeta I a condus Anglia (1558–1603).", 3: "Petru I a condus Rusia."}}
+- {id: "h6h-2", at: final, sec: institutii, t: mcq, q: "Cum se numea Adunarea stărilor în Anglia?", o: ["Stări Generale", "Cortesuri", "Parlament"], a: 2, e: "Parlament în Anglia, Stări Generale în Franța, Cortesuri în Spania și Portugalia.", g: {0: "Stări Generale e denumirea din Franța.", 1: "Cortesurile erau în Peninsula Iberică."}}
+- {id: "h6h-3", at: final, sec: institutii, t: match, q: "Potrivește instituția cu rolul ei.", pairs: [["Consiliul regal", "consultativ, sfătuiește regele"], ["Adunarea stărilor", "legislativă"], ["Cancelaria regală", "emite documentele oficiale"]], e: "Cele trei instituții ale statului absolutist."}
+- {id: "h6h-4", at: final, sec: monarhi, t: tf, q: "Războaiele purtate de monarhii absolutiști au secătuit visteria și au dus la taxe mari.", a: true, e: "Războaiele costau mult, iar supușii plăteau impozite."}
+- {id: "h6h-5", at: final, sec: monarhi, t: num, q: "Ludovic al XIV-lea a domnit din 1643 până în 1715. Câți ani a domnit?", a: 72, e: "1715 − 1643 = 72 de ani.", g: {73: "Ai numărat și anul de început. Scazi anii, fără +1.", 3358: "Ai adunat anii. Pentru durată se scade."}}
+- {id: "h6h-6", at: final, sec: regele, t: fill, q: "În monarhia absolută relația dintre rege și locuitori este de tip ___, iar regele numește ___ statului.", a: ["suveran–supuși", "funcționarii"], o: ["suveran–supuși", "funcționarii", "vasal–senior", "dușmanii"], e: "Suveran–supuși, nu vasalitate; regele numește funcționarii."}
+- {id: "h6h-7", at: final, sec: monarhi, t: tf, q: "Armada trimisă de Filip al II-lea a cucerit Anglia în 1588.", a: false, e: "Fals: Armada a fost învinsă de englezi (nave incendiare, furtună), iar Spania și-a pierdut supremația pe mare.", g: "Gândește-te cine a învins în 1588."}

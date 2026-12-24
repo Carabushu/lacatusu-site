@@ -1,0 +1,32 @@
+<style>#lab-versailles .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-versailles .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-versailles .chip span{font-size:14px;color:var(--mute)}#lab-versailles.joc .hj{visibility:hidden}#lab-versailles .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-versailles .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-versailles">
+<h3>Laborator: Franța Regelui Soare</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe despre Ludovic al XIV-lea"><button type="button" class="chip" data-k="lud"><b>Ludovic al XIV-lea</b><span class="hj">1643–1715</span></button><button type="button" class="chip" data-k="maz"><b>Mazarin</b><span class="hj">cardinal</span></button><button type="button" class="chip" data-k="col"><b>Colbert</b><span class="hj">ministru</span></button><button type="button" class="chip" data-k="lou"><b>Louisiana</b><span class="hj">1682</span></button><button type="button" class="chip" data-k="ver"><b>Versailles</b><span class="hj">palat</span></button><button type="button" class="chip" data-k="hug"><b>Hughenoții</b><span class="hj">calviniști</span></button><button type="button" class="chip" data-k="soare"><b>Regele Soare</b><span class="hj">emblemă</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din domnia lui Ludovic al XIV-lea.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-versailles'), out = lab.querySelector('.out'), INFO = {"lud": ["Ludovic al XIV-lea", "Regele Soare, rege al Franței între 1643 și 1715."], "maz": ["Cardinalul Mazarin", "L-a educat pe tânărul rege."], "col": ["Colbert", "Ministru care a dezvoltat economia: companii, ateliere, șantiere navale."], "lou": ["Louisiana", "Stat din America de Nord botezat după Ludovic al XIV-lea, în 1682."], "ver": ["Palatul de la Versailles", "Simbolul monarhiei absolute franceze; reședința Curții regale."], "hug": ["Hughenoții", "Calviniștii francezi, persecutați de rege; mulți au plecat din țară."], "soare": ["Regele Soare", "Supranumele lui Ludovic; emblema lui era soarele."]}, Q0 = [{"p": "Atinge <b>ministrul</b> care a dezvoltat economia.", "k": ["col"], "e": "Colbert."}, {"p": "Atinge <b>palatul</b> care a fost simbolul absolutismului francez.", "k": ["ver"], "e": "Versailles."}, {"p": "Atinge cine a fost <b>persecutat</b> pentru religie.", "k": ["hug"], "e": "Hughenoții, calviniștii din Franța."}, {"p": "Atinge statul american numit după rege.", "k": ["lou"], "e": "Louisiana, 1682."}, {"p": "Atinge <b>cardinalul</b> care l-a educat pe Ludovic.", "k": ["maz"], "e": "Mazarin."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

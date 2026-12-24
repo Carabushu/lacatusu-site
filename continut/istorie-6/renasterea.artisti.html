@@ -1,0 +1,32 @@
+<style>#lab-artisti .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-artisti .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-artisti .chip span{font-size:14px;color:var(--mute)}#lab-artisti.joc .hj{visibility:hidden}#lab-artisti .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-artisti .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-artisti">
+<h3>Laborator: artiști și oameni de știință ai Renașterii</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe cu personalități ale Renașterii"><button type="button" class="chip" data-k="brun"><b>Brunelleschi</b><span class="hj">arhitect</span></button><button type="button" class="chip" data-k="donatello"><b>Donatello</b><span class="hj">sculptor</span></button><button type="button" class="chip" data-k="botti"><b>Botticelli</b><span class="hj">pictor</span></button><button type="button" class="chip" data-k="leo"><b>Leonardo da Vinci</b><span class="hj">pictor</span></button><button type="button" class="chip" data-k="mich"><b>Michelangelo</b><span class="hj">sculptor</span></button><button type="button" class="chip" data-k="rafael"><b>Rafael</b><span class="hj">pictor</span></button><button type="button" class="chip" data-k="harvey"><b>William Harvey</b><span class="hj">medic</span></button><button type="button" class="chip" data-k="torri"><b>Torricelli</b><span class="hj">fizician</span></button><button type="button" class="chip" data-k="cop"><b>Copernic</b><span class="hj">astronom</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Doar o parte din personalitățile Renașterii.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-artisti'), out = lab.querySelector('.out'), INFO = {"brun": ["Brunelleschi (1377–1446)", "Arhitect din Florența. A proiectat domul catedralei și a folosit perspectiva."], "donatello": ["Donatello", "Sculptor florentin, autorul statuii Sf. Gheorghe."], "botti": ["Sandro Botticelli", "Pictor florentin, autorul „Nașterii zeiței Venus”."], "leo": ["Leonardo da Vinci", "Autorul „Cinei celei de Taină” și al „Mona Lisei”."], "mich": ["Michelangelo", "Sculptor al lui David și pictor al tavanului Capelei Sixtine."], "rafael": ["Rafael", "Pictor, autorul „Școlii din Atena”."], "harvey": ["William Harvey", "A studiat circulația sângelui."], "torri": ["Evangelista Torricelli", "A inventat barometrul cu mercur."], "cop": ["Nicolaus Copernic", "A spus că Soarele, nu Pământul, e în centrul Universului."]}, Q0 = [{"p": "Atinge pe <b>arhitectul</b> care a proiectat domul din Florența.", "k": ["brun"], "e": "Brunelleschi a proiectat domul catedralei din Florența."}, {"p": "Atinge <b>cele două persoane</b> care sunt pictori și au făcut „Cina cea de Taină” sau „Școala din Atena”.", "k": ["leo", "rafael"], "e": "Leonardo a pictat „Cina cea de Taină”, Rafael „Școala din Atena”."}, {"p": "Atinge <b>medicul</b> care a studiat circulația sângelui.", "k": ["harvey"], "e": "William Harvey a studiat circulația sângelui."}, {"p": "Atinge cine a inventat <b>barometrul cu mercur</b>.", "k": ["torri"], "e": "Torricelli a inventat barometrul cu mercur."}, {"p": "Atinge <b>astronomul</b> care a pus Soarele în centrul Universului.", "k": ["cop"], "e": "Copernic, cu teoria heliocentrică."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

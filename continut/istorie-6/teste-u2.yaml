@@ -1,0 +1,353 @@
+unitate: 2
+timp: 30
+nr_teste: 10
+intrebari:
+- id: rh62-a01
+  t: mcq
+  lectie: renasterea
+  sec: florenta
+  q: În ce oraș italian a apărut Renașterea?
+  o: [Florența, 'Paris, în Franța', 'Londra, în Anglia', 'Viena, în Austria']
+  a: 0
+  e: Florența, oraș de bancheri și negustori, a fost leagănul Renașterii.
+- id: rh62-a02
+  t: mcq
+  lectie: renasterea
+  sec: florenta
+  q: Ce este mecenatul?
+  o: [o taxă plătită Bisericii în Evul Mediu, protecția acordată artelor și științelor de oameni bogați, un stil de pictură cu forme curbe, un tribunal care judecă ereziile]
+  a: 1
+  e: Mecenat = protecția dată artiștilor și învățaților; numele vine de la Mecena.
+- id: rh62-a03
+  t: mcq
+  lectie: renasterea
+  sec: antichitate
+  q: Cine a proiectat domul catedralei din Florența?
+  o: [Michelangelo Buonarroti, Rafael Sanzio, Filippo Brunelleschi, Sandro Botticelli]
+  a: 2
+  e: Brunelleschi a folosit formele clasice și perspectiva.
+- id: rh62-a04
+  t: mcq
+  lectie: renasterea
+  sec: umanism
+  q: Ce pune în centrul preocupărilor umanismul?
+  o: [Biserica și ierarhia ei medievală, regele și curtea lui de la palat, războiul și cuceririle de teritorii, omul și puterea lui de a crea]
+  a: 3
+  e: Umanismul redescoperă omul prin educație și cultură.
+- id: rh62-a05
+  t: mcq
+  lectie: renasterea
+  sec: stiinta
+  q: Cine a inventat tiparul cu litere mobile?
+  o: [Johannes Gutenberg, 'Nicolaus Copernic, astronomul', 'William Harvey, medicul', 'Martin Luther, reformatorul']
+  a: 0
+  e: Gutenberg, în Germania; tiparul a răspândit cărțile.
+- id: rh62-a06
+  t: mcq
+  lectie: leonardo-michelangelo
+  sec: leonardo
+  q: În ce muzeu din Paris este păstrată Mona Lisa?
+  o: ['Muzeul Orsay, în gara veche', Luvru, 'Centrul Pompidou, modern', 'Palatul Versailles, lângă Paris']
+  a: 1
+  e: Mona Lisa, de Leonardo da Vinci, se află la Luvru.
+- id: rh62-a07
+  t: mcq
+  lectie: leonardo-michelangelo
+  sec: michelangelo
+  q: Ce a pictat Michelangelo pe tavanul Capelei Sixtine?
+  o: [Cina cea de Taină, Școala din Atena, 'scene biblice, între care Crearea lui Adam', portretul reginei Elisabeta I]
+  a: 2
+  e: Crearea lui Adam e pe tavanul Capelei Sixtine; Cina e a lui Leonardo, Școala din Atena a lui Rafael.
+- id: rh62-a08
+  t: mcq
+  lectie: machiavelli
+  sec: principele
+  q: Ce trebuie să fie principele, după Machiavelli?
+  o: [doar blând și milos, doar rugător și cucernic, doar singuratic și retras, 'și vulpe, și leu']
+  a: 3
+  e: Vulpea recunoaște cursele, leul îi sperie pe lupi.
+- id: rh62-a09
+  t: mcq
+  lectie: machiavelli
+  sec: gandit
+  q: Ce funcție a avut Machiavelli în Republica Florentină?
+  o: [secretar al Consiliului celor Zece, papă, general al armatei, pictor al curții]
+  a: 0
+  e: Consiliul celor Zece ducea negocieri diplomatice.
+- id: rh62-a10
+  t: mcq
+  lectie: bruno-galilei
+  sec: copernic
+  q: Ce spune teoria heliocentrică?
+  o: [Pământul e în centrul Universului, 'Soarele e în centru, iar Pământul se mișcă în jurul lui', Luna e în centrul Universului, stelele sunt fixate pe un perete de sticlă]
+  a: 1
+  e: Heliocentric = cu Soarele în centru.
+- id: rh62-a11
+  t: mcq
+  lectie: bruno-galilei
+  sec: galilei
+  q: Ce a observat Galilei cu telescopul?
+  o: [orașe pe Lună, un al doilea Soare, munți pe Lună și luni în jurul lui Jupiter, pământul plat]
+  a: 2
+  e: Luna are munți, Jupiter are luni, Venus are faze.
+- id: rh62-a12
+  t: mcq
+  lectie: shakespeare
+  sec: opera
+  q: Care dintre aceste piese este o tragedie de Shakespeare?
+  o: [Visul unei nopți de vară, Cum vă place cu adevărat, 'Divina Comedie, a lui Dante', Hamlet]
+  a: 3
+  e: Hamlet e tragedie; celelalte două sunt comedii, iar Divina Comedie e a lui Dante.
+- id: rh62-a13
+  t: mcq
+  lectie: reforma-contrareforma
+  sec: cauze
+  q: Ce a protestat Martin Luther în 1517?
+  o: [vânzarea indulgențelor, tiparul de cărți în Germania, construirea de școli în Italia, cultul sfinților din Anglia]
+  a: 0
+  e: Indulgențele, vândute pentru Bazilica Sfântul Petru.
+- id: rh62-a14
+  t: mcq
+  lectie: reforma-contrareforma
+  sec: reformatori
+  q: Care idee îi aparține lui Jean Calvin?
+  o: [liturghia în limba latină, predestinarea divină, vânzarea indulgențelor, păstrarea cultului icoanelor]
+  a: 1
+  e: După Calvin, Dumnezeu hotărăște dinainte destinul omului.
+- id: rh62-a15
+  t: mcq
+  lectie: reforma-contrareforma
+  sec: contrareforma
+  q: Ce a fost Conciliul de la Trento?
+  o: [bătălia dintre catolici și hughenoți, prima tipografie din Italia, întrunirea clericilor catolici care a redefinit dogma Contrareformei, adunarea nobililor din Anglia]
+  a: 2
+  e: Trento (1545–1563) a făcut parte din Contrareformă.
+- id: rh62-a16
+  t: mcq
+  lectie: barocul
+  sec: stil
+  q: Care e o trăsătură a barocului?
+  o: [linii drepte și absența culorii, 'pereți goi, fără picturi', clădiri mici și austere, forme curbe și contraste de lumină și umbră]
+  a: 3
+  e: Barocul uimește prin curbe, mișcare, decor.
+- id: rh62-a17
+  t: mcq
+  lectie: absolutismul
+  sec: regele
+  q: Cum se numea instituția legislativă din Anglia în perioada absolutismului?
+  o: [Parlament, 'Stări Generale, ca în Franța', 'Cortesuri, ca în Spania', Consiliul regal consultativ]
+  a: 0
+  e: Parlament în Anglia; Stări Generale în Franța; Cortesuri în Iberia.
+- id: rh62-a18
+  t: mcq
+  lectie: soliman
+  sec: apogeu
+  q: Ce înseamnă „Kanuni”, supranumele lui Soliman?
+  o: [Cuceritorul Europei, Legiuitorul, Marele constructor, Poetul curții regale]
+  a: 1
+  e: A pus la punct un cod de legi.
+- id: rh62-a19
+  t: mcq
+  lectie: ludovic-versailles
+  sec: regele
+  q: Cine l-a ajutat pe Ludovic al XIV-lea să dezvolte economia Franței?
+  o: [cardinalul Mazarin, gânditorul Machiavelli, Colbert, arhitectul Brunelleschi]
+  a: 2
+  e: Colbert, ministrul care a creat companii comerciale și ateliere.
+- id: rh62-a20
+  t: mcq
+  lectie: petru-cel-mare
+  sec: petersburg
+  q: Cine a întemeiat orașul Sankt Petersburg în 1703?
+  o: [Ludovic al XIV-lea al Franței, Soliman Magnificul al otomanilor, Filip al II-lea al Spaniei, Petru I cel Mare]
+  a: 3
+  e: Petru I, la Marea Baltică, pe malul Nevei.
+- id: rh62-a21
+  t: mcq
+  lectie: petru-cel-mare
+  sec: vest
+  q: Cu cine s-a aliat Petru I în 1711 prin Tratatul de la Luțk?
+  o: ['Dimitrie Cantemir, domnul Moldovei', 'Mihai Viteazul, domnul Țării Românești', 'Soliman Magnificul, sultanul otoman', 'Ludovic al XIV-lea, regele Franței']
+  a: 0
+  e: Cantemir era domnul Moldovei.
+- {id: rh62-b01, t: tf, lectie: renasterea, sec: florenta, q: Familia Medici din Florența a fost mecena a artiștilor., a: true, e: A plătit artiști ca să-și glorifice orașul și numele.}
+- {id: rh62-b02, t: tf, lectie: renasterea, sec: umanism, q: Umanismul a apărut în Franța., a: false, e: 'Fals: umanismul a apărut în Florența, Italia.'}
+- {id: rh62-b03, t: tf, lectie: renasterea, sec: stiinta, q: Torricelli a inventat barometrul cu mercur., a: true, e: Cu el se măsoară presiunea atmosferică.}
+- {id: rh62-b04, t: tf, lectie: leonardo-michelangelo, sec: leonardo, q: Mona Lisa e o pictură de Michelangelo., a: false, e: 'Fals: Mona Lisa e a lui Leonardo da Vinci.'}
+- {id: rh62-b05, t: tf, lectie: leonardo-michelangelo, sec: michelangelo, q: 'Michelangelo a fost sculptor, pictor, arhitect și poet.', a: true, e: 'A făcut statuia David, pictura din Capela Sixtină și cupola Bazilicii Sfântul Petru.'}
+- {id: rh62-b06, t: tf, lectie: machiavelli, sec: principele, q: „Principele” a fost scrisă în 1513., a: true, e: Era o „oglindă pentru prinți”.}
+- {id: rh62-b07, t: tf, lectie: bruno-galilei, sec: bruno, q: Giordano Bruno a susținut că Universul este infinit., a: true, e: Pentru ideile lui a fost condamnat de Inchiziție.}
+- {id: rh62-b08, t: tf, lectie: bruno-galilei, sec: galilei, q: 'Galilei a inventat telescopul din nimic, înainte să existe lentile.', a: false, e: 'Fals: telescopul a apărut în Olanda; Galilei l-a perfecționat.'}
+- {id: rh62-b09, t: tf, lectie: shakespeare, sec: sonete, q: Shakespeare a scris 154 de sonete., a: true, e: Fiecare sonet are 14 versuri.}
+- {id: rh62-b10, t: tf, lectie: reforma-contrareforma, sec: cauze, q: Reforma a început în secolul al XVIII-lea., a: false, e: 'Fals: a început în secolul al XVI-lea, în 1517.'}
+- {id: rh62-b11, t: tf, lectie: reforma-contrareforma, sec: raspandire, q: Actul de supremație (1534) l-a făcut pe Henric al VIII-lea șeful Bisericii Anglicane., a: true, e: A refuzat autoritatea papei.}
+- {id: rh62-b12, t: tf, lectie: barocul, sec: literatura, q: La Fontaine a scris fabule care criticau obiceiurile din vremea absolutismului., a: true, e: '„Corbul și vulpea”, „Greierele și furnica”.'}
+- {id: rh62-b13, t: tf, lectie: absolutismul, sec: institutii, q: Consiliul regal avea caracter legislativ., a: false, e: 'Fals: era consultativ; legislativă era Adunarea stărilor.'}
+- {id: rh62-b14, t: tf, lectie: soliman, sec: apogeu, q: Bătălia de la Mohács (1526) a fost câștigată de otomani., a: true, e: Armata Ungariei a fost învinsă în circa două ore.}
+- {id: rh62-b15, t: tf, lectie: ludovic-versailles, sec: versailles, q: Versailles a fost simbolul monarhiei absolute franceze., a: true, e: 'Curtea regală trăia acolo, în lux și ceremonial.'}
+- {id: rh62-b16, t: tf, lectie: petru-cel-mare, sec: petersburg, q: Sankt Petersburg a fost numit după Petru cel Mare., a: false, e: 'Fals: numele vine de la Apostolul Petru.'}
+- id: rh62-c01
+  t: fill
+  lectie: renasterea
+  sec: florenta
+  q: Renașterea a apărut în ___, iar protecția dată artiștilor se numește ___.
+  o: [Florența, Paris, mecenat, perspectivă]
+  a: [Florența, mecenat]
+  e: Florența; mecenat.
+- id: rh62-c02
+  t: fill
+  lectie: leonardo-michelangelo
+  sec: michelangelo
+  q: Michelangelo a pictat tavanul ___, iar Leonardo a pictat ___ cea de Taină.
+  o: [Capelei Sixtine, Cina, Luvru, Mona]
+  a: [Capelei Sixtine, Cina]
+  e: Capela Sixtină; Cina cea de Taină.
+- id: rh62-c03
+  t: fill
+  lectie: reforma-contrareforma
+  sec: cauze
+  q: În ___ Martin ___ a publicat „Cele 95 de teze”.
+  o: ['1517', '1617', Luther, Calvin]
+  a: ['1517', Luther]
+  e: 1517; Luther.
+- id: rh62-c04
+  t: fill
+  lectie: barocul
+  sec: stil
+  q: Barocul se manifestă mai ales în Italia și în Țările de ___, iar muzica lui e ilustrată de ___.
+  o: [Jos, Sus, Vivaldi, Dante]
+  a: [Jos, Vivaldi]
+  e: Țările de Jos; Vivaldi.
+- id: rh62-c05
+  t: fill
+  lectie: absolutismul
+  sec: regele
+  q: Monarhul absolut stabilește ___ și numește ___ statului.
+  o: [impozitele, funcționarii, cardinalii, iezuiții]
+  a: [impozitele, funcționarii]
+  e: Impozitele și funcționarii.
+- id: rh62-c06
+  t: fill
+  lectie: soliman
+  sec: intern
+  q: Soliman era numit de turci ___, iar moscheea lui din Istanbul se numește ___.
+  o: [Kanuni, Süleymaniye, Magnificul, Mohács]
+  a: [Kanuni, Süleymaniye]
+  e: Kanuni; Süleymaniye.
+- id: rh62-c07
+  t: fill
+  lectie: petru-cel-mare
+  sec: modernizare
+  q: Petru I a introdus o ___ pe barbă și a creat prima ___ rusă.
+  o: [taxă, flotă, armată, dare]
+  a: [taxă, flotă]
+  e: Taxa pe barbă; flota.
+- id: rh62-d01
+  t: match
+  lectie: renasterea
+  sec: stiinta
+  q: Asociază personalitatea cu realizarea.
+  pairs:
+  - [William Harvey, circulația sângelui]
+  - [Evangelista Torricelli, barometrul cu mercur]
+  - [Nicolaus Copernic, Soarele în centrul sistemului]
+  extra: [o inventare a tiparului]
+  e: Fiecare element e legat de lecția indicată.
+- id: rh62-d02
+  t: match
+  lectie: machiavelli
+  sec: principele
+  q: Asociază lucrarea cu descrierea.
+  pairs:
+  - [Principele, sfaturi pentru conducători]
+  - [Istoriile florentine, istoria orașului Florența]
+  - [Arta războiului, cum se poartă luptele]
+  e: Fiecare element e legat de lecția indicată.
+- id: rh62-d03
+  t: match
+  lectie: bruno-galilei
+  sec: bruno
+  q: Asociază personalitatea cu ideea.
+  pairs:
+  - [Giordano Bruno, Universul infinit]
+  - [Galileo Galilei, observații cu telescopul]
+  - [Nicolaus Copernic, teoria heliocentrică]
+  extra: [călătoria în jurul lumii]
+  e: Fiecare element e legat de lecția indicată.
+- id: rh62-d04
+  t: match
+  lectie: shakespeare
+  sec: opera
+  q: Asociază piesa cu tipul ei.
+  pairs:
+  - [Hamlet, tragedie]
+  - [Visul unei nopți de vară, comedie]
+  - [Richard al III-lea, piesă istorică]
+  e: Fiecare element e legat de lecția indicată.
+- id: rh62-d05
+  t: match
+  lectie: reforma-contrareforma
+  sec: reformatori
+  q: Asociază personajul sau evenimentul cu ideea.
+  pairs:
+  - [Jean Calvin, predestinarea]
+  - [Henric al VIII-lea, Actul de supremație]
+  - [Conciliul de la Trento, Contrareforma]
+  extra: [traducerea Bibliei în greacă]
+  e: Fiecare element e legat de lecția indicată.
+- id: rh62-d06
+  t: match
+  lectie: ludovic-versailles
+  sec: regele
+  q: Asociază termenul cu explicația.
+  pairs:
+  - [Mazarin, cardinalul care l-a educat pe rege]
+  - [Colbert, ministrul economiei]
+  - [Louisiana, stat numit după rege]
+  - [Versailles, palatul Curții regale]
+  e: Fiecare element e legat de lecția indicată.
+- id: rh62-d07
+  t: match
+  lectie: petru-cel-mare
+  sec: vest
+  q: Asociază anul cu evenimentul.
+  pairs:
+  - ['1697', călătoria deghizată în Vest]
+  - ['1703', întemeierea Sankt Petersburgului]
+  - ['1711', Tratatul de la Luțk]
+  extra: [cucerirea Belgradului]
+  e: Fiecare element e legat de lecția indicată.
+- {id: rh62-e01, t: num, aplicatie: true, lectie: renasterea, sec: florenta, q: 'Brunelleschi a trăit între 1377 și 1446. Câți ani au trecut între cele două date?', a: 69, e: 1446 − 1377 = 69 de ani.}
+- {id: rh62-e02, t: num, aplicatie: true, lectie: bruno-galilei, sec: galilei, q: 'Galilei s-a născut în 1564, iar Bruno în 1548. Câți ani sunt între nașterile lor?', a: 16, e: 1564 − 1548 = 16 ani.}
+- {id: rh62-e03, t: num, aplicatie: true, lectie: ludovic-versailles, sec: regele, q: 'Ludovic al XIV-lea a domnit din 1643 până în 1715. Câți ani a domnit?', a: 72, e: 1715 − 1643 = 72 de ani.}
+- {id: rh62-e04, t: num, aplicatie: true, lectie: reforma-contrareforma, sec: contrareforma, q: 'Conciliul de la Trento a durat din 1545 până în 1563. Câți ani a durat?', a: 18, e: 1563 − 1545 = 18 ani.}
+- id: rh62-e05
+  t: mcq
+  aplicatie: true
+  lectie: absolutismul
+  sec: institutii
+  q: 'Despre un monarh se spune: „declară război, stabilește impozitele, numește funcționarii”. Ce fel de monarh e?'
+  o: [absolut, feudal, ales de popor, doar simbolic]
+  a: 0
+  e: Aceste atribuții aparțin monarhului absolut.
+- id: rh62-e06
+  t: fill
+  aplicatie: true
+  lectie: shakespeare
+  sec: sonete
+  q: Un sonet are ___ versuri, iar Shakespeare a scris ___ de sonete.
+  o: ['14', '154', '12', '200']
+  a: ['14', '154']
+  e: 14 versuri; 154 de sonete.
+- id: rh62-e07
+  t: match
+  aplicatie: true
+  lectie: soliman
+  sec: apogeu
+  q: Asociază locul cucerit cu anul.
+  pairs:
+  - [Belgrad, '1521']
+  - [Rodos, '1522']
+  - [Mohács, '1526']
+  extra: ['1453']
+  e: Belgrad 1521, Rodos 1522, Mohács 1526; 1453 e căderea Constantinopolului.

@@ -1,0 +1,32 @@
+<style>#lab-recapitulare .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-recapitulare .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-recapitulare .chip span{font-size:14px;color:var(--mute)}#lab-recapitulare.joc .hj{visibility:hidden}#lab-recapitulare .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-recapitulare .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-recapitulare">
+<h3>Laborator: ce e ce?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe de recapitulare"><button type="button" class="chip" data-k="ren"><b>Renașterea</b><span class="hj">XIV–XVI</span></button><button type="button" class="chip" data-k="ref"><b>Reforma</b><span class="hj">1517</span></button><button type="button" class="chip" data-k="cont"><b>Contrareforma</b><span class="hj">Trento</span></button><button type="button" class="chip" data-k="bar"><b>Barocul</b><span class="hj">stil</span></button><button type="button" class="chip" data-k="abs"><b>Absolutismul</b><span class="hj">regele</span></button><button type="button" class="chip" data-k="hum"><b>Umanismul</b><span class="hj">omul</span></button><button type="button" class="chip" data-k="tip"><b>Tiparul</b><span class="hj">Gutenberg</span></button><button type="button" class="chip" data-k="med"><b>Mecenatul</b><span class="hj">Medici</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Termenii cheie ai unității.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-recapitulare'), out = lab.querySelector('.out'), INFO = {"ren": ["Renașterea", "Epoca începută în Florența, cu redescoperirea Antichității."], "ref": ["Reforma", "Mișcare împotriva Bisericii Catolice; Luther, Calvin."], "cont": ["Contrareforma", "Reacția Bisericii Catolice: Conciliul de la Trento, iezuiții, Index, Inchiziție."], "bar": ["Barocul", "Forme curbe, mișcare, contraste de lumină, decor bogat."], "abs": ["Absolutismul", "Regele are toată puterea; Ludovic al XIV-lea, Petru I."], "hum": ["Umanismul", "Curent care pune omul în centru."], "tip": ["Tiparul", "Inventat de Gutenberg, a răspândit ideile."], "med": ["Mecenatul", "Protecția artiștilor de către oameni bogați, ca familia Medici."]}, Q0 = [{"p": "Atinge <b>mișcarea</b> începută de Luther în 1517.", "k": ["ref"], "e": "Reforma."}, {"p": "Atinge reacția Bisericii Catolice de la <b>Trento</b>.", "k": ["cont"], "e": "Contrareforma."}, {"p": "Atinge <b>stilul</b> cu forme curbe și contraste de lumină.", "k": ["bar"], "e": "Barocul."}, {"p": "Atinge ideea care pune <b>omul</b> în centru.", "k": ["hum"], "e": "Umanismul."}, {"p": "Atinge protecția dată artiștilor de familia <b>Medici</b>.", "k": ["med"], "e": "Mecenatul."}, {"p": "Atinge sistemul în care regele are toată puterea.", "k": ["abs"], "e": "Absolutismul."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

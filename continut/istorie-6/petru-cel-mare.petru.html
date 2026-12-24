@@ -1,0 +1,32 @@
+<style>#lab-petru .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-petru .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-petru .chip span{font-size:14px;color:var(--mute)}#lab-petru.joc .hj{visibility:hidden}#lab-petru .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-petru .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-petru">
+<h3>Laborator: Rusia lui Petru cel Mare</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe despre Petru cel Mare"><button type="button" class="chip" data-k="pet"><b>Petru I cel Mare</b><span class="hj">1672–1725</span></button><button type="button" class="chip" data-k="ola"><b>Olanda</b><span class="hj">1697</span></button><button type="button" class="chip" data-k="ang"><b>Anglia</b><span class="hj">1697</span></button><button type="button" class="chip" data-k="flota"><b>Prima flotă rusă</b><span class="hj">nave</span></button><button type="button" class="chip" data-k="sp"><b>Sankt Petersburg</b><span class="hj">1703</span></button><button type="button" class="chip" data-k="sinod"><b>Sinodul</b><span class="hj">1721</span></button><button type="button" class="chip" data-k="cant"><b>Dimitrie Cantemir</b><span class="hj">Moldova</span></button><button type="button" class="chip" data-k="barba"><b>Taxa pe barbă</b><span class="hj">taxă</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din domnia lui Petru I.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-petru'), out = lab.querySelector('.out'), INFO = {"pet": ["Petru I cel Mare", "Țar al Rusiei, reformator."], "ola": ["Olanda, 1697", "Petru a lucrat patru luni într-un șantier naval."], "ang": ["Anglia", "S-a angajat dulgher la Docurile Regale din Greenwich."], "flota": ["Flota rusă", "Creată cu ingineri străini; a adus dominația în Marea Baltică."], "sp": ["Sankt Petersburg", "Capitală întemeiată pe malul Nevei, la Marea Baltică."], "sinod": ["Sinodul", "A înlocuit funcția de patriarh; controlat de țar."], "cant": ["Dimitrie Cantemir", "Domnul Moldovei, aliat al lui Petru; tratatul de la Luțk, 1711."], "barba": ["Taxa pe barbă", "Plătită de cei care nu voiau să se bărbierească și să se îmbrace ca în Vest."]}, Q0 = [{"p": "Atinge <b>cele două țări</b> din Vest unde a ajuns Petru (1697).", "k": ["ola", "ang"], "e": "Olanda și Anglia."}, {"p": "Atinge <b>orașul</b> întemeiat în 1703.", "k": ["sp"], "e": "Sankt Petersburg."}, {"p": "Atinge domnul Moldovei aliat cu Petru.", "k": ["cant"], "e": "Dimitrie Cantemir (Luțk, 1711)."}, {"p": "Atinge ce a înlocuit funcția de <b>patriarh</b>.", "k": ["sinod"], "e": "Sinodul."}, {"p": "Atinge taxa plătită de nobilii care păstrau <b>barba</b>.", "k": ["barba"], "e": "Taxa pe barbă."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

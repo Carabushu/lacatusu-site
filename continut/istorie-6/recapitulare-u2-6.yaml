@@ -1,0 +1,140 @@
+slug: recapitulare-u2-6
+titlu: "Recapitulare: Geneza spiritului modern"
+eticheta: "Istorie · Unitatea 2 · Recapitulare"
+intrebare: "Ce leagă un tablou, o carte tipărită, un rug și un rege care spune „Statul sunt eu”?"
+intro: "Treci repede prin toată unitatea: oamenii, ideile și datele care au făcut lumea modernă. La final poți încerca testele cu notă."
+durata: cam 25 de minute
+descriere: "Recapitulare pentru clasa a VI-a, Geneza spiritului modern: Renașterea, umanismul, Reforma, Contrareforma, barocul și absolutismul, cu personalități, date și jocuri."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O axă a timpului cu patru puncte: un tablou, o carte, o biserică și o coroană">
+  <g fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M30 220 H370"/>
+  <circle cx="80" cy="220" r="8" fill="#fff"/><circle cx="160" cy="220" r="8" fill="#fff"/><circle cx="240" cy="220" r="8" fill="#fff"/><circle cx="320" cy="220" r="8" fill="#fff"/>
+  <rect x="55" y="130" width="50" height="60" rx="4" fill="rgba(255,255,255,.16)"/>
+  <path d="M135 190 V135 H185 V190 Z M160 135 V190"/>
+  <path d="M215 190 V150 L240 125 L265 150 V190 Z"/>
+  <path d="M290 190 L296 150 L308 175 L320 145 L332 175 L344 150 L350 190 Z" fill="rgba(255,255,255,.2)"/>
+  </g>
+  </svg>
+ghiceste:
+  intrebare: "În care secol a început Reforma, odată cu „Cele 95 de teze”?"
+  variante: "a) secolul al XIV-lea · b) secolul al XVI-lea · c) secolul al XVIII-lea"
+  raspuns: |
+    **b) secolul al XVI-lea.** Luther și-a publicat tezele în 1517. Renașterea ținea din secolul al XIV-lea, iar absolutismul e legat mai ales de secolele XVI–XVII.
+laborator_start: "nu"
+sectiuni:
+- id: axa
+  titlu: "Axa timpului"
+  toc: Datele
+  md: |
+    **Renașterea și umanismul**: secolele XIV–XVI, Florența.
+    **Reforma**: secolul al XVI-lea (1517, Luther).
+    **Contrareforma**: Conciliul de la Trento, 1545–1563.
+    **Barocul**: de la sfârșitul secolului al XVI-lea, în secolul al XVII-lea.
+    **Absolutismul**: secolele XVI–XVII (Elisabeta I, Filip al II-lea, Ludovic al XIV-lea, Petru I).
+
+    :::cards
+    **1517** Luther publică „Cele 95 de teze”.
+    **1534** Henric al VIII-lea: Actul de supremație.
+    **1545–1563** Conciliul de la Trento.
+    **1572** Noaptea Sfântului Bartolomeu.
+    **1588** înfrângerea Armadei spaniole.
+    **1643–1715** domnia lui Ludovic al XIV-lea.
+    **1703** întemeierea Sankt Petersburgului.
+    :::
+
+    :::rezolvat Exemplu rezolvat: secolele evenimentelor
+    **Cerința:** Marchează secolul în care a apărut Reforma religioasă.
+    - Reforma începe în **1517**.
+    - Anul 1517 face parte din anii 1501–1600.
+    - Răspuns: **secolul al XVI-lea**.
+    :::
+
+    :::randul Rândul tău: reacția Bisericii
+    Cum se numește mișcarea Bisericii Catolice îndreptată împotriva Reformei?
+    raspuns: Contrareforma / Contrareformă / contrareforma
+    indiciu: Cuvântul începe cu „contra-”.
+    rezolvare: **Contrareforma**: Conciliul de la Trento, iezuiții, Indexul, Inchiziția.
+    :::
+
+    :::ordine Pune faptele în ordine cronologică
+    intrebare: Care e ordinea corectă, de la cel mai vechi la cel mai nou?
+    - Luther își publică tezele | Începutul Reformei. | 1517
+    - Actul de supremație al lui Henric al VIII-lea | Biserica Anglicană. | 1534
+    - Începe Conciliul de la Trento | Contrareforma. | 1545
+    - Armada spaniolă e învinsă | Anglia învinge Spania pe mare. | 1588
+    - Ludovic al XIV-lea începe domnia | Regele Soare. | 1643
+    :::
+- id: oameni
+  titlu: "Personalități și opere"
+  toc: Personalitățile
+  md: |
+    :::cards
+    **Renaștere, artă** Brunelleschi (domul din Florența), Leonardo da Vinci (Mona Lisa, Cina cea de Taină), Michelangelo (David, Capela Sixtină), Rafael (Școala din Atena).
+    **Umanism, literatură** Petrarca, Erasmus, Thomas Morus, Dante, Boccaccio, Cervantes, **Shakespeare** (Hamlet, Romeo și Julieta).
+    **Știință** Copernic, Galilei, Bruno, Kepler, Harvey, Torricelli.
+    **Politică** Machiavelli, „Principele” (1513).
+    :::
+
+    :::sortare Cine în ce domeniu?
+    cutii: Artă | Literatură | Știință
+    - Brunelleschi | 1 | Arhitect, domul din Florența.
+    - Leonardo da Vinci | 1 | Pictor, autorul Mona Lisei.
+    - Michelangelo | 1 | Sculptor, autorul lui David.
+    - Rafael | 1 | Pictor, autorul Școlii din Atena.
+    - Petrarca | 2 | Umanist, autorul lucrării „Despre bărbați iluștri”.
+    - Shakespeare | 2 | Dramaturg englez.
+    - Cervantes | 2 | Autorul lui „Don Quijote”.
+    - Galileo Galilei | 3 | Astronom, a folosit telescopul.
+    - William Harvey | 3 | Medic, a studiat circulația sângelui.
+    - Torricelli | 3 | Fizician, inventatorul barometrului cu mercur.
+    :::
+
+    [[lab recapitulare]]
+- id: puterea
+  titlu: "Reforma și absolutismul"
+  toc: Reforma
+  md: |
+    **Cauze ale Reformei:** viața luxoasă a Bisericii, vânzarea **indulgențelor**, taxele mari. **Reformatori:** **Luther** (mântuirea prin credință), **Calvin** (predestinarea). **Contrareforma:** Conciliul de la Trento, **iezuiții**, **Indexul**, **Inchiziția**.
+
+    **Absolutismul:** regele are toată puterea; **Consiliul regal** (consultativ), **Adunarea stărilor** (legislativă), **Cancelaria**. **Ludovic al XIV-lea** (Versailles, Colbert), **Petru I** (Sankt Petersburg, flotă), **Soliman** (Imperiul Otoman, Kanuni).
+
+    :::test
+    **Cum arată testul:** de obicei ți se cere să **ordonezi** evenimente, să **asociezi** personalități cu domeniul sau opera, să **completezi** spații goale cu termeni și să scrii un text scurt cu cuvinte date (ex.: Contrareformă, Conciliul de la Trento, Index, Inchiziție).
+    ---
+    **Încearcă:** după recapitulare, fă testele cu notă din această unitate.
+    :::
+pe_scurt:
+- "**Renaștere** (XIV–XVI), Florența, **mecenat**; **umanism** = omul în centru; **Gutenberg** și tiparul."
+- "Personalități: **Leonardo**, **Michelangelo**, **Machiavelli**, **Galilei**, **Bruno**, **Shakespeare**."
+- "**Reforma** (**1517**, Luther; Calvin) și **Contrareforma** (**Trento**, iezuiții, Index, Inchiziție)."
+- "**Barocul**: forme curbe, mișcare, lumină și umbră; Bach, Vivaldi, Molière, La Fontaine."
+- "**Absolutismul**: regele are toată puterea: **Ludovic al XIV-lea**, **Petru I**, **Soliman**, **Elisabeta I**, **Filip al II-lea**."
+greseli:
+- ["Renașterea a început în Franța.", "Renașterea a început în Florența, Italia."]
+- ["Contrareforma a fost făcută de protestanți.", "Contrareforma a fost reacția Bisericii Catolice."]
+- ["Absolutismul înseamnă puterea poporului.", "Absolutismul înseamnă puterea întreagă a monarhului."]
+glosar:
+- [Renaștere, "epoca marilor schimbări culturale (secolele XIV–XVI), pornită din Florența"]
+- [umanism, "curent care pune în centru omul și educația lui"]
+- [Reformă, "mișcare religioasă din secolul al XVI-lea, împotriva Bisericii Catolice"]
+- [Contrareformă, "reacția Bisericii Catolice la Reformă"]
+- [absolutism, "sistem politic în care toată puterea aparține monarhului"]
+- [baroc, "stil cu forme curbe, mișcare și decor bogat"]
+surse:
+- "Manualul de istorie pentru clasa a VI-a (Intuitext), Unitatea 2, „Recapitulare” și „Evaluare”."
+- "Lecțiile din această unitate (cu sursele lor): Renașterea, Leonardo și Michelangelo, Machiavelli, Bruno și Galilei, Shakespeare, Reforma și Contrareforma, Barocul, Absolutismul, Soliman, Ludovic al XIV-lea, Petru cel Mare."
+linkuri_subsol:
+- [petru-cel-mare.html, "Lecția anterioară: Petru cel Mare"]
+- [teste-u2.html, "Testele recapitulative ale unității"]
+intrebari:
+- {id: "h6z-m1", at: axa, sec: axa, t: mcq, q: "În ce an a publicat Luther „Cele 95 de teze”?", o: ["1417", "1517", "1617"], a: 1, e: "În 1517; au început Reforma.", g: {0: "1417 e anterior Renașterii târzii.", 2: "1617 e prea târziu."}}
+- {id: "h6z-m2", at: oameni, sec: oameni, t: tf, q: "Torricelli a inventat barometrul cu mercur.", a: true, e: "Instrumentul măsoară presiunea atmosferică."}
+- {id: "h6z-m3", at: puterea, sec: puterea, t: mcq, q: "Care instituție avea caracter legislativ în monarhiile absolute?", o: ["Consiliul regal", "Cancelaria regală", "Adunarea stărilor"], a: 2, e: "Adunarea stărilor: Stări Generale, Parlament, Cortesuri.", g: {0: "Consiliul regal era doar consultativ.", 1: "Cancelaria emitea documente."}}
+- {id: "h6z-1", at: final, sec: axa, t: match, q: "Potrivește anul cu evenimentul.", pairs: [["1517", "Cele 95 de teze"], ["1534", "Actul de supremație"], ["1588", "înfrângerea Armadei"], ["1703", "întemeierea Sankt Petersburgului"]], e: "Patru date importante ale unității."}
+- {id: "h6z-2", at: final, sec: oameni, t: match, q: "Potrivește personalitatea cu opera sau realizarea.", pairs: [["Leonardo da Vinci", "Cina cea de Taină"], ["Michelangelo", "tavanul Capelei Sixtine"], ["Machiavelli", "Principele"], ["Galileo Galilei", "Mesagerul înstelat"]], e: "Fiecare personalitate e legată de o operă."}
+- {id: "h6z-3", at: final, sec: puterea, t: mcq, q: "Care două elemente ale unui text pe tema Contrareformei sunt corecte?", o: ["Conciliul de la Trento și Indexul cărților interzise", "Actul de supremație al lui Henric și Biserica Anglicană", "Cele 95 de teze ale lui Luther și mântuirea prin credință", "tiparul inventat de Gutenberg și primele cărți tipărite"], a: 0, e: "Trento și Indexul sunt ale Contrareformei. Celelalte sunt ale Reformei sau ale Renașterii.", g: {1: "Actul de supremație aparține Reformei din Anglia.", 2: "Tezele lui Luther sunt începutul Reformei."}}
+- {id: "h6z-4", at: final, sec: puterea, t: fill, q: "În Franța, Adunarea stărilor se numea ___, iar în Anglia ___.", a: ["Stări Generale", "Parlament"], o: ["Stări Generale", "Parlament", "Cortesuri", "Senat"], e: "Stări Generale în Franța, Parlament în Anglia, Cortesuri în Peninsula Iberică."}
+- {id: "h6z-5", at: final, sec: puterea, t: tf, q: "Ludovic al XIV-lea a adus Curtea regală la Versailles.", a: true, e: "Palatul a devenit simbolul monarhiei absolute franceze."}
+- {id: "h6z-6", at: final, sec: axa, t: num, q: "Între Cele 95 de teze (1517) și înfrângerea Armadei (1588), câți ani au trecut?", a: 71, e: "1588 − 1517 = 71 de ani.", g: {72: "Ai numărat și anul de început. Scazi anii, fără +1.", 3105: "Ai adunat anii în loc să scazi."}}
+- {id: "h6z-7", at: final, sec: puterea, t: mcq, q: "Cine a condus Imperiul Otoman la apogeu și a fost numit Kanuni?", o: ["Petru I cel Mare al Rusiei", "Soliman Magnificul", "Filip al II-lea al Spaniei", "Mehmed al II-lea, cuceritorul Constantinopolului"], a: 1, e: "Soliman, „Legiuitorul”. Petru I a condus Rusia, iar Filip al II-lea Spania.", g: {3: "Mehmed al II-lea a cucerit Constantinopolul (1453), cu mult înainte."}}

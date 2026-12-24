@@ -1,0 +1,32 @@
+<style>#lab-carti .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-carti .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-carti .chip span{font-size:14px;color:var(--mute)}#lab-carti.joc .hj{visibility:hidden}#lab-carti .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-carti .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-carti">
+<h3>Laborator: Machiavelli pe scurt</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe despre Machiavelli"><button type="button" class="chip" data-k="princ"><b>Principele</b><span class="hj">1513</span></button><button type="button" class="chip" data-k="disc"><b>Discursurile</b></button><button type="button" class="chip" data-k="arta"><b>Arta războiului</b></button><button type="button" class="chip" data-k="ist"><b>Istoriile florentine</b></button><button type="button" class="chip" data-k="zece"><b>Consiliul celor Zece</b></button><button type="button" class="chip" data-k="borgia"><b>Cesare Borgia</b></button><button type="button" class="chip" data-k="vulpe"><b>Vulpea</b></button><button type="button" class="chip" data-k="leu"><b>Leul</b></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție de lucrări și idei.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-carti'), out = lab.querySelector('.out'), INFO = {"princ": ["Principele", "Carte de sfaturi pentru conducători („oglindă pentru prinți”), scrisă în 1513."], "disc": ["Discursurile", "Lucrare politică, cu analize despre cum se conduc statele."], "arta": ["Arta războiului", "Lucrare despre cum se poartă luptele."], "ist": ["Istoriile florentine", "Lucrare despre istoria Florenței."], "zece": ["Consiliul celor Zece", "Instituție din Republica Florentină: negocieri diplomatice și supravegherea armatei. Aici a fost Machiavelli secretar."], "borgia": ["Cesare Borgia", "Conducător care își extindea stăpânirea în Italia centrală; model de acțiune pentru Machiavelli."], "vulpe": ["Vulpea", "Simbolul vicleniei: recunoaște cursele."], "leu": ["Leul", "Simbolul forței: sperie lupii."]}, Q0 = [{"p": "Atinge <b>cele patru lucrări</b> scrise de Machiavelli.", "k": ["princ", "disc", "arta", "ist"], "e": "Principele, Discursurile, Arta războiului și Istoriile florentine."}, {"p": "Atinge cartea scrisă în <b>1513</b> pentru conducători.", "k": ["princ"], "e": "Principele, scrisă în 1513."}, {"p": "Atinge <b>cele două animale</b> pe care trebuie să le imite principele.", "k": ["vulpe", "leu"], "e": "Vulpea (recunoaște cursele) și leul (sperie lupii)."}, {"p": "Atinge conducătorul pe care Machiavelli îl vedea ca <b>model</b>.", "k": ["borgia"], "e": "Cesare Borgia."}, {"p": "Atinge instituția în care a lucrat Machiavelli ca secretar.", "k": ["zece"], "e": "Consiliul celor Zece, din Republica Florentină."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

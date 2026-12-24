@@ -1,0 +1,32 @@
+<style>#lab-sistem .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-sistem .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-sistem .chip span{font-size:14px;color:var(--mute)}#lab-sistem.joc .hj{visibility:hidden}#lab-sistem .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-sistem .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-sistem">
+<h3>Laborator: cine, ce a spus, ce a descoperit?</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe despre Copernic, Bruno și Galilei"><button type="button" class="chip" data-k="cop"><b>Copernic</b><span class="hj">teoria heliocentrică</span></button><button type="button" class="chip" data-k="bruno"><b>Giordano Bruno</b><span class="hj">Univers infinit</span></button><button type="button" class="chip" data-k="gali"><b>Galileo Galilei</b><span class="hj">telescop</span></button><button type="button" class="chip" data-k="luna"><b>Munți pe Lună</b><span class="hj">telescop</span></button><button type="button" class="chip" data-k="venus"><b>Fazele lui Venus</b><span class="hj">telescop</span></button><button type="button" class="chip" data-k="jup"><b>Lunile lui Jupiter</b><span class="hj">telescop</span></button><button type="button" class="chip" data-k="mesag"><b>Mesagerul înstelat</b><span class="hj">1610</span></button><button type="button" class="chip" data-k="inch"><b>Inchiziția</b></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din descoperirile și ideile epocii.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-sistem'), out = lab.querySelector('.out'), INFO = {"cop": ["Nicolaus Copernic", "A spus că Soarele e în centru."], "bruno": ["Giordano Bruno (1548–1600)", "Filosof italian: Universul e infinit, cu multe lumi. Condamnat de Inchiziție."], "gali": ["Galileo Galilei (1564–1642)", "Profesor la Padova; a perfecționat telescopul."], "luna": ["Luna", "Galilei a văzut că Luna are munți și văi."], "venus": ["Venus", "Venus are faze, ca Luna."], "jup": ["Jupiter", "Patru luni se învârt în jurul lui Jupiter."], "mesag": ["Mesagerul înstelat", "Cartea (1610) în care Galilei și-a publicat descoperirile."], "inch": ["Inchiziția", "Tribunalul Bisericii Catolice care i-a judecat pe Bruno și Galilei."]}, Q0 = [{"p": "Atinge <b>cele trei descoperiri</b> făcute de Galilei cu telescopul.", "k": ["luna", "venus", "jup"], "e": "Luna cu munți, fazele lui Venus și lunile lui Jupiter."}, {"p": "Atinge <b>filosoful</b> care a susținut că Universul e infinit.", "k": ["bruno"], "e": "Giordano Bruno."}, {"p": "Atinge cartea în care Galilei a publicat descoperirile.", "k": ["mesag"], "e": "„Mesagerul înstelat”, 1610."}, {"p": "Atinge cine a spus primul că <b>Soarele</b> e în centru.", "k": ["cop"], "e": "Copernic."}, {"p": "Atinge <b>tribunalul</b> care i-a judecat pe Bruno și Galilei.", "k": ["inch"], "e": "Inchiziția Bisericii Catolice."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

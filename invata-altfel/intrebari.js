@@ -104292,6 +104292,2187 @@ window.BANK = {
   ],
   "unit": "geografie-7-u3"
  },
+ "absolutismul": {
+  "title": "Absolutismul",
+  "subject": "Istorie",
+  "url": "istorie-6/absolutismul.html",
+  "q": [
+   {
+    "id": "h6h-m1",
+    "at": "regele",
+    "sec": "regele",
+    "t": "mcq",
+    "q": "Într-o monarhie absolută, puterea se află la:",
+    "o": [
+     "mai mulți nobili",
+     "monarh",
+     "adunarea poporului"
+    ],
+    "a": 1,
+    "e": "Regele deține toată puterea.",
+    "g": {
+     "0": "La nobili era puterea în monarhia feudală, nu în cea absolută.",
+     "2": "Adunarea poporului e specifică altor regimuri."
+    }
+   },
+   {
+    "id": "h6h-m2",
+    "at": "institutii",
+    "sec": "institutii",
+    "t": "tf",
+    "q": "Consiliul regal era o instituție cu caracter consultativ.",
+    "a": true,
+    "e": "Reunea colaboratorii apropiați ai monarhului, care îl sfătuiau."
+   },
+   {
+    "id": "h6h-m3",
+    "at": "monarhi",
+    "sec": "monarhi",
+    "t": "mcq",
+    "q": "În ce an a fost învinsă Armada spaniolă?",
+    "o": [
+     "1488",
+     "1588",
+     "1688"
+    ],
+    "a": 1,
+    "e": "În 1588, flota lui Filip al II-lea a fost învinsă de englezi.",
+    "g": {
+     "0": "1488 e prea devreme; Armada e de la sfârșitul sec. XVI.",
+     "2": "1688 e anul Revoluției glorioase din Anglia."
+    }
+   },
+   {
+    "id": "h6h-1",
+    "at": "final",
+    "sec": "regele",
+    "t": "mcq",
+    "q": "Cine a spus (după tradiție) „Statul sunt eu!”?",
+    "o": [
+     "Elisabeta I",
+     "Filip al II-lea",
+     "Ludovic al XIV-lea",
+     "Petru I"
+    ],
+    "a": 2,
+    "e": "Fraza i se atribuie lui Ludovic al XIV-lea al Franței.",
+    "g": {
+     "0": "Elisabeta I a condus Anglia (1558–1603).",
+     "3": "Petru I a condus Rusia."
+    }
+   },
+   {
+    "id": "h6h-2",
+    "at": "final",
+    "sec": "institutii",
+    "t": "mcq",
+    "q": "Cum se numea Adunarea stărilor în Anglia?",
+    "o": [
+     "Stări Generale",
+     "Cortesuri",
+     "Parlament"
+    ],
+    "a": 2,
+    "e": "Parlament în Anglia, Stări Generale în Franța, Cortesuri în Spania și Portugalia.",
+    "g": {
+     "0": "Stări Generale e denumirea din Franța.",
+     "1": "Cortesurile erau în Peninsula Iberică."
+    }
+   },
+   {
+    "id": "h6h-3",
+    "at": "final",
+    "sec": "institutii",
+    "t": "match",
+    "q": "Potrivește instituția cu rolul ei.",
+    "pairs": [
+     [
+      "Consiliul regal",
+      "consultativ, sfătuiește regele"
+     ],
+     [
+      "Adunarea stărilor",
+      "legislativă"
+     ],
+     [
+      "Cancelaria regală",
+      "emite documentele oficiale"
+     ]
+    ],
+    "e": "Cele trei instituții ale statului absolutist."
+   },
+   {
+    "id": "h6h-4",
+    "at": "final",
+    "sec": "monarhi",
+    "t": "tf",
+    "q": "Războaiele purtate de monarhii absolutiști au secătuit visteria și au dus la taxe mari.",
+    "a": true,
+    "e": "Războaiele costau mult, iar supușii plăteau impozite."
+   },
+   {
+    "id": "h6h-5",
+    "at": "final",
+    "sec": "monarhi",
+    "t": "num",
+    "q": "Ludovic al XIV-lea a domnit din 1643 până în 1715. Câți ani a domnit?",
+    "a": 72,
+    "e": "1715 − 1643 = 72 de ani.",
+    "g": {
+     "73": "Ai numărat și anul de început. Scazi anii, fără +1.",
+     "3358": "Ai adunat anii. Pentru durată se scade."
+    }
+   },
+   {
+    "id": "h6h-6",
+    "at": "final",
+    "sec": "regele",
+    "t": "fill",
+    "q": "În monarhia absolută relația dintre rege și locuitori este de tip ___, iar regele numește ___ statului.",
+    "a": [
+     "suveran–supuși",
+     "funcționarii"
+    ],
+    "o": [
+     "suveran–supuși",
+     "funcționarii",
+     "vasal–senior",
+     "dușmanii"
+    ],
+    "e": "Suveran–supuși, nu vasalitate; regele numește funcționarii."
+   },
+   {
+    "id": "h6h-7",
+    "at": "final",
+    "sec": "monarhi",
+    "t": "tf",
+    "q": "Armada trimisă de Filip al II-lea a cucerit Anglia în 1588.",
+    "a": false,
+    "e": "Fals: Armada a fost învinsă de englezi (nave incendiare, furtună), iar Spania și-a pierdut supremația pe mare.",
+    "g": "Gândește-te cine a învins în 1588."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-absolutismul",
+    "t": "scris",
+    "q": "<p>Cum se numea instituția cu caracter consultativ, formată din colaboratorii apropiați ai monarhului? (două cuvinte)</p>",
+    "a": "Consiliul regal / consiliu regal",
+    "tip": "text",
+    "e": "<strong>Consiliul regal</strong>. Adunarea stărilor avea caracter legislativ.",
+    "titlu": "instituția",
+    "ind": "Ea sfătuia regele, dar nu făcea legi.",
+    "sec": "institutii"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "barocul": {
+  "title": "Studiu de caz: Barocul",
+  "subject": "Istorie",
+  "url": "istorie-6/barocul.html",
+  "q": [
+   {
+    "id": "h6g-m1",
+    "at": "stil",
+    "sec": "stil",
+    "t": "mcq",
+    "q": "Cine a folosit mult arta barocă, ca să arate puterea ei?",
+    "o": [
+     "Biserica Catolică, în Contrareformă",
+     "reformatorii protestanți, în bisericile lor",
+     "negustorii florentini, în palatele lor"
+    ],
+    "a": 0,
+    "e": "Contrareforma a folosit arta barocă pentru a impresiona credincioșii.",
+    "g": {
+     "1": "Protestanții făceau biserici mai simple, fără statui.",
+     "2": "Negustorii florentini sunt legați de Renaștere."
+    }
+   },
+   {
+    "id": "h6g-m2",
+    "at": "arte",
+    "sec": "arte",
+    "t": "tf",
+    "q": "Rembrandt și Rubens sunt pictori baroci.",
+    "a": true,
+    "e": "Împreună cu Caravaggio, sunt printre cei mai apreciați pictori baroci."
+   },
+   {
+    "id": "h6g-m3",
+    "at": "literatura",
+    "sec": "literatura",
+    "t": "mcq",
+    "q": "Cine a scris comedia „Burghezul gentilom”?",
+    "o": [
+     "La Fontaine",
+     "Vivaldi",
+     "Molière"
+    ],
+    "a": 2,
+    "e": "Molière. La Fontaine a scris fabule, iar Vivaldi muzică.",
+    "g": {
+     "0": "La Fontaine a scris fabule.",
+     "1": "Vivaldi a fost compozitor."
+    }
+   },
+   {
+    "id": "h6g-1",
+    "at": "final",
+    "sec": "stil",
+    "t": "mcq",
+    "q": "Care e o trăsătură a barocului?",
+    "o": [
+     "linii drepte și absența completă a culorii",
+     "lipsa oricărui decor în interior",
+     "pereți goi, fără picturi",
+     "forme curbe și contraste de lumină și umbră"
+    ],
+    "a": 3,
+    "e": "Barocul uimește prin curbe, mișcare, culoare și decor.",
+    "g": {
+     "0": "Barocul e plin de culoare, nu lipsit de ea."
+    }
+   },
+   {
+    "id": "h6g-2",
+    "at": "final",
+    "sec": "arte",
+    "t": "mcq",
+    "q": "Primul edificiu religios în stil baroc, la Roma, este considerat:",
+    "o": [
+     "Domul Invalizilor",
+     "Il Gesù",
+     "Fontana di Trevi"
+    ],
+    "a": 1,
+    "e": "Biserica Il Gesù. Domul Invalizilor e la Paris, iar Fontana di Trevi e o fântână.",
+    "g": {
+     "0": "Domul Invalizilor e la Paris.",
+     "2": "Fontana di Trevi e o fântână, nu o biserică."
+    }
+   },
+   {
+    "id": "h6g-3",
+    "at": "final",
+    "sec": "arte",
+    "t": "match",
+    "q": "Potrivește personalitatea cu domeniul.",
+    "pairs": [
+     [
+      "Rembrandt",
+      "pictor"
+     ],
+     [
+      "Johann Sebastian Bach",
+      "compozitor"
+     ],
+     [
+      "Molière",
+      "autor de comedii"
+     ],
+     [
+      "La Fontaine",
+      "autor de fabule"
+     ]
+    ],
+    "e": "Fiecare a ilustrat barocul în alt domeniu."
+   },
+   {
+    "id": "h6g-4",
+    "at": "final",
+    "sec": "literatura",
+    "t": "tf",
+    "q": "Fabulele lui La Fontaine au criticat obiceiurile din timpul absolutismului.",
+    "a": true,
+    "e": "Prin povești cu animale, a criticat regele și curtenii."
+   },
+   {
+    "id": "h6g-5",
+    "at": "final",
+    "sec": "stil",
+    "t": "fill",
+    "q": "Barocul s-a manifestat mai ales în ___ și în Țările de ___.",
+    "a": [
+     "Italia",
+     "Jos"
+    ],
+    "o": [
+     "Italia",
+     "Jos",
+     "Anglia",
+     "Sus"
+    ],
+    "e": "Italia și Țările de Jos."
+   },
+   {
+    "id": "h6g-6",
+    "at": "final",
+    "sec": "arte",
+    "t": "tf",
+    "q": "Antonio Vivaldi, autorul „Celor patru anotimpuri”, a început ca preot catolic.",
+    "a": true,
+    "e": "A devenit apoi un important compozitor și avea propria orchestră."
+   },
+   {
+    "id": "h6g-7",
+    "at": "final",
+    "sec": "literatura",
+    "t": "mcq",
+    "q": "„Greierele și furnica” e o:",
+    "o": [
+     "tragedie de Shakespeare",
+     "frescă de Michelangelo",
+     "fabulă de La Fontaine",
+     "comedie de Molière"
+    ],
+    "a": 2,
+    "e": "O fabulă a lui La Fontaine, cu animale și învățătură.",
+    "g": {
+     "3": "Molière a scris comedii, nu fabule."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-barocul",
+    "t": "scris",
+    "q": "<p>Cum îl cheamă pe scriitorul francez baroc care a scris fabula „Corbul și vulpea”? Scrie numele de familie.</p>",
+    "a": "La Fontaine / Fontaine",
+    "tip": "text",
+    "e": "<strong>La Fontaine</strong>. Fabulele lui critică obiceiurile curții în vremea absolutismului.",
+    "titlu": "fabulistul",
+    "ind": "Numele începe cu „La”.",
+    "sec": "literatura"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "bruno-galilei": {
+  "title": "Studiu de caz: Giordano Bruno și Galileo Galilei",
+  "subject": "Istorie",
+  "url": "istorie-6/bruno-galilei.html",
+  "q": [
+   {
+    "id": "h6d-m1",
+    "at": "copernic",
+    "sec": "copernic",
+    "t": "mcq",
+    "q": "Teoria heliocentrică spune că în centrul sistemului se află:",
+    "o": [
+     "Soarele",
+     "Pământul",
+     "Luna"
+    ],
+    "a": 0,
+    "e": "Heliocentric = cu Soarele în centru. Geocentric ar fi cu Pământul în centru.",
+    "g": {
+     "1": "Pământul în centru ar fi teoria geocentrică, cea veche."
+    }
+   },
+   {
+    "id": "h6d-m2",
+    "at": "bruno",
+    "sec": "bruno",
+    "t": "tf",
+    "q": "Giordano Bruno a susținut că Universul este infinit.",
+    "a": true,
+    "e": "Spunea că există nenumărate lumi, într-un Univers fără margini."
+   },
+   {
+    "id": "h6d-m3",
+    "at": "galilei",
+    "sec": "galilei",
+    "t": "mcq",
+    "q": "Cu ce instrument a observat Galilei cerul?",
+    "o": [
+     "cu astrolabul",
+     "cu telescopul",
+     "cu ceasul solar"
+    ],
+    "a": 1,
+    "e": "A perfecționat telescopul și a observat Luna, Venus și Jupiter.",
+    "g": {
+     "0": "Astrolabul măsura poziția astrelor, dar nu mărea imaginea.",
+     "2": "Ceasul solar arată ora, nu mărește stelele."
+    }
+   },
+   {
+    "id": "h6d-1",
+    "at": "final",
+    "sec": "copernic",
+    "t": "mcq",
+    "q": "Cine a formulat teoria heliocentrică?",
+    "o": [
+     "Nicolaus Copernic",
+     "Giordano Bruno",
+     "William Harvey",
+     "Evangelista Torricelli"
+    ],
+    "a": 0,
+    "e": "Copernic a spus că Soarele e în centru. Bruno și Galilei au susținut ideea; Harvey și Torricelli sunt din alte domenii.",
+    "g": {
+     "1": "Bruno a susținut-o, dar nu a formulat-o."
+    }
+   },
+   {
+    "id": "h6d-2",
+    "at": "final",
+    "sec": "bruno",
+    "t": "tf",
+    "q": "Giordano Bruno a fost condamnat la moarte prin ardere pe rug.",
+    "a": true,
+    "e": "Inchiziția l-a condamnat; execuția a avut loc în anul 1600, la Roma."
+   },
+   {
+    "id": "h6d-3",
+    "at": "final",
+    "sec": "galilei",
+    "t": "match",
+    "q": "Potrivește personalitatea cu ideea sau realizarea.",
+    "pairs": [
+     [
+      "Nicolaus Copernic",
+      "Soarele e în centru"
+     ],
+     [
+      "Giordano Bruno",
+      "Universul este infinit"
+     ],
+     [
+      "Galileo Galilei",
+      "a observat cerul cu telescopul"
+     ],
+     [
+      "Inchiziția",
+      "tribunal religios care i-a judecat pe Bruno și Galilei"
+     ]
+    ],
+    "e": "Fiecare personalitate e legată de o idee din lecție."
+   },
+   {
+    "id": "h6d-4",
+    "at": "final",
+    "sec": "galilei",
+    "t": "mcq",
+    "q": "Care dintre aceste descoperiri NU îi aparține lui Galilei?",
+    "o": [
+     "lunile lui Jupiter",
+     "munții de pe Lună",
+     "fazele planetei Venus",
+     "circulația sângelui"
+    ],
+    "a": 3,
+    "e": "Circulația sângelui a studiat-o William Harvey. Celelalte sunt descoperiri făcute cu telescopul.",
+    "g": {
+     "0": "Lunile lui Jupiter sunt descoperirea lui Galilei; se cere ce NU e a lui."
+    }
+   },
+   {
+    "id": "h6d-5",
+    "at": "final",
+    "sec": "bruno",
+    "t": "num",
+    "q": "Giordano Bruno s-a născut în 1548 și a murit în 1600. Câți ani au trecut între cele două date?",
+    "a": 52,
+    "e": "1600 − 1548 = 52 de ani.",
+    "g": {
+     "53": "Ai numărat și anul de început. Scazi anii, fără +1.",
+     "3148": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h6d-6",
+    "at": "final",
+    "sec": "galilei",
+    "t": "fill",
+    "q": "Galilei a publicat descoperirile în cartea „___ înstelat”, iar teoria cu Soarele în centru se numește ___.",
+    "a": [
+     "Mesagerul",
+     "heliocentrică"
+    ],
+    "o": [
+     "Mesagerul",
+     "Principele",
+     "heliocentrică",
+     "geocentrică"
+    ],
+    "e": "„Mesagerul înstelat” (1610) și teoria heliocentrică."
+   },
+   {
+    "id": "h6d-7",
+    "at": "final",
+    "sec": "galilei",
+    "t": "tf",
+    "q": "Galilei a scris și în limba italiană, nu doar în latină.",
+    "a": true,
+    "e": "A fost un exemplu timpuriu de lucrare științifică în limba națională."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-bruno-galilei",
+    "t": "scris",
+    "q": "<p>Cum se numește astronomul polonez care a spus că Soarele, nu Pământul, e în centrul Universului?</p>",
+    "a": "Copernic / Nicolaus Copernic",
+    "tip": "text",
+    "e": "<strong>Nicolaus Copernic</strong>. Galilei i-a fost adept și a găsit dovezi cu telescopul.",
+    "titlu": "astronomul",
+    "ind": "Teoria lui se numește heliocentrică.",
+    "sec": "galilei"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "leonardo-michelangelo": {
+  "title": "Studiu de caz: Leonardo da Vinci și Michelangelo Buonarroti",
+  "subject": "Istorie",
+  "url": "istorie-6/leonardo-michelangelo.html",
+  "q": [
+   {
+    "id": "h6b-m1",
+    "at": "leonardo",
+    "sec": "leonardo",
+    "t": "mcq",
+    "q": "Unde este păstrată azi pictura Mona Lisa?",
+    "o": [
+     "la Luvru, în Paris",
+     "la Vatican, în Roma",
+     "în Capela Sixtină"
+    ],
+    "a": 0,
+    "e": "Mona Lisa se află la Luvru. Capela Sixtină și Vaticanul sunt legate de Michelangelo și de papi.",
+    "g": {
+     "2": "Tavanul Capelei Sixtine e al lui Michelangelo."
+    }
+   },
+   {
+    "id": "h6b-m2",
+    "at": "omul",
+    "sec": "omul",
+    "t": "tf",
+    "q": "Leonardo da Vinci a studiat anatomia, ca să picteze mai bine.",
+    "a": true,
+    "e": "Știința în slujba artei: cunoscând corpul, desena trupuri și mișcări credibile."
+   },
+   {
+    "id": "h6b-m3",
+    "at": "michelangelo",
+    "sec": "michelangelo",
+    "t": "mcq",
+    "q": "Care dintre aceste opere e o statuie de Michelangelo?",
+    "o": [
+     "Cina cea de Taină",
+     "Mona Lisa",
+     "David",
+     "Școala din Atena"
+    ],
+    "a": 2,
+    "e": "„David” e statuie de marmură. Celelalte trei sunt picturi: Leonardo (primele două) și Rafael.",
+    "g": {
+     "0": "E o pictură de Leonardo.",
+     "3": "„Școala din Atena” e o pictură de Rafael."
+    }
+   },
+   {
+    "id": "h6b-1",
+    "at": "final",
+    "sec": "leonardo",
+    "t": "mcq",
+    "q": "În atelierul cărui meșter din Florența a învățat Leonardo da Vinci?",
+    "o": [
+     "Andrea del Verrocchio",
+     "Filippo Brunelleschi",
+     "Lorenzo de Medici"
+    ],
+    "a": 0,
+    "e": "Verrocchio era pictor și sculptor; acolo a învățat Leonardo perspectiva și lucrul cu culorile.",
+    "g": {
+     "1": "Brunelleschi a fost arhitect, mort înainte de nașterea lui Leonardo.",
+     "2": "Lorenzo de Medici a fost mecena, nu meșter de atelier."
+    }
+   },
+   {
+    "id": "h6b-2",
+    "at": "final",
+    "sec": "leonardo",
+    "t": "tf",
+    "q": "„Cina cea de Taină” este o pictură cu subiect religios.",
+    "a": true,
+    "e": "Reprezintă o scenă biblică, din Noul Testament."
+   },
+   {
+    "id": "h6b-3",
+    "at": "final",
+    "sec": "michelangelo",
+    "t": "match",
+    "q": "Potrivește personajul cu informația.",
+    "pairs": [
+     [
+      "Leonardo da Vinci",
+      "a pictat Cina cea de Taină"
+     ],
+     [
+      "Michelangelo",
+      "a pictat tavanul Capelei Sixtine"
+     ],
+     [
+      "Andrea del Verrocchio",
+      "avea atelierul unde a învățat Leonardo"
+     ],
+     [
+      "Lorenzo de Medici",
+      "l-a primit pe Michelangelo în palatul său"
+     ]
+    ],
+    "e": "Fiecare om e legat de un moment al vieții celor doi artiști."
+   },
+   {
+    "id": "h6b-4",
+    "at": "final",
+    "sec": "omul",
+    "t": "mcq",
+    "q": "Care trăsătură a umanismului se vede cel mai bine în studiile lui Leonardo despre zborul păsărilor?",
+    "o": [
+     "supunerea față de tradiție",
+     "curiozitatea și observarea naturii",
+     "interesul doar pentru arta religioasă",
+     "refuzul oricărei cunoașteri noi"
+    ],
+    "a": 1,
+    "e": "Observarea naturii și curiozitatea intelectuală sunt trăsături ale umanismului.",
+    "g": {
+     "0": "Umaniștii cereau gândire liberă, nu doar supunere față de tradiție."
+    }
+   },
+   {
+    "id": "h6b-5",
+    "at": "final",
+    "sec": "leonardo",
+    "t": "num",
+    "q": "Leonardo s-a născut în 1452, iar Michelangelo în 1475. Câți ani sunt între nașterile lor?",
+    "a": 23,
+    "e": "1475 − 1452 = 23 de ani.",
+    "g": {
+     "24": "Ai numărat și anul de pornire. Scazi anii, fără să adaugi 1.",
+     "27": "Ai adunat în loc să scazi. Aici cauți diferența dintre cei doi ani."
+    }
+   },
+   {
+    "id": "h6b-6",
+    "at": "final",
+    "sec": "michelangelo",
+    "t": "fill",
+    "q": "Michelangelo a pictat tavanul ___ și a proiectat cupola Bazilicii ___ din Roma.",
+    "a": [
+     "Capelei Sixtine",
+     "Sfântul Petru"
+    ],
+    "o": [
+     "Capelei Sixtine",
+     "Sfântul Petru",
+     "Luvru",
+     "Sfânta Sofia"
+    ],
+    "e": "Capela Sixtină (Vatican) și Bazilica Sfântul Petru."
+   },
+   {
+    "id": "h6b-7",
+    "at": "final",
+    "sec": "michelangelo",
+    "t": "tf",
+    "q": "Michelangelo a fost doar sculptor, nu a pictat și nu a proiectat clădiri.",
+    "a": false,
+    "e": "Fals: a fost sculptor, pictor, arhitect și poet.",
+    "g": "Gândește-te la Capela Sixtină și la cupola Bazilicii Sfântul Petru."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-leonardo-michelangelo",
+    "t": "scris",
+    "q": "<p>În ce muzeu din Paris este păstrată pictura Mona Lisa?</p>",
+    "a": "Luvru / Louvre / Muzeul Luvru",
+    "tip": "text",
+    "e": "<strong>Luvru</strong>. Mona Lisa e acolo încă din secolul al XIX-lea.",
+    "titlu": "muzeul",
+    "ind": "Este unul dintre cele mai mari muzee din lume, cu o piramidă de sticlă în curte.",
+    "sec": "omul"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "ludovic-versailles": {
+  "title": "Studiu de caz: Ludovic al XIV-lea. Palatul de la Versailles",
+  "subject": "Istorie",
+  "url": "istorie-6/ludovic-versailles.html",
+  "q": [
+   {
+    "id": "h6j-m1",
+    "at": "regele",
+    "sec": "regele",
+    "t": "mcq",
+    "q": "Cum a fost supranumit Ludovic al XIV-lea?",
+    "o": [
+     "Regele Leu al Franței",
+     "Regele Lună de la Versailles",
+     "Regele Soare"
+    ],
+    "a": 2,
+    "e": "Regele Soare: emblema lui era un soare.",
+    "g": {
+     "0": "Leul e un simbol din lecția despre Machiavelli, nu al lui Ludovic."
+    }
+   },
+   {
+    "id": "h6j-m2",
+    "at": "versailles",
+    "sec": "versailles",
+    "t": "tf",
+    "q": "Palatul de la Versailles a fost simbolul monarhiei absolute franceze.",
+    "a": true,
+    "e": "Luxul și ceremonialul de acolo arătau puterea regelui."
+   },
+   {
+    "id": "h6j-m3",
+    "at": "pret",
+    "sec": "pret",
+    "t": "mcq",
+    "q": "Ce s-a întâmplat cu hughenoții în timpul lui Ludovic al XIV-lea?",
+    "o": [
+     "au primit funcții importante la curte, lângă rege",
+     "au fost persecutați, iar mulți au plecat din Franța",
+     "au devenit majoritari în toată țara, după un război"
+    ],
+    "a": 1,
+    "e": "Plecarea lor a avut un impact economic negativ.",
+    "g": {
+     "2": "Hughenoții erau o minoritate, nu majoritari."
+    }
+   },
+   {
+    "id": "h6j-1",
+    "at": "final",
+    "sec": "regele",
+    "t": "mcq",
+    "q": "De cine a fost educat Ludovic al XIV-lea și sprijinit la început?",
+    "o": [
+     "de Machiavelli, gânditorul florentin",
+     "de Colbert, ministrul economiei",
+     "de cardinalul Mazarin",
+     "de Galilei, astronomul italian"
+    ],
+    "a": 2,
+    "e": "Cardinalul Mazarin. Colbert i-a fost ministru al economiei mai târziu.",
+    "g": {
+     "1": "Colbert a venit mai târziu, ca ministru al economiei."
+    }
+   },
+   {
+    "id": "h6j-2",
+    "at": "final",
+    "sec": "regele",
+    "t": "match",
+    "q": "Potrivește elementul cu explicația.",
+    "pairs": [
+     [
+      "Colbert",
+      "a dezvoltat economia Franței"
+     ],
+     [
+      "Mazarin",
+      "cardinalul care l-a educat pe rege"
+     ],
+     [
+      "Louisiana",
+      "stat american botezat după rege"
+     ],
+     [
+      "Versailles",
+      "palatul Curții regale"
+     ]
+    ],
+    "e": "Fiecare element e legat de domnia lui Ludovic."
+   },
+   {
+    "id": "h6j-3",
+    "at": "final",
+    "sec": "versailles",
+    "t": "tf",
+    "q": "Ludovic a adus nobilii la Versailles ca să-i țină departe de rege.",
+    "a": false,
+    "e": "Fals: i-a adus ca să-i țină lângă el și departe de puterea din provincii.",
+    "g": "Nobilii trebuiau să fie aproape de rege, nu departe."
+   },
+   {
+    "id": "h6j-4",
+    "at": "final",
+    "sec": "pret",
+    "t": "mcq",
+    "q": "Care a fost un cost al puterii lui Ludovic al XIV-lea?",
+    "o": [
+     "dispariția tuturor impozitelor din țară, după reforme",
+     "încetarea oricărui comerț cu coloniile din America",
+     "o pace de 50 de ani între toate statele europene",
+     "războaiele de cucerire și cheltuielile Curții"
+    ],
+    "a": 3,
+    "e": "Războaiele și Curtea au golit visteria; populația a fost apăsată.",
+    "g": {
+     "0": "Dimpotrivă: impozitele erau mari."
+    }
+   },
+   {
+    "id": "h6j-5",
+    "at": "final",
+    "sec": "regele",
+    "t": "num",
+    "q": "Ludovic al XIV-lea a domnit din 1643 până în 1715, iar din 1661 a condus singur. Câți ani a condus singur?",
+    "a": 54,
+    "e": "1715 − 1661 = 54 de ani.",
+    "g": {
+     "72": "Ai calculat toată domnia. Se cere doar perioada de după 1661.",
+     "55": "Ai numărat și anul de pornire. Scazi anii, fără +1."
+    }
+   },
+   {
+    "id": "h6j-6",
+    "at": "final",
+    "sec": "pret",
+    "t": "fill",
+    "q": "Ludovic i-a persecutat pe ___, calviniștii francezi, iar mulți dintre ei au ___ din Franța.",
+    "a": [
+     "hughenoți",
+     "plecat"
+    ],
+    "o": [
+     "hughenoți",
+     "plecat",
+     "iezuiți",
+     "rămas"
+    ],
+    "e": "Hughenoții au plecat din Franța, ceea ce a slăbit economia."
+   },
+   {
+    "id": "h6j-7",
+    "at": "final",
+    "sec": "versailles",
+    "t": "mcq",
+    "q": "Cine alcătuia Curtea regală de la Versailles?",
+    "o": [
+     "țăranii din satele regatului",
+     "marea nobilime franceză",
+     "negustorii străini din porturi",
+     "doar preoții de la catedrale"
+    ],
+    "a": 1,
+    "e": "Marea nobilime locuia lângă rege, într-un ceremonial strict.",
+    "g": {
+     "0": "Țăranii plăteau impozite, dar nu trăiau la palat."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-ludovic-versailles",
+    "t": "scris",
+    "q": "<p>Cum îl chema pe ministrul care a dezvoltat economia Franței sub Ludovic al XIV-lea?</p>",
+    "a": "Colbert / Jean-Baptiste Colbert",
+    "tip": "text",
+    "e": "<strong>Colbert</strong>. A creat companii comerciale, ateliere și șantiere navale.",
+    "titlu": "ministrul",
+    "ind": "Numele lui începe cu „C” și sună ca în „colbertism”.",
+    "sec": "versailles"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "machiavelli": {
+  "title": "Studiu de caz: Niccolò Machiavelli",
+  "subject": "Istorie",
+  "url": "istorie-6/machiavelli.html",
+  "q": [
+   {
+    "id": "h6c-m1",
+    "at": "gandit",
+    "sec": "gandit",
+    "t": "mcq",
+    "q": "Ce funcție a avut Machiavelli în Republica Florentină?",
+    "o": [
+     "secretar al Consiliului celor Zece",
+     "papă și conducător al Bisericii",
+     "conducătorul întregii armate a Republicii Florentine",
+     "pictor al curții din Florența"
+    ],
+    "a": 0,
+    "e": "A fost secretar al Consiliului celor Zece, instituție care ducea negocierile diplomatice."
+   },
+   {
+    "id": "h6c-m2",
+    "at": "principele",
+    "sec": "principele",
+    "t": "tf",
+    "q": "În „Principele”, conducătorul trebuie să aibă firea vulpii și firea leului.",
+    "a": true,
+    "e": "Vulpea recunoaște cursele, leul îi sperie pe lupi."
+   },
+   {
+    "id": "h6c-m3",
+    "at": "machiavelic",
+    "sec": "machiavelic",
+    "t": "mcq",
+    "q": "Ce înseamnă un comportament „machiavelic”?",
+    "o": [
+     "foarte generos cu ceilalți oameni",
+     "care folosește orice mijloace pentru scop",
+     "foarte credincios față de învățăturile Bisericii"
+    ],
+    "a": 1,
+    "e": "Teoria politică a lui Machiavelli spune că scopul scuză mijloacele.",
+    "g": {
+     "0": "Machiavelic nu înseamnă generos; vine de la ideea scopului care scuză mijloacele."
+    }
+   },
+   {
+    "id": "h6c-1",
+    "at": "final",
+    "sec": "gandit",
+    "t": "mcq",
+    "q": "Ce lucrări a scris Niccolò Machiavelli?",
+    "o": [
+     "Utopia și Elogiul Nebuniei",
+     "Principele și Discursurile",
+     "Hamlet și Macbeth",
+     "Divina Comedie"
+    ],
+    "a": 1,
+    "e": "Principele, Discursurile, Arta războiului, Istoriile florentine. Utopia e de Thomas Morus, Elogiul Nebuniei de Erasmus.",
+    "g": {
+     "0": "Acestea sunt ale lui Morus și Erasmus.",
+     "3": "Divina Comedie e a lui Dante."
+    }
+   },
+   {
+    "id": "h6c-2",
+    "at": "final",
+    "sec": "principele",
+    "t": "match",
+    "q": "Potrivește lucrarea cu descrierea.",
+    "pairs": [
+     [
+      "Principele",
+      "sfaturi pentru un conducător"
+     ],
+     [
+      "Istoriile florentine",
+      "istoria orașului Florența"
+     ],
+     [
+      "Arta războiului",
+      "cum se poartă luptele"
+     ],
+     [
+      "Discursurile",
+      "analize despre cum se conduc statele"
+     ]
+    ],
+    "e": "Cele patru lucrări ale lui Machiavelli."
+   },
+   {
+    "id": "h6c-3",
+    "at": "final",
+    "sec": "gandit",
+    "t": "fill",
+    "q": "Machiavelli a fost secretar al Consiliului celor ___ din Republica ___.",
+    "a": [
+     "Zece",
+     "Florentină"
+    ],
+    "o": [
+     "Zece",
+     "Florentină",
+     "Treizeci",
+     "Veneției"
+    ],
+    "e": "Consiliul celor Zece din Republica Florentină."
+   },
+   {
+    "id": "h6c-4",
+    "at": "final",
+    "sec": "machiavelic",
+    "t": "tf",
+    "q": "Machiavelli susținea că într-o situație grea trebuie respectată doar dreptatea, fără alte considerente.",
+    "a": false,
+    "e": "Fals: în „Discursuri” spune că, pentru salvarea patriei, nu contează ce e drept sau nedrept.",
+    "g": "Textul spune opusul: contează doar ce poate salva statul."
+   },
+   {
+    "id": "h6c-5",
+    "at": "final",
+    "sec": "gandit",
+    "t": "mcq",
+    "q": "Ce voia Machiavelli pentru statele italiene fărâmițate?",
+    "o": [
+     "să rămână împărțite în state mici, ca înainte",
+     "să fie conduse împreună de papă și de cardinali",
+     "să fie unite într-o monarhie puternică"
+    ],
+    "a": 2,
+    "e": "Văzând că Franța și Germania erau mai unite, voia o monarhie puternică în Italia.",
+    "g": {
+     "0": "El critica tocmai fărâmițarea.",
+     "1": "Machiavelli vedea soluția într-un principe, nu într-un papă."
+    }
+   },
+   {
+    "id": "h6c-6",
+    "at": "final",
+    "sec": "principele",
+    "t": "num",
+    "q": "„Principele” a fost scris în 1513. Machiavelli s-a născut în 1469. Câți ani avea el în 1513?",
+    "a": 44,
+    "e": "1513 − 1469 = 44 de ani.",
+    "g": {
+     "45": "Ai adăugat 1 fără motiv. Scazi anul nașterii din anul scrierii.",
+     "3982": "Ai adunat anii. Pentru vârstă scazi."
+    }
+   },
+   {
+    "id": "h6c-7",
+    "at": "final",
+    "sec": "gandit",
+    "t": "tf",
+    "q": "Machiavelli îl vedea pe Cesare Borgia ca pe un model de acțiune politică.",
+    "a": true,
+    "e": "Borgia își extindea stăpânirea în Italia centrală, iar Machiavelli îl studia."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-machiavelli",
+    "t": "scris",
+    "q": "<p>După Machiavelli, ce animal trebuie să imite principele ca să recunoască cursele?</p>",
+    "a": "vulpea / vulpe / vulpii",
+    "tip": "text",
+    "e": "<strong>Vulpea</strong> recunoaște cursele; <strong>leul</strong> îi sperie pe lupi.",
+    "titlu": "animalul",
+    "ind": "Animalul acesta e considerat în povești isteț și viclean.",
+    "sec": "principele"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "petru-cel-mare": {
+  "title": "Studiu de caz: Petru cel Mare",
+  "subject": "Istorie",
+  "url": "istorie-6/petru-cel-mare.html",
+  "q": [
+   {
+    "id": "h6k-m1",
+    "at": "modernizare",
+    "sec": "modernizare",
+    "t": "mcq",
+    "q": "Petru cel Mare a fost conducătorul:",
+    "o": [
+     "Spaniei",
+     "Angliei",
+     "Rusiei"
+    ],
+    "a": 2,
+    "e": "A fost țarul Rusiei.",
+    "g": {
+     "0": "Spania a fost condusă de Filip al II-lea.",
+     "1": "Anglia, de Elisabeta I."
+    }
+   },
+   {
+    "id": "h6k-m2",
+    "at": "vest",
+    "sec": "vest",
+    "t": "tf",
+    "q": "Petru a lucrat într-un șantier naval din Olanda.",
+    "a": true,
+    "e": "A lucrat patru luni acolo, deghizat, ca să învețe construcția de nave."
+   },
+   {
+    "id": "h6k-m3",
+    "at": "petersburg",
+    "sec": "petersburg",
+    "t": "mcq",
+    "q": "În ce an a întemeiat Petru Sankt Petersburg?",
+    "o": [
+     "1603",
+     "1703",
+     "1803"
+    ],
+    "a": 1,
+    "e": "1703, la Marea Baltică.",
+    "g": {
+     "0": "1603 e prea devreme.",
+     "2": "1803 e prea târziu: orașul era deja vechi."
+    }
+   },
+   {
+    "id": "h6k-1",
+    "at": "final",
+    "sec": "modernizare",
+    "t": "mcq",
+    "q": "Care dintre aceste măsuri aparține lui Petru cel Mare?",
+    "o": [
+     "taxa pe barbă",
+     "mutarea capitalei la Roma",
+     "interzicerea oricărei școli",
+     "izolarea Rusiei de Vest"
+    ],
+    "a": 0,
+    "e": "Taxa pe barbă a fost un semn al schimbării mentalităților.",
+    "g": {
+     "3": "Petru voia dimpotrivă deschiderea spre Vest."
+    }
+   },
+   {
+    "id": "h6k-2",
+    "at": "final",
+    "sec": "modernizare",
+    "t": "match",
+    "q": "Potrivește domeniul cu reforma lui Petru.",
+    "pairs": [
+     [
+      "Învățământ",
+      "obligatoriu pentru copiii nobililor"
+     ],
+     [
+      "Biserică",
+      "sinod controlat de țar"
+     ],
+     [
+      "Administrație",
+      "tabel cu 14 trepte, după merite"
+     ],
+     [
+      "Mentalități",
+      "taxa pe barbă"
+     ]
+    ],
+    "e": "Fiecare domeniu a avut o reformă clară."
+   },
+   {
+    "id": "h6k-3",
+    "at": "final",
+    "sec": "vest",
+    "t": "fill",
+    "q": "În 1711, Petru a încheiat cu domnul Moldovei, ___, tratatul de la ___.",
+    "a": [
+     "Dimitrie Cantemir",
+     "Luțk"
+    ],
+    "o": [
+     "Dimitrie Cantemir",
+     "Luțk",
+     "Mihai Viteazul",
+     "Mohács"
+    ],
+    "e": "Tratatul de la Luțk, între Petru și Dimitrie Cantemir."
+   },
+   {
+    "id": "h6k-4",
+    "at": "final",
+    "sec": "petersburg",
+    "t": "tf",
+    "q": "Sankt Petersburg a fost numit după țarul Petru I.",
+    "a": false,
+    "e": "Fals: numele vine de la Apostolul Petru.",
+    "g": "Numele pare al țarului, dar e al sfântului."
+   },
+   {
+    "id": "h6k-5",
+    "at": "final",
+    "sec": "vest",
+    "t": "mcq",
+    "q": "Ce a adus flota rusă lui Petru?",
+    "o": [
+     "stăpânire în Oceanul Pacific",
+     "cucerirea Americii",
+     "dominație în Marea Baltică",
+     "pierderea ieșirii la mare"
+    ],
+    "a": 2,
+    "e": "După războiul cu Suedia, Rusia a câștigat acces larg la Baltica.",
+    "g": {
+     "3": "Rusia câștiga ieșire la mare, nu o pierdea."
+    }
+   },
+   {
+    "id": "h6k-6",
+    "at": "final",
+    "sec": "modernizare",
+    "t": "num",
+    "q": "Petru I s-a născut în 1672 și a murit în 1725. Câți ani au trecut între cele două date?",
+    "a": 53,
+    "e": "1725 − 1672 = 53 de ani.",
+    "g": {
+     "54": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3397": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h6k-7",
+    "at": "final",
+    "sec": "modernizare",
+    "t": "tf",
+    "q": "Petru a desființat funcția de patriarh și a încredințat conducerea Bisericii unui sinod.",
+    "a": true,
+    "e": "Sinodul era controlat în bună parte de țar."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-petru-cel-mare",
+    "t": "scris",
+    "q": "<p>Cum se numește orașul întemeiat de Petru cel Mare în 1703, pe malul Nevei, ca nouă capitală?</p>",
+    "a": "Sankt Petersburg / Sankt-Petersburg / Petersburg",
+    "tip": "text",
+    "e": "<strong>Sankt Petersburg</strong>, pe malul Nevei, la Marea Baltică.",
+    "titlu": "capitala",
+    "ind": "Numele lui vine de la un apostol.",
+    "sec": "petersburg"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "recapitulare-u2-6": {
+  "title": "Recapitulare: Geneza spiritului modern",
+  "subject": "Istorie",
+  "url": "istorie-6/recapitulare-u2-6.html",
+  "q": [
+   {
+    "id": "h6z-m1",
+    "at": "axa",
+    "sec": "axa",
+    "t": "mcq",
+    "q": "În ce an a publicat Luther „Cele 95 de teze”?",
+    "o": [
+     "1417",
+     "1517",
+     "1617"
+    ],
+    "a": 1,
+    "e": "În 1517; au început Reforma.",
+    "g": {
+     "0": "1417 e anterior Renașterii târzii.",
+     "2": "1617 e prea târziu."
+    }
+   },
+   {
+    "id": "h6z-m2",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Torricelli a inventat barometrul cu mercur.",
+    "a": true,
+    "e": "Instrumentul măsoară presiunea atmosferică."
+   },
+   {
+    "id": "h6z-m3",
+    "at": "puterea",
+    "sec": "puterea",
+    "t": "mcq",
+    "q": "Care instituție avea caracter legislativ în monarhiile absolute?",
+    "o": [
+     "Consiliul regal",
+     "Cancelaria regală",
+     "Adunarea stărilor"
+    ],
+    "a": 2,
+    "e": "Adunarea stărilor: Stări Generale, Parlament, Cortesuri.",
+    "g": {
+     "0": "Consiliul regal era doar consultativ.",
+     "1": "Cancelaria emitea documente."
+    }
+   },
+   {
+    "id": "h6z-1",
+    "at": "final",
+    "sec": "axa",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1517",
+      "Cele 95 de teze"
+     ],
+     [
+      "1534",
+      "Actul de supremație"
+     ],
+     [
+      "1588",
+      "înfrângerea Armadei"
+     ],
+     [
+      "1703",
+      "întemeierea Sankt Petersburgului"
+     ]
+    ],
+    "e": "Patru date importante ale unității."
+   },
+   {
+    "id": "h6z-2",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește personalitatea cu opera sau realizarea.",
+    "pairs": [
+     [
+      "Leonardo da Vinci",
+      "Cina cea de Taină"
+     ],
+     [
+      "Michelangelo",
+      "tavanul Capelei Sixtine"
+     ],
+     [
+      "Machiavelli",
+      "Principele"
+     ],
+     [
+      "Galileo Galilei",
+      "Mesagerul înstelat"
+     ]
+    ],
+    "e": "Fiecare personalitate e legată de o operă."
+   },
+   {
+    "id": "h6z-3",
+    "at": "final",
+    "sec": "puterea",
+    "t": "mcq",
+    "q": "Care două elemente ale unui text pe tema Contrareformei sunt corecte?",
+    "o": [
+     "Conciliul de la Trento și Indexul cărților interzise",
+     "Actul de supremație al lui Henric și Biserica Anglicană",
+     "Cele 95 de teze ale lui Luther și mântuirea prin credință",
+     "tiparul inventat de Gutenberg și primele cărți tipărite"
+    ],
+    "a": 0,
+    "e": "Trento și Indexul sunt ale Contrareformei. Celelalte sunt ale Reformei sau ale Renașterii.",
+    "g": {
+     "1": "Actul de supremație aparține Reformei din Anglia.",
+     "2": "Tezele lui Luther sunt începutul Reformei."
+    }
+   },
+   {
+    "id": "h6z-4",
+    "at": "final",
+    "sec": "puterea",
+    "t": "fill",
+    "q": "În Franța, Adunarea stărilor se numea ___, iar în Anglia ___.",
+    "a": [
+     "Stări Generale",
+     "Parlament"
+    ],
+    "o": [
+     "Stări Generale",
+     "Parlament",
+     "Cortesuri",
+     "Senat"
+    ],
+    "e": "Stări Generale în Franța, Parlament în Anglia, Cortesuri în Peninsula Iberică."
+   },
+   {
+    "id": "h6z-5",
+    "at": "final",
+    "sec": "puterea",
+    "t": "tf",
+    "q": "Ludovic al XIV-lea a adus Curtea regală la Versailles.",
+    "a": true,
+    "e": "Palatul a devenit simbolul monarhiei absolute franceze."
+   },
+   {
+    "id": "h6z-6",
+    "at": "final",
+    "sec": "axa",
+    "t": "num",
+    "q": "Între Cele 95 de teze (1517) și înfrângerea Armadei (1588), câți ani au trecut?",
+    "a": 71,
+    "e": "1588 − 1517 = 71 de ani.",
+    "g": {
+     "72": "Ai numărat și anul de început. Scazi anii, fără +1.",
+     "3105": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h6z-7",
+    "at": "final",
+    "sec": "puterea",
+    "t": "mcq",
+    "q": "Cine a condus Imperiul Otoman la apogeu și a fost numit Kanuni?",
+    "o": [
+     "Petru I cel Mare al Rusiei",
+     "Soliman Magnificul",
+     "Filip al II-lea al Spaniei",
+     "Mehmed al II-lea, cuceritorul Constantinopolului"
+    ],
+    "a": 1,
+    "e": "Soliman, „Legiuitorul”. Petru I a condus Rusia, iar Filip al II-lea Spania.",
+    "g": {
+     "3": "Mehmed al II-lea a cucerit Constantinopolul (1453), cu mult înainte."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-recapitulare-u2-6",
+    "t": "scris",
+    "q": "<p>Cum se numește mișcarea Bisericii Catolice îndreptată împotriva Reformei?</p>",
+    "a": "Contrareforma / Contrareformă / contrareforma",
+    "tip": "text",
+    "e": "<strong>Contrareforma</strong>: Conciliul de la Trento, iezuiții, Indexul, Inchiziția.",
+    "titlu": "reacția Bisericii",
+    "ind": "Cuvântul începe cu „contra-”.",
+    "sec": "axa"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "reforma-contrareforma": {
+  "title": "Reforma. Contrareforma",
+  "subject": "Istorie",
+  "url": "istorie-6/reforma-contrareforma.html",
+  "q": [
+   {
+    "id": "h6f-m1",
+    "at": "cauze",
+    "sec": "cauze",
+    "t": "mcq",
+    "q": "Ce este o indulgență?",
+    "o": [
+     "un document de iertare a păcatelor, vândut pe bani",
+     "un impozit pe pământ plătit regelui",
+     "o rugăciune cântată la slujbă"
+    ],
+    "a": 0,
+    "e": "Indulgența era vândută de Biserică, iar Luther s-a ridicat împotriva ei.",
+    "g": {
+     "1": "Impozitele sunt altceva; indulgența era o scrisoare de iertare."
+    }
+   },
+   {
+    "id": "h6f-m2",
+    "at": "reformatori",
+    "sec": "reformatori",
+    "t": "tf",
+    "q": "Jean Calvin a susținut predestinarea.",
+    "a": true,
+    "e": "După Calvin, Dumnezeu hotărăște dinainte destinul omului."
+   },
+   {
+    "id": "h6f-m3",
+    "at": "raspandire",
+    "sec": "raspandire",
+    "t": "mcq",
+    "q": "Cum se numeau calviniștii din Franța?",
+    "o": [
+     "anglicani",
+     "iezuiți",
+     "hughenoți"
+    ],
+    "a": 2,
+    "e": "Hughenoții erau calviniști. Anglicanii sunt în Anglia, iezuiții în Biserica Catolică.",
+    "g": {
+     "0": "Anglicanii sunt din Biserica Angliei, creată de Henric al VIII-lea.",
+     "1": "Iezuiții sunt un ordin catolic."
+    }
+   },
+   {
+    "id": "h6f-m4",
+    "at": "contrareforma",
+    "sec": "contrareforma",
+    "t": "mcq",
+    "q": "Unde s-au întrunit clericii catolici între 1545 și 1563?",
+    "o": [
+     "la Wittenberg",
+     "la Trento",
+     "la Versailles"
+    ],
+    "a": 1,
+    "e": "Conciliul de la Trento a redefinit dogma catolică.",
+    "g": {
+     "0": "Wittenberg e orașul lui Luther."
+    }
+   },
+   {
+    "id": "h6f-1",
+    "at": "final",
+    "sec": "cauze",
+    "t": "mcq",
+    "q": "Care dintre aceste motive NU a dus la Reformă?",
+    "o": [
+     "luxul papilor și al preoților",
+     "vânzarea indulgențelor",
+     "taxele mari plătite Bisericii",
+     "inventarea telescopului"
+    ],
+    "a": 3,
+    "e": "Telescopul nu are legătură cu Reforma. Celelalte au supărat credincioșii.",
+    "g": {
+     "0": "Luxul a supărat credincioșii; se cere ce NU a dus la Reformă."
+    }
+   },
+   {
+    "id": "h6f-2",
+    "at": "final",
+    "sec": "cauze",
+    "t": "fill",
+    "q": "În 1517, Martin ___ a publicat „Cele ___ de teze” împotriva indulgențelor.",
+    "a": [
+     "Luther",
+     "95"
+    ],
+    "o": [
+     "Luther",
+     "Calvin",
+     "95",
+     "100"
+    ],
+    "e": "Martin Luther, 95 de teze."
+   },
+   {
+    "id": "h6f-3",
+    "at": "final",
+    "sec": "reformatori",
+    "t": "match",
+    "q": "Potrivește personalitatea sau evenimentul cu descrierea.",
+    "pairs": [
+     [
+      "Martin Luther",
+      "mântuirea prin credință"
+     ],
+     [
+      "Jean Calvin",
+      "predestinarea divină"
+     ],
+     [
+      "Henric al VIII-lea",
+      "Actul de supremație, 1534"
+     ],
+     [
+      "Conciliul de la Trento",
+      "reorganizarea Bisericii Catolice"
+     ]
+    ],
+    "e": "Fiecare e legat de Reformă sau de Contrareformă."
+   },
+   {
+    "id": "h6f-4",
+    "at": "final",
+    "sec": "raspandire",
+    "t": "tf",
+    "q": "Noaptea Sfântului Bartolomeu a avut loc în 1572.",
+    "a": true,
+    "e": "În 23–24 august 1572, mii de hughenoți au fost masacrați."
+   },
+   {
+    "id": "h6f-5",
+    "at": "final",
+    "sec": "contrareforma",
+    "t": "tf",
+    "q": "Indexul cărților interzise a fost creat de reformatorii protestanți.",
+    "a": false,
+    "e": "Fals: l-a creat Biserica Catolică, în Contrareformă.",
+    "g": "Indexul nu e al reformatorilor; e un instrument al Bisericii Catolice."
+   },
+   {
+    "id": "h6f-6",
+    "at": "final",
+    "sec": "contrareforma",
+    "t": "num",
+    "q": "Cele 95 de teze au apărut în 1517, iar Conciliul de la Trento a început în 1545. Câți ani sunt între ele?",
+    "a": 28,
+    "e": "1545 − 1517 = 28 de ani.",
+    "g": {
+     "29": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3062": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h6f-7",
+    "at": "final",
+    "sec": "contrareforma",
+    "t": "mcq",
+    "q": "Care dintre aceste ordine călugărești a apărut în Contrareformă?",
+    "o": [
+     "Ordinul Iezuiților",
+     "Ordinul Luteran al Reformei",
+     "Ordinul Calvinist din Geneva",
+     "Ordinul Anglican din Anglia"
+    ],
+    "a": 0,
+    "e": "Iezuiții au înființat școli și colegii, inclusiv la Cluj, în 1581.",
+    "g": {
+     "1": "Luteranii nu sunt un ordin călugăresc.",
+     "2": "Calviniștii sunt o biserică protestantă, nu un ordin catolic."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-reforma-contrareforma",
+    "t": "scris",
+    "q": "<p>În ce an și-a publicat Martin Luther „Cele 95 de teze”?</p>",
+    "a": "1517",
+    "tip": "num",
+    "e": "<strong>1517</strong>. Atunci a început Reforma.",
+    "titlu": "anul tezelor",
+    "ind": "A fost la începutul secolului al XVI-lea, la zece ani după 1507.",
+    "sec": "reformatori"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "renasterea": {
+  "title": "Renașterea: geneza spiritului modern, umanismul",
+  "subject": "Istorie",
+  "url": "istorie-6/renasterea.html",
+  "q": [
+   {
+    "id": "h6a-m1",
+    "at": "florenta",
+    "sec": "florenta",
+    "t": "tf",
+    "q": "Renașterea a apărut în orașul italian Florența.",
+    "a": true,
+    "e": "Florența, cu bancheri bogați ca familia Medici, a fost principalul centru al artei renascentiste."
+   },
+   {
+    "id": "h6a-m2",
+    "at": "antichitate",
+    "sec": "antichitate",
+    "t": "mcq",
+    "q": "Cine a proiectat domul catedralei din Florența?",
+    "o": [
+     "Donatello, autorul statuii Sf. Gheorghe",
+     "Filippo Brunelleschi",
+     "Rafael, pictorul Școlii din Atena"
+    ],
+    "a": 1,
+    "e": "Brunelleschi a folosit formele clasice și perspectiva. Donatello a fost sculptor, iar Rafael pictor.",
+    "g": {
+     "0": "Donatello a sculptat statui, nu a proiectat domul.",
+     "2": "Rafael a pictat „Școala din Atena”."
+    }
+   },
+   {
+    "id": "h6a-m3",
+    "at": "umanism",
+    "sec": "umanism",
+    "t": "mcq",
+    "q": "Umanismul pune în centrul preocupărilor:",
+    "o": [
+     "Biserica și ierarhia ei medievală",
+     "regele și puterea lui asupra nobililor",
+     "omul și puterea lui de a crea"
+    ],
+    "a": 2,
+    "e": "Umanismul redescoperă omul și potențialul lui creator, prin educație și cultură."
+   },
+   {
+    "id": "h6a-m4",
+    "at": "stiinta",
+    "sec": "stiinta",
+    "t": "mcq",
+    "q": "Cine a inventat tiparul cu litere mobile?",
+    "o": [
+     "Johannes Gutenberg",
+     "Nicolaus Copernic",
+     "William Harvey",
+     "Evangelista Torricelli"
+    ],
+    "a": 0,
+    "e": "Gutenberg, în Germania. Copernic a fost astronom, Harvey medic, Torricelli fizician.",
+    "g": {
+     "1": "Copernic a studiat cerul, nu a inventat tiparul."
+    }
+   },
+   {
+    "id": "h6a-1",
+    "at": "final",
+    "sec": "florenta",
+    "t": "tf",
+    "q": "Familia Medici din Florența a fost mecena pentru artiști.",
+    "a": true,
+    "e": "A cheltuit sume mari ca să-și slăvească orașul și numele, comandând opere artiștilor."
+   },
+   {
+    "id": "h6a-2",
+    "at": "final",
+    "sec": "florenta",
+    "t": "mcq",
+    "q": "Termenul „Renaștere” vine din faptul că oamenii:",
+    "o": [
+     "au renunțat la citit și scris pentru meserii",
+     "au găsit un continent nou peste ocean",
+     "au redescoperit valorile Greciei și Romei antice",
+     "au schimbat religia întregului stat"
+    ],
+    "a": 2,
+    "e": "Ei redescopereau civilizațiile Greciei și Romei și se simțeau „renăscuți” în contact cu operele lor.",
+    "g": {
+     "1": "Continentul nou ține de marile descoperiri geografice, dintr-o altă lecție.",
+     "3": "Schimbarea religiei vine cu Reforma, mai târziu în unitate."
+    }
+   },
+   {
+    "id": "h6a-3",
+    "at": "final",
+    "sec": "stiinta",
+    "t": "match",
+    "q": "Potrivește personalitatea cu ce a făcut.",
+    "pairs": [
+     [
+      "William Harvey",
+      "a studiat circulația sângelui"
+     ],
+     [
+      "Evangelista Torricelli",
+      "a inventat barometrul cu mercur"
+     ],
+     [
+      "Nicolaus Copernic",
+      "a așezat Soarele în centru"
+     ],
+     [
+      "Francesco Petrarca",
+      "a scris „Despre bărbați iluștri”"
+     ]
+    ],
+    "e": "Harvey: medicină; Torricelli: presiunea atmosferică; Copernic: astronomie; Petrarca: literatură umanistă."
+   },
+   {
+    "id": "h6a-4",
+    "at": "final",
+    "sec": "florenta",
+    "t": "fill",
+    "q": "Renașterea a apărut în ___, iar protecția dată artiștilor de oamenii bogați se numește ___.",
+    "a": [
+     "Florența",
+     "mecenat"
+    ],
+    "o": [
+     "Florența",
+     "Paris",
+     "mecenat",
+     "perspectivă"
+    ],
+    "e": "Florența, în Italia; mecenat, după Mecena, protectorul învățaților din Roma antică."
+   },
+   {
+    "id": "h6a-5",
+    "at": "final",
+    "sec": "umanism",
+    "t": "tf",
+    "q": "Umanismul a apărut în Franța.",
+    "a": false,
+    "e": "Fals: umanismul a apărut în Florența, Italia, odată cu Renașterea.",
+    "g": "Franța a avut mai târziu mari umaniști, dar începutul e în Italia."
+   },
+   {
+    "id": "h6a-6",
+    "at": "final",
+    "sec": "stiinta",
+    "t": "mcq",
+    "q": "Barometrul cu mercur, cu care se măsoară presiunea atmosferică, a fost inventat de:",
+    "o": [
+     "Evangelista Torricelli",
+     "Galileo Galilei, cu telescopul său",
+     "Filippo Brunelleschi, arhitectul"
+    ],
+    "a": 0,
+    "e": "Torricelli a inventat barometrul cu mercur. Galilei a folosit telescopul, iar Brunelleschi a fost arhitect.",
+    "g": {
+     "1": "Galilei e cunoscut pentru telescop și mișcarea corpurilor.",
+     "2": "Brunelleschi a fost arhitect (domul din Florența)."
+    }
+   },
+   {
+    "id": "h6a-7",
+    "at": "final",
+    "sec": "umanism",
+    "t": "mcq",
+    "q": "Care dintre aceste opere e scrisă de Thomas Morus?",
+    "o": [
+     "Utopia",
+     "Elogiul Nebuniei",
+     "Decameronul",
+     "Divina Comedie"
+    ],
+    "a": 0,
+    "e": "„Utopia” descrie un stat ideal. „Elogiul Nebuniei” e a lui Erasmus, „Decameronul” al lui Boccaccio, „Divina Comedie” a lui Dante.",
+    "g": {
+     "1": "„Elogiul Nebuniei” e a lui Erasmus din Rotterdam."
+    }
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-renasterea",
+    "t": "scris",
+    "q": "<p>Cum îl cheamă pe germanul care a inventat tiparul cu litere mobile? Scrie numele de familie.</p>",
+    "a": "Gutenberg",
+    "tip": "text",
+    "e": "<strong>Gutenberg</strong>. Tiparul a ajutat ideile Renașterii să circule repede.",
+    "titlu": "inventatorul tiparului",
+    "ind": "Prima carte tipărită în Europa a fost Biblia lui ...",
+    "sec": "stiinta"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "shakespeare": {
+  "title": "Studiu de caz: William Shakespeare",
+  "subject": "Istorie",
+  "url": "istorie-6/shakespeare.html",
+  "q": [
+   {
+    "id": "h6e-m1",
+    "at": "viata",
+    "sec": "viata",
+    "t": "mcq",
+    "q": "În ce țară a trăit William Shakespeare?",
+    "o": [
+     "în Anglia",
+     "în Franța",
+     "în Italia"
+    ],
+    "a": 0,
+    "e": "Shakespeare a fost englez; a lucrat la Londra.",
+    "g": {
+     "2": "Italia l-a inspirat (a așezat acolo 11 piese), dar a trăit în Anglia."
+    }
+   },
+   {
+    "id": "h6e-m2",
+    "at": "opera",
+    "sec": "opera",
+    "t": "tf",
+    "q": "„Romeo și Julieta” este o tragedie.",
+    "a": true,
+    "e": "Iubirea celor doi tineri se sfârșește cu moartea lor."
+   },
+   {
+    "id": "h6e-m3",
+    "at": "sonete",
+    "sec": "sonete",
+    "t": "mcq",
+    "q": "Câte versuri are un sonet?",
+    "o": [
+     "8",
+     "14",
+     "20",
+     "154"
+    ],
+    "a": 1,
+    "e": "14 versuri. Shakespeare a scris 154 de sonete.",
+    "g": {
+     "3": "154 e numărul sonetelor lui Shakespeare, nu al versurilor dintr-unul."
+    }
+   },
+   {
+    "id": "h6e-1",
+    "at": "final",
+    "sec": "viata",
+    "t": "mcq",
+    "q": "În ce teatru londonez erau jucate piesele lui Shakespeare?",
+    "o": [
+     "Globe",
+     "Scala",
+     "Operă",
+     "Colosseum"
+    ],
+    "a": 0,
+    "e": "Teatrul Globe din Londra a fost casa pieselor lui.",
+    "g": {
+     "1": "Scala e din Milano.",
+     "3": "Colosseumul e din Roma antică."
+    }
+   },
+   {
+    "id": "h6e-2",
+    "at": "final",
+    "sec": "viata",
+    "t": "tf",
+    "q": "Piesele lui Shakespeare au fost urmărite și de regina Elisabeta I.",
+    "a": true,
+    "e": "Ea și succesorul ei, regele Iacob I, i-au văzut piesele la Curtea regală."
+   },
+   {
+    "id": "h6e-3",
+    "at": "final",
+    "sec": "opera",
+    "t": "match",
+    "q": "Potrivește piesa cu tipul ei.",
+    "pairs": [
+     [
+      "Visul unei nopți de vară",
+      "comedie"
+     ],
+     [
+      "Hamlet",
+      "tragedie"
+     ],
+     [
+      "Richard al III-lea",
+      "piesă istorică"
+     ]
+    ],
+    "e": "Comedie, tragedie, piesă istorică: cele trei categorii."
+   },
+   {
+    "id": "h6e-4",
+    "at": "final",
+    "sec": "opera",
+    "t": "mcq",
+    "q": "Care temă apare în „Romeo și Julieta”?",
+    "o": [
+     "descoperirea Americii",
+     "iubirea dintre doi tineri",
+     "războiul de 100 de ani"
+    ],
+    "a": 1,
+    "e": "Iubirea dintre doi tineri din familii dușmane e tema centrală.",
+    "g": {
+     "0": "Descoperirea Americii e o temă de istorie, nu a piesei.",
+     "2": "Războiul de 100 de ani e alt subiect, istoric."
+    }
+   },
+   {
+    "id": "h6e-5",
+    "at": "final",
+    "sec": "sonete",
+    "t": "num",
+    "q": "Shakespeare a scris 154 de sonete, fiecare cu 14 versuri. Câte versuri sunt în total în cele 154 de sonete?",
+    "a": 2156,
+    "e": "154 × 14 = 2 156 de versuri.",
+    "g": {
+     "168": "Ai adunat 154 + 14. Aici înmulțești: 14 versuri în fiecare dintre cele 154 de sonete.",
+     "140": "Ai împărțit. Pentru total se înmulțește numărul de sonete cu versurile dintr-unul."
+    }
+   },
+   {
+    "id": "h6e-6",
+    "at": "final",
+    "sec": "sonete",
+    "t": "fill",
+    "q": "Shakespeare a scris ___ de sonete, poezii cu formă fixă de ___ versuri.",
+    "a": [
+     "154",
+     "14"
+    ],
+    "o": [
+     "154",
+     "14",
+     "12",
+     "200"
+    ],
+    "e": "154 de sonete a câte 14 versuri."
+   },
+   {
+    "id": "h6e-7",
+    "at": "final",
+    "sec": "viata",
+    "t": "tf",
+    "q": "Shakespeare a ignorat Italia, nu a așezat acolo nicio piesă.",
+    "a": false,
+    "e": "Fals: a așezat în Italia cel puțin 11 piese, printre care „Romeo și Julieta” și „Neguțătorul din Veneția”.",
+    "g": "Gândește-te unde se petrece „Romeo și Julieta”."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-shakespeare",
+    "t": "scris",
+    "q": "<p>Cum se numea teatrul din Londra în care se jucau piesele lui Shakespeare?</p>",
+    "a": "Globe / teatrul Globe / Globe Theatre",
+    "tip": "text",
+    "e": "<strong>Globe</strong>. Azi există o copie modernă a lui, la Londra.",
+    "titlu": "teatrul",
+    "ind": "Numele lui înseamnă „glob” și amintește de întreaga lume.",
+    "sec": "sonete"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
+ "soliman": {
+  "title": "Studiu de caz: Soliman Magnificul",
+  "subject": "Istorie",
+  "url": "istorie-6/soliman.html",
+  "q": [
+   {
+    "id": "h6i-m1",
+    "at": "apogeu",
+    "sec": "apogeu",
+    "t": "mcq",
+    "q": "Soliman Magnificul a condus:",
+    "o": [
+     "Imperiul Otoman",
+     "Regatul Franței",
+     "Imperiul Rus"
+    ],
+    "a": 0,
+    "e": "A fost sultanul Imperiului Otoman, la apogeul lui."
+   },
+   {
+    "id": "h6i-m2",
+    "at": "apogeu",
+    "sec": "apogeu",
+    "t": "tf",
+    "q": "La Mohács (1526) otomanii au învins armata Ungariei.",
+    "a": true,
+    "e": "Lupta a durat circa două ore, iar Ungaria centrală a ajuns sub otomani."
+   },
+   {
+    "id": "h6i-m3",
+    "at": "intern",
+    "sec": "intern",
+    "t": "mcq",
+    "q": "Ce înseamnă „Kanuni”, numele dat lui Soliman de turci?",
+    "o": [
+     "Magnificul",
+     "Legiuitorul",
+     "Constructorul"
+    ],
+    "a": 1,
+    "e": "Legiuitorul: a pus la punct un cod de legi.",
+    "g": {
+     "0": "Magnificul e numele dat de europeni.",
+     "2": "Soliman nu e numit așa, deși a construit mult."
+    }
+   },
+   {
+    "id": "h6i-1",
+    "at": "final",
+    "sec": "apogeu",
+    "t": "mcq",
+    "q": "Pe ce continente avea teritorii Imperiul Otoman sub Soliman?",
+    "o": [
+     "doar în Europa, în jurul Dunării",
+     "Europa, Asia și nordul Africii",
+     "America de Sud și Australia",
+     "doar în Asia Mică, în Anatolia"
+    ],
+    "a": 1,
+    "e": "Europa, Asia și nordul Africii.",
+    "g": {
+     "0": "Imperiul se întindea și în alte continente.",
+     "2": "America și Australia nu aveau legături cu otomanii."
+    }
+   },
+   {
+    "id": "h6i-2",
+    "at": "final",
+    "sec": "apogeu",
+    "t": "match",
+    "q": "Potrivește anul cu evenimentul.",
+    "pairs": [
+     [
+      "1521",
+      "cucerirea Belgradului"
+     ],
+     [
+      "1522",
+      "cucerirea insulei Rodos"
+     ],
+     [
+      "1526",
+      "bătălia de la Mohács"
+     ]
+    ],
+    "e": "Cele trei cuceriri mari ale lui Soliman din prima parte a domniei."
+   },
+   {
+    "id": "h6i-3",
+    "at": "final",
+    "sec": "intern",
+    "t": "tf",
+    "q": "Mimar Sinan a fost arhitectul lui Soliman.",
+    "a": true,
+    "e": "A proiectat moschei, palate și clădiri la Istanbul."
+   },
+   {
+    "id": "h6i-4",
+    "at": "final",
+    "sec": "intern",
+    "t": "fill",
+    "q": "Moscheea lui Soliman din Istanbul se numește ___ și a fost proiectată de arhitectul ___.",
+    "a": [
+     "Süleymaniye",
+     "Sinan"
+    ],
+    "o": [
+     "Süleymaniye",
+     "Sinan",
+     "Mohács",
+     "Brunelleschi"
+    ],
+    "e": "Süleymaniye, de Mimar Sinan."
+   },
+   {
+    "id": "h6i-5",
+    "at": "final",
+    "sec": "apogeu",
+    "t": "num",
+    "q": "Soliman a domnit din 1520 până în 1566. Câți ani a domnit?",
+    "a": 46,
+    "e": "1566 − 1520 = 46 de ani.",
+    "g": {
+     "47": "Ai numărat și anul de pornire. Scazi anii, fără +1.",
+     "3086": "Ai adunat anii în loc să scazi."
+    }
+   },
+   {
+    "id": "h6i-6",
+    "at": "final",
+    "sec": "intern",
+    "t": "mcq",
+    "q": "Care dintre acestea nu a făcut Soliman în politica internă?",
+    "o": [
+     "a stabilit un cod de legi",
+     "a încurajat cultura",
+     "a distrus toate moscheile",
+     "a modernizat instituțiile"
+    ],
+    "a": 2,
+    "e": "A construit moschei, nu le-a distrus. Celelalte sunt realizări ale lui.",
+    "g": {
+     "0": "Codul de legi e realizarea lui cea mai cunoscută. Se cere ce NU a făcut."
+    }
+   },
+   {
+    "id": "h6i-7",
+    "at": "final",
+    "sec": "apogeu",
+    "t": "tf",
+    "q": "Soliman se considera un monarh absolut, „sultanul sultanilor”.",
+    "a": true,
+    "e": "Titlul arată că se vedea stăpân peste toate."
+   }
+  ],
+  "r": [
+   {
+    "id": "rt-soliman",
+    "t": "scris",
+    "q": "<p>Cum îl chema pe arhitectul care a construit moscheile lui Soliman, între care Süleymaniye? Scrie numele de familie sau „Mimar Sinan”.</p>",
+    "a": "Sinan / Mimar Sinan",
+    "tip": "text",
+    "e": "<strong>Mimar Sinan</strong>. A proiectat și moscheea Haseki Hürrem, pentru soția sultanului, Roxelana.",
+    "titlu": "arhitectul",
+    "ind": "Lui i se spunea Mimar, adică „arhitect”.",
+    "sec": "intern"
+   }
+  ],
+  "unit": "istorie-6-u2"
+ },
  "al-doilea-razboi": {
   "title": "Al Doilea Război Mondial: alianțe militare și fronturile de luptă (1939–1945). România și Al Doilea Război Mondial. Conferința de Pace",
   "subject": "Istorie",
@@ -147392,4 +149573,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Geografie 7, unitatea 6: Test final, recapitulare pe tot anul", "url": "geografie-7/teste-u6.html", "n": 10}, {"title": "Istorie 6, unitatea 2: Geneza spiritului modern", "url": "istorie-6/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 4, unitatea 6: Organizarea și reprezentarea datelor. Probleme", "url": "matematica-4/teste-u6.html", "n": 10}, {"title": "Matematică 4, unitatea 7: Ordinea efectuării operațiilor și folosirea parantezelor", "url": "matematica-4/teste-u7.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

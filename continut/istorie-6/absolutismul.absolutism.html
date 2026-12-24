@@ -1,0 +1,32 @@
+<style>#lab-absolutism .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-absolutism .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-absolutism .chip span{font-size:14px;color:var(--mute)}#lab-absolutism.joc .hj{visibility:hidden}#lab-absolutism .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-absolutism .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-absolutism">
+<h3>Laborator: cine și ce în monarhia absolută</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe despre absolutism"><button type="button" class="chip" data-k="cons"><b>Consiliul regal</b><span class="hj">consultativ</span></button><button type="button" class="chip" data-k="adun"><b>Adunarea stărilor</b><span class="hj">legislativă</span></button><button type="button" class="chip" data-k="canc"><b>Cancelaria regală</b><span class="hj">documente</span></button><button type="button" class="chip" data-k="elis"><b>Elisabeta I</b><span class="hj">Anglia</span></button><button type="button" class="chip" data-k="filip"><b>Filip al II-lea</b><span class="hj">Spania</span></button><button type="button" class="chip" data-k="lud"><b>Ludovic al XIV-lea</b><span class="hj">Franța</span></button><button type="button" class="chip" data-k="petru"><b>Petru I cel Mare</b><span class="hj">Rusia</span></button><button type="button" class="chip" data-k="armada"><b>Armada</b><span class="hj">1588</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție de instituții și monarhi.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-absolutism'), out = lab.querySelector('.out'), INFO = {"cons": ["Consiliul regal", "Instituție cu caracter consultativ; colaboratorii apropiați ai monarhului."], "adun": ["Adunarea stărilor", "Instituție legislativă: Stări Generale, Parlament, Cortesuri."], "canc": ["Cancelaria regală", "Emitea documentele oficiale."], "elis": ["Elisabeta I (1558–1603)", "Regina Angliei."], "filip": ["Filip al II-lea (1556–1598)", "Regele Spaniei; a trimis Armada în 1588."], "lud": ["Ludovic al XIV-lea (1643–1715)", "Regele Franței: „Statul sunt eu!”."], "petru": ["Petru I cel Mare (1672–1725)", "Țarul Rusiei."], "armada": ["Armada (1588)", "Flota trimisă de Filip al II-lea contra Angliei; învinsă."]}, Q0 = [{"p": "Atinge instituția <b>legislativă</b>.", "k": ["adun"], "e": "Adunarea stărilor."}, {"p": "Atinge instituția cu rol <b>consultativ</b>.", "k": ["cons"], "e": "Consiliul regal."}, {"p": "Atinge <b>monarhul</b> care a condus Franța.", "k": ["lud"], "e": "Ludovic al XIV-lea."}, {"p": "Atinge <b>cei doi monarhi</b> din conflictul din 1588: cel care a trimis Armada și regina Angliei.", "k": ["filip", "elis"], "e": "Filip al II-lea (Spania) a trimis Armada împotriva Angliei, condusă de Elisabeta I."}, {"p": "Atinge cine a emis <b>documentele oficiale</b> ale regelui.", "k": ["canc"], "e": "Cancelaria regală."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>

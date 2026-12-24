@@ -1,0 +1,32 @@
+<style>#lab-otoman .chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:10px 0}#lab-otoman .chip{min-height:56px;padding:8px 10px;border:2px solid var(--line);border-radius:10px;background:var(--bg);color:inherit;font:inherit;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:2px}#lab-otoman .chip span{font-size:14px;color:var(--mute)}#lab-otoman.joc .hj{visibility:hidden}#lab-otoman .chip.sel{border-color:#ffd166;box-shadow:0 0 0 2px #ffd166}#lab-otoman .chip.ok{border-color:var(--good);box-shadow:0 0 0 2px var(--good)}</style>
+<div class="lab" id="lab-otoman">
+<h3>Laborator: Soliman și imperiul lui</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare: găsește</button></div>
+<div class="chips" role="group" aria-label="Cartonașe despre Soliman"><button type="button" class="chip" data-k="bel"><b>Belgrad</b><span class="hj">1521</span></button><button type="button" class="chip" data-k="rod"><b>Rodos</b><span class="hj">1522</span></button><button type="button" class="chip" data-k="moh"><b>Mohács</b><span class="hj">1526</span></button><button type="button" class="chip" data-k="kan"><b>Kanuni</b><span class="hj">Legiuitorul</span></button><button type="button" class="chip" data-k="sin"><b>Mimar Sinan</b><span class="hj">arhitect</span></button><button type="button" class="chip" data-k="sul"><b>Süleymaniye</b><span class="hj">moschee</span></button><button type="button" class="chip" data-k="rox"><b>Roxelana</b><span class="hj">soția</span></button><button type="button" class="chip" data-k="ist"><b>Istanbul</b><span class="hj">capitala</span></button></div>
+<div class="out" aria-live="polite">Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.</div>
+<p style="font-size:14px;color:var(--mute);margin:8px 0 0">Selecție din domnia lui Soliman.</p>
+</div>
+<script>
+{
+const lab = document.getElementById('lab-otoman'), out = lab.querySelector('.out'), INFO = {"bel": ["Belgrad, 1521", "Primul mare succes al lui Soliman: a cucerit Belgradul."], "rod": ["Insula Rodos, 1522", "Cucerită de la Cavalerii Sfântului Ioan."], "moh": ["Mohács, 29 august 1526", "Bătălie câștigată de otomani în circa două ore: Ungaria e învinsă."], "kan": ["Kanuni", "Numele dat de turci lui Soliman: Legiuitorul, pentru codul de legi."], "sin": ["Mimar Sinan", "Arhitectul lui Soliman: moschei, palate, poduri."], "sul": ["Moscheea Süleymaniye", "Complex cu moschee, școli, spital, cantină, băi publice, ridicat la Istanbul."], "rox": ["Roxelana", "Soția lui Soliman; Sinan a construit pentru ea moscheea Haseki Hürrem."], "ist": ["Istanbul", "Capitala imperiului, înfrumusețată sub Soliman."]}, Q0 = [{"p": "Atinge <b>cele trei locuri</b> cucerite de Soliman (două cetăți și o insulă).", "k": ["bel", "rod", "moh"], "e": "Belgrad (1521), Rodos (1522) și Mohács (1526, o bătălie)."}, {"p": "Atinge numele dat lui Soliman de turci, care înseamnă <b>Legiuitorul</b>.", "k": ["kan"], "e": "Kanuni."}, {"p": "Atinge <b>arhitectul</b> lui Soliman.", "k": ["sin"], "e": "Mimar Sinan."}, {"p": "Atinge <b>moscheea</b> care a dominat orașul vechi de pe a treia colină.", "k": ["sul"], "e": "Süleymaniye."}, {"p": "Atinge <b>bătălia</b> câștigată în 1526 împotriva Ungariei.", "k": ["moh"], "e": "Mohács."}], START = "Atinge un cartonaș ca să afli despre el. În provocare, detaliile se ascund.";
+let mode = 'ex', Q = [], r = 0, score = 0, first = true, got = new Set();
+const chips = [...lab.querySelectorAll('.chip')];
+const clear = () => chips.forEach(z => z.classList.remove('ok', 'sel'));
+const mark = (k, c) => chips.forEach(z => { if (z.dataset.k === k) z.classList.add(c); });
+const ask = () => { clear(); got = new Set(); first = true;
+  if (r >= Q.length) { out.innerHTML = `<b>Gata: ${score} din ${Q.length} din prima încercare.</b> Apasă „Explorează” ca să vezi din nou totul.`; return; }
+  out.innerHTML = `<b>Întrebarea ${r + 1} din ${Q.length}:</b> ${Q[r].p}`; };
+const tap = z => { const k = z.dataset.k;
+  if (mode === 'ex') { clear(); mark(k, 'sel'); out.innerHTML = `<b>${INFO[k][0]}</b><br>${INFO[k][1]}`; return; }
+  if (r >= Q.length) return;
+  const q = Q[r];
+  if (q.k.includes(k)) { got.add(k); mark(k, 'ok');
+    if (got.size === q.k.length) { if (first) score++; out.innerHTML = `<span style="color:var(--good)">✔ Corect!</span> ${q.e}`; r++; setTimeout(ask, 3200); }
+    else out.innerHTML = `<span style="color:var(--good)">✔ ${INFO[k][0]}.</span> Mai sunt ${q.k.length - got.size}. ${q.p}`; }
+  else { first = false; out.innerHTML = `<span style="color:var(--bad)">✘ Nu.</span> Ai ales: <b>${INFO[k][0]}</b>. ${INFO[k][1]}<br>Mai încearcă: ${q.p}`; } };
+chips.forEach(z => z.addEventListener('click', () => tap(z)));
+lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => { mode = b.dataset.m;
+  lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b)); clear(); lab.classList.toggle('joc', mode === 'joc');
+  if (mode === 'joc') { Q = Q0.slice().sort(() => Math.random() - 0.5); r = 0; score = 0; ask(); } else out.innerHTML = START; }));
+}
+</script>
