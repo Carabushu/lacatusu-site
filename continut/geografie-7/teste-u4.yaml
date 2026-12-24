@@ -26,7 +26,7 @@ intrebari:
 - {"id": "rg4-a20", "t": "mcq", "lectie": "oceania", "sec": "oameni", "q": "Care sunt cele mai mici state ale Oceaniei?", "o": ["Fiji și Tonga", "Nauru și Tuvalu", "Samoa și Palau", "Vanuatu și Kiribati"], "a": 1, "e": "Nauru și Tuvalu."}
 - {"id": "rg4-a21", "t": "mcq", "lectie": "antarctica", "sec": "descoperire", "q": "Cine a ajuns la Polul Sud geografic în 1911?", "o": ["Robert Scott", "Roald Amundsen", "Ernest Shackleton", "Emil Racoviță"], "a": 1, "e": "Amundsen; Scott a ajuns în 1912."}
 - {"id": "rg4-a22", "t": "mcq", "lectie": "antarctica", "sec": "natura", "q": "Cum se numesc blocurile uriașe de gheață care plutesc pe ocean?", "o": ["ghețari de șelf", "creek-uri", "stalactite", "aisberguri"], "a": 3, "e": "Aisberguri, desprinse din ghețarii de șelf."}
-- {"id": "rg4-a23", "t": "mcq", "lectie": "antarctica", "sec": "natura", "q": "Care vulcan e singurul activ din Antarctica?", "o": ["Erebus", "Kilauea", "Mauna Loa", "Vezuviu"], "a": 0, "e": "Erebus (3 794 m)."}
+- {"id": "rg4-a23", "t": "mcq", "lectie": "antarctica", "sec": "natura", "q": "Care dintre acești vulcani activi e în Antarctica?", "o": ["Erebus", "Kilauea", "Mauna Loa", "Vezuviu"], "a": 0, "e": "Erebus (3 794 m). Kilauea și Mauna Loa sunt în Hawaii, iar Vezuviu e în Italia."}
 - {"id": "rg4-a24", "t": "mcq", "lectie": "antarctica", "sec": "clima", "q": "Din ce e formată vegetația Antarcticii?", "o": ["păduri de conifere", "savane cu ierburi", "alge, mușchi și licheni", "arbuști cu flori"], "a": 2, "e": "Organisme simple, rezistente la frig."}
 # II. Adevărat / fals
 - {"id": "rg4-b01", "t": "tf", "lectie": "australia-natura", "sec": "pozitia", "q": "Australia se află în întregime în emisfera sudică.", "a": true, "e": "Este la sud-est de Asia."}

@@ -73,15 +73,15 @@ surse:
 linkuri_subsol:
 - [teste-u1.html, "Teste recapitulative: Asia"]
 intrebari:
-- {id: gsr-m1, at: hartile, sec: hartile, t: mcq, q: "Care e cel mai lung fluviu al Asiei?", o: ["Gange, în India", "Chang Jiang", "Mekong, în Indochina"], a: 1, e: "Chang Jiang."}
-- {id: gsr-m2, at: hartile, sec: hartile, t: tf, q: "Musonul de vară aduce ploi.", a: true, e: "Bate dinspre ocean spre uscat."}
-- {id: gsr-m3, at: oamenii, sec: oamenii, t: mcq, q: "Câte state are Asia?", o: ["33", "47", "62"], a: 1, e: "47 de state."}
-- {id: gsr-m4, at: oamenii, sec: oamenii, t: tf, q: "Seul e capitala Coreei de Sud.", a: true, e: "Da."}
-- {id: gsr-1, at: final, sec: hartile, t: mcq, q: "Care e cel mai înalt vârf al Asiei?", o: ["Fuji, vulcan din Japonia", "Ararat, vulcan din Turcia", "Everest, în Himalaya", "Elbrus, vârf din Caucaz"], a: 2, e: "Everest, în Himalaya."}
-- {id: gsr-2, at: final, sec: hartile, t: tf, q: "Baikal e cel mai adânc lac al Asiei.", a: true, e: "Da."}
-- {id: gsr-3, at: final, sec: hartile, t: fill, q: "Vânturile periodice se numesc ___, iar în vară bat dinspre ___ spre uscat.", a: ["musoni", "ocean"], o: ["musoni", "ocean", "alizee", "uscat"], e: "Musoni; din ocean."}
-- {id: gsr-4, at: final, sec: oamenii, t: match, q: "Potrivește capitala cu statul.", pairs: [["Tōkyō", "Japonia"], ["Beijing", "China"], ["Ankara", "Turcia"]], e: "Capitalele."}
-- {id: gsr-5, at: final, sec: oamenii, t: mcq, q: "Care e cel mai populat stat din Asia și din lume?", o: ["China", "Japonia", "India", "Indonezia"], a: 2, e: "India, 1,428 mld. loc."}
-- {id: gsr-6, at: final, sec: oamenii, t: tf, q: "Coreea de Nord și Coreea de Sud sunt separate de paralela de 38°.", a: true, e: "Da."}
-- {id: gsr-7, at: final, sec: oamenii, t: mcq, q: "Ce stat asiatic e și în Europa, pe Bosfor?", o: ["Turcia", "Japonia", "India", "Indonezia"], a: 0, e: "Turcia."}
-- {id: gsr-8, at: final, sec: oamenii, t: tf, q: "Noul Drum al Mătăsii a fost lansat de China în 2013.", a: true, e: "Da."}
+- {id: gsr-m1, at: hartile, sec: hartile, t: mcq, q: "Care e cel mai lung fluviu al Asiei?", o: ["Gange, în India", "Chang Jiang", "Mekong, în Indochina"], a: 1, e: "Chang Jiang curge prin China și e cel mai lung fluviu al Asiei.", g: {0: "E un fluviu mare, dar primul loc e în China.", 2: "E un fluviu mare, dar primul loc e în China."}}
+- {id: gsr-m2, at: hartile, sec: hartile, t: tf, q: "Musonul de vară aduce ploi.", a: true, e: "Vara, vântul bate dinspre ocean spre uscat și aduce aer umed.", g: "Musonul uscat e cel de iarnă."}
+- {id: gsr-m3, at: oamenii, sec: oamenii, t: mcq, q: "Câte state are Asia?", o: ["33", "47", "62"], a: 1, e: "Asia are 47 de state, după manual.", g: {0: "Compară cu Africa, care are 54. Asia are cu câteva mai puține.", 2: "Compară cu Africa, care are 54. Asia are cu câteva mai puține."}}
+- {id: gsr-m4, at: oamenii, sec: oamenii, t: tf, q: "Seul e capitala Coreei de Sud.", a: true, e: "Seul e capitala Coreei de Sud, iar Phenian a Coreei de Nord.", g: "Capitala cealaltă, Phenian, e a Nordului."}
+- {id: gsr-1, at: final, sec: hartile, t: mcq, q: "Care e cel mai înalt vârf al Asiei?", o: ["Fuji, vulcan din Japonia", "Ararat, vulcan din Turcia", "Everest, în Himalaya", "Elbrus, vârf din Caucaz"], a: 2, e: "Everest, din Himalaya, are 8 850 m și e cel mai înalt vârf din lume.", g: {0: "Fuji e cel mai înalt din Japonia.", 1: "Ararat e cel mai înalt din Turcia.", 3: "Elbrus e în Caucaz, la granița cu Europa, și are sub 6 000 m."}}
+- {id: gsr-2, at: final, sec: hartile, t: tf, q: "Baikal e cel mai adânc lac al Asiei.", a: true, e: "Baikal are 1 642 m și e cel mai adânc lac din lume.", g: "Marea Caspică e mai întinsă, dar nu mai adâncă."}
+- {id: gsr-3, at: final, sec: hartile, t: fill, q: "Vânturile periodice se numesc ___, iar în vară bat dinspre ___ spre uscat.", a: ["musoni", "ocean"], o: ["musoni", "ocean", "alizee", "uscat"], e: "Musonii bat vara dinspre ocean și aduc ploi, iar iarna bat dinspre uscat."}
+- {id: gsr-4, at: final, sec: oamenii, t: match, q: "Potrivește capitala cu statul.", pairs: [["Tōkyō", "Japonia"], ["Beijing", "China"], ["Ankara", "Turcia"]], e: "Atenție la Turcia: capitala e Ankara, nu Istanbul."}
+- {id: gsr-5, at: final, sec: oamenii, t: mcq, q: "Care e cel mai populat stat din Asia și din lume?", o: ["China", "Japonia", "India", "Indonezia"], a: 2, e: "India are 1,428 miliarde de locuitori și a depășit China.", g: {0: "China a fost pe primul loc până de curând.", 1: "Are mult sub un miliard de locuitori.", 3: "Are mult sub un miliard de locuitori."}}
+- {id: gsr-6, at: final, sec: oamenii, t: tf, q: "Coreea de Nord și Coreea de Sud sunt separate de paralela de 38°.", a: true, e: "Granița urmează aproximativ paralela de 38° lat. N.", g: "Paralela de 38° lat. N taie peninsula aproape în două."}
+- {id: gsr-7, at: final, sec: oamenii, t: mcq, q: "Ce stat asiatic e și în Europa, pe Bosfor?", o: ["Turcia", "Japonia", "India", "Indonezia"], a: 0, e: "Turcia are teritoriu în Asia și în Europa, de o parte și de alta a Bosforului.", g: {1: "Acest stat e doar în Asia. Bosforul e la Istanbul.", 2: "Acest stat e doar în Asia. Bosforul e la Istanbul.", 3: "Acest stat e doar în Asia. Bosforul e la Istanbul."}}
+- {id: gsr-8, at: final, sec: oamenii, t: tf, q: "Noul Drum al Mătăsii a fost lansat de China în 2013.", a: true, e: "China a lansat proiectul în 2013, cu o rută pe uscat și una pe mare.", g: "Poate te-ai gândit la vechiul drum, din Antichitate. Aici e cel nou."}
