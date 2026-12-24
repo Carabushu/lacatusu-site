@@ -1,0 +1,121 @@
+slug: asia-orase
+titlu: "Marile aglomerări umane ale Asiei"
+eticheta: "Geografie · Unitatea 1 · Lecția 8"
+intrebare: "De ce o parte atât de mare din omenire trăiește pe aceleași câmpii și litoraluri?"
+intro: "Afli cum e răspândită populația Asiei, cât de mult au crescut orașele milionare și care sunt cele mai mari orașe ale continentului."
+durata: cam 25 de minute
+descriere: "Marile aglomerări umane ale Asiei – geografie clasa a VII-a: distribuția populației pe regiuni, orașe milionare, megaorașe (Tōkyō, Delhi, Shanghai), megalopolis."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Clădiri înalte, tot mai multe, spre dreapta, și un grafic cu bare crescătoare">
+  <rect x="30" y="180" width="30" height="90" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="2"/>
+  <rect x="70" y="150" width="30" height="120" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="2"/>
+  <rect x="110" y="110" width="30" height="160" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="2"/>
+  <rect x="150" y="70" width="30" height="200" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="2"/>
+  <rect x="190" y="40" width="30" height="230" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="2"/>
+  <line x1="20" y1="270" x2="380" y2="270" stroke="#fff" stroke-width="3"/>
+  <text x="240" y="150" fill="#fff" font-size="24" font-weight="700">oraș</text>
+  <text x="240" y="180" fill="#fff" font-size="24" font-weight="700">lângă oraș</text>
+  </svg>
+ghiceste:
+  intrebare: "Câte orașe asiatice aveau, în 2023, peste 10 milioane de locuitori (megaorașe)?"
+  variante: "a) 12 · b) 31 · c) 21"
+  raspuns: |
+    **c) 21.** În 2010 erau doar 15, deci numărul a crescut cu 6. În total, Asia avea în 2023 și 341 de orașe cu peste un milion de locuitori (metropole), față de 229 în 2010.
+laborator_start: harta
+sectiuni:
+- id: repartitie
+  titlu: "Cum e răspândită populația"
+  toc: Repartiția
+  md: |
+    [[lab harta]]
+
+    Populația Asiei e **repartizată inegal**: sunt întinderi mari **puțin populate** (nordul, interiorul arid, munții înalți) și zone cu **mari aglomerări**, în **zonele joase și litorale** din est, sud-est și sud și pe **văile fluviilor** Indus, Gange și Chang Jiang.
+
+    Populația pe regiuni (2023, milioane de locuitori):
+
+    | Regiunea | Populația (mil.) |
+    |---|---|
+    | Asia de Nord | 23 |
+    | Asia Centrală | 78 |
+    | Asia de Est | 1 662 |
+    | Asia de Sud-Est | 679 |
+    | Asia de Sud | 2 017 |
+    | Asia de Vest și Sud-Vest | 294 |
+
+    Asia de **Est** și Asia de **Sud** însumează peste **75%** din populația Asiei. Peste **45%** din populația lumii trăiește în aceste două regiuni.
+
+    :::rezolvat Exemplu rezolvat: ponderea Asiei de Est și de Sud
+    Totalul Asiei e 4 753 mil. loc. Ce pondere au Asia de Est (1 662) și Asia de Sud (2 017) împreună?
+    - Adună: 1 662 + 2 017 = **3 679** mil. loc.
+    - Împarte la total: 3 679 : 4 753 ≈ 0,774.
+    - Înmulțește cu 100: **77,4%** (peste 75%).
+    :::
+
+    :::randul Rândul tău: ponderea Asiei de Sud-Est
+    Ce pondere din totalul de 4 753 mil. loc. are Asia de Sud-Est (679 mil.)? Scrie rezultatul în procente, rotunjit la o zecimală.
+    raspuns: 14,3 | %
+    toleranta: 0,1
+    indiciu: Împarte 679 la 4 753 și înmulțește cu 100.
+    rezolvare: 679 : 4 753 ≈ 0,1429 → **14,3%**.
+    :::
+
+    [[mini]]
+- id: orase
+  titlu: "Orașe milionare și megaorașe"
+  toc: Orașele
+  md: |
+    Deși urbanizarea e mai mică decât în America de Nord, în Europa sau în America de Sud, **orașele milionare** (**metropole**) sunt o trăsătură esențială a Asiei. În 2023 existau **341** de orașe cu peste un milion de locuitori (față de **229** în 2010) și **21** de **megaorașe** (peste **10 milioane**), față de **15** în 2010.
+
+    Megaorașele pe state:
+
+    :::cards
+    **China** (6): Beijing, Chongqing, Guangzhou, Shanghai, Shenzhen, Tianjin.
+    **India** (6): Bangalore, Chennai, New Delhi, Hyderabad, Kolkata, Mumbai.
+    **Japonia** (2): Osaka, Tōkyō.
+    **Pakistan** (2): Karachi, Lahore.
+    **Bangladesh**, **Filipine**, **Indonezia**, **Thailanda**, **Turcia**: câte unul (Dhaka, Manila, Jakarta, Bangkok, Istanbul).
+    :::
+
+    **Tōkyō** e cea mai mare arie metropolitană (37,5 mil. loc.). **Istanbul** e situat pe **două continente**, pe ambele maluri ale **Strâmtorii Bosfor**. **Jakarta** e cel mai sudic oraș asiatic de peste 10 milioane.
+
+    Prin unirea orașelor vecine s-au format arii de tip **megalopolis** (în Japonia, India, China, Indonezia).
+
+    [[mini]]
+pe_scurt:
+- "Populația Asiei e **inegal repartizată**: aglomerări în zonele **joase** și **litorale** din est, sud-est, sud și pe văile marilor fluvii."
+- "**Asia de Est** și **Asia de Sud** au **peste 75%** din populația Asiei."
+- "În 2023: **341** de orașe milionare (229 în 2010) și **21** de megaorașe (15 în 2010)."
+- "Cele mai multe megaorașe: **China** (6) și **India** (6); **Tōkyō** e cea mai mare arie metropolitană (37,5 mil.)."
+- "**Istanbul** e pe două continente; **Jakarta** e cel mai sudic megaoraș."
+greseli:
+- ["Populația Asiei e distribuită uniform.", "E inegal distribuită: mari aglomerări pe câmpii și litoraluri, spații goale în nord și munți."]
+- ["Megaorașele au peste un milion de locuitori.", "Megaorașele au peste 10 milioane; orașele cu peste un milion sunt metropole."]
+- ["Cel mai mare oraș al Asiei este Beijing.", "Cea mai mare arie metropolitană e Tōkyō (37,5 mil. loc.)."]
+- ["Istanbul se află doar în Asia.", "Istanbul e pe ambele maluri ale Bosforului, deci pe două continente."]
+glosar:
+- [metropolă, "oraș cu peste un milion de locuitori"]
+- [megaoraș, "oraș cu peste 10 milioane de locuitori"]
+- [megalopolis, "arie urbană întinsă formată din mai multe orașe unite"]
+- [urbanizare, "creșterea ponderii populației din orașe"]
+- [arie metropolitană, "orașul și localitățile din jurul lui, legate economic"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Lecția 8 (date ONU, DESA, 2023)."
+- "[World Urbanization Prospects](https://population.un.org/wup/) (ONU): date despre orașe."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-resurse.html, "Lecția următoare: Resursele naturale"]
+intrebari:
+- {id: g8s-m1, at: repartitie, sec: repartitie, t: mcq, q: "Care regiune a Asiei are cea mai mare populație (2 017 mil.)?", o: ["Asia de Est", "Asia de Sud", "Asia de Sud-Est"], a: 1, e: "Asia de Sud; Asia de Est are 1 662 mil."}
+- {id: g8s-m2, at: repartitie, sec: repartitie, t: tf, q: "Asia de Est și Asia de Sud au împreună peste 75% din populația Asiei.", a: true, e: "Aproape 77%."}
+- {id: g8s-m3, at: orase, sec: orase, t: mcq, q: "Câte megaorașe avea Asia în 2023?", o: ["15", "21", "341"], a: 1, e: "21; 341 sunt orașele cu peste un milion."}
+- {id: g8s-m4, at: orase, sec: orase, t: mcq, q: "Care oraș e pe două continente, pe Bosfor?", o: ["Istanbul", "Shenzhen", "Chongqing"], a: 0, e: "Istanbul."}
+- {id: g8s-m5, at: orase, sec: orase, t: tf, q: "Jakarta e cel mai sudic oraș asiatic cu peste 10 milioane de locuitori.", a: true, e: "Se află în Indonezia, în sud."}
+- {id: g8s-m6, at: orase, sec: orase, t: match, q: "Potrivește megaorașul cu statul lui.", pairs: [["Dhaka", "Bangladesh"], ["Manila", "Filipine"], ["Bangkok", "Thailanda"]], e: "Fiecare are câte unul."}
+- {id: g8s-1, at: final, sec: repartitie, t: mcq, q: "Unde sunt cele mai mari concentrări de populație ale Asiei?", o: ["în nordul înghețat al continentului și pe munții înalți", "în deșerturile aride din interiorul continentului", "pe vârfurile și versanții înalți ai Himalayei", "în zonele joase, litorale și pe văile fluviilor"], a: 3, e: "Acolo sunt condiții bune de viață și agricultură."}
+- {id: g8s-2, at: final, sec: repartitie, t: num, q: "Asia de Est are 1 662 mil. loc., iar Asia de Sud 2 017 mil. loc. Câte milioane locuiesc împreună în cele două regiuni?", a: 3679, e: "1 662 + 2 017 = 3 679 mil."}
+- {id: g8s-3, at: final, sec: orase, t: fill, q: "Orașele cu peste un milion de locuitori se numesc ___, iar cele cu peste 10 milioane se numesc ___.", a: ["metropole", "megaorașe"], o: ["metropole", "megaorașe", "sate", "megalopolis"], e: "Metropole > 1 mil.; megaorașe > 10 mil."}
+- {id: g8s-4, at: final, sec: orase, t: mcq, q: "Care e cea mai mare arie metropolitană din lume, după manual?", o: ["Shanghai", "New Delhi", "Tōkyō", "Dhaka"], a: 2, e: "Tōkyō, cu 37,5 milioane de locuitori."}
+- {id: g8s-5, at: final, sec: orase, t: match, q: "Potrivește statul cu numărul megaorașelor.", pairs: [["China", "6"], ["India", "6"], ["Japonia", "2"], ["Pakistan", "2"]], e: "China și India au câte șase, Japonia și Pakistan câte două."}
+- {id: g8s-6, at: final, sec: orase, t: tf, q: "În 2010 Asia avea 15 megaorașe, iar în 2023, 21.", a: true, e: "Creștere de 6."}
+- {id: g8s-7, at: final, sec: orase, t: mcq, q: "Cum se numește o arie urbană întinsă, formată prin unirea orașelor vecine?", o: ["megalopolis", "delta fluvială", "exclavă politică", "estuar maritim"], a: 0, e: "Megalopolis."}
+- {id: g8s-8, at: final, sec: repartitie, t: tf, q: "În Asia nu există zone cu populație foarte rară.", a: false, e: "Fals: nordul, interiorul arid și munții înalți sunt puțin populate."}

@@ -1,0 +1,87 @@
+slug: asia-recapitulare
+titlu: "Recapitulare: Asia"
+eticheta: "Geografie · Unitatea 1 · Recapitulare"
+intrebare: "Ce ai învățat despre cel mai mare continent și cum le legi între ele?"
+intro: "Recapitulezi unitatea Asia: poziția, relieful, apele, clima, statele, oamenii, resursele, economia și studiile de caz."
+durata: cam 25 de minute
+descriere: "Recapitulare Asia – geografie clasa a VII-a: poziție, relief, hidrografie, climă, state, populație, resurse, economie, India, China, Japonia, Coreea, Turcia."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un continent mare cu șase regiuni colorate">
+  <path d="M60 150L120 70L250 50L350 110L330 220L230 250L130 220Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="200" cy="140" r="12" fill="#ffd166"/>
+  </svg>
+ghiceste:
+  intrebare: "Câte regiuni se disting în gruparea statelor Asiei din manual?"
+  variante: "a) trei · b) șase · c) nouă"
+  raspuns: |
+    **b) Șase:** Nord, Centrală, Est, Sud-Est, Sud, Vest și Sud-Vest.
+laborator_start: nu
+sectiuni:
+- id: hartile
+  titlu: "Poziție, relief, ape, climă"
+  toc: Natura
+  md: |
+    [[lab harta]]
+
+    **Asia** e cel mai mare continent (peste 44 mil. km²), cu țărmuri crestate. Relieful e complex, cu **podișuri** (Tibet) și **munți** (Himalaya, **Everest**). **Chang Jiang** e cel mai lung fluviu, iar **Baikal** cel mai adânc lac. Clima are **toate zonele**, iar **musonii** aduc ploi vara.
+
+    :::rezolvat Exemplu rezolvat: diferența de altitudine
+    Altitudinea maximă e 8 850 m, iar cea minimă −430 m. Care e amplitudinea?
+    - 8 850 − (−430) = 8 850 + 430.
+    - **9 280 m**.
+    :::
+
+    :::randul Rândul tău: amplitudinea
+    Într-o zonă, altitudinea maximă e 5 165 m, iar minimă 0 m. Câți metri are amplitudinea?
+    raspuns: 5165 | m
+    indiciu: Scazi minima din maximă.
+    rezolvare: 5 165 − 0 = **5 165 m**.
+    :::
+
+    [[mini]]
+- id: oamenii
+  titlu: "Statele, oamenii, economia"
+  toc: Oamenii și economia
+  md: |
+    Asia are **47 de state** și **13 monarhii**. E cel mai populat continent, cu **mii de limbi** și multe **religii**. Resursele (petrol, gaze, cărbuni) și industria din **Asia de Est** o fac un centru economic al lumii.
+
+    :::sortare Studii de caz: potrivește țara cu trăsătura
+    cutii: India | China | Japonia | Coreea de Sud | Turcia
+    - Cel mai populat stat din lume | 1 | New Delhi e capitala
+    - Capitala Beijing | 2 | Beijing
+    - Fuji și 500 de cutremure pe an | 3 | Japonia
+    - Samsung și Hyundai | 4 | Seul
+    - Strâmtorile Bosfor și Dardanele | 5 | Ankara
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Asia**: cel mai mare continent; **Eurasia** împreună cu Europa."
+- "Relief complex: **Himalaya**, **Tibet**; **Cercul de Foc al Pacificului**."
+- "**Musonii** aduc ploi vara (spre uscat) și secetă iarna."
+- "**47 de state**; **6 regiuni**; **13 monarhii**."
+- "**India** (cea mai numeroasă populație), **China** (a doua economie), **Japonia** (insule, vulcani), **Coreea de Sud** (Samsung), **Turcia** (transcontinentală)."
+greseli:
+- ["Capitala Chinei e Shanghai.", "Capitala e Beijing; Shanghai e cel mai populat oraș."]
+- ["Musonul de vară bate dinspre uscat spre ocean.", "Bate dinspre ocean spre uscat, cu ploi."]
+glosar:
+- [moson, "vânt periodic care își schimbă sensul în funcție de sezon"]
+- [Eurasia, "Asia și Europa, privite împreună"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Recapitulare și autoevaluare."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [teste-u1.html, "Teste recapitulative: Asia"]
+intrebari:
+- {id: gsr-m1, at: hartile, sec: hartile, t: mcq, q: "Care e cel mai lung fluviu al Asiei?", o: ["Gange, în India", "Chang Jiang", "Mekong, în Indochina"], a: 1, e: "Chang Jiang."}
+- {id: gsr-m2, at: hartile, sec: hartile, t: tf, q: "Musonul de vară aduce ploi.", a: true, e: "Bate dinspre ocean spre uscat."}
+- {id: gsr-m3, at: oamenii, sec: oamenii, t: mcq, q: "Câte state are Asia?", o: ["33", "47", "62"], a: 1, e: "47 de state."}
+- {id: gsr-m4, at: oamenii, sec: oamenii, t: tf, q: "Seul e capitala Coreei de Sud.", a: true, e: "Da."}
+- {id: gsr-1, at: final, sec: hartile, t: mcq, q: "Care e cel mai înalt vârf al Asiei?", o: ["Fuji, vulcan din Japonia", "Ararat, vulcan din Turcia", "Everest, în Himalaya", "Elbrus, vârf din Caucaz"], a: 2, e: "Everest, în Himalaya."}
+- {id: gsr-2, at: final, sec: hartile, t: tf, q: "Baikal e cel mai adânc lac al Asiei.", a: true, e: "Da."}
+- {id: gsr-3, at: final, sec: hartile, t: fill, q: "Vânturile periodice se numesc ___, iar în vară bat dinspre ___ spre uscat.", a: ["musoni", "ocean"], o: ["musoni", "ocean", "alizee", "uscat"], e: "Musoni; din ocean."}
+- {id: gsr-4, at: final, sec: oamenii, t: match, q: "Potrivește capitala cu statul.", pairs: [["Tōkyō", "Japonia"], ["Beijing", "China"], ["Ankara", "Turcia"]], e: "Capitalele."}
+- {id: gsr-5, at: final, sec: oamenii, t: mcq, q: "Care e cel mai populat stat din Asia și din lume?", o: ["China", "Japonia", "India", "Indonezia"], a: 2, e: "India, 1,428 mld. loc."}
+- {id: gsr-6, at: final, sec: oamenii, t: tf, q: "Coreea de Nord și Coreea de Sud sunt separate de paralela de 38°.", a: true, e: "Da."}
+- {id: gsr-7, at: final, sec: oamenii, t: mcq, q: "Ce stat asiatic e și în Europa, pe Bosfor?", o: ["Turcia", "Japonia", "India", "Indonezia"], a: 0, e: "Turcia."}
+- {id: gsr-8, at: final, sec: oamenii, t: tf, q: "Noul Drum al Mătăsii a fost lansat de China în 2013.", a: true, e: "Da."}

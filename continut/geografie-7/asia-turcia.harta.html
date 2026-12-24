@@ -1,0 +1,40 @@
+<div class="lab" id="lab-as-tr">
+<h3>Laborator: harta Turciei</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi munții, podișul din centru, lacurile și fluviile. Atinge o piesă de pe hartă ca să afli ce e.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; poziția orașelor e aproximativă (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  tara: '<b>Turcia</b>: capitala Ankara; republică prezidențială; moneda: lira turcească.',
+  pontici: '<b>Munții Pontici</b>: lanț muntos la nord, de-a lungul Mării Negre.',
+  anatolia: '<b>Podișul Anatoliei</b>: regiunea centrală, înaltă, între munții Pontici și Taurus.',
+  van: '<b>Lacul Van</b>: peste 3 000 km², apă sărată.',
+  tuz: '<b>Lacul Tuz</b>: lac sărat din Podișul Anatoliei.',
+  ararat: '<b>Vulcanul Ararat</b> (5 165 m): cel mai înalt vârf din Turcia.',
+  tigru: '<b>Tigru</b>: izvorăște din Turcia și curge spre Golful Persic.',
+  eufrat: '<b>Eufrat</b>: izvorăște din Turcia și curge spre Golful Persic.',
+};
+const B = { tara: 'tr' };
+harta(document.getElementById('lab-as-tr'), {
+  date: '../harti/turcia.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Turciei',
+  culori: { tr: ['#e8dcae', 'Turcia'], mt: ['#7b4a22', 'munți'], pod: ['#c99a52', 'podiș'], ap: ['#1f78b4', 'lacuri și fluvii'] },
+  cadre: [
+    { an: 'Poziția', era: 'azi', c: B, puncte: [[32.86, 39.93, 'Ankara'], [28.98, 41.01, 'Istanbul']],
+      text: 'Turcia e un stat <b>transcontinental</b>: cea mai mare parte e în <b>Asia (Peninsula Asia Mică)</b>, iar o mică parte în Europa. Pe <b>Strâmtorile Bosfor și Dardanele</b> și <b>Marea Marmara</b> trece drumul dintre Marea Neagră și Marea Mediterană. Capitala e <b>Ankara</b>; <b>Istanbul</b> are peste 10 mil. loc.' },
+    { an: 'Relief', era: 'azi', c: { ...B, pontici: 'mt', anatolia: 'pod', ararat: 'mt' }, puncte: [[43.3, 39.7, 'Ararat (5 165 m)'], [35, 37.2, 'Munții Taurus']],
+      text: 'Relieful e dominat de <b>munți</b>: <b>Pontici</b> (nord), <b>Taurus</b> și <b>Anti-Taurus</b> (sud), cu <b>Podișul Anatoliei</b> între ei. Vârful cel mai înalt e vulcanul <b>Ararat</b> (5 165 m).' },
+    { an: 'Ape', era: 'azi', c: { ...B, van: 'ap', tuz: 'ap', tigru: 'ap', eufrat: 'ap' },
+      text: '<b>Lacul Van</b> (peste 3 000 km²) e sărat. <b>Tigrul</b> și <b>Eufratul</b> izvorăsc din Turcia. Clima e <b>mediteraneană</b> pe coaste și <b>continentală</b> în interior, cu vegetație mediteraneană (pin de Alep, mirt, laur).' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 1, q: 'Atinge lanțul muntos din nordul Turciei, de-a lungul Mării Negre.', ok: ['pontici'], e: 'Munții Pontici.' },
+    { cadru: 1, q: 'Atinge vulcanul care e cel mai înalt vârf al Turciei.', ok: ['ararat'], e: 'Ararat, 5 165 m.' },
+    { cadru: 2, q: 'Atinge lacul sărat de peste 3 000 km² din estul țării.', ok: ['van'], e: 'Lacul Van.' },
+  ],
+});
+</script>

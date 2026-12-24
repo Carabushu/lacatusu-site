@@ -1,0 +1,30 @@
+<div class="lab" id="lab-as-jp">
+<h3>Laborator: harta Japoniei</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi cele patru insule mari, vulcanul Fuji și marile orașe. Atinge țara ca să afli capitala.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; poziția orașelor e aproximativă (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = { tara: '<b>Japonia</b> („Țara Soarelui Răsare”): capitala Tōkyō; monarhie constituțională.' };
+const B = { tara: 'jp' };
+harta(document.getElementById('lab-as-jp'), {
+  date: '../harti/japonia.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Japoniei',
+  culori: { jp: ['#e8dcae', 'Japonia'] },
+  cadre: [
+    { an: 'Cele patru insule', era: 'azi', c: B, puncte: [[142.8, 43.3, 'Hokkaidō'], [138, 36.6, 'Honshū'], [133.5, 33.8, 'Shikoku'], [131, 32.8, 'Kyūshū']],
+      text: 'Japonia are <b>patru insule mari</b>: <b>Hokkaidō</b> (nord), <b>Honshū</b> (cea mai mare), <b>Shikoku</b> și <b>Kyūshū</b> (sud), plus peste 4 000 de insule mici. Se desfășoară pe direcția nord-est – sud-vest.' },
+    { an: 'Relief', era: 'azi', c: B, puncte: [[138.73, 35.36, 'Fuji (3 776 m)'], [135.9, 35.3, 'Lacul Biwa'], [139.6, 36, 'Câmpia Kantō']],
+      text: 'Relief predominant <b>muntos</b>: circa 200 de <b>vulcani</b> (peste 50 activi), cu <b>Fuji</b> (3 776 m) cel mai înalt; munți de încrețire („Alpii Japonezi”); câmpii pe litoral (<b>Kantō</b>). <b>Lacul Biwa</b> e cel mai întins lac. Peste 500 de cutremure pe an.' },
+    { an: 'Orașele', era: 'azi', c: B, puncte: [[139.7, 35.7, 'Tōkyō'], [135.5, 34.7, 'Osaka'], [136.9, 35.2, 'Nagoya'], [135.8, 35, 'Kyōtō'], [141.35, 43.06, 'Sapporo'], [130.4, 33.6, 'Fukuoka']],
+      text: '<b>Tōkyō</b> (capitala) e cel mai mare oraș al lumii. <b>Kyōtō</b> a fost capitala țării. Aproape jumătate din populație trăiește în <b>megalopolisul Tokaidō</b> (Tōkyō–Nagoya–Osaka până la Fukuoka).' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 0, q: 'Atinge țara de pe harta Asiei, formată din patru insule mari.', ok: ['tara'], e: 'Japonia.' },
+    { cadru: 0, q: 'Atinge coasta Peninsulei Coreea, de pe continent, aflată la vest de Japonia (Coreea de Sud).', ok: ['coreea-de-sud'], e: 'Coreea de Sud.' },
+  ],
+});
+</script>

@@ -1,0 +1,47 @@
+<div class="lab" id="lab-as-india">
+<h3>Laborator: harta Indiei</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi relieful, apele și marile orașe ale Indiei. Atinge o regiune sau o țară ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; contururile regiunilor naturale sunt aproximative (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  himalaya: '<b>Munții Himalaya</b>: în nordul Indiei; vârful Kangchenjunga (8 585 m) e cel mai înalt din India.',
+  deccan: '<b>Podișul Deccan</b>: rest al vechiului continent Gondwana, între Ghații de Vest și Ghații de Est.',
+  thar: '<b>Deșertul Thar</b>: în vest, spre granița cu Pakistanul; 238 000 km², aproape cât România.',
+  'gange-c': '<b>Câmpia Gangelui</b>: câmpie foarte populată, cu peste 1 000 loc./km².',
+  'ghati-v': '<b>Ghații de Vest</b>: lanț muntos care mărginește Deccanul.',
+  'ghati-e': '<b>Ghații de Est</b>: lanț muntos care mărginește Deccanul.',
+  gange: '<b>Gange</b>: „fluviul sfânt” al Indiei, izvorăște din Himalaya.',
+  brahmaputra: '<b>Brahmaputra</b>: izvorăște din Himalaya; cu Gangele formează cea mai mare deltă din lume.',
+  indus: '<b>Indus</b>: fluviu din extremitatea de nord-vest.',
+  godavari: '<b>Godavari</b>: cel mai important râu din Podișul Deccan.',
+  tara: '<b>India</b>: capitala New Delhi; cel mai populat stat din Asia și din lume.',
+};
+const B = { tara: 'in' };
+const k = (ids, cul) => { const o = { ...B }; ids.forEach(i => o[i] = cul); return o; };
+harta(document.getElementById('lab-as-india'), {
+  date: '../harti/india.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Indiei',
+  culori: { in: ['#e8dcae', 'India'], mt: ['#7b4a22', 'munți'], pod: ['#c99a52', 'podiș'], cam: ['#7fb069', 'câmpie'], des: ['#f0c84a', 'deșert'], ap: ['#1f78b4', 'fluvii'] },
+  cadre: [
+    { an: 'Relieful', era: 'azi', c: { ...B, himalaya: 'mt', 'ghati-v': 'mt', 'ghati-e': 'mt', deccan: 'pod', 'gange-c': 'cam', thar: 'des' },
+      text: '<b>Himalaya</b> în nord, <b>Câmpia Gangelui</b> la poalele lor, <b>Deșertul Thar</b> în vest, <b>Podișul Deccan</b> în peninsulă, între <b>Ghații de Vest</b> și <b>Ghații de Est</b>.' },
+    { an: 'Apele', era: 'azi', c: { ...B, gange: 'ap', brahmaputra: 'ap', indus: 'ap', godavari: 'ap' },
+      text: '<b>Gange</b> și <b>Brahmaputra</b> (din Himalaya) se unesc într-o deltă comună, cea mai mare din lume. <b>Indusul</b> e în nord-vest, iar <b>Godavari</b> în Podișul Deccan.' },
+    { an: 'Marile orașe', era: 'azi', c: B,
+      puncte: [[77.2, 28.6, 'New Delhi'], [72.9, 19.1, 'Mumbai'], [88.4, 22.6, 'Kolkata'], [78.5, 17.4, 'Hyderabad'], [80.3, 13.1, 'Chennai'], [77.6, 12.9, 'Bangalore'], [78, 27.2, 'Agra (Taj Mahal)']],
+      text: 'Șase <b>megaorașe</b>: New Delhi, Mumbai, Kolkata, Hyderabad, Chennai, Bangalore. <b>Mumbai</b> e centrul comercial și financiar și capitala cinematografiei indiene; la <b>Agra</b> e <b>Taj Mahal</b>.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 0, q: 'Atinge lanțul care străjuiește India la nord și are Kangchenjunga.', ok: ['himalaya'], e: 'Himalaya.' },
+    { cadru: 0, q: 'Atinge podișul din peninsulă, rest al vechiului Gondwana.', ok: ['deccan'], e: 'Podișul Deccan.' },
+    { cadru: 0, q: 'Atinge deșertul din vest, spre granița cu Pakistanul.', ok: ['thar'], e: 'Deșertul Thar.' },
+    { cadru: 1, q: 'Atinge „fluviul sfânt” al Indiei.', ok: ['gange'], e: 'Gange.' },
+    { cadru: 1, q: 'Atinge cel mai important râu din Podișul Deccan.', ok: ['godavari'], e: 'Godavari.' },
+  ],
+});
+</script>

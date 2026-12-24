@@ -1,0 +1,49 @@
+<div class="lab" id="lab-as-china">
+<h3>Laborator: harta Chinei</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi cum scade relieful de la vest spre est, fluviile mari și orașele. Atinge o regiune sau o țară ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; contururile regiunilor naturale sunt aproximative (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  himalaya: '<b>Munții Himalaya</b>, la granița cu Nepalul; aici e Chomolungma/Everest.',
+  tibet: '<b>Podișul Tibet</b>, cel mai înalt podiș al Terrei.',
+  'tian-shan': '<b>Munții Tian Shan</b>, în vest.',
+  kunlun: '<b>Munții Kunlun</b>, la nord de Podișul Tibet.',
+  taklamakan: '<b>Deșertul Taklamakan</b>, în Depresiunea Tarim, închisă între munți.',
+  gobi: '<b>Deșertul Gobi</b>, în nord, spre Mongolia.',
+  loess: '<b>Podișul de Loess</b>, străbătut de Huang He.',
+  'campia-chineza': '<b>Marea Câmpie Chineză</b>, în est, cu climă subtropicală cu ploi de vară.',
+  manciuria: '<b>Câmpia Manciuriei</b>, în nord-est.',
+  sichuan: '<b>Depresiunea Sichuan</b>, în sud-vest.',
+  'huang-he': '<b>Huang He</b> („Fluviul Galben”): izvorăște din Tibet, curge în întregime prin China.',
+  'chang-jiang': '<b>Chang Jiang</b> (Yangtze): cel mai lung fluviu al Asiei, izvorăște din Tibet.',
+  tara: '<b>China</b>: capitala Beijing, 1 425,7 mil. locuitori.',
+};
+const B = { tara: 'ch' };
+harta(document.getElementById('lab-as-china'), {
+  date: '../harti/china.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Chinei',
+  culori: { ch: ['#e8dcae', 'China'], mt: ['#7b4a22', 'munți'], pod: ['#c99a52', 'podișuri'], cam: ['#7fb069', 'câmpii'], des: ['#f0c84a', 'deșerturi'], ap: ['#1f78b4', 'fluvii'], o: ['#d1495b', 'orașe'] },
+  cadre: [
+    { an: 'Vestul înalt', era: 'azi', c: { ...B, himalaya: 'mt', 'tian-shan': 'mt', kunlun: 'mt', tibet: 'pod', taklamakan: 'des', gobi: 'des' },
+      text: 'În <b>vest</b> sunt lanțuri înalte (<b>Himalaya</b>, <b>Karakorum</b>, <b>Kunlun</b>, <b>Tian Shan</b>) care închid depresiuni aride, precum <b>Tarim</b> cu <b>Deșertul Taklamakan</b>. Aici e și <b>Podișul Tibet</b>.' },
+    { an: 'Estul mai jos', era: 'azi', c: { ...B, loess: 'pod', 'campia-chineza': 'cam', manciuria: 'cam', sichuan: 'cam' },
+      text: 'În <b>est</b> relieful e mai jos: <b>Podișul de Loess</b>, <b>Depresiunea Sichuan</b>, <b>Câmpia Manciuriei</b> și <b>Marea Câmpie Chineză</b>, mari regiuni agricole și foarte populate.' },
+    { an: 'Fluviile', era: 'azi', c: { ...B, 'huang-he': 'ap', 'chang-jiang': 'ap' },
+      text: '<b>Chang Jiang</b> (Yangtze) și <b>Huang He</b> izvorăsc din Podișul Tibet și curg în întregime prin China, spre Pacific. Pe aproximativ <b>35%</b> din întindere sunt regiuni endoreice.' },
+    { an: 'Marile orașe', era: 'azi', c: B, puncte: [[116.4, 39.9, 'Beijing'], [121.5, 31.2, 'Shanghai'], [113.3, 23.1, 'Guangzhou'], [106.5, 29.6, 'Chongqing'], [108.9, 34.3, 'Xi’an']],
+      text: '<b>Beijing</b> e capitala (Orașul Interzis); <b>Shanghai</b> e cel mai populat oraș și cel mai mare centru industrial, comercial și portuar; la <b>Xi’an</b> e „Armata de teracotă”. China are șase megaorașe.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 0, q: 'Atinge cel mai înalt podiș al Terrei.', ok: ['tibet'], e: 'Podișul Tibet.' },
+    { cadru: 0, q: 'Atinge deșertul din Depresiunea Tarim.', ok: ['taklamakan'], e: 'Deșertul Taklamakan.' },
+    { cadru: 1, q: 'Atinge podișul străbătut de Huang He, făcut din loess galben.', ok: ['loess'], e: 'Podișul de Loess.' },
+    { cadru: 1, q: 'Atinge marea câmpie agricolă din est.', ok: ['campia-chineza'], e: 'Marea Câmpie Chineză.' },
+    { cadru: 2, q: 'Atinge cel mai lung fluviu al Asiei.', ok: ['chang-jiang'], e: 'Chang Jiang.' },
+  ],
+});
+</script>

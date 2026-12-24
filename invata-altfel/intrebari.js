@@ -80895,6 +80895,3408 @@ window.BANK = {
   ],
   "unit": "geografie-7-u4"
  },
+ "asia-biogeografie": {
+  "title": "Contraste biogeografice în Asia",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-biogeografie.html",
+  "q": [
+   {
+    "id": "g5s-m1",
+    "at": "zone",
+    "sec": "zone",
+    "t": "mcq",
+    "q": "Ce crește în insulele arctice ale Asiei?",
+    "o": [
+     "tundră bogată",
+     "taiga",
+     "doar ghețari"
+    ],
+    "a": 2,
+    "e": "În insulele arctice sunt doar ghețari."
+   },
+   {
+    "id": "g5s-m2",
+    "at": "zone",
+    "sec": "zone",
+    "t": "tf",
+    "q": "Taigaua e la sud de tundră și se întinde de la Ural la Marea Ohotsk.",
+    "a": true,
+    "e": "E cea mai extinsă pădure din lume."
+   },
+   {
+    "id": "g5s-m3",
+    "at": "zone",
+    "sec": "zone",
+    "t": "mcq",
+    "q": "Unde apar pădurile de mangrove?",
+    "o": [
+     "pe țărmuri joase, în sud și sud-est",
+     "în nordul înghețat",
+     "pe vârfurile Himalayei"
+    ],
+    "a": 0,
+    "e": "Au rădăcinile în aer la reflux."
+   },
+   {
+    "id": "g5s-m4",
+    "at": "contraste",
+    "sec": "contraste",
+    "t": "mcq",
+    "q": "Care animal trăiește pe platourile Podișului Tibet?",
+    "o": [
+     "tigrul bengalez",
+     "iacul",
+     "ursul panda",
+     "cămila bactriană"
+    ],
+    "a": 1,
+    "e": "Iacul, mamifer erbivor masiv."
+   },
+   {
+    "id": "g5s-m5",
+    "at": "contraste",
+    "sec": "contraste",
+    "t": "tf",
+    "q": "Cămila bactriană trăiește în deșerturile tropicale.",
+    "a": false,
+    "e": "Trăiește în deșertul temperat; nu e specifică celor tropicale."
+   },
+   {
+    "id": "g5s-m6",
+    "at": "contraste",
+    "sec": "contraste",
+    "t": "match",
+    "q": "Potrivește zona cu planta sau animalul.",
+    "pairs": [
+     [
+      "taiga",
+      "conifere"
+     ],
+     [
+      "stepă",
+      "cai pe pajiști"
+     ],
+     [
+      "pădure ecuatorială",
+      "Indonezia"
+     ],
+     [
+      "Asia Mică",
+      "pin de Alep"
+     ]
+    ],
+    "e": "Fiecare zonă are plantele și animalele ei."
+   },
+   {
+    "id": "g5s-1",
+    "at": "final",
+    "sec": "zone",
+    "t": "mcq",
+    "q": "Cum se numește cea mai extinsă pădure din lume, din nordul Asiei?",
+    "o": [
+     "pădure ecuatorială",
+     "taiga",
+     "savană",
+     "pădure mediteraneană"
+    ],
+    "a": 1,
+    "e": "Taigaua siberiană."
+   },
+   {
+    "id": "g5s-2",
+    "at": "final",
+    "sec": "zone",
+    "t": "tf",
+    "q": "În Peninsula Asia Mică se dezvoltă vegetație mediteraneană.",
+    "a": true,
+    "e": "Așa și pe țărmul estic al Mării Mediterane."
+   },
+   {
+    "id": "g5s-3",
+    "at": "final",
+    "sec": "zone",
+    "t": "fill",
+    "q": "Pădurile ___ apar în Indochina, Indonezia și Filipine, iar în nord, dincolo de Cercul Polar, e ___.",
+    "a": [
+     "ecuatoriale",
+     "tundră"
+    ],
+    "o": [
+     "ecuatoriale",
+     "tundră",
+     "taiga",
+     "mediteraneene"
+    ],
+    "e": "Pădure ecuatorială în sud-est; tundră în nord."
+   },
+   {
+    "id": "g5s-4",
+    "at": "final",
+    "sec": "contraste",
+    "t": "mcq",
+    "q": "Din ce cauze apar contrastele biogeografice din Asia?",
+    "o": [
+     "numai din numărul mare de locuitori",
+     "din clima variată și din relief",
+     "doar din apropierea oceanului",
+     "din culoarea solului"
+    ],
+    "a": 1,
+    "e": "Clima și relieful (munți înalți, interior arid) schimbă vegetația."
+   },
+   {
+    "id": "g5s-5",
+    "at": "final",
+    "sec": "contraste",
+    "t": "tf",
+    "q": "Ursul panda e simbolul Chinei și mănâncă bambus.",
+    "a": true,
+    "e": "Trăiește în pădurile de bambus din China."
+   },
+   {
+    "id": "g5s-6",
+    "at": "final",
+    "sec": "contraste",
+    "t": "match",
+    "q": "Potrivește animalul cu locul.",
+    "pairs": [
+     [
+      "iac",
+      "Podișul Tibet"
+     ],
+     [
+      "tigru bengalez",
+      "India"
+     ],
+     [
+      "cămila bactriană",
+      "deșert temperat"
+     ],
+     [
+      "macac japonez",
+      "Japonia"
+     ]
+    ],
+    "e": "Fiecare animal e legat de un habitat."
+   },
+   {
+    "id": "g5s-7",
+    "at": "final",
+    "sec": "zone",
+    "t": "mcq",
+    "q": "Ce formațiune vegetală e specifică pădurii de mangrove?",
+    "o": [
+     "arbori cu rădăcini în aer la reflux",
+     "conifere înalte",
+     "licheni și mușchi",
+     "ierburi de stepă"
+    ],
+    "a": 0,
+    "e": "Rădăcinile ies din apă la reflux."
+   },
+   {
+    "id": "g5s-8",
+    "at": "final",
+    "sec": "contraste",
+    "t": "tf",
+    "q": "Pe munți, vegetația se schimbă și pe verticală.",
+    "a": true,
+    "e": "De aceea apar etaje de vegetație."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-china": {
+  "title": "Studiu de caz: China",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-china.html",
+  "q": [
+   {
+    "id": "gch-m1",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Care e capitala Chinei?",
+    "o": [
+     "Shanghai",
+     "Beijing",
+     "Hong Kong"
+    ],
+    "a": 1,
+    "e": "Beijing."
+   },
+   {
+    "id": "gch-m2",
+    "at": "natural",
+    "sec": "natural",
+    "t": "tf",
+    "q": "Chang Jiang și Huang He izvorăsc din Podișul Tibet.",
+    "a": true,
+    "e": "Și curg în întregime prin China."
+   },
+   {
+    "id": "gch-m3",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Ce animal e simbolul Chinei?",
+    "o": [
+     "tigrul bengalez",
+     "ursul panda",
+     "iacul"
+    ],
+    "a": 1,
+    "e": "Ursul panda."
+   },
+   {
+    "id": "gch-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care e cel mai populat oraș al Chinei?",
+    "o": [
+     "Shanghai",
+     "Beijing",
+     "Chongqing"
+    ],
+    "a": 0,
+    "e": "Shanghai."
+   },
+   {
+    "id": "gch-m5",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Populația Chinei va scădea treptat în următorii ani.",
+    "a": true,
+    "e": "1,312 mld. în 2050."
+   },
+   {
+    "id": "gch-m6",
+    "at": "economie",
+    "sec": "economie",
+    "t": "tf",
+    "q": "Economia Chinei e a doua din lume, după manual.",
+    "a": true,
+    "e": "După SUA."
+   },
+   {
+    "id": "gch-1",
+    "at": "final",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Ce loc ocupă China între statele asiatice după suprafață?",
+    "o": [
+     "primul",
+     "al doilea",
+     "al treilea",
+     "al patrulea"
+    ],
+    "a": 1,
+    "e": "După Federația Rusă."
+   },
+   {
+    "id": "gch-2",
+    "at": "final",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Cum se numește deșertul din Depresiunea Tarim?",
+    "o": [
+     "Gobi",
+     "Thar",
+     "Taklamakan",
+     "Rub al-Khali"
+    ],
+    "a": 2,
+    "e": "Taklamakan."
+   },
+   {
+    "id": "gch-3",
+    "at": "final",
+    "sec": "natural",
+    "t": "tf",
+    "q": "Cea mai mică altitudine a Chinei e în Depresiunea Turfan (−154 m).",
+    "a": true,
+    "e": "Sub nivelul Oceanului Planetar."
+   },
+   {
+    "id": "gch-4",
+    "at": "final",
+    "sec": "natural",
+    "t": "fill",
+    "q": "Fluviul ___ e numit „Fluviul Galben”, iar fluviul ___ e cel mai lung din Asia.",
+    "a": [
+     "Huang He",
+     "Chang Jiang"
+    ],
+    "o": [
+     "Huang He",
+     "Chang Jiang",
+     "Mekong",
+     "Amur"
+    ],
+    "e": "Huang He poartă loess galben; Chang Jiang e cel mai lung."
+   },
+   {
+    "id": "gch-5",
+    "at": "final",
+    "sec": "oameni",
+    "t": "num",
+    "q": "Populația Chinei: 1 425,7 mil. loc., iar în 2050 va fi 1 312 mil. loc. Cu câte milioane scade (rotunjește la întreg)?",
+    "a": 114,
+    "e": "1 425,7 − 1 312 = 113,7 ≈ 114."
+   },
+   {
+    "id": "gch-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește orașul cu ce îl face cunoscut.",
+    "pairs": [
+     [
+      "Beijing",
+      "Orașul Interzis"
+     ],
+     [
+      "Shanghai",
+      "Parisul Estului"
+     ],
+     [
+      "Xi’an",
+      "Armata de teracotă"
+     ],
+     [
+      "Lhasa",
+      "Palatul Potala"
+     ]
+    ],
+    "e": "Obiective turistice cunoscute."
+   },
+   {
+    "id": "gch-7",
+    "at": "final",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Ce ocupație practică China de milenii?",
+    "o": [
+     "creșterea viermilor de mătase",
+     "pescuitul oceanic cu nave moderne",
+     "extracția petrolului offshore",
+     "turismul de ski"
+    ],
+    "a": 0,
+    "e": "Sericicultura."
+   },
+   {
+    "id": "gch-8",
+    "at": "final",
+    "sec": "economie",
+    "t": "tf",
+    "q": "Ursul panda trăiește în pădurile de bambus din sud-est.",
+    "a": true,
+    "e": "Bambusul e hrana lui."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-clima": {
+  "title": "Clima Asiei și musonii",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-clima.html",
+  "q": [
+   {
+    "id": "g4s-m1",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Ce climă are, în general, Peninsula Arabia?",
+    "o": [
+     "ecuatorială, cu ploi tot anul",
+     "tropicală aridă, foarte uscată",
+     "subpolară, cu veri foarte reci"
+    ],
+    "a": 1,
+    "e": "Precipitații foarte reduse și diferențe mari între zi și noapte."
+   },
+   {
+    "id": "g4s-m2",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "Clima ecuatorială din Indonezia are temperaturi ridicate tot anul.",
+    "a": true,
+    "e": "Medii lunare de 25–27 °C și precipitații bogate."
+   },
+   {
+    "id": "g4s-m3",
+    "at": "factori",
+    "sec": "factori",
+    "t": "mcq",
+    "q": "De ce Pamir și Taklamakan au climate diferite, deși sunt la aceeași latitudine?",
+    "o": [
+     "Taklamakan e la poalele munților, mai caldă",
+     "Pamir e un podiș foarte înalt, deci rece",
+     "Pamir e mai aproape de ocean"
+    ],
+    "a": 1,
+    "e": "Altitudinea face Pamirul mult mai rece."
+   },
+   {
+    "id": "g4s-m4",
+    "at": "musoni",
+    "sec": "musoni",
+    "t": "tf",
+    "q": "Vara, musonul bate dinspre ocean spre uscat.",
+    "a": true,
+    "e": "De la presiune ridicată (ocean) spre presiune scăzută (uscat)."
+   },
+   {
+    "id": "g4s-m5",
+    "at": "musoni",
+    "sec": "musoni",
+    "t": "mcq",
+    "q": "Ce înseamnă cuvântul arab „mausin”?",
+    "o": [
+     "vânt de vară",
+     "ploaie torențială",
+     "anotimp"
+    ],
+    "a": 2,
+    "e": "„Anotimp”, de unde „muson”."
+   },
+   {
+    "id": "g4s-m6",
+    "at": "musoni",
+    "sec": "musoni",
+    "t": "mcq",
+    "q": "Între ce zone se formează musonii?",
+    "o": [
+     "Oceanul Arctic și nordul Siberiei de Vest",
+     "Marea Mediterană și Peninsula Asia Mică",
+     "Oceanul Indian și Asia de Sud și de Sud-Est"
+    ],
+    "a": 2,
+    "e": "Între Oceanul Indian și sudul și sud-estul Asiei."
+   },
+   {
+    "id": "g4s-1",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Care climă e specifică Arhipelagului Indonezian?",
+    "o": [
+     "tropicală aridă",
+     "mediteraneană",
+     "temperat continentală",
+     "ecuatorială"
+    ],
+    "a": 3,
+    "e": "Ecuatorială: cald și ploios tot anul."
+   },
+   {
+    "id": "g4s-2",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "tf",
+    "q": "În Asia nu există zonă de climă polară.",
+    "a": false,
+    "e": "Fals: în insulele arctice clima e polară."
+   },
+   {
+    "id": "g4s-3",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "match",
+    "q": "Potrivește clima cu locul unde apare.",
+    "pairs": [
+     [
+      "subpolar",
+      "nordul Asiei, după Cercul Polar"
+     ],
+     [
+      "mediteranean",
+      "litoralul estic al Mării Mediterane"
+     ],
+     [
+      "tropical musonic",
+      "Peninsula India"
+     ],
+     [
+      "temperat arid",
+      "Asia Centrală"
+     ]
+    ],
+    "e": "Fiecare climă are zona ei; musonică e în Peninsula India și Indochina."
+   },
+   {
+    "id": "g4s-4",
+    "at": "final",
+    "sec": "factori",
+    "t": "fill",
+    "q": "Clima unui loc depinde de latitudine, de ___ și de influența ___.",
+    "a": [
+     "altitudine",
+     "oceanelor"
+    ],
+    "o": [
+     "altitudine",
+     "oceanelor",
+     "numărul de locuitori",
+     "munților"
+    ],
+    "e": "Altitudinea și oceanele schimbă clima, nu numărul de locuitori."
+   },
+   {
+    "id": "g4s-5",
+    "at": "final",
+    "sec": "musoni",
+    "t": "mcq",
+    "q": "Ce presiune atmosferică are uscatul asiatic vara?",
+    "o": [
+     "ridicată",
+     "aceeași ca oceanul",
+     "scăzută",
+     "nu are presiune"
+    ],
+    "a": 2,
+    "e": "Uscatul se încălzește, aerul urcă, presiunea scade."
+   },
+   {
+    "id": "g4s-6",
+    "at": "final",
+    "sec": "musoni",
+    "t": "tf",
+    "q": "Musonul de iarnă bate dinspre ocean spre uscat și aduce ploi.",
+    "a": false,
+    "e": "Fals: bate dinspre uscat spre ocean, e uscat, iarna e secetă."
+   },
+   {
+    "id": "g4s-7",
+    "at": "final",
+    "sec": "musoni",
+    "t": "mcq",
+    "q": "În ce perioadă bate musonul de vară?",
+    "o": [
+     "aprilie – octombrie",
+     "noiembrie – martie",
+     "doar în luna iulie",
+     "tot timpul anului"
+    ],
+    "a": 0,
+    "e": "Aprilie – octombrie."
+   },
+   {
+    "id": "g4s-8",
+    "at": "final",
+    "sec": "musoni",
+    "t": "fill",
+    "q": "Musonii sunt vânturi ___, care își schimbă direcția după ___.",
+    "a": [
+     "periodice",
+     "sezon"
+    ],
+    "o": [
+     "periodice",
+     "sezon",
+     "constante",
+     "oră"
+    ],
+    "e": "Periodice: își schimbă direcția sezonier."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-contemporana": {
+  "title": "Asia în lumea contemporană",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-contemporana.html",
+  "q": [
+   {
+    "id": "gac-m1",
+    "at": "populatie",
+    "sec": "populatie",
+    "t": "mcq",
+    "q": "Ce numim exod rural?",
+    "o": [
+     "plecarea spre orașe",
+     "creșterea numărului satelor mici",
+     "plecarea tuturor oamenilor din țară"
+    ],
+    "a": 0,
+    "e": "Migrare de la sate la orașe."
+   },
+   {
+    "id": "gac-m2",
+    "at": "populatie",
+    "sec": "populatie",
+    "t": "tf",
+    "q": "În India, circa 15% din populație trăiește în sărăcie.",
+    "a": true,
+    "e": "Conform manualului."
+   },
+   {
+    "id": "gac-m3",
+    "at": "conflicte",
+    "sec": "conflicte",
+    "t": "mcq",
+    "q": "Între ce state e disputa pentru Kashmir?",
+    "o": [
+     "China și Japonia",
+     "India și Pakistan",
+     "Arabia Saudită și Iran"
+    ],
+    "a": 1,
+    "e": "Kashmir e disputat de India și Pakistan."
+   },
+   {
+    "id": "gac-m4",
+    "at": "conflicte",
+    "sec": "conflicte",
+    "t": "tf",
+    "q": "Războiul civil din Siria a început în 2011.",
+    "a": true,
+    "e": "Nu în 2001."
+   },
+   {
+    "id": "gac-m5",
+    "at": "matase",
+    "sec": "matase",
+    "t": "mcq",
+    "q": "Cine a lansat Noul Drum al Mătăsii?",
+    "o": [
+     "Japonia",
+     "India",
+     "China"
+    ],
+    "a": 2,
+    "e": "China, în 2013."
+   },
+   {
+    "id": "gac-m6",
+    "at": "matase",
+    "sec": "matase",
+    "t": "tf",
+    "q": "Ruta maritimă a Noului Drum al Mătăsii trece prin Canalul Suez.",
+    "a": true,
+    "e": "Și prin Malacca și Bab el-Mandeb."
+   },
+   {
+    "id": "gac-1",
+    "at": "final",
+    "sec": "populatie",
+    "t": "mcq",
+    "q": "Care dintre acestea NU e o problemă legată de creșterea populației?",
+    "o": [
+     "sărăcia din orașele foarte mari",
+     "șomajul în rândul tinerilor",
+     "exodul rural spre orașe",
+     "mai multe resurse pentru fiecare"
+    ],
+    "a": 3,
+    "e": "Celelalte sunt probleme."
+   },
+   {
+    "id": "gac-2",
+    "at": "final",
+    "sec": "populatie",
+    "t": "num",
+    "q": "Într-un oraș de 200 000 de locuitori, 15% sunt săraci. Câți?",
+    "a": 30000,
+    "e": "200 000 · 15 / 100."
+   },
+   {
+    "id": "gac-3",
+    "at": "final",
+    "sec": "conflicte",
+    "t": "fill",
+    "q": "Războiul civil din ___ a început în ___.",
+    "a": [
+     "Siria",
+     "2011"
+    ],
+    "o": [
+     "Siria",
+     "2011",
+     "India",
+     "2001"
+    ],
+    "e": "Siria, 2011."
+   },
+   {
+    "id": "gac-4",
+    "at": "final",
+    "sec": "conflicte",
+    "t": "match",
+    "q": "Potrivește zona de conflict cu statele implicate.",
+    "pairs": [
+     [
+      "Kashmir",
+      "India și Pakistan"
+     ],
+     [
+      "Peninsula Coreea",
+      "Coreea de Nord și de Sud"
+     ]
+    ],
+    "e": "Cele două disputate."
+   },
+   {
+    "id": "gac-5",
+    "at": "final",
+    "sec": "conflicte",
+    "t": "tf",
+    "q": "Afganistanul e o zonă de conflict din Asia.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "gac-6",
+    "at": "final",
+    "sec": "matase",
+    "t": "mcq",
+    "q": "Până unde duce ruta maritimă a Noului Drum al Mătăsii?",
+    "o": [
+     "Pireu și Veneția",
+     "Lagos și Dakar",
+     "New York și Boston",
+     "Sydney și Perth"
+    ],
+    "a": 0,
+    "e": "Prin Suez, spre Europa."
+   },
+   {
+    "id": "gac-7",
+    "at": "final",
+    "sec": "matase",
+    "t": "tf",
+    "q": "Noul Drum al Mătăsii a fost lansat în secolul XX.",
+    "a": false,
+    "e": "În 2013, secolul XXI."
+   },
+   {
+    "id": "gac-8",
+    "at": "final",
+    "sec": "matase",
+    "t": "mcq",
+    "q": "Între ce orașe merge calea ferată a Noului Drum al Mătăsii?",
+    "o": [
+     "Tōkyō cu orașul Paris",
+     "Delhi cu orașul Londra",
+     "Shanghai și Rotterdam",
+     "Seul cu orașul Roma"
+    ],
+    "a": 2,
+    "e": "Circa 81 000 km."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-coreea": {
+  "title": "Studiu de caz: Coreea de Nord și Coreea de Sud",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-coreea.html",
+  "q": [
+   {
+    "id": "gco-m1",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Care e cel mai înalt vârf al Peninsulei Coreea?",
+    "o": [
+     "Fuji",
+     "Everest",
+     "Paektu-san"
+    ],
+    "a": 2,
+    "e": "Paektu-san, 2 744 m."
+   },
+   {
+    "id": "gco-m2",
+    "at": "natural",
+    "sec": "natural",
+    "t": "tf",
+    "q": "Cele mai multe râuri ale peninsulei se varsă în Marea de Est.",
+    "a": true,
+    "e": "Excepție: Yalu/Amnok, la granița cu China."
+   },
+   {
+    "id": "gco-m3",
+    "at": "state",
+    "sec": "state",
+    "t": "mcq",
+    "q": "Care e capitala Coreei de Sud?",
+    "o": [
+     "Phenian",
+     "Seul",
+     "Pusan"
+    ],
+    "a": 1,
+    "e": "Seul."
+   },
+   {
+    "id": "gco-m4",
+    "at": "state",
+    "sec": "state",
+    "t": "tf",
+    "q": "Cele două state coreene sunt separate de paralela de 38° lat. N.",
+    "a": true,
+    "e": "Linia a separat cele două state."
+   },
+   {
+    "id": "gco-m5",
+    "at": "economie",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Ce marcă de electronice e legată de Coreea de Sud?",
+    "o": [
+     "Hyundai",
+     "Samsung",
+     "Toyota"
+    ],
+    "a": 1,
+    "e": "Samsung; Hyundai e marcă de autovehicule."
+   },
+   {
+    "id": "gco-m6",
+    "at": "economie",
+    "sec": "economie",
+    "t": "tf",
+    "q": "Economia Coreei de Nord e de piață și foarte performantă.",
+    "a": false,
+    "e": "E centralizată și neperformantă."
+   },
+   {
+    "id": "gco-1",
+    "at": "final",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Cum e clima în nordul Peninsulei Coreea?",
+    "o": [
+     "ecuatorială",
+     "polară",
+     "temperat continentală",
+     "mediteraneană"
+    ],
+    "a": 2,
+    "e": "Cu influențe oceanice pe fațada estică."
+   },
+   {
+    "id": "gco-2",
+    "at": "final",
+    "sec": "natural",
+    "t": "fill",
+    "q": "Marea de ___ e la est de peninsulă, iar la vest e Marea ___.",
+    "a": [
+     "Est",
+     "Galbenă"
+    ],
+    "o": [
+     "Est",
+     "Galbenă",
+     "Neagră",
+     "Roșie"
+    ],
+    "e": "Marea de Est și Marea Galbenă."
+   },
+   {
+    "id": "gco-3",
+    "at": "final",
+    "sec": "state",
+    "t": "num",
+    "q": "Coreea de Nord are 122 762 km², Coreea de Sud 99 720 km². Cu câți km² e mai mare Nordul?",
+    "a": 23042,
+    "e": "122 762 − 99 720 = 23 042."
+   },
+   {
+    "id": "gco-4",
+    "at": "final",
+    "sec": "state",
+    "t": "match",
+    "q": "Potrivește capitala cu statul.",
+    "pairs": [
+     [
+      "Phenian",
+      "Coreea de Nord"
+     ],
+     [
+      "Seul",
+      "Coreea de Sud"
+     ]
+    ],
+    "e": "Cele două capitale."
+   },
+   {
+    "id": "gco-5",
+    "at": "final",
+    "sec": "state",
+    "t": "mcq",
+    "q": "Unde e concentrată populația în ambele state?",
+    "o": [
+     "numai în munții din nord",
+     "pe țărmuri și în văile din vest",
+     "doar în centru, pe vârfuri",
+     "numai pe insule mici"
+    ],
+    "a": 1,
+    "e": "Acolo relieful e mai jos."
+   },
+   {
+    "id": "gco-6",
+    "at": "final",
+    "sec": "economie",
+    "t": "tf",
+    "q": "Coreea de Sud e un mare producător mondial de oțel și de nave.",
+    "a": true,
+    "e": "Și de autovehicule și electronice."
+   },
+   {
+    "id": "gco-7",
+    "at": "final",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Care din acestea e un port mare al Coreei de Sud?",
+    "o": [
+     "Pusan",
+     "Phenian",
+     "Seul",
+     "Tōkyō"
+    ],
+    "a": 0,
+    "e": "Pusan; Seul-Inchŏn e aeroportul."
+   },
+   {
+    "id": "gco-8",
+    "at": "final",
+    "sec": "economie",
+    "t": "tf",
+    "q": "Coreea de Nord e stat democratic cu economie de piață.",
+    "a": false,
+    "e": "E stat comunist, cu economie centralizată."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-diversitate": {
+  "title": "Diversitatea umană a Asiei",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-diversitate.html",
+  "q": [
+   {
+    "id": "g7s-m1",
+    "at": "populatie",
+    "sec": "populatie",
+    "t": "mcq",
+    "q": "Câți locuitori are Asia, după manual (2023)?",
+    "o": [
+     "peste 4,75 miliarde",
+     "peste 1,7 miliarde",
+     "peste 475 milioane"
+    ],
+    "a": 0,
+    "e": "Peste 4,75 miliarde."
+   },
+   {
+    "id": "g7s-m2",
+    "at": "populatie",
+    "sec": "populatie",
+    "t": "tf",
+    "q": "Statele cu mulți imigranți (peste 30%) sunt cele din jurul Golfului Persic.",
+    "a": true,
+    "e": "Arabia Saudită, Bahrain, Emiratele Arabe Unite, Kuweit, Oman, Qatar."
+   },
+   {
+    "id": "g7s-m3",
+    "at": "etnii",
+    "sec": "etnii",
+    "t": "match",
+    "q": "Potrivește statul cu numărul grupurilor etnice.",
+    "pairs": [
+     [
+      "China",
+      "56 de grupuri oficiale"
+     ],
+     [
+      "Myanmar",
+      "135 de grupuri oficiale"
+     ],
+     [
+      "India",
+      "circa 2 000 de grupuri"
+     ]
+    ],
+    "e": "Indonezia are circa 1 300."
+   },
+   {
+    "id": "g7s-m4",
+    "at": "etnii",
+    "sec": "etnii",
+    "t": "mcq",
+    "q": "În ce familie lingvistică intră chineza și tibetana?",
+    "o": [
+     "altaică",
+     "afro-asiatică",
+     "sino-tibetană"
+    ],
+    "a": 2,
+    "e": "Sino-tibetană."
+   },
+   {
+    "id": "g7s-m5",
+    "at": "religii",
+    "sec": "religii",
+    "t": "tf",
+    "q": "Budismul a apărut în Asia.",
+    "a": true,
+    "e": "Alături de creștinism și islam, marile religii au apărut în Asia."
+   },
+   {
+    "id": "g7s-m6",
+    "at": "religii",
+    "sec": "religii",
+    "t": "mcq",
+    "q": "Ce religie etnică e tipică Japoniei?",
+    "o": [
+     "confucianismul",
+     "șintoismul",
+     "iudaismul"
+    ],
+    "a": 1,
+    "e": "Șintoismul."
+   },
+   {
+    "id": "g7s-1",
+    "at": "final",
+    "sec": "populatie",
+    "t": "mcq",
+    "q": "Care dintre acestea NU provoacă deplasări masive de populație în Asia?",
+    "o": [
+     "conflictele armate din regiune",
+     "terorismul și violența",
+     "catastrofele naturale grave",
+     "numărul mare de librării"
+    ],
+    "a": 3,
+    "e": "Conflictele, terorismul și catastrofele naturale determină migrații."
+   },
+   {
+    "id": "g7s-2",
+    "at": "final",
+    "sec": "populatie",
+    "t": "tf",
+    "q": "Trăsăturile exterioare diferite arată că oamenii nu sunt egali.",
+    "a": false,
+    "e": "Fals: toți oamenii sunt egali."
+   },
+   {
+    "id": "g7s-3",
+    "at": "final",
+    "sec": "etnii",
+    "t": "fill",
+    "q": "În China, etnia majoritară sunt ___, iar în Asia se vorbesc aproximativ ___ de limbi.",
+    "a": [
+     "han",
+     "2 300"
+    ],
+    "o": [
+     "han",
+     "2 300",
+     "yi",
+     "230"
+    ],
+    "e": "Han sunt majoritari în China; Asia are aproximativ 2 300 de limbi."
+   },
+   {
+    "id": "g7s-4",
+    "at": "final",
+    "sec": "etnii",
+    "t": "match",
+    "q": "Potrivește familia lingvistică cu exemple de limbi.",
+    "pairs": [
+     [
+      "indo-europeană",
+      "rusa, hindi"
+     ],
+     [
+      "sino-tibetană",
+      "chineza, tibetana"
+     ],
+     [
+      "altaică",
+      "turca, mongola"
+     ],
+     [
+      "afro-asiatică",
+      "araba, ebraica"
+     ]
+    ],
+    "e": "Fiecare familie are limbile ei."
+   },
+   {
+    "id": "g7s-5",
+    "at": "final",
+    "sec": "etnii",
+    "t": "mcq",
+    "q": "Cum se numesc cei mai izolați locuitori, din Insulele Andaman?",
+    "o": [
+     "sentinelezii",
+     "hui din China",
+     "bamarii din Myanmar",
+     "ainu din Japonia"
+    ],
+    "a": 0,
+    "e": "Sentinelezii, ultimul trib preneolitic."
+   },
+   {
+    "id": "g7s-6",
+    "at": "final",
+    "sec": "religii",
+    "t": "mcq",
+    "q": "Ce religie are 79,8% dintre locuitorii Indiei?",
+    "o": [
+     "islamul",
+     "hinduismul",
+     "creștinismul",
+     "budismul"
+    ],
+    "a": 1,
+    "e": "Hinduismul."
+   },
+   {
+    "id": "g7s-7",
+    "at": "final",
+    "sec": "religii",
+    "t": "tf",
+    "q": "Ceaiul, busola și mătasea își au originea în China.",
+    "a": true,
+    "e": "Tot de aici vine și bonsaiul, perfecționat în Japonia."
+   },
+   {
+    "id": "g7s-8",
+    "at": "final",
+    "sec": "religii",
+    "t": "match",
+    "q": "Potrivește religia cu locul ei de răspândire.",
+    "pairs": [
+     [
+      "șintoism",
+      "Japonia"
+     ],
+     [
+      "iudaism",
+      "Israel"
+     ],
+     [
+      "confucianism",
+      "China"
+     ]
+    ],
+    "e": "Șintoismul e în Japonia, iudaismul în Israel, confucianismul în China."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-economie": {
+  "title": "Activitățile economice și contrastele economice din Asia",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-economie.html",
+  "q": [
+   {
+    "id": "g10s-m1",
+    "at": "agricultura",
+    "sec": "agricultura",
+    "t": "mcq",
+    "q": "Care agricultură are producții destinate vânzării?",
+    "o": [
+     "agricultura comercială",
+     "agricultura de subzistență",
+     "agricultura extensivă a nomazilor"
+    ],
+    "a": 0,
+    "e": "Cea comercială."
+   },
+   {
+    "id": "g10s-m2",
+    "at": "agricultura",
+    "sec": "agricultura",
+    "t": "tf",
+    "q": "Păstoritul nomad e o formă de agricultură de subzistență.",
+    "a": true,
+    "e": "Producții reduse, pentru traiul familiei."
+   },
+   {
+    "id": "g10s-m3",
+    "at": "industria",
+    "sec": "industria",
+    "t": "mcq",
+    "q": "Unde sunt mai dezvoltate ramurile extractive?",
+    "o": [
+     "în Asia Centrală, fără petrol",
+     "în zona Golfului Persic",
+     "doar în Japonia"
+    ],
+    "a": 1,
+    "e": "Arabia Saudită, Iran, Irak, Kuweit, Emiratele Arabe Unite."
+   },
+   {
+    "id": "g10s-m4",
+    "at": "industria",
+    "sec": "industria",
+    "t": "match",
+    "q": "Potrivește industria cu un stat lider.",
+    "pairs": [
+     [
+      "navală",
+      "Coreea de Sud"
+     ],
+     [
+      "îmbrăcăminte",
+      "Bangladesh"
+     ],
+     [
+      "autovehicule",
+      "Japonia"
+     ]
+    ],
+    "e": "Mai multe state sunt lideri în aceeași ramură."
+   },
+   {
+    "id": "g10s-m5",
+    "at": "servicii",
+    "sec": "servicii",
+    "t": "tf",
+    "q": "Trenurile maglev folosesc levitația magnetică.",
+    "a": true,
+    "e": "Forțe magnetice ridică și propulsează vehiculul."
+   },
+   {
+    "id": "g10s-m6",
+    "at": "servicii",
+    "sec": "servicii",
+    "t": "mcq",
+    "q": "Care dintre aceste orașe e un important port asiatic, citat în manual?",
+    "o": [
+     "Shanghai",
+     "Rotterdam",
+     "Marsilia"
+    ],
+    "a": 0,
+    "e": "Shanghai, alături de Singapore."
+   },
+   {
+    "id": "g10s-1",
+    "at": "final",
+    "sec": "agricultura",
+    "t": "mcq",
+    "q": "Care dintre acestea ține de agricultura comercială?",
+    "o": [
+     "munca directă, cu producții mici și neirigate",
+     "păstoritul nomad, cu animale mutate sezonier",
+     "mecanizarea, chimizarea și irigațiile",
+     "cultura extensivă, pe terenuri neirigate"
+    ],
+    "a": 2,
+    "e": "Mecanizare, chimizare, irigații."
+   },
+   {
+    "id": "g10s-2",
+    "at": "final",
+    "sec": "agricultura",
+    "t": "tf",
+    "q": "Culturile de orez sunt cele mai întinse din lume în estul și sud-estul Asiei.",
+    "a": true,
+    "e": "Regiuni musonice."
+   },
+   {
+    "id": "g10s-3",
+    "at": "final",
+    "sec": "agricultura",
+    "t": "fill",
+    "q": "Agricultura ___ este intensivă și pentru vânzare, iar cea de ___ este extensivă.",
+    "a": [
+     "comercială",
+     "subzistență"
+    ],
+    "o": [
+     "comercială",
+     "subzistență",
+     "nomadă",
+     "industrială"
+    ],
+    "e": "Comercială vs. subzistență."
+   },
+   {
+    "id": "g10s-4",
+    "at": "final",
+    "sec": "industria",
+    "t": "match",
+    "q": "Potrivește ramura industrială cu produsul.",
+    "pairs": [
+     [
+      "navală",
+      "nave"
+     ],
+     [
+      "electronică",
+      "aparatură electronică"
+     ],
+     [
+      "metalurgică",
+      "oțel"
+     ],
+     [
+      "textilă",
+      "îmbrăcăminte"
+     ]
+    ],
+    "e": "Fiecare ramură produce bunuri diferite."
+   },
+   {
+    "id": "g10s-5",
+    "at": "final",
+    "sec": "industria",
+    "t": "mcq",
+    "q": "În ce regiune sunt mai dezvoltate industriile prelucrătoare?",
+    "o": [
+     "Asia Centrală, în zonele aride",
+     "Asia de Nord, lângă Cercul Polar",
+     "Asia de Vest, în zona petrolului",
+     "Asia de Est și de Sud-Est"
+    ],
+    "a": 3,
+    "e": "Japonia, China, Coreea de Sud, Indonezia, Thailanda."
+   },
+   {
+    "id": "g10s-6",
+    "at": "final",
+    "sec": "servicii",
+    "t": "mcq",
+    "q": "Care tip de căi de comunicație e dezvoltat și răspândit mai uniform decât celelalte?",
+    "o": [
+     "feroviar",
+     "rutier",
+     "fluvial",
+     "aerian"
+    ],
+    "a": 1,
+    "e": "Rețeaua rutieră e mai bine repartizată decât cea feroviară."
+   },
+   {
+    "id": "g10s-7",
+    "at": "final",
+    "sec": "servicii",
+    "t": "tf",
+    "q": "Japonia e o mare putere economică, deși nu are resurse naturale importante.",
+    "a": true,
+    "e": "Pentru că are industrie tehnologică, nu pentru resurse."
+   },
+   {
+    "id": "g10s-8",
+    "at": "final",
+    "sec": "servicii",
+    "t": "tf",
+    "q": "Asia nu are contraste economice mari între state.",
+    "a": false,
+    "e": "Fals: de la China și Japonia până la Tadjikistan, Yemen sau Laos."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-harta-politica": {
+  "title": "Harta politică a Asiei",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-harta-politica.html",
+  "q": [
+   {
+    "id": "g6s-m1",
+    "at": "state",
+    "sec": "state",
+    "t": "mcq",
+    "q": "Câte state are Asia, după manual?",
+    "o": [
+     "37",
+     "47",
+     "57"
+    ],
+    "a": 1,
+    "e": "47 de state, plus teritorii cu statut special."
+   },
+   {
+    "id": "g6s-m2",
+    "at": "state",
+    "sec": "state",
+    "t": "tf",
+    "q": "Majoritatea statelor Asiei sunt monarhii.",
+    "a": false,
+    "e": "Fals: majoritatea sunt republici."
+   },
+   {
+    "id": "g6s-m3",
+    "at": "schimbari",
+    "sec": "schimbari",
+    "t": "mcq",
+    "q": "Care e cel mai întins stat provenit din URSS?",
+    "o": [
+     "Kazahstan",
+     "Federația Rusă",
+     "Uzbekistan"
+    ],
+    "a": 1,
+    "e": "Federația Rusă, care are teritoriu și în Europa."
+   },
+   {
+    "id": "g6s-m4",
+    "at": "schimbari",
+    "sec": "schimbari",
+    "t": "match",
+    "q": "Potrivește statul cu situația lui.",
+    "pairs": [
+     [
+      "Timorul de Est",
+      "cel mai nou stat asiatic"
+     ],
+     [
+      "Turcia",
+      "transcontinental"
+     ],
+     [
+      "Indonezia",
+      "fostă colonie olandeză"
+     ]
+    ],
+    "e": "Timorul de Est a fost recunoscut independent în 2002."
+   },
+   {
+    "id": "g6s-m5",
+    "at": "monarhii",
+    "sec": "monarhii",
+    "t": "mcq",
+    "q": "Ce stat monarhie e izolat, la poalele Himalayei?",
+    "o": [
+     "Bhutan",
+     "Qatar",
+     "Japonia",
+     "Thailanda"
+    ],
+    "a": 0,
+    "e": "Bhutan."
+   },
+   {
+    "id": "g6s-m6",
+    "at": "monarhii",
+    "sec": "monarhii",
+    "t": "tf",
+    "q": "Japonia, Thailanda și Malaysia sunt monarhii.",
+    "a": true,
+    "e": "Împreună cu Cambodgia și Brunei formează cele cinci din zona pacifică."
+   },
+   {
+    "id": "g6s-1",
+    "at": "final",
+    "sec": "state",
+    "t": "mcq",
+    "q": "Cum se numește vechea denumire pentru estul și sud-estul Asiei?",
+    "o": [
+     "Orientul Mijlociu",
+     "Orientul Apropiat",
+     "Extremul Orient",
+     "Orientul Arabic"
+    ],
+    "a": 2,
+    "e": "Extremul Orient (Orientul Îndepărtat)."
+   },
+   {
+    "id": "g6s-2",
+    "at": "final",
+    "sec": "state",
+    "t": "tf",
+    "q": "Taiwan e recunoscut ca stat independent atât de China, cât și de majoritatea statelor lumii.",
+    "a": false,
+    "e": "Fals: independența nu e recunoscută nici de China, nici de majoritatea statelor."
+   },
+   {
+    "id": "g6s-3",
+    "at": "final",
+    "sec": "schimbari",
+    "t": "fill",
+    "q": "Statul care are Moscova drept capitală se numește ___, iar în sud-est cel mai nou stat e ___ de Est.",
+    "a": [
+     "Federația Rusă",
+     "Timorul"
+    ],
+    "o": [
+     "Federația Rusă",
+     "Timorul",
+     "Kazahstanul",
+     "Bangladesh"
+    ],
+    "e": "Moscova e capitala Federației Rusă; Timorul de Est e cel mai nou stat."
+   },
+   {
+    "id": "g6s-4",
+    "at": "final",
+    "sec": "schimbari",
+    "t": "match",
+    "q": "Potrivește exemplul cu situația lui.",
+    "pairs": [
+     [
+      "Sinai",
+      "peninsulă asiatică, politic egipteană"
+     ],
+     [
+      "Cipru",
+      "în UE, considerat european"
+     ],
+     [
+      "Nahicevan",
+      "exclavă a Azerbaidjanului"
+     ]
+    ],
+    "e": "Limitele fizice nu coincid mereu cu cele politice."
+   },
+   {
+    "id": "g6s-5",
+    "at": "final",
+    "sec": "schimbari",
+    "t": "mcq",
+    "q": "Care dintre aceste state e transcontinental?",
+    "o": [
+     "Japonia",
+     "India",
+     "Turcia",
+     "Thailanda"
+    ],
+    "a": 2,
+    "e": "Turcia are teritoriu și în Asia, și în Europa."
+   },
+   {
+    "id": "g6s-6",
+    "at": "final",
+    "sec": "monarhii",
+    "t": "num",
+    "q": "Asia are 7 monarhii în aria arabă, 5 în zona pacifică și Bhutan. Câte monarhii are în total?",
+    "a": 13,
+    "e": "7 + 5 + 1 = 13."
+   },
+   {
+    "id": "g6s-7",
+    "at": "final",
+    "sec": "monarhii",
+    "t": "tf",
+    "q": "Qatar și Kuweit sunt monarhii din aria arabă.",
+    "a": true,
+    "e": "Fac parte din cele șapte monarhii arabe."
+   },
+   {
+    "id": "g6s-8",
+    "at": "final",
+    "sec": "state",
+    "t": "mcq",
+    "q": "Cum se numește teritoriul unui stat aflat în afara frontierelor lui?",
+    "o": [
+     "enclavă",
+     "exclavă",
+     "arhipelag",
+     "peninsulă"
+    ],
+    "a": 1,
+    "e": "Exclavă; Nahicevanul e exclava Azerbaidjanului."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-hidrografia": {
+  "title": "Hidrografia Asiei: fluvii și lacuri",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-hidrografia.html",
+  "q": [
+   {
+    "id": "g3s-m1",
+    "at": "ape",
+    "sec": "ape",
+    "t": "mcq",
+    "q": "Ce este o regiune endoreică?",
+    "o": [
+     "o regiune în care apele se pierd sau se varsă în lacuri, fără să ajungă la ocean",
+     "o regiune cu ape care se varsă toate în ocean",
+     "o regiune acoperită doar de ghețari"
+    ],
+    "a": 0,
+    "e": "Aproape jumătate din Asia e endoreică."
+   },
+   {
+    "id": "g3s-m2",
+    "at": "ape",
+    "sec": "ape",
+    "t": "tf",
+    "q": "Izvoarele termale și gheizerele sunt frecvente în Peninsula Kamceatka.",
+    "a": true,
+    "e": "Apele subterane ies la zi acolo ca izvoare termale și gheizere."
+   },
+   {
+    "id": "g3s-m3",
+    "at": "fluvii",
+    "sec": "fluvii",
+    "t": "mcq",
+    "q": "Din ce unitate de relief izvorăsc Chang Jiang, Huang He și Mekong?",
+    "o": [
+     "Himalaya",
+     "Podișul Tibet",
+     "Munții Altai",
+     "Munții Ural"
+    ],
+    "a": 1,
+    "e": "Din Podișul Tibet; Indus, Gange și Brahmaputra izvorăsc din Himalaya."
+   },
+   {
+    "id": "g3s-m4",
+    "at": "fluvii",
+    "sec": "fluvii",
+    "t": "match",
+    "q": "Potrivește fluviul cu oceanul spre care curge.",
+    "pairs": [
+     [
+      "Lena",
+      "Arctic"
+     ],
+     [
+      "Huang He",
+      "Pacific"
+     ],
+     [
+      "Indus",
+      "Indian"
+     ]
+    ],
+    "e": "Lena curge spre Arctic, Huang He spre Pacific, Indusul spre Indian."
+   },
+   {
+    "id": "g3s-m5",
+    "at": "lacuri",
+    "sec": "lacuri",
+    "t": "mcq",
+    "q": "Care este cel mai adânc lac din lume?",
+    "o": [
+     "Marea Caspică",
+     "Marea Moartă",
+     "Baikal"
+    ],
+    "a": 2,
+    "e": "Baikal, cu 1 642 m."
+   },
+   {
+    "id": "g3s-m6",
+    "at": "lacuri",
+    "sec": "lacuri",
+    "t": "tf",
+    "q": "Lacul Sarez s-a format printr-un baraj natural, după un cutremur.",
+    "a": true,
+    "e": "Cutremurul din 1911 a declanșat o alunecare care a blocat râul Murgab."
+   },
+   {
+    "id": "g3s-1",
+    "at": "final",
+    "sec": "ape",
+    "t": "mcq",
+    "q": "Ce parte din resursele de apă ale Terrei are Asia?",
+    "o": [
+     "aproximativ 31%",
+     "aproximativ 3%",
+     "aproximativ 61%",
+     "aproximativ 11%"
+    ],
+    "a": 0,
+    "e": "Aproximativ 31%."
+   },
+   {
+    "id": "g3s-2",
+    "at": "final",
+    "sec": "fluvii",
+    "t": "mcq",
+    "q": "Care fluviu asiatic are cel mai lung estuar din lume?",
+    "o": [
+     "Huang He",
+     "Mekong",
+     "Obi",
+     "Eufrat"
+    ],
+    "a": 2,
+    "e": "Obi, cu un estuar de 800 km."
+   },
+   {
+    "id": "g3s-3",
+    "at": "final",
+    "sec": "fluvii",
+    "t": "num",
+    "q": "Debitul mediu al fluviului Chang Jiang e 30 146 m³/s. Un alt fluviu are un debit cu 17 257 m³/s mai mic. Care e debitul lui, în m³/s?",
+    "a": 12889,
+    "e": "30 146 − 17 257 = 12 889 m³/s."
+   },
+   {
+    "id": "g3s-4",
+    "at": "final",
+    "sec": "fluvii",
+    "t": "fill",
+    "q": "Gangele și Brahmaputra formează o ___ comună, cea mai mare din lume, iar în Câmpia Mesopotamiei curg ___ și Eufratul.",
+    "a": [
+     "deltă",
+     "Tigrul"
+    ],
+    "o": [
+     "deltă",
+     "Tigrul",
+     "Obi",
+     "estuar"
+    ],
+    "e": "Delta Gange–Brahmaputra e cea mai mare din lume; Tigrul și Eufratul străbat Mesopotamia."
+   },
+   {
+    "id": "g3s-5",
+    "at": "final",
+    "sec": "lacuri",
+    "t": "match",
+    "q": "Potrivește lacul cu felul în care s-a format.",
+    "pairs": [
+     [
+      "Toba",
+      "vulcanic"
+     ],
+     [
+      "Sarez",
+      "baraj natural"
+     ],
+     [
+      "Obruk",
+      "carstic"
+     ],
+     [
+      "Bukhtarma",
+      "antropic"
+     ]
+    ],
+    "e": "Toba e în craterul unui vulcan, Sarez e blocat de o alunecare, Obruk e în rocă dizolvată, Bukhtarma e în spatele unui baraj."
+   },
+   {
+    "id": "g3s-6",
+    "at": "final",
+    "sec": "lacuri",
+    "t": "mcq",
+    "q": "Care lac asiatic a secat în cea mai mare parte, lăsând Deșertul Aralkum?",
+    "o": [
+     "Baikal",
+     "Aral",
+     "Balhaș",
+     "Van"
+    ],
+    "a": 1,
+    "e": "Aral, considerat cea mai mare catastrofă ecologică a lumii contemporane."
+   },
+   {
+    "id": "g3s-7",
+    "at": "final",
+    "sec": "lacuri",
+    "t": "tf",
+    "q": "Marea Caspică e un lac, deși poartă numele de „mare”.",
+    "a": true,
+    "e": "E închisă, fără legătură cu Oceanul Planetar."
+   },
+   {
+    "id": "g3s-8",
+    "at": "final",
+    "sec": "ape",
+    "t": "tf",
+    "q": "Asia nu are regiuni cu ape care nu ajung la ocean.",
+    "a": false,
+    "e": "Fals: aproape jumătate din teritoriu e endoreic."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-india": {
+  "title": "Studiu de caz: India",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-india.html",
+  "q": [
+   {
+    "id": "gin-m1",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Care e cel mai înalt vârf al Indiei?",
+    "o": [
+     "Everest",
+     "Kangchenjunga",
+     "Fuji"
+    ],
+    "a": 1,
+    "e": "Kangchenjunga, 8 585 m."
+   },
+   {
+    "id": "gin-m2",
+    "at": "natural",
+    "sec": "natural",
+    "t": "tf",
+    "q": "Podișul Deccan e un rest al vechiului continent Gondwana.",
+    "a": true,
+    "e": "E încadrat de Ghații de Vest și de Est."
+   },
+   {
+    "id": "gin-m3",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Câți oameni are India, după manual (2023)?",
+    "o": [
+     "1,428 miliarde",
+     "428 milioane",
+     "14,28 miliarde"
+    ],
+    "a": 0,
+    "e": "1,428 miliarde, cel mai populat stat."
+   },
+   {
+    "id": "gin-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Densitatea populației e foarte mare în Câmpia Gangelui.",
+    "a": true,
+    "e": "Peste 1 000 loc./km²."
+   },
+   {
+    "id": "gin-m5",
+    "at": "economie",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Ce loc ocupă India în lume la producția de lapte?",
+    "o": [
+     "1",
+     "2",
+     "5"
+    ],
+    "a": 0,
+    "e": "Locul 1, la lapte, leguminoase și condimente."
+   },
+   {
+    "id": "gin-m6",
+    "at": "economie",
+    "sec": "economie",
+    "t": "match",
+    "q": "Potrivește orașul cu ce e cunoscut.",
+    "pairs": [
+     [
+      "Mumbai",
+      "Bollywood"
+     ],
+     [
+      "Agra",
+      "Taj Mahal"
+     ],
+     [
+      "New Delhi",
+      "capitala"
+     ]
+    ],
+    "e": "New Delhi e capitala; Mumbai, centrul financiar."
+   },
+   {
+    "id": "gin-1",
+    "at": "final",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Ce climă are în cea mai mare parte India?",
+    "o": [
+     "ecuatorială",
+     "temperat continentală",
+     "subpolară",
+     "tropical-musonică"
+    ],
+    "a": 3,
+    "e": "Cu nuanțe de ariditate în interiorul Deccanului."
+   },
+   {
+    "id": "gin-2",
+    "at": "final",
+    "sec": "natural",
+    "t": "fill",
+    "q": "Gangele și ___ formează o deltă comună, iar în nord-vest curge ___.",
+    "a": [
+     "Brahmaputra",
+     "Indusul"
+    ],
+    "o": [
+     "Brahmaputra",
+     "Indusul",
+     "Godavari",
+     "Obi"
+    ],
+    "e": "Cea mai mare deltă din lume; Indusul în nord-vest."
+   },
+   {
+    "id": "gin-3",
+    "at": "final",
+    "sec": "natural",
+    "t": "num",
+    "q": "India se întinde între 37°6′ N și 8°4′ N. Câte grade întregi de latitudine? (rotunjește în jos)",
+    "a": 29,
+    "e": "37°6′ − 8°4′ = 29°2′, deci 29 de grade întregi."
+   },
+   {
+    "id": "gin-4",
+    "at": "final",
+    "sec": "oameni",
+    "t": "match",
+    "q": "Potrivește megaorașul cu populația lui.",
+    "pairs": [
+     [
+      "New Delhi",
+      "32,9 mil."
+     ],
+     [
+      "Mumbai",
+      "21,2 mil."
+     ],
+     [
+      "Kolkata",
+      "15,3 mil."
+     ],
+     [
+      "Hyderabad",
+      "10,8 mil."
+     ]
+    ],
+    "e": "Datele sunt din manual."
+   },
+   {
+    "id": "gin-5",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care e religia majoritară în India (79,8%)?",
+    "o": [
+     "islamul",
+     "hinduismul",
+     "creștinismul",
+     "budismul"
+    ],
+    "a": 1,
+    "e": "Hinduismul."
+   },
+   {
+    "id": "gin-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Limbile oficiale de comunicare la nivel național sunt hindi și engleza.",
+    "a": true,
+    "e": "Există circa 40 de limbi naționale."
+   },
+   {
+    "id": "gin-7",
+    "at": "final",
+    "sec": "economie",
+    "t": "tf",
+    "q": "India e cel mai mare prelucrător de diamante.",
+    "a": true,
+    "e": "Industria bijuteriilor e importantă."
+   },
+   {
+    "id": "gin-8",
+    "at": "final",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Unde e Taj Mahal?",
+    "o": [
+     "Mumbai",
+     "Bangalore",
+     "Agra",
+     "Chennai"
+    ],
+    "a": 2,
+    "e": "Agra."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-japonia": {
+  "title": "Studiu de caz: Japonia",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-japonia.html",
+  "q": [
+   {
+    "id": "gja-m1",
+    "at": "natural",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Câte insule mari are Japonia?",
+    "o": [
+     "doar trei",
+     "patru",
+     "peste zece"
+    ],
+    "a": 1,
+    "e": "Hokkaidō, Honshū, Shikoku, Kyūshū."
+   },
+   {
+    "id": "gja-m2",
+    "at": "natural",
+    "sec": "natural",
+    "t": "tf",
+    "q": "Fuji e cel mai înalt vârf din Japonia.",
+    "a": true,
+    "e": "3 776 m."
+   },
+   {
+    "id": "gja-m3",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care e cel mai mare oraș al Japoniei și al lumii?",
+    "o": [
+     "Osaka",
+     "Kyōtō",
+     "Tōkyō"
+    ],
+    "a": 2,
+    "e": "Tōkyō."
+   },
+   {
+    "id": "gja-m4",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Populația Japoniei scade treptat.",
+    "a": true,
+    "e": "Spor natural negativ și îmbătrânire."
+   },
+   {
+    "id": "gja-m5",
+    "at": "economie",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Ce parte din roboții industriali ai lumii are Japonia?",
+    "o": [
+     "10%",
+     "30%",
+     "60%"
+    ],
+    "a": 2,
+    "e": "60%."
+   },
+   {
+    "id": "gja-m6",
+    "at": "economie",
+    "sec": "economie",
+    "t": "match",
+    "q": "Potrivește elementul cu ce reprezintă.",
+    "pairs": [
+     [
+      "Shinkansen",
+      "tren de mare viteză"
+     ],
+     [
+      "Seikan",
+      "tunel"
+     ],
+     [
+      "Kantō",
+      "câmpie"
+     ]
+    ],
+    "e": "Seikan leagă Honshū de Hokkaidō."
+   },
+   {
+    "id": "gja-1",
+    "at": "final",
+    "sec": "natural",
+    "t": "mcq",
+    "q": "Cum a luat naștere relieful Japoniei?",
+    "o": [
+     "din coliziunea Plăcii Indiene cu cea Eurasiatică, ca la Himalaya",
+     "la contactul dintre Placa Eurasiatică și Placa Pacifică",
+     "din ciocnirea Africii cu partea de sud a Asiei, acum milioane de ani",
+     "din erodarea Podișului Tibet de către ghețari și râuri"
+    ],
+    "a": 1,
+    "e": "Placa Eurasiatică și cea Pacifică."
+   },
+   {
+    "id": "gja-2",
+    "at": "final",
+    "sec": "natural",
+    "t": "tf",
+    "q": "În Japonia sunt frecvente taifunurile.",
+    "a": true,
+    "e": "Sunt furtuni tropicale cu efecte distrugătoare."
+   },
+   {
+    "id": "gja-3",
+    "at": "final",
+    "sec": "natural",
+    "t": "fill",
+    "q": "Cel mai extins lac din Japonia este ___, iar insula cea mai mare este ___.",
+    "a": [
+     "Biwa",
+     "Honshū"
+    ],
+    "o": [
+     "Biwa",
+     "Honshū",
+     "Toya",
+     "Hokkaidō"
+    ],
+    "e": "Biwa e cel mai extins lac; Honshū e insula centrală, cea mai mare."
+   },
+   {
+    "id": "gja-4",
+    "at": "final",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Aproape jumătate din populația Japoniei trăiește în megalopolisul Tokaidō.",
+    "a": true,
+    "e": "Tōkyō, Nagoya, Osaka, apoi Kitakyūshū și Fukuoka."
+   },
+   {
+    "id": "gja-5",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Cine alcătuiește peste 98% din populația Japoniei?",
+    "o": [
+     "japonezii yamato",
+     "ainu din Hokkaidō",
+     "coreenii din Japonia",
+     "filipinezii din arhipelag"
+    ],
+    "a": 0,
+    "e": "Yamato; restul sunt coreeni, filipinezi, ainu ș.a."
+   },
+   {
+    "id": "gja-6",
+    "at": "final",
+    "sec": "economie",
+    "t": "tf",
+    "q": "Japonia e bogată în resurse naturale.",
+    "a": false,
+    "e": "Fals: depinde de importuri de alimente și carburanți."
+   },
+   {
+    "id": "gja-7",
+    "at": "final",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Ce e Seikan?",
+    "o": [
+     "un vulcan activ din nordul insulei Hokkaidō",
+     "un tunel de 54 km între Honshū și Hokkaidō",
+     "un lac tectonic foarte adânc din insula Honshū",
+     "un oraș port din sudul insulei Kyūshū"
+    ],
+    "a": 1,
+    "e": "Tunelul Seikan."
+   },
+   {
+    "id": "gja-8",
+    "at": "final",
+    "sec": "economie",
+    "t": "match",
+    "q": "Potrivește orașul cu rolul lui.",
+    "pairs": [
+     [
+      "Tōkyō",
+      "capitala"
+     ],
+     [
+      "Yokohama",
+      "primul port"
+     ],
+     [
+      "Kyōtō",
+      "fosta capitală"
+     ]
+    ],
+    "e": "Orașe importante ale Japoniei."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-orase": {
+  "title": "Marile aglomerări umane ale Asiei",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-orase.html",
+  "q": [
+   {
+    "id": "g8s-m1",
+    "at": "repartitie",
+    "sec": "repartitie",
+    "t": "mcq",
+    "q": "Care regiune a Asiei are cea mai mare populație (2 017 mil.)?",
+    "o": [
+     "Asia de Est",
+     "Asia de Sud",
+     "Asia de Sud-Est"
+    ],
+    "a": 1,
+    "e": "Asia de Sud; Asia de Est are 1 662 mil."
+   },
+   {
+    "id": "g8s-m2",
+    "at": "repartitie",
+    "sec": "repartitie",
+    "t": "tf",
+    "q": "Asia de Est și Asia de Sud au împreună peste 75% din populația Asiei.",
+    "a": true,
+    "e": "Aproape 77%."
+   },
+   {
+    "id": "g8s-m3",
+    "at": "orase",
+    "sec": "orase",
+    "t": "mcq",
+    "q": "Câte megaorașe avea Asia în 2023?",
+    "o": [
+     "15",
+     "21",
+     "341"
+    ],
+    "a": 1,
+    "e": "21; 341 sunt orașele cu peste un milion."
+   },
+   {
+    "id": "g8s-m4",
+    "at": "orase",
+    "sec": "orase",
+    "t": "mcq",
+    "q": "Care oraș e pe două continente, pe Bosfor?",
+    "o": [
+     "Istanbul",
+     "Shenzhen",
+     "Chongqing"
+    ],
+    "a": 0,
+    "e": "Istanbul."
+   },
+   {
+    "id": "g8s-m5",
+    "at": "orase",
+    "sec": "orase",
+    "t": "tf",
+    "q": "Jakarta e cel mai sudic oraș asiatic cu peste 10 milioane de locuitori.",
+    "a": true,
+    "e": "Se află în Indonezia, în sud."
+   },
+   {
+    "id": "g8s-m6",
+    "at": "orase",
+    "sec": "orase",
+    "t": "match",
+    "q": "Potrivește megaorașul cu statul lui.",
+    "pairs": [
+     [
+      "Dhaka",
+      "Bangladesh"
+     ],
+     [
+      "Manila",
+      "Filipine"
+     ],
+     [
+      "Bangkok",
+      "Thailanda"
+     ]
+    ],
+    "e": "Fiecare are câte unul."
+   },
+   {
+    "id": "g8s-1",
+    "at": "final",
+    "sec": "repartitie",
+    "t": "mcq",
+    "q": "Unde sunt cele mai mari concentrări de populație ale Asiei?",
+    "o": [
+     "în nordul înghețat al continentului și pe munții înalți",
+     "în deșerturile aride din interiorul continentului",
+     "pe vârfurile și versanții înalți ai Himalayei",
+     "în zonele joase, litorale și pe văile fluviilor"
+    ],
+    "a": 3,
+    "e": "Acolo sunt condiții bune de viață și agricultură."
+   },
+   {
+    "id": "g8s-2",
+    "at": "final",
+    "sec": "repartitie",
+    "t": "num",
+    "q": "Asia de Est are 1 662 mil. loc., iar Asia de Sud 2 017 mil. loc. Câte milioane locuiesc împreună în cele două regiuni?",
+    "a": 3679,
+    "e": "1 662 + 2 017 = 3 679 mil."
+   },
+   {
+    "id": "g8s-3",
+    "at": "final",
+    "sec": "orase",
+    "t": "fill",
+    "q": "Orașele cu peste un milion de locuitori se numesc ___, iar cele cu peste 10 milioane se numesc ___.",
+    "a": [
+     "metropole",
+     "megaorașe"
+    ],
+    "o": [
+     "metropole",
+     "megaorașe",
+     "sate",
+     "megalopolis"
+    ],
+    "e": "Metropole > 1 mil.; megaorașe > 10 mil."
+   },
+   {
+    "id": "g8s-4",
+    "at": "final",
+    "sec": "orase",
+    "t": "mcq",
+    "q": "Care e cea mai mare arie metropolitană din lume, după manual?",
+    "o": [
+     "Shanghai",
+     "New Delhi",
+     "Tōkyō",
+     "Dhaka"
+    ],
+    "a": 2,
+    "e": "Tōkyō, cu 37,5 milioane de locuitori."
+   },
+   {
+    "id": "g8s-5",
+    "at": "final",
+    "sec": "orase",
+    "t": "match",
+    "q": "Potrivește statul cu numărul megaorașelor.",
+    "pairs": [
+     [
+      "China",
+      "6"
+     ],
+     [
+      "India",
+      "6"
+     ],
+     [
+      "Japonia",
+      "2"
+     ],
+     [
+      "Pakistan",
+      "2"
+     ]
+    ],
+    "e": "China și India au câte șase, Japonia și Pakistan câte două."
+   },
+   {
+    "id": "g8s-6",
+    "at": "final",
+    "sec": "orase",
+    "t": "tf",
+    "q": "În 2010 Asia avea 15 megaorașe, iar în 2023, 21.",
+    "a": true,
+    "e": "Creștere de 6."
+   },
+   {
+    "id": "g8s-7",
+    "at": "final",
+    "sec": "orase",
+    "t": "mcq",
+    "q": "Cum se numește o arie urbană întinsă, formată prin unirea orașelor vecine?",
+    "o": [
+     "megalopolis",
+     "delta fluvială",
+     "exclavă politică",
+     "estuar maritim"
+    ],
+    "a": 0,
+    "e": "Megalopolis."
+   },
+   {
+    "id": "g8s-8",
+    "at": "final",
+    "sec": "repartitie",
+    "t": "tf",
+    "q": "În Asia nu există zone cu populație foarte rară.",
+    "a": false,
+    "e": "Fals: nordul, interiorul arid și munții înalți sunt puțin populate."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-pozitia": {
+  "title": "Asia: poziția geografică",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-pozitia.html",
+  "q": [
+   {
+    "id": "g1s-m1",
+    "at": "pozitie",
+    "sec": "pozitie",
+    "t": "tf",
+    "q": "Uscatul continental al Asiei se află în emisfera nordică.",
+    "a": true,
+    "e": "Adevărat: toată Asia continentală e la nord de Ecuator; doar insulele din Indonezia coboară spre sud."
+   },
+   {
+    "id": "g1s-m2",
+    "at": "pozitie",
+    "sec": "pozitie",
+    "t": "mcq",
+    "q": "Prin ce arhipelag asiatic trece Ecuatorul?",
+    "o": [
+     "Arhipelagul Japonez",
+     "Arhipelagul Filipinez",
+     "Arhipelagul Indonezian"
+    ],
+    "a": 2,
+    "e": "Ecuatorul trece prin Indonezia, de pildă prin Sumatra și Borneo."
+   },
+   {
+    "id": "g1s-m3",
+    "at": "vecini",
+    "sec": "vecini",
+    "t": "mcq",
+    "q": "Cu câte alte continente se învecinează Asia?",
+    "o": [
+     "două",
+     "patru",
+     "trei"
+    ],
+    "a": 1,
+    "e": "Cu Europa, Africa, Australia și America de Nord."
+   },
+   {
+    "id": "g1s-m4",
+    "at": "vecini",
+    "sec": "vecini",
+    "t": "tf",
+    "q": "Navigatorii din Asia de Sud ajung în Atlantic pe drumul cel mai scurt prin Marea Roșie și Canalul Suez.",
+    "a": true,
+    "e": "Apoi trec prin Marea Mediterană și Strâmtoarea Gibraltar."
+   },
+   {
+    "id": "g1s-m5",
+    "at": "extreme",
+    "sec": "extreme",
+    "t": "match",
+    "q": "Potrivește capul cu punctul extrem al Asiei continentale.",
+    "pairs": [
+     [
+      "Capul Celiuskin",
+      "nord"
+     ],
+     [
+      "Capul Tanjung Piai",
+      "sud"
+     ],
+     [
+      "Capul Baba",
+      "vest"
+     ],
+     [
+      "Capul Dejnev",
+      "est"
+     ]
+    ],
+    "e": "Celiuskin e în Peninsula Taimîr, Tanjung Piai în Malacca, Baba în Asia Mică, Dejnev în Ciukotsk."
+   },
+   {
+    "id": "g1s-m6",
+    "at": "tarmuri",
+    "sec": "tarmuri",
+    "t": "mcq",
+    "q": "Care e cea mai mare peninsulă de pe Glob?",
+    "o": [
+     "Peninsula India",
+     "Peninsula Arabia",
+     "Peninsula Indochina"
+    ],
+    "a": 1,
+    "e": "Peninsula Arabia, în sud-vestul Asiei."
+   },
+   {
+    "id": "g1s-1",
+    "at": "final",
+    "sec": "pozitie",
+    "t": "mcq",
+    "q": "Cam ce parte din uscatul planetar ocupă Asia?",
+    "o": [
+     "aproximativ 10%",
+     "aproximativ 20%",
+     "aproximativ 30%",
+     "aproximativ 50%"
+    ],
+    "a": 2,
+    "e": "Cam 30%, deci aproape o treime."
+   },
+   {
+    "id": "g1s-2",
+    "at": "final",
+    "sec": "pozitie",
+    "t": "tf",
+    "q": "Meridianul de 180° traversează extremitatea estică a Asiei.",
+    "a": true,
+    "e": "Adevărat: se află în zona Peninsulei Ciukotsk și a Strâmtorii Bering."
+   },
+   {
+    "id": "g1s-3",
+    "at": "final",
+    "sec": "vecini",
+    "t": "fill",
+    "q": "Europa și Asia formează împreună ___, iar în Strâmtoarea ___ se află cele două insule Diomede.",
+    "a": [
+     "Eurasia",
+     "Bering"
+    ],
+    "o": [
+     "Eurasia",
+     "Bering",
+     "Gibraltar",
+     "Antarctica"
+    ],
+    "e": "Eurasia e cel mai întins uscat al Terrei; Bering desparte Asia de America de Nord."
+   },
+   {
+    "id": "g1s-4",
+    "at": "final",
+    "sec": "extreme",
+    "t": "mcq",
+    "q": "Unde se află extremul sudic al Asiei continentale, Capul Tanjung Piai?",
+    "o": [
+     "în Peninsula Malacca",
+     "în Peninsula India",
+     "în Peninsula Indochina centrală",
+     "în Insula Sumatra"
+    ],
+    "a": 0,
+    "e": "În Peninsula Malacca, la 1°15′ lat. N."
+   },
+   {
+    "id": "g1s-5",
+    "at": "final",
+    "sec": "extreme",
+    "t": "num",
+    "q": "Asia continentală se află între Capul Celiuskin (77°44′ N) și Capul Tanjung Piai (1°15′ N). Câte grade întregi de latitudine sunt între ele (rotunjește în jos)?",
+    "a": 76,
+    "e": "Sunt în aceeași emisferă, deci scazi: 77°44′ − 1°15′ = 76°29′, deci 76 de grade întregi."
+   },
+   {
+    "id": "g1s-6",
+    "at": "final",
+    "sec": "tarmuri",
+    "t": "mcq",
+    "q": "Câte insule are, după manual, Arhipelagul Indonezian?",
+    "o": [
+     "peste 17 000",
+     "peste 7 000",
+     "peste 1 700",
+     "peste 70 000"
+    ],
+    "a": 0,
+    "e": "Peste 17 000 de insule: cel mai mare arhipelag din lume."
+   },
+   {
+    "id": "g1s-7",
+    "at": "final",
+    "sec": "tarmuri",
+    "t": "match",
+    "q": "Potrivește articulația țărmului cu exemplul.",
+    "pairs": [
+     [
+      "peninsulă",
+      "Arabia"
+     ],
+     [
+      "golf",
+      "Bengal"
+     ],
+     [
+      "strâmtoare",
+      "Ormuz"
+     ],
+     [
+      "arhipelag",
+      "Indonezian"
+     ]
+    ],
+    "e": "Arabia e peninsulă; Bengal e golf; Ormuz e strâmtoare; Indonezian e arhipelag."
+   },
+   {
+    "id": "g1s-8",
+    "at": "final",
+    "sec": "tarmuri",
+    "t": "tf",
+    "q": "Peninsulele reprezintă aproape 19% din masa continentală asiatică.",
+    "a": true,
+    "e": "Iar insulele cam 6%."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-recapitulare": {
+  "title": "Recapitulare: Asia",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-recapitulare.html",
+  "q": [
+   {
+    "id": "gsr-m1",
+    "at": "hartile",
+    "sec": "hartile",
+    "t": "mcq",
+    "q": "Care e cel mai lung fluviu al Asiei?",
+    "o": [
+     "Gange, în India",
+     "Chang Jiang",
+     "Mekong, în Indochina"
+    ],
+    "a": 1,
+    "e": "Chang Jiang."
+   },
+   {
+    "id": "gsr-m2",
+    "at": "hartile",
+    "sec": "hartile",
+    "t": "tf",
+    "q": "Musonul de vară aduce ploi.",
+    "a": true,
+    "e": "Bate dinspre ocean spre uscat."
+   },
+   {
+    "id": "gsr-m3",
+    "at": "oamenii",
+    "sec": "oamenii",
+    "t": "mcq",
+    "q": "Câte state are Asia?",
+    "o": [
+     "33",
+     "47",
+     "62"
+    ],
+    "a": 1,
+    "e": "47 de state."
+   },
+   {
+    "id": "gsr-m4",
+    "at": "oamenii",
+    "sec": "oamenii",
+    "t": "tf",
+    "q": "Seul e capitala Coreei de Sud.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "gsr-1",
+    "at": "final",
+    "sec": "hartile",
+    "t": "mcq",
+    "q": "Care e cel mai înalt vârf al Asiei?",
+    "o": [
+     "Fuji, vulcan din Japonia",
+     "Ararat, vulcan din Turcia",
+     "Everest, în Himalaya",
+     "Elbrus, vârf din Caucaz"
+    ],
+    "a": 2,
+    "e": "Everest, în Himalaya."
+   },
+   {
+    "id": "gsr-2",
+    "at": "final",
+    "sec": "hartile",
+    "t": "tf",
+    "q": "Baikal e cel mai adânc lac al Asiei.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "gsr-3",
+    "at": "final",
+    "sec": "hartile",
+    "t": "fill",
+    "q": "Vânturile periodice se numesc ___, iar în vară bat dinspre ___ spre uscat.",
+    "a": [
+     "musoni",
+     "ocean"
+    ],
+    "o": [
+     "musoni",
+     "ocean",
+     "alizee",
+     "uscat"
+    ],
+    "e": "Musoni; din ocean."
+   },
+   {
+    "id": "gsr-4",
+    "at": "final",
+    "sec": "oamenii",
+    "t": "match",
+    "q": "Potrivește capitala cu statul.",
+    "pairs": [
+     [
+      "Tōkyō",
+      "Japonia"
+     ],
+     [
+      "Beijing",
+      "China"
+     ],
+     [
+      "Ankara",
+      "Turcia"
+     ]
+    ],
+    "e": "Capitalele."
+   },
+   {
+    "id": "gsr-5",
+    "at": "final",
+    "sec": "oamenii",
+    "t": "mcq",
+    "q": "Care e cel mai populat stat din Asia și din lume?",
+    "o": [
+     "China",
+     "Japonia",
+     "India",
+     "Indonezia"
+    ],
+    "a": 2,
+    "e": "India, 1,428 mld. loc."
+   },
+   {
+    "id": "gsr-6",
+    "at": "final",
+    "sec": "oamenii",
+    "t": "tf",
+    "q": "Coreea de Nord și Coreea de Sud sunt separate de paralela de 38°.",
+    "a": true,
+    "e": "Da."
+   },
+   {
+    "id": "gsr-7",
+    "at": "final",
+    "sec": "oamenii",
+    "t": "mcq",
+    "q": "Ce stat asiatic e și în Europa, pe Bosfor?",
+    "o": [
+     "Turcia",
+     "Japonia",
+     "India",
+     "Indonezia"
+    ],
+    "a": 0,
+    "e": "Turcia."
+   },
+   {
+    "id": "gsr-8",
+    "at": "final",
+    "sec": "oamenii",
+    "t": "tf",
+    "q": "Noul Drum al Mătăsii a fost lansat de China în 2013.",
+    "a": true,
+    "e": "Da."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-relieful": {
+  "title": "Relieful Asiei și Munții Himalaya",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-relieful.html",
+  "q": [
+   {
+    "id": "g2s-m1",
+    "at": "caracteristici",
+    "sec": "caracteristici",
+    "t": "mcq",
+    "q": "Care treaptă de relief ocupă cea mai mare parte din Asia?",
+    "o": [
+     "podișurile, cu aproape 45%",
+     "munții, cu peste 60%",
+     "câmpiile, cu peste 50%"
+    ],
+    "a": 0,
+    "e": "Podișurile, aproape 45%; munții au circa 29%."
+   },
+   {
+    "id": "g2s-m2",
+    "at": "caracteristici",
+    "sec": "caracteristici",
+    "t": "tf",
+    "q": "Țărmul Mării Moarte se află la −430 m, sub nivelul Oceanului Planetar.",
+    "a": true,
+    "e": "E unul dintre cele mai coborâte locuri de pe uscat."
+   },
+   {
+    "id": "g2s-m3",
+    "at": "geneza",
+    "sec": "geneza",
+    "t": "mcq",
+    "q": "Cum se numește vechiul supercontinent din emisfera nordică, din care face parte o parte a Asiei?",
+    "o": [
+     "Gondwana",
+     "Laurasia",
+     "Pangeea"
+    ],
+    "a": 1,
+    "e": "Laurasia; Gondwana era în emisfera sudică."
+   },
+   {
+    "id": "g2s-m4",
+    "at": "geneza",
+    "sec": "geneza",
+    "t": "match",
+    "q": "Potrivește aria vulcanică cu poziția ei.",
+    "pairs": [
+     [
+      "Indonezia",
+      "arhipelag sud-estic"
+     ],
+     [
+      "Japonia",
+      "arhipelag din estul Asiei"
+     ],
+     [
+      "Kamceatka-Kurile",
+      "extremitatea nord-estică"
+     ]
+    ],
+    "e": "Cele patru arii vulcanice majore sunt pe latura pacifică: Indonezia, Filipine, Japonia, Kamceatka–Kurile."
+   },
+   {
+    "id": "g2s-m5",
+    "at": "unitati",
+    "sec": "unitati",
+    "t": "mcq",
+    "q": "Care e cel mai înalt podiș de pe Glob?",
+    "o": [
+     "Podișul Deccan",
+     "Podișul Tibet",
+     "Podișul Anatoliei",
+     "Podișul Siberiei Centrale"
+    ],
+    "a": 1,
+    "e": "Podișul Tibet, cu altitudine medie de peste 4 500 m."
+   },
+   {
+    "id": "g2s-m6",
+    "at": "himalaya",
+    "sec": "himalaya",
+    "t": "tf",
+    "q": "Placa Indiană înaintează și azi spre nord.",
+    "a": true,
+    "e": "Cu circa 67 mm/an, de aceea Himalaya continuă să se înalțe."
+   },
+   {
+    "id": "g2s-1",
+    "at": "final",
+    "sec": "caracteristici",
+    "t": "mcq",
+    "q": "Care dintre acestea NU este o caracteristică a reliefului asiatic?",
+    "o": [
+     "contrastele altitudinale mari",
+     "diversitatea tipurilor de relief",
+     "activitatea seismică și vulcanică intensă",
+     "altitudini care nu trec de 2 000 m"
+    ],
+    "a": 3,
+    "e": "Asia are vârfuri de peste 8 000 m, deci altitudinile trec cu mult de 2 000 m."
+   },
+   {
+    "id": "g2s-2",
+    "at": "final",
+    "sec": "caracteristici",
+    "t": "num",
+    "q": "Care e diferența de altitudine, în metri, între Everest (8 850 m) și țărmul Mării Moarte (−430 m)?",
+    "a": 9280,
+    "e": "8 850 + 430 = 9 280 m, fiindcă unul e peste nivelul mării și celălalt sub el."
+   },
+   {
+    "id": "g2s-3",
+    "at": "final",
+    "sec": "geneza",
+    "t": "fill",
+    "q": "Latura estică a Asiei face parte din ___ de Foc al ___.",
+    "a": [
+     "Cercul",
+     "Pacificului"
+    ],
+    "o": [
+     "Cercul",
+     "Pacificului",
+     "Atlanticului",
+     "Triunghiul"
+    ],
+    "e": "Cercul de Foc al Pacificului: cutremure și vulcani la contactul plăcilor."
+   },
+   {
+    "id": "g2s-4",
+    "at": "final",
+    "sec": "unitati",
+    "t": "mcq",
+    "q": "Din ce nod orografic pornesc Karakorumul, Hindukushul și Kunlunul?",
+    "o": [
+     "Armenia",
+     "Altai",
+     "Baikal",
+     "Pamir"
+    ],
+    "a": 3,
+    "e": "Din nodul Pamir; celălalt nod mare e Armenia."
+   },
+   {
+    "id": "g2s-5",
+    "at": "final",
+    "sec": "unitati",
+    "t": "match",
+    "q": "Potrivește unitatea de relief cu tipul ei.",
+    "pairs": [
+     [
+      "Podișul Tibet",
+      "podiș"
+     ],
+     [
+      "Câmpia Siberiei de Vest",
+      "câmpie"
+     ],
+     [
+      "Himalaya",
+      "munți"
+     ],
+     [
+      "Taklamakan",
+      "deșert"
+     ]
+    ],
+    "e": "Fiecare aparține unei trepte de relief sau unui tip: podiș, câmpie, munți, deșert."
+   },
+   {
+    "id": "g2s-6",
+    "at": "final",
+    "sec": "himalaya",
+    "t": "mcq",
+    "q": "Câte vârfuri de peste 8 000 m au Himalaya, după manual?",
+    "o": [
+     "9",
+     "50",
+     "5",
+     "19"
+    ],
+    "a": 0,
+    "e": "Nouă; cele de peste 7 000 m sunt 50."
+   },
+   {
+    "id": "g2s-7",
+    "at": "final",
+    "sec": "himalaya",
+    "t": "tf",
+    "q": "Himalaya s-au format prin ciocnirea Plăcii Indiene cu Placa Eurasiatică.",
+    "a": true,
+    "e": "Placa Indiană, desprinsă din Gondwana, s-a ciocnit cu cea Eurasiatică."
+   },
+   {
+    "id": "g2s-8",
+    "at": "final",
+    "sec": "himalaya",
+    "t": "tf",
+    "q": "Indusul, Gangele și Brahmaputra își au izvoarele în Munții Altai.",
+    "a": false,
+    "e": "Fals: izvorăsc din Munții Himalaya (în Asia sudică)."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-resurse": {
+  "title": "Resursele naturale ale Asiei",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-resurse.html",
+  "q": [
+   {
+    "id": "g9s-m1",
+    "at": "combustibili",
+    "sec": "combustibili",
+    "t": "mcq",
+    "q": "Ce parte din rezervele mondiale de cărbuni se află în Asia?",
+    "o": [
+     "peste 45%",
+     "sub 5%",
+     "aproape 100%"
+    ],
+    "a": 0,
+    "e": "Peste 45%."
+   },
+   {
+    "id": "g9s-m2",
+    "at": "combustibili",
+    "sec": "combustibili",
+    "t": "tf",
+    "q": "Iranul exploatează petrol și gaze atât în Golful Persic, cât și în Marea Caspică.",
+    "a": true,
+    "e": "Are țărm la ambele."
+   },
+   {
+    "id": "g9s-m3",
+    "at": "regenerabile",
+    "sec": "regenerabile",
+    "t": "mcq",
+    "q": "Cât a ajuns, în 2022, ponderea resurselor regenerabile în producția de energie a Asiei?",
+    "o": [
+     "5%",
+     "27%",
+     "77%"
+    ],
+    "a": 1,
+    "e": "27%."
+   },
+   {
+    "id": "g9s-m4",
+    "at": "regenerabile",
+    "sec": "regenerabile",
+    "t": "tf",
+    "q": "Hidrocentrala Trei Defileuri valorifică fluviul Chang Jiang.",
+    "a": true,
+    "e": "E cea mai mare din Asia și din lume."
+   },
+   {
+    "id": "g9s-m5",
+    "at": "altele",
+    "sec": "altele",
+    "t": "mcq",
+    "q": "Care e cea mai importantă rezervă de masă lemnoasă de pe Glob?",
+    "o": [
+     "pădurea ecuatorială din Filipine",
+     "pădurea mediteraneană din Turcia",
+     "taigaua siberiană"
+    ],
+    "a": 2,
+    "e": "Taigaua siberiană."
+   },
+   {
+    "id": "g9s-m6",
+    "at": "altele",
+    "sec": "altele",
+    "t": "match",
+    "q": "Potrivește resursa cu utilizarea ei.",
+    "pairs": [
+     [
+      "bauxită",
+      "se obține aluminiul"
+     ],
+     [
+      "stepa",
+      "pășunat"
+     ],
+     [
+      "taiga",
+      "lemn"
+     ]
+    ],
+    "e": "Fiecare resursă are o utilizare."
+   },
+   {
+    "id": "g9s-1",
+    "at": "final",
+    "sec": "combustibili",
+    "t": "mcq",
+    "q": "Cine a deschis prima rută maritimă între Europa și India (1497–1499)?",
+    "o": [
+     "Marco Polo",
+     "Vasco da Gama",
+     "Cristofor Columb",
+     "Magellan"
+    ],
+    "a": 1,
+    "e": "Vasco da Gama."
+   },
+   {
+    "id": "g9s-2",
+    "at": "final",
+    "sec": "combustibili",
+    "t": "tf",
+    "q": "Asia are două treimi din rezervele mondiale de petrol și gaze naturale.",
+    "a": true,
+    "e": "Și peste 45% din cele de cărbuni."
+   },
+   {
+    "id": "g9s-3",
+    "at": "final",
+    "sec": "combustibili",
+    "t": "match",
+    "q": "Potrivește statul cu locul la producția de cărbuni.",
+    "pairs": [
+     [
+      "China",
+      "1"
+     ],
+     [
+      "India",
+      "2"
+     ],
+     [
+      "Indonezia",
+      "3"
+     ],
+     [
+      "Rusia",
+      "6"
+     ]
+    ],
+    "e": "Kazahstanul e pe locul 9."
+   },
+   {
+    "id": "g9s-4",
+    "at": "final",
+    "sec": "regenerabile",
+    "t": "num",
+    "q": "O regiune produce 4 000 de unități de energie, iar 27% din ele sunt regenerabile. Câte unități sunt regenerabile?",
+    "a": 1080,
+    "e": "4 000 × 0,27 = 1 080."
+   },
+   {
+    "id": "g9s-5",
+    "at": "final",
+    "sec": "regenerabile",
+    "t": "fill",
+    "q": "Energia ___ folosește căldura Pământului, iar ___ e cea mai mare hidrocentrală din lume.",
+    "a": [
+     "geotermală",
+     "Trei Defileuri"
+    ],
+    "o": [
+     "geotermală",
+     "Trei Defileuri",
+     "solară",
+     "Kamensk"
+    ],
+    "e": "Geotermală în zone vulcanice; Trei Defileuri pe Chang Jiang."
+   },
+   {
+    "id": "g9s-6",
+    "at": "final",
+    "sec": "altele",
+    "t": "mcq",
+    "q": "Care e resursa din care se obține aluminiul?",
+    "o": [
+     "bauxita",
+     "caolinul",
+     "marmura",
+     "sarea"
+    ],
+    "a": 0,
+    "e": "Bauxita, minereu neferos."
+   },
+   {
+    "id": "g9s-7",
+    "at": "final",
+    "sec": "altele",
+    "t": "tf",
+    "q": "Podișul Tibet are cele mai mari suprafețe arabile din Asia și cele mai mari producții de orez.",
+    "a": false,
+    "e": "Fals: terenurile arabile și orezul sunt mai ales în regiunile musonice și temperate."
+   },
+   {
+    "id": "g9s-8",
+    "at": "final",
+    "sec": "altele",
+    "t": "tf",
+    "q": "Mările din jurul Japoniei sunt printre cele mai bogate în pește din lume.",
+    "a": true,
+    "e": "Resursele piscicole sunt importante pentru Asia."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
+ "asia-turcia": {
+  "title": "Studiu de caz: Turcia",
+  "subject": "Geografie",
+  "url": "geografie-7/asia-turcia.html",
+  "q": [
+   {
+    "id": "gtu-m1",
+    "at": "pozitia",
+    "sec": "pozitia",
+    "t": "mcq",
+    "q": "Care e capitala Turciei?",
+    "o": [
+     "Ankara",
+     "Istanbul",
+     "Izmir"
+    ],
+    "a": 0,
+    "e": "Ankara."
+   },
+   {
+    "id": "gtu-m2",
+    "at": "pozitia",
+    "sec": "pozitia",
+    "t": "tf",
+    "q": "Turcia are teritoriu și în Europa, și în Asia.",
+    "a": true,
+    "e": "E stat transcontinental."
+   },
+   {
+    "id": "gtu-m3",
+    "at": "apele",
+    "sec": "apele",
+    "t": "mcq",
+    "q": "Care din aceste ape izvorăsc din Turcia?",
+    "o": [
+     "Dunărea și Rinul",
+     "Tigrul și Eufratul",
+     "Nilul și Congo"
+    ],
+    "a": 1,
+    "e": "Curg apoi spre Golful Persic."
+   },
+   {
+    "id": "gtu-m4",
+    "at": "apele",
+    "sec": "apele",
+    "t": "tf",
+    "q": "Lacul Van e un lac sărat.",
+    "a": true,
+    "e": "Are peste 3 000 km²."
+   },
+   {
+    "id": "gtu-m5",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care e religia majoritară în Turcia?",
+    "o": [
+     "creștinismul",
+     "islamul",
+     "budismul"
+    ],
+    "a": 1,
+    "e": "Peste 99% musulmani."
+   },
+   {
+    "id": "gtu-m6",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Istanbul e capitala Turciei.",
+    "a": false,
+    "e": "Capitala e Ankara."
+   },
+   {
+    "id": "gtu-1",
+    "at": "final",
+    "sec": "pozitia",
+    "t": "mcq",
+    "q": "Cum se numește vulcanul care e cel mai înalt vârf din Turcia?",
+    "o": [
+     "Etna",
+     "Fuji",
+     "Ararat",
+     "Elbrus"
+    ],
+    "a": 2,
+    "e": "Ararat, 5 165 m."
+   },
+   {
+    "id": "gtu-2",
+    "at": "final",
+    "sec": "pozitia",
+    "t": "fill",
+    "q": "Turcia se află mai ales în Peninsula ___ ___.",
+    "a": [
+     "Asia",
+     "Mică"
+    ],
+    "o": [
+     "Asia",
+     "Mică",
+     "Iberică",
+     "Arabă"
+    ],
+    "e": "Peninsula Asia Mică (Anatolia)."
+   },
+   {
+    "id": "gtu-3",
+    "at": "final",
+    "sec": "pozitia",
+    "t": "num",
+    "q": "Ararat are 5 165 m, iar Paektu-san 2 744 m. Cu câți metri e mai înalt Ararat?",
+    "a": 2421,
+    "e": "5 165 − 2 744 = 2 421 m."
+   },
+   {
+    "id": "gtu-4",
+    "at": "final",
+    "sec": "apele",
+    "t": "match",
+    "q": "Potrivește elementele cu categoria.",
+    "pairs": [
+     [
+      "Pontici",
+      "munți"
+     ],
+     [
+      "Van",
+      "lac"
+     ],
+     [
+      "Eufrat",
+      "fluviu"
+     ]
+    ],
+    "e": "Munți, lac, fluviu."
+   },
+   {
+    "id": "gtu-5",
+    "at": "final",
+    "sec": "apele",
+    "t": "mcq",
+    "q": "Ce vegetație apare pe coastele Turciei?",
+    "o": [
+     "tundră arctică",
+     "taiga de conifere",
+     "mediteraneană",
+     "de deșert cald"
+    ],
+    "a": 2,
+    "e": "Pin de Alep, mirt, laur."
+   },
+   {
+    "id": "gtu-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Populația urbană din Turcia e de peste 70%.",
+    "a": true,
+    "e": "77%."
+   },
+   {
+    "id": "gtu-7",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Ce legătură fac Strâmtorile Bosfor și Dardanele?",
+    "o": [
+     "Marea Neagră cu Marea Mediterană",
+     "Marea Roșie cu Oceanul Indian",
+     "Marea Caspică cu Marea Neagră",
+     "Marea Baltică cu Marea Nordului"
+    ],
+    "a": 0,
+    "e": "Prin Marea Marmara."
+   },
+   {
+    "id": "gtu-8",
+    "at": "final",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Turcia e republică prezidențială.",
+    "a": true,
+    "e": "Capitala e Ankara."
+   }
+  ],
+  "unit": "geografie-7-u1"
+ },
  "australia-natura": {
   "title": "Australia: poziție, relief, climă și ape",
   "subject": "Geografie",
@@ -116911,4 +120313,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 1: Asia. Caracterizare geografică", "url": "geografie-7/teste-u1.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

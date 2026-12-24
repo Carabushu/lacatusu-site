@@ -1,0 +1,107 @@
+slug: asia-turcia
+titlu: "Studiu de caz: Turcia"
+eticheta: "Geografie · Unitatea 1 · Studii de caz"
+intrebare: "De ce se află o țară pe două continente și ce are special poziția ei?"
+intro: "Cunoști Turcia, o țară la întretăierea Asiei cu Europa: poziția, relieful, ape, clima, populația și orașele."
+durata: cam 25 de minute
+descriere: "Turcia, studiu de caz – geografie clasa a VII-a: poziție transcontinentală, Strâmtorile, relief, Ararat, Lacul Van, Tigru și Eufrat, Ankara, Istanbul."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Două blocuri de uscat despărțite de o strâmtoare îngustă">
+  <path d="M30 120L170 100L185 150L40 180Z" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"/>
+  <path d="M215 130L370 110L380 190L230 195Z" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"/>
+  <path d="M185 150C195 160 205 150 215 160" stroke="#ffd166" stroke-width="6" fill="none"/>
+  </svg>
+ghiceste:
+  intrebare: "Pe ce continent se află cea mai mare parte a Turciei?"
+  variante: "a) în Europa · b) în Africa · c) în Asia"
+  raspuns: |
+    **c) În Asia**, în Peninsula Asia Mică; doar o mică parte e în Europa.
+laborator_start: nu
+sectiuni:
+- id: pozitia
+  titlu: "Poziția și relieful"
+  toc: Poziția și relieful
+  md: |
+    [[lab harta]]
+
+    Turcia ocupă **783 562 km²** și are **85,6 mil. loc.** Capitala e **Ankara** (5,4 mil.), iar moneda e **lira turcească**. E o **republică prezidențială**.
+
+    Poziția e **transcontinentală**: aproape toată țara e în **Asia**, în **Peninsula Asia Mică (Anatolia)**, și o mică parte în **Europa**. Între cele două porțiuni sunt **Strâmtorile Bosfor** și **Dardanele** și **Marea Marmara**, calea dintre Marea Neagră și Marea Mediterană.
+
+    Relieful: **munții Pontici** la nord, **Taurus** și **Anti-Taurus** la sud, **Podișul Anatoliei** în centru, **Podișul Kars** în est. **Ararat** (5 165 m) e cel mai înalt vârf.
+
+    :::rezolvat Exemplu rezolvat: suprafața medie pe locuitor
+    Turcia are 783 562 km² și 85,6 mil. locuitori. Densitatea (rotunjită) se calculează ca suprafață împărțită la populație? Care e densitatea medie a populației?
+    - Densitatea = populația / suprafața.
+    - 85 600 000 / 783 562 ≈ **109 loc./km²**.
+    :::
+
+    :::randul Rândul tău: diferența de altitudine
+    Ararat are 5 165 m, iar Paektu-san (din Coreea) 2 744 m. Cu câți metri e mai înalt Ararat?
+    raspuns: 2421 | m
+    indiciu: Scazi altitudinea mai mică din cea mai mare.
+    rezolvare: 5 165 − 2 744 = **2 421 m**.
+    :::
+
+    [[mini]]
+- id: apele
+  titlu: "Apele, clima, vegetația"
+  toc: Ape, climă, vegetație
+  md: |
+    **Lacul Van** (peste 3 000 km²) e sărat. **Tigrul** și **Eufratul** izvorăsc din Turcia. Clima e **mediteraneană** pe coastă și **continentală** în interior.
+
+    Vegetația: **mediteraneană** (pin de Alep, mirt, laur) pe coaste.
+
+    :::curios Pamukkale
+    **Pamukkale** („Castelul de bumbac”) e un loc din vestul Turciei, cu terase albe de calcar depuse de apele calde.
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Populația și orașele"
+  toc: Populația și orașele
+  md: |
+    Peste **99%** din locuitori sunt **musulmani**. Populația urbană e de **77%**. **Istanbul** are peste **10 mil.** loc. și e cel mai mare oraș; **Ankara** e capitala.
+
+    :::sci Ce știe știința azi: Istanbul și Ankara
+    Istanbul e cel mai mare oraș al Turciei, dar **nu e capitala**: capitala e Ankara (din 1923). Orașul se întinde pe ambele maluri ale Bosforului, deci pe **două continente**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Turcia e un stat **transcontinental**: aproape toată țara în **Asia** (Asia Mică), o mică parte în **Europa**."
+- "**Strâmtorile Bosfor și Dardanele** și **Marea Marmara** leagă Marea Neagră de Marea Mediterană."
+- "Relief: **munții Pontici**, **Taurus**, **Podișul Anatoliei**; **Ararat** (5 165 m)."
+- "**Tigrul** și **Eufratul** izvorăsc din Turcia; **Lacul Van** e sărat."
+- "Capitala: **Ankara**; cel mai mare oraș: **Istanbul** (peste 10 mil.). Peste 99% musulmani."
+greseli:
+- ["Capitala Turciei e Istanbul.", "Capitala e Ankara; Istanbul e cel mai mare oraș."]
+- ["Turcia e doar în Europa.", "Cea mai mare parte e în Asia, o mică parte în Europa."]
+- ["Lacul Van e de apă dulce.", "Lacul Van e sărat."]
+- ["Ararat are 2 000 m.", "Ararat are 5 165 m."]
+glosar:
+- [transcontinental, "stat cu teritoriul pe două continente"]
+- [strâmtoare, "fâșie îngustă de apă între două uscaturi, care leagă două mări"]
+- [Anatolia, "Peninsula Asia Mică, partea asiatică a Turciei"]
+- [republică prezidențială, "stat în care președintele conduce guvernul"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Studii de caz: Turcia."
+- "[Turkey](https://www.britannica.com/place/Turkey) (Britannica)."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-contemporana.html, "Asia în lumea contemporană"]
+intrebari:
+- {id: gtu-m1, at: pozitia, sec: pozitia, t: mcq, q: "Care e capitala Turciei?", o: ["Ankara", "Istanbul", "Izmir"], a: 0, e: "Ankara."}
+- {id: gtu-m2, at: pozitia, sec: pozitia, t: tf, q: "Turcia are teritoriu și în Europa, și în Asia.", a: true, e: "E stat transcontinental."}
+- {id: gtu-m3, at: apele, sec: apele, t: mcq, q: "Care din aceste ape izvorăsc din Turcia?", o: ["Dunărea și Rinul", "Tigrul și Eufratul", "Nilul și Congo"], a: 1, e: "Curg apoi spre Golful Persic."}
+- {id: gtu-m4, at: apele, sec: apele, t: tf, q: "Lacul Van e un lac sărat.", a: true, e: "Are peste 3 000 km²."}
+- {id: gtu-m5, at: oameni, sec: oameni, t: mcq, q: "Care e religia majoritară în Turcia?", o: ["creștinismul", "islamul", "budismul"], a: 1, e: "Peste 99% musulmani."}
+- {id: gtu-m6, at: oameni, sec: oameni, t: tf, q: "Istanbul e capitala Turciei.", a: false, e: "Capitala e Ankara."}
+- {id: gtu-1, at: final, sec: pozitia, t: mcq, q: "Cum se numește vulcanul care e cel mai înalt vârf din Turcia?", o: ["Etna", "Fuji", "Ararat", "Elbrus"], a: 2, e: "Ararat, 5 165 m."}
+- {id: gtu-2, at: final, sec: pozitia, t: fill, q: "Turcia se află mai ales în Peninsula ___ ___.", a: ["Asia", "Mică"], o: ["Asia", "Mică", "Iberică", "Arabă"], e: "Peninsula Asia Mică (Anatolia)."}
+- {id: gtu-3, at: final, sec: pozitia, t: num, q: "Ararat are 5 165 m, iar Paektu-san 2 744 m. Cu câți metri e mai înalt Ararat?", a: 2421, e: "5 165 − 2 744 = 2 421 m."}
+- {id: gtu-4, at: final, sec: apele, t: match, q: "Potrivește elementele cu categoria.", pairs: [["Pontici", "munți"], ["Van", "lac"], ["Eufrat", "fluviu"]], e: "Munți, lac, fluviu."}
+- {id: gtu-5, at: final, sec: apele, t: mcq, q: "Ce vegetație apare pe coastele Turciei?", o: ["tundră arctică", "taiga de conifere", "mediteraneană", "de deșert cald"], a: 2, e: "Pin de Alep, mirt, laur."}
+- {id: gtu-6, at: final, sec: oameni, t: tf, q: "Populația urbană din Turcia e de peste 70%.", a: true, e: "77%."}
+- {id: gtu-7, at: final, sec: oameni, t: mcq, q: "Ce legătură fac Strâmtorile Bosfor și Dardanele?", o: ["Marea Neagră cu Marea Mediterană", "Marea Roșie cu Oceanul Indian", "Marea Caspică cu Marea Neagră", "Marea Baltică cu Marea Nordului"], a: 0, e: "Prin Marea Marmara."}
+- {id: gtu-8, at: final, sec: oameni, t: tf, q: "Turcia e republică prezidențială.", a: true, e: "Capitala e Ankara."}

@@ -1,0 +1,77 @@
+<div class="lab" id="lab-as-muson">
+<h3>Laborator: cum se mișcă aerul între uscat și ocean</h3>
+<div class="tabs mod"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="pr" aria-pressed="false">Provocare</button></div>
+<div class="ms-sez" style="margin:6px 0"><button class="ms-v" aria-pressed="true">☀️ Vara</button> <button class="ms-i" aria-pressed="false">❄️ Iarna</button></div>
+<svg class="ms-svg" viewBox="0 0 400 300" role="img" aria-label="Schemă cu uscat sus și ocean jos, cu presiuni și săgeți de vânt" style="width:100%;max-width:520px;display:block;margin:0 auto"></svg>
+<div class="ms-text" aria-live="polite" style="margin:8px 0;min-height:70px"></div>
+<div class="ms-pr" style="display:none"></div>
+<p class="src" style="margin-bottom:0">Schemă simplificată, nu la scară.</p>
+</div>
+<script>
+{
+  const lab = document.getElementById('lab-as-muson');
+  const svg = lab.querySelector('.ms-svg'), txt = lab.querySelector('.ms-text'), pr = lab.querySelector('.ms-pr');
+  const bV = lab.querySelector('.ms-v'), bI = lab.querySelector('.ms-i'), sez = lab.querySelector('.ms-sez');
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (t, a, p, x) => { const e = document.createElementNS(NS, t); for (const k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); if (x) e.textContent = x; return e; };
+  let mode = 'ex', S = 'v';
+  const D = {
+    v: { land: '#f3a65a', sea: '#7fb3d9', pl: '–', pm: '+', txtl: 'uscat încălzit: presiune scăzută', txtm: 'ocean mai rece: presiune ridicată', dir: 1,
+         t: '<b>Musonul de vară</b> (aprilie – octombrie): uscatul se încălzește mai repede decât oceanul, deci deasupra lui presiunea e <b>scăzută</b>. Aerul se mișcă de la presiune ridicată spre presiune scăzută, adică <b>dinspre ocean spre uscat</b>. Aduce aer umed: <b>ploi și furtuni</b>.' },
+    i: { land: '#9ec5e8', sea: '#c9a27a', pl: '+', pm: '–', txtl: 'uscat răcit: presiune ridicată', txtm: 'ocean mai cald: presiune scăzută', dir: -1,
+         t: '<b>Musonul de iarnă</b> (noiembrie – martie): uscatul se răcește mai repede, deci deasupra lui presiunea e <b>ridicată</b>, iar deasupra oceanului <b>scăzută</b>. Vântul bate <b>dinspre uscat spre ocean</b>, aer uscat: <b>secetă</b>.' },
+  };
+  function deseneaza() {
+    const d = D[S];
+    svg.innerHTML = '';
+    el('rect', { x: 0, y: 0, width: 400, height: 140, fill: d.land }, svg);
+    el('rect', { x: 0, y: 140, width: 400, height: 160, fill: d.sea === '#c9a27a' ? '#7fb3d9' : d.sea }, svg);
+    if (S === 'i') { el('rect', { x: 0, y: 0, width: 400, height: 140, fill: '#9ec5e8' }, svg); }
+    el('text', { x: 200, y: 60, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: '#222' }, svg, 'ASIA (uscat)');
+    el('text', { x: 200, y: 262, 'text-anchor': 'middle', 'font-size': 20, 'font-weight': 700, fill: '#06304d' }, svg, 'Oceanul Indian');
+    el('circle', { cx: 60, cy: 100, r: 22, fill: '#fff', stroke: '#222', 'stroke-width': 2 }, svg);
+    el('text', { x: 60, y: 110, 'text-anchor': 'middle', 'font-size': 28, 'font-weight': 700, fill: '#222' }, svg, d.pl);
+    el('circle', { cx: 60, cy: 205, r: 22, fill: '#fff', stroke: '#222', 'stroke-width': 2 }, svg);
+    el('text', { x: 60, y: 215, 'text-anchor': 'middle', 'font-size': 28, 'font-weight': 700, fill: '#222' }, svg, d.pm);
+    el('text', { x: 95, y: 98, 'font-size': 16, fill: '#222' }, svg, d.txtl);
+    el('text', { x: 95, y: 215, 'font-size': 16, fill: '#06304d' }, svg, d.txtm);
+    const y1 = d.dir > 0 ? 230 : 110, y2 = d.dir > 0 ? 110 : 230;
+    const defs = el('defs', {}, svg), mk = el('marker', { id: 'ms-ar', viewBox: '0 0 10 10', refX: 6, refY: 5, markerWidth: 4, markerHeight: 4, orient: 'auto' }, defs);
+    el('path', { d: 'M0 0L10 5L0 10z', fill: '#222' }, mk);
+    [160, 250, 340].forEach(x => el('path', { d: `M${x} ${y1} L${x} ${y2}`, stroke: '#222', 'stroke-width': 6, 'stroke-linecap': 'round', 'marker-end': 'url(#ms-ar)' }, svg));
+    el('text', { x: 200, y: 170, 'text-anchor': 'middle', 'font-size': 18, 'font-weight': 700, fill: '#fff', stroke: '#06304d', 'stroke-width': 0.5 }, svg, d.dir > 0 ? 'vânt: ocean → uscat' : 'vânt: uscat → ocean');
+    if (S === 'v') [90, 220, 310].forEach(x => el('text', { x, y: 28, 'font-size': 22 }, svg, '🌧️'));
+    bV.setAttribute('aria-pressed', S === 'v'); bI.setAttribute('aria-pressed', S === 'i');
+    if (mode === 'ex') txt.innerHTML = d.t;
+  }
+  bV.addEventListener('click', () => { S = 'v'; deseneaza(); if (mode === 'pr') return; });
+  bI.addEventListener('click', () => { S = 'i'; deseneaza(); });
+  const Q = [
+    { q: 'Vara, deasupra uscatului asiatic presiunea atmosferică este:', o: ['scăzută', 'ridicată'], ok: 0, e: 'Uscatul se încălzește, aerul urcă, presiunea scade.' },
+    { q: 'Vara musonul bate:', o: ['dinspre ocean spre uscat', 'dinspre uscat spre ocean'], ok: 0, e: 'Dinspre presiunea ridicată (oceanul) spre cea scăzută (uscatul).' },
+    { q: 'Iarna, în Peninsula India, musonul aduce în general:', o: ['secetă', 'ploi abundente'], ok: 0, e: 'Vântul vine de pe uscat și e uscat.' },
+    { q: 'Sezonul ploios al musonului (aprilie–octombrie) e anotimpul:', o: ['de vară', 'de iarnă'], ok: 0, e: 'Musonul de vară aduce ploi și furtuni.' },
+  ];
+  let ord = [], qi = 0, scor = 0, gres = false;
+  const amesteca = a => a.map(x => [Math.random(), x]).sort((p, q) => p[0] - q[0]).map(p => p[1]);
+  function intreaba() {
+    if (qi >= ord.length) { pr.innerHTML = `<p><b>Gata!</b> Din prima: ${scor} din ${ord.length}.</p><p><button class="ms-again">Încă o dată</button></p>`; pr.querySelector('.ms-again').addEventListener('click', start); return; }
+    const q = ord[qi], opt = amesteca(q.o.map((t, i) => ({ t, ok: i === q.ok })));
+    pr.innerHTML = `<p><b>${qi + 1}/${ord.length}.</b> ${q.q}</p><p class="ms-opt"></p><p class="ms-fb" aria-live="polite"></p>`;
+    gres = false;
+    opt.forEach(o => { const b = document.createElement('button'); b.textContent = o.t; b.addEventListener('click', () => {
+      const fb = pr.querySelector('.ms-fb');
+      if (o.ok) { if (!gres) scor++; fb.innerHTML = `✔ Corect. ${q.e} <button class="ms-next">Mai departe</button>`; fb.querySelector('.ms-next').addEventListener('click', () => { qi++; intreaba(); }); }
+      else { gres = true; fb.textContent = '✘ Mai încearcă.'; }
+    }); pr.querySelector('.ms-opt').appendChild(b); pr.querySelector('.ms-opt').append(' '); });
+  }
+  function start() { ord = amesteca(Q); qi = 0; scor = 0; intreaba(); }
+  lab.querySelectorAll('[data-m]').forEach(b => b.addEventListener('click', () => {
+    mode = b.dataset.m;
+    lab.querySelectorAll('[data-m]').forEach(x => x.setAttribute('aria-pressed', x === b));
+    pr.style.display = mode === 'pr' ? '' : 'none'; sez.style.display = mode === 'pr' ? 'none' : '';
+    if (mode === 'pr') { S = 'v'; deseneaza(); txt.innerHTML = ''; start(); } else { deseneaza(); }
+  }));
+  deseneaza();
+}
+</script>

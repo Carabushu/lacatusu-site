@@ -1,0 +1,29 @@
+<div class="lab" id="lab-as-rec">
+<h3>Laborator: recapitulare pe hartă</h3>
+<p style="margin:0 0 6px">Alege „Provocare” și atinge pe hartă statele cerute. În „Explorează”, atinge orice stat ca să afli capitala.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { pe_regiuni, fisa } from '../asia.js';
+harta(document.getElementById('lab-as-rec'), {
+  date: '../harti/asia-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Asia: recapitulare',
+  culori: { n: ['#6b7fd7', 'Asia de Nord'], c: ['#e0a458', 'Asia Centrală'], e: ['#d1495b', 'Asia de Est'], se: ['#2e8b57', 'Asia de Sud-Est'], s: ['#8e5ea2', 'Asia de Sud'], v: ['#c9a227', 'Asia de Vest și Sud-Vest'] },
+  cadre: [
+    { an: 'Regiunile Asiei', era: 'azi', c: pe_regiuni({ N: 'n', C: 'c', E: 'e', SE: 'se', S: 's', V: 'v' }),
+      text: 'Cele <b>șase regiuni</b> ale Asiei: Nord, Centrală, Est, Sud-Est, Sud, Vest și Sud-Vest.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 0, q: 'Atinge statul asiatic cu cea mai numeroasă populație din lume, în Asia de Sud.', ok: ['india'], e: 'India.' },
+    { cadru: 0, q: 'Atinge statul insular din Asia de Est, cu capitala Tōkyō.', ok: ['japonia'], e: 'Japonia.' },
+    { cadru: 0, q: 'Atinge statul din Asia de Est cu capitala Beijing.', ok: ['china'], e: 'China.' },
+    { cadru: 0, q: 'Atinge statul transcontinental din Asia de Vest, cu capitala Ankara.', ok: ['turcia'], e: 'Turcia.' },
+    { cadru: 0, q: 'Atinge cel mai nou stat al Asiei (2002).', ok: ['timorul-de-est'], e: 'Timorul de Est.' },
+    { cadru: 0, q: 'Atinge statul asiatic cu capitala Seul.', ok: ['coreea-de-sud'], e: 'Coreea de Sud.' },
+  ],
+});
+</script>

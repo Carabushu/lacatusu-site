@@ -1,0 +1,134 @@
+slug: asia-diversitate
+titlu: "Diversitatea umană a Asiei"
+eticheta: "Geografie · Unitatea 1 · Lecția 7"
+intrebare: "Cum de pe un singur continent pornesc religii, limbi și obiceiuri atât de diferite?"
+intro: "Afli câți locuitori are Asia, cum se împarte populația ei după grupe, etnii, limbi și religii și ce a dat Asia lumii în cultură."
+durata: cam 30 de minute
+descriere: "Diversitatea umană a Asiei – geografie clasa a VII-a: populație, grupe, etnii, limbi, familii lingvistice, religii și tradiții."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Cinci siluete de oameni cu căciuli și haine diferite, în cerc">
+  <circle cx="200" cy="150" r="115" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="3" stroke-dasharray="8 8"/>
+  <circle cx="200" cy="55" r="22" fill="#fff"/><rect x="180" y="80" width="40" height="45" rx="10" fill="#fff"/>
+  <circle cx="300" cy="125" r="22" fill="#ffd166"/><rect x="280" y="150" width="40" height="45" rx="10" fill="#ffd166"/>
+  <circle cx="265" cy="225" r="22" fill="#fff"/><rect x="245" y="250" width="40" height="40" rx="10" fill="#fff"/>
+  <circle cx="135" cy="225" r="22" fill="#ffd166"/><rect x="115" y="250" width="40" height="40" rx="10" fill="#ffd166"/>
+  <circle cx="100" cy="125" r="22" fill="#fff"/><rect x="80" y="150" width="40" height="45" rx="10" fill="#fff"/>
+  </svg>
+ghiceste:
+  intrebare: "Câte limbi se vorbesc, aproximativ, în Asia, fără să le numeri pe cele mai rare dialecte?"
+  variante: "a) cam 2 300 · b) cam 230 · c) cam 23 000"
+  raspuns: |
+    **a) Cam 2 300.** Asia e un mozaic etnolingvistic: se vorbesc aproximativ 2 300 de limbi și multe dialecte, în familii lingvistice precum indo-europeană, sino-tibetană, altaică sau afro-asiatică.
+laborator_start: nu
+sectiuni:
+- id: populatie
+  titlu: "Oameni și grupuri"
+  toc: Populația
+  md: |
+    Asia e cel mai populat continent: peste **4,75 miliarde** de locuitori (2023). Populația nu se mișcă doar prin natalitate: **migrațiile** o schimbă, mai ales din cauza **conflictelor armate** (Afganistan, Siria, Irak, Yemen), a **terorismului** și a **catastrofelor naturale** (cutremure, taifunuri, inundații, secete în India, Bangladesh, Sri Lanka, Nepal). Statele cu peste **30%** imigranți sunt cele din Golful Persic: Arabia Saudită, Bahrain, Emiratele Arabe Unite, Kuweit, Oman, Qatar.
+
+    După trăsăturile fizice exterioare, manualul grupează populația în patru grupe: **europoidă** (statele arabe, caucaziene, nordul Indiei), **mongoloidă** (China, Mongolia, Japonia, Indochina), **indoneziano-malaysiană** (Indonezia, Malaysia) și **indiană** (sudul Indiei, Bangladesh, Nepal, Afganistan, Pakistan). Toți oamenii sunt **egali**, oricât de diferite le-ar fi trăsăturile exterioare.
+
+    :::sci Ce știe știința azi: „rasele” umane
+    Manualul folosește „grupe rasiale”, dar geneticienii arată că oamenii nu se împart în **rase biologice** clare: diferențele de culoare a pielii sau de trăsături sunt mici și se schimbă treptat de la o regiune la alta, iar variația genetică dintre doi oameni din același loc poate fi mare. La test folosești grupele din manual, dar ideea corectă e că toți aparținem aceleiași specii.
+    :::
+
+    [[mini]]
+- id: etnii
+  titlu: "Etnii, limbi, popoare"
+  toc: Etnii și limbi
+  md: |
+    Asia e un **mozaic etnolingvistic**. Două treimi din popoarele indigene ale lumii trăiesc aici, iar populația se identifică prin limbi și dialecte specifice (**aproximativ 2 300** de limbi).
+
+    :::cards
+    **China**: **56** de grupuri etnice oficial recunoscute (**han** majoritari, hui, manchu, yi, miao).
+    **Indonezia**: cele mai multe grupuri etnice din Asia de Sud-Est (**circa 1 300**: javanez, batak, dayak).
+    **Myanmar**: **135** de grupuri etnice oficiale (bamar, shan, karen, mon).
+    **India**: **circa 2 000** de grupuri etnice (bengali, hindi, punjabi, naga, tulu).
+    :::
+
+    Familii lingvistice și exemple de limbi: **indo-europeană** (rusa, hindi), **sino-tibetană** (chineza, tibetana), **altaică** (turca, mongola), **afro-asiatică** (araba, ebraica).
+
+    :::curios Cel mai izolat trib din lume
+    În **Insulele Andaman** trăiesc **sentinelezii**, considerați ultimul trib preneolitic din lume și cel mai izolat. Insulele sunt locuite de cel puțin 60 000 – 70 000 de ani.
+    :::
+
+    :::rezolvat Exemplu rezolvat: în ce familie intră limba hindi?
+    Limba hindi se vorbește în India.
+    - Familiile din manual: indo-europeană, sino-tibetană, altaică, afro-asiatică.
+    - Exemplele date: **rusa și hindi** pentru indo-europeană; chineza și tibetana pentru sino-tibetană.
+    - Deci hindi face parte din familia **indo-europeană**.
+    :::
+
+    :::randul Rândul tău: familia limbii turce
+    În ce familie lingvistică intră limba turcă (ca și mongola)?
+    raspuns: altaică
+    indiciu: Exemplele date pentru familia aceasta sunt turca și mongola.
+    rezolvare: Turca și mongola fac parte din familia **altaică**.
+    :::
+
+    [[mini]]
+- id: religii
+  titlu: "Continentul religiilor"
+  toc: Religii
+  md: |
+    În Asia au apărut marile religii **creștinismul**, **islamul** și **budismul**, la care se adaugă religii etnice: **hinduismul**, **iudaismul** (Israel), **confucianismul** și **taoismul** (China), **șintoismul** (Japonia) și **șamanismul** (unele popoare din Siberia, Mongolia, Indonezia). Religia e un element de diversitate umană.
+
+    :::sortare Ce religie predomină?
+    nota: Gândește-te la țara respectivă; majoritatea populației contează.
+    cutii: Creștinism | Islam | Budism | Hinduism
+    - Georgia | 1 | Majoritatea populației e creștină.
+    - Filipine | 1 | Majoritatea e creștină.
+    - Turcia | 2 | Peste 99% sunt musulmani.
+    - Indonezia | 2 | Majoritatea e musulmană.
+    - Iran | 2 | Majoritatea e musulmană.
+    - Thailanda | 3 | Majoritatea e budistă.
+    - Cambodgia | 3 | Majoritatea e budistă.
+    - Myanmar | 3 | Majoritatea e budistă.
+    - India | 4 | Hinduși: 79,8% din populație.
+    - Nepal | 4 | Majoritatea e hindusă.
+    :::
+
+    Fiecare popor are **ritualuri**, **dansuri**, **costume** și **gastronomie** proprii. **China** e țara de origine a **ceaiului**, a **busolei** și a **mătasei**; tehnica **bonsaiului** vine tot din China și a fost perfecționată de japonezi, renumiți și pentru **origami**.
+
+    [[mini]]
+pe_scurt:
+- "Asia e cel mai populat continent (peste **4,75 mld.** locuitori, 2023) și un **mozaic etnolingvistic**: aproximativ **2 300** de limbi."
+- "**Migrațiile** sunt provocate de conflicte, terorism și catastrofe naturale; **peste 30% imigranți** în statele din Golful Persic."
+- "**China** are **56** de etnii recunoscute (**han** majoritari), **Indonezia** circa **1 300**, **India** circa **2 000**."
+- "Familii lingvistice: **indo-europeană**, **sino-tibetană**, **altaică**, **afro-asiatică**."
+- "Asia e **continentul religiilor**: creștinism, islam, budism, hinduism, iudaism, confucianism, taoism, șintoism, șamanism."
+greseli:
+- ["Oamenii cu trăsături diferite nu sunt egali.", "Toți oamenii sunt egali, indiferent de trăsăturile exterioare."]
+- ["Hinduismul a apărut în Europa.", "Hinduismul e o religie etnică din Asia (India)."]
+- ["China are o singură etnie.", "China are 56 de grupuri etnice recunoscute; han sunt majoritari."]
+- ["Limbile turcă și mongolă fac parte din familia sino-tibetană.", "Fac parte din familia altaică."]
+glosar:
+- [mozaic etnolingvistic, "amestec de popoare și limbi pe același teritoriu"]
+- [etnie, "grup de oameni cu aceeași origine, limbă și tradiții"]
+- [familie lingvistică, "grup de limbi înrudite"]
+- [popor indigen, "popor băștinaș al unui teritoriu"]
+- [migrație, "deplasare de oameni dintr-un loc în altul"]
+- [imigrant, "persoană care se stabilește într-un alt stat"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Lecția 7."
+- "[Sentinelese](https://en.wikipedia.org/wiki/Sentinelese) (Wikipedia): ultimul trib izolat din Insulele Andaman."
+- "[Race and genetics](https://www.britannica.com/topic/race-human) (Britannica): rasele umane ca idee socială, nu biologică."
+- "[Religion in Asia](https://en.wikipedia.org/wiki/Religion_in_Asia) (Wikipedia): religiile Asiei."
+linkuri_subsol:
+- [asia-orase.html, "Lecția următoare: Marile aglomerări umane"]
+intrebari:
+- {id: g7s-m1, at: populatie, sec: populatie, t: mcq, q: "Câți locuitori are Asia, după manual (2023)?", o: ["peste 4,75 miliarde", "peste 1,7 miliarde", "peste 475 milioane"], a: 0, e: "Peste 4,75 miliarde."}
+- {id: g7s-m2, at: populatie, sec: populatie, t: tf, q: "Statele cu mulți imigranți (peste 30%) sunt cele din jurul Golfului Persic.", a: true, e: "Arabia Saudită, Bahrain, Emiratele Arabe Unite, Kuweit, Oman, Qatar."}
+- {id: g7s-m3, at: etnii, sec: etnii, t: match, q: "Potrivește statul cu numărul grupurilor etnice.", pairs: [["China", "56 de grupuri oficiale"], ["Myanmar", "135 de grupuri oficiale"], ["India", "circa 2 000 de grupuri"]], e: "Indonezia are circa 1 300."}
+- {id: g7s-m4, at: etnii, sec: etnii, t: mcq, q: "În ce familie lingvistică intră chineza și tibetana?", o: ["altaică", "afro-asiatică", "sino-tibetană"], a: 2, e: "Sino-tibetană."}
+- {id: g7s-m5, at: religii, sec: religii, t: tf, q: "Budismul a apărut în Asia.", a: true, e: "Alături de creștinism și islam, marile religii au apărut în Asia."}
+- {id: g7s-m6, at: religii, sec: religii, t: mcq, q: "Ce religie etnică e tipică Japoniei?", o: ["confucianismul", "șintoismul", "iudaismul"], a: 1, e: "Șintoismul."}
+- {id: g7s-1, at: final, sec: populatie, t: mcq, q: "Care dintre acestea NU provoacă deplasări masive de populație în Asia?", o: ["conflictele armate din regiune", "terorismul și violența", "catastrofele naturale grave", "numărul mare de librării"], a: 3, e: "Conflictele, terorismul și catastrofele naturale determină migrații."}
+- {id: g7s-2, at: final, sec: populatie, t: tf, q: "Trăsăturile exterioare diferite arată că oamenii nu sunt egali.", a: false, e: "Fals: toți oamenii sunt egali."}
+- {id: g7s-3, at: final, sec: etnii, t: fill, q: "În China, etnia majoritară sunt ___, iar în Asia se vorbesc aproximativ ___ de limbi.", a: ["han", "2 300"], o: ["han", "2 300", "yi", "230"], e: "Han sunt majoritari în China; Asia are aproximativ 2 300 de limbi."}
+- {id: g7s-4, at: final, sec: etnii, t: match, q: "Potrivește familia lingvistică cu exemple de limbi.", pairs: [["indo-europeană", "rusa, hindi"], ["sino-tibetană", "chineza, tibetana"], ["altaică", "turca, mongola"], ["afro-asiatică", "araba, ebraica"]], e: "Fiecare familie are limbile ei."}
+- {id: g7s-5, at: final, sec: etnii, t: mcq, q: "Cum se numesc cei mai izolați locuitori, din Insulele Andaman?", o: ["sentinelezii", "hui din China", "bamarii din Myanmar", "ainu din Japonia"], a: 0, e: "Sentinelezii, ultimul trib preneolitic."}
+- {id: g7s-6, at: final, sec: religii, t: mcq, q: "Ce religie are 79,8% dintre locuitorii Indiei?", o: ["islamul", "hinduismul", "creștinismul", "budismul"], a: 1, e: "Hinduismul."}
+- {id: g7s-7, at: final, sec: religii, t: tf, q: "Ceaiul, busola și mătasea își au originea în China.", a: true, e: "Tot de aici vine și bonsaiul, perfecționat în Japonia."}
+- {id: g7s-8, at: final, sec: religii, t: match, q: "Potrivește religia cu locul ei de răspândire.", pairs: [["șintoism", "Japonia"], ["iudaism", "Israel"], ["confucianism", "China"]], e: "Șintoismul e în Japonia, iudaismul în Israel, confucianismul în China."}

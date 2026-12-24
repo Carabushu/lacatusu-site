@@ -1,0 +1,125 @@
+slug: asia-coreea
+titlu: "Studiu de caz: Coreea de Nord și Coreea de Sud"
+eticheta: "Geografie · Unitatea 1 · Studii de caz"
+intrebare: "Cum ajung două state din aceeași peninsulă să aibă economii și vieți atât de diferite?"
+intro: "Cunoști cele două state coreene: poziția pe peninsulă, relieful, clima, apele, istoria separării și două economii complet diferite."
+durata: cam 25 de minute
+descriere: "Coreea de Nord și Coreea de Sud, studiu de caz – geografie clasa a VII-a: peninsula, paralela de 38°, populație, Phenian, Seul, economie, Samsung, Hyundai."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="O peninsulă îngustă împărțită în două printr-o linie întreruptă">
+  <path d="M170 30L250 40L260 110L230 150L250 220L210 270L170 240L165 150L190 120Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="140" y1="150" x2="290" y2="150" stroke="#ffd166" stroke-width="5" stroke-dasharray="10 8"/>
+  <text x="270" y="155" fill="#fff" font-size="22" font-weight="700">?°</text>
+  </svg>
+ghiceste:
+  intrebare: "Pe ce paralelă sunt separate Coreea de Nord și Coreea de Sud?"
+  variante: "a) pe paralela de 48° N · b) pe paralela de 38° N · c) pe paralela de 28° N"
+  raspuns: |
+    **b) Pe paralela de 38° N.** După al Doilea Război Mondial, din interesele marilor puteri, peninsula a fost împărțită în două state.
+laborator_start: nu
+sectiuni:
+- id: natural
+  titlu: "Cadrul natural"
+  toc: Cadrul natural
+  md: |
+    [[lab harta]]
+
+    Cele două state, în **Asia de Est**, ocupă **Peninsula Coreea**, mărginită de **Marea de Est** (numele coreenilor) la est și de **Marea Galbenă** la vest.
+
+    :::cards
+    **Relief**: **munți** mai înalți în nord (**Paektu-san / Changbaishan**, 2 744 m, altitudinea maximă din peninsulă), **coline** și **câmpii** de-a lungul litoralului și râurilor mari.
+    **Clima**: **temperat continentală** în nord, cu influențe oceanice pe fațada estică; spre sud **subtropicală**, cu un sezon umed (vara) și unul uscat (iarna).
+    **Ape**: râuri numeroase, dar scurte, cele mai multe se varsă în Marea de Est; excepție **Yalu/Amnok**, la granița cu China.
+    **Vegetație**: bogată; păduri de conifere, de foioase, de amestec și specii tropicale în sud.
+    :::
+
+    :::rezolvat Exemplu rezolvat: diferența dintre suprafețele celor două state
+    Coreea de Nord are 122 762 km², iar Coreea de Sud 99 720 km². Cu cât e mai mare Nordul?
+    - Scazi suprafața mai mică din cea mai mare.
+    - 122 762 − 99 720 = **23 042 km²**.
+    :::
+
+    :::randul Rândul tău: diferența de populație
+    Coreea de Nord are 26,1 mil. loc., iar Coreea de Sud 51,7 mil. loc. Cu câte milioane de locuitori are mai mulți Sudul?
+    raspuns: 25,6 | mil. loc.
+    toleranta: 0,05
+    indiciu: Scazi populația Nordului din cea a Sudului.
+    rezolvare: 51,7 − 26,1 = **25,6 mil.** de locuitori.
+    :::
+
+    [[mini]]
+- id: state
+  titlu: "Două state, două drumuri"
+  toc: Cele două state
+  md: |
+    Mult timp a existat un singur stat Coreea. La finalul celui de-al Doilea Război Mondial, după înfrângerea Japoniei (care ocupase peninsula), din interesele marilor puteri au luat naștere două state, separate de **paralela de 38° lat. N**.
+
+    | | Coreea de Nord | Coreea de Sud |
+    |---|---|---|
+    | Nume oficial | R.P.D. Coreeană | Republica Coreea |
+    | Suprafață | 122 762 km² | 99 720 km² |
+    | Populație (2023) | 26,1 mil. | 51,7 mil. |
+    | Capitala | Phenian (3,2 mil.) | Seul (9,8 mil.) |
+    | Densitate | 217 loc./km² | 523 loc./km² |
+    | Populație urbană | 63% | 81% |
+    | Moneda | won | won |
+    | Guvernământ | republică populară | republică prezidențială |
+
+    În ambele state, populația e concentrată pe **țărmuri** și în **văile din vest**, unde relieful e mai jos și clima mai blândă.
+
+    :::sci Ce știe știința azi: anul ocupării
+    Manualul spune că Japonia a ocupat Coreea la sfârșitul secolului al XIX-lea. Istoricii arată că **anexarea** oficială a avut loc în **1910** (secolul XX) și a durat până în **1945**. Marea de Est se mai numește pe hărțile internaționale „Marea Japoniei”, nume contestat de coreeni.
+    :::
+
+    [[mini]]
+- id: economie
+  titlu: "Economiile celor două state"
+  toc: Economia
+  md: |
+    :::cards
+    **Coreea de Nord**: stat **comunist**, lipsit de democrație; economie **centralizată** și controlată de stat, **neperformantă**, deși are resurse și o industrie diversificată.
+    **Coreea de Sud**: stat **capitalist**, **democratic**, cu **economie de piață**, una dintre cele mai puternice din lume. Industrie: **oțel** (mare producător mondial), **construcții navale**, **autovehicule** (Hyundai), **electronice** (**Samsung**, ale cărui produse de vârf se fac la sediul din Seul). Agricultura: orez, orz, legume, fructe, porcine, păsări. Transporturi: autostrăzi, porturi mari (**Pusan**) și aeroporturi mari (**Seul-Inchŏn**).
+    :::
+
+    Coreea de Sud e printre țările cele mai avansate în **comunicații**, cu cel mai înalt grad de folosire a internetului și a telefoniei mobile.
+
+    [[mini]]
+pe_scurt:
+- "**Peninsula Coreea**, în Asia de Est, între **Marea de Est** și **Marea Galbenă**; vârful **Paektu-san** (2 744 m)."
+- "Clima: **temperat continentală** (nord) și **subtropicală** (sud); râuri scurte, **Yalu/Amnok** la granița cu China."
+- "Două state, separate de **paralela de 38° N**: **Coreea de Nord** (Phenian) și **Coreea de Sud** (Seul)."
+- "**Coreea de Nord**: comunistă, economie centralizată, neperformantă. **Coreea de Sud**: capitalistă, democratică, economie de piață puternică."
+- "Coreea de Sud: **oțel**, **nave**, **autovehicule** (Hyundai), **electronice** (Samsung)."
+greseli:
+- ["Cele două Corei sunt separate de paralela de 48°.", "Sunt separate de paralela de 38° lat. N."]
+- ["Capitala Coreei de Sud e Phenian.", "Phenian e capitala Coreei de Nord; a Sudului e Seul."]
+- ["Coreea de Nord are o economie de piață puternică.", "E centralizată și controlată de stat, neperformantă."]
+- ["Marea de Est e la vest de peninsulă.", "Marea de Est e la est; la vest e Marea Galbenă."]
+glosar:
+- [paralela de 38°, "linia care a separat cele două state coreene"]
+- [economie centralizată, "economie condusă și planificată de stat"]
+- [economie de piață, "economie în care cererea și oferta stabilesc prețurile"]
+- [peninsulă, "întindere de uscat înconjurată de apă pe trei părți"]
+- [stat comunist, "stat condus de un singur partid, cu economie controlată de stat"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Studii de caz: Coreea de Nord și Coreea de Sud."
+- "[Korea](https://www.britannica.com/place/Korea) (Britannica): peninsula și divizarea ei."
+- "[Korea under Japanese rule](https://en.wikipedia.org/wiki/Korea_under_Japanese_rule) (Wikipedia): ocupația din 1910–1945."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-turcia.html, "Studiu de caz: Turcia"]
+intrebari:
+- {id: gco-m1, at: natural, sec: natural, t: mcq, q: "Care e cel mai înalt vârf al Peninsulei Coreea?", o: ["Fuji", "Everest", "Paektu-san"], a: 2, e: "Paektu-san, 2 744 m."}
+- {id: gco-m2, at: natural, sec: natural, t: tf, q: "Cele mai multe râuri ale peninsulei se varsă în Marea de Est.", a: true, e: "Excepție: Yalu/Amnok, la granița cu China."}
+- {id: gco-m3, at: state, sec: state, t: mcq, q: "Care e capitala Coreei de Sud?", o: ["Phenian", "Seul", "Pusan"], a: 1, e: "Seul."}
+- {id: gco-m4, at: state, sec: state, t: tf, q: "Cele două state coreene sunt separate de paralela de 38° lat. N.", a: true, e: "Linia a separat cele două state."}
+- {id: gco-m5, at: economie, sec: economie, t: mcq, q: "Ce marcă de electronice e legată de Coreea de Sud?", o: ["Hyundai", "Samsung", "Toyota"], a: 1, e: "Samsung; Hyundai e marcă de autovehicule."}
+- {id: gco-m6, at: economie, sec: economie, t: tf, q: "Economia Coreei de Nord e de piață și foarte performantă.", a: false, e: "E centralizată și neperformantă."}
+- {id: gco-1, at: final, sec: natural, t: mcq, q: "Cum e clima în nordul Peninsulei Coreea?", o: ["ecuatorială", "polară", "temperat continentală", "mediteraneană"], a: 2, e: "Cu influențe oceanice pe fațada estică."}
+- {id: gco-2, at: final, sec: natural, t: fill, q: "Marea de ___ e la est de peninsulă, iar la vest e Marea ___.", a: ["Est", "Galbenă"], o: ["Est", "Galbenă", "Neagră", "Roșie"], e: "Marea de Est și Marea Galbenă."}
+- {id: gco-3, at: final, sec: state, t: num, q: "Coreea de Nord are 122 762 km², Coreea de Sud 99 720 km². Cu câți km² e mai mare Nordul?", a: 23042, e: "122 762 − 99 720 = 23 042."}
+- {id: gco-4, at: final, sec: state, t: match, q: "Potrivește capitala cu statul.", pairs: [["Phenian", "Coreea de Nord"], ["Seul", "Coreea de Sud"]], e: "Cele două capitale."}
+- {id: gco-5, at: final, sec: state, t: mcq, q: "Unde e concentrată populația în ambele state?", o: ["numai în munții din nord", "pe țărmuri și în văile din vest", "doar în centru, pe vârfuri", "numai pe insule mici"], a: 1, e: "Acolo relieful e mai jos."}
+- {id: gco-6, at: final, sec: economie, t: tf, q: "Coreea de Sud e un mare producător mondial de oțel și de nave.", a: true, e: "Și de autovehicule și electronice."}
+- {id: gco-7, at: final, sec: economie, t: mcq, q: "Care din acestea e un port mare al Coreei de Sud?", o: ["Pusan", "Phenian", "Seul", "Tōkyō"], a: 0, e: "Pusan; Seul-Inchŏn e aeroportul."}
+- {id: gco-8, at: final, sec: economie, t: tf, q: "Coreea de Nord e stat democratic cu economie de piață.", a: false, e: "E stat comunist, cu economie centralizată."}

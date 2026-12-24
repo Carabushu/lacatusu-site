@@ -1,0 +1,123 @@
+slug: asia-india
+titlu: "Studiu de caz: India"
+eticheta: "Geografie · Unitatea 1 · Studii de caz"
+intrebare: "Cum arată un stat în care într-un loc trăiesc 1 000 de oameni pe km², iar în altul doar 1–2?"
+intro: "Cunoști India: unde e, cum arată relieful, clima, apele, plantele și animalele, câți oameni are, ce orașe, ce economie."
+durata: cam 30 de minute
+descriere: "India, studiu de caz – geografie clasa a VII-a: relief, climă musonică, Gange și Brahmaputra, populație, orașe (Mumbai, New Delhi), economie."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un triunghi cu vârful în jos, cu munți în nord și un deșert în vest">
+  <path d="M60 60L340 60L300 150L200 270L150 150L100 120Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M110 60L140 30L170 60L200 25L230 60Z" fill="rgba(255,255,255,.5)" stroke="#fff" stroke-width="2"/>
+  <text x="110" y="120" fill="#fff" font-size="18" font-weight="700">Thar</text>
+  </svg>
+ghiceste:
+  intrebare: "Deșertul Thar din vestul Indiei se întinde pe 238 000 km². Cu ce stat european e comparabil ca suprafață?"
+  variante: "a) cu Franța · b) cu România · c) cu Malta"
+  raspuns: |
+    **b) Cu România.** Thar are 238 000 km², aproape cât România (238 397 km²), și e un deșert tropical.
+laborator_start: nu
+sectiuni:
+- id: natural
+  titlu: "Cadrul natural"
+  toc: Cadrul natural
+  md: |
+    [[lab harta]]
+
+    **India** (3 166 414 km²) se află în **sudul Asiei**: pe lângă Peninsula India, cuprinde insulele **Laccadive** (Marea Arabiei) și arhipelagurile **Andaman** și **Nicobar** (Golful Bengal). Capitala e **New Delhi**, republică parlamentară, stat federal; moneda e **rupia**.
+
+    :::cards
+    **Relief**: **Himalaya** în nord (**Kangchenjunga**, 8 585 m, cel mai înalt din India și al treilea din lume), colinele **Siwalik**, **Câmpia Gangelui**, **Deșertul Thar** (vest), **Podișul Deccan** (rest al Gondwanei, între **Ghații de Vest** și **Ghații de Est**), câmpiile litorale **Malabar** (vest) și **Coromandel** (est).
+    **Clima**: tropical-musonică în cea mai mare parte, cu nuanțe de ariditate în interiorul Deccanului. Vânturile specifice sunt **musonii**.
+    **Ape**: **Gange** („fluviul sfânt”) și **Brahmaputra**, din Himalaya, cu cea mai mare deltă din lume; **Indus** în nord-vest; **Godavari** în Deccan.
+    **Plante și animale**: păduri tropicale pe coasta vestică și în nord-est, savană în Câmpia Gangelui, vegetație adaptată la uscăciune în Thar. Peste **500** de specii de mamifere (tigru bengalez, elefant indian, rinocer indian), peste **550** de reptile, mii de păsări (păunul).
+    :::
+
+    :::rezolvat Exemplu rezolvat: pe câte grade de latitudine se întinde India?
+    India se află între paralela de 37°6′ N (nord) și 8°4′ N (sud).
+    - Ambele sunt în aceeași emisferă, deci **scazi**.
+    - 37°6′ − 8°4′ = 29°2′.
+    :::
+
+    :::randul Rândul tău: populația în 2050
+    Populația Indiei e 1 428,6 mil. loc. (2023), iar în 2050 va fi, după estimări, de 1 600 mil. loc. Cu câte milioane de locuitori va crește?
+    raspuns: 171,4 | mil. loc.
+    toleranta: 0,05
+    indiciu: Scazi populația de azi din cea din 2050.
+    rezolvare: 1 600 − 1 428,6 = **171,4 mil.** de locuitori.
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Populația și orașele"
+  toc: Populația
+  md: |
+    India e **cel mai populat stat** din Asia și din lume (**1,428 mld.** loc. în 2023), iar populația continuă să crească (**1,6 mld.** în 2050). Densitatea e foarte mare în **Câmpia Gangelui** (peste **1 000 loc./km²**) și mică în **Deccan** (sub 40), în **Thar** și în **Himalaya** (1–2 loc./km²). Doar **35,4%** din populație e urbană.
+
+    :::cards
+    **Etnie**: circa **2 000** de grupuri etnice (indo-ariani 72%, dravidieni 25%).
+    **Limbi**: circa **40** de limbi naționale și **2 000** de dialecte; limbi oficiale **hindi** și **engleza**.
+    **Religii**: **hinduși 79,8%**, musulmani 14,2%, creștini 2,3%, sikhi 1,7%, budiști 0,8%, jainiști 0,5%.
+    **Castele**: sistemul castelor, una dintre cele mai vechi forme de organizare socială, joacă un rol în societatea tradițională.
+    :::
+
+    India e un leagăn al civilizației urbane: **Mohenjo Daro** și **Harappa** (azi în Pakistan) sunt printre cele mai vechi orașe. Azi are **63** de orașe milionare, **șase** megaorașe: **New Delhi** (32,9 mil.), **Mumbai** (21,2), **Kolkata** (15,3), **Bangalore** (13,6), **Chennai** (11,7), **Hyderabad** (10,8). Uniunea orașelor formează megalopolisuri în dezvoltare: **Delhi–NCR**, **Mumbai**, **Kolkata**. **Mumbai** e centrul comercial și financiar și capitala cinematografiei **bollywoodiene**.
+
+    [[mini]]
+- id: economie
+  titlu: "Economia"
+  toc: Economia
+  md: |
+    India are o **economie de piață**, în plină dezvoltare:
+
+    :::cards
+    **Resurse**: cărbuni, minereu de fier, plumb, bauxită, cupru, aur, diamante, petrol și gaze; al doilea loc din lume la suprafață arabilă.
+    **Agricultură**: principalul domeniu; locul **1** la lapte, leguminoase și condimente, locul **2** la orez, grâu, trestie-de-zahăr, bumbac, fructe, ceai și pește de crescătorie; cel mai mare șeptel de bovine.
+    **Industrie**: oțel, autovehicule, produse electronice, farmaceutice, textile, alimentare, bijuterii (cel mai mare prelucrător de diamante) și produse IT.
+    **Transporturi și turism**: autostrăzi și căi ferate extinse; obiective turistice (palate, **Taj Mahal** la Agra, temple, moschei) insuficient valorificate.
+    :::
+
+    :::curios Provocările Indiei
+    Manualul arată că în India a crescut economia, dar rămân probleme: circa 15% din populație afectată de sărăcie, șomaj, analfabetism, acces limitat la apă și energie, contraste mari între cartiere și poluare. Migrația de la sat la oraș (exodul rural) e o provocare pentru autorități.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**India** (3 166 414 km²) e în **sudul Asiei**; capitala **New Delhi**, republică parlamentară, stat federal."
+- "Relief: **Himalaya**, **Câmpia Gangelui**, **Deșertul Thar**, **Podișul Deccan** (Ghații de Vest și de Est)."
+- "Clima e **tropical-musonică**; fluvii: **Gange**, **Brahmaputra**, **Indus**, **Godavari**."
+- "Cel mai populat stat din Asia și din lume (**1,428 mld.** loc.); **79,8%** hinduși; 6 megaorașe."
+- "Economie de piață în plină dezvoltare: locul **1** la lapte, leguminoase și condimente; industrie diversificată."
+greseli:
+- ["Cel mai înalt vârf din India e Everest.", "Cel mai înalt din India e Kangchenjunga (8 585 m); Everest e la granița Nepal–China."]
+- ["India are o singură limbă oficială, hindi.", "Limbile oficiale de comunicare sunt hindi și engleza."]
+- ["Deșertul Thar e în estul Indiei.", "Thar e în vest, spre granița cu Pakistanul."]
+- ["Gangele e un râu din Deccan.", "Gange izvorăște din Himalaya; în Deccan e Godavari."]
+glosar:
+- [Gondwana, "vechiul supercontinent din emisfera sudică"]
+- [megalopolis, "arie urbană întinsă, formată prin unirea orașelor vecine"]
+- [sistemul castelor, "organizare tradițională a societății indiene în clase sociale"]
+- [Bollywood, "industria cinematografică indiană, cu centrul la Mumbai"]
+- [muson, "vânt periodic care aduce ploi vara"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Studii de caz: India."
+- "[India](https://www.britannica.com/place/India) (Britannica)."
+- "[Thar Desert](https://www.britannica.com/place/Thar-Desert) (Britannica)."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-china.html, "Studiu de caz: China"]
+intrebari:
+- {id: gin-m1, at: natural, sec: natural, t: mcq, q: "Care e cel mai înalt vârf al Indiei?", o: ["Everest", "Kangchenjunga", "Fuji"], a: 1, e: "Kangchenjunga, 8 585 m."}
+- {id: gin-m2, at: natural, sec: natural, t: tf, q: "Podișul Deccan e un rest al vechiului continent Gondwana.", a: true, e: "E încadrat de Ghații de Vest și de Est."}
+- {id: gin-m3, at: oameni, sec: oameni, t: mcq, q: "Câți oameni are India, după manual (2023)?", o: ["1,428 miliarde", "428 milioane", "14,28 miliarde"], a: 0, e: "1,428 miliarde, cel mai populat stat."}
+- {id: gin-m4, at: oameni, sec: oameni, t: tf, q: "Densitatea populației e foarte mare în Câmpia Gangelui.", a: true, e: "Peste 1 000 loc./km²."}
+- {id: gin-m5, at: economie, sec: economie, t: mcq, q: "Ce loc ocupă India în lume la producția de lapte?", o: ["1", "2", "5"], a: 0, e: "Locul 1, la lapte, leguminoase și condimente."}
+- {id: gin-m6, at: economie, sec: economie, t: match, q: "Potrivește orașul cu ce e cunoscut.", pairs: [["Mumbai", "Bollywood"], ["Agra", "Taj Mahal"], ["New Delhi", "capitala"]], e: "New Delhi e capitala; Mumbai, centrul financiar."}
+- {id: gin-1, at: final, sec: natural, t: mcq, q: "Ce climă are în cea mai mare parte India?", o: ["ecuatorială", "temperat continentală", "subpolară", "tropical-musonică"], a: 3, e: "Cu nuanțe de ariditate în interiorul Deccanului."}
+- {id: gin-2, at: final, sec: natural, t: fill, q: "Gangele și ___ formează o deltă comună, iar în nord-vest curge ___.", a: ["Brahmaputra", "Indusul"], o: ["Brahmaputra", "Indusul", "Godavari", "Obi"], e: "Cea mai mare deltă din lume; Indusul în nord-vest."}
+- {id: gin-3, at: final, sec: natural, t: num, q: "India se întinde între 37°6′ N și 8°4′ N. Câte grade întregi de latitudine? (rotunjește în jos)", a: 29, e: "37°6′ − 8°4′ = 29°2′, deci 29 de grade întregi."}
+- {id: gin-4, at: final, sec: oameni, t: match, q: "Potrivește megaorașul cu populația lui.", pairs: [["New Delhi", "32,9 mil."], ["Mumbai", "21,2 mil."], ["Kolkata", "15,3 mil."], ["Hyderabad", "10,8 mil."]], e: "Datele sunt din manual."}
+- {id: gin-5, at: final, sec: oameni, t: mcq, q: "Care e religia majoritară în India (79,8%)?", o: ["islamul", "hinduismul", "creștinismul", "budismul"], a: 1, e: "Hinduismul."}
+- {id: gin-6, at: final, sec: oameni, t: tf, q: "Limbile oficiale de comunicare la nivel național sunt hindi și engleza.", a: true, e: "Există circa 40 de limbi naționale."}
+- {id: gin-7, at: final, sec: economie, t: tf, q: "India e cel mai mare prelucrător de diamante.", a: true, e: "Industria bijuteriilor e importantă."}
+- {id: gin-8, at: final, sec: economie, t: mcq, q: "Unde e Taj Mahal?", o: ["Mumbai", "Bangalore", "Agra", "Chennai"], a: 2, e: "Agra."}

@@ -1,0 +1,30 @@
+<div class="lab" id="lab-as-ct">
+<h3>Laborator: probleme și drumuri ale Asiei de azi</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi țările cu populație foarte numeroasă, zonele de conflict și Noul Drum al Mătăsii. Atinge o țară ca să afli capitala.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; poziția punctelor e aproximativă (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { doar, fisa } from '../asia.js';
+harta(document.getElementById('lab-as-ct'), {
+  date: '../harti/asia-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Asia în lumea contemporană',
+  culori: { p: ['#d1495b', 'populație foarte numeroasă'], k: ['#222', 'zonă de conflict'], d: ['#0b7a6b', 'Noul Drum al Mătăsii'] },
+  cadre: [
+    { an: 'Populația', era: 'azi', c: doar(['india', 'china', 'indonezia', 'pakistan', 'bangladesh'], 'p'), puncte: [[78.9, 21.5, 'India'], [104, 35, 'China']],
+      text: 'Asia are peste jumătate din populația lumii. <b>India</b> și <b>China</b> au fiecare peste un miliard de locuitori. Creșterea populației a fost însoțită de <b>sărăcie</b>, <b>șomaj</b>, <b>analfabetism</b> și <b>exod rural</b> (în India, circa 15% dintre locuitori trăiesc în sărăcie).' },
+    { an: 'Conflicte', era: 'azi', c: doar(['afghanistan', 'siria', 'israel', 'india', 'pakistan', 'coreea-de-nord', 'coreea-de-sud'], 'k'), puncte: [[68, 34, 'Afganistan'], [38, 35, 'Siria'], [35, 31.5, 'Israel'], [75, 34, 'Kashmir'], [127, 38, 'Coreile']],
+      text: 'Zone de conflict: <b>Afganistan</b>, <b>Siria</b> (războiul civil din 2011), conflictele <b>israeliano-arabe</b>, <b>Kashmir</b> (India – Pakistan) și tensiunea dintre cele <b>două Corei</b>.' },
+    { an: 'Noul Drum al Mătăsii', era: 'azi', c: doar(['china', 'kazahstan', 'iran', 'turcia'], 'd'), sageti: [[121.5, 31, 90, 41], [90, 41, 55, 37], [55, 37, 29, 41]], puncte: [[121.5, 31.2, 'Shanghai'], [29, 41, 'Istanbul']],
+      text: '<b>Noul Drum al Mătăsii</b> (lansat în 2013 de China): peste 150 de țări; o cale ferată <b>Shanghai – Rotterdam</b> de circa 81 000 km prin 89 de țări și o rută maritimă prin <b>Strâmtoarea Malacca</b>, <b>Bab el-Mandeb</b> și <b>Canalul Suez</b> până în Europa.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 0, q: 'Atinge țara asiatică cu cea mai mare populație împreună cu India (peste un miliard de locuitori).', ok: ['china'], e: 'China.' },
+    { cadru: 1, q: 'Atinge țara unde războiul civil a început în 2011 și are capitala Damasc.', ok: ['siria'], e: 'Siria.' },
+    { cadru: 2, q: 'Atinge țara care a lansat în 2013 Noul Drum al Mătăsii.', ok: ['china'], e: 'China.' },
+  ],
+});
+</script>

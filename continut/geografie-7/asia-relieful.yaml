@@ -1,0 +1,138 @@
+slug: asia-relieful
+titlu: "Relieful Asiei și Munții Himalaya"
+eticheta: "Geografie · Unitatea 1 · Lecția 2"
+intrebare: "Cum se poate naște un lanț de munți de peste 8 000 de metri, chiar în spatele unei câmpii joase?"
+intro: "Afli ce face relieful Asiei așa de special, cum s-a format, care sunt unitățile lui majore și de ce Himalaya e cel mai înalt lanț al Terrei."
+durata: cam 30 de minute
+descriere: "Relieful Asiei și Munții Himalaya – geografie clasa a VII-a: trepte de relief, Laurasia și Gondwana, vulcani, unități majore, Podișul Tibet, Everest."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Doi munți mari, unul stâncos și unul vulcanic, deasupra unei câmpii joase">
+  <path d="M10 230L90 130L150 190L215 70L280 190L330 130L395 230Z" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M195 105L215 70L235 105L215 98Z" fill="#fff"/>
+  <rect x="10" y="230" width="385" height="40" fill="rgba(255,255,255,.12)" stroke="#fff" stroke-width="2"/>
+  <text x="140" y="60" fill="#fff" font-size="20" font-weight="700">8 000 m și peste</text>
+  <text x="130" y="258" fill="#fff" font-size="18" font-weight="700">câmpie joasă</text>
+  </svg>
+ghiceste:
+  intrebare: "Munții Himalaya și Podișul Tibet din spatele lor continuă să se înalțe și azi. Cu cât pe an?"
+  variante: "a) cam 5 milimetri · b) cam 5 centimetri · c) cam 5 metri"
+  raspuns: |
+    **a) Cam 5 milimetri pe an.** Placa Indiană se mișcă spre nord cu circa 67 mm/an și împinge sub Placa Eurasiatică, de aceea Himalaya se ridică încet, dar constant, și regiunea e activă seismic.
+laborator_start: harta
+sectiuni:
+- id: caracteristici
+  titlu: "Un relief cu extreme"
+  toc: Caracteristici
+  md: |
+    [[lab harta]]
+
+    Relieful Asiei are câteva **caracteristici** pe care le ceri la test:
+
+    :::cards
+    **Complexitatea**: forme foarte variate, formate în etape diferite.
+    **Contraste altitudinale**: de la **−430 m** (țărmul Mării Moarte) până la **8 850 m** (vârful Chomolungma/Everest).
+    **Ponderea treptelor**: **podișurile** ocupă aproape **45%**, **munții** circa **29%**; peste **65%** din uscat are peste **500 m**, iar **20%** peste **3 000 m**.
+    **Diversitatea tipurilor**: relief tectonic, vulcanic, glaciar, deșertic, carstic, litoral, de acumulare fluvială.
+    **Activitate seismică și vulcanică intensă** în est și sud-est.
+    :::
+
+    Două locuri aflate sub nivelul mării: **țărmul Mării Moarte** (−430 m) și **Depresiunea Turfan** din China (−154 m).
+
+    :::rezolvat Exemplu rezolvat: amplitudinea reliefului Asiei
+    Cel mai înalt punct al Asiei e vârful Everest (8 850 m), iar cel mai de jos, țărmul Mării Moarte (−430 m). Care e diferența de altitudine?
+    - Un punct e **deasupra** nivelului mării, altul **sub** el, deci **aduni** valorile absolute.
+    - 8 850 + 430 = **9 280 m**.
+    :::
+
+    :::randul Rândul tău: Everest și Depresiunea Turfan
+    Cât este diferența de altitudine între vârful Everest (8 850 m) și Depresiunea Turfan (−154 m)? Scrie rezultatul în metri.
+    raspuns: 9004 | m
+    indiciu: Un punct e peste nivelul mării, celălalt sub el: aduni.
+    rezolvare: 8 850 + 154 = **9 004 m**.
+    :::
+
+    [[mini]]
+- id: geneza
+  titlu: "Cum s-a format relieful"
+  toc: Geneza
+  md: |
+    Uscatul asiatic e format din fragmente ale vechilor continente **Laurasia** (emisfera nordică) și **Gondwana** (emisfera sudică), numite **scuturi**. Peste ele s-au adăugat fâșii noi de uscat, prin **cutare**, **înălțare**, **vulcanism** și **sedimentare**. Munții **tineri**, formați în orogeneza alpină, au cele mai mari altitudini; cei vechi au fost erodați mai mult.
+
+    **Estul și sud-estul** Asiei sunt zone cu multe **cutremure** și **vulcani**, pentru că aici se ciocnesc plăcile tectonice: Placa **Eurasiatică** se întâlnește cu cea **Pacifică**, a **Filipinelor**, **Indo-Australiană** și **Nord-Americană**. Latura estică și sud-estică fac parte din **Cercul de Foc al Pacificului**.
+
+    Ariile vulcanice majore: **Indonezia**, **Filipine**, **Japonia** și **Kamceatka–Kurile**. Vulcanii din interior, în lanțurile tinere din vest și centru, sunt **stinși** (de exemplu **Ararat**, în Turcia). În nordul Asiei nu sunt vulcani.
+
+    :::curios Ghețarul de 77 de kilometri
+    În **Podișul Pamir** se află ghețarul **Fedcenko**, considerat cel mai lung ghețar din lume aflat în afara regiunilor polare: o limbă de gheață de circa **77 km**.
+    :::
+
+    [[mini]]
+- id: unitati
+  titlu: "Munți, podișuri, câmpii"
+  toc: Unitățile
+  md: |
+    Relieful major are **două noduri orografice**, **Armenia** și **Pamir**, din care se ramifică marile lanțuri montane. Din **Pamir** pleacă **Karakorumul**, **Hindukushul**, **Kunlunul** și **Tian Shan**; la poalele lor, **Depresiunea Tarim**, închisă între munți, are climă aridă: partea ei centrală e **Deșertul Taklamakan**.
+
+    :::cards
+    **Munții**: lanțurile se desfășoară vest–est în interior și nord–sud la margini. Cei mai vechi sunt în jurul lacurilor **Baikal** și **Balhaș**, urmați de **Ural** (vest) și **Altai**, **Tian Shan** (centru). Partea centrală are munți tineri din sistemul alpino-himalayan (**Caucaz**, **Zagros**, **Hindukush**, **Karakorum**, **Himalaya**), cu multe vârfuri de peste **7 000 m**.
+    **Podișurile**: cele vechi stau la margine, pe scuturi (**Siberia Centrală**, **Arabiei**, **Deccan**). La nord de Himalaya e **Podișul Tibet**, cel mai înalt de pe Glob (peste **4 500 m** în medie), supranumit „Acoperișul Lumii”. Podișurile interioare (**Anatoliei**, **Iranului**) sunt înconjurate de munți și sunt aride.
+    **Câmpiile**: joase (sub **200 m**), la periferie: **Siberiei de Vest** (foarte extinsă și mlăștinoasă), **Turanului**, **Mesopotamiei**, **Indusului**, **Gangelui** (împreună, Câmpia Indo-Gangetică), **Marea Câmpie Chineză**, **Mekongului**.
+    :::
+
+    [[mini]]
+- id: himalaya
+  titlu: "Munții Himalaya"
+  toc: Himalaya
+  md: |
+    **Himalaya** sunt cei mai înalți munți din Asia și de pe Glob. Se află în nordul Peninsulei India, deasupra Câmpiei Indo-Gangetice, și se întind pe peste **2 800 km** de la vest la est. Au **50 de vârfuri** de peste **7 000 m** și **9 vârfuri** de peste **8 000 m**; cel mai înalt e **Chomolungma/Everest** (8 850 m, pe granița dintre Nepal și China).
+
+    S-au format când **Placa Indiană**, desprinsă din Gondwana, s-a ciocnit de **Placa Eurasiatică** și le-a **cutat** și **înălțat**. Mișcarea continuă: Placa Indiană înaintează cu **67 mm/an**, iar Himalaya și Tibetul cresc cu cam **5 mm/an**. De aceea regiunea e activă seismic.
+
+    Sunt acoperiți de **zăpezi permanente** și de **ghețari** cu limbi de peste 50 km. Trei mari fluvii ale Asiei de Sud își au aici izvoarele: **Indus**, **Gange** și **Brahmaputra**.
+
+    :::sci Ce știe știința azi: cât are Everest?
+    Manualul dă 8 850 m. După măsurătoarea comună a Nepalului și Chinei, anunțată în **2020**, altitudinea este de **8 848,86 m**. La test scrii valoarea din manual, dar e bine să știi că 8 850 m e o rotunjire.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Relieful Asiei: **complex**, cu **mari contraste altitudinale** (de la −430 m la 8 850 m), **diversitate de tipuri** și **activitate seismică și vulcanică** intensă."
+- "**Podișurile** ocupă aproape **45%** și **munții** circa **29%** din Asia; câmpiile sunt joase și la periferie."
+- "Uscatul asiatic provine din **Laurasia** și **Gondwana** (scuturi); estul face parte din **Cercul de Foc al Pacificului**."
+- "Nodurile orografice sunt **Armenia** și **Pamir**; **Podișul Tibet** e cel mai înalt de pe Glob."
+- "**Himalaya**: peste 2 800 km, 9 vârfuri de peste 8 000 m, cel mai înalt **Everest**; formați prin ciocnirea **Plăcii Indiene** cu **Placa Eurasiatică**."
+greseli:
+- ["Cei mai înalți munți ai Asiei sunt în vest, Uralii.", "Cei mai înalți sunt în centru și sud (Himalaya); Uralii sunt vechi și erodați."]
+- ["Himalaya s-au format când Placa Pacifică s-a ciocnit de cea Eurasiatică.", "S-au format prin ciocnirea Plăcii Indiene cu Placa Eurasiatică."]
+- ["Câmpiile Asiei sunt în interiorul continentului, la altitudini mari.", "Sunt la periferie și joase, predominant sub 200 m."]
+- ["Altitudinea minimă a Asiei e în Depresiunea Turfan.", "Cea mai coborâtă e țărmul Mării Moarte, la −430 m; Turfan e la −154 m."]
+glosar:
+- [nod orografic, "loc din care pornesc mai multe lanțuri montane"]
+- [scut, "nucleu continental foarte vechi, format din roci dure"]
+- [Laurasia, "vechiul supercontinent al emisferei nordice"]
+- [Gondwana, "vechiul supercontinent al emisferei sudice"]
+- [Cercul de Foc al Pacificului, "zonă cu multe cutremure și vulcani în jurul Oceanului Pacific"]
+- [orogeneză alpină, "procesul de formare a munților tineri, cum sunt Himalaya"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Lecția 2."
+- "[Himalayas](https://www.britannica.com/place/Himalayas) (Britannica): formare, lungime, vârfuri."
+- "[Mount Everest](https://en.wikipedia.org/wiki/Mount_Everest) (Wikipedia): măsurătoarea din 2020, 8 848,86 m."
+- "[Fedchenko Glacier](https://en.wikipedia.org/wiki/Fedchenko_Glacier) (Wikipedia): ghețarul din Pamir."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-hidrografia.html, "Lecția următoare: Hidrografia Asiei"]
+intrebari:
+- {id: g2s-m1, at: caracteristici, sec: caracteristici, t: mcq, q: "Care treaptă de relief ocupă cea mai mare parte din Asia?", o: ["podișurile, cu aproape 45%", "munții, cu peste 60%", "câmpiile, cu peste 50%"], a: 0, e: "Podișurile, aproape 45%; munții au circa 29%."}
+- {id: g2s-m2, at: caracteristici, sec: caracteristici, t: tf, q: "Țărmul Mării Moarte se află la −430 m, sub nivelul Oceanului Planetar.", a: true, e: "E unul dintre cele mai coborâte locuri de pe uscat."}
+- {id: g2s-m3, at: geneza, sec: geneza, t: mcq, q: "Cum se numește vechiul supercontinent din emisfera nordică, din care face parte o parte a Asiei?", o: ["Gondwana", "Laurasia", "Pangeea"], a: 1, e: "Laurasia; Gondwana era în emisfera sudică."}
+- {id: g2s-m4, at: geneza, sec: geneza, t: match, q: "Potrivește aria vulcanică cu poziția ei.", pairs: [["Indonezia", "arhipelag sud-estic"], ["Japonia", "arhipelag din estul Asiei"], ["Kamceatka-Kurile", "extremitatea nord-estică"]], e: "Cele patru arii vulcanice majore sunt pe latura pacifică: Indonezia, Filipine, Japonia, Kamceatka–Kurile."}
+- {id: g2s-m5, at: unitati, sec: unitati, t: mcq, q: "Care e cel mai înalt podiș de pe Glob?", o: ["Podișul Deccan", "Podișul Tibet", "Podișul Anatoliei", "Podișul Siberiei Centrale"], a: 1, e: "Podișul Tibet, cu altitudine medie de peste 4 500 m."}
+- {id: g2s-m6, at: himalaya, sec: himalaya, t: tf, q: "Placa Indiană înaintează și azi spre nord.", a: true, e: "Cu circa 67 mm/an, de aceea Himalaya continuă să se înalțe."}
+- {id: g2s-1, at: final, sec: caracteristici, t: mcq, q: "Care dintre acestea NU este o caracteristică a reliefului asiatic?", o: ["contrastele altitudinale mari", "diversitatea tipurilor de relief", "activitatea seismică și vulcanică intensă", "altitudini care nu trec de 2 000 m"], a: 3, e: "Asia are vârfuri de peste 8 000 m, deci altitudinile trec cu mult de 2 000 m."}
+- {id: g2s-2, at: final, sec: caracteristici, t: num, q: "Care e diferența de altitudine, în metri, între Everest (8 850 m) și țărmul Mării Moarte (−430 m)?", a: 9280, e: "8 850 + 430 = 9 280 m, fiindcă unul e peste nivelul mării și celălalt sub el."}
+- {id: g2s-3, at: final, sec: geneza, t: fill, q: "Latura estică a Asiei face parte din ___ de Foc al ___.", a: ["Cercul", "Pacificului"], o: ["Cercul", "Pacificului", "Atlanticului", "Triunghiul"], e: "Cercul de Foc al Pacificului: cutremure și vulcani la contactul plăcilor."}
+- {id: g2s-4, at: final, sec: unitati, t: mcq, q: "Din ce nod orografic pornesc Karakorumul, Hindukushul și Kunlunul?", o: ["Armenia", "Altai", "Baikal", "Pamir"], a: 3, e: "Din nodul Pamir; celălalt nod mare e Armenia."}
+- {id: g2s-5, at: final, sec: unitati, t: match, q: "Potrivește unitatea de relief cu tipul ei.", pairs: [["Podișul Tibet", "podiș"], ["Câmpia Siberiei de Vest", "câmpie"], ["Himalaya", "munți"], ["Taklamakan", "deșert"]], e: "Fiecare aparține unei trepte de relief sau unui tip: podiș, câmpie, munți, deșert."}
+- {id: g2s-6, at: final, sec: himalaya, t: mcq, q: "Câte vârfuri de peste 8 000 m au Himalaya, după manual?", o: ["9", "50", "5", "19"], a: 0, e: "Nouă; cele de peste 7 000 m sunt 50."}
+- {id: g2s-7, at: final, sec: himalaya, t: tf, q: "Himalaya s-au format prin ciocnirea Plăcii Indiene cu Placa Eurasiatică.", a: true, e: "Placa Indiană, desprinsă din Gondwana, s-a ciocnit cu cea Eurasiatică."}
+- {id: g2s-8, at: final, sec: himalaya, t: tf, q: "Indusul, Gangele și Brahmaputra își au izvoarele în Munții Altai.", a: false, e: "Fals: izvorăsc din Munții Himalaya (în Asia sudică)."}

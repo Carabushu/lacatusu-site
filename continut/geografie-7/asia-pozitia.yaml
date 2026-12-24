@@ -1,0 +1,136 @@
+slug: asia-pozitia
+titlu: "Asia: poziția geografică"
+eticheta: "Geografie · Unitatea 1 · Lecția 1"
+intrebare: "Cum arată un continent care se întinde de la gheața Arctică până la ecuator?"
+intro: "Afli unde se află Asia pe Glob, cu cine se învecinează, care îi sunt punctele extreme și cum arată țărmurile ei crestate."
+durata: cam 25 de minute
+descriere: "Poziția geografică a Asiei – geografie clasa a VII-a: emisfere, paralele, puncte extreme, calcul de latitudine și longitudine, peninsule, golfuri și strâmtori."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un continent mare, cu peninsule la sud și insule la est, între trei oceane">
+  <path d="M30 70L120 40L250 30L350 55L380 100L340 130L300 170L250 150L215 215L190 160L150 175L130 140L70 130Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M355 150L378 168L372 205L352 188Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="2"/>
+  <line x1="20" y1="215" x2="390" y2="215" stroke="#ffd166" stroke-width="3" stroke-dasharray="10 8"/>
+  <text x="25" y="240" fill="#fff" font-size="18" font-weight="700">Ecuator</text>
+  <text x="160" y="95" fill="#fff" font-size="28" font-weight="700">ASIA</text>
+  <text x="25" y="275" fill="#fff" font-size="16" font-weight="700">Oc. Indian</text>
+  <text x="250" y="20" fill="#fff" font-size="16" font-weight="700">Oc. Arctic</text>
+  </svg>
+ghiceste:
+  intrebare: "Dacă socotești și arhipelagurile din jurul ei, în câte dintre cele patru emisfere (nordică, sudică, estică, vestică) se află Asia?"
+  variante: "a) în două · b) în trei · c) în toate patru"
+  raspuns: |
+    **c) În toate patru.** Uscatul continental e în emisfera nordică și mai ales în cea estică, dar insulele (Indonezia la sud de Ecuator, Insula Marele Diomede la est de meridianul de 180°) o mută în toate cele patru.
+laborator_start: harta
+sectiuni:
+- id: pozitie
+  titlu: "Cel mai mare continent"
+  toc: Poziția
+  md: |
+    [[lab harta]]
+
+    **Asia** are peste **44 de milioane km²** (după manual 44,5), cel mai mare continent de pe Glob, și ocupă cam **30%** din uscatul planetar. Numele vine, după tradiție, de la cuvântul asirian *asu*, „răsărit”: grecii antici așa numeau pământurile aflate la est de lumea lor.
+
+    Cum e așezată:
+
+    :::cards
+    **Emisfere**: uscatul continental e în **emisfera nordică** și mai ales în cea **estică**. Cu arhipelagurile limitrofe, Asia se întinde în **toate cele patru** emisfere.
+    **Linii imaginare**: **Ecuatorul** trece prin **Indonezia**, **meridianul de 180°** prin extremitatea estică, iar **Tropicul Racului** și **Cercul Polar de Nord** o taie în sud și în nord.
+    **Oceane**: se întinde de la **Oceanul Arctic** (nord) la **Oceanul Indian** (sud) și de la **Oceanul Pacific** (est) la Europa, Marea Mediterană și Marea Roșie (vest și sud-vest).
+    :::
+
+    [[mini]]
+- id: vecini
+  titlu: "Vecinii Asiei"
+  toc: Vecinii
+  md: |
+    Asia se continuă la vest cu **Europa**; împreună formează **Eurasia**, cel mai întins uscat al Terrei. Dincolo de apă, Asia se „învecinează” cu alte **trei continente**: **Africa** (peste Marea Roșie și Canalul Suez), **Australia** (peste mările Arhipelagului Indonezian) și **America de Nord** (peste **Strâmtoarea Bering**). Așadar e în vecinătatea a **patru** continente.
+
+    Prin mările ei, Asia are ieșire la **toate oceanele**. Un exemplu: navigatorii din țările sud-asiatice ajung în **Oceanul Atlantic** pe drumul cel mai scurt trecând prin Marea Arabiei, Golful Aden, **Marea Roșie**, **Canalul Suez**, Marea Mediterană și Strâmtoarea Gibraltar.
+
+    :::curios Pe o strâmtoare, în zile diferite
+    În mijlocul Strâmtorii Bering se află două insule: **Marele Diomede** (Rusia, în Asia) și **Micul Diomede** (SUA, în America de Nord). Printre ele trece linia de schimbare a datei, așa că pe una e o zi, iar pe cealaltă, cu doar câțiva kilometri mai departe, ziua următoare.
+    :::
+
+    [[mini]]
+- id: extreme
+  titlu: "Punctele extreme"
+  toc: Puncte extreme
+  md: |
+    **Asia continentală** (numai uscatul):
+
+    | Punctul extrem | Coordonate |
+    |---|---|
+    | **Nord**: Capul Celiuskin (Peninsula Taimîr) | 77°44′ lat. N |
+    | **Sud**: Capul Tanjung Piai (Peninsula Malacca) | 1°15′ lat. N |
+    | **Vest**: Capul Baba (Peninsula Asia Mică) | 26°03′ long. E |
+    | **Est**: Capul Dejnev (Peninsula Ciukotsk) | 169°39′ long. V |
+
+    **Asia cu insulele**: nord Insula **Komsomolets** (81°12′ lat. N, Arhipelagul Severnaia Zemlea), sud Insula **Pamana/Roti** (11° lat. S, Indonezia), vest Insula **Gökçeada** (25°39′ long. E, Turcia), est Insula **Marele Diomede** (169°03′ long. V).
+
+    :::rezolvat Exemplu rezolvat: pe câte grade de latitudine se întinde Asia continentală?
+    Punctele extrem nordic și extrem sudic sunt Capul Celiuskin (77°44′ N) și Capul Tanjung Piai (1°15′ N).
+    - Ambele sunt în **aceeași emisferă** (nordică), deci **scazi** latitudinile.
+    - Scazi gradele: 77° − 1° = 76°. Scazi minutele: 44′ − 15′ = 29′.
+    - Rezultatul: **76°29′**.
+    :::
+
+    :::randul Rândul tău: Asia cu insulele
+    Cel mai nordic punct (Insula Komsomolets) e la 81°12′ lat. N, iar cel mai sudic (Insula Pamana/Roti) la 11° lat. S. Pe câte grade de latitudine se întinde Asia cu partea insulară? Scrie rezultatul rotunjit la grade întregi.
+    raspuns: 92 | °
+    indiciu: Punctele sunt în emisfere diferite, deci aduni.
+    rezolvare: 81°12′ + 11° = 92°12′, adică aproape **92°**.
+    :::
+
+    [[mini]]
+- id: tarmuri
+  titlu: "Țărmuri crestate"
+  toc: Țărmurile
+  md: |
+    Țărmurile Asiei au multe **articulații** (crestături):
+
+    :::cards
+    **Peninsule**: reprezintă cam **19%** din uscat; sunt multe în sud (**Arabia**, cea mai mare de pe Glob, **India**, **Indochina**, **Malacca**) și în est (**Coreea**, **Kamceatka**).
+    **Insule**: cam **6%** din uscat; multe sunt vulcanice și formează arhipelaguri, între care **Arhipelagul Indonezian**, cel mai mare din lume, cu peste **17 000** de insule.
+    **Golfuri** (Persic, Bengal, Thailandei) și **strâmtori** (Ormuz, Malacca, Bering): le recunoști pe hartă ca intrânduri ale mării sau fâșii înguste de apă.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Asia** e cel mai mare continent (peste 44 mil. km²) și ocupă cam **30%** din uscatul Terrei; împreună cu Europa formează **Eurasia**."
+- "Uscatul continental e în emisfera **nordică** și mai ales **estică**; cu insulele, Asia se află în **toate cele patru** emisfere."
+- "Se învecinează cu **patru** continente (Europa, Africa, Australia, America de Nord) și are ieșire la **toate oceanele**."
+- "Extremele continentale: **Capul Celiuskin** (nord), **Capul Tanjung Piai** (sud), **Capul Baba** (vest), **Capul Dejnev** (est)."
+- "Țărmurile sunt crestate: **peninsule** (19% din uscat, **Arabia** e cea mai mare din lume) și **insule** (6%, **Arhipelagul Indonezian**)."
+greseli:
+- ["Asia se află doar în emisfera nordică, la est de meridianul de 180°.", "Uscatul continental e în emisfera nordică, dar cu insulele Asia se află în toate cele patru emisfere."]
+- ["Strâmtoarea Bering desparte Asia de Africa.", "Strâmtoarea Bering desparte Asia de America de Nord."]
+- ["Peninsula Arabia e a doua ca mărime de pe Glob.", "Peninsula Arabia e cea mai mare peninsulă de pe Glob."]
+- ["Latitudinile a două puncte din aceeași emisferă se adună.", "În aceeași emisferă se scad; în emisfere diferite se adună."]
+glosar:
+- [Eurasia, "uscatul format de Europa și Asia, cel mai întins de pe Terra"]
+- [peninsulă, "întindere de uscat înconjurată de apă pe trei părți"]
+- [arhipelag, "grup de insule apropiate"]
+- [strâmtoare, "fâșie îngustă de apă care leagă două mări sau oceane"]
+- [punct extrem, "locul cel mai nordic, sudic, vestic sau estic al unui continent"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Lecția 1."
+- "[Asia](https://www.britannica.com/place/Asia) (Britannica): poziția, limitele și suprafața Asiei."
+- "[Diomede Islands](https://en.wikipedia.org/wiki/Diomede_Islands) (Wikipedia): insulele din Strâmtoarea Bering și linia de schimbare a datei."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [asia-relieful.html, "Lecția următoare: Relieful Asiei"]
+intrebari:
+- {id: g1s-m1, at: pozitie, sec: pozitie, t: tf, q: "Uscatul continental al Asiei se află în emisfera nordică.", a: true, e: "Adevărat: toată Asia continentală e la nord de Ecuator; doar insulele din Indonezia coboară spre sud."}
+- {id: g1s-m2, at: pozitie, sec: pozitie, t: mcq, q: "Prin ce arhipelag asiatic trece Ecuatorul?", o: ["Arhipelagul Japonez", "Arhipelagul Filipinez", "Arhipelagul Indonezian"], a: 2, e: "Ecuatorul trece prin Indonezia, de pildă prin Sumatra și Borneo."}
+- {id: g1s-m3, at: vecini, sec: vecini, t: mcq, q: "Cu câte alte continente se învecinează Asia?", o: ["două", "patru", "trei"], a: 1, e: "Cu Europa, Africa, Australia și America de Nord."}
+- {id: g1s-m4, at: vecini, sec: vecini, t: tf, q: "Navigatorii din Asia de Sud ajung în Atlantic pe drumul cel mai scurt prin Marea Roșie și Canalul Suez.", a: true, e: "Apoi trec prin Marea Mediterană și Strâmtoarea Gibraltar."}
+- {id: g1s-m5, at: extreme, sec: extreme, t: match, q: "Potrivește capul cu punctul extrem al Asiei continentale.", pairs: [["Capul Celiuskin", "nord"], ["Capul Tanjung Piai", "sud"], ["Capul Baba", "vest"], ["Capul Dejnev", "est"]], e: "Celiuskin e în Peninsula Taimîr, Tanjung Piai în Malacca, Baba în Asia Mică, Dejnev în Ciukotsk."}
+- {id: g1s-m6, at: tarmuri, sec: tarmuri, t: mcq, q: "Care e cea mai mare peninsulă de pe Glob?", o: ["Peninsula India", "Peninsula Arabia", "Peninsula Indochina"], a: 1, e: "Peninsula Arabia, în sud-vestul Asiei."}
+- {id: g1s-1, at: final, sec: pozitie, t: mcq, q: "Cam ce parte din uscatul planetar ocupă Asia?", o: ["aproximativ 10%", "aproximativ 20%", "aproximativ 30%", "aproximativ 50%"], a: 2, e: "Cam 30%, deci aproape o treime."}
+- {id: g1s-2, at: final, sec: pozitie, t: tf, q: "Meridianul de 180° traversează extremitatea estică a Asiei.", a: true, e: "Adevărat: se află în zona Peninsulei Ciukotsk și a Strâmtorii Bering."}
+- {id: g1s-3, at: final, sec: vecini, t: fill, q: "Europa și Asia formează împreună ___, iar în Strâmtoarea ___ se află cele două insule Diomede.", a: ["Eurasia", "Bering"], o: ["Eurasia", "Bering", "Gibraltar", "Antarctica"], e: "Eurasia e cel mai întins uscat al Terrei; Bering desparte Asia de America de Nord."}
+- {id: g1s-4, at: final, sec: extreme, t: mcq, q: "Unde se află extremul sudic al Asiei continentale, Capul Tanjung Piai?", o: ["în Peninsula Malacca", "în Peninsula India", "în Peninsula Indochina centrală", "în Insula Sumatra"], a: 0, e: "În Peninsula Malacca, la 1°15′ lat. N."}
+- {id: g1s-5, at: final, sec: extreme, t: num, q: "Asia continentală se află între Capul Celiuskin (77°44′ N) și Capul Tanjung Piai (1°15′ N). Câte grade întregi de latitudine sunt între ele (rotunjește în jos)?", a: 76, e: "Sunt în aceeași emisferă, deci scazi: 77°44′ − 1°15′ = 76°29′, deci 76 de grade întregi."}
+- {id: g1s-6, at: final, sec: tarmuri, t: mcq, q: "Câte insule are, după manual, Arhipelagul Indonezian?", o: ["peste 17 000", "peste 7 000", "peste 1 700", "peste 70 000"], a: 0, e: "Peste 17 000 de insule: cel mai mare arhipelag din lume."}
+- {id: g1s-7, at: final, sec: tarmuri, t: match, q: "Potrivește articulația țărmului cu exemplul.", pairs: [["peninsulă", "Arabia"], ["golf", "Bengal"], ["strâmtoare", "Ormuz"], ["arhipelag", "Indonezian"]], e: "Arabia e peninsulă; Bengal e golf; Ormuz e strâmtoare; Indonezian e arhipelag."}
+- {id: g1s-8, at: final, sec: tarmuri, t: tf, q: "Peninsulele reprezintă aproape 19% din masa continentală asiatică.", a: true, e: "Iar insulele cam 6%."}

@@ -1,0 +1,136 @@
+slug: asia-clima
+titlu: "Clima Asiei și musonii"
+eticheta: "Geografie · Unitatea 1 · Lecția 4"
+intrebare: "De ce un elev din India își ia umbrela în aprilie, dar o lasă acasă în ianuarie?"
+intro: "Afli ce tipuri de climă are Asia, de ce nu se succed simplu de la nord la sud și cum se nasc vânturile care schimbă anotimpurile."
+durata: cam 30 de minute
+descriere: "Clima Asiei și musonii – geografie clasa a VII-a: tipuri de climă (polar, temperat continental, mediteranean, ecuatorial), factori și vânturile musonice."
+hero_svg: |
+  <svg viewBox="0 0 400 300" role="img" aria-label="Un nor de ploaie și o umbrelă deasupra unui continent, cu săgeți de vânt dinspre mare">
+  <path d="M40 60C40 30 90 25 105 45C120 20 175 25 175 60Z" fill="rgba(255,255,255,.35)" stroke="#fff" stroke-width="3"/>
+  <line x1="70" y1="75" x2="62" y2="100" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <line x1="110" y1="75" x2="102" y2="100" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <line x1="150" y1="75" x2="142" y2="100" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M40 150L360 150L360 240L40 240Z" fill="rgba(255,255,255,.2)" stroke="#fff" stroke-width="3"/>
+  <path d="M60 280C140 260 220 260 340 280" fill="none" stroke="#ffd166" stroke-width="6"/>
+  <path d="M210 275L230 250" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+  <text x="130" y="205" fill="#fff" font-size="22" font-weight="700">vânt periodic</text>
+  </svg>
+ghiceste:
+  intrebare: "În ce perioadă a anului plouă puternic în Peninsula India, din cauza musonului?"
+  variante: "a) în lunile reci, noiembrie – martie · b) în lunile calde, aprilie – octombrie · c) tot anul, la fel de mult"
+  raspuns: |
+    **b) În lunile calde, aprilie – octombrie.** Musonul de vară bate dinspre ocean spre uscat și aduce ploi și furtuni; iarna musonul vine dinspre uscat, e uscat, și e secetă.
+laborator_start: nu
+sectiuni:
+- id: tipuri
+  titlu: "Tipurile de climă"
+  toc: Tipuri de climă
+  md: |
+    Din cauza poziției și a marii întinderi, în Asia se găsesc **toate zonele de climă**. Clima se schimbă după **latitudine** (de la nord la sud), după **longitudine** (spre interior) și **pe verticală** (etaje de climă în munți). Succesiunea pe latitudine e **perturbată** de lanțurile montane înalte, care rețin norii.
+
+    Principalele tipuri, de la nord la sud:
+
+    :::cards
+    **Polar**: temperaturi foarte scăzute tot anul, precipitații reduse, vânturi polare; **insulele arctice**.
+    **Subpolar**: ierni foarte lungi cu geruri, veri scurte și răcoroase (sub 10 °C); fâșia nordică, dincolo de **Cercul Polar**.
+    **Temperat continental**: ierni aspre, veri răcoroase; diferențele de temperatură și precipitațiile cresc spre est; **de la Ural la Pacific**.
+    **Temperat arid / semiarid**: diferențe mari de temperatură, precipitații sub **300 mm/an**, din cauza barierelor montane; **Asia Centrală**.
+    **Mediteranean**: vara cald și secetos, iarna blând și ploios; **litoralul estic al Mării Mediterane**, sudul Mării Negre și al Mării Caspice.
+    **Subtropical cu ploi de vară**: cald și ploios vara, cu invazii de aer rece iarna; **estul Asiei**, între 25° și 35° lat. N.
+    **Tropical semiarid / arid**: diferențe mari între zi și noapte, precipitații foarte reduse (**sub 150 mm** în deșerturi); **Peninsula Arabia**, Podișul Iranului, centrul Indiei.
+    **Tropical umed (musonic)**: două sezoane impuse de **musoni**, vara cu ploi, iarna secetă; **Peninsula India** și **Peninsula Indochina**.
+    **Ecuatorial**: temperaturi ridicate tot anul (25–27 °C), precipitații bogate (**1 000–3 000 mm/an**); **Arhipelagul Indonezian**, Filipine, Peninsula Malacca.
+    :::
+
+    :::sortare Ce climă are?
+    nota: Folosește locul și descrierea ca să alegi clima.
+    cutii: Subpolar | Temperat continental | Tropical arid | Tropical musonic | Ecuatorial
+    - Fâșia nordică, dincolo de Cercul Polar de Nord | 1 | Ierni foarte lungi și geroase, veri sub 10 °C.
+    - De la Munții Ural până la Pacific | 2 | Ierni aspre, veri răcoroase.
+    - Peninsula Arabia | 3 | Precipitații foarte reduse, diferențe mari între zi și noapte.
+    - Centrul Indiei și Podișul Iranului | 3 | Deșerturi și semideșerturi.
+    - Peninsula India | 4 | Vara ploi, iarna secetă, din cauza musonilor.
+    - Peninsula Indochina | 4 | Aceeași circulație sezonieră a musonilor.
+    - Arhipelagul Indonezian | 5 | Cald și ploios tot anul.
+    - Peninsula Malacca | 5 | Temperaturi de 25–27 °C tot anul.
+    :::
+
+    [[mini]]
+- id: factori
+  titlu: "De ce diferă clima în același loc de latitudine"
+  toc: Factori
+  md: |
+    **Podișul Pamir** și **Deșertul Taklamakan** se află aproape la aceeași latitudine, dar au climate diferite. Cauza e **altitudinea**: Pamir e la peste 4 000 m, deci e mult mai rece, în timp ce Taklamakan e o depresiune joasă, închisă între munți, deci caldă, uscată și cu veri de peste 30 °C. Așadar nu doar latitudinea decide clima, ci și **relieful**, **altitudinea**, **circulația maselor de aer** și **influența oceanelor**.
+
+    :::curios Marco Polo și deșerturile
+    Exploratori ca **Marco Polo** (care a traversat Podișul Anatoliei, Munții Zagros, Pamir, Taklamakan și Gobi) au trăit pe pielea lor aceste contraste: în Rub' al Khali, de pildă, temperaturile urcă peste 50 °C ziua și scad aproape de 0 °C noaptea.
+    :::
+
+    [[mini]]
+- id: musoni
+  titlu: "Musonii"
+  toc: Musonii
+  md: |
+    [[lab musoni]]
+
+    Cuvântul vine din limba arabă, **mausin**, care înseamnă „anotimp”. **Musonii** sunt vânturi **periodice**, care se formează între **Oceanul Indian** și **Asia de Sud și de Sud-Est**, pentru că uscatul și oceanul se încălzesc și se răcesc diferit în cursul anului și au presiuni atmosferice diferite.
+
+    :::cards
+    **Vara** (aprilie – octombrie): uscatul se încălzește, presiunea e **scăzută**; vântul bate **dinspre ocean spre uscat**, aduce aer umed: **ploi** și **furtuni**.
+    **Iarna** (noiembrie – martie): uscatul se răcește, presiunea e **ridicată**; vântul bate **dinspre uscat spre ocean**: **secetă**.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce poartă Amit la școală în iulie?
+    Amit locuiește în India. În iulie, Amit știe că trebuie să aibă umbrelă sau haină de ploaie. De ce?
+    - Iulie e în perioada **aprilie – octombrie**, adică în **sezonul musonului de vară**.
+    - Vara, uscatul e mai cald, deci are presiune **scăzută**; aerul vine dinspre ocean spre uscat.
+    - Aerul de la ocean e umed, deci aduce **ploi frecvente și furtuni**. De aceea e nevoie de umbrelă.
+    :::
+
+    :::randul Rândul tău: direcția musonului în ianuarie
+    Spre ce se îndreaptă musonul în luna ianuarie: dinspre uscat spre ocean sau dinspre ocean spre uscat? Scrie „uscat” dacă vântul pleacă de pe uscat spre ocean sau „ocean” dacă pleacă de pe ocean spre uscat.
+    raspuns: uscat
+    indiciu: Iarna uscatul se răcește, deci presiunea de deasupra lui e ridicată.
+    rezolvare: Vântul bate de la presiune ridicată spre presiune scăzută, deci **dinspre uscat spre ocean**; răspunsul este **uscat**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Asia are **toate zonele de climă**, dar succesiunea pe latitudine e **perturbată** de lanțurile montane înalte."
+- "De la nord la sud: **polar**, **subpolar**, **temperat continental**, **arid și semiarid**, **mediteranean**, **subtropical**, **tropical arid**, **tropical musonic**, **ecuatorial**."
+- "Clima depinde de **latitudine**, **altitudine**, **relief**, **circulația aerului** și **influența oceanelor**."
+- "**Musonii** sunt vânturi periodice între **Oceanul Indian** și Asia de Sud și Sud-Est, cauzate de diferențele sezoniere de **temperatură** și **presiune**."
+- "**Musonul de vară** bate dinspre **ocean spre uscat** (ploi); **musonul de iarnă**, dinspre **uscat spre ocean** (secetă)."
+greseli:
+- ["Musonii bat tot anul în aceeași direcție.", "Își schimbă direcția după sezon: vara dinspre ocean, iarna dinspre uscat."]
+- ["Clima depinde doar de latitudine.", "Depinde și de altitudine, relief, circulația aerului și influența oceanelor."]
+- ["Vara, deasupra uscatului presiunea e ridicată.", "Vara uscatul se încălzește, deci presiunea e scăzută."]
+- ["Musonul de iarnă aduce ploi abundente în India.", "Musonul de iarnă vine de pe uscat, e uscat, deci iarna e secetă."]
+glosar:
+- [musoni, "vânturi periodice care își schimbă direcția după sezon"]
+- [presiune atmosferică, "greutatea aerului pe o suprafață; aerul se mișcă dinspre presiune ridicată spre presiune scăzută"]
+- [climă temperat continentală, "climă cu ierni aspre și veri răcoroase, în interiorul continentelor"]
+- [climă tropical musonică, "climă cu vară ploioasă și iarnă secetoasă, în Asia de Sud și Sud-Est"]
+- [etaje de climă, "schimbarea climei odată cu altitudinea, în munți"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a (Art Klett, 2024), Unitatea 1, Lecția 4."
+- "[Monsoon](https://www.britannica.com/science/monsoon) (Britannica): cauza musonilor și direcția lor sezonieră."
+- "[Climate of Asia](https://en.wikipedia.org/wiki/Climate_of_Asia) (Wikipedia): tipuri de climă ale Asiei."
+linkuri_subsol:
+- [asia-biogeografie.html, "Lecția următoare: Contraste biogeografice"]
+intrebari:
+- {id: g4s-m1, at: tipuri, sec: tipuri, t: mcq, q: "Ce climă are, în general, Peninsula Arabia?", o: ["ecuatorială, cu ploi tot anul", "tropicală aridă, foarte uscată", "subpolară, cu veri foarte reci"], a: 1, e: "Precipitații foarte reduse și diferențe mari între zi și noapte."}
+- {id: g4s-m2, at: tipuri, sec: tipuri, t: tf, q: "Clima ecuatorială din Indonezia are temperaturi ridicate tot anul.", a: true, e: "Medii lunare de 25–27 °C și precipitații bogate."}
+- {id: g4s-m3, at: factori, sec: factori, t: mcq, q: "De ce Pamir și Taklamakan au climate diferite, deși sunt la aceeași latitudine?", o: ["Taklamakan e la poalele munților, mai caldă", "Pamir e un podiș foarte înalt, deci rece", "Pamir e mai aproape de ocean"], a: 1, e: "Altitudinea face Pamirul mult mai rece."}
+- {id: g4s-m4, at: musoni, sec: musoni, t: tf, q: "Vara, musonul bate dinspre ocean spre uscat.", a: true, e: "De la presiune ridicată (ocean) spre presiune scăzută (uscat)."}
+- {id: g4s-m5, at: musoni, sec: musoni, t: mcq, q: "Ce înseamnă cuvântul arab „mausin”?", o: ["vânt de vară", "ploaie torențială", "anotimp"], a: 2, e: "„Anotimp”, de unde „muson”."}
+- {id: g4s-m6, at: musoni, sec: musoni, t: mcq, q: "Între ce zone se formează musonii?", o: ["Oceanul Arctic și nordul Siberiei de Vest", "Marea Mediterană și Peninsula Asia Mică", "Oceanul Indian și Asia de Sud și de Sud-Est"], a: 2, e: "Între Oceanul Indian și sudul și sud-estul Asiei."}
+- {id: g4s-1, at: final, sec: tipuri, t: mcq, q: "Care climă e specifică Arhipelagului Indonezian?", o: ["tropicală aridă", "mediteraneană", "temperat continentală", "ecuatorială"], a: 3, e: "Ecuatorială: cald și ploios tot anul."}
+- {id: g4s-2, at: final, sec: tipuri, t: tf, q: "În Asia nu există zonă de climă polară.", a: false, e: "Fals: în insulele arctice clima e polară."}
+- {id: g4s-3, at: final, sec: tipuri, t: match, q: "Potrivește clima cu locul unde apare.", pairs: [["subpolar", "nordul Asiei, după Cercul Polar"], ["mediteranean", "litoralul estic al Mării Mediterane"], ["tropical musonic", "Peninsula India"], ["temperat arid", "Asia Centrală"]], e: "Fiecare climă are zona ei; musonică e în Peninsula India și Indochina."}
+- {id: g4s-4, at: final, sec: factori, t: fill, q: "Clima unui loc depinde de latitudine, de ___ și de influența ___.", a: ["altitudine", "oceanelor"], o: ["altitudine", "oceanelor", "numărul de locuitori", "munților"], e: "Altitudinea și oceanele schimbă clima, nu numărul de locuitori."}
+- {id: g4s-5, at: final, sec: musoni, t: mcq, q: "Ce presiune atmosferică are uscatul asiatic vara?", o: ["ridicată", "aceeași ca oceanul", "scăzută", "nu are presiune"], a: 2, e: "Uscatul se încălzește, aerul urcă, presiunea scade."}
+- {id: g4s-6, at: final, sec: musoni, t: tf, q: "Musonul de iarnă bate dinspre ocean spre uscat și aduce ploi.", a: false, e: "Fals: bate dinspre uscat spre ocean, e uscat, iarna e secetă."}
+- {id: g4s-7, at: final, sec: musoni, t: mcq, q: "În ce perioadă bate musonul de vară?", o: ["aprilie – octombrie", "noiembrie – martie", "doar în luna iulie", "tot timpul anului"], a: 0, e: "Aprilie – octombrie."}
+- {id: g4s-8, at: final, sec: musoni, t: fill, q: "Musonii sunt vânturi ___, care își schimbă direcția după ___.", a: ["periodice", "sezon"], o: ["periodice", "sezon", "constante", "oră"], e: "Periodice: își schimbă direcția sezonier."}

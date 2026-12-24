@@ -1,0 +1,42 @@
+<div class="lab" id="lab-as-pol">
+<h3>Laborator: harta politică a Asiei</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi pe rând regiunile Asiei, statele apărute după destrămarea URSS, statele transcontinentale și monarhiile. Atinge o țară ca să afli capitala ei.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; Rusia apare doar cu partea asiatică, iar statele foarte mici sunt desenate mai mari (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Regiunile urmează împărțirea ONU din manual.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { STATE, pe_regiuni, doar, fisa } from '../asia.js';
+const M = ['arabia-saudita', 'bahrain', 'iordania', 'kuweit', 'oman', 'qatar', 'emiratele-arabe-unite', 'cambodgia', 'thailanda', 'malaysia', 'brunei', 'japonia', 'bhutan'];
+const CSI = ['federatia-rusa', 'kazahstan', 'uzbekistan', 'turkmenistan', 'kargazstan', 'tadjikistan', 'armenia', 'azerbaidjan', 'georgia'];
+const TR = ['federatia-rusa', 'kazahstan', 'azerbaidjan', 'georgia', 'turcia'];
+const COL = ['india', 'pakistan', 'bangladesh', 'vietnam', 'indonezia'];
+harta(document.getElementById('lab-as-pol'), {
+  date: '../harti/asia-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta politică a Asiei',
+  culori: { n: ['#6b7fd7', 'Asia de Nord'], c: ['#e0a458', 'Asia Centrală'], e: ['#d1495b', 'Asia de Est'], se: ['#2e8b57', 'Asia de Sud-Est'], s: ['#8e5ea2', 'Asia de Sud'], v: ['#c9a227', 'Asia de Vest și Sud-Vest'],
+    x: ['#d1495b', 'stat din fostul bloc sovietic'], t: ['#0b4f8a', 'stat transcontinental'], k: ['#b4530a', 'fost colonie europeană'], ti: ['#2e8b57', 'cel mai nou stat asiatic'], mo: ['#7a3a8a', 'monarhie'] },
+  cadre: [
+    { an: 'Șase regiuni', era: 'azi', c: pe_regiuni({ N: 'n', C: 'c', E: 'e', SE: 'se', S: 's', V: 'v' }),
+      text: 'Asia are <b>47 de state</b>, grupate în șase regiuni după poziție: <b>Nord</b>, <b>Centrală</b>, <b>Est</b>, <b>Sud-Est</b>, <b>Sud</b>, <b>Vest și Sud-Vest</b>. Gruparea după poziție nu arată mereu legăturile naturale sau istorice dintre state.' },
+    { an: 'Din fostul bloc sovietic', era: 'azi', c: doar(CSI, 'x'),
+      text: 'După destrămarea <b>URSS</b>, au rămas în Asia nouă state din fostul bloc: Armenia, Azerbaidjan, Georgia, Kazahstan, Kârgâzstan, Tadjikistan, Turkmenistan, Uzbekistan și <b>Federația Rusă</b>, cel mai întins stat provenit din URSS (nu doar în Asia).' },
+    { an: 'Transcontinentale', era: 'azi', c: doar(TR, 't'),
+      text: 'Statele cu teritoriul pe ambele continente (Asia și Europa): <b>Federația Rusă</b>, <b>Kazahstan</b>, <b>Azerbaidjan</b>, <b>Georgia</b> și <b>Turcia</b>. Armenia are legături politice și economice cu Europa.' },
+    { an: 'Foste colonii', era: 'azi', c: { ...doar(COL, 'k'), 'timorul-de-est': 'ti' },
+      text: 'Multe state au fost colonii ale puterilor europene (India, Pakistan, Bangladesh, Vietnam, <b>Indonezia</b> – fostele „Indii de Est Olandeze”). Cel mai nou stat al Asiei, a cărui independență a fost recunoscută în <b>2002</b>, este <b>Timorul de Est</b>.' },
+    { an: 'Monarhiile', era: 'azi', c: doar(M, 'mo'),
+      text: 'Majoritatea statelor sunt <b>republici</b>. Sunt <b>13 monarhii</b>: șapte în aria arabă (Arabia Saudită, Bahrain, Iordania, Kuweit, Oman, Qatar, Emiratele Arabe Unite), cinci în zona pacifică (Cambodgia, Thailanda, Malaysia, Brunei, Japonia) și <b>Bhutan</b>, la poalele Himalayei.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 1, q: 'Atinge cel mai întins stat provenit din URSS.', ok: ['federatia-rusa'], e: 'Federația Rusă (cu teritoriu și în Europa).' },
+    { cadru: 2, q: 'Atinge statul transcontinental din Asia de Vest, cu Peninsula Asia Mică.', ok: ['turcia'], e: 'Turcia are o mică porțiune și în Europa.' },
+    { cadru: 3, q: 'Atinge cel mai nou stat al Asiei.', ok: ['timorul-de-est'], e: 'Timorul de Est, independență recunoscută în 2002.' },
+    { cadru: 3, q: 'Atinge statul care a fost colonia „Indiile de Est Olandeze”.', ok: ['indonezia'], e: 'Indonezia.' },
+    { cadru: 4, q: 'Atinge monarhia izolată, de la poalele Himalayei.', ok: ['bhutan'], e: 'Bhutan.' },
+    { cadru: 4, q: 'Atinge o monarhie constituțională din estul Asiei, pe un arhipelag.', ok: ['japonia'], e: 'Japonia.' },
+  ],
+});
+</script>

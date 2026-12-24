@@ -1,0 +1,39 @@
+<div class="lab" id="lab-as-orase">
+<h3>Laborator: megaorașele Asiei</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi unde sunt regiunile cele mai populate și cele 21 de orașe cu peste 10 milioane de locuitori. Atinge o țară ca să afli capitala ei.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată; poziția orașelor e aproximativă. Date: lista megaorașelor din manual (ONU, DESA, 2023) (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public).</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+import { pe_regiuni, doar, fisa } from '../asia.js';
+const R = pe_regiuni({ N: 'ng', C: 'ng', E: 'e', SE: 'ng', S: 's', V: 'ng' });
+harta(document.getElementById('lab-as-orase'), {
+  date: '../harti/asia-politica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta marilor orașe ale Asiei',
+  culori: { e: ['#d1495b', 'Asia de Est (1 662 mil. loc.)'], s: ['#8e5ea2', 'Asia de Sud (2 017 mil. loc.)'], ng: ['#e8dcae', 'alte regiuni'], t: ['#0b7a6b', 'stat cu megaorașe'] },
+  cadre: [
+    { an: 'Unde trăiesc oamenii', era: 'azi', c: R,
+      text: 'Asia de <b>Est</b> (1 662 mil.) și Asia de <b>Sud</b> (2 017 mil.) însumează peste <b>75%</b> din populația Asiei. Mari concentrări sunt în zonele joase și litorale din est, sud-est și sud și pe văile fluviilor Indus, Gange și Chang Jiang.' },
+    { an: 'China', era: 'azi', c: doar(['china'], 't'),
+      puncte: [[116.4, 39.9, 'Beijing'], [117.2, 38.9, 'Tianjin'], [121.5, 31.2, 'Shanghai'], [106.5, 29.6, 'Chongqing'], [113.3, 23.1, 'Guangzhou'], [114.1, 22.5, 'Shenzhen']],
+      text: '<b>China</b> are șase orașe cu peste 10 milioane de locuitori: <b>Beijing</b>, <b>Tianjin</b>, <b>Shanghai</b>, <b>Chongqing</b>, <b>Guangzhou</b>, <b>Shenzhen</b>. Orașele de pe fațada pacifică formează arii urbane de tip <b>megalopolis</b>.' },
+    { an: 'Asia de Sud', era: 'azi', c: doar(['india', 'pakistan', 'bangladesh'], 't'),
+      puncte: [[77.2, 28.6, 'New Delhi'], [72.9, 19.1, 'Mumbai'], [88.4, 22.6, 'Kolkata'], [78.5, 17.4, 'Hyderabad'], [80.3, 13.1, 'Chennai'], [77.6, 12.9, 'Bangalore'], [90.4, 23.8, 'Dhaka'], [67, 24.9, 'Karachi'], [74.3, 31.5, 'Lahore']],
+      text: '<b>India</b> are șase megaorașe (New Delhi, Mumbai, Kolkata, Hyderabad, Chennai, Bangalore), <b>Pakistan</b> două (Karachi, Lahore), <b>Bangladesh</b> unul (Dhaka).' },
+    { an: 'Restul Asiei', era: 'azi', c: doar(['japonia', 'indonezia', 'filipine', 'thailanda', 'turcia'], 't'),
+      puncte: [[139.7, 35.7, 'Tōkyō'], [135.5, 34.7, 'Osaka'], [106.8, -6.2, 'Jakarta'], [121, 14.6, 'Manila'], [100.5, 13.8, 'Bangkok'], [29, 41, 'Istanbul']],
+      text: '<b>Tōkyō</b> e cea mai mare arie metropolitană (37,5 mil.); <b>Osaka</b>, <b>Jakarta</b> (cel mai sudic), <b>Manila</b>, <b>Bangkok</b> și <b>Istanbul</b> (pe două continente, pe Bosfor) completează lista de 21.' },
+  ],
+  info: (id) => fisa(id),
+  provocari: [
+    { cadru: 1, q: 'Atinge statul cu cele mai multe megaorașe, alături de India.', ok: ['china'], e: 'China și India au câte șase.' },
+    { cadru: 2, q: 'Atinge statul în care se află megaorașul Dhaka.', ok: ['bangladesh'], e: 'Dhaka e capitala Bangladeshului.' },
+    { cadru: 2, q: 'Atinge statul cu megaorașele Karachi și Lahore.', ok: ['pakistan'], e: 'Pakistan.' },
+    { cadru: 3, q: 'Atinge statul în care se află cea mai mare arie metropolitană din lume.', ok: ['japonia'], e: 'Tōkyō, în Japonia.' },
+    { cadru: 3, q: 'Atinge statul cu megaorașul Jakarta, cel mai sudic oraș asiatic de peste 10 milioane.', ok: ['indonezia'], e: 'Indonezia.' },
+    { cadru: 3, q: 'Atinge statul transcontinental cu megaorașul Istanbul.', ok: ['turcia'], e: 'Turcia, cu Istanbulul pe ambele maluri ale Bosforului.' },
+  ],
+});
+</script>
