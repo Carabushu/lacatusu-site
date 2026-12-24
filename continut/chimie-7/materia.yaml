@@ -129,16 +129,16 @@ surse:
 linkuri_subsol:
 - [laboratorul.html, "Lecția următoare: Laboratorul de chimie"]
 intrebari:
-- {id: "u1a-m1", at: corp, sec: corp, t: mcq, q: "Un cui de fier este:", o: ["o substanță", "un corp", "un amestec", "un ion"], a: 1, e: "Cuiul e corpul; fierul e substanța."}
-- {id: "u1a-m2", at: corp, sec: corp, t: tf, q: "Gazele au volum propriu.", a: false, e: "Gazele nu au volum și nici formă proprii: umplu tot spațiul."}
-- {id: "u1a-m3", at: materiale, sec: materiale, t: mcq, q: "Lemnul folosit la fabricarea mobilei este:", o: ["corp", "material", "ion", "moleculă"], a: 1, e: "Substanța folosită la obiecte utile e material."}
+- {id: "u1a-m1", at: corp, sec: corp, t: mcq, q: "Un cui de fier este:", o: ["o substanță", "un corp", "un amestec", "un ion"], a: 1, e: "Cuiul e corpul; fierul e substanța.", g: {0: "Substanța e fierul. Cuiul e obiectul făcut din ea."}}
+- {id: "u1a-m2", at: corp, sec: corp, t: tf, q: "Gazele au volum propriu.", a: false, e: "Gazele nu au volum și nici formă proprii: umplu tot spațiul.", g: "Volum propriu au solidele și lichidele. Un gaz umple tot vasul în care îl pui."}
+- {id: "u1a-m3", at: materiale, sec: materiale, t: mcq, q: "Lemnul folosit la fabricarea mobilei este:", o: ["corp", "material", "ion", "moleculă"], a: 1, e: "Substanța folosită la obiecte utile e material.", g: {0: "Corp e masa sau scaunul. Lemnul e din ce sunt făcute."}}
 - {id: "u1a-m4", at: materiale, sec: materiale, t: tf, q: "Aluminiul poate fi și substanță, și material.", a: true, e: "Substanță chimică, folosită ca material (carcasa telefonului)."}
-- {id: "u1a-m5", at: organice, sec: organice, t: mcq, q: "Care substanță e organică?", o: ["apa", "oxigenul", "glicerina", "aurul"], a: 2, e: "Glicerina e organică."}
-- {id: "u1a-1", at: final, sec: corp, t: mcq, q: "Apa dintr-un pahar este:", o: ["un corp", "un ion", "un atom", "o substanță pură fără corp"], a: 0, e: "Apa din pahar e corpul; apa (H₂O) e substanța."}
+- {id: "u1a-m5", at: organice, sec: organice, t: mcq, q: "Care substanță e organică?", o: ["apa", "oxigenul", "glicerina", "aurul"], a: 2, e: "Glicerina conține carbon, ca toate substanțele organice.", g: {1: "Oxigenul e un element. Substanțele organice conțin carbon.", 0: "Apa e în toate ființele, dar nu conține carbon, deci nu e organică."}}
+- {id: "u1a-1", at: final, sec: corp, t: mcq, q: "Apa dintr-un pahar este:", o: ["un corp", "un ion", "un atom", "o substanță pură fără corp"], a: 0, e: "Apa din pahar e corpul; apa (H₂O) e substanța.", g: {3: "Paharul conține o cantitate anume, cu volum și masă: acesta e un corp."}}
 - {id: "u1a-2", at: final, sec: corp, t: tf, q: "Substanța are compoziție omogenă, constantă și bine definită.", a: true, e: "Definiția substanței."}
-- {id: "u1a-3", at: final, sec: corp, t: mcq, q: "Cea mai mică particulă dintr-o substanță care îi păstrează proprietățile este:", o: ["atomul", "molecula", "ionul", "corpul"], a: 1, e: "Definiția moleculei din manual."}
+- {id: "u1a-3", at: final, sec: corp, t: mcq, q: "Cea mai mică particulă dintr-o substanță care îi păstrează proprietățile este:", o: ["atomul", "molecula", "ionul", "corpul"], a: 1, e: "Definiția moleculei din manual.", g: {0: "Atomul singur nu mai păstrează proprietățile: un atom de oxigen nu e apă."}}
 - {id: "u1a-4", at: final, sec: materiale, t: match, q: "Asociază exemplul cu categoria.", pairs: [["bulgăre de sare", "corp"], ["sare de bucătărie", "substanță"], ["ciment", "material"], ["oxigen", "substanță anorganică"]], e: "Corpul are formă și volum; substanța are compoziție constantă; materialul se folosește la obiecte."}
 - {id: "u1a-5", at: final, sec: organice, t: tf, q: "Substanțele organice au întotdeauna în compoziție atomi de carbon.", a: true, e: "Definiția din manual."}
-- {id: "u1a-6", at: final, sec: organice, t: mcq, q: "Substanțe organice sunt:", o: ["proteinele", "aurul", "apa", "fierul"], a: 0, e: "Proteinele, glucidele, grăsimile, vitaminele sunt organice."}
-- {id: "u1a-7", at: final, sec: materiale, t: mcq, q: "Placa de bază a telefonului folosește ca material semiconductor, de obicei:", o: ["siliciul", "lemnul", "cauciucul", "sarea"], a: 0, e: "Siliciul, alături de metale."}
+- {id: "u1a-6", at: final, sec: organice, t: mcq, q: "Substanțe organice sunt:", o: ["proteinele", "aurul", "apa", "fierul"], a: 0, e: "Proteinele, glucidele, grăsimile, vitaminele sunt organice.", g: {2: "Apa e în toate ființele, dar nu conține carbon, deci nu e organică."}}
+- {id: "u1a-7", at: final, sec: materiale, t: mcq, q: "Placa de bază a telefonului folosește ca material semiconductor, de obicei:", o: ["siliciul", "lemnul", "cauciucul", "sarea"], a: 0, e: "Siliciul este semiconductor: lasă curentul să treacă doar în anumite condiții."}
 - {id: "u1a-8", at: final, sec: corp, t: tf, q: "Sarea de bucătărie e alcătuită din ioni pozitivi și negativi.", a: true, e: "Ioni de sodiu și de clor."}

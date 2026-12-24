@@ -110,15 +110,15 @@ linkuri_subsol:
 - [substante-compuse.html, "Lecția anterioară: Substanțe compuse. Clasificare"]
 - [bazele.html, "Lecția următoare: Baze"]
 intrebari:
-- {id: "u5d-m1", at: formula, sec: formula, t: mcq, q: "Formula oxidului de sodiu este:", o: ["NaO", "Na₂O", "NaO₂", "Na₂O₂"], a: 1, e: "Na (I), O (II) → Na₂O."}
+- {id: "u5d-m1", at: formula, sec: formula, t: mcq, q: "Formula oxidului de sodiu este:", o: ["NaO", "Na₂O", "NaO₂", "Na₂O₂"], a: 1, e: "Na (I), O (II) → Na₂O.", g: {0: "NaO ar cere valențe egale. Sodiul are I, oxigenul II.", 2: "Ai lăsat valența II la oxigen. În cruce, ea merge la sodiu."}}
 - {id: "u5d-m2", at: formula, sec: formula, t: tf, q: "CO₂ se obține din C₂O₄ prin simplificare.", a: true, e: "Indicii se simplifică prin 2."}
-- {id: "u5d-m3", at: mase, sec: mase, t: num, q: "Raportul de mase în CaO e Ca : O = x : 2. Cât e x?", a: 5, e: "40 : 16 = 5 : 2."}
-- {id: "u5d-m4", at: micsti, sec: micsti, t: mcq, q: "Fe₃O₄ este un oxid:", o: ["acid", "mixt", "bazic", "neutru"], a: 1, e: "FeO · Fe₂O₃."}
-- {id: "u5d-1", at: final, sec: formula, t: mcq, q: "Formula oxidului de fier (III):", o: ["FeO", "Fe₂O₃", "Fe₃O₂", "Fe₂O"], a: 1, e: "Fe (III), O (II) → Fe₂O₃."}
+- {id: "u5d-m3", at: mase, sec: mase, t: num, q: "Raportul de mase în CaO e Ca : O = x : 2. Cât e x?", a: 5, e: "40 : 16 = 5 : 2.", g: {40: "40 este masa calciului. Raportul 40 : 16 trebuie simplificat până când oxigenul ajunge 2.", 2.5: "2,5 e raportul 40 : 16. Al doilea termen este 2, deci mai înmulțește.", 1: "Atomii sunt 1 : 1, dar aici se compară masele: 40 și 16."}}
+- {id: "u5d-m4", at: micsti, sec: micsti, t: mcq, q: "Fe₃O₄ este un oxid:", o: ["acid", "mixt", "bazic", "neutru"], a: 1, e: "Fierul apare cu două valențe, II și III: Fe₃O₄ = FeO · Fe₂O₃.", g: {2: "Mixt înseamnă că fierul apare cu două valențe, II și III, în același oxid."}}
+- {id: "u5d-1", at: final, sec: formula, t: mcq, q: "Formula oxidului de fier (III):", o: ["FeO", "Fe₂O₃", "Fe₃O₂", "Fe₂O"], a: 1, e: "Fe (III), O (II) → Fe₂O₃.", g: {0: "FeO e oxidul de fier (II). Aici valența e III.", 2: "Ai lăsat valența III la fier. În cruce, ea merge la oxigen."}}
 - {id: "u5d-2", at: final, sec: formula, t: tf, q: "Oxigenul din oxizi are valența II.", a: true, e: "Regula în cruce se bazează pe valență."}
-- {id: "u5d-3", at: final, sec: formula, t: mcq, q: "SiO₂ se numește:", o: ["oxid de sodiu", "dioxid de siliciu", "oxid de sulf", "siliciură"], a: 1, e: "Nisipul."}
-- {id: "u5d-4", at: final, sec: mase, t: num, q: "Câte grame de calciu sunt în 56 g de CaO? (Ca = 40, O = 16)", a: 40, e: "56 − 16 = 40 g."}
-- {id: "u5d-5", at: final, sec: mase, t: mcq, q: "Raportul de mase C : O în CO₂ (C = 12, O = 16) este:", o: ["3 : 8", "1 : 2", "3 : 4", "12 : 16"], a: 0, e: "12 : 32 = 3 : 8."}
-- {id: "u5d-6", at: final, sec: micsti, t: tf, q: "H₂SO₄ este un oxid.", a: false, e: "Corect: e un acid, cu trei elemente."}
+- {id: "u5d-3", at: final, sec: formula, t: mcq, q: "SiO₂ se numește:", o: ["oxid de sodiu", "dioxid de siliciu", "oxid de sulf", "siliciură"], a: 1, e: "Un atom de siliciu și doi de oxigen: „di-” înseamnă doi. Nisipul e format mai ales din el.", g: {0: "Sodiul are simbolul Na. Si vine de la siliciu."}}
+- {id: "u5d-4", at: final, sec: mase, t: num, q: "Câte grame de calciu sunt în 56 g de CaO? (Ca = 40, O = 16)", a: 40, e: "56 − 16 = 40 g.", g: {16: "16 g este oxigenul. Se cere calciul.", 28: "Ai împărțit la 2. Atomii sunt egali ca număr, dar nu ca masă.", 56: "56 g cântărește tot oxidul. Scade oxigenul."}}
+- {id: "u5d-5", at: final, sec: mase, t: mcq, q: "Raportul de mase C : O în CO₂ (C = 12, O = 16) este:", o: ["3 : 8", "1 : 2", "3 : 4", "12 : 16"], a: 0, e: "12 : 32 = 3 : 8.", g: {1: "1 : 2 e raportul atomic. Cel de masă ține cont de 12 și 16.", 2: "Ai socotit un singur oxigen. Sunt doi: 12 : 32."}}
+- {id: "u5d-6", at: final, sec: micsti, t: tf, q: "H₂SO₄ este un oxid.", a: false, e: "Corect: e un acid, cu trei elemente.", g: "Are oxigen, dar și hidrogen, și sulf. Un oxid are doar două elemente."}
 - {id: "u5d-7", at: final, sec: micsti, t: match, q: "Asociază oxidul cu utilizarea.", pairs: [["CaO", "var nestins"], ["SiO₂", "nisip, sticlă"], ["Fe₂O₃", "rugină"], ["CO₂", "băuturi acidulate"]], e: "Oxizi folosiți."}
-- {id: "u5d-8", at: final, sec: micsti, t: mcq, q: "Fe₃O₄ conține:", o: ["FeO și Fe₂O₃", "doar Fe₂O₃", "doar FeO", "Fe și O₂"], a: 0, e: "Oxid mixt."}
+- {id: "u5d-8", at: final, sec: micsti, t: mcq, q: "Fe₃O₄ conține:", o: ["FeO și Fe₂O₃", "doar Fe₂O₃", "doar FeO", "Fe și O₂"], a: 0, e: "E oxid mixt: fierul are valența II în FeO și III în Fe₂O₃.", g: {3: "Fier și oxigen sunt elementele, dar aici fierul e deja legat, cu două valențe."}}

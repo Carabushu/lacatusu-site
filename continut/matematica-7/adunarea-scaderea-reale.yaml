@@ -138,18 +138,18 @@ linkuri_subsol:
 - [inmultirea-impartirea-reale.html, "Lecția următoare: Înmulțirea și împărțirea numerelor reale"]
 intrebari:
 - {id: "m1d-m1", at: adunarea, sec: adunarea, t: tf, q: "Opusul lui √5 este −√5.", a: true, e: "√5 + (−√5) = 0."}
-- {id: "m1d-m2", at: adunarea, sec: adunarea, t: num, q: "Calculează (3 + √7) + (2 − √7).", a: 5, e: "√7 și −√7 se reduc: 3 + 2 = 5."}
-- {id: "m1d-m3", at: asemenea, sec: asemenea, t: mcq, q: "5√3 + 2√3 =", o: ["7√6", "7√3", "10√3", "√21"], a: 1, e: "Se adună coeficienții: 5 + 2 = 7."}
-- {id: "m1d-m4", at: asemenea, sec: asemenea, t: mcq, q: "√12 + √27 =", o: ["√39", "5√3", "6√3", "5√6"], a: 1, e: "2√3 + 3√3 = 5√3."}
-- {id: "m1d-m5", at: scaderea, sec: scaderea, t: num, q: "9√2 − 4√2 − √2 = a√2. Cât este a?", a: 4, e: "9 − 4 − 1 = 4."}
+- {id: "m1d-m2", at: adunarea, sec: adunarea, t: num, q: "Calculează (3 + √7) + (2 − √7).", a: 5, e: "√7 și −√7 se reduc: 3 + 2 = 5.", g: {1: "Ai scăzut 3 − 2. Se reduc doar radicalii; 3 și 2 se adună.", 10.291502: "Radicalii au semne opuse, deci se reduc. Rămân doar numerele fără radical.", 10.29: "Radicalii au semne opuse, deci se reduc. Rămân doar numerele fără radical."}}
+- {id: "m1d-m3", at: asemenea, sec: asemenea, t: mcq, q: "5√3 + 2√3 =", o: ["7√6", "7√3", "10√3", "√21"], a: 1, e: "Se adună coeficienții: 5 + 2 = 7.", g: {0: "Ai adunat și numerele de sub radical. Ca la mere: 5 mere și 2 mere fac 7 mere.", 2: "Ai înmulțit coeficienții. Între termeni e plus."}}
+- {id: "m1d-m4", at: asemenea, sec: asemenea, t: mcq, q: "√12 + √27 =", o: ["√39", "5√3", "6√3", "5√6"], a: 1, e: "2√3 + 3√3 = 5√3.", g: {0: "Ai adunat sub radical. Scoate întâi factorii de sub radicali: apar termeni asemenea.", 2: "Ai înmulțit 2 cu 3. Între 2√3 și 3√3 e plus."}}
+- {id: "m1d-m5", at: scaderea, sec: scaderea, t: num, q: "9√2 − 4√2 − √2 = a√2. Cât este a?", a: 4, e: "9 − 4 − 1 = 4.", g: {5: "Ai uitat ultimul termen: √2 înseamnă 1√2 și se scade și el.", 14: "Ai adunat coeficienții. Între termeni e semnul minus.", 6: "Ai adunat ultimul termen. Și în fața lui e semnul minus."}}
 - {id: "m1d-m6", at: scaderea, sec: scaderea, t: tf, q: "−(2 − √3) = −2 + √3.", a: true, e: "Se schimbă semnul fiecărui termen."}
-- {id: "m1d-m7", at: probleme, sec: probleme, t: mcq, q: "√50 − √8 =", o: ["√42", "3√2", "5√2", "7√2"], a: 1, e: "5√2 − 2√2 = 3√2."}
-- {id: "m1d-m8", at: probleme, sec: probleme, t: tf, q: "√2 + √3 = √5.", a: false, e: "√2 + √3 ≈ 3,15, iar √5 ≈ 2,24."}
-- {id: "m1d-1", at: final, sec: asemenea, t: mcq, q: "√18 + √8 − √2 =", o: ["4√2", "√24", "6√2", "2√2"], a: 0, e: "3√2 + 2√2 − √2 = 4√2."}
+- {id: "m1d-m7", at: probleme, sec: probleme, t: mcq, q: "√50 − √8 =", o: ["√42", "3√2", "5√2", "7√2"], a: 1, e: "5√2 − 2√2 = 3√2.", g: {0: "Ai scăzut sub radical. Scoate întâi factorii de sub radicali: apar termeni asemenea.", 3: "Ai adunat 5√2 cu 2√2. Între ele e minus."}}
+- {id: "m1d-m8", at: probleme, sec: probleme, t: tf, q: "√2 + √3 = √5.", a: false, e: "√2 + √3 ≈ 3,15, iar √5 ≈ 2,24.", g: "Verifică pe aproximări: 1,41 + 1,73 trece de 3, iar √5 e cam 2,24."}
+- {id: "m1d-1", at: final, sec: asemenea, t: mcq, q: "√18 + √8 − √2 =", o: ["4√2", "√24", "6√2", "2√2"], a: 0, e: "3√2 + 2√2 − √2 = 4√2.", g: {1: "Ai lucrat sub radical. Scoate întâi factorii: toți termenii ajung cu √2.", 2: "Ai adunat și ultimul termen. În fața lui e minus."}}
 - {id: "m1d-2", at: final, sec: asemenea, t: tf, q: "√20 + √45 = 5√5.", a: true, e: "2√5 + 3√5 = 5√5."}
-- {id: "m1d-3", at: final, sec: scaderea, t: mcq, q: "Opusul sumei 2√3 − 7 + 5 este:", o: ["−2√3 + 7 − 5", "2√3 + 7 − 5", "−2√3 − 7 − 5", "2√3 − 7 + 5"], a: 0, e: "Se schimbă semnul fiecărui termen."}
-- {id: "m1d-4", at: final, sec: scaderea, t: num, q: "Calculează (2√5 + 3) − (2√5 − 4).", a: 7, e: "2√5 − 2√5 + 3 + 4 = 7."}
-- {id: "m1d-5", at: final, sec: adunarea, t: tf, q: "Suma a două numere iraționale este întotdeauna irațională.", a: false, e: "√2 + (−√2) = 0, care e rațional."}
+- {id: "m1d-3", at: final, sec: scaderea, t: mcq, q: "Opusul sumei 2√3 − 7 + 5 este:", o: ["−2√3 + 7 − 5", "2√3 + 7 − 5", "−2√3 − 7 − 5", "2√3 − 7 + 5"], a: 0, e: "Se schimbă semnul fiecărui termen.", g: {1: "Ai lăsat primul termen neschimbat. Opusul schimbă semnul fiecăruia.", 2: "Ai schimbat doar primul semn. Opusul schimbă semnul fiecărui termen."}}
+- {id: "m1d-4", at: final, sec: scaderea, t: num, q: "Calculează (2√5 + 3) − (2√5 − 4).", a: 7, e: "2√5 − 2√5 + 3 + 4 = 7.", g: {-1: "Minusul din fața parantezei schimbă toate semnele: −4 devine +4.", 1: "Ai scăzut 4 din 3 și ai pierdut semnul. Minusul din fața parantezei îl face pe −4 să devină +4."}}
+- {id: "m1d-5", at: final, sec: adunarea, t: tf, q: "Suma a două numere iraționale este întotdeauna irațională.", a: false, e: "√2 + (−√2) = 0, care e rațional.", g: "De obicei da, dar nu mereu: gândește-te la două numere opuse, √2 și −√2."}
 - {id: "m1d-6", at: final, sec: asemenea, t: match, q: "Reduce radicalii.", pairs: [["√8 + √18", "5√2"], ["√12 + √27", "5√3"], ["√20 + √5", "3√5"], ["√50 − √32", "√2"]], e: "2√2 + 3√2; 2√3 + 3√3; 2√5 + √5; 5√2 − 4√2."}
-- {id: "m1d-7", at: final, sec: probleme, t: num, q: "Calculează (√27 + √48) : √3.", a: 7, e: "3√3 + 4√3 = 7√3, iar 7√3 : √3 = 7."}
+- {id: "m1d-7", at: final, sec: probleme, t: num, q: "Calculează (√27 + √48) : √3.", a: 7, e: "3√3 + 4√3 = 7√3, iar 7√3 : √3 = 7.", g: {15: "Ai împărțit doar primul termen. Amândoi se împart la √3.", 25: "Ai adunat sub radical. Scoate întâi factorii: √27 = 3√3, apoi √48.", 5: "Ai adunat sub radical. Scoate întâi factorii: √27 = 3√3, apoi √48."}}
 - {id: "m1d-8", at: final, sec: scaderea, t: mcq, q: "Din 1,41 < √2 < 1,42 și 1,73 < √3 < 1,74 rezultă pentru √2 + √3:", o: ["3,14 < √2 + √3 < 3,16", "2,14 < √2 + √3 < 2,16", "3 < √2 + √3 < 3,1", "√2 + √3 = √5"], a: 0, e: "1,41 + 1,73 = 3,14 și 1,42 + 1,74 = 3,16."}

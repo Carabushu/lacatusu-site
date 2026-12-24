@@ -98,18 +98,18 @@ linkuri_subsol:
 - [ecuatia-x2-a.html, "Lecția anterioară: Ecuația x² = a"]
 - [teste-u1.html, "Testele recapitulative ale unității"]
 intrebari:
-- {id: "m1z-m1", at: notiuni, sec: notiuni, t: num, q: "Calculează √49 + √(25 − 9).", a: 11, e: "7 + 4 = 11."}
-- {id: "m1z-m2", at: notiuni, sec: notiuni, t: mcq, q: "Care număr este irațional?", o: ["√0,25", "√(4/9)", "√8", "−√16"], a: 2, e: "8 nu e pătrat perfect."}
+- {id: "m1z-m1", at: notiuni, sec: notiuni, t: num, q: "Calculează √49 + √(25 − 9).", a: 11, e: "7 + 4 = 11.", g: {9: "Ai scos radicalul din fiecare termen al parantezei. Întâi scazi: 25 − 9.", 23: "Ai uitat radicalul de la 25 − 9."}}
+- {id: "m1z-m2", at: notiuni, sec: notiuni, t: mcq, q: "Care număr este irațional?", o: ["√0,25", "√(4/9)", "√8", "−√16"], a: 2, e: "8 nu e pătrat perfect.", g: {0: "Fără virgulă, 25 e pătrat perfect: √0,25 = 0,5."}}
 - {id: "m1z-m3", at: notiuni, sec: notiuni, t: tf, q: "|−√3| = √3.", a: true, e: "Modulul este pozitiv."}
-- {id: "m1z-m4", at: notiuni, sec: notiuni, t: mcq, q: "Soluțiile lui x² = 36:", o: ["6", "±6", "±18", "∅"], a: 1, e: "x = ±6."}
-- {id: "m1z-m5", at: testul, sec: testul, t: num, q: "Calculează 2⁻² · 8.", a: 2, e: "1/4 · 8 = 2."}
-- {id: "m1z-m6", at: testul, sec: testul, t: mcq, q: "6/√2 =", o: ["3√2", "6√2", "√3", "3"], a: 0, e: "6√2/2 = 3√2."}
+- {id: "m1z-m4", at: notiuni, sec: notiuni, t: mcq, q: "Soluțiile lui x² = 36:", o: ["6", "±6", "±18", "∅"], a: 1, e: "x = ±6.", g: {0: "6 merge, dar mai e unul: și (−6) · (−6) dă 36.", 2: "Ai împărțit la 2. Caută numărul care, înmulțit cu el însuși, dă 36."}}
+- {id: "m1z-m5", at: testul, sec: testul, t: num, q: "Calculează 2⁻² · 8.", a: 2, e: "1/4 · 8 = 2.", g: {-32: "Exponentul negativ nu face numărul negativ. El înseamnă invers: 1/4 în loc de 4.", 32: "Ai uitat minusul exponentului: el cere inversul lui 4."}}
+- {id: "m1z-m6", at: testul, sec: testul, t: mcq, q: "6/√2 =", o: ["3√2", "6√2", "√3", "3"], a: 0, e: "6√2/2 = 3√2.", g: {1: "Ai uitat să împarți la 2 după ce ai amplificat cu √2."}}
 - {id: "m1z-m7", at: testul, sec: testul, t: tf, q: "mg(4; 16) = 8.", a: true, e: "√64 = 8."}
-- {id: "m1z-1", at: final, sec: notiuni, t: mcq, q: "Forma simplificată a lui √125 este:", o: ["5√5", "25√5", "5√25", "√125"], a: 0, e: "125 = 25 · 5."}
-- {id: "m1z-2", at: final, sec: notiuni, t: num, q: "Calculează (√3 + 1)(√3 − 1) + 3⁰.", a: 3, e: "2 + 1 = 3."}
+- {id: "m1z-1", at: final, sec: notiuni, t: mcq, q: "Forma simplificată a lui √125 este:", o: ["5√5", "25√5", "5√25", "√125"], a: 0, e: "125 = 25 · 5.", g: {1: "25 e pătrat perfect: când iese de sub radical, iese ca 5."}}
+- {id: "m1z-2", at: final, sec: notiuni, t: num, q: "Calculează (√3 + 1)(√3 − 1) + 3⁰.", a: 3, e: "2 + 1 = 3.", g: {2: "Lipsește ultimul termen. Orice număr nenul la puterea 0 este 1, nu 0.", 5: "Ai lăsat ultimul termen neschimbat. Orice număr nenul la puterea 0 este 1."}}
 - {id: "m1z-3", at: final, sec: notiuni, t: tf, q: "√18 + √8 = 5√2.", a: true, e: "3√2 + 2√2."}
-- {id: "m1z-4", at: final, sec: notiuni, t: mcq, q: "Mulțimea soluțiilor lui 3x² = 48 este:", o: ["{−4; 4}", "{4}", "{−16; 16}", "∅"], a: 0, e: "x² = 16."}
-- {id: "m1z-5", at: final, sec: testul, t: num, q: "Media ponderată a notelor 6 (pondere 1) și 10 (pondere 3).", a: 9, e: "(6 + 30) : 4 = 9."}
-- {id: "m1z-6", at: final, sec: testul, t: mcq, q: "(√5 − 2)(√5 + 2) =", o: ["1", "3", "9", "−1"], a: 0, e: "5 − 4 = 1."}
+- {id: "m1z-4", at: final, sec: notiuni, t: mcq, q: "Mulțimea soluțiilor lui 3x² = 48 este:", o: ["{−4; 4}", "{4}", "{−16; 16}", "∅"], a: 0, e: "x² = 16.", g: {1: "4 merge, dar și −4: pătratul lui este tot 16.", 2: "16 este x². Mai scoate rădăcina pătrată."}}
+- {id: "m1z-5", at: final, sec: testul, t: num, q: "Media ponderată a notelor 6 (pondere 1) și 10 (pondere 3).", a: 9, e: "(6 + 30) : 4 = 9.", g: {8: "Ai făcut media aritmetică. Nota 10 contează de 3 ori, nota 6 o singură dată.", 18: "Ai împărțit la 2, numărul notelor. Se împarte la suma ponderilor.", 7: "Ai schimbat ponderile între ele: 3 e ponderea lui 10."}}
+- {id: "m1z-6", at: final, sec: testul, t: mcq, q: "(√5 − 2)(√5 + 2) =", o: ["1", "3", "9", "−1"], a: 0, e: "5 − 4 = 1.", g: {1: "Ai scăzut 2 în loc de 2².", 2: "Ai adunat pătratele. În (a − b)(a + b), al doilea se scade."}}
 - {id: "m1z-7", at: final, sec: notiuni, t: match, q: "Potrivește.", pairs: [["√2 · √8", "4"], ["1/√2", "√2/2"], ["3⁻²", "1/9"], ["√(x²), x = −5", "5"]], e: "√16; amplificare cu √2; 1/3²; |−5|."}
-- {id: "m1z-8", at: final, sec: testul, t: tf, q: "Un număr real nenul la puterea 0 este 0.", a: false, e: "Este 1."}
+- {id: "m1z-8", at: final, sec: testul, t: tf, q: "Un număr real nenul la puterea 0 este 0.", a: false, e: "Orice număr real nenul la puterea 0 este 1, de exemplu 5⁰ = 1.", g: "Urmărește șirul 2² = 4, 2¹ = 2: la fiecare pas se împarte la 2. Ce urmează?"}

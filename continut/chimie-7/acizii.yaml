@@ -105,15 +105,15 @@ linkuri_subsol:
 - [bazele.html, "Lecția anterioară: Baze"]
 - [sarurile.html, "Lecția următoare: Săruri"]
 intrebari:
-- {id: "u5f-m1", at: formula, sec: formula, t: mcq, q: "HCl se numește:", o: ["acid clorhidric", "acid cloric", "clorură de hidrogen sodică", "oxid de clor"], a: 0, e: "Hidracid: -hidric."}
-- {id: "u5f-m2", at: formula, sec: formula, t: tf, q: "H₂SO₄ este un hidracid.", a: false, e: "Corect: e oxiacid."}
-- {id: "u5f-m3", at: calcule, sec: calcule, t: num, q: "Masa molară a HNO₃ (H = 1, N = 14, O = 16), în g/mol:", a: 63, e: "1 + 14 + 48 = 63."}
-- {id: "u5f-m4", at: siguranta, sec: siguranta, t: mcq, q: "La diluare:", o: ["acidul în apă", "apa în acid", "nu contează", "se amestecă uscat"], a: 0, e: "Acidul se toarnă încet în apă."}
-- {id: "u5f-1", at: final, sec: formula, t: mcq, q: "Formula generală a acizilor:", o: ["HₙA", "M(OH)ₙ", "E₂Oₙ", "MₙAₘ"], a: 0, e: "Hidrogen + radical acid."}
-- {id: "u5f-2", at: final, sec: formula, t: mcq, q: "H₃PO₄ se numește:", o: ["acid fosforic", "acid fosforos", "acid fosfhidric", "oxid de fosfor"], a: 0, e: "Oxiacid cu -ic."}
+- {id: "u5f-m1", at: formula, sec: formula, t: mcq, q: "HCl se numește:", o: ["acid clorhidric", "acid cloric", "clorură de hidrogen sodică", "oxid de clor"], a: 0, e: "HCl nu are oxigen, deci e hidracid: numele se termină în „-hidric”.", g: {1: "Acidul cloric are și oxigen: HClO₃. Fără oxigen, terminația e „-hidric”."}}
+- {id: "u5f-m2", at: formula, sec: formula, t: tf, q: "H₂SO₄ este un hidracid.", a: false, e: "Are oxigen, deci e oxiacid. Hidracizii, ca HCl, nu au oxigen.", g: "Hidracizii nu au oxigen, ca HCl. Aici sunt patru atomi de oxigen."}
+- {id: "u5f-m3", at: calcule, sec: calcule, t: num, q: "Masa molară a HNO₃ (H = 1, N = 14, O = 16), în g/mol:", a: 63, e: "1 + 14 + 48 = 63.", g: {31: "Ai socotit un singur oxigen. Indicele 3 arată că sunt trei.", 59: "Ai înmulțit azotul cu 3. Indicele 3 e al oxigenului.", 93: "Ai înmulțit toată suma cu 3. Indicele 3 e doar al oxigenului."}}
+- {id: "u5f-m4", at: siguranta, sec: siguranta, t: mcq, q: "La diluare:", o: ["acidul în apă", "apa în acid", "nu contează", "se amestecă uscat"], a: 0, e: "Acidul se toarnă încet în apă.", g: {1: "Apa turnată în acid fierbe pe loc și împroașcă. Se face invers.", 2: "Contează mult: la turnare greșită, soluția poate împroșca."}}
+- {id: "u5f-1", at: final, sec: formula, t: mcq, q: "Formula generală a acizilor:", o: ["HₙA", "M(OH)ₙ", "E₂Oₙ", "MₙAₘ"], a: 0, e: "Un acid are hidrogen (H) și un radical acid (A).", g: {1: "M(OH)ₙ e formula bazelor. Acizii încep cu hidrogen."}}
+- {id: "u5f-2", at: final, sec: formula, t: mcq, q: "H₃PO₄ se numește:", o: ["acid fosforic", "acid fosforos", "acid fosfhidric", "oxid de fosfor"], a: 0, e: "Radicalul PO₄ conține fosfor și oxigen: acid fosforic, un oxiacid.", g: {2: "„-hidric” e pentru acizii fără oxigen. Aici sunt patru atomi de oxigen.", 1: "„-os” e pentru acidul cu mai puțin oxigen."}}
 - {id: "u5f-3", at: final, sec: formula, t: match, q: "Asociază formula cu denumirea.", pairs: [["H₂S", "acid sulfhidric"], ["H₂SO₄", "acid sulfuric"], ["HNO₃", "acid azotic"], ["H₂CO₃", "acid carbonic"]], e: "Denumirile acizilor."}
-- {id: "u5f-4", at: final, sec: formula, t: tf, q: "H₂S nu conține oxigen.", a: true, e: "E hidracid."}
-- {id: "u5f-5", at: final, sec: calcule, t: num, q: "Masa molară a H₂SO₄ (S = 32), în g/mol:", a: 98, e: "2 + 32 + 64 = 98."}
-- {id: "u5f-6", at: final, sec: calcule, t: mcq, q: "Raportul de mase H : S : O în H₂SO₄:", o: ["1 : 16 : 32", "2 : 1 : 4", "1 : 32 : 64", "2 : 16 : 16"], a: 0, e: "2 : 32 : 64 = 1 : 16 : 32."}
+- {id: "u5f-4", at: final, sec: formula, t: tf, q: "H₂S nu conține oxigen.", a: true, e: "Are doar hidrogen și sulf. Acizii fără oxigen sunt hidracizi."}
+- {id: "u5f-5", at: final, sec: calcule, t: num, q: "Masa molară a H₂SO₄ (S = 32), în g/mol:", a: 98, e: "2 + 32 + 64 = 98.", g: {49: "Ai socotit câte un atom din fiecare. Ține cont de indicii 2 și 4.", 97: "Ai socotit un singur hidrogen. Indicele lui este 2.", 50: "Ai socotit un singur oxigen. Indicele lui este 4."}}
+- {id: "u5f-6", at: final, sec: calcule, t: mcq, q: "Raportul de mase H : S : O în H₂SO₄:", o: ["1 : 16 : 32", "2 : 1 : 4", "1 : 32 : 64", "2 : 16 : 16"], a: 0, e: "2 : 32 : 64 = 1 : 16 : 32.", g: {1: "2 : 1 : 4 e raportul atomic. Cel de masă înmulțește cu masele atomice.", 2: "Ai socotit un singur hidrogen. Sunt doi: 2 : 32 : 64."}}
 - {id: "u5f-7", at: final, sec: siguranta, t: tf, q: "Acizii concentrați pot arde pielea.", a: true, e: "Se folosesc mănuși și ochelari."}
-- {id: "u5f-8", at: final, sec: siguranta, t: mcq, q: "Acidul fosforic se găsește în:", o: ["cola", "oțet", "apă minerală", "baterii"], a: 0, e: "H₃PO₄ în băuturi acidulate."}
+- {id: "u5f-8", at: final, sec: siguranta, t: mcq, q: "Acidul fosforic se găsește în:", o: ["cola", "oțet", "apă minerală", "baterii"], a: 0, e: "H₃PO₄ dă gustul acrișor al unor băuturi acidulate, precum cola.", g: {1: "În oțet e acidul acetic."}}

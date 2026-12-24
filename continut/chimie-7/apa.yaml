@@ -102,16 +102,16 @@ linkuri_subsol:
 - [solul.html, "Lecția anterioară: Solul – amestec eterogen"]
 - [solutiile.html, "Lecția următoare: Soluții"]
 intrebari:
-- {id: "u2c-m1", at: natura, sec: natura, t: mcq, q: "Hidrosfera este învelișul de:", o: ["aer", "apă", "roci", "viață"], a: 1, e: "Învelișul de apă al planetei."}
+- {id: "u2c-m1", at: natura, sec: natura, t: mcq, q: "Hidrosfera este învelișul de:", o: ["aer", "apă", "roci", "viață"], a: 1, e: "Învelișul de apă al planetei.", g: {0: "Învelișul de aer este atmosfera. „Hidro” înseamnă apă."}}
 - {id: "u2c-m2", at: natura, sec: natura, t: tf, q: "Apa acumulează greu căldura și o cedează treptat.", a: true, e: "De aceea climatele maritime sunt blânde."}
-- {id: "u2c-m3", at: potabila, sec: potabila, t: tf, q: "Apa distilată conduce curentul electric.", a: false, e: "Corect: apa distilată nu conduce curentul."}
+- {id: "u2c-m3", at: potabila, sec: potabila, t: tf, q: "Apa distilată conduce curentul electric.", a: false, e: "Corect: apa distilată nu conduce curentul.", g: "Apa de la robinet conduce, pentru că are săruri. Cea distilată nu le are."}
 - {id: "u2c-m4", at: potabila, sec: potabila, t: mcq, q: "Apa potabilă are temperatura de:", o: ["7–15 °C", "40–50 °C", "−5 °C", "90 °C"], a: 0, e: "Proprietăți ale apei potabile."}
-- {id: "u2c-m5", at: organism, sec: organism, t: num, q: "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?", a: 7, e: "100 · 7 / 100 = 7 kg."}
-- {id: "u2c-1", at: final, sec: natura, t: mcq, q: "Apa din ghețari reprezintă din apa dulce aproximativ:", o: ["7%", "29%", "70%", "100%"], a: 2, e: "Cam 70%."}
+- {id: "u2c-m5", at: organism, sec: organism, t: num, q: "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?", a: 7, e: "100 · 7 / 100 = 7 kg.", g: {700: "Ai uitat să împarți la 100. Sângele nu poate cântări mai mult decât omul.", 93: "93 kg este restul corpului. Se cere doar sângele."}}
+- {id: "u2c-1", at: final, sec: natura, t: mcq, q: "Apa din ghețari reprezintă din apa dulce aproximativ:", o: ["7%", "29%", "70%", "100%"], a: 2, e: "Cea mai mare parte a apei dulci, cam 70%, e înghețată în ghețari.", g: {1: "Cam 29–30% e apa subterană. În ghețari e mult mai multă."}}
 - {id: "u2c-2", at: final, sec: natura, t: tf, q: "Apele naturale sunt amestecuri.", a: true, e: "Conțin săruri, gaze, substanțe organice."}
-- {id: "u2c-3", at: final, sec: natura, t: mcq, q: "Care e sursă de oxigen pentru animalele acvatice?", o: ["numai fotosinteza plantelor acvatice", "oxigenul din aer dizolvat și fotosinteza plantelor acvatice", "dioxidul de carbon", "azotul"], a: 1, e: "Ambele surse."}
-- {id: "u2c-4", at: final, sec: potabila, t: mcq, q: "Densitatea apei distilate la 4 °C este:", o: ["0,5 g/cm³", "1 g/cm³", "2 g/cm³", "10 g/cm³"], a: 1, e: "ρ = 1 g/cm³."}
+- {id: "u2c-3", at: final, sec: natura, t: mcq, q: "Care e sursă de oxigen pentru animalele acvatice?", o: ["numai fotosinteza plantelor acvatice", "oxigenul din aer dizolvat și fotosinteza plantelor acvatice", "dioxidul de carbon", "azotul"], a: 1, e: "Oxigenul intră în apă din aer, iar plantele acvatice îl produc prin fotosinteză.", g: {0: "E una dintre surse. Și aerul de la suprafață se dizolvă în apă."}}
+- {id: "u2c-4", at: final, sec: potabila, t: mcq, q: "Densitatea apei distilate la 4 °C este:", o: ["0,5 g/cm³", "1 g/cm³", "2 g/cm³", "10 g/cm³"], a: 1, e: "La 4 °C, 1 cm³ de apă distilată cântărește 1 g."}
 - {id: "u2c-5", at: final, sec: potabila, t: match, q: "Asociază apa cu descrierea.", pairs: [["apă potabilă", "tratată, fără microorganisme și toxice"], ["apă distilată", "obținută prin distilare, nu conduce curentul"], ["apă dură", "are săruri de calciu și magneziu"]], e: "Tipuri de apă."}
-- {id: "u2c-6", at: final, sec: organism, t: mcq, q: "Cât din corpul uman e apă (aprox.)?", o: ["20%", "50%", "70%", "99%"], a: 2, e: "Aprox. 70%."}
-- {id: "u2c-7", at: final, sec: organism, t: num, q: "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?", a: 7, e: "100 · 7 / 100 = 7 kg."}
+- {id: "u2c-6", at: final, sec: organism, t: mcq, q: "Cât din corpul uman e apă (aprox.)?", o: ["20%", "50%", "70%", "99%"], a: 2, e: "Apa e mai mult de jumătate din corp, aproximativ 70%.", g: {1: "E mai mult de jumătate din corp.", 3: "99% au doar unele meduze, aproape. Noi avem și oase, și mușchi."}}
+- {id: "u2c-7", at: final, sec: organism, t: num, q: "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?", a: 7, e: "100 · 7 / 100 = 7 kg.", g: {700: "Ai uitat să împarți la 100. Sângele nu poate cântări mai mult decât omul.", 93: "93 kg este restul corpului. Se cere doar sângele."}}
 - {id: "u2c-8", at: final, sec: organism, t: tf, q: "Apa menține temperatura constantă a organismului.", a: true, e: "Unul din rolurile apei."}

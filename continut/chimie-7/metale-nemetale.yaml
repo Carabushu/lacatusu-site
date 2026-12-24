@@ -137,16 +137,16 @@ linkuri_subsol:
 - [substante-simple.html, "Lecția anterioară: Substanțe simple"]
 - [substante-compuse.html, "Lecția următoare: Substanțe compuse. Clasificare"]
 intrebari:
-- {id: "u5b-m1", at: metale, sec: metale, t: mcq, q: "Metalul lichid la temperatura camerei este:", o: ["aluminiul", "mercurul", "fierul", "aurul"], a: 1, e: "Mercurul."}
-- {id: "u5b-m2", at: metale, sec: metale, t: tf, q: "Cuprul este alb-argintiu.", a: false, e: "Corect: cuprul e arămiu."}
-- {id: "u5b-m3", at: nemetale, sec: nemetale, t: mcq, q: "Singurul nemetal lichid:", o: ["clorul", "bromul", "iodul", "sulful"], a: 1, e: "Bromul."}
-- {id: "u5b-m4", at: aliaje, sec: aliaje, t: mcq, q: "Bronzul este aliajul cuprului cu:", o: ["staniul", "fierul", "zincul", "plumbul"], a: 0, e: "Cu + Sn."}
-- {id: "u5b-m5", at: aliaje, sec: aliaje, t: num, q: "Un aliaj de 500 g are 80% fier. Câte grame de fier (g)?", a: 400, e: "80 · 500 / 100 = 400 g."}
-- {id: "u5b-1", at: final, sec: metale, t: mcq, q: "Sunt metale ușoare:", o: ["litiu, magneziu, aluminiu", "plumb, nichel", "aur, platină", "mercur, osmiu"], a: 0, e: "Densitate sub 5 g/cm³."}
+- {id: "u5b-m1", at: metale, sec: metale, t: mcq, q: "Metalul lichid la temperatura camerei este:", o: ["aluminiul", "mercurul", "fierul", "aurul"], a: 1, e: "Toate celelalte metale obișnuite sunt solide la temperatura camerei."}
+- {id: "u5b-m2", at: metale, sec: metale, t: tf, q: "Cuprul este alb-argintiu.", a: false, e: "Cuprul e arămiu. Cuprul și aurul sunt printre puținele metale colorate.", g: "Aproape toate metalele sunt argintii, dar cuprul și aurul sunt colorate."}
+- {id: "u5b-m3", at: nemetale, sec: nemetale, t: mcq, q: "Singurul nemetal lichid:", o: ["clorul", "bromul", "iodul", "sulful"], a: 1, e: "Bromul e un lichid brun-roșcat. Celelalte nemetale sunt solide sau gaze.", g: {2: "Iodul e solid. Cel lichid e brun-roșcat și fumegă."}}
+- {id: "u5b-m4", at: aliaje, sec: aliaje, t: mcq, q: "Bronzul este aliajul cuprului cu:", o: ["staniul", "fierul", "zincul", "plumbul"], a: 0, e: "Bronzul e cupru cu staniu. Cuprul cu zinc dă alama.", g: {2: "Cuprul cu zinc dă alama. Bronzul e cu alt metal."}}
+- {id: "u5b-m5", at: aliaje, sec: aliaje, t: num, q: "Un aliaj de 500 g are 80% fier. Câte grame de fier (g)?", a: 400, e: "80 · 500 / 100 = 400 g.", g: {100: "100 g este restul aliajului. Se cere fierul.", 40000: "Ai uitat să împarți la 100. 80% înseamnă 80 g la fiecare 100 g.", 80: "80 g sunt în 100 g de aliaj. Aici ai 500 g.", 625: "Ai împărțit la 0,8. Fierul e o parte din aliaj, deci e mai puțin de 500 g."}}
+- {id: "u5b-1", at: final, sec: metale, t: mcq, q: "Sunt metale ușoare:", o: ["litiu, magneziu, aluminiu", "plumb, nichel", "aur, platină", "mercur, osmiu"], a: 0, e: "Densitate sub 5 g/cm³.", g: {1: "Plumbul e printre cele mai grele. De aceea se spune „greu ca plumbul”."}}
 - {id: "u5b-2", at: final, sec: metale, t: tf, q: "Metalele sunt insolubile în apă.", a: true, e: "Și în alți solvenți."}
-- {id: "u5b-3", at: final, sec: metale, t: mcq, q: "Ductil înseamnă că metalul:", o: ["se face foi", "se trage în fire", "se topește ușor", "se dizolvă"], a: 1, e: "Maleabil = foi."}
-- {id: "u5b-4", at: final, sec: nemetale, t: tf, q: "Grafitul conduce curentul electric.", a: true, e: "Excepția dintre nemetale."}
+- {id: "u5b-3", at: final, sec: metale, t: mcq, q: "Ductil înseamnă că metalul:", o: ["se face foi", "se trage în fire", "se topește ușor", "se dizolvă"], a: 1, e: "Ductil: se trage în fire. Maleabil: se trage în foi.", g: {0: "Foi se fac dintr-un metal maleabil. Ductil ține de fire."}}
+- {id: "u5b-4", at: final, sec: nemetale, t: tf, q: "Grafitul conduce curentul electric.", a: true, e: "E o excepție: nemetalele, de obicei, nu conduc curentul."}
 - {id: "u5b-5", at: final, sec: nemetale, t: match, q: "Asociază nemetalul cu culoarea.", pairs: [["sulf", "galben"], ["iod", "violet"], ["clor", "galben-verzui"], ["brom", "brun-roșcat"]], e: "Culori de reținut."}
 - {id: "u5b-6", at: final, sec: aliaje, t: mcq, q: "Duraluminiul se folosește la:", o: ["avioane", "monede", "baloane", "chibrituri"], a: 0, e: "Aliaj dur și ușor."}
 - {id: "u5b-7", at: final, sec: aliaje, t: tf, q: "Prin aliere crește rezistența la acțiunea mediului.", a: true, e: "Și duritatea; scade temperatura de topire."}
-- {id: "u5b-8", at: final, sec: aliaje, t: mcq, q: "Oțelul este aliajul fierului cu:", o: ["carbon", "staniu", "cupru", "aluminiu"], a: 0, e: "Fier + carbon."}
+- {id: "u5b-8", at: final, sec: aliaje, t: mcq, q: "Oțelul este aliajul fierului cu:", o: ["carbon", "staniu", "cupru", "aluminiu"], a: 0, e: "Oțelul e fier cu puțin carbon, care îl face mai dur.", g: {2: "Fierul cu cupru nu e oțel. Oțelul conține un nemetal, în cantitate mică."}}

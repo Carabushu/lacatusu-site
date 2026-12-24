@@ -112,15 +112,15 @@ linkuri_subsol:
 - [sarurile.html, "Lecția anterioară: Săruri"]
 - [substante-chimice.html, "Lecția următoare: Recapitulare"]
 intrebari:
-- {id: "u5h-m1", at: indicatori, sec: indicatori, t: mcq, q: "Fenolftaleina într-o bază devine:", o: ["roșie", "roz-violet", "verde", "albastră"], a: 1, e: "Zmeurie."}
-- {id: "u5h-m2", at: indicatori, sec: indicatori, t: tf, q: "Fenolftaleina e roșie în acizi.", a: false, e: "Corect: e incoloră."}
-- {id: "u5h-m3", at: ph, sec: ph, t: mcq, q: "O soluție cu pH 11 este:", o: ["acidă", "neutră", "bazică", "nu se poate spune"], a: 2, e: "Peste 7."}
-- {id: "u5h-m4", at: ph, sec: ph, t: num, q: "Care e pH-ul apei pure?", a: 7, e: "Neutră."}
-- {id: "u5h-1", at: final, sec: indicatori, t: mcq, q: "Turnesolul în soluție bazică e:", o: ["roșu", "albastru", "incolor", "galben"], a: 1, e: "Albastru în baze."}
-- {id: "u5h-2", at: final, sec: indicatori, t: tf, q: "Fenolftaleina deosebește un acid de apa pură.", a: false, e: "Corect: e incoloră în ambele."}
+- {id: "u5h-m1", at: indicatori, sec: indicatori, t: mcq, q: "Fenolftaleina într-o bază devine:", o: ["roșie", "roz-violet", "verde", "albastră"], a: 1, e: "Fenolftaleina se colorează doar în baze, în roz-violet. În acizi rămâne incoloră.", g: {3: "Albastru devine turnesolul. Fenolftaleina are altă culoare."}}
+- {id: "u5h-m2", at: indicatori, sec: indicatori, t: tf, q: "Fenolftaleina e roșie în acizi.", a: false, e: "E incoloră în acizi. Roșu devine turnesolul.", g: "Roșu în acizi devine turnesolul. Fenolftaleina rămâne fără culoare."}
+- {id: "u5h-m3", at: ph, sec: ph, t: mcq, q: "O soluție cu pH 11 este:", o: ["acidă", "neutră", "bazică", "nu se poate spune"], a: 2, e: "Peste 7 soluția e bazică, la 7 neutră, sub 7 acidă.", g: {0: "Acid e sub 7. 11 e de cealaltă parte."}}
+- {id: "u5h-m4", at: ph, sec: ph, t: num, q: "Care e pH-ul apei pure?", a: 7, e: "Neutră.", g: {0: "0 e capătul foarte acid al scalei. Apa pură nu e nici acidă, nici bazică.", 14: "14 e capătul foarte bazic al scalei. Apa pură nu e nici acidă, nici bazică.", 1: "1 are sucul gastric, foarte acid. Apa pură nu e nici acidă, nici bazică."}}
+- {id: "u5h-1", at: final, sec: indicatori, t: mcq, q: "Turnesolul în soluție bazică e:", o: ["roșu", "albastru", "incolor", "galben"], a: 1, e: "Turnesolul e albastru în baze și roșu în acizi.", g: {0: "Roșu e în acizi. În baze își schimbă culoarea."}}
+- {id: "u5h-2", at: final, sec: indicatori, t: tf, q: "Fenolftaleina deosebește un acid de apa pură.", a: false, e: "E incoloră și în acid, și în apă, deci nu vezi nicio diferență.", g: "În ambele rămâne fără culoare, deci nu poți spune care e care. Turnesolul te-ar ajuta."}
 - {id: "u5h-3", at: final, sec: indicatori, t: match, q: "Asociază indicatorul cu culoarea în bază.", pairs: [["turnesol", "albastru"], ["fenolftaleină", "roz-violet"]], e: "Culori în mediul bazic."}
-- {id: "u5h-4", at: final, sec: ph, t: mcq, q: "Cea mai acidă soluție dintre:", o: ["lămâie", "apă pură", "săpun", "amoniac"], a: 0, e: "pH ≈ 2."}
-- {id: "u5h-5", at: final, sec: ph, t: tf, q: "Un pH mai mare înseamnă o soluție mai bazică.", a: true, e: "Peste 7."}
-- {id: "u5h-6", at: final, sec: ph, t: mcq, q: "Sucul gastric are pH:", o: ["1–2", "7", "9", "13"], a: 0, e: "Foarte acid."}
+- {id: "u5h-4", at: final, sec: ph, t: mcq, q: "Cea mai acidă soluție dintre:", o: ["lămâie", "apă pură", "săpun", "amoniac"], a: 0, e: "Sucul de lămâie are pH-ul în jur de 2, cel mai mic dintre ele.", g: {3: "Amoniacul are miros tare, dar e bazic. Acid înseamnă acru."}}
+- {id: "u5h-5", at: final, sec: ph, t: tf, q: "Un pH mai mare înseamnă o soluție mai bazică.", a: true, e: "Pe scală, spre 14 soluțiile sunt tot mai bazice, iar spre 0 tot mai acide."}
+- {id: "u5h-6", at: final, sec: ph, t: mcq, q: "Sucul gastric are pH:", o: ["1–2", "7", "9", "13"], a: 0, e: "Conține acid clorhidric, de aceea e foarte acid.", g: {1: "7 are apa pură. Sucul gastric digeră mâncarea, deci e puternic acid."}}
 - {id: "u5h-7", at: final, sec: ph, t: tf, q: "Scala pH de la test merge de la 0 la 14.", a: true, e: "Știința acceptă și valori în afara ei."}
-- {id: "u5h-8", at: final, sec: ph, t: mcq, q: "Săpunul are pH aproximativ:", o: ["2", "5", "7", "9–10"], a: 3, e: "Ușor bazic."}
+- {id: "u5h-8", at: final, sec: ph, t: mcq, q: "Săpunul are pH aproximativ:", o: ["2", "5", "7", "9–10"], a: 3, e: "Săpunul e ușor bazic, deci are pH-ul puțin peste 7.", g: {1: "5 ar fi acid. Săpunul e alunecos la atingere, ca bazele.", 2: "7 ar fi neutru. Săpunul e alunecos la atingere, ca bazele."}}

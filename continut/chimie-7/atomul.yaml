@@ -298,6 +298,7 @@ intrebari:
   at: particule
   sec: particule
   t: mcq
+  g: {0: "Electronii se mișcă în jurul nucleului, pe straturi, nu în el."}
   q: Ce particule se află în nucleu?
   o:
   - Protoni și electroni
@@ -310,6 +311,7 @@ intrebari:
   at: particule
   sec: particule
   t: mcq
+  g: {1: "Negativi sunt electronii, din jurul nucleului. În nucleu sunt protonii.", 2: "Neutru e atomul întreg. În nucleu, protonii nu sunt compensați de nimic."}
   q: Ce sarcină electrică are nucleul?
   o:
   - Pozitivă
@@ -321,6 +323,7 @@ intrebari:
   at: marime
   sec: marime
   t: tf
+  g: "Are aproape toată masa, dar e minuscul. Dacă atomul ar fi un stadion, nucleul ar fi cât un bob de mazăre."
   q: Nucleul ocupă aproape tot volumul atomului.
   a: false
   e: Nucleul e de circa 100 000 de ori mai mic decât atomul. Ocupă foarte puțin loc, dar are aproape toată masa.
@@ -328,6 +331,7 @@ intrebari:
   at: za
   sec: za
   t: num
+  g: {28: "Ai adunat. 19 numără protonii și neutronii la un loc, deci scazi protonii.", 19: "19 este numărul de masă: protoni și neutroni la un loc. Scade protonii.", 9: "9 este numărul de protoni, scris jos. Neutronii sunt restul până la 19."}
   q: Câți neutroni are atomul ¹⁹₉F?
   a: 10
   e: N = A − Z = 19 − 9 = 10.
@@ -335,6 +339,7 @@ intrebari:
   at: za
   sec: za
   t: num
+  g: {6: "Ai numărat un singur fel de particule. A adună protonii cu neutronii.", 18: "Ai adunat și electronii. În A intră doar particulele din nucleu.", 0: "Ai scăzut. A este suma protonilor și neutronilor."}
   q: Un atom are Z = 6 și 6 neutroni. Cât este A?
   a: 12
   e: A = protoni + neutroni = 6 + 6 = 12 (carbon-12).
@@ -349,6 +354,7 @@ intrebari:
   at: simbol
   sec: simbol
   t: mcq
+  g: {0: "Simbolul nu vine din numele românesc, ci din cel latin: natrium.", 3: "S este sulful. Simbolul sodiului vine din numele latin, natrium."}
   q: Care este simbolul sodiului?
   o:
   - So
@@ -361,6 +367,7 @@ intrebari:
   at: final
   sec: element
   t: mcq
+  g: {0: "Neutronii pot diferi la același element: așa apar izotopii.", 2: "Numărul de masă diferă între izotopii aceluiași element."}
   q: Ce determină din ce element face parte un atom?
   o:
   - Numărul de neutroni
@@ -373,6 +380,7 @@ intrebari:
   at: final
   sec: za
   t: num
+  g: {34: "Ai adunat. 23 numără protonii și neutronii la un loc, deci scazi protonii.", 23: "23 este numărul de masă: protoni și neutroni la un loc. Scade protonii.", 11: "11 este numărul de protoni, scris jos. Neutronii sunt restul până la 23."}
   q: Câți neutroni are atomul ²³₁₁Na?
   a: 12
   e: N = A − Z = 23 − 11 = 12.
@@ -380,6 +388,7 @@ intrebari:
   at: final
   sec: za
   t: num
+  g: {1: "Ai scăzut. A este suma protonilor și neutronilor.", 52: "Ai adunat și electronii. În A intră doar particulele din nucleu."}
   q: Un atom are 17 protoni și 18 neutroni. Care este numărul lui de masă A?
   a: 35
   e: A = protoni + neutroni = 17 + 18 = 35. Este un atom de clor (Z = 17).
@@ -387,6 +396,7 @@ intrebari:
   at: final
   sec: za
   t: num
+  g: {37: "Ai adunat. A numără protonii și neutronii la un loc, deci scazi.", 12: "12 este numărul electronilor, egal cu al protonilor. Neutronii sunt restul până la 25."}
   q: Un atom de magneziu are 12 electroni și A = 25. Câți neutroni are?
   a: 13
   e: Atomul e neutru, deci protoni = electroni = 12 = Z. N = 25 − 12 = 13.
@@ -401,6 +411,7 @@ intrebari:
   at: final
   sec: particule
   t: tf
+  g: "„Neutron” vine de la „neutru”. Sarcina −1 o are electronul."
   q: Neutronul are sarcina electrică −1.
   a: false
   e: Neutronul este neutru (sarcina 0). Electronul are sarcina −1.
@@ -425,6 +436,7 @@ intrebari:
   at: final
   sec: simbol
   t: mcq
+  g: {0: "CO înseamnă carbon și oxigen, adică o substanță. A doua literă a unui simbol e mică."}
   q: Care scriere este corectă pentru cobalt?
   o:
   - CO

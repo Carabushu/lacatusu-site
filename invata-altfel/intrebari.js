@@ -6438,7 +6438,10 @@ window.BANK = {
      "oxid de clor"
     ],
     "a": 0,
-    "e": "Hidracid: -hidric."
+    "e": "HCl nu are oxigen, deci e hidracid: numele se termină în „-hidric”.",
+    "g": {
+     "1": "Acidul cloric are și oxigen: HClO₃. Fără oxigen, terminația e „-hidric”."
+    }
    },
    {
     "id": "u5f-m2",
@@ -6447,7 +6450,8 @@ window.BANK = {
     "t": "tf",
     "q": "H₂SO₄ este un hidracid.",
     "a": false,
-    "e": "Corect: e oxiacid."
+    "e": "Are oxigen, deci e oxiacid. Hidracizii, ca HCl, nu au oxigen.",
+    "g": "Hidracizii nu au oxigen, ca HCl. Aici sunt patru atomi de oxigen."
    },
    {
     "id": "u5f-m3",
@@ -6456,7 +6460,12 @@ window.BANK = {
     "t": "num",
     "q": "Masa molară a HNO₃ (H = 1, N = 14, O = 16), în g/mol:",
     "a": 63,
-    "e": "1 + 14 + 48 = 63."
+    "e": "1 + 14 + 48 = 63.",
+    "g": {
+     "31": "Ai socotit un singur oxigen. Indicele 3 arată că sunt trei.",
+     "59": "Ai înmulțit azotul cu 3. Indicele 3 e al oxigenului.",
+     "93": "Ai înmulțit toată suma cu 3. Indicele 3 e doar al oxigenului."
+    }
    },
    {
     "id": "u5f-m4",
@@ -6471,7 +6480,11 @@ window.BANK = {
      "se amestecă uscat"
     ],
     "a": 0,
-    "e": "Acidul se toarnă încet în apă."
+    "e": "Acidul se toarnă încet în apă.",
+    "g": {
+     "1": "Apa turnată în acid fierbe pe loc și împroașcă. Se face invers.",
+     "2": "Contează mult: la turnare greșită, soluția poate împroșca."
+    }
    },
    {
     "id": "u5f-1",
@@ -6486,7 +6499,10 @@ window.BANK = {
      "MₙAₘ"
     ],
     "a": 0,
-    "e": "Hidrogen + radical acid."
+    "e": "Un acid are hidrogen (H) și un radical acid (A).",
+    "g": {
+     "1": "M(OH)ₙ e formula bazelor. Acizii încep cu hidrogen."
+    }
    },
    {
     "id": "u5f-2",
@@ -6501,7 +6517,11 @@ window.BANK = {
      "oxid de fosfor"
     ],
     "a": 0,
-    "e": "Oxiacid cu -ic."
+    "e": "Radicalul PO₄ conține fosfor și oxigen: acid fosforic, un oxiacid.",
+    "g": {
+     "2": "„-hidric” e pentru acizii fără oxigen. Aici sunt patru atomi de oxigen.",
+     "1": "„-os” e pentru acidul cu mai puțin oxigen."
+    }
    },
    {
     "id": "u5f-3",
@@ -6536,7 +6556,7 @@ window.BANK = {
     "t": "tf",
     "q": "H₂S nu conține oxigen.",
     "a": true,
-    "e": "E hidracid."
+    "e": "Are doar hidrogen și sulf. Acizii fără oxigen sunt hidracizi."
    },
    {
     "id": "u5f-5",
@@ -6545,7 +6565,12 @@ window.BANK = {
     "t": "num",
     "q": "Masa molară a H₂SO₄ (S = 32), în g/mol:",
     "a": 98,
-    "e": "2 + 32 + 64 = 98."
+    "e": "2 + 32 + 64 = 98.",
+    "g": {
+     "49": "Ai socotit câte un atom din fiecare. Ține cont de indicii 2 și 4.",
+     "97": "Ai socotit un singur hidrogen. Indicele lui este 2.",
+     "50": "Ai socotit un singur oxigen. Indicele lui este 4."
+    }
    },
    {
     "id": "u5f-6",
@@ -6560,7 +6585,11 @@ window.BANK = {
      "2 : 16 : 16"
     ],
     "a": 0,
-    "e": "2 : 32 : 64 = 1 : 16 : 32."
+    "e": "2 : 32 : 64 = 1 : 16 : 32.",
+    "g": {
+     "1": "2 : 1 : 4 e raportul atomic. Cel de masă înmulțește cu masele atomice.",
+     "2": "Ai socotit un singur hidrogen. Sunt doi: 2 : 32 : 64."
+    }
    },
    {
     "id": "u5f-7",
@@ -6584,7 +6613,10 @@ window.BANK = {
      "baterii"
     ],
     "a": 0,
-    "e": "H₃PO₄ în băuturi acidulate."
+    "e": "H₃PO₄ dă gustul acrișor al unor băuturi acidulate, precum cola.",
+    "g": {
+     "1": "În oțet e acidul acetic."
+    }
    }
   ],
   "unit": "chimie-7-u5"
@@ -6607,7 +6639,7 @@ window.BANK = {
      "solid"
     ],
     "a": 0,
-    "e": "Omogen."
+    "e": "Gazele din aer sunt amestecate uniform, deci nu le poți deosebi."
    },
    {
     "id": "u2z-m2",
@@ -6616,7 +6648,8 @@ window.BANK = {
     "t": "tf",
     "q": "La evaporarea apei dintr-o soluție, masa de dizolvat scade.",
     "a": false,
-    "e": "Corect: masa de dizolvat rămâne aceeași; scade masa soluției."
+    "e": "Corect: masa de dizolvat rămâne aceeași; scade masa soluției.",
+    "g": "Se evaporă doar apa. Sarea rămâne în vas."
    },
    {
     "id": "u2z-m3",
@@ -6625,7 +6658,10 @@ window.BANK = {
     "t": "num",
     "q": "100 g de soluție 20% se amestecă cu 100 g de soluție 40%. Concentrația finală (%)?",
     "a": 30,
-    "e": "md = 60 g; ms = 200 g; 30%."
+    "e": "md = 60 g; ms = 200 g; 30%.",
+    "g": {
+     "60": "Concentrațiile nu se adună: amestecul nu poate fi mai concentrat decât soluția cea mai tare."
+    }
    },
    {
     "id": "u2z-m4",
@@ -6640,7 +6676,11 @@ window.BANK = {
      "devine pură"
     ],
     "a": 1,
-    "e": "Aceeași md, ms mai mică."
+    "e": "Dizolvatul rămâne același, dar masa soluției scade, deci concentrația crește.",
+    "g": {
+     "0": "Diluezi când adaugi apă. Aici apa pleacă, iar sarea rămâne.",
+     "2": "Sarea e aceeași, dar în mai puțină soluție."
+    }
    },
    {
     "id": "u2z-1",
@@ -6655,7 +6695,10 @@ window.BANK = {
      "aerul"
     ],
     "a": 0,
-    "e": "Humusul."
+    "e": "Humusul, din plante și animale descompuse, hrănește plantele și face solul fertil.",
+    "g": {
+     "2": "Apa e necesară, dar partea cea mai valoroasă e cea care hrănește plantele."
+    }
    },
    {
     "id": "u2z-2",
@@ -6664,7 +6707,7 @@ window.BANK = {
     "t": "tf",
     "q": "Apa distilată nu conduce curentul electric.",
     "a": true,
-    "e": "Corect."
+    "e": "Nu are săruri dizolvate, deci aproape nu are ioni care să poarte curentul."
    },
    {
     "id": "u2z-3",
@@ -6699,7 +6742,15 @@ window.BANK = {
     "t": "num",
     "q": "30 g de sare în 270 g de apă: concentrația (%)?",
     "a": 10,
-    "e": "ms = 300 g; 30 / 300 · 100 = 10%."
+    "e": "ms = 300 g; 30 / 300 · 100 = 10%.",
+    "g": {
+     "11.111111": "Ai împărțit la masa apei. Se împarte la masa soluției: sare și apă la un loc.",
+     "11.1": "Ai împărțit la masa apei. Se împarte la masa soluției: sare și apă la un loc.",
+     "11.11": "Ai împărțit la masa apei. Se împarte la masa soluției: sare și apă la un loc.",
+     "11": "Ai împărțit la masa apei. Se împarte la masa soluției: sare și apă la un loc.",
+     "30": "30 g este masa sării. Concentrația arată câte grame ar fi în 100 g de soluție.",
+     "90": "90% este apa. Se cere sarea."
+    }
    },
    {
     "id": "u2z-5",
@@ -6714,7 +6765,7 @@ window.BANK = {
      "doar timp"
     ],
     "a": 1,
-    "e": "Cei trei factori din manual."
+    "e": "Bucățile mici, solventul cald și amestecarea grăbesc dizolvarea."
    },
    {
     "id": "u2z-6",
@@ -6723,7 +6774,12 @@ window.BANK = {
     "t": "num",
     "q": "200 g de soluție 10%: md (g)?",
     "a": 20,
-    "e": "10 · 200 / 100 = 20 g."
+    "e": "10 · 200 / 100 = 20 g.",
+    "g": {
+     "2000": "Ai uitat să împarți la 100. 10% înseamnă 10 g la fiecare 100 g de soluție.",
+     "10": "10 g sunt în 100 g de soluție. Aici ai 200 g.",
+     "180": "180 g este apa. Se cere substanța dizolvată."
+    }
    },
    {
     "id": "u2z-7",
@@ -6738,7 +6794,11 @@ window.BANK = {
      "8"
     ],
     "a": 1,
-    "e": "md = 20 g; ms = 400 g; 5%."
+    "e": "md = 20 g; ms = 400 g; 5%.",
+    "g": {
+     "0": "Sarea e aceeași, dar soluția s-a micșorat, deci concentrația crește.",
+     "3": "Ai dublat. Din 500 g pleacă doar 100 g."
+    }
    },
    {
     "id": "u2z-8",
@@ -6770,7 +6830,11 @@ window.BANK = {
      "dioxidul de carbon"
     ],
     "a": 1,
-    "e": "Azotul, aprox. 78%."
+    "e": "Azotul, aprox. 78%.",
+    "g": {
+     "0": "Oxigenul e cel de care avem nevoie, dar e doar cam o cincime din aer.",
+     "3": "Dioxidul de carbon e sub 1% din aer."
+    }
    },
    {
     "id": "u2a-m2",
@@ -6779,7 +6843,8 @@ window.BANK = {
     "t": "tf",
     "q": "Oxigenul arde în aer.",
     "a": false,
-    "e": "Corect: oxigenul nu arde, dar întreține arderea."
+    "e": "Corect: oxigenul nu arde, dar întreține arderea.",
+    "g": "Lemnul arde, oxigenul doar îl ajută. Dacă ar arde el, o scânteie ar aprinde tot aerul."
    },
    {
     "id": "u2a-m3",
@@ -6788,7 +6853,13 @@ window.BANK = {
     "t": "num",
     "q": "Câți litri de oxigen sunt aprox. în 100 L de aer (21%)?",
     "a": 21,
-    "e": "21% din 100 L."
+    "e": "21% din 100 L.",
+    "g": {
+     "79": "79 L sunt celelalte gaze, mai ales azotul. Se cere oxigenul.",
+     "4.761905": "Ai împărțit 100 la procent. Procentul arată câți litri sunt din fiecare 100.",
+     "4.8": "Ai împărțit 100 la procent. Procentul arată câți litri sunt din fiecare 100.",
+     "4.76": "Ai împărțit 100 la procent. Procentul arată câți litri sunt din fiecare 100."
+    }
    },
    {
     "id": "u2a-m4",
@@ -6803,7 +6874,10 @@ window.BANK = {
      "ciment"
     ],
     "a": 1,
-    "e": "Vulcanii emit cenușă și gaze."
+    "e": "Vulcanii emit cenușă și gaze.",
+    "g": {
+     "0": "Eșapamentul vine de la mașini, deci e o sursă artificială."
+    }
    },
    {
     "id": "u2a-m5",
@@ -6877,7 +6951,10 @@ window.BANK = {
      "nu mai e lumină"
     ],
     "a": 0,
-    "e": "Arderea consumă oxigenul."
+    "e": "Arderea consumă oxigenul.",
+    "g": {
+     "1": "Azotul nu ia parte la ardere. Se consumă gazul care o întreține."
+    }
    },
    {
     "id": "u2a-5",
@@ -6895,7 +6972,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți litri de oxigen sunt aprox. în 500 L de aer (21%)?",
     "a": 105,
-    "e": "500 · 21 / 100 = 105 L."
+    "e": "500 · 21 / 100 = 105 L.",
+    "g": {
+     "21": "21 L sunt în 100 L. Aici ai 500 L.",
+     "10500": "Ai uitat să împarți la 100. 21% înseamnă 21 din fiecare 100.",
+     "395": "395 L sunt celelalte gaze. Se cere oxigenul."
+    }
    },
    {
     "id": "u2a-7",
@@ -6919,7 +7001,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gazele de eșapament sunt o sursă naturală de poluare.",
     "a": false,
-    "e": "Corect: sunt sursă artificială (transporturi)."
+    "e": "Corect: sunt sursă artificială (transporturi).",
+    "g": "Natural înseamnă fără om, ca un vulcan. Mașinile sunt făcute de oameni."
    }
   ],
   "unit": "chimie-7-u2"
@@ -6942,7 +7025,10 @@ window.BANK = {
      "0 °C"
     ],
     "a": 1,
-    "e": "Substanța pură are temperatură de fierbere bine determinată."
+    "e": "Substanța pură are temperatură de fierbere bine determinată.",
+    "g": {
+     "0": "Sub 100 °C fierbe apa pe munte, unde presiunea e mai mică."
+    }
    },
    {
     "id": "u1e-m2",
@@ -6966,7 +7052,10 @@ window.BANK = {
      "organic"
     ],
     "a": 1,
-    "e": "Aceeași compoziție în toată masa."
+    "e": "Aceeași compoziție în toată masa.",
+    "g": {
+     "0": "Eterogen ar fi dacă i-ai vedea părțile. Oțetul arată la fel peste tot."
+    }
    },
    {
     "id": "u1e-m4",
@@ -6975,7 +7064,8 @@ window.BANK = {
     "t": "tf",
     "q": "Laptele este un amestec omogen.",
     "a": false,
-    "e": "Corect: este un amestec eterogen."
+    "e": "Laptele are picături mici de grăsime, care se ridică la suprafață ca smântână.",
+    "g": "Pare la fel peste tot, dar grăsimea se ridică la suprafață ca smântână."
    },
    {
     "id": "u1e-m5",
@@ -6984,7 +7074,12 @@ window.BANK = {
     "t": "num",
     "q": "O probă de 50 g conține 5 g impurități. Puritatea (%):",
     "a": 90,
-    "e": "45 / 50 · 100 = 90%."
+    "e": "45 / 50 · 100 = 90%.",
+    "g": {
+     "10": "10% sunt impuritățile. Se cere partea pură.",
+     "45": "45 g este substanța pură din 50 g. Procentul arată câte ar fi în 100 g.",
+     "95": "Ai scăzut 5 din 100. Cele 5 g sunt din 50 g, nu din 100 g."
+    }
    },
    {
     "id": "u1e-1",
@@ -6999,7 +7094,10 @@ window.BANK = {
      "sirop"
     ],
     "a": 1,
-    "e": "Apa distilată e pură; celelalte sunt amestecuri."
+    "e": "Apa distilată e pură; celelalte sunt amestecuri.",
+    "g": {
+     "0": "Apa potabilă conține săruri minerale: le vezi trecute pe etichetă."
+    }
    },
    {
     "id": "u1e-2",
@@ -7049,7 +7147,10 @@ window.BANK = {
      "gazos"
     ],
     "a": 1,
-    "e": "Definiția amestecului eterogen."
+    "e": "Eterogen înseamnă că nu e la fel peste tot: poți deosebi componentele.",
+    "g": {
+     "0": "Omogen înseamnă la fel peste tot. Aici particulele sunt repartizate neuniform."
+    }
    },
    {
     "id": "u1e-5",
@@ -7058,7 +7159,16 @@ window.BANK = {
     "t": "num",
     "q": "Din 80 g de probă, 72 g sunt substanță pură. Puritatea (%):",
     "a": 90,
-    "e": "72 / 80 · 100 = 90%."
+    "e": "72 / 80 · 100 = 90%.",
+    "g": {
+     "10": "10% sunt impuritățile. Se cere partea pură.",
+     "111.111111": "Ai împărțit invers. Puritatea nu poate trece de 100%.",
+     "111": "Ai împărțit invers. Puritatea nu poate trece de 100%.",
+     "111.1": "Ai împărțit invers. Puritatea nu poate trece de 100%.",
+     "111.11": "Ai împărțit invers. Puritatea nu poate trece de 100%.",
+     "72": "72 g sunt din 80 g. Procentul arată câte ar fi în 100 g.",
+     "0.9": "Raportul e bun. Mai înmulțește cu 100 pentru procente."
+    }
    },
    {
     "id": "u1e-6",
@@ -7067,7 +7177,12 @@ window.BANK = {
     "t": "num",
     "q": "Un minereu de 400 kg are 50 kg impurități. Masa de substanță pură (kg):",
     "a": 350,
-    "e": "400 − 50 = 350 kg."
+    "e": "400 − 50 = 350 kg.",
+    "g": {
+     "450": "Ai adunat. Impuritățile fac parte din cele 400 kg, deci se scad.",
+     "87.5": "87,5% este puritatea. Întrebarea cere masa, în kilograme.",
+     "50": "50 kg sunt impuritățile. Se cere restul."
+    }
    },
    {
     "id": "u1e-7",
@@ -7082,7 +7197,10 @@ window.BANK = {
      "10%"
     ],
     "a": 2,
-    "e": "Impuritățile îi scad conductibilitatea."
+    "e": "Impuritățile îi scad conductibilitatea.",
+    "g": {
+     "1": "80% pare mult, dar și puține impurități fac firul să conducă mai prost."
+    }
    },
    {
     "id": "u1e-8",
@@ -7114,7 +7232,10 @@ window.BANK = {
      "viață"
     ],
     "a": 1,
-    "e": "Învelișul de apă al planetei."
+    "e": "Învelișul de apă al planetei.",
+    "g": {
+     "0": "Învelișul de aer este atmosfera. „Hidro” înseamnă apă."
+    }
    },
    {
     "id": "u2c-m2",
@@ -7132,7 +7253,8 @@ window.BANK = {
     "t": "tf",
     "q": "Apa distilată conduce curentul electric.",
     "a": false,
-    "e": "Corect: apa distilată nu conduce curentul."
+    "e": "Corect: apa distilată nu conduce curentul.",
+    "g": "Apa de la robinet conduce, pentru că are săruri. Cea distilată nu le are."
    },
    {
     "id": "u2c-m4",
@@ -7156,7 +7278,11 @@ window.BANK = {
     "t": "num",
     "q": "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?",
     "a": 7,
-    "e": "100 · 7 / 100 = 7 kg."
+    "e": "100 · 7 / 100 = 7 kg.",
+    "g": {
+     "700": "Ai uitat să împarți la 100. Sângele nu poate cântări mai mult decât omul.",
+     "93": "93 kg este restul corpului. Se cere doar sângele."
+    }
    },
    {
     "id": "u2c-1",
@@ -7171,7 +7297,10 @@ window.BANK = {
      "100%"
     ],
     "a": 2,
-    "e": "Cam 70%."
+    "e": "Cea mai mare parte a apei dulci, cam 70%, e înghețată în ghețari.",
+    "g": {
+     "1": "Cam 29–30% e apa subterană. În ghețari e mult mai multă."
+    }
    },
    {
     "id": "u2c-2",
@@ -7195,7 +7324,10 @@ window.BANK = {
      "azotul"
     ],
     "a": 1,
-    "e": "Ambele surse."
+    "e": "Oxigenul intră în apă din aer, iar plantele acvatice îl produc prin fotosinteză.",
+    "g": {
+     "0": "E una dintre surse. Și aerul de la suprafață se dizolvă în apă."
+    }
    },
    {
     "id": "u2c-4",
@@ -7210,7 +7342,7 @@ window.BANK = {
      "10 g/cm³"
     ],
     "a": 1,
-    "e": "ρ = 1 g/cm³."
+    "e": "La 4 °C, 1 cm³ de apă distilată cântărește 1 g."
    },
    {
     "id": "u2c-5",
@@ -7247,7 +7379,11 @@ window.BANK = {
      "99%"
     ],
     "a": 2,
-    "e": "Aprox. 70%."
+    "e": "Apa e mai mult de jumătate din corp, aproximativ 70%.",
+    "g": {
+     "1": "E mai mult de jumătate din corp.",
+     "3": "99% au doar unele meduze, aproape. Noi avem și oase, și mușchi."
+    }
    },
    {
     "id": "u2c-7",
@@ -7256,7 +7392,11 @@ window.BANK = {
     "t": "num",
     "q": "Un adult de 100 kg: sângele e 7% din masă. Masa sângelui (kg)?",
     "a": 7,
-    "e": "100 · 7 / 100 = 7 kg."
+    "e": "100 · 7 / 100 = 7 kg.",
+    "g": {
+     "700": "Ai uitat să împarți la 100. Sângele nu poate cântări mai mult decât omul.",
+     "93": "93 kg este restul corpului. Se cere doar sângele."
+    }
    },
    {
     "id": "u2c-8",
@@ -7280,6 +7420,9 @@ window.BANK = {
     "at": "particule",
     "sec": "particule",
     "t": "mcq",
+    "g": {
+     "0": "Electronii se mișcă în jurul nucleului, pe straturi, nu în el."
+    },
     "q": "Ce particule se află în nucleu?",
     "o": [
      "Protoni și electroni",
@@ -7295,6 +7438,10 @@ window.BANK = {
     "at": "particule",
     "sec": "particule",
     "t": "mcq",
+    "g": {
+     "1": "Negativi sunt electronii, din jurul nucleului. În nucleu sunt protonii.",
+     "2": "Neutru e atomul întreg. În nucleu, protonii nu sunt compensați de nimic."
+    },
     "q": "Ce sarcină electrică are nucleul?",
     "o": [
      "Pozitivă",
@@ -7309,6 +7456,7 @@ window.BANK = {
     "at": "marime",
     "sec": "marime",
     "t": "tf",
+    "g": "Are aproape toată masa, dar e minuscul. Dacă atomul ar fi un stadion, nucleul ar fi cât un bob de mazăre.",
     "q": "Nucleul ocupă aproape tot volumul atomului.",
     "a": false,
     "e": "Nucleul e de circa 100 000 de ori mai mic decât atomul. Ocupă foarte puțin loc, dar are aproape toată masa."
@@ -7318,6 +7466,11 @@ window.BANK = {
     "at": "za",
     "sec": "za",
     "t": "num",
+    "g": {
+     "28": "Ai adunat. 19 numără protonii și neutronii la un loc, deci scazi protonii.",
+     "19": "19 este numărul de masă: protoni și neutroni la un loc. Scade protonii.",
+     "9": "9 este numărul de protoni, scris jos. Neutronii sunt restul până la 19."
+    },
     "q": "Câți neutroni are atomul ¹⁹₉F?",
     "a": 10,
     "e": "N = A − Z = 19 − 9 = 10."
@@ -7327,6 +7480,11 @@ window.BANK = {
     "at": "za",
     "sec": "za",
     "t": "num",
+    "g": {
+     "6": "Ai numărat un singur fel de particule. A adună protonii cu neutronii.",
+     "18": "Ai adunat și electronii. În A intră doar particulele din nucleu.",
+     "0": "Ai scăzut. A este suma protonilor și neutronilor."
+    },
     "q": "Un atom are Z = 6 și 6 neutroni. Cât este A?",
     "a": 12,
     "e": "A = protoni + neutroni = 6 + 6 = 12 (carbon-12)."
@@ -7345,6 +7503,10 @@ window.BANK = {
     "at": "simbol",
     "sec": "simbol",
     "t": "mcq",
+    "g": {
+     "0": "Simbolul nu vine din numele românesc, ci din cel latin: natrium.",
+     "3": "S este sulful. Simbolul sodiului vine din numele latin, natrium."
+    },
     "q": "Care este simbolul sodiului?",
     "o": [
      "So",
@@ -7360,6 +7522,10 @@ window.BANK = {
     "at": "final",
     "sec": "element",
     "t": "mcq",
+    "g": {
+     "0": "Neutronii pot diferi la același element: așa apar izotopii.",
+     "2": "Numărul de masă diferă între izotopii aceluiași element."
+    },
     "q": "Ce determină din ce element face parte un atom?",
     "o": [
      "Numărul de neutroni",
@@ -7375,6 +7541,11 @@ window.BANK = {
     "at": "final",
     "sec": "za",
     "t": "num",
+    "g": {
+     "34": "Ai adunat. 23 numără protonii și neutronii la un loc, deci scazi protonii.",
+     "23": "23 este numărul de masă: protoni și neutroni la un loc. Scade protonii.",
+     "11": "11 este numărul de protoni, scris jos. Neutronii sunt restul până la 23."
+    },
     "q": "Câți neutroni are atomul ²³₁₁Na?",
     "a": 12,
     "e": "N = A − Z = 23 − 11 = 12."
@@ -7384,6 +7555,10 @@ window.BANK = {
     "at": "final",
     "sec": "za",
     "t": "num",
+    "g": {
+     "1": "Ai scăzut. A este suma protonilor și neutronilor.",
+     "52": "Ai adunat și electronii. În A intră doar particulele din nucleu."
+    },
     "q": "Un atom are 17 protoni și 18 neutroni. Care este numărul lui de masă A?",
     "a": 35,
     "e": "A = protoni + neutroni = 17 + 18 = 35. Este un atom de clor (Z = 17)."
@@ -7393,6 +7568,10 @@ window.BANK = {
     "at": "final",
     "sec": "za",
     "t": "num",
+    "g": {
+     "37": "Ai adunat. A numără protonii și neutronii la un loc, deci scazi.",
+     "12": "12 este numărul electronilor, egal cu al protonilor. Neutronii sunt restul până la 25."
+    },
     "q": "Un atom de magneziu are 12 electroni și A = 25. Câți neutroni are?",
     "a": 13,
     "e": "Atomul e neutru, deci protoni = electroni = 12 = Z. N = 25 − 12 = 13."
@@ -7411,6 +7590,7 @@ window.BANK = {
     "at": "final",
     "sec": "particule",
     "t": "tf",
+    "g": "„Neutron” vine de la „neutru”. Sarcina −1 o are electronul.",
     "q": "Neutronul are sarcina electrică −1.",
     "a": false,
     "e": "Neutronul este neutru (sarcina 0). Electronul are sarcina −1."
@@ -7450,6 +7630,9 @@ window.BANK = {
     "at": "final",
     "sec": "simbol",
     "t": "mcq",
+    "g": {
+     "0": "CO înseamnă carbon și oxigen, adică o substanță. A doua literă a unui simbol e mică."
+    },
     "q": "Care scriere este corectă pentru cobalt?",
     "o": [
      "CO",
@@ -7481,7 +7664,11 @@ window.BANK = {
      "Al₃OH"
     ],
     "a": 2,
-    "e": "Al (III) → trei grupe OH."
+    "e": "Aluminiul are valența III, iar grupa OH are valența I, deci trebuie trei grupe OH.",
+    "g": {
+     "1": "Aluminiul are valența III, deci îi trebuie încă o grupă OH.",
+     "3": "Ai pus 3 la aluminiu. Valența metalului arată câte grupe OH are."
+    }
    },
    {
     "id": "u5e-m2",
@@ -7490,7 +7677,12 @@ window.BANK = {
     "t": "num",
     "q": "Masa molară a NaOH (Na = 23, O = 16, H = 1), în g/mol:",
     "a": 40,
-    "e": "23 + 16 + 1 = 40."
+    "e": "23 + 16 + 1 = 40.",
+    "g": {
+     "39": "Ai uitat hidrogenul. NaOH are și un atom de H.",
+     "24": "Ai uitat oxigenul. NaOH are și un atom de O.",
+     "17": "17 este doar grupa OH. Mai adaugă sodiul."
+    }
    },
    {
     "id": "u5e-m3",
@@ -7499,7 +7691,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cu(OH)₂ este solubil în apă.",
     "a": false,
-    "e": "Corect: e insolubil."
+    "e": "E insolubil: în experiment se depune ca precipitat albastru.",
+    "g": "În experiment apare ca un precipitat albastru, care se depune."
    },
    {
     "id": "u5e-m4",
@@ -7514,7 +7707,10 @@ window.BANK = {
      "CaO"
     ],
     "a": 1,
-    "e": "Hidroxid de sodiu."
+    "e": "„Soda caustică” este numele obișnuit al hidroxidului de sodiu.",
+    "g": {
+     "3": "CaO e varul nestins. Soda caustică e o bază, deci are grupa OH."
+    }
    },
    {
     "id": "u5e-1",
@@ -7529,7 +7725,10 @@ window.BANK = {
      "MₙAₘ"
     ],
     "a": 0,
-    "e": "Metal + grupe OH."
+    "e": "O bază are un metal (M) și una sau mai multe grupe OH, câte arată valența n.",
+    "g": {
+     "1": "HₙA e formula acizilor. Bazele au metal și grupe OH."
+    }
    },
    {
     "id": "u5e-2",
@@ -7544,7 +7743,11 @@ window.BANK = {
      "hidrură de fier"
     ],
     "a": 1,
-    "e": "Valența fierului e III."
+    "e": "Sunt trei grupe OH, fiecare cu valența I, deci fierul are valența III.",
+    "g": {
+     "0": "Numără grupele OH: sunt trei, cât valența fierului.",
+     "2": "Oxizii nu au hidrogen. Grupa OH arată un hidroxid."
+    }
    },
    {
     "id": "u5e-3",
@@ -7553,7 +7756,7 @@ window.BANK = {
     "t": "tf",
     "q": "Numărul grupelor OH dintr-o bază e egal cu valența metalului.",
     "a": true,
-    "e": "Regula în cruce."
+    "e": "Grupa OH are valența I, deci un metal cu valența n leagă n grupe OH."
    },
    {
     "id": "u5e-4",
@@ -7562,7 +7765,13 @@ window.BANK = {
     "t": "num",
     "q": "Masa molară a Ca(OH)₂ (Ca = 40), în g/mol:",
     "a": 74,
-    "e": "40 + 2 · 17 = 74."
+    "e": "40 + 2 · 17 = 74.",
+    "g": {
+     "57": "Ai socotit o singură grupă OH. Indicele 2 din afara parantezei le dublează.",
+     "58": "Ai dublat doar hidrogenul. Indicele din afara parantezei e și pentru oxigen.",
+     "73": "Ai dublat doar oxigenul. Indicele din afara parantezei e și pentru hidrogen.",
+     "114": "Ai dublat și calciul. Indicele 2 e doar pentru grupa din paranteză."
+    }
    },
    {
     "id": "u5e-5",
@@ -7612,7 +7821,10 @@ window.BANK = {
      "Al(OH)₃"
     ],
     "a": 2,
-    "e": "Hidroxizii alcalini."
+    "e": "Hidroxizii metalelor alcaline, precum KOH și NaOH, se dizolvă foarte bine în apă.",
+    "g": {
+     "1": "Cu(OH)₂ se depune ca un precipitat albastru."
+    }
    },
    {
     "id": "u5e-8",
@@ -7644,7 +7856,11 @@ window.BANK = {
      "14 : 3"
     ],
     "a": 1,
-    "e": "3 atomi de H la 1 atom de N. 3 : 14 este raportul de masă."
+    "e": "3 atomi de H la 1 atom de N. 3 : 14 este raportul de masă.",
+    "g": {
+     "0": "E pe dos: raportul se citește în ordinea H : N, iar H are indicele 3.",
+     "2": "3 : 14 e raportul de masă. Cel atomic numără doar atomii."
+    }
    },
    {
     "id": "cf-m2",
@@ -7659,7 +7875,11 @@ window.BANK = {
      "4 : 1"
     ],
     "a": 1,
-    "e": "12 : 4 = 3 : 1."
+    "e": "12 : 4 = 3 : 1.",
+    "g": {
+     "0": "1 : 4 e raportul atomic. Cel de masă ține cont că un carbon cântărește 12.",
+     "2": "Ai socotit un singur hidrogen. Sunt patru, deci 12 : 4."
+    }
    },
    {
     "id": "cf-m3",
@@ -7668,7 +7888,15 @@ window.BANK = {
     "t": "num",
     "q": "Ce procent de masă de oxigen are oxidul de magneziu, MgO (Mg = 24)?",
     "a": 40,
-    "e": "M = 40; 16 / 40 · 100 = 40% O (și 60% Mg)."
+    "e": "M = 40; 16 / 40 · 100 = 40% O (și 60% Mg).",
+    "g": {
+     "60": "60% este magneziul. Se cere oxigenul.",
+     "16": "16 g este doar masa oxigenului dintr-un mol. Procentul arată câte grame ar fi în 100 g de oxid.",
+     "66.666667": "Ai împărțit la masa magneziului. Procentul se raportează la toată substanța.",
+     "66.7": "Ai împărțit la masa magneziului. Procentul se raportează la toată substanța.",
+     "66.67": "Ai împărțit la masa magneziului. Procentul se raportează la toată substanța.",
+     "50": "Atomii sunt jumătate-jumătate, dar au mase diferite: 24 și 16."
+    }
    },
    {
     "id": "cf-m4",
@@ -7677,7 +7905,12 @@ window.BANK = {
     "t": "num",
     "q": "Câte grame de calciu sunt în 300 g de carbonat de calciu, CaCO₃?",
     "a": 120,
-    "e": "M = 40 + 12 + 48 = 100 g/mol; în 100 g sunt 40 g Ca; în 300 g: 120 g."
+    "e": "M = 40 + 12 + 48 = 100 g/mol; în 100 g sunt 40 g Ca; în 300 g: 120 g.",
+    "g": {
+     "40": "40 g sunt în 100 g. Aici ai 300 g.",
+     "100": "Ai împărțit 300 la 3, câte elemente sunt. Contează masele lor, nu numărul.",
+     "7.5": "Ai împărțit la masa calciului. Află întâi cât calciu e în 100 g."
+    }
    },
    {
     "id": "cf-m5",
@@ -7701,7 +7934,11 @@ window.BANK = {
      "2 : 16"
     ],
     "a": 1,
-    "e": "2 · 1 : 16 = 2 : 16 = 1 : 8."
+    "e": "2 · 1 : 16 = 2 : 16 = 1 : 8.",
+    "g": {
+     "0": "2 : 1 e raportul atomic. Cel de masă ține cont că oxigenul cântărește 16.",
+     "2": "Ai socotit un singur hidrogen. Sunt doi: 2 : 16, apoi simplifici."
+    }
    },
    {
     "id": "cf-2",
@@ -7710,7 +7947,15 @@ window.BANK = {
     "t": "num",
     "q": "Ce procent de masă de sulf are trioxidul de sulf, SO₃?",
     "a": 40,
-    "e": "M = 32 + 48 = 80; 32 / 80 · 100 = 40% S."
+    "e": "M = 32 + 48 = 80; 32 / 80 · 100 = 40% S.",
+    "g": {
+     "60": "60% este oxigenul. Se cere sulful.",
+     "25": "Un atom din patru e sulf, dar atomii au mase diferite. Compară masele.",
+     "32": "32 g de sulf sunt în 80 g de SO₃. Procentul arată câte ar fi în 100 g.",
+     "66.666667": "Ai împărțit la masa oxigenului. Procentul se raportează la toată substanța.",
+     "66.7": "Ai împărțit la masa oxigenului. Procentul se raportează la toată substanța.",
+     "66.67": "Ai împărțit la masa oxigenului. Procentul se raportează la toată substanța."
+    }
    },
    {
     "id": "cf-3",
@@ -7719,7 +7964,13 @@ window.BANK = {
     "t": "num",
     "q": "Câte grame de aluminiu sunt în 75 g de sulfură de aluminiu, Al₂S₃ (M = 150 g/mol)?",
     "a": 27,
-    "e": "În 150 g sunt 54 g Al; în 75 g (jumătate): 27 g."
+    "e": "În 150 g sunt 54 g Al; în 75 g (jumătate): 27 g.",
+    "g": {
+     "13.5": "Ai socotit un singur atom de aluminiu. Indicele 2 arată că sunt doi.",
+     "54": "54 g sunt în 150 g. Aici ai doar 75 g.",
+     "48": "48 g este sulful. Se cere aluminiul.",
+     "108": "Ai dublat. 75 g e jumătate din masa molară, deci și aluminiul e jumătate."
+    }
    },
    {
     "id": "cf-4",
@@ -7728,7 +7979,12 @@ window.BANK = {
     "t": "num",
     "q": "Ce masă de oxid de cupru (II), CuO (Cu = 64), conține 128 g de cupru? (în grame)",
     "a": 160,
-    "e": "M = 80; 80 g CuO … 64 g Cu; x … 128 g → x = 160 g."
+    "e": "M = 80; 80 g CuO … 64 g Cu; x … 128 g → x = 160 g.",
+    "g": {
+     "102.4": "Ai răsturnat raportul. Oxidul conține și oxigen, deci cântărește mai mult decât cuprul.",
+     "144": "Ai adunat 16, cât un singur mol de oxigen. În 128 g de cupru sunt 2 moli.",
+     "128": "128 g este doar cuprul. Mai adaugă oxigenul legat de el."
+    }
    },
    {
     "id": "cf-5",
@@ -7743,7 +7999,11 @@ window.BANK = {
      "FeO₂"
     ],
     "a": 1,
-    "e": "Fe: 70/56 = 1,25; O: 30/16 = 1,875. Raport 1 : 1,5 = 2 : 3 → Fe₂O₃."
+    "e": "Fe: 70/56 = 1,25; O: 30/16 = 1,875. Raport 1 : 1,5 = 2 : 3 → Fe₂O₃.",
+    "g": {
+     "0": "În FeO ar fi cam 78% fier. Împarte procentele la masele atomice și compară.",
+     "2": "În Fe₃O₄ ar fi cam 72% fier. Împarte procentele la masele atomice și compară."
+    }
    },
    {
     "id": "cf-6",
@@ -7752,7 +8012,8 @@ window.BANK = {
     "t": "tf",
     "q": "Raportul atomic și raportul de masă sunt întotdeauna egale.",
     "a": false,
-    "e": "Raportul atomic numără atomii; cel de masă ține cont și de masele atomice (H₂O: 2 : 1 față de 1 : 8)."
+    "e": "Raportul atomic numără atomii; cel de masă ține cont și de masele atomice (H₂O: 2 : 1 față de 1 : 8).",
+    "g": "Ar fi egale doar dacă toți atomii ar cântări la fel. În apă: 2 : 1 și 1 : 8."
    },
    {
     "id": "cf-7",
@@ -7810,7 +8071,11 @@ window.BANK = {
      "transferul unui proton"
     ],
     "a": 1,
-    "e": "Sodiul (metal) cedează, clorul (nemetal) acceptă: Na⁺ și Cl⁻."
+    "e": "Sodiul (metal) cedează, clorul (nemetal) acceptă: Na⁺ și Cl⁻.",
+    "g": {
+     "0": "Punerea în comun e între nemetale. Aici sodiul e metal și cedează.",
+     "2": "E pe dos: sodiul are un singur electron pe ultimul strat și îl cedează."
+    }
    },
    {
     "id": "ci-m2",
@@ -7834,7 +8099,10 @@ window.BANK = {
      "nu au electroni"
     ],
     "a": 0,
-    "e": "Catodul e legat la polul negativ și atrage ionii pozitivi."
+    "e": "Catodul e legat la polul negativ și atrage ionii pozitivi.",
+    "g": {
+     "1": "Anodul e pozitiv și îi respinge. Semnele opuse se atrag."
+    }
    },
    {
     "id": "ci-m4",
@@ -7843,7 +8111,8 @@ window.BANK = {
     "t": "tf",
     "q": "Clorura de sodiu solidă conduce curentul electric.",
     "a": false,
-    "e": "În stare solidă ionii au poziții fixe; conduce doar în soluție sau topitură."
+    "e": "În stare solidă ionii au poziții fixe; conduce doar în soluție sau topitură.",
+    "g": "În cristal ionii stau pe loc. Curentul cere ioni care se pot mișca."
    },
    {
     "id": "ci-m5",
@@ -7858,7 +8127,11 @@ window.BANK = {
      "2 : 3"
     ],
     "a": 1,
-    "e": "Ca²⁺ are +2; trebuie doi Cl⁻ (−1 fiecare) ca să fie neutru."
+    "e": "Ca²⁺ are +2; trebuie doi Cl⁻ (−1 fiecare) ca să fie neutru.",
+    "g": {
+     "2": "E pe dos: Ca²⁺ are sarcina dublă, deci lui îi trebuie doi parteneri.",
+     "0": "1 : 1 ar da +2 și −1. Sarcinile trebuie să se anuleze."
+    }
    },
    {
     "id": "ci-1",
@@ -7902,7 +8175,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cristalul de clorură de sodiu are sarcină electrică pozitivă.",
     "a": false,
-    "e": "Cristalul e neutru: numărul sarcinilor pozitive e egal cu al celor negative."
+    "e": "Cristalul e neutru: numărul sarcinilor pozitive e egal cu al celor negative.",
+    "g": "Are ioni pozitivi, dar și la fel de multă sarcină negativă. Dacă pui mâna pe sare, nu te curentează."
    },
    {
     "id": "ci-4",
@@ -7932,7 +8206,11 @@ window.BANK = {
      "nu conduce"
     ],
     "a": 1,
-    "e": "În topitură ionii nu mai sunt ficși și se pot deplasa spre electrozi."
+    "e": "În topitură ionii nu mai sunt ficși și se pot deplasa spre electrozi.",
+    "g": {
+     "0": "Electroni liberi au metalele. În sarea topită se mișcă ionii.",
+     "3": "Solidă nu conduce, dar topită da: ionii nu mai sunt ficși."
+    }
    },
    {
     "id": "ci-6",
@@ -7941,7 +8219,12 @@ window.BANK = {
     "t": "num",
     "q": "În oxidul de aluminiu, ionii Al³⁺ și O²⁻ sunt în raportul 2 : x. Cât este x?",
     "a": 3,
-    "e": "2 · (+3) = +6; ca să fie neutru, trebuie 3 · (−2) = −6. Raportul 2 : 3 (Al₂O₃)."
+    "e": "2 · (+3) = +6; ca să fie neutru, trebuie 3 · (−2) = −6. Raportul 2 : 3 (Al₂O₃).",
+    "g": {
+     "2": "Raportul 2 : 2 ar da +6 și −4. Sarcinile trebuie să se anuleze.",
+     "1": "Raportul 2 : 1 ar da +6 și −2. Sarcinile trebuie să se anuleze.",
+     "6": "6 este sarcina totală a celor doi ioni Al³⁺. Un ion O²⁻ aduce −2, deci mai împarte."
+    }
    },
    {
     "id": "ci-7",
@@ -7956,7 +8239,11 @@ window.BANK = {
      "C și O"
     ],
     "a": 2,
-    "e": "Un metal (Na) și un nemetal (Cl): transfer de electroni."
+    "e": "Un metal (Na) și un nemetal (Cl): transfer de electroni.",
+    "g": {
+     "0": "H și Cl sunt nemetale: pun electroni în comun. Caută un metal lângă un nemetal.",
+     "3": "C și O sunt nemetale: pun electroni în comun. Caută un metal lângă un nemetal."
+    }
    },
    {
     "id": "ci-8",
@@ -7965,7 +8252,8 @@ window.BANK = {
     "t": "tf",
     "q": "Becul se aprinde când circuitul conține apă distilată.",
     "a": false,
-    "e": "Apa distilată practic nu are ioni; becul se aprinde la saramură."
+    "e": "Apa distilată practic nu are ioni; becul se aprinde la saramură.",
+    "g": "Apa de la robinet conduce, pentru că are săruri. În cea distilată aproape nu sunt ioni."
    }
   ],
   "unit": "chimie-7-u4"
@@ -7988,7 +8276,10 @@ window.BANK = {
      "apoasă"
     ],
     "a": 2,
-    "e": "Saturată."
+    "e": "O soluție saturată nu mai poate dizolva nimic în plus la acea temperatură.",
+    "g": {
+     "1": "Nesaturată mai poate dizolva. Aici s-a ajuns la maximum."
+    }
    },
    {
     "id": "u2e-m2",
@@ -7997,7 +8288,7 @@ window.BANK = {
     "t": "tf",
     "q": "O soluție se diluează adăugând solvent.",
     "a": true,
-    "e": "Scade concentrația."
+    "e": "Dizolvatul rămâne același, dar masa soluției crește, deci concentrația scade."
    },
    {
     "id": "u2e-m3",
@@ -8006,7 +8297,15 @@ window.BANK = {
     "t": "num",
     "q": "20 g de sare în 180 g de apă: concentrația (%)?",
     "a": 10,
-    "e": "ms = 200 g; 20 / 200 · 100 = 10%."
+    "e": "ms = 200 g; 20 / 200 · 100 = 10%.",
+    "g": {
+     "11.111111": "Ai împărțit la masa apei. Se împarte la masa soluției: sare și apă la un loc.",
+     "11.1": "Ai împărțit la masa apei. Se împarte la masa soluției: sare și apă la un loc.",
+     "11.11": "Ai împărțit la masa apei. Se împarte la masa soluției: sare și apă la un loc.",
+     "11": "Ai împărțit la masa apei. Se împarte la masa soluției: sare și apă la un loc.",
+     "20": "20 g este masa sării. Concentrația arată câte grame ar fi în 100 g de soluție.",
+     "90": "90% este apa. Se cere sarea."
+    }
    },
    {
     "id": "u2e-m4",
@@ -8015,7 +8314,13 @@ window.BANK = {
     "t": "num",
     "q": "Ce masă de sare (g) e în 200 g de soluție de 5%?",
     "a": 10,
-    "e": "5 · 200 / 100 = 10 g."
+    "e": "5 · 200 / 100 = 10 g.",
+    "g": {
+     "1000": "Ai uitat să împarți la 100. 5% înseamnă 5 g la fiecare 100 g de soluție.",
+     "5": "5 g sunt în 100 g de soluție. Aici ai 200 g.",
+     "40": "Ai împărțit 200 la 5. 5% înseamnă 5 g la fiecare 100 g de soluție.",
+     "190": "190 g este apa. Se cere sarea."
+    }
    },
    {
     "id": "u2e-m5",
@@ -8024,7 +8329,12 @@ window.BANK = {
     "t": "num",
     "q": "Peste 100 g de soluție de 10% se adaugă 100 g de apă. Noua concentrație (%)?",
     "a": 5,
-    "e": "md = 10 g; ms = 200 g; 5%."
+    "e": "md = 10 g; ms = 200 g; 5%.",
+    "g": {
+     "10": "Sarea rămâne aceeași, dar acum e împărțită în mai multă soluție.",
+     "20": "Ai dublat. Când adaugi apă, soluția devine mai slabă.",
+     "0.05": "Raportul e bun. Mai înmulțește cu 100 pentru procente."
+    }
    },
    {
     "id": "u2e-1",
@@ -8033,7 +8343,7 @@ window.BANK = {
     "t": "tf",
     "q": "Soluția nesaturată mai poate dizolva substanță.",
     "a": true,
-    "e": "Până la saturație."
+    "e": "Poate dizolva în continuare, până când devine saturată."
    },
    {
     "id": "u2e-2",
@@ -8048,7 +8358,10 @@ window.BANK = {
      "agitare"
     ],
     "a": 1,
-    "e": "Îndepărtarea solventului."
+    "e": "Pleacă solventul, iar dizolvatul rămâne, deci concentrația crește.",
+    "g": {
+     "0": "Mai mult solvent o diluează, ca la ceaiul în care pui apă."
+    }
    },
    {
     "id": "u2e-3",
@@ -8057,7 +8370,12 @@ window.BANK = {
     "t": "num",
     "q": "40 g de zahăr în 160 g de apă: concentrația (%)?",
     "a": 20,
-    "e": "ms = 200 g; 40 / 200 · 100 = 20%."
+    "e": "ms = 200 g; 40 / 200 · 100 = 20%.",
+    "g": {
+     "25": "Ai împărțit la masa apei. Se împarte la masa soluției: zahăr și apă la un loc.",
+     "40": "40 g este masa zahărului. Concentrația arată câte grame ar fi în 100 g de soluție.",
+     "80": "80% este apa. Se cere zahărul."
+    }
    },
    {
     "id": "u2e-4",
@@ -8066,7 +8384,12 @@ window.BANK = {
     "t": "num",
     "q": "Ce masă de apă (g) conține 300 g de saramură cu 3% sare?",
     "a": 291,
-    "e": "md = 9 g; m apă = 300 − 9 = 291 g."
+    "e": "md = 9 g; m apă = 300 − 9 = 291 g.",
+    "g": {
+     "9": "9 g este sarea. Se cere apa, restul soluției.",
+     "297": "Ai scăzut 3 g. 3% din 300 g înseamnă mai mult: 3 g la fiecare 100 g.",
+     "97": "97 g de apă sunt în 100 g de saramură. Aici ai 300 g."
+    }
    },
    {
     "id": "u2e-5",
@@ -8081,7 +8404,10 @@ window.BANK = {
      "0,09%"
     ],
     "a": 0,
-    "e": "0,9% sare în apă distilată."
+    "e": "0,9% sare în apă distilată.",
+    "g": {
+     "1": "9% ar fi foarte sărat. Serul are concentrația sării din sânge, sub 1%."
+    }
    },
    {
     "id": "u2e-6",
@@ -8090,7 +8416,10 @@ window.BANK = {
     "t": "num",
     "q": "Amesteci 100 g soluție 10% cu 100 g soluție 30%. Concentrația finală (%)?",
     "a": 20,
-    "e": "md = 10 + 30 = 40 g; ms = 200 g; 20%."
+    "e": "md = 10 + 30 = 40 g; ms = 200 g; 20%.",
+    "g": {
+     "40": "Concentrațiile nu se adună: amestecul nu poate fi mai concentrat decât soluția cea mai tare."
+    }
    },
    {
     "id": "u2e-7",
@@ -8114,7 +8443,10 @@ window.BANK = {
      "c = md + ms"
     ],
     "a": 1,
-    "e": "c = md / ms · 100."
+    "e": "Împarți masa dizolvatului la masa soluției, apoi înmulțești cu 100 pentru procente.",
+    "g": {
+     "0": "Ai răsturnat raportul. Așa ar ieși mereu peste 100%."
+    }
    }
   ],
   "unit": "chimie-7-u2"
@@ -8137,7 +8469,10 @@ window.BANK = {
      "topire"
     ],
     "a": 1,
-    "e": "Vaporizare."
+    "e": "Lichidul devine vapori prin vaporizare. Trecerea inversă este condensarea.",
+    "g": {
+     "2": "Condensarea e invers: vaporii devin lichid, ca pe geamul rece."
+    }
    },
    {
     "id": "u1d-m2",
@@ -8170,7 +8505,10 @@ window.BANK = {
      "are miros înecăcios"
     ],
     "a": 1,
-    "e": "Nu întreține arderea."
+    "e": "Nu întreține arderea.",
+    "g": {
+     "0": "Oxigenul întreține arderea. Dioxidul de carbon e folosit în extinctoare."
+    }
    },
    {
     "id": "u1d-m5",
@@ -8185,7 +8523,11 @@ window.BANK = {
      "dilatarea fierului"
     ],
     "a": 2,
-    "e": "Se formează oțet."
+    "e": "Apare o substanță nouă, acidul acetic. La celelalte, substanța rămâne aceeași.",
+    "g": {
+     "0": "Gheața topită e tot apă, deci nu apare o substanță nouă.",
+     "3": "Fierul dilatat e tot fier, doar mai mare."
+    }
    },
    {
     "id": "u1d-1",
@@ -8200,7 +8542,10 @@ window.BANK = {
      "se numesc reacții"
     ],
     "a": 1,
-    "e": "Compoziția rămâne neschimbată."
+    "e": "Compoziția rămâne neschimbată.",
+    "g": {
+     "0": "Compoziția se schimbă la fenomenele chimice. La cele fizice, substanța rămâne aceeași."
+    }
    },
    {
     "id": "u1d-2",
@@ -8265,7 +8610,10 @@ window.BANK = {
      "condensare"
     ],
     "a": 1,
-    "e": "Transformări chimice lente."
+    "e": "Resturile de plante și animale s-au transformat încet în alte substanțe.",
+    "g": {
+     "3": "Condensarea doar schimbă starea. Resturile de plante au devenit altă substanță."
+    }
    },
    {
     "id": "u1d-6",
@@ -8274,7 +8622,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dizolvarea zahărului în apă este fenomen chimic.",
     "a": false,
-    "e": "Corect: e fenomen fizic; zahărul își păstrează natura."
+    "e": "Corect: e fenomen fizic; zahărul își păstrează natura.",
+    "g": "Zahărul pare că dispare, dar apa e dulce: dacă o evaporă, îl găsești la loc."
    },
    {
     "id": "u1d-7",
@@ -8289,7 +8638,10 @@ window.BANK = {
      "ardere"
     ],
     "a": 2,
-    "e": "Topire, fenomen termic."
+    "e": "Solidul devine lichid prin topire. Substanța rămâne apă, deci e un fenomen fizic.",
+    "g": {
+     "0": "Solidificarea e invers: apa devine gheață."
+    }
    },
    {
     "id": "u1d-8",
@@ -8315,7 +8667,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți atomi are în total molecula de metan, CH₄?",
     "a": 5,
-    "e": "1 atom de C + 4 atomi de H = 5."
+    "e": "1 atom de C + 4 atomi de H = 5.",
+    "g": {
+     "4": "Atâția sunt atomii de hidrogen. Mai e și carbonul.",
+     "2": "Două sunt elementele. Se numără atomii: adună indicii."
+    }
    },
    {
     "id": "fc-m2",
@@ -8330,7 +8686,11 @@ window.BANK = {
      "S₈"
     ],
     "a": 3,
-    "e": "Molecula de sulf are 8 atomi: S₈. Fosforul are P₄."
+    "e": "Molecula de sulf are 8 atomi: S₈. Fosforul are P₄.",
+    "g": {
+     "0": "S e simbolul atomului. Molecula de sulf are mai mulți atomi, în inel.",
+     "2": "P₄ e fosforul. Sulful are de două ori mai mulți."
+    }
    },
    {
     "id": "fc-m3",
@@ -8345,7 +8705,11 @@ window.BANK = {
      "AlO₃"
     ],
     "a": 2,
-    "e": "În cruce: Al primește 2, O primește 3. Verificare: 3 · 2 = 2 · 3."
+    "e": "În cruce: Al primește 2, O primește 3. Verificare: 3 · 2 = 2 · 3.",
+    "g": {
+     "1": "Ai lăsat fiecărui element valența lui. În cruce înseamnă că o ia pe a celuilalt.",
+     "0": "1 : 1 ar cere valențe egale. Aici sunt III și II."
+    }
    },
    {
     "id": "fc-m4",
@@ -8354,7 +8718,11 @@ window.BANK = {
     "t": "num",
     "q": "Ce valență are azotul în NO₂? (scrie cifra arabă)",
     "a": 4,
-    "e": "2 atomi O · 2 = 4, deci azotul are valența IV."
+    "e": "2 atomi O · 2 = 4, deci azotul are valența IV.",
+    "g": {
+     "2": "Atâta e valența unui oxigen. Sunt doi atomi de oxigen, iar azotul e unul singur.",
+     "1": "1 e indicele azotului. Valența lui echilibrează cei doi atomi de oxigen, fiecare cu II."
+    }
    },
    {
     "id": "fc-m5",
@@ -8363,7 +8731,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți atomi sunt într-o moleculă de acid sulfuric, H₂SO₄?",
     "a": 7,
-    "e": "2 H + 1 S + 4 O = 7 atomi."
+    "e": "2 H + 1 S + 4 O = 7 atomi.",
+    "g": {
+     "6": "Ai uitat sulful. Când nu are indice, e un atom.",
+     "3": "Trei sunt elementele. Se numără atomii: adună indicii.",
+     "8": "Ai înmulțit indicii. Ei se adună, iar sulful, fără indice, e un atom."
+    }
    },
    {
     "id": "fc-1",
@@ -8378,7 +8751,11 @@ window.BANK = {
      "Fe₃Cl"
     ],
     "a": 2,
-    "e": "Fe III, Cl I → Fe₁Cl₃ = FeCl₃."
+    "e": "Fe III, Cl I → Fe₁Cl₃ = FeCl₃.",
+    "g": {
+     "3": "Ai pus indicele la fier. În cruce, valența III a fierului merge la clor.",
+     "1": "FeCl₂ e clorura de fier (II). Cifra din paranteză e valența fierului."
+    }
    },
    {
     "id": "fc-2",
@@ -8428,7 +8805,11 @@ window.BANK = {
      "VI"
     ],
     "a": 3,
-    "e": "3 · II = 6 → valența VI."
+    "e": "3 · II = 6 → valența VI.",
+    "g": {
+     "1": "3 e indicele oxigenului. Înmulțește-l cu valența lui, II.",
+     "2": "IV are sulful în SO₂. Aici sunt trei atomi de oxigen."
+    }
    },
    {
     "id": "fc-5",
@@ -8437,7 +8818,8 @@ window.BANK = {
     "t": "tf",
     "q": "Formula NaCl reprezintă o moleculă de clorură de sodiu.",
     "a": false,
-    "e": "La compușii ionici formula arată perechi de ioni (Na⁺Cl⁻), nu molecule."
+    "e": "La compușii ionici formula arată perechi de ioni (Na⁺Cl⁻), nu molecule.",
+    "g": "Sarea nu are molecule: în cristal, ionii Na⁺ și Cl⁻ sunt așezați alternativ, fără perechi separate."
    },
    {
     "id": "fc-6",
@@ -8446,7 +8828,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți atomi de oxigen sunt în 5 molecule de CO și 15 molecule de NO₂?",
     "a": 35,
-    "e": "5 · 1 + 15 · 2 = 5 + 30 = 35."
+    "e": "5 · 1 + 15 · 2 = 5 + 30 = 35.",
+    "g": {
+     "20": "Ai numărat moleculele. În NO₂ sunt câte doi atomi de oxigen.",
+     "40": "Ai socotit câte doi atomi de oxigen și în CO. Acolo e unul singur.",
+     "30": "Ai numărat doar oxigenul din NO₂. Mai e și cel din CO."
+    }
    },
    {
     "id": "fc-7",
@@ -8461,7 +8848,10 @@ window.BANK = {
      "NH₃"
     ],
     "a": 1,
-    "e": "P₄: 4 atomi de fosfor. NH₃ are 4 atomi, dar din două elemente."
+    "e": "P₄: 4 atomi de fosfor. NH₃ are 4 atomi, dar din două elemente.",
+    "g": {
+     "3": "Are 4 atomi, dar din două elemente. Se cere același element."
+    }
    },
    {
     "id": "fc-8",
@@ -8493,7 +8883,10 @@ window.BANK = {
      "albastră"
     ],
     "a": 1,
-    "e": "Zmeurie."
+    "e": "Fenolftaleina se colorează doar în baze, în roz-violet. În acizi rămâne incoloră.",
+    "g": {
+     "3": "Albastru devine turnesolul. Fenolftaleina are altă culoare."
+    }
    },
    {
     "id": "u5h-m2",
@@ -8502,7 +8895,8 @@ window.BANK = {
     "t": "tf",
     "q": "Fenolftaleina e roșie în acizi.",
     "a": false,
-    "e": "Corect: e incoloră."
+    "e": "E incoloră în acizi. Roșu devine turnesolul.",
+    "g": "Roșu în acizi devine turnesolul. Fenolftaleina rămâne fără culoare."
    },
    {
     "id": "u5h-m3",
@@ -8517,7 +8911,10 @@ window.BANK = {
      "nu se poate spune"
     ],
     "a": 2,
-    "e": "Peste 7."
+    "e": "Peste 7 soluția e bazică, la 7 neutră, sub 7 acidă.",
+    "g": {
+     "0": "Acid e sub 7. 11 e de cealaltă parte."
+    }
    },
    {
     "id": "u5h-m4",
@@ -8526,7 +8923,12 @@ window.BANK = {
     "t": "num",
     "q": "Care e pH-ul apei pure?",
     "a": 7,
-    "e": "Neutră."
+    "e": "Neutră.",
+    "g": {
+     "0": "0 e capătul foarte acid al scalei. Apa pură nu e nici acidă, nici bazică.",
+     "14": "14 e capătul foarte bazic al scalei. Apa pură nu e nici acidă, nici bazică.",
+     "1": "1 are sucul gastric, foarte acid. Apa pură nu e nici acidă, nici bazică."
+    }
    },
    {
     "id": "u5h-1",
@@ -8541,7 +8943,10 @@ window.BANK = {
      "galben"
     ],
     "a": 1,
-    "e": "Albastru în baze."
+    "e": "Turnesolul e albastru în baze și roșu în acizi.",
+    "g": {
+     "0": "Roșu e în acizi. În baze își schimbă culoarea."
+    }
    },
    {
     "id": "u5h-2",
@@ -8550,7 +8955,8 @@ window.BANK = {
     "t": "tf",
     "q": "Fenolftaleina deosebește un acid de apa pură.",
     "a": false,
-    "e": "Corect: e incoloră în ambele."
+    "e": "E incoloră și în acid, și în apă, deci nu vezi nicio diferență.",
+    "g": "În ambele rămâne fără culoare, deci nu poți spune care e care. Turnesolul te-ar ajuta."
    },
    {
     "id": "u5h-3",
@@ -8583,7 +8989,10 @@ window.BANK = {
      "amoniac"
     ],
     "a": 0,
-    "e": "pH ≈ 2."
+    "e": "Sucul de lămâie are pH-ul în jur de 2, cel mai mic dintre ele.",
+    "g": {
+     "3": "Amoniacul are miros tare, dar e bazic. Acid înseamnă acru."
+    }
    },
    {
     "id": "u5h-5",
@@ -8592,7 +9001,7 @@ window.BANK = {
     "t": "tf",
     "q": "Un pH mai mare înseamnă o soluție mai bazică.",
     "a": true,
-    "e": "Peste 7."
+    "e": "Pe scală, spre 14 soluțiile sunt tot mai bazice, iar spre 0 tot mai acide."
    },
    {
     "id": "u5h-6",
@@ -8607,7 +9016,10 @@ window.BANK = {
      "13"
     ],
     "a": 0,
-    "e": "Foarte acid."
+    "e": "Conține acid clorhidric, de aceea e foarte acid.",
+    "g": {
+     "1": "7 are apa pură. Sucul gastric digeră mâncarea, deci e puternic acid."
+    }
    },
    {
     "id": "u5h-7",
@@ -8631,7 +9043,11 @@ window.BANK = {
      "9–10"
     ],
     "a": 3,
-    "e": "Ușor bazic."
+    "e": "Săpunul e ușor bazic, deci are pH-ul puțin peste 7.",
+    "g": {
+     "1": "5 ar fi acid. Săpunul e alunecos la atingere, ca bazele.",
+     "2": "7 ar fi neutru. Săpunul e alunecos la atingere, ca bazele."
+    }
    }
   ],
   "unit": "chimie-7-u5"
@@ -8648,7 +9064,13 @@ window.BANK = {
     "t": "num",
     "q": "Câți electroni poate primi cel mult stratul M (n = 3)?",
     "a": 18,
-    "e": "2 · n² = 2 · 3² = 2 · 9 = 18."
+    "e": "2 · n² = 2 · 3² = 2 · 9 = 18.",
+    "g": {
+     "8": "8 primește stratul L. Pentru M folosește 2 · n², cu n = 3.",
+     "9": "Ai uitat de 2: formula este 2 · n².",
+     "36": "Ai înmulțit 2 cu 3 înainte de pătrat. Doar n se ridică la pătrat.",
+     "12": "Ai înmulțit 3 cu 2 în loc să-l ridici la pătrat: 3² = 3 · 3."
+    }
    },
    {
     "id": "ie-m2",
@@ -8672,7 +9094,11 @@ window.BANK = {
      "K: 2, L: 4, M: 1"
     ],
     "a": 0,
-    "e": "7 electroni: 2 pe K (plin), restul de 5 pe L."
+    "e": "7 electroni: 2 pe K (plin), restul de 5 pe L.",
+    "g": {
+     "1": "Pe stratul K încap 2 electroni și se umple primul.",
+     "3": "Stratul L nu e plin: încap 8. Electronul nu trece pe M mai devreme."
+    }
    },
    {
     "id": "ie-m4",
@@ -8681,7 +9107,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți electroni are pe stratul M atomul de fosfor (Z = 15)?",
     "a": 5,
-    "e": "15 = 2 (K) + 8 (L) + 5 (M)."
+    "e": "15 = 2 (K) + 8 (L) + 5 (M).",
+    "g": {
+     "15": "15 sunt toți electronii. Scade-i pe cei de pe K și L.",
+     "13": "Ai scăzut doar stratul K. Și stratul L e plin, cu 8 electroni.",
+     "7": "Ai scăzut doar stratul L. Și pe K sunt 2 electroni."
+    }
    },
    {
     "id": "ie-m5",
@@ -8695,7 +9126,10 @@ window.BANK = {
      "triplet"
     ],
     "a": 1,
-    "e": "8 electroni pe ultimul strat = octet (neonul, argonul)."
+    "e": "8 electroni pe ultimul strat = octet (neonul, argonul).",
+    "g": {
+     "0": "Dublet înseamnă 2, ca la heliu. „Oct” vine de la opt."
+    }
    },
    {
     "id": "ie-1",
@@ -8713,7 +9147,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți electroni are pe ultimul strat atomul elementului cu Z = 5?",
     "a": 3,
-    "e": "Borul: K 2, L 3. Pe ultimul strat (L) are 3 electroni."
+    "e": "Borul: K 2, L 3. Pe ultimul strat (L) are 3 electroni.",
+    "g": {
+     "5": "Atâția electroni are tot atomul. Primii 2 stau pe stratul K.",
+     "2": "Atâția sunt pe stratul K. Ultimul strat este L."
+    }
    },
    {
     "id": "ie-3",
@@ -8722,7 +9160,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți electroni are pe primul strat atomul elementului cu Z = 12?",
     "a": 2,
-    "e": "Primul strat (K) primește cel mult 2 electroni, iar la magneziu e plin: K 2, L 8, M 2."
+    "e": "Primul strat (K) primește cel mult 2 electroni, iar la magneziu e plin: K 2, L 8, M 2.",
+    "g": {
+     "12": "12 sunt toți electronii. Pe primul strat încap mult mai puțini.",
+     "8": "8 încap pe al doilea strat, L. Primul strat este K."
+    }
    },
    {
     "id": "ie-4",
@@ -8737,7 +9179,11 @@ window.BANK = {
      "K 2, L 8, M 2, N 8"
     ],
     "a": 1,
-    "e": "Pentru primele 20 de elemente straturile se umplu cu 2, 8, 8, apoi N: calciul are K 2, L 8, M 8, N 2."
+    "e": "Pentru primele 20 de elemente straturile se umplu cu 2, 8, 8, apoi N: calciul are K 2, L 8, M 8, N 2.",
+    "g": {
+     "0": "La primele 20 de elemente, după 8 electroni pe M se începe stratul N.",
+     "2": "Pe stratul L încap cel mult 8 electroni."
+    }
    },
    {
     "id": "ie-5",
@@ -8746,7 +9192,8 @@ window.BANK = {
     "t": "tf",
     "q": "Într-un atom, numărul electronilor este egal cu numărul neutronilor din nucleu.",
     "a": false,
-    "e": "Numărul electronilor este egal cu numărul protonilor (Z), de aceea atomul e neutru."
+    "e": "Numărul electronilor este egal cu numărul protonilor (Z), de aceea atomul e neutru.",
+    "g": "Electronii sunt câți protoni, ca atomul să fie neutru. Neutronii pot fi mai mulți."
    },
    {
     "id": "ie-6",
@@ -8787,7 +9234,10 @@ window.BANK = {
      "un electron fără sarcină"
     ],
     "a": 1,
-    "e": "Fiecare element are un electron în plus față de cel anterior; acesta e electronul distinctiv."
+    "e": "Fiecare element are un electron în plus față de cel anterior; acesta e electronul distinctiv.",
+    "g": {
+     "0": "Cel mai apropiat de nucleu se așază primul. Distinctivul e ultimul venit."
+    }
    },
    {
     "id": "ie-8",
@@ -8802,7 +9252,11 @@ window.BANK = {
      "16"
     ],
     "a": 1,
-    "e": "Fluorul: K 2, L 7, deci 7 electroni pe ultimul strat. Dublul: 14 electroni → siliciul, Z = 14 (K 2, L 8, M 4)."
+    "e": "Fluorul: K 2, L 7, deci 7 electroni pe ultimul strat. Dublul: 14 electroni → siliciul, Z = 14 (K 2, L 8, M 4).",
+    "g": {
+     "2": "Ai dublat numărul total de electroni, 9. Se dublează doar cei de pe ultimul strat.",
+     "0": "7 sunt electronii de pe ultimul strat al fluorului. Mai trebuie dublați."
+    }
    }
   ],
   "unit": "chimie-7-u3"
@@ -8825,7 +9279,11 @@ window.BANK = {
      "Cl₂ și HCl"
     ],
     "a": 2,
-    "e": "KCl: metal + nemetal → ionic. CH₄: nemetale → molecular."
+    "e": "KCl: metal + nemetal → ionic. CH₄: nemetale → molecular.",
+    "g": {
+     "0": "Amândouă au metal și nemetal, deci sunt ionice.",
+     "1": "Amândouă sunt formate doar din nemetale, deci sunt moleculare."
+    }
    },
    {
     "id": "ru-m2",
@@ -8843,7 +9301,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți atomi de hidrogen are molecula C₆H₁₂O₆?",
     "a": 12,
-    "e": "Indicele lui H este 12."
+    "e": "Indicele lui H este 12.",
+    "g": {
+     "24": "Ai numărat toți atomii. Se cere doar hidrogenul.",
+     "6": "6 e indicele carbonului și al oxigenului. Uită-te la numărul de după H.",
+     "1": "1 ar fi dacă H n-ar avea indice. Uită-te la numărul scris după el."
+    }
    },
    {
     "id": "ru-1",
@@ -8858,7 +9321,11 @@ window.BANK = {
      "grupa 17, perioada 2"
     ],
     "a": 1,
-    "e": "E⁺ are 10 electroni, deci atomul E are 11: sodiul, grupa 1, perioada 3."
+    "e": "E⁺ are 10 electroni, deci atomul E are 11: sodiul, grupa 1, perioada 3.",
+    "g": {
+     "0": "Ai socotit că E are 10 electroni. Atâția are ionul; atomul avea unul în plus.",
+     "2": "Grupa 2 ar da E²⁺. Aici sarcina este 1+."
+    }
    },
    {
     "id": "ru-2",
@@ -8873,7 +9340,10 @@ window.BANK = {
      "35,5 molecule"
     ],
     "a": 1,
-    "e": "6,022 · 10²³ molecule × 2 atomi = 12,044 · 10²³ atomi."
+    "e": "6,022 · 10²³ molecule × 2 atomi = 12,044 · 10²³ atomi.",
+    "g": {
+     "2": "Atâtea sunt moleculele. Fiecare are doi atomi."
+    }
    },
    {
     "id": "ru-3",
@@ -8882,7 +9352,11 @@ window.BANK = {
     "t": "num",
     "q": "Câte grame de calciu sunt în 200 g de carbonat de calciu, CaCO₃?",
     "a": 80,
-    "e": "M = 100 g/mol, 40 g Ca în 100 g; în 200 g: 80 g."
+    "e": "M = 100 g/mol, 40 g Ca în 100 g; în 200 g: 80 g.",
+    "g": {
+     "40": "40 g sunt în 100 g. Aici ai 200 g.",
+     "5": "Ai împărțit la masa calciului. Află întâi cât calciu e în 100 g."
+    }
    },
    {
     "id": "ru-4",
@@ -8897,7 +9371,10 @@ window.BANK = {
      "cuprul"
     ],
     "a": 1,
-    "e": "100 g: 40 g O = 2,5 mol → 2,5 mol metal = 60 g → masa atomică 24: magneziul (MgO)."
+    "e": "100 g: 40 g O = 2,5 mol → 2,5 mol metal = 60 g → masa atomică 24: magneziul (MgO).",
+    "g": {
+     "0": "În CaO, oxigenul e doar 16 din 56, cam 29%. Metalul căutat e mai ușor."
+    }
    },
    {
     "id": "ru-5",
@@ -8941,7 +9418,12 @@ window.BANK = {
     "t": "num",
     "q": "O substanță are 24 de atomi în moleculă și raportul atomic C : H : O = 1 : 2 : 1. Câți atomi de carbon are molecula?",
     "a": 6,
-    "e": "4 părți; 24 / 4 = 6 → C₆H₁₂O₆."
+    "e": "4 părți; 24 / 4 = 6 → C₆H₁₂O₆.",
+    "g": {
+     "24": "24 sunt toți atomii. Carbonul are 1 parte din 4.",
+     "8": "Ai împărțit la 3 elemente. Raportul 1 : 2 : 1 are 4 părți.",
+     "12": "Atâția sunt atomii de hidrogen, care au 2 părți. Carbonul are una."
+    }
    },
    {
     "id": "ru-8",
@@ -8950,7 +9432,8 @@ window.BANK = {
     "t": "tf",
     "q": "Valența metalelor din grupele principale este egală cu 18 minus numărul grupei.",
     "a": false,
-    "e": "Pentru metale: cifra unităților din numărul grupei. 18 − grupa e regula nemetalelor față de hidrogen."
+    "e": "Pentru metale: cifra unităților din numărul grupei. 18 − grupa e regula nemetalelor față de hidrogen.",
+    "g": "18 − grupa e regula nemetalelor față de hidrogen. La sodiu ar da 17, dar valența lui e I."
    }
   ],
   "unit": "chimie-7-u4"
@@ -8972,7 +9455,11 @@ window.BANK = {
      "prin numărul de electroni"
     ],
     "a": 1,
-    "e": "Izotopii au același Z (protoni și electroni la fel) și număr diferit de neutroni, deci A diferit."
+    "e": "Izotopii au același Z (protoni și electroni la fel) și număr diferit de neutroni, deci A diferit.",
+    "g": {
+     "0": "Dacă diferă protonii, e alt element. Izotopii sunt ai aceluiași element.",
+     "2": "Electronii sunt câți protoni, deci sunt la fel. Diferă ceva din nucleu."
+    }
    },
    {
     "id": "iz-m2",
@@ -8981,7 +9468,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți neutroni are tritiul, ³₁H?",
     "a": 2,
-    "e": "N = A − Z = 3 − 1 = 2."
+    "e": "N = A − Z = 3 − 1 = 2.",
+    "g": {
+     "3": "3 este numărul de masă. Mai scade protonul.",
+     "4": "Ai adunat. 3 numără protonul și neutronii la un loc, deci scazi.",
+     "1": "1 este numărul de protoni, scris jos. Neutronii sunt restul până la 3."
+    }
    },
    {
     "id": "iz-m3",
@@ -9004,7 +9496,10 @@ window.BANK = {
      "1 gram"
     ],
     "a": 1,
-    "e": "1 u.a.m. = 1/12 din masa atomului ¹²₆C = 1,66 · 10⁻²⁷ kg."
+    "e": "1 u.a.m. = 1/12 din masa atomului ¹²₆C = 1,66 · 10⁻²⁷ kg.",
+    "g": {
+     "0": "E aproape la fel de mare, dar etalonul ales e carbonul-12, nu hidrogenul."
+    }
    },
    {
     "id": "iz-m5",
@@ -9013,7 +9508,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți moli de atomi sunt în 64 g de sulf (S = 32)?",
     "a": 2,
-    "e": "n = 64 / 32 = 2 mol."
+    "e": "n = 64 / 32 = 2 mol.",
+    "g": {
+     "2048": "Ai înmulțit. Numărul de moli este masa împărțită la masa unui mol.",
+     "0.5": "Ai împărțit invers. Împarte masa dată la masa unui mol."
+    }
    },
    {
     "id": "iz-m6",
@@ -9031,7 +9530,8 @@ window.BANK = {
     "t": "tf",
     "q": "Atomii ⁶⁴₃₀Zn și ⁶⁶₃₀Zn au același număr de neutroni.",
     "a": false,
-    "e": "Au același număr de protoni (30). Neutronii: 34, respectiv 36."
+    "e": "Au același număr de protoni (30). Neutronii: 34, respectiv 36.",
+    "g": "Jos e același număr, 30: protonii. Neutronii îi afli scăzând din 64 și din 66."
    },
    {
     "id": "iz-2",
@@ -9046,7 +9546,11 @@ window.BANK = {
      "160"
     ],
     "a": 1,
-    "e": "Cu abundențe aproape egale, media e la mijloc: ≈ 80 (valoarea exactă e 79,9)."
+    "e": "Cu abundențe aproape egale, media e la mijloc: ≈ 80 (valoarea exactă e 79,9).",
+    "g": {
+     "3": "Ai adunat masele. Masa atomică e o medie, deci e între 79 și 81.",
+     "0": "79 ar fi doar dacă tot bromul ar fi ⁷⁹Br. Sunt aproape jumătate-jumătate."
+    }
    },
    {
     "id": "iz-3",
@@ -9061,7 +9565,11 @@ window.BANK = {
      "21"
     ],
     "a": 2,
-    "e": "20/100 · 10 + 80/100 · 11 = 2 + 8,8 = 10,8 u.a.m. (este borul)."
+    "e": "20/100 · 10 + 80/100 · 11 = 2 + 8,8 = 10,8 u.a.m. (este borul).",
+    "g": {
+     "1": "10,5 ar fi la procente egale. Izotopul 11 e mult mai abundent și trage media spre el.",
+     "0": "Ai schimbat procentele între ele: 80% are izotopul 11."
+    }
    },
    {
     "id": "iz-4",
@@ -9070,7 +9578,11 @@ window.BANK = {
     "t": "num",
     "q": "Câte grame cântăresc 0,5 mol de atomi de calciu (Ca = 40)?",
     "a": 20,
-    "e": "m = 0,5 · 40 = 20 g."
+    "e": "m = 0,5 · 40 = 20 g.",
+    "g": {
+     "80": "Ai împărțit la 0,5. O jumătate de mol cântărește mai puțin decât un mol.",
+     "40": "40 g cântărește un mol întreg. Aici e doar jumătate."
+    }
    },
    {
     "id": "iz-5",
@@ -9085,7 +9597,11 @@ window.BANK = {
      "0,5"
     ],
     "a": 1,
-    "e": "0,5 · 6,022 · 10²³ = 3,011 · 10²³ atomi."
+    "e": "0,5 · 6,022 · 10²³ = 3,011 · 10²³ atomi.",
+    "g": {
+     "2": "Ai împărțit la 0,5. O jumătate de mol are jumătate din atomi.",
+     "0": "Atâția atomi are un mol întreg. Aici e doar jumătate."
+    }
    },
    {
     "id": "iz-6",
@@ -9125,7 +9641,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți moli de atomi de aluminiu sunt în 54 g de aluminiu (Al = 27)?",
     "a": 2,
-    "e": "n = 54 / 27 = 2 mol."
+    "e": "n = 54 / 27 = 2 mol.",
+    "g": {
+     "0.5": "Ai împărțit invers. Împarte masa dată la masa unui mol.",
+     "1458": "Ai înmulțit. Numărul de moli este masa împărțită la masa unui mol.",
+     "27": "27 g cântărește un mol. Întrebarea este câți moli intră în 54 g."
+    }
    }
   ],
   "unit": "chimie-7-u3"
@@ -9148,7 +9669,11 @@ window.BANK = {
      "balonul cotat"
     ],
     "a": 1,
-    "e": "Capsula de porțelan se folosește la încălzirea solidelor."
+    "e": "Capsula de porțelan se folosește la încălzirea solidelor.",
+    "g": {
+     "2": "Cilindrul gradat măsoară volume. Încălzit, se poate sparge.",
+     "3": "Balonul cotat prepară soluții exacte. Nu se încălzește."
+    }
    },
    {
     "id": "u1b-m2",
@@ -9172,7 +9697,10 @@ window.BANK = {
      "aprinzi spirtiera"
     ],
     "a": 1,
-    "e": "Echipamentul de protecție vine primul."
+    "e": "Echipamentul de protecție vine primul.",
+    "g": {
+     "3": "Întâi te protejezi, apoi aprinzi flacăra."
+    }
    },
    {
     "id": "u1b-m4",
@@ -9181,7 +9709,7 @@ window.BANK = {
     "t": "tf",
     "q": "Eprubeta se ține înclinată, fără a fi îndreptată spre tine.",
     "a": true,
-    "e": "Regula la încălzire."
+    "e": "Dacă lichidul stropește, nu te atinge pe tine și nici pe altcineva."
    },
    {
     "id": "u1b-m5",
@@ -9205,7 +9733,10 @@ window.BANK = {
      "stativul"
     ],
     "a": 1,
-    "e": "Balonul cotat."
+    "e": "Balonul cotat are un semn pe gât, care arată un volum exact.",
+    "g": {
+     "0": "Paharul Berzelius are gradații aproximative. Pentru concentrație exactă ai nevoie de un vas cu semn precis."
+    }
    },
    {
     "id": "u1b-2",
@@ -9255,7 +9786,10 @@ window.BANK = {
      "mojar"
     ],
     "a": 1,
-    "e": "Sita răspândește căldura."
+    "e": "Sita răspândește căldura.",
+    "g": {
+     "0": "Pe blat, sticla s-ar încălzi neuniform și ar putea crăpa."
+    }
    },
    {
     "id": "u1b-5",
@@ -9264,7 +9798,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ai voie să guști substanțele din laborator dacă ai mănuși.",
     "a": false,
-    "e": "Este strict interzis să guști substanțele din laborator."
+    "e": "Este strict interzis să guști substanțele din laborator.",
+    "g": "Mănușile îți apără mâinile, nu stomacul. Unele substanțe sunt toxice și în cantități mici."
    },
    {
     "id": "u1b-6",
@@ -9279,7 +9814,11 @@ window.BANK = {
      "se lasă pe masă"
     ],
     "a": 2,
-    "e": "Pentru protejarea mediului."
+    "e": "Așa nu ajung în apă și în natură și nu strică reactivii curați.",
+    "g": {
+     "1": "Un rest pus înapoi poate strica tot reactivul curat din sticlă.",
+     "0": "Din chiuvetă, substanțele ajung în apă și în natură."
+    }
    },
    {
     "id": "u1b-7",
@@ -9294,7 +9833,10 @@ window.BANK = {
      "în buzunar"
     ],
     "a": 0,
-    "e": "Ca să nu murdărești masa și să nu schimbi dopurile."
+    "e": "Ca să nu murdărești masa și să nu schimbi dopurile.",
+    "g": {
+     "1": "Cu partea umedă în jos, reactivul ajunge pe masă, iar dopul se murdărește."
+    }
    },
    {
     "id": "u1b-8",
@@ -9309,7 +9851,10 @@ window.BANK = {
      "spălarea mâinilor"
     ],
     "a": 1,
-    "e": "Echipamentul de protecție."
+    "e": "Întâi te protejezi, apoi lucrezi cu substanțe și cu foc.",
+    "g": {
+     "2": "Observațiile vin în timpul experimentului. Întâi te protejezi."
+    }
    }
   ],
   "unit": "chimie-7-u1"
@@ -9341,7 +9886,11 @@ window.BANK = {
      "g/mol"
     ],
     "a": 2,
-    "e": "Cantitatea de substanță (n) se măsoară în moli; g/mol e unitatea masei molare."
+    "e": "Cantitatea de substanță (n) se măsoară în moli; g/mol e unitatea masei molare.",
+    "g": {
+     "3": "g/mol e unitatea masei molare: cât cântărește un mol.",
+     "1": "În grame se măsoară masa. Cantitatea de substanță are altă unitate."
+    }
    },
    {
     "id": "mm-m3",
@@ -9350,7 +9899,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează masa molară a amoniacului, NH₃ (N = 14, H = 1), în g/mol.",
     "a": 17,
-    "e": "14 + 3 · 1 = 17 g/mol."
+    "e": "14 + 3 · 1 = 17 g/mol.",
+    "g": {
+     "15": "Ai socotit un singur hidrogen. Indicele 3 arată că sunt trei.",
+     "43": "Ai înmulțit azotul cu 3. Indicele 3 e al hidrogenului.",
+     "42": "Ai înmulțit 14 cu 3. Masele se adună: azotul și cei trei atomi de hidrogen."
+    }
    },
    {
     "id": "mm-m4",
@@ -9359,7 +9913,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează masa molară a dioxidului de carbon, CO₂ (C = 12, O = 16), în g/mol.",
     "a": 44,
-    "e": "12 + 2 · 16 = 44 g/mol."
+    "e": "12 + 2 · 16 = 44 g/mol.",
+    "g": {
+     "28": "Ai socotit un singur oxigen. Indicele 2 arată că sunt doi.",
+     "40": "Ai înmulțit carbonul cu 2. Indicele 2 e al oxigenului.",
+     "56": "Ai înmulțit toată suma cu 2. Indicele 2 e doar al oxigenului."
+    }
    },
    {
     "id": "mm-m5",
@@ -9368,7 +9927,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți moli de apă sunt în 540 g de apă?",
     "a": 30,
-    "e": "M(H₂O) = 18 g/mol; n = 540 / 18 = 30 mol."
+    "e": "M(H₂O) = 18 g/mol; n = 540 / 18 = 30 mol.",
+    "g": {
+     "9720": "Ai înmulțit. Numărul de moli este masa împărțită la masa molară.",
+     "31.764706": "Verifică masa molară a apei: doi atomi de hidrogen și unul de oxigen.",
+     "33.75": "Ai împărțit doar la masa oxigenului. Apa are și doi atomi de hidrogen."
+    }
    },
    {
     "id": "mm-m6",
@@ -9377,7 +9941,14 @@ window.BANK = {
     "t": "num",
     "q": "Câte grame cântăresc 3 mol de hidroxid de sodiu, NaOH (Na = 23)?",
     "a": 120,
-    "e": "M = 23 + 16 + 1 = 40 g/mol; m = 3 · 40 = 120 g."
+    "e": "M = 23 + 16 + 1 = 40 g/mol; m = 3 · 40 = 120 g.",
+    "g": {
+     "40": "40 g cântărește un mol. Aici sunt 3.",
+     "13.333333": "Ai împărțit. Masa este numărul de moli înmulțit cu masa molară.",
+     "13.3": "Ai împărțit. Masa este numărul de moli înmulțit cu masa molară.",
+     "13.33": "Ai împărțit. Masa este numărul de moli înmulțit cu masa molară.",
+     "117": "Ai uitat hidrogenul din masa molară. NaOH are și un atom de H."
+    }
    },
    {
     "id": "mm-1",
@@ -9392,7 +9963,12 @@ window.BANK = {
      "200 g/mol"
     ],
     "a": 2,
-    "e": "2 · 56 + 3 · 32 = 112 + 96 = 208 g/mol."
+    "e": "2 · 56 + 3 · 32 = 112 + 96 = 208 g/mol.",
+    "g": {
+     "0": "Ai adunat câte un atom din fiecare. Ține cont de indicii 2 și 3.",
+     "1": "Ai socotit un singur atom de fier. Indicele lui este 2.",
+     "3": "Ai schimbat indicii între ei: 2 e al fierului, 3 e al sulfului."
+    }
    },
    {
     "id": "mm-2",
@@ -9410,7 +9986,14 @@ window.BANK = {
     "t": "num",
     "q": "Câți kilomoli de trioxid de sulf (SO₃) sunt în 800 kg de SO₃?",
     "a": 10,
-    "e": "M = 32 + 3 · 16 = 80 → 80 kg/kmol; n = 800 / 80 = 10 kmol."
+    "e": "M = 32 + 3 · 16 = 80 → 80 kg/kmol; n = 800 / 80 = 10 kmol.",
+    "g": {
+     "80": "80 kg/kmol este masa molară. Mai împarte masa dată la ea.",
+     "64000": "Ai înmulțit. Numărul de kilomoli este masa împărțită la masa molară.",
+     "16.666667": "Ai socotit un singur oxigen. În SO₃ sunt trei.",
+     "16.7": "Ai socotit un singur oxigen. În SO₃ sunt trei.",
+     "16.67": "Ai socotit un singur oxigen. În SO₃ sunt trei."
+    }
    },
    {
     "id": "mm-4",
@@ -9419,7 +10002,8 @@ window.BANK = {
     "t": "tf",
     "q": "72,264 · 10²³ molecule de oxigen (O₂) cântăresc 38,4 g.",
     "a": false,
-    "e": "72,264 / 6,022 = 12 mol; 12 · 32 = 384 g, nu 38,4 g."
+    "e": "72,264 / 6,022 = 12 mol; 12 · 32 = 384 g, nu 38,4 g.",
+    "g": "Numărul de moli e bun: 12. Verifică înmulțirea 12 · 32 și locul virgulei."
    },
    {
     "id": "mm-5",
@@ -9434,7 +10018,11 @@ window.BANK = {
      "n = m + M"
     ],
     "a": 2,
-    "e": "n = m / M (mol = g : g/mol)."
+    "e": "n = m / M (mol = g : g/mol).",
+    "g": {
+     "0": "Ai înmulțit. Dacă un mol cântărește M, împarți masa la M ca să vezi câți moli sunt.",
+     "1": "Ai răsturnat raportul. O masă mai mare înseamnă mai mulți moli, deci m stă sus."
+    }
    },
    {
     "id": "mm-6",
@@ -9469,7 +10057,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți moli de oxigen (O₂) sunt în 1280 g de oxigen?",
     "a": 40,
-    "e": "M(O₂) = 32 g/mol; 1280 / 32 = 40 mol."
+    "e": "M(O₂) = 32 g/mol; 1280 / 32 = 40 mol.",
+    "g": {
+     "80": "Ai împărțit la 16. Molecula de oxigen are doi atomi, deci masa ei e dublă.",
+     "40960": "Ai înmulțit. Numărul de moli este masa împărțită la masa molară."
+    }
    },
    {
     "id": "mm-8",
@@ -9478,7 +10070,8 @@ window.BANK = {
     "t": "tf",
     "q": "Amestecul echimolar conține aceeași masă din fiecare componentă.",
     "a": false,
-    "e": "Conține același număr de moli din fiecare componentă; masele diferă."
+    "e": "Conține același număr de moli din fiecare componentă; masele diferă.",
+    "g": "„Echimolar” înseamnă moli egali. Un mol de fier și unul de carbon cântăresc diferit."
    }
   ],
   "unit": "chimie-7-u4"
@@ -9501,7 +10094,10 @@ window.BANK = {
      "un ion"
     ],
     "a": 1,
-    "e": "Cuiul e corpul; fierul e substanța."
+    "e": "Cuiul e corpul; fierul e substanța.",
+    "g": {
+     "0": "Substanța e fierul. Cuiul e obiectul făcut din ea."
+    }
    },
    {
     "id": "u1a-m2",
@@ -9510,7 +10106,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gazele au volum propriu.",
     "a": false,
-    "e": "Gazele nu au volum și nici formă proprii: umplu tot spațiul."
+    "e": "Gazele nu au volum și nici formă proprii: umplu tot spațiul.",
+    "g": "Volum propriu au solidele și lichidele. Un gaz umple tot vasul în care îl pui."
    },
    {
     "id": "u1a-m3",
@@ -9525,7 +10122,10 @@ window.BANK = {
      "moleculă"
     ],
     "a": 1,
-    "e": "Substanța folosită la obiecte utile e material."
+    "e": "Substanța folosită la obiecte utile e material.",
+    "g": {
+     "0": "Corp e masa sau scaunul. Lemnul e din ce sunt făcute."
+    }
    },
    {
     "id": "u1a-m4",
@@ -9549,7 +10149,11 @@ window.BANK = {
      "aurul"
     ],
     "a": 2,
-    "e": "Glicerina e organică."
+    "e": "Glicerina conține carbon, ca toate substanțele organice.",
+    "g": {
+     "1": "Oxigenul e un element. Substanțele organice conțin carbon.",
+     "0": "Apa e în toate ființele, dar nu conține carbon, deci nu e organică."
+    }
    },
    {
     "id": "u1a-1",
@@ -9564,7 +10168,10 @@ window.BANK = {
      "o substanță pură fără corp"
     ],
     "a": 0,
-    "e": "Apa din pahar e corpul; apa (H₂O) e substanța."
+    "e": "Apa din pahar e corpul; apa (H₂O) e substanța.",
+    "g": {
+     "3": "Paharul conține o cantitate anume, cu volum și masă: acesta e un corp."
+    }
    },
    {
     "id": "u1a-2",
@@ -9588,7 +10195,10 @@ window.BANK = {
      "corpul"
     ],
     "a": 1,
-    "e": "Definiția moleculei din manual."
+    "e": "Definiția moleculei din manual.",
+    "g": {
+     "0": "Atomul singur nu mai păstrează proprietățile: un atom de oxigen nu e apă."
+    }
    },
    {
     "id": "u1a-4",
@@ -9638,7 +10248,10 @@ window.BANK = {
      "fierul"
     ],
     "a": 0,
-    "e": "Proteinele, glucidele, grăsimile, vitaminele sunt organice."
+    "e": "Proteinele, glucidele, grăsimile, vitaminele sunt organice.",
+    "g": {
+     "2": "Apa e în toate ființele, dar nu conține carbon, deci nu e organică."
+    }
    },
    {
     "id": "u1a-7",
@@ -9653,7 +10266,7 @@ window.BANK = {
      "sarea"
     ],
     "a": 0,
-    "e": "Siliciul, alături de metale."
+    "e": "Siliciul este semiconductor: lasă curentul să treacă doar în anumite condiții."
    },
    {
     "id": "u1a-8",
@@ -9685,7 +10298,7 @@ window.BANK = {
      "aurul"
     ],
     "a": 1,
-    "e": "Mercurul."
+    "e": "Toate celelalte metale obișnuite sunt solide la temperatura camerei."
    },
    {
     "id": "u5b-m2",
@@ -9694,7 +10307,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cuprul este alb-argintiu.",
     "a": false,
-    "e": "Corect: cuprul e arămiu."
+    "e": "Cuprul e arămiu. Cuprul și aurul sunt printre puținele metale colorate.",
+    "g": "Aproape toate metalele sunt argintii, dar cuprul și aurul sunt colorate."
    },
    {
     "id": "u5b-m3",
@@ -9709,7 +10323,10 @@ window.BANK = {
      "sulful"
     ],
     "a": 1,
-    "e": "Bromul."
+    "e": "Bromul e un lichid brun-roșcat. Celelalte nemetale sunt solide sau gaze.",
+    "g": {
+     "2": "Iodul e solid. Cel lichid e brun-roșcat și fumegă."
+    }
    },
    {
     "id": "u5b-m4",
@@ -9724,7 +10341,10 @@ window.BANK = {
      "plumbul"
     ],
     "a": 0,
-    "e": "Cu + Sn."
+    "e": "Bronzul e cupru cu staniu. Cuprul cu zinc dă alama.",
+    "g": {
+     "2": "Cuprul cu zinc dă alama. Bronzul e cu alt metal."
+    }
    },
    {
     "id": "u5b-m5",
@@ -9733,7 +10353,13 @@ window.BANK = {
     "t": "num",
     "q": "Un aliaj de 500 g are 80% fier. Câte grame de fier (g)?",
     "a": 400,
-    "e": "80 · 500 / 100 = 400 g."
+    "e": "80 · 500 / 100 = 400 g.",
+    "g": {
+     "100": "100 g este restul aliajului. Se cere fierul.",
+     "40000": "Ai uitat să împarți la 100. 80% înseamnă 80 g la fiecare 100 g.",
+     "80": "80 g sunt în 100 g de aliaj. Aici ai 500 g.",
+     "625": "Ai împărțit la 0,8. Fierul e o parte din aliaj, deci e mai puțin de 500 g."
+    }
    },
    {
     "id": "u5b-1",
@@ -9748,7 +10374,10 @@ window.BANK = {
      "mercur, osmiu"
     ],
     "a": 0,
-    "e": "Densitate sub 5 g/cm³."
+    "e": "Densitate sub 5 g/cm³.",
+    "g": {
+     "1": "Plumbul e printre cele mai grele. De aceea se spune „greu ca plumbul”."
+    }
    },
    {
     "id": "u5b-2",
@@ -9772,7 +10401,10 @@ window.BANK = {
      "se dizolvă"
     ],
     "a": 1,
-    "e": "Maleabil = foi."
+    "e": "Ductil: se trage în fire. Maleabil: se trage în foi.",
+    "g": {
+     "0": "Foi se fac dintr-un metal maleabil. Ductil ține de fire."
+    }
    },
    {
     "id": "u5b-4",
@@ -9781,7 +10413,7 @@ window.BANK = {
     "t": "tf",
     "q": "Grafitul conduce curentul electric.",
     "a": true,
-    "e": "Excepția dintre nemetale."
+    "e": "E o excepție: nemetalele, de obicei, nu conduc curentul."
    },
    {
     "id": "u5b-5",
@@ -9846,7 +10478,10 @@ window.BANK = {
      "aluminiu"
     ],
     "a": 0,
-    "e": "Fier + carbon."
+    "e": "Oțelul e fier cu puțin carbon, care îl face mai dur.",
+    "g": {
+     "2": "Fierul cu cupru nu e oțel. Oțelul conține un nemetal, în cantitate mică."
+    }
    }
   ],
   "unit": "chimie-7-u5"
@@ -9869,7 +10504,10 @@ window.BANK = {
      "1 electron pe stratul K"
     ],
     "a": 1,
-    "e": "Heliul are 2 electroni pe stratul K, care e plin: dublet."
+    "e": "Heliul are 2 electroni pe stratul K, care e plin: dublet.",
+    "g": {
+     "0": "Octet înseamnă 8. Heliul are doar 2 electroni, pe stratul K."
+    }
    },
    {
     "id": "ip-m2",
@@ -9887,7 +10525,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți electroni are ionul Na⁺ (sodiul are Z = 11)?",
     "a": 10,
-    "e": "Atomul are 11 electroni; cedează unul și rămân 10."
+    "e": "Atomul are 11 electroni; cedează unul și rămân 10.",
+    "g": {
+     "11": "11 are atomul neutru. Ionul Na⁺ a pierdut un electron.",
+     "12": "Ai adăugat un electron. Plusul arată că a pierdut unul, deci au rămas mai puțini."
+    }
    },
    {
     "id": "ip-m4",
@@ -9902,7 +10544,10 @@ window.BANK = {
      "simbolul elementului"
     ],
     "a": 1,
-    "e": "Doar electronii se schimbă (11 → 10). Nucleul rămâne același."
+    "e": "Doar electronii se schimbă (11 → 10). Nucleul rămâne același.",
+    "g": {
+     "0": "Dacă s-ar schimba protonii, ar deveni alt element. La ionizare nucleul nu se atinge."
+    }
    },
    {
     "id": "ip-m5",
@@ -9917,7 +10562,11 @@ window.BANK = {
      "calciul"
     ],
     "a": 1,
-    "e": "Ca (20 e⁻) cedează 2 electroni și rămâne cu 18, ca argonul."
+    "e": "Ca (20 e⁻) cedează 2 electroni și rămâne cu 18, ca argonul.",
+    "g": {
+     "0": "Ca neonul e Mg²⁺, cu 10 electroni. Calciul pornește de la 20.",
+     "3": "Calciul are 20 de electroni; ionul a pierdut 2."
+    }
    },
    {
     "id": "ip-m6",
@@ -9926,7 +10575,8 @@ window.BANK = {
     "t": "tf",
     "q": "Atomii cu 1, 2 sau 3 electroni de valență formează de obicei ioni negativi.",
     "a": false,
-    "e": "Ei cedează electronii de valență și formează ioni pozitivi: sunt metale."
+    "e": "Ei cedează electronii de valență și formează ioni pozitivi: sunt metale.",
+    "g": "Celor cu 1, 2 sau 3 electroni le e mai ușor să-i cedeze. Rămân cu plus."
    },
    {
     "id": "ip-1",
@@ -9941,7 +10591,12 @@ window.BANK = {
      "Mg → Mg²⁺ + e⁻"
     ],
     "a": 2,
-    "e": "Magneziul (K 2, L 8, M 2) cedează cei 2 electroni de valență: Mg²⁺ + 2e⁻."
+    "e": "Magneziul (K 2, L 8, M 2) cedează cei 2 electroni de valență: Mg²⁺ + 2e⁻.",
+    "g": {
+     "1": "Minusul ar arăta că a primit electroni. Magneziul e metal, deci îi cedează.",
+     "0": "Magneziul are 2 electroni pe ultimul strat și îi cedează pe amândoi.",
+     "3": "Sarcina e bună, dar numără electronii: pentru 2+ pleacă doi."
+    }
    },
    {
     "id": "ip-2",
@@ -9950,7 +10605,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un ion pozitiv are mai mulți electroni decât protoni.",
     "a": false,
-    "e": "Invers: ionul pozitiv are mai puțini electroni decât protoni (de aceea sarcina e pozitivă)."
+    "e": "Invers: ionul pozitiv are mai puțini electroni decât protoni (de aceea sarcina e pozitivă).",
+    "g": "Plusul nu vine din electroni în plus. Electronii sunt negativi: când pleacă, rămâne plus."
    },
    {
     "id": "ip-3",
@@ -9959,7 +10615,11 @@ window.BANK = {
     "t": "num",
     "q": "Ionul Al³⁺ are 13 protoni. Câți electroni are?",
     "a": 10,
-    "e": "13 − 3 = 10 electroni (a cedat 3)."
+    "e": "13 − 3 = 10 electroni (a cedat 3).",
+    "g": {
+     "13": "13 electroni are atomul neutru. Ionul a pierdut câțiva: vezi sarcina.",
+     "16": "Ai adăugat 3 electroni. Plusul arată că i-a pierdut."
+    }
    },
    {
     "id": "ip-4",
@@ -9974,7 +10634,11 @@ window.BANK = {
      "Li⁺, Na⁺, K⁺"
     ],
     "a": 0,
-    "e": "Na⁺, Mg²⁺ și Ne au câte 10 electroni. K⁺ are 18, Li⁺ are 2."
+    "e": "Na⁺, Mg²⁺ și Ne au câte 10 electroni. K⁺ are 18, Li⁺ are 2.",
+    "g": {
+     "1": "Toate au plus, dar numără electronii: K⁺ are 18, Na⁺ are 10.",
+     "3": "Sunt din aceeași grupă, dar au numere diferite de electroni: 2, 10 și 18."
+    }
    },
    {
     "id": "ip-5",
@@ -10015,7 +10679,10 @@ window.BANK = {
      "8 electroni de valență"
     ],
     "a": 1,
-    "e": "Caracter electropozitiv; din punct de vedere chimic, sunt metale."
+    "e": "Caracter electropozitiv; din punct de vedere chimic, sunt metale.",
+    "g": {
+     "0": "Electronegativ e cel care atrage electroni. Aici îi cedează."
+    }
    },
    {
     "id": "ip-7",
@@ -10033,7 +10700,11 @@ window.BANK = {
     "t": "num",
     "q": "Elementul Y formează ionul Y²⁺, izoelectronic cu neonul (10 e⁻). Care este numărul atomic al lui Y?",
     "a": 12,
-    "e": "Y²⁺ are 10 electroni; atomul avea cu 2 mai mult: 12. Y este magneziul."
+    "e": "Y²⁺ are 10 electroni; atomul avea cu 2 mai mult: 12. Y este magneziul.",
+    "g": {
+     "10": "10 electroni are ionul. Atomul avea și cei 2 electroni pierduți.",
+     "8": "Ai scăzut 2. Ionul pozitiv a pierdut electroni, deci atomul avea mai mulți."
+    }
    }
   ],
   "unit": "chimie-7-u4"
@@ -10065,7 +10736,10 @@ window.BANK = {
      "nu își completează octetul"
     ],
     "a": 1,
-    "e": "Cu metalul sodiu, clorul acceptă un electron și formează Cl⁻ (compus ionic)."
+    "e": "Cu metalul sodiu, clorul acceptă un electron și formează Cl⁻ (compus ionic).",
+    "g": {
+     "0": "Așa face clorul cu un nemetal. Sodiul e metal și îi cedează electronul."
+    }
    },
    {
     "id": "mo-m3",
@@ -10074,7 +10748,12 @@ window.BANK = {
     "t": "num",
     "q": "Câte perechi de electroni pune în comun atomul de azot în molecula de amoniac?",
     "a": 3,
-    "e": "Azotul are 5 electroni de valență; îi lipsesc 3 până la octet: 3 perechi cu 3 atomi de H."
+    "e": "Azotul are 5 electroni de valență; îi lipsesc 3 până la octet: 3 perechi cu 3 atomi de H.",
+    "g": {
+     "5": "5 sunt electronii de valență. Contează câți lipsesc până la 8.",
+     "8": "8 este octetul complet. Contează câți electroni lipsesc până la el.",
+     "1": "O pereche leagă un singur hidrogen. Azotului îi lipsesc mai mulți electroni până la 8."
+    }
    },
    {
     "id": "mo-m4",
@@ -10089,7 +10768,10 @@ window.BANK = {
      "H₂O"
     ],
     "a": 3,
-    "e": "H₂O are 3 atomi; celelalte au câte 2 (diatomice)."
+    "e": "H₂O are 3 atomi; celelalte au câte 2 (diatomice).",
+    "g": {
+     "2": "HCl are atomi diferiți, dar tot doi. Poliatomică înseamnă mai mult de doi."
+    }
    },
    {
     "id": "mo-m5",
@@ -10098,7 +10780,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți atomi sunt în 5 molecule de clor (Cl₂)?",
     "a": 10,
-    "e": "5 · 2 = 10 atomi."
+    "e": "5 · 2 = 10 atomi.",
+    "g": {
+     "5": "Atâtea molecule sunt. Fiecare are 2 atomi.",
+     "7": "Ai adunat 5 cu 2. Fiecare moleculă are câte 2 atomi, deci înmulțești."
+    }
    },
    {
     "id": "mo-m6",
@@ -10113,7 +10799,11 @@ window.BANK = {
      "clorul"
     ],
     "a": 1,
-    "e": "Bromul și apa sunt lichide; metanul și clorul sunt gaze; iodul e solid."
+    "e": "Bromul și apa sunt lichide; metanul și clorul sunt gaze; iodul e solid.",
+    "g": {
+     "2": "Iodul e solid, sub formă de cristale închise la culoare.",
+     "3": "Clorul e gaz, galben-verzui."
+    }
    },
    {
     "id": "mo-1",
@@ -10128,7 +10818,11 @@ window.BANK = {
      "8 electroni"
     ],
     "a": 1,
-    "e": "Oxigenul are 6 electroni de valență și îi lipsesc 2: pune în comun 2, câte unul cu fiecare H."
+    "e": "Oxigenul are 6 electroni de valență și îi lipsesc 2: pune în comun 2, câte unul cu fiecare H.",
+    "g": {
+     "2": "6 sunt electronii lui de valență. Pune în comun doar câți îi lipsesc până la 8.",
+     "0": "Molecula are doi atomi de hidrogen, iar oxigenul pune câte un electron pentru fiecare."
+    }
    },
    {
     "id": "mo-2",
@@ -10146,7 +10840,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți atomi de hidrogen sunt în 7 molecule de metan (CH₄)?",
     "a": 28,
-    "e": "Fiecare CH₄ are 4 atomi de H: 7 · 4 = 28."
+    "e": "Fiecare CH₄ are 4 atomi de H: 7 · 4 = 28.",
+    "g": {
+     "11": "Ai adunat 7 cu 4. Fiecare moleculă are câte 4 atomi de hidrogen, deci înmulțești.",
+     "35": "Ai numărat și carbonul. Întrebarea cere doar hidrogenul.",
+     "7": "Atâtea molecule sunt. Fiecare are câte 4 atomi de hidrogen."
+    }
    },
    {
     "id": "mo-4",
@@ -10181,7 +10880,8 @@ window.BANK = {
     "t": "tf",
     "q": "Compușii moleculari în stare pură conduc curentul electric.",
     "a": false,
-    "e": "În stare pură nu conduc: nu au ioni mobili."
+    "e": "În stare pură nu conduc: nu au ioni mobili.",
+    "g": "Curentul cere ioni sau electroni liberi. Zahărul și apa pură nu au."
    },
    {
     "id": "mo-6",
@@ -10196,7 +10896,11 @@ window.BANK = {
      "sunt formați din ioni"
     ],
     "a": 1,
-    "e": "Compușii ionici sunt solizi; cei moleculari pot fi gaze, lichide sau solizi."
+    "e": "Compușii ionici sunt solizi; cei moleculari pot fi gaze, lichide sau solizi.",
+    "g": {
+     "0": "Compușii ionici sunt toți solizi. Gândește-te la apă și la dioxidul de carbon.",
+     "3": "Din ioni sunt formați compușii ionici."
+    }
    },
    {
     "id": "mo-7",
@@ -10211,7 +10915,10 @@ window.BANK = {
      "o paranteză"
     ],
     "a": 1,
-    "e": "H–H, Cl–Cl: liniuța înseamnă o pereche de electroni pusă în comun."
+    "e": "H–H, Cl–Cl: liniuța înseamnă o pereche de electroni pusă în comun.",
+    "g": {
+     "0": "Un punct înseamnă un electron. Perechea are doi."
+    }
    },
    {
     "id": "mo-8",
@@ -10220,7 +10927,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți atomi are molecula de apă oxigenată (H₂O₂)?",
     "a": 4,
-    "e": "2 atomi de H + 2 atomi de O = 4."
+    "e": "2 atomi de H + 2 atomi de O = 4.",
+    "g": {
+     "2": "Ai numărat elementele sau un singur fel de atomi. Adună toți indicii.",
+     "3": "Trei atomi are apa, H₂O. Aici și oxigenul are indicele 2."
+    }
    }
   ],
   "unit": "chimie-7-u4"
@@ -10237,7 +10948,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți electroni are ionul Cl⁻ (clorul are Z = 17)?",
     "a": 18,
-    "e": "Atomul are 17 electroni; acceptă unul: 18."
+    "e": "Atomul are 17 electroni; acceptă unul: 18.",
+    "g": {
+     "17": "17 are atomul neutru. Ionul Cl⁻ a primit un electron.",
+     "16": "Ai scăzut un electron. Minusul arată că a primit unul."
+    }
    },
    {
     "id": "in-m2",
@@ -10252,7 +10967,10 @@ window.BANK = {
      "heliul"
     ],
     "a": 1,
-    "e": "Are 18 electroni, ca atomul de argon."
+    "e": "Are 18 electroni, ca atomul de argon.",
+    "g": {
+     "0": "Neonul are 10 electroni. Cl⁻ are 17 + 1."
+    }
    },
    {
     "id": "in-m3",
@@ -10267,7 +10985,12 @@ window.BANK = {
      "S⁻"
     ],
     "a": 2,
-    "e": "Are 6 electroni de valență, acceptă 2 până la octet: S²⁻."
+    "e": "Are 6 electroni de valență, acceptă 2 până la octet: S²⁻.",
+    "g": {
+     "0": "Ai cedat cei 6 electroni. E mai ușor să primească 2 decât să piardă 6.",
+     "1": "Sarcina e 2, dar semnul e invers: electronii primiți aduc minus.",
+     "3": "Cu un singur electron primit ar avea 7 pe ultimul strat. Până la octet mai trebuie unul."
+    }
    },
    {
     "id": "in-m4",
@@ -10291,7 +11014,11 @@ window.BANK = {
      "N + 5e⁻ → N⁵⁻"
     ],
     "a": 2,
-    "e": "Oxigenul are 6 electroni de valență și acceptă 2. Clorul acceptă 1, potasiul cedează 1, azotul acceptă 3."
+    "e": "Oxigenul are 6 electroni de valență și acceptă 2. Clorul acceptă 1, potasiul cedează 1, azotul acceptă 3.",
+    "g": {
+     "0": "Clorul are 7 electroni de valență: îi lipsește doar unul.",
+     "1": "Potasiul are un singur electron de valență, deci cedează doar unul."
+    }
    },
    {
     "id": "in-1",
@@ -10309,7 +11036,11 @@ window.BANK = {
     "t": "num",
     "q": "Ionul N³⁻ provine din atomul de azot (Z = 7). Câți electroni are?",
     "a": 10,
-    "e": "7 + 3 = 10 electroni, ca neonul."
+    "e": "7 + 3 = 10 electroni, ca neonul.",
+    "g": {
+     "4": "Ai scăzut 3 electroni. Minusul arată că i-a primit.",
+     "7": "7 are atomul neutru. Ionul a primit câțiva: vezi sarcina."
+    }
    },
    {
     "id": "in-3",
@@ -10350,7 +11081,10 @@ window.BANK = {
      "au deja octet"
     ],
     "a": 1,
-    "e": "Le lipsesc 3, 2 sau 1 electroni până la octet și îi acceptă."
+    "e": "Le lipsesc 3, 2 sau 1 electroni până la octet și îi acceptă.",
+    "g": {
+     "0": "Așa fac atomii cu 1, 2 sau 3 electroni. Celor cu 5–7 le e mai ușor să primească."
+    }
    },
    {
     "id": "in-5",
@@ -10359,7 +11093,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ionul pozitiv se formează prin acceptare de electroni.",
     "a": false,
-    "e": "Ionul pozitiv se formează prin cedare de electroni; prin acceptare se formează ionul negativ."
+    "e": "Ionul pozitiv se formează prin cedare de electroni; prin acceptare se formează ionul negativ.",
+    "g": "Electronii sunt negativi: când îi primește, atomul capătă minus."
    },
    {
     "id": "in-6",
@@ -10374,7 +11109,10 @@ window.BANK = {
      "Li⁺, F⁻, Ne"
     ],
     "a": 0,
-    "e": "K⁺, Ca²⁺ și Cl⁻ au câte 18 electroni."
+    "e": "K⁺, Ca²⁺ și Cl⁻ au câte 18 electroni.",
+    "g": {
+     "1": "Na⁺ are 10 electroni, iar celelalte două au 18."
+    }
    },
    {
     "id": "in-7",
@@ -10389,7 +11127,11 @@ window.BANK = {
      "−1"
     ],
     "a": 1,
-    "e": "Z = 16: K 2, L 8, M 6 → acceptă 2 electroni → X²⁻ (sulful)."
+    "e": "Z = 16: K 2, L 8, M 6 → acceptă 2 electroni → X²⁻ (sulful).",
+    "g": {
+     "0": "2 e bun, semnul nu: primește electroni, care sunt negativi.",
+     "2": "6 sunt electronii de pe ultimul strat. Îi vine mai ușor să primească 2."
+    }
    },
    {
     "id": "in-8",
@@ -10398,7 +11140,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți protoni are ionul S²⁻ (sulful are Z = 16)?",
     "a": 16,
-    "e": "La ionizare protonii nu se schimbă: 16. Electronii sunt 18."
+    "e": "La ionizare protonii nu se schimbă: 16. Electronii sunt 18.",
+    "g": {
+     "18": "Atâția electroni are ionul. Protonii nu se schimbă la ionizare.",
+     "14": "Ai scăzut 2. La ionizare se schimbă electronii, nu protonii."
+    }
    }
   ],
   "unit": "chimie-7-u4"
@@ -10421,7 +11167,11 @@ window.BANK = {
      "Na₂O₂"
     ],
     "a": 1,
-    "e": "Na (I), O (II) → Na₂O."
+    "e": "Na (I), O (II) → Na₂O.",
+    "g": {
+     "0": "NaO ar cere valențe egale. Sodiul are I, oxigenul II.",
+     "2": "Ai lăsat valența II la oxigen. În cruce, ea merge la sodiu."
+    }
    },
    {
     "id": "u5d-m2",
@@ -10439,7 +11189,12 @@ window.BANK = {
     "t": "num",
     "q": "Raportul de mase în CaO e Ca : O = x : 2. Cât e x?",
     "a": 5,
-    "e": "40 : 16 = 5 : 2."
+    "e": "40 : 16 = 5 : 2.",
+    "g": {
+     "40": "40 este masa calciului. Raportul 40 : 16 trebuie simplificat până când oxigenul ajunge 2.",
+     "2.5": "2,5 e raportul 40 : 16. Al doilea termen este 2, deci mai înmulțește.",
+     "1": "Atomii sunt 1 : 1, dar aici se compară masele: 40 și 16."
+    }
    },
    {
     "id": "u5d-m4",
@@ -10454,7 +11209,10 @@ window.BANK = {
      "neutru"
     ],
     "a": 1,
-    "e": "FeO · Fe₂O₃."
+    "e": "Fierul apare cu două valențe, II și III: Fe₃O₄ = FeO · Fe₂O₃.",
+    "g": {
+     "2": "Mixt înseamnă că fierul apare cu două valențe, II și III, în același oxid."
+    }
    },
    {
     "id": "u5d-1",
@@ -10469,7 +11227,11 @@ window.BANK = {
      "Fe₂O"
     ],
     "a": 1,
-    "e": "Fe (III), O (II) → Fe₂O₃."
+    "e": "Fe (III), O (II) → Fe₂O₃.",
+    "g": {
+     "0": "FeO e oxidul de fier (II). Aici valența e III.",
+     "2": "Ai lăsat valența III la fier. În cruce, ea merge la oxigen."
+    }
    },
    {
     "id": "u5d-2",
@@ -10493,7 +11255,10 @@ window.BANK = {
      "siliciură"
     ],
     "a": 1,
-    "e": "Nisipul."
+    "e": "Un atom de siliciu și doi de oxigen: „di-” înseamnă doi. Nisipul e format mai ales din el.",
+    "g": {
+     "0": "Sodiul are simbolul Na. Si vine de la siliciu."
+    }
    },
    {
     "id": "u5d-4",
@@ -10502,7 +11267,12 @@ window.BANK = {
     "t": "num",
     "q": "Câte grame de calciu sunt în 56 g de CaO? (Ca = 40, O = 16)",
     "a": 40,
-    "e": "56 − 16 = 40 g."
+    "e": "56 − 16 = 40 g.",
+    "g": {
+     "16": "16 g este oxigenul. Se cere calciul.",
+     "28": "Ai împărțit la 2. Atomii sunt egali ca număr, dar nu ca masă.",
+     "56": "56 g cântărește tot oxidul. Scade oxigenul."
+    }
    },
    {
     "id": "u5d-5",
@@ -10517,7 +11287,11 @@ window.BANK = {
      "12 : 16"
     ],
     "a": 0,
-    "e": "12 : 32 = 3 : 8."
+    "e": "12 : 32 = 3 : 8.",
+    "g": {
+     "1": "1 : 2 e raportul atomic. Cel de masă ține cont de 12 și 16.",
+     "2": "Ai socotit un singur oxigen. Sunt doi: 12 : 32."
+    }
    },
    {
     "id": "u5d-6",
@@ -10526,7 +11300,8 @@ window.BANK = {
     "t": "tf",
     "q": "H₂SO₄ este un oxid.",
     "a": false,
-    "e": "Corect: e un acid, cu trei elemente."
+    "e": "Corect: e un acid, cu trei elemente.",
+    "g": "Are oxigen, dar și hidrogen, și sulf. Un oxid are doar două elemente."
    },
    {
     "id": "u5d-7",
@@ -10567,7 +11342,10 @@ window.BANK = {
      "Fe și O₂"
     ],
     "a": 0,
-    "e": "Oxid mixt."
+    "e": "E oxid mixt: fierul are valența II în FeO și III în Fe₂O₃.",
+    "g": {
+     "3": "Fier și oxigen sunt elementele, dar aici fierul e deja legat, cu două valențe."
+    }
    }
   ],
   "unit": "chimie-7-u5"
@@ -10590,7 +11368,10 @@ window.BANK = {
      "mecanică"
     ],
     "a": 0,
-    "e": "O observi cu ochii."
+    "e": "O observi cu ochii.",
+    "g": {
+     "1": "Chimică ar fi dacă substanța s-ar transforma în alta. Gheața topită e tot apă."
+    }
    },
    {
     "id": "u1c-m2",
@@ -10599,7 +11380,8 @@ window.BANK = {
     "t": "tf",
     "q": "Sarea de bucătărie conduce curentul electric în stare solidă.",
     "a": false,
-    "e": "Becul nu s-a aprins: sarea (și sticla) nu conduc curentul."
+    "e": "Becul nu s-a aprins: sarea (și sticla) nu conduc curentul.",
+    "g": "Dizolvată în apă conduce, dar solidă nu: ionii stau pe loc."
    },
    {
     "id": "u1c-m3",
@@ -10608,7 +11390,14 @@ window.BANK = {
     "t": "num",
     "q": "Un corp are masa 30 g și volumul 10 cm³. Densitatea (g/cm³):",
     "a": 3,
-    "e": "30 / 10 = 3."
+    "e": "30 / 10 = 3.",
+    "g": {
+     "300": "Ai înmulțit. Densitatea este masa împărțită la volum.",
+     "0.333333": "Ai împărțit invers. Densitatea este masa împărțită la volum.",
+     "0.33": "Ai împărțit invers. Densitatea este masa împărțită la volum.",
+     "0.3": "Ai împărțit invers. Densitatea este masa împărțită la volum.",
+     "20": "Ai scăzut. Densitatea este masa împărțită la volum."
+    }
    },
    {
     "id": "u1c-m4",
@@ -10623,7 +11412,11 @@ window.BANK = {
      "solubilitatea"
     ],
     "a": 2,
-    "e": "Rugina e o substanță nouă."
+    "e": "Rugina e o substanță nouă.",
+    "g": {
+     "3": "La dizolvare, substanța rămâne aceeași. Caută unde apare una nouă.",
+     "1": "Densitatea se măsoară fără să schimbi substanța, deci e fizică."
+    }
    },
    {
     "id": "u1c-m5",
@@ -10647,7 +11440,11 @@ window.BANK = {
      "gustul și mirosul"
     ],
     "a": 1,
-    "e": "Se determină cu instrumente."
+    "e": "Se determină cu instrumente.",
+    "g": {
+     "0": "Culoarea și mirosul le observi cu simțurile, fără instrumente.",
+     "2": "Arderea și ruginirea dau substanțe noi, deci sunt chimice."
+    }
    },
    {
     "id": "u1c-2",
@@ -10662,7 +11459,10 @@ window.BANK = {
      "se dizolvă în apă"
     ],
     "a": 1,
-    "e": "Plasticitate = deformare fără revenire."
+    "e": "Plasticitate = deformare fără revenire.",
+    "g": {
+     "0": "Revenirea la forma inițială este elasticitatea."
+    }
    },
    {
     "id": "u1c-3",
@@ -10697,7 +11497,14 @@ window.BANK = {
     "t": "num",
     "q": "Un cub de metal are masa 70 g și volumul 10 cm³. Densitatea (g/cm³):",
     "a": 7,
-    "e": "70 / 10 = 7 g/cm³."
+    "e": "70 / 10 = 7 g/cm³.",
+    "g": {
+     "700": "Ai înmulțit. Densitatea este masa împărțită la volum.",
+     "0.142857": "Ai împărțit invers. Densitatea este masa împărțită la volum.",
+     "0.14": "Ai împărțit invers. Densitatea este masa împărțită la volum.",
+     "0.143": "Ai împărțit invers. Densitatea este masa împărțită la volum.",
+     "60": "Ai scăzut. Densitatea este masa împărțită la volum."
+    }
    },
    {
     "id": "u1c-5",
@@ -10730,7 +11537,10 @@ window.BANK = {
      "se măsoară cu cântarul"
     ],
     "a": 1,
-    "e": "Se schimbă tipul atomilor și raportul dintre ei."
+    "e": "Se schimbă tipul atomilor și raportul dintre ei.",
+    "g": {
+     "0": "Așa e la proprietățile fizice. Gândește-te la fierul care ruginește."
+    }
    },
    {
     "id": "u1c-8",
@@ -10739,7 +11549,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gustul se folosește pentru a recunoaște orice substanță din laborator.",
     "a": false,
-    "e": "Doar la alimente; în laborator e interzis."
+    "e": "Doar la alimente; în laborator e interzis.",
+    "g": "La mâncare da. În laborator, o substanță necunoscută poate fi otravă."
    }
   ],
   "unit": "chimie-7-u1"
@@ -10762,7 +11573,11 @@ window.BANK = {
      "SO₃"
     ],
     "a": 0,
-    "e": "Fără hidrogen."
+    "e": "Radicalul e ce rămâne din acid după ce scoți tot hidrogenul.",
+    "g": {
+     "1": "HSO₄ păstrează un hidrogen. Radicalul acidului rămâne fără niciunul.",
+     "2": "S e radicalul acidului sulfhidric, H₂S. Aici rămâne și oxigenul."
+    }
    },
    {
     "id": "u5g-m2",
@@ -10771,7 +11586,12 @@ window.BANK = {
     "t": "num",
     "q": "Valența radicalului fosfat (PO₄) este:",
     "a": 3,
-    "e": "H₃PO₄ are trei atomi de H."
+    "e": "H₃PO₄ are trei atomi de H.",
+    "g": {
+     "4": "4 e indicele oxigenului. Valența radicalului o dă numărul atomilor de hidrogen din acid.",
+     "5": "Atâta e valența fosforului. A radicalului o dă numărul atomilor de hidrogen din acid.",
+     "1": "1 ar fi dacă acidul ar avea un singur hidrogen. Numără-i în H₃PO₄."
+    }
    },
    {
     "id": "u5g-m3",
@@ -10786,7 +11606,10 @@ window.BANK = {
      "Ca(CO₃)₂"
     ],
     "a": 0,
-    "e": "Ca (II), CO₃ (II)."
+    "e": "Ca are valența II, iar CO₃ tot II, deci ajunge câte unul din fiecare.",
+    "g": {
+     "3": "Valențele sunt egale, II și II, deci ajunge câte unul din fiecare."
+    }
    },
    {
     "id": "u5g-m4",
@@ -10836,7 +11659,11 @@ window.BANK = {
      "sulfhidrați"
     ],
     "a": 1,
-    "e": "Acizi -os → -it."
+    "e": "La acizii în „-os”, sarea se termină în „-it”: sulfuros, sulfit.",
+    "g": {
+     "0": "Sulfații vin de la acidul sulfuric: „-ic” devine „-at”.",
+     "2": "Sulfurile vin de la acidul sulfhidric: „-hidric” devine „-ură”."
+    }
    },
    {
     "id": "u5g-3",
@@ -10851,7 +11678,11 @@ window.BANK = {
      "Al₂SO₄"
     ],
     "a": 0,
-    "e": "Regula în cruce: Al (III), SO₄ (II)."
+    "e": "Regula în cruce: Al (III), SO₄ (II).",
+    "g": {
+     "2": "Ai lăsat fiecăruia valența lui. În cruce înseamnă că o ia pe a celuilalt.",
+     "1": "1 : 1 ar cere valențe egale. Aici sunt III și II."
+    }
    },
    {
     "id": "u5g-4",
@@ -10860,7 +11691,12 @@ window.BANK = {
     "t": "num",
     "q": "Masa molară a CaCO₃ (Ca = 40, C = 12, O = 16), în g/mol:",
     "a": 100,
-    "e": "40 + 12 + 48 = 100."
+    "e": "40 + 12 + 48 = 100.",
+    "g": {
+     "68": "Ai socotit un singur oxigen. Indicele 3 arată că sunt trei.",
+     "92": "Ai înmulțit carbonul cu 3. Indicele 3 e al oxigenului.",
+     "204": "Ai înmulțit toată suma cu 3. Indicele 3 e doar al oxigenului."
+    }
    },
    {
     "id": "u5g-5",
@@ -10884,7 +11720,7 @@ window.BANK = {
      "azotat de potasiu"
     ],
     "a": 0,
-    "e": "Sare de bucătărie."
+    "e": "Sarea gemă din mină este clorură de sodiu, adică sare de bucătărie."
    },
    {
     "id": "u5g-7",
@@ -10893,7 +11729,8 @@ window.BANK = {
     "t": "tf",
     "q": "NH₄Cl conține metal.",
     "a": false,
-    "e": "Corect: conține ionul amoniu."
+    "e": "Corect: conține ionul amoniu.",
+    "g": "E o excepție: în locul metalului stă ionul amoniu, NH₄⁺, format din nemetale."
    },
    {
     "id": "u5g-8",
@@ -10908,7 +11745,10 @@ window.BANK = {
      "NaOH"
     ],
     "a": 0,
-    "e": "Hidrogenocarbonat de sodiu."
+    "e": "E o sare acidă, cu un hidrogen păstrat: hidrogenocarbonat de sodiu.",
+    "g": {
+     "1": "Na₂CO₃ e soda de rufe. Cea de copt păstrează un hidrogen."
+    }
    }
   ],
   "unit": "chimie-7-u5"
@@ -10931,7 +11771,11 @@ window.BANK = {
      "evaporare"
     ],
     "a": 1,
-    "e": "Nisipul sedimentează."
+    "e": "Nisipul nu se dizolvă și e mai dens decât apa, deci se depune la fund.",
+    "g": {
+     "0": "Cristalizarea e pentru ce s-a dizolvat. Nisipul nu se dizolvă, cade la fund.",
+     "2": "Distilarea separă lichide sau substanțe dizolvate. Nisipul se depune singur."
+    }
    },
    {
     "id": "u1f-m2",
@@ -10940,7 +11784,7 @@ window.BANK = {
     "t": "tf",
     "q": "Filtratul este lichidul care trece prin hârtia de filtru.",
     "a": true,
-    "e": "Definiție."
+    "e": "Filtratul trece prin hârtie, iar solidul rămâne pe ea."
    },
    {
     "id": "u1f-m3",
@@ -10964,7 +11808,11 @@ window.BANK = {
      "separare cu pâlnia"
     ],
     "a": 2,
-    "e": "Apa se evaporă."
+    "e": "Apa se evaporă, iar sarea rămâne sub formă de cristale.",
+    "g": {
+     "1": "Sarea dizolvată trece prin filtru odată cu apa.",
+     "0": "Sarea dizolvată nu se depune la fund, oricât ai aștepta."
+    }
    },
    {
     "id": "u1f-m5",
@@ -10979,7 +11827,10 @@ window.BANK = {
      "mojarul"
     ],
     "a": 0,
-    "e": "Lichide nemiscibile."
+    "e": "Lichidele nu se amestecă, iar uleiul plutește. Robinetul pâlniei lasă apa să curgă prima.",
+    "g": {
+     "1": "Ambele sunt lichide și trec prin filtru. Uleiul plutește: folosește asta."
+    }
    },
    {
     "id": "u1f-1",
@@ -10994,7 +11845,10 @@ window.BANK = {
      "formă"
     ],
     "a": 1,
-    "e": "Solidul mai dens sedimentează."
+    "e": "Solidul mai dens sedimentează.",
+    "g": {
+     "3": "Forma nu contează: solidul cade la fund pentru că e mai dens decât lichidul."
+    }
    },
    {
     "id": "u1f-2",
@@ -11044,7 +11898,10 @@ window.BANK = {
      "solubilitate"
     ],
     "a": 1,
-    "e": "Substanțele fierb la temperaturi diferite."
+    "e": "Substanțele fierb la temperaturi diferite.",
+    "g": {
+     "0": "Pe densitate se bazează decantarea. Distilarea încălzește amestecul."
+    }
    },
    {
     "id": "u1f-5",
@@ -11059,7 +11916,10 @@ window.BANK = {
      "cristal"
     ],
     "a": 2,
-    "e": "Distilatul se colectează."
+    "e": "Reziduul rămâne în balon, iar distilatul se adună în alt vas.",
+    "g": {
+     "0": "Distilatul e ce s-a evaporat și s-a condensat, adunat în alt vas."
+    }
    },
    {
     "id": "u1f-6",
@@ -11068,7 +11928,8 @@ window.BANK = {
     "t": "tf",
     "q": "Decantarea și filtrarea schimbă starea de agregare a componentelor.",
     "a": false,
-    "e": "Corect: nu o schimbă; cristalizarea și distilarea o schimbă."
+    "e": "Corect: nu o schimbă; cristalizarea și distilarea o schimbă.",
+    "g": "La decantare și filtrare, nisipul rămâne solid, iar apa lichidă."
    },
    {
     "id": "u1f-7",
@@ -11092,7 +11953,8 @@ window.BANK = {
     "t": "tf",
     "q": "Apa cu sare dizolvată se separă prin filtrare simplă.",
     "a": false,
-    "e": "Corect: sarea dizolvată trece prin filtru; se folosește cristalizarea."
+    "e": "Corect: sarea dizolvată trece prin filtru; se folosește cristalizarea.",
+    "g": "Particulele dizolvate sunt mult mai mici decât porii hârtiei de filtru."
    }
   ],
   "unit": "chimie-7-u1"
@@ -11115,7 +11977,10 @@ window.BANK = {
      "gazos"
     ],
     "a": 1,
-    "e": "Compoziția diferă de la un loc la altul."
+    "e": "Compoziția diferă de la un loc la altul.",
+    "g": {
+     "0": "Omogen ar însemna la fel peste tot. În pământ vezi pietricele, rădăcini, nisip."
+    }
    },
    {
     "id": "u2b-m2",
@@ -11139,7 +12004,10 @@ window.BANK = {
      "aerul"
     ],
     "a": 1,
-    "e": "Calcar, cuarț, gips etc."
+    "e": "Calcar, cuarț, gips etc.",
+    "g": {
+     "0": "Humusul vine din plante și animale descompuse, deci e organic."
+    }
    },
    {
     "id": "u2b-m4",
@@ -11148,7 +12016,11 @@ window.BANK = {
     "t": "num",
     "q": "Pădurea dă de 10 ori mai mult oxigen decât porumbul. Ce suprafață de porumb înlocuiește 50 m² de pădure (m²)?",
     "a": 500,
-    "e": "10 · 50 = 500 m²."
+    "e": "10 · 50 = 500 m².",
+    "g": {
+     "5": "Ai împărțit. Porumbul dă mai puțin oxigen, deci îți trebuie o suprafață mai mare.",
+     "60": "Ai adunat 10. „De 10 ori” înseamnă înmulțit cu 10."
+    }
    },
    {
     "id": "u2b-1",
@@ -11172,7 +12044,10 @@ window.BANK = {
      "cuarțul"
     ],
     "a": 1,
-    "e": "Humusul."
+    "e": "Humusul, din plante și animale descompuse, hrănește plantele și face solul fertil.",
+    "g": {
+     "2": "Apa e necesară, dar hrana plantelor vine din altă parte: cea care dă culoarea închisă."
+    }
    },
    {
     "id": "u2b-3",
@@ -11209,7 +12084,10 @@ window.BANK = {
      "e gaz"
     ],
     "a": 0,
-    "e": "Formează soluții, mijloc de transport."
+    "e": "Formează soluții, mijloc de transport.",
+    "g": {
+     "1": "Ploaia trece prin pământ și dizolvă săruri și gaze pe drum."
+    }
    },
    {
     "id": "u2b-5",
@@ -11227,7 +12105,11 @@ window.BANK = {
     "t": "num",
     "q": "Ce suprafață de porumb (m²) înlocuiește oxigenul a 120 m² de pădure?",
     "a": 1200,
-    "e": "10 · 120 = 1200 m²."
+    "e": "10 · 120 = 1200 m².",
+    "g": {
+     "12": "Ai împărțit. Porumbul dă mai puțin oxigen, deci îți trebuie o suprafață mai mare.",
+     "130": "Ai adunat 10. „De 10 ori” înseamnă înmulțit cu 10."
+    }
    },
    {
     "id": "u2b-7",
@@ -11257,7 +12139,10 @@ window.BANK = {
      "microorganisme"
     ],
     "a": 1,
-    "e": "Substanțe minerale."
+    "e": "Se găsesc în scoarța Pământului și se extrag din ea; nu provin din viețuitoare.",
+    "g": {
+     "0": "Organice provin din viețuitoare. Acestea se scot din mină, ca rocile."
+    }
    }
   ],
   "unit": "chimie-7-u2"
@@ -11280,7 +12165,10 @@ window.BANK = {
      "iodul"
     ],
     "a": 1,
-    "e": "Sarea se dizolvă în apă."
+    "e": "Sarea se dizolvă în apă.",
+    "g": {
+     "0": "Apa e solventul: ea dizolvă. Solvatul e cel care se dizolvă."
+    }
    },
    {
     "id": "u2d-m2",
@@ -11304,7 +12192,10 @@ window.BANK = {
      "nisip"
     ],
     "a": 1,
-    "e": "Tinctura de iod: iod în alcool."
+    "e": "Tinctura de iod: iod în alcool.",
+    "g": {
+     "0": "În apă iodul rămâne aproape nedizolvat. Gândește-te la tinctura de la farmacie."
+    }
    },
    {
     "id": "u2d-m4",
@@ -11328,7 +12219,10 @@ window.BANK = {
      "mărunțirea"
     ],
     "a": 2,
-    "e": "Cei trei factori sunt mărunțirea, temperatura, agitarea."
+    "e": "Cei trei factori sunt mărunțirea, temperatura, agitarea.",
+    "g": {
+     "3": "Zahărul mărunt se dizolvă mai repede, deci mărunțirea contează."
+    }
    },
    {
     "id": "u2d-1",
@@ -11343,7 +12237,10 @@ window.BANK = {
      "organic"
     ],
     "a": 1,
-    "e": "Omogen."
+    "e": "Dizolvatul se împarte uniform în solvent, deci soluția arată la fel peste tot.",
+    "g": {
+     "0": "Eterogen ar fi dacă ai vedea sarea. Într-o soluție, totul arată la fel."
+    }
    },
    {
     "id": "u2d-2",
@@ -11389,7 +12286,10 @@ window.BANK = {
      "aerul"
     ],
     "a": 1,
-    "e": "Apoasă = apă."
+    "e": "„Apoasă” înseamnă că solventul, cel care dizolvă, este apa.",
+    "g": {
+     "0": "„Apoasă” vine de la apă."
+    }
    },
    {
     "id": "u2d-5",
@@ -11404,7 +12304,10 @@ window.BANK = {
      "deloc"
     ],
     "a": 1,
-    "e": "Creșterea temperaturii grăbește dizolvarea solidelor."
+    "e": "Creșterea temperaturii grăbește dizolvarea solidelor.",
+    "g": {
+     "2": "Încearcă la ceai: în cel fierbinte, zahărul dispare mult mai repede."
+    }
    },
    {
     "id": "u2d-6",
@@ -11428,7 +12331,10 @@ window.BANK = {
      "gazos"
     ],
     "a": 1,
-    "e": "Iodul nu se dizolvă în apă."
+    "e": "Iodul nu se dizolvă în apă.",
+    "g": {
+     "0": "Omogen ar fi dacă s-ar dizolva. Iodul rămâne vizibil în apă."
+    }
    },
    {
     "id": "u2d-8",
@@ -11443,7 +12349,10 @@ window.BANK = {
      "zahăr și apă"
     ],
     "a": 0,
-    "e": "Acidul acetic e dizolvatul."
+    "e": "Acidul acetic e dizolvatul.",
+    "g": {
+     "1": "Iodul în alcool este tinctura de iod."
+    }
    }
   ],
   "unit": "chimie-7-u2"
@@ -11466,7 +12375,10 @@ window.BANK = {
      "MₙAₘ"
     ],
     "a": 0,
-    "e": "Metal + OH."
+    "e": "O bază are un metal (M) și grupe OH, câte arată valența metalului.",
+    "g": {
+     "1": "HₙA e formula acizilor. Bazele au metal și grupe OH."
+    }
    },
    {
     "id": "u5z-m2",
@@ -11475,7 +12387,7 @@ window.BANK = {
     "t": "tf",
     "q": "Grafitul conduce curentul electric.",
     "a": true,
-    "e": "Excepția nemetalelor."
+    "e": "E o excepție: nemetalele, de obicei, nu conduc curentul."
    },
    {
     "id": "u5z-m3",
@@ -11484,7 +12396,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți moli sunt în 9,2 g de Na (Na = 23)? Răspunde în zecimi de mol (0,4 mol = 4).",
     "a": 4,
-    "e": "9,2 / 23 = 0,4 mol = 4 zecimi."
+    "e": "9,2 / 23 = 0,4 mol = 4 zecimi.",
+    "g": {
+     "0.4": "Rezultatul e bun în moli. Întrebarea îl cere în zecimi de mol.",
+     "2.5": "Ai împărțit invers. Împarte masa dată la masa unui mol, apoi scrie în zecimi.",
+     "40": "Ai mutat virgula prea mult. O zecime de mol este 0,1 mol."
+    }
    },
    {
     "id": "u5z-m4",
@@ -11499,7 +12416,11 @@ window.BANK = {
      "incoloră"
     ],
     "a": 0,
-    "e": "Zmeurie."
+    "e": "Fenolftaleina se colorează doar în baze, în roz-violet.",
+    "g": {
+     "3": "Incoloră e în acizi și în apă. În baze se colorează.",
+     "2": "Albastru devine turnesolul. Fenolftaleina are altă culoare."
+    }
    },
    {
     "id": "u5z-1",
@@ -11514,7 +12435,10 @@ window.BANK = {
      "sare"
     ],
     "a": 1,
-    "e": "Metal + OH."
+    "e": "Are un metal, Na, și grupa OH, deci e bază.",
+    "g": {
+     "0": "Oxizii au doar două elemente. Grupa OH arată altă clasă."
+    }
    },
    {
     "id": "u5z-2",
@@ -11529,7 +12453,10 @@ window.BANK = {
      "sare"
     ],
     "a": 3,
-    "e": "Carbonat de calciu."
+    "e": "Are un metal, Ca, și radicalul CO₃, deci e sare.",
+    "g": {
+     "0": "Are oxigen, dar și carbon, și calciu. Metal cu radical acid înseamnă altă clasă."
+    }
    },
    {
     "id": "u5z-3",
@@ -11564,7 +12491,8 @@ window.BANK = {
     "t": "tf",
     "q": "Bronzul este o substanță pură.",
     "a": false,
-    "e": "Corect: e aliaj, adică amestec."
+    "e": "Corect: e aliaj, adică amestec.",
+    "g": "E făcut din cupru și staniu topite împreună, deci e un amestec."
    },
    {
     "id": "u5z-5",
@@ -11573,7 +12501,12 @@ window.BANK = {
     "t": "num",
     "q": "Masa molară a H₂SO₄ (S = 32), în g/mol:",
     "a": 98,
-    "e": "2 + 32 + 64 = 98."
+    "e": "2 + 32 + 64 = 98.",
+    "g": {
+     "49": "Ai socotit câte un atom din fiecare. Ține cont de indicii 2 și 4.",
+     "97": "Ai socotit un singur hidrogen. Indicele lui este 2.",
+     "50": "Ai socotit un singur oxigen. Indicele lui este 4."
+    }
    },
    {
     "id": "u5z-6",
@@ -11588,7 +12521,11 @@ window.BANK = {
      "24 : 17"
     ],
     "a": 0,
-    "e": "24 : 32 = 3 : 4."
+    "e": "24 : 32 = 3 : 4.",
+    "g": {
+     "1": "Numără atomii de oxigen: sunt doi. Compară 24 cu 2 · 16.",
+     "2": "Ai socotit un singur oxigen. Sunt două grupe OH: 24 : 32."
+    }
    },
    {
     "id": "u5z-7",
@@ -11597,7 +12534,8 @@ window.BANK = {
     "t": "tf",
     "q": "O soluție cu pH 3 e bazică.",
     "a": false,
-    "e": "Corect: e acidă."
+    "e": "Sub 7 soluția e acidă, iar 3 e mult sub 7.",
+    "g": "Sub 7 e acid. Cu cât pH-ul e mai mic, cu atât e mai acid."
    },
    {
     "id": "u5z-8",
@@ -11612,7 +12550,11 @@ window.BANK = {
      "Al₂S₃"
     ],
     "a": 0,
-    "e": "Regula în cruce."
+    "e": "Al are valența III, iar SO₄ are II: în cruce, 2 atomi de Al și 3 radicali.",
+    "g": {
+     "2": "Ai lăsat fiecăruia valența lui. În cruce înseamnă că o ia pe a celuilalt.",
+     "3": "Al₂S₃ e sulfura. Sulfatul are radicalul SO₄."
+    }
    }
   ],
   "unit": "chimie-7-u5"
@@ -11635,7 +12577,10 @@ window.BANK = {
      "verde"
     ],
     "a": 1,
-    "e": "Observația din experiment."
+    "e": "Magneziul arde foarte luminos, de aceea nu te uiți direct la flacără.",
+    "g": {
+     "0": "Roșiatică e flacăra multor lucruri. Magneziul arde atât de tare, încât nu te poți uita la el."
+    }
    },
    {
     "id": "u5c-m2",
@@ -11659,7 +12604,11 @@ window.BANK = {
      "MₙAₘ"
     ],
     "a": 2,
-    "e": "Hidrogen + radical acid."
+    "e": "Un acid are hidrogen (H) și un radical acid (A).",
+    "g": {
+     "1": "M(OH)ₙ e o bază: are grupa OH. Acizii încep cu hidrogen.",
+     "3": "MₙAₘ e o sare: are metal. Acizii încep cu hidrogen."
+    }
    },
    {
     "id": "u5c-m4",
@@ -11674,7 +12623,10 @@ window.BANK = {
      "sare"
     ],
     "a": 3,
-    "e": "Metal + radical Cl."
+    "e": "Are un metal, Na, și un radical acid, Cl, deci e sare.",
+    "g": {
+     "2": "Acizii încep cu hidrogen, ca HCl. Aici, în locul lui e un metal."
+    }
    },
    {
     "id": "u5c-1",
@@ -11698,7 +12650,10 @@ window.BANK = {
      "evaporare"
     ],
     "a": 1,
-    "e": "Reacție chimică."
+    "e": "Magneziul se combină cu oxigenul din aer și apare oxidul de magneziu, un praf alb.",
+    "g": {
+     "0": "La topire ar rămâne magneziu. Aici apare o pulbere albă nouă."
+    }
    },
    {
     "id": "u5c-3",
@@ -11739,7 +12694,10 @@ window.BANK = {
      "CoCl₂"
     ],
     "a": 2,
-    "e": "Hidrogen + radical SO₄."
+    "e": "Începe cu hidrogen și are radicalul acid SO₄.",
+    "g": {
+     "1": "NaOH are grupa OH, deci e bază."
+    }
    },
    {
     "id": "u5c-5",
@@ -11754,7 +12712,10 @@ window.BANK = {
      "PbI₂"
     ],
     "a": 0,
-    "e": "Fier + oxigen."
+    "e": "Are doar două elemente, iar unul e oxigenul.",
+    "g": {
+     "1": "Ni(OH)₂ are grupa OH, deci e bază. Oxizii au doar oxigen și încă un element."
+    }
    },
    {
     "id": "u5c-6",
@@ -11763,7 +12724,7 @@ window.BANK = {
     "t": "tf",
     "q": "Bazele conțin grupe hidroxid (OH).",
     "a": true,
-    "e": "M(OH)ₙ."
+    "e": "Formula generală este M(OH)ₙ: un metal și grupe OH."
    },
    {
     "id": "u5c-7",
@@ -11778,7 +12739,10 @@ window.BANK = {
      "sare"
     ],
     "a": 3,
-    "e": "Plumb + radical I."
+    "e": "Are un metal, plumbul, și un radical acid, I.",
+    "g": {
+     "2": "Acizii încep cu hidrogen. Aici e un metal, plumbul."
+    }
    },
    {
     "id": "u5c-8",
@@ -11787,7 +12751,8 @@ window.BANK = {
     "t": "tf",
     "q": "Toți oxizii conțin hidrogen.",
     "a": false,
-    "e": "Corect: oxizii conțin oxigen și un alt element."
+    "e": "Corect: oxizii conțin oxigen și un alt element.",
+    "g": "„Oxid” vine de la oxigen. Hidrogen au acizii și bazele."
    }
   ],
   "unit": "chimie-7-u5"
@@ -11810,7 +12775,10 @@ window.BANK = {
      "H₂O"
     ],
     "a": 1,
-    "e": "N₂ are doar azot."
+    "e": "N₂ are atomi dintr-un singur element, azotul.",
+    "g": {
+     "0": "CO₂ are două elemente, carbon și oxigen, deci e compusă."
+    }
    },
    {
     "id": "u5a-m2",
@@ -11834,7 +12802,10 @@ window.BANK = {
      "oxizi"
     ],
     "a": 1,
-    "e": "Alotropie."
+    "e": "Forme alotropice: același element, cu atomii așezați diferit.",
+    "g": {
+     "0": "Compus ar însemna mai multe elemente. Amândouă sunt doar din carbon."
+    }
    },
    {
     "id": "u5a-m4",
@@ -11843,7 +12814,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți moli sunt în 24 g de carbon (C = 12)?",
     "a": 2,
-    "e": "n = 24 / 12 = 2 mol."
+    "e": "n = 24 / 12 = 2 mol.",
+    "g": {
+     "288": "Ai înmulțit. Numărul de moli este masa împărțită la masa unui mol.",
+     "0.5": "Ai împărțit invers. Împarte masa dată la masa unui mol.",
+     "12": "12 g cântărește un mol. Întrebarea este câți moli intră în 24 g."
+    }
    },
    {
     "id": "u5a-1",
@@ -11858,7 +12834,10 @@ window.BANK = {
      "unui amestec"
     ],
     "a": 1,
-    "e": "Definiția."
+    "e": "Simplă înseamnă un singur element, oricâți atomi ar avea molecula.",
+    "g": {
+     "0": "Din două elemente sunt substanțele compuse."
+    }
    },
    {
     "id": "u5a-2",
@@ -11908,7 +12887,11 @@ window.BANK = {
      "P₄"
     ],
     "a": 1,
-    "e": "Fier și sulf."
+    "e": "FeS are două elemente, fier și sulf.",
+    "g": {
+     "3": "P₄ are patru atomi, dar toți de fosfor. Compus cere elemente diferite.",
+     "2": "O₂ are doi atomi, dar din același element."
+    }
    },
    {
     "id": "u5a-5",
@@ -11917,7 +12900,7 @@ window.BANK = {
     "t": "tf",
     "q": "Ozonul și oxigenul sunt forme alotropice ale aceluiași element.",
     "a": true,
-    "e": "O₃ și O₂."
+    "e": "Amândouă sunt doar din oxigen: O₃ și O₂."
    },
    {
     "id": "u5a-6",
@@ -11932,7 +12915,10 @@ window.BANK = {
      "radio"
     ],
     "a": 1,
-    "e": "Filtru pentru ultraviolete."
+    "e": "Stratul de ozon oprește o mare parte din razele ultraviolete, care ne pot arde pielea.",
+    "g": {
+     "0": "Infraroșiile sunt căldura Soarelui și ajung la noi. Ozonul oprește razele care ard pielea."
+    }
    },
    {
     "id": "u5a-7",
@@ -11941,7 +12927,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți moli de carbon (C = 12) sunt în 12 g?",
     "a": 1,
-    "e": "12 / 12 = 1 mol."
+    "e": "12 / 12 = 1 mol.",
+    "g": {
+     "12": "12 g cântărește un mol. Întrebarea este câți moli sunt.",
+     "144": "Ai înmulțit. Numărul de moli este masa împărțită la masa unui mol.",
+     "0": "Când masa e egală cu masa unui mol, câtul nu e zero."
+    }
    },
    {
     "id": "u5a-8",
@@ -11950,7 +12941,8 @@ window.BANK = {
     "t": "tf",
     "q": "Diamantul conduce curentul electric.",
     "a": false,
-    "e": "Corect: grafitul conduce curentul; diamantul, nu."
+    "e": "Corect: grafitul conduce curentul; diamantul, nu.",
+    "g": "Grafitul din creion conduce. Diamantul e tot carbon, dar electronii lui sunt toți legați."
    }
   ],
   "unit": "chimie-7-u5"
@@ -11973,7 +12965,11 @@ window.BANK = {
      "m + V"
     ],
     "a": 1,
-    "e": "ρ = m / V."
+    "e": "Densitatea arată cât cântărește o unitate de volum: ρ = m / V.",
+    "g": {
+     "0": "Ai înmulțit. Densitatea arată câte grame are fiecare cm³, deci împarți la volum.",
+     "2": "Ai răsturnat fracția. Densitatea se măsoară în g/cm³, deci masa stă sus."
+    }
    },
    {
     "id": "u1z-m2",
@@ -11982,7 +12978,8 @@ window.BANK = {
     "t": "tf",
     "q": "Amestecul fierbe la aceeași temperatură ca substanța pură.",
     "a": false,
-    "e": "Corect: temperatura de fierbere diferă."
+    "e": "Corect: temperatura de fierbere diferă.",
+    "g": "Apa cu sare fierbe la altă temperatură decât apa curată."
    },
    {
     "id": "u1z-m3",
@@ -11997,7 +12994,10 @@ window.BANK = {
      "sublimarea"
     ],
     "a": 1,
-    "e": "Cărbunele rămâne pe filtru."
+    "e": "Cărbunele rămâne pe filtru.",
+    "g": {
+     "0": "Dacă evaporai întâi apa, sarea rămânea amestecată cu cărbunele."
+    }
    },
    {
     "id": "u1z-m4",
@@ -12006,7 +13006,12 @@ window.BANK = {
     "t": "num",
     "q": "Se topesc 100 g aliaj cu 90% Fe și 100 g aliaj cu 100% Fe. Procentul de Fe (%):",
     "a": 95,
-    "e": "(90 + 100) / 200 · 100 = 95%."
+    "e": "(90 + 100) / 200 · 100 = 95%.",
+    "g": {
+     "190": "190 g este tot fierul. El se află în 200 g de aliaj, deci mai faci procentul.",
+     "100": "Primul aliaj are doar 90% fier, deci amestecul nu poate fi pur.",
+     "90": "90% are doar primul aliaj. Al doilea e fier curat și ridică procentul."
+    }
    },
    {
     "id": "u1z-1",
@@ -12021,7 +13026,10 @@ window.BANK = {
      "corpuri"
     ],
     "a": 1,
-    "e": "Anorganice."
+    "e": "Sunt metale: nu conțin carbon, deci sunt anorganice.",
+    "g": {
+     "0": "Substanțele organice conțin carbon. Metalele nu."
+    }
    },
    {
     "id": "u1z-2",
@@ -12030,7 +13038,7 @@ window.BANK = {
     "t": "tf",
     "q": "Fenomenele chimice modifică compoziția substanțelor.",
     "a": true,
-    "e": "Reacții chimice."
+    "e": "Dintr-o substanță apare alta. La fenomenele fizice, substanța rămâne aceeași."
    },
    {
     "id": "u1z-3",
@@ -12065,7 +13073,12 @@ window.BANK = {
     "t": "num",
     "q": "Din 2,50 g de probă, 0,50 g sunt impurități. Puritatea (%):",
     "a": 80,
-    "e": "2,00 / 2,50 · 100 = 80%."
+    "e": "2,00 / 2,50 · 100 = 80%.",
+    "g": {
+     "20": "20% sunt impuritățile. Se cere partea pură.",
+     "0.8": "Raportul e bun. Mai înmulțește cu 100 pentru procente.",
+     "2": "2 g este masa pură. Procentul arată câte ar fi în 100 g."
+    }
    },
    {
     "id": "u1z-5",
@@ -12080,7 +13093,10 @@ window.BANK = {
      "magnetic"
     ],
     "a": 1,
-    "e": "Se obține o substanță neagră."
+    "e": "Se obține o substanță neagră.",
+    "g": {
+     "0": "Nu e doar topire: zahărul devine negru și amar, deci apare altă substanță."
+    }
    },
    {
     "id": "u1z-6",
@@ -12089,7 +13105,8 @@ window.BANK = {
     "t": "tf",
     "q": "Filtrarea separă componentele unui amestec omogen.",
     "a": false,
-    "e": "Corect: filtrarea se folosește la amestecuri eterogene solid-lichid."
+    "e": "Corect: filtrarea se folosește la amestecuri eterogene solid-lichid.",
+    "g": "La un amestec omogen, particulele sunt prea mici ca să le oprească filtrul."
    },
    {
     "id": "u1z-7",
@@ -12136,7 +13153,11 @@ window.BANK = {
      "Lavoisier"
     ],
     "a": 2,
-    "e": "Mendeleev a așezat cele 63 de elemente cunoscute și a lăsat locuri pentru elemente nedescoperite."
+    "e": "Mendeleev a așezat cele 63 de elemente cunoscute și a lăsat locuri pentru elemente nedescoperite.",
+    "g": {
+     "3": "Lavoisier a trăit cu un secol înainte și a studiat arderea și aerul.",
+     "0": "Döbereiner a grupat doar câte trei elemente. Tabelul complet a venit mai târziu."
+    }
    },
    {
     "id": "tp-m2",
@@ -12169,7 +13190,11 @@ window.BANK = {
      "metale alcalino-pământoase"
     ],
     "a": 1,
-    "e": "Grupa 17 (VII A): halogenii (F, Cl, Br, I)."
+    "e": "Grupa 17 (VII A): halogenii (F, Cl, Br, I).",
+    "g": {
+     "0": "Metalele alcaline sunt la celălalt capăt, în grupa 1.",
+     "2": "Gazele nobile sunt în grupa 18, chiar lângă."
+    }
    },
    {
     "id": "tp-m5",
@@ -12178,7 +13203,11 @@ window.BANK = {
     "t": "num",
     "q": "În ce perioadă se află elementul cu configurația K 2, L 8, M 5?",
     "a": 3,
-    "e": "Are 3 straturi ocupate → perioada 3 (este fosforul)."
+    "e": "Are 3 straturi ocupate → perioada 3 (este fosforul).",
+    "g": {
+     "15": "15 este grupa sau numărul de electroni. Perioada numără straturile.",
+     "5": "Atâția electroni are ultimul strat. Perioada numără straturile ocupate."
+    }
    },
    {
     "id": "tp-m6",
@@ -12187,7 +13216,12 @@ window.BANK = {
     "t": "num",
     "q": "În ce grupă (numerotarea 1–18) se află elementul cu configurația K 2, L 6?",
     "a": 16,
-    "e": "6 electroni pe ultimul strat → grupa VI A = 16 (6 + 10). Este oxigenul."
+    "e": "6 electroni pe ultimul strat → grupa VI A = 16 (6 + 10). Este oxigenul.",
+    "g": {
+     "6": "Aceasta e numerotarea veche, VI A. În numerotarea 1–18 adaugi 10.",
+     "8": "8 sunt toți electronii. Grupa vine doar din cei de pe ultimul strat.",
+     "2": "2 este perioada: numărul de straturi. Grupa vine din electronii de pe ultimul strat."
+    }
    },
    {
     "id": "tp-1",
@@ -12205,7 +13239,8 @@ window.BANK = {
     "t": "tf",
     "q": "Elementul care are 5 electroni pe stratul L este în perioada 5.",
     "a": false,
-    "e": "Ultimul strat e L, deci are 2 straturi: perioada 2 (este azotul). Cei 5 electroni dau grupa 15."
+    "e": "Ultimul strat e L, deci are 2 straturi: perioada 2 (este azotul). Cei 5 electroni dau grupa 15.",
+    "g": "5 sunt electronii de pe ultimul strat și dau grupa. Perioada numără straturile: K și L."
    },
    {
     "id": "tp-3",
@@ -12220,7 +13255,11 @@ window.BANK = {
      "grupa 3, perioada 7"
     ],
     "a": 1,
-    "e": "M e al treilea strat → perioada 3; 7 electroni → grupa VII A = 17. Este clorul."
+    "e": "M e al treilea strat → perioada 3; 7 electroni → grupa VII A = 17. Este clorul.",
+    "g": {
+     "0": "7 e numerotarea veche, VII A. În numerotarea 1–18 adaugi 10.",
+     "2": "Ai schimbat rolurile: M e al treilea strat, deci perioada este 3."
+    }
    },
    {
     "id": "tp-4",
@@ -12229,7 +13268,13 @@ window.BANK = {
     "t": "num",
     "q": "Un element se află în perioada 3, grupa 2. Care este numărul lui atomic Z?",
     "a": 12,
-    "e": "3 straturi, 2 electroni pe ultimul: K 2, L 8, M 2 → 12 electroni, Z = 12 (magneziul)."
+    "e": "3 straturi, 2 electroni pe ultimul: K 2, L 8, M 2 → 12 electroni, Z = 12 (magneziul).",
+    "g": {
+     "5": "Ai adunat perioada cu grupa. Umple straturile: K, L pline, apoi M.",
+     "32": "Ai lipit cifrele. Umple straturile: K, L pline, apoi M.",
+     "10": "10 electroni sunt pe K și L. Lipsesc cei de pe ultimul strat.",
+     "13": "Ai pus 3 electroni pe ultimul strat. 3 e perioada; grupa arată electronii de pe ultimul strat."
+    }
    },
    {
     "id": "tp-5",
@@ -12270,7 +13315,11 @@ window.BANK = {
      "18"
     ],
     "a": 3,
-    "e": "18 grupe: 8 principale (A) și 10 secundare (B). Rândurile (perioadele) sunt 7."
+    "e": "18 grupe: 8 principale (A) și 10 secundare (B). Rândurile (perioadele) sunt 7.",
+    "g": {
+     "0": "7 sunt perioadele, adică rândurile. Grupele sunt coloanele.",
+     "1": "8 sunt doar grupele principale. Mai sunt și cele secundare."
+    }
    },
    {
     "id": "tp-7",
@@ -12294,7 +13343,11 @@ window.BANK = {
      "este în grupa 5"
     ],
     "a": 1,
-    "e": "K 2, L 8, M 5 = 15 electroni, deci Z = 15 (fosforul), grupa 15, perioada 3."
+    "e": "K 2, L 8, M 5 = 15 electroni, deci Z = 15 (fosforul), grupa 15, perioada 3.",
+    "g": {
+     "0": "5 sunt doar electronii de pe ultimul strat. Mai sunt și cei de pe K și L.",
+     "3": "5 e numerotarea veche, V A. În numerotarea 1–18 adaugi 10."
+    }
    }
   ],
   "unit": "chimie-7-u3"
@@ -12317,7 +13370,10 @@ window.BANK = {
      "masa atomului"
     ],
     "a": 1,
-    "e": "Definiția din manual. Depinde de electronii de valență."
+    "e": "Definiția din manual. Depinde de electronii de valență.",
+    "g": {
+     "0": "Numărul de protoni este Z. Valența vine din electronii de pe ultimul strat."
+    }
    },
    {
     "id": "va-m2",
@@ -12341,7 +13397,10 @@ window.BANK = {
      "XIII"
     ],
     "a": 2,
-    "e": "Cifra unităților din 13 este 3: valența III."
+    "e": "Cifra unităților din 13 este 3: valența III.",
+    "g": {
+     "3": "XIII e numărul grupei. Valența e dată de cifra unităților."
+    }
    },
    {
     "id": "va-m4",
@@ -12365,7 +13424,10 @@ window.BANK = {
      "I"
     ],
     "a": 1,
-    "e": "18 − 15 = 3: valența III (ca la azot în NH₃)."
+    "e": "18 − 15 = 3: valența III (ca la azot în NH₃).",
+    "g": {
+     "0": "V e valența maximă, față de oxigen. Față de hidrogen se scade din 18."
+    }
    },
    {
     "id": "va-m6",
@@ -12380,7 +13442,10 @@ window.BANK = {
      "VIII"
     ],
     "a": 2,
-    "e": "Grupa 16 → cifra unităților 6 → valența VI."
+    "e": "Grupa 16 → cifra unităților 6 → valența VI.",
+    "g": {
+     "0": "II e valența față de hidrogen: 18 − 16. Față de oxigen e cifra unităților grupei."
+    }
    },
    {
     "id": "va-1",
@@ -12430,7 +13495,10 @@ window.BANK = {
      "azotul"
     ],
     "a": 2,
-    "e": "Fluorul are numai valența I; oxigenul numai II."
+    "e": "Fluorul are numai valența I; oxigenul numai II.",
+    "g": {
+     "1": "Clorul are mai multe: I, III, V și VII."
+    }
    },
    {
     "id": "va-4",
@@ -12439,7 +13507,8 @@ window.BANK = {
     "t": "tf",
     "q": "Valența depinde de numărul de neutroni din nucleu.",
     "a": false,
-    "e": "Valența depinde de numărul electronilor de pe ultimul strat (electronii de valență)."
+    "e": "Valența depinde de numărul electronilor de pe ultimul strat (electronii de valență).",
+    "g": "Neutronii stau în nucleu. Legăturile se fac cu electronii de pe ultimul strat."
    },
    {
     "id": "va-5",
@@ -12454,7 +13523,10 @@ window.BANK = {
      "VI"
     ],
     "a": 2,
-    "e": "Carbonul pune în comun 4 electroni, câte unul cu fiecare H: valența IV."
+    "e": "Carbonul pune în comun 4 electroni, câte unul cu fiecare H: valența IV.",
+    "g": {
+     "0": "I e valența hidrogenului. Carbonul leagă patru hidrogeni."
+    }
    },
    {
     "id": "va-6",
@@ -12469,7 +13541,10 @@ window.BANK = {
      "XIX"
     ],
     "a": 0,
-    "e": "Grupa 1: cedează un electron, valența I."
+    "e": "Grupa 1: cedează un electron, valența I.",
+    "g": {
+     "3": "19 e numărul atomic. Valența e dată de grupă: 1."
+    }
    },
    {
     "id": "va-7",
@@ -12504,7 +13579,8 @@ window.BANK = {
     "t": "tf",
     "q": "Oxigenul are valențele II, IV și VI, ca sulful.",
     "a": false,
-    "e": "Oxigenul este o excepție: are numai valența II."
+    "e": "Oxigenul este o excepție: are numai valența II.",
+    "g": "Sulful are mai multe valențe, dar oxigenul e excepția: una singură."
    }
   ],
   "unit": "chimie-7-u4"
@@ -97013,7 +98089,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (3 + √7) + (2 − √7).",
     "a": 5,
-    "e": "√7 și −√7 se reduc: 3 + 2 = 5."
+    "e": "√7 și −√7 se reduc: 3 + 2 = 5.",
+    "g": {
+     "1": "Ai scăzut 3 − 2. Se reduc doar radicalii; 3 și 2 se adună.",
+     "10.291502": "Radicalii au semne opuse, deci se reduc. Rămân doar numerele fără radical.",
+     "10.29": "Radicalii au semne opuse, deci se reduc. Rămân doar numerele fără radical."
+    }
    },
    {
     "id": "m1d-m3",
@@ -97028,7 +98109,11 @@ window.BANK = {
      "√21"
     ],
     "a": 1,
-    "e": "Se adună coeficienții: 5 + 2 = 7."
+    "e": "Se adună coeficienții: 5 + 2 = 7.",
+    "g": {
+     "0": "Ai adunat și numerele de sub radical. Ca la mere: 5 mere și 2 mere fac 7 mere.",
+     "2": "Ai înmulțit coeficienții. Între termeni e plus."
+    }
    },
    {
     "id": "m1d-m4",
@@ -97043,7 +98128,11 @@ window.BANK = {
      "5√6"
     ],
     "a": 1,
-    "e": "2√3 + 3√3 = 5√3."
+    "e": "2√3 + 3√3 = 5√3.",
+    "g": {
+     "0": "Ai adunat sub radical. Scoate întâi factorii de sub radicali: apar termeni asemenea.",
+     "2": "Ai înmulțit 2 cu 3. Între 2√3 și 3√3 e plus."
+    }
    },
    {
     "id": "m1d-m5",
@@ -97052,7 +98141,12 @@ window.BANK = {
     "t": "num",
     "q": "9√2 − 4√2 − √2 = a√2. Cât este a?",
     "a": 4,
-    "e": "9 − 4 − 1 = 4."
+    "e": "9 − 4 − 1 = 4.",
+    "g": {
+     "5": "Ai uitat ultimul termen: √2 înseamnă 1√2 și se scade și el.",
+     "14": "Ai adunat coeficienții. Între termeni e semnul minus.",
+     "6": "Ai adunat ultimul termen. Și în fața lui e semnul minus."
+    }
    },
    {
     "id": "m1d-m6",
@@ -97076,7 +98170,11 @@ window.BANK = {
      "7√2"
     ],
     "a": 1,
-    "e": "5√2 − 2√2 = 3√2."
+    "e": "5√2 − 2√2 = 3√2.",
+    "g": {
+     "0": "Ai scăzut sub radical. Scoate întâi factorii de sub radicali: apar termeni asemenea.",
+     "3": "Ai adunat 5√2 cu 2√2. Între ele e minus."
+    }
    },
    {
     "id": "m1d-m8",
@@ -97085,7 +98183,8 @@ window.BANK = {
     "t": "tf",
     "q": "√2 + √3 = √5.",
     "a": false,
-    "e": "√2 + √3 ≈ 3,15, iar √5 ≈ 2,24."
+    "e": "√2 + √3 ≈ 3,15, iar √5 ≈ 2,24.",
+    "g": "Verifică pe aproximări: 1,41 + 1,73 trece de 3, iar √5 e cam 2,24."
    },
    {
     "id": "m1d-1",
@@ -97100,7 +98199,11 @@ window.BANK = {
      "2√2"
     ],
     "a": 0,
-    "e": "3√2 + 2√2 − √2 = 4√2."
+    "e": "3√2 + 2√2 − √2 = 4√2.",
+    "g": {
+     "1": "Ai lucrat sub radical. Scoate întâi factorii: toți termenii ajung cu √2.",
+     "2": "Ai adunat și ultimul termen. În fața lui e minus."
+    }
    },
    {
     "id": "m1d-2",
@@ -97124,7 +98227,11 @@ window.BANK = {
      "2√3 − 7 + 5"
     ],
     "a": 0,
-    "e": "Se schimbă semnul fiecărui termen."
+    "e": "Se schimbă semnul fiecărui termen.",
+    "g": {
+     "1": "Ai lăsat primul termen neschimbat. Opusul schimbă semnul fiecăruia.",
+     "2": "Ai schimbat doar primul semn. Opusul schimbă semnul fiecărui termen."
+    }
    },
    {
     "id": "m1d-4",
@@ -97133,7 +98240,11 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (2√5 + 3) − (2√5 − 4).",
     "a": 7,
-    "e": "2√5 − 2√5 + 3 + 4 = 7."
+    "e": "2√5 − 2√5 + 3 + 4 = 7.",
+    "g": {
+     "-1": "Minusul din fața parantezei schimbă toate semnele: −4 devine +4.",
+     "1": "Ai scăzut 4 din 3 și ai pierdut semnul. Minusul din fața parantezei îl face pe −4 să devină +4."
+    }
    },
    {
     "id": "m1d-5",
@@ -97142,7 +98253,8 @@ window.BANK = {
     "t": "tf",
     "q": "Suma a două numere iraționale este întotdeauna irațională.",
     "a": false,
-    "e": "√2 + (−√2) = 0, care e rațional."
+    "e": "√2 + (−√2) = 0, care e rațional.",
+    "g": "De obicei da, dar nu mereu: gândește-te la două numere opuse, √2 și −√2."
    },
    {
     "id": "m1d-6",
@@ -97177,7 +98289,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (√27 + √48) : √3.",
     "a": 7,
-    "e": "3√3 + 4√3 = 7√3, iar 7√3 : √3 = 7."
+    "e": "3√3 + 4√3 = 7√3, iar 7√3 : √3 = 7.",
+    "g": {
+     "15": "Ai împărțit doar primul termen. Amândoi se împart la √3.",
+     "25": "Ai adunat sub radical. Scoate întâi factorii: √27 = 3√3, apoi √48.",
+     "5": "Ai adunat sub radical. Scoate întâi factorii: √27 = 3√3, apoi √48."
+    }
    },
    {
     "id": "m1d-8",
@@ -97209,7 +98326,11 @@ window.BANK = {
     "t": "num",
     "q": "AB = 2 m și CD = 40 cm. Cât este AB / CD?",
     "a": 5,
-    "e": "AB = 200 cm, deci AB / CD = 200 / 40 = 5."
+    "e": "AB = 200 cm, deci AB / CD = 200 / 40 = 5.",
+    "g": {
+     "0.05": "Ai împărțit 2 la 40. Unitățile diferă: transformă 2 m în centimetri.",
+     "0.5": "Ai transformat greșit: 1 m are 100 cm, nu 10."
+    }
    },
    {
     "id": "m6z-m2",
@@ -97218,7 +98339,14 @@ window.BANK = {
     "t": "num",
     "q": "P este pe segmentul AB, AB = 25 cm și AP / PB = 2 / 3. Câți centimetri are PB?",
     "a": 15,
-    "e": "AP = 2k, PB = 3k, 5k = 25, k = 5, PB = 15 cm."
+    "e": "AP = 2k, PB = 3k, 5k = 25, k = 5, PB = 15 cm.",
+    "g": {
+     "10": "10 cm este AP. PB are 3 părți din 5.",
+     "16.666667": "Ai luat 2/3 din tot segmentul. Întregul are 2 + 3 părți.",
+     "16.7": "Ai luat 2/3 din tot segmentul. Întregul are 2 + 3 părți.",
+     "16.67": "Ai luat 2/3 din tot segmentul. Întregul are 2 + 3 părți.",
+     "5": "Atât are o parte. PB are 3 părți."
+    }
    },
    {
     "id": "m6z-m3",
@@ -97233,7 +98361,10 @@ window.BANK = {
      "teorema bisectoarei"
     ],
     "a": 1,
-    "e": "Din rapoarte egale demonstrezi paralelism: reciproca teoremei lui Thales."
+    "e": "Din rapoarte egale demonstrezi paralelism: reciproca teoremei lui Thales.",
+    "g": {
+     "0": "Teorema pleacă de la paralelism și dă rapoartele. Tu faci drumul invers."
+    }
    },
    {
     "id": "m6z-m4",
@@ -97248,7 +98379,11 @@ window.BANK = {
      "Thales"
     ],
     "a": 2,
-    "e": "Trei perechi de laturi proporționale: criteriul L.L.L."
+    "e": "Trei perechi de laturi proporționale: criteriul L.L.L.",
+    "g": {
+     "0": "U.U. folosește unghiuri. Aici știi doar laturile, toate trei.",
+     "1": "L.U.L. cere și un unghi. Aici știi toate cele trei laturi."
+    }
    },
    {
     "id": "m6z-m5",
@@ -97257,7 +98392,12 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △DEF cu raportul de asemănare DE / AB = 5. Perimetrul lui △ABC este 12 cm. Câți centimetri are perimetrul lui △DEF?",
     "a": 60,
-    "e": "Perimetrele sunt în raportul k = 5: 60 cm."
+    "e": "Perimetrele sunt în raportul k = 5: 60 cm.",
+    "g": {
+     "300": "Ai folosit pătratul raportului, ca la arii. Perimetrele au același raport ca laturile.",
+     "2.4": "Ai împărțit. DE e de 5 ori mai lungă decât AB, deci perimetrul crește.",
+     "17": "Ai adunat 5. Un raport de 5 înseamnă înmulțit cu 5."
+    }
    },
    {
     "id": "m6z-m6",
@@ -97266,7 +98406,11 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △DEF cu raportul de asemănare 3. Aria lui △ABC este 7 cm². Câți cm² are aria lui △DEF?",
     "a": 63,
-    "e": "Aria se înmulțește cu k² = 9: 63 cm²."
+    "e": "Aria se înmulțește cu k² = 9: 63 cm².",
+    "g": {
+     "21": "Ai înmulțit cu raportul de asemănare. Aria crește cu pătratul lui.",
+     "42": "Ai dublat 3 în loc să-l ridici la pătrat: 3² = 3 · 3."
+    }
    },
    {
     "id": "m6z-m7",
@@ -97275,7 +98419,12 @@ window.BANK = {
     "t": "num",
     "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 6 cm, DB = 4 cm și AC = 15 cm. Câți centimetri are AE?",
     "a": 9,
-    "e": "AD / AB = AE / AC ⇒ 6 / 10 = AE / 15 ⇒ AE = 9 cm."
+    "e": "AD / AB = AE / AC ⇒ 6 / 10 = AE / 15 ⇒ AE = 9 cm.",
+    "g": {
+     "22.5": "Ai folosit AD / DB. AC e latura întreagă, deci compar-o cu AB întreagă.",
+     "6": "6 cm este EC. Se cere AE.",
+     "10": "Ai folosit DB / AD. Compară AD cu latura întreagă AB."
+    }
    },
    {
     "id": "m6z-1",
@@ -97293,7 +98442,8 @@ window.BANK = {
     "t": "tf",
     "q": "Raportul perimetrelor a două triunghiuri asemenea este egal cu pătratul raportului de asemănare.",
     "a": false,
-    "e": "Raportul perimetrelor este k; pătratul lui k este raportul ariilor."
+    "e": "Raportul perimetrelor este k; pătratul lui k este raportul ariilor.",
+    "g": "Pătratul apare la arii. Perimetrul e o lungime, deci crește ca laturile."
    },
    {
     "id": "m6z-3",
@@ -97311,7 +98461,11 @@ window.BANK = {
     "t": "num",
     "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AB = 20 cm, AC = 15 cm și BD = 8 cm. Câți centimetri are AE?",
     "a": 9,
-    "e": "AD = 12 cm; AD / AB = AE / AC ⇒ 12 / 20 = AE / 15 ⇒ AE = 9 cm."
+    "e": "AD = 12 cm; AD / AB = AE / AC ⇒ 12 / 20 = AE / 15 ⇒ AE = 9 cm.",
+    "g": {
+     "6": "6 cm este EC. BD e lângă B, deci întâi află AD.",
+     "12": "12 cm este AD. Mai folosește raportul AD / AB pe latura AC."
+    }
    },
    {
     "id": "m6z-5",
@@ -97320,7 +98474,12 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △PQR, PQ = 6, QR = 8, PR = 10 cm, iar perimetrul lui △ABC este 72 cm. Câți centimetri are AB?",
     "a": 18,
-    "e": "Perimetrul lui △PQR este 24 cm, deci k = 72 / 24 = 3 și AB = 3 · 6 = 18 cm."
+    "e": "Perimetrul lui △PQR este 24 cm, deci k = 72 / 24 = 3 și AB = 3 · 6 = 18 cm.",
+    "g": {
+     "24": "24 cm este perimetrul lui PQR. Compară-l cu 72 și înmulțește PQ cu raportul.",
+     "2": "Ai împărțit PQ la 3. ABC e triunghiul mare, deci AB crește.",
+     "3": "3 este raportul de asemănare. Mai înmulțește cu PQ."
+    }
    },
    {
     "id": "m6z-6",
@@ -97329,7 +98488,12 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △MNP, ∢A = 45° și ∢P = 65°. Câte grade are ∢N?",
     "a": 70,
-    "e": "∢C = ∢P = 65°, deci ∢B = 180° − 45° − 65° = 70° = ∢N."
+    "e": "∢C = ∢P = 65°, deci ∢B = 180° − 45° − 65° = 70° = ∢N.",
+    "g": {
+     "110": "110° este suma unghiurilor date. Mai scade din 180°.",
+     "65": "65° are P, care corespunde lui C. N corespunde lui B.",
+     "45": "45° are A, care corespunde lui M. N corespunde lui B."
+    }
    },
    {
     "id": "m6z-7",
@@ -97364,7 +98528,12 @@ window.BANK = {
     "t": "num",
     "q": "În trapezul ABCD (AB ∥ CD), AB = 12 cm, CD = 18 cm și AC = 30 cm. Diagonalele se taie în O. Câți centimetri are OC?",
     "a": 18,
-    "e": "△AOB ∼ △COD ⇒ AO / OC = AB / CD = 2 / 3; 5k = 30, k = 6, OC = 3k = 18 cm."
+    "e": "△AOB ∼ △COD ⇒ AO / OC = AB / CD = 2 / 3; 5k = 30, k = 6, OC = 3k = 18 cm.",
+    "g": {
+     "12": "12 cm este AO. OC e lângă baza mai mare, CD.",
+     "15": "Ai împărțit diagonala la jumătate, ca la paralelogram. Aici raportul e dat de baze.",
+     "6": "Atât are o parte. OC are 3 părți din 5."
+    }
    }
   ],
   "unit": "matematica-7-u6"
@@ -97381,7 +98550,12 @@ window.BANK = {
     "t": "num",
     "q": "Un cerc are raza de 6,4 cm. Câți milimetri are diametrul?",
     "a": 128,
-    "e": "Diametrul = 2 · 6,4 = 12,8 cm = 128 mm."
+    "e": "Diametrul = 2 · 6,4 = 12,8 cm = 128 mm.",
+    "g": {
+     "12.8": "Rezultatul e bun în centimetri. Întrebarea cere milimetri.",
+     "64": "Ai transformat raza. Întrebarea cere diametrul.",
+     "32": "Ai împărțit la 2. Diametrul e dublul razei."
+    }
    },
    {
     "id": "m5z-m2",
@@ -97396,7 +98570,11 @@ window.BANK = {
      "nu se poate ști"
     ],
     "a": 1,
-    "e": "Un trapez cu vârfurile pe cerc este isoscel: AD = BC = 13 cm."
+    "e": "Un trapez cu vârfurile pe cerc este isoscel: AD = BC = 13 cm.",
+    "g": {
+     "3": "Se poate: un trapez cu vârfurile pe un cerc e mereu isoscel.",
+     "2": "Ai înjumătățit. Laturile neparalele ale unui trapez înscris sunt egale."
+    }
    },
    {
     "id": "m5z-m3",
@@ -97405,7 +98583,11 @@ window.BANK = {
     "t": "num",
     "q": "Într-un cerc, unghiul înscris ABC are 40°. Câte grade are ∢AOC?",
     "a": 80,
-    "e": "Unghiul la centru este dublul unghiului înscris care vede același arc."
+    "e": "Unghiul la centru este dublul unghiului înscris care vede același arc.",
+    "g": {
+     "40": "Atâtea are unghiul de pe cerc. Cel cu vârful în centru e mai mare.",
+     "20": "Ai împărțit la 2. Unghiul la centru e mai mare decât cel înscris."
+    }
    },
    {
     "id": "m5z-m4",
@@ -97414,7 +98596,12 @@ window.BANK = {
     "t": "num",
     "q": "A, B, C sunt pe cerc, în această ordine, ◠AB = 150° și ∢BAC = 50°. Câte grade are arcul mic AC?",
     "a": 110,
-    "e": "◠BC = 2 · 50° = 100°; ◠AC = 360° − 150° − 100° = 110°."
+    "e": "◠BC = 2 · 50° = 100°; ◠AC = 360° − 150° − 100° = 110°.",
+    "g": {
+     "160": "Ai luat arcul BC de 50°. Unghiul BAC e înscris, deci arcul lui e dublu.",
+     "210": "Ai scăzut doar arcul AB. Mai scade și arcul BC, dublul unghiului BAC.",
+     "100": "100° este arcul BC. Se cere arcul AC, restul cercului."
+    }
    },
    {
     "id": "m5z-m5",
@@ -97423,7 +98610,12 @@ window.BANK = {
     "t": "num",
     "q": "Diametrul cercului cu aria 81π cm² are câți centimetri?",
     "a": 18,
-    "e": "R² = 81 ⇒ R = 9 cm ⇒ d = 18 cm."
+    "e": "R² = 81 ⇒ R = 9 cm ⇒ d = 18 cm.",
+    "g": {
+     "9": "9 cm este raza. Întrebarea cere diametrul.",
+     "81": "81 este R². Mai scoate rădăcina, apoi dublează.",
+     "40.5": "Ai împărțit 81 la 2. Din R² = 81, scoți rădăcina pătrată."
+    }
    },
    {
     "id": "m5z-m6",
@@ -97432,7 +98624,12 @@ window.BANK = {
     "t": "num",
     "q": "Lungimea arcului de 60° într-un cerc de rază 3 cm este kπ cm. Cât este k?",
     "a": 1,
-    "e": "π · 3 · 60 : 180 = π cm."
+    "e": "π · 3 · 60 : 180 = π cm.",
+    "g": {
+     "6": "6π este tot cercul. Arcul de 60° e doar o șesime din el.",
+     "1.5": "1,5π este aria sectorului. Lungimea arcului folosește R, nu R².",
+     "0.5": "Ai folosit πR în loc de 2πR pentru tot cercul."
+    }
    },
    {
     "id": "m5z-m7",
@@ -97441,7 +98638,12 @@ window.BANK = {
     "t": "num",
     "q": "Tangentele AB și AC din A la un cerc formează un unghi de 60°. Câte grade are ∢BOC?",
     "a": 120,
-    "e": "180° − 60° = 120°."
+    "e": "180° − 60° = 120°.",
+    "g": {
+     "60": "Unghiul de la centru nu e egal cu cel dintre tangente. Împreună fac 180°.",
+     "30": "Ai împărțit la 2. În patrulaterul ABOC, două unghiuri sunt drepte.",
+     "300": "Ai scăzut din 360°, dar ai uitat cele două unghiuri drepte din B și C."
+    }
    },
    {
     "id": "m5z-1",
@@ -97450,7 +98652,11 @@ window.BANK = {
     "t": "num",
     "q": "Pătratul ABCD este înscris într-un cerc, iar T este mijlocul arcului mic CD. Câte grade are ∢ATB?",
     "a": 45,
-    "e": "◠AB = 90°, iar T e pe arcul mare AB: ∢ATB = 90° : 2 = 45°."
+    "e": "◠AB = 90°, iar T e pe arcul mare AB: ∢ATB = 90° : 2 = 45°.",
+    "g": {
+     "90": "90° este arcul AB. Unghiul ATB e înscris, deci e jumătate din arc.",
+     "135": "Ai luat arcul mare. T e pe partea lui CD, deci vede arcul mic AB."
+    }
    },
    {
     "id": "m5z-2",
@@ -97459,7 +98665,11 @@ window.BANK = {
     "t": "num",
     "q": "Un hexagon regulat este înscris într-un cerc de rază 6 cm. Câți centimetri are perimetrul?",
     "a": 36,
-    "e": "Latura = raza: 6 · 6 = 36 cm."
+    "e": "Latura = raza: 6 · 6 = 36 cm.",
+    "g": {
+     "72": "Ai folosit diametrul ca latură. La hexagonul regulat, latura e egală cu raza.",
+     "24": "Ai luat 4 laturi. Hexagonul are 6."
+    }
    },
    {
     "id": "m5z-3",
@@ -97468,7 +98678,12 @@ window.BANK = {
     "t": "num",
     "q": "Un unghi al unui poligon regulat are 144°. Câte laturi are poligonul?",
     "a": 10,
-    "e": "Unghiul exterior 36°, n = 360 : 36 = 10."
+    "e": "Unghiul exterior 36°, n = 360 : 36 = 10.",
+    "g": {
+     "2.5": "Ai împărțit 360° la unghiul interior. Se împarte la cel exterior, care îl completează până la 180°.",
+     "36": "36° este unghiul exterior. Mai împarte 360° la el.",
+     "5": "Ai împărțit 180° la 36°. Unghiurile exterioare fac împreună 360°."
+    }
    },
    {
     "id": "m5z-4",
@@ -97477,7 +98692,12 @@ window.BANK = {
     "t": "num",
     "q": "A, B, C, D sunt pe un cerc, în această ordine. Dacă ∢DCB = 110°, câte grade are arcul BAD?",
     "a": 220,
-    "e": "∢DCB este înscris și subîntinde arcul BAD: 2 · 110° = 220°."
+    "e": "∢DCB este înscris și subîntinde arcul BAD: 2 · 110° = 220°.",
+    "g": {
+     "110": "Arcul nu e egal cu unghiul înscris. Vârful C e pe cerc, deci arcul e dublu.",
+     "55": "Ai împărțit la 2. Arcul e mai mare decât unghiul înscris care îl vede.",
+     "140": "140° este celălalt arc, cel care conține C."
+    }
    },
    {
     "id": "m5z-5",
@@ -97486,7 +98706,12 @@ window.BANK = {
     "t": "num",
     "q": "A, B, C, D sunt pe cerc, în această ordine, iar arcul ABC are 130°. Câte grade are ∢ADC?",
     "a": 65,
-    "e": "∢ADC subîntinde arcul ABC: 130° : 2 = 65°."
+    "e": "∢ADC subîntinde arcul ABC: 130° : 2 = 65°.",
+    "g": {
+     "130": "Aceeași măsură cu arcul are unghiul la centru. D e pe cerc.",
+     "115": "Ai luat arcul celălalt, de 230°. Unghiul D vede arcul ABC, pe care nu se află.",
+     "50": "Ai scăzut din 180°. Unghiul înscris e jumătate din arcul lui."
+    }
    },
    {
     "id": "m5z-6",
@@ -97495,7 +98720,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lungimea unui cerc este mai mică decât lungimea unui diametru al său.",
     "a": false,
-    "e": "L = π · d ≈ 3,14 · d, deci cercul este de peste trei ori mai lung decât diametrul."
+    "e": "L = π · d ≈ 3,14 · d, deci cercul este de peste trei ori mai lung decât diametrul.",
+    "g": "Conturul ocolește cercul, diametrul îl taie drept. Raportul lor este π, peste 3."
    },
    {
     "id": "m5z-7",
@@ -97553,7 +98779,10 @@ window.BANK = {
      "nu se poate ști"
     ],
     "a": 1,
-    "e": "OM = 4 cm < 6 cm = raza, deci M este în interior."
+    "e": "OM = 4 cm < 6 cm = raza, deci M este în interior.",
+    "g": {
+     "2": "4 cm e mai puțin decât raza de 6 cm, deci M nu ajunge până la cerc."
+    }
    },
    {
     "id": "m5a-m2",
@@ -97571,7 +98800,11 @@ window.BANK = {
     "t": "num",
     "q": "Un cerc are raza de 7 cm. Câți centimetri are cea mai lungă coardă a lui?",
     "a": 14,
-    "e": "Cea mai lungă coardă este diametrul: 2 · 7 = 14 cm."
+    "e": "Cea mai lungă coardă este diametrul: 2 · 7 = 14 cm.",
+    "g": {
+     "7": "Raza e doar jumătate de drum. Cea mai lungă coardă trece prin centru, dintr-o parte în alta.",
+     "3.5": "Ai împărțit la 2. Cea mai lungă coardă e diametrul, mai lung decât raza."
+    }
    },
    {
     "id": "m5a-m4",
@@ -97580,7 +98813,12 @@ window.BANK = {
     "t": "num",
     "q": "Unghiul la centru AOB are 75°. Câte grade are arcul mare AB?",
     "a": 285,
-    "e": "360° − 75° = 285°."
+    "e": "360° − 75° = 285°.",
+    "g": {
+     "105": "Ai scăzut din 180°. Cercul întreg are 360°.",
+     "75": "75° are arcul mic. Se cere cel mare, restul cercului.",
+     "150": "Ai dublat. Unghiul la centru are aceeași măsură cu arcul mic; arcul mare e restul cercului."
+    }
    },
    {
     "id": "m5a-m5",
@@ -97589,7 +98827,11 @@ window.BANK = {
     "t": "num",
     "q": "Câte grade are un semicerc?",
     "a": 180,
-    "e": "Semicercul este jumătate din cerc: 360° : 2 = 180°."
+    "e": "Semicercul este jumătate din cerc: 360° : 2 = 180°.",
+    "g": {
+     "360": "360° are cercul întreg. Semicercul e jumătate.",
+     "90": "90° are un sfert de cerc. Semicercul e jumătate."
+    }
    },
    {
     "id": "m5a-m6",
@@ -97598,7 +98840,11 @@ window.BANK = {
     "t": "num",
     "q": "În cercul C(O, r), ◠AB ≡ ◠CD și AB = 8 cm. Câți centimetri are CD?",
     "a": 8,
-    "e": "Arce congruente ⇒ coarde congruente (teorema 1)."
+    "e": "Arce congruente ⇒ coarde congruente (teorema 1).",
+    "g": {
+     "16": "Ai dublat. La arce congruente, și coardele sunt congruente.",
+     "4": "Ai înjumătățit. La arce congruente, și coardele sunt congruente."
+    }
    },
    {
     "id": "m5a-m7",
@@ -97607,7 +98853,11 @@ window.BANK = {
     "t": "num",
     "q": "Diametrul perpendicular pe coarda AB o intersectează în P. Dacă AB = 20 cm, câți centimetri are PB?",
     "a": 10,
-    "e": "Diametrul perpendicular trece prin mijlocul coardei: PB = 20 : 2 = 10 cm."
+    "e": "Diametrul perpendicular trece prin mijlocul coardei: PB = 20 : 2 = 10 cm.",
+    "g": {
+     "20": "20 cm are toată coarda. Diametrul perpendicular o taie la mijloc.",
+     "5": "Ai împărțit de două ori la 2. P este mijlocul lui AB."
+    }
    },
    {
     "id": "m5a-m8",
@@ -97616,7 +98866,11 @@ window.BANK = {
     "t": "num",
     "q": "Două coarde ale unui cerc sunt egal depărtate de centru. Una are 22 cm. Câți centimetri are cealaltă?",
     "a": 22,
-    "e": "Coarde egal depărtate de centru ⇒ coarde congruente (teorema 4)."
+    "e": "Coarde egal depărtate de centru ⇒ coarde congruente (teorema 4).",
+    "g": {
+     "44": "Ai dublat. Coardele egal depărtate de centru au aceeași lungime.",
+     "11": "Ai înjumătățit. Coardele egal depărtate de centru au aceeași lungime."
+    }
    },
    {
     "id": "m5a-m9",
@@ -97631,7 +98885,11 @@ window.BANK = {
      "trapez"
     ],
     "a": 1,
-    "e": "Arcele dintre laturile paralele sunt congruente, de unde diagonalele sunt diametre, deci egale: paralelogramul este dreptunghi."
+    "e": "Arcele dintre laturile paralele sunt congruente, de unde diagonalele sunt diametre, deci egale: paralelogramul este dreptunghi.",
+    "g": {
+     "2": "Pătratul e doar un caz. Un dreptunghi lung are și el toate vârfurile pe cerc.",
+     "0": "Un romb turtit are vârfuri la distanțe diferite de centru, deci nu încape pe cerc."
+    }
    },
    {
     "id": "m5a-m10",
@@ -97640,7 +98898,11 @@ window.BANK = {
     "t": "num",
     "q": "Coardele congruente BC și FG au distanțele până la centru OA = 2x + 5 cm și OH = x + 9 cm. Câți centimetri are OA?",
     "a": 13,
-    "e": "Teorema 4: 2x + 5 = x + 9 ⇒ x = 4; OA = 13 cm."
+    "e": "Teorema 4: 2x + 5 = x + 9 ⇒ x = 4; OA = 13 cm.",
+    "g": {
+     "4": "4 este x. Întrebarea cere lungimea lui OA.",
+     "33": "Ai adunat 5 la 9. Când trece dincolo, +5 devine −5."
+    }
    },
    {
     "id": "m5a-1",
@@ -97649,7 +98911,11 @@ window.BANK = {
     "t": "num",
     "q": "Punctele A, B, C sunt pe un cerc, astfel încât ◠AB ≡ ◠BC ≡ ◠CA. Câte grade are ∢AOB?",
     "a": 120,
-    "e": "Cele trei arce egale împart cercul: 360° : 3 = 120°, iar ∢AOB = ◠AB."
+    "e": "Cele trei arce egale împart cercul: 360° : 3 = 120°, iar ∢AOB = ◠AB.",
+    "g": {
+     "60": "60° este unghiul triunghiului ABC. AOB are vârful în centru.",
+     "90": "Ai împărțit cercul în 4. Aici sunt trei arce egale."
+    }
    },
    {
     "id": "m5a-2",
@@ -97667,7 +98933,12 @@ window.BANK = {
     "t": "num",
     "q": "Punctele A, B, C, D sunt pe un cerc, în această ordine, cu ◠AB = 60°, ◠AC (care conține B) = 80° și ◠DC = 120°. Câte grade are ◠AD (care nu conține B și C)?",
     "a": 160,
-    "e": "◠AD = 360° − 80° − 120° = 160°."
+    "e": "◠AD = 360° − 80° − 120° = 160°.",
+    "g": {
+     "100": "Ai scăzut și arcul AB. El e deja inclus în AC, care conține B.",
+     "200": "200° este suma arcelor AC și DC. Mai scade din 360°.",
+     "40": "Ai scăzut arcele între ele. Ele sunt unul lângă altul: adună-le și scade din 360°."
+    }
    },
    {
     "id": "m5a-4",
@@ -97676,7 +98947,12 @@ window.BANK = {
     "t": "num",
     "q": "Pe un cerc, ◠AB = 120°, iar distanța de la centrul O la coarda AB este 4 cm. Câți centimetri are raza?",
     "a": 8,
-    "e": "Ca în exemplul rezolvat: triunghiul OAP este echilateral, iar M (piciorul perpendicularei) este mijlocul lui OP, deci r = 2 · 4 = 8 cm."
+    "e": "Ca în exemplul rezolvat: triunghiul OAP este echilateral, iar M (piciorul perpendicularei) este mijlocul lui OP, deci r = 2 · 4 = 8 cm.",
+    "g": {
+     "4": "Distanța până la coardă e mai mică decât raza. Unghiul dintre ele are 60°.",
+     "2": "Ai împărțit la 2. Raza e ipotenuza, deci e mai lungă decât distanța.",
+     "12": "Ai înmulțit cu 3. În triunghiul format, distanța e cateta opusă unghiului de 30°."
+    }
    },
    {
     "id": "m5a-5",
@@ -97700,7 +98976,11 @@ window.BANK = {
      "AB și CD sunt diametre"
     ],
     "a": 2,
-    "e": "Teorema 4: coarde egal depărtate de centru ⇔ coarde congruente."
+    "e": "Teorema 4: coarde egal depărtate de centru ⇔ coarde congruente.",
+    "g": {
+     "0": "Pot fi și înclinate una față de alta. Distanța egală spune ceva despre lungimea lor.",
+     "3": "Diametrele au distanța 0. Aici distanțele sunt doar egale."
+    }
    },
    {
     "id": "m5a-7",
@@ -97709,7 +98989,11 @@ window.BANK = {
     "t": "num",
     "q": "Punctele A, B, C sunt pe cercul de centru O și rază 10 cm, cu AB = AC și ∢BAC = 60°. Câți centimetri are distanța de la O la dreapta AB?",
     "a": 5,
-    "e": "AO este bisectoare, ∢OAM = 30°, iar OM = AO : 2 = 5 cm."
+    "e": "AO este bisectoare, ∢OAM = 30°, iar OM = AO : 2 = 5 cm.",
+    "g": {
+     "10": "Atât are raza AO, adică ipotenuza. Distanța e cateta opusă unghiului de 30°.",
+     "20": "Ai dublat. Distanța de la centru la o coardă e mai mică decât raza."
+    }
    },
    {
     "id": "m5a-8",
@@ -97767,7 +99051,11 @@ window.BANK = {
      "doar dacă au aceeași ipotenuză"
     ],
     "a": 0,
-    "e": "Au unghiul drept și unghiul de 35°: două perechi de unghiuri congruente, deci U.U."
+    "e": "Au unghiul drept și unghiul de 35°: două perechi de unghiuri congruente, deci U.U.",
+    "g": {
+     "1": "Au deja două unghiuri egale: cel drept și cel de 35°. Mărimea nu contează.",
+     "3": "Aceeași ipotenuză le-ar face congruente. Pentru asemănare ajung două unghiuri egale."
+    }
    },
    {
     "id": "m6d-m3",
@@ -97776,7 +99064,8 @@ window.BANK = {
     "t": "tf",
     "q": "La criteriul L.U.L., unghiul congruent poate fi oricare dintre unghiurile triunghiurilor.",
     "a": false,
-    "e": "Unghiul trebuie să fie cel dintre cele două laturi proporționale."
+    "e": "Unghiul trebuie să fie cel dintre cele două laturi proporționale.",
+    "g": "Dacă unghiul nu e între laturile proporționale, pot ieși două triunghiuri diferite."
    },
    {
     "id": "m6d-m4",
@@ -97785,7 +99074,12 @@ window.BANK = {
     "t": "num",
     "q": "△ABC are laturile 4, 5 și 6 cm, iar △DEF are laturile de 3 ori mai mari (L.L.L.). Câți centimetri are perimetrul lui △DEF?",
     "a": 45,
-    "e": "Perimetrul lui △ABC este 15 cm; se înmulțește cu k = 3: 45 cm."
+    "e": "Perimetrul lui △ABC este 15 cm; se înmulțește cu k = 3: 45 cm.",
+    "g": {
+     "15": "15 cm este perimetrul lui ABC. Laturile lui DEF sunt de 3 ori mai mari.",
+     "135": "Ai folosit pătratul raportului, ca la arii. Perimetrul crește ca laturile.",
+     "18": "Ai adunat 3. „De 3 ori mai mari” înseamnă înmulțit cu 3."
+    }
    },
    {
     "id": "m6d-m5",
@@ -97794,7 +99088,14 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △DEF cu raportul de asemănare DE / AB = 3. Înălțimea din A are 4 cm. Câți centimetri are înălțimea din D?",
     "a": 12,
-    "e": "Înălțimile omoloage au raportul k = 3: 4 · 3 = 12 cm."
+    "e": "Înălțimile omoloage au raportul k = 3: 4 · 3 = 12 cm.",
+    "g": {
+     "36": "Ai folosit pătratul raportului, ca la arii. Înălțimile cresc ca laturile.",
+     "1.333333": "Ai împărțit. DE e mai lungă decât AB, deci și înălțimea crește.",
+     "1.3": "Ai împărțit. DE e mai lungă decât AB, deci și înălțimea crește.",
+     "1.33": "Ai împărțit. DE e mai lungă decât AB, deci și înălțimea crește.",
+     "7": "Ai adunat 3. Un raport de 3 înseamnă înmulțit cu 3."
+    }
    },
    {
     "id": "m6d-m6",
@@ -97803,7 +99104,11 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △DEF cu raportul de asemănare 4. Aria lui △ABC este 5 cm². Câți cm² are aria lui △DEF?",
     "a": 80,
-    "e": "Aria se înmulțește cu k² = 16: 5 · 16 = 80 cm²."
+    "e": "Aria se înmulțește cu k² = 16: 5 · 16 = 80 cm².",
+    "g": {
+     "20": "Ai înmulțit cu raportul de asemănare. Aria crește cu pătratul lui.",
+     "40": "Ai dublat 4 în loc să-l ridici la pătrat: 4² = 4 · 4."
+    }
    },
    {
     "id": "m6d-m7",
@@ -97812,7 +99117,12 @@ window.BANK = {
     "t": "num",
     "q": "La aceeași oră, un băț de 2 m are umbra de 3 m, iar un copac are umbra de 21 m. Câți metri are copacul?",
     "a": 14,
-    "e": "2 / 3 = h / 21 ⇒ h = 14 m."
+    "e": "2 / 3 = h / 21 ⇒ h = 14 m.",
+    "g": {
+     "31.5": "Ai răsturnat raportul. Bățul e mai scurt decât umbra lui, deci și copacul.",
+     "20": "Ai scăzut 1, cât e diferența la băț. Contează raportul, nu diferența.",
+     "42": "Ai înmulțit doar cu 2. Mai împarte la umbra bățului."
+    }
    },
    {
     "id": "m6d-m8",
@@ -97821,7 +99131,13 @@ window.BANK = {
     "t": "num",
     "q": "△ABC are AB = 8, AC = 12, △MNP are MN = 12, MP = 18, iar ∢A = ∢M. Dacă BC = 10 cm, câți centimetri are NP?",
     "a": 15,
-    "e": "L.U.L.: raportul 12 / 8 = 18 / 12 = 3 / 2, deci NP = 10 · 3 / 2 = 15 cm."
+    "e": "L.U.L.: raportul 12 / 8 = 18 / 12 = 3 / 2, deci NP = 10 · 3 / 2 = 15 cm.",
+    "g": {
+     "6.666667": "Ai împărțit la 3/2. MNP e triunghiul mare: 12 față de 8.",
+     "6.7": "Ai împărțit la 3/2. MNP e triunghiul mare: 12 față de 8.",
+     "6.67": "Ai împărțit la 3/2. MNP e triunghiul mare: 12 față de 8.",
+     "14": "Ai adunat 4, cât e diferența. Contează raportul, nu diferența."
+    }
    },
    {
     "id": "m6d-1",
@@ -97836,7 +99152,11 @@ window.BANK = {
      "niciunul"
     ],
     "a": 1,
-    "e": "AB / MN = AC / MP = 3 / 2 și unghiul dintre laturi este congruent: L.U.L."
+    "e": "AB / MN = AC / MP = 3 / 2 și unghiul dintre laturi este congruent: L.U.L.",
+    "g": {
+     "0": "U.U. cere două perechi de unghiuri. Aici știi doar una și două perechi de laturi.",
+     "2": "L.L.L. cere trei perechi de laturi. Aici știi doar două și unghiul dintre ele."
+    }
    },
    {
     "id": "m6d-2",
@@ -97845,7 +99165,13 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △DEF, AB = 6 cm, DE = 9 cm, iar aria lui △ABC este 20 cm². Câți cm² are aria lui △DEF?",
     "a": 45,
-    "e": "k = 9 / 6 = 3 / 2, k² = 9 / 4: 20 · 9 / 4 = 45 cm²."
+    "e": "k = 9 / 6 = 3 / 2, k² = 9 / 4: 20 · 9 / 4 = 45 cm².",
+    "g": {
+     "30": "Ai înmulțit cu raportul laturilor. Aria crește cu pătratul lui.",
+     "8.888889": "Ai răsturnat raportul. DEF e triunghiul mare, deci are aria mai mare.",
+     "8.9": "Ai răsturnat raportul. DEF e triunghiul mare, deci are aria mai mare.",
+     "8.89": "Ai răsturnat raportul. DEF e triunghiul mare, deci are aria mai mare."
+    }
    },
    {
     "id": "m6d-3",
@@ -97854,7 +99180,12 @@ window.BANK = {
     "t": "num",
     "q": "Un băț de 1,5 m are, la o anumită oră, umbra de 2 m. În același moment, un copac are umbra de 12 m. Câți metri are copacul?",
     "a": 9,
-    "e": "1,5 / 2 = h / 12 ⇒ h = 9 m."
+    "e": "1,5 / 2 = h / 12 ⇒ h = 9 m.",
+    "g": {
+     "16": "Ai răsturnat raportul. Bățul e mai scurt decât umbra lui, deci și copacul.",
+     "11.5": "Ai scăzut 0,5, cât e diferența la băț. Contează raportul, nu diferența.",
+     "18": "Ai înmulțit doar cu 1,5. Mai împarte la umbra bățului."
+    }
    },
    {
     "id": "m6d-4",
@@ -97863,7 +99194,8 @@ window.BANK = {
     "t": "tf",
     "q": "Raportul ariilor a două triunghiuri asemenea este egal cu raportul de asemănare.",
     "a": false,
-    "e": "Raportul ariilor este pătratul raportului de asemănare: k²."
+    "e": "Raportul ariilor este pătratul raportului de asemănare: k².",
+    "g": "Pătrat cu latura dublă: încap în el patru pătrate mici, nu două."
    },
    {
     "id": "m6d-5",
@@ -97872,7 +99204,11 @@ window.BANK = {
     "t": "num",
     "q": "Peste un lac: OP = 240 m, OA = 6 m, OB / OQ = OA / OP și AB = 3 m. Câți metri are PQ?",
     "a": 120,
-    "e": "AB ∥ PQ și △OAB ∼ △OPQ: AB / PQ = OA / OP = 6 / 240 = 1 / 40, deci PQ = 3 · 40 = 120 m."
+    "e": "AB ∥ PQ și △OAB ∼ △OPQ: AB / PQ = OA / OP = 6 / 240 = 1 / 40, deci PQ = 3 · 40 = 120 m.",
+    "g": {
+     "40": "40 este raportul. Mai înmulțește cu AB.",
+     "80": "Ai împărțit 240 la 3. Raportul se face cu OA, care are 6 m."
+    }
    },
    {
     "id": "m6d-6",
@@ -97907,7 +99243,11 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △DEF, DE / AB = 5 / 2. Mediana din A are 6 cm. Câți centimetri are mediana din D?",
     "a": 15,
-    "e": "Medianele omoloage au raportul k = 5 / 2: 6 · 5 / 2 = 15 cm."
+    "e": "Medianele omoloage au raportul k = 5 / 2: 6 · 5 / 2 = 15 cm.",
+    "g": {
+     "37.5": "Ai folosit pătratul raportului, ca la arii. Medianele cresc ca laturile.",
+     "2.4": "Ai împărțit la 5/2. DE e mai lungă decât AB, deci și mediana crește."
+    }
    },
    {
     "id": "m6d-8",
@@ -97925,7 +99265,13 @@ window.BANK = {
     "t": "num",
     "q": "În △ABC, ∢A = 90°, AD ⊥ BC, AB = 6 cm și BC = 9 cm. Câți centimetri are BD?",
     "a": 4,
-    "e": "△ABD ∼ △CBA (U.U.): BD / BA = BA / BC, deci BD = 36 : 9 = 4 cm."
+    "e": "△ABD ∼ △CBA (U.U.): BD / BA = BA / BC, deci BD = 36 : 9 = 4 cm.",
+    "g": {
+     "13.5": "Ai răsturnat raportul. BD e o parte din BC, deci e mai mică decât 9.",
+     "36": "36 este AB². Mai împarte la BC.",
+     "4.5": "Ai împărțit BC la 2. D e piciorul înălțimii, nu mijlocul.",
+     "5": "Aceasta e DC, cealaltă parte a lui BC."
+    }
    }
   ],
   "unit": "matematica-7-u6"
@@ -97951,7 +99297,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă 1 → 3 și 1 → 4, regula poate fi o dependență funcțională.",
     "a": false,
-    "e": "Lui 1 i s-ar asocia două elemente."
+    "e": "Lui 1 i s-ar asocia două elemente.",
+    "g": "Un element din A are voie să aibă o singură săgeată. Aici 1 are două."
    },
    {
     "id": "m3d-m3",
@@ -97975,7 +99322,12 @@ window.BANK = {
     "t": "num",
     "q": "Pentru y = 2x, ce valoare are y când x = 7?",
     "a": 14,
-    "e": "2 · 7 = 14."
+    "e": "2 · 7 = 14.",
+    "g": {
+     "9": "Ai adunat 2 cu 7. 2x înseamnă 2 înmulțit cu x.",
+     "3.5": "Ai împărțit. Regula este y = 2x, deci înmulțești.",
+     "27": "2x nu înseamnă 2 lipit de 7, ci 2 înmulțit cu 7."
+    }
    },
    {
     "id": "m3d-m5",
@@ -97990,7 +99342,10 @@ window.BANK = {
      "(9, 9)"
     ],
     "a": 1,
-    "e": "Punctul este (x, y) = (3, 9)."
+    "e": "Punctul este (x, y) = (3, 9).",
+    "g": {
+     "0": "Ai schimbat ordinea: x e primul, pe orizontală."
+    }
    },
    {
     "id": "m3d-m6",
@@ -97999,7 +99354,11 @@ window.BANK = {
     "t": "num",
     "q": "Dacă y = x + 4, cât este y pentru x = 11?",
     "a": 15,
-    "e": "11 + 4 = 15."
+    "e": "11 + 4 = 15.",
+    "g": {
+     "44": "Ai înmulțit. Regula este x + 4, deci aduni.",
+     "7": "Ai scăzut. Regula este x + 4, deci aduni."
+    }
    },
    {
     "id": "m3d-m7",
@@ -98017,7 +99376,11 @@ window.BANK = {
     "t": "num",
     "q": "O bucată costă 6 lei. Cât costă 9 bucăți?",
     "a": 54,
-    "e": "y = 6x = 54 lei."
+    "e": "y = 6x = 54 lei.",
+    "g": {
+     "15": "Ai adunat. Fiecare dintre cele 9 bucăți costă 6 lei, deci înmulțești.",
+     "1.5": "Ai împărțit. Mai multe bucăți costă mai mult, deci înmulțești."
+    }
    },
    {
     "id": "m3d-1",
@@ -98032,7 +99395,11 @@ window.BANK = {
      "1 → a, 1 → b, 2 → b, 3 → b"
     ],
     "a": 2,
-    "e": "Doar a treia: fiecare element din A are exact o săgeată."
+    "e": "Doar a treia: fiecare element din A are exact o săgeată.",
+    "g": {
+     "0": "Elementul 3 nu are nicio săgeată. Fiecare element din A trebuie să aibă una.",
+     "1": "Din 2 pleacă două săgeți. Fiecare element din A are voie una singură."
+    }
    },
    {
     "id": "m3d-2",
@@ -98041,7 +99408,8 @@ window.BANK = {
     "t": "tf",
     "q": "Regula 1 → 4, 2 → 5 de la A = {1, 2, 3} la B = {4, 5} este dependență funcțională.",
     "a": false,
-    "e": "Elementul 3 din A nu are nicio săgeată."
+    "e": "Elementul 3 din A nu are nicio săgeată.",
+    "g": "Elementul 3 din A a rămas fără săgeată."
    },
    {
     "id": "m3d-3",
@@ -98050,7 +99418,11 @@ window.BANK = {
     "t": "num",
     "q": "Un kilogram de portocale costă 4 lei. Cât costă 15 kg?",
     "a": 60,
-    "e": "y = 4x = 60 lei."
+    "e": "y = 4x = 60 lei.",
+    "g": {
+     "19": "Ai adunat. Fiecare kilogram costă 4 lei, deci înmulțești.",
+     "3.75": "Ai împărțit. Mai multe kilograme costă mai mult, deci înmulțești."
+    }
    },
    {
     "id": "m3d-4",
@@ -98059,7 +99431,11 @@ window.BANK = {
     "t": "num",
     "q": "Un autoturism merge cu 90 km pe oră. Câți kilometri parcurge în 5 ore?",
     "a": 450,
-    "e": "y = 90x = 450 km."
+    "e": "y = 90x = 450 km.",
+    "g": {
+     "18": "Ai împărțit. În mai multe ore mașina ajunge mai departe, deci înmulțești.",
+     "95": "Ai adunat. În fiecare oră merge câte 90 km, deci înmulțești."
+    }
    },
    {
     "id": "m3d-5",
@@ -98074,7 +99450,10 @@ window.BANK = {
      "(–1, –2), (0, –1), (1, 0)"
     ],
     "a": 0,
-    "e": "y = 0, 1, 2 respectiv."
+    "e": "y = 0, 1, 2 respectiv.",
+    "g": {
+     "1": "Ai pus y primul. Punctul se scrie (x, y)."
+    }
    },
    {
     "id": "m3d-6",
@@ -98118,7 +99497,12 @@ window.BANK = {
     "t": "num",
     "q": "Latura unui triunghi echilateral este 18 cm. Care este perimetrul (în cm)?",
     "a": 54,
-    "e": "P = 3 · 18 = 54 cm (regula y = 3x)."
+    "e": "P = 3 · 18 = 54 cm (regula y = 3x).",
+    "g": {
+     "36": "Ai luat doar două laturi. Triunghiul are trei.",
+     "72": "Ai luat patru laturi, ca la pătrat. Triunghiul are trei.",
+     "6": "Ai împărțit la 3. Perimetrul adună cele trei laturi."
+    }
    }
   ],
   "unit": "matematica-7-u3"
@@ -98141,7 +99525,10 @@ window.BANK = {
      "tabelul de înmulțire"
     ],
     "a": 1,
-    "e": "Diagrama circulară arată cât din întreg e fiecare parte."
+    "e": "Diagrama circulară arată cât din întreg e fiecare parte.",
+    "g": {
+     "0": "Barele arată bine care e cel mai mare, dar nu cât din întreg e fiecare."
+    }
    },
    {
     "id": "m3e-m2",
@@ -98150,7 +99537,12 @@ window.BANK = {
     "t": "num",
     "q": "În diagrama a 200 de elevi, 25% aleg handbalul. Câți sunt?",
     "a": 50,
-    "e": "25% din 200 = 50."
+    "e": "25% din 200 = 50.",
+    "g": {
+     "25": "25 este procentul. Întrebarea cere câți elevi înseamnă din 200.",
+     "8": "Ai împărțit 200 la 25. 25% înseamnă un sfert, deci împarți la 4.",
+     "150": "Atâția nu au ales handbalul. Întrebarea îi cere pe ceilalți."
+    }
    },
    {
     "id": "m3e-m3",
@@ -98174,7 +99566,10 @@ window.BANK = {
      "(procent, nume)"
     ],
     "a": 1,
-    "e": "Pe orizontală valoarea, pe verticală frecvența."
+    "e": "Pe orizontală valoarea, pe verticală frecvența.",
+    "g": {
+     "0": "E pe dos: valoarea e pe orizontală, deci se scrie prima."
+    }
    },
    {
     "id": "m3e-m5",
@@ -98207,7 +99602,11 @@ window.BANK = {
     "t": "num",
     "q": "Pe o diagramă circulară, 30% + 45% + 10% sunt trei felii. Ce procent are a patra felie?",
     "a": 15,
-    "e": "100 − 85 = 15."
+    "e": "100 − 85 = 15.",
+    "g": {
+     "85": "85 este suma celor trei felii. Cercul întreg are 100%.",
+     "275": "Ai scăzut din 360. Feliile sunt în procente, iar cercul întreg are 100%."
+    }
    },
    {
     "id": "m3e-m8",
@@ -98216,7 +99615,11 @@ window.BANK = {
     "t": "num",
     "q": "Nota 5 apare de 2 ori, nota 9 de 2 ori. Care este media?",
     "a": 7,
-    "e": "(5 · 2 + 9 · 2) : 4 = 28 : 4 = 7."
+    "e": "(5 · 2 + 9 · 2) : 4 = 28 : 4 = 7.",
+    "g": {
+     "14": "Ai adunat o notă de fiecare fel sau ai împărțit la 2. Sunt patru note: împarte suma lor la numărul lor.",
+     "28": "28 este suma notelor. Mai împarte la numărul lor."
+    }
    },
    {
     "id": "m3e-1",
@@ -98225,7 +99628,12 @@ window.BANK = {
     "t": "num",
     "q": "În diagrama a 400 de elevi, 20% vin pe jos. Câți elevi vin pe jos?",
     "a": 80,
-    "e": "20% din 400 = 80."
+    "e": "20% din 400 = 80.",
+    "g": {
+     "20": "20 este procentul. Întrebarea cere câți elevi înseamnă din 400.",
+     "320": "Atâția nu vin pe jos. Întrebarea îi cere pe ceilalți.",
+     "8": "Ai mutat greșit virgula. 10% din 400 sunt 40, iar aici ai 20%."
+    }
    },
    {
     "id": "m3e-2",
@@ -98234,7 +99642,11 @@ window.BANK = {
     "t": "num",
     "q": "Într-o diagramă circulară sunt felii de 35%, 25% și 15%. Ce procent are felia lipsă?",
     "a": 25,
-    "e": "100 − 75 = 25."
+    "e": "100 − 75 = 25.",
+    "g": {
+     "75": "75 este suma feliilor cunoscute. Cercul întreg are 100%.",
+     "285": "Ai scăzut din 360. Feliile sunt în procente, iar cercul întreg are 100%."
+    }
    },
    {
     "id": "m3e-3",
@@ -98249,7 +99661,11 @@ window.BANK = {
      "9"
     ],
     "a": 2,
-    "e": "Notele 9 și 10: 3 + 1 = 4."
+    "e": "Notele 9 și 10: 3 + 1 = 4.",
+    "g": {
+     "1": "3 elevi au luat exact 9. „Cel puțin 9” îi include și pe cei cu 10.",
+     "0": "Un elev a luat 10. „Cel puțin 9” îi include și pe cei cu 9."
+    }
    },
    {
     "id": "m3e-4",
@@ -98292,7 +99708,12 @@ window.BANK = {
     "t": "num",
     "q": "Nota 6 apare de 2 ori, nota 8 de 2 ori, nota 10 de 2 ori. Care este media?",
     "a": 8,
-    "e": "(12 + 16 + 20) : 6 = 48 : 6 = 8."
+    "e": "(12 + 16 + 20) : 6 = 48 : 6 = 8.",
+    "g": {
+     "16": "Ai împărțit la 3. Sunt șase note, nu trei.",
+     "48": "48 este suma notelor. Mai împarte la numărul lor.",
+     "24": "Ai adunat câte o notă de fiecare fel. Sunt șase note: adună-le pe toate și împarte la 6."
+    }
    },
    {
     "id": "m3e-7",
@@ -98301,7 +99722,12 @@ window.BANK = {
     "t": "num",
     "q": "Notele 4, 4, 6, 6, 8, 8 apar o dată fiecare. Care este media celor 6 note?",
     "a": 6,
-    "e": "(4 + 4 + 6 + 6 + 8 + 8) : 6 = 36 : 6 = 6."
+    "e": "(4 + 4 + 6 + 6 + 8 + 8) : 6 = 36 : 6 = 6.",
+    "g": {
+     "36": "36 este suma notelor. Mai împarte la numărul lor.",
+     "12": "Ai împărțit la 3. Sunt șase note, nu trei.",
+     "3": "Ai numărat fiecare notă o singură dată la sumă. Fiecare apare de două ori."
+    }
    },
    {
     "id": "m3e-8",
@@ -98310,7 +99736,8 @@ window.BANK = {
     "t": "tf",
     "q": "O diagramă circulară cu felii de 40%, 40% și 40% este corectă.",
     "a": false,
-    "e": "Suma ar fi 120%; cercul întreg are 100%."
+    "e": "Suma ar fi 120%; cercul întreg are 100%.",
+    "g": "Adună feliile: 40 + 40 + 40 trece de 100."
    }
   ],
   "unit": "matematica-7-u3"
@@ -98327,7 +99754,11 @@ window.BANK = {
     "t": "num",
     "q": "A(0, 0) și B(6, 8). Cât este AB?",
     "a": 10,
-    "e": "AB = √(36 + 64) = 10."
+    "e": "AB = √(36 + 64) = 10.",
+    "g": {
+     "14": "Ai adunat 6 cu 8. Acestea sunt catetele: folosește Pitagora.",
+     "100": "100 este AB². Mai scoate rădăcina pătrată."
+    }
    },
    {
     "id": "m3c-m2",
@@ -98345,7 +99776,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este abscisa mijlocului segmentului cu capetele A(2, 1) și B(10, 3)?",
     "a": 6,
-    "e": "(2 + 10) : 2 = 6."
+    "e": "(2 + 10) : 2 = 6.",
+    "g": {
+     "12": "12 este suma absciselor. Mijlocul e media lor: împarte la 2.",
+     "4": "Ai scăzut abscisele. Pentru mijloc le aduni și împarți la 2.",
+     "2": "2 este ordonata mijlocului. Întrebarea cere abscisa."
+    }
    },
    {
     "id": "m3c-m4",
@@ -98360,7 +99796,11 @@ window.BANK = {
      "(–1, 3)"
     ],
     "a": 0,
-    "e": "((–2 + 4) : 2, (0 + 6) : 2) = (1, 3)."
+    "e": "((–2 + 4) : 2, (0 + 6) : 2) = (1, 3).",
+    "g": {
+     "1": "2 și 6 sunt sumele coordonatelor. Mai împarte la 2.",
+     "2": "Ai pierdut semnul: −2 + 4 dă 2, iar jumătatea lui e 1."
+    }
    },
    {
     "id": "m3c-m5",
@@ -98378,7 +99818,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este abscisa simetricului lui A(5, 2) față de M(1, 1)?",
     "a": -3,
-    "e": "2 · 1 − 5 = –3."
+    "e": "2 · 1 − 5 = –3.",
+    "g": {
+     "3": "Ai făcut mijlocul dintre 5 și 1. Aici M este mijlocul, iar simetricul e de partea cealaltă.",
+     "-4": "Ai scăzut 5 din 1 o singură dată. Simetricul e la 2 · xM − xA.",
+     "9": "Ai mers în partea greșită: 2 · 5 − 1. Mijlocul este M, deci dublezi abscisa lui M."
+    }
    },
    {
     "id": "m3c-m7",
@@ -98387,7 +99832,12 @@ window.BANK = {
     "t": "num",
     "q": "A(0, 3) și B(4, 0). Cât este AB?",
     "a": 5,
-    "e": "√(16 + 9) = 5."
+    "e": "√(16 + 9) = 5.",
+    "g": {
+     "7": "Ai adunat 3 cu 4. Acestea sunt catetele: folosește Pitagora.",
+     "25": "25 este AB². Mai scoate rădăcina pătrată.",
+     "1": "Ai scăzut 3 din 4. Punctele sunt pe axe diferite: folosește Pitagora."
+    }
    },
    {
     "id": "m3c-m8",
@@ -98396,7 +99846,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mijlocul unui segment are coordonatele egale cu suma coordonatelor capetelor.",
     "a": false,
-    "e": "Are coordonatele egale cu media (suma : 2)."
+    "e": "Are coordonatele egale cu media (suma : 2).",
+    "g": "Suma te duce prea departe. Mijlocul lui 0 și 10 este 5, nu 10."
    },
    {
     "id": "m3c-1",
@@ -98405,7 +99856,14 @@ window.BANK = {
     "t": "num",
     "q": "A(–1, 2) și B(3, 5). Cât este AB?",
     "a": 5,
-    "e": "√(4² + 3²) = 5."
+    "e": "√(4² + 3²) = 5.",
+    "g": {
+     "7": "Ai adunat 4 cu 3. Acestea sunt catetele: folosește Pitagora.",
+     "25": "25 este AB². Mai scoate rădăcina pătrată.",
+     "3.605551": "La abscise ai scăzut fără semn: de la −1 la 3 sunt 4 unități.",
+     "3.6": "La abscise ai scăzut fără semn: de la −1 la 3 sunt 4 unități.",
+     "3.61": "La abscise ai scăzut fără semn: de la −1 la 3 sunt 4 unități."
+    }
    },
    {
     "id": "m3c-2",
@@ -98414,7 +99872,11 @@ window.BANK = {
     "t": "num",
     "q": "A(1, 4) și B(1, 11). Cât este AB?",
     "a": 7,
-    "e": "Segment vertical: |11 − 4| = 7."
+    "e": "Segment vertical: |11 − 4| = 7.",
+    "g": {
+     "15": "Ai adunat ordonatele. Distanța e diferența lor.",
+     "7.5": "Ai calculat mijlocul. Distanța e diferența ordonatelor."
+    }
    },
    {
     "id": "m3c-3",
@@ -98429,7 +99891,10 @@ window.BANK = {
      "(3, –2)"
     ],
     "a": 0,
-    "e": "((–4 + 2) : 2, (3 − 1) : 2) = (–1, 1)."
+    "e": "((–4 + 2) : 2, (3 − 1) : 2) = (–1, 1).",
+    "g": {
+     "1": "−2 și 2 sunt sumele coordonatelor. Mai împarte la 2."
+    }
    },
    {
     "id": "m3c-4",
@@ -98444,7 +99909,11 @@ window.BANK = {
      "(–5, 1)"
     ],
     "a": 2,
-    "e": "x = 2 · (–2) − 1 = –5, y = 2 · 1 − 3 = –1."
+    "e": "x = 2 · (–2) − 1 = –5, y = 2 · 1 − 3 = –1.",
+    "g": {
+     "0": "Ai adunat coordonatele celor două puncte. B este mijlocul: dublezi coordonatele lui și scazi A.",
+     "3": "Abscisa e bună. Verifică ordonata: 2 · 1 − 3."
+    }
    },
    {
     "id": "m3c-5",
@@ -98453,7 +99922,12 @@ window.BANK = {
     "t": "num",
     "q": "A(0, 6), B(–8, 0), C(8, 0). Care este perimetrul triunghiului ABC?",
     "a": 36,
-    "e": "AB = AC = √(64 + 36) = 10, BC = 16: 10 + 10 + 16 = 36."
+    "e": "AB = AC = √(64 + 36) = 10, BC = 16: 10 + 10 + 16 = 36.",
+    "g": {
+     "26": "Ai adunat o singură latură oblică. AB și AC sunt două.",
+     "28": "BC merge de la −8 la 8, deci e mai lungă decât 8.",
+     "44": "Ai adunat catetele la AB și AC. Laturile oblice se află cu Pitagora."
+    }
    },
    {
     "id": "m3c-6",
@@ -98462,7 +99936,12 @@ window.BANK = {
     "t": "num",
     "q": "A(0, 6), B(–8, 0), C(8, 0). Care este aria triunghiului ABC?",
     "a": 48,
-    "e": "BC = 16, înălțimea din A este 6: 16 · 6 : 2 = 48."
+    "e": "BC = 16, înălțimea din A este 6: 16 · 6 : 2 = 48.",
+    "g": {
+     "96": "Ai uitat să împarți la 2. Aria triunghiului e jumătate din baza ori înălțimea.",
+     "24": "BC merge de la −8 la 8, deci baza e mai lungă decât 8.",
+     "80": "Ai folosit latura AC ca înălțime. Înălțimea din A este distanța până la axa Ox."
+    }
    },
    {
     "id": "m3c-7",
@@ -98471,7 +99950,8 @@ window.BANK = {
     "t": "tf",
     "q": "Distanța dintre A(1, 1) și B(4, 5) este 7.",
     "a": false,
-    "e": "AB = √(3² + 4²) = 5, nu 3 + 4."
+    "e": "AB = √(3² + 4²) = 5, nu 3 + 4.",
+    "g": "Ai adunat 3 cu 4. Distanța în linie dreaptă e mai scurtă: Pitagora."
    },
    {
     "id": "m3c-8",
@@ -98529,7 +100009,10 @@ window.BANK = {
      "nu se poate ști"
     ],
     "a": 1,
-    "e": "Al patrulea unghi are tot 90°, deci patrulaterul e dreptunghi."
+    "e": "Al patrulea unghi are tot 90°, deci patrulaterul e dreptunghi.",
+    "g": {
+     "3": "Se poate: suma e 360°, deci al patrulea unghi are tot 90°."
+    }
    },
    {
     "id": "m4d-m3",
@@ -98538,7 +100021,11 @@ window.BANK = {
     "t": "num",
     "q": "În dreptunghiul ABCD, AC = 14 cm și AC ∩ BD = {O}. Câți centimetri are OD?",
     "a": 7,
-    "e": "BD = AC = 14 cm, iar O este mijlocul lui BD: OD = 7 cm."
+    "e": "BD = AC = 14 cm, iar O este mijlocul lui BD: OD = 7 cm.",
+    "g": {
+     "14": "Diagonalele sunt egale, dar OD e doar jumătate din una.",
+     "3.5": "Ai împărțit de două ori la 2. BD e egală cu AC, iar O e mijlocul ei."
+    }
    },
    {
     "id": "m4d-m4",
@@ -98562,7 +100049,11 @@ window.BANK = {
      "4"
     ],
     "a": 2,
-    "e": "Două: mediatoarele laturilor."
+    "e": "Două: mediatoarele laturilor.",
+    "g": {
+     "3": "Patru are pătratul. Îndoit pe diagonală, un dreptunghi nu se suprapune.",
+     "1": "Mai e una: îl poți îndoi și pe lungime, și pe lățime."
+    }
    },
    {
     "id": "m4d-m6",
@@ -98571,7 +100062,12 @@ window.BANK = {
     "t": "num",
     "q": "Dreptunghiul ABCD are AB = 10 cm și BC = 6 cm. Bisectoarea unghiului ABC taie CD în M. Câți centimetri are DM?",
     "a": 4,
-    "e": "∢CBM = 45°, deci △BCM e isoscel: CM = 6 cm, DM = 10 − 6 = 4 cm."
+    "e": "∢CBM = 45°, deci △BCM e isoscel: CM = 6 cm, DM = 10 − 6 = 4 cm.",
+    "g": {
+     "6": "6 cm este CM. Întrebarea cere DM, restul laturii CD.",
+     "5": "Ai împărțit latura la 2. M nu e mijlocul: bisectoarea face 45° și dă un triunghi isoscel.",
+     "16": "Ai adunat. M e pe latura CD, deci scazi."
+    }
    },
    {
     "id": "m4d-1",
@@ -98580,7 +100076,12 @@ window.BANK = {
     "t": "num",
     "q": "În dreptunghiul ABCD, AC = 5 cm. Cât este 2 · AC + 3 · BD (în cm)?",
     "a": 25,
-    "e": "BD = AC = 5 cm, deci 2 · 5 + 3 · 5 = 25 cm."
+    "e": "BD = AC = 5 cm, deci 2 · 5 + 3 · 5 = 25 cm.",
+    "g": {
+     "10": "Ai uitat de BD. Diagonalele dreptunghiului sunt egale.",
+     "17.5": "Ai luat BD pe jumătate. Diagonalele întregi sunt egale.",
+     "5": "Atât are o diagonală. Întrebarea cere 2 · AC + 3 · BD."
+    }
    },
    {
     "id": "m4d-2",
@@ -98589,7 +100090,12 @@ window.BANK = {
     "t": "num",
     "q": "În dreptunghiul ABCD, AC ∩ BD = {O}, ∢DOC = 120° și BD = 8 cm. Câți centimetri are perimetrul triunghiului BOC?",
     "a": 12,
-    "e": "∢BOC = 180° − 120° = 60° și OB = OC = 4 cm, deci △BOC e echilateral: P = 3 · 4 = 12 cm."
+    "e": "∢BOC = 180° − 120° = 60° și OB = OC = 4 cm, deci △BOC e echilateral: P = 3 · 4 = 12 cm.",
+    "g": {
+     "24": "Ai folosit diagonala întreagă ca latură. OB și OC sunt jumătăți.",
+     "8": "Ai adunat doar OB cu OC. Lipsește BC: ce fel de triunghi iese cu un unghi de 60°?",
+     "16": "Ai luat BC cât diagonala. Unghiul BOC are 60°, deci triunghiul e echilateral."
+    }
    },
    {
     "id": "m4d-3",
@@ -98598,7 +100104,11 @@ window.BANK = {
     "t": "num",
     "q": "În dreptunghiul ABCD, ∢BDC = 40°. Câte grade are ∢ADB?",
     "a": 50,
-    "e": "∢ADC = 90°, deci ∢ADB = 90° − 40° = 50°."
+    "e": "∢ADC = 90°, deci ∢ADB = 90° − 40° = 50°.",
+    "g": {
+     "40": "Unghiurile BDC și ADB nu sunt egale: împreună fac unghiul drept D.",
+     "140": "Ai scăzut din 180°. Unghiul D al dreptunghiului are 90°."
+    }
    },
    {
     "id": "m4d-4",
@@ -98607,7 +100117,12 @@ window.BANK = {
     "t": "num",
     "q": "În dreptunghiul ABCD, ∢BDC = 40° și AC ∩ BD = {O}. Câte grade are ∢DOC?",
     "a": 100,
-    "e": "OD = OC, deci ∢OCD = 40°; ∢DOC = 180° − 80° = 100°."
+    "e": "OD = OC, deci ∢OCD = 40°; ∢DOC = 180° − 80° = 100°.",
+    "g": {
+     "80": "80° este suma celor două unghiuri egale. Mai scade din 180°.",
+     "140": "Ai scăzut 40° o singură dată. Triunghiul DOC e isoscel, deci are două unghiuri de 40°.",
+     "50": "Ai scăzut din 90°. Diagonalele dreptunghiului nu sunt perpendiculare."
+    }
    },
    {
     "id": "m4d-5",
@@ -98616,7 +100131,8 @@ window.BANK = {
     "t": "tf",
     "q": "Diagonalele unui dreptunghi sunt perpendiculare.",
     "a": false,
-    "e": "Sunt congruente; perpendiculare sunt doar la pătrat."
+    "e": "Sunt congruente; perpendiculare sunt doar la pătrat.",
+    "g": "Sunt egale, dar unghi drept fac doar la pătrat. Gândește-te la o ușă: e lungă și îngustă."
    },
    {
     "id": "m4d-6",
@@ -98625,7 +100141,11 @@ window.BANK = {
     "t": "num",
     "q": "În dreptunghiul ABCD, ∢ADB = 60°, AH ⊥ BD și DH = 8 cm. Câți centimetri are BD?",
     "a": 32,
-    "e": "∢DAH = 30°, deci AD = 2 · DH = 16 cm; ∢ABD = 30°, deci BD = 2 · AD = 32 cm."
+    "e": "∢DAH = 30°, deci AD = 2 · DH = 16 cm; ∢ABD = 30°, deci BD = 2 · AD = 32 cm.",
+    "g": {
+     "16": "16 cm este AD. BD e ipotenuza în alt triunghi cu un unghi de 30°.",
+     "24": "Ai înmulțit cu 3. Folosește de două ori regula unghiului de 30°: întâi AD, apoi BD."
+    }
    },
    {
     "id": "m4d-7",
@@ -98640,7 +100160,10 @@ window.BANK = {
      "concav"
     ],
     "a": 1,
-    "e": "Are trei unghiuri drepte (în A, N și P), deci e dreptunghi."
+    "e": "Are trei unghiuri drepte (în A, N și P), deci e dreptunghi.",
+    "g": {
+     "0": "Romb ar fi dacă laturile ar fi egale. Aici știi despre unghiuri: trei sunt drepte."
+    }
    },
    {
     "id": "m4d-8",
@@ -98689,7 +100212,10 @@ window.BANK = {
      "49"
     ],
     "a": 2,
-    "e": "x = ±7."
+    "e": "x = ±7.",
+    "g": {
+     "0": "7 merge, dar mai e unul: și (−7) · (−7) dă 49."
+    }
    },
    {
     "id": "m1i-m2",
@@ -98698,7 +100224,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ecuația x² = −9 are soluții reale.",
     "a": false,
-    "e": "Un pătrat nu e negativ."
+    "e": "Un pătrat nu e negativ.",
+    "g": "−3 înmulțit cu −3 dă plus 9. Un pătrat nu poate fi negativ."
    },
    {
     "id": "m1i-m3",
@@ -98713,7 +100240,10 @@ window.BANK = {
      "infinit de multe"
     ],
     "a": 1,
-    "e": "Doar x = 0."
+    "e": "Doar x = 0.",
+    "g": {
+     "2": "Ar fi două soluții opuse, dar opusul lui 0 este tot 0."
+    }
    },
    {
     "id": "m1i-m4",
@@ -98728,7 +100258,10 @@ window.BANK = {
      "±12"
     ],
     "a": 1,
-    "e": "√12 = 2√3."
+    "e": "√12 = 2√3.",
+    "g": {
+     "0": "Ai împărțit 12 la 2. Caută numărul care, înmulțit cu el însuși, dă 12."
+    }
    },
    {
     "id": "m1i-m5",
@@ -98737,7 +100270,12 @@ window.BANK = {
     "t": "num",
     "q": "Rezolvă 5x² = 45. Care e soluția pozitivă?",
     "a": 3,
-    "e": "x² = 9, x = ±3."
+    "e": "x² = 9, x = ±3.",
+    "g": {
+     "9": "9 este x². Mai scoate rădăcina pătrată.",
+     "-3": "E și ea soluție, dar întrebarea o cere pe cea pozitivă.",
+     "4.5": "Ai împărțit x² la 2. Rădăcina pătrată este altceva: ce număr, ori el însuși, dă 9?"
+    }
    },
    {
     "id": "m1i-m6",
@@ -98761,7 +100299,11 @@ window.BANK = {
      "4"
     ],
     "a": 0,
-    "e": "x − 3 = ±4."
+    "e": "x − 3 = ±4.",
+    "g": {
+     "1": "A doua soluție vine din x − 3 = −4. Adună 3 cu grijă la semn.",
+     "2": "Ai adunat 3 la ±16. Întâi scoate rădăcina: x − 3 = ±4."
+    }
    },
    {
     "id": "m1i-1",
@@ -98785,7 +100327,11 @@ window.BANK = {
      "∅"
     ],
     "a": 0,
-    "e": "x² = 10."
+    "e": "x² = 10.",
+    "g": {
+     "1": "E bună, dar mai e una: și pătratul opusului ei este 10.",
+     "2": "Ai împărțit x² = 10 la 2. Mai trebuie rădăcina pătrată."
+    }
    },
    {
     "id": "m1i-3",
@@ -98820,7 +100366,12 @@ window.BANK = {
     "t": "num",
     "q": "Rezolvă 4x² − 5 = 11. Care e soluția pozitivă?",
     "a": 2,
-    "e": "4x² = 16, x² = 4, x = ±2."
+    "e": "4x² = 16, x² = 4, x = ±2.",
+    "g": {
+     "4": "4 este x². Mai scoate rădăcina pătrată.",
+     "-2": "E și ea soluție, dar întrebarea o cere pe cea pozitivă.",
+     "16": "16 este 4x². Mai împarte la 4, apoi scoate rădăcina pătrată."
+    }
    },
    {
     "id": "m1i-5",
@@ -98829,7 +100380,12 @@ window.BANK = {
     "t": "num",
     "q": "Cât este suma pătratelor soluțiilor ecuației x² = 7?",
     "a": 14,
-    "e": "Cele două soluții sunt ±√7, iar 7 + 7 = 14."
+    "e": "Cele două soluții sunt ±√7, iar 7 + 7 = 14.",
+    "g": {
+     "0": "Ai adunat soluțiile: ele sunt opuse. Întrebarea cere întâi pătratele lor, apoi suma.",
+     "7": "7 este pătratul unei singure soluții. Ecuația are două.",
+     "98": "Ai ridicat 7 la pătrat. Soluțiile sunt ±√7, iar pătratul fiecăreia e chiar 7."
+    }
    },
    {
     "id": "m1i-6",
@@ -98853,7 +100409,10 @@ window.BANK = {
      "4"
     ],
     "a": 0,
-    "e": "x² = −4."
+    "e": "x² = −4.",
+    "g": {
+     "2": "Două soluții ar fi pentru x² = 4. Aici, după ce muți 4, iese x² = −4."
+    }
    },
    {
     "id": "m1i-8",
@@ -98862,7 +100421,11 @@ window.BANK = {
     "t": "num",
     "q": "Aria unui pătrat este 49 cm². Câți cm are latura?",
     "a": 7,
-    "e": "Latura e pozitivă: √49 = 7."
+    "e": "Latura e pozitivă: √49 = 7.",
+    "g": {
+     "12.25": "Ai împărțit la 4, ca la perimetru. Aria este latura înmulțită cu ea însăși.",
+     "24.5": "Ai împărțit la 2. Latura este numărul care, înmulțit cu el însuși, dă 49."
+    }
    }
   ],
   "unit": "matematica-7-u1"
@@ -98885,7 +100448,11 @@ window.BANK = {
      "x"
     ],
     "a": 1,
-    "e": "Ecuația ax + b = 0 are b = −3: acesta e termenul liber. Coeficientul lui x este 5."
+    "e": "Ecuația ax + b = 0 are b = −3: acesta e termenul liber. Coeficientul lui x este 5.",
+    "g": {
+     "2": "Semnul face parte din termen: în 5x − 3, numărul e scăzut.",
+     "0": "5 este coeficientul lui x. Termenul liber e cel fără x."
+    }
    },
    {
     "id": "m2b-m2",
@@ -98903,7 +100470,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este soluția ecuației 4x − 20 = 0?",
     "a": 5,
-    "e": "4x = 20, deci x = 5."
+    "e": "4x = 20, deci x = 5.",
+    "g": {
+     "80": "Ai înmulțit. Din 4x = 20, x se află împărțind.",
+     "16": "Ai scăzut 4 din 20. 4x înseamnă 4 înmulțit cu x, deci împarți.",
+     "-5": "Când treci −20 în partea cealaltă, devine +20."
+    }
    },
    {
     "id": "m2b-m4",
@@ -98912,7 +100484,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ecuațiile 2x = 6 și 5x = 10 (x ∈ ℝ) sunt echivalente.",
     "a": false,
-    "e": "Prima are S = {3}, a doua S = {2}: soluțiile diferă."
+    "e": "Prima are S = {3}, a doua S = {2}: soluțiile diferă.",
+    "g": "Echivalente înseamnă aceleași soluții. Rezolvă-le pe fiecare și compară."
    },
    {
     "id": "m2b-m5",
@@ -98921,7 +100494,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este soluția ecuației 2(x + 4) = 14?",
     "a": 3,
-    "e": "2x + 8 = 14 ⇒ 2x = 6 ⇒ x = 3."
+    "e": "2x + 8 = 14 ⇒ 2x = 6 ⇒ x = 3.",
+    "g": {
+     "5": "Ai înmulțit doar x cu 2. Și 4 din paranteză se înmulțește cu 2.",
+     "11": "Ai adunat 8 la 14. Când trece dincolo, +8 devine −8.",
+     "6": "6 este 2x. Mai împarte la 2."
+    }
    },
    {
     "id": "m2b-m6",
@@ -98936,7 +100514,10 @@ window.BANK = {
      "S = {4}"
     ],
     "a": 2,
-    "e": "Se reduce la 1 = 5, fals: nu are soluții."
+    "e": "Se reduce la 1 = 5, fals: nu are soluții.",
+    "g": {
+     "1": "Pentru ℝ, egalitatea ar trebui să fie adevărată mereu. Aici, după reducere, rămâne 1 = 5."
+    }
    },
    {
     "id": "m2b-m7",
@@ -98951,7 +100532,11 @@ window.BANK = {
      "S = ℝ"
     ],
     "a": 3,
-    "e": "Se reduce la 3x + 3 = 3x + 3, adevărat pentru orice x."
+    "e": "Se reduce la 3x + 3 = 3x + 3, adevărat pentru orice x.",
+    "g": {
+     "0": "∅ ar fi dacă ar ieși ceva fals. Aici ambii membri sunt identici.",
+     "1": "0 merge, dar încearcă și alt număr: merg toate."
+    }
    },
    {
     "id": "m2b-m8",
@@ -98975,7 +100560,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este soluția ecuației 3x + 4 = x + 10?",
     "a": 3,
-    "e": "2x = 6, deci x = 3."
+    "e": "2x = 6, deci x = 3.",
+    "g": {
+     "7": "Ai adunat 4 la 10. Când trece dincolo, +4 devine −4.",
+     "1.5": "Ai adunat x în loc să-l scazi. Când trece dincolo, x devine −x.",
+     "6": "6 este 2x. Mai împarte la 2."
+    }
    },
    {
     "id": "m2b-1",
@@ -98984,7 +100574,11 @@ window.BANK = {
     "t": "num",
     "q": "Care este soluția ecuației 7x + 21 = 0?",
     "a": -3,
-    "e": "7x = −21, deci x = −3."
+    "e": "7x = −21, deci x = −3.",
+    "g": {
+     "3": "Verifică semnul: 7 · 3 + 21 nu dă 0. Când trece dincolo, +21 devine −21.",
+     "-14": "Ai scăzut 21 din 7. 7x înseamnă 7 înmulțit cu x, deci împarți."
+    }
    },
    {
     "id": "m2b-2",
@@ -98993,7 +100587,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ecuația 2x − 1 = 0 are soluție în mulțimea ℤ.",
     "a": false,
-    "e": "Soluția este 1/2, care nu este număr întreg: în ℤ, S = ∅."
+    "e": "Soluția este 1/2, care nu este număr întreg: în ℤ, S = ∅.",
+    "g": "Are soluție în ℝ: 1/2. Dar 1/2 nu este un număr întreg."
    },
    {
     "id": "m2b-3",
@@ -99008,7 +100603,10 @@ window.BANK = {
      "1"
     ],
     "a": 1,
-    "e": "3 · (−1) + 3 = 0."
+    "e": "3 · (−1) + 3 = 0.",
+    "g": {
+     "3": "Verifică semnul: 3 · 1 + 3 dă 6, nu 0."
+    }
    },
    {
     "id": "m2b-4",
@@ -99017,7 +100615,12 @@ window.BANK = {
     "t": "num",
     "q": "Rezolvă ecuația 2(x − 3) = 10. Care este x?",
     "a": 8,
-    "e": "2x − 6 = 10 ⇒ 2x = 16 ⇒ x = 8."
+    "e": "2x − 6 = 10 ⇒ 2x = 16 ⇒ x = 8.",
+    "g": {
+     "6.5": "Ai înmulțit doar x cu 2. Și 3 din paranteză se înmulțește cu 2.",
+     "2": "Ai scăzut 6 din 10. Când trece dincolo, −6 devine +6.",
+     "16": "16 este 2x. Mai împarte la 2."
+    }
    },
    {
     "id": "m2b-5",
@@ -99026,7 +100629,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este soluția ecuației x/2 + x/3 = 5?",
     "a": 6,
-    "e": "Înmulțești cu 6: 3x + 2x = 30 ⇒ 5x = 30 ⇒ x = 6."
+    "e": "Înmulțești cu 6: 3x + 2x = 30 ⇒ 5x = 30 ⇒ x = 6.",
+    "g": {
+     "25": "Ai adunat numitorii. Adu întâi fracțiile la același numitor.",
+     "1": "Ai înmulțit cu numitorul comun doar în stânga. Și 5 din dreapta se înmulțește.",
+     "30": "Ai ajuns la 5x = 30. Mai împarte la 5."
+    }
    },
    {
     "id": "m2b-6",
@@ -99050,7 +100658,11 @@ window.BANK = {
      "{2, −1}"
     ],
     "a": 2,
-    "e": "Produsul e 0 când x − 1 = 0 sau x + 2 = 0, adică x = 1 sau x = −2."
+    "e": "Produsul e 0 când x − 1 = 0 sau x + 2 = 0, adică x = 1 sau x = −2.",
+    "g": {
+     "0": "1 merge, dar produsul e 0 și când cealaltă paranteză e 0.",
+     "3": "Ai luat semnele din paranteze. Rezolvă x − 1 = 0 și x + 2 = 0."
+    }
    },
    {
     "id": "m2b-8",
@@ -99093,7 +100705,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este soluția ecuației 3x − 12 = 0?",
     "a": 4,
-    "e": "3x = 12, deci x = 4."
+    "e": "3x = 12, deci x = 4.",
+    "g": {
+     "36": "Ai înmulțit. Din 3x = 12, x se află împărțind.",
+     "-4": "Când treci −12 în partea cealaltă, devine +12.",
+     "9": "Ai scăzut 3 din 12. 3x înseamnă 3 înmulțit cu x, deci împarți."
+    }
    },
    {
     "id": "m2z-m2",
@@ -99102,7 +100719,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un sistem de două ecuații liniare cu două necunoscute poate avea exact două soluții.",
     "a": false,
-    "e": "Are o soluție, niciuna sau o infinitate."
+    "e": "Are o soluție, niciuna sau o infinitate.",
+    "g": "Gândește-te la două drepte: se taie într-un punct, sunt paralele sau coincid."
    },
    {
     "id": "m2z-m3",
@@ -99117,7 +100735,10 @@ window.BANK = {
      "{0}"
     ],
     "a": 2,
-    "e": "Se reduce la 1 = 3, fals."
+    "e": "Se reduce la 1 = 3, fals.",
+    "g": {
+     "1": "Pentru ℝ, egalitatea ar trebui să fie adevărată mereu. Aici, după reducere, rămâne 1 = 3."
+    }
    },
    {
     "id": "m2z-m4",
@@ -99126,7 +100747,11 @@ window.BANK = {
     "t": "num",
     "q": "Dacă a + b = 4, cât este 5a + 5b?",
     "a": 20,
-    "e": "Înmulțești ambii membri cu 5."
+    "e": "Înmulțești ambii membri cu 5.",
+    "g": {
+     "9": "Ai adunat 5. În 5a + 5b, suma a + b e înmulțită cu 5.",
+     "40": "Ai înmulțit cu 10. Factorul comun este un singur 5: 5(a + b)."
+    }
    },
    {
     "id": "m2z-m5",
@@ -99141,7 +100766,10 @@ window.BANK = {
      "x + y = 2 și x − y = 1"
     ],
     "a": 0,
-    "e": "2 + 1 = 3 și 2 − 1 = 1."
+    "e": "2 + 1 = 3 și 2 − 1 = 1.",
+    "g": {
+     "2": "Prima ecuație merge. Verifică și a doua: 2 − 1 nu dă 2."
+    }
    },
    {
     "id": "m2z-m6",
@@ -99159,7 +100787,12 @@ window.BANK = {
     "t": "num",
     "q": "Suma a două numere este 20, iar diferența lor 4. Care e numărul mai mare?",
     "a": 12,
-    "e": "2x = 24, deci x = 12."
+    "e": "2x = 24, deci x = 12.",
+    "g": {
+     "8": "8 este numărul mai mic. Întrebarea îl cere pe cel mai mare.",
+     "24": "24 este dublul numărului mai mare. Mai împarte la 2.",
+     "14": "Ai adunat toată diferența la jumătate din sumă. Se adaugă doar jumătate din ea."
+    }
    },
    {
     "id": "m2z-m8",
@@ -99168,7 +100801,14 @@ window.BANK = {
     "t": "num",
     "q": "Rezolvă 4x − 5 = x + 7. Care este x?",
     "a": 4,
-    "e": "3x = 12 ⇒ x = 4."
+    "e": "3x = 12 ⇒ x = 4.",
+    "g": {
+     "0.666667": "Ai scăzut 5 din 7. Când trece dincolo, −5 devine +5.",
+     "0.67": "Ai scăzut 5 din 7. Când trece dincolo, −5 devine +5.",
+     "0.7": "Ai scăzut 5 din 7. Când trece dincolo, −5 devine +5.",
+     "12": "12 este 3x. Mai împarte la 3.",
+     "2.4": "Ai adunat x în loc să-l scazi. Când trece dincolo, x devine −x."
+    }
    },
    {
     "id": "m2z-1",
@@ -99183,7 +100823,10 @@ window.BANK = {
      "a + b = 0"
     ],
     "a": 1,
-    "e": "Scazi 5 din ambii membri."
+    "e": "Scazi 5 din ambii membri.",
+    "g": {
+     "0": "Ai adunat 2 doar în stânga. Ce faci unui membru îi faci și celuilalt."
+    }
    },
    {
     "id": "m2z-2",
@@ -99192,7 +100835,8 @@ window.BANK = {
     "t": "tf",
     "q": "Egalitatea a + 25 = 7 este o identitate.",
     "a": false,
-    "e": "Nu e adevărată pentru orice valoare a lui a."
+    "e": "Nu e adevărată pentru orice valoare a lui a.",
+    "g": "O identitate merge pentru orice număr. Încearcă a = 0: 25 nu e 7."
    },
    {
     "id": "m2z-3",
@@ -99201,7 +100845,11 @@ window.BANK = {
     "t": "num",
     "q": "Care este soluția ecuației 5x + 15 = 0?",
     "a": -3,
-    "e": "5x = −15, deci x = −3."
+    "e": "5x = −15, deci x = −3.",
+    "g": {
+     "3": "Verifică semnul: 5 · 3 + 15 nu dă 0. Când trece dincolo, +15 devine −15.",
+     "-10": "Ai scăzut 15 din 5. 5x înseamnă 5 înmulțit cu x, deci împarți."
+    }
    },
    {
     "id": "m2z-4",
@@ -99219,7 +100867,11 @@ window.BANK = {
     "t": "num",
     "q": "Rezolvă sistemul x + y = 11 și x − y = 3. Cât este x?",
     "a": 7,
-    "e": "2x = 14, deci x = 7."
+    "e": "2x = 14, deci x = 7.",
+    "g": {
+     "14": "14 este 2x. Mai împarte la 2.",
+     "4": "4 este y. Întrebarea cere x."
+    }
    },
    {
     "id": "m2z-6",
@@ -99234,7 +100886,11 @@ window.BANK = {
      "y = 2"
     ],
     "a": 1,
-    "e": "Soluția este o pereche ordonată (x, y)."
+    "e": "Soluția este o pereche ordonată (x, y).",
+    "g": {
+     "2": "{3, 2} e o mulțime cu două numere, fără ordine. Soluția e o pereche: întâi x, apoi y.",
+     "0": "x = 3 e doar jumătate din soluție. Lipsește y."
+    }
    },
    {
     "id": "m2z-7",
@@ -99243,7 +100899,12 @@ window.BANK = {
     "t": "num",
     "q": "Un obiect de 50 de lei se scumpește cu 20%. Cât costă după scumpire?",
     "a": 60,
-    "e": "20% din 50 este 10, deci 60 lei."
+    "e": "20% din 50 este 10, deci 60 lei.",
+    "g": {
+     "70": "Ai adunat 20 de lei. Creșterea e de 20%, nu de 20 de lei.",
+     "10": "Aceasta este creșterea. Adaug-o la prețul vechi.",
+     "40": "Ai scăzut. Obiectul se scumpește, deci prețul crește."
+    }
    },
    {
     "id": "m2z-8",
@@ -99286,7 +100947,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă x = y și y = z, atunci x = z. Aceasta este proprietatea de simetrie.",
     "a": false,
-    "e": "Este **tranzitivitatea**. Simetria spune: dacă x = y, atunci y = x."
+    "e": "Este **tranzitivitatea**. Simetria spune: dacă x = y, atunci y = x.",
+    "g": "Simetria întoarce o egalitate: din x = y scrii y = x. Aici sunt trei numere, legate în lanț."
    },
    {
     "id": "m2a-m2",
@@ -99301,7 +100963,10 @@ window.BANK = {
      "9"
     ],
     "a": 1,
-    "e": "Membrul drept este expresia din dreapta semnului egal: 9 − 2."
+    "e": "Membrul drept este expresia din dreapta semnului egal: 9 − 2.",
+    "g": {
+     "2": "7 este valoarea ambilor membri. Se cere expresia scrisă în dreapta."
+    }
    },
    {
     "id": "m2a-m3",
@@ -99316,7 +100981,10 @@ window.BANK = {
      "a + 1 = b − 1"
     ],
     "a": 1,
-    "e": "Scazi același număr, 3, din ambii membri."
+    "e": "Scazi același număr, 3, din ambii membri.",
+    "g": {
+     "0": "Ai adunat 4 doar în stânga. Ce faci unui membru îi faci și celuilalt."
+    }
    },
    {
     "id": "m2a-m4",
@@ -99325,7 +100993,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă înmulțești ambii membri ai unei egalități cu 0, obții o egalitate echivalentă cu prima.",
     "a": false,
-    "e": "Corect: nu. Se înmulțește cu un număr **nenul**; cu 0 obții 0 = 0 indiferent de egalitatea de pornire."
+    "e": "Corect: nu. Se înmulțește cu un număr **nenul**; cu 0 obții 0 = 0 indiferent de egalitatea de pornire.",
+    "g": "Cu 0 iese mereu 0 = 0, chiar și din 2 = 5. De aceea se cere un număr nenul."
    },
    {
     "id": "m2a-m5",
@@ -99334,7 +101003,11 @@ window.BANK = {
     "t": "num",
     "q": "Dacă a + b = 7 și a − b = 3, cât este 2a?",
     "a": 10,
-    "e": "Aduni egalitățile: 2a = 7 + 3 = 10."
+    "e": "Aduni egalitățile: 2a = 7 + 3 = 10.",
+    "g": {
+     "5": "5 este a. Întrebarea cere 2a.",
+     "4": "Ai scăzut egalitățile: așa dispare a și rămâne 2b. Adună-le."
+    }
    },
    {
     "id": "m2a-m6",
@@ -99343,7 +101016,8 @@ window.BANK = {
     "t": "tf",
     "q": "Egalitatea a + 25 = 7 este o identitate.",
     "a": false,
-    "e": "Pentru a = 4 obții 29 = 7, fals; o identitate ar trebui să fie adevărată pentru orice valoare."
+    "e": "Pentru a = 4 obții 29 = 7, fals; o identitate ar trebui să fie adevărată pentru orice valoare.",
+    "g": "O identitate merge pentru orice număr. Încearcă a = 0: 25 nu e 7."
    },
    {
     "id": "m2a-m7",
@@ -99358,7 +101032,11 @@ window.BANK = {
      "x · x = 2x"
     ],
     "a": 1,
-    "e": "x + x = 2x este adevărată pentru orice x."
+    "e": "x + x = 2x este adevărată pentru orice x.",
+    "g": {
+     "0": "x + 1 = 2 merge doar pentru x = 1. O identitate merge pentru orice x.",
+     "3": "x · x = 2x merge pentru 0 și 2, dar încearcă x = 3."
+    }
    },
    {
     "id": "m2a-m8",
@@ -99367,7 +101045,11 @@ window.BANK = {
     "t": "num",
     "q": "Dacă 2x + 2y = 18, cât este x + y?",
     "a": 9,
-    "e": "Împarți ambii membri la 2: x + y = 9."
+    "e": "Împarți ambii membri la 2: x + y = 9.",
+    "g": {
+     "18": "Ai lăsat 18. Dacă împarți stânga la 2, împarți și dreapta.",
+     "36": "Ai înmulțit cu 2. Ca să ajungi de la 2x + 2y la x + y, împarți."
+    }
    },
    {
     "id": "m2a-1",
@@ -99400,7 +101082,11 @@ window.BANK = {
     "t": "num",
     "q": "Dacă a + b = 12 și b + c = 8, cât este a − c?",
     "a": 4,
-    "e": "Scazi membru cu membru: (a + b) − (b + c) = 12 − 8, adică a − c = 4."
+    "e": "Scazi membru cu membru: (a + b) − (b + c) = 12 − 8, adică a − c = 4.",
+    "g": {
+     "20": "Ai adunat egalitățile. Ca să dispară b, le scazi.",
+     "-4": "Ai scăzut pe dos: (b + c) − (a + b) dă c − a."
+    }
    },
    {
     "id": "m2a-4",
@@ -99409,7 +101095,10 @@ window.BANK = {
     "t": "num",
     "q": "Dacă x + y = 6 și z + t = 5, cât este (x + y) · (z + t)?",
     "a": 30,
-    "e": "Înmulțești egalitățile membru cu membru: 6 · 5 = 30."
+    "e": "Înmulțești egalitățile membru cu membru: 6 · 5 = 30.",
+    "g": {
+     "11": "Ai adunat. Între paranteze e semnul înmulțirii."
+    }
    },
    {
     "id": "m2a-5",
@@ -99433,7 +101122,10 @@ window.BANK = {
      "adevărată pentru orice x"
     ],
     "a": 1,
-    "e": "x + 4 = 9 ⇔ x = 5."
+    "e": "x + 4 = 9 ⇔ x = 5.",
+    "g": {
+     "0": "O identitate merge pentru orice x. Aici, x = 1 dă 5 = 9, fals."
+    }
    },
    {
     "id": "m2a-7",
@@ -99468,7 +101160,12 @@ window.BANK = {
     "t": "num",
     "q": "Dacă 0,1x − 0,2y = 0 și y = 5, cât este x?",
     "a": 10,
-    "e": "0,1x = 0,2 · 5 = 1, deci x = 10."
+    "e": "0,1x = 0,2 · 5 = 1, deci x = 10.",
+    "g": {
+     "1": "Ai ajuns la 0,1x = 1. Mai împarte la 0,1.",
+     "0.1": "Ai înmulțit cu 0,1 la sfârșit. Din 0,1x = 1, x se află prin împărțire.",
+     "2.5": "Ai schimbat coeficienții între ei: 0,2 îl înmulțește pe y."
+    }
    }
   ],
   "unit": "matematica-7-u2"
@@ -99485,7 +101182,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează 2√3 · 3√3.",
     "a": 18,
-    "e": "2 · 3 · 3 = 18."
+    "e": "2 · 3 · 3 = 18.",
+    "g": {
+     "54": "Ai pus 9 în loc de √3 · √3. Produsul acesta este chiar 3.",
+     "6": "6 este produsul numerelor din față. Mai înmulțește cu √3 · √3.",
+     "15": "Ai adunat numerele din față. Între ele e înmulțire: 2 · 3."
+    }
    },
    {
     "id": "m1e-m2",
@@ -99500,7 +101202,10 @@ window.BANK = {
      "9"
     ],
     "a": 1,
-    "e": "√18 = 3√2."
+    "e": "√18 = 3√2.",
+    "g": {
+     "0": "Ai adunat numerele de sub radical. La înmulțirea radicalilor, ele se înmulțesc."
+    }
    },
    {
     "id": "m1e-m3",
@@ -99509,7 +101214,11 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (√3 + 1)(√3 − 1).",
     "a": 2,
-    "e": "3 − 1 = 2."
+    "e": "3 − 1 = 2.",
+    "g": {
+     "4": "Ai adunat 1. În (a + b)(a − b), pătratul al doilea se scade.",
+     "8": "Ai folosit 9 pentru pătratul lui √3. Pătratul unui radical este numărul de sub el."
+    }
    },
    {
     "id": "m1e-m4",
@@ -99524,7 +101233,11 @@ window.BANK = {
      "4 + 3√3"
     ],
     "a": 1,
-    "e": "4 + 4√3 + 3."
+    "e": "4 + 4√3 + 3.",
+    "g": {
+     "0": "Ai uitat dublul produsului: (a + b)² are și termenul 2ab.",
+     "2": "Dublul produsului este 2 · 2 · √3, nu doar 2 · √3."
+    }
    },
    {
     "id": "m1e-m5",
@@ -99533,7 +101246,8 @@ window.BANK = {
     "t": "tf",
     "q": "Inversul lui 5 este −5.",
     "a": false,
-    "e": "Inversul lui 5 este 1/5."
+    "e": "Inversul lui 5 este 1/5, pentru că 5 · 1/5 = 1. −5 este opusul lui.",
+    "g": "−5 este opusul. Inversul e numărul care, înmulțit cu 5, dă 1."
    },
    {
     "id": "m1e-m6",
@@ -99542,7 +101256,11 @@ window.BANK = {
     "t": "num",
     "q": "12√6 : (4√3) = a√2. Cât este a?",
     "a": 3,
-    "e": "(12/4) · √(6/3) = 3√2."
+    "e": "(12/4) · √(6/3) = 3√2.",
+    "g": {
+     "6": "Ai împărțit bine, dar 2 rămâne sub radical. Întrebarea cere doar numărul din fața lui √2.",
+     "8": "Ai scăzut. Numerele din față se împart: 12 la 4."
+    }
    },
    {
     "id": "m1e-m7",
@@ -99557,7 +101275,11 @@ window.BANK = {
      "√10"
     ],
     "a": 0,
-    "e": "Pătratul rădăcinii este numărul."
+    "e": "Pătratul rădăcinii este numărul.",
+    "g": {
+     "2": "Radicalul și pătratul se anulează. 25 ar fi 5².",
+     "1": "Ai înmulțit cu 2. La pătrat înseamnă √5 · √5."
+    }
    },
    {
     "id": "m1e-m8",
@@ -99566,7 +101288,8 @@ window.BANK = {
     "t": "tf",
     "q": "(a + b)² = a² + b².",
     "a": false,
-    "e": "(a + b)² = a² + 2ab + b²."
+    "e": "(a + b)² = a² + 2ab + b².",
+    "g": "Lipsește dublul produsului. Încearcă cu a = b = 1: 2² nu e egal cu 1 + 1."
    },
    {
     "id": "m1e-1",
@@ -99575,7 +101298,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (√10 + 2)(√10 − 2).",
     "a": 6,
-    "e": "10 − 4 = 6."
+    "e": "10 − 4 = 6.",
+    "g": {
+     "8": "Ai scăzut 2. În (a + b)(a − b) se scade pătratul lui, 2².",
+     "14": "Ai adunat. În (a + b)(a − b), pătratul al doilea se scade.",
+     "96": "Ai ridicat și pe 10 la pătrat. Pătratul lui √10 este chiar 10."
+    }
    },
    {
     "id": "m1e-2",
@@ -99590,7 +101318,11 @@ window.BANK = {
      "2 − 1"
     ],
     "a": 0,
-    "e": "2 − 2√2 + 1 = 3 − 2√2."
+    "e": "2 − 2√2 + 1 = 3 − 2√2.",
+    "g": {
+     "1": "Ai scăzut pătratele. La (a − b)², al doilea pătrat se adună, iar dublul produsului se scade.",
+     "2": "Dublul produsului are minus, pentru că în paranteză e o scădere."
+    }
    },
    {
     "id": "m1e-3",
@@ -99640,7 +101372,11 @@ window.BANK = {
      "−5"
     ],
     "a": 1,
-    "e": "(−5) · (−1/5) = 1."
+    "e": "(−5) · (−1/5) = 1.",
+    "g": {
+     "0": "5 este opusul lui −5. Inversul e numărul care, înmulțit cu −5, dă 1.",
+     "2": "Verifică semnul: −5 · 1/5 dă −1, nu 1."
+    }
    },
    {
     "id": "m1e-6",
@@ -99649,7 +101385,13 @@ window.BANK = {
     "t": "num",
     "q": "Calculează √48 : √3.",
     "a": 4,
-    "e": "√16 = 4."
+    "e": "√16 = 4.",
+    "g": {
+     "16": "16 este câtul de sub radical. Mai scoate rădăcina pătrată.",
+     "45": "Ai scăzut. Între radicali e semnul împărțirii.",
+     "6.7": "Ai scăzut. Între radicali e semnul împărțirii.",
+     "6.71": "Ai scăzut. Între radicali e semnul împărțirii."
+    }
    },
    {
     "id": "m1e-7",
@@ -99658,7 +101400,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (√7 − 2)(√7 + 2) + 5.",
     "a": 8,
-    "e": "7 − 4 + 5 = 8."
+    "e": "7 − 4 + 5 = 8.",
+    "g": {
+     "10": "Ai scăzut 2. În (a − b)(a + b) se scade pătratul lui, 2².",
+     "3": "Ai calculat produsul. Mai rămâne de adunat 5.",
+     "16": "Ai adunat pătratele. În (a − b)(a + b), al doilea se scade."
+    }
    },
    {
     "id": "m1e-8",
@@ -99673,7 +101420,11 @@ window.BANK = {
      "3 + √5"
     ],
     "a": 0,
-    "e": "√3·√3 + √3·√2 = 3 + √6."
+    "e": "√3·√3 + √3·√2 = 3 + √6.",
+    "g": {
+     "2": "Ai adunat sub radical în paranteză. Înmulțește √3 cu fiecare termen, separat.",
+     "1": "√3 · √3 nu e √3, ci numărul de sub radical."
+    }
    }
   ],
   "unit": "matematica-7-u1"
@@ -99696,7 +101447,10 @@ window.BANK = {
      "bisectoare"
     ],
     "a": 1,
-    "e": "Unește mijloacele a două laturi, deci este linie mijlocie."
+    "e": "Unește mijloacele a două laturi, deci este linie mijlocie.",
+    "g": {
+     "0": "Mediana pleacă dintr-un vârf. MN unește mijloacele a două laturi."
+    }
    },
    {
     "id": "m4c-m2",
@@ -99705,7 +101459,11 @@ window.BANK = {
     "t": "num",
     "q": "În △ABC, M și P sunt mijloacele lui AB și AC, iar BC = 16 cm. Câți centimetri are MP?",
     "a": 8,
-    "e": "MP este linie mijlocie, paralelă cu BC: MP = 16 : 2 = 8 cm."
+    "e": "MP este linie mijlocie, paralelă cu BC: MP = 16 : 2 = 8 cm.",
+    "g": {
+     "32": "Ai dublat. Linia mijlocie e mai scurtă decât latura paralelă cu ea.",
+     "16": "Linia mijlocie e paralelă cu BC, dar nu egală cu ea."
+    }
    },
    {
     "id": "m4c-m3",
@@ -99714,7 +101472,11 @@ window.BANK = {
     "t": "num",
     "q": "Triunghiul format de liniile mijlocii ale △ABC are perimetrul 17 cm. Câți centimetri are perimetrul △ABC?",
     "a": 34,
-    "e": "Perimetrul triunghiului liniilor mijlocii este jumătate: P(ABC) = 2 · 17 = 34 cm."
+    "e": "Perimetrul triunghiului liniilor mijlocii este jumătate: P(ABC) = 2 · 17 = 34 cm.",
+    "g": {
+     "8.5": "Ai împărțit la 2. Triunghiul mare are laturile duble, nu jumătăți.",
+     "51": "Ai înmulțit cu 3. Fiecare linie mijlocie e jumătate dintr-o latură."
+    }
    },
    {
     "id": "m4c-m4",
@@ -99723,7 +101485,11 @@ window.BANK = {
     "t": "num",
     "q": "AD este mediană în △ABC, G este centrul de greutate și AD = 15 cm. Câți centimetri are AG?",
     "a": 10,
-    "e": "AG = 2/3 · 15 = 10 cm."
+    "e": "AG = 2/3 · 15 = 10 cm.",
+    "g": {
+     "5": "Ai calculat GD, partea scurtă. AG pornește din vârf și e partea lungă.",
+     "7.5": "Ai împărțit la 2. G nu e la mijlocul medianei: o împarte în raportul 2 : 1."
+    }
    },
    {
     "id": "m4c-m5",
@@ -99732,7 +101498,8 @@ window.BANK = {
     "t": "tf",
     "q": "Centrul de greutate al unui triunghi este mijlocul fiecărei mediane.",
     "a": false,
-    "e": "G împarte fiecare mediană în raportul 2 : 1, fiind la 2/3 de vârf."
+    "e": "G împarte fiecare mediană în raportul 2 : 1, fiind la 2/3 de vârf.",
+    "g": "G e mai aproape de latură: împarte mediana în raportul 2 : 1."
    },
    {
     "id": "m4c-m6",
@@ -99747,7 +101514,10 @@ window.BANK = {
      "un triunghi"
     ],
     "a": 1,
-    "e": "Este patrulaterul lui Varignon: două laturi opuse sunt paralele cu aceeași diagonală și egale cu jumătatea ei."
+    "e": "Este patrulaterul lui Varignon: două laturi opuse sunt paralele cu aceeași diagonală și egale cu jumătatea ei.",
+    "g": {
+     "0": "Pătrat iese doar în cazuri speciale. Pentru unul oarecare, laturile opuse sunt paralele."
+    }
    },
    {
     "id": "m4c-1",
@@ -99756,7 +101526,12 @@ window.BANK = {
     "t": "num",
     "q": "În △ABC, S, T, Q sunt mijloacele lui AB, BC, AC, AB = 10 cm, ST = 7 cm și BC = 16 cm. Câți centimetri are TQ?",
     "a": 5,
-    "e": "TQ unește mijloacele lui BC și AC, deci e paralelă cu AB: TQ = 10 : 2 = 5 cm."
+    "e": "TQ unește mijloacele lui BC și AC, deci e paralelă cu AB: TQ = 10 : 2 = 5 cm.",
+    "g": {
+     "8": "Ai luat jumătate din BC. TQ unește mijloacele lui BC și AC, deci e paralelă cu a treia latură.",
+     "3.5": "Ai luat jumătate din ST. TQ e jumătate din latura paralelă cu ea, AB.",
+     "20": "Ai dublat. Linia mijlocie e mai scurtă decât latura."
+    }
    },
    {
     "id": "m4c-2",
@@ -99765,7 +101540,11 @@ window.BANK = {
     "t": "num",
     "q": "Cu datele de mai sus (ST = 7 cm, unde S e mijlocul lui AB și T al lui BC), câți centimetri are AC?",
     "a": 14,
-    "e": "ST este paralelă cu AC și jumătate din ea: AC = 2 · 7 = 14 cm."
+    "e": "ST este paralelă cu AC și jumătate din ea: AC = 2 · 7 = 14 cm.",
+    "g": {
+     "3.5": "Ai împărțit la 2. ST e linia mijlocie, deci AC e mai lungă.",
+     "7": "ST e paralelă cu AC, dar nu egală cu ea."
+    }
    },
    {
     "id": "m4c-3",
@@ -99774,7 +101553,11 @@ window.BANK = {
     "t": "num",
     "q": "G este centrul de greutate al △ABC, iar pe mediana BE avem GE = 3 cm. Câți centimetri are BE?",
     "a": 9,
-    "e": "GE este o treime din BE, deci BE = 3 · 3 = 9 cm (BG = 6 cm)."
+    "e": "GE este o treime din BE, deci BE = 3 · 3 = 9 cm (BG = 6 cm).",
+    "g": {
+     "6": "6 cm este BG, partea de la vârf. BE este toată mediana.",
+     "4.5": "Ai socotit GE ca două treimi. GE e partea de lângă latură, cea scurtă."
+    }
    },
    {
     "id": "m4c-4",
@@ -99792,7 +101575,13 @@ window.BANK = {
     "t": "num",
     "q": "În △ABC, AB = 6 cm, AC = 8 cm, perimetrul este 24 cm, iar M și P sunt mijloacele lui AB și AC. Câți centimetri are perimetrul patrulaterului MPCB?",
     "a": 22,
-    "e": "BC = 24 − 6 − 8 = 10 cm; MP = 10 : 2 = 5 cm; MB = 3 cm; PC = 4 cm. P(MPCB) = 5 + 4 + 10 + 3 = 22 cm."
+    "e": "BC = 24 − 6 − 8 = 10 cm; MP = 10 : 2 = 5 cm; MB = 3 cm; PC = 4 cm. P(MPCB) = 5 + 4 + 10 + 3 = 22 cm.",
+    "g": {
+     "24": "24 cm este perimetrul triunghiului. Tăind colțul AMP, el se schimbă.",
+     "12": "Ai împărțit perimetrul la 2. MPCB păstrează toată latura BC.",
+     "17": "Ai uitat latura MP sau ai luat BC pe jumătate. Adună patru laturi: MP, PC, CB, BM.",
+     "29": "MB și PC sunt jumătăți din AB și AC."
+    }
    },
    {
     "id": "m4c-6",
@@ -99807,7 +101596,11 @@ window.BANK = {
      "construiești o înălțime"
     ],
     "a": 0,
-    "e": "G este pe mediană, la o treime de mijlocul laturii (la două treimi de vârf)."
+    "e": "G este pe mediană, la o treime de mijlocul laturii (la două treimi de vârf).",
+    "g": {
+     "1": "Bisectoarele dau centrul cercului înscris. Centrul de greutate ține de mediane.",
+     "3": "Înălțimile dau ortocentrul. Centrul de greutate ține de mediane."
+    }
    },
    {
     "id": "m4c-7",
@@ -99850,7 +101643,8 @@ window.BANK = {
     "t": "tf",
     "q": "Raportul dintre lungimea unui cerc și diametrul său depinde de mărimea cercului.",
     "a": false,
-    "e": "Este același pentru toate cercurile: π."
+    "e": "Este același pentru toate cercurile: π.",
+    "g": "Măsoară o farfurie și o monedă: la amândouă, conturul e cam de 3,14 ori diametrul."
    },
    {
     "id": "m5e-m2",
@@ -99865,7 +101659,11 @@ window.BANK = {
      "egal cu 22/7"
     ],
     "a": 2,
-    "e": "π este irațional; 3,14 și 22/7 sunt doar aproximări."
+    "e": "π este irațional; 3,14 și 22/7 sunt doar aproximări.",
+    "g": {
+     "1": "3,14 e doar o aproximare. Zecimalele lui π nu se termină și nu se repetă.",
+     "3": "22/7 e tot o aproximare: 3,1428… față de 3,1415…"
+    }
    },
    {
     "id": "m5e-m3",
@@ -99874,7 +101672,12 @@ window.BANK = {
     "t": "num",
     "q": "Lungimea unui cerc cu raza de 12 cm este kπ cm. Cât este k?",
     "a": 24,
-    "e": "L = 2π · 12 = 24π cm."
+    "e": "L = 2π · 12 = 24π cm.",
+    "g": {
+     "12": "Ai uitat de 2: lungimea cercului este 2πR.",
+     "144": "Ai calculat aria, πR². Lungimea este 2πR.",
+     "6": "Ai împărțit la 2. 12 cm este raza, deci diametrul e mai mare."
+    }
    },
    {
     "id": "m5e-m4",
@@ -99883,7 +101686,13 @@ window.BANK = {
     "t": "num",
     "q": "Un cerc are lungimea 72π cm. Câți centimetri are raza?",
     "a": 36,
-    "e": "2πR = 72π ⇒ R = 36 cm."
+    "e": "2πR = 72π ⇒ R = 36 cm.",
+    "g": {
+     "72": "72 cm este diametrul: lungimea e π · d. Raza e jumătate.",
+     "144": "Ai înmulțit cu 2. Din 2πR = 72π, R se află împărțind.",
+     "8.49": "Ai scos rădăcina pătrată, ca la arie. Aici e lungimea, 2πR.",
+     "8.5": "Ai scos rădăcina pătrată, ca la arie. Aici e lungimea, 2πR."
+    }
    },
    {
     "id": "m5e-m5",
@@ -99892,7 +101701,12 @@ window.BANK = {
     "t": "num",
     "q": "Aria unui disc este 196π cm². Câți centimetri are diametrul?",
     "a": 28,
-    "e": "R² = 196 ⇒ R = 14 cm ⇒ d = 28 cm."
+    "e": "R² = 196 ⇒ R = 14 cm ⇒ d = 28 cm.",
+    "g": {
+     "14": "14 cm este raza. Întrebarea cere diametrul.",
+     "98": "Ai împărțit 196 la 2. Din R² = 196, scoți rădăcina pătrată.",
+     "196": "196 este R². Mai scoate rădăcina, apoi dublează."
+    }
    },
    {
     "id": "m5e-m6",
@@ -99901,7 +101715,12 @@ window.BANK = {
     "t": "num",
     "q": "Aria sectorului de 90° dintr-un cerc de rază 6 cm este kπ cm². Cât este k?",
     "a": 9,
-    "e": "π · 36 · 90 : 360 = 9π cm²."
+    "e": "π · 36 · 90 : 360 = 9π cm².",
+    "g": {
+     "36": "36π este aria discului întreg. Sectorul de 90° e doar un sfert.",
+     "3": "Ai calculat lungimea arcului. Aria folosește R².",
+     "18": "Ai luat jumătate de disc. 90° înseamnă un sfert din 360°."
+    }
    },
    {
     "id": "m5e-m7",
@@ -99910,7 +101729,12 @@ window.BANK = {
     "t": "num",
     "q": "Două cercuri concentrice au razele de 5 cm și 3 cm. Aria dintre ele este kπ cm². Cât este k?",
     "a": 16,
-    "e": "25π − 9π = 16π cm²."
+    "e": "25π − 9π = 16π cm².",
+    "g": {
+     "4": "Ai scăzut razele și apoi ai ridicat la pătrat. Întâi calculezi cele două arii.",
+     "34": "Ai adunat ariile. Zona dintre cercuri e diferența lor.",
+     "2": "Ai scăzut razele. Se scad ariile: πR² − πr²."
+    }
    },
    {
     "id": "m5e-m8",
@@ -99925,7 +101749,12 @@ window.BANK = {
      "100 000π cm"
     ],
     "a": 1,
-    "e": "La o rotație: π · 50 cm; la 1000: 50 000π cm (cam 1,57 km)."
+    "e": "La o rotație: π · 50 cm; la 1000: 50 000π cm (cam 1,57 km).",
+    "g": {
+     "2": "Ai folosit raza. La o rotație, roata merge π · d, adică 50π cm.",
+     "3": "Ai folosit 2π · d. 50 cm este deja diametrul.",
+     "0": "Ai uitat de π: la o rotație, roata merge cât conturul ei, nu cât diametrul."
+    }
    },
    {
     "id": "m5e-1",
@@ -99934,7 +101763,12 @@ window.BANK = {
     "t": "num",
     "q": "Lungimea arcului de 120° dintr-un cerc de rază 9 cm este kπ cm. Cât este k?",
     "a": 6,
-    "e": "π · 9 · 120 : 180 = 6π cm."
+    "e": "π · 9 · 120 : 180 = 6π cm.",
+    "g": {
+     "27": "27π este aria sectorului. Lungimea arcului folosește R, nu R².",
+     "18": "18π este tot cercul. Arcul de 120° e doar o treime din el.",
+     "3": "Ai folosit πR în loc de 2πR pentru tot cercul."
+    }
    },
    {
     "id": "m5e-2",
@@ -99943,7 +101777,13 @@ window.BANK = {
     "t": "num",
     "q": "Lungimea unui cerc de rază 2R este 12π cm. Aria discului de rază 3R este kπ cm². Cât este k?",
     "a": 81,
-    "e": "2π · 2R = 12π ⇒ R = 3 cm; 3R = 9 cm; aria = 81π cm²."
+    "e": "2π · 2R = 12π ⇒ R = 3 cm; 3R = 9 cm; aria = 81π cm².",
+    "g": {
+     "9": "9 este raza 3R. Aria folosește pătratul ei.",
+     "36": "Ai folosit raza 2R. Discul cerut are raza 3R.",
+     "324": "Ai scris 2πR = 12π, dar raza primului cerc este 2R, nu R.",
+     "27": "Ai ridicat la pătrat doar R. Și 3 se ridică la pătrat: (3R)²."
+    }
    },
    {
     "id": "m5e-3",
@@ -99952,7 +101792,12 @@ window.BANK = {
     "t": "num",
     "q": "Un arc dintr-un cerc de rază 10 cm are lungimea 5π cm. Câte grade măsoară arcul?",
     "a": 90,
-    "e": "π · 10 · x : 180 = 5π ⇒ x = 90°."
+    "e": "π · 10 · x : 180 = 5π ⇒ x = 90°.",
+    "g": {
+     "180": "Ai socotit cercul întreg ca 10π. El este 2πR, adică 20π.",
+     "45": "Ai înjumătățit în plus. Cercul întreg are 20π, iar arcul e un sfert din el.",
+     "18": "Ai împărțit 180 la raza 10. Arcul de 5π e un sfert din cercul de 20π."
+    }
    },
    {
     "id": "m5e-4",
@@ -99967,7 +101812,10 @@ window.BANK = {
      "29 cm²"
     ],
     "a": 3,
-    "e": "9π ≈ 28,3 cm², care e mai mic decât 29 cm², dar nu și decât 28 cm²."
+    "e": "9π ≈ 28,3 cm², care e mai mic decât 29 cm², dar nu și decât 28 cm².",
+    "g": {
+     "2": "9π e cam 28,3, puțin peste 28."
+    }
    },
    {
     "id": "m5e-5",
@@ -99976,7 +101824,11 @@ window.BANK = {
     "t": "num",
     "q": "Coarda AB are 4 cm într-un cerc de rază 4 cm. Lungimea arcului mare AB este kπ/3 cm. Cât este k?",
     "a": 20,
-    "e": "△AOB e echilateral ⇒ arcul mic 60°, arcul mare 300°: π · 4 · 300 : 180 = 20π/3 cm."
+    "e": "△AOB e echilateral ⇒ arcul mic 60°, arcul mare 300°: π · 4 · 300 : 180 = 20π/3 cm.",
+    "g": {
+     "4": "Ai calculat arcul mic, de 60°. Se cere arcul mare.",
+     "24": "8π = 24π/3 este tot cercul. Mai scade arcul mic."
+    }
    },
    {
     "id": "m5e-6",
@@ -99985,7 +101837,11 @@ window.BANK = {
     "t": "num",
     "q": "Un teren pătrat ABCD are latura de 30 m. Pe sectorul de centru A și rază AB se plantează flori, iar în rest gazon. Aria cu gazon este k(4 − π) m². Cât este k?",
     "a": 225,
-    "e": "Aria pătratului 900; sectorul de 90°: π · 900 : 4 = 225π. Gazon: 900 − 225π = 225(4 − π) m²."
+    "e": "Aria pătratului 900; sectorul de 90°: π · 900 : 4 = 225π. Gazon: 900 − 225π = 225(4 − π) m².",
+    "g": {
+     "900": "900 m² este aria pătratului. Scoate factorul comun în fața lui (4 − π).",
+     "30": "30 m este latura. Scrie aria cu gazon ca pătrat minus un sfert de disc."
+    }
    },
    {
     "id": "m5e-7",
@@ -99994,7 +101850,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă raza unui disc se dublează, aria lui se dublează.",
     "a": false,
-    "e": "Aria se face de 4 ori mai mare: π(2R)² = 4πR²."
+    "e": "Aria se face de 4 ori mai mare: π(2R)² = 4πR².",
+    "g": "Aria depinde de pătratul razei: 2 · 2, nu doar 2."
    },
    {
     "id": "m5e-8",
@@ -100037,7 +101894,13 @@ window.BANK = {
     "t": "num",
     "q": "Notele 4 (pondere 1) și 8 (pondere 3). Care este media ponderată?",
     "a": 7,
-    "e": "(4 + 24) : 4 = 7."
+    "e": "(4 + 24) : 4 = 7.",
+    "g": {
+     "6": "Ai făcut media aritmetică. Nota 8 contează de 3 ori, nota 4 o singură dată.",
+     "14": "Ai împărțit la 2, numărul notelor. Se împarte la suma ponderilor.",
+     "28": "28 este suma notelor înmulțite cu ponderile. Mai împarte la suma ponderilor.",
+     "5": "Ai schimbat ponderile între ele: 3 e ponderea lui 8."
+    }
    },
    {
     "id": "m1h-m2",
@@ -100055,7 +101918,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează mg(5; 20).",
     "a": 10,
-    "e": "√100 = 10."
+    "e": "√100 = 10.",
+    "g": {
+     "12.5": "Ai făcut media aritmetică. La cea geometrică înmulțești, apoi scoți radicalul.",
+     "100": "100 este produsul. Mai scoate rădăcina pătrată.",
+     "50": "Ai împărțit produsul la 2. La media geometrică scoți radicalul."
+    }
    },
    {
     "id": "m1h-m4",
@@ -100070,7 +101938,11 @@ window.BANK = {
      "16"
     ],
     "a": 0,
-    "e": "√16 = 4."
+    "e": "√16 = 4.",
+    "g": {
+     "1": "Ai făcut media aritmetică. La cea geometrică înmulțești, apoi scoți radicalul.",
+     "3": "16 este produsul. Mai scoate rădăcina pătrată."
+    }
    },
    {
     "id": "m1h-m5",
@@ -100079,7 +101951,8 @@ window.BANK = {
     "t": "tf",
     "q": "Media geometrică a două numere pozitive este mai mare decât media lor aritmetică.",
     "a": false,
-    "e": "mg ≤ ma, cu egalitate doar când numerele sunt egale."
+    "e": "mg ≤ ma, cu egalitate doar când numerele sunt egale.",
+    "g": "Încearcă cu 2 și 8: media geometrică e 4, cea aritmetică e 5."
    },
    {
     "id": "m1h-m6",
@@ -100088,7 +101961,12 @@ window.BANK = {
     "t": "num",
     "q": "Media geometrică a două numere naturale este 6. Unul este 4. Care e celălalt?",
     "a": 9,
-    "e": "4x = 36, x = 9."
+    "e": "4x = 36, x = 9.",
+    "g": {
+     "8": "Ai lucrat ca la media aritmetică. La cea geometrică, produsul numerelor este 6².",
+     "1.5": "Ai uitat pătratul. Produsul celor două numere este 6², nu 6.",
+     "36": "36 este produsul numerelor. Mai împarte la numărul cunoscut."
+    }
    },
    {
     "id": "m1h-m7",
@@ -100103,7 +101981,10 @@ window.BANK = {
      "11"
     ],
     "a": 2,
-    "e": "Media ponderată e între numere."
+    "e": "Media ponderată e între numere.",
+    "g": {
+     "3": "O medie stă mereu între numerele ei. 11 e mai mare decât amândouă."
+    }
    },
    {
     "id": "m1h-1",
@@ -100112,7 +101993,12 @@ window.BANK = {
     "t": "num",
     "q": "Notele 10 (pondere 3) și 6 (pondere 1). Media ponderată?",
     "a": 9,
-    "e": "(30 + 6) : 4 = 9."
+    "e": "(30 + 6) : 4 = 9.",
+    "g": {
+     "8": "Ai făcut media aritmetică. Nota 10 contează de 3 ori, nota 6 o singură dată.",
+     "18": "Ai împărțit la 2, numărul notelor. Se împarte la suma ponderilor.",
+     "7": "Ai schimbat ponderile între ele: 3 e ponderea lui 10."
+    }
    },
    {
     "id": "m1h-2",
@@ -100127,7 +102013,11 @@ window.BANK = {
      "5"
     ],
     "a": 0,
-    "e": "(15 + 9) : 4 = 6."
+    "e": "(15 + 9) : 4 = 6.",
+    "g": {
+     "1": "Ai făcut media aritmetică. Numărul 5 contează de 3 ori, deci trage media spre el.",
+     "2": "Ai schimbat ponderile între ele: 3 e ponderea lui 5."
+    }
    },
    {
     "id": "m1h-3",
@@ -100136,7 +102026,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează mg(18; 2).",
     "a": 6,
-    "e": "√36 = 6."
+    "e": "√36 = 6.",
+    "g": {
+     "10": "Ai făcut media aritmetică. La cea geometrică înmulțești, apoi scoți radicalul.",
+     "18": "Ai împărțit produsul la 2. La media geometrică scoți radicalul.",
+     "36": "36 este produsul. Mai scoate rădăcina pătrată."
+    }
    },
    {
     "id": "m1h-4",
@@ -100151,7 +102046,11 @@ window.BANK = {
      "mg > ma"
     ],
     "a": 1,
-    "e": "mg = √144 = 12; ma = 25 : 2 = 12,5."
+    "e": "mg = √144 = 12; ma = 25 : 2 = 12,5.",
+    "g": {
+     "0": "12,5 este media aritmetică. La cea geometrică înmulțești, apoi scoți radicalul.",
+     "3": "E invers: media geometrică nu trece niciodată de cea aritmetică."
+    }
    },
    {
     "id": "m1h-5",
@@ -100160,7 +102059,14 @@ window.BANK = {
     "t": "num",
     "q": "Media geometrică a două numere naturale este 15, iar unul este 9. Care e celălalt?",
     "a": 25,
-    "e": "9x = 225, x = 25."
+    "e": "9x = 225, x = 25.",
+    "g": {
+     "21": "Ai lucrat ca la media aritmetică. La cea geometrică, produsul numerelor este 15².",
+     "225": "225 este produsul numerelor. Mai împarte la numărul cunoscut.",
+     "1.666667": "Ai uitat pătratul. Produsul celor două numere este 15², nu 15.",
+     "1.67": "Ai uitat pătratul. Produsul celor două numere este 15², nu 15.",
+     "1.7": "Ai uitat pătratul. Produsul celor două numere este 15², nu 15."
+    }
    },
    {
     "id": "m1h-6",
@@ -100204,7 +102110,8 @@ window.BANK = {
     "t": "tf",
     "q": "Media ponderată a unor note poate fi mai mare decât cea mai mare notă.",
     "a": false,
-    "e": "Este întotdeauna între cea mai mică și cea mai mare."
+    "e": "Este întotdeauna între cea mai mică și cea mai mare.",
+    "g": "Oricât de mare ar fi ponderea, media nu poate trece de nota cea mai mare."
    }
   ],
   "unit": "matematica-7-u1"
@@ -100221,7 +102128,8 @@ window.BANK = {
     "t": "tf",
     "q": "√2 este număr rațional.",
     "a": false,
-    "e": "2 nu e pătrat perfect, deci √2 este irațional."
+    "e": "2 nu e pătrat perfect, deci √2 este irațional.",
+    "g": "1,41 e doar o aproximare. Zecimalele lui √2 nu se termină și nu se repetă."
    },
    {
     "id": "m1b-m2",
@@ -100236,7 +102144,11 @@ window.BANK = {
      "0,(7)"
     ],
     "a": 2,
-    "e": "7 nu e pătrat perfect; celelalte sunt 5, 3/2 și 7/9."
+    "e": "7 nu e pătrat perfect; celelalte sunt 5, 3/2 și 7/9.",
+    "g": {
+     "3": "0,(7) are zecimale fără sfârșit, dar se repetă: este 7/9, deci rațional.",
+     "1": "Fracția de sub radical e pătrat perfect: rezultatul e 3/2."
+    }
    },
    {
     "id": "m1b-m3",
@@ -100251,7 +102163,10 @@ window.BANK = {
      "ℝ ⊂ ℚ"
     ],
     "a": 2,
-    "e": "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ."
+    "e": "ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ.",
+    "g": {
+     "0": "E invers: orice număr întreg e rațional, dar 1/2 e rațional și nu e întreg."
+    }
    },
    {
     "id": "m1b-m4",
@@ -100284,7 +102199,10 @@ window.BANK = {
      "3"
     ],
     "a": 0,
-    "e": "Opusul lui −x este x."
+    "e": "Opusul lui −x este x.",
+    "g": {
+     "2": "1/√3 ține de invers. Opusul doar schimbă semnul."
+    }
    },
    {
     "id": "m1b-m7",
@@ -100293,7 +102211,10 @@ window.BANK = {
     "t": "num",
     "q": "Cât este |−7|?",
     "a": 7,
-    "e": "Modulul unui număr negativ e opusul lui."
+    "e": "Modulul unui număr negativ e opusul lui.",
+    "g": {
+     "-7": "Modulul este distanța până la zero, iar o distanță nu e negativă."
+    }
    },
    {
     "id": "m1b-m8",
@@ -100308,7 +102229,11 @@ window.BANK = {
      "−3 − √5"
     ],
     "a": 1,
-    "e": "√5 < 3, deci √5 − 3 < 0; modulul e opusul lui."
+    "e": "√5 < 3, deci √5 − 3 < 0; modulul e opusul lui.",
+    "g": {
+     "0": "√5 e cam 2,24, deci √5 − 3 e negativ. Modulul nu poate fi negativ.",
+     "3": "Modulul nu poate fi negativ. Schimbi semnul diferenței, nu al ambilor termeni spre minus."
+    }
    },
    {
     "id": "m1b-m9",
@@ -100323,7 +102248,10 @@ window.BANK = {
      "−2 > −1"
     ],
     "a": 2,
-    "e": "2,5² = 6,25 < 7."
+    "e": "2,5² = 6,25 < 7.",
+    "g": {
+     "0": "La numerele negative, ordinea se întoarce: −1,73 e mai mic decât −1,41."
+    }
    },
    {
     "id": "m1b-m10",
@@ -100338,7 +102266,10 @@ window.BANK = {
      "10 și 11"
     ],
     "a": 1,
-    "e": "16 < 20 < 25."
+    "e": "16 < 20 < 25.",
+    "g": {
+     "3": "Ai împărțit 20 la 2. Caută între ce pătrate perfecte se află 20."
+    }
    },
    {
     "id": "m1b-1",
@@ -100362,7 +102293,10 @@ window.BANK = {
      "−√10"
     ],
     "a": 3,
-    "e": "10 nu e pătrat perfect; −0,(7) = −7/9, −4 și √9 = 3 sunt raționale."
+    "e": "10 nu e pătrat perfect; −0,(7) = −7/9, −4 și √9 = 3 sunt raționale.",
+    "g": {
+     "0": "−0,(7) are zecimale care se repetă: este −7/9, deci rațional."
+    }
    },
    {
     "id": "m1b-3",
@@ -100380,7 +102314,11 @@ window.BANK = {
     "t": "num",
     "q": "Calculează |−3| + |3| + |0|.",
     "a": 6,
-    "e": "3 + 3 + 0 = 6."
+    "e": "3 + 3 + 0 = 6.",
+    "g": {
+     "0": "Ai adunat −3 cu 3. Modulul lui −3 este pozitiv, deci întâi scoți modulele.",
+     "3": "Lipsește un termen: și |−3|, și |3| dau câte 3."
+    }
    },
    {
     "id": "m1b-5",
@@ -100395,7 +102333,10 @@ window.BANK = {
      "√3, 1, −√2, −2"
     ],
     "a": 1,
-    "e": "−2 < −√2 ≈ −1,41 < 1 < √3 ≈ 1,73."
+    "e": "−2 < −√2 ≈ −1,41 < 1 < √3 ≈ 1,73.",
+    "g": {
+     "0": "−√2 e cam −1,41, deci e mai mare decât −2."
+    }
    },
    {
     "id": "m1b-6",
@@ -100430,7 +102371,11 @@ window.BANK = {
     "t": "num",
     "q": "Calculează |3 − √10| + |√10 − 4|.",
     "a": 1,
-    "e": "3 < √10 < 4: (√10 − 3) + (4 − √10) = 1."
+    "e": "3 < √10 < 4: (√10 − 3) + (4 − √10) = 1.",
+    "g": {
+     "-1": "Ai schimbat pe dos semnele când ai scos modulele. √10 e între 3 și 4: vezi care paranteză e negativă.",
+     "7": "Ai adunat 3 cu 4. Scoate întâi modulele: în fiecare, din numărul mai mare îl scazi pe cel mai mic."
+    }
    },
    {
     "id": "m1b-8",
@@ -100456,7 +102401,11 @@ window.BANK = {
     "t": "num",
     "q": "Calculează √49 + √(25 − 9).",
     "a": 11,
-    "e": "7 + 4 = 11."
+    "e": "7 + 4 = 11.",
+    "g": {
+     "9": "Ai scos radicalul din fiecare termen al parantezei. Întâi scazi: 25 − 9.",
+     "23": "Ai uitat radicalul de la 25 − 9."
+    }
    },
    {
     "id": "m1z-m2",
@@ -100471,7 +102420,10 @@ window.BANK = {
      "−√16"
     ],
     "a": 2,
-    "e": "8 nu e pătrat perfect."
+    "e": "8 nu e pătrat perfect.",
+    "g": {
+     "0": "Fără virgulă, 25 e pătrat perfect: √0,25 = 0,5."
+    }
    },
    {
     "id": "m1z-m3",
@@ -100495,7 +102447,11 @@ window.BANK = {
      "∅"
     ],
     "a": 1,
-    "e": "x = ±6."
+    "e": "x = ±6.",
+    "g": {
+     "0": "6 merge, dar mai e unul: și (−6) · (−6) dă 36.",
+     "2": "Ai împărțit la 2. Caută numărul care, înmulțit cu el însuși, dă 36."
+    }
    },
    {
     "id": "m1z-m5",
@@ -100504,7 +102460,11 @@ window.BANK = {
     "t": "num",
     "q": "Calculează 2⁻² · 8.",
     "a": 2,
-    "e": "1/4 · 8 = 2."
+    "e": "1/4 · 8 = 2.",
+    "g": {
+     "-32": "Exponentul negativ nu face numărul negativ. El înseamnă invers: 1/4 în loc de 4.",
+     "32": "Ai uitat minusul exponentului: el cere inversul lui 4."
+    }
    },
    {
     "id": "m1z-m6",
@@ -100519,7 +102479,10 @@ window.BANK = {
      "3"
     ],
     "a": 0,
-    "e": "6√2/2 = 3√2."
+    "e": "6√2/2 = 3√2.",
+    "g": {
+     "1": "Ai uitat să împarți la 2 după ce ai amplificat cu √2."
+    }
    },
    {
     "id": "m1z-m7",
@@ -100543,7 +102506,10 @@ window.BANK = {
      "√125"
     ],
     "a": 0,
-    "e": "125 = 25 · 5."
+    "e": "125 = 25 · 5.",
+    "g": {
+     "1": "25 e pătrat perfect: când iese de sub radical, iese ca 5."
+    }
    },
    {
     "id": "m1z-2",
@@ -100552,7 +102518,11 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (√3 + 1)(√3 − 1) + 3⁰.",
     "a": 3,
-    "e": "2 + 1 = 3."
+    "e": "2 + 1 = 3.",
+    "g": {
+     "2": "Lipsește ultimul termen. Orice număr nenul la puterea 0 este 1, nu 0.",
+     "5": "Ai lăsat ultimul termen neschimbat. Orice număr nenul la puterea 0 este 1."
+    }
    },
    {
     "id": "m1z-3",
@@ -100576,7 +102546,11 @@ window.BANK = {
      "∅"
     ],
     "a": 0,
-    "e": "x² = 16."
+    "e": "x² = 16.",
+    "g": {
+     "1": "4 merge, dar și −4: pătratul lui este tot 16.",
+     "2": "16 este x². Mai scoate rădăcina pătrată."
+    }
    },
    {
     "id": "m1z-5",
@@ -100585,7 +102559,12 @@ window.BANK = {
     "t": "num",
     "q": "Media ponderată a notelor 6 (pondere 1) și 10 (pondere 3).",
     "a": 9,
-    "e": "(6 + 30) : 4 = 9."
+    "e": "(6 + 30) : 4 = 9.",
+    "g": {
+     "8": "Ai făcut media aritmetică. Nota 10 contează de 3 ori, nota 6 o singură dată.",
+     "18": "Ai împărțit la 2, numărul notelor. Se împarte la suma ponderilor.",
+     "7": "Ai schimbat ponderile între ele: 3 e ponderea lui 10."
+    }
    },
    {
     "id": "m1z-6",
@@ -100600,7 +102579,11 @@ window.BANK = {
      "−1"
     ],
     "a": 0,
-    "e": "5 − 4 = 1."
+    "e": "5 − 4 = 1.",
+    "g": {
+     "1": "Ai scăzut 2 în loc de 2².",
+     "2": "Ai adunat pătratele. În (a − b)(a + b), al doilea se scade."
+    }
    },
    {
     "id": "m1z-7",
@@ -100635,7 +102618,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un număr real nenul la puterea 0 este 0.",
     "a": false,
-    "e": "Este 1."
+    "e": "Orice număr real nenul la puterea 0 este 1, de exemplu 5⁰ = 1.",
+    "g": "Urmărește șirul 2² = 4, 2¹ = 2: la fiecare pas se împarte la 2. Ce urmează?"
    }
   ],
   "unit": "matematica-7-u1"
@@ -100652,7 +102636,10 @@ window.BANK = {
     "t": "num",
     "q": "card A = 4 și card B = 6. Cât este card(A × B)?",
     "a": 24,
-    "e": "4 · 6 = 24."
+    "e": "4 · 6 = 24.",
+    "g": {
+     "10": "Ai adunat. Fiecare element din A face pereche cu toate cele din B, deci înmulțești."
+    }
    },
    {
     "id": "m3z-m2",
@@ -100667,7 +102654,10 @@ window.BANK = {
      "nu se știe"
     ],
     "a": 1,
-    "e": "Abscisa 0 ⇒ pe Oy."
+    "e": "Abscisa 0 ⇒ pe Oy.",
+    "g": {
+     "0": "Pe Ox, a doua coordonată ar fi 0. Aici, prima este 0."
+    }
    },
    {
     "id": "m3z-m3",
@@ -100676,7 +102666,11 @@ window.BANK = {
     "t": "num",
     "q": "A(2, 0) și B(2, 9). Cât este AB?",
     "a": 9,
-    "e": "Segment vertical: 9 − 0 = 9."
+    "e": "Segment vertical: 9 − 0 = 9.",
+    "g": {
+     "11": "Ai adunat și abscisa. Punctele au aceeași abscisă: contează doar ordonatele.",
+     "4.5": "Ai calculat mijlocul. Distanța e diferența ordonatelor."
+    }
    },
    {
     "id": "m3z-m4",
@@ -100694,7 +102688,12 @@ window.BANK = {
     "t": "num",
     "q": "Mijlocul lui AB, cu A(0, 0) și B(8, 6), are abscisa:",
     "a": 4,
-    "e": "(0 + 8) : 2 = 4."
+    "e": "(0 + 8) : 2 = 4.",
+    "g": {
+     "8": "8 este suma absciselor. Mijlocul e media lor: împarte la 2.",
+     "3": "3 este ordonata mijlocului. Întrebarea cere abscisa.",
+     "10": "Ai calculat lungimea lui AB. Întrebarea cere abscisa mijlocului."
+    }
    },
    {
     "id": "m3z-m6",
@@ -100703,7 +102702,8 @@ window.BANK = {
     "t": "tf",
     "q": "Într-o dependență funcțională, pot exista două săgeți care pornesc din același element din A.",
     "a": false,
-    "e": "Fiecărui element din A i se asociază un unic element din B."
+    "e": "Fiecărui element din A i se asociază un unic element din B.",
+    "g": "Un element din B poate primi mai multe săgeți, dar din fiecare element din A pleacă una singură."
    },
    {
     "id": "m3z-m7",
@@ -100712,7 +102712,12 @@ window.BANK = {
     "t": "num",
     "q": "Dacă x² + 9 = 25 și x > 0, cât este x?",
     "a": 4,
-    "e": "x² = 16, x = 4."
+    "e": "x² = 16, x = 4.",
+    "g": {
+     "16": "16 este x². Mai scoate rădăcina pătrată.",
+     "2": "Ai scos radicalul pe rând, 5 − 3. Întâi scazi 9 din 25.",
+     "-4": "E și ea soluție a ecuației, dar se cere x > 0."
+    }
    },
    {
     "id": "m3z-m8",
@@ -100721,7 +102726,11 @@ window.BANK = {
     "t": "num",
     "q": "Într-o clasă sunt 12 + 9 + 4 + 5 elevi și încă 2 fără sport. Câți elevi are clasa?",
     "a": 32,
-    "e": "12 + 9 + 4 + 5 + 2 = 32."
+    "e": "12 + 9 + 4 + 5 + 2 = 32.",
+    "g": {
+     "30": "Ai uitat elevii fără sport. Și ei sunt în clasă.",
+     "28": "I-ai scăzut pe cei fără sport. Și ei sunt în clasă, deci se adună."
+    }
    },
    {
     "id": "m3z-1",
@@ -100730,7 +102739,10 @@ window.BANK = {
     "t": "num",
     "q": "A = {1, 2, 3} și B = {0, 5}. Câte elemente are B × A?",
     "a": 6,
-    "e": "2 · 3 = 6."
+    "e": "2 · 3 = 6.",
+    "g": {
+     "5": "Ai adunat. Fiecare element din B face pereche cu toate cele din A, deci înmulțești."
+    }
    },
    {
     "id": "m3z-2",
@@ -100745,7 +102757,10 @@ window.BANK = {
      "–5"
     ],
     "a": 1,
-    "e": "Elementele de pe aceleași poziții sunt egale."
+    "e": "Elementele de pe aceleași poziții sunt egale.",
+    "g": {
+     "0": "5 e pe locul al doilea. Compară elementele de pe primul loc."
+    }
    },
    {
     "id": "m3z-3",
@@ -100754,7 +102769,12 @@ window.BANK = {
     "t": "num",
     "q": "A(–3, 1) și B(3, 9). Cât este AB?",
     "a": 10,
-    "e": "√(6² + 8²) = 10."
+    "e": "√(6² + 8²) = 10.",
+    "g": {
+     "14": "Ai adunat 6 cu 8. Acestea sunt catetele: folosește Pitagora.",
+     "100": "100 este AB². Mai scoate rădăcina pătrată.",
+     "8": "Ai luat doar diferența ordonatelor. Abscisele diferă și ele, cu 6."
+    }
    },
    {
     "id": "m3z-4",
@@ -100769,7 +102789,11 @@ window.BANK = {
      "(–3, –5)"
     ],
     "a": 0,
-    "e": "(2 · 2 − 1, 2 · 3 − 1) = (3, 5)."
+    "e": "(2 · 2 − 1, 2 · 3 − 1) = (3, 5).",
+    "g": {
+     "1": "Ai scăzut A din M. Simetricul e încă o dată atât de departe: 2 · M − A.",
+     "2": "Ai mers în partea greșită. M trebuie să fie la mijloc între A și simetricul lui."
+    }
    },
    {
     "id": "m3z-5",
@@ -100778,7 +102802,8 @@ window.BANK = {
     "t": "tf",
     "q": "Regula 1 → a, 1 → b de la A = {1} la B = {a, b} este dependență funcțională.",
     "a": false,
-    "e": "Lui 1 i se asociază două elemente."
+    "e": "Lui 1 i se asociază două elemente.",
+    "g": "Din 1 pleacă două săgeți. Fiecare element din A are voie una singură."
    },
    {
     "id": "m3z-6",
@@ -100787,7 +102812,11 @@ window.BANK = {
     "t": "num",
     "q": "În diagrama circulară a 500 de elevi, 24% aleg înotul. Câți elevi sunt?",
     "a": 120,
-    "e": "24% din 500 = 120."
+    "e": "24% din 500 = 120.",
+    "g": {
+     "24": "24 este procentul. Întrebarea cere câți elevi înseamnă din 500.",
+     "380": "Atâția nu au ales înotul. Întrebarea îi cere pe ceilalți."
+    }
    },
    {
     "id": "m3z-7",
@@ -100796,7 +102825,12 @@ window.BANK = {
     "t": "num",
     "q": "A(x, 2) și B(0, 6), cu x > 0. Pentru ce x avem AB = 5?",
     "a": 3,
-    "e": "x² + 16 = 25 ⇒ x = 3."
+    "e": "x² + 16 = 25 ⇒ x = 3.",
+    "g": {
+     "9": "9 este x². Mai scoate rădăcina pătrată.",
+     "1": "Ai scăzut 4 din 5. Aici e Pitagora: x² + 4² = 5².",
+     "-3": "E și ea soluție a ecuației, dar se cere x > 0."
+    }
    },
    {
     "id": "m3z-8",
@@ -100848,7 +102882,12 @@ window.BANK = {
     "t": "num",
     "q": "Paralelogramul MNPQ are MN = 3x + 2 și PQ = 5x − 6 (în cm). Câți centimetri are MN?",
     "a": 14,
-    "e": "Laturile opuse sunt egale: 3x + 2 = 5x − 6, deci 2x = 8 și x = 4. MN = 3 · 4 + 2 = 14 cm."
+    "e": "Laturile opuse sunt egale: 3x + 2 = 5x − 6, deci 2x = 8 și x = 4. MN = 3 · 4 + 2 = 14 cm.",
+    "g": {
+     "4": "4 este x. Întrebarea cere lungimea lui MN.",
+     "3.5": "Ai adunat expresiile. Laturile opuse sunt egale, deci pui semnul egal între ele.",
+     "8": "Ai scăzut 2 din 6. Când trece dincolo, −6 devine +6."
+    }
    },
    {
     "id": "m4b-m3",
@@ -100862,7 +102901,11 @@ window.BANK = {
      "AB ≡ AD și CB ≡ CD"
     ],
     "a": 1,
-    "e": "Aceeași pereche de laturi opuse trebuie să fie paralelă și congruentă (teorema 2). Cu AB ∥ CD și AD ≡ BC poate fi un trapez isoscel, iar cu AB ≡ AD și CB ≡ CD poate fi un „zmeu”."
+    "e": "Aceeași pereche de laturi opuse trebuie să fie paralelă și congruentă (teorema 2). Cu AB ∥ CD și AD ≡ BC poate fi un trapez isoscel, iar cu AB ≡ AD și CB ≡ CD poate fi un „zmeu”.",
+    "g": {
+     "0": "Paralelă e o pereche, congruentă e cealaltă: poate fi un trapez isoscel.",
+     "2": "Laturile congruente sunt alăturate, nu opuse: poate fi un „zmeu”."
+    }
    },
    {
     "id": "m4b-m4",
@@ -100871,7 +102914,12 @@ window.BANK = {
     "t": "num",
     "q": "În paralelogramul ABCD, ∢ABC = 50°. Câte grade are ∢BAD?",
     "a": 130,
-    "e": "∢A și ∢B sunt alăturate, deci suplementare: 180° − 50° = 130°."
+    "e": "∢A și ∢B sunt alăturate, deci suplementare: 180° − 50° = 130°.",
+    "g": {
+     "50": "Egale sunt unghiurile opuse. A și B sunt alăturate aceleiași laturi.",
+     "310": "Ai scăzut din 360°. Două unghiuri alăturate au suma 180°.",
+     "40": "Ai scăzut din 90°. Două unghiuri alăturate au suma 180°."
+    }
    },
    {
     "id": "m4b-m5",
@@ -100880,7 +102928,11 @@ window.BANK = {
     "t": "num",
     "q": "În paralelogramul MNPQ, ∢M = 2x + 3° și ∢P = 3x − 27°. Câte grade are ∢M?",
     "a": 63,
-    "e": "∢M și ∢P sunt opuse, deci egale: 2x + 3 = 3x − 27, x = 30, ∢M = 63°."
+    "e": "∢M și ∢P sunt opuse, deci egale: 2x + 3 = 3x − 27, x = 30, ∢M = 63°.",
+    "g": {
+     "30": "30 este x. Întrebarea cere măsura unghiului M.",
+     "84.6": "Ai pus suma 180°. M și P sunt opuse, deci sunt egale."
+    }
    },
    {
     "id": "m4b-m6",
@@ -100889,7 +102941,11 @@ window.BANK = {
     "t": "num",
     "q": "În paralelogramul ABCD, AC ∩ BD = {O}, AO = 4 cm, BO = 7 cm și DC = 6 cm. Câți centimetri are perimetrul triunghiului AOB?",
     "a": 17,
-    "e": "AB = DC = 6 cm, deci P(AOB) = 4 + 7 + 6 = 17 cm."
+    "e": "AB = DC = 6 cm, deci P(AOB) = 4 + 7 + 6 = 17 cm.",
+    "g": {
+     "11": "Ai uitat latura AB. Ea e egală cu latura opusă, DC.",
+     "28": "Ai folosit diagonalele întregi. AO și BO sunt deja jumătățile lor."
+    }
    },
    {
     "id": "m4b-m7",
@@ -100898,7 +102954,8 @@ window.BANK = {
     "t": "tf",
     "q": "Diagonalele oricărui paralelogram sunt perpendiculare.",
     "a": false,
-    "e": "Se înjumătățesc, dar sunt perpendiculare doar la romb (și pătrat)."
+    "e": "Se înjumătățesc, dar sunt perpendiculare doar la romb (și pătrat).",
+    "g": "Se taie la mijloc, dar în unghi drept doar la romb și pătrat."
    },
    {
     "id": "m4b-m8",
@@ -100933,7 +102990,12 @@ window.BANK = {
     "t": "num",
     "q": "În paralelogramul ABCD, ∢A = 40°. Câte grade are ∢D?",
     "a": 140,
-    "e": "∢A și ∢D sunt alăturate (latura AD comună), deci ∢D = 180° − 40° = 140°."
+    "e": "∢A și ∢D sunt alăturate (latura AD comună), deci ∢D = 180° − 40° = 140°.",
+    "g": {
+     "40": "Egale sunt unghiurile opuse. A și D sunt alăturate aceleiași laturi.",
+     "320": "Ai scăzut din 360°. Două unghiuri alăturate au suma 180°.",
+     "50": "Ai scăzut din 90°. Două unghiuri alăturate au suma 180°."
+    }
    },
    {
     "id": "m4b-2",
@@ -100942,7 +103004,11 @@ window.BANK = {
     "t": "num",
     "q": "Paralelogramul ABCD are AB = 9 cm și BC = 6 cm. Câți centimetri are perimetrul?",
     "a": 30,
-    "e": "P = 2 · (9 + 6) = 30 cm."
+    "e": "P = 2 · (9 + 6) = 30 cm.",
+    "g": {
+     "15": "Ai adunat doar două laturi. Paralelogramul are patru, egale două câte două.",
+     "54": "Ai înmulțit laturile. Perimetrul este suma lor."
+    }
    },
    {
     "id": "m4b-3",
@@ -100960,7 +103026,8 @@ window.BANK = {
     "t": "tf",
     "q": "În paralelogramul ABCD, unghiurile BAC și DCA sunt suplementare.",
     "a": false,
-    "e": "∢BAC și ∢DCA sunt alterne interne (AB ∥ CD, secanta AC), deci sunt congruente, nu suplementare."
+    "e": "∢BAC și ∢DCA sunt alterne interne (AB ∥ CD, secanta AC), deci sunt congruente, nu suplementare.",
+    "g": "Suplementare sunt unghiurile alăturate unei laturi. Acestea sunt alterne interne."
    },
    {
     "id": "m4b-5",
@@ -100975,7 +103042,10 @@ window.BANK = {
      "AE ⊥ BC"
     ],
     "a": 1,
-    "e": "D este mijlocul lui BC și al lui AE: diagonalele se înjumătățesc, deci ABEC este paralelogram."
+    "e": "D este mijlocul lui BC și al lui AE: diagonalele se înjumătățesc, deci ABEC este paralelogram.",
+    "g": {
+     "0": "Laturile AB și AC pot fi diferite. Uită-te la mijlocul comun al lui BC și AE."
+    }
    },
    {
     "id": "m4b-6",
@@ -100984,7 +103054,11 @@ window.BANK = {
     "t": "num",
     "q": "În paralelogramul ABCD, AC = 10 cm, BD = 14 cm și CD = 8 cm. Câți centimetri are perimetrul triunghiului COD?",
     "a": 20,
-    "e": "OC = 5 cm, OD = 7 cm, CD = 8 cm; P = 5 + 7 + 8 = 20 cm."
+    "e": "OC = 5 cm, OD = 7 cm, CD = 8 cm; P = 5 + 7 + 8 = 20 cm.",
+    "g": {
+     "32": "Ai folosit diagonalele întregi. O este mijlocul fiecăreia.",
+     "12": "Ai uitat latura CD. Triunghiul are trei laturi."
+    }
    },
    {
     "id": "m4b-7",
@@ -100993,7 +103067,11 @@ window.BANK = {
     "t": "num",
     "q": "Bisectoarele unghiurilor A și B ale paralelogramului ABCD se intersectează în P. Câte grade are ∢APB?",
     "a": 90,
-    "e": "∢A + ∢B = 180°, deci jumătățile lor au suma 90°; în triunghiul APB, ∢APB = 180° − 90° = 90°."
+    "e": "∢A + ∢B = 180°, deci jumătățile lor au suma 90°; în triunghiul APB, ∢APB = 180° − 90° = 90°.",
+    "g": {
+     "180": "180° este suma unghiurilor A și B. Bisectoarele le taie în jumătate.",
+     "45": "Unghiurile A și B nu sunt neapărat drepte. Folosește jumătățile lor: ce sumă au împreună?"
+    }
    },
    {
     "id": "m4b-8",
@@ -101008,7 +103086,11 @@ window.BANK = {
      "trei segmente egale"
     ],
     "a": 1,
-    "e": "Capetele a două segmente care au același mijloc sunt vârfurile unui paralelogram (reciproca teoremei 5)."
+    "e": "Capetele a două segmente care au același mijloc sunt vârfurile unui paralelogram (reciproca teoremei 5).",
+    "g": {
+     "0": "Două segmente egale și perpendiculare nu se taie neapărat la mijloc.",
+     "2": "Paralela la baza unui triunghi isoscel dă un trapez."
+    }
    }
   ],
   "unit": "matematica-7-u4"
@@ -101034,7 +103116,8 @@ window.BANK = {
     "t": "tf",
     "q": "Orice romb este pătrat.",
     "a": false,
-    "e": "Doar rombul cu un unghi drept este pătrat."
+    "e": "Doar rombul cu un unghi drept este pătrat.",
+    "g": "E invers: orice pătrat e romb. Un romb turtit nu are unghiuri drepte."
    },
    {
     "id": "m4f-m3",
@@ -101043,7 +103126,11 @@ window.BANK = {
     "t": "num",
     "q": "În pătratul ABCD, câte grade are ∢BAC?",
     "a": 45,
-    "e": "Diagonala AC este bisectoarea unghiului drept A: 90° : 2 = 45°."
+    "e": "Diagonala AC este bisectoarea unghiului drept A: 90° : 2 = 45°.",
+    "g": {
+     "90": "90° are tot unghiul A. Diagonala îl taie în două.",
+     "60": "60° ar fi la triunghiul echilateral. Diagonala taie unghiul drept în două."
+    }
    },
    {
     "id": "m4f-m4",
@@ -101052,7 +103139,11 @@ window.BANK = {
     "t": "num",
     "q": "În pătratul ABCD, AC ∩ BD = {O} și AO = 2 cm. Câți centimetri are AC + BD?",
     "a": 8,
-    "e": "AC = BD = 2 · 2 = 4 cm, deci suma este 8 cm."
+    "e": "AC = BD = 2 · 2 = 4 cm, deci suma este 8 cm.",
+    "g": {
+     "4": "4 cm este o singură diagonală. Pătratul are două, egale.",
+     "2": "Atât are AO, jumătate dintr-o diagonală."
+    }
    },
    {
     "id": "m4f-m5",
@@ -101067,7 +103158,11 @@ window.BANK = {
      "dreptunghi care nu e romb"
     ],
     "a": 1,
-    "e": "Un romb cu diagonalele congruente este pătrat (teorema 3)."
+    "e": "Un romb cu diagonalele congruente este pătrat (teorema 3).",
+    "g": {
+     "0": "E romb, dar diagonalele egale îl fac și dreptunghi. Cum se numește cel care e amândouă?",
+     "3": "E romb, spune enunțul, iar diagonalele egale îl fac și dreptunghi."
+    }
    },
    {
     "id": "m4f-m6",
@@ -101076,7 +103171,10 @@ window.BANK = {
     "t": "num",
     "q": "Câte axe de simetrie are un pătrat?",
     "a": 4,
-    "e": "Două mediatoare ale laturilor și două diagonale."
+    "e": "Două mediatoare ale laturilor și două diagonale.",
+    "g": {
+     "2": "Ai numărat doar o parte. Încearcă să îndoi pătratul și pe diagonale, și prin mijloacele laturilor."
+    }
    },
    {
     "id": "m4f-m7",
@@ -101085,7 +103183,12 @@ window.BANK = {
     "t": "num",
     "q": "ABCD este pătrat, iar ABM este triunghi echilateral cu M în interiorul pătratului. Câte grade are ∢BCM?",
     "a": 75,
-    "e": "BM = BC și ∢CBM = 30°, deci ∢BCM = (180° − 30°) : 2 = 75°."
+    "e": "BM = BC și ∢CBM = 30°, deci ∢BCM = (180° − 30°) : 2 = 75°.",
+    "g": {
+     "60": "60° are unghiul triunghiului echilateral. BCM e alt triunghi: isoscel, cu unghiul din B de 30°.",
+     "30": "30° este unghiul CBM. Întrebarea cere unul dintre celelalte două, egale între ele.",
+     "150": "150° este suma celor două unghiuri egale. Mai împarte la 2."
+    }
    },
    {
     "id": "m4f-1",
@@ -101103,7 +103206,11 @@ window.BANK = {
     "t": "num",
     "q": "În pătratul ABCD, câte grade are ∢ABD + ∢DCA?",
     "a": 90,
-    "e": "Fiecare unghi dintre o diagonală și o latură are 45°: 45° + 45° = 90°."
+    "e": "Fiecare unghi dintre o diagonală și o latură are 45°: 45° + 45° = 90°.",
+    "g": {
+     "45": "45° are un singur unghi. Întrebarea cere suma a două.",
+     "180": "Ai luat unghiurile întregi ale pătratului. Diagonala le taie în două."
+    }
    },
    {
     "id": "m4f-3",
@@ -101121,7 +103228,11 @@ window.BANK = {
     "t": "num",
     "q": "Un pătrat are perimetrul de 36 cm. Câți centimetri are latura lui?",
     "a": 9,
-    "e": "P = 4 · l, deci l = 36 : 4 = 9 cm."
+    "e": "P = 4 · l, deci l = 36 : 4 = 9 cm.",
+    "g": {
+     "6": "Ai scos rădăcina pătrată, ca la arie. Perimetrul are patru laturi egale.",
+     "18": "Ai împărțit la 2. Pătratul are patru laturi egale."
+    }
    },
    {
     "id": "m4f-5",
@@ -101130,7 +103241,12 @@ window.BANK = {
     "t": "num",
     "q": "Cinci pătrate cu latura de 3 cm, așezate în linie, formează un dreptunghi. Câți centimetri are perimetrul lui?",
     "a": 36,
-    "e": "Dreptunghiul are 15 cm pe 3 cm: P = 2 · (15 + 3) = 36 cm."
+    "e": "Dreptunghiul are 15 cm pe 3 cm: P = 2 · (15 + 3) = 36 cm.",
+    "g": {
+     "60": "Ai adunat perimetrele celor 5 pătrate. Laturile lipite nu mai sunt pe margine.",
+     "45": "Ai calculat aria. Perimetrul este lungimea marginii.",
+     "18": "Ai adunat lungimea cu lățimea. Dreptunghiul are câte două din fiecare."
+    }
    },
    {
     "id": "m4f-6",
@@ -101145,7 +103261,10 @@ window.BANK = {
      "oarecare"
     ],
     "a": 1,
-    "e": "Au unghiul drept în O și laturile OA = OB (= OC = OD): dreptunghice isoscele."
+    "e": "Au unghiul drept în O și laturile OA = OB (= OC = OD): dreptunghice isoscele.",
+    "g": {
+     "0": "Echilateral ar cere 60°. Diagonalele pătratului fac unghiuri de 90°."
+    }
    },
    {
     "id": "m4f-7",
@@ -101180,7 +103299,11 @@ window.BANK = {
     "t": "num",
     "q": "Pe laturile pătratului ABCD de latură 6 cm se iau M, N, P, Q cu AM = BN = CP = DQ = 4 cm. Câte grade are ∢QMN?",
     "a": 90,
-    "e": "Triunghiurile AMQ, BNM, CPN, DQP sunt congruente, deci MNPQ e romb; ∢AMQ + ∢BMN = 90°, deci ∢QMN = 90°: MNPQ este pătrat."
+    "e": "Triunghiurile AMQ, BNM, CPN, DQP sunt congruente, deci MNPQ e romb; ∢AMQ + ∢BMN = 90°, deci ∢QMN = 90°: MNPQ este pătrat.",
+    "g": {
+     "45": "Nu e diagonală. Compară triunghiurile din colțuri: sunt congruente, deci unghiurile din M se completează.",
+     "60": "MNPQ are patru laturi egale, nu trei. Uită-te la unghiurile din M: ce sumă au cele de pe margini?"
+    }
    }
   ],
   "unit": "matematica-7-u4"
@@ -101197,7 +103320,8 @@ window.BANK = {
     "t": "tf",
     "q": "Punctele A, B, C, D, dintre care A, B, C sunt coliniare, pot forma patrulaterul ABCD.",
     "a": false,
-    "e": "La un patrulater, oricare trei vârfuri trebuie să fie necoliniare."
+    "e": "La un patrulater, oricare trei vârfuri trebuie să fie necoliniare.",
+    "g": "Dacă A, B, C sunt pe aceeași dreaptă, colțul din B dispare și rămâne un triunghi."
    },
    {
     "id": "m4a-m2",
@@ -101211,7 +103335,11 @@ window.BANK = {
      "ACBD"
     ],
     "a": 2,
-    "e": "Literele se citesc în ordine circulară (într-un sens sau în celălalt). ACBD ar uni A cu C, adică un alt traseu."
+    "e": "Literele se citesc în ordine circulară (într-un sens sau în celălalt). ACBD ar uni A cu C, adică un alt traseu.",
+    "g": {
+     "0": "BCDA pornește din alt vârf, dar merge pe contur, în ordine. Caută numele care sare peste un vârf.",
+     "1": "DCBA merge pe contur în sens invers, deci e corect. Caută numele care sare peste un vârf."
+    }
    },
    {
     "id": "m4a-m3",
@@ -101225,7 +103353,10 @@ window.BANK = {
      "nu se poate ști"
     ],
     "a": 1,
-    "e": "Dacă dreapta prin două vârfuri alăturate separă celelalte două vârfuri, patrulaterul este concav."
+    "e": "Dacă dreapta prin două vârfuri alăturate separă celelalte două vârfuri, patrulaterul este concav.",
+    "g": {
+     "0": "La un patrulater convex, dreapta oricărei laturi lasă tot restul de aceeași parte."
+    }
    },
    {
     "id": "m4a-m4",
@@ -101269,7 +103400,11 @@ window.BANK = {
     "t": "num",
     "q": "Un patrulater convex are ∢A = 75°, ∢B = 95° și ∢C = 110°. Câte grade are ∢D?",
     "a": 80,
-    "e": "∢D = 360° − (75° + 95° + 110°) = 360° − 280° = 80°."
+    "e": "∢D = 360° − (75° + 95° + 110°) = 360° − 280° = 80°.",
+    "g": {
+     "280": "280° este suma celor trei unghiuri. Mai scade-o din 360°.",
+     "10": "Ai lucrat cu 180°, ca la triunghi. La patrulater, suma unghiurilor este 360°."
+    }
    },
    {
     "id": "m4a-m7",
@@ -101278,7 +103413,12 @@ window.BANK = {
     "t": "num",
     "q": "Unghiurile unui patrulater convex sunt direct proporționale cu 1, 2, 3 și 4. Câte grade are cel mai mare unghi?",
     "a": 144,
-    "e": "Partea = 360° : (1 + 2 + 3 + 4) = 36°; cel mai mare unghi = 4 · 36° = 144°."
+    "e": "Partea = 360° : (1 + 2 + 3 + 4) = 36°; cel mai mare unghi = 4 · 36° = 144°.",
+    "g": {
+     "36": "36° este o parte. Cel mai mare unghi are 4 părți.",
+     "72": "Ai împărțit 180° la 10. La patrulater, suma unghiurilor este 360°.",
+     "90": "Ai împărțit 360° la 4. Unghiurile nu sunt egale: sunt 1 + 2 + 3 + 4 părți."
+    }
    },
    {
     "id": "m4a-m8",
@@ -101287,7 +103427,11 @@ window.BANK = {
     "t": "num",
     "q": "În patrulaterul convex ABCD, P(ABC) = 20 cm, P(ACD) = 24 cm, iar P(ABCD) = 32 cm. Câți centimetri are diagonala AC?",
     "a": 6,
-    "e": "P(ABC) + P(ACD) = P(ABCD) + 2 · AC, deci 44 = 32 + 2 · AC, AC = 6 cm."
+    "e": "P(ABC) + P(ACD) = P(ABCD) + 2 · AC, deci 44 = 32 + 2 · AC, AC = 6 cm.",
+    "g": {
+     "12": "12 cm este dublul lui AC: diagonala apare în ambele triunghiuri. Mai împarte la 2.",
+     "4": "Ai scăzut cele două perimetre. Adună-le și compară cu perimetrul patrulaterului."
+    }
    },
    {
     "id": "m4a-1",
@@ -101305,7 +103449,12 @@ window.BANK = {
     "t": "num",
     "q": "Într-un patrulater convex, ∢A = ∢C = 70° și ∢B = 120°. Câte grade are ∢D?",
     "a": 100,
-    "e": "∢D = 360° − 70° − 70° − 120° = 100°."
+    "e": "∢D = 360° − 70° − 70° − 120° = 100°.",
+    "g": {
+     "260": "260° este suma celor trei unghiuri. Mai scade-o din 360°.",
+     "120": "Ai presupus că B și D sunt egale, ca la paralelogram. Aici ai doar suma, 360°.",
+     "170": "Ai scăzut 70° o singură dată. Și A, și C au câte 70°."
+    }
    },
    {
     "id": "m4a-3",
@@ -101314,7 +103463,11 @@ window.BANK = {
     "t": "num",
     "q": "Un patrulater convex are toate unghiurile congruente. Câte grade are fiecare unghi?",
     "a": 90,
-    "e": "4 · x = 360°, deci x = 90°: toate unghiurile sunt drepte."
+    "e": "4 · x = 360°, deci x = 90°: toate unghiurile sunt drepte.",
+    "g": {
+     "45": "Ai împărțit 180° la 4. La patrulater, suma unghiurilor este 360°.",
+     "60": "60° au unghiurile triunghiului echilateral. Aici suma este 360°, pentru patru unghiuri."
+    }
    },
    {
     "id": "m4a-4",
@@ -101329,7 +103482,10 @@ window.BANK = {
      "85°"
     ],
     "a": 0,
-    "e": "4x + 60° = 360°, deci 4x = 300° și x = 75°. Unghiurile: 75°, 85°, 95°, 105°."
+    "e": "4x + 60° = 360°, deci 4x = 300° și x = 75°. Unghiurile: 75°, 85°, 95°, 105°.",
+    "g": {
+     "2": "90° ar fi dacă toate ar fi egale. Scade întâi 10° + 20° + 30° din 360°."
+    }
    },
    {
     "id": "m4a-5",
@@ -101353,7 +103509,11 @@ window.BANK = {
      "drepte"
     ],
     "a": 1,
-    "e": "∢B + ∢D = 360° − 180° = 180°, deci sunt suplementare (nu neapărat egale)."
+    "e": "∢B + ∢D = 360° − 180° = 180°, deci sunt suplementare (nu neapărat egale).",
+    "g": {
+     "0": "Se știe doar suma lor, 180°. Pot fi egale, dar nu e sigur.",
+     "2": "Complementare înseamnă suma 90°. Aici rămân 360° − 180°."
+    }
    },
    {
     "id": "m4a-7",
@@ -101362,7 +103522,11 @@ window.BANK = {
     "t": "num",
     "q": "În patrulaterul convex ABCD, P(ABD) = 27 cm, P(BCD) = 25 cm și P(ABCD) = 36 cm. Câți centimetri are BD?",
     "a": 8,
-    "e": "27 + 25 = 36 + 2 · BD, deci 2 · BD = 16 cm și BD = 8 cm."
+    "e": "27 + 25 = 36 + 2 · BD, deci 2 · BD = 16 cm și BD = 8 cm.",
+    "g": {
+     "16": "16 cm este dublul lui BD: diagonala apare în ambele triunghiuri. Mai împarte la 2.",
+     "2": "Ai scăzut cele două perimetre. Adună-le și compară cu perimetrul patrulaterului."
+    }
    },
    {
     "id": "m4a-8",
@@ -101411,7 +103575,11 @@ window.BANK = {
      "trapez isoscel"
     ],
     "a": 2,
-    "e": "Diagonale congruente ⇒ dreptunghi; perpendiculare ⇒ romb; amândouă ⇒ pătrat."
+    "e": "Diagonale congruente ⇒ dreptunghi; perpendiculare ⇒ romb; amândouă ⇒ pătrat.",
+    "g": {
+     "0": "Dreptunghiul are diagonalele congruente, dar nu și perpendiculare.",
+     "1": "Rombul are diagonalele perpendiculare, dar nu neapărat congruente."
+    }
    },
    {
     "id": "m4z-m2",
@@ -101420,7 +103588,12 @@ window.BANK = {
     "t": "num",
     "q": "Linia mijlocie a unui trapez este de 10 cm, iar baza mare de 12 cm. Câți centimetri are baza mică?",
     "a": 8,
-    "e": "(12 + b) : 2 = 10 ⇒ b = 8 cm."
+    "e": "(12 + b) : 2 = 10 ⇒ b = 8 cm.",
+    "g": {
+     "11": "Ai făcut media dintre 10 și 12. Aici 10 e deja media bazelor.",
+     "20": "20 cm este suma bazelor. Mai scade baza mare.",
+     "2": "Ai scăzut 10 din 12. Baza mică e la fel de departe de 10, dar în partea cealaltă."
+    }
    },
    {
     "id": "m4z-m3",
@@ -101429,7 +103602,11 @@ window.BANK = {
     "t": "num",
     "q": "Aria unui romb cu diagonalele de 12 cm și 6 cm este (în cm²):",
     "a": 36,
-    "e": "12 · 6 : 2 = 36 cm²."
+    "e": "12 · 6 : 2 = 36 cm².",
+    "g": {
+     "72": "Ai uitat să împarți la 2. Aria este jumătate din produsul diagonalelor.",
+     "18": "Ai adunat diagonalele. Aria este jumătate din produsul lor."
+    }
    },
    {
     "id": "m4z-m4",
@@ -101438,7 +103615,11 @@ window.BANK = {
     "t": "num",
     "q": "Un pătrat are aria 49 cm². Câți centimetri are latura?",
     "a": 7,
-    "e": "l² = 49, deci l = 7 cm."
+    "e": "l² = 49, deci l = 7 cm.",
+    "g": {
+     "12.25": "Ai împărțit la 4, ca la perimetru. Aria este latura înmulțită cu ea însăși.",
+     "24.5": "Ai împărțit la 2. Latura este numărul care, înmulțit cu el însuși, dă 49."
+    }
    },
    {
     "id": "m4z-m5",
@@ -101447,7 +103628,12 @@ window.BANK = {
     "t": "num",
     "q": "Pătratul ABCD are AB = 8 cm, iar M este mijlocul lui DC. Câți cm² are triunghiul ADM?",
     "a": 16,
-    "e": "Catetele AD = 8 cm și DM = 4 cm: A = 8 · 4 : 2 = 16 cm²."
+    "e": "Catetele AD = 8 cm și DM = 4 cm: A = 8 · 4 : 2 = 16 cm².",
+    "g": {
+     "32": "Ai uitat să împarți la 2 sau ai luat DM cât latura. M este mijlocul lui DC.",
+     "64": "64 cm² are tot pătratul. Triunghiul are catetele AD și DM.",
+     "8": "Ai împărțit de prea multe ori la 2. Catetele sunt AD, întreagă, și DM, jumătate."
+    }
    },
    {
     "id": "m4z-1",
@@ -101456,7 +103642,12 @@ window.BANK = {
     "t": "num",
     "q": "G este centrul de greutate al △ABC și AG = 12 cm, unde AM e mediană. Câți centimetri are AM?",
     "a": 18,
-    "e": "AG = 2/3 · AM ⇒ AM = 12 · 3 : 2 = 18 cm."
+    "e": "AG = 2/3 · AM ⇒ AM = 12 · 3 : 2 = 18 cm.",
+    "g": {
+     "24": "Ai dublat. G nu e la mijloc: AG este două treimi din mediană.",
+     "36": "Ai înmulțit cu 3. AG este două treimi, nu o treime.",
+     "8": "Ai luat două treimi din AG. AG este partea, iar AM întregul."
+    }
    },
    {
     "id": "m4z-2",
@@ -101465,7 +103656,11 @@ window.BANK = {
     "t": "num",
     "q": "În paralelogramul ABCD, ∢A = 100°. Câte grade are ∢D?",
     "a": 80,
-    "e": "∢A și ∢D sunt alăturate: 180° − 100° = 80°."
+    "e": "∢A și ∢D sunt alăturate: 180° − 100° = 80°.",
+    "g": {
+     "100": "Egale sunt unghiurile opuse. A și D sunt alăturate aceleiași laturi.",
+     "260": "Ai scăzut din 360°. Două unghiuri alăturate au suma 180°."
+    }
    },
    {
     "id": "m4z-3",
@@ -101474,7 +103669,11 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi are perimetrul de 30 cm. Câți centimetri are perimetrul triunghiului format de liniile lui mijlocii?",
     "a": 15,
-    "e": "Perimetrul se înjumătățește: 15 cm."
+    "e": "Perimetrul se înjumătățește: 15 cm.",
+    "g": {
+     "60": "Ai dublat. Liniile mijlocii sunt mai scurte decât laturile.",
+     "10": "Ai împărțit la 3. Fiecare linie mijlocie e jumătate dintr-o latură."
+    }
    },
    {
     "id": "m4z-4",
@@ -101483,7 +103682,8 @@ window.BANK = {
     "t": "tf",
     "q": "Centrul de greutate al unui triunghi este mijlocul unei mediane.",
     "a": false,
-    "e": "G este la 2/3 de vârf și la 1/3 de mijlocul laturii."
+    "e": "G este la 2/3 de vârf și la 1/3 de mijlocul laturii.",
+    "g": "G e mai aproape de latură: împarte mediana în raportul 2 : 1."
    },
    {
     "id": "m4z-5",
@@ -101492,7 +103692,11 @@ window.BANK = {
     "t": "num",
     "q": "Câte axe de simetrie are un trapez isoscel?",
     "a": 1,
-    "e": "Una: dreapta care unește mijloacele bazelor."
+    "e": "Una: dreapta care unește mijloacele bazelor.",
+    "g": {
+     "2": "Încearcă să-l îndoi: jumătatea de sus nu se suprapune peste cea de jos, bazele sunt diferite.",
+     "0": "La isoscel există o îndoire care suprapune cele două laturi egale."
+    }
    },
    {
     "id": "m4z-6",
@@ -101501,7 +103705,11 @@ window.BANK = {
     "t": "num",
     "q": "Un romb și un pătrat sunt echivalente. Pătratul are aria 144 cm², iar o diagonală a rombului are 9 cm. Câți centimetri are cealaltă diagonală?",
     "a": 32,
-    "e": "d₁ · d₂ : 2 = 144 ⇒ 9 · d₂ = 288 ⇒ d₂ = 32 cm."
+    "e": "d₁ · d₂ : 2 = 144 ⇒ 9 · d₂ = 288 ⇒ d₂ = 32 cm.",
+    "g": {
+     "16": "Ai uitat împărțirea la 2 din formula rombului: produsul diagonalelor e dublul ariei.",
+     "8": "Ai împărțit în plus la 2. Produsul diagonalelor e dublul ariei, nu jumătatea ei."
+    }
    },
    {
     "id": "m4z-7",
@@ -101510,7 +103718,11 @@ window.BANK = {
     "t": "num",
     "q": "În rombul ABCD, ∢BCD = 30° și AB = 14 cm. Câți centimetri are distanța de la D la dreapta BC?",
     "a": 7,
-    "e": "În triunghiul dreptunghic format de perpendiculara din D pe BC și latura DC = 14 cm, unghiul de 30° e în C, deci distanța = 14 : 2 = 7 cm."
+    "e": "În triunghiul dreptunghic format de perpendiculara din D pe BC și latura DC = 14 cm, unghiul de 30° e în C, deci distanța = 14 : 2 = 7 cm.",
+    "g": {
+     "14": "14 cm este latura DC, adică ipotenuza. Distanța e cateta opusă unghiului de 30°.",
+     "28": "Ai dublat. Distanța e o catetă, deci e mai scurtă decât latura."
+    }
    },
    {
     "id": "m4z-8",
@@ -101553,7 +103765,11 @@ window.BANK = {
     "t": "num",
     "q": "Un paralelogram are laturile de 7 cm și 4 cm. Câți centimetri are perimetrul?",
     "a": 22,
-    "e": "P = 2 · (7 + 4) = 22 cm."
+    "e": "P = 2 · (7 + 4) = 22 cm.",
+    "g": {
+     "11": "Ai adunat doar două laturi. Paralelogramul are patru, egale două câte două.",
+     "28": "Ai înmulțit laturile. Perimetrul este suma lor."
+    }
    },
    {
     "id": "m4h-m2",
@@ -101562,7 +103778,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți cm² are un dreptunghi cu lungimea de 8 cm și lățimea de 7 cm?",
     "a": 56,
-    "e": "A = 8 · 7 = 56 cm²."
+    "e": "A = 8 · 7 = 56 cm².",
+    "g": {
+     "30": "Ai calculat perimetrul. Aria este lungimea înmulțită cu lățimea.",
+     "28": "Ai împărțit la 2, ca la triunghi. La dreptunghi rămâne tot produsul.",
+     "15": "Ai adunat. Aria este lungimea înmulțită cu lățimea."
+    }
    },
    {
     "id": "m4h-m3",
@@ -101577,7 +103798,11 @@ window.BANK = {
      "1 000 000"
     ],
     "a": 2,
-    "e": "1 m = 100 cm, deci 1 m² = 100 · 100 = 10 000 cm²."
+    "e": "1 m = 100 cm, deci 1 m² = 100 · 100 = 10 000 cm².",
+    "g": {
+     "0": "1 m are 100 cm, dar un pătrat de 1 m are 100 de rânduri a câte 100.",
+     "3": "Ai transformat în milimetri pătrați. Un pătrat de 1 m are 100 de rânduri a câte 100 cm²."
+    }
    },
    {
     "id": "m4h-m4",
@@ -101586,7 +103811,11 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi dreptunghic isoscel are catetele de 6 cm. Câți cm² are aria?",
     "a": 18,
-    "e": "A = 6 · 6 : 2 = 18 cm²."
+    "e": "A = 6 · 6 : 2 = 18 cm².",
+    "g": {
+     "36": "Ai uitat să împarți la 2. Triunghiul dreptunghic e jumătate de dreptunghi.",
+     "12": "Ai adunat catetele. Aria este jumătate din produsul lor."
+    }
    },
    {
     "id": "m4h-m5",
@@ -101595,7 +103824,11 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi are baza de 12 cm și înălțimea corespunzătoare de 10 cm. Câți cm² are aria?",
     "a": 60,
-    "e": "A = 12 · 10 : 2 = 60 cm²."
+    "e": "A = 12 · 10 : 2 = 60 cm².",
+    "g": {
+     "120": "Ai uitat să împarți la 2. Triunghiul e jumătate de paralelogram.",
+     "22": "Ai adunat. Aria este jumătate din bază ori înălțime."
+    }
    },
    {
     "id": "m4h-m6",
@@ -101604,7 +103837,12 @@ window.BANK = {
     "t": "num",
     "q": "Un romb are diagonalele de 10 cm și 16 cm. Câți cm² are aria?",
     "a": 80,
-    "e": "A = 10 · 16 : 2 = 80 cm²."
+    "e": "A = 10 · 16 : 2 = 80 cm².",
+    "g": {
+     "160": "Ai uitat să împarți la 2. Rombul e jumătate din dreptunghiul construit pe diagonale.",
+     "26": "Ai adunat diagonalele. Aria este jumătate din produsul lor.",
+     "40": "Ai împărțit de două ori la 2. Aria este jumătate din produsul diagonalelor."
+    }
    },
    {
     "id": "m4h-m7",
@@ -101613,7 +103851,11 @@ window.BANK = {
     "t": "num",
     "q": "Un paralelogram are o latură de 9 cm și înălțimea corespunzătoare de 4 cm. Câți cm² are aria?",
     "a": 36,
-    "e": "A = b · h = 9 · 4 = 36 cm²."
+    "e": "A = b · h = 9 · 4 = 36 cm².",
+    "g": {
+     "18": "Ai împărțit la 2, ca la triunghi. La paralelogram rămâne tot produsul.",
+     "26": "Ai calculat ca la perimetru. Aria este latura ori înălțimea."
+    }
    },
    {
     "id": "m4h-m8",
@@ -101622,7 +103864,11 @@ window.BANK = {
     "t": "num",
     "q": "Un trapez are linia mijlocie de 14 cm și înălțimea de 8 cm. Câți cm² are aria?",
     "a": 112,
-    "e": "A = linia mijlocie · h = 14 · 8 = 112 cm²."
+    "e": "A = linia mijlocie · h = 14 · 8 = 112 cm².",
+    "g": {
+     "56": "Ai împărțit la 2. Linia mijlocie este deja jumătate din suma bazelor.",
+     "224": "Ai înmulțit cu 2. Aria este linia mijlocie ori înălțimea."
+    }
    },
    {
     "id": "m4h-1",
@@ -101631,7 +103877,12 @@ window.BANK = {
     "t": "num",
     "q": "Un trapez are bazele de 7 cm și 5 cm și înălțimea de 3 cm. Câți cm² are aria?",
     "a": 18,
-    "e": "A = (7 + 5) · 3 : 2 = 18 cm²."
+    "e": "A = (7 + 5) · 3 : 2 = 18 cm².",
+    "g": {
+     "36": "Ai uitat să împarți la 2. Suma bazelor ori înălțimea dă dublul ariei.",
+     "105": "Ai înmulțit bazele. Ele se adună, apoi înmulțești cu înălțimea și împarți la 2.",
+     "14.5": "Ai înmulțit doar o bază cu înălțimea. Adună întâi bazele, în paranteză."
+    }
    },
    {
     "id": "m4h-2",
@@ -101640,7 +103891,11 @@ window.BANK = {
     "t": "num",
     "q": "Rombul ABCD are aria de 36 cm². Câți cm² are triunghiul ABC?",
     "a": 18,
-    "e": "Diagonala AC împarte rombul în două triunghiuri congruente: 36 : 2 = 18 cm²."
+    "e": "Diagonala AC împarte rombul în două triunghiuri congruente: 36 : 2 = 18 cm².",
+    "g": {
+     "9": "Ai împărțit la 4. O singură diagonală taie rombul în două.",
+     "72": "Ai dublat. Triunghiul e o parte din romb, deci are aria mai mică."
+    }
    },
    {
     "id": "m4h-3",
@@ -101649,7 +103904,11 @@ window.BANK = {
     "t": "num",
     "q": "În paralelogramul ABCD, AC ∩ BD = {O} și aria triunghiului AOB este 11 cm². Câți cm² are paralelogramul?",
     "a": 44,
-    "e": "Diagonalele împart paralelogramul în 4 triunghiuri echivalente: 4 · 11 = 44 cm²."
+    "e": "Diagonalele împart paralelogramul în 4 triunghiuri echivalente: 4 · 11 = 44 cm².",
+    "g": {
+     "22": "Ai înmulțit cu 2. Cele două diagonale fac patru triunghiuri.",
+     "33": "Ai înmulțit cu 3. Numără triunghiurile făcute de cele două diagonale."
+    }
    },
    {
     "id": "m4h-4",
@@ -101658,7 +103917,11 @@ window.BANK = {
     "t": "num",
     "q": "Un romb este echivalent cu un dreptunghi cu aria de 135 cm², iar o diagonală a rombului are 15 cm. Câți centimetri are cealaltă diagonală?",
     "a": 18,
-    "e": "d₁ · d₂ : 2 = 135 ⇒ 15 · d₂ = 270 ⇒ d₂ = 18 cm."
+    "e": "d₁ · d₂ : 2 = 135 ⇒ 15 · d₂ = 270 ⇒ d₂ = 18 cm.",
+    "g": {
+     "9": "Ai uitat împărțirea la 2 din formula rombului: produsul diagonalelor e dublul ariei.",
+     "4.5": "Ai împărțit în plus la 2. Produsul diagonalelor e dublul ariei, nu jumătatea ei."
+    }
    },
    {
     "id": "m4h-5",
@@ -101667,7 +103930,11 @@ window.BANK = {
     "t": "num",
     "q": "În △ABC, M ∈ BC, BM = 3 cm și MC = 12 cm. De câte ori este mai mare aria lui AMC decât aria lui ABM?",
     "a": 4,
-    "e": "Au aceeași înălțime din A, deci raportul ariilor este 12 : 3 = 4."
+    "e": "Au aceeași înălțime din A, deci raportul ariilor este 12 : 3 = 4.",
+    "g": {
+     "5": "Ai comparat toată latura BC cu BM. Compară MC cu BM.",
+     "9": "Ai scăzut. „De câte ori” cere o împărțire."
+    }
    },
    {
     "id": "m4h-6",
@@ -101676,7 +103943,11 @@ window.BANK = {
     "t": "num",
     "q": "Paralelogramul ABCD are AB = 7 cm, AD = 12 cm și ∢A = 30°. Câți cm² are aria?",
     "a": 42,
-    "e": "Înălțimea din D pe AB: 12 : 2 = 6 cm (opusă unghiului de 30°). A = 7 · 6 = 42 cm²."
+    "e": "Înălțimea din D pe AB: 12 : 2 = 6 cm (opusă unghiului de 30°). A = 7 · 6 = 42 cm².",
+    "g": {
+     "84": "Ai înmulțit laturile. Înălțimea e mai scurtă decât AD: folosește unghiul de 30°.",
+     "21": "Ai împărțit la 2, ca la triunghi. La paralelogram, aria este latura ori înălțimea."
+    }
    },
    {
     "id": "m4h-7",
@@ -101685,7 +103956,11 @@ window.BANK = {
     "t": "num",
     "q": "Un pătrat are diagonala de 8 cm. Câți cm² are aria lui?",
     "a": 32,
-    "e": "Pătratul e romb: A = d · d : 2 = 8 · 8 : 2 = 32 cm²."
+    "e": "Pătratul e romb: A = d · d : 2 = 8 · 8 : 2 = 32 cm².",
+    "g": {
+     "64": "Ai socotit 8 ca latură. 8 cm este diagonala.",
+     "16": "Ai împărțit de două ori la 2. Aria este jumătate din produsul diagonalelor."
+    }
    },
    {
     "id": "m4h-8",
@@ -101728,7 +104003,14 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi dreptunghic are catetele de 6 cm și 8 cm. Câți centimetri are ipotenuza?",
     "a": 10,
-    "e": "36 + 64 = 100, deci √100 = 10 cm."
+    "e": "36 + 64 = 100, deci √100 = 10 cm.",
+    "g": {
+     "14": "Ai adunat catetele. La Pitagora se adună pătratele lor.",
+     "100": "100 este pătratul ipotenuzei. Mai scoate rădăcina pătrată.",
+     "5.291503": "Ai scăzut pătratele. Ipotenuza e latura cea mai lungă, deci le aduni.",
+     "5.3": "Ai scăzut pătratele. Ipotenuza e latura cea mai lungă, deci le aduni.",
+     "5.29": "Ai scăzut pătratele. Ipotenuza e latura cea mai lungă, deci le aduni."
+    }
    },
    {
     "id": "m7c-m2",
@@ -101737,7 +104019,8 @@ window.BANK = {
     "t": "tf",
     "q": "Teorema lui Pitagora spune că suma lungimilor catetelor este egală cu lungimea ipotenuzei.",
     "a": false,
-    "e": "Corect: suma **pătratelor** catetelor este egală cu **pătratul** ipotenuzei."
+    "e": "Corect: suma **pătratelor** catetelor este egală cu **pătratul** ipotenuzei.",
+    "g": "Încearcă cu 3, 4 și 5: 3 + 4 nu dă 5, dar 9 + 16 dă 25."
    },
    {
     "id": "m7c-m3",
@@ -101752,7 +104035,10 @@ window.BANK = {
      "doar desenul"
     ],
     "a": 1,
-    "e": "AB² + AC² = BC · BH + BC · CH = BC²."
+    "e": "AB² + AC² = BC · BH + BC · CH = BC².",
+    "g": {
+     "0": "Teorema înălțimii dă AD². Aici ai nevoie de pătratele catetelor."
+    }
    },
    {
     "id": "m7c-m4",
@@ -101761,7 +104047,12 @@ window.BANK = {
     "t": "num",
     "q": "Un dreptunghi are laturile de 12 cm și 16 cm. Câți centimetri are diagonala?",
     "a": 20,
-    "e": "144 + 256 = 400, deci diagonala are 20 cm."
+    "e": "144 + 256 = 400, deci diagonala are 20 cm.",
+    "g": {
+     "28": "Ai adunat laturile. Diagonala e ipotenuză: se adună pătratele laturilor.",
+     "400": "400 este pătratul diagonalei. Mai scoate rădăcina pătrată.",
+     "192": "Ai calculat aria. Diagonala se află cu Pitagora."
+    }
    },
    {
     "id": "m7c-m5",
@@ -101776,7 +104067,11 @@ window.BANK = {
      "5√3 cm"
     ],
     "a": 2,
-    "e": "d = l√2 = 5√2 cm."
+    "e": "d = l√2 = 5√2 cm.",
+    "g": {
+     "1": "Ai adunat două laturi. Diagonala e mai scurtă decât drumul pe margine.",
+     "3": "√3 apare la înălțimea triunghiului echilateral. La pătrat: 5² + 5² = 50."
+    }
    },
    {
     "id": "m7c-m6",
@@ -101791,7 +104086,10 @@ window.BANK = {
      "(7, 8, 9)"
     ],
     "a": 2,
-    "e": "36 + 64 = 100 = 10²."
+    "e": "36 + 64 = 100 = 10².",
+    "g": {
+     "0": "Sunt consecutive, ca 3, 4, 5, dar verifică: 16 + 25 = 41, nu 36."
+    }
    },
    {
     "id": "m7c-m7",
@@ -101800,7 +104098,14 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi dreptunghic are ipotenuza de 25 cm și o catetă de 7 cm. Câți centimetri are cealaltă catetă?",
     "a": 24,
-    "e": "625 − 49 = 576, iar √576 = 24."
+    "e": "625 − 49 = 576, iar √576 = 24.",
+    "g": {
+     "18": "Ai scăzut lungimile. La Pitagora se scad pătratele lor.",
+     "576": "576 este pătratul catetei. Mai scoate rădăcina pătrată.",
+     "25.96151": "Ai adunat pătratele. 25 e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "26": "Ai adunat pătratele. 25 e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "25.96": "Ai adunat pătratele. 25 e ipotenuza, deci scazi pătratul catetei din al ei."
+    }
    },
    {
     "id": "m7c-m8",
@@ -101815,7 +104120,11 @@ window.BANK = {
      "echilateral"
     ],
     "a": 2,
-    "e": "16 + 25 = 41 < 49 = 7²: unghiul opus laturii de 7 cm este obtuz."
+    "e": "16 + 25 = 41 < 49 = 7²: unghiul opus laturii de 7 cm este obtuz.",
+    "g": {
+     "0": "Verifică: 16 + 25 = 41, iar 7² = 49. Nu sunt egale.",
+     "1": "Compară: 16 + 25 = 41 e mai mic decât 49, deci latura de 7 cm „deschide” unghiul."
+    }
    },
    {
     "id": "m7c-m9",
@@ -101824,7 +104133,13 @@ window.BANK = {
     "t": "num",
     "q": "Un romb are diagonalele de 16 cm și 30 cm. Câți centimetri are latura?",
     "a": 17,
-    "e": "Jumătățile diagonalelor: 8 și 15; 64 + 225 = 289, iar √289 = 17."
+    "e": "Jumătățile diagonalelor: 8 și 15; 64 + 225 = 289, iar √289 = 17.",
+    "g": {
+     "34": "34 este din Pitagora cu diagonalele întregi. În triunghi intră jumătățile lor.",
+     "46": "Ai adunat diagonalele. Latura se află cu Pitagora, din jumătățile lor.",
+     "289": "289 este pătratul laturii. Mai scoate rădăcina pătrată.",
+     "23": "Ai adunat jumătățile. La Pitagora se adună pătratele lor."
+    }
    },
    {
     "id": "m7c-1",
@@ -101833,7 +104148,17 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi isoscel are laturile egale de 13 cm și baza de 10 cm. Câți centimetri are înălțimea pe bază?",
     "a": 12,
-    "e": "Înălțimea împarte baza în 5 + 5: h² = 169 − 25 = 144, deci h = 12 cm."
+    "e": "Înălțimea împarte baza în 5 + 5: h² = 169 − 25 = 144, deci h = 12 cm.",
+    "g": {
+     "8.306624": "Ai folosit toată baza. Înălțimea o taie la mijloc, deci cateta are jumătate.",
+     "8.3": "Ai folosit toată baza. Înălțimea o taie la mijloc, deci cateta are jumătate.",
+     "8.31": "Ai folosit toată baza. Înălțimea o taie la mijloc, deci cateta are jumătate.",
+     "144": "144 este pătratul înălțimii. Mai scoate rădăcina pătrată.",
+     "8": "Ai scăzut lungimile. La Pitagora se scad pătratele lor.",
+     "13.928388": "Ai adunat pătratele. 13 e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "13.9": "Ai adunat pătratele. 13 e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "13.93": "Ai adunat pătratele. 13 e ipotenuza, deci scazi pătratul catetei din al ei."
+    }
    },
    {
     "id": "m7c-2",
@@ -101842,7 +104167,12 @@ window.BANK = {
     "t": "num",
     "q": "Un romb are diagonalele de 48 cm și 20 cm. Câți centimetri are latura?",
     "a": 26,
-    "e": "Jumătățile: 24 și 10; 576 + 100 = 676, iar √676 = 26."
+    "e": "Jumătățile: 24 și 10; 576 + 100 = 676, iar √676 = 26.",
+    "g": {
+     "52": "Ai folosit diagonalele întregi. În triunghi intră jumătățile lor.",
+     "34": "Ai adunat jumătățile. La Pitagora se adună pătratele lor.",
+     "676": "676 este pătratul laturii. Mai scoate rădăcina pătrată."
+    }
    },
    {
     "id": "m7c-3",
@@ -101866,7 +104196,11 @@ window.BANK = {
      "nu există"
     ],
     "a": 1,
-    "e": "36 + 49 = 85 > 64 = 8²: toate unghiurile sunt ascuțite."
+    "e": "36 + 49 = 85 > 64 = 8²: toate unghiurile sunt ascuțite.",
+    "g": {
+     "2": "Compară: 36 + 49 = 85 e mai mare decât 64, deci unghiul cel mai mare e sub 90°.",
+     "0": "Verifică: 36 + 49 = 85, iar 8² = 64. Nu sunt egale."
+    }
    },
    {
     "id": "m7c-5",
@@ -101875,7 +104209,14 @@ window.BANK = {
     "t": "num",
     "q": "O scară de 13 m e sprijinită de un perete, cu piciorul la 5 m de perete. La ce înălțime (în metri) ajunge vârful ei?",
     "a": 12,
-    "e": "169 − 25 = 144, iar √144 = 12 m."
+    "e": "169 − 25 = 144, iar √144 = 12 m.",
+    "g": {
+     "8": "Ai scăzut lungimile. La Pitagora se scad pătratele lor.",
+     "144": "144 este pătratul înălțimii. Mai scoate rădăcina pătrată.",
+     "13.928388": "Ai adunat pătratele. Scara e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "13.9": "Ai adunat pătratele. Scara e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "13.93": "Ai adunat pătratele. Scara e ipotenuza, deci scazi pătratul catetei din al ei."
+    }
    },
    {
     "id": "m7c-6",
@@ -101884,7 +104225,14 @@ window.BANK = {
     "t": "num",
     "q": "Un dreptunghi are perimetrul de 28 cm și o latură de 8 cm. Câți centimetri are diagonala?",
     "a": 10,
-    "e": "Cealaltă latură: 14 − 8 = 6 cm; 64 + 36 = 100, deci diagonala are 10 cm."
+    "e": "Cealaltă latură: 14 − 8 = 6 cm; 64 + 36 = 100, deci diagonala are 10 cm.",
+    "g": {
+     "21.540659": "Ai luat 20 cm pentru cealaltă latură. Perimetrul are două lungimi și două lățimi.",
+     "21.5": "Ai luat 20 cm pentru cealaltă latură. Perimetrul are două lungimi și două lățimi.",
+     "21.54": "Ai luat 20 cm pentru cealaltă latură. Perimetrul are două lungimi și două lățimi.",
+     "14": "14 cm este suma celor două laturi. Diagonala se află cu Pitagora.",
+     "6": "Aceasta e cealaltă latură. Mai urmează Pitagora pentru diagonală."
+    }
    },
    {
     "id": "m7c-7",
@@ -101893,7 +104241,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă pentru laturile unui triunghi (c fiind cea mai mare) avem a² + b² < c², atunci triunghiul este ascuțitunghic.",
     "a": false,
-    "e": "Corect: este obtuzunghic. Ascuțitunghic înseamnă a² + b² > c²."
+    "e": "Corect: este obtuzunghic. Ascuțitunghic înseamnă a² + b² > c².",
+    "g": "Dacă c² e prea mare, latura c e prea lungă, deci „deschide” unghiul peste 90°."
    },
    {
     "id": "m7c-8",
@@ -101936,7 +104285,8 @@ window.BANK = {
     "t": "tf",
     "q": "Rombul care nu este pătrat este un poligon regulat.",
     "a": false,
-    "e": "Are laturile egale, dar unghiurile nu sunt toate egale."
+    "e": "Are laturile egale, dar unghiurile nu sunt toate egale.",
+    "g": "Regulat cere două lucruri: laturi egale și unghiuri egale. Rombul turtit le are doar pe primele."
    },
    {
     "id": "m5d-m2",
@@ -101951,7 +104301,10 @@ window.BANK = {
      "un hexagon cu toate laturile egale"
     ],
     "a": 1,
-    "e": "Un patrulater înscris cu unghiurile egale poate fi un dreptunghi oarecare, care nu e regulat."
+    "e": "Un patrulater înscris cu unghiurile egale poate fi un dreptunghi oarecare, care nu e regulat.",
+    "g": {
+     "2": "Un triunghi cu laturile egale are și unghiurile egale, deci e regulat. Caută figura cu laturi care pot diferi."
+    }
    },
    {
     "id": "m5d-m3",
@@ -101960,7 +104313,12 @@ window.BANK = {
     "t": "num",
     "q": "Câte grade are un unghi al unui poligon regulat cu 18 laturi?",
     "a": 160,
-    "e": "(18 − 2) · 180° : 18 = 16 · 10° = 160°."
+    "e": "(18 − 2) · 180° : 18 = 16 · 10° = 160°.",
+    "g": {
+     "170": "Ai folosit 10° ca unghi exterior. El este 360° : 18.",
+     "20": "20° este unghiul exterior. Cel interior îl completează până la 180°.",
+     "180": "Ai uitat să scazi 2 din numărul laturilor: (n − 2) · 180° : n."
+    }
    },
    {
     "id": "m5d-m4",
@@ -101969,7 +104327,12 @@ window.BANK = {
     "t": "num",
     "q": "Un unghi al unui poligon regulat are 144°. Câte laturi are poligonul?",
     "a": 10,
-    "e": "Unghiul exterior: 36°; n = 360 : 36 = 10."
+    "e": "Unghiul exterior: 36°; n = 360 : 36 = 10.",
+    "g": {
+     "2.5": "Ai împărțit 360° la unghiul interior. Se împarte la cel exterior, care îl completează până la 180°.",
+     "36": "36° este unghiul exterior. Mai împarte 360° la el.",
+     "5": "Ai împărțit 180° la 36°. Unghiurile exterioare fac împreună 360°."
+    }
    },
    {
     "id": "m5d-m5",
@@ -101978,7 +104341,11 @@ window.BANK = {
     "t": "num",
     "q": "Câte grade are arcul dintre două vârfuri consecutive ale unui poligon regulat cu 12 laturi?",
     "a": 30,
-    "e": "360° : 12 = 30°."
+    "e": "360° : 12 = 30°.",
+    "g": {
+     "150": "150° este unghiul poligonului. Arcul dintre două vârfuri este 360° : n.",
+     "15": "Ai împărțit 180° la 12. Cercul întreg are 360°."
+    }
    },
    {
     "id": "m5d-m6",
@@ -101993,7 +104360,10 @@ window.BANK = {
      "latura pătratului înscris"
     ],
     "a": 1,
-    "e": "Latura hexagonului regulat este egală cu raza."
+    "e": "Latura hexagonului regulat este egală cu raza.",
+    "g": {
+     "0": "Cu diametrul, compasul ar ajunge în partea opusă a cercului. Latura hexagonului e mai scurtă."
+    }
    },
    {
     "id": "m5d-m7",
@@ -102002,7 +104372,12 @@ window.BANK = {
     "t": "num",
     "q": "Un hexagon regulat este înscris într-un cerc de rază 6 cm. Câți centimetri are perimetrul?",
     "a": 36,
-    "e": "Latura = raza = 6 cm; P = 36 cm."
+    "e": "Latura = raza = 6 cm; P = 36 cm.",
+    "g": {
+     "72": "Ai folosit diametrul ca latură. La hexagonul regulat, latura e egală cu raza.",
+     "24": "Ai luat 4 laturi. Hexagonul are 6.",
+     "18": "Ai luat latura pe jumătate. La hexagonul regulat, latura e egală cu raza."
+    }
    },
    {
     "id": "m5d-1",
@@ -102011,7 +104386,12 @@ window.BANK = {
     "t": "num",
     "q": "Câte grade are un unghi al unui pentagon regulat?",
     "a": 108,
-    "e": "(5 − 2) · 180° : 5 = 108°."
+    "e": "(5 − 2) · 180° : 5 = 108°.",
+    "g": {
+     "72": "72° este unghiul la centru, 360° : 5. Cel al poligonului îl completează până la 180°.",
+     "540": "540° este suma tuturor unghiurilor. Mai împarte la 5.",
+     "180": "Ai uitat să scazi 2 din numărul laturilor: (n − 2) · 180° : n."
+    }
    },
    {
     "id": "m5d-2",
@@ -102020,7 +104400,11 @@ window.BANK = {
     "t": "num",
     "q": "Unghiul exterior al unui poligon regulat are 20°. Câte laturi are poligonul?",
     "a": 18,
-    "e": "360 : 20 = 18."
+    "e": "360 : 20 = 18.",
+    "g": {
+     "9": "Ai împărțit 180° la 20°. Unghiurile exterioare fac împreună 360°.",
+     "2.25": "Ai folosit unghiul interior. Se împarte 360° la cel exterior."
+    }
    },
    {
     "id": "m5d-3",
@@ -102029,7 +104413,12 @@ window.BANK = {
     "t": "num",
     "q": "Un pătrat este înscris într-un cerc de rază 12 cm. Câți cm² are aria pătratului?",
     "a": 288,
-    "e": "Diagonala = diametrul = 24 cm; aria = 24² : 2 = 288 cm²."
+    "e": "Diagonala = diametrul = 24 cm; aria = 24² : 2 = 288 cm².",
+    "g": {
+     "144": "Ai socotit raza ca latură. Raza e doar jumătate din diagonala pătratului.",
+     "576": "Ai socotit diametrul ca latură. El e diagonala, deci mai împarte la 2.",
+     "48": "Ai calculat ca la perimetru. Se cere aria, iar 12 cm este raza, nu latura."
+    }
    },
    {
     "id": "m5d-4",
@@ -102038,7 +104427,12 @@ window.BANK = {
     "t": "num",
     "q": "Triunghiul echilateral ABC este înscris într-un cerc. Câte grade are arcul ABC (care trece prin B)?",
     "a": 240,
-    "e": "Fiecare arc are 120°; arcul ABC = ◠AB + ◠BC = 240°."
+    "e": "Fiecare arc are 120°; arcul ABC = ◠AB + ◠BC = 240°.",
+    "g": {
+     "120": "120° are un singur arc. De la A la C, trecând prin B, sunt două.",
+     "60": "60° este unghiul triunghiului. Arcul lui e dublu, iar de la A la C prin B sunt două arce.",
+     "180": "Ai luat jumătate din cerc. Vârfurile împart cercul în trei arce egale, iar aici sunt două."
+    }
    },
    {
     "id": "m5d-5",
@@ -102047,7 +104441,11 @@ window.BANK = {
     "t": "num",
     "q": "ABCDEF este hexagon regulat. Câte grade are ∢ACF?",
     "a": 30,
-    "e": "∢ACF este înscris și vede arcul AF de 60°: 30°."
+    "e": "∢ACF este înscris și vede arcul AF de 60°: 30°.",
+    "g": {
+     "60": "60° este arcul AF. Unghiul ACF e înscris, deci e jumătate din arc.",
+     "120": "120° este unghiul hexagonului. ACF are vârful în C și vede doar arcul AF."
+    }
    },
    {
     "id": "m5d-6",
@@ -102065,7 +104463,8 @@ window.BANK = {
     "t": "tf",
     "q": "Unghiul unui poligon regulat cu n laturi este 360° : n.",
     "a": false,
-    "e": "360° : n este unghiul la centru; unghiul poligonului este (n − 2) · 180° : n."
+    "e": "360° : n este unghiul la centru; unghiul poligonului este (n − 2) · 180° : n.",
+    "g": "360° : n este unghiul la centru. Verifică la triunghi: ar ieși 120°, dar unghiul are 60°."
    },
    {
     "id": "m5d-8",
@@ -102114,7 +104513,10 @@ window.BANK = {
      "calculul final"
     ],
     "a": 1,
-    "e": "După ce înțelegi datele și cerința, notezi necunoscutele cu litere."
+    "e": "După ce înțelegi datele și cerința, notezi necunoscutele cu litere.",
+    "g": {
+     "0": "Verificarea vine la sfârșit. Întâi trebuie să știi ce cauți."
+    }
    },
    {
     "id": "m2d-m2",
@@ -102123,7 +104525,8 @@ window.BANK = {
     "t": "tf",
     "q": "Verificarea se face doar în ecuația scrisă, nu și în enunțul problemei.",
     "a": false,
-    "e": "Verifici în **enunț**: ecuația poate fi scrisă greșit."
+    "e": "Verifici în **enunț**: ecuația poate fi scrisă greșit.",
+    "g": "Dacă ecuația a fost scrisă greșit, verificarea în ea nu arată greșeala."
    },
    {
     "id": "m2d-m3",
@@ -102132,7 +104535,12 @@ window.BANK = {
     "t": "num",
     "q": "Cât este 25% din 480?",
     "a": 120,
-    "e": "480 : 4 = 120."
+    "e": "480 : 4 = 120.",
+    "g": {
+     "12000": "Ai uitat să împarți la 100. 25% înseamnă 25 din 100, adică un sfert.",
+     "19.2": "Ai împărțit la 25. 25% înseamnă un sfert, deci împarți la 4.",
+     "360": "360 este ce rămâne după ce scazi 25%. Întrebarea cere chiar cei 25%."
+    }
    },
    {
     "id": "m2d-m4",
@@ -102141,7 +104549,12 @@ window.BANK = {
     "t": "num",
     "q": "Un obiect scumpit cu 10% costă 77 de lei. Cât costa înainte?",
     "a": 70,
-    "e": "1,1 · x = 77, deci x = 70."
+    "e": "1,1 · x = 77, deci x = 70.",
+    "g": {
+     "69.3": "Ai scăzut 10% din prețul nou. Cei 10% s-au calculat din prețul vechi, x.",
+     "67": "Ai scăzut 10 lei. Creșterea a fost de 10%, nu de 10 lei.",
+     "84.7": "Ai mai scumpit o dată. Se cere prețul de dinainte, deci mai mic decât 77."
+    }
    },
    {
     "id": "m2d-m5",
@@ -102150,7 +104563,11 @@ window.BANK = {
     "t": "num",
     "q": "b + t = 12 și 2b + 3t = 30 (b biciclete, t triciclete). Cât este t?",
     "a": 6,
-    "e": "Din a doua scazi dublul primei: t = 30 − 24 = 6."
+    "e": "Din a doua scazi dublul primei: t = 30 − 24 = 6.",
+    "g": {
+     "10": "Ai împărțit 30 la 3. Unele au doar două roți.",
+     "18": "Ai scăzut 12 din 30. Ca să dispară b, scade dublul primei ecuații."
+    }
    },
    {
     "id": "m2d-m6",
@@ -102165,7 +104582,10 @@ window.BANK = {
      "40%"
     ],
     "a": 1,
-    "e": "(0,2 · 10 + 0,4 · 10) : 20 = 6 : 20 = 30%."
+    "e": "(0,2 · 10 + 0,4 · 10) : 20 = 6 : 20 = 30%.",
+    "g": {
+     "0": "Ai adunat concentrațiile. Amestecul nu poate fi mai concentrat decât soluția cea mai tare."
+    }
    },
    {
     "id": "m2d-m7",
@@ -102174,7 +104594,12 @@ window.BANK = {
     "t": "num",
     "q": "În clasă sunt 24 de elevi, fetele cu 4 mai multe decât băieții. Câți băieți sunt?",
     "a": 10,
-    "e": "x + (x + 4) = 24 ⇒ x = 10."
+    "e": "x + (x + 4) = 24 ⇒ x = 10.",
+    "g": {
+     "14": "14 este numărul fetelor. Întrebarea cere băieții.",
+     "20": "Ai scăzut 4, dar mai rămâne de împărțit la 2: x și încă un x.",
+     "8": "Ai scăzut 4 din jumătate. Diferența de 4 se scade din total, apoi împarți."
+    }
    },
    {
     "id": "m2d-m8",
@@ -102183,7 +104608,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă f + b = 25 și f − b = 3, este posibil ca f = 15.",
     "a": false,
-    "e": "f = 15 dă b = 12 din a doua, dar atunci f + b = 27 ≠ 25."
+    "e": "f = 15 dă b = 12 din a doua, dar atunci f + b = 27 ≠ 25.",
+    "g": "Verifică ambele condiții: dacă f = 15 și suma e 25, atunci b = 10, iar diferența nu e 3."
    },
    {
     "id": "m2d-m9",
@@ -102192,7 +104618,12 @@ window.BANK = {
     "t": "num",
     "q": "Tatăl are 40 de ani, fiul 10. Peste câți ani vârsta tatălui va fi dublul vârstei fiului?",
     "a": 20,
-    "e": "40 + x = 2(10 + x) ⇒ 20 = x."
+    "e": "40 + x = 2(10 + x) ⇒ 20 = x.",
+    "g": {
+     "30": "30 este diferența de vârstă. Ea rămâne aceeași: când va fi fiul de 30 de ani?",
+     "10": "Peste atâția ani, tatăl ar avea 50, iar fiul 2 · 10. Mai încearcă: crește și vârsta fiului.",
+     "-20": "Verifică semnul: întrebarea e despre viitor."
+    }
    },
    {
     "id": "m2d-1",
@@ -102216,7 +104647,12 @@ window.BANK = {
     "t": "num",
     "q": "Un număr mărit cu 20% dă 54. Care este numărul?",
     "a": 45,
-    "e": "1,2x = 54 ⇒ x = 45."
+    "e": "1,2x = 54 ⇒ x = 45.",
+    "g": {
+     "43.2": "Ai scăzut 20% din rezultat. Cei 20% s-au calculat din numărul inițial, x.",
+     "34": "Ai scăzut 20. Creșterea a fost de 20%, nu de 20.",
+     "64.8": "Ai mai mărit o dată. Se cere numărul de dinainte, deci mai mic decât 54."
+    }
    },
    {
     "id": "m2d-3",
@@ -102225,7 +104661,12 @@ window.BANK = {
     "t": "num",
     "q": "Suma a două numere este 30, iar diferența lor este 6. Care este numărul mai mare?",
     "a": 18,
-    "e": "x + y = 30, x − y = 6 ⇒ 2x = 36 ⇒ x = 18."
+    "e": "x + y = 30, x − y = 6 ⇒ 2x = 36 ⇒ x = 18.",
+    "g": {
+     "12": "12 este numărul mai mic. Întrebarea îl cere pe cel mai mare.",
+     "36": "36 este dublul numărului mai mare. Mai împarte la 2.",
+     "21": "Ai adunat toată diferența la jumătate din sumă. Se adaugă doar jumătate din ea."
+    }
    },
    {
     "id": "m2d-4",
@@ -102234,7 +104675,12 @@ window.BANK = {
     "t": "num",
     "q": "2 pâini și 3 covrigi costă 11 lei; 1 pâine și 1 covrig costă 4 lei. Cât costă un covrig?",
     "a": 3,
-    "e": "2x + 3y = 11 și x + y = 4: 2x + 2y = 8, deci y = 3."
+    "e": "2x + 3y = 11 și x + y = 4: 2x + 2y = 8, deci y = 3.",
+    "g": {
+     "1": "Atât costă o pâine. Întrebarea cere prețul covrigului.",
+     "7": "Ai scăzut 4 o singură dată. Ca să dispară pâinile, scade de două ori „1 pâine și 1 covrig”.",
+     "2": "Ai împărțit 4 lei în două părți egale. Pâinea și covrigul nu costă la fel."
+    }
    },
    {
     "id": "m2d-5",
@@ -102243,7 +104689,12 @@ window.BANK = {
     "t": "num",
     "q": "Câți litri de soluție de 10% trebuie amestecați cu 10 l de soluție de 30% ca să obții soluție de 20%?",
     "a": 10,
-    "e": "0,1x + 0,3 · 10 = 0,2(x + 10) ⇒ 0,1x + 3 = 0,2x + 2 ⇒ x = 10."
+    "e": "0,1x + 0,3 · 10 = 0,2(x + 10) ⇒ 0,1x + 3 = 0,2x + 2 ⇒ x = 10.",
+    "g": {
+     "20": "20% este concentrația dorită, nu litrii. Compară cât lipsește și cât e în plus la fiecare soluție.",
+     "30": "Ai folosit concentrația ca litri. Scrie cantitatea de substanță înainte și după amestec.",
+     "5": "Concentrația dorită e chiar la mijloc între celelalte două. Ce spune asta despre cele două cantități?"
+    }
    },
    {
     "id": "m2d-6",
@@ -102252,7 +104703,8 @@ window.BANK = {
     "t": "tf",
     "q": "Soluția unei probleme poate fi un număr negativ de elevi.",
     "a": false,
-    "e": "Verifici rezultatul în context: un număr de persoane e natural."
+    "e": "Verifici rezultatul în context: un număr de persoane e natural.",
+    "g": "Calculul poate da orice, dar în clasă nu pot fi −3 elevi. De aceea verifici în enunț."
    },
    {
     "id": "m2d-7",
@@ -102267,7 +104719,11 @@ window.BANK = {
      "x · 3x = 120"
     ],
     "a": 0,
-    "e": "4x = 120, deci tricoul costă 30 lei."
+    "e": "4x = 120, deci tricoul costă 30 lei.",
+    "g": {
+     "1": "3x sunt doar pantalonii. Mai adaugă și tricoul.",
+     "2": "„De 3 ori mai mult” înseamnă înmulțit cu 3, nu adunat cu 3."
+    }
    },
    {
     "id": "m2d-8",
@@ -102276,7 +104732,13 @@ window.BANK = {
     "t": "num",
     "q": "O sumă de bani: din ea cheltui 40%, apoi mai cheltui 30 de lei și rămân 90 de lei. Câți lei au fost la început?",
     "a": 200,
-    "e": "x − 0,4x − 30 = 90 ⇒ 0,6x = 120 ⇒ x = 200."
+    "e": "x − 0,4x − 30 = 90 ⇒ 0,6x = 120 ⇒ x = 200.",
+    "g": {
+     "300": "Ai împărțit la 0,4. 120 de lei sunt cei 60% rămași.",
+     "120": "120 de lei au rămas după prima cheltuială. Ei sunt 60% din suma inițială.",
+     "150": "Ai uitat cei 30 de lei. Adună-i înapoi înainte să împarți la 0,6.",
+     "168": "Ai adăugat 40% din ce a rămas. Cei 40% s-au luat din suma inițială."
+    }
    }
   ],
   "unit": "matematica-7-u2"
@@ -102293,7 +104755,8 @@ window.BANK = {
     "t": "tf",
     "q": "Perechile ordonate (3, 7) și (7, 3) sunt egale.",
     "a": false,
-    "e": "Ordinea contează: (a, b) = (c, d) doar dacă a = c și b = d."
+    "e": "Ordinea contează: (a, b) = (c, d) doar dacă a = c și b = d.",
+    "g": "Au aceleași numere, dar ordinea contează: ca la scaunele numerotate, rândul 3 locul 7 nu e rândul 7 locul 3."
    },
    {
     "id": "m3a-m2",
@@ -102302,7 +104765,10 @@ window.BANK = {
     "t": "num",
     "q": "Dacă (x, 4) = (6, 4), cât este x?",
     "a": 6,
-    "e": "Elementele de pe aceeași poziție sunt egale, deci x = 6."
+    "e": "Elementele de pe aceeași poziție sunt egale, deci x = 6.",
+    "g": {
+     "4": "4 e pe locul al doilea. Compară elementele de pe primul loc."
+    }
    },
    {
     "id": "m3a-m3",
@@ -102317,7 +104783,10 @@ window.BANK = {
      "{(1, 2), (m, m)}"
     ],
     "a": 1,
-    "e": "Primul element din A, al doilea din B: (1, m), (2, m)."
+    "e": "Primul element din A, al doilea din B: (1, m), (2, m).",
+    "g": {
+     "0": "Ai pus elementele din B primele. În A × B, primul element vine din A."
+    }
    },
    {
     "id": "m3a-m4",
@@ -102326,7 +104795,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă A ≠ B, atunci A × B = B × A.",
     "a": false,
-    "e": "Perechile din B × A au primul element din B, deci mulțimile sunt diferite."
+    "e": "Perechile din B × A au primul element din B, deci mulțimile sunt diferite.",
+    "g": "Seamănă, dar în A × B primul element e din A, iar în B × A e din B."
    },
    {
     "id": "m3a-m5",
@@ -102335,7 +104805,10 @@ window.BANK = {
     "t": "num",
     "q": "card A = 4 și card B = 5. Cât este card(A × B)?",
     "a": 20,
-    "e": "4 · 5 = 20."
+    "e": "4 · 5 = 20.",
+    "g": {
+     "9": "Ai adunat. Fiecare element din A face pereche cu toate cele din B, deci înmulțești."
+    }
    },
    {
     "id": "m3a-m6",
@@ -102344,7 +104817,11 @@ window.BANK = {
     "t": "num",
     "q": "Câte elemente are A × A, dacă A are 6 elemente?",
     "a": 36,
-    "e": "6 · 6 = 36."
+    "e": "6 · 6 = 36.",
+    "g": {
+     "12": "Ai adunat. Fiecare dintre cele 6 elemente face pereche cu toate cele 6.",
+     "6": "Fiecare element face mai multe perechi, nu una singură: cu el însuși și cu celelalte."
+    }
    },
    {
     "id": "m3a-m7",
@@ -102359,7 +104836,11 @@ window.BANK = {
      "85 de elemente"
     ],
     "a": 1,
-    "e": "5 · 8 = 40."
+    "e": "5 · 8 = 40.",
+    "g": {
+     "0": "Ai adunat. Fiecare element din A face pereche cu toate cele din B, deci înmulțești.",
+     "2": "Ai lipit cifrele. Numărul de perechi este 5 înmulțit cu 8."
+    }
    },
    {
     "id": "m3a-m8",
@@ -102377,7 +104858,11 @@ window.BANK = {
     "t": "num",
     "q": "Dacă (y, 9) = (–3, 9), cât este y?",
     "a": -3,
-    "e": "y = –3."
+    "e": "y = –3.",
+    "g": {
+     "9": "9 e pe locul al doilea. Compară elementele de pe primul loc.",
+     "3": "Verifică semnul din a doua pereche."
+    }
    },
    {
     "id": "m3a-2",
@@ -102392,7 +104877,10 @@ window.BANK = {
      "{(0, 1)}"
     ],
     "a": 1,
-    "e": "Primul element din B, al doilea din A: (5, 0), (5, 1)."
+    "e": "Primul element din B, al doilea din A: (5, 0), (5, 1).",
+    "g": {
+     "0": "Aceasta este A × B. La B × A, primul element vine din B."
+    }
    },
    {
     "id": "m3a-3",
@@ -102401,7 +104889,11 @@ window.BANK = {
     "t": "num",
     "q": "card A = 3 și card B = 9. Câte elemente are A × B?",
     "a": 27,
-    "e": "3 · 9 = 27."
+    "e": "3 · 9 = 27.",
+    "g": {
+     "12": "Ai adunat. Fiecare element din A face pereche cu toate cele din B, deci înmulțești.",
+     "3": "Atâtea elemente are A. Fiecare face pereche cu toate cele din B."
+    }
    },
    {
     "id": "m3a-4",
@@ -102410,7 +104902,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă A are 3 elemente, atunci A × A are 6 elemente.",
     "a": false,
-    "e": "Are 3 · 3 = 9 elemente."
+    "e": "Are 3 · 3 = 9 elemente.",
+    "g": "Ai adunat 3 cu 3. Fiecare element face pereche cu toate cele 3."
    },
    {
     "id": "m3a-5",
@@ -102419,7 +104912,8 @@ window.BANK = {
     "t": "tf",
     "q": "Perechea (5, 1) aparține lui A × B, unde A = {1, 2} și B = {5, 6}.",
     "a": false,
-    "e": "Primul element, 5, nu este din A; (5, 1) aparține lui B × A."
+    "e": "Primul element, 5, nu este din A; (5, 1) aparține lui B × A.",
+    "g": "Numerele sunt în mulțimi, dar pe dos: primul trebuie să fie din A."
    },
    {
     "id": "m3a-6",
@@ -102454,7 +104948,12 @@ window.BANK = {
     "t": "num",
     "q": "A = {1, 3, 5} și B = {2, 4}. Câte perechi din A × B au primul element egal cu 3?",
     "a": 2,
-    "e": "(3, 2) și (3, 4): cât are B."
+    "e": "(3, 2) și (3, 4): cât are B.",
+    "g": {
+     "6": "Atâtea perechi sunt în total. Numără doar cele care încep cu 3.",
+     "3": "Atâtea elemente are A. 3 face pereche cu fiecare element din B.",
+     "1": "3 face pereche cu fiecare element din B, nu doar cu unul."
+    }
    },
    {
     "id": "m3a-8",
@@ -102469,7 +104968,11 @@ window.BANK = {
      "45"
     ],
     "a": 0,
-    "e": "15 : 3 = 5."
+    "e": "15 : 3 = 5.",
+    "g": {
+     "3": "Ai înmulțit. Din x · 3 = 15, x se află împărțind.",
+     "1": "Ai scăzut. Perechile se numără prin înmulțire, deci te întorci prin împărțire."
+    }
    }
   ],
   "unit": "matematica-7-u3"
@@ -102492,7 +104995,10 @@ window.BANK = {
      "punctul A, mereu"
     ],
     "a": 1,
-    "e": "Așa se definește proiecția ortogonală."
+    "e": "Așa se definește proiecția ortogonală.",
+    "g": {
+     "0": "Mijlocul dreptei nu are legătură cu punctul. Cauți locul unde cade perpendiculara din A."
+    }
    },
    {
     "id": "m7a-m2",
@@ -102510,7 +105016,11 @@ window.BANK = {
     "t": "num",
     "q": "Segmentul AB are 8 cm și este paralel cu dreapta d. Câți centimetri are A′B′?",
     "a": 8,
-    "e": "Un segment paralel cu dreapta are proiecția egală cu el."
+    "e": "Un segment paralel cu dreapta are proiecția egală cu el.",
+    "g": {
+     "4": "Ai înjumătățit. Un segment paralel cu dreapta are umbra de aceeași lungime.",
+     "0": "Zero ar fi dacă segmentul ar fi perpendicular pe dreaptă. Aici e paralel."
+    }
    },
    {
     "id": "m7a-m4",
@@ -102519,7 +105029,11 @@ window.BANK = {
     "t": "num",
     "q": "A′B′ = 10 cm este proiecția segmentului AB, iar M este mijlocul lui AB. Câți centimetri are A′M′?",
     "a": 5,
-    "e": "M′ este mijlocul lui A′B′: 10 : 2 = 5 cm."
+    "e": "M′ este mijlocul lui A′B′: 10 : 2 = 5 cm.",
+    "g": {
+     "10": "10 cm este toată proiecția. M′ e la mijlocul ei.",
+     "20": "Ai dublat. M′ e la mijlocul proiecției."
+    }
    },
    {
     "id": "m7a-m5",
@@ -102528,7 +105042,12 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, BD = 3 cm și CD = 12 cm. Câți centimetri are AD?",
     "a": 6,
-    "e": "AD² = 3 · 12 = 36, deci AD = 6 cm."
+    "e": "AD² = 3 · 12 = 36, deci AD = 6 cm.",
+    "g": {
+     "36": "36 este AD². Mai scoate rădăcina pătrată.",
+     "7.5": "Ai făcut media aritmetică. Înălțimea este media geometrică: înmulțești, apoi radical.",
+     "15": "15 cm este ipotenuza BC. Înălțimea se află din produsul proiecțiilor."
+    }
    },
    {
     "id": "m7a-m6",
@@ -102543,7 +105062,11 @@ window.BANK = {
      "AD = BD · CD"
     ],
     "a": 1,
-    "e": "Pătratul înălțimii este egal cu produsul proiecțiilor."
+    "e": "Pătratul înălțimii este egal cu produsul proiecțiilor.",
+    "g": {
+     "2": "Ai adunat proiecțiile. În teorema înălțimii ele se înmulțesc.",
+     "3": "Produsul proiecțiilor dă pătratul înălțimii, nu înălțimea."
+    }
    },
    {
     "id": "m7a-m7",
@@ -102552,7 +105075,12 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi dreptunghic are catetele de 15 cm și 20 cm și ipotenuza de 25 cm. Câți centimetri are înălțimea pe ipotenuză?",
     "a": 12,
-    "e": "AD = 15 · 20 : 25 = 12 cm."
+    "e": "AD = 15 · 20 : 25 = 12 cm.",
+    "g": {
+     "150": "Ai calculat aria. Înălțimea pe ipotenuză este produsul catetelor împărțit la ipotenuză.",
+     "17.5": "Ai făcut media catetelor. Înălțimea este produsul catetelor împărțit la ipotenuză.",
+     "6": "Ai împărțit și la 2. Aria are jumătate în ambele formule, deci se simplifică."
+    }
    },
    {
     "id": "m7a-m8",
@@ -102561,7 +105089,12 @@ window.BANK = {
     "t": "num",
     "q": "Proiecțiile catetelor pe ipotenuză au 2 cm și 18 cm. Câți centimetri are înălțimea pe ipotenuză?",
     "a": 6,
-    "e": "AD² = 2 · 18 = 36, deci AD = 6 cm."
+    "e": "AD² = 2 · 18 = 36, deci AD = 6 cm.",
+    "g": {
+     "36": "36 este AD². Mai scoate rădăcina pătrată.",
+     "10": "Ai făcut media aritmetică. Înălțimea este media geometrică: înmulțești, apoi radical.",
+     "20": "20 cm este ipotenuza. Înălțimea se află din produsul proiecțiilor."
+    }
    },
    {
     "id": "m7a-1",
@@ -102570,7 +105103,12 @@ window.BANK = {
     "t": "num",
     "q": "Într-un triunghi dreptunghic, proiecțiile catetelor pe ipotenuză au 8 cm și 18 cm. Câți centimetri are înălțimea corespunzătoare ipotenuzei?",
     "a": 12,
-    "e": "AD² = 8 · 18 = 144, deci AD = 12 cm."
+    "e": "AD² = 8 · 18 = 144, deci AD = 12 cm.",
+    "g": {
+     "144": "144 este pătratul înălțimii. Mai scoate rădăcina pătrată.",
+     "13": "Ai făcut media aritmetică. Înălțimea este media geometrică: înmulțești, apoi radical.",
+     "26": "26 cm este ipotenuza. Înălțimea se află din produsul proiecțiilor."
+    }
    },
    {
     "id": "m7a-2",
@@ -102579,7 +105117,14 @@ window.BANK = {
     "t": "num",
     "q": "Înălțimea pe ipotenuză are 12 cm, iar una dintre proiecții are 9 cm. Câți centimetri are cealaltă proiecție?",
     "a": 16,
-    "e": "144 = 9 · CD ⇒ CD = 16 cm."
+    "e": "144 = 9 · CD ⇒ CD = 16 cm.",
+    "g": {
+     "1.333333": "Ai uitat să ridici înălțimea la pătrat: 12² = 9 · CD.",
+     "1.3": "Ai uitat să ridici înălțimea la pătrat: 12² = 9 · CD.",
+     "1.33": "Ai uitat să ridici înălțimea la pătrat: 12² = 9 · CD.",
+     "3": "Ai scăzut. Pătratul înălțimii este produsul proiecțiilor.",
+     "15": "15 cm este o catetă, din Pitagora. Se cere proiecția: 12² = 9 · CD."
+    }
    },
    {
     "id": "m7a-3",
@@ -102588,7 +105133,8 @@ window.BANK = {
     "t": "tf",
     "q": "Proiecția unui segment pe o dreaptă poate fi mai lungă decât segmentul.",
     "a": false,
-    "e": "Lungimea proiecției este cel mult egală cu lungimea segmentului."
+    "e": "Lungimea proiecției este cel mult egală cu lungimea segmentului.",
+    "g": "Gândește-te la umbra unui băț la amiază: e cel mult cât bățul."
    },
    {
     "id": "m7a-4",
@@ -102597,7 +105143,12 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, iar BC = 50 cm. Ariile triunghiurilor ADB și ADC sunt proporționale cu 9 și 16. Câți centimetri are AD?",
     "a": 24,
-    "e": "Triunghiurile au aceeași înălțime AD, deci ariile sunt proporționale cu bazele: BD : DC = 9 : 16, adică BD = 18 și DC = 32. AD² = 18 · 32 = 576, deci AD = 24 cm."
+    "e": "Triunghiurile au aceeași înălțime AD, deci ariile sunt proporționale cu bazele: BD : DC = 9 : 16, adică BD = 18 și DC = 32. AD² = 18 · 32 = 576, deci AD = 24 cm.",
+    "g": {
+     "576": "576 este AD². Mai scoate rădăcina pătrată.",
+     "25": "Ai împărțit BC la 2. Proiecțiile sunt în raportul 9 : 16, iar AD² este produsul lor.",
+     "12": "Ai înmulțit 9 cu 16 direct. Întâi află proiecțiile: 25 de părți fac 50 cm."
+    }
    },
    {
     "id": "m7a-5",
@@ -102612,7 +105163,10 @@ window.BANK = {
      "obtuzunghic"
     ],
     "a": 2,
-    "e": "Aceasta este reciproca teoremei înălțimii."
+    "e": "Aceasta este reciproca teoremei înălțimii.",
+    "g": {
+     "0": "Isoscel ar cere două laturi egale. Relația dată este teorema înălțimii, citită invers."
+    }
    },
    {
     "id": "m7a-6",
@@ -102630,7 +105184,12 @@ window.BANK = {
     "t": "num",
     "q": "În dreptunghiul ABCD se duce CH ⊥ BD, cu DH = 18 cm și BH = 2 cm. Câți centimetri are CH?",
     "a": 6,
-    "e": "CH² = BH · DH = 36, deci CH = 6 cm."
+    "e": "CH² = BH · DH = 36, deci CH = 6 cm.",
+    "g": {
+     "36": "36 este CH². Mai scoate rădăcina pătrată.",
+     "10": "Ai făcut media aritmetică. Înălțimea este media geometrică: înmulțești, apoi radical.",
+     "20": "20 cm este diagonala BD. CH² este produsul celor două bucăți."
+    }
    },
    {
     "id": "m7a-8",
@@ -102673,7 +105232,12 @@ window.BANK = {
     "t": "num",
     "q": "Cât este (√3)⁴?",
     "a": 9,
-    "e": "(√3)² = 3, deci (√3)⁴ = 3² = 9."
+    "e": "(√3)² = 3, deci (√3)⁴ = 3² = 9.",
+    "g": {
+     "12": "Ai înmulțit 3 cu 4. Exponentul 4 înseamnă două perechi (√3)², iar perechile se înmulțesc.",
+     "81": "Ai calculat 3⁴. Baza este √3, iar pătratul ei e 3.",
+     "3": "3 este doar (√3)². Exponentul e 4, deci mai înmulțește o dată."
+    }
    },
    {
     "id": "m1f-m2",
@@ -102688,7 +105252,10 @@ window.BANK = {
      "2√25"
     ],
     "a": 0,
-    "e": "4 · 5 = 20."
+    "e": "4 · 5 = 20.",
+    "g": {
+     "1": "Ai uitat să ridici și pe 2 la pătrat."
+    }
    },
    {
     "id": "m1f-m3",
@@ -102703,7 +105270,11 @@ window.BANK = {
      "1/6"
     ],
     "a": 2,
-    "e": "3⁻² = 1/3² = 1/9."
+    "e": "3⁻² = 1/3² = 1/9.",
+    "g": {
+     "0": "Minusul de la exponent nu face numărul negativ. El înseamnă invers.",
+     "1": "Ai înmulțit 3 cu −2. Exponentul negativ înseamnă inversul puterii 3²."
+    }
    },
    {
     "id": "m1f-m4",
@@ -102721,7 +105292,13 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (√2)³ · (√2)⁵.",
     "a": 16,
-    "e": "(√2)⁸ = 2⁴ = 16."
+    "e": "(√2)⁸ = 2⁴ = 16.",
+    "g": {
+     "256": "Ai calculat 2 la puterea 8. Baza este √2: fiecare două radicaluri dau un 2.",
+     "32768": "Ai înmulțit exponenții. La înmulțirea puterilor cu aceeași bază, exponenții se adună.",
+     "181.02": "Ai înmulțit exponenții. La înmulțirea puterilor cu aceeași bază, exponenții se adună.",
+     "8": "8 este exponentul. Mai calculează (√2)⁸: fiecare două radicaluri dau un 2."
+    }
    },
    {
     "id": "m1f-m6",
@@ -102736,7 +105313,10 @@ window.BANK = {
      "5⁹"
     ],
     "a": 1,
-    "e": "(xᵐ)ⁿ = xᵐⁿ = 5⁶."
+    "e": "La puterea unei puteri, exponenții se înmulțesc: 2 · 3 = 6.",
+    "g": {
+     "0": "Ai adunat exponenții. Așa faci la 5² · 5³; la putere a unei puteri se înmulțesc."
+    }
    },
    {
     "id": "m1f-m7",
@@ -102745,7 +105325,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează 2 + 3 · 2².",
     "a": 14,
-    "e": "Întâi puterea: 3 · 4 = 12, apoi 2 + 12."
+    "e": "Întâi puterea: 3 · 4 = 12, apoi 2 + 12.",
+    "g": {
+     "20": "Ai adunat întâi. Ordinea este: puterea, înmulțirea, apoi adunarea.",
+     "38": "Ai înmulțit înainte de putere. Doar 2 e ridicat la pătrat.",
+     "8": "Ai uitat puterea: 2² este 4."
+    }
    },
    {
     "id": "m1f-m8",
@@ -102760,7 +105345,11 @@ window.BANK = {
      "−9/4"
     ],
     "a": 1,
-    "e": "(2/3)⁻² = (3/2)² = 9/4."
+    "e": "(2/3)⁻² = (3/2)² = 9/4.",
+    "g": {
+     "2": "Minusul de la exponent nu face numărul negativ. El răstoarnă fracția.",
+     "0": "Ai ridicat la pătrat, dar ai uitat minusul: el răstoarnă fracția."
+    }
    },
    {
     "id": "m1f-1",
@@ -102775,7 +105364,11 @@ window.BANK = {
      "−1/4"
     ],
     "a": 0,
-    "e": "1/(√2)⁴ = 1/4."
+    "e": "1/(√2)⁴ = 1/4.",
+    "g": {
+     "1": "Minusul de la exponent nu face numărul negativ. El înseamnă invers.",
+     "2": "Ai uitat minusul exponentului: 4 este (√2)⁴, iar aici se cere inversul lui."
+    }
    },
    {
     "id": "m1f-2",
@@ -102784,7 +105377,8 @@ window.BANK = {
     "t": "tf",
     "q": "2³ · 2⁴ = 2¹².",
     "a": false,
-    "e": "Se adună exponenții: 2⁷."
+    "e": "Se adună exponenții: 2⁷.",
+    "g": "Ai înmulțit exponenții. Scrie-le desfăcut: trei de 2 și încă patru de 2."
    },
    {
     "id": "m1f-3",
@@ -102793,7 +105387,8 @@ window.BANK = {
     "t": "tf",
     "q": "(−2)⁴ = −2⁴.",
     "a": false,
-    "e": "(−2)⁴ = 16, iar −2⁴ = −16."
+    "e": "(−2)⁴ = 16, iar −2⁴ = −16.",
+    "g": "Paranteza contează: (−2)⁴ înmulțește patru numere negative, deci minusurile se anulează."
    },
    {
     "id": "m1f-4",
@@ -102802,7 +105397,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (√5)⁴ : (√5)².",
     "a": 5,
-    "e": "(√5)² = 5."
+    "e": "(√5)² = 5.",
+    "g": {
+     "25": "Ai împărțit doar numerele, nu și puterile. Baza rămâne, iar exponenții se scad.",
+     "2": "2 este exponentul care rămâne. Mai calculează puterea.",
+     "125": "Ai înmulțit. Între puteri e semnul împărțirii."
+    }
    },
    {
     "id": "m1f-5",
@@ -102811,7 +105411,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează 20 − 2 · [3 + (√4)²].",
     "a": 6,
-    "e": "(√4)² = 4; 3 + 4 = 7; 2 · 7 = 14; 20 − 14 = 6."
+    "e": "(√4)² = 4; 3 + 4 = 7; 2 · 7 = 14; 20 − 14 = 6.",
+    "g": {
+     "126": "Ai scăzut întâi 2 din 20. Înmulțirea se face înaintea scăderii.",
+     "-18": "Ai calculat 4² în loc de (√4)². Pătratul unui radical este numărul de sub el.",
+     "10": "Ai folosit √4 = 2, dar mai era pătratul: (√4)²."
+    }
    },
    {
     "id": "m1f-6",
@@ -102846,7 +105451,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (3√2)² − 2⁻¹ · 4.",
     "a": 16,
-    "e": "18 − 2 = 16."
+    "e": "18 − 2 = 16.",
+    "g": {
+     "17.875": "Exponentul −1 e doar al lui 2. Calculează 1/2 și abia apoi înmulțește cu 4.",
+     "26": "Ai socotit 2⁻¹ ca −2. Exponentul negativ înseamnă invers: 1/2.",
+     "4": "Ai uitat să ridici 3 la pătrat: în (3√2)² se ridică și 3, și √2."
+    }
    },
    {
     "id": "m1f-8",
@@ -102855,7 +105465,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un număr real nenul la o putere negativă este întotdeauna negativ.",
     "a": false,
-    "e": "2⁻³ = 1/8 este pozitiv."
+    "e": "2⁻³ = 1/8 este pozitiv.",
+    "g": "Exponentul negativ înseamnă invers, nu semn minus: 2⁻¹ = 1/2."
    }
   ],
   "unit": "matematica-7-u1"
@@ -102872,7 +105483,10 @@ window.BANK = {
     "t": "num",
     "q": "Cât este √144?",
     "a": 12,
-    "e": "12² = 144."
+    "e": "12² = 144.",
+    "g": {
+     "72": "Ai împărțit la 2. Radicalul caută numărul care, înmulțit cu el însuși, dă 144."
+    }
    },
    {
     "id": "m1a-m2",
@@ -102881,7 +105495,8 @@ window.BANK = {
     "t": "tf",
     "q": "50 este pătrat perfect.",
     "a": false,
-    "e": "7² = 49 și 8² = 64: între ele nu mai e niciun pătrat perfect."
+    "e": "7² = 49 și 8² = 64: între ele nu mai e niciun pătrat perfect.",
+    "g": "Se termină în 0, dar un pătrat perfect e un număr natural înmulțit cu el însuși. Încearcă 7 · 7 și 8 · 8."
    },
    {
     "id": "m1a-m3",
@@ -102896,7 +105511,11 @@ window.BANK = {
      "81/49"
     ],
     "a": 0,
-    "e": "(3/7)² = 9/49."
+    "e": "Scoți radicalul de sus și de jos: √9 = 3 și √49 = 7.",
+    "g": {
+     "1": "Ai răsturnat fracția. Radicalul se ia pe rând: sus din 9, jos din 49.",
+     "2": "Ai scos radicalul doar de sus. Și numitorul e sub radical."
+    }
    },
    {
     "id": "m1a-m4",
@@ -102905,7 +105524,8 @@ window.BANK = {
     "t": "tf",
     "q": "√((−5)²) = −5.",
     "a": false,
-    "e": "√(x²) = |x|, deci √((−5)²) = 5."
+    "e": "√(x²) = |x|, deci √((−5)²) = 5.",
+    "g": "Întâi calculezi (−5)², care e pozitiv. Rădăcina pătrată a unui număr nu e niciodată negativă."
    },
    {
     "id": "m1a-m5",
@@ -102920,7 +105540,10 @@ window.BANK = {
      "20 și 21"
     ],
     "a": 1,
-    "e": "36 < 40 < 49."
+    "e": "36 < 40 < 49.",
+    "g": {
+     "3": "Ai împărțit 40 la 2. Caută între ce pătrate perfecte se află 40."
+    }
    },
    {
     "id": "m1a-m6",
@@ -102929,7 +105552,8 @@ window.BANK = {
     "t": "tf",
     "q": "√10 > √11.",
     "a": false,
-    "e": "Dacă x < y, atunci √x < √y: √10 < √11."
+    "e": "Dacă x < y, atunci √x < √y: √10 < √11.",
+    "g": "10 e mai mic decât 11, iar radicalul păstrează ordinea."
    },
    {
     "id": "m1a-m7",
@@ -102938,7 +105562,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este cel mai mare număr natural mai mic decât √90?",
     "a": 9,
-    "e": "81 < 90 < 100, deci 9 < √90 < 10."
+    "e": "81 < 90 < 100, deci 9 < √90 < 10.",
+    "g": {
+     "10": "10² = 100, deci 10 e mai mare decât √90. Mergi un pas mai jos.",
+     "45": "Ai împărțit la 2. Caută pătratul perfect cel mai apropiat, sub 90.",
+     "8": "8² = 64 e sub 90, dar mai încape un număr până la √90."
+    }
    },
    {
     "id": "m1a-m8",
@@ -102947,7 +105576,11 @@ window.BANK = {
     "t": "num",
     "q": "Un teren pătrat are aria de 225 m². Câți metri are latura?",
     "a": 15,
-    "e": "15² = 225."
+    "e": "15² = 225.",
+    "g": {
+     "56.25": "Ai împărțit la 4, ca la perimetru. Aria este latura înmulțită cu ea însăși.",
+     "112.5": "Ai împărțit la 2. Latura este numărul care, înmulțit cu el însuși, dă 225."
+    }
    },
    {
     "id": "m1a-1",
@@ -102956,7 +105589,10 @@ window.BANK = {
     "t": "num",
     "q": "Cât este √1024?",
     "a": 32,
-    "e": "32² = 1024."
+    "e": "32² = 1024.",
+    "g": {
+     "512": "Ai împărțit la 2. Caută numărul care, înmulțit cu el însuși, dă 1024. Știi că 30² = 900."
+    }
    },
    {
     "id": "m1a-2",
@@ -102980,7 +105616,11 @@ window.BANK = {
      "1,22"
     ],
     "a": 0,
-    "e": "1,2² = 1,44."
+    "e": "1,2² = 1,44.",
+    "g": {
+     "1": "Verifică: 0,12 · 0,12 dă 0,0144, mult prea mic.",
+     "2": "12 · 12 = 144. Aici e 1,44, de o sută de ori mai mic."
+    }
    },
    {
     "id": "m1a-4",
@@ -102995,7 +105635,11 @@ window.BANK = {
      "√9 = 4,5"
     ],
     "a": 2,
-    "e": "Rădăcina pătrată este pozitivă."
+    "e": "Rădăcina pătrată este pozitivă.",
+    "g": {
+     "1": "Ecuația x² = 9 are două soluții, dar semnul √ înseamnă doar numărul pozitiv.",
+     "3": "Ai împărțit la 2. Radicalul caută numărul care, înmulțit cu el însuși, dă 9."
+    }
    },
    {
     "id": "m1a-5",
@@ -103010,7 +105654,10 @@ window.BANK = {
      "37 și 38"
     ],
     "a": 1,
-    "e": "64 < 75 < 81."
+    "e": "64 < 75 < 81.",
+    "g": {
+     "3": "Ai împărțit 75 la 2. Caută între ce pătrate perfecte se află 75."
+    }
    },
    {
     "id": "m1a-6",
@@ -103045,7 +105692,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează √0,25 + √0,36.",
     "a": 1.1,
-    "e": "0,5 + 0,6 = 1,1."
+    "e": "0,5 + 0,6 = 1,1.",
+    "g": {
+     "0.61": "Ai adunat sub radical. Suma radicalilor nu e radicalul sumei: calculează fiecare radical separat.",
+     "0.78": "Ai adunat sub radical. Suma radicalilor nu e radicalul sumei: calculează fiecare radical separat.",
+     "0.11": "Virgula s-a mutat prea mult: 0,5 · 0,5 = 0,25. Verifică la fel și al doilea radical."
+    }
    },
    {
     "id": "m1a-8",
@@ -103054,7 +105706,8 @@ window.BANK = {
     "t": "tf",
     "q": "√(a + b) = √a + √b, pentru orice a, b ≥ 0.",
     "a": false,
-    "e": "√(9 + 16) = 5, dar √9 + √16 = 7."
+    "e": "√(9 + 16) = 5, dar √9 + √16 = 7.",
+    "g": "La înmulțire ar merge, la adunare nu. Încearcă cu a = 9 și b = 16."
    }
   ],
   "unit": "matematica-7-u1"
@@ -103077,7 +105730,10 @@ window.BANK = {
      "3√2"
     ],
     "a": 0,
-    "e": "6√3/3 = 2√3."
+    "e": "6√3/3 = 2√3.",
+    "g": {
+     "2": "Ai uitat să împarți la 3 după ce ai amplificat cu √3."
+    }
    },
    {
     "id": "m1g-m2",
@@ -103101,7 +105757,10 @@ window.BANK = {
      "5 − 2"
     ],
     "a": 0,
-    "e": "Schimbi semnul dintre termeni."
+    "e": "Schimbi semnul dintre termeni.",
+    "g": {
+     "1": "Se schimbă doar semnul dintre termeni, nu al primului termen."
+    }
    },
    {
     "id": "m1g-m4",
@@ -103110,7 +105769,11 @@ window.BANK = {
     "t": "num",
     "q": "Calculează (√6 + 2)(√6 − 2).",
     "a": 2,
-    "e": "6 − 4 = 2."
+    "e": "6 − 4 = 2.",
+    "g": {
+     "4": "Ai scăzut numărul, nu pătratul lui. În (a + b)(a − b) se scade b · b.",
+     "10": "Ai adunat pătratele. În (a + b)(a − b), al doilea se scade."
+    }
    },
    {
     "id": "m1g-m5",
@@ -103119,7 +105782,8 @@ window.BANK = {
     "t": "tf",
     "q": "Amplificarea unei fracții cu √3 schimbă valoarea fracției.",
     "a": false,
-    "e": "Numărătorul și numitorul se înmulțesc cu același număr, deci valoarea e aceeași."
+    "e": "Numărătorul și numitorul se înmulțesc cu același număr, deci valoarea e aceeași.",
+    "g": "Amplificarea schimbă forma, nu valoarea: ca 1/2 și 2/4."
    },
    {
     "id": "m1g-m6",
@@ -103134,7 +105798,11 @@ window.BANK = {
      "1/2"
     ],
     "a": 0,
-    "e": "(√3 − 1)/(3 − 1)."
+    "e": "(√3 − 1)/(3 − 1).",
+    "g": {
+     "1": "Ai amplificat cu aceeași paranteză. Ca să dispară radicalul, ai nevoie de conjugata ei.",
+     "2": "Ai uitat numitorul: (√3)² − 1² nu este 1."
+    }
    },
    {
     "id": "m1g-1",
@@ -103149,7 +105817,10 @@ window.BANK = {
      "6√2"
     ],
     "a": 0,
-    "e": "12√6/6 = 2√6."
+    "e": "12√6/6 = 2√6.",
+    "g": {
+     "1": "Ai uitat să împarți la 6 după ce ai amplificat cu √6."
+    }
    },
    {
     "id": "m1g-2",
@@ -103164,7 +105835,10 @@ window.BANK = {
      "1/3"
     ],
     "a": 0,
-    "e": "(√5 + 2)/(5 − 4) = √5 + 2."
+    "e": "(√5 + 2)/(5 − 4) = √5 + 2.",
+    "g": {
+     "1": "Ai amplificat cu aceeași paranteză. Ca să dispară radicalul, ai nevoie de conjugata ei."
+    }
    },
    {
     "id": "m1g-3",
@@ -103173,7 +105847,13 @@ window.BANK = {
     "t": "num",
     "q": "Calculează 1/(√3 − 1) − 1/(√3 + 1).",
     "a": 1,
-    "e": "(√3 + 1)/2 − (√3 − 1)/2 = 2/2 = 1."
+    "e": "(√3 + 1)/2 − (√3 − 1)/2 = 2/2 = 1.",
+    "g": {
+     "0": "Fracțiile nu sunt egale. Raționalizează-le pe fiecare: numitorul comun iese 3 minus pătratul lui unu.",
+     "1.73": "Ai adunat fracțiile. Între ele e minus: √3 se reduce, iar unitățile rămân.",
+     "1.732": "Ai adunat fracțiile. Între ele e minus: √3 se reduce, iar unitățile rămân.",
+     "2": "2 iese la numărător, după ce √3 se reduce. Mai împarte la numitorul comun."
+    }
    },
    {
     "id": "m1g-4",
@@ -103182,7 +105862,11 @@ window.BANK = {
     "t": "num",
     "q": "Calculează 15/√5 : √5.",
     "a": 3,
-    "e": "15/√5 = 3√5, iar 3√5 : √5 = 3."
+    "e": "15/√5 = 3√5, iar 3√5 : √5 = 3.",
+    "g": {
+     "15": "Ai împărțit și ai înmulțit la loc cu √5. Sunt două împărțiri la √5, una după alta.",
+     "0.6": "Ai împărțit la 25. Două împărțiri la √5 înseamnă o împărțire la √5 · √5."
+    }
    },
    {
     "id": "m1g-5",
@@ -103235,7 +105919,13 @@ window.BANK = {
     "t": "num",
     "q": "Calculează 4/(√7 − √3) − (√7 + √3).",
     "a": 0,
-    "e": "4(√7 + √3)/(7 − 3) = √7 + √3, deci diferența este 0."
+    "e": "4(√7 + √3)/(7 − 3) = √7 + √3, deci diferența este 0.",
+    "g": {
+     "8.755606": "Ai adunat paranteza. În fața ei e minus.",
+     "8.82": "Ai adunat paranteza. În fața ei e minus.",
+     "8.8": "Ai adunat paranteza. În fața ei e minus.",
+     "4": "4 este numitorul raționalizat. Simplifică-l cu 4 de sus și apoi scade."
+    }
    }
   ],
   "unit": "matematica-7-u1"
@@ -103252,7 +105942,12 @@ window.BANK = {
     "t": "num",
     "q": "Cât este √4 · √25?",
     "a": 10,
-    "e": "2 · 5 = 10 = √100."
+    "e": "2 · 5 = 10 = √100.",
+    "g": {
+     "100": "100 este produsul de sub radical. Mai scoate rădăcina pătrată.",
+     "7": "Ai adunat radicalii. Între ei e semnul înmulțirii.",
+     "29": "Ai adunat numerele de sub radical. Aici ele se înmulțesc."
+    }
    },
    {
     "id": "m1c-m2",
@@ -103261,7 +105956,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează √2 · √18.",
     "a": 6,
-    "e": "√36 = 6."
+    "e": "√36 = 6.",
+    "g": {
+     "36": "36 este produsul de sub radical. Mai scoate rădăcina pătrată.",
+     "20": "Ai adunat numerele de sub radical. Aici ele se înmulțesc.",
+     "4.47": "Ai adunat numerele de sub radical. Aici ele se înmulțesc."
+    }
    },
    {
     "id": "m1c-m3",
@@ -103270,7 +105970,12 @@ window.BANK = {
     "t": "num",
     "q": "Cât este √98 : √2?",
     "a": 7,
-    "e": "√(98 : 2) = √49 = 7."
+    "e": "√(98 : 2) = √49 = 7.",
+    "g": {
+     "49": "49 este câtul de sub radical. Mai scoate rădăcina pătrată.",
+     "96": "Ai scăzut. Între radicali e semnul împărțirii: împarte numerele de sub radical.",
+     "9.8": "Ai scăzut. Între radicali e semnul împărțirii: împarte numerele de sub radical."
+    }
    },
    {
     "id": "m1c-m4",
@@ -103279,7 +105984,8 @@ window.BANK = {
     "t": "tf",
     "q": "√(25 + 144) = √25 + √144.",
     "a": false,
-    "e": "√169 = 13, dar √25 + √144 = 17."
+    "e": "√169 = 13, dar √25 + √144 = 17.",
+    "g": "La înmulțire ar merge, la adunare nu. Calculează întâi 25 + 144."
    },
    {
     "id": "m1c-m5",
@@ -103294,7 +106000,11 @@ window.BANK = {
      "10√5"
     ],
     "a": 0,
-    "e": "50 = 25 · 2."
+    "e": "50 = 25 · 2.",
+    "g": {
+     "2": "25 e pătrat perfect: când iese de sub radical, iese ca 5.",
+     "1": "Verifică: 2√5 = √20. Ai schimbat locurile lui 5 și 2."
+    }
    },
    {
     "id": "m1c-m6",
@@ -103309,7 +106019,10 @@ window.BANK = {
      "27√1"
     ],
     "a": 1,
-    "e": "27 = 9 · 3."
+    "e": "27 = 9 · 3.",
+    "g": {
+     "0": "9 e pătrat perfect: când iese de sub radical, iese ca 3."
+    }
    },
    {
     "id": "m1c-m7",
@@ -103324,7 +106037,11 @@ window.BANK = {
      "√64"
     ],
     "a": 1,
-    "e": "4² · 3 = 48."
+    "e": "4² · 3 = 48.",
+    "g": {
+     "0": "Când intră sub radical, 4 se ridică la pătrat: devine 16.",
+     "2": "Ai adunat 16 cu 3. Sub radical, numerele se înmulțesc."
+    }
    },
    {
     "id": "m1c-m8",
@@ -103342,7 +106059,12 @@ window.BANK = {
     "t": "num",
     "q": "Cât este √12 · √3?",
     "a": 6,
-    "e": "√36 = 6."
+    "e": "√36 = 6.",
+    "g": {
+     "36": "36 este produsul de sub radical. Mai scoate rădăcina pătrată.",
+     "15": "Ai adunat numerele de sub radical. Aici ele se înmulțesc.",
+     "3.87": "Ai adunat numerele de sub radical. Aici ele se înmulțesc."
+    }
    },
    {
     "id": "m1c-1",
@@ -103357,7 +106079,11 @@ window.BANK = {
      "100√3"
     ],
     "a": 1,
-    "e": "300 = 100 · 3."
+    "e": "300 = 100 · 3.",
+    "g": {
+     "3": "100 e pătrat perfect: când iese de sub radical, iese ca 10.",
+     "0": "Verifică: 3√10 = √90. Caută cel mai mare pătrat perfect care îl împarte pe 300."
+    }
    },
    {
     "id": "m1c-2",
@@ -103366,7 +106092,11 @@ window.BANK = {
     "t": "num",
     "q": "√((−7)² · 2) = a√2. Cât este a?",
     "a": 7,
-    "e": "√((−7)²) = |−7| = 7."
+    "e": "√((−7)²) = |−7| = 7.",
+    "g": {
+     "-7": "Radicalul unui pătrat e pozitiv: ia modulul numărului din paranteză.",
+     "49": "Ai scos pătratul întreg de sub radical. Din el iese doar rădăcina lui."
+    }
    },
    {
     "id": "m1c-3",
@@ -103401,7 +106131,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează √45 : √5.",
     "a": 3,
-    "e": "√(45 : 5) = √9 = 3."
+    "e": "√(45 : 5) = √9 = 3.",
+    "g": {
+     "9": "9 este câtul de sub radical. Mai scoate rădăcina pătrată.",
+     "40": "Ai scăzut. Între radicali e semnul împărțirii: împarte numerele de sub radical.",
+     "6.32": "Ai scăzut. Între radicali e semnul împărțirii: împarte numerele de sub radical."
+    }
    },
    {
     "id": "m1c-5",
@@ -103410,7 +106145,12 @@ window.BANK = {
     "t": "num",
     "q": "Calculează √20 · √45 : √4.",
     "a": 15,
-    "e": "√900 = 30, iar 30 : 2 = 15."
+    "e": "√900 = 30, iar 30 : 2 = 15.",
+    "g": {
+     "30": "30 este doar √20 · √45. Mai împarte la √4.",
+     "7.5": "Ai împărțit la 4. Împărțitorul este √4, adică 2.",
+     "225": "225 este rezultatul de sub radical. Mai scoate rădăcina pătrată."
+    }
    },
    {
     "id": "m1c-6",
@@ -103428,7 +106168,8 @@ window.BANK = {
     "t": "tf",
     "q": "Radicalul sumei a două numere pozitive este egal cu suma radicalilor.",
     "a": false,
-    "e": "√(a + b) ≠ √a + √b."
+    "e": "De exemplu, √(9 + 16) = √25 = 5, dar √9 + √16 = 3 + 4 = 7.",
+    "g": "Încearcă cu 9 și 16: radicalul sumei este 5, iar suma radicalilor este 7."
    },
    {
     "id": "m1c-8",
@@ -103443,7 +106184,11 @@ window.BANK = {
      "144"
     ],
     "a": 0,
-    "e": "√144 = 12."
+    "e": "√144 = 12.",
+    "g": {
+     "3": "144 este produsul de sub radical. Mai scoate rădăcina pătrată.",
+     "2": "Ai adunat numerele de sub radical. Aici ele se înmulțesc."
+    }
    }
   ],
   "unit": "matematica-7-u1"
@@ -103460,7 +106205,13 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, ∢B = 30° și BC = 12 cm. Câți centimetri are AC?",
     "a": 6,
-    "e": "sin 30° = AC : BC = 1/2, deci AC = 6 cm."
+    "e": "sin 30° = AC : BC = 1/2, deci AC = 6 cm.",
+    "g": {
+     "24": "Ai dublat. AC e o catetă, deci e mai scurtă decât ipotenuza.",
+     "10.4": "Ai folosit cosinusul lui 30°. AC e opusă unghiului B, deci folosești sinusul.",
+     "10.39": "Ai folosit cosinusul lui 30°. AC e opusă unghiului B, deci folosești sinusul.",
+     "360": "Ai înmulțit cu unghiul. În calcul intră sinusul lui: sin 30° = 1/2."
+    }
    },
    {
     "id": "m7e-m2",
@@ -103484,7 +106235,10 @@ window.BANK = {
      "o catetă și ipotenuza"
     ],
     "a": 2,
-    "e": "Două unghiuri dau doar forma triunghiului, nu și mărimea lui."
+    "e": "Două unghiuri dau doar forma triunghiului, nu și mărimea lui.",
+    "g": {
+     "3": "Cu o catetă și ipotenuza afli restul: Pitagora, apoi unghiurile."
+    }
    },
    {
     "id": "m7e-m4",
@@ -103493,7 +106247,12 @@ window.BANK = {
     "t": "num",
     "q": "Un pătrat este înscris într-un cerc cu raza de 5 cm. Câți centimetri are diagonala pătratului?",
     "a": 10,
-    "e": "Diagonala pătratului înscris este diametrul: 2 · 5 = 10 cm."
+    "e": "Diagonala pătratului înscris este diametrul: 2 · 5 = 10 cm.",
+    "g": {
+     "5": "5 cm este raza. Diagonala pătratului trece prin centru, dintr-o parte în alta.",
+     "7.1": "Ai calculat latura pătratului. Diagonala lui este diametrul cercului.",
+     "7.07": "Ai calculat latura pătratului. Diagonala lui este diametrul cercului."
+    }
    },
    {
     "id": "m7e-m5",
@@ -103502,7 +106261,11 @@ window.BANK = {
     "t": "num",
     "q": "Un hexagon regulat este înscris într-un cerc cu raza de 5 cm. Câți centimetri are perimetrul?",
     "a": 30,
-    "e": "Latura = R = 5 cm, deci P = 6 · 5 = 30 cm."
+    "e": "Latura = R = 5 cm, deci P = 6 · 5 = 30 cm.",
+    "g": {
+     "60": "Ai folosit diametrul ca latură. La hexagonul regulat, latura e egală cu raza.",
+     "20": "Ai luat 4 laturi. Hexagonul are 6."
+    }
    },
    {
     "id": "m7e-m6",
@@ -103517,7 +106280,11 @@ window.BANK = {
      "R√3"
     ],
     "a": 1,
-    "e": "Apotema este jumătate din rază: sin 30° = a : R."
+    "e": "Apotema este jumătate din rază: sin 30° = a : R.",
+    "g": {
+     "2": "R√3 : 2 e jumătate din latură. Apotema e distanța de la centru la latură.",
+     "0": "R ajunge până la vârf. Apotema ajunge doar până la latură, deci e mai scurtă."
+    }
    },
    {
     "id": "m7e-m7",
@@ -103526,7 +106293,14 @@ window.BANK = {
     "t": "num",
     "q": "O scară de 13 m e sprijinită de un perete cu piciorul la 5 m de perete. La ce înălțime (în m) ajunge?",
     "a": 12,
-    "e": "169 − 25 = 144, iar √144 = 12 m."
+    "e": "169 − 25 = 144, iar √144 = 12 m.",
+    "g": {
+     "8": "Ai scăzut lungimile. La Pitagora se scad pătratele lor.",
+     "144": "144 este pătratul înălțimii. Mai scoate rădăcina pătrată.",
+     "13.928388": "Ai adunat pătratele. Scara e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "13.9": "Ai adunat pătratele. Scara e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "13.93": "Ai adunat pătratele. Scara e ipotenuza, deci scazi pătratul catetei din al ei."
+    }
    },
    {
     "id": "m7e-m8",
@@ -103544,7 +106318,12 @@ window.BANK = {
     "t": "num",
     "q": "Latura hexagonului regulat este de 8 cm. Câți centimetri are raza cercului circumscris?",
     "a": 8,
-    "e": "La hexagonul regulat l = R."
+    "e": "La hexagonul regulat l = R.",
+    "g": {
+     "16": "16 cm este diametrul. Întrebarea cere raza.",
+     "4": "Ai înjumătățit. La hexagonul regulat, latura și raza sunt egale.",
+     "48": "48 cm este perimetrul. Întrebarea cere raza."
+    }
    },
    {
     "id": "m7e-1",
@@ -103553,7 +106332,12 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, ∢C = 30° și BC = 8 cm. Câți centimetri are AB?",
     "a": 4,
-    "e": "sin C = AB : BC ⇒ 1/2 = AB : 8 ⇒ AB = 4 cm."
+    "e": "sin C = AB : BC ⇒ 1/2 = AB : 8 ⇒ AB = 4 cm.",
+    "g": {
+     "16": "Ai dublat. AB e o catetă, deci e mai scurtă decât ipotenuza.",
+     "6.9": "Ai folosit cosinusul lui 30°. AB e opusă unghiului C, deci folosești sinusul.",
+     "6.93": "Ai folosit cosinusul lui 30°. AB e opusă unghiului C, deci folosești sinusul."
+    }
    },
    {
     "id": "m7e-2",
@@ -103562,7 +106346,14 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, AB = 12 cm și BC = 20 cm. Câți centimetri are AC?",
     "a": 16,
-    "e": "400 − 144 = 256, iar √256 = 16 cm."
+    "e": "400 − 144 = 256, iar √256 = 16 cm.",
+    "g": {
+     "8": "Ai scăzut lungimile. La Pitagora se scad pătratele lor.",
+     "256": "256 este AC². Mai scoate rădăcina pătrată.",
+     "23.323808": "Ai adunat pătratele. BC e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "23.3": "Ai adunat pătratele. BC e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "23.32": "Ai adunat pătratele. BC e ipotenuza, deci scazi pătratul catetei din al ei."
+    }
    },
    {
     "id": "m7e-3",
@@ -103571,7 +106362,12 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, BD = 2 cm și CD = 32 cm. Câți centimetri are AD?",
     "a": 8,
-    "e": "AD² = 2 · 32 = 64, deci AD = 8 cm."
+    "e": "AD² = 2 · 32 = 64, deci AD = 8 cm.",
+    "g": {
+     "64": "64 este AD². Mai scoate rădăcina pătrată.",
+     "17": "Ai făcut media aritmetică. Înălțimea este media geometrică: înmulțești, apoi radical.",
+     "34": "34 cm este ipotenuza. Înălțimea se află din produsul proiecțiilor."
+    }
    },
    {
     "id": "m7e-4",
@@ -103580,7 +106376,11 @@ window.BANK = {
     "t": "num",
     "q": "Un pătrat este înscris într-un cerc cu raza de 12 cm. Câți cm² are aria lui?",
     "a": 288,
-    "e": "A = 2R² = 2 · 144 = 288 cm²."
+    "e": "A = 2R² = 2 · 144 = 288 cm².",
+    "g": {
+     "144": "Ai socotit raza ca latură. Raza e doar jumătate din diagonala pătratului.",
+     "576": "Ai socotit diametrul ca latură. El e diagonala, deci mai împarte la 2."
+    }
    },
    {
     "id": "m7e-5",
@@ -103589,7 +106389,11 @@ window.BANK = {
     "t": "num",
     "q": "Câți centimetri are perimetrul unui hexagon regulat înscris într-un cerc cu raza de 9 cm?",
     "a": 54,
-    "e": "Latura = 9 cm, deci P = 6 · 9 = 54 cm."
+    "e": "Latura = 9 cm, deci P = 6 · 9 = 54 cm.",
+    "g": {
+     "108": "Ai folosit diametrul ca latură. La hexagonul regulat, latura e egală cu raza.",
+     "36": "Ai luat 4 laturi. Hexagonul are 6."
+    }
    },
    {
     "id": "m7e-6",
@@ -103613,7 +106417,10 @@ window.BANK = {
      "6√3 cm²"
     ],
     "a": 0,
-    "e": "A = 3R²√3 : 4 = 3 · 16 · √3 : 4 = 12√3 cm²."
+    "e": "A = 3R²√3 : 4 = 3 · 16 · √3 : 4 = 12√3 cm².",
+    "g": {
+     "1": "Ai uitat împărțirea din formulă: A = 3R²√3 : 4."
+    }
    },
    {
     "id": "m7e-8",
@@ -103665,7 +106472,11 @@ window.BANK = {
     "t": "num",
     "q": "Un romb are latura de 16 cm. Câți centimetri are perimetrul?",
     "a": 64,
-    "e": "P = 4 · 16 = 64 cm."
+    "e": "P = 4 · 16 = 64 cm.",
+    "g": {
+     "32": "Ai luat doar două laturi. Rombul are patru laturi egale.",
+     "256": "Ai înmulțit latura cu ea însăși. Perimetrul este suma laturilor."
+    }
    },
    {
     "id": "m4e-m3",
@@ -103674,7 +106485,11 @@ window.BANK = {
     "t": "num",
     "q": "În rombul ABCD, AC ∩ BD = {O}. Câte grade are ∢AOD?",
     "a": 90,
-    "e": "Diagonalele rombului sunt perpendiculare."
+    "e": "Diagonalele rombului sunt perpendiculare.",
+    "g": {
+     "45": "45° face diagonala cu latura la pătrat. Aici e unghiul dintre diagonale.",
+     "60": "Triunghiul AOD nu e echilateral. Gândește-te cum se taie diagonalele rombului."
+    }
    },
    {
     "id": "m4e-m4",
@@ -103683,7 +106498,12 @@ window.BANK = {
     "t": "num",
     "q": "În rombul ABCD, ∢BAC = 40°. Câte grade are ∢BAD?",
     "a": 80,
-    "e": "AC este bisectoarea unghiului A: ∢BAD = 2 · 40° = 80°."
+    "e": "AC este bisectoarea unghiului A: ∢BAD = 2 · 40° = 80°.",
+    "g": {
+     "40": "40° este doar jumătate. Diagonala rombului e bisectoare.",
+     "20": "Ai împărțit la 2. BAC este deja jumătatea unghiului BAD.",
+     "140": "Ai scăzut din 180°. Diagonala AC împarte unghiul A în două părți egale."
+    }
    },
    {
     "id": "m4e-m5",
@@ -103698,7 +106518,10 @@ window.BANK = {
      "nu are axe"
     ],
     "a": 1,
-    "e": "Rombul are două axe de simetrie: dreptele care conțin diagonalele."
+    "e": "Rombul are două axe de simetrie: dreptele care conțin diagonalele.",
+    "g": {
+     "0": "Mediatoarele laturilor sunt axe la dreptunghi. Rombul îl îndoi altfel."
+    }
    },
    {
     "id": "m4e-m6",
@@ -103707,7 +106530,11 @@ window.BANK = {
     "t": "num",
     "q": "Rombul ABCD are latura de 12 cm și ∢ABC = 120°. Câți centimetri are BD?",
     "a": 12,
-    "e": "∢BAD = 60°, deci △ABD e echilateral: BD = 12 cm."
+    "e": "∢BAD = 60°, deci △ABD e echilateral: BD = 12 cm.",
+    "g": {
+     "24": "Ai dublat latura. Află unghiul A: ce fel de triunghi este ABD?",
+     "6": "Ai înjumătățit latura. Află unghiul A: ce fel de triunghi este ABD?"
+    }
    },
    {
     "id": "m4e-1",
@@ -103716,7 +106543,12 @@ window.BANK = {
     "t": "num",
     "q": "În rombul ABCD, ∢BDC = 50°. Câte grade are ∢ADB?",
     "a": 50,
-    "e": "BD este bisectoarea unghiului D: ∢ADB = ∢BDC = 50°."
+    "e": "BD este bisectoarea unghiului D: ∢ADB = ∢BDC = 50°.",
+    "g": {
+     "40": "Ai scăzut din 90°. Diagonala BD împarte unghiul D în două părți egale.",
+     "100": "100° este tot unghiul D. ADB e doar jumătate din el.",
+     "130": "Ai scăzut din 180°. Diagonala BD împarte unghiul D în două părți egale."
+    }
    },
    {
     "id": "m4e-2",
@@ -103725,7 +106557,11 @@ window.BANK = {
     "t": "num",
     "q": "În rombul ABCD, ∢BDC = 50°. Câte grade are ∢BAC?",
     "a": 40,
-    "e": "În △DOC, ∢DOC = 90°, deci ∢DCO = 40°; ∢BAC = ∢DCA = 40° (alterne interne)."
+    "e": "În △DOC, ∢DOC = 90°, deci ∢DCO = 40°; ∢BAC = ∢DCA = 40° (alterne interne).",
+    "g": {
+     "50": "50° e unghiul de la D. BAC e de lângă cealaltă diagonală, iar diagonalele sunt perpendiculare.",
+     "80": "80° este tot unghiul A. BAC e doar jumătate din el."
+    }
    },
    {
     "id": "m4e-3",
@@ -103743,7 +106579,8 @@ window.BANK = {
     "t": "tf",
     "q": "În orice romb, triunghiul AOD este echilateral.",
     "a": false,
-    "e": "△AOD este dreptunghic în O (diagonale perpendiculare), deci nu poate fi echilateral."
+    "e": "△AOD este dreptunghic în O (diagonale perpendiculare), deci nu poate fi echilateral.",
+    "g": "Diagonalele rombului sunt perpendiculare, deci triunghiul are un unghi de 90°."
    },
    {
     "id": "m4e-5",
@@ -103752,7 +106589,11 @@ window.BANK = {
     "t": "num",
     "q": "În rombul ABCD, distanța de la O (AC ∩ BD) la dreapta AB este 7 cm. Câți centimetri are distanța de la D la dreapta AB?",
     "a": 14,
-    "e": "O este mijlocul lui BD, deci distanța de la D la AB este dublul distanței de la O: 14 cm."
+    "e": "O este mijlocul lui BD, deci distanța de la D la AB este dublul distanței de la O: 14 cm.",
+    "g": {
+     "7": "O e la jumătatea drumului dintre B și D, deci D e mai departe de AB decât O.",
+     "3.5": "Ai împărțit la 2. D e mai departe de AB decât O."
+    }
    },
    {
     "id": "m4e-6",
@@ -103767,7 +106608,11 @@ window.BANK = {
      "pătrat"
     ],
     "a": 1,
-    "e": "Este paralelogram (laturi opuse paralele) cu diagonala AD bisectoare, deci romb."
+    "e": "Este paralelogram (laturi opuse paralele) cu diagonala AD bisectoare, deci romb.",
+    "g": {
+     "0": "Dreptunghi ar cere un unghi drept. Aici diagonala AD este bisectoare.",
+     "3": "Pătrat ar cere și un unghi drept, despre care nu știm nimic."
+    }
    },
    {
     "id": "m4e-7",
@@ -103776,7 +106621,11 @@ window.BANK = {
     "t": "num",
     "q": "Trei romburi identice sunt așezate în jurul unui punct, fără goluri. Câte grade are unghiul fiecărui romb din acel punct?",
     "a": 120,
-    "e": "3 · x = 360°, deci x = 120°."
+    "e": "3 · x = 360°, deci x = 120°.",
+    "g": {
+     "60": "Ai împărțit 180° la 3. În jurul unui punct sunt 360°.",
+     "90": "Ai împărțit 360° la 4. În jurul punctului sunt trei romburi."
+    }
    },
    {
     "id": "m4e-8",
@@ -103819,7 +106668,11 @@ window.BANK = {
     "t": "num",
     "q": "AB = 4 dm și CD = 8 cm. Cât este AB / CD?",
     "a": 5,
-    "e": "AB = 40 cm, deci AB / CD = 40 / 8 = 5."
+    "e": "AB = 40 cm, deci AB / CD = 40 / 8 = 5.",
+    "g": {
+     "0.5": "Ai împărțit 4 la 8. Unitățile diferă: transformă 4 dm în centimetri.",
+     "50": "Ai înmulțit cu 100. Un decimetru are 10 cm."
+    }
    },
    {
     "id": "m6a-m2",
@@ -103828,7 +106681,8 @@ window.BANK = {
     "t": "tf",
     "q": "Raportul a două segmente se schimbă dacă măsori ambele segmente în milimetri în loc de centimetri.",
     "a": false,
-    "e": "Raportul nu depinde de unitate: ambele lungimi se înmulțesc cu același număr, iar raportul rămâne la fel."
+    "e": "Raportul nu depinde de unitate: ambele lungimi se înmulțesc cu același număr, iar raportul rămâne la fel.",
+    "g": "Numerele se fac mai mari, dar amândouă de 10 ori, deci raportul rămâne același."
    },
    {
     "id": "m6a-m3",
@@ -103837,7 +106691,12 @@ window.BANK = {
     "t": "num",
     "q": "P este pe segmentul AB, AB = 40 cm și AP / PB = 3 / 5. Câți centimetri are AP?",
     "a": 15,
-    "e": "AP = 3k, PB = 5k, 8k = 40, k = 5, AP = 15 cm."
+    "e": "AP = 3k, PB = 5k, 8k = 40, k = 5, AP = 15 cm.",
+    "g": {
+     "24": "Ai luat 3/5 din tot segmentul. 3/5 compară AP cu PB; întregul are 3 + 5 părți.",
+     "25": "25 cm este PB. AP are 3 părți din 8.",
+     "5": "Atât are o parte. AP are 3 părți."
+    }
    },
    {
     "id": "m6a-m4",
@@ -103846,7 +106705,11 @@ window.BANK = {
     "t": "num",
     "q": "Segmentele AB și CD sunt proporționale cu A′B′ și C′D′, adică AB / A′B′ = CD / C′D′. Dacă AB = 6, A′B′ = 3 și CD = 10, cât este C′D′?",
     "a": 5,
-    "e": "AB / A′B′ = 2, deci CD / C′D′ = 2 și C′D′ = 10 : 2 = 5."
+    "e": "AB / A′B′ = 2, deci CD / C′D′ = 2 și C′D′ = 10 : 2 = 5.",
+    "g": {
+     "20": "Ai înmulțit cu 2. CD este de 2 ori mai mare decât C′D′.",
+     "7": "Ai scăzut 3, ca la primele două. Segmentele proporționale au același raport, nu aceeași diferență."
+    }
    },
    {
     "id": "m6a-m5",
@@ -103855,7 +106718,11 @@ window.BANK = {
     "t": "num",
     "q": "Patru drepte paralele determină pe o secantă segmente congruente. Pe altă secantă, B₁B₄ = 18 cm. Câți centimetri are B₁B₂?",
     "a": 6,
-    "e": "Cele trei segmente sunt congruente: 18 : 3 = 6 cm."
+    "e": "Cele trei segmente sunt congruente: 18 : 3 = 6 cm.",
+    "g": {
+     "4.5": "Ai împărțit la 4. Patru drepte fac doar trei segmente.",
+     "18": "Atât are tot segmentul B₁B₄. B₁B₂ este doar o parte."
+    }
    },
    {
     "id": "m6a-m6",
@@ -103873,7 +106740,12 @@ window.BANK = {
     "t": "num",
     "q": "A, B, C sunt coliniare, în această ordine, AC = 27 cm și AB / BC = 4 / 5. Câți centimetri are AB?",
     "a": 12,
-    "e": "AB = 4k, BC = 5k, 9k = 27, k = 3, AB = 12 cm."
+    "e": "AB = 4k, BC = 5k, 9k = 27, k = 3, AB = 12 cm.",
+    "g": {
+     "21.6": "Ai luat 4/5 din tot segmentul. 4/5 compară AB cu BC; întregul are 4 + 5 părți.",
+     "15": "15 cm este BC. AB are 4 părți din 9.",
+     "3": "Atât are o parte. AB are 4 părți."
+    }
    },
    {
     "id": "m6a-m8",
@@ -103882,7 +106754,12 @@ window.BANK = {
     "t": "num",
     "q": "Laturile unui triunghi sunt proporționale cu 3, 4 și 5, iar perimetrul este 36 cm. Câți centimetri are latura cea mai scurtă?",
     "a": 9,
-    "e": "3k + 4k + 5k = 12k = 36, k = 3, latura cea mai scurtă 3k = 9 cm."
+    "e": "3k + 4k + 5k = 12k = 36, k = 3, latura cea mai scurtă 3k = 9 cm.",
+    "g": {
+     "12": "Ai împărțit perimetrul la 3. Laturile nu sunt egale: au 3, 4 și 5 părți.",
+     "3": "Atât are o parte. Latura cea mai scurtă are 3 părți.",
+     "15": "Aceasta e latura cea mai lungă. Se cere cea mai scurtă."
+    }
    },
    {
     "id": "m6a-1",
@@ -103891,7 +106768,12 @@ window.BANK = {
     "t": "num",
     "q": "AB = 0,12 dam și CD = 40 cm. Cât este AB / CD?",
     "a": 3,
-    "e": "AB = 120 cm, deci AB / CD = 120 / 40 = 3."
+    "e": "AB = 120 cm, deci AB / CD = 120 / 40 = 3.",
+    "g": {
+     "0.003": "Ai împărțit direct. Unitățile diferă: transformă 0,12 dam în centimetri.",
+     "0.03": "Ai transformat greșit decametrii: 1 dam = 10 m = 1 000 cm.",
+     "0.3": "Ai transformat greșit decametrii: 1 dam = 10 m = 1 000 cm."
+    }
    },
    {
     "id": "m6a-2",
@@ -103900,7 +106782,11 @@ window.BANK = {
     "t": "num",
     "q": "A, B, C sunt coliniare, în această ordine, AC = 24 cm și AB / BC = 1 / 3. Câți centimetri are AB?",
     "a": 6,
-    "e": "AB = k, BC = 3k, 4k = 24, k = 6, AB = 6 cm."
+    "e": "AB = k, BC = 3k, 4k = 24, k = 6, AB = 6 cm.",
+    "g": {
+     "8": "Ai împărțit la 3. Întregul are 1 + 3 părți.",
+     "18": "18 cm este BC. AB are o singură parte."
+    }
    },
    {
     "id": "m6a-3",
@@ -103909,7 +106795,12 @@ window.BANK = {
     "t": "num",
     "q": "Laturile unui triunghi sunt proporționale cu 3, 4 și 6, iar perimetrul este 39 cm. Câți centimetri are cea mai lungă latură?",
     "a": 18,
-    "e": "13k = 39, k = 3, cea mai lungă latură 6k = 18 cm."
+    "e": "13k = 39, k = 3, cea mai lungă latură 6k = 18 cm.",
+    "g": {
+     "13": "Ai împărțit perimetrul la 3. Laturile nu sunt egale: au 3, 4 și 6 părți.",
+     "3": "Atât are o parte. Cea mai lungă latură are 6 părți.",
+     "9": "Aceasta e latura cea mai scurtă. Se cere cea mai lungă."
+    }
    },
    {
     "id": "m6a-4",
@@ -103918,7 +106809,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă AB = 5 cm și CD = 5 cm, atunci AB / CD = 5.",
     "a": false,
-    "e": "AB / CD = 5 / 5 = 1. Segmentele congruente au raportul 1."
+    "e": "AB / CD = 5 / 5 = 1. Segmentele congruente au raportul 1.",
+    "g": "Raportul nu are unitate și nu e lungimea: compară segmentele între ele, 5 / 5."
    },
    {
     "id": "m6a-5",
@@ -103933,7 +106825,12 @@ window.BANK = {
      "8 / 3"
     ],
     "a": 2,
-    "e": "AP = 3k, AB = 8k, deci AP / AB = 3 / 8."
+    "e": "AP = 3k, AB = 8k, deci AP / AB = 3 / 8.",
+    "g": {
+     "0": "3 / 5 compară AP cu PB. Aici se cere AP din tot segmentul.",
+     "1": "5 / 8 este PB din tot segmentul. AP are 3 părți.",
+     "3": "Ai răsturnat raportul. O parte din segment nu poate fi mai mare decât el."
+    }
    },
    {
     "id": "m6a-6",
@@ -103942,7 +106839,12 @@ window.BANK = {
     "t": "num",
     "q": "Șase drepte paralele determină pe o secantă segmente congruente. Pe altă secantă, B₁B₆ = 30 cm. Câți centimetri are B₁B₄?",
     "a": 18,
-    "e": "Cele 5 segmente sunt congruente, câte 30 : 5 = 6 cm; B₁B₄ are 3 segmente: 18 cm."
+    "e": "Cele 5 segmente sunt congruente, câte 30 : 5 = 6 cm; B₁B₄ are 3 segmente: 18 cm.",
+    "g": {
+     "15": "Ai împărțit la 6. Șase drepte fac doar cinci segmente.",
+     "24": "Ai luat 4 segmente. De la B₁ la B₄ sunt trei.",
+     "6": "Atât are un segment. De la B₁ la B₄ sunt mai multe."
+    }
    },
    {
     "id": "m6a-7",
@@ -103977,7 +106879,12 @@ window.BANK = {
     "t": "num",
     "q": "În trapezul ABCD (AB ∥ CD, AB > CD), AM = MN = ND pe latura AD, MP ∥ NQ ∥ AB, iar AC taie MP în R și NQ în S. Dacă SQ = 3 cm, câți centimetri are AB?",
     "a": 9,
-    "e": "AR = RS = SC, deci CS / CA = 1 / 3, iar în △CAB, SQ ∥ AB dă SQ = AB : 3, deci AB = 9 cm."
+    "e": "AR = RS = SC, deci CS / CA = 1 / 3, iar în △CAB, SQ ∥ AB dă SQ = AB : 3, deci AB = 9 cm.",
+    "g": {
+     "6": "Ai luat dublul. SQ e la prima treime dinspre C, deci e o treime din AB.",
+     "3": "SQ e paralelă cu AB, dar mult mai scurtă: triunghiul CSQ e mai mic decât CAB.",
+     "4.5": "Ai socotit SQ ca două treimi din AB. Numără treimile dinspre C."
+    }
    }
   ],
   "unit": "matematica-7-u6"
@@ -104000,7 +106907,10 @@ window.BANK = {
      "bisectoarea"
     ],
     "a": 1,
-    "e": "Ox este axa absciselor, Oy este axa ordonatelor."
+    "e": "Ox este axa absciselor, Oy este axa ordonatelor.",
+    "g": {
+     "0": "Ordonatele sunt pe axa verticală, Oy."
+    }
    },
    {
     "id": "m3b-m2",
@@ -104024,7 +106934,10 @@ window.BANK = {
      "–5"
     ],
     "a": 1,
-    "e": "A doua coordonată este ordonata."
+    "e": "A doua coordonată este ordonata.",
+    "g": {
+     "0": "−2 este abscisa, prima coordonată. Ordonata e a doua."
+    }
    },
    {
     "id": "m3b-m4",
@@ -104033,7 +106946,8 @@ window.BANK = {
     "t": "tf",
     "q": "Punctele A(1, 4) și B(4, 1) coincid.",
     "a": false,
-    "e": "Ordinea contează: (1, 4) ≠ (4, 1)."
+    "e": "Ordinea contează: (1, 4) ≠ (4, 1).",
+    "g": "Au aceleași numere, dar pe dos: A e la 1 la dreapta și 4 în sus, iar B invers."
    },
    {
     "id": "m3b-m5",
@@ -104048,7 +106962,10 @@ window.BANK = {
      "pe niciuna dintre axe"
     ],
     "a": 1,
-    "e": "Abscisa este 0, deci N e pe Oy."
+    "e": "Abscisa este 0, deci N e pe Oy.",
+    "g": {
+     "0": "Pe Ox ar trebui ca a doua coordonată să fie 0. Aici, prima este 0."
+    }
    },
    {
     "id": "m3b-m6",
@@ -104057,7 +106974,10 @@ window.BANK = {
     "t": "num",
     "q": "Punctul M(a, 0) cu a = 5 se află pe axa Ox. Care este ordonata lui M?",
     "a": 0,
-    "e": "Pe Ox ordonata este 0."
+    "e": "Pe Ox ordonata este 0.",
+    "g": {
+     "5": "5 este abscisa, prima coordonată. Ordonata e a doua."
+    }
    },
    {
     "id": "m3b-m7",
@@ -104066,7 +106986,12 @@ window.BANK = {
     "t": "num",
     "q": "Punctul P(k − 4, 3) se află pe axa Oy. Cât este k?",
     "a": 4,
-    "e": "k − 4 = 0, deci k = 4."
+    "e": "k − 4 = 0, deci k = 4.",
+    "g": {
+     "-4": "Verifică semnul: când trece dincolo, un termen cu minus devine cu plus.",
+     "7": "Ai pus prima coordonată egală cu 3. Pe Oy, prima coordonată este 0.",
+     "0": "0 trebuie să fie toată prima coordonată, nu doar k."
+    }
    },
    {
     "id": "m3b-m8",
@@ -104090,7 +107015,11 @@ window.BANK = {
      "2 la stânga, 3 în sus"
     ],
     "a": 1,
-    "e": "Abscisa –3: 3 unități la stânga; ordonata 2: 2 în sus."
+    "e": "Abscisa –3: 3 unități la stânga; ordonata 2: 2 în sus.",
+    "g": {
+     "0": "Minusul de la abscisă te duce la stânga.",
+     "3": "Ai schimbat coordonatele între ele: prima e pe orizontală."
+    }
    },
    {
     "id": "m3b-2",
@@ -104099,7 +107028,12 @@ window.BANK = {
     "t": "num",
     "q": "Punctul M(2m − 10, 7) se află pe axa Oy. Cât este m?",
     "a": 5,
-    "e": "2m − 10 = 0, deci m = 5."
+    "e": "2m − 10 = 0, deci m = 5.",
+    "g": {
+     "10": "10 este 2m. Mai împarte la 2.",
+     "8.5": "Ai pus 2m − 10 = 7. 7 este ordonata; pe Oy, prima coordonată este 0.",
+     "-5": "Verifică semnul: din 2m − 10 = 0, −10 trece dincolo cu plus."
+    }
    },
    {
     "id": "m3b-3",
@@ -104114,7 +107048,10 @@ window.BANK = {
      "D(–6, 6)"
     ],
     "a": 1,
-    "e": "Pe Ox ordonata este 0: B(6, 0). A e pe Oy."
+    "e": "Pe Ox ordonata este 0: B(6, 0). A e pe Oy.",
+    "g": {
+     "0": "A(0, 6) are abscisa 0, deci e pe axa verticală."
+    }
    },
    {
     "id": "m3b-4",
@@ -104123,7 +107060,8 @@ window.BANK = {
     "t": "tf",
     "q": "Într-un reper cartezian putem folosi unități diferite pe cele două axe.",
     "a": false,
-    "e": "Aceeași unitate pe ambele axe, altfel sistemul nu e un reper cartezian."
+    "e": "Aceeași unitate pe ambele axe, altfel sistemul nu e un reper cartezian.",
+    "g": "Cu unități diferite, distanțele de pe desen ar fi greșite. Reperul cere aceeași unitate."
    },
    {
     "id": "m3b-5",
@@ -104167,7 +107105,14 @@ window.BANK = {
     "t": "num",
     "q": "Punctul A(5, 3a − 9) se află pe axa Ox. Cât este a?",
     "a": 3,
-    "e": "3a − 9 = 0 ⇒ a = 3."
+    "e": "3a − 9 = 0 ⇒ a = 3.",
+    "g": {
+     "9": "Te-ai oprit cu un pas mai devreme: ai aflat triplul lui a. Mai împarte.",
+     "4.666667": "Ai pus a doua coordonată egală cu 5. Pe Ox, a doua coordonată este 0.",
+     "4.7": "Ai pus a doua coordonată egală cu 5. Pe Ox, a doua coordonată este 0.",
+     "4.67": "Ai pus a doua coordonată egală cu 5. Pe Ox, a doua coordonată este 0.",
+     "-3": "Verifică semnul: când trece dincolo, −9 devine cu plus."
+    }
    },
    {
     "id": "m3b-8",
@@ -104182,7 +107127,10 @@ window.BANK = {
      "în origine"
     ],
     "a": 0,
-    "e": "Ordonata 0 ⇒ pe Ox; abscisa 3 > 0 ⇒ în dreapta lui O."
+    "e": "Ordonata 0 ⇒ pe Ox; abscisa 3 > 0 ⇒ în dreapta lui O.",
+    "g": {
+     "1": "Deasupra ar însemna ordonată pozitivă. Aici ordonata este 0."
+    }
    }
   ],
   "unit": "matematica-7-u3"
@@ -104214,7 +107162,10 @@ window.BANK = {
      "nicio soluție"
     ],
     "a": 2,
-    "e": "Pentru orice x poți găsi un y potrivit."
+    "e": "Pentru orice x poți găsi un y potrivit.",
+    "g": {
+     "0": "Pentru x = 0 găsești un y, pentru x = 1 alt y, și tot așa."
+    }
    },
    {
     "id": "m2c-m3",
@@ -104223,7 +107174,8 @@ window.BANK = {
     "t": "tf",
     "q": "Perechea (2, 3) este soluție a sistemului x + y = 5 și x − y = 1.",
     "a": false,
-    "e": "2 + 3 = 5, dar 2 − 3 = −1 ≠ 1: nu verifică a doua ecuație."
+    "e": "2 + 3 = 5, dar 2 − 3 = −1 ≠ 1: nu verifică a doua ecuație.",
+    "g": "Prima ecuație merge. Verifică și a doua: 2 − 3 nu dă 1."
    },
    {
     "id": "m2c-m4",
@@ -104232,7 +107184,14 @@ window.BANK = {
     "t": "num",
     "q": "Din x + y = 7 afli y = 7 − x. Înlocuind în 2x − y = 5 obții 3x − 7 = 5. Cât este x?",
     "a": 4,
-    "e": "3x = 12, deci x = 4."
+    "e": "3x = 12, deci x = 4.",
+    "g": {
+     "12": "12 este 3x. Mai împarte la 3.",
+     "-0.666667": "Ai scăzut 7 din 5. Când trece dincolo, −7 devine +7.",
+     "-0.67": "Ai scăzut 7 din 5. Când trece dincolo, −7 devine +7.",
+     "-0.7": "Ai scăzut 7 din 5. Când trece dincolo, −7 devine +7.",
+     "3": "3 este y. Întrebarea cere x."
+    }
    },
    {
     "id": "m2c-m5",
@@ -104241,7 +107200,12 @@ window.BANK = {
     "t": "num",
     "q": "Sistemul x + y = 10 și x − y = 4. Adunând ecuațiile obții 2x = 14. Cât este y?",
     "a": 3,
-    "e": "x = 7, deci y = 10 − 7 = 3."
+    "e": "x = 7, deci y = 10 − 7 = 3.",
+    "g": {
+     "7": "7 este x. Pune-l în x + y = 10 ca să afli y.",
+     "14": "14 este 2x. Mai împarte la 2, apoi află y.",
+     "-3": "Verifică semnul în x + y = 10."
+    }
    },
    {
     "id": "m2c-m6",
@@ -104256,7 +107220,10 @@ window.BANK = {
      "două soluții"
     ],
     "a": 1,
-    "e": "x + y nu poate fi și 2, și 5: S = ∅."
+    "e": "x + y nu poate fi și 2, și 5: S = ∅.",
+    "g": {
+     "2": "O infinitate ar fi dacă ecuațiile ar spune același lucru. Aici suma ar trebui să fie și 2, și 5."
+    }
    },
    {
     "id": "m2c-m7",
@@ -104274,7 +107241,12 @@ window.BANK = {
     "t": "num",
     "q": "Rezolvă sistemul x + y = 12 și x − y = 2. Cât este x?",
     "a": 7,
-    "e": "2x = 14, deci x = 7."
+    "e": "2x = 14, deci x = 7.",
+    "g": {
+     "14": "14 este 2x. Mai împarte la 2.",
+     "5": "5 este y. Întrebarea cere x.",
+     "6": "Ai împărțit 12 în două părți egale, dar x − y = 2: numerele nu sunt egale."
+    }
    },
    {
     "id": "m2c-1",
@@ -104289,7 +107261,11 @@ window.BANK = {
      "(6, 2)"
     ],
     "a": 0,
-    "e": "5 + 3 = 8 și 5 − 3 = 2."
+    "e": "5 + 3 = 8 și 5 − 3 = 2.",
+    "g": {
+     "1": "Suma e bună, dar ai schimbat ordinea: x e primul, iar x − y trebuie să dea 2.",
+     "3": "Suma e 8, dar verifică și diferența: 6 − 2 nu dă 2."
+    }
    },
    {
     "id": "m2c-2",
@@ -104298,7 +107274,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mulțimea soluțiilor unui sistem este reuniunea mulțimilor soluțiilor celor două ecuații.",
     "a": false,
-    "e": "Este **intersecția**: soluția trebuie să verifice ambele ecuații."
+    "e": "Este **intersecția**: soluția trebuie să verifice ambele ecuații.",
+    "g": "Reuniunea ar accepta și perechi care merg doar într-o ecuație. Soluția trebuie să meargă în amândouă."
    },
    {
     "id": "m2c-3",
@@ -104307,7 +107284,14 @@ window.BANK = {
     "t": "num",
     "q": "Rezolvă sistemul 2x + y = 11 și x − y = 1. Cât este x?",
     "a": 4,
-    "e": "Adunând: 3x = 12, deci x = 4 (și y = 3)."
+    "e": "Adunând: 3x = 12, deci x = 4 (și y = 3).",
+    "g": {
+     "3": "3 este y. Întrebarea cere x.",
+     "12": "12 este 3x. Mai împarte la 3.",
+     "3.333333": "Ai scăzut egalitățile. Ca să dispară y, le aduni: +y și −y se reduc.",
+     "3.3": "Ai scăzut egalitățile. Ca să dispară y, le aduni: +y și −y se reduc.",
+     "3.33": "Ai scăzut egalitățile. Ca să dispară y, le aduni: +y și −y se reduc."
+    }
    },
    {
     "id": "m2c-4",
@@ -104316,7 +107300,12 @@ window.BANK = {
     "t": "num",
     "q": "Rezolvă sistemul y = 2x și x + y = 12. Cât este y?",
     "a": 8,
-    "e": "x + 2x = 12 ⇒ x = 4, deci y = 8."
+    "e": "x + 2x = 12 ⇒ x = 4, deci y = 8.",
+    "g": {
+     "4": "4 este x. Întrebarea cere y, care e dublul lui.",
+     "6": "Ai împărțit 12 în două părți egale, dar y e dublul lui x.",
+     "12": "Ai lăsat totul lui y. Înlocuiește y cu 2x în a doua ecuație."
+    }
    },
    {
     "id": "m2c-5",
@@ -104331,7 +107320,10 @@ window.BANK = {
      "exact două soluții"
     ],
     "a": 1,
-    "e": "Prima, înmulțită cu 2, dă 2x − 2y = 2, nu 5: contradicție."
+    "e": "Prima, înmulțită cu 2, dă 2x − 2y = 2, nu 5: contradicție.",
+    "g": {
+     "2": "Înmulțește prima cu 2: 2x − 2y = 2. A doua spune că e 5, deci se contrazic."
+    }
    },
    {
     "id": "m2c-6",
@@ -104340,7 +107332,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un sistem de două ecuații liniare cu două necunoscute poate avea exact două soluții.",
     "a": false,
-    "e": "Poate avea una, niciuna sau o infinitate."
+    "e": "Poate avea una, niciuna sau o infinitate.",
+    "g": "Gândește-te la două drepte: se taie într-un punct, sunt paralele sau coincid."
    },
    {
     "id": "m2c-7",
@@ -104371,7 +107364,12 @@ window.BANK = {
     "t": "num",
     "q": "Rezolvă sistemul x + 2y = 8 și 3x − y = 3. Cât este x + y?",
     "a": 5,
-    "e": "x = 2, y = 3 (din x = 8 − 2y), deci x + y = 5."
+    "e": "x = 2, y = 3 (din x = 8 − 2y), deci x + y = 5.",
+    "g": {
+     "2": "2 este x. Întrebarea cere x + y.",
+     "3": "3 este y. Întrebarea cere x + y.",
+     "6": "Ai înmulțit x cu y. Întrebarea cere suma lor."
+    }
    }
   ],
   "unit": "matematica-7-u2"
@@ -104394,7 +107392,11 @@ window.BANK = {
      "nu se poate ști"
     ],
     "a": 1,
-    "e": "3 cm < 5 cm: dreapta taie cercul în două puncte."
+    "e": "3 cm < 5 cm: dreapta taie cercul în două puncte.",
+    "g": {
+     "2": "Tangentă ar fi dacă distanța ar fi egală cu raza. 3 e mai mic decât 5.",
+     "0": "Exterioară ar fi dacă distanța ar fi mai mare decât raza. 3 e mai mic decât 5."
+    }
    },
    {
     "id": "m5c-m2",
@@ -104412,7 +107414,12 @@ window.BANK = {
     "t": "num",
     "q": "BA este tangentă în A la cercul de centru O. Câte grade are ∢BAO?",
     "a": 90,
-    "e": "Tangenta este perpendiculară pe raza OA."
+    "e": "Tangenta este perpendiculară pe raza OA.",
+    "g": {
+     "180": "180° ar însemna că A, B și O sunt pe o dreaptă. Tangenta atinge cercul lângă rază.",
+     "45": "45° ar fi doar într-un caz special. Tangenta și raza în punctul de atingere fac mereu același unghi.",
+     "60": "60° ar fi într-un triunghi echilateral. Tangenta și raza în punctul de atingere fac mereu același unghi."
+    }
    },
    {
     "id": "m5c-m4",
@@ -104421,7 +107428,11 @@ window.BANK = {
     "t": "num",
     "q": "AB și AC sunt tangente din A la un cerc, iar AB = 9 cm. Câți centimetri are AC?",
     "a": 9,
-    "e": "Segmentele tangente dintr-un punct exterior sunt congruente."
+    "e": "Segmentele tangente dintr-un punct exterior sunt congruente.",
+    "g": {
+     "18": "Ai dublat. Cele două segmente tangente din același punct sunt egale.",
+     "4.5": "Ai înjumătățit. Cele două segmente tangente din același punct sunt egale."
+    }
    },
    {
     "id": "m5c-m5",
@@ -104430,7 +107441,11 @@ window.BANK = {
     "t": "num",
     "q": "Tangentele AB și AC din punctul A sunt perpendiculare. Câte grade are ∢BOC?",
     "a": 90,
-    "e": "∢BAC + ∢BOC = 180°, deci ∢BOC = 90°."
+    "e": "∢BAC + ∢BOC = 180°, deci ∢BOC = 90°.",
+    "g": {
+     "45": "Ai luat jumătate. În patrulaterul ABOC, trei unghiuri sunt drepte; suma este 360°.",
+     "180": "180° este suma unghiurilor BAC și BOC. BAC are deja o parte din ea."
+    }
    },
    {
     "id": "m5c-m6",
@@ -104445,7 +107460,10 @@ window.BANK = {
      "de rază 2r"
     ],
     "a": 1,
-    "e": "Pe cercul de diametru OM, unghiul OTM este drept (înscris în semicerc)."
+    "e": "Pe cercul de diametru OM, unghiul OTM este drept (înscris în semicerc).",
+    "g": {
+     "0": "Pe acest cerc nu apar unghiurile drepte de care ai nevoie. Gândește-te la unghiul înscris în semicerc."
+    }
    },
    {
     "id": "m5c-m7",
@@ -104454,7 +107472,11 @@ window.BANK = {
     "t": "num",
     "q": "AB este tangentă în A, iar coarda AC delimitează în interiorul unghiului BAC un arc de 100°. Câte grade are ∢BAC?",
     "a": 50,
-    "e": "Jumătate din arcul cuprins: 50°."
+    "e": "Jumătate din arcul cuprins: 50°.",
+    "g": {
+     "100": "100° este arcul. Unghiul dintre tangentă și coardă e jumătate din el.",
+     "80": "Ai scăzut din 180°. Unghiul dintre tangentă și coardă e jumătate din arc."
+    }
    },
    {
     "id": "m5c-m8",
@@ -104463,7 +107485,12 @@ window.BANK = {
     "t": "num",
     "q": "Laturile patrulaterului ABCD sunt tangente la un cerc. AB = 10 cm, BC = 7 cm, CD = 8 cm. Câți centimetri are AD?",
     "a": 11,
-    "e": "Pitot: AB + CD = AD + BC ⇒ 18 = AD + 7 ⇒ AD = 11 cm."
+    "e": "Pitot: AB + CD = AD + BC ⇒ 18 = AD + 7 ⇒ AD = 11 cm.",
+    "g": {
+     "9": "Ai pus AB + BC = CD + AD. La Pitot se adună laturile opuse.",
+     "5": "Ai pus AB + AD = BC + CD. La Pitot se adună laturile opuse.",
+     "25": "25 cm este suma celor trei laturi. Folosește perechile de laturi opuse."
+    }
    },
    {
     "id": "m5c-1",
@@ -104472,7 +107499,11 @@ window.BANK = {
     "t": "num",
     "q": "Tangentele din A la un cerc de rază 8 cm formează un unghi de 60°. Câți centimetri are AO?",
     "a": 16,
-    "e": "∢OAB = 30°, iar raza e cateta opusă: AO = 2 · 8 = 16 cm."
+    "e": "∢OAB = 30°, iar raza e cateta opusă: AO = 2 · 8 = 16 cm.",
+    "g": {
+     "8": "8 cm este raza. AO e ipotenuza, deci e mai lungă.",
+     "4": "Ai împărțit la 2. Raza e cateta opusă unghiului de 30°, iar AO e ipotenuza."
+    }
    },
    {
     "id": "m5c-2",
@@ -104481,7 +107512,11 @@ window.BANK = {
     "t": "num",
     "q": "A este pe cercul C(O, 10 cm), MA este tangentă, iar ∢AMO = 45°. Câți centimetri are MA?",
     "a": 10,
-    "e": "Triunghiul OAM e dreptunghic în A, cu un unghi de 45°: e isoscel, MA = OA = 10 cm."
+    "e": "Triunghiul OAM e dreptunghic în A, cu un unghi de 45°: e isoscel, MA = OA = 10 cm.",
+    "g": {
+     "20": "Așa ar fi OM la un unghi de 30°. Aici unghiul e de 45°: triunghiul e isoscel.",
+     "5": "Ai înjumătățit raza. Cu un unghi de 45°, triunghiul dreptunghic e isoscel."
+    }
    },
    {
     "id": "m5c-3",
@@ -104490,7 +107525,11 @@ window.BANK = {
     "t": "num",
     "q": "A este pe cercul C(O, 10 cm), MA este tangentă, iar ∢AMO = 30°. Câți centimetri are OM?",
     "a": 20,
-    "e": "OA e cateta opusă unghiului de 30°: OM = 2 · 10 = 20 cm."
+    "e": "OA e cateta opusă unghiului de 30°: OM = 2 · 10 = 20 cm.",
+    "g": {
+     "10": "10 cm este raza. OM e ipotenuza, deci e mai lungă.",
+     "5": "Ai împărțit la 2. Raza e cateta opusă unghiului de 30°, iar OM e ipotenuza."
+    }
    },
    {
     "id": "m5c-4",
@@ -104499,7 +107538,11 @@ window.BANK = {
     "t": "num",
     "q": "Laturile triunghiului ABC sunt tangente la un cerc în D (pe AB), E (pe BC), F (pe CA). AD = 8 cm, BE = 6 cm, CF = 4 cm. Câți centimetri are perimetrul?",
     "a": 36,
-    "e": "AB = 14, BC = 10, CA = 12: perimetrul 36 cm."
+    "e": "AB = 14, BC = 10, CA = 12: perimetrul 36 cm.",
+    "g": {
+     "18": "Ai adunat fiecare segment o dată. Din fiecare vârf pleacă două segmente tangente egale.",
+     "54": "Ai înmulțit cu 3. Fiecare segment tangent apare de două ori."
+    }
    },
    {
     "id": "m5c-5",
@@ -104526,7 +107569,12 @@ window.BANK = {
     "t": "num",
     "q": "Punctele A, B, C sunt pe cerc, ◠ACB (arcul care trece prin C) = 144°, iar AT și BT sunt tangente. Câte grade are ∢ATB?",
     "a": 36,
-    "e": "◠ACB = 144° este arcul mic AB, deci ∢AOB = 144°. În patrulaterul OATB, unghiurile din A și B sunt drepte: ∢ATB = 180° − 144° = 36°."
+    "e": "◠ACB = 144° este arcul mic AB, deci ∢AOB = 144°. În patrulaterul OATB, unghiurile din A și B sunt drepte: ∢ATB = 180° − 144° = 36°.",
+    "g": {
+     "144": "144° este unghiul la centru AOB. Cu el, ATB face împreună 180°.",
+     "72": "Ai împărțit arcul la 2, ca la unghiul înscris. T e în afara cercului.",
+     "216": "216° este celălalt arc. În patrulaterul OATB, două unghiuri sunt drepte."
+    }
    },
    {
     "id": "m5c-8",
@@ -104571,7 +107619,10 @@ window.BANK = {
      "nu sunt asemenea"
     ],
     "a": 1,
-    "e": "Au unghiuri congruente (unghi comun + unghi drept): cazul U.U."
+    "e": "Au unghiuri congruente (unghi comun + unghi drept): cazul U.U.",
+    "g": {
+     "0": "L.L.L. cere laturi, dar aici nu știi nicio lungime. Uită-te la unghiuri."
+    }
    },
    {
     "id": "m7b-m2",
@@ -104589,7 +107640,14 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, BC = 16 cm și BD = 9 cm. Câți centimetri are AB?",
     "a": 12,
-    "e": "AB² = 16 · 9 = 144, deci AB = 12 cm."
+    "e": "AB² = 16 · 9 = 144, deci AB = 12 cm.",
+    "g": {
+     "144": "144 este AB². Mai scoate rădăcina pătrată.",
+     "7.937254": "Ai folosit teorema înălțimii, cu BD · DC. Pentru catetă înmulțești cu toată ipotenuza.",
+     "7.9": "Ai folosit teorema înălțimii, cu BD · DC. Pentru catetă înmulțești cu toată ipotenuza.",
+     "7.94": "Ai folosit teorema înălțimii, cu BD · DC. Pentru catetă înmulțești cu toată ipotenuza.",
+     "12.5": "Ai făcut media aritmetică. Cateta este media geometrică: înmulțești, apoi radical."
+    }
    },
    {
     "id": "m7b-m4",
@@ -104604,7 +107662,12 @@ window.BANK = {
      "AC = BC · CD"
     ],
     "a": 1,
-    "e": "Pentru AC folosești proiecția ei pe ipotenuză, CD."
+    "e": "Pentru AC folosești proiecția ei pe ipotenuză, CD.",
+    "g": {
+     "0": "BD este proiecția lui AB. Pentru AC iei proiecția de lângă C.",
+     "2": "Aceasta e teorema înălțimii: BD · CD = AD².",
+     "3": "Produsul dă pătratul catetei, nu cateta."
+    }
    },
    {
     "id": "m7b-m5",
@@ -104622,7 +107685,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este media geometrică a numerelor 4 și 25?",
     "a": 10,
-    "e": "√(4 · 25) = √100 = 10."
+    "e": "√(4 · 25) = √100 = 10.",
+    "g": {
+     "14.5": "Ai făcut media aritmetică. La cea geometrică înmulțești, apoi scoți radicalul.",
+     "100": "100 este produsul. Mai scoate rădăcina pătrată.",
+     "50": "Ai împărțit produsul la 2. La media geometrică scoți radicalul."
+    }
    },
    {
     "id": "m7b-m7",
@@ -104631,7 +107699,12 @@ window.BANK = {
     "t": "num",
     "q": "Care este media aritmetică a numerelor 4 și 26?",
     "a": 15,
-    "e": "(4 + 26) : 2 = 15."
+    "e": "(4 + 26) : 2 = 15.",
+    "g": {
+     "10.198039": "Ai făcut media geometrică. La cea aritmetică aduni și împarți la 2.",
+     "10.2": "Ai făcut media geometrică. La cea aritmetică aduni și împarți la 2.",
+     "30": "30 este suma. Mai împarte la 2."
+    }
    },
    {
     "id": "m7b-m8",
@@ -104640,7 +107713,14 @@ window.BANK = {
     "t": "num",
     "q": "Ipotenuza unui triunghi dreptunghic are 36 cm, iar proiecția unei catete pe ea are 4 cm. Câți centimetri are cateta?",
     "a": 12,
-    "e": "Cateta² = 36 · 4 = 144, deci 12 cm."
+    "e": "Cateta² = 36 · 4 = 144, deci 12 cm.",
+    "g": {
+     "144": "144 este pătratul catetei. Mai scoate rădăcina pătrată.",
+     "11.313708": "Ai folosit teorema înălțimii, cu 4 · 32. Pentru catetă înmulțești cu toată ipotenuza.",
+     "11.3": "Ai folosit teorema înălțimii, cu 4 · 32. Pentru catetă înmulțești cu toată ipotenuza.",
+     "11.31": "Ai folosit teorema înălțimii, cu 4 · 32. Pentru catetă înmulțești cu toată ipotenuza.",
+     "20": "Ai făcut media aritmetică. Cateta este media geometrică: înmulțești, apoi radical."
+    }
    },
    {
     "id": "m7b-1",
@@ -104649,7 +107729,12 @@ window.BANK = {
     "t": "num",
     "q": "Ipotenuza unui triunghi dreptunghic are 50 cm, iar proiecția unei catete pe ea are 18 cm. Câți centimetri are acea catetă?",
     "a": 30,
-    "e": "Cateta² = 50 · 18 = 900, deci 30 cm."
+    "e": "Cateta² = 50 · 18 = 900, deci 30 cm.",
+    "g": {
+     "900": "900 este pătratul catetei. Mai scoate rădăcina pătrată.",
+     "24": "Ai folosit teorema înălțimii, cu 18 · 32. Pentru catetă înmulțești cu toată ipotenuza.",
+     "34": "Ai făcut media aritmetică. Cateta este media geometrică: înmulțești, apoi radical."
+    }
    },
    {
     "id": "m7b-2",
@@ -104658,7 +107743,13 @@ window.BANK = {
     "t": "num",
     "q": "Cateta AB = 15 cm, iar ipotenuza BC = 25 cm. Câți centimetri are proiecția BD a catetei AB pe ipotenuză?",
     "a": 9,
-    "e": "225 = 25 · BD ⇒ BD = 9 cm."
+    "e": "225 = 25 · BD ⇒ BD = 9 cm.",
+    "g": {
+     "0.6": "Ai uitat să ridici cateta la pătrat: 15² = 25 · BD.",
+     "16": "16 cm este CD, proiecția celeilalte catete.",
+     "10": "Ai scăzut. Pătratul catetei este ipotenuza ori proiecția ei.",
+     "20": "20 cm este cealaltă catetă. Se cere proiecția lui AB."
+    }
    },
    {
     "id": "m7b-3",
@@ -104667,7 +107758,15 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, BC = 25 cm și AB = 15 cm. Câți centimetri are AC?",
     "a": 20,
-    "e": "BD = 9, CD = 16, AC² = 25 · 16 = 400, AC = 20 cm (sau cu Pitagora: 625 − 225 = 400)."
+    "e": "BD = 9, CD = 16, AC² = 25 · 16 = 400, AC = 20 cm (sau cu Pitagora: 625 − 225 = 400).",
+    "g": {
+     "10": "Ai scăzut lungimile. La Pitagora se scad pătratele lor.",
+     "400": "400 este AC². Mai scoate rădăcina pătrată.",
+     "16": "16 cm este CD, proiecția lui AC pe ipotenuză. Mai lipsește un pas.",
+     "29.154759": "Ai adunat pătratele. BC e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "29.2": "Ai adunat pătratele. BC e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "29.15": "Ai adunat pătratele. BC e ipotenuza, deci scazi pătratul catetei din al ei."
+    }
    },
    {
     "id": "m7b-4",
@@ -104685,7 +107784,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă AD ⊥ BC în ΔABC dreptunghic în A, atunci AB² = BC · CD.",
     "a": false,
-    "e": "Corect: AB² = BC · BD. Pentru AB, proiecția este BD; CD este proiecția lui AC."
+    "e": "Corect: AB² = BC · BD. Pentru AB, proiecția este BD; CD este proiecția lui AC.",
+    "g": "CD e lângă C, deci e proiecția lui AC. Pentru AB iei proiecția de lângă B."
    },
    {
     "id": "m7b-6",
@@ -104694,7 +107794,16 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi dreptunghic are ipotenuza de 20 cm și proiecțiile catetelor de 5 cm și 15 cm. Câți centimetri are cea mai mică catetă?",
     "a": 10,
-    "e": "Cateta² = 20 · 5 = 100, deci cateta mică are 10 cm."
+    "e": "Cateta² = 20 · 5 = 100, deci cateta mică are 10 cm.",
+    "g": {
+     "100": "100 este pătratul catetei. Mai scoate rădăcina pătrată.",
+     "17.320508": "Aceasta e cateta mai mare. Cea mică are proiecția mai mică, 5 cm.",
+     "17.3": "Aceasta e cateta mai mare. Cea mică are proiecția mai mică, 5 cm.",
+     "17.32": "Aceasta e cateta mai mare. Cea mică are proiecția mai mică, 5 cm.",
+     "8.660254": "Ai calculat înălțimea, cu 5 · 15. Pentru catetă înmulțești cu toată ipotenuza.",
+     "8.7": "Ai calculat înălțimea, cu 5 · 15. Pentru catetă înmulțești cu toată ipotenuza.",
+     "8.66": "Ai calculat înălțimea, cu 5 · 15. Pentru catetă înmulțești cu toată ipotenuza."
+    }
    },
    {
     "id": "m7b-7",
@@ -104709,7 +107818,11 @@ window.BANK = {
      "3,2 < 5 < 4"
     ],
     "a": 0,
-    "e": "Media armonică: 2 · 16 : 10 = 3,2; geometrică: √16 = 4; aritmetică: 5."
+    "e": "Media armonică: 2 · 16 : 10 = 3,2; geometrică: √16 = 4; aritmetică: 5.",
+    "g": {
+     "1": "Ordinea dintre ele e mereu aceeași: armonică, geometrică, aritmetică.",
+     "3": "Media geometrică e √16 = 4, mai mică decât cea aritmetică."
+    }
    },
    {
     "id": "m7b-8",
@@ -104752,7 +107865,14 @@ window.BANK = {
     "t": "num",
     "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 2 cm, DB = 3 cm și AE = 4 cm. Câți centimetri are EC?",
     "a": 6,
-    "e": "AD / DB = AE / EC ⇒ 2 / 3 = 4 / EC ⇒ EC = 6 cm."
+    "e": "AD / DB = AE / EC ⇒ 2 / 3 = 4 / EC ⇒ EC = 6 cm.",
+    "g": {
+     "2.666667": "Ai răsturnat un raport. AD / DB = AE / EC: la numărător stau bucățile de lângă A.",
+     "2.7": "Ai răsturnat un raport. AD / DB = AE / EC: la numărător stau bucățile de lângă A.",
+     "2.67": "Ai răsturnat un raport. AD / DB = AE / EC: la numărător stau bucățile de lângă A.",
+     "5": "Ai adunat 1, cât e diferența dintre DB și AD. Contează raportul, nu diferența.",
+     "10": "10 cm este toată latura AC. Se cere doar EC."
+    }
    },
    {
     "id": "m6b-m2",
@@ -104761,7 +107881,12 @@ window.BANK = {
     "t": "num",
     "q": "DE ∥ BC, AB = 15 cm, AD = 6 cm și AC = 20 cm. Câți centimetri are AE?",
     "a": 8,
-    "e": "AD / AB = AE / AC ⇒ 6 / 15 = AE / 20 ⇒ AE = 8 cm."
+    "e": "AD / AB = AE / AC ⇒ 6 / 15 = AE / 20 ⇒ AE = 8 cm.",
+    "g": {
+     "50": "Ai răsturnat raportul. AE e o parte din AC, deci e mai mică decât 20.",
+     "11": "Ai scăzut 9, cât e diferența dintre AB și AD. Contează raportul, nu diferența.",
+     "12": "12 cm este EC. Se cere AE."
+    }
    },
    {
     "id": "m6b-m3",
@@ -104785,7 +107910,10 @@ window.BANK = {
      "nu se poate ști"
     ],
     "a": 1,
-    "e": "2 / 4 = 1 / 2, dar 3 / 5 ≠ 1 / 2: rapoartele diferă, deci DE nu este paralelă cu BC."
+    "e": "2 / 4 = 1 / 2, dar 3 / 5 ≠ 1 / 2: rapoartele diferă, deci DE nu este paralelă cu BC.",
+    "g": {
+     "0": "Calculează ambele rapoarte: 2 / 4 și 3 / 5. Nu sunt egale."
+    }
    },
    {
     "id": "m6b-m5",
@@ -104794,7 +107922,11 @@ window.BANK = {
     "t": "num",
     "q": "Trei drepte paralele taie două secante. A₁A₂ = 4 cm, A₂A₃ = 6 cm și B₁B₂ = 6 cm. Câți centimetri are B₂B₃?",
     "a": 9,
-    "e": "A₁A₂ / B₁B₂ = A₂A₃ / B₂B₃ ⇒ 4 / 6 = 6 / B₂B₃ ⇒ B₂B₃ = 9 cm."
+    "e": "A₁A₂ / B₁B₂ = A₂A₃ / B₂B₃ ⇒ 4 / 6 = 6 / B₂B₃ ⇒ B₂B₃ = 9 cm.",
+    "g": {
+     "4": "Ai răsturnat raportul. Pe a doua secantă, segmentele sunt mai lungi de același număr de ori.",
+     "8": "Ai adunat 2, cât e diferența. Contează raportul, nu diferența."
+    }
    },
    {
     "id": "m6b-m6",
@@ -104803,7 +107935,11 @@ window.BANK = {
     "t": "num",
     "q": "Un segment de 30 cm se împarte în trei părți proporționale cu 1, 2 și 3. Câți centimetri are cea mai mare parte?",
     "a": 15,
-    "e": "k + 2k + 3k = 6k = 30, k = 5, cea mai mare parte 3k = 15 cm."
+    "e": "k + 2k + 3k = 6k = 30, k = 5, cea mai mare parte 3k = 15 cm.",
+    "g": {
+     "10": "Ai împărțit la 3. Părțile nu sunt egale: sunt 1 + 2 + 3 bucăți.",
+     "5": "Atât are o bucată. Cea mai mare parte are 3."
+    }
    },
    {
     "id": "m6b-m7",
@@ -104812,7 +107948,12 @@ window.BANK = {
     "t": "num",
     "q": "AD este bisectoarea unghiului A în △ABC, D ∈ BC, AB = 6 cm, AC = 9 cm și BC = 15 cm. Câți centimetri are DB?",
     "a": 6,
-    "e": "DB / DC = 6 / 9 = 2 / 3, deci 5k = 15, k = 3 și DB = 6 cm."
+    "e": "DB / DC = 6 / 9 = 2 / 3, deci 5k = 15, k = 3 și DB = 6 cm.",
+    "g": {
+     "9": "Aceasta e DC. DB este lângă AB, latura mai scurtă.",
+     "7.5": "Ai împărțit BC la jumătate. Bisectoarea o împarte în raportul laturilor AB și AC.",
+     "3": "Atât are o parte. DB are 2 părți."
+    }
    },
    {
     "id": "m6b-m8",
@@ -104821,7 +107962,14 @@ window.BANK = {
     "t": "num",
     "q": "În trapezul ABCD (AB ∥ CD), diagonalele se taie în O, AC = 20 cm și AO / OC = 2 / 3. Câți centimetri are AO?",
     "a": 8,
-    "e": "AO = 2k, OC = 3k, 5k = 20, k = 4, AO = 8 cm."
+    "e": "AO = 2k, OC = 3k, 5k = 20, k = 4, AO = 8 cm.",
+    "g": {
+     "12": "12 cm este OC. AO are 2 părți din 5.",
+     "10": "Ai împărțit diagonala la jumătate, ca la paralelogram. Aici raportul este 2 / 3.",
+     "13.333333": "Ai luat 2/3 din toată diagonala. Întregul are 2 + 3 părți.",
+     "13.3": "Ai luat 2/3 din toată diagonala. Întregul are 2 + 3 părți.",
+     "13.33": "Ai luat 2/3 din toată diagonala. Întregul are 2 + 3 părți."
+    }
    },
    {
     "id": "m6b-1",
@@ -104830,7 +107978,12 @@ window.BANK = {
     "t": "num",
     "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AB = 12 cm, AE = 9 cm și EC = 3 cm. Câți centimetri are AD?",
     "a": 9,
-    "e": "AC = 12 cm, deci AD / AB = AE / AC = 9 / 12 și AD = 12 · 9 : 12 = 9 cm."
+    "e": "AC = 12 cm, deci AD / AB = AE / AC = 9 / 12 și AD = 12 · 9 : 12 = 9 cm.",
+    "g": {
+     "36": "Ai socotit AB / AD = AE / EC. AB e latura întreagă, deci compar-o cu AC întreagă.",
+     "3": "3 cm este DB. Se cere AD.",
+     "4": "Ai împărțit AB la raportul AE / EC. AD / AB = AE / AC."
+    }
    },
    {
     "id": "m6b-2",
@@ -104839,7 +107992,12 @@ window.BANK = {
     "t": "num",
     "q": "În trapezul ABCD (AB ∥ CD), diagonalele se taie în O, BD = 35 cm și AO / OC = 3 / 4. Câți centimetri are BO?",
     "a": 15,
-    "e": "BO / OD = AO / OC = 3 / 4, deci 7k = 35, k = 5 și BO = 15 cm."
+    "e": "BO / OD = AO / OC = 3 / 4, deci 7k = 35, k = 5 și BO = 15 cm.",
+    "g": {
+     "20": "20 cm este OD. BO are 3 părți din 7.",
+     "26.25": "Ai luat 3/4 din toată diagonala. Întregul are 3 + 4 părți.",
+     "17.5": "Ai împărțit diagonala la jumătate, ca la paralelogram. Aici raportul este 3 / 4."
+    }
    },
    {
     "id": "m6b-3",
@@ -104863,7 +108021,11 @@ window.BANK = {
      "DB / AB = AE / AC"
     ],
     "a": 1,
-    "e": "Paralela taie laturile în același raport: AD / DB = AE / EC (sau AD / AB = AE / AC, DB / AB = EC / AC)."
+    "e": "Paralela taie laturile în același raport: AD / DB = AE / EC (sau AD / AB = AE / AC, DB / AB = EC / AC).",
+    "g": {
+     "0": "Ai amestecat: AD / DB compară bucăți, iar AE / AC compară bucata cu întregul.",
+     "2": "În stânga e bucata de lângă A, în dreapta cea de lângă C. Trebuie să se corespundă."
+    }
    },
    {
     "id": "m6b-5",
@@ -104872,7 +108034,12 @@ window.BANK = {
     "t": "num",
     "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 3 cm, DB = 6 cm și AE = 5 cm. Câți centimetri are EC?",
     "a": 10,
-    "e": "3 / 6 = 5 / EC ⇒ EC = 10 cm."
+    "e": "3 / 6 = 5 / EC ⇒ EC = 10 cm.",
+    "g": {
+     "2.5": "Ai răsturnat raportul. DB e de 2 ori mai mare decât AD, deci și EC față de AE.",
+     "8": "Ai adunat 3, cât e diferența. Contează raportul, nu diferența.",
+     "15": "15 cm este toată latura AC. Se cere doar EC."
+    }
    },
    {
     "id": "m6b-6",
@@ -104881,7 +108048,12 @@ window.BANK = {
     "t": "num",
     "q": "AD este bisectoarea unghiului A în △ABC, D ∈ BC, AB = 8 cm, AC = 12 cm și BC = 25 cm. Câți centimetri are DB?",
     "a": 10,
-    "e": "DB / DC = 8 / 12 = 2 / 3; 5k = 25, k = 5, DB = 10 cm."
+    "e": "DB / DC = 8 / 12 = 2 / 3; 5k = 25, k = 5, DB = 10 cm.",
+    "g": {
+     "15": "15 cm este DC. DB este lângă AB, latura mai scurtă.",
+     "12.5": "Ai împărțit BC la jumătate. Bisectoarea o împarte în raportul laturilor AB și AC.",
+     "5": "Atât are o parte. DB are 2 părți."
+    }
    },
    {
     "id": "m6b-7",
@@ -104890,7 +108062,13 @@ window.BANK = {
     "t": "num",
     "q": "Un segment de 44 cm se împarte în părți proporționale cu 2, 3 și 6. Câți centimetri are cea mai mare parte?",
     "a": 24,
-    "e": "11k = 44, k = 4, partea cea mai mare 6k = 24 cm."
+    "e": "11k = 44, k = 4, partea cea mai mare 6k = 24 cm.",
+    "g": {
+     "14.666667": "Ai împărțit la 3. Părțile nu sunt egale: sunt 2 + 3 + 6 bucăți.",
+     "14.7": "Ai împărțit la 3. Părțile nu sunt egale: sunt 2 + 3 + 6 bucăți.",
+     "14.67": "Ai împărțit la 3. Părțile nu sunt egale: sunt 2 + 3 + 6 bucăți.",
+     "4": "Atât are o bucată. Cea mai mare parte are 6."
+    }
    },
    {
     "id": "m6b-8",
@@ -104933,7 +108111,12 @@ window.BANK = {
     "t": "num",
     "q": "În trapezul ABCD cu AB ∥ CD, ∢A = 65°. Câte grade are ∢D?",
     "a": 115,
-    "e": "∢A și ∢D sunt alăturate laturii neparalele AD: ∢D = 180° − 65° = 115°."
+    "e": "∢A și ∢D sunt alăturate laturii neparalele AD: ∢D = 180° − 65° = 115°.",
+    "g": {
+     "65": "Egale ar fi A și B la trapezul isoscel. A și D sunt de o parte și de alta a laturii AD.",
+     "25": "Ai scăzut din 90°. Unghiurile de lângă o latură neparalelă au suma 180°.",
+     "295": "Ai scăzut din 360°. Unghiurile de lângă o latură neparalelă au suma 180°."
+    }
    },
    {
     "id": "m4g-m2",
@@ -104942,7 +108125,11 @@ window.BANK = {
     "t": "num",
     "q": "Trapezul dreptunghic ABCD (AB ∥ CD, ∢A = 90°) are ∢ABC = 40°. Câte grade are ∢BCD?",
     "a": 140,
-    "e": "∢B + ∢C = 180°, deci ∢BCD = 140° (iar ∢D = 90°)."
+    "e": "∢B + ∢C = 180°, deci ∢BCD = 140° (iar ∢D = 90°).",
+    "g": {
+     "50": "Ai scăzut din 90°. Unghiurile B și C sunt lângă latura BC și au suma 180°.",
+     "40": "B și C nu sunt egale: sunt de o parte și de alta a laturii neparalele BC."
+    }
    },
    {
     "id": "m4g-m3",
@@ -104951,7 +108138,11 @@ window.BANK = {
     "t": "num",
     "q": "În trapezul isoscel ABCD (AB ∥ CD), ∢A = 30°. Câte grade are ∢C?",
     "a": 150,
-    "e": "∢B = ∢A = 30°, iar ∢C = 180° − 30° = 150° (și ∢D = 150°)."
+    "e": "∢B = ∢A = 30°, iar ∢C = 180° − 30° = 150° (și ∢D = 150°).",
+    "g": {
+     "30": "30° au A și B. C e lângă cealaltă bază.",
+     "60": "Ai scăzut din 90°. B și C au suma 180°."
+    }
    },
    {
     "id": "m4g-m4",
@@ -104969,7 +108160,11 @@ window.BANK = {
     "t": "num",
     "q": "Un trapez are bazele de 18 cm și 12 cm. Câți centimetri are segmentul determinat de mijloacele diagonalelor?",
     "a": 3,
-    "e": "(18 − 12) : 2 = 3 cm."
+    "e": "(18 − 12) : 2 = 3 cm.",
+    "g": {
+     "15": "Ai calculat linia mijlocie. Segmentul dintre mijloacele diagonalelor e jumătate din diferența bazelor.",
+     "6": "6 cm este diferența bazelor. Mai împarte la 2."
+    }
    },
    {
     "id": "m4g-m6",
@@ -104978,7 +108173,12 @@ window.BANK = {
     "t": "num",
     "q": "Linia mijlocie a unui trapez are 20 cm, iar baza mare 28 cm. Câți centimetri are baza mică?",
     "a": 12,
-    "e": "(28 + b) : 2 = 20 ⇒ b = 40 − 28 = 12 cm."
+    "e": "(28 + b) : 2 = 20 ⇒ b = 40 − 28 = 12 cm.",
+    "g": {
+     "24": "Ai făcut media dintre 20 și 28. Aici 20 e deja media bazelor.",
+     "8": "8 cm este diferența. Baza mică e la fel de departe de 20, dar în partea cealaltă.",
+     "40": "40 cm este suma bazelor. Mai scade baza mare."
+    }
    },
    {
     "id": "m4g-1",
@@ -104987,7 +108187,11 @@ window.BANK = {
     "t": "num",
     "q": "Trapezul are bazele de 15 cm și 9 cm. Câți centimetri are linia mijlocie?",
     "a": 12,
-    "e": "(15 + 9) : 2 = 12 cm."
+    "e": "(15 + 9) : 2 = 12 cm.",
+    "g": {
+     "24": "24 cm este suma bazelor. Mai împarte la 2.",
+     "3": "Ai scăzut bazele. Linia mijlocie este jumătate din suma lor."
+    }
    },
    {
     "id": "m4g-2",
@@ -104996,7 +108200,12 @@ window.BANK = {
     "t": "num",
     "q": "Segmentul dintre mijloacele diagonalelor unui trapez are 6 cm, iar baza mare 28 cm. Câți centimetri are baza mică?",
     "a": 16,
-    "e": "(28 − b) : 2 = 6 ⇒ 28 − b = 12 ⇒ b = 16 cm."
+    "e": "(28 − b) : 2 = 6 ⇒ 28 − b = 12 ⇒ b = 16 cm.",
+    "g": {
+     "22": "Ai scăzut 6 o singură dată. Segmentul este jumătate din diferența bazelor.",
+     "12": "12 cm este diferența bazelor. Mai scade-o din baza mare.",
+     "40": "Ai adunat. Baza mică e mai scurtă decât 28 cm."
+    }
    },
    {
     "id": "m4g-3",
@@ -105005,7 +108214,12 @@ window.BANK = {
     "t": "num",
     "q": "În trapezul isoscel ABCD (AB ∥ CD), ∢A = 4 · ∢D. Câte grade are ∢A?",
     "a": 144,
-    "e": "∢A + ∢D = 180° ⇒ 5 · ∢D = 180° ⇒ ∢D = 36°, ∢A = 144°."
+    "e": "∢A + ∢D = 180° ⇒ 5 · ∢D = 180° ⇒ ∢D = 36°, ∢A = 144°.",
+    "g": {
+     "36": "36° este unghiul D. A e de 4 ori mai mare.",
+     "240": "Ai împărțit la 3. Împreună sunt 4 + 1 părți.",
+     "45": "Ai împărțit 180° la 4. Împreună sunt 4 + 1 părți."
+    }
    },
    {
     "id": "m4g-4",
@@ -105014,7 +108228,8 @@ window.BANK = {
     "t": "tf",
     "q": "Într-un trapez isoscel, unghiurile alăturate unei baze sunt suplementare.",
     "a": false,
-    "e": "Unghiurile alăturate unei **baze** sunt **congruente**; suplementare sunt cele alăturate unei laturi neparalele."
+    "e": "Unghiurile alăturate unei **baze** sunt **congruente**; suplementare sunt cele alăturate unei laturi neparalele.",
+    "g": "Lângă aceeași bază, unghiurile unui trapez isoscel sunt egale. Suma 180° e lângă laturile neparalele."
    },
    {
     "id": "m4g-5",
@@ -105023,7 +108238,12 @@ window.BANK = {
     "t": "num",
     "q": "În trapezul isoscel ABCD, AB = 20 cm, CD = 8 cm și DE ⊥ AB (E ∈ AB). Câți centimetri are AE?",
     "a": 6,
-    "e": "AE = (AB − CD) : 2 = (20 − 8) : 2 = 6 cm."
+    "e": "AE = (AB − CD) : 2 = (20 − 8) : 2 = 6 cm.",
+    "g": {
+     "12": "12 cm este diferența bazelor. Ea se împarte egal în stânga și în dreapta.",
+     "10": "Ai luat jumătate din baza mare. Scade întâi baza mică.",
+     "14": "Ai făcut media bazelor. AE e doar bucata care depășește într-o parte."
+    }
    },
    {
     "id": "m4g-6",
@@ -105038,7 +108258,10 @@ window.BANK = {
      "imposibil"
     ],
     "a": 1,
-    "e": "Un unghi drept face o latură neparalelă perpendiculară pe baze: trapez dreptunghic (cu două unghiuri drepte)."
+    "e": "Un unghi drept face o latură neparalelă perpendiculară pe baze: trapez dreptunghic (cu două unghiuri drepte).",
+    "g": {
+     "0": "Isoscelul are laturile neparalele egale. Aici una e perpendiculară pe baze."
+    }
    },
    {
     "id": "m4g-7",
@@ -105047,7 +108270,11 @@ window.BANK = {
     "t": "num",
     "q": "În trapezul isoscel ABCD (AB ∥ CD), ∢A = 45°. Câte grade are unghiul dintre dreptele AD și BC?",
     "a": 90,
-    "e": "Prelungim AD și BC până se întâlnesc în P: în △PAB, ∢A = ∢B = 45°, deci ∢APB = 90°: AD ⊥ BC."
+    "e": "Prelungim AD și BC până se întâlnesc în P: în △PAB, ∢A = ∢B = 45°, deci ∢APB = 90°: AD ⊥ BC.",
+    "g": {
+     "45": "45° sunt unghiurile de la bază. Prelungește laturile: în triunghiul format, câte grade are al treilea unghi?",
+     "135": "Atâtea are un unghi de lângă baza mică. Prelungește laturile și uită-te la triunghiul format."
+    }
    },
    {
     "id": "m4g-8",
@@ -105090,7 +108317,12 @@ window.BANK = {
     "t": "num",
     "q": "Un drum cu panta de 10% parcurge 300 m pe orizontală. Câți metri urcă?",
     "a": 30,
-    "e": "10% din 300 m = 30 m."
+    "e": "10% din 300 m = 30 m.",
+    "g": {
+     "3000": "Ai uitat să împarți la 100. 10% înseamnă 10 m la fiecare 100 m.",
+     "3": "Ai împărțit la 100. 10% înseamnă o zecime.",
+     "10": "10 e procentul: câți metri urcă la 100 m. Drumul are 300 m."
+    }
    },
    {
     "id": "m7d-m2",
@@ -105114,7 +108346,11 @@ window.BANK = {
      "alăturată : opusă"
     ],
     "a": 0,
-    "e": "sin = opusă : ipotenuză."
+    "e": "sin = opusă : ipotenuză.",
+    "g": {
+     "1": "Alăturată : ipotenuză este cosinusul.",
+     "2": "Opusă : alăturată este tangenta. Sinusul folosește ipotenuza."
+    }
    },
    {
     "id": "m7d-m4",
@@ -105129,7 +108365,11 @@ window.BANK = {
      "4/3"
     ],
     "a": 0,
-    "e": "Cateta opusă lui C este AB = 3: sin C = 3/5."
+    "e": "Cateta opusă lui C este AB = 3: sin C = 3/5.",
+    "g": {
+     "1": "4/5 este cos C: AC e alăturată lui C. Sinusul cere cateta opusă, AB.",
+     "2": "3/4 este tg C. Sinusul se împarte la ipotenuză."
+    }
    },
    {
     "id": "m7d-m5",
@@ -105138,7 +108378,11 @@ window.BANK = {
     "t": "num",
     "q": "Dacă sin 25° = cos x°, câte grade are x?",
     "a": 65,
-    "e": "sin x = cos (90° − x): 90° − 25° = 65°."
+    "e": "sin x = cos (90° − x): 90° − 25° = 65°.",
+    "g": {
+     "25": "sin x = cos x doar la 45°. Unghiurile sunt complementare: împreună fac 90°.",
+     "155": "Ai scăzut din 180°. Unghiurile ascuțite ale triunghiului dreptunghic fac 90°."
+    }
    },
    {
     "id": "m7d-m6",
@@ -105162,7 +108406,11 @@ window.BANK = {
      "1"
     ],
     "a": 0,
-    "e": "În triunghiul cu unghiurile de 30° și 60°, cateta opusă lui 30° este jumătate din ipotenuză."
+    "e": "În triunghiul cu unghiurile de 30° și 60°, cateta opusă lui 30° este jumătate din ipotenuză.",
+    "g": {
+     "2": "√3/2 este sin 60°. La 30°, cateta opusă e jumătate din ipotenuză.",
+     "1": "√2/2 este sin 45°. La 30°, cateta opusă e jumătate din ipotenuză."
+    }
    },
    {
     "id": "m7d-m8",
@@ -105171,7 +108419,14 @@ window.BANK = {
     "t": "num",
     "q": "Cât este tg 45°?",
     "a": 1,
-    "e": "Catetele sunt egale: tg 45° = a : a = 1."
+    "e": "Catetele sunt egale: tg 45° = a : a = 1.",
+    "g": {
+     "0.5": "0,5 este sin 30°. Tangenta compară catetele, iar la 45° ele sunt egale.",
+     "45": "Ai lăsat unghiul. Tangenta este raportul catetelor, iar la 45° ele sunt egale.",
+     "0.71": "√2/2 este sin 45°. Tangenta compară catetele, iar la 45° ele sunt egale.",
+     "0.7": "√2/2 este sin 45°. Tangenta compară catetele, iar la 45° ele sunt egale.",
+     "0.707": "√2/2 este sin 45°. Tangenta compară catetele, iar la 45° ele sunt egale."
+    }
    },
    {
     "id": "m7d-m9",
@@ -105180,7 +108435,11 @@ window.BANK = {
     "t": "num",
     "q": "cos 72° = sin x°. Câte grade are x?",
     "a": 18,
-    "e": "cos 72° = sin (90° − 72°) = sin 18°."
+    "e": "cos 72° = sin (90° − 72°) = sin 18°.",
+    "g": {
+     "72": "sin x = cos x doar la 45°. Unghiurile sunt complementare: împreună fac 90°.",
+     "108": "Ai scăzut din 180°. Unghiurile ascuțite ale triunghiului dreptunghic fac 90°."
+    }
    },
    {
     "id": "m7d-m10",
@@ -105189,7 +108448,13 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, BC = 20 cm și sin B = 0,6. Câți centimetri are AC?",
     "a": 12,
-    "e": "AC = 0,6 · 20 = 12 cm."
+    "e": "AC = 0,6 · 20 = 12 cm.",
+    "g": {
+     "33.333333": "Ai împărțit. AC e o catetă, deci e mai scurtă decât ipotenuza: înmulțește.",
+     "33.3": "Ai împărțit. AC e o catetă, deci e mai scurtă decât ipotenuza: înmulțește.",
+     "33.33": "Ai împărțit. AC e o catetă, deci e mai scurtă decât ipotenuza: înmulțește.",
+     "16": "16 cm este AB, cealaltă catetă. Sinusul lui B dă cateta opusă, AC."
+    }
    },
    {
     "id": "m7d-1",
@@ -105198,7 +108463,13 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, ∢B = 30° și BC = 18 cm. Câți centimetri are AC?",
     "a": 9,
-    "e": "sin 30° = AC : BC = 1/2, deci AC = 9 cm."
+    "e": "sin 30° = AC : BC = 1/2, deci AC = 9 cm.",
+    "g": {
+     "36": "Ai dublat. AC e o catetă, deci e mai scurtă decât ipotenuza.",
+     "15.6": "Ai folosit cosinusul lui 30°. AC e opusă unghiului B, deci folosești sinusul.",
+     "15.59": "Ai folosit cosinusul lui 30°. AC e opusă unghiului B, deci folosești sinusul.",
+     "540": "Ai înmulțit cu unghiul. În calcul intră sinusul lui: sin 30° = 1/2."
+    }
    },
    {
     "id": "m7d-2",
@@ -105213,7 +108484,11 @@ window.BANK = {
      "8√2 cm"
     ],
     "a": 0,
-    "e": "cos 60° = AB : BC = 1/2, deci BC = 16 cm."
+    "e": "cos 60° = AB : BC = 1/2, deci BC = 16 cm.",
+    "g": {
+     "2": "Ai înjumătățit. BC e ipotenuza, deci e mai lungă decât AB.",
+     "1": "8√3 cm este AC, cealaltă catetă. Folosește cos 60° = AB : BC."
+    }
    },
    {
     "id": "m7d-3",
@@ -105231,7 +108506,12 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, AB = 24 cm și cos B = 12/13. Câți centimetri are AC?",
     "a": 10,
-    "e": "cos B = AB : BC ⇒ BC = 24 · 13 : 12 = 26; AC² = 676 − 576 = 100, deci AC = 10 cm."
+    "e": "cos B = AB : BC ⇒ BC = 24 · 13 : 12 = 26; AC² = 676 − 576 = 100, deci AC = 10 cm.",
+    "g": {
+     "26": "26 cm este ipotenuza BC. Mai aplică Pitagora pentru AC.",
+     "2": "Ai scăzut lungimile. La Pitagora se scad pătratele lor.",
+     "100": "100 este AC². Mai scoate rădăcina pătrată."
+    }
    },
    {
     "id": "m7d-5",
@@ -105240,7 +108520,13 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, AC = 10 cm și tg B = 5/12. Câți centimetri are perimetrul?",
     "a": 60,
-    "e": "tg B = AC : AB = 5/12 ⇒ AB = 24; BC = √(100 + 576) = 26; P = 10 + 24 + 26 = 60 cm."
+    "e": "tg B = AC : AB = 5/12 ⇒ AB = 24; BC = √(100 + 576) = 26; P = 10 + 24 + 26 = 60 cm.",
+    "g": {
+     "34": "Ai uitat ipotenuza. Perimetrul adună toate cele trei laturi.",
+     "68": "Ai adunat catetele ca să afli ipotenuza. Se adună pătratele lor.",
+     "26": "26 cm este ipotenuza. Mai adună cele trei laturi.",
+     "30": "Ai adunat 5, 12 și 13. Acestea sunt părțile; AC = 10 înseamnă că o parte are 2 cm."
+    }
    },
    {
     "id": "m7d-6",
@@ -105255,7 +108541,10 @@ window.BANK = {
      "2"
     ],
     "a": 1,
-    "e": "ctg x este inversa lui tg x."
+    "e": "ctg x este inversa lui tg x.",
+    "g": {
+     "0": "Se înmulțește un număr cu inversul lui, ca 3 · 1/3."
+    }
    },
    {
     "id": "m7d-7",
@@ -105270,7 +108559,11 @@ window.BANK = {
      "5/12"
     ],
     "a": 0,
-    "e": "Înălțimea din A are √(169 − 25) = 12 cm; în triunghiul dreptunghic format, sin B = 12/13."
+    "e": "Înălțimea din A are √(169 − 25) = 12 cm; în triunghiul dreptunghic format, sin B = 12/13.",
+    "g": {
+     "1": "5/13 este cos B: 5 e jumătatea bazei, alăturată lui B.",
+     "2": "Ai folosit toată baza. Sinusul cere înălțimea, cateta opusă lui B."
+    }
    },
    {
     "id": "m7d-8",
@@ -105313,7 +108606,14 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi dreptunghic are catetele de 9 cm și 12 cm. Câți centimetri are ipotenuza?",
     "a": 15,
-    "e": "81 + 144 = 225, iar √225 = 15."
+    "e": "81 + 144 = 225, iar √225 = 15.",
+    "g": {
+     "21": "Ai adunat catetele. La Pitagora se adună pătratele lor.",
+     "225": "225 este pătratul ipotenuzei. Mai scoate rădăcina pătrată.",
+     "7.937254": "Ai scăzut pătratele. Ipotenuza e latura cea mai lungă, deci le aduni.",
+     "7.9": "Ai scăzut pătratele. Ipotenuza e latura cea mai lungă, deci le aduni.",
+     "7.94": "Ai scăzut pătratele. Ipotenuza e latura cea mai lungă, deci le aduni."
+    }
    },
    {
     "id": "m7z-m2",
@@ -105328,7 +108628,12 @@ window.BANK = {
      "AB² = BC · CD"
     ],
     "a": 0,
-    "e": "Pătratul catetei = ipotenuza · proiecția catetei."
+    "e": "Pătratul catetei = ipotenuza · proiecția catetei.",
+    "g": {
+     "1": "Aceasta e teorema înălțimii: BD · CD = AD².",
+     "3": "CD e proiecția lui AC. Pentru AB iei proiecția de lângă B.",
+     "2": "Produsul dă pătratul catetei, nu cateta."
+    }
    },
    {
     "id": "m7z-m3",
@@ -105343,7 +108648,10 @@ window.BANK = {
      "tangenta"
     ],
     "a": 1,
-    "e": "AD² = 3 · 12 = 36, deci AD = 6."
+    "e": "AD² = 3 · 12 = 36, deci AD = 6.",
+    "g": {
+     "0": "Teorema catetei cere și ipotenuza și dă o catetă. Aici cauți înălțimea."
+    }
    },
    {
     "id": "m7z-m4",
@@ -105352,7 +108660,8 @@ window.BANK = {
     "t": "tf",
     "q": "Teorema lui Pitagora se poate aplica în orice triunghi.",
     "a": false,
-    "e": "Corect: doar în triunghiul dreptunghic."
+    "e": "Corect: doar în triunghiul dreptunghic.",
+    "g": "În alte triunghiuri, a² + b² iese mai mare sau mai mic decât c²."
    },
    {
     "id": "m7z-m5",
@@ -105361,7 +108670,11 @@ window.BANK = {
     "t": "num",
     "q": "Un hexagon regulat este înscris într-un cerc cu raza de 10 cm. Câți centimetri are perimetrul?",
     "a": 60,
-    "e": "Latura = R = 10 cm; P = 6 · 10 = 60 cm."
+    "e": "Latura = R = 10 cm; P = 6 · 10 = 60 cm.",
+    "g": {
+     "120": "Ai folosit diametrul ca latură. La hexagonul regulat, latura e egală cu raza.",
+     "40": "Ai luat 4 laturi. Hexagonul are 6."
+    }
    },
    {
     "id": "m7z-m6",
@@ -105370,7 +108683,15 @@ window.BANK = {
     "t": "num",
     "q": "Cât este sin 30° + cos 60° + tg 45°?",
     "a": 2,
-    "e": "1/2 + 1/2 + 1 = 2."
+    "e": "1/2 + 1/2 + 1 = 2.",
+    "g": {
+     "1": "Ai uitat un termen. Sunt trei: sin 30°, cos 60° și tg 45°.",
+     "1.5": "Una dintre valori e greșită. Verifică tg 45°: la 45°, catetele sunt egale.",
+     "135": "Ai adunat unghiurile. Se adună valorile funcțiilor.",
+     "2.4": "Ai folosit pentru cos 60° valoarea lui cos 30°. Cosinusul lui 60° este cât sinusul lui 30°.",
+     "2.37": "Ai folosit pentru cos 60° valoarea lui cos 30°. Cosinusul lui 60° este cât sinusul lui 30°.",
+     "2.366": "Ai folosit pentru cos 60° valoarea lui cos 30°. Cosinusul lui 60° este cât sinusul lui 30°."
+    }
    },
    {
     "id": "m7z-m7",
@@ -105379,7 +108700,14 @@ window.BANK = {
     "t": "num",
     "q": "Un trapez isoscel are bazele de 6 cm și 18 cm, iar laturile neparalele de 10 cm. Câți centimetri are înălțimea?",
     "a": 8,
-    "e": "Segmentul de pe baza mare: 6 cm; h² = 100 − 36 = 64."
+    "e": "Segmentul de pe baza mare: 6 cm; h² = 100 − 36 = 64.",
+    "g": {
+     "64": "64 este pătratul înălțimii. Mai scoate rădăcina pătrată.",
+     "4": "Ai scăzut lungimile. La Pitagora se scad pătratele lor.",
+     "11.661904": "Ai adunat pătratele. Latura de 10 cm e ipotenuza, deci scazi.",
+     "11.7": "Ai adunat pătratele. Latura de 10 cm e ipotenuza, deci scazi.",
+     "11.66": "Ai adunat pătratele. Latura de 10 cm e ipotenuza, deci scazi."
+    }
    },
    {
     "id": "m7z-m8",
@@ -105388,7 +108716,12 @@ window.BANK = {
     "t": "num",
     "q": "Rombul ABCD are diagonalele de 18 cm și 24 cm. Câți centimetri are latura?",
     "a": 15,
-    "e": "9² + 12² = 225, iar √225 = 15."
+    "e": "9² + 12² = 225, iar √225 = 15.",
+    "g": {
+     "30": "Ai folosit diagonalele întregi. În triunghi intră jumătățile lor.",
+     "21": "Ai adunat jumătățile. La Pitagora se adună pătratele lor.",
+     "225": "225 este pătratul laturii. Mai scoate rădăcina pătrată."
+    }
    },
    {
     "id": "m7z-1",
@@ -105397,7 +108730,13 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, AD ⊥ BC, BC = 25 cm și CD = 16 cm. Câți centimetri are AC?",
     "a": 20,
-    "e": "AC² = BC · CD = 400, deci AC = 20 cm."
+    "e": "AC² = BC · CD = 400, deci AC = 20 cm.",
+    "g": {
+     "400": "400 este AC². Mai scoate rădăcina pătrată.",
+     "12": "Ai folosit teorema înălțimii, cu 9 · 16. Pentru catetă înmulțești cu toată ipotenuza.",
+     "15": "15 cm este AB. Lui AC îi corespunde proiecția CD.",
+     "20.5": "Ai făcut media aritmetică. Cateta este media geometrică: înmulțești, apoi radical."
+    }
    },
    {
     "id": "m7z-2",
@@ -105406,7 +108745,14 @@ window.BANK = {
     "t": "num",
     "q": "Un triunghi dreptunghic are ipotenuza de 41 cm și o catetă de 9 cm. Câți centimetri are cealaltă catetă?",
     "a": 40,
-    "e": "1681 − 81 = 1600, deci 40 cm."
+    "e": "1681 − 81 = 1600, deci 40 cm.",
+    "g": {
+     "32": "Ai scăzut lungimile. La Pitagora se scad pătratele lor.",
+     "1600": "1 600 este pătratul catetei. Mai scoate rădăcina pătrată.",
+     "41.976184": "Ai adunat pătratele. 41 e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "42": "Ai adunat pătratele. 41 e ipotenuza, deci scazi pătratul catetei din al ei.",
+     "41.98": "Ai adunat pătratele. 41 e ipotenuza, deci scazi pătratul catetei din al ei."
+    }
    },
    {
     "id": "m7z-3",
@@ -105415,7 +108761,12 @@ window.BANK = {
     "t": "num",
     "q": "Înălțimea pe ipotenuză are 12 cm, iar proiecția unei catete este de 8 cm. Câți centimetri are proiecția celeilalte catete?",
     "a": 18,
-    "e": "144 = 8 · CD ⇒ CD = 18 cm."
+    "e": "144 = 8 · CD ⇒ CD = 18 cm.",
+    "g": {
+     "1.5": "Ai uitat să ridici înălțimea la pătrat: 12² = 8 · CD.",
+     "4": "Ai scăzut. Pătratul înălțimii este produsul proiecțiilor.",
+     "144": "144 este pătratul înălțimii. Mai împarte la proiecția cunoscută."
+    }
    },
    {
     "id": "m7z-4",
@@ -105433,7 +108784,13 @@ window.BANK = {
     "t": "num",
     "q": "În ΔABC, ∢A = 90°, AB = 16 cm și tg B = 3/4. Câți centimetri are AC?",
     "a": 12,
-    "e": "tg B = AC : AB ⇒ AC = 16 · 3 : 4 = 12 cm."
+    "e": "tg B = AC : AB ⇒ AC = 16 · 3 : 4 = 12 cm.",
+    "g": {
+     "21.333333": "Ai răsturnat raportul. tg B = opusă : alăturată, adică AC : AB.",
+     "21.3": "Ai răsturnat raportul. tg B = opusă : alăturată, adică AC : AB.",
+     "21.33": "Ai răsturnat raportul. tg B = opusă : alăturată, adică AC : AB.",
+     "20": "20 cm este ipotenuza BC. Se cere cateta AC."
+    }
    },
    {
     "id": "m7z-6",
@@ -105448,7 +108805,10 @@ window.BANK = {
      "echilateral"
     ],
     "a": 0,
-    "e": "81 + 144 = 225 = 15²."
+    "e": "81 + 144 = 225 = 15².",
+    "g": {
+     "2": "Verifică: 81 + 144 = 225, exact cât 15²."
+    }
    },
    {
     "id": "m7z-7",
@@ -105457,7 +108817,12 @@ window.BANK = {
     "t": "num",
     "q": "Un dreptunghi are laturile de 15 cm și 20 cm. Câți centimetri are diagonala?",
     "a": 25,
-    "e": "225 + 400 = 625, deci 25 cm."
+    "e": "225 + 400 = 625, deci 25 cm.",
+    "g": {
+     "35": "Ai adunat laturile. Diagonala e ipotenuză: se adună pătratele laturilor.",
+     "625": "625 este pătratul diagonalei. Mai scoate rădăcina pătrată.",
+     "300": "Ai calculat aria. Diagonala se află cu Pitagora."
+    }
    },
    {
     "id": "m7z-8",
@@ -105509,7 +108874,8 @@ window.BANK = {
     "t": "tf",
     "q": "Orice două dreptunghiuri sunt figuri asemenea.",
     "a": false,
-    "e": "Un dreptunghi 2 × 4 și unul 2 × 3 au toate unghiurile drepte, dar laturile lor nu sunt proporționale."
+    "e": "Un dreptunghi 2 × 4 și unul 2 × 3 au toate unghiurile drepte, dar laturile lor nu sunt proporționale.",
+    "g": "Unghiurile sunt egale, dar și laturile trebuie să fie proporționale: compară o foaie și un bilet lung."
    },
    {
     "id": "m6c-m3",
@@ -105518,7 +108884,12 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △DEF, ∢A = 45° și ∢B = 50°. Câte grade are ∢F?",
     "a": 85,
-    "e": "∢C = 180° − 45° − 50° = 85°, iar ∢F ≡ ∢C."
+    "e": "∢C = 180° − 45° − 50° = 85°, iar ∢F ≡ ∢C.",
+    "g": {
+     "95": "95° este suma unghiurilor A și B. Mai scade din 180°.",
+     "45": "F e al treilea unghi, deci corespunde lui C, nu lui A.",
+     "50": "F e al treilea unghi, deci corespunde lui C, nu lui B."
+    }
    },
    {
     "id": "m6c-m4",
@@ -105527,7 +108898,12 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △MNP, AB = 6 cm, BC = 9 cm și AB / MN = 3. Câți centimetri are NP?",
     "a": 3,
-    "e": "Raportul de la △MNP la △ABC este 1 / 3: NP = BC : 3 = 3 cm."
+    "e": "Raportul de la △MNP la △ABC este 1 / 3: NP = BC : 3 = 3 cm.",
+    "g": {
+     "27": "Ai înmulțit. AB e mai lungă decât MN, deci triunghiul MNP e cel mic.",
+     "2": "Ai calculat MN. NP corespunde lui BC.",
+     "6": "Ai scăzut raportul. Un raport cere o împărțire."
+    }
    },
    {
     "id": "m6c-m5",
@@ -105551,7 +108927,10 @@ window.BANK = {
      "nu putem spune nimic"
     ],
     "a": 1,
-    "e": "Asemănarea este tranzitivă: două triunghiuri asemenea cu un al treilea sunt asemenea între ele."
+    "e": "Asemănarea este tranzitivă: două triunghiuri asemenea cu un al treilea sunt asemenea între ele.",
+    "g": {
+     "0": "Congruente ar cere și aceeași mărime. Asemănarea păstrează doar forma."
+    }
    },
    {
     "id": "m6c-m7",
@@ -105560,7 +108939,12 @@ window.BANK = {
     "t": "num",
     "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 4 cm, AB = 10 cm și DE = 6 cm. Câți centimetri are BC?",
     "a": 15,
-    "e": "△ADE ∼ △ABC: 4 / 10 = 6 / BC ⇒ BC = 15 cm."
+    "e": "△ADE ∼ △ABC: 4 / 10 = 6 / BC ⇒ BC = 15 cm.",
+    "g": {
+     "2.4": "Ai înmulțit cu 4/10. BC e în triunghiul mare, deci e mai lungă decât DE.",
+     "9": "Ai folosit AD / DB. Pentru DE și BC, compari AD cu latura întreagă AB.",
+     "12": "Ai adunat 6, cât e diferența dintre AB și AD. Contează raportul, nu diferența."
+    }
    },
    {
     "id": "m6c-m8",
@@ -105569,7 +108953,12 @@ window.BANK = {
     "t": "num",
     "q": "DE ∥ BC, △ADE ∼ △ABC cu AD / AB = 2 / 3. Perimetrul lui △ADE este 18 cm. Câți centimetri are perimetrul lui △ABC?",
     "a": 27,
-    "e": "Perimetrele sunt în același raport ca laturile: 18 : 2 · 3 = 27 cm."
+    "e": "Perimetrele sunt în același raport ca laturile: 18 : 2 · 3 = 27 cm.",
+    "g": {
+     "12": "Ai înmulțit cu 2/3. ABC e triunghiul mare, deci are perimetrul mai mare.",
+     "40.5": "Ai folosit pătratul raportului, ca la arii. Perimetrele au același raport ca laturile.",
+     "36": "Ai dublat. Raportul este 2 / 3, deci perimetrul mic are 2 părți din 3."
+    }
    },
    {
     "id": "m6c-1",
@@ -105578,7 +108967,12 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △DEF, AB = 20 cm, AC = 12 cm și DE = 30 cm. Câți centimetri are DF?",
     "a": 18,
-    "e": "Raportul DE / AB = 30 / 20 = 3 / 2; DF este omoloaga lui AC: DF = 3 / 2 · 12 = 18 cm."
+    "e": "Raportul DE / AB = 30 / 20 = 3 / 2; DF este omoloaga lui AC: DF = 3 / 2 · 12 = 18 cm.",
+    "g": {
+     "8": "Ai împărțit la 3/2. DEF e triunghiul mare: 30 față de 20.",
+     "22": "Ai adunat 10, cât e diferența dintre DE și AB. Contează raportul, nu diferența.",
+     "50": "Ai corespondat greșit laturile. DF corespunde lui AC, nu lui AB."
+    }
    },
    {
     "id": "m6c-2",
@@ -105587,7 +108981,12 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △MNP, ∢A = 60° și ∢B = 80°. Câte grade are ∢P?",
     "a": 40,
-    "e": "∢C = 180° − 60° − 80° = 40° și ∢P ≡ ∢C."
+    "e": "∢C = 180° − 60° − 80° = 40° și ∢P ≡ ∢C.",
+    "g": {
+     "140": "140° este suma unghiurilor A și B. Mai scade din 180°.",
+     "60": "P e al treilea unghi, deci corespunde lui C, nu lui A.",
+     "80": "P e al treilea unghi, deci corespunde lui C, nu lui B."
+    }
    },
    {
     "id": "m6c-3",
@@ -105596,7 +108995,11 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △DEF, perimetrul lui △ABC este 24 cm și DE / AB = 3 / 2. Câți centimetri are perimetrul lui △DEF?",
     "a": 36,
-    "e": "Perimetrele sunt în raportul laturilor: 24 · 3 : 2 = 36 cm."
+    "e": "Perimetrele sunt în raportul laturilor: 24 · 3 : 2 = 36 cm.",
+    "g": {
+     "16": "Ai împărțit la 3/2. DE e mai lungă decât AB, deci și perimetrul crește.",
+     "54": "Ai folosit pătratul raportului, ca la arii. Perimetrele au același raport ca laturile."
+    }
    },
    {
     "id": "m6c-4",
@@ -105605,7 +109008,8 @@ window.BANK = {
     "t": "tf",
     "q": "Dacă △ABC ∼ △A′B′C′, atunci ∢A ≡ ∢B′.",
     "a": false,
-    "e": "Unghiurile congruente sunt cele corespunzătoare: ∢A ≡ ∢A′, ∢B ≡ ∢B′, ∢C ≡ ∢C′."
+    "e": "Unghiurile congruente sunt cele corespunzătoare: ∢A ≡ ∢A′, ∢B ≡ ∢B′, ∢C ≡ ∢C′.",
+    "g": "Ordinea literelor contează: A corespunde primei litere din al doilea triunghi."
    },
    {
     "id": "m6c-5",
@@ -105614,7 +109018,14 @@ window.BANK = {
     "t": "num",
     "q": "DE ∥ BC, D ∈ AB, E ∈ AC, AD = 6 cm, DB = 12 cm și DE = 4 cm. Câți centimetri are BC?",
     "a": 12,
-    "e": "AB = 18 cm, △ADE ∼ △ABC cu raport 6 / 18 = 1 / 3, deci BC = 3 · 4 = 12 cm."
+    "e": "AB = 18 cm, △ADE ∼ △ABC cu raport 6 / 18 = 1 / 3, deci BC = 3 · 4 = 12 cm.",
+    "g": {
+     "8": "Ai folosit AD / DB. Pentru DE și BC, compari AD cu latura întreagă AB.",
+     "1.333333": "Ai împărțit la 3. BC e în triunghiul mare, deci e mai lungă decât DE.",
+     "1.3": "Ai împărțit la 3. BC e în triunghiul mare, deci e mai lungă decât DE.",
+     "1.33": "Ai împărțit la 3. BC e în triunghiul mare, deci e mai lungă decât DE.",
+     "16": "Ai adunat lungimea lui DB. Contează raportul AD / AB, nu diferența."
+    }
    },
    {
     "id": "m6c-6",
@@ -105629,7 +109040,10 @@ window.BANK = {
      "△ADE ∼ △BCE"
     ],
     "a": 0,
-    "e": "Vârfurilor A, D, E le corespund A, B, C: ∢ADE ≡ ∢ABC și ∢AED ≡ ∢ACB."
+    "e": "Vârfurilor A, D, E le corespund A, B, C: ∢ADE ≡ ∢ABC și ∢AED ≡ ∢ACB.",
+    "g": {
+     "1": "Ordinea contează: D e pe AB, deci îi corespunde lui B, nu lui C."
+    }
    },
    {
     "id": "m6c-7",
@@ -105673,7 +109087,11 @@ window.BANK = {
     "t": "num",
     "q": "△ABC ∼ △BCA și AB = 7 cm. Câți centimetri are perimetrul lui △ABC?",
     "a": 21,
-    "e": "△ABC ∼ △BCA ⇒ toate unghiurile sunt congruente ⇒ triunghiul este echilateral: P = 3 · 7 = 21 cm."
+    "e": "△ABC ∼ △BCA ⇒ toate unghiurile sunt congruente ⇒ triunghiul este echilateral: P = 3 · 7 = 21 cm.",
+    "g": {
+     "7": "Atât are o latură. Perimetrul adună toate cele trei laturi.",
+     "14": "Ai luat două laturi, ca la isoscel. Din asemănare, toate trei unghiurile sunt egale."
+    }
    }
   ],
   "unit": "matematica-7-u6"
@@ -105690,7 +109108,8 @@ window.BANK = {
     "t": "tf",
     "q": "Unghiul AOB, cu O centrul cercului, este un unghi înscris în cerc.",
     "a": false,
-    "e": "Are vârful în centru, nu pe cerc: este unghi la centru."
+    "e": "Are vârful în centru, nu pe cerc: este unghi la centru.",
+    "g": "Unghiul înscris are vârful pe cerc. O este centrul."
    },
    {
     "id": "m5b-m9",
@@ -105699,7 +109118,8 @@ window.BANK = {
     "t": "tf",
     "q": "B și C sunt pe cercul de centru O. Unghiul OBC este înscris în cerc.",
     "a": true,
-    "e": "Latura BO este o semidreaptă care conține diametrul care pleacă din B, iar BC este coardă: unghiul este înscris."
+    "e": "Latura BO este o semidreaptă care conține diametrul care pleacă din B, iar BC este coardă: unghiul este înscris.",
+    "g": "O e centrul, dar vârful unghiului este B, care e pe cerc."
    },
    {
     "id": "m5b-m2",
@@ -105717,7 +109137,12 @@ window.BANK = {
     "t": "num",
     "q": "Arcul BC cuprins între laturile unghiului înscris BAC are 110°. Câte grade are ∢BAC?",
     "a": 55,
-    "e": "110° : 2 = 55°."
+    "e": "110° : 2 = 55°.",
+    "g": {
+     "110": "Aceeași măsură cu arcul are unghiul la centru. Aici vârful e pe cerc.",
+     "220": "Ai dublat. Unghiul înscris e mai mic decât arcul lui.",
+     "70": "Ai scăzut din 180°. Unghiul înscris se află direct din arcul lui."
+    }
    },
    {
     "id": "m5b-m4",
@@ -105726,7 +109151,11 @@ window.BANK = {
     "t": "num",
     "q": "În C(O, r), unghiul înscris ABC are 40°. Câte grade are unghiul la centru AOC?",
     "a": 80,
-    "e": "∢AOC = ◠AC = 2 · 40° = 80°."
+    "e": "∢AOC = ◠AC = 2 · 40° = 80°.",
+    "g": {
+     "40": "Atâtea are unghiul de pe cerc. Cel cu vârful în centru vede același arc, dar de mai aproape.",
+     "20": "Ai împărțit la 2. Unghiul la centru e mai mare decât cel înscris."
+    }
    },
    {
     "id": "m5b-m5",
@@ -105735,7 +109164,11 @@ window.BANK = {
     "t": "num",
     "q": "A, B, C, D sunt pe un cerc, în această ordine, și ∢BAC = 30°. Câte grade are ∢BDC?",
     "a": 30,
-    "e": "Ambele unghiuri subîntind arcul BC, deci sunt congruente."
+    "e": "Ambele unghiuri subîntind arcul BC, deci sunt congruente.",
+    "g": {
+     "60": "60° are arcul BC. Unghiul BDC e tot înscris, deci e jumătate din arc.",
+     "150": "Ai scăzut din 180°. A și D sunt de aceeași parte a lui BC și văd același arc."
+    }
    },
    {
     "id": "m5b-m6",
@@ -105744,7 +109177,11 @@ window.BANK = {
     "t": "num",
     "q": "AB este diametru, iar C este un punct al cercului. Câte grade are ∢ACB?",
     "a": 90,
-    "e": "Unghi înscris în semicerc: 90°."
+    "e": "Unghi înscris în semicerc: 90°.",
+    "g": {
+     "180": "180° are arcul, un semicerc. Unghiul e înscris, deci e jumătate din arc.",
+     "45": "Ai împărțit de două ori la 2. Arcul are 180°, iar unghiul e jumătate din el."
+    }
    },
    {
     "id": "m5b-m7",
@@ -105753,7 +109190,12 @@ window.BANK = {
     "t": "num",
     "q": "Patrulaterul ABCD are vârfurile pe un cerc și ∢A = 72°. Câte grade are ∢C?",
     "a": 108,
-    "e": "Unghiurile opuse sunt suplementare: 180° − 72° = 108°."
+    "e": "Unghiurile opuse sunt suplementare: 180° − 72° = 108°.",
+    "g": {
+     "72": "A și C sunt opuse. Sunt egale la paralelogram, dar aici știi doar că vârfurile sunt pe cerc.",
+     "144": "Ai dublat. 144° este arcul văzut de A. Celălalt arc e restul cercului.",
+     "288": "Ai scăzut din 360°. Unghiurile opuse au suma 180°."
+    }
    },
    {
     "id": "m5b-m8",
@@ -105762,7 +109204,12 @@ window.BANK = {
     "t": "num",
     "q": "Arcele mici AB, AC, BC sunt proporționale cu 9, 12 și 15. Câte grade are ∢A al triunghiului ABC?",
     "a": 75,
-    "e": "36k = 360°, k = 10°; ◠BC = 150°, ∢A = 75°."
+    "e": "36k = 360°, k = 10°; ◠BC = 150°, ∢A = 75°.",
+    "g": {
+     "150": "150° este arcul BC. Unghiul A e înscris, deci e jumătate din arc.",
+     "60": "Ai luat arcul AC. Unghiul A vede arcul opus lui, BC.",
+     "45": "Ai luat arcul AB. Unghiul A vede arcul opus lui, BC."
+    }
    },
    {
     "id": "m5b-1",
@@ -105771,7 +109218,11 @@ window.BANK = {
     "t": "num",
     "q": "Pe cerc, ◠AB = 120° (arcul care nu conține C). Câte grade are ∢ACB?",
     "a": 60,
-    "e": "120° : 2 = 60°."
+    "e": "120° : 2 = 60°.",
+    "g": {
+     "120": "Aceeași măsură cu arcul are unghiul la centru. C e pe cerc.",
+     "240": "Ai dublat sau ai luat arcul mare. Unghiul înscris e jumătate din arcul mic."
+    }
    },
    {
     "id": "m5b-2",
@@ -105786,7 +109237,12 @@ window.BANK = {
      "60° sau 240°"
     ],
     "a": 2,
-    "e": "Dacă C e pe arcul mare, ∢ACB = 60°; dacă C e pe arcul mic, vede arcul de 240°: ∢ACB = 120°."
+    "e": "Dacă C e pe arcul mare, ∢ACB = 60°; dacă C e pe arcul mic, vede arcul de 240°: ∢ACB = 120°.",
+    "g": {
+     "0": "Atât are când C e pe arcul mare. Dar C poate fi și pe arcul mic.",
+     "1": "Atât are când C e pe arcul mic. Dar C poate fi și pe arcul mare.",
+     "3": "240° este arcul mare, nu un unghi al unui triunghi. Împarte-l la 2."
+    }
    },
    {
     "id": "m5b-3",
@@ -105795,7 +109251,12 @@ window.BANK = {
     "t": "num",
     "q": "A, B, C, D sunt pe cerc, în această ordine, cu ◠AB = 60° și ◠BC = ◠CD = ◠DA. Câte grade are ∢BCD?",
     "a": 80,
-    "e": "◠BC = ◠CD = ◠DA = (360° − 60°) : 3 = 100°. ∢BCD subîntinde arcul BAD = 100° + 60° = 160°, deci are 80°."
+    "e": "◠BC = ◠CD = ◠DA = (360° − 60°) : 3 = 100°. ∢BCD subîntinde arcul BAD = 100° + 60° = 160°, deci are 80°.",
+    "g": {
+     "160": "160° este arcul văzut de unghi. Unghiul e înscris, deci mai împarte la 2.",
+     "100": "100° este unul dintre arce. Unghiul C vede arcul BAD, format din două arce.",
+     "50": "Ai luat doar arcul AD. Unghiul C vede tot arcul BAD."
+    }
    },
    {
     "id": "m5b-4",
@@ -105813,7 +109274,8 @@ window.BANK = {
     "t": "tf",
     "q": "În orice patrulater convex, suma unghiurilor opuse este 180°.",
     "a": false,
-    "e": "Doar dacă patrulaterul are toate vârfurile pe un cerc."
+    "e": "Doar dacă patrulaterul are toate vârfurile pe un cerc.",
+    "g": "La un trapez oarecare nu merge. E adevărat doar când vârfurile sunt pe un cerc."
    },
    {
     "id": "m5b-6",
@@ -105822,7 +109284,11 @@ window.BANK = {
     "t": "num",
     "q": "Patrulaterul ABCD are vârfurile pe cercul C(O, r), ∢ACB = 32° și ∢ABD = 58°. Câte grade are arcul BAD (care conține A)?",
     "a": 180,
-    "e": "◠AB = 64°, ◠AD = 116°, deci ◠BAD = 180°: BD este diametru."
+    "e": "◠AB = 64°, ◠AD = 116°, deci ◠BAD = 180°: BD este diametru.",
+    "g": {
+     "90": "90° este suma celor două unghiuri. Arcele sunt duble.",
+     "122": "Ai dublat doar primul unghi. Fiecare arc e dublul unghiului înscris."
+    }
    },
    {
     "id": "m5b-7",
@@ -105831,7 +109297,12 @@ window.BANK = {
     "t": "num",
     "q": "Coardele AD și BC se taie în P, în interiorul cercului. ◠AB = 70° și ◠CD = 50°. Câte grade are ∢APB?",
     "a": 60,
-    "e": "Vârf în interior: (70° + 50°) : 2 = 60°."
+    "e": "Vârf în interior: (70° + 50°) : 2 = 60°.",
+    "g": {
+     "120": "120° este suma arcelor. Mai împarte la 2.",
+     "10": "Ai scăzut arcele. Scăzi când vârful e în afara cercului; aici e în interior.",
+     "35": "Ai folosit doar arcul AB. P e în interior, deci intră ambele arce."
+    }
    },
    {
     "id": "m5b-8",

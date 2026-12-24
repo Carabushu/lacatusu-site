@@ -108,15 +108,15 @@ surse:
 linkuri_subsol:
 - [metale-nemetale.html, "Lecția următoare: Metale și nemetale. Aliaje"]
 intrebari:
-- {id: "u5a-m1", at: simple, sec: simple, t: mcq, q: "Care e substanță simplă?", o: ["CO₂", "N₂", "NH₃", "H₂O"], a: 1, e: "N₂ are doar azot."}
+- {id: "u5a-m1", at: simple, sec: simple, t: mcq, q: "Care e substanță simplă?", o: ["CO₂", "N₂", "NH₃", "H₂O"], a: 1, e: "N₂ are atomi dintr-un singur element, azotul.", g: {0: "CO₂ are două elemente, carbon și oxigen, deci e compusă."}}
 - {id: "u5a-m2", at: simple, sec: simple, t: tf, q: "Formula substanței simple clor este Cl₂.", a: true, e: "Moleculă cu doi atomi."}
-- {id: "u5a-m3", at: alotropie, sec: alotropie, t: mcq, q: "Diamantul și grafitul sunt:", o: ["compuși", "forme alotropice ale carbonului", "săruri", "oxizi"], a: 1, e: "Alotropie."}
-- {id: "u5a-m4", at: alotropie, sec: alotropie, t: num, q: "Câți moli sunt în 24 g de carbon (C = 12)?", a: 2, e: "n = 24 / 12 = 2 mol."}
-- {id: "u5a-1", at: final, sec: simple, t: mcq, q: "Substanțele simple sunt formate din atomii:", o: ["a două elemente", "unui singur element", "mai multor substanțe", "unui amestec"], a: 1, e: "Definiția."}
+- {id: "u5a-m3", at: alotropie, sec: alotropie, t: mcq, q: "Diamantul și grafitul sunt:", o: ["compuși", "forme alotropice ale carbonului", "săruri", "oxizi"], a: 1, e: "Forme alotropice: același element, cu atomii așezați diferit.", g: {0: "Compus ar însemna mai multe elemente. Amândouă sunt doar din carbon."}}
+- {id: "u5a-m4", at: alotropie, sec: alotropie, t: num, q: "Câți moli sunt în 24 g de carbon (C = 12)?", a: 2, e: "n = 24 / 12 = 2 mol.", g: {288: "Ai înmulțit. Numărul de moli este masa împărțită la masa unui mol.", 0.5: "Ai împărțit invers. Împarte masa dată la masa unui mol.", 12: "12 g cântărește un mol. Întrebarea este câți moli intră în 24 g."}}
+- {id: "u5a-1", at: final, sec: simple, t: mcq, q: "Substanțele simple sunt formate din atomii:", o: ["a două elemente", "unui singur element", "mai multor substanțe", "unui amestec"], a: 1, e: "Simplă înseamnă un singur element, oricâți atomi ar avea molecula.", g: {0: "Din două elemente sunt substanțele compuse."}}
 - {id: "u5a-2", at: final, sec: simple, t: tf, q: "Majoritatea elementelor se găsesc în natură în substanțe compuse.", a: true, e: "Câteva sunt libere (O, N, S, C, Ag, Au)."}
 - {id: "u5a-3", at: final, sec: simple, t: match, q: "Asociază substanța cu formula.", pairs: [["fosfor", "P₄"], ["clor", "Cl₂"], ["cupru", "Cu"], ["neon", "Ne"]], e: "Xₙ: n = 1, 2 sau 4."}
-- {id: "u5a-4", at: final, sec: simple, t: mcq, q: "Care substanță e compusă?", o: ["Ag", "FeS", "O₂", "P₄"], a: 1, e: "Fier și sulf."}
-- {id: "u5a-5", at: final, sec: alotropie, t: tf, q: "Ozonul și oxigenul sunt forme alotropice ale aceluiași element.", a: true, e: "O₃ și O₂."}
-- {id: "u5a-6", at: final, sec: alotropie, t: mcq, q: "Ozonul reține din radiațiile Soarelui:", o: ["infraroșii", "ultraviolete", "vizibile", "radio"], a: 1, e: "Filtru pentru ultraviolete."}
-- {id: "u5a-7", at: final, sec: alotropie, t: num, q: "Câți moli de carbon (C = 12) sunt în 12 g?", a: 1, e: "12 / 12 = 1 mol."}
-- {id: "u5a-8", at: final, sec: alotropie, t: tf, q: "Diamantul conduce curentul electric.", a: false, e: "Corect: grafitul conduce curentul; diamantul, nu."}
+- {id: "u5a-4", at: final, sec: simple, t: mcq, q: "Care substanță e compusă?", o: ["Ag", "FeS", "O₂", "P₄"], a: 1, e: "FeS are două elemente, fier și sulf.", g: {3: "P₄ are patru atomi, dar toți de fosfor. Compus cere elemente diferite.", 2: "O₂ are doi atomi, dar din același element."}}
+- {id: "u5a-5", at: final, sec: alotropie, t: tf, q: "Ozonul și oxigenul sunt forme alotropice ale aceluiași element.", a: true, e: "Amândouă sunt doar din oxigen: O₃ și O₂."}
+- {id: "u5a-6", at: final, sec: alotropie, t: mcq, q: "Ozonul reține din radiațiile Soarelui:", o: ["infraroșii", "ultraviolete", "vizibile", "radio"], a: 1, e: "Stratul de ozon oprește o mare parte din razele ultraviolete, care ne pot arde pielea.", g: {0: "Infraroșiile sunt căldura Soarelui și ajung la noi. Ozonul oprește razele care ard pielea."}}
+- {id: "u5a-7", at: final, sec: alotropie, t: num, q: "Câți moli de carbon (C = 12) sunt în 12 g?", a: 1, e: "12 / 12 = 1 mol.", g: {12: "12 g cântărește un mol. Întrebarea este câți moli sunt.", 144: "Ai înmulțit. Numărul de moli este masa împărțită la masa unui mol.", 0: "Când masa e egală cu masa unui mol, câtul nu e zero."}}
+- {id: "u5a-8", at: final, sec: alotropie, t: tf, q: "Diamantul conduce curentul electric.", a: false, e: "Corect: grafitul conduce curentul; diamantul, nu.", g: "Grafitul din creion conduce. Diamantul e tot carbon, dar electronii lui sunt toți legați."}
