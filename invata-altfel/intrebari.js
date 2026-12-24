@@ -96688,7 +96688,11 @@ window.BANK = {
      "Torch"
     ],
     "a": 0,
-    "e": "Overlord = debarcarea din Normandia; Torch = debarcarea din Africa de Nord."
+    "e": "Overlord = debarcarea din Normandia; Torch = debarcarea din Africa de Nord.",
+    "g": {
+     "1": "Overlord a fost debarcarea Aliaților din Normandia, în 1944. Aici atacă Germania.",
+     "2": "Torch a fost debarcarea Aliaților în Africa de Nord. Aici atacă Germania, spre est."
+    }
    },
    {
     "id": "hw-m3",
@@ -96697,7 +96701,8 @@ window.BANK = {
     "t": "tf",
     "q": "Debarcarea din Normandia a avut loc pe 6 iunie 1944.",
     "a": true,
-    "e": "Operațiunea Overlord, „Ziua Z”."
+    "e": "Operațiunea Overlord: Aliații au debarcat în Franța, iar 6 iunie a rămas în istorie ca „Ziua Z”.",
+    "g": "Poate te-ai gândit la 1941: în iunie 1941 a fost atacată URSS. Debarcarea a venit trei ani mai târziu."
    },
    {
     "id": "hw-m4",
@@ -96711,7 +96716,11 @@ window.BANK = {
      "bătălia de la Stalingrad"
     ],
     "a": 0,
-    "e": "7 decembrie 1941."
+    "e": "7 decembrie 1941: Japonia a atacat flota americană din Pacific, iar SUA au intrat în război.",
+    "g": {
+     "1": "Invadarea Poloniei a pornit războiul în Europa. SUA au rămas atunci pe margine.",
+     "2": "La Stalingrad au luptat germanii și sovieticii. SUA erau deja în război."
+    }
    },
    {
     "id": "hw-m5",
@@ -96725,7 +96734,11 @@ window.BANK = {
      "Stalin"
     ],
     "a": 0,
-    "e": "România a trecut apoi de partea Națiunilor Unite."
+    "e": "Regele Mihai I l-a arestat pe Antonescu, iar România a trecut de partea Națiunilor Unite.",
+    "g": {
+     "1": "Hitler era aliatul lui Antonescu.",
+     "2": "Armata sovietică se apropia, dar arestarea a făcut-o cineva din București."
+    }
    },
    {
     "id": "hw-m6",
@@ -96734,7 +96747,8 @@ window.BANK = {
     "t": "tf",
     "q": "La Conferința de la Potsdam s-a hotărât înființarea tribunalului de la Nürnberg.",
     "a": true,
-    "e": "Pentru judecarea criminalilor de război naziști."
+    "e": "Tribunalul avea să-i judece pe criminalii de război naziști.",
+    "g": "Potsdam a fost după înfrângerea Germaniei. Atunci s-a hotărât ce se întâmplă cu vinovații."
    },
    {
     "id": "hw-1",
@@ -96749,7 +96763,12 @@ window.BANK = {
      "Midway"
     ],
     "a": 0,
-    "e": "După Stalingrad (1942–1943), sovieticii au preluat inițiativa strategică."
+    "e": "După Stalingrad (1942–1943), sovieticii au preluat inițiativa strategică.",
+    "g": {
+     "1": "Pearl Harbor e în Pacific și a adus SUA în război.",
+     "2": "El Alamein a fost cotitura din Africa de Nord. Se cere Frontul de Est.",
+     "3": "Midway a fost cotitura din Pacific. Se cere Frontul de Est."
+    }
    },
    {
     "id": "hw-2",
@@ -96790,7 +96809,12 @@ window.BANK = {
      "Dobrogea de nord"
     ],
     "a": 0,
-    "e": "Basarabia a fost cedată URSS în iunie 1940, Cadrilaterul Bulgariei în septembrie 1940."
+    "e": "Basarabia a fost cedată URSS în iunie 1940, Cadrilaterul Bulgariei în septembrie 1940.",
+    "g": {
+     "1": "Basarabia a fost luată de URSS, prin ultimatum, în iunie 1940. Aici câștigă Ungaria.",
+     "2": "Cadrilaterul a revenit Bulgariei, în septembrie 1940. Aici câștigă Ungaria.",
+     "3": "Dobrogea de nord a rămas a României. Aici câștigă Ungaria."
+    }
    },
    {
     "id": "hw-4",
@@ -96799,7 +96823,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pactul Tripartit a fost semnat de Germania, Italia și Japonia în 1940.",
     "a": true,
-    "e": "În septembrie 1940."
+    "e": "A fost semnat în septembrie 1940 și a unit cele trei puteri ale Axei.",
+    "g": "Numără semnatarii: „tri-” înseamnă trei. Sunt cele trei puteri ale Axei."
    },
    {
     "id": "hw-5",
@@ -96814,7 +96839,12 @@ window.BANK = {
      "7 decembrie 1941"
     ],
     "a": 0,
-    "e": "8 mai: capitularea Germaniei; 6 august: Hiroshima; 7 decembrie 1941: Pearl Harbor."
+    "e": "8 mai: capitularea Germaniei; 6 august: Hiroshima; 7 decembrie 1941: Pearl Harbor.",
+    "g": {
+     "1": "Pe 8 mai a capitulat Germania. Japonia a mai luptat câteva luni.",
+     "2": "Pe 6 august a fost bombardată Hiroshima. Capitularea a venit după.",
+     "3": "Pe 7 decembrie 1941 Japonia a atacat Pearl Harbor."
+    }
    },
    {
     "id": "hw-6",
@@ -96823,7 +96853,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tratatul de pace din 1947 a restabilit granița României cu URSS de dinainte de 1940.",
     "a": false,
-    "e": "Fals: granița cu URSS a rămas cea din 28 iunie 1940; doar Dictatul de la Viena a fost anulat."
+    "e": "Fals: granița cu URSS a rămas cea din 28 iunie 1940; doar Dictatul de la Viena a fost anulat.",
+    "g": "Poate te-ai gândit la nord-vestul Transilvaniei, care a revenit României. Cu URSS a fost altfel."
    },
    {
     "id": "hw-7",
@@ -96849,7 +96880,7 @@ window.BANK = {
       "comandantul Afrika Korps"
      ]
     ],
-    "e": "Personalitățile din lecție."
+    "e": "Churchill a condus guvernul britanic, Jukov a cucerit Berlinul, Eisenhower a condus debarcarea, iar Rommel a luptat în Africa de Nord."
    },
    {
     "id": "hw-8",
@@ -96864,7 +96895,12 @@ window.BANK = {
      "bomba atomică"
     ],
     "a": 0,
-    "e": "Blitzkrieg: tancuri, avioane și infanterie motorizată, legate prin radio."
+    "e": "Blitzkrieg: tancuri, avioane și infanterie motorizată, legate prin radio.",
+    "g": {
+     "1": "Tranșeele țin de Primul Război Mondial și înseamnă stat pe loc.",
+     "2": "Portavioanele au contat în Pacific. Germania a atacat pe uscat.",
+     "3": "Bomba atomică a fost folosită la sfârșitul războiului, de SUA."
+    }
    }
   ],
   "unit": "istorie-7-u3"
@@ -96886,7 +96922,10 @@ window.BANK = {
      "schimburi culturale"
     ],
     "a": 0,
-    "e": "Blocurile militare au orientat industria spre arme."
+    "e": "Blocurile militare voiau fiecare mai multe arme decât adversarul și au orientat industria spre armament.",
+    "g": {
+     "1": "O cursă înseamnă întrecere. Cu cât un stat avea mai multe arme, cu atât voia și celălalt."
+    }
    },
    {
     "id": "h1c-m2",
@@ -96895,7 +96934,8 @@ window.BANK = {
     "t": "tf",
     "q": "Progresele chimiei au făcut posibile atât îngrășămintele, cât și gazele toxice.",
     "a": true,
-    "e": "Aceeași știință, două folosiri."
+    "e": "Aceeași știință a avut două folosiri: hrană mai multă și arme mai periculoase.",
+    "g": "Gândește-te că aceleași substanțe pot hrăni pământul sau pot face rău."
    },
    {
     "id": "h1c-m3",
@@ -96909,7 +96949,11 @@ window.BANK = {
      "erau rapide"
     ],
     "a": 0,
-    "e": "Erau lente și se defectau des."
+    "e": "Erau lente și se defectau des.",
+    "g": {
+     "1": "Tancurile care schimbă soarta războiului apar în Al Doilea Război Mondial. În 1916 erau la început.",
+     "2": "Rapide erau tancurile din Al Doilea Război Mondial. Primele mergeau foarte încet."
+    }
    },
    {
     "id": "h1c-m4",
@@ -96918,7 +96962,8 @@ window.BANK = {
     "t": "tf",
     "q": "În 1917, Germania a decretat războiul submarin fără restricții.",
     "a": true,
-    "e": "Cu aproape 150 de submarine."
+    "e": "Germania avea aproape 150 de submarine și putea ataca orice navă, chiar și a statelor neutre.",
+    "g": "„Fără restricții” înseamnă că erau atacate și navele neutre. Asta a împins SUA spre război, în 1917."
    },
    {
     "id": "h1c-m5",
@@ -96932,7 +96977,11 @@ window.BANK = {
      "Marea Britanie"
     ],
     "a": 0,
-    "e": "9,1 milioane de victime."
+    "e": "Rusia a avut 9,1 milioane de victime, mai mult decât Franța sau Marea Britanie.",
+    "g": {
+     "1": "Pierderile ei au fost uriașe, dar nu cele mai mari. Compară din nou coloana cu victime.",
+     "2": "Pierderile ei au fost uriașe, dar nu cele mai mari. Compară din nou coloana cu victime."
+    }
    },
    {
     "id": "h1c-1",
@@ -96958,7 +97007,7 @@ window.BANK = {
       "mașina electrică de spălat"
      ]
     ],
-    "e": "Cronologia din manual."
+    "e": "Ordinea din cronologie: centrala electrică, razele X, zeppelinul, apoi mașina electrică de spălat."
    },
    {
     "id": "h1c-2",
@@ -96973,7 +97022,12 @@ window.BANK = {
      "Katiușa"
     ],
     "a": 0,
-    "e": "Produs de uzinele Krupp, de 42 cm."
+    "e": "Big Bertha era un tun de 42 cm, produs de uzinele Krupp.",
+    "g": {
+     "1": "Zeppelinul era un dirijabil, deci zbura.",
+     "2": "Enigma era o mașină de criptat, din Al Doilea Război Mondial.",
+     "3": "Katiușa era o armă sovietică din Al Doilea Război Mondial."
+    }
    },
    {
     "id": "h1c-3",
@@ -96982,7 +97036,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gazele toxice erau permise de legile internaționale.",
     "a": false,
-    "e": "Corect: erau interzise, dar au fost folosite."
+    "e": "Fals: gazele toxice erau interzise de legile internaționale, dar au fost folosite.",
+    "g": "Au fost folosite, dar asta nu înseamnă că erau permise."
    },
    {
     "id": "h1c-4",
@@ -96997,7 +97052,12 @@ window.BANK = {
      "cu gaze"
     ],
     "a": 0,
-    "e": "Și, după aprilie 1917, cu flota americană."
+    "e": "Navele mergeau în grup, apărate de nave de război. După aprilie 1917 a ajutat și flota americană.",
+    "g": {
+     "1": "Tancurile luptă pe uscat. Submarinele atacau navele.",
+     "2": "Zeppelinele erau folosite mai ales de germani, pentru bombardamente.",
+     "3": "Gazele erau folosite în tranșee. Submarinele sunt sub apă."
+    }
    },
    {
     "id": "h1c-5",
@@ -97012,7 +97072,12 @@ window.BANK = {
      "Bulgaria"
     ],
     "a": 0,
-    "e": "7,1 milioane, față de 7 milioane la Austro-Ungaria."
+    "e": "7,1 milioane, față de 7 milioane la Austro-Ungaria.",
+    "g": {
+     "1": "Ești foarte aproape: 7 milioane. Mai e o țară, cu puțin peste.",
+     "2": "Italia a luptat de partea Antantei din 1915.",
+     "3": "Bulgaria era o țară mult mai mică, cu o armată mai mică."
+    }
    },
    {
     "id": "h1c-6",
@@ -97021,7 +97086,8 @@ window.BANK = {
     "t": "tf",
     "q": "Franța a pierdut (victime) mai mulți soldați decât Marea Britanie, după tabel.",
     "a": true,
-    "e": "6,1 milioane față de 3,1 milioane."
+    "e": "Franța a avut 6,1 milioane de victime, iar Marea Britanie 3,1 milioane.",
+    "g": "Frontul de Vest a trecut chiar prin Franța. Compară din nou cifrele din tabel."
    },
    {
     "id": "h1c-7",
@@ -97030,7 +97096,8 @@ window.BANK = {
     "t": "tf",
     "q": "Austro-Ungaria a mobilizat 7,8 milioane de soldați, după tabelul din manual.",
     "a": true,
-    "e": "Iar victimele au fost 7 milioane."
+    "e": "Din cei 7,8 milioane de soldați mobilizați, 7 milioane au fost victime.",
+    "g": "Poate ai citit coloana cu victimele. Mobilizați sunt toți soldații chemați la arme."
    }
   ],
   "unit": "istorie-7-u1"
@@ -97047,7 +97114,8 @@ window.BANK = {
     "t": "tf",
     "q": "După intrarea în război a SUA și a URSS, forța economică a Aliaților a crescut foarte mult.",
     "a": true,
-    "e": "S-a dublat, iar asta a decis victoria asupra Axei."
+    "e": "S-a dublat, iar asta a decis victoria asupra Axei.",
+    "g": "Gândește-te câte fabrici și câtă populație aveau SUA și URSS."
    },
    {
     "id": "hm-m2",
@@ -97061,7 +97129,11 @@ window.BANK = {
      "Japonia"
     ],
     "a": 0,
-    "e": "Germania, în 1944–1945."
+    "e": "Germania a lansat rachetele V1 și V2 în 1944–1945.",
+    "g": {
+     "1": "URSS era aliata Marii Britanii.",
+     "2": "Japonia lupta în Pacific, foarte departe de Londra."
+    }
    },
    {
     "id": "hm-m3",
@@ -97075,7 +97147,11 @@ window.BANK = {
      "Sherman (american)"
     ],
     "a": 0,
-    "e": "Așa îl prezintă și manualul."
+    "e": "T-34, tancul sovietic, e prezentat de manual ca fiind cel mai eficient.",
+    "g": {
+     "1": "Panzer erau tancurile germane, puternice. Manualul alege însă un tanc al Aliaților.",
+     "2": "Sherman era tancul american, produs în număr mare. Manualul alege alt tanc al Aliaților."
+    }
    },
    {
     "id": "hm-m4",
@@ -97089,7 +97165,11 @@ window.BANK = {
      "Overlord"
     ],
     "a": 0,
-    "e": "Codurile ei au fost sparte la Bletchley Park."
+    "e": "Codurile ei au fost sparte la Bletchley Park.",
+    "g": {
+     "1": "Colossus era calculatorul britanic folosit la spargerea codurilor.",
+     "2": "Overlord a fost numele debarcării din Normandia."
+    }
    },
    {
     "id": "hm-m5",
@@ -97098,7 +97178,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Al Doilea Război Mondial, orașele și civilii au devenit ținte ale bombardamentelor.",
     "a": true,
-    "e": "Londra, Coventry, Hamburg, Dresda și multe altele."
+    "e": "Au fost bombardate Londra, Coventry, Hamburg, Dresda și multe alte orașe.",
+    "g": "În Primul Război Mondial s-a luptat mai ales pe front. Acum avioanele ajungeau deasupra orașelor."
    },
    {
     "id": "hm-m6",
@@ -97112,7 +97193,11 @@ window.BANK = {
      "Planul Barbarossa"
     ],
     "a": 0,
-    "e": "Condus științific de J. Robert Oppenheimer."
+    "e": "Proiectul Manhattan, condus științific de J. Robert Oppenheimer.",
+    "g": {
+     "1": "Overlord a fost debarcarea din Normandia.",
+     "2": "Barbarossa a fost atacul german asupra URSS."
+    }
    },
    {
     "id": "hm-1",
@@ -97143,7 +97228,8 @@ window.BANK = {
     "t": "tf",
     "q": "Germania a fost primul stat care a realizat avioane cu motoare cu reacție.",
     "a": true,
-    "e": "Primul zbor: Heinkel He 178, în 1939."
+    "e": "Primul zbor: Heinkel He 178, în 1939.",
+    "g": "Poate te-ai gândit la SUA. Primul zbor cu motor cu reacție a fost făcut chiar în 1939, de un Heinkel."
    },
    {
     "id": "hm-3",
@@ -97158,7 +97244,12 @@ window.BANK = {
      "Winston Churchill"
     ],
     "a": 0,
-    "e": "Matematicianul britanic Alan Turing."
+    "e": "Alan Turing, matematician britanic, a lucrat la spargerea codului Enigma.",
+    "g": {
+     "1": "Oppenheimer a condus științific proiectul bombei atomice.",
+     "2": "Tesla e cunoscut pentru curentul electric.",
+     "3": "Churchill conducea guvernul britanic. Codul l-au spart matematicienii."
+    }
    },
    {
     "id": "hm-4",
@@ -97173,7 +97264,11 @@ window.BANK = {
      "au înlocuit tancurile pe uscat"
     ],
     "a": 0,
-    "e": "De pe ele decolau avioanele, departe de țărm."
+    "e": "De pe ele decolau avioanele, departe de țărm.",
+    "g": {
+     "1": "Bombele atomice au fost lansate din avioane care au decolat de pe uscat.",
+     "2": "Portavionul e o navă uriașă, pentru ocean."
+    }
    },
    {
     "id": "hm-5",
@@ -97182,7 +97277,8 @@ window.BANK = {
     "t": "tf",
     "q": "Radarul i-a ajutat pe britanici în Bătălia Angliei din 1940.",
     "a": true,
-    "e": "Vedeau din timp avioanele germane."
+    "e": "Radarul le arăta din timp unde sunt avioanele germane.",
+    "g": "Radarul „vede” prin nori și noaptea. În 1940 britanicii îl aveau deja pe coastă."
    },
    {
     "id": "hm-6",
@@ -97197,7 +97293,11 @@ window.BANK = {
      "acolo era Hitler"
     ],
     "a": 0,
-    "e": "Aproximativ 30% din petrolul Axei."
+    "e": "De la Ploiești venea cam 30% din petrolul Axei, iar fără petrol tancurile și avioanele nu mergeau.",
+    "g": {
+     "1": "Guvernul era la București. La Ploiești era ceva de care tancurile și avioanele aveau nevoie.",
+     "2": "T-34 era un tanc sovietic. La Ploiești se prelucra ceva."
+    }
    },
    {
     "id": "hm-7",
@@ -97206,7 +97306,8 @@ window.BANK = {
     "t": "tf",
     "q": "Toți istoricii sunt de acord că bombele atomice au fost absolut necesare pentru încheierea războiului.",
     "a": false,
-    "e": "Fals: subiectul este și azi dezbătut; unii cred că Japonia era deja învinsă."
+    "e": "Fals: subiectul este și azi dezbătut; unii cred că Japonia era deja învinsă.",
+    "g": "„Toți” și „absolut” sunt semne de întrebare. Uită-te dacă lecția prezintă și altă părere."
    },
    {
     "id": "hm-8",
@@ -97221,7 +97322,11 @@ window.BANK = {
      "nu au fost victime civile"
     ],
     "a": 0,
-    "e": "Economie, știință, oameni: totul pus în slujba războiului."
+    "e": "Economie, știință, oameni: totul pus în slujba războiului.",
+    "g": {
+     "2": "S-a luptat și pe mare, dar „total” se referă la cât de mult a fost implicată societatea.",
+     "3": "Tocmai aici civilii au suferit foarte mult. „Total” înseamnă că îi atinge pe toți."
+    }
    }
   ],
   "unit": "istorie-7-u3"
@@ -97243,7 +97348,11 @@ window.BANK = {
      "Charlie Chaplin"
     ],
     "a": 0,
-    "e": "Frații Lumière, în Franța."
+    "e": "Frații Lumière au prezentat invenția lor în Franța, în 1895.",
+    "g": {
+     "1": "Walt Disney a făcut desene animate, mult mai târziu.",
+     "2": "Chaplin a fost actor și regizor. Cinematograful exista deja când a început el."
+    }
    },
    {
     "id": "hc-m2",
@@ -97252,7 +97361,8 @@ window.BANK = {
     "t": "tf",
     "q": "Apariția filmului sonor a transformat cinematograful într-o adevărată industrie.",
     "a": true,
-    "e": "Oamenii de afaceri au investit în studiouri, scenariști, regizori și actori, pentru profit."
+    "e": "Oamenii de afaceri au investit în studiouri, scenariști, regizori și actori, pentru profit.",
+    "g": "Sunetul a adus mult mai mulți spectatori. Unde sunt spectatori, apar și investițiile."
    },
    {
     "id": "hc-m3",
@@ -97266,7 +97376,11 @@ window.BANK = {
      "Crucișătorul Potemkin"
     ],
     "a": 1,
-    "e": "„Dictatorul”, lansat în 1940, în care îl ridiculizează pe Hitler."
+    "e": "„Dictatorul”, lansat în 1940, în care îl ridiculizează pe Hitler.",
+    "g": {
+     "0": "„Cântărețul de jazz” e primul film sonor, dar fără Chaplin.",
+     "2": "„Crucișătorul Potemkin” e un film mut, făcut în URSS."
+    }
    },
    {
     "id": "hc-m4",
@@ -97280,7 +97394,11 @@ window.BANK = {
      "pentru că filmele nu aveau sunet"
     ],
     "a": 1,
-    "e": "Filmul era popular, ușor de înțeles și stârnea emoții puternice."
+    "e": "Filmul era popular, ușor de înțeles și stârnea emoții puternice.",
+    "g": {
+     "0": "Regimurile nu voiau să-l interzică, ci să-l folosească. Gândește-te câți oameni îl vedeau.",
+     "2": "Din 1927 filmele au sunet. Contează ce efect aveau asupra oamenilor."
+    }
    },
    {
     "id": "hc-m5",
@@ -97289,7 +97407,8 @@ window.BANK = {
     "t": "tf",
     "q": "Problema principală a cinematografiei românești interbelice a fost lipsa capitalului (a banilor).",
     "a": true,
-    "e": "Atât Brezeanu (1913), cât și Rebreanu (1930) se plângeau de lipsa mijloacelor materiale."
+    "e": "Atât Brezeanu (1913), cât și Rebreanu (1930) se plângeau de lipsa mijloacelor materiale.",
+    "g": "Actori și idei existau. Gândește-te de ce se plângeau Brezeanu și Rebreanu."
    },
    {
     "id": "hc-1",
@@ -97304,7 +97423,12 @@ window.BANK = {
      "Independența României"
     ],
     "a": 1,
-    "e": "„Cântărețul de jazz”, 1927."
+    "e": "„Cântărețul de jazz” a apărut în 1927, în SUA.",
+    "g": {
+     "0": "„Dictatorul” e din 1940. E primul film în care vorbește Chaplin, nu primul film sonor.",
+     "2": "Acesta e un film românesc din epoca filmului mut.",
+     "3": "Acesta e un film românesc din epoca filmului mut."
+    }
    },
    {
     "id": "hc-2",
@@ -97313,7 +97437,8 @@ window.BANK = {
     "t": "tf",
     "q": "Înainte de Primul Război Mondial, majoritatea filmelor erau produse în SUA.",
     "a": false,
-    "e": "Fals: peste 90% erau produse în Europa; centrul s-a mutat în SUA în timpul războiului și după el."
+    "e": "Fals: peste 90% erau produse în Europa; centrul s-a mutat în SUA în timpul războiului și după el.",
+    "g": "Ai luat situația de după război. Înainte, centrul filmului era în altă parte."
    },
    {
     "id": "hc-3",
@@ -97354,7 +97479,12 @@ window.BANK = {
      "toate filmele lumii"
     ],
     "a": 2,
-    "e": "După manual, circa 800 de filme pe an, adică peste 80% din cinematografia mondială."
+    "e": "După manual, circa 800 de filme pe an, adică peste 80% din cinematografia mondială.",
+    "g": {
+     "0": "Atât ar fi fost înainte de război, când domina Europa.",
+     "1": "Era chiar mai mult: Hollywoodul făcea circa 800 de filme pe an.",
+     "3": "Se făceau filme și în Europa. Hollywoodul avea cea mai mare parte, nu tot."
+    }
    },
    {
     "id": "hc-5",
@@ -97363,7 +97493,8 @@ window.BANK = {
     "t": "tf",
     "q": "Charlie Chaplin a fost singurul mare actor al filmului mut care a rămas popular și în perioada filmelor vorbite.",
     "a": true,
-    "e": "Personajul lui, vagabondul elegant, a rămas îndrăgit."
+    "e": "Personajul lui, vagabondul elegant, a rămas îndrăgit și după apariția sunetului.",
+    "g": "Mulți actori ai filmului mut au fost uitați când a apărut sunetul. Vagabondul lui nu."
    },
    {
     "id": "hc-6",
@@ -97378,7 +97509,12 @@ window.BANK = {
      "Rebreanu"
     ],
     "a": 1,
-    "e": "Lenin, în 1922, pentru că filmul e accesibil, credibil și stârnește emoții."
+    "e": "Lenin, în 1922, pentru că filmul e accesibil, credibil și stârnește emoții.",
+    "g": {
+     "0": "Roosevelt conducea SUA. Se cere un conducător care folosea filmul pentru propagandă.",
+     "2": "Chaplin era actor și regizor, nu conducător de stat.",
+     "3": "Rebreanu era scriitor."
+    }
    },
    {
     "id": "hc-7",
@@ -97393,7 +97529,11 @@ window.BANK = {
      "nu avea actori"
     ],
     "a": 0,
-    "e": "Manualul dă două motive: costurile de producție și gusturile publicului."
+    "e": "Manualul dă două motive: costurile de producție și gusturile publicului.",
+    "g": {
+     "1": "Nu a hotărât legea, ci publicul și banii.",
+     "2": "Nu a hotărât legea, ci publicul și banii."
+    }
    }
   ],
   "unit": "istorie-7-u2"
@@ -97415,7 +97555,11 @@ window.BANK = {
      "proprietatea privată asupra pământului"
     ],
     "a": 0,
-    "e": "Industrializare cu orice preț și colectivizarea forțată a agriculturii."
+    "e": "Industrializare cu orice preț și colectivizarea forțată a agriculturii.",
+    "g": {
+     "1": "Sub Stalin nu existau presă liberă și alegeri adevărate.",
+     "2": "Proprietatea privată a fost desființată: pământul țăranilor a fost luat."
+    }
    },
    {
     "id": "hn-m2",
@@ -97424,7 +97568,8 @@ window.BANK = {
     "t": "tf",
     "q": "Marea Teroare a fost ordonată de Stalin în anii 1936–1938.",
     "a": true,
-    "e": "Au fost eliminați adversarii reali și inventați; milioane de oameni au ajuns în Gulag sau au fost executați."
+    "e": "Au fost eliminați adversarii reali și inventați; milioane de oameni au ajuns în Gulag sau au fost executați.",
+    "g": "Poate te-ai gândit la Lenin, dar el a murit în 1924."
    },
    {
     "id": "hn-m3",
@@ -97438,7 +97583,11 @@ window.BANK = {
      "Tribuna femeii"
     ],
     "a": 0,
-    "e": "„Mein Kampf” („Lupta mea”), scrisă în închisoare, în 1924."
+    "e": "„Mein Kampf” („Lupta mea”), scrisă în închisoare, în 1924.",
+    "g": {
+     "1": "„Capitalul” e scris de Karl Marx și stă la baza comunismului.",
+     "2": "„Tribuna femeii” a fost o publicație din România."
+    }
    },
    {
     "id": "hn-m4",
@@ -97452,7 +97601,11 @@ window.BANK = {
      "1934"
     ],
     "a": 2,
-    "e": "Cancelar în ianuarie 1933, Führer în 1934."
+    "e": "Cancelar în ianuarie 1933, Führer în 1934.",
+    "g": {
+     "0": "În 1924 era în închisoare și își scria cartea.",
+     "1": "În 1933 a devenit cancelar, adică șef al guvernului. Puterea totală a venit puțin mai târziu."
+    }
    },
    {
     "id": "hn-m5",
@@ -97466,7 +97619,11 @@ window.BANK = {
      "colectivizarea agriculturii"
     ],
     "a": 1,
-    "e": "Partidul unic (și cultul personalității, propaganda, teroarea) apar în ambele regimuri."
+    "e": "Partidul unic (și cultul personalității, propaganda, teroarea) apar în ambele regimuri.",
+    "g": {
+     "0": "Antisemitismul era la baza nazismului. Se cere ceva prezent în ambele regimuri.",
+     "2": "Colectivizarea a fost doar în comunism. În Germania proprietatea privată a rămas."
+    }
    },
    {
     "id": "hn-m6",
@@ -97475,7 +97632,8 @@ window.BANK = {
     "t": "tf",
     "q": "În România interbelică, Partidul Comunist a fost interzis în 1924.",
     "a": true,
-    "e": "Prin Legea Mârzescu; comuniștii au activat apoi în ilegalitate."
+    "e": "Prin Legea Mârzescu; comuniștii au activat apoi în ilegalitate.",
+    "g": "Poate te-ai gândit la anii de după 1945, când comuniștii au ajuns la putere. În 1924 era altfel."
    },
    {
     "id": "hn-1",
@@ -97510,7 +97668,8 @@ window.BANK = {
     "t": "tf",
     "q": "Partidul nazist a crescut cel mai mult în anii crizei economice din 1929–1933.",
     "a": true,
-    "e": "De la 12 locuri (1928) la 230 (iulie 1932)."
+    "e": "De la 12 locuri (1928) la 230 (iulie 1932).",
+    "g": "Oamenii fără muncă ascultau de cine promitea salvarea. Compară locurile din 1928 cu cele din 1932."
    },
    {
     "id": "hn-3",
@@ -97525,7 +97684,12 @@ window.BANK = {
      "Roosevelt"
     ],
     "a": 1,
-    "e": "I. V. Stalin, care a devenit conducător unic."
+    "e": "I. V. Stalin i-a înlăturat pe rivali și a devenit conducător unic.",
+    "g": {
+     "0": "Hitler a condus Germania.",
+     "2": "Mussolini a condus Italia.",
+     "3": "Roosevelt a condus SUA."
+    }
    },
    {
     "id": "hn-4",
@@ -97540,7 +97704,12 @@ window.BANK = {
      "Benito Mussolini"
     ],
     "a": 1,
-    "e": "Joseph Goebbels. Göring a creat Gestapo."
+    "e": "Joseph Goebbels. Göring a creat Gestapo.",
+    "g": {
+     "0": "Göring a creat Gestapo, poliția secretă.",
+     "2": "Hitler conducea statul. Propaganda o dăduse unui ministru.",
+     "3": "Mussolini conducea Italia."
+    }
    },
    {
     "id": "hn-5",
@@ -97549,7 +97718,8 @@ window.BANK = {
     "t": "tf",
     "q": "Colectivizarea înseamnă că țăranii au primit mai mult pământ în proprietate privată.",
     "a": false,
-    "e": "Fals: colectivizarea le-a luat țăranilor pământul, obligându-i să lucreze în ferme ale statului."
+    "e": "Fals: colectivizarea le-a luat țăranilor pământul, obligându-i să lucreze în ferme ale statului.",
+    "g": "Cuvântul vine de la „colectiv”: pământul devine comun, nu al fiecăruia."
    },
    {
     "id": "hn-6",
@@ -97564,7 +97734,12 @@ window.BANK = {
      "egalitatea tuturor oamenilor"
     ],
     "a": 3,
-    "e": "Nazismul nega egalitatea oamenilor, pe baza unor idei rasiste false."
+    "e": "Nazismul nega egalitatea oamenilor, pe baza unor idei rasiste false.",
+    "g": {
+     "0": "Aceasta apare în carte, din păcate. Se cere ideea care îi lipsește.",
+     "1": "Aceasta apare în carte, din păcate. Se cere ideea care îi lipsește.",
+     "2": "Aceasta apare în carte, din păcate. Se cere ideea care îi lipsește."
+    }
    },
    {
     "id": "hn-7",
@@ -97579,7 +97754,12 @@ window.BANK = {
      "Marele Cancelar"
     ],
     "a": 1,
-    "e": "„Părinte al Națiunii” sau „Marele Arhitect al Comunismului”. Führer era Hitler, Duce era Mussolini."
+    "e": "„Părinte al Națiunii” sau „Marele Arhitect al Comunismului”. Führer era Hitler, Duce era Mussolini.",
+    "g": {
+     "0": "Führer era Hitler.",
+     "2": "Duce era Mussolini.",
+     "3": "Cancelar a fost funcția lui Hitler, în Germania."
+    }
    },
    {
     "id": "hn-8",
@@ -97588,7 +97768,8 @@ window.BANK = {
     "t": "tf",
     "q": "Primul plan cincinal a fost gândit pentru 5 ani, dar regimul l-a declarat îndeplinit mai devreme, pentru anii 1928–1932.",
     "a": true,
-    "e": "A durat din 1928 până la sfârșitul lui 1932; propaganda a lăudat „îndeplinirea planului înainte de termen”, chiar dacă multe ținte nu fuseseră atinse."
+    "e": "A durat din 1928 până la sfârșitul lui 1932; propaganda a lăudat „îndeplinirea planului înainte de termen”, chiar dacă multe ținte nu fuseseră atinse.",
+    "g": "Cincinal înseamnă de cinci ani. Uită-te însă când l-a declarat regimul îndeplinit."
    }
   ],
   "unit": "istorie-7-u2"
@@ -97610,7 +97791,11 @@ window.BANK = {
      "Germania și Italia"
     ],
     "a": 0,
-    "e": "SUA și Japonia fuseseră mai puțin afectate de război."
+    "e": "SUA și Japonia fuseseră mai puțin afectate de război.",
+    "g": {
+     "1": "URSS ieșise slăbită din război și din revoluție, iar China era o țară săracă.",
+     "2": "Germania și Italia sunt în Europa și fuseseră afectate de război."
+    }
    },
    {
     "id": "hk-m2",
@@ -97619,7 +97804,8 @@ window.BANK = {
     "t": "tf",
     "q": "Marea Criză a pornit de la Crahul bursei din New York, din 24 octombrie 1929.",
     "a": true,
-    "e": "„Joia Neagră”, 24 octombrie 1929."
+    "e": "Ziua de 24 octombrie 1929 a rămas în istorie ca „Joia Neagră”.",
+    "g": "Poate ai încurcat anii: 1933 e anul în care începe New Deal, nu criza."
    },
    {
     "id": "hk-m3",
@@ -97633,7 +97819,11 @@ window.BANK = {
      "URSS"
     ],
     "a": 2,
-    "e": "URSS avea economie controlată de stat, izolată de piața mondială; producția ei a crescut chiar în anii crizei."
+    "e": "URSS avea economie controlată de stat, izolată de piața mondială; producția ei a crescut chiar în anii crizei.",
+    "g": {
+     "0": "Din SUA a pornit criza.",
+     "1": "Germania a fost lovită foarte tare, iar de asta a profitat Hitler."
+    }
    },
    {
     "id": "hk-m4",
@@ -97647,7 +97837,11 @@ window.BANK = {
      "Prohibiția"
     ],
     "a": 1,
-    "e": "New Deal, din 1933: intervenția statului în economie și măsuri de protecție socială."
+    "e": "New Deal, din 1933: intervenția statului în economie și măsuri de protecție socială.",
+    "g": {
+     "0": "Planul cincinal e al lui Stalin, în URSS.",
+     "2": "Prohibiția a fost interzicerea alcoolului, în SUA."
+    }
    },
    {
     "id": "hk-m5",
@@ -97656,7 +97850,8 @@ window.BANK = {
     "t": "tf",
     "q": "În România, criza a lovit puternic agricultura, iar veniturile țăranilor au scăzut drastic.",
     "a": true,
-    "e": "Fabricile cereau mai puține materii prime, iar prețurile agricole s-au prăbușit."
+    "e": "Fabricile cereau mai puține materii prime, iar prețurile agricole s-au prăbușit.",
+    "g": "Poate te-ai gândit că țăranii au ce mânca și scapă de criză. Ei trăiau însă din ce vindeau."
    },
    {
     "id": "hk-1",
@@ -97671,7 +97866,12 @@ window.BANK = {
      "scăderea șomajului"
     ],
     "a": 0,
-    "e": "Se producea prea mult față de ce puteau cumpăra oamenii; urmau falimente și șomaj."
+    "e": "Se producea prea mult față de ce puteau cumpăra oamenii; urmau falimente și șomaj.",
+    "g": {
+     "1": "Mărfuri erau chiar prea multe. Nu avea cine să le cumpere.",
+     "2": "Salariile au scăzut, iar mulți oameni și-au pierdut locul de muncă.",
+     "3": "Fabricile s-au închis, deci șomajul a crescut."
+    }
    },
    {
     "id": "hk-2",
@@ -97706,7 +97906,8 @@ window.BANK = {
     "t": "tf",
     "q": "Prin New Deal, statul american a introdus indemnizația de șomaj și concediul plătit pentru salariați.",
     "a": true,
-    "e": "Măsuri de protecție socială, alături de intervenția statului în economie."
+    "e": "Măsuri de protecție socială, alături de intervenția statului în economie.",
+    "g": "Poate te-ai gândit la politica republicanilor, care nu interveneau. Roosevelt a făcut invers."
    },
    {
     "id": "hk-4",
@@ -97721,7 +97922,12 @@ window.BANK = {
      "nu a avut nicio consecință politică"
     ],
     "a": 0,
-    "e": "Oamenii disperați au ascultat de lideri care promiteau salvarea, de exemplu Hitler în Germania."
+    "e": "Oamenii disperați au ascultat de lideri care promiteau salvarea, de exemplu Hitler în Germania.",
+    "g": {
+     "1": "Partidele nu au dispărut peste tot. Gândește-te cine a ajuns la putere în Germania în 1933.",
+     "2": "Unirea Europei a început abia după Al Doilea Război Mondial.",
+     "3": "Când oamenii nu au de lucru, votează altfel. Gândește-te la Germania în 1933."
+    }
    },
    {
     "id": "hk-5",
@@ -97730,7 +97936,8 @@ window.BANK = {
     "t": "tf",
     "q": "După 1933–1934, creșterea economică din Europa a fost impulsionată și de pregătirile pentru un nou război.",
     "a": true,
-    "e": "S-au dezvoltat industriile utile armatei: mașini, chimie, aeronautică, metalurgie."
+    "e": "S-au dezvoltat industriile utile armatei: mașini, chimie, aeronautică, metalurgie.",
+    "g": "Tancurile și avioanele înseamnă comenzi pentru fabrici. Ce urma în 1939?"
    },
    {
     "id": "hk-6",
@@ -97740,7 +97947,11 @@ window.BANK = {
     "q": "În tabelul din manual, producția industrială a SUA era 100 în 1929 și 54 în 1932. Cu câte procente a scăzut?",
     "a": 46,
     "u": "%",
-    "e": "100 − 54 = 46. Producția a scăzut cu 46%, aproape la jumătate."
+    "e": "100 − 54 = 46. Producția a scăzut cu 46%, aproape la jumătate.",
+    "g": {
+     "54": "54 e producția rămasă în 1932. Se cere cu cât a scăzut față de 1929.",
+     "154": "Ai adunat cele două valori. Ca să afli scăderea, faci diferența."
+    }
    },
    {
     "id": "hk-7",
@@ -97755,7 +97966,12 @@ window.BANK = {
      "Tokyo"
     ],
     "a": 2,
-    "e": "New York, datorită bogăției SUA și datoriilor de război ale Aliaților față de americani."
+    "e": "New York, datorită bogăției SUA și datoriilor de război ale Aliaților față de americani.",
+    "g": {
+     "0": "Europa era slăbită de război și avea datorii. Cui îi datora bani?",
+     "1": "Europa era slăbită de război și avea datorii. Cui îi datora bani?",
+     "3": "Japonia a câștigat și ea, dar datoriile Aliaților erau față de alt stat."
+    }
    }
   ],
   "unit": "istorie-7-u2"
@@ -97772,7 +97988,8 @@ window.BANK = {
     "t": "tf",
     "q": "După Primul Război Mondial, la presiunea sindicatelor, statul s-a implicat în stabilirea salariilor și a duratei zilei de muncă.",
     "a": true,
-    "e": "Astfel a crescut încrederea oamenilor în stat."
+    "e": "Astfel a crescut încrederea oamenilor în stat.",
+    "g": "Înainte de război, statul nu prea se amesteca. Gândește-te ce cereau sindicatele."
    },
    {
     "id": "hd-m2",
@@ -97786,7 +98003,11 @@ window.BANK = {
      "Germania"
     ],
     "a": 1,
-    "e": "Marea Britanie, monarhie parlamentară. Italia a devenit fascistă (1922), Germania nazistă (1933)."
+    "e": "Marea Britanie, monarhie parlamentară. Italia a devenit fascistă (1922), Germania nazistă (1933).",
+    "g": {
+     "0": "Italia a devenit fascistă în 1922.",
+     "2": "Germania a fost democrație doar până în 1933."
+    }
    },
    {
     "id": "hd-m3",
@@ -97822,7 +98043,11 @@ window.BANK = {
      "cultul conducătorului"
     ],
     "a": 1,
-    "e": "În totalitarism presa e cenzurată și folosită pentru propagandă."
+    "e": "În totalitarism presa e cenzurată și folosită pentru propagandă.",
+    "g": {
+     "0": "Acesta e chiar un semn al totalitarismului. Se cere ce lipsește.",
+     "2": "Acesta e chiar un semn al totalitarismului. Se cere ce lipsește."
+    }
    },
    {
     "id": "hd-1",
@@ -97837,7 +98062,12 @@ window.BANK = {
      "Spania, 1939"
     ],
     "a": 1,
-    "e": "Mussolini, după Marșul asupra Romei (1922)."
+    "e": "Mussolini, după Marșul asupra Romei (1922).",
+    "g": {
+     "0": "Germania, în 1933, a devenit nazistă. Fascismul a apărut mai devreme.",
+     "2": "Rusia, în 1917, a devenit comunistă.",
+     "3": "În Spania, Franco a câștigat în 1939. Fascismul apăruse deja în altă țară."
+    }
    },
    {
     "id": "hd-2",
@@ -97846,7 +98076,8 @@ window.BANK = {
     "t": "tf",
     "q": "În regimurile totalitare, interesul individual al cetățeanului este subordonat interesului statului.",
     "a": true,
-    "e": "Aceasta e esența totalitarismului."
+    "e": "În totalitarism, statul e mai important decât cetățeanul și decide pentru el.",
+    "g": "Aceasta e diferența față de democrație, unde statul apără drepturile cetățeanului."
    },
    {
     "id": "hd-3",
@@ -97861,7 +98092,12 @@ window.BANK = {
      "prosperitatea și stabilitatea"
     ],
     "a": 3,
-    "e": "Totalitarismele au profitat de greutăți și nemulțumiri, nu de prosperitate."
+    "e": "Totalitarismele au profitat de greutăți și nemulțumiri, nu de prosperitate.",
+    "g": {
+     "0": "Aceasta i-a făcut pe oameni nemulțumiți, deci a fost o cauză. Se cere ce NU a fost.",
+     "1": "Aceasta i-a făcut pe oameni nemulțumiți, deci a fost o cauză. Se cere ce NU a fost.",
+     "2": "Aceasta i-a făcut pe oameni nemulțumiți, deci a fost o cauză. Se cere ce NU a fost."
+    }
    },
    {
     "id": "hd-4",
@@ -97892,7 +98128,8 @@ window.BANK = {
     "t": "tf",
     "q": "Franța interbelică era o monarhie parlamentară.",
     "a": false,
-    "e": "Fals: Franța era republică, cu președinte ales; Marea Britanie era monarhie parlamentară."
+    "e": "Fals: Franța era republică, cu președinte ales; Marea Britanie era monarhie parlamentară.",
+    "g": "Ai schimbat țările: monarhie parlamentară era Marea Britanie."
    },
    {
     "id": "hd-6",
@@ -97907,7 +98144,12 @@ window.BANK = {
      "nu pot fi criticați"
     ],
     "a": 0,
-    "e": "Alegerile libere între mai multe partide sunt semnul democrației."
+    "e": "Alegerile libere între mai multe partide sunt semnul democrației.",
+    "g": {
+     "1": "Pe viață conduc dictatorii. În democrație mandatul se termină.",
+     "2": "Partidul unic e semnul totalitarismului.",
+     "3": "În democrație presa și cetățenii pot critica liber."
+    }
    },
    {
     "id": "hd-7",
@@ -97922,7 +98164,12 @@ window.BANK = {
      "republican"
     ],
     "a": 1,
-    "e": "Constituția din februarie 1938 a concentrat puterea în mâinile regelui."
+    "e": "Constituția din februarie 1938 a concentrat puterea în mâinile regelui.",
+    "g": {
+     "0": "Democrația s-a încheiat chiar atunci: partidele au fost desființate.",
+     "2": "Comuniștii au ajuns la putere după Al Doilea Război Mondial.",
+     "3": "Republică înseamnă fără rege. Carol al II-lea era chiar regele."
+    }
    }
   ],
   "unit": "istorie-7-u2"
@@ -97944,7 +98191,11 @@ window.BANK = {
      "CAER"
     ],
     "a": 0,
-    "e": "Adunarea Generală a ONU, la Paris."
+    "e": "Declarația a fost adoptată de Adunarea Generală a ONU, la Paris, în 1948.",
+    "g": {
+     "1": "NATO e o alianță militară.",
+     "2": "CAER era organizația economică a statelor comuniste."
+    }
    },
    {
     "id": "hj-m2",
@@ -97953,7 +98204,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ziua internațională a drepturilor omului este 10 decembrie.",
     "a": true,
-    "e": "Ziua adoptării Declarației, în 1948."
+    "e": "Pe 10 decembrie 1948 a fost adoptată Declarația Universală.",
+    "g": "Gândește-te când a fost adoptată Declarația: 10 decembrie 1948."
    },
    {
     "id": "hj-m3",
@@ -97967,7 +98219,11 @@ window.BANK = {
      "240"
     ],
     "a": 0,
-    "e": "Un Preambul și 30 de articole."
+    "e": "Declarația are un Preambul și 30 de articole.",
+    "g": {
+     "1": "10 e ziua adoptării, 10 decembrie. Articolele sunt mai multe.",
+     "2": "Atâtea articole ar fi o lege lungă. Declarația e scurtă, ca să o poată citi oricine."
+    }
    },
    {
     "id": "hj-m4",
@@ -97998,7 +98254,8 @@ window.BANK = {
     "t": "tf",
     "q": "Declarația Universală este un tratat internațional, iar statele care o încalcă sunt pedepsite.",
     "a": false,
-    "e": "Fals: e un set de principii, fără consecințe juridice; ideile ei au fost preluate apoi în tratate."
+    "e": "Fals: e un set de principii, fără consecințe juridice; ideile ei au fost preluate apoi în tratate.",
+    "g": "O declarație anunță principii. Tratatul, care obligă, a venit mai târziu."
    },
    {
     "id": "hj-m6",
@@ -98012,7 +98269,11 @@ window.BANK = {
      "Nicolae Titulescu"
     ],
     "a": 0,
-    "e": "Havel a fost unul dintre autorii Chartei 77, în Cehoslovacia."
+    "e": "Havel a fost unul dintre autorii Chartei 77, în Cehoslovacia.",
+    "g": {
+     "1": "Havel a fost în Cehoslovacia, la Charta 77.",
+     "2": "Titulescu a fost diplomat între cele două războaie mondiale."
+    }
    },
    {
     "id": "hj-1",
@@ -98027,7 +98288,12 @@ window.BANK = {
      "Robert Schuman"
     ],
     "a": 0,
-    "e": "Activistă pentru drepturile omului, văduva președintelui Franklin D. Roosevelt."
+    "e": "Activistă pentru drepturile omului, văduva președintelui Franklin D. Roosevelt.",
+    "g": {
+     "1": "Marshall a propus planul de refacere a Europei.",
+     "2": "Churchill a condus guvernul britanic în război.",
+     "3": "Schuman a propus unirea cărbunelui și a oțelului."
+    }
    },
    {
     "id": "hj-2",
@@ -98058,7 +98324,8 @@ window.BANK = {
     "t": "tf",
     "q": "URSS și statele comuniste din Europa s-au abținut la votul Declarației.",
     "a": true,
-    "e": "Împreună cu Africa de Sud și Arabia Saudită; nimeni n-a votat contra."
+    "e": "Împreună cu Africa de Sud și Arabia Saudită; nimeni n-a votat contra.",
+    "g": "Nu au votat contra, dar nici pentru. Cum se numește asta?"
    },
    {
     "id": "hj-4",
@@ -98073,7 +98340,12 @@ window.BANK = {
      "Charta 77"
     ],
     "a": 0,
-    "e": "În vigoare din 1953; plângerile ajung la Curtea de la Strasbourg."
+    "e": "În vigoare din 1953; plângerile ajung la Curtea de la Strasbourg.",
+    "g": {
+     "1": "Tratatul de la Roma a creat Comunitatea Economică Europeană, în 1957.",
+     "2": "Planul Marshall a fost un ajutor economic american.",
+     "3": "Charta 77 a fost scrisă de opozanți din Cehoslovacia, în 1977."
+    }
    },
    {
     "id": "hj-5",
@@ -98082,7 +98354,10 @@ window.BANK = {
     "t": "num",
     "q": "Convenția ONU cu privire la drepturile copilului a fost adoptată în anul 1989. Câți ani au trecut de la Declarația Universală (1948)?",
     "a": 41,
-    "e": "1989 − 1948 = 41 de ani."
+    "e": "1989 − 1948 = 41 de ani.",
+    "g": {
+     "42": "Ai numărat și anul de pornire. Fă doar diferența dintre ani."
+    }
    },
    {
     "id": "hj-6",
@@ -98091,7 +98366,8 @@ window.BANK = {
     "t": "tf",
     "q": "În statele comuniste, drepturile erau scrise în constituție, dar nu erau respectate.",
     "a": true,
-    "e": "De aceea au apărut mișcări ca Charta 77 și mișcarea lui Paul Goma."
+    "e": "De aceea au apărut mișcări ca Charta 77 și mișcarea lui Paul Goma.",
+    "g": "Un drept scris nu e mereu și respectat. De aceea au protestat oameni ca Paul Goma."
    },
    {
     "id": "hj-7",
@@ -98106,7 +98382,12 @@ window.BANK = {
      "1989"
     ],
     "a": 0,
-    "e": "14 decembrie 1955."
+    "e": "România a devenit membră a ONU la 14 decembrie 1955.",
+    "g": {
+     "1": "În 1945 a fost înființată ONU. România, învinsă în război, a mai așteptat.",
+     "2": "1948 e anul Declarației Universale.",
+     "3": "1989 e anul Revoluției. România era deja în ONU."
+    }
    }
   ],
   "unit": "istorie-7-u4"
@@ -98123,7 +98404,8 @@ window.BANK = {
     "t": "tf",
     "q": "În timpul Primului Război Mondial, femeile au lucrat în fabrici și uzine, în locul bărbaților plecați pe front.",
     "a": true,
-    "e": "Războiul a deschis femeilor domenii economice care până atunci le erau interzise."
+    "e": "Războiul a deschis femeilor domenii economice care până atunci le erau interzise.",
+    "g": "Bărbații erau pe front, iar fabricile nu se puteau opri."
    },
    {
     "id": "hf-m2",
@@ -98137,7 +98419,11 @@ window.BANK = {
      "Marea Britanie"
     ],
     "a": 1,
-    "e": "Noua Zeelandă, în 1893. Finlanda a fost prima din Europa, în 1906."
+    "e": "Noua Zeelandă, în 1893. Finlanda a fost prima din Europa, în 1906.",
+    "g": {
+     "0": "Finlanda a fost prima din Europa, în 1906.",
+     "2": "În Marea Britanie, femeile au votat abia din 1918."
+    }
    },
    {
     "id": "hf-m3",
@@ -98151,7 +98437,11 @@ window.BANK = {
      "Elena Meissner"
     ],
     "a": 0,
-    "e": "Coco Chanel: păr scurt, haine simple. „Simplitatea este cheia adevăratei eleganțe”, spunea ea."
+    "e": "Coco Chanel: păr scurt, haine simple. „Simplitatea este cheia adevăratei eleganțe”, spunea ea.",
+    "g": {
+     "1": "Amelia Earhart a fost aviatoare.",
+     "2": "Elena Meissner a luptat pentru drepturile femeilor din România."
+    }
    },
    {
     "id": "hf-m4",
@@ -98165,7 +98455,11 @@ window.BANK = {
      "erau căsătorite cu un deputat"
     ],
     "a": 1,
-    "e": "Peste 30 de ani și știutoare de carte; în practică, au votat la alegeri parlamentare abia în 1946."
+    "e": "Peste 30 de ani și știutoare de carte; în practică, au votat la alegeri parlamentare abia în 1946.",
+    "g": {
+     "0": "Vârsta cerută era mult mai mare decât azi.",
+     "2": "Dreptul nu depindea de soț. Gândește-te la vârstă și la școală."
+    }
    },
    {
     "id": "hf-1",
@@ -98174,7 +98468,8 @@ window.BANK = {
     "t": "tf",
     "q": "Femeile din SUA au primit drept de vot în anul 1920.",
     "a": true,
-    "e": "Prin al 19-lea amendament la Constituția SUA."
+    "e": "Prin al 19-lea amendament la Constituția SUA.",
+    "g": "Poate te-ai gândit la 1918, dar acela e anul pentru Marea Britanie."
    },
    {
     "id": "hf-2",
@@ -98189,7 +98484,12 @@ window.BANK = {
      "Amelia Earhart"
     ],
     "a": 1,
-    "e": "Elena Meissner (1867–1940)."
+    "e": "Elena Meissner (1867–1940) a condus asociația care cerea drepturi politice pentru femei.",
+    "g": {
+     "0": "Coco Chanel a creat modă, la Paris.",
+     "2": "Greta Garbo a fost actriță.",
+     "3": "Amelia Earhart a fost aviatoare."
+    }
    },
    {
     "id": "hf-3",
@@ -98226,7 +98526,12 @@ window.BANK = {
      "implicarea în afaceri și politică"
     ],
     "a": 2,
-    "e": "Dimpotrivă: femeile au intrat tot mai mult în fabrici, birouri, afaceri și politică."
+    "e": "Dimpotrivă: femeile au intrat tot mai mult în fabrici, birouri, afaceri și politică.",
+    "g": {
+     "0": "Aceasta e o schimbare reală din anii 1920. Se cere ce NU s-a întâmplat.",
+     "1": "Aceasta e o schimbare reală din anii 1920. Se cere ce NU s-a întâmplat.",
+     "3": "Aceasta e o schimbare reală din anii 1920. Se cere ce NU s-a întâmplat."
+    }
    },
    {
     "id": "hf-5",
@@ -98235,7 +98540,8 @@ window.BANK = {
     "t": "tf",
     "q": "În Marea Britanie, din 1918, toate femeile au votat în aceleași condiții ca bărbații.",
     "a": false,
-    "e": "Fals: în 1918 au votat doar femeile de peste 30 de ani (cu condiții); egalitatea cu bărbații a venit în 1928."
+    "e": "Fals: în 1918 au votat doar femeile de peste 30 de ani (cu condiții); egalitatea cu bărbații a venit în 1928.",
+    "g": "În 1918 a fost doar primul pas. Verifică vârsta de la care puteau vota femeile."
    },
    {
     "id": "hf-6",
@@ -98250,7 +98556,12 @@ window.BANK = {
      "doar anunțuri de vânzare"
     ],
     "a": 1,
-    "e": "Era o publicație variată, care susținea și drepturile civile ale femeilor."
+    "e": "Era o publicație variată, care susținea și drepturile civile ale femeilor.",
+    "g": {
+     "0": "Cuvântul „doar” te poate ajuta: ziarul avea subiecte variate și susținea drepturile femeilor.",
+     "2": "Cuvântul „doar” te poate ajuta: ziarul avea subiecte variate și susținea drepturile femeilor.",
+     "3": "Cuvântul „doar” te poate ajuta: ziarul avea subiecte variate și susținea drepturile femeilor."
+    }
    },
    {
     "id": "hf-7",
@@ -98259,7 +98570,8 @@ window.BANK = {
     "t": "tf",
     "q": "Aparatele electrocasnice le-au eliberat pe femei de o parte din muncile casnice, dându-le mai mult timp liber.",
     "a": true,
-    "e": "Sursele din manual leagă direct electrocasnicele de timpul liber nou al femeilor."
+    "e": "Sursele din manual leagă direct electrocasnicele de timpul liber nou al femeilor.",
+    "g": "Gândește-te cât dura spălatul rufelor de mână."
    }
   ],
   "unit": "istorie-7-u2"
@@ -98281,7 +98593,11 @@ window.BANK = {
      "naziștii sunt judecați"
     ],
     "a": 0,
-    "e": "Au fost legi rasiale ale Germaniei naziste."
+    "e": "Legile de la Nürnberg au fost legi rasiale: evreii și-au pierdut cetățenia germană și drepturile.",
+    "g": {
+     "1": "Legile le-au luat drepturi evreilor, nu le-au dat.",
+     "2": "Judecarea naziștilor a avut loc tot la Nürnberg, dar după război, în 1945–1946."
+    }
    },
    {
     "id": "hh-m2",
@@ -98290,7 +98606,8 @@ window.BANK = {
     "t": "tf",
     "q": "„Noaptea de cristal” a avut loc în 9–10 noiembrie 1938.",
     "a": true,
-    "e": "Sinagogi incendiate, magazine jefuite, mii de arestări."
+    "e": "Sinagogi incendiate, magazine jefuite, mii de arestări.",
+    "g": "Poate te-ai gândit la 1935, anul legilor de la Nürnberg. Violențele au venit trei ani mai târziu."
    },
    {
     "id": "hh-m3",
@@ -98304,7 +98621,11 @@ window.BANK = {
      "exterminare → excludere → identificare"
     ],
     "a": 0,
-    "e": "Apoi: ghetoizare → deportare → exterminare."
+    "e": "Apoi: ghetoizare → deportare → exterminare.",
+    "g": {
+     "1": "Deportarea a venit mai târziu. Mai întâi oamenii au fost înregistrați.",
+     "2": "Exterminarea a fost ultima treaptă, nu prima."
+    }
    },
    {
     "id": "hh-m4",
@@ -98318,7 +98639,11 @@ window.BANK = {
      "Buchenwald"
     ],
     "a": 0,
-    "e": "Pe teritoriul Poloniei; peste 1,1 milioane de victime."
+    "e": "Pe teritoriul Poloniei; peste 1,1 milioane de victime.",
+    "g": {
+     "1": "Acesta a fost un lagăr din Germania. Cel mai mare a fost pe teritoriul Poloniei.",
+     "2": "Acesta a fost un lagăr din Germania. Cel mai mare a fost pe teritoriul Poloniei."
+    }
    },
    {
     "id": "hh-m5",
@@ -98332,7 +98657,11 @@ window.BANK = {
      "în Dobrogea"
     ],
     "a": 0,
-    "e": "Peste Nistru, din ordinul lui Ion Antonescu."
+    "e": "Au fost deportați peste Nistru, în Transnistria, din ordinul lui Ion Antonescu.",
+    "g": {
+     "1": "Evreii din nordul Transilvaniei au fost deportați, în 1944, mai ales la Auschwitz. Aici e vorba de alt drum.",
+     "2": "Dobrogea e în partea opusă. Au fost duși peste Nistru."
+    }
    },
    {
     "id": "hh-m6",
@@ -98341,7 +98670,8 @@ window.BANK = {
     "t": "tf",
     "q": "La Nürnberg, liderii naziști au fost judecați pentru crime de război și crime împotriva umanității.",
     "a": true,
-    "e": "De un Tribunal Militar Internațional, în 1945–1946."
+    "e": "De un Tribunal Militar Internațional, în 1945–1946.",
+    "g": "Poate te-ai gândit la legile din 1935. După război, la Nürnberg a fost un tribunal."
    },
    {
     "id": "hh-1",
@@ -98356,7 +98686,12 @@ window.BANK = {
      "aproximativ 60 de milioane"
     ],
     "a": 0,
-    "e": "Două treimi dintre evreii Europei."
+    "e": "Aproximativ 6 milioane de oameni, adică două treimi dintre evreii Europei.",
+    "g": {
+     "1": "Numărul real e mult mai mare: două treimi dintre evreii Europei.",
+     "2": "Numărul real e mult mai mare: două treimi dintre evreii Europei.",
+     "3": "Atât se estimează că au murit, în total, în tot războiul. Aici se cer victimele evreiești ale Holocaustului."
+    }
    },
    {
     "id": "hh-2",
@@ -98382,7 +98717,7 @@ window.BANK = {
       "a ordonat deportările în Transnistria"
      ]
     ],
-    "e": "Personalitățile din lecție."
+    "e": "Popovici a salvat oameni, Wiesel a supraviețuit și a depus mărturie, Anne Frank a scris un jurnal în ascunzătoare, iar Antonescu a ordonat deportările."
    },
    {
     "id": "hh-3",
@@ -98391,7 +98726,8 @@ window.BANK = {
     "t": "tf",
     "q": "27 ianuarie este Ziua Internațională de Comemorare a Victimelor Holocaustului.",
     "a": true,
-    "e": "Ziua eliberării lagărului Auschwitz (1945). În România: 9 octombrie."
+    "e": "Ziua eliberării lagărului Auschwitz (1945). În România: 9 octombrie.",
+    "g": "Poate te-ai gândit la 9 octombrie: aceea e ziua din România. 27 ianuarie e cea internațională."
    },
    {
     "id": "hh-4",
@@ -98406,7 +98742,11 @@ window.BANK = {
      "spaniolii"
     ],
     "a": 0,
-    "e": "Cel puțin 250 000 de romi au fost uciși; în România, romii au fost deportați în Transnistria."
+    "e": "Cel puțin 250 000 de romi au fost uciși; în România, romii au fost deportați în Transnistria.",
+    "g": {
+     "1": "Italia și Japonia erau aliatele Germaniei naziste.",
+     "2": "Italia și Japonia erau aliatele Germaniei naziste."
+    }
    },
    {
     "id": "hh-5",
@@ -98415,7 +98755,8 @@ window.BANK = {
     "t": "tf",
     "q": "Evreii din nordul Transilvaniei au fost deportați în 1944, mai ales la Auschwitz.",
     "a": true,
-    "e": "Nordul Transilvaniei era sub administrație maghiară; aproximativ 132 000 de oameni au fost deportați."
+    "e": "Nordul Transilvaniei era sub administrație maghiară; aproximativ 132 000 de oameni au fost deportați.",
+    "g": "Din 1940, nordul Transilvaniei era sub administrație maghiară, iar în 1944 Ungaria era ocupată de Germania."
    },
    {
     "id": "hh-6",
@@ -98430,7 +98771,10 @@ window.BANK = {
      "o școală militară"
     ],
     "a": 0,
-    "e": "Ghetoizarea a precedat deportarea."
+    "e": "Ghetoul îi izola pe evrei de restul orașului. Ghetoizarea a precedat deportarea.",
+    "g": {
+     "2": "Cu trenurile au fost deportați, mai târziu. Ghetoul era un loc."
+    }
    },
    {
     "id": "hh-7",
@@ -98439,7 +98783,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ideea naziștilor despre „rasa ariană” superioară avea o bază științifică.",
     "a": false,
-    "e": "Fals: era o ideologie rasistă, fără nicio bază științifică."
+    "e": "Fals: era o ideologie rasistă, fără nicio bază științifică.",
+    "g": "Naziștii pretindeau că e știință. Biologia nu cunoaște rase superioare."
    },
    {
     "id": "hh-8",
@@ -98454,7 +98799,12 @@ window.BANK = {
      "la Locarno"
     ],
     "a": 0,
-    "e": "Tribunalul Militar Internațional de la Nürnberg, 1945–1946."
+    "e": "Tribunalul Militar Internațional de la Nürnberg, 1945–1946.",
+    "g": {
+     "1": "La Yalta s-au întâlnit liderii Aliaților, înainte de sfârșitul războiului.",
+     "2": "La München a fost semnat acordul din 1938 despre regiunea sudetă.",
+     "3": "La Locarno s-a semnat un tratat în 1925."
+    }
    }
   ],
   "unit": "istorie-7-u3"
@@ -98471,7 +98821,8 @@ window.BANK = {
     "t": "tf",
     "q": "După război, în țările dezvoltate oamenii au avut mai mult timp liber și mai mulți bani pentru distracție.",
     "a": true,
-    "e": "Divertismentul a devenit o industrie."
+    "e": "Cu timp și bani pentru distracție, divertismentul a devenit o industrie.",
+    "g": "Gândește-te la bunicii bunicilor: aveau ei weekend și televizor?"
    },
    {
     "id": "hl-m2",
@@ -98485,7 +98836,11 @@ window.BANK = {
      "Bob Dylan"
     ],
     "a": 0,
-    "e": "Inginerul care a creat primul aparat de jocuri pentru televizor."
+    "e": "Inginerul care a creat primul aparat de jocuri pentru televizor.",
+    "g": {
+     "1": "Turing e considerat părintele informaticii moderne.",
+     "2": "Bob Dylan e cântăreț."
+    }
    },
    {
     "id": "hl-m3",
@@ -98499,7 +98854,11 @@ window.BANK = {
      "Brown Box"
     ],
     "a": 0,
-    "e": "Brown Box a fost prototipul lui Baer; Odyssey, varianta de vânzare."
+    "e": "Brown Box a fost prototipul lui Baer; Odyssey, varianta de vânzare.",
+    "g": {
+     "1": "PlayStation a apărut mult mai târziu, în anii 1990.",
+     "2": "Brown Box a fost prototipul, adică modelul de probă. Se cere varianta din magazine."
+    }
    },
    {
     "id": "hl-m4",
@@ -98513,7 +98872,11 @@ window.BANK = {
      "mai multă mișcare"
     ],
     "a": 0,
-    "e": "Plus retragerea din realitate și probleme de sănătate."
+    "e": "Plus retragerea din realitate și probleme de sănătate.",
+    "g": {
+     "1": "Cine joacă în exces doarme, de obicei, mai puțin.",
+     "2": "Jocurile video se joacă, de cele mai multe ori, stând pe loc."
+    }
    },
    {
     "id": "hl-1",
@@ -98544,7 +98907,8 @@ window.BANK = {
     "t": "tf",
     "q": "Jocurile video, jucate cu măsură, pot dezvolta atenția și gândirea strategică.",
     "a": true,
-    "e": "Așa spune și manualul."
+    "e": "Manualul amintește atenția și gândirea strategică printre avantaje, dacă joci cu măsură.",
+    "g": "Jocurile au și avantaje, dacă nu exagerezi. Ce îți cere un joc de strategie?"
    },
    {
     "id": "hl-3",
@@ -98553,7 +98917,8 @@ window.BANK = {
     "t": "tf",
     "q": "Toți cei care joacă jocuri video devin dependenți.",
     "a": false,
-    "e": "Fals: tulburarea de joc afectează o mică parte dintre jucători; contează cât și ce joci."
+    "e": "Fals: tulburarea de joc afectează o mică parte dintre jucători; contează cât și ce joci.",
+    "g": "„Toți” e un semn de întrebare. Contează cât și ce joci."
    },
    {
     "id": "hl-4",
@@ -98568,7 +98933,11 @@ window.BANK = {
      "era un joc de cărți"
     ],
     "a": 0,
-    "e": "1967–1968; a devenit consola Magnavox Odyssey."
+    "e": "A fost construit în 1967–1968 și a devenit consola Magnavox Odyssey.",
+    "g": {
+     "1": "Calculatoarele existau deja, dar erau uriașe. Brown Box se lega la ceva din casă.",
+     "2": "Telefoane cu jocuri au apărut mult mai târziu."
+    }
    },
    {
     "id": "hl-5",
@@ -98577,7 +98946,10 @@ window.BANK = {
     "t": "num",
     "q": "Prima consolă de jocuri de vânzare a apărut în 1972. Câți ani au trecut până în 2022?",
     "a": 50,
-    "e": "2022 − 1972 = 50 de ani."
+    "e": "2022 − 1972 = 50 de ani.",
+    "g": {
+     "51": "Ai numărat și anul de pornire. Fă doar diferența dintre ani."
+    }
    },
    {
     "id": "hl-6",
@@ -98592,7 +98964,11 @@ window.BANK = {
      "elimină nevoia de școală"
     ],
     "a": 0,
-    "e": "Manualul spune că au contribuit la modernizarea învățământului."
+    "e": "Manualul spune că au contribuit la modernizarea învățământului.",
+    "g": {
+     "1": "Dependența e un dezavantaj, la jocul în exces.",
+     "3": "Completează școala, nu o înlocuiesc."
+    }
    },
    {
     "id": "hl-7",
@@ -98601,7 +98977,8 @@ window.BANK = {
     "t": "tf",
     "q": "Din anii 1990, jocurile video s-au mutat tot mai mult pe internet.",
     "a": true,
-    "e": "Odată cu extinderea internetului în toată lumea."
+    "e": "Odată cu extinderea internetului în toată lumea.",
+    "g": "Gândește-te când a ajuns internetul la public."
    }
   ],
   "unit": "istorie-7-u4"
@@ -98645,7 +99022,11 @@ window.BANK = {
      "Iosip Broz Tito"
     ],
     "a": 0,
-    "e": "Fondatorii: Nehru (India), Nasser (Egipt), Tito (Iugoslavia)."
+    "e": "Fondatorii: Nehru (India), Nasser (Egipt), Tito (Iugoslavia).",
+    "g": {
+     "1": "Nehru, din India, a fost chiar unul dintre fondatori. Se cere cine NU a fost.",
+     "2": "Tito, din Iugoslavia, a fost chiar unul dintre fondatori. Se cere cine NU a fost."
+    }
    },
    {
     "id": "hg-m3",
@@ -98654,7 +99035,8 @@ window.BANK = {
     "t": "tf",
     "q": "Globalizarea înseamnă dispariția barierelor dintre țări în tot mai multe domenii.",
     "a": true,
-    "e": "Mărfuri, bani, informații și oameni circulă tot mai ușor."
+    "e": "Mărfuri, bani, informații și oameni circulă tot mai ușor.",
+    "g": "„Global” vine de la glob: legături peste tot, nu granițe închise."
    },
    {
     "id": "hg-m4",
@@ -98668,7 +99050,11 @@ window.BANK = {
      "colectivizare"
     ],
     "a": 0,
-    "e": "Multiculturalitatea înseamnă doar că trăiesc alături."
+    "e": "Multiculturalitatea înseamnă doar că trăiesc alături.",
+    "g": {
+     "1": "„Polii” sunt centre de putere. Aici e vorba de culturi.",
+     "2": "Colectivizarea e trecerea pământului la stat, în comunism."
+    }
    },
    {
     "id": "hg-m5",
@@ -98682,7 +99068,11 @@ window.BANK = {
      "primul televizor"
     ],
     "a": 0,
-    "e": "Intel 4004."
+    "e": "Microprocesorul Intel 4004 a făcut posibile calculatoarele mici.",
+    "g": {
+     "1": "Primul telefon mobil a fost făcut de Motorola, în 1973.",
+     "2": "Televizorul exista de mult în 1971. Intel face piese pentru calculatoare."
+    }
    },
    {
     "id": "hg-1",
@@ -98697,7 +99087,12 @@ window.BANK = {
      "nealiniată"
     ],
     "a": 0,
-    "e": "SUA au rămas singura superputere."
+    "e": "După 1991, SUA au rămas singura superputere, deci un singur „pol”.",
+    "g": {
+     "1": "Bipolară a fost în Războiul Rece, cu SUA și URSS. Una dintre ele tocmai dispăruse.",
+     "2": "Multipolară e considerată azi, când au crescut și alte centre de putere.",
+     "3": "Nealiniate erau statele care nu alegeau nicio tabără în Războiul Rece."
+    }
    },
    {
     "id": "hg-2",
@@ -98719,7 +99114,7 @@ window.BANK = {
       "culturi care comunică între ele"
      ]
     ],
-    "e": "Termenii-cheie ai lecției."
+    "e": "„Multi-” înseamnă mai multe culturi alături, „inter-” înseamnă legătura dintre ele, iar globalizarea șterge barierele dintre țări."
    },
    {
     "id": "hg-3",
@@ -98728,7 +99123,8 @@ window.BANK = {
     "t": "tf",
     "q": "China și Uniunea Europeană sunt considerate noi centre de putere ale lumii multipolare.",
     "a": true,
-    "e": "Alături de SUA, Rusia și Japonia."
+    "e": "Alături de SUA, Rusia și Japonia.",
+    "g": "Multipolar înseamnă cu mai multe centre. Gândește-te la mărimea economiilor lor."
    },
    {
     "id": "hg-4",
@@ -98743,7 +99139,12 @@ window.BANK = {
      "latina"
     ],
     "a": 0,
-    "e": "În știință, afaceri, internet."
+    "e": "Engleza se folosește în știință, în afaceri și pe internet.",
+    "g": {
+     "1": "Franceza a fost multă vreme limba diplomației. Azi alta e mai răspândită.",
+     "2": "Rusa se învăța în statele comuniste din Est.",
+     "3": "Latina era limba învățaților, în Evul Mediu."
+    }
    },
    {
     "id": "hg-5",
@@ -98774,7 +99175,8 @@ window.BANK = {
     "t": "tf",
     "q": "Statele intră în organizații ca UE sau NATO și ca să micșoreze riscurile globalizării.",
     "a": true,
-    "e": "Așa spune și manualul."
+    "e": "Împreună, statele fac față mai ușor crizelor care trec granițele.",
+    "g": "Pare că își pierd din libertate, dar câștigă sprijin. O criză e mai ușoară în grup."
    },
    {
     "id": "hg-7",
@@ -98783,7 +99185,8 @@ window.BANK = {
     "t": "tf",
     "q": "Multimedia înseamnă îmbinarea textului, imaginii, sunetului și video-ului cu ajutorul calculatorului.",
     "a": true,
-    "e": "A schimbat radical comunicarea."
+    "e": "„Multi-media” înseamnă mai multe mijloace la un loc. A schimbat radical comunicarea.",
+    "g": "Desparte cuvântul: „multi-” înseamnă mai multe."
    }
   ],
   "unit": "istorie-7-u4"
@@ -98805,7 +99208,11 @@ window.BANK = {
      "să introducă votul universal"
     ],
     "a": 0,
-    "e": "Interesele diferite (colonii, Balcani) au dus la blocuri militare."
+    "e": "Interesele diferite (colonii, Balcani) au dus la blocuri militare.",
+    "g": {
+     "1": "Alianța nu unește statele într-unul singur: fiecare rămâne separat.",
+     "2": "Votul ține de politica din interiorul unei țări. Alianțele sunt între țări."
+    }
    },
    {
     "id": "h1a-m2",
@@ -98814,7 +99221,8 @@ window.BANK = {
     "t": "tf",
     "q": "Alianța Celor Trei Împărați a fost semnată de Rusia, Austro-Ungaria și Germania.",
     "a": true,
-    "e": "A fost prima alianță, în 1873."
+    "e": "A fost prima alianță, din 1873. Toți cei trei conducători erau împărați.",
+    "g": "Întreabă-te care state erau conduse de un împărat. Franța era republică."
    },
    {
     "id": "h1a-m3",
@@ -98828,7 +99236,11 @@ window.BANK = {
      "Rusia"
     ],
     "a": 0,
-    "e": "Așa a apărut Tripla Alianță (Puterile Centrale)."
+    "e": "Așa a apărut Tripla Alianță (Puterile Centrale).",
+    "g": {
+     "1": "Aceasta a intrat în tabăra cealaltă, Antanta.",
+     "2": "Aceasta a intrat în tabăra cealaltă, Antanta."
+    }
    },
    {
     "id": "h1a-m4",
@@ -98864,7 +99276,11 @@ window.BANK = {
      "Georges Clemenceau"
     ],
     "a": 0,
-    "e": "A fost ministru de Externe între 1898 și 1905."
+    "e": "A fost ministru de Externe între 1898 și 1905.",
+    "g": {
+     "1": "Bismarck era german și a pus bazele Triplei Alianțe.",
+     "2": "Clemenceau a condus Franța la sfârșitul războiului. Antanta Cordială e din 1904."
+    }
    },
    {
     "id": "h1a-1",
@@ -98879,7 +99295,12 @@ window.BANK = {
      "Liga Națiunilor"
     ],
     "a": 0,
-    "e": "Numele vine de la poziția statelor semnatare în centrul Europei."
+    "e": "Numele vine de la poziția statelor semnatare în centrul Europei.",
+    "g": {
+     "1": "Antanta e tabăra cealaltă, Tripla Înțelegere.",
+     "2": "Axa e din Al Doilea Război Mondial.",
+     "3": "Liga Națiunilor a fost creată după război, pentru pace."
+    }
    },
    {
     "id": "h1a-2",
@@ -98888,7 +99309,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tripla Înțelegere s-a format în mai multe etape, între 1892 și 1907.",
     "a": true,
-    "e": "1892, 1904 și 1907."
+    "e": "Etapele au fost în 1892, 1904 și 1907.",
+    "g": "Nu s-a format dintr-odată: au fost înțelegeri două câte două, apoi toate trei."
    },
    {
     "id": "h1a-3",
@@ -98906,7 +99328,7 @@ window.BANK = {
       "Franța, Marea Britanie, Imperiul Țarist"
      ]
     ],
-    "e": "Cele două blocuri."
+    "e": "Tripla Alianță era în centrul Europei. Tripla Înțelegere o înconjura, dinspre vest și dinspre est."
    },
    {
     "id": "h1a-4",
@@ -98921,7 +99343,11 @@ window.BANK = {
      "asociativ"
     ],
     "a": 0,
-    "e": "Statele se înțelegeau între ele dacă erau amenințate."
+    "e": "Statele se înțelegeau între ele dacă erau amenințate.",
+    "g": {
+     "1": "Ofensiv ar însemna că plănuiau împreună un atac. Ei se sprijineau dacă erau amenințați.",
+     "2": "Pacifist înseamnă împotriva oricărui război. Aici erau trei armate puternice."
+    }
    },
    {
     "id": "h1a-5",
@@ -98930,7 +99356,8 @@ window.BANK = {
     "t": "tf",
     "q": "Otto von Bismarck a fost prim-ministru al Prusiei și a pus bazele Triplei Alianțe.",
     "a": true,
-    "e": "Prim-ministru din 1862; inițiator al alianțelor din 1873–1882."
+    "e": "Prim-ministru din 1862; inițiator al alianțelor din 1873–1882.",
+    "g": "Bismarck e cunoscut pentru unirea Germaniei, dar el a făcut și alianțele de după."
    },
    {
     "id": "h1a-6",
@@ -98945,7 +99372,12 @@ window.BANK = {
      "dezarmarea"
     ],
     "a": 0,
-    "e": "Cursa înarmărilor a înrăutățit situația internațională."
+    "e": "Cursa înarmărilor a înrăutățit situația internațională.",
+    "g": {
+     "1": "Fiecare bloc se temea de celălalt. Cine se teme își adună arme sau renunță la ele?",
+     "3": "Fiecare bloc se temea de celălalt. Cine se teme își adună arme sau renunță la ele?",
+     "2": "Teama de celălalt bloc a dus la cheltuieli tot mai mari."
+    }
    },
    {
     "id": "h1a-7",
@@ -98954,7 +99386,8 @@ window.BANK = {
     "t": "tf",
     "q": "În 1883, regele Carol I a semnat în secret un tratat de alianță cu Austro-Ungaria.",
     "a": true,
-    "e": "Tratatul nu a fost ratificat de Parlament."
+    "e": "Tratatul nu a fost ratificat de Parlament.",
+    "g": "Pare ciudat, fiindcă România a luptat apoi de partea Antantei. Tratatul însă a existat și a fost ținut secret."
    }
   ],
   "unit": "istorie-7-u1"
@@ -98976,7 +99409,11 @@ window.BANK = {
      "turist"
     ],
     "a": 0,
-    "e": "Pentru țara în care ajunge, aceeași persoană e imigrant."
+    "e": "Pentru țara în care ajunge, aceeași persoană e imigrant.",
+    "g": {
+     "1": "Imigrant e pentru țara în care ajunge. Întrebarea e despre țara pe care o părăsește.",
+     "2": "Turistul se întoarce acasă după vacanță."
+    }
    },
    {
     "id": "hs-m2",
@@ -98990,7 +99427,11 @@ window.BANK = {
      "naturale"
     ],
     "a": 0,
-    "e": "Lipsa locurilor de muncă, sărăcia, dorința de afirmare."
+    "e": "Lipsa locurilor de muncă, sărăcia, dorința de afirmare.",
+    "g": {
+     "1": "Există și această cauză, dar e mai rară. Ce caută cei mai mulți oameni când pleacă?",
+     "2": "Există și această cauză, dar e mai rară. Ce caută cei mai mulți oameni când pleacă?"
+    }
    },
    {
     "id": "hs-m3",
@@ -98999,7 +99440,8 @@ window.BANK = {
     "t": "tf",
     "q": "O migrație sezonieră durează pentru totdeauna.",
     "a": false,
-    "e": "Fals: e temporară, de obicei pentru munci de sezon; cea pentru totdeauna se numește definitivă."
+    "e": "Fals: e temporară, de obicei pentru munci de sezon; cea pentru totdeauna se numește definitivă.",
+    "g": "„Sezonier” vine de la sezon: cât durează, de exemplu, culesul?"
    },
    {
     "id": "hs-m4",
@@ -99013,7 +99455,11 @@ window.BANK = {
      "din Australia"
     ],
     "a": 0,
-    "e": "Din cauza războaielor."
+    "e": "Din cauza războaielor.",
+    "g": {
+     "1": "Aceasta e o țară spre care se emigrează. Refugiații fug de războaie.",
+     "2": "Aceasta e o țară spre care se emigrează. Refugiații fug de războaie."
+    }
    },
    {
     "id": "hs-m5",
@@ -99027,7 +99473,11 @@ window.BANK = {
      "apar cartiere de imigranți"
     ],
     "a": 0,
-    "e": "Cartierele de imigranți apar în țara de destinație."
+    "e": "Cartierele de imigranți apar în țara de destinație.",
+    "g": {
+     "1": "Muncitorii pleacă, deci în țara de origine sunt mai puțini.",
+     "2": "Cartierele acestea apar în țara în care ajung oamenii."
+    }
    },
    {
     "id": "hs-1",
@@ -99053,7 +99503,7 @@ window.BANK = {
       "politică"
      ]
     ],
-    "e": "Cauzele migrațiilor din manual."
+    "e": "Întreabă-te de ce pleacă omul: din cauza războiului, pentru bani, pentru studii sau pentru că e persecutat."
    },
    {
     "id": "hs-2",
@@ -99062,7 +99512,8 @@ window.BANK = {
     "t": "tf",
     "q": "În interiorul unei țări, oamenii se mută mai ales de la oraș la sat.",
     "a": false,
-    "e": "Fals: se mută mai ales de la sat la oraș și din regiunile sărace spre cele industrializate."
+    "e": "Fals: se mută mai ales de la sat la oraș și din regiunile sărace spre cele industrializate.",
+    "g": "Ai inversat sensul. Unde sunt mai multe locuri de muncă?"
    },
    {
     "id": "hs-3",
@@ -99077,7 +99528,12 @@ window.BANK = {
      "dispariția orașelor"
     ],
     "a": 0,
-    "e": "Celelalte sunt consecințe în țara de origine."
+    "e": "Celelalte sunt consecințe în țara de origine.",
+    "g": {
+     "1": "Aceasta se întâmplă în țara din care pleacă oamenii. Se cere țara în care ajung.",
+     "2": "Aceasta se întâmplă în țara din care pleacă oamenii. Se cere țara în care ajung.",
+     "3": "Orașele cresc când sosesc oameni noi."
+    }
    },
    {
     "id": "hs-4",
@@ -99086,7 +99542,8 @@ window.BANK = {
     "t": "tf",
     "q": "România este statul UE cu cei mai mulți cetățeni care trăiesc în alte state ale Uniunii.",
     "a": true,
-    "e": "Aproximativ 3,1 milioane, în 2024."
+    "e": "În 2024, aproximativ 3,1 milioane de români trăiau în alte state ale Uniunii.",
+    "g": "Poate te-ai gândit la o țară mai mare. Aproximativ 3,1 milioane de români trăiesc în alte state ale UE."
    },
    {
     "id": "hs-5",
@@ -99101,7 +99558,11 @@ window.BANK = {
      "Europa de Est în anii 1990"
     ],
     "a": 0,
-    "e": "Statele care oferă protecție economică și socială."
+    "e": "Statele care oferă protecție economică și socială.",
+    "g": {
+     "3": "În anii 1990, din Europa de Est se pleca. Se cer locurile spre care mergeau oamenii.",
+     "2": "Migranții caută locuri de muncă și protecție. Acolo e greu de trăit."
+    }
    },
    {
     "id": "hs-6",
@@ -99116,7 +99577,12 @@ window.BANK = {
      "un cântăreț hippie"
     ],
     "a": 0,
-    "e": "În exil a adunat numele a mii de victime ale comunismului."
+    "e": "În exil a adunat numele a mii de victime ale comunismului.",
+    "g": {
+     "1": "Gândește-te la oamenii care au fugit de comunism.",
+     "3": "Gândește-te la oamenii care au fugit de comunism.",
+     "2": "A trăit în Franța, dar era un refugiat român."
+    }
    },
    {
     "id": "hs-7",
@@ -99125,7 +99591,10 @@ window.BANK = {
     "t": "num",
     "q": "Politica de imigrație „Australia Albă” a durat din 1901 până în 1973. Câți ani a durat?",
     "a": 72,
-    "e": "1973 − 1901 = 72 de ani; apoi Australia a renunțat la ea."
+    "e": "1973 − 1901 = 72 de ani; apoi Australia a renunțat la ea.",
+    "g": {
+     "73": "Ai numărat și anul de pornire. Fă doar diferența dintre ani."
+    }
    }
   ],
   "unit": "istorie-7-u4"
@@ -99147,7 +99616,11 @@ window.BANK = {
      "bombardarea Pearl Harbor"
     ],
     "a": 0,
-    "e": "28 iunie 1914."
+    "e": "Asasinatul a avut loc la 28 iunie 1914. Cauzele adevărate erau mai vechi.",
+    "g": {
+     "1": "Invazia Poloniei a pornit Al Doilea Război Mondial, în 1939.",
+     "2": "Pearl Harbor e din Al Doilea Război Mondial, în 1941."
+    }
    },
    {
     "id": "h1b-m2",
@@ -99156,7 +99629,8 @@ window.BANK = {
     "t": "tf",
     "q": "În 1914, România a intrat în război de partea Antantei.",
     "a": false,
-    "e": "Fals: a rămas neutră și a intrat în 1916."
+    "e": "Fals: a rămas neutră și a intrat în 1916.",
+    "g": "De partea Antantei a intrat, dar nu în 1914. Ce s-a hotărât la Sinaia?"
    },
    {
     "id": "h1b-m3",
@@ -99182,7 +99656,7 @@ window.BANK = {
       "1917"
      ]
     ],
-    "e": "Toate de partea Antantei."
+    "e": "Toate cele patru state au luptat de partea Antantei, dar au intrat pe rând."
    },
    {
     "id": "h1b-m4",
@@ -99196,7 +99670,11 @@ window.BANK = {
      "ofensiv fulger"
     ],
     "a": 0,
-    "e": "O luptă lungă, care a epuizat ambele armate."
+    "e": "O luptă lungă, care a epuizat ambele armate.",
+    "g": {
+     "1": "Au fost poziții, dar nu scurt: luptele au durat aproape tot anul.",
+     "2": "Fulger înseamnă rapid. Verdun a durat luni întregi."
+    }
    },
    {
     "id": "h1b-m5",
@@ -99205,7 +99683,8 @@ window.BANK = {
     "t": "tf",
     "q": "Planul Schlieffen prevedea învingerea mai întâi a Franței, apoi a Rusiei.",
     "a": true,
-    "e": "Planul a eșuat la Marna."
+    "e": "Planul cerea o victorie rapidă în Vest, dar a eșuat la Marna.",
+    "g": "Germania voia să evite lupta pe două fronturi. Rusia avea nevoie de mai mult timp ca să-și adune armata."
    },
    {
     "id": "h1b-1",
@@ -99220,7 +99699,12 @@ window.BANK = {
      "Woodrow Wilson"
     ],
     "a": 0,
-    "e": "La Sarajevo, 28 iunie 1914."
+    "e": "Gavrilo Princip a tras la Sarajevo, la 28 iunie 1914.",
+    "g": {
+     "1": "Gheorghe Brătianu a fost un istoric și om politic român.",
+     "2": "Foch a fost comandantul Aliaților în 1918.",
+     "3": "Wilson a fost președintele SUA."
+    }
    },
    {
     "id": "h1b-2",
@@ -99235,7 +99719,12 @@ window.BANK = {
      "România"
     ],
     "a": 0,
-    "e": "Imperiul Otoman în 1914, Bulgaria în 1915."
+    "e": "Imperiul Otoman în 1914, Bulgaria în 1915.",
+    "g": {
+     "1": "Italia a intrat tot în 1915, dar de partea Antantei.",
+     "2": "Japonia a intrat în 1914, de partea Antantei.",
+     "3": "România a intrat în 1916, de partea Antantei."
+    }
    },
    {
     "id": "h1b-3",
@@ -99244,7 +99733,8 @@ window.BANK = {
     "t": "tf",
     "q": "Frontul Balcanic a fost un front principal.",
     "a": false,
-    "e": "Corect: a fost un front secundar; cele principale erau Vestul și Estul."
+    "e": "Fals: a fost un front secundar. Principale erau Frontul de Vest și Frontul de Est.",
+    "g": "Războiul a pornit din Balcani, dar luptele hotărâtoare s-au dat în altă parte."
    },
    {
     "id": "h1b-4",
@@ -99281,7 +99771,12 @@ window.BANK = {
      "Austro-Ungaria"
     ],
     "a": 0,
-    "e": "Celelalte capitulaseră înaintea ei."
+    "e": "Bulgaria, Imperiul Otoman și Austro-Ungaria capitulaseră înaintea Germaniei.",
+    "g": {
+     "1": "Bulgaria a ieșit prima din război.",
+     "2": "Acesta a capitulat cu câteva zile înainte. Cine a rămas singur la urmă?",
+     "3": "Acesta a capitulat cu câteva zile înainte. Cine a rămas singur la urmă?"
+    }
    },
    {
     "id": "h1b-6",
@@ -99296,7 +99791,12 @@ window.BANK = {
      "Georges Clemenceau"
     ],
     "a": 0,
-    "e": "A condus și semnarea armistițiului."
+    "e": "Mareșalul Foch a condus și semnarea armistițiului.",
+    "g": {
+     "1": "Bismarck murise înainte de război.",
+     "2": "Averescu a fost general român.",
+     "3": "Clemenceau conducea guvernul Franței. Se cere un comandant militar."
+    }
    },
    {
     "id": "h1b-7",
@@ -99305,7 +99805,8 @@ window.BANK = {
     "t": "tf",
     "q": "Printre imperiile dezintegrate după război s-a aflat și cel Otoman.",
     "a": true,
-    "e": "Țarist, Otoman, German, Austro-Ungar."
+    "e": "S-au dezintegrat patru imperii: Țarist, Otoman, German și Austro-Ungar.",
+    "g": "Imperiul Otoman a luptat de partea Puterilor Centrale, care au pierdut."
    },
    {
     "id": "h1b-8",
@@ -99314,7 +99815,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cursa înarmărilor și naționalismul au fost cauze ale războiului.",
     "a": true,
-    "e": "Asasinatul a fost doar pretextul."
+    "e": "Acestea sunt cauze. Asasinatul de la Sarajevo a fost doar pretextul.",
+    "g": "Poate te-ai gândit la asasinat, dar acela a fost pretextul. Cauzele se adună în ani."
    }
   ],
   "unit": "istorie-7-u1"
@@ -99336,7 +99838,11 @@ window.BANK = {
      "războiul din Coreea"
     ],
     "a": 0,
-    "e": "SUA au luptat în Vietnam între 1964/1965 și 1973."
+    "e": "SUA au luptat în Vietnam între 1964/1965 și 1973.",
+    "g": {
+     "1": "Al Doilea Război Mondial se terminase în 1945.",
+     "2": "Războiul din Coreea a fost în 1950–1953. Aici sunt anii 1960."
+    }
    },
    {
     "id": "ht-m2",
@@ -99350,7 +99856,11 @@ window.BANK = {
      "steaua galbenă"
     ],
     "a": 0,
-    "e": "De aici expresia Flower Power."
+    "e": "De la floare vine expresia „Flower Power”, „puterea florilor”.",
+    "g": {
+     "1": "Secera și ciocanul sunt simbolul comunismului.",
+     "2": "Steaua galbenă au fost obligați s-o poarte evreii, sub naziști."
+    }
    },
    {
     "id": "ht-m3",
@@ -99359,7 +99869,8 @@ window.BANK = {
     "t": "tf",
     "q": "Festivalul de la Woodstock a avut loc în SUA, în 1969.",
     "a": true,
-    "e": "August 1969, în statul New York."
+    "e": "Festivalul a avut loc în august 1969, în statul New York.",
+    "g": "Mulți se gândesc la Londra, unde cânta Beatles. Festivalul a fost peste ocean."
    },
    {
     "id": "ht-m4",
@@ -99373,7 +99884,11 @@ window.BANK = {
      "Uniți în diversitate!"
     ],
     "a": 0,
-    "e": "Mai 1968, Paris."
+    "e": "Lozinca a apărut la Paris, în mai 1968.",
+    "g": {
+     "1": "Puterea florilor e lozinca mișcării hippie, din SUA.",
+     "2": "„Unită în diversitate” e deviza Uniunii Europene."
+    }
    },
    {
     "id": "ht-m5",
@@ -99387,7 +99902,11 @@ window.BANK = {
      "la Timișoara"
     ],
     "a": 0,
-    "e": "Fenomenul Pitești."
+    "e": "Această „reeducare” prin tortură se numește fenomenul Pitești.",
+    "g": {
+     "1": "Woodstock a fost un festival de muzică, în SUA.",
+     "2": "La Timișoara au protestat studenții, în 1956."
+    }
    },
    {
     "id": "ht-1",
@@ -99418,7 +99937,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mișcarea hippie susținea modul de viață bazat pe consum.",
     "a": false,
-    "e": "Fals: îl contesta, ca și războiul și marile companii axate pe profit."
+    "e": "Fals: îl contesta, ca și războiul și marile companii axate pe profit.",
+    "g": "Hippie trăiau simplu, tocmai ca să arate că nu au nevoie de multe lucruri."
    },
    {
     "id": "ht-3",
@@ -99433,7 +99953,12 @@ window.BANK = {
      "aderarea la Uniunea Europeană"
     ],
     "a": 0,
-    "e": "În timpul revoltei din Ungaria; sute au fost arestați."
+    "e": "În timpul revoltei din Ungaria; sute au fost arestați.",
+    "g": {
+     "1": "România a cerut asta abia după 1989. Gândește-te ce armată străină era în țară în 1956.",
+     "3": "România a cerut asta abia după 1989. Gândește-te ce armată străină era în țară în 1956.",
+     "2": "Colectivizarea o impunea chiar regimul comunist. Studenții cereau libertate."
+    }
    },
    {
     "id": "ht-4",
@@ -99442,7 +99967,8 @@ window.BANK = {
     "t": "tf",
     "q": "Protestele din mai 1968 au avut loc în Franța.",
     "a": true,
-    "e": "Și au fost urmate de proteste în multe universități din lume."
+    "e": "Și au fost urmate de proteste în multe universități din lume.",
+    "g": "Au fost proteste și în alte țări, dar cele mai cunoscute au pornit de la Paris."
    },
    {
     "id": "ht-5",
@@ -99451,7 +99977,10 @@ window.BANK = {
     "t": "num",
     "q": "Revolta studenților din Iași a avut loc în 1987, iar Revoluția Română în 1989. Câți ani despart cele două evenimente?",
     "a": 2,
-    "e": "1989 − 1987 = 2 ani."
+    "e": "1989 − 1987 = 2 ani.",
+    "g": {
+     "3": "Ai numărat și anul de pornire. Fă doar diferența dintre ani."
+    }
    },
    {
     "id": "ht-6",
@@ -99466,7 +99995,12 @@ window.BANK = {
      "înarmarea nucleară"
     ],
     "a": 0,
-    "e": "Planul Marshall a ajutat la refacerea Europei, între 1948 și 1951."
+    "e": "Planul Marshall a ajutat la refacerea Europei, între 1948 și 1951.",
+    "g": {
+     "1": "Împotriva acestui lucru au protestat tinerii. Se cere ce NU a fost un motiv.",
+     "2": "Împotriva acestui lucru au protestat tinerii. Se cere ce NU a fost un motiv.",
+     "3": "Împotriva acestui lucru au protestat tinerii. Se cere ce NU a fost un motiv."
+    }
    },
    {
     "id": "ht-7",
@@ -99475,7 +100009,8 @@ window.BANK = {
     "t": "tf",
     "q": "În țările comuniste, tinerii care protestau puteau fi condamnați la închisoare.",
     "a": true,
-    "e": "Exemple: organizația „Avram Iancu”, studenții din 1956."
+    "e": "Exemple din lecție: membrii organizației „Avram Iancu” și studenții din 1956.",
+    "g": "În Vest protestul era un drept. În comunism, cine critica regimul era considerat dușman."
    }
   ],
   "unit": "istorie-7-u4"
@@ -99497,7 +100032,11 @@ window.BANK = {
      "alegerile libere"
     ],
     "a": 0,
-    "e": "Partidul Comunist conducea singur statul."
+    "e": "Partidul Comunist conducea singur statul.",
+    "g": {
+     "1": "Aceasta e o trăsătură a democrației. În comunism nu aveai de ales.",
+     "2": "Aceasta e o trăsătură a democrației. În comunism nu aveai de ales."
+    }
    },
    {
     "id": "hq-m2",
@@ -99506,7 +100045,8 @@ window.BANK = {
     "t": "tf",
     "q": "Statele comuniste puteau fi și monarhii.",
     "a": false,
-    "e": "Fals: erau toate republici; monarhia a fost înlăturată (în România, la 30 decembrie 1947)."
+    "e": "Fals: erau toate republici; monarhia a fost înlăturată (în România, la 30 decembrie 1947).",
+    "g": "Comunismul nu accepta un rege. Gândește-te ce s-a întâmplat în România la 30 decembrie 1947."
    },
    {
     "id": "hq-m3",
@@ -99520,7 +100060,11 @@ window.BANK = {
      "semiprezidențial"
     ],
     "a": 0,
-    "e": "Președintele e și șeful statului, și șeful guvernului."
+    "e": "Președintele e și șeful statului, și șeful guvernului.",
+    "g": {
+     "1": "În sistemul parlamentar, guvernul îl conduce un prim-ministru. SUA nu au prim-ministru.",
+     "2": "În sistemul semiprezidențial sunt și președinte, și prim-ministru. SUA nu au prim-ministru."
+    }
    },
    {
     "id": "hq-m4",
@@ -99534,7 +100078,11 @@ window.BANK = {
      "România"
     ],
     "a": 0,
-    "e": "Și SUA, Brazilia, Rusia; Franța și România sunt state unitare."
+    "e": "Și SUA, Brazilia, Rusia; Franța și România sunt state unitare.",
+    "g": {
+     "1": "Acesta e un stat unitar: aceleași legi pentru toată țara. Federal înseamnă format din mai multe state sau landuri.",
+     "2": "Acesta e un stat unitar: aceleași legi pentru toată țara. Federal înseamnă format din mai multe state sau landuri."
+    }
    },
    {
     "id": "hq-m5",
@@ -99570,7 +100118,11 @@ window.BANK = {
      "Criza Suezului"
     ],
     "a": 0,
-    "e": "13 zile, în octombrie 1962."
+    "e": "A durat 13 zile, în octombrie 1962.",
+    "g": {
+     "1": "Blocada Berlinului a fost în 1948–1949.",
+     "2": "Criza Suezului a fost în 1956."
+    }
    },
    {
     "id": "hq-m7",
@@ -99584,7 +100136,11 @@ window.BANK = {
      "cortină"
     ],
     "a": 0,
-    "e": "Perestroika înseamnă reconstrucție."
+    "e": "Perestroika înseamnă reconstrucție.",
+    "g": {
+     "1": "Reconstrucție înseamnă perestroika, cealaltă reformă a lui Gorbaciov.",
+     "2": "Cortina de Fier e expresia lui Churchill. Glasnost e o reformă."
+    }
    },
    {
     "id": "hq-1",
@@ -99599,7 +100155,12 @@ window.BANK = {
      "Mihail Gorbaciov"
     ],
     "a": 0,
-    "e": "Fostul premier britanic, într-un discurs în SUA."
+    "e": "Fostul premier britanic, într-un discurs în SUA.",
+    "g": {
+     "1": "Truman era președintele SUA. Discursul a fost ținut acolo, dar de un britanic.",
+     "2": "Stalin era chiar de cealaltă parte a cortinei.",
+     "3": "Gorbaciov a condus URSS mult mai târziu, din 1985."
+    }
    },
    {
     "id": "hq-2",
@@ -99608,7 +100169,8 @@ window.BANK = {
     "t": "tf",
     "q": "În timpul Blocadei Berlinului, Vestul a aprovizionat Berlinul de Vest cu avioane.",
     "a": true,
-    "e": "Podul aerian, 1948–1949."
+    "e": "A fost un pod aerian, în 1948–1949: avioanele au adus hrană și cărbune.",
+    "g": "Drumurile și căile ferate erau închise. Pe unde se mai putea ajunge?"
    },
    {
     "id": "hq-3",
@@ -99617,7 +100179,8 @@ window.BANK = {
     "t": "tf",
     "q": "România a făcut parte din Tratatul de la Varșovia.",
     "a": true,
-    "e": "Din 1955 până la desființarea lui, în 1991."
+    "e": "Din 1955 până la desființarea lui, în 1991.",
+    "g": "Azi România e în NATO, dar atunci era un stat comunist."
    },
    {
     "id": "hq-4",
@@ -99658,7 +100221,12 @@ window.BANK = {
      "federal"
     ],
     "a": 0,
-    "e": "De exemplu regele Marii Britanii sau președintele Italiei."
+    "e": "De exemplu regele Marii Britanii sau președintele Italiei.",
+    "g": {
+     "1": "În sistemul prezidențial, președintele conduce și guvernul, deci are putere mare.",
+     "2": "În totalitarism, conducătorul are toată puterea.",
+     "3": "Federal arată cum e împărțit statul, nu ce putere are șeful lui."
+    }
    },
    {
     "id": "hq-6",
@@ -99667,7 +100235,10 @@ window.BANK = {
     "t": "num",
     "q": "Războiul Rece a durat din 1947 până în 1991. Câți ani a durat?",
     "a": 44,
-    "e": "1991 − 1947 = 44 de ani."
+    "e": "1991 − 1947 = 44 de ani.",
+    "g": {
+     "45": "Ai numărat și anul de pornire. Fă doar diferența dintre ani."
+    }
    },
    {
     "id": "hq-7",
@@ -99676,7 +100247,8 @@ window.BANK = {
     "t": "tf",
     "q": "Războiul din Coreea a fost un „război cald” purtat în timpul Războiului Rece.",
     "a": true,
-    "e": "1950–1953, între Coreea de Nord (sprijinită de URSS și China) și Coreea de Sud (sprijinită de SUA și ONU)."
+    "e": "1950–1953, între Coreea de Nord (sprijinită de URSS și China) și Coreea de Sud (sprijinită de SUA și ONU).",
+    "g": "„Rece” înseamnă că SUA și URSS nu s-au luptat direct. În alte țări însă s-a luptat."
    },
    {
     "id": "hq-8",
@@ -99691,7 +100263,12 @@ window.BANK = {
      "moartea lui Stalin"
     ],
     "a": 0,
-    "e": "Decembrie 1991."
+    "e": "URSS s-a destrămat în decembrie 1991, deci a dispărut una dintre cele două tabere.",
+    "g": {
+     "1": "Criza rachetelor a fost în 1962, în plin Război Rece.",
+     "2": "NATO a apărut în 1949, la început.",
+     "3": "Stalin a murit în 1953. Războiul Rece a mai continuat zeci de ani."
+    }
    }
   ],
   "unit": "istorie-7-u4"
@@ -99713,7 +100290,11 @@ window.BANK = {
      "Antanta Cordială → Versailles → Tripla Alianță"
     ],
     "a": 0,
-    "e": "1882 → 1904 → 1919."
+    "e": "1882 → 1904 → 1919: întâi alianțele, apoi războiul și pacea.",
+    "g": {
+     "1": "Versailles e tratatul de pace, deci vine la urmă.",
+     "2": "Antanta Cordială (1904) a fost un răspuns la o alianță mai veche."
+    }
    },
    {
     "id": "h1z-m2",
@@ -99748,7 +100329,8 @@ window.BANK = {
     "t": "tf",
     "q": "România a intrat în război în 1916, de partea Antantei.",
     "a": true,
-    "e": "În august 1916."
+    "e": "România a intrat în război în august 1916, după doi ani de neutralitate.",
+    "g": "Poate te-ai gândit la 1914, când România a ales neutralitatea."
    },
    {
     "id": "h1z-m4",
@@ -99763,7 +100345,7 @@ window.BANK = {
      "o problemă de fizică"
     ],
     "a": 0,
-    "e": "Hartă mută a Europei, cu două culori."
+    "e": "E o hartă mută a Europei, pe care folosești două culori."
    },
    {
     "id": "h1z-1",
@@ -99789,7 +100371,7 @@ window.BANK = {
       "Tratatul de la Versailles"
      ]
     ],
-    "e": "Anii de pe axa unității."
+    "e": "Întâi s-au format alianțele (1882, 1907), apoi a început războiul (1914) și la final s-a semnat pacea (1919)."
    },
    {
     "id": "h1z-2",
@@ -99804,7 +100386,11 @@ window.BANK = {
      "o alianță"
     ],
     "a": 0,
-    "e": "Fronturi principale: Vest și Est."
+    "e": "Fronturi principale: Vest și Est.",
+    "g": {
+     "2": "Un tratat e o înțelegere scrisă. Pe front se luptă.",
+     "3": "Alianța e înțelegerea dintre state. Pe front se luptă."
+    }
    },
    {
     "id": "h1z-3",
@@ -99813,7 +100399,8 @@ window.BANK = {
     "t": "tf",
     "q": "Bătăliile de la Mărăști, Mărășești și Oituz au avut loc în vara anului 1917.",
     "a": true,
-    "e": "Au oprit ofensiva Puterilor Centrale."
+    "e": "Au oprit ofensiva Puterilor Centrale.",
+    "g": "Poate te-ai gândit la 1916, când a fost ocupat Bucureștiul. Aceste bătălii au venit după refacerea armatei."
    },
    {
     "id": "h1z-4",
@@ -99828,7 +100415,12 @@ window.BANK = {
      "Pactul Ribbentrop-Molotov"
     ],
     "a": 0,
-    "e": "28 iunie 1914."
+    "e": "Arhiducele Franz Ferdinand a fost asasinat la 28 iunie 1914.",
+    "g": {
+     "1": "Invazia Poloniei a pornit Al Doilea Război Mondial.",
+     "2": "Marea Criză a fost în 1929–1933, între cele două războaie.",
+     "3": "Pactul Ribbentrop-Molotov e din 1939, înaintea celui de-Al Doilea Război Mondial."
+    }
    },
    {
     "id": "h1z-5",
@@ -99837,7 +100429,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tratatul de la Trianon a fost semnat cu Ungaria.",
     "a": true,
-    "e": "4 iunie 1920."
+    "e": "Tratatul a fost semnat la 4 iunie 1920.",
+    "g": "Cu Austria s-a semnat la Saint-Germain. Austria și Ungaria aveau acum tratate separate."
    },
    {
     "id": "h1z-6",
@@ -99852,7 +100445,12 @@ window.BANK = {
      "mobilizarea generală"
     ],
     "a": 0,
-    "e": "La Consiliul de Coroană de la Sinaia."
+    "e": "La Consiliul de Coroană de la Sinaia.",
+    "g": {
+     "1": "Alianța cu Antanta a venit abia în 1916.",
+     "2": "Regele Carol I ar fi vrut asta, dar Consiliul a hotărât altfel.",
+     "3": "Mobilizarea generală s-a făcut la intrarea în război, în 1916."
+    }
    },
    {
     "id": "h1z-7",
@@ -99867,7 +100465,12 @@ window.BANK = {
      "Ferdinand Foch"
     ],
     "a": 0,
-    "e": "Prim-ministrul Franței, „Tigrul”."
+    "e": "Clemenceau, prim-ministrul Franței, era poreclit „Tigrul”.",
+    "g": {
+     "1": "Wilson era președintele SUA și a avut un rol mare. Conferința a fost condusă însă de gazdă.",
+     "2": "Bismarck murise înainte de război.",
+     "3": "Foch a fost comandantul militar. Conferința a fost condusă de un om politic."
+    }
    }
   ],
   "unit": "istorie-7-u1"
@@ -99889,7 +100492,11 @@ window.BANK = {
      "Hitler cancelar → Crahul bursei → Marșul asupra Romei"
     ],
     "a": 0,
-    "e": "1922 → 1929 → 1933."
+    "e": "1922 → 1929 → 1933. Criza a crescut nemulțumirea de care a profitat Hitler.",
+    "g": {
+     "1": "Mussolini a luat puterea în 1922, înainte de criză.",
+     "2": "Hitler a ajuns cancelar în 1933, deci la urmă. Criza l-a ajutat."
+    }
    },
    {
     "id": "hr-m2",
@@ -99924,7 +100531,8 @@ window.BANK = {
     "t": "tf",
     "q": "Marea Britanie a fost în perioada interbelică un stat totalitar.",
     "a": false,
-    "e": "Fals: Marea Britanie a rămas democrație (monarhie parlamentară)."
+    "e": "Fals: Marea Britanie a rămas democrație (monarhie parlamentară).",
+    "g": "Totalitare erau Italia, Germania și URSS. Marea Britanie avea parlament ales."
    },
    {
     "id": "hr-m4",
@@ -99938,7 +100546,11 @@ window.BANK = {
      "B, C, A"
     ],
     "a": 1,
-    "e": "Lumière 1895, film sonor 1927, „Dictatorul” 1940."
+    "e": "Lumière 1895, film sonor 1927, „Dictatorul” 1940.",
+    "g": {
+     "0": "Primul film sonor nu putea apărea înaintea cinematografului. Cine l-a inventat?",
+     "2": "„Dictatorul” e chiar un film sonor, deci vine după primul."
+    }
    },
    {
     "id": "hr-1",
@@ -99979,7 +100591,12 @@ window.BANK = {
      "Marea Britanie"
     ],
     "a": 1,
-    "e": "Italia lui Mussolini, din 1922."
+    "e": "Italia a avut un regim fascist din 1922, sub conducerea lui Mussolini.",
+    "g": {
+     "0": "Aceasta a rămas democrație. Gândește-te la Mussolini.",
+     "2": "Aceasta a rămas democrație. Gândește-te la Mussolini.",
+     "3": "Aceasta a rămas democrație. Gândește-te la Mussolini."
+    }
    },
    {
     "id": "hr-3",
@@ -99988,7 +100605,8 @@ window.BANK = {
     "t": "tf",
     "q": "Penicilina a fost descoperită de Alexander Fleming în anul 1928.",
     "a": true,
-    "e": "Primul antibiotic, descoperit din întâmplare."
+    "e": "Penicilina e primul antibiotic, descoperit din întâmplare.",
+    "g": "Fleming a observat din întâmplare un mucegai care omora bacteriile. S-a întâmplat între cele două războaie."
    },
    {
     "id": "hr-4",
@@ -100003,7 +100621,12 @@ window.BANK = {
      "la Londra"
     ],
     "a": 0,
-    "e": "Cu Crahul bursei din New York, 24 octombrie 1929."
+    "e": "Cu Crahul bursei din New York, 24 octombrie 1929.",
+    "g": {
+     "1": "URSS a fost aproape neatinsă de criză.",
+     "2": "Germania a fost lovită tare, dar criza venea din altă parte.",
+     "3": "Londra nu mai era centrul financiar al lumii. Cine îi luase locul?"
+    }
    },
    {
     "id": "hr-5",
@@ -100012,7 +100635,8 @@ window.BANK = {
     "t": "tf",
     "q": "România a fost democrație după Constituția din 1923, iar în 1938 a devenit regim autoritar.",
     "a": true,
-    "e": "Carol al II-lea a impus constituția din februarie 1938."
+    "e": "Carol al II-lea a impus constituția din februarie 1938.",
+    "g": "Verifică cele două constituții: una dă drepturi, cealaltă dă puterea regelui."
    },
    {
     "id": "hr-6",
@@ -100027,7 +100651,12 @@ window.BANK = {
      "colectivizare"
     ],
     "a": 2,
-    "e": "Funcționalismul: Bauhaus (Gropius), Le Corbusier."
+    "e": "Funcționalismul: Bauhaus (Gropius), Le Corbusier.",
+    "g": {
+     "0": "Dadaismul respinge regulile artei, iar Tristan Tzara e unul dintre fondatori.",
+     "1": "Suprarealismul pictează vise, ca Dalí.",
+     "3": "Colectivizarea ține de pământ, nu de clădiri."
+    }
    },
    {
     "id": "hr-7",
@@ -100036,7 +100665,8 @@ window.BANK = {
     "t": "tf",
     "q": "Gestapo era poliția secretă din URSS.",
     "a": false,
-    "e": "Fals: Gestapo era poliția secretă a Germaniei naziste; în URSS lagărele formau Gulagul."
+    "e": "Fals: Gestapo era poliția secretă a Germaniei naziste; în URSS lagărele formau Gulagul.",
+    "g": "Ai schimbat țara: Gestapo a fost creat de Göring."
    }
   ],
   "unit": "istorie-7-u2"
@@ -100058,7 +100688,11 @@ window.BANK = {
      "pactul sovieto-german → München → Pearl Harbor"
     ],
     "a": 0,
-    "e": "1938 → 1939 → 1941."
+    "e": "1938 → 1939 → 1941: întâi concesiile, apoi înțelegerea cu URSS, la urmă intrarea SUA în război.",
+    "g": {
+     "1": "Pearl Harbor e din 1941, deci e ultimul.",
+     "2": "La München (1938) încă se spera la pace. Pactul cu URSS a venit un an mai târziu."
+    }
    },
    {
     "id": "hx-m2",
@@ -100093,7 +100727,8 @@ window.BANK = {
     "t": "tf",
     "q": "România a pierdut în 1940 Basarabia, nordul Bucovinei, nord-vestul Transilvaniei și Cadrilaterul.",
     "a": true,
-    "e": "În favoarea URSS, a Ungariei și a Bulgariei."
+    "e": "În favoarea URSS, a Ungariei și a Bulgariei.",
+    "g": "Pare mult pentru un singur an, dar trei vecini au cerut teritorii: URSS, Ungaria și Bulgaria."
    },
    {
     "id": "hx-m4",
@@ -100108,7 +100743,12 @@ window.BANK = {
      "anexarea Renaniei de către Franța"
     ],
     "a": 0,
-    "e": "Anschluss, martie 1938."
+    "e": "Austria a fost anexată în martie 1938. Evenimentul se numește Anschluss.",
+    "g": {
+     "1": "Basarabia s-a unit cu România în 1918.",
+     "2": "Polonia a redevenit independentă în 1918. În 1939 a fost atacată.",
+     "3": "Renania era a Germaniei: Hitler a remilitarizat-o în 1936."
+    }
    },
    {
     "id": "hx-1",
@@ -100149,7 +100789,11 @@ window.BANK = {
      "uciderea în masă"
     ],
     "a": 0,
-    "e": "Politica Marii Britanii și a Franței față de Hitler până în 1939."
+    "e": "Politica Marii Britanii și a Franței față de Hitler până în 1939.",
+    "g": {
+     "1": "O alianță înseamnă sprijin reciproc. Aici se dă câte ceva unui stat ca să nu atace.",
+     "3": "Uciderea în masă a unui popor se numește genocid."
+    }
    },
    {
     "id": "hx-3",
@@ -100158,7 +100802,8 @@ window.BANK = {
     "t": "tf",
     "q": "România a intrat în Al Doilea Război Mondial la 22 iunie 1941, alături de Germania.",
     "a": true,
-    "e": "Ca să elibereze Basarabia și nordul Bucovinei."
+    "e": "Ca să elibereze Basarabia și nordul Bucovinei.",
+    "g": "Poate te-ai gândit la 23 august 1944, când România a trecut de partea Aliaților. În 1941 era altfel."
    },
    {
     "id": "hx-4",
@@ -100173,7 +100818,12 @@ window.BANK = {
      "Pactul Briand-Kellogg"
     ],
     "a": 0,
-    "e": "2 septembrie 1945."
+    "e": "Japonia a capitulat la 2 septembrie 1945.",
+    "g": {
+     "1": "Debarcarea din Normandia a fost în Europa, în 1944.",
+     "2": "Stalingrad a fost pe Frontul de Est, nu în Pacific.",
+     "3": "Pactul Briand-Kellogg e din 1928, cu mult înainte de război."
+    }
    },
    {
     "id": "hx-5",
@@ -100182,7 +100832,8 @@ window.BANK = {
     "t": "tf",
     "q": "Raționalizarea înseamnă că alimentele se dădeau pe cartelă, în cantități fixe.",
     "a": true,
-    "e": "O măsură a economiei de război."
+    "e": "O măsură a economiei de război.",
+    "g": "Cuvântul vine de la „rație”: o cantitate fixă pentru fiecare."
    },
    {
     "id": "hx-6",
@@ -100197,7 +100848,12 @@ window.BANK = {
      "România primește Cadrilaterul înapoi"
     ],
     "a": 0,
-    "e": "Dictatul de la Viena a fost anulat."
+    "e": "Dictatul de la Viena a fost anulat.",
+    "g": {
+     "1": "Basarabia a rămas la URSS. S-a anulat doar Dictatul de la Viena.",
+     "2": "Transilvania de nord-vest a revenit României, fiindcă Dictatul de la Viena a fost anulat.",
+     "3": "Cadrilaterul a rămas al Bulgariei."
+    }
    },
    {
     "id": "hx-7",
@@ -100206,7 +100862,8 @@ window.BANK = {
     "t": "tf",
     "q": "Victoriile SUA împotriva Japoniei s-au datorat piloților-sinucigași.",
     "a": false,
-    "e": "Fals: piloții-sinucigași (kamikaze) erau japonezi; SUA au câștigat prin victoriile navale (Midway) și puterea economică."
+    "e": "Fals: piloții-sinucigași (kamikaze) erau japonezi; SUA au câștigat prin victoriile navale (Midway) și puterea economică.",
+    "g": "Ai schimbat tabăra: kamikaze e un cuvânt japonez."
    }
   ],
   "unit": "istorie-7-u3"
@@ -100228,7 +100885,11 @@ window.BANK = {
      "căderea comunismului → Tratatul de la Roma → Declarația Universală"
     ],
     "a": 0,
-    "e": "1948 → 1957 → 1989."
+    "e": "1948 → 1957 → 1989: drepturile omului, unirea economică, apoi libertatea Estului.",
+    "g": {
+     "1": "Declarația (1948) a venit imediat după război. Tratatul de la Roma e din 1957.",
+     "2": "Comunismul a căzut în 1989, deci la urmă."
+    }
    },
    {
     "id": "hz-m2",
@@ -100263,7 +100924,8 @@ window.BANK = {
     "t": "tf",
     "q": "România a intrat în NATO în 2004 și în Uniunea Europeană în 2007.",
     "a": true,
-    "e": "NATO: 29 martie 2004; UE: 1 ianuarie 2007."
+    "e": "NATO: 29 martie 2004; UE: 1 ianuarie 2007.",
+    "g": "Poate ai schimbat anii: întâi a venit alianța militară, apoi Uniunea Europeană."
    },
    {
     "id": "hz-m4",
@@ -100278,7 +100940,12 @@ window.BANK = {
      "Tratatul de la Roma → criza petrolului → Gagarin în spațiu"
     ],
     "a": 0,
-    "e": "1957 → 1961 → 1973."
+    "e": "1957 → 1961 → 1973. Gagarin a zburat la patru ani după tratat.",
+    "g": {
+     "1": "Gagarin a zburat în 1961. Tratatul de la Roma e din 1957.",
+     "2": "Criza petrolului e din 1973, deci la urmă.",
+     "3": "Gagarin a zburat la începutul anilor 1960. Criza petrolului a venit în anii 1970."
+    }
    },
    {
     "id": "hz-1",
@@ -100304,7 +100971,7 @@ window.BANK = {
       "destrămarea URSS"
      ]
     ],
-    "e": "Anii de pe axa unității."
+    "e": "NATO a apărut la începutul Războiului Rece (1949), iar destrămarea URSS l-a încheiat (1991)."
    },
    {
     "id": "hz-2",
@@ -100319,7 +100986,11 @@ window.BANK = {
      "o lume fără state"
     ],
     "a": 0,
-    "e": "Azi: SUA, China, UE, Rusia, Japonia."
+    "e": "Azi se vorbește despre SUA, China, UE, Rusia și Japonia.",
+    "g": {
+     "1": "O singură superputere înseamnă lume unipolară. „Multi-” înseamnă mai multe.",
+     "2": "Aceea a fost lumea bipolară, din Războiul Rece."
+    }
    },
    {
     "id": "hz-3",
@@ -100328,7 +100999,8 @@ window.BANK = {
     "t": "tf",
     "q": "Mișcarea hippie a protestat împotriva participării tinerilor americani la războiul din Vietnam.",
     "a": true,
-    "e": "Întrebare luată după modelul testului din manual."
+    "e": "Tinerii hippie cereau pace și nu voiau să fie trimiși la război.",
+    "g": "Tinerii americani puteau fi trimiși la luptă în Vietnam. Ce cereau hippie?"
    },
    {
     "id": "hz-4",
@@ -100343,7 +101015,12 @@ window.BANK = {
      "ASEAN"
     ],
     "a": 0,
-    "e": "Adunarea Generală a ONU, 10 decembrie 1948."
+    "e": "Adunarea Generală a ONU, 10 decembrie 1948.",
+    "g": {
+     "1": "NATO e o alianță militară.",
+     "2": "CAER era organizația economică a statelor comuniste.",
+     "3": "ASEAN e o organizație a statelor din Asia de Sud-Est."
+    }
    },
    {
     "id": "hz-5",
@@ -100358,7 +101035,12 @@ window.BANK = {
      "2007"
     ],
     "a": 0,
-    "e": "Revoluția din decembrie 1989."
+    "e": "Regimul comunist a căzut la Revoluția din decembrie 1989.",
+    "g": {
+     "1": "În 1947 a fost înlăturată monarhia, iar comunismul abia se instala.",
+     "2": "În 1991 s-a destrămat URSS. În România comunismul căzuse deja.",
+     "3": "În 2007 România a intrat în Uniunea Europeană."
+    }
    },
    {
     "id": "hz-6",
@@ -100367,7 +101049,8 @@ window.BANK = {
     "t": "tf",
     "q": "Planul Marshall a ajutat la refacerea statelor din Estul Europei.",
     "a": false,
-    "e": "Fals: statele din Est l-au refuzat la ordinul URSS; a ajutat Europa de Vest."
+    "e": "Fals: statele din Est l-au refuzat la ordinul URSS; a ajutat Europa de Vest.",
+    "g": "Planul a fost oferit și Estului, dar URSS nu a permis să fie acceptat."
    },
    {
     "id": "hz-7",
@@ -100376,7 +101059,11 @@ window.BANK = {
     "t": "num",
     "q": "Ce an lipsește din șirul cronologic? Convenția Europeană a Drepturilor Omului (1950), Tratatul de la Roma (1957), zborul lui Gagarin (?), criza petrolului (1973).",
     "a": 1961,
-    "e": "Iuri Gagarin, 12 aprilie 1961."
+    "e": "Iuri Gagarin a zburat la 12 aprilie 1961, primul om în spațiu.",
+    "g": {
+     "1969": "1969 e anul primului om pe Lună. Gagarin a zburat mai devreme.",
+     "1957": "1957 e anul Tratatului de la Roma, scris deja în șir. Gagarin a zburat după."
+    }
    }
   ],
   "unit": "istorie-7-u4"
@@ -100398,7 +101085,11 @@ window.BANK = {
      "Iosif Stalin"
     ],
     "a": 0,
-    "e": "Secretarul de stat american George Marshall, în 1947."
+    "e": "Secretarul de stat american George Marshall, în 1947.",
+    "g": {
+     "1": "Churchill era britanic. Planul era american.",
+     "2": "Stalin s-a opus planului și l-a interzis statelor din Est."
+    }
    },
    {
     "id": "ha-m2",
@@ -100407,7 +101098,8 @@ window.BANK = {
     "t": "tf",
     "q": "Statele comuniste din Estul Europei au primit bani prin Planul Marshall.",
     "a": false,
-    "e": "Fals: URSS le-a interzis să-l accepte; în schimb a creat CAER (1949)."
+    "e": "Fals: URSS le-a interzis să-l accepte; în schimb a creat CAER (1949).",
+    "g": "Banii au fost oferiți și lor. Cine le-a cerut să refuze?"
    },
    {
     "id": "ha-m3",
@@ -100421,7 +101113,11 @@ window.BANK = {
      "energia solară"
     ],
     "a": 0,
-    "e": "Petrolul a revoluționat transporturile."
+    "e": "Petrolul a revoluționat transporturile.",
+    "g": {
+     "1": "Lemnul fusese folosit înaintea cărbunelui.",
+     "2": "Energia solară a crescut mult mai târziu. Ce ard mașinile și avioanele?"
+    }
    },
    {
     "id": "ha-m4",
@@ -100435,7 +101131,11 @@ window.BANK = {
      "un stat devine independent"
     ],
     "a": 0,
-    "e": "O măsură specifică regimurilor comuniste."
+    "e": "O măsură specifică regimurilor comuniste.",
+    "g": {
+     "1": "Când statul vinde, se numește privatizare. Naționalizarea e invers.",
+     "2": "Asta e independența. Aici „național” înseamnă că devine al statului."
+    }
    },
    {
     "id": "ha-m5",
@@ -100466,7 +101166,8 @@ window.BANK = {
     "t": "tf",
     "q": "În primii ani după război, în țările comuniste existau cozi și produse pe cartelă.",
     "a": true,
-    "e": "Lipsurile au caracterizat primii ani de după război."
+    "e": "Lipsurile au caracterizat primii ani de după război.",
+    "g": "Societatea de consum a apărut în Vest. În Est lipseau multe mărfuri."
    },
    {
     "id": "ha-1",
@@ -100481,7 +101182,12 @@ window.BANK = {
      "planurile cincinale"
     ],
     "a": 0,
-    "e": "Oamenii aveau mai mulți bani și erau îndemnați să cumpere."
+    "e": "Oamenii aveau mai mulți bani și erau îndemnați să cumpere.",
+    "g": {
+     "1": "Raționalizarea înseamnă cantități fixe, deci mai puține cumpărături.",
+     "2": "Aceasta ține de economia comunistă din Est. Se cere Vestul.",
+     "3": "Aceasta ține de economia comunistă din Est. Se cere Vestul."
+    }
    },
    {
     "id": "ha-2",
@@ -100512,7 +101218,10 @@ window.BANK = {
     "t": "num",
     "q": "Planul Marshall s-a aplicat din 1948 până în 1951. Câți ani a durat, socotind diferența dintre ani?",
     "a": 3,
-    "e": "1951 − 1948 = 3 ani (de fapt, aproape 4 ani, din aprilie 1948 până la sfârșitul lui 1951)."
+    "e": "1951 − 1948 = 3 ani (de fapt, aproape 4 ani, din aprilie 1948 până la sfârșitul lui 1951).",
+    "g": {
+     "4": "În realitate a durat aproape atât, dar întrebarea cere doar diferența dintre ani."
+    }
    },
    {
     "id": "ha-4",
@@ -100527,7 +101236,12 @@ window.BANK = {
      "ONU"
     ],
     "a": 0,
-    "e": "Consiliul de Ajutor Economic Reciproc."
+    "e": "Consiliul de Ajutor Economic Reciproc.",
+    "g": {
+     "1": "NATO e alianța militară a Vestului, tot din 1949.",
+     "2": "CEE a fost creată de state din Vest, în 1957.",
+     "3": "ONU e o organizație a întregii lumi, din 1945."
+    }
    },
    {
     "id": "ha-5",
@@ -100536,7 +101250,8 @@ window.BANK = {
     "t": "tf",
     "q": "Primul tren de mare viteză, Shinkansen, a apărut în Japonia în 1964.",
     "a": true,
-    "e": "Linia Tokyo–Osaka, deschisă înaintea Jocurilor Olimpice de la Tokyo."
+    "e": "Linia Tokyo–Osaka, deschisă înaintea Jocurilor Olimpice de la Tokyo.",
+    "g": "Poate te-ai gândit la trenurile franceze, dar ele au apărut mai târziu."
    },
    {
     "id": "ha-6",
@@ -100545,7 +101260,8 @@ window.BANK = {
     "t": "tf",
     "q": "În economia comunistă, deciziile erau luate de cumpărători, prin cerere.",
     "a": false,
-    "e": "Fals: deciziile erau luate de autoritățile statului, prin planificare."
+    "e": "Fals: deciziile erau luate de autoritățile statului, prin planificare.",
+    "g": "Așa funcționează economia de piață. În comunism planul era făcut de altcineva."
    },
    {
     "id": "ha-7",
@@ -100560,7 +101276,12 @@ window.BANK = {
      "Hermann Oberth"
     ],
     "a": 0,
-    "e": "14 mai 1981, cu Soiuz 40."
+    "e": "14 mai 1981, cu Soiuz 40.",
+    "g": {
+     "1": "Gagarin a fost primul om în spațiu, dar era din URSS.",
+     "2": "Armstrong a fost primul om pe Lună, dar era american.",
+     "3": "Oberth a fost un pionier al rachetelor, născut la Sibiu. El nu a zburat în spațiu."
+    }
    }
   ],
   "unit": "istorie-7-u4"
@@ -100582,7 +101303,11 @@ window.BANK = {
      "partidul unic"
     ],
     "a": 0,
-    "e": "Statele urmau să-l sancționeze împreună pe agresor."
+    "e": "Statele urmau să-l sancționeze împreună pe agresor.",
+    "g": {
+     "1": "Spațiul vital e ideea lui Hitler, folosită ca să justifice cuceririle.",
+     "2": "Partidul unic e o trăsătură a regimurilor totalitare."
+    }
    },
    {
     "id": "hi-m2",
@@ -100591,7 +101316,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pactul Briand-Kellogg (1928) a constituit apogeul politicii de securitate colectivă.",
     "a": true,
-    "e": "Semnatarii renunțau la război ca instrument de politică externă."
+    "e": "Semnatarii renunțau la război ca instrument de politică externă.",
+    "g": "Pare ciudat, știind ce a urmat, dar în 1928 statele chiar promiteau să renunțe la război."
    },
    {
     "id": "hi-m3",
@@ -100627,7 +101353,11 @@ window.BANK = {
      "revizionism"
     ],
     "a": 0,
-    "e": "Au cedat, sperând să evite războiul (München, 1938)."
+    "e": "Au cedat, sperând să evite războiul (München, 1938).",
+    "g": {
+     "1": "Securitatea colectivă ar fi însemnat să-l oprească împreună. Ei au cedat.",
+     "2": "Revizionist era Hitler: voia schimbarea tratatelor."
+    }
    },
    {
     "id": "hi-m5",
@@ -100636,7 +101366,8 @@ window.BANK = {
     "t": "tf",
     "q": "Pactul Ribbentrop-Molotov a fost semnat la 23 august 1939.",
     "a": true,
-    "e": "La o săptămână după, Germania a atacat Polonia."
+    "e": "La o săptămână după, Germania a atacat Polonia.",
+    "g": "Pare imposibil: naziștii și comuniștii erau dușmani. Totuși, s-au înțeles cu o săptămână înainte de război."
    },
    {
     "id": "hi-m6",
@@ -100650,7 +101381,11 @@ window.BANK = {
      "a Greciei"
     ],
     "a": 0,
-    "e": "România, Cehoslovacia și Iugoslavia se temeau de un atac al Ungariei."
+    "e": "România, Cehoslovacia și Iugoslavia se temeau de un atac al Ungariei.",
+    "g": {
+     "1": "Franța era chiar prietena acestor state.",
+     "2": "Grecia a făcut parte din Înțelegerea Balcanică, împreună cu România."
+    }
    },
    {
     "id": "hi-1",
@@ -100665,7 +101400,12 @@ window.BANK = {
      "România"
     ],
     "a": 0,
-    "e": "Congresul american a refuzat aderarea."
+    "e": "Congresul american a refuzat aderarea.",
+    "g": {
+     "1": "Aceasta a fost membră fondatoare. Se cere statul al cărui Congres a refuzat.",
+     "2": "Aceasta a fost membră fondatoare. Se cere statul al cărui Congres a refuzat.",
+     "3": "Aceasta a fost membră fondatoare. Se cere statul al cărui Congres a refuzat."
+    }
    },
    {
     "id": "hi-2",
@@ -100680,7 +101420,12 @@ window.BANK = {
      "Polonia"
     ],
     "a": 0,
-    "e": "Regiunea sudetă, din Cehoslovacia, cu acordul Marii Britanii și al Franței."
+    "e": "Regiunea sudetă, din Cehoslovacia, cu acordul Marii Britanii și al Franței.",
+    "g": {
+     "1": "Renania era a Germaniei. A fost remilitarizată în 1936.",
+     "2": "Austria a fost anexată cu câteva luni înainte, în martie 1938.",
+     "3": "Polonia a fost atacată în septembrie 1939, fără niciun acord."
+    }
    },
    {
     "id": "hi-3",
@@ -100689,7 +101434,8 @@ window.BANK = {
     "t": "tf",
     "q": "Prin protocolul secret al Pactului Ribbentrop-Molotov, Germania își declara dezinteresul pentru Basarabia.",
     "a": true,
-    "e": "Iar URSS își arăta „interesul” pentru Basarabia; a anexat-o în iunie 1940."
+    "e": "Iar URSS își arăta „interesul” pentru Basarabia; a anexat-o în iunie 1940.",
+    "g": "Germania nu o voia pentru ea, deci o lăsa altcuiva. Cine a ocupat-o în 1940?"
    },
    {
     "id": "hi-4",
@@ -100715,7 +101461,7 @@ window.BANK = {
       "Pactul Ribbentrop-Molotov"
      ]
     ],
-    "e": "Cronologia lecției."
+    "e": "Întâi înțelegerile (1925), apoi Germania iese (1933), calcă tratatul (1936) și se înțelege cu URSS (1939)."
    },
    {
     "id": "hi-5",
@@ -100730,7 +101476,12 @@ window.BANK = {
      "Ion Antonescu"
     ],
     "a": 0,
-    "e": "Diplomatul român, de două ori președinte al Adunării Societății Națiunilor."
+    "e": "Diplomatul român, de două ori președinte al Adunării Societății Națiunilor.",
+    "g": {
+     "1": "Stresemann a fost ministrul de externe al Germaniei.",
+     "2": "Barthou a fost ministrul de externe al Franței.",
+     "3": "Antonescu a fost mareșal și a condus România în război."
+    }
    },
    {
     "id": "hi-6",
@@ -100739,7 +101490,8 @@ window.BANK = {
     "t": "tf",
     "q": "Germania și Italia l-au sprijinit pe generalul Franco în războiul civil din Spania.",
     "a": true,
-    "e": "Așa s-a întărit Axa Roma-Berlin."
+    "e": "Sprijinul comun pentru Franco a întărit Axa Roma-Berlin.",
+    "g": "Franco avea idei apropiate de ale lor. Marea Britanie și Franța nu s-au amestecat."
    },
    {
     "id": "hi-7",
@@ -100754,7 +101506,12 @@ window.BANK = {
      "Franța, Marea Britanie, SUA"
     ],
     "a": 0,
-    "e": "România, Cehoslovacia și Iugoslavia formau Mica Înțelegere."
+    "e": "România, Cehoslovacia și Iugoslavia formau Mica Înțelegere.",
+    "g": {
+     "1": "Acestea formau Mica Înțelegere. Numele căutat vine de la Balcani.",
+     "2": "Acestea formau Axa.",
+     "3": "Aceste state nu sunt în Balcani."
+    }
    },
    {
     "id": "hi-8",
@@ -100763,7 +101520,8 @@ window.BANK = {
     "t": "tf",
     "q": "Marea Criză i-a determinat pe Germania, Italia și Japonia să renunțe la reînarmare.",
     "a": false,
-    "e": "Dimpotrivă: s-au reînarmat și au folosit armata ca să reducă șomajul."
+    "e": "Dimpotrivă: s-au reînarmat și au folosit armata ca să reducă șomajul.",
+    "g": "Fabricile de arme dădeau de lucru șomerilor. Deci s-au înarmat mai mult sau mai puțin?"
    }
   ],
   "unit": "istorie-7-u3"
@@ -100785,7 +101543,11 @@ window.BANK = {
      "alianța cu Germania"
     ],
     "a": 0,
-    "e": "Ambele tabere i-au făcut apoi presiuni."
+    "e": "Ambele tabere i-au făcut apoi presiuni.",
+    "g": {
+     "1": "România a intrat în război abia în 1916.",
+     "2": "Carol I ar fi vrut asta, dar cei mai mulți au fost împotrivă."
+    }
    },
    {
     "id": "h1e-m2",
@@ -100794,7 +101556,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tratatul din 1883 cu Puterile Centrale fusese ratificat de Parlament.",
     "a": false,
-    "e": "Corect: era secret și neratificat."
+    "e": "Fals: tratatul era secret și nu fusese ratificat de Parlament.",
+    "g": "Tratatul exista, dar puțini știau de el. Putea Parlamentul să voteze ceva secret?"
    },
    {
     "id": "h1e-m3",
@@ -100808,7 +101571,11 @@ window.BANK = {
      "la Constanța"
     ],
     "a": 0,
-    "e": "6 decembrie 1916."
+    "e": "Bucureștiul a fost ocupat la 6 decembrie 1916, iar guvernul s-a mutat la Iași.",
+    "g": {
+     "1": "Sibiul era atunci în Austro-Ungaria, adică la inamic.",
+     "2": "Constanța era ocupată și ea. Rămăsese liberă Moldova."
+    }
    },
    {
     "id": "h1e-m4",
@@ -100822,7 +101589,11 @@ window.BANK = {
      "cea germană"
     ],
     "a": 0,
-    "e": "Condusă de generalul Henri Berthelot."
+    "e": "Misiunea franceză era condusă de generalul Henri Berthelot.",
+    "g": {
+     "1": "Marea Britanie era aliată, dar misiunea condusă de Berthelot venea din altă țară.",
+     "2": "Germania era inamicul."
+    }
    },
    {
     "id": "h1e-m5",
@@ -100831,7 +101602,8 @@ window.BANK = {
     "t": "tf",
     "q": "Regele Ferdinand a refuzat să ratifice pacea de la București.",
     "a": true,
-    "e": "Armata a reintrat în război în noiembrie 1918."
+    "e": "Armata a reintrat în război în noiembrie 1918.",
+    "g": "Pacea a fost semnată de guvern, dar trebuia și acordul regelui."
    },
    {
     "id": "h1e-1",
@@ -100846,7 +101618,12 @@ window.BANK = {
      "noiembrie"
     ],
     "a": 0,
-    "e": "27/28 august 1916."
+    "e": "România a intrat în război în noaptea de 27 spre 28 august 1916.",
+    "g": {
+     "1": "În ianuarie 1916 România era încă neutră.",
+     "2": "În iunie 1916 încă se negocia cu Antanta. A mai durat puțin.",
+     "3": "În noiembrie 1916 se lupta deja, iar Bucureștiul era amenințat."
+    }
    },
    {
     "id": "h1e-2",
@@ -100890,7 +101667,12 @@ window.BANK = {
      "toamna târziu"
     ],
     "a": 0,
-    "e": "Iulie–septembrie 1917."
+    "e": "Bătăliile au avut loc în iulie–septembrie 1917.",
+    "g": {
+     "1": "În iarna 1916–1917 armata se refăcea în Moldova.",
+     "2": "Primăvara armata încă se pregătea, cu ajutorul francez.",
+     "3": "În toamnă ofensiva inamicului fusese deja oprită."
+    }
    },
    {
     "id": "h1e-4",
@@ -100905,7 +101687,12 @@ window.BANK = {
      "pacea de la București"
     ],
     "a": 0,
-    "e": "După refuzul regelui de a ratifica pacea."
+    "e": "După refuzul regelui de a ratifica pacea.",
+    "g": {
+     "1": "România lupta împotriva Germaniei.",
+     "2": "Ieșirea Rusiei din război a făcut situația mai grea și a dus la pace.",
+     "3": "Pacea a scos România din război, nu a adus-o înapoi."
+    }
    },
    {
     "id": "h1e-5",
@@ -100914,7 +101701,8 @@ window.BANK = {
     "t": "tf",
     "q": "Basarabia, Bucovina și Transilvania s-au unit cu România în 1918.",
     "a": true,
-    "e": "Prin adunări, după destrămarea imperiilor vecine."
+    "e": "Prin adunări, după destrămarea imperiilor vecine.",
+    "g": "Poate te-ai gândit la tratate, semnate în 1919–1920. Unirile s-au votat înaintea lor."
    },
    {
     "id": "h1e-6",
@@ -100923,7 +101711,8 @@ window.BANK = {
     "t": "tf",
     "q": "România a rămas neutră în 1914.",
     "a": true,
-    "e": "Consiliul de Coroană, Sinaia."
+    "e": "Neutralitatea a fost hotărâtă la Consiliul de Coroană de la Sinaia.",
+    "g": "În 1914 a fost Consiliul de la Sinaia. Intrarea în război a venit doi ani mai târziu."
    },
    {
     "id": "h1e-7",
@@ -100938,7 +101727,12 @@ window.BANK = {
      "Chișinău"
     ],
     "a": 0,
-    "e": "Familia regală și guvernul s-au mutat la Iași."
+    "e": "Familia regală și guvernul s-au mutat la Iași.",
+    "g": {
+     "1": "La Iași s-a mutat guvernul, tocmai pentru că alt oraș căzuse.",
+     "2": "Clujul era atunci în Austro-Ungaria.",
+     "3": "Chișinăul era atunci în Imperiul Rus."
+    }
    }
   ],
   "unit": "istorie-7-u1"
@@ -100960,7 +101754,11 @@ window.BANK = {
      "Senatul"
     ],
     "a": 1,
-    "e": "Președintele se poate opune legilor votate de Congres."
+    "e": "Președintele se poate opune legilor votate de Congres.",
+    "g": {
+     "0": "Curtea Supremă verifică dacă legile respectă Constituția. Dreptul de veto e al altcuiva.",
+     "2": "Senatul e parte din Congres, deci votează legile."
+    }
    },
    {
     "id": "hu-m2",
@@ -100969,7 +101767,8 @@ window.BANK = {
     "t": "tf",
     "q": "Judecătorii Curții Supreme a SUA sunt numiți pe viață de către președinte.",
     "a": true,
-    "e": "Sunt 9 judecători numiți pe viață."
+    "e": "Curtea Supremă are 9 judecători, numiți pe viață.",
+    "g": "Congresmenii au mandat de câțiva ani. Judecătorii trebuie să fie independenți de alegeri."
    },
    {
     "id": "hu-m3",
@@ -100983,7 +101782,11 @@ window.BANK = {
      "vânzarea de automobile"
     ],
     "a": 0,
-    "e": "Republicanii lăsau economia liberă și protejau produsele americane de concurența străină."
+    "e": "Republicanii lăsau economia liberă și protejau produsele americane de concurența străină.",
+    "g": {
+     "1": "Aceasta a înflorit în anii 1920. Republicanii refuzau amestecul statului.",
+     "2": "Aceasta a înflorit în anii 1920. Republicanii refuzau amestecul statului."
+    }
    },
    {
     "id": "hu-m4",
@@ -100997,7 +101800,11 @@ window.BANK = {
      "interzicerea alegerilor"
     ],
     "a": 0,
-    "e": "Statul a dat ajutoare de șomaj și a finanțat lucrări publice: șosele, case, școli, baraje."
+    "e": "Statul a dat ajutoare de șomaj și a finanțat lucrări publice: șosele, case, școli, baraje.",
+    "g": {
+     "1": "New Deal a sprijinit muncitorii. Sindicatele nu au fost desființate.",
+     "2": "Alegerile s-au ținut normal: Roosevelt a câștigat de patru ori."
+    }
    },
    {
     "id": "hu-m5",
@@ -101006,7 +101813,8 @@ window.BANK = {
     "t": "tf",
     "q": "După Constituția din 1923, România era o republică prezidențială, ca SUA.",
     "a": false,
-    "e": "Fals: România era monarhie constituțională, cu un rege ca șef al statului."
+    "e": "Fals: România era monarhie constituțională, cu un rege ca șef al statului.",
+    "g": "În 1923 România avea un rege, Ferdinand. O republică nu are rege."
    },
    {
     "id": "hu-1",
@@ -101043,7 +101851,12 @@ window.BANK = {
      "pe viață"
     ],
     "a": 1,
-    "e": "4 ani. Camera Reprezentanților: 2 ani; Senatul: 6 ani."
+    "e": "4 ani. Camera Reprezentanților: 2 ani; Senatul: 6 ani.",
+    "g": {
+     "0": "2 ani are mandatul din Camera Reprezentanților.",
+     "2": "6 ani are mandatul de senator.",
+     "3": "Pe viață sunt numiți judecătorii Curții Supreme."
+    }
    },
    {
     "id": "hu-3",
@@ -101052,7 +101865,8 @@ window.BANK = {
     "t": "tf",
     "q": "Franklin D. Roosevelt a fost singurul președinte al SUA ales pentru patru mandate.",
     "a": true,
-    "e": "A condus din 1933 până la moartea sa, în 1945."
+    "e": "A condus din 1933 până la moartea sa, în 1945.",
+    "g": "Azi sunt permise doar două mandate, dar regula a apărut după el."
    },
    {
     "id": "hu-4",
@@ -101067,7 +101881,12 @@ window.BANK = {
      "venitul național se dublase"
     ],
     "a": 0,
-    "e": "Venitul național scăzuse la jumătate, iar șomajul afecta un sfert din populația activă."
+    "e": "Venitul național scăzuse la jumătate, iar șomajul afecta un sfert din populația activă.",
+    "g": {
+     "1": "Era criză: producția și veniturile scădeau. Caută varianta care arată o problemă.",
+     "3": "Era criză: producția și veniturile scădeau. Caută varianta care arată o problemă.",
+     "2": "Fabricile se închideau, deci mulți oameni își pierdeau locul de muncă."
+    }
    },
    {
     "id": "hu-5",
@@ -101082,7 +101901,11 @@ window.BANK = {
      "de la oraș la sat"
     ],
     "a": 0,
-    "e": "Statul (guvernul de la Washington) a început să conducă relansarea economiei, nu doar bursa."
+    "e": "Statul (guvernul de la Washington) a început să conducă relansarea economiei, nu doar bursa.",
+    "g": {
+     "1": "Ai inversat sensul. Wall Street înseamnă bursa, Washington înseamnă guvernul: cine a preluat conducerea?",
+     "2": "New Deal a fost pentru economia americană."
+    }
    },
    {
     "id": "hu-6",
@@ -101091,7 +101914,8 @@ window.BANK = {
     "t": "tf",
     "q": "Cele două partide care alternau la putere în SUA erau Partidul Republican și Partidul Democrat.",
     "a": true,
-    "e": "Ca și astăzi."
+    "e": "Republicanii și democrații sunt și azi principalele două partide din SUA.",
+    "g": "Au existat și alte partide, dar puterea a trecut mereu între aceste două."
    },
    {
     "id": "hu-7",
@@ -101106,7 +101930,11 @@ window.BANK = {
      "ca să scadă salariile"
     ],
     "a": 0,
-    "e": "Măsurile sociale costau, iar banii veneau din impozitele celor mai bogați."
+    "e": "Măsurile sociale costau, iar banii veneau din impozitele celor mai bogați.",
+    "g": {
+     "1": "Scopul nu era pedeapsa. Pensiile și ajutoarele costă: de unde vin banii?",
+     "3": "Scopul nu era pedeapsa. Pensiile și ajutoarele costă: de unde vin banii?"
+    }
    }
   ],
   "unit": "istorie-7-u2"
@@ -101128,7 +101956,11 @@ window.BANK = {
      "Primul Război Mondial"
     ],
     "a": 0,
-    "e": "Perioada „Terorii”, 1793–1794."
+    "e": "Numele vine de la perioada „Terorii”, din 1793–1794.",
+    "g": {
+     "1": "În Războiul Rece au fost multe atentate, dar cuvântul exista deja.",
+     "2": "Războiul a pornit de la un atentat, dar cuvântul e mai vechi."
+    }
    },
    {
     "id": "ho-m2",
@@ -101137,7 +101969,8 @@ window.BANK = {
     "t": "tf",
     "q": "Primul-ministru român I. G. Duca a fost asasinat în 1933.",
     "a": true,
-    "e": "De legionari, în gara din Sinaia."
+    "e": "I. G. Duca a fost asasinat de legionari, în gara din Sinaia.",
+    "g": "Poate te-ai gândit la un accident. A fost un asasinat politic, făcut de legionari."
    },
    {
     "id": "ho-m3",
@@ -101173,7 +102006,11 @@ window.BANK = {
      "ETA"
     ],
     "a": 0,
-    "e": "19 teroriști au deturnat patru avioane."
+    "e": "19 teroriști au deturnat patru avioane.",
+    "g": {
+     "1": "Brigăzile Roșii erau o grupare din Italia.",
+     "2": "ETA era o grupare bască, din Spania."
+    }
    },
    {
     "id": "ho-m5",
@@ -101182,7 +102019,8 @@ window.BANK = {
     "t": "tf",
     "q": "Un stat se poate apăra singur de terorism, fără să coopereze cu alte state.",
     "a": false,
-    "e": "Fals: terorismul trece granițele, de aceea statele cooperează (informații, legi comune)."
+    "e": "Fals: terorismul trece granițele, de aceea statele cooperează (informații, legi comune).",
+    "g": "Teroriștii trec granițele, iar banii și mesajele lor la fel. Ce le trebuie statelor?"
    },
    {
     "id": "ho-1",
@@ -101197,7 +102035,12 @@ window.BANK = {
      "un rege al Iugoslaviei"
     ],
     "a": 0,
-    "e": "Răpit și ucis în 1978."
+    "e": "Aldo Moro a fost răpit și ucis în 1978.",
+    "g": {
+     "1": "La München, în 1972, au fost uciși sportivi israelieni de teroriști palestinieni. Aici e vorba de Italia.",
+     "2": "La München, în 1972, au fost uciși sportivi israelieni de teroriști palestinieni. Aici e vorba de Italia.",
+     "3": "Regele Alexandru I al Iugoslaviei a fost ucis în 1934, la Marsilia. Aici e vorba de Italia."
+    }
    },
    {
     "id": "ho-2",
@@ -101228,7 +102071,8 @@ window.BANK = {
     "t": "tf",
     "q": "Țarul Alexandru al II-lea a fost ucis într-un atentat cu bombă.",
     "a": true,
-    "e": "În 1881, de organizația „Voința Poporului”."
+    "e": "În 1881, de organizația „Voința Poporului”.",
+    "g": "Poate te-ai gândit la Nicolae al II-lea, ucis după revoluția din 1917. Aici e alt țar."
    },
    {
     "id": "ho-4",
@@ -101243,7 +102087,12 @@ window.BANK = {
      "Vocea Americii"
     ],
     "a": 0,
-    "e": "La München, 21 februarie 1981."
+    "e": "La München, 21 februarie 1981.",
+    "g": {
+     "1": "Și acesta era ascultat în secret în România. Ținta a fost însă postul de la München.",
+     "3": "Și acesta era ascultat în secret în România. Ținta a fost însă postul de la München.",
+     "2": "Radio România era controlat de regim."
+    }
    },
    {
     "id": "ho-5",
@@ -101252,7 +102101,8 @@ window.BANK = {
     "t": "tf",
     "q": "În atacurile din 11 septembrie 2001 au fost lovite și turnurile World Trade Center, și Pentagonul.",
     "a": true,
-    "e": "Al patrulea avion s-a prăbușit în Pennsylvania."
+    "e": "Al patrulea avion s-a prăbușit în Pennsylvania.",
+    "g": "Au fost patru avioane, deci mai multe ținte, nu doar New York."
    },
    {
     "id": "ho-6",
@@ -101267,7 +102117,12 @@ window.BANK = {
      "desființarea poliției"
     ],
     "a": 0,
-    "e": "Ca tinerii să nu fie atrași de ideile extremiste."
+    "e": "Ca tinerii să nu fie atrași de ideile extremiste.",
+    "g": {
+     "1": "Asta i-ar izola și mai mult pe tineri. Gândește-te ce îi ferește de ideile extremiste.",
+     "2": "Asta i-ar izola și mai mult pe tineri. Gândește-te ce îi ferește de ideile extremiste.",
+     "3": "Poliția ajută la prevenirea atentatelor."
+    }
    },
    {
     "id": "ho-7",
@@ -101311,7 +102166,11 @@ window.BANK = {
      "la Berlin"
     ],
     "a": 0,
-    "e": "A început la 18 ianuarie 1919."
+    "e": "Conferința a început la Paris, la 18 ianuarie 1919.",
+    "g": {
+     "1": "La Geneva avea sediul Societatea Națiunilor, creată după.",
+     "2": "Berlinul era capitala unui stat învins."
+    }
    },
    {
     "id": "h1f-m2",
@@ -101320,7 +102179,8 @@ window.BANK = {
     "t": "tf",
     "q": "Statele învinse au fost invitate să negocieze tratatele.",
     "a": false,
-    "e": "Corect: nu au fost invitate la negocieri."
+    "e": "Fals: statele învinse nu au fost invitate la negocieri. Au primit tratatele gata scrise.",
+    "g": "Învinșii doar au semnat. Condițiile fuseseră hotărâte fără ei."
    },
    {
     "id": "h1f-m3",
@@ -101346,7 +102206,7 @@ window.BANK = {
       "Bulgaria"
      ]
     ],
-    "e": "Plus Sèvres cu Imperiul Otoman."
+    "e": "Mai e și tratatul de la Sèvres, cu Imperiul Otoman."
    },
    {
     "id": "h1f-m4",
@@ -101360,7 +102220,11 @@ window.BANK = {
      "Axa"
     ],
     "a": 0,
-    "e": "Creată după Primul Război Mondial."
+    "e": "Creată după Primul Război Mondial.",
+    "g": {
+     "1": "NATO a apărut după Al Doilea Război Mondial, în 1949.",
+     "2": "Axa a fost alianța Germaniei, Italiei și Japoniei."
+    }
    },
    {
     "id": "h1f-m5",
@@ -101374,7 +102238,11 @@ window.BANK = {
      "Carol I"
     ],
     "a": 0,
-    "e": "Președintele Partidului Național Liberal."
+    "e": "Președintele Partidului Național Liberal.",
+    "g": {
+     "1": "Averescu a fost general. La Paris a mers un om politic.",
+     "2": "Carol I murise în 1914."
+    }
    },
    {
     "id": "h1f-1",
@@ -101389,7 +102257,12 @@ window.BANK = {
      "Germania"
     ],
     "a": 0,
-    "e": "Pe 4 iunie 1920."
+    "e": "Tratatul de la Trianon a fost semnat la 4 iunie 1920.",
+    "g": {
+     "1": "Cu Austria s-a semnat la Saint-Germain.",
+     "2": "Cu Bulgaria s-a semnat la Neuilly.",
+     "3": "Cu Germania s-a semnat la Versailles."
+    }
    },
    {
     "id": "h1f-2",
@@ -101398,7 +102271,8 @@ window.BANK = {
     "t": "tf",
     "q": "Tratatul de la Versailles a fost semnat la 28 iunie 1919.",
     "a": true,
-    "e": "În Sala Oglinzilor."
+    "e": "A fost semnat în Sala Oglinzilor din Palatul Versailles.",
+    "g": "Data de 28 iunie apare de două ori: în 1914 e atentatul de la Sarajevo, în 1919 tratatul."
    },
    {
     "id": "h1f-3",
@@ -101439,7 +102313,12 @@ window.BANK = {
      "alianțe militare ascunse"
     ],
     "a": 0,
-    "e": "Și dezarmarea, libertatea mărilor, Liga Națiunilor."
+    "e": "Și dezarmarea, libertatea mărilor, Liga Națiunilor.",
+    "g": {
+     "1": "Wilson voia exact contrariul: înțelegeri făcute la vedere.",
+     "3": "Wilson voia exact contrariul: înțelegeri făcute la vedere.",
+     "2": "Wilson propunea dezarmarea. Cursa înarmărilor dusese la război."
+    }
    },
    {
     "id": "h1f-5",
@@ -101448,7 +102327,8 @@ window.BANK = {
     "t": "tf",
     "q": "SUA au devenit prima putere mondială după Primul Război Mondial.",
     "a": true,
-    "e": "Dar nu au intrat în Societatea Națiunilor."
+    "e": "Dar nu au intrat în Societatea Națiunilor.",
+    "g": "SUA au luptat puțin și departe de casă, iar Europa le datora bani."
    },
    {
     "id": "h1f-6",
@@ -101463,7 +102343,12 @@ window.BANK = {
      "șapte"
     ],
     "a": 0,
-    "e": "Țarist, Otoman, German, Austro-Ungar."
+    "e": "Țarist, Otoman, German, Austro-Ungar.",
+    "g": {
+     "1": "Au fost mai multe. Numără-le și pe cele învinse, și pe cel al țarului.",
+     "2": "Au fost mai multe. Numără-le și pe cele învinse, și pe cel al țarului.",
+     "3": "Sunt mai puține. Numără: al țarului, al sultanului și cele din centrul Europei."
+    }
    },
    {
     "id": "h1f-7",
@@ -101478,7 +102363,12 @@ window.BANK = {
      "fără limită"
     ],
     "a": 0,
-    "e": "Armata a fost redusă mult."
+    "e": "Armata a fost redusă la 100 000 de soldați, ca Germania să nu mai poată ataca.",
+    "g": {
+     "1": "Un milion ar fi însemnat o armată mare. Învingătorii voiau să o slăbească mult.",
+     "2": "Atât ar fi fost prea puțin chiar și pentru ordinea din țară.",
+     "3": "Fără limită era înainte de război. Tratatul a impus una."
+    }
    },
    {
     "id": "h1f-8",
@@ -101487,7 +102377,8 @@ window.BANK = {
     "t": "tf",
     "q": "Conferința de Pace a început la 18 ianuarie 1919.",
     "a": true,
-    "e": "La Paris."
+    "e": "Lucrările au început la Paris, la 18 ianuarie 1919, și au continuat în 1920.",
+    "g": "Poate te-ai gândit la 28 iunie 1919: aceea e semnarea tratatului cu Germania."
    }
   ],
   "unit": "istorie-7-u1"
@@ -101509,7 +102400,11 @@ window.BANK = {
      "Charles de Gaulle"
     ],
     "a": 0,
-    "e": "Ministrul francez de externe; de aceea 9 mai e Ziua Europei."
+    "e": "Ministrul francez de externe; de aceea 9 mai e Ziua Europei.",
+    "g": {
+     "1": "Marshall a propus ajutorul american pentru Europa.",
+     "2": "De Gaulle a condus Franța, dar planul e al ministrului de externe din 1950."
+    }
    },
    {
     "id": "he-m2",
@@ -101531,7 +102426,7 @@ window.BANK = {
       "Uniunea Europeană"
      ]
     ],
-    "e": "Trei pași spre Europa unită."
+    "e": "Întâi cărbunele și oțelul (1951), apoi economia (1957) și la urmă Uniunea Europeană (1992)."
    },
    {
     "id": "he-m3",
@@ -101545,7 +102440,11 @@ window.BANK = {
      "Consiliul European"
     ],
     "a": 0,
-    "e": "La alegerile europarlamentare, o dată la 5 ani."
+    "e": "La alegerile europarlamentare, o dată la 5 ani.",
+    "g": {
+     "1": "Comisia Europeană propune legile. Membrii ei nu sunt votați direct de cetățeni.",
+     "2": "În Consiliul European sunt șefii de stat sau de guvern."
+    }
    },
    {
     "id": "he-m4",
@@ -101554,7 +102453,8 @@ window.BANK = {
     "t": "tf",
     "q": "Președinția Consiliului UE se schimbă prin rotație, la fiecare 6 luni.",
     "a": true,
-    "e": "România a deținut-o în ianuarie–iunie 2019."
+    "e": "România a deținut-o în ianuarie–iunie 2019.",
+    "g": "Poate te-ai gândit la mandatul de 5 ani al parlamentarilor. Aici țările se schimbă pe rând."
    },
    {
     "id": "he-m5",
@@ -101568,7 +102468,11 @@ window.BANK = {
      "Marseillaise"
     ],
     "a": 0,
-    "e": "Din Simfonia a IX-a de Beethoven, pe versuri de Schiller."
+    "e": "Din Simfonia a IX-a de Beethoven, pe versuri de Schiller.",
+    "g": {
+     "1": "„Deșteaptă-te, române!” e imnul României.",
+     "2": "„Marseillaise” e imnul Franței."
+    }
    },
    {
     "id": "he-m6",
@@ -101582,7 +102486,11 @@ window.BANK = {
      "1 ianuarie 2025"
     ],
     "a": 0,
-    "e": "Împreună cu Bulgaria; în 2004 a intrat în NATO."
+    "e": "Împreună cu Bulgaria; în 2004 a intrat în NATO.",
+    "g": {
+     "1": "În 2004 România a intrat în NATO.",
+     "2": "La 1 ianuarie 2025 România a intrat complet în spațiul Schengen."
+    }
    },
    {
     "id": "he-1",
@@ -101597,7 +102505,12 @@ window.BANK = {
      "Luxemburg"
     ],
     "a": 0,
-    "e": "Fondatorii: Franța, Germania de Vest, Italia, Belgia, Olanda, Luxemburg. Marea Britanie a intrat abia în 1973."
+    "e": "Fondatorii: Franța, Germania de Vest, Italia, Belgia, Olanda, Luxemburg. Marea Britanie a intrat abia în 1973.",
+    "g": {
+     "1": "Aceasta a fost printre cele șase fondatoare. Caută statul care a intrat abia în 1973.",
+     "2": "Aceasta a fost printre cele șase fondatoare. Caută statul care a intrat abia în 1973.",
+     "3": "Aceasta a fost printre cele șase fondatoare. Caută statul care a intrat abia în 1973."
+    }
    },
    {
     "id": "he-2",
@@ -101628,7 +102541,8 @@ window.BANK = {
     "t": "tf",
     "q": "Ziua Europei se sărbătorește pe 9 mai.",
     "a": true,
-    "e": "Ziua declarației lui Robert Schuman, 1950."
+    "e": "Ziua declarației lui Robert Schuman, 1950.",
+    "g": "În România, 9 mai e și Ziua Independenței, dar Europa sărbătorește declarația lui Schuman."
    },
    {
     "id": "he-4",
@@ -101637,7 +102551,8 @@ window.BANK = {
     "t": "tf",
     "q": "Steagul Uniunii Europene are 27 de stele, câte una pentru fiecare stat.",
     "a": false,
-    "e": "Fals: are 12 stele aurii pe fond albastru, oricâte state ar fi."
+    "e": "Fals: are 12 stele aurii pe fond albastru, oricâte state ar fi.",
+    "g": "27 sunt statele membre. Numărul stelelor nu se schimbă când intră sau iese un stat."
    },
    {
     "id": "he-5",
@@ -101652,7 +102567,12 @@ window.BANK = {
      "Norvegia"
     ],
     "a": 0,
-    "e": "Brexit: referendum în 2016, ieșire la 31 ianuarie 2020. Norvegia n-a fost niciodată membră."
+    "e": "Brexit: referendum în 2016, ieșire la 31 ianuarie 2020. Norvegia n-a fost niciodată membră.",
+    "g": {
+     "1": "Acest stat e și azi membru. Gândește-te la cuvântul „Brexit”.",
+     "2": "Acest stat e și azi membru. Gândește-te la cuvântul „Brexit”.",
+     "3": "Norvegia nu a fost niciodată membră, deci nu avea de unde ieși."
+    }
    },
    {
     "id": "he-6",
@@ -101667,7 +102587,12 @@ window.BANK = {
      "să folosească euro"
     ],
     "a": 0,
-    "e": "Criteriile politice și economice de aderare."
+    "e": "Criteriile politice și economice de aderare.",
+    "g": {
+     "2": "În UE sunt și monarhii, și republici. Contează cum e condusă țara.",
+     "3": "Nu toate statele UE folosesc euro: România are lei.",
+     "1": "UE a pornit de la economie și pace, nu de la armată."
+    }
    },
    {
     "id": "he-7",
@@ -101676,7 +102601,11 @@ window.BANK = {
     "t": "num",
     "q": "Tratatul de la Roma a fost semnat în 1957, iar Tratatul de la Maastricht în 1992. Câți ani au trecut între ele?",
     "a": 35,
-    "e": "1992 − 1957 = 35 de ani."
+    "e": "1992 − 1957 = 35 de ani.",
+    "g": {
+     "36": "Ai numărat și anul de pornire. Fă doar diferența dintre ani.",
+     "45": "Verifică scăderea cu împrumut: 1992 − 1957."
+    }
    }
   ],
   "unit": "istorie-7-u4"
@@ -101698,7 +102627,11 @@ window.BANK = {
      "televiziunea prin cablu"
     ],
     "a": 1,
-    "e": "Zgârie-norii s-au înmulțit în anii 1920–1930, mai ales în New York (Empire State Building, 1931)."
+    "e": "Zgârie-norii s-au înmulțit în anii 1920–1930, mai ales în New York (Empire State Building, 1931).",
+    "g": {
+     "0": "Castelele cu ziduri țin de Evul Mediu.",
+     "2": "Televiziunea prin cablu a apărut mult mai târziu. Atunci oamenii ascultau radioul."
+    }
    },
    {
     "id": "hv-m2",
@@ -101707,7 +102640,8 @@ window.BANK = {
     "t": "tf",
     "q": "Lumea rurală a fost la fel de deschisă la progres și la societatea de consum ca orașele.",
     "a": false,
-    "e": "Fals: lumea rurală a fost mai puțin deschisă la noutăți și și-a păstrat modul de viață tradițional."
+    "e": "Fals: lumea rurală a fost mai puțin deschisă la noutăți și și-a păstrat modul de viață tradițional.",
+    "g": "La sat noutățile ajungeau greu: lipseau curentul și banii."
    },
    {
     "id": "hv-m3",
@@ -101721,7 +102655,11 @@ window.BANK = {
      "mai multe zile de lucru"
     ],
     "a": 0,
-    "e": "Electrocasnicele au preluat treburi grele din gospodărie; timpul economisit a mers spre divertisment."
+    "e": "Electrocasnicele au preluat treburi grele din gospodărie; timpul economisit a mers spre divertisment.",
+    "g": {
+     "1": "Aparatele nu schimbă salariul. Ele scurtează treburile din casă.",
+     "2": "Aparatele scurtează munca, nu o lungesc."
+    }
    },
    {
     "id": "hv-m4",
@@ -101735,7 +102673,11 @@ window.BANK = {
      "în Anglia"
     ],
     "a": 1,
-    "e": "În Uruguay, care a și câștigat. România a învins Peru cu 3–1 și a pierdut cu Uruguay."
+    "e": "În Uruguay, care a și câștigat. România a învins Peru cu 3–1 și a pierdut cu Uruguay.",
+    "g": {
+     "0": "România a participat, dar nu a fost gazdă.",
+     "2": "Fotbalul modern vine din Anglia, dar primul Mondial a fost în America de Sud."
+    }
    },
    {
     "id": "hv-m5",
@@ -101749,7 +102691,11 @@ window.BANK = {
      "Henry Ford"
     ],
     "a": 1,
-    "e": "Bacteriologul scoțian Alexander Fleming, observând din întâmplare un mucegai care omora bacteriile."
+    "e": "Bacteriologul scoțian Alexander Fleming, observând din întâmplare un mucegai care omora bacteriile.",
+    "g": {
+     "0": "Einstein a fost fizician, cunoscut pentru teoria relativității.",
+     "2": "Henry Ford a produs automobile."
+    }
    },
    {
     "id": "hv-m6",
@@ -101786,7 +102732,12 @@ window.BANK = {
      "Le Corbusier"
     ],
     "a": 2,
-    "e": "Tristan Tzara (1896–1963). Dalí și Breton sunt suprarealiști, iar Le Corbusier e arhitect funcționalist."
+    "e": "Tristan Tzara (1896–1963). Dalí și Breton sunt suprarealiști, iar Le Corbusier e arhitect funcționalist.",
+    "g": {
+     "0": "Dalí a fost pictor suprarealist, născut în Spania.",
+     "1": "Breton a fost francez și suprarealist.",
+     "3": "Le Corbusier a fost arhitect funcționalist."
+    }
    },
    {
     "id": "hv-2",
@@ -101795,7 +102746,8 @@ window.BANK = {
     "t": "tf",
     "q": "Prima emisiune a postului Radio România a avut loc în anul 1928.",
     "a": true,
-    "e": "Pe 1 noiembrie 1928; de atunci, 1 noiembrie e Ziua Radioului."
+    "e": "Pe 1 noiembrie 1928; de atunci, 1 noiembrie e Ziua Radioului.",
+    "g": "Radioul avea succes în anii 1920. 1 noiembrie e și azi Ziua Radioului."
    },
    {
     "id": "hv-3",
@@ -101836,7 +102788,12 @@ window.BANK = {
      "televiziunea"
     ],
     "a": 0,
-    "e": "Radioul și discurile erau foarte populare, dar cinematograful era cel mai important mijloc de răspândire a culturii de masă."
+    "e": "Radioul și discurile erau foarte populare, dar cinematograful era cel mai important mijloc de răspândire a culturii de masă.",
+    "g": {
+     "1": "La operă ajungeau puțini oameni. „De masă” înseamnă pentru foarte mulți.",
+     "2": "O scrisoare ajunge la o singură persoană. „De masă” înseamnă pentru foarte mulți.",
+     "3": "Televiziunea s-a răspândit după Al Doilea Război Mondial."
+    }
    },
    {
     "id": "hv-5",
@@ -101845,7 +102802,8 @@ window.BANK = {
     "t": "tf",
     "q": "Nivelul de trai al clasei de mijloc a crescut, datorită salariilor mai mari și creditelor oferite de bănci.",
     "a": true,
-    "e": "Băncile ofereau credite pentru locuințe, automobile, electrocasnice și mobilă."
+    "e": "Băncile ofereau credite pentru locuințe, automobile, electrocasnice și mobilă.",
+    "g": "Gândește-te înainte de criza din 1929: de unde aveau oamenii bani de mașină și radio?"
    },
    {
     "id": "hv-6",
@@ -101860,7 +102818,12 @@ window.BANK = {
      "fierul de călcat electric"
     ],
     "a": 2,
-    "e": "Cuptorul cu microunde a fost inventat după al Doilea Război Mondial."
+    "e": "Cuptorul cu microunde a fost inventat după al Doilea Război Mondial.",
+    "g": {
+     "0": "Acesta exista deja în 1930, măcar în casele înstărite. Se cere ce NU exista.",
+     "1": "Acesta exista deja în 1930, măcar în casele înstărite. Se cere ce NU exista.",
+     "3": "Acesta exista deja în 1930, măcar în casele înstărite. Se cere ce NU exista."
+    }
    },
    {
     "id": "hv-7",
@@ -101869,7 +102832,8 @@ window.BANK = {
     "t": "tf",
     "q": "Funcționalismul a fost un curent artistic din muzică.",
     "a": false,
-    "e": "Fals: funcționalismul este un curent din arhitectură (Bauhaus, Le Corbusier)."
+    "e": "Fals: funcționalismul este un curent din arhitectură (Bauhaus, Le Corbusier).",
+    "g": "Gândește-te la „funcție”: o clădire simplă, făcută ca să fie folosită ușor."
    },
    {
     "id": "hv-8",
@@ -101884,7 +102848,11 @@ window.BANK = {
      "folosirea cailor"
     ],
     "a": 0,
-    "e": "Firma Ford a produs automobile în serie, pe bandă rulantă, ceea ce a scăzut mult prețul."
+    "e": "Firma Ford a produs automobile în serie, pe bandă rulantă, ceea ce a scăzut mult prețul.",
+    "g": {
+     "2": "Automobilele ieftine erau americane, făcute de Ford.",
+     "1": "Fără benzină mașinile nu mergeau. Ce s-a schimbat în fabrică?"
+    }
    }
   ],
   "unit": "istorie-7-u2"
@@ -101901,7 +102869,8 @@ window.BANK = {
     "t": "tf",
     "q": "Viața de zi cu zi a soldaților din Al Doilea Război Mondial era foarte diferită de cea din Primul Război Mondial.",
     "a": false,
-    "e": "Fals: manualul spune că nu era cu mult diferită: regulamente, marșuri, lupte."
+    "e": "Fals: manualul spune că nu era cu mult diferită: regulamente, marșuri, lupte.",
+    "g": "Armele erau altele, dar gândește-te la zilele obișnuite: marșuri, regulamente, așteptare."
    },
    {
     "id": "hy-m2",
@@ -101915,7 +102884,11 @@ window.BANK = {
      "o hartă a frontului"
     ],
     "a": 0,
-    "e": "Raționalizarea împărțea alimentele în cantități fixe."
+    "e": "Raționalizarea împărțea alimentele în cantități fixe.",
+    "g": {
+     "1": "Ordinul de mobilizare te chema în armată. Cartela era pentru civili, la magazin.",
+     "2": "Harta frontului era pentru armată. Cartela era pentru civili, la magazin."
+    }
    },
    {
     "id": "hy-m3",
@@ -101929,7 +102902,11 @@ window.BANK = {
      "la centrele de reciclare"
     ],
     "a": 0,
-    "e": "Comerț ilegal."
+    "e": "Era un comerț ilegal: lipseau mărfurile, deci prețurile creșteau mult.",
+    "g": {
+     "1": "În „grădinile victoriei” oamenii cultivau legume pentru ei și pentru armată.",
+     "2": "La reciclare se adunau materiale pentru fabricile de război."
+    }
    },
    {
     "id": "hy-m4",
@@ -101938,7 +102915,8 @@ window.BANK = {
     "t": "tf",
     "q": "Majoritatea femeilor implicate în efortul de război au lucrat în producția de război, birouri și baze militare.",
     "a": true,
-    "e": "Femeia în salopetă a devenit imaginea războiului."
+    "e": "Femeia în salopetă a devenit imaginea războiului.",
+    "g": "Au fost și femei pe front, dar cele mai multe au lucrat în spatele lui."
    },
    {
     "id": "hy-m5",
@@ -101952,7 +102930,11 @@ window.BANK = {
      "internetul"
     ],
     "a": 0,
-    "e": "În țările ocupate, oamenii ascultau în secret BBC."
+    "e": "În țările ocupate, oamenii ascultau în secret BBC.",
+    "g": {
+     "1": "Televiziunea abia apăruse și foarte puțini aveau televizor.",
+     "2": "Internetul a apărut după zeci de ani."
+    }
    },
    {
     "id": "hy-1",
@@ -101993,7 +102975,11 @@ window.BANK = {
      "grădini zoologice"
     ],
     "a": 0,
-    "e": "Oamenii cultivau legume pentru ei și pentru armată."
+    "e": "Oamenii cultivau legume pentru ei și pentru armată.",
+    "g": {
+     "1": "Numele „victoriei” vine de la ajutorul dat țării. Gândește-te ce lipsea din magazine.",
+     "2": "Numele „victoriei” vine de la ajutorul dat țării. Gândește-te ce lipsea din magazine."
+    }
    },
    {
     "id": "hy-3",
@@ -102002,7 +102988,8 @@ window.BANK = {
     "t": "tf",
     "q": "Evacuarea copiilor din orașele britanice a început în septembrie 1939.",
     "a": true,
-    "e": "Chiar la începutul războiului, de teama bombardamentelor."
+    "e": "Chiar la începutul războiului, de teama bombardamentelor.",
+    "g": "Poate te-ai gândit la 1940, când au început bombardamentele. Britanicii s-au pregătit dinainte."
    },
    {
     "id": "hy-4",
@@ -102017,7 +103004,12 @@ window.BANK = {
      "hârtia"
     ],
     "a": 0,
-    "e": "De aceea, ciorapii de nailon deveniseră produs de lux."
+    "e": "De aceea, ciorapii de nailon deveniseră produs de lux.",
+    "g": {
+     "1": "Parașuta are nevoie de un material foarte ușor și rezistent.",
+     "2": "Parașuta are nevoie de un material foarte ușor și rezistent.",
+     "3": "Hârtia se rupe ușor. E nevoie de un material foarte ușor și rezistent."
+    }
    },
    {
     "id": "hy-5",
@@ -102032,7 +103024,12 @@ window.BANK = {
      "execuțiile fără judecată"
     ],
     "a": 0,
-    "e": "Ocupanții impuneau măsuri dure, nu alegeri libere."
+    "e": "Ocupanții impuneau măsuri dure, nu alegeri libere.",
+    "g": {
+     "1": "Aceasta se întâmpla, din păcate, des sub ocupație. Se cere ce lipsea.",
+     "2": "Aceasta se întâmpla, din păcate, des sub ocupație. Se cere ce lipsea.",
+     "3": "Aceasta se întâmpla, din păcate, des sub ocupație. Se cere ce lipsea."
+    }
    },
    {
     "id": "hy-6",
@@ -102041,7 +103038,8 @@ window.BANK = {
     "t": "tf",
     "q": "Doar Germania a folosit propaganda în timpul războiului.",
     "a": false,
-    "e": "Fals: ambele tabere au folosit propaganda ca să-și mobilizeze cetățenii."
+    "e": "Fals: ambele tabere au folosit propaganda ca să-și mobilizeze cetățenii.",
+    "g": "Gândește-te la afișele americane și britanice cu femeia în salopetă sau cu „grădinile victoriei”."
    },
    {
     "id": "hy-7",
@@ -102056,7 +103054,12 @@ window.BANK = {
      "intrarea trupelor germane în oraș"
     ],
     "a": 0,
-    "e": "Peste 5 000 de oameni au fost uciși sau răniți."
+    "e": "Peste 5 000 de oameni au fost uciși sau răniți.",
+    "g": {
+     "1": "Antonescu a fost arestat la 23 august 1944.",
+     "2": "Tratatul de pace a fost semnat la Paris, în 1947.",
+     "3": "Trupele germane erau deja în România, ca aliate."
+    }
    }
   ],
   "unit": "istorie-7-u3"
@@ -102078,7 +103081,11 @@ window.BANK = {
      "războiul aerian"
     ],
     "a": 0,
-    "e": "După primul an de lupte."
+    "e": "După primul an de lupte, armatele s-au oprit în tranșee, față în față.",
+    "g": {
+     "1": "S-a luptat și așa, dar pe frontul principal armatele s-au oprit și au săpat.",
+     "2": "S-a luptat și așa, dar pe frontul principal armatele s-au oprit și au săpat."
+    }
    },
    {
     "id": "h1d-m2",
@@ -102087,7 +103094,8 @@ window.BANK = {
     "t": "tf",
     "q": "Scrisorile soldaților erau cenzurate.",
     "a": true,
-    "e": "Ca să nu afle cei de acasă calvarul."
+    "e": "Autoritățile nu voiau ca cei de acasă să afle calvarul de pe front.",
+    "g": "Milioane de scrisori plecau, dar cineva le citea înainte."
    },
    {
     "id": "h1d-m3",
@@ -102101,7 +103109,11 @@ window.BANK = {
      "o promovare"
     ],
     "a": 0,
-    "e": "Totuși unii preferau lagărul de prizonieri."
+    "e": "Totuși unii preferau lagărul de prizonieri.",
+    "g": {
+     "1": "Se dădea pentru curaj. Dezertarea înseamnă să pleci fără permisiune.",
+     "2": "Se dădea pentru curaj. Dezertarea înseamnă să pleci fără permisiune."
+    }
    },
    {
     "id": "h1d-m4",
@@ -102115,7 +103127,11 @@ window.BANK = {
      "scrierea legilor"
     ],
     "a": 0,
-    "e": "Pe câmpul de luptă sau în spatele frontului."
+    "e": "Pe câmpul de luptă sau în spatele frontului.",
+    "g": {
+     "1": "Armata era condusă de bărbați. Gândește-te cine avea nevoie de ajutor lângă front.",
+     "2": "Femeile nici nu votau încă în cele mai multe țări."
+    }
    },
    {
     "id": "h1d-m5",
@@ -102124,7 +103140,8 @@ window.BANK = {
     "t": "tf",
     "q": "În 1918, în Franța, un sfert din forța de muncă era formată din femei.",
     "a": true,
-    "e": "Informație din manual."
+    "e": "Bărbații erau pe front, iar femeile le luaseră locul în fabrici.",
+    "g": "Pare puțin sau mult? Gândește-te câți bărbați erau pe front și cine lucra în locul lor."
    },
    {
     "id": "h1d-1",
@@ -102139,7 +103156,12 @@ window.BANK = {
      "bombardamentele"
     ],
     "a": 0,
-    "e": "Celelalte trei erau cotidiene în tranșee."
+    "e": "Gazele, bolile și bombardamentele erau pericole de zi cu zi în tranșee.",
+    "g": {
+     "1": "Acesta era un pericol de zi cu zi în tranșee. Se cere cel care NU era.",
+     "2": "Acesta era un pericol de zi cu zi în tranșee. Se cere cel care NU era.",
+     "3": "Acesta era un pericol de zi cu zi în tranșee. Se cere cel care NU era."
+    }
    },
    {
     "id": "h1d-2",
@@ -102161,7 +103183,7 @@ window.BANK = {
       "părăsirea armatei fără permisiune"
      ]
     ],
-    "e": "Termenii din studiul de caz."
+    "e": "Tranșeea e locul, cenzura e controlul scrisorilor, iar dezertarea e fuga din armată."
    },
    {
     "id": "h1d-3",
@@ -102175,7 +103197,11 @@ window.BANK = {
      "regimurile totalitare"
     ],
     "a": 0,
-    "e": "Au dovedit că pot fi egale cu bărbații."
+    "e": "Au dovedit că pot fi egale cu bărbații.",
+    "g": {
+     "1": "Dimpotrivă: după ce au muncit și au condus gospodării, femeile au cerut mai mult.",
+     "2": "Regimurile totalitare au alte cauze, de exemplu crizele și nemulțumirile de după război."
+    }
    },
    {
     "id": "h1d-4",
@@ -102184,7 +103210,8 @@ window.BANK = {
     "t": "tf",
     "q": "Femeile au înlocuit bărbații în fabricile care produceau materiale pentru război.",
     "a": true,
-    "e": "Și au condus gospodării, spitale și cantine."
+    "e": "Și au condus gospodării, spitale și cantine.",
+    "g": "Bărbații erau pe front, iar armata avea nevoie de tot mai multe materiale."
    },
    {
     "id": "h1d-5",
@@ -102193,7 +103220,8 @@ window.BANK = {
     "t": "tf",
     "q": "Soldații din tranșee nu aveau voie să scrie acasă.",
     "a": false,
-    "e": "Corect: scriau milioane de scrisori, doar că erau cenzurate."
+    "e": "Fals: soldații scriau milioane de scrisori, dar acestea erau cenzurate.",
+    "g": "Ai încurcat cenzura cu interzicerea: scrisorile plecau, dar erau citite de altcineva."
    },
    {
     "id": "h1d-6",
@@ -102208,7 +103236,12 @@ window.BANK = {
      "1929"
     ],
     "a": 0,
-    "e": "Imediat după război. În România, vot limitat în 1929."
+    "e": "Imediat după război. În România, vot limitat în 1929.",
+    "g": {
+     "1": "În 1900 mișcarea pentru vot era abia la început.",
+     "2": "1946 e anul în care femeile au votat la alegeri parlamentare în România.",
+     "3": "În 1929 e votul limitat al femeilor din România."
+    }
    },
    {
     "id": "h1d-7",
@@ -102223,7 +103256,12 @@ window.BANK = {
      "doar alergii"
     ],
     "a": 0,
-    "e": "Hrana proastă, noroiul, umezeala: toate duceau la îmbolnăviri."
+    "e": "Hrana proastă, noroiul, umezeala: toate duceau la îmbolnăviri.",
+    "g": {
+     "1": "Cuvântul „doar” te poate ajuta: bolile erau mult mai grave.",
+     "3": "Cuvântul „doar” te poate ajuta: bolile erau mult mai grave.",
+     "2": "Noroi, frig, păduchi și hrană proastă: corpul nu rezistă luni întregi."
+    }
    }
   ],
   "unit": "istorie-7-u1"
