@@ -1,0 +1,53 @@
+<style>#lab-m7d .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;align-items:center}#lab-m7d button,#lab-m7d input[type=text]{min-height:48px;font-size:18px}#lab-m7d .ctrl button[aria-pressed=true]{background:var(--acc);color:#fff}
+#lab-m7d .out{font-size:18px;line-height:1.5;margin:10px 0}#lab-m7d .eq{font-size:24px;font-weight:700;margin:8px 0}
+#lab-m7d .grp{display:inline-flex;flex-wrap:wrap;gap:4px;max-width:150px;padding:6px;border:2px solid var(--acc);border-radius:10px;margin:4px;background:var(--soft)}
+#lab-m7d .dot{width:20px;height:20px;border-radius:50%;background:#e8a317;display:inline-block}#lab-m7d .dot.r{background:#c1121f}
+#lab-m7d .boxes{display:flex;flex-wrap:wrap;margin:8px 0}#lab-m7d .ans{width:90px;text-align:center;border:2px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+#lab-m7d .task{font-size:20px;margin:10px 0}#lab-m7d pre{font:18px/1.4 ui-monospace,Consolas,monospace;background:var(--soft);padding:10px;border-radius:8px;overflow-x:auto;white-space:pre}
+#lab-m7d ol{padding-left:22px}#lab-m7d li{margin:6px 0}#lab-m7d input[type=range]{width:100%;min-height:36px}#lab-m7d .num{font-weight:700}
+#lab-m7d table{border-collapse:collapse;width:100%;font-size:17px;margin:8px 0}#lab-m7d th,#lab-m7d td{border:1px solid var(--line);padding:8px 6px;text-align:center}#lab-m7d th{background:var(--soft)}#lab-m7d td.hl,#lab-m7d th.hl{background:#ffd166;color:#10131a}
+#lab-m7d .chart{display:flex;align-items:flex-end;gap:8px;height:190px;border-left:3px solid var(--ink);border-bottom:3px solid var(--ink);padding:0 6px;margin:10px 0}#lab-m7d .chart button{flex:1;min-height:40px;border:0;background:var(--acc);color:#fff;border-radius:6px 6px 0 0;padding:0;font-size:16px;position:relative}#lab-m7d .chart button.hl{background:#e8a317;color:#10131a}
+#lab-m7d .lbl{display:flex;gap:8px;padding:0 6px 0 9px}#lab-m7d .lbl span{flex:1;text-align:center;font-size:16px}
+#lab-m7d .seg{height:26px;border-radius:5px;margin:5px 0;display:flex;align-items:center;color:#fff;font-size:15px;padding-left:6px;transition:width .4s}#lab-m7d .sg1{background:var(--acc)}#lab-m7d .sg2{background:#e8a317;color:#10131a}
+</style><div class="lab" id="lab-m7d">
+<h3>Laborator: mersul invers</h3>
+<div class="tabs"><button data-m="ex" aria-pressed="true">Explorează</button><button data-m="joc" aria-pressed="false">Provocare</button></div>
+<div class="ex"><div id="i1"></div><div class="ctrl" id="i2"></div><div class="out" aria-live="polite">Pornește de la rezultat și întoarce operațiile.</div></div>
+<div class="pv" hidden><div class="task" aria-live="polite"></div><div class="ansbox"></div><div class="fb" aria-live="polite"></div><button type="button" class="again" hidden>Din nou</button></div>
+</div>
+<script>
+{
+
+const lab=document.getElementById('lab-m7d'), out=lab.querySelector('.out'), exs=lab.querySelector('.ex'), pv=lab.querySelector('.pv'), task=lab.querySelector('.task'), ansBox=lab.querySelector('.ansbox'), fb=lab.querySelector('.fb');
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)), pick=a=>a[Math.floor(Math.random()*a.length)], fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,'\u00a0');
+let cur=null, tries=0, score=0, done=0, N=6, first=true;
+function setMode(m){lab.querySelectorAll('[data-m]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.m===m));exs.hidden=m!=='ex';pv.hidden=m!=='joc';if(m==='joc'){score=0;done=0;next();}}
+lab.querySelectorAll('[data-m]').forEach(b=>b.addEventListener('click',()=>setMode(b.dataset.m)));
+function next(){ if(done>=N){task.innerHTML='';ansBox.hidden=true;fb.innerHTML='<b>Gata! '+score+' din '+N+' din prima încercare.</b> Apasă „Din nou” ca să încerci alte exerciții.';lab.querySelector('.again').hidden=false;return;}
+ cur=GEN();lab.__cur=cur;tries=0;task.innerHTML=(done+1)+'/'+N+'. '+cur.q;ansBox.hidden=false;lab.querySelector('.again').hidden=true;
+ ansBox.innerHTML=(cur.l||LABELS).map((l,i)=>'<label>'+l+' <input class="ans" type="text" inputmode="numeric" autocomplete="off"></label> ').join('')+'<button type="button" class="chk">Verifică</button>';
+ fb.innerHTML='';const ins=ansBox.querySelectorAll('input');ins[0].focus({preventScroll:true});
+ const chk=()=>{const v=[...ins].map(i=>parseInt(i.value.replace(/\s/g,''),10));if(v.some(isNaN)){fb.innerHTML='Scrie numerele în căsuțe.';return;}
+  const ok=v.every((x,i)=>x===cur.a[i]);
+  if(ok){if(tries===0)score++;done++;fb.innerHTML='<span style="color:var(--good)">✔ Corect!</span> '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}
+  else{tries++;if(tries<2){fb.innerHTML='<span style="color:var(--bad)">✘ Nu încă.</span> '+cur.h;}else{done++;fb.innerHTML='<span style="color:var(--bad)">✘</span> Răspunsul era <b>'+cur.a.join(' și ')+'</b>. '+cur.e+' <button type="button" class="nx">Următorul ▸</button>';ansBox.hidden=true;fb.querySelector('.nx').addEventListener('click',next);}}};
+ ansBox.querySelector('.chk').addEventListener('click',chk);ins.forEach(i=>i.addEventListener('keydown',e=>{if(e.key==='Enter')chk();}));}
+lab.querySelector('.again').addEventListener('click',()=>{score=0;done=0;next();});
+const LABELS=["Numărul de la început:"];
+
+function GEN(){ if(Math.random()<.5){const s=ri(10,50);let v=s;const ops=[];const n=4;for(let i=0;i<n;i++){const add=i%2===0?true:false;const k=ri(2,12);if(add){v+=k;ops.push('au intrat '+k);}else{const kk=Math.min(k,v-1);v-=kk;ops.push('au ieșit '+kk);}}
+ return {q:'Într-un autobuz erau câțiva călători. În stații: '+ops.join(', ')+'. Acum sunt <b>'+v+'</b> călători. Câți erau la început?',a:[s],h:'Pornește de la final și fă operațiile inverse: ce a intrat se scade, ce a ieșit se adună.',e:'Mers invers: pornești de la '+v+' și refaci pașii în sens invers. La început erau '+s+' călători.'};}
+ const x=ri(3,15),k=ri(2,6),a=ri(2,20),R=x*k+a;return {q:'Mă gândesc la un număr. Îl înmulțesc cu <b>'+k+'</b>, apoi adaug <b>'+a+'</b> și obțin <b>'+R+'</b>. Care este numărul?',a:[x],h:'Fă operațiile inverse, de la sfârșit: scazi '+a+', apoi împarți la '+k+'.',e:R+' − '+a+' = '+(R-a)+'; '+(R-a)+' : '+k+' = '+x+'.'};}
+
+
+const IS=[['Notez: a − 3 + 7 − 4 + 5 = 20, unde a este numărul de călători de la început.',''],['Merg de la sfârșit. Ultima operație: + 5. Înainte de ea: 20 − 5 = 15.','a − 3 + 7 − 4 = 15'],['Înainte de − 4 am avut: 15 + 4 = 19.','a − 3 + 7 = 19'],['Înainte de + 7 am avut: 19 − 7 = 12.','a − 3 = 12'],['Înainte de − 3 am avut: 12 + 3 = 15.','a = 15'],['Verific: 15 − 3 + 7 − 4 + 5 = 20 ✔','Răspuns: <b>15 călători</b>.']];let ii=0;
+const i1=lab.querySelector('#i1'), i2=lab.querySelector('#i2');
+function r(){i1.innerHTML='<ol>'+IS.slice(0,ii).map(x=>'<li>'+x[0]+(x[1]?'<br><b>'+x[1]+'</b>':'')+'</li>').join('')+'</ol>';
+ i2.innerHTML=ii<IS.length?'<button type="button" class="n">Pasul următor ▸</button>':'<button type="button" class="n">De la început</button>';
+ i2.querySelector('button').addEventListener('click',()=>{ii=ii<IS.length?ii+1:0;r();});
+ out.innerHTML=ii===0?'Pornești de la rezultat și refaci operațiile în sens invers. Apasă „Pasul următor”.':ii<IS.length?'Pas '+ii+' din '+IS.length+'.':'<b>Gata!</b>';}
+r();
+
+
+}
+</script>

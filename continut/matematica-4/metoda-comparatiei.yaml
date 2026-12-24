@@ -1,0 +1,219 @@
+slug: metoda-comparatiei
+titlu: Probleme care se rezolvă prin metoda comparației
+eticheta: Matematică · Unitatea 7 · Lecția 3 din 4
+intrebare: Cum afli prețul unui singur obiect fără nicio etichetă?
+intro: Înveți să compari două cumpărături ca să găsești prețul fiecărui obiect.
+durata: cam 20 de minute
+descriere: 'Metoda comparației pentru clasa a IV-a: două cumpărături cu aceleași prețuri, diferența de sumă și de cantitate, aducerea la aceeași cantitate prin înmulțire, laborator și exerciții.'
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="O balanță cu două platouri încărcate diferit">
+  <path d="M200 90 V330 M130 330 H270" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M80 120 H320" stroke="#fff" stroke-width="10" stroke-linecap="round"/><path d="M80 120 L40 220 H120Z M320 120 L280 220 H360Z" fill="#ffd166" fill-opacity=".9"/><circle cx="200" cy="90" r="14" fill="#fff"/><g fill="#fff"><rect x="62" y="190" width="34" height="30" rx="4"/><rect x="298" y="170" width="30" height="30" rx="4"/><rect x="332" y="190" width="26" height="30" rx="4"/></g>
+  </svg>
+ghiceste:
+  intrebare: 2 caiete și 1 pix costă 11 lei. 2 caiete și 3 pixuri costă 19 lei. Cât costă un pix?
+  variante: a) 3 lei · b) 4 lei · c) 8 lei
+  raspuns: |
+    **b)** **4 lei**. A doua cumpărătură are 2 pixuri în plus și costă cu 8 lei mai mult. Deci 2 pixuri costă 8 lei și un pix 4 lei.
+laborator_start: nu
+sectiuni:
+- id: compar
+  titlu: Comparăm două cumpărături
+  toc: Comparăm
+  md: |
+    Uneori știi doar **cât costă niște cumpărături**, nu și prețul fiecărui obiect. Le poți afla **comparând** două cumpărături făcute la aceleași prețuri.
+
+    Pași:
+
+    1. **Scrii** cele două cumpărături pe două rânduri, una sub alta.
+    2. **Compari**: ce e la fel și ce e diferit?
+    3. **Scazi** sumele: află cât costă ce e în plus.
+    4. **Împarți** diferența de bani la diferența de obiecte: iese prețul unui obiect.
+    5. **Înlocuiești** în prima cumpărătură și afli celălalt preț.
+    6. **Verifici** în ambele.
+
+    [[lab cumparaturi]]
+
+    [[mini]]
+- id: egalam
+  titlu: Aducem la aceeași cantitate
+  toc: Egalăm
+  md: |
+    Dacă nu există un obiect care să apară **de același număr de ori** în cele două cumpărături, îl aduci tu: **înmulțești** un rând întreg.
+
+    Exemplu:
+
+    - 2 pixuri și 3 creioane costă 19 lei.
+    - 4 pixuri și 1 creion costă 23 lei.
+
+    Înmulțim primul rând cu 2: **4 pixuri și 6 creioane costă 38 de lei**.
+
+    Acum ambele rânduri au 4 pixuri. Comparăm:
+
+    1. Diferența de obiecte: 6 − 1 = 5 creioane.
+    2. Diferența de bani: 38 − 23 = 15 lei.
+    3. Un creion: 15 : 5 = **3 lei**.
+    4. Un pix: 4 pixuri costă 23 − 3 = 20 de lei, deci 20 : 4 = **5 lei**.
+
+    [[mini]]
+- id: aplic
+  titlu: Aplic
+  toc: Aplic
+  md: |
+    :::rezolvat Exemplu rezolvat: caiete și pixuri
+    3 caiete și 2 pixuri costă 26 de lei. 3 caiete și 5 pixuri costă 38 de lei. Cât costă un pix?
+    - La fel: 3 caiete. Diferit: 5 − 2 = 3 pixuri în plus.
+    - Diferența de bani: 38 − 26 = 12 lei.
+    - Cei 3 pixuri costă 12 lei, deci un pix costă 12 : 3 = **4 lei**.
+    - Verific: 3 caiete costă 26 − 2 × 4 = 18 lei, deci un caiet costă 6 lei. 3 × 6 + 5 × 4 = 38. Corect.
+    :::
+
+    :::randul Rândul tău: mere și pere
+    4 mere și 2 pere costă 22 de lei. 4 mere și 5 pere costă 37 de lei. Cât costă o pară?
+    raspuns: 5 | lei
+    indiciu: Merele sunt la fel în ambele cumpărături. Compară numai ce diferă: perele și banii.
+    rezolvare: Cu 5 − 2 = 3 pere mai mult plătești 37 − 22 = 15 lei. O pară costă 15 : 3 = **5 lei**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- Metoda **comparației** se folosește când ai **două cumpărături** la aceleași prețuri.
+- Compari ce e **la fel** și ce e **diferit**.
+- '**Diferența de bani** se împarte la **diferența de obiecte**: iese prețul unui obiect.'
+- Dacă nu există un obiect egal, **înmulțești** un rând ca să-l aduci la aceeași cantitate.
+greseli:
+- - Adun cele două sume.
+  - 'Le **scazi**: diferența arată ce e în plus.'
+- - Împart suma la numărul total de obiecte.
+  - Împarți **diferența de bani** la **diferența de obiecte**.
+- - Înmulțesc doar o parte din rând.
+  - Înmulțești **tot rândul**, bani și obiecte.
+glosar:
+- - comparație
+  - a pune două lucruri alături ca să vezi ce au la fel și ce au diferit
+- - diferență
+  - rezultatul unei scăderi
+- - preț
+  - suma de bani cât costă un obiect
+- - cumpărătură
+  - obiectele cumpărate și suma plătită
+surse:
+- Manualul de matematică pentru clasa a IV-a (Intuitext, 2021), Unitatea 7, lecția „Probleme care se rezolvă prin metoda comparației”. Exemplele și problemele sunt scrise de noi.
+linkuri_subsol:
+- - parantezele.html
+  - 'Lecția anterioară: Folosirea parantezelor rotunde și pătrate'
+- - metoda-mersului-invers.html
+  - 'Lecția următoare: Metoda mersului invers'
+intrebari:
+- id: miv7c-m1
+  at: compar
+  sec: compar
+  t: mcq
+  q: Două cumpărături au aceleași caiete. A doua are 2 pixuri în plus și costă cu 10 lei mai mult. Cât costă un pix?
+  o:
+  - 10 lei
+  - 20 lei
+  - 2 lei
+  - 5 lei
+  a: 3
+  e: '10 : 2 = 5 lei.'
+- id: miv7c-m2
+  at: compar
+  sec: compar
+  t: tf
+  q: În metoda comparației scazi sumele și scazi numărul de obiecte din cele două cumpărături.
+  a: true
+  e: Diferența de bani se împarte la diferența de obiecte.
+- id: miv7c-m3
+  at: compar
+  sec: compar
+  t: num
+  q: 3 mere și 1 pară costă 17 lei. 3 mere și 4 pere costă 38 de lei. Cât costă o pară, în lei?
+  a: 7
+  e: '38 − 17 = 21 lei pentru 3 pere. 21 : 3 = 7 lei.'
+- id: miv7c-m4
+  at: egalam
+  sec: egalam
+  t: mcq
+  q: 2 pixuri și 3 creioane costă 19 lei. Vrei să ai 4 pixuri, ca în altă cumpărătură. Ce faci?
+  o:
+  - aduni 2 la numărul de pixuri
+  - înmulțești tot rândul cu 2
+  - împarți tot rândul la 2
+  - scazi 2 pixuri
+  a: 1
+  e: Înmulțești și pixurile, și creioanele, și banii cu 2.
+- id: miv7c-m5
+  at: aplic
+  sec: aplic
+  t: num
+  q: 2 sucuri și 3 covrigi costă 17 lei. 2 sucuri și 5 covrigi costă 23 de lei. Cât costă un covrig?
+  a: 3
+  e: '23 − 17 = 6 lei pentru 2 covrigi. 6 : 2 = 3 lei.'
+- id: miv7c-1
+  at: final
+  sec: compar
+  t: mcq
+  q: Care este primul pas când folosești metoda comparației?
+  o:
+  - scrii cele două cumpărături pe rânduri
+  - aduni toate numerele
+  - împarți suma la 2
+  - alegi răspunsul
+  a: 0
+  e: Pe rânduri, una sub alta, poți compara ce e la fel și ce e diferit.
+- id: miv7c-2
+  at: final
+  sec: compar
+  t: tf
+  q: Dacă două cumpărături au același număr de caiete, diferența de preț vine din celelalte obiecte.
+  a: true
+  e: Caietele se anulează la comparație.
+- id: miv7c-3
+  at: final
+  sec: compar
+  t: fill
+  q: Diferența de bani se împarte la diferența dintre ___ ca să afli ___.
+  a:
+  - cantități
+  - prețul unui obiect
+  o:
+  - cantități
+  - prețul unui obiect
+  - zile
+  e: Așa afli cât costă un singur obiect.
+- id: miv7c-4
+  at: final
+  sec: aplic
+  t: num
+  q: 3 caiete și 2 pixuri costă 26 de lei. 3 caiete și 5 pixuri costă 38 de lei. Cât costă un pix, în lei?
+  a: 4
+  e: '38 − 26 = 12 lei pentru 3 pixuri. 12 : 3 = 4 lei.'
+- id: miv7c-5
+  at: final
+  sec: compar
+  t: match
+  q: Potrivește fiecare diferență cu prețul unui obiect.
+  pairs:
+  - - 12 lei pentru 3 obiecte
+    - 4 lei
+  - - 18 lei pentru 6 obiecte
+    - 3 lei
+  - - 20 de lei pentru 4 obiecte
+    - 5 lei
+  - - 14 lei pentru 2 obiecte
+    - 7 lei
+  e: Împarți diferența de bani la diferența de obiecte.
+- id: miv7c-6
+  at: final
+  sec: egalam
+  t: num
+  q: 2 pixuri și 3 creioane costă 19 lei. 4 pixuri și 1 creion costă 23 de lei. Cât costă un creion, în lei?
+  a: 3
+  e: 'Înmulțești primul rând cu 2: 4 pixuri și 6 creioane costă 38 de lei. Diferența: 5 creioane costă 15 lei, deci un creion 3 lei.'
+- id: miv7c-7
+  at: final
+  sec: aplic
+  t: num
+  q: 4 mere și 2 pere costă 22 de lei. 4 mere și 5 pere costă 37 de lei. Cât costă un măr, în lei?
+  a: 3
+  e: 'O pară costă 15 : 3 = 5 lei. 2 pere costă 10 lei, deci 4 mere costă 12 lei și un măr 3 lei.'

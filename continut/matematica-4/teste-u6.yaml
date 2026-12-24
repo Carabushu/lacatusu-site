@@ -1,0 +1,663 @@
+unitate: 6
+timp: 30
+nr_teste: 10
+intrebari:
+- id: rmiv6-a01
+  t: mcq
+  lectie: culegerea-informatiilor
+  sec: citim
+  q: Care este prima întrebare utilă când citești o imagine cu date?
+  o:
+  - ce răspuns scriu?
+  - ce văd în imagine?
+  - cine a desenat imaginea?
+  - cât durează calculul?
+  a: 1
+  e: Începi prin a observa ce informații ai.
+- id: rmiv6-a02
+  t: mcq
+  lectie: culegerea-informatiilor
+  sec: calc
+  q: Pentru 4 obiecte la fel, cu același preț, ce operație folosești?
+  o:
+  - scăderea
+  - împărțirea
+  - înmulțirea
+  - adunarea cu 4
+  a: 2
+  e: 4 × preț.
+- id: rmiv6-a03
+  t: mcq
+  lectie: culegerea-informatiilor
+  sec: calc
+  q: Ai 24 de lei și un caiet costă 4 lei. Câte caiete poți cumpăra?
+  o:
+  - '6'
+  - '4'
+  - '20'
+  - '28'
+  a: 0
+  e: '24 : 4 = 6.'
+- id: rmiv6-a04
+  t: mcq
+  lectie: culegerea-informatiilor
+  sec: calc
+  q: 'De la 14:30 la 17:00 trec:'
+  o:
+  - 3 ore
+  - 2 ore și 15 minute
+  - 3 ore și 30 de minute
+  - 2 ore și 30 de minute
+  a: 3
+  e: De la 14:30 la 15:00 sunt 30 de minute, apoi încă 2 ore.
+- id: rmiv6-a05
+  t: mcq
+  lectie: tabele-date
+  sec: parti
+  q: Cum se numește șirul vertical de celule dintr-un tabel?
+  o:
+  - rând
+  - legendă
+  - coloană
+  - scară
+  a: 2
+  e: Coloana merge de sus în jos.
+- id: rmiv6-a06
+  t: mcq
+  lectie: tabele-date
+  sec: parti
+  q: Cum se numește șirul orizontal de celule dintr-un tabel?
+  o:
+  - rând
+  - coloană
+  - axă
+  - celulă
+  a: 0
+  e: Rândul merge pe orizontală.
+- id: rmiv6-a07
+  t: mcq
+  lectie: tabele-date
+  sec: calc
+  q: Cum afli totalul unei clase dintr-un tabel în care clasele sunt coloane?
+  o:
+  - aduni numerele de pe un rând
+  - scazi primul număr din ultimul
+  - înmulțești toate numerele
+  - aduni numerele din coloana clasei
+  a: 3
+  e: Totalul clasei = suma coloanei ei.
+- id: rmiv6-a08
+  t: mcq
+  lectie: tabele-date
+  sec: completam
+  q: Verifici un tabel completat din text. Ce trebuie să dea suma numerelor din tabel?
+  o:
+  - zero
+  - numărul total din enunț
+  - cel mai mare număr din tabel
+  - numărul de rânduri
+  a: 1
+  e: Suma din tabel trebuie să coincidă cu totalul din enunț.
+- id: rmiv6-a09
+  t: mcq
+  lectie: reprezentari-grafice
+  sec: citim
+  q: Ce arată cea mai înaltă bară dintr-un grafic cu bare?
+  o:
+  - cea mai mică valoare
+  - cea mai mare valoare
+  - suma tuturor valorilor
+  - titlul graficului
+  a: 1
+  e: Înălțimea barei arată valoarea.
+- id: rmiv6-a10
+  t: mcq
+  lectie: reprezentari-grafice
+  sec: picto
+  q: Ce este legenda unei pictograme?
+  o:
+  - numele graficului
+  - bara cea mai înaltă
+  - explicația care spune cât valorează un desen
+  - totalul valorilor
+  a: 2
+  e: Legenda dă valoarea unui desen.
+- id: rmiv6-a11
+  t: mcq
+  lectie: reprezentari-grafice
+  sec: construim
+  q: Ce alegi primul când construiești un grafic cu bare?
+  o:
+  - scara de pe axă
+  - culoarea barelor
+  - titlul din subsol
+  - numărul de pagini
+  a: 0
+  e: Scara se alege înainte de a desena barele.
+- id: rmiv6-a12
+  t: mcq
+  lectie: probleme-patru-operatii
+  sec: etape
+  q: Care este ultima etapă a rezolvării unei probleme?
+  o:
+  - citirea enunțului
+  - alegerea datelor
+  - desenarea tabelului
+  - verificarea răspunsului
+  a: 3
+  e: La sfârșit verifici dacă răspunsul are sens.
+- id: rmiv6-a13
+  t: mcq
+  lectie: probleme-patru-operatii
+  sec: plan
+  q: Ce înseamnă „de trei ori mai mult”?
+  o:
+  - se adună 3
+  - se împarte la 3
+  - se înmulțește cu 3
+  - se scade 3
+  a: 2
+  e: De ori → înmulțire.
+- id: rmiv6-a14
+  t: mcq
+  lectie: probleme-patru-operatii
+  sec: plan
+  q: 'Un plan „de la întrebare spre date” pornește de la:'
+  o:
+  - ce trebuie să afli
+  - primul număr din enunț
+  - răspunsul scris
+  - titlul problemei
+  a: 0
+  e: Pornești de la întrebare și cauți datele.
+- id: rmiv6-a15
+  t: mcq
+  lectie: metoda-grafica
+  sec: suma-dif
+  q: Suma a două numere este 20, iar diferența lor este 4. Ce faci întâi?
+  o:
+  - aduni suma și diferența
+  - împarți suma la 4
+  - înmulțești suma cu 2
+  - scazi diferența din sumă
+  a: 3
+  e: '20 − 4 = 16, apoi 16 : 2 = 8.'
+- id: rmiv6-a16
+  t: mcq
+  lectie: metoda-grafica
+  sec: suma-raport
+  q: Un număr este de 3 ori mai mare decât altul. Câte segmente egale sunt în total?
+  o:
+  - '3'
+  - '4'
+  - '2'
+  - '6'
+  a: 1
+  e: 1 + 3 = 4 segmente.
+- id: rmiv6-a17
+  t: mcq
+  lectie: metoda-grafica
+  sec: dif-raport
+  q: Un număr este de 4 ori mai mare decât altul. Câte segmente reprezintă diferența lor?
+  o:
+  - '4'
+  - '3'
+  - '5'
+  - '1'
+  a: 1
+  e: 4 − 1 = 3 segmente.
+- id: rmiv6-a18
+  t: mcq
+  lectie: organizarea-datelor-4
+  sec: reguli
+  q: Cum găsești valoarea unei bare într-un grafic?
+  o:
+  - numeri barele
+  - aduni toate barele
+  - citești scara din margine
+  - schimbi culoarea
+  a: 2
+  e: Valoarea se citește pe scară.
+- id: rmiv6-a19
+  t: mcq
+  lectie: organizarea-datelor-4
+  sec: evaluare
+  q: Care informație este cunoscută într-o problemă și nu se află prin calcul?
+  o:
+  - cea dată direct în enunț
+  - cea care cere „de două ori mai mult”
+  - cea care se află prin adunare
+  - cea care cere „jumătate din”
+  a: 0
+  e: Informațiile din enunț sunt cunoscute.
+- id: rmiv6-a20
+  t: mcq
+  lectie: culegerea-informatiilor
+  sec: calc
+  q: Un bilet costă 5 lei. Cât costă 3 bilete?
+  o:
+  - 5 lei
+  - 14 lei
+  - 1 lei
+  - 15 lei
+  a: 3
+  e: 3 × 5 = 15 lei.
+- id: rmiv6-a21
+  t: mcq
+  lectie: culegerea-informatiilor
+  sec: calc
+  q: Un bilet costă 9 lei. Cât costă 4 bilete?
+  o:
+  - 72 lei
+  - 35 lei
+  - 36 lei
+  - 360 lei
+  a: 2
+  e: 4 × 9 = 36 lei.
+- id: rmiv6-a22
+  t: mcq
+  lectie: metoda-grafica
+  sec: suma-dif
+  q: Suma a două numere este 30, iar unul este cu 10 mai mare. Care este numărul mai mic?
+  o:
+  - '10'
+  - '20'
+  - '100'
+  - '110'
+  a: 0
+  e: '(30 − 10) : 2 = 10.'
+- id: rmiv6-a23
+  t: mcq
+  lectie: metoda-grafica
+  sec: suma-dif
+  q: Suma a două numere este 46, iar unul este cu 8 mai mare. Care este numărul mai mic?
+  o:
+  - '190'
+  - '119'
+  - '18'
+  - '19'
+  a: 3
+  e: '(46 − 8) : 2 = 19.'
+- id: rmiv6-a24
+  t: mcq
+  lectie: metoda-grafica
+  sec: suma-raport
+  q: Suma a două numere este 40, iar unul este de 4 ori mai mare. Care este numărul mai mic?
+  o:
+  - '108'
+  - '8'
+  - '80'
+  - '9'
+  a: 1
+  e: '40 : 5 = 8.'
+- id: rmiv6-a25
+  t: mcq
+  lectie: metoda-grafica
+  sec: suma-raport
+  q: Suma a două numere este 35, iar unul este de 6 ori mai mare. Care este numărul mai mic?
+  o:
+  - '10'
+  - '5'
+  - '6'
+  - '105'
+  a: 1
+  e: '35 : 7 = 5.'
+- id: rmiv6-b01
+  t: tf
+  lectie: culegerea-informatiilor
+  sec: citim
+  q: Informațiile pentru o problemă pot fi într-o imagine, o listă de prețuri sau un orar.
+  a: true
+  e: Datele pot fi în mai multe feluri.
+- id: rmiv6-b02
+  t: tf
+  lectie: culegerea-informatiilor
+  sec: calc
+  q: Pentru obiecte la fel, cu același preț, folosești adunarea numai o dată.
+  a: false
+  e: 'Folosești înmulțirea: număr × preț.'
+- id: rmiv6-b03
+  t: tf
+  lectie: culegerea-informatiilor
+  sec: calc
+  q: Restul de bani se află prin scădere.
+  a: true
+  e: Banii avuți − banii plătiți.
+- id: rmiv6-b04
+  t: tf
+  lectie: tabele-date
+  sec: parti
+  q: Un rând al unui tabel este vertical.
+  a: false
+  e: Rândul este orizontal; coloana este verticală.
+- id: rmiv6-b05
+  t: tf
+  lectie: tabele-date
+  sec: parti
+  q: Celula este locul în care se întâlnesc un rând și o coloană.
+  a: true
+  e: Așa se numește căsuța.
+- id: rmiv6-b06
+  t: tf
+  lectie: tabele-date
+  sec: calc
+  q: Totalul pe un rând se află prin adunarea numerelor de pe rând.
+  a: true
+  e: Aduni toate celulele rândului.
+- id: rmiv6-b07
+  t: tf
+  lectie: tabele-date
+  sec: completam
+  q: Suma numerelor din tabel nu trebuie să se potrivească cu totalul din enunț.
+  a: false
+  e: 'Trebuie să se potrivească: asta verifică tabelul.'
+- id: rmiv6-b08
+  t: tf
+  lectie: reprezentari-grafice
+  sec: citim
+  q: Într-un grafic cu bare, bara mai înaltă arată o valoare mai mică.
+  a: false
+  e: Mai înaltă = valoare mai mare.
+- id: rmiv6-b09
+  t: tf
+  lectie: reprezentari-grafice
+  sec: picto
+  q: Jumătate de simbol arată jumătate din valoarea unui simbol întreg.
+  a: true
+  e: Dacă ⭐ = 20, jumătate de stea = 10.
+- id: rmiv6-b10
+  t: tf
+  lectie: reprezentari-grafice
+  sec: picto
+  q: 'Legenda: ⭐ = 20. Patru stele arată 80.'
+  a: true
+  e: 4 × 20 = 80.
+- id: rmiv6-b11
+  t: tf
+  lectie: reprezentari-grafice
+  sec: construim
+  q: Scara de pe axă poate fi diferită pentru fiecare bară.
+  a: false
+  e: Scara trebuie să fie aceeași pentru tot graficul.
+- id: rmiv6-b12
+  t: tf
+  lectie: probleme-patru-operatii
+  sec: etape
+  q: Verificarea rezultatului se face la final.
+  a: true
+  e: Ultima etapă este verificarea.
+- id: rmiv6-b13
+  t: tf
+  lectie: probleme-patru-operatii
+  sec: plan
+  q: „De două ori mai scump” înseamnă că prețul se împarte la 2.
+  a: false
+  e: Se înmulțește cu 2.
+- id: rmiv6-b14
+  t: tf
+  lectie: metoda-grafica
+  sec: suma-dif
+  q: Dacă suma este 36 și diferența 8, numărul mai mic este 14.
+  a: true
+  e: '(36 − 8) : 2 = 14.'
+- id: rmiv6-b15
+  t: tf
+  lectie: metoda-grafica
+  sec: suma-raport
+  q: Dacă un număr este de 3 ori mai mare decât altul, suma lor are 3 segmente.
+  a: false
+  e: Suma are 1 + 3 = 4 segmente.
+- id: rmiv6-b16
+  t: tf
+  lectie: metoda-grafica
+  sec: dif-raport
+  q: Dacă diferența este 21 și un număr e de 4 ori mai mare, numerele sunt 7 și 28.
+  a: true
+  e: '21 : 3 = 7 și 4 × 7 = 28.'
+- id: rmiv6-c01
+  t: fill
+  lectie: culegerea-informatiilor
+  sec: calc
+  q: Pentru obiecte la fel, cu același preț, ___; pentru rest, ___ din bani suma plătită.
+  a:
+  - înmulțești
+  - scazi
+  o:
+  - înmulțești
+  - scazi
+  - împarți
+  e: Înmulțire pentru costul total, scădere pentru rest.
+- id: rmiv6-c02
+  t: fill
+  lectie: tabele-date
+  sec: parti
+  q: Într-un tabel, ___ este orizontal, iar ___ este vertical.
+  a:
+  - rândul
+  - coloana
+  o:
+  - rândul
+  - coloana
+  - celula
+  e: Rândul e orizontal, coloana verticală.
+- id: rmiv6-c03
+  t: fill
+  lectie: tabele-date
+  sec: calc
+  q: Totalul pe rând se află prin ___, iar diferența dintre două celule prin ___ .
+  a:
+  - adunare
+  - scădere
+  o:
+  - adunare
+  - scădere
+  - împărțire
+  e: Aduni pentru total, scazi pentru diferență.
+- id: rmiv6-c04
+  t: fill
+  lectie: reprezentari-grafice
+  sec: picto
+  q: Cât valorează un simbol dintr-o pictogramă spune ___ .
+  a:
+  - legenda
+  o:
+  - legenda
+  - scara
+  - axa
+  e: Legenda explică valoarea.
+- id: rmiv6-c05
+  t: fill
+  lectie: reprezentari-grafice
+  sec: construim
+  q: La un grafic cu bare alegi mai întâi ___ , apoi desenezi ___ .
+  a:
+  - scara
+  - axele
+  o:
+  - scara
+  - axele
+  - legenda
+  e: Scara și axele se pregătesc primele.
+- id: rmiv6-c06
+  t: fill
+  lectie: probleme-patru-operatii
+  sec: etape
+  q: Mai întâi ___ enunțul, apoi alegi datele, faci planul, calculezi și ___ .
+  a:
+  - citești
+  - verifici
+  o:
+  - citești
+  - verifici
+  - ștergi
+  e: Prima etapă e citirea, ultima verificarea.
+- id: rmiv6-c07
+  t: fill
+  lectie: metoda-grafica
+  sec: dif-raport
+  q: La diferență și raport (k ori) diferența are ___ segmente, iar la sumă și raport suma are ___ segmente.
+  a:
+  - k − 1
+  - k + 1
+  o:
+  - k − 1
+  - k + 1
+  - k
+  e: 'Diferența: k − 1; suma: k + 1.'
+- id: rmiv6-d01
+  t: match
+  lectie: culegerea-informatiilor
+  sec: calc
+  q: Potrivește fiecare situație cu operația care o rezolvă.
+  pairs:
+  - - 4 bilete de câte 5 lei
+    - înmulțire
+  - - rest după plată
+    - scădere
+  - - 20 de lei, un obiect de 4 lei
+    - împărțire
+  - - cadou și carte, împreună
+    - adunare
+  e: Înmulțire, scădere, împărțire, adunare.
+- id: rmiv6-d02
+  t: match
+  lectie: tabele-date
+  sec: parti
+  q: Potrivește fiecare termen cu explicația.
+  pairs:
+  - - rând
+    - șir orizontal
+  - - coloană
+    - șir vertical
+  - - celulă
+    - căsuța din întâlnirea lor
+  e: Rând – orizontal; coloană – vertical; celulă – întâlnirea lor.
+- id: rmiv6-d03
+  t: match
+  lectie: tabele-date
+  sec: calc
+  q: Potrivește fiecare calcul cu ce afli din tabel.
+  pairs:
+  - - aduni un rând
+    - total pe rând
+  - - aduni o coloană
+    - total pe coloană
+  - - scazi două celule
+    - diferența dintre ele
+  e: Adunarea dă totaluri, scăderea dă diferența.
+- id: rmiv6-d04
+  t: match
+  lectie: reprezentari-grafice
+  sec: picto
+  q: 'Potrivește pictograma cu valoarea (legendă: ⭐ = 20).'
+  pairs:
+  - - ⭐⭐
+    - '40'
+  - - ⭐⭐⭐⭐⭐
+    - '100'
+  - - ⭐ și jumătate
+    - '30'
+  - - jumătate de stea
+    - '10'
+  e: 2 × 20 = 40; 5 × 20 = 100; 20 + 10 = 30; jumătate = 10.
+- id: rmiv6-d05
+  t: match
+  lectie: probleme-patru-operatii
+  sec: plan
+  q: Potrivește fiecare expresie cu operația.
+  pairs:
+  - - de 3 ori mai mult
+    - înmulțire
+  - - cu 5 mai puțin
+    - scădere
+  - - jumătate din
+    - împărțire
+  - - în total
+    - adunare
+  e: De ori → ×; mai puțin → −; jumătate → :; în total → +.
+- id: rmiv6-d06
+  t: match
+  lectie: metoda-grafica
+  sec: suma-dif
+  q: Potrivește tipul de problemă cu operația cheie.
+  pairs:
+  - - sumă și diferență
+    - '(S − d) : 2'
+  - - sumă și raport (3 ori)
+    - 'S : 4'
+  - - diferență și raport (4 ori)
+    - 'D : 3'
+  e: Fiecare tip are propriul număr de segmente.
+- id: rmiv6-d07
+  t: match
+  lectie: organizarea-datelor-4
+  sec: reguli
+  q: Potrivește fiecare reprezentare cu rolul ei.
+  pairs:
+  - - tabel
+    - totaluri pe rând sau coloană
+  - - grafic cu bare
+    - citit pe scară
+  - - pictogramă
+    - citită cu legenda
+  - - segmente
+    - probleme cu sumă și diferență
+  e: Fiecare are un rol.
+- id: rmiv6-e01
+  t: num
+  aplicatie: true
+  lectie: culegerea-informatiilor
+  sec: aplic
+  q: O familie cumpără 2 bilete de adult de 9 lei și 3 de copil de 5 lei. Cât plătește?
+  a: 33
+  u: lei
+  e: 18 + 15 = 33 de lei.
+- id: rmiv6-e02
+  t: num
+  aplicatie: true
+  lectie: tabele-date
+  sec: aplic
+  q: La Fotbal sunt 6 elevi în clasa A și 8 în clasa B. La Desen sunt 9 și 5. Câți elevi sunt în total la ambele activități?
+  a: 28
+  e: 14 + 14 = 28.
+- id: rmiv6-e03
+  t: num
+  aplicatie: true
+  lectie: reprezentari-grafice
+  sec: aplic
+  q: 'Legenda: ⭐ = 20 de copii. Vineri sunt 4 stele și jumătate de stea. Câți copii au venit?'
+  a: 90
+  e: 4 × 20 + 10 = 90.
+- id: rmiv6-e04
+  t: num
+  aplicatie: true
+  lectie: reprezentari-grafice
+  sec: citim
+  q: Cinci bare arată 40, 80, 60, 20 și 100. Care este totalul?
+  a: 300
+  e: 40 + 80 + 60 + 20 + 100 = 300.
+- id: rmiv6-e05
+  t: num
+  aplicatie: true
+  lectie: probleme-patru-operatii
+  sec: aplic
+  q: Sara economisește 50 de lei pe lună, 4 luni. Cumpără o carte de 60 de lei și un joc de 2 ori mai scump. Cu restul cumpără 4 pixuri la fel. Cât costă un pix?
+  a: 5
+  u: lei
+  e: '200 − 60 − 120 = 20; 20 : 4 = 5 lei.'
+- id: rmiv6-e06
+  t: num
+  aplicatie: true
+  lectie: metoda-grafica
+  sec: aplic
+  q: Doi elevi au împreună 36 de puncte, iar primul are cu 8 mai multe. Câte puncte are primul?
+  a: 22
+  e: '(36 − 8) : 2 = 14; 14 + 8 = 22.'
+- id: rmiv6-e07
+  t: num
+  aplicatie: true
+  lectie: metoda-grafica
+  sec: suma-raport
+  q: Sunt 72 de unelte. Lopețile sunt de 3 ori mai multe decât grebla. Câte lopeți sunt?
+  a: 54
+  e: '72 : 4 = 18; 3 × 18 = 54.'
