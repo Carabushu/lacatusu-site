@@ -40,7 +40,7 @@ function html(item, k) {
     const o = q.t === 'tf' ? ['Adevărat', 'Fals'] : q.o;
     body = '<div class="opts">' + o.map((x, j) => `<button class="o" data-j="${j}">${esc(x)}</button>`).join('') + '</div>';
   } else if (q.t === 'num') {
-    body = `<div class="row"><input type="number" inputmode="numeric" aria-label="Răspuns"><button class="btn" data-num>Verifică</button></div>`;
+    body = `<div class="row"><input type="text" inputmode="decimal" autocomplete="off" aria-label="Răspuns"><button class="btn" data-num>Verifică</button></div>`;
   } else if (q.t === 'match') {
     const rights = shuffle(q.pairs.map(p => p[1]));
     body = q.pairs.map(p => `<div class="row"><span>${rt(p[0])}</span><select aria-label="${esc(p[0].replace(/\*/g, ''))}"><option value="">alege…</option>${rights.map(r => `<option>${esc(r)}</option>`).join('')}</select></div>`).join('') + `<button class="btn" data-match>Verifică</button>`;
@@ -55,39 +55,75 @@ function html(item, k) {
   return `<div class="q" data-k="${k}"><p class="qt">${item.n ? item.n + '. ' : ''}${text}</p>${body}<div class="ex"></div></div>`;
 }
 
-/* Verifică răspunsul dat prin butonul b în caseta box; întoarce {ok, note} sau null (nimic de verificat încă) */
-function grade(box, it, b) {
+/* Numărul scris de elev, cu virgulă, punct sau spații: „1 800”, „62,5”. „1.800” poate fi 1800 sau 1,8, deci întoarce ambele. */
+function numere(s) {
+  s = s.replace(/[\s\u00a0]/g, '').replace('−', '-');
+  const v = [];
+  if (/^-?\d*[.,]?\d+$|^-?\d+[.,]$/.test(s)) v.push(parseFloat(s.replace(',', '.')));
+  if (/^-?[1-9]\d{0,2}(\.\d{3})+$/.test(s)) v.push(+s.replace(/\./g, ''));
+  return v;
+}
+const ro = x => String(x).replace('.', ',').replace(/\B(?=(\d{3})+$)/g, x >= 1e4 ? '\u00a0' : '');
+
+/* Explicația pe greșeală (cheia `g` a întrebării, opțională): ce a greșit elevul, nu doar regula.
+   mcq: {indexul variantei: mesaj}; tf: mesajul la răspunsul greșit; num: {rezultatul greșit: mesaj}.
+   La num, prima greșeală recunoscută mai dă o încercare: mesajul apare fără răspunsul corect (reia).
+   Întrebarea intră oricum la repetarea de mâine. În proba planului (opts.proba) nu e a doua încercare. */
+function reia(box, mesaj) {
+  box.dataset.reia = '1';
+  box.classList.add('reia');
+  box.querySelector('.ex').innerHTML = `<b>Nu încă.</b> ${rt(mesaj)} <span class="nx">Mai încearcă o dată.</span><br><button type="button" class="arata" data-arata>Arată-mi rezolvarea</button>`;
+  const i = box.querySelector('input');
+  i.dataset.vechi = i.value; i.focus({preventScroll: true}); i.select();
+}
+
+/* Verifică răspunsul dat prin butonul b în caseta box; întoarce {ok, note, g, prima} sau null (nimic de verificat încă).
+   prima = corect din prima încercare (de asta depind repetarea și nivelul din plan). */
+function grade(box, it, b, proba) {
+  const r = verifica(box, it, b, proba);
+  if (r) { r.prima = r.ok && !box.dataset.reia; r.doua = !!box.dataset.reia; box.classList.remove('reia'); }
+  return r;
+}
+function verifica(box, it, b, proba) {
   const q = it.q;
-  let ok, note = '';
+  let ok, note = '', g = '';
   if (b.dataset.j !== undefined) {
     const right = q.t === 'tf' ? (q.a ? 0 : 1) : q.a, j = +b.dataset.j;
     box.querySelectorAll('button.o')[right].classList.add('ok');
     if (j !== right) b.classList.add('no');
     ok = j === right;
+    if (!ok && q.g) g = q.t === 'tf' ? q.g : q.g[j] || '';
   } else if (b.hasAttribute('data-num')) {
-    const v = parseFloat(box.querySelector('input').value);
-    if (isNaN(v)) return null;
-    ok = v === q.a; if (!ok) note = `Răspunsul corect este ${q.a}.`;
+    const inp = box.querySelector('input'), v = numere(inp.value);
+    if (!v.length || (box.dataset.reia && inp.value === inp.dataset.vechi)) { inp.focus(); return null; }
+    ok = v.includes(q.a);
+    if (!ok) {
+      if (q.g) g = v.map(x => q.g[x]).find(Boolean) || '';
+      if (g && !proba && !box.dataset.reia) { reia(box, g); return null; }
+      note = `Răspunsul corect este ${ro(q.a)}.`;
+    }
+  } else if (b.hasAttribute('data-arata')) {
+    ok = false; note = `Răspunsul corect este ${ro(q.a)}.`;
   } else if (b.hasAttribute('data-fill')) {
     const sel = [...box.querySelectorAll('.qt select')];
     if (sel.some(x => !x.value)) return null;
-    let g = 0;
-    q.a.forEach((a, j) => { const okj = sel[j].value === a; if (okj) g++; sel[j].style.borderColor = okj ? 'var(--good)' : 'var(--bad)'; });
-    ok = g === q.a.length;
+    let n = 0;
+    q.a.forEach((a, j) => { const okj = sel[j].value === a; if (okj) n++; sel[j].style.borderColor = okj ? 'var(--good)' : 'var(--bad)'; });
+    ok = n === q.a.length;
     if (!ok) note = `Corect: ${q.a.join(', ')}.`;
   } else if (b.hasAttribute('data-match')) {
     const sel = [...box.querySelectorAll('select')];
-    let g = 0;
-    q.pairs.forEach((p, j) => { const okj = sel[j].value === p[1]; if (okj) g++; sel[j].style.borderColor = okj ? 'var(--good)' : 'var(--bad)'; });
-    ok = g === q.pairs.length;
-    if (!ok) note = `Ai ${g} din ${q.pairs.length} perechi bune. Corect: ` + q.pairs.map(p => p[0] + ' → ' + p[1]).join('; ') + '.';
+    let n = 0;
+    q.pairs.forEach((p, j) => { const okj = sel[j].value === p[1]; if (okj) n++; sel[j].style.borderColor = okj ? 'var(--good)' : 'var(--bad)'; });
+    ok = n === q.pairs.length;
+    if (!ok) note = `Ai ${n} din ${q.pairs.length} perechi bune. Corect: ` + q.pairs.map(p => p[0] + ' → ' + p[1]).join('; ') + '.';
   } else return null;
-  return {ok, note};
+  return {ok, note, g};
 }
 function explain(box, it, r, href, devreme) {
-  const days = record(it.q.id, r.ok, devreme);
+  const days = record(it.q.id, r.prima, devreme);
   box.classList.add('done');
-  box.querySelector('.ex').innerHTML = `<b style="color:var(${r.ok ? '--good' : '--bad'})">${r.ok ? 'Corect.' : 'Nu chiar.'}</b> ${esc(r.note)} ${rt(it.q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
+  box.querySelector('.ex').innerHTML = `<b style="color:var(${r.ok ? '--good' : '--bad'})">${r.ok ? (r.doua ? 'Corect, din a doua încercare.' : 'Corect.') : 'Nu chiar.'}</b> ${r.g ? `<span class="gres">${rt(r.g)}</span> ` : ''}${esc(r.note)} ${rt(it.q.e)} <a href="${esc(href)}">Recitește paragraful</a>. <span class="nx">Revine la repetare ${days === 1 ? 'mâine' : 'peste ' + days + ' zile'}.</span>`;
 }
 
 /* Variantele de la alegere multiplă se amestecă la fiecare afișare, ca răspunsul corect să nu stea mereu pe același loc.
@@ -102,10 +138,12 @@ function mcqMix(q) {
   const cap = q.o.map((_, i) => i).slice(0, n);
   if (cap.every(i => ROMAN.test(q.o[i]))) return q;
   const order = [...shuffle(cap), ...q.o.map((_, i) => i).slice(n)];
-  return {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
+  const m = {...q, o: order.map(i => q.o[i]), a: order.indexOf(q.a)};
+  if (q.g) m.g = order.map(i => q.g[i] || '');
+  return m;
 }
 
-/* items: [{q, lid}]; opts: {score, number, external (link to the lesson page instead of #section), devreme (vezi record)}.
+/* items: [{q, lid}]; opts: {score, number, external (link to the lesson page instead of #section), devreme (vezi record), proba (fără a doua încercare)}.
    Cu score, la final trimite „quiz-final” cu {good, total, rasp: [{lid, id, ok}]}. */
 function render(el, items, opts = {}) {
   let n = 0, good = 0;
@@ -116,11 +154,11 @@ function render(el, items, opts = {}) {
     const b = ev.target.closest('button'); if (!b) return;
     const box = b.closest('.q'); if (!box || box.classList.contains('done')) return;
     const it = items[+box.dataset.k], q = it.q;
-    const r = grade(box, it, b); if (!r) return;
+    const r = grade(box, it, b, opts.proba); if (!r) return;
     const L = window.BANK[it.lid];
     explain(box, it, r, opts.external ? `${L.url}#${q.sec}` : `#${q.sec}`, opts.devreme);
     const ok = r.ok;
-    rasp.push({lid: it.lid, id: q.id, ok});
+    rasp.push({lid: it.lid, id: q.id, ok: r.prima});
     n++; if (ok) good++;
     const sc = el.querySelector('.score');
     if (sc) sc.textContent = `Ai răspuns la ${n} din ${items.length}. Corecte: ${good}.` + (n === items.length ? (good === n ? ' Excelent!' : ' Întrebările greșite revin mâine la „Exersează”.') : '');

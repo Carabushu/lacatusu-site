@@ -91,7 +91,10 @@ ul.err s{color:var(--bad)}ul.err strong{color:var(--good)}
 .q .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-bottom:8px}
 .q .row span{flex:1 1 180px}
 .q .ex{margin-top:10px;font-size:15px;padding:10px 12px;border-radius:8px;background:var(--soft);display:none}
-.q.done .ex{display:block}
+.q.done .ex,.q.reia .ex{display:block}
+.q.reia .ex{border-left:4px solid var(--acc)}
+.q .ex .gres{display:block;font-weight:600;margin:4px 0}
+.q button.arata{font:inherit;font-size:15px;min-height:44px;padding:6px 0;border:0;background:none;color:var(--acc);text-decoration:underline;cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 .score{font-weight:600;color:var(--acc)}
 dl.gl dt{font-weight:600;margin-top:.6em}dl.gl dd{margin:0 0 .3em;color:var(--mute)}

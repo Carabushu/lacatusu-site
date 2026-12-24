@@ -139,7 +139,7 @@ function ecranProba(p) {
     el.querySelector('.tbtns').remove(); inIntrebari = true;
     const q = el.querySelector('#p-q');
     laFinal = r => { P.dupaProba(p, r.rasp); P.scrie(p); inIntrebari = false; continua(q, 'Vezi planul'); };
-    Q.render(q, it, {score: true, number: true, external: true, devreme: true});
+    Q.render(q, it, {score: true, number: true, external: true, devreme: true, proba: true});
   };
 }
 function continua(q, text) {
@@ -215,7 +215,7 @@ function intreaba(p, i) {
     else P.dupaIntrebari(p, r.rasp);
     P.scrie(p); el.querySelector('#q-inapoi').parentNode.remove(); continua(q, 'Înapoi la plan');
   };
-  Q.render(q, it, {score: true, number: true, external: true, devreme: true});
+  Q.render(q, it, {score: true, number: true, external: true, devreme: true, proba: sim});
   sus();
 }
 
