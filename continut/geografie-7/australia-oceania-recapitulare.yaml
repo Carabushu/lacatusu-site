@@ -1,0 +1,110 @@
+slug: australia-oceania-recapitulare
+titlu: "Recapitulare: Australia, Oceania și Antarctica"
+eticheta: "Geografie · Unitatea 4 · Recapitulare"
+intrebare: "Poți recunoaște un loc din emisfera sudică după trei indicii: relief, climă și viețuitoare?"
+intro: "Recapitulezi tot ce trebuie știut despre Australia, Oceania și Antarctica și te antrenezi pe întrebări ca la test."
+durata: cam 25 de minute
+descriere: "Recapitulare geografie clasa a VII-a, Unitatea 4: Australia, Oceania, Antarctica, cu jocuri de sortare, probleme și întrebări ca la test."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Trei forme: un continent, un grup de insule mici și un uscat alb rotund">
+  <path d="M40 150L60 110L110 95L160 110L180 150L160 200L110 215L60 195Z" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="260" cy="110" r="10" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/><circle cx="300" cy="150" r="14" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/><circle cx="340" cy="105" r="8" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/><circle cx="300" cy="80" r="6" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <circle cx="200" cy="310" r="65" fill="rgba(255,255,255,.85)" stroke="#fff" stroke-width="3"/>
+  </svg>
+ghiceste:
+  intrebare: "Care dintre aceste trei zone e cea mai puțin locuită, fără populație permanentă?"
+  variante: "a) Antarctida · b) Oceania · c) Australia"
+  raspuns: |
+    **a) Antarctida.** Nu are populație permanentă, doar oameni de știință, temporar. Australia e cel mai puțin populat continent locuit.
+sectiuni:
+- id: australia
+  titlu: "Australia pe scurt"
+  toc: Australia
+  md: |
+    Cel mai mic continent (**7,68 mil. km²**), în emisfera sudică, străbătut de **Tropicul Capricornului**. Relief jos (maxim 2 228 m): **podiș vechi**, **zonă depresionară centrală**, **Cordiliera Australiană**. Peste **40%** are climă **aridă și semiaridă**; ape puține (**Murray**, **Darling**, **Lacul Eyre**).
+
+    **Stat federal** (6 state, 2 teritorii), **monarhie**; capitala **Canberra**; **26,4 milioane** de locuitori, **86,6%** în orașe, mai ales în est și sud-est. **Unicitate biogeografică**: marsupiale (cangur, koala), ornitorinc și echidna, eucalipți.
+
+    :::rezolvat Exemplu rezolvat: populația a două state
+    Noua Galie de Sud are 8 294 000 de locuitori, iar Victoria 6 766 600. Câți locuitori au cele două state împreună?
+    - Aduni: 8 294 000 + 6 766 600.
+    - 8 000 000 + 6 000 000 = 14 000 000; 294 000 + 766 600 = 1 060 600.
+    - Rezultat: **15 060 600 de locuitori**.
+    :::
+
+    :::randul Rândul tău: alte două state
+    Australia de Sud are 1 844 600 de locuitori, iar Australia de Vest 2 855 600. Câți locuitori au cele două state împreună?
+    raspuns: 4700200 | locuitori
+    indiciu: Aduni cele două numere.
+    rezolvare: 1 844 600 + 2 855 600 = **4 700 200**.
+    :::
+
+    :::sortare Australia, Oceania sau Antarctica?
+    cutii: Australia | Oceania | Antarctica
+    - Canberra | 1 | Capitala Australiei.
+    - ornitorinc | 1 | Mamifer care depune ouă, din Australia.
+    - Lacul Eyre | 1 | Lac sărat, aproape mereu fără apă.
+    - kiwi | 2 | Pasăre endemică din Noua Zeelandă.
+    - Mauna Loa | 2 | Vulcan activ din Hawaii.
+    - Polinezia | 2 | Regiune a Oceaniei.
+    - aisberg | 3 | Bloc de gheață desprins din calotă.
+    - Erebus | 3 | Singurul vulcan activ din Antarctica.
+    - Racoviță | 3 | Naturalist român, expediția „Belgica”.
+    - Sydney | 1 | Centru economic și comercial.
+    - Bora Bora | 2 | Insulă cu barieră de corali și lagună.
+    - Tratatul din 1959 | 3 | Cercetare pașnică.
+    :::
+
+    [[mini]]
+- id: oceania
+  titlu: "Oceania pe scurt"
+  toc: Oceania
+  md: |
+    **Peste 10 000 de insule** în Oceanul Pacific, între tropice; limite imprecise. Regiuni: **Micronezia**, **Melanezia**, **Noua Zeelandă**, **Polinezia**. Insule **continentale** (Noua Guinee, Noua Zeelandă), **coraligene** (Micronezia, Polinezia), **vulcanice** (Hawaii). Climă **tropicală umedă** (Noua Zeelandă: temperat-oceanică).
+
+    **13 state**; **19,13 milioane** de locuitori; economie bazată pe **agricultură** și **turism**; cea mai dezvoltată: **Noua Zeelandă**. La **vest** de **meridianul de 180°** e cu **o zi mai târziu**.
+
+    [[mini]]
+- id: antarctica
+  titlu: "Antarctica pe scurt"
+  toc: Antarctica
+  md: |
+    **Calota glaciară** (98%, peste 4 000 m), **altitudine medie** 2 165 m, **climă polară**, vegetație cu **alge, mușchi, licheni**, **pinguini** și **foci**. **Fără populație permanentă**; **stații de cercetare**; **Tratatul Antarctic** (1959). Descoperită în 1819–1821; **Racoviță** a petrecut o iarnă aici (1897–1899).
+
+    [[mini]]
+pe_scurt:
+- "**Australia**: cel mai mic continent, **stat federal**, **86,6%** populație urbană, **unicitate biogeografică** (marsupiale, eucalipți)."
+- "**Oceania**: **peste 10 000 de insule**, patru regiuni (**Micronezia**, **Melanezia**, **Noua Zeelandă**, **Polinezia**), **13 state**."
+- "Insule **continentale**, **coraligene**, **vulcanice**; **Hawaii** are vulcani activi."
+- "**Antarctica**: **calotă glaciară**, **climă polară**, **fără populație permanentă**, **Tratatul Antarctic**."
+- "La **vest** de meridianul de **180°** e cu o zi mai târziu."
+greseli:
+- ["Australia, Oceania și Antarctica sunt la fel de populate.", "Antarctida nu are populație permanentă; Australia e cel mai puțin populat continent locuit."]
+- ["Oceania e un continent compact.", "E un grup de insule risipite în Pacific."]
+- ["Capitala Australiei e Sydney.", "Capitala e Canberra."]
+glosar:
+- [Gondwana, "vechiul continent din care face parte Australia"]
+- [calotă glaciară, "pătură groasă de gheață"]
+- [endemic, "care trăiește numai într-o anumită regiune"]
+- [federal, "stat format din state sau provincii unite"]
+- [coraligen, "format din corali"]
+- [aisberg, "bloc de gheață plutitor"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a, Unitatea 4, Recapitulare și Test secvențial (reformulate)."
+linkuri_subsol:
+- [teste-u4.html, "Teste recapitulative cu notă"]
+intrebari:
+- {id: gro-m1, at: australia, sec: australia, t: mcq, q: "Care dintre aceste continente e cel mai mic după suprafață?", o: ["Australia", "Europa", "Antarctida"], a: 0, e: "Australia: 7,68 milioane km²."}
+- {id: gro-m2, at: australia, sec: australia, t: tf, q: "Australia are climă aridă și semiaridă pe peste 40% din suprafață.", a: true, e: "Interiorul e deșertic."}
+- {id: gro-m3, at: oceania, sec: oceania, t: mcq, q: "Ce regiune a Oceaniei e în nord-vest?", o: ["Polinezia", "Melanezia", "Micronezia"], a: 2, e: "Micronezia."}
+- {id: gro-m4, at: oceania, sec: oceania, t: tf, q: "La est de meridianul de 180° e cu o zi mai târziu decât la vest.", a: false, e: "La vest e mai târziu."}
+- {id: gro-m5, at: antarctica, sec: antarctica, t: mcq, q: "Cum se numește tratatul din 1959 care protejează Antarctica?", o: ["Tratatul Antarctic", "Tratatul Pacificului", "Tratatul Polar"], a: 0, e: "Tratatul Antarctic."}
+- {id: gro-m6, at: antarctica, sec: antarctica, t: tf, q: "Racoviță a petrecut o iarnă în Antarctica.", a: true, e: "În expediția „Belgica”, 1897–1899."}
+- {id: gro-1, at: final, sec: australia, t: mcq, q: "Care e capitala Australiei?", o: ["Sydney", "Melbourne", "Perth", "Canberra"], a: 3, e: "Canberra."}
+- {id: gro-2, at: final, sec: australia, t: fill, q: "Principala paralelă care traversează Australia e Tropicul ___; majoritatea orașelor sunt pe coastele din ___ și est.", a: ["Capricornului", "sud-est"], o: ["Capricornului", "Racului", "sud-est", "nord-vest"], e: "Tropicul Capricornului; est și sud-est."}
+- {id: gro-3, at: final, sec: australia, t: num, q: "Două state au 3 100 000 și 2 400 000 de locuitori. Câți au împreună?", a: 5500000, e: "3 100 000 + 2 400 000 = 5 500 000."}
+- {id: gro-4, at: final, sec: oceania, t: match, q: "Potrivește tipul de insulă cu exemplul.", pairs: [["continentală", "Noua Zeelandă"], ["coraligenă", "majoritatea din Polinezia"], ["vulcanică", "Hawaii"]], e: "Cele trei origini."}
+- {id: gro-5, at: final, sec: oceania, t: mcq, q: "Ce pasăre e endemică în Noua Zeelandă?", o: ["albatrosul", "pinguinul", "kiwi", "cangurul"], a: 2, e: "Kiwi; cangurul e marsupial, nu pasăre."}
+- {id: gro-6, at: final, sec: antarctica, t: tf, q: "Antarctida are populație permanentă numeroasă.", a: false, e: "Nu are populație permanentă."}
+- {id: gro-7, at: final, sec: antarctica, t: mcq, q: "Ce acoperă aproape toată Antarctida?", o: ["deșertul de nisip", "pădurea", "calota glaciară", "savana"], a: 2, e: "Calota glaciară, 98%."}
+- {id: gro-8, at: final, sec: antarctica, t: mcq, q: "În ce perioadă au loc, de obicei, expedițiile în Antarctica?", o: ["iunie–iulie", "martie–aprilie", "decembrie–ianuarie", "septembrie"], a: 2, e: "Vara emisferei sudice."}

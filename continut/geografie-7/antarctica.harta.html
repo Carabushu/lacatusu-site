@@ -1,0 +1,38 @@
+<div class="lab" id="lab-antarctica">
+<h3>Laborator: Antarctica văzută de deasupra Polului Sud</h3>
+<p style="margin:0 0 6px">Harta e privită de deasupra Polului Sud. Mută cursorul și vezi continentul, relieful și stațiile de cercetare. Atinge o formă de relief ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public), proiecție centrată pe Polul Sud: vezi uscatul, nu și calota de gheață. Pozițiile stațiilor sunt aproximative.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  antarctida: '<b>Antarctida</b>: uscatul propriu-zis, aproape tot acoperit de calota glaciară (circa 98%).',
+  'peninsula-antarctica': '<b>Peninsula Antarctică</b>: se întinde spre America de Sud; aici clima e mai blândă.',
+  'muntii-transantarctici': '<b>Munții Transantarctici</b>: lanț muntos care străbate continentul; vârfurile depășesc frecvent 4 000 m.',
+};
+const P = (lon, lat) => { const r = lat + 90, a = lon * Math.PI / 180; return [+(r * Math.sin(a)).toFixed(2), +(r * Math.cos(a)).toFixed(2)]; };
+const cerc = []; for (let d = 0; d <= 360; d += 6) cerc.push(P(d, -66.56));
+const base = { antarctida: 'u', 'peninsula-antarctica': 'u', 'muntii-transantarctici': 'u' };
+const k = (o) => ({ ...base, ...o });
+harta(document.getElementById('lab-antarctica'), {
+  date: '../harti/antarctica.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Antarcticii',
+  culori: { u: ['#f1f4f7', 'Antarctida'], mt: ['#7b4a22', 'munți'], pen: ['#7fb069', 'peninsulă'] },
+  cadre: [
+    { an: 'Poziția', era: 'azi', c: k({}), linii: [[cerc, '#a4262c', '8 6']], puncte: [[...P(0, -90), 'Polul Sud']],
+      text: 'Antarctida e înconjurată de oceane, iar <b>Cercul Polar de Sud</b> (linia roșie punctată) trece prin apropierea țărmurilor ei. De la <b>Polul Sud</b>, toate direcțiile indică nordul.' },
+    { an: 'Relieful', era: 'azi', c: k({ 'muntii-transantarctici': 'mt', 'peninsula-antarctica': 'pen' }), puncte: [[...P(167.17, -77.53), 'Vulcanul Erebus']],
+      text: 'Sub calota de gheață, uscatul are platouri, depresiuni și lanțuri muntoase (<b>Munții Transantarctici</b>). <b>Erebus</b> (3 794 m) e singurul vulcan activ din Antarctica.' },
+    { an: 'Stațiile', era: 'azi', c: k({}), puncte: [[...P(0, -90), 'Polul Sud'], [...P(106.84, -78.46), 'Vostok'], [...P(166.67, -77.85), 'McMurdo'], [...P(76.4, -69.4), 'Law-Racoviță-Negoiță'], [...P(-58.96, -62.2), 'Bellingshausen']],
+      text: 'Nimeni nu trăiește permanent aici, dar există <b>stații de cercetare</b> locuite temporar. România are stația <b>Law-Racoviță-Negoiță</b>, în Antarctida de Est, pe țărmul Golfului Prydz. La <b>Vostok</b> a fost măsurat recordul mondial de frig: −89,2 °C.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 1, q: 'Atinge peninsula care se apropie de America de Sud.', ok: ['peninsula-antarctica'], e: 'Peninsula Antarctică.' },
+    { cadru: 1, q: 'Atinge lanțul muntos care străbate continentul.', ok: ['muntii-transantarctici'], e: 'Munții Transantarctici.' },
+    { cadru: 0, q: 'Atinge uscatul Antarcticii.', ok: ['antarctida'], e: 'Antarctida, acoperită de calota glaciară.' },
+  ],
+});
+</script>

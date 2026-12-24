@@ -642,10 +642,132 @@ def harta_brazilia():
     harta_stat_am('brazilia', 'BRA', (-74.5, -33.5), (-34, 5.8), extra)
 
 
+# ---------------- Unitatea 4: Australia, Oceania, Antarctica ----------------
+from shapely.ops import transform as _transform
+import math as _m
+
+AU_ST = [('nsw', 'Noua Galie de Sud', 'New South Wales'), ('victoria', 'Victoria', 'Victoria'), ('queensland', 'Queensland', 'Queensland'),
+         ('australia-de-sud', 'Australia de Sud', 'South Australia'), ('australia-de-vest', 'Australia de Vest', 'Western Australia'),
+         ('tasmania', 'Tasmania', 'Tasmania'), ('teritoriul-de-nord', 'Teritoriul de Nord', 'Northern Territory'),
+         ('teritoriul-capitalei', 'Teritoriul Capitalei Australiene', 'Australian Capital Territory')]
+
+
+def harta_australia():
+    lon, lat = (111, 156), (-45, -9)
+    H = Harta('australia', lon, lat, -27, w=600, tol=0.05)
+    t = ne('AUS')
+    H.piesa('tara', 'Australia', t)
+    for a3, i, n in [('IDN', 'indonezia', 'Indonezia (nu face parte din Australia)'), ('PNG', 'papua', 'Papua-Noua Guinee (Oceania)'),
+                     ('TLS', 'timor', 'Timorul de Est'), ('NZL', 'noua-zeelanda', 'Noua Zeelandă (Oceania)')]:
+        H.piesa(i, n, ne(a3))
+    reg = [('podisul-australiei-de-vest', 'Podișul Australiei de Vest', 'WESTERN PLATEAU'),
+           ('cordiliera-australiana', 'Cordiliera Australiană (Marile Munți Despărțitori)', 'GREAT DIVIDING RANGE'),
+           ('campia-nullarbor', 'Câmpia Nullarbor (relief carstic)', 'NULLARBOR PLAIN'),
+           ('bazinul-artezian', 'Marele Bazin Artezian (zona depresionară centrală)', 'GREAT ARTESIAN BASIN'),
+           ('bazinul-murray-darling', 'Bazinul Murray-Darling', 'MURRAY-DARLING BASIN'),
+           ('desertul-marele-nisipos', 'Deșertul Marele Nisipos (Great Sandy)', 'GREAT SANDY DESERT'),
+           ('desertul-marele-victoria', 'Deșertul Marele Victoria', 'GREAT VICTORIA DESERT'),
+           ('desertul-gibson', 'Deșertul Gibson', 'Gibson Desert'),
+           ('desertul-simpson', 'Deșertul Simpson', 'Simpson Desert'),
+           ('desertul-tanami', 'Deșertul Tanami', 'Tanami Desert'),
+           ('podisul-kimberley', 'Podișul Kimberley', 'KIMBERLEY PLATEAU'),
+           ('peninsula-york', 'Peninsula York (Capul York)', 'CAPE YORK PEN.')]
+    for i, n, r in reg:
+        H.piesa(i, n, regiune(r).intersection(t))
+    H.piesa('eyre', 'Lacul Eyre (sărat, de obicei fără apă)', lac('Lake Eyre North').union(lac('Lake Eyre South')).buffer(0.12))
+    H.piesa('murray', 'Fluviul Murray', rau_am('Murray', gros=0.12, bbox=(110, -45, 156, -9)))
+    H.piesa('darling', 'Râul Darling', rau_am('Darling', gros=0.12, bbox=(110, -45, 156, -9)))
+    H.era('azi', [['tara'], ['indonezia'], ['papua'], ['timor'], ['noua-zeelanda']])
+    H.scrie()
+
+
+def harta_australia_state():
+    lon, lat = (111, 156), (-45, -9)
+    H = Harta('australia-state', lon, lat, -27, w=600, tol=0.05)
+    for i, n, e in AU_ST:
+        geo = adm1('AUS', e)
+        if i == 'teritoriul-capitalei':
+            geo = unary_union([geo, geo.convex_hull.buffer(0.35)])
+        H.piesa(i, n, geo)
+    for a3, i, n in [('IDN', 'indonezia', 'Indonezia'), ('PNG', 'papua', 'Papua-Noua Guinee'), ('TLS', 'timor', 'Timorul de Est'),
+                     ('NZL', 'noua-zeelanda', 'Noua Zeelandă')]:
+        H.piesa(i, n, ne(a3))
+    H.era('azi', [[i] for i in H.p])
+    H.scrie()
+
+
+OC_STAT = {'PNG': ('papua', 'Papua-Noua Guinee'), 'SLB': ('solomon', 'Insulele Solomon'), 'VUT': ('vanuatu', 'Vanuatu'),
+           'FJI': ('fiji', 'Fiji'), 'NZL': ('noua-zeelanda', 'Noua Zeelandă'), 'PLW': ('palau', 'Palau'),
+           'FSM': ('micronezia', 'Micronezia (stat)'), 'MHL': ('marshall', 'Insulele Marshall'), 'KIR': ('kiribati', 'Kiribati'),
+           'NRU': ('nauru', 'Nauru'), 'WSM': ('samoa', 'Samoa'), 'TON': ('tonga', 'Tonga'), 'TUV': ('tuvalu', 'Tuvalu')}
+OC_TER = {'NCL': ('noua-caledonie', 'Noua Caledonie (teritoriu francez)'), 'PYF': ('polinezia-franceza', 'Polinezia Franceză (teritoriu francez)'),
+          'GUM': ('guam', 'Guam (teritoriu american)'), 'MNP': ('mariane', 'Insulele Mariane de Nord (teritoriu american)'),
+          'ASM': ('samoa-americana', 'Samoa Americană (teritoriu american)'), 'COK': ('cook', 'Insulele Cook (asociate cu Noua Zeelandă)'),
+          'NIU': ('niue', 'Niue (asociat cu Noua Zeelandă)'), 'WLF': ('wallis', 'Wallis și Futuna (teritoriu francez)'), 'PCN': ('pitcairn', 'Insulele Pitcairn (teritoriu britanic)')}
+OC_LON, OC_LAT = (125, 245), (-50, 26)
+OC_PROV = ['papua', 'solomon', 'vanuatu', 'fiji', 'noua-caledonie', 'noua-zeelanda', 'palau', 'micronezia', 'marshall', 'kiribati', 'nauru',
+           'guam', 'mariane', 'samoa', 'tonga', 'tuvalu', 'samoa-americana', 'cook', 'niue', 'wallis', 'polinezia-franceza', 'pitcairn', 'hawaii']
+
+
+def _vest(geom):
+    """Mută longitudinile negative cu +360, ca Pacificul să nu fie tăiat la meridianul de 180°."""
+    return _transform(lambda x, y, z=None: ([c + 360 if c < 0 else c for c in x], y), geom)  # noqa
+
+
+def _mare(geom, r=0.9):
+    return geom.buffer(r, quad_segs=3) if geom.area < 3 else geom.buffer(0.2)
+
+
+def harta_oceania():
+    H = Harta('oceania', OC_LON, OC_LAT, -12, w=600, tol=0.06)
+    H.piesa('australia', 'Australia (continent)', _vest(ne('AUS')))
+    H.piesa('indonezia', 'Indonezia (Asia)', _vest(ne('IDN')))
+    for a3, (i, n) in OC_STAT.items():
+        geo = _vest(ne(a3))
+        H.piesa(i, n, geo if a3 in ('PNG', 'NZL', 'FJI', 'SLB', 'VUT') else _mare(geo))
+    for a3, (i, n) in OC_TER.items():
+        geo = _vest(ne(a3))
+        H.piesa(i, n, _mare(geo, 0.75))
+    hw = _vest(adm1('USA', 'Hawaii')).intersection(box(190, 15, 210, 25))
+    H.piesa('hawaii', 'Arhipelagul Hawaii (statul american Hawaii)', _mare(hw, 0.75))
+    H.era('azi', [[i] for i in H.p])
+    H.scrie()
+
+
+def _polar(geom, lat_max=-58.5):
+    """Proiecție azimutală centrată pe Polul Sud: «lon» = est-vest în grade, «lat» = nord-sud, cu Greenwich în sus."""
+    geom = geom.segmentize(0.6)
+    def f(xs, ys, z=None):
+        X, Y = [], []
+        for lo, la in zip(xs, ys):
+            r = la + 90
+            X.append(r * _m.sin(_m.radians(lo))); Y.append(r * _m.cos(_m.radians(lo)))
+        return X, Y
+    return _transform(f, geom)
+
+
+def polar_xy(lon, lat):
+    r = lat + 90
+    return round(r * _m.sin(_m.radians(lon)), 2), round(r * _m.cos(_m.radians(lon)), 2)
+
+
+def harta_antarctica():
+    R = 33
+    H = Harta('antarctica', (-R, R), (-R, R), 0, w=600, tol=0.05)
+    ata = ne('ATA')
+    H.piesa('antarctida', 'Antarctida (uscatul de sub calota glaciară)', _polar(ata))
+    for i, n, r in [('peninsula-antarctica', 'Peninsula Antarctică', 'Antarctic Peninsula'),
+                    ('muntii-transantarctici', 'Munții Transantarctici', 'Transantarctic Mountains')]:
+        H.piesa(i, n, _polar(regiune(r).intersection(ata.buffer(0.2))))
+    H.era('azi', [[i] for i in H.p])
+    H.scrie()
+
+
 if __name__ == '__main__':
     toate = {'1933': harta_1933_1939, 'regimuri': harta_regimuri, 'razboi': harta_razboi, 'rece': harta_razboiul_rece,
              'ue': harta_ue, 'africa': lambda: (harta_africa_politica(), harta_africa_fizica()),
              'egipt': harta_egipt, 'congo': harta_congo, 'sud': harta_africa_de_sud,
-             'america': lambda: (harta_america_politica(), harta_america_fizica()), 'sua': harta_sua, 'brazilia': harta_brazilia}
+             'america': lambda: (harta_america_politica(), harta_america_fizica()), 'sua': harta_sua, 'brazilia': harta_brazilia,
+             'australia': lambda: (harta_australia(), harta_australia_state()), 'oceania': harta_oceania, 'antarctica': harta_antarctica}
     for k in (sys.argv[1:] or toate):
         toate[k]()

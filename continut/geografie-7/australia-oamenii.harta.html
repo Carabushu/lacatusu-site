@@ -1,0 +1,43 @@
+<div class="lab" id="lab-au-state">
+<h3>Laborator: statele și orașele Australiei</h3>
+<p style="margin:0 0 6px">Mută cursorul ca să vezi statele, orașele și unde trăiesc oamenii. Atinge un stat ca să afli cum se numește.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public). Teritoriul Capitalei Australiene e mărit ca să poată fi atins.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  nsw: '<b>Noua Galie de Sud</b>: cel mai populat stat; aici e Sydney.', victoria: '<b>Victoria</b>: capitala ei, Melbourne, e cel mai mare oraș ca populație.',
+  queensland: '<b>Queensland</b>, în nord-est; capitala Brisbane.', 'australia-de-sud': '<b>Australia de Sud</b>; capitala Adelaide.',
+  'australia-de-vest': '<b>Australia de Vest</b>, cel mai întins stat; capitala Perth.', tasmania: '<b>Tasmania</b>: insula din sudul continentului, stat de sine stătător în federație.',
+  'teritoriul-de-nord': '<b>Teritoriul de Nord</b>: foarte puțin populat; în el se află deșertul din centru.',
+  'teritoriul-capitalei': '<b>Teritoriul Capitalei Australiene</b>: aici e Canberra, capitala țării, singurul oraș mare din interior.',
+  indonezia: '<b>Indonezia</b>, în Asia.', papua: '<b>Papua-Noua Guinee</b>, în Oceania.', timor: '<b>Timorul de Est</b>, în Asia.',
+};
+const ST = ['nsw', 'victoria', 'queensland', 'australia-de-sud', 'australia-de-vest', 'tasmania', 'teritoriul-de-nord', 'teritoriul-capitalei'];
+const base = { indonezia: 'v', papua: 'v', timor: 'v' };
+const k = (cul, o = {}) => { const r = { ...base }; ST.forEach(i => r[i] = cul); return { ...r, ...o }; };
+const ORASE = [[149.13, -35.28, 'Canberra'], [151.21, -33.87, 'Sydney'], [144.96, -37.81, 'Melbourne'], [153.03, -27.47, 'Brisbane'], [115.86, -31.95, 'Perth'], [138.6, -34.93, 'Adelaide']];
+harta(document.getElementById('lab-au-state'), {
+  date: '../harti/australia-state.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta statelor Australiei',
+  culori: { v: ['#cfd3d6', 'alte uscaturi'], a: ['#e3d6a5', 'Australia'], s1: ['#d9a441', 'Noua Galie de Sud'], s2: ['#7fb069', 'Victoria'], s3: ['#c0504d', 'Queensland'], s4: ['#6fa8dc', 'Australia de Sud'], s5: ['#b58ac8', 'Australia de Vest'], s6: ['#5fb8a5', 'Tasmania'], s7: ['#e2b84a', 'Teritoriul de Nord'], s8: ['#7b4a22', 'Teritoriul Capitalei'], mare: ['#c0504d', 'mult populat'], mic: ['#e8d9a8', 'mai puțin populat'], alt: ['#cfd3d6', 'nu apare în tabel'] },
+  cadre: [
+    { an: 'Statele', era: 'azi', c: k('a', { nsw: 's1', victoria: 's2', queensland: 's3', 'australia-de-sud': 's4', 'australia-de-vest': 's5', tasmania: 's6', 'teritoriul-de-nord': 's7', 'teritoriul-capitalei': 's8' }),
+      text: 'Australia e un <b>stat federal</b> format din <b>6 state</b> (provincii) și <b>2 teritorii</b>.' },
+    { an: 'Orașele', era: 'azi', c: k('a'), puncte: ORASE,
+      text: '<b>Sydney</b> și <b>Melbourne</b> sunt cele mai mari orașe (aproape 5 milioane de locuitori fiecare). Capitala țării e <b>Canberra</b>, un oraș din interior, în Teritoriul Capitalei Australiene.' },
+    { an: 'Populația', era: 'azi', c: k('mic', { nsw: 'mare', victoria: 'mare', queensland: 'mare', 'tasmania': 'alt', 'teritoriul-de-nord': 'alt', 'teritoriul-capitalei': 'alt' }), puncte: ORASE,
+      text: 'Cei mai mulți australieni trăiesc în <b>est și sud-est</b>, pe fațada pacifică; interiorul deșertic e aproape nelocuit. Cele mai populate state sunt <b>Noua Galie de Sud</b>, <b>Victoria</b> și <b>Queensland</b>.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 0, q: 'Atinge statul în care se află Sydney.', ok: ['nsw'], e: 'Noua Galie de Sud.' },
+    { cadru: 0, q: 'Atinge cel mai întins stat, în vest.', ok: ['australia-de-vest'], e: 'Australia de Vest.' },
+    { cadru: 0, q: 'Atinge insula-stat din sudul continentului.', ok: ['tasmania'], e: 'Tasmania.' },
+    { cadru: 0, q: 'Atinge teritoriul în care se află capitala țării.', ok: ['teritoriul-capitalei'], e: 'Teritoriul Capitalei Australiene (Canberra).' },
+    { cadru: 0, q: 'Atinge statul cu capitala Brisbane.', ok: ['queensland'], e: 'Queensland.' },
+  ],
+});
+</script>

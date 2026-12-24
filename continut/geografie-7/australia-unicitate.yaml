@@ -1,0 +1,118 @@
+slug: australia-unicitate
+titlu: "Studiu de caz: unicitatea biogeografică a Australiei"
+eticheta: "Geografie · Unitatea 4 · Studiu de caz"
+intrebare: "Ce fel de animale găsești într-un loc izolat de restul lumii de zeci de milioane de ani?"
+intro: "Afli de ce plantele și animalele Australiei nu seamănă cu cele de pe alte continente și care sunt cele mai cunoscute dintre ele."
+durata: cam 20 de minute
+descriere: "Unicitatea biogeografică australiană (geografie clasa a VII-a): marsupiale, ornitorinc, echidna, eucalipt, specii endemice, Marea Barieră de Corali."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Siluetă de animal cu o pungă pe burtă, lângă un copac cu frunze alungite">
+  <ellipse cx="170" cy="250" rx="70" ry="50" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"/>
+  <circle cx="110" cy="190" r="32" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3"/>
+  <path d="M100 165L95 135L115 160M125 160L135 132L135 165" fill="rgba(255,255,255,.25)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M150 265Q175 290 200 265" fill="none" stroke="#ffd166" stroke-width="4"/>
+  <path d="M240 290C245 220 245 160 250 80" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <path d="M250 90C290 70 320 80 340 110C300 110 270 105 250 90ZM250 140C210 120 190 130 170 160C210 160 235 155 250 140ZM250 190C290 175 310 185 330 215C295 215 270 210 250 190Z" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  </svg>
+ghiceste:
+  intrebare: "Câte specii de plante și animale se estimează că trăiesc în Australia?"
+  variante: "a) peste 600 000 · b) cam 60 000 · c) cam 6 000"
+  raspuns: |
+    **a) Peste 600 000.** Dintre ele, doar circa 30% au fost cercetate și denumite, deci cei mai mulți locuitori ai Australiei nu au încă nume științific.
+sectiuni:
+- id: izolare
+  titlu: "De ce e unică natura Australiei"
+  toc: Unicitatea
+  md: |
+    Deși mare parte din teritoriu e **arid sau semiarid**, Australia are o **vegetație și o faună foarte diversificate** și mai ales **originale**, fiindcă a fost **izolată** de celelalte uscaturi. Se estimează peste **600 000 de specii** de plante și animale, dintre care doar **30%** au fost cercetate și denumite.
+
+    :::cards
+    **Peste jumătate** dintre speciile de plante cunoscute sunt **endemice**
+    **Majoritatea** mamiferelor și reptilelor și o mare parte din păsări sunt **unice în lume**
+    **Cel mai complex ecosistem marin coraligen**: Marea Barieră de Corali
+    :::
+
+    Un organism **endemic** trăiește într-o anumită regiune și nu se găsește natural în alt loc.
+
+    :::rezolvat Exemplu rezolvat: câte specii nu sunt încă cercetate
+    Se estimează 600 000 de specii, iar 30% au fost cercetate. Câte nu au fost încă cercetate?
+    - Cercetate: 30% din 600 000 = 600 000 × 0,3 = 180 000.
+    - Necercetate: 600 000 − 180 000 = 420 000.
+    - Sau direct: 70% din 600 000.
+    - Rezultat: **420 000 de specii**.
+    :::
+
+    :::randul Rândul tău: specii endemice
+    Într-o rezervație sunt 250 de specii de plante, iar 56% dintre ele sunt endemice. Câte specii endemice sunt?
+    raspuns: 140 | specii
+    indiciu: Calculezi 56% din 250.
+    rezolvare: 250 × 0,56 = **140 de specii**.
+    :::
+
+    [[mini]]
+- id: animale
+  titlu: "Marsupiale, mamifere care depun ouă și eucalipți"
+  toc: Animalele și plantele
+  md: |
+    **Continentul marsupialelor.** Marsupialele își cresc puiul într-o **pungă** a mamei. Sunt peste **140 de specii**; cele mai cunoscute: **cangurul**, **koala**, **opossumul** și **diavolul tasmanian**.
+
+    **Continentul mamiferelor primitive.** Aici trăiesc **ornitorincul** și **echidna**, mamifere care **depun ouă**.
+
+    **Continentul eucaliptului.** **Eucalipții** sunt arborii emblematici: peste **800 de specii**, majoritatea endemice, aproape toate **veșnic verzi**. În pădurile cu eucalipți trăiesc koala și opossumul.
+
+    :::sortare Marsupial sau mamifer care depune ouă?
+    cutii: marsupial | mamifer care depune ouă | altceva
+    - cangur | 1 | Puiul crește în pungă.
+    - koala | 1 | Trăiește în eucalipți.
+    - diavol tasmanian | 1 | Marsupial din Tasmania.
+    - ornitorinc | 2 | Depune ouă.
+    - echidna | 2 | Depune ouă.
+    - eucalipt | 3 | Arbore veșnic verde, nu animal.
+    :::
+
+    :::sci Ce știe știința azi: de ce atâtea specii unice
+    Australia s-a desprins de celelalte uscaturi și a rămas **izolată** foarte mult timp. Animalele și plantele de aici s-au dezvoltat separat, așa că au apărut multe specii care nu există în alt loc.
+    :::
+
+    :::ro În România: specii endemice și la noi
+    Și România are specii **endemice**, adică ce nu se află altundeva în lume, mai ales în Carpați. Cum Australia e un continent-insulă, la ea endemismul e mult mai mare.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Australia are peste **600 000 de specii**, dintre care doar **30%** sunt cercetate."
+- "Peste **jumătate** din plantele cunoscute sunt **endemice**; majoritatea **mamiferelor** și **reptilelor** sunt unice în lume."
+- "**Marsupialele** (peste 140 de specii): **cangur**, **koala**, **opossum**, **diavol tasmanian**."
+- "Mamiferele care **depun ouă**: **ornitorincul** și **echidna**."
+- "**Eucalipții**: peste 800 de specii, majoritatea **endemice**, **veșnic verzi**."
+greseli:
+- ["Koala și cangurul sunt mamifere care depun ouă.", "Sunt marsupiale: puiul crește în pungă. Ouă depun ornitorincul și echidna."]
+- ["Eucalipții sunt arbori care își pierd frunzele iarna.", "Sunt aproape toți veșnic verzi."]
+- ["Cangurii trăiesc și în Africa.", "Sunt endemici în Australia."]
+glosar:
+- [endemic, "care trăiește numai într-o anumită regiune"]
+- [marsupiale, "mamifere care își cresc puiul într-o pungă"]
+- [eucalipt, "arbore veșnic verde, emblematic pentru Australia"]
+- [echidna, "mamifer australian care depune ouă"]
+- [ornitorinc, "mamifer australian care depune ouă"]
+- [izolare, "lipsa legăturii cu alte uscaturi"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a, Unitatea 4, Studiu de caz: Unicitatea biogeografică australiană."
+- "[Platypus](https://en.wikipedia.org/wiki/Platypus) (Wikipedia): ornitorincul e mamifer care depune ouă."
+linkuri_subsol:
+- [oceania.html, "Lecția următoare: Oceania"]
+intrebari:
+- {id: g3o-m1, at: izolare, sec: izolare, t: mcq, q: "Cam ce parte dintre speciile Australiei a fost cercetată și denumită?", o: ["aproape toate", "mai mult de jumătate", "30%"], a: 2, e: "Doar 30% din peste 600 000."}
+- {id: g3o-m2, at: izolare, sec: izolare, t: tf, q: "Un organism endemic se găsește natural pe toate continentele.", a: false, e: "Endemic = numai într-o anumită regiune."}
+- {id: g3o-m3, at: izolare, sec: izolare, t: mcq, q: "Cum a fost posibilă apariția atâtor specii unice în Australia?", o: ["prin clima rece din tot continentul", "prin izolare față de celelalte uscaturi", "prin vecinătatea directă cu Asia"], a: 1, e: "Izolarea."}
+- {id: g3o-m4, at: animale, sec: animale, t: mcq, q: "Care dintre aceste animale depune ouă?", o: ["ornitorincul", "cangurul, din Australia", "koala, din eucalipți"], a: 0, e: "Ornitorincul și echidna."}
+- {id: g3o-m5, at: animale, sec: animale, t: tf, q: "Cangurul e un marsupial.", a: true, e: "Își crește puiul într-o pungă."}
+- {id: g3o-m6, at: animale, sec: animale, t: mcq, q: "Ce sunt eucalipții?", o: ["plante de deșert, fără frunze", "arbori fără frunze iarna", "arbori veșnic verzi, endemici"], a: 2, e: "Peste 800 de specii."}
+- {id: g3o-1, at: final, sec: izolare, t: mcq, q: "Câte specii de plante și animale se estimează în Australia?", o: ["circa 6 000", "circa 60 000", "peste 600 000", "peste 6 milioane"], a: 2, e: "Peste 600 000."}
+- {id: g3o-2, at: final, sec: izolare, t: fill, q: "Peste jumătate dintre plantele cunoscute sunt ___, adică trăiesc numai în Australia; doar ___ din specii au fost cercetate.", a: ["endemice", "30%"], o: ["endemice", "toxice", "30%", "90%"], e: "Endemice; 30% cercetate."}
+- {id: g3o-3, at: final, sec: izolare, t: num, q: "Dintr-o regiune cu 1 000 de specii, 40% sunt cercetate. Câte nu au fost cercetate?", a: 600, e: "100% − 40% = 60%; 60% din 1 000 = 600."}
+- {id: g3o-4, at: final, sec: animale, t: mcq, q: "Care dintre animale NU e marsupial?", o: ["echidna", "koala", "diavolul tasmanian", "cangurul"], a: 0, e: "Echidna depune ouă."}
+- {id: g3o-5, at: final, sec: animale, t: match, q: "Potrivește animalul cu grupa lui.", pairs: [["cangur", "marsupial"], ["ornitorinc", "mamifer care depune ouă"], ["eucalipt", "arbore veșnic verde"]], e: "Trei exemple din lecție."}
+- {id: g3o-6, at: final, sec: animale, t: tf, q: "Koala trăiește în păduri cu eucalipți.", a: true, e: "Și opossumul trăiește acolo."}
+- {id: g3o-7, at: final, sec: animale, t: mcq, q: "Ce ecosistem e cel mai complex ecosistem coraligen din lume?", o: ["Marea Barieră de Corali", "Marea Roșie, din Orientul Mijlociu", "Marea Neagră, din Europa", "Marea Mediterană, din Europa"], a: 0, e: "Marea Barieră de Corali, lângă țărmul estic."}
+- {id: g3o-8, at: final, sec: animale, t: tf, q: "Diavolul tasmanian trăiește în Tasmania.", a: true, e: "Marsupial din Tasmania."}

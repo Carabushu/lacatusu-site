@@ -80686,6 +80686,1001 @@ window.BANK = {
   ],
   "unit": "geografie-7-u3"
  },
+ "antarctica": {
+  "title": "Antarctica: continentul de gheață",
+  "subject": "Geografie",
+  "url": "geografie-7/antarctica.html",
+  "q": [
+   {
+    "id": "g5o-m1",
+    "at": "descoperire",
+    "sec": "descoperire",
+    "t": "mcq",
+    "q": "Ce înseamnă „Antarctica”?",
+    "o": [
+     "ținutul pinguinilor",
+     "opusă Arcticii",
+     "continentul alb"
+    ],
+    "a": 1,
+    "e": "Opusă Arcticii."
+   },
+   {
+    "id": "g5o-m2",
+    "at": "descoperire",
+    "sec": "descoperire",
+    "t": "tf",
+    "q": "Expedițiile polare au loc mai ales în decembrie și ianuarie.",
+    "a": true,
+    "e": "Atunci e vară în emisfera sudică."
+   },
+   {
+    "id": "g5o-m3",
+    "at": "descoperire",
+    "sec": "descoperire",
+    "t": "mcq",
+    "q": "Cine a ajuns primul la Polul Sud geografic?",
+    "o": [
+     "Roald Amundsen",
+     "Robert Scott",
+     "Ernest Shackleton"
+    ],
+    "a": 0,
+    "e": "Amundsen, în 1911."
+   },
+   {
+    "id": "g5o-m4",
+    "at": "natura",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Ce acoperă aproximativ 98% din Antarctida?",
+    "o": [
+     "tundra",
+     "pădurea de conifere",
+     "calota glaciară"
+    ],
+    "a": 2,
+    "e": "Calota glaciară."
+   },
+   {
+    "id": "g5o-m5",
+    "at": "natura",
+    "sec": "natura",
+    "t": "tf",
+    "q": "Erebus este singurul vulcan activ din Antarctica.",
+    "a": true,
+    "e": "3 794 m, în ghețarul de șelf Ross."
+   },
+   {
+    "id": "g5o-m6",
+    "at": "clima",
+    "sec": "clima",
+    "t": "mcq",
+    "q": "Ce tratat protejează Antarctica?",
+    "o": [
+     "Tratatul de la Roma, din 1957",
+     "Tratatul Antarctic, din 1959",
+     "Tratatul din Trianon, din 1920"
+    ],
+    "a": 1,
+    "e": "Tratatul Antarctic (1959)."
+   },
+   {
+    "id": "g5o-m7",
+    "at": "clima",
+    "sec": "clima",
+    "t": "tf",
+    "q": "În Antarctida există populație permanentă.",
+    "a": false,
+    "e": "Doar cercetători, temporar."
+   },
+   {
+    "id": "g5o-1",
+    "at": "final",
+    "sec": "descoperire",
+    "t": "mcq",
+    "q": "Cine a participat la expediția care a petrecut prima iarnă întreagă în Antarctica (1897–1899)?",
+    "o": [
+     "Emil Racoviță",
+     "Roald Amundsen singur",
+     "Dumont d'Urville",
+     "Aristotel"
+    ],
+    "a": 0,
+    "e": "Emil Racoviță, naturalistul expediției „Belgica”; la bord era și Amundsen."
+   },
+   {
+    "id": "g5o-2",
+    "at": "final",
+    "sec": "descoperire",
+    "t": "match",
+    "q": "Potrivește exploratorul cu fapta lui.",
+    "pairs": [
+     [
+      "Bellingshausen și Lazarev",
+      "înconjoară Antarctica"
+     ],
+     [
+      "Dumont d'Urville",
+      "pune piciorul pe continent"
+     ],
+     [
+      "Amundsen",
+      "ajunge la Polul Sud geografic"
+     ]
+    ],
+    "e": "Fapte din cronologia lecției."
+   },
+   {
+    "id": "g5o-3",
+    "at": "final",
+    "sec": "natura",
+    "t": "mcq",
+    "q": "Cum se numesc blocurile uriașe de gheață care se desprind din ghețarii de șelf?",
+    "o": [
+     "gheizere, ca în Islanda",
+     "favelas, din Brazilia",
+     "wadi-uri, din deșert",
+     "aisberguri"
+    ],
+    "a": 3,
+    "e": "Aisberguri."
+   },
+   {
+    "id": "g5o-4",
+    "at": "final",
+    "sec": "natura",
+    "t": "fill",
+    "q": "Antarctica are cea mai ___ altitudine medie dintre continente, de 2 165 m, și e acoperită de o ___ glaciară.",
+    "a": [
+     "mare",
+     "calotă"
+    ],
+    "o": [
+     "mare",
+     "mică",
+     "calotă",
+     "câmpie"
+    ],
+    "e": "Cea mai mare altitudine medie; calotă glaciară."
+   },
+   {
+    "id": "g5o-5",
+    "at": "final",
+    "sec": "natura",
+    "t": "num",
+    "q": "La o stație, luna cea mai caldă are −10 °C și cea mai rece −45 °C. Care e amplitudinea termică anuală, în °C?",
+    "a": 35,
+    "e": "−10 − (−45) = 35."
+   },
+   {
+    "id": "g5o-6",
+    "at": "final",
+    "sec": "clima",
+    "t": "mcq",
+    "q": "Din ce e formată vegetația Antarcticii?",
+    "o": [
+     "păduri de conifere rare",
+     "alge, mușchi și licheni",
+     "ierburi înalte, de savană",
+     "arbuști cu flori mici"
+    ],
+    "a": 1,
+    "e": "Organisme simple."
+   },
+   {
+    "id": "g5o-7",
+    "at": "final",
+    "sec": "clima",
+    "t": "tf",
+    "q": "În Antarctica se desfășoară activități economice intense, de exploatare a subsolului.",
+    "a": false,
+    "e": "Tratatul Antarctic le interzice: doar cercetare pașnică."
+   },
+   {
+    "id": "g5o-8",
+    "at": "final",
+    "sec": "clima",
+    "t": "mcq",
+    "q": "Cum este clima Antarcticii?",
+    "o": [
+     "polară, cu precipitații foarte reduse",
+     "temperat-continentală, cu veri calde",
+     "ecuatorială, cu ploi zilnice",
+     "mediteraneană, cu veri uscate"
+    ],
+    "a": 0,
+    "e": "Polară: frig, precipitații de 50–200 mm/an, vânturi puternice."
+   }
+  ],
+  "unit": "geografie-7-u4"
+ },
+ "australia-natura": {
+  "title": "Australia: poziție, relief, climă și ape",
+  "subject": "Geografie",
+  "url": "geografie-7/australia-natura.html",
+  "q": [
+   {
+    "id": "g1o-m1",
+    "at": "pozitia",
+    "sec": "pozitia",
+    "t": "mcq",
+    "q": "Ce linie imaginară traversează Australia?",
+    "o": [
+     "Ecuatorul, în nordul țării",
+     "Tropicul Racului, în nord",
+     "Tropicul Capricornului"
+    ],
+    "a": 2,
+    "e": "Tropicul Capricornului, în emisfera sudică."
+   },
+   {
+    "id": "g1o-m2",
+    "at": "pozitia",
+    "sec": "pozitia",
+    "t": "tf",
+    "q": "Australia este înconjurată în întregime de mări și oceane.",
+    "a": true,
+    "e": "Vest și sud: Oceanul Indian; est: Oceanul Pacific."
+   },
+   {
+    "id": "g1o-m3",
+    "at": "pozitia",
+    "sec": "pozitia",
+    "t": "mcq",
+    "q": "Care e cea mai mare insulă din apropierea Australiei, de origine continentală?",
+    "o": [
+     "Tasmania",
+     "Noua Zeelandă",
+     "Fiji"
+    ],
+    "a": 0,
+    "e": "Tasmania, în sud."
+   },
+   {
+    "id": "g1o-m4",
+    "at": "relief",
+    "sec": "relief",
+    "t": "mcq",
+    "q": "Din ce vechi continent face parte cea mai mare parte a Australiei?",
+    "o": [
+     "Pangeea",
+     "Laurasia",
+     "Gondwana"
+    ],
+    "a": 2,
+    "e": "Gondwana."
+   },
+   {
+    "id": "g1o-m5",
+    "at": "relief",
+    "sec": "relief",
+    "t": "tf",
+    "q": "Munții din est lasă aerul umed din Pacific să ajungă în interiorul Australiei.",
+    "a": false,
+    "e": "Îl opresc, de aceea interiorul e arid."
+   },
+   {
+    "id": "g1o-m6",
+    "at": "ape",
+    "sec": "ape",
+    "t": "mcq",
+    "q": "Cum se numesc cursurile de apă temporare din Australia?",
+    "o": [
+     "creek-uri",
+     "wadi-uri, ca în Sahara",
+     "fiorduri, ca în Norvegia"
+    ],
+    "a": 0,
+    "e": "Creek-uri; wadi sunt în Sahara."
+   },
+   {
+    "id": "g1o-m7",
+    "at": "ape",
+    "sec": "ape",
+    "t": "tf",
+    "q": "Lacul Eyre e un lac sărat, de obicei fără apă.",
+    "a": true,
+    "e": "Se umple foarte rar."
+   },
+   {
+    "id": "g1o-1",
+    "at": "final",
+    "sec": "pozitia",
+    "t": "mcq",
+    "q": "Ce loc ocupă Australia între continente, după suprafață?",
+    "o": [
+     "cel mai întins continent",
+     "cel mai mic continent",
+     "al doilea ca mărime",
+     "al treilea ca mărime"
+    ],
+    "a": 1,
+    "e": "Cel mai mic continent: 7,68 mil. km²."
+   },
+   {
+    "id": "g1o-2",
+    "at": "final",
+    "sec": "pozitia",
+    "t": "fill",
+    "q": "Australia e în emisfera ___ și e străbătută de Tropicul ___.",
+    "a": [
+     "sudică",
+     "Capricornului"
+    ],
+    "o": [
+     "sudică",
+     "nordică",
+     "Capricornului",
+     "Racului"
+    ],
+    "e": "Emisfera sudică, Tropicul Capricornului."
+   },
+   {
+    "id": "g1o-3",
+    "at": "final",
+    "sec": "pozitia",
+    "t": "num",
+    "q": "Un continent are punctul nordic la 10° S și cel sudic la 35° S. Pe câte grade de latitudine se întinde?",
+    "a": 25,
+    "e": "35 − 10 = 25 de grade."
+   },
+   {
+    "id": "g1o-4",
+    "at": "final",
+    "sec": "relief",
+    "t": "mcq",
+    "q": "Cum e relieful Australiei de la vest la est?",
+    "o": [
+     "munți înalți, apoi câmpie, apoi podiș",
+     "cordilieră înaltă, podiș, câmpie joasă",
+     "câmpie întinsă, deșert, podiș vechi",
+     "podiș vechi, câmpii centrale, cordilieră"
+    ],
+    "a": 3,
+    "e": "Podiș vechi în vest, câmpii în centru, Cordiliera Australiană în est."
+   },
+   {
+    "id": "g1o-5",
+    "at": "final",
+    "sec": "relief",
+    "t": "tf",
+    "q": "Altitudinea maximă din Australia este de peste 5 000 m.",
+    "a": false,
+    "e": "Maximum 2 228 m (Kosciuszko)."
+   },
+   {
+    "id": "g1o-6",
+    "at": "final",
+    "sec": "relief",
+    "t": "match",
+    "q": "Potrivește unitatea de relief cu locul ei.",
+    "pairs": [
+     [
+      "Cordiliera Australiană",
+      "în est, în lungul coastei pacifice"
+     ],
+     [
+      "Câmpia Nullarbor",
+      "în sud, cu relief carstic"
+     ],
+     [
+      "Podișul foarte vechi",
+      "în vest și în nord"
+     ]
+    ],
+    "e": "Cele trei trepte din manual."
+   },
+   {
+    "id": "g1o-7",
+    "at": "final",
+    "sec": "ape",
+    "t": "mcq",
+    "q": "Cum se numește cel mai mare afluent al fluviului Murray?",
+    "o": [
+     "Darling",
+     "râul Ord",
+     "Lacul Argyle",
+     "Lacul Eyre"
+    ],
+    "a": 0,
+    "e": "Darling; Ord e râul barat pentru Lacul Argyle."
+   },
+   {
+    "id": "g1o-8",
+    "at": "final",
+    "sec": "ape",
+    "t": "tf",
+    "q": "Lacul Argyle este un lac antropic.",
+    "a": true,
+    "e": "E făcut prin bararea râului Ord."
+   }
+  ],
+  "unit": "geografie-7-u4"
+ },
+ "australia-oamenii": {
+  "title": "Australia: stat, oameni și economie",
+  "subject": "Geografie",
+  "url": "geografie-7/australia-oamenii.html",
+  "q": [
+   {
+    "id": "g2o-m1",
+    "at": "stat",
+    "sec": "stat",
+    "t": "mcq",
+    "q": "Câte state și câte teritorii are federația australiană?",
+    "o": [
+     "opt state și un teritoriu",
+     "șase state și două teritorii",
+     "două state și șase teritorii"
+    ],
+    "a": 1,
+    "e": "Șase state și două teritorii."
+   },
+   {
+    "id": "g2o-m2",
+    "at": "stat",
+    "sec": "stat",
+    "t": "tf",
+    "q": "Australia este singurul continent ocupat de un singur stat.",
+    "a": true,
+    "e": "Uniunea Australiană."
+   },
+   {
+    "id": "g2o-m3",
+    "at": "populatie",
+    "sec": "populatie",
+    "t": "mcq",
+    "q": "Ce pondere au aborigenii în populația Australiei?",
+    "o": [
+     "aproape jumătate",
+     "3,2%",
+     "peste 20%"
+    ],
+    "a": 1,
+    "e": "Doar 3,2%, deși sunt cei mai vechi locuitori."
+   },
+   {
+    "id": "g2o-m4",
+    "at": "populatie",
+    "sec": "populatie",
+    "t": "mcq",
+    "q": "Care e capitala Australiei?",
+    "o": [
+     "Melbourne",
+     "Sydney",
+     "Canberra"
+    ],
+    "a": 2,
+    "e": "Canberra."
+   },
+   {
+    "id": "g2o-m5",
+    "at": "economie",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Care e cel mai important sector economic al Australiei?",
+    "o": [
+     "serviciile",
+     "industria textilă",
+     "agricultura"
+    ],
+    "a": 0,
+    "e": "Serviciile: transporturi, turism, comerț."
+   },
+   {
+    "id": "g2o-m6",
+    "at": "economie",
+    "sec": "economie",
+    "t": "tf",
+    "q": "Agricultura australiană se bazează în principal pe creșterea animalelor.",
+    "a": true,
+    "e": "Ovine și bovine."
+   },
+   {
+    "id": "g2o-1",
+    "at": "final",
+    "sec": "stat",
+    "t": "mcq",
+    "q": "Cum se numește oficial statul Australia?",
+    "o": [
+     "Republica Australiană",
+     "Federația Pacificului",
+     "Uniunea Australiană",
+     "Regatul Oceaniei"
+    ],
+    "a": 2,
+    "e": "Uniunea Australiană."
+   },
+   {
+    "id": "g2o-2",
+    "at": "final",
+    "sec": "stat",
+    "t": "fill",
+    "q": "După forma de guvernare, Australia e o ___, iar ca organizare e un stat ___.",
+    "a": [
+     "monarhie",
+     "federal"
+    ],
+    "o": [
+     "monarhie",
+     "republică",
+     "federal",
+     "unitar"
+    ],
+    "e": "Monarhie și stat federal."
+   },
+   {
+    "id": "g2o-3",
+    "at": "final",
+    "sec": "stat",
+    "t": "num",
+    "q": "O țară are 30 de milioane de locuitori pe 6 milioane km². Câți loc./km² are?",
+    "a": 5,
+    "e": "30 : 6 = 5."
+   },
+   {
+    "id": "g2o-4",
+    "at": "final",
+    "sec": "populatie",
+    "t": "mcq",
+    "q": "Ce procent din australieni trăiește în orașe?",
+    "o": [
+     "cam 30%",
+     "cam 55%",
+     "aproape 87%",
+     "aproape 100%"
+    ],
+    "a": 2,
+    "e": "86,6%."
+   },
+   {
+    "id": "g2o-5",
+    "at": "final",
+    "sec": "populatie",
+    "t": "match",
+    "q": "Potrivește orașul cu descrierea.",
+    "pairs": [
+     [
+      "Sydney",
+      "cel mai important centru economic și comercial"
+     ],
+     [
+      "Melbourne",
+      "cel mai mare oraș ca populație"
+     ],
+     [
+      "Canberra",
+      "capitala țării, în interior"
+     ]
+    ],
+    "e": "Trei orașe din manual."
+   },
+   {
+    "id": "g2o-6",
+    "at": "final",
+    "sec": "populatie",
+    "t": "tf",
+    "q": "Populația Australiei e răspândită uniform pe tot continentul.",
+    "a": false,
+    "e": "Interiorul deșertic e aproape nelocuit; orașele sunt în est și sud-est."
+   },
+   {
+    "id": "g2o-7",
+    "at": "final",
+    "sec": "economie",
+    "t": "mcq",
+    "q": "Ce resurse sunt abundente în Australia?",
+    "o": [
+     "doar apă dulce",
+     "doar lemn",
+     "minereuri și combustibili fosili",
+     "doar terenuri arabile"
+    ],
+    "a": 2,
+    "e": "Minereuri feroase și neferoase, combustibili fosili."
+   },
+   {
+    "id": "g2o-8",
+    "at": "final",
+    "sec": "economie",
+    "t": "tf",
+    "q": "În Australia se cultivă și plante tropicale, și grâu.",
+    "a": true,
+    "e": "Clima variază de la nord la sud."
+   }
+  ],
+  "unit": "geografie-7-u4"
+ },
+ "australia-oceania-recapitulare": {
+  "title": "Recapitulare: Australia, Oceania și Antarctica",
+  "subject": "Geografie",
+  "url": "geografie-7/australia-oceania-recapitulare.html",
+  "q": [
+   {
+    "id": "gro-m1",
+    "at": "australia",
+    "sec": "australia",
+    "t": "mcq",
+    "q": "Care dintre aceste continente e cel mai mic după suprafață?",
+    "o": [
+     "Australia",
+     "Europa",
+     "Antarctida"
+    ],
+    "a": 0,
+    "e": "Australia: 7,68 milioane km²."
+   },
+   {
+    "id": "gro-m2",
+    "at": "australia",
+    "sec": "australia",
+    "t": "tf",
+    "q": "Australia are climă aridă și semiaridă pe peste 40% din suprafață.",
+    "a": true,
+    "e": "Interiorul e deșertic."
+   },
+   {
+    "id": "gro-m3",
+    "at": "oceania",
+    "sec": "oceania",
+    "t": "mcq",
+    "q": "Ce regiune a Oceaniei e în nord-vest?",
+    "o": [
+     "Polinezia",
+     "Melanezia",
+     "Micronezia"
+    ],
+    "a": 2,
+    "e": "Micronezia."
+   },
+   {
+    "id": "gro-m4",
+    "at": "oceania",
+    "sec": "oceania",
+    "t": "tf",
+    "q": "La est de meridianul de 180° e cu o zi mai târziu decât la vest.",
+    "a": false,
+    "e": "La vest e mai târziu."
+   },
+   {
+    "id": "gro-m5",
+    "at": "antarctica",
+    "sec": "antarctica",
+    "t": "mcq",
+    "q": "Cum se numește tratatul din 1959 care protejează Antarctica?",
+    "o": [
+     "Tratatul Antarctic",
+     "Tratatul Pacificului",
+     "Tratatul Polar"
+    ],
+    "a": 0,
+    "e": "Tratatul Antarctic."
+   },
+   {
+    "id": "gro-m6",
+    "at": "antarctica",
+    "sec": "antarctica",
+    "t": "tf",
+    "q": "Racoviță a petrecut o iarnă în Antarctica.",
+    "a": true,
+    "e": "În expediția „Belgica”, 1897–1899."
+   },
+   {
+    "id": "gro-1",
+    "at": "final",
+    "sec": "australia",
+    "t": "mcq",
+    "q": "Care e capitala Australiei?",
+    "o": [
+     "Sydney",
+     "Melbourne",
+     "Perth",
+     "Canberra"
+    ],
+    "a": 3,
+    "e": "Canberra."
+   },
+   {
+    "id": "gro-2",
+    "at": "final",
+    "sec": "australia",
+    "t": "fill",
+    "q": "Principala paralelă care traversează Australia e Tropicul ___; majoritatea orașelor sunt pe coastele din ___ și est.",
+    "a": [
+     "Capricornului",
+     "sud-est"
+    ],
+    "o": [
+     "Capricornului",
+     "Racului",
+     "sud-est",
+     "nord-vest"
+    ],
+    "e": "Tropicul Capricornului; est și sud-est."
+   },
+   {
+    "id": "gro-3",
+    "at": "final",
+    "sec": "australia",
+    "t": "num",
+    "q": "Două state au 3 100 000 și 2 400 000 de locuitori. Câți au împreună?",
+    "a": 5500000,
+    "e": "3 100 000 + 2 400 000 = 5 500 000."
+   },
+   {
+    "id": "gro-4",
+    "at": "final",
+    "sec": "oceania",
+    "t": "match",
+    "q": "Potrivește tipul de insulă cu exemplul.",
+    "pairs": [
+     [
+      "continentală",
+      "Noua Zeelandă"
+     ],
+     [
+      "coraligenă",
+      "majoritatea din Polinezia"
+     ],
+     [
+      "vulcanică",
+      "Hawaii"
+     ]
+    ],
+    "e": "Cele trei origini."
+   },
+   {
+    "id": "gro-5",
+    "at": "final",
+    "sec": "oceania",
+    "t": "mcq",
+    "q": "Ce pasăre e endemică în Noua Zeelandă?",
+    "o": [
+     "albatrosul",
+     "pinguinul",
+     "kiwi",
+     "cangurul"
+    ],
+    "a": 2,
+    "e": "Kiwi; cangurul e marsupial, nu pasăre."
+   },
+   {
+    "id": "gro-6",
+    "at": "final",
+    "sec": "antarctica",
+    "t": "tf",
+    "q": "Antarctida are populație permanentă numeroasă.",
+    "a": false,
+    "e": "Nu are populație permanentă."
+   },
+   {
+    "id": "gro-7",
+    "at": "final",
+    "sec": "antarctica",
+    "t": "mcq",
+    "q": "Ce acoperă aproape toată Antarctida?",
+    "o": [
+     "deșertul de nisip",
+     "pădurea",
+     "calota glaciară",
+     "savana"
+    ],
+    "a": 2,
+    "e": "Calota glaciară, 98%."
+   },
+   {
+    "id": "gro-8",
+    "at": "final",
+    "sec": "antarctica",
+    "t": "mcq",
+    "q": "În ce perioadă au loc, de obicei, expedițiile în Antarctica?",
+    "o": [
+     "iunie–iulie",
+     "martie–aprilie",
+     "decembrie–ianuarie",
+     "septembrie"
+    ],
+    "a": 2,
+    "e": "Vara emisferei sudice."
+   }
+  ],
+  "unit": "geografie-7-u4"
+ },
+ "australia-unicitate": {
+  "title": "Studiu de caz: unicitatea biogeografică a Australiei",
+  "subject": "Geografie",
+  "url": "geografie-7/australia-unicitate.html",
+  "q": [
+   {
+    "id": "g3o-m1",
+    "at": "izolare",
+    "sec": "izolare",
+    "t": "mcq",
+    "q": "Cam ce parte dintre speciile Australiei a fost cercetată și denumită?",
+    "o": [
+     "aproape toate",
+     "mai mult de jumătate",
+     "30%"
+    ],
+    "a": 2,
+    "e": "Doar 30% din peste 600 000."
+   },
+   {
+    "id": "g3o-m2",
+    "at": "izolare",
+    "sec": "izolare",
+    "t": "tf",
+    "q": "Un organism endemic se găsește natural pe toate continentele.",
+    "a": false,
+    "e": "Endemic = numai într-o anumită regiune."
+   },
+   {
+    "id": "g3o-m3",
+    "at": "izolare",
+    "sec": "izolare",
+    "t": "mcq",
+    "q": "Cum a fost posibilă apariția atâtor specii unice în Australia?",
+    "o": [
+     "prin clima rece din tot continentul",
+     "prin izolare față de celelalte uscaturi",
+     "prin vecinătatea directă cu Asia"
+    ],
+    "a": 1,
+    "e": "Izolarea."
+   },
+   {
+    "id": "g3o-m4",
+    "at": "animale",
+    "sec": "animale",
+    "t": "mcq",
+    "q": "Care dintre aceste animale depune ouă?",
+    "o": [
+     "ornitorincul",
+     "cangurul, din Australia",
+     "koala, din eucalipți"
+    ],
+    "a": 0,
+    "e": "Ornitorincul și echidna."
+   },
+   {
+    "id": "g3o-m5",
+    "at": "animale",
+    "sec": "animale",
+    "t": "tf",
+    "q": "Cangurul e un marsupial.",
+    "a": true,
+    "e": "Își crește puiul într-o pungă."
+   },
+   {
+    "id": "g3o-m6",
+    "at": "animale",
+    "sec": "animale",
+    "t": "mcq",
+    "q": "Ce sunt eucalipții?",
+    "o": [
+     "plante de deșert, fără frunze",
+     "arbori fără frunze iarna",
+     "arbori veșnic verzi, endemici"
+    ],
+    "a": 2,
+    "e": "Peste 800 de specii."
+   },
+   {
+    "id": "g3o-1",
+    "at": "final",
+    "sec": "izolare",
+    "t": "mcq",
+    "q": "Câte specii de plante și animale se estimează în Australia?",
+    "o": [
+     "circa 6 000",
+     "circa 60 000",
+     "peste 600 000",
+     "peste 6 milioane"
+    ],
+    "a": 2,
+    "e": "Peste 600 000."
+   },
+   {
+    "id": "g3o-2",
+    "at": "final",
+    "sec": "izolare",
+    "t": "fill",
+    "q": "Peste jumătate dintre plantele cunoscute sunt ___, adică trăiesc numai în Australia; doar ___ din specii au fost cercetate.",
+    "a": [
+     "endemice",
+     "30%"
+    ],
+    "o": [
+     "endemice",
+     "toxice",
+     "30%",
+     "90%"
+    ],
+    "e": "Endemice; 30% cercetate."
+   },
+   {
+    "id": "g3o-3",
+    "at": "final",
+    "sec": "izolare",
+    "t": "num",
+    "q": "Dintr-o regiune cu 1 000 de specii, 40% sunt cercetate. Câte nu au fost cercetate?",
+    "a": 600,
+    "e": "100% − 40% = 60%; 60% din 1 000 = 600."
+   },
+   {
+    "id": "g3o-4",
+    "at": "final",
+    "sec": "animale",
+    "t": "mcq",
+    "q": "Care dintre animale NU e marsupial?",
+    "o": [
+     "echidna",
+     "koala",
+     "diavolul tasmanian",
+     "cangurul"
+    ],
+    "a": 0,
+    "e": "Echidna depune ouă."
+   },
+   {
+    "id": "g3o-5",
+    "at": "final",
+    "sec": "animale",
+    "t": "match",
+    "q": "Potrivește animalul cu grupa lui.",
+    "pairs": [
+     [
+      "cangur",
+      "marsupial"
+     ],
+     [
+      "ornitorinc",
+      "mamifer care depune ouă"
+     ],
+     [
+      "eucalipt",
+      "arbore veșnic verde"
+     ]
+    ],
+    "e": "Trei exemple din lecție."
+   },
+   {
+    "id": "g3o-6",
+    "at": "final",
+    "sec": "animale",
+    "t": "tf",
+    "q": "Koala trăiește în păduri cu eucalipți.",
+    "a": true,
+    "e": "Și opossumul trăiește acolo."
+   },
+   {
+    "id": "g3o-7",
+    "at": "final",
+    "sec": "animale",
+    "t": "mcq",
+    "q": "Ce ecosistem e cel mai complex ecosistem coraligen din lume?",
+    "o": [
+     "Marea Barieră de Corali",
+     "Marea Roșie, din Orientul Mijlociu",
+     "Marea Neagră, din Europa",
+     "Marea Mediterană, din Europa"
+    ],
+    "a": 0,
+    "e": "Marea Barieră de Corali, lângă țărmul estic."
+   },
+   {
+    "id": "g3o-8",
+    "at": "final",
+    "sec": "animale",
+    "t": "tf",
+    "q": "Diavolul tasmanian trăiește în Tasmania.",
+    "a": true,
+    "e": "Marsupial din Tasmania."
+   }
+  ],
+  "unit": "geografie-7-u4"
+ },
  "brazilia": {
   "title": "Studiu de caz: Brazilia",
   "subject": "Geografie",
@@ -81063,6 +82058,214 @@ window.BANK = {
    }
   ],
   "unit": "geografie-7-u2"
+ },
+ "oceania": {
+  "title": "Oceania: insulele Pacificului",
+  "subject": "Geografie",
+  "url": "geografie-7/oceania.html",
+  "q": [
+   {
+    "id": "g4o-m1",
+    "at": "pozitia",
+    "sec": "pozitia",
+    "t": "mcq",
+    "q": "În ce ocean sunt răspândite insulele Oceaniei?",
+    "o": [
+     "Atlantic",
+     "Pacific",
+     "Indian"
+    ],
+    "a": 1,
+    "e": "Oceanul Pacific."
+   },
+   {
+    "id": "g4o-m2",
+    "at": "pozitia",
+    "sec": "pozitia",
+    "t": "tf",
+    "q": "Oceania are limite exacte, trasate pe hartă.",
+    "a": false,
+    "e": "Nu există o delimitare exactă."
+   },
+   {
+    "id": "g4o-m3",
+    "at": "pozitia",
+    "sec": "pozitia",
+    "t": "mcq",
+    "q": "Care regiune a Oceaniei e cea mai extinsă?",
+    "o": [
+     "Polinezia",
+     "Micronezia",
+     "Melanezia"
+    ],
+    "a": 0,
+    "e": "Polinezia."
+   },
+   {
+    "id": "g4o-m4",
+    "at": "insule",
+    "sec": "insule",
+    "t": "mcq",
+    "q": "Ce origine au insulele arhipelagului Hawaii?",
+    "o": [
+     "coraligenă",
+     "continentală",
+     "vulcanică"
+    ],
+    "a": 2,
+    "e": "Vulcanică."
+   },
+   {
+    "id": "g4o-m5",
+    "at": "insule",
+    "sec": "insule",
+    "t": "tf",
+    "q": "Kiwi e o pasăre endemică din Noua Zeelandă.",
+    "a": true,
+    "e": "Endemică, ca tuatara."
+   },
+   {
+    "id": "g4o-m6",
+    "at": "oameni",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care e cea mai dezvoltată țară din Oceania?",
+    "o": [
+     "Fiji, cu turism",
+     "Nauru, cu fosfați",
+     "Noua Zeelandă"
+    ],
+    "a": 2,
+    "e": "Noua Zeelandă."
+   },
+   {
+    "id": "g4o-m7",
+    "at": "data",
+    "sec": "data",
+    "t": "mcq",
+    "q": "Pe insula X, la vest de 180°, e luni. Ce zi e pe insula Y, la est de 180°?",
+    "o": [
+     "marți",
+     "duminică",
+     "luni, la fel"
+    ],
+    "a": 1,
+    "e": "Estul e cu o zi mai devreme."
+   },
+   {
+    "id": "g4o-1",
+    "at": "final",
+    "sec": "pozitia",
+    "t": "mcq",
+    "q": "Câte insule are, aproximativ, Oceania?",
+    "o": [
+     "circa 100",
+     "circa 1 000",
+     "peste 10 000",
+     "peste 1 milion"
+    ],
+    "a": 2,
+    "e": "Peste 10 000."
+   },
+   {
+    "id": "g4o-2",
+    "at": "final",
+    "sec": "pozitia",
+    "t": "fill",
+    "q": "Cele patru regiuni ale Oceaniei sunt Micronezia, ___, Noua Zeelandă și ___.",
+    "a": [
+     "Melanezia",
+     "Polinezia"
+    ],
+    "o": [
+     "Melanezia",
+     "Polinezia",
+     "Australia",
+     "Indonezia"
+    ],
+    "e": "Melanezia și Polinezia."
+   },
+   {
+    "id": "g4o-3",
+    "at": "final",
+    "sec": "pozitia",
+    "t": "num",
+    "q": "Zona Oceaniei are 80 de milioane km², iar o insulă 8 milioane km². De câte ori e zona mai mare?",
+    "a": 10,
+    "e": "80 : 8 = 10."
+   },
+   {
+    "id": "g4o-4",
+    "at": "final",
+    "sec": "insule",
+    "t": "match",
+    "q": "Potrivește insula cu originea ei.",
+    "pairs": [
+     [
+      "Noua Zeelandă",
+      "continentală"
+     ],
+     [
+      "majoritatea din Polinezia",
+      "coraligenă"
+     ],
+     [
+      "Hawaii",
+      "vulcanică"
+     ]
+    ],
+    "e": "Cele trei origini din manual."
+   },
+   {
+    "id": "g4o-5",
+    "at": "final",
+    "sec": "insule",
+    "t": "mcq",
+    "q": "Ce climă are Noua Zeelandă?",
+    "o": [
+     "tropicală umedă, ca în restul",
+     "temperat-oceanică",
+     "aridă, de deșert",
+     "polară, cu gheață"
+    ],
+    "a": 1,
+    "e": "Restul insulelor au climă tropicală umedă."
+   },
+   {
+    "id": "g4o-6",
+    "at": "final",
+    "sec": "oameni",
+    "t": "tf",
+    "q": "Populația Oceaniei e majoritar băștinașă, dar în Noua Zeelandă majoritari sunt albii.",
+    "a": true,
+    "e": "Aici sunt și cele mai mari orașe."
+   },
+   {
+    "id": "g4o-7",
+    "at": "final",
+    "sec": "oameni",
+    "t": "mcq",
+    "q": "Care sunt cele mai mici state ale Oceaniei?",
+    "o": [
+     "Papua-Noua Guinee și Noua Zeelandă",
+     "Fiji și Samoa",
+     "Nauru și Tuvalu",
+     "Tonga și Palau"
+    ],
+    "a": 2,
+    "e": "Nauru și Tuvalu."
+   },
+   {
+    "id": "g4o-8",
+    "at": "final",
+    "sec": "data",
+    "t": "num",
+    "q": "Pe insula X (la vest de 180°) e sâmbătă. Câte zile mai devreme e la est de 180°?",
+    "a": 1,
+    "e": "La est e cu o zi mai devreme: vineri."
+   }
+  ],
+  "unit": "geografie-7-u4"
  },
  "rd-congo": {
   "title": "Studiu de caz: Republica Democratică Congo",
@@ -115116,4 +116319,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
