@@ -1,0 +1,163 @@
+slug: antarctica
+titlu: "Antarctica: continentul de gheață"
+eticheta: "Geografie · Unitatea 4 · Lecția 3"
+intrebare: "De ce pleacă expedițiile spre Antarctica tocmai în lunile în care Europa are iarnă?"
+intro: "Afli cum a fost descoperită Antarctica, cum arată continentul de sub gheață, ce fel de climă și ce viață are și ce legătură are Racoviță cu ea."
+durata: cam 30 de minute
+descriere: "Antarctica – elemente de identitate geografică (geografie clasa a VII-a): calota glaciară, aisberguri, clima polară, pinguini, stații de cercetare, Tratatul Antarctic, Emil Racoviță."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un uscat alb, văzut de sus, înconjurat de apă, cu un punct în centru și o linie punctată în jur">
+  <circle cx="200" cy="200" r="170" fill="none" stroke="#ffd166" stroke-width="4" stroke-dasharray="12 8"/>
+  <path d="M120 150L170 100L240 105L300 150L320 220L270 290L200 310L130 280L100 215Z" fill="rgba(255,255,255,.8)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="200" cy="200" r="8" fill="#c0392b"/>
+  <path d="M60 330Q80 318 100 330T140 330" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M290 340Q310 328 330 340T370 340" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </svg>
+ghiceste:
+  intrebare: "Cât de groasă e, pe alocuri, calota de gheață care acoperă Antarctica?"
+  variante: "a) cam 40 m · b) cam 400 m · c) peste 4 000 m"
+  raspuns: |
+    **c) Peste 4 000 m.** Calota acoperă aproximativ 98% din continent. Sub ea, uscatul are munți, platouri și depresiuni.
+laborator_start: harta
+sectiuni:
+- id: descoperire
+  titlu: "Cine a descoperit Antarctica"
+  toc: Descoperirea
+  md: |
+    [[lab harta]]
+
+    Antarctica este numele regiunii din jurul **Polului Sud**; înseamnă „opusă Arcticii”. Cuprinde **uscatul propriu-zis** (**Antarctida**) și teritoriile oceanice și insulare din jur, în general în interiorul **Cercului Polar de Sud**.
+
+    Istoria îi consemnează ca descoperitori pe amiralii ruși **Fabian Gottlieb von Bellingshausen** și **Mihail Lazarev**, care au **înconjurat** Antarctica între **1819 și 1821**. Așa au arătat lumii că în emisfera sudică există un uscat întins, idee susținută încă din antichitate de **Aristotel**.
+
+    Alte repere:
+
+    :::cards
+    **1837–1840**: francezul **Dumont d'Urville** pune primul piciorul pe continent
+    **1839–1843**: **James Ross** descoperă Ghețarul de Șelf Ross, Marea Ross, Muntele Erebus și Țara Victoria
+    **1897–1899**: expediția la care participă **Emil Racoviță** petrece prima iarnă întreagă în Antarctica
+    **9 ianuarie 1909**: **Shackleton** descoperă Polul Sud magnetic
+    **14 decembrie 1911**: **Amundsen** ajunge la **Polul Sud geografic**; britanicul **Scott** ajunge pe 17 ianuarie 1912, dar moare pe drumul de întoarcere
+    :::
+
+    Expedițiile au loc mai ales în **decembrie și ianuarie**, fiindcă în emisfera sudică atunci e **vară**, iar zilele sunt lungi.
+
+    :::ordine Pune în ordine explorarea Antarcticii
+    intrebare: Care e ordinea în care s-au petrecut evenimentele?
+    - Amiralii ruși înconjoară Antarctica | Ei arată lumii că în sud există un uscat întins. | 1819
+    - Dumont d'Urville pune piciorul pe continent | Expediția franceză ajunge pe uscat. | 1837
+    - James Ross descoperă Muntele Erebus | Descoperă și Ghețarul de Șelf Ross. | 1839
+    - Expediția cu Racoviță petrece o iarnă întreagă | Prima iarnă întreagă petrecută în Antarctica. | 1897
+    - Amundsen ajunge la Polul Sud geografic | Expediția norvegiană. | 1911
+    :::
+
+    :::curios De ce România e legată de Antarctica
+    **Emil Racoviță**, naturalist român, a fost în expediția „Belgica” (1897–1899) și l-a avut coleg pe **Roald Amundsen**, cuceritorul Polului Sud 12 ani mai târziu. România are astăzi o stație de cercetare, **Law-Racoviță-Negoiță**, în Antarctida de Est.
+    :::
+
+    [[mini]]
+- id: natura
+  titlu: "Gheața, relieful și recordurile"
+  toc: Relieful
+  md: |
+    **Calota glaciară** acoperă aproximativ **98%** din continent și are grosimi care depășesc pe alocuri **4 000 m**. Ghețarii din uscat se prelungesc în apele din jur și formează platforme mari de gheață numite **ghețari de șelf**. Din ele se desprind **aisberguri**: blocuri uriașe de gheață care plutesc.
+
+    Sub gheață, uscatul nu e continuu: are **platouri**, **depresiuni** (unele sub nivelul mării) și **lanțuri muntoase** ale căror vârfuri depășesc frecvent **4 000 m**. **Altitudinea medie** a uscatului de sub calotă e de **2 165 m**, **cea mai mare dintre toate continentele**. Singurul vulcan activ din Antarctica e **Erebus** (3 794 m), în ghețarul de șelf Ross, cel mai sudic vulcan de pe Terra.
+
+    :::cards
+    **Cea mai mare altitudine medie**: 2 165 m
+    **Cea mai mare ariditate**
+    **Singurul continent acoperit de o calotă glaciară**
+    **Fără populație permanentă**
+    :::
+
+    :::rezolvat Exemplu rezolvat: amplitudinea termică
+    La o stație de pe coastă, luna cea mai caldă are +1 °C, iar cea mai rece −7 °C. Care e amplitudinea termică anuală?
+    - Amplitudinea = temperatura maximă − temperatura minimă.
+    - 1 − (−7) = 1 + 7.
+    - Rezultat: **8 °C**.
+    :::
+
+    :::randul Rândul tău: în interiorul continentului
+    La o stație din interior, luna cea mai caldă are −28 °C, iar cea mai rece −60 °C. Care e amplitudinea termică anuală?
+    raspuns: 32 | °C
+    indiciu: Scazi temperatura minimă din cea maximă: −28 − (−60).
+    rezolvare: −28 + 60 = **32 °C**.
+    :::
+
+    :::sci Ce știe știința azi: ce spune manualul despre „întindere”
+    Manualul numără printre recorduri „cea mai mică întindere”. Dar ca suprafață, Antarctida (circa 14 milioane km²) e mai mare decât Europa și decât Australia. Dacă la test apare formularea din manual, scrie ce se cere acolo, dar știi că după suprafață Antarctida e al cincilea continent.
+    :::
+
+    :::sci Ce știe știința azi: cea mai mică temperatură măsurată
+    La stația **Vostok**, pe 21 iulie 1983, s-a înregistrat **−89,2 °C**, cea mai scăzută temperatură măsurată vreodată pe Terra. Sub gheața din zonă există și un lac, **lacul Vostok**, la 3 500 m sub gheață.
+    :::
+
+    [[mini]]
+- id: clima
+  titlu: "Clima, viața și Tratatul Antarctic"
+  toc: Clima și viața
+  md: |
+    **Clima polară** a Antarcticii e cea mai aspră: temperaturi predominant **negative**, **precipitații reduse** (50–200 mm/an) și **vânturi puternice** (lângă coaste pot depăși 300 km/h).
+
+    **Vegetația** e formată numai din organisme simple: **alge**, **mușchi**, **licheni**. **Fauna** trăiește mai ales pe țărmuri și în apele din jur: păsări (**pinguini**, **albatroși**, **pescăruși**), mamifere (**foci**, **balene**) și pești.
+
+    **Antarctida** e continentul **nelocuit**, fără populație permanentă. Există doar **stațiuni de cercetare** ocupate temporar de oameni de știință.
+
+    Resursele de subsol (cărbuni, uraniu, sulf, cupru, petrol) nu sunt exploatate: prin **Tratatul Antarctic** (1959), Antarctica e „zonă specială de conservare” și „bază de cercetări științifice în scopuri pașnice”. Șapte state și-au declarat pretenții asupra unor teritorii, uneori suprapuse, dar acestea nu sunt recunoscute pe plan mondial.
+
+    :::sortare Ce animal sau plantă trăiește în Antarctica?
+    cutii: trăiește în Antarctica | nu trăiește în Antarctica
+    - pinguin | 1 | Pe țărmuri și în ape.
+    - foca | 1 | Mamifer marin.
+    - lichen | 1 | Organism simplu, rezistent la frig.
+    - mușchi | 1 | Vegetație simplă.
+    - cangur | 2 | Trăiește în Australia.
+    - palmier | 2 | Plantă de climă caldă.
+    - urs polar | 2 | Trăiește în Arctica, nu în Antarctica.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Antarctica** = regiunea din jurul **Polului Sud**; uscatul se numește **Antarctida**."
+- "Descoperită în **1819–1821** de **Bellingshausen** și **Lazarev**; **Racoviță** a petrecut o iarnă întreagă (1897–1899); **Amundsen** a ajuns la pol în **1911**."
+- "**Calota glaciară**: circa **98%** din continent, peste **4 000 m** grosime; **aisberguri**, **ghețari de șelf**."
+- "**Altitudine medie** 2 165 m, cea mai mare; vulcanul activ **Erebus**."
+- "Clima **polară**, vegetație cu **alge**, **mușchi**, **licheni**; **pinguini**, **foci**; **fără populație permanentă**."
+- "**Tratatul Antarctic** (1959): doar cercetare, pentru scopuri pașnice."
+greseli:
+- ["Antarctica e un continent cu locuitori permanenți.", "Nu are populație permanentă, doar oameni de știință, temporar."]
+- ["Ursul polar trăiește în Antarctica.", "Ursul polar trăiește în Arctica; în Antarctica trăiesc pinguini, foci, balene."]
+- ["Antarctica e un continent cu ploi dese.", "Are precipitații foarte reduse (50–200 mm/an): e un continent foarte arid."]
+- ["Expedițiile polare au loc în iunie–iulie.", "Au loc în decembrie–ianuarie, când e vară în emisfera sudică."]
+glosar:
+- [Antarctida, "uscatul propriu-zis al Antarcticii, sub gheață"]
+- [calotă glaciară, "pătură groasă de gheață care acoperă uscatul"]
+- [ghețar de șelf, "platformă de gheață care se întinde pe apă"]
+- [aisberg, "bloc uriaș de gheață plutitor"]
+- [lichen, "organism simplu, rezistent la frig"]
+- [amplitudine termică, "diferența dintre temperatura maximă și cea minimă"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a, Unitatea 4, Lecția 3."
+- "[Law-Racoviță-Negoiță Station](https://en.wikipedia.org/wiki/Law-Racovi%C8%9B%C4%83-Negoi%C8%9B%C4%83_Station) (Wikipedia): stația României în Antarctida de Est."
+- "[Lowest temperature recorded on Earth](https://wmo.int/asu-map?map=Temp_020) (WMO): −89,2 °C la Vostok, 21 iulie 1983."
+- "[Antarctica](https://www.britannica.com/place/Antarctica) (Britannica): suprafața Antarcticii, circa 14 milioane km²."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [australia-oceania-recapitulare.html, "Recapitularea unității"]
+intrebari:
+- {id: g5o-m1, at: descoperire, sec: descoperire, t: mcq, q: "Ce înseamnă „Antarctica”?", o: ["ținutul pinguinilor", "opusă Arcticii", "continentul alb"], a: 1, e: "Opusă Arcticii."}
+- {id: g5o-m2, at: descoperire, sec: descoperire, t: tf, q: "Expedițiile polare au loc mai ales în decembrie și ianuarie.", a: true, e: "Atunci e vară în emisfera sudică."}
+- {id: g5o-m3, at: descoperire, sec: descoperire, t: mcq, q: "Cine a ajuns primul la Polul Sud geografic?", o: ["Roald Amundsen", "Robert Scott", "Ernest Shackleton"], a: 0, e: "Amundsen, în 1911."}
+- {id: g5o-m4, at: natura, sec: natura, t: mcq, q: "Ce acoperă aproximativ 98% din Antarctida?", o: ["tundra", "pădurea de conifere", "calota glaciară"], a: 2, e: "Calota glaciară."}
+- {id: g5o-m5, at: natura, sec: natura, t: tf, q: "Erebus este singurul vulcan activ din Antarctica.", a: true, e: "3 794 m, în ghețarul de șelf Ross."}
+- {id: g5o-m6, at: clima, sec: clima, t: mcq, q: "Ce tratat protejează Antarctica?", o: ["Tratatul de la Roma, din 1957", "Tratatul Antarctic, din 1959", "Tratatul din Trianon, din 1920"], a: 1, e: "Tratatul Antarctic (1959)."}
+- {id: g5o-m7, at: clima, sec: clima, t: tf, q: "În Antarctida există populație permanentă.", a: false, e: "Doar cercetători, temporar."}
+- {id: g5o-1, at: final, sec: descoperire, t: mcq, q: "Cine a participat la expediția care a petrecut prima iarnă întreagă în Antarctica (1897–1899)?", o: ["Emil Racoviță", "Roald Amundsen singur", "Dumont d'Urville", "Aristotel"], a: 0, e: "Emil Racoviță, naturalistul expediției „Belgica”; la bord era și Amundsen."}
+- {id: g5o-2, at: final, sec: descoperire, t: match, q: "Potrivește exploratorul cu fapta lui.", pairs: [["Bellingshausen și Lazarev", "înconjoară Antarctica"], ["Dumont d'Urville", "pune piciorul pe continent"], ["Amundsen", "ajunge la Polul Sud geografic"]], e: "Fapte din cronologia lecției."}
+- {id: g5o-3, at: final, sec: natura, t: mcq, q: "Cum se numesc blocurile uriașe de gheață care se desprind din ghețarii de șelf?", o: ["gheizere, ca în Islanda", "favelas, din Brazilia", "wadi-uri, din deșert", "aisberguri"], a: 3, e: "Aisberguri."}
+- {id: g5o-4, at: final, sec: natura, t: fill, q: "Antarctica are cea mai ___ altitudine medie dintre continente, de 2 165 m, și e acoperită de o ___ glaciară.", a: ["mare", "calotă"], o: ["mare", "mică", "calotă", "câmpie"], e: "Cea mai mare altitudine medie; calotă glaciară."}
+- {id: g5o-5, at: final, sec: natura, t: num, q: "La o stație, luna cea mai caldă are −10 °C și cea mai rece −45 °C. Care e amplitudinea termică anuală, în °C?", a: 35, e: "−10 − (−45) = 35."}
+- {id: g5o-6, at: final, sec: clima, t: mcq, q: "Din ce e formată vegetația Antarcticii?", o: ["păduri de conifere rare", "alge, mușchi și licheni", "ierburi înalte, de savană", "arbuști cu flori mici"], a: 1, e: "Organisme simple."}
+- {id: g5o-7, at: final, sec: clima, t: tf, q: "În Antarctica se desfășoară activități economice intense, de exploatare a subsolului.", a: false, e: "Tratatul Antarctic le interzice: doar cercetare pașnică."}
+- {id: g5o-8, at: final, sec: clima, t: mcq, q: "Cum este clima Antarcticii?", o: ["polară, cu precipitații foarte reduse", "temperat-continentală, cu veri calde", "ecuatorială, cu ploi zilnice", "mediteraneană, cu veri uscate"], a: 0, e: "Polară: frig, precipitații de 50–200 mm/an, vânturi puternice."}

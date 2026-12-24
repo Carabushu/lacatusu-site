@@ -1,0 +1,144 @@
+slug: australia-natura
+titlu: "Australia: poziție, relief, climă și ape"
+eticheta: "Geografie · Unitatea 4 · Lecția 1 (partea A)"
+intrebare: "De ce nu ajung ploile Pacificului până în inima unui continent înconjurat de ape?"
+intro: "Afli unde e Australia pe Glob, cum arată relieful ei de la vest la est, ce fel de climă are și de ce are atât de puține râuri."
+durata: cam 25 de minute
+descriere: "Australia, caracterizare fizico-geografică (geografie clasa a VII-a): poziție, puncte extreme, relief, climă aridă, deșerturi, fluviul Murray, lacul Eyre."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Conturul simplificat al Australiei, cu o linie punctată la Tropicul Capricornului și valuri în jur">
+  <path d="M80 190L90 140L150 110L200 120L240 60L270 110L330 150L350 220L320 290L260 320L200 300L130 310L90 260Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M30 240H370" stroke="#ffd166" stroke-width="4" stroke-dasharray="12 8"/>
+  <path d="M225 345L245 355L270 348L285 358" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M30 330Q50 318 70 330T110 330" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M300 60Q320 48 340 60T380 60" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <text x="36" y="230" fill="#fff" font-size="18" font-weight="700">Tropic</text>
+  </svg>
+ghiceste:
+  intrebare: "Ce parte din suprafața Australiei are climă aridă sau semiaridă (foarte uscată)?"
+  variante: "a) cam o zecime · b) peste 40% · c) aproape totul, peste 90%"
+  raspuns: |
+    **b) Peste 40%.** Interiorul e deșertic și semideșertic, dar fațada pacifică, nordul și sudul au climă mai umedă.
+laborator_start: harta
+sectiuni:
+- id: pozitia
+  titlu: "Unde e Australia"
+  toc: Poziția
+  md: |
+    [[lab harta]]
+
+    Australia e **cel mai mic continent** al Terrei (**7,68 milioane km²**). E așezată în **emisfera sudică**, la **sud-est de Asia**, și e străbătută de **Tropicul Capricornului**.
+
+    Uscatul e înconjurat în întregime de **mări și oceane**: la **vest** și la **sud** de **Oceanul Indian**, la **est** de **Oceanul Pacific**. Țărmurile sunt, în general, **puțin crenelate**, cu câteva golfuri (**Golful Carpentaria** în nord, **Marele Golf Australian** în sud), peninsule (**Peninsula York**) și insule, cea mai mare fiind **Tasmania** (de origine continentală). Țărmul estic e însoțit de **Marea Barieră de Corali**.
+
+    :::cards
+    **Nord**: Capul York, 10°41′ lat. S
+    **Sud**: Capul Wilson, 39°08′ lat. S
+    **Vest**: Steep Point, 113°09′ long. E
+    **Est**: Capul Byron, 153°38′ long. E
+    :::
+
+    :::rezolvat Exemplu rezolvat: pe câte grade de latitudine se întinde Australia
+    Între Capul York (10°41′ S) și Capul Wilson (39°08′ S), câte grade de latitudine are continentul?
+    - Ambele puncte sunt în emisfera sudică, deci scazi: 39°08′ − 10°41′.
+    - Minutele: 8′ − 41′ nu se poate, împrumuți un grad: 38°68′ − 10°41′.
+    - 38° − 10° = 28° și 68′ − 41′ = 27′.
+    - Rezultat: **28°27′** de latitudine.
+    :::
+
+    :::randul Rândul tău: întinderea unei insule
+    O insulă se întinde între 40° S și 43°30′ S. Câte minute de arc are întinderea ei pe latitudine?
+    raspuns: 210 | minute
+    indiciu: Scazi 40° din 43°30′ și transformi gradele în minute (1° = 60′).
+    rezolvare: 43°30′ − 40° = 3°30′ = 3 × 60′ + 30′ = **210′**.
+    :::
+
+    :::curios De ce sunt nisipurile deșerturilor australiene roșii?
+    Bobul de nisip e acoperit de un strat subțire de **oxizi de fier** (rugină). De aceea, în majoritatea deșerturilor australiene nisipul are culoarea roșie.
+    :::
+
+    [[mini]]
+- id: relief
+  titlu: "Relieful și clima"
+  toc: Relief și climă
+  md: |
+    Cea mai mare parte a Australiei e un rest al vechiului continent **Gondwana**, de aceea relieful are **altitudini mici**: maximum **2 228 m** (Vârful Kosciuszko), iar în zona **Lacului Eyre** terenul coboară până la circa **12 m sub nivelul oceanului**.
+
+    De la **vest spre est** relieful are patru mari unități:
+
+    :::cards
+    **Podiș foarte vechi**, cu sectoare mai înalte în nord și vest, munți insulari în est, întinse suprafețe deșertice
+    **Câmpia Nullarbor**, la sud: netedă, semiaridă, cu relief **carstic**
+    **Zona depresionară centrală**: câmpii (Marele Bazin Artezian)
+    **Cordiliera Australiană**: sistem montan în lungul coastelor pacifice
+    :::
+
+    **Clima** e în cea mai mare parte **caldă**, fiindcă pe ea o modelează poziția geografică, circulația atmosferei, relieful și curenții oceanici. Tipurile de climă: **subecuatorială** în nord, **tropical-aridă și semiaridă** în centru și vest, **tropical-umedă** pe fațada pacifică, **subtropicală** în sud și **temperat-oceanică** în Tasmania.
+
+    **Munții din est** opresc masele de aer umed venite dinspre Pacific, așa că ele nu ajung în interior. De aceea peste **40%** din suprafață are climă **aridă și semiaridă**.
+
+    :::sci Ce știe știința azi: un lac care se umple rar
+    Lacul Eyre e un lac **sărat**, aproape mereu fără apă. În secolul trecut s-a umplut complet doar de trei ori, iar după fiecare umplere îi trebuie circa doi ani ca să se usuce din nou. Ploile bogate din octombrie 2022 – aprilie 2023 l-au alimentat parțial.
+    :::
+
+    [[mini]]
+- id: ape
+  titlu: "Apele și învelișul biogeografic"
+  toc: Apele
+  md: |
+    Rețeaua de ape e **săracă**: pe circa **două treimi** din țară există regiuni **areice** (fără ape curgătoare spre ocean) și **endoreice** (ape care nu ajung la ocean), cum e cea din jurul **Lacului Eyre**, cu cursuri temporare numite **creek-uri**.
+
+    Cele mai importante ape: fluviul **Murray** (navigabil doar circa 6 luni pe an, când cerințele de apă pentru irigații sunt mai mici) și **Darling**, cel mai mare afluent al său. Lacurile naturale sunt, în mare parte, **sărate**. Există și **lacuri antropice** (făcute de oameni), pentru hidroenergie și irigații, ca **Lacul Argyle**, cel mai mare rezervor de apă dulce al Australiei, făcut prin bararea râului Ord. Sub pământ sunt importante **acumulări de ape subterane**.
+
+    **Învelișul biogeografic** urmează clima: **păduri tropicale** și **savane** în nord și pe coasta estică, **păduri subtropicale și temperate** în sud-est și în Tasmania, **vegetație de deșert și semideșert** în interior (acolo apare **scrub-ul**, arbuști și plante spinoase rezistente la secetă).
+
+    :::sortare Ce climă are fiecare zonă?
+    cutii: aridă sau semiaridă | caldă și umedă | temperată
+    - centrul și vestul continentului | 1 | Tropical-aridă și semiaridă, cu deșerturi.
+    - interiorul din jurul Lacului Eyre | 1 | Regiune endoreică, foarte uscată.
+    - nordul îndepărtat | 2 | Climă subecuatorială, cu ploi.
+    - coasta pacifică | 2 | Tropical-umedă.
+    - Tasmania | 3 | Temperat-oceanică.
+    - sudul continentului | 3 | Climă subtropicală sau temperată.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Australia e **cel mai mic continent** (7,68 mil. km²), în **emisfera sudică**, străbătut de **Tropicul Capricornului**."
+- "Țărmuri **puțin crenelate**; cea mai mare insulă e **Tasmania**; la est e **Marea Barieră de Corali**."
+- "Relief de la vest la est: **podiș vechi**, **zonă depresionară centrală**, **Cordiliera Australiană**; origine în **Gondwana**."
+- "Peste **40%** din suprafață are climă **aridă și semiaridă**, fiindcă munții din est opresc aerul umed din Pacific."
+- "Ape puține: regiuni **areice** și **endoreice**, **creek-uri**; ape importante: **Murray** și **Darling**, **Lacul Eyre**."
+greseli:
+- ["Australia e un continent bogat în ape curgătoare.", "Rețeaua de ape e foarte redusă: două treimi din țară nu au scurgere spre ocean."]
+- ["Lacul Eyre e mereu plin cu apă dulce.", "E sărat și aproape mereu fără apă; se umple foarte rar."]
+- ["Australia e în emisfera nordică, lângă Asia.", "E în întregime în emisfera sudică, la sud-est de Asia."]
+- ["Relieful Australiei e foarte înalt.", "Altitudinea maximă e 2 228 m: relieful e în cea mai mare parte jos."]
+glosar:
+- [Gondwana, "vechiul continent din care face parte Australia"]
+- [carstic, "relief format prin dizolvarea calcarului de către apă"]
+- [creek, "curs de apă temporar din Australia"]
+- [areic, "fără ape curgătoare spre ocean"]
+- [endoreic, "cu ape care nu ajung la ocean"]
+- [scrub, "arbuști și plante spinoase rezistente la secetă"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a, Unitatea 4, Lecția 1, partea A."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [australia-oamenii.html, "Lecția următoare: Australia – oamenii și economia"]
+intrebari:
+- {id: g1o-m1, at: pozitia, sec: pozitia, t: mcq, q: "Ce linie imaginară traversează Australia?", o: ["Ecuatorul, în nordul țării", "Tropicul Racului, în nord", "Tropicul Capricornului"], a: 2, e: "Tropicul Capricornului, în emisfera sudică."}
+- {id: g1o-m2, at: pozitia, sec: pozitia, t: tf, q: "Australia este înconjurată în întregime de mări și oceane.", a: true, e: "Vest și sud: Oceanul Indian; est: Oceanul Pacific."}
+- {id: g1o-m3, at: pozitia, sec: pozitia, t: mcq, q: "Care e cea mai mare insulă din apropierea Australiei, de origine continentală?", o: ["Tasmania", "Noua Zeelandă", "Fiji"], a: 0, e: "Tasmania, în sud."}
+- {id: g1o-m4, at: relief, sec: relief, t: mcq, q: "Din ce vechi continent face parte cea mai mare parte a Australiei?", o: ["Pangeea", "Laurasia", "Gondwana"], a: 2, e: "Gondwana."}
+- {id: g1o-m5, at: relief, sec: relief, t: tf, q: "Munții din est lasă aerul umed din Pacific să ajungă în interiorul Australiei.", a: false, e: "Îl opresc, de aceea interiorul e arid."}
+- {id: g1o-m6, at: ape, sec: ape, t: mcq, q: "Cum se numesc cursurile de apă temporare din Australia?", o: ["creek-uri", "wadi-uri, ca în Sahara", "fiorduri, ca în Norvegia"], a: 0, e: "Creek-uri; wadi sunt în Sahara."}
+- {id: g1o-m7, at: ape, sec: ape, t: tf, q: "Lacul Eyre e un lac sărat, de obicei fără apă.", a: true, e: "Se umple foarte rar."}
+- {id: g1o-1, at: final, sec: pozitia, t: mcq, q: "Ce loc ocupă Australia între continente, după suprafață?", o: ["cel mai întins continent", "cel mai mic continent", "al doilea ca mărime", "al treilea ca mărime"], a: 1, e: "Cel mai mic continent: 7,68 mil. km²."}
+- {id: g1o-2, at: final, sec: pozitia, t: fill, q: "Australia e în emisfera ___ și e străbătută de Tropicul ___.", a: ["sudică", "Capricornului"], o: ["sudică", "nordică", "Capricornului", "Racului"], e: "Emisfera sudică, Tropicul Capricornului."}
+- {id: g1o-3, at: final, sec: pozitia, t: num, q: "Un continent are punctul nordic la 10° S și cel sudic la 35° S. Pe câte grade de latitudine se întinde?", a: 25, e: "35 − 10 = 25 de grade."}
+- {id: g1o-4, at: final, sec: relief, t: mcq, q: "Cum e relieful Australiei de la vest la est?", o: ["munți înalți, apoi câmpie, apoi podiș", "cordilieră înaltă, podiș, câmpie joasă", "câmpie întinsă, deșert, podiș vechi", "podiș vechi, câmpii centrale, cordilieră"], a: 3, e: "Podiș vechi în vest, câmpii în centru, Cordiliera Australiană în est."}
+- {id: g1o-5, at: final, sec: relief, t: tf, q: "Altitudinea maximă din Australia este de peste 5 000 m.", a: false, e: "Maximum 2 228 m (Kosciuszko)."}
+- {id: g1o-6, at: final, sec: relief, t: match, q: "Potrivește unitatea de relief cu locul ei.", pairs: [["Cordiliera Australiană", "în est, în lungul coastei pacifice"], ["Câmpia Nullarbor", "în sud, cu relief carstic"], ["Podișul foarte vechi", "în vest și în nord"]], e: "Cele trei trepte din manual."}
+- {id: g1o-7, at: final, sec: ape, t: mcq, q: "Cum se numește cel mai mare afluent al fluviului Murray?", o: ["Darling", "râul Ord", "Lacul Argyle", "Lacul Eyre"], a: 0, e: "Darling; Ord e râul barat pentru Lacul Argyle."}
+- {id: g1o-8, at: final, sec: ape, t: tf, q: "Lacul Argyle este un lac antropic.", a: true, e: "E făcut prin bararea râului Ord."}

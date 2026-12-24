@@ -1,0 +1,140 @@
+slug: australia-oamenii
+titlu: "Australia: stat, oameni și economie"
+eticheta: "Geografie · Unitatea 4 · Lecția 1 (partea B)"
+intrebare: "Cum poate un continent întreg să fie un singur stat, dar să aibă mai puțini locuitori decât un oraș mare?"
+intro: "Afli cum e organizată Australia, cine trăiește aici, unde sunt orașele mari și din ce trăiește țara."
+durata: cam 25 de minute
+descriere: "Australia – stat federal (geografie clasa a VII-a): populație, aborigeni, multiculturalism, orașe (Sydney, Melbourne, Canberra), economie."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Contur de continent cu șase puncte pe coastă, pentru orașe, și un punct în interior">
+  <path d="M80 190L90 140L150 110L200 120L240 60L270 110L330 150L350 220L320 290L260 320L200 300L130 310L90 260Z" fill="rgba(255,255,255,.22)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="335" cy="210" r="10" fill="#ffd166"/><circle cx="318" cy="262" r="10" fill="#ffd166"/><circle cx="330" cy="150" r="9" fill="#ffd166"/>
+  <circle cx="95" cy="240" r="8" fill="#ffd166"/><circle cx="240" cy="300" r="8" fill="#ffd166"/><circle cx="305" cy="240" r="8" fill="#fff"/>
+  </svg>
+ghiceste:
+  intrebare: "Câți locuitori are Australia, țara de pe cel mai mic continent (2023)?"
+  variante: "a) cam 2,6 milioane · b) cam 26 de milioane · c) cam 260 de milioane"
+  raspuns: |
+    **b) Cam 26 de milioane** (26,4 milioane în 2023). E un număr mic pentru o țară foarte întinsă, așa că densitatea e mică.
+laborator_start: harta
+sectiuni:
+- id: stat
+  titlu: "Un continent, un singur stat"
+  toc: Statul
+  md: |
+    [[lab harta]]
+
+    Australia e **unicul continent ocupat de un singur stat**, cu numele oficial **Uniunea Australiană** (pe scurt, Australia). A fost în întregime **colonie britanică**. După forma de guvernare e **monarhie**, iar ca organizare e **stat federal**: **șase state** (provincii) și **două teritorii**.
+
+    :::cards
+    **Capitala**: Canberra, cel mai mare oraș din interior
+    **Populație**: 26,4 milioane de locuitori (2023)
+    **Locul 6** în lume după suprafață
+    **Neuniform repartizată**: aglomerat în est și sud-est
+    :::
+
+    :::rezolvat Exemplu rezolvat: densitatea medie
+    Australia are 26,4 milioane de locuitori pe 7,68 milioane km². Care e densitatea medie, rotunjită la întreg?
+    - Densitatea = populația : suprafața.
+    - 26,4 : 7,68 ≈ 3,4.
+    - Rotunjit: **3 loc./km²**. E foarte mică, fiindcă interiorul deșertic e aproape nelocuit.
+    :::
+
+    :::randul Rândul tău: două orașe împreună
+    Brisbane are 2,54 milioane de locuitori, iar Perth 2,20 milioane. Câți milioane de locuitori au cele două orașe împreună?
+    raspuns: 4,74 | milioane
+    indiciu: Aduni cele două numere.
+    rezolvare: 2,54 + 2,20 = **4,74 milioane**.
+    :::
+
+    [[mini]]
+- id: populatie
+  titlu: "Populația și orașele"
+  toc: Populația
+  md: |
+    Australia e o țară **multietnică**. Cei mai vechi locuitori sunt **aborigenii**, cu o continuitate de peste **60 000 de ani**, dar azi sunt doar **3,2%** din populație. La ei s-au adăugat **coloniștii britanici**, stabiliți aici la sfârșitul secolului al XVIII-lea, apoi numeroși **imigranți europeni și asiatici** (mai ales în secolul XX): britanici, chinezi, indieni, italieni, greci, vietnamezi, arabi.
+
+    Diversitatea se vede în **limbi** (limba oficială e engleza, dar se vorbesc peste **200 de limbi și dialecte**; după engleză, cele mai vorbite sunt mandarina, araba și vietnameza) și în **religii** (peste 100). De aceea Australia e o țară **multiculturală**.
+
+    **86,6%** dintre australieni trăiesc **în orașe**, mai ales pe fațada pacifică. Sunt **cinci orașe cu peste un milion de locuitori**:
+
+    | Oraș | Populație (mil. loc.) |
+    |---|---|
+    | Melbourne | 4,92 |
+    | Sydney | 4,89 |
+    | Brisbane | 2,54 |
+    | Perth | 2,20 |
+    | Adelaide | 1,39 |
+
+    **Melbourne** e cel mai mare oraș ca populație (capitala statului Victoria), **Sydney** e cel mai important centru **economic și comercial**, iar **Canberra** e capitala țării și cel mai mare oraș din interior.
+
+    :::sortare Ce oraș australian e descris?
+    cutii: Sydney | Melbourne | Canberra
+    - cel mai important centru economic și comercial | 1 | Port la Pacific, în Noua Galie de Sud.
+    - capitala statului Victoria | 2 | Cel mai mare oraș ca populație.
+    - capitala țării | 3 | Oraș din interior.
+    - cel mai mare oraș din interiorul continentului | 3 | Canberra.
+    - aproape 5 milioane de locuitori, pe coasta de sud-est | 2 | Melbourne are 4,92 milioane.
+    - aproape 5 milioane de locuitori, pe coasta pacifică | 1 | Sydney are 4,89 milioane.
+    :::
+
+    :::ro În România: câți locuitori are Bucureștiul?
+    Municipiul București, cel mai mare oraș al țării noastre, a avut la recensământul din 2021 peste 1,7 milioane de locuitori: mai mult decât Adelaide (1,39 milioane), dar mai puțin decât Perth (2,20 milioane).
+    :::
+
+    [[mini]]
+- id: economie
+  titlu: "Economia"
+  toc: Economia
+  md: |
+    După **1990**, Australia s-a dezvoltat puternic și are astăzi o **economie de piață avansată și competitivă** (circa **1,7%** din economia mondială). E o țară **foarte bogată în resurse**: minereuri **feroase și neferoase** și **combustibili fosili**. De aceea sunt dezvoltate **industria extractivă** și ramurile prelucrătoare (metalurgică, chimică, textilă, alimentară).
+
+    **Agricultura** se bazează pe **creșterea animalelor** (ovine, bovine). Se cultivă atât plante **tropicale** (bananieri, ananași), cât și plante de pe celelalte continente (grâu, pomi fructiferi, viță-de-vie): clima variază mult de la nord la sud.
+
+    Cel mai important sector sunt **serviciile**: **transporturile**, **turismul** și **comerțul**. Rețeaua de drumuri nu e foarte densă, fiindcă marile spații din interior sunt aproape nelocuite.
+
+    :::box De ce se cultivă și bananieri, și grâu?
+    Australia are climă **subecuatorială** în nord și **subtropicală** sau **temperată** în sud. Plantele tropicale cresc unde e cald tot anul, iar grâul și viața-de-vie, în zonele temperate.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "Australia e **unicul continent** ocupat de **un singur stat**: **monarhie** și **stat federal** (6 state și 2 teritorii); capitala e **Canberra**."
+- "Populația: **26,4 milioane** (2023), **neuniform** repartizată; **aborigenii** sunt **3,2%**, cu peste 60 000 de ani pe continent."
+- "Țară **multiculturală**: peste **200 de limbi**, peste **100 de religii**; limba oficială e **engleza**."
+- "**86,6%** din populație trăiește în **orașe**, mai ales în est și sud-est: **Melbourne**, **Sydney**, **Brisbane**, **Perth**, **Adelaide**."
+- "Economie **dezvoltată**: **industrie extractivă**, **creșterea animalelor**, iar sectorul principal sunt **serviciile**."
+greseli:
+- ["Capitala Australiei e Sydney.", "Capitala e Canberra; Sydney e centrul economic și comercial."]
+- ["Cei mai mulți australieni sunt aborigeni.", "Aborigenii sunt doar 3,2% din populație."]
+- ["Populația Australiei e răspândită uniform.", "E concentrată în orașele din est și sud-est."]
+- ["Australia are mai multe state independente, ca Africa.", "E un singur stat federal, cu șase state și două teritorii."]
+glosar:
+- [aborigeni, "populația băștinașă a Australiei"]
+- [federal, "stat format din state sau provincii cu autonomie, unite într-un singur stat"]
+- [multietnic, "cu mai multe etnii"]
+- [multiculturală, "cu mai multe culturi, limbi și religii"]
+- [monarhie, "stat condus de un rege sau o regină"]
+- [metropolă, "oraș foarte mare"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a, Unitatea 4, Lecția 1, partea B (date: Australian Bureau of Statistics, 2023)."
+- "Recensământul din 2021 (INS): populația municipiului București, peste 1,7 milioane."
+- "Densitatea medie e calculată de noi, din populația și suprafața din lecție."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [australia-unicitate.html, "Lecția următoare: unicitatea biogeografică australiană"]
+intrebari:
+- {id: g2o-m1, at: stat, sec: stat, t: mcq, q: "Câte state și câte teritorii are federația australiană?", o: ["opt state și un teritoriu", "șase state și două teritorii", "două state și șase teritorii"], a: 1, e: "Șase state și două teritorii."}
+- {id: g2o-m2, at: stat, sec: stat, t: tf, q: "Australia este singurul continent ocupat de un singur stat.", a: true, e: "Uniunea Australiană."}
+- {id: g2o-m3, at: populatie, sec: populatie, t: mcq, q: "Ce pondere au aborigenii în populația Australiei?", o: ["aproape jumătate", "3,2%", "peste 20%"], a: 1, e: "Doar 3,2%, deși sunt cei mai vechi locuitori."}
+- {id: g2o-m4, at: populatie, sec: populatie, t: mcq, q: "Care e capitala Australiei?", o: ["Melbourne", "Sydney", "Canberra"], a: 2, e: "Canberra."}
+- {id: g2o-m5, at: economie, sec: economie, t: mcq, q: "Care e cel mai important sector economic al Australiei?", o: ["serviciile", "industria textilă", "agricultura"], a: 0, e: "Serviciile: transporturi, turism, comerț."}
+- {id: g2o-m6, at: economie, sec: economie, t: tf, q: "Agricultura australiană se bazează în principal pe creșterea animalelor.", a: true, e: "Ovine și bovine."}
+- {id: g2o-1, at: final, sec: stat, t: mcq, q: "Cum se numește oficial statul Australia?", o: ["Republica Australiană", "Federația Pacificului", "Uniunea Australiană", "Regatul Oceaniei"], a: 2, e: "Uniunea Australiană."}
+- {id: g2o-2, at: final, sec: stat, t: fill, q: "După forma de guvernare, Australia e o ___, iar ca organizare e un stat ___.", a: ["monarhie", "federal"], o: ["monarhie", "republică", "federal", "unitar"], e: "Monarhie și stat federal."}
+- {id: g2o-3, at: final, sec: stat, t: num, q: "O țară are 30 de milioane de locuitori pe 6 milioane km². Câți loc./km² are?", a: 5, e: "30 : 6 = 5."}
+- {id: g2o-4, at: final, sec: populatie, t: mcq, q: "Ce procent din australieni trăiește în orașe?", o: ["cam 30%", "cam 55%", "aproape 87%", "aproape 100%"], a: 2, e: "86,6%."}
+- {id: g2o-5, at: final, sec: populatie, t: match, q: "Potrivește orașul cu descrierea.", pairs: [["Sydney", "cel mai important centru economic și comercial"], ["Melbourne", "cel mai mare oraș ca populație"], ["Canberra", "capitala țării, în interior"]], e: "Trei orașe din manual."}
+- {id: g2o-6, at: final, sec: populatie, t: tf, q: "Populația Australiei e răspândită uniform pe tot continentul.", a: false, e: "Interiorul deșertic e aproape nelocuit; orașele sunt în est și sud-est."}
+- {id: g2o-7, at: final, sec: economie, t: mcq, q: "Ce resurse sunt abundente în Australia?", o: ["doar apă dulce", "doar lemn", "minereuri și combustibili fosili", "doar terenuri arabile"], a: 2, e: "Minereuri feroase și neferoase, combustibili fosili."}
+- {id: g2o-8, at: final, sec: economie, t: tf, q: "În Australia se cultivă și plante tropicale, și grâu.", a: true, e: "Clima variază de la nord la sud."}

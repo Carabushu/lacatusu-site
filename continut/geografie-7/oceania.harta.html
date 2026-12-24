@@ -1,0 +1,59 @@
+<div class="lab" id="lab-oceania">
+<h3>Laborator: Oceania pe hartă</h3>
+<p style="margin:0 0 6px">Mută cursorul și vezi poziția, cele patru regiuni, statele și originea insulelor. Atinge o insulă sau un stat ca să afli ce este.</p>
+<div class="harta"></div>
+<p class="src" style="margin-bottom:0">Hartă simplificată (<a href="https://www.naturalearthdata.com/">Natural Earth</a>, domeniu public): insulele mici sunt mărite ca să poată fi atinse, iar longitudinile de la est de meridianul de 180° sunt așezate lângă cele de la vest.</p>
+</div>
+<script type="module">
+import { harta } from '../harta.js';
+const INFO = {
+  australia: '<b>Australia</b> e un continent, nu face parte din Oceania insulară.', indonezia: '<b>Indonezia</b> e în Asia; jumătatea de vest a Noii Guinee îi aparține.',
+  papua: '<b>Papua-Noua Guinee</b>: partea de est a insulei Noua Guinee (885 000 km²), a doua insulă ca mărime de pe Glob. Vârful Puncak Jaya (5 030 m) e în partea indoneziană.',
+  solomon: '<b>Insulele Solomon</b>, stat din Melanezia.', vanuatu: '<b>Vanuatu</b>, stat din Melanezia.', fiji: '<b>Fiji</b>, stat din Melanezia.',
+  'noua-zeelanda': '<b>Noua Zeelandă</b> (Aotearoa), arhipelag de origine continentală, cu relief muntos; cel mai dezvoltat stat al Oceaniei.',
+  palau: '<b>Palau</b>, stat din Micronezia.', micronezia: '<b>Micronezia</b>, statul, în regiunea cu același nume.', marshall: '<b>Insulele Marshall</b>, stat din Micronezia.',
+  kiribati: '<b>Kiribati</b>, stat din Micronezia (în text îl punem aici).', nauru: '<b>Nauru</b>, unul dintre cele mai mici state ale Oceaniei.',
+  samoa: '<b>Samoa</b>, stat din Polinezia.', tonga: '<b>Tonga</b>, stat din Polinezia.', tuvalu: '<b>Tuvalu</b>, cel mai mic stat al Oceaniei, împreună cu Nauru.',
+  'noua-caledonie': '<b>Noua Caledonie</b>: teritoriu francez, insulă de origine continentală.', 'polinezia-franceza': '<b>Polinezia Franceză</b>: teritoriu francez; aici sunt Insulele Societății, cu Bora Bora.',
+  guam: '<b>Guam</b>: teritoriu american din Micronezia.', mariane: '<b>Insulele Mariane de Nord</b>: teritoriu american din Micronezia.', 'samoa-americana': '<b>Samoa Americană</b>: teritoriu american din Polinezia.',
+  cook: '<b>Insulele Cook</b>, în Polinezia, asociate cu Noua Zeelandă.', niue: '<b>Niue</b>, în Polinezia, asociat cu Noua Zeelandă.', wallis: '<b>Wallis și Futuna</b>: teritoriu francez din Polinezia.',
+  pitcairn: '<b>Insulele Pitcairn</b>: teritoriu britanic din Polinezia.', hawaii: '<b>Arhipelagul Hawaii</b>: insule vulcanice, în Polinezia; azi, statul american Hawaii.',
+};
+const MICRO = ['palau', 'micronezia', 'marshall', 'kiribati', 'nauru', 'guam', 'mariane'];
+const MELA = ['papua', 'solomon', 'vanuatu', 'fiji', 'noua-caledonie'];
+const POLI = ['samoa', 'tonga', 'tuvalu', 'samoa-americana', 'cook', 'niue', 'wallis', 'polinezia-franceza', 'pitcairn', 'hawaii'];
+const STAT = ['papua', 'solomon', 'vanuatu', 'fiji', 'noua-zeelanda', 'palau', 'micronezia', 'marshall', 'kiribati', 'nauru', 'samoa', 'tonga', 'tuvalu'];
+const TER = ['noua-caledonie', 'polinezia-franceza', 'guam', 'mariane', 'samoa-americana', 'cook', 'niue', 'wallis', 'pitcairn', 'hawaii'];
+const TOATE = [...STAT, ...TER];
+const base = { australia: 'v', indonezia: 'v' };
+const k = (cul, o = {}) => { const r = { ...base }; TOATE.forEach(i => r[i] = cul); return { ...r, ...o }; };
+const pe = (cul, ids) => Object.fromEntries(ids.map(i => [i, cul]));
+const L = (lat) => [[[125, lat], [245, lat]]];
+const EC = [[[125, 0], [245, 0]], '#a4262c', ''], TR = [[[125, 23.44], [245, 23.44]], '#a4262c', '8 6'], TS = [[[125, -23.44], [245, -23.44]], '#a4262c', '8 6'], M180 = [[[180, -50], [180, 26]], '#222', '4 4'];
+harta(document.getElementById('lab-oceania'), {
+  date: '../harti/oceania.json',
+  cursor: 'Ce arată harta',
+  titlu: 'Harta Oceaniei',
+  culori: { v: ['#cfd3d6', 'alte uscaturi'], i: ['#e3d6a5', 'insulele Oceaniei'], mi: ['#e2b84a', 'Micronezia'], me: ['#c0504d', 'Melanezia'], po: ['#5fb8a5', 'Polinezia'], nz: ['#6fa8dc', 'Noua Zeelandă'], st: ['#7fb069', 'stat independent'], te: ['#b58ac8', 'teritoriu dependent'], co: ['#c99a52', 'continentală'], cr: ['#5fb8a5', 'coraligenă'], vu: ['#c0504d', 'vulcanică'], mx: ['#e8d9a8', 'origine mixtă (nu o cere testul)'] },
+  cadre: [
+    { an: 'Poziția', era: 'azi', c: k('i'), linii: [EC, TR, TS, M180],
+      puncte: [[137.2, -4.1, 'Puncak Jaya']],
+      text: 'Oceania e un grup de <b>peste 10 000 de insule</b> din <b>Oceanul Pacific</b>, între cele două tropice (linii roșii) și străbătute de Ecuator. Linia neagră punctată e <b>meridianul de 180°</b>. Nu are limite precise.' },
+    { an: 'Regiunile', era: 'azi', c: k('i', { ...pe('mi', MICRO), ...pe('me', MELA), ...pe('po', POLI), 'noua-zeelanda': 'nz' }),
+      text: 'Patru mari regiuni: <b>Micronezia</b> (nord-vest), <b>Melanezia</b> (vest), <b>Noua Zeelandă</b> (sud-vest) și <b>Polinezia</b> (cea mai întinsă, în est și sud).' },
+    { an: 'Statele', era: 'azi', c: k('te', pe('st', STAT)),
+      text: 'Harta politică are <b>13 state</b> și multe <b>teritorii dependente</b> (de Franța, SUA, Noua Zeelandă, Marea Britanie). <b>Papua-Noua Guinee</b> și <b>Noua Zeelandă</b> sunt cele mai întinse și mai populate; <b>Nauru</b> și <b>Tuvalu</b>, cele mai mici.' },
+    { an: 'Originea insulelor', era: 'azi', c: k('mx', { papua: 'co', 'noua-zeelanda': 'co', 'noua-caledonie': 'co', hawaii: 'vu', ...pe('cr', ['palau', 'micronezia', 'marshall', 'kiribati', 'nauru', 'tuvalu', 'cook', 'niue', 'polinezia-franceza', 'guam', 'mariane']) }),
+      puncte: [[204.5, 19.5, 'Mauna Loa, Kilauea'], [208.3, -16.5, 'Bora Bora'], [174.8, -36.9, 'Auckland']],
+      text: '<b>Continentale</b> (în vest): Noua Guinee, Noua Caledonie, Noua Zeelandă. <b>Coraligene</b>: majoritatea din Micronezia și Polinezia. <b>Vulcanice</b>: Hawaii, cu vulcanii activi <b>Mauna Loa</b> și <b>Kilauea</b>. Pe Noua Zeelandă sunt și cele mai mari orașe ale Oceaniei.' },
+  ],
+  info: (id, i, nm) => INFO[id] || (nm ? `<b>${nm}</b>` : null),
+  provocari: [
+    { cadru: 1, q: 'Atinge un stat din Polinezia.', ok: ['samoa', 'tonga', 'tuvalu'], e: 'Samoa, Tonga sau Tuvalu sunt state polineziene.' },
+    { cadru: 1, q: 'Atinge un stat din Melanezia.', ok: ['papua', 'solomon', 'vanuatu', 'fiji'], e: 'Papua-Noua Guinee, Solomon, Vanuatu sau Fiji.' },
+    { cadru: 2, q: 'Atinge cel mai întins stat al Oceaniei.', ok: ['papua', 'noua-zeelanda'], e: 'Papua-Noua Guinee și Noua Zeelandă sunt cele mai întinse.' },
+    { cadru: 3, q: 'Atinge arhipelagul cu insule vulcanice active din nord.', ok: ['hawaii'], e: 'Arhipelagul Hawaii (Mauna Loa, Kilauea).' },
+    { cadru: 1, q: 'Atinge arhipelagul de origine continentală din sud-vest.', ok: ['noua-zeelanda'], e: 'Noua Zeelandă.' },
+  ],
+});
+</script>

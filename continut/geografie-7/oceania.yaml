@@ -1,0 +1,186 @@
+slug: oceania
+titlu: "Oceania: insulele Pacificului"
+eticheta: "Geografie · Unitatea 4 · Lecția 2"
+intrebare: "Cum arată un „continent” format aproape numai din apă și din mii de insule mici?"
+intro: "Afli unde se află Oceania, în ce regiuni se împarte, cum s-au format insulele ei, cine trăiește pe ele și cum schimbi data trecând de meridianul de 180°."
+durata: cam 30 de minute
+descriere: "Oceania – particularități geografice (geografie clasa a VII-a): insulele Pacificului, Melanezia, Micronezia, Polinezia, Noua Zeelandă, Hawaii, state, populație, meridianul de 180°."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Mulți cercuri mici și două mai mari, risipite pe un fundal de ocean, cu o linie verticală punctată în mijloc">
+  <circle cx="90" cy="110" r="14" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <circle cx="160" cy="80" r="8" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <circle cx="130" cy="190" r="22" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <circle cx="260" cy="130" r="10" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <circle cx="300" cy="230" r="12" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <circle cx="330" cy="100" r="7" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <circle cx="230" cy="290" r="18" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <circle cx="110" cy="320" r="9" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <circle cx="340" cy="320" r="8" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <path d="M200 30V380" stroke="#ffd166" stroke-width="4" stroke-dasharray="10 8"/>
+  </svg>
+ghiceste:
+  intrebare: "Care este cea mai mare insulă din Oceania?"
+  variante: "a) Insula de Sud a Noii Zeelande · b) Noua Guinee · c) Insula Mare din Hawaii"
+  raspuns: |
+    **b) Noua Guinee**, cu 885 000 km²: a doua insulă ca mărime de pe Glob. E împărțită între Papua-Noua Guinee (est) și Indonezia (vest).
+laborator_start: harta
+sectiuni:
+- id: pozitia
+  titlu: "Poziția și cele patru regiuni"
+  toc: Poziția
+  md: |
+    [[lab harta]]
+
+    **Oceania** înseamnă grupul de **insule și arhipelaguri** din **Oceanul Pacific**, extins, în general, **între cele două tropice**. Are **peste 10 000 de insule**, răspândite pe peste **80 milioane km²** de apă. De aceea nu există o limită exactă a acestui spațiu. Se consideră că se întinde între **Midway–Hawaii** (nord) și **Insula de Sud a Noii Zeelande** (sud), respectiv între **Arhipelagul Palau** (vest) și **Insula Paștelui** (est).
+
+    Liniile geografice care o străbat sunt **Ecuatorul**, **Tropicul Capricornului** (la sud de Ecuator) și **meridianul de 180°**.
+
+    Insulele se grupează în **patru mari regiuni**:
+
+    :::cards
+    **Micronezia**: în nord-vest
+    **Melanezia**: în vest
+    **Noua Zeelandă**: în sud-vest
+    **Polinezia**: cea mai extinsă, cu insulele pacifice din emisfera vestică, mai multe la sud de Ecuator
+    :::
+
+    :::rezolvat Exemplu rezolvat: cât ocupă Noua Guinee din apa Oceaniei
+    Noua Guinee are 885 000 km². Oceania se întinde pe peste 80 de milioane km². De câte ori mai mare e întinderea Oceaniei decât insula? Rotunjit la întreg.
+    - 80 milioane km² = 80 000 000 km².
+    - 80 000 000 : 885 000 ≈ 90,4.
+    - Rotunjit: **90 de ori**.
+    :::
+
+    :::randul Rândul tău: raportul
+    O insulă are 400 000 km², iar zona în care se află are 40 de milioane km². De câte ori e zona mai mare decât insula?
+    raspuns: 100 | ori
+    indiciu: Împarți 40 000 000 la 400 000.
+    rezolvare: 40 000 000 : 400 000 = **100**.
+    :::
+
+    [[mini]]
+- id: insule
+  titlu: "Cum s-au format insulele, clima și viețuitoarele"
+  toc: Insulele
+  md: |
+    Reliefurile sunt variate, fiindcă insulele au **origini diferite**:
+
+    :::cards
+    **Continentale** (în vest): Noua Guinee, Noua Caledonie, Noua Zeelandă
+    **Coraligene**: majoritatea insulelor din Micronezia și Polinezia
+    **Vulcanice**: Arhipelagul Hawaii, cu vulcani stinși (Mauna Kea) și activi (**Mauna Loa**, **Kilauea**)
+    :::
+
+    **Noua Zeelandă** e un arhipelag de origine **continentală**, cu relief predominant **muntos**: Insula Nordică are un relief vulcanic complex, iar Insula de Sud e mai înaltă, cu relief de tip **alpin**. În **Insulele Societății** se află **Bora Bora**, „Perla Pacificului”: în jurul conului unui vulcan stins, coralii au construit o **barieră** care închide o **lagună**.
+
+    **Clima** e **caldă** și **tropicală umedă**, cu excepția Noii Zeelande, care are climă **temperat-oceanică**. Aerul de deasupra oceanului cald e încărcat cu umezeală, de aceea ploile sunt dese. **Vegetația** e predominant **tropicală**: palmieri, ferigi, liane. **Pădurile temperate și subtropicale** apar doar în Noua Zeelandă.
+
+    **Fauna** e mai puțin diversă decât pe continente, dar are specii **endemice**: reptila **tuatara** și păsările **kiwi** și **kea** (în Noua Zeelandă).
+
+    :::sortare Ce origine are insula?
+    cutii: continentală | coraligenă | vulcanică
+    - Noua Guinee | 1 | Insulă din vest, de origine continentală.
+    - Noua Zeelandă | 1 | Arhipelag de origine continentală.
+    - majoritatea insulelor Micronezia | 2 | Construite de corali.
+    - majoritatea insulelor din Polinezia | 2 | Construite de corali.
+    - Arhipelagul Hawaii | 3 | Cu vulcani activi: Mauna Loa, Kilauea.
+    - Noua Caledonie | 1 | Din vest, de origine continentală.
+    :::
+
+    :::curios Aotearoa și filmele
+    În limba **maori**, Noua Zeelandă se numește **Aotearoa**: „Ținutul norului lung și alb”. Relieful ei muntos a fost decorul unor filme celebre, de exemplu *Hobbitul* și *Cronicile din Narnia*.
+    :::
+
+    [[mini]]
+- id: oameni
+  titlu: "Statele, oamenii și economia"
+  toc: Oamenii
+  md: |
+    În secolul al XIX-lea insulele au fost **împărțite între marile puteri coloniale**, iar după **al Doilea Război Mondial** multe colonii au devenit independente. Azi harta politică are **13 state** și numeroase **teritorii dependente**:
+
+    :::cards
+    **Melanezia**: Papua-Noua Guinee, Insulele Solomon, Vanuatu, Fiji
+    **Micronezia**: Palau, Micronezia, Insulele Marshall, Kiribati, Nauru
+    **Polinezia**: Samoa, Tonga, Tuvalu
+    **Noua Zeelandă**: statul cel mai dezvoltat
+    :::
+
+    **Papua-Noua Guinee** și **Noua Zeelandă** sunt cele mai întinse și mai populate; **Nauru** și **Tuvalu** sunt cele mai mici, ca suprafață și ca număr de locuitori.
+
+    **Populația** Oceaniei: **19,13 milioane** (2023). Majoritatea sunt **băștinași**: **melanezieni**, **papuași**, **maori**, **micronezieni**, **polinezieni**. În timpul colonizării și prin migrații s-au adăugat **albii** (mai ales europeni și nord-americani), **majoritari în Noua Zeelandă**. Aici sunt și cele mai mari orașe: **Auckland**, **Wellington**, **Christchurch**.
+
+    **Economia** se bazează pe **agricultură** și **turism**; cea mai dezvoltată țară e **Noua Zeelandă**.
+
+    :::ro În România: și noi avem populații diferite
+    Ca Oceania, și România are o populație variată: pe lângă români trăiesc maghiari, rromi, germani și alte comunități, fiecare cu limba și cultura ei. În Oceania, fiecare grup băștinaș are propria limbă și cultură.
+    :::
+
+    [[mini]]
+- id: data
+  titlu: "Meridianul de 180° și schimbarea datei"
+  toc: Schimbarea datei
+  md: |
+    Meridianul de **180°** trece prin Oceania. Data se schimbă aproximativ de-a lungul lui. Dacă pe o insulă **X**, situată **la vest** de 180°, e **luni**, pe o insulă **Y**, aflată **la est** de 180° (lângă ea), e încă **duminică**, la aceeași oră de pe ceas.
+
+    **Regula**: la **vest** de meridianul de 180° e cu **o zi mai târziu** decât la est. Dacă îl treci spre est, „te întorci” cu o zi; dacă îl treci spre vest, „sari” o zi.
+
+    :::box Linia care schimbă data
+    Linia internațională a datei urmează cam meridianul de 180°, dar are ocoluri ca să nu împartă în două zile aceeași țară sau același arhipelag.
+    :::
+
+    :::rezolvat Exemplu rezolvat: ce zi e dincolo de meridian
+    Pe o insulă X, la vest de 180°, e luni, ora 10:00. Ce zi e, la aceeași oră de ceas, pe insula Y din imediata apropiere, la est de 180°?
+    - Vestul e mai târziu cu o zi.
+    - Deci estul e cu o zi **mai devreme**: luni − 1 zi.
+    - Rezultat: **duminică**, ora 10:00.
+    :::
+
+    :::randul Rândul tău: invers
+    Pe insula Y, la est de 180°, e marți. Ce zi e în același moment pe insula X, vecină, la vest de 180°?
+    raspuns: miercuri
+    indiciu: Vestul e cu o zi mai târziu.
+    rezolvare: Marți + 1 zi = **miercuri**.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Oceania**: peste **10 000 de insule** din **Oceanul Pacific**, între cele **două tropice**; nu are limite precise."
+- "Patru regiuni: **Micronezia**, **Melanezia**, **Noua Zeelandă**, **Polinezia**."
+- "Insule **continentale** (Noua Guinee, Noua Zeelandă), **coraligene** (Micronezia, Polinezia), **vulcanice** (**Hawaii**)."
+- "Climă **tropicală umedă**; Noua Zeelandă: **temperat-oceanică**; specii **endemice**: **tuatara**, **kiwi**, **kea**."
+- "**13 state** și teritorii dependente; **19,13 milioane** de locuitori; **Noua Zeelandă** e cea mai dezvoltată."
+- "La **vest** de **meridianul de 180°** e cu **o zi mai târziu** decât la est."
+greseli:
+- ["Oceania e un continent mare, ca Africa.", "E un grup de insule risipite în Oceanul Pacific, cu limite imprecise."]
+- ["Hawaii e un arhipelag coraligen.", "Hawaii e un arhipelag vulcanic, cu vulcani activi (Mauna Loa, Kilauea)."]
+- ["Toate insulele Oceaniei au climă temperată.", "Au climă tropicală umedă; doar Noua Zeelandă are climă temperat-oceanică."]
+- ["La est de meridianul de 180° e mai târziu decât la vest.", "La vest e o zi mai târziu; la est e o zi mai devreme."]
+glosar:
+- [arhipelag, "grup de insule apropiate"]
+- [coraligen, "format din coralii"]
+- [lagună, "întindere de apă între o barieră de corali și țărm"]
+- [endemic, "care trăiește numai într-o anumită regiune"]
+- [băștinași, "populația locului, de la început"]
+- [Polinezia, "regiunea cea mai extinsă din Oceania, în est și sud"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a, Unitatea 4, Lecția 2."
+- "[International Date Line](https://en.wikipedia.org/wiki/International_Date_Line) (Wikipedia): data se schimbă de-a lungul meridianului de 180°, cu ocoluri."
+- "Harta din laborator: [Natural Earth](https://www.naturalearthdata.com/) (domeniu public)."
+linkuri_subsol:
+- [antarctica.html, "Lecția următoare: Antarctica"]
+intrebari:
+- {id: g4o-m1, at: pozitia, sec: pozitia, t: mcq, q: "În ce ocean sunt răspândite insulele Oceaniei?", o: ["Atlantic", "Pacific", "Indian"], a: 1, e: "Oceanul Pacific."}
+- {id: g4o-m2, at: pozitia, sec: pozitia, t: tf, q: "Oceania are limite exacte, trasate pe hartă.", a: false, e: "Nu există o delimitare exactă."}
+- {id: g4o-m3, at: pozitia, sec: pozitia, t: mcq, q: "Care regiune a Oceaniei e cea mai extinsă?", o: ["Polinezia", "Micronezia", "Melanezia"], a: 0, e: "Polinezia."}
+- {id: g4o-m4, at: insule, sec: insule, t: mcq, q: "Ce origine au insulele arhipelagului Hawaii?", o: ["coraligenă", "continentală", "vulcanică"], a: 2, e: "Vulcanică."}
+- {id: g4o-m5, at: insule, sec: insule, t: tf, q: "Kiwi e o pasăre endemică din Noua Zeelandă.", a: true, e: "Endemică, ca tuatara."}
+- {id: g4o-m6, at: oameni, sec: oameni, t: mcq, q: "Care e cea mai dezvoltată țară din Oceania?", o: ["Fiji, cu turism", "Nauru, cu fosfați", "Noua Zeelandă"], a: 2, e: "Noua Zeelandă."}
+- {id: g4o-m7, at: data, sec: data, t: mcq, q: "Pe insula X, la vest de 180°, e luni. Ce zi e pe insula Y, la est de 180°?", o: ["marți", "duminică", "luni, la fel"], a: 1, e: "Estul e cu o zi mai devreme."}
+- {id: g4o-1, at: final, sec: pozitia, t: mcq, q: "Câte insule are, aproximativ, Oceania?", o: ["circa 100", "circa 1 000", "peste 10 000", "peste 1 milion"], a: 2, e: "Peste 10 000."}
+- {id: g4o-2, at: final, sec: pozitia, t: fill, q: "Cele patru regiuni ale Oceaniei sunt Micronezia, ___, Noua Zeelandă și ___.", a: ["Melanezia", "Polinezia"], o: ["Melanezia", "Polinezia", "Australia", "Indonezia"], e: "Melanezia și Polinezia."}
+- {id: g4o-3, at: final, sec: pozitia, t: num, q: "Zona Oceaniei are 80 de milioane km², iar o insulă 8 milioane km². De câte ori e zona mai mare?", a: 10, e: "80 : 8 = 10."}
+- {id: g4o-4, at: final, sec: insule, t: match, q: "Potrivește insula cu originea ei.", pairs: [["Noua Zeelandă", "continentală"], ["majoritatea din Polinezia", "coraligenă"], ["Hawaii", "vulcanică"]], e: "Cele trei origini din manual."}
+- {id: g4o-5, at: final, sec: insule, t: mcq, q: "Ce climă are Noua Zeelandă?", o: ["tropicală umedă, ca în restul", "temperat-oceanică", "aridă, de deșert", "polară, cu gheață"], a: 1, e: "Restul insulelor au climă tropicală umedă."}
+- {id: g4o-6, at: final, sec: oameni, t: tf, q: "Populația Oceaniei e majoritar băștinașă, dar în Noua Zeelandă majoritari sunt albii.", a: true, e: "Aici sunt și cele mai mari orașe."}
+- {id: g4o-7, at: final, sec: oameni, t: mcq, q: "Care sunt cele mai mici state ale Oceaniei?", o: ["Papua-Noua Guinee și Noua Zeelandă", "Fiji și Samoa", "Nauru și Tuvalu", "Tonga și Palau"], a: 2, e: "Nauru și Tuvalu."}
+- {id: g4o-8, at: final, sec: data, t: num, q: "Pe insula X (la vest de 180°) e sâmbătă. Câte zile mai devreme e la est de 180°?", a: 1, e: "La est e cu o zi mai devreme: vineri."}
