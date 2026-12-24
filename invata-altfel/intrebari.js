@@ -82059,6 +82059,598 @@ window.BANK = {
   ],
   "unit": "geografie-7-u2"
  },
+ "mediul-componente": {
+  "title": "Componentele mediului înconjurător și relațiile dintre acestea",
+  "subject": "Geografie",
+  "url": "geografie-7/mediul-componente.html",
+  "q": [
+   {
+    "id": "gm1-m1",
+    "at": "mediul",
+    "sec": "mediul",
+    "t": "mcq",
+    "q": "Cum se numește mediul natural modificat de activitățile omului?",
+    "o": [
+     "mediul abisal, de pe fundul oceanelor",
+     "regiunea naturală",
+     "mediul înconjurător"
+    ],
+    "a": 2,
+    "e": "Mediul înconjurător rezultă din modificarea mediului natural de către om."
+   },
+   {
+    "id": "gm1-m2",
+    "at": "mediul",
+    "sec": "mediul",
+    "t": "tf",
+    "q": "Mediul natural al planetei s-a format în timpurile geologice, în miliarde de ani.",
+    "a": true,
+    "e": "Așa îl definește manualul."
+   },
+   {
+    "id": "gm1-m3",
+    "at": "componente",
+    "sec": "componente",
+    "t": "mcq",
+    "q": "Care dintre acestea este o componentă naturală biotică?",
+    "o": [
+     "roca de la suprafața pământului",
+     "aerul",
+     "iepurele"
+    ],
+    "a": 2,
+    "e": "Iepurele e animal, deci biotic; roca și aerul sunt abiotice."
+   },
+   {
+    "id": "gm1-m4",
+    "at": "componente",
+    "sec": "componente",
+    "t": "tf",
+    "q": "Solul cuprinde atât componente abiotice, cât și biotice.",
+    "a": true,
+    "e": "Roca mărunțită e abiotică, organismele din sol sunt biotice."
+   },
+   {
+    "id": "gm1-m5",
+    "at": "tipuri",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Cum sunt modificările aduse de om într-un mediu antropizat?",
+    "o": [
+     "totale, fără componente naturale",
+     "minore, cu echilibru între componente",
+     "inexistente"
+    ],
+    "a": 1,
+    "e": "Modificările sunt minore și se păstrează echilibrul."
+   },
+   {
+    "id": "gm1-m6",
+    "at": "relatii",
+    "sec": "relatii",
+    "t": "mcq",
+    "q": "Care sunt considerate cele mai complexe relații din mediul înconjurător?",
+    "o": [
+     "relațiile dintre plante",
+     "relațiile aer–apă",
+     "relațiile om–natură"
+    ],
+    "a": 2,
+    "e": "Relațiile om–natură, pozitive sau negative."
+   },
+   {
+    "id": "gm1-m7",
+    "at": "relatii",
+    "sec": "relatii",
+    "t": "tf",
+    "q": "Relația dintre religie și structura etnică a populației e o relație între componente antropice.",
+    "a": true,
+    "e": "Ambele sunt create de societatea omenească."
+   },
+   {
+    "id": "gm1-1",
+    "at": "final",
+    "sec": "mediul",
+    "t": "mcq",
+    "q": "Din ce două grupe mari de componente e format mediul înconjurător?",
+    "o": [
+     "numai vizibile și numai invizibile",
+     "naturale și antropice",
+     "abiotice și antropice, fără cele biotice",
+     "primare și atmosferice"
+    ],
+    "a": 1,
+    "e": "Componente naturale și componente antropice."
+   },
+   {
+    "id": "gm1-2",
+    "at": "final",
+    "sec": "componente",
+    "t": "match",
+    "q": "Potrivește exemplul cu tipul de componentă.",
+    "pairs": [
+     [
+      "aerul",
+      "componentă naturală abiotică"
+     ],
+     [
+      "lupul",
+      "componentă naturală biotică"
+     ],
+     [
+      "autostrada",
+      "componentă antropică"
+     ]
+    ],
+    "e": "Aerul e fără viață, lupul e viu, autostrada e creată de om."
+   },
+   {
+    "id": "gm1-3",
+    "at": "final",
+    "sec": "componente",
+    "t": "fill",
+    "q": "Componentele naturale fără viață se numesc ___, iar cele cu viață se numesc ___.",
+    "a": [
+     "abiotice",
+     "biotice"
+    ],
+    "o": [
+     "abiotice",
+     "biotice",
+     "antropice",
+     "invizibile"
+    ],
+    "e": "Abiotice (primare) și biotice (derivate)."
+   },
+   {
+    "id": "gm1-4",
+    "at": "final",
+    "sec": "componente",
+    "t": "tf",
+    "q": "Educația și religia sunt componente invizibile ale mediului, create de om.",
+    "a": true,
+    "e": "Sunt componente antropice invizibile."
+   },
+   {
+    "id": "gm1-5",
+    "at": "final",
+    "sec": "tipuri",
+    "t": "mcq",
+    "q": "Cum se numește spațiul complet transformat de om, în care unele componente naturale au fost înlăturate?",
+    "o": [
+     "mediu natural",
+     "mediu antropizat",
+     "mediu abisal",
+     "mediu antropic"
+    ],
+    "a": 3,
+    "e": "Mediul antropic."
+   },
+   {
+    "id": "gm1-6",
+    "at": "final",
+    "sec": "componente",
+    "t": "num",
+    "q": "Într-o listă sunt 12 componente ale mediului: 5 abiotice, 3 biotice, restul antropice. Câte sunt antropice?",
+    "a": 4,
+    "e": "12 − 5 − 3 = 4."
+   },
+   {
+    "id": "gm1-7",
+    "at": "final",
+    "sec": "relatii",
+    "t": "mcq",
+    "q": "Ce fel de relație e între variațiile de temperatură și sfărâmarea rocilor?",
+    "o": [
+     "relație între componente abiotice",
+     "relație om–natură",
+     "relație între componente antropice",
+     "relație între componente biotice"
+    ],
+    "a": 0,
+    "e": "Temperatura (aerul) acționează asupra rocii: ambele sunt abiotice."
+   },
+   {
+    "id": "gm1-8",
+    "at": "final",
+    "sec": "relatii",
+    "t": "tf",
+    "q": "Relația dintre educația ecologică și vegetația de pădure e o relație între componente naturale.",
+    "a": false,
+    "e": "Educația e componentă antropică, deci e o relație om–natură."
+   }
+  ],
+  "unit": "geografie-7-u5"
+ },
+ "mediul-degradarea": {
+  "title": "Degradarea mediului înconjurător, o problemă a lumii contemporane. Schimbări globale ale mediului",
+  "subject": "Geografie",
+  "url": "geografie-7/mediul-degradarea.html",
+  "q": [
+   {
+    "id": "gm2-m1",
+    "at": "omul",
+    "sec": "omul",
+    "t": "mcq",
+    "q": "Cum se numește înlăturarea completă a pădurii de pe un teren?",
+    "o": [
+     "defrișare",
+     "deșertificare",
+     "poluare"
+    ],
+    "a": 0,
+    "e": "Defrișare (despădurire)."
+   },
+   {
+    "id": "gm2-m2",
+    "at": "omul",
+    "sec": "omul",
+    "t": "tf",
+    "q": "Defrișarea accelerează eroziunea solurilor.",
+    "a": true,
+    "e": "Fără rădăcini, solul e spălat mai ușor."
+   },
+   {
+    "id": "gm2-m3",
+    "at": "desertificare",
+    "sec": "desertificare",
+    "t": "mcq",
+    "q": "Care e o cauză antropică a deșertificării?",
+    "o": [
+     "suprapășunatul",
+     "scăderea precipitațiilor",
+     "eroziunea naturală"
+    ],
+    "a": 0,
+    "e": "Suprapășunatul, alături de suprapopulare și cultivarea excesivă."
+   },
+   {
+    "id": "gm2-m4",
+    "at": "poluarea",
+    "sec": "poluarea",
+    "t": "tf",
+    "q": "Poluarea poate fi provocată și de fenomene naturale.",
+    "a": true,
+    "e": "Definiția include și fenomenele naturale, dar omul e sursa principală."
+   },
+   {
+    "id": "gm2-m5",
+    "at": "extinctii",
+    "sec": "extinctii",
+    "t": "mcq",
+    "q": "Cum se numește dispariția în masă a viețuitoarelor?",
+    "o": [
+     "migrație",
+     "extincție",
+     "adaptare"
+    ],
+    "a": 1,
+    "e": "Extincție."
+   },
+   {
+    "id": "gm2-m6",
+    "at": "incalzire",
+    "sec": "incalzire",
+    "t": "tf",
+    "q": "Încălzirea actuală se datorează mai ales intensificării efectului de seră de către activitățile umane.",
+    "a": true,
+    "e": "Cauza generală e intensificarea efectului de seră."
+   },
+   {
+    "id": "gm2-m7",
+    "at": "incalzire",
+    "sec": "incalzire",
+    "t": "mcq",
+    "q": "Ce gaz eliberează în cantități mari agricultura animalelor din ferme mari?",
+    "o": [
+     "oxigenul",
+     "azotul",
+     "metanul"
+    ],
+    "a": 2,
+    "e": "Metan (CH₄) și amoniac."
+   },
+   {
+    "id": "gm2-1",
+    "at": "final",
+    "sec": "omul",
+    "t": "mcq",
+    "q": "Care dintre aceste efecte rezultă din defrișare?",
+    "o": [
+     "creșterea biodiversității",
+     "scăderea riscului de inundații",
+     "accelerarea eroziunii solurilor",
+     "creșterea oxigenului cedat atmosferei"
+    ],
+    "a": 2,
+    "e": "Defrișarea accelerează eroziunea și degradarea solurilor."
+   },
+   {
+    "id": "gm2-2",
+    "at": "final",
+    "sec": "omul",
+    "t": "num",
+    "q": "Pădurile Terrei au pierdut 1 300 de mii de km² între 1990 și 2015, adică în 25 de ani. Câte mii de km² s-au pierdut, în medie, pe an?",
+    "a": 52,
+    "e": "1 300 : 25 = 52 de mii de km² pe an."
+   },
+   {
+    "id": "gm2-3",
+    "at": "final",
+    "sec": "omul",
+    "t": "mcq",
+    "q": "Care stat deține cea mai mare pondere din pădurile lumii (FAO, 2020)?",
+    "o": [
+     "Brazilia",
+     "Canada",
+     "Federația Rusă",
+     "SUA"
+    ],
+    "a": 2,
+    "e": "Federația Rusă, cu 20,1%."
+   },
+   {
+    "id": "gm2-4",
+    "at": "final",
+    "sec": "desertificare",
+    "t": "match",
+    "q": "Potrivește elementul cu rolul lui în deșertificare.",
+    "pairs": [
+     [
+      "scăderea precipitațiilor",
+      "cauză naturală"
+     ],
+     [
+      "suprapășunatul",
+      "cauză antropică"
+     ],
+     [
+      "dunele ajunse lângă o pădure",
+      "efect al deșertificării"
+     ]
+    ],
+    "e": "Primele două sunt cauze, iar dunele sunt rezultatul procesului."
+   },
+   {
+    "id": "gm2-5",
+    "at": "final",
+    "sec": "poluarea",
+    "t": "fill",
+    "q": "Poluarea alterează mediile ___ și abiotice, iar omul e sursa ___ a degradării mediului.",
+    "a": [
+     "biotice",
+     "principală"
+    ],
+    "o": [
+     "biotice",
+     "antropice",
+     "principală",
+     "unică"
+    ],
+    "e": "Mediile biotice și abiotice; omul e sursa principală."
+   },
+   {
+    "id": "gm2-6",
+    "at": "final",
+    "sec": "extinctii",
+    "t": "tf",
+    "q": "În ultimii 500 de milioane de ani, dispariția în masă a speciilor a fost provocată de intervenția omului.",
+    "a": false,
+    "e": "Cele cinci extincții au avut cauze naturale."
+   },
+   {
+    "id": "gm2-7",
+    "at": "final",
+    "sec": "extinctii",
+    "t": "mcq",
+    "q": "Ce eveniment a dus, după manual, la dispariția dinozaurilor, acum 65 MA?",
+    "o": [
+     "o glaciațiune prelungită",
+     "impactul cu un asteroid",
+     "secarea oceanelor",
+     "dispariția plantelor"
+    ],
+    "a": 1,
+    "e": "Impactul cu un asteroid."
+   },
+   {
+    "id": "gm2-8",
+    "at": "final",
+    "sec": "incalzire",
+    "t": "mcq",
+    "q": "Care dintre gazele emise de activitățile umane intensifică efectul de seră?",
+    "o": [
+     "heliul și neonul, gaze nobile",
+     "azotul și argonul",
+     "dioxidul de carbon și metanul",
+     "oxigenul și hidrogenul"
+    ],
+    "a": 2,
+    "e": "CO₂ și metanul sunt cele mai importante."
+   }
+  ],
+  "unit": "geografie-7-u5"
+ },
+ "mediul-recapitulare": {
+  "title": "Recapitulare: elemente de geografia mediului înconjurător",
+  "subject": "Geografie",
+  "url": "geografie-7/mediul-recapitulare.html",
+  "q": [
+   {
+    "id": "gmr-m1",
+    "at": "componente",
+    "sec": "componente",
+    "t": "mcq",
+    "q": "Care dintre acestea este o componentă antropică?",
+    "o": [
+     "roca de la suprafață",
+     "iepurele",
+     "autostrada"
+    ],
+    "a": 2,
+    "e": "Autostrada e creată de om."
+   },
+   {
+    "id": "gmr-m2",
+    "at": "componente",
+    "sec": "componente",
+    "t": "tf",
+    "q": "Un oraș cu blocuri și asfalt e un mediu antropic.",
+    "a": true,
+    "e": "E un spațiu complet transformat."
+   },
+   {
+    "id": "gmr-m3",
+    "at": "degradare",
+    "sec": "degradare",
+    "t": "mcq",
+    "q": "Care dintre acestea e o cauză naturală a schimbărilor de mediu?",
+    "o": [
+     "urbanizarea",
+     "vulcanismul",
+     "suprapășunatul"
+    ],
+    "a": 1,
+    "e": "Vulcanismul."
+   },
+   {
+    "id": "gmr-m4",
+    "at": "degradare",
+    "sec": "degradare",
+    "t": "tf",
+    "q": "Defrișarea reduce biodiversitatea.",
+    "a": true,
+    "e": "Dispare habitatul multor specii."
+   },
+   {
+    "id": "gmr-m5",
+    "at": "globale",
+    "sec": "globale",
+    "t": "mcq",
+    "q": "Cauza generală a încălzirii globale actuale este:",
+    "o": [
+     "intensificarea efectului de seră",
+     "activitatea vulcanică redusă",
+     "scăderea activității Soarelui"
+    ],
+    "a": 0,
+    "e": "Intensificarea efectului de seră, din cauza activităților umane."
+   },
+   {
+    "id": "gmr-m6",
+    "at": "globale",
+    "sec": "globale",
+    "t": "tf",
+    "q": "Cele cinci extincții au fost provocate de om.",
+    "a": false,
+    "e": "Au avut cauze naturale."
+   },
+   {
+    "id": "gmr-1",
+    "at": "final",
+    "sec": "componente",
+    "t": "mcq",
+    "q": "Cum se numesc componentele naturale fără viață?",
+    "o": [
+     "biotice",
+     "antropice",
+     "abiotice",
+     "derivate"
+    ],
+    "a": 2,
+    "e": "Abiotice (primare)."
+   },
+   {
+    "id": "gmr-2",
+    "at": "final",
+    "sec": "componente",
+    "t": "match",
+    "q": "Potrivește tipul de mediu cu descrierea.",
+    "pairs": [
+     [
+      "mediu natural",
+      "fără modificări aduse de om"
+     ],
+     [
+      "mediu antropizat",
+      "modificări minore, în echilibru"
+     ],
+     [
+      "mediu antropic",
+      "complet transformat"
+     ]
+    ],
+    "e": "Cele trei tipuri de medii."
+   },
+   {
+    "id": "gmr-3",
+    "at": "final",
+    "sec": "componente",
+    "t": "num",
+    "q": "Un stat are 5% din pădurile lumii, care ocupă 40 de milioane km². Câte milioane km² are statul?",
+    "a": 2,
+    "e": "40 × 0,05 = 2."
+   },
+   {
+    "id": "gmr-4",
+    "at": "final",
+    "sec": "degradare",
+    "t": "fill",
+    "q": "Suprapășunatul e o cauză ___ a deșertificării, iar scăderea precipitațiilor e o cauză ___.",
+    "a": [
+     "antropică",
+     "naturală"
+    ],
+    "o": [
+     "antropică",
+     "naturală",
+     "cosmică",
+     "globală"
+    ],
+    "e": "Antropică și naturală."
+   },
+   {
+    "id": "gmr-5",
+    "at": "final",
+    "sec": "degradare",
+    "t": "mcq",
+    "q": "Care activități sunt sursele principale ale degradării mediului?",
+    "o": [
+     "fenomenele cosmice",
+     "activitățile industriale, transporturile și urbanizarea",
+     "doar cutremurele",
+     "nicio activitate a omului"
+    ],
+    "a": 1,
+    "e": "Industria, transporturile și urbanizarea."
+   },
+   {
+    "id": "gmr-6",
+    "at": "final",
+    "sec": "globale",
+    "t": "tf",
+    "q": "Metanul eliberat de agricultura animalelor din ferme mari e un gaz cu efect de seră.",
+    "a": true,
+    "e": "Alături de CO₂ și oxizii de azot."
+   },
+   {
+    "id": "gmr-7",
+    "at": "final",
+    "sec": "globale",
+    "t": "mcq",
+    "q": "Care e o consecință a încălzirii globale?",
+    "o": [
+     "scăderea nivelului oceanului",
+     "creșterea resurselor de apă dulce",
+     "topirea ghețarilor",
+     "creșterea biodiversității"
+    ],
+    "a": 2,
+    "e": "Ghețarii se topesc, iar nivelul oceanului crește."
+   }
+  ],
+  "unit": "geografie-7-u5"
+ },
  "oceania": {
   "title": "Oceania: insulele Pacificului",
   "subject": "Geografie",
@@ -116319,4 +116911,4 @@ window.BANK = {
   "unit": "romana-7-u5"
  }
 };
-window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];
+window.TESTE = [{"title": "Biologie 7, unitatea 1: Funcțiile de relație", "url": "biologie-7/teste-u1.html", "n": 10}, {"title": "Biologie 7, unitatea 2: Sistemul nervos", "url": "biologie-7/teste-u2.html", "n": 10}, {"title": "Biologie 7, unitatea 3: Organele de simț și simțurile la om", "url": "biologie-7/teste-u3.html", "n": 10}, {"title": "Biologie 7, unitatea 4: Glandele endocrine", "url": "biologie-7/teste-u4.html", "n": 10}, {"title": "Biologie 7, unitatea 5: Locomoția și sistemul locomotor", "url": "biologie-7/teste-u5.html", "n": 10}, {"title": "Biologie 7, unitatea 6: Reproducerea și sistemul reproducător", "url": "biologie-7/teste-u6.html", "n": 10}, {"title": "Biologie 7, unitatea 7: Mecanisme de autoreglare", "url": "biologie-7/teste-u7.html", "n": 10}, {"title": "Chimie 7, unitatea 1: Chimia și viața. Substanțele în natură", "url": "chimie-7/teste-u1.html", "n": 10}, {"title": "Chimie 7, unitatea 2: Aerul. Apa. Solul", "url": "chimie-7/teste-u2.html", "n": 10}, {"title": "Chimie 7, unitatea 3: Atomul. Tabelul periodic al elementelor", "url": "chimie-7/teste-u3.html", "n": 10}, {"title": "Chimie 7, unitatea 4: Ioni. Molecule. Calcule pe baza formulei chimice", "url": "chimie-7/teste-u4.html", "n": 10}, {"title": "Chimie 7, unitatea 5: Substanțe chimice", "url": "chimie-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 1: Unit 1 · The easy life", "url": "engleza-7/teste-u1.html", "n": 10}, {"title": "Limba engleză 7, unitatea 10: Unit 10 · Always look on the bright side", "url": "engleza-7/teste-u10.html", "n": 10}, {"title": "Limba engleză 7, unitatea 2: Unit 2 · Sporting moments", "url": "engleza-7/teste-u2.html", "n": 10}, {"title": "Limba engleză 7, unitatea 3: Unit 3 · Travellers' tales", "url": "engleza-7/teste-u3.html", "n": 10}, {"title": "Limba engleză 7, unitatea 4: Unit 4 · The ways we learn", "url": "engleza-7/teste-u4.html", "n": 10}, {"title": "Limba engleză 7, unitatea 5: Unit 5 · Social networking", "url": "engleza-7/teste-u5.html", "n": 10}, {"title": "Limba engleză 7, unitatea 6: Unit 6 · My life in music", "url": "engleza-7/teste-u6.html", "n": 10}, {"title": "Limba engleză 7, unitatea 7: Unit 7 · Future bodies", "url": "engleza-7/teste-u7.html", "n": 10}, {"title": "Limba engleză 7, unitatea 8: Unit 8 · Making a difference", "url": "engleza-7/teste-u8.html", "n": 10}, {"title": "Limba engleză 7, unitatea 9: Unit 9 · News from the future", "url": "engleza-7/teste-u9.html", "n": 10}, {"title": "Fizică 7, unitatea 1: Concepte și modele matematice de studiu în fizică", "url": "fizica-7/teste-u1.html", "n": 10}, {"title": "Fizică 7, unitatea 2: Interacțiuni", "url": "fizica-7/teste-u2.html", "n": 10}, {"title": "Fizică 7, unitatea 3: Lucrul mecanic. Energie", "url": "fizica-7/teste-u3.html", "n": 10}, {"title": "Fizică 7, unitatea 4: Echilibrul corpurilor", "url": "fizica-7/teste-u4.html", "n": 10}, {"title": "Fizică 7, unitatea 5: Statica fluidelor", "url": "fizica-7/teste-u5.html", "n": 10}, {"title": "Fizică 7, unitatea 6: Unde mecanice. Sunetul", "url": "fizica-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 1: On fait les courses !", "url": "franceza-7/teste-u1.html", "n": 10}, {"title": "Limba franceză 7, unitatea 2: Ma journée", "url": "franceza-7/teste-u2.html", "n": 10}, {"title": "Limba franceză 7, unitatea 3: On va faire la fête !", "url": "franceza-7/teste-u3.html", "n": 10}, {"title": "Limba franceză 7, unitatea 4: À chacun son style", "url": "franceza-7/teste-u4.html", "n": 10}, {"title": "Limba franceză 7, unitatea 5: Accro à mon portable", "url": "franceza-7/teste-u5.html", "n": 10}, {"title": "Limba franceză 7, unitatea 6: Nos amis, les animaux", "url": "franceza-7/teste-u6.html", "n": 10}, {"title": "Limba franceză 7, unitatea 7: Mes vacances à la campagne", "url": "franceza-7/teste-u7.html", "n": 10}, {"title": "Limba franceză 7, unitatea 8: J'adore les voyages", "url": "franceza-7/teste-u8.html", "n": 10}, {"title": "Geografie 7, unitatea 2: Africa. Caracterizare geografică", "url": "geografie-7/teste-u2.html", "n": 10}, {"title": "Geografie 7, unitatea 3: America de Nord și America de Sud. Caracterizare geografică", "url": "geografie-7/teste-u3.html", "n": 10}, {"title": "Geografie 7, unitatea 4: Australia și Oceania. Antarctica. Caracterizare geografică", "url": "geografie-7/teste-u4.html", "n": 10}, {"title": "Geografie 7, unitatea 5: Elemente de geografia mediului înconjurător", "url": "geografie-7/teste-u5.html", "n": 10}, {"title": "Istorie 7, unitatea 1: Lumea la sfârșitul secolului al XIX-lea și începutul secolului al XX-lea", "url": "istorie-7/teste-u1.html", "n": 10}, {"title": "Istorie 7, unitatea 2: Perioada interbelică: o lume în schimbare", "url": "istorie-7/teste-u2.html", "n": 10}, {"title": "Istorie 7, unitatea 3: Lumea în război", "url": "istorie-7/teste-u3.html", "n": 10}, {"title": "Istorie 7, unitatea 4: Lumea postbelică", "url": "istorie-7/teste-u4.html", "n": 10}, {"title": "Matematică 4, unitatea 5: Împărțirea numerelor naturale 0 – 1 000 000", "url": "matematica-4/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 1: Mulțimea numerelor reale", "url": "matematica-7/teste-u1.html", "n": 10}, {"title": "Matematică 7, unitatea 2: Ecuații și sisteme de ecuații liniare", "url": "matematica-7/teste-u2.html", "n": 10}, {"title": "Matematică 7, unitatea 3: Elemente de organizare a datelor", "url": "matematica-7/teste-u3.html", "n": 10}, {"title": "Matematică 7, unitatea 4: Patrulaterul", "url": "matematica-7/teste-u4.html", "n": 10}, {"title": "Matematică 7, unitatea 5: Cercul", "url": "matematica-7/teste-u5.html", "n": 10}, {"title": "Matematică 7, unitatea 6: Asemănarea triunghiurilor", "url": "matematica-7/teste-u6.html", "n": 10}, {"title": "Matematică 7, unitatea 7: Relații metrice în triunghiul dreptunghic", "url": "matematica-7/teste-u7.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 5: Primim și dăruim", "url": "romana-4/teste-u5.html", "n": 10}, {"title": "Limba și literatura română 4, unitatea 6: Învățăm cum să învățăm", "url": "romana-4/teste-u6.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 1: Călătorie în necunoscut", "url": "romana-7/teste-u1.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 2: Aproape de ceilalți", "url": "romana-7/teste-u2.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 3: Harta sentimentelor", "url": "romana-7/teste-u3.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 4: Cu noroc, fără noroc", "url": "romana-7/teste-u4.html", "n": 10}, {"title": "Limba și literatura română 7, unitatea 5: Lumea de pe scenă", "url": "romana-7/teste-u5.html", "n": 10}];

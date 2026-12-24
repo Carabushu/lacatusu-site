@@ -1,0 +1,178 @@
+slug: mediul-componente
+titlu: "Componentele mediului înconjurător și relațiile dintre acestea"
+eticheta: "Geografie · Unitatea 5 · Lecția 1"
+intrebare: "Cum arată un loc pe care omul nu l-a schimbat deloc?"
+intro: "Afli din ce e făcut mediul în care trăiești, cum se împart componentele lui și ce legături se țes între ele."
+durata: cam 25 de minute
+descriere: "Componentele mediului înconjurător (geografie clasa a VII-a): componente naturale abiotice și biotice, componente antropice, medii naturale, antropizate și antropice, relații om–natură."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un peisaj văzut de departe: în stânga munți, copaci și un râu, în dreapta blocuri și o fabrică, iar între ele un drum">
+  <circle cx="320" cy="70" r="30" fill="#ffd166"/>
+  <path d="M0 300L70 170L130 250L190 150L250 300Z" fill="rgba(255,255,255,.35)" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="60" cy="305" r="22" fill="rgba(255,255,255,.45)"/><circle cx="120" cy="320" r="20" fill="rgba(255,255,255,.45)"/><circle cx="175" cy="300" r="18" fill="rgba(255,255,255,.45)"/>
+  <rect x="250" y="210" width="40" height="110" fill="rgba(255,255,255,.55)" stroke="#fff" stroke-width="3"/><rect x="300" y="170" width="45" height="150" fill="rgba(255,255,255,.4)" stroke="#fff" stroke-width="3"/><rect x="355" y="230" width="35" height="90" fill="rgba(255,255,255,.55)" stroke="#fff" stroke-width="3"/>
+  <path d="M0 360Q100 330 200 350T400 345" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".8"/>
+  </svg>
+ghiceste:
+  intrebare: "Un elev spune: „Mediul meu înconjurător e doar pădurea și râul de lângă oraș.” Ce îi răspunzi?"
+  variante: "a) Are dreptate: mediul e numai natură · b) Mediul e numai ce a construit omul · c) Mediul cuprinde și natura, și ce a creat omul"
+  raspuns: |
+    **c) Mediul cuprinde și natura, și ce a creat omul.** Mediul înconjurător are componente naturale, dar și componente antropice, adică făcute de oameni: clădiri, drumuri, dar și idei sau informații.
+laborator_start: "nu"
+sectiuni:
+- id: mediul
+  titlu: "Ce este mediul înconjurător"
+  toc: Mediul
+  md: |
+    Tot ce a creat natura în miliarde de ani, în **timpurile geologice**, formează **mediul natural** al planetei. În ultimele milenii, și mai ales în ultimele două secole, oamenii l-au schimbat tot mai mult, voit sau fără să vrea. Rezultatul se numește **mediul înconjurător**. Îl studiază, printre altele, **geografia mediului înconjurător**.
+
+    În geografie, cuvântul **mediu** înseamnă realitatea din jurul nostru, cu tot ce cuprinde ea. Mediul înconjurător e **mediul de existență** al societății omenești.
+
+    Ce a rămas aproape neatins? Doar câteva **regiuni naturale**, unde amprenta omului e foarte mică: suprafețele acoperite de **ghețari continentali**, etajele alpine din munții foarte înalți, interiorul **deșerturilor**, pădurile virgine (ecuatoriale sau temperate) și **mediul abisal**, adică fundul oceanelor.
+
+    :::curios Pentru curioși: de ce „abisal”
+    Cuvântul vine de la „abis”, o adâncime foarte mare. Mediul abisal e fundul oceanelor, unde lumina soarelui nu ajunge.
+    :::
+
+    [[mini]]
+- id: componente
+  titlu: "Componentele mediului"
+  toc: Componente
+  md: |
+    Mediul înconjurător are două mari grupe de componente:
+
+    :::cards
+    **Naturale**: aerul, apa, relieful, rocile, plantele, animalele
+    **Antropice**: create de om, de la clădiri și drumuri până la idei și informații
+    :::
+
+    Componentele **naturale** se împart la rândul lor în:
+
+    - **abiotice** (fără viață): aerul, apa, relieful, rocile; se mai numesc **primare**, fiindcă sunt suportul vieții;
+    - **biotice** (cu viață): plantele și animalele; se mai numesc **derivate**.
+
+    **Solul** are ambele feluri de componente: roca mărunțită (abiotică) și organismele care trăiesc în el (biotice).
+
+    Mai e o împărțire: unele componente sunt **vizibile** (munții, râurile, clădirile), iar altele **invizibile**, pe care le simți cu simțurile sau le înțelegi cu mintea: presiunea atmosferică, vânturile, evaporarea, dar și educația, religia, informațiile sau sentimentele. Și printre cele invizibile sunt și naturale, și antropice.
+
+    :::sortare Ce fel de componentă e?
+    cutii: naturală abiotică | naturală biotică | antropică
+    - aerul | 1 | Componentă naturală fără viață.
+    - roca | 1 | Parte a litosferei, fără viață.
+    - râul | 1 | Apă curgătoare, componentă naturală abiotică.
+    - relieful | 1 | Formele scoarței terestre.
+    - stejarul | 2 | Plantă, deci componentă biotică.
+    - lupul | 2 | Animal, deci componentă biotică.
+    - pădurea | 2 | Totalitatea arborilor, vie.
+    - iarba | 2 | Plantă.
+    - autostrada | 3 | Cale rutieră creată de om.
+    - școala | 3 | Clădire creată de om.
+    - telefonul | 3 | Obiect creat de om.
+    - educația | 3 | Component antropic invizibil.
+    :::
+
+    :::rezolvat Exemplu rezolvat: câte componente sunt abiotice?
+    Din lista: apă, stejar, rocă, cărămidă, vânt, iepure, câte sunt componente naturale abiotice?
+    - Alegi mai întâi componentele naturale: apă, stejar, rocă, vânt, iepure (cărămida e făcută de om, deci antropică).
+    - Dintre ele, cele cu viață sunt stejarul și iepurele (biotice).
+    - Rămân fără viață apa, roca și vântul.
+    - Rezultat: **3**.
+    :::
+
+    :::randul Rândul tău: componentele antropice
+    Din lista: nisip, pădure, autostradă, aer, lup, școală, iarbă, pod, telefon, câte sunt componente antropice?
+    raspuns: 4
+    indiciu: Caută ce a făcut omul, nu natura.
+    rezolvare: Antropice sunt autostrada, școala, podul și telefonul, deci **4**.
+    :::
+
+    [[mini]]
+- id: tipuri
+  titlu: "Medii naturale, antropizate și antropice"
+  toc: Tipuri de medii
+  md: |
+    Caracteristicile mediului diferă după cât l-a transformat omul:
+
+    :::cards
+    **Medii naturale**: spații în care omul nu a produs modificări
+    **Medii antropizate**: modificările omului sunt minore și se păstrează un echilibru între componentele naturale și cele antropice
+    **Medii antropice**: spații complet transformate, în care unele componente naturale au fost înlăturate parțial sau total
+    :::
+
+    [[lab grad]]
+
+    Observă că nu e o graniță tăiată cu cuțitul: între „mediu natural” și „mediu antropic” sunt multe trepte. Manualul le grupează în aceste trei tipuri.
+
+    [[mini]]
+- id: relatii
+  titlu: "Relațiile dintre componente"
+  toc: Relații
+  md: |
+    Componentele mediului nu stau separate: se **influențează reciproc**. Aceste legături se numesc **relații de interacțiune**. Manualul deosebește trei feluri:
+
+    :::cards
+    **Între componente naturale**: abiotice (aer–apă, aer–rocă), biotice (plante–animale) sau abiotice–biotice (relief–vegetație)
+    **Între componente antropice**: de exemplu populație–așezări, căi de comunicație–mijloace de transport
+    **Între componente naturale și antropice** (relații **om–natură**): cele mai complexe, fiindcă pot fi pozitive sau negative
+    :::
+
+    Exemple: ploile abundente pot mări debitul unui râu (relație între componente naturale), iar activitățile industriale produc poluare (relație om–natură).
+
+    :::sortare Ce fel de relație e?
+    cutii: între componente naturale | între componente antropice | om–natură
+    - ploi și debitul unui râu | 1 | Ploile (aer, apă) influențează râul: totul e natural.
+    - savană și elefanți | 1 | Relație între plante și animale.
+    - variații de temperatură și sfărâmarea rocilor | 1 | Aerul acționează asupra rocii.
+    - vegetația de mangrove și regiunile costiere | 1 | Plantele protejează țărmul: totul e natural.
+    - religie și structura etnică a populației | 2 | Ambele sunt componente antropice.
+    - căi de comunicație și mijloace de transport | 2 | Ambele sunt create de om.
+    - activități industriale și poluare | 3 | Omul acționează asupra aerului, apei, solului.
+    - educația ecologică și vegetația de pădure | 3 | Educația (antropică) influențează pădurea (naturală).
+    - valurile tsunami și un oraș litoral | 3 | O componentă naturală lovește una antropică.
+    :::
+
+    :::curios Pentru curioși: ce poți investiga în orașul tău
+    Manualul îți propune o investigație: caută în orizontul local locuri în care relația om–natură a fost **pozitivă** (de exemplu un parc plantat) și locuri în care a fost **negativă** (de exemplu un mal murdărit).
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Mediul înconjurător** apare când omul modifică **mediul natural**; îl studiază și **geografia mediului**."
+- "Componentele sunt **naturale** (abiotice și biotice) și **antropice**."
+- "**Abiotice** = fără viață (aer, apă, relief, roci); **biotice** = cu viață (plante, animale); **solul** are ambele."
+- "După transformarea făcută de om: medii **naturale**, **antropizate** și **antropice**."
+- "Relațiile dintre componente pot fi între cele **naturale**, între cele **antropice** și **om–natură**, cele mai complexe."
+greseli:
+- ["Mediul înconjurător cuprinde numai natura.", "Cuprinde și componente antropice, create de om."]
+- ["Plantele și animalele sunt componente abiotice.", "Sunt biotice; abiotice sunt cele fără viață (aer, apă, relief, roci)."]
+- ["Componentele invizibile nu fac parte din mediu.", "Fac parte: de exemplu presiunea atmosferică, educația sau religia."]
+- ["Un mediu antropizat e un mediu complet transformat.", "Complet transformat e mediul antropic; în cel antropizat modificările sunt minore."]
+glosar:
+- [mediu natural, "tot ce a creat natura în timpurile geologice"]
+- [mediu înconjurător, "mediul natural modificat de om"]
+- [componentă abiotică, "componentă naturală fără viață"]
+- [componentă biotică, "componentă naturală cu viață"]
+- [componentă antropică, "componentă creată de om"]
+- [mediu antropizat, "mediu cu modificări minore aduse de om, în echilibru cu natura"]
+- [mediu antropic, "mediu complet transformat de om"]
+- [relație de interacțiune, "legătură prin care componentele se influențează reciproc"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a, Unitatea 5, Lecția 1 (reformulat)."
+linkuri_subsol:
+- [mediul-degradarea.html, "Lecția următoare: degradarea mediului"]
+intrebari:
+- {id: gm1-m1, at: mediul, sec: mediul, t: mcq, q: "Cum se numește mediul natural modificat de activitățile omului?", o: ["mediul abisal, de pe fundul oceanelor", "regiunea naturală", "mediul înconjurător"], a: 2, e: "Mediul înconjurător rezultă din modificarea mediului natural de către om."}
+- {id: gm1-m2, at: mediul, sec: mediul, t: tf, q: "Mediul natural al planetei s-a format în timpurile geologice, în miliarde de ani.", a: true, e: "Așa îl definește manualul."}
+- {id: gm1-m3, at: componente, sec: componente, t: mcq, q: "Care dintre acestea este o componentă naturală biotică?", o: ["roca de la suprafața pământului", "aerul", "iepurele"], a: 2, e: "Iepurele e animal, deci biotic; roca și aerul sunt abiotice."}
+- {id: gm1-m4, at: componente, sec: componente, t: tf, q: "Solul cuprinde atât componente abiotice, cât și biotice.", a: true, e: "Roca mărunțită e abiotică, organismele din sol sunt biotice."}
+- {id: gm1-m5, at: tipuri, sec: tipuri, t: mcq, q: "Cum sunt modificările aduse de om într-un mediu antropizat?", o: ["totale, fără componente naturale", "minore, cu echilibru între componente", "inexistente"], a: 1, e: "Modificările sunt minore și se păstrează echilibrul."}
+- {id: gm1-m6, at: relatii, sec: relatii, t: mcq, q: "Care sunt considerate cele mai complexe relații din mediul înconjurător?", o: ["relațiile dintre plante", "relațiile aer–apă", "relațiile om–natură"], a: 2, e: "Relațiile om–natură, pozitive sau negative."}
+- {id: gm1-m7, at: relatii, sec: relatii, t: tf, q: "Relația dintre religie și structura etnică a populației e o relație între componente antropice.", a: true, e: "Ambele sunt create de societatea omenească."}
+- {id: gm1-1, at: final, sec: mediul, t: mcq, q: "Din ce două grupe mari de componente e format mediul înconjurător?", o: ["numai vizibile și numai invizibile", "naturale și antropice", "abiotice și antropice, fără cele biotice", "primare și atmosferice"], a: 1, e: "Componente naturale și componente antropice."}
+- {id: gm1-2, at: final, sec: componente, t: match, q: "Potrivește exemplul cu tipul de componentă.", pairs: [["aerul", "componentă naturală abiotică"], ["lupul", "componentă naturală biotică"], ["autostrada", "componentă antropică"]], e: "Aerul e fără viață, lupul e viu, autostrada e creată de om."}
+- {id: gm1-3, at: final, sec: componente, t: fill, q: "Componentele naturale fără viață se numesc ___, iar cele cu viață se numesc ___.", a: ["abiotice", "biotice"], o: ["abiotice", "biotice", "antropice", "invizibile"], e: "Abiotice (primare) și biotice (derivate)."}
+- {id: gm1-4, at: final, sec: componente, t: tf, q: "Educația și religia sunt componente invizibile ale mediului, create de om.", a: true, e: "Sunt componente antropice invizibile."}
+- {id: gm1-5, at: final, sec: tipuri, t: mcq, q: "Cum se numește spațiul complet transformat de om, în care unele componente naturale au fost înlăturate?", o: ["mediu natural", "mediu antropizat", "mediu abisal", "mediu antropic"], a: 3, e: "Mediul antropic."}
+- {id: gm1-6, at: final, sec: componente, t: num, q: "Într-o listă sunt 12 componente ale mediului: 5 abiotice, 3 biotice, restul antropice. Câte sunt antropice?", a: 4, e: "12 − 5 − 3 = 4."}
+- {id: gm1-7, at: final, sec: relatii, t: mcq, q: "Ce fel de relație e între variațiile de temperatură și sfărâmarea rocilor?", o: ["relație între componente abiotice", "relație om–natură", "relație între componente antropice", "relație între componente biotice"], a: 0, e: "Temperatura (aerul) acționează asupra rocii: ambele sunt abiotice."}
+- {id: gm1-8, at: final, sec: relatii, t: tf, q: "Relația dintre educația ecologică și vegetația de pădure e o relație între componente naturale.", a: false, e: "Educația e componentă antropică, deci e o relație om–natură."}

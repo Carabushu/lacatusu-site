@@ -1,0 +1,211 @@
+slug: mediul-degradarea
+titlu: "Degradarea mediului înconjurător, o problemă a lumii contemporane. Schimbări globale ale mediului"
+eticheta: "Geografie · Unitatea 5 · Lecția 2"
+intrebare: "Ce se întâmplă cu un loc după ce dispare pădurea din el?"
+intro: "Afli cum degradează omul mediul prin defrișări, deșertificare și poluare, ce schimbări globale au mai avut loc pe Terra și de ce se încălzește planeta."
+durata: cam 30 de minute
+descriere: "Degradarea mediului și schimbări globale (geografie clasa a VII-a): defrișarea, deșertificarea, poluarea, extincțiile, efectul de seră și încălzirea globală."
+hero_svg: |
+  <svg viewBox="0 0 400 400" role="img" aria-label="Un deal pe care mai stau câțiva copaci și, lângă ei, un buștean tăiat; din depărtare se ridică fum dintr-un coș">
+  <path d="M0 300Q100 200 200 250T400 230V400H0Z" fill="rgba(255,255,255,.3)" stroke="#fff" stroke-width="3"/>
+  <g stroke="#fff" stroke-width="4" stroke-linecap="round" fill="none"><path d="M70 290V245M70 245L50 265M70 245L90 262"/><path d="M130 275V225M130 225L108 250M130 225L152 246"/></g>
+  <rect x="215" y="270" width="26" height="22" rx="4" fill="rgba(255,255,255,.7)" stroke="#fff" stroke-width="3"/><ellipse cx="228" cy="270" rx="13" ry="5" fill="#fff"/>
+  <rect x="300" y="190" width="30" height="60" fill="rgba(255,255,255,.4)" stroke="#fff" stroke-width="3"/>
+  <g fill="rgba(255,255,255,.6)"><circle cx="318" cy="170" r="14"/><circle cx="334" cy="148" r="18"/><circle cx="356" cy="122" r="22"/></g>
+  </svg>
+ghiceste:
+  intrebare: "Despre cât s-a încălzit, în medie, planeta între anii 1880 și 2000, după manual?"
+  variante: "a) cu aproximativ 0,01 °C · b) cu peste 1 °C · c) cu peste 10 °C"
+  raspuns: |
+    **b) cu peste 1 °C.** Cifra pare mică, dar la scara întregii planete înseamnă ghețari care se topesc și oceane care se înalță. Până în 2100, riscul e ca temperatura să mai crească mult.
+sectiuni:
+- id: omul
+  titlu: "Omul și pădurea"
+  toc: Defrișarea
+  md: |
+    Omul a schimbat mediul ca să-și facă viața mai sigură și mai comodă. A creat „forme de relief” (cariere, halde, diguri, canale), a netezit versanți, a desecat mlaștini și a ridicat platforme industriale. Dar fiecare schimbare are un preț pentru mediu.
+
+    Cel mai bun exemplu e **pădurea**: prima resursă naturală folosită de om. Ea e habitatul multor animale și plante, sursă majoră de **oxigen**, protejează solul și drumurile. Specialiștii estimează că aproape jumătate din pădurile de acum 10 000 de ani au dispărut.
+
+    **Defrișarea** (despădurirea) înseamnă înlăturarea completă a pădurii de pe un teren, pentru lemn sau pentru culturi, pășunat, construcții. Consecințele ei:
+
+    :::cards
+    **Mai puțin oxigen** cedat atmosferei
+    **Mai puțină biodiversitate**
+    **Eroziune** mai rapidă și degradarea solurilor
+    **Inundații** mai frecvente și mai puternice
+    :::
+
+    Din acest motiv, specialiștii spun că pădurea poate deveni o **resursă neregenerabilă**: se taie mai repede decât crește la loc.
+
+    Tabelul de mai jos arată cât din pădurile lumii are fiecare dintre cele șapte state cu cele mai întinse păduri (FAO, 2020):
+
+    | Stat | Ponderea din pădurile lumii (2020) |
+    |---|---|
+    | Federația Rusă | 20,1% |
+    | Brazilia | 12,2% |
+    | Canada | 8,5% |
+    | SUA | 7,6% |
+    | China | 5,4% |
+    | Australia | 3,3% |
+    | R.D. Congo | 3,1% |
+
+    [[mini]]
+- id: desertificare
+  titlu: "Deșertificarea"
+  toc: Deșertificarea
+  md: |
+    **Deșertificarea** este procesul prin care cresc suprafețele deșertice și se degradează ecosistemele din zonele semiaride, care nu se mai pot regenera. Sateliții au arătat că procesul nu afectează doar Sahara.
+
+    Cauzele pot fi:
+
+    :::cards
+    **Naturale**: scăderea precipitațiilor, micșorarea rezervelor de apă subterană, eroziunea
+    **Antropice**: suprapopulare, suprapășunat, cultivare excesivă
+    :::
+
+    Rezultatul: vegetația dispare, solurile își pierd **fertilitatea**, apar **dune** și suprafețe pietroase, iar locuitorii zonei sunt în pericol. Europa e oarecum ferită de acest risc: gândește-te la clima ei, în cea mai mare parte cu precipitații suficiente.
+
+    [[mini]]
+- id: poluarea
+  titlu: "Poluarea"
+  toc: Poluarea
+  md: |
+    **Poluarea** e procesul prin care mediile **biotice** și **abiotice** și bunurile create de om se alterează din cauza activităților umane sau a unor fenomene naturale, prin contaminarea cu substanțe nocive (deșeuri lichide, solide sau gazoase).
+
+    Omul este **sursa principală** a degradării mediului. Cele mai importante modificări vin din **activitățile industriale**, **transporturi** și **urbanizare**. Manualul mai amintește două forme: **poluarea sonoră** (zgomot) și **poluarea estetică** (peisaje urâțite de deșeuri sau construcții fără gust).
+
+    :::sortare Cauză sau efect al degradării mediului?
+    cutii: activitate care degradează | efect asupra mediului
+    - defrișarea | 1 | Omul înlătură pădurea.
+    - suprapășunatul | 1 | Animalele mănâncă prea multă vegetație.
+    - emisiile industriale | 1 | Elimină gaze și pulberi nocive.
+    - traficul rutier | 1 | Eliberează gaze cu efect de seră.
+    - eroziunea solului | 2 | Rezultă din dispariția pădurii.
+    - dunele | 2 | Apar când vegetația dispare.
+    - pierderea biodiversității | 2 | Mai puține specii.
+    - inundațiile | 2 | Mai frecvente fără pădure.
+    :::
+
+    [[mini]]
+- id: extinctii
+  titlu: "Schimbări globale din trecut"
+  toc: Extincții
+  md: |
+    Mediul nu s-a schimbat doar din cauza omului. În ultimii **500 de milioane de ani**, viața pe Terra a trecut prin **cinci evenimente catastrofale**, numite **extincții**: dispariții în masă a viețuitoarelor, din cauza unor schimbări majore ale mediului lor de existență. Toate cinci au avut **cauze naturale**:
+
+    :::cards
+    **acum 450–440 MA**: activitatea Soarelui, răcirea climei
+    **acum 375–360 MA**: impactul cu un asteroid, activitatea solară
+    **acum 250 MA**: activitatea vulcanică intensă
+    **acum 200 MA**: activitatea solară, încălzire globală, deșerturi
+    **acum 65 MA**: impactul cu un asteroid; dispar dinozaurii
+    :::
+
+    (MA înseamnă „milioane de ani”.)
+
+    :::ordine Pune în ordine extincțiile, de la cea mai veche
+    intrebare: Care e ordinea în care au avut loc cele cinci extincții din manual?
+    - Prima extincție, cu răcirea climei | Scade nivelul Oceanului Planetar. | acum 450–440 MA
+    - A doua, cu impact de asteroid | Se distruge vegetația și dispare fauna marină. | acum 375–360 MA
+    - A treia, cu vulcani | Crește CO₂ și metanul, scade oxigenul din oceane. | acum 250 MA
+    - A patra, cu încălzire accelerată | Majoritatea uscatului devine deșert. | acum 200 MA
+    - A cincea, cu dispariția dinozaurilor | Un asteroid lovește Terra. | acum 65 MA
+    :::
+
+    :::rezolvat Exemplu rezolvat: cât timp a trecut între două extincții
+    Câți milioane de ani au trecut între extincția de acum 250 MA și cea de acum 200 MA?
+    - Cu cât e mai mare numărul MA, cu atât evenimentul e mai vechi.
+    - Scazi numărul mai mic din cel mai mare: 250 − 200.
+    - Rezultat: **50** de milioane de ani.
+    :::
+
+    :::randul Rândul tău: între alte două extincții
+    Câți milioane de ani au trecut între extincția de acum 375 MA și cea de acum 250 MA?
+    raspuns: 125 | milioane de ani
+    indiciu: Scazi 250 din 375.
+    rezolvare: 375 − 250 = **125** de milioane de ani.
+    :::
+
+    :::sci Ce știe știința azi: cauzele extincțiilor
+    Manualul trece pe fiecare extincție o cauză și rotunjește ultima la 65 MA (măsurătorile dau circa 66 de milioane de ani). Cercetătorii consideră azi că vulcanismul uriaș e principala cauză la extincțiile de acum circa 252 și circa 201 de milioane de ani, iar pentru dispariția dinozaurilor impactul unui asteroid rămâne explicația principală. Dacă la test apar cauzele din manual, scrie-le pe acelea.
+    :::
+
+    [[mini]]
+- id: incalzire
+  titlu: "Cauzele și efectele schimbărilor de mediu"
+  toc: Încălzirea
+  md: |
+    Schimbările de mediu sunt transformări ale caracteristicilor componentelor mediului. Ele au:
+
+    :::cards
+    **Cauze naturale** (cosmice sau terestre): activitatea Soarelui, impactul cu asteroizi, vulcanismul, cutremurele, fenomenele climatice extreme
+    **Cauze antropice**: creșterea populației, urbanizarea, exploatarea nerațională a resurselor, activitățile agricole, industriale și de construcții, emisiile de substanțe nocive
+    :::
+
+    După suprafața afectată, schimbările pot fi **locale**, **regionale** sau **globale** (la scara întregii planete).
+
+    **Schimbările climatice** sunt printre cele mai grave amenințări: temperatura aerului din troposferă și a apei oceanelor crește. Planeta s-a mai încălzit și în trecut, dar acum **ritmul** e mult mai rapid. Manualul spune că între 1880 și 2000 temperatura medie a crescut cu **peste 1 °C**.
+
+    Cauza generală e **intensificarea efectului de seră** din cauza activităților umane. În atmosferă ajung tot mai multe **gaze cu efect de seră**:
+
+    :::cards
+    **Agricultura** (mai ales animalele din ferme mari): metan (CH₄) și amoniac (NH₃)
+    **Industriile grele**: gaze și pulberi nocive
+    **Traficul rutier**: monoxid și dioxid de carbon, oxizi de sulf și de azot
+    :::
+
+    [[lab sera]]
+
+    Consecințele: topirea ghețarilor, creșterea nivelului Oceanului Planetar, mai puțină apă dulce, degradarea solurilor și deșertificare, scăderea biodiversității, dar și pagube economice, deplasări de populație și chiar conflicte.
+
+    :::sci Ce știe știința azi: cât de mult s-a încălzit și cât se va încălzi
+    Raportul grupului de experți ONU pentru clima (IPCC, 2021) arată că temperatura globală a fost cu circa **1,1 °C** mai mare în 2011–2020 decât în 1850–1900 și că influența omului asupra încălzirii e „neîndoielnică”. Cât de mult va crește până în 2100 depinde de cât de multe gaze cu efect de seră vom elibera: între circa 1,0–1,8 °C (în scenariul cu cele mai mici emisii) și circa 3,3–5,7 °C (în scenariul cu cele mai mari). Manualul vorbește despre un risc de „peste 4 °C”: e în acest interval, dar nu e sigur, depinde de alegerile oamenilor.
+    :::
+
+    [[mini]]
+pe_scurt:
+- "**Defrișarea** înseamnă tăierea completă a pădurii; scade **oxigenul**, **biodiversitatea**, crește **eroziunea** și **inundațiile**."
+- "**Deșertificarea**: cresc suprafețele deșertice; cauze naturale (**precipitații** mai puține) și antropice (**suprapășunat**, cultivare excesivă)."
+- "**Poluarea** vine mai ales din **industrie**, **transporturi** și **urbanizare**; omul e sursa principală a degradării."
+- "Au fost cinci **extincții** (acum 450–440, 375–360, 250, 200 și 65 **MA**), toate din cauze **naturale**."
+- "Schimbările de mediu pot fi **locale**, **regionale** sau **globale**; cauzele pot fi naturale sau antropice."
+- "**Efectul de seră** intensificat de activitățile umane duce la **încălzire globală**: ghețari topiți, nivel mai mare al oceanului."
+greseli:
+- ["Cele cinci extincții din ultimii 500 de milioane de ani au fost provocate de om.", "Au avut cauze naturale; omul nu exista atunci."]
+- ["Poluarea e provocată doar de activitățile omului.", "Poate fi provocată și de fenomene naturale, dar omul e sursa principală."]
+- ["Deșertificarea are doar cauze naturale.", "Are și cauze antropice: suprapopulare, suprapășunat, cultivare excesivă."]
+- ["Efectul de seră în sine e dăunător.", "Efectul de seră natural ține planeta caldă; problema e intensificarea lui de către activitățile umane."]
+glosar:
+- [defrișare, "înlăturarea completă a pădurii de pe un teren"]
+- [deșertificare, "mărirea suprafețelor deșertice și degradarea ecosistemelor din zone semiaride"]
+- [poluare, "alterarea mediului prin substanțe nocive"]
+- [extincție, "dispariția în masă a viețuitoarelor"]
+- [efect de seră, "reținerea căldurii în atmosferă de către anumite gaze"]
+- [încălzire globală, "creșterea temperaturii medii a planetei"]
+- [resursă neregenerabilă, "resursă care nu se reface în timp ce o folosim"]
+- [biodiversitate, "varietatea viețuitoarelor dintr-un loc"]
+surse:
+- "Manualul de geografie pentru clasa a VII-a, Unitatea 5, Lecția 2 (reformulat)."
+- "[Global Forest Resources Assessment 2020](https://openknowledge.fao.org/server/api/core/bitstreams/9f24d451-2e56-4ae2-8a4a-1bc511f5e60e/content) (FAO): ponderea pădurilor pe state, 2020."
+- "[IPCC AR6, Summary for Policymakers](https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/): 1,09 °C în 2011–2020 față de 1850–1900; scenarii 2081–2100."
+- "[Extinction event](https://en.wikipedia.org/wiki/Extinction_event) (Wikipedia): cauzele propuse pentru extincțiile mari."
+linkuri_subsol:
+- [mediul-componente.html, "Lecția anterioară: componentele mediului"]
+- [mediul-recapitulare.html, "Recapitularea unității"]
+intrebari:
+- {id: gm2-m1, at: omul, sec: omul, t: mcq, q: "Cum se numește înlăturarea completă a pădurii de pe un teren?", o: ["defrișare", "deșertificare", "poluare"], a: 0, e: "Defrișare (despădurire)."}
+- {id: gm2-m2, at: omul, sec: omul, t: tf, q: "Defrișarea accelerează eroziunea solurilor.", a: true, e: "Fără rădăcini, solul e spălat mai ușor."}
+- {id: gm2-m3, at: desertificare, sec: desertificare, t: mcq, q: "Care e o cauză antropică a deșertificării?", o: ["suprapășunatul", "scăderea precipitațiilor", "eroziunea naturală"], a: 0, e: "Suprapășunatul, alături de suprapopulare și cultivarea excesivă."}
+- {id: gm2-m4, at: poluarea, sec: poluarea, t: tf, q: "Poluarea poate fi provocată și de fenomene naturale.", a: true, e: "Definiția include și fenomenele naturale, dar omul e sursa principală."}
+- {id: gm2-m5, at: extinctii, sec: extinctii, t: mcq, q: "Cum se numește dispariția în masă a viețuitoarelor?", o: ["migrație", "extincție", "adaptare"], a: 1, e: "Extincție."}
+- {id: gm2-m6, at: incalzire, sec: incalzire, t: tf, q: "Încălzirea actuală se datorează mai ales intensificării efectului de seră de către activitățile umane.", a: true, e: "Cauza generală e intensificarea efectului de seră."}
+- {id: gm2-m7, at: incalzire, sec: incalzire, t: mcq, q: "Ce gaz eliberează în cantități mari agricultura animalelor din ferme mari?", o: ["oxigenul", "azotul", "metanul"], a: 2, e: "Metan (CH₄) și amoniac."}
+- {id: gm2-1, at: final, sec: omul, t: mcq, q: "Care dintre aceste efecte rezultă din defrișare?", o: ["creșterea biodiversității", "scăderea riscului de inundații", "accelerarea eroziunii solurilor", "creșterea oxigenului cedat atmosferei"], a: 2, e: "Defrișarea accelerează eroziunea și degradarea solurilor."}
+- {id: gm2-2, at: final, sec: omul, t: num, q: "Pădurile Terrei au pierdut 1 300 de mii de km² între 1990 și 2015, adică în 25 de ani. Câte mii de km² s-au pierdut, în medie, pe an?", a: 52, e: "1 300 : 25 = 52 de mii de km² pe an."}
+- {id: gm2-3, at: final, sec: omul, t: mcq, q: "Care stat deține cea mai mare pondere din pădurile lumii (FAO, 2020)?", o: ["Brazilia", "Canada", "Federația Rusă", "SUA"], a: 2, e: "Federația Rusă, cu 20,1%."}
+- {id: gm2-4, at: final, sec: desertificare, t: match, q: "Potrivește elementul cu rolul lui în deșertificare.", pairs: [["scăderea precipitațiilor", "cauză naturală"], ["suprapășunatul", "cauză antropică"], ["dunele ajunse lângă o pădure", "efect al deșertificării"]], e: "Primele două sunt cauze, iar dunele sunt rezultatul procesului."}
+- {id: gm2-5, at: final, sec: poluarea, t: fill, q: "Poluarea alterează mediile ___ și abiotice, iar omul e sursa ___ a degradării mediului.", a: ["biotice", "principală"], o: ["biotice", "antropice", "principală", "unică"], e: "Mediile biotice și abiotice; omul e sursa principală."}
+- {id: gm2-6, at: final, sec: extinctii, t: tf, q: "În ultimii 500 de milioane de ani, dispariția în masă a speciilor a fost provocată de intervenția omului.", a: false, e: "Cele cinci extincții au avut cauze naturale."}
+- {id: gm2-7, at: final, sec: extinctii, t: mcq, q: "Ce eveniment a dus, după manual, la dispariția dinozaurilor, acum 65 MA?", o: ["o glaciațiune prelungită", "impactul cu un asteroid", "secarea oceanelor", "dispariția plantelor"], a: 1, e: "Impactul cu un asteroid."}
+- {id: gm2-8, at: final, sec: incalzire, t: mcq, q: "Care dintre gazele emise de activitățile umane intensifică efectul de seră?", o: ["heliul și neonul, gaze nobile", "azotul și argonul", "dioxidul de carbon și metanul", "oxigenul și hidrogenul"], a: 2, e: "CO₂ și metanul sunt cele mai importante."}
