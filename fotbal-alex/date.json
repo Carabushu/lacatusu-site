@@ -1,6 +1,6 @@
 {
  "proba": false,
- "actualizat": "2026-12-26T15:44+02:00",
+ "actualizat": "2026-12-26T17:39+02:00",
  "ziua": "2026-12-25",
  "meciuri": [],
  "clasamente": {
@@ -554,17 +554,17 @@
    },
    {
     "loc": 2,
+    "echipa": "Brighton Hove",
+    "full": "Brighton & Hove Albion FC",
+    "meciuri": 17,
+    "puncte": 33
+   },
+   {
+    "loc": 3,
     "echipa": "Man City",
     "full": "Manchester City FC",
     "meciuri": 16,
     "puncte": 31
-   },
-   {
-    "loc": 3,
-    "echipa": "Brighton Hove",
-    "full": "Brighton & Hove Albion FC",
-    "meciuri": 16,
-    "puncte": 30
    },
    {
     "loc": 4,
@@ -591,8 +591,8 @@
     "loc": 7,
     "echipa": "Brentford",
     "full": "Brentford FC",
-    "meciuri": 16,
-    "puncte": 25
+    "meciuri": 17,
+    "puncte": 26
    },
    {
     "loc": 8,
@@ -617,29 +617,29 @@
    },
    {
     "loc": 11,
-    "echipa": "Bournemouth",
-    "full": "AFC Bournemouth",
-    "meciuri": 16,
+    "echipa": "Tottenham",
+    "full": "Tottenham Hotspur FC",
+    "meciuri": 17,
     "puncte": 23
    },
    {
     "loc": 12,
-    "echipa": "Tottenham",
-    "full": "Tottenham Hotspur FC",
-    "meciuri": 16,
-    "puncte": 20
+    "echipa": "Bournemouth",
+    "full": "AFC Bournemouth",
+    "meciuri": 17,
+    "puncte": 23
    },
    {
     "loc": 13,
-    "echipa": "Nottingham",
-    "full": "Nottingham Forest FC",
-    "meciuri": 16,
-    "puncte": 18
+    "echipa": "Everton",
+    "full": "Everton FC",
+    "meciuri": 17,
+    "puncte": 19
    },
    {
     "loc": 14,
-    "echipa": "Everton",
-    "full": "Everton FC",
+    "echipa": "Nottingham",
+    "full": "Nottingham Forest FC",
     "meciuri": 16,
     "puncte": 18
    },
@@ -654,27 +654,27 @@
     "loc": 16,
     "echipa": "Sunderland",
     "full": "Sunderland AFC",
-    "meciuri": 16,
-    "puncte": 14
+    "meciuri": 17,
+    "puncte": 15
    },
    {
     "loc": 17,
     "echipa": "Fulham",
     "full": "Fulham FC",
-    "meciuri": 16,
+    "meciuri": 17,
     "puncte": 13
    },
    {
     "loc": 18,
-    "echipa": "Crystal Palace",
-    "full": "Crystal Palace FC",
-    "meciuri": 16,
-    "puncte": 12
+    "echipa": "Ipswich Town",
+    "full": "Ipswich Town FC",
+    "meciuri": 17,
+    "puncte": 13
    },
    {
     "loc": 19,
-    "echipa": "Ipswich Town",
-    "full": "Ipswich Town FC",
+    "echipa": "Crystal Palace",
+    "full": "Crystal Palace FC",
     "meciuri": 16,
     "puncte": 12
    },
@@ -688,50 +688,6 @@
   ]
  },
  "urmatoare": [
-  {
-   "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Everton",
-   "oaspeti": "Sunderland",
-   "gazde_full": "Everton FC",
-   "oaspeti_full": "Sunderland AFC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Fulham",
-   "oaspeti": "Brighton Hove",
-   "gazde_full": "Fulham FC",
-   "oaspeti_full": "Brighton & Hove Albion FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Tottenham",
-   "oaspeti": "Bournemouth",
-   "gazde_full": "Tottenham Hotspur FC",
-   "oaspeti_full": "AFC Bournemouth",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Ipswich Town",
-   "oaspeti": "Brentford",
-   "gazde_full": "Ipswich Town FC",
-   "oaspeti_full": "Brentford FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
   {
    "liga": "PL",
    "data": "2026-12-26T19:30+02:00",
