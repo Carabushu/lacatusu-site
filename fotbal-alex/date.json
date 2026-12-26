@@ -1,7 +1,7 @@
 {
  "proba": false,
- "actualizat": "2026-12-25T18:30+02:00",
- "ziua": "2026-12-24",
+ "actualizat": "2026-12-26T13:02+02:00",
+ "ziua": "2026-12-25",
  "meciuri": [],
  "clasamente": {
   "PD": [
@@ -4457,6 +4457,50 @@
    "oaspeti": "Marseille",
    "gazde_full": "Paris Saint-Germain FC",
    "oaspeti_full": "Olympique de Marseille",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-09T21:30+02:00",
+   "gazde": "Hull City",
+   "oaspeti": "Sunderland",
+   "gazde_full": "Hull City AFC",
+   "oaspeti_full": "Sunderland AFC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-09T21:30+02:00",
+   "gazde": "Aston Villa",
+   "oaspeti": "Bournemouth",
+   "gazde_full": "Aston Villa FC",
+   "oaspeti_full": "AFC Bournemouth",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-09T21:30+02:00",
+   "gazde": "Crystal Palace",
+   "oaspeti": "Brentford",
+   "gazde_full": "Crystal Palace FC",
+   "oaspeti_full": "Brentford FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-09T22:15+02:00",
+   "gazde": "Man United",
+   "oaspeti": "Brighton Hove",
+   "gazde_full": "Manchester United FC",
+   "oaspeti_full": "Brighton & Hove Albion FC",
    "sg": null,
    "so": null,
    "stare": "TIMED"
