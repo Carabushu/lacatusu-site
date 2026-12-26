@@ -1,6 +1,6 @@
 {
  "proba": false,
- "actualizat": "2026-12-26T13:02+02:00",
+ "actualizat": "2026-12-26T15:44+02:00",
  "ziua": "2026-12-25",
  "meciuri": [],
  "clasamente": {
@@ -575,22 +575,22 @@
    },
    {
     "loc": 5,
-    "echipa": "Leeds United",
-    "full": "Leeds United FC",
-    "meciuri": 16,
-    "puncte": 27
+    "echipa": "Aston Villa",
+    "full": "Aston Villa FC",
+    "meciuri": 17,
+    "puncte": 28
    },
    {
     "loc": 6,
-    "echipa": "Brentford",
-    "full": "Brentford FC",
-    "meciuri": 16,
-    "puncte": 25
+    "echipa": "Leeds United",
+    "full": "Leeds United FC",
+    "meciuri": 17,
+    "puncte": 27
    },
    {
     "loc": 7,
-    "echipa": "Aston Villa",
-    "full": "Aston Villa FC",
+    "echipa": "Brentford",
+    "full": "Brentford FC",
     "meciuri": 16,
     "puncte": 25
    },
@@ -688,17 +688,6 @@
   ]
  },
  "urmatoare": [
-  {
-   "liga": "PL",
-   "data": "2026-12-26T14:30+02:00",
-   "gazde": "Aston Villa",
-   "oaspeti": "Leeds United",
-   "gazde_full": "Aston Villa FC",
-   "oaspeti_full": "Leeds United FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
   {
    "liga": "PL",
    "data": "2026-12-26T17:00+02:00",
