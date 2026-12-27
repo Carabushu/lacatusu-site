@@ -1,6 +1,6 @@
 {
  "proba": false,
- "actualizat": "2026-12-27T13:13+02:00",
+ "actualizat": "2026-12-27T15:59+02:00",
  "ziua": "2026-12-26",
  "meciuri": [
   {
@@ -11,28 +11,6 @@
    "gazde_full": "Aston Villa FC",
    "oaspeti_full": "Leeds United FC",
    "sg": 2,
-   "so": 0,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Fulham",
-   "oaspeti": "Brighton Hove",
-   "gazde_full": "Fulham FC",
-   "oaspeti_full": "Brighton & Hove Albion FC",
-   "sg": 0,
-   "so": 4,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Ipswich Town",
-   "oaspeti": "Brentford",
-   "gazde_full": "Ipswich Town FC",
-   "oaspeti_full": "Brentford FC",
-   "sg": 0,
    "so": 0,
    "stare": "FINISHED"
   },
@@ -56,6 +34,28 @@
    "oaspeti_full": "Sunderland AFC",
    "sg": 0,
    "so": 2,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-26T17:00+02:00",
+   "gazde": "Ipswich Town",
+   "oaspeti": "Brentford",
+   "gazde_full": "Ipswich Town FC",
+   "oaspeti_full": "Brentford FC",
+   "sg": 0,
+   "so": 0,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-26T17:00+02:00",
+   "gazde": "Fulham",
+   "oaspeti": "Brighton Hove",
+   "gazde_full": "Fulham FC",
+   "oaspeti_full": "Brighton & Hove Albion FC",
+   "sg": 0,
+   "so": 4,
    "stare": "FINISHED"
   },
   {
@@ -690,8 +690,8 @@
     "loc": 10,
     "echipa": "Chelsea",
     "full": "Chelsea FC",
-    "meciuri": 16,
-    "puncte": 23
+    "meciuri": 17,
+    "puncte": 24
    },
    {
     "loc": 11,
@@ -732,8 +732,8 @@
     "loc": 16,
     "echipa": "Coventry City",
     "full": "Coventry City FC",
-    "meciuri": 16,
-    "puncte": 16
+    "meciuri": 17,
+    "puncte": 17
    },
    {
     "loc": 17,
