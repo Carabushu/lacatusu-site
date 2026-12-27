@@ -1,6 +1,6 @@
 {
  "proba": false,
- "actualizat": "2026-12-27T15:59+02:00",
+ "actualizat": "2026-12-27T18:03+02:00",
  "ziua": "2026-12-26",
  "meciuri": [
   {
@@ -674,24 +674,24 @@
    },
    {
     "loc": 8,
+    "echipa": "Chelsea",
+    "full": "Chelsea FC",
+    "meciuri": 17,
+    "puncte": 26
+   },
+   {
+    "loc": 9,
     "echipa": "Hull City",
     "full": "Hull City AFC",
     "meciuri": 17,
     "puncte": 25
    },
    {
-    "loc": 9,
+    "loc": 10,
     "echipa": "Newcastle",
     "full": "Newcastle United FC",
     "meciuri": 17,
     "puncte": 25
-   },
-   {
-    "loc": 10,
-    "echipa": "Chelsea",
-    "full": "Chelsea FC",
-    "meciuri": 17,
-    "puncte": 24
    },
    {
     "loc": 11,
@@ -733,7 +733,7 @@
     "echipa": "Coventry City",
     "full": "Coventry City FC",
     "meciuri": 17,
-    "puncte": 17
+    "puncte": 16
    },
    {
     "loc": 17,
@@ -766,17 +766,6 @@
   ]
  },
  "urmatoare": [
-  {
-   "liga": "PL",
-   "data": "2026-12-27T16:00+02:00",
-   "gazde": "Coventry City",
-   "oaspeti": "Chelsea",
-   "gazde_full": "Coventry City FC",
-   "oaspeti_full": "Chelsea FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
   {
    "liga": "PL",
    "data": "2026-12-27T18:30+02:00",
