@@ -1,8 +1,86 @@
 {
  "proba": false,
- "actualizat": "2026-12-26T17:39+02:00",
- "ziua": "2026-12-25",
- "meciuri": [],
+ "actualizat": "2026-12-27T13:13+02:00",
+ "ziua": "2026-12-26",
+ "meciuri": [
+  {
+   "liga": "PL",
+   "data": "2026-12-26T14:30+02:00",
+   "gazde": "Aston Villa",
+   "oaspeti": "Leeds United",
+   "gazde_full": "Aston Villa FC",
+   "oaspeti_full": "Leeds United FC",
+   "sg": 2,
+   "so": 0,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-26T17:00+02:00",
+   "gazde": "Fulham",
+   "oaspeti": "Brighton Hove",
+   "gazde_full": "Fulham FC",
+   "oaspeti_full": "Brighton & Hove Albion FC",
+   "sg": 0,
+   "so": 4,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-26T17:00+02:00",
+   "gazde": "Ipswich Town",
+   "oaspeti": "Brentford",
+   "gazde_full": "Ipswich Town FC",
+   "oaspeti_full": "Brentford FC",
+   "sg": 0,
+   "so": 0,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-26T17:00+02:00",
+   "gazde": "Tottenham",
+   "oaspeti": "Bournemouth",
+   "gazde_full": "Tottenham Hotspur FC",
+   "oaspeti_full": "AFC Bournemouth",
+   "sg": 1,
+   "so": 0,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-26T17:00+02:00",
+   "gazde": "Everton",
+   "oaspeti": "Sunderland",
+   "gazde_full": "Everton FC",
+   "oaspeti_full": "Sunderland AFC",
+   "sg": 0,
+   "so": 2,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-26T19:30+02:00",
+   "gazde": "Hull City",
+   "oaspeti": "Liverpool",
+   "gazde_full": "Hull City AFC",
+   "oaspeti_full": "Liverpool FC",
+   "sg": 1,
+   "so": 1,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-26T22:00+02:00",
+   "gazde": "Newcastle",
+   "oaspeti": "Man City",
+   "gazde_full": "Newcastle United FC",
+   "oaspeti_full": "Manchester City FC",
+   "sg": 1,
+   "so": 2,
+   "stare": "FINISHED"
+  }
+ ],
  "clasamente": {
   "PD": [
    {
@@ -554,24 +632,24 @@
    },
    {
     "loc": 2,
+    "echipa": "Man City",
+    "full": "Manchester City FC",
+    "meciuri": 17,
+    "puncte": 34
+   },
+   {
+    "loc": 3,
     "echipa": "Brighton Hove",
     "full": "Brighton & Hove Albion FC",
     "meciuri": 17,
     "puncte": 33
    },
    {
-    "loc": 3,
-    "echipa": "Man City",
-    "full": "Manchester City FC",
-    "meciuri": 16,
-    "puncte": 31
-   },
-   {
     "loc": 4,
     "echipa": "Liverpool",
     "full": "Liverpool FC",
-    "meciuri": 16,
-    "puncte": 29
+    "meciuri": 17,
+    "puncte": 30
    },
    {
     "loc": 5,
@@ -596,17 +674,17 @@
    },
    {
     "loc": 8,
-    "echipa": "Newcastle",
-    "full": "Newcastle United FC",
-    "meciuri": 16,
+    "echipa": "Hull City",
+    "full": "Hull City AFC",
+    "meciuri": 17,
     "puncte": 25
    },
    {
     "loc": 9,
-    "echipa": "Hull City",
-    "full": "Hull City AFC",
-    "meciuri": 16,
-    "puncte": 24
+    "echipa": "Newcastle",
+    "full": "Newcastle United FC",
+    "meciuri": 17,
+    "puncte": 25
    },
    {
     "loc": 10,
@@ -631,31 +709,31 @@
    },
    {
     "loc": 13,
-    "echipa": "Everton",
-    "full": "Everton FC",
-    "meciuri": 17,
-    "puncte": 19
-   },
-   {
-    "loc": 14,
     "echipa": "Nottingham",
     "full": "Nottingham Forest FC",
     "meciuri": 16,
     "puncte": 18
    },
    {
+    "loc": 14,
+    "echipa": "Everton",
+    "full": "Everton FC",
+    "meciuri": 17,
+    "puncte": 18
+   },
+   {
     "loc": 15,
+    "echipa": "Sunderland",
+    "full": "Sunderland AFC",
+    "meciuri": 17,
+    "puncte": 17
+   },
+   {
+    "loc": 16,
     "echipa": "Coventry City",
     "full": "Coventry City FC",
     "meciuri": 16,
     "puncte": 16
-   },
-   {
-    "loc": 16,
-    "echipa": "Sunderland",
-    "full": "Sunderland AFC",
-    "meciuri": 17,
-    "puncte": 15
    },
    {
     "loc": 17,
@@ -688,28 +766,6 @@
   ]
  },
  "urmatoare": [
-  {
-   "liga": "PL",
-   "data": "2026-12-26T19:30+02:00",
-   "gazde": "Hull City",
-   "oaspeti": "Liverpool",
-   "gazde_full": "Hull City AFC",
-   "oaspeti_full": "Liverpool FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T22:00+02:00",
-   "gazde": "Newcastle",
-   "oaspeti": "Man City",
-   "gazde_full": "Newcastle United FC",
-   "oaspeti_full": "Manchester City FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
   {
    "liga": "PL",
    "data": "2026-12-27T16:00+02:00",
@@ -4446,6 +4502,61 @@
    "oaspeti": "Brighton Hove",
    "gazde_full": "Manchester United FC",
    "oaspeti_full": "Brighton & Hove Albion FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-10T21:30+02:00",
+   "gazde": "Everton",
+   "oaspeti": "Leeds United",
+   "gazde_full": "Everton FC",
+   "oaspeti_full": "Leeds United FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-10T21:30+02:00",
+   "gazde": "Coventry City",
+   "oaspeti": "Liverpool",
+   "gazde_full": "Coventry City FC",
+   "oaspeti_full": "Liverpool FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-10T21:30+02:00",
+   "gazde": "Newcastle",
+   "oaspeti": "Chelsea",
+   "gazde_full": "Newcastle United FC",
+   "oaspeti_full": "Chelsea FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-10T21:30+02:00",
+   "gazde": "Fulham",
+   "oaspeti": "Nottingham",
+   "gazde_full": "Fulham FC",
+   "oaspeti_full": "Nottingham Forest FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-10T22:15+02:00",
+   "gazde": "Tottenham",
+   "oaspeti": "Man City",
+   "gazde_full": "Tottenham Hotspur FC",
+   "oaspeti_full": "Manchester City FC",
    "sg": null,
    "so": null,
    "stare": "TIMED"
