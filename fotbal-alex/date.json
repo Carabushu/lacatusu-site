@@ -1,83 +1,39 @@
 {
  "proba": false,
- "actualizat": "2026-12-27T18:03+02:00",
- "ziua": "2026-12-26",
+ "actualizat": "2026-12-28T15:17+02:00",
+ "ziua": "2026-12-27",
  "meciuri": [
   {
    "liga": "PL",
-   "data": "2026-12-26T14:30+02:00",
-   "gazde": "Aston Villa",
-   "oaspeti": "Leeds United",
-   "gazde_full": "Aston Villa FC",
-   "oaspeti_full": "Leeds United FC",
+   "data": "2026-12-27T16:00+02:00",
+   "gazde": "Coventry City",
+   "oaspeti": "Chelsea",
+   "gazde_full": "Coventry City FC",
+   "oaspeti_full": "Chelsea FC",
+   "sg": 1,
+   "so": 3,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-27T18:30+02:00",
+   "gazde": "Man United",
+   "oaspeti": "Nottingham",
+   "gazde_full": "Manchester United FC",
+   "oaspeti_full": "Nottingham Forest FC",
    "sg": 2,
    "so": 0,
    "stare": "FINISHED"
   },
   {
    "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Tottenham",
-   "oaspeti": "Bournemouth",
-   "gazde_full": "Tottenham Hotspur FC",
-   "oaspeti_full": "AFC Bournemouth",
-   "sg": 1,
-   "so": 0,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Everton",
-   "oaspeti": "Sunderland",
-   "gazde_full": "Everton FC",
-   "oaspeti_full": "Sunderland AFC",
-   "sg": 0,
-   "so": 2,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Ipswich Town",
-   "oaspeti": "Brentford",
-   "gazde_full": "Ipswich Town FC",
-   "oaspeti_full": "Brentford FC",
-   "sg": 0,
-   "so": 0,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T17:00+02:00",
-   "gazde": "Fulham",
-   "oaspeti": "Brighton Hove",
-   "gazde_full": "Fulham FC",
-   "oaspeti_full": "Brighton & Hove Albion FC",
-   "sg": 0,
-   "so": 4,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T19:30+02:00",
-   "gazde": "Hull City",
-   "oaspeti": "Liverpool",
-   "gazde_full": "Hull City AFC",
-   "oaspeti_full": "Liverpool FC",
+   "data": "2026-12-27T21:00+02:00",
+   "gazde": "Crystal Palace",
+   "oaspeti": "Arsenal",
+   "gazde_full": "Crystal Palace FC",
+   "oaspeti_full": "Arsenal FC",
    "sg": 1,
    "so": 1,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-26T22:00+02:00",
-   "gazde": "Newcastle",
-   "oaspeti": "Man City",
-   "gazde_full": "Newcastle United FC",
-   "oaspeti_full": "Manchester City FC",
-   "sg": 1,
-   "so": 2,
    "stare": "FINISHED"
   }
  ],
@@ -627,8 +583,8 @@
     "loc": 1,
     "echipa": "Arsenal",
     "full": "Arsenal FC",
-    "meciuri": 16,
-    "puncte": 37
+    "meciuri": 17,
+    "puncte": 38
    },
    {
     "loc": 2,
@@ -711,7 +667,7 @@
     "loc": 13,
     "echipa": "Nottingham",
     "full": "Nottingham Forest FC",
-    "meciuri": 16,
+    "meciuri": 17,
     "puncte": 18
    },
    {
@@ -737,15 +693,15 @@
    },
    {
     "loc": 17,
-    "echipa": "Fulham",
-    "full": "Fulham FC",
+    "echipa": "Man United",
+    "full": "Manchester United FC",
     "meciuri": 17,
-    "puncte": 13
+    "puncte": 14
    },
    {
     "loc": 18,
-    "echipa": "Ipswich Town",
-    "full": "Ipswich Town FC",
+    "echipa": "Fulham",
+    "full": "Fulham FC",
     "meciuri": 17,
     "puncte": 13
    },
@@ -753,41 +709,19 @@
     "loc": 19,
     "echipa": "Crystal Palace",
     "full": "Crystal Palace FC",
-    "meciuri": 16,
-    "puncte": 12
+    "meciuri": 17,
+    "puncte": 13
    },
    {
     "loc": 20,
-    "echipa": "Man United",
-    "full": "Manchester United FC",
-    "meciuri": 16,
-    "puncte": 11
+    "echipa": "Ipswich Town",
+    "full": "Ipswich Town FC",
+    "meciuri": 17,
+    "puncte": 13
    }
   ]
  },
  "urmatoare": [
-  {
-   "liga": "PL",
-   "data": "2026-12-27T18:30+02:00",
-   "gazde": "Man United",
-   "oaspeti": "Nottingham",
-   "gazde_full": "Manchester United FC",
-   "oaspeti_full": "Nottingham Forest FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-27T21:00+02:00",
-   "gazde": "Crystal Palace",
-   "oaspeti": "Arsenal",
-   "gazde_full": "Crystal Palace FC",
-   "oaspeti_full": "Arsenal FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
   {
    "liga": "PL",
    "data": "2026-12-29T21:30+02:00",
@@ -4546,6 +4480,17 @@
    "oaspeti": "Man City",
    "gazde_full": "Tottenham Hotspur FC",
    "oaspeti_full": "Manchester City FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PL",
+   "data": "2027-02-11T22:00+02:00",
+   "gazde": "Ipswich Town",
+   "oaspeti": "Arsenal",
+   "gazde_full": "Ipswich Town FC",
+   "oaspeti_full": "Arsenal FC",
    "sg": null,
    "so": null,
    "stare": "TIMED"
