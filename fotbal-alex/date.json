@@ -1,6 +1,6 @@
 {
  "proba": false,
- "actualizat": "2026-12-29T14:43+02:00",
+ "actualizat": "2026-12-29T17:28+02:00",
  "ziua": "2026-12-28",
  "meciuri": [],
  "clasamente": {
@@ -1910,12 +1910,34 @@
    "stare": "TIMED"
   },
   {
+   "liga": "PD",
+   "data": "2027-01-15T22:00+02:00",
+   "gazde": "Levante",
+   "oaspeti": "Espanyol",
+   "gazde_full": "Levante UD",
+   "oaspeti_full": "RCD Espanyol de Barcelona",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "PL",
    "data": "2027-01-16T14:30+02:00",
    "gazde": "Coventry City",
    "oaspeti": "Everton",
    "gazde_full": "Coventry City FC",
    "oaspeti_full": "Everton FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2027-01-16T15:00+02:00",
+   "gazde": "Villarreal",
+   "oaspeti": "Alavés",
+   "gazde_full": "Villarreal CF",
+   "oaspeti_full": "Deportivo Alavés",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2042,6 +2064,17 @@
    "stare": "TIMED"
   },
   {
+   "liga": "PD",
+   "data": "2027-01-16T17:15+02:00",
+   "gazde": "Atleti",
+   "oaspeti": "Real Sociedad",
+   "gazde_full": "Club Atlético de Madrid",
+   "oaspeti_full": "Real Sociedad de Fútbol",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "FL1",
    "data": "2027-01-16T18:15+02:00",
    "gazde": "Angers SCO",
@@ -2059,6 +2092,17 @@
    "oaspeti": "Bologna",
    "gazde_full": "SS Lazio",
    "oaspeti_full": "Bologna FC 1909",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2027-01-16T19:30+02:00",
+   "gazde": "Real Betis",
+   "oaspeti": "Deportivo",
+   "gazde_full": "Real Betis Balompié",
+   "oaspeti_full": "RC Deportivo La Coruña",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2142,113 +2186,14 @@
   },
   {
    "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
+   "data": "2027-01-16T22:00+02:00",
    "gazde": "Málaga",
    "oaspeti": "Real Madrid",
    "gazde_full": "Málaga CF",
    "oaspeti_full": "Real Madrid CF",
    "sg": null,
    "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Barça",
-   "oaspeti": "Elche",
-   "gazde_full": "FC Barcelona",
-   "oaspeti_full": "Elche CF",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Villarreal",
-   "oaspeti": "Alavés",
-   "gazde_full": "Villarreal CF",
-   "oaspeti_full": "Deportivo Alavés",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Santander",
-   "oaspeti": "Osasuna",
-   "gazde_full": "Real Racing Club de Santander",
-   "oaspeti_full": "CA Osasuna",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Levante",
-   "oaspeti": "Espanyol",
-   "gazde_full": "Levante UD",
-   "oaspeti_full": "RCD Espanyol de Barcelona",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Celta",
-   "oaspeti": "Valencia",
-   "gazde_full": "RC Celta de Vigo",
-   "oaspeti_full": "Valencia CF",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Getafe",
-   "oaspeti": "Athletic",
-   "gazde_full": "Getafe CF",
-   "oaspeti_full": "Athletic Club",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Rayo Vallecano",
-   "oaspeti": "Sevilla FC",
-   "gazde_full": "Rayo Vallecano de Madrid",
-   "oaspeti_full": "Sevilla FC",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Real Betis",
-   "oaspeti": "Deportivo",
-   "gazde_full": "Real Betis Balompié",
-   "oaspeti_full": "RC Deportivo La Coruña",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "PD",
-   "data": "2027-01-17T02:00+02:00",
-   "gazde": "Atleti",
-   "oaspeti": "Real Sociedad",
-   "gazde_full": "Club Atlético de Madrid",
-   "oaspeti_full": "Real Sociedad de Fútbol",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
+   "stare": "TIMED"
   },
   {
    "liga": "SA",
@@ -2257,6 +2202,17 @@
    "oaspeti": "Udinese",
    "gazde_full": "US Lecce",
    "oaspeti_full": "Udinese Calcio",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2027-01-17T15:00+02:00",
+   "gazde": "Getafe",
+   "oaspeti": "Athletic",
+   "gazde_full": "Getafe CF",
+   "oaspeti_full": "Athletic Club",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -2306,6 +2262,17 @@
    "stare": "TIMED"
   },
   {
+   "liga": "PD",
+   "data": "2027-01-17T17:15+02:00",
+   "gazde": "Barça",
+   "oaspeti": "Elche",
+   "gazde_full": "FC Barcelona",
+   "oaspeti_full": "Elche CF",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "FL1",
    "data": "2027-01-17T18:15+02:00",
    "gazde": "Monaco",
@@ -2350,6 +2317,17 @@
    "stare": "TIMED"
   },
   {
+   "liga": "PD",
+   "data": "2027-01-17T19:30+02:00",
+   "gazde": "Rayo Vallecano",
+   "oaspeti": "Sevilla FC",
+   "gazde_full": "Rayo Vallecano de Madrid",
+   "oaspeti_full": "Sevilla FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "FL1",
    "data": "2027-01-17T21:45+02:00",
    "gazde": "Olympique Lyon",
@@ -2372,12 +2350,34 @@
    "stare": "TIMED"
   },
   {
+   "liga": "PD",
+   "data": "2027-01-17T22:00+02:00",
+   "gazde": "Celta",
+   "oaspeti": "Valencia",
+   "gazde_full": "RC Celta de Vigo",
+   "oaspeti_full": "Valencia CF",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
    "liga": "SA",
    "data": "2027-01-18T21:45+02:00",
    "gazde": "Venezia FC",
    "oaspeti": "Frosinone",
    "gazde_full": "Venezia FC",
    "oaspeti_full": "Frosinone Calcio",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "PD",
+   "data": "2027-01-18T22:00+02:00",
+   "gazde": "Santander",
+   "oaspeti": "Osasuna",
+   "gazde_full": "Real Racing Club de Santander",
+   "oaspeti_full": "CA Osasuna",
    "sg": null,
    "so": null,
    "stare": "TIMED"
