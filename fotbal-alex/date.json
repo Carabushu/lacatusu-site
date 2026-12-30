@@ -1,6 +1,6 @@
 {
  "proba": false,
- "actualizat": "2026-12-30T16:44+02:00",
+ "actualizat": "2026-12-30T23:05+02:00",
  "ziua": "2026-12-29",
  "meciuri": [
   {
@@ -583,8 +583,8 @@
     "loc": 1,
     "echipa": "Arsenal",
     "full": "Arsenal FC",
-    "meciuri": 17,
-    "puncte": 38
+    "meciuri": 18,
+    "puncte": 41
    },
    {
     "loc": 2,
@@ -602,45 +602,45 @@
    },
    {
     "loc": 4,
+    "echipa": "Aston Villa",
+    "full": "Aston Villa FC",
+    "meciuri": 18,
+    "puncte": 31
+   },
+   {
+    "loc": 5,
     "echipa": "Leeds United",
     "full": "Leeds United FC",
     "meciuri": 18,
     "puncte": 30
    },
    {
-    "loc": 5,
+    "loc": 6,
     "echipa": "Liverpool",
     "full": "Liverpool FC",
-    "meciuri": 17,
+    "meciuri": 18,
     "puncte": 30
-   },
-   {
-    "loc": 6,
-    "echipa": "Aston Villa",
-    "full": "Aston Villa FC",
-    "meciuri": 17,
-    "puncte": 28
    },
    {
     "loc": 7,
     "echipa": "Brentford",
     "full": "Brentford FC",
-    "meciuri": 17,
-    "puncte": 26
+    "meciuri": 18,
+    "puncte": 29
    },
    {
     "loc": 8,
     "echipa": "Chelsea",
     "full": "Chelsea FC",
-    "meciuri": 17,
-    "puncte": 26
+    "meciuri": 18,
+    "puncte": 29
    },
    {
     "loc": 9,
     "echipa": "Newcastle",
     "full": "Newcastle United FC",
-    "meciuri": 17,
-    "puncte": 25
+    "meciuri": 18,
+    "puncte": 26
    },
    {
     "loc": 10,
@@ -660,145 +660,68 @@
     "loc": 12,
     "echipa": "Bournemouth",
     "full": "AFC Bournemouth",
-    "meciuri": 17,
-    "puncte": 23
+    "meciuri": 18,
+    "puncte": 24
    },
    {
     "loc": 13,
+    "echipa": "Nottingham",
+    "full": "Nottingham Forest FC",
+    "meciuri": 18,
+    "puncte": 19
+   },
+   {
+    "loc": 14,
     "echipa": "Everton",
     "full": "Everton FC",
     "meciuri": 18,
     "puncte": 19
    },
    {
-    "loc": 14,
-    "echipa": "Nottingham",
-    "full": "Nottingham Forest FC",
-    "meciuri": 17,
-    "puncte": 18
-   },
-   {
     "loc": 15,
-    "echipa": "Sunderland",
-    "full": "Sunderland AFC",
-    "meciuri": 17,
+    "echipa": "Man United",
+    "full": "Manchester United FC",
+    "meciuri": 18,
     "puncte": 17
    },
    {
     "loc": 16,
-    "echipa": "Coventry City",
-    "full": "Coventry City FC",
-    "meciuri": 17,
-    "puncte": 16
+    "echipa": "Sunderland",
+    "full": "Sunderland AFC",
+    "meciuri": 18,
+    "puncte": 17
    },
    {
     "loc": 17,
-    "echipa": "Man United",
-    "full": "Manchester United FC",
-    "meciuri": 17,
-    "puncte": 14
+    "echipa": "Coventry City",
+    "full": "Coventry City FC",
+    "meciuri": 18,
+    "puncte": 16
    },
    {
     "loc": 18,
-    "echipa": "Fulham",
-    "full": "Fulham FC",
-    "meciuri": 17,
-    "puncte": 13
+    "echipa": "Crystal Palace",
+    "full": "Crystal Palace FC",
+    "meciuri": 18,
+    "puncte": 14
    },
    {
     "loc": 19,
-    "echipa": "Crystal Palace",
-    "full": "Crystal Palace FC",
-    "meciuri": 17,
+    "echipa": "Fulham",
+    "full": "Fulham FC",
+    "meciuri": 18,
     "puncte": 13
    },
    {
     "loc": 20,
     "echipa": "Ipswich Town",
     "full": "Ipswich Town FC",
-    "meciuri": 17,
+    "meciuri": 18,
     "puncte": 13
    }
   ]
  },
  "urmatoare": [
-  {
-   "liga": "PL",
-   "data": "2026-12-30T21:30+02:00",
-   "gazde": "Fulham",
-   "oaspeti": "Arsenal",
-   "gazde_full": "Fulham FC",
-   "oaspeti_full": "Arsenal FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-30T21:30+02:00",
-   "gazde": "Coventry City",
-   "oaspeti": "Brentford",
-   "gazde_full": "Coventry City FC",
-   "oaspeti_full": "Brentford FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-30T21:30+02:00",
-   "gazde": "Newcastle",
-   "oaspeti": "Nottingham",
-   "gazde_full": "Newcastle United FC",
-   "oaspeti_full": "Nottingham Forest FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-30T21:30+02:00",
-   "gazde": "Man United",
-   "oaspeti": "Sunderland",
-   "gazde_full": "Manchester United FC",
-   "oaspeti_full": "Sunderland AFC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-30T21:30+02:00",
-   "gazde": "Crystal Palace",
-   "oaspeti": "Bournemouth",
-   "gazde_full": "Crystal Palace FC",
-   "oaspeti_full": "AFC Bournemouth",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-30T22:15+02:00",
-   "gazde": "Aston Villa",
-   "oaspeti": "Liverpool",
-   "gazde_full": "Aston Villa FC",
-   "oaspeti_full": "Liverpool FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-30T22:15+02:00",
-   "gazde": "Ipswich Town",
-   "oaspeti": "Chelsea",
-   "gazde_full": "Ipswich Town FC",
-   "oaspeti_full": "Chelsea FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
   {
    "liga": "PL",
    "data": "2027-01-01T22:00+02:00",
