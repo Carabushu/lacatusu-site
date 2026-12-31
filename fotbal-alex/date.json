@@ -1,39 +1,83 @@
 {
  "proba": false,
- "actualizat": "2026-12-30T23:05+02:00",
- "ziua": "2026-12-29",
+ "actualizat": "2026-12-31T14:26+02:00",
+ "ziua": "2026-12-30",
  "meciuri": [
   {
    "liga": "PL",
-   "data": "2026-12-29T21:30+02:00",
-   "gazde": "Hull City",
-   "oaspeti": "Leeds United",
-   "gazde_full": "Hull City AFC",
-   "oaspeti_full": "Leeds United FC",
-   "sg": 0,
-   "so": 5,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-29T21:30+02:00",
-   "gazde": "Tottenham",
-   "oaspeti": "Brighton Hove",
-   "gazde_full": "Tottenham Hotspur FC",
-   "oaspeti_full": "Brighton & Hove Albion FC",
+   "data": "2026-12-30T21:30+02:00",
+   "gazde": "Fulham",
+   "oaspeti": "Arsenal",
+   "gazde_full": "Fulham FC",
+   "oaspeti_full": "Arsenal FC",
    "sg": 1,
-   "so": 1,
+   "so": 2,
    "stare": "FINISHED"
   },
   {
    "liga": "PL",
-   "data": "2026-12-29T22:15+02:00",
-   "gazde": "Everton",
-   "oaspeti": "Man City",
-   "gazde_full": "Everton FC",
-   "oaspeti_full": "Manchester City FC",
+   "data": "2026-12-30T21:30+02:00",
+   "gazde": "Newcastle",
+   "oaspeti": "Nottingham",
+   "gazde_full": "Newcastle United FC",
+   "oaspeti_full": "Nottingham Forest FC",
+   "sg": 2,
+   "so": 2,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-30T21:30+02:00",
+   "gazde": "Crystal Palace",
+   "oaspeti": "Bournemouth",
+   "gazde_full": "Crystal Palace FC",
+   "oaspeti_full": "AFC Bournemouth",
    "sg": 0,
+   "so": 2,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-30T21:30+02:00",
+   "gazde": "Man United",
+   "oaspeti": "Sunderland",
+   "gazde_full": "Manchester United FC",
+   "oaspeti_full": "Sunderland AFC",
+   "sg": 2,
    "so": 0,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-30T21:30+02:00",
+   "gazde": "Coventry City",
+   "oaspeti": "Brentford",
+   "gazde_full": "Coventry City FC",
+   "oaspeti_full": "Brentford FC",
+   "sg": 1,
+   "so": 3,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-30T22:15+02:00",
+   "gazde": "Ipswich Town",
+   "oaspeti": "Chelsea",
+   "gazde_full": "Ipswich Town FC",
+   "oaspeti_full": "Chelsea FC",
+   "sg": 0,
+   "so": 4,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-30T22:15+02:00",
+   "gazde": "Aston Villa",
+   "oaspeti": "Liverpool",
+   "gazde_full": "Aston Villa FC",
+   "oaspeti_full": "Liverpool FC",
+   "sg": 2,
+   "so": 5,
    "stare": "FINISHED"
   }
  ],
@@ -602,10 +646,10 @@
    },
    {
     "loc": 4,
-    "echipa": "Aston Villa",
-    "full": "Aston Villa FC",
+    "echipa": "Liverpool",
+    "full": "Liverpool FC",
     "meciuri": 18,
-    "puncte": 31
+    "puncte": 33
    },
    {
     "loc": 5,
@@ -616,24 +660,24 @@
    },
    {
     "loc": 6,
-    "echipa": "Liverpool",
-    "full": "Liverpool FC",
-    "meciuri": 18,
-    "puncte": 30
-   },
-   {
-    "loc": 7,
     "echipa": "Brentford",
     "full": "Brentford FC",
     "meciuri": 18,
     "puncte": 29
    },
    {
-    "loc": 8,
+    "loc": 7,
     "echipa": "Chelsea",
     "full": "Chelsea FC",
     "meciuri": 18,
     "puncte": 29
+   },
+   {
+    "loc": 8,
+    "echipa": "Aston Villa",
+    "full": "Aston Villa FC",
+    "meciuri": 18,
+    "puncte": 28
    },
    {
     "loc": 9,
@@ -644,22 +688,22 @@
    },
    {
     "loc": 10,
+    "echipa": "Bournemouth",
+    "full": "AFC Bournemouth",
+    "meciuri": 18,
+    "puncte": 26
+   },
+   {
+    "loc": 11,
     "echipa": "Hull City",
     "full": "Hull City AFC",
     "meciuri": 18,
     "puncte": 25
    },
    {
-    "loc": 11,
+    "loc": 12,
     "echipa": "Tottenham",
     "full": "Tottenham Hotspur FC",
-    "meciuri": 18,
-    "puncte": 24
-   },
-   {
-    "loc": 12,
-    "echipa": "Bournemouth",
-    "full": "AFC Bournemouth",
     "meciuri": 18,
     "puncte": 24
    },
@@ -700,15 +744,15 @@
    },
    {
     "loc": 18,
-    "echipa": "Crystal Palace",
-    "full": "Crystal Palace FC",
+    "echipa": "Fulham",
+    "full": "Fulham FC",
     "meciuri": 18,
-    "puncte": 14
+    "puncte": 13
    },
    {
     "loc": 19,
-    "echipa": "Fulham",
-    "full": "Fulham FC",
+    "echipa": "Crystal Palace",
+    "full": "Crystal Palace FC",
     "meciuri": 18,
     "puncte": 13
    },
@@ -4780,6 +4824,28 @@
    "sg": null,
    "so": null,
    "stare": "SCHEDULED"
+  },
+  {
+   "liga": "BL1",
+   "data": "2027-02-14T16:30+02:00",
+   "gazde": "Augsburg",
+   "oaspeti": "Bremen",
+   "gazde_full": "FC Augsburg",
+   "oaspeti_full": "SV Werder Bremen",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "BL1",
+   "data": "2027-02-14T18:30+02:00",
+   "gazde": "Freiburg",
+   "oaspeti": "Frankfurt",
+   "gazde_full": "SC Freiburg",
+   "oaspeti_full": "Eintracht Frankfurt",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
   }
  ]
 }
