@@ -1,17 +1,17 @@
 {
  "proba": false,
- "actualizat": "2026-12-31T16:54+02:00",
+ "actualizat": "2026-12-31T19:07+02:00",
  "ziua": "2026-12-30",
  "meciuri": [
   {
    "liga": "PL",
    "data": "2026-12-30T21:30+02:00",
-   "gazde": "Coventry City",
-   "oaspeti": "Brentford",
-   "gazde_full": "Coventry City FC",
-   "oaspeti_full": "Brentford FC",
+   "gazde": "Fulham",
+   "oaspeti": "Arsenal",
+   "gazde_full": "Fulham FC",
+   "oaspeti_full": "Arsenal FC",
    "sg": 1,
-   "so": 3,
+   "so": 2,
    "stare": "FINISHED"
   },
   {
@@ -50,23 +50,12 @@
   {
    "liga": "PL",
    "data": "2026-12-30T21:30+02:00",
-   "gazde": "Fulham",
-   "oaspeti": "Arsenal",
-   "gazde_full": "Fulham FC",
-   "oaspeti_full": "Arsenal FC",
+   "gazde": "Coventry City",
+   "oaspeti": "Brentford",
+   "gazde_full": "Coventry City FC",
+   "oaspeti_full": "Brentford FC",
    "sg": 1,
-   "so": 2,
-   "stare": "FINISHED"
-  },
-  {
-   "liga": "PL",
-   "data": "2026-12-30T22:15+02:00",
-   "gazde": "Ipswich Town",
-   "oaspeti": "Chelsea",
-   "gazde_full": "Ipswich Town FC",
-   "oaspeti_full": "Chelsea FC",
-   "sg": 0,
-   "so": 4,
+   "so": 3,
    "stare": "FINISHED"
   },
   {
@@ -78,6 +67,17 @@
    "oaspeti_full": "Liverpool FC",
    "sg": 2,
    "so": 5,
+   "stare": "FINISHED"
+  },
+  {
+   "liga": "PL",
+   "data": "2026-12-30T22:15+02:00",
+   "gazde": "Ipswich Town",
+   "oaspeti": "Chelsea",
+   "gazde_full": "Ipswich Town FC",
+   "oaspeti_full": "Chelsea FC",
+   "sg": 0,
+   "so": 4,
    "stare": "FINISHED"
   }
  ],
