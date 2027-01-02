@@ -1,8 +1,20 @@
 {
  "proba": false,
- "actualizat": "2027-01-01T19:18+02:00",
- "ziua": "2026-12-31",
- "meciuri": [],
+ "actualizat": "2027-01-02T13:34+02:00",
+ "ziua": "2027-01-01",
+ "meciuri": [
+  {
+   "liga": "PL",
+   "data": "2027-01-01T22:00+02:00",
+   "gazde": "Leeds United",
+   "oaspeti": "Everton",
+   "gazde_full": "Leeds United FC",
+   "oaspeti_full": "Everton FC",
+   "sg": 3,
+   "so": 1,
+   "stare": "FINISHED"
+  }
+ ],
  "clasamente": {
   "PD": [
    {
@@ -363,15 +375,15 @@
     "loc": 13,
     "echipa": "Cagliari",
     "full": "Cagliari Calcio",
-    "meciuri": 16,
-    "puncte": 17
+    "meciuri": 17,
+    "puncte": 18
    },
    {
     "loc": 14,
     "echipa": "Genoa",
     "full": "Genoa CFC",
-    "meciuri": 16,
-    "puncte": 17
+    "meciuri": 17,
+    "puncte": 18
    },
    {
     "loc": 15,
@@ -568,17 +580,17 @@
    },
    {
     "loc": 4,
-    "echipa": "Liverpool",
-    "full": "Liverpool FC",
-    "meciuri": 18,
+    "echipa": "Leeds United",
+    "full": "Leeds United FC",
+    "meciuri": 19,
     "puncte": 33
    },
    {
     "loc": 5,
-    "echipa": "Leeds United",
-    "full": "Leeds United FC",
+    "echipa": "Liverpool",
+    "full": "Liverpool FC",
     "meciuri": 18,
-    "puncte": 30
+    "puncte": 33
    },
    {
     "loc": 6,
@@ -640,7 +652,7 @@
     "loc": 14,
     "echipa": "Everton",
     "full": "Everton FC",
-    "meciuri": 18,
+    "meciuri": 19,
     "puncte": 19
    },
    {
@@ -688,28 +700,6 @@
   ]
  },
  "urmatoare": [
-  {
-   "liga": "PL",
-   "data": "2027-01-01T22:00+02:00",
-   "gazde": "Leeds United",
-   "oaspeti": "Everton",
-   "gazde_full": "Leeds United FC",
-   "oaspeti_full": "Everton FC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
-  {
-   "liga": "SA",
-   "data": "2027-01-02T13:30+02:00",
-   "gazde": "Cagliari",
-   "oaspeti": "Genoa",
-   "gazde_full": "Cagliari Calcio",
-   "oaspeti_full": "Genoa CFC",
-   "sg": null,
-   "so": null,
-   "stare": "TIMED"
-  },
   {
    "liga": "PL",
    "data": "2027-01-02T14:30+02:00",
@@ -4376,54 +4366,10 @@
   {
    "liga": "FL1",
    "data": "2027-02-13T02:00+02:00",
-   "gazde": "Paris FC",
-   "oaspeti": "Troyes",
-   "gazde_full": "Paris FC",
-   "oaspeti_full": "ES Troyes AC",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "FL1",
-   "data": "2027-02-13T02:00+02:00",
    "gazde": "Le Mans",
    "oaspeti": "PSG",
    "gazde_full": "Le Mans FC",
    "oaspeti_full": "Paris Saint-Germain FC",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "FL1",
-   "data": "2027-02-13T02:00+02:00",
-   "gazde": "Lorient",
-   "oaspeti": "Le Havre",
-   "gazde_full": "FC Lorient",
-   "oaspeti_full": "Le Havre AC",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "FL1",
-   "data": "2027-02-13T02:00+02:00",
-   "gazde": "Auxerre",
-   "oaspeti": "Strasbourg",
-   "gazde_full": "AJ Auxerre",
-   "oaspeti_full": "RC Strasbourg Alsace",
-   "sg": null,
-   "so": null,
-   "stare": "SCHEDULED"
-  },
-  {
-   "liga": "FL1",
-   "data": "2027-02-13T02:00+02:00",
-   "gazde": "Toulouse",
-   "oaspeti": "Monaco",
-   "gazde_full": "Toulouse FC",
-   "oaspeti_full": "AS Monaco FC",
    "sg": null,
    "so": null,
    "stare": "SCHEDULED"
@@ -4523,6 +4469,39 @@
    "oaspeti": "HSV",
    "gazde_full": "1. FC Köln",
    "oaspeti_full": "Hamburger SV",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2027-02-13T21:45+02:00",
+   "gazde": "Paris FC",
+   "oaspeti": "Troyes",
+   "gazde_full": "Paris FC",
+   "oaspeti_full": "ES Troyes AC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2027-02-13T21:45+02:00",
+   "gazde": "Lorient",
+   "oaspeti": "Le Havre",
+   "gazde_full": "FC Lorient",
+   "oaspeti_full": "Le Havre AC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2027-02-13T21:45+02:00",
+   "gazde": "Auxerre",
+   "oaspeti": "Strasbourg",
+   "gazde_full": "AJ Auxerre",
+   "oaspeti_full": "RC Strasbourg Alsace",
    "sg": null,
    "so": null,
    "stare": "TIMED"
@@ -4746,6 +4725,17 @@
    "sg": null,
    "so": null,
    "stare": "SCHEDULED"
+  },
+  {
+   "liga": "FL1",
+   "data": "2027-02-14T16:00+02:00",
+   "gazde": "Toulouse",
+   "oaspeti": "Monaco",
+   "gazde_full": "Toulouse FC",
+   "oaspeti_full": "AS Monaco FC",
+   "sg": null,
+   "so": null,
+   "stare": "TIMED"
   },
   {
    "liga": "BL1",
